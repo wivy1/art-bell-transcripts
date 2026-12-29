@@ -2348,10 +2348,16 @@ Yes.
 No.
 
 [03:14:35] Caller 20:  
-Okay. And I've never heard of any reports of UFOs in the Mississippi area. Do you know of any? I've always
+Okay. And I've never heard of any reports of UFOs in the Mississippi area. Do you know of any? I've always wondered about-
 
 [03:14:46] Art Bell:  
-Yes. There indeed, there are some older UFO reports, and I'm sorry I can't rattle them off for you right now. Right. But it's been a while. They've been staying away from Mississippi for some reason.
+Yes. There indeed, there are some older UFO reports, and I'm sorry I can't rattle them off for you right now.
+
+[03:14:53] Caller 20:  
+Right, right.
+
+[03:14:54] Art Bell:  
+But it's been a while. They've been staying away from Mississippi for some reason.
 
 [03:14:58] Caller 20:  
 Yeah, no. 27 years I've lived in 24 years. I've lived in the state, and I've never seen or heard anything about it. But I had tried to send you a fax blast two or three days in a row, trying to get a response in the radio, so I could know. I have a photo of a wreck. I wanted to send you a wreck.
@@ -2699,10 +2705,16 @@ Never.
 Never.
 
 [03:27:34] Art Bell:  
-Never. Not in a million million years. Not in 25 lifetimes. Can I make it any more clear? No, no, you can't. You go to his website and you read what he's written about me. And if you were me, would you have him on?
+Never. Not in a million million years. Not in 25 lifetimes. Can I make it any more clear?
+
+[03:27:47] Caller 24:  
+No, no, you can't.
+
+[03:27:48] Art Bell:  
+You go to his website and you read what he's written about me. And if you were me, would you have him on?
 
 [03:27:53] Caller 24:  
-I'll go. I'll go see it.
+I'll go. I'll go see it. I'll go read it.
 
 [03:27:54] Art Bell:  
 Yeah, go. You go take a look.

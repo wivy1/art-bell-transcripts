@@ -200,7 +200,13 @@ And about three of them got there.
 Mm-hmm.
 
 [00:32:41] Caller 4 (Rick):  
-And I was wondering if these other ones were not actually lost, but I've actually found their mission and are circling above, giving information now. As of some projects like I'm sure you know of Corona and Glomar Explorer, and even when Ballard found the Titanic, he was looking for the Scorpion. So I'm just wondering if we have some extra eyes around here that nobody knows about, except for the chosen few.
+And I was wondering if these other ones were not actually lost, but I've actually found their mission and are circling above, giving information now. As of some projects like I'm sure you know of Corona and Glomar Explorer, and even when Ballard found the Titanic, he was looking for the Scorpion.
+
+[00:33:00] Art Bell:  
+Mm-hmm.
+
+[00:33:00] Caller 4 (Rick):  
+So I'm just wondering if we have some extra eyes around here that nobody knows about, except for the chosen few.
 
 [00:33:08] Art Bell:  
 I don't know. That's one possibility. Another is that there actually is intelligent life of some sort on Mars, and they really don't want these probes continually peppering their planet. And as a matter of fact, there was one Russian probe that actually took a picture of something absolutely monstrous just before it was completely blown to bits. And if you search around a little bit, you can find a picture of that on the web. I would call that somewhat suspicious.
@@ -966,7 +972,13 @@ Yeah, those. You know, that's a very interesting system. I mean, the part about 
 Well, I might have been one of those because I'm just now hearing about this. I had no idea. So the whole idea is to eliminate runoffs.
 
 [02:10:02] Lauren Weinstein:  
-Yeah, the idea is basically to say that instead of just having one person that you're voting for, you have preferences, and then those preferences, you know, from top to bottom, essentially, are then used to determine who the winner is. But it is difficult to explain, and for that reason, I think it may have considerable problems being widely adopted in general type elections in this country. But time will tell. I guess. That's not really a technology issue; it's just an issue of how you define winning.
+Yeah, the idea is basically to say that instead of just having one person that you're voting for, you have preferences,
+
+[02:10:10] Art Bell:  
+Wow.
+
+[02:10:10] Lauren Weinstein:  
+and then those preferences, you know, from top to bottom, essentially, are then used to determine who the winner is. But it is difficult to explain, and for that reason, I think it may have considerable problems being widely adopted in general type elections in this country. But time will tell. I guess. That's not really a technology issue; it's just an issue of how you define winning.
 
 [02:10:35] Art Bell:  
 Sure. First-time caller line. You're on the air with Lauren Weinstein and Art Bell. Hi.
@@ -1080,7 +1092,19 @@ Well, here's the other side of the question, though, and this is what really cut
 Right?
 
 [02:18:27] Lauren Weinstein:  
-And he is paying the show. He is paying Premiere, for example, for access to those streams. Now he's also paying for his internet access. Should the phone company who is providing the DSL circuit say, "Hey, wait a minute, wait a minute here. That's a popular show. I want a cut of the money that Premiere is making. Premiere, you better start paying me. I want 10% of every dollar that you - that people use to access Streamlink to access Coast to Coast"? That's the problem.
+And he is paying the show. He is paying Premiere, for example, for access to those streams.
+
+[02:18:34] Art Bell:  
+Mm-hmm.
+
+[02:18:34] Lauren Weinstein:  
+Now he's also paying for his internet access.
+
+[02:18:36] Art Bell:  
+Mm-hmm.
+
+[02:18:36] Lauren Weinstein:  
+Should the phone company who is providing the DSL circuit say, "Hey, wait a minute, wait a minute here. That's a popular show. I want a cut of the money that Premiere is making. Premiere, you better start paying me. I want 10% of every dollar that you - that people use to access Streamlink to access Coast to Coast"? That's the problem.
 
 [02:18:59] Art Bell:  
 Is that going-

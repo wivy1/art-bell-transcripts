@@ -1324,7 +1324,13 @@ Well, you know, again, it depends on whether or not they understand-
 What's going on.
 
 [01:51:11] Stephen Simon:  
-The grammar, the film grammar that we've just talked about. There are several people now writing. I mean, John Grisham, for instance, never tries to adapt his material, his own material. There's always writers who adapt his material, and he understands that when you adapt a novel, you adapt a novel, and you have to make certain changes within the novel. For instance, and What Dreams May Come is a good example. In the novel of What Dreams May Come, when the wife commits suicide, the children are still alive. It's a big change, and it was always an enormous problem because we always had the question of how are you going to create sympathy for a character who has a husband who's passed on and in grief commits suicide and leaves children behind?
+The grammar, the film grammar that we've just talked about. There are several people now writing. I mean, John Grisham, for instance, never tries to adapt his material, his own material. There's always writers who adapt his material, and he understands that when you adapt a novel, you adapt a novel.
+
+[01:51:28] Art Bell:  
+Sure.
+
+[01:51:28] Stephen Simon:  
+And you have to make certain changes within the novel. For instance, and What Dreams May Come is a good example. In the novel of What Dreams May Come, when the wife commits suicide, the children are still alive. It's a big change, and it was always an enormous problem because we always had the question of how are you going to create sympathy for a character who has a husband who's passed on and in grief commits suicide and leaves children behind?
 
 [01:51:57] Art Bell:  
 Right.

@@ -1469,7 +1469,16 @@ It should be.
 All right, here we go. First-time caller line. You're on the air with Donna Good Higbee. Hello.
 
 [02:12:50] Caller 6:  
-Hello. Hi. Donna, amazing knowledge you're speaking of, and I was wondering, and this kind of ties in with what Art was saying about the you know the mass brain consciousness and these cycles of violence that are just absolutely spinning out of control, and you know an ideology that you can actually kill them all before they will kill you all, and it's just this absolute logic loop that's just it's it seems insane to me that people would believe this. Now I'm wondering, these folks that are experiencing this, do you know if have they come to these same conclusions? Meaning, are they peaceful? Are these at times violent people? Or is this phenomenon somehow associated with like a Christ consciousness?
+Hello.
+
+[02:12:51] Art Bell:  
+Hi.
+
+[02:12:51] Donna Good Higbee:  
+Hi.
+
+[02:12:52] Caller 6:  
+Donna, amazing knowledge you're speaking of, and I was wondering, and this kind of ties in with what Art was saying about the you know the mass brain consciousness and these cycles of violence that are just absolutely spinning out of control, and you know an ideology that you can actually kill them all before they will kill you all, and it's just this absolute logic loop that's just it's it seems insane to me that people would believe this. Now I'm wondering, these folks that are experiencing this, do you know if have they come to these same conclusions? Meaning, are they peaceful? Are these at times violent people? Or is this phenomenon somehow associated with like a Christ consciousness?
 
 [02:13:38] Donna Good Higbee:  
 Well, you're asking some big questions. The people that have contacted me, out of all of the letters that I've gotten, and I think I said earlier there's something like 1,400 of them so far. I've only had two reports from people, who said that they had had run-ins with the police and had had this experience, while they were, one was trying to steal clothes in a department store for the fun of it with friends, more of a kind of a high school prank rather than being a real heavy criminal.

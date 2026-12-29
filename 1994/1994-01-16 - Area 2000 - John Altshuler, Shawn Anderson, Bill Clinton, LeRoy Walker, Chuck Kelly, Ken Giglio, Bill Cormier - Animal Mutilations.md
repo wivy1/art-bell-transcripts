@@ -197,7 +197,13 @@ But it seems to me that if cult behavior were involved in these situations, that
 I know that in India, about a year ago, I received a call from I think it was an investigator from the world who called me about an animal mutilation in India. You know, we have various incidents of animal mutilation cases, but 3 years ago we found a group of people that were, in fact, I think, the cult leaders, killed these animals, caught them, arrested them, and they were going to jail.
 
 [00:23:11] Art Bell:  
-As a matter of interest, in that case, since it is documented, what manner of mutilation was there? Were you able to do that? No. It would be interesting to know if the same charged incident was by each or each. Well,
+As a matter of interest, in that case, since it is documented, what manner of mutilation was there? Were you privy to that knowledge?
+
+[00:23:21] John Altshuler:  
+No, I wasn't.
+
+[00:23:24] Art Bell:  
+It would be interesting to know if the same charged incident was by each or each. Well,
 
 [00:23:30] John Altshuler:  
 No, but there's a piece of a cloud, and he said that each cloud that he was caught in because he was interested in seeing how the mutilation would be the shortest of this part of it, outside of the ocean, had any relationship to what he had seen in England, and these were clear-cut mutilations that flood all over the place, and you personally went to a human dissection or something without having a lot of blood, just cannot be done. Then I know it, because it is. I'd sure like to know how to do it.
@@ -845,7 +851,7 @@ All right.
 All right. It's off. All right, good. Go ahead.
 
 [01:20:17] Caller 4:  
-Yes, my question, the doctor is, under hypnosis, did he discover that any persons or agencies who may have influenced his decision to remain silent, too, have you been ever contacted by the MIB? Thank you.
+Yes, my question to the doctor is, under hypnosis, did he discover that any persons or agencies who may have influenced his decision to remain silent? Two, have you been ever contacted by the MIB? Thank you.
 
 [01:20:35] Art Bell:  
 All right, thank you. The first question I like. Was there anything in the hypnosis sessions, doctor, that you went through that would indicate any outside influence?

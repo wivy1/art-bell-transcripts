@@ -239,16 +239,34 @@ No, I don't believe that, Tony.
 Well, it would be neat the process that they go through and how many times they get confronted by people outside the CIA.
 
 [00:28:01] Art Bell:  
-No, no, no, no. All right, thanks, Tony. No, no, go there. I know the people at these programs. I know them, and trust me, if the CIA were to come in and say you can't run that UFO picture, it would be such a gigantic story that they would probably promo the damn thing in sweeps week for a month. Get on my show. Say, hey, men in black, CIA types came in and said we can't run this one. Want to see it? Want to take a ride? So, no, I don't. I don't buy that at all. East of the Rockies, you're on the air.
+No, no, no, no. All right, thanks, Tony. No, no, go there. I know the people at these programs. I know them, and trust me, if the CIA were to come in and say you can't run that UFO picture, it would be such a gigantic story that they would probably promo the damn thing in sweeps week for a month. Get on my show. Say, hey, men in black, CIA types came in and said we can't run this one. Want to see it? Want to take a ride? So, no, I don't. I don't buy that at all. East of the Rockies, you're on the air. Hi.
 
 [00:28:39] Caller 4 (Vince):  
-Hi. Yeah, Art. It's Vince in Chicago.
+Yeah, Art. It's Vince in Chicago.
 
 [00:28:41] Art Bell:  
 Vince in Chicago.
 
 [00:28:42] Caller 4 (Vince):  
-I'm going to make a stab at Ed Dames in the discontinuity. Yeah, the year 2012. Okay. I think it's a pole shift. That is the actual year of the pole shift. I'm kind of amazed that it seems like every other guest of yours on the program for the past month has mentioned the pole shift. Tell me about it. It's amazing, and you know, I've been thinking a lot about this, and I kind of believe that this might be one of the great secrets of our planet, the fact that there may be a pole shift that happens with regularity every 12,000 years, let's say, and it wipes out the planet, and it's one of those forbidden secrets that we're not supposed to know about. And if our government or somebody knows about this pole shift, they're not going to tell us, and they are-they're just not going to tell us, you know, because it would cause more problems than anything. Everyone would be heading out to the mountains of New Mexico, like Richard Hoagland,
+I'm going to make a stab at Ed Dames and the
+
+[00:28:46] Art Bell:  
+Discontinuity.
+
+[00:28:47] Caller 4 (Vince):  
+Yeah, the year 2012.
+
+[00:28:49] Art Bell:  
+Okay.
+
+[00:28:49] Caller 4 (Vince):  
+I think it's a pole shift. That is the actual year of the pole shift. I'm kind of amazed that it seems like every other guest of yours on the program for the past month has mentioned the pole shift.
+
+[00:29:04] Art Bell:  
+Tell me about it.
+
+[00:29:05] Caller 4 (Vince):  
+It's, it's amazing, and you know, I've been thinking a lot about this, and I kind of believe that this might be one of the great secrets of our planet, the fact that there may be a pole shift that happens with regularity every 12,000 years, let's say, and it wipes out the planet, and it's one of those forbidden secrets that we're not supposed to know about. And if our government or somebody knows about this pole shift, they're not going to tell us, and they are-they're just not going to tell us, you know, because it would cause more problems than anything. Everyone would be heading out to the mountains of New Mexico, like Richard Hoagland,
 
 [00:29:42] Art Bell:  
 For what though? I mean, to what end? If the pole shift, then you know, if you believe the worst, then everything's going to more or less get wiped clean anyway.
@@ -317,10 +335,22 @@ Hello. How's it going?
 It's going. This is Mike at St. Peters.
 
 [00:31:49] Art Bell:  
-St. Peters, Missouri.
+St. Peters.
 
 [00:31:50] Caller 5 (Mike):  
-Missouri. All right. Yeah, around St. Louis. Yes, sir. I'll take a stab at this. Major Ed Dames' prediction.
+Missouri.
+
+[00:31:50] Art Bell:  
+Missouri. All right.
+
+[00:31:51] Caller 5 (Mike):  
+Yeah, around St. Louis.
+
+[00:31:52] Art Bell:  
+Yes, sir.
+
+[00:31:55] Caller 5 (Mike):  
+I'll take a stab at this. Major Ed Dames' prediction.
 
 [00:32:00] Art Bell:  
 Yes, the discontinuity is?
@@ -551,10 +581,10 @@ That's right. The latest Duluth research is showing that it is due to ultraviole
 Right. Right. Because there's been times like we'll be listening to the weather, and I don't know, but they talk about like there's the radiation in the air is so strong.
 
 [00:39:59] Art Bell:  
-Well, they give UV counts,
+Well, they give UV counts, yes.
 
 [00:40:01] Caller 8 (Mary):  
-Yes. Yeah.
+Yeah.
 
 [00:40:02] Art Bell:  
 Sure.
@@ -1058,7 +1088,13 @@ A few. And that's not to say that the people that go into Delta are unethical or
 No, really is an important question. Living with it, because a lot of people who have been involved in combat, period, can't live with it and get this delayed stress disorder.
 
 [01:29:27] Edward A. Dames:  
-I don't think I could. In fact, if I could, I would have done other things. But I don't believe that I could do that. I'm not that strong, I guess. Speaking of that, I think I'm going to loosen up tonight because this may be my last program with you. So. Oh no. It'll be a while if I.
+I don't think I could. In fact, if I could, I would have done other things. But I don't believe that I could do that. I'm not that strong, I guess. Speaking of that, I think I'm going to loosen up tonight because this may be my last program with you. So,
+
+[01:29:41] Art Bell:  
+Oh no.
+
+[01:29:42] Edward A. Dames:  
+It'll be a while if I-
 
 [01:29:46] Art Bell:  
 I hope it's not going to be one of my last programs.
@@ -1841,16 +1877,40 @@ I know so many questions.
 That's one of the reasons why getting the tools in the hands of people that you can address your own search terms, and I implore people trainees to do that until they put it to the test on verifiable things as well as things of personal interest, and then turn your attention pretty fast to ideas of sanctuary from this cataclysm.
 
 [02:39:07] Art Bell:  
-Understood. East of the Rockies, you're on the air with Major Ed Dames. Hello. Good morning.
+Understood. East of the Rockies, you're on the air with Major Ed Dames. Hello.
 
 [02:39:11] Caller 15 (Tim):  
-This is Tim over in Orlando.
+Good morning. This is Tim over in Orlando.
 
 [02:39:13] Art Bell:  
-Hi, Tim. How you doing?
+Hi, Tim.
 
 [02:39:14] Caller 15 (Tim):  
-Well, under the circumstances, yeah, you know, fine under the circumstances. I sent you a fax some time back about how I'd gone to Sunspot National Solar Observatory right last summer, and how those people over there were getting a little bit on edge about the way the Earth or the Sun has been acting. Right. So it kind of blends into what Major Dames is saying here, but also what I was going to say too was there's a couple of Marian prophecies coming out of Bosnia, right? That say, number one, that there would be an event which allows everyone to see each other or see ourselves as God sees us, so to speak. We would be able to see ourselves truly as we are, and that was kind of like a precursor to when Our Lady describes it as being fire falling from the sky afterwards. So there's a kind of synchronicity to these prophecies and what Major James is saying here.
+How you doing?
+
+[02:39:15] Art Bell:  
+Well,
+
+[02:39:16] Caller 15 (Tim):  
+Under the circumstances?
+
+[02:39:17] Art Bell:  
+Yeah, under, you know, fine,
+
+[02:39:19] Caller 15 (Tim):  
+Yeah.
+
+[02:39:19] Art Bell:  
+Under the circumstances.
+
+[02:39:20] Caller 15 (Tim):  
+I sent you a fax some time back about how I'd gone to Sunspot National Solar Observatory
+
+[02:39:26] Art Bell:  
+Right.
+
+[02:39:27] Caller 15 (Tim):  
+Last summer, and how those people over there were getting a little bit on edge about the way the Earth or the Sun has been acting. Right. So it kind of blends into what Major Dames is saying here, but also what I was going to say too was there's a couple of Marian prophecies coming out of Bosnia, right? That say, number one, that there would be an event which allows everyone to see each other or see ourselves as God sees us, so to speak. We would be able to see ourselves truly as we are, and that was kind of like a precursor to when Our Lady describes it as being fire falling from the sky afterwards. So there's a kind of synchronicity to these prophecies and what Major James is saying here.
 
 [02:40:12] Art Bell:  
 Dames.
@@ -2012,10 +2072,16 @@ The company did actually a commercial contract for what was called the North Ame
 What did you basically conclude?
 
 [02:55:56] Edward A. Dames:  
-That the circles themselves are time markers, local time markers. They're made by intelligent either machines and or manned vehicles that are moving in and out of time. When they need to know where they are locally in time, they put a specific crop circle, very specific one that's registered in a central registry. That's placed, that purposely imperishable media, grain or something like that, that lasts only that particular day is fresh only on that one day, and that is how these vehicles and others are moving in time know where they are in time locally. In other words, if you move to the past and you come back, yeah,
+That the circles themselves are time markers, local time markers. They're made by intelligent either machines and or manned vehicles that are moving in and out of time. When they need to know where they are locally in time, they put a specific crop circle, very specific one that's registered in a central registry. That's placed, that purposely imperishable media, grain or something like that, that lasts only that particular day is fresh only on that one day, and that is how these vehicles and others are moving in time know where they are in time locally.
 
-[02:56:41] Art Bell:  
-Go ahead. Okay, we've got somebody here on the East of the Rockies line. Hello there.
+[02:56:36] Art Bell:  
+Okay.
+
+[02:56:36] Edward A. Dames:  
+In other words, if you move to the past and you come back, yeah, go ahead.
+
+[02:56:42] Art Bell:  
+Okay, we've got somebody here on the East of the Rockies line. Hello there.
 
 [02:56:45] Caller 19 (Charlotte):  
 Hello.
@@ -2357,7 +2423,13 @@ It's pretty good. It's a it gives us a good mean, a good average, that kind of a
 Well, people are always bugging us for timelines, so this one's awfully specific. All right, first-time caller line, you're on the air with Major Ed Dames. Good morning. Where are you?
 
 [03:18:40] Caller 26 (David):  
-Hello, Art. Yes, hello. Yes, this is David from Sacramento.
+Hello, Art.
+
+[03:18:40] Art Bell:  
+Yes, hello.
+
+[03:18:41] Caller 26 (David):  
+Yes, this is David from Sacramento.
 
 [03:18:42] Art Bell:  
 Yes, sir.

@@ -218,7 +218,13 @@ What in the world do you think it is down there? I mean, whatever it was motivat
 [00:09:12] Linda Moulton Howe:  
 Yeah, what has motivated me and the people who want to be down there is that if we could get some of the tissue and some of the grass and do some of the research that we've done on animals, we might see if there is a common denominator to what we found in other parts of the world to start off with. 
 
-And the second thing is, what are we dealing with? Because this creature that the family described is a distinct humanoid shape that appears to be able to walk on two feet, as she said that they look human to her, except three-toed, with the second and the fourth toe missing, so to speak. Spaces there, but that, whatever it is, it tends to go down onto the front arms also when it begins to move. Many people describe that, and then here is this creature that this man has described, and it reminds me of some of the reports going all the way back 20 some years ago when the vampire of Moca was a phenomena on the northwestern corner of Puerto Rico, clear to the far end from Canóvanas, where they also found the same kinds of animals: chickens, goats, cows, horses, and rabbits with puncture marks 25 years ago, but I don't recall. And if anybody listening has any contrary files, I'd be happy to hear. All right, I don't remember any reports 25 years ago of this kind of creature.
+And the second thing is, what are we dealing with?
+
+[00:09:33] Art Bell:  
+Exactly.
+
+[00:09:33] Linda Moulton Howe:  
+Because this creature that the family described is a distinct humanoid shape that appears to be able to walk on two feet, as she said that they look human to her, except three-toed, with the second and the fourth toe missing, so to speak. Spaces there, but that, whatever it is, it tends to go down onto the front arms also when it begins to move. Many people describe that, and then here is this creature that this man has described, and it reminds me of some of the reports going all the way back 20 some years ago when the vampire of Moca was a phenomena on the northwestern corner of Puerto Rico, clear to the far end from Canóvanas, where they also found the same kinds of animals: chickens, goats, cows, horses, and rabbits with puncture marks 25 years ago, but I don't recall. And if anybody listening has any contrary files, I'd be happy to hear. All right, I don't remember any reports 25 years ago of this kind of creature.
 
 [00:10:42] Art Bell:  
 We're going to take your address here and phone number in a moment. But I'll say this, and I think I said it to you last week when you were in Puerto Rico. Eventually, one of these days, Linda, you keep going to these hotspots where things are happening, and you're going to come face to face with a pair of red eyes.
@@ -482,7 +488,13 @@ Yeah,
 And we could dissect it and find out about it.
 
 [00:22:34] Stan Johnson:  
-That's right. We don't. I don't believe that. Now you talk about all this other. I don't travel around too much because I cannot afford. I don't take money for a lot of stuff. I make about. I'll make about oh maybe $2,000 off my book I got out, but that'll be about it. I imagine because I go to seminars. I will get, if I may say so, a place that I'm going to be in June.
+That's right. We don't. I don't believe that. Now you talk about all this other. I don't travel around too much because I cannot afford. I don't take money for a lot of stuff. I make about. I'll make about oh maybe $2,000 off my book I got out,
+
+[00:22:50] Art Bell:  
+Uh-huh.
+
+[00:22:50] Stan Johnson:  
+but that'll be about it. I imagine because I go to seminars. I will get, if I may say so, a place that I'm going to be in June.
 
 [00:23:02] Art Bell:  
 Oh, you're welcome to, sure.

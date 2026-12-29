@@ -2481,10 +2481,10 @@ Well, there are a lot of baby boomers.
 Yeah, but Dannion, they're part of the middle class. When I say middle class, I mean economic middle class. There are many more in this nation that are in the middle economically and socially than are on the fringes. That is to say, steeped in poverty, or on the other end, stinking rich.
 
 [03:22:20] Dannion Brinkley:  
-Yeah, it was only 1%, the stinking rich.
+Yeah, it was only 1%, the stinking rich, but-
 
 [03:22:22] Art Bell:  
-But yeah.
+Yeah.
 
 [03:22:22] Dannion Brinkley:  
 Okay, I would go along with that. Well, I say this because this is the group of people I remember. I know who Clarabell the Clown is. I saw Elvis on Ed Sullivan and the Beatles, and I know what we think about because I'm one of us, and I deal with the same things that we deal with. Each of us, and yet through life experience, I have you know some experiences that gives me sometimes an advantage, sometimes a disadvantage. And my often my publishers always tell me, Dannion, stop saying that. Don't put you and categorize your books, but and what you talk about. But I don't listen to them either. I can talk to us, and that's who I'm interested in because we are 81 million strong. We are able to vote. We're able to make qualified decisions, and we're in a place that the quality of healthcare of the people that we most love, like all my books are dedicated to baby boomers, to those of us as we face our own mortality, we must help those who we love and who have loved us face theirs.

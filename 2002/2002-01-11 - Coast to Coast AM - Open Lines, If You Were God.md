@@ -228,16 +228,34 @@ But the question is moot.
 Well then, you shouldn't attempt to answer it.
 
 [00:25:46] Caller 5 (Denise):  
-There's no question to answer because God is already perfect.
+There's no question to answer because God
+
+[00:25:48] Art Bell:  
+Well, sure there is.
+
+[00:25:49] Caller 5 (Denise):  
+Is already perfect.
 
 [00:25:50] Art Bell:  
-I know, but people have free will.
+I know,
+
+[00:25:51] Caller 5 (Denise):  
+Yes?
+
+[00:25:51] Art Bell:  
+But people have free will.
 
 [00:25:53] Caller 5 (Denise):  
 That's right.
 
 [00:25:54] Art Bell:  
-And part of that free will would be an attempt to answer this question and to live within the even the spirit, the most remote spirit of the question. You have to try and answer it.
+And part of that free will
+
+[00:25:54] Caller 5 (Denise):  
+People have free will.
+
+[00:25:55] Art Bell:  
+Would be an attempt to answer this question and to live within the even the spirit, the most remote spirit of the question. You have to try and answer it.
 
 [00:26:03] Caller 5 (Denise):  
 Oh, but that's what drove me to call the spirit because the spirit is with us. It's not with God. God's already perfect.

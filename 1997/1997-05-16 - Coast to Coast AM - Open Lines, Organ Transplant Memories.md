@@ -346,10 +346,10 @@ And that would be,
 And that would be, well, thanks to New York Magazine, a lot more unsuspecting Americans now know that the polio vaccines grown on the kidney tissues of monkeys have been contaminated with viruses, and the federal government public health agencies have known this all along and have covered it up.
 
 [00:32:02] Art Bell:  
-All right, I appreciate the call, sir, and I know exactly what you're speaking about. However, I think that there's a big difference because I don't think they knew that from the beginning. Now, from the point, and we have no way of knowing when they realized that in doing that they would contaminate vaccines with things that would be passed from animals to humans. From the point they really knew, then you could talk about a cover-up. But look, it's not in the same category as the Tuskegee experiment, and the difference is premeditation. In Tuskegee, there was premeditation, not to treat 400 black men who we knew to have syphilis, see what would happen. Now, my question was: 50 years from now, from today, what do you imagine a president, if by then we still have one, will be apologizing for? In other words, it's another way of saying, what do you think we're doing today? First-time caller line, you're on the air.
+All right, I appreciate the call, sir, and I know exactly what you're speaking about. However, I think that there's a big difference because I don't think they knew that from the beginning. Now, from the point, and we have no way of knowing when they realized that in doing that they would contaminate vaccines with things that would be passed from animals to humans. From the point they really knew, then you could talk about a cover-up. But look, it's not in the same category as the Tuskegee experiment, and the difference is premeditation. In Tuskegee, there was premeditation, not to treat 400 black men who we knew to have syphilis, see what would happen. Now, my question was: 50 years from now, from today, what do you imagine a president, if by then we still have one, will be apologizing for? In other words, it's another way of saying, what do you think we're doing today? First-time caller line, you're on the air. Hi.
 
 [00:33:22] Caller 6 (Wes):  
-Hi. Hi, Art.
+Hi, Art.
 
 [00:33:23] Art Bell:  
 Hello.
@@ -882,10 +882,10 @@ Yes, I think it is logical. And so then the question is: Is it morally, morally,
 That's where the hard part comes in.
 
 [01:04:42] Art Bell:  
-That's exactly right. Thank you. That's where the hard part comes in. If that is the case, and this evidence would tend to lean in that direction, then is it morally proper? I think my answer would still be yes. And I'll give you my logic. Even though it might be a little god-like to be doing it. Let's think about it for a second. What is wrong with somebody giving the gift of life, even if it means they're giving some portion of themselves, their real selves? You know, we all imagine our bodies to be as nothing once we're dead, and I believe that's true. I think it's true. Anyway, even if some of what we are lingers in our organs, our cells, our DNA, our very being, and is transferred, you are giving the gift of yourself after you have died. I don't know. I This really does require some fairly serious thought. Maybe, maybe I'm wrong. Maybe there should be a moral objection to doing that. It depends on exactly what the nature of the soul really is, doesn't it? First-time caller line, you're on the air.
+That's exactly right. Thank you. That's where the hard part comes in. If that is the case, and this evidence would tend to lean in that direction, then is it morally proper? I think my answer would still be yes. And I'll give you my logic. Even though it might be a little god-like to be doing it. Let's think about it for a second. What is wrong with somebody giving the gift of life, even if it means they're giving some portion of themselves, their real selves? You know, we all imagine our bodies to be as nothing once we're dead, and I believe that's true. I think it's true. Anyway, even if some of what we are lingers in our organs, our cells, our DNA, our very being, and is transferred, you are giving the gift of yourself after you have died. I don't know. I This really does require some fairly serious thought. Maybe, maybe I'm wrong. Maybe there should be a moral objection to doing that. It depends on exactly what the nature of the soul really is, doesn't it? First-time caller line, you're on the air. Hi.
 
 [01:06:17] Caller 12 (Barbara):  
-Hi. Hi. This is Barbara from Hammett.
+Hi. This is Barbara from Hammett.
 
 [01:06:20] Art Bell:  
 Hi, Barbara.
@@ -1485,7 +1485,7 @@ Yep, you're on the air.
 Okay.
 
 [01:30:51] Caller 19:  
-On the air, I've been able to listen to you. I hadn't been able to listen to you during throughout the entire flood because we've got
+You're on the air. I've been able to listen to you. I hadn't been able to listen to you during throughout the entire flood because we've got
 
 [01:30:57] Art Bell:  
 I understand
@@ -2747,10 +2747,10 @@ Oh yes.
 You know, there's this really. I don't know. People have this really weird attitude. They, and it's my opinion that the government doesn't make the nation. The people make the nation.
 
 [02:31:59] Art Bell:  
-So I agree with you. Thank you, and it accounts for why it's one of the reasons that I have ceased to generally talk about things political. I mean, I will do it occasionally if there's a specific, real reason to do it, but you know what? Most of what's being done in Washington right now is irrelevant to our lives, and I really mean that. I have come to believe that who is president is more or less irrelevant. They are arguing about things that are utterly irrelevant to us, mostly for the sake of arguing. I really have come to that personal conclusion, and I am not going to devote hours and hours of arguing about things that don't make a damn bit of difference one way or the other. And if that is what you want to hear, then you can hear it up and down the dial, all across America, because talk radio seems devoted to the holy grail of discussion of things like Newt Gingrich’s fine, or whatever else happens to be going on in Washington. It's utterly without redeeming value. And if it should acquire some, I will again talk about it. West of the Rockies, you're on the air.
+So I agree with you. Thank you, and it accounts for why it's one of the reasons that I have ceased to generally talk about things political. I mean, I will do it occasionally if there's a specific, real reason to do it, but you know what? Most of what's being done in Washington right now is irrelevant to our lives, and I really mean that. I have come to believe that who is president is more or less irrelevant. They are arguing about things that are utterly irrelevant to us, mostly for the sake of arguing. I really have come to that personal conclusion, and I am not going to devote hours and hours of arguing about things that don't make a damn bit of difference one way or the other. And if that is what you want to hear, then you can hear it up and down the dial, all across America, because talk radio seems devoted to the holy grail of discussion of things like Newt Gingrich’s fine, or whatever else happens to be going on in Washington. It's utterly without redeeming value. And if it should acquire some, I will again talk about it. West of the Rockies, you're on the air. Hi.
 
 [02:33:26] Caller 31 (Margie):  
-Hi. Hi. This is Margie in California.
+Hi. This is Margie in California.
 
 [02:33:29] Art Bell:  
 Hi, Margie.

@@ -1169,7 +1169,13 @@ Are there more here, though, arguably than elsewhere?
 That's a good question. I'm in Nevada, and this is all I'm exposed to, so I can't say. I just don't know.
 
 [01:22:47] Art Bell:  
-All right, east of the Rockies, you're on the air with Glenn Campbell. Hello. Yes. Yes. Turn your radio off and tell us where you're calling from, please.
+All right, east of the Rockies, you're on the air with Glenn Campbell. Hello.
+
+[01:22:51] Caller 7 (Mike):  
+Yes.
+
+[01:22:52] Art Bell:  
+Yes. Turn your radio off and tell us where you're calling from, please.
 
 [01:22:56] Caller 7 (Mike):  
 Okay. My name is Mike, and I'm calling from Lexington, Kentucky.
@@ -1491,7 +1497,13 @@ Hey, hello, Art.
 Hello.
 
 [01:39:48] Caller 15 (the Professor):  
-Hello, Glenn. Hi. Hey, I can barely hear you fellows, but -
+Hello, Glenn.
+
+[01:39:49] Glenn Campbell:  
+Hi.
+
+[01:39:50] Caller 15 (the Professor):  
+Hey, I can barely hear you fellows, but -
 
 [01:39:52] Art Bell:  
 Okay, where are you?

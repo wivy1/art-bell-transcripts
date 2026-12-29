@@ -836,7 +836,7 @@ To '47.
 Now we cannot, we cannot prove that the film was exposed and processed in '47, but we can establish within certain parameters that the film was exposed and processed while it was still quite fresh.
 
 [00:48:16] Art Bell:  
-Well, [unclear: if this news or would have had to have been], you said, within a few years.
+Well, if this news i- or would have had to have been, you said, within the- a few years.
 
 [00:48:21] Bob Shell:  
 Right.
@@ -1496,7 +1496,7 @@ Hello.
 Where are you calling from?
 
 [01:29:12] Caller 8:  
-[unclear: Wai,] San Antonio.
+WOAI, San Antonio.
 
 [01:29:14] Art Bell:  
 San Antonio. All right.
@@ -2556,10 +2556,10 @@ And he, he was- he had his people and he was trying to make sure that everyone k
 All right.
 
 [02:35:33] Lee Carle:  
-The
+He had his people and he was trying to make sure that everyone knew exactly what was happ-
 
 [02:35:38] Roy Schneider (recording):  
-[unclear: president reads.] The Honorable William J. Clinton, President of the United States, the White House. Dear Mr. President, following the conversation with your director of FEMA, Mr. James Lee Witt, and having received the most recent weather report at 11:00 a.m. Tuesday, September 4th, I am sending this letter in support of immediate response of an emergency declaration if Hurricane Luis hits the United States Virgin Islands. The force of the hurricane winds is more than 140 miles per hour. The tropical-storm-force winds extend outward 200 miles, which suggests a heavy blow to the island if it continues on the same course.
+The president reads. The Honorable William J. Clinton, President of the United States, the White House. Dear Mr. President, following the conversation with your director of FEMA, Mr. James Lee Witt, and having received the most recent weather report at 11:00 a.m. Tuesday, September 4th, I am sending this letter in support of immediate response of an emergency declaration if Hurricane Luis hits the United States Virgin Islands. The force of the hurricane winds is more than 140 miles per hour. The tropical-storm-force winds extend outward 200 miles, which suggests a heavy blow to the island if it continues on the same course.
 
 The Director of FEMA has assured me that the Mobile Emergency Response Team is on the alert, and he is preparing his agency for expedient assistance to the territory. All agencies of all government, including our National Guard, [unclear: is preparedness] and carrying out their functions as per our emergency plan, waiting the arrival of the storm. On behalf of all of the people of the Virgin Islands, I wish to thank you in advance for your expeditious declaration [unclear] emergency, with the appropriate assistance would be needed. Roy Schneider, Governor of the Virgin Islands.
 

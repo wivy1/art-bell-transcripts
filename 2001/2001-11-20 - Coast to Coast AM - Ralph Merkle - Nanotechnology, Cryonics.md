@@ -739,7 +739,7 @@ Well,
 She was a fine one.
 
 [00:44:00] Ralph Merkle:  
-Kept in proportion.
+Everything was kept in proportion.
 
 [00:44:02] Art Bell:  
 Yeah, in proportion. That's right. That's really not nanotechnology, of course, but it is. I don't know. It suggests smallness.
@@ -1474,7 +1474,13 @@ Dr. Ralph Merkle is my guest, and whoa, the things you find out as an interview 
 Yes.
 
 [01:40:57] Art Bell:  
-You are. Absolutely. I'm really fascinated with the decision with regard to cryonics. Did you discuss it? Obviously, you must have with your wife.
+You are.
+
+[01:40:57] Ralph Merkle:  
+Absolutely.
+
+[01:40:58] Art Bell:  
+I'm really fascinated with the decision with regard to cryonics. Did you discuss it? Obviously, you must have with your wife.
 
 [01:41:06] Ralph Merkle:  
 No, no, no, definitely. I discussed it with my wife. We both signed up.
@@ -1957,7 +1963,13 @@ You know they're going to recycle more.
 Well, I hope they'll change their behavior. I hope they'll be a little bit more careful about committing those crimes. They'll think twice. And also, I think there's something we've lost. One of the things that I feel I've lost. I have a hard time understanding one area, and I like to pick a few others. We've lost the Renaissance man. We've lost the idea of a person who can study all the different arts and all the different sciences, and can write a play, and do research, and understand the human body. We don't have that concept because we don't have it because life is too short. We just don't have time to learn all about the all the different fields and all the different things that people can do.
 
 [02:11:54] Caller 10:  
-But with replicators and no hunger and no poverty, and a greatly extended life. Health cures coming down the line. You know, even I think even the death penalty is a problem that we should address today. You know, when you're sanctioning death penalty, you're saying it doesn't matter. This person might have 100,000 years of life available to them in 10 years.
+But with replicators and no hunger and no poverty, and a greatly extended life. Mental health,
+
+[02:12:01] Ralph Merkle:  
+It sounds pretty good to me.
+
+[02:12:02] Caller 10:  
+Cures coming down the line. You know, even I think even the death penalty is a problem that we should address today. You know, when you're sanctioning death penalty, you're saying it doesn't matter. This person might have 100,000 years of life available to them in 10 years.
 
 [02:12:24] Art Bell:  
 No, you're saying we don't care. We want them to die now. I don't care whether they have a year or a hundred thousand.
@@ -2167,16 +2179,22 @@ You don't think you're overly optimistic? I mean, 70 or 80%. That's really high 
 Well, basically, this is one of the things where it's either going to work because the information has been preserved, or there is some fatal flaw in the whole scheme. And what might the fatal flaw be? Well, if you have a technology that can reverse molecular and cellular damage, you can reverse a whole lot of damage. And we now have suspension technologies. We have this new vitrification capability, which eliminates the ice damage. So it looks as though we are preserving the structures that encode your memory, the synapses, the neurons. It looks like those are being preserved, as far as we can tell, and so it looks pretty plausible, at least as far as I can tell.
 
 [02:28:36] Art Bell:  
-Wow. East of the Rockies, you're on the air with Dr. Ralph Merkle. Hello, Merkle.
+Wow. East of the Rockies, you're on the air with Dr. Ralph Merkle. Hello, Merkle. Hello.
 
 [02:28:41] Caller 16:  
 Hello.
 
 [02:28:42] Art Bell:  
-Hello. Hello. Hey, how you doing? Okay, sir, where are you?
+Hello. Yes.
+
+[02:28:43] Caller 16:  
+Hey, how you doing?
+
+[02:28:43] Art Bell:  
+Okay, sir, where are you?
 
 [02:28:44] Caller 16:  
-I'm fine. I'm calling from Reddell Beach, South Carolina. I am. It's a it's just amazing to me that this is all hypothetical. I mean, how in the I've seen someone. I've seen the documentaries. I've seen the newspaper reports. I've seen on TV how they took a monkey's head off his body and put it on another monkey's body and changed it all around. But the monkey's eyes were rolling the back of his head. His tongue was wagging out. He looked like he was in a coma. I mean, giving a doctor the rights to your life insurance and then you'll probably have to give him the rights to your bank accounts, to everything you own, so that he can hold it for you when you come back thousands and thousands of years into the future.
+I'm fine. I'm calling from Myrtle Beach, South Carolina. I am. It's a it's just amazing to me that this is all hypothetical. I mean, how in the I've seen someone. I've seen the documentaries. I've seen the newspaper reports. I've seen on TV how they took a monkey's head off his body and put it on another monkey's body and changed it all around. But the monkey's eyes were rolling the back of his head. His tongue was wagging out. He looked like he was in a coma. I mean, giving a doctor the rights to your life insurance and then you'll probably have to give him the rights to your bank accounts, to everything you own, so that he can hold it for you when you come back thousands and thousands of years into the future.
 
 [02:29:26] Art Bell:  
 Not that far.

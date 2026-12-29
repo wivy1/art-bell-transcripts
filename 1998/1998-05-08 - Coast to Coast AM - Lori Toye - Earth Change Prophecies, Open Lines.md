@@ -2015,13 +2015,13 @@ You got it. Yeah. Well, Sumner County is the number one producing wheat county i
 I remember the news stories.
 
 [02:41:07] Caller 16:  
-We got wiped out.
+Early April. We thought it was wiped out.
 
 [02:41:08] Art Bell:  
 I remember the news stories about it. Yeah.
 
 [02:41:10] Caller 16:  
-Would you believe a lot of the farms around here made 90 to 100 bushels per acre, interesting, non-irrigated, and the soybean crop was a record. The corn crop was a record. We had grain stacked up around the elevators like you wouldn't believe. There was simply no place to put it. So while you're hearing all these people telling you, "Oh, get it on the soybean thing," you know, like that, we're setting ourselves up to have another year just like last year. I mean, it's just been beautiful weather conditions, and the wheat just looks fantastic. It's just beginning to head out here now. So it's strange that you know, in all the years they've been planting wheat in Kansas, nobody had ever heard of 100 bushel per acre before, and a lot of people got it last year.
+Yeah. Would you believe a lot of the farms around here made 90 to 100 bushels per acre, interesting, non-irrigated, and the soybean crop was a record. The corn crop was a record. We had grain stacked up around the elevators like you wouldn't believe. There was simply no place to put it. So while you're hearing all these people telling you, "Oh, get it on the soybean thing," you know, like that, we're setting ourselves up to have another year just like last year. I mean, it's just been beautiful weather conditions, and the wheat just looks fantastic. It's just beginning to head out here now. So it's strange that you know, in all the years they've been planting wheat in Kansas, nobody had ever heard of 100 bushel per acre before, and a lot of people got it last year.
 
 [02:41:53] Art Bell:  
 Well, I am not surprised.
@@ -2171,7 +2171,13 @@ Bye.
 All right. I two weeks of kissing. The average person kisses for two weeks of their life. Now that is a very, very interesting, albeit totally useless statistic. Two weeks of kissing. East of the Rockies, you're on the air. Hello.
 
 [02:55:26] Caller 19 (Roy):  
-Hi, Art. Hi. Hi. This is Roy in Schaumburg, Illinois, near Chicago.
+Hi, Art.
+
+[02:55:27] Art Bell:  
+Hi.
+
+[02:55:27] Caller 19 (Roy):  
+Hi. This is Roy in Schaumburg, Illinois, near Chicago.
 
 [02:55:30] Art Bell:  
 Okay.

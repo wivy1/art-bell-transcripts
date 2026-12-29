@@ -952,7 +952,19 @@ Is there any horrid little possibility that when you get back or try to get back
 Well, I hear that fear all the time, and some people say yes, that will happen. But I can only tell you this: I have done it countless times all my life. First of all, I've only done it controlled up until 6 years ago because I didn't know what it was. But before I knew what it was, I was doing it. But not one time have I had an experience where my body wasn't available. Okay,
 
 [01:19:41] Art Bell:  
-But right, so far so good. But I mean, there are cases of what we call possession. I've heard of that. Oh yes, I interviewed a Catholic priest. He assures me.
+But right, so far so good.
+
+[01:19:43] Albert Taylor:  
+Mm-hmm.
+
+[01:19:43] Art Bell:  
+But I mean, there are cases of what we call possession. I intervi-
+
+[01:19:47] Albert Taylor:  
+I've heard of that.
+
+[01:19:48] Art Bell:  
+Oh yes, I interviewed a Catholic priest. He assures me.
 
 [01:19:51] Albert Taylor:  
 Yeah, I listened to that show.

@@ -629,7 +629,19 @@ Okay.
 Very common.
 
 [00:48:35] Art Bell:  
-Well, you know, I've asked about this before, and other regressionists have said it's not that common, and you're telling me it is. Well, if it's very common, then it does explain this pool of souls. You know, we may be but a sand in the bucket of life that's available out there. And if there is this great non-locality, these you know these scientists are now talking about, and everything is connected to everything, then it would make absolute sense. And you would expect people like yourself, regressionists, to be running into non-human previous lives, right?
+Well, you know, I've asked about this before, and other regressionists have said it's not that common, and you're telling me it is. Well, if it's very common, then it does explain this pool of souls.
+
+[00:48:48] Bryan Jameison:  
+Sure.
+
+[00:48:48] Art Bell:  
+You know, we may be but a sand in the bucket of life that's available out there.
+
+[00:48:54] Bryan Jameison:  
+Oh yeah.
+
+[00:48:54] Art Bell:  
+And if there is this great non-locality, these you know these scientists are now talking about, and everything is connected to everything, then it would make absolute sense. And you would expect people like yourself, regressionists, to be running into non-human previous lives, right?
 
 [00:49:12] Bryan Jameison:  
 Yeah.

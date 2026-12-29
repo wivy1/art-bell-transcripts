@@ -737,7 +737,13 @@ I was in a store the other day, and I talked to a fellow who worked for U.S. Spa
 Well, well, sure. I mean, to the extent that I that anybody can know about it, I know what size objects they're monitoring, at least down to what size. Yes, it's like the size of a golf ball, typically.
 
 [01:11:47] Art Bell:  
-There were a number of objects that this fellow was monitoring, and one of them was very large, like larger than 99 square meters. It was pretty big. And he made some inquiries about it and got immediate attention, Seth, and was told not to ask about that anymore. So, one could presume there's - I don't know - maybe U.S. government or Russian or who knows what kind of objects that are up there that we don't want categorized. We don't want noticed at all.
+There were a number of objects that this fellow was monitoring, and one of them was very large, like larger than 99 square meters. It was pretty big. And he made some inquiries about it and got immediate attention, Seth, and was told not to ask about that anymore.
+
+[01:12:08] Seth Shostak:  
+Mm-hmm.
+
+[01:12:08] Art Bell:  
+So, one could presume there's - I don't know - maybe U.S. government or Russian or who knows what kind of objects that are up there that we don't want categorized. We don't want noticed at all.
 
 [01:12:24] Seth Shostak:  
 Yes, well, that's for sure. But of course, that's understandable. The military, and all you have to do is talk to anybody in the Air Force about this, and they'll tell you. Yeah, they'll tell you.

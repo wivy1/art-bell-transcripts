@@ -797,7 +797,7 @@ Now that's, you know, we're up to the edge of space there.
 Well, we're looking at a volcano that is. It would be the biggest volcano that has ever erupted since Toba.
 
 [01:23:45] Art Bell:  
-I'm just trying to think, though, if you blew lava up to 150,000 feet, you'd reach super cold temperatures. You'd get rocks.
+I'm just trying to think, though, if you blew lava up to 150,000 feet, you'd reach super cold temperatures. You'd get rocks, and they-
 
 [01:23:53] Robert Felix:  
 Rocks would be falling from the sky.
@@ -1226,7 +1226,13 @@ Well, when they hear covered with a half mile of ice, this has meaning to them.
 It was. It was covered by more than a half a mile of ice. The ice extended as far south as Olympia, but 150 miles south of Olympia, and scientists know this from the plants that were growing in the area. 150 miles south of Olympia, it was only about 7 degrees colder than it is right now.
 
 [01:54:04] Art Bell:  
-But this is still cold comfort for those in Seattle and the other areas you mentioned. A large number of my listeners.
+But this is still cold comfort for those in Seattle and the other areas you mentioned. A
+
+[01:54:08] Robert Felix:  
+Yes.
+
+[01:54:08] Art Bell:  
+large number of my listeners.
 
 [01:54:10] Robert Felix:  
 Yes. Yeah. And well, almost all of Canada was covered by 1 to 2 miles of ice.
@@ -1343,10 +1349,10 @@ Temperatures in, for instance, in Tennessee and Alabama, temperatures in many of
 All right.
 
 [02:02:31] Robert Felix:  
-But we're not hearing about it. Right.
+But we're not hearing about it.
 
 [02:02:32] Art Bell:  
-All right. Here's one we did just recently hear about, and maybe you'd like to comment on it. And I'm sorry I don't remember the scientific institution that made the discovery, but the story was basically that the you know the horrid dust bowl that time in the United States where the middle part of the country turned into an unlivable, almost surface of Mars. Right.
+Right. All right. Here's one we did just recently hear about, and maybe you'd like to comment on it. And I'm sorry I don't remember the scientific institution that made the discovery, but the story was basically that the you know the horrid dust bowl that time in the United States where the middle part of the country turned into an unlivable, almost surface of Mars. Right.
 
 [02:03:00] Robert Felix:  
 Yes.

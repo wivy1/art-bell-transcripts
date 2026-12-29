@@ -1912,8 +1912,11 @@ Well, in other words, we know what the payload capacity of the Delta is, all rig
 [02:44:23] Art Bell:  
 I see. All right.
 
+[02:44:24] Richard C. Hoagland:  
+One lander-
+
 [02:44:25] Caller 7:  
-Second question: Then the point is, the two important points to me seems to be a. Why was that 36-hour delay in relating that course correction? And b. Why was there so much fuel in the first place?
+All right, second question: Then the point is, the two important points to me seems to be a. Why was that 36-hour delay in relating that course correction? And b. Why was there so much fuel in the first place?
 
 [02:44:37] Art Bell:  
 Well, that that was three questions then altogether. We've already asked the question about why so much fuel in the first place, and there is not a good answer right now to that. Right, Richard.

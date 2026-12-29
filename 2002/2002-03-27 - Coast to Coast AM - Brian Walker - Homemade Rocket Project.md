@@ -185,10 +185,10 @@ Well, when it almost hit us coming across the highway, this is the strange part.
 All right, now pause, take a deep breath, and try and tell me again how big this object was.
 
 [00:34:47] Caller 4 (Steve):  
-Judging by the spacing of the lights, there was about 30 feet between the lights, and the object itself wasn't much bigger than its light spread. It was very thin. It made absolutely no noise. I'm an aircraft mechanic.
+Judging by the spacing of the lights, there was about 30 feet between the lights, and the object itself wasn't much bigger than its light spread. It was very thin. It made absolutely no noise. I'm an aircraft mechanic. Well, I used to be.
 
 [00:35:04] Art Bell:  
-Sir, I have seen almost exactly what you are describing. Flew right over my head.
+I, sir, I have seen almost exactly what you are describing. Flew right over my head.
 
 [00:35:10] Caller 4 (Steve):  
 Well, this thing almost. I had to hit the brakes so it wouldn't. I wouldn't hit it with my truck. It made a ten foot over the freeway pass as it was turning back towards the field it came from. At which point, I slammed on the brakes, pulled off the side of the road. I know it was at milepost 178 because I happen to park right next to it. And me, my friend.
@@ -233,7 +233,7 @@ I know the sound of engines. There was nothing. I mean nothing, and I was close 
 I had the same experience, sir. Came straight over my head, and it was the weirdest thing.
 
 [00:36:53] Caller 4 (Steve):  
-And at which point, was searching this. We watched it for a good 10 minutes. Yeah. And then it took when after went straight up, it flew, and it was moving pretty quick, and then stopped, started heading back towards right at my van. At which point, my friend and I were just standing there looking.
+And at which point, was searching this. We watched it for a good 10 minutes. Yeah. And then it took when after went straight up, it flew, and it was moving pretty quick, and then stopped, started heading back towards right at my van. At which point, my friend and I were just standing there looking at the thing.
 
 [00:37:12] Art Bell:  
 Maybe at that point, it had noticed you were there as witnesses.
@@ -1535,13 +1535,13 @@ And of course, the first two times I went there, we she could understand almost 
 Now you live at the Rocket Ranch.
 
 [01:52:40] Brian Walker:  
-I live at
+I live at the Rocket Ranch.
 
 [01:52:41] Art Bell:  
-The Rocket, so called, right?
+So called, right?
 
 [01:52:42] Brian Walker:  
-The Rocket Compound.
+Formerly the Rocket Compound.
 
 [01:52:43] Art Bell:  
 Yeah, Rocket Compound. All right. So since you've got a wife and a child soon to be at the Rocket Compound, somehow I don't picture your Rocket Compound as domestic.

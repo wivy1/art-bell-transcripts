@@ -1946,10 +1946,10 @@ All right, this one was recorded in that same train station. In fact, I think it
 Oh.
 
 [01:43:48] Brendan Cook:  
-And it keeps appearing, and this another child's voice comes in and says, "Was you scared? Not scared, but scared."
+And it keeps appearing, and this another child's voice comes in and says, "Was you skiered? Not scared, but skiered."
 
 [01:43:56] Art Bell:  
-Was you scared? All right, let's see. Yep, I hear it clearly. I hear it too clearly. Was you scared? Skiered. All right, we've got one last, and then I want to go to the phone lines. What is the last one? 30.
+Was you skiered? All right, let's see. Yep, I hear it clearly. I hear it too clearly. Was you scared? Skiered. All right, we've got one last, and then I want to go to the phone lines. What is the last one? 30.
 
 [01:44:17] Barbara McBeath:  
 This one was recorded outside of the mausoleum, and it sounds to me like two different voices greeting each other, saying hi.

@@ -1355,10 +1355,10 @@ That's it, yeah.
 And I guess if you if I were to say describe to people what the Gates of Hell is all about, obviously it's available. Oh, you have some kind of special going on too, don't you?
 
 [01:19:54] Kathleen Keating:  
-It's an Art Bell special,
+It's an Art Bell special, of course.
 
 [01:19:55] Art Bell:  
-Of course. Yeah.
+It's an Art Bell special. Yeah.
 
 [01:19:57] Kathleen Keating:  
 Yeah. If you call 1-866-308-6235, they've got both the Final Warning and the Gates of Hell at a remarkable price. I think it's even they've reduced it since the price I told you in my fax to you.
@@ -1484,7 +1484,13 @@ No.
 So I think the timing stinks for him right now. But he's getting strong.
 
 [01:25:25] Art Bell:  
-You know, I hadn't thought about that. Yeah. The whole turban thing. It just
+You know, I hadn't thought about that.
+
+[01:25:27] Kathleen Keating:  
+Yeah.
+
+[01:25:27] Art Bell:  
+The whole turban thing. It just
 
 [01:25:29] Kathleen Keating:  
 It's a blessing in disguise.
@@ -1778,7 +1784,13 @@ A song I might suggest you listen to that really applies right now is a song by 
 The Prophet’s Song. All right, I'll look into it, sir. Thank you very much. The Prophet’s Song. Yeah, somehow music has always had a very, very, very great deal of meaning for me, Kathleen, and so I make it apply to I guess what I'm thinking for any given moment. Wildcard line, you're on the air with Kathleen Keating. Hi.
 
 [01:39:09] Caller 13 (Marlena):  
-Hello. Hello. Yes, my name is Marlena.
+Hello?
+
+[01:39:10] Art Bell:  
+Hello.
+
+[01:39:11] Caller 13 (Marlena):  
+Yes, my name's Marlena.
 
 [01:39:12] Art Bell:  
 Marlena, hi.
@@ -2879,7 +2891,13 @@ Yeah, but this isn't Tommy Thompson land either. No, no. If you want to go ahead
 I don't have the exact specifics of a city, or what will exactly happen. I do have a general idea that it involves a nuclear device, and it could be New York City, but it could be any city. The way these people play the game.
 
 [02:25:34] Art Bell:  
-All right. Okay. Thank you. Right. Thank you. Take care. First-time caller line. You're on the air with Kathleen Keating.
+All right.
+
+[02:25:35] Caller 35 (Will):  
+Okay. Thank you.
+
+[02:25:36] Art Bell:  
+Right. Thank you. Take care. First-time caller line. You're on the air with Kathleen Keating.
 
 [02:25:40] Caller 36:  
 Good morning.

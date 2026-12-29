@@ -2309,7 +2309,13 @@ Right, yeah. Like he, you know, originally talking about how the how things migh
 Yes.
 
 [03:01:06] Caller 11:  
-It turned out, but it was only documentation I had was Art Bell and Richard C. Hoagland at 3:30 in the morning. So I thought maybe the doctor might have something little that we could duplicate. That was curious.
+It turned out, but it was only documentation I had was Art Bell and Richard C. Hoagland at 3:30 in the morning.
+
+[03:01:13] Michio Kaku:  
+Mm-hmm.
+
+[03:01:14] Caller 11:  
+So I thought maybe the doctor might have something little that we could duplicate. That was curious.
 
 [03:01:20] Michio Kaku:  
 Yes, but what a high school kid could do for a science project is, for example, photograph antimatter. Now this is not as outrageous as it sounds. When I was in high school, I sent away for a little piece of sodium-22, which is slightly radioactive, and it emits antimatter by itself, anti-electrons or positrons. You put that in a cloud chamber, you know, a little chamber with that's cold on the bottom and wet on top with alcohol, and you put glass on top of it, and then you shine light in it, and you can actually see beams of antimatter coming out of sodium-22. Then I built a magnet to bend the antimatter to prove that it was positively charged. Everyone knows electrons are negatively charged, but I could prove that this was antimatter by going magnetic. So with relatively, you know, it only cost me 20 bucks to build this thing, and it got me to the National Science Fair, and it impressed the hell out of the judges. One of them was Edward Teller, and that's how I got to know Edward Teller through my science project because he instinctively knew what I was doing. I didn't have to explain to him what I was doing; he immediately knew what I was doing.

@@ -931,10 +931,10 @@ Well, that's not the news I've got.
 That's not what I heard either.
 
 [01:33:00] Art Bell:  
-In fact, let me read you what I've got.
+In fact, let me read you what I've got, all right?
 
 [01:33:01] Caller 4 (Bill):  
-All right. Sure.
+Sure.
 
 [01:33:02] Art Bell:  
 This is a brand new story from Reuters. Quote: The ozone hole over Antarctica is as severe as ever this year. New Zealand's Institute of Water and Atmospheric Research said Friday. Institute scientists at Scott Base on the frozen continent have reported readings of the ozone layer's thickness at close to record lows, and satellite data from NASA show the ozone hole covering 9.65 million square miles. The extent and severity of the 1997 ozone hole is about the same as in each of the past five years, about 60% less ozone than prior to 1980. End quote.
@@ -1506,7 +1506,13 @@ It's like they discourage you on even wanting to start a business.
 Oh yes. We listen. Thank you very much. We live in a very fragile civilization from a lot of points of view. Have you heard the figures on how many people in America today live from payday to payday, and how many people would go under very quickly if the economy turns sour and they lost their job within a very short time, indeed, they would lose their home, their car or cars if they have them, and just about everything else they have. In other words, they have no reserves. Americans are not saving. It's a very dangerous, very tenuous situation. As long as the economy remains basically sound, it should be okay. But any sort of downturn would produce dramatic, immediate results for a lot of people. West of the Rockies, you're on the air.
 
 [02:08:51] Caller 11 (Jimmy):  
-Yes, Art. Hello. Yes, this is Jimmy up in Cascade, Washington.
+Yes, Art.
+
+[02:08:51] Art Bell:  
+Hello.
+
+[02:08:52] Caller 11 (Jimmy):  
+Yes, this is Jimmy up in Tonasket, Washington.
 
 [02:08:54] Art Bell:  
 Yes, sir.
@@ -2013,13 +2019,19 @@ Oh, really? So you don't have the ability to alter my voice.
 Well. Yeah, I can alter voices given some notice. Not right now.
 
 [02:32:30] Caller 16:  
-Okay. Well, perhaps I should do that then.
+Okay. Well, perhaps I should do that then. Take care.
 
-[02:32:33] Art Bell:  
-Take care. Okay. All right. So that was somebody who's going to tell us something, no doubt relating to Officer X, and decided when I didn't alter his voice not to proceed. First-time caller line, you're on the air. Hello.
+[02:32:34] Art Bell:  
+Okay. All right. So that was somebody who's going to tell us something, no doubt relating to Officer X, and decided when I didn't alter his voice not to proceed. First-time caller line, you're on the air. Hello.
 
 [02:32:50] Caller 17:  
-Hello. Hello. Yes.
+Hello.
+
+[02:32:50] Art Bell:  
+Hello.
+
+[02:32:51] Caller 17:  
+Yes.
 
 [02:32:51] Art Bell:  
 Yes.

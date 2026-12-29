@@ -320,7 +320,13 @@ Yes, that's right. As inhabitants of a planet, we have certainly a vested intere
 We do. What do we know about the center of our Earth? I think we know more about Mars than we do what's down in the middle of the Earth. What is there, do you think? Is it molten? Is it an iron core? I've heard all kinds of theories of rotating iron cores and molten stuff. And what's down there anyway?
 
 [00:50:59] Tom Van Flandern:  
-Sorry, for Earth or for Mars? Earth, okay. In Earth, yes. As you go deeper and deeper, the weight of the layers above adds more and more pressure, so it's getting hotter and more packed, denser, get down through the mantle, which is what the layers above the core, you cross a boundary and you're in the core, which is molten, temperatures of millions of degrees, pressures unlike anything we experience here on the surface, and primarily iron. Although the density isn't right for pure iron, so it's mixed in with some uranium and very heavy stuff, and also some lighter stuff. Hydrogen, perhaps from water, has been proposed as one of the lighter ingredients in the core.
+Sorry, for Earth or for Mars? Earth, okay. In Earth, yes. As you go deeper and deeper, the weight of the layers above adds more and more pressure, so it's getting hotter and more packed, denser.
+
+[00:51:13] Art Bell:  
+Mm-hmm.
+
+[00:51:14] Tom Van Flandern:  
+And by the time you get down through the mantle, which is what the layers above the core, you cross a boundary and you're in the core, which is molten, temperatures of millions of degrees, pressures unlike anything we experience here on the surface, and primarily iron. Although the density isn't right for pure iron, so it's mixed in with some uranium and very heavy stuff, and also some lighter stuff. Hydrogen, perhaps from water, has been proposed as one of the lighter ingredients in the core.
 
 [00:51:51] Art Bell:  
 Okay, do we know this for sure, or is this the best guess?
@@ -1351,10 +1357,22 @@ All right. So there's your Answer, Kathy. Now my question before we go back to t
 Well, I am aware already of a set of circumstances that might offer some insight. Of course, if any phenomenon is going on constant but otherwise at random intervals, in a truly random phenomenon, you're going to get accidental clusterings here and there. But what's the phenomenon? Well, it turns out that we know that there are so many of these. We talked before about the large asteroids that are a threat to Earth, right? There may be 2,000 of those, a mile in diameter, or A kilometer in diameter or more. There may be millions of much smaller objects, the size of what happened at Tunguska in Siberia in 1903.
 
 [02:36:14] Art Bell:  
-That's not very comforting. Wait, millions of them?
+That's not very comforting.
 
-[02:36:18] Tom Van Flandern:  
-There may be millions of Earth-crossing orbit. When we get down to smaller objects, yet the kinds that that produced airbursts, it's estimated that once in the upper atmosphere there is an impact that explodes with the energy of the Hiroshima atomic bomb once a day. Just statistically, from the amount of debris we're running into. Of course, most of the time, as in the upper atmosphere, nothing ever gets to the surface, and we don't notice.
+[02:36:17] Tom Van Flandern:  
+1908.
+
+[02:36:19] Art Bell:  
+Millions of them?
+
+[02:36:20] Tom Van Flandern:  
+There may be millions of such objects in Earth-crossing orbit.
+
+[02:36:23] Art Bell:  
+Hmm.
+
+[02:36:24] Tom Van Flandern:  
+When we get down to smaller objects, yet the kinds that that produced airbursts, it's estimated that once in the upper atmosphere there is an impact that explodes with the energy of the Hiroshima atomic bomb once a day. Just statistically, from the amount of debris we're running into. Of course, most of the time, as in the upper atmosphere, nothing ever gets to the surface, and we don't notice.
 
 [02:36:53] Art Bell:  
 Right.
@@ -1491,7 +1509,13 @@ One.
 Where'd you start at?
 
 [02:46:17] Art Bell:  
-In Las Vegas. Uh huh. And I had one station. It's kind of like the Big Bang theory.
+In Las Vegas.
+
+[02:46:19] Caller 8 (Dale):  
+Uh huh.
+
+[02:46:20] Art Bell:  
+And I had one station. It's kind of like the Big Bang theory.
 
 [02:46:23] Caller 8 (Dale):  
 You said you're now in like 400 cities.

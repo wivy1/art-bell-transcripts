@@ -768,10 +768,16 @@ And so what you have is this structural that you have reinforced concrete, and t
 Right, but a lot of them also survived, and the reason for that is because they were blast windows. For what it's worth, out there, folks. All right, the F-16 pilot. Somebody supposedly, I guess Alex Jones supposedly interviewed a pilot who claimed that he shot down, or that he knew somebody. I'm sorry, he interviewed somebody who said he knew somebody who shot down, Flight 93. Is that correct?
 
 [01:47:06] Ben Chertoff:  
-That is, and you know, to Alex Jones's credit, he had a follow-up article on this, and he wasn't sure if this was true, but it got repeated all over the internet. The first time it appeared was on the Alex Jones show with this retired Army colonel who said that he had met the guy who shot down Flight 93. And then eventually it came out on `letsroll911.org` that they named the pilot and they named him as Major Rick Gibney. And Rick Gibney is actually Lieutenant Colonel Rick Gibney, and he
+That is, and you know, to Alex Jones's credit, he had a follow-up article on this, and he wasn't sure if this was true, but it got repeated all over the internet. The first time it appeared was on the Alex Jones show with this retired Army colonel who said that he had met the guy who shot down Flight 93. And then eventually it came out on `letsroll911.org` that they named the pilot and they named him as Major Rick Gibney. And Rick Gibney is actually Lieutenant Colonel Rick Gibney, and he is-
 
 [01:47:40] Art Bell:  
-Is not a major at all. Not a major, Colonel. Okay.
+Not, not a major at all.
+
+[01:47:41] Ben Chertoff:  
+Not a major, no.
+
+[01:47:41] Art Bell:  
+Lieutenant Colonel. Okay.
 
 [01:47:43] Ben Chertoff:  
 He flies out of North Dakota out of the 119th Air National Guard, and of course, you know what is a National Guard pilot from North Dakota doing out in Pennsylvania shooting down Flight 93? Well, the 119th maintains a detachment at Langley, and those jets that were launched and scrambled that day actually were flying from the 119th. But we went back to the 119th and talked to them, and talked to Lieutenant Gibney, and talked to their press people there, and went through their records. And it turns out, A, none of their planes got anywhere near Flight 93 because they were in a combat radius over combat air combat patrol rather over Washington.

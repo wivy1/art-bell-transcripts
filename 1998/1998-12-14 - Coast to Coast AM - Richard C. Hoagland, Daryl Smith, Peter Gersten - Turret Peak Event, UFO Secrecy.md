@@ -174,7 +174,13 @@ Yeah, that was on Sunday.
 That's right. Okay.
 
 [00:12:37] Daryl Smith:  
-And so the following day was that Monday, and so we basically headed up 17 on our way to Turret Peak to kind of like see if there was going to be anything there. We didn't know, weren't expecting anything in particular, but we were just curious. So we basically headed up there, and approximately we got to our final destination in the Turret Peak area at approximately 12 o'clock midnight. That was a. Turret Peak is approximately about 15, 16 miles of fairly bad off road off roading off of I-17.
+And so the following day was that Monday, and so we basically headed up 17 on our way to Turret Peak to kind of like see if there was going to be anything there. We didn't know, weren't expecting anything in particular, but we were just curious.
+
+[00:12:52] Art Bell:  
+Yes.
+
+[00:12:52] Daryl Smith:  
+So we basically headed up there, and approximately we got to our final destination in the Turret Peak area at approximately 12 o'clock midnight. That was a. Turret Peak is approximately about 15, 16 miles of fairly bad off road off roading off of I-17.
 
 [00:13:16] Art Bell:  
 Appropriate for a Humvee.

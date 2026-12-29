@@ -2432,7 +2432,13 @@ Oh, years ago.
 Well, that's it. I'm not coming up to Utah.
 
 [02:21:18] Caller 40:  
-Yeah. Well, you know that happens, and they were worried about that with the Olympics coming in 2002, and with all the odd liquor laws up here. But you can smoke in private clubs, which is what a bar has to be in order to serve alcohol. You have to be a member of that club.
+Yeah. Well, you know that happens, and they were worried about that with the Olympics coming in 2002, and with all the odd liquor laws up here.
+
+[02:21:26] Art Bell:  
+Mm-hmm.
+
+[02:21:27] Caller 40:  
+But you can smoke in private clubs, which is what a bar has to be in order to serve alcohol. You have to be a member of that club.
 
 [02:21:37] Art Bell:  
 Really?

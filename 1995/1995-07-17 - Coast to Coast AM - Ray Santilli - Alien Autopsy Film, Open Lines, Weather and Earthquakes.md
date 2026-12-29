@@ -888,10 +888,10 @@ But he didn't say any of the other uses of it besides, besides it's getting high
 Well, that's true. His only concern with regard to the referendum is on the use of drugs as drugs, not paper products or clothing or wood products or anything else.
 
 [01:06:21] Caller 13 (Jeff):  
-But you can use it. [unclear: The heat.]
+But you can use it. [unclear: The heat.] You can use-
 
 [01:06:23] Art Bell:  
-We all know, sir.
+We, we all know, sir.
 
 [01:06:24] Caller 13 (Jeff):  
 Okay. Well, that's all I wanted to say.
@@ -2840,7 +2840,7 @@ East of the Rockies, you're on the air with Ray Santilli in London. Hi.
 Morning, Mr. Bell. [unclear: Smart] from Oklahoma City.
 
 [02:38:39] Art Bell:  
-Oklahoma City, yes.
+Oklahoma City, yes, sir.
 
 [02:38:40] Caller 35:  
 The question I would have is, in one of the still frames, it appears that one of the examiners is wearing a latex glove. Were latex gloves around in that time period?

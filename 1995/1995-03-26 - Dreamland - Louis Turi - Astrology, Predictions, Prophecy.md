@@ -553,14 +553,14 @@ No, this doesn't work at all.
 [00:36:28] Art Bell:  
 All right. East of the Rockies, you're on the air with Dr. Turi. Hello.
 
-[00:36:35] Caller 3:  
+[00:36:33] Caller 3:  
 Hi, Art. This is [unclear: Mokey]. I live in Kenosha, Wisconsin.
 
 [00:36:35] Art Bell:  
 Yes, sir.
 
 [00:36:36] Caller 3:  
-LIP.
+WLIP.
 
 [00:36:36] Art Bell:  
 Yes, sir.

@@ -731,10 +731,10 @@ I worked with a guy. This well, now you know, telling you yourself, and the many
 They came to you?
 
 [01:54:02] Jim Sparks:  
-Yeah, yeah. As a matter of fact, I was speaking at a conference, and the individual who played a big part in that company came to me and talked to me. And so he was extremely interested in what I had to say and the experiences that I go went through and a lot of the details. And so worked closely with this guy for about right at six months. This was several years ago, and so now you like a person, me like a person. You notice I don't hold back on a lot of things that I experience. Right. But if someone that specifically says, "Promise me you won't." I don't care if you say what I'm saying now, and really, do I even talk about this? And I said, "Yeah, I agreed to do that." So, but that has happened that way,
+Yeah, yeah. As a matter of fact, I was speaking at a conference, and the individual who played a big part in that company came to me and talked to me. And so he was extremely interested in what I had to say and the experiences that I go went through and a lot of the details. And so worked closely with this guy for about right at six months. This was several years ago, and so now you like a person, me like a person. You notice I don't hold back on a lot of things that I experience. Right. But if someone that specifically says, "Promise me you won't." I don't care if you say what I'm saying now, and really, do I even talk about this? And I said, "Yeah, I agreed to do that." So, but that has happened that way, yeah.
 
 [01:54:58] Art Bell:  
-Yeah. Mm-hmm.
+Mm-hmm.
 
 [01:54:59] Jim Sparks:  
 Yeah.
@@ -809,7 +809,7 @@ And what? Oh, like when I would say something to family or friends, or if I woul
 Oh.
 
 [02:03:15] Jim Sparks:  
-Anything that I wasn't allowed to put pen to paper, pencil to paper. I wasn't supposed to talk about it, but see, I was stubborn and I was strong, and again, I fought them tooth and nail, and I put myself to a lot of torment with them because I just wasn't. Again, anything that they wanted, I was going to do the reverse. So probably why it took six years before I was allowed any sense of freedom with them was because you know I was that difficult with them in that six-year period. So after six years, right almost to the month, I was told, "Go ahead and write a book, write a book." And so I did, and that's where this all came about. So anyway, you know, we were kind of over there.
+Anything that I wasn't allowed to put pen to paper, pencil to paper. I wasn't supposed to talk about it, but see, I was stubborn and I was strong, and again, I fought them tooth and nail, and I put myself to a lot of torment with them because I just wasn't. Again, anything that they wanted, I was going to do the reverse. So probably why it took six years before I was allowed any sense of freedom with them was because you know I was that difficult with them in that six-year period. So after six years, right almost to the month, I was told, "Go ahead and write a book, write a book." And so I did, and that's where this all came about. So anyway, you know, we were kind of over there a little while ago.
 
 [02:04:00] Art Bell:  
 Yeah, wait a minute, hold it right there. Let's plug your book. We really need to do that. It's called "The Keepers," An Alien Message for the Human Race. Very simple. The Keepers is the title. So go to Amazon and grab it. All the people who have fast blasted me, many since the last program, have absolutely loved the book, Jim.

@@ -2203,10 +2203,16 @@ Hey, Art, this is Scott from Kirkland, Washington.
 Yes, sir. Oh, hi, Scott, Washington.
 
 [01:20:11] Caller 16 (Scott):  
-Yeah, not only from Kirkland, I've only been over on my side of the mountains for a little while, but born and bred in Yakima, and a graduate of Central Washington University. Cool. Been spent a lot of time in Ellensburg.
+Yeah, not only from Kirkland, I've only been over on my side of the mountains for a little while, but born and bred in Yakima, and a graduate of Central Washington University.
+
+[01:20:19] Mel Waters:  
+Cool!
+
+[01:20:20] Caller 16 (Scott):  
+Been- spent a lot of time in Ellensburg.
 
 [01:20:22] Mel Waters:  
-Yeah.
+Yes.
 
 [01:20:23] Caller 16 (Scott):  
 In fact, I sat around with one of my old professors, who is one of these guys who has been living in the area for, oh God, forever. And he actually had told me rumors one morning over coffee, sitting in a, sitting down in a little one of the little restaurants about a great big hole that nobody knew the bottom of.
@@ -2698,7 +2704,16 @@ All right, I understand. All right, East of the Rockies, you are on the air with
 Will, WTDY, Madison, Wisconsin.
 
 [01:43:23] Art Bell:  
-Yes, hello, fellas. Hi. Hi.
+Yes, Will.
+
+[01:43:23] Caller 23 (Will):  
+Hello, fellas.
+
+[01:43:25] Art Bell:  
+Hi.
+
+[01:43:25] Mel Waters:  
+Hi.
 
 [01:43:26] Caller 23 (Will):  
 Allegedly Zionists, allegedly anti-religion Zionists, with billions of U.S. dollar profits... What does this have to do with... makers in currency future derivatives markets?

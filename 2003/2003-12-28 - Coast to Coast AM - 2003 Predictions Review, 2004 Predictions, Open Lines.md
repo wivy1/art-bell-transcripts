@@ -34,7 +34,13 @@ What do you think is going to happen?
 I think that they're going to finally find that the face and Cydonia on Mars is just rocks and shadows. But our friend Mister Hoagland is still going to claim that they're covering it up.
 
 [00:07:22] Art Bell:  
-Ha! Well, if he gets what he wants, which is a picture from this new mission, assuming it succeeds at all, and that's quite an assumption. Then surely we will find out. But you know, I'm kind of with you on this. In other words, if I look at it and I say, "Sorry, Richard, Catbox," he's going to say, "Oh no, but look at the lines up north and this stuff down on the southern face here." And you have to remember the way the mission was; it was taken from this angle, and we need it from this angle instead. And they deliberately left that angle out. I know, I know, I know. But you know what? A lot, a number of things on Richard's behalf. A number of the things that the guy has predicted about Mars and about the planets of Jupiter and stuff like that-it's come true, you know. Stuff that was outrageous, like you know, water and all the rest of it. He was right about that stuff. So there you have why I don't blow off Richard C. Hoagland.
+Ha! Well, if he gets what he wants, which is a picture from this new mission, assuming it succeeds at all, and that's quite an assumption.
+
+[00:07:34] Caller 1:  
+I think he wants-
+
+[00:07:34] Art Bell:  
+Then surely we will find out. But you know, I'm kind of with you on this. In other words, if I look at it and I say, "Sorry, Richard, Catbox," he's going to say, "Oh no, but look at the lines up north and this stuff down on the southern face here." And you have to remember the way the mission was; it was taken from this angle, and we need it from this angle instead. And they deliberately left that angle out. I know, I know, I know. But you know what? A lot, a number of things on Richard's behalf. A number of the things that the guy has predicted about Mars and about the planets of Jupiter and stuff like that-it's come true, you know. Stuff that was outrageous, like you know, water and all the rest of it. He was right about that stuff. So there you have why I don't blow off Richard C. Hoagland.
 
 [00:08:26] Caller 1:  
 Well, I find sometimes he is just totally irritating. Totally. And he's still the best guest you have.
@@ -1500,8 +1506,8 @@ Yes. I predict that there will be a volcanic eruption in Yellowstone this year, 
 [01:13:46] Art Bell:  
 Really? There's lots and lots of talk on the web about something like that occurring in Yellowstone. I'm sure you're aware.
 
-[01:13:55] Caller 21 (Jeff):  
-Strongest feeling about it, I believe. I strongly believe it'll be in July or early August.
+[01:13:54] Caller 21 (Jeff):  
+I have the strongest feeling about it, and I believe. I strongly believe it'll be in July or early August.
 
 [01:14:01] Art Bell:  
 All right. I'm curious how do you get these visions or word? How does it come to you?
@@ -1624,7 +1630,19 @@ Osama bin Laden.
 Yes. It came to me a little over a year ago. He'll be caught there. He'll be killed there. He will not be taken alive. He's not Saddam Hussein. You understand? And it will be quite a slaughter. I would venture to say that probably around four or five dozen of his bodyguards will also be killed.
 
 [01:19:47] Art Bell:  
-Just as a matter of interest here, should we get Bin Laden? And you were right. Yes, Frunze, right?
+Just as a matter of interest here, should we get Bin Laden?
+
+[01:19:52] Caller 23 (Jack):  
+In Frunze.
+
+[01:19:52] Art Bell:  
+And you were- and you were, yeah, right.
+
+[01:19:55] Caller 23 (Jack):  
+Yes.
+
+[01:19:55] Art Bell:  
+Frunze, right?
 
 [01:19:57] Caller 23 (Jack):  
 Well, that's the way I pronounce it. Most people say Frunze. Some people say, in the United States, say-

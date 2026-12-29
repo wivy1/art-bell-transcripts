@@ -1191,7 +1191,7 @@ Oh yes, I have. Of course, I did the original interview with Al Bielek, and I've
 I've read quite a bit about it, and I'm convinced that that something did go on as well. Are there any actual eyewitness accounts to the crew members that became meshed in the metal of the destroyer of the ship?
 
 [02:26:53] Art Bell:  
-That's very controversial, and Rob, you know, other than Al Bielek, who certainly claimed to be a witness. I don't know who else we could get, but if let's sort of put a punctuation on what he said. If there are any other witnesses still alive who can talk about the Philadelphia Experiment or who were witness to some of the things that happened, I certainly would like to talk to you. Off to Maryanne in Denver.
+That's very controversial, and Rob, you know, other than Al Bielek, who certainly claimed to be a witness. I don't know who else we could get, but if let's sort of put a punctuation on what he said. If there are any other witnesses still alive who can talk about the Philadelphia Experiment or who were witness to some of the things that happened, I certainly would like to talk to you. Off to Marianne in Denver.
 
 [02:27:22] Caller 27 (Marianne):  
 Hi, Art.

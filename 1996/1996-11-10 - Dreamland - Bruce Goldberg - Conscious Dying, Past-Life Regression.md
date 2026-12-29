@@ -378,7 +378,7 @@ Right. Now, let me give you an example. The near-death experience. I'm referring
 Okay.
 
 [00:27:07] Bruce Goldberg:  
-Michael Seibom, as others, is a cardiologist. He's also reasonably scientifically documented.
+Michael Sabom, as others, is a cardiologist. He's also reasonably scientifically documented.
 
 [00:27:12] Art Bell:  
 Right.

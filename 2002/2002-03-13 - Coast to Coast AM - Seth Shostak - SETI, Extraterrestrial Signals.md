@@ -1737,13 +1737,13 @@ Art? I am in Seal Beach, California.
 Okay, go ahead.
 
 [02:22:57] Caller 9 (Gordon):  
-This is Gordon. Mr. Showpack.
+This is Gordon. Mr. Showpack. I-
 
 [02:23:01] Art Bell:  
-Showstack. Showstack. Like a stack of pancakes. Showstack.
+Sho- Shostak. Shostak. Like a stack of pancakes. Shostak.
 
 [02:23:05] Caller 9 (Gordon):  
-Thank you, Art. Mr. Showstack. I have to take issue with you, sir, on a couple issues here. I spent a better part of my life, and I am about 54 years old right now, working for a division of the DoD.
+Thank you, Art. Mr. Shostak. I have to take issue with you, sir, on a couple issues here. I spent a better part of my life, and I am about 54 years old right now, working for a division of the DoD.
 
 In Seal Beach alone, in 1991, I saw a trainer for advanced craft, and usually, usually, Mister Shostak, if they have the hardware, they usually have the software for it. My question for you, sir, is this: How can you possibly get on the radio and tell people this when I know that you know what's really going on? And I would like to please Art ask him one other question after he responds.
 

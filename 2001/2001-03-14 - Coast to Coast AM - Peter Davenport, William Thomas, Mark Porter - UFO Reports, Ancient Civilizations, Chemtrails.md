@@ -259,13 +259,25 @@ There used to not be any screeners on this, and I called last night to-
 There are no screeners. There's only me.
 
 [00:37:06] Caller 4:  
-Who's this? Art?
+Who's this?
 
 [00:37:07] Art Bell:  
-This is Art Bell. Yes, I'm on the radio right now.
+Art.
 
-[00:37:11] Caller 4:  
-Well, son of a gun, you are. Oh darn it! Well, anyway, hey, your Dr. Thompson last night.
+[00:37:08] Caller 4:  
+This is Art Bell?
+
+[00:37:09] Art Bell:  
+Yes.
+
+[00:37:09] Caller 4:  
+I'm on the radio right now?
+
+[00:37:11] Art Bell:  
+Well, son of a gun, you, you are.
+
+[00:37:12] Caller 4:  
+Oh darn it! Well, anyway, hey, your Dr. Thompson last night.
 
 [00:37:19] Art Bell:  
 Yes.
@@ -1674,7 +1686,19 @@ All right, caller.
 I agree, definitely.
 
 [03:02:36] Art Bell:  
-All right, I'll try to get some. One more thing. Yes. When you're doing your in quotes research at Barnes and Noble, how many times a day do you have to say just browsing?
+All right, listen.
+
+[03:02:37] Caller 17 (Jeff):  
+I'll try to get- I'll try to get you some.
+
+[03:02:38] Art Bell:  
+One more thing.
+
+[03:02:39] Caller 17 (Jeff):  
+Yes.
+
+[03:02:39] Art Bell:  
+When you're doing your in quotes research at Barnes and Noble, how many times a day do you have to say "Just browsing, just browsing"?
 
 [03:02:45] Caller 17 (Jeff):  
 I don't. I never have to say that. I can go in there and I can run through the entire magazine rack and then go back to the you know cookbook section and have a heyday.

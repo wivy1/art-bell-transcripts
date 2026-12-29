@@ -909,7 +909,19 @@ And whether we posit that the brain is creating these experiences or merely serv
 Right.
 
 [00:55:53] Gary E. Schwartz:  
-So all of the energy and information that is contained in our physical structure, which is constantly streaming into space, it does not lose any of its individuality. Otherwise, when we look up at the sky at night, what we would see is just random noise.
+So all of the energy and information that is contained in our physical structure, which is constantly streaming into space,
+
+[00:56:01] Art Bell:  
+Right.
+
+[00:56:01] Gary E. Schwartz:  
+it does not lose any of its individuality. Otherwise, when we look up at the sky at night, what we would see
+
+[00:56:08] Art Bell:  
+Uh-huh.
+
+[00:56:08] Gary E. Schwartz:  
+is just random noise.
 
 [00:56:10] Art Bell:  
 Well, that's an interesting theory, or perhaps better than theory.
@@ -1232,7 +1244,13 @@ So I want to hear now about these tests.
 Okay, so now, so I bring in a sitter. Now, these, by the way, are not just grieving parents. For example, these are research sitters. These people have been secretly selected because they're interested in research. They're trained how to score the data before they're ever brought into an experiment, and they're interested in finding out the truth. And by the way, these people have to score every single item from every single transcript, not just from their readings, but from everybody else's readings.
 
 [01:17:27] Art Bell:  
-They don't have to sit there and do that live. No, no, no. They can pick it apart later, right?
+They don't have to sit there and do that live.
+
+[01:17:29] Gary E. Schwartz:  
+No, no, no.
+
+[01:17:30] Art Bell:  
+They can pick it apart later, right?
 
 [01:17:31] Gary E. Schwartz:  
 Exactly. In fact, they couldn't do it live because there's too much information occurring too quickly.
@@ -1463,7 +1481,13 @@ Well, one of the amazing discoveries that we report in the Afterlife Experiments
 Oh yes.
 
 [01:32:30] Gary E. Schwartz:  
-And these mediums, like John Edward and Laurie Campbell and so on, they're not just mediums; they are typically quote psychic. They have other gifts. And we actually had documented cases of verified precognitive information, where even they didn't know that it was precognitive. All they were doing was reporting the experience that they didn't know whether it was present or future. They were just experiencing it. So I was already seeing data in the laboratory that things about what's going to happen in the future can be known before they happen. Okay. Then I began doing research with a man called the Dream Detective from England, who for the past 13 years, after a near-death experience, and by the way, he's an undercover policeman who had a near-death experience. He began recognizing that when he would be going to sleep at night, he'd be having dreams not only about bombings and other terrorist activities that had taken place, but more remarkably about terrorist activity that was going to happen in the future. In fact, in his dreams, the way he reports it is that very often he will get information from deceased policemen in his dreams, telling him about events that are going to happen in the future.
+And these mediums, like John Edward and Laurie Campbell and so on, they're not just mediums; they are typically quote psychic. They have other gifts.
+
+[01:32:40] Art Bell:  
+Mm-hmm.
+
+[01:32:40] Gary E. Schwartz:  
+And we actually had documented cases of verified precognitive information, where even they didn't know that it was precognitive. All they were doing was reporting the experience that they didn't know whether it was present or future. They were just experiencing it. So I was already seeing data in the laboratory that things about what's going to happen in the future can be known before they happen. Okay. Then I began doing research with a man called the Dream Detective from England, who for the past 13 years, after a near-death experience, and by the way, he's an undercover policeman who had a near-death experience. He began recognizing that when he would be going to sleep at night, he'd be having dreams not only about bombings and other terrorist activities that had taken place, but more remarkably about terrorist activity that was going to happen in the future. In fact, in his dreams, the way he reports it is that very often he will get information from deceased policemen in his dreams, telling him about events that are going to happen in the future.
 
 [01:33:56] Art Bell:  
 Still on the job.

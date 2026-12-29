@@ -743,10 +743,10 @@ But you've heard these things.
 I've heard rumors, of course, you know, and I would say that this could be very feasible. But you got to remember that the Vatican had themselves a probably one of the best intelligence agencies in the entire universe because God was at the head of that one.
 
 [01:25:02] Art Bell:  
-Okay, Jackson, Mississippi.
+Okay, Jackson, Mississippi. Hello.
 
-[01:25:06] Caller 2:  
-Hello. Hello?
+[01:25:07] Caller 2:  
+Hello?
 
 [01:25:08] Art Bell:  
 Yes, ma'am. You've got a lot of noise in the background.
@@ -875,10 +875,7 @@ Yes, you would like me. Oh well, yeah. So when I say my prayers and I say to the
 Can't argue with that, I guess.
 
 [01:33:09] Art Bell:  
-All right, let's go to Phoenix. You're on the air with Ralph Sarchie.
-
-[01:33:13] Art Bell:  
-Hi.
+All right, let's go to Phoenix. You're on the air with Ralph Sarchie. Hi.
 
 [01:33:15] Caller 5 (Michael):  
 Hi, this is Michael.
@@ -1640,7 +1637,16 @@ God bless you.
 Yep. Yep. Indeed. Next caller, whoever you are, you're on the air. Hello there.
 
 [02:21:43] Caller 19:  
-Hello. Hello. Hello, hello.
+Hello?
+
+[02:21:43] Art Bell:  
+Hello.
+
+[02:21:44] Ralph Sarchie:  
+Hello.
+
+[02:21:46] Caller 19:  
+Hello, hello?
 
 [02:21:46] Art Bell:  
 Yes, hello.

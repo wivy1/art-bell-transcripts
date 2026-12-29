@@ -1464,7 +1464,13 @@ You got them. All right. Congratulations. You got that's amazing. Okay, well may
 That must be me, Art.
 
 [00:54:59] Art Bell:  
-Okay. Oh, really? I hate to eliminate the only female on the jury. I really do, but there's so much noise coming from you.
+Okay. Oh, really?
+
+[00:55:01] Caller 21 (Sharon):  
+Yeah.
+
+[00:55:01] Art Bell:  
+I hate to eliminate the only female on the jury. I really do, but there's so much noise coming from you.
 
 [00:55:07] Caller 21 (Sharon):  
 Oh, okay.
@@ -3141,7 +3147,13 @@ Yep. And my story is this. So when I was 16 or 17, I lived with my mom and dad a
 Right.
 
 [01:49:43] Caller 44 (Rob):  
-She would have dreams that she was at work. And she would act out her work. She was even like a pirate queen one time, and she was shouting, "Burn them all!" and laughing maniacally. But one night, she was on our love seat, crouching because we were trying to get her to, you know, calm down. And she jumped 20 feet from the middle of the room up onto this professional speaker system that we had.
+She would have dreams that she was at work. And she would act out her work. She was even like a pirate queen one time, and she was shouting, "Burn them all!" and laughing maniacally.
+
+[01:49:55] Art Bell:  
+Wow.
+
+[01:49:58] Caller 44 (Rob):  
+But one night, she was on our love seat, crouching because we were trying to get her to, you know, calm down. And she jumped 20 feet from the middle of the room up onto this professional speaker system that we had.
 
 [01:50:13] Art Bell:  
 20 feet.
@@ -3755,13 +3767,25 @@ And everyone here who is not a Time Traveler, please sign up. It will cost you Â
 All right, thank you. It's very kind, Richard. Now your story.
 
 [02:10:15] Caller 48 (Richard):  
-Well, Art, here's the story. Until I was 14, I did not realise that my parents weren't my parents. They were my grandparents. So, a lot of your people won't know who this person even is, but back in the day, I was terrified by a guy called Frankenstein in the old black and white movies, and a guy called Boris Karloff. So I used to go to England from Northern Ireland, and I used to go to England, and I used to see a man who I thought was my brother, but he wasn't my brother. He was actually my father. I didn't realise this, but my father had been a stage hypnotist. And one day he said to me, "Let's go. We're going to go and have lunch with a man, and his name is Bill Pratt, and we're going to go and have lunch with him." And we went out and we had lunch. And I'll never forget the woman that served me the what he called. She wasn't. She was the most beautiful of women, not in a Playboy sense, but her skin was perfection, Art. Never forget it. I never forget the smell. She served us a little trays, little trays of fish pie.
+Well, Art, here's the story. Until I was 14, I did not realise that my parents weren't my parents. They were my grandparents. So, a lot of your people won't know who this person even is, but back in the day, I was terrified by a guy called Frankenstein in the old black and white movies, and a guy called Boris Karloff. So I used to go to England from Northern Ireland, and I used to go to England, and I used to see a man who I thought was my brother, but he wasn't my brother. He was actually my father. I didn't realise this, but my father had been a stage hypnotist. And one day he said to me, "Let's go. We're going to go and have lunch with a man, and his name is Bill Pratt, and we're going to go and have lunch with him."
+
+[02:11:15] Art Bell:  
+Mm-hmm.
+
+[02:11:16] Caller 48 (Richard):  
+And we went out and we had lunch. And I'll never forget the woman that served me the what he called. She wasn't. She was the most beautiful of women, not in a Playboy sense, but her skin was perfection, Art. Never forget it. I never forget the smell. She served us a little trays, little trays of fish pie.
 
 [02:11:43] Art Bell:  
 Okay, and the story is?
 
 [02:11:46] Caller 48 (Richard):  
-Well, I was terrified by this guy called Frankenstein. And he says to me, he says, Richard, this is Bill. This is Bill. And I says, "Oh," I says, "hello, Bill." And I shook his hand. I never forget it. And he took me out into his room. He says, "Come on," he says, "Bill's going to show you who he is." Bill Pratt was Boris Karloff. It was Boris Karloff.
+Well, I was terrified by this guy called Frankenstein.
+
+[02:11:50] Art Bell:  
+Mm-hmm.
+
+[02:11:53] Caller 48 (Richard):  
+And he says to me, he says, Richard, this is Bill. This is Bill. And I says, "Oh," I says, "hello, Bill." And I shook his hand. I never forget it. And he took me out into his room. He says, "Come on," he says, "Bill's going to show you who he is." Bill Pratt was Boris Karloff. It was Boris Karloff.
 
 [02:12:20] Art Bell:  
 It was real Boris Karloff.

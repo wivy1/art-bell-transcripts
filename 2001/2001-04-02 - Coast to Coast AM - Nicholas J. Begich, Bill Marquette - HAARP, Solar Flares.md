@@ -965,7 +965,13 @@ In the answer to that is yes. In fact, you know, the idea that you permanently i
 Right. Well, if they would do that, the physical, we're going to take you and either not tell you what we're giving you, or we're going to force you to take this and see what happens. If they do that, then would they push a button at a distance? Heck yeah,
 
 [02:01:32] Nick Begich:  
-Absolutely. In fact, we found through Freedom of Information Act requests documents from the procurement sections of the CIA during that time, and they were actually also testing electromagnetic weapons technologies or technologies. And we've then found patents going back into the '60s and a number of other things. But the fact is, the MKUltra program and the program surrounding it involved more than chemicals. They were also looking at these more exotic systems. People remember most of the documents were shredded by Gottlieb and others at the CIA, but the ones that weren't shredded were in the accounting department. What did they buy and what was that equipment? And some of that was eventually extracted.
+Absolutely. In fact, we found through Freedom of Information Act requests documents from the procurement sections of the CIA during that time, and they were actually also testing electromagnetic weapons technologies or technologies. And we've then found patents going back into the '60s and a number of other things. But the fact is, the MKUltra program and the program surrounding it involved more than chemicals. They were also looking at these more exotic systems. People remember most of the documents were shredded by Gottlieb and others at the CIA, but the ones that weren't shredded were in the accounting department. What did they buy and what was that equipment?
+
+[02:02:09] Art Bell:  
+Yep.
+
+[02:02:09] Nick Begich:  
+And some of that was eventually extracted.
 
 [02:02:11] Art Bell:  
 I'm sure. West of the Rockies. You're on the air with Dr. Begich. Hello.
@@ -1220,10 +1226,28 @@ And they do. I mean, the one on the Cape, it can observe aircraft in Europe.
 Uh-huh.
 
 [02:16:52] Caller 8 (Rick):  
-Okay. Now, what's weird? I've been on the Cape, you know, most of my life, and the weather patterns have really shifted. And there's a like a 30-degree spread where we don't get any weather here on the Cape. We get it, you know, on the islands south of us, Martha's Vineyard, Nantucket, and Boston gets hit, and we get nothing. The skies just-
+Okay. Now, what's weird? I've been on the Cape, you know, most of my life, and the weather patterns have really shifted. And there's a like a 30-degree spread where we don't get any weather here on the Cape. We get it, you know, on the islands south of us, Martha's Vineyard, Nantucket,
+
+[02:17:15] Art Bell:  
+Right.
+
+[02:17:15] Caller 8 (Rick):  
+and Boston gets hit,
+
+[02:17:17] Art Bell:  
+Right.
+
+[02:17:17] Caller 8 (Rick):  
+and we get nothing. The skies just-
 
 [02:17:21] Art Bell:  
-Things, they're changing, sir. Yeah, I mean, there's no question about it. It's obvious our weather is changing. Everybody's noticed.
+Well, things, they're changing, sir.
+
+[02:17:24] Caller 8 (Rick):  
+Yeah.
+
+[02:17:24] Art Bell:  
+I mean, there's no question about it. It's obvious our weather is changing. Everybody's noticed.
 
 [02:17:28] Caller 8 (Rick):  
 Yeah, and the skies just open up, and-

@@ -2081,7 +2081,19 @@ I have four questions. That is like one question. And also, if you could repeat 
 We'll get to that.
 
 [01:56:18] Caller 8 (Josh):  
-Okay, yes, sir. Yes, my question is: Would these rips in time and space explain, one, déjà vu? Two, what evidence of our known civilization could be proved that a lot of the stuff that is here in the now was is all mostly sent back from the future? A, i.e., B.C., before Christ and after Christ, how we measure things in the story of the Bible, and can most of that consciousness have been sent back, like from another time and space, an alternate reality? And the third question to that déjà vu, I- consciousness. And third question is, how come huge geographic sites like Mount Shasta and, or, you know, Sedona, Arizona, whatever, New Jersey, how come these states or lakes or wherever we are don't all- If there are rips in time-space, how come gravity helps keep them there and not, you know, highways floating into rivers and-
+Okay, yes, sir. Yes, my question is: Would these rips in time and space explain, one, déjà vu? Two, what evidence of our known civilization could be proved that a lot of the stuff that is here in the now was is all mostly sent back from the future? A, i.e., B.C., before Christ and after Christ,
+
+[01:56:46] Bruce Goldberg:  
+Right.
+
+[01:56:47] Caller 8 (Josh):  
+how we measure things in the story of the Bible,
+
+[01:56:49] Bruce Goldberg:  
+Right.
+
+[01:56:49] Caller 8 (Josh):  
+and can most of that consciousness have been sent back, like from another time and space, an alternate reality? And the third question to that déjà vu, i.e., consciousness. And third question is, how come huge geographic sites like Mount Shasta and, or, you know, Sedona, Arizona, whatever, New Jersey, how come these states or lakes or wherever we are don't all- If there are rips in time-space, how come gravity helps keep them there and not, you know, highways floating into rivers and-
 
 [01:57:19] Art Bell:  
 Well, it's a lot of questions.

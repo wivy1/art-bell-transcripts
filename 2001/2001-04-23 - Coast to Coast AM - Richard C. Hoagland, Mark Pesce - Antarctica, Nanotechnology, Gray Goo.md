@@ -116,7 +116,13 @@ Which is a huge lake found under the ice in the mid-'90s.
 Why did they do that?
 
 [00:08:11] Richard C. Hoagland:  
-Because they were looking for gravitational, magnetic, and radar anomalies under the ice. Under this ice, south part of which the Russians stuck a base in 1957. By, quote, "coincidence," they have found in the last five, six years the biggest lake found on Earth in the last 100 years, and it's under 2 miles of solid ice. But the lake is liquid, and people from NASA showed up on Ted Koppel a few years ago when this first broke, and they were all excited because they saw this as a test bed for drilling through the ice and putting little submersibles down in the oceans of Europa, the moon of Jupiter. Now the neat part about this lake is that if it's really been isolated for thousands, if not millions, of years, like all the scientists think, then there could be a whole ecosystem down there, completely separate and evolving independently of all the rest of us up here.
+Because they were looking for gravitational, magnetic, and radar anomalies under the ice. Under this ice, south part of which the Russians stuck a base in 1957. By, quote, "coincidence," they have found in the last five, six years the biggest lake found on Earth in the last 100 years, and it's under 2 miles of solid ice. But the lake is liquid, and people from NASA showed up on Ted Koppel a few years ago when this first broke, and they were all excited because they saw this as a test bed for drilling through the ice and putting little submersibles down in the oceans of Europa, the moon of Jupiter. Now the neat part about this lake is that if it's really been isolated for thousands, if not millions, of years, like all the scientists think, then there could be a whole ecosystem down there, completely separate and evolving independently
+
+[00:09:11] Art Bell:  
+I've got you.
+
+[00:09:11] Richard C. Hoagland:  
+of all the rest of us up here.
 
 [00:09:12] Art Bell:  
 In other words, it's like another planet.
@@ -458,7 +464,13 @@ In Las Vegas, specifically. So it's "What is happening at the South Pole?" `ente
 Yeah.
 
 [00:25:45] Richard C. Hoagland:  
-How much salt could you stuff in your pockets, folks? Remember those little packets you get at McDonald's or Burger King or whatever? Yeah. Think of some doctor filling her pockets with these little packets to take to 50 people huddling in the dark at the South Pole for the next five months.
+How much salt could you stuff in your pockets, folks? Remember those little packets you get at McDonald's or Burger King or whatever?
+
+[00:25:52] Art Bell:  
+Yeah.
+
+[00:25:52] Richard C. Hoagland:  
+Think of some doctor filling her pockets with these little packets to take to 50 people huddling in the dark at the South Pole for the next five months.
 
 [00:26:02] Art Bell:  
 Hey, Richard.

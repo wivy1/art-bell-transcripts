@@ -1042,7 +1042,13 @@ Well, he's 70 years old, and he's been through an amazing number of health-relat
 God.
 
 [01:11:29] Caller 12 (Chris):  
-Laid up in traction for a while, but he's 100% fine today. After that, got bladder cancer, recovered. Had a stroke that caused an aphasia, recovered. He had a botched hernia surgery, that he went back to another doctor a year later. Doctor said, "Hey, that the first doctor never got it right the first time. You had a thing might burst any minute." Recovered. Just you know, time after time, he's had these things, and it's very strange.
+Laid up in traction for a while, but he's 100% fine today. After that, got bladder cancer, recovered. Had a stroke that caused an aphasia, recovered. He had a botched hernia surgery, that he went back to another doctor a year later. Doctor said, "Hey, that the first doctor never got it right the first time.
+
+[01:11:52] Art Bell:  
+Mm-hmm.
+
+[01:11:53] Caller 12 (Chris):  
+You had a thing might burst any minute." Recovered. Just you know, time after time, he's had these things, and it's very strange.
 
 [01:12:02] Art Bell:  
 Well, at least that sounds like the nine lives syndrome.
@@ -1108,7 +1114,13 @@ And I directed them to the Congo to put out that volcano there first.
 How do you put out a volcano?
 
 [01:14:12] Caller 13 (Dan):  
-Well, you see, the energy makes a volcano comes from the beast with the number 666. Ball lightning.
+Well, you see, the energy makes a volcano comes from the beast with the number 666.
+
+[01:14:20] Art Bell:  
+Uh-huh.
+
+[01:14:21] Caller 13 (Dan):  
+Ball lightning.
 
 [01:14:22] Art Bell:  
 So what do you do?
@@ -2113,7 +2125,19 @@ You know, how I-I don't want to speak for everybody, of course, but if you have 
 Yeah.
 
 [02:02:51] Caller 26:  
-So you-if it happens to you all the time, then you know different types of experiences. Then you start asking why, and before you ask, and then after you ask why, you ask why me? To give you an example, if you almost die or die and pass over, you realize that everything you learn in this plane has nothing to do with the other side. All you have to do over there is think, and it is think yourself to one spot, and you're there. What you learn here doesn't matter. So why would anyone go through all of this, you know, and learn this?
+So you-if it happens to you all the time, then you know different types of experiences. Then you start asking why.
+
+[02:03:00] Art Bell:  
+Mm-hmm.
+
+[02:03:01] Caller 26:  
+And before you ask, and then after you ask why, you ask why me?
+
+[02:03:04] Art Bell:  
+Mm-hmm.
+
+[02:03:05] Caller 26:  
+To give you an example, if you almost die or die and pass over, you realize that everything you learn in this plane has nothing to do with the other side. All you have to do over there is think, and it is think yourself to one spot, and you're there. What you learn here doesn't matter. So why would anyone go through all of this, you know, and learn this?
 
 [02:03:25] Art Bell:  
 Well, I agree.
@@ -2359,7 +2383,13 @@ That was it. Once it happened, I reached down, I started feeling around to make 
 In place, yes.
 
 [02:22:05] Caller 29 (Greg):  
-In place, checking for ears, because I was back in 1986. I got hit head-on on a pickup truck, a Ford F-150. I was driving a Buick Riviera, right. And these guys were drunk, and they were passing, going up a hill. And as soon as we got to the peak of the hill, there they were. And I just-I said, "This is it." I just laid down in the seat, and then there was just lot of metal sound and just like slow motion.
+In place, checking for ears, because I was back in 1986. I got hit head-on on a pickup truck, a Ford F-150. I was driving a Buick Riviera.
+
+[02:22:16] Art Bell:  
+Right.
+
+[02:22:16] Caller 29 (Greg):  
+And these guys were drunk, and they were passing, going up a hill. And as soon as we got to the peak of the hill, there they were. And I just-I said, "This is it." I just laid down in the seat, and then there was just lot of metal sound and just like slow motion.
 
 [02:22:33] Art Bell:  
 And you came out of it
@@ -2953,7 +2983,13 @@ No, I'm not actually. I've had five air crashes. I've been shot once in the head
 Five air crash, shot in the head.
 
 [02:45:54] Caller 39 (Jim):  
-Right. What happened is, well, VC pulled the trigger and the receiver blew off in his face. And I've had one head-on collision. And what I really like to bring up, though, is something that a caller brought up about a half an hour ago.
+Right. What happened is, well, VC pulled the trigger and the
+
+[02:45:58] Art Bell:  
+Oh yeah.
+
+[02:45:58] Caller 39 (Jim):  
+Receiver blew off in his face. And I've had one head-on collision. And what I really like to bring up, though, is something that a caller brought up about a half an hour ago.
 
 [02:46:12] Art Bell:  
 What was that?

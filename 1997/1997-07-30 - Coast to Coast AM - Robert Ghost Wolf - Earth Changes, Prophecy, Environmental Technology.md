@@ -1140,13 +1140,13 @@ There are a group of politicians and officers from Russia's secret intelligence 
 Israel vowed on Thursday to re-enter areas it handed over to the Palestinians in order to seize terrorists. If Palestinian President Yasser Arafat's forces fail to do the job, the decision comes a day after two bombings killed 13 people. This is USA News.
 
 [02:57:45] Heather Fraley:  
-French researchers say treating prostate cancer with a hormone blocker along with radiation treatment could help slow down the spread of the disease. A study indicates that the majority of patients treated with the combination showed significant signs of improvement. But Dr. Paul Lang, chair of the urology department at the University of Washington, says more questions remain.
+French researchers say treating prostate cancer with a hormone blocker along with radiation treatment could help slow down the spread of the disease. A study indicates that the majority of patients treated with the combination showed significant signs of improvement. But Dr. Paul Lange, chair of the urology department at the University of Washington, says more questions remain.
 
 [02:58:05] Paul Lange:  
 There's no question that the blocking agent plus the radiation is better than the radiation alone. Whether the blocking agent alone would have given the same result is unknown.
 
 [02:58:18] Heather Fraley:  
-Dr. Lang co-authored an editorial accompanying the study, which appears in the latest edition of the New England Journal of Medicine. A Florida judge ruled Wednesday that tobacco companies cannot use public knowledge of the dangers of smoking as a defense. The decision comes two days before the trial of Florida's billion-dollar Medicaid lawsuit. Lawyers for the tobacco industry are now stripped of their key defense. This is Heather Fraley, USA Network.
+Dr. Lange co-authored an editorial accompanying the study, which appears in the latest edition of the New England Journal of Medicine. A Florida judge ruled Wednesday that tobacco companies cannot use public knowledge of the dangers of smoking as a defense. The decision comes two days before the trial of Florida's billion-dollar Medicaid lawsuit. Lawyers for the tobacco industry are now stripped of their key defense. This is Heather Fraley, USA Network.
 
 [02:58:52] Unknown Speaker 2 (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll-free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring and Art will answer your call in order on the air. This is the CBC Radio Network.

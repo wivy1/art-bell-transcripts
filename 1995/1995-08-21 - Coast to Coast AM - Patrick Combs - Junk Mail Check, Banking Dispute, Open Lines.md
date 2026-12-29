@@ -92,10 +92,10 @@ I'm a very firm believer because I pretty much believe that aliens have been vis
 Why do you believe that? What evidence do you see?
 
 [00:32:54] Caller 2 (Dave):  
-Well, like the abductions that we have evidence of recently, you know, people saying, Aliens are always tampering with their genitals and such. Who knows what kinds of experiments you know they have been performing in their labs or whatever. But it's
+Well, like the abductions that we have evidence of recently, you know, people saying, Aliens are always tampering with their genitals and such. Who knows what kinds of experiments you know they have been performing in their labs or whatever, but-
 
 [00:33:09] Art Bell:  
-True.
+It's true.
 
 [00:33:11] Caller 2 (Dave):  
 I mean, it took like 10 million years from like a horse to get from the size of a dog to the size of it is now, and like, and you know, just throwing some figures around, like 2 million years for the human to evolve from.

@@ -899,7 +899,13 @@ Well, the distance that it's going to travel by this time would perhaps fall in 
 Why?
 
 [00:51:39] Mark Hazlewood:  
-Well, it's the magnetism that it that result in the greatest earth changes, and our liquid iron molten core of Earth will align to it as it passes. Pause the rotation of the Earth, and if it was passing closer, the crust, which is also magnetic but not near as magnetic, you know, layered in different directions as the liquid iron or core, and if it was passing closer, both would align in unison. But if it passes close enough for the iron or core to align, but not close enough for the crust to align with it, that's the worst case scenario. That's when the crust will resist aligning with the core, and a crustal displacement or a pole shift will result, and that's possibly what we're looking at now. That's what's expected. That's the speculation from you know a whisper from an insider in NASA that's what NASA is speculating will happen. They know
+Well, it's the magnetism that it that result in the greatest earth changes, and our liquid iron molten core of Earth will align to it as it passes. Pause the rotation of the Earth, and if it was passing closer, the crust, which is also magnetic but not near as magnetic, you know, layered in different directions
+
+[00:52:04] Art Bell:  
+Yes.
+
+[00:52:04] Mark Hazlewood:  
+as the liquid iron or core, and if it was passing closer, both would align in unison. But if it passes close enough for the iron or core to align, but not close enough for the crust to align with it, that's the worst case scenario. That's when the crust will resist aligning with the core, and a crustal displacement or a pole shift will result, and that's possibly what we're looking at now. That's what's expected. That's the speculation from you know a whisper from an insider in NASA that's what NASA is speculating will happen. They know
 
 [00:52:45] Art Bell:  
 You've heard this from NASA?
@@ -2153,7 +2159,13 @@ Well, I don't know. Is it that? Is it going to be that challenging? Yeah, we can
 Well, I was thinking that you know, if you tie all of this together, there's also that situation with the Antichrist. You know, the supposedly the Earth is going to go or in be in such a terrible way, and then someone is going to come along and solve all the problems.
 
 [02:34:03] Art Bell:  
-Right. Right. Well, or offer to, or convince everybody that he can. Yes, the Antichrist.
+Right.
+
+[02:34:03] Caller 13:  
+Right?
+
+[02:34:04] Art Bell:  
+Well, or offer to, or convince everybody that he can. Yes, the Antichrist.
 
 [02:34:09] Caller 13:  
 Exactly. So, I mean, that sounds like the scenario that would be set up for someone to present himself as the savior.

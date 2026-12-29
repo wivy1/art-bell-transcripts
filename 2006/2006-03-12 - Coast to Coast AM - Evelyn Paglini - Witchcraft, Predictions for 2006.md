@@ -23,7 +23,13 @@ You talked to me on ham radio.
 Yeah, back in May.
 
 [00:08:59] Art Bell:  
-In May, no kidding. Yeah. You know, I kind of remember.
+In May, no kidding.
+
+[00:09:00] Caller 1 (Michael):  
+Yeah.
+
+[00:09:01] Art Bell:  
+You know, I kind of remember.
 
 [00:09:03] Caller 1 (Michael):  
 Yeah, there was a Dutch station on. We were CQing. You came in there. It was kind of cool.
@@ -161,10 +167,10 @@ All right, I you know most of it I get and I understand what you're saying. You'
 Well, also not only that, but the function of which you are seeing the rise of shadow beings is part of another spectrum of the electromagnetic portion of which multidimensionality exists upon.
 
 [00:15:24] Art Bell:  
-Well, I have thought. Thank you very much. I that was very interesting. I have thought that modern day computers, which frequently vibrate, they actually vibrate. In other words, there are you have a refresh rate with a monitor, for example, and you can set that refresh rate. And as you sit in front of a computer for hours on end, it is my theory, and it's only a theory, that you actually your brain begins to assimilate the vibrational characteristics of what you've been watching for hours, and that just may give us a peek, a look, an occasional glimpse of what may be another dimension. And I'm talking now about another virtual vibrational state. This will make sense to some of you and be gibberish to others, but I'm rather convinced that's why modern people are beginning to see things that they just can't account for, you know, little, little movements and shadows and things that might be going on at a different vibrational rate. East of the Rockies, you're on the air.
+Well, I have thought. Thank you very much. I that was very interesting. I have thought that modern day computers, which frequently vibrate, they actually vibrate. In other words, there are you have a refresh rate with a monitor, for example, and you can set that refresh rate. And as you sit in front of a computer for hours on end, it is my theory, and it's only a theory, that you actually your brain begins to assimilate the vibrational characteristics of what you've been watching for hours, and that just may give us a peek, a look, an occasional glimpse of what may be another dimension. And I'm talking now about another virtual vibrational state. This will make sense to some of you and be gibberish to others, but I'm rather convinced that's why modern people are beginning to see things that they just can't account for, you know, little, little movements and shadows and things that might be going on at a different vibrational rate. East of the Rockies, you're on the air. Hello.
 
 [00:16:41] Caller 3 (Bob):  
-Hello. Yes, sir.
+Yes, sir.
 
 [00:16:42] Art Bell:  
 Hi.
@@ -347,13 +353,19 @@ Absolutely.
 All right. All right. That would be. Let me give it to everybody. You and everybody. Art Bell at that's A R T B E L L. Very easy. A R T B E L L at `aol.com` or Art Bell, preferably I think at `mindspring.com`. That'd be the main one. Art Bell at `mindspring.com`. So there you have it. Get it to me, and I'll take a look. If it's a Ross kind of bit of material, I'll forward it on. Wildcard line, you're on the air. Good morning.
 
 [00:22:04] Caller 6:  
-Good morning. Hi. Hi. I'm a local ham operator in Michigan.
+Good morning.
+
+[00:22:05] Art Bell:  
+Hi.
+
+[00:22:06] Caller 6:  
+Uh, I'm a local ham operator in Michigan.
 
 [00:22:10] Art Bell:  
 Oh, good.
 
 [00:22:11] Caller 6:  
-Son has also been licensed. His call sign's KD.
+My son has also been licensed. His call sign's KD.
 
 [00:22:15] Art Bell:  
 No, no, no, no, no, no, no. Don't do that. That'll identify your location, sir.
@@ -2384,7 +2396,19 @@ Hello.
 Yes. We said hello now.
 
 [02:08:08] Caller 20:  
-I'm sorry. Okay. I'm calling from Klamath Falls, Oregon. Yes, ma'am. Evelyn touched on it earlier. I've had so many experiences in my life that have been so negative for the last 10 years that life is barely worth the effort. Could it be something that came from a past life that I am now suffering through?
+I'm sorry.
+
+[02:08:09] Art Bell:  
+Okay.
+
+[02:08:10] Caller 20:  
+I'm calling from Klamath Falls, Oregon.
+
+[02:08:12] Art Bell:  
+Yes, ma'am.
+
+[02:08:12] Caller 20:  
+And Evelyn touched on it earlier. I've had so many experiences in my life that have been so negative for the last 10 years that life is barely worth the effort. Could it be something that came from a past life that I am now suffering through?
 
 [02:08:31] Evelyn Paglini:  
 There is a possibility, but without talking to you and asking you specific questions, I cannot give you an honest answer. But yes, it can be from a past life.

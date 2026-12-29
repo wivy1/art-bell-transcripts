@@ -146,7 +146,7 @@ No, if I did, I don't.
 I'm sure you would.
 
 [00:29:04] Art Bell:  
-But you know, it's just one of those things. You go, oh, really? Oh.
+But you know, it's just one of those things. You go, oh, really? Uh-oh.
 
 [00:29:10] Caller 3:  
 Also, the way you're setting up the table for the pictures, I haven't had a chance to look at them, and I'm no expert. I'm just a college student, but I think so. I don't. I don't know the way. The way you're setting up seems like they're either in South Korea or I mean North Korea or Iraq, from the way you're setting it up.
@@ -365,10 +365,10 @@ Once again, here I am. Good morning, everybody. All right, we are going to do a 
 Thank you, Art. Privileged to be here tonight.
 
 [00:42:51] Art Bell:  
-Good to have you. And I have to remind you, as always, stay good and close to your phone for us. Okay.
+Good to have you. And I have to remind you, as always, stay good and close to your phone for us.
 
 [00:42:56] Peter Davenport:  
-Is that better?
+Okay. Is that better?
 
 [00:42:57] Art Bell:  
 Yeah, it's better. All right. You heard apparently the telephone call I got just before the top of the hour from a Marine who had been at Bangor?
@@ -2246,7 +2246,13 @@ I told somebody this, and they looked at me and thought I was crazy.
 Stars, don't do that, sir. What you saw was not a star. I guarantee. International line, you're on the air. Hello.
 
 [02:08:51] Caller 23:  
-Art. Yes. Doing great.
+Art.
+
+[02:08:52] Art Bell:  
+Yes.
+
+[02:08:52] Caller 23:  
+Doing great.
 
 [02:08:53] Art Bell:  
 How you doing?

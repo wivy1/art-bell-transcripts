@@ -545,7 +545,19 @@ And then the reverse here says, "Feel the heat."
 Heat. No, it doesn't. Okay. Heat. Hey, Dave. Yeah. Dave. No, no, no, it isn't. It's not. It's not. Feel the heat and is what did it? Okay, it's not feel the heat. Not hear the eight. This is exactly. No, it's heal the feet. It's heal the feet. Matter of fact, if you play the feet.
 
 [00:27:12] Art Bell:  
-All right, hold on, caller. Ken, hold on. Play it again, and you're saying it's heal the feet. Yes. Heal the feet. Play it, David.
+All right, hold on, caller. Ken, hold on. Play it again, and you're saying it's heal the feet.
+
+[00:27:18] Caller 1 (Ken):  
+Yes.
+
+[00:27:18] Art Bell:  
+Play it.
+
+[00:27:18] David John Oates:  
+Heal the feet?
+
+[00:27:19] Art Bell:  
+Play it, David.
 
 [00:27:20] Unknown Speaker 1 (reversed recording):  
 Heel it. Heel it. Heel it.
@@ -692,10 +704,13 @@ And let's talk about how we do this.
 All right, Ken. We don't have. All right, we don't have a lot of time left before the top of the hour. Ken, any other really important ones you want to lay on us?
 
 [00:30:55] Caller 1 (Ken):  
-Well, yeah. Well, well, he says what we're talking about, what we're thinking about is aliens, Arthur in reverse. And I played to you on your show. There are no aliens. I want to get through. It was clear as day. Do you agree with the want to get through?
+Well, yeah. Well, well, he says what we're talking about, what we're thinking about is aliens, Arthur in reverse. And I played to you on your show. There are no aliens. I want to get through. It was clear as day.
 
-[00:31:10] David John Oates:  
-Why don't I play that one?
+[00:31:08] Art Bell:  
+Do you have that?
+
+[00:31:08] David John Oates:  
+So we agree with the "want to get through." Why don't I play that one?
 
 [00:31:11] Art Bell:  
 Do you have that one?
@@ -797,10 +812,28 @@ And he also said and they milk it. So you took you omitted the beginning and the
 No, Ken, we're out of time now. It's the top of the hour. I think you have major point. Thank you. I'm going to have to take both of you off right now. We have got a break right here, and we're already behind schedule. But I did want to get that done, and I think it points out a couple of really, really interesting things. And one of them was that when I was told what to listen to, I heard that. How about you all out there? More research. I'm Art Bell, and this is Coast to Coast AM. Now, back to David John Oates. David, we're way behind schedule here, but way behind. But I thought, you know, that was worth doing. And in the one instance, it was quite clear. I could as easily hear what he said as what you said.
 
 [00:37:07] David John Oates:  
-Yep. Well, you know, it's the whole problem of the illusion of sounds, both forwards and backwards. Now, if you can do the same thing with a section of forward speech, listen to it over and over again, just one or two seconds, and your ears will switch and hear different things. You know, we've validated that ourselves many times, and of fact, I'd like people at home to try that, and it's one of the reasons why I'm so conservative in my documentation. But
+Yep. Well, you know, it's the whole problem of the illusion of sounds, both forwards and backwards. Now, if you can do the same thing with a section of forward speech, listen to it over and over again, just one or two seconds, and your ears will switch and hear different things. You know, we've validated that ourselves many times, and in point of fact, I'd like people at home to try that, and it's one of the reasons why I'm so conservative in my documentation. I-
 
-[00:37:37] Art Bell:  
-On the other hand, with all the work he has done, he absolutely is a passionate believer in reverse speech. Right. But it brings up what I was talking about, David. Right. And that's agendas. In other words, if you decide somehow that this person is telling the truth, then even subconsciously, David-not consciously-I'm not accusing you of doing anything nefarious-but subconsciously, you are then at some point beginning to listen to things that validate what you have begun to conclude. It's a natural human thing.
+[00:37:38] Art Bell:  
+But on the other hand, with all the work he has done, he absolutely is a passionate believer
+
+[00:37:43] David John Oates:  
+Yes.
+
+[00:37:44] Art Bell:  
+in reverse speech.
+
+[00:37:45] David John Oates:  
+Right.
+
+[00:37:45] Art Bell:  
+But it brings up what I was talking about, David.
+
+[00:37:49] David John Oates:  
+Right.
+
+[00:37:49] Art Bell:  
+And that's agendas. In other words, if you decide somehow that this person is telling the truth, then even subconsciously, David-not consciously-I'm not accusing you of doing anything nefarious-but subconsciously, you are then at some point beginning to listen to things that validate what you have begun to conclude. It's a natural human thing.
 
 [00:38:12] David John Oates:  
 Right. I believe you can be trained out of that. I believe that it's possible to be trained to the level where you are just documenting what is actually there. The syllable, the consonant, the vowel sound. There are some phrases in reverse that you can hear two or three different ways. I do not document them. I completely skip them. Generally, now if you can, it's far better to have two or three analysts documenting the same tape at the same time, and that also reduces bias.
@@ -1231,12 +1264,18 @@ Because he's far more knowledgeable than I am. Here's the first one.
 When the spacecraft is in its far or most of the orbit, it's pointed towards the sun. What we do is we try to take a picture as the spacecraft goes from that orientation where the camera is looking backwards to the orientation where the spacecraft is looking at the sun.
 
 [01:17:02] David John Oates:  
-Okay, talk about the process of taking the pictures. Now backwards on this one, the reversal is her ship will get the dust. Her ship will get
+Okay, talk about the process of taking the pictures. Now backwards on this one, the reversal is her ship will get the dust.
 
 [01:17:10] Michael Malin (reversed recording):  
-The dust. Her ship will get the dust.
+Her ship will get the dust. Her ship will get the dust.
 
 [01:17:13] David John Oates:  
+And again.
+
+[01:17:13] Michael Malin (reversed recording):  
+Her ship will get the dust.
+
+[01:17:15] David John Oates:  
 Now. I don't know what ship he's talking about. We had the ship on the several ships on the NASA public on the reversals we did on Ray Savage and Don Villard or the other way around, and they talked about ships in the Cydonia.
 
 [01:17:32] Art Bell:  
@@ -2916,7 +2955,13 @@ I agree with you completely. And that's why I have tried to you know tell David,
 I mean, I
 
 [02:35:13] Art Bell:  
-I'm sure that his research, with regard to these metaphors, is very interesting. But it's a lot deeper than this audience, and I include myself, is able to grasp and understand. And he does not sell reverse speech well to the general public when he uses metaphors.
+I'm sure that his research, with regard to these metaphors, is very interesting. But it's a lot deeper than this audience, and I include myself,
+
+[02:35:26] Caller 7 (Melana):  
+Yeah, me too.
+
+[02:35:26] Art Bell:  
+is able to grasp and understand. And he does not sell reverse speech well to the general public when he uses metaphors.
 
 [02:35:33] Caller 7 (Melana):  
 Well, I'm skeptical, but at the same time, on the surface, intellectually, mechanically, I can say, okay, it's possible that in moments of that that you're thinking deeply and you're think that you may look for words that have similar sounds reverse when they're reversed. But you can't arbitrarily assign a meaning. Nobody can do that. I think David's job should just be to point out the reversals. He may not even. He maybe should not even say what he thinks is being said.

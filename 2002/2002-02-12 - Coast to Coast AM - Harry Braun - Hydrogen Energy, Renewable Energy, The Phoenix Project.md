@@ -396,10 +396,22 @@ Yeah, I just was wondering if you realize it or not that your voice seems to be 
 You think so?
 
 [00:30:10] Caller 7 (Phil):  
-Yeah, it's getting deeper and deeper. And you used to do a real mean David Brinkley. It seemed like when you were going, when you were at the first part of your show, you would give all the news events of the day, and you sounded amazingly like Dave Brinkley. I've been told that. Yes. Yeah, and so anyway, that's about all I want to say. Except that I still haven't heard Phil. Phil in Downey still hasn't heard from Hoagland about that film. Okay. I just wonder if he's okay. I mean, you know, I try to get another Richard.
+Yeah, it's getting deeper and deeper. And you used to do a real mean David Brinkley. It seemed like when you were going, when you were at the first part of your show, you would give all the news events of the day, and you sounded amazingly like Dave Brinkley.
+
+[00:30:25] Art Bell:  
+I've been told that, yes.
+
+[00:30:26] Caller 7 (Phil):  
+Yeah, and so anyway, that's about all I want to say. Except that I still haven't heard Phil. Phil in Downey still hasn't heard from Hoagland about that film.
+
+[00:30:37] Art Bell:  
+Okay.
+
+[00:30:37] Caller 7 (Phil):  
+I just wonder if he's okay. I mean, you know, I try to get another-
 
 [00:30:41] Art Bell:  
-If you're asking if Richard is okay, he's just fine. I spoke with him yesterday.
+Richard, if you're asking if Richard is okay, he's just fine. I spoke with him yesterday.
 
 [00:30:46] Caller 7 (Phil):  
 I tried to get another fax out to him, and the operator said that his fax machine was turned off.
@@ -1424,16 +1436,34 @@ Right.
 And that's why they can't bury them. Really, as a practical standpoint, that's why they're all up in the air.
 
 [01:26:04] Art Bell:  
-Yes. Okay. All right.
+Yes. Okay. Fine.
 
 [01:26:05] Harry Braun:  
-Now, if you and the reason they're hot is because they're leaking so much electricity.
+Now, if you- and the reason they're hot is because they're leaking so much electricity.
 
 [01:26:09] Art Bell:  
-Yes, they're hot. That's why we have so much damn noise on our radios. Yeah, I know.
+Yes.
+
+[01:26:09] Harry Braun:  
+That's why they're hot.
+
+[01:26:10] Art Bell:  
+That's why we have so much damn noise on our radios.
+
+[01:26:13] Harry Braun:  
+Yeah.
+
+[01:26:13] Art Bell:  
+Yeah, I know.
 
 [01:26:14] Harry Braun:  
-Yeah. So now, if you take that electricity and put it into a hydrogen wire that's embedded in the liquid hydrogen pipeline, yes, the hydrogen wire becomes a superconductor.
+Yeah. So now, if you take that electricity and put it into a hydrogen wire that's embedded in the liquid hydrogen pipeline,
+
+[01:26:22] Art Bell:  
+Yes.
+
+[01:26:22] Harry Braun:  
+the hydrogen wire becomes a superconductor.
 
 [01:26:24] Art Bell:  
 Right.

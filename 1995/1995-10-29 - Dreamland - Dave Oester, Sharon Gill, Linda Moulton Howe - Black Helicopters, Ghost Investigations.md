@@ -1405,10 +1405,7 @@ Yes.
 You know, there's no signs to be quiet, or but you walk in there, and that's probably one of the most reverential places I've ever been in. You can hear a pin drop inside, and there are, you know, 40, 50 people in there, but everybody feels that reverence there, respecting what had occurred there.
 
 [01:35:35] Art Bell:  
-All right, west of the Rockies, you're on the air with Dave and Sharon on Dreamland.
-
-[01:35:40] Art Bell:  
-Hi.
+All right, west of the Rockies, you're on the air with Dave and Sharon on Dreamland. Hi.
 
 [01:35:40] Caller 6:  
 Hi, I'm calling from Seattle, Washington.

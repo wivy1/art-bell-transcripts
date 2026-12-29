@@ -1632,7 +1632,13 @@ The CIA is not out of business. Never will be out of business as long as people 
 Well, there's no shortage of paranoia,
 
 [01:30:55] Derrel Sims:  
-And there's no shortage of money. My tax situation ought to prove that. And Ron and I were discussing that on the phone just before you came on. When you were talking about the taxes, I was audited twice this year, and in both occasions, they said I owed $37,000, and after both audits, they looked at me. So, just strange. I just couldn't figure out why I didn't owe a penny, but I had to spend about $3,500 to prove to them I didn't owe a thing.
+And there's no shortage of money. My tax situation ought to prove that. And Ron and I were discussing that on the phone just before you came on. When you were talking about the taxes, I was audited twice this year,
+
+[01:31:08] Art Bell:  
+Uh-huh.
+
+[01:31:08] Derrel Sims:  
+and in both occasions, they said I owed $37,000, and after both audits, they looked at me. So, just strange. I just couldn't figure out why I didn't owe a penny, but I had to spend about $3,500 to prove to them I didn't owe a thing.
 
 [01:31:27] Art Bell:  
 Why do you think you were audited?
@@ -1863,7 +1869,13 @@ Radar reflections off the moon. That's one of the things that led me to believe 
 You may.
 
 [01:45:26] Ron Regehr:  
-The first study investigate phenomenology from space was led out by President Truman. The RAND Corporation. His secretary of the Navy was Dan Kimball. Dan Kimball spotted a UFO. Dan Kimball left the White House in 1952 when Eisenhower was elected. Dan Kimball went to Aerojet and was the president of Aerojet. Aerojet was founded by Theodore von Karman, who was also the founder of Jet Propulsion Labs.
+The first study investigate phenomenology from space was led out by President Truman. The RAND Corporation. His secretary of the Navy was Dan Kimball.
+
+[01:45:40] Art Bell:  
+Uh-huh.
+
+[01:45:41] Ron Regehr:  
+Dan Kimball spotted a UFO. Dan Kimball left the White House in 1952 when Eisenhower was elected. Dan Kimball went to Aerojet and was the president of Aerojet. Aerojet was founded by Theodore von Karman, who was also the founder of Jet Propulsion Labs.
 
 [01:46:02] Art Bell:  
 Uh-huh.
@@ -2034,7 +2046,13 @@ It's the same camera, by the way, that tracks all the shuttle landings at Edward
 Ah.
 
 [01:55:04] Ron Regehr:  
-So it's the same system. In December, I'm not remembering the exact date, but December 1964, he was filming Atlas F launch during the course of the filming, and he's just sets the camera. The camera's on automatic. He's not watching the film all the time, but the Atlas blew up. Now this was in the '60s. If you recall, it was not a bit uncommon for our missiles to blow up in the '60s. It was almost a given for a while there, with the early ones always falling over. But anyway, he was called into Major Mansmann's, Florenz Mansmann's office, and shown a film. The film had taken, and on this film, he saw this shape objects flashing lights, light beams directed at the Atlas, encircling the Atlas missile. The second or third time they circled the Atlas and fired the light beams at it, the Atlas disintegrated and exploded. When he was asked what happened, he said, "I think those are UFOs." Management said, "No, we had a malfunction."
+So it's the same system. In December, I'm not remembering the exact date, but December 1964, he was filming Atlas F launch during the course of the filming, and he's just sets the camera. The camera's on automatic. He's not watching the film all the time, but
+
+[01:55:26] Art Bell:  
+Sure.
+
+[01:55:28] Ron Regehr:  
+the Atlas blew up. Now this was in the '60s. If you recall, it was not a bit uncommon for our missiles to blow up in the '60s. It was almost a given for a while there, with the early ones always falling over. But anyway, he was called into Major Mansmann's, Florenz Mansmann's office, and shown a film. The film had taken, and on this film, he saw this shape objects flashing lights, light beams directed at the Atlas, encircling the Atlas missile. The second or third time they circled the Atlas and fired the light beams at it, the Atlas disintegrated and exploded. When he was asked what happened, he said, "I think those are UFOs." Management said, "No, we had a malfunction."
 
 [01:56:23] Art Bell:  
 How clear was the footage?

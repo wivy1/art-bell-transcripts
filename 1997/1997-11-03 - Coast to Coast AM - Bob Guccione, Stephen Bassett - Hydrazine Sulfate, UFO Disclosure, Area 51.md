@@ -765,7 +765,13 @@ Now it basically, I'll tell you. First of all, I did probably the two longest, m
 Right.
 
 [01:30:04] Art Bell:  
-Now, his claims, of course, boil down to he had access to Roswell technology. His job was to take that technology and integrate it into American industry. And the claims are that fiber optics and we could go on and on and on. Modern chip technology, all the rest of it, came not from some hard research, but rather back engineering these items that Colonel Corso transferred to private industry. That is basically, in a nutshell, the Corso story. A sensation.
+Now, his claims, of course, boil down to he had access to Roswell technology.
+
+[01:30:12] Stephen Bassett:  
+Right.
+
+[01:30:12] Art Bell:  
+His job was to take that technology and integrate it into American industry. And the claims are that fiber optics and we could go on and on and on. Modern chip technology, all the rest of it, came not from some hard research, but rather back engineering these items that Colonel Corso transferred to private industry. That is basically, in a nutshell, the Corso story. A sensation.
 
 [01:30:41] Stephen Bassett:  
 Plus, he also had access to files.

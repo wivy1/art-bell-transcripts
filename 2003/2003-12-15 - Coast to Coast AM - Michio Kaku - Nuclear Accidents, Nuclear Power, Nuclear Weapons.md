@@ -863,7 +863,13 @@ He had never done this before, putting shooting a TV camera right into the core 
 Were they telling the people of Detroit what was going on at the time?
 
 [01:14:34] Michio Kaku:  
-They heard nothing. I got the file from the Nuclear Regulatory Commission once years ago, and there was a letter from the union, the United Auto Workers Union, saying that some of the union brothers have heard that there was a massive incident at the reactor. Could you clarify? And the answer is also there in the file. The answer says, "Oh, nothing happened."
+They heard nothing. I got the file from the Nuclear Regulatory Commission once years ago, and there was a letter from the union, the United Auto Workers Union, saying that some of the union brothers have heard that there was a massive incident at the reactor. Could you clarify?
+
+[01:14:48] Art Bell:  
+Yes.
+
+[01:14:48] Michio Kaku:  
+And the answer is also there in the file. The answer says, "Oh, nothing happened."
 
 [01:14:52] Art Bell:  
 Oh.

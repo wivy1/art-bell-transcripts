@@ -1064,7 +1064,13 @@ It would have been impossible for you to do what you have done without brushing 
 That's certainly another piece to this.
 
 [01:55:10] Art Bell:  
-Is it? In other words, do you regard it that way? Have you done at least some research, and does it seem to fit together?
+Is it?
+
+[01:55:12] Carol Bowman:  
+Yes.
+
+[01:55:12] Art Bell:  
+In other words, do you regard it that way? Have you done at least some research, and does it seem to fit together?
 
 [01:55:19] Carol Bowman:  
 Somewhat. I think the piece that fits best is the fact that consciousness is viable after death. That we have this sensory body that's still operative after the physical body dies. As far as going into the light and having everything resolved, I'm not finding that with the children's memories. I'm finding that sometimes they pick up pretty much where they left off and continue. That not a lot is mitigated in that interval between lives, and that's very surprising to me.
@@ -1109,7 +1115,13 @@ Yeah, and I don't really know what to make of those, to tell you the truth. But 
 Well, maybe the whole thing is dependent on our belief systems. Could that be?
 
 [01:59:52] Carol Bowman:  
-Yes, definitely. In fact, one really fascinating aspect of Dr. Stevenson's research is that in different cultures where they have very specific beliefs about reincarnation, in the Pacific Northwest, where there's some native tribes, and in certain tribes in Africa, if they have very specific beliefs on how we reincarnate, like you come back to the same family or whatever it is, it seems that belief creates what happens in a future incarnation. So that's really fascinating.
+Yes, definitely. In fact, one really fascinating aspect of Dr. Stevenson's research is that in different cultures where they have very specific beliefs about reincarnation, in the Pacific Northwest, where there's some native tribes, and in certain tribes in Africa, if they have very specific beliefs on how we reincarnate, like you come back to the same family or whatever it is, it seems that belief creates what happens in a future incarnation.
+
+[02:00:30] Art Bell:  
+Huh.
+
+[02:00:31] Carol Bowman:  
+So that's really fascinating.
 
 [02:00:34] Art Bell:  
 So, in other words, we create our own future. We- did you see What Dreams May Come? You must have seen it.

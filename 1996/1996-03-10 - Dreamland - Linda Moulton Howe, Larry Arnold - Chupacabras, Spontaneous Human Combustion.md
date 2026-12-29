@@ -463,7 +463,7 @@ And we stated that either they dismiss SHC outright or they mislabel it. But the
 Evidence of an accelerant?
 
 [00:50:34] Larry Arnold:  
-No evidence of an accelerant whatsoever. That indeed was looked for, and none was found. Dr. Clendenin, now this is a professional medical physician back in 1885, pronounced cause of death. It appears to be almost combustion. He is not the only physician trained medically to say that people can, on rare occasions, die by this very aberrant, infrequent, and quite mystifying process called almost combustion.
+No evidence of an accelerant whatsoever. That indeed was looked for, and none was found. Dr. Clendenen, now this is a professional medical physician back in 1885, pronounced cause of death: a case of spontaneous combustion. He is not the only physician trained medically to say that people can, on rare occasions, die by this very aberrant, infrequent, and quite mystifying process called spontaneous combustion.
 
 [00:50:59] Art Bell:  
 All right. Well, a lot of this is by necessity going to be a little gross, but I've got to ask about this. I know a number of very obese people. Thankfully, I'm not one of them. But you know, anybody who's ever seen a fat fire on the stove knows that fat can burn like crazy and it's almost unstoppable. You can't throw water on it. You've got to smother it. And so there have been a lot of people over the years when this subject has come up, who've said, "Well, it's human fat." How much evidence is there that it might be that?

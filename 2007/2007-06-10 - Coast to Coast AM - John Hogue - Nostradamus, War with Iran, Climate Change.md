@@ -305,7 +305,13 @@ Hi, Art. How are you?
 I'm just fine.
 
 [00:33:25] Caller 6:  
-Hey, just wanted to. Longtime listener, started hooked up on the radio, listening to you around 1997, and then you and George hooked up on me, keeping me awake almost until 11, maybe midnight, sometime later too. But you guys are doing an amazing job. I have one thing to talk to you about.
+Hey, just wanted to. Longtime listener, started hooked up on the radio, listening to you around 1997,
+
+[00:33:32] Art Bell:  
+Yes.
+
+[00:33:32] Caller 6:  
+and then you and George hooked up on me, keeping me awake almost until 11, maybe midnight, sometime later too. But you guys are doing an amazing job. I have one thing to talk to you about.
 
 [00:33:47] Art Bell:  
 Yes.

@@ -2093,13 +2093,28 @@ Okay, good. I don't know who he is. I thought maybe he was related to Jimmy. I t
 Anyway, the answer is no. A solid no, no.
 
 [02:41:36] Caller 12:  
-Okay, Michael, do you remember the day that Congress had to vote on the Patriot Act, and they had that anthrax scare in the building, in Washington, recently, in the last year?
+Okay, Michael, do you remember the day that Congress had to vote on the Patriot Act, and they had that anthrax scare in the building,
+
+[02:41:45] Michael Fumento:  
+Yes.
+
+[02:41:45] Caller 12:  
+in Washington, recently,
+
+[02:41:47] Michael Fumento:  
+Yes.
+
+[02:41:48] Caller 12:  
+or in the last year?
 
 [02:41:48] Michael Fumento:  
-Yeah. Yes. Okay.
+Yes.
 
-[02:41:50] Caller 12:  
-Well, it's very funny. One of the people in the Senate or in the Congress wrote a book about this, and he said it was so convenient that the day that the government had to vote on the Patriot Act, that everyone was rushed out of the building, and they never had time to read the Patriot Act yet they were forced to sign it the next day.
+[02:41:49] Art Bell:  
+Yes.
+
+[02:41:49] Caller 12:  
+Okay. Well, it's very funny. One of the people in the Senate or in the Congress wrote a book about this, and he said it was so convenient that the day that the government had to vote on the Patriot Act, that everyone was rushed out of the building, and they never had time to read the Patriot Act yet they were forced to sign it the next day.
 
 [02:42:08] Art Bell:  
 That's interesting.

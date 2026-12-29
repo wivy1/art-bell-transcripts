@@ -2316,10 +2316,16 @@ I think I've got it.
 And in straight through, nothing but it was nothing but evil, right through—
 
 [02:32:13] Art Bell:  
-The nines. All right, we'll call that story of the nines. I appreciate the call. That sounds like a curse, doesn't it? Would it be almost unbearable, wouldn't it, watching something like that unfold? Once you had figured out what was going on and you had it plotted on the map the way he did, to watch it unfold and just move across nines. Ah, East of the Rockies, you're on the air.
+The nines. All right, we'll call that story of the nines. I appreciate the call. That sounds like a curse, doesn't it? Would it be almost unbearable, wouldn't it, watching something like that unfold? Once you had figured out what was going on and you had it plotted on the map the way he did, to watch it unfold and just move across nines. Ah, East of the Rockies, you're on the air. Hi.
 
 [02:32:39] Caller 18:  
-Hi. Hi, Art. Hello. Yeah, I've got some good ones for you. I grew up in a haunted house.
+Hi, Art.
+
+[02:32:40] Art Bell:  
+Hello.
+
+[02:32:41] Caller 18:  
+Yeah, I've got some good ones for you. I grew up in a haunted house.
 
 [02:32:45] Art Bell:  
 You grew up in a haunted house?

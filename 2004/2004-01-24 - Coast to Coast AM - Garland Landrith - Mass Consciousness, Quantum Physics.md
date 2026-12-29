@@ -682,13 +682,19 @@ And that was one of the best shows you ever did. I've been listening for about 1
 You know, well, after we did that program, there were many, many, many, many, many internet investigations, and there are those who claim that they found Dr. Reed or one of his associates that it was all bogus. But you know, I had him on several times, and his story always remained consistent. And of course, he had photographs, and it was it remains to me an intriguing story. And I don't know that it's all been busted as some sort of myth or put on or any of the rest of it, but I know there have been investigations. A very, very interesting story. West of the Rockies, you are on the air. Hello. Hello.
 
 [00:39:53] Caller 14:  
-Yes, hello. Hey, Art, how you doing?
+Hello.
+
+[00:39:53] Art Bell:  
+Yes, hello.
+
+[00:39:54] Caller 14:  
+Hey, Art, how you doing?
 
 [00:39:56] Art Bell:  
 I'm doing all right. Turn your radio off and-
 
 [00:39:58] Caller 14:  
-It's off.
+It's off. It's off.
 
 [00:39:59] Art Bell:  
 All right. Very good. You're in a truck, aren't you?
@@ -2229,10 +2235,16 @@ Yes, but it seems to me that the number of people who are getting together, even
 I think, thanks to you and your show, I really do. I think you have changed to help change the collective consciousness. I really do.
 
 [02:25:36] Art Bell:  
-Yeah. Well, you and I, I think, though, may have different ideas about what's going on as a result of it. Anyway, Wildcard Line, you're on the air with Doctor Garland Landrith. Hello. Hello.
+Yeah. Well, you and I, I think, though, may have different ideas about what's going on as a result of it. Anyway, Wildcard Line, you're on the air with Doctor Garland Landrith. Hello.
+
+[02:25:48] Caller 16:  
+Hello.
+
+[02:25:48] Art Bell:  
+Hello.
 
 [02:25:49] Caller 16:  
-Hello. Yes. How are you doing, Art? You have a wonderful show. I just wanted to tell you that, and I have a question for the doctor.
+Well, yes. How are you doing, Art? You have a wonderful show. I just wanted to tell you that, and I have a question for the doctor.
 
 [02:25:57] Art Bell:  
 Yes.
@@ -2475,7 +2487,13 @@ Okay, did you get all that, doctor?
 I couldn't hear the question.
 
 [02:39:51] Art Bell:  
-Really? Oh. Oh, gee. Well, she was saying the power could be used for conscious evolution or subconscious deevolution.
+Really?
+
+[02:39:51] Caller 20:  
+Oh.
+
+[02:39:52] Art Bell:  
+Oh, gee. Well, she was saying the power could be used for conscious evolution or subconscious deevolution.
 
 [02:40:02] Caller 20:  
 Unconscious.
@@ -2493,13 +2511,31 @@ Yes, but you see, I get the same nervous tic when I listen to you say that as I 
 Hello.
 
 [02:41:17] Art Bell:  
-Hi. Turn your radio off for me, please. That's number one. Hello. Yes, hello.
+Hi. Turn your radio off for me, please. That's number one. Oh-
+
+[02:41:22] Caller 21:  
+Hello.
+
+[02:41:23] Art Bell:  
+Yes, hello.
 
 [02:41:24] Caller 21:  
 I'd like very much to have a word, if I may.
 
 [02:41:27] Art Bell:  
-You may. Hello. You may, if you'll turn your radio off. Oh. Hello. I'm going to hang up if you don't.
+You may.
+
+[02:41:28] Caller 21:  
+Hello.
+
+[02:41:28] Art Bell:  
+You may, if you'll turn your radio off.
+
+[02:41:30] Caller 21:  
+Oh. Hello.
+
+[02:41:31] Art Bell:  
+I'm going to hang up if you don't.
 
 [02:41:33] Caller 21:  
 Oh goodness! Hey, I hear you, and I'm trying to get this radio off.

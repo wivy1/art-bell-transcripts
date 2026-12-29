@@ -658,10 +658,10 @@ So that's why I think that first, using first using this tool, to discern who we
 Hey Ed, you don't have any idea what these cattle mutilations are, do you?
 
 [00:56:42] Edward A. Dames:  
-Yes. Yeah. I did.
+Yes.
 
 [00:56:44] Art Bell:  
-You happen to hear last night's program first hour?
+All right. Did you happen to hear last night's program first hour?
 
 [00:56:48] Edward A. Dames:  
 I did.
@@ -2264,7 +2264,19 @@ I don't have time. There's too many books out there, and you know, the time that
 Yeah. Yeah. I mean, I'm not interested. I'm just not interested.
 
 [02:38:05] Caller 16 (Robert):  
-Could I go to Mel's Holes? Number one, have you well have you thought about especially the second one? And the second thing I'd like to respect that would be the mentioning of the two packages of 1943 FDR dimes, mint B's in Bravo, I believe. Yes, correct. Those dimes.
+Could I go to Mel's Holes? Number one, have you well have you thought about especially the second one? And the second thing I'd like to respect that would be the mentioning of the two packages of 1943 FDR
+
+[02:38:25] Art Bell:  
+Dimes.
+
+[02:38:26] Caller 16 (Robert):  
+Mint B as in Bravo, I believe.
+
+[02:38:29] Art Bell:  
+Yes, correct.
+
+[02:38:30] Caller 16 (Robert):  
+Those are dimes.
 
 [02:38:31] Art Bell:  
 Yes. All right. Mel's holes would be a really good subject to look into. Now

@@ -2133,10 +2133,10 @@ I'm not exactly sure it's the kind of project you want.
 No, I think it would be quite interesting.
 
 [02:09:29] Art Bell:  
-Really? Yes.
+Really?
 
-[02:09:31] Ed Dames:  
-Now let's see. There were I'd have to research it because I'm not that familiar with what we have to detail this out and make sure that we articulate what we call the remote viewing cue correctly.
+[02:09:30] Ed Dames:  
+Yes. Now let's see. There were I'd have to research it because I'm not that familiar with what we have to detail this out and make sure that we articulate what we call the remote viewing cue correctly.
 
 [02:09:48] Art Bell:  
 You're never going to hang up the Doctor Doom hat. You're never going to do it. The third secret of Fatima.

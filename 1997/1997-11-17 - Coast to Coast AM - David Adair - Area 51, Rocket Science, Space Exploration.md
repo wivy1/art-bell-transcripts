@@ -1481,7 +1481,13 @@ So you landed. You landed at Groom Lake Area 51.
 Yeah, we roll right in and roll to the stop. And there's three big hangars there, and we went into the center hangar.
 
 [01:34:28] Art Bell:  
-And by the way, for anybody who doubts that, we have on my website a picture of the so-called non-existent Area 51, taken by I think a Russian satellite. But it is indeed a picture of Area 51, and you can see the three big hangars that David's talking about right now. Yeah. The biggest one being in the center.
+And by the way, for anybody who doubts that, we have on my website a picture of the so-called non-existent Area 51, taken by I think a Russian satellite. But it is indeed a picture of Area 51, and you can see the three big hangars that David's talking about right now.
+
+[01:34:49] David Adair:  
+Yeah.
+
+[01:34:49] Art Bell:  
+The biggest one being in the center.
 
 [01:34:51] David Adair:  
 Yeah, that's one we went to, and when we landed there, when we did a flyover, you could see south of the facility the parachutes. My rocket made it there, and I was pretty happy about that.
@@ -2630,13 +2636,25 @@ Yeah, you know, politically, I'm pretty much of a libertarian. You know, hands o
 But my personal opinion, now I'm also pretty traditional. It's me. It's wrong, but that's not my place to decide.
 
 [02:39:02] Art Bell:  
-Okay, glad you answered. East of the Rockies, you're on the air with David Adair and Art Bell. Hello there. Hi. Hi. Where are you?
+Okay, glad you answered. East of the Rockies, you're on the air with David Adair and Art Bell. Hello there.
+
+[02:39:07] Caller 10:  
+Hi. How you doing?
+
+[02:39:08] Art Bell:  
+Hi. Where are you?
 
 [02:39:09] Caller 10:  
 I'm in South Texas.
 
 [02:39:10] Art Bell:  
-South Texas. Yeah. All right. Well, do you have a question?
+South Texas.
+
+[02:39:12] Caller 10:  
+Yeah.
+
+[02:39:12] Art Bell:  
+All right. Well, do you have a question?
 
 [02:39:13] Caller 10:  
 Yeah, I wanted to ask him if he would make any connection to the AFTI program.
@@ -3392,7 +3410,13 @@ Yeah, it's sad.
 Sad but true. First-time caller line, you're on the air with Art Bell and David Adair. Hello.
 
 [03:11:07] Caller 21 (Joe):  
-Hello. Hello. Hi, Art. This is Joe from San Francisco.
+Hello.
+
+[03:11:08] Art Bell:  
+Hello.
+
+[03:11:09] Caller 21 (Joe):  
+Hi, Art. This is Joe from San Francisco.
 
 [03:11:12] Art Bell:  
 Hi, Joe.

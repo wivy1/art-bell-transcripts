@@ -195,10 +195,10 @@ The energies that are involved in this are unimaginable. We think of the Earth a
 Well, I think what we think is that because it's never changed in our lifetimes, it's hard for us to imagine nature, from our point of view, turning against us in such a way. It's just hard to imagine. It's one of those stable things, like you say, standing on the earth. Nature just doesn't do that. There's weather ups and downs, but there's sort of a general average that's pleasing to humanity. Well, that may not always be so. Bottom of the hour, Whitley, and we'll be right back. I'm Art Bell.
 
 [00:20:13] Ross Mitchell (recording):  
-To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033.  First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network. It is.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033.  First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
-[00:21:10] Art Bell:  
-Good morning, everybody. I want to quote just a little bit here from the National Academy of Sciences because we spoke about it, but we didn't tell you what they said. In part, now this is a byline Robert C. Cowen, a special with the Christian Science Monitor, and the headline is interesting. It says, "Be prepared: sudden shifts in climate coming." "If you're concerned about forecasts of long-term global warming, you might be worried about the wrong thing. U.S. National Academy of Sciences warns that sudden, unexpected climate change on a scale that could cause widespread drought or plunge Earth into a deep freeze poses a more immediate danger. The evidence? Embedded in ancient tree rings and ice cores are signs that quick, drastic change is a fundamental characteristic of Earth's climate. These data show that the climate can switch abruptly from one mode, such as an ice age, to another, such as a milder interglacial period, climatologists say." We'll be right back. One more line here from the National Academy of Sciences. This is just out. "In a sense, the report notes, humanity has been living in the meteorological equivalent of a fool's paradise." These are strong words from these people, Whitley. Strong words indeed.
+[00:21:08] Art Bell:  
+It is. Good morning, everybody. I want to quote just a little bit here from the National Academy of Sciences because we spoke about it, but we didn't tell you what they said. In part, now this is a byline Robert C. Cowen, a special with the Christian Science Monitor, and the headline is interesting. It says, "Be prepared: sudden shifts in climate coming." "If you're concerned about forecasts of long-term global warming, you might be worried about the wrong thing. U.S. National Academy of Sciences warns that sudden, unexpected climate change on a scale that could cause widespread drought or plunge Earth into a deep freeze poses a more immediate danger. The evidence? Embedded in ancient tree rings and ice cores are signs that quick, drastic change is a fundamental characteristic of Earth's climate. These data show that the climate can switch abruptly from one mode, such as an ice age, to another, such as a milder interglacial period, climatologists say." We'll be right back. One more line here from the National Academy of Sciences. This is just out. "In a sense, the report notes, humanity has been living in the meteorological equivalent of a fool's paradise." These are strong words from these people, Whitley. Strong words indeed.
 
 [00:22:38] Whitley Strieber:  
 Yeah, fool's paradise. Right. Well, you know, I was thinking when you were reading the story about the National Science Foundation that people must be wondering, well, what is the signal? Is there anything that can give us some kind of warning? And actually, there is.
@@ -951,7 +951,13 @@ Well, I've had all of these emails because now you've been on with me a number o
 Yes, we have the same kind of response.
 
 [01:15:44] Art Bell:  
-You do. Yeah. All right, number four.
+You do.
+
+[01:15:45] Barbara McBeath:  
+Mm-hmm.
+
+[01:15:45] Art Bell:  
+Yeah. All right, number four.
 
 [01:15:49] Barbara McBeath:  
 This one, we were at a funeral parlor, and you will hear Roger say he was talking to one of the employees that worked there.
@@ -2334,7 +2340,13 @@ Yeah, good question. Why don't you tell them what the optimal equipment is, you 
 For one, it doesn't take a special kind of microphone. We do. We use an external mic, and that cuts down on the inner noise of the recorder itself.
 
 [02:36:14] Art Bell:  
-Yeah, people will notice that cassette recorders have motors in them, and so that generates a little bit of noise all by itself. So if you use an external mic, you are away from that mechanical aspect. That's correct. Right.
+Yeah, people will notice that cassette recorders have motors in them, and so that generates a little bit of noise all by itself. So if you use an external mic, you are away from that mechanical aspect.
+
+[02:36:25] Brendan Cook:  
+That's correct.
+
+[02:36:26] Art Bell:  
+Right.
 
 [02:36:27] Brendan Cook:  
 And other than that, the only reason-I mean-we use microcassette recorders, and the only reason we use that is so it's portable. We can carry that around with us everywhere. Any tape recorder will work. I mean, it really doesn't matter as long as you're using a brand new tape. It'll work.

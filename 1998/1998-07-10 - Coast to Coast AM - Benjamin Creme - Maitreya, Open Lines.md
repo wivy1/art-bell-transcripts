@@ -974,7 +974,19 @@ Well, I would do that.
 Yes, well, I'm sure you would because you're an enlightened man. But the media as a whole, over the years,
 
 [01:24:12] Art Bell:  
-Ah, to hell with them. To hell with them. Look, do you really want a good forum for him? I will give it.
+Ah, to hell-
+
+[01:24:13] Benjamin Creme:  
+Very, very reluctant to-
+
+[01:24:14] Art Bell:  
+Ah, hell with them. Yeah, to hell with them. Look, do you-
+
+[01:24:16] Benjamin Creme:  
+Take this story seriously.
+
+[01:24:17] Art Bell:  
+Do you really want a good forum for him? I will give it.
 
 [01:24:23] Benjamin Creme:  
 Well, very soon he has been invited by one of the major networks in this country, one of the big four, and he will appear. They have an arrangement that when he gives the time, he can appear. I think within a few days, and he has simply been waiting for an event which he predicted in 1988, with a whole series of predictions, one by one of which have come true, and this one is of a world stock market crash, which he said would begin in Japan. In 1988, the Nikkei average of Japan stood at 40,000. Within a couple of years, it had come right down to 14,000 points, and for the last couple of years, as you know, it's hovered around 14,000 to maybe 17,000 points.

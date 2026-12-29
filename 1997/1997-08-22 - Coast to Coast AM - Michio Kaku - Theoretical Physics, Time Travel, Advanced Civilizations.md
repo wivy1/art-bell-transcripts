@@ -1110,7 +1110,13 @@ And you know the fact that the Mir is falling apart shows us graphically that sp
 All right, Wildcard line. You're on the air with Dr. Kaku. Hi.
 
 [02:05:21] Caller 2 (Dan):  
-Good morning. This is Dan in Virginia. Yes, sir. Doctor, first of all, I'd like to comment on the way you're taking this higher dimensional physics and putting it in layman terms. I appreciate that very much. My question is: Have you found any information in the crop circles as far as keys to understanding higher dimensional physics? I know Doug Ruby has found a way of interpreting some of these crop circles, which he indicates are showing us how to build.
+Good morning. This is Dan in Virginia.
+
+[02:05:23] Art Bell:  
+Yes, sir.
+
+[02:05:24] Caller 2 (Dan):  
+Doctor, first of all, I'd like to comment on the way you're taking this higher dimensional physics and putting it in layman terms. I appreciate that very much. My question is: Have you found any information in the crop circles as far as keys to understanding higher dimensional physics? I know Doug Ruby has found a way of interpreting some of these crop circles, which he indicates are showing us how to build.
 
 [02:05:53] Art Bell:  
 You may not be familiar with Doug Ruby, Doctor. Let me begin by asking you about the crop circle phenomenon. It is intensely interesting. It obviously is more than a couple of guys running around with boards and chains, and they are becoming these crop circles are becoming increasingly complex and increasingly frequent. This is the biggest year yet, and they are absolutely astounding. What is a likely explanation? Is there one?

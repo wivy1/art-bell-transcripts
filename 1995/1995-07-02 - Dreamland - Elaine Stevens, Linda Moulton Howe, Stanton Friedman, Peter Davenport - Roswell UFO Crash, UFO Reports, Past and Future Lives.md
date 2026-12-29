@@ -1930,7 +1930,13 @@ See, I consider that to be- you could do enough research to know the person coul
 They did. They did. The hairs on the back of my neck stood straight out.
 
 [01:59:13] Art Bell:  
-All right, east of the Rockies, you're on the air with Elaine Stevens. Hi. Hi. I can barely hear you.
+All right, east of the Rockies, you're on the air with Elaine Stevens. Hi.
+
+[01:59:16] Caller 9:  
+Hi.
+
+[01:59:17] Art Bell:  
+I can barely hear you.
 
 [01:59:19] Caller 9:  
 Okay, can you hear me better now?

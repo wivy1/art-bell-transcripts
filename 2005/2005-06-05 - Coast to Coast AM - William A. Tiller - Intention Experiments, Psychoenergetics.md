@@ -24,10 +24,10 @@ Hey, Art. This is Adam. How's it going? From Illinois.
 Just fine, Adam.
 
 [00:10:01] Caller 1 (Adam):  
-I actually had a question about the Japanese scientists drilling to the center of the Earth. But first, I-
+I actually had a question about the Japanese scientists drilling to the center of the Earth. But first, I actually wanted to say-
 
 [00:10:07] Art Bell:  
-Actually let me correct that a little. They're drilling to the mantle. There is a soft nugget core, right? They're not going to the core. They're going to the mantle between us and the core, but it's still very, very deep.
+No, let me correct that a little. They're drilling to the mantle. There is a soft nugget core, right? They're not going to the core. They're going to the mantle between us and the core, but it's still very, very deep.
 
 [00:10:22] Caller 1 (Adam):  
 Okay, and that's supposed to be the deepest hole ever, though, correct?

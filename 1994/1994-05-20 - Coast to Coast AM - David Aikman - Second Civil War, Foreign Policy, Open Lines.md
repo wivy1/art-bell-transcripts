@@ -3208,8 +3208,8 @@ Uh-huh. Yeah, that's what I thought. You'd go ahead and-
 [03:07:04] Caller 47 (Nick the Radical):  
 You've got to understand history.
 
-[03:07:06] Caller 48:  
-Cop out and go with the right wingers, like your party does, on every single issue.
+[03:07:05] Caller 48:  
+And take that cheap cop out and go with the right wingers, like your party does, on every single issue.
 
 [03:07:09] Caller 47 (Nick the Radical):  
 But that was a power that we learned from England when the king could have a legislator arrested in Parliament and be a dictator.

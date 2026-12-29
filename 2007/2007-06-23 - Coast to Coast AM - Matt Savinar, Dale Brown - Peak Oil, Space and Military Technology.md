@@ -935,7 +935,13 @@ Thank you.
 But I'm saying this because whatever you write in the future, millions of us will read. Expressing yourself that long after you retire, how much we're going to enjoy in future generations of all that you write about. So please consider writing even more.
 
 [02:12:29] Art Bell:  
-Perhaps so, but the real writer is right here, Dale. All right, so go ahead.
+Perhaps so, but the real writer is right here, Dale.
+
+[02:12:31] Caller 2 (Bob):  
+All right.
+
+[02:12:32] Art Bell:  
+So go ahead.
 
 [02:12:33] Caller 2 (Bob):  
 Yes, Mr. Brown. Before I ask you the question and a quick statement first, I want to say, run for office. I'll vote for you.

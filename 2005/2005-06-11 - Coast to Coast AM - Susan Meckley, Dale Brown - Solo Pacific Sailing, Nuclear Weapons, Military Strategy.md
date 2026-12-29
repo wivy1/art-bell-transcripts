@@ -1333,7 +1333,7 @@ Yeah, well, yeah, I do understand that. So you're telling me that that did produ
 Yes, uh huh, very definitely.
 
 [01:36:42] Art Bell:  
-And I'm sure some revisions in the psychological profiling.
+Wow. And I'm sure some revisions in the psychological profiling.
 
 [01:36:46] Dale Brown:  
 The whole psychological test thing, you know, it you didn't really know that you were going through a psychological test. I think it was a combination of the regular flight surgeons and I think people in the squadron, and you know, one or two experts here and there that would observe your work. It wasn't really that you sat down with a psychiatrist and he asked you certain questions about warfare, about killing, and things like that.
@@ -1420,13 +1420,19 @@ Yes.
 Let's see. How much do you know about the real Dreamland?
 
 [01:42:53] Dale Brown:  
-What I know about Dreamland is I've seen more and more detailed satellite photos of it.
+What I know about Dreamland is, is I don't- I've seen more and more detailed satellite photos of it.
 
 [01:43:00] Art Bell:  
 Yes.
 
 [01:43:01] Dale Brown:  
-Talked to some people who have worked out there. Ah. You know, talk to some people from Nellis who go out there on a regular basis.
+Talked to some people who have worked out there.
+
+[01:43:04] Art Bell:  
+Ah.
+
+[01:43:04] Dale Brown:  
+You know, talked to some people from Nellis who go out there on a regular basis.
 
 [01:43:08] Art Bell:  
 Yes.

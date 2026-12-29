@@ -251,10 +251,10 @@ Right.
 There are only two possibilities: either time is infinite or it had a beginning. And if it's infinite, that in itself is quite a jolting commentary. Can you think of anything else that's infinite? Probably not. What we are beginning to conclude in cosmology today is that the Big Bang was literally the beginning of everything. And what we therefore have to do is divorce ourselves from what we're naturally inclined to do, and that is to make a human-like analogy. And what we're inclined to think of is a huge room, like a giant auditorium, and in that auditorium there is an enormous blast, like a huge dynamite cap going off.
 
 [00:34:15] Art Bell:  
-In
+Mm-hmm.
 
 [00:34:15] Richard Berendzen:  
-Which case, you can logically ask, what happened a second before the explosion? If, however, the modern cosmologist is right, there was no space and there was no time before that explosion. Why would there be no time? Because Einstein taught us that space and time are indelibly linked together. If there was no space, there was no time. Was there any space? Did the explosion then throw material out into space? No. What we think is that the Big Bang brought forth space and time together, and what has been expanding ever since has been both. So time has been continuing, and space has been expanding.
+In which case, you can logically ask, what happened a second before the explosion? If, however, the modern cosmologist is right, there was no space and there was no time before that explosion. Why would there be no time? Because Einstein taught us that space and time are indelibly linked together. If there was no space, there was no time. Was there any space? Did the explosion then throw material out into space? No. What we think is that the Big Bang brought forth space and time together, and what has been expanding ever since has been both. So time has been continuing, and space has been expanding.
 
 [00:34:58] Art Bell:  
 Could you say then that without mass to measure, and without point A to point B to measure too, there could be there there could be no time?

@@ -2753,10 +2753,10 @@ Happy birthday, by the way.
 Thank you.
 
 [01:59:52] Caller 39 (Dan):  
-The guy that just called, he was talking about the repeat of Dreamland last night. Yes.
+The guy that just called, he was talking about the repeat of Dreamland last night.
 
-[01:59:57] Art Bell:  
-Oh, he was.
+[01:59:56] Art Bell:  
+Yes. Oh, he was?
 
 [01:59:58] Caller 39 (Dan):  
 Yeah, he was talking about Tanark.
