@@ -784,7 +784,7 @@ Is not?
 No.
 
 [01:06:20] Caller 4:  
-So is we are trying to go up to the highest to get to the heavens?
+So is we are trying to go up to the highest to get to the heavens, or-
 
 [01:06:24] Bruce Goldberg:  
 Right. The problem is that you see, unfortunately, I explain this more in my older book, Past Lives, Future Lives, which has a complete dissertation about the different plane concepts. We're on the Earth plane. This is the lowest of five planes that make up the karmic cycle. Therefore, the thirteenth plane is what you would call the God plane or heaven, Nirvana, whatever you want to call it. There is no communication between the God plane or manifestations and the Earth plane. All you can get are what's on the lower five planes. 

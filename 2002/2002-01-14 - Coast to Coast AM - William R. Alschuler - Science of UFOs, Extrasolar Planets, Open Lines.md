@@ -1148,7 +1148,19 @@ There could be.
 But if you imagine life is relatively common, although you certainly can imagine it might not develop along the exact same lines ours has. If you imagine that every now and then one invents radar or something like it that would emit some sort of recognizable signal, then shouldn't we have heard something by now?
 
 [01:09:35] William R. Alschuler:  
-Well, a number of people think that's true, and think further the fact that we haven't suggests that there isn't any life out there. But there are several things that get in the way. One is just simple geometry. Even our extremely powerful radars, the farther they get, the weaker the signal gets. Those signals are spreading out in space, and they get to be fainter and fainter. And pervading all of space in the galaxy, there is natural radio noise, which comes from many different sources. Every star emits some. Sun does.
+Well, a number of people think that's true, and think further the fact that we haven't suggests that there isn't any life out there. But there are several things that get in the way. One is just simple geometry. Even our extremely powerful radars, the farther they get, the weaker the signal gets.
+
+[01:09:52] Art Bell:  
+True.
+
+[01:09:52] William R. Alschuler:  
+Those signals are spreading out in space,
+
+[01:09:54] Art Bell:  
+True.
+
+[01:09:55] William R. Alschuler:  
+and they get to be fainter and fainter. And pervading all of space in the galaxy, there is natural radio noise, which comes from many different sources. Every star emits some. Sun does.
 
 [01:10:07] Art Bell:  
 So eventually, that signal would get lost in the noise level.
@@ -1608,8 +1620,14 @@ Yes.
 [01:48:11] William R. Alschuler:  
 And they were about 100 feet above me, and they shook me every single time.
 
-[01:48:16] Art Bell:  
-Well, a C-130 definitely would have done that, but I found that completely insulting, totally insulting. And so, therefore, one has to, you know, one has to wonder. Either could we have? Do you know of anybody working on any technology that sounds like that?
+[01:48:15] Art Bell:  
+Hmm. Well, a C-130 definitely would have done that.
+
+[01:48:19] William R. Alschuler:  
+Yeah.
+
+[01:48:19] Art Bell:  
+But I found that completely insulting, totally insulting. And so, therefore, one has to, you know, one has to wonder. Either could we have? Do you know of anybody working on any technology that sounds like that?
 
 [01:48:37] William R. Alschuler:  
 No, I really don't. I've looked, but I don't. That doesn't mean it doesn't exist. As I said. My contacts in the secret world aren't super fantastic, but I've also looked for you know all those sort of reports of speculative physics. There are various parts of the government which have directorates which work on speculative problems. It's not out of the question people can be working on something that doesn't look like at first glance it's conventional physics. I know that there are projects funded that don't, but I don't know of anybody who's working on something with those characteristics.

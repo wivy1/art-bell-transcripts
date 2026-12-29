@@ -956,7 +956,13 @@ That'd be big news, all right. And he came back to you and said, "Guess what?"
 Yeah, he denied it.
 
 [00:36:03] Art Bell:  
-Huh? Well, I can understand why. And so included in both of the polygraph tests you took, or was it just one, the question about what the scientist had said?
+Huh.
+
+[00:36:05] Bob White:  
+Well, I can understand why.
+
+[00:36:05] Art Bell:  
+And so included in both of the polygraph tests you took, or was it just one, the question about what the scientist had said?
 
 [00:36:15] Bob White:  
 Yes, and I and also I named his name.
@@ -2087,10 +2093,22 @@ Well, no, as in well, no, no.
 That's a reunification with that other part of the genetic structure, isn't it?
 
 [02:07:54] David B. Sereda:  
-Well, that's kind of if you're meaning from the movie Taken, becoming.
+Well, that's kind of if you're meaning from the movie Taken, becoming part of—
 
 [02:07:58] Art Bell:  
-Not necessarily. I'm just talking generally now about the stories we get of abductees.
+Not necessarily. I'm just talking
+
+[02:08:00] David B. Sereda:  
+Yeah.
+
+[02:08:00] Art Bell:  
+Generally now
+
+[02:08:01] David B. Sereda:  
+Yeah.
+
+[02:08:01] Art Bell:  
+About the stories we get of abductees.
 
 [02:08:03] David B. Sereda:  
 Right. Yeah. There's the idea of the one mind. I mean, the collective mind, which is you know to me is quite scary actually, to be controlled by a single mind or entity, and everyone lives in a dictatorship in that mind. I think would be horrific.

@@ -497,10 +497,10 @@ That's a good point.
 So to me, what was curious was the entity began at that point to start to move toward me, and then instantaneously, as it began to move toward me, I became instantly paralyzed.
 
 [00:44:44] Art Bell:  
-Now-
+Uh-huh.
 
 [00:44:45] Derrel Sims:  
-I thought that was very strange, and it was frightening. And what was curious about the whole thing?
+Now, I thought that was very strange, and it was frightening. And what was curious about the whole thing?
 
 [00:44:52] Art Bell:  
 Not unusual though in reports.
@@ -668,10 +668,10 @@ Of the abductee.
 Okay.
 
 [00:51:34] Derrel Sims:  
-They will hear in their language.
+They will hear in their language. Unless they-
 
 [00:51:35] Art Bell:  
-Unless they were speaking a what? Texan.
+Then to you they were speaking a what? Texan?
 
 [00:51:40] Derrel Sims:  
 They were speaking just -
@@ -1343,7 +1343,7 @@ As?
 That's where I participated.
 
 [01:30:56] Art Bell:  
-As a teacher?
+As a teacher? Eventually?
 
 [01:30:58] Derrel Sims:  
 One of the things, no, not necessarily. When they found out what skills I had after I got there, when my primary function was providing security for covert operations and, gosh, this is kind of-
@@ -1829,7 +1829,19 @@ Okay, that's impressive.
 Not money.
 
 [01:53:32] Art Bell:  
-Definitely impressive. I guess I want to go back to the very beginning of the show. You know, you said you weren't sure if these were aliens or if these were, entities of some other sort, religious, dimensional. The possibilities are nearly endless, Derrel. You're not at all sure in that category. Are they from Planet X? Are they from?
+Definitely impressive. I guess I want to go back to the very beginning of the show. You know, you said you weren't sure if these were aliens or if these were, entities of some other sort, religious, dimensional. The possibilities are nearly endless, Derrel.
+
+[01:54:00] Derrel Sims:  
+Yeah, yeah.
+
+[01:54:01] Art Bell:  
+You're not at all sure in that category.
+
+[01:54:03] Derrel Sims:  
+No, I-
+
+[01:54:03] Art Bell:  
+Are they from Planet X? Are they from-
 
 [01:54:05] Derrel Sims:  
 I don't think so. But I, the fact is that I don't think anyone ultimately really at this point knows because, like I said, they functioned just like we did in the intelligence community. We lied and we lied about everything. That's what- that's the nature of intelligence. That's what we do. It's called deception.

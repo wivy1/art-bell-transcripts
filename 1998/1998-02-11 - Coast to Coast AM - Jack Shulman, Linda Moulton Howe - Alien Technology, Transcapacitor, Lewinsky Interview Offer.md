@@ -1478,7 +1478,19 @@ Yeah.
 Yeah. It was. I believe it was July 31st, and the date on it was July 31st. So the perception that the consultant had was that in fact it was being placed on a specific duty, from approximately March 13th to 14th, in essence, protecting something from what I think, Linda, you and others have suggested was a UFO flyby.
 
 [02:27:21] Linda Moulton Howe:  
-Well, that was your story to me on tape from the consultant, meaning that the consultant had told you upon looking at the fax or hearing about the fax that. Correct. So it was your consultant's testimony.
+Well, that was your story to me on tape from the consultant, meaning that the consultant had told you upon looking at the fax
+
+[02:27:31] Jack Shulman:  
+Sure.
+
+[02:27:31] Linda Moulton Howe:  
+Or hearing about the fax that this-
+
+[02:27:32] Jack Shulman:  
+Correct.
+
+[02:27:35] Linda Moulton Howe:  
+So it was your consultant's testimony.
 
 [02:27:37] Jack Shulman:  
 Yes, that's correct, and I think what we have discovered-pardon me for saying so-we've discovered additional facts since that time about exactly what Sky Station is, and it apparently it's an airborne-based defensive and assault weapon.

@@ -1229,7 +1229,7 @@ Well, you know, while a lot of people in my audience I know don't agree with you
 100%. Absolutely.
 
 [01:46:35] Art Bell:  
-All right. Let's see what's out there. Wildcard line, you're on there with Joel Rothschild. Hi.
+All right. Let's see what's out there. Wildcard line, you're on the air with Joel Rothschild. Hi.
 
 [01:46:40] Caller 1 (William):  
 Good evening, Art. It's William from Portland.
@@ -1835,10 +1835,10 @@ Well, I'd say yes, wouldn't you?
 I would, but you know, I don't know. I mean, we're off into I don't know, caller. You experienced it. You tell us. I think we lost him. He was.
 
 [02:18:57] Joel Rothschild:  
-I mean, that sounds like it to me. I mean, I think the one thing that's happened, and to me, two things have happened, Art. I got the hate mail, and I got the name calling, and the other thing I got is the stories about people experiencing similar things and different things, in their own way, and that that's an example. Yeah.
+I mean, that sounds like it to me. I mean, I think the one thing that's happened, and to me, two things have happened, Art. I got the hate mail, and I got the name calling, and the other thing I got is the stories about people experiencing similar things and different things, in their own way, and that that's an example.
 
-[02:19:19] Art Bell:  
-Yeah. Exactly.
+[02:19:18] Art Bell:  
+Yeah. Yeah, exactly.
 
 [02:19:21] Joel Rothschild:  
 It's been a catalyst for a lot of people writing me letters and sharing stories that are fairly miraculous that I never would have believed until I lived through it firsthand.

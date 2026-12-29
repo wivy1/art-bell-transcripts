@@ -1092,7 +1092,13 @@ Right.
 Then, it would be very surprising if there wasn't some kind of technology involved to get simply to get an organised, complex culture that can build cities involves so many processes that it would be almost a miracle if there wasn't a technology involved. But at the same time, you know, the evidence for this remains to be confirmed and remains to be established as to whether that's so or not. I like to think, from studying ancient texts, and in this case, particularly relevant are the ancient texts of India, that we may be looking at a society which, in some ways, was very different from ours. If they developed technology, it would have been of a different sort. The primary interest of that society was not particularly technological or material. You can even see this in India today. That millions of people in India spend their entire lives just wandering as pilgrims from place to place, having completely renounced the world because they believe that attachment to the world slows down the progress of the soul. So we can't assume that an earlier society, an earlier civilization, was as interested in technology as we are.
 
 [01:50:15] Art Bell:  
-And perhaps not at all in the sense that we are. It may have been. It may have been a very just. In other words, it could have been a civilization that was based on certain beliefs, based on certain facts that we no longer understand. Correct.
+And perhaps not at all in the sense that we are. It may have been. It may have been a very just. In other words, it could have been a civilization that was based on certain beliefs,
+
+[01:50:29] Graham Hancock:  
+Yes.
+
+[01:50:29] Art Bell:  
+Based on certain facts that we no longer understand. Correct?
 
 [01:50:33] Graham Hancock:  
 I think that's exactly the way that's exactly the way to look at it. That it raises two questions: not only the possibility that great civilizations can be destroyed and lost for thousands of years, almost without trace, but also that the pattern in which a civilization evolves is not necessarily fixed in the model that we have today. Perhaps there are other ways for this to happen. Perhaps our kind of global dominant society today is only one of many routes that human beings could take, and perhaps not even necessarily the best.
@@ -1451,10 +1457,10 @@ I haven't concerned myself with areas further back than the end of the last ice 
 Are possibly coming and going at intervals?
 
 [02:29:51] Graham Hancock:  
-Yeah.
+Yeah. Yeah.
 
 [02:29:51] Art Bell:  
-Yeah. All right. Well, let's go to the phones. A lot of people want to ask you questions. West of the Rockies, you're on the air with Graham Hancock. Hello.
+So, all right. Well, let's go to the phones. A lot of people want to ask you questions. West of the Rockies, you're on the air with Graham Hancock. Hello.
 
 [02:29:58] Caller 16 (Eileen):  
 Hi, is it me then?
@@ -2110,8 +2116,11 @@ It's a couple of landmasses. Yeah.
 [03:06:25] Art Bell:  
 Yes.
 
+[03:06:25] Graham Hancock:  
+Submerged under the ice.
+
 [03:06:25] Caller 29 (Jim):  
-Okay. What is the percentage of landmass versus the percentage of ice mass?
+Okay. What is- what is the percentage of landmass versus the percentage of ice mass?
 
 [03:06:31] Graham Hancock:  
 I actually don't know. I'm not. I'm honestly not sure.

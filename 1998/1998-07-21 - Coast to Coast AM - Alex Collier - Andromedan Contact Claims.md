@@ -2563,7 +2563,13 @@ Yes, sir. Otherwise, why bother? You know, I mean, why?
 Well, there could be a lot of motivations. People could imagine motivations. People could imagine selling books, making income-
 
 [03:00:48] Alex Collier:  
-It only costs us money, Art. It only costs us money. Yeah. You know, I hear what you're saying, and thank you. But you know, I'm not attached to it. I just I put it out because that's what I promised to do. And whatever anybody wants to do with the information, that's fine. You know, it's not that I don't care, but I'm not attached to it. I can't be. You know, I just I can't be because everybody has their own path. And you know, I don't have all the answers. I'm not some guru, and I don't follow a guru. You know, I'm just trying to put all the pieces together like everybody else because none of this has made sense.
+It only costs us money, Art. It only costs us money.
+
+[03:00:52] Art Bell:  
+Yeah.
+
+[03:00:53] Alex Collier:  
+You know, I hear what you're saying, and thank you. But you know, I'm not attached to it. I just I put it out because that's what I promised to do. And whatever anybody wants to do with the information, that's fine. You know, it's not that I don't care, but I'm not attached to it. I can't be. You know, I just I can't be because everybody has their own path. And you know, I don't have all the answers. I'm not some guru, and I don't follow a guru. You know, I'm just trying to put all the pieces together like everybody else because none of this has made sense.
 
 [03:01:34] Art Bell:  
 I understand. East of the Rockies, you're on the air with Alex Collier. Hello.

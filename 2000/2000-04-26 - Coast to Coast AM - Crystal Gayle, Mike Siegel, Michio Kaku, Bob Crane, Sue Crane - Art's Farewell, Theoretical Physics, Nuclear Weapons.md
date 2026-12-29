@@ -1906,10 +1906,10 @@ But you have friends.
 Yes, it wouldn't take that much really for a physicist to put one together. Now, a hydrogen bomb is more difficult. A hydrogen bomb, you really have to have supercomputers do the calculations for a hydrogen bomb. But an atomic bomb, like I said, accidentally they've gone off spontaneously in accidents.
 
 [03:02:31] Art Bell:  
-Sure,
+Sure, sure.
 
 [03:02:32] Michio Kaku:  
-Sure. Small ones, of course.
+Small ones, of course.
 
 [03:02:33] Art Bell:  
 Well, if ultimately nations don't want to cooperate, and this is a hard question, should they be made deals they can't refuse?

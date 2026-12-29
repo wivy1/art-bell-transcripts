@@ -2220,7 +2220,19 @@ Ah, well, that may well be, but it wasn't me. It was Ben. Trust me, it was Ben, 
 Well, it was great fun for everybody that listened to the webcast on Friday evening, regardless of who did it.
 
 [01:58:33] Art Bell:  
-Yeah. Okay. What? What else? Yes.
+Yeah. Okay.
+
+[01:58:34] Caller 21 (Ray):  
+The other -
+
+[01:58:34] Art Bell:  
+What? What else?
+
+[01:58:35] Caller 21 (Ray):  
+The other thing.
+
+[01:58:36] Art Bell:  
+Yes.
 
 [01:58:37] Caller 21 (Ray):  
 Ah, you had Ed Dames on years ago.
@@ -2732,8 +2744,8 @@ Yes, Art.
 [02:26:09] Art Bell:  
 Yes, sir.
 
-[02:26:09] Caller 28:  
-Yes, sir. Your sound quality is just superb,
+[02:26:10] Caller 28:  
+Your sound quality is just superb,
 
 [02:26:13] Art Bell:  
 Isn't it? Thank you. Well, that reminds me. Let me just take one moment before you continue. It is superb. And listen, folks, trust me on this. If you're not using them, get a set of earbuds from Bob Crane. I'm so serious about this. He's got these new form-fitting earbuds from Bob Crane at the C. Crane Company, and listen to the program in stereo. It'll blow your mind. And I'm sorry, I had to do that. Go ahead.

@@ -495,7 +495,13 @@ Hi. I have a question that I don't know is appropriate to anything, but I've bee
 That's all right. Go ahead.
 
 [00:32:37] Caller 12:  
-My dad had a brain tumor, and he was dying. This was in 2003. Sorry. And just a couple days before he died, he was laying on the couch, with his head facing the sliding glass door, and up came this butterfly, like it was trying to get into the house. And this butterfly was huge. I've never seen a butterfly this big. It stayed at the window, flapping its wings long enough for me to go into the other room, get my camera, and take a picture of it. Well, my dad died a few days later, and I didn't think too much about it. And about a year and a half ago, I got it out, and I was looking at it. This butterfly's body looks human.
+My dad had a brain tumor, and he was dying. This was in 2003.
+
+[00:32:43] Art Bell:  
+Sorry.
+
+[00:32:43] Caller 12:  
+And just a couple days before he died, he was laying on the couch, with his head facing the sliding glass door, and up came this butterfly, like it was trying to get into the house. And this butterfly was huge. I've never seen a butterfly this big. It stayed at the window, flapping its wings long enough for me to go into the other room, get my camera, and take a picture of it. Well, my dad died a few days later, and I didn't think too much about it. And about a year and a half ago, I got it out, and I was looking at it. This butterfly's body looks human.
 
 [00:33:25] Art Bell:  
 Really?

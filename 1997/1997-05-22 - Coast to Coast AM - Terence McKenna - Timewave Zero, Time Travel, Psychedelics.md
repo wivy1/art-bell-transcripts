@@ -1288,7 +1288,19 @@ All right. Yeah, I first discovered you, Art, about three years ago, and I was g
 Yes.
 
 [02:03:09] Caller 8:  
-Now we've got you on CFUN in Vancouver, and we're all real happy about it. Thank you. You keep us up all night. So, Terence, I've read, I think, all of your books, if not most of them, and in True Hallucinations, there's a part where you have a mushroom in the hut with you and your brother, and he makes a sound that you describe, but I think nobody else that you know, unless we were there, we wouldn't understand the sound. Makes the mushroom glow or appear to, and you were speaking before about human consciousness interacting through resonance with the universe around us, and I wonder if you could sort of explain how those two things tie in. And in doing so, I'd like to ask you if you've read The Holographic Universe by Michael Talbot.
+Now we've got you on CFUN in Vancouver, and we're all real happy about it.
+
+[02:03:13] Art Bell:  
+Thank you.
+
+[02:03:13] Caller 8:  
+You keep us up all night. So, Terence,
+
+[02:03:17] Terence McKenna:  
+Sure.
+
+[02:03:18] Caller 8:  
+I've read, I think, all of your books, if not most of them, and in True Hallucinations, there's a part where you have a mushroom in the hut with you and your brother, and he makes a sound that you describe, but I think nobody else that you know, unless we were there, we wouldn't understand the sound. Makes the mushroom glow or appear to, and you were speaking before about human consciousness interacting through resonance with the universe around us, and I wonder if you could sort of explain how those two things tie in. And in doing so, I'd like to ask you if you've read The Holographic Universe by Michael Talbot.
 
 [02:04:02] Terence McKenna:  
 I have read The Holographic Universe. He was a friend of mine. He unfortunately died a few years ago.
@@ -1666,7 +1678,13 @@ Of volcanic venting, it exists on the energy given by volcanic venting.
 So I'm thinking, you know, with the Europa, the moon of Europa, there's probably life, like NASA says, and I'm not sure if they admit to it, but you know, billions of planets could sustain life throughout the universe, and I think that I don't know, maybe this 2012, it just might be an enlightenment where we move to a-
 
 [02:31:04] Art Bell:  
-Well, let me ask you a question, sir. Yeah. Who do you think is more likely to get there first, Terence McKenna or NASA?
+Well, let me ask you a question, sir.
+
+[02:31:06] Caller 15 (Dave):  
+Yeah.
+
+[02:31:07] Art Bell:  
+Who do you think is more likely to get there first, Terence McKenna or NASA?
 
 [02:31:12] Caller 15 (Dave):  
 I would have to say that Terence McKenna in the you know in the public view, but as far as NASA goes,
@@ -1974,7 +1992,13 @@ Oh yes, the end indeed.
 Right, and you probably know that your book, The Quickening, in Matthew chapter 24, was prophesied by Jesus Christ, and he called it the beginnings of sorrows. And when you look that up, it means birth pangs. And you know that when a woman is having a baby, the contractions come closer and closer together.
 
 [02:45:01] Art Bell:  
-Yeah, I know all of that. Yes, I know. Right. I know that, and I am not in denial with regard to it. Nor do I disregard the probability that that connection is the correct connection. I simply explore others as well, which will cause me to be thrown in a volcano eventually.
+Yeah, I know all of that. Yes, I know.
+
+[02:45:04] Caller 20:  
+Right.
+
+[02:45:04] Art Bell:  
+I know that, and I am not in denial with regard to it. Nor do I disregard the probability that that connection is the correct connection. I simply explore others as well, which will cause me to be thrown in a volcano eventually.
 
 [02:45:19] Caller 20:  
 No, but I think you will. I'm hoping in my heart that you do come to a knowledge of the truth. And what I wanted to say about the caller's tone of voice and a lot of well, some Christians. Now I know some Christians are out there and they're militant. And you said like if a UFO landed and an alien appeared, they'd be there with their shotgun.
@@ -2253,10 +2277,16 @@ Volcano, things of the sort. I just started listening to you recently. I've real
 Well, thanks for calling.
 
 [02:56:19] Caller 26 (Phil):  
-Well, I used LSD occasionally when I was younger. I found that it definitely intensified the senses. Ah. I don't know how much enlightenment I gained from it, but. I don't know
+Well, I used LSD occasionally when I was younger. I found that it definitely intensified the senses.
+
+[02:56:31] Art Bell:  
+Ah.
+
+[02:56:32] Caller 26 (Phil):  
+I don't know how much enlightenment I gained from it, but it's-
 
 [02:56:37] Art Bell:  
-How strong are your memories of it?
+I don't know. How strong, how strong are your memories of it?
 
 [02:56:41] Caller 26 (Phil):  
 Oh, very clear. I didn't have any major problems with it. Hallucinations that would cause me to attempt suicide.

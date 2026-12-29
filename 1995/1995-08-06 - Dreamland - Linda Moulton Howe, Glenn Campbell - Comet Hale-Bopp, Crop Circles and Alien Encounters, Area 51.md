@@ -1668,7 +1668,13 @@ No.
 Yo. Well. Okay. Well. Maybe you're - well, this -
 
 [01:43:28] Glenn Campbell:  
-This is a - this is certainly a plausible theory that the aliens need some sort of mineral from Earth, and that's why they're coming here. And one mineral I've heard of from Mr. Jarod is boron. Boron. So invest in boron.
+This is a - this is certainly a plausible theory that the aliens need some sort of mineral from Earth, and that's why they're coming here. And one mineral I've heard of from Mr. Jarod is boron.
+
+[01:43:41] Art Bell:  
+Boron.
+
+[01:43:41] Glenn Campbell:  
+They need boron. So invest in boron.
 
 [01:43:44] Art Bell:  
 Well, I you know I like that idea a lot better than humans as nutritional value.

@@ -1645,10 +1645,10 @@ Good. Good one, caller. Anything else?
 Yes, one more other thing. Going back to computers, putting life into a computer. You go back in the '60s. The Pentagon used to call the biggest computer the Beast. And I'm not getting religious on this, but they say you know even in the Bible or the timeline of the pyramids, it all refers to 666. And whoever takes control of this world or stops it. If you take the word computer, this will give you goosebumps. You take and this goes to numerology. If you take the alphabet, A would be 6, B would be 12, C would be 18. Add up the word computer, and you'll see it comes to 666.
 
 [03:40:31] Art Bell:  
-It doesn't really, and that's interesting.
+Does it really? And that's interesting.
 
 [03:40:34] Caller 10 (William):  
-Put your pencil on the paper, and I just think whoever's going to do damage to this world in Y2K, they will get a hold of it, and I believe in evolution, and I think evolution. There's too many people on the planet, and it's like when I lived in Colorado, there are too many aspen trees in the forest that were smothering the pine trees, and there was a disease that wiped them out. It's the same thing. There's too many people on the planet, and it's going to be the computers that are going to start wiping us out.
+Put- put your pencil on the paper, and I just think whoever's going to do damage to this world in Y2K, they will get a hold of it, and I believe in evolution, and I think evolution. There's too many people on the planet, and it's like when I lived in Colorado, there are too many aspen trees in the forest that were smothering the pine trees, and there was a disease that wiped them out. It's the same thing. There's too many people on the planet, and it's going to be the computers that are going to start wiping us out.
 
 [03:41:10] Art Bell:  
 Well, it may well be. That's what we were discussing a little while ago, and it may be that if one of them actually obtained some sort of consciousness and some sort of emotion, which would be hardly discernible then from a human being, except as it thought logically. Although I suppose then a computer might develop same problems a human has with conflicting emotions.

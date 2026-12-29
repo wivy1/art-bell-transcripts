@@ -1130,7 +1130,13 @@ Correct. And this would work with any
 Fascinating.
 
 [01:23:11] James McCanney:  
-Capacitor. If you took any capacitor and put two plates and a dielectric between it, and you drilled a hole anywhere between in that dielectric between the plates. All the current would flow that through that one path that you created. So that's what he's doing in the atmosphere, and allowing incredible amounts of current to come down that path.
+Capacitor. If you took any capacitor and put two plates and a dielectric between it, and you drilled a hole anywhere between in that dielectric between the plates,
+
+[01:23:16] Art Bell:  
+Mm-hmm.
+
+[01:23:17] James McCanney:  
+all the current would flow that through that one path that you created. So that's what he's doing in the atmosphere, and allowing incredible amounts of current to come down that path.
 
 [01:23:32] Art Bell:  
 Now, where is or was this tower located?

@@ -665,7 +665,13 @@ They begin to see. Well, take Rush Limbaugh, the cochlear implant. He can hear w
 And these are examples where we are becoming transhuman or advanced humans, enhanced humans. All of these terms that are applied, and it is the flip side of being taken over by your machines.
 
 [01:36:49] Art Bell:  
-Maybe, maybe not. Maybe and maybe not. Maybe as that aspect progresses, we finally become so integrated with machines that we are machines.
+Maybe, maybe not.
+
+[01:36:51] Douglas Mulhall:  
+Maybe and maybe not.
+
+[01:36:52] Art Bell:  
+Maybe as that aspect progresses, we finally become so integrated with machines that we are machines.
 
 [01:37:03] Douglas Mulhall:  
 Well, also you have to start talking about what is the definition of a species, because I'll give you an example. When some of these machines start to use DNA replication to create replicas of themselves,

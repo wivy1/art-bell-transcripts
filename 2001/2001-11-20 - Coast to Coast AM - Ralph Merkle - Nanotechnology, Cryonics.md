@@ -421,7 +421,13 @@ Hello. I'm just giggling. I can't help it.
 And nibbling on a pornographic carrot, probably.
 
 [00:26:49] Caller 4 (Valerie):  
-I have to. I have to redefine pornography first of all. And then we need to let the world know that there's a bell out there terrorizing this poor man. My name is Valerie. I'm from Ohio.
+I have to. I have to redefine pornography first of all. And then we need to let the world know that there's an Art Bell out there terrorizing this poor man.
+
+[00:26:59] Art Bell:  
+I'm not terrorizing him.
+
+[00:27:00] Caller 4 (Valerie):  
+My name is Valerie. I'm from Ohio.
 
 [00:27:02] Art Bell:  
 Oh, yes. Uh-huh.
@@ -478,7 +484,13 @@ If not, it probably ought to be.
 I love to see that. Anyway, you know, people say about these ancient civilizations that they were technologically superior, whatever. But the thing is,
 
 [00:29:48] Art Bell:  
-Not now. Here we go again. Okay. Not necessarily superior.
+Not, not, now here we go again.
+
+[00:29:50] Caller 5:  
+Okay.
+
+[00:29:50] Art Bell:  
+Not necessarily superior.
 
 [00:29:52] Caller 5:  
 Right. Exactly. And that's my point. Because, and here's my two cents. Now we have the Earth here tilted at 23.5 degrees or whatever. Plus, you have evidence, solid evidence, of these cataclysmic events. Now, maybe the reason why we supposedly can't access this ancient technology is because the environment itself was different, or maybe the magnetosphere was different. Some people say that there was a watery-like shell around the Earth instead of what we have now. And if the environment was different, maybe those people didn't need like telephones.

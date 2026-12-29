@@ -1310,7 +1310,13 @@ I think all you have to do is invite it.
 That's right.
 
 [01:40:46] Art Bell:  
-That's right. If you invite it.
+You know.
+
+[01:40:46] Neal Sibley:  
+That's right.
+
+[01:40:46] Art Bell:  
+If, if you invite it.
 
 [01:40:49] Neal Sibley:  
 That's right. And I and I and in fact, I had a friend who did this sort of inadvertently. He was a fellow that I told him this story, and he was really intrigued intrigued by it because he was just you know getting in the Bible and becoming a Christian or whatever, and he thought this was a good thing that he needed to talk to. This sounds ridiculous, but he actually did this. He wanted to talk to it. Well, he came back and he didn't tell me this until after it happened. He said it showed up, and he said it was like, and and this was telling the truth. He said it was as if something suddenly just knocked me on the floor, and he said I was paralyzed. And he said it was like a big white dog sitting on top of me. He said I could see my wife in the kitchen. I was trying to scream, nothing would come out. And but then he said when I finally got my wits about, he said I I called on Jesus Christ to remove it, and he said it was gone just like that.

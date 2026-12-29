@@ -2135,7 +2135,13 @@ Calling from Indiana.
 Yes, sir.
 
 [02:36:25] Caller 31:  
-First of all, on the communes, I think that a big part of it, why things didn't work out too well, is that there's too many takers and not enough givers. Now, a commune, you suspect, you're going to have a lot more givers than takers, because they're self-selected that way. But over the long run, it just seems like there's too many takers and not enough givers, and the level of commitment is too low, so that you don't have the stick-to-itiveness and the continuity that you need. That's part of it. So you have a lot of communes that just kind of disintegrate after a while.
+First of all, on the communes, I think that a big part of it, why things didn't work out too well, is that there's too many takers and not enough givers. Now, a commune, you suspect, you're going to have a lot more givers than takers, because they're self-selected that way. But over the long run, it just seems like there's too many takers and not enough givers, and the level of commitment is too low, so that you don't have the stick-to-itiveness and the continuity that you need.
+
+[02:36:54] Art Bell:  
+That's part of it.
+
+[02:36:54] Caller 31:  
+So you have a lot of communes that just kind of disintegrate after a while.
 
 [02:36:57] Art Bell:  
 That's part of it, sir. But any group you get together for a cause, the very best of causes-I mean, even church groups-they begin to form little cliques and political advocacy groups, and then there begins to be a war within. It's natural.

@@ -293,7 +293,13 @@ Well, you know, every time we give any kind of foreign aid, that's an argument. 
 Well, there's so many women, especially single women, you know, that have been either divorced or, you know, whatever.
 
 [00:38:15] Art Bell:  
-Well, they've had a pretty rough over there, sir. I'm sure you've seen the thing CNN is running. My God.
+Well, they've had it pretty rough over there, sir. I'm sure you've seen the -
+
+[00:38:18] Caller 7:  
+Oh, yeah. Now I agree.
+
+[00:38:19] Art Bell:  
+The thing CNN is running. My God.
 
 [00:38:21] Caller 7:  
 I agree.
@@ -1727,10 +1733,10 @@ Oh yes.
 The other thing is that those early generation wind generators were basically too small, and they weren't very well engineered. So in that valley where which presently has which is currently the largest concentration of wind energy in the world, you have what you always have. You have new units and you have old units, and the new units are supplanting the old ones, and the old ones just continue to sit there.
 
 [02:12:46] Caller 11:  
-Well, that's the fact. Now I know a lot of the other ones are much larger. The new material that's built. Yes.
+Well, that's the fact. Now I know a lot of the other ones are much larger. The new material that's on the hills.
 
 [02:12:52] Donald Wulfinghoff:  
-Yeah, they've gone to much. They've found much larger sizes as being economical.
+Yes. Yeah, they've gone to much - They've found much larger sizes as being economical.
 
 [02:12:58] Caller 11:  
 I don't know whether utilities are required to buy wind generation first, but now as they were, but before it was a total disaster because utilities were forced to buy it. They had to charge the customer. Customer had to eat it all.

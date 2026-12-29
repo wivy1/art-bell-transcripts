@@ -500,7 +500,13 @@ Well, the whole way that you build the way that you build telescopes, radio tele
 And boy, it sure has. I remember when I first got into the satellite business long ago, Seth. You could buy a 95-degree or 100-degree LNA at that time for about $1,200. My God, you can go out now and spend about 40 bucks and get a I don't know, 15-degree LNA, something like that.
 
 [00:52:24] Seth Shostak:  
-Yes, low noise amplifier. Right. Exactly. Well, that's part of the change. So in the old days, if you were building a radio telescope, well, the electronics was so gosh darn expensive you couldn't afford to build lots of antennas.
+Yes, low noise amplifier.
+
+[00:52:26] Art Bell:  
+Right.
+
+[00:52:26] Seth Shostak:  
+Exactly. Well, that's part of the change. So in the old days, if you were building a radio telescope, well, the electronics was so gosh darn expensive you couldn't afford to build lots of antennas.
 
 [00:52:38] Art Bell:  
 Right.

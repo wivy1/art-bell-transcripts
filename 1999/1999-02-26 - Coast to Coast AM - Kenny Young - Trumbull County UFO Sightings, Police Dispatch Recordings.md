@@ -767,7 +767,13 @@ God, Kenny, this is great. She was really getting carried away with herself, the
 Oh, sure, but that's part of the enjoyment of hearing the.
 
 [00:40:03] Art Bell:  
-Oh, it really is. There are some difficult to hear areas. What's happening, of course, is the audio has been recorded several times and is compressed anyway, so you've got to listen carefully, folks. But I got a lot out of that, Kenny. That lady was really entertained, wasn't she?
+Oh, it really is. There are some difficult to hear areas. What's happening, of course, is the audio has been recorded several times and is compressed anyway, so you've got to listen carefully, folks. But I got a lot out of that, Kenny.
+
+[00:40:18] Kenny Young:  
+Yes.
+
+[00:40:19] Art Bell:  
+That lady was really entertained, wasn't she?
 
 [00:40:21] Kenny Young:  
 Great personality.

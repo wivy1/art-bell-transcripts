@@ -57,7 +57,13 @@ Where would you go?
 Yeah,
 
 [00:17:04] Art Bell:  
-I've already said many. Yeah, I've said many times. And by the way, she typed K-I-R-K, so I'm sorry, Curt. I would go back to the time. Yes. You've listened, so you already knew.
+I've already said many. Yeah, I've said many times. And by the way, she typed K-I-R-K, so I'm sorry, Curt. I would go back
+
+[00:17:13] Caller 2 (Curt):  
+Jesus.
+
+[00:17:13] Art Bell:  
+To the time. Yes. You've listened, so you already knew.
 
 [00:17:17] Caller 2 (Curt):  
 I know, but I just wanted to hear you say it again. I haven't heard you for a long time say that.

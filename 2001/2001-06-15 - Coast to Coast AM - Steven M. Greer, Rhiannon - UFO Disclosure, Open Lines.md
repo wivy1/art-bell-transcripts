@@ -1286,7 +1286,7 @@ Yes, hello, Art.
 Hello.
 
 [01:54:46] Caller 10:  
-Yeah. Good morning.
+Yeah. Good morning. Welcome back.
 
 [01:54:47] Art Bell:  
 You're going to have to yell at us a little bit. You're not too strong. Thank you.
@@ -1556,10 +1556,16 @@ Particularly the last one. Didn't he say 90% came?
 That's he said 90%, in his opinion, are our own aircraft.
 
 [02:12:29] Caller 14 (Tom):  
-Yes, but from technology's gain from extraterrestrials.
+Yes, but from technologies gained from extraterrestrials?
 
 [02:12:32] Art Bell:  
-Well, I mentioned that. Yes.
+Well, I, I-
+
+[02:12:33] Caller 14 (Tom):  
+Thought that's what he had said.
+
+[02:12:34] Art Bell:  
+I mentioned that. Yes.
 
 [02:12:35] Caller 14 (Tom):  
 Yeah. Okay. No problem. But yes, the woman calling from California wouldn't. I know there was another gentleman that had talked about us having to lose something, I mean, we're talking about these letters that we have to write to the congressmen and senators.
@@ -3191,7 +3197,13 @@ Well, there's one other thing I want to add.
 Yeah.
 
 [03:26:01] Art Bell:  
-And that is, we now know that this lost city is under Cuban territorial waters. I'm talking about 12-mile waters. Now, it would make sense. I mean, side scan sonar is relatively new, and if it's in Cuban waters, then the only people that would know it's there, other than this brand new research by somebody who's got an in in Cuba and can, you know, troll those waters looking for something like this, would be the U.S. Navy, maybe even the Russian Navy. They would know, but they'd be the only ones because that kind of research has not been allowed around Cuba until now, right? No, right.
+And that is, we now know that this lost city is under Cuban territorial waters. I'm talking about 12-mile waters. Now, it would make sense. I mean, side scan sonar is relatively new, and if it's in Cuban waters, then the only people that would know it's there, other than this brand new research by somebody who's got an in in Cuba and can, you know, troll those waters looking for something like this, would be the U.S. Navy, maybe even the Russian Navy. They would know, but they'd be the only ones because that kind of research has not been allowed around Cuba until now, right?
+
+[03:26:51] Caller 35 (Jim):  
+No.
+
+[03:26:52] Art Bell:  
+Right?
 
 [03:26:52] Caller 35 (Jim):  
 Again, it was the Russian that originally uncovered it, though, right?

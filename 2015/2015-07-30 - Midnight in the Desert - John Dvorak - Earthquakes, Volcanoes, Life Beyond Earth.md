@@ -849,7 +849,13 @@ Well, the cone includes me.
 Yes.
 
 [00:57:45] John Dvorak:  
-But it could also be for 500 miles north. So, but that's but long ago, I just learned you accept what's given to you in terms of nature.
+But it could also be 500 miles north.
+
+[00:57:49] Art Bell:  
+Mm-hmm.
+
+[00:57:49] John Dvorak:  
+So, but that's, but long ago, I just learned you accept what's given to you in terms of nature.
 
 [00:58:00] Art Bell:  
 So Mount St. Helens is the fact that it recently, fairly recently, exploded. Does that indicate to you that it's liable to go again, or exact opposite that it'll go to sleep for a while?
@@ -1362,7 +1368,13 @@ It's not at all intuitive, but it's the way the universe works. And to put it on
 Yes.
 
 [01:33:28] John Dvorak:  
-All of that came out of quantum physics. We are now into what is known as entanglement physics. And so the technology of the 21st century, people say, is going to come out of entanglement, and exactly what's going to come out is, of course, very intriguing.
+All of that came out of quantum physics.
+
+[01:33:32] Art Bell:  
+Right.
+
+[01:33:32] John Dvorak:  
+We are now into what is known as entanglement physics. And so the technology of the 21st century, people say, is going to come out of entanglement, and exactly what's going to come out is, of course, very intriguing.
 
 [01:33:50] Art Bell:  
 To say the least, I mean, you're
@@ -2303,7 +2315,19 @@ And that's what people are working extremely hard on, trying to find experimenta
 Right. What did you say about 46 billion years? That one stumped me.
 
 [02:31:44] John Dvorak:  
-Oh, okay. So this wall that we see, right, at 13.7 billion years, right, because it's expanding, what we see is in the past.
+Oh, okay. So this wall that we see,
+
+[02:31:47] Art Bell:  
+Right.
+
+[02:31:47] John Dvorak:  
+At 13.7 billion years,
+
+[02:31:49] Art Bell:  
+Right.
+
+[02:31:50] John Dvorak:  
+Because it's expanding, what we see is in the past.
 
 [02:31:56] Art Bell:  
 I've got that right.

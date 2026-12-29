@@ -454,10 +454,10 @@ Sure. Sure.
 Well, we get there and there is what we call a soul collector.
 
 [00:47:25] Art Bell:  
-What?
+What? What?
 
 [00:47:25] Michael Lynch:  
-What? And this is a soul collector. This is an individual that goes around and collects lost souls and tries to keep them in a certain area.
+And this is a soul collector. This is an individual that goes around and collects lost souls and tries to keep them in a certain area.
 
 [00:47:38] Art Bell:  
 What?
@@ -1301,7 +1301,19 @@ Is it a ghost?
 Yeah, we have to walk a fine line here. Now, okay, everybody thinks I'm on the crazy side, anyway. So, let's say it's not a ghost. Then what would it be? And then it would be a psychic projection of an entity. So let's say there is someone incredibly telepathic or remote viewer, and accidentally they're viewing you.
 
 [01:51:19] Art Bell:  
-Why is it not? I'm sorry. Why is it not as likely to be a ghost? Is it because of this energy deal or?
+Why is it not-
+
+[01:51:19] Michael Lynch:  
+But they-
+
+[01:51:20] Art Bell:  
+I'm sorry. Why is it not as likely to be a ghost? Is it because of
+
+[01:51:23] Michael Lynch:  
+No, no.
+
+[01:51:23] Art Bell:  
+this energy deal or?
 
 [01:51:26] Michael Lynch:  
 Yeah, because okay. On the flip side, let's say it's a ghost. Okay, if it was, it would be able to at that size of energy to memorize this entire body should be able to move something. It should be able to reappear and at later dates, you know, be interactive, be more interactive. Now you have some wanderers that just you know wander through the neighborhood and they just move on.
@@ -1698,10 +1710,16 @@ If you go to those countries, and let's just say you go to a family who's had a 
 No, wait a minute. You're reversing yourself. You're saying, yeah, if you want to hear it in Japanese, go to Japan.
 
 [02:23:48] Michael Lynch:  
-Yeah. Exactly.
+Yeah. Exactly. Exactly.
 
-[02:23:48] Art Bell:  
-Exactly. Well, then wait a minute. Entities do remain in the area of their passing.
+[02:23:49] Art Bell:  
+Well, then,
+
+[02:23:49] Michael Lynch:  
+Go to-
+
+[02:23:50] Art Bell:  
+Then, then wait a minute. Entities do remain in the area of their passing.
 
 [02:23:55] Michael Lynch:  
 Oh, I'm sorry. Yes, right. But I'm sure that if you had Japanese in America, just like these Canadians were in America, and the entity followed them here, they could easily be in America and converse with them in Japanese. They could be with the family, not necessarily with the place. But the rule of thumb is a person, place, or thing can be haunted or attached.

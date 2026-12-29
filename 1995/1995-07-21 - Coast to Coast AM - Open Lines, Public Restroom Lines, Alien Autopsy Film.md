@@ -939,7 +939,13 @@ Oh, you betcha! Look, whoever gets the Republican nomination needs California.
 Yeah.
 
 [01:22:34] Art Bell:  
-And so that's got to put him right up there at the top of the list. Now, given a choice, let's say Dole got the nod. Given a choice between Governor Wilson and Colin Powell,
+And so that's got to put him right up there at the top of the list. Now, given a choice, let's say Dole got the nod.
+
+[01:22:40] Caller 15 (Rick):  
+Uh-huh.
+
+[01:22:40] Art Bell:  
+Given a choice between Governor Wilson and Colin Powell,
 
 [01:22:47] Caller 15 (Rick):  
 Yeah,
@@ -1075,13 +1081,25 @@ And there's also.
 And then the times two close-up was good. When you get too far in, you know, you get into the pixels, and I think the usefulness is reduced.
 
 [01:45:13] Caller 17 (Scott):  
-Right. Well, well, those photos are being analyzed by MUFON people right now, and that's that's what that's why the extreme close-ups are there. They're looking for wires and various other types of contraption.
+Right. Well, well, those photos are being analyzed by MUFON people
+
+[01:45:17] Art Bell:  
+Hmm. I see.
+
+[01:45:17] Caller 17 (Scott):  
+right now, and that's that's what that's why the extreme close-ups are there. They're looking for wires and various other types of contraption.
 
 [01:45:26] Art Bell:  
 Yeah.
 
 [01:45:26] Caller 17 (Scott):  
-But the I thought that the close-up of the upper torso where they're cutting into the neck and upper chest cavity was very good. And I was wondering if you're going to include those in your newsletter as well.
+But the I thought that the close-up of the upper torso where they're cutting into the neck
+
+[01:45:34] Art Bell:  
+Yeah.
+
+[01:45:34] Caller 17 (Scott):  
+and upper chest cavity was very good. And I was wondering if you're going to include those in your newsletter as well.
 
 [01:45:40] Art Bell:  
 No, I don't think so. We're going to include the original five, and if you listen to the interview with Ray Santini, excuse me, Santilli, we have permission only to publish the five, and so that's exactly what we're going to do.
@@ -2788,7 +2806,7 @@ True. These days, should that occur, why, it doesn't even interrupt the chewing,
 Right?
 
 [03:07:19] Art Bell:  
-All right, thank you very much for the attempt and the call, but I don't think it has yet successfully been. Although that was a good step at trying to explain it, and that somehow then it became genetically from that point ingrained in women. But nah, there's more to it. You know it. I know it.
+All right, thank you very much for the attempt and the call, but I don't think it has yet successfully been. Although that was a good stab at trying to explain it, and that somehow then it became genetically from that point ingrained in women. But nah, there's more to it. You know it. I know it.
 
 [03:07:44] Art Bell:  
 And east of the Rockies, you're on the air. Hi.

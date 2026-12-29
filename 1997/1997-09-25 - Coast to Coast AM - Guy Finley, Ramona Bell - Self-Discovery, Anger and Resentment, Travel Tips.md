@@ -2607,7 +2607,13 @@ And, you know, they're, they're not top of the line, but they will accomplish th
 You're not on shortwave or anything.
 
 [02:56:57] Art Bell:  
-No. No, although we are in the middle of a deal with British Radio, that wouldn't help you out in Germany.
+No.
+
+[02:56:58] Caller 18 (Dean):  
+Rats.
+
+[02:56:59] Art Bell:  
+No, although we are in the middle of a deal with British Radio, that wouldn't help you out in Germany.
 
 [02:57:09] Caller 18 (Dean):  
 Okay, well keep my eye on the computer market then.
@@ -2631,10 +2637,10 @@ Yes.
 And he said he was going to send you or had sent you some stuff. Just something caught my ear real quick. He sounded a lot to me like the guy who called in claiming to be the Area 51 employee who was cut off due to the satellite lock.
 
 [02:58:12] Art Bell:  
-That's what he claims to be. Ha ha. Okay.
+That's what he claims to be.
 
 [02:58:13] Caller 19 (Steve):  
-All right. I was wondering about that.
+Ha ha. Okay. All right. I was wondering about that because—
 
 [02:58:18] Art Bell:  
 However.

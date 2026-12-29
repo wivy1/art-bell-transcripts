@@ -844,7 +844,13 @@ And you- and as in 2010, you wouldn't necessarily say it's something wonderful.
 [01:15:41] Michael H. Brown:  
 Well, at Medjugorje, the Virgin Mary gave these six visionaries 9 or 10 secrets, depending on some of them had- have 10 secrets, some have nine. And these secrets pertain to events coming to the world, or at least some of the secrets do. And I interviewed one of the visionaries named Mirjana, who said that the first three secrets she was given have to do with events that will come as warnings to mankind, along with some kind of great miracle.
 
-And she says that when the first secret unfolds, a lot of people will just- and a lot of the media will just explain it away as a natural event. It'll be some type of, well, I take it to be some type of disaster or catastrophe on a regional scale. And we'll hear about it, we'll see it, but we won't, everyone won't experience it at once. And then she says that another event will come, and this time it'll be a lot harder for the scientists and for the media to just ignore it.
+And she says that when the first secret unfolds, a lot of people will just- and a lot of the media will just explain it away as a natural event. It'll be some type of, well, I take it to be some type of disaster or catastrophe on a regional scale.
+
+[01:16:25] Art Bell:  
+Mm-hmm.
+
+[01:16:26] Michael H. Brown:  
+And we'll hear about it, we'll see it, but we won't, everyone won't experience it at once. And then she says that another event will come, and this time it'll be a lot harder for the scientists and for the media to just ignore it.
 
 And then, then his third great miracle, and then later on, she says that the the especially the ninth and tenth secrets have to do with very grave events for the world. And now again, like you very astutely pointed out, a lot of these prophecies can be conditional, and but these Medjugorje secrets seem to involve something of rather unprecedented proportion.
 

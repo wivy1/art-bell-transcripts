@@ -449,7 +449,13 @@ Uh huh.
 And it generates a frequency,
 
 [00:29:15] Art Bell:  
-And in transmit. Oh yes, believe me, in a radio transmitter is years ago, before newer technology took over.
+And in transmit. Oh yes, believe me, in a radio transmitter is years ago,
+
+[00:29:22] Gregory Little:  
+Mm-hmm.
+
+[00:29:22] Art Bell:  
+Before newer technology took over.
 
 [00:29:24] Gregory Little:  
 Absolutely,
@@ -1647,8 +1653,14 @@ So if she never had a girl, her mitochondria then could not be passed on.
 [01:38:04] Gregory Little:  
 That's right.
 
-[01:38:06] Caller 7:  
-It would go to the man. It would go to her sons, but her sons then couldn't pass it on to anyone else. How? How then? It is this mitochondria then traced back to Eve or the male?
+[01:38:05] Caller 7:  
+Hmm.
+
+[01:38:06] Gregory Little:  
+It would go to the man. It would go to her sons, but her sons then couldn't pass it on to anyone else.
+
+[01:38:11] Caller 7:  
+How? How then? It- Is this mitochondria then traced back to Eve or the male?
 
 [01:38:18] Gregory Little:  
 The mitochondria is traced back only the female side, so it would only go back to the original female. It can't go back to a male. That's the little flaw in the way they sometimes present this research.

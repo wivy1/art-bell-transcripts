@@ -769,7 +769,7 @@ Hi, Art. Did you get a package from the U District in the last week? Ten days.
 I don't know. I've got. Listen, I've got so much mail that I can't answer that question.
 
 [01:25:55] Caller 7:  
-I sent you a air combat game computer.
+I sent you a air combat game, a computer game.
 
 [01:25:58] Art Bell:  
 Oh, I did get it. Yes, I did get it. I've got it. I've got it. I've got it. Thank you. And it's still sitting in the box. I've not booted it into the computer yet. Is it cool?

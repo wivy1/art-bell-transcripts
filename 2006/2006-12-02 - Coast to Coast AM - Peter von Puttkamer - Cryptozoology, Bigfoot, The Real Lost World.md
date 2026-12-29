@@ -308,7 +308,13 @@ How do you organize and then decide where you're going to go to hunt these creat
 Well, in this case, I mean, in this day and age, of course, the internet has made things much more accessible, and we tried to find, in the case of Monster Hunters, which was a series I created, and you know, I'm a filmmaker, so I go out there, and my wife and I, we both go out there and produce these shows and direct them. I'm often shooting myself, so I get firsthand experience, and I want to find people that are, you know, credible. You know, hunters. They're not just, you know, fanatically interested in something, but they actually, you know, have a basis for their hunts, and so that we can go out and see what they, you know, what they are up to. And in the case of the Jersey Devil, I mean, it's a fascinating phenomenon because here's a bona fide American legend. Not that much is known about it by the general public. It has a fantasy, if you will, supernatural component. That is, it's born of the thirteenth child of Mother Leeds, the thirteenth child, Mother Leeds, late one stormy night, is going to give birth. She's had twelve children. She doesn't want the thirteenth one. She said, "Let this one be a devil," and out pops the baby. The baby transforms into a demon. In some stories, kills the parents and bites their neck, and then crashes through the glass and out into the Pine Barrens to haunt it forever. That's the legend.
 
 [00:51:25] Art Bell:  
-No kidding. Now, I actually, I've got some books. I have never read that. I've always read about contemporary sightings or whatever of the Jersey Devil, but I had no idea how it was the myth behind it was.
+No kidding. Now, I actually, I've got some books. I have never read that.
+
+[00:51:31] Peter von Puttkamer:  
+Mm-hmm.
+
+[00:51:31] Art Bell:  
+I've always read about contemporary sightings or whatever of the Jersey Devil, but I had no idea how it was the myth behind it was.
 
 [00:51:39] Peter von Puttkamer:  
 It's a wonderful legend because the Jersey Devil pops up at time when America is under stress, when America is about to go to war, it's a portent of war. It appeared just before Pearl Harbor. It appeared during the American Revolution. It was, you know, it was shot at by Admiral Decatur, you know, with a Commodore Decatur with a you know cannon, put a cannon shot through its wing. Apparently, American Revolutionary hero. There was, you know, Napoleon Bonaparte's brother lived in New Jersey for a while, and he sighted it on the in a hunting party. There were, you know, there've been many sightings in 1911. That's when thousands of people across three states claimed they saw it, and there were armed shotgun riders riding on the trolley cars in Pennsylvania, and
@@ -887,6 +893,9 @@ Do we get a good look during this two-hour special at what you're talking about 
 
 [01:51:57] Peter von Puttkamer:  
 Absolutely, yeah.
+
+[01:51:58] Art Bell:  
+We do. Okay.
 
 [01:51:58] Peter von Puttkamer:  
 She shot the heck out of it. We got a lot of great shots of it, and I mean, it's first of all, I want to say that inside these caves, you know, some of these rooms we're in are the size of cathedrals. I mean, they're massively huge, and you know, we had to haul our lights in there and light this up so you could see it.

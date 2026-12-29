@@ -706,7 +706,25 @@ Has the potential to cause a scourge for a particular point in time that may be 
 Ebola kills its own victims.
 
 [00:54:14] Philip M. Tierno:  
-Exactly. So eventually, man will acclimate sufficiently to that virus to allow infection without actually succumbing to the infection. Much the same is so for the HIV virus. If the chimpanzees have an HIV virus, something similar, it's called the simian virus, simian immunodeficiency virus that does not kill them. In fact, almost all of them have it, and as such, that virus is said to be a successful parasite. Whereas the HIV virus in man is not very successful because it was killing off most of the people it infected. But over time, even HIV will not be a killer of man if we survive the interlude.
+Exactly. So eventually, man will acclimate sufficiently to that virus to allow infection without actually succumbing to the infection. Much the same is so for the HIV virus. If the chimpanzees have an HIV virus, something similar, it's called the simian virus,
+
+[00:54:36] Art Bell:  
+Mm-hmm.
+
+[00:54:36] Philip M. Tierno:  
+simian
+
+[00:54:37] Art Bell:  
+Right.
+
+[00:54:37] Philip M. Tierno:  
+immunodeficiency virus
+
+[00:54:39] Art Bell:  
+Right.
+
+[00:54:39] Philip M. Tierno:  
+that does not kill them. In fact, almost all of them have it, and as such, that virus is said to be a successful parasite. Whereas the HIV virus in man is not very successful because it was killing off most of the people it infected. But over time, even HIV will not be a killer of man if we survive the interlude.
 
 [00:55:06] Art Bell:  
 You recall the Reston, Virginia situation?

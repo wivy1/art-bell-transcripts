@@ -2357,7 +2357,7 @@ Yes, definitely.
 What you have something to offer us? I think in terms of how y'all are instructed with regard to a hijacking.
 
 [02:30:14] Caller 38 (Chris):  
-Well, I wish that I could explain this to the general public, but I love your audience, and I hope that they're very astute, and I hope that I can at least clarify some of the things that have been discussed. We are given approximately two hours every year in terrorist training, and it's basically based on the 1970s model aviation's dealing with hijackers, which you hit it right on the head, Art, when you said it was basically some not wanting to go to Cuba, and if you just let him have his way, everybody would be fine, and you'd fly back to the U.S. with you know some cigars and a T-shirt from Havana. That hasn't been when I've been flying three years.
+Well, I wish that I could explain this to the general public, but I love your audience, and I hope that they're very astute, and I hope that I can at least clarify some of the things that have been discussed. We are given approximately two hours every year in terrorist training, and it's basically based on the 1970s model of aviation's dealing with hijackers, which you hit it right on the head, Art, when you said it was basically some nut wanting to go to Cuba, and if you just let him have his way, everybody would be fine, and you'd fly back to the U.S. with you know some cigars and a T-shirt from Havana. That hasn't been when I've been flying three years.
 
 [02:31:07] Art Bell:  
 It's kind of like you know somebody getting robbed. I mean, is it worth dying for your pocketbook or your wallet? Everybody says no.

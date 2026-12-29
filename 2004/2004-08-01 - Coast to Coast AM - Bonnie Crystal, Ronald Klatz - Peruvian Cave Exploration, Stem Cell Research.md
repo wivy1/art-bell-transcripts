@@ -390,7 +390,13 @@ Let's say you have a desert cave; it's going to be warmer in that cave. But if y
 Isn't that like being in a car and trying to get just across the tracks before the train comes? A little. I mean, what happens to you if you don't get back out in time?
 
 [00:39:02] Bonnie Crystal:  
-Well, you probably would die at that point, because you know you'd be asphyxiated if you didn't have breathing apparatus or something, you know.
+Well, you probably would die at that point,
+
+[00:39:05] Art Bell:  
+Yes.
+
+[00:39:05] Bonnie Crystal:  
+Because you know you'd be asphyxiated if you didn't have breathing apparatus or something, you know.
 
 [00:39:13] Art Bell:  
 You know, after all of this and hearing all of this, it really does come back to why in the world somebody would do all this. I guess you've explained it, but not in a way that would cause me to begin to lower myself on any rope into any giant hole in the ground. Do you think this might be your last great expedition, or do you think there are more ahead of you?

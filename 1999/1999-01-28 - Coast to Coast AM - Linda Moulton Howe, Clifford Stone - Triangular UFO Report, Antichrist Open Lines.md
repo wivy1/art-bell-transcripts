@@ -643,7 +643,13 @@ Oh, absolutely! I think for the most part, the United States will get their end 
 How does it feel to know you've got the Antichrist with you right there in New York City?
 
 [01:05:57] Caller 3 (Judge Cal):  
-Well, I have my doubts about that. First off, not 6th, dawn does not occur at 6 a.m. It occurs much earlier in the summer.
+Well, I have my doubts about that. First off,
+
+[01:06:00] Art Bell:  
+Not s- not surprised, huh?
+
+[01:06:00] Caller 3 (Judge Cal):  
+June 6th, dawn- dawn does not occur at 6 a.m. It occurs much earlier in the summer.
 
 [01:06:06] Art Bell:  
 Well, that might depend.

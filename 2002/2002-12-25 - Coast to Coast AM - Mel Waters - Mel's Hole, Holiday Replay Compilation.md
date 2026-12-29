@@ -176,7 +176,13 @@ No.
 Yeah, beware of the hole.
 
 [00:07:36] Mel Waters:  
-Oh, that's I think would fall under the category of attractive nuisance. You start warning people, and that gets people enticed. So,
+Oh, that's I think would fall under the category of attractive nuisance.
+
+[00:07:41] Art Bell:  
+Uh-huh.
+
+[00:07:42] Mel Waters:  
+You start warning people, and that gets people enticed. So,
 
 [00:07:45] Art Bell:  
 But how about protecting people? I mean,
@@ -1055,10 +1061,22 @@ Well, folks, for a short time it would appear as though we brought the entire Te
 That's about the neck of the woods we're talking about.
 
 [00:43:01] Art Bell:  
-Well, in this neck of the woods, there is one great big white blotted out area, where I presume, were I to be able to see it, and it does look like a very interesting area. Actually, there would be Mel's hole somewhere there, huh?
+Well, in this neck of the woods, there is one great big white blotted out area, where I presume, were I to be able to see it, and it does look like a very interesting area, actually.
+
+[00:43:13] Mel Waters:  
+Oh yeah.
+
+[00:43:14] Art Bell:  
+There would be Mel's hole somewhere there, huh?
 
 [00:43:16] Mel Waters:  
-Yeah, that that I think that blotch over there covers like a four-mile by eight-mile area.
+Yeah, that that I think that blotch
+
+[00:43:19] Art Bell:  
+Yes.
+
+[00:43:19] Mel Waters:  
+over there covers like a four-mile by eight-mile area.
 
 [00:43:24] Art Bell:  
 My goodness! But what a blotch!
@@ -3032,7 +3050,13 @@ And I did have a very, very, very close brush with death back around Memorial Da
 Maybe that's where people got it.
 
 [02:02:46] Mel Waters:  
-But I am doing well, and I'm not yet ready to eat the big green wiener yet. Anyway, yes, I do want to bring people up to date and let them know how things are going.
+But I am doing well, and I'm not yet ready to eat the big green wiener yet.
+
+[02:02:53] Art Bell:  
+All right.
+
+[02:02:54] Mel Waters:  
+Anyway, yes, I do want to bring people up to date and let them know how things are going.
 
 [02:03:01] Art Bell:  
 All right, good. Where to begin?

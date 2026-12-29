@@ -1979,16 +1979,22 @@ Be awarded the same, yeah.
 From a legal and economic standpoint, whether it is homosexual or heterosexual, provided there are no children and obviously no third party involved. In other words, bigamy is not permitted. As soon as someone decides to have a child, an entirely different contractual relationship.
 
 [02:37:32] Art Bell:  
-Well, all right. Let me ask you this: Once we give up on the traditional relationship that we support or penalize, however it may be at the time, with tax manipulation, then why don't we give up on it all? In other words, why would bigamy under such a circumstance remain a taboo? Why would any
+Well, all right. Let me ask you this: Once we give up on the traditional relationship that we support or penalize, however it may be at the time,
+
+[02:37:42] Caller 22 (Mike):  
+Correct.
+
+[02:37:43] Art Bell:  
+With tax manipulation, then why don't we give up on it all? In other words, why would bigamy under such a circumstance remain a taboo? Why would any
 
 [02:37:56] Caller 22 (Mike):  
 Well, what I'm
 
 [02:37:57] Art Bell:  
-What I'm intending
+Domestic part-
 
-[02:37:58] Caller 22 (Mike):  
-To preserve?
+[02:37:57] Caller 22 (Mike):  
+What I'm intending, what I'm intending to preserve
 
 [02:38:00] Art Bell:  
 You're trying to go part of the way.

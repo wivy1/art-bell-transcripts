@@ -1544,7 +1544,13 @@ Will go into cahoots with a seed-producing operation, get a patent on a seed tha
 Yep.
 
 [02:10:55] Steve Shenk:  
-It's the most despicable. It's an atrocity against mankind. For pity's sake, I sort of and Art, if I ever develop any feelings about that, I'll be- I'll let you know.
+It's the most despicable. It's an atrocity against mankind, for pity's sake.
+
+[02:11:02] Art Bell:  
+I sort of-
+
+[02:11:02] Steve Shenk:  
+And Art, if I ever develop any feelings about that, I'll be- I'll let you know.
 
 [02:11:05] Art Bell:  
 Please, yeah, don't hold back.

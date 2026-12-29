@@ -305,7 +305,7 @@ I see.
 Now, if we're going to vaccinate against sniffles, diarrhea, a rash, I mean, my goodness, we're going to have ourselves so full of live or dead viral agents, that we are going to be sick, and we have unexplained high cancer rates and high disease rates. Now it's time we take a look at these things.
 
 [00:30:12] Art Bell:  
-All right. Well, I think the important part of what you've said to us tonight is to cite Senate Report 103-97 and the Journal of the American Medical Association, August '97, both of which say that there is questionable and that's being high efficacy regarding any protection at all in this series for aerosol anthrax. So I don't see, based on their own information, how they could possibly go forward with this.
+All right. Well, I think the important part of what you've said to us tonight is to cite Senate Report 103-97 and the Journal of the American Medical Association, August '97, both of which say that there is questionable - and that's being kind - efficacy regarding any protection at all in this series for aerosol anthrax. So I don't see, based on their own information, how they could possibly go forward with this.
 
 [00:30:46] Joyce Riley:  
 I don't know, and it frightens me. But I would like to. Let me give my phone number if anyone wants to get a copy of this. It's only $10 for the whole copy and a tape that explains it. And that's 1-800-201-7892, extension 40.

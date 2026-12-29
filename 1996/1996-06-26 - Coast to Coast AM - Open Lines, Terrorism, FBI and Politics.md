@@ -2242,7 +2242,19 @@ Hi, Art. This is Clyde over here in Las Vegas.
 Hello.
 
 [02:23:40] Caller 32 (Clyde):  
-Hey, I got a very different problem I'd like to pose to you and your listeners. I'm a single parent. Right. I have a 14-year-old daughter. Right. And back in 1982, I went through a divorce where the mother was given temporary child custody. After the end of the divorce, I won her, but after all these years, she did not have the child. I had the child.
+Hey, I got a very different problem I'd like to pose to you and your listeners. I'm a single parent.
+
+[02:23:47] Art Bell:  
+Right.
+
+[02:23:47] Caller 32 (Clyde):  
+I have a 14-year-old daughter.
+
+[02:23:49] Art Bell:  
+Right.
+
+[02:23:50] Caller 32 (Clyde):  
+And back in 1982, I went through a divorce where the mother was given temporary child custody. After the end of the divorce, I won her, but after all these years, she did not have the child. I had the child.
 
 [02:24:09] Art Bell:  
 Yes,

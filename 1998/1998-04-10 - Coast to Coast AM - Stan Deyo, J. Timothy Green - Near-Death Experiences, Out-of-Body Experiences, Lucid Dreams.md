@@ -1805,13 +1805,19 @@ Uh-huh. What happened?
 It was quite windy and a tree fall fell on her. But she like popped out of her body before the tree fell and saw the tree fall and hit her.
 
 [02:39:35] J. Timothy Green:  
-Uh-huh. Wow.
+Uh-huh.
+
+[02:39:35] Art Bell:  
+Wow.
 
 [02:39:35] Caller 9:  
 She was about 20 or 30 feet up, approximately. She saw her mother come running across the yard and drag her from the tree and kind of shake her and then she popped back into her body.
 
+[02:39:46] J. Timothy Green:  
+Uh-huh.
+
 [02:39:46] Art Bell:  
-Uh-huh. Oh my.
+Oh my.
 
 [02:39:47] Caller 9:  
 Yeah, it was quite an experience for her, and she was she had almost psychic abilities for a while. Right, psychic for a while. But I was wondering if you had heard of it.

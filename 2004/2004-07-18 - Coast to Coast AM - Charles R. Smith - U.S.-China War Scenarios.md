@@ -749,7 +749,7 @@ Note of protest.
 Large question marks and exclamation points.
 
 [00:47:15] Art Bell:  
-You owe us $5 million. All right. You've gosh, you really have done a very great deal of stuff. I'm guessing a fair amount of it classified, eh?
+Uh-huh. You owe us $5 million. All right. You've gosh, you really have done a very great deal of stuff. I'm guessing a fair amount of it classified, eh?
 
 [00:47:31] Charles R. Smith:  
 Some of it, yes. Some of it, no.

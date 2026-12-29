@@ -1406,10 +1406,10 @@ Now you sound scared. Now you also sound young. How old are you?
 I appreciate the young part. I'm in my mid 40s. I am scared about this, obviously.
 
 [02:02:15] Art Bell:  
-Obviously,
+Obviously.
 
 [02:02:15] Caller 7:  
-Have talked to one other individual who researches this type of thing, but I really don't. You know, who I am and what I'm about is not as important as what was in that document.
+I have talked to one other individual who researches this type of thing, but I really don't. You know, who I am and what I'm about is not as important as what was in that document.
 
 [02:02:30] Art Bell:  
 Of course not.
@@ -1718,7 +1718,13 @@ I'm 27 now. And there was this field of woods that we always used to play around
 Right.
 
 [02:19:50] Caller 12 (Kieran):  
-And a friend of mine, Sam and I, we were up one night. He was spending the night at my parents' house, and we had noticed really, really strange brightness in the air. And then there was a slam in the woods, just like you'd hear in a car crash.
+And a friend of mine, Sam and I, we were up one night. He was spending the night at my parents' house, and we had noticed really, really strange brightness in the air. And then there was a slam in the woods,
+
+[02:20:07] Art Bell:  
+Yes.
+
+[02:20:07] Caller 12 (Kieran):  
+just like you'd hear in a car crash.
 
 [02:20:09] Art Bell:  
 Right.

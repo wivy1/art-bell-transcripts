@@ -1030,7 +1030,13 @@ Yes, sir.
 I believe that that was a program, a military program, a projection holography. The Department of Defense had a program called non-lethal weapons that went black in 1994, and I have no idea how they really execute this. But apparently, they have the technology to create very large-scale illusions. The enigma is what do you do with it? You know, you can intimidate a battlefield. Who knows? It's my suspicion, for some subtle reasons, that what really went on in Phoenix was a demonstration, or a trial, or a test of that technology. I suspect that what went over that segment of Arizona was not a UFO as we generally would tend to define it. I think personally that was a military gambit of some kind as a test.
 
 [01:12:12] Art Bell:  
-Okay, but let's reason this out a little bit. The military, specifically the Air Force, for example, not long ago had this big news conference with Colonel Haynes to debunk the whole Roswell business and case closed. Roswell case closed. They called it whatever it was. Yeah. Now that would indicate that the government, as represented by the military, is trying to debunk the whole UFO thing. So why, in God's name, would they do something to intentionally create the illusion of a gigantic UFO over a major city? I mean, they're working.
+Okay, but let's reason this out a little bit. The military, specifically the Air Force, for example, not long ago had this big news conference with Colonel Haynes to debunk the whole Roswell business and case closed. Roswell case closed. They called it whatever it was.
+
+[01:12:32] Chuck Missler:  
+Yeah.
+
+[01:12:33] Art Bell:  
+Now that would indicate that the government, as represented by the military, is trying to debunk the whole UFO thing. So why, in God's name, would they do something to intentionally create the illusion of a gigantic UFO over a major city? I mean, they're working.
 
 [01:12:52] Chuck Missler:  
 I have no idea. The thing that Mr. You're following the Roswell theme. You could make a log of the various cover stories that have been sprung from 1947 on. And what's really a mystery about that is the cover stories are really fragile. They're really absurd, and this last one being no different. You would think. See, the other part of the problem, Art, is that you and I have a tendency. We generally would have a tendency to think of the government as some kind of entity, and the truth of the matter is, there are all kinds of subgroups, many of them at war with each other for various reasons.

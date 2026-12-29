@@ -527,7 +527,7 @@ I just want to know why George Bush would want you dead.
 Well, I would like to know the same thing.
 
 [00:27:55] Art Bell:  
-Well, maybe your friend in the Mossad can answer it. I certainly can't. I have no idea. You would think George Bush Senior would have better things to do. But now he's after you. East of the Rockies, you're on the air. Hello.
+Well, maybe your friend in the Mossad can answer it. I certainly can't. I have no idea. You would think George Bush Senior would have better things to do. But no, he's after you. East of the Rockies, you're on the air. Hello.
 
 [00:28:08] Caller 4:  
 Oh, hello.

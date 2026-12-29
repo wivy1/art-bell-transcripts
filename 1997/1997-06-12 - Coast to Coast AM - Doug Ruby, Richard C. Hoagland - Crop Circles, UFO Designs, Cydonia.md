@@ -1122,7 +1122,7 @@ As a matter of fact, I believe that pilot signed a deposition. Now, interestingl
 What you see in there are they're called tram lines, and as I recall, they're about 60 feet separated by about 60 feet, and these are the way they irrigate their fields over there. Is they have these long metal structures on these wheels, and they'll go across two or three of these. And these tram lines are formed by the wheels. So they were in the field when the formation appeared.
 
 [02:03:25] Art Bell:  
-Aha, he says. So that also gives us a manner then of measuring distance.
+Aha! Aha, he says. So that also gives us a manner then of measuring distance.
 
 [02:03:33] Doug Ruby:  
 Yes, it is.

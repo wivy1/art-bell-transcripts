@@ -68,13 +68,19 @@ That couldn't have been too great.
 No, actually.
 
 [00:22:53] Art Bell:  
-Oh, maybe it was.
+Oh, maybe it was. I mean, what do I know?
 
 [00:22:53] Caller 1 (Chris):  
-I mean, everything works out the way it should work out.
+Everything- everything works out the way it should work out.
 
 [00:22:56] Art Bell:  
-Yeah. If it's appropriate, congratulations. Yeah. Continue, sir.
+Yeah. If it's appropriate, congratulations.
+
+[00:22:59] Caller 1 (Chris):  
+Yeah.
+
+[00:22:59] Art Bell:  
+Continue, sir.
 
 [00:23:00] Caller 1 (Chris):  
 But I want to tell you a ghost story, but because I've had like five experiences with ghosts, but I-
@@ -359,7 +365,19 @@ The new commandments.
 All right. What are? Well, hold it. What are the new commandments? That's important.
 
 [00:30:19] Caller 3:  
-Let me begin. Please. With the new commandments. First of all, thou shalt not fornicate. Thou shalt not listen to rock and roll music. Thou shalt not masturbate. No form. No masturbation. No drugs. Excuse me.
+Let me begin-
+
+[00:30:21] Art Bell:  
+Please.
+
+[00:30:21] Caller 3:  
+-with the new commandments.
+
+[00:30:23] Art Bell:  
+Please.
+
+[00:30:23] Caller 3:  
+First of all, thou shalt not fornicate. Thou shalt not listen to rock and roll music. Thou shalt not masturbate. No form. No masturbation. No drugs. Excuse me.
 
 [00:30:35] Art Bell:  
 No masturbation.
@@ -767,7 +785,13 @@ I was a personal trainer.
 A personal trainer.
 
 [00:47:43] Dallas Thompson:  
-And all right. I lived in Hawaii.
+And-
+
+[00:47:44] Art Bell:  
+All right.
+
+[00:47:44] Dallas Thompson:  
+I lived in Hawaii.
 
 [00:47:45] Art Bell:  
 Okay. Oh, I see. And that's where you made the connection to the Hawaiian kahuna.
@@ -3493,8 +3517,23 @@ So, but you have friends that have this sort of contact.
 [02:13:41] Caller 11 (Madeline):  
 Yeah, they take drugs, though.
 
-[02:13:44] Art Bell:  
-No. Sorry. You know, no, no, don't be sorry. No, no, no, don't be sorry, Dallas. No. It's a reasonable, perhaps, assumption that, Dallas, you don't do drugs, do you?
+[02:13:44] Caller 11 (Madeline):  
+No. Sorry.
+
+[02:13:45] Art Bell:  
+You know-
+
+[02:13:46] Caller 11 (Madeline):  
+I didn't mean to say that.
+
+[02:13:46] Art Bell:  
+No, no, don't be sorry. No, no, no, don't be sorry. Dallas-
+
+[02:13:50] Caller 11 (Madeline):  
+No.
+
+[02:13:50] Art Bell:  
+It's a reasonable, perhaps, assumption that, Dallas, you don't do drugs, do you?
 
 [02:13:57] Dallas Thompson:  
 I don't. I did in the back in the days before I woke up. I experimented and did everything an average kid will do.

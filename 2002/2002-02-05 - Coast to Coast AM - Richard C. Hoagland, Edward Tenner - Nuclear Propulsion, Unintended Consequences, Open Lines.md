@@ -1150,7 +1150,13 @@ No.
 They argue, and they, of course, they hate it, they absolutely hate it, but you would think that it would save a lot of cracked-open heads. Heads are nothing more than- they're probably easier to crack open than a coconut.
 
 [01:15:47] Caller 3 (Mike):  
-I've broken my head, Art, and I've rode a lot of motorcycles, and I know that it's not. I've gotten a lot more wrecks wearing my helmet than I have not. Well, because I'm invincible, you know.
+I've broken my head, Art, and I've rode a lot of motorcycles, and I know that it's not. I've gotten a lot more wrecks wearing my helmet than I have not.
+
+[01:15:57] Art Bell:  
+Well-
+
+[01:15:57] Caller 3 (Mike):  
+Because I- I'm invincible, you know.
 
 [01:15:59] Art Bell:  
 Ah, you're invincible. Well, if you think you're invincible, then you're crazy as a loon because there's more than your head at risk, of course. I didn't exactly understand where the argument was going. I mean, I do understand that if we feel better about something, and safer, then we're liable to take more of a chance. That part, I guess, I understand, but I don't think it in any way argues against that additional protection that's afforded, seatbelts, for example, people went crazy over seatbelts. Remember that? Well, they do save lives. Do you think people go faster in cars because they've got seatbelts on, or because they've got some big balloon that will go off in an accident, supposedly cushioning them from injury? I don't know. Something to consider. Wildcard line, you're on the air. Hello.

@@ -423,7 +423,13 @@ Okay, and now let's talk about that because one of the applications of this tran
 Oh.
 
 [00:46:43] Nicholas J. Begich:  
-And before the way those were created was upper atmospheric detonation of thermonuclear weapons, and they create this energy pulse that knocks out electronic circuits over very large areas.
+And before the way those were created was upper atmospheric detonation of thermonuclear weapons,
+
+[00:46:49] Art Bell:  
+Correct.
+
+[00:46:50] Nicholas J. Begich:  
+and they create this energy pulse that knocks out electronic circuits over very large areas.
 
 [00:46:53] Art Bell:  
 That's right.
@@ -1131,13 +1137,19 @@ I'm from Minnesota, out of KSTP.
 Yes, sir.
 
 [01:57:28] Caller 6:  
-Yes. What concerns me, and from a lot of studies in my own, is that using this HAARP program, I'd like to ask Dr. Begich if that couldn't be used in Bosnia, Croatia, and Serbia, we not only have their armies and their people, but you're also going to have the Russians in there along with the Americans. True. Now, can that be zeroed in in certain areas, either on the masses in certain cities,
+Yes. What concerns me, and from a lot of studies in my own, is that using this HAARP program, I'd like to ask Dr. Begich if that couldn't be used in Bosnia, Croatia, and Serbia, we not only have their armies and their people, but you're also going to have the Russians in there along with the Americans.
+
+[01:57:49] Art Bell:  
+Yep. It's true.
+
+[01:57:51] Caller 6:  
+Now, can that be zeroed in in certain areas, either on the masses in certain cities,
 
 [01:57:58] Art Bell:  
-Or
+All right, all right.
 
 [01:57:58] Caller 6:  
-Also individuals, so their actions, reactions can be controlled? And also, does Mr. Gingrich, President Clinton, and those high up in office in American politics know about this right now?
+Or also individuals, so their actions, reactions can be controlled? And also, does Mr. Gingrich, President Clinton, and those high up in office in American politics know about this right now?
 
 [01:58:18] Art Bell:  
 All right, that's a good question. We'll hold it there first. He raises a very interesting question with respect to Bosnia. If you can use HAARP technology to irritate human beings, to drive them to irrational acts, even, and we certainly have lots of irrational acts going on in this country and elsewhere, totally irrational. Could it be used the other way around?

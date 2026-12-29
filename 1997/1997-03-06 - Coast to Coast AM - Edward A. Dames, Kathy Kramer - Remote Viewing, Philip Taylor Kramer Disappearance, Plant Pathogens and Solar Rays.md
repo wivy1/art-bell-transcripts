@@ -898,7 +898,7 @@ Mm-hmm.
 The beginning of it. How many years of out are we talking about before things begin to get better?
 
 [01:34:42] Edward A. Dames:  
-I don't know. We have we're running into this wall that I mentioned before. Somewhere between 1999 and 2001 is this idea of this discontinuity, this event that happens globally, worldwide, all at once. Something very mysterious happens to people, and we're having a difficult time seeing around that.
+I don't know. We have we're running into this wall that I mentioned before. Somewhere between 1999 and 2001 is this idea of this discontinuity, this event that happens globally, worldwide, all at once. Something very mysterious happens to people, and we're having a difficult time seeing around that, Art.
 
 [01:35:04] Art Bell:  
 You have described this discontinuity as a spiritual event, I believe, haven't you?
@@ -1051,7 +1051,7 @@ Yes, I did. I taste tested it, and I don't know how long we can live on this? It
 Bland is an understatement.
 
 [01:46:07] Edward A. Dames:  
-I mean, it's like sauerkraut without the bad component.
+I mean, it's like Soylent Green without the bad component.
 
 [01:46:11] Art Bell:  
 I understand. Yuck. There is no way to avoid what's coming, is there?

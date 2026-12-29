@@ -512,7 +512,13 @@ Well, gravity is just something that comes along with mass. Yes.
 Yes. Yep. And the problem, well, I mean, the problem with trying to make up a new theory for how this works is that well, Einstein was a really clever guy, and his theory of gravity explains so many, many different phenomena working in many different regimes that to try and make a new theory of gravity which explains all of these and the new ones ends up being phenomenally complicated and actually sort of less complicated than just adding dark matter in. And so Einstein still gets my bet for the moment. And in that case, if he's right, then we need some dark matter.
 
 [00:53:16] Art Bell:  
-All right. What if we are able to finally discover and pin down dark matter? What good will it do us?
+All right. What if we are able to finally discover and pin down dark matter?
+
+[00:53:24] Richard Massey:  
+Uh-huh.
+
+[00:53:24] Art Bell:  
+What good will it do us?
 
 [00:53:27] Richard Massey:  
 Sadly, the practical aspects or the sort of uses of this are rather limited, just because you can't do anything with it because it doesn't interact with it. You can't bottle it because it'll just flow out of the bottle and run away. It doesn't interact with the bottle. If you have, yes, if you lean against a wall of dark matter, then you just fall over because it doesn't push back. It's rather useless for us in any practical sense.

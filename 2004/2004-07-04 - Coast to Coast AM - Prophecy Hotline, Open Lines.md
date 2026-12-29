@@ -1669,10 +1669,16 @@ I just I don't have a prediction, but in reference to the one who called and sai
 Yes.
 
 [01:44:06] Caller 23:  
-I don't know if it was your guest last night or a caller. I don't remember, but I distinctly remember somebody last night saying that Osama would be pulled out of a cave. You remember?
+I don't know if it was your guest last night or a caller. I don't remember, but I distinctly remember somebody last night saying that Osama would be pulled out of a cave.
+
+[01:44:14] Art Bell:  
+Mm-hmm.
+
+[01:44:16] Caller 23:  
+Do you remember that?
 
 [01:44:16] Art Bell:  
-I do recall that. Yes.
+I- I do recall that, yes. Uh-huh.
 
 [01:44:17] Caller 23:  
 Was that the guest or was that a caller?
@@ -2782,7 +2788,7 @@ Boy, that would be, I would love to see that occur in my lifetime. I really woul
 It could be wishful thinking.
 
 [02:33:22] Art Bell:  
-I've been well. I've been talking about this for so many years, and have interviewed so many about the subject that you can bet I'd love to see it occur.
+I've been, uh- well, I've been talking about this for so many years, and have interviewed so many about the subject that you can bet I'd love to see it occur.
 
 [02:33:30] Caller 37:  
 So would I.

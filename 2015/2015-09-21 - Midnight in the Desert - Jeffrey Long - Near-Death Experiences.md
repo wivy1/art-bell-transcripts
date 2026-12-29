@@ -253,10 +253,16 @@ Yes.
 And certainly other surveys, you know, are consistent with that. That I think, you know, maybe people just sort of get so focused on the body and the physical self and how things can go wrong with the body and how they need to fix it that, in some real way, in my opinion, they're overlooking the very big picture. And that is, there is more. There's a bigger picture. There's that vast afterlife, and there is an organization and order to that afterlife. And I firmly believe it's part of that afterlife. There is God.
 
 [00:46:18] Art Bell:  
-Well, a lot of surgeons come out of the operating room just having done something quite miraculous. I'm sure with the feeling that God didn't do that. I did. You know that person is right.
+Well, a lot of surgeons come out of the operating room just having done something quite miraculous. I'm sure with the feeling that God didn't do that. I did. You know, that person is a-
 
-[00:46:35] Jeffrey Long:  
-Yeah, we do have some physicians with a God complex. Run across that more than a few times in my life. Oh, good grief! Yes, and I think there's a lot of truth to that. I and my path has been very different. I in doing radiation oncology, I believe you know God is the great healer on the side of physicians that will let God be that presence.
+[00:46:34] Jeffrey Long:  
+Right. Yeah, we do have some physicians with a God complex. Run across that more than a few times in my life. Oh, good grief!
+
+[00:46:44] Art Bell:  
+Yes.
+
+[00:46:45] Jeffrey Long:  
+And I think there's a lot of truth to that. I and my path has been very different. I in doing radiation oncology, I believe you know God is the great healer on the side of physicians that will let God be that presence.
 
 [00:46:58] Art Bell:  
 I appreciate that. Hold on, Doctor. We'll be right back.

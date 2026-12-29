@@ -916,7 +916,13 @@ Mm-hmm. Is that right?
 Well, yes, it is right.
 
 [01:05:27] Eugene Linden:  
-Wow. You get it. You see a contraction, and we see that right now. I mean, the airlines are all hurting because people are less exuberant about traveling, and so that that tends so in a way it's back to the future in an unstable world. I mean, we've seen how people have reacted to instability in the past, and that tends to be the it's a good guide to how it'll happen in the future.
+Wow. You get it. You see a contraction, and we see that right now. I mean, the airlines are all hurting because people are less exuberant about traveling,
+
+[01:05:38] Art Bell:  
+Mm-hmm.
+
+[01:05:39] Eugene Linden:  
+And, and so that, that tends- so in a way it's back to the future in an unstable world. I mean, we've seen how people have reacted to instability in the past, and that tends to be the it's a good guide to how it'll happen in the future.
 
 [01:05:54] Art Bell:  
 So the instability experience after 9/11 would be like nothing compared to a rapid climate change.

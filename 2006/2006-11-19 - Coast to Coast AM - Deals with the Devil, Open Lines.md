@@ -125,7 +125,7 @@ But you don't think the Saigon would have fallen like the Berlin Wall would have
 Do you know, sir, that there are a number of North Vietnamese generals who already were at the time we got ready to pull out, admitting that they were defeated militarily? We had in our power the ability to defeat the North Vietnamese, North Vietnam. Period. That's all there is to it. I don't care. Draw pictures and talk to me about China or anything else you want. We could have beat their butts, and we chose not to. And I mean that. We chose not to win that war.
 
 [00:29:23] Caller 3 (Brian):  
-Well, I agree there, but on the other hand, the situation comparing, I think, Iraq to Vietnam is a little ridiculous, anyway, because it's a much larger country with a lot more problems that we'll never solve. Don't you agree? Never. We can't be the world.
+Well, I agree there, but on the other hand, the situation comparing, I think, Iraq to Vietnam is a little ridiculous, anyway, because it's a much larger country with a lot more problems that we'll never solve. Don't you agree? Never. We can't be the world police.
 
 [00:29:40] Art Bell:  
 No, actually, I don't agree.
@@ -803,7 +803,7 @@ How you doing, Art?
 I'm okay, sir.
 
 [01:30:12] Caller 16 (Dan):  
-All right. I want to tell you about an experience I had, and actually, I want to know if you've ever heard anything like this, or if any of your listeners have heard this. I'm a big skeptic when it comes to supernatural things, and I had something that kind of shook me a bit, and then I had another experience that actually opened my eyes. And what happened was back in 2002, earlier that year, I was laying in bed with my wife, sleep, deep, sound asleep, and I get this feeling that something is watching me, and it's not like watch, like a glance. Kind of like I'm being studied. Something's really strongly looking at me. I wake up because it's that strong, and I immediately look over into the direction of the edge of the bed, and I see the head. It's like an older lady, but the face is completely green, and I don't
+All right. I want to tell you about an experience I had, and actually, I want to know if you've ever heard anything like this, or if any of your listeners have heard this. I'm a big skeptic when it comes to supernatural things, and I had something that kind of shook me a bit, and then I had another experience that actually opened my eyes. And what happened was back in 2002, earlier that year, I was laying in bed with my wife, sleep, deep, sound asleep, and I get this feeling that something is watching me, and it's not like watch, like a glance. Kind of like I'm being studied. Something's really strongly looking at me. I wake up because it's that strong, and I immediately look over into the direction of the edge of the bed, and I see the head. It's like an older lady, but the face is completely green, and I don't see a body.
 
 [01:31:08] Art Bell:  
 Green? Did you - excuse me. Did you say green?
@@ -914,7 +914,13 @@ No.
 Like we're supposed to move into fourth density and become something bigger, like 2012.
 
 [01:38:16] Art Bell:  
-Well, I've heard that there could be. There are many who believe there's going to be a big shift, of course, in 2012. Yes. Wesley, we're at a break point here. Can I have you hold on through the break?
+Well, I've heard that there could be. There are many who believe there's going to be a big shift, of course, in 2012. Yes.
+
+[01:38:24] Caller 17 (Wesley):  
+Mm-hmm.
+
+[01:38:26] Art Bell:  
+Wesley, we're at a break point here. Can I have you hold on through the break?
 
 [01:38:30] Caller 17 (Wesley):  
 Yeah, sure.

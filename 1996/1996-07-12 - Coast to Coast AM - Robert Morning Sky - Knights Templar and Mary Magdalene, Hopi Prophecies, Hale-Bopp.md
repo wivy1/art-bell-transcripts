@@ -1123,10 +1123,10 @@ Yeah.
 Well, you know, again, it comes down to the question of you know George Washington was the first president. Do I believe that? There are records and documentations to show that. Perhaps the better way to put it is that I accept that because it is you know a matter of record. On the other hand, I'm the first to say that historical records can be altered. So, based on the fact that there appear to be historical records to support what you have suggested, yes, I am not, however, against saying that perhaps they were fabricated and they may be false.
 
 [01:28:27] Caller 13 (Ken):  
-Well, the same can be said of your research then, right? Oh,
+Well, the same can be said of your research then, right?
 
 [01:28:31] Robert Morning Sky:  
-Absolutely. That precisely the case. I, as I said, all I want to do is to present the research, let people take a look at what I'm saying, and if they choose to reject it or set it aside, I have absolutely no problems with that at all. The only problem I have is of being shut and having the doors shut down, or being asked to leave before I even get a chance to speak. And that I think goes contrary to what the whole premise of this country and religion is about. So you're absolutely correct. I could be absolutely wrong.
+Oh, absolutely. That precisely the case. I, as I said, all I want to do is to present the research, let people take a look at what I'm saying, and if they choose to reject it or set it aside, I have absolutely no problems with that at all. The only problem I have is of being shut and having the doors shut down, or being asked to leave before I even get a chance to speak. And that I think goes contrary to what the whole premise of this country and religion is about. So you're absolutely correct. I could be absolutely wrong.
 
 [01:28:59] Caller 13 (Ken):  
 Indeed. Well, the thing is, if you do believe that Caesar existed, Alexander, all the ancient manuscripts point to that fact. Well, there's a mountain of evidence that points that Jesus actually did exist, and he actually did die. In fact, there's writings to prove that, as far as pilots and Herod writing each other about that. There's two manuscripts that verify that. One from the sixth, seventh century, and the other one is in France. If you're familiar with those writings, also I could go through an entire list here. Clement, Traian. In addition to the scripture, there's a mountain of evidence about Jesus. In addition-

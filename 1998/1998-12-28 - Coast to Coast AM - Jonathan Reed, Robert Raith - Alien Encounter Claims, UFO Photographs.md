@@ -700,7 +700,13 @@ During the first three days, prior to it reanimating, which is the word you used
 I did, yes.
 
 [00:41:42] Jonathan Reed:  
-I got a hold of my friend Gary, and him and I sat down and tried to put some strategy on what to do, when to do it, and how to do it. Having this in our possession. During that process, I pulled him out of the freezer and I did several examinations, what I call topical examinations. One of them was done the night, about eight hours after I had brought him home, which is the video, Art, that you have seen and have.
+I got a hold of my friend Gary, and him and I sat down and tried to put some strategy on what to do, when to do it, and how to do it.
+
+[00:41:54] Art Bell:  
+Right.
+
+[00:41:54] Jonathan Reed:  
+Having this in our possession. During that process, I pulled him out of the freezer and I did several examinations, what I call topical examinations. One of them was done the night, about eight hours after I had brought him home, which is the video, Art, that you have seen and have.
 
 [00:42:15] Art Bell:  
 Yes, sir, I do.

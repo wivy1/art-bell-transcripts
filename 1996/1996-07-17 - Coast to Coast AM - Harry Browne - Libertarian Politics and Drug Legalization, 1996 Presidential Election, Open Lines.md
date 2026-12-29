@@ -418,10 +418,10 @@ Okay. Well, here's something I want to ask. I would ask you how you would, if yo
 I wouldn't attempt to take him on. I would talk directly to the American people. But every time that Bill Clinton tried to pull his compassion act, I would say, if you want to be compassionate, compassionate, start doing it with your own money and not with the taxpayers' money, and start being compassionate about the people who work hard every day of their lives and do not have a cushy job at the taxpayer expense like you do, and you're taking their money and you're posturing with it. But the important thing is to talk directly to the American people and say, what would you do with the money that you're paying in income tax now? Once it's no longer drained away from you, would you put your children in a private school where you can have the values that you want taught without having to fight with the board of education? Would you save up for that business you've always wanted? Would you support your favorite charity or cause, or support your church in a way that you never could before? What is it you're going to do with that money? Because I swear to you, that once I am president of the United States, I will not rest until we repeal the income tax, and every dollar you make will be yours to spend, to save, to give away as you see fit, and that you will once again control your life, control your resources, control your own freedom, control your own destiny.
 
 [01:15:07] Art Bell:  
-It's a very powerful message. The president, let's you know Harry, don't you what partial birth abortion is?
+It's a very powerful message. The president- let's- you know, Harry, don't you, what partial birth abortion is?
 
 [01:15:20] Harry Browne:  
-Mm-hmm. An abomination.
+Mm-hmm. It's an abomination.
 
 [01:15:22] Art Bell:  
 An abomination, yes. And that must come close to challenging libertarian principle. How do you stand?
@@ -580,10 +580,16 @@ All right, here comes a hard foreign policy question for a libertarian. Okay, Ha
 Of course.
 
 [01:32:03] Art Bell:  
-Uh huh. Harry
+Uh huh. Harry brings home-
 
 [01:32:05] Harry Browne:  
-Brings. We wouldn't accomplish anything there any more than we do in Bosnia or in Haiti or any place else.
+We wouldn't accomplish anything there any more than we do in Bosnia
+
+[01:32:08] Art Bell:  
+Right.
+
+[01:32:08] Harry Browne:  
+Or we did in Haiti or any place else.
 
 [01:32:10] Art Bell:  
 Okay, bear with me. Harry pulls all foreign troops home, right?

@@ -591,6 +591,9 @@ That's right. No, no man shall know the date.
 [00:24:53] Vance Davis:  
 Right.
 
+[00:24:53] Art Bell:  
+Mm-hmm.
+
 [00:24:54] Vance Davis:  
 The second thing I heard, it'll be a major sighting caught on national television of a ship, of a UFO ship.
 
@@ -3172,7 +3175,13 @@ Yeah. You know, Fort Huachuca?
 Yeah.
 
 [02:07:45] Caller 24:  
-Here in Phoenix, they're mobilizing.
+Here in Phoenix,
+
+[02:07:46] Art Bell:  
+Yes.
+
+[02:07:46] Caller 24:  
+They're mobilizing.
 
 [02:07:47] Art Bell:  
 For what?
@@ -3427,7 +3436,13 @@ Huh. Sovereign nation.
 Does that mean that they just don't pay taxes, or I'm not sure on that? I've heard.
 
 [02:18:49] Art Bell:  
-Well, with regard to Colorado, there is something called the Tenth Amendment, which they have reaffirmed, which says that Colorado is not the slave of Washington D.C. And if they mandate that Colorado do something that Colorado doesn't do, the federal government basically can go to hell.
+Well, with regard to Colorado, there is something called the Tenth Amendment, which they have reaffirmed,
+
+[02:18:56] Caller 26 (Sean):  
+Uh-huh.
+
+[02:18:56] Art Bell:  
+Which says that Colorado is not the slave of Washington D.C. And if they mandate that Colorado do something that Colorado doesn't do, the federal government basically can go to hell.
 
 [02:19:10] Caller 26 (Sean):  
 Cool, cool. So say I'm thinking about moving out to Colorado and doing something like that. But what about the gun movement out there? Is it doing the same thing? Like they're trying to ban the guns everywhere?

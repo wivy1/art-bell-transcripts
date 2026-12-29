@@ -807,7 +807,13 @@ Okay. Let her speak. Yeah, go right ahead, young lady.
 You need to get back in your time machine. Go back to the dark ages where you belong, sir.
 
 [00:28:34] J.C. Webster III:  
-No, we need to bring America back. You are. We need to bring America back to biblically correct time.
+No, we need to bring America back.
+
+[00:28:35] Caller 3:  
+You're scary. You are scary.
+
+[00:28:37] J.C. Webster III:  
+We need to bring America back to biblically correct time.
 
 [00:28:39] Caller 3:  
 Because you know what? Unfortunately, there are some people out here that are going to take you seriously.
@@ -1114,6 +1120,9 @@ Little man, who are you calling a little man?
 
 [00:33:49] Caller 6:  
 You. You're lucky I'm even calling you, little man.
+
+[00:33:51] J.C. Webster III:  
+Well, you know what? You don't know me.
 
 [00:33:53] Caller 7:  
 Hello, J.C. How are you?
@@ -1493,7 +1502,19 @@ Right.
 Actually, are a little delicate and a little expensive to make, and they have a limited lifespan. They have about a 20% conversion efficiency. So, in my mind, solar cells really wouldn't be your best bet. If you went to a mechanical system where you actually had steam boilers, collected the sunlight with reflectors and lenses,
 
 [00:51:55] Art Bell:  
-And actually - really - and made steam in space in boilers.
+And actually -
+
+[00:51:55] Charles Shults III:  
+Boil water.
+
+[00:51:56] Art Bell:  
+Really? And made steam in space
+
+[00:51:58] Charles Shults III:  
+Yes. Right.
+
+[00:51:58] Art Bell:  
+In boilers.
 
 [00:51:59] Charles Shults III:  
 And run it through a turbine. That's correct, and you can get about 89% conversion efficiency there.

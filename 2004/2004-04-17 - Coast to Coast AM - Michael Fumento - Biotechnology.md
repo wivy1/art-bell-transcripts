@@ -1163,10 +1163,10 @@ Oh.
 Is that interesting?
 
 [01:44:05] Art Bell:  
-That is. I didn't know that was true.
+That is. I didn't know that was true. Why?
 
 [01:44:07] Michael Fumento:  
-Why? Because they have a basically flu goes from it goes from humans to no. Well, it's a chicken and the egg thing, but you could say it goes from pigs to humans to birds humans, to pigs, and then it starts all over again.
+Because they have a- Basically, flu goes from- it goes from humans to- no. Well, it's a chicken and the egg thing, but you could say it goes from pigs to humans to birds to humans to pigs, and then it starts all over again.
 
 [01:44:29] Art Bell:  
 Fine, but why China?

@@ -641,7 +641,19 @@ Why do you think he left all of that and decided to go off and follow what he sa
 Well, I think that all of these ancient Egyptian initiates believed in only one true God, and they saw the other gods. The reference, the whole concept of multiple gods in the ancient Egyptian system, is entirely symbolic. And if you get down to the basis of the ancient Egyptian scriptures, you'll find that there is a belief in one and one only, self-created deity, Atum, the god, the genesis figure who creates himself out of nothingness, out of the primordial ocean, and who then creates all life, and all the other gods are simply manifestations of him. So there's no conflict within Egyptian religion with the notion of one god. Secondly, I think that Moses had a specific mission, which has actually been incredibly successful, which was to spread into another culture the germ of the ancient Egyptian idea, to carry that off and lead to its dissemination around the world, and through Judaism and through Christianity, an offshoot of Judaism. I don't think it's an accident that in Christianity we see many features of the ancient Egyptian religion. The figure of Christ-I'm sorry if this is going to offend fundamentalist Christians-but the figure of Christ is an Osirian figure, the once and future king, the king who is sacrificed, the god, the son of a god who is sacrificed and who will return, who will come again. This is precisely the symbolism of Osiris, and I think that what Moses was doing was spreading this concept, this idea, into another culture, and through that culture, it has filtered down and around the world in many different ways. And but I think it all goes back to a common source.
 
 [01:17:14] Art Bell:  
-All right, Graham, you likened the pyramid, the Sphinx, to an alarm clock. To you talked of reincarnation and said that if you knew that you were going to be reincarnated, you would put something there to remind yourself. To an alarm clock. To wake yourself up. Yes. Do you think that modern man is now hearing that alarm going off, or do you think that we have reached over and we hit the snooze button?
+All right, Graham, you likened the pyramid, the Sphinx, to an alarm clock. To you talked of reincarnation and said that if you knew that you were going to be reincarnated,
+
+[01:17:27] Graham Hancock:  
+Yeah.
+
+[01:17:27] Art Bell:  
+You would put something there to remind yourself, to an alarm clock, to-
+
+[01:17:30] Graham Hancock:  
+Yes, to wake yourself up.
+
+[01:17:31] Art Bell:  
+Yes. Do you think that modern man is now hearing that alarm going off, or do you think that we have reached over and we hit the snooze button?
 
 [01:17:40] Graham Hancock:  
 I think that I think we've been asleep for at least the last 2,000 years. But I do think that modern man, large numbers of people around the world, are hearing that alarm clock, and that's why I feel that we are poised at a crossroads in the story of mankind, and that if we survive this period, then future generations will look back on our time, the time we're living through now, as a time of enormous creativity and a time of renaissance, of rebirth of the human soul. I think that there is a an incredible awakening taking place all around the world. The only thing that I would urge people to realise who sense this awakening in themselves is to know that they must do the work. Do not expect initiation, enlightenment, to be handed to you on the plate in some sort of second-rate New Age text. It is necessary to do to immerse yourself deeply in ancient traditions. People must be prepared to do the work when they sense this awakening within themselves. They must also be prepared to work their minds and not expect to receive it handed to them.
@@ -2060,7 +2072,13 @@ Yeah.
 I've been saying, you know, we put up with this guy for the last year.
 
 [02:55:25] Art Bell:  
-Yeah, it's a closed chapter. Yeah. When I kick someone off the air, I don't do it lightly. I don't do it easily, nor do I do it frequently. He's gone.
+Yeah, it's a closed chapter.
+
+[02:55:26] Caller 29 (Aaron):  
+Yeah.
+
+[02:55:26] Art Bell:  
+When I kick someone off the air, I don't do it lightly. I don't do it easily, nor do I do it frequently. He's gone.
 
 [02:55:32] Caller 29 (Aaron):  
 Yeah. The first time I heard that guy, I thought it was Charles Manson. And the thing that's scary is that he lives here in the Bay Area. I'm calling from San Francisco. My name's Aaron. And.

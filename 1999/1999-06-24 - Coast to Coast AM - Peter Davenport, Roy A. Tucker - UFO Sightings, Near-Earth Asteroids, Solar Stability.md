@@ -885,7 +885,7 @@ That's the way I'd describe it.
 Anyway, here's another question: Would we see one, Roy, that was coming directly at us?
 
 [00:52:40] Roy A. Tucker:  
-Well, you wouldn't immediately know it. Well, the way it works,
+Well, you wouldn't immediately know it. Well, the way it works, when you discover an asteroid-
 
 [00:52:44] Art Bell:  
 In other words, let me guess, and you correct me.
@@ -2277,13 +2277,13 @@ And this was, I think, it was actually lead, a big heavy hunk of lead, and there
 So the yonder with that. All right, here's a tough one for you, or maybe it's easy, Roy. It's my understanding right now that we spend about $3 million a year studying near-Earth asteroids. In other words, aside from the amateurs out there who might spot something, we don't spend- hell, 3 million is not much money.
 
 [02:30:19] Roy A. Tucker:  
-Yeah, I'm not sure what the current budget is. It's probably about on that order. And there's been a lot of discussion in Congress recently about giving NASA more bucks to spend to try and learn more about near-Earth objects.
+Yeah, I'm not sure what the current budget is. It's probably about on that order. And there's been a lot of discussion in Congress recently about giving NASA more bucks to dispense to try and learn more about near-Earth objects.
 
 [02:30:33] Art Bell:  
 Well, in your view, is that a sufficient amount of money to toss at a problem? I mean, you've been describing the risks.
 
 [02:30:45] Roy A. Tucker:  
-It's kind of a question you have to ask yourself. It's like buying insurance. How lucky do you feel? I mean, you look back in history, and in recorded history, there's never been any sort of significant impact wiping out a city.
+Yeah. It's kind of a question you have to ask yourself. It's like buying insurance. How lucky do you feel? I mean, you look back in history, and in recorded history, there's never been any sort of significant impact wiping out a city.
 
 [02:31:03] Art Bell:  
 Right.

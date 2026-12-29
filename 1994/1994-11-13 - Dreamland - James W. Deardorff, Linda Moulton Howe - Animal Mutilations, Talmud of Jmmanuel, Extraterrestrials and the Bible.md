@@ -380,7 +380,7 @@ So it was just a minor alteration that the compiler of Matthew's Gospel did. He 
 So, the theory is it was a UFO. It was of extraterrestrial origin.
 
 [00:31:23] James W. Deardorff:  
-Yeah.
+Yes. Uh-huh.
 
 [00:31:24] Art Bell:  
 All right.
@@ -781,7 +781,13 @@ Sure. You maybe read some of Zecharia Sitchin's work on that.
 Oh, yes.
 
 [00:58:05] James W. Deardorff:  
-And it would seem that those aliens that allowed themselves to become worshipped as gods and goddesses, maybe some of them couldn't prevent it, but others encouraged. Known better. And
+And it would seem that those aliens that allowed themselves to become worshipped as gods and goddesses, maybe some of them couldn't prevent it, but others-
+
+[00:58:15] Art Bell:  
+Encouraged-
+
+[00:58:15] James W. Deardorff:  
+Known better. And
 
 [00:58:18] Art Bell:  
 So, in effect, took advantage of the poor, savage human being and allowed us to worship knowingly, building that that myth.

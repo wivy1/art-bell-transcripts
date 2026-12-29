@@ -362,7 +362,13 @@ But where it really hit, it was as much as 2 feet deep.
 Right.
 
 [00:36:08] William H. Doleman:  
-And this was one of the three trenches that I put across the location that he said this is where it hit. This is where I was told it hit. Uh huh. And so what I was looking at was something that could be a filled-in, lopsided, V-shaped gouge mark.
+And this was one of the three trenches that I put across the location that he said this is where it hit. This is where I was told it hit.
+
+[00:36:19] Art Bell:  
+Uh huh.
+
+[00:36:20] William H. Doleman:  
+And so what I was looking at was something that could be a filled-in, lopsided, V-shaped gouge mark.
 
 [00:36:27] Art Bell:  
 V-shaped gouge mark.
@@ -1346,7 +1352,7 @@ She was supposed to dance at my wedding, and we lost her. Just
 I know there are many more suffering cancers. Doctor Greer, Doctor Greer's assistant, now passed on. I mean I could go on and on and on and on, and there may be a story there, but I don't want to try putting that one together until we've got statistical evidence that just bulges out and hits you in the eye.
 
 [01:41:45] William McDonald:  
-Scares the bejesus out of me.
+Scares the bejeebers out of me.
 
 [01:41:47] Art Bell:  
 I know. I understand. So he gave you a long form tour of it. What do we know about these creatures? I mean, the story is that two of them were alive at least.
@@ -1625,7 +1631,25 @@ Absolutely. And they were doing a lot of testing and a lot of preparation for te
 I mean, they could have come down in Russia, China. They could have come down in the Middle East. Then we'd have, I'm sure, had stories of from the Middle East that would have religious stuff attached to them about all of this. But no, of all the places on the entire Earth, they came down. They came down, real near the 509th bomb group,
 
 [02:01:34] William McDonald:  
-And not just there. They were tracked on radar for four days prior. Oh. Alamogordo, Los Alamos, Kirtland, Oh Roswell. There was multiple bogies that were flitting around the radar scopes like fireflies for you know 72 hours prior to the Roswell ship.
+And not just there. They were tracked on radar for four days prior.
+
+[02:01:40] Art Bell:  
+Oh?
+
+[02:01:41] William McDonald:  
+Alamogordo, Los Alamos, Kirtland,
+
+[02:01:43] Art Bell:  
+Oh?
+
+[02:01:43] William McDonald:  
+Roswell.
+
+[02:01:44] Art Bell:  
+Really?
+
+[02:01:44] William McDonald:  
+There was multiple bogies that were flitting around the radar scopes like fireflies for you know 72 hours prior to the Roswell ship.
 
 [02:01:54] Art Bell:  
 And what kind of evidence do we have of that?

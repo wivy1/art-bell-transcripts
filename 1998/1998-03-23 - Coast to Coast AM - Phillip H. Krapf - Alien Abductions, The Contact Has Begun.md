@@ -563,7 +563,7 @@ Not familiar.
 Not familiar with the movie. Not familiar with the book. Not familiar with the name of the author. Sorry.
 
 [00:39:58] Art Bell:  
-I know that's just fine. Just before we proceed with your encounter, when all of this ended, you must have gone through some very, very, very serious internal dialogue with yourself about whether you were going to tell anybody about this period, or just keep your mouth shut, and enjoy your retirement.
+No, that's- that's just fine. Just before we proceed with your encounter, when all of this ended, you must have gone through some very, very, very serious internal dialogue with yourself about whether you were going to tell anybody about this period, or just keep your mouth shut, and enjoy your retirement.
 
 [00:40:27] Phillip H. Krapf:  
 I actually was committed. I committed myself to going public with it. I didn't want to

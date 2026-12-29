@@ -584,7 +584,13 @@ It made no sense in terms of Hillary.
 Really upset about that.
 
 [00:32:01] Richard C. Hoagland:  
-I know. Well, because if you look at the polls, and Clinton has been driven by polls. Less than 1% of the Puerto Ricans give a damn about independence. They want to be part of the United States of America. Right. So there was no political hay to be gained on the part of the Puerto Rican community, and you know the Clinton is not out of touch in terms of polls and pollsters, polling. He has spent an incredible amount of money on polls to find out which way the wind is blowing.
+I know. Well, because if you look at the polls, and Clinton has been driven by polls. Less than 1% of the Puerto Ricans give a damn about independence. They want to be part of the United States of America.
+
+[00:32:11] Art Bell:  
+Right.
+
+[00:32:12] Richard C. Hoagland:  
+So there was no political hay to be gained on the part of the Puerto Rican community, and you know that Clinton is not out of touch in terms of polls and pollsters, polling. He has spent an incredible amount of money on polls to find out which way the wind is blowing.
 
 [00:32:24] Art Bell:  
 That's right.

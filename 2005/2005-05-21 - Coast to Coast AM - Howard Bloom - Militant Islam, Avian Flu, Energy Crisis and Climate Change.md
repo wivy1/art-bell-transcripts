@@ -249,8 +249,8 @@ Yeah. And the antioxidant selenium is the most powerful antioxidant there is, an
 [00:26:48] Art Bell:  
 Well, we're in one world. Our children are going to come up in another, and as UV radiation becomes more of a problem, believe me, ma'am, these younger people are going to have to learn to protect their skin.
 
-[00:27:01] Caller 4:  
-Exactly, exactly. And matter of fact, it would help you to get Doctor Williams from the Wellness Clinic up there in L.A.
+[00:27:00] Caller 4:  
+That's right. Exactly, exactly. And matter of fact, it would help you to get Doctor Williams from the Wellness Clinic up there in L.A.
 
 [00:27:08] Art Bell:  
 Yes.
@@ -616,7 +616,13 @@ This is a guy who plays around with mathematical formulae all the time, and you 
 Of course.
 
 [00:49:31] Howard Bloom:  
-And he's come up with some formulae that allow you to put on a pair of headphones, or even just listen through normal stereo speakers. In one of his demonstration tapes, he has a box of matches being shaken around your head. You hear exactly where it is next to your head, behind your head, above your head, below your head. It's astonishing.
+And he's come up with some formulae that allow you to put on a pair of headphones, or even just listen through normal stereo speakers. In one of his demonstration tapes, he has a box of matches being shaken around your head.
+
+[00:49:43] Art Bell:  
+Uh-huh.
+
+[00:49:43] Howard Bloom:  
+And you hear exactly where it is next to your head, behind your head, above your head, below your head. It's astonishing.
 
 [00:49:49] Art Bell:  
 Yes, yes. All right, we're going to enter some pretty dangerous territory. It looks like to me tonight. Do you want to read this statement? This first statement about conspiracy.
@@ -1266,7 +1272,13 @@ These things can get up to 30% efficiency. Now, a lot of people are wrong when t
 Well, that's not necessarily true.
 
 [01:57:09] Howard Bloom:  
-Well, you're apparently right, and I was apparently wrong because there's a new plan, and it has been financed by NASA, by NSF, and by the Electric Power Research Institute for a half-mile-long space solar power system.
+Well, you're apparently right, and I was apparently wrong because there's a new plan, and it has been financed by NASA, by NSF, and by the Electric Power Research Institute
+
+[01:57:19] Art Bell:  
+Right.
+
+[01:57:20] Howard Bloom:  
+for a half-mile-long space solar power system.
 
 [01:57:23] Art Bell:  
 That's right.
@@ -1572,7 +1584,7 @@ Thank you.
 You're on the air, Coast to Coast AM with Howard Bloom. Good morning.
 
 [02:21:48] Caller 14:  
-Yes, sir. It's a pleasure talking to you finally, and you too, Howard. I wanted to talk about Howard. You said earlier you were talking about the liberal and the environmentalists not having a clue as to you know we can end our civilization as we know it, but we're not going to end the world civilization no matter what we do. And the young lady talking about global warming kind of adheres to that. But then later you said that as far as the Democratic Party, you know, if there was a platform for more alternative energy, but I don't see that platform there. And I'm much like you in that I am a longtime Democrat who is really in the wilderness right now, and I wonder if you could you know expound on your topic about the environmentalists, which is right. I mean, you know, what should we do about you know what they're saying?
+Yes, sir, Art. It's a pleasure talking to you finally, and you too, Howard. I wanted to talk about- Howard, you said earlier you were talking about the liberal and the environmentalists not having a clue as to you know we can end our civilization as we know it, but we're not going to end the world civilization no matter what we do. And the young lady talking about global warming kind of adheres to that. But then later you said that as far as the Democratic Party, you know, if there was a platform for more alternative energy, but I don't see that platform there. And I'm much like you in that I am a longtime Democrat who is really in the wilderness right now, and I wonder if you could you know expound on your topic about the environmentalists, which is right. I mean, you know, what should we do about you know what they're saying?
 
 [02:22:46] Howard Bloom:  
 Well, you know, maybe it's time for me and you to do something that I know I haven't done in many, many decades, and that is get back involved with the Democratic Party, because if the environmental movement is now embracing eco techno pioneering to the extent that I've just outlined with the Apollo Project, and you know that the Democratic Party's base comes primarily from labor unions, and if the AFL-CIO and 23 labor unions are now involved with the ideas of promoting hydrogen cars, high-performance buildings, solar power, biomass power, wind-produced power, and magnetic levitation trains. Then maybe it's time for us to help these people along, get their message through to heart of the party that at least I still am a card-carrying member of.

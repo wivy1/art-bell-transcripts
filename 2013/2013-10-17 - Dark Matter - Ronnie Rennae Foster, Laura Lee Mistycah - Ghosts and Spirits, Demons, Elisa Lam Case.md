@@ -782,10 +782,10 @@ So we do not tell any lies.
 So the interesting thing about this is, as these ghosts were coming through the portal that I was holding open on the outside, I saw this ghost and she started to go through the portal and then stopped and turned around. Was it her or him? First, it was her.
 
 [01:11:43] Ronnie Rennae Foster:  
-You had her.
+You had her. I had him.
 
-[01:11:43] Laura Lee Mistycah:  
-I had. Yeah. And she stopped and then she turned around and she wouldn't go in. And I thought, well, well, that's kind of odd. And then pretty soon, this male ghost comes and they embrace and then they go in the portal together. And I thought, well, that's pretty cool. Well, now here's what happened on Ronnie's end.
+[01:11:44] Laura Lee Mistycah:  
+Yeah. And she stopped and then she turned around and she wouldn't go in. And I thought, well, well, that's kind of odd. And then pretty soon, this male ghost comes and they embrace and then they go in the portal together. And I thought, well, that's pretty cool. Well, now here's what happened on Ronnie's end.
 
 [01:12:03] Ronnie Rennae Foster:  
 This was so weird. So we're sending the ghost through, and there's a man standing. You know, we see them with our third eye, obviously not with our physical eyes.
@@ -2369,7 +2369,7 @@ And I was thinking that your Ghostbusters would maybe want to take and follow up
 Okay, right in the middle of the show, huh?
 
 [02:52:16] Caller 13 (Joe):  
-In the middle of the show, yeah. They ended up taking the whole show right off the programming.
+In the middle of the show, yeah. They ended up taking the whole show right off the, right off the programming.
 
 [02:52:21] Art Bell:  
 I knew it. I knew it. Yep. In other words, he. In other words, he just disappeared, right?

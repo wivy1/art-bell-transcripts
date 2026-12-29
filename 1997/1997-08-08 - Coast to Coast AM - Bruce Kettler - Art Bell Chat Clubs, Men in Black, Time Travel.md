@@ -768,7 +768,7 @@ I mean we've proven that.
 Oh yes. He is very good at this.
 
 [00:49:14] Art Bell:  
-No.
+Now-
 
 [00:49:15] Caller 5:  
 Early on he was a little scary. I remember years ago, he scared me a lot because the rapid rate he was developing. And it wasn't that I was afraid of his information or personally I wasn't even afraid of it coming out to the world.

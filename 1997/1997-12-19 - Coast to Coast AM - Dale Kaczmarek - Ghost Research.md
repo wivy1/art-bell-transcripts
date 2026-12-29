@@ -551,7 +551,13 @@ We don't know that for a fact. We do know that this happened during a holy time,
 There are laws, aren't there, in many states that if you have a haunted house, you must, in a sale, disclose that to buyer, or you've not made a deal.
 
 [01:16:33] Dale Kaczmarek:  
-Nyack, New York, perfect example of that. The woman had moved into a house, put on a deposit. Later, found out the house was inhabited by no more than six or seven different ghosts. Great. Took it to court, and it was a landmark decision for the woman. She got her deposit back because the woman failed to disclose the fact that the house was well known to be haunted.
+Nyack, New York, perfect example of that. The woman had moved into a house, put on a deposit. Later, found out the house was inhabited by no more than six or seven different ghosts.
+
+[01:16:43] Art Bell:  
+Great.
+
+[01:16:44] Dale Kaczmarek:  
+Took it to court, and it was a landmark decision for the woman. She got her deposit back because the woman failed to disclose the fact that the house was well known to be haunted.
 
 [01:16:54] Art Bell:  
 Well, now, how I fail to understand how there can be a legal precedent for that for somebody to get their money back because a place is haunted. You would think that legally, actually legally, you would have to establish that the haunting is real and not the figment of somebody's imagination, and so you, in effect, then have a legal ruling that you're damn right. This place is haunted. This person didn't disclose it. I mean, that's a legal precedent. How do the in court? How do they establish that?

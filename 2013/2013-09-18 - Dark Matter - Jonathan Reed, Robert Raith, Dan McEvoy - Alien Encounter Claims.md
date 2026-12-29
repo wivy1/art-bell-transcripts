@@ -133,7 +133,13 @@ Well, it can get crisp late in the afternoon, but it's still we have some late s
 Okay.
 
 [00:20:19] Jonathan Reed:  
-So we just continued to walk down this old logging trail. You know, occasionally stopping to chase raccoons or look at some of the wildlife and just casually walking. And about an hour and a half into this walk, my dog Susie, who took off running, you know, scampering through the woods, which was not uncommon. She would either chase squirrels or raccoons or something. But it was her freedom. It was her time to, you know, escape the leash from the city, and she was a great dog, and followed direction well. She would come when I called her, and she would stay next to me when I would say stay. So she was pretty obedient. But this time she ran off, and she was barking, and I didn't think too much of it at first. And then I could hear her barking, the sound of her barking change. It sounded more like she was in a little bit of distress,
+So we just continued to walk down this old logging trail. You know, occasionally stopping to chase raccoons or look at some of the wildlife and just casually walking. And about an hour and a half into this walk, my dog Susie, who took off running, you know, scampering through the woods, which was not uncommon. She would either chase squirrels or raccoons or something. But it was her freedom. It was her time to, you know, escape the leash from the city.
+
+[00:21:04] Art Bell:  
+Sure.
+
+[00:21:04] Jonathan Reed:  
+And she was a great dog, and followed direction well. She would come when I called her, and she would stay next to me when I would say stay. So she was pretty obedient. But this time she ran off, and she was barking, and I didn't think too much of it at first. And then I could hear her barking, the sound of her barking change. It sounded more like she was in a little bit of distress,
 
 [00:21:36] Art Bell:  
 Right?

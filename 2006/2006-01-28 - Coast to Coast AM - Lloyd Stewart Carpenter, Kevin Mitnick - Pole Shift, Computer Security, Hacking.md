@@ -224,7 +224,13 @@ What would the Earth be like? Can you describe our Earth after a polar reversal?
 Yeah, you won't be able to call the local police. You won't be able to call your mom. Those poor people that were in that tragedy you were talking about earlier would not be able to call anybody because you couldn't use the phone.
 
 [00:18:16] Art Bell:  
-Will you be - will you be alive?
+Will you be -
+
+[00:18:16] Lloyd Stewart Carpenter:  
+You would -
+
+[00:18:17] Art Bell:  
+Will you be alive?
 
 [00:18:18] Lloyd Stewart Carpenter:  
 If you were alive, you would probably be in a situation. See, a lot of people believe that what's going to make this happen is some kind of catalyst, like the volcano at Yellowstone, which has raised 74 feet in the last 30 years, and one end of there, and about 17 feet in the last 10 years at another end. So much gas is escaping from Yellowstone that the Science Channel ran a special last month, the title being "When Yellowstone Erupts." And the last time Yellowstone erupted, it erupts like clockwork every 600,000 years.
@@ -1412,7 +1418,13 @@ Gee, one whole day, Kevin. When I have to do it, it's like two or three days, an
 Well, you know, my day is probably longer than yours. I'll spend 16 hours in front of the computer to do it.
 
 [01:43:42] Art Bell:  
-I see. Yeah, I tend to do the same thing: just going, going, going, keep going. I mean, but it's so sad to have to do.
+I see. Yeah, I tend to do the same thing: just going, going, going, keep going. I mean, but it's so sad
+
+[01:43:48] Kevin Mitnick:  
+Well, well -
+
+[01:43:49] Art Bell:  
+to have to do.
 
 [01:43:50] Kevin Mitnick:  
 Well, think about what Sony did with the digital rights management software that they were secretly embedding in your computer to control access to music and to video.

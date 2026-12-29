@@ -2699,13 +2699,25 @@ Look at like the hundreds of people that have done it, and just say, "Okay, well
 I think the best answer, really, for you know, for those who are skeptical, I say, go get yourself a recorder.
 
 [02:52:49] Brendan Cook:  
-Well, you don't.
+Well, you don't-
+
+[02:52:49] Art Bell:  
+A mic.
 
 [02:52:50] Brendan Cook:  
-At this point, you don't even have to get a recorder. I mean, use your smartphone. Yeah.
+At this point, you don't even have to get a recorder. I mean, your phone can do it. Yeah.
+
+[02:52:53] Jimmy Chunga:  
+Use your smartphone. Yeah.
 
 [02:52:55] Art Bell:  
-Okay. And even use your smartphone. I don't care. Although you probably need more volume to listen. Well, I guess with headphones it would be.
+Okay.
+
+[02:52:56] Brendan Cook:  
+And even more-
+
+[02:52:56] Art Bell:  
+Use your smartphone. I don't care. Although you probably need more volume to listen. Well, I guess with headphones it would be.
 
 [02:53:02] Jimmy Chunga:  
 Yeah, headphones.

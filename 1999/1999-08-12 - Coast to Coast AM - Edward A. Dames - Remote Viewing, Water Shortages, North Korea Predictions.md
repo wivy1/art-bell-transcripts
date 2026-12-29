@@ -227,7 +227,7 @@ That's who we are. My guest is PSI TECH's Major Ed Dames, and again, immediately
 Thank you.
 
 [00:18:43] Art Bell:  
-Uh- oh! Ed, hold it, hold it. Let's see. Our phone was for a moment breaking up. Oh, we lost it. We lost it. Did you hear that? Wow! Wow! Our phone just, as you heard, it went into absolute self-destruct. That was the damnedest thing I ever heard. Especially the way it went. Did you hear that sort of a screeching? Was that movie when you remember that movie where? Trying to remember the name of it, but it's where the American president and the Russian president were involved in a nuclear exchange. And the American president had the American ambassador in Moscow, and he said, "I'm told by my technical people that when the atomic weapon detonates, we'll hear a large screeching sound as the telephone on the other end melts in Moscow." Kind of reminded me of that. Now, hopefully, Ed Dames' phone in the Hawaiian Islands there has not melted. Let me try and get him back. I'm sure we can do it. Well, tell you, the telephone system has been really weird lately. I've been getting a lot of, "All circuits are busy" and that sort of thing. See if we can connect with Ed. Yes.
+Uh-oh! Hey, Ed, hold it, hold it. Let's see. Our phone was for a moment breaking up. Oh, we lost it. We lost it. Did you hear that? Wow! Wow! Our phone just, as you heard, it went into absolute self-destruct. That was the damnedest thing I ever heard. Especially the way it went. Did you hear that sort of a screeching? Was that movie when you remember that movie where? Trying to remember the name of it, but it's where the American president and the Russian president were involved in a nuclear exchange. And the American president had the American ambassador in Moscow, and he said, "I'm told by my technical people that when the atomic weapon detonates, we'll hear a large screeching sound as the telephone on the other end melts in Moscow." Kind of reminded me of that. Now, hopefully, Ed Dames' phone in the Hawaiian Islands there has not melted. Let me try and get him back. I'm sure we can do it. Well, tell you, the telephone system has been really weird lately. I've been getting a lot of, "All circuits are busy" and that sort of thing. See if we can connect with Ed. Yes.
 
 [00:20:14] Edward A. Dames:  
 Yeah. No idea what that was.
@@ -2279,7 +2279,13 @@ Yeah.
 And the answer is both?
 
 [02:19:40] Edward A. Dames:  
-Both. Yes. I was involved in several programs, and one of them was.
+Both. Yes. I was involved in
+
+[02:19:42] Caller 19 (Mike):  
+Yeah.
+
+[02:19:42] Edward A. Dames:  
+Several programs, and one of them was.
 
 [02:19:44] Caller 19 (Mike):  
 Well, the reason I was wondering was on the first show when you had mentioned that you couldn't mention. I got a- I've had many precognitive and telepathic type experiences in my life, and I got a crystal-clear answer of what I think is the answer to, what the fourth type is and what it is for. So I'm.

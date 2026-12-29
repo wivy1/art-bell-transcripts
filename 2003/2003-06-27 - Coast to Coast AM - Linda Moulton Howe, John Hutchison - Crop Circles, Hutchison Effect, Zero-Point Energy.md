@@ -1591,7 +1591,13 @@ Ending up in the middle of the wood.
 Yep, and actually there's a case history where the whole building disappeared, according to an insurance agent.
 
 [01:42:52] Art Bell:  
-Oh, see here we go. Now again, Philadelphia Experiment time, the tragic end of the Philadelphia Experiment. I mentioned that earlier. Bodies in the middle of the metal, horrible, horrible way to die. I mean, suddenly you're part of a metallic deck. That allegedly occurred in the Philadelphia Experiment, and you're describing things that sound an awful lot like
+Oh, see here we go. Now again, Philadelphia Experiment time, the tragic end of the Philadelphia Experiment. I mentioned that earlier. Bodies in the middle of the metal, horrible, horrible way to die. I mean, suddenly you're part of a metallic deck.
+
+[01:43:11] John Hutchison:  
+Mm-hmm.
+
+[01:43:11] Art Bell:  
+That allegedly occurred in the Philadelphia Experiment, and you're describing things that sound an awful lot like
 
 [01:43:15] John Hutchison:  
 We had
@@ -1599,8 +1605,8 @@ We had
 [01:43:16] Art Bell:  
 Like that.
 
-[01:43:17] John Hutchison:  
-All right, we had a lot of samples that were analyzed by the Max Planck group, and also here.
+[01:43:19] John Hutchison:  
+Art, we had a lot of samples that were analyzed by the Max Planck group, and also here.
 
 [01:43:23] Art Bell:  
 You mean objects after they had done some of this?

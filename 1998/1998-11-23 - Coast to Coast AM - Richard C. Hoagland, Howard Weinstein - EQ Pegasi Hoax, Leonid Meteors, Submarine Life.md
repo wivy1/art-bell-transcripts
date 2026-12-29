@@ -806,10 +806,16 @@ Okay. At any rate, so you went into the Navy. You were a ham already, right?
 That's correct.
 
 [00:43:59] Art Bell:  
-So you had a leg up.
+So you had a leg up. And -
 
 [00:44:00] Howard Weinstein:  
-Yes, I was. I was a ham already, and I knew my Morse code and had basic electronics experience. Yes.
+Yes, I was. I was a ham already.
+
+[00:44:03] Art Bell:  
+And you -
+
+[00:44:03] Howard Weinstein:  
+And I knew my Morse code and had basic electronics experience. Yes.
 
 [00:44:07] Art Bell:  
 Okay. By the way, folks, I've got a full copy of Howard's military record in front of me. His DD-214. I'm glad you sent that along. Thank you very much.
@@ -2086,11 +2092,11 @@ Sure.
 [01:54:02] Howard Weinstein:  
 And each submarine and each ship has a magnetic signature, just like they had a sound signature. So it was also common for American surface ships and submarines to be degaussed. Basically, you wrap the ship with a wire, just like you wrap a wire around the nail when you were a kid and connected it to a battery. You made an electromagnet.
 
-[01:54:28] Art Bell:  
-Right.
+[01:54:27] Art Bell:  
+Right. Right.
 
 [01:54:28] Howard Weinstein:  
-Right. You wrap the boat. You hit it with a charge, and then you change polarity and hit it with a charge, and basically wipe out the signature.
+You wrap the boat. You hit it with a charge, and then you change polarity and hit it with a charge, and basically wipe out the signature.
 
 [01:54:36] Art Bell:  
 Wow. All right. Given a Red October situation, would everyone on the submarine, given its small elite crew, have knowledge of what they were doing, or would you be able to compartmentalize such a big incident in such a way as to limit the details to senior NCOs, officers, and essential personnel?
@@ -2489,10 +2495,10 @@ And I can't - I really can't verify or confirm or deny it. I'm not saying that b
 Here's some email: "Art, I heard someone mention an incident in which a U.S. nuclear-powered submarine collided with a Soviet sub. This incident actually occurred in 1975. The New York Times reported that the U.S. nuclear-powered submarine Gato collided with a Soviet submarine on November 14th or 15th, 1969, near the entrance to the White Sea, the Times quoted a crew member who said that the Gato was struck in the heavy plating that serves as a protective shield around its nuclear reactor. The ship sustained no serious damage, but the Gato's weapons officer prepared for orders to arm a nuclear-tipped anti-submarine warfare missile and three nuclear-armed torpedoes." Can you confirm that?
 
 [02:13:57] Howard Weinstein:  
-That's - know the story of when the Gato got hit.
+That's - I know the story of when the Gato got hit. She -
 
 [02:14:01] Art Bell:  
-Gato is it? I'm sorry.
+Gato, is it? I'm sorry. I said -
 
 [02:14:02] Howard Weinstein:  
 Yeah, yeah, it's Gato. G-A-T-O. She was hit. Now, if they were told to arm an as an asrock, that's possible. If they had nuclear warhead torpedoes. I am not aware of those. The Azorak is a nuclear weapon of choice at that time, and Mark thirty-seven torpedoes were probably used. I don't know if they had Mark forty-eight at that time or not.

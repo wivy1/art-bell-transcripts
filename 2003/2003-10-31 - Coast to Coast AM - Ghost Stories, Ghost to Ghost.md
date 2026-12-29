@@ -178,7 +178,13 @@ Well, what had happened to Michael?
 He had been down on the beach with two friends. They had been partying. Some. He didn't go into a lot of detail. I felt like it was a very suspicious thing.
 
 [00:13:06] Art Bell:  
-Oh yeah, but I mean, here you are talking to a dead person, not fully materialized in front of you. I know. I mean, weren't you totally freaked?
+Oh yeah, but I mean, here you are talking to a dead person, not fully materialized in front of you.
+
+[00:13:10] Caller 1 (Virginia):  
+I know.
+
+[00:13:11] Art Bell:  
+I mean, weren't you totally freaked?
 
 [00:13:13] Caller 1 (Virginia):  
 Yes, I was, and I was for a long time afterwards.
@@ -1063,7 +1069,13 @@ She hung herself in the kitchen, and her husband had been- he traveled a lot, or
 Yes.
 
 [00:59:28] Caller 8 (Pat):  
-But when he got home that night, he tried to get into the house, and it was all bolted on the inside. And he went around to the patio doors and looked into the kitchen, and he could see that she was hung, that she was dead, hanging. So he shot himself in the backyard that night. Oh my God! And that's what we think the pounding on the door was, was his ghost trying to get in to help her.
+But when he got home that night, he tried to get into the house, and it was all bolted on the inside. And he went around to the patio doors and looked into the kitchen, and he could see that she was hung, that she was dead, hanging. So he shot himself in the backyard that night.
+
+[00:59:47] Art Bell:  
+Oh my God!
+
+[00:59:48] Caller 8 (Pat):  
+And that's what we think the pounding on the door was, was his ghost trying to get in to help her.
 
 [00:59:54] Art Bell:  
 All right, I really appreciate your story. Thank you. And there's so many aspects of that that I think are right on the money. The fact that there are already tonight, how many have we heard that were suicides? So that must mean there's a greater chance. It must mean there's a greater chance for suicides to remain or be forced to remain. We don't know the nature of the other side, or even that that represents the other side. It may be a kind of a hellish place where people who do that kind of thing, commit suicide, remain. I don't know. And the other, of course, is that things continue to repeat. It may well be that the hell you enter when you do something like that is that you are then forced to repeat for eternity. I'll put a question mark there. That act that got you there, night after night after night. East of the Rockies, you're on the air. Hello.
@@ -1996,7 +2008,13 @@ Well, in 1997, he was diagnosed with cancer, and I took two months off of work t
 Yeah.
 
 [01:50:46] Caller 19 (Bob):  
-The cancer progressed very quickly, and my parents were married for 47 years, and my mother was obviously a basket case, so I took over as primary caregiver. Yeah. Our whole family was down there.
+The cancer progressed very quickly, and my parents were married for 47 years, and my mother was obviously a basket case, so I took over as primary caregiver.
+
+[01:51:01] Art Bell:  
+Yeah.
+
+[01:51:02] Caller 19 (Bob):  
+Our whole family was down there.
 
 [01:51:04] Art Bell:  
 That's a tough job.
@@ -3766,7 +3784,13 @@ Oh, I'm actually out in Long Beach, California.
 Long Beach, okay.
 
 [03:22:35] Caller 35:  
-Okay, first to give you a setting of it was really, really weird. I know I was pretty foolish to go through with this, but I spent a few years out in Nagoya, Japan. Oh. That's on the mainland of Japan.
+Okay, first to give you a setting of it was really, really weird. I know I was pretty foolish to go through with this, but I spent a few years out in Nagoya, Japan.
+
+[03:22:46] Art Bell:  
+Oh.
+
+[03:22:46] Caller 35:  
+That's on the mainland of Japan.
 
 [03:22:48] Art Bell:  
 Indeed.

@@ -2695,10 +2695,16 @@ All right. Thank you very much. He says it is the truth on the wild card line. Y
 Well, I think it's the truth because we got whirling disease out here in the West and
 
 [02:15:50] Art Bell:  
-Whirling. Oh, that's where the fish goes round and round
+Whirling. Oh, that's where the fish goes round and round and round?
 
 [02:15:53] Caller 59:  
-And round. Yeah. And then dies? Well, no, no, they don't die. They're just horribly deformed.
+Yeah.
+
+[02:15:54] Art Bell:  
+And then dies?
+
+[02:15:55] Caller 59:  
+Well, no, no, they don't die. They're just horribly deformed.
 
 [02:15:59] Art Bell:  
 Oh man.
@@ -3052,7 +3058,13 @@ So they interrogated us, you know, and we told them what was going on. They took
 I, I, well, that's an incredible story.
 
 [02:27:48] Caller 70 (Dave):  
-Well, here's a kicker, if you wouldn't mind, please. No. After they called my parents in, and you know, gave us, you know, all the hell, and they wanted to know what did we see, and we told them everything we saw. Well, it was just about four months later. I was riding my bicycle in Northwest Field again, which is on the northern end of the island, and it's right next door to Andersen Air Force Base. Well, the jungle, as is probably in Okinawa where you're at, is very dense and
+Well, here's a kicker, if you wouldn't mind, please.
+
+[02:27:50] Art Bell:  
+No.
+
+[02:27:51] Caller 70 (Dave):  
+After they called my parents in, and you know, gave us, you know, all the hell, and they wanted to know what did we see, and we told them everything we saw. Well, it was just about four months later. I was riding my bicycle in Northwest Field again, which is on the northern end of the island, and it's right next door to Andersen Air Force Base. Well, the jungle, as is probably in Okinawa where you're at, is very dense and
 
 [02:28:09] Art Bell:  
 Yes,

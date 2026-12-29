@@ -323,7 +323,7 @@ The further out you get, so satellite is a good idea.
 Yeah, and then there are a lot of hams that want contacts from particular locations in the Pacific in the grid squares. Sure, I'll be happy to do that.
 
 [00:15:51] Art Bell:  
-Yes, these contest people, it's a total madness. Anyway, I guess you're going to still be there for a while, so they.
+Yes, these contest people, it's a total madness. Anyway, I guess you're going to still be there for a while, so they can-
 
 [00:16:02] Susan Meckley:  
 I'll be here. I talked to the commanding officer of the Coast Guard cutter here, the Kiska.
@@ -1768,10 +1768,16 @@ No, I believe that the U.S. is working on it. I think the U.S. Air Force is goin
 In my feeling, we probably already have space-based weapons of all sorts. That's just me.
 
 [02:08:39] Dale Brown:  
-Well, I don't believe we have things like nuclear bombs in space and things like that.
+Well, I don't believe we have things like nuclear bombs in space and things like that. I think-
 
 [02:08:45] Art Bell:  
-But why not, Dale? I mean, if you wanted to be absolutely sure of your ICBM not detected during launch phase and destroyed, not detected at launch phase or later, and then intercepted and destroyed. But my God, if you had a nuclear weapon in orbit, there'd be no warning. You'd just push button and she'd reenter and explode. That'd be it.
+But why not, Dale? I mean, if you wanted to be absolutely sure of your ICBM not detected during launch phase and destroyed, not detected at launch phase or later, and then intercepted and destroyed. But my God, if you had a nuclear weapon in orbit-
+
+[02:09:10] Dale Brown:  
+Well-
+
+[02:09:10] Art Bell:  
+There'd be no warning. You'd just push button and she'd reenter and explode. That'd be it.
 
 [02:09:17] Dale Brown:  
 Yeah, thinking as a general, if I was the guy that had that weapon at my fingertips, if I knew I had that weapon up there, I'd be very worried about the orbital mechanics and the actual mechanism for getting that thing out of orbit.

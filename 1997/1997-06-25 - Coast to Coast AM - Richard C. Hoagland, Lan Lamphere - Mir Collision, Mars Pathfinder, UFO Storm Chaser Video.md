@@ -1097,10 +1097,10 @@ Oh, okay. Also, another thing I wanted to ask you: several people that I know li
 Oh yes.
 
 [01:55:18] Caller 6 (Glenda):  
-We had all written down the dates on our calendars, and it was the 27th of June. That's what everybody's saying,
+We had all written down the dates on our calendars, and it was the 27th of June.
 
-[01:55:26] Art Bell:  
-Yeah.
+[01:55:24] Art Bell:  
+That's what everybody's saying, yeah.
 
 [01:55:26] Caller 6 (Glenda):  
 So, I just wanted to check on that.
@@ -1502,16 +1502,28 @@ There's several points I wanted to make. Not only the religious, all of the majo
 Ah.
 
 [02:18:43] Caller 12:  
-But Nikola Tesla had information on how to tap into the natural vibratory frequency of the Earth and could crack the Earth and literally send it off of its course, hurling it to the sun.
+But Nikola Tesla had information on how to tap into the natural vibratory frequency of the Earth
+
+[02:18:49] Art Bell:  
+Yes.
+
+[02:18:49] Caller 12:  
+and could crack the Earth and literally send it off of its course, hurling it to the sun.
 
 [02:18:54] Art Bell:  
-Well, such things no doubt have occurred, but they occur over a time span that makes human presence look like the blink of an eye, and so the odds are really pretty good, sir, that we would cease being on the Earth rather than the Earth ceasing to support us.
+Well, such things no doubt have occurred,
+
+[02:18:56] Caller 12:  
+Yeah.
+
+[02:18:56] Art Bell:  
+but they occur over a time span that makes human presence look like the blink of an eye, and so the odds are really pretty good, sir, that we would cease being on the Earth rather than the Earth ceasing to support us.
 
 [02:19:14] Caller 12:  
 Okay. What has been the most catastrophic incident that humanity has ever witnessed since humanity has existed?
 
 [02:19:24] Art Bell:  
-Well, let's see. The most catastrophic, if you're referring to Earth changes.
+Prob— well, let's see. The most catastrophic, if you're referring to Earth changes.
 
 [02:19:30] Caller 12:  
 Not just earth changes, but witnessed by humanity, the most catastrophic thing we have ever seen.
@@ -1871,6 +1883,12 @@ Yeah, but that has a propulsion system that one would hear.
 Oh, really? Okay, I didn't hear that.
 
 [02:36:41] Art Bell:  
+Mm-hmm.
+
+[02:36:42] Caller 16 (Craig):  
+But—
+
+[02:36:42] Art Bell:  
 In other words, something has to push it along. Something has to support it. It has to be pushed along at a speed that will provide lift. That's my understanding of aerodynamic flight. And all the airplanes I've been in have one way or the other done that. And I've been in everything from hang gliders to the Concorde. So, you know what I saw, I can't account for in terms of any sort of conventional explanation at all. Not at all. And does that mean or guarantee it's from somewhere else? No, of course not. But if we could follow it, it's a big story Either way, that's the way I look at it. West of the Rockies, you're on the air. Good morning.
 
 [02:37:35] Caller 17:  

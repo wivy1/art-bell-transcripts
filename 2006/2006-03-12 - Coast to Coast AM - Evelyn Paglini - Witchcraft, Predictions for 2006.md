@@ -308,7 +308,13 @@ No. So I -
 Mostly I go through Chicago. Chicago is the kind of place that you know you land at O'Hare and then you take off from O'Hare and you go, wow, that's Chicago under that mess there,
 
 [00:21:01] Caller 5:  
-Absolutely. Yeah. So I came up with a gift for you,
+Absolutely.
+
+[00:21:02] Art Bell:  
+Yeah.
+
+[00:21:02] Caller 5:  
+So I, I came up with a gift for you.
 
 [00:21:05] Art Bell:  
 And that would be?
@@ -2285,7 +2291,13 @@ Good morning. Is this me, Art?
 Sounds like you.
 
 [02:03:20] Caller 18:  
-Oh, okay. Yeah, I was wondering. I was going to ask Miss Paglini why it wouldn't be possible to use mass consciousness to ask the Virgin Mary to show back up, like Fatima, or even ask God to show up. What harm would be in that?
+Oh, okay. Yeah, I was wondering. I was going to ask Miss Pag-, Pag-, Paglini
+
+[02:03:24] Art Bell:  
+Paglini.
+
+[02:03:26] Caller 18:  
+Why it wouldn't be possible to use mass consciousness to ask the Virgin Mary to show back up, like Fatima, or even ask God to show up. What harm would be in that?
 
 [02:03:38] Evelyn Paglini:  
 Well, there is no harm, and yes, it can be done. But again, on a mass consciousness basis, you have to be specific. In other words, if you're going to use millions of people, you must direct a specific night, a specific time.
@@ -2822,7 +2834,7 @@ It is you.
 Yes. Just to save time, I'm 87 years old, and since I was nine, my father died, and I've had death, death, death, including four of my children, my husband, my brother, my uncle, everybody. Why?
 
 [02:24:59] Art Bell:  
-Why? Boy, Evelyn?
+Why? I- boy, uh, Evelyn?
 
 [02:25:03] Evelyn Paglini:  
 I would have to talk to her personally, get into her energy. It sounds as if a cycle has been placed upon them. It seems to be generational. It sounds like it's probably more than 75 years old, and so therefore.

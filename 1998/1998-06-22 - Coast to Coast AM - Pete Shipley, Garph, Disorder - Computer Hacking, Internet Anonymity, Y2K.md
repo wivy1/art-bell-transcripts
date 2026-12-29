@@ -767,7 +767,13 @@ Okay, I'll note that smartass remark from Disorder. Shipley, say something.
 Aye.
 
 [01:08:08] Art Bell:  
-Okay. This is good. You're there, right?
+Okay. This is going-
+
+[01:08:10] Pete Shipley:  
+Here.
+
+[01:08:10] Art Bell:  
+You're there, right?
 
 [01:08:11] Pete Shipley:  
 Yes, I am.
@@ -2996,7 +3002,13 @@ That doesn't count.
 Okay.
 
 [02:49:24] Disorder:  
-Art, I'll give you a hint. 90% of the people you see in news articles being arrested for hacking,
+Art, I'll give you a hint.
+
+[02:49:25] Art Bell:  
+That-
+
+[02:49:25] Disorder:  
+90% of the people you see in news articles being arrested for hacking,
 
 [02:49:29] Art Bell:  
 Yes,

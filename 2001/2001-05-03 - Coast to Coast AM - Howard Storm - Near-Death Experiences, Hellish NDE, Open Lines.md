@@ -878,7 +878,7 @@ And this just went on. People asked me what it felt like, and I said, "Felt like
 Was there at this point absolute darkness? Could you make these beings out at all in the physical fight?
 
 [01:15:06] Howard Storm:  
-Just complete darkness. They just felt like people. And what I remember from that is teeth and nails.
+No, it's just- just complete darkness. They just felt like people. And what I remember from that is teeth and nails.
 
 [01:15:16] Art Bell:  
 Yeah.
@@ -1364,7 +1364,13 @@ And so, from that day on, I tried to tell her what had happened to me, and she h
 So you proceeded, obviously, to change your life. You became ordained, and I take it by then she knew you were pretty serious.
 
 [02:07:34] Howard Storm:  
-Yeah, but this was a long process. I mean, I went through a while of being a religious fanatic and managed to drive everybody away from me and off religion. I probably did more damage, you know, during those- my fanatical period than many people do in a lifetime in trying to convert people, which doesn't work.
+Yeah, but this was a long process. I mean, I went through a while
+
+[02:07:38] Art Bell:  
+Sure.
+
+[02:07:38] Howard Storm:  
+of being a religious fanatic and managed to drive everybody away from me and off religion. I probably did more damage, you know, during those- my fanatical period than many people do in a lifetime in trying to convert people, which doesn't work.
 
 [02:07:57] Art Bell:  
 Reverend, I'm kind of curious, and I have to ask for the audience: How do you know that all of this wasn't just a tortured dream, from somebody who had passed out in a terrible, painful physical condition? What makes you know that it was real?

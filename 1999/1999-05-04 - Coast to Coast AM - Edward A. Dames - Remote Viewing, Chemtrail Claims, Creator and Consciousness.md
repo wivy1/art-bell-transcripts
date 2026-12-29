@@ -609,7 +609,13 @@ Generally speaking, what we find are your normal contrails, condensation in the 
 Generally.
 
 [00:56:52] Edward A. Dames:  
-Generally, and that is a number of the cases that I remote viewed lately were just that, just regular contrails. Another cross section were not. These were experiments done by various agencies, U.S. agencies, and they were concerned with atmospheric testing.
+Generally, and that is a number of the cases that I remote viewed lately were just that, just regular contrails. Another cross section were not. These were experiments.
+
+[00:57:06] Art Bell:  
+Mm.
+
+[00:57:07] Edward A. Dames:  
+Done by various agencies, U.S. agencies, and they were concerned with atmospheric testing.
 
 [00:57:15] Art Bell:  
 Atmospheric testing?
@@ -1730,10 +1736,22 @@ And you're going to see starvation right around the corner in a great number of 
 At its worst, Ed, how many? 5%?
 
 [02:32:53] Edward A. Dames:  
-I don't know. My- but my- I don't know. My guess is 20 to 40% of human beings gone. Decrease in population. Culled, so to speak.
+I don't know. My- but my- I don't know. My guess is 20 to 40% of human beings.
+
+[02:33:07] Art Bell:  
+Gone.
+
+[02:33:09] Edward A. Dames:  
+Decrease in population. Culled, so to speak.
 
 [02:33:13] Art Bell:  
-Culled. Yeah, that's a word. Culled.
+Culled.
+
+[02:33:15] Edward A. Dames:  
+Mm-hmm.
+
+[02:33:16] Art Bell:  
+Yeah, that's some word. Culled.
 
 [02:33:17] Edward A. Dames:  
 Now those are cold terms because we're talking about real people, you know, people. And but I don't know how else to state it.
