@@ -448,10 +448,10 @@ Yeah, it did. And my son settled down, and I settled down, and we slept the rest
 And well, you know, I guess we've got to ask: is that really the power of God? Is the prayer, the invocation of the Lord's name?
 
 [00:32:09] Caller 7 (Anita):  
-Yeah.
+Yeah, but if, you know-
 
 [00:32:10] Art Bell:  
-But if Jesus- does that really drive these things away, or is it just the command, your command, your mental command to be gone?
+That of Jesus- does that really drive these things away, or is it just the command, your command, your mental command to be gone?
 
 [00:32:19] Caller 7 (Anita):  
 Yeah, but before that, my husband had seen a big figure in our doorway of the bedroom. He just saw the form of it, and this was like probably a couple months before my experience. And then it went away. And then a couple nights later, he woke up and it was right in his face. And he goes, "What do you want?" And it says, "I want you." And he just laid there. He was just frozen. And then I woke up too, and he was just drenched in sweat.
@@ -1633,10 +1633,10 @@ Exactly. All right, all right. So we get out there and we're looking around the 
 Yes.
 
 [01:43:03] Caller 22 (Leonard):  
-And apparently, this- from what happened, I would assume that this is the place where all the killing happened. We walk up to it. We're about to go inside. I put my hand on the door, and that's when the noise starts. I- the noise-
+And apparently, this- from what happened, I would assume that this is the place where all the killing happened. We walk up to it. We're about to go inside. I put my hand on the door, and that's when the noise starts. I- it- wow.
 
 [01:43:20] Art Bell:  
-What noise?
+The noise? What noise?
 
 [01:43:22] Caller 22 (Leonard):  
 Screaming, banging on the walls. The whole shack started shaking like an earthquake. Completely freaked us out. Obviously, we didn't go in. We took off running. Cars were about 100 yards away. The weird thing is, the noise didn't get farther away as we were running farther away. It was like the noise was right over our heads. We were running like crazy.
@@ -1855,10 +1855,16 @@ Well, then it's obvious what she was seeing, isn't it?
 She was seeing something.
 
 [01:50:58] Caller 24 (Marie):  
-And when she was about two, we'd watch the movie *FairyTale*. We had an older daughter, and we watched it. And she saw the fairies. And after she saw that movie, when she'd look up and look around and watch things moving around, she'd say, "Fairies, fairies," and she'd point at the fairies. And she was sure she could see fairies. And we'd just say, "Oh, neat, neat." And she just kind of- It was just very unusual. Children. Yeah, children are very. Yeah,
+And when she was about two, we'd watch the movie *FairyTale*. We had an older daughter, and we watched it. And she saw the fairies. And after she saw that movie, when she'd look up and look around and watch things moving around, she'd say, "Fairies, fairies," and she'd point at the fairies. And she was sure she could see fairies. And we'd just say, "Oh, neat, neat." And she just kind of- It was just very unusual. She's still-
+
+[01:51:26] Art Bell:  
+Children.
+
+[01:51:27] Caller 24 (Marie):  
+Yeah, children are very-
 
 [01:51:28] Art Bell:  
-Now, you do yourself a favor and you go look at that photograph.
+Yeah, you do yourself a favor and you go look at that photograph.
 
 [01:51:32] Caller 24 (Marie):  
 I will. I will.
@@ -1897,7 +1903,13 @@ I'm in skiing events, but I'm a twin. My parents died when my brother and I were
 Oh.
 
 [01:53:04] Caller 25:  
-And put his arms, put his arm around my shoulder, and he- and it's my grandfather, and he says, "Daniel's alive. Daniel's alive." And Daniel's my brother.
+And put his arms, put his arm around my shoulder, and he- and it's my grandfather, and he says, "Daniel's alive."
+
+[01:53:13] Art Bell:  
+Daniel's alive.
+
+[01:53:14] Caller 25:  
+And Daniel's my brother.
 
 [01:53:16] Art Bell:  
 I've got you. Yes.
@@ -2320,10 +2332,10 @@ Yep.
 And she had a clock that was made out of some exotic wood, cut out of Panama, of the shape of Panama, and the clock we had noticed had turned at a 45-degree angle.
 
 [02:11:00] Art Bell:  
-Huh.
+Huh. Huh-huh.
 
 [02:11:03] Caller 29:  
-Huh. Now, after that incident, we never, ever, ever brought out that Ouija board again.
+Now, after that incident, we never, ever, ever brought out that Ouija board again.
 
 [02:11:11] Art Bell:  
 Well, you know, you're lucky that what you- what obviously decided to interact with you didn't decide to stay and/or cross over.

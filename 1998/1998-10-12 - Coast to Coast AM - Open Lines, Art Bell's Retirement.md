@@ -130,7 +130,13 @@ Okay.
 85%.
 
 [00:09:47] Art Bell:  
-All right. That is usual.
+All right.
+
+[00:09:49] Caller 2:  
+I-
+
+[00:09:49] Art Bell:  
+That is usual.
 
 [00:09:50] Caller 2:  
 I understand, but I'm just wondering if that's - it seems to me that they're advertising their book. I'm not saying that's a bad thing, but I find it's a moneymaker. And I'm-
@@ -738,7 +744,13 @@ How can that be?
 Well, Art-
 
 [00:45:51] Art Bell:  
-How can you have a sense of a creator and be an atheist?
+How can you have a sense-
+
+[00:45:52] Caller 7:  
+Here's how-
+
+[00:45:52] Art Bell:  
+Of a creator and be an atheist?
 
 [00:45:55] Caller 7:  
 Not a creator, but a God. I think God happened just like everything else did. And what it does is that you have this thing built into you. I pointed to the idea that you have to take a lot of things on faith because that's how our mind works and filters the inputs. So it's a natural thing for us to do. But if you can be a deist and say, "Well, yeah, there might be," you know, I can say there was.
@@ -897,7 +909,13 @@ That's it. That's it.
 Yeah.
 
 [00:51:33] Caller 9 (Stephen):  
-And to bum-rush you with so much information and they switch the context on you, you can't tell what they did.
+And to bum-rush you with so much information-
+
+[00:51:35] Art Bell:  
+I-
+
+[00:51:35] Caller 9 (Stephen):  
+And they switch the context on you, you can't tell what they did.
 
 [00:51:38] Art Bell:  
 I-

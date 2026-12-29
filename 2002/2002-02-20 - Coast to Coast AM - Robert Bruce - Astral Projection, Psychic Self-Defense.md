@@ -227,7 +227,7 @@ But no way. I'm sorry. Nuclear waste, nuclear power-the whole thing is the scour
 Well, you live near a nuclear power plant.
 
 [00:28:36] Caller 3:  
-Oh,
+Oh, yes, I do.
 
 [00:28:36] Art Bell:  
 In a lot of ways. Wait, wait, wait. In a lot of ways. Now they're going to not begin storing this stuff. I understand if it's approved until like 2010 or something like that. But in a lot of ways, I think that a nuclear power plant is of a more immediate danger, say to you in your area, than the storage would be at Yucca Mountain to me.
@@ -692,13 +692,13 @@ Oh, Robert, I had a whole night of it. I mean, four solid hours of people being 
 It is far more common than people believe.
 
 [00:56:32] Art Bell:  
-Obviously, it is generally put down.
+Obviously-
 
-[00:56:34] Robert Bruce:  
-Yeah, sorry,
+[00:56:32] Robert Bruce:  
+And it is generally put down- Yeah?
 
 [00:56:34] Art Bell:  
-We got a little delay here, so we've got to be careful. But my comment was obviously it's a lot more common than people would say. Lest I could not sit here with jammed lines for four hours. It was amazing.
+I'm sorry, we got a little delay here, so we've got to be careful. But my comment was obviously it's a lot more common than people would say. Lest I could not sit here with jammed lines for four hours. It was amazing.
 
 [00:56:45] Robert Bruce:  
 Yes, yeah, it is. Yeah, I don't know what the percentage would be, but I would say I've dealt with hundreds and hundreds of people with problems from possession to heavy influence problems and that. And it's probably 10% of the population suffer this sort of problem at some time or other.
@@ -926,10 +926,10 @@ Did you consider those things?
 Yes, I did. Definitely. Yeah, yeah. And no, it's a hell of a thing. I mean, you know, literally a hell of a thing. You know, you are losing control, and you can't do anything about it. And you know what it is, but nobody would recognise it.
 
 [01:16:24] Art Bell:  
-Well, as you walked to the precipice with that child in your arms, you were aware of what you were doing, right? You could see. Just stop the world!
+Well, as you walked to the precipice with that child in your arms, you were aware of what you were doing, right? You could see-
 
 [01:16:33] Robert Bruce:  
-What was happening?
+Yes, I was aware of what was happening.
 
 [01:16:33] Art Bell:  
 You could see what you were doing. You could feel what you were doing, but you couldn't stop what you were doing.
@@ -1499,7 +1499,7 @@ We're back.
 Well, something just blew us completely apart, is what happened.
 
 [02:18:21] Robert Bruce:  
-Why did the seller play?
+Might be the solar flare.
 
 [02:18:22] Art Bell:  
 You disappeared actually right in the middle of saying process, I believe.
@@ -1508,13 +1508,13 @@ You disappeared actually right in the middle of saying process, I believe.
 Right. Are we okay to go now?
 
 [02:18:31] Art Bell:  
-We are. We're back on the air. I think so. Are you saying?
+We are. We're back on the air. I think so. You were saying-
 
 [02:18:35] Robert Bruce:  
-I'm great.
+Oh, great. I understand.
 
 [02:18:36] Art Bell:  
-I understand. You were saying right in the middle of a process.
+You were saying right in the middle of a process.
 
 [02:18:39] Robert Bruce:  
 Yeah, the rope technique can be used to initiate a wake-induced OBE from scratch, or it can be used to, if you start getting symptoms, it can be used to finish it off to get out of body in a conscious state. It's very versatile.
@@ -1757,10 +1757,10 @@ Yes. First off, I'd say the beam of sunlight you said was striking your face is 
 Right.
 
 [02:40:04] Robert Bruce:  
-It's very possible that that was affecting your. You were obviously looking at an astral plane surface skin, but the sunlight on your eyes may have actually made it look white. It may have interfered with the colours and the colour of the being you saw. Well, that being just pure white ape face. Well, that being you saw the little ape face things. It was big as my head. Yes, they are normally a type of low astral wildlife. They look like monkeys, and they're quite common. The old spiritualists used to call them elementals. Elementals-not a very accurate description. Why did it have been startled? It would have been startled because you saw it, and it recognized that you saw it.
+It's very possible that that was affecting your. You were obviously looking at an astral plane surface skin, but the sunlight on your eyes may have actually made it look white. It may have interfered with the colours and the colour of the being you saw. Well, that being just pure white ape face. Well, that being you saw the little ape face things. It was big as my head. Yes, they are normally a type of low astral wildlife. They look like monkeys, and they're quite common. The old spiritualists used to call them elementals. Elementals-not a very accurate description. Why did it have been startled? It would have been startled because you saw it, and it recognized that you saw it, which is unusual.
 
 [02:40:50] Caller 15 (Mike):  
-Yeah, that's exactly feeling I got.
+Yeah, that's exactly the feeling I got.
 
 [02:40:52] Art Bell:  
 Caller, you've got to be careful. We've got a connection, long-distance connection here, as you can tell. So you're going to talk over each other if you're not careful. So you startled it.

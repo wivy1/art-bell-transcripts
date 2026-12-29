@@ -20,7 +20,7 @@ This is pretty wild stuff. I know.
 What is more, programs on launching people to other times have been started. The CIA and FBI are fighting in trying to gain control over the project that may change the course of history. It is not clear when the U.S. federal authorities will approve the experiment. Now, I, you know, go look for this yourself if you want to confirm it. You can get to Pravda on the web, and the name of the article is "Time Can Be Turned Back." 3/1/2004, published 3/1/2004. And I know a lot of you are going to want to go and look for this. It is so intriguing. The whole concept of time, the concept of time travel, the whole thing is a mind blower for me. I've always been totally fascinated by it, and here is an article claiming there's this gray, whirling mass straight at the South Pole that turns watches back and may even allow travel in time and straight at the South Pole. Now I don't know. I don't think it's a joke. It might be. I I you know, but I pulled it from Pravda. So go find the article yourself and see what you think of it. I was I was sort of blown away, say the least. All right, let's so that we have time to get calls, which I definitely want to get to. Let's plunge in, huh? First-time caller line, you're on the air. Hello.
 
 [00:15:41] Caller 1:  
-Hi, is it there?
+Hi, is this Art?
 
 [00:15:42] Art Bell:  
 It is.
@@ -32,7 +32,13 @@ Hi. I had a question concerning dimensions.
 Dimensions, all right.
 
 [00:15:49] Caller 1:  
-Yeah, sure. I've always wondered. I've heard like higher beings or higher dimensions, like fourth dimension, five dimension, and I've always wondered: has there ever been any research into like two dimension?
+Yeah.
+
+[00:15:50] Art Bell:  
+Sure.
+
+[00:15:51] Caller 1:  
+I've always wondered. I've heard like higher beings or higher dimensions, like fourth dimension, five dimension, and I've always wondered: has there ever been any research into like two dimension?
 
 [00:16:05] Art Bell:  
 Two dimensions, well, two dimensions is like you see on TV. In other words, in two dimensions, there is no depth.
@@ -1350,10 +1356,10 @@ Yeah, I think they probably do it because their own nature is corrupted to the p
 Okay, well, do the demons do things like drive airplanes into buildings? I mean, or are they part of it, or do they drive it? Is
 
 [01:24:19] Benjamin Baruch:  
-I think the demons drive the men to make sinful and evil decisions, but ultimately, human beings have to take responsibility. You know, the demons obviously were involved with Adolf Hitler.
+I think the demons drive the men to make sinful and evil decisions, but ultimately, human beings have to take responsibility. You know, the demons obviously were involved with Adolf Hitler. There's no question.
 
 [01:24:34] Art Bell:  
-No question. You're saying then that well, okay,
+So you're- You're saying then that, well, okay. Sure.
 
 [01:24:37] Benjamin Baruch:  
 And and certainly the demonic is inspiring this global terrorism that is occurring, which is an unspeakable evil. Clearly, that's demonic. And but did the demons do it directly? No. Some human being had to make the decision to commit an atrocity. But I believe there was probably a demonic element that was operating in the life of the people that that made those insane decisions.
@@ -1602,13 +1608,25 @@ And you remember the hysteria at the time?
 Yes.
 
 [01:37:02] Benjamin Baruch:  
-You remember the several agencies of the federal government released reports indicated there may be actually some real problems with Y2K. Yeah, that's remember the naval report.
+You remember the several agencies of the federal government released reports indicated there may be actually some real problems with Y2K.
+
+[01:37:10] Art Bell:  
+Yeah, that's-
+
+[01:37:10] Benjamin Baruch:  
+Remember the naval report?
 
 [01:37:12] Art Bell:  
-They spent billions of dollars on preventing it, and once the panic began, and so they really did prevent it. And not a lot of people know that.
+They spent billions of dollars on preventing it, and-
 
-[01:37:23] Benjamin Baruch:  
-Yeah, that's probably true. There was a lot of money spent, but you know, at the same time, they knew that it was under control. Yet, all over the United States, the cities and the state governments and the federal government were building underground command and control bunkers for a problem that didn't exist in terms of Y2K. But they need those bunkers for something else. I would suggest to you and to our listeners that the underground bunkers that were built for Y2K-that was a bit of a cover story-and the reason why we have underground command and control bunkers in all of our cities is they know something they're not telling us about.
+[01:37:17] Benjamin Baruch:  
+Sure.
+
+[01:37:17] Art Bell:  
+You know, once the panic began, and so they really did prevent it. And not a lot of people know that.
+
+[01:37:21] Benjamin Baruch:  
+Well, yeah, that's probably true. There was a lot of money spent, but you know, at the same time, they knew that it was under control. Yet, all over the United States, the cities and the state governments and the federal government were building underground command and control bunkers for a problem that didn't exist in terms of Y2K. But they need those bunkers for something else. I would suggest to you and to our listeners that the underground bunkers that were built for Y2K-that was a bit of a cover story-and the reason why we have underground command and control bunkers in all of our cities is they know something they're not telling us about.
 
 [01:38:05] Art Bell:  
 Huh. And what do you imagine that to be?
@@ -2084,7 +2102,25 @@ Right around. It's either right after the election or coming up shortly before.
 Now, now try this. Would this be true that one day the Japanese or other very large investors with the U.S. are going to stop investing, and that should be the trigger, or could be the trigger. Would you think that to be true?
 
 [02:03:51] Benjamin Baruch:  
-There's no question that if our trading partners don't continue to buy more U.S. debt to recycle our trade deficit, if they don't continue to reinvest that money back into U.S. debt, either stocks or bonds, that will force U.S. interest rates to go higher.
+There's no question that if our trading partners don't continue to buy more U.S. debt to recycle our trade deficit,
+
+[02:04:00] Art Bell:  
+Mm-hmm.
+
+[02:04:01] Benjamin Baruch:  
+If they don't continue to reinvest that money back into U.S. debt,
+
+[02:04:06] Art Bell:  
+Yeah.
+
+[02:04:06] Benjamin Baruch:  
+Either stocks or bonds,
+
+[02:04:07] Art Bell:  
+Yeah.
+
+[02:04:08] Benjamin Baruch:  
+That will force U.S. interest rates to go higher.
 
 [02:04:10] Art Bell:  
 I mean, it's like when the finance company looks at your credit history and says, "No, sorry."

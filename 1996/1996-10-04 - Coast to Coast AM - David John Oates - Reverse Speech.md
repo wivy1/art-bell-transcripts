@@ -1459,7 +1459,25 @@ He needs his lesson real good.
 See, doesn't reverse speech add a whole different field to politics? It really does, you know. For the first time ever, the people now have a way to find out what our politicians are really thinking. No need for expensive lie detectors anymore that we don't have access to. It's just simply a matter of running a tape backwards.
 
 [01:13:40] Art Bell:  
-David, David. Yes. There are some people that can beat lie detectors because they are congenital liars. In other words, they almost, they probably believe their own lies. Yeah. There now, Bill Clinton has been accused of being that kind of a person, or the kind of a person who will say to the people exactly what they want to hear, and at the moment he says it, he believes it.
+David, David.
+
+[01:13:41] David John Oates:  
+Yes.
+
+[01:13:42] Art Bell:  
+There are some people that can beat lie detectors
+
+[01:13:46] David John Oates:  
+Yes.
+
+[01:13:46] Art Bell:  
+because they are congenital liars. In other words, they almost, they probably believe their own lies.
+
+[01:13:52] David John Oates:  
+Yeah.
+
+[01:13:53] Art Bell:  
+There now, Bill Clinton has been accused of being that kind of a person, or the kind of a person who will say to the people exactly what they want to hear, and at the moment he says it, he believes it.
 
 [01:14:06] David John Oates:  
 You cannot escape reverse speech. Reverse speech is completely unconscious. No matter if you even believe your own lies, reversals will communicate the truth. You see, the lies are just coming from the conscious mind, and that's only 5% of the human mind, and the 95% that we don't have access to is what is speaking in reverse.
@@ -1756,7 +1774,13 @@ I don't. You know what? I don't have speaking tongues on my computer, but I can,
 Or do you have any that deal with Satan in general?
 
 [01:24:54] David John Oates:  
-Sure, let me go and change systems here. Okay. Oh no, Brian. Two computers here. One is the laptop I use for public air, and then all my main ones are stored on my main on my.
+Sure, let me go and change systems here, okay?
+
+[01:24:58] Art Bell:  
+Oh, no prob-
+
+[01:24:58] David John Oates:  
+I've got two computers here. One is the laptop I use for public air, and then all my main ones are stored on my main on my.
 
 [01:25:05] Art Bell:  
 For a big hard drive, I understand. All right, well we've got a break here, so.

@@ -110,7 +110,13 @@ Well, I'll give you an example. One of the witnesses who was there was a man who
 All right.
 
 [00:13:20] Steven Greer:  
-He wasn't told per se Roswell. Right. And I don't think that's important because, in point of fact, what people call the Roswell crash actually didn't happen.
+He wasn't told per se Roswell.
+
+[00:13:23] Art Bell:  
+Right.
+
+[00:13:23] Steven Greer:  
+And I don't think that's important because, in point of fact, what people call the Roswell crash actually didn't happen at Roswell.
 
 [00:13:28] Art Bell:  
 Might have been Socorro. It might have whatever in New Mexico.
@@ -143,7 +149,13 @@ Well, doctor, did you come away? You must have watched the media as they watched
 Well, actually, what I have found with a lot of mainstream scientific and media groups that we initially introduced this material to is the initial thing is is a state of shock and a certain amount of almost anger and the response that typically comes out is is that well how could this be true and I wouldn't know about it and the higher they are in the media or in politics or science the more likely the more you're going to see this ego reaction where they say well Jesus if this is true I would have known about it sure of course it's not true that but that that they would have known about it but it's very hard for them to accept the fact that something of this magnitude could have been kept off of their radar screen so there's an initial sort of anger reaction to it to be honest with you and that's something that I think they have to process they have to go through that and realize that the whole world has been deceived on this issue in a very, very major way.
 
 [00:20:17] Art Bell:  
-Well, most of them probably did not live through the Manhattan Project. Right. So they would not remember the era of not knowing, or that they might not have known. All right, we've got a lot of territory to cover. I'm staggered, really staggered, that there have been relatively unambiguous signals received at, for example, Harvard, and it does it should make every major newspaper in this country. All right, Doctor Steven Greer is my guest. He's head of CSETI. Can you imagine that? Major signals coming in that nobody can account for, and that you don't find out about until right now. I'm Art Bell, and this is CBC.
+Well, most of them probably did not live through the Manhattan Project.
+
+[00:20:22] Steven Greer:  
+Right.
+
+[00:20:22] Art Bell:  
+So they would not remember the era of not knowing, or that they might not have known. All right, we've got a lot of territory to cover. I'm staggered, really staggered, that there have been relatively unambiguous signals received at, for example, Harvard, and it does it should make every major newspaper in this country. All right, Doctor Steven Greer is my guest. He's head of CSETI. Can you imagine that? Major signals coming in that nobody can account for, and that you don't find out about until right now. I'm Art Bell, and this is CBC.
 
 [00:20:59] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 727-1222. Now here again, Art Bell.
@@ -490,7 +502,19 @@ That's right.
 But most of the people feel the opposite. Most of the people feel that it's very much for what brought Barry Goldwater and I had this conversation a couple years ago, and I was sitting out at his house out in outside of Phoenix and near Paradise Valley in that area, and he said to me, "You know, this was a damn mistake back then when he was in the Senate with the way this was managed, and it's a damn mistake now, and it's time for this nonsense to stop." And and I think most people feel that way, even many of the people who are in the control group feel that way. The morale is very low in some of these units because they feel that the time has really come for this information to come out and for these rather dangerous brinksmanship games to end.
 
 [00:58:24] Art Bell:  
-All right, let me tell you a quick little story. We're going to move back for a second to the presidential level because I think it's an important question with regard to the president who sits now. I had a fellow who called, very credible, who said that he went to a book signing. President Carter wrote wrote a book, and he went to a book signing. Right. And President Carter was sitting there, sort of not looking up at people and just signing and signing and signing. You know the way you do at a book signing. Right. And when it came to be his turn, he pressed the issue and got President Carter to make eye contact with him and said, "President Carter, you promised to tell the American people when you were campaigning, whatever it is, you would find out about UFOs. What happened?" And President Carter, he said, stopped cold and actual tears formed in his eyes, and and I thought, what could they have told President Carter after he got in office that would have deterred him from such a strong promise that he would have made? Well, that he did make.
+All right, let me tell you a quick little story. We're going to move back for a second to the presidential level because I think it's an important question with regard to the president who sits now. I had a fellow who called, very credible, who said that he went to a book signing. President Carter wrote wrote a book, and he went to a book signing.
+
+[00:58:43] Steven Greer:  
+Right.
+
+[00:58:43] Art Bell:  
+And President Carter was sitting there, sort of not looking up at people and just signing and signing and signing. You know the way you do at a book signing.
+
+[00:58:49] Steven Greer:  
+Yep. Right.
+
+[00:58:51] Art Bell:  
+And when it came to be his turn, he pressed the issue and got President Carter to make eye contact with him and said, "President Carter, you promised to tell the American people when you were campaigning, whatever it is, you would find out about UFOs. What happened?" And President Carter, he said, stopped cold and actual tears formed in his eyes, and and I thought, what could they have told President Carter after he got in office that would have deterred him from such a strong promise that he would have made? Well, that he did make.
 
 [00:59:32] Steven Greer:  
 Yes, I know. It's I know the answer to that, and and but if I stated the answer, I'm afraid it would just be over the top for most people. What you have to understand is that the okay, the management of this thing is frankly, I think, been diabolical, and it has subverted the presidents and the Constitution. They have been told lies, they have been deceived, and they have been shown trump cards where it can be made very clear to them that if they don't play along, that the trump card can be played, and I mean it's a big trump card, and that that you know, and you have to ask yourself where will these people stop if they will kidnap a Secretary General of the United Nations, which has happened, and I have personal knowledge of it from a head of state who described it to me.
@@ -676,10 +700,22 @@ Right.
 So I guess I would ask you, when I'm seeing that, am I seeing something probably, piloted by a human being, or am I seeing something else?
 
 [01:19:48] Steven Greer:  
-Could be either. And I'll tell you, you'd really have to. I'd have to be there to know. And this is one of the problems: is that if you're in an area where there are a lot of ARVs or alien reproduction vehicles going about, you may be seeing our stuff, or you may be seeing an extraterrestrial object that's been retrieved, that's being test flown, or you may be seeing the real ET craft is doing reconnaissance of what we're doing. And it's very different. It's a confusing and I think, quite frankly, the situation, the picture has been intentionally obfuscated and muddied, so that people really don't know what the hell's going on. And it's, I think that it takes a tremendous amount of patience and research. One of the reasons we do a lot of the work that we're doing outside of areas such as Area 51 is so, for example, we go to the backside of these remote areas of volcanoes in Latin America and Mexico and what have you. Right. Is because we feel there's a higher likelihood that the encounters we'll have there will be extraterrestrial in origin rather than a test operation from something flying out of Edwards or Nellis or what have you. And that's one of the reasons why you often see our reports originate out of these third world countries. Okay,
+Could be either. And I'll tell you, you'd really have to. I'd have to be there to know. And this is one of the problems: is that if you're in an area where there are a lot of ARVs or alien reproduction vehicles going about, you may be seeing our stuff, or you may be seeing an extraterrestrial object that's been retrieved, that's being test flown, or you may be seeing the real ET craft is doing reconnaissance of what we're doing. And it's very different. It's a confusing and I think, quite frankly, the situation, the picture has been intentionally obfuscated and muddied, so that people really don't know what the hell's going on. And it's, I think that it takes a tremendous amount of patience and research. One of the reasons we do a lot of the work that we're doing outside of areas such as Area 51 is so, for example, we go to the backside of these remote areas of volcanoes in Latin America and Mexico and what have you-
+
+[01:20:41] Art Bell:  
+Right.
+
+[01:20:41] Steven Greer:  
+Is because we feel there's a higher likelihood that the encounters we'll have there will be extraterrestrial in origin rather than a test operation from something flying out of Edwards or Nellis or-
+
+[01:20:55] Art Bell:  
+Right.
+
+[01:20:55] Steven Greer:  
+Or what have you. And that's one of the reasons why you often see our reports originate out of these third world countries.
 
 [01:21:01] Art Bell:  
-Well that makes sense. In other words, the closer to Area 51 you are, the more likely it is that it's something of ours that you're seeing. Although it could be a alien reproduction vehicle flown by our own people.
+Okay, well that makes sense. In other words, the closer to Area 51 you are, the more likely it is that it's something of ours that you're seeing. Although it could be a alien reproduction vehicle flown by our own people.
 
 [01:21:13] Steven Greer:  
 I'm going to have to take off here soon. It's about four a.m. Eastern time.
@@ -697,4 +733,10 @@ All right, Doctor. I appreciate your being here, and there's going to be a lot o
 Thank you very much. And if folks have that information about individuals who are witnesses that could join with us, we'll get that number out. Have them give us a ring.
 
 [01:21:48] Art Bell:  
-I'll do it. We're out of time, but we'll do it again, Doctor. Thank you. All right. Thank you, Doctor Steven Greer. That is Steven Greer. I'm Art Bell.
+I'll do it. We're out of time, but we'll do it again, Doctor. Thank you.
+
+[01:21:51] Steven Greer:  
+All right. Thank you.
+
+[01:21:51] Art Bell:  
+Thank you. Doctor Steven Greer. CSETI's Steven Greer. I'm Art Bell.

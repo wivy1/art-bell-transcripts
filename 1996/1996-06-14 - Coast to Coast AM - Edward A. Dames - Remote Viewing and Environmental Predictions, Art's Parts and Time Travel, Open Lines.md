@@ -283,13 +283,19 @@ Specifically the heads of the Senate and the House Intelligence Committees-they 
 Yeah, they have a tough enough time as it is. So, if Bob Dole's campaign people came to PSI TECH and said, "Look, we're in trouble with this campaign. We've got this guy Clinton. We need to know what's going on," and they laid cash on the table at PSI TECH. Now, I know you've done work, for example, looking at Japanese car companies for American car companies.
 
 [00:32:47] Edward A. Dames:  
-Actually, that was serendipitous. We were approached by a very large automobile company that wanted to help us. They wanted us to help them research hydrogen power plants and to take a look at some of their potential designs to see if there were dead end research pathways. In so doing, when you go into this library in the sky, if you will, what we call the matrix, the collective unconscious, we pulled out designs that were Japanese and German. And so it was it was serendipitous. It was not intentional. That's called you know corporate espionage or the more polite term these days is business research. Business
+Actually, that was serendipitous. We were approached by a very large automobile company that wanted to help us. They wanted us to help them research hydrogen power plants and to take a look at some of their potential designs to see if there were dead end research pathways. In so doing, when you go into this library in the sky, if you will, what we call the matrix, the collective unconscious, we pulled out designs that were Japanese and German. And so it was it was serendipitous. It was not intentional. That's called you know corporate espionage or the more polite term these days is business research.
 
 [00:33:30] Art Bell:  
-Research. So PSI TECH does that.
+Mm, business research. So PSI TECH does that? In other words-
 
 [00:33:33] Edward A. Dames:  
-No, we absolutely do not. In the early days, we did work for corporations like that, but that was 1990 '91. We no longer do that. Strictly science and technology.
+No, we absolutely do not.
+
+[00:33:35] Art Bell:  
+Oh, you do not?
+
+[00:33:35] Edward A. Dames:  
+In the early days, we did work for corporations like that, but that was 1990 '91. We no longer do that. Strictly science and technology.
 
 [00:33:45] Art Bell:  
 You think it's unethical?
@@ -622,7 +628,7 @@ That's right. I used to be called Doctor Doom at the White House for other reaso
 Yeah, I can read between the lines very easily.
 
 [01:10:59] Edward A. Dames:  
-You
+Mm-hmm.
 
 [01:11:02] Art Bell:  
 You think that it's in some ways better off that people don't know all of or how the scale of this?
@@ -760,6 +766,9 @@ Right,
 
 [01:23:59] Edward A. Dames:  
 Things are built somewhere else and brought in. Okay, there's a reason why that kind of secrecy exists, and I'm going to talk about that. That level of secrecy,
+
+[01:24:12] Art Bell:  
+Mm-hmm.
 
 [01:24:13] Edward A. Dames:  
 You're dealing with nuclear weapons, and defending the nation against nuclear weapons, you need to have things that are protected, operationally secure, as well as securing other ways too. Let me be specific. There is a set of satellites out there that that many of your listeners know about, called DSPs, Deep Space Platforms. These satellites look down on planet Earth, particularly places other than the United States, for signs of an intercontinental ballistic missile launch,
@@ -1017,16 +1026,10 @@ No, I haven't.
 I don't think I would either.
 
 [01:44:09] Edward A. Dames:  
-I may someday. I just think that I'd rather not know
+I may someday. I just think that I'd rather not know right now.
 
-[01:44:13] Art Bell:  
-Right
-
-[01:44:13] Edward A. Dames:  
-Now.
-
-[01:44:14] Art Bell:  
-I understand
+[01:44:12] Art Bell:  
+Not know. I understand that.
 
 [01:44:14] Edward A. Dames:  
 Not that I'm a chicken, but it's. I think I'd rather spend my time thinking about other things.
@@ -1098,10 +1101,10 @@ KT event, yes.
 Event, yes. It looks as if the KT event did kill off the dinosaurs or possibly lots of things during the Jurassic. But it did something else too that's very interesting. It appears to have sideswiped Mars to the point where it really disabled the atmosphere and sort of set into motion a dynamic, which robbed Mars of its atmosphere.
 
 [01:47:23] Art Bell:  
-There is thought to be, and I had a physicist on the show last night. I know you heard
+There is thought to be, and I had a physicist on the show last night. I know you heard part.
 
 [01:47:28] Edward A. Dames:  
-Part. Yes, I enjoyed listening to part of that.
+Yes, I enjoyed listening to part of that.
 
 [01:47:31] Art Bell:  
 And he said that they think there may be a very, a very great deal of ice just under the Martian surface. That which used to be water that was above ground. Now we're getting dangerously close to your Starman program that you seem very disinclined to talk about. Yeah, that's what I thought. So, think Mars. I guess we'd better settle for think Mars. All right, I have asked a lot of questions.
@@ -2202,13 +2205,13 @@ All us nuts out here. This was a fantastic show, and the major said some things 
 Well, you know what's you know what's so I I don't want to say horrible believable it's that though it all tied together and with other guests I've had and other things that have been said and even current trends in the news it all sort of clicked eerily into place that that's what it was.
 
 [02:40:15] Caller 13 (Larry):  
-Well, the way he sounded, he wants us to believe him,
+Well, the way he sounded, he wants us to believe him.
 
 [02:40:18] Art Bell:  
-And
+Oh, I know.
 
-[02:40:19] Caller 13 (Larry):  
-Would you want to know if he was right?
+[02:40:18] Caller 13 (Larry):  
+And would you want to know if he was right?
 
 [02:40:24] Art Bell:  
 It's like asking if I want to know when I'm going to die, and I'm not-
@@ -2241,7 +2244,13 @@ I figured letting you hear this and letting you decide for yourself is probably 
 Well, shucks.
 
 [02:41:19] Art Bell:  
-Well, shucks. Well, anyway, the show is over, so. Okay. Shucks. Listen, from Los Angeles and KABC land, why don't you you know what the honors are?
+Well, shucks. Well, anyway, the show is over, so.
+
+[02:41:23] Caller 13 (Larry):  
+Okay.
+
+[02:41:23] Art Bell:  
+Aw, shucks. Listen, from Los Angeles and KABC land, why don't you you know what the honors are?
 
 [02:41:30] Caller 13 (Larry):  
 I certainly do.
@@ -2250,7 +2259,13 @@ I certainly do.
 All right, then from the great southern area of California, which we always hope will be there. Do it.
 
 [02:41:40] Caller 13 (Larry):  
-Not after the big one. Yeah. Good night, America. Go upstairs, put your jammies on. I'll be up to tuck you in in a minute, and make sure you say your prayers.
+Not after the big one.
+
+[02:41:41] Art Bell:  
+Yeah.
+
+[02:41:42] Caller 13 (Larry):  
+But good night, America. Go upstairs, put your jammies on. I'll be up to tuck you in in a minute, and make sure you say your prayers.
 
 [02:41:48] Art Bell:  
 All right. Well, that was done with class from Southern California, from the great American Southwest high desert. I'm Art Bell. See you next week. Good night, America.

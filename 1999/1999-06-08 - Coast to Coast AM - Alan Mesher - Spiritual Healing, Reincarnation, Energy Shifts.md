@@ -624,7 +624,13 @@ Pardon me?
 Best guess, Alan.
 
 [00:58:48] Alan Mesher:  
-Best guess is only an opinion, but I will give you an opinion. For instance, we've got what's going on in Kosovo. What's next? Could something be going on in Pakistan and India, getting ready to blossom and come up? I believe-
+Best guess is only an opinion, but I will give you an opinion.
+
+[00:58:52] Art Bell:  
+Okay.
+
+[00:58:52] Alan Mesher:  
+For instance, we've got what's going on in Kosovo. What's next? Could something be going on in Pakistan and India, getting ready to blossom and come up? I believe-
 
 [00:59:00] Art Bell:  
 That's one you could look at, or Korea?

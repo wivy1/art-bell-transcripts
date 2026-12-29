@@ -806,7 +806,13 @@ That letter that I mentioned earlier that I'd gotten, scientist friend sent me a
 I remember.
 
 [01:20:04] Donna Good Higbee:  
-Our sun is a hydrogen-based sun. As the hydrogen atoms fuse, they produce an atomic reaction, which literally powers our whole solar system. And in this fusion, the sun gives off light and other emissions, which of course we get here, right? Well, the readings taken by the spacecraft indicated that the sun is now becoming a helium sun, and that the light and the emissions coming from the sun are different. This is particularly interesting, given the Mayan prophecy that talks about how, in the final or end days, we would receive a new light from the sun. This is actually occurring now. I'm still reading from the newsletter now. God. That a few months later, scientists detected fluctuations in the Earth's magnetic field, both fluctuating from side to side and becoming weaker in its magnetic strength, and I go to a letter that came from, let me find it here, a German friend of mine who's working in Russia, and he said, "I'm going to quote just a part of it." Says the geomagnetic field of the Earth is undergoing huge changes. In the last 20 years, the field has not only been dropping but has become erratic. During the last two weeks of September '94, the world experienced a geomagnetic field wobble. Airlines worldwide were forced to manually land their airplanes because the geomagnetic field of the Earth began to move.
+Our sun is a hydrogen-based sun. As the hydrogen atoms fuse, they produce an atomic reaction, which literally powers our whole solar system. And in this fusion, the sun gives off light and other emissions, which of course we get here, right? Well, the readings taken by the spacecraft indicated that the sun is now becoming a helium sun, and that the light and the emissions coming from the sun are different. This is particularly interesting, given the Mayan prophecy that talks about how, in the final or end days, we would receive a new light from the sun. This is actually occurring now.
+
+[01:20:37] Art Bell:  
+Oh, God.
+
+[01:20:37] Donna Good Higbee:  
+I'm still reading from the newsletter now. That a few months later, scientists detected fluctuations in the Earth's magnetic field, both fluctuating from side to side and becoming weaker in its magnetic strength, and I go to a letter that came from, let me find it here, a German friend of mine who's working in Russia, and he said, "I'm going to quote just a part of it." Says the geomagnetic field of the Earth is undergoing huge changes. In the last 20 years, the field has not only been dropping but has become erratic. During the last two weeks of September '94, the world experienced a geomagnetic field wobble. Airlines worldwide were forced to manually land their airplanes because the geomagnetic field of the Earth began to move.
 
 [01:21:20] Art Bell:  
 I reported that extensively on this program.

@@ -1892,10 +1892,10 @@ Thank you. Thank you. God bless you.
 And, Art, I just, you know, we love you too, and we're going to miss you so much.
 
 [02:16:13] Art Bell:  
-Bless you all,
+Bless your heart.
 
-[02:16:14] Sylvia Browne:  
-Art.
+[02:16:13] Sylvia Browne:  
+Yeah, we all are.
 
 [02:16:14] Art Bell:  
 Thank you for calling, sir.
@@ -2324,10 +2324,7 @@ Right.
 And I love it because I get to see it.
 
 [02:33:23] Sylvia Browne:  
-It's wonderful.
-
-[02:33:24] Sylvia Browne:  
-Because isn't there anything more gratifying than that? Nothing.
+It's wonderful, because isn't there anything more gratifying than that? Nothing.
 
 [02:33:28] Caller 9:  
 Absolutely. I mean, I get to see the face of God every day.
@@ -2378,7 +2375,19 @@ All right. Well, there you have it. One week. Boy, you just lay that out, don't 
 Yeah.
 
 [02:34:22] Art Bell:  
-Some people seem to cross so easily, even sometimes unexpectedly, and others have it's such A horrible time. Yes, and that's all the way it's supposed to go for you.
+Some people seem to cross so easily,
+
+[02:34:26] Sylvia Browne:  
+Even sometimes-
+
+[02:34:26] Art Bell:  
+even sometimes unexpectedly, and others have, it's such a-
+
+[02:34:30] Sylvia Browne:  
+It's a horrible time.
+
+[02:34:32] Art Bell:  
+Yes. And that's all the way it's supposed to go for you?
 
 [02:34:37] Sylvia Browne:  
 Absolutely, but you know what's amazing, Art, is all the people that I've found that have been in past lives that died-they didn't remember their death. I tell you what, they did remember-is how horrible it was coming in.

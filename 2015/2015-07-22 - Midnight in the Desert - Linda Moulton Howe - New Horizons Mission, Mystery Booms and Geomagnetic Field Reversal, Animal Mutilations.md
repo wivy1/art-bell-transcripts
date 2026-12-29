@@ -810,7 +810,19 @@ Yeah, and a couple days ago, one of my Facebook friends said they saw a FEMA veh
 Yes, that there is concern because in 2008, there really was a very unusual series of earthquake swarms, and seismologists in a place like Yellowstone, they don't become alarmed with the swarms that are just indigenous to that Yellowstone, unless, and this is what they always say, if we start getting a swarm and the magnitudes go from one to three up to five, then there should be a national alert, like an alert alarm. But out in that whole Juan de Fuca, it is related to this unusual seismic swarm that was studied in 2008, and then I know from personal interviews that I have done with geophysicists at Stanford and other places that there have been concentrated research into those swarms in the north, eastern or northwestern corner of Nevada, northeastern California, that have been going on now for a year or so, and that Cedarville has taken some of the brunt of that, and so we've got pockets of swarms that have been going on in places. The most unexpected, unprecedented, was in Connecticut, and that was a few months ago on granite stone, and that there was no precedent for anything seismic happening there. This is the pattern. I think that there are patterns of seismic swarms, and when they start happening in an area where you have that Juan de Fuca plate that is going under the North American plate,
 
 [02:33:04] Art Bell:  
-Linda. We're running out of time. Yeah, we are out of time, actually. So, I've loved it. Thank you so very much, Linda Moulton Howe, and of course, as always, we'll do it again.
+Linda. We're running out of time.
+
+[02:33:07] Linda Moulton Howe:  
+Yeah.
+
+[02:33:07] Art Bell:  
+We are out of time, actually. So, thank-
+
+[02:33:09] Linda Moulton Howe:  
+I've loved it.
+
+[02:33:11] Art Bell:  
+Thank you so very much, Linda Moulton Howe, and of course, as always, we'll do it again.
 
 [02:33:17] Linda Moulton Howe:  
 All right.

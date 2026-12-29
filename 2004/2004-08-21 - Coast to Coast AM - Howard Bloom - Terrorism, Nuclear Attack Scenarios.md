@@ -779,7 +779,13 @@ All right, submarines.
 Yeah, which is where you were going in the previous episode with Patrick.
 
 [01:21:23] Art Bell:  
-No, this wasn't a look. This was not a previous. I mean, you know, you got to understand this is Patrick Robinson wrote a book that I just read called Barracuda 945. It's about a nuclear submarine getting into the hands of Al Qaeda, and it's an incredible story. And it just resonated when I saw what you were going to talk about tonight. Now, if you know a lot about submarine warfare, you know that a nuclear submarine would be particularly frightful because going at slower speeds, there's nothing that can detect them. Nothing, but you weren't postulating a nuke, were you? You were postulating perhaps a what a diesel or something.
+No, this wasn't a pre- Look, this was not a previous episode.
+
+[01:21:25] Howard Bloom:  
+Oh, I mean, you know.
+
+[01:21:26] Art Bell:  
+You got to understand this is Patrick Robinson wrote a book that I just read called Barracuda 945. It's about a nuclear submarine getting into the hands of Al Qaeda, and it's an incredible story. And it just resonated when I saw what you were going to talk about tonight. Now, if you know a lot about submarine warfare, you know that a nuclear submarine would be particularly frightful because going at slower speeds, there's nothing that can detect them. Nothing, but you weren't postulating a nuke, were you? You were postulating perhaps a what a diesel or something.
 
 [01:21:58] Howard Bloom:  
 These are conventional subs.

@@ -785,7 +785,13 @@ And this biological package made a fiery reentry into the atmosphere, hit the gr
 Really? I had not heard that.
 
 [01:10:39] Charles Shults III:  
-Well, the fact is, if this biological material were to be returned and it were in a space station or on another vehicle, and even if it went through a fiery reentry, there is no guarantee that it would be the end of those organisms, and that worries me.
+Well, the fact is, if this biological material
+
+[01:10:41] Art Bell:  
+Wow.
+
+[01:10:42] Charles Shults III:  
+Were to be returned and it were in a space station or on another vehicle, and even if it went through a fiery reentry, there is no guarantee that it would be the end of those organisms, and that worries me.
 
 [01:10:54] Art Bell:  
 Would it be reasonable, Sir Charles, to conclude that any organism now alive on Mars would have, from an evolutionary point of view, had to work so damn hard to stay alive under those conditions that if it were to get here to Earth it might go, "Aha, look at this! Oxygen, water! Let's rock!"
@@ -1376,10 +1382,10 @@ Yeah,
 And what really is an issue is that well they've said it themselves. If in the next 50 years or so SETI doesn't come up with something, they're going to be forced, which is kind of interesting, you know, to essentially make a statement saying there may not be anything, you know, that that's a possibility now, or even a good possibility.
 
 [01:53:52] Caller 1:  
-Yeah.
+Yeah. Mhm.
 
-[01:53:52] Art Bell:  
-Mhm. That's pretty freaky to think about. I mean, what if we are? What if we really are alone?
+[01:53:54] Art Bell:  
+That's pretty freaky to think about. I mean, what if we are? What if we really are alone?
 
 [01:54:01] Caller 1:  
 Well, well, that'd be pretty terrible.

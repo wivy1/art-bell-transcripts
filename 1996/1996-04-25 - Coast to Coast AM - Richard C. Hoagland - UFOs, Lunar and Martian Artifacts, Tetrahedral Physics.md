@@ -103,14 +103,18 @@ Well, no, let me kink it first, and then you can answer that if you want. I mean
 So
 
 [00:08:37] Art Bell:  
-Man's not well.
+Man's not b- Well,
 
 [00:08:38] Richard C. Hoagland:  
 Let's assume they're only 6,000 years old.
 
 [00:08:40] Art Bell:  
+Well, so-
+
+[00:08:40] Richard C. Hoagland:  
 They're still not born yesterday.
 
+[00:08:42] Art Bell:  
 Yes, but I know. But that will certainly challenge their paradigm.
 
 [00:08:45] Richard C. Hoagland:  
@@ -138,10 +142,10 @@ Let's claim that Gordon Cooper, who I know, by the way, is going to say some pre
 I see.
 
 [00:10:14] Richard C. Hoagland:  
-Because of the luncheon he had with one of our associates weeks before the press conference, where he in fact revealed that a Roswell existed, and B, they meaning the government had a real problem because they don't know how to come out of the closet without being fried by the American people. Oh
+Because of the luncheon he had with one of our associates weeks before the press conference, where he in fact revealed that a Roswell existed, and B, they meaning the government had a real problem because they don't know how to come out of the closet without being fried by the American people.
 
 [00:10:31] Art Bell:  
-Yeah.
+Oh yeah.
 
 [00:10:31] Richard C. Hoagland:  
 Well, from that conference at lunch with my friend several weeks ago, to May 7th, or to when they taped the show, which I guess was a couple weeks ago, something has transpired. Some event has taken place, and suddenly we have astronauts willing, gleeful, to unburden their souls about everything, but what is waiting on the moon for us to confirm, or is waiting on Mars. Now, this is my question. They have chosen whoever is masterminding this plan, this unveiling, this this controlled slow leak of information. And there's other data points we can fill in as the evening progresses. They have chosen not the safe route, which is ancient ruins, whether they're 6,000 or 6 million or 6 billion years old. You know, take a number and wait your wait your turn. They have chosen the hot, bushy, incendiary, very precipitous, very fearful to some people, live aliens that fell to Earth only 50 years ago, and you know, of course, that there's reports that there's folks still around.
@@ -950,7 +954,10 @@ Right.
 The point is that there are cracks in the facade. The point is that these astronauts, Aldrin in particular, when they came back, went through hell. And in his own book, he describes how when Jay Barbree, in a post Apollo landing, kind of 2-year retrospective, asked him what it felt like to walk on the moon, Aldrin reports in his own book that for some inexplicable reason he got violently ill and was forced to go out into the alley and throw up. Now this is very peculiar for people who have gone through an extraordinary, stunningly high experience.
 
 [01:08:56] Art Bell:  
-It is a positive experience.
+It is, yeah.
+
+[01:08:56] Richard C. Hoagland:  
+A positive experience.
 
 [01:08:58] Art Bell:  
 No, it is.
@@ -2075,10 +2082,16 @@ My point politically is don't hold out the common belief because most people bel
 All right, shatter it for us. What did they find on the moon that differs in any measurable way from what we have on Earth?
 
 [02:04:23] Richard C. Hoagland:  
-It's not that it differs; it's a different variety. All right, remember, there is elements and there is Chemistry, and then there's alloys. There are very strange alloys that were found. Samples, for instance, we have something on Earth called rare earths, which are things like europium, dysprosium, samarium, things like that. In the lunar samples, in the papers that we have, the abundances of these so-called rare earths go up and down by a factor of a million from grain to grain within the same so-called rock sample, and that can't happen. I mean, just naturally, what would cause one little grain to have 1 million times more europium than the grain next to it in a piece of rock, unless the rock was really a shattered computer, bashed and battered by untold years of micrometeorite and larger meteorite bombardment, and the element segregation of these rare earth elements, which are very useful for making electronics, was because what we're really looking at is the chemistry of shattered technology, welded and re-welded and welded again by random impacts and the heat and fusion caused by these impacts. And that's why you have weird, bizarre radioactive abundances that go up and down by factors of about a million, as well, only in certain parts of the moon. Not all over the moon, but only on the western side where Apollo 12 landed in the Oceanus Procellarum site. And there are other strange things, like half the weight of the lunar samples turns out now to be in the form of glass. Remember the films of the moon where you see the astronauts bounding around on the surface. Oh
+It's not that it differs; it's a different variety. All right, remember, there is elements and there is Chemistry, and then there's alloys. There are very strange alloys that were found. Samples, for instance, we have something on Earth called rare earths, which are things like europium, dysprosium, samarium, things like that. In the lunar samples, in the papers that we have, the abundances of these so-called rare earths go up and down by a factor of a million from grain to grain within the same so-called rock sample, and that can't happen. I mean, just naturally, what would cause one little grain to have 1 million times more europium than the grain next to it in a piece of rock, unless the rock was really a shattered computer, bashed and battered by untold years of micrometeorite and larger meteorite bombardment, and the element segregation of these rare earth elements, which are very useful for making electronics, was because what we're really looking at is the chemistry of shattered technology, welded and re-welded and welded again by random impacts and the heat and fusion caused by these impacts. And that's why you have weird, bizarre radioactive abundances that go up and down by factors of about a million, as well, only in certain parts of the moon. Not all over the moon, but only on the western side where Apollo 12 landed in the Oceanus Procellarum site. And there are other strange things, like half the weight of the lunar samples turns out now to be in the form of glass.
+
+[02:06:01] Art Bell:  
+Mm-hmm.
+
+[02:06:01] Richard C. Hoagland:  
+Remember the films of the, of the moon where you see the astronauts bounding around on the surface?
 
 [02:06:06] Art Bell:  
-Yes.
+Oh yes.
 
 [02:06:07] Richard C. Hoagland:  
 Remember how many times they fell down.
@@ -3196,7 +3209,7 @@ Well, he was a Renaissance man.
 Oh, yeah.
 
 [03:02:06] Richard C. Hoagland:  
-Widesly,
+He read widely.
 
 [03:02:07] Caller 11 (Gary):  
 Leonardo of the Space Age doesn't begin to.

@@ -3158,10 +3158,16 @@ Really?
 Yes.
 
 [02:38:20] Art Bell:  
-So I- well, I just, it's like I don't know how to thank you enough for being here tonight. And you were exactly what I needed.
+So I- well, I just, it's like I don't know how to thank you enough for being here tonight. And-
+
+[02:38:28] Thunder Strikes:  
+My pleasure.
+
+[02:38:28] Art Bell:  
+You were exactly what I needed.
 
 [02:38:29] Thunder Strikes:  
-Great honor to be on your show, Art. I really appreciate the invitation.
+It's a great honor to be on your show, Art. I really appreciate the invitation.
 
 [02:38:32] Art Bell:  
 It's exactly what I needed. I mean, you really are exactly what I needed, and I thought there would be no chance of finding somebody who would be a real expert in this category. I didn't even think there was such a thing, but here you are now.

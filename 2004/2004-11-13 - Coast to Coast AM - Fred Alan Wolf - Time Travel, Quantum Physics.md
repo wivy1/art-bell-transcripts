@@ -499,7 +499,13 @@ I've traveled around the world. I've spent time in Muslim countries. I've spent 
 And actually, every day in Iraq, it seems to happen.
 
 [00:57:03] Fred Alan Wolf:  
-Well, you know, we don't know the problem with you know. I didn't- really was hoping we wouldn't be talking too much about politics, but it's really just my opinion. Well, my opinion isn't worth any more than anybody else's might call in.
+Well, you know, we don't know the problem with you know. I didn't- really was hoping we wouldn't be talking too much about politics, but it's really just my opinion.
+
+[00:57:11] Art Bell:  
+Well, and then-
+
+[00:57:11] Fred Alan Wolf:  
+My opinion isn't worth any more than anybody else's might call in.
 
 [00:57:14] Art Bell:  
 And in Israel, it occurs if not daily on a very frequent basis. Peo- blow themsel-

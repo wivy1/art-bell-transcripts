@@ -130,10 +130,10 @@ Huh? Did they get a radar return on it?
 Yes, it showed up on their radar.
 
 [00:32:00] Art Bell:  
-Well, well, well. Oh,
+Well, well, well. See-
 
 [00:32:02] Caller 3 (Gary):  
-And
+Oh, and-
 
 [00:32:02] Art Bell:  
 They are the airport, sir, and they're supposed to be in control of and knowing where aircraft are within their sphere of influence, so if they saw it on radar, they should know what it was.
@@ -403,7 +403,7 @@ I don't know. I I kind of I I look at it, you know, as morally unjust because yo
 All right, well, a creature. All right, a creature. We'll be right back.
 
 [00:40:57] Art Bell:  
-We're talking about a number of things, not too much about politics because I, it's one of those nights for me, and I've kind of hunted up here with politics, Kemp, as you must know today, that's I guess the big news of the day, endorsed Forbes against the best advice of Newt Gingrich, who said if he did he'd be finished in the party. Buchanan said we're going to continue fighting until hell freezes over, and then we're going to fight on the ice. So it sounds like he's staying in. But even he admits Bob Dole is the inevitable nominee. So, you know, I don't know what to say about that except it's not too interesting. We'll see what happens in New York, but even that is not too interesting. There's going to be an opportunity to see the runaway satellite in the morning for about the bottom or south third of the U.S. A line stretching-I'll draw the line for you-and if you're north of this line, this imaginary line I'm going to draw for you, you're not going to see it. If you're south, you've got a pretty good shot. Beginning, I would say, in San Francisco, dipping down to below above Las Vegas, north of Albuquerque, just north of Oklahoma City, then starting up again to Memphis and curving up toward Norfolk, Virginia. If you're south of that line, you've got a pretty good shot. Dallas, for example, at about 5:31 this morning. Here in Las Vegas, about 5:04 in the morning. 5:04 if you're going to be up, and I'll kind of pick some different areas and give you an idea, and you can probably or should be able to adjust your viewing from that. Yuma, Arizona, 5:45 a.m. on the seventh, and I'll look for some more of them here. I believe I've got Los Angeles somewhere, but you get the idea. As well, the shuttle is due to return just after about 4:00 a.m. Pacific time. Now that may make for quite a sight if they're going to Florida, and I wish somebody would tell me. I'm not sure whether they're going to land. I would presume at that time it would be in Florida. If so, it's quite quite a sight to see that shuttle coming in. Quite as quite a sight, and it's very clear here, so we'd get a very good look at it. Now, believe it or not, we've been talking about cloning. They have cloned sheep in Scotland. Scientists just announced they have cloned sheep. It was on CNN last night. Now, cloning means you're producing a precise duplicate, an exact duplicate, not close, not a twin, an exact duplicate with the same DNA, a clone. And there are lots of questions. You know, if they can do it with sheep, then they can do it with us. The process is the same. That means we now have the ability to clone human beings. They just sort of drop that in. They said, "We know it sounds like science fiction, but here it is. It has been done." Now I've had a few faxes on the subject, dear Art. Speaking of cloning, a little humor, and we can use some of that. There was a scientist who had finally perfected the art of cloning. And being a person who was a loner and very much absorbed in his work, he decided to make a clone of himself to handle all the mundane tasks. Well, it worked well. He no longer had to go out and get the groceries, mow the lawn, and all the other little things that took him away from his work in the lab. Unfortunately, the clone developed a very bad habit. He learned to swear and was constantly doing it all over town. Of course, everyone thought it really was the scientist, and he was getting a very bad reputation. He'd spoken to the clone about it numerous times, but to no avail. One night they got into a very serious argument, and it ended up in a fistfight. He punched the clone very hard, and the clone fell down the stairs and was killed. Just then the cops broke down the door and arrested him. Of course, naturally he protested, told the cops that they can't arrest him for murder since it wasn't really a person; it was just a clone that he had created in the lab. Whereupon the cops told him, "We're not arresting you for murder. You're under arrest for making an obscene clone fall." Did you get that? You're under arrest for making an obscene clone fall. Hey, Art, it's good to hear that the long-awaited technology of cloning is finally here. I can imagine the useful applications. We can clone the best soldier in each branch of the armed services and have the world's greatest army. Of course, so could everyone else, but we deal with that later. Or, if someone in your family is a black sheep, you could have them cloned and start all over again. This time, raising or treating them differently. The question of nature vs. nurture could finally be answered. The most important application, of course, would be to clone yourself. Imagine being able to send yourself out for pizza while you stay home and watch the big game. I strongly feel that any ethical questions would be outweighed by these positive uses. Bill, in Seattle, and so it goes. I've got many, many more. First-time caller line, you're on the air.
+We're talking about a number of things, not too much about politics because I, it's one of those nights for me, and I've kind of had it up to here with politics, Kemp, as you must know today, that's I guess the big news of the day, endorsed Forbes against the best advice of Newt Gingrich, who said if he did he'd be finished in the party. Buchanan said we're going to continue fighting until hell freezes over, and then we're going to fight on the ice. So it sounds like he's staying in. But even he admits Bob Dole is the inevitable nominee. So, you know, I don't know what to say about that except it's not too interesting. We'll see what happens in New York, but even that is not too interesting. There's going to be an opportunity to see the runaway satellite in the morning for about the bottom or south third of the U.S. A line stretching-I'll draw the line for you-and if you're north of this line, this imaginary line I'm going to draw for you, you're not going to see it. If you're south, you've got a pretty good shot. Beginning, I would say, in San Francisco, dipping down to below above Las Vegas, north of Albuquerque, just north of Oklahoma City, then starting up again to Memphis and curving up toward Norfolk, Virginia. If you're south of that line, you've got a pretty good shot. Dallas, for example, at about 5:31 this morning. Here in Las Vegas, about 5:04 in the morning. 5:04 if you're going to be up, and I'll kind of pick some different areas and give you an idea, and you can probably or should be able to adjust your viewing from that. Yuma, Arizona, 5:45 a.m. on the seventh, and I'll look for some more of them here. I believe I've got Los Angeles somewhere, but you get the idea. As well, the shuttle is due to return just after about 4:00 a.m. Pacific time. Now that may make for quite a sight if they're going to Florida, and I wish somebody would tell me. I'm not sure whether they're going to land. I would presume at that time it would be in Florida. If so, it's quite quite a sight to see that shuttle coming in. Quite as quite a sight, and it's very clear here, so we'd get a very good look at it. Now, believe it or not, we've been talking about cloning. They have cloned sheep in Scotland. Scientists just announced they have cloned sheep. It was on CNN last night. Now, cloning means you're producing a precise duplicate, an exact duplicate, not close, not a twin, an exact duplicate with the same DNA, a clone. And there are lots of questions. You know, if they can do it with sheep, then they can do it with us. The process is the same. That means we now have the ability to clone human beings. They just sort of drop that in. They said, "We know it sounds like science fiction, but here it is. It has been done." Now I've had a few faxes on the subject, dear Art. Speaking of cloning, a little humor, and we can use some of that. There was a scientist who had finally perfected the art of cloning. And being a person who was a loner and very much absorbed in his work, he decided to make a clone of himself to handle all the mundane tasks. Well, it worked well. He no longer had to go out and get the groceries, mow the lawn, and all the other little things that took him away from his work in the lab. Unfortunately, the clone developed a very bad habit. He learned to swear and was constantly doing it all over town. Of course, everyone thought it really was the scientist, and he was getting a very bad reputation. He'd spoken to the clone about it numerous times, but to no avail. One night they got into a very serious argument, and it ended up in a fistfight. He punched the clone very hard, and the clone fell down the stairs and was killed. Just then the cops broke down the door and arrested him. Of course, naturally he protested, told the cops that they can't arrest him for murder since it wasn't really a person; it was just a clone that he had created in the lab. Whereupon the cops told him, "We're not arresting you for murder. You're under arrest for making an obscene clone fall." Did you get that? You're under arrest for making an obscene clone fall. Hey, Art, it's good to hear that the long-awaited technology of cloning is finally here. I can imagine the useful applications. We can clone the best soldier in each branch of the armed services and have the world's greatest army. Of course, so could everyone else, but we deal with that later. Or, if someone in your family is a black sheep, you could have them cloned and start all over again. This time, raising or treating them differently. The question of nature vs. nurture could finally be answered. The most important application, of course, would be to clone yourself. Imagine being able to send yourself out for pizza while you stay home and watch the big game. I strongly feel that any ethical questions would be outweighed by these positive uses. Bill, in Seattle, and so it goes. I've got many, many more. First-time caller line, you're on the air.
 
 [00:47:04] Caller 7:  
 Hey, Art.
@@ -1195,13 +1195,13 @@ Yes, it's Jack in Charleston, South Carolina.
 Hi, Jack.
 
 [01:17:13] Caller 18 (Jack):  
-I think that OJ missed his chance to use the cloning defense. I want to ask you something about Crossfire, but first, have you ever read Kurt Vonnegut's junior book?
+I think that OJ missed his chance to use the cloning defense. I want to ask you something about Crossfire, but first, have you ever read any Kurt Vonnegut, Jr. book?
 
 [01:17:25] Art Bell:  
 Oh, sure.
 
 [01:17:26] Caller 18 (Jack):  
-Because I was trying to, rather than going to my bookshelf and looking, do you know which story has had ethical suicide centers in it? And they stole the idea.
+Because I was trying to, rather than going to my bookshelf and looking, do you know which story of his had ethical suicide centers in it? And they stole the idea.
 
 [01:17:39] Art Bell:  
 Now I should be able to immediately tell you, and I can't. I'm sorry. It'll come to me.
@@ -1591,18 +1591,21 @@ Yeah, it's Cy in Bakersfield, California.
 What is your first name?
 
 [01:39:58] Caller 32 (Cy):  
-Cy, C-Y. Cy,
+Cy, C-Y.
 
-[01:39:59] Art Bell:  
-C-Y. All right. Like Cy
+[01:40:00] Art Bell:  
+Cy. Cy, C-Y. All right.
 
-[01:40:01] Caller 32 (Cy):  
-Young.
+[01:40:02] Caller 32 (Cy):  
+Like Cy Young.
 
-[01:40:01] Art Bell:  
+[01:40:02] Art Bell:  
 Good, Cy. Glad to have you. What do you have for us?
 
 [01:40:04] Caller 32 (Cy):  
+Thanks.
+
+[01:40:06] Caller 32 (Cy):  
 Well, back in 1967, I was 17 years old, going to school here, and my best friend and I, after school, we worked at an FM radio station. We wanted to get into radio, and we had the radio station had a nightclub for high school kids, and it was a non-alcoholic club. We had a lot of the struggling groups from Los Angeles come up to play on the weekends, and one of the groups that we got real friendly with was a group called Incense and Peppermint.
 
 [01:40:30] Art Bell:  
@@ -1810,7 +1813,13 @@ Tupelo, Mississippi.
 Yeah.
 
 [01:46:37] Art Bell:  
-All right. What's your first name? Jim. Jim, and do you have a story for us, Jim?
+All right. What's your first name?
+
+[01:46:39] Caller 37 (Jim):  
+Jim.
+
+[01:46:40] Art Bell:  
+Jim, and do you have a story for us, Jim?
 
 [01:46:41] Caller 37 (Jim):  
 Yeah, sure. Well, actually, I have two.
@@ -2650,7 +2659,7 @@ Princeton, Minnesota.
 All right. Lay it on us.
 
 [02:14:01] Caller 57 (Owen):  
-Okay. Last summer, I was fishing, and well, you know Blinky on The on The Simpsons with three eyes.
+Okay. Last summer, I was fishing, and well, you know that Blinky on The Simpsons with three eyes.
 
 [02:14:09] Art Bell:  
 The what?
