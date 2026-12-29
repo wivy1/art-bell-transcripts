@@ -283,7 +283,13 @@ Oh darn it! Well, anyway, hey, your Dr. Thompson last night.
 Yes.
 
 [00:37:20] Caller 4:  
-Dr. Thompson, he has quite a few good points, but you know I have a whole bunch of books from prior to the first of this century. They were written, and there were a number of very good studies done on the existence of the Atlantean and the Lemurian continents.
+Dr. Thompson, he has quite a few good points, but you know I have a whole bunch of books from prior to the first of this century.
+
+[00:37:33] Art Bell:  
+Yes.
+
+[00:37:33] Caller 4:  
+They were written, and there were a number of very good studies done on the existence of the Atlantean and the Lemurian continents.
 
 [00:37:44] Art Bell:  
 Yes,
@@ -972,7 +978,13 @@ By the way, Will, I went to the Super Bowl this year in Tampa, and I got some em
 Oh yeah, oh yeah, and not just the Super Bowl, Art. Major sporting events, football, sporting events, rock concerts, Daytona 500, anywhere that crowds gather.
 
 [02:06:46] Art Bell:  
-Well, that's suspicious because if you're trying to change the weather, if you're trying to actually reduce the temperature of Earth by shielding it from some of the sun that otherwise would come down. Why wouldn't you do it in as stealth a manner as possible? Why would you go to places where there are big crowds?
+Well, that's suspicious because if you're trying to change the weather, if you're trying to actually reduce the temperature of Earth by shielding it from some of the sun
+
+[02:06:57] William Thomas:  
+Right.
+
+[02:06:58] Art Bell:  
+that otherwise would come down. Why wouldn't you do it in as stealth a manner as possible? Why would you go to places where there are big crowds?
 
 [02:07:11] William Thomas:  
 A similar question is why not do it over the oceans where no one will be affected if you simply want to spread a carbon cover and reflect sunlight? Why do it over cities?

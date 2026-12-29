@@ -645,7 +645,13 @@ The first thing that happens is that people float out of their body. They genera
 My first question is, how do you feel now? Peaceful. It's okay. Yeah. So it's it it doesn't and and I just aren't I going to be surprised when I die if in fact that's not what happened?
 
 [00:53:24] Art Bell:  
-No, you won't because it'll be like throwing a switch off, Elaine. So you'll never be up there sitting there in the black. You'll never be saying, "Gee, I screwed that one up."
+No, you won't because it'll be like throwing a switch off, Elaine. So you'll never be up there saying-
+
+[00:53:29] Elaine Stevens:  
+I'll be sitting there in the black.
+
+[00:53:30] Art Bell:  
+You'll never be saying, "Gee, I screwed that one up."
 
 [00:53:34] Elaine Stevens:  
 But it gives me comfort while I live.
@@ -842,7 +848,19 @@ I talk to people like you probably heard Gordon-Michael Scallion.
 Oh, of course.
 
 [01:04:04] Art Bell:  
-And Mr. Scallion suggests that there are many possible futures, and that he will see them one brighter many times than another.
+And Mr. Scallion suggests that there are many possible futures, and that he-
+
+[01:04:11] Elaine Stevens:  
+Exactly.
+
+[01:04:12] Art Bell:  
+That he will see them one brighter many times
+
+[01:04:14] Elaine Stevens:  
+Mm hmm.
+
+[01:04:14] Art Bell:  
+than another.
 
 [01:04:16] Elaine Stevens:  
 Mm hmm.
@@ -905,7 +923,19 @@ It's hard to tell sometimes exactly where they are. The technology is so incredi
 You can give me a typical description. I mean, when you get somebody on here and you get them into a future life, and let's say they're in 2300, what what is the kind of thing they would say to you? I see the following, or how? What would they say?
 
 [01:07:52] Elaine Stevens:  
-They have before them very often a control. You know how we have computers now that can do amazing things. I can't even work a quarter or an eighth or a teeny part of what's on my computer.
+They have before them very often a control. You know how we have computers now
+
+[01:07:58] Art Bell:  
+Mm hmm.
+
+[01:07:58] Elaine Stevens:  
+that can do amazing things.
+
+[01:08:01] Art Bell:  
+Yes.
+
+[01:08:01] Elaine Stevens:  
+I can't even work a quarter or an eighth or a teeny part of what's on my computer.
 
 [01:08:06] Art Bell:  
 Yes.

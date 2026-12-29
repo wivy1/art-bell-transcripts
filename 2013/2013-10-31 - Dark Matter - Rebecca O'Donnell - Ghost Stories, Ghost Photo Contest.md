@@ -190,7 +190,13 @@ Not morning yet. Not even on the east coast, but.
 Yeah, not there. Great day. Great to talk to you.
 
 [00:22:05] Art Bell:  
-Good to talk to you too. Yeah. So you've got a story for us, I take it.
+Good to talk to you too.
+
+[00:22:06] Caller 2 (John):  
+Yeah, I'm a-
+
+[00:22:06] Art Bell:  
+So you've got a story for us, I take it.
 
 [00:22:08] Caller 2 (John):  
 Yes, I bought a house out in Eldridge, Iowa, and I only lived in it 14 months. I worked for Caterpillar, and they sold the, closed the plant, so I moved out of Iowa and moved out west here. And we were moving in, and I had just put a nine drawer dresser into the one bedroom that was going to be my daughter's bedroom, and me and my son, he's 15, carried it in there, put it in. Then I went out to the kitchen to grab a cup of coffee, and I come back to the room, and I couldn't open the door, and the dresser had slid in front of the door. At first, I thought my son.

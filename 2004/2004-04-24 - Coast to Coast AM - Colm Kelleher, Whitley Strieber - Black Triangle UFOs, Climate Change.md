@@ -30,7 +30,13 @@ Said the April 1 message, which was sent by Goddard's top press officer. Any new
 Somebody, Lewis in San Diego, writes: "Hey, hey, Art. Of all the subjects you've covered on Coast over the years, nothing has ever produced an official response from Washington." Not quite true. There are a couple things I've done. Anyway, their reaction to global superstorm is all the evidence needed to confirm that you and Whitley got it right. Actions speak much louder than words, Lewis San Diego.
 
 [00:07:07] Whitley Strieber:  
-Well, on my website, as of about two hours ago, in the if you go to `unknowncountry.com` and click on the mind frame section, you will see the latest Whitley's journal, which is sudden climate change has begun. The process is underway. The weather that we are seeing across the United States right now is a result of this change, and I can be real specific about what I mean. Last summer, a strange thing happened on the U.S. East Coast, all the way from Maine down to Florida, when people went swimming. It was suddenly really cold.
+Well, on my website, as of about two hours ago, in the if you go to `unknowncountry.com` and click on the mind frame section, you will see the latest Whitley's journal, which is sudden climate change has begun. The process is underway.
+
+[00:07:28] Art Bell:  
+Sure.
+
+[00:07:28] Whitley Strieber:  
+The weather that we are seeing across the United States right now is a result of this change, and I can be real specific about what I mean. Last summer, a strange thing happened on the U.S. East Coast, all the way from Maine down to Florida, when people went swimming. It was suddenly really cold.
 
 [00:07:50] Art Bell:  
 That's right.
@@ -1399,13 +1405,22 @@ All right. So, what technology allows them to silently propel themselves at, you
 Well, that's energy that comes from under our feet.
 
 [02:45:49] Art Bell:  
-Huh. Energy that comes from under our feet. Right. What does that mean?
+Uh-huh.
+
+[02:45:51] Colm Kelleher:  
+Energy that comes from under our feet?
+
+[02:45:53] Caller 9:  
+Right.
+
+[02:45:53] Colm Kelleher:  
+What does that mean?
 
 [02:45:54] Caller 9:  
-Well, those are emissions from the core of the Earth, or from all live planets that allow them to travel.
+Well, those are emissions from the core of the Earth, or from all live planets.
 
-[02:46:02] Art Bell:  
-So, are you talking about some sort of gravitational propulsion system?
+[02:46:00] Art Bell:  
+That allow them to travel. So, are you talking about some sort of gravitational propulsion system?
 
 [02:46:07] Caller 9:  
 Well, it would be magnetic and gravity and other forces.

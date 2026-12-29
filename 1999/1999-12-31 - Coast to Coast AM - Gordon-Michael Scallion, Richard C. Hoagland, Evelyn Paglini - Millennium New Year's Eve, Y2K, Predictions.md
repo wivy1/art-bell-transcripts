@@ -4572,7 +4572,19 @@ All right. Well, listen. We'll see. Okay.
 Right.
 
 [04:37:35] Art Bell:  
-Take care. I've had worse. I've got predictions that I will die. Usually, that I will be off the air. And that's been going on for the better part of 15 years now. First-time caller line. You're on the air. Eventually, they'll be right. You're on the air. Hi. Hi. Yes.
+Take care. I've had worse. I've got predictions that I will die. Usually, that I will be off the air. And that's been going on for the better part of 15 years now. First-time caller line. You're on the- eventually, they'll be right. You're on the air.
+
+[04:37:52] Caller 35:  
+Hi.
+
+[04:37:53] Art Bell:  
+Hi.
+
+[04:37:53] Caller 35:  
+Art Bell?
+
+[04:37:53] Art Bell:  
+Yes.
 
 [04:37:54] Caller 35:  
 Hi. How are you?
@@ -4686,10 +4698,22 @@ Even I could do it. I don't know what I would do it with, but.
 Well, I know that you can make it rain, so I'm happy with that.
 
 [04:40:25] Art Bell:  
-No, no, I didn't do that. We did it. You're right. You did it. All right, dear. Thank you. Okay.
+No, no, I didn't do that. I-
 
-[04:40:30] Caller 35:  
-You. Okay. Happy New Year.
+[04:40:26] Caller 35:  
+We did it.
+
+[04:40:27] Art Bell:  
+You're right. You did it.
+
+[04:40:28] Caller 35:  
+Yes.
+
+[04:40:28] Art Bell:  
+All right, dear. Thank you.
+
+[04:40:29] Caller 35:  
+Okay. Happy New Year.
 
 [04:40:30] Art Bell:  
 Take care. Wildcard line, you're on the air. Hi.
@@ -5232,7 +5256,13 @@ All right, I got you.
 Well, God bless.
 
 [05:00:24] Art Bell:  
-Thank you, and take care. Outlaw fireworks in Hawaii. Okay. Well, we'll see. First-time caller line. You're on the air. Hello. Yes, hi.
+Thank you, and take care. Outlaw fireworks in Hawaii. Okay. Well, we'll see. First-time caller line. You're on the air. Hello.
+
+[05:00:36] Caller 41:  
+Hello, Art.
+
+[05:00:36] Art Bell:  
+Yes, hi.
 
 [05:00:37] Caller 41:  
 I wanted to attempt the challenge.
@@ -5313,13 +5343,19 @@ Let's see. Get something old,
 I'm not risking this hundred for nothing. Let's see.
 
 [05:02:56] Art Bell:  
-These worry me. You guys are pretty good. I have one here that will be good. Ah, there's no way you're going to get this one. I got, I've got it. I've got it. I've got one you can't possibly do. All right, this challenge, this $100 challenge, is good to the top of the hour. After that, the offer is off. The predictions, however, will continue. West of the Rockies, you're on the air.
+These worry me. You guys are pretty good. I have one here that will be good. Ah, there's no way you're going to get this one. I got, I've got it. I've got it. I've got one you can't possibly do. All right, this challenge, this $100 challenge, is good to the top of the hour. After that, the offer is off. The predictions, however, will continue. West of the Rockies, you're on the air. Hello.
 
 [05:03:27] Caller 42:  
-Hello. Oh, hi, Art Bell. I'm from Fairbanks, Alaska.
+Oh, hi, Art Bell. Um, I'm from Fairbanks, Alaska.
 
 [05:03:31] Art Bell:  
-Ah, Fairbanks. Yeah. How cold is it up there?
+Ah, Fairbanks.
+
+[05:03:32] Caller 42:  
+Yeah.
+
+[05:03:32] Art Bell:  
+How cold is it up there?
 
 [05:03:34] Caller 42:  
 50 below.
@@ -6741,7 +6777,25 @@ Well, I know if it was me, I'd say I have a soul. Keep your hands off my liver.
 True, true.
 
 [06:03:12] Art Bell:  
-But I do agree with you that we are that close, and we probably will clone a human for better or for worse. We're going to clone a human. Oh, I hope so. I hope so. All right, sir. All right. Thank you. You and take care. Wildcard line, you're on the air. Hello. Hi. Hi. Turn your radio off. Very important.
+But I do agree with you that we are that close, and we probably will clone a human for better or for worse. We're going to clone a human.
+
+[06:03:20] Caller 51 (Chris):  
+Oh, I hope so. I hope so.
+
+[06:03:21] Art Bell:  
+All right, sir.
+
+[06:03:22] Caller 51 (Chris):  
+All right. Thank you.
+
+[06:03:22] Art Bell:  
+Thank you and take care. Wildcard line, you're on the air. Hello.
+
+[06:03:29] Caller 52 (Dave):  
+Hi.
+
+[06:03:29] Art Bell:  
+Hi. Turn your radio off. Very important.
 
 [06:03:38] Caller 52 (Dave):  
 This is Dave from Kingdom of Nye.

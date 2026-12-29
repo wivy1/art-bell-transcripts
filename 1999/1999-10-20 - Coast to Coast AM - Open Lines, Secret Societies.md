@@ -2573,7 +2573,13 @@ Yeah. Mine started out in my early teens, and my training has extended for 15 to
 Well, both physical and psychic.
 
 [01:52:54] Caller 19:  
-Well, primarily the physical, but the philosophical comes along with it. You see, then enhances the, I guess you would say, psychic ability.
+Well, primarily the physical, but the philosophical comes along with it.
+
+[01:52:58] Art Bell:  
+You see, so you sa-
+
+[01:52:59] Caller 19:  
+Then enhances the, I guess you would say, psychic ability.
 
 [01:53:03] Art Bell:  
 Well, then mainly you're a grunt or a ground troop or an assassin or a well, a general assassin.
@@ -3071,10 +3077,10 @@ The Order of the Quest.
 The Order of the Quest.
 
 [02:10:37] Caller 22:  
-Oh yeah.
+Oh yeah. And the cabal-
 
-[02:10:37] Art Bell:  
-And sounds like a video game.
+[02:10:38] Art Bell:  
+Sounds like a video game.
 
 [02:10:40] Caller 22:  
 It does.

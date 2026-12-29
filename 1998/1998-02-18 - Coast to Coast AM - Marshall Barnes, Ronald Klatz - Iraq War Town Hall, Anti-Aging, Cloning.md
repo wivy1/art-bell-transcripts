@@ -698,7 +698,13 @@ Do you know Dr. Kevorkian, by the way?
 Not well. I've spoken with him on two occasions.
 
 [01:12:35] Art Bell:  
-Interesting fellow, though. Yeah, I mean, since you brought his name up, what are your comments on his work?
+Since-
+
+[01:12:36] Ronald Klatz:  
+An interesting fellow, though.
+
+[01:12:37] Art Bell:  
+Yeah, I mean, since you brought his name up, what are your comments on his work?
 
 [01:12:44] Ronald Klatz:  
 Well, his work is quite exemplary. I have to admit, he's a pioneer.
@@ -2378,10 +2384,10 @@ And who said that, sir?
 That was Thomas Jefferson.
 
 [03:17:14] Ronald Klatz:  
-That's an excellent quote.
+That's an excellent quote. Thank you very much.
 
-[03:17:15] Caller 10 (Stu):  
-Thank you. I know no safe depository of the ultimate powers of society but the people themselves. And if we think them not enlightened enough to exercise their control with a wholesome discretion, the remedy is not to take it from them, but to inform their discretion.
+[03:17:16] Caller 10 (Stu):  
+I know no safe depository of the ultimate powers of society but the people themselves. And if we think them not enlightened enough to exercise their control with a wholesome discretion, the remedy is not to take it from them, but to inform their discretion.
 
 [03:17:36] Ronald Klatz:  
 Also very true.

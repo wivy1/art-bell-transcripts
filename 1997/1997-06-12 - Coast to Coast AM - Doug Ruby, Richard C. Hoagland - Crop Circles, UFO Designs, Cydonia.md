@@ -25,7 +25,7 @@ It was nine nine thirty.
 Okay, and you came in from you're a pilot, commercial pilot. Huh. Do you want to tell us as much as you think advisable under the circumstances about your background?
 
 [00:09:33] Doug Ruby:  
-Sure. And what Art means by that, because he's so well acquainted with it, is airline companies these days don't like their pilots talking about extraterrestrials, this area of endeavor. Therefore, we will glance over that.
+Sure. And what Art means by that, because he's so well acquainted with it, is airline companies these days don't like their pilots talking about extraterrestrials, UFOs, and this area of endeavor. Therefore, we will glance over that.
 
 [00:09:53] Art Bell:  
 Even though, in other words, even though you have definitive opinions about extraterrestrial life and so forth, you also have a career.

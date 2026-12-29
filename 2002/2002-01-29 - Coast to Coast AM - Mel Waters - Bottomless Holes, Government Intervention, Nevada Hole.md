@@ -3056,7 +3056,7 @@ Okay, so you got this tumor, and we could detect, we could see that the tumor ha
 What?
 
 [02:18:28] Mel Waters:  
-Yes, it had movement to it, and I'm going to describe it like a heart beating.
+Yes, it had movement to it, and I don't want- I'm going to describe it like a heart beating.
 
 [02:18:33] Art Bell:  
 Ah.

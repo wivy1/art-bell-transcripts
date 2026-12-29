@@ -1534,7 +1534,13 @@ That was a big surprise to me in the early days of remote viewing.
 Oh, that's not a surprise to me.
 
 [01:42:29] Ed Dames:  
-Well, it was to me. I was quite naive. A lot of people. I didn't realize that this kind of dynamic existed. On a people. And so I wonder. I wonder if I and you and all of your listeners were to pray for someone like that, because that's essentially what you're doing is directed prayer. And we were in our hearts extremely dedicated towards curing an individual like that. I'm not sure if we're doing the right thing. Suppose we're going. It seems to me we're going counter to the will of another individual. I'm not sure of the dynamics here.
+Well, it was to me. I was quite naive. A lot of people. I didn't realize that this kind of dynamic existed. On a people. And so I wonder. I wonder if I and you and all of your listeners were to pray for someone like that, because that's essentially what you're doing is directed prayer.
+
+[01:42:45] Art Bell:  
+Yeah.
+
+[01:42:45] Ed Dames:  
+And we were in our hearts extremely dedicated towards curing an individual like that. I'm not sure if we're doing the right thing. Suppose we're going. It seems to me we're going counter to the will of another individual. I'm not sure of the dynamics here.
 
 [01:43:07] Art Bell:  
 I'm not either.

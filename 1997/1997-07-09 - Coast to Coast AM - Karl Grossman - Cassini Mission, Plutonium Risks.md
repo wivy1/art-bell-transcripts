@@ -1997,10 +1997,16 @@ Yes.
 I can't pick up on the normal Rochester station.
 
 [02:09:54] Art Bell:  
-No, we did change to another station. I think they're 1280 on the dial. 1280.
+No, we did change to another station. I think they're 1280 on the dial.
+
+[02:09:58] Caller 19:  
+1280?
+
+[02:09:59] Art Bell:  
+Yep.
 
 [02:09:59] Caller 19:  
-Yep. Okay. One of the best investments I ever made was a Select-A-Tenna, Art.
+Okay. One of the best investments I ever made was a Select-A-Tenna, Art.
 
 [02:10:02] Art Bell:  
 Oh, tell people how well that works.

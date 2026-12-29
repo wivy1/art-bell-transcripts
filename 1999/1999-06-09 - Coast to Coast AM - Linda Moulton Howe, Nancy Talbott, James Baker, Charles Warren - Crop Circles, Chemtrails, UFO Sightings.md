@@ -53,7 +53,13 @@ That's coming from a biophysicist from research that he's done trying to reprodu
 Emitting microwave radiation.
 
 [00:08:32] Linda Moulton Howe:  
-Yes, that it is. That is the energy that seems to reproduce some of these changes, and it would make sense that if there is a sudden heating of the water, but not enough to cook the plant, and it does go down to the ground under the impact or influence of this energy, that would explain what Peter Sorensen, the photographer, calls the magical bends that have no creases, that have no cracks. Seen many of them myself. You can't believe that you're looking at plants lying flat to the ground, and there's not a crease or a crack.
+Yes, that it is. That is the energy that seems to reproduce some of these changes, and it would make sense that if there is a sudden heating of the water, but not enough to cook the plant, and it does go down to the ground under the impact or influence of this energy, that would explain what Peter Sorensen, the photographer, calls the magical bends that have no creases, that have no cracks.
+
+[00:08:59] Art Bell:  
+Right.
+
+[00:09:00] Linda Moulton Howe:  
+I've seen many of them myself. You can't believe that you're looking at plants lying flat to the ground, and there's not a crease or a crack.
 
 [00:09:08] Art Bell:  
 Well, with respect to what these are, though, Linda, this doesn't sound like a traditional UFO report. So now, can't we begin to imagine that as we have these newly discovered sprites that go up into space, and we have a lot of changing weather and weird stuff going on here on Earth, that these things, whatever the hell they are, could be manifestations of our Earth?
@@ -949,7 +955,7 @@ There are fluctuations.
 There are some theories now that say even stable suns, in a cyclic way, suddenly do this or can suddenly do this. This is what the astronomers are saying.
 
 [01:20:45] Linda Moulton Howe:  
-Right, these hiccups. But then it's an issue that our particular yellow sun, which is a G-type sun, is at least known to be more stable, and that some of the suns, like this Eta are a different type of sun, and all I think that we can say is that astronomers are trying to understand this, and that we don't know enough about our own sun to say with guarantee that it won't happen.
+Right, these hiccups. But then it's an issue that our particular yellow sun, which is a G-type sun, is at least known to be more stable, and that some of the suns, like this Eta Carinae, are a different type of sun, and all I think that we can say is that astronomers are trying to understand this, and that we don't know enough about our own sun to say with guarantee that it won't happen.
 
 [01:21:15] Art Bell:  
 That's right. They really are saying that they simply don't know enough yet to say that it wouldn't happen to us.

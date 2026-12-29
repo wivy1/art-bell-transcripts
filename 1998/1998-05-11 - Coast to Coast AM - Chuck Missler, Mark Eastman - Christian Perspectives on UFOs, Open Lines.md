@@ -1885,10 +1885,10 @@ Every bit as much mathematically sustainable.
 Indeed, everybody that writes in this area doesn't have any crypto background, and that's really what it's all about. So yes, it's very mathematical, and it's rather startling.
 
 [02:29:26] Art Bell:  
-An obvious question is why would God put codes, hard to discern codes, in the Bible?
+An obvious question is why would God put codes, hard to discern codes, in the Bible? Why?
 
-[02:29:33] Chuck Missler:  
-Why to authenticate its source? Because some of the codes that are there totally defy the ability of human engineering. In other words, they're in effect a source authentication technique. They don't convey truth that's not already there. That's not the point. The point is though, it does demonstrate its origin.
+[02:29:34] Chuck Missler:  
+To authenticate its source. Because some of the codes that are there totally defy the ability of human engineering. In other words, they're in effect a source authentication technique. They don't convey truth that's not already there. That's not the point. The point is though, it does demonstrate its origin.
 
 [02:29:54] Art Bell:  
 All right, kind of like a key, if you will,

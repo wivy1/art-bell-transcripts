@@ -842,7 +842,7 @@ It rang us into it.
 Yeah, I know.
 
 [01:23:40] Richard C. Hoagland:  
-And that to me was really interesting because it was obviously a carefully calculated political act to create guilt by association. When I raise the specter that these people were murdered, you have a very broad and inquiring and expanding audience, Art.
+And that to me was really interesting because it was obviously a carefully calculated political act to create guilt by association. When I raise the specter that these people were murdered, it's because you have a very broad and inquiring and expanding audience, Art.
 
 [01:24:06] Art Bell:  
 Yes,
@@ -1721,7 +1721,7 @@ Remember, Oppenheimer himself, when he built the damn thing, when he saw it go o
 Yes,
 
 [02:20:41] Richard C. Hoagland:  
-Of course. Imagine the power to destroy a world in the hands of someone like Curtis LeMay. And it's if Tom Van Flandern is pursued to his logical conclusion, then the fact that in the nucleus of Hale Bomb there is not one object tonight spinning, but apparently several objects orbiting each other. We'll get to how we have inferred that in a few minutes. That is telling us that a the comets are in fact the reining back fragments of this former shattered world. I have become death, the destroyer of worlds, and the destruction of that world by the mindset that fueled the Cold War at its height, only with bigger toys and playthings that could destroy whole planets. That has irrevocably changed solar system history for the worse the last several million years.
+Of course. Imagine the power to destroy a world in the hands of someone like Curtis LeMay. And it's if Tom Van Flandern is pursued to his logical conclusion, then the fact that in the nucleus of Hale-Bopp there is not one object tonight spinning, but apparently several objects orbiting each other. We'll get to how we have inferred that in a few minutes. That is telling us that a the comets are in fact the reining back fragments of this former shattered world. I have become death, the destroyer of worlds, and the destruction of that world by the mindset that fueled the Cold War at its height, only with bigger toys and playthings that could destroy whole planets. That has irrevocably changed solar system history for the worse the last several million years.
 
 [02:21:38] Art Bell:  
 I would like to argue with you a little bit on your statement of insanity of General LeMay. I served under him. You those were different times. I mean, it was his job to consider what would happen or what might happen if we were attacked and how we would respond. And I, you know, nuclear war, of course, is in itself insane. But I'm not sure General LeMay was actually insane. It was his job to consider the unthinkable.

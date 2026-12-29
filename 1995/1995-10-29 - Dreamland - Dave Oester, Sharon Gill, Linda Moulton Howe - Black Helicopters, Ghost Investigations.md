@@ -219,13 +219,10 @@ I mean, how do you know your house is haunted?
 The first night we were there, we were unloading the van and moving boxes into the house, and we'd moved in a shortwave radio and placed it on top of a file cabinet in the den. The radio wasn't plugged in and there was no batteries in it. Later that evening, we got ready to retire. It was close to midnight, and all of a sudden we started hearing music coming from the den. A “Waltzing Matilda.” Huh. And it played like, like 12, 13 times, and we went in. It was coming from the shortwave radio, but it was still unplugged, and there's no batteries in it.
 
 [00:18:09] Art Bell:  
-Bad sign. We're
+Bad sign. Waltzing-
 
 [00:18:12] Sharon Gill:  
-Just
-
-[00:18:13] Sharon Gill:  
-The beginning.
+That was just the beginning.
 
 [00:18:13] Art Bell:  
 Waltzing Matilda, huh?

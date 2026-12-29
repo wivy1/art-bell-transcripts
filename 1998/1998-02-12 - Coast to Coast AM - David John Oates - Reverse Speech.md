@@ -743,7 +743,13 @@ And backwards he says, now friends, you're my friends. Our friends in Laffritz. 
 Now, wow, very clear. But what does it mean?
 
 [00:45:05] David John Oates:  
-Oh, I think he's just addressing the audience. It's a nice reversal to warm everyone up. He's addressing the families of these two people: Walter Capps, Sonny Bono, and you're my friends now. And Congress, you're my friends. He's right in the middle of this sex scandal, remember? And he's I think he's just trying to create rapport and empathy as he begins. And you know, it's when I've done this, we'll look at a couple of reversals on the Sonny Bono funeral too. All right, really interesting reversals on that one. Cher was in genuine grief, of course. Okay, now this reversal here I'm about to play you is a total about shift from "Now friends, you're my friends." This is a very concerning reversal. He gets into the metaphoric stuff just a touch, but I apologize up front, but I think it's very significant.
+Oh, I think he's just addressing the audience. It's a nice reversal to warm everyone up. He's addressing the families of these two people: Walter Capps, Sonny Bono, and you're my friends now.
+
+[00:45:21] Art Bell:  
+Sure.
+
+[00:45:21] David John Oates:  
+And Congress, you're my friends. He's right in the middle of this sex scandal, remember? And he's I think he's just trying to create rapport and empathy as he begins. And you know, it's when I've done this, we'll look at a couple of reversals on the Sonny Bono funeral too. All right, really interesting reversals on that one. Cher was in genuine grief, of course. Okay, now this reversal here I'm about to play you is a total about shift from "Now friends, you're my friends." This is a very concerning reversal. He gets into the metaphoric stuff just a touch, but I apologize up front, but I think it's very significant.
 
 [00:46:03] Art Bell:  
 All right, folks, metaphors are harder to understand.

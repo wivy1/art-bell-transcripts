@@ -1252,10 +1252,10 @@ You give them. You can't give them away. Of course not. I mean, you are giving t
 I'll just tell them you're my agent.
 
 [02:07:18] Art Bell:  
-Don't you do that? Don't you do that? Don't you do that. But there is going to be a lot of that, and it will
+Don't you do that? Don't you do that? Don't you do that. But there is going to be a lot of that, and-
 
 [02:07:26] Robert Ghost Wolf:  
-Not be disclosed.
+It will not be disclosed.
 
 [02:07:28] Art Bell:  
 However, will you? Are you willing to talk to other media? I mean, other talk shows.
@@ -2029,7 +2029,13 @@ I can see some of the patterns are very reminiscent of the effigy mound structur
 Well, they're really quite remarkable petroglyphs because they verify a lot of prophecies. And these particular petroglyphs, in my interpretation thus far, I haven't had a lot of time. But in my interpretation thus far, everything that I look when you look at some of these places, especially this place, you have to look at all of them to get the story.
 
 [03:01:30] Art Bell:  
-There will be a great deal of interpretation, I'm sure, done over the next few days and weeks by the audience. The stories of the flood are incredible. There, sure. West of the Rockies, you're on the air with Robert Ghost Wolf. Hello.
+There will be a great deal of interpretation, I'm sure, done over the next few days and weeks by the audience, who's going to-
+
+[03:01:37] Robert Ghost Wolf:  
+And the stories of the flood are incredible there.
+
+[03:01:39] Art Bell:  
+Sure. West of the Rockies, you're on the air with Robert Ghost Wolf. Hello.
 
 [03:01:43] Caller 23:  
 Good evening, Art. Good evening, Robert.

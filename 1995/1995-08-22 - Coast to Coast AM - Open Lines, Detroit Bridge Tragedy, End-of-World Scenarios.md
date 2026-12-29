@@ -1200,7 +1200,13 @@ Think I think it's an observation, but I think the clarity there because I think
 If it did turn into a Mad Max kind of world, Charlie, what would you do?
 
 [01:33:46] Caller 15 (Charlie):  
-What would I do? I don't know. It depends on it. I certainly - let's put it this way: if it came down either protecting civilization or protecting myself, I'm going to protect myself, and you'll have a lot of people call. You know, if there's a some type of imminent danger, you'll have people calling in saying how civilized they'd be. Let me tell you something.
+What would I do?
+
+[01:33:47] Art Bell:  
+Mm-hmm.
+
+[01:33:48] Caller 15 (Charlie):  
+I don't know. It depends on it. I certainly - let's put it this way: if it came down either protecting civilization or protecting myself, I'm going to protect myself, and you'll have a lot of people call. You know, if there's a some type of imminent danger, you'll have people calling in saying how civilized they'd be. Let me tell you something.
 
 [01:34:08] Art Bell:  
 Would you use that service revolver? I mean, you're always calling for gun control, and I - you tell me you carry a gun, right?
@@ -3023,7 +3029,13 @@ You did have a caller on who was you guys were talking about infants dying befor
 I recall, yes, yes.
 
 [03:05:25] Caller 41 (Aaron):  
-Saint Augustine, very famous Christian philosopher, the early Middle Ages. He was very adamant and explicit that any infant that in fact perished before baptism was condemned and consigned to eternal.
+Saint Augustine, very famous Christian philosopher, the early Middle Ages.
+
+[03:05:30] Art Bell:  
+Mm-hmm.
+
+[03:05:32] Caller 41 (Aaron):  
+He was very adamant and explicit that any infant that in fact perished before baptism was condemned and consigned to eternal.
 
 [03:05:40] Art Bell:  
 Yes, yes, I know.

@@ -695,7 +695,13 @@ Heat after death. I do like that.
 Called heat after death.
 
 [01:23:07] Art Bell:  
-Gentlemen, hold on. Richard, this one's for you. Okay. Okay. It's only fifty. I'm Art Bell. This is Coast to Coast AM. Good morning.
+Gentlemen, hold on. Richard, this one's for you. Okay?
+
+[01:23:11] Richard C. Hoagland:  
+Okay.
+
+[01:23:11] Art Bell:  
+It's only fifty. I'm Art Bell. This is Coast to Coast AM. Good morning.
 
 [01:23:54] Ross Mitchell (recording):  
 Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
@@ -890,7 +896,13 @@ Well, not hard. I think you should say not viable yet, but you should not say no
 Well, not viable now.
 
 [01:38:16] Eugene Mallove:  
-That's correct. Okay, so it's not viable now. That's important.
+That's correct.
+
+[01:38:17] Art Bell:  
+Okay, so it's not viable now. That's important.
+
+[01:38:19] Eugene Mallove:  
+Right.
 
 [01:38:20] Richard C. Hoagland:  
 Well, but there are a lot of inventions that are not viable now, but money still flows because someone says there'll be a viable someday, and I want to be on the winning team. I want to make money.

@@ -113,10 +113,10 @@ Them satellites? Well, you don't get. First of all, moon bounce is bouncing a si
 Well, like if you're doing it with the moon, like what is the moon but a satellite?
 
 [00:21:24] Art Bell:  
-Ah, it is a satellite of the earth. Yes. Well, it's pretty big though.
+Ah, it is a satellite of the earth. Yes. Well, it's pretty big though. Now-
 
 [00:21:29] Caller 3:  
-Now, I'm just being facetious.
+I'm just being facetious.
 
 [00:21:31] Art Bell:  
 No, not entirely. See, you know not what you say. It is possible.

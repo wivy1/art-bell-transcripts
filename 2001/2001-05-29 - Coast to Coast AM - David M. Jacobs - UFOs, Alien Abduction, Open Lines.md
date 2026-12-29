@@ -1043,7 +1043,7 @@ Yeah, for about six years. I mean, I'm 47 now. I'm still I still remember this t
 You mean Doctor Leir?
 
 [01:45:14] Caller 2 (George):  
-Yeah, and he thought that I was I could be another death because I was telling him, you know, I could. I always seem like I'm always being watched or something. Or you know, I go out there, you know, the streetlights are always going off and stuff. And I kept seeing like those little off to the side of spears, you know. And I have seen a big spear to come down, you know, close to the house here.
+Yeah, and he thought that I was I could be another death because I was telling him, you know, I could. I always seem like I'm always being watched or something. Or you know, I go out there, you know, the streetlights are always going off and stuff. And I kept seeing like those little off to the side of spears, you know. And I have seen a big spirit come down, you know, close to the house here.
 
 [01:45:37] Art Bell:  
 What you call a spirit? All right, you know that that's interesting, Doctor.
@@ -1892,7 +1892,7 @@ Very subdued lighting, then.
 Right, it's really dim. It's an eerie kind of dim light.
 
 [02:34:37] Art Bell:  
-Uh-huh. And you were on
+Uh-huh. And you were on a-
 
 [02:34:37] Caller 11 (Tom):  
 Their eyes are so acute that that they're so black, so you know they collect the light. See what I'm saying?

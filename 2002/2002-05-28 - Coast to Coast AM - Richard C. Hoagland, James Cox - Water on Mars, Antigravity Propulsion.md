@@ -953,10 +953,10 @@ And you put on a small scale.
 A bath scale, just a regular bath scale.
 
 [00:46:50] Art Bell:  
-Right. And the
+Right.
 
 [00:46:50] James Cox:  
-Weight went down 70 pounds.
+And the weight went down 70 pounds.
 
 [00:46:53] Art Bell:  
 Wow.
@@ -1142,10 +1142,22 @@ Oh, that's an interesting question. Whether I would have to be licensed to fly t
 Well, I had some really interesting audio recently of a man named Larry Walters, who in real life went up in a lawn chair using balloons, James, and got up into the air traffic control patterns of LAX. It was an amazing story, and of course, he kind of got his wrist slapped. He didn't really get in all that much trouble. So you probably do it once, maybe, and probably get your wrist slapped. But after that, I'm not sure what the legalities would be. Have you thought about that?
 
 [00:58:50] James Cox:  
-Yes, I think it would be very similar to the ultralights. If it weighs less than 250 pounds, the FAA considers it to be an experimental aircraft, and so therefore you just gotta. The rules are you can't fly into congested areas. You can't fly at night. So I think I would have to certainly submit it to the FAA to get some kind of approval or ruling on it, they have to stick a propeller on there somewhere.
+Yes, I think it would be very similar to the ultralights. If it weighs less than 250 pounds, the FAA considers it to be an experimental aircraft, and so therefore you just gotta. The rules are you can't fly into congested areas. You can't fly at night. So I think I would have to certainly submit it to the FAA to get some kind of approval or ruling on it.
+
+[00:59:21] Art Bell:  
+Would you-
+
+[00:59:21] James Cox:  
+I may have to stick a propeller on there somewhere.
 
 [00:59:23] Art Bell:  
-You mean so they can understand? Yeah, it's just going to blow them away, that's for sure. Would you, before seeking a general approval though, probably try it yourself?
+You mean so they can understand it?
+
+[00:59:25] James Cox:  
+Yeah, it's just going to blow them away, that's for sure.
+
+[00:59:29] Art Bell:  
+Would you, before seeking a general approval though, probably try it yourself?
 
 [00:59:35] James Cox:  
 Absolutely, or if I can get you to do it.
@@ -1778,7 +1790,13 @@ And Dean was a student of Tesla. He admired very much Tesla's work, and his osci
 Here's a couple more questions for you. Again, I'm going back to the operation of this unit. If you get this unit operational, it seems to me that ah, its very nature is going to mean that you could leave if you wanted to with this. If it works, you could very easily and slowly leave the atmosphere. I mean, you could just keep going up.
 
 [01:29:03] James Cox:  
-Right now, as long as there's the gravity. Now, what I maintain,
+Right.
+
+[01:29:04] Art Bell:  
+Now-
+
+[01:29:06] James Cox:  
+As long as there's the gravity. Now, what I maintain is what I discovered-
 
 [01:29:08] Art Bell:  
 Yeah, that's what I was going to ask. As we get higher and higher, and as we begin to leave the gravitational field of the Earth,
@@ -2525,16 +2543,22 @@ You vector it off from the vertical, and it will produce a lateral horizontal th
 Right. Okay. So, so obviously, when it's refined more, then will work more like similar to like a Harrier jump jet,
 
 [02:03:48] James Cox:  
-Pretty much, but with a much, much better performance. Wow! The thing that produces the 50 pounds of lift per horsepower.
+Pretty much, but with a much, much better performance.
+
+[02:03:51] Caller 1 (Ross):  
+Wow!
+
+[02:03:52] James Cox:  
+The thing produces the 50 pounds of lift per horsepower.
 
 [02:03:56] Caller 1 (Ross):  
 Oh, that's incredible!
 
 [02:03:57] Art Bell:  
-It is incredible. The whole thing is incredible.
+It is incredible. The whole thing is incredible, and-
 
 [02:03:59] James Cox:  
-And no, how much a helicopter produces? It takes 10 pounds, about 10 pounds per horsepower for a helicopter. So this thing is about 500% increased performance over a helicopter.
+Know how much a helicopter produces? It takes 10 pounds, about 10 pounds per horsepower for a helicopter. So this thing is about 500% increased performance over a helicopter.
 
 [02:04:14] Art Bell:  
 Over a helicopter, okay. That gives people some idea of what you're inferring now to the backpack if it were working today.
@@ -2801,7 +2825,13 @@ Month ago, and he had a wonderful idea. He says every city ought to have an incu
 Yes, he is.
 
 [02:13:58] James Cox:  
-Maybe he can push this incubator concept where someplace where I can go and get help, because certainly the economy needs new technology. We can transform the transportation industry. Just we need this desperately. That's what we did in the to information technology revolution in the last 10 years, the internet, the computer. It's time we do the same thing with the transportation industry.
+Maybe he can push this incubator concept where someplace where I can go and get help, because certainly the economy needs new technology. We can transform the transportation industry. Just as we saw-
+
+[02:14:11] Art Bell:  
+Oh, we need this desperately. I mean-
+
+[02:14:13] James Cox:  
+Just what we did in the, to the information technology revolution in the last 10 years, the internet, the computer. It's time we do the same thing with the transportation industry.
 
 [02:14:25] Art Bell:  
 I think everybody would agree with that. I mean, this is a manner of personal transportation that I personally have dreamed of. I mean, just dreamed and dreamed and dreamed of it.
@@ -2861,7 +2891,7 @@ Yes, but I'm looking for more information on it. I've gone to his website, and I
 All right. So, in other words, James, he's been to your website, but he's complaining that there aren't enough link references for backup information for what you're saying tonight. Where would you recommend?
 
 [02:19:12] James Cox:  
-Well, for the last year, I've been struggling to get a whole new website up, and I've had some partial success. The person who was helping me is a retired engineer from General Electric, a software engineer, and he has diabetes, and unfortunately, trouble getting all the work done for me, but I do promise to have a website out that's going to have a lot of information on it.
+Well, for the last year, I've been struggling to get a whole new website up, and I've had some partial success. The person who was helping me is a retired engineer from General Electric, a software engineer, and he has diabetes, and unfortunately, he's had trouble getting all the work done for me, but I do promise to have a website out that's going to have a lot of information on it.
 
 [02:19:39] Art Bell:  
 There you go, spectacular website.
@@ -3227,7 +3257,7 @@ The a lot of the contestants the X Prize, there's 20 of them. If you go to their
 That'd be a good guest.
 
 [02:33:09] James Cox:  
-Is, they're mostly rocket plane type concepts, and I heard that there was some secret requirement that they would not allow anti-gravity technology to participate.
+Is, they're mostly rocket plane type concepts, and I heard that there was some secret requirement that they would not allow anti-gravity technology to participate in the X Prize.
 
 [02:33:22] Art Bell:  
 Okay, James. Listen, we're short on time. There's something I want you to do right now.

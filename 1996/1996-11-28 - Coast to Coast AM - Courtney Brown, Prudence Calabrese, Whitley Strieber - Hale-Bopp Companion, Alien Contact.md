@@ -851,7 +851,7 @@ All right, are there any observed anomalies with Hale-Bopp itself? If you disreg
 Now that's a good question because that's a question that's difficult to answer. Now every comet has its own personality, really, and it's in its own little strange quirks in behavior. And Hale-Bopp has certainly had had plenty of those. People have observed different chunks coming off the nucleus. People have observed the corona shrinking and then growing. Back in areas before the sun would have been working on it, so so there's been some strange anomalies there. There have been some reported anomalies as far as the path of Hale-Bopp, which seems to indicate that there it could be under the gravitational influence of some larger object at certain times. But these are this this all this evidence is is still pretty slim with what's been released.
 
 [01:16:56] Art Bell:  
-Did Hale-Bopp have a corona before it should have? Now comets, I'm not an astronomer, but my understanding is, coronas come from pieces of the comet, literally boiling off as they near the sun. Isn't that?
+Did Hale-Bopp have a corona before it should have? Now comets, I'm not an astronomer, but my understanding is, coronas come from pieces of the comet, literally boiling off as they near the sun. Isn't that generally correct?
 
 [01:17:13] Prudence Calabrese:  
 That's exactly correct. And the corona was very bright with Hale-Bopp, months before one would expect it to be. So

@@ -452,7 +452,13 @@ North Pole and the South Pole.
 And the South Pole, but most worrisome to me is the North Pole at the moment, though the South is also worrisome. But boy, you look at the North over 40 years, which is about how long we've been able to take those kind of photographs. It seems like about, I don't know, what would you say, 40, 50% of the ice is gone.
 
 [00:43:18] Charles Proser:  
-Yeah, yeah, and they're looking to during the high point of the summer all of it being gone, and that's very scary because they had another graphic which was the area up around the North Pole of permafrost, and the permafrost is melting because of the heat in the Arctic Ocean. Will melt the permafrost next to it in Siberia and so forth. When the permafrost melts, there's a lot of methane that's sequestered in the permafrost, and that is released into the atmosphere. So it's a positive feedback loop that accelerates things.
+Yeah, yeah, and they're looking to during the high point of the summer all of it being gone, and that's very scary because they had another graphic which was the area up around the North Pole of permafrost, and the permafrost is melting because of the heat in the Arctic Ocean. Will melt the permafrost next to it in Siberia and so forth. When the permafrost melts, there's a lot of methane that's sequestered in the permafrost,
+
+[00:43:47] Art Bell:  
+That's correct.
+
+[00:43:47] Charles Proser:  
+and that is released into the atmosphere. So it's a positive feedback loop that accelerates things.
 
 [00:43:54] Art Bell:  
 And actually, I've heard that methane, in terms of environmental damage, is significantly worse than that which we emit from fossil fuels.
@@ -704,7 +710,19 @@ Yes. Yeah.
 Okay. Helium-3 is available in what kind of quantity on the moon?
 
 [01:04:33] Charles Proser:  
-Well, let me first tell you about why it's at the moon. It comes from the sun, and helium-3 - the waves, the flux of it-is blocked by either magnetosphere or an atmosphere. Now, the first two planets, Mercury and Venus, one has a magnetosphere, the other has an atmosphere. On Earth, we have both because we have an iron core and we have an atmosphere. So, none of it got through the magnetosphere or the atmosphere. That's why we don't have any on Earth.
+Well, let me first tell you about why it's at the moon. It comes from the sun, and helium-3 - the waves, the flux of it-is blocked by either magnetosphere or an atmosphere. Now, the first two planets, Mercury and Venus, one has a magnetosphere, the other has an atmosphere. On Earth, we have both
+
+[01:04:52] Art Bell:  
+Right.
+
+[01:04:52] Charles Proser:  
+because we have an iron core and we have an atmosphere.
+
+[01:04:55] Art Bell:  
+Right.
+
+[01:04:55] Charles Proser:  
+So, none of it got through the magnetosphere or the atmosphere. That's why we don't have any on Earth.
 
 [01:05:02] Art Bell:  
 That's why it's not here. Okay.
@@ -1631,7 +1649,13 @@ This west of the Rockies.
 That's you, all right.
 
 [02:07:09] Caller 11:  
-That's me. Hey, dear Art and Chip. God bless you both. I'm calling from on the mighty KOH.
+That's me.
+
+[02:07:10] Art Bell:  
+Yes.
+
+[02:07:10] Caller 11:  
+Hey, dear Art and Chip. God bless you both. I'm calling from on the mighty KOH.
 
 [02:07:17] Art Bell:  
 Reno, yes.

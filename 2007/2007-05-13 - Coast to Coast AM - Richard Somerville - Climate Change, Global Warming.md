@@ -55,7 +55,13 @@ Well, I saw a picture of what appeared to be a large winged creature. That's abo
 Yeah, these kids were in this helicopter looks like, and then this object was near the building, and then it came toward their helicopter, and then.
 
 [00:21:27] Art Bell:  
-Oh yeah, I've seen that video. That's a very old video, though. That's been around a long time. Very startling video. Oh yeah, I know what you're talking about. Sure.
+Oh yeah, I've seen that video. That's a very old video, though. That's been around a long time. Very startling video.
+
+[00:21:34] Caller 2:  
+Mm-hmm.
+
+[00:21:35] Art Bell:  
+Oh yeah, I know what you're talking about. Sure.
 
 [00:21:37] Caller 2:  
 Oh yeah, that's-

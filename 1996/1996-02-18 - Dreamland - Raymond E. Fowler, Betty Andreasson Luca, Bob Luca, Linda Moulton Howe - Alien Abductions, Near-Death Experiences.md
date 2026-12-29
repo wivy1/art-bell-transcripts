@@ -715,7 +715,13 @@ Right?
 It is that they feel that the reason or the motivation for the abductions and possibly the mutilations and the seemingly genetic experimentation that's going on. I mean, we're always looking for motivation here and why. Right. Is that the Earth is slowly deteriorating? That these beings, whoever they are, are from another dimension as opposed to another planet, physical planet. They're from another dimension, and that our fate and our Earth now in great trouble is symbiotically related to theirs. And certainly, if that's true, it would go to the motivation for all the medical experiments for trying to understand what's going on with the animals and the human beings that are now on Earth and what we are doing to ourselves.
 
 [01:17:26] Linda Moulton Howe:  
-Right. In my first book, An Alien Harvest, I suggested based on abduction cases that involved animal mutilation and humans being taken someplace anyway by beings that were trying to explain what they were doing, that it appeared to be coming down to a survival issue. And since then, there have been many more cases implying that that is what the crux of the problem is: someone's survival out there. And there is a new book out called Cosmic Voyage by Courtney Brown, he is a professor of political science at Emory University in Atlanta, and it is a remarkable book. Somewhere in the future, you and I, in some combination, or we should interview him. His book is based on using the discipline of remote viewing, and the text basically is a discovery that who is involved with our planet are time travelers from the future who have a major survival problem.
+Right. In my first book, An Alien Harvest, I suggested based on abduction cases that involved animal mutilation and humans being taken someplace anyway by beings that were trying to explain what they were doing, that it appeared to be coming down to a survival issue. And since then, there have been many more cases implying that that is what the crux of the problem is: someone's survival out there. And there is a new book out called Cosmic Voyage by Courtney Brown, he is a professor of political science at Emory University in Atlanta, and it is a remarkable book. Somewhere in the future, you and I, in some combination, or we should interview him.
+
+[01:18:14] Art Bell:  
+All right.
+
+[01:18:15] Linda Moulton Howe:  
+His book is based on using the discipline of remote viewing, and the text basically is a discovery that who is involved with our planet are time travelers from the future who have a major survival problem.
 
 [01:18:33] Art Bell:  
 Yes.

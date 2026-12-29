@@ -1726,7 +1726,13 @@ You never know.
 I understand your predicament and everyone else's in this earth, because our gene pool has been polluted for 2.2 billion years.
 
 [02:29:40] Art Bell:  
-But see, here's the problem that I have, and I'm not saying you're not the Antichrist. You may well be. But one night, not long ago, I opened the line, the Antichrist line, and I had a full night, a whole show, full of people claiming to be the Antichrist.
+But see here, sir, here's the problem that I have, and I'm not saying you're not the Antichrist. You may well be.
+
+[02:29:45] Caller 10:  
+Right.
+
+[02:29:47] Art Bell:  
+But one night, not long ago, I opened the line, the Antichrist line, and I had a full night, a whole show, full of people claiming to be the Antichrist.
 
 [02:29:59] Caller 10:  
 I understand that.

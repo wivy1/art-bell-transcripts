@@ -176,7 +176,13 @@ But the truth is, it works. Now I'm not claiming that I have personally done it 
 Oh, definitely. You can go anywhere. You can focus your consciousness on, and that's a task in itself because you have to stay focused. There's so much going on, and not everybody's going to be at that super conscious level to be able to do that. Some people are going to be in various lower levels, like dream states, semi-conscious states, semi-lucid states. So if you can focus your consciousness, and you can go there. Most people think that you can focus on the same things that you would experience that you want to do in everyday life, like you want to go to the Bahamas or something like that. But that's not how it works because when you get into that other state, which almost is like a hypnotic super conscious state, you're only going to be able to focus on what's passionate to you.
 
 [00:17:50] Art Bell:  
-Can we go back to walls for just a moment? Preston said something that I would like you to deal with, and I thought it was just kind of cool. He said that depending on what you're walking through, you can feel a little something as you go through. The more dense an object is, not hard to walk through any wall, but the more dense an object, you feel a little something as you go through that density. Is that true?
+Can we go back to walls for just a moment?
+
+[00:17:54] Albert Taylor:  
+Okay.
+
+[00:17:54] Art Bell:  
+Preston said something that I would like you to deal with, and I thought it was just kind of cool. He said that depending on what you're walking through, you can feel a little something as you go through. The more dense an object is, not hard to walk through any wall, but the more dense an object, you feel a little something as you go through that density. Is that true?
 
 [00:18:20] Albert Taylor:  
 Oh, that you know, it's I've been doing this for a while now, and you know, I've heard a lot of people share their experiences, and I can always tell when someone really knows what it feels like by details that you don't hear about, and that's one of them. I talk I've talked about it periodically, but I don't talk about it that much.
@@ -203,7 +209,13 @@ And that's something that only you can overcome. Unfortunately, I wish I could. 
 Yeah, I know.
 
 [00:20:48] Albert Taylor:  
-And but the thing about it, stepping through, is and that's a hard thing. It's I'm not going to say it's easy at all because there's fear of the unknown. We've been nature has inbred that. I mean, instilled that upon us to survive. So, fear of the unknown is a huge factor. Well, of course, Hollywood stories is a huge factor, and all the scary things we hear about that. Religious beliefs is a huge factor. So, all those things are, and I said, like I said earlier, our senses are heightened. So, if you're going to go through a fearful emotion, it's going to almost feel like tenfold, and it's going to be so intense, you're going to think it's real.
+And but the thing about it, stepping through, is and that's a hard thing. It's I'm not going to say it's easy at all because there's fear of the unknown. We've been nature has inbred that. I mean, instilled that upon us to survive. So, fear of the unknown is a huge factor. Well, of course, Hollywood stories is a huge factor, and all the scary things we hear about that. Religious beliefs is a huge factor. So, all those things are, and I said, like I said earlier, our senses are heightened. So, if you're going to go through a fearful emotion, it's going to almost feel like tenfold,
+
+[00:21:27] Art Bell:  
+Okay.
+
+[00:21:28] Albert Taylor:  
+and it's going to be so intense, you're going to think it's real.
 
 [00:21:30] Art Bell:  
 All right. Well, here's a question for you. Here's a question for you. You're able to walk through solid objects.
@@ -585,7 +597,13 @@ Okay. And then there's one more step I'll take, and that is this: Can you be abs
 Mm-hmm.
 
 [00:56:14] Art Bell:  
-And they don't, as far as I know. How many people every year in the world die in their sleep? Answer: Many, many, many. How can you be sure that some of those people of the many, many, many didn't die when something went wrong when they were out of the body?
+And they don't, as far as I know. How many people every year in the world die in their sleep? Answer: Many, many, many.
+
+[00:56:25] Albert Taylor:  
+Mm-hmm.
+
+[00:56:25] Art Bell:  
+How can you be sure that some of those people of the many, many, many didn't die when something went wrong when they were out of the body?
 
 [00:56:36] Albert Taylor:  
 Okay, I don't think you can cause it to happen. I don't think you have that much power because there's a bigger story going on. There's a lot more that you are a part of, and that you are important to. To and part of that importance is your interaction and day-to-day life and how you affect people. So you can't interrupt that process just by doing something and remembering something that you normally do subconsciously anyway, so you don't have to worry about that. But the experience is the same. If you're if you a person is passing, the probability of them having similar disconnection experiences is going to be high like yours. Let me give you an example. My cousin Robert passed away years and years ago, and one of the things that happens in our family is we all have night paralysis issues. A lot of my family are very they're very superstitious, so they refer to it as witch rides or the witches are coming to ride you at night because you did something bad or they're trying to steal your soul. So that's kind of a southern kind of superstition that my family has lived with for a long time. Robert, he also had out-of-body experiences, but didn't know that's what they were.
@@ -1042,7 +1060,19 @@ I'm in the top of the South Island.
 Okay.
 
 [01:33:56] Caller 2 (Harmony):  
-I've had quite a few out-of-body phenomenon in the last couple of decades, and or even more longer than that. But I had one that was particularly profound, and I thought I might share it with you. Was we were actually talking about astral projection, and my friend said, "Hey, said well, if you want to astral project, first thing you do is connect your consciousness to something that you perceive to be outside of yourself." So I was walking through the woods. This is up in Bellingham, Washington, years ago, and I thought, "Oh, I'm going to try this." And it's a beautiful day, and I see a tree, and it's about oh 20 or 30 yards away from me.
+I've had quite a few out-of-body phenomenon in the last couple of decades, and or even more longer than that. But I had one that was particularly profound, and I thought I might share it with you. Was we were actually talking about astral projection, and my friend said, "Hey, said well, if you want to astral project, first thing you do is connect your consciousness to something that you perceive to be outside of yourself."
+
+[01:34:23] Art Bell:  
+Mm-hmm.
+
+[01:34:25] Caller 2 (Harmony):  
+So
+
+[01:34:25] Albert Taylor:  
+Mm-hmm.
+
+[01:34:25] Caller 2 (Harmony):  
+I was walking through the woods. This is up in Bellingham, Washington, years ago, and I thought, "Oh, I'm going to try this." And it's a beautiful day, and I see a tree, and it's about oh 20 or 30 yards away from me.
 
 [01:34:37] Art Bell:  
 Yes.
@@ -1351,7 +1381,13 @@ Yes, yes. If you could address that a little bit.
 Okay, and violence has been done to you out of body. Is that right?
 
 [02:05:35] Caller 8 (Mike):  
-Oh my goodness, I grew up with it. You know what I mean? Like he was talking about passion. I mean, you know, all your friends are like that. That's what you know. So I grew up.
+Oh my goodness.
+
+[02:05:38] Art Bell:  
+Beat up.
+
+[02:05:38] Caller 8 (Mike):  
+I grew up with it. You know what I mean? Like he was talking about passion. I mean, you know, all your friends are like that. That's what you know. So I grew up.
 
 [02:05:51] Art Bell:  
 Yeah, I guess. All right, let's talk about that. Thank you very much. We're short on time, but Dr. Taylor, violence in an OBE.

@@ -1751,10 +1751,10 @@ And I'm seeing now. I don't know very much about missiles, but something along t
 You mean to say wings or fins?
 
 [02:04:12] Caller 28 (Paul):  
-I mean something that appears to be wings up toward the, away from the end of the where the flare is. I'd say about midway into the, almost midway into the cylinder, and then in there appears to be quite possibly I can see. It looks like one, at least one fin, which is at a different angle from the other ones, from the wings. It appears. Oh, you're
+I mean something that appears to be wings up toward the, away from the end of the where the flare is. I'd say about midway into the, almost midway into the cylinder, and then in there appears to be quite possibly I can see. It looks like one, at least one fin, which is at a different angle from the other ones, from the wings. It appears-
 
-[02:04:37] Art Bell:  
-Seeing more in it than I did.
+[02:04:36] Art Bell:  
+Oh, you're seeing more in it than I did.
 
 [02:04:39] Caller 28 (Paul):  
 Well, I've really been playing with this thing ever since you came on the air.
@@ -2406,13 +2406,13 @@ When did you get to be the law and order party? Oh, you?
 We've always been law and order party. We believe in taking guns from criminals. You guys don't.
 
 [02:39:59] Art Bell:  
-Or you? No,
+Or you, you-
 
-[02:40:00] Caller 38 (Charlie):  
-wait a minute.
+[02:39:59] Caller 38 (Charlie):  
+We believe in educating-
 
 [02:40:00] Art Bell:  
-Now you believe in taking guns from everybody.
+No, wait a minute now. You, you believe in taking guns from everybody.
 
 [02:40:02] Caller 38 (Charlie):  
 No, we believe in taking guns from criminals. The only thing that shows you guys a selfishness too. Now

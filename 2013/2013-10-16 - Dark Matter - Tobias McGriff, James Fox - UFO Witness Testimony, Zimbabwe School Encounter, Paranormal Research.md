@@ -1762,10 +1762,16 @@ You are. I'm no monkey in this girl.
 This tells us what happened in Austell.
 
 [03:26:26] Caller 19 (Margie):  
-But if it separates us in a small percentile, we have supposedly lower than body temperature. We have lower.
+But if it separates us in a small percentile, we have supposedly lower than body temperature. We have lower than normal.
 
 [03:26:36] Art Bell:  
-Okay, fine. So three monkeys. It's three monkeys and a negative lady. Tell Bob I said hi. Well, you listen. We're out of time, guys. I don't know how to thank you, Tobias McGriff, who said we'd have a hell of a night. You were sure right, Tobias. The website is?
+Okay, fine. So three monkeys.
+
+[03:26:37] Caller 19 (Margie):  
+All the blue bloods are negative.
+
+[03:26:39] Art Bell:  
+It's three monkeys and a negative lady. Tell Bob I said hi. Well, you listen. We're out of time, guys. I don't know how to thank you, Tobias McGriff, who said we'd have a hell of a night. You were sure right, Tobias. The website is?
 
 [03:26:58] Tobias McGriff:  
 `artbellgoodstuff.com`, and if I can just say that the Leary movie will be out in 2014, so guys, keep an eye out for that. That's all I want to plug.

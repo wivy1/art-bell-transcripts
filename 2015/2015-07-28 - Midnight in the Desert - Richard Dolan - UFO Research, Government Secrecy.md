@@ -316,10 +316,16 @@ And I took about a week to decide, and after a long conversation with Don Schmit
 Well, here's what happened. So it gets revealed on May 5th, big auditorium in Mexico City, webcam, and the I think three or four days later, a group of independent researchers looking at it said, we've deciphered the fuzzy placard in front of this thing, which no one was able to read, and it says definitively that this is a two-year-old child mummy, and I mean that absolutely settled it. So that's it. That's really the Roswell slide thing. Now the other aspect of it, I guess I would say, is that this turned into, in my opinion, it turned into like this UFO Armageddon in the minds of some people, which I don't really think it was. It was a mistake. Don and Tom, in particular, yes, they got really behind this, and they absolutely believed that this was an alien body, and they explicitly connected it to Roswell.
 
 [00:52:25] Art Bell:  
-All right, I'm sorry to do this.
+All right, I'm sorry to do this to you guys.
 
 [00:52:28] Richard Dolan:  
-Yes, it was a mistake, but I think that's really what it is, and life goes on.
+Yes, it was a mistake,
+
+[00:52:29] Art Bell:  
+Yeah.
+
+[00:52:29] Richard Dolan:  
+but I think that's really what it is, and life goes on.
 
 [00:52:31] Art Bell:  
 All right, and indeed life goes on. And I might add, it costs some people a lot of money. That's for sure. Roswell slides. Okay, Richard Dolan is my guest. We're talking UFOs. We'll be right back.
@@ -424,10 +430,16 @@ Yes, sir.
 And this kind of thing continues to go on to this day. And again, these are more of the Snowden revelations, and not just Edward Snowden, but a lot of this other information has come out. So, in groups, I think are infiltrated, and I think that does include the UFO community. So, the question we really want to be asking is, who are the spooks in the UFO field? Because maybe that's where what we should be asking. And there's constant rumors and speculation that people have about various individuals. But I think so. That's one way that the community can be guided.
 
 [01:06:42] Art Bell:  
-Well, you know, we've got the spooks in.
+Well, you know, we've got the spooks in, in ufology.
 
 [01:06:45] Richard Dolan:  
-I think that was the case with MUFON for years. By the way, still might be, for all I know.
+Yeah, I think that was the case with MUFON for years.
+
+[01:06:47] Art Bell:  
+No question.
+
+[01:06:47] Richard Dolan:  
+By the way, still might be, for all I know.
 
 [01:06:48] Art Bell:  
 Sure, they've got to know where we are, and whether we're headed in a direction that might worry them. So, yes, of course, of course, there are spooks.

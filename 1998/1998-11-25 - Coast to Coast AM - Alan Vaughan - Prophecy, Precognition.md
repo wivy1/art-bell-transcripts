@@ -853,13 +853,13 @@ As well as our own ten-dimensional universe.
 That's it. And so our understanding of time. One has to open one's mind to begin to grapple with this. But it may be that in another universe, there simply is not linear time, as we understand it. Period.
 
 [01:03:40] Alan Vaughan:  
-Yeah. Well, many people have suggested, many scientists have suggested consciousness, as it were, creates time.
+Yeah. Well, many people have suggested, many scientists have suggested that our consciousness, as it were, creates time.
 
 [01:03:50] Art Bell:  
-All right, and
+All right. I, I-
 
 [01:03:51] Alan Vaughan:  
-It can vary, though. I've certainly noticed this interviewing people who've had very dramatic psychic experiences, or even just emotional experiences. No, their watches will stop.
+And it can vary, though. I've certainly noticed this interviewing people who've had very dramatic psychic experiences, or even just emotional experiences. No, their watches will stop.
 
 [01:04:03] Art Bell:  
 Huh?
@@ -1245,8 +1245,8 @@ Funny thing about dreams is, though, even in Los Angeles, large as the area is, 
 [01:40:53] Alan Vaughan:  
 Well, there are some people though who do maintain a tiny, tiny percentage dream diaries. I work with a group here in Santa Monica. We meet every other Tuesday. It's part of the Intuition Network's InReaching Intuition local groups, and so we keep track of our dreams and we share them and discuss them. And of course, there's the Association for the Study of Dreams. It's all over the world now, and so there are people who do monitor dreams. But it's still a very small, tiny thing. But you know, it's especially people who have a track record, have a history of premonitions and dreams, or other ways too. When they begin to feel nervous, when they begin to have dreams of something in their own life being affected by earthquakes, that's the time to listen very carefully.
 
-[01:41:56] Art Bell:  
-How big do you think this earthquake is going to be? You said it will.
+[01:41:55] Art Bell:  
+Take note. How big do you think this earthquake is going to be? You said it will.
 
 [01:42:00] Alan Vaughan:  
 Well, I think it's. I mean, the question people really have in mind is, what kind of damage can it cause them in Los Angeles?

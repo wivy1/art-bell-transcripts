@@ -239,7 +239,13 @@ Yes, I did.
 I really the phone company does not come and offer to simply check your lines. That just doesn't happen, Stephen.
 
 [00:27:44] Stephen Bassett:  
-I suppose it's always best to be prudent. You just never know about those things. I think that anyone that gets in this field for any length of time, from time to time, thinks about that. But I'll be honest with you that if anybody truly wants to know your business and they have the resources, they're gonna know. They're gonna do it. And so I just pretty much conduct my affairs as straight as possible. I advise the people I work with to do the same.
+I suppose it's always best to be prudent.
+
+[00:27:49] Art Bell:  
+Yeah.
+
+[00:27:50] Stephen Bassett:  
+You just never know about those things. I think that anyone that gets in this field for any length of time, from time to time, thinks about that. But I'll be honest with you that if anybody truly wants to know your business and they have the resources, they're gonna know. They're gonna do it. And so I just pretty much conduct my affairs as straight as possible. I advise the people I work with to do the same.
 
 [00:28:13] Art Bell:  
 They can bounce a laser off a window pane now and listen.

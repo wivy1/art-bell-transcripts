@@ -1097,10 +1097,10 @@ Hi. All right, here they come. First-time caller line. You're on the air. Where 
 Aloha. This is Jonathan on the Big Island.
 
 [02:02:08] Art Bell:  
-The Big Island of Hawaii.
+The Big Island of Hawaii. Yes, sir.
 
 [02:02:10] Caller 8 (Jonathan):  
-Yes, sir. Yeah. Well, I'm kind of like really in a little bit of shock here. This is my first time calling the Art Bell Show.
+Yeah. Well, I'm kind of like really in a little bit of shock here. This is my first time calling the Art Bell Show.
 
 [02:02:17] Art Bell:  
 Whoa!
@@ -1265,7 +1265,13 @@ However, one of the prophecies, and we touched on it last time I was on your pro
 All right, first-time caller line. You're on the air with Robert Morning Sky. Good morning.
 
 [02:15:01] Caller 12 (Danny):  
-Good morning. My name is Danny. I'm calling from Jacksonville, Florida. Yes, sir. My question is about the crop circles. Now I may be wrong, but I mean, I it's obvious that they're made by someone or something intelligent trying to communicate. If I was trying to communicate with another planet, I would try to give them something basic to start with interpreting, and then maybe first the warning, and then after that the message about what to do. Do you think that that possibly could be why the first crop circles were so basic, and then now they've become more detailed?
+Good morning. My name is Danny. I'm calling from Jacksonville, Florida.
+
+[02:15:04] Art Bell:  
+Yes, sir.
+
+[02:15:04] Caller 12 (Danny):  
+My, um, my question is about the crop circles. Now I may be wrong, but I mean, I it's obvious that they're made by someone or something intelligent trying to communicate. If I was trying to communicate with another planet, I would try to give them something basic to start with interpreting, and then maybe first the warning, and then after that the message about what to do. Do you think that that possibly could be why the first crop circles were so basic, and then now they've become more detailed?
 
 [02:15:39] Art Bell:  
 I'd say that's pretty good answer. Oh,
@@ -1376,10 +1382,16 @@ And so everything in- Why does everything seem to occur in pairs in Native Ameri
 Well, actually, it seems to have appeared in other cultures and other eras. I know that this may be disturbing, but there was, for example, in ancient Christian times, there was a cult, a group that believed that Jesus was in fact twins. There seems, as a matter of fact, to be some documentation to support that premise. So, even in biblical times, even in ancient Samaria and Babylonia, there seem to be pairs that appear that open the prophetic events, whatever they are. So, though it's probably a stronger tradition in Native America because we have not been totally absorbed yet by the culture around us. Other societies did have essentially the same concept that twins opened up the beginning of significant events.
 
 [02:22:44] Art Bell:  
-And here I thought those girls were just selling bubble gum. Wildcard line, you're on the air with Robert Morning Sky. Hi. Hello.
+And here I thought those girls were just selling bubble gum. Wildcard line, you're on the air with Robert Morning Sky. Hi.
+
+[02:22:52] Caller 15:  
+Hello?
+
+[02:22:53] Art Bell:  
+Hello.
 
 [02:22:53] Caller 15:  
-Hello. Oh hi, great.
+Oh hi, great.
 
 [02:22:54] Art Bell:  
 It's you. Yes, where are you?
@@ -2401,7 +2413,13 @@ Well, I guess so. But I wonder what that thing was.
 Well, let's see if we can get some other reports. All right. Okay. Because a lot of people are watching Hale-Bopp right now. So, if anybody can confirm what that man said or the other man, come ahead. West of the Rockies, you're on the air. Hi. Hello.
 
 [03:08:28] Caller 32:  
-Hello, Art Bell. Yes. Well, Mr. Bell, glad to be on the show. Yeah, I was listening to your show Sunday night. I believe it was a replay.
+Hello. Art Bell?
+
+[03:08:29] Art Bell:  
+Yes.
+
+[03:08:30] Caller 32:  
+Well, Mr. Bell, glad to be on the show. Yeah, I was listening to your show Sunday night. I believe it was a replay.
 
 [03:08:38] Art Bell:  
 No, it wasn't.

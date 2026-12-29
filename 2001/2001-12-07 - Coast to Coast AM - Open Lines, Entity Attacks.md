@@ -568,7 +568,7 @@ Okay. In the operating room, the things that can be verified by the doctors and 
 I'm glad you don't understand it, but you have yet to explain it.
 
 [00:38:01] Caller 6 (Bill):  
-All right. Well, I'm saying the things that can be verified that seem to be definitely paranormal or weird or ESP or maybe the possible data showing that the consciousness exists outside the brain, that the mind and the brain can mind can exist outside the brain are the things that can be verified by the doctors and the nurses. For example, seeing.
+All right. Well, I'm saying the things that can be verified that seem to be definitely paranormal or weird or ESP or maybe the possible data showing that the consciousness exists outside the brain, that the mind and the brain can mind can exist outside the brain are the things that can be verified by the doctors and the nurses. For example, seeing the saw.
 
 [00:38:21] Art Bell:  
 I just finished, Bill. I just finished telling you. I'm going to have the doctor on.
@@ -2965,7 +2965,7 @@ Yes.
 And yes, oh yes, yes.
 
 [02:22:44] Caller 27 (Jason):  
-Well, anyways, in the this week's episode of the new Star Trek Enterprise show, the Enterprise came across a alien vessel that was on its way to a protostar. That the people that were on the vessel were going to this protostar because they believed that once every 11 years off a neutron blast that represented the beginning of the universe.
+Well, anyways, in the this week's episode of the new Star Trek Enterprise show, the Enterprise came across a alien vessel that was on its way to a protostar. That the people that were on the vessel were going to this protostar because they believed that once every 11 years it gave off a neutron blast that represented the beginning of the universe.
 
 [02:23:23] Art Bell:  
 Right.

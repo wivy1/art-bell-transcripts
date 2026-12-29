@@ -1716,6 +1716,7 @@ Yes. Good evening, Art. My name's John. Calling from Montana.
 [02:12:00] Art Bell:  
 Yes, sir.
 
+[02:12:00] Alexander Jason:  
 Hi, John.
 
 [02:12:01] Caller 11 (John):  

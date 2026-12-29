@@ -582,7 +582,13 @@ You really think so?
 Mm-hmm.
 
 [01:09:19] Art Bell:  
-Okay. This final completed work, although works like this are rarely complete, there'll be some new discovery. Nevertheless, let's assume it's reasonably complete, or you think it is, is available at `amazon.com`. You can get it, folks, by going to my website and going to `amazon.com`. It's called The God Part of the Brain. Is it mostly in bookstores now? Have you cracked that?
+Okay. This final completed work, although works like this are rarely complete, there'll be some new discovery.
+
+[01:09:28] Matthew Alper:  
+Mm-hmm.
+
+[01:09:28] Art Bell:  
+Nevertheless, let's assume it's reasonably complete, or you think it is, is available at `amazon.com`. You can get it, folks, by going to my website and going to `amazon.com`. It's called The God Part of the Brain. Is it mostly in bookstores now? Have you cracked that?
 
 [01:09:46] Matthew Alper:  
 Yeah, it's in Barnes and Noble.
@@ -1150,7 +1156,13 @@ Well, I mean, you know, for me that it would be just as presumptuous for me to s
 It can, but it can also come if you stimulate a part of the brain that's responsible for that or pleasure centers.
 
 [01:59:38] Matthew Alper:  
-Exactly. So it can go either way. It can be stimulated, and the same thing is true for the spiritual function. We're nevertheless, like for instance, when I see an apple in front of me, you know, visually it's data being picked up by my visual cortex and then being translated in the brain. Does that then mean that the apple doesn't exist just because it's my interpretation of it? My perception of it is brought to me by my organ, the brain, not at all. And what's interesting about the God part of the brain, what makes it unique from those other parts, is most of our brain is geared toward picking up external stimuli by translating the world around us so that we can survive within the world. But unlike those other parts of the brain, the God part of the brain is self-sufficient. It doesn't rely on external stimuli.
+Exactly. So it can go either way.
+
+[01:59:40] Caller 6:  
+Yeah.
+
+[01:59:40] Matthew Alper:  
+It can be stimulated, and the same thing is true for the spiritual function. We're nevertheless, like for instance, when I see an apple in front of me, you know, visually it's data being picked up by my visual cortex and then being translated in the brain. Does that then mean that the apple doesn't exist just because it's my interpretation of it? My perception of it is brought to me by my organ, the brain, not at all. And what's interesting about the God part of the brain, what makes it unique from those other parts, is most of our brain is geared toward picking up external stimuli by translating the world around us so that we can survive within the world. But unlike those other parts of the brain, the God part of the brain is self-sufficient. It doesn't rely on external stimuli.
 
 [02:00:29] Caller 6:  
 But how do you know that, Matthew?

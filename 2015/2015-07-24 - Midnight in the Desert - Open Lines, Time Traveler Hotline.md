@@ -310,7 +310,7 @@ Do you hear me now?
 No, no, no, no, no. Talk. What are you trying to talk into?
 
 [00:36:45] Caller 3:  
-I have headphones and a microphone.
+I have headphones and a microphone and a headphone.
 
 [00:36:49] Art Bell:  
 No, your microphone is not active. So since that,

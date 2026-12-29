@@ -1129,8 +1129,8 @@ Good morning, Art. Good morning, Kevin.
 [01:43:48] Kevin Ryerson:  
 Hello.
 
-[01:43:49] Caller 8 (Marsha):  
-Marsha in Fort Smith, Arkansas, listening to you on KWHN 1320 AM.
+[01:43:48] Caller 8 (Marsha):  
+This is Marsha in Fort Smith, Arkansas, listening to you on KWHN 1320 AM.
 
 [01:43:53] Art Bell:  
 You betcha.
@@ -1390,8 +1390,8 @@ Where are you?
 [02:02:51] Caller 11 (Debbie):  
 Hi, Art. This is Debbie from Vallejo, California.
 
-[02:02:54] Art Bell:  
-Right.
+[02:02:53] Art Bell:  
+Hi, Debbie. Right.
 
 [02:02:55] Caller 11 (Debbie):  
 And I have a question, and also a question for you, if that's okay.
@@ -1418,7 +1418,7 @@ And I wonder, did you get that?
 Yes.
 
 [02:03:18] Caller 11 (Debbie):  
-And would you be at all interested in?
+And would you be at all interested in seeing it?
 
 [02:03:21] Art Bell:  
 On the list.

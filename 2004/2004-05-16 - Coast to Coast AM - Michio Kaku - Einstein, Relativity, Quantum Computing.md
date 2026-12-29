@@ -587,7 +587,13 @@ Oh, I'm getting on. I'm 57 now.
 57 now. At 57, there are some who would suggest that you're past your brilliant time. And there's a sort of a thing in science, is there not, that suggests only the young, the brilliant, will come up with Einstein-like insights?
 
 [00:56:56] Michio Kaku:  
-Well, there is a tradition in math and physics that says that the greatest geniuses, the supernova ideas that change everything, take place when you're very very young.
+Well, there is a tradition in math and physics that says that the greatest geniuses, the supernova ideas that change everything,
+
+[00:57:04] Art Bell:  
+Yes.
+
+[00:57:05] Michio Kaku:  
+Take place when you're very very young.
 
 [00:57:07] Art Bell:  
 Is that truth or?
@@ -894,7 +900,25 @@ Well, I think so. When Einstein came out with relativity, he was met with stunni
 Okay, well that's a complaint about science. Now I also interview many people on this program that deal in the metaphysical or ufology, and here, for example, is a story from Mexico City, and I just bet you probably saw the video. But the Mexican Air Force released footage of what a UFO expert said were eleven invisible, unidentified flying objects picked up by an infrared camera as they whizzed around a surveillance plane in Mexico. A longtime believer in flying saucers, told a news conference Tuesday the objects were real, seemed "intelligent," in quotes, after at one point they changed direction and surrounded the plane that was chasing them. Now they appeared on radar, and they in fact the Mexican Air Force virtually said, "UFOs. We hereby give you this video. They're real." They were pretty shaken up down there. This really occurred. It was on everybody's radar, and in fact, I saw the video. It ran on CNN. It was pretty shocking stuff. And I understand that talking about UFOs to somebody like yourself is probably not the thing I ought to be doing. But this is an important story, professor, and maybe there are visitors here. Is it within the realm?
 
 [01:32:50] Michio Kaku:  
-Well, I saw the video too, and it's enough to have you know the hairs on your head start to rise up a bit. You see, I would say that 95% to 98% of UFO sightings could, in fact, be explained by, for example, radar echoes, or swamp gas, meteors, even Venus, the planet Venus, has been known to set off UFO alarms.
+Well, I saw the video too, and it's enough to have you know the hairs on your head start to rise up a bit. You see, I would say that 95% to 98% of UFO sightings could, in fact, be explained by, for example, radar echoes,
+
+[01:33:08] Art Bell:  
+Sure.
+
+[01:33:08] Michio Kaku:  
+Or swamp gas,
+
+[01:33:10] Art Bell:  
+Yes.
+
+[01:33:10] Michio Kaku:  
+Meteors,
+
+[01:33:11] Art Bell:  
+Sure.
+
+[01:33:12] Michio Kaku:  
+Even Venus, the planet Venus, has been known to set off UFO alarms.
 
 [01:33:17] Art Bell:  
 Sure.

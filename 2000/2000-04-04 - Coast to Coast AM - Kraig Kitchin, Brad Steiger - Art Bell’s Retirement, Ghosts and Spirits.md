@@ -1225,6 +1225,9 @@ West of the Rockies, you're on the air with Brad Steiger and Art Bell. Good morn
 [01:35:44] Caller 5:  
 Hi, Brad. Hi, Art.
 
+[01:35:46] Art Bell:  
+Hi.
+
 [01:35:46] Brad Steiger:  
 Hi.
 
@@ -2417,7 +2420,13 @@ Yes. Yeah. It was. It was like as if he was in a conversation.
 Right.
 
 [02:53:00] Caller 17 (Steve):  
-Yeah. Yeah.
+Yeah.
+
+[02:53:00] Brad Steiger:  
+Right.
+
+[02:53:01] Caller 17 (Steve):  
+Yeah. It was amazing.
 
 [02:53:02] Brad Steiger:  
 I think you know. Here again, he was sleeping. That's when so many people are vulnerable, or let's say it's so easy for access to be made with the entities from shadow world, and I think that's what was happening. She was making communication. It would be, of course, you know, in retrospect, if you could have established some kind of contact and found out what she wanted.

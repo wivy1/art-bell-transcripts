@@ -2405,16 +2405,58 @@ Yeah. Over. You know. Sunk. Things that destroy civilizations are fear and ego d
 Maybe they all destroy themselves. I mean, you know, that's entirely possible. Maybe all civilizations reach a point where they self-destruct.
 
 [01:50:10] Caller 19 (Di):  
-Well, don't you think it's about time we learned from our history and used our enlightenment and the enlightened. Yes, the thing is, the media is-I'm afraid-they're not enlightened. Showing it's not showing everything. But I mean, the Israelis are not letting the journalists in.
+Well, don't you think it's about time we learned from our history-
 
-[01:50:26] Art Bell:  
-The media is not enlightened.
+[01:50:13] Art Bell:  
+Yes.
+
+[01:50:13] Caller 19 (Di):  
+And used our enlightenment-
+
+[01:50:14] Art Bell:  
+Yes, absolutely.
+
+[01:50:15] Caller 19 (Di):  
+And the enlightened people come out and-
+
+[01:50:16] Art Bell:  
+Yes.
+
+[01:50:16] Caller 19 (Di):  
+The thing is, the media is, I'm afraid-
+
+[01:50:19] Art Bell:  
+They're not enlightened.
+
+[01:50:19] Caller 19 (Di):  
+It's not showing. It's not showing-
+
+[01:50:23] Art Bell:  
+The me-
+
+[01:50:23] Caller 19 (Di):  
+Everything. But-
+
+[01:50:24] Art Bell:  
+My dear-
+
+[01:50:24] Caller 19 (Di):  
+I mean, the Israelis are not letting the journalists in, and Powell-
+
+[01:50:27] Art Bell:  
+My dear, the media is not enlightened.
 
 [01:50:31] Caller 19 (Di):  
 No, but the media is not allowed to go in with cameras to film what's happening in Jenin.
 
 [01:50:36] Art Bell:  
-I'm not surprised. I mean, even our own country. Not right. No, even our look, even our country isn't really letting the media go over there and watch the fighting and film the fighting in Afghanistan, right?
+I'm not surprised. I mean, even our own country-
+
+[01:50:38] Caller 19 (Di):  
+You're not surprised?
+
+[01:50:39] Art Bell:  
+Even our- No, even our- look, even our country isn't really letting the media go over there and watch the fighting and film the fighting in Afghanistan, right?
 
 [01:50:46] Caller 19 (Di):  
 And you can be damn sure the Nazis didn't let anyone go into their concentration camps.

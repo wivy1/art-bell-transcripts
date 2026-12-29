@@ -942,7 +942,7 @@ Yes, Art. I think that we need to go back to Derrel because I don't think that h
 Derrel.
 
 [01:47:01] Derrel Sims:  
-Well, what we saw there that seemed to fascinated me was the mere fact that there was so much military hardware out there that it off the whole entire area on public land without anyone's permission. They just simply went out and posted up a huge sign. It said "Keep out." You know, the federal property. Well, it isn't federal property; it's public land.
+Well, what we saw there that seemed to fascinated me was the mere fact that there was so much military hardware out there that it had cordoned, they had cordoned off the whole entire area on public land without anyone's permission. They just simply went out and posted up a huge sign. It said "Keep out." You know, the federal property. Well, it isn't federal property; it's public land.
 
 [01:47:28] Art Bell:  
 Ah.

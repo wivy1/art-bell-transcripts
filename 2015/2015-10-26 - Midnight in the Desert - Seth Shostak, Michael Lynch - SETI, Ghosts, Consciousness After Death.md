@@ -60,7 +60,7 @@ Yes, that's certainly the case. I mean, that's one of the nifty things about ast
 How about "Them"?
 
 [00:09:51] Seth Shostak:  
-You could call them "Them". Maybe call them Rodney. I don't care what you call it, Bob. It's all okay. But indeed, anything you see going on there is something that happened 1,500 years ago, and you know maybe things are different there now. But that's always the case with astronomy. You're always looking in the past.
+You could call them "Them". Maybe call them Rodney. I don't care what you- call it Bob. It's all okay. But indeed, anything you see going on there is something that happened 1,500 years ago, and you know maybe things are different there now. But that's always the case with astronomy. You're always looking in the past.
 
 [00:10:08] Art Bell:  
 All right. Well, if the Dyson sphere thing is right, and of course it's just you know theoretical. I understand that, but should that actually be the case, then they were manipulating the power of the star 1,500 years ago, and when you look at our rate of increase technologically, and in the last 50 years, say, and project 1,500 years out, gee, they must be wizards by now.

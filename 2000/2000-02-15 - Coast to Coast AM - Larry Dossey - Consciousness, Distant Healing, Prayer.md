@@ -900,7 +900,19 @@ Yes, I think that there's a very strong possibility that that's a factor in soci
 I was not aware. No,
 
 [01:30:11] Larry Dossey:  
-There have been published studies, several of them by now, that have been done by the researchers who pursue transcendental meditation research. And so, this has passed peer review evaluation, has been published in some outstanding scientific journals. This is indirect evidence, I think, that that what the caller suggests may, in fact, be going on. If you take that away from a culture, the question then becomes: Are you damaging it? Are you inserting chaos into that community or that region? So, I think for all these reasons, we need to go back and see what we've done by eliminating prayer. This is a touchy issue. You know, caller, as you can tell, my response now is just about as confused as it was when you first heard it in Richmond.
+There have been published studies, several of them by now, that have been done by the researchers who pursue transcendental meditation research. And so, this has passed peer review evaluation, has been published in some outstanding scientific journals. This is indirect evidence, I think, that that what the caller suggests may, in fact, be going on. If you take that away from a culture, the question then becomes: Are you damaging it? Are you inserting chaos into that community
+
+[01:30:47] Art Bell:  
+Right.
+
+[01:30:47] Larry Dossey:  
+or that region? So,
+
+[01:30:48] Art Bell:  
+Right.
+
+[01:30:49] Larry Dossey:  
+I think for all these reasons, we need to go back and see what we've done by eliminating prayer. This is a touchy issue. You know, caller, as you can tell, my response now is just about as confused as it was when you first heard it in Richmond.
 
 [01:31:04] Art Bell:  
 All right, east of the Rockies, you're on the air with Dr. Larry Dossey. Hi.
@@ -2181,7 +2193,19 @@ Yes.
 When we gonna get K nine rolling?
 
 [02:35:12] Art Bell:  
-Well, that is a really good, good question, and the answer to it lies with the Federal Communications Commission. Now, we had some recent action, and we thought it was going to happen right away, but it still hasn't happened. So, it is the way our government moves, sir. Yeah.
+Well, that is a really good, good question, and the answer to it lies with the Federal Communications Commission. Now, we had some recent action, and we thought it was going to happen right away,
+
+[02:35:27] Caller 23 (Jason):  
+Mm-hmm.
+
+[02:35:28] Art Bell:  
+but it still hasn't happened. So,
+
+[02:35:31] Caller 23 (Jason):  
+Oh, man.
+
+[02:35:32] Art Bell:  
+it is the way our government moves, sir. Yeah.
 
 [02:35:36] Caller 23 (Jason):  
 Yeah.
@@ -2238,7 +2262,13 @@ Well, okay. Do I have time to relate to your listeners what my experience has be
 If you can do it quickly,
 
 [02:37:02] Caller 24 (Terry):  
-Okay. I had a motorcycle accident in '81, and I fractured my L3 vertebrae, and they put hardware in, and they took them out 2 years later. And sometimes in the '90s, the vertebrae broke down, refractured.
+Okay. I had a motorcycle accident in '81,
+
+[02:37:06] Art Bell:  
+Yes, sir.
+
+[02:37:06] Caller 24 (Terry):  
+and I fractured my L3 vertebrae, and they put hardware in, and they took them out 2 years later. And sometimes in the '90s, the vertebrae broke down, refractured.
 
 [02:37:22] Art Bell:  
 Right.

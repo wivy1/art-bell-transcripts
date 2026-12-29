@@ -1801,10 +1801,10 @@ I think cats are more refined than dogs.
 Cats? Well, cats are hunters, and dogs are both, you know, they have both as predators and as scavengers.
 
 [02:29:35] Art Bell:  
-But in their behavior, they're more refined.
+But in their behavior, they're more refined. No question about it.
 
 [02:29:39] Eugene Linden:  
-It. They have a totally different personality.
+Well, they have a totally different personality. That's-
 
 [02:29:41] Art Bell:  
 Absolutely, absolutely.

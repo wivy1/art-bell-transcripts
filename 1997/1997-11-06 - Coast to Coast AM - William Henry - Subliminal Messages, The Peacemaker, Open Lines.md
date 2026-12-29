@@ -569,7 +569,13 @@ Hello, and thank you so much for taking my call.
 Sure.
 
 [00:47:11] Caller 3:  
-The first gentleman who called took quite a few of my questions about how could you be so certain that you are not talking about the antichrist, etc. So, if I may, I would like to get back to the basics because there is something that disturbs me very much, and that is you are so focused on Yahweh. Why did you pick Yahweh? I mean, Lord God Almighty is so mighty and so wonderful. What about Father God Jehovah? What happened to him? I mean, are you allowing yourself to just be distracted by one semantic distortion, or what?
+The first gentleman who called took quite a few of my questions about how could you be so certain that you are not talking about the antichrist, etc.
+
+[00:47:22] Art Bell:  
+Yes.
+
+[00:47:22] Caller 3:  
+So, if I may, I would like to get back to the basics because there is something that disturbs me very much, and that is you are so focused on Yahweh. Why did you pick Yahweh? I mean, Lord God Almighty is so mighty and so wonderful. What about Father God Jehovah? What happened to him? I mean, are you allowing yourself to just be distracted by one semantic distortion, or what?
 
 [00:47:52] William Henry:  
 No, the reason that I use that, ma'am, is because Yahweh appears very often in other guises in different cultures that involve the peacemaker, and that's the reason that I focused on him. I'll give you an example. In the Sumerian text, his original name was Enki, and he appeared there as a very helpful being that delivered enormously popular and powerful teachings to the people of his time. Osiris is another name for this being as he appeared in the Egyptian tradition. So when I use Yahweh, I'm using a name that most people identify with, as opposed to Jehovah, but also because he appears in these various traditions.
@@ -1241,7 +1247,19 @@ You know, a lot of people like to talk that we're being prepared and peppered by
 Okay, well-
 
 [01:36:02] William Henry:  
-And my point is, is that if we are being misled, that this is how we are being misled. The Peacemaker is presented in this film as an action hero who tracks down black market nuclear materials. Whether you perceive him as a Christ or Antichrist, it has this figure has absolutely nothing to do with the portrayal of that movie. Yet you have millions of people on Earth believing that the Peacemaker is this action hero.
+And my point is, is that if we are being misled, that this is how we are being misled. The Peacemaker is presented in this film as an action hero who tracks down black market nuclear materials.
+
+[01:36:15] Caller 13:  
+Okay.
+
+[01:36:15] William Henry:  
+Whether you perceive him as a Christ or Antichrist,
+
+[01:36:18] Caller 13:  
+Mm hmm.
+
+[01:36:18] William Henry:  
+it has- this figure has absolutely nothing to do with the portrayal of that movie. Yet you have millions of people on Earth believing that the Peacemaker is this action hero.
 
 [01:36:30] Caller 13:  
 Okay, well, see, I'm dealing with the math. See, one and one is two. Now, what I'm saying is that we're living in last days, and Christ is bound to return. Now, if the Christ is bound to return, then where's the Peacemaker? Where's the Peacemaker present? And if that one is here, who is he and where is he at? You understand where I'm coming from?

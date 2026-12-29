@@ -905,7 +905,13 @@ And you didn't want to disturb them to do it. If you could look into the introdu
 Fascinating, but again, you're telling me that this message, God eternal within the body, was sequenced one after the other. It wasn't every fourth or fifth pick, but it was sequenced all together in convertible numbers to words.
 
 [01:19:27] Gregg Braden:  
-Precisely, when we speak about human DNA, or the DNA of what's called carbon-based life. That is, life as we typically recognize it here today. It is made of four bases, four DNA bases that are represented by those letters that we see in all the science fiction movies: C, T, A, and G.
+Precisely, when we speak about human DNA, or the DNA of what's called carbon-based life. That is, life as we typically recognize it here on Earth
+
+[01:19:36] Art Bell:  
+Right, right.
+
+[01:19:36] Gregg Braden:  
+Today. It is made of four bases, four DNA bases that are represented by those letters that we see in all the science fiction movies: C, T, A, and G.
 
 [01:19:46] Art Bell:  
 Right.

@@ -537,7 +537,13 @@ Let's do it.
 Okay. So you want to you want me to move on to the next recording with that?
 
 [00:48:42] Art Bell:  
-Sure. Well, I mean, set it up. Give us an idea of.
+Sure.
+
+[00:48:43] Patrick Burns:  
+Okay, this one-
+
+[00:48:44] Art Bell:  
+Well, I mean, set it up. Give us an idea of-
 
 [00:48:46] Patrick Burns:  
 Sure. Well, this was this one. I had recorded outside of the same antique shop, actually. You know, I was intrigued. Something wanted me to go inside. I recorded another EVP, which I don't have queued up. I don't think it's going to be good for radio. But I got a similar recording, a similar voice, a couple of days after.
@@ -599,11 +605,11 @@ Oh, trust me, look, trust me, it's coming through very clearly. Okay. This is di
 [00:53:29] Patrick Burns:  
 Sure. Absolutely.
 
-[00:53:30] Art Bell:  
-Yeah.
+[00:53:29] Art Bell:  
+And what we- I can clearly hear.
 
 [00:53:31] Patrick Burns:  
-You have to have your ear tuned for it. You have to be listening for it. Yeah, absolutely. I agree with you. Most people would just dismiss that as background noise.
+Yeah, you have to have- you have to have your ear tuned for it. You have to be listening for it. Yeah, absolutely. I agree with you. Most people would just dismiss that as background noise.
 
 [00:53:39] Art Bell:  
 Sure.
@@ -1797,7 +1803,13 @@ Okay.
 At all.
 
 [01:54:34] Art Bell:  
-Okay. Okay. Sure.
+Okay.
+
+[01:54:35] Caller 3 (Abby):  
+Okay?
+
+[01:54:35] Art Bell:  
+Sure.
 
 [01:54:35] Caller 3 (Abby):  
 But when I hear those voices,
@@ -1932,7 +1944,13 @@ Hey, Tom.
 Yes. What I heard in that EVP, the last one was actually Amy. Call me Chuck. That's what I. That's what I heard. Amy, call me Chuck.
 
 [01:58:58] Art Bell:  
-Really. Listen to it again. Yeah. Hold on, caller. Worth hearing. Worth hearing. Worth.
+Really. Listen to it again.
+
+[01:59:01] Caller 4 (Tom):  
+Yeah, those are-
+
+[01:59:01] Art Bell:  
+Yeah. Hold on, caller. Worth hearing. Worth hearing. Worth.
 
 [01:59:05] Patrick Burns:  
 Yeah,
@@ -2154,10 +2172,10 @@ Thank you, sir.
 Billy, Billy, it's your turn. Hello. Hello, Billy. Going once. Going twice. And oh, Billy. No, he's not there. He's not ready.
 
 [02:10:09] Art Bell:  
-On the phone, you're on the air. Hi.
+On the phone, you're on the air. Hi. Hello?
 
 [02:10:13] Caller 9:  
-Hello. How you doing?
+Hi, how you doing?
 
 [02:10:14] Art Bell:  
 I'm doing fine.
@@ -2166,10 +2184,10 @@ I'm doing fine.
 Hello.
 
 [02:10:16] Art Bell:  
-Hello. Good.
+Hello.
 
-[02:10:17] Caller 9:  
-Listen, could you hear me?
+[02:10:16] Caller 9:  
+Good. Listen, could you hear me?
 
 [02:10:19] Art Bell:  
 I hear you.

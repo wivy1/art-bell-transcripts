@@ -1517,10 +1517,10 @@ That's horrible. They cut open a cat to give it wings.
 It's astounding. What will go on? But people will sometimes sink to chupacabras-like levels.
 
 [02:04:10] Art Bell:  
-Ah, yes. East of the Rockies, you're on the air with Scott Corrales.
+Ah, yes. East of the Rockies, you're on the air with Scott Corrales. Hello.
 
 [02:04:14] Caller 14 (Chuck):  
-Hello. Yes, this is Chuck from Nashville, Tennessee.
+Yes, this is Chuck from Nashville, Tennessee.
 
 [02:04:17] Art Bell:  
 Hi, Chuck.
@@ -1719,7 +1719,13 @@ No, not at all. I just feel that this is just a way of you know starting over an
 There's no question about that. Yes, thank you very much. Move toward destruction. We are doing that. Now, if I could understand in some way that an apology from the president really would change hearts, and at least he had that part right. I mean, we've already made the laws, and for the most part, they're followed. But that does not change a person's heart, and you can't legislate that. So, if I thought that the apology would change hearts, then I'd be for it. But I don't think so, and so I think all he's doing-it seems like anyway-all he's doing is just sort of putting out there something to be argued about. Moreover, he didn't really do it, and to me, he should have had the body parts to just come out and give the apology. If he had it in his mind to do it, then he should have just done it. He doesn't have to ask us, in fact, permission to do it. You know, like there'll be a poll, and then if the American people decide collectively in a poll that an apology is in order, then he's going to go ahead and make it. If not, why? Then we'll hear no more about it. I just don't like the way he's doing that. West of the Rockies, you're on the air. Hi.
 
 [02:24:57] Caller 18:  
-Hi. Hello. Hi, Art.
+Hi.
+
+[02:24:57] Art Bell:  
+Hello.
+
+[02:24:58] Caller 18:  
+Hi. Hi, Art.
 
 [02:24:58] Art Bell:  
 Yes.
@@ -2259,7 +2265,7 @@ Go ahead. We can afford to read. Go ahead. Okay, now what we all call suicide, r
 Yes.
 
 [02:47:15] Caller 26 (Kate):  
-A deliberate termination of your own life.
+Is a deliberate termination of your own life.
 
 [02:47:18] Art Bell:  
 Sounds that way to me. Yeah.

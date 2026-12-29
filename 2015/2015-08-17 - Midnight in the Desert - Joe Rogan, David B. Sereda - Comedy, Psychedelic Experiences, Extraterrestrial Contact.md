@@ -699,7 +699,7 @@ It's his name.
 Yeah. But was there any of that? Because I know the rumors. I'm sure you do better than any of us do. That's my question.
 
 [00:45:23] Joe Rogan:  
-You mean the rumors that he got Phil's wife the drugs, and that's what led her? I don't blame anybody for that, other than his wife, and even his own wife was on a cocktail of SSRIs and cocaine, and she was probably psychotic at the time. This is a terrible, terrible event. To your first question, I don't ride motorcycles, so
+You mean the rumors that he got Phil's wife the drugs, and that's what led her to- I don't blame anybody for that, other than his wife, and even his own wife was on a cocktail of SSRIs and cocaine, and she was probably psychotic at the time. This is a terrible, terrible event. To your first question, I don't ride motorcycles, so
 
 [00:45:44] Art Bell:  
 I don't either. I used to. I learned about gravel and motorcycles. That cured me.

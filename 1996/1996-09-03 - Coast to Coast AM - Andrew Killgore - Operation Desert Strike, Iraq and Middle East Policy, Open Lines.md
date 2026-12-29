@@ -443,10 +443,10 @@ East, east of the Rockies. You're on the air with Ambassador Andrew Killgore. Hi
 I'm in Lubbock, Texas.
 
 [00:48:10] Art Bell:  
-Lubbock, Texas. Okay. Yes, sir.
+Lubbock, Texas. Okay.
 
-[00:48:13] Caller 2:  
-Pleased to speak with y'all this evening. It seemed like to me that that in a sense this is a problem set up by President Bush, who I consider to be a relatively weak leader after one such as Reagan, for example. But it seemed like to me that that Bush walked away from two victories. First, in the Cold War, kind of won, but then just walked away from it, didn't accept their surrender as should have been done. And the same thing at the end of the Gulf War, fought to what would have ordinarily been considered a victory, but then refused to accept a surrender terms where we could have gone in and set up an administration. We wouldn't have had to fight. We wouldn't have had to stay there. It would have been more like after World War II in Japan, I think, if we would have handled it properly. Would have
+[00:48:12] Caller 2:  
+Yes, sir. Pleased to speak with y'all this evening. It seemed like to me that that in a sense this is a problem set up by President Bush, who I consider to be a relatively weak leader after one such as Reagan, for example. But it seemed like to me that that Bush walked away from two victories. First, in the Cold War, kind of won, but then just walked away from it, didn't accept their surrender as should have been done. And the same thing at the end of the Gulf War, fought to what would have ordinarily been considered a victory, but then refused to accept a surrender terms where we could have gone in and set up an administration. We wouldn't have had to fight. We wouldn't have had to stay there. It would have been more like after World War II in Japan, I think, if we would have handled it properly. Would have
 
 [00:48:57] Art Bell:  
 Required an occupation, sir.
@@ -1181,7 +1181,13 @@ I don't think we're ready, Art.
 I don't think we're ready either. I appreciate your call, sir. Hi, Art just heard you talk to Dr. Democrat. His view that he agrees with our president on what he's doing. If memory serves me correctly, he was against the Gulf Crisis with President Bush. Yeah, that's right. Wonder why these Democrats have dual standards. Signed Barry, whoever Barry is. Well, Barry, that's you know, dual standards have never been a problem for Democrats. And again, don't interpret this to mean that I don't support what we're doing. I just don't understand what we're doing. I don't like Saddam any better than anybody else. I just don't understand where this is supposed to supposed to supposed to lead what the end game is supposed to be, or even what we hope to accomplish. I really, really don't understand it. First-time caller line, you're on the air. Hi.
 
 [01:45:13] Caller 11:  
-Oh, hello, Art. Hello. San Francisco.
+Oh, hello, Art.
+
+[01:45:14] Art Bell:  
+Hello.
+
+[01:45:15] Caller 11:  
+San Francisco.
 
 [01:45:16] Art Bell:  
 Yes, sir.

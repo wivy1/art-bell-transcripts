@@ -164,7 +164,13 @@ Yes, I think so. Although I do believe that some of that is residual when it's l
 See, I'm not sure I like that.
 
 [00:15:10] Barbara McBeath:  
-And they interact with us, and we invite them to interact with us.
+And they interact with us, and
+
+[00:15:12] Art Bell:  
+Right.
+
+[00:15:13] Barbara McBeath:  
+we invite them to interact with us.
 
 [00:15:15] Art Bell:  
 Well, sometimes we do, and sometimes we're idiots. I mean, there are people who get out there fooling around with Ouija boards, and they invite all kinds of terrible things in, right?

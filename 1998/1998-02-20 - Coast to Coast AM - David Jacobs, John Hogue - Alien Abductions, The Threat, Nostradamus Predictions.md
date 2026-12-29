@@ -193,7 +193,13 @@ Well, I don't, but I mean I don't really have a comment, and I don't think it ha
 Exactly. That's that was where I was going. In other words, is this in the possible spectrum of abhorrent reactions?
 
 [00:23:39] David Jacobs:  
-Right. I think those reactions are based more on just pure speculation rather than knowledge, and using sort of a an alien sort of model as in a religious sense or whatever. And I think that most of the people who engage in these cults have more to do with earthly religions, than with knowledge on any kind of serious basis of this unusual phenomenon that is befalling us, but yet at the same time, you know, we see alien faces all over the place on bumper stickers on the back of bicycles. There's alien pops, candies. It's just everywhere. It pervades the society, and people are going to be affected by it one way or another over time.
+Right. I think those reactions are based more on just pure speculation rather than knowledge, and using sort of a an alien sort of model as in a religious sense or whatever. And I think that most of the people who engage in these cults have more to do with earthly religions, than with knowledge on any kind of serious basis of this unusual phenomenon that is befalling us, but yet at the same time, you know, we see alien faces all over the place on bumper stickers on the back of bicycles. There's alien pops, candies.
+
+[00:24:16] Art Bell:  
+Oh, that's true.
+
+[00:24:17] David Jacobs:  
+Yeah, it's just everywhere. It pervades the society, and people are going to be affected by it one way or another over time.
 
 [00:24:25] Art Bell:  
 Conditioned. Yes. Wildcard line, you're on the air with Professor Jacobs. Where are you, please?

@@ -232,7 +232,7 @@ Yes, you can. You can go to the library and you can find good photographic evide
 Wait, no, no, no, wait, wait, wait, wait, wait, wait. What do you mean they maintain their IQ?
 
 [00:17:10] Neil Slade:  
-Oh yeah, it has. You know I've often said that and it's a very popular folk saying that we only use 10% or less of our brain. Only using a very small percentage of our brain,
+Oh yeah, it has. You know I've often said that and it's a very popular folk saying that we only use 10% or less of our brain. So we're only using a very small percentage of our brain.
 
 [00:17:25] Art Bell:  
 Or need a very small percentage.
@@ -571,7 +571,7 @@ At my website.
 Cool.
 
 [00:33:34] Neil Slade:  
-But you were- you want, you know, real quick instruction for people just to get started. You know they can always get the books and get into the detail of it. But if you can imagine that you just have these click switches, see one inch inside each hemisphere comes from the Greek word meaning nut or almond, and it's actually a little walnut-shaped protuberance inside your brain,
+But you were- you want, you know, real quick instruction for people just to get started. You know they can always get the books and get into the detail of it. But if you can imagine that you just have these click switches, see, one inch inside each head. And amygdala comes from the Greek word meaning nut or almond, and it's actually a little walnut-shaped protuberance inside your brain,
 
 [00:33:59] Art Bell:  
 Yeah.
@@ -1813,7 +1813,13 @@ We have a weaker residual gravity of the Earth's matter makeup.
 Okay, I see.
 
 [01:59:42] Caller 2 (Carl):  
-So that doesn't collapse. But that's what kills all the land creatures.
+So that doesn't collapse. But that's what kills-
+
+[01:59:47] Art Bell:  
+Well, your-
+
+[01:59:47] Caller 2 (Carl):  
+All the land creatures in-
 
 [01:59:48] Art Bell:  
 Gotcha. Your theory, sir, is a little different than the traditional one about polar shifts, what causes them. But it sounds like you're saying the effect's about the same.

@@ -47,7 +47,10 @@ Okay. Yeah. But what happened, of course, and it really was kind of a shame. The
 Exactly. And I had another point, and that was about the money that they're pumping into the system. I think they're pumping it into the wrong hole. I think that so far I've heard nobody talk about these poor people that are already in foreclosure and what's going to happen to them and where are they going to go and you know they're doing everything to help the banks. It seems, in other words, they're bailing out the banks.
 
 [00:25:37] Art Bell:  
-That is what they're doing.
+That is what they're doing, yes.
+
+[00:25:37] Caller 2 (Nick):  
+The banks-
 
 [00:25:38] Caller 2 (Nick):  
 The banks aren't lending the money yet; they're sitting on it like it was something they're going to hatch.

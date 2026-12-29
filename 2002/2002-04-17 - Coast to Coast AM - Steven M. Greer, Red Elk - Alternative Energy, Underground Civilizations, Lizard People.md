@@ -2066,7 +2066,13 @@ I want to thank you for sharing the Native American wisdom with us.
 Well, I tell you, my brother, it's. I thank you for that. But the American natives, the other half, I'm a breed. Remember, the other half aren't happy with me at all.
 
 [03:20:16] Caller 3:  
-Well, a lot of medicine people say the same things that you've been saying. But I want to ask you about the Hollow Earth. What about these lizards? Some of the UFO researchers say that they're from other planets.
+Well, a lot of medicine people say the same things that you've been saying. But I want to ask you about the Hollow Earth.
+
+[03:20:28] Red Elk:  
+Mm-hmm.
+
+[03:20:28] Caller 3:  
+What about these lizards? Some of the UFO researchers say that they're from other planets.
 
 [03:20:36] Red Elk:  
 Yes, originally, and they still are. This is a colony.
@@ -2207,19 +2213,37 @@ Okay.
 But there was certainly prayer involved by many.
 
 [03:37:06] Caller 4:  
-Well, a lot of people do recited prayers. It's basically when you're putting your attention on something, and most people when you're doing prayers, you're asking for something.
+Well, a lot of people do refer to prayers. It's basically when you're putting your attention on something,
+
+[03:37:11] Art Bell:  
+Mm-hmm.
+
+[03:37:12] Caller 4:  
+And most people when you're doing prayers, you're asking for something.
 
 [03:37:16] Art Bell:  
-No.
+No ques-
 
 [03:37:16] Caller 4:  
-However, what you have to be careful. You're right when you said you know you have to be careful what you're asked for. You might just well get it.
+However, what you have to be careful- you're right when you said, you know, you have to be careful what you ask for. You might
+
+[03:37:20] Art Bell:  
+Mm.
+
+[03:37:20] Caller 4:  
+just well get it.
 
 [03:37:21] Art Bell:  
 Yes.
 
 [03:37:22] Caller 4:  
-But that's where you can always add the little addendum and say in God's will, you know, if this is God's will, because even Jesus Christ when he was, you know, told he was to die on the cross for our sins, said, you know, if this is your will, take this cup from me. But otherwise, I will do your will. So we can always ask for a prayer, but we can always certainly respect and be humble enough to understand that it's always going to be God's will.
+But that's where you can always add the little addendum and say in God's will, you know, if this is God's will, because even Jesus Christ when he was, you know, told he was to die on the cross for our sins, said, you know, if this is your will, take this cup from me.
+
+[03:37:38] Art Bell:  
+Mm-hmm.
+
+[03:37:39] Caller 4:  
+But otherwise, I will do your will. So we can always ask for a prayer, but we can always certainly respect and be humble enough to understand that it's always going to be God's will.
 
 [03:37:49] Art Bell:  
 Yes.

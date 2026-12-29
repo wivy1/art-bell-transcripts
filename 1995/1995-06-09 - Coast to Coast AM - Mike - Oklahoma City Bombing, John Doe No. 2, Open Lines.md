@@ -164,7 +164,7 @@ You were misinformed when they told you that McVeigh and this John Doe No. 2 loo
 Okay.
 
 [00:16:18] Mike:  
-The correct answer to that would be, this this John Doe No. 2 look-alike asked the waitress a question of whether she was married. She couldn't understand what he said. She asked him repeated. He repeated it. He spoke with very broken English. At no time-
+The correct answer to that would be, this this John Doe No. 2 look-alike asked the waitress a question of whether she was married. She couldn't understand what he said. She asked him to repeat it. He repeated it. He spoke with very broken English. At no time-
 
 [00:16:35] Art Bell:  
 Broken English.

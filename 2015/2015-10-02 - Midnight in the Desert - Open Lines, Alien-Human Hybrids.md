@@ -945,7 +945,19 @@ Well,
 Probably to get you in the mood. I'm sure it would ruin the whole experience. I mean, tentacles.
 
 [00:52:10] Caller 12:  
-The weird thing is, it only lasted about eight seconds. They shuddered, they vibrated a little bit, and then the female alien's back opened up, and a baby popped out-a baby alien.
+The weird thing is, it only lasted about eight seconds. They shuddered, they vibrated a little bit.
+
+[00:52:17] Art Bell:  
+Yeah.
+
+[00:52:17] Caller 12:  
+And then the female alien's back opened up.
+
+[00:52:22] Art Bell:  
+Yeah?
+
+[00:52:22] Caller 12:  
+And a baby popped out-a baby alien.
 
 [00:52:25] Art Bell:  
 That quick? Wait a minute. That fast?
@@ -1488,7 +1500,13 @@ Oh yeah, yeah, no, no, no. Every everybody worships this person.
 By the way, have you, sir? Have you seen her bleed?
 
 [01:18:01] Caller 20:  
-No, not necessarily. No, and her skin is smooth, like no moles, no none of that nonsense.
+No, not necessarily. No.
+
+[01:18:04] Art Bell:  
+Okay.
+
+[01:18:04] Caller 20:  
+And her skin is smooth, like no moles, no none of that nonsense.
 
 [01:18:08] Art Bell:  
 So, what about her eyes?
@@ -1917,7 +1935,13 @@ And my mom and my niece, her daughter, and I went in. My nephew, her son, was on
 Got it.
 
 [01:29:23] Caller 23 (Barbara):  
-At one point, I saw her blood pressure fall very, very low. She began to flatline, and the nurse said to me, "She's passing."
+At one point, I saw her blood pressure fall very, very low. She began to flatline.
+
+[01:29:29] Art Bell:  
+Right.
+
+[01:29:29] Caller 23 (Barbara):  
+And the nurse said to me, "She's passing."
 
 [01:29:32] Art Bell:  
 Huh.
@@ -2574,7 +2598,13 @@ Or not. So back in '99, I'm standing in front of the library, waiting for it to 
 Really?
 
 [01:58:49] Caller 31 (Tom):  
-So she stayed with me like that for about six years, and I just kind of, you know, discounted it as imagination. But five days later, after I had the first vision, I get a postcard in the mail from my brother, who has, you know, misplaced my phone number and couldn't call me when she died.
+So she stayed with me like that for about six years.
+
+[01:58:54] Art Bell:  
+Wow.
+
+[01:58:54] Caller 31 (Tom):  
+And I just kind of, you know, discounted it as imagination. But five days later, after I had the first vision, I get a postcard in the mail from my brother, who has, you know, misplaced my phone number and couldn't call me when she died.
 
 [01:59:08] Art Bell:  
 Right.
@@ -3159,7 +3189,13 @@ So my grandfather, we were at my grandparents' house, his father's house, and my
 That's
 
 [02:20:50] Caller 40 (Sharon):  
-That's. My grandfather assumed right away I was afraid, so he said, "Listen, the dead can't hurt you. When they die, they're like a dog. It's the end of them." And he was sort of an atheistic person. My grandmother was very religious, Catholic, but he was atheist. Anyway, he was Russian as well, and he. After that, I kept hearing my grand my father's voice call me in my ear, in my left ear. You know, when your parent calls you and they want it, you want your attention.
+That's. My grandfather assumed right away I was afraid, so he said, "Listen, the dead can't hurt you."
+
+[02:20:59] Art Bell:  
+Right.
+
+[02:20:59] Caller 40 (Sharon):  
+"When they die, they're like a dog. It's the end of them." And he was sort of an atheistic person. My grandmother was very religious, Catholic, but he was atheist. Anyway, he was Russian as well, and he. After that, I kept hearing my grand my father's voice call me in my ear, in my left ear. You know, when your parent calls you and they want it, you want your attention.
 
 [02:21:34] Art Bell:  
 Yes.

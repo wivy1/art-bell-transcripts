@@ -188,7 +188,7 @@ Well, it's a fault. There's a fault over there that's fairly active, and it in t
 Huh.
 
 [00:20:57] Whitley Strieber:  
-We'll just have to wait and see. It could just subside again.
+We'll just have to wait and see. It could just subside again without any-
 
 [00:21:00] Art Bell:  
 That's what we have to do. Yeah. Well, sure. But that's what we always have to do with Mother Nature: is wait and see. And as he mentioned, they're not Republicans. They're not Democrats. This Mother Nature, she's completely without political persuasion whatsoever. She's just going to do what she's going to do, and we, human beings, have to wait and see. Well, now there is one other possibility, and we'll talk about that in a moment.

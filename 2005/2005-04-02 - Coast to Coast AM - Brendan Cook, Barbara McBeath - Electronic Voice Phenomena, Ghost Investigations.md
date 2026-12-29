@@ -2355,13 +2355,16 @@ You're hard to hear, hon. You're going to have. Yeah.
 Can you hear me now?
 
 [02:42:29] Art Bell:  
-That's much better.
+That's much better, yes.
 
 [02:42:30] Caller 10:  
-Yes. Okay. It's really great to speak with you, my favorite talk show host and my favorite guest.
+Okay. It's really great to speak with you, my favorite talk show host and my favorite guest.
 
 [02:42:35] Art Bell:  
 Thank you.
+
+[02:42:36] Brendan Cook:  
+Oh, thank you.
 
 [02:42:36] Caller 10:  
 I have a brother who is an electronics genius, and I have really tried to take the George Meek ball and run with it, trying to find any of his relatives or associates to glean any information on reproducing the equipment, I've been unsuccessful. So I wanted to ask you, Art or Barbara or Brenda, Barbara or Brendan, who, if you might know anybody who has a bit more information for my brother to, you know, grab onto this and really try to make a go of it.
@@ -2547,13 +2550,31 @@ I was working.
 I was working.
 
 [02:48:18] Caller 12 (Laurie):  
-I mean, That sounded a bit different that time because I'm on the phone, I guess.
+I mean, that sounded a bit different that time.
+
+[02:48:20] Art Bell:  
+Did it?
+
+[02:48:20] Caller 12 (Laurie):  
+Because I'm on the phone.
+
+[02:48:21] Art Bell:  
+Really?
+
+[02:48:21] Caller 12 (Laurie):  
+I guess.
 
 [02:48:22] Art Bell:  
-Really? Really?
+Really?
 
 [02:48:23] Caller 12 (Laurie):  
-Yeah, because I wasn't listening to my radio just now. I'm just listening to you guys on the phone, so maybe it didn't quite sound like that, like what I thought.
+Yeah, because I wasn't listening to my radio just now. I'm just listening to you guys on the phone, so-
+
+[02:48:27] Art Bell:  
+So you-
+
+[02:48:27] Caller 12 (Laurie):  
+Maybe it didn't quite sound like that, like what I thought.
 
 [02:48:30] Art Bell:  
 You know, it ought to come over on the phone and the radio just the same way.
@@ -2664,7 +2685,13 @@ I'm researching that now.
 You're on it now, huh? All right. First-time caller line, you're on the air with the GIS. Hello.
 
 [02:52:20] Caller 15:  
-Hello. Hi. I'm calling from Calgary, Alberta.
+Hello.
+
+[02:52:20] Art Bell:  
+Hi.
+
+[02:52:20] Caller 15:  
+I'm calling from Calgary, Alberta.
 
 [02:52:23] Art Bell:  
 Oh yes, ma'am.

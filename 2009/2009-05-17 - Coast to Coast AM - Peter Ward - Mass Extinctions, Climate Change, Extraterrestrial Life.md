@@ -299,7 +299,19 @@ Well, that's the big hope, isn't it? Except that how much has SETI spent? 50 yea
 Well, 50 years is long, but it's not that long. In other words, anything transmitted at the speed of light would only be 50 years out by now, or 50 light years out by now, and that's not that far.
 
 [00:50:03] Peter Ward:  
-That's true, but nevertheless, within 50 light years, we have many hundreds of other stars, hundreds, and so we're talking enough numbers that it's just starting to get a little more significant. You're right. I mean, it's still early days, but it is not the earliest days. I mean, we're not in that first flush anymore.
+That's true, but nevertheless, within 50 light years, we have many hundreds of other stars, hundreds, and so we're talking
+
+[00:50:10] Art Bell:  
+It's true.
+
+[00:50:10] Peter Ward:  
+enough numbers that it's just starting to get a little more significant. You're right. I mean, it's still early days, but it is not the earliest days. I mean, we're not in that
+
+[00:50:19] Art Bell:  
+Right.
+
+[00:50:19] Peter Ward:  
+first flush anymore.
 
 [00:50:22] Art Bell:  
 In fact, I also know Seth rather well, and he said to me a show or two ago, which is quite a while now, that if they don't find life, I can't remember what he said in the next x number of years, decades, whatever, that it might begin to be safe to say there is not life within you know a certain range. It simply isn't there, and they may be forced at some point to actually admit that. He did say that.

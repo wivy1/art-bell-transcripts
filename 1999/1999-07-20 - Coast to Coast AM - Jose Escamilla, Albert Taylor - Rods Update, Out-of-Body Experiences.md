@@ -3070,7 +3070,13 @@ That would add a different level of realism.
 Yes, it would.
 
 [03:01:12] Caller 16:  
-Well, it also got me into a little difficulty because I was stuck in the body. I couldn't move the body, like you say, the paralysis.
+Well, it also got me into a little difficulty because I was stuck in the body. I couldn't move the body.
+
+[03:01:18] Albert Taylor:  
+Right.
+
+[03:01:18] Caller 16:  
+Like you say, the paralysis.
 
 [03:01:20] Albert Taylor:  
 Right.
@@ -3190,13 +3196,13 @@ All right. Albert, we'll have you back again, of course.
 Art, it has been a pleasure.
 
 [03:04:47] Art Bell:  
-It always is.
+Um, it always is. Albert, thank-
 
 [03:04:48] Albert Taylor:  
-And give my regards to Ramona, and I will be talking to you later.
+And, and give my regards to Ramona, and I will be talking to you later.
 
 [03:04:52] Art Bell:  
-Good night, my friend.
+Good night, my- Good night, my friend.
 
 [03:04:53] Albert Taylor:  
 Good night.

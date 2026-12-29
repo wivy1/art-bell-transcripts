@@ -2391,11 +2391,14 @@ Huh.
 [02:29:46] Art Bell:  
 You know, it makes me wonder. I mean, are they going to catch anybody, and or are they just going to spoil air travel for the rest of the world? It's really not a great deal of fun traveling internationally these days. It really isn't. Wildcard line, you're on the air. Hello.
 
-[02:30:03] Caller 55 (Chris):  
+[02:30:05] Art Bell:  
+Hello.
+
+[02:30:06] Caller 55 (Chris):  
 Hello.
 
 [02:30:07] Art Bell:  
-Hello. Yes, turn your radio off, please.
+Go- go- yes, turn your radio off, please.
 
 [02:30:10] Caller 55 (Chris):  
 There we go. Yes. This is Chris in Ramona, California, Eastern San Diego County.

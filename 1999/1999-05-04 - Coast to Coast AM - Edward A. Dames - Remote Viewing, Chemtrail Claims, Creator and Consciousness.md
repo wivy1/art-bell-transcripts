@@ -2708,13 +2708,22 @@ So the idea in the collective consciousness and unconscious, the matrix - that's
 Okay. West of the Rockies, you're on the air with Major Ed Dames. Not a lot of time.
 
 [03:26:24] Caller 20 (Les):  
-Good evening, Art. Good evening, Ed. This is Les in Lacey, Washington, listening to you guys on KOMO 1000.
+Good evening, Art. Good evening, Ed.
+
+[03:26:25] Art Bell:  
+Hi.
+
+[03:26:25] Caller 20 (Les):  
+This is Les in Lacey, Washington, listening to you guys on KOMO 1000.
+
+[03:26:29] Edward A. Dames:  
+Good evening.
 
 [03:26:29] Art Bell:  
-It's a monster.
+The monster, yes.
 
-[03:26:29] Caller 20 (Les):  
-Yes. And I wanted to pose a question to Art, I mean to Ed, in regards to these angelic beings. Do you feel that the remote viewing is giving you a better means to understand what they're trying to achieve on Earth, or giving us a better means that we might be able to, through prayer, communicate with them to achieve things that are towards the betterment of humanity?
+[03:26:30] Caller 20 (Les):  
+And I wanted to pose a question to Art, I mean to Ed, in regards to these angelic beings. Do you feel that the remote viewing is giving you a better means to understand what they're trying to achieve on Earth, or giving us a better means that we might be able to, through prayer, communicate with them to achieve things that are towards the betterment of humanity?
 
 [03:26:57] Edward A. Dames:  
 Yes, in all regards, yes.

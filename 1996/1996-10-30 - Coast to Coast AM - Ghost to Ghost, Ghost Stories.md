@@ -1059,7 +1059,13 @@ In Albany, Oregon.
 All right.
 
 [00:59:08] Caller 13:  
-And this has happened, oh, '83, '84. I was in the Navy at the time, out in the middle of the Indian Ocean on an aging oiler called the USNS Passumpsic.
+And this has happened, oh, '83, '84. I was in the Navy at the time,
+
+[00:59:15] Art Bell:  
+Mm-hmm.
+
+[00:59:16] Caller 13:  
+out in the middle of the Indian Ocean on an aging oiler called the USNS Passumpsic.
 
 [00:59:23] Art Bell:  
 I'll be darned.
@@ -1548,10 +1554,10 @@ Very good, Paul.
 I have two stories for you. One is scary, and one is odd.
 
 [01:20:43] Art Bell:  
-All right. Let's take the scary one. Okay.
+All right. Let's take the scary one.
 
-[01:20:46] Caller 17 (Paul):  
-Well, in 1979, I had picked up a mask for Halloween, and it was like a mask of an old lady, like a hag.
+[01:20:45] Caller 17 (Paul):  
+Okay. Well, in 1979, I had picked up a mask for Halloween, and it was like a mask of an old lady, like a hag.
 
 [01:20:57] Art Bell:  
 Oh yes.
@@ -1771,7 +1777,13 @@ Anyway, my daughter would occasionally run to the basement stairs. And yell, be 
 Sure.
 
 [01:36:33] Caller 19 (Ron):  
-One night, I went into her bedroom to read her bedtime story, and we had a large, overstuffed chair sitting next to her bed, and I sat down in the chair, and it was like I had walked into a meat locker. I mean, it was so cold that it took my breath away. And my daughter screamed, "Daddy, get off of Daggett!"
+One night, I went into her bedroom to read her bedtime story, and we had a large, overstuffed chair sitting next to her bed, and I sat down in the chair, and it was like I had walked into a meat locker. I mean, it was so cold that it took my breath away.
+
+[01:36:52] Art Bell:  
+Cold. Uh-huh.
+
+[01:36:54] Caller 19 (Ron):  
+And my daughter screamed, "Daddy, get off of Daggett!"
 
 [01:36:59] Art Bell:  
 Oh my!

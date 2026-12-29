@@ -1486,7 +1486,13 @@ Okay.
 And oh, I know, I know. Give us a few, if you wouldn't mind, a few O.J. Simpsons.
 
 [01:16:43] David John Oates:  
-Ah, yes. Okay. You know what? I've got a slight problem with O.J. I'm. Well, no, not on radio, I don't. I've actually signed an exclusive television broadcast agreement for O.J. Simpson. Okay. All right. Well, there shortly. But now let me. But that's only for television. So let me just play a couple.
+Ah, yes. Okay. You know what? I've got a slight problem with O.J. I'm. Well, no, not on radio, I don't. I've actually signed an exclusive television broadcast agreement for O.J. Simpson
+
+[01:16:56] Art Bell:  
+Okay. All right. Well, you-
+
+[01:16:57] David John Oates:  
+that will air shortly. But now let me. But that's only for television. So let me just play a couple.
 
 [01:17:03] Art Bell:  
 Okay. Okay. Good.
@@ -1807,7 +1813,19 @@ Oh, that's right. Yes.
 All right. So that we all get some understanding of what we're talking about, right? It's going to be a crude way of doing it. You're going to hold a phone up to a recorder, but I listened earlier and it came through okay.
 
 [01:28:16] David John Oates:  
-Yep. Okay. And the reversal says an an excuse me an an answer no mistake divorce error. It's a simple metaphor an answer no mistake divorce error and it and it's reflection of your desire to want this to go very very smoothly. I don't want any mistakes here. Okay, holding the speaker up the phones will be a solution, but make sure you do this correctly, Dave. Okay, okay, okay. Here we go.
+Yep. Okay. And the reversal says an an excuse me an an answer no mistake divorce error. It's a simple metaphor an answer no mistake divorce error and it and it's reflection of your desire to want this to go very very smoothly. I don't want any mistakes here. Okay, holding the speaker up the phones will be a solution,
+
+[01:28:42] Art Bell:  
+All right.
+
+[01:28:42] David John Oates:  
+but make sure you do this correctly, Dave.
+
+[01:28:44] Art Bell:  
+Okay, okay.
+
+[01:28:45] David John Oates:  
+Okay. Here we go.
 
 [01:28:48] Art Bell (reversed recording):  
 Answer no mistake divorce error. Answer no mistake divorce error. Answer no mistake divorce error.

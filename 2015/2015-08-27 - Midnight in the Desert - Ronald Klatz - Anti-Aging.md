@@ -1227,7 +1227,7 @@ Well, there are those who say that it has been cured. It was cured back in the 1
 And what are they talking about?
 
 [01:20:04] Ronald Klatz:  
-If you and if you listen to any of the cancer researchers, the cure is always right around the bend, this is a you know, like I said, there's more politics in medicine than there are.
+If you and if you listen to any of the cancer researchers, the cure is always right around the bend. And, well, boy, this is a... You know, like I said, there's more politics in medicine than there are.
 
 [01:20:20] Art Bell:  
 Just tell the truth. What's the deal with cancer?

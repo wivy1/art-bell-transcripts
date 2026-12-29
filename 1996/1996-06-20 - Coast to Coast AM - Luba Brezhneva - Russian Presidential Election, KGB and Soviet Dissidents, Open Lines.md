@@ -609,7 +609,7 @@ Yeah.
 So, I understand why some of the Russian people want, yeah, what they used to have. And
 
 [00:59:14] Luba Brezhneva:  
-Yeah, they have the nostalgia of this old good days because not only because it was the time of their youth or you know their love or their life, but because they really have nostalgia because you know it's any system you know has some positive sides too. It seems to me even if I hated communism, this stupid idea. But anyway, we cannot deny this. Even Soviet system had some positive sides. Everybody had a job. Everybody had a roof above their heads. Everybody had some bread, some food, or some clothes. They had something. Now most of people don't have anything.
+Yeah, they have the nostalgia of this old good days because not only because it was the time of their youth or you know their love or their life, but because they really have nostalgia because you know it's any system you know has some positive sides too. It seems to me even if I hated communism and socialism, this stupid idea. But anyway, we cannot deny this. Even Soviet system had some positive sides. Everybody had a job. Everybody had a roof above their heads. Everybody had some bread, some food, or some clothes. They had something. Now most of people don't have anything.
 
 [00:59:59] Art Bell:  
 All right, Luba, hold on. We'll be right back to you. Luba Brezhnev is my guest. If you have a question, we're going to devote the next half hour heavily to the phones.

@@ -650,10 +650,22 @@ When did the news reach you, Stuart, that I had written a book called The Quicke
 A few people emailed me to let me know. I mean, I don't know when your book came out, but was it like about nine months or a year ago or something?
 
 [01:13:03] Art Bell:  
-Oh, longer than that. Yeah, a couple of years ago.
+Oh, longer than that.
+
+[01:13:04] Stuart Wilde:  
+Yeah.
+
+[01:13:04] Art Bell:  
+A couple of years ago.
 
 [01:13:05] Stuart Wilde:  
-Was it? Yeah, yeah, yeah. I mean, it's no big deal. I don't mind. And also, I'm sure you're aware that nobody can copyright a title.
+Was it? Yeah, yeah.
+
+[01:13:06] Art Bell:  
+Three, maybe.
+
+[01:13:06] Stuart Wilde:  
+Yeah. I mean, it's no big deal. I don't mind. And also, I'm sure you're aware that nobody can copyright a title.
 
 [01:13:13] Art Bell:  
 Right.
@@ -1112,7 +1124,7 @@ Wow.
 So much so that like we gave up watching it because like you know you can't look up forever before you get a pain in the neck. And it's like sort of so amazing that like here's a group of people that are doing some stuff that's really conscious and that's really let's say out there because it's like meditative or it's very trancey, and hey they're watching and they're watching ordinary people and they're watching anybody that's doing anything strange and they're right there. I mean, there's, well, as you know, hundreds of thousands of sightings now, you know
 
 [01:46:53] Art Bell:  
-Well it probably means that whatever is going on. I worry a lot about Earth and maybe they worry a lot about Earth. In other words, maybe what occurs in our dimension may in some way affect theirs and they may be looking at us right now and they may be saying, "Boy, these people are really screwing it up." I mean, look at the ozone, look at the ice packs melting, look at among the fish and the crabs, and the I could go on and on and on about the environmental troubles we're having right now, and maybe they're looking at us and saying, "Look at that lower dimensional infestation! Look what they're doing to us!"
+Well it probably means that whatever is going on. I worry a lot about Earth and maybe they worry a lot about Earth. In other words, maybe what occurs in our dimension may in some way affect theirs and they may be looking at us right now and they may be saying, "Boy, these people are really screwing it up." I mean, look at the ozone, look at the ice packs melting, look at the diseases among the fish and the crabs, and the... I could go on and on and on about the environmental troubles we're having right now, and maybe they're looking at us and saying, "Look at that lower dimensional infestation! Look what they're doing to us!"
 
 [01:47:31] Stuart Wilde:  
 Yeah, I mean we maybe look real cruddy, you know. I mean it's sad, and somehow we have to just become more and more aware, you know.
@@ -1196,7 +1208,13 @@ I was there and I had a tour. I went the same places you did, pretty much. But I
 Yes.
 
 [01:58:39] Art Bell:  
-And he has a really hardcore view, and he says the Egyptians built the pyramids, and there's quite a bit of evidence to indicate they did. But the place where Zahi stops is when you ask him, "well, Zahi, how did they do it?" And he goes, "Ah, but Art, that is the mystery, isn't it?" Yes. So he doesn't have the slightest idea, nor does anybody else.
+And he has a really hardcore view, and he says the Egyptians built the pyramids, and there's quite a bit of evidence to indicate they did. But the place where Zahi stops is when you ask him, "well, Zahi, how did they do it?" And he goes, "Ah, but Art, that is the mystery, isn't it?"
+
+[01:58:57] Stuart Wilde:  
+Yes.
+
+[01:58:57] Art Bell:  
+So he doesn't have the slightest idea, nor does anybody else.
 
 [01:59:01] Stuart Wilde:  
 Yes, I know. So he controls the whole of the plateau, so he's the one that says, Hey, we'll send a robot up the tunnel at the top of the Queen's Chamber. We won't, you know, we'll dig up underneath the pool of the pyramid, or we won't.
@@ -1967,10 +1985,16 @@ Maybe that's to be our final reward for some or hell.
 There was someone there talking, and it's all faint to me now. I didn't bother taking notes or anything. I didn't believe it was real. I thought it was a dream.
 
 [02:48:45] Art Bell:  
-Pretty good one, I must say. You pop through, you make that wonderful spiritual trip, and you end up in a bar. West of the Rockies, you're on the air with Stuart Wilde. Hi. Hello.
+Pretty good one, I must say. You pop through, you make that wonderful spiritual trip, and you end up in a bar. West of the Rockies, you're on the air with Stuart Wilde. Hi.
 
-[02:48:58] Caller 9:  
-Hello. Yes, I've never seen a UFO or anything.
+[02:48:57] Caller 9:  
+Hello.
+
+[02:48:58] Art Bell:  
+Hello.
+
+[02:48:59] Caller 9:  
+Yes, I've never seen a UFO or anything.
 
 [02:49:02] Art Bell:  
 That's okay.
