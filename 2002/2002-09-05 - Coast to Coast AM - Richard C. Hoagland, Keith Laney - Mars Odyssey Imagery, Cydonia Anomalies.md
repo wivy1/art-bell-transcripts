@@ -1841,7 +1841,13 @@ Yeah, but Richard, what you must be suggesting here, before you go on, is that K
 That's a possibility.
 
 [01:14:05] Art Bell:  
-Where he was supplied with his real image, real image, and obviously the image on the left is tremendously noisier, and there's not nearly so much detail in it.
+Where he was supplied with his real image.
+
+[01:14:08] Richard C. Hoagland:  
+Real image.
+
+[01:14:08] Art Bell:  
+And obviously the image on the left is tremendously noisier, and there's not nearly so much detail in it.
 
 [01:14:15] Richard C. Hoagland:  
 Now go to image number 4. This is kind of my crème de la crème.
