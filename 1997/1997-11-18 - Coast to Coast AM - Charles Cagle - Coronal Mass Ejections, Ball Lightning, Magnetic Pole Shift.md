@@ -509,7 +509,7 @@ I have. I've taken it to a number of people, and you, but the spectrum of what t
 Right.
 
 [00:40:51] Charles Cagle:  
-And he got to paying a conscience one day, and he said, "What am I doing, building bombs? I ought to be building young minds." And so he quit and took a job at a small college. At a cost, I would suspect of $40,000 or $50,000 a year.
+And he got a pang of conscience one day, and he said, "What am I doing, building bombs? I ought to be building young minds." And so he quit and took a job at a small college. At a cost, I would suspect of $40,000 or $50,000 a year.
 
 [00:41:05] Art Bell:  
 All right, we're at a break point here. We have to break, so we'll finish this and pick up on the relationship when we come back. This is Coast to Coast AM.
@@ -707,10 +707,10 @@ Well, okay. The sun flare actually typically is a result of the intersection of 
 A flare?
 
 [00:54:25] Charles Cagle:  
-Yes, solar flares. If the Earth was in you know within range, it incinerated. But luckily, we're 93 million miles out.
+Yes, solar flares. If the Earth was in you know within range, it incinerated. But luckily, we're 93 million miles out, so...
 
 [00:54:32] Art Bell:  
-So good.
+Good.
 
 [00:54:33] Charles Cagle:  
 But typically, when we get hit by a coronal mass ejection, you know that it really bounces the magnetic field around of the Earth. It changes the position of the ionosphere, so you get those neat skips.
@@ -1679,7 +1679,7 @@ Where are you?
 I'm in San Antonio.
 
 [01:54:16] Art Bell:  
-San Antonio, right?
+San Antone, all right.
 
 [01:54:17] Caller 10:  
 Yeah. Was a question just asked about? We had enough power to generate a our own magnetic field.

@@ -14,16 +14,16 @@ Once again, here I am. It's a very very interesting morning. Water discovered on
 Yes, I'm here.
 
 [00:02:43] Art Bell:  
-All right, where are you located?
+All right, where, where are you located?
 
 [00:02:45] Lee Shargel:  
 I'm located in Fort Lauderdale, Florida.
 
 [00:02:47] Art Bell:  
-Oh my! Well, thank you for getting up at this hour. It's yes,
+Oh my! Well, thank you for getting up at this hour. It's-
 
-[00:02:52] Lee Shargel:  
-And it's late.
+[00:02:51] Lee Shargel:  
+Yep, and it's late.
 
 [00:02:52] Art Bell:  
 Yeah, it's after four o'clock in the morning in Fort Lauderdale. Would you fill us in, please, first on your background? You have a doctorate in what?
@@ -386,7 +386,13 @@ Interestingly, the Ku band is exactly where the satellite dish outside my home i
 Well, you might just get another signal. Only problem is, all you're going to hear is just a bunch of beeps and squeal.
 
 [00:18:15] Art Bell:  
-All right, look. You have to be able to translate it. I want you to be able to take some calls, some questions from the audience. Are you willing to do that?
+All right, look, Doctor.
+
+[00:18:16] Lee Shargel:  
+You have to be able to translate it.
+
+[00:18:17] Art Bell:  
+I want you to be able to take some calls, some questions from the audience. Are you willing to do that?
 
 [00:18:22] Lee Shargel:  
 Yes, I am. But I also wanted to mention that this information is all contained in my book.
@@ -539,10 +545,16 @@ They're going to call Art Bell. That's what they're going to do.
 All right, thank you. Or what's going to happen when nothing happens? And that's possible. I have to allow that's possible. Look, I'm just a talk show host, but I have I don't know how many people now like you, Doctor, who are saying the things that you're saying, and I just can't ignore it. Plus, I've got this hard data that's beginning to come from the astronomical community. Well, I guess I shouldn't say hard data until I really get it. Your photographs included, but I've got all of these astronomers who are quietly saying, "Oh yeah, something's going on."
 
 [00:29:14] Lee Shargel:  
-But Oh no!
+This, this-
+
+[00:29:14] Art Bell:  
+But-
+
+[00:29:15] Lee Shargel:  
+This is real.
 
 [00:29:15] Art Bell:  
-We don't want to talk about it yet.
+Oh no, we don't want to talk about it yet.
 
 [00:29:17] Lee Shargel:  
 This well, a lot of people don't want to talk about it because they don't. A lot of people right now in the scientific community are sitting on a fence. They don't want to come out and say definitively what they believe it is because, if it turns out not to be that, they are afraid that they're going to look like they're going to be hung out to dry.
@@ -869,10 +881,10 @@ But it gets larger and larger and larger the farther it travels.
 Yeah, I think the best analogy is the rock thrown out in the middle of a pond.
 
 [00:39:57] Lee Shargel:  
-Right,
+Right. It just goes on forever.
 
-[00:39:57] Art Bell:  
-Everybody goes down forever. West of the Rockies, you're on the air with Doctor Shargel. Hello.
+[00:39:58] Art Bell:  
+Everybody can understand that. Uh-huh. West of the Rockies, you're on the air with Doctor Shargel. Hello.
 
 [00:40:02] Caller 10 (John):  
 Hi, this is John Doug. Oh,

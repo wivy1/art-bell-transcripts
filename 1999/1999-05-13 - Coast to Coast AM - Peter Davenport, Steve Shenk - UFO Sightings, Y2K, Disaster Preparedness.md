@@ -266,7 +266,13 @@ Yeah, what we would really prefer, if anybody saw that or any other sighting thi
 That's really easy. The only problem is we're still only at about 30% of the public with a computer capability.
 
 [00:29:45] Peter Davenport:  
-Right. Let me give out my mailing address. People are certainly welcome to send us written reports. Our mailing address in Seattle, Art, the first line is NUFORC for National UFO Reporting Center. The next line is P.O. Box 45623, 45623. Right. Third line is University Station, and the fourth and last line is Seattle, Washington, zip code 98145.
+Right. Let me give out my mailing address. People are certainly welcome to send us written reports. Our mailing address in Seattle, Art, the first line is NUFORC for National UFO Reporting Center. The next line is P.O. Box 45623, 45623.
+
+[00:30:04] Art Bell:  
+Right.
+
+[00:30:05] Peter Davenport:  
+Third line is University Station, and the fourth and last line is Seattle, Washington, zip code 98145.
 
 [00:30:15] Art Bell:  
 And that's also good for donations because you operate on a shoestring up there, I know. And so a few bucks would be really nice if people could send it off. At the expense of boring people, let's give it one more time. The address, please.
@@ -2558,13 +2564,13 @@ Yeah, it's pretty cool. It's right before Spirits in the Material World.
 All right, Spirits in the Material World. Madonna was one of those, right? He is. Wildcard line, you're on the air.
 
 [03:03:58] Caller 19 (Dave):  
-Let me turn on my radio.
+Let me turn down my radio.
 
 [03:04:00] Art Bell:  
 That's good.
 
 [03:04:01] Caller 19 (Dave):  
-Hi, this is Dave from San Jose.
+Hi, Art, this is Dave from San Jose.
 
 [03:04:02] Art Bell:  
 Hey, Dave.

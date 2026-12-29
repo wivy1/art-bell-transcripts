@@ -2168,7 +2168,10 @@ I would just urge patience. We'll get back to you. I promise. It takes us a litt
 Thank you very much, Andrew.
 
 [02:38:55] Andrew Gause:  
-Always a pleasure.
+Always a pleasure, Art.
+
+[02:38:56] Art Bell:  
+Take-
 
 [02:38:56] Andrew Gause:  
 Keep up the good work.

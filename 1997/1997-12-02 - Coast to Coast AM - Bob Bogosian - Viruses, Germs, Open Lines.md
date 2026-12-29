@@ -51,7 +51,7 @@ Huh. I don't know. I tell you, I was laughing, rolling over, laughing at this gu
 Worked with Charles Darwin. Yeah, I think he was. Oh no, he's real.
 
 [00:13:57] Caller 1 (Vince):  
-But Charles Darwin has been dead for over 100 years.
+But Art, Charles Darwin has been dead for over 100 years.
 
 [00:14:00] Art Bell:  
 Well, this guy was a very old guy. It's entirely possible.
@@ -75,9 +75,15 @@ As far as one of the strangest and kind of funny things also was when Richard Ho
 Yeah.
 
 [00:14:41] Caller 1 (Vince):  
-You remember they had that that Magic Comes Back commercial they played on March 13th, the day of the. I think the Old Navy stores are playing it up myself.
+You remember they had that that Magic Comes Back commercial they played on March 13th, the day of the-
 
-[00:14:50] Art Bell:  
+[00:14:47] Art Bell:  
+I think the Old Navy stores are playing it up myself.
+
+[00:14:51] Caller 1 (Vince):  
+That could be.
+
+[00:14:51] Art Bell:  
 Because they really they continue to do things that are right up the Hoagland alley. All the sales they have, it's there's some big mystery about the Old Navy stores. I don't know if it's what Richard Hoagland says, but there is something there. It's weird.
 
 [00:15:03] Caller 1 (Vince):  
@@ -93,7 +99,13 @@ That was March 13th. That the Phoenix UFO incident.
 Well, either there's something serious there, or they've got a grand sense of humor, and they're playing along.
 
 [00:15:21] Caller 1 (Vince):  
-And the funniest thing was when Richard Hoagland. Now, this was-I was rolling over listening when he, Richard Hoagland, said, "Wear your tetrahedrons and go to Old Navy stores and tell them you're there for the meeting." I know. I know. That was. That is so bizarre. It's.
+And the funniest thing was when Richard Hoagland. Now, this was-I was rolling over listening when he, Richard Hoagland, said, "Wear your tetrahedrons and go to Old Navy stores and tell them you're there for the meeting."
+
+[00:15:31] Art Bell:  
+I know. I know.
+
+[00:15:32] Caller 1 (Vince):  
+That was- That is so bizarre. It's unreal.
 
 [00:15:35] Art Bell:  
 Well, if you think that's bizarre, thanks, Vince. You should hear what the results of that were. Ah, that was some of the funniest stuff I ever read my whole life. I was getting email after email from people who did it and said the clerk said, "Oh no, my God, here comes another one." It was a riot. West of the Rockies, you're on the air.
@@ -438,10 +450,16 @@ Pretty good. I called you not too long ago about werewolves.
 Yes, well, you-that was pretty ominous, huh?
 
 [00:29:42] Caller 6 (Jesse):  
-Yeah, actually, that's why I called. You know what I'd like you to do, if you could, is see if you can't maybe find an expert on werewolves. I know there's got to be one out there somewhere, because there's something about that guy's voice.
+Yeah, actually, that's why I called. You know what I'd like you to do, if you could, is see if you can't maybe find an expert on werewolves. I know there's got to be one out there somewhere, because there's something about that guy's voice that-
 
 [00:29:57] Art Bell:  
-Well, there's be honest, frank with you. There's honest with you. There's something odd about you too.
+Well, there's- be hon- frank with you, there's-
+
+[00:29:59] Caller 6 (Jesse):  
+Familiar.
+
+[00:29:59] Art Bell:  
+Honest with you. There's something odd about you too.
 
 [00:30:03] Caller 6 (Jesse):  
 Here we go again.
@@ -462,10 +480,10 @@ Well, I can't help it.
 I know that's what I'm trying to tell you. It's like when you sleep. I'm sure you can't help what you do. You know what I mean?
 
 [00:30:28] Caller 6 (Jesse):  
-Well, you know what? You're starting to make me nervous now. I'm thinking about maybe tying one of my ankles to the bed or something tonight.
+Well, you know what? You're starting to make me nervous now. I'm thinking about maybe tying one of my ankles to the bed or something tonight, but-
 
 [00:30:35] Art Bell:  
-But well, I'm not. I'm not certainly not saying that you should do something like that, but it would answer some questions, Jesse.
+Well, I'm not. I'm not certainly not saying that you should do something like that, but it would answer some questions, Jesse.
 
 [00:30:43] Caller 6 (Jesse):  
 No, I don't actually have too many questions. It's just that things still keep happening.
@@ -552,7 +570,13 @@ Ah, that makes sense to me. I have one other thing.
 Yes, sir.
 
 [00:32:42] Caller 7 (GW):  
-Just about if time travel actually was possible by way of machines, yes, and such like that, wouldn't the timeline just become all like encompassed in one thing? Wouldn't there be like there would be absolutely no time? There'd have to be a bunch of laws, and it seems like those people would break those laws time.
+Just about if time travel actually was possible by way of machines-
+
+[00:32:46] Art Bell:  
+Yes.
+
+[00:32:47] Caller 7 (GW):  
+And such like that, wouldn't the timeline just become all like encompassed in one thing? Wouldn't there be like there would be absolutely no time? There'd have to be a bunch of laws, and it seems like those people would break those laws all the time.
 
 [00:33:01] Art Bell:  
 What people breaking laws?

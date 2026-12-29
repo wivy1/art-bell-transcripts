@@ -218,7 +218,10 @@ Really.
 You got to hit him again.
 
 [00:23:56] Art Bell:  
-Really say that?
+Really.
+
+[00:23:56] Caller 3:  
+I heard say that.
 
 [00:23:58] Art Bell:  
 Oh my God, that-that's really something. I-I mean, so in other words, you-you know, I have no-I guess nobody has a way of really understanding how long it takes the brain to put it in quotes die. But the fact that you were hearing that-were you still in your body? Did you have any physical sensation that that felt like it was like you were out of your body at all?
@@ -1151,16 +1154,25 @@ I think it is obviously interesting. We simply don't know enough about this, and
 Let me run this one by you. I have interviewed many over the years who have had NDEs, doctor, and I once interviewed a young lady named Sarah, and I have never had a story stop me in my tracks the way this one did. She had this. She was hit by a car. She was definitely clinically dead, and she was thrown way into the air. I mean, it was a terrible accident, and she described her NDE was so specific, doctor, that she talked about actually moving to the other side, down long halls full of different rooms, and she got to look into these rooms, and in some she saw people apparently suffering, and others she saw great visions. It was just so incredibly detailed and told with such conviction that you knew it was true. How many NDEs do you get of that caliber?
 
 [01:36:15] Sam Parnia:  
-I haven't. I have to admit, I haven't ever seen or spoken to anybody who's told me that they've seen, for example, different rooms. It's difficult for me to comment on that, but certainly,
+I haven't. I have to admit, I haven't ever seen or spoken to anybody who's told me that they've seen, for example, different rooms. It's difficult for me to comment on that, but certainly, I would have to say-
 
 [01:36:28] Art Bell:  
 I just meant detail. I meant detail. That kind of detail.
 
+[01:36:31] Sam Parnia:  
+Oh, detail?
+
 [01:36:32] Art Bell:  
-Yes,
+Yes.
 
 [01:36:33] Sam Parnia:  
-The vast majority of people that I have interviewed have had very specific details of what they've seen, what they've experienced, and it's been very touching for me, very moving. Really, it's really added an insight into to my for my personal life, but also for my professional life. Talking to these people.
+The vast majority of people that I have interviewed have had very specific details of what they've seen, what they've experienced.
+
+[01:36:38] Art Bell:  
+Huh.
+
+[01:36:39] Sam Parnia:  
+And it's been very touching for me, very moving. Really, it's really added an insight into to my for my personal life, but also for my professional life. Talking to these people.
 
 [01:36:51] Art Bell:  
 Are you still practicing?

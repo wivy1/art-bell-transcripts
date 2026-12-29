@@ -77,10 +77,16 @@ Absolutely astounding, Linda. Astounding report, just astounding. Linda, thank y
 Yes.
 
 [00:16:41] Art Bell:  
-And we will do this once again next week. Okay. Okay.
+And we will do this once again next week.
+
+[00:16:45] Linda Moulton Howe:  
+Okay.
+
+[00:16:46] Art Bell:  
+Okay?
 
 [00:16:46] Linda Moulton Howe:  
-Look forward.
+Look forward to-
 
 [00:16:47] Art Bell:  
 Take care, Linda Moulton Howe. I'm Art Bell.
@@ -809,13 +815,25 @@ Approximately two and a half years ago, I was working a 6 to 2 shift, and 6 p.m.
 Well, excuse me? A brown figure.
 
 [01:03:53] Caller 2:  
-A brown figure. Now, now when I say brown, usually it's a low light situation. Okay. Right. Brown is the closest color I can say it was.
+A brown figure. Now, now when I say brown, usually it's a low light situation. Okay. And
+
+[01:03:58] Art Bell:  
+Right.
+
+[01:03:58] Caller 2:  
+Brown is the closest color I can say it was.
 
 [01:04:01] Art Bell:  
 Okay.
 
 [01:04:02] Caller 2:  
-Okay. Immediately, I point my weapon at him. Okay. You know, and I tell him to freeze. And about that time, the door starts closing on me. All right. Now it was instinctual at that time, and I had I shot off two rounds through the door, and because the door was coming in at me at an angle, I always got hit by the door, which would have put me in a bad situation because I could have lost my weapon.
+Okay. Immediately, I point my weapon at him. Okay. You know, and I tell him to freeze. And about that time, the door starts closing on me. All right. Now it was instinctual at that time, and I had I shot off two rounds through the door, and because the door was coming in at me at an angle, I always got hit by the door, which would have put me in a bad situation
+
+[01:04:22] Art Bell:  
+Sure.
+
+[01:04:22] Caller 2:  
+because I could have lost my weapon.
 
 [01:04:24] Art Bell:  
 Understood.
@@ -1475,7 +1493,7 @@ In the early '70s, I was on a radar picket ship, and we were spying on Cuba. And
 Oh my!
 
 [01:42:00] Caller 8:  
-And then I got transferred to NATO, and I don't know if you know, but right after Gerald Ford became president, there was a front page article in the Rome Daily American that said, "Now that Gerald Ford is president, they're going to announce to the world that there are aliens on the planet," and it would be in about two weeks. And nothing else ever got printed, but that was on the front page of the Rome Daily American. And then I became aware that that NATO was full of these people. They had they were in human bodies, but they were not from this planet. And I've had a lot of experiences like that. I finally told the universe, I don't want anything else to do with this, and it quit happening for about 15 years. And then all of a sudden it started happening again. And you know, they're not nice people. They're behind all this genetic engineering stuff. And last year I saw this creature they had crossed between a human and an ape. It was the saddest thing you ever saw. This thing wasn't an ape, and it wasn't.
+And then I got transferred to NATO, and I don't know if you know, but right after Gerald Ford became president, there was a front page article in the Rome Daily American that said, "Now that Gerald Ford is president, they're going to announce to the world that there are aliens on the planet," and it would be in about two weeks. And nothing else ever got printed, but that was on the front page of the Rome Daily American. And then I became aware that that NATO was full of these people. They had they were in human bodies, but they were not from this planet. And I've had a lot of experiences like that. I finally told the universe, I don't want anything else to do with this, and it quit happening for about 15 years. And then all of a sudden it started happening again. And you know, they're not nice people. They're behind all this genetic engineering stuff. And last year I saw this creature they had crossed between a human and an ape. It was the saddest thing you ever saw. This thing wasn't an ape, and it wasn't a human.
 
 [01:42:58] Art Bell:  
 You saw this, sir? Where?
@@ -1553,7 +1571,13 @@ In Graham.
 Graham, what?
 
 [01:46:01] Caller 9 (Dave):  
-Washington. Okay. I have a UFO story that's fairly old now because it all happened back in 1960. But I thought maybe I might tell you about it.
+Washington.
+
+[01:46:02] Art Bell:  
+Okay.
+
+[01:46:03] Caller 9 (Dave):  
+I have a UFO story that's fairly old now because it all happened back in 1960. But I thought maybe I might tell you about it.
 
 [01:46:12] Art Bell:  
 You might. Are you an officer of the law?

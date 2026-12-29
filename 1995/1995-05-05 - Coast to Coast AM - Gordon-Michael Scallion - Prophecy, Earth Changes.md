@@ -414,10 +414,10 @@ As it turns out, while they were there with me, I was able to, by a prodding fro
 And and you told him that?
 
 [00:33:54] Gordon-Michael Scallion:  
-And I told him that, and then I also described how it happened. And and he says, "That's true. I worked in a in a dental laboratory for 30 years." And, and then we you know with some pride and I said this is the things I see, and then he went. Okay,
+And I told him that, and then I also described how it happened. And and he says, "That's true. I worked in a in a dental laboratory for 30 years." And, and then we you know with some pride and I said this is the things I see, and then he went, and-
 
 [00:34:11] Art Bell:  
-Ivan. Just one sec. Let me stop you and ask you. That's something pretty specific to see that somebody is dying of mercury poisoning and the circumstances that brought it on. And so my question is, in what manner did that come to you? Was that a vision? Was that just a mental, you know, sort of a mental conclusion? You thought about it for a moment?
+Okay, Ivan. Just one sec. Let me stop you and ask you. That's something pretty specific to see that somebody is dying of mercury poisoning and the circumstances that brought it on. And so my question is, in what manner did that come to you? Was that a vision? Was that just a mental, you know, sort of a mental conclusion? You thought about it for a moment?
 
 [00:34:34] Gordon-Michael Scallion:  
 No, it was it was that as he pressed hard with me, visions started to- And it was very similar to the visions that I, I mean, I was seeing visions since the night I lost my voice. The visions would occur once a week, once a day. I never knew when they were going to occur.
@@ -490,7 +490,7 @@ And to give alternative, you know, remedies for treatment. That went away, and w
 Wow.
 
 [00:42:33] Gordon-Michael Scallion:  
-It was a kaleidoscope,
+It was, uh, it was a kaleidoscope.
 
 [00:42:37] Art Bell:  
 Almost like a satellite imagery.
@@ -1203,13 +1203,16 @@ Yeah, that occurs before the year 2012. I think the inauguration of that is 2011
 Underwater.
 
 [01:49:15] Gordon-Michael Scallion:  
-Underwater.
-
-[01:49:16] Gordon-Michael Scallion:  
-Example.
+So that would be an example.
 
 [01:49:17] Art Bell:  
-Underwater. Louisiana will be underwater.
+Underwater.
+
+[01:49:17] Gordon-Michael Scallion:  
+Underwater.
+
+[01:49:18] Art Bell:  
+Louisiana will be underwater.
 
 [01:49:20] Gordon-Michael Scallion:  
 Right, and the eastern portion of Arkansas, and the southeastern portion of Illinois, and the northwest portion of Indiana.

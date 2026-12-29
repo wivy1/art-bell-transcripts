@@ -203,10 +203,10 @@ They're not?
 They're not. In fact, this is a fraud. The American public is being defrauded. This is not happening. And are we going for a break? Or
 
 [00:17:37] Art Bell:  
-Yeah, we're going for a break.
+Yeah, we're going for a break. Yeah.
 
 [00:17:38] Lorraine Day:  
-I'll tell you what it is after the break.
+Okay, I'll tell you what it is after the break.
 
 [00:17:40] Art Bell:  
 All right, hold on. What would have happened had that tumor burst, and it looked as though the skin was getting so thin that it was just about to do that?
@@ -385,10 +385,10 @@ You are now 60.
 I'll be 61 in three weeks.
 
 [00:37:17] Art Bell:  
-You look exceptionally healthy. I mean-
+You look exceptionally healthy. I mean, you-
 
 [00:37:20] Lorraine Day:  
-I am.
+Well, I am.
 
 [00:37:20] Art Bell:  
 You appear to be the picture of health.
@@ -655,7 +655,7 @@ Arnold Ehret. Are you familiar with him?
 No, I'm not.
 
 [00:48:36] Caller 4 (Debbie):  
-He did a book called Rational Fasting, and it's basically, like you said, space free foods. And dealt a lot with mucus forming foods in the bodies and how all of the diseases and stuff breed there. And another man named Stanley Burroughs,
+He did a book called Rational Fasting, and it's basically, like you said, face-free foods. And dealt a lot with mucus forming foods in the bodies and how all of the diseases and stuff breed there. And another man named Stanley Burroughs,
 
 [00:48:54] Lorraine Day:  
 Don't know him either,

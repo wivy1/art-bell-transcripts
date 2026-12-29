@@ -767,7 +767,13 @@ And what she says is that they what they had was marks on film. Just don't tell 
 And so medically, what did they say? That in other words, the original diagnosis was incorrect.
 
 [01:15:05] Russell Targ:  
-Well, there were two very well. That's always what the spiritual healer hears. The highest praise she ever gets is that with a misdiagnosis.
+Well, there were two very- Well, that's always what the
+
+[01:15:08] Art Bell:  
+The doctors.
+
+[01:15:08] Russell Targ:  
+spiritual healer hears. The highest praise she ever gets is it was a misdiagnosis.
 
 [01:15:12] Art Bell:  
 Yeah, of course.
@@ -949,11 +955,17 @@ I had not heard of this paper by Einstein. That's very interesting.
 [01:30:59] Russell Targ:  
 This is a very famous EPR paper, 1935. Einstein was attacking quantum mechanics because it gave this non-local result.
 
-[01:31:09] Russell Targ:  
+[01:31:09] Art Bell:  
 Well, now, of course...
 
 [01:31:10] Russell Targ:  
-Now we've done experiments showing that Einstein was correct in his analysis. You do have this spooky connection at a distance, even though the photons are traveling away from each other at the speed of light. There is an instantaneous connection between the photons.
+Now we've done experiments showing
+
+[01:31:12] Art Bell:  
+Yes.
+
+[01:31:12] Russell Targ:  
+that Einstein was correct in his analysis. You do have this spooky connection at a distance, even though the photons are traveling away from each other at the speed of light. There is an instantaneous connection between the photons.
 
 [01:31:29] Art Bell:  
 Well, modern living genius physicists are beginning to explore these areas themselves. It's very interesting watching it occur, and talking to different physicists, theoretical physicists. They're all beginning to move in that direction. I have a feeling that the roads are going to intersect not very far downstream.
@@ -1213,8 +1225,11 @@ Well, that's pretty good batting average when you're talking about generals.
 [01:57:36] Russell Targ:  
 So we, I mean, we the most amazing thing about the SRI program is that we had continuous funding for 23 years doing ESP for the government, so I mean we couldn't have been fooling the same people for 23 years doing the same magic trick.
 
+[01:57:51] Art Bell:  
+Is it-
+
 [01:57:52] Russell Targ:  
-But it is that we were able to show people how to contact the psychic part of themselves.
+But it is, is that we were able to show people how to contact the psychic part of themselves.
 
 [01:57:59] Art Bell:  
 Is it not time to begin that again officially with funding? Whether it would be the CIA or whoever it would be, I would think other perhaps than the CIA now would be prepared to lay down some heavy dollars for this.
@@ -1700,10 +1715,10 @@ But again, we were talking about Osama bin Laden earlier. In other words, you mi
 A psychic can often tell you what happens to them. I've done some of that. Psychics can often describe what happened to a missing person. If you want to locate where somebody is, it's good to have several psychics working on the geography. A team of psychics very often can locate a hidden thing or a hidden person. One psychic can usually tell you the condition or what happened to the person.
 
 [02:41:02] Art Bell:  
-But it's not so much a job for a remote viewer. Okay.
+But it's not so much a job for a remote viewer.
 
 [02:41:07] Caller 14 (John):  
-Could we ask that people pray for these girls and to be returned on your show?
+Okay. Could we ask that people pray for these girls then and to be returned on your, on your show, Art?
 
 [02:41:14] Art Bell:  
 You can always ask for that, sir. Yes, indeed, thank you. Yes, you can always ask for that. I don't know.

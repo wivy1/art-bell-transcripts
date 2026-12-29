@@ -859,7 +859,13 @@ Everybody assumes that it's something between us and the star, but what if it's 
 Well, then they wouldn't be seeing the irregular dips in luminosity that they're observing. That's a whole. You know, we're off on a different. We need to talk about the story you're talking about right, but not right now.
 
 [01:43:12] Caller 3:  
-Okay. I thought you said earlier you-
+Okay.
+
+[01:43:13] Art Bell:  
+So-
+
+[01:43:13] Caller 3:  
+I thought you said earlier you-
 
 [01:43:15] Art Bell:  
 Well, it's a big deal, sir. It's breaking news. And so is the collider news. But we've got Professor Jacobs on right now, and I wouldn't put an invasion exactly down as you know minor news. It's big. So what have you got?
@@ -1225,7 +1231,19 @@ And but, I if I the problem here is that there's not enough people who are worki
 Good point.
 
 [02:07:46] David Jacobs:  
-Is the napkin still there? Is their DNA there? You know that's the way we would find it. It seems to me, and I never even asked those things, of course, and it just you live and learn, you know. You go along, and you it occurs things occur to you later on, and that's because there aren't people there aren't a whole lot of people who do this kind of research, and everybody who does this kind of research, absolutely everybody is an amateur, including me, and consequently, we need guidelines. And we need people who can do DNA analysis and would not charge us a million dollars to do it. You know, do it gratis, or hopefully-
+Is the napkin still there? Is their DNA there? You know that's the way we would find it. It seems to me, and I never even asked those things, of course, and it just you live and learn, you know. You go along, and you it occurs things occur to you later on, and that's because there aren't people there aren't a whole lot of people who do this kind of research, and everybody who does this kind of research, absolutely everybody is an amateur, including me, and consequently, we need guidelines. And we need people who can do DNA analysis and would not charge us a million dollars
+
+[02:08:32] Art Bell:  
+Yep.
+
+[02:08:32] David Jacobs:  
+to do it.
+
+[02:08:33] Art Bell:  
+Yep.
+
+[02:08:33] David Jacobs:  
+You know, do it gratis, or hopefully-
 
 [02:08:36] Art Bell:  
 For the human race.

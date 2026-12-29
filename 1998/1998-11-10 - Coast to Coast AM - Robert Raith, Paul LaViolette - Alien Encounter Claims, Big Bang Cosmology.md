@@ -1281,10 +1281,10 @@ Of course, they're in my book.
 Oh, okay. Well, that's good.
 
 [02:21:18] Paul LaViolette:  
-You have to understand, we'd be talking all day to explain just what in what's in one book. Oh
+You have to understand, we'd be talking all day to explain just what in what's in one book.
 
 [02:21:25] Caller 2 (Mike):  
-yes.
+Oh yes.
 
 [02:21:26] Paul LaViolette:  
 It's just impossible to describe all these things, and it's true. This ancient science is in very close harmony with mystical teachings. The concepts have been communicated symbolically in the myths. is another way of transmitting knowledge.
@@ -2034,7 +2034,7 @@ Or if it does -
 The way it does.
 
 [03:07:56] Caller 12 (Carla):  
-What they told me is that like I have a bipolar disorder, okay, and I wrote this letter, and in this, you know, like a computer has real time. There's, I mean, it didn't have real time, and they're progressing where it has real time. In a bipolar disorder, your mind, like the electrons or neutrons in your brain, shoot off slow, and you can't even really think. And then we'll turn around.
+Well, what I'm gonna- What they told me is that like I have a bipolar disorder, okay, and I wrote this letter, and in this, you know, like a computer has real time. There's, I mean, it didn't have real time, and they're progressing where it has real time. In a bipolar disorder, your mind, like the electrons or neutrons in your brain, shoot off slow, and you can't even really think. And then we'll turn around.
 
 [03:08:29] Paul LaViolette:  
 I wouldn't - yeah, I mean that's one doctor's interpretation, who probably isn't into too much of the metaphysical. But these types of abilities are something that are more easily explained in this ancient science of creation.

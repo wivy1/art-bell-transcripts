@@ -2675,13 +2675,13 @@ Okay. Well, in Colorado Springs, and I believe it's going to be on Christmas Day
 Christmas Day,
 
 [02:18:36] Caller 47 (Scott):  
-I believe -
+And I believe -
 
 [02:18:36] Art Bell:  
-2005 or 2005?
+2005 or two thousand -
 
 [02:18:38] Caller 47 (Scott):  
-Well, this year, but in 2005, I believe that that'll be made illegal for churches to do that and for churches to be on television.
+No. Well, this year, but in 2005, I believe that that'll be made illegal for churches to do that and for churches to be on television.
 
 [02:18:48] Art Bell:  
 Oh, now. Oh, now.
@@ -3224,10 +3224,16 @@ Already. Well, I know, but if many people are having the same, you know, feeling
 Well, I was picturing a celebrity having triplets. So. They were announcing, you know, that they're going to have triplets.
 
 [02:41:14] Art Bell:  
-They were thinking political families, some international political family. All right. Oh, so your prediction, not the -
+They were thinking political families,
+
+[02:41:16] Caller 56:  
+Right.
+
+[02:41:16] Art Bell:  
+Some international political family. All right. Oh, so your prediction, not the -
 
 [02:41:20] Caller 56:  
-So that was, yeah. So the current prediction I want to give you is I see a celebrity having an accident with a tree again. For
+So that was off, yeah. So the current prediction I want to give you is I see a celebrity having an accident with a tree again. For
 
 [02:41:29] Art Bell:  
 Celeb versus tree. With a tree, as in whether hitting it or falling out of it or what do you think?

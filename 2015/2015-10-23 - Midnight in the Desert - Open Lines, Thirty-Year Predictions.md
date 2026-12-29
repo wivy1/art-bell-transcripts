@@ -264,6 +264,12 @@ She spends absolutely endless hours playing with Minecraft. Tell you what? Tell 
 Oh, bad news is
 
 [00:29:18] Art Bell:  
+You're not-
+
+[00:29:18] Caller 3 (Garrett):  
+Well-
+
+[00:29:18] Art Bell:  
 You're not hooked up.
 
 [00:29:20] Caller 3 (Garrett):  
@@ -1283,25 +1289,22 @@ They do APS and SRP. You look up Phoenix. They're trying so hard. Everybody tryi
 How can they? How can they do that?
 
 [01:13:15] Caller 14 (Kurt):  
-Isn't that pitiful? Isn't that pitiful? Charging for the sun. They're trying to.
+Isn't that pitiful? Isn't that pitiful? Charging for the sun. They're trying to. They are.
 
 [01:13:21] Art Bell:  
 Oh no, they can't do that.
 
-[01:13:23] Art Bell:  
+[01:13:23] Caller 14 (Kurt):  
 They're trying.
 
-[01:13:23] Caller 14 (Kurt):  
-They can't do that.
-
-[01:13:24] Art Bell:  
-And what are they calling it?
+[01:13:23] Art Bell:  
+They can't do that. And what are they calling it? This-
 
 [01:13:26] Caller 14 (Kurt):  
 I don't know.
 
 [01:13:27] Art Bell:  
-Fee? There's tax. There's.
+fee, this tax, this-
 
 [01:13:28] Caller 14 (Kurt):  
 You can't get free electricity. We have to get money from you. I don't know what they call it. That's what happened in Arizona. Right now, damn it.
@@ -2136,7 +2139,7 @@ Yes, it's going to be what used to be Pahrump, but when they dig down, when they
 Yes, well,
 
 [01:52:52] Caller 27:  
-So look, anyways, welcome to downtown Pullman, Washington.
+So, hey, look, anyways, welcome to downtown Poulsbo, Washington.
 
 [01:52:57] Art Bell:  
 Well, thank you, my friend, and again, if you're listening to an affiliate, by all means, mention its name or its call letters.
@@ -2429,13 +2432,13 @@ Oh, I've taken pictures, and it does appear to be writing. And this is the thing
 Ah, okay. Well,
 
 [02:11:02] Caller 32 (Justin):  
-All of this-
+All of this on the heels-
 
 [02:11:03] Art Bell:  
 I have a very ominous-
 
 [02:11:05] Caller 32 (Justin):  
-Of your show.
+of your show.
 
 [02:11:06] Art Bell:  
 Very ominous thought.

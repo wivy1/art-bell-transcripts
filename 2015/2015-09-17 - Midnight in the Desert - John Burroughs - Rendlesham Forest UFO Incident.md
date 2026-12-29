@@ -853,7 +853,7 @@ I don't know. What?
 The elections.
 
 [01:12:15] Art Bell:  
-Well, I guess more towards.
+Well, I guess more toward the fall, but-
 
 [01:12:18] John Burroughs:  
 Yeah, I mean that's just a big item, and all this stuff going on. So if they casually release these files in the UK, and then they kind of and somebody just says, "Well, you know that they got caught, but here's the rest of them. There's nothing to them," which they have people that they hire to do that. It's not going to make the kind of headway it would in the states that if there was no election or anything like that going on.
@@ -1395,7 +1395,13 @@ Well, yeah, that 10-minute clip I've listened to it several times. Yes, the whol
 Mm-hmm.
 
 [01:59:30] Art Bell:  
-You say you want to get back together again with the others involved in this. You really want to do that? Think it's
+You say you want to get back together again with the others involved in this.
+
+[01:59:35] John Burroughs:  
+Right.
+
+[01:59:35] Art Bell:  
+You really want to do that? Think it's important?
 
 [01:59:36] John Burroughs:  
 Yeah. I'd love. I just think it would be really good for all of us, and anyone else that was on the fringes, like that one guy I asked that saw something or knows something.
@@ -1613,25 +1619,19 @@ That is correct. That is correct. Yes, and what you are saying, the two things y
 Yes,
 
 [02:16:40] Caller 10:  
-It's pretty much Art.
-
-[02:16:42] Art Bell:  
-Curious, as John, it's a curiosity. Like John said,
-
-[02:16:45] Caller 10:  
-like if we got so advanced, like Interstellar, the movie, if we got so advanced, another say 1,000 years from now, we were able to do these things, we would be curious, kind of hide and seek with them, and trying to find out about them. And I think that's basically what they're trying to do. They really don't want to hurt us, but they know something's up. And the last thing I'll say is that today, NASA just announced that this was the warmest summer in world history, and by a far wider margin than any time in history, the change is beginning, and it's beginning. It's exponential now; it's out of control. So John is correct when he said 2018 to '22.
-
-[02:17:27] Art Bell:  
-That is about right.
+It's pretty much, Art, they're curious, as John- it's a curiosity, like John said, like if we got so advanced, like Interstellar, the movie, if we got so advanced, another say 1,000 years from now, we were able to do these things, we would be curious, kind of hide and seek with them, and trying to find out about them. And I think that's basically what they're trying to do. They really don't want to hurt us, but they know something's up. And the last thing I'll say is that today, NASA just announced that this was the warmest summer in world history, and by a far wider margin than any time in history, the change is beginning, and it's beginning. It's exponential now; it's out of control. So John is correct when he said 2018 to '22. That is about right.
 
 [02:17:29] Art Bell:  
-Oh, you know that's interesting. I had not heard that proclamation from NASA, but I'm not surprised. We've been getting warmest records, warmest records, warmest records. So this is just yet another one. And I wonder how close to the break point we are.
+Oh, you know that's interesting. I had not heard that proclamation from NASA, but I'm not surprised. We've been getting warmest records, warmest records, warmest records.
+
+[02:17:39] Caller 10:  
+Yeah.
+
+[02:17:39] Art Bell:  
+So this is just yet another one. And I wonder how close to the break point we are.
 
 [02:17:46] Caller 10:  
-It's now irreversible. Sadly, I wish I did not say it because I have three grandchildren.
-
-[02:17:54] Art Bell:  
-But my goodness-
+It's now irreversible. Sadly, I wish I did not say it because I have three grandchildren. But my goodness-
 
 [02:17:55] Art Bell:  
 No, no, that's quite a statement to make. How do you know it's irreversible? Even I worry that could be the case. I'm just wondering how you know.

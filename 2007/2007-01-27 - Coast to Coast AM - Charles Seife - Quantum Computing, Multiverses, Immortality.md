@@ -245,7 +245,7 @@ The electronic instrument?
 Yeah, that the Russians.
 
 [00:31:03] Art Bell:  
-If you wish, yes.
+If you wish, yes. Uh-huh.
 
 [00:31:04] Caller 5 (Fred):  
 Called the SCENAR. Well, this ophthalmologist in Texas decided to see what it might do, and it corrected, transformed, resolved his problem. And when it came off patent, the SCENAR, he sort of upgraded it, et cetera, refined it with his electronics, this guy really I won't give out the website, but I know a lady, Ed - I mean Art, jeez, I just - there's a lady who's a paramedic out west who used one of the two instruments and some friends of hers with a boy with cystic fibrosis normally which is fatal somewhere around the age of 20. Well, she told me last year the parents gave her the go-ahead to see what the technology might do for improvement. Within one month, no more cystic fibrosis problems.
@@ -257,7 +257,7 @@ Well, it's another kind of miracle story. What I would ask you to do is email me
 Yes, sir. I'm glad to talk with you. Hey, I got a question for you and then a comment about a sighting of my own concerning a UFO, and I'm a Christian.
 
 [00:33:37] Art Bell:  
-Well, the question first.
+All right, well, the question first.
 
 [00:33:39] Caller 6 (Dane):  
 Okay. First of all, I host a television show in this area, and I was looking. I sent you an email with my website. I didn't want to announce it on the air, but asking if someone in this area who would I could talk to take maybe a series of shows and take this subject seriously, not to make fun of them, not to poke fun at them, but to look at an objective look at it.
@@ -266,7 +266,13 @@ Okay. First of all, I host a television show in this area, and I was looking. I 
 Okay, I'm waiting for the question.
 
 [00:34:06] Caller 6 (Dane):  
-Okay, okay, is that it? Okay, that was the question. Is there someone in this area that you could reply to my email? You could point me to, to appear on my show.
+Okay, okay, is that it? Okay, that was the question.
+
+[00:34:09] Art Bell:  
+It was?
+
+[00:34:09] Caller 6 (Dane):  
+Is there someone in this area that you could reply to my email? You could point me to, to appear on my show.
 
 [00:34:17] Art Bell:  
 Well, I can't allow you to give your email out on the air.
@@ -483,7 +489,13 @@ That's correct. With the caveat, it cannot go faster than the speed of light. Yo
 Okay, so then if we had a quantum computer, we might be able to go to this Google in the sky and retrieve an answer or retrieve information. Or did I just destroy my own argument? In other words, no communication. We try again. I'm trying to imagine that we could get some information that would come from another universe, and I think you sort of said yes to that, but at the same time you're saying information can't flows. I'm confused.
 
 [00:57:56] Charles Seife:  
-It's extremely confusing, and it a lot of scientists are just completely rejected outright. But the idea is that even though we're not able to send messages back and forth, we're able to tap the resource. So we can use it as a resource, but we cannot kind of send messages.
+It's extremely confusing, and as-
+
+[00:57:59] Art Bell:  
+Yeah.
+
+[00:57:59] Charles Seife:  
+As- it- a lot of scientists are just completely rejected outright. But the idea is that even though we're not able to send messages back and forth, we're able to tap the resource. So we can use it as a resource, but we cannot kind of send messages.
 
 [00:58:19] Art Bell:  
 So for example, we could make an inquiry about the conditions inside a black hole, and we might get an answer, but we wouldn't know where it came from.
@@ -1019,7 +1031,7 @@ That's right. But you know, now that everyone has a camera in his or her pocket,
 Well, cell phone cameras are going to have to get a hell of a lot better before they're going to convince any scientist of anything.
 
 [01:50:59] Charles Seife:  
-That's that.
+That's, that's-
 
 [01:51:00] Art Bell:  
 I mean, they're fairly good, but they're not good enough to you know go up and get an object in the sky unless you've got a little green guy right in front of you and he poses, and then they're going to say it's you know created in Photoshop anyway.

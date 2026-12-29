@@ -176,13 +176,19 @@ $17.89 an hour.
 Right. And I'm, you know, I agree with the pres, the previous gentleman in management that we do get good benefits. You know.
 
 [00:28:06] Art Bell:  
-Do you dental vision? You get wait a minute. You get dental and vision as a part-timer? Medical?
+Do you-
 
-[00:28:13] Caller 2 (Jeff):  
-Yeah, right.
+[00:28:07] Caller 2 (Jeff):  
+Dental, vision.
+
+[00:28:09] Art Bell:  
+You get- wait a minute. You get dental and vision as a part-
+
+[00:28:12] Caller 2 (Jeff):  
+Medical. Yeah, right.
 
 [00:28:13] Art Bell:  
-As a part timer.
+As a part-timer?
 
 [00:28:15] Caller 2 (Jeff):  
 Oh yeah.
@@ -599,7 +605,13 @@ And that is on part timers that if this contract passes, they'll still be they'l
 That is correct.
 
 [00:48:22] Caller 6:  
-And also on the pension part of it. Yes, sir. That if say you got 25 years and you go out and you're drawing $2,500, that's just an estimate. And when you start drawing your Social Security, and so you're drawing $1,000 in your Social Security, right? Then that is subtracted from your benefits, so you're actually only going to get $1,500 after your social security kicks in.
+And also on the pension part of it.
+
+[00:48:26] Art Bell:  
+Yes, sir.
+
+[00:48:27] Caller 6:  
+That if say you got 25 years and you go out and you're drawing $2,500, that's just an estimate. And when you start drawing your Social Security, and so you're drawing $1,000 in your Social Security, right? Then that is subtracted from your benefits, so you're actually only going to get $1,500 after your social security kicks in.
 
 [00:48:51] Art Bell:  
 And that's as the contract stands now.
@@ -731,7 +743,13 @@ I do to a degree. I think there should be a vote, and also if it has to do with 
 How long? How long can you hold out?
 
 [00:55:16] Caller 7:  
-Oh, probably another week. A week. Right. I'm going to school, and I mean, I can have my parents help me out, but I know there's guys that have mortgages, they have families, and they're hurting right now a lot more than I am, and I know they can't go more than another week. And right now, I'm trying to call the union, trying to find out what's up with them. They don't want to give me a straight answer.
+Oh, probably another week.
+
+[00:55:19] Art Bell:  
+A week.
+
+[00:55:19] Caller 7:  
+Right. I'm going to school, and I mean, I can have my parents help me out, but I know there's guys that have mortgages, they have families, and they're hurting right now a lot more than I am, and I know they can't go more than another week. And right now, I'm trying to call the union, trying to find out what's up with them. They don't want to give me a straight answer.
 
 [00:55:41] Art Bell:  
 What are you asking? What are your questions?
@@ -1994,7 +2012,13 @@ I'm not even sure that all of it got ratified. So,
 In terms, I think what's going on is I don't even know if the pension money is there to give to UPS if they win this contract settlement.
 
 [02:13:40] Art Bell:  
-Well, it better be. Was it there the last time? And we'll leave it at that note. I don't know. I don't know if it is or not. I would presume until I'm told otherwise that it is. And I do recall what that one caller said. It doesn't necessarily apply to UPS, but in some cases where companies have taken over pensions, there is no question about it. The companies have gone belly up. But then again, as this caller points out, unions have had their own pension funds dabbled with, haven't they? So I don't know how I feel about that. I think that all I feel right now, and I'm trying to remain in the middle, is that for the sake of America, this has got to end. For now, it's got to end. Maybe it's got to go to arbitration. Maybe you know people have got to sit down and sweat it out and come up with some sort of agreeable solution. But I think that it must end. I'm telling you, even within my own company, my network, we're having difficulties getting things shipped from A to B. and a lot of my sponsors are mail order oriented companies, and they're suffering not just on product that they would send out, but on product they need to continue business. And so I'm telling you, this is affecting the entire nation, and I don't think the president can afford to wait. Call the wildcard lines, area 702-727-1295.
+Well, it better be. It better be.
+
+[02:13:44] Caller 19:  
+Was it there the last time?
+
+[02:13:45] Art Bell:  
+And we'll leave it at that note. I don't know. I don't know if it is or not. I would presume until I'm told otherwise that it is. And I do recall what that one caller said. It doesn't necessarily apply to UPS, but in some cases where companies have taken over pensions, there is no question about it. The companies have gone belly up. But then again, as this caller points out, unions have had their own pension funds dabbled with, haven't they? So I don't know how I feel about that. I think that all I feel right now, and I'm trying to remain in the middle, is that for the sake of America, this has got to end. For now, it's got to end. Maybe it's got to go to arbitration. Maybe you know people have got to sit down and sweat it out and come up with some sort of agreeable solution. But I think that it must end. I'm telling you, even within my own company, my network, we're having difficulties getting things shipped from A to B. and a lot of my sponsors are mail order oriented companies, and they're suffering not just on product that they would send out, but on product they need to continue business. And so I'm telling you, this is affecting the entire nation, and I don't think the president can afford to wait. Call the wildcard lines, area 702-727-1295.
 
 [02:15:27] Caller 20 (Sean):  
 I'm Sean.
