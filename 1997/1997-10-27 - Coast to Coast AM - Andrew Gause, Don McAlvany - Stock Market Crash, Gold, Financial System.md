@@ -569,7 +569,7 @@ And then we'll do it. But they didn't. They picked a fixed number, and of course
 Well, isn't that just like the banks? I mean, when we had the bank crisis back in the.
 
 [00:58:42] Andrew Gause:  
-Eighties.
+Eighties, yeah.
 
 [00:58:42] Art Bell:  
 Yeah, and people go into the banks and they start wanting their money, and the bank closes the front door and says no. Then it's all the worse.
@@ -683,7 +683,13 @@ Great show, Art, as always.
 Thank you,
 
 [01:06:19] Caller 4:  
-Andrew. I have a couple of questions if you have time. Okay. Very quickly, in view of the amount of money that the Japanese have invested in the U.S., if the Nikkei Dow starts to plummet, do you foresee the Japanese pulling their money out of the U.S. to shore up their own market?
+Andrew, I have a couple of questions if you have time.
+
+[01:06:22] Andrew Gause:  
+I'll try.
+
+[01:06:23] Caller 4:  
+Very quickly, in view of the amount of money that the Japanese have invested in the U.S., if the Nikkei Dow starts to plummet, do you foresee the Japanese pulling their money out of the U.S. to shore up their own market?
 
 [01:06:43] Andrew Gause:  
 Yeah, that's what the previous fax was just alluding to, and certainly that danger is there. The Japanese by themselves hold 23% of our treasury bonds, and if they start selling bonds in order to shore up their own market, yes, it could be devastating on the dollar. And that's very feasible that they would do that. Oh, indeed, they've threatened to do it many times in the past. You know, we're just we were on the cusp of a trade war there, where the ports were closed to the Japanese last week. So, I mean, anything could happen, and certainly anything that causes the Japanese to sell their treasury debt would be devastating to the bond market. And you know, as of now, the bond market is holding up quite well in the face of all of this, and I think that any reversal in that market would be devastating on the stock market.
@@ -1610,13 +1616,13 @@ Exactly. They're going to tell people what they want to hear to try to turn it a
 No question about it. Wildcard line, you're on the air with Don McAlvany. Good morning.
 
 [03:11:33] Caller 14:  
-Good morning. I wanted to recommend a couple sources of information along these lines. One of whom has predicted for months now this exact scenario of this crash. Another one is a magazine called Prevailing Winds, it has a website www.prevailingwinds.org, and it. It I think both of these point out that this isn't something abstract. There are institutions and shadow governments who manipulate and exacerbate and exploit this kind of, and actually even create these kinds of problems. The other and I think one of the sources I'm talking about is both of these are unrelated to each other, and I'm not related to either of these. But Lyndon LaRouche, she's been predicting this for the last couple of months that I've been listening to him on a small radio station, and has been advising people to get out of gold. But he has also offered alternatives and pointed out the people behind it, like the IMF. George Soros. Well,
+Good morning. I wanted to recommend a couple sources of information along these lines. One of whom has predicted for months now this exact scenario of this crash. Another one is a magazine called Prevailing Winds, it has a website www.prevailingwinds.org, and it. It I think both of these point out that this isn't something abstract. There are institutions and shadow governments who manipulate and exacerbate and exploit this kind of, and actually even create these kinds of problems. The other and I think one of the sources I'm talking about is both of these are unrelated to each other, and I'm not related to either of these. But Lyndon LaRouche, she's been predicting this for the last couple of months that I've been listening to him on a small radio station, and has been advising people to get out of gold. But he has also offered alternatives and pointed out the people behind it, like the IMF. George Soros.
 
 [03:12:35] Art Bell:  
-did you say to get out of gold?
+Did you—did you—hold it. Did you say to get out of gold?
 
 [03:12:38] Caller 14:  
-No, to get into gold.
+No, to get into gold. I'm sorry.
 
 [03:12:39] Art Bell:  
 Oh, to get into gold. All right.

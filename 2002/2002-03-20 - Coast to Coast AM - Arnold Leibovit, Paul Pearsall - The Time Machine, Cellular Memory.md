@@ -221,7 +221,7 @@ You occasionally speak on the phone together.
 Occasionally.
 
 [00:22:16] Art Bell:  
-Uh huh. Next time you happen to speak to Steven, it has been more or less lifelong dream of mine to interview Steven. So, drop my name. Would you?
+Uh huh. Next time you happen to speak to Steven, it has been a more or less lifelong dream of mine to interview Steven. So, drop my name. Would you?
 
 [00:22:27] Arnold Leibovit:  
 He probably already knows.
@@ -1588,7 +1588,13 @@ Tape continues. We remember that he had done a class project in sixth grade abou
 Oh my!
 
 [01:51:49] Paul Pearsall:  
-Can you imagine that? My name is Danielle, and his was Danny. Okay, Doc, it's a coincidence. It's a coincidence. All right, I'm sick of it. Then she starts to cry. Tape continues. I was always afraid to talk about being in love with my donor, even before he gave me his heart. I thought they would send me to a shrink for sure. I know you won't believe this. Well, maybe you would. But after I got my new heart, I picked up my brother's guitar one day and could actually play it a little. I never touched it and never could play it before. I could never do that. Not just drum it. I mean, I could actually play the guitar. I shocked my brother and he never knew how I could do it. It is a Danny playing from inside me. My heart is playing it, not my brain. I know that. Now I'm writing songs that come from the heart. I call them songs from Danny and Danielle's heart, and she breaks into tears.
+Can you imagine that? My name is Danielle, and his was Danny. Okay, Doc, it's a coincidence. It's a coincidence. All right, I'm sick of it. Then she starts to cry.
+
+[01:51:59] Art Bell:  
+Wow.
+
+[01:51:59] Paul Pearsall:  
+Tape continues. I was always afraid to talk about being in love with my donor, even before he gave me his heart. I thought they would send me to a shrink for sure. I know you won't believe this. Well, maybe you would. But after I got my new heart, I picked up my brother's guitar one day and could actually play it a little. I never touched it and never could play it before. I could never do that. Not just drum it. I mean, I could actually play the guitar. I shocked my brother and he never knew how I could do it. It is a Danny playing from inside me. My heart is playing it, not my brain. I know that. Now I'm writing songs that come from the heart. I call them songs from Danny and Danielle's heart, and she breaks into tears.
 
 [01:52:38] Art Bell:  
 Wow, a direct interview.

@@ -1934,10 +1934,10 @@ Yes, sir.
 On a 37 tube AM radio.
 
 [01:51:36] Art Bell:  
-Oh, really? Oh,
+Oh, really? Oh-
 
 [01:51:37] Caller 8:  
-Yeah. Big, huge floor model. Great radio.
+Big, huge floor model. Great radio.
 
 [01:51:38] Art Bell:  
 Good. Good.
@@ -2189,7 +2189,13 @@ Yeah, so can I actually? West of the Rockies, you're on the air with the EVP Kin
 Hello, this is Anthony in Fairbanks,
 
 [02:00:40] Art Bell:  
-Fairbanks, Alaska, way up north. Yes.
+Fairbanks, Alaska, way up north.
+
+[02:00:41] Caller 11 (Anthony):  
+Yes.
+
+[02:00:42] Art Bell:  
+Yes.
 
 [02:00:42] Caller 11 (Anthony):  
 And I've got two questions. The first one: Has any member of the GIS team ever gone to a pet cemetery and recorded animal sounds?

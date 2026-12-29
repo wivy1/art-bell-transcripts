@@ -143,7 +143,7 @@ Yes,
 And you had asked whether the U.S. would one get involved with a war with China, and two, will the U.S.
 
 [00:19:47] Art Bell:  
-Well, I think I
+Well, I think I asked whether we would-
 
 [00:19:49] Caller 4:  
 Defend Taiwan.
@@ -271,7 +271,13 @@ So they actually saw it and deny it.
 Yeah.
 
 [00:27:47] Art Bell:  
-Uh huh. Now, but your sister saw it and now admits it.
+Uh huh. Now, but your
+
+[00:27:48] Caller 6 (Tom):  
+Yeah.
+
+[00:27:48] Art Bell:  
+Sister saw it and now admits it.
 
 [00:27:52] Caller 6 (Tom):  
 My sister now finally, yeah, she admits it. She it did happen. And my sister, like a year ago, she finally, like I was talking to her on the phone, and she was just suddenly like, "Do you remember that night that there was three lights shining down in Grandma's barn?" And I go five.

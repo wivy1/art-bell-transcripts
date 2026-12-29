@@ -303,10 +303,10 @@ Okay. Well, here it goes. I once the alphabet and the number system was down. I 
 All right, I have another question, Jim.
 
 [00:56:55] Jim Sparks:  
-I went. Oh.
+I went, "Oh! Oh!"
 
 [00:56:58] Art Bell:  
-All right. Yeah. Okay. But I've another question. I don't get it. If they were giving you their alphabet and number sequences, okay, but how were you able to read their symbols and have, in other words, our alphabet for example is used to make up words, and so when you learn the alphabet, you can put sounds together, but that doesn't add up to understanding necessarily. So as you read their symbols, how did you have an understanding of what you were reading?
+All right. Yeah. Okay. But I've got another question. I don't get it. If they were giving you their alphabet and number sequences, okay, but how were you able to read their symbols and have, in other words, our alphabet for example is used to make up words, and so when you learn the alphabet, you can put sounds together, but that doesn't add up to understanding necessarily. So as you read their symbols, how did you have an understanding of what you were reading?
 
 [00:57:33] Jim Sparks:  
 It just worked that way with the brain, and with them being there, it worked that way with the brain reviewing everything, and it's pieced together in a way from the our alphabet to their symbolism, and the symbols equated to our alphabet, but it's almost like shorthand. But for some reason, the brain picks it up right away, and that's just something they're able to do. No, it gets even better than that. Just to show you, the walls were blank, and one of them held up something the size of a 50-cent coin and flashed it in front of my face.

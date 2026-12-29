@@ -448,13 +448,13 @@ Yes, I think I've got some information about that.
 All right, so we will talk about that. Now, a lot of people have talked about rising ocean levels and that kind of thing, and I think just from the Larsen Ice Shelf, there is not going to be a big problem in that area.
 
 [00:39:30] Whitley Strieber:  
-No, because this ice is already floating.
+No, because this ice is already floating. But that's-
 
-[00:39:32] Art Bell:  
-But that-
+[00:39:33] Art Bell:  
+But-
 
 [00:39:33] Whitley Strieber:  
-That isn't- the problem is not the- in terms of rising sea levels, the problem is the ice sheets behind these ice shelves are held in place to an extent by the ice shelves, and when the ice shelf breaks up, then the sheet behind it that's over the continental landmass is going to start calving directly into the sea, and that is going to cause a rise in sea levels.
+That, that isn't- the problem is not the- in terms of rising sea levels, the problem is the ice sheets behind these ice shelves are held in place to an extent by the ice shelves, and when the ice shelf breaks up, then the sheet behind it that's over the continental landmass is going to start calving directly into the sea, and that is going to cause a rise in sea levels.
 
 [00:40:03] Art Bell:  
 It also is an indicator that something very basic on Earth is changing.

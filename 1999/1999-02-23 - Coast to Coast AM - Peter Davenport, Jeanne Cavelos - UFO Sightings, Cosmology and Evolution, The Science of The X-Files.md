@@ -602,16 +602,22 @@ It would. It would. It would mean we would become farther and farther away from 
 Huh.
 
 [01:13:52] Jeanne Cavelos:  
-And the bizarre thing is, why would this expansion be speeding up? That means there must be some force driving us apart, which we had never, we have not experienced anything like that. That's an anti-
+And the bizarre thing is, why would this expansion be speeding up? That means there must be some force driving us apart, which we had never, we have not experienced anything like that. That's an anti-gravitational force.
 
 [01:14:09] Art Bell:  
-Sure. Why would it speed up? In other words, the Big Bang. Something goes boom, and then you have laws of motion that govern the way they would move away, and in space that would not be an acceleration. It's hard to conjure up how there could be an acceleration without a motivating force. So you're saying there is perhaps some motivating force,
+Sure. Why would it speed up? In other words, the Big Bang. Something goes boom,
+
+[01:14:15] Jeanne Cavelos:  
+Right.
+
+[01:14:16] Art Bell:  
+And then you have laws of motion that govern the way they would move away, and in space that would not be an acceleration. It's hard to conjure up how there could be an acceleration without a motivating force. So you're saying there is perhaps some motivating force,
 
 [01:14:37] Jeanne Cavelos:  
 Exactly.
 
 [01:14:37] Art Bell:  
-Driving us all. Wow.
+Driving us all apa- wow.
 
 [01:14:39] Jeanne Cavelos:  
 Yeah, it's completely different than what we expected. The scientists are just pretty much in shock over this discovery because, as you say, with the Big Bang, we're shot out with a certain velocity. All these galaxies shot out in different directions. You would imagine that they would continue traveling at the same speed, unless some force acts on them. So the force of gravity is tending to draw us back together, which is why some scientists believe we'll eventually slow down, start to contract, and go back into another Big Bang situation.

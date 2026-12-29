@@ -907,7 +907,13 @@ Oh, a good question. I guess yes, because they are revealing all kinds of esoter
 All right. Let's go to the first-time caller line from Hawaii. You're on the air with Freddy Silva and Art Bell. Hi.
 
 [02:24:39] Caller 13:  
-How's it, gentlemen? Good to talk to you, Freddy. Good morning. I have a couple of questions for you, sir. Please, first, well, how old or what's the earliest in history that crop circles are noted?
+How's it, gentlemen? Good to talk to you, Freddy.
+
+[02:24:43] Freddy Silva:  
+Good morning.
+
+[02:24:43] Caller 13:  
+I have a couple of questions for you, sir. Please, first, well, how old or what's the earliest in history that crop circles are noted?
 
 [02:24:55] Freddy Silva:  
 I think the earliest evidence that I have that I can say hand on heart is a pretty good indication that we're dealing with the same phenomenon is 1682, and it's actually written to a large degree, including diagrams of circles within, sorry, squares within circles, found in tall pasture in the county of Staffordshire in England, and it was written by no less than the director of the Ashmolean Museum in Oxford, which is a pretty good seat of learning, and he does describe in very good detail the same ground features and plant features that we find today. There's also mention of circles and witches' rings found in the doctrines of John Whalen, who was Henry VIII's chronicler in the 1500s. And he talks about the origin of Morris dancing and the patterns of the dancers. And it was said that the dancers get the geometric patterns for the dancers from the shapes, the geometric shapes that they find in the tall grass at the first thing in the morning. So the phenomenon's quite old.
@@ -916,10 +922,7 @@ I think the earliest evidence that I have that I can say hand on heart is a pret
 Right, I could see that. I could see it being old. The second question, sir, thanks, is in the ones that you have determined personally to not be man-made. Do you ever discover any mistakes or irregularities among the geometry?
 
 [02:26:23] Art Bell:  
-Okay, that is very interesting.
-
-[02:26:25] Caller 13:  
-Or are they absolutely perfect?
+Okay, that is very interesting. Or are they absolutely perfect?
 
 [02:26:29] Freddy Silva:  
 Actually, no, they're not totally perfect. In fact, the genuine circles are never true circles. They are always slightly elliptical, which poses a real problem for hoaxers because you need to put a stake in the middle of the ground and make a you know draw a line, a radius to which to get a perfect circle. The problem is that with the genuine circles, the center is always off-center, and the actual circle is slightly elliptical. And just like a Greek column on a temple, the further away you look from it, the more circular it becomes. As in terms of mistakes. I wouldn't call them mistakes, but there are. There is always one element inside the genuine ones, and I'll use the Barbury Castle tetrahedron as the most famous example of this, where one of the actual arms of the tetrahedron that subtends all the circles and rings of this design is slightly bent. To which all the naysayers were saying, "Well, obviously it's man-made. They made an error." Well, going back to the work of Colette Dowell and Percy and Myers, they actually took the ground surveys, which at the time were being done meticulously by a man called John Langrish, and they discovered that that mistake actually revealed a strategic angle of energy upwelling. And what I mean by that -
@@ -934,7 +937,13 @@ Oh, I'll tell you. Since my book came out, their work went up incredibly. I mean
 Like the police, you better hold a few things back. Wildcard line, you're on the air with Freddy Silva and Art Bell. Hi.
 
 [02:28:06] Caller 14 (Jeremy):  
-Hi, Art. Hey, Freddy. This is Jeremy calling from Brooklyn. It's a fantastic show tonight. Thank you. I just have a quick question, and I'll get off the air after I'm done. You had mentioned a tribe in South Africa who had been who had known about these formations for like thousands of years. Do they have any method of translating them? And if they do, or if they don't, either way, have you? Is there any chance of getting together with them to try to decipher these messages from the circles?
+Hi, Art. Hey, Freddy. This is Jeremy calling from Brooklyn. It's a fantastic show tonight.
+
+[02:28:11] Freddy Silva:  
+Thank you.
+
+[02:28:11] Caller 14 (Jeremy):  
+I just have a quick question, and I'll get off the air after I'm done. You had mentioned a tribe in South Africa who had been who had known about these formations for like thousands of years. Do they have any method of translating them? And if they do, or if they don't, either way, have you? Is there any chance of getting together with them to try to decipher these messages from the circles?
 
 [02:28:33] Art Bell:  
 Okay.
@@ -1048,7 +1057,13 @@ It's a good question. There's a few reasons for it, and it's mostly to do with t
 All right, Freddy, we don't have a lot of time. Let's try one more wildcard line. You're on the air with Freddy Silva. Hi.
 
 [02:39:14] Caller 19:  
-Good morning, Art and Freddy, from Northern New York. Hi. My question, sir, is it possible? Earlier in your show, you spoke of these crop circles being created by benevolent Watchers. Is it possible that maybe they're pointing us in something we direly need in this day and age? Alternative energy.
+Good morning, Art and Freddy, from Northern New York.
+
+[02:39:17] Art Bell:  
+Hi.
+
+[02:39:18] Caller 19:  
+My question, sir, is it possible? Earlier in your show, you spoke of these crop circles being created by benevolent Watchers. Is it possible that maybe they're pointing us in something we direly need in this day and age? Alternative energy.
 
 [02:39:39] Freddy Silva:  
 Yeah, it seems to be the way because Isabel's channeling also mentioned the fact that by 2007, people would be used, and I mean that in a nice way, to unravel the technical information of the crop circles to develop energy devices which were based on the illusion of time, the manipulation of gravity and magnetism, and that appears to be what's happening with people quietly beavering away to find out this information. So yes, I do believe that that is part of the actual message behind them and what they're actually trying to do for us.

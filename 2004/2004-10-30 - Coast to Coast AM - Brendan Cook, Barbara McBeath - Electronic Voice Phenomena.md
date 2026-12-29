@@ -1684,7 +1684,7 @@ Well, actually, we don't do a lot. Other than you know, when we do something lik
 So, as we listen to them, there's what the original, and then two or three repeats, right?
 
 [01:42:39] Brendan Cook:  
-That's correct.
+That's correct. Yeah.
 
 [01:42:39] Art Bell:  
 Yeah. And so the repeats are amplified a little bit, but the one that you hear in the first part of the tape is the real one, unamplified. Is that correct?
@@ -1692,8 +1692,11 @@ Yeah. And so the repeats are amplified a little bit, but the one that you hear i
 [01:42:48] Brendan Cook:  
 That's correct. It's straight from the tape, unedited.
 
+[01:42:49] Barbara McBeath:  
+That's correct.
+
 [01:42:50] Art Bell:  
-My, then they're quite a bit above the noise level.
+My, my, then they're quite a bit above the noise level.
 
 [01:42:54] Brendan Cook:  
 There are. There are quite a bit. And, you know, that's not to say that we don't get some that are so, I mean so low and so buried and static that you really can't make them out because that we do get a lot that are like that but I mean there's certainly no way we can present them like this nobody would be able to hear them.
@@ -2284,7 +2287,7 @@ I would certainly think not. Yes.
 Yeah, that's probably one of our hardest things, though, is to gain access to locations.
 
 [02:18:16] Art Bell:  
-Who generally approve? You know, approaches the owner or the manager.
+Who generally appro- you know, approaches the owner or the manager.
 
 [02:18:21] Barbara McBeath:  
 Out of our group, you mean?

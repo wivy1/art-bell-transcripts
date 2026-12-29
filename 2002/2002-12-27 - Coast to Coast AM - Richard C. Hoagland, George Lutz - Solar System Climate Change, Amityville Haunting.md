@@ -935,10 +935,10 @@ And George, you're looking at it, and you're looking at the water, thinking, "Oh
 Oh yeah, we weren't looking for an $80,000 or $90,000 or $100,000 house, but we were certainly in the $60,000 to $70,000 range when we considered we had two homes that sold for over $40,000 each.
 
 [00:54:29] Art Bell:  
-Yeah.
+Yeah. Yeah.
 
 [00:54:30] George Lutz:  
-Yeah. And just the fees on keeping our boat in a marina back then.
+And the- just the fees on keeping our boat in a marina back then.
 
 [00:54:35] Art Bell:  
 Sure.
@@ -1661,7 +1661,13 @@ The final night that you spent in that house, you've never talked about. You've 
 Well, what happens, Art, is when you do that, the worst of it comes back. It doesn't. It's not like it disappeared. It's not like I can detach myself and from it and just talk about it like what I did yesterday. You feel it, not all of it, thank God, but it comes back and it's not a pleasant experience. I was laying there in that bed, Kathy levitated and I had to grab her to keep her from going off the bed.
 
 [01:43:06] Art Bell:  
-There is no question in your mind, George. You weren't dreaming this. You weren't asleep. Yeah, I mean, it's an obvious question. Yeah. Yeah.
+There is no question in your mind, George. You weren't dreaming this. You weren't asleep. You're- you're- yeah, yeah, I mean, it's an obvious question.
+
+[01:43:14] George Lutz:  
+It's a fair question, yes.
+
+[01:43:15] Art Bell:  
+Yeah.
 
 [01:43:16] George Lutz:  
 No, there's no question. We were so very pleased three years later to have Chris Gugas come along and give us a polygraph test, each of us, in his office with Michael Rice.
