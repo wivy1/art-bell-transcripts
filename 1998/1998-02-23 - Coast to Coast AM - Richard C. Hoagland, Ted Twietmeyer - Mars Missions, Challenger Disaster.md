@@ -1412,7 +1412,13 @@ Well, obviously we're not speculating as to who. We're not really even speculati
 Why didn't this stop the launch?
 
 [01:38:37] Richard C. Hoagland:  
-Precisely. Well, I wonder why, since it did not, that there have to be more than one person involved, and that strongly implies a cover-up, and that strongly implies, Houston, we've got a bigger problem than anybody has imagined.
+Precisely.
+
+[01:38:39] Art Bell:  
+Well, I wonder -
+
+[01:38:39] Richard C. Hoagland:  
+That implies, since it did not, that there have to be more than one person involved, and that strongly implies a cover-up, and that strongly implies, Houston, we've got a bigger problem than anybody has imagined.
 
 [01:38:57] Art Bell:  
 Ted, I want to thank you. I hope that for telling this story, that you're not going to have any repercussions. Is there anything you've left out? Anything you feel you should add?

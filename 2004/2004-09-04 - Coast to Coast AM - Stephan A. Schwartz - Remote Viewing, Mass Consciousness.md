@@ -1436,7 +1436,13 @@ You are a an irresistible force in some ways. I mean, you can get at anybody. Lo
 Yes. Yes. So that's what we're facing-an intent of that magnitude.
 
 [01:34:05] Stephan A. Schwartz:  
-People who worship death. These are people who believe that it is a positive good to martyr yourself.
+People who worship death.
+
+[01:34:07] Art Bell:  
+Um, I-
+
+[01:34:09] Stephan A. Schwartz:  
+These are people who believe that it is a positive good to martyr yourself.
 
 [01:34:15] Art Bell:  
 Yes.
@@ -1454,7 +1460,7 @@ Yes.
 So intent again is incredibly strong and
 
 [01:34:34] Stephan A. Schwartz:  
-Important
+And important.
 
 [01:34:35] Art Bell:  
 And important. That's what I was searching for. It's an important aspect of whatever it is that we're directing.

@@ -673,7 +673,13 @@ Yeah, I was calling to point out a couple facts that the maneuvers for the Egypt
 Yeah. I agree. I mean, to suddenly lose altitude like that, evasive because of safety, like they lost pressurization, or evasive because of some sort of attack.
 
 [00:55:46] Caller 6:  
-Yeah, and there's a second thing that you might want to look into. What? Pick up a CD recording of Mike and Mechanics' Silent Runner. You'll find a carrier wave signal interlaced underneath the lyrics, in the music, and it's a release code for a hypnotic lock.
+Yeah, and there's a second thing that you might want to look into.
+
+[00:55:50] Art Bell:  
+What?
+
+[00:55:51] Caller 6:  
+Pick up a CD recording of Mike and Mechanics' Silent Runner. You'll find a carrier wave signal interlaced underneath the lyrics, in the music, and it's a release code for a hypnotic lock.
 
 [00:56:12] Art Bell:  
 Ah, in other words, people who have been given given a post-hypnotic suggestions to act and do something when the signal is heard.
@@ -1060,7 +1066,13 @@ Well, I can speak for myself, and a lot of my friends will be right here with yo
 Nine, nine hours. Oh, you're welcome. See, that's one, two, three, four, five, six, seven, eight, eight hours. That will be, without a doubt, a marathon. On my government agent line, you're on the air.
 
 [01:17:17] Caller 9:  
-Yeah, Art. I'm a first-time caller, and my father is an employee of, well, on and off employee of Groom Lake. Area 51. Yeah, on the old maps, it's now just part of Nellis. It's actually a test zone inside of Nellis.
+Yeah, Art. I'm a first-time caller, and my father is an employee of, well, on and off employee of Groom Lake.
+
+[01:17:25] Art Bell:  
+Area 51.
+
+[01:17:28] Caller 9:  
+Yeah, on the old maps, it's now just part of Nellis. It's actually a test zone inside of Nellis.
 
 [01:17:33] Art Bell:  
 Well, a rose by any other name.
@@ -1711,7 +1723,13 @@ then, at some point, irreversible things would begin to happen.
 Well, sure. Yeah. Embedded. Now, I understand the idea because there are embedded chips in cars and coffee makers, et cetera, et cetera. You're talking about major systems.
 
 [01:52:56] Art Bell:  
-Yes, switching systems. Power company things.
+Yes, switching systems. Pow-
+
+[01:52:57] George Carlin:  
+Well-
+
+[01:52:57] Art Bell:  
+Power company things.
 
 [01:52:58] George Carlin:  
 Now, now the power companies have obviously done what they can about those non-embedded portions of the program.
@@ -1804,7 +1822,13 @@ I didn't realize it was that far.
 I can look to the east, and the entire sky is lit up with the glow of all the lights from Las Vegas.
 
 [01:56:23] George Carlin:  
-Ah, yeah, the light dome. Yep. Well, I'm over here under the light dome, Art, and I can see Jupiter. At least I can see Jupiter. That's my favorite object in the sky.
+Ah, yeah, the light dome.
+
+[01:56:26] Art Bell:  
+Yep.
+
+[01:56:28] George Carlin:  
+Well, I'm over here under the light dome, Art, and I can see Jupiter. At least I can see Jupiter. That's my favorite object in the sky.
 
 [01:56:35] Art Bell:  
 Well, you get 65 miles away from that city, and you will see stars. You'll see the Milky Way from one side, all the way to the other side of the horizon.
@@ -2959,7 +2983,13 @@ Yeah.
 Bigger the better.
 
 [03:06:28] Caller 15:  
-Yeah, that's kind of. What? That sounds kind of strange to me.
+Yeah, that's kind of-
+
+[03:06:30] Art Bell:  
+Well-
+
+[03:06:30] Caller 15:  
+That sounds kind of strange to me.
 
 [03:06:32] Art Bell:  
 Well, there are people like that, though. I mean, they feel that things are so screwed up right now that something needs to come along, and you know, it's like everybody out of the pool and start again.

@@ -643,8 +643,8 @@ Barry Young.
 [01:04:57] Edward A. Dames:  
 Who's that?
 
-[01:04:58] Art Bell:  
-All right, Mayor Skip Rimsza.
+[01:04:57] Art Bell:  
+No? All right, Mayor Skip Rimsza.
 
 [01:05:03] Edward A. Dames:  
 No, I hope not.
@@ -1652,7 +1652,13 @@ Field effect would be, think of when we refer to the spiritual side of things.
 Right.
 
 [02:25:58] Edward A. Dames:  
-The idea of spirit is like a radio field, radio waves. It permeates everything, everywhere. That idea of spirit, the idea of Christ and Antichrist are field effects also, but the idea of Satan, or let's say Jesus of Nazareth, those are real people, you know, juxtaposed in time, space, in very interesting ways. But they're flesh-and-blood manifestations of an idea.
+The idea of spirit is like a radio field, radio waves. It permeates everything, everywhere.
+
+[02:26:05] Art Bell:  
+Right.
+
+[02:26:05] Edward A. Dames:  
+That idea of spirit, the idea of Christ and Antichrist are field effects also, but the idea of Satan, or let's say Jesus of Nazareth, those are real people, you know, juxtaposed in time, space, in very interesting ways. But they're flesh-and-blood manifestations of an idea.
 
 [02:26:33] Art Bell:  
 Huh. That's remarkable.

@@ -1730,7 +1730,13 @@ As a team, we can get higher always. As individuals, we'll always be at least 80
 But it's even at 80%, Ed. It's so good that how could they not use you and others like you?
 
 [02:07:03] Edward A. Dames:  
-How could they not? Well, we are used. I turn down a lot of work, Art.
+I-
+
+[02:07:03] Art Bell:  
+How could they not?
+
+[02:07:05] Edward A. Dames:  
+Well, we are used. I turn down a lot of work, Art.
 
 [02:07:11] Art Bell:  
 Well, that's true, and I'm sure that I never hear about a lot of what you turn down.

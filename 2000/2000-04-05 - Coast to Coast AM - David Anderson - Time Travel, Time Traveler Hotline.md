@@ -947,7 +947,7 @@ And, yeah.
 I've got it. Wow.
 
 [00:34:11] Caller 5 (Bob):  
-I wish I could tell you some information. I wish I had given me a few hints of like things that happen in the future that I could tell your audience.
+I wish I could tell you some information. I wish I had given me a few hints of like, like things that happen in the future that I could tell your audience, but-
 
 [00:34:18] Art Bell:  
 But most of the questions that you had, I mean, obviously, I understand they'd be personal.
@@ -1070,7 +1070,7 @@ Well, frame dragging is a phenomenon predicted by general relativity that talks 
 Ah. Ha ha. I understand exactly what you're saying. The rotation itself is actually causing time and space itself to be slightly perturbed. Is that-
 
 [00:42:50] David Anderson:  
-That is correct. That's a good explanation. Yes.
+That is correct. That's a good, that's a good explanation. Yes.
 
 [00:42:53] Art Bell:  
 Wow. The implications of that, then.
@@ -2798,7 +2798,7 @@ All right. I have heard a number of people describe the only possibility for tra
 Well, it's close. It's the illustration called a Möbius strip that's used to demonstrate curved space time. If you want to travel to a distant point in the universe, there's two things you can do. You can travel in a straight line at very high speed, or you could warp space and time to curve it around so you just have to just take a short hop. It's a little bit different than what we're talking about, yes. But it's a very fundamental concept in space time physics. Yes.
 
 [03:01:29] Art Bell:  
-Okay. One other question. This enormous reduction in energy, once the field has begun, that you've documented so well, would there wouldn't there be a way to simply maintain the field and tap the energy?
+Okay. One, one other question. This enormous reduction in energy, once the field has begun, that you've documented so well, would there wouldn't there be a way to simply maintain the field and tap the energy?
 
 [03:01:52] David Anderson:  
 You know, it's interesting. We wonder, after we address some of these other issues, is it going to be possible that what we're looking at might be a source of power?
@@ -2990,7 +2990,7 @@ Thank you.
 The only thing I could say is, you know, a lot of people ask me when I speak about our research why they should believe a word I say and why they should believe a word that anybody says about space and time. And the answer is, I always give is they shouldn't. Keep an open mind. Study. One of the best things, if I can put in a plug, is we sponsor as part of one of our side efforts an organization called the Time Travel Research Association. It has offers a free membership. It has a simple goal. It networks thousands of people from multiple countries around the world with a single goal to advance the study and development of time and time travel, and it doesn't matter whether it's from the perspective of spirituality, mathematics, physics, metaphysics, art, poetry. If it has to do with time and time travel, this is a wonderful association, and you can really meet and network with a lot of really talented people. And again, that's something that comes from our heart. We really just want to make this information available and free for everybody to study, and it's available and free on our website at `www.time-travel.com`.
 
 [03:16:10] Art Bell:  
-And we've got a link up. And I imagine, how's your site doing this morning? Have you had an opportunity to check? By the way,
+And we've got a link up. And I imagine, how's your site doing this morning? Have you had, had an opportunity to check, by the way?
 
 [03:16:17] David Anderson:  
 I know what? No, not while I've been on the phone, but I imagine there have been quite a few hits.

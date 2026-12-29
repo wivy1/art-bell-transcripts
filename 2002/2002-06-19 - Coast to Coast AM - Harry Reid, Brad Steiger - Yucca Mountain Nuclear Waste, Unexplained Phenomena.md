@@ -431,10 +431,10 @@ Any guesses about that?
 Waking me up. Waking me up.
 
 [00:39:11] Art Bell:  
-Waking you up. Now, what?
+Waking you up.
 
 [00:39:13] Brad Steiger:  
-And this, this again, I shall never forget. My wife remained asleep, but it was her mouth that moved, and a voice came from her, a kind of metallic voice that said, "Don't be afraid. We won't hurt you."
+Now, what- and this, this again, I shall never forget. My wife remained asleep, but it was her mouth that moved, and a voice came from her, a kind of metallic voice that said, "Don't be afraid. We won't hurt you."
 
 [00:39:37] Art Bell:  
 Yeah, yeah, yeah.
@@ -623,7 +623,7 @@ Yes, yes. Dr. Clifford Burdick, before he passed away in Tucson, sent me some in
 Alley Oop.
 
 [00:53:49] Brad Steiger:  
-But again, I think what we're talking about is probably visitors. You see, we can't Move away from the hypothesis completely, Art, that these giants could have come from elsewhere.
+But again, I think what we're talking about is probably visitors who may- You see, we can't move away from the hypothesis completely, Art, that these giants could have come from elsewhere.
 
 [00:54:09] Art Bell:  
 Well, they may have been coming then, as they came now, or maybe they were here in great numbers at that point. Or, gosh, who knows? This is total speculation. But what's not speculation are the artifacts.

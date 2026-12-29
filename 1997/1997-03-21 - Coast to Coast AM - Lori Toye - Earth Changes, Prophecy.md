@@ -901,6 +901,9 @@ Or at least you've got an opportunity.
 [01:16:16] Lori Toye:  
 That's right.
 
+[01:16:16] Art Bell:  
+You're- you're- you're not in the water.
+
 [01:16:17] Lori Toye:  
 That's right. I am living in one of those five protected areas.
 

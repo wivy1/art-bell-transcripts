@@ -281,7 +281,13 @@ Yes, sir.
 They create the CIA, they create the National Security Council, and what this does is take all anything that they consider national security, and obviously UFOs would be that, and it sweeps it around, puts it under the rug, puts it under a curtain of secrecy, and by doing this, they bypassed Congress, the public, the media, and the whole government position towards UFOs then changed to one of ridicule and dismissal.
 
 [00:36:15] Art Bell:  
-All right. Well, then that would imply that something real did occur. Something happened at Roswell. Moreover, at that moment, the government decided, "Aha, we've got something. We're going to have to examine it." The lid of secrecy comes down, the cloak of secrecy, and it's really been there ever since.
+All right. Well, then that would imply that something real did occur.
+
+[00:36:20] Jim Marrs:  
+Something happened at Roswell. You bet.
+
+[00:36:22] Art Bell:  
+Moreover, at that moment, the government decided, "Aha, we've got something. We're going to have to examine it." The lid of secrecy comes down, the cloak of secrecy, and it's really been there ever since.
 
 [00:36:34] Jim Marrs:  
 You've got it. That's it. And it had to be. Listen. Well, let me give you a quick little story that I discovered while researching for my book, Alien Agenda. Back during World War II, the Japanese experimented with what they called fuego balloons, which were balloon clusters carrying incendiary bombs, and they sent them aloft and got them in the upper air currents over the Pacific, and they drifted over, and their plan was to hopefully that these things would come down and maybe start big forest fires on in the Northwest or something. Sure, one of them actually made it all the way into the Midwest. I think it landed in Kansas or Missouri or somewhere. But the point of the story is, is that a female reporter at that time found out about this story. Thought, what a hell of a story, and it was. And was getting ready to publish something about it when the FBI went to her during and asked her. Said, "Look, this is wartime. If you publish this story, the Japanese will know where these balloons are landing. They'll have an idea of what's happening. You'll be given aid and comfort to our enemy. You know, please don't write this story." And of course, as any of us would have done, she didn't print the story. She waited until after the war to run her story. Now that's the way that secrecy should be done in a free and open and democratic society. But at Roswell, we have the specter of government agents, military people, threatening children and teenagers with their lives. Told one woman who was a teenage girl at the time that if she ever talked about what she had heard and saw and knew about what happened at Roswell, that they would find her bones bleaching in the desert.

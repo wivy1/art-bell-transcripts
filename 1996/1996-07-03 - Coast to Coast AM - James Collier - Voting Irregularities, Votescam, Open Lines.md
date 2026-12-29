@@ -239,7 +239,7 @@ Yeah. How was it determined? Just because there were no messy marks, that determ
 Yeah, because no, not a fiber was broken on the paper with the pointed lead pencil, and
 
 [00:18:27] Art Bell:  
-Okay. Then how was the lead? It was a lead pencil. How was it transferred to the paper?
+Okay. Then how was the lead- if it was a lead pencil, how was it transferred to the paper?
 
 [00:18:34] James Collier:  
 Ah, well, wait. All right.

@@ -3093,7 +3093,13 @@ Oh, the implications of that are kind of chilling, aren't they?
 Yes, sir.
 
 [02:43:22] Art Bell:  
-Where- Well, now you say you have this from a source. Do you have it from a source that you can- Harder?
+Where- Well, now you say you have this from a source. Do you have it from a source that you can-
+
+[02:43:27] Caller 41:  
+Harder.
+
+[02:43:28] Art Bell:  
+Harder?
 
 [02:43:29] Caller 41:  
 Yeah.

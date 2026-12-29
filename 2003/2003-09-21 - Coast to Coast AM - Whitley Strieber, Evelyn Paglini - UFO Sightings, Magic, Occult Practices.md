@@ -32,7 +32,13 @@ Oh yeah.
 And it's become very hot, hasn't it? UFO wise.
 
 [00:04:07] Whitley Strieber:  
-Well, it's very hot. Incidentally, that Telstar 4 satellite shut down at just about nine this morning because of a short circuit in its primary power bus.
+Well, it's very hot. Incidentally, that Telstar 4 satellite
+
+[00:04:11] Art Bell:  
+Yes.
+
+[00:04:11] Whitley Strieber:  
+Shut down at just about nine this morning because of a short circuit in its primary power bus.
 
 [00:04:20] Art Bell:  
 How interesting.
@@ -1907,7 +1913,19 @@ That's a question that I really I don't know how I phrase that properly. Well, b
 So instinctually, you were pointed in this direction.
 
 [02:06:36] Caller 3 (Amber):  
-Yes, I'm also part Native American, and
+Yes.
+
+[02:06:37] Art Bell:  
+Uh-huh.
+
+[02:06:37] Caller 3 (Amber):  
+I'm also part Native American.
+
+[02:06:39] Art Bell:  
+Uh-huh.
+
+[02:06:40] Caller 3 (Amber):  
+And...
 
 [02:06:41] Art Bell:  
 Why did that question set you back so far? I mean, what what what what was there that you didn't tell us that you probably should have?

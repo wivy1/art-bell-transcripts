@@ -972,7 +972,13 @@ No. Number two. Why don't you see any flashes of anybody taking photographs? Sti
 Well, it is suggested that in the further episodes yet to come, you do.
 
 [01:22:22] Caller 13 (Mike):  
-You do see flashes. You see someone taking photographs.
+You do see flashes.
+
+[01:22:23] Art Bell:  
+Yes.
+
+[01:22:24] Caller 13 (Mike):  
+You see someone taking photographs.
 
 [01:22:25] Art Bell:  
 Yeah. Well, you don't see it. You see flashes.
@@ -1549,7 +1555,13 @@ Oh, well, in his book, he described pinching somebody during an astral projectio
 Yes.
 
 [01:43:56] Caller 18:  
-And leaving a mark. And wasn't wouldn't that be considered some kind of remote control?
+And leaving a mark.
+
+[01:43:58] Art Bell:  
+Mm-hmm.
+
+[01:44:00] Caller 18:  
+And wasn't wouldn't that be considered some kind of remote control?
 
 [01:44:08] Art Bell:  
 No, it would. It might be considered some proof of astral projection.

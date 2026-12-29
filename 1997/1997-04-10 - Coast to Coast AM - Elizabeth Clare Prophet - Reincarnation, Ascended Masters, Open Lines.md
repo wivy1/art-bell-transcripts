@@ -1322,13 +1322,13 @@ And before she gets off the air, sir, if you could get a 800 number, a phone num
 Well, I'll bet her book is available at Barnes and Noble.
 
 [01:49:26] Caller 10:  
-Oh, that's right. Any
+Oh.
 
-[01:49:28] Elizabeth Clare Prophet:  
-Barnes and Noble across the country.
+[01:49:27] Elizabeth Clare Prophet:  
+That's right. Any, any Barnes and Noble across the country.
 
-[01:49:30] Caller 10:  
-And my question has to do with one of. I come from a Catholic background, pretty much. Sad to say, but true, I've pretty much turned my back on that. And if to say something to me, and the lines of what would you recommend for somebody to get back into a spiritual belief, not so much the Catholic belief.
+[01:49:29] Caller 10:  
+Okay. And my question has to do with one of. I come from a Catholic background, pretty much. Sad to say, but true, I've pretty much turned my back on that. And if to say something to me, and the lines of what would you recommend for somebody to get back into a spiritual belief, not so much the Catholic belief.
 
 [01:49:48] Art Bell:  
 Well, maybe you can answer your own question, sir. Why have you turned your back on Catholicism?
@@ -2261,7 +2261,13 @@ That's a good place to do them from. Hey, you know what?
 What?
 
 [02:47:33] Art Bell:  
-I'm going to be doing an interview later this morning in Palm Desert. Might listen for it on your radio station. All right, do it.
+I'm going to be doing an interview later this morning in Palm Desert. Might listen for it.
+
+[02:47:38] Caller 27:  
+Okay.
+
+[02:47:38] Art Bell:  
+On your, on your radio station. All right, do it.
 
 [02:47:41] Caller 27:  
 Okay. Good night, America.

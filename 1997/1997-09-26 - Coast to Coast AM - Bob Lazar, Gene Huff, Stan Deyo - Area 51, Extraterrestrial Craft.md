@@ -14,7 +14,7 @@ I'm here.
 And Gene, are you there?
 
 [00:10:54] Gene Huff:  
-Yes, sir.
+Yes, sir, Art.
 
 [00:10:55] Art Bell:  
 Welcome to you both.
@@ -1174,11 +1174,11 @@ Fine. Excellent.
 [01:56:03] Art Bell:  
 All right.
 
-[01:56:03] Gene Huff:  
-Email.
+[01:56:03] Stan Deyo:  
+Nice talking to you, Bob.
 
-[01:56:03] Bob Lazar:  
-Email might work well too. Right.
+[01:56:03] Gene Huff:  
+Email, email might work well too, Art.
 
 [01:56:05] Art Bell:  
 Yes, it does work well, and we can make those arrangements as well. So.
@@ -1187,7 +1187,13 @@ Yes, it does work well, and we can make those arrangements as well. So.
 Well, that would be fine. Yeah, I'd like to talk to him.
 
 [01:56:13] Art Bell:  
-All right, Stan. Thank you very much, and we'll put you two in contact. All right. Good night. All right. Good night from America, and we'll be right back with Bob Lazar and Gene Huff. This is Coast to Coast AM.
+All right, Stan. Thank you very much, and we'll put you two in contact. All right?
+
+[01:56:20] Stan Deyo:  
+Good night.
+
+[01:56:20] Art Bell:  
+All right. Good night from America, and we'll be right back with Bob Lazar and Gene Huff. This is Coast to Coast AM.
 
 [01:56:59] Ross Mitchell (recording):  
 Art Bell is taking your calls on the Wildcard Line at area code 702-727-1295. That's 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
@@ -1250,7 +1256,7 @@ I've already lost my
 Okay.
 
 [02:08:01] Bob Lazar:  
-We're looking at the amplifier itself.
+We're looking at the, the amplifier itself.
 
 [02:08:03] Art Bell:  
 That's right. That's right.
@@ -1946,7 +1952,7 @@ The charge from three of them.
 Now my understanding is a little vague, but I think all you did was some computer work, isn't that right?
 
 [03:03:52] Bob Lazar:  
-Well, what I literally did. We have again. We have to, you know, backtrack to years ago. After I left Los Alamos and opened up one-hour photo business for my wife in Los Alamos, we had decided to move, and we began because of our contract with Los Alamos began to amass quite a bit of money. We were looking for business to buy into. One of the things we invested in was one of the legal brothels in Northern Nevada. A very
+Well, what I literally did. We have again. We have to, you know, backtrack to years ago. After I left Los Alamos and opened up one-hour photo business for my wife in Los Alamos, we had decided to move, and we began because of our contract with Los Alamos began to amass quite a bit of money. We were looking for business to buy into. One of the things we invested in was one of the legal brothels in Northern Nevada. A very weird-
 
 [03:04:27] Art Bell:  
 Oh, in Northern Nevada? No kidding.

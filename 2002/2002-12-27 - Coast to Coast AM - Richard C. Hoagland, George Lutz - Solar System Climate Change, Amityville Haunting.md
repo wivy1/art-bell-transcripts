@@ -1223,7 +1223,13 @@ In front of you, there was a little door, and it was into a small like a cold ce
 Oh yes.
 
 [01:12:37] Mary Pascarella:  
-Yeah. So you open the door and you go into a root cellar. I never could really go into that room because it had an odor to it. Now you have to understand that I was under the impression, and that the house it had nothing there, but I investigated the house to see because I walked time to see what possibly could have affected it to cause people to be affected by the house. And so we got to the laundry room. Had some clothes that were on the floor. So I'm Mrs. Clean by nature, and I picked up the clothes and threw them in and washed them, figuring maybe if there was an odor there, it might be the clothing themselves. So because it was definitely like a dirty sock smell, or something that's soiled.
+Yeah. So you open the door and you go into a root cellar. I never could really go into that room because it had an odor to it.
+
+[01:12:45] Art Bell:  
+Oh.
+
+[01:12:46] Mary Pascarella:  
+Now you have to understand that I was under the impression, and that the house it had nothing there, but I investigated the house to see because I walked time to see what possibly could have affected it to cause people to be affected by the house. And so we got to the laundry room. Had some clothes that were on the floor. So I'm Mrs. Clean by nature, and I picked up the clothes and threw them in and washed them, figuring maybe if there was an odor there, it might be the clothing themselves. So because it was definitely like a dirty sock smell, or something that's soiled.
 
 [01:13:34] Art Bell:  
 A foul odor.

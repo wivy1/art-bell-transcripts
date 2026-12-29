@@ -619,7 +619,13 @@ Yeah, in the first picture, there's probably some orbs, and they're in a digital
 Looks like it's near his hand. Actually, at that point.
 
 [00:55:12] Michael Lynch:  
-Right. Exactly. Now this is probably the same entity. You see it three times because it's a digital echo. It's just moving toward him. Now he's looking down at his hand in the first photograph because this orb, I know, I know we agree to disagree, is attacking him under or through his clothes. And you zoom in. I zoomed in on the orb to make sure that it was a solid structure. And then he pulls back his sleeve, and he has these scratches.
+Right. Exactly. Now this is probably the same entity. You see it three times because it's a digital echo. It's just moving toward him.
+
+[00:55:20] Art Bell:  
+Gotcha.
+
+[00:55:20] Michael Lynch:  
+Now he's looking down at his hand in the first photograph because this orb, I know, I know we agree to disagree, is attacking him under or through his clothes. And you zoom in. I zoomed in on the orb to make sure that it was a solid structure. And then he pulls back his sleeve, and he has these scratches.
 
 [00:55:43] Art Bell:  
 All right, Doctor, you were these photographs came. You took them. They were taken by a still camera, right?
@@ -670,10 +676,22 @@ Now, in the next photograph, it's even brighter, or else you enhanced it. I'm no
 I enhanced it a little bit just to show that it was right on top, or next to his arm, is right in front of him, right on his arm.
 
 [00:57:14] Art Bell:  
-Okay, I don't want to ignore this. There's structure. There is structure to this thing.
+Okay, I don't want to ignore this. There's structure.
+
+[00:57:17] Michael Lynch:  
+No.
+
+[00:57:17] Art Bell:  
+There is-
+
+[00:57:18] Michael Lynch:  
+Yes.
+
+[00:57:18] Art Bell:  
+-structure to this thing.
 
 [00:57:19] Michael Lynch:  
-Absolutely.
+Mm-hmm. Absolutely.
 
 [00:57:20] Art Bell:  
 I don't know what that structure means, but there's something there.
@@ -1370,7 +1388,13 @@ You get caught in that loop. You can't forgive yourself. You're not good enough,
 See that that is legitimately scary to me to imagine being caught in a loop. And then you're with consciousness doing the same damn thing again and again and again.
 
 [01:57:38] Michael Lynch:  
-You can't forgive yourself. So when someone comes around, you're in my space. They become territorial or predatory, and so normally when you're like in a prison or an asylum, they become very predatory and territorial. So they'll almost want you off their property, and they'll do whatever they can. I mean, I think in certain cases, not to step on Barry Taff's toes, but I had a case where a lady was being sexually assaulted by an entity, and we could videotape the entity, so we knew it was there. What shocked her was she thought it was all a psychosis until we actually showed her the videotape of the entity in her bedroom when she got home, and so we had to.
+You can't forgive yourself. So when someone comes around, you're in my space. They become territorial or predatory, and so normally when you're like in a prison or an asylum, they become very predatory and territorial. So they'll almost want you off their property, and they'll do whatever they can. I mean, I think in certain cases, not to step on Barry Taff's toes, but I had a case where a lady was being sexually assaulted by an entity, and we could videotape the entity, so we knew it was there. What shocked her was she thought it was all a psychosis until we actually showed her the videotape of the entity in her bedroom-
+
+[01:58:21] Art Bell:  
+Oh my God.
+
+[01:58:22] Michael Lynch:  
+-when she got home, and so we had to.
 
 [01:58:25] Art Bell:  
 You're telling me you have video of this?

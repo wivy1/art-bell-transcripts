@@ -116,7 +116,13 @@ Cairo, Egypt. I was there. I originally started off as an archaeologist, and I w
 Well, it was my. It is my understanding. Again, I'm operating from total ignorance here, other than the movies that I've seen. Yes, yes. It may be all wrong, but my understanding is the Catholic Church does not lightly undertake to do an exorcism. No. No. How does it decide?
 
 [00:16:34] Malachi Martin:  
-It decides this way. All right. So somebody comes to the church authorities and saying, "Look, my uncle, my brother, my wife, my sister, my whatever it is, they are showing very funny signs." And there's usually in every good, well-run diocese, there's an exorcist that is a priest appointed by the local bishop to deal with this. So the first thing you do is examine them, get them examined by a doctor, and find out are they physically sound. Certainly. There are ailments like latre syndrome, or Huntington's chorea, or a simple tumor on the brain which produces phenomena, produces events in a person's life that look very like possession, but are not. So you must first of all satisfy yourself that there is nothing physical, no physical basis. Then one or two expert psychiatrists, usually people who don't believe in God, by the way, because they're skeptical, must must tackle you and find out: Are you just playing loony, or or is there something they don't understand? And if they come back with a report saying, "Well, the pattern is normal, we can't explain it," then the church authorities generally say, "Okay, let's try exorcism." And in the first 20 minutes, believe you me, in the first 20 minutes, everybody at an exorcism knows at an exorcism ceremony knows whether it's genuine or not. It's quite clear.
+It decides this way. All right. So somebody comes to the church authorities and saying, "Look, my uncle, my brother, my wife, my sister, my whatever it is, they are showing very funny signs." And there's usually in every good, well-run diocese, there's an exorcist that is a priest appointed by the local bishop to deal with this. So the first thing you do is examine them, get them examined by a doctor, and find out are they physically sound.
+
+[00:17:05] Art Bell:  
+Certainly.
+
+[00:17:05] Malachi Martin:  
+You see, there are ailments like La Tourette syndrome, or Huntington's chorea, or a simple tumor on the brain which produces phenomena, produces events in a person's life that look very like possession, but are not. So you must first of all satisfy yourself that there is nothing physical, no physical basis. Then one or two expert psychiatrists, usually people who don't believe in God, by the way, because they're skeptical, must must tackle you and find out: Are you just playing loony, or or is there something they don't understand? And if they come back with a report saying, "Well, the pattern is normal, we can't explain it," then the church authorities generally say, "Okay, let's try exorcism." And in the first 20 minutes, believe you me, in the first 20 minutes, everybody at an exorcism knows at an exorcism ceremony knows whether it's genuine or not. It's quite clear.
 
 [00:18:05] Art Bell:  
 In the longest or the hardest exorcisms, how long typically might it go on?
@@ -1225,10 +1231,16 @@ And that's the commonest form of demonic activity today.
 Now explain this to me. I at one time was even fairly unfriendly about the Catholic Church, but there's been so much movement now that you'd have to decide. There are so many factions.
 
 [02:13:35] Malachi Martin:  
-Yes,
+Yes, of course.
 
 [02:13:35] Caller 1 (Eva):  
-Of course. Which which is good, to my point of view. Yes. You say, give give myself up to the authority of Christ.
+Which, which, which is good, to my point of view.
+
+[02:13:39] Malachi Martin:  
+Yes.
+
+[02:13:39] Caller 1 (Eva):  
+You say, give give myself up to the authority of Christ.
 
 [02:13:43] Malachi Martin:  
 Yes.
@@ -1546,10 +1558,22 @@ Well, he's right about that. Mother Teresa, of course, is ailing. The Pope.
 Yeah, the Pope is ailing very much, very much. In fact, within 12 months we may have a new Pope, for all we know. And Boris Yeltsin is ailing, but he's not the only one. There's something happening, and you know, in human history, if you look at it really cohesively, you'll find that no era ends with a plunk like that, and the next one starts. They always dovetail, and our past era is now dovetailing with a new era, which is a bit frightening, quite frankly.
 
 [02:38:30] Art Bell:  
-Many things are beginning to happen: volcanoes erupting, the ozone thinning, that's right. Animals beginning to mutate. It seems like all of this is increasing in its occurrence. That's right. Increasing. It is,
+Many things are beginning to happen: volcanoes erupting, the ozone thinning.
 
-[02:38:47] Malachi Martin:  
-And you know, Jesus said about his own generation, he said, "This generation," he said, "can tell me in the evening what tomorrow is going to be like. It reads the signs of the weather, but it cannot read the signs of the times." And we are like that. We don't read the signs of the times very well.
+[02:38:38] Malachi Martin:  
+That's right.
+
+[02:38:38] Art Bell:  
+Animals beginning to mutate. It seems like all of this is increasing in, in its occurrence.
+
+[02:38:46] Malachi Martin:  
+That's right.
+
+[02:38:46] Art Bell:  
+Increasing in rapid-
+
+[02:38:46] Malachi Martin:  
+It is. It is. And you know, Jesus said about his own generation, he said, "This generation," he said, "can tell me in the evening what tomorrow is going to be like. It reads the signs of the weather, but it cannot read the signs of the times." And we are like that. We don't read the signs of the times very well.
 
 [02:39:04] Art Bell:  
 All right, west of the Rockies. You're on the air with Dr. Malachi Martin. Hi.
@@ -1732,7 +1756,19 @@ Yes, there is going to be one final clash, one final clash, and we're on our way
 How close to it do you think we are?
 
 [02:43:33] Malachi Martin:  
-Of course, Art. You and I know, as sensible men, it's very hazardous to guess at timings. Yes. The one thing that's difficult are dates and times and hours and places. But, but, given what is happening to the nations, given the existence now of the new world order as a fact of life and not a theory and not a plan for the future, and given the rising, see, are very disturbing things happening, men and women, negative things. We are approaching a point when something has to give, and it would seem to be on a global level, and would seem to finally involve spirit, morals, ethics. Finally, the final battle. So, what time? Well, I think that we're going to enter in these remaining years of this century. We're entering a period of severe chastisements, severe hardships throughout the cosmos, throughout our Earth, and I think that into the new century, the 21st century, we're heading for a lot of confrontations And ending up in a short time with that final battle,
+Of course, Art. You and I know, as sensible men, it's very hazardous
+
+[02:43:39] Art Bell:  
+To-
+
+[02:43:39] Malachi Martin:  
+To, to guess at timings.
+
+[02:43:42] Art Bell:  
+Yes.
+
+[02:43:42] Malachi Martin:  
+The one thing that's difficult are dates and times and hours and places. But, but, given what is happening to the nations, given the existence now of the new world order as a fact of life and not a theory and not a plan for the future, and given the rising, see, are very disturbing things happening, men and women, negative things. We are approaching a point when something has to give, and it would seem to be on a global level, and would seem to finally involve spirit, morals, ethics. Finally, the final battle. So, what time? Well, I think that we're going to enter in these remaining years of this century. We're entering a period of severe chastisements, severe hardships throughout the cosmos, throughout our Earth, and I think that into the new century, the 21st century, we're heading for a lot of confrontations And ending up in a short time with that final battle,
 
 [02:45:05] Art Bell:  
 Doctor. With changes, Earth changes with things that will occur. It seems so unfair because when these changes begin, clearly those in third world nations, underdeveloped nations, will suffer and die at a disproportionate rate.
@@ -2521,7 +2557,19 @@ It doesn't matter?
 It doesn't matter. You're a human being, all right. You were redeemed by Christ, whether you like it or not, whether you believe it or not.
 
 [03:39:31] Art Bell:  
-So seek proper help. That's right, Doctor. The nature of suicide. Yes. What happens to a soul that commits suicide?
+So seek proper help.
+
+[03:39:34] Malachi Martin:  
+That's right.
+
+[03:39:35] Art Bell:  
+Doctor. The nature of suicide.
+
+[03:39:38] Malachi Martin:  
+Yes.
+
+[03:39:39] Art Bell:  
+What happens to a soul that commits suicide?
 
 [03:39:43] Malachi Martin:  
 Well, you know, it's called Satan's eighth sacrament, suicide. There are seven satanic sacraments, apparently, but the suicide is the eighth one. The what happens is briefly this:

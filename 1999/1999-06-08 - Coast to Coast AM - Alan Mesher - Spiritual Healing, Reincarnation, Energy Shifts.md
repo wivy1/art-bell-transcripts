@@ -97,7 +97,13 @@ Did you hear what I just read about the sun?
 No, I did not. I just turned you on after getting out of the shower.
 
 [00:31:47] Art Bell:  
-Oh, all right. Well, they just detected an explosion on the sun. The BBC reports it's not, fortunately, and I say fortunately, headed toward Earth because the scientists who monitored this called it a planet buster.
+Oh, all right. Well, they just detected an explosion on the sun.
+
+[00:31:52] Caller 1 (Torin):  
+Wonderful.
+
+[00:31:52] Art Bell:  
+The BBC reports it's not, fortunately, and I say fortunately, headed toward Earth because the scientists who monitored this called it a planet buster.
 
 [00:32:02] Caller 1 (Torin):  
 Whoa!
@@ -298,7 +304,13 @@ Oh, did you?
 Yes. Do you remember during the program when I said, "Hey, Jose, could these rods be human souls?"
 
 [00:37:18] Caller 3:  
-Well, actually, there's many references. They're called fiery flying serpents. And from what the Bible says, they're very poisonous and deadly. I don't know if these are the same creatures, but-
+Well, actually, there's many references. They're called fiery flying serpents.
+
+[00:37:25] Art Bell:  
+Mm-hmm.
+
+[00:37:26] Caller 3:  
+And from what the Bible says, they're very poisonous and deadly. I don't know if these are the same creatures, but-
 
 [00:37:34] Art Bell:  
 Nor do I.

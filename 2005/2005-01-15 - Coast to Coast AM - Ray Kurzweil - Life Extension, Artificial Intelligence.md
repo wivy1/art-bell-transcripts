@@ -498,7 +498,7 @@ No, I'm not saying anti-Bush aliens.
 Well, yeah, they would be though. I mean, they would be so unhappy with Bush administration policies that they would destroy the entire world.
 
 [00:41:58] Caller 9 (Karina):  
-No, not - no, not that they're gonna -
+No, not - no, not that. Not that they're gonna -
 
 [00:42:03] Art Bell:  
 I'm cutting through what I hear here, and I can tell you are not a President Bush fan, and you also feel the aliens wouldn't be, and you are saying the world would be wiped out. So let's cut straight to the quick here. That is what you're saying.

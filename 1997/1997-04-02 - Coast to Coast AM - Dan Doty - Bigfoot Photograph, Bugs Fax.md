@@ -275,10 +275,16 @@ Okay.
 Because as soon as we backed out, they're like, "Whoa, you know this? This is freaky." And just about that time, a very large blue ball of light zipped out of the sky and went into the woods.
 
 [00:11:09] Art Bell:  
-Oh, so in other words, there was a UFO involved in this. Yes,
+Oh, so-
+
+[00:11:10] Dan Doty:  
+And we're both-
+
+[00:11:10] Art Bell:  
+So in other words, there was a UFO involved in this.
 
 [00:11:13] Dan Doty:  
-And we're both at this time. it felt like somebody dumped like 10 gallons of ice cold water over me.
+Yes. And we're both- at this time, it felt like somebody dumped like 10 gallons of ice cold water over me.
 
 [00:11:19] Art Bell:  
 I'm certain. Yeah, I'm certain.

@@ -249,7 +249,13 @@ Mm-hmm.
 And probably this winter time, like late at night, we would be outside, and I actually thought I seen one in our driveway, and my fiancee seen it too. So, kind of freaked us out.
 
 [00:26:24] Art Bell:  
-I can imagine the two of you seeing it. Yes.
+I can imagine.
+
+[00:26:25] Caller 5 (James):  
+Like weird stuff -
+
+[00:26:25] Art Bell:  
+Two of you seeing it. Yes.
 
 [00:26:27] Caller 5 (James):  
 Yeah, like weird stuff would start happening around and going on. You know, like trash cans all tilted over, but like we have like this huge trash can gate type thing, so it's really hard to get into. Like, no animal could get into it. All kinds of stuff going on.
@@ -1564,7 +1570,13 @@ Yeah, because it's remember it's a mind tool and the things you're talking about
 Okay, I see. I didn't know if that kind of thing could have an influence on it or not.
 
 [02:27:28] Edward A. Dames:  
-Negative. No, we haven't experienced that. But we do know it can have an influence on out of bodies. Yes.
+Negative. No, we haven't experienced that. But we do know -
+
+[02:27:31] Caller 25 (Burke):  
+Okay, great.
+
+[02:27:31] Edward A. Dames:  
+It can have an influence on out of bodies. Yes.
 
 [02:27:34] Art Bell:  
 Okay. Have you ever remote viewed out of body experiences as a search term?

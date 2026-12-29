@@ -485,7 +485,13 @@ I hope the power grid doesn't go down in the year 2000. It will really make Las 
 Well, you oh, it sure would, wouldn't it? You heard what's going on in Buenos Aires, where they're going.
 
 [00:49:49] Caller 3:  
-I did. Yeah, wasn't there something in Auckland last year? The power was out for three months or something like that.
+I did.
+
+[00:49:50] Art Bell:  
+Yeah, I mean-
+
+[00:49:51] Caller 3:  
+Wasn't there something in Auckland last year? The power was out for three months or something like that.
 
 [00:49:54] Art Bell:  
 Down in Australia, yes, that's right. That's for a long time. And now, but the important part of that story that I read was the behavior of the people. That's what's important.
@@ -644,16 +650,10 @@ Oh, it's so, so, so tiny that anything I could say would be meaningless. It's ju
 Jeanne, I have a really hard time with that. I mean, our planets, our sun, our little tiny place in it all, and all of that out there, out of something smaller than a quark. How? I mean, that's it's simply impossible, isn't it?
 
 [01:17:48] Jeanne Cavelos:  
-The hardest thing to imagine is that the Big Bang didn't shoot all of these, you know, matter and stars and whatever out into space. The Big Bang created space.
+The hardest thing to imagine is that the Big Bang didn't shoot all of these, you know, matter and stars and whatever out into space. The Big Bang created space. Before- yeah, that's a really hard part.
 
-[01:18:03] Art Bell:  
-Before,
-
-[01:18:04] Jeanne Cavelos:  
-Yeah, that's a really hard part.
-
-[01:18:06] Art Bell:  
-Created space, huh? Well, it is hard. It gets really hard because created space, and so then the classic question, of course, is what existed one second before the Big Bang? A bunch of empty waiting. What?
+[01:18:05] Art Bell:  
+Created space, huh? I know. Well, it is hard. It gets really hard because created space, and so then the classic question, of course, is what existed one second before the Big Bang? A bunch of empty waiting. What?
 
 [01:18:25] Jeanne Cavelos:  
 Well, there was no emptiness because emptiness is space, and there was no space. Believe me, scientists don't understand this any better than you. It's really hard to imagine. We can't. Our whole existence is based in this space.

@@ -23,10 +23,16 @@ Yes,
 Almost as if there's a response. Now, leave that.
 
 [00:04:38] Art Bell:  
-That that would be, of course, Frances Emma Barwood in Vegas.
+That that would be, of course, Frances Emma Barwood in Phoenix.
+
+[00:04:41] Whitley Strieber:  
+That's correct.
+
+[00:04:42] Art Bell:  
+Mm-hmm.
 
 [00:04:43] Whitley Strieber:  
-That's correct. Frances Barwood. Let's go now down to Gulf Breeze. In the past month or month and a half, I've been traveling around the country off and on with a photographer, Tim Greenfield-Sanders, to various UFO hotspots. We've been making writing an article and doing a photographic story for Life magazine. We got to our last hotspot, Gulf Breeze, the UFO sighting capital of the world.
+Frances Barwood. Let's go now down to Gulf Breeze. In the past month or month and a half, I've been traveling around the country off and on with a photographer, Tim Greenfield-Sanders, to various UFO hotspots. We've been making writing an article and doing a photographic story for Life magazine. We got to our last hotspot, Gulf Breeze, the UFO sighting capital of the world.
 
 [00:05:12] Art Bell:  
 Yes,

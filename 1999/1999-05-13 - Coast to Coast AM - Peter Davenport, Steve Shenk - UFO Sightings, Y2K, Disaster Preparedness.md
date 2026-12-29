@@ -1157,10 +1157,10 @@ Right.
 Because as you know from our discussions, when we put these shipments together, the food is cheaper than anything else that they can do for storable or in groceries, and so they literally by taking a dollar and putting it into a food reserve have multiplied the value of that reserve, and it covers everything that they need because they don't spend money on groceries and they take it and spend it where they need it.
 
 [01:38:38] Art Bell:  
-Oh no, it makes all the sense in the world to me. Absolutely.
+Oh no, it makes all the sense in the world to me.
 
-[01:38:42] Steve Shenk:  
-But let's get back to the backfire thing.
+[01:38:41] Steve Shenk:  
+Absolutely. But let's get back to the backfire thing.
 
 [01:38:45] Art Bell:  
 Yeah, and what's happened? In other words, they've- Do you believe they've lit this backfire to prevent self-fulfilling prophecy, or they now know that it's absolutely inevitable and they just don't want to panic?
@@ -2729,16 +2729,16 @@ No, no, no. Maybe Cain was out there whooping it up with a Nephilim, and he ende
 Well, that would work here, but-
 
 [03:08:56] Art Bell:  
-And now he's out there just lonely. Yeah.
+And now he's out there just lonely.
 
-[03:09:00] Caller 22 (Glenn):  
-Okay.
+[03:08:59] Caller 22 (Glenn):  
+Yeah. Okay.
 
 [03:09:00] Art Bell:  
-Well, I'm sorry.
+I don't-
 
 [03:09:01] Caller 22 (Glenn):  
-Pass that on to you.
+Well, I just thought I'd pass that along to you.
 
 [03:09:02] Art Bell:  
 You can tell I'm a biblical scholar here. East of the Rockies, you're on the air. Hi. Hello.

@@ -710,7 +710,13 @@ I understand, but the Third Reich as a new world order didn't exactly fare so we
 No, it did not.
 
 [00:42:43] Art Bell:  
-First time round. So that's right. Why would anybody imagine it would work second time?
+First time round. So-
+
+[00:42:44] Caller 1:  
+That's right.
+
+[00:42:45] Art Bell:  
+Why would anybody imagine it would work second time?
 
 [00:42:48] Caller 1:  
 Well, this is a very interesting man, and I think your listeners.
@@ -1052,7 +1058,13 @@ And the sun contains 1% of the total angular momentum of the whole solar system,
 So what's happening in Mexico?
 
 [01:10:17] Richard C. Hoagland:  
-Because the planets are changing configuration. All right, this is now going to get very astrological very quickly. The planets, if you were to look down, you were kind of hover in space above the solar system. The planets are all orbiting like a flat disc,
+Because the planets are changing configuration. All right, this is now going to get very astrological very quickly. The planets, if you were to look down, you were kind of hover in space above the solar system. The planets are all orbiting-
+
+[01:10:29] Art Bell:  
+Right.
+
+[01:10:29] Richard C. Hoagland:  
+-like a flat disc,
 
 [01:10:30] Art Bell:  
 Right?

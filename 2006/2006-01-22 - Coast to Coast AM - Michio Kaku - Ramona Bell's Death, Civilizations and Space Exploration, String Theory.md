@@ -909,7 +909,13 @@ That's right, a universal language.
 So that string theory would be then consistent with that approach to contact.
 
 [01:44:06] Michio Kaku:  
-Metaphorically speaking, I would suspect that on the other end of the galaxy, there's probably an alien out there who's also, you know, discovering string theory for the first time, and writing down the identical harmonies that I'm writing down in this quadrant of the Milky Way galaxy.
+Metaphorically speaking,
+
+[01:44:08] Art Bell:  
+Yes.
+
+[01:44:08] Michio Kaku:  
+I would suspect that on the other end of the galaxy, there's probably an alien out there who's also, you know, discovering string theory for the first time, and writing down the identical harmonies that I'm writing down in this quadrant of the Milky Way galaxy.
 
 [01:44:24] Art Bell:  
 It certainly is elegant, isn't it?

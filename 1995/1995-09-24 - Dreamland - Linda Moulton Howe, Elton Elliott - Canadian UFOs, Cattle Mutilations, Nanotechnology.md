@@ -928,10 +928,16 @@ For instance, well, for instance, in the biotechnology field, before that, nanot
 Comments, Elton.
 
 [01:07:02] Elton Elliott:  
-Well, once again, I once again, I think that I think that in terms of how in terms of how understanding how the cell operates, I think we're a lot further along. Obviously, if what you're saying is correct, and it's you know much ado about very little, then then fine. No, I mean fine. It that that that doesn't particularly bother me. In some ways, in some ways, it would be a relief. It would be comforting.
+Well, once again, I once again, I think that I think that in terms of how in terms of how understanding how the cell operates, I think we're a lot further along. Obviously, if what you're saying is correct, and it's you know much ado about very little, then then fine. No, I mean fine. It that that that doesn't particularly bother me. In some ways, in some ways, it would be a relief.
 
-[01:07:30] Art Bell:  
-I agree. Oh yeah. And I utterly, utterly disagree with the last caller. He's wrong. I think he's wishing and hoping. He's not looking at reality. I
+[01:07:29] Art Bell:  
+It would be comforting. I agree.
+
+[01:07:31] Elton Elliott:  
+Oh yeah.
+
+[01:07:31] Art Bell:  
+And I utterly, utterly disagree with the last caller. He's wrong. I think he's wishing and hoping. He's not looking at reality. I
 
 [01:07:39] Elton Elliott:  
 I think that's absolutely the case. That that's why those of us who that have watched this field and we've seen everything that's leading toward this. And one of the things we're talking about is taking a scanning tunneling microscope, which is what IBM used to spell out atomically their name in that experiment they did a couple years ago. And they spelled it out with 35 individual xenon atoms. And they use a scanning tunneling microscope. Well, since they've, I mean, there's talk about putting, you know, about essentially miniaturizing STMs, putting a whole bunch of them on a-

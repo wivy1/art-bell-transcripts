@@ -264,7 +264,13 @@ Yes, exactly. They're like huge city blocks moving down a shipping channel.
 That's right.
 
 [00:14:18] Bill Miller:  
-Exactly, and yet they almost collided head on. In fact, the tanker's anchor dropped on the side of the buoy tender, and after all the anchor chain ran out, the anchor line came tight, and it caused the buoy tender to capsize. 23 Coast Guardsmen died in that disaster, the largest peacetime Coast Guard disaster in the nation's history.
+Exactly, and yet they almost collided head on. In fact, the tanker's anchor dropped on the side of the buoy tender, and after all the anchor chain ran out, the anchor line came tight, and it caused the buoy tender to capsize. 23 Coast Guardsmen died in that disaster,
+
+[00:14:36] Art Bell:  
+Oh my God.
+
+[00:14:36] Bill Miller:  
+the largest peacetime Coast Guard disaster in the nation's history.
 
 [00:14:39] Art Bell:  
 There must have been an official investigation.
@@ -1461,7 +1467,7 @@ Well, for those who you know, many messages come, or the messages come in many d
 Well, I'm, you know, I am not a Catholic. My wife is, but I can feel it. I can feel it, and I think most people can too. We're being sent a message, and obviously, in that case, it was a big one.
 
 [01:24:26] Caller 14:  
-And my question is, what are the coordinates for the or the general coordinates for the Tampa Triangle?
+Mm-hmm. And my question is, what are the coordinates for the or the general coordinates for the Tampa Triangle?
 
 [01:24:33] Art Bell:  
 Oh, okay. Oh, that's a good, very good question, Captain. Can you tell us that roughly? What the coordinates are?

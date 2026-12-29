@@ -1713,10 +1713,10 @@ In most circles. But go ahead, caller.
 Okay. Well, like I said, I'm a fan of Whitley's. I mean, I-
 
 [02:34:38] Art Bell:  
-Well, don't repeat that. Just go ahead and say what- yeah.
+Well, don't repeat that. Just go ahead and say what Mister-
 
 [02:34:40] Whitley Strieber:  
-Well, what did he say?
+Yeah, what did he say? I'm curious.
 
 [02:34:41] Art Bell:  
 What did Klass say?

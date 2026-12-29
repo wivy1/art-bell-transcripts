@@ -1349,7 +1349,7 @@ Yes.
 And we lost them in the trees, and kept driving, and saw them again, and they fell to the ground, and we lost them again, and this went on for, I don't know. We probably traveled 50 miles, maybe an hour.
 
 [01:51:25] Art Bell:  
-Trying to catch these lights.
+Trying to catch these lights, huh?
 
 [01:51:26] Caller 11:  
 Trying to catch these lights. Yes.
@@ -2779,7 +2779,7 @@ And now they didn't tell you until the lamb's seven months old, and they have tu
 I must agree. Yes.
 
 [03:12:31] Caller 35:  
-Okay. Thank you.
+Okay. Thank you. Bye.
 
 [03:12:32] Art Bell:  
 Thank you very much. Take care. West of the Rockies, you're on the air. Good morning. Hello. Hello.

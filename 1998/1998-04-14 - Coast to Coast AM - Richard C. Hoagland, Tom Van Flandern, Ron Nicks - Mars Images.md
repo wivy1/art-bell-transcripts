@@ -1553,7 +1553,13 @@ Well, it is true. From the very beginning, we have moved NASA, and they have res
 Keep up the good work, Richard. I really hope to see you on Ted Koppel's Nightline program, explaining all this to the American public.
 
 [02:32:10] Richard C. Hoagland:  
-Well, that may actually happen. But before you see me there, you're going to see me in San Diego because I am going to do an Art Bell Chat Club on my birthday on the 25th with David Oates. And let me give that number again for information because if you want to see these photographs and you want to see what we're able to do with them in the next couple of weeks, those folks in Southern California are going to have a chance to really get up close and personal. So that number is 888-338-8581. That's 1-800. I'm sorry, 1-888-338-8581. And you can also get the Monuments of Mars at that number. And for people that order it through the number, I will sign it.
+Well, that may actually happen. But before you see me there, you're going to see me in San Diego because I am going to do an Art Bell Chat Club on my birthday on the 25th with David Oates. And let me give that number again for information
+
+[02:32:23] Art Bell:  
+Sure.
+
+[02:32:24] Richard C. Hoagland:  
+because if you want to see these photographs and you want to see what we're able to do with them in the next couple of weeks, those folks in Southern California are going to have a chance to really get up close and personal. So that number is 888-338-8581. That's 1-800. I'm sorry, 1-888-338-8581. And you can also get the Monuments of Mars at that number. And for people that order it through the number, I will sign it.
 
 [02:32:53] Art Bell:  
 Okay. I would assume that by the time you are displaying photographs in San Diego, you will have had lots of time to pore over all this new data.

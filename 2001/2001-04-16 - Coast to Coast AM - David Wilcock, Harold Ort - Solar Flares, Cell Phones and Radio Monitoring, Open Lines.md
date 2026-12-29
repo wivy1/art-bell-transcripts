@@ -641,7 +641,13 @@ There is a commercial on TV where there's some opera singer up there. Maybe you'
 Yeah,
 
 [00:50:03] Art Bell:  
-She's singing away, and a cell phone goes off in the audience, and she takes her spear, and she drives it right through the cell phone. You know, there are restaurants now and places where people are so sick of cell phones, that they're beginning to investigate something called cell phone blockers, jammers, if you will. Yep. Can you get those now?
+She's singing away, and a cell phone goes off in the audience, and she takes her spear, and she drives it right through the cell phone. You know, there are restaurants now and places where people are so sick of cell phones, that they're beginning to investigate something called cell phone blockers, jammers, if you will.
+
+[00:50:23] Harold Ort:  
+Yep.
+
+[00:50:24] Art Bell:  
+Can you get those now?
 
 [00:50:26] Harold Ort:  
 No. From what I understand, that's not- Canada's looking at it, and Industry Canada.
@@ -1178,7 +1184,13 @@ I here's what I think. I think that it's somewhat of a mistake to do that to put
 Well,
 
 [01:12:01] Harold Ort:  
-Obviously he's not. Obviously, Third World countries where there's conflict, there's nothing wrong with a crank-up radio or that Sangean 909, as it were. You put a battery in there and you're good to go. Yeah. And it's cheap. It's cheap. Well, relatively inexpensive way to broadcast. It reaches the masses. You could argue the same thing certainly for the internet. But when you're in a pinch, to me shortwave is there. I think it's always going to be there, but in lessening- less demand for it.
+Obviously he's not. Obviously, Third World countries where there's conflict, there's nothing wrong with a crank-up radio or that Sangean 909, as it were. You put a battery in there and you're good to go.
+
+[01:12:12] Art Bell:  
+Yeah.
+
+[01:12:12] Harold Ort:  
+And it's cheap. It's cheap. Well, relatively inexpensive way to broadcast. It reaches the masses. You could argue the same thing certainly for the internet. But when you're in a pinch, to me shortwave is there. I think it's always going to be there, but in lessening- less demand for it.
 
 [01:12:31] Art Bell:  
 Less.
@@ -1277,7 +1289,13 @@ Oh, you'll never know.
 I'm sure.
 
 [01:16:01] Art Bell:  
-You know, I have no problem criticizing this administration for this. Yeah. Otherwise, they're all right. But you know, George Bush cut the research money for alternative energy in half.
+You know, I have no problem criticizing this administration for this.
+
+[01:16:04] Harold Ort:  
+Yeah.
+
+[01:16:04] Art Bell:  
+Otherwise, they're- they're all right. But you know, George Bush cut the research money for alternative energy in half.
 
 [01:16:11] Harold Ort:  
 Right, and a few other things he did that I'm not happy with.
@@ -1292,7 +1310,13 @@ Right.
 So he can go get that in the short term. But my God, cutting the research in half for alternative fuels- that's not leadership. That's not free. That's not forethought. That's just plain dumb.
 
 [01:16:33] Harold Ort:  
-That's asinine. Yeah. And the bottom line is, I think I could do a better job. But, you know, here's the deal. I really think that they could give federal tax credits for that on top of what the state gives. But you know, solar energy, it's not a renewable thing. Once you install your panels up there, heaven help you if a hailstorm comes along. You know, there are certain- you know, it has its drawbacks. I fear here. Yeah. You know it's clean. It's re- it's- there's no maintenance. You buy it, you install it, bing, you flick the switch, you're off the grid. The electric company owes you money. Okay.
+That's asinine. Yeah. And the bottom line is, I think I could do a better job. But, you know, here's the deal. I really think that they could give federal tax credits for that on top of what the state gives. But you know, solar energy, it's not a renewable thing. Once you install your panels up there, heaven help you if a hailstorm comes along. You know, there are certain- you know, it has its drawbacks.
+
+[01:16:56] Art Bell:  
+I fear here- yeah.
+
+[01:16:58] Harold Ort:  
+You know it's clean. It's re- it's- there's no maintenance. You buy it, you install it, bing, you flick the switch, you're off the grid. The electric company owes you money. Okay.
 
 [01:17:07] Art Bell:  
 Yes.
@@ -1466,7 +1490,13 @@ Yeah, 20 watts. So you don't need 10 jillion gigawatts to, you know. But then yo
 Well, actually, 20 is said to be the place where you do need 20 jillion watts, usually.
 
 [01:22:55] Harold Ort:  
-Yeah, you know what it is, though? I skate around the big boys. That's Kilowatt Alley, and you know I managed to skate around the big boys and use some good old knowledge and sit there and use the gray-line propagation and- oh, yes, yeah, you know, so you don't really need- but it's fun. Ham radio is fun, and to answer your question, yeah, there's been some growth. Not as I said, like we would like. But yeah, we're growing. But we do need to get, and you've heard this for umpteen years, young folks involved. How do we do that? I don't have the answers to it. But certainly, I'm open to suggestion. But we do need to get- You tune across the band.
+Yeah, you know what it is, though? I skate around the big boys. That's Kilowatt Alley, and you know I managed to skate around the big boys and use some good old knowledge and sit there and use the gray-line propagation and-
+
+[01:23:07] Art Bell:  
+Oh, yes.
+
+[01:23:08] Harold Ort:  
+Yeah, you know, so you don't really need- but it's fun. Ham radio is fun, and to answer your question, yeah, there's been some growth. Not as I said, like we would like. But yeah, we're growing. But we do need to get, and you've heard this for umpteen years, young folks involved. How do we do that? I don't have the answers to it. But certainly, I'm open to suggestion. But we do need to get- You tune across the band.
 
 [01:23:32] Art Bell:  
 So the growth is not coming so much from young people?
@@ -1961,7 +1991,13 @@ Yeah, you can do it, and you can learn to say, "I'm not sorry." You know, and th
 Sorry.
 
 [01:51:42] Harold Ort:  
-Sorry, I couldn't help it. That's all right. You know, so it's reaching out and being proactive and interacting with people instead of being mesmerized at a screen, and that's fine. That's a very- it's- the internet's a good learning tool. It's a wonderful thing.
+Sorry, I couldn't help it.
+
+[01:51:44] Art Bell:  
+That's all right.
+
+[01:51:45] Harold Ort:  
+It's all right. You know, so it's reaching out and being proactive and interacting with people instead of being mesmerized at a screen, and that's fine. That's a very- it's- the internet's a good learning tool. It's a wonderful thing.
 
 [01:52:01] Art Bell:  
 Well, what I've noticed is this, Harold. Most hams are now extremely computer literate. The majority of them, I would say, are. And even older, yeah. Yeah, the problem is that the computer literate people are not getting into the electronic side of it.
@@ -2174,7 +2210,19 @@ Regular commercial AM station, and so somehow they talked the other stations on 
 Yeah, yeah, they did, and they were heard, you know, all up and down the East Coast, and where W. I think, if I'm not mistaken, and I don't have it in front of me, the WILM is in a graveyard. I don't know if I have that one handy, but I think it's in a graveyard frequency area, which means, you know, not much coverage. I think it is. I'm not certain about that. Not much coverage at night or day. It's more, you know, 50, 60 miles. That's it. But yeah, they got a couple of stations to go off the air, and my God, heard all over the place.
 
 [02:04:00] Art Bell:  
-I'll tell you a little secret, and I never did it, so I guess I'm okay. But I used to work for a 50,000-watt radio station in Las Vegas. In fact, I'm on there right now, KDWN. We've come back to them, and they run 50,000 watts on 720, and they protect WGN in Chicago, which is on 720 also. Yep. And in order to do that at night, when the sun goes down, they go directional, which means they go north and south and, for the most part, west. Well, I used to do the all-night show there, Harold, and you will never know how close I came. You know, I used to take calls from oh, I don't know, 13 western states because it covered a lot of territory, and I went over there to that button. I don't know how many times, and my finger was hovering over that button to turn off the directional aspect of the station and see where I could get calls from. And-
+I'll tell you a little secret, and I never did it, so I guess I'm okay. But I used to work for a 50,000-watt radio station in Las Vegas. In fact, I'm on there right now, KDWN. We've come back to them, and they run 50,000 watts on 720, and they protect WGN in Chicago,
+
+[02:04:19] Harold Ort:  
+Mm-hmm.
+
+[02:04:20] Art Bell:  
+which is on 720 also.
+
+[02:04:21] Harold Ort:  
+Yep.
+
+[02:04:22] Art Bell:  
+And in order to do that at night, when the sun goes down, they go directional, which means they go north and south and, for the most part, west. Well, I used to do the all-night show there, Harold, and you will never know how close I came. You know, I used to take calls from oh, I don't know, 13 western states because it covered a lot of territory, and I went over there to that button. I don't know how many times, and my finger was hovering over that button to turn off the directional aspect of the station and see where I could get calls from. And-
 
 [02:05:01] Harold Ort:  
 Like the,
@@ -2198,7 +2246,19 @@ I know.
 I've known folks that did that at a small daytimer. It was 250 at night, a kilowatt day, graveyard, and they would forget for oh for an hour or two after sunset, maybe conveniently forget to. And you know, you get a call from 500 miles away.
 
 [02:05:46] Art Bell:  
-Oh, I know. I know, but imagine doing that with 50 kW. You bet. Man, well, listen, Harold, tell everybody how they can get your magazine. Of course, on the internet, we have a- on my website we have a link right now, so they could get it that way. Otherwise, if they want to get Popular Communications and start to get informed, the easy way, how do they do it?
+Oh, I know. I know, but imagine doing that with 50 kW.
+
+[02:05:49] Harold Ort:  
+50 K?
+
+[02:05:50] Art Bell:  
+You bet.
+
+[02:05:51] Harold Ort:  
+Man.
+
+[02:05:52] Art Bell:  
+Well, listen, Harold, tell everybody how they can get your magazine. Of course, on the internet, we have a- on my website we have a link right now, so they could get it that way. Otherwise, if they want to get Popular Communications and start to get informed, the easy way, how do they do it?
 
 [02:06:07] Harold Ort:  
 Yeah, the easy way is to tomorrow morning call, or this morning a few hours from now, you can call my 800 number 800-853-9797. One year is $28.95. Well, that's not bad. You know, which isn't too bad. The newsstand price is more, and certainly we appreciate it if folks are picking it up off the newsstand. But you know, clearly subscribing, you save a lot. Or you can call if the 800 number is busy. You can call. It's on. They're on Long Island area 516-681-2922, and tell them you listen to the Art Bell program, and they'll say hi to you and maybe send you an extra issue or something. Tell them that you heard me on the Art Bell program.

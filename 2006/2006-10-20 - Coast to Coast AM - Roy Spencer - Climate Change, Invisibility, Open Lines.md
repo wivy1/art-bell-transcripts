@@ -1648,13 +1648,19 @@ Jesus Christ.
 [01:57:05] Art Bell:  
 Ah, no, J.C., the caller J.C. He may think of himself in that way.
 
-[01:57:09] Caller 20 (Andrew):  
-I'm sorry, I thought you meant, you know, J.C.
+[01:57:08] Caller 20 (Andrew):  
+Oh, J.C. I'm sorry, I thought you meant, you know, J.C.
 
 [01:57:11] Art Bell:  
-No, not the real one. No.
+No, not the - not -
 
-[01:57:17] Caller 20 (Andrew):  
+[01:57:12] Caller 20 (Andrew):  
+Sorry.
+
+[01:57:13] Art Bell:  
+The real one. No.
+
+[01:57:14] Caller 20 (Andrew):  
 All right. Have you experienced any supernatural experiences in the Philippines?
 
 [01:57:21] Art Bell:  
@@ -1946,7 +1952,7 @@ That's true. Do you have your entire family down there, or are you by yourself?
 There's just my wife and myself. My children are grown. After they left home, we bought the-
 
 [02:11:37] Art Bell:  
-How do you - Out of curiosity, how do you present that idea to you know? "Hey, hon, listen. How about moving down into a coal mine?" I mean, how do you put that to your wife?
+How do you - How do you - Out of curiosity, how do you present that idea to you know? "Hey, hon, listen. How about moving down into a coal mine?" I mean, how do you put that to your wife?
 
 [02:11:49] Caller 25 (Remo):  
 Well, actually, she was very open to the idea. She's a wonderful person. I'm sure you're familiar with women who understand how men feel, and it just seemed like the right thing to do.

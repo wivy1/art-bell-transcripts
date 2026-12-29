@@ -88,13 +88,7 @@ Well,
 Well, except when they declare us unessential, I suppose. But they paid us then, too.
 
 [00:06:39] Art Bell:  
-Oh, they did.
-
-[00:06:40] Ken Goddard:  
-Yeah, that's right.
-
-[00:06:40] Art Bell:  
-They did. Huh?
+Oh, they- yeah, that's right. They did, huh?
 
 [00:06:41] Ken Goddard:  
 Yeah, we were shut down for three weeks.
@@ -184,16 +178,16 @@ I have no idea. You'd have to give WJR a call.
 Okay, that's what I'll do. I just wanted to make you aware of that. Evidently, you are, and I wanted to thank you for a good show tonight.
 
 [00:09:14] Art Bell:  
-All right, thank you. I very much appreciate it. And Wildcard Line, you're on the air with Ken Goddard.
+All right, thank you. I very much appreciate it. And Wildcard Line, you're on the air with Ken Goddard. Hello there.
 
 [00:09:22] Caller 2:  
-Hello there.
+Oh yes.
 
-[00:09:22] Art Bell:  
-Oh yes. Hi. Where are you?
+[00:09:23] Art Bell:  
+Hi. Where are you?
 
 [00:09:24] Caller 2:  
-I'm in Janesville, Wisconsin.
+Um, Janesville, Wisconsin.
 
 [00:09:26] Art Bell:  
 Yes, sir.

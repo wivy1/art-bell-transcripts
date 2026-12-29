@@ -1124,7 +1124,13 @@ Or all of the above,
 Or all of the above.
 
 [01:48:01] Don Ecker:  
-All of the above. You know what you mentioned about the possibility of disrupting organized religion is also, I think, an important consideration. This Brookings document that I located, Art, they discussed in the document two groups of peoples that would be adversely affected by the admission that we uncovered extraterrestrial life. One group was engineers and scientists. They would be, according to the word the wording in the document, devastated. The second group of people that would be electrified, that would be amazed, and who knows what else, were fundamentalist religious peoples. Now they didn't specify Muslims, Christians, Jews, but anyone with a fundamentalist bent. Now I've always been somewhat amazed at that because I would think that this would only show the true glory of a creator, that there would be life strewn across the cosmos. But apparently they felt at that time, 1961, that it would somehow disturb the status quo as far as religions were concerned.
+All of the above. You know what you mentioned about the possibility of disrupting organized religion is also, I think, an important consideration. This Brookings document that I located, Art, they discussed in the document two groups of peoples that would be adversely affected by the admission that we uncovered extraterrestrial life. One group was engineers and scientists.
+
+[01:48:33] Art Bell:  
+Of course.
+
+[01:48:33] Don Ecker:  
+They would be, according to the word the wording in the document, devastated. The second group of people that would be electrified, that would be amazed, and who knows what else, were fundamentalist religious peoples. Now they didn't specify Muslims, Christians, Jews, but anyone with a fundamentalist bent. Now I've always been somewhat amazed at that because I would think that this would only show the true glory of a creator, that there would be life strewn across the cosmos. But apparently they felt at that time, 1961, that it would somehow disturb the status quo as far as religions were concerned.
 
 [01:49:22] Art Bell:  
 Well, suppose there was definitive information with regard to creation that didn't quite gel with Genesis. Well, you know, might be a problem there.
@@ -2481,7 +2487,13 @@ Hi. Hello. Dave from Winston-Salem.
 Hi.
 
 [03:26:34] Caller 13 (Dave):  
-Hi. Well, he was talking about the moisture. I wondered about that because I saw the rover go across and it was throwing up all types of crap in the you know from the from it was like getting a wheel and it was just throwing dirt and everything up. You could actually and this stuff was going up and then coming back down just like you were going on the beach. So, but anyway, what I called about when they go to the moon, the Japanese go, I think if I remember right, it's scheduled for about one year and six months from now. When they go, if they go there and they don't find the modules or the rovers or anything like that, that'll solve that problem. But if we have not gone and it was actually in reality, like you were saying, that we wanted to get there before the Russians, so we made it up. If the Japanese get there first, will we have to change our history? If they were the first person on the planet?
+Hi. Well, he was talking about the moisture. I wondered about that because I saw the rover go across and it was throwing up all types of crap in the you know from the from it was like getting a wheel,
+
+[03:26:48] Art Bell:  
+Mm-hmm.
+
+[03:26:48] Caller 13 (Dave):  
+And it was just throwing dirt and everything up. You could actually and this stuff was going up and then coming back down just like you were going on the beach. So, but anyway, what I called about when they go to the moon, the Japanese go, I think if I remember right, it's scheduled for about one year and six months from now. When they go, if they go there and they don't find the modules or the rovers or anything like that, that'll solve that problem. But if we have not gone and it was actually in reality, like you were saying, that we wanted to get there before the Russians, so we made it up. If the Japanese get there first, will we have to change our history? If they were the first person on the planet?
 
 [03:27:30] Don Ecker:  
 Ah, I didn't catch the very end. Did you say will we have to change our history?

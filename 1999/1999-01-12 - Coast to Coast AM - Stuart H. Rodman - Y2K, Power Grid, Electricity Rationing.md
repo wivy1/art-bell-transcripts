@@ -351,7 +351,19 @@ Yes.
 Where there's a big controversy going on about the Olympics.
 
 [00:25:23] Caller 3 (Charles):  
-Yeah, there's a lot of nonsense going on about that. But I didn't call to talk about that tonight. I'll talk about-
+Yeah, there's a lot of nonsense going on about that.
+
+[00:25:26] Art Bell:  
+Mm.
+
+[00:25:27] Caller 3 (Charles):  
+But I didn't call to talk about that tonight.
+
+[00:25:29] Art Bell:  
+All right.
+
+[00:25:30] Caller 3 (Charles):  
+Called to talk about-
 
 [00:25:34] Art Bell:  
 Yes.
@@ -638,10 +650,22 @@ Hi, Carol.
 Hi. I wanted to talk about the Y2K for a second.
 
 [00:33:56] Art Bell:  
-Good, because that's what where we're headed at the top of the hour here. You know.
+Good, because that's what where we're headed
+
+[00:33:59] Caller 5 (Carol):  
+I know.
+
+[00:33:59] Art Bell:  
+at the top of the hour here, you know?
 
 [00:34:00] Caller 5 (Carol):  
-Yes, indeed, I do. I had to call Social Security this past week on the eighth, in fact.
+Yes, indeed, I do.
+
+[00:34:02] Art Bell:  
+Mm-hmm.
+
+[00:34:02] Caller 5 (Carol):  
+I had to call Social Security this past week on the eighth, in fact.
 
 [00:34:08] Art Bell:  
 Mm-hmm.
@@ -944,7 +968,13 @@ Okay, let's start with the concept of voltage regulation in your car. In our aut
 Right?
 
 [00:53:26] Stuart H. Rodman:  
-You wouldn't be able to do that. They were built many of them years ago. They are fully automated in many cases. They don't have, in other words, switches, dials, gauges, or things that would tell a human operator what's going on inside of them. They have what other guests that you've had correctly identified as embedded chips.
+You wouldn't be able to do that. They were built many of them years ago. They are fully automated in many cases. They don't have, in other words, switches, dials, gauges, or things that would tell a human operator what's going on inside of them.
+
+[00:53:43] Art Bell:  
+Uh-huh.
+
+[00:53:44] Stuart H. Rodman:  
+They have what other guests that you've had correctly identified as embedded chips.
 
 [00:53:49] Art Bell:  
 Oh, oh, oh! He says again, embedded chips.
@@ -1067,7 +1097,13 @@ Right. Right. Breaking it at the right point, whatever.
 Correct.
 
 [00:57:20] Art Bell:  
-Now, maybe here's where we had to stop for a second, Stuart. And I should ask you what you know about the grid itself. It's actually the power grid is a really, really mysterious thing. I would assume the mission of the grid would be to sort of be a widely interconnected net in which, if one little segment fails, other areas can rush in and fill the gap temporarily until whatever it is comes back up.
+Now, maybe here's where we had to stop for a second, Stuart. And I should ask you what you know about the grid itself. It's actually the power grid is a really, really mysterious thing.
+
+[00:57:34] Stuart H. Rodman:  
+Right.
+
+[00:57:35] Art Bell:  
+I would assume the mission of the grid would be to sort of be a widely interconnected net in which, if one little segment fails, other areas can rush in and fill the gap temporarily until whatever it is comes back up.
 
 [00:57:57] Stuart H. Rodman:  
 Yes.
@@ -1406,7 +1442,13 @@ Yes.
 You cut down on power or else.
 
 [01:10:31] Stuart H. Rodman:  
-Yes, in fact, I wanted to talk about that. Our state, the state of Florida, most states around the country have a load management plan. They call it a capacity generation plan, and there are actually steps which are taken. We're going to be hearing, I think, later on this year from the media the desirability of voluntary conservation. We'll be hearing things like: next time it gets cold, put on a sweater before you turn up that thermostat. Turn off your lights when you're not using them.
+Yes, in fact, I wanted to talk about that. Our state, the state of Florida, most states around the country have a load management plan. They call it a capacity generation plan, and there are actually steps which are taken. We're going to be hearing, I think, later on this year from the media the desirability of voluntary conservation. We'll be hearing things like: next time it gets cold, put on a sweater before you turn up that thermostat.
+
+[01:11:00] Art Bell:  
+Mm-hmm.
+
+[01:11:01] Stuart H. Rodman:  
+Turn off your lights when you're not using them.
 
 [01:11:04] Art Bell:  
 So there's going to be a lot of that.
@@ -1436,7 +1478,13 @@ That has apparently the money that's already been spent, and we haven't finished
 Right?
 
 [01:12:29] Stuart H. Rodman:  
-You're talking about maybe from $3 to $7 billion, and certainly we all hope that it's not necessary to spend that much money. But ultimately, who will bear the price? So I believe that if the Herculean efforts of those involved in remediating the grid succeed, that still hasn't prevented the catastrophe of the public having to come up with another two, three, six, seven billion dollars. We have that. However, the concept of rationing, as they plan it, may or may not have an additional monetary consequence. I don't know exactly about that, but it is the plan that the, as I said, that each district will live within their own means. They will attempt to offset the loss of transfer by, as I said, bringing on additional pieces of equipment, but that does not guarantee, in any sense, that the level of demand will not exceed the supply. And you mentioned just a moment ago the fact that there are alerts and so on and so forth. And I wanted to mention there are such thing as generating capacity plans, and they generally follow three stages. One is the advisory stage, then there is a formal alert, and finally an emergency. And the alert, you know, if we start with the advisory, we may start to hear about that again towards the end of next year, where they will be encouraging- Each- I should probably back up just a little bit. Each utility company knows how many megawatts they have online at any given moment.
+You're talking about maybe from $3 to $7 billion, and certainly we all hope that it's not necessary to spend that much money. But ultimately, who will bear the price? So I believe that if the Herculean efforts of those involved in remediating the grid succeed, that still hasn't prevented the catastrophe of the public having to come up with another two, three, six, seven billion dollars. We have that. However, the concept of rationing, as they plan it, may or may not have an additional monetary consequence. I don't know exactly about that, but it is the plan that the, as I said, that each district will live within their own means. They will attempt to offset the loss of transfer by, as I said, bringing on additional pieces of equipment, but that does not guarantee, in any sense, that the level of demand will not exceed the supply. And you mentioned just a moment ago the fact that there are alerts and so on and so forth. And I wanted to mention there are such thing as generating capacity plans, and they generally follow three stages. One is the advisory stage, then there is a formal alert, and finally an emergency.
+
+[01:14:02] Art Bell:  
+Mm-hmm.
+
+[01:14:02] Stuart H. Rodman:  
+And the alert, you know, if we start with the advisory, we may start to hear about that again towards the end of next year, where they will be encouraging- Each- I should probably back up just a little bit. Each utility company knows how many megawatts they have online at any given moment.
 
 [01:14:19] Art Bell:  
 So, in other words, if you hear your local radio and TV stations really beginning to issue severe cutback, turn that switch off kind of things, then you could be in a problematic area.

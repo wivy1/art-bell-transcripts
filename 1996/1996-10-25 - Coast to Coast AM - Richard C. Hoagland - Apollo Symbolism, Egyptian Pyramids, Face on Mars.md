@@ -1271,7 +1271,13 @@ Okay?
 Okay.
 
 [01:34:10] Richard C. Hoagland:  
-That shaft, according to Bauval, in concert with Gantenbrink's measurements, is oriented, is aimed directly toward the transit point of the star Sirius.
+That shaft, according to Bauval, in concert with Gantenbrink's measurements, is oriented, is aimed directly toward
+
+[01:34:20] Art Bell:  
+Orion.
+
+[01:34:21] Richard C. Hoagland:  
+the transit point of the star Sirius.
 
 [01:34:24] Art Bell:  
 Oh, I thought it was Orion. I'm sorry.

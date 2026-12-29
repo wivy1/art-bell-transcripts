@@ -287,13 +287,13 @@ Now, isn't that amazing?
 Yeah.
 
 [00:19:53] Art Bell:  
-We had this, so people could download it and play with it for a while. I don't think it's up there right now, but we had this software program. It is astounding. It's just astounding.
+We had this, so people could download it and play with it for a while. I don't think it's up there right now, but we had this software program. It is astounding. It's just astounding. That means your mind is somehow influencing a microprocessor sitting there generating randomness.
 
-[00:20:03] Charles T. Tart:  
-That means your mind is somehow influencing a microprocessor sitting there generating randomness.
+[00:20:14] Charles T. Tart:  
+Mm-hmm.
 
-[00:20:14] Art Bell:  
-How can we do that?
+[00:20:16] Art Bell:  
+How can- how can we do that?
 
 [00:20:18] Charles T. Tart:  
 Art to me that is very exciting because you know if you ask about what's the mind, the conventional answer people give you today is that it's nothing but the brain. You know, all your thoughts and hopes and fears they're all electrochemical processes in your brain. And the idea that mind is something different, even though it obviously seems like something different, is considered unscientific.
@@ -347,16 +347,22 @@ Really?
 Yeah. Some of the one of the experiments I did the name you couldn't pronounce when you were reading my background material. I worked when I was a college sophomore, actually, for a man named Andrija Puharich, a physician who got into parapsychological research.
 
 [00:22:51] Art Bell:  
-And so everybody knows why I didn't tackle it.
+And so everybody knows why I didn't tackle it. It's A-N-D-R-I-J-A P-U-H-A-R-I-C-H.
 
-[00:22:53] Charles T. Tart:  
-It's A-N-D-R-I-J-A P-U-H-A-R-I-C-H.
+[00:23:00] Charles T. Tart:  
+Right, Andrija Puharich.
 
-[00:22:59] Art Bell:  
-Right, Andrija Puharich wouldn't even try it.
+[00:23:01] Art Bell:  
+Wouldn't even try it.
 
 [00:23:03] Charles T. Tart:  
-And he found he stumbled on this accidentally. But when some of his talented psychics were inside a metal box, a Faraday cage, as it's called, which should block pretty much any transmission through it, it affected their scores in telepathy experiments. It didn't make sense electrically. For instance, he found that if this cage was grounded to earth, it acted as a telepathic amplifier. People did better. But when the cage was electrically floating, they didn't do as well, or it knocked it out entirely. I've confirmed that in one experiment in my own laboratory.
+And he found he stumbled on this accidentally. But when some of his talented psychics were inside a metal box, a Faraday cage, as it's called, which should block pretty much any transmission through it-
+
+[00:23:14] Art Bell:  
+You bet.
+
+[00:23:14] Charles T. Tart:  
+It affected their scores in telepathy experiments. It didn't make sense electrically. For instance, he found that if this cage was grounded to earth, it acted as a telepathic amplifier. People did better. But when the cage was electrically floating, they didn't do as well, or it knocked it out entirely. I've confirmed that in one experiment in my own laboratory.
 
 [00:23:34] Art Bell:  
 Wow!

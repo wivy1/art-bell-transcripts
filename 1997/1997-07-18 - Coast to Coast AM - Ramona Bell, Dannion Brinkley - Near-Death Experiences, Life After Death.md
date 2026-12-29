@@ -61,6 +61,9 @@ And yes, I am the mother.
 [00:05:49] Art Bell:  
 Hi, Julie.
 
+[00:05:49] Julie:  
+Thank you.
+
 [00:05:52] Ramona Bell:  
 And my sister who abandoned us all and went into the bathroom. And we're all sitting right now. We just went in having dinner, and we all raised a ruckus down in the restaurant. So they threw us out. They threw us out of the lounge, and now here we are up in my room saying, "Hello, baby. How are you?"
 
@@ -449,7 +452,13 @@ Not knowing that the color fields is what symbolizes the spiritual body. I didn'
 Can you describe that? In other words, you said you saw an aura about them. Again, I'm trying to visualize what you actually saw. Did you see?
 
 [00:42:11] Dannion Brinkley:  
-Imagine multicolored. Imagine a person that, as you, as that you're standing in front of a Christmas tree. You know how a Christmas tree has those little wheel lights that you have a silver Christmas tree. It has this light that goes around and it has different colors that turns the color of the Christmas tree. Yeah. Imagine you standing in front of that, but with a beautiful kind of glow about you, and you standing in front of that, and these colors are pulsating around you and flowing around you, and you realize that they're flowing around you, dealing with the emotions more so than anything about the person. That they're emotionally reacting to the situation of one seeing her husband, the other seeing his friend.
+Imagine multicolored. Imagine a person that, as you, as that you're standing in front of a Christmas tree. You know how a Christmas tree has those little wheel lights that you have a silver Christmas tree. It has this light that goes around and it has different colors that turns the color of the Christmas tree.
+
+[00:42:29] Art Bell:  
+You bet.
+
+[00:42:30] Dannion Brinkley:  
+Imagine you standing in front of that, but with a beautiful kind of glow about you, and you standing in front of that, and these colors are pulsating around you and flowing around you, and you realize that they're flowing around you, dealing with the emotions more so than anything about the person. That they're emotionally reacting to the situation of one seeing her husband, the other seeing his friend.
 
 [00:42:55] Art Bell:  
 Of course.
@@ -830,7 +839,13 @@ Oh, I was amazed. I mean, you hear all this bunker siege mentality stuff about t
 I really did too. I didn't find any of what the popular media tries to make her to be.
 
 [01:40:12] Dannion Brinkley:  
-Oh, wasn't there? I was depressed that she wasn't dressed as Rambo. I mean, I got depressed about it. Aren't I told her that? And when I started reading her new book, I mean, there's a lot of really fabulous gathered data in this new book. I think it's called reincarnation. I don't know. Yeah, the missing link in Christianity.
+Oh -
+
+[01:40:12] Art Bell:  
+Wasn't - wasn't there.
+
+[01:40:13] Dannion Brinkley:  
+I was depressed that she wasn't dressed as Rambo. I mean, I got depressed about it. Art, I told her that. And when I started reading her new book, I mean, there's a lot of really fabulous gathered data in this new book. I think it's called reincarnation. I don't know. Yeah, the missing link in Christianity.
 
 [01:40:34] Art Bell:  
 I think that's right.
@@ -866,7 +881,13 @@ That's what they look like, and I was moving above them, and I was traveling at 
 But all those senses were totally alive.
 
 [01:41:59] Dannion Brinkley:  
-Oh, absolutely more alive than ever. I came to a place, Art, where I could literally, before I entered this crystal city, and it was in the traveling to it that I became more aware of who I was more than Dannion Brinkley, more of a spiritual being returning home and taking back my natural identity of myself. Because I was aware that I could conceive of anything, I could know anything at any place. I could consume any amount of information. You know, a lot of us who come back who've had that experience become obsessed with that consumption of knowledge. And so there lies the point that as I became more of the true spiritual person that I am, much of that I've closed off like anybody would. But you know, I was fortunate, unfortunate enough to get a wake-up call to get another round. That
+Oh, absolutely more alive than ever.
+
+[01:42:01] Art Bell:  
+All right.
+
+[01:42:01] Dannion Brinkley:  
+I came to a place, Art, where I could literally, before I entered this crystal city, and it was in the traveling to it that I became more aware of who I was more than Dannion Brinkley, more of a spiritual being returning home and taking back my natural identity of myself. Because I was aware that I could conceive of anything, I could know anything at any place. I could consume any amount of information. You know, a lot of us who come back who've had that experience become obsessed with that consumption of knowledge. And so there lies the point that as I became more of the true spiritual person that I am, much of that I've closed off like anybody would. But you know, I was fortunate, unfortunate enough to get a wake-up call to get another round. That
 
 [01:42:51] Art Bell:  
 You know, Dannion. When we have a dream at night, probably just before we awake in the morning, actually, and we remember that you know, as we're just waking up, it's vivid, it's as real as real can be. We were living it, but as you know, we sip our first cup of coffee, the fading begins. By the second cup of coffee, if you're a coffee drinker, or whatever it is you drink in the morning, as you wake up, it's fading. Pass by midday, unless you have intentionally tried to remember it and recall the details. It's gone. Is there any relationship between that and what you experienced?

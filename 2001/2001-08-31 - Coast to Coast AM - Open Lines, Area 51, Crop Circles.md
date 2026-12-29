@@ -1077,8 +1077,8 @@ Yes.
 [01:07:09] Art Bell:  
 Oh. And you've been there for 25 years. My God.
 
-[01:07:14] Caller 16 (Dark Eagle):  
-We are working on back engineering of alien craft, S4. And generally.
+[01:07:13] Caller 16 (Dark Eagle):  
+Yes. We are working on back engineering of alien craft, S4. And generally.
 
 [01:07:21] Art Bell:  
 S4.
@@ -2683,7 +2683,13 @@ I certainly am. Yes.
 Okay.
 
 [02:05:20] Art Bell:  
-But listen, dear. We've got a problem. I'm coming up on a newscast here at the top of the hour.
+But listen, dear.
+
+[02:05:21] Caller 38:  
+Yes, sir.
+
+[02:05:22] Art Bell:  
+We've got a problem. I'm coming up on a newscast here at the top of the hour.
 
 [02:05:25] Caller 38:  
 Okay.

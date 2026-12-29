@@ -1102,7 +1102,13 @@ Yeah.
 That's right.
 
 [01:05:24] Brendan Cook:  
-So, mentioned this, I don't know how many times on your show this whole thing is just it's a labor of love for us. We enjoy it so much, and to with us, we've proved without a shadow of a doubt to ourselves that this exists. This is really out there, and anything else that we do is the equivalent to you know the old sixth grade show and tell. It's this is what we've done. This is what we've recorded. You know, if you're interested, do it yourself.
+So, mentioned this, I don't know how many times on your show this whole thing is just it's a labor of love for us. We enjoy it so much, and to with us, we've proved without a shadow of a doubt to ourselves that this exists. This is really out there, and anything else that we do is the equivalent to you know the old sixth grade show and tell.
+
+[01:05:43] Art Bell:  
+Yeah.
+
+[01:05:43] Brendan Cook:  
+It's this is what we've done. This is what we've recorded. You know, if you're interested, do it yourself.
 
 [01:05:48] Art Bell:  
 Has it changed the way you view life and death and the afterlife and your religions and that kind of thing?
@@ -2956,7 +2962,16 @@ Right.
 So that maybe when a child dies, it's more of a traumatic thing or more of a shock to the child. It's more likely that a child would stay around in that as an earthbound spirit. Whereas an adult who passes away, it's not as much of a shock or a traumatic event.
 
 [02:25:58] Brendan Cook:  
-Well, and that's definitely the case. I mean, children don't seem to have this concept of mortality. I mean, they really, especially if you look at the what sounds like the ages of the children that we record, they're young enough that they really wouldn't understand death. I mean, they don't understand that you know you go to sleep and you're not going to wake up.
+Well, and that's definitely the case. I mean, children don't seem to have this concept of mortality. I mean, they really, especially if you look at the what sounds like the ages of the children that we record,
+
+[02:26:10] Caller 20 (Sophia):  
+Mm-hmm.
+
+[02:26:11] Brendan Cook:  
+They're young enough that they really wouldn't understand death. I mean, they don't understand that you know you go to sleep and you're not going to wake up.
+
+[02:26:19] Caller 20 (Sophia):  
+Uh-huh.
 
 [02:26:20] Art Bell:  
 Do you believe that you have to understand you're dead before you move on?

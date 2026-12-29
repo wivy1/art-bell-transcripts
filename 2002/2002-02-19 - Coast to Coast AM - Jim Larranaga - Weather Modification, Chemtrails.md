@@ -1300,10 +1300,10 @@ Okay. So then they're doing that, I'm certain, and they it's reputed to be being
 All right. Thank you very much. Jim, you began doing this research really just for a novel, for your novel, right?
 
 [01:54:02] Jim Larranaga:  
-That's true.
+That's true. Yeah.
 
 [01:54:03] Art Bell:  
-Yeah. When did you
+When did you -
 
 [01:54:03] Jim Larranaga:  
 Really started as just a fiction. I was just like a lot of people thinking this is just a fun idea, but it couldn't be true.
@@ -1843,7 +1843,13 @@ Yeah, yeah, I know. And what she just described so innocently.
 Yep.
 
 [02:29:34] Art Bell:  
-Was the first sighting of a chemtrail? Absolutely classic chemtrail stuff. All right, east of the Rockies, you're on the air with Jim Larranaga. Hi.
+Was the first -
+
+[02:29:35] Jim Larranaga:  
+Classic.
+
+[02:29:36] Art Bell:  
+First sighting of a chemtrail. Absolutely classic chemtrail stuff. All right, east of the Rockies, you're on the air with Jim Larranaga. Hi.
 
 [02:29:45] Caller 21:  
 How's it going?

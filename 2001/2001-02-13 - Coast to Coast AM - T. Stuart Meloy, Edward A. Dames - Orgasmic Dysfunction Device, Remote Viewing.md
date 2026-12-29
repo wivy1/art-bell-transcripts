@@ -971,7 +971,13 @@ It doesn't look like a. In that regard, it does not look like a scooter. It's fa
 They advertised that entire communities might be built around this thing, this IT. Does that seem logical to you?
 
 [01:17:14] Ed Dames:  
-I think if you take a community that is very environmentally oriented, that they would plan to have tracks where these kinds of things would run on and provide as people movers. Yes, that would make sense.
+I think if you take a community that is very environmentally oriented, that they would plan to have tracks where these kinds of things would run on and provide as people movers. Yes.
+
+[01:17:31] Art Bell:  
+Oh, tracks.
+
+[01:17:31] Ed Dames:  
+That would make sense.
 
 [01:17:33] Art Bell:  
 Tracks, tracks, tracks. All right, all right. So there it is, and I guess we'll have to wait and see.

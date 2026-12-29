@@ -195,7 +195,7 @@ Hey.
 I was interested in the scientist genius named Tesla. I think.
 
 [00:33:38] Art Bell:  
-I'm Nikola Tesla. Yes.
+Uh, Nikola Tesla, yes.
 
 [00:33:39] Caller 4:  
 Yes. Now I heard something about him actually making wire, like wireless electricity that would like go from like antennas.
@@ -1583,16 +1583,19 @@ Oh, just fine.
 Okay, I just want to do a quick recap by mail. I'll take as little time as possible to explain to you why we're in Iraq, we need to go back to Operation Northwoods. Are you familiar with Operation Northwoods?
 
 [02:12:53] Art Bell:  
-Correct.
+Craig?
 
 [02:12:53] Craig Winn:  
 No.
 
 [02:12:54] Caller 8:  
-Yeah. You are.
+Yeah? You are?
 
 [02:12:54] Craig Winn:  
-I'm not familiar with. No.
+I'm not familiar with-
+
+[02:12:55] Art Bell:  
+No, no.
 
 [02:12:55] Caller 8:  
 Okay. Operation Northwoods was released by the Freedom of Information Act. It was during the Kennedy administration when Lemnitzer, who was the chief of, you know, general staff, whatever, had this plan to create terrorism. Excuse me, terrorism within America to blame on the Cubans, and it entails. And you can get it. It's Freedom of Information.

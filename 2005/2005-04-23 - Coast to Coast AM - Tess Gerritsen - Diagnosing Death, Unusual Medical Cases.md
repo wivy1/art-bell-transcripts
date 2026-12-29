@@ -1601,7 +1601,7 @@ That's right.
 Yeah.
 
 [01:45:24] Art Bell:  
-Of course, it's a natural human thing to want to believe. It is.
+Of course, it's a natural human thing to want to believe, I guess.
 
 [01:45:30] Tess Gerritsen:  
 It is. It is a natural.

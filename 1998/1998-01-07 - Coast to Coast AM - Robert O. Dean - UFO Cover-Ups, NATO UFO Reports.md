@@ -409,10 +409,22 @@ War Room. That's where they've in the movies anyway, where they've got the big m
 Oh yeah,
 
 [00:16:51] Art Bell:  
-They've got a whole bunch of controllers, and they're watching for something coming that ought not be. That kind of room.
+They've got a whole bunch of controllers,
+
+[00:16:53] Robert O. Dean:  
+Oh yeah.
+
+[00:16:53] Art Bell:  
+and they're watching for something coming that ought not be. That kind of room.
 
 [00:16:57] Robert O. Dean:  
-That's the kind of room, Art. We had one operating for 24 hours a day, seven days a week, and we had a full-time staff of over 25 people in there all the time.
+That's the kind of room, Art. We-
+
+[00:16:59] Art Bell:  
+Uh-huh.
+
+[00:16:59] Robert O. Dean:  
+We had one operating for 24 hours a day, seven days a week, and we had a full-time staff of over 25 people in there all the time.
 
 [00:17:07] Art Bell:  
 What's it like?
@@ -750,8 +762,8 @@ Right. And when you know, it might be dusk or something. You step on that ant hi
 [00:32:56] Robert O. Dean:  
 Weren't paying attention.
 
-[00:32:58] Art Bell:  
-Well, is it not possible that some of them are sufficiently advanced that they could step on us like an ant hill with and hardly even notice that what they had done?
+[00:32:57] Art Bell:  
+Uh-huh. Well, is it not possible that some of them are sufficiently advanced that they could step on us like an ant hill with and hardly even notice that what they had done?
 
 [00:33:12] Robert O. Dean:  
 Well, there's no question they could do that, but the history that I've been able to look at, Art, indicates to me that they have been well aware of us for a very long time. And one of the most delicate subjects about this entire matter is that we've had an intimate interrelationship with some of those guys from the beginning of human history. So they know about us. They probably know us better than we know ourselves. And I do believe that they've had a hand in probably establishing most of our major religions. Oh, what I think is,

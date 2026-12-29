@@ -245,7 +245,13 @@ Yeah.
 And he shoots three rolls of film.
 
 [00:25:24] Art Bell:  
-I don't know about three. It might have been three rolls of film. He takes video and film. Yeah.
+I don't know about three.
+
+[00:25:25] Caller 2:  
+Okay.
+
+[00:25:25] Art Bell:  
+It might have been three rolls of film. He takes video and film. Yeah.
 
 [00:25:28] Caller 2:  
 Okay.

@@ -1085,10 +1085,16 @@ In our belly.
 In our bellies.
 
 [01:28:34] Neil Slade:  
-That's right. And it also ties in with other information that I've gathered from other people who have shown extraordinary controls of mind body. Okay.
+That's right.
+
+[01:28:35] Art Bell:  
+We have a brain-
+
+[01:28:35] Neil Slade:  
+And it also, it also ties in with other, other information that, that I've gathered from other people who have shown extraordinary controls of mind body.
 
 [01:28:50] Art Bell:  
-Well, scientists have extensively x-rayed, MRI'd, and otherwise looked at our bellies, and as far as I know, they haven't seen anything that looks like brain stuff down there.
+Okay. Well, scientists have extensively x-rayed, MRI'd, and otherwise looked at our bellies, and as far as I know, they haven't seen anything that looks like brain stuff down there.
 
 [01:29:04] Neil Slade:  
 Well, here's what it is. There's a nervous system in the belly, and we're talking about in the intestines called the enteric nervous system, and it's been kind of, you know, we knew about this, but it's been kind of ignored. But doctors are now understanding how it is so similar to our big brain in our head, and that it's just not an extension of the nervous system. Now, what it is, it's a network of nerves that surrounds the that's let me state it this way: scientists who study the network surrounding the esophagus, stomach, and intestines compare the better-known brain in the head to a mainframe computer, for example, right? Okay, but-
@@ -1325,10 +1331,10 @@ We actually know the spot in the brain.
 We do,
 
 [01:48:44] Neil Slade:  
-And it's a so
+And it's a-
 
 [01:48:45] Art Bell:  
-It really is not. It's tied to the sexual organs, but the place that produces the feeling isn't there, right? It's in your brain.
+So, so it really ha- is not. It's tied to the sexual organs, but the place that produces the feeling isn't there, right? It's in your brain.
 
 [01:48:57] Neil Slade:  
 It's in your brain. It's called the septal area.
@@ -2021,13 +2027,13 @@ Well, it sounds like one of those kind of things, Art, that you really don't car
 Well, here, but here's something that we might all want to think about from Stephen in Columbus, Ohio. Here's a really good question. I, you know, I suffer. I have all my life from panic attacks, which are probably reptilian in nature, brain-wise. And he asked, based on questions from the Cleveland listener, can clicking forward be used to stop panic attacks? Why would someone need medication if they could do this? In other words, if you've got a reptilian reaction going on that you don't like, either a headache or a panic attack or any one of a million other base functions of our brain, can we stop them by learning this technique?
 
 [02:39:02] Neil Slade:  
-Yes, I just watched a video this evening. This is of a 19-year-old girl named Natalie, and the MRI shows that she is missing her amygdala.
+Yes, I just watched a video this evening. This is of a 19-year-old girl named Natalie, and the MRI shows that she is missing her amygdala. Now-
 
 [02:39:15] Art Bell:  
 Oh no!
 
 [02:39:16] Neil Slade:  
-What the amygdala? What happens to this girl? Is she has uncontrolled levels of anxiety and anger and panic?
+What the amygdala- what happens to this, this girl is she has uncontrolled levels of anxiety and anger and panic.
 
 [02:39:28] Art Bell:  
 Right.

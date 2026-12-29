@@ -2045,7 +2045,13 @@ Pay them to take care of it the way we'd have it done.
 Pretty much midnight dump where you can.
 
 [02:18:09] Caller 29:  
-Well, they should stop that. You know, we're going to have to start taking care of this now because the Environmental Protection Agency is a big blowout. It didn't work. No. Not only have the mafia dumping radiation in the ocean. In fact, it's kind of a joke. It makes us look really stupid.
+Well, they should stop that. You know, we're going to have to start taking care of this now because the Environmental Protection Agency is a big blowout. It didn't work.
+
+[02:18:17] Art Bell:  
+No.
+
+[02:18:18] Caller 29:  
+Not only have the mafia dumping radiation in the ocean. In fact, it's kind of a joke. It makes us look really stupid.
 
 [02:18:25] Art Bell:  
 Well, in a lot of respects, we are.

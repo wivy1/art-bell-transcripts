@@ -2667,13 +2667,25 @@ And well, a couple other things. There were, I wrote or co-wrote several of the 
 Right.
 
 [02:01:59] Michael Bara:  
-And he mentioned that his name was not in quotes in that piece, and that that was published or put on the web, I think November 2nd or November 3rd, back when we all were under the possibility or the impression that Paul Dore was a real person. Correct.
+And he mentioned that his name was not in quotes in that piece, and that that was published or put on the web, I think November 2nd or November 3rd, back when we all were under the
 
-[02:02:14] Art Bell:  
-Yes.
+[02:02:09] Art Bell:  
+Impression.
+
+[02:02:09] Michael Bara:  
+possibility or the impression that Paul Dore was a real person.
+
+[02:02:13] Art Bell:  
+Correct, yes.
 
 [02:02:14] Michael Bara:  
-And everything after that should have quotes around it, as if we're not sure if this person really exists. So I'd like to let him know that that's the reason. And I'm not going to change it because the piece is that old, and I think it should stay.
+And everything after that should have quotes around it, as if we're not sure if this person really exists.
+
+[02:02:18] Art Bell:  
+Fair enough.
+
+[02:02:18] Michael Bara:  
+So I'd like to- to let him know that that's the reason. And I'm not going to change it because the piece is that old, and I think it should stay.
 
 [02:02:25] Richard C. Hoagland:  
 Well, it's part of the historical record. You can't undo the record.
@@ -3186,7 +3198,13 @@ Okay.
 You just-it's the second item down on the main page. Click on that. Scan down to the reverse speech part, and there's a John Pinella link that takes you directly to John's site and the RealAudio comparisons of the forward and backward speech and the text, which is the normal format to do this.
 
 [02:37:57] Art Bell:  
-So, in other words, they can compare what Pinella did in terms of reversals of the same material with what David Oates presented.
+So, in other words, they can compare what Pinella did in terms of reversals of the same material
+
+[02:38:03] Michael Bara:  
+Exactly.
+
+[02:38:03] Art Bell:  
+with what David Oates presented.
 
 [02:38:05] Michael Bara:  
 Exactly. Yeah, he's got both there. What he sent David, and how it came back out again. One other thing, too, I want to clear up is that I did go to Oates' website during the break here, and what I previously said that the December seventh reversals were gone, both the Dan Goldin reversal and the bringing NASA with December seventh are both back on the website. They were gone for a period of a couple of weeks, given the transition. I guess that's reasonable, but they're back up there now.

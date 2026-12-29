@@ -863,13 +863,13 @@ And then you stack it in stages so that one sets off the next, sets off the next
 Unlimited power.
 
 [01:55:29] Michio Kaku:  
-When Star Wars came out, some critics said, "Ha, you can't get a planet buster. Planet busters are not possible." When Alderaan was blown up, actually, I laughed when the critics criticized Star Wars because it is possible.
+Mm-hmm. When Star Wars came out, some critics said, "Ha, you can't get a planet buster. Planet busters are not possible." When Alderaan was blown up, actually, I laughed when the critics criticized Star Wars because it is possible.
 
 [01:55:45] Art Bell:  
 That's. I've never heard anybody say this about hydrogen bombs before, but it did. It did occur to me that we actually probably, if we had to, we have the technology to change the orbit of something and throw a rock at somebody. And
 
-[01:56:02] Michio Kaku:  
-In fact, an acquaintance of mine who recently passed away was Ted Taylor. He used to design many of America's nuclear weapons. He designed the largest fission bomb ever detonated in the history of the world, comparable to a hydrogen bomb, that was his design, and I asked Ted once why he quit.
+[01:56:01] Michio Kaku:  
+Mm-hmm. And in fact, an acquaintance of mine who recently passed away was Ted Taylor. He used to design many of America's nuclear weapons. He designed the largest fission bomb ever detonated in the history of the world, comparable to a hydrogen bomb, that was his design, and I asked Ted once why he quit.
 
 [01:56:19] Art Bell:  
 Yes,

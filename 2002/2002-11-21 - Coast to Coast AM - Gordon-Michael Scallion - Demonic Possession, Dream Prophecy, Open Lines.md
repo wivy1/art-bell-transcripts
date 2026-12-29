@@ -956,7 +956,13 @@ Yeah, yeah. Oh my God. And he did not for days believe any of it. He didn't beli
 So it's like you knocked something out of him.
 
 [01:58:47] Gordon-Michael Scallion:  
-I don't know. I mean, I did not intentionally or consciously do anything. I just my insight was to go over and put my hand on his shoulder, not knowing why to do that. But after you've been in this field for 20 years, you kind of follow those things. And the only thing I could think about is that it just discharged the possessed entity that was there.
+I don't know. I mean, I did not intentionally or consciously do anything. I just-
+
+[01:58:54] Art Bell:  
+I understand.
+
+[01:58:54] Gordon-Michael Scallion:  
+My insight was to go over and put my hand on his shoulder, not knowing why to do that. But after you've been in this field for 20 years, you kind of follow those things. And the only thing I could think about is that it just discharged the possessed entity that was there.
 
 [01:59:11] Art Bell:  
 At that instant?

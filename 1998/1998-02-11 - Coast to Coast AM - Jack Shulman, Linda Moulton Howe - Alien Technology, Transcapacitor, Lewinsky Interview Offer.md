@@ -478,8 +478,8 @@ The original transistor.
 [00:51:13] Jack Shulman:  
 Well, not just the original transistor, but a successive series of technological evolutionary developments that had been directed within the labs environment by the study of extra worldly properties.
 
-[00:51:30] Art Bell:  
-All right. Why would the consultant have brought the transcapacitor technology to you instead of Bell Labs or one of their subsidiaries? In other words, you're a pretty good sized company, Jack. No question about that. But you're not Bell Labs.
+[00:51:28] Art Bell:  
+Mm-hmm. All right. Why would the consultant have brought the transcapacitor technology to you instead of Bell Labs or one of their subsidiaries? In other words, you're a pretty good sized company, Jack. No question about that. But you're not Bell Labs.
 
 [00:51:49] Jack Shulman:  
 Correct. Well, actually, I guess we aren't the size of Bell Labs. However, we have some unique properties that Bell Labs may not have. One of which is the ability to, not necessarily from the, particularly from the scientific research perspective, but from the, shall we say, intuitive perspective.
@@ -899,10 +899,16 @@ All right. Well, that's CIA or Pentagon.
 Well, somebody.
 
 [01:28:58] Art Bell:  
-And so that's the end of that story? Really?
+And so that's the end of that story?
+
+[01:29:02] Jack Shulman:  
+Not really.
+
+[01:29:03] Art Bell:  
+No?
 
 [01:29:03] Jack Shulman:  
-No. No. We. I decided at that particular juncture because I'm walking in with my briefcase, and in my briefcase is this fax that I'm bubbling over, trying not to tell the police about this fax in the briefcase.
+No. We - I decided at that particular juncture because I'm walking in with my briefcase, and in my briefcase is this fax that I'm bubbling over, trying not to tell the police about this fax in the briefcase.
 
 [01:29:17] Art Bell:  
 Well, you've got to be asking yourself at this point: was it the fax or was it the transcapacitor which you had already been talking about?

@@ -1597,13 +1597,37 @@ Well, that that was severed, and we can we first learned about that from a fello
 Yes.
 
 [01:17:42] Neil Slade:  
-And he was setting a one of the tie rods into the railroad tracks, and one of the explosive charges accidentally went off, and it sent the railroad tie right through his head, and it entered right bridge of the nose, and it severed the connection between this advanced frontal lobes portion of the brain and the rest of the brain. Now, miraculously enough, they pulled the thing out of his head.
+And he was setting a one of the tie rods into the railroad tracks, and one of the explosive charges accidentally went off, and it sent the railroad tie right through his head, and it entered right at the bridge of the nose,
+
+[01:18:01] Art Bell:  
+Oh, man.
+
+[01:18:01] Neil Slade:  
+and it- and it, it, it severed the connection between this advanced frontal lobes portion of the brain
+
+[01:18:07] Art Bell:  
+Ah.
+
+[01:18:07] Neil Slade:  
+and the rest of the brain.
+
+[01:18:09] Art Bell:  
+Oh.
+
+[01:18:09] Neil Slade:  
+Now, miraculously enough, they pulled the thing out of his head.
 
 [01:18:13] Art Bell:  
 What?
 
 [01:18:13] Neil Slade:  
-And other than that, he was fine. He just got up and they sent him home.
+And other than that, he- he was fine. He just
+
+[01:18:15] Art Bell:  
+What?
+
+[01:18:15] Neil Slade:  
+got up and they sent him home.
 
 [01:18:19] Art Bell:  
 What? Wait, wait a minute. They sent him home.

@@ -161,7 +161,13 @@ Sure.
 And Cayce said, I'll fill a rain barrel up with olive oil and sit in it for a day, and it'll go away. You know, all these bizarre kind of you know home homey homeopathic cures and treatments. So when he started talking about Atlantis and started talking about what was going on with Atlantis, his one of his major prophecies was is that they would begin to find traces of Atlantis off the coast of Bimini in the early 1970s. Well, lo and behold, 1971, '72 comes along, and Jacques Cousteau discovers you know what they call the Bimini Causeway, which is a huge series of rocks and various ruins that are directly off the coast of Bimini. Now, here's where it gets a little hinky and sort of unusual, and I need you to take a leap of faith with me here. There is it gets spotted every now and then, but there is a pyramid, also a gigantic pyramid, that people who have seen it claim is about 1,600 feet. That has actually been photographed on occasion, and this is the strange thing: is that we look for it and it's there, and then we look for it again and it's gone. Now we don't know if this has to do with
 
 [00:32:04] Art Bell:  
-Where? Pardon me, where?
+Where?
+
+[00:32:05] Sean David Morton:  
+Pardon me?
+
+[00:32:05] Art Bell:  
+Where?
 
 [00:32:06] Sean David Morton:  
 It's right between. It's right in the Bahamas, right between Cuba and Bimini. I've got to get the map.
@@ -251,10 +257,10 @@ Learning to swim. Hold on, we're at the top of the hour. By the way, don't forge
 I just I'm never surprised anymore. You heard what Sean said. Well, Eric in Michigan says, "Hey Art, the NASA photo he was talking about, the photo ID for the Apollo 11 airplane photo, Flight 19, is AS-11-36-5319." Now, what would a hunk of ice looking just like one of the Flight 19 aircraft be doing in space, photographed by Apollo 11? Good heavens, that's the crazy world we live in, isn't it? I'm Art Bell. Sean David Morton, we'll be right back.
 
 [01:02:06] Art Bell:  
-Once again, Sean David Morton, we've got a lot of ground to cover, and we better get it done because we have slightly shortened show. I'm going to try and go back to the five-hour format, given a little improvement in my back this weekend, Sean. All right, let's move on. You really got something interesting here about the execution of Tim McVeigh. What is going on? There's all kinds of buzz on the internet about this.
+Once again, Sean David Morton, we've got a lot of ground to cover, and we better get it done because we have slightly shortened show. I'm going to try and go back to the five-hour format, given a little improvement in my back this weekend, Sean. All right, let's move on. You really got something interesting here about the execution of Tim McVeigh. What is going on? There's all kinds of buzz on the internet about this. What's going on?
 
-[01:02:36] Sean David Morton:  
-What's going on? Well, as you'll remember, I made the statement on your program on March 3rd that I'd been told by a friend of mine who actually had worked for MI6. He was a computer expert, and his job was to rig elections in various countries. And he's actually back in England now, outfitting the HMS Intrepid. I think he told me that McVeigh's, and this is not a psychic prediction, but this is something that I put out there. And then, when it actually did occur, there were a lot of very unusual things about the possibility that Timothy McVeigh's death was a hoax, and that in fact that McVeigh is probably out fishing somewhere, which sort of puts this in the Mission Impossible category, where when they put the decoy hearse because they had a decoy hearse that was then escorted by the federal authorities with the coffin and the whole thing, and supposedly McVeigh's body was then taken in a white van to an undisclosed location. I sort of laughed about this whole thing because I kept thinking that you know Tom Cruise and Barney and Peter Lupus and Mr. Phelps were actually at the wheel of the white van, and yeah.
+[01:02:37] Sean David Morton:  
+Well, as you'll remember, I made the statement on your program on March 3rd that I'd been told by a friend of mine who actually had worked for MI6. He was a computer expert, and his job was to rig elections in various countries. And he's actually back in England now, outfitting the HMS Intrepid. I think he told me that McVeigh's, and this is not a psychic prediction, but this is something that I put out there. And then, when it actually did occur, there were a lot of very unusual things about the possibility that Timothy McVeigh's death was a hoax, and that in fact that McVeigh is probably out fishing somewhere, which sort of puts this in the Mission Impossible category, where when they put the decoy hearse because they had a decoy hearse that was then escorted by the federal authorities with the coffin and the whole thing, and supposedly McVeigh's body was then taken in a white van to an undisclosed location. I sort of laughed about this whole thing because I kept thinking that you know Tom Cruise and Barney and Peter Lupus and Mr. Phelps were actually at the wheel of the white van, and yeah.
 
 [01:03:46] Art Bell:  
 But the question is, why would they do this after he blew up a lot of government employees and the federal death penalty? I mean, they would want him executed. Him.

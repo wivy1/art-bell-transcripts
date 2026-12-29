@@ -348,7 +348,13 @@ All right, you told us clearly last week, and honestly, and in a straightforward
 It does, it does, and it is a mystery that, I mean, may be beyond the reach of science forever. They keep trying, and they keep pushing back our window, our range of knowledge. There's a accelerator that's in Long Island, RHIC, the Relativistic Hadron Heavy Ion Collider, which takes atoms and smashes them so hard that it's equivalent to the universe a few microseconds after the Big Bang. So they're beginning to understand the physics in that realm shortly after. But you know, pushing those extra microseconds is the biggest mystery out there. And of course, when there's mystery, I mean, if science doesn't have an answer, speculation is all that there is.
 
 [00:44:08] Art Bell:  
-So those who say God, you know, there could be intelligent design. Do you allow for that possibility, intelligent design, without using the word God? Could there be intelligent design?
+So those who say God, you know, there could, there could be, there could be intelligent design. Do you, do you allow for that possibility, intelligent design, without using the word God?
+
+[00:44:24] Charles Seife:  
+Mm-hmm.
+
+[00:44:25] Art Bell:  
+Could there be intelligent design?
 
 [00:44:27] Charles Seife:  
 Well, I personally, again, I don't believe in this, but you know, there is no way to exclude an intelligent designer-that is, someone or some power which has created the universe. That's, of course, a different issue than intelligent design versus evolution. But the idea of an intelligent designer is not incompatible with science, and there are very many very good scientists who believe very strongly that there is a cosmic consciousness of some sort.

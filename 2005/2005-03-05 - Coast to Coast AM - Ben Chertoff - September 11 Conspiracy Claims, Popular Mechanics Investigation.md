@@ -216,7 +216,13 @@ What we did was we looked through a lot of website searches and got Thierry Meys
 Okay. All right, and so web research and getting the books probably In Plane Site as well, the -
 
 [00:57:37] Ben Chertoff:  
-Absolutely. We watched that, absolutely, a number of times.
+Absolutely. We watched that -
+
+[00:57:39] Art Bell:  
+Absolutely.
+
+[00:57:39] Ben Chertoff:  
+A number of times.
 
 [00:57:40] Art Bell:  
 Yeah. All right, good, because another one I got said, "Oh, you know, if you haven't seen Plane Site, Art, then you're not going to be qualified to be interviewing Ben." So anyway, we've got. Let's start. Let's just go through all damn 16 of them. This is long-form talk radio. We've got the time to do it. Let's go through each and every one of them.
@@ -570,10 +576,10 @@ Exactly, you've got furniture,
 Office, everything.
 
 [01:32:31] Ben Chertoff:  
-Exactly, furniture, computers, desks, carpets, drapes, and
+Exactly, furniture, computers, desks, carpets, drapes.
 
 [01:32:36] Art Bell:  
-That reached what kind of temperature?
+And that reached what kind of temperature?
 
 [01:32:38] Ben Chertoff:  
 Well, it probably reached around 1,800 degrees.
@@ -1230,10 +1236,10 @@ They don't print the retraction.
 That's normal.
 
 [02:27:02] Ben Chertoff:  
-Some. This is what was even more fascinating, and Mr. Romero went into this with us. Some sites actually claimed that he had been gotten to
+Some. This is what was even more fascinating, and Mr. Romero went into this with us. Some sites actually claimed that he had been gotten to. The powers that be had -
 
-[02:27:15] Art Bell:  
-Powers that be. Got to him.
+[02:27:16] Art Bell:  
+Got to him.
 
 [02:27:17] Ben Chertoff:  
 Yeah, exactly, and told him to change his story. But of course, he said to us, you know, he has no doubt, absolutely no doubt, that the fire that the Trade Center and World Trade Center Seven fell because of sort of the mainstream view that it was damaged from the planes and from the fires, and he absolutely doesn't think for a second that there were any controlled shaped charges in the buildings.
