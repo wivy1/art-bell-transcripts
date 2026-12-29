@@ -1749,7 +1749,7 @@ Well. You're kind of saying, well, that is how it is, but don't let it bother yo
 I think that's the only way you can live. You know, if you ask me, where does free will fit in the laws of physics? Well, I kind of don't see it in the laws of physics. There's no equation where I can say, oh, that's where free will is. That's where free will gets folded into our understanding of the universe. Instead, at least the way I make sense of it is that I am governed by the laws of physics, but I have a really strong sense of self and a strong sense of control. Perhaps that might be kind of illusory. It's kind of maybe kind of illusory, but nevertheless, it's how I go about and live my everyday life. So there's almost a two-pronged approach to living. On one level, you really feel that you have control, and you have to live your life that way. On the other hand, I know that everything I'm made up is governed by laws of physics, and it's going to do what it's going to do, and the laws of physics dictate that behavior.
 
 [02:39:15] Art Bell:  
-So you just learn to live with that illusion.
+So you just learn to live without illusion.
 
 [02:39:18] Brian Greene:  
 That's how I deal with it personally. Yes, absolutely.
