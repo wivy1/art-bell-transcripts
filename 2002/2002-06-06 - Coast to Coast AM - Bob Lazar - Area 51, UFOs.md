@@ -350,7 +350,13 @@ Yeah, I hear you. Kreskin said it's already over.
 Yeah, yeah, we were listening to that on the show, so I don't think this has anything to do with that. But this is definitely not a star. Something
 
 [00:29:22] Art Bell:  
-Something different. All right, well, let's see if we get more reports of it.
+Something different.
+
+[00:29:23] Caller 5:  
+It's a cigar.
+
+[00:29:24] Art Bell:  
+All right, well, let's see if we get more reports of it.
 
 [00:29:26] Caller 5:  
 Yeah, yeah, this is in North Las Vegas.
