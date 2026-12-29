@@ -1421,7 +1421,13 @@ You're talking about cyber warfare.
 I'm talking about the whole schmear national security. I'm talking about everything. Our government has to have agents that are as smart or smarter than the hackers because this is a war, isn't it?
 
 [01:44:38] Kevin Mitnick:  
-Right. I mean, we obviously have that the United States government has you know they have red teams that are used to essentially protect our government systems, but that they also have offensive teams that are used to break into our foreign enemy systems. Yes. And I don't know where they recruit the people on these teams from I presumably people that have a lot of motivation and desire and skills in this area, which means they were probably hackers in the past. But it's definitely known that they do this. That were both offensive and defensive because other countries like Korea and China. I don't know if you recall, remember when the Chinese aircraft was downed by U.S.
+Right. I mean, we obviously have that the United States government has you know they have red teams that are used to essentially protect our government systems, but that they also have offensive teams that are used to break into our foreign enemy systems.
+
+[01:44:54] Art Bell:  
+Yes.
+
+[01:44:54] Kevin Mitnick:  
+And I don't know where they recruit the people on these teams from I presumably people that have a lot of motivation and desire and skills in this area, which means they were probably hackers in the past. But it's definitely known that they do this. That were both offensive and defensive because other countries like Korea and China. I don't know if you recall, remember when the Chinese aircraft was downed by U.S.
 
 [01:45:23] Art Bell:  
 I absolutely do. Sure, I do.

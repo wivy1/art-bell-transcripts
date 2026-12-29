@@ -532,10 +532,16 @@ And to what living brain do you attribute this?
 It could be any one of us that are there. It's not only one person. The problem is you'd have to bring one person in at a time and have them be there alone to measure the environment and then.
 
 [01:08:44] Art Bell:  
-Or it may not be a living brain. Now here's another one for you to tackle, and that is the unending, continuing stories of NDEs, near-death experiences, in which people do come back and relate things they could not possibly know that went on during the attempt to revive them or whatever it was. In other words, they were flatlined, dead. Right.
+Or it may not be a living brain. Now here's another one for you to tackle, and that is the unending, continuing stories of NDEs, near-death experiences, in which people do come back and relate things they could not possibly know that went on during the attempt to revive them
 
-[01:09:09] Barry E. Taff:  
-Exactly.
+[01:09:04] Barry E. Taff:  
+Right.
+
+[01:09:05] Art Bell:  
+or whatever it was. In other words, they were flatlined, dead.
+
+[01:09:08] Barry E. Taff:  
+Right. Exactly.
 
 [01:09:10] Art Bell:  
 And any thoughts on that?

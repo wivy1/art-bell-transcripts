@@ -344,7 +344,13 @@ That's why I'm calling you.
 Yes.
 
 [00:28:49] Caller 5 (Daphne):  
-Okay. On the same station I listen to you on KSTE. Yes. In Sacramento.
+Okay. On the same station I listen to you on KSTE.
+
+[00:28:51] Art Bell:  
+Yes.
+
+[00:28:52] Caller 5 (Daphne):  
+Here in Sacramento.
 
 [00:28:52] Art Bell:  
 Yes.
@@ -695,7 +701,19 @@ And they knew that a destructive, a totally destructive polar shift was coming.
 Right.
 
 [00:40:19] Art Bell:  
-And they found a way to create electromagnetic signatures beneath the earth that would be seen in the future. Exactly. Even though they would be dead and gone, or they would leave this record for us, and we have only but to figure it out to save ourselves.
+And they found a way to create electromagnetic signatures beneath the earth that would be seen in the future.
+
+[00:40:29] Caller 8 (Rod):  
+Exactly.
+
+[00:40:29] Art Bell:  
+Even, even though they would be dead and gone,
+
+[00:40:32] Caller 8 (Rod):  
+Or-
+
+[00:40:32] Art Bell:  
+They would leave, they would leave this record for us, and we have only but to figure it out to save ourselves.
 
 [00:40:38] Caller 8 (Rod):  
 Exactly.
@@ -965,7 +983,19 @@ All right. The remote viewers that I have, they call themselves remote viewers, 
 That is definitely the truth. All the work at Princeton shows you. In fact, they deliberately avoided anybody who made any claims of being psychic. The order: every person has this ability, and anybody can do it.
 
 [01:08:11] Art Bell:  
-So again, to be clear, 20 to 30% of the time, you can achieve something that has the odds of about 1 in 1 billion of occurring. That's right. That's mind shattering.
+So again, to be clear, 20 to 30% of the time, you can achieve something that has the odds of about 1 in 1 billion of occurring.
+
+[01:08:22] John E. Haaland:  
+Mm-hmm.
+
+[01:08:23] Art Bell:  
+That's-
+
+[01:08:23] John E. Haaland:  
+That's right.
+
+[01:08:23] Art Bell:  
+That's, that's, that's mind shattering.
 
 [01:08:25] John E. Haaland:  
 Yeah, it's enough to make you say, "Let's." It should be paid attention to, and it has. It just hasn't been paid attention to in a mainstream way. And the people who have tried to really understand it have had hard time getting a lot of other laboratories to work on it. But there are groups of people now that are more and more seriously looking at it, I think it's just myself. I believe because what's so remarkable about the Princeton, the PEAR Lab's work is they show that the underlying phenomena is similar. That is, in some ways, the mind can alter a random event, a particular kind of random event, a non-deterministic one.
@@ -1955,7 +1985,13 @@ Hi, Dr. Haaland. I actually have two questions for you. First is I've been readi
 Huh.
 
 [02:37:56] John E. Haaland:  
-Well, you know that gets into this. The concept is that if you that all that exists out there is probability states. Yeah. But on observation, observation, the wave collapses, and you become, you get a discrete entity or event, and so that the and this is a really one of the more complex areas of complex of quantum physics is to understand is that there's several alternatives in there. This the one idea is that we create each moment we create the reality by collapsing the wave form that is the probability state for everything, and then there's a whole another group that believes that there's multiple universes and that there's an infinite number of possibilities and they all exist simultaneously, and I think this is a this is one that is going to take a few years to figure that one out.
+Well, you know that gets into this. The concept is that if you that all that exists out there is probability states.
+
+[02:38:06] Caller 14 (Tom):  
+Yeah.
+
+[02:38:06] John E. Haaland:  
+But on observation, observation, the wave collapses, and you become, you get a discrete entity or event, and so that the and this is a really one of the more complex areas of complex of quantum physics is to understand is that there's several alternatives in there. This the one idea is that we create each moment we create the reality by collapsing the wave form that is the probability state for everything, and then there's a whole another group that believes that there's multiple universes and that there's an infinite number of possibilities and they all exist simultaneously, and I think this is a this is one that is going to take a few years to figure that one out.
 
 [02:38:49] Caller 14 (Tom):  
 My second question specifically is remote viewers. A lot of them say they can't read words, letters, or numbers, and I was wondering if you've been able to find a way around this.

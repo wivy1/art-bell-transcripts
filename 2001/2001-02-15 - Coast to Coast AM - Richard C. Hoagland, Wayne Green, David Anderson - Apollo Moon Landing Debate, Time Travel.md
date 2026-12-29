@@ -515,13 +515,25 @@ MI6.
 No, no.
 
 [00:22:56] Richard C. Hoagland:  
-Look, anyway, this film. I mean, I fell into something extraordinary at a very tender age. I was what 23, 24 back then, and I was given rolls of this incredible super film. And Charlie told me to go around and take as many pictures under most bizarre conditions I could think of that were possible, which included you know looking directly into the sun and photographing detail in deep shadows. You can't do that with a normal film. And then I would take it back to EG&G and he would develop it. I took some to the Cape and I actually photographed the liftoff of Apollo 8 with this film because I wanted to test it and see if we could see detail in those incredible flame plumes from those five incredible engines.
+Look, anyway, this film. I mean, I fell into something extraordinary at a very tender age. I was what 23, 24 back then, and I was given rolls of this incredible super film. And Charlie told me to go around and take as many pictures under most bizarre conditions I could think of that were possible, which included you know looking directly into the sun and photographing detail in deep shadows. You can't do that with a normal film. And then I would take it back to EG&G and he would develop it. I took some to the Cape and I actually photographed the liftoff of Apollo 8 with this film because I wanted to test it and see if we could see detail in those incredible
+
+[00:23:38] Art Bell:  
+Right.
+
+[00:23:38] Richard C. Hoagland:  
+flame plumes
+
+[00:23:39] Art Bell:  
+Right.
+
+[00:23:39] Richard C. Hoagland:  
+from those five incredible engines.
 
 [00:23:40] Art Bell:  
 Right.
 
 [00:23:41] Richard C. Hoagland:  
-Right. Right. I was able to then, at CBS expense, get a chopper to go from New York to Boston to the lab, get the film developed, bring it back so we could put it on the air for Cronkite, and we could see the details of the nitrogen shock diamonds in the middle of the flame plume while we also could see the crystal clear landscape of the Cape and the Saturn V and the blue sky and the seagulls and all that.
+I was able to then, at CBS expense, get a chopper to go from New York to Boston to the lab, get the film developed, bring it back so we could put it on the air for Cronkite, and we could see the details of the nitrogen shock diamonds in the middle of the flame plume while we also could see the crystal clear landscape of the Cape and the Saturn V and the blue sky and the seagulls and all that.
 
 [00:24:07] Wayne Green:  
 Well, all of that, but no stars.

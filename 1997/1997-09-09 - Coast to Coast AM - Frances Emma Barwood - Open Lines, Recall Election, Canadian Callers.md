@@ -503,7 +503,13 @@ Mm-hmm. Have they already given their little concession speeches?
 I don't think that their lips moved in that fashion.
 
 [00:44:28] Art Bell:  
-No, huh? No, probably an internal.
+No, huh?
+
+[00:44:29] Frances Emma Barwood:  
+No, nobody-
+
+[00:44:30] Art Bell:  
+Just probably an internal...
 
 [00:44:31] Frances Emma Barwood:  
 It kind of, yeah. Well, you know, it's been interesting. It has just been real interesting. As a matter of fact, one of them that ran against me is in a runoff for the regular council election. So he's one of two other candidates. You know, him and another different, whole different candidate is running for the four-year term.
@@ -2012,10 +2018,10 @@ Is she reporting on a? Is this on TV or something?
 No, on my show.
 
 [02:05:34] Caller 24:  
-On your show? Oh,
+On your show?
 
 [02:05:34] Art Bell:  
-I don't. I don't know whether you. Do you get Dreamland?
+Oh, I don't. I don't know whether you- Do you get Dreamland?
 
 [02:05:38] Caller 24:  
 Ah, no, I don't get Dreamland. No.
@@ -2620,8 +2626,8 @@ Yeah, I figure. I'm hoping your Can Canada thing's over.
 [02:21:45] Art Bell:  
 Well, yeah, it's over. It's it it was over 20 minutes ago, but it's like I got them started and they, you know, they couldn't stop.
 
-[02:21:52] Caller 29 (Song):  
-By the way, my name's Song.
+[02:21:51] Caller 29 (Song):  
+Right on. By the way, my name's Song.
 
 [02:21:53] Art Bell:  
 Tom? I'm sorry.
@@ -2798,10 +2804,10 @@ But it has and always will be one of the great experiences of my life. I mean, i
 I'll tell you what. You know, like you said earlier this evening, it changes your life forever.
 
 [02:27:19] Art Bell:  
-Unless you're a total moron. Exactly.
+Unless you're a total moron.
 
 [02:27:23] Caller 30 (Fred):  
-I mean, just like you're saying. You know, I lived up in Elko, Nevada, and I was working for the government up there. And just like you say, when you step out on your rear deck or walk out into the sagebrush and you look up that sky, my God, you have to think to yourself, we can't be alone.
+Exactly. I mean, just like you're saying. You know, I lived up in Elko, Nevada, and I was working for the government up there. And just like you say, when you step out on your rear deck or walk out into the sagebrush and you look up that sky, my God, you have to think to yourself, we can't be alone.
 
 [02:27:45] Art Bell:  
 Well, I do think that.
@@ -3719,10 +3725,10 @@ Washington, Washington, DC?
 No, BC, British Columbia.
 
 [03:03:56] Art Bell:  
-BC. All right. Yeah.
+BC. All right.
 
 [03:03:56] Caller 41 (Rob):  
-I'm just letting you know. Kilometer is five-eighths of a mile.
+Yeah. I'm just letting you know. Kilometer is five-eighths of a mile.
 
 [03:04:01] Art Bell:  
 Well, I knew it was close.

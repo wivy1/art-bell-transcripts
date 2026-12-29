@@ -95,7 +95,13 @@ Yeah.
 And if his blood begins to thicken at all, it stops, and of course, then his heart stops.
 
 [00:26:03] Caller 2 (Kirk):  
-Yeah. And I was also concerned about this deal when I first heard about this deal that happened in Cairo today. Oh yes. You were the first person I thought of. I said, "Oh my gosh!" I said, "You're heading over there." I said, "I hope nothing." I don't know how many people are going with you, but I hope nothing happens over there while you're there.
+Yeah. And I was also concerned about this deal when I first heard about this deal that happened in Cairo today.
+
+[00:26:12] Art Bell:  
+Oh yes.
+
+[00:26:12] Caller 2 (Kirk):  
+You were the first person I thought of. I said, "Oh my gosh!" I said, "You're heading over there." I said, "I hope nothing." I don't know how many people are going with you, but I hope nothing happens over there while you're there.
 
 [00:26:22] Art Bell:  
 About 500.
@@ -191,7 +197,19 @@ Yes, good afternoon or good evening, there, Art.
 Well, it's not afternoon.
 
 [00:32:39] Caller 4:  
-Yeah, I know. Caught me off guard there. You answered, Art. I was taking my stepson and a friend of his up to the University of Oregon from Menlo Park, California, when you had that caller come on that screamed and the phone line went dead. Yes. Something really bizarre happened, Art. And I'm not a kook. The two boys in the car with me. When that particular, when the fellow screamed and then Mark Fuhrman came on, we pulled off to the side of the road, and there was a small grass fire. This is on Route 5 going up into Oregon. Yes. Small grass fire, and I looked at the mile marker 230. Now the big problem came. I looked at my gas tank, and I have a brand new big Suburban, and the Suburban gas tank holds a lot of gasoline, and it was down past below half full. And I asked immediately the one kid in the back, Will. I said to him, "Will, how many hours have I been driving?" And he said, "Maximum, not more than two." I asked my stepson same question. The problem is, Art, is we were missing one hour of time.
+Yeah, I know. Caught me off guard there. You answered, Art. I was taking my stepson and a friend of his up to the University of Oregon from Menlo Park, California, when you had that caller come on that screamed and the phone line went dead.
+
+[00:32:54] Art Bell:  
+Yes.
+
+[00:32:55] Caller 4:  
+Something really bizarre happened, Art. And I'm not a kook. The two boys in the car with me. When that particular, when the fellow screamed and then Mark Fuhrman came on, we pulled off to the side of the road, and there was a small grass fire. This is on Route 5 going up into Oregon.
+
+[00:33:16] Art Bell:  
+Yes.
+
+[00:33:16] Caller 4:  
+Small grass fire, and I looked at the mile marker, mile marker 230. Now the big problem came. I looked at my gas tank, and I have a brand new big Suburban, and the Suburban gas tank holds a lot of gasoline, and it was down past below half full. And I asked immediately the one kid in the back, Will. I said to him, "Will, how many hours have I been driving?" And he said, "Maximum, not more than two." I asked my stepson same question. The problem is, Art, is we were missing one hour of time.
 
 [00:33:55] Art Bell:  
 One hour of time
@@ -1967,7 +1985,13 @@ Fine, good. Ed, you were talking about a like-minded community. That was very in
 Well, my point was simply that we're not going to be able to make it alone through hard times for as long as the hard times are going to be in place. It's going to take communities, communities of like-minded people in order to survive.
 
 [02:47:25] Caller 18:  
-I think what it's going to be is the start of, I know this sounds religious, the first nation of God on Earth. After all these changes, the only people that are really going to be left, that are actually going to survive all this stuff, are going to be those kind of people. I don't know if you remember, Art, you had a guy on Dreamland earlier in the year, Richard Noone, about 5/5/2000. Oh yes, right. He talked about the Adelphi organization. You were asking how you're going to survive all these things, and he's talking about the group that was going to go up in those pressurized blimps.
+I think what it's going to be is the start of, I know this sounds religious, the first nation of God on Earth. After all these changes, the only people that are really going to be left, that are actually going to survive all this stuff, are going to be those kind of people. I don't know if you remember, Art, you had a guy on Dreamland earlier in the year, Richard Noone, about 5/5/2000.
+
+[02:47:47] Art Bell:  
+Oh yes.
+
+[02:47:48] Caller 18:  
+Right. He talked about the Adelphi organization. You were asking how you're going to survive all these things, and he's talking about the group that was going to go up in those pressurized blimps.
 
 [02:47:58] Art Bell:  
 That's right.
@@ -1988,7 +2012,13 @@ Very interesting group. It's a good group to remote view. Very interesting, very
 Well, according to Ed, I would think a blimp would not be a place you'd want to be. He's saying you need to be underground, right, Ed?
 
 [02:48:25] Edward A. Dames:  
-Well, if you're in the wind, then you have no wind to blow past you because you're in the wind current. I mean, you know that if you're in a balloon, then there is no wind speed. You're in the wind. That's true. The wind is blowing you, so you're not subject to the kinds of winds that you're subject to if you're stationary.
+Well, if you're in the wind, then you have no wind to blow past you because you're in the wind current. I mean, you know that if you're in a balloon, then there is no wind speed. You're in the wind.
+
+[02:48:41] Art Bell:  
+That's true.
+
+[02:48:41] Edward A. Dames:  
+The wind is blowing you, so you're not subject to the kinds of winds that you're subject to if you're stationary.
 
 [02:48:46] Art Bell:  
 So that might be an idea. Interesting idea, huh?

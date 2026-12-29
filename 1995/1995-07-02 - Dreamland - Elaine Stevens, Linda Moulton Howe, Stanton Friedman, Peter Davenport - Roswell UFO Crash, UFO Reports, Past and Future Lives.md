@@ -174,7 +174,13 @@ The next morning, Wednesday, the 21st of June, I got a call from the Cameron, Mi
 Sure. Sure.
 
 [00:23:11] Peter Davenport:  
-They found nothing. Nothing. This police officer who was very kind to call us, just received an excellent written report from him in yesterday's mail. Described his investigation of the events, and I am satisfied that something extremely bizarre took place there. 
+They found nothing.
+
+[00:23:12] Art Bell:  
+Nothing.
+
+[00:23:13] Peter Davenport:  
+This police officer who was very kind to call us, just received an excellent written report from him in yesterday's mail. Described his investigation of the events, and I am satisfied that something extremely bizarre took place there. 
 
 The next morning, three young men, teenagers, walked into the police station and reported their events, what they had seen the night before, southwest of Cameron, Missouri, and the object was streaking above their heads for apparently two hours.
 

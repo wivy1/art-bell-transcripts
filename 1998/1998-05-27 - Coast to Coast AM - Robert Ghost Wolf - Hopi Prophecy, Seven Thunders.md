@@ -2204,10 +2204,10 @@ This phone is giving up on me too.
 Yeah, it is giving up. Very quickly. Do you have a question?
 
 [02:52:36] Caller 14 (Dr. Singh):  
-Yes, Ghost Wolf. Phone. I have a question for you. Yes, go ahead.
+Yes, Ghost Wolf. Phone. I have a question for you.
 
 [02:52:41] Art Bell:  
-Go ahead.
+Yes, go ahead. Go ahead.
 
 [02:52:41] Caller 14 (Dr. Singh):  
 Ghost Wolf. First thing, this is Doctor Singh.
@@ -2216,13 +2216,37 @@ Ghost Wolf. First thing, this is Doctor Singh.
 Hello, Doctor Singh.
 
 [02:52:45] Caller 14 (Dr. Singh):  
-I'd like to thank you for getting your wife, Laurie, to communicate with me. Thank you. I. We have a little more work to do.
+I'd like to thank you for getting your wife, Laurie, to communicate with me.
+
+[02:52:52] Robert Ghost Wolf:  
+Thank you.
+
+[02:52:53] Caller 14 (Dr. Singh):  
+I...
 
 [02:52:54] Robert Ghost Wolf:  
-Yes, I most certainly do.
+We have a little more work to do.
 
-[02:52:57] Caller 14 (Dr. Singh):  
-I'm looking from the Sanskrit text in India. Yes. And it prophecies to in connection to what is happening out here. They speak about similar things, catastrophic things back in the '50s, they started releasing this information, and in a lot of the prophecies, they speak about similar changes in the around the world. Right. Now, what I wanted to ask you about is if you looked at any of the Eastern religions.
+[02:52:55] Caller 14 (Dr. Singh):  
+Yes, I most certainly do. I'm looking from the Sanskrit text in India.
+
+[02:53:01] Robert Ghost Wolf:  
+Yes.
+
+[02:53:02] Caller 14 (Dr. Singh):  
+And it prophecies to in connection to what is happening out here.
+
+[02:53:09] Robert Ghost Wolf:  
+Yes.
+
+[02:53:10] Caller 14 (Dr. Singh):  
+They speak about similar things, catastrophic things back in the '50s, they started releasing this information, and in a lot of the prophecies, they speak about similar changes in the around the world.
+
+[02:53:31] Robert Ghost Wolf:  
+Right.
+
+[02:53:32] Caller 14 (Dr. Singh):  
+Now, what I wanted to ask you about is if you looked at any of the Eastern religions.
 
 [02:53:39] Art Bell:  
 All right, I, you know, I suppose it's a valid question, but you're not a biblical scholar. You're an expert on Native American prophecy, and have you looked at Eastern religions?
@@ -2465,7 +2489,13 @@ In your area?
 Yeah, in Pomona, California.
 
 [03:04:48] Robert Ghost Wolf:  
-I don't know. I don't start groups. No. So I.
+I don't know. I don't start groups.
+
+[03:04:53] Caller 18 (Donna):  
+No.
+
+[03:04:53] Robert Ghost Wolf:  
+So I.
 
 [03:04:53] Caller 18 (Donna):  
 Well, the reason I was wondering, in the meditation group that I am in, we were doing.

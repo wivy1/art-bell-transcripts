@@ -185,10 +185,16 @@ Absolutely.
 All right, stay right there. And Kraig T. Kitchin, who is the CEO of Premiere Radio Networks, which is part of that's a question I have actually is part of Clear Channel, owned I think by Clear Channel. I'm not sure these days who owns what, but it gets from here to there, and that's what counts. He's my guest, and we'll talk more about it in the future of Coast to Coast AM and my retirement and all that in a moment. I am Art Bell, and this is Coast to Coast AM. Don't touch that dial. Well, you know when I pick up the phone to interview somebody for a few hours in Hong Kong, I never thought a whole lot about it until just now.
 
 [00:16:20] Kraig Kitchin:  
-Well, that was a little too late.
+Well, now it's a little too late.
 
 [00:16:22] Art Bell:  
-That's absolutely amazing, Kraig. What is Premiere Networks, I know, administers many talk shows, and Premiere is, I guess, owned by Clear Channel.
+That's absolutely amazing, Kraig. What is Premiere Networks, I know, administers many talk shows.
+
+[00:16:34] Kraig Kitchin:  
+Right.
+
+[00:16:34] Art Bell:  
+And Premiere is, I guess, owned by Clear Channel.
 
 [00:16:38] Kraig Kitchin:  
 Exactly, Clear Channel Communications is a media communications company, which is, I guess, a glib phrase these days. But let me break that down for your listeners. It's a company that owns radio stations and television stations and billboards that we see alongside the road. They also own Premiere Radio Networks, the distributor of Coast to Coast AM.

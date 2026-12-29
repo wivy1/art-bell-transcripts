@@ -1315,7 +1315,7 @@ You mean the text to reversal?
 Yeah.
 
 [01:09:14] Art Bell:  
-Yeah. It is one of the better April Fool's joke, a joke that Keith ever pulled. Last year, we tried to pull a joke on the FBI, but they got all upset with us. Actually, really upset with us. Actually, they threatened us, sort of. So we didn't go after the FBI this year. We did that joke, and it was that we had an automatic text to reverse speech conversion going, and a lot of people fell for it.
+Yeah. It is one of the better April Fool's joke, uh, jokes that Keith ever pulled. Last year, we tried to pull a joke on the FBI, but they got all upset with us. Actually, really upset with us. Actually, they threatened us, sort of. So we didn't go after the FBI this year. We did that joke, and it was that we had an automatic text to reverse speech conversion going, and a lot of people fell for it.
 
 [01:09:48] Caller 11:  
 Okay, I'll just do my two comments. You know how the reversals on that NASA guy said satellite seven was a lie or something?

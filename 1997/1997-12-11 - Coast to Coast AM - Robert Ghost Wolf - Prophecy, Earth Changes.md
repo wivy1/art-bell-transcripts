@@ -95,13 +95,19 @@ Okay, let's take the pole shift.
 I couldn't, and I wouldn't imagine that Native American prophecy would have understood our magnetic poles, would have understood anything at all about them. And so, what I surmise when you say there is prophecy about a pole shift is that somewhere in Native American memory, genetic memory, or real memory, there is some kind of proof that something that we now know as a pole shift occurred. In other words, originally, obviously, they would not have been talking about the magnetic north and south poles, but there would rather be some sort of evidence in the past to indicate what we now know as a pole shift happened.
 
 [00:12:38] Robert Ghost Wolf:  
-There is evidence. There is absolute hard fact evidence, and we could start off with the Mayan calendar. Most of everything that's been projected in the Mayan calendar has been accurate to the tenth degree, and so accurate was the Mayan calendar that it was used to create some of the programs that are put on computers now for NASA. That's how accurate it was as far as telling time, dates, and events, because they work with a overlay of four different calendars, telling time and the perception of time from different points of view based on the celestial patterns in the stars, and it's extremely accurate. We can also go to some of the writings, like the Lakota star maps, which they transcribed on the buffalo hides way back, way back when. This was information that was put on a buffalo hide in the year 1621, and they have an accurate description of the heavens, the times, and the events, which tie into directly to the Great Pyramids. They tie into Orion's Belt and the relationship between the Great Pyramids and Orion's Belt. They tie into the same configurations of construction of buildings and sites in Machu Picchu in Cuzco, and these sites that the Lakota have in the Black Hills. And it's an accurate map. So if we're saying, do they have hard fact? Yes, they do have hard fact. They do have real fact. Do they have messages, inspirations, things that happen in ceremony? Yes, they do, and it's probably arrived at from a different means than say Dannion would get his information.
+There is evidence. There is absolute hard fact evidence, and we could start off with the Mayan calendar. Most of everything that's been projected in the Mayan calendar has been accurate to the tenth degree, and so accurate was the Mayan calendar that it was used to create some of the programs that are put on computers now for NASA. That's how accurate it was as far as telling time, dates, and events, because they work with a overlay of four different calendars, telling time and the perception of time from different points of view based on the celestial patterns in the stars, and it's extremely accurate. We can also go to some of the writings, like the Lakota star maps, which they transcribed on the buffalo hides way back, way back when. This was information that was put on a buffalo hide in the year 1621, and they have an accurate description of the heavens, the times, and the events, which tie into directly to the Great Pyramids. They tie into Orion's Belt and the relationship between the Great Pyramids and Orion's Belt. They tie into the same configurations of construction of buildings and sites in Machu Picchu and Chichen Itza, and these sites that the Lakota have in the Black Hills. And it's an accurate map. So if we're saying, do they have hard fact? Yes, they do have hard fact. They do have real fact. Do they have messages, inspirations, things that happen in ceremony? Yes, they do, and it's probably arrived at from a different means than say Dannion would get his information.
 
 [00:14:29] Art Bell:  
 Sure,
 
 [00:14:30] Robert Ghost Wolf:  
-But yet it's the same kind of accuracy. I know. And right now, I would put the weight on what the Native Americans say are going to happen is going to happen, rather than outside sources, because there is no ulterior motive behind it. They're simply saying we've been trying to tell you this for 25 years. When you're talking about the pole shifts, the Lakota star maps directly relate to pole shifts. And some of the information that we'll get into later, once I know they have this posted up on your site, which actually comes from NASA programs, is taken from those maps, and it shows, without a question of a doubt, that we have gone through in the last 2,000 years a 32-degree pole shift, which is what you hear a lot of people on your show talking about is supposed to happen as we go through the next shift.
+But yet it's the same kind of accuracy.
+
+[00:14:33] Art Bell:  
+I know.
+
+[00:14:34] Robert Ghost Wolf:  
+And right now, I would put the weight on what the Native Americans say are going to happen is going to happen, rather than outside sources, because there is no ulterior motive behind it. They're simply saying we've been trying to tell you this for 25 years. When you're talking about the pole shifts, the Lakota star maps directly relate to pole shifts. And some of the information that we'll get into later, once I know they have this posted up on your site, which actually comes from NASA programs, is taken from those maps, and it shows, without a question of a doubt, that we have gone through in the last 2,000 years a 32-degree pole shift, which is what you hear a lot of people on your show talking about is supposed to happen as we go through the next shift.
 
 [00:15:31] Art Bell:  
 Does Native American memory on this include what physically occurred? Is there any way from any records that we can derive what happened during the last pole shift?
@@ -155,7 +161,13 @@ Sure, one guy shot an elk, must weigh thirty-two tons. You know, but what's been
 Stalking.
 
 [00:25:36] Robert Ghost Wolf:  
-Yes, we're talking about the hunters would be stalking an elk, and hunters work you know in patterns going up a hill so they don't cross each other and wind up shooting each other. And what would happen is they would go up and they would see behind the footprints of the hunter that was tracking the elk, they would see in the footprints of the hunter the footprints of a puma. Now, now they've had a number of incidences even here in Spokane where there was an incident a few weeks ago where a mountain lion was in a schoolyard and they had like automatic doors. Yeah. And the mountain lion walked in through the automatic doors and the janitor heard this commotion going on in the freight elevator. He walked into the freight elevator, and there was a mountain lion in there.
+Yes, we're talking about the hunters would be stalking an elk, and hunters work you know in patterns going up a hill so they don't cross each other and wind up shooting each other. And what would happen is they would go up and they would see behind the footprints of the hunter that was tracking the elk, they would see in the footprints of the hunter the footprints of a puma. Now, now they've had a number of incidences even here in Spokane where there was an incident a few weeks ago where a mountain lion was in a schoolyard and they had like automatic doors.
+
+[00:26:10] Art Bell:  
+Yeah.
+
+[00:26:11] Robert Ghost Wolf:  
+And the mountain lion walked in through the automatic doors and the janitor heard this commotion going on in the freight elevator. He walked into the freight elevator, and there was a mountain lion in there.
 
 [00:26:21] Art Bell:  
 Oh.
@@ -545,7 +557,13 @@ Yeah, David Adair sees them all the time. Ah ha ha ha!
 All right. I listen to his reverse speech.
 
 [00:57:31] Art Bell:  
-What am I? What am I looking for again? Project Stargate. Project Stargate. Wow. Even little flames at the bottom, but I haven't found Stargate yet.
+What am I? What am I looking for again?
+
+[00:57:34] Robert Ghost Wolf:  
+Project Stargate.
+
+[00:57:35] Art Bell:  
+Project Stargate. Wow. Even little flames at the bottom, but I haven't found Stargate yet.
 
 [00:57:44] Robert Ghost Wolf:  
 Table of contents. Table of contents. Should be right up on top, should be a banner.
@@ -800,7 +818,13 @@ Okay, the seven thunders. I guess that is sort of a chronicle of what is going t
 Yes. We're told about seven thunders.
 
 [01:24:41] Art Bell:  
-All right. Listen, we're at the top of the hour. Great place. So Robert, hold tight and thunder when we return. Rolling thunder indeed. In the meantime, both of our sites are more or less crippled. What did we do? Yeah, what did we do? Stay right where you are, Robert. Robert Ghost Wolf is my guest, and when we return, we will discuss the seven thunders. Is all of this making sense to you? By the bottom of the hour, we'll be taking calls from the high desert. This is Coast to Coast AM.
+All right. Listen, we're at the top of the hour. Great place. So Robert, hold tight and thunder when we return. Rolling thunder indeed. In the meantime, both of our sites are more or less crippled.
+
+[01:24:56] Robert Ghost Wolf:  
+What did we do?
+
+[01:24:57] Art Bell:  
+Yeah, what did we do? Stay right where you are, Robert. Robert Ghost Wolf is my guest, and when we return, we will discuss the seven thunders. Is all of this making sense to you? By the bottom of the hour, we'll be taking calls from the high desert. This is Coast to Coast AM.
 
 [01:25:27] Ross Mitchell (recording):  
 Coast to Coast AM with Art Bell.
@@ -821,7 +845,19 @@ The way I would have to answer that is this is 2003 that we're going into, and t
 All right, let us turn our attention then to the seven thunders. What are they?
 
 [01:28:23] Robert Ghost Wolf:  
-Okay. I just got a note here by. Would it be right if I gave them some phone numbers to get them off the net? Because if they want to get the information, they can call up where they want to get "Last Cry" or "Winds of Change." They can call up. We have an 800 line. We've improved since the last time because we were not expecting what happened the last time I was on your show to happen. There's like two people, and everybody's a voluntary staff. We had like thousands of phone calls. Yeah. But we have a an 800 service. It's just 800-905-8367. 800-905-8367. And there they can get. They can get the books. They can get "Winds of Change," or they can call us at Wolf Lodge at 509-465-1606. That's 509-465-1606, and if they get off the net, they may be able to make those phone calls, and they could fix the net again. Does that ever happen?
+Okay. I just got a note here by. Would it be right if I gave them some phone numbers to get them off the net? Because if they want to get the information, they can call up where they want to get "Last Cry" or "Winds of Change." They can call up. We have an 800 line. We've improved since the last time because we were not expecting what happened the last time I was on your show to happen. There's like two people, and everybody's a voluntary staff. We had like thousands of phone calls.
+
+[01:28:49] Art Bell:  
+Yeah.
+
+[01:28:50] Robert Ghost Wolf:  
+But we have a an 800 service. It's just 800-905-8367. 800-905-8367.
+
+[01:29:00] Art Bell:  
+And there they can get.
+
+[01:29:02] Robert Ghost Wolf:  
+They can get the books. They can get "Winds of Change," or they can call us at Wolf Lodge at 509-465-1606. That's 509-465-1606, and if they get off the net, they may be able to make those phone calls, and they could fix the net again. Does that ever happen?
 
 [01:29:24] Art Bell:  
 Not to the degree that we're experiencing tonight, to my knowledge, Robert. No, my website is really at a giant juncture point in the you know the web of the internet, and it's just flat down. I mean, it's destroyed, and your website I can't bring up. Keith can't bring up. We've got people trying, and nothing's coming up right now.
@@ -1568,7 +1604,13 @@ Right.
 No matter how people are reacting to this with anger, with amazement, with awe, whether they're incredulous, you didn't just pull this out of the air. That's obvious. There'll be many reactions to it, Robert.
 
 [02:39:48] Robert Ghost Wolf:  
-But I'm sure there'll be a lot of emotional reactions because people have got to stretch their basic core beliefs here. Yeah. But the situation is, I've never ever been attacked for the content of what I have to say.
+But I'm sure there'll be a lot of emotional reactions because people have got to stretch their basic core beliefs here.
+
+[02:39:54] Art Bell:  
+Yeah.
+
+[02:39:55] Robert Ghost Wolf:  
+But the situation is, I've never ever been attacked for the content of what I have to say.
 
 [02:40:02] Art Bell:  
 Understood. West of the Rockies, you're on the air with Robert Ghost Wolf. Hello.
@@ -1765,8 +1807,11 @@ Tell Keith I'm sorry.
 [02:47:37] Art Bell:  
 We'll do it again. I'll pass it on.
 
-[02:47:40] Art Bell:  
-Okay, Robert. Good night.
+[02:47:40] Robert Ghost Wolf:  
+Okay.
+
+[02:47:41] Art Bell:  
+Robert, good night.
 
 [02:47:42] Robert Ghost Wolf:  
 Good night, Art.

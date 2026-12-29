@@ -275,7 +275,7 @@ Now, now, but let's wait a minute here. You're lumping taxes.
 Well, I'll tell you why. Because how do you think the roads get there?
 
 [00:30:07] Caller 1:  
-Do you? Well, in this state, we pay 52¢ a gallon for every gallon of gas or diesel fuel that we put into our automobiles. I don't know what it is in your state.
+Do you, do you- Well, in this state, we pay 52¢ a gallon for every gallon of gas or diesel fuel that we put into our automobiles. I don't know what it is in your state.
 
 [00:30:18] Art Bell:  
 Well, in every state, sir, and I presume in Montana, you do have interstate highways, do you not?
@@ -1251,10 +1251,16 @@ I remember that well. Yes.
 Okay.
 
 [01:42:33] Art Bell:  
-Okay. All righty.
+Okay.
 
 [01:42:35] Caller 11:  
-I want to hit this. Hit it. You know, because of work restrictions, I've had to listen intermittently tonight.
+All righty. I want to, want to hit this.
+
+[01:42:37] Art Bell:  
+Hit it.
+
+[01:42:38] Caller 11:  
+You know, because of work restrictions, I've had to listen intermittently tonight.
 
 [01:42:42] Art Bell:  
 All right.
@@ -2235,7 +2241,7 @@ I will give you an example.
 Just tell me who was shot at in Montana.
 
 [02:33:45] Caller 18 (Charlie Liberal):  
-What happened? I'm giving you the example of it. It's and it's clear and simple. What happened in 1954 is that these black students-
+What happened? What hap- I'm giving you the example of it. It's- and it's clear and simple. What happened in 1954 is that these black students-
 
 [02:33:52] Caller 19 (David):  
 We're talking about 1996.
@@ -2975,7 +2981,7 @@ I guess I chose the right day. But you got to be kidding.
 I wouldn't kid you, sir.
 
 [02:59:29] Caller 27:  
-Well, no. I mean, how can somebody look at those images on there? I'm talking of the.
+Well, no. I mean, how can somebody look at those images on there? I'm, I'm talking of the-
 
 [02:59:37] Art Bell:  
 Did you download the Zond image?

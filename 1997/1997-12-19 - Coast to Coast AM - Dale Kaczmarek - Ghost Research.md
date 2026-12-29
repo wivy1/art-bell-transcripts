@@ -68,7 +68,13 @@ Thank you.
 I am getting your last name correct, am I not? Kaczmarek. Kaczmarek. Kaczmarek. Okay. Thank you. You have taken. Let me get begin with my own scary, frightening experience here. You've looked at that photograph on the website. What do you think?
 
 [00:25:37] Dale Kaczmarek:  
-Well, at first glance, and I've actually had a chance to get a copy off there and print it out on my color printer here. Ah. So I'm looking at it right now as I'm talking to you. Again, at first glance, it looks like you aged about 30 or 40 years.
+Well, at first glance, and I've actually had a chance to get a copy off there and print it out on my color printer here.
+
+[00:25:44] Art Bell:  
+Ah.
+
+[00:25:45] Dale Kaczmarek:  
+So I'm looking at it right now as I'm talking to you. Again, at first glance, it looks like you aged about 30 or 40 years.
 
 [00:25:55] Art Bell:  
 Yeah, I know.
@@ -236,7 +242,13 @@ Well, the area we were in was an area that was well known to have produced pheno
 How does it manifest?
 
 [00:41:38] Dale Kaczmarek:  
-I believe that particular section. There were an area not too far away from there where ghost lights had been seen. All like float around at night. These were iridescent type glowing objects that would be seen out there. This was near a Civil War section of this particular cemetery. Portion of it had literally washed away at one time because it was located on a hill, and they had to sort of reinforce that area. So there were a lot of bodies that had been washed away too. Oh boy! It was very cold. Very differential readings as far as temperature was concerned.
+I believe that particular section. There were an area not too far away from there where ghost lights had been seen. All like float around at night. These were iridescent type glowing objects that would be seen out there. This was near a Civil War section of this particular cemetery. Portion of it had literally washed away at one time because it was located on a hill, and they had to sort of reinforce that area. So there were a lot of bodies that had been washed away too.
+
+[00:42:08] Art Bell:  
+Oh boy!
+
+[00:42:09] Dale Kaczmarek:  
+It was very cold. Very differential readings as far as temperature was concerned.
 
 [00:42:14] Art Bell:  
 All right, Dale, hold tight. We will be right back. We're at the top of the hour. You've got a good rest, and I can use it too. This is Coast to Coast AM.

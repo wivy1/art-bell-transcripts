@@ -2110,7 +2110,13 @@ I've got to admit I haven't either.
 Not not once, and I've never heard a teacher ever utter anything that I would feel where they would trying to separate my child from me because Stewart, if that were the case, my kids would be homeschooled until for the rest of their life until they got through with the twelfth grade.
 
 [02:15:41] Art Bell:  
-On the other hand, my friend, I hate to tell you this, but there's a lot of parents who are pulling their kids out of school and homeschooling them for that exact reason. So you might want to look into it. Yeah, it's been a while since I've been in the school system, so
+On the other hand, my friend, I hate to tell you this, but there's a lot of parents who are pulling their kids out of school and homeschooling them for that exact reason. So you might want to look into it.
+
+[02:15:52] Stewart Best:  
+Yeah, there's-
+
+[02:15:52] Art Bell:  
+It's been a while since I've been in the school system, so
 
 [02:15:55] Stewart Best:  
 there there is something wrong with the public schools, and you have to remember that in order to bring in this new world order with this whole different paradigm set of values, you have to then slowly change the children's values, and you do it over a long period of time. However, some of these books have some really astounding quotes from some of the educators, and I'm not sure it's going on in all the schools or that all the teachers are involved in it. But overall, there is an alienation process that's developing. Almost every parent that I've talked to, the kids are getting rebellious. They don't want to obey parents. Now, there's part of that. Of course, it's just growing up.

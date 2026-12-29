@@ -950,10 +950,16 @@ You, the copy. The brain on my lab bench, plugged into the electronic eyes and m
 [01:19:41] Art Bell:  
 I'd spit a transistor at you.
 
-[01:19:43] Edward A. Dames:  
+[01:19:44] Edward A. Dames:  
 You-
 
-[01:19:44] Art Bell:  
+[01:19:45] Art Bell:  
+I'd do everything I could.
+
+[01:19:46] Edward A. Dames:  
+You would do that.
+
+[01:19:47] Art Bell:  
 I'd do everything I could to prevent you from terminating- Look.
 
 [01:19:49] Edward A. Dames:  
@@ -2159,7 +2165,13 @@ So do I.
 Quite often. My job is to be a watchman. That's all. And I think that we- in- we give ourselves more power than we really have.
 
 [02:58:16] Art Bell:  
-Than is justified. I hope you're right about that. I really do, because I would hate, at the end of the day, to say we brought it on ourselves. We mentally latched on to one possible future, and-
+Than is justified.
+
+[02:58:18] Edward A. Dames:  
+Mm-hmm.
+
+[02:58:19] Art Bell:  
+I hope you're right about that. I really do, because I would hate, at the end of the day, to say we brought it on ourselves. We mentally latched on to one possible future, and-
 
 [02:58:32] Edward A. Dames:  
 But we haven't defined it though. It's so complex that, one, we'd have to be able to dictate it. What are we talking about here? We're talking about a lot of disparate but powerful events.

@@ -77,10 +77,16 @@ Would have been about somewhere between eleven and eleven thirty, in the evening
 So somebody tried to murder you. I mean, at eleven thirty at night, Robert, dead, dead dark, no headlights, not stopping after the accident. Somebody tried to murder you. I don't see how else anybody could add that one up.
 
 [00:07:50] Robert Morning Sky:  
-I'd like to you know to say that it was I think because we haven't had a chance to talk about it, I think it had to do with the newest research I think it had to do with some papers that we sent to Europe. Yeah. I think I don't know. I want to just maybe describe it as a warning, as opposed to a deliberate attempt, I, you know, I'm very familiar. If I'm sure many many of your listeners are, when when there is a professional who is out there who is trying to do something, they seldom miss. I mean, they
+I'd like to you know to say that it was I think because we haven't had a chance to talk about it, I think it had to do with the newest research I think it had to do with some papers that we sent to Europe. Yeah. I think I don't know. I want to just maybe describe it as a warning, as opposed to a deliberate attempt, I, you know, I'm very familiar. If I'm sure many many of your listeners are, when when there is a professional who is out there who is trying to do something, they seldom miss. I mean, they just do it.
 
 [00:08:28] Art Bell:  
-Just do it. That's true. That's true. But you, that jump may have saved your life, and you really can't afford to take a chance that your assessment is right. That if they really wanted to kill you, they would have killed you. Obviously, you can't afford to take that chance. So, what? Let's take this in steps. What injuries did you suffer?
+That's true.
+
+[00:08:29] Robert Morning Sky:  
+So—
+
+[00:08:29] Art Bell:  
+That's true. But you, that jump may have saved your life, and you really can't afford to take a chance that your assessment is right. That if they really wanted to kill you, they would have killed you. Obviously, you can't afford to take that chance. So, what? Let's take this in steps. What injuries did you suffer?
 
 [00:08:50] Robert Morning Sky:  
 I suffered a cracked thumb, two cracked ribs, and a torn ligament in my right leg. It was my right leg that took, I believe, that took the brunt of the collision. Okay. And I tore ligament.
@@ -1559,10 +1565,10 @@ I believe you're absolutely correct. And again, that has played no small part in
 Sure.
 
 [02:04:09] Robert Morning Sky:  
-Yeah. So what we're going to do is is we're going to finish the books that we have begun. We're going to offer them to the public if the support from the public is there. And again, I marvel at the response that we have gotten this evening. I really do. So if they are willing to support and willing to, they
+Yeah. So what we're going to do is is we're going to finish the books that we have begun. We're going to offer them to the public if the support from the public is there. And again, I marvel at the response that we have gotten this evening. I really do. So if they are willing to support and willing to—
 
 [02:04:26] Art Bell:  
-Probably are. They they probably are going to. And what you're going to need to do is find a good publisher, one who will go for it.
+They probably are. They they probably are going to. And what you're going to need to do is find a good publisher, one who will go for it.
 
 [02:04:32] Robert Morning Sky:  
 Yeah.

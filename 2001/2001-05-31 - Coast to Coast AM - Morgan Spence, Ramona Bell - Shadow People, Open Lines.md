@@ -1154,10 +1154,10 @@ Well, I know, but he wanted to take a shot, and he did. So he said.
 Well, sure. Let's blame everything on women. Women have been blamed for the origination of all sin. So why not, right?
 
 [01:31:41] Art Bell:  
-Well, you were the one who held out the apple there.
+Well, you were the one who held out the apple there. You know, "Take a bite of this."
 
-[01:31:44] Morgan Spence:  
-You know, take a bite of this. That's right. No one forced you to take the bite, did they?
+[01:31:45] Morgan Spence:  
+That's right. And no one forced you to take the bite, did they?
 
 [01:31:51] Art Bell:  
 No. Well, no, not exactly. Anyway, I'm not sure we want to go down this road.

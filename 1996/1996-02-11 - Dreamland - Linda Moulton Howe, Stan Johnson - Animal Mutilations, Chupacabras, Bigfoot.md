@@ -2046,7 +2046,7 @@ No, no, no, no. He didn't say he was with the CIA, and that is not what got blee
 Oh, okay.
 
 [01:27:22] Art Bell:  
-What got- what got bleeped, I left the CIA. You heard me talking to him about that.
+What got- what got bleeped, I let the CIA... You heard me talking to him about that.
 
 [01:27:27] Caller 18:  
 Yeah.

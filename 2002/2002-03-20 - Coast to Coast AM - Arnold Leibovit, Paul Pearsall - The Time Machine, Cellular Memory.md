@@ -2177,10 +2177,10 @@ Cloning has been a reality for decades, also nearly a century since almost the t
 We can do that pretty quick. But we are getting close, as you pointed out.
 
 [02:36:34] Paul Pearsall:  
-Absolutely, we are getting
+Absolutely, we are getting close.
 
 [02:36:35] Art Bell:  
-Close to cloning cloning of individual organs.
+To cloning, cloning of individual organs.
 
 [02:36:38] Paul Pearsall:  
 Right, and I don't, I really don't. That's outside of my area of expertise. I don't know, but it does raise several other issues, doesn't it? In terms of what we're talking about tonight.

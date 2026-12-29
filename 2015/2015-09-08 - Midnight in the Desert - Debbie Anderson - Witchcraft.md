@@ -644,7 +644,13 @@ I don't think so. I think we are a really
 Sweet bunch.
 
 [00:43:50] Debbie Anderson:  
-A sweet bunch. Gosh, not not with some of the witches I know. We are a goddess loving, earth loving, spiritual people who love our mother and
+A sweet bunch. Gosh, not not with some of the witches I know. We are a goddess loving, earth loving,
+
+[00:43:59] Art Bell:  
+Mm-hmm.
+
+[00:44:01] Debbie Anderson:  
+spiritual people who love our mother and
 
 [00:44:06] Art Bell:  
 Who love your mother.

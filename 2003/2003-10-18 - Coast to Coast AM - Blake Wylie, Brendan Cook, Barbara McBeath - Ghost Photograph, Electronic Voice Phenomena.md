@@ -71,10 +71,10 @@ I guess that's the right way to put it. At any rate, continue, please, Blake.
 Yes. Well, she says that they walk out of the woods, walk around in their backyard for a few minutes. They can stand there, as this one apparently is doing, and then eventually just walk back into the woods and disappear. Behind her house, there are a couple of houses across a field behind her house, and there's just basically woods back there.
 
 [00:19:13] Art Bell:  
-She had seen so many. I understand that she threatened to take try to do exactly what's been done here to take photographs. Right.
+She had seen so many. I understand that she threatened to take pho- try to do exactly what's been done here to take photographs, correct?
 
 [00:19:20] Blake Wylie:  
-Exactly.
+Right. Exactly.
 
 [00:19:21] Art Bell:  
 So, did she? Was she the one who took this?
@@ -101,10 +101,10 @@ Oh well, anything's possible.
 That's true. Yes, yes, exactly.
 
 [00:19:50] Art Bell:  
-But family-
+But in- in-
 
-[00:19:51] Blake Wylie:  
-In the family.
+[00:19:50] Blake Wylie:  
+Family in the- the family-
 
 [00:19:51] Art Bell:  
 I'm sorry. Go ahead.

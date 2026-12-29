@@ -344,7 +344,13 @@ Oh, there's times I've seen Christmas displays up right after school starts.
 Well, you're right.
 
 [00:55:09] Caller 2 (Deborah):  
-They say the Midwest is behind the times. No way, we lead them all.
+They say the Midwest is behind the times. No way.
+
+[00:55:12] Art Bell:  
+Yeah.
+
+[00:55:12] Caller 2 (Deborah):  
+We lead them all.
 
 [00:55:14] Art Bell:  
 I hear you. Thank you.
@@ -674,10 +680,16 @@ Well, don't tell me about that. Tell me how you got here. I don't have much time
 Well, I got transferred from the machine back to 1556, and I just lived my life. I've been living like this from 1556 till now.
 
 [01:03:03] Art Bell:  
-Oh, oh, oh! I'm sorry, I didn't get it right away. Yeah. So, in other words, you already must be. What do you figure your actual age to be then?
+Oh, oh, oh! I'm sorry, I didn't get it right away.
+
+[01:03:08] Caller 3 (Chuck):  
+Yeah.
+
+[01:03:08] Art Bell:  
+So, in other words, you already must be. What do you figure your actual age to be then?
 
 [01:03:17] Caller 3 (Chuck):  
-That I've got to be 400 some years old.
+Well, I've got to be 400 some years old.
 
 [01:03:20] Art Bell:  
 Oh, you really sound fit for 400 plus.
@@ -1652,7 +1664,13 @@ Well, I don't think so, no, because you know I was in- I at first appeared in a 
 You're right. Do you tell a lot of people about this?
 
 [01:41:58] Caller 9:  
-No, this no nobody will listen to me, but that's okay. These are dreams. These are night dreams. But my visions are what I worry about. They've all come true. Oh. And the one that hasn't come true yet. You want to hear about that?
+No, this no nobody will listen to me, but that's okay. These are dreams. These are night dreams. But my visions are what I worry about. They've all come true.
+
+[01:42:05] Art Bell:  
+Uh-oh.
+
+[01:42:05] Caller 9:  
+And the one that hasn't come true yet. You want to hear about that?
 
 [01:42:09] Art Bell:  
 Possibly.
@@ -3434,7 +3452,13 @@ I am not kidding.
 Well, that's a long time to be dialing.
 
 [02:44:03] Caller 23:  
-Oh, you for real? Good thing I got a phone this year with speed dial. I think that's the only thing that gave me the edge. Okay, a couple of things real fast, and I'll end it with a time travel thing.
+Oh, you for real? Good thing I got a phone this year with speed dial.
+
+[02:44:06] Art Bell:  
+Uh-huh.
+
+[02:44:06] Caller 23:  
+I think that's the only thing that gave me the edge. Okay, a couple of things real fast, and I'll end it with a time travel thing.
 
 [02:44:13] Art Bell:  
 Yes.

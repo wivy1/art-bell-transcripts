@@ -741,10 +741,10 @@ You know so
 Yes, without question. And I thought the person who sent the fax was right on. When we destroy munitions here, we do it incredibly gently. We remove it and we put it in an environment. We monitor everything. We be sure it is destroyed properly.
 
 [01:31:50] Caller 6 (Dave):  
-There,
+Mm-hmm.
 
 [01:31:50] Art Bell:  
-They just blew the hell out of it.
+There, they just blew the hell out of it.
 
 [01:31:53] Caller 6 (Dave):  
 Yeah,

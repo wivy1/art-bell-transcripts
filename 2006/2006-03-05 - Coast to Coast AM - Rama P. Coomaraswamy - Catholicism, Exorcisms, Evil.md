@@ -1015,6 +1015,9 @@ Well, I've heard stories that, for example, at one time reincarnation was embrac
 [01:02:23] Rama P. Coomaraswamy:  
 Well, I certainly think that reincarnation is not a Catholic belief, even though I'm told that at certain polls that as many as a third of Catholics believe in it. Actually, reincarnation is strictly speaking not even a Hindu belief, though there are many people in India who do believe in reincarnation.
 
+[01:02:49] Art Bell:  
+Mm-hmm.
+
 [01:02:50] Rama P. Coomaraswamy:  
 In fact, also I would add that there's nothing in the Quran about reincarnation, So I think that even the word was hardly in use in the English language 300 years ago.
 

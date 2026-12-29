@@ -1664,13 +1664,13 @@ Well, there are several things. One is they said the scientists there maintain t
 You're welcome to do it. So your contention is the heat increase comes before the CO2 increase.
 
 [02:26:52] Caller 27 (Sam):  
-Yes,
+Yes.
 
 [02:26:53] Art Bell:  
-Professor. That's
+Uh-huh. Professor—
 
-[02:26:55] Caller 27 (Sam):  
-What the sign.
+[02:26:54] Caller 27 (Sam):  
+That's what, that's what the scien—
 
 [02:26:57] Art Bell:  
 I'm sorry, Professor.

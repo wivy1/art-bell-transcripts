@@ -1109,13 +1109,13 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 My guest is Scott Stevens. He's a television weatherman for KPVI-TV in Eastern Idaho, and I must say he's stepping out on a limb. There's no question about that. For a television weatherman to come on the air nationally on national radio and say, "Ladies and gentlemen, our weather is being manipulated," no matter whether it would be by us or someone else, believe me, you're walking out on a limb. On the other hand, I have this feeling that a lot of you out there agree with him. So if you'll stay right where you are, there's much more to come. You're listening to Coast to Coast AM in the night. You know, Scott, there's always a danger in speaking out. I guess you realize that, don't you?
 
 [01:30:45] Scott Stevens:  
-Well, there, I suppose there is.
+Well, there, I suppose there is. I suppose.
 
 [01:30:47] Art Bell:  
-I suppose. Yeah, there is. No, there is. Especially on something like this.
+Yeah, there is. No, there is. Especially on something like this. I mean
 
 [01:30:54] Scott Stevens:  
-I mean, you know what's encouraging, Art, is that people are the ones emailing their local weathermen. They're the ones trying to get us to pay attention, and they're not. They're not, and that has to change. They need to realize it. Okay, something isn't amiss, or something is amiss. I'm not as accurate as I'd like to be. Storms are not behaving. We're getting additional lift, or we're getting three tornadoes out of one storm. That we're having, you know, extra strong this, or too many those, or the drought is not right, or you know, clouds are moving the wrong direction. The wind field is not matching with cloud movement. There are so many things that are signs that are red flags.
+You know what's encouraging, Art, is that people are the ones emailing their local weathermen. They're the ones trying to get us to pay attention, and they're not. They're not, and that has to change. They need to realize it. Okay, something isn't amiss, or something is amiss. I'm not as accurate as I'd like to be. Storms are not behaving. We're getting additional lift, or we're getting three tornadoes out of one storm. That we're having, you know, extra strong this, or too many those, or the drought is not right, or you know, clouds are moving the wrong direction. The wind field is not matching with cloud movement. There are so many things that are signs that are red flags.
 
 [01:31:39] Art Bell:  
 Okay, let's talk about those a little bit.

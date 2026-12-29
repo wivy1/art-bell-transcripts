@@ -1211,10 +1211,16 @@ In other words, it is not a ballistic missile in the sense that you fire it and 
 No, it was an ICBM.
 
 [01:28:34] Art Bell:  
-So they acquired this ability before we did.
+So they-
+
+[01:28:35] Philip J. Corso:  
+Intercontinental.
+
+[01:28:36] Art Bell:  
+And they acquired this ability before we did?
 
 [01:28:39] Philip J. Corso:  
-Yeah, the capability of changing trajectory in space. In fact, we went to General Trudeau and he got alarmed too, because that was a very serious thing. And we went to work on, and we developed a countermeasure within a short time. It had a crash program.
+Yes, the capability of changing trajectory in space. In fact, we went to General Trudeau and he got alarmed too, because that was a very serious thing. And we went to work on, and we developed a countermeasure within a short time. It had a crash program.
 
 [01:28:57] Art Bell:  
 All right, now that you have come forward, Colonel, with this incredible information, surely there are others, other than General Trudeau who has now passed on, who could confirm what you are saying.

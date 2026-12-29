@@ -32,7 +32,13 @@ So you could see what I said. All right, then read my lips.
 Okay.
 
 [00:12:44] Art Bell:  
-You get that? I'm just messing with you. What's up?
+You get that?
+
+[00:12:45] Caller 1 (Larry):  
+Uh...
+
+[00:12:46] Art Bell:  
+I'm just messing with you. What's up?
 
 [00:12:48] Caller 1 (Larry):  
 Yeah, two questions. Did you get a 360-degree picture of Manila?
@@ -754,10 +760,10 @@ Hold it right there, Lynne. We have to pause here at the clock. I'm Art Bell.
 Get ready, folks, because here it comes. Intention. Now, what we're talking about here may not be all that new. It may be something that those of faith, those of religious persuasion, have always known. They know prayer works. I think we all know. Well, not all of us, but I think most people know that prayer works. Now, I've got a very sensitive question for Lynne McTaggart when we come back, and that is, what do the studies-and that's what she's looked at-say about religiously based prayer for a person's well-being or health or what, whatever you might pray for, versus raw, non-religious intention, raw, focused, non-religious intention. We will ask in a moment. Those of faith out there will say, "Duh! Of course it works." Where have you been, Art? So, Lynne, is there a measurable difference between people who pray in the name of God or Jesus for a person's health and well-being versus those who use raw intent?
 
 [01:20:26] Lynne McTaggart:  
-No, to be honest, and this is not to denigrate religion or to try to say that that you know one works better than the other, or to say that there is no such thing as religion. But certainly, from a scientific point of view, the studies show that you know any kind of intention can work just as well as another, and many times what Intenders of all sorts say, and they all said some common things. One aspect of it was a kind of a sense of surrender. You know, I always thought that intention was this kind of real effort. You know, that this real focused thought, like you know, when I'm watching my girls play in a sports competition or something like that, I'm sitting there and I'm a real noisy mom, and I'm you know I'm going, you know, I'm right in there catching the ball with them. Sure,
+No, to be honest, and this is not to denigrate religion or to try to say that that you know one works better than the other, or to say that there is no such thing as religion. But certainly, from a scientific point of view, the studies show that you know any kind of intention can work just as well as another, and many times what Intenders of all sorts say, and they all said some common things. One aspect of it was a kind of a sense of surrender. You know, I always thought that intention was this kind of real effort. You know, that this real focused thought, like you know, when I'm watching my girls play in a sports competition or something like that, I'm sitting there and I'm a real noisy mom, and I'm you know I'm going, you know, I'm right in there catching the ball with them.
 
-[01:21:29] Art Bell:  
-Sure.
+[01:21:28] Art Bell:  
+Sure. Sure, sure.
 
 [01:21:29] Lynne McTaggart:  
 But they all describe something very different. They describe a kind of a surrender. You put your intention out there, and then you surrender to a greater force. Now that greater force could be the field. It could be Jesus. It could be whatever you think. It could be one one of a number of beliefs. But the point is, there is whatever you want to call it. It's a greater sort of energy force, and so that's why I'm saying it's more or less the same. But certainly, the studies of you know of qigong masters, of Buddhist monks, of prayer, of certain prayer, all seem to have a similar effect.
@@ -952,7 +958,13 @@ So that'd be interesting to try one of the things like that because we can actua
 Suppose, let's suppose for a second, Lynne, that you find all of this is real, which is my expectation that you will, that you'll verify everything you try. Then what?
 
 [01:51:02] Lynne McTaggart:  
-Then we start figuring out. Okay, how do we use this? Because this is powerful. As I say, there are also there's plenty of evidence about negative intention. Some interesting evidence about whether or not to block it. So we have to ask, how do you use this as a force for good? This is why we're trying to do careful philanthropic targets. But let's say we find that with our little mini Gaia that it works. Then okay. Then maybe the next stage is to try a little place. But again, you've got to carefully control this. We could unleash a bomb here, you know. So we have to be very careful about this. But I think our intention here is really to learn, all of us to learn, and then to say, okay, you know, how do we use this in our lives? If this is our new paradigm, if we realize that we are all connected and that we all have an effect all the time on each other, how can we have the best effect? How do we bring this into our lives? How do we? We have to suddenly start thinking. Well, actually, everything I'm thinking is affecting everybody around me. You know, imagine the thoughts swimming through your heads about your kids. You know, he's such a slob, or he's you know, pathetic at math. That becomes that kid's intention. You know, that becomes that child.
+Then we start figuring out. Okay, how do we use this? Because this is powerful. As I say, there are also there's plenty of evidence about negative intention. Some interesting evidence about whether or not to block it. So we have to ask, how do you use this as a force for good? This is why we're trying to do careful philanthropic targets. But let's say we find that with our little mini Gaia that it works. Then okay. Then maybe the next stage is to try a little place. But again, you've got to carefully control this. We could unleash a bomb here, you know. So we have to be very careful about this. But I think our intention here is really to learn, all of us to learn, and then to say, okay, you know, how do we use this in our lives? If this is our new paradigm, if we realize that we are all connected and that we all have an effect all the time on each other, how can we have the best effect? How do we bring this into our lives? How do we? We have to suddenly start thinking. Well, actually, everything I'm thinking is affecting everybody around me. You know, imagine the thoughts swimming through your heads about your kids. You know, he's such a slob, or he's you know, pathetic at math.
+
+[01:52:21] Art Bell:  
+Yes.
+
+[01:52:21] Lynne McTaggart:  
+That becomes that kid's intention. You know, that becomes that child.
 
 [01:52:25] Art Bell:  
 That's what I'm beginning to believe. Yes.

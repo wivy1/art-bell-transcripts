@@ -598,7 +598,13 @@ Hi.
 Hi.
 
 [00:39:29] Caller 7 (Kim):  
-It's Kim. Winnipeg.
+It's Kim.
+
+[00:39:31] Art Bell:  
+Kim?
+
+[00:39:31] Caller 7 (Kim):  
+Winnipeg.
 
 [00:39:32] Art Bell:  
 Winnipeg. Yes.
@@ -3100,7 +3106,7 @@ All right. You take care.
 Thank you. You too.
 
 [02:25:14] Art Bell:  
-With stories like this, you've got to take care, don't you? All right, we're not done yet. There's more to go. You'll just keep it right where you've got it. In the middle of the night, I'm Art Bell, and this is Coast to Coast and well beyond AM. If you can handle it,
+Mm-hmm. With stories like this, you've got to take care, don't you? All right, we're not done yet. There's more to go. You'll just keep it right where you've got it. In the middle of the night, I'm Art Bell, and this is Coast to Coast and well beyond AM. If you can handle it,
 
 [02:27:33] Art Bell:  
 Good morning, everybody. This is Coast to Coast AM in the nighttime. We go again. First-time caller line, which is actually the tonight the entity attack line. You are on the air.
@@ -3175,10 +3181,16 @@ Yes, the one where he described it as gliding.
 Yes.
 
 [02:30:10] Art Bell:  
-Yes.
+Yes, uh-huh.
 
 [02:30:10] Caller 29 (Connie):  
-Yes. Just floating by. I had that experience, and I am just like freaking out right now because this is like so scary. It was that back in the '70s, right after the Exorcist movie came out. Right. I'll try to make this as brief as possible because I know this won't. You know, it you have to be quick, but this is the honest guy's truth. I lived in a old house that was made into apartments in downtown Gary, Indiana, and we had my whole family kind of took over the apartment because whoever owned it, they abandoned it, but they had remodeled it. It was the strangest thing, and it was broken down into like four apartments: one in the front, one in the back, one in the middle, and in an attic. And my sister moved in the back. Me and my mother lived in the middle, and in the front, a friend of ours that was practicing witchcraft moved down into the front.
+Yes. Just floating by. I had that experience, and I am just like freaking out right now because this is like so scary. It was that back in the '70s, right after the Exorcist movie came out.
+
+[02:30:22] Art Bell:  
+Right.
+
+[02:30:22] Caller 29 (Connie):  
+And I'll try to make this as brief as possible because I know this won't. You know, it you have to be quick, but this is the honest God's truth. I lived in a old house that was made into apartments in downtown Gary, Indiana, and we had my whole family kind of took over the apartment because whoever owned it, they abandoned it, but they had remodeled it. It was the strangest thing, and it was broken down into like four apartments: one in the front, one in the back, one in the middle, and in an attic. And my sister moved in the back. Me and my mother lived in the middle, and in the front, a friend of ours that was practicing witchcraft moved down into the front.
 
 [02:31:02] Art Bell:  
 Ah.

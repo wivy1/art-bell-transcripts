@@ -485,7 +485,13 @@ Oh,
 Over the next seven, six, seven sessions.
 
 [00:18:33] Art Bell:  
-Interesting. Yes. Interesting.
+Interesting.
+
+[00:18:34] Vance Davis:  
+Yes.
+
+[00:18:35] Art Bell:  
+Interesting.
 
 [00:18:35] Vance Davis:  
 It was very interesting.

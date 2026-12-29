@@ -652,10 +652,10 @@ Yes.
 More recently.
 
 [00:56:14] Art Bell:  
-Yes, and I have to have him on and hear it. But what he did say shocked the hell out of me. I mean, come on! Absolutely,
+Yes, and I have to have him on and hear it. But what he did say shocked the hell out of me. I mean, come on!
 
-[00:56:21] Caller 6 (Stephen):  
-Absolutely.
+[00:56:20] Caller 6 (Stephen):  
+Absolutely. Absolutely. Absolutely.
 
 [00:56:21] Art Bell:  
 He is in essence telling us, "Look, SETI got a real signal. They kept it secret." That's no minor matter.
@@ -2060,10 +2060,10 @@ Hey, what a great show! Who needs a guest when you got all these callers?
 Well, there is that.
 
 [02:07:25] Caller 25 (Cam):  
-I just put Skype on my phone tonight, and this is the first time I'm trying it. So
+I just put Skype on my phone tonight, and this is the first time I'm trying it. I'm getting a little echo.
 
 [02:07:28] Art Bell:  
-You see how well it. Oh, an echo? Really?
+So you see, you see how well it- Oh, an echo? Really?
 
 [02:07:32] Caller 25 (Cam):  
 Let's see. Let me turn down the volume.

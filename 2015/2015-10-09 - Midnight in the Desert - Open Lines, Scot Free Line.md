@@ -1259,16 +1259,22 @@ Yes.
 And he says, "All right, well, you're good to go." And it's the first time I see that bottle cap of hash oil stuck on his cufflink.
 
 [01:15:06] Art Bell:  
-Oh God!
+Oh God! Really?
 
-[01:15:08] Caller 17:  
-Really? I'm not kidding you.
+[01:15:09] Caller 17:  
+I'm not kidding you.
 
 [01:15:11] Art Bell:  
 Oh man! All right, I'll bite. What next? What happened?
 
 [01:15:20] Caller 17:  
-What happened? He drove off. I drove off. He drove off. I dropped the other guys home, but I went home to my wife.
+Huh?
+
+[01:15:20] Art Bell:  
+What happened?
+
+[01:15:21] Caller 17:  
+He drove off. I drove off. He drove off. I dropped the other guys home, but I went home to my wife.
 
 [01:15:29] Art Bell:  
 Yeah, and probably just had a few Hail Marys. So he.

@@ -1801,10 +1801,10 @@ Answer that. That I can't give you an answer to. I can't figure it out myself. I
 Yeah.
 
 [01:53:06] Caller 25 (Jean):  
-But I think too that you and I, both being relatively conservative and believing in right and wrong, and like to see Mr. Clinton leave. Just aren't well. There's more of my type and your type that listen to your program and call in. I think. Of course, that doesn't answer the question as far as the statistics on
+But I think too that you and I, both being relatively conservative and believing in right and wrong, and like to see Mr. Clinton leave. Just aren't well. There's more of my type and your type that listen to your program and call in. I think. Of course, that doesn't answer the question as far as the statistics on the poll that was taken.
 
-[01:53:35] Art Bell:  
-The poll it was taking. Yes, sir. Look, I'm going to have to be honest with you and everybody else. I don't even know what I do. Okay. Let me think about this a little bit. 
+[01:53:34] Art Bell:  
+Look, I've got- Yes, sir. Look, I'm going to have to be honest with you and everybody else. I don't even know what I do. Okay. Let me think about this a little bit. 
 
 I have kept change. I remember somebody once giving me a twenty. Now, I don't think that I realized it until I had driven away. However, that doesn't change anything. I think I've done it, and the reason I was able to come up with the rationalization is because that's exactly how I rationalized it. I remember. I said to myself, "Well, this just is a cosmic evening," and I kept the money. And so I'm sure later that day, somebody toting up a till somewhere was short. Probably had to make it up. But I kept it. Dishonest? Yeah, technically it is. It is. But I did that once. I remember doing that, and I believe that probably seven out of ten Americans would do it too. They might not say that, but I bet I bet it's true. 
 

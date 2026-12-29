@@ -65,7 +65,7 @@ That's how it begins.
 And but instead, I chose to go in a different direction. I said, "No, I don't want to get into that. I think there's things that are going to be more fun for me." And of course, I eventually ended up publishing a ham radio magazine. Now, what can be more fun than that? Good heavens! I don't feel like I've worked for years.
 
 [00:06:08] Art Bell:  
-The expeditions could be more fun. I mean, packing up and going out into the middle of Christmas Island or someplace like that.
+DXpeditions could be more fun. I mean, packing up and going out into the middle of Christmas Island or someplace like that.
 
 [00:06:15] Wayne Green:  
 Right. Well, I've done that. I started back in 1958 with my first trip to Navassa, which is a tiny American-owned island down in the Caribbean between Haiti and Jamaica, and it's a fascinating island. It's about 1 by 3 miles. It has no beaches. It has cliffs all the way around, 100-foot cliffs, and you have to climb up a steel rope ladder to get on the island. And of course, six of us hams chartered a boat out of Nassau and sailed down there. And then along the way, we ran into a storm, a very heavy storm, and we almost got killed a couple of times. Which talk about adventure! But eventually, we got to the island, and then operated as a ham, and we operated our ham rigs there. And of course, we dropped some of the stuff into the water as we were loading it onto the island. And I brought along my scuba gear, so I had to go down and salvage all of the parts from about 100 feet down. And so, anyway, that was adventure.
@@ -1252,7 +1252,19 @@ And I thought, you know, I'm going to give this a shot. What the hell? Who knows
 Stop putting poison in your body.
 
 [01:14:57] Art Bell:  
-You had to drink. Wow. Billions of glasses of water every day. Right. You had to be on a certain diet and eliminate all kinds of things from your diet. You had to do, and I, you know, I sat there thinking, by God, forget the bioelectrifier. If you were to do all these things, you're going to be healthy as a horse.
+You had to drink-
+
+[01:14:58] Wayne Green:  
+Wow.
+
+[01:14:59] Art Bell:  
+Zillions of glasses of water every day.
+
+[01:15:01] Wayne Green:  
+Right.
+
+[01:15:01] Art Bell:  
+You had to be on a certain diet and eliminate all kinds of things from your diet. You had to do, and I, you know, I sat there thinking, by God, forget the bioelectrifier. If you were to do all these things, you're going to be healthy as a horse.
 
 [01:15:19] Wayne Green:  
 Well, and there is a lot to that. A number of the books in my guide has to do with that, like the one on water, Your Body's Many Cries for Water.
@@ -1288,10 +1300,16 @@ She quit smoking at one eighteen.
 Right.
 
 [01:17:22] Art Bell:  
-One hundred and eighteen. Now, I'm not saying that cigarettes are good because we all know they're probably not. Sure. But I think that there is no clean, easy answer, and there's lots of people who smoke all their lives and die of something totally unrelated. And I-
+One hundred and eighteen. Now, I'm not saying that cigarettes are good because we all know they're probably not.
+
+[01:17:29] Wayne Green:  
+Sure.
+
+[01:17:29] Art Bell:  
+But I think that there is no clean, easy answer, and there's lots of people who smoke all their lives and die of something totally unrelated. And I-
 
 [01:17:38] Wayne Green:  
-Over by a truck.
+Run over by a truck.
 
 [01:17:38] Art Bell:  
 That's right, and I also suspect that a lot of you know what is it they say now? Almost 400,000 people die a year from smoking-related illness.
@@ -3389,7 +3407,19 @@ If it's a fact, if mercury is released from the filling into the body, now an am
 All right.
 
 [02:44:35] Caller 10:  
-And you've got to realize when a root canal is done, the nerve is taken out of the tooth. Correct. This is a molar, for example. Correct. Is taken out, and the holes in the tooth where it goes down with the root canals, where they went down to the base of the tooth itself, are very, very small. And when those are filled with normally mercury, and in the amalgam form, when they're filled and capped with the crown, the mercury inside the tooth is totally encased, except for the very small, let's call it a port at the bottom of the tooth. So when you've got to like actual decay of the tooth and the breaking of the filling or the actual the filling in the tooth over time, the release to the body is pretty slim that actually would take place because it's still encased in the enamel of the tooth. But an actual filling where it's open to eating and crunching and biting and what now where it breaks down, you know, when you go to the dentist and everybody hates to go to the dentist, I do myself included, and I have mercury fillings myself. The thing with that is you know they put the rubber dam in your mouth, and you know what I mean by the rubber dam?
+And you've got to realize when a root canal is done, the nerve is taken out of the tooth.
+
+[02:44:40] Art Bell:  
+Correct.
+
+[02:44:40] Caller 10:  
+This is a molar, for example.
+
+[02:44:42] Art Bell:  
+Correct.
+
+[02:44:42] Caller 10:  
+Is taken out, and the holes in the tooth where it goes down with the root canals, where they went down to the base of the tooth itself, are very, very small. And when those are filled with normally mercury, and in the amalgam form, when they're filled and capped with the crown, the mercury inside the tooth is totally encased, except for the very small, let's call it a port at the bottom of the tooth. So when you've got to like actual decay of the tooth and the breaking of the filling or the actual the filling in the tooth over time, the release to the body is pretty slim that actually would take place because it's still encased in the enamel of the tooth. But an actual filling where it's open to eating and crunching and biting and what now where it breaks down, you know, when you go to the dentist and everybody hates to go to the dentist, I do myself included, and I have mercury fillings myself. The thing with that is you know they put the rubber dam in your mouth, and you know what I mean by the rubber dam?
 
 [02:45:43] Art Bell:  
 Yeah.
@@ -3746,7 +3776,19 @@ Great.
 Australia. Something. East of the Rockies. You're on the air with Wayne Green. Hello.
 
 [03:03:30] Caller 12:  
-Yeah. Hi, Art. Hi. You made the comment a while ago. We know where the truth is. Yeah. I believe it's a sad, sad fact, but I believe the truth is in our doggone wallet. It's called money. Probably 85% of what you hear is dependent on whether there could be a buck made off the profit of it or not.
+Yeah. Hi, Art.
+
+[03:03:31] Art Bell:  
+Hi.
+
+[03:03:32] Caller 12:  
+You made the comment a while ago. We know where the truth is.
+
+[03:03:35] Art Bell:  
+Yeah.
+
+[03:03:36] Caller 12:  
+I believe it's a sad, sad fact, but I believe the truth is in our doggone wallet. It's called money. Probably 85% of what you hear is dependent on whether there could be a buck made off the profit of it or not.
 
 [03:03:50] Art Bell:  
 Yeah.

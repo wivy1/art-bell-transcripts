@@ -1056,7 +1056,7 @@ You know, correct me if I'm wrong, Art. You know, on that airplane, that that th
 Yes.
 
 [01:01:14] Caller 13 (Ron):  
-Okay. said that they got the black box and everything, and they had something like what 11 minutes of.
+Okay. They said that they got the black box and everything, and they had something like what 11 minutes of.
 
 [01:01:20] Art Bell:  
 A little over 11 minutes of, you know, the people in the press corps asked him, were all the parameters normal prior to that last little fraction of a second, and he was unable to answer at that point during the press conference. He had a fax saying only that they had that last little bit.
@@ -3791,10 +3791,10 @@ I find that very difficult to believe.
 There's a lot of surplus places that.
 
 [02:43:12] Art Bell:  
-I mean, you might get the tube part, the firing part. You
+I mean, you might get the tube part, the firing part, but-
 
-[02:43:17] Caller 42 (Brent):  
-Can. You can buy the tubes, and you can also buy the rockets.
+[02:43:16] Caller 42 (Brent):  
+You can. You can buy the tubes, and you can also buy the rockets.
 
 [02:43:20] Art Bell:  
 No, no, that's what I don't believe. I don't think you can buy the rockets surplus at all.
@@ -3863,13 +3863,13 @@ Yes, sir.
 Just calling to just relay my condolences and to the families of the victims of Flight 800. And it's something that people in Canada don't realize. You know, every time something goes wrong in the world, we call the United States to come to come to the rescue. But it seems like every little militant group or whatever wants to beat them up. You know what? I don't know. I'm just trying to put it into words. Where
 
 [02:46:11] Art Bell:  
-Well, pretty much what I think is true. I've said before is that no good deed goes unpunished. I hope
+Well, pretty much what I think is true. I've said before is that no good deed goes unpunished. And-
 
 [02:46:17] Caller 44 (James):  
-You're right,
+I hope you're right, Art.
 
 [02:46:18] Art Bell:  
-Erden. Well, no, you didn't quite catch it. When the U.S. does something good in a foreign country, like when we go, for example, marching into Bosnia and we try to hold these people apart from killing each other and committing genocide, you bet. We're ostensibly doing a good thing, but there is a possibility that one side or the other just took down one of our airliners because we're there. And when we leave, there is every probability that war will resume, and that's what I mean by no good deed goes unpunished. We do good things around the world, and we're hated for it.
+Well, no, I di- you didn't quite catch it. When the U.S. does something good in a foreign country, like when we go, for example, marching into Bosnia and we try to hold these people apart from killing each other and committing genocide, you bet. We're ostensibly doing a good thing, but there is a possibility that one side or the other just took down one of our airliners because we're there. And when we leave, there is every probability that war will resume, and that's what I mean by no good deed goes unpunished. We do good things around the world, and we're hated for it.
 
 [02:46:57] Caller 44 (James):  
 Yeah, well, we live close to the U.S. border here. We have no problems. You know, like the people. I don't know. I don't know where it comes from, but there's a lot of hatred there. And like I say, we're grateful to be your neighbors. Put it that way. So,
@@ -4151,7 +4151,7 @@ Yes, definitely.
 But it's not two wrongs. You tell me, you tell me, what if if a life is taken, then what is justice? I mean, we have justice for various crimes. Whether you go in and rob somebody and take their money, go into their house, take their possessions, steal their car, various crimes. But if the crime is taking a life, something irreplaceable, then what does justice demand in return for that?
 
 [02:58:24] Caller 47:  
-Well, what about, you know, restitution. giving back to the victim, giving back to
+Well, what about, you know, re- reconstitution, giving back to the victim, giving back to
 
 [02:58:32] Art Bell:  
 You can't give back to somebody who's dead.

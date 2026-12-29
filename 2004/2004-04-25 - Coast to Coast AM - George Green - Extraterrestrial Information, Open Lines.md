@@ -173,10 +173,10 @@ It's above?
 Because everything comes from the first dimension. The first dimension is a very intense frequency, which is black.
 
 [00:20:40] Art Bell:  
-So it's very. It's a very high frequency.
+So it's very. It's a very high frequency. Is that-
 
 [00:20:42] Caller 2 (Russ):  
-Is that very high frequency? Art. That's why we can't. We can't grab it.
+Very high frequency, Art. That's why we can't. We can't grab it.
 
 [00:20:47] Art Bell:  
 All right. Well, we're going to have to hold it right there. I'm afraid. So there you have it. The insights of one who has traveled beyond the galaxy and been given galactic size insights. Right, that'll be right in line with some of what we're going to be doing tonight. No question about that. George Green, who also has had contact with aliens, is coming up in the next hour. Meantime, it's all you. Wide open, unscreened, no net, open lines coming right up.
@@ -563,7 +563,19 @@ I understand that.
 See, Antichrists are you know well.
 
 [00:39:33] Caller 8 (Carl):  
-The whole world has been deceived, Art. The whole world. Yes. And we come to two extinction cycles that are going to converge in 2012.
+The whole world has been deceived, Art.
+
+[00:39:36] Art Bell:  
+Uh-huh.
+
+[00:39:36] Caller 8 (Carl):  
+The whole world.
+
+[00:39:37] Art Bell:  
+Yes.
+
+[00:39:38] Caller 8 (Carl):  
+And we come to two extinction cycles that are going to converge in 2012.
 
 [00:39:43] Art Bell:  
 Uh-huh.

@@ -1589,7 +1589,13 @@ Our online experiments.
 Doctor Edgar Mitchell founded the Institute of Noetic Sciences. Is that correct?
 
 [01:09:41] Marilyn Schlitz:  
-That's right. In 1973. You started the show talking about telescopes and the opportunity to explore outer space. That's right. The Institute of Noetic Sciences was really born out of that vision of exploration. It came when Edgar was the pilot who was responsible for the little shuttle that went between the Apollo capsule and the moon.
+That's right. In 1973. You started the show talking about telescopes and the opportunity to explore outer space.
+
+[01:09:50] Art Bell:  
+That's right.
+
+[01:09:50] Marilyn Schlitz:  
+And the Institute of Noetic Sciences was really born out of that vision of exploration. It came when Edgar was the pilot who was responsible for the little shuttle that went between the Apollo capsule and the moon.
 
 [01:10:05] Art Bell:  
 Yes.
@@ -2303,7 +2309,13 @@ No, not that well. That was pretty. Qualitatively, that was really exciting.
 Oh, yes.
 
 [02:00:19] Marilyn Schlitz:  
-We had another one in that experiment where the film clip was from *The Wiz*. You know, the parody of The Wizard of Oz. Yes. Has Diana Ross as the as Dorothy, and they're coming across the bridge, and the whole scene again is tinted yellow this time, and there's a hot air balloon panning across, and you see the wizard. Well, you've got the wizard in the background because that's Oz, and you've got the lion, the scarecrow, the Tin Man, and the dog with Dorothy. And this girl, she was also a drama student. She said she saw a hot air balloon right at the time when the hot air balloon was being watched from the other room, and she saw a black female nightclub performer, a dog, a lion, a wizard, and yellow. And then she saw it looked like a cityscape of New York. It was just phenomenal. And so when you're able to get that kind of what I enjoy really is trying to capture these things in a laboratory setting where we can really say with certainty that we had some genuine anomaly happen. And then what are the conditions that can facilitate these kinds of abilities, you know, for happening? So, is there something about the creative mind or the dramatic mind?
+We had another one in that experiment where the film clip was from *The Wiz*. You know, the parody of The Wizard of Oz.
+
+[02:00:29] Art Bell:  
+Yes.
+
+[02:00:29] Marilyn Schlitz:  
+It has Diana Ross as the as Dorothy, and they're coming across the bridge, and the whole scene again is tinted yellow this time, and there's a hot air balloon panning across, and you see the wizard. Well, you've got the wizard in the background because that's Oz, and you've got the lion, the scarecrow, the Tin Man, and the dog with Dorothy. And this girl, she was also a drama student. She said she saw a hot air balloon right at the time when the hot air balloon was being watched from the other room, and she saw a black female nightclub performer, a dog, a lion, a wizard, and yellow. And then she saw it looked like a cityscape of New York. It was just phenomenal. And so when you're able to get that kind of what I enjoy really is trying to capture these things in a laboratory setting where we can really say with certainty that we had some genuine anomaly happen. And then what are the conditions that can facilitate these kinds of abilities, you know, for happening? So, is there something about the creative mind or the dramatic mind?
 
 [02:01:41] Art Bell:  
 All right. Well, how about this one? If you can do that with a single individual, in essence, transmit to them an image, then what about the concept of introducing an idea or a concept into the collective consciousness?
@@ -2414,7 +2426,13 @@ Yeah, you know, you were right. Though it's really not my field. I don't know en
 I know that, but is the body capable?
 
 [02:09:13] Marilyn Schlitz:  
-Yes, I think that there are examples in terms of things like stigmata. Yes. There's a lot of indication that stigmata is a real phenomenon, and that would indicate again this way in which the mind body emotion matrix is very powerful.
+Yes, I think that there are examples in terms of things like stigmata.
+
+[02:09:18] Art Bell:  
+Yes.
+
+[02:09:18] Marilyn Schlitz:  
+There's a lot of indication that stigmata is a real phenomenon, and that would indicate again this way in which the mind body emotion matrix is very powerful.
 
 [02:09:29] Art Bell:  
 So that if the mind, whether or not it really physically occurred, thought it had been abducted, and there had been a bruise on a leg or something, it's entirely possible the person could wake up with a bruise on their leg.

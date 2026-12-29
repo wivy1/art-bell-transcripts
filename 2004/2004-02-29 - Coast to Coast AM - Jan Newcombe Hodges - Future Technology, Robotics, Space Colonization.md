@@ -995,7 +995,13 @@ You used carbon nanotubes.
 I'm working with those now, actually.
 
 [01:01:53] Art Bell:  
-You are. Yeah. I'm told that carbon nanotubes could actually be constructed in something called a space elevator, which would be literally an elevator from Earth into orbit.
+You are?
+
+[01:01:53] Jan Newcombe Hodges:  
+Yeah.
+
+[01:01:54] Art Bell:  
+I'm told that carbon nanotubes could actually be constructed in something called a space elevator, which would be literally an elevator from Earth into orbit.
 
 [01:02:08] Jan Newcombe Hodges:  
 Yeah, yeah. There's an application for it.
@@ -2122,10 +2128,10 @@ And tied into a central database that tracks the movement of this particular dol
 Well, I guess you know you you know that if the government, for example, wants this, and they have reason to believe it really exists, your patent isn't going to stop them.
 
 [01:57:35] Jan Newcombe Hodges:  
-No, but that's why I work with these people. To it can be controlled. It can be. And
+No, but that's why I work with these people. To... It can be controlled. It can be controlled.
 
-[01:57:45] Art Bell:  
-And you, you think that you control these people as opposed to the other way around?
+[01:57:44] Art Bell:  
+And, and you, you think that you control these people as opposed to the other way around?
 
 [01:57:49] Jan Newcombe Hodges:  
 No, no, no. But I know how the stuff goes together.

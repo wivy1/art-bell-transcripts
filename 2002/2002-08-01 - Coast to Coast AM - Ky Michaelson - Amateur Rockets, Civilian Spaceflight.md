@@ -2389,10 +2389,10 @@ Yes, Sir. When they left the railway crossing, all the gauges in my truck went d
 You got a diesel, right?
 
 [02:22:26] Caller 8:  
-Yes, sir. But the water was running, but all my gauges went dead, and then they came right back on. I got on the TV. Some people are saying weather balloons. Some people are saying lightning. I've never seen blue lightning, and I don't think a weather balloon would put out
+Yes, sir. But the water was running, but all my gauges went dead, and then they came right back on. I got on the TV. Some people are saying weather balloons. Some people are saying lightning. I've never seen blue lightning, and I don't think a weather balloon would put out that kind of a light.
 
-[02:22:38] Art Bell:  
-That kind of a light. All right, I appreciate the report. I don't know if it directly, in a way, it does. I mean, there are so many things out there like this trucker just told us about happening to him that I don't. You know, do you think? You know,
+[02:22:39] Art Bell:  
+All right, I appreciate the report. I don't know if it directly, in a way, it does. I mean, there are so many things out there like this trucker just told us about happening to him that I don't. You know, do you think? You know,
 
 [02:22:55] Ky Michaelson:  
 Art, what he just said just rang a bell. When I was about 20 years old, Denny, a friend of mine who I grew up, his wife told us exactly the same thing up in Minneapolis that a car actually went dead. So I just heard it twice now. So said that, they go, "Wow, this guy's not too far out there." I'll tell you that.

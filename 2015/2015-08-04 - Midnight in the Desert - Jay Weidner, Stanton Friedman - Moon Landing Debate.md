@@ -837,7 +837,13 @@ Yes, yes, yes. A main argument of those who believe we never went to the moon is
 Oh yeah.
 
 [01:36:47] Art Bell:  
-Oh yeah, as in, oh yeah, as in, you believe that, Jay?
+Oh yeah, as in-
+
+[01:36:48] Stanton Friedman:  
+I've heard that.
+
+[01:36:49] Art Bell:  
+Oh yeah, as in, you believe that, Jay?
 
 [01:36:52] Jay Weidner:  
 Well, I mean, I've looked at the LEM that's at the Smithsonian, and what they what the conspiracy theorists on that front are saying is that the with the backpack and the suit and everything they can't get through the small opening.

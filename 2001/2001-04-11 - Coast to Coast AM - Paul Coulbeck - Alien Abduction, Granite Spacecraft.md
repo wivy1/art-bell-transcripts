@@ -191,7 +191,13 @@ Well, you see, the East Coast-
 Did I dial the wrong number?
 
 [00:32:49] Art Bell:  
-No, no, no, no. The East Coast actually is east of the Rockies.
+No, no, no, no, no.
+
+[00:32:50] Caller 3:  
+Oh.
+
+[00:32:50] Art Bell:  
+The East Coast actually is east of the Rockies.
 
 [00:32:53] Caller 3:  
 Oh, I thought you said the Rockies, and I was-
@@ -725,7 +731,13 @@ Granite?
 Granite. Yes, evidently.
 
 [01:01:35] Art Bell:  
-Okay, hence the name. I see. Yes. The name of the book.
+Okay, hence the name. I see.
+
+[01:01:37] Paul Coulbeck:  
+Yes.
+
+[01:01:37] Art Bell:  
+The name of the book.
 
 [01:01:39] Paul Coulbeck:  
 Granite Starship.
@@ -752,10 +764,16 @@ Using the ionized-
 What happened? Did you hear a click or something?
 
 [01:02:25] Paul Coulbeck:  
-I heard a click.
+I heard a click, yeah.
 
 [01:02:26] Art Bell:  
-Don't worry about it. Dial tone is deadly. Everything else is bearable. So anyway, I'll only stop you long enough to say, you know the guy down in Florida who built that thing out of tons and tons of rock, granite. I think, as a matter of fact. Yeah, you didn't hear about the Coral Castle down in Florida?
+Don't worry about it. Dial tone is deadly. Everything else is bearable.
+
+[01:02:29] Paul Coulbeck:  
+Okay.
+
+[01:02:30] Art Bell:  
+So anyway, I'll only stop you long enough to say, you know the guy down in Florida who built that thing out of tons and tons of rock, granite. I think, as a matter of fact. Yeah, you didn't hear about the Coral Castle down in Florida?
 
 [01:02:46] Paul Coulbeck:  
 No, I didn't.
@@ -887,7 +905,13 @@ They followed an entirely different technological path.
 Yes, they call it amplification technology, and they call what we do expansion technology because we're always burning something or blowing something up. It's always expanding something.
 
 [01:10:37] Art Bell:  
-They have amplification technology versus our expansion technology. I understand. I guess as you just explained it, expansion technology. We, as we use things up, we blow things up. We do that. How does amplification technology differ? What's the difference?
+They have amplification technology versus our expansion technology.
+
+[01:10:42] Paul Coulbeck:  
+Mm-hmm.
+
+[01:10:43] Art Bell:  
+I understand, I guess as you just explained it, expansion technology. We, as we use things up, we blow things up. We do that. How does amplification technology differ? What's the difference?
 
 [01:10:57] Paul Coulbeck:  
 It's a self-feeding energy force that it. And they've somehow tapped into. Well, I've always heard that you know if you took any cubic centimeter of space in front of you, it holds an incredible amount of energy, and somehow they've tapped into that energy in space. The actual energy-
@@ -932,10 +956,22 @@ And the pyramids, and what... when things were really built and what they were r
 Yes. Well, in fact, those monuments approximate the kind of thing you saw, or not you? I'm sorry, but what Daniel Hammer saw in their craft, right? In a way, you talked about stone. You talked about granite.
 
 [01:12:50] Paul Coulbeck:  
-Yes.
+Yes. Yes.
 
 [01:12:51] Art Bell:  
-Yes. And when you go to the Sphinx and the pyramids and stone and granite, and what do we have? We have granite. All right.
+And when you go to the Sphinx and the pyramids and-
+
+[01:12:56] Paul Coulbeck:  
+Stone and granite.
+
+[01:12:57] Art Bell:  
+Stonehenge, and what do we have? We have granite.
+
+[01:13:00] Paul Coulbeck:  
+Well-
+
+[01:13:00] Art Bell:  
+All right.
 
 [01:13:00] Paul Coulbeck:  
 You can actually put an electrical measurement device on a piece of granite, go to the other side of it, strike it with a hammer, and it will give you an electrical reading.
@@ -986,7 +1022,13 @@ Yes.
 And does Daniel Hammer seem to you to be otherwise? You know, other than being a little cranky, and a typical Canadian, you guys are a little different up there. Does he otherwise seem to be a pretty straightforward guy?
 
 [01:15:58] Paul Coulbeck:  
-Oh yes, he does. Oh yeah, he's your typical French Canadian, straight-up, honest, you know, straightforward guy. He'll tell you, you know where you stand right now.
+Oh yes.
+
+[01:15:59] Art Bell:  
+He does.
+
+[01:15:59] Paul Coulbeck:  
+Oh yeah, he's your typical French Canadian, straight-up, honest, you know, straightforward guy. He'll tell you, you know where you stand right now.
 
 [01:16:07] Art Bell:  
 Yep, with him, huh?
@@ -1745,7 +1787,13 @@ And some real advances with HGH, huh?
 Yes. HGH magnetic energy, electronic. They're using magnetic energy to heal their body at the atomic level. They-
 
 [01:55:14] Art Bell:  
-Well, again, I'm not very surprised. Healing by magnetics? Yes, I believe in that. I absolutely believe in that.
+Well, again, I'm not very surprised. Healing by magnetics? Yes.
+
+[01:55:20] Paul Coulbeck:  
+Yeah.
+
+[01:55:20] Art Bell:  
+I believe in that. I absolutely believe in that.
 
 [01:55:22] Paul Coulbeck:  
 Yeah. So, and the other thing that I found was very interesting that they said, and I really don't get this. I don't quite understand exactly what they're talking about. But one of the things that they do is they retrieve their time.
@@ -2168,7 +2216,7 @@ Good morning.
 Good morning. Where are you?
 
 [02:16:18] Caller 6:  
-I in Ohio.
+In Ohio.
 
 [02:16:19] Art Bell:  
 Ohio. Okay.
@@ -3649,7 +3697,7 @@ Hello.
 [03:24:37] Caller 21:  
 Hello.
 
-[03:24:38] Art Bell:  
+[03:24:38] Paul Coulbeck:  
 Hi.
 
 [03:24:38] Caller 21:  

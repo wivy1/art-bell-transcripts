@@ -767,7 +767,7 @@ This mark is now undergoing final testing. The final testing will be completed i
 A vaccine.
 
 [00:44:51] Edward A. Dames:  
-It is an AIDS vaccine, but it will be defective.
+It is an AIDS vaccine, but it will be defective, Art, in some way.
 
 [00:44:59] Art Bell:  
 Oh, my!

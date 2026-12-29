@@ -1022,11 +1022,14 @@ Adair, do you imagine that consciousness could be a force that a directed consci
 [01:40:14] Adair Butchins:  
 I wouldn't think so. I mean, if you take two people that want something to occur, it's no more likely to occur than if one person wants it.
 
+[01:40:23] Art Bell:  
+Hmm.
+
 [01:40:23] Adair Butchins:  
 The same as you take ten.
 
 [01:40:25] Art Bell:  
-Well, all right. Here's something then for you to chew over. You are aware, no doubt, of the academic institution called Princeton, right?
+Mm-hmm. Well, all right. Here's something then for you to chew over. You are aware, no doubt, of the academic institution called Princeton, right?
 
 [01:40:35] Adair Butchins:  
 Yes.

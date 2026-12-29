@@ -274,8 +274,14 @@ The FBI, CIA,
 [00:10:56] Caller 1 (Thomas):  
 Did to you know the treatment from the guys in black and
 
-[00:10:59] Art Bell:  
-In black? Did he pass on what they had said or instructed? I mean, did they say like, hey, you're not going to be talking about this?
+[00:10:57] Art Bell:  
+And what did-
+
+[00:10:57] Caller 1 (Thomas):  
+In black.
+
+[00:10:58] Art Bell:  
+Did he pass on what they had said or instructed? I mean, did they say like, hey, you're not going to be talking about this?
 
 [00:11:06] Caller 1 (Thomas):  
 Give me, Art, but this story is all secondhand, and so I'm just trying to relate to you what I heard about what happened, the pilot apparently has taken another about a half a dozen more shots of the craft, and he has him in his possession.
@@ -457,11 +463,11 @@ I just wanted to
 [00:24:50] Art Bell:  
 In writing to be on the air.
 
-[00:24:52] Caller 2:  
-Okay. All right.
-
-[00:24:53] Art Bell:  
+[00:24:50] Caller 2:  
 Okay.
+
+[00:24:51] Art Bell:  
+All right. Okay, then.
 
 [00:24:53] Caller 2:  
 I just wanted to make sure that you realize that's absolutely legitimate, and I'll tell you why. I know.

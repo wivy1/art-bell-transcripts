@@ -970,10 +970,16 @@ Press says it is.
 Well, yeah, you know what the press does. The incidence of Alzheimer's is just skyrocketing, and many doctors know that they are just calling this CJD, Creutzfeldt-Jakob disease, Alzheimer's, Creutzfeldt-Jakob disease.
 
 [01:11:28] Art Bell:  
-So then you're suggesting fast onset Alzheimer's is misdiagnosed.
+So then you're suggesting fast onset Alzheimer's is
+
+[01:11:31] Lorraine Day:  
+Yes.
+
+[01:11:31] Art Bell:  
+misdiagnosed.
 
 [01:11:32] Lorraine Day:  
-Yes. Yes. In fact, I have a friend who just died in the last two years. She was healthy. She was healthy until one day she started having rapid dementia and stumbling around, and within a year she was dead. And they call that fast acting Alzheimer's. She was only in her 50s. I'm almost certain that she had mad cow disease.
+Yes. In fact, I have a friend who just died in the last two years. She was healthy. She was healthy until one day she started having rapid dementia and stumbling around, and within a year she was dead. And they call that fast acting Alzheimer's. She was only in her 50s. I'm almost certain that she had mad cow disease.
 
 [01:11:55] Art Bell:  
 Wouldn't they be able to do some sort of brain scan or an autopsy that would confirm that the brain erosion that you had talked about was present?
@@ -991,7 +997,13 @@ The USDA has never been in the habit of protecting the consumer; they protect th
 So there is no for a meat eater if you were in a place where mad cow was prevalent, there would be nothing you could do to that meat that would make it safe to eat.
 
 [01:13:41] Lorraine Day:  
-No, nothing. Nothing you can do because you cannot kill prion.
+No.
+
+[01:13:41] Art Bell:  
+Nothing. Literally nothing.
+
+[01:13:42] Lorraine Day:  
+Nothing you can do because you cannot kill a prion.
 
 [01:13:48] Art Bell:  
 Well, nature certainly is beginning to get the best of us, isn't it?
@@ -2511,7 +2523,7 @@ I have a question: Can the human form of mad cow be passed from mother to child 
 If I remember correctly, it can. Yes, it can. It can be transmitted.
 
 [02:41:04] Art Bell:  
-Boy, it's kind of a dim future, isn't it?
+Boy, it's kind of a dim future, isn't it, Doctor?
 
 [02:41:08] Lorraine Day:  
 Well, it is. It is a dim future because, again, you see these things have been going on, and look how people don't want to even hear them now. People don't want to hear them because they want to continue living and eating as they've been doing, and yet we are wrecking our bodies and wrecking the earth.

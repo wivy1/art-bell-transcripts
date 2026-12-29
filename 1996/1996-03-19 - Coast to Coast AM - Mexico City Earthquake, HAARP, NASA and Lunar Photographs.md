@@ -424,7 +424,13 @@ How old was she in that? Do you know? Oh,
 I purchased the picture in what '72 or '73. So she had to have been in her mid to late twenties at the time.
 
 [00:45:00] Art Bell:  
-Looks good though, huh? Oh, right, right up there with Shannon.
+Mm-hmm.
+
+[00:45:01] Caller 8 (Tim):  
+Looks good though, huh?
+
+[00:45:02] Art Bell:  
+Oh, right, right up there with Shannon.
 
 [00:45:06] Caller 8 (Tim):  
 Great. Anyway, I wanted to also comment on the Richard Hoagland deal.
@@ -1788,7 +1794,13 @@ Well, I agree with that. I don't necessarily agree that that's the way it should
 Exactly right. It's not necessarily the way it ought to be, but it is in fact the way it is.
 
 [01:49:33] Caller 28 (Travis):  
-Okay. Okay. Thanks, Art.
+Okay.
+
+[01:49:34] Art Bell:  
+Okay?
+
+[01:49:34] Caller 28 (Travis):  
+All right, thanks, Art.
 
 [01:49:35] Art Bell:  
 Thank you very much. And I'm not saying. Look, I have no way of knowing about the structures on the moon. I've heard everything from glass structures that Richard talks about and says he has photos of, to old abandoned earth-moving equipment on the moon, that sort of thing. The tetrahedral physics that would seem to prove the structures on Mars are indeed not natural occurrences at all. Dare I say, man-made? At least some sort of intelligence created them. So all of this would challenge everything we know, and it's not accepted easily. It's like back in the days of the flat Earth. Look, there were careers, there were textbooks, there were the teaching was that the Earth was flat, and anybody would say otherwise was absolutely ridiculed. So that that is history. First-time caller line, you're on the air. Hi.

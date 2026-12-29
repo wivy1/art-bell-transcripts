@@ -508,16 +508,16 @@ You know, to be honest, I really was quite a skeptic when I first heard about it
 Were you?
 
 [00:48:54] Brendan Cook:  
-In fact, I almost didn't believe it. I thought it was quite insane to be going into a cemetery in the middle of the night, trying to record mysterious voices, and somehow they would magically appear on your tape and interact
+In fact, I almost didn't believe it. I thought it was quite insane to be going into a cemetery in the middle of the night, trying to record mysterious voices, and somehow they would magically appear on your tape and interact with you.
 
 [00:49:08] Art Bell:  
-With you. Do you now completely reject that?
+Do you now completely reject that?
 
 [00:49:10] Brendan Cook:  
-Oh, absolutely. In fact, it was
+Oh, absolutely.
 
-[00:49:12] Art Bell:  
-Insane.
+[00:49:11] Art Bell:  
+The fact that it's insane?
 
 [00:49:13] Brendan Cook:  
 I mean, with the amount of voices that the GIS has recorded, I mean, I don't see how I could not believe it.

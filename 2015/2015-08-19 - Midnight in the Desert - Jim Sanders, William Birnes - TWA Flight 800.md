@@ -665,19 +665,31 @@ Yes.
 Somebody in Vegas asks, has any mainstream media shown the video with the contrail going up from the ground to the flight, and if not, why not? From where does the pressure come that prevents a network news show from showing the video that we've got up there right now?
 
 [00:53:01] Jim Sanders:  
-Well, tonight is the first time it's ever been shown publicly. I just got it in April, and you know, trying to line up your ducks. The one thing you have to understand, if you just willy-nilly piecemeal throw stuff out there, nothing is going to happen. So we're trying to get lined up the book, the documentary, start getting it out on radio and get it out on TV. So it's
+Well, tonight is the first time it's ever been shown publicly. I just got it in April, and you know, trying to line up your ducks. The one thing you have to understand, if you just willy-nilly piecemeal throw stuff out there, nothing is going to happen. So we're trying to get lined up the book, the documentary, start getting it out on radio and get it out on TV.
 
-[00:53:26] Art Bell:  
-Breaking right here,
+[00:53:25] Art Bell:  
+So it's breaking right here.
 
 [00:53:27] Jim Sanders:  
-Right here, right. Yes, it is. First time,
+Right here, right.
+
+[00:53:28] William Birnes:  
+Yes, it is.
+
+[00:53:28] Jim Sanders:  
+First time.
 
 [00:53:29] William Birnes:  
 Absolutely.
 
 [00:53:31] Art Bell:  
-Oh my God! Well, that'll probably that'll end us all up in court, probably. So I'm going to go back and watch this again. But it seems to me there's no question. I do want to ask you a few questions about the video, if I can. Sure. For example, there is this breakup. I mean, it's within the video. I can't. I can't put my finger what kind of breakup I'm seeing? Can you?
+Oh my God! Well, that'll probably that'll end us all up in court, probably. So I'm going to go back and watch this again. But it seems to me there's no question. I do want to ask you a few questions about the video, if I can.
+
+[00:53:50] Jim Sanders:  
+Sure.
+
+[00:53:50] Art Bell:  
+For example, there is this breakup. I mean, it's within the video. I can't. I can't put my finger on what kind of breakup I'm seeing. Can you?
 
 [00:54:05] Jim Sanders:  
 It well, first of all, it rises and about the first third, and then it goes to white, the and then we don't know why that is, and then back to the gray contrail, and then it looks like it kind of edges over, and after that you can't really tell what it's doing until you see things coming down. Are you talking about it on the 747 coming down?

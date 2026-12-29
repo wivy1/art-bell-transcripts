@@ -1325,13 +1325,25 @@ So you know, we're over there, and you know, they had done a lot of good work. T
 This was the hole near Washington, right?
 
 [00:51:49] Mel Waters:  
-Yeah, yeah, yeah. And-
+Yeah, yeah.
+
+[00:51:50] Art Bell:  
+Okay, yeah.
+
+[00:51:50] Mel Waters:  
+And, and, and, and-
 
 [00:51:52] Art Bell:  
 And so obviously you unraveled the story of the hole to them.
 
 [00:51:54] Mel Waters:  
-Well, well, they were aware of everything too.
+Well, well, they- they were- they were aware. They-
+
+[00:51:57] Art Bell:  
+They knew.
+
+[00:51:57] Mel Waters:  
+They were aware of everything too.
 
 [00:51:58] Art Bell:  
 All right.
@@ -3158,10 +3170,10 @@ They are the Basques are very well known in your state. In fact, the university 
 I bet. Yeah. Well, so he took it home. It's not that weird. I mean, it was burning.
 
 [02:07:59] Mel Waters:  
-Yeah.
+Yeah, and he- he-
 
 [02:07:59] Art Bell:  
-And now ice burning is weird.
+Now ice burning is weird.
 
 [02:08:01] Mel Waters:  
 Yes. Yes. And he just he took this home and set it in his wood stove, and it kept him toasty warm throughout the winter.

@@ -1617,7 +1617,7 @@ Well, it's very hard to do it. I mean, it's not really fair to the patient eithe
 There you go
 
 [01:38:34] Ronald Klatz:  
-Diagnosis.
+Spinal stenosis.
 
 [01:38:35] Art Bell:  
 There you go. Exactly.

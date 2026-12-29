@@ -653,7 +653,43 @@ Do you have a computer?
 Yeah.
 
 [00:40:53] Art Bell:  
-Yeah. Go to the NOAA Space Weather site. Okay. Go to the NOAA Space Weather site and kind of teach yourself a little bit what those charts mean. Okay. And it's really interesting, and they've got pictures of the sun you can look at, and you can follow all of this along, and that's what I would suggest you do. Okay. And when we have days when there are very large solar flares. You know, my advice would be play it safe and spend the better part of the day inside.
+Yeah. Go to the NOAA Space Weather site.
+
+[00:40:55] Caller 11 (Barbara):  
+Okay.
+
+[00:40:56] Art Bell:  
+Go to the NOAA Space Weather site
+
+[00:40:58] Caller 11 (Barbara):  
+Okay.
+
+[00:40:58] Art Bell:  
+and kind of teach yourself a little bit what those charts mean.
+
+[00:41:03] Caller 11 (Barbara):  
+Okay.
+
+[00:41:04] Art Bell:  
+And it's really interesting, and they've got pictures of the sun you can look at,
+
+[00:41:08] Caller 11 (Barbara):  
+Mm-hmm.
+
+[00:41:08] Art Bell:  
+and you can follow all of this along, and that's what I would suggest you do.
+
+[00:41:11] Caller 11 (Barbara):  
+Okay.
+
+[00:41:12] Art Bell:  
+And when we have days when there are very large solar flares,
+
+[00:41:16] Caller 11 (Barbara):  
+Uh-huh.
+
+[00:41:17] Art Bell:  
+you know, my advice would be play it safe and spend the better part of the day inside.
 
 [00:41:22] Caller 11 (Barbara):  
 Well, that's normally what we do. You know, in our wonderful desert out here, especially when it's so hot. You know, we start real, real early in the morning.
@@ -812,7 +848,13 @@ Absolutely.
 Okay. If the Chinese were to pick their moment and they were to attack Taiwan, taking it over and occupying it, what exactly do you think the United States would do, if anything?
 
 [01:01:24] Charles R. Smith:  
-Well, you can actually see what we're doing right now. There is an operation called Summer Pulse '04. I'm sure you might have seen some of the rumors circulating on the net. I have. Seven carrier battle groups.
+Well, you can actually see what we're doing right now. There is an operation called Summer Pulse '04. I'm sure you might have seen some of the rumors circulating on the net.
+
+[01:01:35] Art Bell:  
+I have, yes.
+
+[01:01:35] Charles R. Smith:  
+Seven carrier battle groups.
 
 [01:01:37] Art Bell:  
 Yes, it's a show of the flag and force. Yes.

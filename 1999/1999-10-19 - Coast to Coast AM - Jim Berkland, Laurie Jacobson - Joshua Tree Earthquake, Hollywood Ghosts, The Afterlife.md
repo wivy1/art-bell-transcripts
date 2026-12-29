@@ -71,8 +71,26 @@ Yes, and about a 12-foot offset. That's pretty darn impressive. That was almost 
 [00:11:27] Art Bell:  
 So a 25-mile earth crack.
 
+[00:11:31] Jim Berkland:  
+Yep.
+
+[00:11:32] Art Bell:  
+With, with an offset of how much?
+
 [00:11:33] Jim Berkland:  
-12 feet. 12 feet. Up to 15 feet at one place. I have I've seen both numbers. Wow. Went right through Lava Lake, and apparently, as you fly over it, it's very impressive because it's not just one clean break; it's just an anastomosing series of cracks, and it's similar to the Landers quake, except this was on the next fault over, from all of the about four quakes, Emerson Lake, and, yeah, about the four of them. Well, yeah,
+12 feet.
+
+[00:11:34] Art Bell:  
+12 feet!
+
+[00:11:35] Jim Berkland:  
+Up to 15 feet at one place. I have I've seen both numbers.
+
+[00:11:39] Art Bell:  
+Wow!
+
+[00:11:39] Jim Berkland:  
+Went right through Lava Lake, and apparently, as you fly over it, it's very impressive because it's not just one clean break; it's just an anastomosing series of cracks, and it's similar to the Landers quake, except this was on the next fault over, from all of the about four quakes, Emerson Lake, and, yeah, about the four of them. Well, yeah,
 
 [00:12:03] Art Bell:  
 this is the other thing I want to know. When the quake occurred, shortly thereafter, they were saying, "Oh, this is an aftershock to." I forgot. I think they said the Landers quake or something,
@@ -564,7 +582,13 @@ Well, I think we can take a lesson from their four-year study, Earthquake Watch,
 Right.
 
 [00:37:17] Jim Berkland:  
-In the newsletter I received from Earthquake Watch, they reported seven earthquakes had been preceded by so many hotline calls. There was only one chance in thousands that it was accidental. Yes. When their final report came in, it said we tried to do what the Chinese did, but it didn't work, and so we dropped it. And I know better. As do the 1800 members that were volunteering in this group. I think they were embarrassed that it worked better than their multi-million-dollar instruments.
+In the newsletter I received from Earthquake Watch, they reported seven earthquakes had been preceded by so many hotline calls. There was only one chance in thousands that it was accidental.
+
+[00:37:28] Art Bell:  
+Yes.
+
+[00:37:28] Jim Berkland:  
+Yet when their final report came in, it said we tried to do what the Chinese did, but it didn't work, and so we dropped it. And I know better. As do the 1800 members that were volunteering in this group. I think they were embarrassed that it worked better than their multi-million-dollar instruments.
 
 [00:37:45] Art Bell:  
 I know, but we're talking about people's lives.

@@ -312,7 +312,7 @@ You know, and it's like deja vu all over again. Like it seems like this already 
 Is or is predestined, and we know it. I don't I don't know which. It could be either one, right?
 
 [00:26:02] Caller 2:  
-Yeah, it's really sad. I mean, we came so far. I mean, look at our technology. I mean, we're doing so well technology. So technology wise, we could we're going to be able to visit you know the Mars pretty soon. I've been reading about NASA and their anti-gravity programs that they're working in.
+Yeah, it's really sad. I mean, we came so far. I mean, look at our technology. I mean, we're doing so well technology. So technology wise, we could we're going to be able to visit you know the Mars pretty soon. I've been reading about NASA and their anti-gravity programs that they're working in Ohio.
 
 [00:26:17] Art Bell:  
 The way it's going right now, sir, as I said to Richard last night, we better go to Mars pretty soon because, you know, there there may not be a here. Right. Maybe it's the grand cycle. You see, maybe we originally came from Mars to Earth because Mars got flattened, and now maybe the cycle continues and we go back to Mars, and you know while they're sitting up there on Mars, they start to see these mushrooms blooming.
@@ -1313,10 +1313,10 @@ Now the site's not going to go down anymore. I know who took the site down, and 
 Wait a minute, hold on, Ed. I've got Mindazzle and `remoteviewing2000.com`.
 
 [01:32:21] Edward A. Dames:  
-Yeah, if you if you hit the if you hit
+Yeah, if you if you hit the if you hit the
 
 [01:32:23] Art Bell:  
-The 2000?
+2000?
 
 [01:32:24] Edward A. Dames:  
 If you hit the `2000.com`,
@@ -1415,10 +1415,10 @@ Actually, we haven't tackled it, Art. It sort of tackled us over the years.
 How so?
 
 [01:38:00] Edward A. Dames:  
-Well, about seven years ago, six and a half years ago, in training class and at professional training classes, many of my remote viewing students like to look at their own trajectories in time. They take their own lives and try to project forward using techniques, exploring knowledge mining the collective unconscious, if you will, going into the matrix, is what we call it. Taking a look at their own lives and based upon that, they could gain a lot of information about the directions they were going or could go. There were options available to them, and these were specialized techniques. Though, and we still teach this at institution at the institutional level, but something started to happen about six years ago. Individuals who were looking forward in time began to sketch themselves underground, rather than a new vocation, or living in a new place, or doing something that they've wanted to do, or whatever. People started sketching themselves underground in terms of their future. Yeah, you've
+Well, about seven years ago, six and a half years ago, in training class and at professional training classes, many of my remote viewing students like to look at their own trajectories in time. They take their own lives and try to project forward using techniques, exploring knowledge mining the collective unconscious, if you will, going into the matrix, is what we call it. Taking a look at their own lives and based upon that, they could gain a lot of information about the directions they were going or could go. There were options available to them, and these were specialized techniques. Though, and we still teach this at institution at the institutional level, but something started to happen about six years ago. Individuals who were looking forward in time began to sketch themselves underground, rather than a new vocation, or living in a new place, or doing something that they've wanted to do, or whatever. People started sketching themselves underground in terms of their future. They started-
 
-[01:39:10] Art Bell:  
-Always said this. You've always said underground.
+[01:39:09] Art Bell:  
+Yeah, you've always said this. You've always said underground.
 
 [01:39:12] Edward A. Dames:  
 Right, but this started to happen more and more frequently. Now, as of the last few months, even viewers that in certain qualified ways in which this never happened before, anybody that looks at their future in any way, shape, or form, any future that they have, and any path into the future, yes, starting to sketch themselves underground. Even young people, old people, everybody. And and we wondered what is causing this to happen? Why are people underground? And that's what led us to investigate what was going on. What was going on appears to be what Zecharia Sitchin has called the tenth planet, Nibiru. That the Sumerians were right. The next passage around is real. The planet is real. The next passage is imminent, and the effects are catastrophic this time around. And 2001 KX76, Astronomical Union's label on one of the objects is a good candidate for this. For being Nibiru.
@@ -1427,16 +1427,19 @@ Right, but this started to happen more and more frequently. Now, as of the last 
 What do you know the effects would be if this planet or whatever it is comes close to us on a trajectory that brings it close to us relatively to Earth? What would happen?
 
 [01:40:30] Edward A. Dames:  
-Two things we know, having investigated this: very high winds, sustained winds for a couple of weeks, extremely high winds, and that's why biblically the biblical prophets and others have talked about the three days of darkness, so much dust and debris in the air from high winds. The winds would be caused because the Earth would wobble or tilt, and that energy would be translated into the atmosphere, and the winds would pick up. Secondarily, and they're finally beginning to understand this, the sun would would start that the Earth would shake, and then we would bake. We would shake and bake because the Earth would pass through the the the a region we could call it a contrail or a wake, where the our ion shields are down, the Earth's magnetic electromagnetic shields are down. So what? Then this is closely concurrent with this event. There are accompanying solar effects. Think of it as a break in the shield, where what would be considered normal conditions on the sun are for a period of time as we pass through the wake when this nebula passes back around the sun and we pass through its wake, where the solar effects would be catastrophic and and we and we'd have a tremendous amount of heating that we normally would not
+Two things we know, having investigated this: very high winds, sustained winds for a couple of weeks, extremely high winds, and that's why biblically the biblical prophets and others have talked about the three days of darkness, so much dust and debris in the air from high winds. The winds would be caused because the Earth would wobble or tilt, and that energy would be translated into the atmosphere, and the winds would pick up. Secondarily, and they're finally beginning to understand this, the sun would would start that the Earth would shake, and then we would bake. We would shake and bake because the Earth would pass through the the the a region we could call it a contrail or a wake, where the our ion shields are down, the Earth's magnetic electromagnetic shields are down. So what? Then this is closely concurrent with this event. There are accompanying solar effects. Think of it as a break in the shield, where what would be considered normal conditions on the sun are for a period of time as we pass through the wake when this nebula passes back around the sun and we pass through its wake, where the solar effects would be catastrophic and and we and we'd have a tremendous amount of heating that we normally would not have.
 
 [01:41:51] Art Bell:  
-Have. There have been a lot of astronomers who have observed strange anomalous solar activity with even the passage of comets, is that right?
+There have been a lot of astronomers who have observed strange anomalous solar activity with even the passage of comets.
+
+[01:42:02] Edward A. Dames:  
+Is that right?
 
 [01:42:03] Art Bell:  
-Oh yes. You know
+Oh yes. Yes.
 
 [01:42:04] Edward A. Dames:  
-I've heard this before too, so that sort of fits in with what we're getting in terms. If you have a very large thing, planet size, let's say nominally the size of Pluto, that is soaring by Earth and causes it to wobble, that shortly after a month of several months, when we pass through this wake, we get these kind of effects. Now, now we also speculate and have over the years that remote viewers who have looked at Mars. Why did Mars lose its atmosphere? Is that this particular something like this, either a Nibiru or or Nibiru itself, Marduk, Planet X, Nemesis, the planet-
+You know, I've heard this before too, so that sort of fits in with what we're getting in terms. If you have a very large thing, planet size, let's say nominally the size of Pluto, that is soaring by Earth and causes it to wobble, that shortly after a month of several months, when we pass through this wake, we get these kind of effects. Now, now we also speculate and have over the years that remote viewers who have looked at Mars. Why did Mars lose its atmosphere? Is that this particular something like this, either a Nibiru or or Nibiru itself, Marduk, Planet X, Nemesis, the planet-
 
 [01:42:41] Art Bell:  
 Something of that magnitude?
@@ -1454,10 +1457,10 @@ I think so. Yeah, we all of the remote viewers from the beginning of the militar
 Yeah, but enough to cause winds of what magnitude would you imagine?
 
 [01:43:54] Edward A. Dames:  
-About 300 miles an hour for several days, 200 miles an hour sustained for a week and a half, two weeks, where you need to be in a hole, basement, subway tunnel, something else like that. It'd
+About 300 miles an hour for several days, 200 miles an hour sustained for a week and a half, two weeks, where you need to be in a hole, basement, subway tunnel, something else like that.
 
 [01:44:04] Art Bell:  
-Have to be that would erase 300 miles an hour.
+It'd have to be. That would erase 300 miles an hour.
 
 [01:44:07] Edward A. Dames:  
 Yeah,
@@ -2140,13 +2143,13 @@ You've heard about these?
 Yes.
 
 [02:23:33] Edward A. Dames:  
-Okay. Well, guess what? When we tracked them down, they're they actually are underground as in a catatonic state as slave laborers. Now, I never wanted to say that on the air ever, ever, but I'm afraid I'm going to have to say it because that's that that comes close to what Sitchin was talking about. Yes, we have run into it, and the way we run into it, we've seen Romans, we've seen German soldiers, we've seen South American Indians, all underground, catatonic state, slave labor. Something a craft will come in underground. A big bell or a loud noise. These people stand up, go unload the craft. That kind of stuff. What
+Okay. Well, guess what? When we tracked them down, they're they actually are underground as in a catatonic state as slave laborers. Now, I never wanted to say that on the air ever, ever, but I'm afraid I'm going to have to say it because that's that that comes close to what Sitchin was talking about. Yes, we have run into it, and the way we run into it, we've seen Romans, we've seen German soldiers, we've seen South American Indians, all underground, catatonic state, slave labor. Something a craft will come in underground. A big bell or a loud noise. These people stand up, go unload the craft. That kind of stuff.
 
 [02:24:19] Caller 14 (Peter):  
-Are they unloading? It's
+What are they unloading?
 
 [02:24:21] Edward A. Dames:  
-Some type of pods with supplies. Looked like supplies, but you know this is not. Again, this is not something you go and tell the National Security Council or anybody else. If you have TRV products or remote viewing products to sell, you don't tell the public this kind of stuff normally because you know you want to make a living and you want to keep this stuff to yourself.
+It's some type of pods with supplies. Looked like supplies, but you know this is not. Again, this is not something you go and tell the National Security Council or anybody else. If you have TRV products or remote viewing products to sell, you don't tell the public this kind of stuff normally because you know you want to make a living and you want to keep this stuff to yourself.
 
 [02:24:43] Caller 14 (Peter):  
 Have you looked into what their masters, what the purpose of their master is. We know as far as what they're doing, the slaves and why they're doing this.

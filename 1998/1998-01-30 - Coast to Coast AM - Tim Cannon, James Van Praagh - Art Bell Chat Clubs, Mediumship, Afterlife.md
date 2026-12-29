@@ -809,7 +809,13 @@ You bet it should. First of all, we're unleashing an individual. Let's say they'
 Yeah.
 
 [00:46:39] James Van Praagh:  
-And we release this being, this soul, who has obviously is very negative or thinking very negative or upset. Let's say they were the criminal, they were guilty, or so forth. Instead of educating these people, involved you know bringing up their opening up the spiritual selves of their nature, we unleash this being to a world of spirit. Okay. Now they will go to the lower vibrations more than likely. You talk about hell; they go to a darker level or a slower level because let's say the negativity, the guilt that they did the crimes that they've committed to fellow people. What happens is they're pissed off that they're dead. Number one, and they want to get most of the time they want to get back. They want to get back to Earth because they're upset and they want to relive life. They will very very often, and they have no awareness of the spiritual world whatsoever. They're thrown into it, and they will many, many times walk on this Earth, influencing other people of lower consciousness to do crime.
+And we release this being, this soul, who has obviously is very negative or thinking very negative or upset. Let's say they were the criminal, they were guilty, or so forth. Instead of educating these people, involved you know bringing up their opening up the spiritual selves of their nature, we unleash this being to a world of spirit. Okay. Now they will go to the lower vibrations more than likely. You talk about hell; they go to a darker level or a slower level because let's say the negativity, the guilt that they did the crimes that they've committed to fellow people. What happens is they're pissed off that they're dead. Number one, and they want to get most of the time they want to get back. They want to get back to Earth because they're upset and they want to relive life. They will very very often, and they have no awareness of the spiritual world whatsoever. They're thrown into it, and they will many, many times walk on this Earth, influencing other people of lower consciousness
+
+[00:47:46] Art Bell:  
+To, to, um
+
+[00:47:47] James Van Praagh:  
+to do crime.
 
 [00:47:48] Art Bell:  
 Oh my,
@@ -818,7 +824,13 @@ Oh my,
 And so forth to carry on what their consciousness was.
 
 [00:47:54] Art Bell:  
-Well, in that case, we're unleashing evil on ourselves.
+Well, in that case, we're unleashing
+
+[00:47:56] James Van Praagh:  
+You got it.
+
+[00:47:57] Art Bell:  
+evil on ourselves.
 
 [00:47:58] James Van Praagh:  
 Thank you.

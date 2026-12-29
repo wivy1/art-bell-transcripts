@@ -985,13 +985,13 @@ And that is that first of all, aliens have no genitals, so having sex with them 
 Yeah.
 
 [01:44:42] David Jacobs:  
-That's a tough one. But hybrids, late stage hybrids, do. And late stage hybrids are pretty much human. Now, the cycle of taking eggs and inserting fetuses and then taking out the fetuses, this goes on and on and on. But you know, with an adult hybrid, you can do the same thing, but bypassing a couple of procedures. You can go. What happens is, if I may backtrack a little bit, if you take an egg and a sperm, and then you fertilize them, so to say, you put them together, and then you take that gamete and you or zygote, and you in some way introduce alien DNA. Let's just say, let's for the purpose of argument, say that that's what's happening. And I'm not exactly sure. Then you have to take that that fertilized egg with the DNA in it and put it back into the female. You know, and 10 weeks later, you remove it and then it's gestated in this
+That's a tough one. But hybrids, late stage hybrids, do. And late stage hybrids are pretty much human. Now, the cycle of taking eggs and inserting fetuses and then taking out the fetuses, this goes on and on and on. But you know, with an adult hybrid, you can do the same thing, but bypassing a couple of procedures. You can go. What happens is, if I may backtrack a little bit, if you take an egg and a sperm, and then you fertilize them, so to say, you put them together, and then you take that gamete and you or zygote, and you in some way introduce alien DNA. Let's just say, let's for the purpose of argument, say that that's what's happening. And I'm not exactly sure. Then you have to take that that fertilized egg with the DNA in it and put it back into the female. You know, and 10 weeks later, you remove it and then it's gestated in this kind of
 
 [01:45:42] Art Bell:  
-Kind of container,
+That's right.
 
 [01:45:43] David Jacobs:  
-As Budd pointed out. Well, with an adult hybrid, he is already inserting pre-dead material, so to speak. In other words, you don't have to take the sperm and the egg and take them out and then you know and then alter it.
+Container, as Budd pointed out. Well, with an adult hybrid, he is already inserting pre-dead material, so to speak. In other words, you don't have to take the sperm and the egg and take them out and then you know and then alter it.
 
 [01:46:03] Art Bell:  
 Because you've got the real McCoy, right? He's
@@ -1132,10 +1132,16 @@ Dude, what's our best guess? What do we think?
 Well, if it's 5% of the American population, it's almost certainly 5% of the world population, and 5% of 6 billion is
 
 [02:00:02] Art Bell:  
-What
+A lot.
 
 [02:00:02] David Jacobs:  
-About 300 million, and growing.
+What, about 300 million,
+
+[02:00:04] Art Bell:  
+Yeah.
+
+[02:00:04] David Jacobs:  
+And growing.
 
 [02:00:05] Art Bell:  
 And that would be about the size of the population of the U.S.
@@ -1552,7 +1558,7 @@ Oh!
 And then he sort of
 
 [02:36:33] Art Bell:  
-Got to be kidding.
+You've got to be kidding.
 
 [02:36:34] Caller 1 (Peggy):  
 No, that's what that's actually what happened. And then he sort of like grunted and and like he was he he he you know he he didn't say any words, but his attitude was like he was groaning, saying, "So well, so there," you know. And then he just took the scissors and walked out the door. And the next thing I knew, I was, you know, waking up and, you know, back home, you know.

@@ -1963,10 +1963,10 @@ You want to talk about that?
 Sure. What's there to talk about?
 
 [02:02:33] Art Bell:  
-Ah, you transported or were about to transport some material to Iran.
+Ah, you transported or were about to transport some material to Iran, yes?
 
 [02:02:43] John Lear:  
-Yes. Arms and ammunition from Israel to Iran, right?
+Arms and ammunition from Israel to Iran, right?
 
 [02:02:46] Art Bell:  
 Uh huh. So you ran some of the early early weapons that Israel cut loose on our word. Is that correct?
