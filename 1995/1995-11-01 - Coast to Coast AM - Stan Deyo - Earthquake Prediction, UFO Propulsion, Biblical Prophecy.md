@@ -328,10 +328,10 @@ Something big.
 Right. Well, it'll be individual interior warning. Does that make sense?
 
 [00:33:50] Art Bell:  
-It does. Thank you. That's exactly what a lot of other people have said. In other words, everybody at the appointed time will know, and that seems a reasonable enough answer. I don't know that it is for me, but for many it is. Okay, back to the first-time caller line. You're on the air.
+It does. Thank you. That's exactly what a lot of other people have said. In other words, everybody at the appointed time will know, and that seems a reasonable enough answer. I don't know that it is for me, but for many it is. Okay, back to the first-time caller line. You're on the air. Hi.
 
 [00:34:10] Caller 5 (Valina):  
-Hi. Hi.
+Hi.
 
 [00:34:10] Art Bell:  
 Hello.
@@ -2295,13 +2295,19 @@ Okay. Thanks a lot.
 All right. Thank you, my friend. Take care. Gee, Rochester, all the way from there, huh? Cool. West of the Rockies, you're on the air.
 
 [01:57:59] Caller 27:  
-Hello. Hello. I'm calling from Eastern Oregon.
+Hello.
+
+[01:58:00] Art Bell:  
+Hello.
+
+[01:58:02] Caller 27:  
+I'm calling from Eastern Oregon.
 
 [01:58:04] Art Bell:  
-Okay. Don't
+Okay.
 
 [01:58:04] Caller 27:  
-don't hear very many people calling from here.
+Don't, don't hear very many people calling from here.
 
 [01:58:07] Art Bell:  
 Oh well, Eastern Oregon is a very interesting place. We've been on the air there for some time now.

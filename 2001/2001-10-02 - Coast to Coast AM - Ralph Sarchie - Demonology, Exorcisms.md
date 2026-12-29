@@ -620,7 +620,13 @@ And on that photograph, you can only see about three balls of energy. He felt th
 No, that's all right. Go ahead.
 
 [00:47:35] Ralph Sarchie:  
-At that point, I was really scrutinizing these photographs, and some of them were just so profound that you didn't even have to look that hard; you could see it. One of the theories that I've had over the years is that spirit energy only comes out in circles and round balls. I always felt that anything octagonal in shape was the lens reflecting the light. I started to see other shapes of spirit energy in these photographs. Some of them were pretty close to a cross, and other types of shapes, and that sort of threw my theory right out the window because they were just as profound as the round balls of energy, and they were all over the photograph, so it wasn't just one light source. And there were actually some photographs that were taken where there was no light at all.
+At that point, I was really scrutinizing these photographs, and some of them were just so profound that you didn't even have to look that hard; you could see it. One of the theories that I've had over the years is that spirit energy only comes out in circles and round balls. I always felt that anything octagonal in shape was the lens reflecting the light.
+
+[00:48:00] Art Bell:  
+Right.
+
+[00:48:01] Ralph Sarchie:  
+I started to see other shapes of spirit energy in these photographs. Some of them were pretty close to a cross, and other types of shapes, and that sort of threw my theory right out the window because they were just as profound as the round balls of energy, and they were all over the photograph, so it wasn't just one light source. And there were actually some photographs that were taken where there was no light at all.
 
 [00:48:30] Art Bell:  
 Is it your view, Sergeant, that these energies that you have photographs of are the energies of the souls of the departed?
@@ -683,7 +689,13 @@ Yes. How in the world, as a police sergeant, did you get involved in this work? 
 20, right?
 
 [00:53:59] Art Bell:  
-That's a lot. It's 20 more than I have. And so, take me back, if you will, and tell me how in the world you got involved in this. That's dangerous work.
+That's a lot.
+
+[00:54:01] Ralph Sarchie:  
+Yes.
+
+[00:54:01] Art Bell:  
+It's 20 more than I have. And so, take me back, if you will, and tell me how in the world you got involved in this. That's dangerous work.
 
 [00:54:14] Ralph Sarchie:  
 Well, you know, it's just as dangerous as being a cop. I mean, you know, you take your chances and you put your faith in God that He's going to protect you, and that's basically how you know I go through life just putting my faith in God.

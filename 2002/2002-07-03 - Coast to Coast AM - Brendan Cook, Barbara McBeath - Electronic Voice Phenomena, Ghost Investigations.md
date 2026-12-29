@@ -53,7 +53,13 @@ All right, thanks.
 All right, take care. A pretty good thought. Not bad, huh? It could as easily be a voice out of time, a communication from time, a communication from the mass consciousness, and maybe somebody who's dreaming. God, there are all kinds of possibilities about where these audio files come from. But we do know this: they're doing honest work. They're not making money. This is costing them a lot of money, and so there are no motivations to what they're doing except trying to educate the world about the fact that there is something else out there. Maybe ghosts, maybe time travelers. Who knows? Wildcard line, you're on the air. Hello.
 
 [00:23:20] Caller 2 (Bill):  
-Hi, Art. This is Bill in West Hartford, Connecticut. Hey. Hi. Hi. I do want to talk about time travel specifically about what you said regarding the religious things of the Vatican. Supposedly.
+Hi, Art. This is Bill in West Hartford, Connecticut.
+
+[00:23:23] Art Bell:  
+Hey.
+
+[00:23:23] Caller 2 (Bill):  
+And I do want- Hi. Hi. I do want to talk about time travel specifically about what you said regarding the religious things of the Vatican. Supposedly.
 
 [00:23:30] Art Bell:  
 No, I did repeat what you said the other night. You said, well, they'd go back and they wouldn't find any crucifixion because it never happened, right?

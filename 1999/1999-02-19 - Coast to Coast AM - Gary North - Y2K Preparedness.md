@@ -1674,7 +1674,13 @@ Gary, what about that? If it begins to be judged that there is a serious danger 
 Certainly no plant wants to go through the kind of agony that that would the Bhopal plant in India did. The enormous money that has been paid out by Union Carbide. Nobody wants to go through that again. My assessment is it's going to be fix on failure in almost every field, including legal. And if people think they are really at risk in going to work, which surely you would be if it's going to blow up, you're going to have tremendous recruiting problems to keep your workforce. But when it comes to electrical power, that really is the rock and the hard place. Should that kind of an event take place? Now, I'm not going to get on board on that one. Maybe in chemical plants, it is possible; those could be shut down and would be. But the question is on electrical power generation. A community comes to a grinding halt, and I think they would probably have to go on maybe part power rationing or low power or something to keep the system going because of the devastation that a complete shutdown would cause. But again, I don't. This the answer to the question is I don't know because I have not heard of any kind of relationship between embedded chips and power plants that that blow up, shutting down. I can see, but blowing up, I have no idea.
 
 [02:27:40] Art Bell:  
-All right, good. West of the Rockies, you're on the air with Gary North. Hi. Yes, sir.
+All right, good. West of the Rockies, you're on the air with Gary North. Hi. Hello?
+
+[02:27:46] Caller 10 (Doug):  
+Hello.
+
+[02:27:46] Art Bell:  
+Yes, sir.
 
 [02:27:47] Caller 10 (Doug):  
 Yes, I wanted to ask you something. My name is Doug, and I'm from Glendale, California.

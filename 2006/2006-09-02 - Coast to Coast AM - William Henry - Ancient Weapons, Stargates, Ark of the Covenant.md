@@ -694,7 +694,13 @@ And of course, Freemasonry calls their skill the craft as well.
 Indeed, they do. First-time caller line, you are on the air with William Henry. Hi.
 
 [01:42:50] Caller 6 (Doug):  
-Hello. Hello. Yeah, this is Doug. I'm calling from Wisconsin.
+Hello.
+
+[01:42:51] Art Bell:  
+Hello.
+
+[01:42:52] Caller 6 (Doug):  
+Yeah, this is Doug. I'm calling from Wisconsin.
 
 [01:42:55] Art Bell:  
 Right.
@@ -852,8 +858,14 @@ No, I'm not. I don't want to hedge on this, but I continually wrestle with this,
 [02:02:55] Art Bell:  
 Okay. Wildcard line, you're on the air with William Henry and Art Bell. Hi.
 
-[02:02:59] Caller 11 (James):  
-Hello. Hello. Hi, this is James from Indiana.
+[02:03:00] Caller 11 (James):  
+Hello?
+
+[02:03:01] Art Bell:  
+Hello.
+
+[02:03:03] Caller 11 (James):  
+Hi, this is James from Indiana.
 
 [02:03:05] Art Bell:  
 Yes, James.

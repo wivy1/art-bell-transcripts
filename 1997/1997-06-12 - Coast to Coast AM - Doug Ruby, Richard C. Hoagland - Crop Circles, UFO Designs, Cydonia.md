@@ -1158,7 +1158,13 @@ To each other.
 To each other. Oh yeah, this is close. It's not. They don't take it home. They don't take it anywhere. It's between the pilots, and that doesn't matter if it's a female or a male. It's just a bond we have.
 
 [02:05:58] Art Bell:  
-Okay. West of the Rockies. You're on the air with Doug Ruby. Hi. Hi. You're on the air.
+Okay. West of the Rockies. You're on the air with Doug Ruby. Hi.
+
+[02:06:04] Caller 3 (Stephen):  
+Hi.
+
+[02:06:05] Art Bell:  
+You're on the air.
 
 [02:06:05] Caller 3 (Stephen):  
 Okay.
@@ -2469,7 +2475,13 @@ Quite congruent.
 Really?
 
 [03:21:48] Art Bell:  
-Yes. Okay. I don't think we've ever done Richard Hoagland, but I'd bet a million dollars it would be congruent. When you listen to Richard, you know that he believes what he is saying. I mean, there's just no other way. But maybe we will do it one day. How about that?
+Yes. Mm-hmm.
+
+[03:21:49] Caller 25:  
+Okay.
+
+[03:21:50] Art Bell:  
+I don't think we've ever done Richard Hoagland, but I'd bet a million dollars it would be congruent. When you listen to Richard, you know that he believes what he is saying. I mean, there's just no other way. But maybe we will do it one day. How about that?
 
 [03:22:06] Caller 25:  
 That'd be great.

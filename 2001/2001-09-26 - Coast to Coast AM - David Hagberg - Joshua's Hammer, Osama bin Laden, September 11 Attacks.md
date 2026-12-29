@@ -208,7 +208,13 @@ Sherry,
 I want to eat American food grown by American farmers.
 
 [00:28:26] Art Bell:  
-All right, take a breath, Sherry. Our country, when it was founded on open arms, freedom, and offering freedom to the oppressed of the world, and there still are many oppressed in the world.
+All right, take a breath, Sherry. Our country, when it was founded, was founded on open arms, freedom, and offering freedom to the oppressed of the world,
+
+[00:28:38] Caller 2 (Sherry):  
+Right.
+
+[00:28:38] Art Bell:  
+and there still are many oppressed in the world.
 
 [00:28:39] Caller 2 (Sherry):  
 At a different time in history, I don't think you can compare that time in history.
@@ -463,7 +469,13 @@ But anyway, and you had said last night that fear had brought this out. Okay.
 Well, and certainly in some cases, because they were wringing their hands. Oh my God! You know, it could lead to World War Three. It could lead to this. It could lead to that. It could lead to more attacks. If we go hit them, they're going to hit us even harder. That's what I heard last night.
 
 [00:39:24] Caller 5:  
-Absolutely. Yeah. And but you know, I've been looking at this for the last two weeks, pretty hard. And you know, we faced this before in Iraq, and you know, those troops, his Republican Guard, were supposed to be ready to be martyred to go to Allah. And you know what? They were out of there in what three four weeks after we started. It won't be any different in Afghanistan. I don't believe it will. I believe they'll turn tail and run because they're not like our country, where you know our sons and daughters fight voluntarily. These people are forced into service. Most of them.
+Absolutely. Yeah. And but you know, I've been looking at this for the last two weeks, pretty hard. And you know, we faced this before in Iraq, and you know, those troops, his Republican Guard, were supposed to be ready to be martyred to go to Allah. And you know what? They were out of there in what, three, four weeks after we started?
+
+[00:39:48] Art Bell:  
+Mm-hmm.
+
+[00:39:48] Caller 5:  
+It won't be any different in Afghanistan. I don't believe it will. I believe they'll turn tail and run because they're not like our country, where you know our sons and daughters fight voluntarily. These people are forced into service. Most of them.
 
 [00:40:01] Art Bell:  
 Well, you know, I do believe this boy is there an echo. I do believe this is possible. I believe that there are probably sleepers in this country, and I used to scoff at this sort of thing, but I think there are sleepers, agents in this country, ready to probably do what Osama bin Laden wants when he gives the order. And I think that if we hit them, they probably will give that order, and so we've got to face up to it. We may face more terror.

@@ -591,7 +591,7 @@ All right. With regard to NASA, they have been making noise lately, Jason, about
 I think it's time. Yeah, I think it's probably time that they do step up, and I don't think they're going to actually be able to confirm micro, you know, organisms, but they might actually further pinpoint that microorganisms lived in the past or something.
 
 [01:21:21] Art Bell:  
-Okay. All right, something that people could digest without going, "Oh my God! Everything I thought I knew was wrong."
+Okay. All right, something that people could digest without going, "Oh my God! Everything I thought I knew was wrong." Right?
 
 [01:21:30] Jason Martell:  
 Right. Right. Right. Yes.
@@ -819,10 +819,10 @@ I think so. I mean, I wouldn't eat them. I jokingly call my birds sometimes they
 No, all of that is true. Nevertheless, I think that if they were starving, Jason, they chow down.
 
 [02:00:03] Jason Martell:  
-Well, you know, I love them that much, Art, that if I'm dead and they need to feast on me, then hey, no problem.
+Well, you know, I love them that much, Art, that if I'm dead and they need to feast on me, then hey.
 
 [02:00:09] Art Bell:  
-Right? Okay.
+No problem, right? Okay.
 
 [02:00:10] Jason Martell:  
 I guess that's how it is.
@@ -1089,9 +1089,9 @@ Okay, so one quick clarification I would like to make is that Nibiru's coming ba
 Okay, Louisiana and John. Hi, John.
 
 [02:26:36] Caller 5 (John):  
-Hi.
+Hi. Hi, Art. Hello?
 
-[02:26:37] Art Bell:  
+[02:26:39] Art Bell:  
 Hello. Yes, go ahead.
 
 [02:26:41] Caller 5 (John):  

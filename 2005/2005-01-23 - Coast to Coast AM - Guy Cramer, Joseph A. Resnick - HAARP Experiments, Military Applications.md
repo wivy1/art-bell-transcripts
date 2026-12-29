@@ -464,10 +464,22 @@ How can you not? It's an obvious concern if they ever were to launch this sort o
 Yes, if I have one second left, I'd just like to tell you that the Japanese in the early '80s they actually deployed a solar power satellite successfully in a very low Earth orbit. It did for a few minutes beam down space solar power to the Earth and was converted into AC electricity.
 
 [00:42:37] Art Bell:  
-Really, only a few minutes.
+Really?
+
+[00:42:37] David Kagan:  
+Yes.
+
+[00:42:37] Art Bell:  
+Only a few minutes?
 
 [00:42:39] David Kagan:  
-Just a few minutes. It was basically a sub satellite, and it.
+Just a few minutes. It was basically a sub satellite.
+
+[00:42:42] Art Bell:  
+Wow.
+
+[00:42:43] David Kagan:  
+And it was -
 
 [00:42:43] Art Bell:  
 Oh, I see. Okay, and so it was a very short experiment.

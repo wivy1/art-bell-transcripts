@@ -494,7 +494,13 @@ And this stuff is really nasty and bizarre.
 I can't take codeine. I'm allergic to it. So.
 
 [00:34:50] Caller 10:  
-Right. It actually makes you hallucinate. I would like hear voices, and if I took enough of it, I'd actually hallucinate from this stuff. And what the guy was explaining completely mimicked the voices and all that stuff. If he's taking a painkiller that has codeine in it will make him hear voices, and no doubt about it. Well, it, well, I definitely had the doctor taking off that bizarre stuff.
+Right. It actually makes you hallucinate. I would like hear voices, and if I took enough of it, I'd actually hallucinate from this stuff.
+
+[00:35:01] Art Bell:  
+Hmm.
+
+[00:35:01] Caller 10:  
+And what the guy was explaining completely mimicked the voices and all that stuff. If he's taking a painkiller that has codeine in it will make him hear voices, and no doubt about it. Well, it, well, I definitely had the doctor taking off that bizarre stuff.
 
 [00:35:20] Art Bell:  
 Well, of course, of course, different pharmacology will affect different people in a different way. Some people may react as you did. Some may react as I did. I'm allergic to codeine, and it's kind of interesting what happened. This was a lot of years ago, and I went to the dentist, and the dentist did some pretty substantial work on me. And at the end of it all, gave me some codeine, you know, to go away with to feel better for the day. I think actually it was after two or three root canals and some bridge work. And this was many, many years ago, and I'll tell you how many years ago. You'll know in a second.
@@ -1493,7 +1499,13 @@ They are,
 And two, they're gathering information for the development of these technologies, aren't they?
 
 [02:14:14] Nicholas J. Begich:  
-Absolutely. In fact, you know, when you look at the development of an understanding of human mind and body, that's what leads to the development of better weapons systems in order to exploit vulnerabilities. But at the same time, that basic knowledge is are the keys sort of to the future of medical science in the sense that they start to unravel the mysteries of things like acupuncture, healing with hands, these things that are not understood, but essentially the transfer of modulated energy either by a tool or by a person, and these are the things that science is pointing more and more towards in terms of having profound physiological effect. But unfortunately, most of what's being learned is being used to really interfere or damage. And in some cases, I mean, even in the military literature, to be fair, a couple things that are kind of interesting is one, they point to what they call anomalous functioning of the human mind and body. In other words, these extraordinary or you know, sort of outer seventh sense kind of experiences of some individuals to explain, you know, if you can figure out enough about how energy works, and maybe you can create, you know, people with greater capacities as human beings demonstrating those anomalous things that only rare individuals do today.
+Absolutely. In fact, you know, when you look at the development of an understanding of human mind and body, that's what leads to the development of better weapons systems in order to exploit vulnerabilities.
+
+[02:14:25] Art Bell:  
+Exactly.
+
+[02:14:25] Nicholas J. Begich:  
+But at the same time, that basic knowledge is are the keys sort of to the future of medical science in the sense that they start to unravel the mysteries of things like acupuncture, healing with hands, these things that are not understood, but essentially the transfer of modulated energy either by a tool or by a person, and these are the things that science is pointing more and more towards in terms of having profound physiological effect. But unfortunately, most of what's being learned is being used to really interfere or damage. And in some cases, I mean, even in the military literature, to be fair, a couple things that are kind of interesting is one, they point to what they call anomalous functioning of the human mind and body. In other words, these extraordinary or you know, sort of outer seventh sense kind of experiences of some individuals to explain, you know, if you can figure out enough about how energy works, and maybe you can create, you know, people with greater capacities as human beings demonstrating those anomalous things that only rare individuals do today.
 
 [02:15:32] Art Bell:  
 Sure, first-time caller line, you're on the air with Dr. Begich in Alaska. Hello.

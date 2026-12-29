@@ -957,7 +957,13 @@ And, of course, being a therapist and someone who works with people who have tak
 Fair enough. All right. Let's go back to the phones. West of the Rockies, you're on the air with Dr. Snow. Hi.
 
 [01:21:36] Caller 6:  
-Hello. Hello. How are you?
+Hello.
+
+[01:21:36] Art Bell:  
+Hello.
+
+[01:21:37] Caller 6:  
+How are you?
 
 [01:21:37] Art Bell:  
 I'm fine. Where are you?

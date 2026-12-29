@@ -506,7 +506,13 @@ It has been a pleasure. And when we get R.J. Reynolds, I beg him to come on the 
 Great. And you put in a good word with Phil for me, won't you?
 
 [00:35:27] Art Bell:  
-Ah, I will do that. Okay. Good night, Peter.
+Ah, I will do that.
+
+[00:35:28] Peter Gersten:  
+Okay.
+
+[00:35:29] Art Bell:  
+Good night, Peter.
 
 [00:35:30] Peter Gersten:  
 Good night.
@@ -566,7 +572,13 @@ Yeah, yes, sir. It's around six thousand. You know, you can't really get precise
 Plus or minus.
 
 [00:40:50] Steve Grohman:  
-Right, between six and seven thousand years ago. Right.
+Right, between six and seven thousand-
+
+[00:40:51] Art Bell:  
+Mm-hmm.
+
+[00:40:52] Steve Grohman:  
+Years ago, right.
 
 [00:40:54] Art Bell:  
 How do you handle all of the? And we'll talk about the evidence for creation and for that timeline. I'm sure you've got a great deal, but how do you handle all of the apparent evidence, including carbon dating processes and other processes that are now coming along, that are dating things back so many thousands of years beyond 6,000, and all the evidence of evolution. You know, we were all once monkeys and apes, and then people. And aside from a couple of little missing links, it does look like. You know, if you've ever seen the chain, the little picture they show you in school of the ape slowly morphing into modern man. Most of that is true. There are a couple of gaps, but I mean, how do you answer all of this? I gave you too many questions.
@@ -1943,10 +1955,10 @@ Well, I got it. That's why I called you. Yeah. Talk to you later, Art.
 Romans with attitude, huh? Do you hear that? Which verse? Chatter. No, no, no, no, no. Little Romans, you know, little guys, little guys, big out of juice. I'm Art Bell, and this is Coast to Coast AM, open lines. Anything you want to talk about is absolute fair game.
 
 [02:00:52] Art Bell:  
-North Philadelphia, Detective Romanita King said workers had been knocking down the chimney Saturday when they smelled a truly foul odor. When they got closer, they noticed a pair of sneakers, jeans, an Phillies cap, and what looked to be human remains. Said King, "It appears that he got stuck trying to enter the place through the chimney to rob it." Police found a welfare card in the man's wallet. Suspected he was a wanted burglar with many aliases, and King said he might have been there five years. Five years. The medical examiner's office tentatively listed the cause of death as accidental compression asphyxia. Accidental compression asphyxia. In other words, translation: he got stuck, and somebody started a fire. King said the store had been closed for many years. The construction crew had been renovating the property for its new owners. Said the remains may be at least five years old. Exactly when the business was closed is now unknown. Medical examiners' office will be conducting tests to definitely determine if the remains are those, in fact, of the suspected burglar. That's got to be a definite contender. Somebody sent me this, claiming this was a lesson from raising their children. And you thought raising children was easy. Things I have learned are from raising my children. Honest, no kidding here. One, there is no such thing as childproofing your house. Two, if you spray hairspray on dust bunnies and run over them with rollerblades, they ignite. A four-year-old's voice is louder than two hundred adults in a crowded restaurant. I can't believe that. If you hook a dog leash over a ceiling fan, the motor is not strong enough to rotate a 42-pound boy wearing pound puppy underwear and a Superman cape. It is, however, strong enough to spread paint on all four walls of a 20 by 20 foot room. Baseballs make marks on ceilings. You should not throw baseballs up when the ceiling fan is on. When using the ceiling fan as a bat, you have to throw the ball up a few feet a few times before you actually get a hit. And a ceiling fan can hit a baseball a very long way. Furthermore, the glass in windows, even double pane, does not stop a baseball hit by a ceiling fan. When you hear the toilet flush and the words "oh," it's already too late. Brake fluid mixed with Clorox makes smoke, and a lot of it at that. This must be a parent who's really gone through it. A six-year-old can start a fire with a flint, rock, even though a 36-year-old man says they can only do it in the movies. That's true. A magnifying glass can start a fire even on an overcast day. If you use a waterbed at home while wearing baseball shoes, it does not leak. It explodes. A king-size waterbed holds enough water to fill a 2,000 square foot house, 4 inches deep. Legos will pass through the digestive tract of a four-year-old. Duplos, whatever those are, will not. Play-Doh and microwave should never be used in the same sentence. Super glue is forever. I know about that one, and it goes on. East of the Rockies, you're on the air.
+North Philadelphia, Detective Romanita King said workers had been knocking down the chimney Saturday when they smelled a truly foul odor. When they got closer, they noticed a pair of sneakers, jeans, an Phillies cap, and what looked to be human remains. Said King, "It appears that he got stuck trying to enter the place through the chimney to rob it." Police found a welfare card in the man's wallet. Suspected he was a wanted burglar with many aliases, and King said he might have been there five years. Five years. The medical examiner's office tentatively listed the cause of death as accidental compression asphyxia. Accidental compression asphyxia. In other words, translation: he got stuck, and somebody started a fire. King said the store had been closed for many years. The construction crew had been renovating the property for its new owners. Said the remains may be at least five years old. Exactly when the business was closed is now unknown. Medical examiners' office will be conducting tests to definitely determine if the remains are those, in fact, of the suspected burglar. That's got to be a definite contender. Somebody sent me this, claiming this was a lesson from raising their children. And you thought raising children was easy. Things I have learned are from raising my children. Honest, no kidding here. One, there is no such thing as childproofing your house. Two, if you spray hairspray on dust bunnies and run over them with rollerblades, they ignite. A four-year-old's voice is louder than two hundred adults in a crowded restaurant. I can't believe that. If you hook a dog leash over a ceiling fan, the motor is not strong enough to rotate a 42-pound boy wearing pound puppy underwear and a Superman cape. It is, however, strong enough to spread paint on all four walls of a 20 by 20 foot room. Baseballs make marks on ceilings. You should not throw baseballs up when the ceiling fan is on. When using the ceiling fan as a bat, you have to throw the ball up a few feet a few times before you actually get a hit. And a ceiling fan can hit a baseball a very long way. Furthermore, the glass in windows, even double pane, does not stop a baseball hit by a ceiling fan. When you hear the toilet flush and the words "oh," it's already too late. Brake fluid mixed with Clorox makes smoke, and a lot of it at that. This must be a parent who's really gone through it. A six-year-old can start a fire with a flint, rock, even though a 36-year-old man says they can only do it in the movies. That's true. A magnifying glass can start a fire even on an overcast day. If you use a waterbed at home while wearing baseball shoes, it does not leak. It explodes. A king-size waterbed holds enough water to fill a 2,000 square foot house, 4 inches deep. Legos will pass through the digestive tract of a four-year-old. Duplos, whatever those are, will not. Play-Doh and microwave should never be used in the same sentence. Super glue is forever. I know about that one, and it goes on. East of the Rockies, you're on the air. Hi.
 
 [02:04:56] Caller 8 (Dean):  
-Hi. Yeah, this is Dean from Tampa.
+Yeah, this is Dean from Tampa.
 
 [02:04:58] Art Bell:  
 Hello, Dean.
@@ -2021,10 +2033,16 @@ Yes.
 If you go to like the 640 channel, you get this real fun. I'm pretty sure it's a Cuban channel because I hear Cuban.
 
 [02:07:11] Art Bell:  
-I know, I know, I know. I know. I appreciate your call, sir. I'm sorry, I don't know what to tell you. They really they have no regard whatsoever for broadcast regulation, international or otherwise, and they broadcast wherever they want with as much power as they want. And so the Federal Communication Commission, commiserating with the Florida stations actually allows them to run more power at night, so they can be heard over the communist voices emanating from the island. It's a lousy situation, and I don't know. He can't live forever. International line, you're on the air. Hello. Yes, hello. Where are you?
+I know, I know, I know. I know. I appreciate your call, sir. I'm sorry, I don't know what to tell you. They really they have no regard whatsoever for broadcast regulation, international or otherwise, and they broadcast wherever they want with as much power as they want. And so the Federal Communication Commission, commiserating with the Florida stations actually allows them to run more power at night, so they can be heard over the communist voices emanating from the island. It's a lousy situation, and I don't know. He can't live forever. International line, you're on the air. Hello.
+
+[02:07:46] Caller 9 (Val):  
+Yes, hello.
+
+[02:07:48] Art Bell:  
+Where are you?
 
 [02:07:49] Caller 9 (Val):  
-Oh, I'm calling from Winnipeg, Manitoba, Canada.
+Yes. Oh, I'm calling from Winnipeg, Manitoba, Canada.
 
 [02:07:52] Art Bell:  
 All right. Hold on, we have an echo here. Turn your radio off. That's very important. Now let me see if I can get rid of the echo. Say something. That's better.
@@ -2582,7 +2600,13 @@ Well, are you a? Oh, you're not one of those guys, are you?
 Just I just want to know if anybody else has problems because just these couple weeks since you've been complaining, I don't even know. Maybe it's a Y2K testing thing. Who knows?
 
 [02:23:04] Art Bell:  
-You're not a hacker, are you? Yes, you are.
+You're not a hacker, are you?
+
+[02:23:05] Caller 13:  
+Uh-
+
+[02:23:06] Art Bell:  
+Yes, you are.
 
 [02:23:07] Caller 13:  
 No, I wouldn't call myself a-
@@ -2732,22 +2756,22 @@ What rockets do?
 Yeah.
 
 [02:26:22] Art Bell:  
-All right, sir.
+All right, sir. Thank you.
 
 [02:26:23] Caller 14 (Jeff):  
-Thank you. Okay.
+Okay.
 
 [02:26:23] Art Bell:  
-Take care. Yeah, it was quite a shot. East of the Rockies, you're on the air.
+Take care. Yeah, it was quite a shot. East of the Rockies, you're on the air. Hi.
 
 [02:26:27] Caller 15 (Bruce):  
-Hi.
+Hello?
 
 [02:26:27] Art Bell:  
-Hello. Hello.
+Hello.
 
 [02:26:28] Caller 15 (Bruce):  
-Is this Art?
+Hi, is this Art Bell?
 
 [02:26:29] Art Bell:  
 Yes.

@@ -688,10 +688,10 @@ Pyramids. Maybe they weren't tombs. Maybe as our physics predicts, they are huge
 If that is true, then it should be pointed out they ain't here anymore, and we are.
 
 [00:52:50] Richard C. Hoagland:  
-So maybe the problem was bigger than even they thought. In other words, there are escalating sets of problems. There's the short-term stuff of climate and weather and volcanoes, and the easiest way to get around volcanoes and earthquakes is not to live where they occur. All right, we know pretty well now where it's dangerous to live, and we know pretty well where climate-wise it's not good to try to maintain a civilization. But in terms of the biggest problem of all, I mean, let's
+So maybe the problem was bigger than even they thought. In other words, there are escalating sets of problems. There's the short-term stuff of climate and weather and volcanoes, and the easiest way to get around volcanoes and earthquakes is not to live where they occur. All right, we know pretty well now where it's dangerous to live, and we know pretty well where climate-wise it's not good to try to maintain a civilization. But in terms of the biggest problem of all, I mean, let's hit it right on the head.
 
 [00:53:22] Art Bell:  
-Hear about that. But wait a minute. Let's not leave what you just said.
+But, but, but, but, but wait a minute. Let's not leave what you just said.
 
 [00:53:24] Richard C. Hoagland:  
 Okay.
@@ -2148,7 +2148,7 @@ What were you convicted of?
 It was not a conviction, but I was thrown in for a machine gun that did not fire.
 
 [02:07:54] Art Bell:  
-You were thrown in for a machine gun that would not fire a round. Well, there are laws regarding the possession of machine guns. I don't know about whether it wouldn't fire or not, but I guess I've gone as far with that as I can. West of the Rockies, you're on the air with Richard C. Hoagland. Hi.
+You were thrown in for a machine gun that would not fire a round. Well, there are laws regarding the possession of machine guns. I don't know about whether it wouldn't fire or not, but I'm- I went- I guess I've gone as far with that as I can. West of the Rockies, you're on the air with Richard C. Hoagland. Hi.
 
 [02:08:15] Caller 8 (Richard):  
 Hi, Art. Hi, Richard. How y'all doing tonight?

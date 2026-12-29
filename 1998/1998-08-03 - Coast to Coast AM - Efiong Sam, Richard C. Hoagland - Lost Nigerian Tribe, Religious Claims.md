@@ -1475,13 +1475,13 @@ Alright, I believe people love to hear you twenty-four-seven. If you could ever 
 Well, I thank you for the vote of confidence. That's very nice, but again, I it's my view that this program belongs precisely where it is, in the night time, and I don't want to change that.
 
 [02:02:52] Art Bell:  
-On my international line, you are on the air.
+On my international line, you are on the air. Hello. Hello. Yes.
 
-[02:02:54] Caller 9:  
-Hello.
+[02:02:57] Caller 9:  
+Yes.
 
-[02:02:56] Art Bell:  
-Hello. Yes. Yes. Yes. Yes.
+[02:02:58] Art Bell:  
+Yes. Yes. Yes.
 
 [02:02:59] Caller 9:  
 Yes. I was calling about the photo that you said to take a look at.

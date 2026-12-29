@@ -695,7 +695,13 @@ Yeah,
 We've spent what is it? Over $150 billion so far, and with this war invasion of Iraq, and I can't imagine the U.S. spending that kind of financial capital and also human capital on something that wasn't absolutely essential to our national interest.
 
 [01:10:01] Art Bell:  
-Well, I notice that we say we're doing this for the people of Iraq, so they might have freedom, so that and then we're protecting their oil assets, and we're doing that for them as well. Now, other people make the argument that we are dying in Iraq, and we are. Our men and women are dying in Iraq, and gee, you know, I'm with you. I think it's all about oil, but we keep saying it's their oil. Do we really mean that, Richard?
+Well, I notice that we say we're doing this for the people of Iraq,
+
+[01:10:06] Richard Heinberg:  
+Right.
+
+[01:10:06] Art Bell:  
+So they might have freedom, so that and then we're protecting their oil assets, and we're doing that for them as well. Now, other people make the argument that we are dying in Iraq, and we are. Our men and women are dying in Iraq, and gee, you know, I'm with you. I think it's all about oil, but we keep saying it's their oil. Do we really mean that, Richard?
 
 [01:10:38] Richard Heinberg:  
 Well, in a sense, but you see, Iraq has immense foreign debts to repay-something in the order of $150 to $300 billion-and so much of that oil revenue-and and really, Iraqi oil production is still pretty low. It hasn't-it's-it's just barely gotten up to pre-war levels, if that. So most of that revenue is going to repay Iraqi debts, all in which are becoming ever steeper because, of course, we're helping them out by rebuilding the country.
@@ -1139,7 +1145,13 @@ Yeah. What I was wanting to ask you was, have according to Tesla's writings and 
 All right. You know, my guest is not going to be qualified to answer these sorts of questions. You may have researched it, Richard, in which case you're certainly welcome to give it a try. But there were rumors that Tesla had invented a way to transmit electricity through the air. You know, all that sort of. I'm sure you've heard it.
 
 [01:52:22] Richard Heinberg:  
-Right. Yeah. Actually, when I talked earlier about being at the U.S. Patent Office researching patents, it was Tesla's patents that I was researching, and yeah, he did definitely find a way to broadcast power. Now, whether it was going through the atmosphere or going through the ground was never clearly established. He had to discontinue his experiments because he ran out of funding.
+Right. Yeah. Actually, when I talked earlier about being at the U.S. Patent Office researching patents, it was Tesla's patents that I was researching.
+
+[01:52:31] Art Bell:  
+Uh-huh.
+
+[01:52:32] Richard Heinberg:  
+And yeah, he did definitely find a way to broadcast power. Now, whether it was going through the atmosphere or going through the ground was never clearly established. He had to discontinue his experiments because he ran out of funding.
 
 [01:52:48] Art Bell:  
 Well, we all know that when he died, the government rushed in, grabbed all the documents and writings of Tesla, and has kept them basically secret. And people, of course, imagine that he had the answer to the world's energy problems, and the government's hiding it away. I personally don't subscribe to it, but one never knows.
@@ -1265,7 +1277,13 @@ Yes, this is Terry.
 Hi, Terry.
 
 [02:00:32] Caller 10 (Terry):  
-I wonder, I work at San Diego State University, and we have developed a hybrid electric vehicle that we developed it 3 years ago, and it runs on biodiesel also, but it gets 80 miles per gallon, and it was made with off-the-shelf components.
+I wonder, I work at San Diego State University,
+
+[02:00:36] Art Bell:  
+Mm-hmm.
+
+[02:00:37] Caller 10 (Terry):  
+And we have developed a hybrid electric vehicle that we developed it 3 years ago, and it runs on biodiesel also, but it gets 80 miles per gallon, and it was made with off-the-shelf components.
 
 [02:00:51] Art Bell:  
 Okay.
@@ -2081,7 +2099,13 @@ Good morning, there, Richard.
 Yes. Hello.
 
 [02:46:26] Caller 19:  
-I just want to sum it up in two words here: national security. And the reason being, with their current state of political affairs and their war on terrorism, the you got to think about this for a moment. If we had Joe Schmuckatelli with some type of a free energy system or a real efficient power plant, you got to think about the freedom of mobility and the choke points. We're talking about you have to stop and get fuel. We have to go to the airports. We have to use our waterways. But if you have something that you don't have to stop for fuel, and you could put it in a car that could fly or an airplane, how our world political power is going to, you know, put up these choke points, roadblocks, and stop our freedom of mobility? And I don't see that happening. And besides, even if you have the technology available, you know, to drive a tank round trip from coast to coast, it wouldn't make much difference because the world political power structure, and you know, and the current infrastructure, you know, would cost enormous amount of money. It would take years to put it in the, you know, put it in the infrastructure, and meanwhile, we would rely on the oil to shift the magic bullet to the processing plant to produce something that's more efficient.
+I just want to sum it up in two words here: national security. And the reason being, with their current state of political affairs and their war on terrorism, the you got to think about this for a moment. If we had Joe Schmuckatelli with some type of a free energy system or a real efficient power plant, you got to think about the freedom of mobility and the choke points. We're talking about you have to stop and get fuel. We have to go to the airports. We have to use our waterways.
+
+[02:47:01] Art Bell:  
+That's right.
+
+[02:47:01] Caller 19:  
+But if you have something that you don't have to stop for fuel, and you could put it in a car that could fly or an airplane, how our world political power is going to, you know, put up these choke points, roadblocks, and stop our freedom of mobility? And I don't see that happening. And besides, even if you have the technology available, you know, to drive a tank round trip from coast to coast, it wouldn't make much difference because the world political power structure, and you know, and the current infrastructure, you know, would cost enormous amount of money. It would take years to put it in the, you know, put it in the infrastructure, and meanwhile, we would rely on the oil to shift the magic bullet to the processing plant to produce something that's more efficient.
 
 [02:47:51] Art Bell:  
 Richard,

@@ -125,13 +125,25 @@ Good morning, Art.
 Where are you?
 
 [00:34:54] Caller 2 (Chris):  
-This is Chris from Minnesota, where today it was 87 degrees and tomorrow it's supposed to be 42.
+This is Chris from Minnesota,
+
+[00:34:56] Art Bell:  
+Uh-huh.
+
+[00:34:56] Caller 2 (Chris):  
+where today it was 87 degrees and tomorrow it's supposed to be 42.
 
 [00:35:02] Art Bell:  
 What? What?
 
 [00:35:04] Caller 2 (Chris):  
-Yeah, it's just been bizarre. A couple of days ago it was 91, and yesterday it was about 68, and today was 87, and tomorrow it's supposed to be 42. But I wanted to talk with you about ANWR. I agree with you that the price of oil really has a huge impact on our economy, and I also agree.
+Yeah, it's just been bizarre. A couple of days ago it was 91, and yesterday it was about 68, and today was 87, and tomorrow it's supposed to be 42. But I wanted to talk with you about ANWR.
+
+[00:35:22] Art Bell:  
+Okay.
+
+[00:35:22] Caller 2 (Chris):  
+I agree with you that the price of oil really has a huge impact on our economy, and I also agree.
 
 [00:35:31] Art Bell:  
 Sir, it huge doesn't even do service to it. It controls our economy.
@@ -926,7 +938,13 @@ Well, yeah, they had this whole scenario, and it was all Eugene, and it was some
 Okay, well, let's talk a little bit about what's going on. Aren't you fighting a natural course of evolution? In other words, probably as isolated tribes early in human civilization, and if you look at how it occurred, we went from tribes to you know little organizations to little towns to little cities, and pretty soon cities and towns were trading with each other, products exchanging products and services, and then pretty soon regions began exchanging products, states you know one state to another when we had states, and then regions began to do trading, and then countries began to do trading back and forth, and soon, as you point out, it's headed toward a global economy. I mean, isn't this a natural evolution of our path?
 
 [01:42:05] John Zerzan:  
-It's progressed that way, but I don't think it's natural in the sense that it's the course of nature. It has happened that way, and it has enveloped us. But a lot of things, a lot of things developed, and then we decided they weren't such a good idea. Take slavery in this country; that was developing in the way it developed, and hardly anyone thought that there was anything much amiss until there were various revolts. There were the abolitionists, but for decades and decades, people thought they were crazy to resist the institution of slavery. I'm sure they said it's a natural institution. Slavery's been around forever. What's wrong with slavery? But we don't think that way now.
+It's progressed that way, but I don't think it's natural in the sense that it's the course of nature. It has happened that way, and it has enveloped us. But a lot of things, a lot of things developed, and then we decided they weren't such a good idea. Take slavery in this country; that was developing in the way it developed, and hardly anyone thought that there was anything much amiss until there were various revolts. There were the abolitionists, but for decades and decades, people thought they were crazy to resist the institution of slavery.
+
+[01:42:41] Art Bell:  
+Mm-hmm.
+
+[01:42:42] John Zerzan:  
+I'm sure they said it's a natural institution. Slavery's been around forever. What's wrong with slavery? But we don't think that way now.
 
 [01:42:50] Art Bell:  
 No, we don't. Oh, which means that we have progressed, right?

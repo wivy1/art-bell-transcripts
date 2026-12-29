@@ -116,7 +116,13 @@ No, demons are a whole different ball game.
 And one, I take it you care not to play.
 
 [00:10:10] Barbara McBeath:  
-No, I. You know why invite that kind of thing into your life? But ghosts are experienced by many people, sometimes over hundreds of years, and so, and they're very subtle. In fact, a lot of their activity you've got to watch for it; it can be missed.
+No, I. You know why invite that kind of thing into your life?
+
+[00:10:15] Art Bell:  
+Mm-hmm.
+
+[00:10:17] Barbara McBeath:  
+But ghosts are experienced by many people, sometimes over hundreds of years, and so, and they're very subtle. In fact, a lot of their activity you've got to watch for it; it can be missed.
 
 [00:10:37] Art Bell:  
 What, in your view, or would you even like to take a guess? Either one of you causes what was a human being instead of going on to wherever it is we're supposed to go to become a ghost?
@@ -1375,7 +1381,13 @@ Well, for us, yes. For everybody else, again, cell phone, just the internal mic 
 So, Terry's question went to triangulation of where the audio actually is emanating from.
 
 [01:06:39] Brendan Cook:  
-Does not work. Doesn't matter. Yeah, we have had the weirdest. We've had things where we audibly hear the voice, which is rare, but we audibly hear it, and it does not pick up on a recorder, or it only picks up on one. So, triangulating the source is a tad hard.
+Does not work. Doesn't matter. Yeah, we have had the weirdest. We've had things where we audibly hear the voice, which is rare, but we audibly hear it, and it does not pick up on a recorder, or it only picks up on one.
+
+[01:06:57] Art Bell:  
+Okay.
+
+[01:06:57] Brendan Cook:  
+So, triangulating the source is a tad hard.
 
 [01:07:02] Art Bell:  
 All right, let's move on to the next one, and this is entitled "Beautiful," I think. Is that right? That makes sense. "Let Me Go" was the first. Oh, be careful! I'm sorry, not beautiful. Be careful. Says be careful. I guess. Who wants to take that one?

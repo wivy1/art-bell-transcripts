@@ -1292,7 +1292,13 @@ Mm-hmm. Yeah, everything is connected. It sounds a little bit like a tautology, 
 Everything. Mm-hmm. It clearly seems to be the field that remote viewers work in. Have you looked carefully at remote viewing, skeptically at remote viewing, and what conclusions have you come to?
 
 [01:24:33] Dean Radin:  
-Well, remote viewing is not that different from telepathy and precognition and all the rest. While I've looked at all of the experiments in great gory detail. When you look at the whole batch of them, the reason why I just use the word psi is just the placeholder for some form of connected information flow. And the one point is your head, and the other points are anywhere in the universe, anywhere in space and time.
+Well, remote viewing is not that different from telepathy and precognition and all the rest. While I've looked at all of the experiments in great gory detail. When you look at the whole batch of them, the reason why I just use the word psi is just the placeholder for some form of connected information flow.
+
+[01:24:57] Art Bell:  
+Mm-hmm.
+
+[01:24:58] Dean Radin:  
+And the one point is your head, and the other points are anywhere in the universe, anywhere in space and time.
 
 [01:25:07] Art Bell:  
 So it would seem.
@@ -1484,7 +1490,13 @@ We call it the Love Study because in this case they're long-term bonded couples,
 Oh.
 
 [01:41:07] Dean Radin:  
-And so the partner of that patient is trained in something we call compassionate intention. It's to give the partner something to do for their loved one. To send them beneficial thoughts. They go through this training process, and then they practice it daily for three months, and then they come in the lab, and we see whether or not there's some kind of connection between the two at a distance. Not necessarily healing connection, but a physiological reaction.
+And so the partner of that patient is trained in something we call compassionate intention.
+
+[01:41:13] Art Bell:  
+Mm-hmm.
+
+[01:41:14] Dean Radin:  
+It's to give the partner something to do for their loved one. To send them beneficial thoughts. They go through this training process, and then they practice it daily for three months, and then they come in the lab, and we see whether or not there's some kind of connection between the two at a distance. Not necessarily healing connection, but a physiological reaction.
 
 [01:41:41] Art Bell:  
 And you find it?
@@ -1823,7 +1835,13 @@ Or they have performance anxiety, as you mentioned.
 Right.
 
 [02:02:26] Art Bell:  
-Right. So is that true across the board in psi? When you, I mean, across the world, we hear of these people with these incredible talents. And are there some of them that absolutely on demand can perform? I know there are yogis who can control their heartbeat and other aspects of their physiology. Right.
+Right. So is that true across the board in psi? When you, I mean, across the world, we hear of these people with these incredible talents.
+
+[02:02:35] Dean Radin:  
+Mm-hmm.
+
+[02:02:36] Art Bell:  
+And are there some of them that absolutely on demand can perform? I know there are yogis who can control their heartbeat and other aspects of their physiology. Right.
 
 [02:02:46] Dean Radin:  
 Right. Yes, some people can do it on demand. There - nobody's 100%, but some people are above chance often enough, and can do it on demand often enough that they have real talent. And also, the card tests are probably the worst kind of test to do this for.
@@ -2036,7 +2054,13 @@ Yeah, how I got involved in this.
 You had your own experience?
 
 [02:12:49] Dean Radin:  
-No, actually, I came from a purely scientific perspective. I was reading the articles and saying, "This is nonsense. We- this doesn't match anything that I've ever been taught. But if it's true, it would be really amazing." So I started doing experiments, and so people ask me what are my amazing psychic experiences, and the answer is the experiments that I did, not the personal things that happened to me, but the experiments that I did because they were controlled. And if you get an interesting result under controlled conditions, at least for me, that is much more powerful than something which happens spontaneously.
+No, actually, I came from a purely scientific perspective. I was reading the articles and saying, "This is nonsense. We- this doesn't match anything that I've ever been taught. But if it's true, it would be really amazing."
+
+[02:13:03] Art Bell:  
+Uh-huh.
+
+[02:13:04] Dean Radin:  
+So I started doing experiments, and so people ask me what are my amazing psychic experiences, and the answer is the experiments that I did, not the personal things that happened to me, but the experiments that I did because they were controlled. And if you get an interesting result under controlled conditions, at least for me, that is much more powerful than something which happens spontaneously.
 
 [02:13:29] Art Bell:  
 Oh, but you'd be surprised. You just wait till it happens.

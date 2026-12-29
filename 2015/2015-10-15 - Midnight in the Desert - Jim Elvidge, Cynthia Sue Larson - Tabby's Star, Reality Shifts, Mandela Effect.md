@@ -949,7 +949,19 @@ So what's happening is you're definitely, you know, obviously instructing your b
 True.
 
 [01:38:47] Cynthia Sue Larson:  
-But it doesn't explain why some of these other things would work, such as making a fist and then suddenly you can stick to your diet or resist temptation, that kind of thing. Right. And so there's definitely a bigger factor at work. So the fact that you're doing jumping jacks is not just working the body, but it's the body, mind, and spirit together. So that's what I would say. You're basically jumping. You're literally jumping into that reality where you've got that kind of energy. You're feeling. So I'm sure you've experienced this. You might not be feeling that great before you do the jumping jacks.
+But it doesn't explain why some of these other things would work, such as making a fist and then suddenly you can stick to your diet or resist
+
+[01:38:55] Art Bell:  
+I like that.
+
+[01:38:55] Cynthia Sue Larson:  
+temptation, that kind of thing.
+
+[01:38:57] Art Bell:  
+Right.
+
+[01:38:57] Cynthia Sue Larson:  
+And so there's definitely a bigger factor at work. So the fact that you're doing jumping jacks is not just working the body, but it's the body, mind, and spirit together. So that's what I would say. You're basically jumping. You're literally jumping into that reality where you've got that kind of energy. You're feeling. So I'm sure you've experienced this. You might not be feeling that great before you do the jumping jacks.
 
 [01:39:18] Art Bell:  
 That's right. It definitely helps. I'm not sure why. I just know it does. Now I'm not so sure that the fist helps avoid temptation, but I'll work on that one.
@@ -963,8 +975,8 @@ So Quantum Jumps must be quite an interesting book, I would think, huh?
 [01:39:36] Cynthia Sue Larson:  
 Yes, because I did my best to just pack it full of incontrovertible or uncontroversial, non-controversial research that people can all agree with. Is you know this is something that has been tested, it absolutely works. As well as, I actually love a lot of the mind matter interaction situations that people share. And so I've got the book starts out kind of normally, and then as you go through it, it gets weirder and weirder. You know, till it gets to the point where people are bilocating and avoiding tremendous accidents by teleportation. And what I'm suggesting is a lot of the things that you witness.
 
-[01:40:14] Art Bell:  
-Can I stop you for a second?
+[01:40:13] Art Bell:  
+Okay. Can I, can I stop you for a second?
 
 [01:40:16] Cynthia Sue Larson:  
 Sure. Yes.

@@ -569,10 +569,10 @@ Yes, they're crazy, aren't they?
 In their own way.
 
 [00:59:26] Art Bell:  
-In fact, they're
+As a matter of fact-
 
 [00:59:27] Edward A. Dames:  
-Afraid.
+They're afraid. They're afraid.
 
 [00:59:27] Art Bell:  
 You know, that's a good target for you, Ed. I- we keep saying that the North Koreans are crazy. Is it possible for you to take on as a remote viewing task finding out if, and I don't know how you would do this with remote viewing, if the top leadership of North Korea really is suicidally crazy?
@@ -1496,16 +1496,22 @@ Well, then that's more tantamount to an opportunistic invasion than anything els
 Well, I would call it a violation of the Prime Directive rather than your appellation.
 
 [02:05:32] Art Bell:  
-Well, so violation of the Prime Directive would be to help us or to avert this disaster in some way, right?
+Well, so violation of the Prime Directive would be to help us or to avert this disaster in some way, huh?
+
+[02:05:39] Edward A. Dames:  
+Right.
+
+[02:05:40] Art Bell:  
+Is that right?
 
 [02:05:40] Edward A. Dames:  
-That right, rather than to allow free will.
+Rather than to allow free will
 
 [02:05:44] Art Bell:  
-I mean, we're talking about its
+I mean, we're talking about-
 
 [02:05:45] Edward A. Dames:  
-Course.
+to run its course.
 
 [02:05:45] Art Bell:  
 Yeah, we're talking about Prime Directive like it's the law of the cosmos. It's something out of Star Trek.

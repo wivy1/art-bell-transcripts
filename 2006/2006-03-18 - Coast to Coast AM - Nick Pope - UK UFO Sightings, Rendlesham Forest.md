@@ -88,10 +88,10 @@ I am. In fact, I'm aware of the climatology situation, not only in the past but 
 Well, let me tell you, sir, when you start seeing headlines like "climate change irreversible" as Arctic sea ice fails to reform, that's important.
 
 [00:14:51] Caller 2:  
-Yes, but, Art. There's also an argument that
+Yes, but, Art. There's also an argument that if you-
 
 [00:14:56] Art Bell:  
-What what kind of arguments left?
+What? What kind of argument's left?
 
 [00:14:58] Caller 2:  
 Well, I know you want to sensationalize.
@@ -1482,7 +1482,13 @@ I believe they're accurate because Jim Penniston had his police notebook with hi
 I see.
 
 [01:20:11] Nick Pope:  
-And he was actually able to sketch the thing contemporaneously. When he then got back to the base, he took his notebook, and of course, he frankly his hand had been shaking. I think the drawings in his notebook are a little bit wobbly. But he immediately wrote up a better version, and so I think, given that this was sketched at the time by a security policeman, I think there is a fairly high degree of certainty that he got it pretty close.
+And he was actually able to sketch the thing contemporaneously.
+
+[01:20:15] Art Bell:  
+I'll be damned.
+
+[01:20:16] Nick Pope:  
+When he then got back to the base, he took his notebook, and of course, he frankly his hand had been shaking. I think the drawings in his notebook are a little bit wobbly. But he immediately wrote up a better version, and so I think, given that this was sketched at the time by a security policeman, I think there is a fairly high degree of certainty that he got it pretty close.
 
 [01:20:48] Art Bell:  
 I could not agree more, and I sure would like to see a copy of that shown to Jesse Marcel.

@@ -397,7 +397,13 @@ Oh, you're in London. Okay. How's the weather?
 The weather is absolutely wonderful today. I think it's going to go up into the 80s.
 
 [00:47:01] Art Bell:  
-Oh, really? Yeah. Usually, when people in London say it's wonderful, that means it's foggy, and that's wonderful weather. Ah, the 80s. All right. Anyway, great to have you on the program. I guess the place to begin is with your book and telling us what it means. What does it mean?
+Oh, really?
+
+[00:47:02] Adair Butchins:  
+Yeah.
+
+[00:47:02] Art Bell:  
+Usually, when people in London say it's wonderful, that means it's foggy, and that's wonderful weather. Ah, the 80s. All right. Anyway, great to have you on the program. I guess the place to begin is with your book and telling us what it means. What does it mean?
 
 [00:47:22] Adair Butchins:  
 Well, *The Numinous Legacy*.
@@ -1342,10 +1348,13 @@ Well, not really. Not really.
 No, because Penrose is another great mathematician. States that he believes in, he actually believes in the Big Bang. But the trouble is, nobody really knows what went on with the Big Bang. What we do have is a theory of inflation, which is also quite interesting, which can take us back to the steady state universe again.
 
 [02:17:09] Art Bell:  
-Now, I thought it took us back to the Carter administration. Listen, I've got a lot of people that want to talk to you and ask questions, and so you know I've dominated you. Let me bring in a few callers and let's see what they ask you. All right. Okay. All right. Good.
+Now, I thought it took us back to the Carter administration. Listen, I've got a lot of people that want to talk to you and ask questions, and so you know I've dominated you. Let me bring in a few callers and let's see what they ask you. All right?
+
+[02:17:23] Adair Butchins:  
+Okay.
 
 [02:17:24] Art Bell:  
-On the wild card line, you're on the air with Adair Butchins and Art Bell. Hello. Hello. Yes, sir. Hi.
+All right. Good. On the wild card line, you're on the air with Adair Butchins and Art Bell. Hello. Hello. Yes, sir. Hi.
 
 [02:17:30] Adair Butchins:  
 Hi.
@@ -1518,8 +1527,11 @@ Good evening, gentlemen.
 [02:27:17] Art Bell:  
 Good evening.
 
+[02:27:18] Adair Butchins:  
+Good evening.
+
 [02:27:18] Caller 7:  
-Good evening. Hi, I'm calling from Arkansas. I'm on my way from Tennessee.
+Hi, I'm calling from Arkansas. I'm on my way from Tennessee.
 
 [02:27:22] Art Bell:  
 Okay.

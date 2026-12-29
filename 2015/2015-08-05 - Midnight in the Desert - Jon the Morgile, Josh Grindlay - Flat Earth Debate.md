@@ -794,10 +794,10 @@ No. Okay.
 It does, Jon.
 
 [00:49:21] Jon the Morgile:  
-You're talking about the precession of the equinoxes, but that's
+You're talking about the precession of the equinoxes, but-
 
 [00:49:25] Josh Grindlay:  
-That's exactly what I'm talking about. That's what makes the North Star no longer the North Star. The ancient Egyptians didn't have a north star to line up north on building the great pyramids. The North Star was way off. Polaris, rather, the star was there, of course, but it was no longer lined up with the spin axis of the earth. All of this is well known.
+That's, that's exactly what I'm talking about. That's what makes the North Star no longer the North Star. The ancient Egyptians didn't have a north star to line up north on building the great pyramids. The North Star was way off. Polaris, rather, the star was there, of course, but it was no longer lined up with the spin axis of the earth. All of this is well known.
 
 [00:49:46] Jon the Morgile:  
 So you were around back then.

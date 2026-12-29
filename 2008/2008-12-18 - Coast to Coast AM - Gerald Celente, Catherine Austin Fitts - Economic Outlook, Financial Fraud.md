@@ -338,7 +338,13 @@ He's terrific.
 Yeah, he is terrific. But he actually thinks we're headed for a great big D depression. He believes that things could deteriorate to the point where we would have toward the end of the hour. He suggested another revolution. We could have areas seceding from the United States, like California, for example. It could really get that bad. He believes. Do you share any part of that point of view?
 
 [00:43:52] Catherine Austin Fitts:  
-I think it's a possibility. I don't think it's the most likely scenario for 2009.
+I think it's a possibility.
+
+[00:43:54] Art Bell:  
+Really?
+
+[00:43:54] Catherine Austin Fitts:  
+I don't think it's the most likely scenario for 2009.
 
 [00:43:58] Art Bell:  
 Good.

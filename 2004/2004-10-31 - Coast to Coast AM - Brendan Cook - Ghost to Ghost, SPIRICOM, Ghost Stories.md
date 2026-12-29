@@ -1453,8 +1453,8 @@ Really?
 [02:03:12] Caller 17 (Tim):  
 Yeah. And I said, "Oh yeah, Hardtail, yeah, yeah." He goes, "Well, just be careful, drive slowly." And then he walked away, and then he made a U turn. I was in shock because that was the first time I saw a ghost. And as he, I looked up. He passed by me, and about a sec, two seconds later, I looked up, looked in my rearview mirror, and I was, "What the heck?" I got out of the car, looked up the hill, no police car.
 
-[02:03:41] Art Bell:  
-Yes. Okay. I'll tell you something. I've had. Lot of communication from law enforcement, and you would expect that, wouldn't you, in this business, this ghost business? I mean, they're on duty frequently, second and third shifts. You know, the graveyard shift, right? And they see things. A large percentage of them see things, and they won't talk about it generally until they're retired. But they do indeed see things. East of the Rockies, you're on the air. Hello.
+[02:03:40] Art Bell:  
+Mm-hmm. Yes. Okay. I'll tell you something. I've had a lot of communication from law enforcement, and you would expect that, wouldn't you, in this business, this ghost business? I mean, they're on duty frequently, second and third shifts. You know, the graveyard shift, right? And they see things. A large percentage of them see things, and they won't talk about it generally until they're retired. But they do indeed see things. East of the Rockies, you're on the air. Hello.
 
 [02:04:16] Caller 18 (Tammy):  
 Hello. This is Tammy from Sedalia, Missouri.

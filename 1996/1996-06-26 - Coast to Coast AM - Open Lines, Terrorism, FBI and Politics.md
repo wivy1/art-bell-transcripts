@@ -2730,10 +2730,16 @@ And I know that you've had jobs. We, sir, are electrical beings ourselves, right
 Where are we headed?
 
 [02:45:02] Caller 40 (Mitch, the Magic Christian):  
-Well, I was just wondering. You know, most people who know a little bit about electricity and who have any soul at all have at least given passing thought to the plus-negative, good and evil connection. You know, whether there's a whether there is at
+Well, I was just wondering. You know, most people who know a little bit about electricity and who have any soul at all have at least given passing thought to the plus-negative, good and evil connection. You know,
+
+[02:45:14] Art Bell:  
+Yeah.
+
+[02:45:14] Caller 40 (Mitch, the Magic Christian):  
+whether there's a whether there is at-
 
 [02:45:17] Art Bell:  
-A z d z yin and yang.
+AC, DC, yin and yang.
 
 [02:45:19] Caller 40 (Mitch, the Magic Christian):  
 Right. Exactly.

@@ -312,13 +312,19 @@ Well, I'm calling because of his epiphany, his experience.
 Yes.
 
 [00:34:05] Caller 6 (Kathy):  
-And I think that there are people. I know that people doubt that we even went to the moon. So by interviewing him and having him explain that on the way his way back.
+And I think that there are people. I know that people doubt that we even went to the moon. So by interviewing him and having him explain that on the way his way back
 
-[00:34:16] Art Bell:  
-All right. Well, I yes that
+[00:34:17] Art Bell:  
+All right. Well, I-
+
+[00:34:17] Caller 6 (Kathy):  
+Earth.
+
+[00:34:18] Art Bell:  
+Yes, um-
 
 [00:34:19] Caller 6 (Kathy):  
-He had this experience. That's proving also that he was in such a state that he went into a cosmic consciousness experience. So that it's not only proving that we did go to the moon, but also that there is such an experience as an epiphany. And I was upset one time when someone called in and talked about his experience, and you cut him off. And this is a very-it can be a spiritual emergency, which is what people go through, and often they never have a chance to tell anyone about it, and they don't realize that there are other people who have these types of experiences. And when you interviewed Betty, Betty Eadie, she talked about these experiences, and hers was a near-death experience, but it's the same. It can be the same type of emergency that people go through, and they need help, and they need to know-not all of them, but some of them need to know that there are others who do have experiences like this, and they don't know who to talk to.
+that he had this experience. That's proving also that he was in such a state that he went into a cosmic consciousness experience. So that it's not only proving that we did go to the moon, but also that there is such an experience as an epiphany. And I was upset one time when someone called in and talked about his experience, and you cut him off. And this is a very-it can be a spiritual emergency, which is what people go through, and often they never have a chance to tell anyone about it, and they don't realize that there are other people who have these types of experiences. And when you interviewed Betty, Betty Eadie, she talked about these experiences, and hers was a near-death experience, but it's the same. It can be the same type of emergency that people go through, and they need help, and they need to know-not all of them, but some of them need to know that there are others who do have experiences like this, and they don't know who to talk to.
 
 [00:35:19] Art Bell:  
 Well, all right, that's why Edgar Mitchell is there in the first place, and that's why he established the institute that he did for people who have had this. But I must tell you, I know there's a bunch of people. I'm not one of them who think we didn't go to the moon. Their case is to some degree bolstered by, in my opinion, by what Edgar said on the show once, and that was that he had few memories of the emotions and what he felt and what he thought about when he was on the moon. I mean that sounded strange to me. Now that may have been part of what happened to Edgar and what he went through in this epiphany that she was just talking about. It may all be part of it. I don't know, but it kind of bolstered the cases, the case that people make, saying we didn't go to the moon. He should be able to remember all the details. Maybe not. Wildcard line, you're on the air. Hi.
@@ -1055,7 +1061,13 @@ No, I don't see that in conflict in principle. It really depends on the degree t
 Sure.
 
 [01:20:03] Brian Greene:  
-We scientists go about the world, and through thought and experiment, try to figure out the basic laws. We try to figure out why it is that your table is solid. Why it is that air allows us light to trans is transparent to light and so forth. Now we have made fantastic progress and we understand an enormous amount about the physical universe from the scales of galaxies down to the microscopic scale of subatomic particles. Who's to say that God didn't put it all in place for us and all we're doing is revealing the handiwork of this divine being? How can science ever rule that out? Because the divine being could have set it up so that we would find exactly what we find. This is an unfalsifiable notion and therefore one that we have to allow as a possibility. So there's no way that science will ever rule this out. Do we need this divine being? So far, I see no need for it. But you know, as I'm quick to say, whenever I mention that, I always, in the back of my mind, apologize to this divine being in case he's listening in. So I allow for this, but I feel like I don't require it in any of the work that I do. Now, if you have a Bible thumper who wants to say that creationism is right and evolution is wrong, if you have a Bible thumper who wants to say, indeed, that the earth and the heavens were all created in six ordinary days and then the divine being rested on the seventh,
+We scientists go about the world, and through thought and experiment, try to figure out the basic laws. We try to figure out why it is that your table is solid. Why it is that air
+
+[01:20:15] Art Bell:  
+Yes.
+
+[01:20:15] Brian Greene:  
+allows us light to trans- is transparent to light and so forth. Now we have made fantastic progress and we understand an enormous amount about the physical universe from the scales of galaxies down to the microscopic scale of subatomic particles. Who's to say that God didn't put it all in place for us and all we're doing is revealing the handiwork of this divine being? How can science ever rule that out? Because the divine being could have set it up so that we would find exactly what we find. This is an unfalsifiable notion and therefore one that we have to allow as a possibility. So there's no way that science will ever rule this out. Do we need this divine being? So far, I see no need for it. But you know, as I'm quick to say, whenever I mention that, I always, in the back of my mind, apologize to this divine being in case he's listening in. So I allow for this, but I feel like I don't require it in any of the work that I do. Now, if you have a Bible thumper who wants to say that creationism is right and evolution is wrong, if you have a Bible thumper who wants to say, indeed, that the earth and the heavens were all created in six ordinary days and then the divine being rested on the seventh,
 
 [01:21:37] Art Bell:  
 Yes,
@@ -1395,10 +1407,10 @@ Possibly, that's right. So many things that we know about in our universe may si
 Didn't happen.
 
 [01:44:05] Brian Greene:  
-May not have happened. Things may be very different. In fact, to tell you the truth, there's a very speculative theory by a fella out of Princeton University and another in Cambridge, which suggests a whole new picture for the Big Bang based on these slices of bread. It says that the Big Bang never happened as we've currently described it in science. The Big Bang instead resulted when two of these slices, we call them membranes, two of these membrane universes slammed into each other. It's known as the Big Splat, if you will, instead of the Big Bang
+May not have happened. Things may be very different. In fact, to tell you the truth, there's a very speculative theory by a fella out of Princeton University and another in Cambridge, which suggests a whole new picture for the Big Bang based on these slices of bread. It says that the Big Bang never happened as we've currently described it in science. The Big Bang instead resulted when two of these slices, we call them membranes, two of these membrane universes slammed into each other. It's known as the Big Splat, if you will, instead of the Big Bang.
 
-[01:44:39] Art Bell:  
-Splat.
+[01:44:38] Art Bell:  
+The Big Splat.
 
 [01:44:40] Brian Greene:  
 So these two membranes slam into each other, and that is what we have long since been calling the Big Bang. The Bang is the Splat. Again, very speculative. Many people in the field do not believe this theory, but it is worth throwing out as one of the ideas that people are coming up with.

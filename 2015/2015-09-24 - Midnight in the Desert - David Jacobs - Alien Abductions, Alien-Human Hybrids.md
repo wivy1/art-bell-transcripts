@@ -254,7 +254,19 @@ Correct.
 And yet, this would appear to be a message.
 
 [00:37:35] David Jacobs:  
-Well, it's not a message telling us to do anything or that there's something about the Earth. That's where most messages are these days. Or giving them the chemical analysis, how to do a chemical analysis of some bizarre something or other, or physical or astronomical. This is just soon we're all going to be together, you know. And a lot of abductees have reported this, but you can't really take it as a message. It's just something that is said. And but we never knew what soon meant. Well, in the book that I just published a couple of weeks ago, "Walking Among Us," I think that the change that we're in the change now, and it started in when I first-I don't know when it started-but I first started hearing accounts starting in 19- in 2003 that I had never heard before. Now, I have done-I've looked at 1,150 different incidents with people,
+Well, it's not a message telling us to do anything
+
+[00:37:41] Art Bell:  
+No.
+
+[00:37:41] David Jacobs:  
+Or that there's something about the Earth.
+
+[00:37:43] Art Bell:  
+Right.
+
+[00:37:43] David Jacobs:  
+That's where most messages are these days. Or giving them the chemical analysis, how to do a chemical analysis of some bizarre something or other, or physical or astronomical. This is just soon we're all going to be together, you know. And a lot of abductees have reported this, but you can't really take it as a message. It's just something that is said. And but we never knew what soon meant. Well, in the book that I just published a couple of weeks ago, "Walking Among Us," I think that the change that we're in the change now, and it started in when I first-I don't know when it started-but I first started hearing accounts starting in 19- in 2003 that I had never heard before. Now, I have done-I've looked at 1,150 different incidents with people,
 
 [00:38:42] Art Bell:  
 Right.

@@ -170,7 +170,25 @@ But on the other hand, he still is a key government witness. You become vulnerab
 Sure.
 
 [00:12:01] Chris Ruddy:  
-Are they looking for exotic drugs like ricin that could cause cardiac?
+You would-
+
+[00:12:01] Art Bell:  
+Are they gon- Are-
+
+[00:12:01] Chris Ruddy:  
+look for exotic drugs like-
+
+[00:12:03] Art Bell:  
+Yep.
+
+[00:12:03] Chris Ruddy:  
+ricin that could-
+
+[00:12:04] Art Bell:  
+Yep.
+
+[00:12:04] Chris Ruddy:  
+cause cardiac-
 
 [00:12:05] Art Bell:  
 Are they doing that?

@@ -418,7 +418,13 @@ Now backwards, we don't have any of that dad, dad, dad, dad, dad. Backwards, she
 Of course.
 
 [00:32:52] David John Oates:  
-So here we go. David, help me. That should be fairly clear.
+So here we go. David, help me.
+
+[00:33:01] Art Bell:  
+Oh my God.
+
+[00:33:12] David John Oates:  
+And that should be fairly clear.
 
 [00:33:13] Art Bell:  
 Oh, it was. Oh God. Give it to me again if you would at regular speed backwards.

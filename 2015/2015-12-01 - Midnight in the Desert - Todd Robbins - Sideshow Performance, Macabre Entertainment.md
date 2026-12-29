@@ -1564,8 +1564,17 @@ And if
 [02:00:53] Art Bell:  
 That can't be.
 
+[02:00:53] Todd Robbins:  
+Yeah.
+
 [02:00:55] Todd Robbins:  
-If you just Google me, chances are you'll see me with a nail in my nose.
+If you, if you just Google me,
+
+[02:00:55] Art Bell:  
+Can't be.
+
+[02:00:57] Todd Robbins:  
+chances are you'll see me with a nail in my nose.
 
 [02:01:00] Art Bell:  
 No, wait a minute. Hold on here. If I just take the end of a pen, ugly as that may seem, and I hold that straight into my nose, there's no way. If I drive a nail in there, it's going. Oh, where's it going?

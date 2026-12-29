@@ -740,7 +740,19 @@ Oh, I did my full time in the federal system. You they don't they have a thing c
 Well, then why aren't you totally free? Why do you have conditions?
 
 [01:12:11] Kevin Mitnick:  
-Because that's how it is. You still have a federal statute gives the federal judge power to impose a condition of impose terms and conditions of supervised release even after you did all your time. In the system that everyone is really familiar with, which is called parole, which they don't have in the federal system, is where you're sentenced to say five years. You do three, and you get out, and you do two under supervision. In the federal system, you get sentenced to five years. You do four year four and a half years, and you still get three extra years of supervision. And interestingly, if you violate a term or condition of supervised release, even after you did all your time, the judge could actually has the power to impose a new prison sentence, and then when you get out, give you another term of supervised release. Wow! It's a very interesting system that the public is probably not aware of.
+Because that's how it is. You still have a federal statute gives the federal judge power to impose a condition of impose terms and conditions of supervised release even after you did all your time. In the system that everyone is really familiar with, which is called parole, which they don't have in the federal system, is where you're sentenced to say five years.
+
+[01:12:35] Art Bell:  
+Right.
+
+[01:12:35] Kevin Mitnick:  
+You do three, and you get out, and you do two under supervision.
+
+[01:12:37] Art Bell:  
+Right.
+
+[01:12:38] Kevin Mitnick:  
+In the federal system, you get sentenced to five years. You do four year four and a half years, and you still get three extra years of supervision. And interestingly, if you violate a term or condition of supervised release, even after you did all your time, the judge could actually has the power to impose a new prison sentence, and then when you get out, give you another term of supervised release. Wow! It's a very interesting system that the public is probably not aware of.
 
 [01:13:06] Art Bell:  
 I certainly wasn't. All right, you were a hacker. A lot of people argue about what a hacker is. What is the accurate definition from you of what a hacker is?
@@ -860,7 +872,19 @@ You could basically pop in on anybody's telephone conversation without their kno
 Wait a minute now. Wait a minute now. It seems to me that in order to do such thing, even for law enforcement, even for the feds, you've got to have reasonable suspicion. Go to a judge and get a line tap authorization, right?
 
 [01:26:25] Kevin Mitnick:  
-Art, no. This system anyone could have access, but just by knowing how to do it, that no court order needed. In fact, one of the informants that was working against, you know, that was helping the FBI collect evidence against me during their investigation, he they he was in trouble himself. And when they executed a search warrant, they seized the manuals which he needed to access the system to essentially conduct intercepts or wiretaps from a remote location, and what the FBI ended up doing was actually giving him the manuals back when he was working for their interest. So this informant was actually using SAS to monitor people and collect the information to pass to the FBI.
+Art, no. This system anyone could have access, but just by knowing how to do it, that no court order needed. In fact, one of the informants that was working against, you know, that was helping the FBI
+
+[01:26:41] Art Bell:  
+Yeah.
+
+[01:26:41] Kevin Mitnick:  
+collect evidence against me during their investigation,
+
+[01:26:44] Art Bell:  
+Yeah.
+
+[01:26:45] Kevin Mitnick:  
+he- they- he was in trouble himself. And when they executed a search warrant, they seized the manuals which he needed to access the system to essentially conduct intercepts or wiretaps from a remote location, and what the FBI ended up doing was actually giving him the manuals back when he was working for their interest. So this informant was actually using SAS to monitor people and collect the information to pass to the FBI.
 
 [01:27:20] Art Bell:  
 And the FBI knew that.

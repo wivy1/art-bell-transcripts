@@ -1030,7 +1030,13 @@ In Wheat Ridge, W H E A T R I D G E, Colorado, zip code eight zero zero three th
 That is correct, and there is a phone number there. Did you?
 
 [01:24:08] Art Bell:  
-There is area code 303-620-7100. Right. Is that correct? All right. Good.
+There is area code 303-620-7100.
+
+[01:24:15] Charles Duke:  
+Right.
+
+[01:24:16] Art Bell:  
+Is that correct? All right. Good.
 
 [01:24:18] Charles Duke:  
 That is all correct.

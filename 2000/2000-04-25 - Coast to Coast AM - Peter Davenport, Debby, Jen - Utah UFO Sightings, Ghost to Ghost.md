@@ -644,7 +644,13 @@ So what I do on the side? Well, anyway, one of my clients, she says... I got to 
 Uh huh. Yes.
 
 [00:29:05] Caller 1 (Marshall):  
-She says, yeah, we caught. He was the one that got killed out in the street. I says, oh yeah. She says, next time I come down, I'll bring a photograph of him. Oh boy. Okay. I knew his last name and everything after this, so here she brings his photograph to me, and here's this old man with this Dick Tracy hat, just exactly what we've been seeing. So what I ended up doing, I says, I just held the picture to my wife. You know this guy, and she freaked out. She said, "That's the guy."
+She says, yeah, we caught. He was the one that got killed out in the street. I says, oh yeah. She says, next time I come down, I'll bring a photograph of him.
+
+[00:29:13] Art Bell:  
+Oh boy.
+
+[00:29:13] Caller 1 (Marshall):  
+Okay. I knew his last name and everything after this, so here she brings his photograph to me, and here's this old man with this Dick Tracy hat, just exactly what we've been seeing. So what I ended up doing, I says, I just held the picture to my wife. You know this guy, and she freaked out. She said, "That's the guy."
 
 [00:29:37] Art Bell:  
 And the children?
@@ -1916,7 +1922,13 @@ Thank you.
 Take care. That's not good. I mean, nuns, as I said, they're supposed to proceed without passing go. And if they don't, then you know what's in store for us, right? Who have lived the lesser life. East of the Rockies, you're on the air. Hello.
 
 [01:48:05] Caller 13 (Stephen):  
-Hi. Hi, I want to say I love the show.
+Hi.
+
+[01:48:06] Art Bell:  
+Hi.
+
+[01:48:06] Caller 13 (Stephen):  
+Hey, Art, I want to say I love the show.
 
 [01:48:08] Art Bell:  
 Thank you. I can barely hear you.
@@ -2861,10 +2873,22 @@ No one told her. I gotta run. We're out. All right. Thank you very much. And I'l
 Oh, I tell you, this computer, it's really doing weird stuff tonight, and I'm not surprised. I'm really not surprised at all. When we talk of the things that we have talked of this night, strange things happen. It's like an invitation. Every time, never fails. First-time caller line, you're on the air. Hi.
 
 [02:52:52] Caller 23:  
-Yes, hello, Art. Hello. Yeah, I'm a former Navy, and this is a story that happened to me when we were stationed in the Tonkin Gulf.
+Yes, hello, Art.
+
+[02:52:53] Art Bell:  
+Hello.
+
+[02:52:54] Caller 23:  
+Yeah, I'm a former Navy, and this is a story that happened to me when we were stationed in the Tonkin Gulf.
 
 [02:53:05] Art Bell:  
-You were on a ship in the Tonkin Gulf. Right.
+You were on a ship in the Tonkin Gulf.
+
+[02:53:07] Caller 23:  
+Right.
+
+[02:53:07] Art Bell:  
+Okay.
 
 [02:53:07] Caller 23:  
 It was. It was in 1973. My ship was the USS Savannah, AOR-4.

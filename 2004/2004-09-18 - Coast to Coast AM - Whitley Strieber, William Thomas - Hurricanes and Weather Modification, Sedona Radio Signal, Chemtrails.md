@@ -541,7 +541,13 @@ Citing everything is fine. Go back to sleep. No problems. But they would not rel
 Citing what?
 
 [01:09:24] William Thomas:  
-Citing trust us, everything's fine. Well, the local people did not trust them. Everything was not fine. It made national press, and so an individual in the town collected some of the fallout. We're talking chemtrail fallout through rain samples, and he took them to an independent lab and had them analyzed, and sent me the test report. And the lab test report showed levels of aluminum seven times higher than the provincial permissible safety limits. This was a town away from industrial areas.
+Citing trust us, everything's fine. Well, the local people did not trust them. Everything was not fine. It made national press.
+
+[01:09:34] Art Bell:  
+Yes.
+
+[01:09:34] William Thomas:  
+And so an individual in the town collected some of the fallout. We're talking chemtrail fallout through rain samples, and he took them to an independent lab and had them analyzed, and sent me the test report. And the lab test report showed levels of aluminum seven times higher than the provincial permissible safety limits. This was a town away from industrial areas.
 
 [01:10:03] Art Bell:  
 Is there a way this could have occurred naturally?
@@ -559,7 +565,13 @@ No, but it's pretty strong. We have seven times provincial safety limits of a ma
 Highly reflective quartz. So, what would be the theory there? Perhaps reflecting sunlight or reflecting something?
 
 [01:10:51] William Thomas:  
-Well, that's exactly right. We have the Hughes patent in the early '90s. The actual blueprint for the reduction of global warming by spreading sunlight reflectant materials in the upper atmosphere. They were talking about aluminum, actually aluminum oxide, and of course quartz is also highly reflective. So it matched our criteria for the patent.
+Well, that's exactly right. We have the Hughes patent in the early '90s. The actual blueprint for the reduction of global warming by spreading sunlight reflectant materials in the upper atmosphere. They were talking about aluminum, actually aluminum oxide.
+
+[01:11:07] Art Bell:  
+Right.
+
+[01:11:08] William Thomas:  
+And of course quartz is also highly reflective. So it matched our criteria for the patent.
 
 [01:11:14] Art Bell:  
 All right.

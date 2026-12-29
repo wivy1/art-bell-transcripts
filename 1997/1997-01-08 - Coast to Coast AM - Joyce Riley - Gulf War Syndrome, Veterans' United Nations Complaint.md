@@ -855,7 +855,13 @@ Right, right. You have your whole circle, and influential, creeping in, infiltra
 Well, yes. All right. Thank you. That too has been going on through many administrations. I do not think Bill Clinton is a Nazi fascist, nor do I think was George Bush. However, we well know that our government does all kinds of things and has done all kinds of things that most Americans would have thought to be totally, completely, utterly unthinkable. My God, to experiment on children, pregnant women, that sort of thing. People don't talk about it a lot because it's almost beyond the pale, not almost is beyond the pale, and they don't want to believe that of their own government. I have come to see very little difference between administrations at the top. How much real difference is there between George Bush and Bill Clinton? Barely any that I can delineate, and I mean barely any. First-time caller line, you're on the air.
 
 [01:36:31] Caller 8 (Gary):  
-Oh, hi. Hi. You haven't talked about the- this is Gary from Tanana.
+Oh, hi.
+
+[01:36:31] Art Bell:  
+Hi.
+
+[01:36:33] Caller 8 (Gary):  
+You haven't talked about the- this is Gary from Tanana.
 
 [01:36:38] Art Bell:  
 Ah yes, Gary.
@@ -1427,10 +1433,10 @@ Somebody out there might tell me if pouring salt, all this salt on this cursed d
 Once again, here I am. It's another song I'm hooked on. I don't know why. I always have been hooked on this.
 
 [02:07:01] Art Bell:  
-All right, back to it we go. East of the Rockies, you're on the air. Ah, wait a minute, let me try it over here. East of the Rockies, you're on the air.
+All right, back to it we go. East of the Rockies, you're on the air. Ah, wait a minute, let me try it over here. East of the Rockies, you're on the air. Hello.
 
 [02:07:11] Caller 19:  
-Hello. Hello.
+Hello.
 
 [02:07:12] Art Bell:  
 Hi. Turn your radio off, sir. There you go. All right.
@@ -2230,10 +2236,10 @@ He's a friend of mine.
 [02:43:16] Art Bell:  
 All right, my friend. Thank you very much. And again, you know, nothing bothers me less than all these shots that are being taken at me. As a matter of fact, I kind of consider it a badge of honor. I love open line talk radio. Sure, it's strange. Sure, you hear from the fringe element, the strange folks out there. Sometimes it works out. Sometimes it doesn't. But it's live, it's unscreened, and it's as real as it gets.
 
-And when some of the other talk show hosts out there figure out that they don't have to have a little TV screen in front of them with a bunch of little soldiers lined up who are either going to agree with them or disagree with them, but have been carefully screened to be talking about what they want to talk about and generally to agree with them. When they figure out they can do a talk show without having all of that, they'll do a better talk show. Until then, they're going to feel threatened. East of the Rockies, you're on the air.
+And when some of the other talk show hosts out there figure out that they don't have to have a little TV screen in front of them with a bunch of little soldiers lined up who are either going to agree with them or disagree with them, but have been carefully screened to be talking about what they want to talk about and generally to agree with them. When they figure out they can do a talk show without having all of that, they'll do a better talk show. Until then, they're going to feel threatened. East of the Rockies, you're on the air. Hello.
 
-[02:44:27] Caller 34:  
-Hello. Hello. Here's a magazine. The latest issue of Extra, and the latest issue of Covert Action Quarterly. I guess the only place you can get them is like a store like Borders.
+[02:44:28] Caller 34:  
+Hello. Here's a magazine. The latest issue of Extra, and the latest issue of Covert Action Quarterly. I guess the only place you can get them is like a store like Borders.
 
 [02:44:38] Art Bell:  
 Excuse me, Covert Action Quarterly.

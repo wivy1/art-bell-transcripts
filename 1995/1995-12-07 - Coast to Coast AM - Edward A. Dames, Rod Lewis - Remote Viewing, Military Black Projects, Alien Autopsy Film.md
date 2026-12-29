@@ -811,7 +811,13 @@ Yeah, I think also the point where they were the researchers experiencing only 1
 That's right. That's how effective- That's what your tax dollars paid for. That degree of effectiveness, as professional officers, we would not have stuck with something that was ineffective for that many years. This thing really worked.
 
 [01:23:26] Art Bell:  
-Well, in a way, though, what you're doing makes what Orwell predicted and wrote about pale by comparison. I wonder what kind of world Major Dames' world would be. It'd be a different place, that's for certain. Major, I want to thank you again. Thank you for being here. You take care. There you have it, everybody. That's Major Ed Dames of Psi Tech. He took it from the military into the private sector. And remember, Mister Unabomber, he's checking his mail.
+Well, in a way, though, what you're doing makes what Orwell predicted and wrote about pale by comparison. I wonder what kind of world Major Dames' world would be. It'd be a different place, that's for certain. Major, I want to thank you again. Thank you for being here.
+
+[01:23:43] Edward A. Dames:  
+The pleasure was mine.
+
+[01:23:44] Art Bell:  
+You take care. There you have it, everybody. That's Major Ed Dames of Psi Tech. He took it from the military into the private sector. And remember, Mister Unabomber, he's checking his mail.
 
 [01:23:59] Art Bell:  
 We'll be back.
@@ -1192,7 +1198,13 @@ And
 He explains the Tunguska event. And I, I, I have to tend to agree with his assessment that it was an impactor, an asteroid, or something comet.
 
 [01:52:21] Art Bell:  
-All right, let's let's try. All right, good. Let's try the phones and see where we go. East of the Rockies, you're on the air with Dr. Rod Lewis. Hello. No, you're not. First-time caller line. You're on the air with Dr. First time callers. Area 702-727-1222. Would you please turn your radio off, number one? Okay, good. Tim, only your first name, and where are you calling from?
+All right, let's let's try. All right, good. Let's try the phones and see where we go. East of the Rockies, you're on the air with Dr. Rod Lewis. Hello. No, you're not. First-time caller line. You're on the air with Dr. First time callers. Area 702-727-1222. Would you please turn your radio off, number one?
+
+[01:52:41] Caller 7 (Tim):  
+It's off, Art.
+
+[01:52:42] Art Bell:  
+Okay, good. Tim, only your first name, and where are you calling from?
 
 [01:52:46] Caller 7 (Tim):  
 I'm calling from Phoenix, Arizona.

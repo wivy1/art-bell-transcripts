@@ -782,7 +782,13 @@ Sure.
 Due to your marvelous program, and I like to think my marvelous books, and other people, of course, who have been doing the same work in this field. But he feels it is something that is happening with each generation. He also said that mystical experience. Now that includes, of course, hearing your father's voice after he's passed, seeing a ghost, and 30, almost 40% in that national survey said they'd seen a ghost. Now that is the national, that is the person on the street. 40%, 39.9. But that's also apparitions of Mother Mary, saints, and so forth. Now the interesting thing there is that it's happening more to unchurched people than church people.
 
 [01:13:24] Art Bell:  
-You know, although waiting on the phone, but one thing to interject: if I'm a devout Catholic, for example, and I see a kind of a wispy, smoky, obvious apparition appear before me. I'm probably going to think it's a message from Mary, or it's a sign from God, or it's something to do with my deep faith. If I'm not a Catholic, I'm probably going to think it's some sort of ghost. If I'm not a believer at all, I'm probably going to think I didn't digest something properly and dismiss it.
+You know, although waiting on the phone, but one thing to interject: if I'm a devout Catholic, for example, and I see a kind of a wispy, smoky, obvious apparition appear before me. I'm probably going to think it's a message from Mary, or it's a sign from God, or it's something to do with my deep faith. If I'm not a Catholic, I'm probably going to think it's some sort of ghost. If I'm not a believer at all, I'm probably going to think I didn't digest something properly -
+
+[01:14:03] Brad Steiger:  
+Right.
+
+[01:14:03] Art Bell:  
+- and dismiss it.
 
 [01:14:05] Brad Steiger:  
 So the fascinating thing is that those messages from Mary or whomever are happening more to unchurched than churched people, according to this survey, and I found that fascinating.

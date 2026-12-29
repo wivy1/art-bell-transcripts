@@ -406,7 +406,7 @@ All right. Good. Bob Lazar also describes technology somewhat similar to what yo
 Possible, but look, I tend to believe that we have other beings here. Understand, before 1952, the the we didn't have these things, but we had reports of them. Okay, I mean there have been reports and sightings and contacts for hundreds of years in our history. The crash in 1898, I think it was, in Texas, of the UFO that hit the water tower in that small town and came down. These things would indicate that they've been here before we built them. So he may have actually been back engineering some little critter's craft. I don't know. The biblical accounts and the Vedic accounts and the Sumerian accounts talk about humanoids with superpowers, so they look like us.
 
 [00:53:59] Art Bell:  
-Yes. you are you there?
+Yes. Are you- are you there?
 
 [00:54:01] Stan Deyo:  
 Say again.
@@ -601,10 +601,22 @@ All right, let's go to the phones again. East of the Rockies, you're on the air 
 Yes, all right. This is Karen in Houston, and hey, Stan, I've read some of what you've written, and I've been a long time wanting to talk to you, fella. There's an organization here in Houston, and it's akin to MUFON. Yeah. And I've dropped in on some of their meetings, and out of their little library, I checked out one of your books, and I would like to ask you something very simple. But you don't have to respond if you don't want to. All right. All right. I've been very concerned about this topic. I'm like you. I read everything I can get my hands on and talk to everybody I can. When it comes to the grand experiment, is that part of what you're talking about? As far as the those who are hovering above us.
 
 [01:09:21] Stan Deyo:  
-Yes. Okay. That's so much an experiment as it is a resolution of a conflict that occurred out there.
+Yes.
+
+[01:09:22] Caller 2 (Karen):  
+Okay.
+
+[01:09:23] Stan Deyo:  
+It's not so much an experiment as it is a resolution of a conflict that occurred out there.
 
 [01:09:27] Art Bell:  
-Now, one moment. One moment, please, both of you. I don't know what you're both talking about. Who wants to explain it?
+Now, one moment.
+
+[01:09:28] Caller 2 (Karen):  
+All right.
+
+[01:09:28] Art Bell:  
+One moment, please, both of you. I don't know what you're both talking about. Who wants to explain it?
 
 [01:09:33] Stan Deyo:  
 Let Karen.
@@ -952,10 +964,10 @@ At least 20%.
 Oh, great.
 
 [01:31:43] Pat:  
-Like all other things, the federal government doesn't have the money to enforce their laws, and a lot of people know this, and they're just continuing to do it. You can fall within their guidelines and still get away with it. That's definitely possible.
+Like all other things, the federal government doesn't have the money to enforce their laws, and a lot of people know this, and they're just continuing to do it. You can fall within their guidelines and still get away with it. That's definitely possible. Yeah, you know, cover your tracks, even, you know.
 
-[01:31:59] Art Bell:  
-Yeah, you know, cover your tracks, even you know. Yes. Why would it? Let me understand. Why would it be to anybody's advantage to go ahead and vent it instead of well? What is done with it? What do you do with it?
+[01:32:01] Art Bell:  
+Yes. Why would it? Let me understand. Why would it be to anybody's advantage to go ahead and vent it instead of well? What is done with it? What do you do with it?
 
 [01:32:11] Pat:  
 Well, we're supposed to suck it out of the equipment with a separate compressor and you know a portable machine into a drum, and then we turn it in and it's recouped. Well, it's reclaimed and then recycled and put back up for sale. We don't really get anything for turning it in, except the extra time that we get to do it. It takes a lot more time.

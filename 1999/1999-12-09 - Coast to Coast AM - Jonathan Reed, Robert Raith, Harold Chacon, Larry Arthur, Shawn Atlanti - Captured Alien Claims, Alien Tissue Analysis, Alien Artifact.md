@@ -958,7 +958,13 @@ What?
 Yeah, all of the telephone outlet covers were off. The electrical panel was off. The toilet had been lifted off of the wax ring and was sitting alongside the toilet. It was weird.
 
 [01:34:42] Art Bell:  
-Oh my! Yeah. You, as a landlord, you probably went. Good lord, doctor! What have you done?
+Oh my!
+
+[01:34:43] Larry Arthur:  
+Yeah.
+
+[01:34:45] Art Bell:  
+You, as a landlord, you probably went, "Good lord, doctor! What have you done?"
 
 [01:34:49] Larry Arthur:  
 Well, I was kind of dumbfounded, really.

@@ -771,7 +771,19 @@ Because what the kids do not understand, they cannot value. What they don't valu
 The news, to many of us, Jack, seems really managed. You know, the major networks, CNN, even all of it seems rather managed. Maybe it's always been managed. You know.
 
 [01:17:11] Jack Anderson:  
-Well, not so much managed as- reporters travel in packs, and they begin to see things from the same perspective. The people who cover Capitol Hill here, you see them going up and down the corridors of the Capitol, slapping backs and shaking hands and behaving like congressmen.
+Well, not so much managed as, as-
+
+[01:17:15] Art Bell:  
+Selective?
+
+[01:17:16] Jack Anderson:  
+Reporters travel in packs.
+
+[01:17:19] Art Bell:  
+Yeah.
+
+[01:17:20] Jack Anderson:  
+And they, they begin to see things from the same perspective. The people who cover Capitol Hill here, you see them going up and down the corridors of the Capitol, slapping backs and shaking hands and behaving like congressmen.
 
 [01:17:41] Art Bell:  
 You're telling me they're part of the club?
@@ -1896,7 +1908,13 @@ Well, they believe. Did you know about this?
 Yes, Jack. And I say again, perhaps with good cause. In other words, we've not yet really earned a right to join such an organization.
 
 [02:28:59] Jack Anderson:  
-Well, they believed that dormant physical forces are activated by an all-powerful spiritual force. This latent force, they believed, was the key to the universe. That the intelligent beings, well, let me. They believe that active planets are quite different from one another. Each has its own unique plant and animal life. Yet, they believe that intelligent beings who inhabit these far-flung worlds are celestial cousins. The ones that that they have the same basic human characteristics. Though some civilizations are more advanced than others, and they believe that the dormant physical forces are activated, as I said, by a spiritual force, and that it's with this spiritual force that they create through spiritual control. They allies from different planets form joint ventures in interplanetary construction. They are the planet makers. Believe that you have to keep the spiritual force pure. That wickedness and violence are contaminants.
+Well, they believed that dormant physical forces are activated by an all-powerful spiritual force. This latent force, they believed, was the key to the universe.
+
+[02:29:15] Art Bell:  
+Mm-hmm.
+
+[02:29:19] Jack Anderson:  
+That the intelligent beings, well, let me. They believe that active planets are quite different from one another. Each has its own unique plant and animal life. Yet, they believe that intelligent beings who inhabit these far-flung worlds are celestial cousins. The ones that that they have the same basic human characteristics. Though some civilizations are more advanced than others, and they believe that the dormant physical forces are activated, as I said, by a spiritual force, and that it's with this spiritual force that they create through spiritual control. They allies from different planets form joint ventures in interplanetary construction. They are the planet makers. Believe that you have to keep the spiritual force pure. That wickedness and violence are contaminants.
 
 [02:30:22] Art Bell:  
 Well, then we are at present contaminants.

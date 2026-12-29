@@ -236,7 +236,13 @@ Okay, BC. Welcome to the program.
 Thank you very much. I just wanted to say thank you for all the work that you're doing and all the issues that you're bringing forward. And we up here in Canada have been following you closely in a group that's been doing a lot of work over the years, on a number of issues to do with aliens, UFOs, and all that stuff up here.
 
 [00:32:20] Art Bell:  
-Well, good for you. Yes. Oh, you've just got to stay on top of it.
+Well, good for you.
+
+[00:32:22] Caller 2:  
+Yes.
+
+[00:32:23] Art Bell:  
+Oh, you've just got to stay on top of it.
 
 [00:32:25] Caller 2:  
 Well, I know. I think it's really important that a lot of this stuff gets, you know, out in the public eye, and I think you know all the little groups that are carrying on in Canada, United States, and across the world that we need to persevere regardless of the, you know, so-called. Well, I'll call it persecution that we endure from time to time.
@@ -521,10 +527,16 @@ Take care. West of the Rockies, you're on the air. Hello, hello. Turn your radio
 Hello, Art.
 
 [00:43:05] Art Bell:  
-Yes. Hey, how are you?
+Yes.
+
+[00:43:06] Caller 7 (Robert):  
+Hey, how are you?
+
+[00:43:07] Art Bell:  
+Fine.
 
 [00:43:07] Caller 7 (Robert):  
-Fine. Great. It's the first time I tried calling you. I thought it would take me much longer than it did.
+Great. It's the first time I tried calling you. I thought it would take me much longer than it did.
 
 [00:43:13] Art Bell:  
 Where are you?
@@ -1526,13 +1538,13 @@ All right. Part two. Does Lloyd feel that the ancients, this is really interesti
 I think we could add to that the Bible Code. It's quite possible. It's quite possible. I think if you read the Bible Code, the book that was, you know, everybody's been talking about for the last half of this year. Yes. If you read that and you understand the concept, that excuse me, that the mathematician was trying to express, that it may well be a hologram of sorts containing all the knowledge that there is to know about the future, and that all of our lives are written in the hologram. I mean, it's mind-boggling to me as just a normal, ordinary person, and yet when you realize the kind of minds that we were up against, and that we are dealing with when we're talking about the Anunnaki, then it's certainly not impossible, and it makes sense that if fact, a God did hand those the Pentateuch, those first five books of the Old Testament, to Moses the way the old legend that was discounted as a myth states, then it's quite possible that they designed that, and they are leaving messages in other texts as well, and in other ways, in other forms that we're maybe not yet quite intelligent enough to understand. But it could be that they're trying to help us along, but at our own pace, given how badly they crippled us in the beginning. Who knows? I don't know.
 
 [02:44:45] Art Bell:  
-All right, east of the Rockies, you're on the air with Lloyd Pye.
+All right, east of the Rockies, you're on the air with Lloyd Pye. Hello.
 
 [02:44:49] Caller 14 (Stephen):  
 Hello.
 
 [02:44:50] Art Bell:  
-Hello. Hi. Where are you?
+Hi. Where are you?
 
 [02:44:51] Caller 14 (Stephen):  
 I'm in Sheboygan, Wisconsin.

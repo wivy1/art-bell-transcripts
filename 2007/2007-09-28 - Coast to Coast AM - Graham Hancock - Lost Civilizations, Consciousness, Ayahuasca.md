@@ -804,8 +804,8 @@ Yes. Well, there's another extremely damaging drug, which is extremely dangerous
 [02:13:23] Art Bell:  
 Oh, indeed. Indeed.
 
-[02:13:25] Graham Hancock:  
-What about the motor car? What about the tens of thousands of people who are killed every year on the roads? What about painkillers like paracetamol, which are entirely legal and yet are responsible for thousands of deaths every year? Take it further. What about you know? What about knives? I mean, people get killed by knives. What about fires? Why aren't fires illegal?
+[02:13:24] Graham Hancock:  
+Vastly more dangerous. What about the motor car? What about the tens of thousands of people who are killed every year on the roads? What about painkillers like paracetamol, which are entirely legal and yet are responsible for thousands of deaths every year? Take it further. What about you know? What about knives? I mean, people get killed by knives. What about fires? Why aren't fires illegal?
 
 [02:13:49] Art Bell:  
 But if you just stay in the realm of drugs, Graham, alcohol is—
@@ -982,7 +982,16 @@ I did some psychedelics 25 years ago in my life, but I really had no more intere
 Right. Good.
 
 [02:33:43] Caller 15 (Tobias):  
-Not. Yeah. Not reading anyone else's experiences just to have a clean experience of the whole thing. And so that was-I just wanted to confirm that as well. And then I wanted to ask you about a life review. Dannion Brinkley talks about life reviews, and we have someone passing on in our family, and we've been reading more of his stuff. But anyway, during the ceremonies as well, that seemed to come up. It came up for me personally, sort of a mini life review.
+Not. Yeah. Not reading anyone else's experiences just to have a clean experience of the whole thing. And so that was-I just wanted to confirm that as well. And then I wanted to ask you about a life review. Dannion Brinkley talks about life reviews.
+
+[02:34:00] Graham Hancock:  
+Yes.
+
+[02:34:00] Art Bell:  
+Mm-hmm.
+
+[02:34:00] Caller 15 (Tobias):  
+And we have someone passing on in our family, and we've been reading more of his stuff. But anyway, during the ceremonies as well, that seemed to come up. It came up for me personally, sort of a mini life review.
 
 [02:34:16] Graham Hancock:  
 Yes, absolutely.

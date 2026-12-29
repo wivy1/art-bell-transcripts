@@ -1384,7 +1384,13 @@ Okay, all right.
 I mean, I'm going out far enough on a limb even relating these stories.
 
 [02:13:37] Art Bell:  
-I hear you in your position. I understand. Wildcard line, you're on the air. Well, with Doctor Janis Amatuzio. Hi. Hi. Hi.
+I hear you in your position. I understand. Wildcard line, you're on the air. Well, with Doctor Janis Amatuzio. Hi.
+
+[02:13:44] Caller 9 (Roger):  
+Hi.
+
+[02:13:45] Art Bell:  
+Hi.
 
 [02:13:45] Caller 9 (Roger):  
 My name is Roger. I'm calling from Auburn, California.

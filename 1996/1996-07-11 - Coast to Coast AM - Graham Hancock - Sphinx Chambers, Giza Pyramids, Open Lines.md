@@ -1363,7 +1363,11 @@ It is a tempting area of investigation, though, and I thank you. And I don't dou
 [02:20:25] Caller 21 (Dick):  
 Hi.
 
-Hi. Yeah, this is Dick from Andover, Minnesota.
+[02:20:26] Art Bell:  
+Hi.
+
+[02:20:27] Caller 21 (Dick):  
+Yeah, this is Dick from Andover, Minnesota.
 
 [02:20:28] Art Bell:  
 Hi, Dick.
@@ -2896,10 +2900,10 @@ Jeez. Goodbye.
 Have a good one.
 
 [03:20:52] Art Bell:  
-Yeah, we'll see you later. It's going to be a big fight, I'm sure, in the house. Well, maybe the big fight's over, and the big vote is about to occur. On the first-time caller line, you're on the air.
+Yeah, we'll see you later. It's going to be a big fight, I'm sure, in the house. Well, maybe the big fight's over, and the big vote is about to occur. On the first-time caller line, you're on the air. Hello.
 
 [03:21:02] Caller 41:  
-Hello. Hello, Art. How are you this morning?
+Hello, Art. How are you this morning, sir?
 
 [03:21:03] Art Bell:  
 I'm just fine.

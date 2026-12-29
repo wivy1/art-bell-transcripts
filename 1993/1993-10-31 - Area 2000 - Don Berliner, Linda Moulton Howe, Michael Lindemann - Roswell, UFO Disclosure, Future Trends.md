@@ -372,6 +372,9 @@ All right, how much of it of that story of Roswell do you buy? For example, do y
 [00:37:12] Don Berliner:  
 Yeah, yeah. We've gotten testimony from enough people who claim to have seen them, who described them the same way, and who had reason to be where they were. The whole thing seems perfectly logical. I accept these stories. I wouldn't shoot myself if they were proven wrong.
 
+[00:37:37] Art Bell:  
+Uh-huh.
+
 [00:37:37] Don Berliner:  
 But by and large, I find them acceptable. Yeah.
 
@@ -952,10 +955,10 @@ But not very good sightings and pretty vague reports actually. And of course, th
 All right.
 
 [01:20:03] Don Berliner:  
-However, I consider the crop formations, since they are, much more than circles, to be an independent mystery at this stage. fascinating, certainly not all hoaxes,
+However, I consider the crop formations, since they are, much more than circles, to be an independent mystery at this stage. Absolutely fascinating, certainly not all hoaxes.
 
 [01:20:19] Art Bell:  
-Right?
+Right.
 
 [01:20:20] Don Berliner:  
 But what's going on is anybody's guess. If it's a form of communication, it's a pretty terrible one because nothing's been communicated. But it's very, very intriguing.

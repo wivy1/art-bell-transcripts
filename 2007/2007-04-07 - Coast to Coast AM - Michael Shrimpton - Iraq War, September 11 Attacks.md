@@ -848,13 +848,19 @@ I'm in Paris.
 I'm sorry?
 
 [02:31:00] Caller 17:  
-Paris.
+Paris. Paris, France.
 
 [02:31:02] Art Bell:  
-Paris. Yes. Okay.
+Paris?
+
+[02:31:03] Caller 17:  
+Yes, sir.
+
+[02:31:03] Art Bell:  
+Okay. Yes, go right ahead.
 
 [02:31:04] Caller 17:  
-Yes. All right. I wanted to ask you, what is your military background? Any service, actual service?
+Yes, sir. I wanted to ask you, what is your military background? Any service, actual service?
 
 [02:31:11] Michael Shrimpton:  
 Where are you ringing from?

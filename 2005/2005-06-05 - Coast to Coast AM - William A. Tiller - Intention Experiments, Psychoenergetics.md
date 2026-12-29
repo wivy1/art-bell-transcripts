@@ -1127,10 +1127,10 @@ William A. Tiller, hold on. Well, all right, here it comes, folks. More undersco
 Nothing like modern electronics.
 
 [01:01:10] Art Bell:  
-Right, and then you were able to imprint these devices using the intention, the will, the consciousness of a total of four people in deep concentration.
+Right, and then you were able to imprint these devices using the intention, the will, the consciousness of a total of four people in deep concentration. Yes?
 
-[01:01:22] William A. Tiller:  
-Yes. Right. We've done it with two. We've done it with four, and we've done it with six.
+[01:01:23] William A. Tiller:  
+Right. We've done it with two. We've done it with four, and we've done it with six.
 
 [01:01:27] Art Bell:  
 By the way, with any change in terms of the number of minds concentrating on the percentages? Anything there?

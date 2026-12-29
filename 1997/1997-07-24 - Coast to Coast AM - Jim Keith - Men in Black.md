@@ -1592,10 +1592,22 @@ All right. Well, I appreciate the story. I'm not sure that's exactly a Men in Bl
 Well, you know, actually, among researchers these days, these guys don't really have to have gothic taste in clothing and to always wear black, because oftentimes, you know, the details vary. But in all of the trappings, it sounds like a Men in Black story. It does. That they had on gray clothing.
 
 [01:59:58] Art Bell:  
-Exactly right. As I listened, I mean, graveyard, blood red object, strange guys dressed in World War II type clothing. That sounds like a ghost story to me. Did you hear the reference to the crossroads?
+Exactly right. As I listened, I mean, graveyard, blood red object, strange guys dressed in World War II type clothing. That sounds like a ghost story to me.
 
-[02:00:12] Jim Keith:  
-I did. Yes. Yeah. Yeah. A lot of manifestations take place at crossroads.
+[02:00:10] Jim Keith:  
+Did you hear the reference to the crossroads?
+
+[02:00:12] Art Bell:  
+I did. Yes.
+
+[02:00:13] Jim Keith:  
+Yeah.
+
+[02:00:14] Art Bell:  
+Yeah.
+
+[02:00:14] Jim Keith:  
+A lot of manifestations take place at crossroads.
 
 [02:00:17] Art Bell:  
 Wildcard line, you're on the air with Jim Keith. Hi.
@@ -2207,10 +2219,10 @@ Turn your radio off, please.
 Yes, I will.
 
 [02:41:06] Art Bell:  
-Okay. Please. Thank you.
+Okay. Please. Thank you. Hello?
 
-[02:41:11] Caller 27:  
-Hello? Hello?
+[02:41:12] Caller 27:  
+Hello?
 
 [02:41:13] Art Bell:  
 Yes.

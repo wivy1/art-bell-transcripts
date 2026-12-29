@@ -1699,7 +1699,13 @@ All right, sir. I appreciate the call. Well, yeah, I thought a lot about this. I
 All right, again, I am holding open my line for the listeners of WELI and KGFW in Kearney, Nebraska. WELI is our new affiliate in New Haven. If you're in one of those two places only, call us at 1-800-825-5033. If, on the other hand, you are in Phoenix, then call us at 1-800-618-8255. We're trying to get kind of some feedback from Phoenix, and we're obviously going to be successful in that.
 
 [01:56:05] Art Bell:  
-East of the Rockies, you're on the air. Hi. Hey. Hey. Where are you, sir?
+East of the Rockies, you're on the air. Hi.
+
+[01:56:07] Caller 27:  
+Hey.
+
+[01:56:08] Art Bell:  
+Hey. Where are you, sir?
 
 [01:56:10] Caller 27:  
 I'm in Connecticut.
@@ -1957,10 +1963,16 @@ I'm in San Antonio, Texas.
 [02:05:14] Art Bell:  
 All right, we're holding this line open now for New Haven, Connecticut, and Kearney, Nebraska. So call us after the top of the hour.
 
-West of the Rockies, you're on the air. Hi,
+West of the Rockies, you're on the air. Hi.
 
 [02:05:26] Caller 33 (Nick):  
-Mr. Bell. Yes. My name is Nick. I'm from Phoenix.
+Mr. Bell?
+
+[02:05:27] Art Bell:  
+Yes.
+
+[02:05:27] Caller 33 (Nick):  
+My name is Nick. I'm from Phoenix.
 
 [02:05:28] Art Bell:  
 Yes, sir.
@@ -2505,7 +2517,13 @@ Good morning. Are you in Mesa, Arizona?
 Ah, yes, I am.
 
 [02:23:09] Art Bell:  
-You are. Yes. What is your first name?
+You are?
+
+[02:23:10] Caller 42 (Dave):  
+Yes.
+
+[02:23:10] Art Bell:  
+What is your first name?
 
 [02:23:11] Caller 42 (Dave):  
 Dave.

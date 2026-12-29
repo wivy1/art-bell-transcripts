@@ -563,6 +563,12 @@ Yes. Yeah.
 If you look in Revelations or in the Bible, even it says that there will be no more water but fire next time.
 
 [00:26:00] Art Bell:  
+Mm-hmm.
+
+[00:26:00] Caller 7:  
+And-
+
+[00:26:00] Art Bell:  
 Do you think this represents the beginning of the end, the apocalypse?
 
 [00:26:05] Caller 7:  
@@ -1376,7 +1382,19 @@ The difference was this chicken soup was laced with radioactive carbon-14. So as
 Okay.
 
 [01:09:08] Richard C. Hoagland:  
-And when everything worked as advertised, I mean, instrumentally, engineeringly, this was an incredible tour de force. I mean, we did an incredible job in 1976 because everything worked. The only thing that didn't work was the interpretation, the scientific reception of what these gadgets were trying to tell us. Because what happened in all these experiments, but particularly in Levin's experiment, is that the label release thing worked. The gas came off CO2. The radiation detector measured the carbon-14, which was how it knew how much gas was coming off. And over the next nine weeks, Art, nine weeks. That's two months plus one week, right? This thing continued to evolve. Now they did controls. They then dumped it out, you know, flushed it out, put new soil in, started it up again. They got the same reaction, and then they raised the temperature to about 160 degrees centigrade, like an oven, and that was supposed to kill the microbes, to sterilize them, and you would then see if you had any reactions after that. And the reactions went away. Poof, gone, bang, flat, dead line.
+And when everything worked as advertised, I mean, instrumentally, engineeringly, this was an incredible tour de force. I mean, we did an incredible job in 1976 because everything worked. The only thing that didn't work was the interpretation, the scientific reception of what these gadgets were trying to tell us. Because what happened in all these experiments, but particularly in Levin's experiment, is that the label release thing worked. The gas came off CO2. The radiation detector measured the carbon-14, which was how it knew how much gas was coming off. And over the next nine weeks, Art, nine weeks. That's two months plus one week, right?
+
+[01:09:47] Art Bell:  
+Mm-hmm.
+
+[01:09:48] Richard C. Hoagland:  
+This thing continued to evolve. Now they did controls. They then dumped it out, you know, flushed it out, put new soil in, started it up again. They got the same reaction, and then they raised the temperature to about 160 degrees centigrade, like an oven, and that was supposed to kill the microbes, to sterilize them, and you would then see if you had any reactions after that.
+
+[01:10:13] Art Bell:  
+Right.
+
+[01:10:13] Richard C. Hoagland:  
+And the reactions went away. Poof, gone, bang, flat, dead line.
 
 [01:10:17] Art Bell:  
 So then why didn't they announce? Oh my God, life on Mars?
@@ -1385,10 +1403,10 @@ So then why didn't they announce? Oh my God, life on Mars?
 Because they couldn't detect in that fourth instrument any organics, and they claimed that that was their control, and that if they couldn't detect the organic residues of little microbes, then there couldn't be microbes, and therefore there couldn't be life, and it had to be some kind of weird oxidizing chemistry. Well, Levin spent 25 years, a quarter of a century, almost as long as I've been pursuing the Cydonia thing. He and his team had been pursuing the idea that they did detect life, that NASA politically didn't want to admit it for whatever reasons, and he's been up against a very stiff uphill climb. In 1999, a guy named Joseph Miller, who's a neurobiologist and a circadian rhythm expert, you know what circadian rhythms are, right?
 
 [01:11:08] Art Bell:  
-Yes, yes, I do. Yeah.
+Yes, yes, I do.
 
 [01:11:09] Richard C. Hoagland:  
-Well, for folks who don't, every biological organism appears to have an internal clock, and even when you isolate organisms ranging from microbes to bacteria to mussels to frogs to us in the dark, away from light and dark, there is this internal clock which tick tick tick tick tick and seems to somehow know the planet's rotation, the day of the planet you're on.
+Yeah. Well, for folks who don't, every biological organism appears to have an internal clock, and even when you isolate organisms ranging from microbes to bacteria to mussels to frogs to us in the dark, away from light and dark, there is this internal clock which tick tick tick tick tick and seems to somehow know the planet's rotation, the day of the planet you're on.
 
 [01:11:36] Art Bell:  
 Sure.
@@ -1856,7 +1874,13 @@ Because if we're looking at water, Art, our idea was it should be around the equ
 Sure.
 
 [01:31:51] Richard C. Hoagland:  
-If it might even be seasonal, and if you looked over enough of Malin's pictures covering a couple of Martian years, you may be able to decode all that. Well, he set up a global Mercator projection, and he involved a very bright young gal named Jill England, who is a statistician. She is a whiz at mathematics, and what she has done is gone through get this all of the 70-plus thousand images from Mars that Malin has given us, and done a statistical analysis, a first-rate statistical analysis, which they, by the way, have put into a paper that they're publishing at the Mars Society conference in, I believe it's in a few days in Denver, the annual conference of people who basically want to send man missions back to Mars.
+If it might even be seasonal, and if you looked over enough of Malin's pictures covering a couple of Martian years, you may be able to decode all that. Well, he set up a global Mercator projection, and he involved a very bright young gal named Jill England, who is a statistician. She is a whiz at mathematics, and what she has done is gone through get this all of the 70-plus thousand images from Mars that Malin has given us,
+
+[01:32:21] Art Bell:  
+Right.
+
+[01:32:21] Richard C. Hoagland:  
+and done a statistical analysis, a first-rate statistical analysis, which they, by the way, have put into a paper that they're publishing at the Mars Society conference in, I believe it's in a few days in Denver, the annual conference of people who basically want to send man missions back to Mars.
 
 [01:32:40] Art Bell:  
 Yes,
@@ -2171,10 +2195,10 @@ Okay.
 And that's- it's all in the rotation.
 
 [01:43:47] Art Bell:  
-Remember rotation,
+Okay.
 
-[01:43:48] Richard C. Hoagland:  
-Rotation, rotation.
+[01:43:47] Richard C. Hoagland:  
+Remember rotation, rotation, rotation?
 
 [01:43:49] Art Bell:  
 Yes. Okay.
@@ -2210,7 +2234,13 @@ No way, no way, no way. And the sun tidal force, by the way, goes as the inverse
 Okay.
 
 [01:44:40] Richard C. Hoagland:  
-So by the time I mean we have small solar tides on Earth. They're about half the height of the lunar tides. But by the time you get out to Mars, any solar tide is insignificant. Plus, Mars is rotating 24 hours, 37 minutes, half an hour longer than it takes for the Earth to spin.
+So by the time I mean we have small solar tides on Earth. They're about half the height of the lunar tides.
+
+[01:44:47] Art Bell:  
+Mm-hmm.
+
+[01:44:48] Richard C. Hoagland:  
+But by the time you get out to Mars, any solar tide is insignificant. Plus, Mars is rotating 24 hours, 37 minutes, half an hour longer than it takes for the Earth to spin.
 
 [01:44:59] Art Bell:  
 Okay.
@@ -2273,13 +2303,19 @@ Yes. Yes. That would account for it then, but how now, Brown?
 We'll get there. All right. Remember Tom Van Flandern? Tom Van Flandern has maintained for many, many years that Mars used to be a satellite of a bigger guy,
 
 [01:47:16] Art Bell:  
-Right? In the outer solar system, gotcha.
+Right.
+
+[01:47:17] Richard C. Hoagland:  
+In the outer solar system.
+
+[01:47:18] Art Bell:  
+Gotcha.
 
 [01:47:18] Richard C. Hoagland:  
-In the asteroid belt,
+Near the asteroid belt.
 
 [01:47:19] Art Bell:  
-Right? Right.
+Right. Right.
 
 [01:47:19] Richard C. Hoagland:  
 We think tonight, boys and girls, we have proven Tom is right.
@@ -2339,7 +2375,13 @@ Okay, I'm on it.
 Okay. Notice that the red stuff, if you look at the key at the top...
 
 [01:48:30] Art Bell:  
-Yeah. What does that indicate? That color scale, what does it mean?
+Yeah. What does that indicate?
+
+[01:48:32] Richard C. Hoagland:  
+Okay.
+
+[01:48:32] Art Bell:  
+That color scale, what does it mean?
 
 [01:48:34] Richard C. Hoagland:  
 The blue stuff is low.
@@ -2642,7 +2684,13 @@ So if you had ancient seas sitting over two places, you know, think of two round
 How large do you imagine these underground oceans to be?
 
 [01:57:29] Richard C. Hoagland:  
-Well, they're not oceans. They are the remaining rivulets of ancient water. Now, here's something important. Under the current Martian conditions, it'd be very hard to maintain liquid water, right? At the recent Lunar and Planetary Science Conference in Houston, two Russian guys from the Russian Academy of Sciences, from the Institute of Geochemistry, proposed a model where if you add salts to water under Mars conditions, it can be liquid even well below 10, 20, 30 degrees below zero.
+Well, they're not oceans. They are the remaining rivulets of ancient water. Now, here's something important. Under the current Martian conditions, it'd be very hard to maintain liquid water, right?
+
+[01:57:42] Art Bell:  
+Mm-hmm.
+
+[01:57:43] Richard C. Hoagland:  
+At the recent Lunar and Planetary Science Conference in Houston, two Russian guys from the Russian Academy of Sciences, from the Institute of Geochemistry, proposed a model where if you add salts to water under Mars conditions, it can be liquid even well below 10, 20, 30 degrees below zero.
 
 [01:58:04] Art Bell:  
 Sure.

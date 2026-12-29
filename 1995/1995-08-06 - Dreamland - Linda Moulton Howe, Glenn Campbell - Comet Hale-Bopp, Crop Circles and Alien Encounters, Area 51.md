@@ -911,7 +911,7 @@ And
 All right.
 
 [01:11:57] Glenn Campbell:  
-Let me let me ask you something. When you were recording this event, and they were discussing these genetic experiments, what was Bob Lazar doing? Was he sitting in the in?
+Let me let me ask you something. When you were recording this event, and they were discussing these genetic experiments, what was Bob Lazar doing? Was he sitting in the- in- at the bar?
 
 [01:12:07] Caller 2:  
 He was sitting in the audience, just observing.

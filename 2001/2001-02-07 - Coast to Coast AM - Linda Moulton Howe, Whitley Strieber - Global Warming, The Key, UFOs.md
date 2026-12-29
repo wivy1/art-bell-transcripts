@@ -404,7 +404,13 @@ Drinking the white stuff?
 Yeah, because I knew all these scientists by then. Barrows was already working on the implant stuff, so I thought I'll get some of it. And of course, the glasses were crystal clear, clean. Meaning either it was a dream or he cleaned the glasses.
 
 [00:40:00] Art Bell:  
-Now, do you recall when he left? Do you remember him physically leaving the room? You do not.
+Now, do you recall when he left? Do you remember him physically leaving the room?
+
+[00:40:06] Whitley Strieber:  
+No.
+
+[00:40:07] Art Bell:  
+You do not.
 
 [00:40:08] Whitley Strieber:  
 I do not.
@@ -518,7 +524,13 @@ I spoke earlier today with a doctor that I'm going to have on, Dr. Melvin Morse,
 Yeah, I do, but I'm not completely sure exactly who he is.
 
 [00:54:51] Art Bell:  
-He's just written a book on near-death experiences, and doctors like this doctor know about NDEs. He's documented children, he's got tapes, he's got all kinds of things. And he said, this mainstream doctor said to me earlier today, we're going to be able to talk to the dead.
+He's just written a book on near-death experiences, and doctors like this doctor know about NDEs.
+
+[00:54:59] Whitley Strieber:  
+Yeah.
+
+[00:55:00] Art Bell:  
+He's documented children, he's got tapes, he's got all kinds of things. And he said, this mainstream doctor said to me earlier today, we're going to be able to talk to the dead.
 
 [00:55:15] Whitley Strieber:  
 Well, that would dovetail with what this man said to me. Now, incidentally, the book is not available in stores. I need to make sure people understand that you can't go out and buy it in a store. It is available in two ways over my website, `unknowncountry.com`, or by calling 1-800-898-0284. $19.95 plus $4 shipping and handling.
@@ -671,7 +683,13 @@ Yeah, but if it was the other side, it would also lead you in some more destruct
 Well, you did drink the white stuff, and then you didn't remember anything, so you're pretty sure you didn't sign anything, right?
 
 [01:18:18] Whitley Strieber:  
-Oh, don't say that. Don't. No, don't put that in your head. No, no.
+Oh, Art, don't, don't say that. Don't. No.
+
+[01:18:22] Art Bell:  
+Don't put that in your head, huh?
+
+[01:18:24] Whitley Strieber:  
+No, no. No, no.
 
 [01:18:27] Art Bell:  
 We'll make a deal here. You'll drink this. You'll sign this, and you'll have a very successful book.

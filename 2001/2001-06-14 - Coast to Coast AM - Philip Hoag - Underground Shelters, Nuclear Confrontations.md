@@ -821,7 +821,13 @@ Right?
 Our previous defense posture was to launch immediately.
 
 [00:54:13] Art Bell:  
-Sure. Right. Sure.
+Sure.
+
+[00:54:13] Philip Hoag:  
+Right?
+
+[00:54:14] Art Bell:  
+Sure.
 
 [00:54:15] Philip Hoag:  
 Now the new policy, which Mr. Clinton instituted, was that we would absorb a first strike before we would launch retaliation.
@@ -1439,10 +1445,10 @@ Yes.
 And let's face it, we talked about the fact that we really have a corporately controlled government in this nation.
 
 [01:38:42] Art Bell:  
-Well, in a sense, but it's a natural thing for you know who we are. Right.
+Well, in a sense, but it's a natural thing for, you know, who we are. We're-
 
-[01:38:47] Philip Hoag:  
-Well, let's look at the big corporations and see what media outlets they own. You know, when you start looking at the mainstream media, we're not talking about open and free information like you get on the Art Bell show, but
+[01:38:46] Philip Hoag:  
+Right. Well, let's look at the big corporations and see what media outlets they own. You know, when you start looking at the mainstream media, we're not talking about open and free information like you get on the Art Bell show, but
 
 [01:39:03] Art Bell:  
 Yeah, but I'm major media. Make no mistake about it.

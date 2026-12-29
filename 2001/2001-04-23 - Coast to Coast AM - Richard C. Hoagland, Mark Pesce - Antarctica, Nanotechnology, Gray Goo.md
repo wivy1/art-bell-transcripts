@@ -1235,7 +1235,7 @@ But he asks again, do we really want to do this? In other words, I know you like
 Well, there's a theory being floated that computers are going to surpass human intelligence.
 
 [01:17:15] Art Bell:  
-Not such a wild theory, is it? Really?
+That's not such a wild theory, is it really?
 
 [01:17:18] Mark Pesce:  
 Well, there's no indication from all of the years that we've been working in artificial intelligence that computers actually have the ability to surpass their tutors, except in a sort of very small way. If you think about the human range in intelligence between, say, a Mozart and someone who's normal, all right, the way we count it is maybe Mozart was two or three times brighter, but not a thousand or a million times brighter. If we think that computers learn by interacting with the world in the same way that we do, then we can expect those computers, at least if we've built them, to be equivalent to us, perhaps in intelligence. Now, there is a caveat because the computers could then set their sights on building more efficient computers, and then so on and so forth. So if you have computers that produce their own progeny, rather than humans producing the computer progeny, it's possible, conceivable, that that could lead to a superhuman intelligence. Now the biggest problem with a superhuman intelligence is that we would have no effective way communicating with it.
@@ -2765,7 +2765,13 @@ Want to take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. E
 Yeah, come on, get off your worldwide duffs and give me a call internationally. Figure it out. Call the operator, the AT&T operator. Beg her, she'll help you. 800-893-0903. That's 800-893-0903. It's actually free from anywhere in the world. Oh, look what Ben in Calgary, Alberta says. He says, "Hey, Art, if you think Microsoft on your computer is unpleasant, can you imagine it in your body?"
 
 [03:29:13] Art Bell:  
-Once again, the prince of micro- I better not say that. Mark, welcome back. Thank you. Would it be possible, do you think- this is just an offhand question- to design a nanotechnological something or another that would literally go around the world and destroy every single cell phone? Is that a yes?
+Once again, the prince of micro- I better not say that. Mark, welcome back.
+
+[03:29:21] Mark Pesce:  
+Thank you.
+
+[03:29:22] Art Bell:  
+Would it be possible, do you think- this is just an offhand question- to design a nanotechnological something or another that would literally go around the world and destroy every single cell phone? Is that a yes?
 
 [03:29:42] Mark Pesce:  
 That's an "I don't know." I think once we get GPS in all of them, it'll certainly be easy to track them down.
@@ -3023,10 +3029,16 @@ It's about the nanoworld, right?
 Yes.
 
 [03:39:48] Caller 18 (Gary):  
-Okay. Can I- just want to ask one question. What is the definition of nanotechnology?
+Okay. Can I- just want to ask one question. What is the definition-
+
+[03:39:53] Art Bell:  
+Of nanotechnology?
+
+[03:39:55] Caller 18 (Gary):  
+Yes, sir.
 
 [03:39:55] Art Bell:  
-Yes, sir. All right. That's- you know, that's probably something we should have really defined at the beginning of the program. What is your definition of nanotechnology?
+All right. That's- you know, that's probably something we should have really defined at the beginning of the program. What is your definition of nanotechnology?
 
 [03:40:02] Mark Pesce:  
 Nanotechnology is the human ability to build devices out of individual atoms. So we take a look at the natural world. We take a look at a piece of wood. It's carbon atoms and oxygen atoms and hydrogen atoms that have been grown by nature's nanotechnology. A tree, biology, and so nanotechnology is our ability to take individual atoms and assemble them in any way we want to create anything we need.

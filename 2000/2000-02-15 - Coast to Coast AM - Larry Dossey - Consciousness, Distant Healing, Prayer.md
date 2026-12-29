@@ -801,19 +801,19 @@ Well,
 I take it very seriously. I think that there's a huge spectrum of how non-linear time manifests, Art, and I think this is a classic example of that. What we have are overlapping events, to the extent that past and present and future just really lose their meaning. I think that the best proof or evidence that this sort of thing can't happen is to have exactly the sort of experience that this person described. This is not rational, and I think that there's no way that you will ever be able to convince somebody who believes in linear time that there's anything to this sort of experience. But for the individual who experiences it, that erases the indecision about it.
 
 [01:22:19] Art Bell:  
-All right, here come the phones. First-time caller line, you're on the air with Doctor Larry Dossey. Hi. Hello, actually, Dossey. That's correct, correct, isn't it, Dossey?
+All right, here come the phones. First-time caller line, you're on the air with Doctor Larry Dorsey. Hi.
+
+[01:22:26] Caller 1 (Jim):  
+Hello, Art.
+
+[01:22:26] Art Bell:  
+That's actually Dossey. That's correct, isn't it, Dossey?
 
 [01:22:31] Larry Dossey:  
 Dossey, D-O-S-S-E-Y.
 
-[01:22:32] Larry Dossey:  
-Dossey,
-
-[01:22:33] Art Bell:  
-Okay. Caller.
-
-[01:22:36] Art Bell:  
-Hello?
+[01:22:32] Art Bell:  
+Dossey. Okay. Caller. Hello?
 
 [01:22:37] Caller 1 (Jim):  
 Hello.
@@ -2079,10 +2079,7 @@ I've got you. I've always wondered about that. In other words, in heaven or in a
 First-time callers, area code 775-727-1222.
 
 [02:32:45] Art Bell:  
-First-time caller line, you're on the air.
-
-[02:32:46] Art Bell:  
-Hi.
+First-time caller line, you're on the air. Hi.
 
 [02:32:47] Caller 22:  
 Hi.

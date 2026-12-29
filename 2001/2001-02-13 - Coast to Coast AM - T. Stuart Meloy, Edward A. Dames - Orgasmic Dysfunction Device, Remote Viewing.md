@@ -1097,10 +1097,10 @@ No, no, what I'm saying is that remote viewing is not good enough because it's a
 Yes.
 
 [01:25:36] Ed Dames:  
-Whatever an angel is, and there have been... there's been a lot of remote viewing history looking at this class of phenomena, of entities. It does appear to be a real intelligent entity. This thing that humans call angels.
+Whatever an angel is, and there have been... there's been a lot of remote viewing history looking at this class of phenomena, of entities. It does appear to be a real intelligent entity. This thing that humans call angels. Okay?
 
 [01:25:51] Art Bell:  
-Okay. Yes. Okay.
+Yes. Okay.
 
 [01:25:52] Ed Dames:  
 But we are not able to sketch one. No matter what we do, no remote viewer has ever been able to perceive the form of an angel, at all.
@@ -2159,7 +2159,13 @@ Well, a cat. I question the intelligence quotient of the cat, so I'm not going t
 Perfect. Here we go to the phones. First-time caller line. You're on the air with Ed Dames. Good morning.
 
 [03:01:21] Caller 1:  
-Hello. Hello. Hi, Art. How's it going?
+Hello.
+
+[03:01:21] Art Bell:  
+Hello.
+
+[03:01:22] Caller 1:  
+Hi, Art. How's it going?
 
 [03:01:23] Art Bell:  
 Just fine.
@@ -2288,7 +2294,13 @@ I don't know.
 But if current events and this digging, oh my! All right, east of the Rockies, you're on the air with Major Ed Dames. Good morning.
 
 [03:06:58] Caller 3 (John):  
-Hello, Art. Yes, this is John from Goodland, Minnesota.
+Hello, Art.
+
+[03:06:59] Art Bell:  
+Yes.
+
+[03:06:59] Caller 3 (John):  
+This is John from Goodland, Minnesota.
 
 [03:07:01] Art Bell:  
 Hi, John.
@@ -2618,7 +2630,19 @@ In the old days of the remote viewing training in the unit, we the techniques th
 Yes, I can understand the military could never accept the randomness of a natural psychic as anything they could use. All right, east of the Rockies, you're on the air with Major Ed Dames, huh?
 
 [03:25:38] Caller 7 (Sam):  
-Yes, thank you so much, Art. My name is Sam. I'm from St. Louis, Missouri on 97.1 FM, 100,000 watts. Put your name out there. Yes, sir. Ed Dames. My question is would be about terrorism or acts of like cults maybe taking some kind of terroristic acts up on American soil. Do you see anything like this? Have you seen? Is this? I remember you talked about some type of attack there in New York City. What? There a plan for an attack?
+Yes, thank you so much, Art. My name is Sam. I'm from St. Louis, Missouri on 97.1 FM, 100,000 watts.
+
+[03:25:45] Art Bell:  
+That's right.
+
+[03:25:45] Caller 7 (Sam):  
+Put your name out there.
+
+[03:25:46] Art Bell:  
+Yes, sir.
+
+[03:25:48] Caller 7 (Sam):  
+Ed Dames. My question is would be about terrorism or acts of like cults maybe taking some kind of terroristic acts up on American soil. Do you see anything like this? Have you seen? Is this? I remember you talked about some type of attack there in New York City. What? There a plan for an attack?
 
 [03:26:13] Ed Dames:  
 Yes. Actually, New York City and another city in the United States. These are the kinds of things that really can't be talked about, even if we had the information. That's true. You go to my website and you look at the where it says TRV Institute Special Studies on that particular web page. You'll see the areas of expertise and that remote viewing has proven itself to be very efficacious. And then one of those is counterterrorism. If you read that.

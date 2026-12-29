@@ -638,7 +638,7 @@ But also in these Patterson cells and in other cells, such as Professor Dash in 
 Benign, they're benign.
 
 [01:18:24] Eugene Mallove:  
-So it is like the gift of the gods. I have to say that it is like what could be better than finding an omnipresent fuel that we don't have to fight over, namely water.
+Benign. So it is like the gift of the gods. I have to say that it is like what could be better than finding an omnipresent fuel that we don't have to fight over, namely water.
 
 [01:18:34] Art Bell:  
 Actually, it does get better because it is my understanding, and you're going to have to explain this, that it is possible to take some of the high-level waste we have, which, by the way, they plan to store next to me out here, or in New Mexico.
@@ -1241,10 +1241,10 @@ And the oil companies, then, stupid as they are, may participate in that kind of
 So unrealistically, next heating season. Yeah. Realistically, years and years. Colin.
 
 [02:07:42] Eugene Mallove:  
-No, no, no. I hope I'm an optimist in this, despite the fact that I've been, and we've all in the cold fusion field been terribly abused and neglected by this outrageous performance of places like MIT, Caltech, and the Department of Energy. The
+No, no, no. I hope I'm an optimist in this, despite the fact that I've been, and we've all in the cold fusion field been terribly abused and neglected by this outrageous performance of places like MIT, Caltech, and the Department of Energy.
 
 [02:07:58] Art Bell:  
-Following heating season, Doctor.
+The following heating season, Doctor?
 
 [02:08:00] Eugene Mallove:  
 The following heating season. Well, I'm no. I'm optimistic. I'm not saying we're going to have these home heating units this heating season. I'm saying in the next several years, several meaning two three years. I hope by then, since the processes are now so advanced, I hope we do have these home prototype units that are completely reliable, ready for mass production.
@@ -1703,7 +1703,13 @@ Here I am. Hey, you know, just for that guy that picked silver charm and blew it
 Yeah.
 
 [02:43:45] Caller 16:  
-Because I know he's listening. This is the quickening. Anything could happen. You could show up to my house for dinner. Anyways, did you watch the news? NBC News.
+Because I know he's listening. This is the quickening. Anything could happen. You could show up to my house for dinner. Anyways,
+
+[02:43:52] Art Bell:  
+Right.
+
+[02:43:53] Caller 16:  
+Did you watch the news? NBC News?
 
 [02:43:56] Art Bell:  
 Last night, let me see. Did I? No, I think I watched CNN last night.
@@ -1919,7 +1925,7 @@ Okay.
 Steve. That's good.
 
 [02:50:22] Caller 19 (Steven):  
-Listen, I missed this reversal guy. You can tell me on the air after I hang up. What? What? I don't even know what it was about. And I want to ask you this: Being earthquake conscious, I haven't heard about from Gordon. What's cooking with him? Are you going to have show again?
+Listen, I missed this reversal guy. You can tell me on the air after I hang up. What? What? I don't even know what it was about. And I want to ask you this: Being earthquake conscious, I haven't heard about from Gordon. What's cooking with him? Are you going to have him on the show again?
 
 [02:50:39] Art Bell:  
 He's in. I'm not sure what the right word is. A sabbatical.

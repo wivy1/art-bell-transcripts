@@ -465,13 +465,10 @@ So there is, I think, a fair and good example, and I'm glad we got it right here
 Boy, where do people? Holy mackerel! Where do people come up with that kind of thing? China, China! Good Lord! Take a break from this for a second, then we'll go back to the phone lines. I'm holding my West of the Rockies line. That was really a good phone call, and don't get me wrong, sir. I appreciate you're having called, but I don't agree with one word of what you said, except maybe with respect to some of the definitions of what a free man is. But freedom is a relative thing, and I can assure you that relatively, we have a hell of a lot more of it here than there is in China. Geez.
 
 [00:38:25] Art Bell:  
-Want to remind everybody that Richard Hoagland's photographs, in a repaired condition, in other words, properly posted, are now on the website. Be sure and see the Zond Russian photographs. They're quite impressive. I've had another communication from Mr. Hoagland. We'll get to that in due time. Lots and lots and lots going on this morning. First-time caller line. You're on the air.
-
-[00:38:52] Art Bell:  
-Hi.
+Want to remind everybody that Richard Hoagland's photographs, in a repaired condition, in other words, properly posted, are now on the website. Be sure and see the Zond Russian photographs. They're quite impressive. I've had another communication from Mr. Hoagland. We'll get to that in due time. Lots and lots and lots going on this morning. First-time caller line. You're on the air. Hi.
 
 [00:38:53] Caller 2:  
-Hi. All right. How you doing?
+Hi, Art. How you doing?
 
 [00:38:54] Art Bell:  
 Fine.
@@ -3221,7 +3218,13 @@ I was expecting Art Bell.
 Bingo.
 
 [03:15:22] Caller 32:  
-Oh yeah I got it oh Art hey Jay I'm talking to Art Bell. Hey hey Art.
+Oh yeah I got it oh Art!
+
+[03:15:24] Art Bell:  
+Yes.
+
+[03:15:24] Caller 32:  
+Hey Jay, I'm talking to Art Bell. Hey hey Art.
 
 [03:15:27] Art Bell:  
 Yes.

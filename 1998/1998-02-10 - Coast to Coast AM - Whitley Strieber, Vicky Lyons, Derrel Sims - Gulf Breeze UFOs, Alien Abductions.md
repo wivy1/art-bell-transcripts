@@ -1154,7 +1154,13 @@ I would imagine there would be repercussions for you.
 Well, it would have to be my detractors. The thing I can think. I've often thought most of those people aliens anyway. Just kidding. At least in some sense of the word. Very strange. The situation went on that on December 8, 1992, my senior investigator and I were talking. Dale and he looked at his fingernails and he noticed that they had started to grow over the last day or so very rapidly. And he got freaked out because one of the things I found with some of these people, not all of them, but some of them, is their hair growth and fingernail growth is remarkable during the abductions. Only on some of these people. In his case, it's fingernails. He's having to trim his fingernails two and three times a day.
 
 [01:37:27] Art Bell:  
-Oh my! My my my!
+Oh my!
+
+[01:37:27] Derrel Sims:  
+That's per day.
+
+[01:37:28] Art Bell:  
+My my my!
 
 [01:37:29] Derrel Sims:  
 So he looks at his fingernails. Says, "Oh my God, something's happened." He said, "Regress me. Let's see what's happened." And he starts describing the most bizarre situation I've ever heard of how eight of these people, including this lady, of course. Now, if this, you can back up and see the story. She was the one that we used as bait, and if you weren't going to abduct me, who would you get to get the information from? But my senior investigator, because he would ostensibly know everything that I know.
