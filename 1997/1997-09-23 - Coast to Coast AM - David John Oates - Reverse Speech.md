@@ -2313,10 +2313,10 @@ Can't spend a lot of time on the phone, so give us something quick.
 Okay. Okay, what we're thinking of as aliens are they're extra dimensional beings.
 
 [01:43:40] David John Oates:  
-And the reversal on this one is they want to get through. They want to get through. They want to get through. You hear that,
+And the reversal on this one is they want to get through. They want to get through. They want to get through. You hear that okay?
 
 [01:43:48] Art Bell:  
-I can. No, sure, they want to get through.
+No, sure, they want to get through.
 
 [01:43:50] David John Oates:  
 And again. They want to get through. And you know, I want you to compare this to the reversals on Steve, who he played earlier, which indicated he was not being completely truthful. Now this one here is adding extra dimensions to the story. He's not saying this is not true. His reversals is giving extra information to what he's saying forwards. Right. That reversal there was also found by many, many people who emailed and faxed me. So a lot of people who found that you did a very good job. And here's the next one.
@@ -2325,16 +2325,28 @@ And again. They want to get through. And you know, I want you to compare this to
 I'm sorry, the government knows about them, and there's a lot of safe areas in this world that they could begin moving the population to.
 
 [01:44:37] David John Oates:  
-Okay, this next one refers to the U.S. government. I believe that's on the section it occurs. Reversal says they're shielding off in your womb, or it could be womb, and I'm not too sure which way to call it. So you listen, they're shielding off in your womb or your womb, one of the two. Shielding off in your womb. And again, shielding
+Okay, this next one refers to the U.S. government. I believe that's on the section it occurs. Reversal says they're shielding off in your room, or it could be womb, and I'm not too sure which way to call it.
+
+[01:44:52] Art Bell:  
+All right.
+
+[01:44:52] David John Oates:  
+So you listen, they're shielding off in your womb or your room, one of the two. Shielding off in your womb. And again, shielding
 
 [01:45:01] Art Bell:  
-Get room.
+I get room.
 
 [01:45:02] David John Oates:  
-Right, that's what I'm leaning towards. A couple of my staff said it was room, but I can hear definitely room.
+Right, that's what I'm leaning towards. A couple of my staff said it was womb, but I can hear definitely room.
 
-[01:45:10] Art Bell:  
-Yeah, yeah, I think it's room.
+[01:45:08] Art Bell:  
+Do it.
+
+[01:45:10] David John Oates:  
+Yeah.
+
+[01:45:11] Art Bell:  
+Yeah, I think it's room.
 
 [01:45:13] David John Oates:  
 And I think I personally, I'm leaning towards room too. And I think he's, you know, I think it's simply referring to they are shielding you off. Somehow they're going to cut you off the air, or they're doing something else. I'm not sure if it's directed to you or someone else. But it's certainly a warning.

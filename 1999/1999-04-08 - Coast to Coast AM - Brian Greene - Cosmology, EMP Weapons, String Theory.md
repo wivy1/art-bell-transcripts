@@ -527,7 +527,7 @@ All of this.
 All of that.
 
 [00:50:43] Art Bell:  
-No.
+Now-
 
 [00:50:43] Brian Greene:  
 In fact, I'd even take it one step further. Even space and time themselves emerged from that thing that was smaller than a quark at the beginning.
@@ -719,7 +719,7 @@ Right.
 For instance, iron. Iron really likes-
 
 [01:05:09] Art Bell:  
-To be-
+To be iron.
 
 [01:05:10] Brian Greene:  
 Own configuration. And I can't imagine any process that would really encourage the iron itself to split apart in the way that, for instance, uranium would, and therefore account for the kinds of nuclear reactions that you were describing. So it seems a bit unlikely that you could cause those reactions to occur in any piece of material.
@@ -944,7 +944,7 @@ I think that's where hindsight and history-
 Then let me give you a much easier-
 
 [01:23:36] Brian Greene:  
-Insight.
+Give you insight.
 
 [01:23:37] Art Bell:  
 Sure. Easier question, then. With 20/20 hindsight, if you were Oppenheimer, what would you have done with the information?
@@ -1823,16 +1823,19 @@ Another thing, I was, well, sort of- I was putting my head down for a few minute
 Did you say this occurred to you as your head was nodding off in a science class?
 
 [02:28:54] Caller 5:  
-Yeah, I was- Well, yeah, I sort of put my head down on the book and-
+Yeah, I was- Well, yeah, I sort of put my head down on the book and it just popped into my mind.
 
 [02:28:56] Art Bell:  
-Well, this is not the way you get theoretical physicists.
+Well, this is not the way you get to be a theoretical physicist.
+
+[02:28:58] Caller 5:  
+Yeah, I know.
 
 [02:29:00] Caller 5:  
 Yeah.
 
 [02:29:00] Art Bell:  
-Go to sleep.
+Going to sleep.
 
 [02:29:01] Brian Greene:  
 That's right. You got to pay attention there, but surprisingly, every so often people do. I mean, I have found that every so often in my sleep, I've resolved some puzzle that in my own work during the day I was unable to solve.
@@ -2057,10 +2060,10 @@ I'm in Sleepy Hollow, Texas.
 Okay.
 
 [02:46:14] Caller 7:  
-Sleepy-
+And my question-
 
 [02:46:15] Art Bell:  
-Did you say Sleepy Hollow?
+Sleep- Did you say Sleepy Hollow?
 
 [02:46:17] Caller 7:  
 Right. I get you on KLIF 570, Dallas.

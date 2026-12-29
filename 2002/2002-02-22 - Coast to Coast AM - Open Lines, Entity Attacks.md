@@ -489,8 +489,8 @@ I try to get across to people, everybody out there, what's so cool about listeni
 [00:47:53] Art Bell (recording):  
 And that's what.
 
-[00:48:22] Art Bell:  
-May be back. I just finally found a what appears to have been a loose connection, and I've resoldered it. Boy, that's it. Get out the dikes, get out soldering iron, and fix it on the fly. Maybe we're about to test that theory. Anyway, we are back live again after a quick solder job, and let's see. One great advantage of being your own engineer, and let's give it a try. A first-time caller line. You're on the air. Probably, maybe.
+[00:48:20] Art Bell:  
+Well, we may be back. I just finally found a what appears to have been a loose connection, and I've resoldered it. Boy, that's it. Get out the dikes, get out soldering iron, and fix it on the fly. Maybe we're about to test that theory. Anyway, we are back live again after a quick solder job, and let's see. One great advantage of being your own engineer, and let's give it a try. A first-time caller line. You're on the air. Probably, maybe.
 
 [00:48:59] Caller 8:  
 I hope so.
@@ -643,7 +643,13 @@ And so my doctor came in the room, and I was talking to him, and it was real bri
 Same exact guy, right?
 
 [00:55:21] Caller 9:  
-Yeah, same exact guy. And you know, either he came in and basically did a malpractice thing, or something came into the room and said, "Yeah, get up and walk around on the thing, no problem." And then he comes in afterwards and says, "I haven't talked to you at all."
+Yeah, same exact guy.
+
+[00:55:22] Art Bell:  
+All right.
+
+[00:55:23] Caller 9:  
+And you know, either he came in and basically did a malpractice thing, or something came into the room and said, "Yeah, get up and walk around on the thing, no problem." And then he comes in afterwards and says, "I haven't talked to you at all."
 
 [00:55:34] Art Bell:  
 You know what I would wonder. I would wonder if perhaps that's exactly what he was thinking, and he projected himself into that room.
@@ -1240,7 +1246,13 @@ Atlanta, Georgia. Okay.
 Yeah, I had an interesting story about water beds. I kind of have a theory. We just bought a new one. The old one had high EMF output. It said they told us when we bought the new one because they have high output now.
 
 [01:16:23] Art Bell:  
-High EMF electromagnetic field.
+A high out- wait a minute, hold it, slow down.
+
+[01:16:24] Caller 14:  
+High EMF.
+
+[01:16:25] Art Bell:  
+Electromagnetic field?
 
 [01:16:27] Caller 14:  
 Yes, and I'm very sensitive.
@@ -2830,7 +2842,13 @@ All right, hold on, I've got a break coming up. Can you hold on?
 Yeah.
 
 [02:09:54] Art Bell:  
-I definitely want to hear the rest of this story. Okay. Definitely. So stay right there.
+I definitely want to hear the rest of this story.
+
+[02:09:57] Caller 26:  
+Okay.
+
+[02:09:58] Art Bell:  
+Definitely. So stay right there.
 
 White boxes installed. Back down to the white boxes. That's so weird, sir. So so here you are looking into it. Egghead type says, "Don't do that if you value your retinas," or something.
 
@@ -3189,7 +3207,13 @@ Exactly, exactly.
 Oh my God, what a story! You swear this is all true?
 
 [02:27:16] Caller 28:  
-I, you know, to swear is what. But I'm just saying that. Well, to swear is to. I'm a truthful person, and deception is not in my, is not in my being. I will always tell the truth.
+I, you know, to swear is what. But I'm just saying that-
+
+[02:27:23] Art Bell:  
+Well, to swear is to, to-
+
+[02:27:24] Caller 28:  
+That I'm a truthful person, and deception is not in my, is not in my being. I will always tell the truth.
 
 [02:27:35] Art Bell:  
 God, that's a scary story.

@@ -449,10 +449,10 @@ Sure.
 It was air there, and he was afraid because of the way the ship was put together with a gutted interior that the thing would break in half without water support. So he ordered the test terminated after 20 minutes.
 
 [00:43:24] Art Bell:  
-Well, let's go to you for a moment. What were you? What was your job? What were you doing? And Doctor,
+Well, let's go to you for a moment. What were you? What was your job? What were you doing?
 
 [00:43:30] Al Bielek:  
-We're running the equipment. In other words, we had the dual responsibility, not only of turning the equipment on in proper sequence, checking the meters, knowing what the basic physics involved was, but then also in case something went wrong, we had to diagnose what might have gone wrong and, if necessary, shut the equipment off.
+And Duncan were running the equipment. In other words, we had the dual responsibility, not only of turning the equipment on in proper sequence, checking the meters, knowing what the basic physics involved was, but then also in case something went wrong, we had to diagnose what might have gone wrong and, if necessary, shut the equipment off.
 
 [00:43:48] Art Bell:  
 All right. Now a dumb question, and then we've got to take a break. Once the invisibility occurred, or that effect began, as you looked at your own hand, what did you see?
@@ -528,7 +528,7 @@ All right, let's talk second experiment.
 What? Okay. To continue where I left off, they decided they wanted to do some pressure testing on the hull to find out exactly what was going on. Had a second crew placed on board, which was to operate that equipment only, and they assigned a submarine to go under the ship and find out well what was going on with the waterline or whatever.
 
 [01:01:17] Art Bell:  
-Makes sense, y'all.
+Makes sense, yeah.
 
 [01:01:18] Al Bielek:  
 So all of this was set up for the final test on the 12th of August, and we had the crew on board and everything ready to go. And the last minute, something happened. They pulled the crew, the special crew, and put them on the sub. Removed the sub, and then told us of the regular crew for the test to go ahead for the test. Well, at that point, needless to say, Duncan and I were very concerned. What's going on here? We had that funny gut feeling something was terribly wrong, but we didn't know what.
@@ -708,16 +708,16 @@ Or no, they've long since solved that problem. We'll fit it to aircraft. It's on
 Using this technology is being used for stealth?
 
 [01:22:09] Al Bielek:  
-Yes, that's on old Navy fighter aircraft or Israeli fighter aircraft. The SR-71.
+Yes, that's on all Navy fighter aircraft or Israeli fighter aircraft. The SR-71.
 
 [01:22:15] Art Bell:  
 Holy.
 
 [01:22:17] Al Bielek:  
-One of the large Navy.
+All of the large Navy.
 
-[01:22:18] Art Bell:  
-How? Hold on.
+[01:22:19] Art Bell:  
+Al, hold on.
 
 [01:22:54] Unknown Speaker 2:  
 This is the CBC Radio Network.
@@ -1235,13 +1235,13 @@ Oh, that's a good question. Is there a way to detect time travel in progress, Al
 In progress.
 
 [02:03:44] Art Bell:  
-Yeah. In other words, to detect the presence
+Yeah. In other words,
 
-[02:03:44] Al Bielek:  
+[02:03:45] Al Bielek:  
 I understand what you mean.
 
-[02:03:47] Art Bell:  
-Of the field.
+[02:03:46] Art Bell:  
+To detect the presence of the field.
 
 [02:03:48] Al Bielek:  
 And you sense the field that somebody's playing this game.
@@ -1699,10 +1699,7 @@ Right.
 Now, even if you go back to the 1963 photos published from the original Zapruder films in Life magazine, you can clearly see, though they're not enhanced, you can see that the driver had his hands off the wheel and the Secret Service man in the right seat had his hand on the wheel. That even shows in the originals of Zapruder films published by Life magazine, but nevertheless, there is still some dispute as to whether or not Greer was the final and ultimate assassin. There are others who claim there was somebody on the knoll who fired the fatal shot, because there was more than one shot came in at that low angle.
 
 [02:34:46] Art Bell:  
-All right, caller. Thank you, Al.
-
-[02:34:48] Art Bell:  
-You know, they just buried John Connally, and there are a lot of people who wanted the fragments in Connally's body examined. The family of Governor Connally did not.
+All right, caller. Thank you. Al, you know, they just buried John Connally, and there are a lot of people who wanted the fragments in Connally's body examined. The family of Governor Connally did not.
 
 [02:35:01] Al Bielek:  
 Yeah.
@@ -1809,13 +1806,19 @@ But in terms of the Book of Revelations, I would say that much of the informatio
 All right, line one. You're on the air with Al Bielek in Phoenix.
 
 [02:38:53] Caller 25:  
-Hello, California.
+Hello, Art. California.
 
 [02:38:54] Art Bell:  
 Yes.
 
 [02:38:54] Caller 25:  
-Good morning, Mr. Bielek. Yes. Two questions. First, since the U.S. government has used the transfer retrieval mechanism to clean up a mess in '73. Is it also used to silence or dissuade UFO witnesses and researchers with the Men in Black technique?
+Good morning, Mr. Bielek.
+
+[02:38:56] Al Bielek:  
+Yes.
+
+[02:38:56] Caller 25:  
+Two questions. First, since the U.S. government has used the transfer retrieval mechanism to clean up a mess in '73. Is it also used to silence or dissuade UFO witnesses and researchers with the Men in Black technique?
 
 [02:39:12] Al Bielek:  
 Very hard to hear you. Can you can you repeat the question?
@@ -1868,8 +1871,11 @@ And other, okay.
 [02:40:50] Al Bielek:  
 Publications is co-authored with Brad Steiger, released in September 1990.
 
+[02:40:55] Caller 27:  
+1990.
+
 [02:40:56] Al Bielek:  
-1990. Still available, still in print.
+It's still available, still in print.
 
 [02:40:58] Caller 27:  
 Okay. Yeah, I've had some problems from the station regarding some involvement here, but how involved are the Russians with time and space testing?

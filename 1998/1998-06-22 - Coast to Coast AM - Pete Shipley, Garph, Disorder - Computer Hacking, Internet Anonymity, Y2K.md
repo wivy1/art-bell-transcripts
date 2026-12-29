@@ -1001,10 +1001,16 @@ Well, I'd like to add at this point that one of the people involved in this was 
 Right.
 
 [01:17:52] Pete Shipley:  
-And also to pat Disorder on the back, the reason why he was probably number three was because the other people involved had a lot more speaking experience and a stronger resume when it comes to lecturing, right? Not when it comes to hacking, right?
+And also to pat Disorder on the back, the reason why he was probably number three was because the other people involved had a lot more speaking experience and a stronger resume when it comes to lecturing.
+
+[01:18:04] Art Bell:  
+Right.
+
+[01:18:04] Pete Shipley:  
+Not when it comes to hacking.
 
 [01:18:06] Art Bell:  
-Well, you've got to be able to get your word across, and it would be true, I'm sure, that a lot of people who are hackers are not public speakers. As a matter of fact, but you guys are doing very well here.
+Right. Well, you've got to be able to get your word across, and it would be true, I'm sure, that a lot of people who are hackers are not public speakers. As a matter of fact, but you guys are doing very well here.
 
 [01:18:18] Disorder:  
 Most of them are not. I would say there's a group of somewhere between, and Pete, correct me here, 20 to 30 of us that have recently last year or two, that have come forth and started speaking in a public light about hacking. Basically, any topic regarding hacking, whether it's ethics, whether it's current vulnerabilities, whether it's the history of hacking.
@@ -3062,10 +3068,16 @@ Why would they watch us like hawks if we're helping them?
 Well, because they'd figure at because they'd figure that you'd probably sell your services to anybody, not only them.
 
 [02:50:15] Disorder:  
-Yeah, but who can afford our services? Okay, only them.
+Yeah, but who can afford our services?
+
+[02:50:17] Pete Shipley:  
+Okay.
+
+[02:50:17] Disorder:  
+Only them.
 
 [02:50:19] Pete Shipley:  
-But if, bluntly, Art, let's say Art had bad credit problems.
+To put it bluntly, Art, let's just say Art had bad credit problems.
 
 [02:50:22] Art Bell:  
 Yeah. Okay.
@@ -3638,7 +3650,13 @@ We're working very hard on our linear algebra
 To calculate the next random number. And if we can't, Euphoria can because he is the master Uber hacker. Let me tell you. That's really well done. Guess who's calling in again? Hi, Euphoria.
 
 [03:16:55] Art Bell:  
-Well, ahead, tell him to stop it because.
+Well-
+
+[03:16:56] Disorder:  
+Go ahead.
+
+[03:16:56] Art Bell:  
+Tell him to stop it because-
 
 [03:16:57] Garph:  
 Sorry, but Euphoria is a guy who's been beeping my three-way. Worst case, they're going to call you back and start.
@@ -3821,7 +3839,13 @@ And the other thing is, you said eight entire things.
 Well, I mean we're talking relative, right? I mean it's an expression.
 
 [03:21:44] Disorder:  
-We're talking machine in half, and then my lemon spot can do sixteen. Huh? If your big bad G3 Mac can do eight things, cut your power in half, and I can still do sixteen.
+We're talking machine in half, and then my lemon spot can do sixteen.
+
+[03:21:48] Caller 22 (Ralph):  
+Huh?
+
+[03:21:49] Disorder:  
+If your big bad G3 Mac can do eight things, cut your power in half, and I can still do sixteen.
 
 [03:21:56] Pete Shipley:  
 If you cut your G3 in half, you have two plant holders.
@@ -4556,7 +4580,13 @@ Deputy White House Chief of Staff John Podesta is expected to make an appearance
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard Line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A., then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [04:01:36] Art Bell:  
-It is. Good morning. I get more questions about this song. You know, I'm in love with it. It's Crystal Gayle, and it's called Waiting for the Times to Get Better. Well, I've told you the story of my little Geo Metro, its fate. But I also told you that before it met that fate, I got a huge mileage increase with the Jacobs Ultra Team Ignition System. But I have this feeling that a lot of you out there are thinking, right? Art got that with his Metro, but what that's got, what has that got to do with me? Well, so I'm going to give you some examples. Say you drive a '91 Toyota 4Runner, okay, with the Ultra Team installed, Jacobs guarantees three additional miles per gallon, a significant savings every single time you fill up. Moreover, that same '91 4Runner will gain at least nine horsepower. Now, it's not magic, it's not tricks, it's not smoke and mirrors. It is a patented system that simply ensures you get a clean burn in every single cylinder every time. That's what it does. You can call them up, pick up the phone, tell them what kind of car you've got, what kind of vehicle. It doesn't really matter, make, model, and year, and they will tell you actually guarantee you exactly what their system can do for you. All right. All systems come with a 30-day money-back, unlimited mileage guarantee, less a small 10% restock fee. So call the number. It's 1-800-627-8800. That's 1-800-627-8800. Even if they do vote to abolish the tax code, you think you're out of the woods? Get real. Things could get worse, not better. To keep the devil you know at bay, or even worse, to keep the devil you don't know at bay, you need to do two things. First, put a shield between you and the government in case you get singled out for an audit by the IRS or whatever collection agency the IRS morphs into. And second, take advantage of every possibility throughout the year to reduce your tax burden, with your membership in Tax Resources Incorporated, you get both. But remember, you must sign up now before that dreaded audit notice. Your membership, including year-round tax counseling service, is inexpensive and guaranteed. Just $295 per year with your Art Bell discount. So, call toll-free right now for details at 1-877-STOP-IRS. That's 1-877-STOP-IRS. The office is on duty right now. The call is free. So call tonight. 1-877-S-T-O-P-I-R-S. So you think you've heard it all about UFOs? Well, unless you're a regular reader of UFO Magazine, you haven't. For 12 years, UFO Magazine has been the absolute definitive, up-to-date leader on UFOs and related topics. They even have a brand new feature concerning Hollywood's treatment of the UFO phenomenon. Readers get facts, analysis, and discussion. This is a great publication with 64 exciting color pages every month. You're going to love it, but you don't have to take my word for it, because right now you can get two risk-free issues just to try it out. Here's how it works: call right now and mention my name, Art Bell, and they'll send you 14 issues for the regular price of 12, just $24.95. So, examine the first two issues very carefully. If you don't agree with me that UFO Magazine is an absolute necessity for anyone interested in the field. Simply cancel your subscription anytime during the first two months and get all your money back. We bet you won't though. How can you pass it up? Two free issues, two months to decide, and no risk. Just call 1-888-UFO magazine. That's 1-888-836-6242. Operators are on duty right now. Call for this special offer. Here's that number again. Have your credit card ready and call 1-888-UFO magazine. All right, now to a final hour of open lines. Anything you want to talk about is fair game. Now we were talking earlier. I just want to make one comment here about why people fear hackers. The last three hours is a pretty good example of why. If you were listening carefully, and you were listening when I asked them what they could do and what could be done, if you're a computer user, and that doesn't make you fearful, then you just weren't listening. That's all I've got to say. West of the Rockies, you're on the air. Hello, Mr. Caller.
+It is. Good morning. I get more questions about this song. You know, I'm in love with it. It's Crystal Gayle, and it's called Waiting for the Times to Get Better. Well, I've told you the story of my little Geo Metro, its fate. But I also told you that before it met that fate, I got a huge mileage increase with the Jacobs Ultra Team Ignition System. But I have this feeling that a lot of you out there are thinking, right? Art got that with his Metro, but what that's got, what has that got to do with me? Well, so I'm going to give you some examples. Say you drive a '91 Toyota 4Runner, okay, with the Ultra Team installed, Jacobs guarantees three additional miles per gallon, a significant savings every single time you fill up. Moreover, that same '91 4Runner will gain at least nine horsepower. Now, it's not magic, it's not tricks, it's not smoke and mirrors. It is a patented system that simply ensures you get a clean burn in every single cylinder every time. That's what it does. You can call them up, pick up the phone, tell them what kind of car you've got, what kind of vehicle. It doesn't really matter, make, model, and year, and they will tell you actually guarantee you exactly what their system can do for you. All right. All systems come with a 30-day money-back, unlimited mileage guarantee, less a small 10% restock fee. So call the number. It's 1-800-627-8800. That's 1-800-627-8800. Even if they do vote to abolish the tax code, you think you're out of the woods? Get real. Things could get worse, not better. To keep the devil you know at bay, or even worse, to keep the devil you don't know at bay, you need to do two things. First, put a shield between you and the government in case you get singled out for an audit by the IRS or whatever collection agency the IRS morphs into. And second, take advantage of every possibility throughout the year to reduce your tax burden, with your membership in Tax Resources Incorporated, you get both. But remember, you must sign up now before that dreaded audit notice. Your membership, including year-round tax counseling service, is inexpensive and guaranteed. Just $295 per year with your Art Bell discount. So, call toll-free right now for details at 1-877-STOP-IRS. That's 1-877-STOP-IRS. The office is on duty right now. The call is free. So call tonight. 1-877-S-T-O-P-I-R-S. So you think you've heard it all about UFOs? Well, unless you're a regular reader of UFO Magazine, you haven't. For 12 years, UFO Magazine has been the absolute definitive, up-to-date leader on UFOs and related topics. They even have a brand new feature concerning Hollywood's treatment of the UFO phenomenon. Readers get facts, analysis, and discussion. This is a great publication with 64 exciting color pages every month. You're going to love it, but you don't have to take my word for it, because right now you can get two risk-free issues just to try it out. Here's how it works: call right now and mention my name, Art Bell, and they'll send you 14 issues for the regular price of 12, just $24.95. So, examine the first two issues very carefully. If you don't agree with me that UFO Magazine is an absolute necessity for anyone interested in the field. Simply cancel your subscription anytime during the first two months and get all your money back. We bet you won't though. How can you pass it up? Two free issues, two months to decide, and no risk. Just call 1-888-UFO magazine. That's 1-888-836-6242. Operators are on duty right now. Call for this special offer. Here's that number again. Have your credit card ready and call 1-888-UFO magazine. All right, now to a final hour of open lines. Anything you want to talk about is fair game. Now we were talking earlier. I just want to make one comment here about why people fear hackers. The last three hours is a pretty good example of why. If you were listening carefully, and you were listening when I asked them what they could do and what could be done, if you're a computer user, and that doesn't make you fearful, then you just weren't listening. That's all I've got to say. West of the Rockies, you're on the air. Hello.
+
+[04:06:30] Caller 34:  
+Mr. Bell.
+
+[04:06:31] Art Bell:  
+Mr. Caller.
 
 [04:06:32] Caller 34:  
 I called you once before, and I know you recognize my voice.

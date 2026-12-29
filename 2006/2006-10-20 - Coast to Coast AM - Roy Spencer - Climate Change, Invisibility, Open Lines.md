@@ -486,7 +486,19 @@ I wanted to ask you, Art. I know that from hearing from George that you're going
 Ghost to Ghost.
 
 [01:04:01] Caller 6 (Mister Bill):  
-Ghost to Ghost. And I had to ask you because you are halfway across the earth from where I'm at here in Arizona. Do you see a phenomenon happening in the Philippines concerning Halloween? And the reason I ask that is because I took my daughter out to dinner the other night. We had a little simple Mexican meal, and we drove to all the neighborhoods here in Southern Arizona. We took a three and a half hour drive, and we noticed something that was I thought was phenomenal and kind of extraordinary. It seemed like neighborhood after neighborhood, house upon house, was decorated with extravagant lights and presentations, and you could tell these people had spent a lot of money presenting the spirit of Halloween. And we've never seen this in Tucson except for the time of the year which is called Christmas, because we have a special neighborhood here in town.
+Ghost to Ghost.
+
+[01:04:02] Art Bell:  
+Yeah.
+
+[01:04:02] Caller 6 (Mister Bill):  
+And I had to ask you because you are halfway across the earth from where I'm at here in Arizona.
+
+[01:04:08] Art Bell:  
+Mm-hmm.
+
+[01:04:08] Caller 6 (Mister Bill):  
+Do you see a phenomenon happening in the Philippines concerning Halloween? And the reason I ask that is because I took my daughter out to dinner the other night. We had a little simple Mexican meal, and we drove to all the neighborhoods here in Southern Arizona. We took a three and a half hour drive, and we noticed something that was I thought was phenomenal and kind of extraordinary. It seemed like neighborhood after neighborhood, house upon house, was decorated with extravagant lights and presentations, and you could tell these people had spent a lot of money presenting the spirit of Halloween. And we've never seen this in Tucson except for the time of the year which is called Christmas, because we have a special neighborhood here in town.
 
 [01:05:05] Art Bell:  
 Well, are you sure they're not actually decorating for Christmas? They start that earlier and earlier now.
@@ -2066,13 +2078,10 @@ Just great, sir.
 That's great. I've listened to you since, shoot, '91. I think.
 
 [02:15:48] Art Bell:  
-Gosh, I wish people'd stop saying that.
-
-[02:15:50] Caller 26 (Dan):  
-I listened to you when I - since I've been a baby.
+Gosh, I wish people'd stop saying that. "I listened to you when I - since I've been a baby."
 
 [02:15:52] Caller 26 (Dan):  
-And every show has been so interesting. I mean, it's kept me up half the night for years. But I had a question about - I think his name was Oates. He had reverse speech. The guy used to -
+Yeah, yeah. And every - every show has been so interesting. I mean, it's kept me up half the night for years. But I had a question about - I think his name was Oates. He had reverse speech. The guy used to -
 
 [02:16:04] Art Bell:  
 Yes.

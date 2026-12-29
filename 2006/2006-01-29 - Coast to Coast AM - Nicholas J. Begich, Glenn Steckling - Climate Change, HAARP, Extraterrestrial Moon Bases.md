@@ -759,7 +759,7 @@ Well, that's not what they're said.
 Well, that's what not what who said?
 
 [01:13:35] Glenn Steckling:  
-Well, that's not what said at all. In fact, when you see some of the NASA photographs, you see a very thin layer, a very hazy layer, in some areas of the moon, depending on what's susceptible to the Earth's gravitational pull and what's not at a particular time.
+Well, that's not what's said at all. In fact, when you see some of the NASA photographs, you see a very thin layer, a very hazy layer, in some areas of the moon, depending on what's susceptible to the Earth's gravitational pull and what's not at a particular time.
 
 [01:13:49] Art Bell:  
 Is that debris just being held by the moon's gravity?
@@ -1365,10 +1365,10 @@ Excuse me.
 That's correct.
 
 [02:01:53] Art Bell:  
-Okay. All right. So you're the guy. Okay.
+Okay. All right. So you're the guy.
 
 [02:01:55] Caller 2 (Al):  
-And I -
+Okay, and I -
 
 [02:01:56] Art Bell:  
 What do you see?
@@ -1560,7 +1560,13 @@ Yeah, sure. Well, the point I'd like to raise is you have no doubt at all that t
 Ah, in other words, that we even ever went to the moon, right?
 
 [02:11:34] Caller 4:  
-Ah, yes. Yeah. Photographer, those I'd stake my life that a lot of those pictures were taken in a studio under artificial light.
+Ah, yes.
+
+[02:11:35] Glenn Steckling:  
+Yeah, interesting -
+
+[02:11:35] Caller 4:  
+I'm a photographer, and those - I'd stake my life that a lot of those pictures were taken in a studio under artificial light.
 
 [02:11:42] Art Bell:  
 All right. What about that? I mean, that's a pretty good topic, Glenn. There are there's a big group of people out there, a big group who think we never went to the moon, and they've got all kinds of evidence they'll cite.

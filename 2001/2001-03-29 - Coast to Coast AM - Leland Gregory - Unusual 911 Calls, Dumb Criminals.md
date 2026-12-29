@@ -131,10 +131,7 @@ But extremely patient people, and just really some of the best people I've ever 
 I have a very dark sense of humor, and that's where part of it came from. Believe me.
 
 [00:09:22] Leland Gregory:  
-It helps.
-
-[00:09:23] Leland Gregory:  
-I mean, you have to have it. It's like everyone has heard of you know cop humor, and cop humor is very dark. And I learned that through America's Dumbest Criminals.
+It helps. I mean, you have to have it. It's like everyone has heard of you know cop humor, and cop humor is very dark. And I learned that through America's Dumbest Criminals.
 
 [00:09:32] Art Bell:  
 Oh yeah.
@@ -776,7 +773,7 @@ But-
 I just don't think he's asking him questions.
 
 [00:32:23] Art Bell:  
-I don't know what to do anymore. I closed my mic. I was here. God, that was funny. That was really funny. Oh brother!
+I don't know what to do anymore. I closed my mic. I was in tears here. God, that was funny. That was really funny. Oh brother!
 
 [00:32:31] Leland Gregory:  
 Yeah, that's one of my favorite ones. Simply because I mean the dispatchers worked in tandem because apparently one of them could understand garbled language. Oh, he said he's a victim of a robbery and he's been bound and gagged and tied up with extension cord.
@@ -3686,10 +3683,13 @@ You're very welcome too. God da-
 Thank you.
 
 [01:48:46] Leland Gregory:  
-You're very welcome too.
+You're very welcome too. Well, I got to tell you, Art, thank you so much for this because I just got an email. I was checking my email too.
 
-[01:48:47] Leland Gregory:  
-Well, I got to tell you, Art, thank you so much for this because I just got an email. I was checking my email too. I got an email from the original dispatcher who took the Joe versus the Deer call.
+[01:48:52] Art Bell:  
+Mm-hmm.
+
+[01:48:53] Leland Gregory:  
+I got an email from the original dispatcher who took the Joe versus the Deer call.
 
 [01:48:58] Art Bell:  
 No,

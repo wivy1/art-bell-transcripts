@@ -110,10 +110,25 @@ It was well, like a lens shape, maybe an eye, pointed on either side, thick in t
 So in other words, it was for a moment or a few seconds stable, as in hovering.
 
 [00:11:59] Don Rash:  
-Well, it was stable in the fact that it could have been traveling away from me without my realizing it. Horizontal,
+Well, it was stable in the fact that it could have been traveling away from me without my realizing it.
+
+[00:12:05] Linda Moulton Howe:  
+Horizontal.
+
+[00:12:05] Art Bell:  
+Of course. Yes.
+
+[00:12:06] Don Rash:  
+Right.
 
 [00:12:06] Linda Moulton Howe:  
-It was horizontal, and then it flipped up vertical, is that the way people describe that? And when it went up vertical, bang, it disappeared.
+It was horizontal, and then, Art, it flipped up vertical.
+
+[00:12:09] Art Bell:  
+Vertically.
+
+[00:12:09] Linda Moulton Howe:  
+Is that the way people describe that? And when it went up vertical, bang, it disappeared.
 
 [00:12:14] Art Bell:  
 Okay, that is a remarkable sighting. All right, Don. You're a resident of Gulf Breeze?
@@ -179,7 +194,13 @@ Well, when I first saw it as a when it was a big ball of light, I thought that m
 Sure.
 
 [00:15:40] Cindy Rash:  
-But then when it blinked out. Then you realized what you had, right? Because it wasn't like there was any clouds between my eyes and it. And it just disappeared and wasn't there. And then it just started twinkling and got closer and brighter. And I don't know if we were under it or it was over us, but we were connected.
+But then when it blinked out.
+
+[00:15:44] Art Bell:  
+Then you realized what you had.
+
+[00:15:45] Cindy Rash:  
+Right, because it wasn't like there was any clouds between my eyes and it. And it just disappeared and wasn't there. And then it just started twinkling and got closer and brighter. And I don't know if we were under it or it was over us, but we were connected.
 
 [00:16:06] Linda Moulton Howe:  
 And it was definitely round and it had these perimeter lights that seemed to be moving and shifting fluidly around it.
@@ -1183,8 +1204,14 @@ When I had the picture developed, one of the picture, only one of the pictures, 
 [01:45:44] Mark Smith:  
 I was going to ask, was it triangular in shape? You say it was triangular?
 
+[01:45:47] Caller 2:  
+Yeah.
+
+[01:45:48] Mark Smith:  
+Okay.
+
 [01:45:48] Caller 2:  
-Yeah, yeah. But it was really narrow. Okay, not so much like triangle, but you know, really narrow and tall.
+Yes, but it was really narrow. Okay, not so much like triangle, but you know, really narrow and tall.
 
 [01:45:57] Mark Smith:  
 And this was over a tombstone.

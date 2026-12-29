@@ -393,7 +393,7 @@ Well, I'll take judgment on that after you've listened for about a week.
 Okay.
 
 [00:39:23] Caller 4 (Casey):  
-Is it 2 o'clock Eastern time now? I don't know if you're on.
+Is it 2 o'clock Eastern time now? I don't know if you're on tape delay or-
 
 [00:39:28] Art Bell:  
 Well, no, it's coming up on midnight, the actual beginning of Halloween where I am. So I'm on Pacific time, and I believe in Detroit, even though it doesn't seem like you guys ought to be. You're on Eastern time, right?
@@ -687,7 +687,10 @@ Yeah, and it's a little highway, and while he was going up there, he saw this, y
 
 and he saw her, and he slowed down a little bit more, and was going you know 15, 10 miles an hour, and for some reason he got a really nervous feeling inside, and he slowly, he slowly sped up because he was scared. He didn't know, you know, exactly what it was, and you know what the if it was something different, he got a different feeling inside.
 
-[00:54:12] Caller 6 (Erin):  
+[00:54:12] Art Bell:  
+Mm-hmm.
+
+[00:54:13] Caller 6 (Erin):  
 And well, he said it. He sped up a little bit. He was going about 35, 40 miles an hour. He happened to look back again, and it didn't go any further away. It wasn't leaving, and that that really started.
 
 [00:54:26] Art Bell:  
@@ -1702,8 +1705,11 @@ I wouldn't. You mean like those gigantic rocks, you know, coming out of the air 
 [01:55:59] Caller 17 (Scott):  
 Yes.
 
+[01:56:00] Art Bell:  
+Mm, bad.
+
 [01:56:00] Caller 17 (Scott):  
-It's like somebody was over there throwing these huge rocks.
+It's just like somebody was over there throwing these huge rocks.
 
 [01:56:04] Art Bell:  
 Uh huh.

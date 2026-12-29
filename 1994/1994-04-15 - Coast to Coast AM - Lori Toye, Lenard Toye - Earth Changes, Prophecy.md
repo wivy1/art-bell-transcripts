@@ -232,7 +232,13 @@ Right, you've got it also broken into areas. Is it Gobin? The Golden City of Gob
 Gobean.
 
 [00:19:12] Art Bell:  
-Gobean. Gobean. Golden City of Gobean.
+Gobean.
+
+[00:19:13] Lori Toye:  
+Gobean.
+
+[00:19:13] Art Bell:  
+Golden City of Gobean.
 
 [00:19:14] Lori Toye:  
 Is a pronunciation.
@@ -250,7 +256,13 @@ Oh.
 But before we get into energy vortexes, I'd like to back up a minute.
 
 [00:19:31] Art Bell:  
-All right. Well, so would I. Because let me ask one quick question, Lori. Okay. These changes, whatever will bring them on, and we'll talk about that.
+All right. Well, so would I. Because let me ask one quick question, Lori.
+
+[00:19:35] Lori Toye:  
+Okay.
+
+[00:19:35] Art Bell:  
+These changes, whatever will bring them on, and we'll talk about that.
 
 [00:19:38] Lori Toye:  
 Okay.
@@ -1025,10 +1037,10 @@ To talk with Art Bell, first-time callers dial 702-727-1222. 702-727-1222. This 
 And we're talking about prophecy. My guest is Lori Toye, and she has had a vision. She has been asked to bring us her vision in the form of a map, depicting the way things may be, might be, but according to Lori, don't have to be. It's intriguing. It's I am America, or as I keep saying, what's left of America if all of this happens. Lori, are you there?
 
 [01:08:45] Lori Toye:  
-Yes, I'm here.
+Yes, I'm here. Hi.
 
 [01:08:46] Art Bell:  
-Hi. Hi. All right. Let's continue with the telephones if we can and see what people have to say. I notice Lori, some people are downright ticked off. They get either very threatened by what you're saying, or because it clashes with their philosophy or their religion, they don't want to hear it.
+Hi. All right. Let's continue with the telephones if we can and see what people have to say. I notice Lori, some people are downright ticked off. They get either very threatened by what you're saying, or because it clashes with their philosophy or their religion, they don't want to hear it.
 
 [01:09:07] Lori Toye:  
 Well, one thing I've noticed about this information, it's like garlic. You know, you're walking down the street and you smell this fantastic restaurant, and either you're like turned off, you want nothing to do with it, get out of my space,
@@ -1193,13 +1205,13 @@ But what happens in the process of dealing with fear, and this has happened for 
 That's why I want to I laid so much groundwork in the beginning of this interview with the spiritual insights on or changes on what that that potentially holds for us. This map, in terms of a prophetic teaching, which is a prophecy of change and a prophecy of choice, is is that we are dealing with moving from fear and into love.
 
 [01:19:24] Art Bell:  
-All right, on our first-time caller line, you're on the air with Lori Toye.
+All right, on our first-time caller line, you're on the air with Lori Toye. Hi.
 
 [01:19:28] Caller 10:  
-Hi.
+Hello.
 
 [01:19:29] Art Bell:  
-Hello. Hello, where are you, sir?
+Hello, where are you, sir?
 
 [01:19:30] Caller 10:  
 At Medford, Oregon.
@@ -1274,13 +1286,19 @@ Well, this is true, and I don't have but two minutes, do I? So I believe this is
 Excuse me.
 
 [01:24:05] Caller 12:  
-Do you believe Lori in heaven or do you believe in hell? And by the way, can I quickly just interject?
+Do you believe Lori in heaven or do you believe in hell? And by the way, can I quickly just interject, and I'll hang up?
 
 [01:24:10] Lori Toye:  
 I believe in creating our own reality.
 
 [01:24:11] Art Bell:  
-No, wait a minute, sir. Take the answer to your question, please. Okay. All right. What is it, Lori?
+No, wait a minute, sir. Take the answer to your question, please.
+
+[01:24:14] Caller 12:  
+Okay.
+
+[01:24:14] Art Bell:  
+All right. What is it, Lori?
 
 [01:24:16] Lori Toye:  
 Well, and in this map again, it says we create our own reality.
@@ -1981,10 +1999,22 @@ Thank you. That's it's hot here.
 I didn't hear the first hour because we don't get that in Seattle, but I have read The Holographic Universe and thought it was fabulous.
 
 [01:55:30] Art Bell:  
-All right, the first hour was particularly interesting. Well, I did, and ma'am, you will get that. Yeah. Yeah, you'll still get it this morning.
+All right, the first hour was particularly interesting.
+
+[01:55:33] Caller 22:  
+Well, I did-
+
+[01:55:33] Art Bell:  
+And ma'am, you will get that.
+
+[01:55:35] Caller 22:  
+Yeah.
+
+[01:55:35] Art Bell:  
+Yeah, you'll still get it this morning.
 
 [01:55:37] Caller 22:  
-You're ruining my sleep. Is the problem, Lori? I had a couple real quick questions for you.
+You're ruining my sleep is the problem. Lori, I had a couple real quick questions for you.
 
 I'm wondering how. I presume that you're familiar with Gordon-Michael Scallion's work.
 

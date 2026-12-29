@@ -1589,7 +1589,7 @@ Yeah, she had a guy in South America that had one on his leg. But the thing abou
 That is weird.
 
 [01:51:27] Caller 22 (Fred):  
-Burn.
+Flash burn.
 
 [01:51:29] Art Bell:  
 All right. Well, I very much appreciate the story. That's a kind of physical evidence, I guess, and that is what I'm after here. I'm after people who have had actual encounters. And if you could be here and look, you would see the lines are clearly all lit up. So we're talking about thousands, perhaps millions of Americans who believe they've had something happen to them, believe they've encountered people from elsewhere. Now, that's a non-trivial story. It's a non-trivial fact. It's you can take certainly some of them, and you can discount them. What you should not do is discount people who are not particularly articulate about it. Don't discount them. Sort of lump them in with the rest. People tend to do that because somebody is not particularly articulate and doesn't speak the king's English. They automatically discount the story. Where the exact opposite is also true. If somebody is very well spoken and unwinds their story in a fascinating, interesting way, then you tend to believe them. So don't discard stories because a person is not necessarily very articulate. The fact that we're getting so many of them, the fact that you can say, "Look, we want to talk to people who have had alien encounters," and you get a full stack of lines just waiting for you. Wildcard line, you're on the air.
@@ -1793,7 +1793,7 @@ No. I was like, why am I in the living room? What happened? You know, where did 
 That's weird. You sound young. How old are you?
 
 [02:04:29] Caller 26:  
-I'm 21. 21.
+I'm 21.
 
 [02:04:30] Art Bell:  
 21, and how long ago did this happen?
@@ -1946,7 +1946,7 @@ Did you give it a try?
 Yes, me and some of my cousins gave it a try.
 
 [02:13:24] Art Bell:  
-And what happened?
+And what happened? Uh-huh.
 
 [02:13:26] Caller 30 (Hawk):  
 And an apparition appeared in the room, and we asked it what its name was, and it told us its name. And it turned out later that what name it told us was Lucifer spelled backwards.
@@ -2243,10 +2243,16 @@ Mm-hmm.
 And the mother said, "No, he's not here. Go back and look for him." So he went back, and he couldn't find his brother. So he came back. Excuse me. He came back again, and couldn't find his brother. And he went back again, and he just decided to sleep on the couch. And the next morning, my daughter said, "I told you your brother was in bed." And the two-year-old said, "No, me not. Me on spaceship." So when he came the next day, I said, "What happened last night?" And he said, "I went on a spaceship." And he's like going zoom, zoom. And I said, "What? What did? What happened?" And he said, "They took me to see another Kenny that looks just like me."
 
 [02:33:02] Art Bell:  
-I'm sorry. Another what?
+I'm sorry. Another, another what?
 
 [02:33:04] Caller 37:  
-Well, he said his name. Okay. They took me to see another Kenny.
+Well, he said his name.
+
+[02:33:06] Art Bell:  
+Okay.
+
+[02:33:06] Caller 37:  
+They took me to see another Kenny.
 
 [02:33:08] Art Bell:  
 Oh.

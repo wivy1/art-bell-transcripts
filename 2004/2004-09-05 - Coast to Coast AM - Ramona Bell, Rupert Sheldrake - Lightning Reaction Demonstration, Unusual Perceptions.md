@@ -124,13 +124,13 @@ Hi. Well, I've been I've worked here about 10 years. I'm a board operator for ab
 I appreciate the update, and I'm glad that it's beginning to sort of poop out a little bit. Anyway,
 
 [00:28:54] Caller 3 (Zane):  
-Yeah, thank goodness it's been downgraded to a tropical storm. With Hurricane Charley, I just I had some station stories that I wanted to share with you. Essentially, what happened? The big thing that happened here at the station is the entire roof was ripped off the station from Charley. So we have we had all of our equipment exposed after the storm.
+Yeah, thank goodness it's been downgraded to a tropical storm. With Hurricane Charley, I just I had some station stories that I wanted to share with you. Essentially, what happened? The big thing that happened here at the station is the entire roof was ripped off the station from Charley. So we have all-we had all of our equipment exposed after the storm.
 
 [00:29:17] Art Bell:  
-That's incredible. What do you do? I mean, even the studios.
+That's incredible. What do you do? I mean, even the studios?
 
 [00:29:20] Caller 3 (Zane):  
-Yeah, we have four studios here, production, and then we have two FMs and an AM in this building.
+Yeah, we have, we have four studios here, production, and then we have two FMs and an AM in this building.
 
 [00:29:27] Art Bell:  
 Oh my God!
@@ -1063,7 +1063,10 @@ Well, the what I think about N'kisi, what implies a thinking process is that he 
 That would be very unnerving.
 
 [01:58:13] Rupert Sheldrake:  
-It is unnerving, and, but what's even more unnerving is that Aimée noticed that not only does he use language, has this incredible linguistic ability, but he started picking up her thoughts and saying what she was thinking,
+It is unnerving, and, but what's even more unnerving is that Aimée noticed that not only does he use language, has this incredible linguistic ability, but he started picking up her thoughts and saying what she was thinking.
+
+[01:58:29] Art Bell:  
+Oh!
 
 [01:58:30] Rupert Sheldrake:  
 So she had many examples, hundreds, literally hundreds, that she's recorded in a log of how he knows what she's thinking. And when she first told me about this, which was in the year 2000, I went over to meet her in New York when she emailed me about all this. I was just astonished that this really seemed to happen, and we set up a series of controlled experiments to test whether the parrot really was telepathic with her, as it seemed to be on a daily basis.

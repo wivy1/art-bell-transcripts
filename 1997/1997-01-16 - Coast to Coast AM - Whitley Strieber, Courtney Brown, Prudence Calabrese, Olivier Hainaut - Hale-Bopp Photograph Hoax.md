@@ -722,8 +722,17 @@ What if, in fact, it was our mistake in thinking that these were actually taken 
 [00:56:32] Whitley Strieber:  
 Courtney, then there will be real photographs, and they should be released.
 
-[00:56:34] Courtney Brown:  
-Not only that. Not only that. If that did, what that?
+[00:56:34] Art Bell:  
+Not only that.
+
+[00:56:35] Courtney Brown:  
+Now wait a second.
+
+[00:56:35] Art Bell:  
+Not only that, but-
+
+[00:56:36] Courtney Brown:  
+Wait a- If that did, what that-
 
 [00:56:38] Art Bell:  
 Courtney, may I say? Courtney,
@@ -735,7 +744,13 @@ Now let me finish.
 May I say one word? I did let you finish a sentence.
 
 [00:56:42] Courtney Brown:  
-No, I didn't, because the point is that would ruin his career, if in fact it was sent innocently and he was been caught with this. It's bad enough that I actually had the photograph. It was slipped to us. We gave it to you. That was a bad enough mistake. It doesn't make it any better to go back to the other person because of the other two possibilities.
+No, I didn't, because the point is that
+
+[00:56:44] Art Bell:  
+All right.
+
+[00:56:44] Courtney Brown:  
+would ruin his career, if in fact it was sent innocently and he was been caught with this. It's bad enough that I actually had the photograph. It was slipped to us. We gave it to you. That was a bad enough mistake. It doesn't make it any better to go back to the other person because of the other two possibilities.
 
 [00:57:03] Whitley Strieber:  
 Listen, there's one person in this conversation who's silent, the public, and the public matters more than anyone who can speak on this radio right now. The public has an absolute right to know as much as it's possible for us to tell them about this fraud. Now, if the man made a mistake, didn't make a mistake, it really doesn't matter. You need to tell us where this came from.
@@ -750,7 +765,7 @@ She spent a long time on the phone with the man.
 That's right. So misunderstanding on your part? I don't think it was.
 
 [00:58:00] Courtney Brown:  
-From the beginning, it really did look totally genuine. It really did look from our perspective. We did not. It's you know it's. I guess it's not very hard to fool us with regards to slipping out the photograph. But the point is, I'm sort of glad the way it turned out. We kept our word to the very end and it and didn't want it released and urged it against it. But on the other hand, it was released against our desires and we found out in fact it was a fraud, and so now we actually, we both kept our words, and now we know what we're dealing with. We found out that in fact we were being slipped information that, in fact, was not true. Fortunately, it has, that photograph has no bearing on any of our remote viewing sessions. But I hope you do get to the idea of motive, because the real question is motive.
+I tell you, from the- from the beginning, from the beginning, it really did look totally genuine. It really did look from our perspective. We did not. It's you know it's. I guess it's not very hard to fool us with regards to slipping out the photograph. But the point is, I'm sort of glad the way it turned out. We kept our word to the very end and it and didn't want it released and urged it against it. But on the other hand, it was released against our desires and we found out in fact it was a fraud, and so now we actually, we both kept our words, and now we know what we're dealing with. We found out that in fact we were being slipped information that, in fact, was not true. Fortunately, it has, that photograph has no bearing on any of our remote viewing sessions. But I hope you do get to the idea of motive, because the real question is motive.
 
 [00:58:50] Art Bell:  
 Before we get to the idea of motive,
@@ -945,14 +960,23 @@ Send us some prints.
 [01:06:53] Art Bell:  
 Yeah, send us some prints. In other words, we've got a photograph that has been obviously retouched precisely from one that has been up on the Hawaiian website since September 1.
 
+[01:07:04] Courtney Brown:  
+Actually, we were talking-
+
 [01:07:04] Whitley Strieber:  
-Actually, we're talking about- I was talking about this.
+Retouched digitally, I might add.
+
+[01:07:05] Courtney Brown:  
+I was talking about- I was talking about this.
+
+[01:07:06] Whitley Strieber:  
+In a computer.
 
 [01:07:08] Art Bell:  
 Yeah.
 
-[01:07:08] Whitley Strieber:  
-Hello?
+[01:07:08] Courtney Brown:  
+I was talking- Hello?
 
 [01:07:09] Art Bell:  
 Yeah.
@@ -966,17 +990,20 @@ Yeah.
 [01:07:12] Whitley Strieber:  
 Therefore, send us the prints.
 
-[01:07:14] Art Bell:  
-Yeah,
-
 [01:07:14] Courtney Brown:  
-I was talking about this earlier.
+Yeah, I was talking about-
+
+[01:07:14] Whitley Strieber:  
+Film.
+
+[01:07:15] Courtney Brown:  
+I was talking about this earlier, whether we actually should
 
 [01:07:16] Whitley Strieber:  
 Send us the negatives.
 
-[01:07:17] Courtney Brown:  
-Should sort of circulate these photos around again.
+[01:07:18] Courtney Brown:  
+sort of circulate these photos around again. And-
 
 [01:07:20] Art Bell:  
 And so you won't send the prints?
@@ -1302,7 +1329,20 @@ Let me think about that. Let me think about that.
 [01:23:32] Whitley Strieber:  
 There's no reason not to do it, none whatsoever.
 
-I all of the reasons given not to release the photographs. What is solved by doing it that way?
+[01:23:35] Courtney Brown:  
+I-
+
+[01:23:35] Whitley Strieber:  
+All of the reasons that you've given not to release the photographs
+
+[01:23:36] Courtney Brown:  
+I just don't want to- I don't want to make any snap decisions, but-
+
+[01:23:38] Art Bell:  
+What is-
+
+[01:23:39] Whitley Strieber:  
+are solved by doing it that way.
 
 [01:23:41] Art Bell:  
 Right. What is to think about? I mean,
@@ -1905,7 +1945,7 @@ Well,
 I mean, I've heard a rumor of what university it might be, but I don't know that's true.
 
 [01:57:30] Whitley Strieber:  
-Came here and I followed that rumor up, and I actually did narrow it down to a single individual. But given what has happened here, I'm-I am truly in no position to mention his name because it's my guess is that this is not the right person. I mean, I would be surprised if it was at this point, and there's nothing I can do about it. I think that it's- I mean, I don't know whether the what if the university's name that was said is not the real one, and so on and so forth. There are just too many questions for me because I'm different from Prudence and Courtney. I've never had any direct contact with this individual, and my identification of him is essentially guesswork.
+Same here, and I followed that rumor up, and I actually did narrow it down to a single individual. But given what has happened here, I'm-I am truly in no position to mention his name because it's my guess is that this is not the right person. I mean, I would be surprised if it was at this point, and there's nothing I can do about it. I think that it's- I mean, I don't know whether the what if the university's name that was said is not the real one, and so on and so forth. There are just too many questions for me because I'm different from Prudence and Courtney. I've never had any direct contact with this individual, and my identification of him is essentially guesswork.
 
 [01:58:16] Art Bell:  
 All right, East of the Rockies. You're on the air with Whitley Strieber and Art Bell. Hello.

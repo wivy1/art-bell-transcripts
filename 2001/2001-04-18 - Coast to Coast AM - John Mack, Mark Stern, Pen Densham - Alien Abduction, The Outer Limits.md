@@ -302,7 +302,13 @@ Well, I don't want to name names because it's going to bring- you know, drag peo
 Yes, I understand.
 
 [00:53:04] John Mack:  
-Fingered like that. But I can tell you the type of people you'd want to- You'd want an astrophysicist. You'd want people, of course, in the UFO field that have seen the UFOs and have the photographs and have done the careful fieldwork about people who've seen the UFOs. People, I'd want to have people that have worked with people that have had the encounter experiences, as well as the so-called abductees themselves. I would want to have philosophers on there that can help us think about knowing in a more expanded, intelligent way. Historians of science that can look at what happens when a whole new phenomenon has confronted the human species in the past. Like, you know, it wasn't until the 18th century that it was officially considered possible that meteorites could fall from the sky. You know, that's true. I mean, so, you know, there's a background to resistance of new knowledge and in human psychohistory, if you will.
+Fingered like that.
+
+[00:53:05] Art Bell:  
+Okay.
+
+[00:53:05] John Mack:  
+But I can tell you the type of people you'd want to- You'd want an astrophysicist. You'd want people, of course, in the UFO field that have seen the UFOs and have the photographs and have done the careful fieldwork about people who've seen the UFOs. People, I'd want to have people that have worked with people that have had the encounter experiences, as well as the so-called abductees themselves. I would want to have philosophers on there that can help us think about knowing in a more expanded, intelligent way. Historians of science that can look at what happens when a whole new phenomenon has confronted the human species in the past. Like, you know, it wasn't until the 18th century that it was officially considered possible that meteorites could fall from the sky. You know, that's true. I mean, so, you know, there's a background to resistance of new knowledge and in human psychohistory, if you will.
 
 [00:54:12] Art Bell:  
 I- going back to what you said about the Earth being in trouble, I couldn't agree more. But our economy and the Third World nations that are following in our footsteps, well, Doctor, they all want what we have. They want, you know, a car. Maybe someday a dream of two cars. They want a house, and they want to be warm in the winter and cool in the summer. And, you know, basically, they want everything we have. And if they get it, then we're not all going to get there, are we?
@@ -551,7 +557,13 @@ Yeah, why don't you write to us and see if we know somebody in your area that mi
 Yeah, and they definitely have to be familiar with this phenomenon. Otherwise, you know, I don't want to be labeled something else anymore.
 
 [01:13:08] John Mack:  
-Exactly, familiar with the phenomenon, and know, you know, the body, know bodywork. I mean, can do physical-
+Exactly, familiar with the phenomenon, and know, you know, the body, know bodywork. I mean, can do-
+
+[01:13:15] Caller 1 (Leanne):  
+Yeah.
+
+[01:13:17] John Mack:  
+Physical-
 
 [01:13:18] Art Bell:  
 All right, the answer is-
@@ -577,8 +589,14 @@ All right, well, thank you very much.
 [01:13:45] John Mack:  
 Well, it can't be the first time that he's kept people awake.
 
-[01:13:54] Art Bell:  
-Or probably influenced the dream state, even worse yet. You mentioned Pamela Stonebrooke, and, oh, was I criticized when I put Pamela on the air! But I did it for a reason. I did it, A, because I believed her, B, because I think there's a whole lot more sexual activity going on with regard to abduction cases than people are ever willing to talk about.
+[01:13:50] Art Bell:  
+Or probably influenced the dream state-
+
+[01:13:52] John Mack:  
+Yeah.
+
+[01:13:52] Art Bell:  
+Even worse yet. You mentioned Pamela Stonebrooke, and, oh, was I criticized when I put Pamela on the air! But I did it for a reason. I did it, A, because I believed her, B, because I think there's a whole lot more sexual activity going on with regard to abduction cases than people are ever willing to talk about.
 
 [01:14:16] John Mack:  
 Absolutely.
@@ -602,7 +620,13 @@ Morning, probably.
 Thanks for taking my call.
 
 [01:15:03] Art Bell:  
-Sure, delighted. Welcome back. Where are you, sir?
+Sure.
+
+[01:15:03] Caller 2:  
+And a belated welcome back.
+
+[01:15:04] Art Bell:  
+Where are you, sir?
 
 [01:15:05] Caller 2:  
 I'm in northwest Colorado.
@@ -632,7 +656,7 @@ Maybe so, but that might be after New Orleans went underwater and a lot of coast
 But maybe so. My point being is that the planet may have its own immune system, and the third point being is that-
 
 [01:17:00] John Mack:  
-It never had to deal with a species like us.
+Yeah, but it never had to deal with a species like us.
 
 [01:17:03] Caller 2:  
 Well, perhaps so. And my third point is that you call for huge government action, and if I might play Harry Browne for a moment, how can you believe that any sort of national, worldwide, global action might be any more effective at stopping global warming than they've been effective at putting out the fires in Yellowstone or putting out the fires in Los Alamos or the war on drugs or the war on poverty or the war on anything else?
@@ -650,7 +674,13 @@ I never heard that position before.
 Listen to Rush Limbaugh. East of the Rockies, you're on the air with Professor Mack. Good morning.
 
 [01:18:22] Caller 3 (Bob):  
-Good morning, Art and Professor Mack. Where are we? I'm sorry, Bob in Austin, Texas.
+Good morning, Art and Professor Mack. Would you-
+
+[01:18:24] Art Bell:  
+Where are you?
+
+[01:18:25] Caller 3 (Bob):  
+I'm sorry, Bob in Austin, Texas.
 
 [01:18:26] Art Bell:  
 Okay, Bob.

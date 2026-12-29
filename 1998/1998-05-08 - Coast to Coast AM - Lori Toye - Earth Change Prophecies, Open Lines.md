@@ -1139,7 +1139,13 @@ All right.
 Is the address again?
 
 [01:39:02] Art Bell:  
-Oh yes, we've got a link up, so all the people who would normally go to my site could travel on your site. So you would suggest they look in the catalog area?
+Oh yes, we've got a link up, so all the people who would normally go to my site could-
+
+[01:39:05] Lori Toye:  
+Great.
+
+[01:39:05] Art Bell:  
+Travel on your site. So you would suggest they look in the catalog area?
 
 [01:39:08] Lori Toye:  
 Yes, and I think you can click on it, and it will enlarge. I think that our webmaster also put that feature in there, depending on the type of monitor a person might have.
@@ -1198,11 +1204,11 @@ Thank you, my friend, and let me confirm for my audience, and I have a very wide
 [01:43:09] Lori Toye:  
 People print them out all the time.
 
-[01:43:10] Lori Toye:  
-I don't have a problem with that.
+[01:43:10] Art Bell:  
+Yeah, I'm sure they do.
 
-[01:43:13] Lori Toye:  
-That's the only way that they're going to get the information. I would rather they get the information.
+[01:43:11] Lori Toye:  
+I don't have a problem with that. That's the only way that they're going to get the information. I would rather they get the information.
 
 [01:43:16] Art Bell:  
 Well, in fact, you have done it. I'm sitting here looking at a very detailed map, and I notice that. I notice that I am precisely in the exact center of the missing area, the large missing area in the American Southwest.
@@ -1622,7 +1628,7 @@ You bet.
 And I was amazed last night watching the radars, and because I keep up with it, how many times we were spared, and I kept saying, like to my sister, but how many? I go, an invisible shield was around us.
 
 [02:07:42] Art Bell:  
-Anybody who has been watching is a weather watcher and has been watching what's been going on all for the past year, and who doesn't think there is a profound weather change underway is out of their everloving minds.
+Anybody who has been watching is a weather watcher and has been watching what's been going on, oh, for the past year, and who doesn't think there is a profound weather change underway is out of their everloving minds.
 
 [02:07:58] Caller 10:  
 So my question is, what part of Georgia, I believe they called it a vortex, is protected?
@@ -2483,7 +2489,7 @@ A cat. They had to shoot a cat. It trapped its owner and the owner's what friend
 You're kidding me!
 
 [03:03:48] Caller 22 (Anne):  
-I am not.
+I am not, Art.
 
 [03:03:49] Art Bell:  
 Send me the newspaper article.

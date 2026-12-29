@@ -341,10 +341,10 @@ That's true.
 So if something breaks down under those circumstances, then we're going to be in trouble. I don't know. I don't think it's going to be below freezing every day here. You know that's it's not going to be that cold. It's not going to be literally like colder than ice age weather. But it's going to be damn cold, and I suspect food's going to be scarce. And you know, but when you get into a situation with nuclear war and global famine, I think that just totally destabilizes the international relations, and you know, who knows what that would lead to. So when you try to make predictions on that, that-it's-it's kind of
 
 [00:45:45] Art Bell:  
-That's another conversation. But I mean, if I'm in Ohio and I'm a prepper, I probably would survive the effects of that, or yeah,
+That's another conversation. But I mean, if I'm in Ohio and I'm a prepper, I probably would survive the effects of that, or-
 
 [00:45:55] Steven Starr:  
-I would as long as it doesn't lead to a larger nuclear war. But you know, you might want to have a fair amount of food on hand. You know, like the Mennonites or the Amish and keep a year's worth of food. That's not a bad.
+Yeah, I, I would, I- as long as it doesn't lead to a larger nuclear war. But you know, you might want to have a fair amount of food on hand. You know, like the Mennonites or the Amish and keep a year's worth of food. That's not a bad.
 
 [00:46:07] Art Bell:  
 What about the radiation, professor?
@@ -401,7 +401,7 @@ Back to Pakistan for a moment,
 Right?
 
 [00:51:09] Art Bell:  
-Indian Pakistan. Assuming they had a full exchange, little me in Ohio. Radiation. We didn't really get there. You.
+India and Pakistan. Assuming they had a full exchange, little me in Ohio. Radiation. We didn't really get there. You.
 
 [00:51:19] Steven Starr:  
 No, yeah, I sort of sidetracked. I started talking about nuclear power plants in the U.S. and maybe I wasn't. I was. I really wasn't answering your question there. As far as the radiation from that exchange, I think there would be a lot of it. You know, if you detonate a weapon on the surface as opposed into the air, you get like a really nasty fallout. But what happens there is those sorts of the fallout from that it gets rained out and spread more regionally than globally.
@@ -470,10 +470,10 @@ the massive contamination of Japan with cesium-137.
 What are going to be the effects downline of that?
 
 [00:56:48] Steven Starr:  
-Well, the nuclear industry will tell you none. They'll say, "Oh, there's nothing, no big deal," and you know they still have an area that's an exclusion
+Well, the nuclear industry will tell you none. They'll say, "Oh, there's nothing, no big deal," and you know they still have an area that's an exclusion zone.
 
 [00:56:55] Art Bell:  
-Zone.
+Mm-hmm.
 
 [00:56:56] Steven Starr:  
 They but they say, "Well, we're opening that up, but trying to make it scrape off enough dirt so people can drive into these cities that they wash the roofs off on and pretend like it's safe, but I don't think they. I don't think we know. You know, that's the worst thing about all this. All the atmospheric weapons tests. You know, we detonated a hundred atomic bombs in the deserts of New Mexico, and I honestly think that is the largest environmental disaster in American history. They kept all the fallout secret from people. They didn't even know what was happening. But so all the combination of that has raised the amounts of ionizing radiation to much higher than you know there really wasn't background levels until we started detonating nuclear weapons, and we don't know what the long term genetic consequences of this stuff is.
@@ -719,10 +719,16 @@ My God!
 And so the average spent fuel pool in the United States has close to 2,000 pounds of cesium-137 in each pool. So and cesium is a it's a very volatile element. It's almost like mercury. So around 700 degrees, it actually turns into a gas. And you know these rods are hot. The reason they're so radioactive, the radioactivity creates heat. And if they lose the cooling and they're exposed to air, once they get up to about 700 degrees, the cesium inside the rod becomes a gas and starts to expand. It'll cause the rod to rupture, and that's why, like at Fukushima, for example, so much cesium was released because when all those fuel rods, the reactors melted down, it released all the cesium. It went up into the air, and the winds blew it around, and then it rained out. And so there's.
 
 [01:26:29] Art Bell:  
-So you're telling me there it would take only one large bomb over the East Coast, and all our plants would melt down. Yeah,
+So you're telling me there it would take only one large bomb over the East Coast,
+
+[01:26:37] Steven Starr:  
+Mm-hmm.
+
+[01:26:37] Art Bell:  
+And all our plants would melt down, and-
 
 [01:26:40] Steven Starr:  
-Like there'd be fifty or sixty plants that could melt down just from one bomb.
+Yeah, like there'd be fifty or sixty plants that could melt down just from one bomb.
 
 [01:26:43] Art Bell:  
 Might be academic because at that point we would consider that to be an act of war, and we would be in a nuclear conflict almost instantly, wouldn't we?
@@ -1355,10 +1361,22 @@ Yeah, that's a good question.
 Well, I think there have been studies to show that that could cause a lot of problems. You know, maybe the biggest problem is not recognized. The spent fuel pools that I mentioned that are each reactor stores all their used fuel rods on site in like a stainless steel lined swimming pool. It's about 40 feet deep, the size of a tennis court. A lot of the buildings that house those are just like concrete block. They're like the buildings that would house chemical. You know, they're not a heavy duty. They're not built to the same standards like a containment vessel. And a plane crashing into that could easily cause you know a massive release of radioactivity if it destroyed the cooling system on the pool or breached the pool and allowed the cooling water to be released.
 
 [02:17:38] Art Bell:  
-Okay, well I understand that in Fukushima, what really was their undoing was the fact that the diesel generators that had to be maintained and they did have them were down below ground, and so of course they flooded. So no power. Now that's right.
+Okay, well I understand that in Fukushima, what really was their undoing was the fact that the diesel generators that had to be maintained and they did have them were down below ground, and so of course they flooded.
 
-[02:17:55] Steven Starr:  
-Well, that and there's another thing too. You know, you can scram a nuclear power plant and shut down the fission. Yes, but there's still an enormous amount of heat that's still there. That's gonna. You have to keep cooling the core, and when they lost all the offsite power too, and their cooling systems that were you know flooded, they lost the ability to cool the reactor core, and so they melted. They and honestly, the Japanese knew damn well that all of those reactors had melted down within the first couple of days of the accident. They actually watched cloud of radioactivity travel over Japan. It even went over Tokyo, and they didn't warn anybody. I mean, it reminded me of when they had the nuclear weapons tests in the United States and didn't warn people you know not to drink the milk and all that. So, yeah, sorry, I would get on a little bit of rant there, but it still makes me mad whenever I see those sorts of things happening.
+[02:17:52] Steven Starr:  
+Mm-hmm.
+
+[02:17:52] Art Bell:  
+So no power. Now when you-
+
+[02:17:54] Steven Starr:  
+That's right. Well, that and there's another thing too. You know, you can scram a nuclear power plant and shut down the fission.
+
+[02:18:00] Art Bell:  
+Yes.
+
+[02:18:00] Steven Starr:  
+But there's still an enormous amount of heat that's still there. That's gonna. You have to keep cooling the core, and when they lost all the offsite power too, and their cooling systems that were you know flooded, they lost the ability to cool the reactor core, and so they melted. They and honestly, the Japanese knew damn well that all of those reactors had melted down within the first couple of days of the accident. They actually watched cloud of radioactivity travel over Japan. It even went over Tokyo, and they didn't warn anybody. I mean, it reminded me of when they had the nuclear weapons tests in the United States and didn't warn people you know not to drink the milk and all that. So, yeah, sorry, I would get on a little bit of rant there, but it still makes me mad whenever I see those sorts of things happening.
 
 [02:18:48] Art Bell:  
 I remember back in the '80s, I worked for a large station in Las Vegas, KDWN, and I would have to go on the air every now and then and say, "People in precarious positions, and you know, window washers and all those kinds of people, please be aware that in 10 minutes or 15 minutes, whatever it was, there's going to be a detonation at the test site." And sure enough, there would be a detonation. And when there was, we would rocks back and forth. The building would go back and forth.
@@ -1436,10 +1454,16 @@ Good evening.
 I just wanted to make a little comment and a bit of a more lighthearted question, considering the nature of tonight's talk.
 
 [02:25:47] Art Bell:  
-Very quickly,
+Very quickly.
 
-[02:25:48] Caller 10:  
-Very informative. By the way, thank you. Yeah, I just wanted to say, with I assume that all of these generals and such, and all of these government aides that are all in charge of this nuclear football and all this nuclear ordinance, I would assume generally that they're part of the old guard from the fifty, sixty, seventies, and so I wanted to ask: with spending over $1 trillion to redo the nuclear arsenal, is this one of the biggest retirement sort of pension scandals we've ever seen since the F-22 scandal with Lockheed Martin, professor?
+[02:25:47] Caller 10:  
+Which is very informative, by the way. Thank you.
+
+[02:25:50] Art Bell:  
+Thank you.
+
+[02:25:50] Caller 10:  
+Yeah, I just wanted to say, with I assume that all of these generals and such, and all of these government aides that are all in charge of this nuclear football and all this nuclear ordinance, I would assume generally that they're part of the old guard from the fifty, sixty, seventies, and so I wanted to ask: with spending over $1 trillion to redo the nuclear arsenal, is this one of the biggest retirement sort of pension scandals we've ever seen since the F-22 scandal with Lockheed Martin, professor?
 
 [02:26:27] Steven Starr:  
 Well, I think that's an interesting way to look at it, you know. But the point is that it's a you know Eisenhower warned about the military-industrial complex back in the 1950s. He
