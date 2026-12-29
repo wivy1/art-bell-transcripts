@@ -665,14 +665,32 @@ Oh.
 [00:32:12] Caller 12:  
 Your thoughts, sir.
 
+[00:32:12] Art Bell:  
+Well.
+
+[00:32:13] Caller 12:  
+Your thoughts.
+
 [00:32:13] Art Bell:  
-Your thoughts. That's- that would be some sort of telepathy then.
+That's- that would be some sort of telepathy then.
 
 [00:32:17] Caller 12:  
-I think it is. And let's try it.
+I think it is.
+
+[00:32:18] Art Bell:  
+Mm-hmm.
+
+[00:32:19] Caller 12:  
+And, uh, I just think-
 
 [00:32:21] Art Bell:  
-Let's try it. I'm going to project a thought to you right now. All right.
+Let's try it. Shh. Let's try it.
+
+[00:32:23] Caller 12:  
+So-
+
+[00:32:24] Art Bell:  
+I'm going to project a thought to you right now. All right.
 
 [00:32:26] Caller 12:  
 Okay.

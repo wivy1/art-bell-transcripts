@@ -1390,10 +1390,16 @@ A secret location.
 A secret location.
 
 [01:06:41] Art Bell:  
-In the Nevada desert. All righty.
+In the Nevada desert.
+
+[01:06:44] Caller 20 (Roy):  
+Okay.
+
+[01:06:46] Art Bell:  
+All right?
 
 [01:06:47] Caller 20 (Roy):  
-Thank you.
+All righty. Thank you.
 
 [01:06:47] Art Bell:  
 You're welcome. A place called Pahrump, Nevada, P A H R U M P, but it sounds sexier to say a secret location in the Nevada desert, west of the Rockies. You're on the air. Hi.

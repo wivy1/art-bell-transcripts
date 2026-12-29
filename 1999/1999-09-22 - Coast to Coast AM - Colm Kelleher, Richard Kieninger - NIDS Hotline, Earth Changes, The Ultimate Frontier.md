@@ -2482,10 +2482,10 @@ We you meet the nicest people on a Honda. Well, it's because I've been sober for
 Well, well, I guess you substitute one addiction for another.
 
 [03:02:54] Caller 19 (Pamela):  
-Well, you have to, Art, if your personality is developed to that.
+Well, you have to, Art, if your personality is developed to that point.
 
 [03:02:57] Art Bell:  
-Right, that's right. I understand that
+Right, that's right. I understand that.
 
 [03:02:59] Caller 19 (Pamela):  
 Because you can't get sober until you learn how to drink.

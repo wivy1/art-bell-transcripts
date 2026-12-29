@@ -2675,19 +2675,19 @@ Okay, but now the Bible never changes, Art. But these laws of man, they change.
 Well, so it would seem, yes.
 
 [02:23:51] Caller 43:  
-So so it's according to where you are, and according to
+So it's according to where you are, and according to whoever's enforcing the law.
 
 [02:23:54] Art Bell:  
-Who's enforcing the law. So then, where in the Bible does it say you can't smoke? And
+Well, I know, but- So then, where in the Bible does it say you can't smoke?
 
 [02:23:58] Caller 43:  
-Nowhere.
+And nowhere.
 
 [02:23:59] Art Bell:  
-There you
+There you are.
 
 [02:24:00] Caller 43:  
-There's a lot of other things that's not in there also that people try to say is in there, you know. But anyway, the Bible is the way to go, Art. We need to.
+It's not in there. Yeah, but there's a lot of other things that's not in there also that people try to say is in there, you know. But anyway, the Bible is the way to go, Art. We need to.
 
 [02:24:12] Art Bell:  
 Oh, when Moses brought the Ten Commandments down, did it say anything about smoking?

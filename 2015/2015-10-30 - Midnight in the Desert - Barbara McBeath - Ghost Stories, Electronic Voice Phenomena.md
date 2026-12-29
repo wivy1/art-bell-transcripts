@@ -926,7 +926,13 @@ Yeah. So anyway, of course, I think he's kind of he tells me these stories. I be
 That's fine.
 
 [01:01:32] Caller 5 (Wendy):  
-Anyway, so he finally ultimately does get the landlord to start looking around, and they do find on a very hot, you know, there's just really urgent messages from the Ouija board telling him, you know, time is of the essence. You must, you must, you know, driving him to tell, you know, to get to find out what's wrong so the house doesn't burn down. And that's what they're trying to tell him. The house is going to burn down. He doesn't know why. You know, he's terrified. His whole place is going to burn down. His birds, you know.
+Anyway, so he finally ultimately does get the landlord to start looking around, and they do find on a very hot, you know, there's just really urgent messages from the Ouija board telling him, you know, time is of the essence. You must, you must, you know, driving him to tell, you know, to get to find out what's wrong so the house doesn't burn down. And that's what they're trying to tell him. The house is going to burn down.
+
+[01:01:53] Art Bell:  
+Oh my God.
+
+[01:01:53] Caller 5 (Wendy):  
+He doesn't know why. You know, he's terrified. His whole place is going to burn down. His birds, you know.
 
 [01:01:59] Art Bell:  
 Yeah, maybe the spirit was worried about the treasure.
@@ -1752,7 +1758,13 @@ We are so we're in two college kids in the middle of a dark theater, and we say 
 I'd have been out the first time, maybe the second time. First time, I guess you could put it off to something, but when there are footsteps going right past you that you should be seeing something attached to them, and you don't, twice would be not nice.
 
 [01:45:12] Caller 8 (Daniel):  
-Oh, and it's not just footsteps; they are running. They are heavy boots, and they are booking it from one end to the other.
+Oh, and it's not just footsteps; they are running. They are heavy boots.
+
+[01:45:15] Art Bell:  
+I got it.
+
+[01:45:16] Caller 8 (Daniel):  
+And they are booking it from one end to the other.
 
 [01:45:19] Art Bell:  
 I got you.

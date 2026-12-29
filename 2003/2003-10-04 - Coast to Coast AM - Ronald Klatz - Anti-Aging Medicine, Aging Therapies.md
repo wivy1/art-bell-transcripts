@@ -2598,7 +2598,13 @@ That's for sure.
 You know, wouldn't it be wonderful if these great benefactors of society could be around a little bit longer?
 
 [02:45:28] Art Bell:  
-Well, how much longer? You know, suppose we know less. I think it's safe to say about the human brain, we know less about that than any other part of our body. Isn't that true?
+Well,
+
+[02:45:28] Ronald Klatz:  
+And wouldn't it be-
+
+[02:45:29] Art Bell:  
+How much longer? You know, suppose we know less. I think it's safe to say about the human brain, we know less about that than any other part of our body. Isn't that true?
 
 [02:45:39] Ronald Klatz:  
 I believe that is correct.

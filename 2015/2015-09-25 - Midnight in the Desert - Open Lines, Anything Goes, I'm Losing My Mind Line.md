@@ -648,10 +648,22 @@ Huh.
 And I call them, call her, whomever, and they will say, "We were just thinking about you, and we were just talking about you."
 
 [00:44:51] Art Bell:  
-Yes, actually, Michelle, there's a scientist doing a whole study on this right now. ESP, as it results, as it Involves getting or making calls. You know that. Yeah. I was just thinking about you, kind of deal. So that's actually being studied. But
+Yes, actually, Michelle, there's a scientist doing a whole study on this right now. ESP, as it results, as it Involves getting or making calls. You know that. Yeah. I was just thinking about you, kind of deal. So-
+
+[00:45:06] Caller 8 (Michelle):  
+Right.
+
+[00:45:06] Art Bell:  
+That's actually being studied.
 
 [00:45:07] Caller 8 (Michelle):  
-It's more than that. Okay, this is an example. I was sitting on a train once.
+But it's more to it than that.
+
+[00:45:08] Art Bell:  
+I'm-
+
+[00:45:08] Caller 8 (Michelle):  
+Okay, this is an example. I was sitting on a train once.
 
 [00:45:12] Art Bell:  
 Yes.

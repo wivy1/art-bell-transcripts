@@ -1745,10 +1745,19 @@ Yes.
 Steve, one thing that you didn't mention, and it's it might be in your book, and I'm going to order your book tomorrow. But when you were talking about sealing off the house for as many as seven days, I'm wondering what we would do for a fresh air source.
 
 [02:39:59] Art Bell:  
-Well.
+Mm.
 
-[02:39:59] Caller 19 (Tony):  
-That's a good, yeah, that's a good question. Use plumbing.
+[02:39:59] Stephen Quayle:  
+Well, and that's a good-
+
+[02:40:00] Caller 19 (Tony):  
+And wouldn't you want to-
+
+[02:40:01] Stephen Quayle:  
+Yeah, that's a good question.
+
+[02:40:01] Caller 19 (Tony):  
+Would it also be wise to use plumbing?
 
 [02:40:03] Art Bell:  
 Yeah, yeah. If you've got everything taped up, what do you do?

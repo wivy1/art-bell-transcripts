@@ -1364,10 +1364,16 @@ Spirit.
 We have.
 
 [01:50:16] Art Bell:  
-I think most people agree with that. That's what it is-a spirit. But spirit, and
+I think most people agree with that. That's what it is, a spirit. But-
 
-[01:50:21] Ronnie Rennae Foster:  
-It has. We have a light body. We actually we don't have a physical form, but there is a light body. And the way I know that, this I'll just kind of tell a really quick story. But I was doing a reading for a friend of mine, and a spirit guide came through, and he was talking really, really fast in my ear, and I'm like going, "Slow down." So he said he had just been to guide school. It's like, yeah. So I'm like, your audience, yeah, right, guide school. You know, that's the number one rule in guide school. Anyway, I found out is don't talk so fast. And again, I found out from James Van Praagh there is one. So he proceeded to tell me that when a person that they're guiding beats themselves up, tears themselves down, and really is hard on themselves, that it hurts their spirit guides. And of course, I said, "Yeah, right. You don't even have a body. How can it hurt you?" This was way back in those days. And so he showed me how he had this light body, and then those negative thoughts about themselves. You know, the people that they love, that they're guiding, that they're helping, and they're having such you know the physical persons having such negative thoughts, it impinges upon their light body. They actually can feel a pressure that's uncomfortable to them. So light bodies, and then what we have found is on the other side there are many different levels of places that people go, depending on the level of evolution of their soul. We've seen I've seen people fishing with a little cabin. I've seen people going to the halls of knowledge and going to school. I've seen people shopping. I mean, you know, it's crazy, crazy things. But depending on the level of where you are and what you choose to create on that other side, you have that opportunity to do that. But I have not seen an alien. I'm sorry.
+[01:50:20] Ronnie Rennae Foster:  
+It's a spirit, and it ha- We have a light body. We actually- We don't have a physical form, but there is a light body.
+
+[01:50:27] Art Bell:  
+Light body.
+
+[01:50:27] Ronnie Rennae Foster:  
+And the way I know that, this I'll just kind of tell a really quick story. But I was doing a reading for a friend of mine, and a spirit guide came through, and he was talking really, really fast in my ear, and I'm like going, "Slow down." So he said he had just been to guide school. It's like, yeah. So I'm like, your audience, yeah, right, guide school. You know, that's the number one rule in guide school. Anyway, I found out is don't talk so fast. And again, I found out from James Van Praagh there is one. So he proceeded to tell me that when a person that they're guiding beats themselves up, tears themselves down, and really is hard on themselves, that it hurts their spirit guides. And of course, I said, "Yeah, right. You don't even have a body. How can it hurt you?" This was way back in those days. And so he showed me how he had this light body, and then those negative thoughts about themselves. You know, the people that they love, that they're guiding, that they're helping, and they're having such you know the physical persons having such negative thoughts, it impinges upon their light body. They actually can feel a pressure that's uncomfortable to them. So light bodies, and then what we have found is on the other side there are many different levels of places that people go, depending on the level of evolution of their soul. We've seen I've seen people fishing with a little cabin. I've seen people going to the halls of knowledge and going to school. I've seen people shopping. I mean, you know, it's crazy, crazy things. But depending on the level of where you are and what you choose to create on that other side, you have that opportunity to do that. But I have not seen an alien. I'm sorry.
 
 [01:52:28] Art Bell:  
 Well, you're the ones that mentioned aliens, not me.
@@ -2623,7 +2629,7 @@ Oh, okay. So yeah. Well, that explains one thing. Okay. Right. No, it's just I w
 Correct. A lot of them came in right, and then there's some that were in the '40s and '30s. Nikola Tesla was a first wave indigo, and he was like way ahead of his time. And so there have been indigos, you know, dotting through history, but they came in en masse now. So it's like we had to wait till the internet came into being before we could network with each other, and that's when most of them came in, so they could be around during this time when we really can network with each other and make a difference here.
 
 [03:07:42] Art Bell:  
-All right, Dan in Nebraska, you're on with the Ghost Girls.
+All right, Dan in Nebraska, you're on with the Ghost Gals.
 
 [03:07:46] Caller 18 (Dan):  
 God, I can't believe I actually got on your show.

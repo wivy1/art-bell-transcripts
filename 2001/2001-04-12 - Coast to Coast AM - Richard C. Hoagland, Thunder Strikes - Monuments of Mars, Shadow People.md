@@ -131,7 +131,13 @@ This is incredible.
 I said the same thing. Sure, it's writing. It's-
 
 [00:10:00] Richard C. Hoagland:  
-It is clearly Arabic writing. Yeah, it is. It is two lines of script.
+It is clearly Arabic writing.
+
+[00:10:03] Art Bell:  
+Yeah, some kind of-
+
+[00:10:03] Richard C. Hoagland:  
+It is two lines of script.
 
 [00:10:06] Art Bell:  
 Arabic.

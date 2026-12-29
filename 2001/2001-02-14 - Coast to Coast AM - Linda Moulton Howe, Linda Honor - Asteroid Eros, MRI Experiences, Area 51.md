@@ -1754,10 +1754,10 @@ Yeah, I was about 11 or 12 years old, as far as I can recollect. The memory was 
 Yeah.
 
 [02:35:18] Caller 10:  
-And we were coming in one night, and we didn't see anything, didn't really hear anything, but we were just overwhelmed by fear and anxiety. And I remember myself, I was just a
+And we were coming in one night, and we didn't see anything, didn't really hear anything, but we were just overwhelmed by fear and anxiety. And I remember myself, I was just-
 
 [02:35:34] Art Bell:  
-Raw fear and a anxiety, or something like you know, you're being watched, or there's something stalking you.
+Just a raw fear and anxiety, or something like, you know, you're being watched, or there's something stalking you.
 
 [02:35:40] Caller 10:  
 It was almost a paralyzing fear.

@@ -548,7 +548,19 @@ It was simply to communicate to an intelligence, if there was an intelligence ou
 Okay, but well, I guess what I'm asking is, did the design have a specific message mathematically?
 
 [01:28:19] Freddy Silva:  
-No, not specifically. It was the intent that the people had. That was a specific reason behind it. It was to communicate.
+No, not specifically. It was the intent
+
+[01:28:22] Art Bell:  
+All right. All right.
+
+[01:28:23] Freddy Silva:  
+That the people had.
+
+[01:28:24] Art Bell:  
+Okay.
+
+[01:28:24] Freddy Silva:  
+That was a specific reason behind it. It was to communicate.
 
 [01:28:25] Art Bell:  
 Okay, and so then a pilot spotted one that had taken the circles and placed them inside.
