@@ -1879,7 +1879,13 @@ I really respect him, but just, just to, just listen a little better than he doe
 All right. Well, you've sent the message.
 
 [02:58:52] Caller 7 (Michael):  
-Okay. Thank you. Right.
+Okay. Thank you, sir.
+
+[02:58:53] Art Bell:  
+All right.
+
+[02:58:54] Caller 7 (Michael):  
+Have a good night.
 
 [02:58:54] Art Bell:  
 Right. Thank you very much, and you have a good night too. We will be right back.

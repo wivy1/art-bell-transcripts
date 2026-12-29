@@ -821,7 +821,13 @@ So to speak.
 But less trouble beneath than above.
 
 [01:38:35] Art Bell:  
-Well, what about right here on the surface? Now you mentioned the ongoing troubles. We've got trouble in the Middle East. Powell is over there right now, having essentially no success in stopping the fighting. The fighting is continuing. And you know, of course, the Bible tells us that when Armageddon comes, it will come and begin in that exact area. Of course. Uh huh.
+Well, what about right here on the surface? Now you mentioned the ongoing troubles. We've got trouble in the Middle East. Powell is over there right now, having essentially no success in stopping the fighting. The fighting is continuing. And you know, of course, the Bible tells us that when Armageddon comes, it will come and begin in that exact area. Of course.
+
+[01:38:59] Red Elk:  
+Yes.
+
+[01:39:00] Art Bell:  
+Uh huh.
 
 [01:39:01] Red Elk:  
 As they're going about that, all wrong. But again, we are on the path of the greatest probability. But it is still yet a probability. It can be changed, and we can turn everything around. You and I, and the poorest nation, can be living in an utter paradise if we, as a mass of people, would put our mind together. And Mister Bell, you have done it a number of times on your show.
@@ -1526,7 +1532,7 @@ Well, well, yes.
 This thing that fell into the hole, the dog that fell into the hole, or went into the hole, and what came out of that? This animal.
 
 [02:42:45] Red Elk:  
-Well, first off, there's a magazine called Spectrum. S-P-E-C-T.
+Well, first off, there's a magazine called Spectrum. S-P-E-C-T-R-U-M.
 
 [02:42:52] Art Bell:  
 I think I've heard of it. Yes.

@@ -1292,7 +1292,13 @@ Yes, Mr. Henry. This is Gloria from Las Vegas.
 Gloria, I can barely hear you. You're going to have to yell at us.
 
 [01:37:44] Caller 14 (Gloria):  
-Oh my goodness. Have you got a poor connection or what? That's better now. Yes, I wanted to talk to you about the ancient doctrine of Amun of Egypt.
+Oh my goodness. Have you got a poor connection or what?
+
+[01:37:48] Art Bell:  
+That's better now.
+
+[01:37:49] Caller 14 (Gloria):  
+Yes, I wanted to talk to you about the ancient doctrine of Amun of Egypt.
 
 [01:37:54] William Henry:  
 Mm-hmm.

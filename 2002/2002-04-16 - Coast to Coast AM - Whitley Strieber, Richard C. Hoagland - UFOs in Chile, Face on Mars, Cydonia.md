@@ -431,10 +431,22 @@ Yes. Yeah. So tell him. No, not everybody knows. Tell him who he is.
 Okay. Well, Monsignor Balducci is a cleric. He is retired now. He's worked in the Vatican, and he has given interviews stating frankly that he thinks there is something in the UFO business.
 
 [00:34:15] Art Bell:  
-Yeah. Well, we know the Vatican's got a lot of telescopes that they put right through to look up into space for some reason.
+Yeah. Well, we know the Vatican's got a lot of telescopes that they put-
+
+[00:34:18] Whitley Strieber:  
+Right.
+
+[00:34:19] Art Bell:  
+Right through to look up into space for some reason, huh?
 
 [00:34:22] Whitley Strieber:  
-Yes. And I had dinner with Monsignor Balducci at his home in the Vatican with Michael Hesemann, the German UFO reporter a couple of years ago, right, and they had a long conversation about this and the degree to which the Pope knew about it, and he wasn't willing to say that, but he was certainly.
+Yes. And I had dinner with Monsignor Balducci at his home in the Vatican with Michael Hesemann, the German UFO reporter a couple of years ago.
+
+[00:34:31] Art Bell:  
+Right.
+
+[00:34:31] Whitley Strieber:  
+And they had a long conversation about this and the degree to which the Pope knew about it, and he wasn't willing to say that, but he was certainly.
 
 [00:34:44] Art Bell:  
 What did he say?
@@ -2975,7 +2987,13 @@ Yes, it does. Yep, yep.
 We've all seen that. Those of us involved in this biz for a while.
 
 [03:13:45] Art Bell:  
-So you're aware of that, right? Oh yes. It does. It does. In fact, look like a Gray.
+So you're aware of that, Rich-
+
+[03:13:47] Richard C. Hoagland:  
+Oh yes.
+
+[03:13:47] Art Bell:  
+It does. It does, in fact, look like a Gray.
 
 [03:13:51] Richard C. Hoagland:  
 Well, this gets to the heart of who would do a mile long sculpture on a Martian desert. What's the purpose? What's the point? If the point is to memorialize our complicatedness, the involvement of the human species with others. In other words, I'm not rejecting at all the idea that there are a lot of people who see that image, and again, remember this thing is eroded when it was new, when it was pristine.
@@ -3521,7 +3539,13 @@ Okay. Okay. Okay. See, that's a web address.
 Pass it over to me.
 
 [03:44:24] Art Bell:  
-All right. Here. Yes, sir.
+All right. Here-
+
+[03:44:24] Caller 8 (Frode):  
+Well, Art.
+
+[03:44:25] Art Bell:  
+Yes, sir.
 
 [03:44:26] Caller 8 (Frode):  
 Do you have time for one more?
@@ -3545,19 +3569,25 @@ I don't think that was my guess, sir. I don't recall that.
 Yes, it was. It was when the first hour he had built one of these.
 
 [03:44:46] Art Bell:  
-Oh, all right. He was not a guest.
+Oh! Oh! Oh!
 
-[03:44:48] Richard C. Hoagland:  
-He was.
+[03:44:47] Caller 8 (Frode):  
+All right. He was not a guest. He was-
 
 [03:44:49] Art Bell:  
 Yes. Yeah. Okay.
 
 [03:44:50] Richard C. Hoagland:  
-This is the electrogravitic technology. Thank you.
+This is the electrogravitic technology.
+
+[03:44:52] Art Bell:  
+Thank you.
+
+[03:44:52] Richard C. Hoagland:  
+We actually have a link-
 
 [03:44:52] Caller 8 (Frode):  
-Hi, and that was my. Sorry, that was my subject in the fax, and what really was a pity that it was that Tim Ventura didn't give credit to Jean-Louis Naudin, which has really been the driving force.
+Right, and that was my- Sorry, that was my subject in the fax, and what really was a pity that it was that Tim Ventura didn't give credit to Jean-Louis Naudin, which has really been the driving force.
 
 [03:45:07] Richard C. Hoagland:  
 He's a French researcher who has done a lot of this.

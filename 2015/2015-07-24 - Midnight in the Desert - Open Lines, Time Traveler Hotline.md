@@ -67,7 +67,7 @@ By and large, Anonymous does. So the thing about anarchy is, it doesn't mean the
 Right. Right.
 
 [00:17:24] Caller 1:  
-One of them is if you openly profess to be Anonymous and you are not Anonymous. Another one is you don't go after the media.
+One of them is if you openly profess to be Anonymous and you are not Anonymous. Another one is you don't go after the media. Because-
 
 [00:17:34] Art Bell:  
 Really? Oh, we are so pleased to hear that one.
@@ -208,10 +208,16 @@ I, for one, am so happy to hear that.
 The thing about the media is, if you want to get your message out, you have to at least let the media get close enough to you to take notes and come up with a story of some kind.
 
 [00:26:13] Art Bell:  
-Well, that's true. That's true. That's true. I, you know, I did make an appeal on Twitter, and boy, I did get a big response. Not at first, but a pretty big response. So I'm impressed. You? Oh, you saw it? Did you?
+Well, that's true. That's true. That's true. I, you know, I did make an appeal on Twitter, and boy, I did get a big response. Not at first, but a pretty big response. So I'm impressed.
+
+[00:26:25] Caller 1:  
+I did see that.
+
+[00:26:26] Art Bell:  
+You? Oh, you saw it? Did you? Yes.
 
 [00:26:28] Caller 1:  
-Yes. Yes, sir.
+Yes, sir.
 
 [00:26:31] Art Bell:  
 Do you think that we are being monitored right now? In other words, do you think NSA or whoever monitors this kind of thing is trying to figure out who you are and where you are and what you're up to?

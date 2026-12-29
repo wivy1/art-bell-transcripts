@@ -329,7 +329,7 @@ Hi.
 Hello. Hi.
 
 [00:42:51] Caller 1:  
-Hey, where have we went? That's a-
+Hey, where have we went? That's a good question.
 
 [00:42:53] Art Bell:  
 Yeah. That's my question.
@@ -1187,7 +1187,13 @@ Right. I mean-
 That's what I think too. You know, I think that the negative news is a drumbeat that's kind of hard to listen to, and yet we should all admit that we're drawn to it because it's what we're asking for. Believe me, the networks are not doing anything that you don't want. I mean, there may be some individuals out there who will say, "Oh, I hate this," but they don't miss a moment of it. So you're not getting anything that you're not really demanding as a group. Something you need to give a little thought to. Something I need to give a little thought to. First-time caller line, you are on the air. Hello.
 
 [02:00:27] Caller 24:  
-Hello. Hi. This Art?
+Hello. Hi.
+
+[02:00:30] Art Bell:  
+Hi.
+
+[02:00:31] Caller 24:  
+Is this Art?
 
 [02:00:32] Art Bell:  
 Yes.
@@ -1292,10 +1298,10 @@ Yes, yes.
 Yeah, just horrible things that were done to children. I mean, you used to have children hung who were starving for stealing bread because they were hungry. They were orphans, and they were put in workhouses. And I know I'm sound like I'm kind of rambling because I'm a little nervous. But I have a son that's 14, and he's in school. And one thing I just wonder if maybe also where weeks, you know, I mean, this. I'm just like if four people would have rushed this guy. How many people would he have killed? And it's like a question: Do you want to be the one? Do you want your kid to be the one to rush him and maybe make a sacrifice so he can't kill more people? It's almost like a victim mentality. You know what I'm saying?
 
 [02:10:47] Art Bell:  
-I know exactly what you're saying. Right.
+I know exactly what you're saying.
 
-[02:10:51] Caller 28 (Kathy):  
-I went through Hurricane Katrina, and when I was trapped in a hotel room, and there were thugs all around me, well, all around us, and it was like being in a death trap. And what was, you know, I thought if they bust in here, what am I going to do? I'm going to fight them. I'm not going to let them.
+[02:10:50] Caller 28 (Kathy):  
+Right. I went through Hurricane Katrina, and when I was trapped in a hotel room, and there were thugs all around me, well, all around us, and it was like being in a death trap. And what was, you know, I thought if they bust in here, what am I going to do? I'm going to fight them. I'm not going to let them.
 
 [02:11:10] Art Bell:  
 Yeah, the human behavior was very nearly as bad as the natural catastrophe, wasn't it?
@@ -1580,10 +1586,10 @@ Coming soon.
 Yes, sir. Yes, sir. Have you ever heard of the Springer Opera House here in Columbus, Georgia?
 
 [02:29:54] Art Bell:  
-Gosh, the name is familiar. It's-
+Gosh, the name is familiar. Um.
 
 [02:29:58] Caller 36 (Lee):  
-It's-the legend is that it's haunted. That many actors, if they're back in the wardrobe room and they can't find a costume, all they do is call out the name for it, and it will just magically appear.
+It's-it's-the legend is that it's haunted. That many actors, if they're back in the wardrobe room and they can't find a costume, all they do is call out the name for it, and it will just magically appear.
 
 [02:30:09] Art Bell:  
 No, I hadn't heard that. Interesting, though.

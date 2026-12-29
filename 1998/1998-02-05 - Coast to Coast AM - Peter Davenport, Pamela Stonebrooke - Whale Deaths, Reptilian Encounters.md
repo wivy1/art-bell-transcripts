@@ -407,13 +407,19 @@ An aquarium. Fish going across your
 Yes. Let's see. Maybe I can disengage that. Sorry about that.
 
 [00:50:33] Art Bell:  
-Yeah, that's quite right. I pictured you sitting there in a bubble bath or something. You know,
+Yeah, that's quite right. I pictured you sitting there in a bubble bath or something.
 
 [00:50:37] Pamela Stonebrooke:  
-I wish with a glass of champagne.
+You know, I wish with a glass of champagne.
 
 [00:50:39] Art Bell:  
-Yeah, that's right. Right. Well, all right. So you actually, you know what? Why? You could sue somebody over that. I mean, just because you tell a story about an abduction. You know, albeit I know yours is a very strange story.
+Yeah, that's right. Right. Well, all right. So you actually, you know what?
+
+[00:50:44] Pamela Stonebrooke:  
+Why?
+
+[00:50:44] Art Bell:  
+You could sue somebody over that. I mean, just because you tell a story about an abduction. You know, albeit I know yours is a very strange story.
 
 [00:50:52] Pamela Stonebrooke:  
 Yeah, it is.
@@ -1949,7 +1955,13 @@ Also a first-time caller. I'm glad to finally get through. It's a pleasure.
 Yeah. This is also a test for all my Utah affiliates.
 
 [01:54:59] Caller 4 (Bart):  
-Is that right? Oh well. Please, please continue. I'm a verbal advocate for your show. It's not very well known here actually. So, but anyway, I'm just finding it very hard to believe. I'm not really. I shouldn't find finding the state of sexism and whatnot today. But for me, quite honestly, it's really not that hard for me to understand, listening to her story and where she's at, she's spent obviously a lot of time reflecting on whether it be mystical things or whatnot. And I just be myself returned from year traveling abroad, India and Asia, and for somebody that's actually doing enough soul searching reflect, she's made some good comments. I've heard her talk about reflecting.
+Is that right?
+
+[01:55:01] Art Bell:  
+Yeah.
+
+[01:55:01] Caller 4 (Bart):  
+Oh well. Please, please continue. I'm a verbal advocate for your show. It's not very well known here actually. So, but anyway, I'm just finding it very hard to believe. I'm not really. I shouldn't find finding the state of sexism and whatnot today. But for me, quite honestly, it's really not that hard for me to understand, listening to her story and where she's at, she's spent obviously a lot of time reflecting on whether it be mystical things or whatnot. And I just be myself returned from year traveling abroad, India and Asia, and for somebody that's actually doing enough soul searching reflect, she's made some good comments. I've heard her talk about reflecting.
 
 [01:55:46] Art Bell:  
 But this is not like an Indian or Asian girl, sir.

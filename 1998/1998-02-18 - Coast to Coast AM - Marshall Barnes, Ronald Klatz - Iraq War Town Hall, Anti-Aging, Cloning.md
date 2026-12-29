@@ -608,7 +608,19 @@ I've been told by many scientists that we will be able to cure AIDS at the same 
 No, I believe that you know I think that we will be able to change the color of our eyes with genetic engineering, but that's again 20 years in the future. I think the cure for AIDS is far closer.
 
 [01:05:08] Art Bell:  
-All right, before we leave that topic, far closer in what way and through what avenue and as long as we're on the subject, this cocktail mixture they're giving AIDS patients now that seems Magic Johnson, for example. Yes. AIDS now is not detectable. HIV is not detectable in his blood any longer. Where are we here?
+All right, before we leave that topic, far closer in what way and through what avenue and as long as we're on the subject, this cocktail mixture they're giving AIDS patients now
+
+[01:05:21] Ronald Klatz:  
+Uh-huh.
+
+[01:05:22] Art Bell:  
+That seems, Magic Johnson, for example.
+
+[01:05:25] Ronald Klatz:  
+Yes.
+
+[01:05:26] Art Bell:  
+AIDS now is not detectable. HIV is not detectable in his blood any longer. Where are we here?
 
 [01:05:35] Ronald Klatz:  
 Well, we're far closer than most people realize with regard to treatment for AIDS, and that's because of these protease inhibitor drugs that are part of this chemical cocktail. Usually, it's a three-drug cocktail to inhibit the reproduction of AIDS. It's not a cure, not a cure yet, but it's drawing close. What it does is it suppresses the virus to the point where it becomes virtually undetectable. The problem with it becoming a cure, and that's the next step, is the virus hides out within the white blood cells of the body, and it goes into a remission kind of state. It just it goes into a dormant state. And so what we have to do with the next step is find those white blood cells and find those reservoirs of the virus and eradicate those, and then we will have a cure for the you know for AIDS.

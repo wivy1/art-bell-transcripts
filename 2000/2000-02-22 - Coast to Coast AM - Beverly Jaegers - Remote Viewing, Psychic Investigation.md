@@ -1708,10 +1708,16 @@ Yeah, that's maybe not going to be what he wants to hear, but I'm not omniscient
 Okay, when you say sunshine through the clouds, by that do you mean that the government will take some action, or that the prices will simply of them of their own accord fall?
 
 [01:32:35] Beverly Jaegers:  
-I think a little of both,
+I think a little of both, yes, sir.
 
 [01:32:38] Art Bell:  
-Yes. Okay, all right, fair answer. East of the Rockies, you're on the air with Beverly Jaegers. Hi. Hello. Hello.
+Okay, all right, fair answer. East of the Rockies, you're on the air with Beverly Jaegers. Hi.
+
+[01:32:43] Caller 3:  
+Hello?
+
+[01:32:44] Art Bell:  
+Hello.
 
 [01:32:45] Caller 3:  
 Yes, I was wanting to know earlier. She said something about they looked at calculations, UFOs, and crop circles.

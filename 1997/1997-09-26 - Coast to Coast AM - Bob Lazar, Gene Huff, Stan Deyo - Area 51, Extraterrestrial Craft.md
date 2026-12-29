@@ -887,10 +887,10 @@ Maybe they're just trying to determine what reactions of people in science would
 Right, and certainly all these thoughts had gone through my mind. From there, the days have kind of blended together in my mind. I don't. It's hard to separate what happened on each day after that. But I believe that the next time I went there. Was the time that I was actually let in through one of the hangar doors. Now, normally we drove alongside of the installation and came in the main entrance. This one time, we drove up and one of the hangar doors was open. In the hangar doors, as plain as day, or in the hangar door, as plain as day, was the craft that I had later labeled the Sport Model, a very sleek-looking, very stereotypical flying saucer. My immediate reaction was, "This is the new generation fighter that we're working on, for whatever reason, it's saucer shaped." But immediately in my mind, I said this explains all the UFO sightings throughout history. It's just been the development of this thing.
 
 [01:22:45] Art Bell:  
-Here it is. Right.
+Here it is. The saucer.
 
 [01:22:46] Bob Lazar:  
-Here it is. This makes you know perfect sense.
+Right. Here it is. This makes you know perfect sense.
 
 [01:22:49] Art Bell:  
 I've got a model 5 feet away from me here, a Testor model, which I believe the Testor Corporation built based on your description.

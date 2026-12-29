@@ -1094,7 +1094,13 @@ Right.
 And obviously, I'm going to cite the tubes as one of the sites, and you know the flying saucer we found.
 
 [01:13:08] Art Bell:  
-You know what, Richard? PNM. You know what? The tubes right now, to me, represent the best case for artificiality, much better than the face. Do you agree?
+You know what, Richard?
+
+[01:13:09] Richard C. Hoagland:  
+PNM.
+
+[01:13:10] Art Bell:  
+You know, you know what? The tubes right now, to me, represent the best case for artificiality, much better than the face. Do you agree?
 
 [01:13:21] Richard C. Hoagland:  
 It's apples and oranges. All right.

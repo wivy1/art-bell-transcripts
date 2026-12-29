@@ -2601,7 +2601,7 @@ I'd like to make a prediction.
 Sure.
 
 [01:49:11] Caller 47 (Chris):  
-And that is that at some point during the year, we're going to see military jets scrambled here in the United States. And it'll be at night, and we'll there'll be videotapes from different news crews of the weapons going live. I mean, firing the tracers and the machine guns. We won't know.
+And that is that at some point during the year, we're going to see military jets scrambled here in the United States. And it'll be at night, and we'll- there'll be videotapes from different news crews of the weapons going live. I mean, firing the tracers and the machine guns. We won't know.
 
 [01:49:31] Art Bell:  
 Let's back up a little bit. Jets scramble in response to what? A UFO? An invasion? Or what?

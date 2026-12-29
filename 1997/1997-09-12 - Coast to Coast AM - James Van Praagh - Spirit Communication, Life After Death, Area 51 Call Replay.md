@@ -1254,7 +1254,10 @@ All right, here comes the audience. Let's see what we get. First-time caller lin
 Hello.
 
 [01:28:46] Art Bell:  
-Hello. Hi.
+Hello.
+
+[01:28:46] James Van Praagh:  
+Hi.
 
 [01:28:46] Caller 2:  
 Hi.
@@ -1266,7 +1269,10 @@ Where are you?
 I'm in Arlington, Texas.
 
 [01:28:49] Art Bell:  
-All right, Arlington, Texas.
+All right.
+
+[01:28:50] James Van Praagh:  
+Arlington, Texas.
 
 [01:28:51] Caller 2:  
 Okay, this is Virgo with Aquarius ascendant, James.
@@ -1275,7 +1281,13 @@ Okay, this is Virgo with Aquarius ascendant, James.
 Oh, good.
 
 [01:28:55] Caller 2:  
-And Virgo, happy birthday. Is your Sun in the eighth house?
+And I was just wondering-
+
+[01:28:56] James Van Praagh:  
+Another Virgo. Happy birthday.
+
+[01:28:57] Caller 2:  
+Is your Sun in the eighth house?
 
 [01:28:59] James Van Praagh:  
 Pardon me?
@@ -2346,7 +2358,13 @@ I don't have to. You know what? I don't have to prove myself to anyone. I'm not 
 No, I understand. I mean, you must be your book two years out, so obviously you've proven yourself to a lot of people. East of the Rockies, you're on the air with James Van Praagh. Hi.
 
 [01:58:04] Caller 7 (Fred):  
-Hello, Art. Hello. Hello, this Fred from Toledo.
+Hello, Art.
+
+[01:58:05] Art Bell:  
+Hello.
+
+[01:58:06] Caller 7 (Fred):  
+Hello, this Fred from Toledo.
 
 [01:58:07] Art Bell:  
 Hi, Fred.

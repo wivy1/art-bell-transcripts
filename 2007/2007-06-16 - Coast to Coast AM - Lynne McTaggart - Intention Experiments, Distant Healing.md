@@ -1578,7 +1578,10 @@ Okay, Desiree in Texas, you're on with Lynne.
 Hello.
 
 [02:25:07] Art Bell:  
-Hello. Hi.
+Hello.
+
+[02:25:07] Lynne McTaggart:  
+Hi.
 
 [02:25:08] Caller 15 (Desiree):  
 Yes, this is Desiree from Houston, Texas.

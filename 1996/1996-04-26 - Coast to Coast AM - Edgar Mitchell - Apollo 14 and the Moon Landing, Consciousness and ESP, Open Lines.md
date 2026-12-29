@@ -323,10 +323,10 @@ That's right.
 Granted, the ban already allowed for the life of the mother to be endangered. That the procedure could still be performed.
 
 [00:32:50] Art Bell:  
-Yes. Oh, I'm familiar with how this all came down.
+Yes. Oh, I'm familiar with how this all came down. Yes.
 
 [00:32:52] Caller 7:  
-Yes. Okay. And what really bothers me is that health is defined so broadly by the Supreme Court that it could even mean the mother's depression. Okay, that this perfectly healthy baby could still be killed in this manner. And my question is, if it's partially delivered to this point, why can't it just be given up for abortion? I mean, given up for-
+Okay. And what really bothers me is that health is defined so broadly by the Supreme Court that it could even mean the mother's depression. Okay, that this perfectly healthy baby could still be killed in this manner. And my question is, if it's partially delivered to this point, why can't it just be given up for abortion? I mean, given up for-
 
 [00:33:14] Art Bell:  
 You mean adoption?
@@ -1107,10 +1107,10 @@ So I think you know you're right when you say you don't think that they're ready
 Sure it is.
 
 [01:14:30] Caller 22 (CJ):  
-People would just literally freak. I mean, total anarchy would just take over in a matter of hours.
+People would just literally freak. I mean, total anarchy would just take over in a matter of hours, you know.
 
 [01:14:36] Art Bell:  
-You know. Well, I hate to believe that, but I'm afraid I do.
+Well, I hate to believe that, but I'm afraid I do.
 
 [01:14:39] Caller 22 (CJ):  
 I think enough people would just literally lose it because of it. I mean, there'd be people jumping out of windows for starters, and you know, another percentage of people would be running out, robbing banks, and headed for the hills.
@@ -1181,10 +1181,16 @@ An older lady friend of mine. She acquired the film from some friends of hers wh
 Yeah, I was going to suggest that get the film converted to video. Then you'll be able to supply copies, and you can get several first-generation copies made, and get one of those analyzed without risking your original film. That's what I guess I would do. And most photographic stores can accomplish that for you. East of the Rockies, you're on the air. Hi.
 
 [01:18:17] Caller 24:  
-Hello. Yes. Are you not speaking with a person at this time, or are you a person?
+Hello. Yes. Are you not speaking with a person at this time, or- I thought-
+
+[01:18:24] Art Bell:  
+Are you a person?
+
+[01:18:25] Caller 24:  
+Oh yeah. I thought you had-
 
 [01:18:26] Art Bell:  
-Oh yeah. I'm speaking. I'm speaking with you, and there is a delay. Turn your radio off, and you won't worry about it.
+I'm speaking. I'm speaking with you, and there is a delay. Turn your radio off, and you won't worry about it.
 
 [01:18:31] Caller 24:  
 Oh well, I thought the you had still had the lady caller on there.

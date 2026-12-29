@@ -2400,7 +2400,13 @@ Hi, Lee.
 Stand by. Let me get you up on the regular line. Line two.
 
 [02:20:36] Art Bell:  
-All right. Bring me up on that line. Hello. Yes, hello. Are you able to hear me? Hello. Okay. It looks like that line is not going to work.
+All right. Bring me up on that line.
+
+[02:20:40] Lee Carle:  
+Hello.
+
+[02:20:40] Art Bell:  
+Yes, hello. Are you able to hear me? Hello. Okay. It looks like that line is not going to work.
 
 [02:20:48] Lee Carle:  
 Yes, can you hear me?
@@ -2466,10 +2472,10 @@ It would appear so, and it's good advice to those to the west of you, I suppose,
 West northwest was the last. In fact, I'll read it for you, if I may do that.
 
 [02:28:54] Art Bell:  
-You may,
+You may. Please.
 
 [02:28:54] Lee Carle:  
-Please. Okay. The hurricane. Let's see. The 5 a.m. center of Luis was located near latitude 17.4 north, longitude 61.4 west, or about 35 miles northeast of Antigua and 65 miles north of Guadeloupe. Luis has slowed now to 9 miles an hour, traveling in the westward direction, and here's the part that really disturbs us a little bit. The gradual turn to the west-northwest is expected later today. That means the turn toward us.
+Okay. The hurricane. Let's see. The 5 a.m. center of Luis was located near latitude 17.4 north, longitude 61.4 west, or about 35 miles northeast of Antigua and 65 miles north of Guadeloupe. Luis has slowed now to 9 miles an hour, traveling in the westward direction, and here's the part that really disturbs us a little bit. The gradual turn to the west-northwest is expected later today. That means the turn toward us.
 
 [02:29:26] Art Bell:  
 Yes.
@@ -3111,7 +3117,7 @@ Okay. Listen, I have a bone to pick with you.
 Oh, my bone is—my bone is picked clean, but all right, go ahead.
 
 [03:02:12] Caller 26:  
-All right. You picked up KVEG here in Las Vegas.
+All right. You picked up KVEG here in Las Vegas, right?
 
 [03:02:16] Art Bell:  
 That's right. Yes, sir.

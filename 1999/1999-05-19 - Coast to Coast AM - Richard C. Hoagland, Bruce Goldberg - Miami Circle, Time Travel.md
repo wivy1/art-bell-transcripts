@@ -29,10 +29,16 @@ Fascinating.
 Politically, as you know, the circle was in danger several months ago because of Michael Baumann and the plan to build a high-rise, twin high-rise on the 2.2-acre site.
 
 [00:01:34] Art Bell:  
-Yeah, they had the machines to plow it down right there.
+Yeah, they had the machines to plow it down right there, ready to go.
 
 [00:01:36] Richard C. Hoagland:  
-There was a bulldozer sitting there just waiting to go into action.
+There was a bulldozer
+
+[00:01:37] Art Bell:  
+That's right.
+
+[00:01:37] Richard C. Hoagland:  
+Sitting there just waiting to go into action.
 
 [00:01:38] Art Bell:  
 Right. Yes.
@@ -1358,10 +1364,10 @@ What do you mean installed?
 Well, I mean we'll be able to do it. Anyone will be able to do telepathic communication.
 
 [01:23:25] Art Bell:  
-We'll acquire the ability.
+We'll acquire the ability. Yes.
 
 [01:23:26] Bruce Goldberg:  
-Yes. Right. You're not going to need implants for it. You're going to have what I call this is fun. This is what I call the mind witch machine. The mind witch machine, which takes several hundred years to develop, is a machine where you can actually think. I want a chicken sandwich, and it materializes in the machine.
+Right. You're not going to need implants for it. You're going to have what I call this is fun. This is what I call the mind witch machine. The mind witch machine, which takes several hundred years to develop, is a machine where you can actually think. I want a chicken sandwich, and it materializes in the machine.
 
 [01:23:41] Art Bell:  
 Oh, I like that.

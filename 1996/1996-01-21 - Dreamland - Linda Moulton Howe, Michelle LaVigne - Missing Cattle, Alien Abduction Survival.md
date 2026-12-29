@@ -1490,19 +1490,28 @@ Kansas.
 Yes, indeed, of course.
 
 [01:29:24] Caller 9 (Larry):  
-I'm a single guy looking for a nice Jewish alien girl. I wanted to know if there's any possibility that I could play guinea pig. Everybody says that the minute they want, if they were to see a craft, yeah. See,
+I'm a single guy looking for a nice Jewish alien girl. I wanted to know if there's any possibility that I could play guinea pig. Everybody says that the minute they want, they- if they were to see a craft or anything, they'd turn tail and run.
 
 [01:29:38] Art Bell:  
-In other words, you want to be abducted, right?
+Yeah, see, in other words, in other words, you want to be abducted, right?
 
 [01:29:41] Caller 9 (Larry):  
-If Michelle's getting abducted on a regular basis, seems unfair to you. Take my name along. I'll play guinea pig. I can't be hypnotized. You know, whatever. All right.
+If Michelle's getting abducted on a regular basis-
+
+[01:29:44] Art Bell:  
+Seems unfair to you.
+
+[01:29:45] Caller 9 (Larry):  
+Take my name along. I'll play guinea pig. I can't be hypnotized. You know, whatever.
+
+[01:29:49] Art Bell:  
+All right.
 
 [01:29:50] Michelle LaVigne:  
-You know, I get it. I get this a lot. A lot of that, sure.
+You know, I get it. I get this often.
 
-[01:29:53] Art Bell:  
-Yeah, I want to go. I want the experience. And now that we've added the sex to it, I imagine we're going to have. Well, anyway.
+[01:29:52] Art Bell:  
+A lot of, a lot of that, sure. Yeah, I want to go. I want the experience. And now that we've added the sex to it, I imagine we're going to have. Well, anyway.
 
 [01:29:58] Michelle LaVigne:  
 But generally, I get it from 15-year-olds who want to play Star Trek. To be honest with you, no, seriously. But I really don't know how to get somebody abducted. I mean, I never really gave it a lot of thought.

@@ -610,11 +610,11 @@ Oh well, that was only the second thing. You said three.
 [00:38:03] Caller 14:  
 First that I love the show. Second, third, Rollye James.
 
-[00:38:07] Art Bell:  
-Yeah.
+[00:38:06] Art Bell:  
+Oh, I see. Okay.
 
 [00:38:07] Caller 14:  
-That's all three.
+Yeah, that's all three.
 
 [00:38:08] Art Bell:  
 All right. All right, very good, sir. Thank you very much.

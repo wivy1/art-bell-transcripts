@@ -328,7 +328,13 @@ Really?
 Really?
 
 [00:26:56] Caller 1:  
-Said that I did not know. What year did he die?
+Said that I did not know.
+
+[00:26:57] Art Bell:  
+Mm-hmm.
+
+[00:26:58] Caller 1:  
+What year did he die?
 
 [00:27:00] Art Bell:  
 Oh gee, what's it been now? I don't know. I'd have to look it up. It's been - it's what, three or four years ago now?
@@ -493,7 +499,7 @@ So you want him to come down and rule like Saddam, huh?
 No, a loving rulership.
 
 [00:35:58] Art Bell:  
-A loving rulership.
+A loving rule of the ship.
 
 [00:36:00] Caller 5:  
 Where people can be united in peace with one another, not all these divisive governments that are out there killing one another, and

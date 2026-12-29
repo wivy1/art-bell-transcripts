@@ -1066,10 +1066,10 @@ Hi. This is Matt calling from Tampa down here. A proud member of the Hurricane o
 Yes, sir.
 
 [02:02:31] William Thomas:  
-Yes. Okay.
+Yes.
 
-[02:02:34] Caller 3 (Matt):  
-Just one thing. Well, two. First off, the possibility that when Frances got seeded, that a lot of the energy got transferred to Ivan, and also the fact that when Charley was coming up the coast, it was heading right for us, and literally at the last minute, it cut over, hit what could be termed probably the best part of the state for it to hit, as far as minimizing the damage and death and all that,
+[02:02:33] Caller 3 (Matt):  
+Okay. Just one thing. Well, two. First off, the possibility that when Frances got seeded, that a lot of the energy got transferred to Ivan, and also the fact that when Charley was coming up the coast, it was heading right for us, and literally at the last minute, it cut over, hit what could be termed probably the best part of the state for it to hit, as far as minimizing the damage and death and all that,
 
 [02:03:03] Art Bell:  
 Yeah, that is absolutely, of course, true. But what about his first statement that doing something to one hurricane would leave energy in place for another hurricane or transfer energy to it in that sense?

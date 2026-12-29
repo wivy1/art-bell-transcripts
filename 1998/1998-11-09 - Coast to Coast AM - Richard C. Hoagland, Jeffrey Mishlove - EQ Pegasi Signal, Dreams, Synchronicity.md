@@ -764,8 +764,8 @@ Do you want to give them- Do you happen to have the declination and-
 [00:37:50] Richard C. Hoagland:  
 Yeah, it's 23:31 right ascension, within a few arc minutes, and 19 degrees 56 minutes declination. That's plus 19.5 in declination, which is you know angle above the celestial equator.
 
-[00:38:10] Art Bell:  
-So if there's anybody out there with the capability, for heaven's sakes, folks, let's find out what's going on here. 23 minutes, 23 hours, 31 minutes.
+[00:38:09] Art Bell:  
+Sure. So if there's anybody out there with the capability, for heaven's sakes, folks, let's find out what's going on here. 23 minutes, 23 hours, 31 minutes.
 
 [00:38:20] Richard C. Hoagland:  
 Yep.

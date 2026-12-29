@@ -1876,7 +1876,13 @@ And nor do I. It's an amazing technology, and it should be in force right now.
 Wildcard line, you're on the air with Sir Charles. Hello.
 
 [02:44:40] Caller 16 (Roger):  
-Hi there, Art. Hi. Yeah, this is Roger calling from Omaha, Nebraska. Listening to you on 1110 KFAB.
+Hi there, Art.
+
+[02:44:41] Art Bell:  
+Hi.
+
+[02:44:42] Caller 16 (Roger):  
+Yeah, this is Roger calling from Omaha, Nebraska. Listening to you on 1110 KFAB.
 
 [02:44:46] Art Bell:  
 Yes, sir.
@@ -1942,10 +1948,16 @@ I've considered the possibility that technical advancement was being suppressed,
 All right, first-time caller line, you are on the air with Sir Charles. Good morning.
 
 [02:48:19] Caller 18 (Sean):  
-Good morning. Hi, this is Sean
+Good morning.
+
+[02:48:20] Art Bell:  
+Hi.
+
+[02:48:20] Caller 18 (Sean):  
+Hi, this must be the Art Bell.
 
 [02:48:23] Art Bell:  
-Sean. We don't allow you to put your last name on the air, so just Sean will do. Where are you calling from, Sean?
+The Art B- Sean. We don't allow you to put your last name on the air, so just Sean will do. Where are you calling from, Sean?
 
 [02:48:29] Caller 18 (Sean):  
 Harley Davidson.

@@ -216,7 +216,13 @@ Absolutely.
 All right, got it. Thank you. Thank you very much. Also on my website right now, and let me answer the international line and just say hold on a moment. If you'll check my website, one interesting item. This is all under tonight's guest, and I am tonight's guest. There is no specific guest tonight. We canceled our guest. There's an alt.prophecies.nostradamus newsgroup, and in that newsgroup was the following message: Something is going to happen tomorrow. This is a witness against everyone on this newsgroup. I hate this newsgroup, and everyone on it sucks. Repent, you are all evil liars. Do not be so evil and be holy. You're going to get me killed because of the truth of my mouth. I am not telling you what is going to happen until it does, because an evil and adulterous generation seeks for a sign. Now that's the message. It was meant, I think, originally, to be on the first of September, or that somebody thought something was going to happen on the first of September, but then he mentioned in seven days he would be leaving, and of course that brings the date to exactly today. So you might take a look at that. It's on my website. That's something that Keith just dug up, and if you go to program tonight's guest info, and then just once you get there, scroll down. There is a link to that newsgroup and that specific message, and you might look around yourself and see what you think. East of the Rockies, you're on the air. Good morning.
 
 [00:19:31] Caller 3 (Teresa):  
-Hello. Hello. Hi, this is Teresa.
+Hello.
+
+[00:19:32] Art Bell:  
+Hello.
+
+[00:19:33] Caller 3 (Teresa):  
+Hi, this is Teresa.
 
 [00:19:34] Art Bell:  
 Hi, Teresa. Where are you?
@@ -381,7 +387,13 @@ It is an act of war, yes, and I think we view it that way. There's a somewhere h
 It's terrible. It's really terrible. And what really shook us here was we've never really had a terrorist attack here in Australia, and we just feel so sorry for those people in the airplane and way it seemed to have been timed to make sure that there was a maximum amount of police and firemen and other emergency personnel that would be there and would be killed in the second. You know, they just seemed to just aim for maximum amount of casualties, and that's the thing that's most shocking here that you that someone can just go to work in the morning and that's it.
 
 [00:32:42] Art Bell:  
-And that's it. Yeah.
+And that's it.
+
+[00:32:42] Caller 4:  
+It's over for them.
+
+[00:32:43] Art Bell:  
+Yeah.
 
 [00:32:43] Caller 4:  
 And that's caused. I don't know if you're aware of here, but we've had a lot of a lot happening here with the Afghan and Pakistan refugees constantly trying to get into our country, and we actually turned back a boat last week. We refused to let them land, we turned back another two boats, and they're actually going to Papua New Guinea and Nauru to be processed. But I mean, we weren't really keen on these people coming here in the first place, strictly because we already have a policy of a refugee policy through proper channels.
@@ -627,16 +639,28 @@ Yeah, for your information, that is predominantly what's occurring here as well.
 A very difficult time.
 
 [00:52:53] Art Bell:  
-Thank you very much for your call and take care, Taiwan. And again, the way that you can make it to us internationally is to get hold of the AT&T operator, or partake of the information on my website `artbell.com`, where you can get a list of telephone numbers, access numbers worldwide, and then dial us at 800-893-0903. It is a toll-free call. Open lines tonight. That's what we're doing. First-time caller line. You're on the air. Hello.
+Thank you very much for your call and take care, Taiwan. And again, the way that you can make it to us internationally is to get hold of the AT&T operator, or partake of the information on my website `artbell.com`, where you can get a list of telephone numbers, access numbers worldwide, and then dial us at 800-893-0903. It is a toll-free call. Open lines tonight. That's what we're doing. First-time caller line. You're on the air.
 
 [00:53:25] Caller 9 (Ray):  
-Hello. Hey, Art, how are you?
+Hello.
+
+[00:53:25] Art Bell:  
+Hello.
+
+[00:53:26] Caller 9 (Ray):  
+Hey, Art, how are you?
 
 [00:53:27] Art Bell:  
-Well, kind of in shock. Yeah, to be honest with you.
+Well, kind of in shock.
 
-[00:53:31] Caller 9 (Ray):  
-Yeah, me too. My name is Ray. I'm in southeast Missouri.
+[00:53:29] Caller 9 (Ray):  
+Yeah.
+
+[00:53:29] Art Bell:  
+To be honest with you.
+
+[00:53:30] Caller 9 (Ray):  
+Yeah. Yeah, me too. My name is Ray. I'm in southeast Missouri.
 
 [00:53:34] Art Bell:  
 Yes, sir.
@@ -1098,10 +1122,22 @@ And the cell phone calls on the ninth month of the 11th day,
 Yes,
 
 [01:22:35] Caller 17 (Tim):  
-And it's strange, very strange. But you know, as of tonight, I live on an airbase. My wife's in the air force. I've said this before, but we have jets on the ramp here, ready for the northern airspace, totally prepared. This is a NATO thing. The Pentagon was attacked. We're supporting, you know, supporting LA in NATO. We both are. And as your little brother up here in Canada, as of tonight, I'm dropping Canadian. I'm saying I'm a North American, and I'm behind you guys 100%. I appreciate it. We're in this together.
+And it's strange, very strange. But you know, as of tonight, I live on an airbase. My wife's in the air force. I've said this before, but we have jets on the ramp here, ready for the northern airspace, totally prepared. This is a NATO thing. The Pentagon was attacked. We're supporting, you know, supporting LA in NATO. We both are. And as your little brother up here in Canada, as of tonight, I'm dropping Canadian. I'm saying I'm a North American, and I'm behind you guys 100%.
+
+[01:23:06] Art Bell:  
+I appreciate it.
+
+[01:23:06] Caller 17 (Tim):  
+We're in this together.
 
 [01:23:07] Art Bell:  
-Thank you, my friend. Have a good night. Good night. It was kind of eerie here today, where I am. We're in the flight path from McCarran Airport toward San Francisco, and there's normally a pretty steady stream of civilian aircraft passing overhead. And I'm sure all of you probably felt this today-to look into the sky and not see the contrails and not hear the aircraft-and the skies went so quiet as they remain now. Really weird. East of the Rockies, you're on the air. Hello.
+Thank you, my friend.
+
+[01:23:08] Caller 17 (Tim):  
+Have a good night.
+
+[01:23:09] Art Bell:  
+Good night. It was kind of eerie here today, where I am. We're in the flight path from McCarran Airport toward San Francisco, and there's normally a pretty steady stream of civilian aircraft passing overhead. And I'm sure all of you probably felt this today-to look into the sky and not see the contrails and not hear the aircraft-and the skies went so quiet as they remain now. Really weird. East of the Rockies, you're on the air. Hello.
 
 [01:23:39] Caller 18 (Tony):  
 How you doing?
@@ -1728,7 +1764,13 @@ And just wanted to thank you for your programming and thanks. I hope that you an
 Indeed, thank you very much. You know, a lot of people have different views about a higher power, God, but I believe in it. You know, I certainly believe in a higher power, and I believe that prayer works. I know. I can say more than that. I know prayer works. We have done experiments that it conclusively prove prayer works, and so I think yeah, prayer would be appropriate. So many lives have been lost. They're not even talking yet about how many thousands, maybe tens of thousands. It was my understanding that 50,000 people on an average workday worked in those buildings, those 110-story buildings that came tumbling down. 50,000 people on an average day, 100,000 visiting those buildings, the Twin Towers, 100,000 people. So they're not even they're saying that the number may be more than New York can handle. Mayor Giuliani said that the number when it's finally known may be more than they can handle. Wildcard line, you're on the air. Hello.
 
 [02:17:53] Caller 28 (Richard):  
-Yes. Hi, Art. This is Richard. I'm a truck driver in Waco, Texas, right at the moment. Yes. Yeah, yeah, I thought I'd call you. I've been wanting to for several times, but I was down the Mexican border this morning, and we thought we was going to be stuck down there, but they did allow freight to come through the border. We was able to get our load and come up.
+Yes. Hi, Art. This is Richard. I'm a truck driver in Waco, Texas, right at the moment.
+
+[02:17:59] Art Bell:  
+Yes, sir.
+
+[02:18:00] Caller 28 (Richard):  
+Yeah, I thought I'd call you. I've been wanting to for several times, but I was down the Mexican border this morning, and we thought we was going to be stuck down there, but they did allow freight to come through the border. We was able to get our load and come up.
 
 [02:18:14] Art Bell:  
 Oh, they allowed freight through? No kidding.

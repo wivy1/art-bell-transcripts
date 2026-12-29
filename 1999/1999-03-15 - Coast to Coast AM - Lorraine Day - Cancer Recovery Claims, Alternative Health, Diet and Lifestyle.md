@@ -518,10 +518,10 @@ It was right before the carbon dating. It was last Thursday. So.
 Well, let's see if in the next issue they eat their words.
 
 [00:38:56] Caller 8 (Paul):  
-Oh, they'll be eating with key lime juice.
+Oh, they'll be eating with key lime juice. Yes.
 
 [00:38:58] Art Bell:  
-Yes. All right. Thank you. We're going to break here at the top of the hour, and when we come back, a really, really remarkable woman named Dr. Lorraine Day. She worked at one of the largest hospitals in San Francisco. Well, actually, her entire story is incredible, and I'll let her tell it. That's coming up next. I'm Art Bell. This is Coast to Coast AM.
+All right. Thank you. We're going to break here at the top of the hour, and when we come back, a really, really remarkable woman named Dr. Lorraine Day. She worked at one of the largest hospitals in San Francisco. Well, actually, her entire story is incredible, and I'll let her tell it. That's coming up next. I'm Art Bell. This is Coast to Coast AM.
 
 [00:40:13] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
@@ -3067,10 +3067,10 @@ I'm okay.
 I'm calling you from Chattanooga, Tennessee.
 
 [03:20:45] Art Bell:  
-Chattanooga, yes, sir. Yes.
+Chattanooga, yes, sir.
 
-[03:20:48] Caller 34:  
-You said Richard Hoagland's doing fine.
+[03:20:46] Caller 34:  
+Yes. You said Richard Hoagland's doing fine.
 
 [03:20:50] Art Bell:  
 Yes.

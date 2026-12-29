@@ -2084,22 +2084,22 @@ Yes, indeed.
 It's a Christian condition.
 
 [04:02:19] Art Bell:  
-East of the Rockies, you're on the air with Major Ed Dames. Hi, hi.
+East of the Rockies, you're on the air with Major Ed Dames. Hi.
 
 [04:02:22] Caller 7 (John):  
-It's John in Houston.
+Yeah, hi, it's John in Houston.
 
 [04:02:23] Art Bell:  
 Hi, John.
 
 [04:02:23] Caller 7 (John):  
-Yeah, regarding the last facts you got, if God ever pardoned the devil, after all we've been through, I would expect we should all get an apology from both of them. Really, God and the devil. Anyway, my main
+Yeah, regarding the last facts you got, if God ever pardoned the devil, after all we've been through, I would expect we should all get an apology from both of them. Really, God and the devil. Anyway, my main question-
 
 [04:02:38] Edward A. Dames:  
 Unless we're equal, unless man is equal to those angels in God's mind.
 
 [04:02:44] Caller 7 (John):  
-Well, suppose we created everything.
+Well, supposedly he created everything.
 
 [04:02:46] Edward A. Dames:  
 Then we jointly made decisions together. We shared. Remember, it's in the work that I've seen here. We're our own worst enemy. Our minds are our worst enemy. Satan. His resources are minimal. Just has to apply them in the right place to make to get the biggest bang for the buck.

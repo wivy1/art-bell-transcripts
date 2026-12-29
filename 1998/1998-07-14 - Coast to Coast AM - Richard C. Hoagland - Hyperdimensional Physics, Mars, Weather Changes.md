@@ -784,10 +784,16 @@ There was a physicist at the University of Texas named I think his name was Chu,
 I recall.
 
 [00:57:41] Richard C. Hoagland:  
-For the folks that may have forgotten, when you put current through an ordinary wire at room temperature, it basically dissipates heat because of resistance in the wire. Correct. Even a good wire, copper or silver.
+For the folks that may have forgotten, when you put current through an ordinary wire at room temperature, it basically dissipates heat because of resistance in the wire.
+
+[00:57:51] Art Bell:  
+Correct.
+
+[00:57:51] Richard C. Hoagland:  
+Even a good wire, copper or silver.
 
 [00:57:53] Art Bell:  
-Correct. That's correct.
+That's correct. That's correct.
 
 [00:57:54] Richard C. Hoagland:  
 All right. We use in our technology this effect to make light bulbs. All right. Thomas Edison found that certain materials were very resistant, and when you push current through them, they glow.
@@ -1732,7 +1738,13 @@ All right. In the hyperdimensional model, where energy flows losslessly, like in
 Right,
 
 [01:42:20] Richard C. Hoagland:  
-Is when the angles are 120 and 60. Where you got a problem is when the angles are 90 degrees and 180. The alignment in 2000 is when they're at 180. So the problem is that those inner planets, the ones we can see, that's the alignment that we're talking about. Right. Is 180. The outer guys, the ones we're proposing, have to exist.
+Is when the angles are 120 and 60. Where you got a problem is when the angles are 90 degrees and 180. The alignment in 2000 is when they're at 180. So the problem is that those inner planets, the ones we can see, that's the alignment that we're talking about.
+
+[01:42:40] Art Bell:  
+Right.
+
+[01:42:41] Richard C. Hoagland:  
+Is 180. The outer guys, the ones we're proposing, have to exist.
 
 [01:42:46] Art Bell:  
 Right,

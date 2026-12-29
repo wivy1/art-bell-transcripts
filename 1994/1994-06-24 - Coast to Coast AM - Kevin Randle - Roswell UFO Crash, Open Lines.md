@@ -1229,11 +1229,14 @@ Thank you.
 [01:19:56] Caller 15 (Dennis):  
 Credible people with credible information in this field are few and far between, and this is the one I've been waiting for because Kevin Randle is one of the top people in that category.
 
-[01:20:06] Kevin Randle:  
-Thank you. Your $5 is in the mail.
+[01:20:07] Art Bell:  
+Right.
 
-[01:20:10] Caller 15 (Dennis):  
-By the way, I was wondering if you could maybe comment a little bit for me on the government line that this is a popped weather balloon, and if so, why did they threaten people with death over keeping this quiet?
+[01:20:07] Kevin Randle:  
+Thank you. Your $5 is in the mail, by the way.
+
+[01:20:13] Caller 15 (Dennis):  
+I was wondering if you could maybe comment a little bit for me on the government line that this is a popped weather balloon, and if so, why did they threaten people with death over keeping this quiet?
 
 [01:20:23] Art Bell:  
 Oh yes, purportedly or allegedly, Kevin, there were threats made. Can you document that?

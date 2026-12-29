@@ -566,7 +566,19 @@ Yes, it certainly is. And actually, I was I did a taping with the Geraldo Rivera
 Oh, so the day after Christmas, you're going to be on Geraldo, eh?
 
 [00:29:45] David John Oates:  
-Correct. All right. And playing these reversals that you're just about to hear. Okay. Now we get down to the nitty gritty of reverse speech. What can it do? What can it tell us? What can it reveal?
+Correct.
+
+[00:29:46] Art Bell:  
+All right.
+
+[00:29:46] David John Oates:  
+And playing these reversals that you're just about to hear.
+
+[00:29:49] Art Bell:  
+Okay.
+
+[00:29:50] David John Oates:  
+Now we get down to the nitty gritty of reverse speech. What can it do? What can it tell us? What can it reveal?
 
 [00:29:58] Art Bell:  
 And why is it so damn dangerous?
@@ -1358,10 +1370,10 @@ Jesus said, every time I say that name, well, he said, the Father in heaven know
 And the reversal says hell, and I was scared to meet him. The that there's no H on the him. I was scared to meet him.
 
 [01:19:24] Art Bell:  
-Oh, that's very. Oh, that's very, very, very very clear. Yes. Yeah.
+Oh, that's very. Oh, that's very, very, very very clear. Yes.
 
 [01:19:30] David John Oates:  
-Very significant reversal. Yeah, when I was scared, I mean. So you know, she's not as tough as she wants to pretend. There's a fear there. I mean, she talks about wanting to burn in hell and wanting to reject Christ and wanting the second death. But this reversal has fear. It really does. Let's run that forwards again and reverse because it's so significant.
+Yeah, very significant reversal. Yeah, when I was scared, I mean. So you know, she's not as tough as she wants to pretend. There's a fear there. I mean, she talks about wanting to burn in hell and wanting to reject Christ and wanting the second death. But this reversal has fear. It really does. Let's run that forwards again and reverse because it's so significant.
 
 [01:19:53] Harlot (recording):  
 Jesus said. Every time I say that name, well, he said, the Father in heaven knows all.

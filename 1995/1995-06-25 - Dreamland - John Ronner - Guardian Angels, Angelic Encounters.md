@@ -743,10 +743,16 @@ Yeah.
 Done an awful lot of things that contributed to the science of the world.
 
 [01:16:58] John Ronner:  
-You've come along
+You've come a long way.
 
 [01:16:59] Caller 3:  
-In the very cutting edge of technology, and I believe I didn't realize it at that time. That about a decade later, I realized that that was indeed a possible guardian angel.
+In the very cutting edge of technology.
+
+[01:17:01] John Ronner:  
+Yeah.
+
+[01:17:01] Caller 3:  
+And I believe I didn't realize it at that time. That about a decade later, I realized that that was indeed a possible guardian angel.
 
 [01:17:10] Art Bell:  
 Oh, that's an incredible story. Where are you calling from, please?
@@ -835,7 +841,13 @@ All right, well, we'll hold it there, and I'll extend that. There are all these 
 Oh, the millennialist hitchhiker.
 
 [01:21:16] Art Bell:  
-Yeah, that's right. That's right.
+Yeah, that's right.
+
+[01:21:16] John Ronner:  
+Who says the end is near?
+
+[01:21:17] Art Bell:  
+That's right.
 
 [01:21:19] John Ronner:  
 Some of these things are categorized as urban legends in that we, I personally have never personally interviewed somebody who has experienced that. I'm not saying it hasn't happened, but the buzz that I get is that people are having trouble actually pinning down these stories to you know, to find out, to actually get a name of somebody that you can speak with who says they had that type of experience. But I'm not necessarily throwing cold water on it. I just have not personally interviewed anybody myself, nor do I know of anyone who has interviewed somebody personally who has had that story.

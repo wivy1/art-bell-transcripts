@@ -88,7 +88,13 @@ Well, you know, I don't know if you heard Nelson Mandela say maybe a month or tw
 Yeah, I heard that.
 
 [00:26:53] Caller 2:  
-Yeah. Well, you know, I'm not saying I agree or disagree. Well, actually, I probably do agree, but I think you're being fed a line. You're being fed a line, the same kind of hooey that Lyndon Johnson fed you back in 1964 over the Gulf of Tonkin incident, which was hardly an incident at all. Well, you know, I think you're being fed by
+Yeah. Well, you know, I'm not saying I agree or disagree. Well, actually, I probably do agree, but I think you're being fed a line. You're being fed a line, the same kind of hooey that Lyndon Johnson fed you back in 1964 over the Gulf of Tonkin incident, which was hardly an incident at all.
+
+[00:27:10] Art Bell:  
+Well, you know,
+
+[00:27:10] Caller 2:  
+I think you're being fed by, by, by W.
 
 [00:27:13] Art Bell:  
 When we are told that one of our major assets, as in an aircraft carrier or a large ship, you know, like a prime asset of this country, was fired on by another nation, that's definitely war. On the other hand, when you crash airplanes into big buildings and kill thousands, that's war too.
@@ -769,7 +775,13 @@ That they can barely account for.
 Yeah, their monitoring system is very deficient. All sorts of reports have stated that they're loosely guarded, and the Russians, of course, as a matter of national pride, keep saying that they can keep track of these damn things. But it only takes one to fall through the cracks, you know. And these things are very powerful weapons, enough to wipe out the greater New York metropolitan area from Connecticut all the way down to New Jersey. It can wipe out the tri-state area here. Just one nuclear weapon of that size.
 
 [01:18:58] Art Bell:  
-One bomb of that size. Yeah. Uh-huh. Well, I mean, everybody should at least bear in mind, shouldn't they, that if we begin a war, which seems a sure thing now, that it always has at least a potential, perhaps albeit hopefully a small one, of ending up that way.
+One, one bomb of that size.
+
+[01:19:00] Michio Kaku:  
+Yeah.
+
+[01:19:01] Art Bell:  
+Uh-huh. Well, I mean, everybody should at least bear in mind, shouldn't they, that if we begin a war, which seems a sure thing now, that it always has at least a potential, perhaps albeit hopefully a small one, of ending up that way.
 
 [01:19:18] Michio Kaku:  
 Well, I hope so. But like I said, if Egypt falls or Jordan is destabilized or God forbid, if Pakistan has a regime change, we're in big trouble. Okay. I said before, you know these terrorists-they see suicide as part of national policy.
@@ -1029,7 +1041,13 @@ But I take it's like a firecracker: the energy as compared to the matter.
 Right, but negative matter would be stable. Okay, and you'd have to have again large quantities of it. But in principle, it would open up wormholes, and the larger the wormhole, the larger the amount of matter necessary to stabilize the wormhole, okay, and that would then connect two regions of space-time. Anytime you have negative matter, it opens up a wormhole. Frank Tipler once showed that several decades ago. But now, of course, we're looking for these things, and we have theories of time machines that have been proposed. And a quick and dirty way of doing it is to find this already existing out of space, rather than having to create the energy of a star on the Earth.
 
 [01:43:13] Art Bell:  
-Yes. Yes.
+Yes.
+
+[01:43:13] Michio Kaku:  
+Okay?
+
+[01:43:14] Art Bell:  
+Yes.
 
 [01:43:14] Michio Kaku:  
 However, I should point out once again, we've never seen it. You have to put it into Einstein's equations, and then it opens up a wormhole. But so far, no one has ever bagged such an animal yet, and maybe the space program will one of these days.

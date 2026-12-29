@@ -826,7 +826,7 @@ Well, maybe I did, but see, I just I feel sorry for people, and I've learned my 
 You know what? You know what? Let me tell you. Same thing happened to me. I was at a little Seven Eleven in Las Vegas. This lady came to me with this terrible story with a child. Said she needed to get back to California. Oh, please, please, would you help me? Give me some money. I'll send it back to you. I said okay. I think I gave her $35, and I expected she was with her child on the way to California. Next night, went back to the same place. There she was, hustling somebody with the exact same story.
 
 [00:59:52] Caller 9:  
-Feel real bad inside, honest.
+It makes you feel real bad inside, honest.
 
 [00:59:52] Art Bell:  
 I couldn't believe it.

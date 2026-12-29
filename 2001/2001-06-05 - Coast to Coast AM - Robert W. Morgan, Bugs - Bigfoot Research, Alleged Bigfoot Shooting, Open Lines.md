@@ -1060,13 +1060,19 @@ Yeah, you were doing your duty, pal.
 I know. I understand that. But then you know, when we got into this situation, I would have not have shot the female once I saw her, except I feared for my own life.
 
 [01:18:18] Robert W. Morgan:  
-Sure. Oh, you had right to there, Bugs, she would have attacked you.
+Sure. Oh, you had right to there.
+
+[01:18:20] Art Bell:  
+Bugs.
+
+[01:18:20] Robert W. Morgan:  
+She would have attacked you.
 
 [01:18:21] Art Bell:  
 Bugs, what about smell? Did you smell anything? Did these creatures smell?
 
 [01:18:28] Bugs:  
-All right, I can't remember. I really can't remember that.
+Art, I can't remember. I really can't remember that.
 
 [01:18:36] Art Bell:  
 Well, if it had been really distinct, I'm sure you would have.
@@ -2974,10 +2980,10 @@ And for one thing, Bugs has just finished telling you, as he told me, that if th
 Well, I don't blame him, and I, you know, I don't think I would do anything if they, if I thought there was any danger to him. What I'm going to do, actually, we should discuss it off the line. But I have a plan in mind, and I think I'm going to go to the top dog.
 
 [02:57:44] Art Bell:  
-Yeah, we're reduced to discussing this on the air right now, but I guess that's all right. I look, it's all laid out, so we might as well. I just think, you know, you mentioned earlier, trying to get some sort of immunity from this, and I really can see going to a judge and trying that, but I can see the results of it too. I just, in my wildest dreams, I cannot imagine a judge offering complete immunity, based on a story like this, that I thought it was Bigfoots. The judge and the legal system, I guarantee you, are going to think of this more like double murder than they are as anything else until the DNA tests are back.
+Yeah, we're reduced to discussing this on the air right now, but I guess that's all right. I look, it's all laid out, so we might as well. I just think, you know, you mentioned earlier, trying to get some sort of immunity from this, and I really can see going to a judge and trying that, but I can see the results of it too. I just, in my wildest dreams, I cannot imagine a judge offering complete immunity, based on a story like this, that I thought it was Bigfoots. The judge and the legal system, I guarantee you, are going to think of this more like double murder than they are as anything else until the DNA tests are back. Right?
 
 [02:58:23] Robert W. Morgan:  
-Right. Right. Right.
+Right. Right, right, right.
 
 [02:58:24] Art Bell:  
 And once they're back, then either we've got, you know, double murder on our hands, or we've got something that science needs to look into. But at best, it's what? What kind of chance is there? Maybe fifty-fifty as far as Bugs is concerned. And if you know if the DNA comes back the wrong way, they're going to want you to be turning over Bugs like now.
@@ -3220,10 +3226,16 @@ Sense of humor isn't. So is so. Well, that would be an instinctual thing. The ca
 Yeah, well, they seem sometimes. I swear, it feels like they're playing with you. Now, it could be you know anthropomorphic projection of some sort, but sometimes they'll leave things and then they'll take things from you.
 
 [03:09:55] Art Bell:  
-All right, ma'am.
+All right, ma'am. Uh, ma'am.
 
 [03:09:57] Caller 16 (Emily):  
-Yeah, I want you to know that. Yeah. Like that. Yeah, it was a kind of a scream and a holler at the same time. But you guys are at the threshold of something that's been brewing a long, long time, and they need protection. But I know where you're coming from, and I know your fears, and I know it's a lot of you know apprehension involved here. But it's real, and it's out there.
+Yeah, I want you to know that. Yeah.
+
+[03:10:02] Art Bell:  
+Like that?
+
+[03:10:03] Caller 16 (Emily):  
+Yeah, it was a kind of a scream and a holler at the same time. But you guys are at the threshold of something that's been brewing a long, long time, and they need protection. But I know where you're coming from, and I know your fears, and I know it's a lot of you know apprehension involved here. But it's real, and it's out there.
 
 [03:10:24] Art Bell:  
 Well, yeah, but in my estimation, in a way, and I understand what Bugs wants to do, but he's handed us an impossible situation because I just don't see, frankly, how anybody, myself or Robert, could go to the location, promising Bugs no possibility of prosecution. I just, how can we do that?

@@ -818,10 +818,10 @@ Oh, that sounds much better.
 Does it?
 
 [00:59:22] Art Bell:  
-Oh, yes. That was really strange because the first part of the explainable,
+Oh, yes. That was really strange because the first part of the-
 
-[00:59:27] Ingo Swann:  
-You know.
+[00:59:26] Ingo Swann:  
+It's explainable, you know.
 
 [00:59:28] Art Bell:  
 I suppose. We were talking about the early psychokinesis experiments, and I have talked with remote viewers about the possibility of remote influencing.
@@ -2384,7 +2384,7 @@ I mean, my mother fell and broke her wrist. Or broke her wrist. Her arm.
 Yes.
 
 [02:49:23] Caller 3 (Scott):  
-My sister could not use that arm for about two or three hours. Now same time,
+My sister could not use that arm for about two or three hours. Now at the same time,
 
 [02:49:31] Art Bell:  
 I am rather familiar with this.

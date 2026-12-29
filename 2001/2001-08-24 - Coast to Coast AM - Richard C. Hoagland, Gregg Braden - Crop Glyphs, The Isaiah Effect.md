@@ -299,10 +299,10 @@ And it's just ripe. You can see some green in there. All right. Yeah. But look a
 Yes.
 
 [00:12:02] Richard C. Hoagland:  
-If you understand now that this is well, all right. Let me go back down. Go to image number 4. See the grain standing there.
+If you understand now that this is well, all right. Let me go back down. Go to image number 4. See the grain standing there, right?
 
 [00:12:10] Art Bell:  
-Right. Yes. Yes.
+Yes. Yes.
 
 [00:12:11] Richard C. Hoagland:  
 The standing grain is the dark stuff because you're looking down between the stalks. So it's like having a bunch of- trying to think how to optically describe this, but the light gets trapped. So if you're hovering overhead in a helicopter or plane, the standing wheat is going to be dark, and the lay down stuff is going to be light.
@@ -2102,13 +2102,13 @@ That's a good. And it'd be interesting to see if any of those solar systems or c
 Precisely.
 
 [02:47:59] Caller 4 (Stephen):  
-And my last question is: Where do you come down? Were we created to be adaptive, or were we adapting to touch into the creative juices?
+And my last question is: Where do you come down? Were we created to be adaptive, or were we adapting to touch into the creative juices? Thank you.
 
 [02:48:10] Art Bell:  
-Thank you. Yeah, you're very welcome. So,
+Yeah, you're very welcome.
 
 [02:48:12] Gregg Braden:  
-Art, I didn't get the first part of the last question. Where do we what come down?
+So, Art, I didn't get the first part of the last question. Where do we what come down?
 
 [02:48:16] Art Bell:  
 Well, were we created to be adaptive, or are we adapting to be creative?

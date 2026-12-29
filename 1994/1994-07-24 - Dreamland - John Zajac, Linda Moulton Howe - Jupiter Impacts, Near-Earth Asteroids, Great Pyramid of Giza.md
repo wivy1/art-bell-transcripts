@@ -780,10 +780,10 @@ Beats the stuffing out of me.
 Okay.
 
 [01:05:46] John Zajac:  
-But coincidences happen.
+But coincidences happen. Right?
 
 [01:05:48] Art Bell:  
-Right? Okay.
+Okay.
 
 [01:05:49] John Zajac:  
 An interesting coincidence, while we're talking about the Great Pyramid and its height, is that modern science, using new techniques from satellites, have been able to pretty accurately measure the heights of all the mountains and so forth, and if we take the average land mass of Earth, and this is not insignificant to me, but if we take the average land height of the Earth, the Himalayas being high and Florida being low, sure, we find that the average height of land on Earth is 554 feet tall, same height as the Great Pyramid. But of course, coincidences do happen.

@@ -495,7 +495,13 @@ And so, what do you think about this?
 It's very tragic, and I've been shocked, angry. I've been through the seven stages of grief many times in the last few days. There's a lot I'd like to say, but obviously, there's not time. What I would like to say is, you know, during World War II, we did some things with Japanese Americans, Italian Americans, and German Americans that maybe weren't exactly the right thing to do.
 
 [00:33:03] Art Bell:  
-You know, sir, you would like to think. Thanks for bringing that up. You would like to think that a lot has changed. After all, we apologized for the internment. We paid reparations. We had a lot of ceremonies as a nation apologizing to the Japanese for what we did. Right? How different do you perceive the day when we had the internment camps and today? How really different is it? If this continues to spiral up out of control the way it's going right now, exactly how different do you think it's going to be now than it was then with respect to how we treat our enemies-something to ponder. West of the Rockies, you're on the air. Hello. Hello. Yes, sir. You're on the air. Where are you?
+You know, sir, you would like to think. Thanks for bringing that up. You would like to think that a lot has changed. After all, we apologized for the internment. We paid reparations. We had a lot of ceremonies as a nation apologizing to the Japanese for what we did. Right? How different do you perceive the day when we had the internment camps and today? How really different is it? If this continues to spiral up out of control the way it's going right now, exactly how different do you think it's going to be now than it was then with respect to how we treat our enemies-something to ponder. West of the Rockies, you're on the air. Hello.
+
+[00:33:49] Caller 11:  
+Hello.
+
+[00:33:50] Art Bell:  
+Yes, sir. You're on the air. Where are you?
 
 [00:33:52] Caller 11:  
 Phoenix.

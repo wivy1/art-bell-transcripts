@@ -1522,7 +1522,13 @@ I think that's a really scary setup, mainly because, well, there's really no roo
 Yes.
 
 [02:19:34] Daniel H. Wilson:  
-The problem is that it would never know when to make exceptions for special circumstances or special things that's never seen before. And that's kind of a key. You know, I guess that's what if you wanted to avoid any new legislation from you know that kind of thing. Then yes, this would be great. But the fact is, there's a reason we don't have the same laws we had in 1900. You know, that's right. It's because continually new precedents are being set and new situations are arising, especially and maybe ironically because of technology. You know, could you imagine all the new laws that would have to come into effect?
+The problem is that it would never know when to make exceptions for special circumstances or special things that's never seen before. And that's kind of a key. You know, I guess that's what if you wanted to avoid any new legislation from you know that kind of thing. Then yes, this would be great. But the fact is, there's a reason we don't have the same laws we had in 1900. You know.
+
+[02:20:01] Art Bell:  
+That's right.
+
+[02:20:01] Daniel H. Wilson:  
+It's because continually new precedents are being set and new situations are arising, especially and maybe ironically because of technology. You know, could you imagine all the new laws that would have to come into effect?
 
 [02:20:13] Art Bell:  
 Sure. Well, but there's always human appeal. I mean, you could leave the drudgery of everyday lower level sentencing to computers, I suppose, and then you could always have human appeal.
@@ -1579,7 +1585,19 @@ My question is, I have found that with voice recognition programs, like on the O
 Fascinating.
 
 [02:24:50] Daniel H. Wilson:  
-Yeah, this is a problem I've come across myself. I have used. So you know, I mentioned earlier that my the smart house I designed, you know, didn't do anything. Earlier on in my research, I had it designed so that that's all it did was it would do things for you, like turn on and off the lights or the radio. And the way to do that would be to tell it to do what you wanted it to do. Right. And that meant a speech recognition system on a wireless microphone. And when I was training it, you have to train it. So you have to talk to it, so it learns your voice. Right. And I had at the time I had an Australian girlfriend, and it could not. There was no way that it could be trained so that it would recognize me and her because it's so speaker-dependent, and because the difference between male voices and female voices is huge, the difference between accents is huge. If you have a poor phone line, or if you have a lot of background noise, that can be huge. That can really lower speech recognition accuracy.
+Yeah, this is a problem I've come across myself. I have used. So you know, I mentioned earlier that my the smart house I designed, you know, didn't do anything. Earlier on in my research, I had it designed so that that's all it did was it would do things for you, like turn on and off the lights or the radio. And the way to do that would be to tell it to do what you wanted it to do.
+
+[02:25:12] Art Bell:  
+Right.
+
+[02:25:12] Daniel H. Wilson:  
+And that meant a speech recognition system on a wireless microphone. And when I was training it, you have to train it. So you have to talk to it, so it learns your voice.
+
+[02:25:21] Art Bell:  
+Right.
+
+[02:25:21] Daniel H. Wilson:  
+And I had at the time I had an Australian girlfriend, and it could not. There was no way that it could be trained so that it would recognize me and her because it's so speaker-dependent, and because the difference between male voices and female voices is huge, the difference between accents is huge. If you have a poor phone line, or if you have a lot of background noise, that can be huge. That can really lower speech recognition accuracy.
 
 [02:25:45] Art Bell:  
 You bet.

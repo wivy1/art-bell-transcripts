@@ -655,7 +655,7 @@ I rest my case.
 All right. Here's one for you again. Look, if you had the Russian pictures you talk about, and they clearly show large structures, why in the world would you not have shown them right away to catch the attention right away of the press?
 
 [00:58:26] Ken Johnston:  
-Can I go in on that one?
+Can I jump in on that one?
 
 [00:58:27] Art Bell:  
 Yeah, you may. Sure.
@@ -1341,10 +1341,16 @@ So, but there's more to what Richard C. Hoagland's saying also, and I don't thin
 Well, I don't know what that means. You struggle along. You try to get something out, and then you get accused of being a stooge. I don't think he's a stooge. Now I know exactly what it is you're saying. You just didn't want to say it all the way. I've had lots of messages from Christian organizations, suggesting that investigating the possibility of mankind having been here for this period of time is an evil thing. And there's lots of faxes going about the Christian community saying, with respect to programs like The Mysterious Origins of Man, the investigative path of Richard C. Hoagland and others, scared to death of it. Look, I I'm more than anybody understand the paradigms that are being threatened here. I think Richard does not grasp because he is not involved in as deeply as I am, looking at and listening to a cross section of the American public. So I understand the paradigms that are challenged, the careers, and the basic forces of nature that are being tampered with politically and religiously. I understand it. Richard doesn't. GMX is a magnetic water conditioner that absolutely works. That's all I can tell you. It works and it works very well indeed. Thank you. It's a remarkable, remarkable product. It conditions water by not allowing minerals to stick to pipes, to stick on your car as a white spot after you've washed it, or your glassware, or your water heater, where it'll cost you a couple, three hundred dollars a year just to heat water. So there's GMX. It'll cure all that, and as a secondary benefit, it will let the minerals get through, so that when you drink a glass of water, you get to drink the minerals because you need minerals. We all do. I'm telling you, it works. It's been in my home now years, and so I know. I ought to know. But no doubt you're either in or from Missouri. So we've got a 90-day money-back guarantee for you. Use it for 90 days. If it doesn't work, you return and get your money back. It's all there is to it. Pretty good deal, huh? Call 1-800-4060-GMX. That's 1-800-4060-GMX. Somebody on video and saying, "Is that your left hand?" No, it's my right hand. The same one that was ruined by having its thumb turned backwards. Now is in the middle of being infected with mad cat disease, we'll be right back.
 
 [02:05:05] Art Bell:  
-Want to give you my website address again. The news conference materials apparently there now. The photographs to come, we hope, in the next 24 hours. If you have a computer or a friend with a computer, it is `www.artbell.com`. It's easy, right? `www.artbell.com`. If you can go to a web crawler, just enter Art Bell, A R T B E L L, and it will lead you in the right direction. West of the Rockies, you're on the air. Hello,
+Want to give you my website address again. The news conference materials apparently there now. The photographs to come, we hope, in the next 24 hours. If you have a computer or a friend with a computer, it is `www.artbell.com`. It's easy, right? `www.artbell.com`. If you can go to a web crawler, just enter Art Bell, A R T B E L L, and it will lead you in the right direction. West of the Rockies, you're on the air. Hello.
 
-[02:05:36] Caller 5 (Frank):  
-Art. Yes. Yeah, this is Frank over here in New Mexico, a truck driver.
+[02:05:38] Caller 5 (Frank):  
+Art?
+
+[02:05:39] Art Bell:  
+Yes.
+
+[02:05:39] Caller 5 (Frank):  
+Yeah, this is Frank over here in New Mexico, a truck driver.
 
 [02:05:41] Art Bell:  
 Hi, Frank.
@@ -1535,10 +1541,10 @@ Oh, thank you.
 Control.
 
 [02:13:47] Art Bell:  
-Okay. I'll put one on now. And then this, and I don't mean this to scare anybody, but, “Hi, Art. On CNN this a.m., they were assuring us here in the U.S. that we were not at risk for the mad cow disease because the U.S. quit importing beef from England back in 1989. Now, the article you just read stated it was first discovered in England in ’87. Considering the eight to ten-year gestation period, conclusion: our butts are grass.” Suzanne in San Antonio. Well, Suzanne, I don't know about our butts being grass, but I do know that I have learned, over a period of time, the hard way, not necessarily to believe everything I hear. And that means, from the scientists and the medical people, who one day will tell you something is good for you, the next day they will tell you it's no good for you. The following day they will say, "Well, we're not sure." With regard to AIDS, you recall they suggested the blood supply was safe when it damn well wasn't. And on and on and on. So I only believe about half of what I hear, and maybe not that much. West of the Rockies, you're on the air. Good morning.
+Okay. I'll put one on now. And then this, and I don't mean this to scare anybody, but, “Hi, Art. On CNN this a.m., they were assuring us here in the U.S. that we were not at risk for the mad cow disease because the U.S. quit importing beef from England back in 1989. Now, the article you just read stated it was first discovered in England in ’87. Considering the eight to ten-year gestation period, conclusion: our butts are grass.” Suzanne in San Antonio. Well, Suzanne, I don't know about our butts being grass, but I do know that I have learned, over a period of time, the hard way, not necessarily to believe everything I hear. And that means, from the scientists and the medical people, who one day will tell you something is good for you, the next day they will tell you it's no good for you. The following day they will say, "Well, we're not sure." With regard to AIDS, you recall they suggested the blood supply was safe when it damn well wasn't. And on and on and on. So I only believe about half of what I hear, and maybe not that much. West of the Rockies, you're on the air. Good morning. Hello?
 
-[02:15:15] Caller 8:  
-Hello. Hi, Art. Sorry, took a long time to radio off.
+[02:15:16] Caller 8:  
+Hi, Art. Sorry it took so long to turn the radio off.
 
 [02:15:18] Art Bell:  
 All right.

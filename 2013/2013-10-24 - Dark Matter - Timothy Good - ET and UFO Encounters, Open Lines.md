@@ -446,7 +446,7 @@ Well, I guess I'm wondering if they have knowledge of something they should be l
 I don't know. I can't help you with that.
 
 [01:02:43] Art Bell:  
-All right. Well, I don't know is a fine answer if you really don't know. Timothy Good is my guest, and I guess we're talking about alien contact. Just as Timothy Good with some amazing stuff, absolutely amazing. Here he is once again, Timothy. You're back on the air again, and there are many doubters out there with regard to what you're saying. You can imagine.
+All right. Well, I don't know is a fine answer if you really don't know. Timothy Good is my guest, and I guess we're talking about alien contact, eh? This is Timothy Good with some amazing stuff, absolutely amazing. Here he is once again, Timothy. You're back on the air again, and there are many doubters out there with regard to what you're saying. You can imagine.
 
 [01:03:10] Timothy Good:  
 Good.
@@ -1057,7 +1057,7 @@ He is, but those races aren't created in his image. For example, the angels. If 
 You do.
 
 [02:00:39] Caller 9 (Derek):  
-I kind of do. And in that line of thinking, I think they have emotions. I think they because they're teleported. That's not
+I kind of do. And in that line of thinking, I don't think that they have emotions. I think they because they're teleported. That's not
 
 [02:00:49] Art Bell:  
 That's not consistent with the Bible, sir. I'm sorry. That's you're going way off track there. Either God is everywhere, and everybody's God, or not. And angels equal aliens, or aliens equal angels. I don't think so. I mean, your whole premise began with I believe every word in the Bible. So that just doesn't work. I'm gonna try Skype again, Brendan. You're on the air on Skype. Hello,
@@ -1783,7 +1783,7 @@ Hey, how's it going, Art?
 It's going pretty well, actually.
 
 [02:34:26] Caller 21 (Gary):  
-I have a kind of similar story to the Iron Hand,
+I have a kind of similar story to the Iron Hand that I kind of want to tell.
 
 [02:34:31] Art Bell:  
 Okay, okay.

@@ -623,10 +623,10 @@ A program announcement.
 The Pax TV special, the Mars special.
 
 [00:36:57] Art Bell:  
-Oh yes, that's going to re-air.
+Oh yes, that's going to re-air, isn't it?
 
 [00:36:59] Richard C. Hoagland:  
-Re-broadcast on Pax Network on satellite and cable.
+It's being rebroadcast on Pax Network on satellite and cable.
 
 [00:37:03] Art Bell:  
 Yes.
@@ -2212,7 +2212,13 @@ You know, it does make you wonder what hell really is like, doesn't it? It's a k
 Well, I would suggest that you all follow the trail. Go to my website. Go to program tonight's guest info, and under the name Richard C. Hoagland and Peter Gersten, see website. NASA alleges new image, images on the face on Mars. Read the letter that went out from this front group that they formed, called FACETS. The first one, 3/16. FACETS demand letter to NASA's Dan Goldin, and then the incredible answer. NASA responds to FACETS demand letter, and in there you will find. You will find a statement from NASA that in fact they had complied with the demands or request, depending on how you put it, of FACETS. I guess demand is the word they use, and had imaged the, a face in question, with even more, and everything wanted is up on the web as of the 19th of April of 2001, and then you'll see FACETS' response to the NASA letter, and then if you want to go looking for yourself, you're certainly welcome to. But the face of it, excuse the pun, on the face of it, it seems as though NASA is saying we got a full-on shot of the face on Mars, and it's all up there for you. We have done as you have asked, and the part of the letter that gets me is that they seem to suggest directly in the letter that it was done as a result of the letter and following the letter. So, what's going on here? West of the Rockies, you're on the air. Hello.
 
 [02:55:18] Caller 11 (Kim):  
-Hello. Hi. Hi. Is this Art?
+Hello.
+
+[02:55:19] Art Bell:  
+Hi.
+
+[02:55:19] Caller 11 (Kim):  
+Hi. Is this Art?
 
 [02:55:20] Art Bell:  
 Yes.

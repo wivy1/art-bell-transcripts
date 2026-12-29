@@ -1220,10 +1220,10 @@ Sure.
 I found the place. It was totally uninhabited. No windows, no doors. Just a little shack.
 
 [01:34:18] Art Bell:  
-Yes. And what do you think happened to you?
+Yes. And what do you think happened to you? I mean-
 
-[01:34:21] Caller 20 (Tom):  
-I mean, I honestly don't know. I honestly feel that something kept me from being harmed.
+[01:34:22] Caller 20 (Tom):  
+I honestly don't know. I honestly feel that something kept me from being harmed.
 
 [01:34:32] Art Bell:  
 Something wanted to warn you.
@@ -1886,7 +1886,13 @@ Thank you very much.
 Take care. And I just I know that a lot of you sitting out there listening to all this this morning have got to be going through some changes because I sure am. These aren't nuts. These people are literate, obviously well educated, articulate, young, old, middle aged. That last caller was just another example. How can you ignore it? Good morning on our first-time caller line. You're on the air.
 
 [02:21:55] Caller 32 (John):  
-Hello, Art. Hi. Hi, this is John calling from Fairbanks, Alaska.
+Hello, Art.
+
+[02:21:56] Art Bell:  
+Hi.
+
+[02:21:57] Caller 32 (John):  
+Hi, this is John calling from Fairbanks, Alaska.
 
 [02:21:58] Art Bell:  
 Hi, John. All the way from Fairbanks.
@@ -2059,7 +2065,13 @@ Oh yes.
 And friend and I had just were moving into an apartment, and the apartment had one bedroom, and there was two of us. So we had them put in a wood partition in the middle. And one night we had come home kind of late, and we had getting ready to go to sleep, and he was in his bed, I was in my bed, and we heard these noises, these strange noises, like somebody was throwing BBs on like a refrigerator, you know, a metallic sound.
 
 [02:28:58] Art Bell:  
-Sure. And I can imagine BBs on a fridge.
+Sure.
+
+[02:28:59] Caller 34:  
+And, um-
+
+[02:29:00] Art Bell:  
+I can imagine BBs on a fridge.
 
 [02:29:02] Caller 34:  
 Anyway, I was I said you know cut it out, and he kept telling me to cut it out. You know, we were blaming each other.

@@ -1780,10 +1780,28 @@ Yeah, yeah, yeah. I am too. West of the Rockies. You're on the air with John Hut
 Yes. Good morning, gentlemen. Good morning, Doctor Hutchison. I'm really intrigued as you were saying with this, and the couple questions that I have. I hope I didn't see the first part of the show or hear the first part of the show.
 
 [01:24:30] Art Bell:  
-Well, I don't think it's Doctor. He's an honorary - honorary. Somebody
+Well, I don't think it's Doctor. He's a-
 
-[01:24:36] John Hutchison:  
-Just sent me an AAAS thing, and then it got sort of in a website there, and some lady printed all. Oh, that's where I saw it on the website. Yeah, yeah. I like my coloring book and blocks. So, be quite a the official doctor. Well,
+[01:24:32] John Hutchison:  
+No.
+
+[01:24:32] Art Bell:  
+Unless you-
+
+[01:24:33] John Hutchison:  
+Honorary.
+
+[01:24:34] Art Bell:  
+Unless-
+
+[01:24:34] Caller 4:  
+Honorary.
+
+[01:24:35] Art Bell:  
+There you go.
+
+[01:24:35] John Hutchison:  
+Somebody just sent me an AAAS thing, and then it got sort of in a website there, and some lady printed all. Oh, that's where I saw it on the website. Yeah, yeah. I like my coloring book and blocks. So, be quite a the official doctor. Well,
 
 [01:24:53] Caller 4:  
 You should be. But the couple questions that I had were the videos and the pictures are extraordinary. And I was just wondering, has anyone, like I said, I missed the first part of the show. Has any professional videographers gotten you know like pictures of I guess better video? And the pictures are great. But also, do you have any plans on reproducing? Has anybody attempted to give you funding or something like that to reproduce this equipment?

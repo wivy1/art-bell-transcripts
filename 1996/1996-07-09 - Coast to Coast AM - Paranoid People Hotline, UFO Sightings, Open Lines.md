@@ -1348,13 +1348,25 @@ I don't know if I'm paranoid. If I were really a paranoid, I wouldn't be able to
 Well, now you're getting close. I mean, are they out to get you personally, or just sort of generally?
 
 [01:12:20] Caller 19 (Bill):  
-Collectively. Collectively. See, we have this huge debt up here. Right.
+Collectively. Collectively.
+
+[01:12:21] Art Bell:  
+Collectively?
+
+[01:12:21] Caller 19 (Bill):  
+See, we have this huge debt up here. Right.
 
 [01:12:23] Art Bell:  
 No.
 
 [01:12:23] Caller 19 (Bill):  
-We got this huge interest, and what they're going to try to do is get everybody to basically work for the government. In other words, take all all our vitality and increase taxes here and freeze everything. Precious, precious, precious bodily fluids. Yeah, and especially they want to make us helpless.
+We got this huge interest, and what they're going to try to do is get everybody to basically work for the government. In other words, take all all our vitality and increase taxes here and freeze everything.
+
+[01:12:34] Art Bell:  
+Our precious, precious, precious, precious bodily fluids.
+
+[01:12:38] Caller 19 (Bill):  
+Yeah, and especially they want to make us helpless.
 
 [01:12:41] Art Bell:  
 Helpless.
@@ -2543,10 +2555,34 @@ Certainly. Post Office Box four seven five five.
 Four seven five five.
 
 [01:52:47] Art Bell:  
-Pahrump. P a h r u m p. R u m p. Okay. Didn't laugh. That's a good sign. Nevada zip code eight nine zero four one dash four seven five five. Now, as I say, I watched for a long time, but you know, it was all bureaucratic. Yeah, and then I finally got tired. You know, I sleep during the day. I do that. Right. Do this show, and I finally fell asleep and missed the good part.
+Pahrump. P a h r u m p.
 
-[01:53:14] Caller 32 (Chris):  
-Well, the presidential debates were very entertaining, and I think Rick Tompkins probably saved the party from another fairly embarrassing split. So.
+[01:52:51] Caller 32 (Chris):  
+R u m p. Okay.
+
+[01:52:53] Art Bell:  
+Didn't laugh. That's a good sign. Nevada zip code eight nine zero four one dash four seven five five. Now, as I say, I watched for a long time, but you know, it was all bureaucratic.
+
+[01:53:05] Caller 32 (Chris):  
+Preliminary.
+
+[01:53:06] Art Bell:  
+Yeah.
+
+[01:53:07] Caller 32 (Chris):  
+Yeah.
+
+[01:53:07] Art Bell:  
+And then I finally got tired. You know, I sleep during the day. I do that.
+
+[01:53:10] Caller 32 (Chris):  
+Right.
+
+[01:53:11] Art Bell:  
+Do this show, and I finally fell asleep and missed the good part.
+
+[01:53:13] Caller 32 (Chris):  
+Mm-hmm. Well, the presidential debates were very entertaining, and I think Rick Tompkins probably saved the party from another fairly embarrassing split. So.
 
 [01:53:24] Art Bell:  
 Well, I would love to see it. So, really, if you do have a copy, I'd be thankful.

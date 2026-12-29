@@ -191,7 +191,7 @@ I think probably times a hundred. Then the next thing that happened on the overh
 Well, Frances, in honor of you, one night I made up a great big aluminum foil hat, and then removed it from my head and spoke into it. And I said, "Mr. Mayor, please listen to your city council." And I spoke into the aluminum foil. I don't know that it had any specific effect.
 
 [00:31:07] Frances Barwood:  
-I think we can hear you. He's pretty dense.
+I don't think he can hear you. He's pretty dense.
 
 [00:31:15] Frances Barwood:  
 But I think you know that's one of the things. And my topic for tonight was the intimidation factor. And if I could say anything, I think this is it. Every elected official that has stuck their neck out and asked something or probed into something, you know what has happened to them. And I've been under a lot of attack. And I have to tell you that I'm the youngest of five kids, and I grew up asking questions because I was told if you ask a question, you cannot get in trouble. However, I've asked a lot of questions and I've gotten in a lot of trouble. But that's okay because if you don't seek the truth, you're never going to find it. And if you're afraid to ask a question, you might as well just close yourself in a closet and stay there because the most important thing to do is to probe. And that's why I admire you and I admire Richard is because you're not afraid to probe into anything. And hopefully someday we'll get an answer from the city of Phoenix.

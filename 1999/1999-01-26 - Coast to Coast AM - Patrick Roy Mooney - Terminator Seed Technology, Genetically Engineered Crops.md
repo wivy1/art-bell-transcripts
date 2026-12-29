@@ -918,10 +918,16 @@ Pat Mooney, and they can click. I hope you can stand. I hope you've got a lot of
 Fair bit. We've had in the last few months, we've had about 4,000 letters go to Dan Glickman, and we know that they're responding to it. Beyond that, the Terminator is actually pending as a patent in about 87 countries around the world.
 
 [01:22:04] Art Bell:  
-Oh, really? Oh, great.
+Oh, really?
+
+[01:22:04] Patrick Roy Mooney:  
+Those governments-
+
+[01:22:04] Art Bell:  
+Oh, great.
 
 [01:22:05] Patrick Roy Mooney:  
-Right, it's going everywhere. Those governments can actually reject the Terminator by simply refusing to accept the patent. There is a clause in patent laws around the world that's called ordre public or public morality. On the grounds of public morality, a government has the right to simply say no to a certain patent. For example, recently the UK government in London rejected landmine patents because they were they decided to support the landmine treaty, they rejected the patents for that as a matter of public morality.
+Yeah, right, it's going everywhere. Those governments can actually reject the Terminator by simply refusing to accept the patent. There is a clause in patent laws around the world that's called ordre public or public morality. On the grounds of public morality, a government has the right to simply say no to a certain patent. For example, recently the UK government in London rejected landmine patents because they were they decided to support the landmine treaty, they rejected the patents for that as a matter of public morality.
 
 [01:22:35] Art Bell:  
 In other words, somebody wanted to patent a landmine, a new type of landmine, or something that would more efficiently blow a leg off, whatever.
@@ -2476,9 +2482,21 @@ Right. Do you know the story about Julia Butterfly or any of the situations that
 Yeah, I've been seeing some of the stories about all of this. Yes.
 
 [02:58:33] Caller 27 (Matt):  
-I'm just wondering if you would possibly considering having an interview with one of these people.
+I'm just wondering if you would
+
+[02:58:35] Art Bell:  
+Are you-
+
+[02:58:35] Caller 27 (Matt):  
+possibly considering having an interview with one of these people
 
 [02:58:39] Art Bell:  
+I would in-
+
+[02:58:39] Caller 27 (Matt):  
+on your show?
+
+[02:58:40] Art Bell:  
 I would. Yes, I would interview a person in a tree.
 
 [02:58:42] Caller 27 (Matt):  

@@ -986,7 +986,7 @@ Giant power poles toppling over on apartment buildings. They had to evacuate apa
 Oh my gosh.
 
 [00:49:53] Caller 16 (Bill):  
-Because of the bouncing.
+Because of the bouncing power lines.
 
 [00:49:56] Art Bell:  
 Approximately about what time did it come through, sir?
@@ -998,7 +998,13 @@ This is about two o'clock
 This afternoon.
 
 [00:50:00] Caller 16 (Bill):  
-Right. Wow. It lasted. It did last for about an hour.
+Right.
+
+[00:50:00] Art Bell:  
+Wow.
+
+[00:50:01] Caller 16 (Bill):  
+It lasted. It did last about an hour.
 
 [00:50:03] Art Bell:  
 Then it oh for an oh well an hour.
@@ -2918,10 +2924,10 @@ Yes, sir.
 Quick experience, and on top of that, I got a question for him. I don't know if you remember that one hurricane that came up the Gulf of Mexico like four or five years ago, and the eye of it passed over Yuma, Arizona.
 
 [03:46:19] Art Bell:  
-I do remember that. Yes. Okay,
+I do remember that. Yes.
 
 [03:46:20] Caller 25 (Kevin):  
-I was on Route 93 up near Nothing, Arizona, and that eye passed right over me when I was driving on it. I tell you what, that was some type of experience there. But my question is that I've noticed within the past five or six years that the western part of Phoenix has been getting hit with a lot more tornadoes. Why is that?
+Okay, I was on the road of 93 up near Nothing, Arizona, and that eye passed right over me when I was driving on it. I tell you what, that was some type of experience there. But my question is that I've noticed within the past five or six years that the western part of Phoenix has been getting hit with a lot more tornadoes. Why is that?
 
 [03:46:45] Warren Faidley:  
 There's actually a good reason for that.

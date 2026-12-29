@@ -854,7 +854,13 @@ And did you say there was nothing there?
 There was nothing there. It was blank, like the thing was a complete drone. But beyond it, I saw this unbelievably horrendous, cruel reptilian-type energy, which I don't know whether the Grays are drones for the reptilians, or the reptilians are just shape-shifting to make you scared or whatever. But it was spooky. But there's one more behind the reptilians. After that, you know, and that's another group of beings altogether. So there's a whole hierarchy of them in there somewhere.
 
 [01:23:45] Art Bell:  
-I've heard this from so many people. Well, the Grays, and that they're a sort of robotic in nature, a sort of a maybe part machine, part biological, and then there's, as you point out, the reptilians, and then what comes after the reptilians?
+I've heard this from so many people.
+
+[01:23:48] Stuart Wilde:  
+Well, I've seen that.
+
+[01:23:48] Art Bell:  
+The Grays, and that they're a sort of robotic in nature, a sort of a maybe part machine, part biological, and then there's, as you point out, the reptilians, and then what comes after the reptilians?
 
 [01:24:03] Stuart Wilde:  
 Well, the ones that I've seen, I just call watchers, and some of them have unbelievably beautiful faces, and they've got these really amazing eyes. And coming out of the eyes is this sort of beam of light that looks very much what we would understand as laser. And they, for somehow some way, can project information or energy down this beam. So what they're doing and why they're watching, I cannot. I don't know yet. But it's all part of this transdimensional take that we were talking about before when you mentioned.

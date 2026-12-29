@@ -202,8 +202,11 @@ And so that's what they're telling you now?
 [00:15:39] Terence McKenna:  
 That's what they're telling me now. Yeah.
 
+[00:15:43] Terence McKenna:  
+And-
+
 [00:15:43] Art Bell:  
-And you know, I don't believe that actually. I actually don't believe it. Now, I do believe in mainstream medicine's ability to probably- I mean, the gamma knife. Obviously, with the choice you had, there's no choice there. I'd go for that myself. I'd have done that. I made the same choice, and then we all know then there's some left of the tumor, which you don't need much. All you need is one malignant cell left, and it regrows. It's- you said it was one of the most or the most aggressive
+You know, I don't believe that actually. I actually don't believe it. Now, I do believe in mainstream medicine's ability to probably- I mean, the gamma knife. Obviously, with the choice you had, there's no choice there. I'd go for that myself. I'd have done that. I made the same choice, and then we all know then there's some left of the tumor, which you don't need much. All you need is one malignant cell left, and it regrows. It's- you said it was one of the most or the most aggressive
 
 [00:16:14] Terence McKenna:  
 Known to science.
@@ -2323,7 +2326,7 @@ That's- we were just talking about that actually.
 Yeah. It's the- how should I put it? The changeability which is the factor of the future. I think Yoda said it best, as a matter of fact, when he said "Always in motion is the future." These are possibilities that were you know handed down to seers and visionaries.
 
 [03:11:30] Art Bell:  
-Right. Yes.
+That's right. Yes.
 
 [03:11:31] Caller 12 (Torin):  
 And I think that with all of the millennial hysteria, Y2K, everything coming out, I still say we can all you know bind together and change this much as we're doing with Terence McKenna.

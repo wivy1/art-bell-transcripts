@@ -1787,7 +1787,7 @@ That's right.
 So they are in denial.
 
 [02:46:51] Jaime Shandera:  
-And in an elitist format in their thinking.
+And in an elitist - I'll get it out, I'm sure - elitist format in their thinking.
 
 [02:46:59] Caller 6 (Ek):  
 That's what I was thinking, Colonel Haynes. They'll put him on, let him say what he says. But someone like Cooper, who's a hero, they won't even touch

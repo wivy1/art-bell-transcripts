@@ -802,7 +802,7 @@ Yes.
 And you go out of business, you go bankrupt.
 
 [01:10:01] Art Bell:  
-What happens?
+What happens to the heads?
 
 [01:10:02] Tess Gerritsen:  
 You're not going to keep those things frozen into eternity. You're just going to let them defrost.
@@ -1270,7 +1270,13 @@ And how quickly?
 It, you know, it does vary. It can happen within days. It may take longer because some of these people are being put on respirators, so they're lingering a while. But you know, we're talking about hospitals being overwhelmed in the U.S. We don't have enough ventilators to keep everybody alive. So death could come very quickly if you don't have ventilatory support. You don't have enough doctors and nurses on the front lines. I think that the medical personnel they're going to probably have access immediately to things like Tamiflu.
 
 [01:39:34] Art Bell:  
-All right. Here's another one for you. This is so frightening. The prospect of this is so frightening that if we became aware that a certain province in China had, or the Chinese government became aware that a certain province in China had indeed all the worst fears had come true. It had mutated. It was spreading from human to human, and it was 70% fatal. It was killing everything it came in contact with, and fast. And this is all very conceivably possible. Do you think the Chinese government, or whatever government would be in question here, would consider the possibility of sanitizing the entire area where it's occurring with something like a nuclear weapon?
+All right.
+
+[01:39:35] Tess Gerritsen:  
+They will be protected.
+
+[01:39:36] Art Bell:  
+Here's another one for you. This is so frightening. The prospect of this is so frightening that if we became aware that a certain province in China had, or the Chinese government became aware that a certain province in China had indeed all the worst fears had come true. It had mutated. It was spreading from human to human, and it was 70% fatal. It was killing everything it came in contact with, and fast. And this is all very conceivably possible. Do you think the Chinese government, or whatever government would be in question here, would consider the possibility of sanitizing the entire area where it's occurring with something like a nuclear weapon?
 
 [01:40:30] Tess Gerritsen:  
 No, no, never.
@@ -1642,7 +1648,13 @@ And there becomes a test for it, which inevitably there would, because once we'v
 That's a good question. What does society do with it? You know, do you punish somebody before they've done anything wrong? Do you change? You know, take away their civil liberties?
 
 [01:59:16] Art Bell:  
-Even if you're sure they're going to do evil, even if, but even if you, if - what if we become sure?
+Even if you're sure they're going to do evil, even if -
+
+[01:59:19] Tess Gerritsen:  
+Well, you're not sure.
+
+[01:59:20] Art Bell:  
+But even if you, if - what if we become sure?
 
 [01:59:25] Tess Gerritsen:  
 You don't know until they actually do it. What you know, all you would know is that they have the genetic tendency towards violence. Now that can be controlled by other means. You can make sure that they are perfectly, they're completely supervised. That they are told what their the consequences are. These people that we're talking about are we're not talking about stupid people. We're not talking about mentally ill people. We're talking about people who have the capacity to control themselves when they need to. And that that was what I was talking about. That man who came in and enjoyed my serial killer book, he had the desire. He probably had the fantasies, but he was well behaved enough to know that if he did something like that, there would be a consequence. And that is where society comes in. That's why we need our police force. It's why we need, you know, to be orderly. We need to have social controls on people because there is a certain sub segment of human being who enjoys hunting other human beings.

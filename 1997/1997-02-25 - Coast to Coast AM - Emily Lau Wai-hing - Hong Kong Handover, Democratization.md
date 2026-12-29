@@ -902,7 +902,13 @@ Yeah, sure.
 Okay. This gentleman that you interviewed the other night in North Carolina about having open hearings about UFOs coming on the planet Earth.
 
 [01:52:33] Art Bell:  
-Oh, Doctor Steven Greer of CSETI, yes.
+Oh, Doctor, Doctor Steven Greer of-
+
+[01:52:35] Caller 9 (Steve):  
+Right.
+
+[01:52:36] Art Bell:  
+Of CSETI, yes.
 
 [01:52:37] Caller 9 (Steve):  
 Right now, I listened to the interview, and to the best of my knowledge, you didn't ask him why the people that you're working with are y'all going to ask for the people in the government who kept this covered up. Y'all going to ask for a special prosecutor to investigate and prosecute if anybody in the government?

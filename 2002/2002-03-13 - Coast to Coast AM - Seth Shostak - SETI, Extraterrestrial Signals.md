@@ -456,7 +456,19 @@ All right. I appreciate the call.
 My pleasure.
 
 [00:40:26] Art Bell:  
-All right. I don't think I'd be first in line for the you know the surgery, but I really don't think that'd be a problem. As I say, there are people volunteering on a nightly basis to leap into Mel's hole, so why not fly? Well, west of the Rockies, you're on the air. Hello. Hello. Yes, turn your radio off, please. Yes, that's good. All right, thank you. Where are you?
+All right. I don't think I'd be first in line for the you know the surgery, but I really don't think that'd be a problem. As I say, there are people volunteering on a nightly basis to leap into Mel's hole, so why not fly? Well, west of the Rockies, you're on the air. Hello. Hello.
+
+[00:40:42] Caller 8 (Steve):  
+Art!
+
+[00:40:42] Art Bell:  
+Yes, turn your radio off, please.
+
+[00:40:44] Caller 8 (Steve):  
+Yes, sir, it is.
+
+[00:40:44] Art Bell:  
+That's good. All right, thank you. Where are you?
 
 [00:40:47] Caller 8 (Steve):  
 My name is Steve, and I'm in Fairbanks, Alaska.
@@ -564,10 +576,16 @@ Well, I guess it's late enough in the evening that I can tell you. In fact, it w
 Right?
 
 [00:51:49] Seth Shostak:  
-Right. And it had a small micro switch on it, a small little toggle switch. It had a cord that came out of it and a neon bulb. And you would plug this thing into the wall, flip the switch, and the bulb would light. And that's it. That's that's it. That's all it did. However, as I said, it was conceived in the time when there was a popular song called "Mellow Yellow," in which Donovan.
+Right. And it had a small micro switch on it, a small little toggle switch. It had a cord that came out of it and a neon bulb. And you would plug this thing into the wall, flip the switch, and the bulb would light. And that's it. That's that's it. That's all it did. However, as I said, it was conceived in the time when there was a popular song called "Mellow Yellow," in which Donovan sang about-
 
 [00:52:12] Art Bell:  
-Oh, I remember that. Yeah. Yeah. Okay. So, in other words, the bulb was inside the banana, so it radiated light.
+Oh, I remember that.
+
+[00:52:13] Seth Shostak:  
+Yeah.
+
+[00:52:14] Art Bell:  
+Yeah. Okay. So, in other words, the bulb was inside the banana, so it radiated light.
 
 [00:52:19] Seth Shostak:  
 Well, actually, the bulb was on the outside of the banana. No, it would have been really cool if it was inside and the banana was somewhat opaque, and that that would have introduced manufacturing details. I had to build this in my bedroom.
@@ -908,8 +926,11 @@ I told him you'd say that.
 [01:20:44] Seth Shostak:  
 Yes. Well, I suspect that's not a surprise.
 
+[01:20:46] Art Bell:  
+Uh-huh.
+
 [01:20:47] Seth Shostak:  
-Huh. And indeed, I get lots of emails, in fact, from folks who say, "Well, look, you're barking up the wrong tree." Now, that's always possible. It would be hubris of the first water to say that. Well, our method of trying to find out if there is any intelligence out there is the only reasonable way to do it. We think it is the most reasonable way, but that's our approach. It involves worldwide. I think SETI involves a few dozen scientists, maybe not even that many. It's a very, very small project.
+And indeed, I get lots of emails, in fact, from folks who say, "Well, look, you're barking up the wrong tree." Now, that's always possible. It would be hubris of the first water to say that. Well, our method of trying to find out if there is any intelligence out there is the only reasonable way to do it. We think it is the most reasonable way, but that's our approach. It involves worldwide. I think SETI involves a few dozen scientists, maybe not even that many. It's a very, very small project.
 
 [01:21:16] Art Bell:  
 Well, that in itself is a very good question. Why are there not more of you?

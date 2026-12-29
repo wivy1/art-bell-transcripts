@@ -482,7 +482,13 @@ Right.
 Sometimes it's hey, there's something in me.
 
 [01:03:55] Butch Witkowski:  
-Oh yeah, implants, and then there's multiple abductions where you know a person's abducted many, many times over their lifetime, and you know very little is done to them-an examination here or there, or they say they're brought back to kind of like report on how they've been doing, and you know almost like Old Home Week. But I just don't think that they're as malevolent or benevolent, rather, as people think they are. Normally, I used to think if I ever ran into one or bumped into one during investigation, I want to walk up, shake his hand, invite him in for a beer. Not anymore. I tell people, you know, if you see something and it looks like it's going to land or it's coming close or whatever, run. Just run.
+Oh yeah, implants, and then there's multiple abductions where you know a person's abducted many, many times over their lifetime, and you know very little is done to them-an examination here or there, or they say they're brought back to kind of like report on how they've been doing, and you know almost like Old Home Week. But I just don't think that they're as malevolent or benevolent, rather, as people think they are.
+
+[01:04:28] Art Bell:  
+Nor do I.
+
+[01:04:28] Butch Witkowski:  
+I used to think if I ever ran into one or bumped into one during investigation, I want to walk up, shake his hand, invite him in for a beer. Not anymore. I tell people, you know, if you see something and it looks like it's going to land or it's coming close or whatever, run. Just run.
 
 [01:04:45] Art Bell:  
 Yeah, Butch. In fact, when you think about it, if you're investigating these things, and I assume from time to time when you're able on scene, there is a stronger possibility for you than there would be for the average person of you know having to come to grips with some sort of close encounter. Have you thought about that?
@@ -912,7 +918,19 @@ Okay,
 I've never heard anything like that.
 
 [01:56:36] Art Bell:  
-Nor have I. But this is the kind of thing you get when you open lines and you listen to people. You just get these stories that are just astounding, and frankly, you know the lady sounded completely lucid, as did the gentleman before her. I think very lucid. But I mean, if you call 911 or something, and you tell a story like this, you know the people in the white coats are going to show up.
+Nor have I. But this is the kind of thing you get when you open lines and you listen to people. You just get these stories that are just astounding, and frankly, you know the lady sounded completely lucid, as did the gentleman before her.
+
+[01:56:53] Butch Witkowski:  
+Right. I think they were both-
+
+[01:56:53] Art Bell:  
+Very lucid. But I mean, if you call 911 or something,
+
+[01:56:57] Butch Witkowski:  
+Uh-oh.
+
+[01:56:57] Art Bell:  
+And you tell a story like this, you know the people in the white coats are going to show up.
 
 [01:57:01] Butch Witkowski:  
 Yeah, they'd hang up on you for sure.

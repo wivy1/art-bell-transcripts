@@ -227,10 +227,16 @@ Well, I'm all right. It's going to be a full moon very shortly, and I'm doing a 
 Ah, perfect. Yeah. Well, in fact, you might remember me from last year when I told you the story about Clarity.
 
 [00:17:42] Art Bell:  
-Oh, of course I remember the Clarity story. Yes. Yes, sir.
+Oh, of course I remember the Clarity story. Yes.
 
-[00:17:45] Caller 5 (Dean):  
-One thing I'd like to ask you, sir, is the situation last night. I come home about five thirty. I turn on my television, and I am given what everybody else in this nation was given was a clear and present danger is upon us. But yet we can't be clear about said danger. Yeah, me to me that in a sense right there, it'd be almost like coming up to a person and saying, "I think somebody's going to kill you," and I know that.
+[00:17:44] Caller 5 (Dean):  
+Yes, sir. One thing I'd like to ask you, sir, is the situation last night. I come home about five thirty. I turn on my television, and I am given what everybody else in this nation was given was a clear and present danger is upon us. But yet we can't be clear about said danger.
+
+[00:18:01] Art Bell:  
+Yeah.
+
+[00:18:01] Caller 5 (Dean):  
+To me, to me that in a sense right there, it'd be almost like coming up to a person and saying, "I think somebody's going to kill you," and I know that.
 
 [00:18:08] Art Bell:  
 But all right, here's the deal: the government claims that they're telling us all they know. They say we know it's not much, and we're issuing this general warning that we think it's something soon within the week. But we don't know what. We don't have any specifics. Question for you: Do you believe them, sir?
@@ -1226,7 +1232,7 @@ Did Alan send that to you?
 No.
 
 [01:14:44] Kathleen Keating:  
-I sent it to him. Yes.
+I sent it to him. Yes. It said-
 
 [01:14:47] Art Bell:  
 He probably decided not to forward it for perhaps even good reasons. Anyway, proceed.
@@ -2747,7 +2753,13 @@ So, I don't know. We've got to put the pieces together, and we've got to get a g
 Okay. East of the Rockies, you're on the air with Kathleen Keating. Hello.
 
 [02:17:11] Caller 32 (Simpson):  
-Hi there, Art. Hello. All right. My name's Simpson. I'm listening to WJBO in Baton Rouge, Louisiana.
+Hi there, Art.
+
+[02:17:12] Art Bell:  
+Hello.
+
+[02:17:13] Caller 32 (Simpson):  
+All right. My name's Simpson. I'm listening to WJBO in Baton Rouge, Louisiana.
 
 [02:17:18] Art Bell:  
 Yes, sir.
@@ -2831,7 +2843,13 @@ The only word I type in is Taliban.
 Yeah, look into the Bible code, sir. It's really fascinating. We'll do more shows on the Bible code. We've had debates on it here on the air. Now I have no way of confirming this, except by asking my audience. John in Dixon, Illinois says Fox News bulletin: new information from the government that we have not seen such a threat since the Cuban Missile Crisis. Now, I have no idea if this is a real report or whether John made it up, but if it's true, then anybody who saw Seventeen Days knows how close we came to a nuclear end with the Cuban Missile Crisis. So if this report is real, then it's real serious, real serious indeed. More serious than we even know, and that's usually the case. West of the Rockies, you're on the air with Kathleen Keating.
 
 [02:19:41] Caller 33:  
-Yes. Good morning. Hi, Kathleen. Hi. Yes, I believe the stage is being set here. I just heard that they were issuing the smart cards, and this just brings me back to what I've been told and brought up in believing. And it just was. I was wondering if you had any reference to the receiving the mark of the beast and how that was playing into how the stage was being set as far as them issuing that to the military and then,
+Yes. Good morning. Hi, Kathleen.
+
+[02:19:43] Kathleen Keating:  
+Hi.
+
+[02:19:44] Caller 33:  
+Yes, I believe the stage is being set here. I just heard that they were issuing the smart cards, and this just brings me back to what I've been told and brought up in believing. And it just was. I was wondering if you had any reference to the receiving the mark of the beast and how that was playing into how the stage was being set as far as them issuing that to the military and then,
 
 [02:20:16] Kathleen Keating:  
 Well, that's not really the mark yet. It's a precursor. The actual mark will come about because well, we will need it to buy food and to have jobs. That will be an actual chip placed in our hands or the top of our forehead.

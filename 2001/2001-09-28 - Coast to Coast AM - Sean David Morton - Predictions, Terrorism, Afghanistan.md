@@ -56,7 +56,13 @@ Hello.
 Hello.
 
 [00:08:59] Caller 2 (Maggie):  
-Hello, Art. Hello, this is Maggie from Norwalk, Ohio.
+Hello, Art?
+
+[00:09:00] Art Bell:  
+Yes.
+
+[00:09:00] Caller 2 (Maggie):  
+This is Maggie from Norwalk, Ohio.
 
 [00:09:02] Art Bell:  
 Yes, Maggie.
@@ -1800,7 +1806,19 @@ And I have some advice. I consider I'm very sensitive, and I get waves of emotio
 You gotta, you know, that is the hardest thing. When I go out and I teach seminars to people, one of the things that I notice is that so many people that are coming up and developing their psychic powers and their psychic abilities, we really have no way in our culture to actually sublimate those. I mean, in any other culture, you'd be able to go somewhere and actually learn how to use and how to focus your own psychic power and your own psychic abilities. And there are very few conduits for that here. Some people turn to drugs and alcohol to actually numb their own psychic powers and abilities because they can't stand getting the input from other people. Is that the way you feel?
 
 [02:30:07] Art Bell:  
-Apparently it is. Yes. Yeah. Okay. But yes, an overwhelming, truly overwhelming, just a blast of emotions coming out him.
+Apparently it is. Yes.
+
+[02:30:08] Sean David Morton:  
+Yeah.
+
+[02:30:08] Art Bell:  
+He's gone.
+
+[02:30:09] Sean David Morton:  
+Okay.
+
+[02:30:09] Art Bell:  
+But yes, an overwhelming, truly overwhelming, just a blast of emotions coming out him.
 
 [02:30:16] Sean David Morton:  
 The idea is that the Buddhist idea is utter compassion but detachment. That you allow these things to move through your body and process them. One of the most valuable meditations is like a violet fire meditation where you actually process and transmute this energy into a golden light that is then processed to everyone else in the world. We only got like two minutes left, don't we?

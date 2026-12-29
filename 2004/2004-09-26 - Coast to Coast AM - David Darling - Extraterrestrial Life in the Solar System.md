@@ -1108,7 +1108,7 @@ You know anything of the nature of the signal that had been received at all. Why
 Well, any of these signals. The reason they're interesting is that they're kind of like narrowband signals.
 
 [01:03:57] Art Bell:  
-Right. Right.
+Right. Okay.
 
 [01:03:58] David Darling:  
 You know,
@@ -1306,7 +1306,13 @@ Are going to know that they're going to know we're here or there is advanced lif
 All right. Well, if you've imagined all of this, then have you imagined there would be the equivalent of a non-intervention kind of policy?
 
 [01:19:05] David Darling:  
-Sure. Yes. I think that's most likely. I think that if you know, I would really say that's almost certain in the case where you know extraterrestrials do intervene or do are present watching, they will not want to you know affect it in any way. Just as we do on Earth, you know, if you're doing an anthropological study on a native tribe or something, you don't want to.
+Sure.
+
+[01:19:06] Art Bell:  
+Yes?
+
+[01:19:07] David Darling:  
+I think that's most likely. I think that if you know, I would really say that's almost certain in the case where you know extraterrestrials do intervene or do are present watching, they will not want to you know affect it in any way. Just as we do on Earth, you know, if you're doing an anthropological study on a native tribe or something, you don't want to.
 
 [01:19:28] Art Bell:  
 Don't disturb the natives.

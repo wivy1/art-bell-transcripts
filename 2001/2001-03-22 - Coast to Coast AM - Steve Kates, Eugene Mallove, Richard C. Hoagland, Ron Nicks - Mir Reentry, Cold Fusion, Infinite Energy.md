@@ -1400,7 +1400,13 @@ Good thought.
 And you get his people to seriously tackle this issue as a long-term campaign to build his case for why he should be president in the next election cycle, which you know that's where his eye is focused. McCain is a straight shooter. He has been a man of his word, and we got remarkable results out of a system that was politically insulated totally.
 
 [02:16:12] Eugene Mallove:  
-Well, let us see. Look, we have 60,000 images, and they are stunning. One of them, the one, Clarke, that you referred to earlier, that I looked at when Arthur C. Clarke emailed me the coordinates of that frame. I think you know what we're talking about. It's 82 degrees south latitude. What are we talking about?
+Well, let us see. Look, we have 60,000 images, and they are stunning. One of them, the one, Clarke, that you referred to earlier, that I looked at when Arthur C. Clarke emailed me the coordinates of that frame. I think you know what we're talking about. It's 82 degrees south latitude.
+
+[02:16:28] Art Bell:  
+What are we talking about?
+
+[02:16:29] Eugene Mallove:  
+It's those large-
 
 [02:16:30] Richard C. Hoagland:  
 Arthur's so-called bushes. They look like-

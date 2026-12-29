@@ -299,7 +299,13 @@ Well, I agree with that, and I think that we're going to have to make and take t
 May I ask you this, Stephen? If our government, let's just say, had knowledge that a group or a person was about to detonate a really dirty bomb in one of our major cities-New York, Chicago, Washington, whatever, L.A., whatever-if they had information of that specific kind and they thought they couldn't stop whoever was about to do it, do you think they would give a specific warning to evacuate a city?
 
 [00:25:39] Stephen Quayle:  
-No, I don't think so. Because I think, first of all, they would if they knew that they had a time reference to it. In other words, aren't they knew that they had eight hours or something? Yes. Let's say they got specific intelligence that a device was in New York City and the device was going to go off in eight hours.
+No, I don't think so. Because I think, first of all, they would if they knew that they had a time reference to it. In other words, Art, they knew that they had eight hours or something?
+
+[00:25:48] Art Bell:  
+Yes.
+
+[00:25:48] Stephen Quayle:  
+Let's say they got specific intelligence that a device was in New York City and the device was going to go off in eight hours.
 
 [00:25:55] Art Bell:  
 In place, yeah.
@@ -365,13 +371,13 @@ No Such Thing as Doomsday is probably he. He has a great statement. Some people 
 Well, what's reasonable preparation? I suppose from your point of view, iodine and gas masks and that sort of thing.
 
 [00:29:27] Stephen Quayle:  
-You know, potassium iodide. Look, listen to this.
+Well, you know, potassium iodide. Look, listen to this.
 
 [00:29:29] Art Bell:  
-That's stupid.
+Potassium iodide, yeah.
 
 [00:29:30] Stephen Quayle:  
-I think Washington gave out two potassium iodate tablets to the people that were concerned. You know, the standard dose for an adult is one tablet per day. Excuse me, two tablets per day. Child, one tablet per day. And the deal is, is that any absolute? You know, it's going to be absolutely incredible that if there is a major, you know, attack or incident at a nuclear power plant, people are going to need that stuff. So what does it hurt?
+This is stupid. I think Washington gave out two potassium iodate tablets to the people that were concerned. You know, the standard dose for an adult is one tablet per day. Excuse me, two tablets per day. Child, one tablet per day. And the deal is, is that any absolute? You know, it's going to be absolutely incredible that if there is a major, you know, attack or incident at a nuclear power plant, people are going to need that stuff. So what does it hurt?
 
 [00:29:57] Art Bell:  
 Well, I wanted to ask you, potassium iodide in standard doses, what? How much protection does that afford you?
@@ -890,7 +896,7 @@ Right.
 And I said I can't do that. I said this is just totally because in my head I'm thinking about Father Sullivan. You know, you mess with the devil, you're going to get the devil. I can remember his phrases.
 
 [01:22:56] Art Bell:  
-Yeah, of course. Yeah.
+Yeah, sure, of course. Yeah, of course, I recall.
 
 [01:23:01] Gordon-Michael Scallion:  
 Yeah.

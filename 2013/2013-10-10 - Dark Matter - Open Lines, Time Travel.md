@@ -154,16 +154,22 @@ Yeah, I'm with you. So it wouldn't bother you, right?
 No.
 
 [00:19:05] Art Bell:  
-Now, if we discovered life and we met them and we got into a dialogue with them, and we found out that they were the ones who had seeded life here on Earth, in other words, they are our parents. Right. Would that bother you?
+Now, if we discovered life and we met them and we got into a dialogue with them, and we found out that they were the ones who had seeded life here on Earth, in other words, they are our parents.
+
+[00:19:23] Caller 3 (Dojo):  
+Right.
+
+[00:19:23] Art Bell:  
+Would that bother you?
 
 [00:19:25] Caller 3 (Dojo):  
-Yeah, that would. That would be unbelievable.
+Yeah, that would. That would shatter my belief.
 
-[00:19:28] Art Bell:  
-There you go.
+[00:19:27] Art Bell:  
+Yeah, see? There you go. There you go.
 
 [00:19:30] Caller 3 (Dojo):  
-I appreciate it, man. I've been a big fan of your show for a very long time, so.
+Well, I appreciate it, man. I've been a big fan of your show for a very long time, so.
 
 [00:19:35] Art Bell:  
 Thank you very much for the call and take care. Yes, I think that's the way it would go for the majority of people. Aliens? Well, okay. If they come down holding the Bible, and saying we too believe in God, okay, aliens, no problem. If they come down and say, "Look, you were seeded here just like we were by the Type Three civilization, three stars to the right," then there'd be trouble. Big, big trouble. Hello there, Dark Matter, and you are on the air.
@@ -256,13 +262,13 @@ Okay, can you do that?
 I'll do that. I got a question for you before I go. Whatever happened to the show you did with this mysterious Victor who claimed to have snuck a tape out of Area 51. Did anything ever come of that? Did you ever figure out who that guy was, or was it all a setup? Do you remember that show?
 
 [00:24:53] Art Bell:  
-It absolutely was not a setup. Nothing I do on this program is a setup. Everybody thinks I don't know. JC is a setup. They think that was a setup. Nothing I ever do is a setup. Ever. Ever. Ever. I would never do that.
+It absolutely was not a setup. Nothing I do on this program is a setup. Everybody thinks I don't know. JC is a setup. They think that was a setup. Nothing I ever do is a setup. Ever. Ever. Ever. I would never do that. Ever.
 
 [00:25:08] Caller 5 (Ryan):  
-I'm not saying you did. I'm questioning if.
+I'm not saying you did. I'm questioning if-
 
 [00:25:11] Art Bell:  
-I know. No. I absolutely no. Look. It was what it was. I never found out anything further. A lot of people also believed that it was Whitley Strieber that was doing the talking. Wasn't guaranteed. Beyond that, I don't know.
+I know. No, I abso- No, look. It was what it was. I never found out anything further. A lot of people also believed that it was Whitley Strieber that was doing the talking. Wasn't guaranteed. Beyond that, I don't know.
 
 [00:25:27] Caller 5 (Ryan):  
 You never heard from him since then.
@@ -1955,7 +1961,13 @@ Okay, I'll do that.
 I would really look forward to it. What's it like to travel into the past, into a time like the Civil War?
 
 [02:17:38] Caller 38 (Spirit Walker):  
-Well, first off, when you do this, you're automatically just sent there, just like that, bam. And what it was like for me to see the Civil War, I was up in the air, just above, watching the battle, and I had two, one general on one side of me, and another general on the other side of me, and they were just watching, and what it was-it was really awful. The battle was terrible. Most people are. Every since I've seen that and witnessed and heard everybody screaming for their mother and father,
+Well, first off, when you do this, you're automatically just sent there, just like that, bam. And what it was like for me to see the Civil War, I was up in the air, just above, watching the battle, and I had two, one general on one side of me, and another general on the other side of me, and they were just watching, and what it was-it was really awful. The battle was terrible.
+
+[02:18:05] Art Bell:  
+Most battles are.
+
+[02:18:05] Caller 38 (Spirit Walker):  
+So ever since, ever since I've seen that and witnessed and heard everybody screaming for their mother and father,
 
 [02:18:13] Art Bell:  
 Yes,

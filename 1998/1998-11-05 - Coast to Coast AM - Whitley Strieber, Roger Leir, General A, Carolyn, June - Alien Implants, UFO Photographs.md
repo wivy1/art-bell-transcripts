@@ -130,7 +130,7 @@ I'm in Regina, Saskatchewan.
 Saskatchewan, yes, sir.
 
 [00:27:26] Caller 3:  
-Yes. I have three things this morning for you.
+Yes. I have three things this morning for you. First-
 
 [00:27:28] Art Bell:  
 Well, if you do, you're going to have to yell because you're not loud. Talk right into that phone.
@@ -142,7 +142,7 @@ Okay.
 That's good.
 
 [00:27:33] Caller 3:  
-I'd like to welcome you back, and I hope everything can work out the best way it possibly can.
+First, I'd like to welcome you back, and I hope everything can work out the best way it possibly can.
 
 [00:27:37] Art Bell:  
 Thank you. Please congratulate me for the soon-to-be-given Snuffed Candle Award.

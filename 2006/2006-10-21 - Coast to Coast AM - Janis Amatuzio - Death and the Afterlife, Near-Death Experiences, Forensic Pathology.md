@@ -234,10 +234,16 @@ This does more than that; it'll make you invisible. If you were invisible, sir, 
 I'd probably just stay home and behave myself. But I want to ask you this one question, Art. You live in the Philippines now, and I know they have some huge, honking mama spiders over there. And I wonder if you could relate for me in the audience what so far is the biggest and most radical spider you've ever seen?
 
 [00:24:05] Art Bell:  
-Boy, is this going to be disappointing! I have not seen one spider since I've been here. Not one spider. That's not to say that they don't have big, honking spiders here, but I've not seen a one. So sorry about that. First-time caller line, you're on the air. Hello.
+Boy, is this going to be disappointing! I have not seen one spider since I've been here. Not one spider. That's not to say that they don't have big, honking spiders here, but I've not seen a one. So sorry about that. First-time caller line, you're on the air.
+
+[00:24:21] Caller 6 (Mike):  
+Hello.
+
+[00:24:22] Art Bell:  
+Hello.
 
 [00:24:24] Caller 6 (Mike):  
-Hello. Yeah, you talking to Mike out of West Palm?
+Yeah, you talking to Mike out of West Palm?
 
 [00:24:27] Art Bell:  
 That would be you.
@@ -1168,7 +1174,7 @@ I hope so too.
 Okay. You see, what we're dealing with here are people who, for example, have had suicides in their family, and you know, there's a religious aspect that says if you commit suicide, you will not see the ones that you love.
 
 [02:11:21] Janis Amatuzio:  
-Yes. Oh, I see. I understand. You know, even in old England, you know, suicide was against the law, and that was where the word coroner came from, because the coroner, the investigator of the crown, would come out and investigate the death. And I think if he felt it was a suicide, he would confiscate all the property, sometimes even the wife, which wasn't a good thing.
+Yeah. Oh, I see. I understand. You know, even in old England, you know, suicide was against the law, and that was where the word coroner came from, because the coroner, the investigator of the crown, would come out and investigate the death. And I think if he felt it was a suicide, he would confiscate all the property, sometimes even the wife, which wasn't a good thing.
 
 [02:11:47] Art Bell:  
 Gosh. First-time caller line. You're on the air with Dr. Amatuzio. Hi.

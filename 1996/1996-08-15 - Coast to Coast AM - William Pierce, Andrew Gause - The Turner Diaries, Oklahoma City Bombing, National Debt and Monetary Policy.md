@@ -1190,7 +1190,7 @@ That's right. It's not having physical possession of the item, but rather having
 Wouldn't it be just as easy for the people in Orange County to pack a whole bunch of money into a suitcase and send it up to Las Vegas?
 
 [01:50:56] Andrew Gause:  
-That's about right. You would have probably gotten the same if you found a better professional gambler, he might have been more savvy than the treasurer there, who I understand was playing well beyond his depth.
+That's about right. You would have probably gotten the same odds, and if you found a better professional gambler, he might have been more savvy than the treasurer there, who I understand was playing well beyond his depth.
 
 [01:51:09] Art Bell:  
 Pretty low, Andrew. True, I'm sure true. And so, boy, how did we get into this derivatives business anyway? It seems like a fairly recent invention of somebody's.

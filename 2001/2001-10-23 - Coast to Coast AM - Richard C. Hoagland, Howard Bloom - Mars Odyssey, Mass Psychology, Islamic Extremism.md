@@ -1291,7 +1291,13 @@ Why is that, Art?
 Because of bloodlust.
 
 [01:51:38] Howard Bloom:  
-Ah, yes, bloodlust. You know, my books are. I'm going to be honest. Not only talk about bloodlust and Taliban and Osama bin Laden, and the history of Islam and what leads up to all of this crisis, but they talk a good deal about bloodlust.
+Ah, yes, bloodlust. You know, my books are-
+
+[01:51:43] Art Bell:  
+I'm going to be honest with you.
+
+[01:51:43] Howard Bloom:  
+My books not only talk about bloodlust and Taliban and Osama bin Laden, and the history of Islam and what leads up to all of this crisis, but they talk a good deal about bloodlust.
 
 [01:51:52] Art Bell:  
 Yeah, I'm just I'm trying to be blunt with you. I feel it. There's bloodlust. I want this guy dead as a doornail.

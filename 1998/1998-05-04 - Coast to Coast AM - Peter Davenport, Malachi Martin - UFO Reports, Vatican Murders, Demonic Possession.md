@@ -470,10 +470,10 @@ Well, you said that, but you said that he went to a voodoo, and I'm not really c
 Well, he went to Haiti. Haiti had a papal trip to Haiti, and during that trip, he met officially with the head of the I think it's 15,000 voodoo priests that live in Haiti, and sat down with him. We have the photograph, but I have it here in my files. And one of the things he said was, with typical John Paul II ecumenism, "Look, we are interested in your doctrine, and we think you should be interested in our Catholic doctrine."
 
 [00:40:52] Art Bell:  
-Wow.
+Um, how?
 
 [00:40:54] Malachi Martin:  
-I know. It leaves you. It leaves you speechless.
+I know. I know. It leaves you. It leaves you speechless.
 
 [00:40:57] Art Bell:  
 That's right.
@@ -1142,7 +1142,7 @@ Well, rain, rain. We're all. By the way, we're 79% water, and the rest is love. 
 Well, I'm not going to call to talk about Bible or beliefs. I know where you stand on that, and I've accepted Christ in my heart. And I know when I die, I know where I'm going. So what I wanted to ask you, sir, was: Have you ever considered that UFOs might be the mythology of the 20th century? Sees how each civilization, when it's reached pinnacle before it fell, it always had created its belief system around its technology. And since our God is our technology, wouldn't it be, you know, just sane to assume that we would create gods and its messengers and the image of technology?
 
 [01:31:10] Malachi Martin:  
-Yes, yes. Yes, I have thought of it as that, but in that I put the Star Trek series, you know, and a lot of the science fiction, that it is the created mythology based on our technological advances. Yes, as a mythology, but jeepers creepers, pardon my language, Art. What a poor mythology compared to Greek and Roman and Indian mythology, you know, the richness of that mythology, the lessons for human beings, even in the myths of the Greek gods and legends. There are such lessons about human moral behaviour and human behaviour as such, but in Star Trek or in such productions, sort of a dry dust mythology that has none of the old moralizing, and I love the word moralizing, and I love moralizing tales. It has none of that, and therefore I haven't got much attraction to. But I agree with you; it is a mythology created by our technology.
+Yes, yes. Yes, I have thought of it as that, but in that I put the Star Trek series, you know, and a lot of the science fiction, that it is the created mythology based on our technological advances. Yes, as a mythology, but jeepers creepers, pardon my language, Art. What a poor mythology compared to Greek and Roman and Indian mythology, you know, the richness of that mythology, the lessons for human beings, even in the myths of the Greek gods and legends. There are such lessons about human moral behaviour and human behaviour as such, but in Star Trek or in such productions, it's sort of a dry dust mythology that has none of the old moralizing, and I love the word moralizing, and I love moralizing tales. It has none of that, and therefore I haven't got much attraction to. But I agree with you; it is a mythology created by our technology.
 
 [01:32:17] Art Bell:  
 All right, we don't have a lot of time. First-time caller line, you're on the air with Father Malachi Martin. Hello.

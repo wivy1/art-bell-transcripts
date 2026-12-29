@@ -80,10 +80,16 @@ Yeah,
 And that suggests to me possibly a possible interpretation of that is that it suddenly accelerated so fast that it just appeared to the human visual system to disappear from sight when in fact it was streaking to the north. And one of the things I started probing with the second call was just how accurate these people's times were. Were their clocks accurate? Is it an electronic watch they have or what? And we've been able, I think, to get the times, even on a preliminary basis, the times down to within a minute or so, and that is what makes me feel very comfortable in saying that the object covered not less than 200 miles in not more than five minutes. That's 40 miles a second. Excuse me, 40 miles a minute, and it may have been five times faster than that.
 
 [00:12:19] Art Bell:  
-All right. Let me sample my East of the Rockies line and see what we've got here. East of the Rockies, you're on the air with Art Bell and Peter Davenport. Where are you calling from, please? Hello.
+All right. Let me sample my East of the Rockies line and see what we've got here. East of the Rockies, you're on the air with Art Bell and Peter Davenport. Where are you calling from, please?
 
 [00:12:30] Caller 1:  
-Hello. Yes, I'm calling from about 30 miles north of Houston.
+Hello.
+
+[00:12:30] Art Bell:  
+Hello.
+
+[00:12:31] Caller 1:  
+Yes, I'm calling from about 30 miles north of Houston.
 
 [00:12:33] Art Bell:  
 North of Houston. All right. If you have your radio on, turn it off, please.
@@ -814,7 +820,13 @@ New station came in loud and clear last night.
 Oh yes. All right. Thank you. 660 on the dial in Window Rock, and I guess he was just excited to be on the air to get through. That is our station, right in the middle of the, actually in the capital of the Navajo Nation, KTNN, Window Rock, Arizona. East of the Rockies, you're on the air. Hi. Hello there. Going once, twice, go on. West of the Rockies, you're on the air. Good morning.
 
 [00:54:59] Caller 14 (Cindy):  
-Hi, Art. This is Cindy in Anchorage. Hello. Yeah, we had a pretty good shaker today.
+Hi, Art. This is Cindy in Anchorage.
+
+[00:55:01] Art Bell:  
+Hello.
+
+[00:55:02] Caller 14 (Cindy):  
+Yeah, we had a pretty good shaker today.
 
 [00:55:05] Art Bell:  
 How long ago, Cindy?
@@ -1426,10 +1438,10 @@ Oh, I know. But they were shooting water bowling balls.
 What water bowling balls? All right. Water bowling balls from water spouts in the desert. Tony, get some rest. First-time caller line. You're on the air. Hello. Hello. Hello.
 
 [01:17:08] Caller 26 (Ron):  
-Howdy. Howdy.
+Howdy.
 
-[01:17:10] Art Bell:  
-Turn your radio off.
+[01:17:09] Art Bell:  
+Howdy. Turn your radio off.
 
 [01:17:11] Caller 26 (Ron):  
 Oh, it's satellite.
@@ -1666,7 +1678,13 @@ All right, I'm beginning to feel a little more normal now. I tell you, I don't k
 Hey, by the way, tomorrow night for the first couple of hours, a child of Philadelphia, Linda Moulton Howe, is going to be here, and she's been doing a lot of research on things environmental that we talk about here. And you're not going to want to miss that. She'll be here at the beginning of the program tomorrow night. Linda Moulton Howe, east of the Rockies, you're on the air. Hello.
 
 [01:34:50] Caller 30:  
-Hello, Art. Hi. Hi. I wanted to call and just give your listeners some background on ionospheric propagation and this HAARP device.
+Hello, Art.
+
+[01:34:51] Art Bell:  
+Hi.
+
+[01:34:52] Caller 30:  
+Hi. Yeah, I wanted to call and just give your listeners some background on ionospheric propagation and this HAARP device.
 
 [01:35:03] Art Bell:  
 All right, where are you?
@@ -3351,7 +3369,13 @@ You got it. Thank you very much for your call. Even up there in Canada, I think 
 West of the Rockies, you're on the air. Hi.
 
 [02:41:36] Caller 52 (Damon):  
-Hello. Hello. Hi, this is Damon from San Diego.
+Hello.
+
+[02:41:37] Art Bell:  
+Hello.
+
+[02:41:38] Caller 52 (Damon):  
+Hi, this is Damon from San Diego.
 
 [02:41:40] Art Bell:  
 Yes, sir.
@@ -3861,7 +3885,13 @@ Austin.
 Austin. All right. Turn your radio off, please.
 
 [02:58:46] Caller 61:  
-Hello. Hello. Hi. I'm calling from Austin. KJFK in Austin, 98.9.
+Hello.
+
+[02:58:47] Art Bell:  
+Hello.
+
+[02:58:48] Caller 61:  
+Hi. I'm calling from Austin. KJFK in Austin, 98.9.
 
 [02:58:54] Art Bell:  
 Yes, sir.
@@ -4734,7 +4764,13 @@ And I know that he went into a very long retreat. And if I can ever get him on a
 Oh, because we really, we all really liked him here.
 
 [03:27:39] Art Bell:  
-Well, he's something else. Sure.
+Well, he's something else.
+
+[03:27:40] Caller 72:  
+I'm sure everybody else did too.
+
+[03:27:41] Art Bell:  
+Sure.
 
 [03:27:42] Caller 72:  
 Okay, well, that's all I want to say.

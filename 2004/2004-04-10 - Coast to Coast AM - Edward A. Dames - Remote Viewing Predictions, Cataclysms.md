@@ -611,9 +611,9 @@ So how do you do that with remote viewing? I mean, normally you sit at a desk an
 There are a number of different ways that we could talk. For instance, I could use if I used you as a target, which I would never do for ethical reasons. I would be Art Bell, and then I would qualify that with deep mind, and then I would qualify that with a time qualifier, present time. And I would go into your deep mind, present time, and then I could use any variations on that theme. Each one of those remote viewing sessions would take at least an hour, so I could look at what's uppermost in your mind at this moment. Really, I could look at things that are.
 
 [01:00:58] Art Bell:  
-Okay, here's what I'm trying to understand, Ed. How would a thought, which would you'd be looking for an intent on my part? How would that manifest itself? I mean, normally you're as I say you're drawing an object, or a bridge, or you know that's the typical remote viewing stuff when you want to prove remote viewing works. But when you're in somebody's head, that's a whole.
+Okay, here's what I'm trying to understand, Ed. How would a thought, which would you'd be looking for an intent on my part? How would that manifest itself? I mean, normally you're as I say you're drawing an object, or a bridge, or you know that's the typical remote viewing stuff when you want to prove remote viewing works. But when you're in somebody's head, that's a whole different-
 
-[01:01:23] Edward A. Dames:  
+[01:01:24] Edward A. Dames:  
 No, actually, it's all the same. It's all information. Let's say that you hated someone, and that's uppermost in your mind. You've told no one this. Yes. So what I would find when I would remote view you in this hypothetical situation, would be after I gain access to you, which would take about 20 minutes. Standard protocols we teach this in the workshops. Then I would start sketching perhaps a rifle and crosshairs and a scope, looking at a person. That would be a sketch. I would describe the person, the rifle, and things like that. And then I would turn my attention to this tangential figure, this person, let's say, and find out who that is. And then I could go back into your head, allegorically speaking, and find out why you hated this person, those kinds of things, and put the whole picture together.
 
 [01:02:14] Art Bell:  

@@ -737,13 +737,19 @@ Well, there have been times, actually, where I have laid down on the floor and w
 And then you get bored.
 
 [01:12:52] Art Bell:  
-You do. You get bored. That's right. I think that's why they don't. But they do march along, just in single file. It's quite remarkable.
+You do. You get bored. And then they-
+
+[01:12:53] Michio Kaku:  
+That's right. I think that's why they don't.
+
+[01:12:54] Art Bell:  
+But they do march along, just in single file. It's quite remarkable.
 
 [01:12:58] Michio Kaku:  
 So I think they probably visit us a few times, and after that they say, "Eh, you know, humans been there, done that."
 
 [01:13:04] Art Bell:  
-You think we've had visitors?
+So you, you really think- you think we've had visitors?
 
 [01:13:06] Michio Kaku:  
 It's conceivable. I mean, if somebody knocks on your door and claims to be your great, great, great, great, great, great, great granddaughter in the future, don't slam the door. It's conceivable that our own descendants, our own descendants, far in the future, may eventually harness what is called the Planck energy and you know exploit a hole in space and time and visit you. Again, this is still controversial, but there are physicists who claim that yes, we can visit our parents before we're born.
