@@ -2166,10 +2166,10 @@ Right.
 Yeah. First point is, you thought some guy. You thought you heard him say Chuck E. a while back, or Chuck something. I heard Sparky when you asked somebody who his name was if anybody was there. So Sparky over and over is all I heard, like from National Lampoon's Vacation or something. But I have a question for your guest. What about using an amplified listening device and putting that in your ear and using that separately from your recording device to see if maybe you can pick something up immediately when you ask somebody a question?
 
 [02:02:07] Art Bell:  
-Oh, absolutely. Good question.
+Uh, it's a good question, yeah.
 
-[02:02:09] Patrick Burns:  
-Yeah. Yeah, that concept is what they call real time EVP. It's not quite real time. There are recorders that have been modified, and what they do basically is they inject a it's like a delay, it's like a digital delay. You'll say something and you'll hear it a few seconds later. So you're hearing the recording, the playback in near real time. The problem is I haven't had the real time EVP recorders that I've worked with. I haven't had really good success with, and it's also very disconcerting and confusing to your brain if that makes any sense to listen to this constant delay in your voice as you're trying to talk. You know you're trying to keep up with yourself as you're talking, and it gets to be very, very confusing and it's mentally exhausting to listen to one of these devices for any length of time.
+[02:02:07] Patrick Burns:  
+Absolutely. Yeah, that concept is what they call real time EVP. It's not quite real time. There are recorders that have been modified, and what they do basically is they inject a it's like a delay, it's like a digital delay. You'll say something and you'll hear it a few seconds later. So you're hearing the recording, the playback in near real time. The problem is I haven't had the real time EVP recorders that I've worked with. I haven't had really good success with, and it's also very disconcerting and confusing to your brain if that makes any sense to listen to this constant delay in your voice as you're trying to talk. You know you're trying to keep up with yourself as you're talking, and it gets to be very, very confusing and it's mentally exhausting to listen to one of these devices for any length of time.
 
 [02:03:01] Art Bell:  
 Right.

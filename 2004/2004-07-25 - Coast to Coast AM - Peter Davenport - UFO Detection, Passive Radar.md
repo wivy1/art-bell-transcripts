@@ -1265,10 +1265,10 @@ Not much, really.
 Not much at all. It is a shoestring operation, and it's principally because passive radar is so much simpler than an active radar system. You don't have to generate a transmitted wave or signal. You just sit and listen and process what you hear over your radio. And you need an intelligence system in the sense that all of your receivers are time synchronized. That is very easily done. I am told using the GPS signal.
 
 [02:29:18] Art Bell:  
-No, all of this is doable. The question is whether it would violate national defense in to such degree that they would take action to stop it, Peter. That's something you really have to ask yourself. Yeah.
+No, all of this is doable. The question is whether it would violate national defense in to such degree that they would take action to stop it, Peter. That's something you really have to ask yourself.
 
-[02:29:35] Peter Davenport:  
-Well, if they take that action, I hope our government hasn't gotten to that stage. I really do, Art. I think all of us do. But it is a possibility, in which case we move the operation offshore.
+[02:29:34] Peter Davenport:  
+Yeah. Well, if they take that action, I hope our government hasn't gotten to that stage. I really do, Art. I think all of us do. But it is a possibility, in which case we move the operation offshore.
 
 [02:29:49] Art Bell:  
 Oh.

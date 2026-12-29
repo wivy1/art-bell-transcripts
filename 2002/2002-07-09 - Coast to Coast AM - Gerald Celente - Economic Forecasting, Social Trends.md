@@ -1414,10 +1414,10 @@ Well, is that what you think it was? Everybody going. Everybody going. Yeah.
 That that's what they were reporting. That's what the media reported. How can you report this stupid stuff?
 
 [01:41:59] Art Bell:  
-Well, it's already in the first couple of days of this week. Taking it back, anyway. Of course, God. So you know, if we know this, if you know this, then the terrorists know this. And if they do have, I don't know, one of these things, whether it be a bad germ or a bad bomb, then they hold in their hands the economic disintegration of the United States of America. Right.
+Well, it's already in the first couple of days of this week. Taking it back, anyway. Of course, God. So you know, if we know this, if you know this, then the terrorists know this. And if they do have, I don't know, one of these things, whether it be a bad germ or a bad bomb, then they hold in their hands the economic disintegration of the United States of America. Right?
 
-[01:42:33] Gerald Celente:  
-What happened on nine eleven will go down in history as probably one of the most successful military attacks of modern time.
+[01:42:30] Gerald Celente:  
+All right. What happened on nine eleven will go down in history as probably one of the most successful military attacks of modern time.
 
 [01:42:42] Art Bell:  
 No question.
@@ -2245,10 +2245,13 @@ Hey, Art.
 Yes.
 
 [02:44:24] Caller 22:  
-Yep. Hey, I got one statement, then a question for Gerard. Is it?
+Yep. Hey, I got one statement, then a question for Gerard, is it?
 
-[02:44:29] Art Bell:  
-Yes, Gerald Celente, sir.
+[02:44:30] Gerald Celente:  
+Yes, Ger-
+
+[02:44:30] Art Bell:  
+For Gerald, Gerald Celente, sir.
 
 [02:44:32] Caller 22:  
 Gerald.

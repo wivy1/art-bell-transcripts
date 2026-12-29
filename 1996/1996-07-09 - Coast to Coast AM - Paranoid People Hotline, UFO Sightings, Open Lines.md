@@ -48,6 +48,10 @@ In fact, I love what ifs. Okay. So, what is yours?
 [00:25:18] Caller 1 (Jim):  
 The other one is. I got the GMX, and I love that. I got the Sangean ATS-818, and I love that too.
 
+[00:25:26] Art Bell:  
+Mm-hmm.
+
+[00:25:27] Caller 1 (Jim):  
 But my other problem with CMI, I talked to them, and when I decided not to go with that, the guy cussed me out something fierce.
 
 [00:25:38] Art Bell:  
@@ -60,7 +64,13 @@ SMI. The guy used language, you know.
 SMI.
 
 [00:25:44] Art Bell:  
-The SMI. SMI. SMR. SMR. Is that what you mean?
+The SMI. SMI. SMR?
+
+[00:25:50] Caller 1 (Jim):  
+SMR.
+
+[00:25:51] Art Bell:  
+Is that what you mean?
 
 [00:25:52] Caller 1 (Jim):  
 Yeah.
@@ -158,10 +168,28 @@ Here's how you're going to know. Do you remember? Do you remember over in Iraq w
 Yeah.
 
 [00:28:10] Art Bell:  
-Well, the first day you see ABC pan across the White House, and you see a bunch of little grays tied to the pillars of the White House. Okay. Got to go, sir. See Art. A wild card line. You're on the air. Hello. Hi
+Well, the first day you see ABC pan across the White House, and you see a bunch of little grays tied to the pillars of the White House?
 
-[00:28:29] Caller 2 (Mark):  
-Art. Hello. This is Mark in Decatur, Alabama.
+[00:28:17] Caller 1 (Jim):  
+Okay.
+
+[00:28:18] Art Bell:  
+Got to go, sir.
+
+[00:28:19] Caller 1 (Jim):  
+See ya, Art.
+
+[00:28:25] Art Bell:  
+A wild card line. You're on the air. Hello.
+
+[00:28:28] Caller 2 (Mark):  
+Hi, Art.
+
+[00:28:29] Art Bell:  
+Hello.
+
+[00:28:30] Caller 2 (Mark):  
+This is Mark in Decatur, Alabama.
 
 [00:28:32] Art Bell:  
 Hi, Mark.
@@ -550,8 +578,11 @@ How you doing?
 [00:40:58] Caller 8 (Jeff):  
 I'm doing pretty good. I've been listening to your show for a couple weeks, and I really respect your opinions about things and stuff. And I have a question for you.
 
-[00:41:06] Caller 8 (Jeff):  
-Okay. I heard your opinion on homosexual relationships.
+[00:41:06] Art Bell:  
+Okay.
+
+[00:41:07] Caller 8 (Jeff):  
+I heard your opinion on homosexual relationships.
 
 [00:41:11] Art Bell:  
 You did. And what?
@@ -1367,8 +1398,11 @@ Thank you. Thank you.
 [01:11:32] Caller 18:  
 I'm looking forward to the Stan Friedman talk on Dreamland Sunday night.
 
-[01:11:38] Caller 18:  
-Yes. And just keep up the excellent work. You've got a fantastic show, and there are a lot of people that are more than willing that listen to your radio show that want to hear the truth. If there are a lot of people out there that don't, they don't have to listen to the truth.
+[01:11:38] Art Bell:  
+Yes.
+
+[01:11:39] Caller 18:  
+And just keep up the excellent work. You've got a fantastic show, and there are a lot of people that are more than willing that listen to your radio show that want to hear the truth. If there are a lot of people out there that don't, they don't have to listen to the truth.
 
 [01:11:53] Art Bell:  
 Well, otherwise, it's not worth doing, you know.
@@ -1776,7 +1810,10 @@ All right. Got a what if for you?
 Okay.
 
 [01:23:18] Caller 24:  
-What if, say, the government or the military knows everything about the UFOs, you know, and they're holding it from Clinton, and oh, not not telling Clinton?
+What if, say, the government or the military knows everything about the UFOs, you know, and they're holding it from Clinton, and
+
+[01:23:27] Art Bell:  
+Oh, not not telling Clinton?
 
 [01:23:29] Caller 24:  
 Right. I mean, why would they tell him? He, I mean, that way, if he, if anybody asked him, they.
@@ -3204,7 +3241,13 @@ Well, yes, of course there are. How could there not be?
 Ah well, who knows? Maybe the chupacabras grow from demon seeds or something.
 
 [02:10:05] Art Bell:  
-The demons. Ha ha ha ha ha ha! Maybe I should have you on as a guest. Ha ha ha! All right, listen, go away. I've got news. Okay. See you later. You're listening to the CBC Radio Network, and this is my theme. Life goes on.
+The demons. Ha ha ha ha ha ha! Maybe I should have you on as a guest. Ha ha ha! All right, listen, go away. I've got news.
+
+[02:10:15] Caller 37 (Ed):  
+Oh, okay.
+
+[02:10:16] Art Bell:  
+See you later. You're listening to the CBC Radio Network, and this is my theme. Life goes on.
 
 [02:11:45] Art Bell:  
 Does anybody remember Stevie Nicks dancing in the video of this thing? God, it was great. She was so cute. East of the Rockies, you're on the air.
@@ -4447,7 +4490,13 @@ Well, if the state troopers are there, they're the ones that are going to be nit
 Most cops are not even ATF. Are not that ridiculous.
 
 [02:53:04] Caller 54 (Valerie):  
-Some of the ones in Western Washington are that. That picky. Benson Kirkland.
+Some of the ones in Western Washington are that
+
+[02:53:11] Art Bell:  
+That picky?
+
+[02:53:12] Caller 54 (Valerie):  
+Benson Kirkland.
 
 [02:53:14] Art Bell:  
 Have have have you ever had your gun out cleaning it when the ATF came in?

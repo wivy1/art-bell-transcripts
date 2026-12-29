@@ -959,16 +959,28 @@ And that is what has come out of Russia very recently. Small rodents were sent o
 So, without the ability to bring them back, launching them way out of low Earth orbit, you would simply launch them, observe whether or not they, the vital signs, stayed going, not really expecting to necessarily even get them back. They just sort of keep going.
 
 [01:12:18] Marcus Allen:  
-They would just keep going. Yes,
+They would just keep going. Yes, because-
 
 [01:12:19] Art Bell:  
-Because going. Oh, that's pretty horrible.
+They keep going. Oh, that's pretty horrible.
 
 [01:12:21] Marcus Allen:  
-Getting them back alive was relatively difficult. Of course, launching really wasn't too much of a problem.
+Getting them back alive was relatively difficult.
+
+[01:12:25] Art Bell:  
+Of course.
+
+[01:12:25] Marcus Allen:  
+Launching really wasn't too much of a problem.
 
 [01:12:27] Art Bell:  
-Also expensive. I mean, you know, you'd spend a lot of money to bring them back. All right, and you've got to go and find them. Pretty terrible.
+Also expensive. I mean, you know, you'd spend a lot of money to bring them back. All right, I-
+
+[01:12:31] Marcus Allen:  
+And you've got to go and find them.
+
+[01:12:32] Art Bell:  
+Pretty terrible.
 
 [01:12:33] Marcus Allen:  
 Yeah, there was. This is one of the reasons why quite a lot of the original research really hasn't been discussed in much detail about the.
@@ -1945,13 +1957,19 @@ Okay. Now, if that was the case, if that is what had happened, you would get wha
 Well, how startled
 
 [01:55:13] Marcus Allen:  
-ALH84001.
+Called ALH84001.
 
 [01:55:15] Art Bell:  
 Yes,
 
 [01:55:16] Marcus Allen:  
-Which supposedly showed fossilized microbes that supposedly came from Mars.
+Which supposedly
+
+[01:55:16] Art Bell:  
+Mars.
+
+[01:55:17] Marcus Allen:  
+Showed fossilized microbes that supposedly came from Mars.
 
 [01:55:21] Art Bell:  
 Yes, yes, Mars.
@@ -2016,8 +2034,8 @@ And they're on the surface. You can go and hack them off with your little archae
 [01:58:07] Art Bell:  
 I suppose
 
-[01:58:08] Marcus Allen:  
-It's not really answering the point that are the rocks from the moon vastly different, and are the rocks that have been examined actually from another planetary body, i.e., the moon? It's in dispute. It's not 100%, and which is one of the reasons I say I don't think the rocks prove it, because one has to take into account one other factor: the Russians, we all know, were trying to get to the moon, and they did with unmanned craft.
+[01:58:07] Marcus Allen:  
+So it's not really answering the point that are the rocks from the moon vastly different, and are the rocks that have been examined actually from another planetary body, i.e., the moon? It's in dispute. It's not 100%, and which is one of the reasons I say I don't think the rocks prove it, because one has to take into account one other factor: the Russians, we all know, were trying to get to the moon, and they did with unmanned craft.
 
 [01:58:39] Art Bell:  
 Correct.
@@ -2103,8 +2121,8 @@ Right.
 [02:03:22] Marcus Allen:  
 The Lunar Lander was built. There was a simulator built for the Lunar Lander. The simulator built for the command and service module,
 
-[02:03:31] Art Bell:  
-As you pointed out, crash. Yes.
+[02:03:30] Art Bell:  
+Which, as you pointed out, crash. Yes.
 
 [02:03:33] Marcus Allen:  
 And there were films created so that when you were inside the Lunar Lander, the films would show what you would see when you look out of the window. And these films were created using models, and there are photographs of these models. There's nothing secret about them. There's a model of the moon itself. It's in actually in San Francisco at the moment. There were models made, very detailed models. Some of them are 50 foot high, 50 foot square, of parts of the lunar surface. These were built in order to be filmed by tracking cameras, silly cameras, as if it was a spacecraft approaching the lunar surface. So all this film was made. Nothing secret about it at all. All existed. Lots of people were working on it.

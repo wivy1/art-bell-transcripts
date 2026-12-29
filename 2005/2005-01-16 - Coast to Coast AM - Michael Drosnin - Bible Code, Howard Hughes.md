@@ -1760,10 +1760,10 @@ Now you mentioned early in the program that you were in Los Angeles.
 In fact, I believe it will happen.
 
 [02:27:08] Art Bell:  
-Oh, really?
+Oh, really? And, and-
 
-[02:27:10] Michael Drosnin:  
-And the true story of Howard Hughes will be told, and it will knock you flat.
+[02:27:11] Michael Drosnin:  
+The true story of Howard Hughes will be told, and it will knock you flat.
 
 [02:27:22] Art Bell:  
 Don't you think that it's still too soon? I mean, I know that perhaps the statutes, you know, I don't know, expired in a lot of this that we're talking about tonight. But I mean, still, it's too close for some of the kind of stuff you've told me. It seems like the powers that be would squish you like an ant.

@@ -1173,10 +1173,22 @@ Oh, Seattle.
 And the first question I want to ask is, did I feel the earthquake?
 
 [01:22:17] Art Bell:  
-Yep. You did, obviously. Where were you?
+Yep. You did, obviously.
+
+[01:22:17] Caller 4 (Josh):  
+And yeah, I did, definitely.
+
+[01:22:19] Art Bell:  
+Where were you?
 
 [01:22:19] Caller 4 (Josh):  
-I was actually walking. I live up on the hill and near White Center. Right. I was walking down the hill towards my bus stop, and I can see all of Seattle from there. And it was like kind of waving one way, and I was waving the other way. It was very like disorientating.
+I was actually walking. I live up on the hill and near White Center.
+
+[01:22:24] Art Bell:  
+Right.
+
+[01:22:25] Caller 4 (Josh):  
+I was walking down the hill towards my bus stop, and I can see all of Seattle from there. And it was like kind of waving one way, and I was waving the other way. It was very like disorientating.
 
 [01:22:33] Art Bell:  
 Yes.
@@ -1665,10 +1677,16 @@ And none of the kids would go near this armory at night because they were spooke
 Well, was the armory hit by the tornado?
 
 [01:47:05] Caller 7:  
-No, no. They just think this armory's haunted.
+No, no. They just think this armory's haunted. You know, people-
 
-[01:47:10] Art Bell:  
-You know, people. Yes, but obviously it was haunted by the children. The only time there would have been children there was, as you suggested, when they were there as a shelter. Right. So that brings up the specter of hauntings by the living, or the fact that some living person was there. This might not be a person who's yet passed away, and yet the echo of those people remains. It's kind of weird.
+[01:47:13] Art Bell:  
+Yes, but obviously it was haunted by the children. The only time there would have been children there was, as you suggested, when they were there as a shelter.
+
+[01:47:21] Caller 7:  
+Right.
+
+[01:47:22] Art Bell:  
+So that brings up the specter of hauntings by the living, or the fact that some living person was there. This might not be a person who's yet passed away, and yet the echo of those people remains. It's kind of weird.
 
 [01:47:37] Caller 7:  
 And you could plainly hear it sounds just like someone roller skating.
@@ -1788,10 +1806,28 @@ Good morning. Where are you?
 Tulsa, Oklahoma.
 
 [01:54:38] Art Bell:  
-Tulsa. Good. Glad to have you.
+Tulsa. Good.
+
+[01:54:38] Caller 9:  
+Yes.
+
+[01:54:39] Art Bell:  
+Glad to have you.
 
 [01:54:39] Caller 9:  
-Yeah, glad to be here. Hope you and your wife feel better. Thank you. My job takes me around the country, all over the country. My wife and I have lived here in Tulsa for the last year. Right. My immediate family lives in Montana. My mom, my brother and sister, nieces and nephews. Two for two weeks in November, I was in Oklahoma City. It was the day after the election. I stayed up all night watching the election returns. So the next night I was tired. So I went to bed early, about 8:30.
+Yeah, glad to- glad to be here. Hope you and your wife feel better.
+
+[01:54:42] Art Bell:  
+Thank you.
+
+[01:54:43] Caller 9:  
+My job takes me around the country, all over the country. My wife and I have lived here in Tulsa for the last year.
+
+[01:54:49] Art Bell:  
+Right.
+
+[01:54:49] Caller 9:  
+My immediate family lives in Montana. My mom, my brother and sister, nieces and nephews. Two for two weeks in November, I was in Oklahoma City. It was the day after the election. I stayed up all night watching the election returns. So the next night I was tired. So I went to bed early, about 8:30.
 
 [01:55:06] Art Bell:  
 Sure.
@@ -1953,7 +1989,13 @@ But I was angry.
 All right. Well, I appreciate the story.
 
 [02:04:26] Caller 10:  
-Okay. Thank you. Anyway, we found out later who it. It actually was a woman, the last of the family that owned the house, had died in the house.
+Okay.
+
+[02:04:26] Art Bell:  
+Thank you.
+
+[02:04:27] Caller 10:  
+But anyway, we found out later who- it, it actually was a woman, the last of the family that owned the house, had died in the house.
 
 [02:04:35] Art Bell:  
 I see. Well, I, you know, I listen. If something like this happened, I'd like to have somebody like you around. Get the hell out of here. Thank you very much. Ah, bye. East of the Rockies, you're on the air. Good morning. Hello there.

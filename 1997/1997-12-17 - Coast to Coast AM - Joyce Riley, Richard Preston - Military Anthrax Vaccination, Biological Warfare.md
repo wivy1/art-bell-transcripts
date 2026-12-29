@@ -2434,10 +2434,10 @@ You are.
 Yes.
 
 [03:21:08] Art Bell:  
-Are you a Satanist in the tradition of Harlot? Did you? Ah,
+Are you a Satanist in the tradition of Harlot? Did you under-
 
 [03:21:11] Caller 27:  
-no. People like that are very much in the minor minority. I can't really say much with about her without knowing her.
+Ah, no. People like that are very much in the minor minority. I can't really say much with about her without knowing her.
 
 [03:21:17] Art Bell:  
 Well, in other words, you're a lighter shade of Satanist.

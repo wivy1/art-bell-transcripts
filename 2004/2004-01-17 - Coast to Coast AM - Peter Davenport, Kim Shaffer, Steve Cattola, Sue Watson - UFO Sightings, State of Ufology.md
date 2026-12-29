@@ -2083,7 +2083,19 @@ Right? And so religion is a big factor in ufology, probably a big factor in the 
 Absolutely, resolution of the UFO phenomenon is going to say a great deal about religion. Perhaps there's. I feel that's the case. Yeah, it is a very big issue, and I agree. This may be the reason that government does not want us even thinking along the lines of UFOs, and I think they spend a lot to disseminate disinformation to keep our minds off of it or to stir the pot and muddle it terribly.
 
 [02:48:31] Art Bell:  
-Well, Brookings, of course, reached certain conclusions. I really don't believe, Peter, that Brookings was wrong then or is wrong now. In other words, I feel that a complete disclosure would be so upsetting to a lot of people's faith systems that there would be disruption at a level that government couldn't begin to control or tolerate.
+Well, Brookings, of course, reached certain conclusions. I really don't believe, Peter, that Brookings was wrong then or is wrong now.
+
+[02:48:42] Peter Davenport:  
+Yeah.
+
+[02:48:42] Art Bell:  
+In other words, I feel that a complete disclosure would be so upsetting to a lot of people's faith systems
+
+[02:48:52] Peter Davenport:  
+Yeah.
+
+[02:48:52] Art Bell:  
+that there would be disruption at a level that government couldn't begin to control or tolerate.
 
 [02:49:00] Peter Davenport:  
 Yeah, that is possible. But I go back to the point I made when we were last together in November. Art, good, bad, or indifferent outcome. I feel the government has a responsibility to its citizens to let them know the truth. After all, there may be somebody in that population, somebody among those citizens, who may come up with the solution to the problem, if there is -

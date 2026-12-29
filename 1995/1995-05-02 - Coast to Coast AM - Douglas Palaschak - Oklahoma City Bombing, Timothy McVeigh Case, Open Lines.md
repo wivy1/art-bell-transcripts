@@ -2548,7 +2548,10 @@ All right. All right.
 Okay.
 
 [02:27:15] Art Bell:  
-So therefore,
+So therefore-
+
+[02:27:15] Caller 43:  
+But Art, b- Art, lis- and this is my first time call-
 
 [02:27:17] Art Bell:  
 So so then, what is your opinion?

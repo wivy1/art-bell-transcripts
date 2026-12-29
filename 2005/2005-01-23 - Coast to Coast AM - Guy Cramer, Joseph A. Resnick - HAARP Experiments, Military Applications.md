@@ -517,10 +517,16 @@ Let me start by thanking you, Art, for the opportunity of this forum on behalf o
 Well said. But what I mean is, I'm surprised they're letting you do this program.
 
 [00:50:43] Joseph A. Resnick:  
-Well, Art, I'm happy to report historical information to you and information that's in the public domain, and I can only give you that which is in the public domain.
+Well, Art, I'm happy to report historical information to you and
 
-[00:50:59] Art Bell:  
-Of the totality of the information that you could discuss tonight, what percentage of it do you think is not in the public domain? If you were totally free to discuss any darn thing you wanted to be, what percentage of it is secret?
+[00:50:49] Art Bell:  
+Mm.
+
+[00:50:49] Joseph A. Resnick:  
+information that's in the public domain, and I can only give you that which is in the public domain.
+
+[00:50:55] Art Bell:  
+Mm-hmm. Of the totality of the information that you could discuss tonight, what percentage of it do you think is not in the public domain? If you were totally free to discuss any darn thing you wanted to be, what percentage of it is secret?
 
 [00:51:16] Joseph A. Resnick:  
 Of what I've seen, 99%.
@@ -1207,7 +1213,13 @@ Yes.
 Is it? In other words, remote operation?
 
 [01:26:02] Guy Cramer:  
-Not necessarily. There's in order to steer a signal, which is spoken about all through the HAARP mandate and work leading up to it, you need three arrays in order to steer it. They only talk about two, HAARP and HIPAS.
+Not necessarily. There's, in order to steer a signal,
+
+[01:26:07] Art Bell:  
+Yes.
+
+[01:26:07] Guy Cramer:  
+which is spoken about all through the HAARP mandate and work leading up to it, you need three arrays in order to steer it. They only talk about two, HAARP and HIPAS.
 
 [01:26:20] Art Bell:  
 Uh huh.
@@ -1855,7 +1867,7 @@ Could have been. I thought it was a young man. That young man should contact us 
 I would totally concur with Joe on that.
 
 [02:01:08] Art Bell:  
-Okay, what are the range of the unknowns with HAARP? In other words, what possible things could come of HAARP that might be a unexpected and be in some way detrimental to people living here on the planet?
+Okay, what are the range of the unknowns with HAARP? In other words, what possible things could come of HAARP that might be A, unexpected, and B, in some way detrimental to the people living here on the planet?
 
 [02:01:26] Joseph A. Resnick:  
 Well, I'd like to jump in here just for a second. One hopeful outcome of HAARP is to make the world happier.

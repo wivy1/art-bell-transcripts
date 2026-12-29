@@ -25,7 +25,13 @@ Thank you, Art. I heard it, and I'm not surprised by it. But I almost jumped out
 Yeah, he called it Hunter Orange.
 
 [00:26:54] Peter Davenport:  
-Hunter Orange. Right. I don't know what that object was. It sounds very strange. Of course, the first thing that would have to be done is we would have to rule out any kind of military activity or anything like that. But it does sound very unusual to see one object turn into several and then have them go back into one object. I think you described there twice, actually.
+Hunter Orange.
+
+[00:26:55] Art Bell:  
+Right.
+
+[00:26:56] Peter Davenport:  
+I don't know what that object was. It sounds very strange. Of course, the first thing that would have to be done is we would have to rule out any kind of military activity or anything like that. But it does sound very unusual to see one object turn into several and then have them go back into one object. I think you described there twice, actually.
 
 [00:27:17] Art Bell:  
 Yes, yes.
@@ -244,7 +250,13 @@ You mean like a picture of Jesus, for example, on the wall,
 Or statues, this and that, things made by men's hands.
 
 [00:35:57] Art Bell:  
-Yeah, but there are idols. See, they're okay because they're Christian idols. There are idols. It's other idols that are idol idols. No, I can't agree with. It's like the Taliban. You know, the Taliban in Afghanistan. They look at Buddha and they say, "Oh, look at that idol." Yeah, they're not God.
+Yeah, but there are idols. See, they're okay because they're Christian idols. There are idols. It's other idols that are idol idols.
+
+[00:36:06] Caller 3:  
+Well, I can't agree with it.
+
+[00:36:06] Art Bell:  
+You know, it's like, it's like, it's like the Taliban. You know, the Taliban in Afghanistan. They look at Buddha and they say, "Oh, look at that idol." Yeah, they're not God.
 
 [00:36:15] Caller 3:  
 Well, people worship these things.
@@ -721,7 +733,13 @@ That's right.
 And he agreed to stand by his story, and actually offered to investigate further. And he made some follow-up inquiries, and had the door slammed quite firmly in his face. It's the official policy of the Canadian Defence Department in Ottawa to never comment on military operations in Canada. And when I phoned the Comox Air Base, which is located quite near to where I live here on Hornby Island, I spoke with Lieutenant John Copard, who told me emphatically, "No such joint operation exists." Again, that standard military doublespeak to deny an obvious operation.
 
 [01:15:51] Art Bell:  
-Well, we obviously ran into an honest government guy. Exactly, Terry Stewart, and so I guess he said what he said. You all just heard it. As a matter of fact, rewind that sucker and let's play it one more time, Mark.
+Well, we obviously ran into an honest government guy.
+
+[01:15:55] William Thomas:  
+Exactly.
+
+[01:15:55] Art Bell:  
+in Terry Stewart, and so I guess he said what he said. You all just heard it. As a matter of fact, rewind that sucker and let's play it one more time, Mark.
 
 [01:16:04] Mark Porter:  
 Yes, sir.
@@ -1346,8 +1364,20 @@ I take it you have seen them by now, right?
 [02:28:24] Caller 10 (John):  
 Yes, sir. I see them over Jacksonville all the time. They're like you said. They're not the normal trails. They seem to be forming an X. I've always been curious. I'm like you, Will and Art. I tend to hope that the federal government wouldn't do anything intentionally to harm anyone. Although I think that with when you mention the aluminum, now I do know that they do use aluminum in the form of, I believe they call it chaff.
 
+[02:28:53] William Thomas:  
+Chaff.
+
 [02:28:53] Art Bell:  
-Chaff. Chaff. Yes, radar chaff
+Chaff.
+
+[02:28:54] William Thomas:  
+That's right, chaff.
+
+[02:28:54] Caller 10 (John):  
+Chaff.
+
+[02:28:54] Art Bell:  
+Yes, radar chaff. Mm-hmm.
 
 [02:28:56] Caller 10 (John):  
 to drop and confuse incoming missiles.
@@ -1587,16 +1617,25 @@ I would dearly love to see some photographs of those aircraft on the ground.
 Well, I've seen them when you drive to our airport. You can-they have a fence, but it doesn't completely block your view. You can see them in where they're working in them. That's what they look like.
 
 [02:43:30] Art Bell:  
-Well, if are-are you able to get close enough to get photographs
+Well, if are-are you able to get close enough to get photographs?
 
-[02:43:36] Caller 14 (John):  
-through the fence? It's possible. It's possible. And the other thing, why I thought that might be important information to y'all, because I believe I heard Will earlier say something that it seemed that they may have been concentrating the sprays more on the weekends, and since the unit here, you know, is a National Guard unit, I thought you know that might tie in.
+[02:43:36] William Thomas:  
+Through the fence.
+
+[02:43:37] Caller 14 (John):  
+It's possible. It's possible. And the other thing, why I thought that might be important information to y'all, because I believe I heard Will earlier say something that it seemed that they may have been concentrating the sprays more on the weekends, and since the unit here, you know, is a National Guard unit, I thought you know that might tie in.
 
 [02:43:59] William Thomas:  
 Yeah, white is not a military designation for standard military designation for tankers. It's camouflage or gray. So again, if there's any possibility of getting photographs of these particular aircraft, telephoto lens on a tripod through the fence, perfectly legal. That'd be very useful for this investigation.
 
 [02:44:17] Art Bell:  
-They might chase you around, but that's the worst of it. Yeah, they don't like people pointing cameras through fences at military installations, but you have every right really to do that if it's something you're able to do without you know breaking the law. West of the Rockies, you're on the air with William Thomas. Hello.
+They might chase you around, but that's the worst of it.
+
+[02:44:20] William Thomas:  
+Yeah.
+
+[02:44:20] Art Bell:  
+They, they don't like people pointing cameras through fences at military installations, but you have every right really to do that if it's something you're able to do without you know breaking the law. West of the Rockies, you're on the air with William Thomas. Hello.
 
 [02:44:35] Caller 15 (Lee):  
 Hello, it's Lee East of Seattle.

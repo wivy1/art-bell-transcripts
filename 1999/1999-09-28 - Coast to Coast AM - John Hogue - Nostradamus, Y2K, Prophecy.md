@@ -1816,7 +1816,13 @@ Not only do I believe, Art, I am the Antichrist.
 I hear you. Well, how do you? Out of curiosity, how do you know that?
 
 [02:27:56] Caller 10:  
-First off, let me give one prophecy of Nostradamus that will click with John. I'm sure. Sure. I have Aries. I was born on Thursday, April the 11th, 1940. My mother is born January the 20th, 1918. My father was born July the 18th, 1914. Those are keys for you to understand about my holy day, which is Thursday, and my Aries ram
+First off, let me give one prophecy of Nostradamus that will click with John, I'm sure.
+
+[02:28:02] Art Bell:  
+Sure.
+
+[02:28:05] Caller 10:  
+I am Aries. I was born on Thursday, April the 11th, 1940. My mother is born January the 20th, 1918. My father was born July the 18th, 1914. Those are keys for you to understand about my holy day, which is Thursday, and my Aries ram
 
 [02:28:36] Art Bell:  
 Does any of this mean anything to you, John?

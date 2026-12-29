@@ -2003,7 +2003,13 @@ So everyone can adjust their sight to the darkened, you know, to the darkened co
 With regard to water, I would take it you can turn salt water into drinkable water, or what are you?
 
 [01:49:16] Howard Weinstein:  
-Yes, yes, we have two stills on board nuclear boats.
+Yes.
+
+[01:49:17] Art Bell:  
+Yeah, uh-huh.
+
+[01:49:18] Howard Weinstein:  
+Yes, we have two stills on board nuclear boats.
 
 [01:49:20] Art Bell:  
 Two stills.
@@ -2295,6 +2301,9 @@ And my, what I was a little bit more curious about is, did you ever detect somet
 
 [02:04:45] Howard Weinstein:  
 Yes.
+
+[02:04:50] Art Bell:  
+Hmm.
 
 [02:04:50] Caller 12:  
 Can you elaborate?
@@ -3527,7 +3536,7 @@ Well, if you've got an experienced crew and a wardroom and they're willing to do
 Very good. Wildcard line, you're on the air with Howard Weinstein. Hi.
 
 [03:06:35] Caller 29:  
-Yeah. Good evening, or good morning, I guess.
+Yeah. Good evening, or good morning, I guess it is.
 
 [03:06:37] Art Bell:  
 Morning it is, definitely.

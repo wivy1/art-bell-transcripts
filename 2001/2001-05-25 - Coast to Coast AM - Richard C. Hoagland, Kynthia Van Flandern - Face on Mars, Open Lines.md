@@ -716,7 +716,19 @@ Well, we knew the photos had been taken because Ed Weiler told us in response to
 That's right. Yes.
 
 [00:58:11] Richard C. Hoagland:  
-That they had taken this data on April 8th. That it was posted on April 19th. Well, it's over a month from April 19th.
+That they had taken this data on April 8th. That it was posted on April 19th. Well-
+
+[00:58:17] Art Bell:  
+Yes.
+
+[00:58:17] Richard C. Hoagland:  
+It's the- it's like the-
+
+[00:58:18] Art Bell:  
+It was, yes.
+
+[00:58:18] Richard C. Hoagland:  
+Over a month from April 19th.
 
 [00:58:20] Art Bell:  
 Right.
