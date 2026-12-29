@@ -2672,7 +2672,19 @@ It's a good question. I'm going to get you off the hook here, sir. I can hear yo
 Okay, thank you.
 
 [02:43:16] Art Bell:  
-Uh huh. That was somebody in security, a police officer. Now, very, very. That's fascinating. I mean, the man obviously in security just told us that he was told to take calls and then just blow them off. I mean, make like you were writing down the information and blow it off. Can you believe that?
+All right. Uh huh. That was somebody in security,
+
+[02:43:18] David B. Sereda:  
+Well-
+
+[02:43:19] Art Bell:  
+A police officer. Now, very, very. That's fascinating. I mean, the man obviously in security just told us that he was told to take calls and then just blow them off. I mean, make like you were writing down the information and blow it off.
+
+[02:43:32] David B. Sereda:  
+Yeah.
+
+[02:43:32] Art Bell:  
+Can you believe that?
 
 [02:43:34] David B. Sereda:  
 Well, it's interesting because Patrick Gooster and I, with the Venice UFO, we called the FAA. In fact, we taped this in the documentary, and the FAA took us really seriously. In fact, a week later, I called them, and they still remembered. And I sent them a copy of the DVD of the full, you know, editing job and zooming in close on the Venice UFO, and they're looking at it right now. So I don't know if they're brushing it off, but they did a radar search and found nothing from Santa Monica Airport or LAX to confirm the location and time of the UFO. So that would mean it's either invisible to radar, which is not surprising, or they just don't want to tell us that they had an incident on radar.

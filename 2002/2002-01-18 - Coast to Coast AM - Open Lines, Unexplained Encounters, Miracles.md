@@ -2155,7 +2155,7 @@ Boy, I can't wait for Dean Koontz coming next week. That ought to be pretty good
 Should be good. Yes.
 
 [02:10:43] Caller 35 (Al):  
-Yeah. Okay. You take care.
+Yeah. Okay. You take care, Art.
 
 [02:10:44] Art Bell:  
 All right. Take care. All the way from Korea. I wonder if that could be done. If you could actually monitor the fast blasts as I do, some pretty strange stuff comes over there. I'll tell you. Some pretty strange stuff. That's one of those things where I'm not sure it would be good for the public to have access. It's like the U.S. government, right? But it might be fun. It is pretty wild. I mean, it's like one of those things where anything goes, and I get everything fast blasted. You just would not believe. Maybe you would.

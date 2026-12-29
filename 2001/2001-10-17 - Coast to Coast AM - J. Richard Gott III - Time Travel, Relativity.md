@@ -2217,7 +2217,28 @@ What would science's goal? Oh, that's a good question.
 Yeah, would it rely on the actually in the individual, or would it actually rely in
 
 [02:35:15] J. Richard Gott III:  
-Yeah, we're trying to- we're trying to press the- we're interested in investigating this because we're trying to push the laws of physics to their limits. Why? We- in other words- oh, he said why. Yeah, that's why: understand how the universe works. An example I would give of this is that Richard Feynman mentioned that learning the laws of physics was like- look, watching chess games and trying to figure out the rules.
+Yeah, we're trying to- we're trying to press the- we're interested in investigating this because we're trying to push the laws of physics to their limits.
+
+[02:35:25] Caller 17:  
+Why?
+
+[02:35:26] J. Richard Gott III:  
+We- in other words-
+
+[02:35:28] Art Bell:  
+Oh, he said- he said why.
+
+[02:35:28] J. Richard Gott III:  
+Quantum mechanics-
+
+[02:35:29] Art Bell:  
+He asked why.
+
+[02:35:29] Caller 17:  
+Yeah, that's what I'm getting at.
+
+[02:35:30] J. Richard Gott III:  
+To understand how the universe works. An example I would give of this is that Richard Feynman mentioned that learning the laws of physics was like- look, watching chess games and trying to figure out the rules.
 
 [02:35:44] Caller 17:  
 I'm a chess player.

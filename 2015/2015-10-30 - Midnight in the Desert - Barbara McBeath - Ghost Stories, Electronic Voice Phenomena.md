@@ -1160,10 +1160,10 @@ You lose again, coward. You lose again, coward. You lose again, coward.
 Yeah, coward. That sounded like I would say a woman's voice, yes?
 
 [01:11:06] Barbara McBeath:  
-Yes, and they had a woman's section, a woman's prison. There in that prison, they have a small section.
+Yes, and they had a woman's section, a woman's prison there in that prison. They have a small section.
 
-[01:11:14] Art Bell:  
-Oh, oh, oh, oh! I understand. Okay, that explains it, I guess. You did tend to go to a lot of, oh, I don't know, prisons, and did you go to hospitals?
+[01:11:12] Art Bell:  
+Oh, oh. Oh, oh, oh, oh! I understand. Okay, that explains it, I guess. You did tend to go to a lot of, oh, I don't know, prisons, and did you go to hospitals?
 
 [01:11:32] Barbara McBeath:  
 We tried. In fact, there was one that was being torn down, and I thought it would be an excellent place to go because I had had so many employees of that hospital and patients of that hospital tell me how they had seen a woman in red in the original intensive care area, and so I waited until they relocated all the patients and all the machines and all their stuff out of the hospital, and I had approached the members of their board of directors if we could conduct an investigation there before it was torn down.

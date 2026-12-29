@@ -284,7 +284,13 @@ I was thinking the other day of when this all started in my mind, and you know, 
 In the hotel room.
 
 [00:31:25] Whitley Strieber:  
-Right in the hotel room in June of 1998, and he mentioned some things about. He mentioned how it all worked in sort of just one little brief paragraph, and that was what began the odyssey that gradually put it all together. And I think our book was the first place that it was really put together. It was there was an Atlantic Monthly article where it was somewhat put together, and there had been some. There was enough in terms of ice information about ice cores in the fossil record to show. And this is the thing, by the way, that the fossil record does show that this that a kind of storm kicks up the superstorm.
+Right in the hotel room in June of 1998, and he mentioned some things about. He mentioned how it all worked in sort of just one little brief paragraph, and that was what began the odyssey that gradually put it all together. And I think our book was the first place that it was really put together. It was there was an Atlantic Monthly article where it was somewhat put together, and there had been some. There was enough in terms of ice information about ice cores in the fossil record to show. And this is the thing, by the way, that the fossil record does show that this that a kind of storm
+
+[00:32:07] Art Bell:  
+Mm-hmm.
+
+[00:32:07] Whitley Strieber:  
+kicks up the superstorm.
 
 [00:32:09] Art Bell:  
 Not every 13,000.

@@ -2022,7 +2022,13 @@ Right.
 And so, by that standard, dolphins are amazing. I swim with dolphins. I lead dolphin swims. I lead whale journeys, and the dolphins and the whales are some of the most evolved on a physical and spiritual level beings on this planet, and they have incredible abilities to interact both with each other and with people, and they want to interact with people. So again, they express their intelligence in ways that we can relate to more because they are very social with us, and they are very evolved beings. Again, physiologically and emotionally and spiritually.
 
 [02:30:33] Art Bell:  
-So that's it's true. Then they are one of the more evolved beings on Earth.
+So that's- it's true then.
+
+[02:30:39] Penelope Smith:  
+Yeah.
+
+[02:30:39] Art Bell:  
+They are one of the more evolved beings on Earth.
 
 [02:30:43] Penelope Smith:  
 Yes, and in terms of their ability to also bring joy and love to other beings, they're quite astounding. Actually, when you're with them, and you go into a meditative space with them, again I take people into the ocean with them, you know, in the Bahamas, in Hawaii, in different places, and when you go into their space and you communicate with them, they have such a frequency of love that they project with you. People experience incredible states with the dolphins and the whales, and the whales are another whole step in evolution. The dolphins are like the messengers of the whales, and the whales are just some of the greatest teachers on this planet. Well, and it is amazing to be with them. It is one of those profound things to experience their energy. I would say, if we're going to protect any beings on this planet, we should protect our oceans, our whales, and do everything we can because they give so much to us.

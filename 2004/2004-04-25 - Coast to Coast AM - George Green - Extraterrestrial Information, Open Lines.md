@@ -227,7 +227,13 @@ No, no, no, no. He said because look, we are we have been at our throes. This ma
 Well, probably not.
 
 [00:27:20] Caller 3 (Michael):  
-Well, of course not. Of course not. And that's what was missing in Thursday night's program.
+Well, of course not.
+
+[00:27:21] Art Bell:  
+Yeah.
+
+[00:27:21] Caller 3 (Michael):  
+Of course not. And that's what was missing in Thursday night's program.
 
 [00:27:26] Art Bell:  
 Well, what about the UN? That wouldn't that qualify?
@@ -437,7 +443,19 @@ And the character who is being attacked by the first character realizes that tha
 Ah.
 
 [00:35:54] Caller 7 (Beth):  
-And instead of taking it personally, and or and you know, so many places they would have the second character slap her in the face to knock some sense into her, and you almost are expecting that as the second character walks toward the first character, but instead she gives her a hug. Oh. Holds her, and you know that she is expressing love and understanding and compassion for this person who is in pain.
+And instead of taking it personally, and or and you know, so many places they would have the second character slap her in the face to knock some sense into her, and you almost are expecting that as the second character walks toward the first character,
+
+[00:36:09] Art Bell:  
+Yeah.
+
+[00:36:09] Caller 7 (Beth):  
+But instead she gives her a hug.
+
+[00:36:12] Art Bell:  
+Aw.
+
+[00:36:12] Caller 7 (Beth):  
+And just holds her, and you know that she is expressing love and understanding and compassion for this person who is in pain.
 
 [00:36:19] Art Bell:  
 Yes.
@@ -1046,7 +1064,13 @@ I gave that to Dr. Allen Hynek, by the way.
 Okay, tell me about it, George. What spectral?
 
 [01:07:38] George Green:  
-I didn't get that from them. I got that was from South America, from another extraterrestrial. Yeah. After went I went running around the world trying to verify this.
+I didn't get that from them. I got that was from South America, from another extraterrestrial.
+
+[01:07:43] Art Bell:  
+Yeah, and-
+
+[01:07:43] George Green:  
+After went- I went running around the world trying to verify this stuff myself.
 
 [01:07:46] Art Bell:  
 Okay, George. Oh, good. Well, tell me about the spectral analysis of the material.
@@ -1313,10 +1337,16 @@ I see.
 Because I was asking questions like you are, you know, what we're talking about right now, and the ETs' contact with a lot of answers that I may or may not have. I don't know.
 
 [01:18:42] Art Bell:  
-So. We began, and now the plan unfolds. And you somehow know something about World War Three and what their plans are for us-reduction of population, all kinds of things-that are in motion right now. How do you know this? Also came from them?
+So. We began, and now the plan unfolds. And you somehow know something about World War Three and what their plans are for us-reduction of population, all kinds of things-that are in motion right now. How do you know? This also came from them?
 
 [01:19:01] George Green:  
-No, this was back on the when I told you I was playing the game of Monopoly. Yes. We look at it as a banker, as a securities underwriter, and a broker dealer.
+No, this was back on the when I told you I was playing the game of Monopoly.
+
+[01:19:07] Art Bell:  
+Yes.
+
+[01:19:07] George Green:  
+We look at it as a banker, as a securities underwriter, and a broker dealer.
 
 [01:19:11] Art Bell:  
 Yes.
@@ -1448,7 +1478,19 @@ However, within the group I had been running with, I was given information from 
 Was the original number for which you claimed it was created, or they said it was created.
 
 [01:24:04] George Green:  
-500 million. Yeah, that's correct. Yeah, you know, which if you look at the Georgia Guidestones, what does it say? 500 million. It comes up everywhere I turn around. At any rate, this is what they were talking about. I said actually on meetings when they're talking about how they're going to reduce the population. Again, I put it up on my website with names and dates and everything else on it, so you'll have some of that. Just go to the Plan 2000 Summary. All about it.
+That's what they said.
+
+[01:24:05] Art Bell:  
+500 million, right?
+
+[01:24:06] George Green:  
+Yeah, that's correct.
+
+[01:24:06] Art Bell:  
+Yeah.
+
+[01:24:07] George Green:  
+You know, which if you look at the Georgia Guidestones, what does it say? 500 million. It comes up everywhere I turn around. At any rate, this is what they were talking about. I said actually on meetings when they're talking about how they're going to reduce the population. Again, I put it up on my website with names and dates and everything else on it, so you'll have some of that. Just go to the Plan 2000 Summary. All about it.
 
 [01:24:31] Art Bell:  
 How do they plan to get the population back down to a half billion?

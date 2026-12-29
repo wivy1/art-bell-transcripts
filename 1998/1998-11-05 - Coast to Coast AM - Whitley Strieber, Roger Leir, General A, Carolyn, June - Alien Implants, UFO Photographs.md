@@ -1800,10 +1800,16 @@ I don't know, but what I do want to try to understand again is the nature of the
 Oh, it has been for many years, obviously.
 
 [02:11:20] Art Bell:  
-Is it? Yes, yes, Whitley, go ahead.
+Is it?
+
+[02:11:21] Whitley Strieber:  
+Can I be heard?
+
+[02:11:21] Art Bell:  
+Yes, yes, Whitley, go ahead.
 
 [02:11:22] Whitley Strieber:  
-Okay-
+Oh, okay. I- I-
 
 [02:11:22] General A:  
 Let me finish what I was saying before.
@@ -2178,7 +2184,7 @@ Well, I had heard- I wasn't- when I first heard about it. I thought it was proba
 Correct. Yes.
 
 [02:44:28] Whitley Strieber:  
-The reason that would have happened is that, in order to keep Britain from- keep Britain out of the EU, I think probably the United States has agreed to share this data with them because there aren't many news stories about this appearing in this country, but in Le Monde in Paris, and I think also in the Herald Tribune in Europe, there have been stories about the fact that Europe is- no longer has any access to privacy. That every signal, every telephone signal, radio signal, cell phone, fax, email-you name it-can be picked up now by American satellites. The reason is that this is the first big, serious competitor to the United States that has ever existed, and in that I include the Soviet Union, which was always basically in too much trouble to be more than a belligerent. The European Union is a serious competitor, and you can bet the U.S. is real interested. And I'm not too surprised that this signal was unexpectedly picked up in Europe because that's probably where the satellite is. What the satellite is looking at. On the one hand. On the other hand, I have noticed that the frequency seems to be variable, and that's kind of weird. I don't understand why that would be.
+Now, the reason that would have happened is that, in order to keep Britain from- keep Britain out of the EU, I think probably the United States has agreed to share this data with them because there aren't many news stories about this appearing in this country, but in Le Monde in Paris, and I think also in the Herald Tribune in Europe, there have been stories about the fact that Europe is- no longer has any access to privacy. That every signal, every telephone signal, radio signal, cell phone, fax, email-you name it-can be picked up now by American satellites. The reason is that this is the first big, serious competitor to the United States that has ever existed, and in that I include the Soviet Union, which was always basically in too much trouble to be more than a belligerent. The European Union is a serious competitor, and you can bet the U.S. is real interested. And I'm not too surprised that this signal was unexpectedly picked up in Europe because that's probably where the satellite is. What the satellite is looking at. On the one hand. On the other hand, I have noticed that the frequency seems to be variable, and that's kind of weird. I don't understand why that would be.
 
 [02:45:54] Art Bell:  
 Well, a lot of people do. It's called Doppler shift, and it would indicate, particularly in the blue, it's shifting in the blue, which means it would be headed toward us. If it's true.
@@ -2202,13 +2208,13 @@ My name's Les. I'm in Marysville, California.
 Yes, sir.
 
 [02:46:35] Caller 6 (Les):  
-These green fireballs- you're probably well aware- aren't anything new.
+These green fireballs- you're probably well aware- aren't- aren't anything new.
 
 [02:46:40] Art Bell:  
 That's right.
 
 [02:46:40] Whitley Strieber:  
-That's right. I was going to mention that earlier, but talk about it. It's an interesting-
+Yeah, that's right. I was going to mention that earlier, but talk about it. It's an interesting-
 
 [02:46:43] Caller 6 (Les):  
 Yeah, sure. I will. Back in the- in like '56, there was many of them reported over mainly New Mexico area.
@@ -2448,7 +2454,7 @@ Call us toll free at 1-800-618-8255.
 In a couple months before he decided to publish it, but basically said that it's- they basically run like this Trilateral Commission and Council on Foreign Relations.
 
 [03:04:46] Art Bell:  
-Really? Well, that's nothing new. What about you two? How do you feel about this one-world government thing? This behind-the-scenes manipulation by the hidden hand of everything that goes on.
+Really? Well, that's nothing new. What about it, you two? How do you feel about this one-world government thing? This behind-the-scenes manipulation by the hidden hand of everything that goes on.
 
 [03:05:02] Whitley Strieber:  
 Well, I'm more worried about the increasing power of multinational corporations and the steady decrease in individual empowerment and individual privacy, than I am about these one-world government ideas because I just- you see all these contentious, fractious governments and a big company like Phillips Petroleum or Exxon or Microsoft or one of these gigantic international companies is actually bigger than most of those countries already. So to me, that's more an issue. I must say I don't think very much in terms of the Trilateral Commission and so forth. Because simply because I don't think that's where the real power is.
@@ -2523,7 +2529,7 @@ Okay.
 Yes, I have had people come in, show me X-rays that they had taken at one time or another, and we re-X-ray them, and there's nothing there. That's one. Others, correct, when they finally decide to come in or investigate, they seem to have some discomfort. I always tell an individual when they call me on the phone that the first thing they should do is to verify these objects because we're really in the physical evidence business. If nothing shows on a CAT scan or an X-ray or an MRI, there's nothing I can do about it. But they will go and have these done. If something is seen there, then they'll send me the X-rays. But it's somewhere along that time. Sometimes people do begin to have discomfort. That's correct.
 
 [03:09:25] Caller 11 (Stephen):  
-Okay. Well, thank you very much, and that's about it. I hope to see you at Yvonne's party at the Magic Castle in December. Thank you.
+Okay. Well, thank you very much, and- and that's about it. I hope to see you at Yvonne's party at the Magic Castle in December. Thank you.
 
 [03:09:32] Roger Leir:  
 Look forward to it.

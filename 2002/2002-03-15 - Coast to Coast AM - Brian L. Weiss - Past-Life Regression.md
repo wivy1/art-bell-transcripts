@@ -514,7 +514,7 @@ You know, it's like there's only two possibilities, Doctor Weiss. You remember D
 Yes. Oh, yes.
 
 [00:57:22] Art Bell:  
-So there's only two possibilities here: either you were ambushed, or everything you're telling us adds up to absolute reincarnation. I mean, a past life, period.
+So there's only two possibilities here: either you were ambushed, or- or everything you're telling us adds up to absolute reincarnation. I mean, a past life, period.
 
 [00:57:33] Brian L. Weiss:  
 Well, that's the type of thing, and I see hundreds and hundreds of these kinds of validation cases. By the way, the interpreter, when I pointed out that I understood English, he nearly fainted. He was not acting.
@@ -1223,7 +1223,13 @@ What happened?
 Well, I came back to do the show the next week, and I'm. It's the night before the show, and I get a call from the producer that the higher-ups at the network decided to not air it because it was too dramatic. It was too good, and they felt it would take away from her credibility.
 
 [01:45:16] Art Bell:  
-Wow. Well, you know, I understand that exact. I certainly understand that. Wow.
+Wow.
+
+[01:45:17] Brian L. Weiss:  
+She opposed-
+
+[01:45:17] Art Bell:  
+Well, you know, I understand that exact- I certainly understand that. Wow.
 
 [01:45:21] Brian L. Weiss:  
 Yes.

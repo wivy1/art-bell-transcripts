@@ -839,7 +839,7 @@ Good morning from KABC, Los Angeles.
 Yes, sir.
 
 [01:37:44] Caller 5:  
-Mr. Browne, when you were talking about missile defense and no CIA, with the proliferation of tactical nuclear weapons now, I don't think a third world country would lob one at us. Not shoot it by a missile. They'd probably just drive it into the country and leave it in a metropolitan area and detonate it. So, I think there is a use for a CIA as far as intervening in instances like that.
+Mr. Browne, when you were talking about missile defense and no CIA, with the proliferation of tactical nuclear weapons now, I don't think a third world country would lob one at us, in other words, shoot it by a missile. They'd probably just drive it into the country and leave it in a metropolitan area and detonate it. So, I think there is a use for a CIA as far as intervening in instances like that.
 
 [01:38:12] Art Bell:  
 That's a good point, and I really should have followed up on that myself, Harry. It is true. We're in a very. These are dangerous times. They're different times. And while we may not face an all-out shoot 'em up with Russia, somebody eventually is going to get hold of nuclear materials. There was a horrid little story about something going on in Moscow the other day. Cesium-137 buried all over the city, or something. Eventually, that's going to occur here. Without an intelligence gathering organization, an official one, we're wide open.

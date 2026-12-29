@@ -841,8 +841,8 @@ Well, it doesn't leave them out if it's offered to them as a free gift. And the 
 [01:04:19] Art Bell:  
 But people claim to have found the same good path in the Koran.
 
-[01:04:26] Hal Lindsey:  
-I know, and there are many other religions who claim the same thing. And I'm not saying, look, I, you know, I'm this guy that's found the right way, and my way is the only way, because my ego is involved. I'm saying that
+[01:04:25] Hal Lindsey:  
+Mm-hmm. I know, and there are many other religions who claim the same thing. And I'm not saying, look, I, you know, I'm this guy that's found the right way, and my way is the only way, because my ego is involved. I'm saying that
 
 [01:04:43] Art Bell:  
 You believe that because you think it's the truth.
@@ -1442,13 +1442,25 @@ Darkness. Okay. Or if the coming chastisements of the world would be because of 
 Oh, I don't think you could pin it to that. I mean, there are many things that are in the Book of Revelation. It outlines a few things, but I think it.
 
 [01:41:17] Art Bell:  
-Walk carefully around.
+Walk carefully around this.
 
 [01:41:18] Hal Lindsey:  
 Mentions murder.
 
+[01:41:19] Art Bell:  
+Mm-hmm.
+
+[01:41:20] Hal Lindsey:  
+Theft.
+
 [01:41:20] Art Bell:  
-Is abortion murder? Is abortion murder?
+Is abortion murder?
+
+[01:41:22] Hal Lindsey:  
+Hmm?
+
+[01:41:23] Art Bell:  
+Is abortion murder?
 
 [01:41:25] Hal Lindsey:  
 Well, you know, it all depends on what a person believes about when life starts.

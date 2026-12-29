@@ -1442,7 +1442,7 @@ You're not gonna answer that, huh?
 I can't tell you about that. I'm sorry.
 
 [01:20:29] Art Bell:  
-Then when you wrote the book, which I haven't had an opportunity.
+Then when you wrote the book, which I haven't had an opportunity to read-
 
 [01:20:32] Chuck Barris:  
 Oh, I you've got to get it.
@@ -1745,7 +1745,13 @@ That's right, and then somebody would say, "Well, how about night when you went 
 You needed work.
 
 [01:36:11] Chuck Barris:  
-You bet. So you know, I got that job, and then Dick and I became friends because Dick knew that you know that this was a life preserver to a certain extent, and we remained friends for I don't know, it's been almost 50 years, I guess, and that's where I was during that whole thing.
+You bet. So you know, I got that job, and then Dick and I became friends because Dick knew that you know that this was a life preserver to a certain extent.
+
+[01:36:23] Art Bell:  
+Uh-huh.
+
+[01:36:23] Chuck Barris:  
+And we remained friends for I don't know, it's been almost 50 years, I guess, and that's where I was during that whole thing.
 
 [01:36:33] Art Bell:  
 You remember the game show scandals?

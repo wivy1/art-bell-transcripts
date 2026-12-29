@@ -257,7 +257,13 @@ A complete remission. And this has been for how long?
 Well, she probably almost a year.
 
 [00:19:33] Art Bell:  
-Almost a year. From three to six weeks to live to a year in remission.
+Almost a year. From-
+
+[00:19:34] Bob Guccione:  
+Right.
+
+[00:19:34] Art Bell:  
+Three to six weeks to live to a year in remission.
 
 [00:19:38] Bob Guccione:  
 Right.

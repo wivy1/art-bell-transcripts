@@ -23,7 +23,13 @@ Hello, Patrick.
 Hey there. You know, the scary thing about that whole teleportation thing is, what if they got two people sent to the same little circle?
 
 [00:27:19] Art Bell:  
-I remember some of the difficult moments in Star Trek when they had transporter trouble. Hey. And the and the and the let me hit hold here and hit it again. And and the molecules got screwed up and people ended up in some horrible mixture. Is that what you're talking about?
+I remember some of the difficult moments in Star Trek when they had transporter trouble.
+
+[00:27:25] Caller 1 (Patrick):  
+Hey.
+
+[00:27:26] Art Bell:  
+And the and the and the let me hit hold here and hit it again. And and the molecules got screwed up and people ended up in some horrible mixture. Is that what you're talking about?
 
 [00:27:38] Caller 1 (Patrick):  
 Yeah, that's just scary. That sort of thing gives me the creeps.
@@ -952,7 +958,19 @@ I've heard there's a pill now for the entire weekend. I mean, you take this baby
 Yeah, that really is true. It's really true. And so now you can at least with one system of the body literally reverse time. You can perform as well as you did when you're 20.
 
 [01:23:47] Art Bell:  
-Okay, whether you're 60 or 70 or even 80. I understand. Can I ask a question in behalf of all guys out there?
+Okay, can I ask-
+
+[01:23:47] Ronald Klatz:  
+Whether you're 60 or 70
+
+[01:23:49] Art Bell:  
+Yeah.
+
+[01:23:49] Ronald Klatz:  
+Or even 80.
+
+[01:23:50] Art Bell:  
+I understand. Can I ask a question in behalf of all guys out there?
 
 [01:23:53] Ronald Klatz:  
 Oh, absolutely.
@@ -961,7 +979,19 @@ Oh, absolutely.
 About this, and and it is well. Okay, is it some kind of incredible stimulant? I mean, does it get your body going in ways that are dangerous to your body, or no?
 
 [01:24:05] Ronald Klatz:  
-No, it really only works. Well, I'll tell you the story of Viagra. Viagra was originally developed as an anti-angina drug. It was for to improve blood circulation to the heart. Yeah. Okay. Okay. And they found that there was this interesting side effect.
+No, it really only works. Well, I'll tell you the story of Viagra. Viagra was originally developed as an anti-angina drug. It was for to improve blood circulation to the heart.
+
+[01:24:17] Art Bell:  
+Yeah. Okay.
+
+[01:24:18] Ronald Klatz:  
+Okay.
+
+[01:24:18] Art Bell:  
+Right.
+
+[01:24:18] Ronald Klatz:  
+And they found that there was this interesting side effect.
 
 [01:24:22] Art Bell:  
 Yeah.
@@ -1337,7 +1367,13 @@ I understand exactly what you're saying, but you know, such an attitude is born 
 And you're right, Art, and that's exactly the way it was until Salk and Sabin came along with polio, with the first poliovirus. Until then, they were celebrating polio.
 
 [01:46:34] Art Bell:  
-Let's hear it for polio and for leg braces. Gotcha. All right, hold on, doctor. We'll be right back. We're at the bottom of the hour from the high desert in the middle of the night. This, of course, is Coast to Coast AM. I'm Art Bell.
+Let's hear it for polio.
+
+[01:46:34] Ronald Klatz:  
+Let's hear it for iron lungs and for leg braces.
+
+[01:46:37] Art Bell:  
+Gotcha. All right, hold on, doctor. We'll be right back. We're at the bottom of the hour from the high desert in the middle of the night. This, of course, is Coast to Coast AM. I'm Art Bell.
 
 [01:46:56] Ross Mitchell (recording):  
 Miss part of the show? Listen online with Streamlink. Log on to `coasttocoastam.com`.

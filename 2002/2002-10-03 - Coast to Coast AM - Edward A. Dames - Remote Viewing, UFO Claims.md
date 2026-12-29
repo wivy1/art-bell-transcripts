@@ -2005,7 +2005,13 @@ No, but it has a brain. It does have a brain. A brain. The brain knows that, you
 It's not that smart.
 
 [02:24:13] Edward A. Dames:  
-It isn't that smart. No, no. And even if you take Ebola and you modify it, or you take smallpox and you modify it, yes. Okay. It will still have the traits of the original species, but it will not be as viable as the original species. It'll do its job.
+It isn't that smart. No, no. And even if you take Ebola and you modify it, or you take smallpox and you modify it-
+
+[02:24:20] Art Bell:  
+Yes.
+
+[02:24:20] Edward A. Dames:  
+Okay. It will still have the traits of the original species, but it will not be as viable as the original species. It'll do its job.
 
 [02:24:29] Art Bell:  
 That's really interesting. So you're saying we do not modify as efficiently as nature is able to do what would be the right word? Evolve? Evolve-

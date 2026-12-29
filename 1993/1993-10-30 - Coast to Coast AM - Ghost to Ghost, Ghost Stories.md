@@ -443,7 +443,13 @@ Bad idea.
 [00:48:39] Caller 7:  
 Bad idea. And I began having an argument with the planchette. Well, you know, I thought, "Ah, this is nonsense. This is my own energy. You know, there's nothing in this." And at one point, every time that I would push the planchette to the S, the phone rang. And so I asked, you know, I asked the board if it were in fact ringing the phone, and it moves to the yes position.
 
-Well, I ran across the room to answer the phone. The phone kept ringing, and there was this. It was a crackling line. It sounded the voice was distant, miles away. Yeah. Ancient voice, and it says, "You shall." And I didn't have the guts to listen to it. I hung the phone up.
+Well, I ran across the room to answer the phone. The phone kept ringing, and there was this. It was a crackling line. It sounded the voice was distant, miles away.
+
+[00:49:06] Art Bell:  
+Yes.
+
+[00:49:06] Caller 7:  
+Ancient voice, and it says, "You shall." And I didn't have the guts to listen to it. I hung the phone up.
 
 And for the next seven years, this, you know, phenomena had been happening in my life. For example, I'll pass by cars.
 
@@ -1734,7 +1740,13 @@ Well, how come you didn't turn around, say, "Why? I mean, what's going to happen
 Yeah, well, I just didn't believe in fortune tellers, you know.
 
 [02:07:54] Art Bell:  
-I just- Yeah, but I mean, we're talking same message, two tellers.
+Mm-hmm.
+
+[02:07:55] Caller 28 (Margaret):  
+I just-
+
+[02:07:55] Art Bell:  
+Yeah, but I mean, we're talking same message, two tellers.
 
 [02:07:58] Caller 28 (Margaret):  
 Yeah, that's right, but I didn't link them together.

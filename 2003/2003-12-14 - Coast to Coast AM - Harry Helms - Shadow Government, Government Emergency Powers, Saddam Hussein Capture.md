@@ -1568,7 +1568,13 @@ Would all of this be accomplished through the use of the emergency action system
 No, it's Emergency Broadcast System.
 
 [01:46:09] Art Bell:  
-Yes, that used to be called that. I think it's got a new name now, actually.
+Yes.
+
+[01:46:10] Harry Helms:  
+That-
+
+[01:46:10] Art Bell:  
+Well, it used to be called that. I think it's got a new name now, actually.
 
 [01:46:13] Harry Helms:  
 That is what that would in national emergency. Yes, that's what it would be. That is what all stations would be broadcasting the feed that it got from there.

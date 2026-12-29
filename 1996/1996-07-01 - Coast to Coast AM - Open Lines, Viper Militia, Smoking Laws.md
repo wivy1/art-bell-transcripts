@@ -1709,7 +1709,13 @@ Well, that you know, every time it's a militia, the militias call up and say, "I
 I know, I understand, but what I'm saying is, every time there is a story on militias, people call and say, "It's not the militias."
 
 [01:52:44] Caller 26 (Vince):  
-Well, it doesn't make sense to me that any self-righteous militia or one who chooses to protect the Constitution would need explosives. Okay, we are. We discussed this today at work, and the only term that I could use for this particular group was more of a terrorist group than anything else. I don't agree with the use of the term as a militia. It just it doesn't fit my definition of what a militia should be.
+Well, it doesn't make sense to me that any self-righteous militia or one who chooses to protect the Constitution would ha- need explosives. Okay.
+
+[01:52:58] Art Bell:  
+We are-
+
+[01:52:58] Caller 26 (Vince):  
+We- we discussed this today at work, and the only term that I could use for this particular group was more of a terrorist group than anything else. I don't agree with the use of the term as a militia. It just it doesn't fit my definition of what a militia should be.
 
 [01:53:16] Art Bell:  
 Well, they call themselves a militia.

@@ -865,7 +865,7 @@ More and more lately. Yes.
 This is just my experience for many years now. 10, 20, 30 years. Ordinary people now went out with their cameras and took pictures of the scenery, and when the film was developed, the film picked up the UFO, but yet the photographer could never see the UFO.
 
 [01:01:08] Art Bell:  
-That's right. Well, that, that would lead- give some credence to what Linda Moulton Howe's been saying about it affecting the human eye.
+That's right. Well, that, that would lead- give some credence to what Linda Howe's been saying about it affecting the human eye.
 
 [01:01:15] Caller 8 (Fritz):  
 Now, something else. Over the years, many children have seen the vision of Mary. Let's just say Fatima and Medjugorje. They have been parapsychological adjusted, I would say, cosmically. Why do the children see the vision of Mary and the bystanders don't see it? So it's the same phenomenon.
@@ -969,7 +969,13 @@ Peter's fine. I'm the most informal person I know.
 Okay. What do you do when government agents confront you?
 
 [01:06:28] Peter Davenport:  
-I have, fortunately, have not had that experience. I don't anticipate it. Most of the federal people that I've had the pleasure of dealing with (FAA people, military people) have just been a study in discretion and professionalism. I think we're very lucky, for example, to have the FAA people we have, but nobody's confronted me to this point, and I've been doing it for six months.
+I have, fortunately, have not had that experience. I don't anticipate it. Most of the federal people that I've had the pleasure of dealing with (FAA people, military people) have just been a study in discretion and professionalism. I think we're very lucky, for example, to have the FAA people we have, but nobody's confronted me to this point.
+
+[01:06:52] Art Bell:  
+All right.
+
+[01:06:52] Peter Davenport:  
+And I've been doing it for six months.
 
 [01:06:53] Art Bell:  
 On our wild card line, you're on the air with Peter Davenport. Hi.
@@ -1175,7 +1181,7 @@ Well, Stan Friedman has dealt with this issue very, very well. The government cl
 I never saw a trace of this subject whatsoever. I saw my first UFO over St. Louis Airport in the summer of 1954. It took me 36 years to see my next one. I'm not surprised that some people don't see them or don't see information about them.
 
 [01:17:22] Caller 15:  
-One more question for you, Peter.
+Mm-hmm. One more question for you, Peter.
 
 [01:17:24] Peter Davenport:  
 Yes, sir.

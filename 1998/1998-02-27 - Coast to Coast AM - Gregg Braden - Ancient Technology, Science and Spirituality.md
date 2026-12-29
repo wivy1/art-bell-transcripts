@@ -2116,10 +2116,16 @@ Yes.
 And so, I'd like you to make a comment on that. And then my other question is: Do you believe it will be possible if it's not now in the near future to regenerate neurons that will be functional?
 
 [02:25:43] Gregg Braden:  
-Well, you've asked a couple of questions. The answer to the second question, I believe, is yes, and I see evidence of that happening now. First question: I'm going to back up and make a general statement, the interest of time. And what I'll say is that for every thought, feeling, and emotion-and again, there's a technology here-every thought, feeling, and emotion that we choose to have in our bodies, there's a chemical constituent to that. So whether you're talking pituitary or thymus or hypothalamus, whatever it is that we're talking about, what we're finding is that they're not randomly regulated. It's kind of like we come into this world on autopilot until we figure out the quality of thought, feeling, and emotion, and then we take ourselves off of autopilot and we create those chemical reactions in our bodies. That's the technology. So, in terms of someone who's in a coma without knowing more about what induced the coma and the condition of the person, I'm really reluctant to speak to that specifically. Right.
+Well, you've asked a couple of questions. The answer to the second question, I believe, is yes, and I see evidence of that happening now. First question: I'm going to back up and make a general statement, the interest of time. And what I'll say is that for every thought, feeling, and emotion-and again, there's a technology here-every thought, feeling, and emotion that we choose to have in our bodies, there's a chemical constituent to that. So whether you're talking pituitary or thymus or hypothalamus, whatever it is that we're talking about, what we're finding is that they're not randomly regulated. It's kind of like we come into this world on autopilot until we figure out the quality of thought, feeling, and emotion, and then we take ourselves off of autopilot and we create those chemical reactions in our bodies. That's the technology. So, in terms of someone who's in a coma without knowing more about what induced the coma and the condition of the person, I'm really reluctant to speak to that specifically.
 
 [02:26:47] Art Bell:  
-Let us leave that for a second. She spoke of neurons.
+All right, let us leave that for a second.
+
+[02:26:49] Gregg Braden:  
+Okay.
+
+[02:26:49] Art Bell:  
+She spoke of neurons.
 
 [02:26:50] Gregg Braden:  
 Right.

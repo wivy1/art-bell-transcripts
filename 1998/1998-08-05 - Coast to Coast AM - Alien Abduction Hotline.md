@@ -1126,7 +1126,7 @@ Did harm come to you?
 Not that I can recollect. The thing is, is I don't really remember everything that happened to me. I never did the hypnosis thing.
 
 [01:33:25] Art Bell:  
-Well, your story is very typical of all the others I'm getting tonight. I opened a bigger can of worms, and I thought I was going to. I appreciate your call. This many abducted? Really? Has anybody ever done what I am doing right now, interviewing abductees and abductors. I don't think so. That occurred to me. I mean, I've interviewed, for example, Travis Walton and some other female abductees. But beyond that, we have never done what we are now doing, and I'm quite shocked, I must say, at the results thus far. East of the Rockies, you're on the air.
+Well, your story is very typical of all the others I'm getting tonight. I opened a bigger can of worms than I thought I was going to. I appreciate your call. This many abducted? Really? Has anybody ever done what I am doing right now, interviewing abductees and abductors. I don't think so. That occurred to me. I mean, I've interviewed, for example, Travis Walton and some other female abductees. But beyond that, we have never done what we are now doing, and I'm quite shocked, I must say, at the results thus far. East of the Rockies, you're on the air.
 
 [01:34:09] Caller 10:  
 Yes. How you doing?

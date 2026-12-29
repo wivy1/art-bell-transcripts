@@ -690,7 +690,7 @@ And Anderson really defined that to me. He was just so incredible when he was at
 All right, not a lot of time. Pismo Beach, you're on with Joe. Hi.
 
 [00:44:27] Caller 5:  
-Oh my. Oh my God. Am I on the air?
+Oh my. Oh my God. Am I on- on the air?
 
 [00:44:30] Art Bell:  
 You are.

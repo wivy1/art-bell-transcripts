@@ -3079,10 +3079,22 @@ Thank you very much.
 Thank you and take care. Wildcard line, you are on the air without a lot of time. Hello.
 
 [02:49:30] Caller 44:  
-Gosh, I wanted to tell you about the animals because you knew so well. Well, if you watched the Animal Planet, Amazing Tales, they just had an animal psychic, and she was very good. It was on twelve twenty-two.
+Gosh, I wanted to tell you about the animals because you knew so well.
+
+[02:49:35] Art Bell:  
+Well, you-
+
+[02:49:35] Caller 44:  
+If you watched the Animal Planet, Amazing Tales,
+
+[02:49:39] Art Bell:  
+Yes.
+
+[02:49:40] Caller 44:  
+They just had an animal psychic, and she was very good. It was on twelve twenty-two.
 
 [02:49:46] Art Bell:  
-I.
+I, you know-
 
 [02:49:46] Caller 44:  
 My prediction is dire. I believe there will be a civil war in the United States at least by October, if not October by December, and it will be the haves against the have-nots. The elite has been arming themselves unbelievably, and with all this legislation and laws that are being passed to deprive people of their freedoms and their rights. People will finally get the message that it isn't just if you're not with me, you're against me. That it pertains to us also, and they will try to revolt. The trouble is, the have-nots and the will be split, and there will be the poor will have to depend on the gangs who are the only ones with guns.

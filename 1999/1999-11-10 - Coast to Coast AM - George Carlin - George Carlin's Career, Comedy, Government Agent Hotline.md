@@ -76,7 +76,13 @@ So you're now. Let me get this straight. You're saying the CIA actually told you
 What was that? It was another vehicle.
 
 [00:25:32] Art Bell:  
-It's been doing about a hundred. Yeah. And anyway, they told you would have to become part of the New World Order, or you're breaking up a little bit on me here.
+It's been doing about a hundred.
+
+[00:25:34] Caller 2:  
+Yes.
+
+[00:25:34] Art Bell:  
+And anyway, they told you would have to become part of the New World Order, or you're breaking up a little bit on me here.
 
 [00:25:44] Caller 2:  
 Well, I was given the choice. I was given the choice either to go along or risk death.
@@ -1393,7 +1399,13 @@ Yeah, yes, people, the roving bands of maniacs, I call them. The various roving 
 Your sister.
 
 [01:37:18] George Carlin:  
-There'll be all manner of people running around. Well, it could happen. Yeah.
+There'll be all manner of people running around.
+
+[01:37:21] Art Bell:  
+Well, it could happen.
+
+[01:37:23] George Carlin:  
+Yeah.
 
 [01:37:24] Art Bell:  
 Incidentally, let me just move you a little bit. You're in Las Vegas right now.
@@ -2431,7 +2443,19 @@ Oh, thank you.
 All right, first-time caller line, you're on the air with George Carlin. Hello.
 
 [02:37:06] Caller 10 (Zan):  
-Yeah. Hello, George. How are you? I have two questions, if I may.
+Yeah.
+
+[02:37:06] George Carlin:  
+Hi there.
+
+[02:37:06] Caller 10 (Zan):  
+Hello, George.
+
+[02:37:08] George Carlin:  
+How are you?
+
+[02:37:08] Caller 10 (Zan):  
+I have two questions, if I may.
 
 [02:37:09] George Carlin:  
 What's your name, sir?
@@ -2445,20 +2469,20 @@ Oh, I mean your name, sir.
 [02:37:13] Caller 10 (Zan):  
 Oh, Zan.
 
-[02:37:15] Art Bell:  
+[02:37:15] George Carlin:  
 Zan.
 
 [02:37:15] Caller 10 (Zan):  
 Short for Alexander.
 
-[02:37:16] Art Bell:  
-Okay, Zan.
+[02:37:16] George Carlin:  
+Okay, Zan. Nice to talk to you.
 
 [02:37:17] Caller 10 (Zan):  
 Sometimes I say, sometimes I say it's an old Martian name. But
 
 [02:37:20] George Carlin:  
-Does it sound bad to me?
+Doesn't sound bad to me.
 
 [02:37:21] Caller 10 (Zan):  
 Yeah. Well, the question is, have you read? I know you're talking about we being a product of some accident. Have you read books by, like Darwin's Black Book, Black Box by a biologist who believes that that idea of random evolution is not scientifically viable?
@@ -2479,7 +2503,13 @@ Well, he just wanted to sort of infect you with the possibility that it's not al
 But is he judgmental?
 
 [02:38:21] Art Bell:  
-Well, we didn't get that far with him. I would say there'd be a strong possibility of it. Yes.
+Well, we didn't get that far with him.
+
+[02:38:23] George Carlin:  
+Oh, okay.
+
+[02:38:23] Art Bell:  
+I would say there'd be a strong possibility of it. Yes.
 
 [02:38:25] George Carlin:  
 Yeah, I mean it's implied. So Zan is gone already.
@@ -3019,7 +3049,13 @@ I think it is.
 Well, prove it.
 
 [03:07:10] Caller 15:  
-Well, well, I was doing to a radio station. Yeah.
+Well, well, I was doing to a radio station.
+
+[03:07:16] Art Bell:  
+Yeah.
+
+[03:07:16] Caller 15:  
+You there?
 
 [03:07:16] Art Bell:  
 Yeah, I'm here.

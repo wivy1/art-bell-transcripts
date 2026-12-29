@@ -576,13 +576,13 @@ People were punching each other in the face. It was awful.
 We had odd days and even days in California.
 
 [00:53:11] Art Bell:  
-Yep.
+Yep, yep, yep.
 
 [00:53:12] Caller 7 (Jim):  
-Yep, yep. Yeah.
+Yeah.
 
 [00:53:13] Art Bell:  
-All right. So know, are your brothers and sisters, if this really gets rough, going to protect themselves?
+All right. So, you know, are your brothers and sisters, if this really gets rough, going to protect themselves?
 
 [00:53:19] Caller 7 (Jim):  
 Well, let me be comparative again. I mean, the latest hot sale at Macy's wasn't so clean either. You know, so I mean, people are competitive, and the realistic answer to your question is, yeah. When there's a total, when there's a total economic breakdown, there'll be a total moral breakdown, and people will kill each other for resources. I mean, people kill each other for resources today in the form of armies.
@@ -2274,10 +2274,10 @@ If it came down to a Mad Max kind of deal, would you be prepared to steal or eve
 In a heartbeat. Yeah, to protect my family, I'd do what it took to protect my family.
 
 [02:18:29] Art Bell:  
-As you hear more and more people honestly admitting that this morning, we've got to figure out a way not to get to this place, or it's going to be exactly what we're hearing this morning. Exactly.
+As you hear more and more people honestly admitting that this morning, we've got to figure out a way not to get to this place, or it's going to be exactly what we're hearing this morning, isn't it?
 
 [02:18:40] Caller 24 (Joe):  
-We need to work together instead of having to go to the other option.
+Exactly. We need to work together instead of having to go to the other option.
 
 [02:18:45] Art Bell:  
 Thank you so much for your call. You know, you have to listen to these people and what they're saying. You have to understand the gravity of what you're hearing. I know it's a hard question, but you are getting honest answers. And what it means is that either we figure this out one way or the other, or that is what is dead ahead for all of us. Dead ahead for all of us. Think about it. Wildcard line, you're on the air. Good morning.
@@ -2741,10 +2741,10 @@ Well, I don't know. It's a lot of things. I've given that a lot of thought mysel
 Right.
 
 [02:43:20] Art Bell:  
-Right. Nobody wants waste in their backyard. And.
+Right. Nobody wants waste in their backyard. And this is-
 
 [02:43:25] Caller 31:  
-You think our demise is inevitable?
+You think our- our demise is inevitable?
 
 [02:43:30] Art Bell:  
 I wish you hadn't asked me that. Probably.

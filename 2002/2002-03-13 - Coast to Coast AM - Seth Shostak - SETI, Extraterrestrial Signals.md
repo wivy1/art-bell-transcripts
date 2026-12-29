@@ -262,8 +262,12 @@ Nibiru. Yeah, Nibiru. Yeah.
 Yeah, it it's the whole thing's been freaking me out for a couple weeks.
 
 [00:33:14] Art Bell:  
-Well, you know, people say, "God, what trash, what baloney, what tabloid stuff." But you know what? abcnews.com has a big story about it. There is something apparently. There was a story about it in an Australian newspaper.
+Well, you know, people say, "God, what trash, what baloney, what tabloid stuff." But you know what? abcnews.com has a big story about it. There is something apparently out there.
 
+[00:33:26] Caller 3:  
+There was a story about it in an Australian newspaper.
+
+[00:33:29] Art Bell:  
 Yeah. So why did I bring it up? I bring it up because I'm very, very interested in it. There is something out there, and if it backs up an ancient story about you know big time Earth changes and why they occur on a certain schedule, then it bears investigation, doesn't it?
 
 [00:33:47] Caller 3:  
@@ -1590,7 +1594,13 @@ Yeah, well, I, you know, I just don't see that happening simply because nobody's
 Well, as you well know, this is the only point of disagreement that you and I have.
 
 [02:04:05] Seth Shostak:  
-Well, that's fairly minimal then. Yeah. Well, listen, I think that the bottom line, actually, Art, is that any signal that you find, you see, the evidence here is not something you can cart away in a truck. The evidence is up in the sky.
+Well, that's fairly minimal then.
+
+[02:04:07] Art Bell:  
+Yeah.
+
+[02:04:09] Seth Shostak:  
+Well, listen, I think that the bottom line, actually, Art, is that any signal that you find, you see, the evidence here is not something you can cart away in a truck. The evidence is up in the sky.
 
 [02:04:20] Art Bell:  
 All right. He goes on. As you recall, the motion picture industry offered up two different scenarios for us to consider. In Contact, for example, with Jodie Foster, we experienced the first initial communication after a long wait, as we are to believe is going to happen someday, perhaps. But in Arrival with Charlie Sheen, we were to discover that construction of the massive dishes were funded on the basis that communication was already assured. So, which version is closer to the truth?

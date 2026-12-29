@@ -149,7 +149,13 @@ A team of engineers has reportedly created an ROV, a remotely operated vehicle, 
 Well, all right. This is going to be quite a program. Father Maginot did an exorcism that made nationwide, maybe worldwide news, and you're going to hear about it. It was a very serious one with witnesses before, and it's really complicated and amazing what he did. And the reason I asked him about his faith was, without going into the details of the exorcism yet, we'll get to that. It just seems to me that coming face to face with whatever it is you came to face to face with the devil or a demon, that would be actually a faith-affirming moment. Would that be right, Father?
 
 [00:28:04] Michael Maginot:  
-Oh yes, definitely. Because dealing with a demon, they have an intelligence that is far superior to ours and very manipulative, and so we do have to have it based on a faith in God, who is more powerful, or else we would come to think that without that, that what we are facing is the most powerful thing we ever seen, and so, but knowing that God is more powerful, it is that protection that enables us to carry out that.
+Oh yes, definitely. Because dealing with a demon, they have an intelligence that is far superior to ours and very manipulative, and so we do have to have it based on a faith in God, who is more powerful, or else we would come to think that without that, that what we are facing is the most powerful thing we ever seen.
+
+[00:28:32] Art Bell:  
+Yes.
+
+[00:28:32] Michael Maginot:  
+And so, but knowing that God is more powerful, it is that protection that enables us to carry out that.
 
 [00:28:46] Art Bell:  
 I mean, if anybody ever doubted God, certainly coming face to face with the demon or with the devil, that would do the trick. It seems to me. Anyway, before we move on, Father, today something awful happened again up in Oregon at a community college, and a guy went in with a rifle of some kind and shot apparently nine dead, maybe 20 wounded. And our president came on and talked to the nation about it, and you could see that our president was very dejected. And it is-I completely understand. It is so mystifying to me and so many others when this sort of thing happens, and again and again and again and again. And it's almost like something. I mean, there was a quote on social media, Father, that said the guy said something like, "It's the only way I'll ever get in the news." Yeah. And so the other thing Father Malachi Martin said is that possession is up hundreds of percent in New York City and nationwide, he thought as well. And you know, I'm not sure where else we go for an explanation. I'm not the gun lobby, but Father, it's not the guns; it's people's decisions to use them. That's going on here. It's mental health. It's or maybe it's what we're talking about. What do you think?
@@ -1156,10 +1162,22 @@ Yeah, Zak did try to interview him, and wanted to give him equal time and such.
 Equal time.
 
 [02:14:48] Michael Maginot:  
-If he wanted to dispute anything or whatever, and he wasn't interested. And I did say, you know, most likely because he's probably possessed and would probably need an exorcism himself, and maybe even his wife. And if they wanted that, you know, I would be willing to help them out that way. And Zak even proposed that to him, and he thought about it for a while, and then decided, you know, against that, you know. So he, but he didn't come out kicking and screaming that you know he's going to sue us that we're defaming him or anything like that. He seemed to consider what we were going to propose, and but in the end, decided against it.
+If he wanted to dispute anything or whatever, and he wasn't interested. And I did say, you know, most likely because he's probably possessed and would probably need an exorcism himself, and maybe even his wife. And if they wanted that, you know, I would be willing to help them out that way.
+
+[02:15:11] Art Bell:  
+Uh-huh.
+
+[02:15:12] Michael Maginot:  
+And Zak even proposed that to him, and he thought about it for a while, and then decided, you know, against that, you know. So he, but he didn't come out kicking and screaming that you know he's going to sue us that we're defaming him or anything like that. He seemed to consider what we were going to propose, and but in the end, decided against it.
 
 [02:15:43] Art Bell:  
-Is there anything else you wanted to get in that we didn't include in the interview? It was certainly a very detailed interview. Did we get it all in?
+Is there anything else you wanted to get in that we didn't include in the interview? It was certainly a very detailed interview.
+
+[02:15:52] Michael Maginot:  
+Mm-mm.
+
+[02:15:53] Art Bell:  
+Did we get it all in?
 
 [02:15:55] Michael Maginot:  
 Well, there is also the probably the other aspect because it also affects the house. The house it is kind of a perfect storm, and as I mentioned, the policeman discovered that there was the basement was poured concrete, but underneath the stairs it was broken and it was sand, and so we were thinking, I didn't when I went and blessed the house and that I didn't realize that was underneath the stairs, and so I said we do need to see what's something's buried in there. So we to figure what that is, and there is mention because the Ammons would also be seeing kind of you know there was the guy coming up and down the stairs with even the footprints. There was also the boy, the youngest boy, was always talking to this other boy in the closet that only he would see.
@@ -1261,7 +1279,13 @@ Each one?
 All four were approved by the bishop, or well, the one was tied to the house. So that one I had permission for, you know, anything with that house is I have permission for. But the other two were two separate people, the two separate cases.
 
 [02:24:58] Art Bell:  
-I have never heard. I've never heard anything like this story, Father. It's just amazing. I don't know what to say about it. There's very little I can say about it. It is what it is, and what it is sounds to me like clearly possession. And clearly, do you think it's completely gone, Father, or are you still concerned?
+Mm-hmm. I have never heard. I've never heard anything like this story, Father. It's just amazing. I don't know what to say about it. There's very little I can say about it. It is what it is, and what it is sounds to me like clearly possession.
+
+[02:25:17] Michael Maginot:  
+Mm-hmm.
+
+[02:25:18] Art Bell:  
+And clearly, do you think it's completely gone, Father, or are you still concerned?
 
 [02:25:26] Michael Maginot:  
 No, we're still concerned because, in fact, when he after the cameraman incident, he boarded up the house.

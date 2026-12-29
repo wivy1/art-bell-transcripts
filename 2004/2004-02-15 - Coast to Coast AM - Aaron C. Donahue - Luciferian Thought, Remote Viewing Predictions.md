@@ -281,7 +281,13 @@ All right,
 World ruling king.
 
 [00:30:05] Art Bell:  
-I've got one world government. Okay, one world government. I know. Thank you. All right, we will ask about that. Whether he's actually a closet Christian and perhaps even a fundamentalist at that, I have a feeling that the answer probably will be no. But I certainly will ask. West of the Rockies, you're on the air. Good morning.
+I've got it.
+
+[00:30:06] Caller 4 (Michael):  
+One world government.
+
+[00:30:07] Art Bell:  
+Okay, one world government. I know. Thank you. All right, we will ask about that. Whether he's actually a closet Christian and perhaps even a fundamentalist at that, I have a feeling that the answer probably will be no. But I certainly will ask. West of the Rockies, you're on the air. Good morning.
 
 [00:30:27] Caller 5:  
 Hello, Art.
@@ -2438,10 +2444,10 @@ Okay, this would be `ummo.cc`.
 Dot cc. Oh, that's a new one. And people have to remember that not dot com, but .cc. So it's `ummo.cc`. Now, I want to warn people: there really are objectionable things to a lot of Christians on that website. So proceed with caution. As I tried to get people to do the whole evening, I have enjoyed having you on. You're a very interesting, disturbing person, but you probably know that already.
 
 [02:50:39] Aaron C. Donahue:  
-Oh yes, and I take it as a compliment from you. You're a master at this. Thank you. It's been just a wonderful time. The best interview I've ever had.
+Oh yes, and I take it as a compliment from you. You're a master at this. Thank you. It's been just a wonderful time. The best interview I've ever had. Thank you.
 
 [02:50:46] Art Bell:  
-Thank you. Thank you, Aaron. Good night.
+Thank you, Aaron. Good night.
 
 [02:50:47] Aaron C. Donahue:  
 Good night.

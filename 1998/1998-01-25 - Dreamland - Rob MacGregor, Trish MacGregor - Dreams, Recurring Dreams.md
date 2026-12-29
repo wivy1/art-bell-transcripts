@@ -352,8 +352,11 @@ With an idea, but he believes that they begin in a dream state. That basically a
 [00:23:44] Art Bell:  
 Well, what I'm suggesting is, if you could record a dream, if that technology were to become available, and I think that it could, then you could play back a dream, or you could, in effect, set a dream machine and have a dream at command, or set a timer, just like a VCR, set a timer to have a dream.
 
-[00:24:08] Trish MacGregor:  
-It's a great idea. Sure is. Invent it, Art.
+[00:24:08] Rob MacGregor:  
+It's a great idea for fic-
+
+[00:24:10] Trish MacGregor:  
+Sure is. Invent it, Art.
 
 [00:24:13] Art Bell:  
 West of the Rockies, you're on the air with the MacGregors. Hello.
@@ -704,7 +707,13 @@ I mean, is it usually the same?
 The same point. I wake up from it when it's when I'm completely frustrated and thinking, almost ready to scream and cry because the baby needs me and I can't find anything to help it.
 
 [00:40:52] Trish MacGregor:  
-My sense of this dream is that this very well could be a past life dream. Oh. Especially because you're talking about how often it happens. I mean, once a week is a lot.
+My sense of this dream is that this very well could be a past life dream.
+
+[00:40:56] Caller 9 (Teresa):  
+Oh.
+
+[00:40:57] Trish MacGregor:  
+Especially because you're, you're talking about how often it happens. I mean, once a week is a lot.
 
 [00:41:02] Art Bell:  
 Yeah.

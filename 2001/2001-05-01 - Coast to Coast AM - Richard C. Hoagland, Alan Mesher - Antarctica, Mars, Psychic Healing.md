@@ -188,10 +188,10 @@ Oh, Tito. No, let's talk about Tito now, Richard. If I had $40 million or $30 mi
 Hell, Art, if you had $21 million, you'd take 20 and go.
 
 [00:15:10] Art Bell:  
-Exactly. Because-
+Exactly.
 
 [00:15:12] Richard C. Hoagland:  
-You would make it up.
+Because you would make it up on the back end.
 
 [00:15:13] Art Bell:  
 I mean, how? Yeah, how much? Well, forget the back end. If I didn't make one penny from it, I would go because how much money can anybody- this is a basic philosophy of mine, anyway, Richard- how much money can anybody spend in a lifetime? This chase after money is really overrated, and so to have that happen in your lifetime, versus the government and your relatives fighting over whatever's left, I say go for it. Let's take a ride. And he did, and good for him. But there's more to the story, isn't it?
@@ -329,7 +329,13 @@ They had all the computers go down.
 Uh-huh. Amazing.
 
 [00:29:03] Richard C. Hoagland:  
-They had all the systems that are connected and linked to those computers, commanded by them, go down. Amazing. Which includes- this is curious- the live S-band and Ku-band television transmissions.
+They had all the systems that are connected and linked to those computers, commanded by them, go down.
+
+[00:29:09] Art Bell:  
+Amazing.
+
+[00:29:10] Richard C. Hoagland:  
+Which includes- this is curious- the live S-band and Ku-band television transmissions.
 
 [00:29:18] Art Bell:  
 Oh, gee!
@@ -1919,7 +1925,7 @@ Go ahead.
 Where do you imagine, present trends given, because that's all we have to go on right now, present trends given, that the planet is headed?
 
 [01:58:33] Alan Mesher:  
-In the next 20 years, where will it be in 20 years?
+In the next 20 years, where will- where will it be in 20 years?
 
 [01:58:34] Art Bell:  
 Yeah, that's a good question. Sure.
@@ -2870,10 +2876,10 @@ Well, had you heard the HAARP stuff? You want to talk about odd? Wait till you h
 I will definitely be tuning in at 3.39. I'm not- I want to hear what it is that you were listening to.
 
 [02:34:06] Art Bell:  
-Well, it's not there right now. I actually played it on the air. So when it comes back, trust me, I'll be there.
+Well, it's not there right now. I actually played it on the air. So when it comes back, trust me, I'll be there and catch it.
 
 [02:34:12] Caller 9:  
-Catch it. Is it on your- do you have it on your website?
+Is it on your- do you have it on your website?
 
 [02:34:14] Art Bell:  
 I think there are samples of it on my website. Yes.

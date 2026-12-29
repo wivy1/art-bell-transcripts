@@ -1904,10 +1904,16 @@ The dream was so vivid I actually caught myself dialing my sister's house to war
 Gotcha. All right. Very quickly, because we're about out of time. Ed, is that typical of the kind of dream we're going to increasingly get reported?
 
 [02:28:39] Edward A. Dames:  
-The kind of dream that you'll get reported will be of a cosmic situation where you have to look up. And again, many people will be picking up on the idea of the space shuttle being forced down, and they'll translate that into a crash or something like that.
+The kind of dream that you'll get reported will be of a cosmic situation where you have to look up. And again, many people will be picking up on the idea of the space shuttle being forced down,
+
+[02:28:57] Art Bell:  
+All right.
+
+[02:28:57] Edward A. Dames:  
+and they'll translate that into a crash or something like that.
 
 [02:29:00] Art Bell:  
-Hold it right there.
+All right. Hold it right there.
 
 [02:29:02] Ross Mitchell (recording):  
 Find out more about tonight's guest. Log on to `coasttocoastam.com`.
@@ -2056,23 +2062,23 @@ Truck drivers know that term. I just wanted to ask you, as far as, well, I'll ma
 [02:38:43] Edward A. Dames:  
 No.
 
-[02:38:43] Caller 16 (Gary):  
+[02:38:43] Art Bell:  
 You haven't heard anything about that, Ed?
 
 [02:38:45] Edward A. Dames:  
 No.
 
-[02:38:45] Caller 16 (Gary):  
+[02:38:45] Art Bell:  
 Nobody working on ships to get us out of here?
 
 [02:38:48] Edward A. Dames:  
 No one that I know of, and I probably would not be interested in using my skills and my team to remote view that.
 
-[02:39:00] Caller 16 (Gary):  
-What about remote viewing what our government would do during a period of time like that? Would that be worth pursuing at all, or have you truly had it with this?
+[02:38:57] Art Bell:  
+Mm-hmm. What about remote viewing what our government would do during a period of time like that? Would that be worth pursuing at all, or have you truly had it with this?
 
 [02:39:12] Edward A. Dames:  
-No, I wouldn't look at that either. The way I would handle it would be to look at the event, and then turn my attention at once I lock on to the event or part of the event or the acme of the event, then the lock on to an aspect of our government, whether it be the president or Department of Defense, NORAD, whatever. But I would, I wouldn't. That's something else I wouldn't spend any time on.
+No, no, I wouldn't look at that either. The way I would handle it would be to look at the event, and then turn my attention at once I lock on to the event or part of the event or the acme of the event, then the lock on to an aspect of our government, whether it be the president or Department of Defense, NORAD, whatever. But I would, I wouldn't. That's something else I wouldn't spend any time on.
 
 [02:39:36] Art Bell:  
 All right, international line, you're on the air with Major Ed Dames. Hi.
@@ -2252,7 +2258,13 @@ Yes, indeed.
 So it's there. It hit them very hard.
 
 [02:46:20] Art Bell:  
-All right. Well, listen. Thanks for the call all the way from Spain. I really appreciate that, Ed. I suppose the subject of terrorism, pretty front and center in Washington right now is compared to all of this somewhat moot.
+All right. Well, listen. Thanks for the call all the way from Spain.
+
+[02:46:22] Caller 19:  
+Sure.
+
+[02:46:23] Art Bell:  
+I really appreciate that. Ed, I suppose the subject of terrorism, pretty front and center in Washington right now is compared to all of this somewhat moot.
 
 [02:46:35] Edward A. Dames:  
 There's just too much and it's too fast and I wish it weren't moot. I hate even using that word. But because of the sense of urgency and the I mean a couple of years isn't a lot of time. Yes, when even the major wars now are moot because the great cleansing is coming here. You sound in terms of justice, man. I sure wish I could go after every single one.

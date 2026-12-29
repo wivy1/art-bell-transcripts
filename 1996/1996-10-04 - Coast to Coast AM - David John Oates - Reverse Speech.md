@@ -131,7 +131,19 @@ Oh, absolutely! And in point of fact, there has already been a press press press
 Well, how would one attempt to validate as a science reverse speech? Would you use a lie detector, for example?
 
 [00:16:57] David John Oates:  
-I well, that would be one way to go about it. To verify, well, there's many different ways that you could do. I would suggest for starts and trial tests with lie detectors to look at the reading of the lie detector compared to the analysis of reverse speech. Blind tests are also a very good way to go about it. I will frequently do this. I will put 10 or 15 reversals down on tape, and without a script or a transcript, and I'll play it to ten, to three different groups of people. And one group I'll say this is what the reversal says. Another group I will give them a control phrase. I'll say the reversal says this when it actually doesn't. And another group, the last one, what to hear? And normally, without failure, the group one will hear the phrase. Group two will not hear the phrase, and group three will get a word here and there.
+I well, that would be one way to go about it. To verify, well, there's many different ways that you could do. I would suggest for starts and trial tests with lie detectors to look at the reading of the lie detector compared to the analysis
+
+[00:17:13] Art Bell:  
+Sure.
+
+[00:17:13] David John Oates:  
+of reverse speech.
+
+[00:17:14] Art Bell:  
+Sure.
+
+[00:17:15] David John Oates:  
+Blind tests are also a very good way to go about it. I will frequently do this. I will put 10 or 15 reversals down on tape, and without a script or a transcript, and I'll play it to ten, to three different groups of people. And one group I'll say this is what the reversal says. Another group I will give them a control phrase. I'll say the reversal says this when it actually doesn't. And another group, the last one, what to hear? And normally, without failure, the group one will hear the phrase. Group two will not hear the phrase, and group three will get a word here and there.
 
 [00:17:58] Art Bell:  
 I have a special request for you.

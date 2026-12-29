@@ -95,7 +95,13 @@ Yes. Well, the question about the CIA and the NRO led me to sort of dig up the f
 National Security Agency of the United States,
 
 [00:24:59] Stanton Friedman:  
-Which certainly has a role in the UFO scene. Yes.
+Which certainly has a role in the UFO scene.
+
+[00:25:00] Linda Moulton Howe:  
+Stan-
+
+[00:25:03] Duncan Roads:  
+Yes.
 
 [00:25:04] Linda Moulton Howe:  
 Yeah, Stanton. What is your own comment on this pact that has existed since '47 to '97, celebrating its 50th anniversary? Clearly showing that Menwith and Pine Gap are probably bookends of a global monitoring system with its heart in the United States.

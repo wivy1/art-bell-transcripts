@@ -912,8 +912,8 @@ Why it's not important. But Robert can, and yes, I already asked him. He said th
 [01:17:05] Robert Morning Sky:  
 Only in that the power behind the Templars is the same power that we find behind the Freemasons. What what is most clever and most devious about the family? Here we go. More coffin, more nails in the coffin. Is that these organizations like the Freemasons, the Templar Knights, and other society, secret societies of note, including the Illuminati? They're the front. This secret family has been manipulating them again. The documentation shows for thousands of years, and so the link between the Freemasons and the Templar appears to be through the family that manipulates or utilizes, I should say, the two of them.
 
-[01:17:51] Art Bell:  
-Soon it's going to be hard to get more nails in.
+[01:17:50] Art Bell:  
+Mm-hmm. Soon it's going to be hard to get more nails in.
 
 [01:17:54] Robert Morning Sky:  
 Well, perhaps you know I can be labeled so insane that they'll leave me alone. Maybe that.

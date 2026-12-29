@@ -742,7 +742,13 @@ And this is exactly what has been observed by researchers who conducted an exper
 Yikes! I guess if you wanted to, you could attribute this to I don't know. What would a skeptic say to you, doctor?
 
 [01:20:30] Cynthia Sue Larson:  
-Well, some say that you know this can't be happening. It just doesn't sound like you know they can't. What's happening is they're keeping things within that classical physics viewpoint, and from there, you want to be able to measure everything. You need to be able to see that things do stay the same. Can't have facts changing on you.
+Well, some say that you know this can't be happening. It just doesn't-
+
+[01:20:34] Art Bell:  
+Right.
+
+[01:20:34] Cynthia Sue Larson:  
+Sound like, you know, they can't. What's happening is they're keeping things within that classical physics viewpoint, and from there, you want to be able to measure everything. You need to be able to see that things do stay the same. Can't have facts changing on you.
 
 [01:20:50] Art Bell:  
 Right.

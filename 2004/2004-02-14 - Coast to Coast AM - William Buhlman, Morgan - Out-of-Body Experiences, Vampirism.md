@@ -747,7 +747,13 @@ So there's some troubled portion of the vampire world.
 Yes, a small segment of teens, mostly, mostly teens.
 
 [00:25:03] Art Bell:  
-Always a few bad apples, huh? But you know, are you the one thing? I guess I want to know, and really everybody else listening would want to know. You really are claiming that there are thousands of
+Always a few bad apples, huh?
+
+[00:25:05] Morgan:  
+Mm-hmm.
+
+[00:25:06] Art Bell:  
+But you know, are you- the one thing I guess I want to know, and really everybody else listening would want to know. You really are claiming that there are thousands of
 
 [00:25:15] Morgan:  
 Yes.

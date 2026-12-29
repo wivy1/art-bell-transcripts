@@ -476,7 +476,7 @@ Well, yeah, yeah, we have to look around, but I think it can in fact be there ca
 Okay, if somebody has a jet, and there are lots of people who are listening to me right now who own Lear jets. In fact, when I stopped up in Colorado on the way to the Somewhere in Time reunion, there was a Lear eighty sitting there, and I went inside and talked to the pilot who knew me. So there's people listening with Lear jets. How would they or Richard or how do you think we ought to do this?
 
 [00:48:07] Mike Castle:  
-Well, I've got an email address if you'll only give it.
+Well, I've got an email address if you want me to give it.
 
 [00:48:10] Art Bell:  
 You have an email address, all right? Oh, that's a good beginning. Give it by all means.

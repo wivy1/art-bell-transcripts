@@ -437,7 +437,7 @@ Really?
 Yes.
 
 [00:29:26] Art Bell:  
-Possibly even pro-Bush.
+Possibly even pro-Bush, huh?
 
 [00:29:28] Caller 8 (Richard):  
 No, no, no, no,
@@ -1776,7 +1776,13 @@ Probably - oh, probably 100%, sure.
 And they're very vulnerable, and we don't know where the Al Qaeda Navy is or what they're doing.
 
 [01:32:23] Art Bell:  
-The Al Qaeda Navy? I'm not sure they have one.
+The Al Qaeda Navy? I'm not-
+
+[01:32:26] Caller 31 (Cliff):  
+Well, you know-
+
+[01:32:27] Art Bell:  
+I'm not sure they have one.
 
 [01:32:29] Caller 31 (Cliff):  
 Well, relatively speaking, they know that there's something out there, and I think they know where they're at.

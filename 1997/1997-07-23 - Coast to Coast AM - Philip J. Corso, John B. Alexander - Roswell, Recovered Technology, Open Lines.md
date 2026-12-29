@@ -209,10 +209,10 @@ Kansas, I'm sorry, Kansas. Tell my audience that story.
 Well, what it was, I was appointed one night post duty officer. Actually, lately there have been some criticisms. They said that the security was lax at Fort Riley. If I did that, but I was the security officer that night, or the post duty officer, and people know the army know that when you're appointing post duty officer, you're responsible for all the guards and security all that night, and the post.
 
 [00:27:09] Art Bell:  
-Why would anybody criticize that? I was in the Air Force, Colonel, and I remember that most all bases had an on duty officer for the night.
+Why would anybody criticize that? I was in the Air Force, Colonel, and I remember that most all bases had an on-duty officer for the nighttime.
 
 [00:27:18] Philip J. Corso:  
-Well, the critics didn't know this. They weren't in the army, and really that night I was a security, and when I went down, one of my sergeants, master sergeant I knew well, was sergeant of the guard in the because we had horses in the area, the veterinarian area, and he's five, I think it was five of them. Yes, there was five boxes there that looked like caskets, and I went on in the room because I was security officer. I had to go inspect. They told me it was sensitive cargo there. It come by truck.
+Well, the- well, the critics didn't know this. They weren't in the army, and really that night I was a security, and when I went down, one of my sergeants, master sergeant I knew well, was sergeant of the guard in the because we had horses in the area, the veterinarian area, and he's five, I think it was five of them. Yes, there was five boxes there that looked like caskets, and I went on in the room because I was security officer. I had to go inspect. They told me it was sensitive cargo there. It come by truck.
 
 [00:27:52] Art Bell:  
 Was it in transit or it was that? Was it transit?
@@ -299,10 +299,10 @@ And you saw the dummies that they showed that were dropped, correct?
 Impossibility.
 
 [00:31:15] Art Bell:  
-And that is not what was in that. No.
+And that is not what was in, in that-
 
 [00:31:18] Philip J. Corso:  
-No. No chance.
+No. No- no chance.
 
 [00:31:19] Art Bell:  
 No chance. All right. Do you know where these bodies were next headed?
@@ -1649,13 +1649,13 @@ By computer, they're starting to work on that now.
 You're talking about artificial intelligence.
 
 [01:56:08] Philip J. Corso:  
-Artificial intelligence.
+Artificial intelligence, that's right.
 
 [01:56:10] Art Bell:  
-That's right. You bet they're working.
+You bet they're working on it.
 
-[01:56:10] Philip J. Corso:  
-Artificial intelligence. The wrong word I gave you. Now, von Neumann, I didn't start that project, and a lot of people told me, well, it wasn't time because there were no supercomputers in. Now they can work on that, and they're working on it. Artificial intelligence, because a supercomputer is available now, which wasn't available back then. So I think this is some of the developments that are coming up out of this. That new things can be taken, can be new developments, maybe taken from that craft. Maybe they can work in now. What I said that the being itself was part of the propulsion system, part of the UFO itself.
+[01:56:11] Philip J. Corso:  
+It's artificial intelligence. The wrong word I gave you. Now, von Neumann, I didn't start that project, and a lot of people told me, well, it wasn't time because there were no supercomputers in. Now they can work on that, and they're working on it. Artificial intelligence, because a supercomputer is available now, which wasn't available back then. So I think this is some of the developments that are coming up out of this. That new things can be taken, can be new developments, maybe taken from that craft. Maybe they can work in now. What I said that the being itself was part of the propulsion system, part of the UFO itself.
 
 [01:56:50] Art Bell:  
 Well, that also is interesting because, Dr. Alexander, I'm sure you can confirm, we are beginning to work very seriously now on integration of pilots with our aircraft, they tell us, or I'm told, that there may come a time soon when a pilot will simply think commands for the aircraft. Is that ongoing research?

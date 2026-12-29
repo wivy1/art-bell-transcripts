@@ -1529,7 +1529,19 @@ And there, yeah, I understand with what's going on, and so they're reporting a t
 Well, I suspected they're pretty much. I'd say within an hour or two they'd probably know conclusively. But I believe I also heard something on MSNBC. But I flipped back and forth between all the channels, so I didn't really get to see how that turned out. But like I said, I just wanted to inform you, and that's about it.
 
 [02:23:57] Art Bell:  
-Okay, I appreciate it, sir. I've now heard that from two callers, and that's as far as it goes. I've heard it from two callers. So here's what I would say to you: I would say the apparent method of distribution is by the mail, or at least it would certainly seem that way in Florida. Now, based on that, I would say that media outlets around the country should now-what the hell do you do? How do you monitor your mail? I'm going to give some serious thought to it myself, and I imagine others who get mass mailings and you know mail from all over the country, as I do, will consider it. So we're all going to have to watch our mail, and I would think that would be an immediate cautionary note for everybody. A wildcard line, you're on the air. Hello. Hello. Yes, turn your radio off, please. There you go. Good for you. Where are you?
+Okay, I appreciate it, sir. I've now heard that from two callers, and that's as far as it goes. I've heard it from two callers. So here's what I would say to you: I would say the apparent method of distribution is by the mail, or at least it would certainly seem that way in Florida. Now, based on that, I would say that media outlets around the country should now-what the hell do you do? How do you monitor your mail? I'm going to give some serious thought to it myself, and I imagine others who get mass mailings and you know mail from all over the country, as I do, will consider it. So we're all going to have to watch our mail, and I would think that would be an immediate cautionary note for everybody. A wildcard line, you're on the air. Hello.
+
+[02:24:51] Caller 16:  
+Hello.
+
+[02:24:52] Art Bell:  
+Hello. Yes, turn your radio off, please.
+
+[02:24:55] Caller 16:  
+Okay.
+
+[02:24:55] Art Bell:  
+There you go. Good for you. Where are you?
 
 [02:24:57] Caller 16:  
 Phoenix.

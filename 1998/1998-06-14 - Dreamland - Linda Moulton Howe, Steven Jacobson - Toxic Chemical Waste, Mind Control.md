@@ -531,10 +531,10 @@ And Wag the Dog was the story about the president getting involved in a sex scan
 I know. I saw the movie and I followed the scandal.
 
 [00:49:51] Steven Jacobson:  
-Okay, that the parallels between what was actually happening and that movie are somewhat uncanny because of the amount of time that it takes to prepare a film before it goes into distribution. That get a question: Is it coincidence? Well, yeah.
+Okay, that the parallels between what was actually happening and that movie are somewhat uncanny because of the amount of time that it takes to prepare a film before it goes into distribution. That get a question: Is it coincidence?
 
 [00:50:08] Art Bell:  
-Why should we not imagine it's coincidence?
+Well, yeah. Why should we not imagine it's coincidence?
 
 [00:50:11] Steven Jacobson:  
 Pardon?
@@ -630,7 +630,7 @@ That's right.
 The other economic system is a credit system.
 
 [00:55:38] Art Bell:  
-Right.
+Correct.
 
 [00:55:38] Steven Jacobson:  
 And credit is simply an idea. It's not tangible. It doesn't exist, and that's where the problem lies in that system. It's all

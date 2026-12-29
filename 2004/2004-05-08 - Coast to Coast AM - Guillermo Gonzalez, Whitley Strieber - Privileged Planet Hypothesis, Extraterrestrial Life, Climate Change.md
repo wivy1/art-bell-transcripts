@@ -20,7 +20,13 @@ Well, these are going to be very exciting times, aren't they? I mean, the movie 
 Yeah, 20 days in the film, and you know, there's so much else, so much going on. Before we continue, There's something I didn't mention to you when we were talking before the program that I must bring up. That is in Linda Moulton Howe's Dreamland report this week. She talks to one of the key scientists on the Mars Express program, and apparently, in either July in Paris or in September at another conference, they are going to announce that there is does seem to be life on Mars.
 
 [00:05:49] Art Bell:  
-Isn't that awesome? You know, I guess there was a day some years ago when I would have been quite shocked. But I mean, the discovery of water. The discovery of the basic building blocks for life, and I assume they're talking about small life, microscopic.
+Mm-hmm!
+
+[00:05:50] Whitley Strieber:  
+Isn't that awesome?
+
+[00:05:51] Art Bell:  
+Um, you know, I guess there was a day some years ago when I would have been quite shocked. But I mean, the discovery of water. The discovery of the basic building blocks for life, and I assume they're talking about small life, microscopic.
 
 [00:06:07] Whitley Strieber:  
 Well, they don't actually know what they're talking about. They're talking about. They're talking about.
@@ -35,7 +41,13 @@ What?
 You want to just let that statement stop and stand right there?
 
 [00:06:21] Whitley Strieber:  
-Well, I. They don't know what they're talking about, but that's what the scientific community does: is they talk about what they don't know. And right now, there are molecules of formaldehyde, ammonia, and benzene turning up in the analysis of the atmosphere by the Mars Express spacecraft, these chemicals can't. They really are a side effect of life processes. There's nothing else that causes them. And when you add to that methane, and also they're very short lived. In other words, they don't. They're created and then they dissipate. So they, it's, it just really couldn't be anything else.
+Well, I. They don't know what they're talking about, but that's what the scientific community does: is they talk about what they don't know. And right now, there are molecules of formaldehyde, ammonia, and benzene turning up in the analysis of the atmosphere by the Mars Express spacecraft,
+
+[00:06:44] Art Bell:  
+Mm-hmm.
+
+[00:06:45] Whitley Strieber:  
+And these chemicals can't. They really are a side effect of life processes. There's nothing else that causes them. And when you add to that methane, and also they're very short lived. In other words, they don't. They're created and then they dissipate. So they, it's, it just really couldn't be anything else.
 
 [00:07:07] Art Bell:  
 I'm not surprised. There's life on Mars. Now, this will have a great deal of meaning for a lot of people. It will disturb some people.
@@ -533,7 +545,13 @@ There are two main sources of these impactors. One is asteroids from the asteroi
 Producing a big enough bang to actually throw something into space.
 
 [00:50:16] Guillermo Gonzalez:  
-Oh yes, and the escape velocity of the Earth is 11 kilometers a second, and there would be sufficient energy in the impact to blast off the surface. And the stuff right at the surface of the Earth will be the stuff that's least shocked, and so that's the stuff that will be most likely to survive. And of course, it's stuff at the surface that would contain the life. And another thing is that when the impactor is slicing through the atmosphere and just and then it hits the surface, it moves so fast through the atmosphere it actually makes a hole in the atmosphere.
+Oh yes, and the escape velocity of the Earth is 11 kilometers a second, and there would be sufficient energy in the impact to blast off the surface. And the stuff right at the surface of the Earth will be the stuff that's least shocked, and so that's the stuff that will be most likely to survive. And of course, it's stuff at the surface that would contain the life.
+
+[00:50:36] Art Bell:  
+Mm-hmm.
+
+[00:50:36] Guillermo Gonzalez:  
+And another thing is that when the impactor is slicing through the atmosphere and just and then it hits the surface, it moves so fast through the atmosphere it actually makes a hole in the atmosphere.
 
 [00:50:46] Art Bell:  
 Mm-hmm.
@@ -969,7 +987,13 @@ Well, I do think there's pretty good evidence that the mind is immaterial. John 
 While a patient is conscious, yes,
 
 [01:21:08] Guillermo Gonzalez:  
-And the patient is made to move his arm because a certain part of his brain is stimulated, but the patient says, "I didn't do that." That came from the outside, and so it was not equivalent to the just stimulating the brain like this externally, physically, is not equivalent to affecting the I of a person.
+And the patient is made to move his arm because a certain part of his brain is stimulated, but the patient says, "I didn't do that."
+
+[01:21:17] Art Bell:  
+Mm-hmm.
+
+[01:21:18] Guillermo Gonzalez:  
+That came from the outside, and so it was not equivalent to the just stimulating the brain like this externally, physically, is not equivalent to affecting the I of a person.
 
 [01:21:27] Art Bell:  
 So they haven't stuck a wire into the I part yet.
@@ -993,7 +1017,13 @@ I'd recommend somebody, a philosopher, J.P. Moreland, who's written about this. 
 But are there metaphysical aspects to your research, any at all, that you've run into?
 
 [01:22:12] Guillermo Gonzalez:  
-In terms of the particular hypothesis that we present, it does have metaphysical implications.
+In terms of the particular hypothesis that we present,
+
+[01:22:16] Art Bell:  
+Mm-hmm.
+
+[01:22:16] Guillermo Gonzalez:  
+it does have metaphysical implications.
 
 [01:22:18] Art Bell:  
 In what sense?
@@ -1473,7 +1503,13 @@ Okay, go ahead.
 Okay, the comment is: How come your guest, being an individual who has gone from both sides of the spectrum, being a ufologist and now a scientist, he was very quick, or should I say, was determined to, you know, advise the government into removing funding from the SETI programs and all that?
 
 [01:57:45] Art Bell:  
-Okay, hold on a second. First of all, he didn't say he was a ufologist so much as he said he looked at ufology for a while. Isn't that correct, Professor?
+Okay, hold on a second. First of all, he didn't say he was a ufologist so much as he said he looked at ufology for a while.
+
+[01:57:54] Guillermo Gonzalez:  
+That's right.
+
+[01:57:54] Art Bell:  
+Isn't that correct, Professor?
 
 [01:57:55] Guillermo Gonzalez:  
 That's correct.

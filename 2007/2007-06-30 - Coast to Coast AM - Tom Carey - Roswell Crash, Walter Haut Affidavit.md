@@ -754,8 +754,8 @@ Yes, of course. I knew it. I knew of its existence, but when I actually read it,
 [01:28:11] Art Bell:  
 I don't. I believe it word for word, completely. I believe it, Tom. It's as simple as that. We've been visited. Wow.
 
-[01:28:22] Tom Carey:  
-Certainly, this. I don't. I don't know about other cases, but certainly the Roswell case, to me, is a case of that strongly suggests. I can only use those words strongly suggest as an investigator, a case of alien visitation. It's the simplest explanation to use Occam's razor that explains the data. Anything else, you have to go far afield to make it fit. The wealth of information that we have, the only thing that fits is a an extraterrestrial craft and crew.
+[01:28:21] Tom Carey:  
+Well, certainly this- I don't. I don't know about other cases, but certainly the Roswell case, to me, is a case of that strongly suggests. I can only use those words strongly suggest as an investigator, a case of alien visitation. It's the simplest explanation to use Occam's razor that explains the data. Anything else, you have to go far afield to make it fit. The wealth of information that we have, the only thing that fits is a an extraterrestrial craft and crew.
 
 [01:29:05] Art Bell:  
 Yeah, obviously. Tom, do you know offhand? You know, and I'm reaching out on the edge now. But during the telepathic communication, you indicated that the creature said it accepted its fate.
@@ -1382,7 +1382,7 @@ Wow!
 So I've known that since 1989, and-
 
 [02:07:13] Art Bell:  
-Your dad was- now, let me get this straight. Your dad was a witness to the same thing that Walter Haut was?
+Your, your dad was- now, let me get this straight. Your dad was a witness to the same thing that Walter Haut was?
 
 [02:07:21] Caller 8 (John):  
 No, he didn't. He didn't ever say he saw the bodies. He just saw the material being loaded onto the B-29.

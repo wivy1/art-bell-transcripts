@@ -258,7 +258,19 @@ Uh huh.
 Nevada. Eight nine zero four eight.
 
 [00:27:35] Caller 4 (Leonard):  
-Eight nine zero four eight. All righty. I will look for it. Be looking about next Thursday or Friday, and your back problems will be over soon.
+Eight nine zero four eight.
+
+[00:27:38] Art Bell:  
+Mm-hmm.
+
+[00:27:39] Caller 4 (Leonard):  
+All righty.
+
+[00:27:40] Art Bell:  
+I will look for it.
+
+[00:27:41] Caller 4 (Leonard):  
+Be looking about next Thursday or Friday, and your back problems will be over soon.
 
 [00:27:45] Art Bell:  
 All right, my friend.
@@ -1883,7 +1895,19 @@ Well, hold on, hold on. Let him answer. I'm sorry. Let him answer that. Ed.
 No problem.
 
 [02:18:59] Edward A. Dames:  
-Well, I have to dissect that a little bit. First of all, we're not dealing with an experience; we're dealing with a skill. It's strictly a skill. Okay. Period. It's not an experience. No. Once it becomes experience, you lose your target. You get caught up in the drama, and there it all falls to pieces.
+Well, I have to dissect that a little bit. First of all, we're not dealing with an experience; we're dealing with a skill. It's strictly a skill.
+
+[02:19:06] Caller 14:  
+Okay.
+
+[02:19:06] Edward A. Dames:  
+Period. It's not an experience. No. Once it becomes experience, you lose your target. You get-
+
+[02:19:12] Caller 14:  
+Okay.
+
+[02:19:12] Edward A. Dames:  
+-caught up in the drama, and there it all falls to pieces.
 
 [02:19:15] Caller 14:  
 Okay. And then the second thing I was hoping you could comment on the strange scripture in the Gospel of Matthew 4:16 that Jesus actually wore a fishnet speedo. 4:16 in Matthew. It's a really strange verse. It's right there that Jesus wore a fishnet speedo. You know, you were talking about Revelations earlier. So I was maybe hoping that you know, in your surrender and your remote viewing, you might understand what was really going on there.

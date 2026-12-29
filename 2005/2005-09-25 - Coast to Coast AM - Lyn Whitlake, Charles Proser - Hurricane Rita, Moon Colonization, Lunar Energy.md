@@ -998,7 +998,13 @@ Yes.
 You agree with that?
 
 [01:23:12] Charles Proser:  
-Yeah, Brad Edwards is a friend of mine. He's working on it. He's raising money for it right now. He's got a company called Carbon Designs. They've been doing the work. They've been, I think, they have carbon nanotubes, maybe feet long at this point. Problem is, you need, no kidding, 52,000 -
+Yeah, Brad Edwards is a friend of mine. He's working on it. He's raising money for it right now. He's got a company called Carbon Designs. They've been doing the work. They've been, I think, they have carbon nanotubes, maybe feet long at this point. Problem is, you need -
+
+[01:23:29] Art Bell:  
+Yeah. No kidding.
+
+[01:23:30] Charles Proser:  
+62,000 -
 
 [01:23:32] Art Bell:  
 I know.
@@ -1007,7 +1013,13 @@ I know.
 Miles.
 
 [01:23:34] Art Bell:  
-But even if they're out to feet, that's from the nanoworld. Yes, pretty big jump. This would be an elevator, folks, right from the ground. I assume Chip that it would probably be at the equator. Would it be?
+But even if they're out to feet, that's, from the nanoworld, a -
+
+[01:23:37] Charles Proser:  
+Yes.
+
+[01:23:37] Art Bell:  
+Pretty big jump. This would be an elevator, folks, right from the ground. I assume Chip that it would probably be at the equator. Would it be?
 
 [01:23:48] Charles Proser:  
 It's yes. The equator gives you the proper area. Where they're looking at is right by that earthquake they just had. They're looking at the sea off the west coast of South America, because that's the place with the fewest storms and has the best weather. It would be at sea, so they could move it around in case of storms, anchored to something akin to a giant oil platform that floats and moves.

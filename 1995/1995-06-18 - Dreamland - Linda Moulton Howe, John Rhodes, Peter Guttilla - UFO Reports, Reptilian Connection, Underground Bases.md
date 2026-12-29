@@ -206,7 +206,13 @@ It's good to have you.
 It's good to have you too. And by the way, happy birthday! I got wind that it was your birthday on Saturday.
 
 [00:21:44] Art Bell:  
-It was indeed. Oh, it's a wonderful birthday, John. Wonderful. John, I don't know where to start. Tell us a little, if you would, about yourself. I guess first.
+It was indeed. Oh, it's a wonderful birthday, John.
+
+[00:21:47] John Rhodes:  
+Great.
+
+[00:21:47] Art Bell:  
+Wonderful. John, I don't know where to start. Tell us a little, if you would, about yourself. I guess first.
 
 [00:21:55] John Rhodes:  
 Okay.
@@ -276,7 +282,13 @@ There's an awful thought.
 So I mean,
 
 [00:27:29] Art Bell:  
-You know that- you're right. I mean, it would have national security implications, and now I suddenly understand even the alien question or the reptilian question aside, there would be national security reasons. Suddenly it dawned on me.
+You know that- you're right. I mean, it would have national security implications,
+
+[00:27:33] John Rhodes:  
+Absolutely.
+
+[00:27:33] Art Bell:  
+and now I suddenly understand even the alien question or the reptilian question aside, there would be national security reasons. Suddenly it dawned on me.
 
 [00:27:43] John Rhodes:  
 All the billions of dollars they had spent so far. Now they've just figured out that they've only done 50% of their job. So there had to be this large launch into being able to see who and what is underground at what depth and who they are. If, as I believe, there are other alien species coexisting here on this planet with us, they want to make sure not that these species are telling them where they are, but they want to be able to make sure of being able to verify themselves exactly who is where.
@@ -1338,7 +1350,13 @@ I agree.
 [01:52:00] John Rhodes:  
 And its muscular structure is so much more. I mean, more, much more profound than you could ever imagine. You'd feel so small and out of control that the first thing that goes is your knees. So, no, I wouldn't say that I'd be open for just anybody. I still feel that that's a violation.
 
-However, I believe that if we call upon our divine being within us during that time of an abduction, we can actually command in the name of that power within us for it to stop. I would not say that we're all victims. I think that many people, starting at childhood, give permission initially to be abducted because they have no fear and they have this great wonderment. And children do.
+However, I believe that if we call upon our divine being within us during that time of an abduction, we can actually command in the name of that power within us for it to stop. I would not say that we're all victims. I think that many people, starting at childhood, give permission initially to be abducted because they have no fear and they have this great wonderment.
+
+[01:52:37] Art Bell:  
+All right.
+
+[01:52:37] John Rhodes:  
+And children do.
 
 [01:52:39] Art Bell:  
 Look, we're out of time. There's never enough time. Give out your address and phone number one more time.

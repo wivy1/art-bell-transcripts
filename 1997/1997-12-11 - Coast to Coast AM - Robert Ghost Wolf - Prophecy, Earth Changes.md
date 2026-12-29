@@ -1226,7 +1226,13 @@ Right. Okay. And a second question: If indeed the whirlwinds, I believe it was t
 They come in with the fifth thunder.
 
 [02:15:32] Caller 2:  
-Oh, fifth. And it gets a little. Yeah. Are to appear? Would it not be safe to assume they are the vacuum of space piercing the atmosphere, then creating an icy downpour of huge chunks of frozen water, some as big as cars, that similar to what happened in the Bikini Islands after they test very large megaton nuclear bombs?
+Oh, fifth. Fifth, I'm sorry.
+
+[02:15:33] Robert Ghost Wolf:  
+And it gets a little-
+
+[02:15:34] Caller 2:  
+Yeah. Are to appear? Would it not be safe to assume they are the vacuum of space piercing the atmosphere, then creating an icy downpour of huge chunks of frozen water, some as big as cars, that similar to what happened in the Bikini Islands after they test very large megaton nuclear bombs?
 
 [02:15:52] Robert Ghost Wolf:  
 I think that's a possibility in the future. They talk about strange sheets of ice that fall from the sky, but the I wouldn't give it an all.

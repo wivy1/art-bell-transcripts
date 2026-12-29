@@ -65,7 +65,13 @@ We don't do much with it. We just use it to heat up the place.
 Well, I've got solar power here, and wind power is sufficient to power my house. And I'm not suggesting that everybody do that. But you know, Seth, if only a tiny percentage of people actually put in a little bit of solar power to augment what they've got now, we wouldn't have a crisis.
 
 [00:05:49] Seth Shostak:  
-Well, that's true. The crisis is only at the few percent level. Yeah. I mean, you know, it isn't that we need twice as much power as we have. We need, you know, a few percent more, 5% more, 10% more.
+Well, that's true. The crisis is only at the few percent level. I mean,
+
+[00:05:52] Art Bell:  
+Yeah.
+
+[00:05:52] Seth Shostak:  
+you know, it isn't that we need twice as much power as we have. We need, you know, a few percent more, 5% more, 10% more.
 
 [00:05:58] Art Bell:  
 Yeah, these people are clueless. And anyway, I was about to express my love affair with satellite dishes. Now, a lot of people will not understand how a person could have a love affair with satellite dishes, but I've been working with them, oh, 20, 25 years now, something like that. And people need to understand how it sounds stupid, but they're scientifically precise. Every part of a satellite dish is designed to reflect signal to a little tiny area out there where the low noise amplifier or whatever is positioned. And so they have- they're scientifically pure. And I've always looked at satellite dishes and sort of felt a love. Do you share that?
@@ -1333,7 +1339,13 @@ No, actually, it'd be longer.
 How long?
 
 [01:24:17] Seth Shostak:  
-Well, to begin with, if you're doing this down at Arecibo, because Arecibo is a telescope that points pretty much straight up, you can't follow stars across the sky because of the Earth's rotation. Of course, they move around. Yeah. You can't follow them too long. You can follow them for on the order of two hours.
+Well, to begin with, if you're doing this down at Arecibo, because Arecibo is a telescope that points pretty much straight up, you can't follow stars across the sky because of the Earth's rotation. Of course, they move around.
+
+[01:24:29] Art Bell:  
+Yeah.
+
+[01:24:29] Seth Shostak:  
+You can't follow them too long. You can follow them for on the order of two hours.
 
 [01:24:33] Art Bell:  
 Yes.
@@ -1726,7 +1738,13 @@ Okay. Let's say they're in Miami, so they're you know they're like three or four
 Somehow I don't think so, Seth.
 
 [01:41:02] Seth Shostak:  
-Okay. All right. They got their own jet. Yeah. Right. It's parked on the driveway in front of their homes, and they're down there in four hours. I don't think they can do it much sooner than that because you have to drive. You can't land a plane there.
+Okay. All right. They got their own jet.
+
+[01:41:06] Art Bell:  
+Yeah.
+
+[01:41:06] Seth Shostak:  
+Right. It's parked on the driveway in front of their homes, and they're down there in four hours. I don't think they can do it much sooner than that because you have to drive. You can't land a plane there.
 
 [01:41:15] Art Bell:  
 Well, you're already at least a day or two days into this by then. So what's four hours?
@@ -2067,7 +2085,13 @@ Ah, good idea. They're going to tell you how to build this faster-than-light com
 Yeah, absolutely. If not the chair, you know, in the machine,
 
 [02:00:29] Seth Shostak:  
-The chair, so you can go there. Well, if that's the case, then all bets are off. I think that the answer to the gentleman's question is that probably doesn't matter too much what you say. It's just going to, you know, for 2,000 years, everybody's going to be wondering what's going to happen, and it'll be just sort of a national pastime. But this faster-than-light machine, you know, that was one problem I had with Contact. They tell you build this machine, and you can come visit. Yeah. You know, it's going to take some pretty sophisticated science and technology to build a machine like that. And I try and picture us somehow being in touch with the Neanderthals and telling them, "Look, we want you guys to build this Pentium computer, and here are the plans." You know, those Neanderthals weren't all that stupid, but they're going to have a hard time putting together Pentium, no matter how good the plans are.
+The chair, so you can go there. Well, if that's the case, then all bets are off. I think that the answer to the gentleman's question is that probably doesn't matter too much what you say. It's just going to, you know, for 2,000 years, everybody's going to be wondering what's going to happen, and it'll be just sort of a national pastime. But this faster-than-light machine, you know, that was one problem I had with Contact. They tell you build this machine, and you can come visit. But
+
+[02:00:55] Art Bell:  
+Yeah.
+
+[02:00:56] Seth Shostak:  
+you know, it's going to take some pretty sophisticated science and technology to build a machine like that. And I try and picture us somehow being in touch with the Neanderthals and telling them, "Look, we want you guys to build this Pentium computer, and here are the plans." You know, those Neanderthals weren't all that stupid, but they're going to have a hard time putting together Pentium, no matter how good the plans are.
 
 [02:01:20] Art Bell:  
 Caller, thank you very much. All right, all right, you're welcome. Thank you. Huh. Well, I suppose that's true, but I would assume that we would have the materials on the planet to probably do that, or they. When maybe we wouldn't. What do I?

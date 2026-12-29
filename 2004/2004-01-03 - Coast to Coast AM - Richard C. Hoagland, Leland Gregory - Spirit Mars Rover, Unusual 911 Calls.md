@@ -2972,25 +2972,40 @@ Uh huh. Bye bye.
 I could swear it was the sirens that probably made the snake release the finger. It sounded just like when the sirens got there.
 
 [01:49:33] Leland Gregory:  
-What I like is that the mom is bitching at him. I told you he shouldn't just feed him one mouse.
+What I like is that the mom is bitching at him.
 
-[01:49:38] Art Bell:  
-You know, we should have told him. What got me was yo in the background. My favorite.
+[01:49:36] Art Bell:  
+Oh, man.
+
+[01:49:36] Leland Gregory:  
+I told you you shouldn't just feed him one mouse, you know.
+
+[01:49:39] Art Bell:  
+What got me-
+
+[01:49:39] Leland Gregory:  
+We should've told him.
+
+[01:49:40] Art Bell:  
+What got me was "Yow!" in the background.
 
 [01:49:44] Leland Gregory:  
-He's eating my finger.
+My favorite is "He's eating my finger."
 
 [01:49:46] Art Bell:  
 Did he really say that? I didn't hear that.
 
 [01:49:49] Leland Gregory:  
-Yeah, he's like, see, I think he's swallowing my finger.
+Yeah, he's like, see, I think he said, "He's swallowing my finger."
 
 [01:49:53] Art Bell:  
-Swallowing my finger. All right, hold on a second. Let's listen one more time. I heard none of that. I was listening to the pain. Mom,
+He's swallowing my finger? All right, hold on a second. Let's listen one more time. I heard none of that. I was listening to the pain.
+
+[01:50:00] Unknown Speaker 18 (recording):  
+Nine one one.
 
 [01:50:01] Caller 14 (recording):  
-Stop my son, and she won't let go.
+Got my son, and she won't let go.
 
 [01:50:03] Unknown Speaker 18 (recording):  
 So is it a snake?
@@ -3071,7 +3086,19 @@ Yeah.
 He's swallowing my finger.
 
 [01:50:59] Art Bell:  
-He's swallowing my finger. Oh man. Ah, geez. Well, it doesn't sound like a good idea to have a snake as a pet. Although, actually, I'm told, to be fair, they do make good good pets. Except, I guess, you know, when they're swallowing your fingers. Moments like that. Yeah. All right. Well, we accidentally played the next track, which was a guy stuck while he was breaking into a house. Right.
+He's swallowing my finger. Oh man. Ah, geez. Well, it doesn't sound like a good idea to have a snake as a pet. Although, actually, I'm told, to be fair, they do make good good pets. Except, I guess, you know, at-
+
+[01:51:16] Leland Gregory:  
+When they're swallowing your fingers.
+
+[01:51:17] Art Bell:  
+Moments like that. Yeah. Sheesh. All right. Well, we accidentally played the next track, which was a guy stuck while he was-
+
+[01:51:28] Leland Gregory:  
+Yeah, he was-
+
+[01:51:28] Art Bell:  
+Breaking into a house, right?
 
 [01:51:29] Leland Gregory:  
 Right. He was calling nine one one because he was stuck in the window of a house he was breaking into.
@@ -3779,7 +3806,13 @@ So that actually was a. Oh, I don't know.
 Basically a prank call.
 
 [02:16:05] Art Bell:  
-A prank call. Yeah. I'll be darned.
+A prank call.
+
+[02:16:06] Leland Gregory:  
+Yeah.
+
+[02:16:06] Art Bell:  
+I'll be darned.
 
 [02:16:07] Leland Gregory:  
 But yeah, that is probably the most requested one, and we went ahead and put that on our website at `realwacky.com`, if people want to go listen to it, or if they want to buy Wacky 911, the audio, this audio CD, which of course is only available at the website at `realwacky.com`, and it's also we have two versions. We have it on the censored version that you aired, and then the uncensored version. So please use caution when ordering.

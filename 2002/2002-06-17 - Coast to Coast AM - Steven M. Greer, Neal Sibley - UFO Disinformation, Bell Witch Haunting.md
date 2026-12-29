@@ -906,7 +906,7 @@ Do we know what it was saying or doing?
 Yes, we do because it was that. That information was released in 1935 by John Bell Jr.'s grandson. It was not released until then because the family wanted to distance themselves.
 
 [01:18:27] Art Bell:  
-Why? I bet. In what form did he?
+Why, I bet. In what form did he release-
 
 [01:18:29] Neal Sibley:  
 In 1935, Doctor Bell, I think he was a neurosurgeon in Nashville.
@@ -2258,13 +2258,28 @@ Oh, thank you.
 Oh, cool. Hey, to your guest, Neal. This is a wild story right here, and I was just wondering, the origin of this. Does this have anything to do, just like the Kennedys? You know how they've been cursed for about 80 years. Do you think you see any significance in it with that, to with this Bell story versus the Kennedy story?
 
 [02:39:27] Neal Sibley:  
-Well, I'm not. I'm not really sure. I understand. I think maybe what you're saying, referring to a verse in the Bible where, okay, no, the sin of the father will go down three generations.
+Well, I'm not. I'm not really sure I understand. I think maybe what you're saying, referring to a verse in the Bible where-
+
+[02:39:37] Caller 3:  
+Okay, no, it's not-
+
+[02:39:37] Neal Sibley:  
+The sin of the father will go down three generations.
 
 [02:39:39] Art Bell:  
-Yeah, he's referring to family curses. They're like a family, exactly, like the Kennedys.
+Yeah, he's referring to family curses.
+
+[02:39:42] Caller 3:  
+Yeah, like a family c- Exactly.
+
+[02:39:42] Art Bell:  
+Like, like the Kennedys.
+
+[02:39:44] Caller 3:  
+Yeah.
 
 [02:39:44] Neal Sibley:  
-Yeah, I don't. You know, I don't know how that fits into the biblical view. I'm really probably not qualified to.
+I don't. You know, I don't know how that fits into the biblical view. I'm really probably not qualified to.
 
 [02:39:54] Art Bell:  
 Oh no, I'm not.

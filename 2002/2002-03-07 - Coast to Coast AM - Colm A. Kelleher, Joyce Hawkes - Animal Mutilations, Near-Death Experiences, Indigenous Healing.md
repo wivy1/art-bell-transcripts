@@ -254,7 +254,13 @@ The press covered it really, really well. Actually, very fairly, and-
 How heavily did they lean on the cult aspect?
 
 [00:23:46] Colm A. Kelleher:  
-Not very heavily at all. Amazing. Because there was a lot of simultaneous lights in the sky, and in fact, there were some pretty spectacular photographs of lights zigzagging in the sky that were taken over that area of Arkansas during that period. So, they leaned the opposite, away from the cult activity and towards some kind of unknown phenomena that were connected with those lights.
+Not very heavily at all.
+
+[00:23:49] Art Bell:  
+Amazing.
+
+[00:23:49] Colm A. Kelleher:  
+Because there was a lot of simultaneous lights in the sky, and in fact, there were some pretty spectacular photographs of lights zigzagging in the sky that were taken over that area of Arkansas during that period. So, they leaned the opposite, away from the cult activity and towards some kind of unknown phenomena that were connected with those lights.
 
 [00:24:13] Art Bell:  
 But they were willing to actually admit that much: some unknown phenomena associated with the lights.
@@ -419,7 +425,13 @@ Yes.
 Any of these cases that that come in that are that involve low-flying large objects, and they're still coming in, we're still getting them. Then it's pretty obvious that either the radar is picking them up, and they're ours, or the radar is picking up and they're not ours.
 
 [00:38:35] Art Bell:  
-Here's what I would say. You're right. We have a lot of fighter aircraft in the skies over the US. They're spending an incredible amount of money doing it. Yeah. As a matter of fact, interceptors ready to go at altitude, ready to chase anything that might show up. So you got to wonder.
+Here's what I would say. You're right. We have a lot of fighter aircraft in the skies over the US. They're spending an incredible amount of money doing it.
+
+[00:38:47] Colm A. Kelleher:  
+Yeah.
+
+[00:38:48] Art Bell:  
+As a matter of fact, interceptors ready to go at altitude, ready to chase anything that might show up. So you got to wonder.
 
 [00:38:56] Colm A. Kelleher:  
 That's right.
@@ -1394,7 +1406,19 @@ When the bullet hits bones, definite cellular changes immediately occur. When wh
 I have.
 
 [01:44:39] Art Bell:  
-You have seen that, yes. Very remarkable movie. Yes. You recall in that movie, for the drama, I guess, or maybe it is real. She was in a small town, and the people who saw her do what she did were pretty much fundamentalist religious people who demanded of her that she say that the power that she was conduiting or using came from God, and she couldn't do that, and that resulted in great grief for herself and others. She could not bring herself to say that. What about you?
+You have seen that, yes.
+
+[01:44:42] Joyce Hawkes:  
+Very-
+
+[01:44:42] Art Bell:  
+Remarkable movie.
+
+[01:44:44] Joyce Hawkes:  
+Yes.
+
+[01:44:45] Art Bell:  
+You recall in that movie, for the drama, I guess, or maybe it is real. She was in a small town, and the people who saw her do what she did were pretty much fundamentalist religious people who demanded of her that she say that the power that she was conduiting or using came from God, and she couldn't do that, and that resulted in great grief for herself and others. She could not bring herself to say that. What about you?
 
 [01:45:22] Joyce Hawkes:  
 That's not a problem for me. I view it as God, but not in a religious sense. As the work I've done with healers all over the world in very different religions,

@@ -991,7 +991,7 @@ And the Belize government welcomes this.
 Oh, they do. The Belize government is one of the few countries in the world that did not sign the MLAT, the Mutual Legal Assistance Treaty, and they want no part of any inquiries by the U.S. government.
 
 [01:02:49] Art Bell:  
-Uh huh. So I would Belize deport you back to the U.S. for any reason?
+Uh huh. So I would- would Belize deport you back to the U.S. for any reason?
 
 [01:02:58] Edmund Pankau:  
 Only if you committed a major felony, and you know the U.S. really pushed for it.

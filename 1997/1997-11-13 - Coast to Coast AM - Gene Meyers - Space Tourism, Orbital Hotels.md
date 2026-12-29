@@ -389,7 +389,13 @@ Exactly.
 And every time I ask somebody at NASA or wherever else about it, they go, "Well, we don't really have anything to say about that."
 
 [00:52:22] Gene Meyers:  
-They're very prudish about that. Yeah, they've actually sent a married couple up on the shuttle. There was a flight about four years ago that just happened that two of the that went up were married, and there was a lot of talk among the ground crews. These two were trying to find, you know, some secluded little corner with the acquiescence of the rest of the crew to do some high level experimentation. Experimentation, yeah, for a hundred mile high club, you know, be the first charter members or something like that. But I've never been able to get any information back from the astronauts that I've spoken with or the ground crews. They also point out that the astronauts, generally on the flights, the astronauts their time schedule is so tight they're actually controlled from minute to minute as to what experiments they're supposed to do what they're supposed to fire that that it would be hard for them.
+They're very prudish about that.
+
+[00:52:22] Art Bell:  
+Yeah.
+
+[00:52:23] Gene Meyers:  
+They've actually sent a married couple up on the shuttle. There was a flight about four years ago that just happened that two of the astronauts that went up were married, and there was a lot of talk among the ground crews. These two were trying to find, you know, some secluded little corner with the acquiescence of the rest of the crew to do some high level experimentation. Experimentation, yeah, for a hundred mile high club, you know, be the first charter members or something like that. But I've never been able to get any information back from the astronauts that I've spoken with or the ground crews. They also point out that the astronauts, generally on the flights, the astronauts their time schedule is so tight they're actually controlled from minute to minute as to what experiments they're supposed to do what they're supposed to fire that that it would be hard for them.
 
 [00:53:18] Art Bell:  
 So they would have actually had to put it in the official schedule, right? Crew, rest of crew goes in one direction. Sex time, right?

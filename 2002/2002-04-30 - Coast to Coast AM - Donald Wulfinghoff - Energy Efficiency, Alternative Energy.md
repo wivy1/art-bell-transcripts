@@ -641,7 +641,13 @@ Yeah,
 Has a heck of an electric draw. However, that's for a relatively short period of time. That's for the length of time that she's washing your laundry, which is you know a couple of minutes every week. Whereas cooling and heating goes on forever.
 
 [01:05:28] Art Bell:  
-All right, we'll try and try this out for size. We're near Death Valley. Summer time temperatures. Summer excuse me. Summer time temperatures go to sometimes, hundred and seventeen, eighteen degrees during the worst part of the high summer here. Yep. So you can't live without cooling. You have. You must. You must have cooling.
+All right, we'll try and try this out for size. We're near Death Valley. Summer time temperatures. Summer excuse me. Summer time temperatures go to sometimes, hundred and seventeen, eighteen degrees during the worst part of the high summer here.
+
+[01:05:42] Donald Wulfinghoff:  
+Yep.
+
+[01:05:43] Art Bell:  
+So you can't live without cooling. You have. You must. You must have cooling.
 
 [01:05:48] Donald Wulfinghoff:  
 Absolutely. And the key to cooling is insulation and shading. Those two things more than anything else. Now, if you've got an existing house, what can you do?

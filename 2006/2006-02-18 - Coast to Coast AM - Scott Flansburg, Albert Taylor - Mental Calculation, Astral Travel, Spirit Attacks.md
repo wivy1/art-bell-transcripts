@@ -958,7 +958,13 @@ That's very excited.
 Yeah, that's very excited. It was wild.
 
 [01:05:09] Albert Taylor:  
-I think the most wonderful thing about it is, Art, is, you ceased to be a bystander and became an experiencer, and there aren't that many talk show hosts who are experiencers. So now you're coming from two different perspectives. First, you were kind of skeptical, as you should have been. But now, after you have experienced it, no matter how long you live, no matter how much time goes by, you will always remember that experience, and you will remember that it happened to you.
+I think the most wonderful thing about it is, Art, is, you ceased to be a bystander and became an experiencer, and there aren't that many talk show hosts who are experiencers. So now you're coming from two different perspectives. First, you were kind of skeptical, as you should have been. But now, after you have experienced it, no matter how long you live, no matter how much time goes by, you will always remember that experience,
+
+[01:05:31] Art Bell:  
+Of course.
+
+[01:05:31] Albert Taylor:  
+and you will remember that it happened to you.
 
 [01:05:34] Art Bell:  
 Yes, I yes, but you know what? I'm still kind of I don't know. I'm kind of skeptical. Maybe I'm not about this. I, you know, I try to remain skeptical.
@@ -1051,7 +1057,13 @@ Well, according to what you just said, while you can visit the future and you ca
 Well, I couldn't change what happened to me. I mean, maybe not. I don't believe everything is etched in stone, but there are some things because I truly believe that life is a learning experience for more than just my soul, and other souls have agreed to have these experiences, and I'm just part of that. So certain things are going to happen to them that needs to happen because it's their desire and their purpose. So maybe I'm connected to that in some kind of way, and I can't influence that, and it's going to manifest anyway. So I pretty much end up going along for the ride.
 
 [01:11:24] Art Bell:  
-All right, the majority of this audience has probably had the beginnings of an OBE. Describe the various beginnings that you can have. A very typical beginning if you're lying in bed, and you're sort of on the edge of nowhere, near asleep. And what do you feel that could become a true, full-blown OBE if you get comfortable with it and push it? How does it begin?
+All right, the majority of this audience has probably had the beginnings of an OBE.
+
+[01:11:30] Albert Taylor:  
+Mm-hmm.
+
+[01:11:31] Art Bell:  
+Describe the various beginnings that you can have. A very typical beginning if you're lying in bed, and you're sort of on the edge of nowhere, near asleep. And what do you feel that could become a true, full-blown OBE if you get comfortable with it and push it? How does it begin?
 
 [01:11:53] Albert Taylor:  
 Well, the slower you go through the process of disconnecting, the more things you experience. The faster you go through, the fewer things. So let's talk about the slow, slow part of it. The first thing you would probably experience would be the paralysis, and that would be because your soul is disconnected from the physical body. But it doesn't mean that it's just hovering there and not connected to anything. It's connected to what Robert Monroe calls the second body, or what metaphysicians call the astral body. The next thing that you would feel is because the physical body vibrates at a very low rate, and the astral body vibrates at a higher rate.
@@ -1705,7 +1717,13 @@ Are you going to write another book?
 I'm, you know, I've been working on Soul Traveler 2 and got sidetracked, and I'm also now I'm working on paranormal research investigator. It's called Diary of a Paranormal Research Investigator. So I am working on two books right now, in between writing the screenplays and things that I'm doing. But I'm working on it. I know it's been a while, but it's - life has its way of, you know, kind of guiding you down different paths.
 
 [01:43:26] Art Bell:  
-It does, and it sounds almost as though you've left Soul Traveler 2, and you're moving in a different direction.
+It does,
+
+[01:43:27] Albert Taylor:  
+Yeah.
+
+[01:43:27] Art Bell:  
+and it sounds almost as though you've left Soul Traveler 2, and you're moving in a different direction.
 
 [01:43:32] Albert Taylor:  
 It you know a little bit. I'm still having out-of-body experiences once a week, Art, whether I try to or not.
@@ -1807,7 +1825,19 @@ Are you following the work at Princeton?
 No, I'm not up to speed on that.
 
 [01:47:00] Art Bell:  
-Oh, man. Oh my goodness! The Human Consciousness Project. You don't know about that?
+Oh -
+
+[01:47:00] Albert Taylor:  
+Fill me in.
+
+[01:47:01] Art Bell:  
+- my goodness! The Human Consciousness Project.
+
+[01:47:03] Albert Taylor:  
+Mm-hmm.
+
+[01:47:04] Art Bell:  
+You don't know about that?
 
 [01:47:05] Albert Taylor:  
 No, I haven't heard about that.
@@ -2503,7 +2533,7 @@ Right.
 But if you intend after you have one, the door swings open, so to speak, and it's up to you to pursue it. And it's easier the second time, and it gets easier the third time. So I suggest if you have one, then you can have a host of experiences if you aggressively pursue it.
 
 [02:13:23] Art Bell:  
-All right. First-time caller line, your turn with Albert Taylor.
+Mm-hmm. All right. First-time caller line, your turn with Albert Taylor.
 
 [02:13:27] Caller 6:  
 Hello. How are you both doing tonight?

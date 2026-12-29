@@ -266,10 +266,10 @@ Correct. Yeah, the implications of that one are fairly obvious. I don't need to 
 A little bit faster. Now you know I don't like the slower versions. Now that's just because I guess I've heard so much of it, but I really more clearly hear the regular speed version.
 
 [00:28:09] David John Oates:  
-Right. Well you're getting an ear for it too, and yeah we'll just keep it down to two speeds I think, especially when we get onto the NASA reversal. I've got so many to get through, and I just find it fascinating about what you said on the break about the hacker getting in and saying NASA reveal the truth because that's what will happen in very short time. Oh my.
+Right. Well you're getting an ear for it too, and yeah we'll just keep it down to two speeds I think, especially when we get onto the NASA reversal. I've got so many to get through, and I just find it fascinating about what you said on the break about the hacker getting in and saying NASA reveal the truth because that's what will happen in very short time.
 
-[00:28:29] Art Bell:  
-All right, let us for the sake of the new audience give them a couple of classics. Neil Armstrong, for example.
+[00:28:28] Art Bell:  
+Oh my. All right, let us for the sake of the new audience give them a couple of classics. Neil Armstrong, for example.
 
 [00:28:39] David John Oates:  
 Okay, Neil Armstrong's my favourite example. It was actually the very first reversal I ever found in the human speech back in 1984, and this one actually got me started on my career. And here we go with the forward section right now. Whoops! It's okay. We'll try this one more time. I'm sorry. Okay.
@@ -769,17 +769,29 @@ Oh my God! Isn't that amazing?
 [01:03:35] David John Oates:  
 Oh yes, yes indeed. Yeah, let me just do that again. Gibberish and then hello.
 
-[01:03:41] Art Bell:  
-Wow. Wow!
+[01:03:43] Art Bell:  
+Wow.
+
+[01:03:44] David John Oates:  
+Yeah.
+
+[01:03:45] Art Bell:  
+Wow!
 
 [01:03:46] David John Oates:  
 Isn't that amazing?
 
 [01:03:46] Art Bell:  
-Yes, that's amazing. That's absolutely amazing,
+Yes, that's amazing.
 
-[01:03:49] David John Oates:  
-And that's at three months. That's at three months of age, and previously hadn't found anything till four months of age. So that kind of throws my theory on the head.
+[01:03:48] David John Oates:  
+Yeah.
+
+[01:03:48] Art Bell:  
+That's absolutely amazing. And that's at three months.
+
+[01:03:50] David John Oates:  
+That's at three months of age, and previously hadn't found anything till four months of age. So that kind of throws my theory on the head.
 
 [01:03:57] Art Bell:  
 Well, to use my favorite expression, yikes!
@@ -2216,10 +2228,10 @@ They'd soon believe. They'd soon believe. Say? They'd soon believe,
 And they certainly are. You notice how clear these reversals are. I mean, far from the process of reducing the reversals, it almost seemed to clarify them. They'd soon believe.
 
 [02:28:27] Art Bell:  
-Yeah. Yeah.
+Yeah.
 
 [02:28:27] David John Oates:  
-Okay. The next one's an interesting one, and you've actually got a bit of process and noise in between, and so the reversal because his process has got that characteristic hiss sound to it, and this it actually breaks this reversal up. I wasn't going to play it on air, but we're doing so well, I will.
+Yeah. Okay. The next one's an interesting one, and you've actually got a bit of process and noise in between, and so the reversal because his process has got that characteristic hiss sound to it, and this it actually breaks this reversal up. I wasn't going to play it on air, but we're doing so well, I will.
 
 [02:28:53] Victor (recording):  
 In an overarching sense, these beings have been here before, and the program that they are forming upon the human race is is as old as the human race.

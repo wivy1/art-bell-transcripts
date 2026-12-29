@@ -1522,7 +1522,13 @@ Pierre Curie says he saw a table floating 4 feet in the air in the middle of the
 Yeah, we don't hear about that in school, do we?
 
 [01:47:27] Michael Cremo:  
-No, you don't. But I think it tends to point to the existence of a mind element. And then when you get into the medical literature on out-of-body experiences and things like that, I think you get a picture that there's a conscious self that can exist apart from the mind and the body made of ordinary matter.
+No, you don't.
+
+[01:47:29] Art Bell:  
+Mm.
+
+[01:47:29] Michael Cremo:  
+Uh, but I think it tends to point to the existence of a mind element. And then when you get into the medical literature on out-of-body experiences and things like that, I think you get a picture that there's a conscious self that can exist apart from the mind and the body made of ordinary matter.
 
 [01:47:49] Art Bell:  
 I wouldn't dispute that.
