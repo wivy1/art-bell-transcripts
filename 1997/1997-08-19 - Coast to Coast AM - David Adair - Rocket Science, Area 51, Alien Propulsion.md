@@ -29,10 +29,10 @@ If you break off those little ends with the blue tip, and you break off millions
 I did something a little bit different than that. I had
 
 [00:12:02] Art Bell:  
-More intelligent, no?
+More intelligent, no doubt.
 
 [00:12:03] David Adair:  
-No, those are what we call basement bombers. That was in these are the of how kids were learning to build rockets, and unfortunately, some kids lost eyes and fingers, and such on that.
+No, those are what we call basement bombers. That was in days of the- of how kids were learning to build rockets, and unfortunately, some kids lost eyes and fingers, and such on that.
 
 [00:12:15] Art Bell:  
 Oh yeah, don't try that at home.

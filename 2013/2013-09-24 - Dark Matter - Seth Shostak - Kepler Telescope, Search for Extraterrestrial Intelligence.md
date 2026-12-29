@@ -113,7 +113,19 @@ That's correct.
 Does it at all discourage you to begin to know that these planets are out there, and they're just like, well, not just like, but Earth-like, and yet we don't have a signal yet? I mean, the one is very exciting, and the other is, but we don't have a, you know, no signal yet.
 
 [00:26:32] Seth Shostak:  
-Yeah, well, that's true. On the other hand, how many of those planets that we found, and you know, the number is well, there's something like 900 that have been found that are for sure that they're there. But there are several thousand. Yeah, it's 900. Well, 900 is a big number. I mean, consider in 1994 there were zero. So today there are 900. But there are thousands more that have been found by the Kepler space telescope, Kepler, that are suspected of being planets. Not all of them will turn out to be planets, but probably 90% of them will. And so there are a few more thousand planets, but how many of them have we looked at carefully for a signal? And the answer to that is not too many, not too many, a few hundred. So, you know, I'm not discouraged by that. I still think the numbers are too small to allow me to get discouraged.
+Yeah, well, that's true. On the other hand, how many of those planets that we found, and you know, the number is well, there's something like 900 that have been found that are for sure that they're there. But there are several thousand.
+
+[00:26:45] Art Bell:  
+Man, that's a bunch.
+
+[00:26:46] Seth Shostak:  
+Yeah, it's 900. Well, 900 is a big number. I mean, consider in 1994 there were zero. So today there are 900.
+
+[00:26:52] Art Bell:  
+That's right.
+
+[00:26:54] Seth Shostak:  
+But there are thousands more that have been found by the Kepler space telescope, Kepler, that are suspected of being planets. Not all of them will turn out to be planets, but probably 90% of them will. And so there are a few more thousand planets, but how many of them have we looked at carefully for a signal? And the answer to that is not too many, not too many, a few hundred. So, you know, I'm not discouraged by that. I still think the numbers are too small to allow me to get discouraged.
 
 [00:27:23] Art Bell:  
 All right, all right. How about this question? You said there are 9 to 900 planets. Is SETI beginning to focus its antennas toward those planets? In other words, are we going to? Can you specifically point that carefully that you can point at those planets as you know likely targets?
@@ -843,7 +855,25 @@ Yeah, that's actually mild.
 Okay, that's coming through the wormhole. Now, if you want to send a message with a question for Seth, or even say nice things to him, you can go to `artbell.com`. There, you'll have to look for the wormhole. Now we're trying to get Keith to put it very prominently somewhere where you can see it, the wormhole, and you can type a message. It goes to Arizona. It goes through the wormhole, and it comes out right here on my computer in front of me, making it very easy for me to ask him the question. So there you have it. The wormhole at `artbell.com`, and I am indeed reading these like crazy. So, yeah, mild. I don't know about mild, but certainly not in agreement. When you read your emails, when you read feedback that comes to SETI, how much positive versus how much negative do you get?
 
 [01:41:09] Seth Shostak:  
-Well, the overwhelming, I would say, the positive greatly outweighs the negative, that's for sure. If I express skepticism in any sort of public forum, like this one, right, then I will get yeah, I will get a certain degree, a certain fraction, I should say, of the email the next day is going to be negative, and some of it is just people disagreeing, which is that's fine. I mean, that's what it's all about, really. Sometimes it's just you know sort of ad hominem attacks that you know the problem is is me as a human being kind of thing, and that's a little harder to take because after all, it's just an opinion. It would be like, well, never mind what it would be like. But and then occasionally there's the things that you actually get worried about because people get very emotional. I think that this is one of the more interesting aspects of the whole question of whether you know UFOs might be alien craft or not is why the subject is highly, highly emotional. Yeah.
+Well, the overwhelming, I would say, the positive greatly outweighs the negative, that's for sure. If I express skepticism in any sort of public forum,
+
+[01:41:21] Art Bell:  
+Uh-huh.
+
+[01:41:22] Seth Shostak:  
+Like this one,
+
+[01:41:23] Art Bell:  
+Right.
+
+[01:41:24] Seth Shostak:  
+Then I will get-
+
+[01:41:24] Art Bell:  
+Goes way up.
+
+[01:41:25] Seth Shostak:  
+Yeah, I will get a certain degree, a certain fraction, I should say, of the email the next day is going to be negative, and some of it is just people disagreeing, which is that's fine. I mean, that's what it's all about, really. Sometimes it's just you know sort of ad hominem attacks that you know the problem is is me as a human being kind of thing, and that's a little harder to take because after all, it's just an opinion. It would be like, well, never mind what it would be like. But and then occasionally there's the things that you actually get worried about because people get very emotional. I think that this is one of the more interesting aspects of the whole question of whether you know UFOs might be alien craft or not is why the subject is highly, highly emotional. Yeah.
 
 [01:42:10] Art Bell:  
 If they landed, would you fear for their safety?
@@ -1433,6 +1463,9 @@ Thank you.
 [02:26:38] Caller 6:  
 Mr. Shostak commented earlier this evening that he is still awaiting compelling or convincing evidence of UFO visitation. In my mind, at least, I think the evidence is overwhelming. But more importantly, I'd like to ask Mr. Shostak if he ever had an opportunity to speak with the renowned Harvard researcher, winner of the Pulitzer and Nobel Prize, Dr. John Mack, who, of course, spent many years researching the UFO enigma and eventually came to the firm conclusion that we are indeed being visited. So, thank you.
 
+[02:27:25] Seth Shostak:  
+Yeah.
+
 [02:27:25] Art Bell:  
 Okay, you're very welcome. And indeed, he did. So,
 
@@ -1599,7 +1632,13 @@ Sure.
 Seth, what is the most efficient and fastest way to send signals off the planet directed at other at whatever is out there, and the very first signal left the Earth, and whatever year it was, can you estimate how far out there that signal might be right now? Thanks a lot.
 
 [02:44:14] Art Bell:  
-Okay. Both really pretty good questions, actually. All right, the best way to send signals.
+Okay. Both really pretty good questions, actually. All right.
+
+[02:44:19] Seth Shostak:  
+Yeah, well, I think-
+
+[02:44:19] Art Bell:  
+The best way to send signals.
 
 [02:44:22] Seth Shostak:  
 Yeah, well, well, Roger that. Well, Roger. Yeah, the best way to send signals. I mean, we've already mentioned here tonight the Arecibo antenna down in Puerto Rico. You can go visit it, by the way. They have a great visitor center. It's a wonderful place. In fact, they're about to celebrate their 50th anniversary, believe it or not. But they have this big two. I think it's 2 megawatts these days. 2 million watt transmitter on that thing. It's a 1,000-foot-diameter antenna. Obviously, you know, you can't point at anything in the sky with that thing because you know it's fixed on the ground. So there's you know there's a only about a third of the sky can be aimed at with this thing, but hey, a third of the sky's a lot, and you could pick out something, and you could you know load up the transmitter and send something, and you know there's somebody at the SETI Institute who's interested in doing that. So that's what I would recommend because you got a big antenna, a powerful transmitter. So if you're talking about you know a signal that rates high on the S meter or whatever, I mean a really honking signal, and that's your deal. The second thing that you asked, you know, how far out are those earliest transmissions? Well, that's easy. Let's consider a signal that was sent out. Well, consider I Love Lucy. I think the first episode of I Love Lucy was 1953. I may be wrong about that, but I think that's it. Let's say it is 1953. That's 60 years ago. So those signals are now 60 light years into space because radio travels at the speed of light. So 60 light years out, and you may wonder, well, you know, how many stars is that? I mean, you know, how?
@@ -1620,7 +1659,25 @@ Well, well, you know, the loss going through the atmosphere. You know, it's only
 Right.
 
 [02:47:09] Seth Shostak:  
-So by the time you've gone 60 light years, it's gosh darn weak. However, right. However, and it wouldn't be detectable by any of the equipment that we have. But there is this about radio and light: you can find any signal if you have a big enough antenna. And so, if the aliens are willing to, yeah, yeah, because you eventually you collect enough of those photons that you can find the signal. And so, if the aliens, for example, if they're 60 light years away and they want to watch I Love Lucy because they like the humor, I mean, they'll have to build an antenna that's you know that have to cover a state.
+So by the time you've gone 60 light years, it's gosh darn weak. However-
+
+[02:47:13] Art Bell:  
+Right.
+
+[02:47:14] Seth Shostak:  
+However, and it wouldn't be detectable by any of the equipment that we have. But-
+
+[02:47:19] Art Bell:  
+Right, right.
+
+[02:47:19] Seth Shostak:  
+There is this about radio and light: you can find any signal if you have a big enough antenna. And so, if the aliens are willing to-
+
+[02:47:28] Art Bell:  
+Well-
+
+[02:47:29] Seth Shostak:  
+Yeah, yeah, because you eventually you collect enough of those photons that you can find the signal. And so, if the aliens, for example, if they're 60 light years away and they want to watch I Love Lucy because they like the humor, I mean, they'll have to build an antenna that's you know that have to cover a state.
 
 [02:47:47] Art Bell:  
 Seth, there would be a point where the signal effectively has disappeared.
@@ -1830,7 +1887,13 @@ And so once it starts heating, it's going to come close to the sun, right?
 It is. It's going to come. I mean, a lot closer than it is now. It's not going to you know. It's not going to skim it, but it's going to come closer. And you know, it may be that we'll well, for sure, we'll know more as it gets closer. But to actually know how big these things are is not entirely trivial because they're so small. You don't you never get a picture where you say, "Look at that rock, Bob." You know, it's obviously 400 yards wide. I mean, you know, to see something that size from a distance is quite hard. You really need a spacecraft to go out and get close to it.
 
 [03:02:29] Art Bell:  
-So it could either be very small or very big. We yeah at this point.
+So it could either be very small or very big. We-
+
+[03:02:33] Seth Shostak:  
+Yeah.
+
+[03:02:33] Art Bell:  
+At this point.
 
 [03:02:34] Seth Shostak:  
 Yeah, probably it's not very small because the fact that it's so luminous already means that it's not a tiny comet.

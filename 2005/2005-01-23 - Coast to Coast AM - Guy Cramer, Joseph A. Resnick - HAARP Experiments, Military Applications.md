@@ -377,7 +377,13 @@ Yes, sir. Possibility. I would like to say real quick that Sir Charles repeatedl
 And that it would have a heating effect of one one hundredth of a degree, I believe,
 
 [00:39:10] David Kagan:  
-Centigrade. Yes, I would just like to point out that according to the U.S. Office of Technological Assessment, a document that I still have right before me in my desk, it's titled "Solar Power Satellites." Anybody in your listening audience around the world can Google "Solar Power Satellites." Go up to an actual document that I printed out here, and it will explain that such a satellite, according to the magnitude that Sir Charles is speaking about, would induce heating of at least 23 milliwatts per square centimeter on the ground, which the document does state is enough to cook biological tissues and people, animals, and plants. I in no way wish to infringe on the success of the Space Island Group's solar power satellite deployment in 2012. My objective in writing Sunstroke is just to educate folks regarding some of these environmental concerns,
+Centigrade. Yes.
+
+[00:39:11] Art Bell:  
+Yeah.
+
+[00:39:11] David Kagan:  
+I would just like to point out that according to the U.S. Office of Technological Assessment, a document that I still have right before me in my desk, it's titled "Solar Power Satellites." Anybody in your listening audience around the world can Google "Solar Power Satellites." Go up to an actual document that I printed out here, and it will explain that such a satellite, according to the magnitude that Sir Charles is speaking about, would induce heating of at least 23 milliwatts per square centimeter on the ground, which the document does state is enough to cook biological tissues and people, animals, and plants. I in no way wish to infringe on the success of the Space Island Group's solar power satellite deployment in 2012. My objective in writing Sunstroke is just to educate folks regarding some of these environmental concerns,
 
 [00:40:09] Art Bell:  
 Possible dangers, even.

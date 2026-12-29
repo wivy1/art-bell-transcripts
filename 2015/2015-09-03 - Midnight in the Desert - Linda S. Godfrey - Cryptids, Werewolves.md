@@ -467,7 +467,13 @@ Mm-hmm. And I had taken pictures. I had some really interesting pictures, and my
 Really
 
 [00:58:05] Linda S. Godfrey:  
-Person there. Yes, in fact, it was so inexplicable. We searched the ditches. We searched all kinds of places. There was nobody there.
+Person there. Yes, in fact, it was so inexplicable. We searched the ditches. We searched all kinds of places.
+
+[00:58:12] Art Bell:  
+Wait, wait, wait, wait.
+
+[00:58:12] Linda S. Godfrey:  
+There was nobody there.
 
 [00:58:13] Art Bell:  
 You're telling me that you had a camera, even though the History Channel guy was pointed the wrong way. You had a camera. You had the presence of mind to take pictures.

@@ -878,7 +878,7 @@ Hi. My name is Michael. I'm on the TuneIn chat as well. Michael Mars. Shout out 
 Okay.
 
 [01:44:26] Caller 7 (Michael Mars):  
-Here's my experience. When I was young, I was about six years old. I used to sleep in a room with my sister, who was a year younger than me. And I don't know what time of night it was. I opened my eyes up. There was moonlight coming in through the window, and I looked. I opened my eyes and looked up. In between the two beds that we had, a figure that I can only describe, you know, being a kid, looked to me like the Jolly Green Giant, except like white, like a statue. Kind of like strange, like a Greek statue you might see, and it slowly turned down and like looked right down at me, and I just closed my eyes, pulled the covers over my head. I was terrified. But I don't know. Anyone else had anything similar to that? Your guests can think of
+Here's my experience. When I was young, I was about six years old. I used to sleep in a room with my sister, who was a year younger than me. And I don't know what time of night it was. I opened my eyes up. There was moonlight coming in through the window, and I looked. I opened my eyes and looked up. In between the two beds that we had, a figure that I can only describe, you know, being a kid, looked to me like the Jolly Green Giant, except like white, like a statue. Kind of like strange, like a Greek statue you might see, and it slowly turned down and like looked right down at me, and I just closed my eyes, pulled the covers over my head. I was terrified. But I don't know. Anyone else had anything similar to that your guest can think of?
 
 [01:45:16] Art Bell:  
 David.

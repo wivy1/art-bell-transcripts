@@ -246,10 +246,10 @@ We I've gone back, you know, over 14 years of research of pilots' claims of bein
 Really,
 
 [00:25:43] David Pares:  
-And the Bruce Gernon story from 1970, December 4th, 1970, is probably the best documented case. I've met Bruce. I've have flown with him several times. We've had extensive conversations. I've reviewed all of his materials that he had, the flight maps, his refueling logs, and all the other things. And you know, it's
+And the Bruce Gernon story from 1970, December 4th, 1970, is probably the best documented case. I've met Bruce. I've have flown with him several times. We've had extensive conversations. I've reviewed all of his materials that he had, the flight maps, his refueling logs, and all the other things. And you know, it's-
 
 [00:26:10] Art Bell:  
-What happened exactly? What happened to him?
+What happ- exactly what happened to him?
 
 [00:26:13] David Pares:  
 He was on a business trip with his father and another business associate down to Andros Island, and to set up the story, you got to understand is that there's no refueling. There's a grass runway down there at that time.

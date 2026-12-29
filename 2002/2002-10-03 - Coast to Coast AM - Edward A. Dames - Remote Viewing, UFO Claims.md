@@ -1291,10 +1291,10 @@ This is where we put our money on that. I won't tell you why we're not going aft
 Well, when you make public one of their targets, does that change the net result?
 
 [01:39:33] Edward A. Dames:  
-We hope so. We think that it may have been the case in one specific instance, and that is in the case of a Central Californian target and perhaps a Northern California type.
+We hope so. We think that it may have been the case in one specific instance, and that is in the case of a Central Californian target and perhaps a Northern California target.
 
 [01:39:45] Art Bell:  
-A nuclear plant will be
+A nuclear plant. We'll be specific.
 
 [01:39:46] Edward A. Dames:  
 One was a nuclear plant, one was a dam.

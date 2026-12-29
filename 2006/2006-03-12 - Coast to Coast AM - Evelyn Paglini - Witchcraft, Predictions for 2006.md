@@ -1147,8 +1147,8 @@ The beginning?
 [01:04:53] Evelyn Paglini:  
 Yeah, because then money and credit is going to become very tight. And also, I want to mention, there's going to be a major increase in civil unrest, with riots breaking out in cities.
 
-[01:05:13] Art Bell:  
-This is getting worse and worse and worse in every category.
+[01:05:11] Art Bell:  
+Good Lord. This is getting worse and worse and worse in every category.
 
 [01:05:16] Evelyn Paglini:  
 Yeah, I know, Art.

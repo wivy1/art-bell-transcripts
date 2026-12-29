@@ -1591,16 +1591,16 @@ Yes.
 And I don't really know if I passed through her car. I know you was talking about this last night with the doctor, but I don't really know if I passed through her car or she passed through me but I froze, and she froze as well, and
 
 [01:28:33] Art Bell:  
-You're here talking to me, so
+And you're here talking to me, so-
 
 [01:28:35] Caller 23 (Steve):  
-Yeah, I'm here talking to you as well, and the ex, the
+Yeah, I'm here talking to you as well, and the ex, the-
 
 [01:28:43] Art Bell:  
-You really should be roadkill, yeah,
+You really should be roadkill.
 
-[01:28:46] Caller 23 (Steve):  
-Yeah, absolutely,
+[01:28:45] Caller 23 (Steve):  
+Yeah, yeah, absolutely.
 
 [01:28:48] Art Bell:  
 Maybe you are roadkill, maybe that's the miracle of this call. I'm going to settle for that one because there are so many people trying to get through. Save the next one for your next call,

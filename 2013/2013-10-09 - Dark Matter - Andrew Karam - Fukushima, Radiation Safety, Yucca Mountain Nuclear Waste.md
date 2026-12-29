@@ -1916,10 +1916,22 @@ Fukushima.
 Yes. Thanks.
 
 [02:27:36] Andrew Karam:  
-Yeah, if something like that were to happen right now, first of all, it would be just as well. Or I can't say it would be just as bad. It would be bad for the plants, but the operating reactors have already melted down, so it can't do a whole lot more damage to them. The building number four, reactor number four, we've been talking about, obviously could hurt that, and it could dump that onto the ground. And then the
+Yeah, if something like that were to happen right now, first of all, it would be just as well. Or I can't say it would be just as bad. It would be bad for the plants, but the operating reactors have already melted down, so it can't do a whole lot more damage to them. The building number four, reactor number four, we've been talking about, obviously could hurt that, and it could dump that onto the ground.
+
+[02:27:58] Art Bell:  
+Yeah.
+
+[02:27:59] Andrew Karam:  
+And then the shutdown-
 
 [02:27:59] Art Bell:  
-You're saying when you say bad for the plants, you mean the nuclear plants, or you mean the plants that grow?
+You're saying when you say bad for the plants, you mean-
+
+[02:28:03] Andrew Karam:  
+Oh-
+
+[02:28:03] Art Bell:  
+The nuclear- the nuclear plants, or you mean the plants that grow?
 
 [02:28:05] Andrew Karam:  
 Oh, I'm sorry, the nuclear plants. Yeah, it could wash away or damage the structures that are left there. But again, the reactors have already melted down, so you can't do too much more damage to them. The big thing that I would see is that if you lost electrical power again, then you would have the same problems as before. So, or at least with the temperatures rising.

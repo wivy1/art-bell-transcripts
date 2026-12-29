@@ -4176,7 +4176,13 @@ Absolutely not.
 Because I've been down there and-
 
 [03:02:45] Art Bell:  
-No, no. The word is do not drive down there because no, no, no.
+No, no. The word is do not drive down there because-
+
+[03:02:47] Caller 51:  
+Do not drive.
+
+[03:02:48] Art Bell:  
+No, no, no.
 
 [03:02:49] Caller 51:  
 No, I mean just in the little local area. You know, when you go down there to just relax.

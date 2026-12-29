@@ -1649,7 +1649,19 @@ Well, you know how everybody says that they see these lights in the sky and they
 Yes,
 
 [01:55:12] Caller 23:  
-This thing went down into the water. I saw a huge, what I would call 300-yard, 400-yard radius glow underneath the water, and I felt that there was, you know, I was just intensely drawn to this thing. Now, all I can tell you is that I know what you're asking on the airwaves right now. You're the abduction, if you were abducted,
+This thing went down into the water.
+
+[01:55:17] Art Bell:  
+Uh-huh.
+
+[01:55:18] Caller 23:  
+I saw a huge, what I would call 300-yard, 400-yard radius glow underneath the water.
+
+[01:55:31] Art Bell:  
+Wow.
+
+[01:55:31] Caller 23:  
+And I felt that there was, you know, I was just intensely drawn to this thing. Now, all I can tell you is that I know what you're asking on the airwaves right now. You're the abduction, if you were abducted,
 
 [01:55:51] Art Bell:  
 Or met a creature. Yeah.

@@ -1307,10 +1307,10 @@ In other words, it would leave fingerprints.
 It would leave imprint. They would leave gravitational imprints on things already out there and could be detected. And if a planet tried to move through this solar system from someplace, it would begin to play havoc with orbital mechanics. So right now, I think it's a pretty fair statement that, as far as I know, there are no astronomers anywhere. And this is a global scientific world now. It isn't like you can easily suppress something like perturbations in the orbits of our planets. Astronomers will know, and they will report. I've talked with many astronomers from around the world. They are a very straight group, and they will report if they would detect something like that.
 
 [02:09:33] Art Bell:  
-Still, though, with what Zecharia says about mining operations, Linda, we're coming up to a break. You must be somewhat struck by the similarities with
+Still, though, with what Zecharia says about mining operations, Linda, we're coming up to a break. You must be somewhat struck by the similarities-
 
 [02:09:42] Linda Moulton Howe:  
-The Atlanteans.
+With the Atlanteans.
 
 [02:09:44] Art Bell:  
 This gold-colored metal, Linda. Hold on, we're going to take a break here at the bottom of the hour, and we'll be back with more big news morning from Coast to Coast AM. I'm Art Bell from the High Deserts in Pahrump, Nevada, to the world.

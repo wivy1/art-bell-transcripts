@@ -1792,16 +1792,22 @@ You've seen it happen.
 I've seen it change. The skies used to be totally crystal clear blue.
 
 [01:35:51] Art Bell:  
-Here, here, especially
+Here, here, especially in Tucson.
 
 [01:35:51] Caller 19:  
-The sun. And now they're just. There's just like there's this dirty film.
+And now they're just- there's- it's like there's this dirty film.
 
 [01:35:55] Art Bell:  
-Yeah, almost.
+Yeah.
+
+[01:35:55] Caller 19:  
+Almost.
+
+[01:35:56] Art Bell:  
+Yeah.
 
 [01:35:56] Caller 19:  
-Yeah, it's everywhere.
+And it's everywhere.
 
 [01:35:57] Art Bell:  
 Yeah,

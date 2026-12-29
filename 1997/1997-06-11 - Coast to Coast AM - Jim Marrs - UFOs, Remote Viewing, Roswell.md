@@ -2231,7 +2231,10 @@ I did see that. The question I had, I was curious about, was, do you think you c
 You mean like just looking somebody's ear and seeing?
 
 [02:55:46] Caller 16 (Jeff):  
-Yeah, with it with a
+Yeah, with a, with a light.
+
+[02:55:47] Jim Marrs:  
+Um-
 
 [02:55:47] Art Bell:  
 Only if you get out enough earwax.

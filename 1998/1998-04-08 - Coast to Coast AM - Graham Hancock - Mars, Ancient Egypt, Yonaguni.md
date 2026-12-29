@@ -606,10 +606,16 @@ Mm-hmm.
 Undoubtedly the case. Aerial surveys are revealing new evidence all the time. I can give you an example of this, not at Giza but at Angkor in Cambodia, where NASA aerial photographs have revealed an evidence, very I mean, convincing, definite evidence of a much earlier layer of construction at Angkor. So Angkor Wat, as it looks today, was built in 1150 A.D., but what this aerial photography has shown is that it stands on top of a much more ancient site, and I think that the same techniques applied to Egypt-and they haven't been applied to Egypt extensively yet-could yield fascinating information. And the old course of the Nile, which in the Giza area is not so different today from how it was many thousands of years ago, is a particularly promising area for excavation.
 
 [01:19:15] Art Bell:  
-Well, Graham, you know we're rapidly running out of time. Your books, all of them, I take it, now, save the one that you're still writing about Mars at the moment. That's the-
+Well, Graham, you know we're rapidly running out of time. Your books, all of them, I take it, now, save the one that you're still writing about Mars at the moment.
 
 [01:19:24] Graham Hancock:  
-Mars Mystery. It's coming out on June 15th, and I'm going to be travelling in America to talk about that book for two weeks at the end, in the second half of June.
+That's The Mars Mystery. It's coming out on June 15th, and I'm going to be
+
+[01:19:28] Art Bell:  
+Oh?
+
+[01:19:28] Graham Hancock:  
+Travelling in America to talk about that book for two weeks at the end, in the second half of June.
 
 [01:19:33] Art Bell:  
 Well, in that case, obviously by then we will all be back from the cruise and the great debate, and there would I would hope be another opportunity while you're here in the States to interview you again.

@@ -2259,10 +2259,13 @@ Earth dance.
 Earth dance.
 
 [03:03:17] Caller 8:  
-Yes. Not
+Yes.
+
+[03:03:18] Richard C. Hoagland:  
+Not specifically, no.
 
 [03:03:18] Art Bell:  
-Specifically, no. No.
+No. No.
 
 [03:03:19] Caller 8:  
 Okay, it's the event that we just did on October 13th, and it's coordinated by someone out in San Francisco called Chris Deckker.

@@ -320,7 +320,13 @@ I know, but see that's the thing. It was a heartland. So there's going to be a l
 So what we saw on TV and what you saw in person
 
 [00:32:28] Marshall Barnes:  
-Was totally different. Totally different. Yeah, what you saw on TV was probably about 20 to 30% of what it was really like. I mean, that's basically what.
+It was totally different. It was-
+
+[00:32:30] Art Bell:  
+Totally different.
+
+[00:32:31] Marshall Barnes:  
+Yeah, and what you saw on TV was probably about 20 to 30% of what it was really like. I mean, that's basically what.
 
 [00:32:38] Art Bell:  
 Well, it must have been pretty wild for you to pick up a cellular, I presume, or whatever, and call me right in the middle of the event.

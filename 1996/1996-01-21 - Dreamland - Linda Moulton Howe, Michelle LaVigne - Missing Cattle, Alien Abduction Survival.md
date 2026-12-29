@@ -1466,10 +1466,10 @@ Have you asked him?
 Have I asked him if he's ever had sex with an alien?
 
 [01:27:43] Art Bell:  
-That's that's yeah. That's right. Actually,
+That's- yeah, that's right.
 
 [01:27:46] Michelle LaVigne:  
-To be honest with you, no, I haven't. I suppose maybe I'll ask him this evening. Now that you've brought it up.
+Actually, to be honest with you, no, I haven't. I suppose maybe I'll ask him this evening. Now that you've brought it up.
 
 [01:27:52] Art Bell:  
 Well, I had to ask him. You know, I just really had to ask that question. So I hope I-
@@ -1772,13 +1772,13 @@ It went by really fast.
 Well, it always does.
 
 [01:39:32] Michelle LaVigne:  
-Yeah,
+Yeah.
 
 [01:39:32] Art Bell:  
-Did you
+And y-
 
 [01:39:32] Michelle LaVigne:  
-Mention Contact Forum or IACI?
+I didn't even mention Contact Forum or ISCNI.
 
 [01:39:35] Art Bell:  
 I know, but listen, you've been a sweetheart, and we'll have you back. And I appreciate you staying up this late and you know being with us. So, what can I say?

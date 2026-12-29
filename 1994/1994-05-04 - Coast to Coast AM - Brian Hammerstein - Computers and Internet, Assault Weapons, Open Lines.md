@@ -2492,10 +2492,10 @@ Oh yes.
 There's two things that I'd like to see on that before I'd believe it. That's the demographics of the poll. In other words, who was actually polled?
 
 [02:09:33] Art Bell:  
-Yeah, they will give you that. You and
+Yeah, they will give you that, you know.
 
 [02:09:35] Caller 31 (The Hawk):  
-What were the questions?
+And what were the questions?
 
 [02:09:36] Art Bell:  
 Yeah, they will give you that
@@ -4412,7 +4412,7 @@ Well, on the other hand, I own an AK-47. When I bought it, I filled out a federa
 Yeah, it's another thing. In California, they were supposed to have banned the so-called assault weapons, and the MAK-90, which is essentially a cosmetically rehashed AK, is still for sale.
 
 [03:26:59] Art Bell:  
-Yeah, I know. It's just
+Yeah, I know. It's just, they just-
 
 [03:27:01] Caller 59 (Dave):  
 They haven't done anything.

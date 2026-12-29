@@ -226,10 +226,10 @@ Couple of things. First of all, we've announced on the news tonight. Got our fir
 Oh boy, you're going to have to speak up. You're so weak. Talk right into the phone, hon.
 
 [00:26:42] Caller 7 (Audrey):  
-Okay. Flesh eating
+Okay.
 
 [00:26:43] Art Bell:  
-Disease.
+Flesh-eating disease?
 
 [00:26:44] Caller 7 (Audrey):  
 Bacteria.

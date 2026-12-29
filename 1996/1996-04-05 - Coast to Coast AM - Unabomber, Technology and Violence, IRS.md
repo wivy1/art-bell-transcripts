@@ -30,16 +30,28 @@ Yes, sir. I was just wondering what your opinion is on the conditions up in Mont
 Which conditions do you speak of?
 
 [00:24:54] Caller 1:  
-I am talking about the Unabomber and the Aryan Nation, or
+I am talking about the Unabomber and the Aryan Nation, or-
 
 [00:25:01] Art Bell:  
-Now, now, not the Aryan Nations. It's the Freemen.
+Now,
+
+[00:25:01] Caller 1:  
+The Freemen.
+
+[00:25:02] Art Bell:  
+Now, not the Aryan Nations. It's the Freemen.
 
 [00:25:05] Caller 1:  
-Well, well,
+Well.
+
+[00:25:07] Art Bell:  
+Mm.
+
+[00:25:07] Caller 1:  
+Well, I kind of guess.
 
 [00:25:08] Art Bell:  
-There's a difference.
+Well, there's a difference.
 
 [00:25:09] Caller 1:  
 Yeah, but not Much.
@@ -448,10 +460,10 @@ I believe.
 And they are cloaking themselves in this word, patriot.
 
 [00:39:46] Caller 8 (Dave):  
-Yeah,
+Patriot. Yeah.
 
 [00:39:46] Art Bell:  
-Patriot.
+Yeah. Patriot.
 
 [00:39:47] Caller 8 (Dave):  
 You know, is the Crips, the Bloods, and all the rest of them ought to say, "Well, we're the crip patriot."
@@ -1367,16 +1379,28 @@ You know, I wanted to talk a little bit about Ron Brown.
 Okay.
 
 [01:31:59] Caller 22 (Russ):  
-And, um, you know, a lot of people are praising him and saying he ran a great Commerce Department. Well, he ran the Commerce Department like a candy store for Clinton's special interests and his campaign people. So if you were, you know, if you were a big-time contributor to Clinton or a big supporter, you know, and you had a nice business going, there's a good chance Ron could take you over to a foreign country in a taxpayer, you know,
+And, um, you know, a lot of people are praising him and saying he ran a great Commerce Department. Well, he ran the Commerce Department like a candy store for Clinton's special interests and his campaign people. So if you were, you know, if you were a big-time contributor to Clinton or a big supporter, you know, and you had a nice business going, there's a good chance Ron could take you over to a foreign country
+
+[01:32:26] Art Bell:  
+No doubt.
+
+[01:32:26] Caller 22 (Russ):  
+In a taxpayer, you know,
 
 [01:32:28] Art Bell:  
-No doubt,
+No doubt.
 
 [01:32:29] Caller 22 (Russ):  
-Provide a jet and
+Provided jet and-
 
 [01:32:30] Art Bell:  
-That that kind of patronage, though, to be fair, has gone on in every single administration.
+No doubt. That kind of patronage, though, to be fair,
+
+[01:32:34] Caller 22 (Russ):  
+Uh-huh.
+
+[01:32:34] Art Bell:  
+Has gone on in every single administration.
 
 [01:32:37] Caller 22 (Russ):  
 Well,
@@ -1385,10 +1409,16 @@ Well,
 Even Reagan's, Bush's,
 
 [01:32:41] Caller 22 (Russ):  
-Yeah, but it still doesn't make it right. No, he was under investigation for a lot of other funny, funny deals, and
+Yeah, but it still doesn't make it right.
+
+[01:32:44] Art Bell:  
+No.
+
+[01:32:44] Caller 22 (Russ):  
+And he was under investigation for a lot of other funny, funny deals, and
 
 [01:32:50] Art Bell:  
-No, it's true. I know,
+No, it's true. I know. I know.
 
 [01:32:51] Caller 22 (Russ):  
 So he was definitely no angel. And now that now I heard that the Bosnian, a witness to the crash, saw a couple of bolts of lightning hit the plane.
@@ -1448,10 +1478,16 @@ Well, that's correct. You know, I mean, you know, over the years I've had a few 
 No, I don't. You know, I'm a little heavy on the pedal there, and I've been given my share of speeding tickets. And I've always been, with one exception, I've always been in the wrong, and knew that he had me cold, and I accepted the ticket graciously, and usually at the end, even though I kick myself for doing it, he hands me the ticket. I say thank you.
 
 [01:37:44] Caller 23 (Jim):  
-Yeah, I understand that. Well, I'll fend that away myself. Even you know, out of uniform. Luckily, the police officers that I have been stopped that stopped me have been very gracious and give me the courtesy of saying, "Well, thank you, sir," and "Could you please slow it down?" And yes, sir, I will sure will. Of course, a lot of police officers I've stopped have had a different attitude. Hey, I'm a police officer. I can do what I want to you on duty or off duty. And I explain to them real quick, you can't do that. Of course, then they really bow up and they get. Yeah,
+Yeah, I understand that. Well, I've been that way myself. Even you know, out of uniform. Luckily, the police officers that I have been stopped that stopped me have been very gracious and give me the courtesy of saying, "Well, thank you, sir," and "Could you please slow it down?" And yes, sir, I will sure will. Of course, a lot of police officers I've stopped have had a different attitude. Hey, I'm a police officer. I can do what I want to you on duty or off duty. And I explain to them real quick, you can't do that.
+
+[01:38:09] Art Bell:  
+Mm.
+
+[01:38:10] Caller 23 (Jim):  
+Of course, then they really bow up and they get mad.
 
 [01:38:12] Art Bell:  
-But I bet you don't really give them a ticket, though, huh?
+Yeah, but I bet you don't really give them a ticket, though, huh?
 
 [01:38:15] Caller 23 (Jim):  
 No, but I have talked to sergeants and superior officers on them.
@@ -3112,10 +3148,10 @@ I think so too. Anyway, I just turned on the BBC thing. 100 North Koreans moved 
 All right, I think that it could be that it could be a war. I mean, in worst at worst case, it could be a war. Now, why would North Korea move people into the DMZ? Why was the DMZ established in the first place? The war actually never ended, you know. The demilitarized zone is a strip of land between the two countries, specifically demilitarized to prevent clashes. So obviously, if they have occupied the DMZ, it's something that could lead to war, or it could just be something to heighten tensions. It could turn out to be something or nothing. I don't know. What do I think it means? It could mean trouble, and we've just got to all watch it very carefully. So I don't have an answer for you beyond that. How are we going to regard it? Probably with great concern. I mean that DMZ has existed to keep the two forces apart for a long time, without it, the probability of conflict resuming is great. That's your answer. First-time caller line, you're on the air. Hi.
 
 [03:00:35] Caller 52:  
-Hello, Bruce. I mean, I mean. Yes,
+Hello, Bruce. I mean, I mean, um-
 
 [03:00:37] Art Bell:  
-This is Bruce.
+Yes, this is Bruce.
 
 [03:00:38] Caller 52:  
 No, I mean, Art.
@@ -3124,10 +3160,10 @@ No, I mean, Art.
 Yes.
 
 [03:00:40] Caller 52:  
-Let me turn off my radio. It's
+Let me turn off my radio.
 
-[03:00:40] Art Bell:  
-All right.
+[03:00:41] Art Bell:  
+It's all right.
 
 [03:00:45] Caller 52:  
 I. What if for you?
@@ -3342,11 +3378,17 @@ Well, yeah, but you know what, though? You know what? I would even have on a whi
 [03:09:22] Caller 54:  
 Why don't you have show something?
 
-[03:09:24] Art Bell:  
-Well, I would do that. I'll have all kinds of people on the program.
+[03:09:25] Art Bell:  
+Well, I would-
+
+[03:09:25] Caller 54:  
+Show something-
+
+[03:09:25] Art Bell:  
+I would do that. I'll have all kinds of people on the program.
 
 [03:09:28] Caller 54:  
-Why don't you invite the great American hero David Duke?
+So do that. Why don't you invite the great American hero David Duke?
 
 [03:09:32] Art Bell:  
 David Duke?

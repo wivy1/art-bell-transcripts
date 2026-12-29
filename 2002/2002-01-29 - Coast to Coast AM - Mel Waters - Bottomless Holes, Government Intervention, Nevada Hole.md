@@ -2345,7 +2345,7 @@ It is- there is heat around it, but it itself is not hot. How does that-
 Oh, this is really weird, Mel.
 
 [01:43:22] Mel Waters:  
-So they are, you know, that's what you know. That's the thing there, and so we have this you know hole in there, and again, from my understanding, they have known about that hole up there. It's for it has been known since the 1800s. It has been known exactly the way it is. I can tell you that some of the people that I talked with towards the end of everything on my way back said it was a spiritual site for them up there. I asked the-
+So they are, you know, that's what you know. That's the thing there, and so we have this you know hole in there, and again, from my understanding, they have known about that hole up there. It's for it has been known since the 1800s. It has been known exactly the way it is. I can tell you that some of the people that I talked with towards the end of everything on my way back said it was a spiritual site for them up there. I asked the native-
 
 [01:43:54] Art Bell:  
 Spiritual site. All right, hold it right there, Mel. Good cliffhanger point, so to speak. Sorry about that. Mel Waters is my guest, and we're beginning to hear about a second hole. Oh my goodness, right here in Nevada.
@@ -3296,13 +3296,13 @@ Right.
 And it smelled like ozone.
 
 [02:23:17] Art Bell:  
-Ozone
+Like ozone?
 
 [02:23:18] Mel Waters:  
-Smells like ozone,
+Ozone smells like?
 
 [02:23:19] Art Bell:  
-Of course I do. Yes.
+Ozone- of course I do. Yes.
 
 [02:23:20] Mel Waters:  
 That's what it smelled like when I because I thought it would be some like sort of weird organicy smell.

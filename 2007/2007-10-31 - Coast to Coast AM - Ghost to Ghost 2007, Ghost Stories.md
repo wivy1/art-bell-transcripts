@@ -1264,10 +1264,10 @@ It's getting very interesting, sir. Go right ahead.
 Okay, I got. I guess you could call it a haunted house story. There was a farmhouse near where I grew up, big old house, and dated back to like the 1800s. But people had lived there on and off up to like the 1970s, and then it was vacant, and it was kind of set back on a dirt road. And you know, we're teenagers, and back in the early '80s, and we went there one night, and it was a big old house, and it wasn't really dilapidated or run down. It was just nobody had lived there for a while, and I'd been there a couple times, and I was showing my friends around, and there was six of us: it was three boys and three girls, and two of the boys, two friends of mine, were farm boys. And down in the basement of this place was an old, beat up, broken down old antique tractor. And they were down there looking at it. And me and the three girls were upstairs, and I was showing them this place was pretty big, and it had like some old servants' quarters, which I thought was kind of neat. And I was showing them that. And so we were in the second floor, and all of a sudden we heard this huge noise: big kaboom, smash, bang. Something was going down the stairs, obviously. And we ran out to look, and something or someone had thrown the toilet from the second floor bathroom down the stairs. Wow! Now we didn't hear it getting ripped out of the floor or anything. It was bolted into the floor. I remember that, you know, there was no water, of course, hooked up. But while we were up there, something had torn that toilet out of the floor, carried it down the hall past us. You know, we didn't hear anything and threw it down the stairs.
 
 [01:34:43] Art Bell:  
-Anything that could rip a toilet bolted in right out of the floor and then throw it down the stairs is nothing to be trifled
+Anything that could rip a toilet bolted in right out of the floor and then throw it down the stairs is nothing to be trifled with.
 
 [01:34:51] Caller 22:  
-With. Right, and like I said, you know, when it we didn't hear it getting torn out of the floor or anything like that. We just heard it go down the stairs. You know, about 5 feet away from us, we were in the like boom, boom, boom, boom, boom.
+Right, and like I said, you know, when it we didn't hear it getting torn out of the floor or anything like that. We just heard it go down the stairs. You know, about 5 feet away from us, we were in the like boom, boom, boom, boom, boom.
 
 [01:35:00] Art Bell:  
 Yeah.

@@ -572,13 +572,19 @@ No, I think we can take care of their civilians too because they did that to us.
 No,
 
 [00:34:57] Caller 10:  
-And that would send strong message.
+And that would send a strong, strong message.
 
-[00:34:59] Art Bell:  
-No, no,
+[00:34:58] Art Bell:  
+No, no, no, no.
 
 [00:35:01] Caller 10:  
-It would. No, it would certainly give-
+It would-
+
+[00:35:01] Art Bell:  
+No.
+
+[00:35:02] Caller 10:  
+It would certainly give other countries pause.
 
 [00:35:02] Art Bell:  
 It would say it would send the same message that they sent to us. No different.

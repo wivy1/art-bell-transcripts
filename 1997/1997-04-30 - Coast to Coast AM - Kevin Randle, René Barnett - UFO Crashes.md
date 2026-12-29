@@ -1710,13 +1710,13 @@ Well, thank you.
 Let's try the phones. West of the Rockies, you're on the air with Kevin Randle. Hi.
 
 [02:00:46] Caller 14 (Joseph):  
-Hey, Kevin Randle, this is Joseph from LA. How you doing?
+Hey, Kevin Randle, this is Joseph from LA.
 
-[02:00:51] Kevin Randle:  
-Pretty good.
+[02:00:50] Kevin Randle:  
+How you doing?
 
 [02:00:51] Caller 14 (Joseph):  
-Hey, how's the other side of the parallel universe look to you? Is it somewhat obscure over there?
+Pretty good. Hey, how's the other side of the parallel universe look to you? Is it somewhat obscure over there?
 
 [02:01:00] Art Bell:  
 All right. Well, I don't know what that means, but Kevin, it is a good question regarding where these things come from. Is it in your mind equally possible that instead of coming from another place through space, as we imagine transit at the speed of light or even greater, or is it equally possible they come from another parallel dimension of some sort?

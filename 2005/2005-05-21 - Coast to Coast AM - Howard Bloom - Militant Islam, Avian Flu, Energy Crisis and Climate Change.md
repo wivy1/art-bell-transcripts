@@ -1464,7 +1464,13 @@ I'm absolutely prepared. I've got my bulletproof vest on.
 You may need it. First-time caller line, you're on the air with Howard Bloom. Good morning.
 
 [02:14:07] Caller 10 (Joe):  
-Hi, Howard. This is Joe from Michigan. Ah, I was just wondering about should we be more worried about the North Koreans developing weapons of mass destruction, or could that be another orchestrated thing by the Chinese?
+Hi, Howard. This is Joe from Michigan. Ah,
+
+[02:14:10] Howard Bloom:  
+Hi, Joe.
+
+[02:14:10] Caller 10 (Joe):  
+I was just wondering about should we be more worried about the North Koreans developing weapons of mass destruction, or could that be another orchestrated thing by the Chinese?
 
 [02:14:22] Howard Bloom:  
 I'm a little disturbed about it because our negotiation process doesn't seem to be going anywhere, and it does seem, just for information that's emerged in the last 24 hours, as if the Chinese are using the North Koreans as a way to mount an additional threat against us. Because the North Koreans know very, very, very well that if they turn their nuclear weapons on the Chinese, they will be eradicated faster than a fly on an electric grid. They will be zapped. I mean, the Chinese. I don't know if you follow China's nuclear program, but they have had intercontinental ballistic missiles and a rather large nuclear arsenal since the 1960s.

@@ -678,10 +678,16 @@ Oh, Nabta, yeah, but that's no secret. It's just hell to get to. It's way out by
 Ah, indeed.
 
 [00:48:39] Linda Moulton Howe:  
-But those rocks, and there is one of these big slabs in a photograph at earthfiles.com that is really eerie. Just looking at a photograph of one of these that are about 7,000 years old, and this is a circle of these stone, a big like nine foot tall, and the scientists underscore that the rock was dragged from miles away
+But those rocks, and there is one of these big slabs in a photograph at earthfiles.com that is really eerie. Just looking at a photograph of one of these that are about 7,000 years old, and this is a circle of these stone, a big like nine foot tall, and the scientists underscore that the rock was dragged from miles away-
 
 [00:49:05] John Anthony West:  
-To create that circle. But those are relatively, you know, it's not as though they're Stonehenge-sized blocks, but still somebody had to bring them there. And actually, even that 4,700 BC date is probably accurate as far as it goes. But the archaeoastronomer that we hope to bring with us has done, and this is again a man with impeccable credentials, has done work that suggests that the nature of the alignments may be suggesting, or let's say, calling attention to a still much earlier date. In other words, no argument that the site dates from when it does, but that it contains encoded in its encoded in the way that it is aligned references to a still much earlier date. That's one of the reasons why we're so interested.
+Yeah, no rock there.
+
+[00:49:05] Linda Moulton Howe:  
+To create that circle.
+
+[00:49:06] John Anthony West:  
+That's right. But those are relatively, you know, it's not as though they're Stonehenge-sized blocks, but still somebody had to bring them there. And actually, even that 4,700 BC date is probably accurate as far as it goes. But the archaeoastronomer that we hope to bring with us has done, and this is again a man with impeccable credentials, has done work that suggests that the nature of the alignments may be suggesting, or let's say, calling attention to a still much earlier date. In other words, no argument that the site dates from when it does, but that it contains encoded in its encoded in the way that it is aligned references to a still much earlier date. That's one of the reasons why we're so interested.
 
 [00:49:53] Art Bell:  
 Yeah, you're thinking though of the Sphinx at 36,000 years. That's a gigantic jump, John.
@@ -2956,7 +2962,13 @@ May 7th.
 Ooh, important distinction. May 7th on the
 
 [03:46:30] Peter von Puttkamer:  
-May 7th at nine o'clock on the Learning Channel on TLC. Okay, and also on June 25th. That's actually episode two. June 25th at ten o'clock. You know, check your local listings. The first episode covers Jersey Devil, UK Phantom, Big Cats, and Chupacabra, and then episode two is Cadborosaurus Yowie and this Tasmanian Tiger.
+May 7th at nine o'clock on the Learning Channel on TLC.
+
+[03:46:34] Art Bell:  
+Okay.
+
+[03:46:35] Peter von Puttkamer:  
+And also on June 25th. That's actually episode two. June 25th at ten o'clock. You know, check your local listings. The first episode covers Jersey Devil, UK Phantom, Big Cats, and Chupacabra, and then episode two is Cadborosaurus Yowie and this Tasmanian Tiger.
 
 [03:46:56] Art Bell:  
 In other words, we've kind of gone through both episodes tonight. But if you want to see the visuals and the interviews, it's all going to be on the Learning Channel. How did you hook up? I'm curious with the Learning Channel versus oh, I don't know, a million other shows.
