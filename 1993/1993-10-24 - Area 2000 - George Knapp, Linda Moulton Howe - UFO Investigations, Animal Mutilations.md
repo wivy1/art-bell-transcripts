@@ -1028,10 +1028,10 @@ It seems like it, and what's been described by the various witnesses, it's almos
 Right.
 
 [01:28:03] George Knapp:  
-Almost in a lot of ways seem to be androids or some kind of machines that are directed by other intelligences, often humanoid type intelligences that that look just like us. Perhaps
+Almost in a lot of ways seem to be androids or some kind of machines that are directed by other intelligences, often humanoid type intelligences that that look just like us.
 
-[01:28:19] Art Bell:  
-A race of android type creatures left in the area to keep track,
+[01:28:17] Art Bell:  
+Perhaps a race of android type creatures left in the area to keep track,
 
 [01:28:24] George Knapp:  
 Sure, or to do the dirty work to go down and collect the samples to have the asked to play with these other strange-looking hybrid beings because that's not something that these others seem to understand. The individuality point is exhibited in a lot of the stories told by, by the abductees. They, they, obviously, we have something they don't.

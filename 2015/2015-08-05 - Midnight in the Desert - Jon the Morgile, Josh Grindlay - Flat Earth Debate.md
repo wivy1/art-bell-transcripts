@@ -13,7 +13,13 @@ What we're going to talk about tonight is whether or not the Earth is flat. Here
 I am here.
 
 [00:06:45] Art Bell:  
-Good. All right. All right. Yeah, I hear you. And Dr. Grindlay?
+Good. All right.
+
+[00:06:46] Jon the Morgile:  
+Can you hear me?
+
+[00:06:47] Art Bell:  
+All right. Yeah, I hear you. And Dr. Grindlay?
 
 [00:06:49] Josh Grindlay:  
 I'm here too.
@@ -1537,10 +1543,10 @@ Oh, no doubt about it. I, you know, I just finished saying it. Jon was obviously
 Opened his mind too much, it fell out.
 
 [01:31:33] Art Bell:  
-I don't know. Yeah.
+I don't know. I-
 
-[01:31:35] Caller 1 (Evan):  
-Sorry. Yeah. I was just gonna relay an experience, actually. The city I live in here, I don't know if you're aware of the phenomenon or not, but you know the loud booms.
+[01:31:34] Caller 1 (Evan):  
+Yeah. Sorry. Yeah. I was just gonna relay an experience, actually. The city I live in here, I don't know if you're aware of the phenomenon or not, but you know the loud booms.
 
 [01:31:44] Art Bell:  
 Oh yes.

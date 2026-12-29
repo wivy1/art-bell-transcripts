@@ -125,7 +125,13 @@ Randolph, I guess at this point in the story we've gone through his childhood. H
 [00:09:24] Randolph Winters:  
 Well, actually, I came. I started seeing the photos myself about 1979 when they found their way to America. Billy first published his photos in newspapers and magazines around Europe. He lives in Switzerland, so they started appearing in periodicals around there, and people, scientists, UFO investigators in the European area started, you know, looking into the case. People by the thousands around Europe were flocking to his home, and we knew nothing about it here in America.
 
-And then Colonel Wendell Stevens, who's into UFO investigation here in the United States, heard about it, went to Switzerland, looked into it himself, and I saw some of the photos he was bringing back from Switzerland. And when I saw them, I thought, my, these are amazing. I was shocked by them, like most people are the first time that they see them. Absolutely. You know, we're used to seeing UFOs in the sky, a white, blurry object, and maybe one or two photos at best, but nothing like you know what you're looking at there. And Meier is taking pictures in the daytime. They're posing for them. They're beautiful. They're clear, and they're so obviously real. You just have to stop whatever you're doing and take a second look.
+And then Colonel Wendell Stevens, who's into UFO investigation here in the United States, heard about it, went to Switzerland, looked into it himself, and I saw some of the photos he was bringing back from Switzerland. And when I saw them, I thought, my, these are amazing. I was shocked by them, like most people are the first time that they see them, because-
+
+[00:10:09] Art Bell:  
+Absolutely.
+
+[00:10:10] Randolph Winters:  
+You know, we're used to seeing UFOs in the sky, a white, blurry object, and maybe one or two photos at best, but nothing like you know what you're looking at there. And Meier is taking pictures in the daytime. They're posing for them. They're beautiful. They're clear, and they're so obviously real. You just have to stop whatever you're doing and take a second look.
 
 [00:10:27] Art Bell:  
 Well, let me stop you right there and take a second look myself. Now, all of these photographs, no doubt, have been examined again and again and again.
@@ -642,10 +648,10 @@ Yeah, he did.
 Well, he's probably tuning in then, because there are many people who have learned the ability through meditation to shift their consciousness into a neutral state, and you can draw upon events from the past and the future. It's rather a common technique taught to people, especially in the East, when they learn to meditate.
 
 [00:55:47] Art Bell:  
-All right. Well, look. Let us begin. I know there's a lot more to tell, but there's a lot of people on the phones too that want to talk to you, and maybe they will draw us into some interesting directions. Okay. So let's go to the phone lines and see what awaits. East of the Rockies, you're on the air with Randolph Winters.
+All right. Well, look. Let us begin. I know there's a lot more to tell, but there's a lot of people on the phones too that want to talk to you, and maybe they will draw us into some interesting directions. Okay. So let's go to the phone lines and see what awaits. East of the Rockies, you're on the air with Randolph Winters. Hi.
 
-[00:56:02] Caller 1:  
-Hi. Hey, how you doing?
+[00:56:03] Caller 1:  
+Hey, how you doing?
 
 [00:56:04] Art Bell:  
 Okay, sir. Where are you?
@@ -756,7 +762,7 @@ Yes, that's what he believes. He thinks it's happened several times. He thinks h
 So he believes that he's had many lifetimes in a similar capacity, and he believes that he will have six more here on Earth, and then he thinks that he will be returning to the planet that he came from.
 
 [01:00:40] Caller 3:  
-Okay, my, my- yeah, that, that was my question. Is- would there have been anybody that we had heard of, that he had existed as.
+Okay, my, my- yeah, that, that was my question. Is- would there have been anybody that we had heard of, that he had, uh, that he had existed as?
 
 [01:00:48] Randolph Winters:  
 Well, Galileo was one that he talked about. He'd mentioned a couple others which I didn't know about, and he also mentioned that there was a connection somehow to Enoch, but he wasn't sure, real clear what that was.

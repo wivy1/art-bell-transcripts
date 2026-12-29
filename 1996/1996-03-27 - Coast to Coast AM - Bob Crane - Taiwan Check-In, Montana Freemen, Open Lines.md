@@ -2373,7 +2373,19 @@ It makes any group. Hold it. Any group. Does that make the Nazi Party right? The
 They are talking about trying people under the Constitution for treason in common law courts, which the Constitution itself gives them a right to do. Show me in the Constitution where it says you can't.
 
 [02:37:18] Caller 18 (Charlie Liberal):  
-Oh, that's what these federal guys are doing. They're going in there. Tell me why these guys should not be arrested. You tell me why these guys should not be arrested. Tell me why anyone who threatens public officials and then starts making steps to do that should not be arrested.
+Oh, that's what these federal guys are doing. They're going in there.
+
+[02:37:19] Caller 19 (David):  
+Which article says that the people-
+
+[02:37:20] Caller 18 (Charlie Liberal):  
+Tell me wh-
+
+[02:37:21] Caller 19 (David):  
+Which article says the people can't do that?
+
+[02:37:21] Caller 18 (Charlie Liberal):  
+Tell me why these guys should not be arrested. You tell me why these guys should not be arrested. Tell me why anyone who threatens public officials and then starts making steps to do that should not be arrested.
 
 [02:37:36] Caller 19 (David):  
 Should they be arrested if somebody commits treason, and they go after those people?

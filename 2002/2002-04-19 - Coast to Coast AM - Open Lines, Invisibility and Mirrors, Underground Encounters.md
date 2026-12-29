@@ -1456,7 +1456,19 @@ The only thing that that we thought it might have been is I collect antiques, an
 Well, have you had any other experiences while wearing that ring?
 
 [01:38:13] Caller 19:  
-No, I haven't. Not while wearing that ring. But I was never photographed before wearing the ring either. Have you? And I turned out in all the other photographs, just not this one. Okay. And this was right at midnight.
+No, I haven't. Not while wearing that ring. But I was never photographed before wearing the ring either, so-
+
+[01:38:20] Art Bell:  
+Have you-
+
+[01:38:20] Caller 19:  
+And I turned out in all the other photographs, just not this one.
+
+[01:38:22] Art Bell:  
+Okay.
+
+[01:38:23] Caller 19:  
+And this was right at midnight.
 
 [01:38:25] Art Bell:  
 Right at two thousand.

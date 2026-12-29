@@ -257,7 +257,13 @@ Oh, okay, yeah.
 There are a lot of new affiliates. Some people haven't heard of that.
 
 [00:18:23] David John Oates:  
-Well, this is why I always start off with Neil Armstrong because it's got such affection for me because it really was my very first reversal in speech. Of course. And I found it without knowing what was on the forwards dialogue. So. And of course, in the last few months, I've been getting very involved in space reversals, as you well know.
+Well, this is why I always start off with Neil Armstrong because it's got such affection for me because it really was my very first reversal in speech.
+
+[00:18:32] Art Bell:  
+Of course.
+
+[00:18:32] David John Oates:  
+And I found it without knowing what was on the forwards dialogue. So. And of course, in the last few months, I've been getting very involved in space reversals, as you well know.
 
 [00:18:44] Art Bell:  
 Oh well, I guess I had to tell the audience. Look, folks, tonight you're going to hear Colonel Corso's. When we get down to serious business here, you're going to hear Colonel Corso's reversals. You're going to hear reversals from the last major NASA news conference that are going to astound you. We're going to do some public figures. We're going to do President Clinton. It's going to be a reverse speech fest.
@@ -1375,7 +1381,19 @@ Yeah, they are all individually modified. We cover the warranty, so you know the
 I would think in your employment application, you should ask people about their firearms capability, their firefighting capability, their martial arts capability.
 
 [01:39:18] David John Oates:  
-Oh, I was very tempted to ask when I interviewed people this time. Believe me, and if anyone out there is a former security guard and wants to come and work for me, I would seriously consider the application at this stage. It's, I mean, people are beginning to catch on. Hey, this guy is not crazy. This stuff is real. I know. And when you consider the implication, I mean, I firmly believe it. It will take many years to be accepted. I am aware of that. But as it becomes more and more accepted, the implications are just monumental. Monumental. I mean, what is going on? I mean, you've got so many people on your program presenting so many different theories. Some of them are just outstanding. And are they real or not?
+Oh, I was very tempted to ask when I interviewed people this time. Believe me, and if anyone out there is a former security guard and wants to come and work for me, I would seriously consider the application at this stage. It's, I mean, people are beginning to catch on. Hey, listen-
+
+[01:39:37] Art Bell:  
+I know.
+
+[01:39:37] David John Oates:  
+This guy is not crazy. This stuff is real.
+
+[01:39:41] Art Bell:  
+I know.
+
+[01:39:41] David John Oates:  
+And when you consider the implication, I mean, I firmly believe it. It will take many years to be accepted. I am aware of that. But as it becomes more and more accepted, the implications are just monumental. Monumental. I mean, what is going on? I mean, you've got so many people on your program presenting so many different theories. Some of them are just outstanding. And are they real or not?
 
 [01:40:07] Art Bell:  
 Well, let us continue with what we have left of Colonel Corso.
@@ -1567,7 +1585,13 @@ There we go. I don't know what he's talking about there, but it's a fairly amusi
 Probably a personal injury.
 
 [01:46:30] David John Oates:  
-I would say so. It severs your muscles. You know, he did give a story about a scientist who handled it and claimed his eyes popped out of his head. That's right. That was interesting.
+I would say so. It severs your muscles. You know, he did give a story about a scientist who handled it and claimed his eyes popped out of his head.
+
+[01:46:40] Art Bell:  
+That's right.
+
+[01:46:41] David John Oates:  
+That was interesting.
 
 [01:46:42] Art Bell:  
 Oh, remarkable.
@@ -1612,10 +1636,22 @@ Sure.
 Okay, he simply says backwards. Must have shown off. I think it's an internal dialogue to himself. He's a he's bragging about his friend. So must have shown off.
 
 [01:48:18] Philip J. Corso (recording):  
-Must have shown off. Must have shown off.
+Must have shown off.
+
+[01:48:20] Art Bell:  
+Hmm.
+
+[01:48:20] Philip J. Corso (recording):  
+Must have shown off.
+
+[01:48:21] David John Oates:  
+Okay.
+
+[01:48:22] Philip J. Corso (recording):  
+Must have shown off.
 
 [01:48:23] Art Bell:  
-Okay. Must have shown off. Sure. Okay. Now that's as clear as can be.
+Sure. Okay. Now that's as clear as can be.
 
 [01:48:25] David John Oates:  
 Yeah. So just a straight home, straight internal dialogue. The next reversal is.
@@ -1780,7 +1816,13 @@ Yeah, I've submitted a lot of my articles and notes to many organisations. So yo
 I understand.
 
 [02:02:28] David John Oates:  
-It's not something, you know, I thought, oh, gee whiz, let's go and do this and play a few tapes backwards and make some money, or which is something I'm accused of all the time. I know. And you know, I mean, I did this for you know at least 12 or 13 years before I even went public with it. It was like I had to be sure that this was real, and I really adopted a very, very logical approach to it. Validated all my work, verified it. I've done blind tests. I've cross checked. I've got all my 14 years of notes. I've got every single tape I've ever recorded. They're cross-checked. I've got endorsements like you wouldn't believe. It's just I've got a massive pile of information. I can anyone who wants to take the time I can validate this. I can validate it empirically. I can validate it scientifically. I can then validate it metaphorically. This is real. It works. It will change our society. I'm still a little bit embarrassed by Dennis coming on the program. My heart's pounding.
+It's not something, you know, I thought, oh, gee whiz, let's go and do this and play a few tapes backwards and make some money, or which is something I'm accused of all the time.
+
+[02:02:36] Art Bell:  
+I know.
+
+[02:02:38] David John Oates:  
+And you know, I mean, I did this for you know at least 12 or 13 years before I even went public with it. It was like I had to be sure that this was real, and I really adopted a very, very logical approach to it. Validated all my work, verified it. I've done blind tests. I've cross checked. I've got all my 14 years of notes. I've got every single tape I've ever recorded. They're cross-checked. I've got endorsements like you wouldn't believe. It's just I've got a massive pile of information. I can anyone who wants to take the time I can validate this. I can validate it empirically. I can validate it scientifically. I can then validate it metaphorically. This is real. It works. It will change our society. I'm still a little bit embarrassed by Dennis coming on the program. My heart's pounding.
 
 [02:03:30] Art Bell:  
 Well, I'm glad we were able to do it, David. Let us try by the top of the hour. Let's race through whatever's left of Colonel Corso, and then turn our attention to our friends at NASA.
@@ -1894,7 +1936,13 @@ Okay,
 NASA's cut the dollars. Who did it?
 
 [02:08:20] David John Oates:  
-Yeah, he's questioning here. Yes. What happened here? Where's it gone? Okay, let me just- I'm just going to pull out some of the significant ones.
+Yeah, he's questioning here.
+
+[02:08:22] Art Bell:  
+Yes.
+
+[02:08:22] David John Oates:  
+What happened here? Where's it gone? Okay, let me just- I'm just going to pull out some of the significant ones.
 
 [02:08:30] Art Bell:  
 Well, look, we're not in that much of a hurry. I didn't mean to say we had to finish with the colonel.

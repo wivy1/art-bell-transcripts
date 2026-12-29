@@ -239,10 +239,10 @@ Oh boy, is that a good question too. I mean, it's certainly endemic. There's no 
 Yes.
 
 [00:28:17] Leslie Kean:  
-News media complicity in the UFO cover-up. Right.
+News media complicity in the UFO cover-up.
 
-[00:28:20] Art Bell:  
-That's right.
+[00:28:19] Art Bell:  
+Right. That's right.
 
 [00:28:20] Leslie Kean:  
 You know, that there certainly are close links between the bigger news outlets and the intelligence community and the U.S. government in this country, and there's all kinds of ways that they could be interacting to prevent something like this from happening. So, you know, I recommend that book. Anybody who's interested in that question, by the way, it's excellent. But the interesting thing is also that the other countries are so different. And I do mention two in my story, both Chile and France, which actually have set up government agencies to study UFOs. And these are public, you know.

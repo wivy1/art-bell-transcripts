@@ -536,10 +536,10 @@ Yes,
 And you put on a new one and record the number, you know, it's that's like fraud because it shows like there was never a broken seal." And we said, "How could the seal get broken?" And she says, "Well, that's a good question because you can't break them in the car from the from the precinct to the high school."
 
 [00:34:04] Art Bell:  
-That's
+That's right.
 
 [00:34:05] James Collier:  
-Right. What they do is they have duplicate seals. We later proved that they have duplicate seals.
+What they do is they have duplicate seals. We later proved that they have duplicate seals.
 
 [00:34:10] Art Bell:  
 Duplicate seals.
@@ -2246,10 +2246,10 @@ All right, James. Today in modern America, right now, what percentage of electio
 Well, I know North Carolina isn't, and there's no pockets.
 
 [01:44:52] Art Bell:  
-No, no, not asking you what
+No, no, not asking you what isn't.
 
 [01:44:53] James Collier:  
-Is. I would say 90%.
+But I would say, I would say 90%.
 
 [01:44:57] Art Bell:  
 90%. All right. First-time caller line. You're on the air with James Collier. Hello.
@@ -3421,10 +3421,10 @@ No, it's actually a youth hostel. His house is.
 It is.
 
 [02:38:24] Caller 32:  
-Uh huh. It's a youth hostel. To
+Uh huh. It's a youth hostel.
 
 [02:38:26] Art Bell:  
-This very day, you mean?
+To this very day, you mean?
 
 [02:38:27] Caller 32:  
 Huh.

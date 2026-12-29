@@ -35,10 +35,22 @@ That turned out just the way I thought it would. Stupid. Exactly. Exactly.
 And I also mentioned to you the reincarnation line.
 
 [00:15:55] Art Bell:  
-The reincar- Oh, yeah. Right.
+The reincar- Oh, that's-
+
+[00:15:57] Caller 1:  
+Yeah.
+
+[00:15:57] Art Bell:  
+Right.
 
 [00:15:58] Caller 1:  
-You said you wrote it down, but you know, yeah. Do the confession line first, but I thought it was a good idea.
+You said you wrote it down, but you know-
+
+[00:16:00] Art Bell:  
+Yeah.
+
+[00:16:00] Caller 1:  
+Do the confession line first, but I thought it was a good idea.
 
 [00:16:03] Art Bell:  
 It is a good idea, but I'll bet you I would get a lot of people who would call and be, you know, Caesar. Well, certainly, you know that's the fun of it. King Tut. And it. All right, I'm writing it down again in case I lost my note. All right.
@@ -302,13 +314,25 @@ Good. What you need for verification are people that can tell you exactly what's
 Yes.
 
 [00:33:36] Caller 5:  
-In the future, of course. Yes.
+In the future, of course, right?
 
 [00:33:38] Art Bell:  
-Yes. Yes.
+Yes. Yes. Yes.
 
 [00:33:38] Caller 5:  
-I can do that, Art. And you need something else, which is a bonus.
+I can do that, Art.
+
+[00:33:40] Art Bell:  
+Do it.
+
+[00:33:40] Caller 5:  
+And you need something else, which is-
+
+[00:33:42] Art Bell:  
+All right.
+
+[00:33:42] Caller 5:  
+A bonus.
 
 [00:33:43] Art Bell:  
 Well, let's not drift away. One point.
@@ -686,7 +710,13 @@ I would say within. I would say by the end of August. Now, again, you know, I do
 Paradox?
 
 [00:55:29] Caller 7 (Nightcloud):  
-Yes. You discussed that with Goldberg, and he has a good finger on it. Yes. Hey, listen. Also, beyond von Däniken, pay attention to Whitley. Whitley is also not who he would appear to be. Be very careful of. Be very careful of Doctor Hoagland. Hoagland has secrets. He knows things, and he hasn't even begun to indulge his treasure of secrets.
+Yes. You discussed that with Goldberg, and he has a good finger on it.
+
+[00:55:34] Art Bell:  
+Yes.
+
+[00:55:34] Caller 7 (Nightcloud):  
+Hey, listen. Also, beyond von Däniken, pay attention to Whitley. Whitley is also not who he would appear to be. Be very careful of. Be very careful of Doctor Hoagland. Hoagland has secrets. He knows things, and he hasn't even begun to indulge his treasure of secrets.
 
 [00:56:00] Art Bell:  
 All right. I appreciate the call. Doctor Goldberg is not who he says he is. Whitley is not who he says he is, and watch out for Richard Hoagland. Earth changes, tsunamis for the northwest sometime, no later than August. Okay, time traveler line at area code 702-727-1295.

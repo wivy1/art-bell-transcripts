@@ -2063,7 +2063,7 @@ Have seen it, and it's like it follows me around. I mean, I moved down here from
 Have you ever tried to communicate with it?
 
 [02:51:34] Caller 10:  
-No.
+No. Uh-uh. Not at all.
 
 [02:51:35] Albert Taylor:  
 Maybe next time. And this is just an experiment that I would want you to do. If I were studying the case, I would want you to ask it, "What do you want? Who are you?" Some kind of queries. You never know. It may not answer, but you never know. It may have something to input.

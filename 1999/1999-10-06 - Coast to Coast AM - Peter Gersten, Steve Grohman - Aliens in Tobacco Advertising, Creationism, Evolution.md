@@ -194,10 +194,10 @@ So, what does the object in the photo look like?
 I would guess a disc-shaped solid object that has a little dome on top. Doesn't seem to be any lights at all, and it's hard to tell if the crease in the paper is part of the- well, no, I guess the object is right in the middle, and it's
 
 [00:23:03] Art Bell:  
-There must be more wording in the ad than just this about UFOs.
+There must be more wording in the ad than just this.
 
-[00:23:09] Peter Gersten:  
-Well, there's warnings.
+[00:23:08] Peter Gersten:  
+About UFOs? Well, there's warnings.
 
 [00:23:11] Art Bell:  
 Warnings?
@@ -2150,10 +2150,10 @@ Yeah, C. Crane. Listen, I have a couple questions. That last guest was something
 Yes.
 
 [02:10:43] Caller 10 (Ed):  
-And do
+And-
 
 [02:10:44] Art Bell:  
-You have a license?
+Do you have a license?
 
 [02:10:45] Caller 10 (Ed):  
 No, that's what I'm working on.
@@ -3104,7 +3104,7 @@ You can't do that.
 Okay. No, I'm not telling you. I have also heard it from more sources than you have, but obviously it's not something for air yet.
 
 [02:39:52] Caller 16:  
-Yeah. Oh, well, just onto something lighter then. Sure. You're a movie buff, and I was just wondering, there is a movie that I saw, I think may have been a made for TV thing back in the '70s, and it had Elizabeth Montgomery in it, and it was about a woman who was pregnant and had been impregnated by a spaceship or a beam from a spaceship, and it's the most amazing movie, especially when I think back to the times that I saw it in. It was very advanced for those times, and I can't remember the name of the thing. I haven't seen it in the stores, and I was wondering if it rings a bell to
+Yeah. Oh, well, just onto something lighter then. Sure. You're a movie buff, and I was just wondering, there is a movie that I saw, I think may have been a made for TV thing back in the '70s, and it had Elizabeth Montgomery in it, and it was about a woman who was pregnant and had been impregnated by a spaceship or a beam from a spaceship, and it's the most amazing movie, especially when I think back to the times that I saw it in. It was very advanced for those times, and I can't remember the name of the thing. I haven't seen it in the stores, and I was wondering if it rings a bell to you.
 
 [02:40:32] Art Bell:  
 In this movie, was the young lady impregnated by a machine?

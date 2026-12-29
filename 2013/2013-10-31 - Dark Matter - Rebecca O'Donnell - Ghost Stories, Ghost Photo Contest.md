@@ -745,10 +745,10 @@ And then the next day, when I come in, I talked to the sergeant that was in char
 Right?
 
 [00:51:58] Caller 6 (Larry):  
-So he said, "Okay, appreciated." He said, "I was on the evening shift. They done two inspections, and one of them was right around ten o'clock at night, while everybody else was performing a count. You know, they'd go around and do their same inspections as when they come on shift."
+So he said, "Okay, appreciated." He said, "I was on the evening shift. They done two inspections, and one of them was right around ten o'clock at night, while everybody else was performing a count. You know, they'd go around and do their same inspections as when they come on, uh, come on shift."
 
-[00:52:21] Art Bell:  
-Right?
+[00:52:20] Art Bell:  
+Yes. Right.
 
 [00:52:21] Caller 6 (Larry):  
 Well, this went on for about six weeks, and I we kept.
@@ -1038,7 +1038,7 @@ And not that long after it began, I got paranoid because I couldn't see all the 
 What?
 
 [01:22:26] Caller 12 (Zach):  
-It just kept going ping, ping, ping, and it would stop. My uncle and I look at each other, and we said, "Did you hear that?" My uncle says, "Oh yeah, I heard that." And a couple minutes later, it goes ping, ping, ping again. And I said, "Oh boy, what's going on?" So I go check in on the other candles. Everything was fine. I get back, and also within our range of vision is the candle to the east, and the fire jumped from the wick to the case that the candle was sitting in.
+It just kept going ping, ping, ping, and it would stop. And my uncle and I- pardon me. My uncle and I look at each other, and we said, "Did you hear that?" My uncle says, "Oh yeah, I heard that." And a couple minutes later, it goes ping, ping, ping again. And I said, "Oh boy, what's going on?" So I go check in on the other candles. Everything was fine. I get back, and also within our range of vision is the candle to the east, and the fire jumped from the wick to the case that the candle was sitting in.
 
 [01:23:00] Art Bell:  
 Wow.
@@ -1932,7 +1932,13 @@ UC Davis in the 1980s, 1890s, I should say. Ooh, uptight here about that, but fo
 Okay.
 
 [02:29:40] Caller 25 (Craig):  
-But this guy named John McLaren, the person that did the landscaping there in Golden Gate Park, came in and did all of the landscaping on this property, and they made this property the signature showpiece of this land. So it kind of goes on from there, there was something spiritual about this land to the Native Americans that were occupying it and living in that area, this is something that they claimed as their own, and this is where they buried a lot of their dead. It was high ground, but it was also something near to water, and then you know you have all the effluent of all the levees and dikes and things that were naturally created there. So they felt that. So it kind of comes down to where there's a lot of key players in this. I guess what we need to do is cut this short because-
+But this guy named John McLaren, the person that did the landscaping there in Golden Gate Park, came in and did all of the landscaping on this property, and they made this property the signature showpiece of this land.
+
+[02:29:56] Art Bell:  
+Mm-hmm.
+
+[02:29:57] Caller 25 (Craig):  
+So it kind of goes on from there, there was something spiritual about this land to the Native Americans that were occupying it and living in that area, this is something that they claimed as their own, and this is where they buried a lot of their dead. It was high ground, but it was also something near to water, and then you know you have all the effluent of all the levees and dikes and things that were naturally created there. So they felt that. So it kind of comes down to where there's a lot of key players in this. I guess what we need to do is cut this short because-
 
 [02:30:34] Art Bell:  
 We do, we do, yes.

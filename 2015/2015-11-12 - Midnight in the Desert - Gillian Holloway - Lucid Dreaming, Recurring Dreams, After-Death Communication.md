@@ -636,7 +636,13 @@ Well, more commonly than not, yeah.
 I've never talked to anybody who hit the ground, and so really, my question is: obviously, every year in America and around the world, people die in their sleep. So, is it reasonable to ask you if some of the people who die hit the ground?
 
 [00:46:45] Gillian Holloway:  
-That's what happened to them. Yeah. Well, yes and no. I don't think so.
+That's what happened to them.
+
+[00:46:48] Art Bell:  
+Yeah, yeah.
+
+[00:46:49] Gillian Holloway:  
+Well, yes and no. I don't think so.
 
 [00:46:55] Art Bell:  
 I love those as a talk host. I really like yes and no answers.

@@ -202,7 +202,13 @@ Well, we have held two press conferences before at the National Press Club on th
 Yes.
 
 [00:18:01] Richard C. Hoagland:  
-So and we had 100 show up. All right. We had 100 show up this time. We had 18 cameras. You know, and we specifically did not reveal Ken's name or Marvin Czarnik's name or the other participants, to simply protect them from undue pressure prior to laying out the data. The fact that everybody else showed up and didn't, you know, claim that we hadn't revealed their names and that we had a track record of providing a good news story. We had promised them, you know, responsible people formerly with NASA. You know, we did go to the extent of saying that we did go to the extent of saying it was specifically in terms of photographs that were going to be discussed from inside NASA and what was on them. The idea that you don't provide a name. I mean, in Washington, sources are commonly withheld until the last minute at a press conference. This is not unusual at all. Sure. That, frankly, is an excuse that will not stand the light of day.
+So and we had 100 show up. All right. We had 100 show up this time. We had 18 cameras. You know, and we specifically did not reveal Ken's name or Marvin Czarnik's name or the other participants, to simply protect them from undue pressure prior to laying out the data. The fact that everybody else showed up and didn't, you know, claim that we hadn't revealed their names and that we had a track record of providing a good news story. We had promised them, you know, responsible people formerly with NASA. You know, we did go to the extent of saying that we did go to the extent of saying it was specifically in terms of photographs that were going to be discussed from inside NASA and what was on them. The idea that you don't provide a name. I mean, in Washington, sources are commonly withheld until the last minute at a press conference. This is not unusual at all.
+
+[00:18:53] Art Bell:  
+Sure.
+
+[00:18:53] Richard C. Hoagland:  
+That, frankly, is an excuse that will not stand the light of day.
 
 [00:18:56] Art Bell:  
 All right. Well, I had to run it by you, Ken. You've looked at these photographs. Do you see the same anomalies? Do you see the same things that Richard C. Hoagland sees?
@@ -469,10 +475,16 @@ But the transparencies, it's my bet that we would have amazing detail in the sky
 All right. So, you had coverage by Telemundo worldwide.
 
 [00:40:58] Richard C. Hoagland:  
-We had Australian television. We had German television. I did interviews. We were mobbed with cameras. Ken was mobbed with cameras. Alex was mobbed with cameras. Fox did a very good interview here, which ran coast to coast at various times on the Fox Network. Very balanced coverage, right, Ken? Right. Absolutely.
+We had Australian television. We had German television. I did interviews. We were mobbed with cameras. Ken was mobbed with cameras. Alex was mobbed with cameras. Fox did a very good interview here, which ran coast to coast at various times on the Fox Network. Very balanced coverage, right, Ken?
+
+[00:41:14] Ken Johnston:  
+I... absolutely. Right.
+
+[00:41:15] Art Bell:  
+Well, I'm...
 
 [00:41:15] Ken Johnston:  
-Well, they were fair.
+They were fair.
 
 [00:41:16] Art Bell:  
 Oh, they were fair. I'm glad to hear it. Well, maybe this will be enough of a spark to ignite yet more massive coverage. Ken, what's your attitude about that? Do you think NASA will begin looking hard at this now?
@@ -484,7 +496,13 @@ I really hope they will. I will say this though: the coverage that Fox gave, the
 All right, gentlemen. I'll give you an option. I know you're both dog tired, and I'm sure you feel the way I did after my book signing, kind of worn to a frazzle. We could either continue or we can let it go here.
 
 [00:42:09] Richard C. Hoagland:  
-Well, I think we need to talk to some real folks, and I'll tell you why. We were building up. I got a lot of faxes and calls from people in your audience that were basically giving us moral support. Yeah. And I think we deserve to answer some of their questions. And while we have Ken, this is a very important opportunity. Ken is feeling a little bit lonely right now, and one of the things that I think he'd like to do is to encourage other folks in NASA who may have done the same thing he did, put data away, you know, look at it inside, ask some questions, but not quite know who to go to to talk to about this. All right. Ask them to come forward.
+Well, I think we need to talk to some real folks, and I'll tell you why. We were building up. I got a lot of faxes and calls from people in your audience that were basically giving us moral support.
+
+[00:42:19] Art Bell:  
+Yes.
+
+[00:42:19] Richard C. Hoagland:  
+And I think we deserve to answer some of their questions. And while we have Ken, this is a very important opportunity. Ken is feeling a little bit lonely right now, and one of the things that I think he'd like to do is to encourage other folks in NASA who may have done the same thing he did, put data away, you know, look at it inside, ask some questions, but not quite know who to go to to talk to about this. All right. Ask them to come forward.
 
 [00:42:43] Art Bell:  
 All right, we will do that then.
@@ -1988,7 +2006,13 @@ I can't answer that. In other words, I will endeavor to I'll endeavor to find ou
 Well, then it sounds. I mean, I agree. I mean, I understand this, but it's like the same kind of cover-up, you know. That
 
 [02:38:54] Art Bell:  
-No, it's not. See, everybody immediate immediately imagines the worst cover-up. All right, so what I said was that yes, you know, there have been a couple. Well, one time specifically, which I'm I'm not going to describe, obviously, in which something went on, and for national security reasons, I had some people come and visit me, and I can't talk about it. Now that leaves all of you out there to say, "Yeah, sure, right, cover up, of course." That's what else are people going to think? But it isn't, and it is real national security. And no, I can't talk about it, at least not until I'm cleared to talk about it. But it's no cover-up, and I'm certainly comfortable, very comfortable, with the fact that, I shouldn't talk about it. And there are things that fall into these categories. I only said that to make that point. There are things that fall into these categories and properly fall into these categories. Now, of course, immediately everybody out there thinks cover up. Well, it isn't. It's legitimate national security. There is such a thing. And while we're on that subject, with regard to Area 51, near me here, which is not what this has to do with, incidentally, there are legitimate national security concerns there. Now I grant you, they may overblow them and use these national security things to cover up things they ought not, and I'm not beyond knowing that might be so. But at that facility, our most secret, there are lots of things that go on that are legitimate national security things, and I understand that, and I support it, and I am not one of those people who thinks that we ought to get into a bus and all go up there and go crashing into Area 51. I think those people are lunatics, absolute lunatics, as far as I'm concerned. I understand that. But maybe it has to do with my military service. I don't know. I understand the need for national security. As a nation, we have that need. West of the Rockies, you're on the air. Hello.
+No, it's not.
+
+[02:38:55] Caller 15:  
+Oh, it's not.
+
+[02:38:55] Art Bell:  
+See, everybody immediately imagines the worst cover-up. All right, so what I said was that yes, you know, there have been a couple. Well, one time specifically, which I'm I'm not going to describe, obviously, in which something went on, and for national security reasons, I had some people come and visit me, and I can't talk about it. Now that leaves all of you out there to say, "Yeah, sure, right, cover up, of course." That's what else are people going to think? But it isn't, and it is real national security. And no, I can't talk about it, at least not until I'm cleared to talk about it. But it's no cover-up, and I'm certainly comfortable, very comfortable, with the fact that, I shouldn't talk about it. And there are things that fall into these categories. I only said that to make that point. There are things that fall into these categories and properly fall into these categories. Now, of course, immediately everybody out there thinks cover up. Well, it isn't. It's legitimate national security. There is such a thing. And while we're on that subject, with regard to Area 51, near me here, which is not what this has to do with, incidentally, there are legitimate national security concerns there. Now I grant you, they may overblow them and use these national security things to cover up things they ought not, and I'm not beyond knowing that might be so. But at that facility, our most secret, there are lots of things that go on that are legitimate national security things, and I understand that, and I support it, and I am not one of those people who thinks that we ought to get into a bus and all go up there and go crashing into Area 51. I think those people are lunatics, absolute lunatics, as far as I'm concerned. I understand that. But maybe it has to do with my military service. I don't know. I understand the need for national security. As a nation, we have that need. West of the Rockies, you're on the air. Hello.
 
 [02:41:09] Caller 16 (Scott):  
 Hello, Art Bell.

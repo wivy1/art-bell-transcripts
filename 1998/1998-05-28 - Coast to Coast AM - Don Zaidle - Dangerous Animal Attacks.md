@@ -410,7 +410,13 @@ She was comatose.
 Yes.
 
 [00:31:45] Art Bell:  
-Oh my God. Yeah. And so that's nothing more than now. What do we have there, for example? Let's stop right there. Do we have an animal eating?
+Oh my God.
+
+[00:31:46] Don Zaidle:  
+Yeah.
+
+[00:31:47] Art Bell:  
+And, and, and so that's nothing more than- Now, what do we have there, for example? Let's stop right there. Do we have an animal eating?
 
 [00:31:55] Don Zaidle:  
 Yes.
@@ -1526,10 +1532,22 @@ I do not. I'm ambivalent on that question at this point.
 Okay. All right. West of the Rockies, you're on the air with Don Zaidle. Hi.
 
 [01:44:38] Caller 6 (Ben):  
-Hello. Hello. You can hear me, Art?
+Hello.
+
+[01:44:39] Art Bell:  
+Hello.
+
+[01:44:40] Caller 6 (Ben):  
+You can hear me, Art?
 
 [01:44:41] Art Bell:  
-I hear you fine. Where are you?
+I hear you fine.
+
+[01:44:42] Caller 6 (Ben):  
+Okay.
+
+[01:44:42] Art Bell:  
+Where, where are you?
 
 [01:44:42] Caller 6 (Ben):  
 I'm Ben, and I'm in Sacramento, California.
@@ -2264,10 +2282,10 @@ Really, it was awfully close to having brought in another female cat. But so, we
 All right. Well, we appreciate the call. Thank you, and yeah, I understand exactly what you're saying. I'm sure that's basic and instinctual as well. First-time caller line, you're on the air with Don Zaidle. Hi.
 
 [02:30:55] Caller 15:  
-Hi.
+Hi. Morning.
 
-[02:30:55] Art Bell:  
-Morning. Good morning. Where are you?
+[02:30:56] Art Bell:  
+Good morning. Where, where are you?
 
 [02:30:57] Caller 15:  
 I'm in Helena, Montana.

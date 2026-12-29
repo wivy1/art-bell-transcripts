@@ -628,7 +628,13 @@ Yes.
 Good.
 
 [00:45:31] Caller 5 (John):  
-But the dark web in your time is you can't access it by only by proxy. If you want to live. Oh yes, mankind, as we all know, there's some dark, evil people in mankind, and the dark web you have to access by proxy. In a few years back, in the year 2011, there was a website called the Silk Road. Do you remember that?
+But the dark web in your time is you can't access it by only by proxy.
+
+[00:45:39] Art Bell:  
+If you want to live.
+
+[00:45:41] Caller 5 (John):  
+Oh yes, mankind, as we all know, there's some dark, evil people in mankind, and the dark web you have to access by proxy. In a few years back, in the year 2011, there was a website called the Silk Road. Do you remember that?
 
 [00:45:57] Art Bell:  
 I heard of the Silk Road, yes.
@@ -1707,7 +1713,13 @@ Oh my God, Art Bell.
 Yes.
 
 [01:34:53] Caller 16 (Kedor):  
-I'm a time traveler. Came back just to hear you. I got through. Wow, this device here. I get this device not working right. It's time to calibrate for the portal on the planet.
+I'm a time traveler. Came back just to hear you. I got through. Wow, this device here. I get this device not working right.
+
+[01:35:01] Art Bell:  
+Oh.
+
+[01:35:02] Caller 16 (Kedor):  
+It's time to calibrate for the portal on the planet.
 
 [01:35:04] Art Bell:  
 I see.
