@@ -839,7 +839,13 @@ No problem. Send me a copy. I really, really would appreciate it. All right, and
 Maybe you can figure out how to build the machine.
 
 [00:52:48] Art Bell:  
-Don't tempt me. Maybe I have a machine that'll do it now. Who knows? Anyway, get me. That's true. I'll try to figure out how to share it with the audience if there is some route to doing that. All right, look. For the sake of those who are a little technical in the audience, I do want to know exactly what you're using to get these voices. What kind of equipment?
+Don't tempt me. Maybe I have a machine that'll do it now. Who knows? Anyway, get me a copy.
+
+[00:52:54] Barbara McBeath:  
+That's true.
+
+[00:52:55] Art Bell:  
+I'll try to figure out how to share it with the audience if there is some route to doing that. All right, look. For the sake of those who are a little technical in the audience, I do want to know exactly what you're using to get these voices. What kind of equipment?
 
 [00:53:12] Brendan Cook:  
 All right, well, Barbara, as far as her analog equipment is using the Iowa TPM 920 cassette recorder,
@@ -1145,10 +1151,19 @@ Well, and especially, I mean, if you look at the voices that we've recorded from
 Yes.
 
 [01:08:43] Brendan Cook:  
-Not one of those voices, I think, was happy. Not one. I think every single one sounded disturbed and almost crazy. Yeah. Great.
+Not one of those voices, I think, was happy. Not one.
+
+[01:08:47] Art Bell:  
+Yes.
+
+[01:08:47] Brendan Cook:  
+I think every single one sounded disturbed and almost crazy.
+
+[01:08:50] Barbara McBeath:  
+Despair. Yeah.
 
 [01:08:53] Art Bell:  
-All right. Now that we've laid that one out straight, let's rock and roll. We have voices that have been, you know, we go what do we go? A few months between shows, right? And during that time, you're collecting the best.
+Great. All right. Now that we've laid that one out straight, let's rock and roll. We have voices that have been, you know, we go what do we go? A few months between shows, right? And during that time, you're collecting the best.
 
 [01:09:07] Brendan Cook:  
 That's right. Well, we hope to collect the best anyway.
@@ -1319,7 +1334,13 @@ Hasn't all of this caused you to reflect on your own mortality and what you have
 Yes, it does. The only thing that I can think of for myself is to be make my life as happy as I can and be as happy as I can. I think your attitude, a lot in life, is just, you know, carried on with you. You don't change your way of thinking just because you're dead.
 
 [01:18:55] Art Bell:  
-Okay, but I mean the entire nature of the other side. If little innocent children are calling for mom or some other pathetic plea, I remember a little one saying how cold it was, and your heart just goes out to these voices who don't sound happy. They sound confused. They sound frightened in many cases. Yeah. So it's kind of hard to square all that with you know what you get in church on Sunday about what's going to happen.
+Okay, but I mean the entire nature of the other side. If little innocent children are calling for mom or some other pathetic plea, I remember a little one saying how cold it was, and your heart just goes out to these voices who don't sound happy. They sound confused. They sound frightened in many cases.
+
+[01:19:18] Barbara McBeath:  
+Yeah.
+
+[01:19:21] Art Bell:  
+So it's kind of hard to square all that with you know what you get in church on Sunday about what's going to happen.
 
 [01:19:29] Barbara McBeath:  
 Yes. Two conflicting things, isn't it?
@@ -1447,7 +1468,13 @@ Yeah. What kind of attitude is that? I mean, really, what kind of attitude is th
 Why do they call it the Brewery Lodge? Did they brew beer in here?
 
 [01:30:41] Art Bell:  
-That's definitely attitude, all right. What about it? What about it? Like that? What about it? So what? Jeez. Well, you know, you're not. Your heart isn't as yanked by that one as the previous one, to be sure. It's just bad attitude over there on the other side. So, have I? I know, Barbara, that you, you're both of you. I think have made a pact to try and communicate when you pass, right?
+That's definitely attitude, all right.
+
+[01:30:43] Barbara McBeath:  
+Mm-hmm.
+
+[01:30:44] Art Bell:  
+What about it? What about it? Like that? What about it? So what? Jeez. Well, you know, you're not. Your heart isn't as yanked by that one as the previous one, to be sure. It's just bad attitude over there on the other side. So, have I? I know, Barbara, that you, you're both of you. I think have made a pact to try and communicate when you pass, right?
 
 [01:31:15] Barbara McBeath:  
 Oh yes, and we'd like to. If you pass before us, we'd like to do a good interview with you.
@@ -1561,7 +1588,13 @@ Yes.
 Yes. Let's hear it. What's coming up? We have the first one from the prison here.
 
 [01:35:51] Brendan Cook:  
-All right. Now, this clip, she's actually talking about what the guard had talked to us about earlier. Yeah. You know, the guard was telling us that they used to throw prisoners in holes naked if they wouldn't conform to the rules of the prison. And so you're going to hear in this clip Jenny say he probably did what they deserved. They probably got what they deserved.
+All right. Now, this clip, she's actually talking about what the guard had talked to us about earlier.
+
+[01:35:57] Art Bell:  
+Yeah.
+
+[01:35:58] Brendan Cook:  
+You know, the guard was telling us that they used to throw prisoners in holes naked if they wouldn't conform to the rules of the prison. And so you're going to hear in this clip Jenny say he probably did what they deserved. They probably got what they deserved.
 
 [01:36:13] Art Bell:  
 Okay.

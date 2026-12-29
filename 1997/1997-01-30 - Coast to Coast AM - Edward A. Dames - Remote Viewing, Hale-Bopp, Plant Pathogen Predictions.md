@@ -1813,7 +1813,13 @@ All right, I've got something for you, Ed. The amazing Randi has, as you know, o
 740,000 odd dollars.
 
 [02:24:37] Art Bell:  
-Yeah, it's a lot of money. Yep. Why not take up his challenge?
+Yeah, it's a lot of money.
+
+[02:24:39] Ed Dames:  
+Yep.
+
+[02:24:40] Art Bell:  
+Why not take up his challenge?
 
 [02:24:42] Ed Dames:  
 We picked up the gauntlet and let him know, and all the people in CSICOP know. But all their investors seem to have pulled out when they found out. Psi Tech said we can do it, and as some of your listeners know who have been on the web, Amazing Randi can't seem to respond to Psi Tech. What we think is happening is all the CSICOP pledges who pledged $10,000 to $20,000 to support that.

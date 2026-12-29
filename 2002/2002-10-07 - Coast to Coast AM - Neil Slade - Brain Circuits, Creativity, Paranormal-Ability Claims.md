@@ -50,7 +50,7 @@ Well, I'll tell you something. I'm concerned about that. And what I mean by that
 Okay.
 
 [00:06:23] Caller 1:  
-It caused an incident too. But I was destined to do this. I told my priest and as well as the pastor of a Pentecostal church that I was attending that, you know, see, everybody keeps talking about faith, but, you know, in your heart of hearts, if you have no more faith and, you know, and you're, you know, you just can't believe anymore. In addition to this, George, you know, the Muslims had enough faith to slam jets in the skyscrapers. The Buddhists have enough faith to, you know, light incense at the bottom of a rock and, you know, a rock called Buddha. The Hindus have faith. Faith can, you know, just doesn't. Faith doesn't mean truth. Where is the reality? Where is the truth in any of this? And you know, it's got to go on. It's got to go more than just faith. I mean, after if you pray 3,000, 5,000, 10,000 times, and you do biblical things, you never get any result or resolve from it. Are you supposed to fool yourself and lie to yourself? You-
+It caused an incident too. But I was destined to do this. I told my priest and as well as the pastor of a Pentecostal church that I was attending that, you know, see, everybody keeps talking about faith, but, you know, in your heart of hearts, if you have no more faith and, you know, and you're, you know, you just can't believe anymore. In addition to this, George, you know, the Muslims had enough faith to slam jets in the skyscrapers. The Buddhists have enough faith to, you know, light incense at the bottom of a rock and, you know, a rock called Buddha. The Hindus have faith. Faith can, you know, just doesn't. Faith doesn't mean truth. Where is the reality? Where is the truth in any of this? And you know, it's got to go on. It's got to go more than just faith. I mean, after if you pray 3,000, 5,000, 10,000 times, and you do biblical things, you never get any result or resolve from it. Are you supposed to fool yourself and lie to yourself? Do you see what I'm saying?
 
 [00:07:22] George Noory:  
 Yeah, but let me ask you this: Do you believe in miracles at all?
@@ -104,7 +104,7 @@ Yeah.
 All right.
 
 [00:08:59] Caller 2:  
-So I grabbed her. In other words, it was like a, you know, I could fly. Grabbed her and by the hand, and we just flew straight up into the air, or into the sky, and we hid on this cloud. And there was this other person, was a male figure, after us, trying to get her back. So then, as soon as we lost them up in the sky, we flew back towards the ocean. We just hovered there. Okay.
+So I grabbed her. In other words, it was like a, you know, I could fly. Grabbed her and by the hand, and we just flew straight up into the air, or into the sky, and we hid on this cloud. And there was this other person, was a male figure, after us, trying to get her back. So then, as soon as we lost them up in the sky, we flew back towards the ocean. We just hovered there. Okay. And I woke up.
 
 [00:09:27] George Noory:  
 Well, what makes you think you had an out-of-body experience?
@@ -122,7 +122,7 @@ Let me know my grandmother had died.
 Sorry to hear that.
 
 [00:09:51] Caller 2:  
-Well, it happened. Anyway, that was the dream that I had. That I thought that probably had something to do with it by taking her.
+Well, it happens. Anyway, that was the dream that I had. That I thought that probably had something to do with it by taking her.
 
 [00:09:59] George Noory:  
 Wow. Well, I'll tell you what you had. What you had was a precognitive dream. You probably didn't have an out-of-body experience. What you had is you had an ability in your dream state to tap into something, and you saw that. And when your mother told you about your grandmother, you really experienced that. That's what you had. Tune up those powers. You'll be amazed at some of the things you can do. We'll be back with more in just a moment. I'm George Noory in for Art Bell, and this is Coast to Coast AM.

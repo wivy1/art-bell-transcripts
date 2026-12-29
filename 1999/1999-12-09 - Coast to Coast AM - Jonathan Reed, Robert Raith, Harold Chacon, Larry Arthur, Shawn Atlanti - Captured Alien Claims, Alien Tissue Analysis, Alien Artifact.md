@@ -694,7 +694,13 @@ Well, I just want to be very clear for the audience that what we are describing 
 Oh yeah, completely. Yeah.
 
 [01:09:57] Art Bell:  
-Completely. All right. Non-human. All right. Now on onto the blood or what we call the blood.
+Completely. All right.
+
+[01:09:58] Harold Chacon:  
+Non-human.
+
+[01:09:58] Art Bell:  
+All right. Now onto the blood or what we call the blood.
 
 [01:10:02] Harold Chacon:  
 Okay. And there's a sample that we call at that time we call it the blood. This was really, really, really interesting. The sample was dried when you put it through the freezing. You put into contact with really low temperatures. Usually, liquid tissue because blood is considered a liquid tissue.
@@ -2916,20 +2922,26 @@ Yeah.
 [03:10:57] Art Bell:  
 And hopefully, you'll send me an autographed copy of the book.
 
-[03:11:00] Robert Raith:  
-Absolutely. Oh, absolutely, Art. Definitely.
+[03:11:00] Jonathan Reed:  
+Absolutely.
+
+[03:11:01] Robert Raith:  
+Oh, absolutely, Art. Definitely.
 
 [03:11:02] Art Bell:  
 Boy, would I love that.
 
 [03:11:03] Jonathan Reed:  
-I
+I- Hey, I-
 
 [03:11:04] Robert Raith:  
-Hey, I. I will definitely get one.
+You will definitely get one.
 
 [03:11:05] Jonathan Reed:  
-I would like to hand it to you personally.
+I would like to hand it to you.
+
+[03:11:08] Robert Raith:  
+Personally.
 
 [03:11:09] Art Bell:  
 Well, that sounds dangerous.
@@ -3007,7 +3019,10 @@ Yep.
 And that allows for people with either beliefs or disbeliefs on this subject to support that kind of thinking.
 
 [03:13:09] Art Bell:  
-That's true. That's true.
+That's true.
+
+[03:13:09] Robert Raith:  
+That's true.
 
 [03:13:09] Caller 5 (Bill):  
 My position is that I don't care about whether it's true or not. I just want to know what he thinks he understands as a result of this. That makes it meaningful to risk his life and the lives of others to go public.

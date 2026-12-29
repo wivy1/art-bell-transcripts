@@ -197,10 +197,34 @@ Yeah. That would be-
 Everybody except NASA is looking at this, and I'm going to give you some quotes in a second. All right. And saying basically, this this opens the door to everything we've ever speculated on-life, up to and including intelligence, everybody. The only people who are not willing to say that on the record is our friendly local neighborhood space agency called NASA. So if you were planning to have this press conference, you want to make a big splash.
 
 [00:12:59] Art Bell:  
-Well, everybody knows that. I can't avoid those. Everybody knows that water probably, water and underground tectonic or volcanic action will make life. Yeah, probably.
+Well, everybody knows that.
+
+[00:13:00] Richard C. Hoagland:  
+I can't avoid those.
+
+[00:13:01] Art Bell:  
+Everybody knows that water probably, water
+
+[00:13:04] Richard C. Hoagland:  
+Equates to life.
+
+[00:13:04] Art Bell:  
+And underground tectonic or volcanic action will make life.
 
 [00:13:11] Richard C. Hoagland:  
-Well, we have life living in the Antarctic. In fact, there's a brilliant story in I think it was last month's Discover, where they found little guys living in ice crystals in the frozen Arctic seas off Alaska.
+Yeah.
+
+[00:13:11] Art Bell:  
+Probably.
+
+[00:13:11] Richard C. Hoagland:  
+Well, we have life living in the Antarctic.
+
+[00:13:14] Art Bell:  
+Yes.
+
+[00:13:14] Richard C. Hoagland:  
+In fact, there's a brilliant story in I think it was last month's Discover, where they found little guys living in ice crystals in the frozen Arctic seas off Alaska.
 
 [00:13:26] Art Bell:  
 Yeah. Well, they need to get a fresh piece of Mars back, and they need to analyze it.
@@ -587,7 +611,13 @@ Or approaching 100 to 1.
 I know it's extremely expensive to low orbit per pound. So
 
 [00:28:15] Richard C. Hoagland:  
-Yeah, yeah. Well, if you have to take all your fuel to come home on the initial trip, you have an enormous vehicle.
+Yeah.
+
+[00:28:16] Art Bell:  
+Yeah.
+
+[00:28:16] Richard C. Hoagland:  
+Yeah. Well, if you have to take all your fuel to come home on the initial trip, you have an enormous vehicle.
 
 [00:28:24] Art Bell:  
 Yeah.
@@ -1135,7 +1165,19 @@ Well, what do you think we ought to be watching for as a duck and cover sign? Do
 Yeah, I suppose. But something else. I mean, the problem is you can't duck and cover. There's nowhere. There's nowhere to hide from this stuff.
 
 [00:57:27] Art Bell:  
-I understand. I understand. There are, however, however, there are some things that people could do to prepare, aren't there? I mean, for example, a little bit of iodine, perhaps, or whatever it is. It's good for radiation. Well, that's one. You know,
+I understand. I understand. There are,
+
+[00:57:29] Harvey Wasserman:  
+Yeah, you're right.
+
+[00:57:29] Art Bell:  
+However, however, there are some things that people could do to prepare, aren't there? I mean, for example, a little bit of iodine, perhaps, or whatever it is. It's good for radiation.
+
+[00:57:44] Harvey Wasserman:  
+Well, that's one. You know,
+
+[00:57:44] Art Bell:  
+Might be good to have around.
 
 [00:57:46] Harvey Wasserman:  
 We've seen that now. The Nuclear Regulatory Commission is finally trying to do something about giving people near reactors potassium iodide, which blocks the ingestion of iodine. But you know, that's only iodine. It doesn't deal with strontium, cesium, plutonium isotopes of uranium, all the other stuff. It's just one of the many nuclides that come out, and you can get you and your kids slightly protected from iodine-131 for a while. But the rest of us forget it. I mean, it's a witch's brew. It's the ultimate devil's poison on this planet, and there's no protecting yourself from it except to prevent it from happening. And they got to figure out Rumsfeld. Somebody's got to figure out how to keep these people from doing this because it will kill people in the United States. It will threaten every child on this planet.
@@ -1243,10 +1285,10 @@ That's possible, but there's no retaliation against that that makes any sense us
 What kind of care. So then, would you just absorb such?
 
 [01:05:28] Harvey Wasserman:  
-No, no, no. You go. You you you do what you have to do militarily, but the use of nuclear is suicidal. It makes no sense because ultimately that stuff comes back and kills us. And you know, you find other ways, but on a small on a planet this small, you know, if we were on Jupiter or Saturn, maybe the stuff would dissipate.
+No, no, no. You go. You you you do what you have to do militarily, but the use of nuclear is suicidal. It makes no sense because ultimately that stuff comes back and kills us. And you know, you find other ways, but on a small on a planet this small, you know, if we were on Jupiter or Saturn, maybe the stuff would dissipate, but-
 
 [01:05:48] Art Bell:  
-But let's go back to the Second World War then, for second, Harvey. Yeah, we used nuclear weapons at Hiroshima, Nagasaki, but the projections were that an assault on the Japanese mainland would cost 1 million American lives, 1 million American lives, and they made their decision based on that. Was that an incorrect decision, in your view?
+Let's go back to the Second World War then, for a second, Harvey. Yeah, we used nuclear weapons at Hiroshima, Nagasaki, but the projections were that an assault on the Japanese mainland would cost 1 million American lives, 1 million American lives, and they made their decision based on that. Was that an incorrect decision, in your view?
 
 [01:06:16] Harvey Wasserman:  
 Well, I have a whole other view of how and why those weapons were used.
@@ -1390,7 +1432,13 @@ Would it or would it not hold up, or would there be a meltdown?
 Not a single of the 103 reactors in the United States that license operate could withstand a crash of a jet like the one that hit the World Trade Center.
 
 [01:14:28] Art Bell:  
-It could not. You're saying the containment containment would be breached.
+It could not. You're saying-
+
+[01:14:29] Harvey Wasserman:  
+Absolutely not.
+
+[01:14:29] Art Bell:  
+You're saying the contain- containment would be breached.
 
 [01:14:32] Harvey Wasserman:  
 Absolutely. If not by the crash itself, then certainly by the follow-up fire of the jet fuel, which would pulverize and granulize the concrete in the containment, and would certainly knock out the cooling systems, the control systems, the backup power.

@@ -842,7 +842,19 @@ Through the vocal cavity, according to Doctor Kirlin.
 Gotcha. Again, here it comes again, and that's why, because I want you two to listen to what's Warren and what's Bigfoot. Here we go.
 
 [01:07:15] Art Bell:  
-Okay, that time I could go Warren, Bigfoot, easily. Yep. Got it. Got it. So, is whistling? It's a form of communication, obviously, but I mean, is it? It's part of their language, Scott.
+Okay, that time I could go Warren,
+
+[01:07:19] Scott Nelson:  
+Mm-hmm.
+
+[01:07:19] Art Bell:  
+Bigfoot, easily.
+
+[01:07:22] Scott Nelson:  
+Yep.
+
+[01:07:22] Art Bell:  
+Got it. Got it. So, is whistling? It's a form of communication, obviously, but I mean, is it? It's part of their language, Scott.
 
 [01:07:34] Scott Nelson:  
 Well, we don't know yet. It's certainly not language articulated in the same way that humans do, which most of their utterances are. But we don't know. I mean, certainly, humans communicate with whistles as well.
@@ -2222,10 +2234,16 @@ I'm calling you from Galveston, Texas, but I'm catching you on 1030 in Houston.
 In Houston. All right. Well, welcome to the program. Do you have a question?
 
 [02:33:22] Caller 14:  
-But I did do that. I just want to let you know. I called every major radio station today in this area, all the way to San Antonio, telling 'em, "Art Bell's back on the air, you better get that boy back on the air."
+But I did do that. I just want to let you know. I called every major radio station today in this area, all the way to San Antonio, telling 'em, "Art Bell's back on the air, you better get that boy back on the air." I'm bored.
 
 [02:33:32] Art Bell:  
-All right, sir. Thank you. Yes. Do you have a question for my guest?
+All right, sir. Thank you.
+
+[02:33:33] Caller 14:  
+I'm bored to death.
+
+[02:33:34] Art Bell:  
+Yes. Do you have a question for my guest?
 
 [02:33:36] Caller 14:  
 Yes, sir. One thing. Tell that guy he don't believe that the Lord make any weird noises. Tell him to go down to the Houston Zoo and look at the gorillas. And also tell him to go and look at Our Lady of Fatima when that saucer-shaped sun came down to Earth and went back to 70,000 people.

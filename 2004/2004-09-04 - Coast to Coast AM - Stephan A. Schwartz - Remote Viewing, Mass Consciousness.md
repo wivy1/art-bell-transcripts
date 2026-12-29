@@ -792,7 +792,19 @@ On the earth, Stephan.
 I know it's astonishing. It's a form of it's a willful decision to reject evidence, however compelling.
 
 [00:50:05] Art Bell:  
-Well, we've always had it. The Earth is flat, right? Until it was made to be known to be round beyond all shadow of any doubt whatsoever. Nobody actually fell off the Earth, despite rumors at the time. They didn't do it, so I don't know. Does this mean that? What do you think it ultimately means for Christianity, Stephan? Does it mean that we have to have some wild interpretation of Genesis so that we can live with both science and what's written in the Bible, or how's it all going to settle out? Does Christianity have to, in effect, be rewritten?
+Well, we've always had it. The Earth is
+
+[00:50:07] Stephan A. Schwartz:  
+Yeah.
+
+[00:50:08] Art Bell:  
+flat, right?
+
+[00:50:08] Stephan A. Schwartz:  
+Yeah.
+
+[00:50:08] Art Bell:  
+Until it was made to be known to be round beyond all shadow of any doubt whatsoever. Nobody actually fell off the Earth, despite rumors at the time. They didn't do it, so I don't know. Does this mean that? What do you think it ultimately means for Christianity, Stephan? Does it mean that we have to have some wild interpretation of Genesis so that we can live with both science and what's written in the Bible, or how's it all going to settle out? Does Christianity have to, in effect, be rewritten?
 
 [00:50:46] Stephan A. Schwartz:  
 I think that Christianity is and always has had two tracks: the Pauline track that on Peter I found the Church, and the track that is exoteric that has to do with priests and structures and rules and social values and the Johannine tradition of Christianity, which is saying, "You're Gnostic. Your experience, your direct experience of God, of the transcendent, however that comes to you, is the purpose of religious life." And those two tracks have always existed. They've always been present in the United States.
@@ -864,7 +876,13 @@ Right, got it.
 And that's exactly what we see, for instance, in remote viewing experiments. Distance doesn't matter.
 
 [00:54:51] Art Bell:  
-Is there any way of measuring a time factor with regard to this information? In other words, if particle A here and particle B in Moscow, x number of miles apart, react instantly at the same time.
+Is there any way of measuring a time factor with regard to this information? In other words, if particle A here and particle B in Moscow,
+
+[00:55:04] Stephan A. Schwartz:  
+Right.
+
+[00:55:05] Art Bell:  
+x number of miles apart, react instantly at the same time.
 
 [00:55:09] Stephan A. Schwartz:  
 Right.
@@ -906,7 +924,13 @@ Yes.
 And then they put the other person of the team that was meditating together in another Faraday cage, and they found that when the brainwave patterns of the person who was being monitored were the same as the person who was the
 
 [00:57:25] Art Bell:  
-Yeah, which is completely impossible. Now a Faraday cage, a Faraday cage, folks, blocks all RF, blocks all radio frequency, all
+Yeah, which is completely impossible. Now a Faraday
+
+[00:57:28] Stephan A. Schwartz:  
+Yeah.
+
+[00:57:29] Art Bell:  
+cage, a Faraday cage, folks, blocks all RF, blocks all radio frequency, all
 
 [00:57:35] Stephan A. Schwartz:  
 Electromagnetic radiation,

@@ -930,7 +930,13 @@ Oh, we're gonna get a we'll get a link up right now.
 Okay. It says M-K-A-K-U dot org. It's put together by Northern Point. Northern Point, a group operating out of Detroit, they helped me to put together this new web page, and hopefully it'll answer a lot of the questions that are being raised in today's program, and also give you a way to contact me if you want through email.
 
 [01:42:54] Art Bell:  
-Oh, that's absolutely excellent. Well, you'll get a lot of email, mkaku - Keith, you listening? - dot org. I know he is, and so he'll have that on our website within seconds, and so you can jump over there. Wow, that's excellent.
+Oh, that's absolutely excellent. Well, you'll get a lot of email, mkaku - Keith, you listening? - dot org. I know he is, and so he'll have that on our website within seconds, and so you can jump over there.
+
+[01:43:06] Michio Kaku:  
+Mm-hmm.
+
+[01:43:06] Art Bell:  
+Wow, um, that's excellent.
 
 [01:43:08] Michio Kaku:  
 Yeah, it's in the process of being made. It's not quite finished, but it'll be finished this week.
@@ -1178,7 +1184,13 @@ When you think really hard about it, you gotta wonder how a theory.
 
 By the way, somebody just noticed and sent me a fax about the fact that the final webcam picture that we are taking, my wife and I took together, and I've got a t-shirt here, a new one from South Park that says Cartman. But if you'll notice, when my wife is in the picture, the C is not there, and it just says Art Man. Purely, I assure you, completely unintentional. I didn't even notice till I got a fax. Amazing. Maybe not. Yeah, who knows? That final webcam photo is pretty interesting. And of course, as I said, Dr. Kaku's new website is now there for your perusal.
 
-Now, here comes a question, Professor, from Neil at Topaz Ranch. Art. So here we are, stuck with all our primal instincts inside the bubble foot of some balloon horse that a clown has made for some kid at a circus midway in some circus that's so huge we don't even know it exists. Well, just another reason not to quit smoking, right, Art? In other words, that is certainly one possibility that people like yourself have to consider. And how do you, at times, as you mull these things over, Professor, keep from getting depressed? Okay.
+Now, here comes a question, Professor.
+
+[02:02:53] Michio Kaku:  
+Yes.
+
+[02:02:53] Art Bell:  
+From Neil at Topaz Ranch. Art. So here we are, stuck with all our primal instincts inside the bubble foot of some balloon horse that a clown has made for some kid at a circus midway in some circus that's so huge we don't even know it exists. Well, just another reason not to quit smoking, right, Art? In other words, that is certainly one possibility that people like yourself have to consider. And how do you, at times, as you mull these things over, Professor, keep from getting depressed? Okay.
 
 [02:03:33] Michio Kaku:  
 Well, when I open up the newspaper, not only do I see dire warnings of global warming and pollution and the proliferation of nuclear weapons to India and Pakistan, right? I also see the seeds of a Type 1 civilization blossoming before our eyes. What is the internet? The internet is nothing but a Type 1 telephone system. It's the beginning of a telephone system of an emerging Type 1 civilization. There's a Type 1 language emerging before our eyes. It's called English. You can go to any place on the earth and talk to educated people, and we can converse in English as a universal Type 1 language. There's a emerging Type 1 economy coming out of the ground. Look at the European Union. These countries have slaughtered each other for the last 10,000 years, ever since the ice melted over Europe. Right. And now, for the first time in 10,000 years, these peoples have banded together to form a common economic union.

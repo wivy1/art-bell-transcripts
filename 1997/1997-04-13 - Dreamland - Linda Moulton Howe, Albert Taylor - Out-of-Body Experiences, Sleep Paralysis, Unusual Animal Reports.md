@@ -2393,7 +2393,19 @@ Well, astral projection is just that-projection to the astral plane. Like I said
 All right. If you would like a copy of *Soul Traveler*, you can get it in any bookstore, just about. Or have me order it, or you can call 1-800-220-2289. That's 1-800-220-2289, right?
 
 [02:40:55] Albert Taylor:  
-Right. All right. I wonder if I could give the P.O. box number in case someone would like an autograph copy. Oh. I'd be inundated. Or they can write me at P.O. Box 31, Covina, California 91723. And he mentioned art, and I'd be glad to sign a book for you.
+Right. All right. I wonder if I could give the P.O. box number in case someone would like an autograph copy?
+
+[02:41:01] Art Bell:  
+Oh.
+
+[02:41:02] Albert Taylor:  
+I know I'd be inundated.
+
+[02:41:05] Art Bell:  
+Are you, are you sure?
+
+[02:41:05] Albert Taylor:  
+Or they can write me at P.O. Box 31, Covina, California 91723. And he mentioned art, and I'd be glad to sign a book for you.
 
 [02:41:13] Art Bell:  
 Better give the address again.

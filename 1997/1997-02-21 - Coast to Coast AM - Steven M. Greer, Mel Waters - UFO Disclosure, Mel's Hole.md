@@ -1217,10 +1217,10 @@ Yeah, I heard you superglued it.
 I did. Yeah, during the break.
 
 [01:57:27] Caller 9 (Mel):  
-Well, that stuff is- dries awful quick.
+Well, that stuff is- dries awful quick. I've glued my fingers together before.
 
-[01:57:28] Art Bell:  
-I've glued my fingers together before. I appreciate the call, sir. It was a natural reaction. I just put my, you know, I. You want to get it when it's just dried, you know, before it really sinks in, right? And I had a couple of fingers here about glued together, so I put it up to my mouth to try and pull it off en masse. And that's when it flowed across my lip. Oh, bad move, bad move for a talk show host. I'm going to be interviewing somebody next week, I believe, named Emily Lau. Emily is an elected Hong Kong representative, and she's going to talk to us, I believe Monday. Now it's tentative, all right, because we're talking about a connection to the other side of the world, something we can do. And she's really sticking her neck out because I think Emily's liable to end up in jail, and I've talked to my source about this very carefully, thoroughly. But she wants to go on the air. She wants to talk about this. She is an elected representative of what is left of the Hong Kong government now prior to the takeover in July. So we are going to talk to Emily. I think at great risk to her physical self, but it's her choice. First-time caller line, you're on the air. Hello.
+[01:57:30] Art Bell:  
+Oh, man. Instant. I appreciate the call, sir. It was a natural reaction. I just put my, you know, I. You want to get it when it's just dried, you know, before it really sinks in, right? And I had a couple of fingers here about glued together, so I put it up to my mouth to try and pull it off en masse. And that's when it flowed across my lip. Oh, bad move, bad move for a talk show host. I'm going to be interviewing somebody next week, I believe, named Emily Lau. Emily is an elected Hong Kong representative, and she's going to talk to us, I believe Monday. Now it's tentative, all right, because we're talking about a connection to the other side of the world, something we can do. And she's really sticking her neck out because I think Emily's liable to end up in jail, and I've talked to my source about this very carefully, thoroughly. But she wants to go on the air. She wants to talk about this. She is an elected representative of what is left of the Hong Kong government now prior to the takeover in July. So we are going to talk to Emily. I think at great risk to her physical self, but it's her choice. First-time caller line, you're on the air. Hello.
 
 [01:59:02] Caller 10:  
 Hi, Art. Thanks for taking my call.
@@ -2019,7 +2019,7 @@ Holy cow!
 I know.
 
 [02:23:00] Caller 19:  
-Anyway, I was just gonna comment. I was listening to your speaker tonight, and- or your speaker-
+Anyway, I was just gonna comment. I was listening to your speaker tonight, and- or your speaker, your guest-
 
 [02:23:06] Art Bell:  
 Doctor Steven Greer.
@@ -2703,10 +2703,10 @@ Life Savers?
 Yeah. So when it hits the water, the Life Savers will dissolve.
 
 [02:53:04] Art Bell:  
-That's true. Oh, I see. So very smart.
+That's tr- Oh, I see. So, very smart. So they-
 
 [02:53:08] Mel Waters:  
-So it's an old shark fisherman's trick. There, we used to send our bait out on a balloon attached to a roll of Life Savers, and the bait would go out into the ocean on the tide.
+Yeah, it's an old shark fisherman's trick. There, we used to send our bait out on a balloon attached to a roll of Life Savers, and the bait would go out into the ocean on the tide.
 
 [02:53:18] Art Bell:  
 Yeah.

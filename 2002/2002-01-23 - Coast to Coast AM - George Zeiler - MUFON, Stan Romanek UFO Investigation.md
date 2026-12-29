@@ -37,7 +37,13 @@ Mel's hole. Yes.
 Mel's hole. Okay. And WMAL, our local station, cut away on the hour and had left me in San Francisco or with this guy's teeth knocked out, and he just walked up or something. He'd been in a coma, and I never did find out what happened. I just wonder if you can sort of summarize that.
 
 [00:21:30] Art Bell:  
-No, but I can do this for you. I can give you and everybody else a piece of bulletin information here. You ready? Ready. This next Tuesday, because of the rebroadcast of Mel's Hole, Mel Waters contacted us, and we're going to have him on this coming Tuesday. He has found a second hole. So if you want to know what happened and what's happening, then Tuesday would be your night, sir.
+No, but I can do this for you. I can give you and everybody else a piece of bulletin information here. You ready?
+
+[00:21:40] Caller 1:  
+Ready.
+
+[00:21:41] Art Bell:  
+This next Tuesday, because of the rebroadcast of Mel's Hole, Mel Waters contacted us, and we're going to have him on this coming Tuesday. He has found a second hole. So if you want to know what happened and what's happening, then Tuesday would be your night, sir.
 
 [00:22:07] Caller 1:  
 Okay, well I'll be sure to tune in, and I do appreciate your program. It's really great.
@@ -1154,7 +1160,19 @@ And I heard George talking about strange things occurring with birds, and I also
 That's correct. Yes, a radio station in Tennessee.
 
 [01:42:05] Caller 9 (Brooke):  
-Yes. Well, what I heard yesterday on the USA Network was thousands, a flock of thousands of birds, electrocuted themselves over Washington, D.C. What? Yes, that's what I said. And I tried calling you last night and could not get through. It was yesterday afternoon at 2 o'clock.
+Yes. Well, what I heard yesterday on the USA Network was thousands, a flock of thousands of birds, electrocuted themselves over Washington, D.C.
+
+[01:42:20] Art Bell:  
+What?
+
+[01:42:21] Caller 9 (Brooke):  
+Yes, that's what I said.
+
+[01:42:24] Art Bell:  
+Electr-
+
+[01:42:25] Caller 9 (Brooke):  
+And I tried calling you last night and could not get through. It was yesterday afternoon at 2 o'clock.
 
 [01:42:31] Art Bell:  
 Yes, electrocuted themselves in what fashion?
@@ -1280,7 +1298,13 @@ Well, I have not, George. Is there anything in MUFON records that would?
 It's not one that rings a bell. But that was my question. I was going to ask him if they saw any follow-up, you know, military aircraft or anything like that. Because generally, my experience with something like that is those areas get sealed off very quickly, and there's no access to it.
 
 [01:48:36] Art Bell:  
-Yeah. Well, they said there was military diving there, so you know, as he pointed out, probably answers the question. It probably does. Yes. All right. First-time caller line. You're on the air with George A. Zeiler of MUFON. Hello.
+Yeah. Well, they said there was military diving there, so you know, as he pointed out-
+
+[01:48:40] George Zeiler:  
+That probably answers the question.
+
+[01:48:42] Art Bell:  
+It probably does. Yes. All right. First-time caller line. You're on the air with George A. Zeiler of MUFON. Hello.
 
 [01:48:49] Caller 11 (Scott):  
 Hi, Art. This is Scott calling from Austin.

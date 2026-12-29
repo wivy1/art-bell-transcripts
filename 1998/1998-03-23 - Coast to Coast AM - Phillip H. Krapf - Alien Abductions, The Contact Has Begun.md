@@ -242,10 +242,16 @@ I don't know more than one or two people that I knew who believed in that kind o
 Not a believer?
 
 [00:26:37] Phillip H. Krapf:  
-No, skeptic. Absolutely.
+No.
+
+[00:26:38] Art Bell:  
+Skeptic?
+
+[00:26:39] Phillip H. Krapf:  
+Absolutely.
 
 [00:26:41] Art Bell:  
-During those years, I take it the Los Angeles Times didn't do a lot of stories on that sort of thing.
+Mm-hmm. During those years, I take it the Los Angeles Times didn't do a lot of stories on that sort of thing.
 
 [00:26:50] Phillip H. Krapf:  
 I don't think much of the mainstream media did any of those types of stories.
@@ -1655,13 +1661,13 @@ No, it was just sort of a based on your present trends and what we know about ot
 Right, gotcha. West of the Rockies, you're on the air with Phillip Krapf. Hi.
 
 [01:43:45] Caller 4 (Corey):  
-Hi, this is Corey from Orange County, California.
+Hi, Art. This is Corey from Orange County, California.
 
 [01:43:47] Art Bell:  
-Yes, sir.
+Yes, sir. Yes, sir.
 
 [01:43:48] Caller 4 (Corey):  
-Yes, sir. I had a question. I was wondering if they had revealed that some of our current technology came from them and has been rationed out to us as they feel we're ready for it.
+I had a question. I was wondering if they had revealed that some of our current technology came from them and has been rationed out to us as they feel we're ready for it.
 
 [01:43:57] Art Bell:  
 Well, I just covered that. The Corso story. Did they mention anything about integration of technology without mentioning, of course, the Colonel?
@@ -1691,10 +1697,10 @@ Yes, I expect. I expect that the process will, if it goes according to the timet
 Wow! All right, there have been incredible sightings, Phoenix, where something gigantic was seen over the city.
 
 [01:45:18] Phillip H. Krapf:  
-I saw that on the TV.
+I saw that on the TV, yeah.
 
-[01:45:18] Art Bell:  
-Yeah. Yeah. Gulf Breeze, where they get daytime sightings of discs. I have seen things myself, Phillip. There's no question about it. I've seen them. Now that changes you a little bit when you see them, and I suppose makes you less objective. And frankly, I don't care. I'm a talk show host. I don't have to be objective. But I've seen these things myself, and I know something's going on. I know for sure something's going on. I certainly had nothing like your experience, but something's going on. Did they say anything to you about these sightings and appearances? Is there a reason for this?
+[01:45:19] Art Bell:  
+Yeah. Gulf Breeze, where they get daytime sightings of discs. I have seen things myself, Phillip. There's no question about it. I've seen them. Now that changes you a little bit when you see them, and I suppose makes you less objective. And frankly, I don't care. I'm a talk show host. I don't have to be objective. But I've seen these things myself, and I know something's going on. I know for sure something's going on. I certainly had nothing like your experience, but something's going on. Did they say anything to you about these sightings and appearances? Is there a reason for this?
 
 [01:45:55] Phillip H. Krapf:  
 They didn't. They didn't give me any reason. They in our discussions, they mentioned their shuttlecraft, and they said that the shuttlecraft have occasionally been spotted by on Earth. I got the impression, I if I recall, that not to the degree though that has been reported. In other words, a lot of the reports were natural phenomenon.

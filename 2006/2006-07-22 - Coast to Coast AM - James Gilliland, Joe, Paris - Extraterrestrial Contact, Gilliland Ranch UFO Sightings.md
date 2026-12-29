@@ -727,10 +727,22 @@ Well, aha, a female. Who have I here?
 Yes, you're talking to Paris.
 
 [01:28:37] Art Bell:  
-Paris.
+Paris. Very nice name.
 
 [01:28:37] Paris:  
-Yeah, I live here. I'm part of Team ECETI. Okay. I'm James' personal secretary, and it was awesome. Rip and I were sitting out there, and we got to see two tonight that were absolutely exquisite. One came, I call vortexed in because there's nothing there, and all of a sudden there'll be a bright flash, and then it took off in an extremely, amazingly fast rate, straight across the sky like a razor, with this huge tail, and it was just amazing. It took up two thirds of the sky. We were like all hooting and hollering out there with that one.
+Yeah, I live here. I'm part of Team ECETI.
+
+[01:28:41] Art Bell:  
+Okay.
+
+[01:28:41] Paris:  
+I'm James' personal secretary.
+
+[01:28:44] Art Bell:  
+Uh-huh.
+
+[01:28:44] Paris:  
+And it was awesome. Rip and I were sitting out there, and we got to see two tonight that were absolutely exquisite. One came, I call vortexed in because there's nothing there, and all of a sudden there'll be a bright flash, and then it took off in an extremely, amazingly fast rate, straight across the sky like a razor, with this huge tail, and it was just amazing. It took up two thirds of the sky. We were like all hooting and hollering out there with that one.
 
 [01:29:20] Art Bell:  
 Wait, wait. You said two thirds of the sky.
@@ -1389,7 +1401,7 @@ even still is. Is there any particular part of the world right now, James, that'
 Well, I've seen Mexico is just incredible right now as far as a hot spot, and Peru has had ongoing contact with some very benevolent ones for. There's a group called the Rama Group that has been, you know, very active in this, and they've actually held press conferences and had cameras there rolling, and the ships did come in, so this seems to be happening very intently at what they call power spots, or spots that seem to have some incredible energies that are associated with them. You know, you'll see them around pyramids, or, you know, in these a lot of places where there's ancient ruins. You'll see, you know, Stonehenge and people, places like that.
 
 [02:33:21] Art Bell:  
-Do you think these are - these hotspots are of Earth origin? In other words, just natural hotspots, or do you think that human? Well, I mean, yourself for an example. It's not the mountain; it's James, right?
+Okay, so do you think these are - these hotspots are of Earth origin? In other words, just natural hotspots, or do you think that human? Well, I mean, yourself for an example. It's not the mountain; it's James, right?
 
 [02:33:39] James Gilliland:  
 Well, it was going on before I got here, which was interesting. But we, it's kind of like a relationship. We're working together in a symbiotic relationship, and it's one of those you know, which came first, the chicken or the egg. I had all kinds of visions to come here to the mountain, and I saw the mountain, and it was very clear on where it was, and I found it on a map even before I came here. But I've noticed that you know, it's people ask me about that. You know, did were you coming here looking for ETS? No, I wasn't. I was on an intense spiritual journey after the near death experience, and they found me along the way. So when you reach a certain level of enlightenment, you might say they'll find you because you send out a frequency, and there are these hot spots that actually hold that frequency and so there's a lot of activity and a lot of contact there. And people that go to these hotspots are actually changed in vibration and frequency, and they're actually elevated, elevated, you might say, in consciousness and in frequency, so they can have these contacts.

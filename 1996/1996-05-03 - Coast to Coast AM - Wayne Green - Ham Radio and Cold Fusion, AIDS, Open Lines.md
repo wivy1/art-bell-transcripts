@@ -1526,10 +1526,16 @@ Yeah.
 And unfortunately, you know, I went in and I said, "Oh, baloney! What a bunch of crap this is!"
 
 [01:31:19] Art Bell:  
-Now, look, I interviewed Edgar Mitchell, Apollo 14 astronaut, the other day. He'd be very upset about this,
+Now, look, I interviewed Edgar Mitchell, Apollo 14 astronaut, the other day. He's-
+
+[01:31:23] Wayne Green:  
+Right.
+
+[01:31:24] Art Bell:  
+He'd be very upset about this.
 
 [01:31:25] Wayne Green:  
-Right? Well, I would think he would be.
+Right. Well, I would think he would be.
 
 [01:31:28] Art Bell:  
 So we never went to the moon.
@@ -3864,8 +3870,11 @@ I just wanted to ask. I saw seen a special this evening on TV on Spanish televis
 [02:37:28] Art Bell:  
 No.
 
+[02:37:29] Wayne Green:  
+No.
+
 [02:37:29] Caller 24:  
-No. It was all regarding UFO conspiracy and a whole bunch of other things. They mentioned something about sacred geometry. I wanted to see Wayne do anything about that.
+It was all regarding UFO conspiracy and a whole bunch of other things. They mentioned something about sacred geometry. I wanted to see if Wayne knew anything about that.
 
 [02:37:39] Wayne Green:  
 No, but I've read enough about UFOs over the years to be quite convinced that they're real. I've had experiences myself. I've had close friends with experiences, and I don't believe that thousands of people are concocting them.

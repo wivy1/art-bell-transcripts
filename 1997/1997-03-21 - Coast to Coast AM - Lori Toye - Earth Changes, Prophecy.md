@@ -479,7 +479,13 @@ Oh, have you seen yet Hale-Bopp?
 The other day we were driving back from Phoenix, and Len says, "Look, Lori," and I said, "Oh, I wish I had my glasses; I could see it." But yeah, it's pretty magnificent.
 
 [00:44:29] Art Bell:  
-It is an astounding sight, and by the way, there's going to be a rather intriguing occurrence. We're in this full moon time now.
+It is an astounding sight, and-
+
+[00:44:32] Lori Toye:  
+Yeah.
+
+[00:44:33] Art Bell:  
+By the way, there's going to be a rather intriguing occurrence. We're in this full moon time now.
 
 [00:44:40] Lori Toye:  
 Mm-hmm.

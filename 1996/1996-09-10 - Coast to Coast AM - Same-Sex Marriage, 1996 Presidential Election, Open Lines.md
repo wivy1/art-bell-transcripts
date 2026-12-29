@@ -2851,7 +2851,13 @@ That's true.
 Well, it's like the Mexicans coming over the border to take advantage of the social programs that we have here, and they come up with something like Prop 189 where they want to restrict, you know.
 
 [03:14:05] Art Bell:  
-Yeah, but the argument is really different for citizens and non citizens. Well, for the purpose of our discussion, let us limit it to citizens. Now, there you've got a pretty good point. I mean, the argument you say is to allow marriage for anybody who wants to be married, so they can equally take advantage of the social programs that that we have concocted. Or you're absolutely right. And if those social programs were not there, the pressure to get into a position where you can take advantage of them would be well. Let's just dispense with all that and say the institution of marriage is between two people who love each other. A lot of times, people want to get married and don't give a thought to the social programs, even though that's there. They want to bond that with some sort of official seal. Yeah. What about what would you say to them?
+Yeah, but the argument is really different for citizens and non citizens. Well, for the purpose of our discussion, let us limit it to citizens. Now, there you've got a pretty good point. I mean, the argument you say is to allow marriage for anybody who wants to be married, so they can equally take advantage of the social programs that that we have concocted. Or you're absolutely right. And if those social programs were not there, the pressure to get into a position where you can take advantage of them would be well. Let's just dispense with all that and say the institution of marriage is between two people who love each other. A lot of times, people want to get married and don't give a thought to the social programs, even though that's there. They want to bond that with some sort of official seal.
+
+[03:14:52] Caller 37 (George):  
+Yeah. Yeah.
+
+[03:14:53] Art Bell:  
+What about- what would you say to them?
 
 [03:14:55] Caller 37 (George):  
 Well, you know, I totally agree with that. I mean, if you got two people, I think a discussion came up about hospital visitation or that type of thing.

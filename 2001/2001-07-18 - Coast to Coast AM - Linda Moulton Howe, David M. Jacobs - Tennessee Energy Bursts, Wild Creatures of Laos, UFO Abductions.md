@@ -164,7 +164,13 @@ No more than you would by reading the paper.
 Do you know if anybody has even experimented in a military way from the pulses of energy from satellites or planes?
 
 [00:10:09] Michael Kelley (recording):  
-No, just to the extent that they're directed energy weapons program, and you know those are, I guess, thought to be space-based weapons. See, a lot of this stuff doesn't work unless it's in vacuum. So, you know, directed energy beams, they don't do great in air. So they're sort of vacuum-related things. You can put a lot of energy into something like that, but it's pretty hard to propagate it in the thick atmosphere. You know, laser beams you can use because they're light and go through the atmosphere. But this is not a laser beam. So, and it wouldn't be a laser beam because, well, laser beams, they're going to be energy intensive. They've got to be tiny. This obviously wasn't tiny, and it covered a big area.
+No, just to the extent that there are directed energy weapons programs.
+
+[00:10:19] Linda Moulton Howe (recording):  
+Mm-hmm.
+
+[00:10:19] Michael Kelley (recording):  
+And you know those are, I guess, thought to be space-based weapons. See, a lot of this stuff doesn't work unless it's in vacuum. So, you know, directed energy beams, they don't do great in air. So they're sort of vacuum-related things. You can put a lot of energy into something like that, but it's pretty hard to propagate it in the thick atmosphere. You know, laser beams you can use because they're light and go through the atmosphere. But this is not a laser beam. So, and it wouldn't be a laser beam because, well, laser beams, they're going to be energy intensive. They've got to be tiny. This obviously wasn't tiny, and it covered a big area.
 
 [00:11:12] Linda Moulton Howe (recording):  
 So the laser itself couldn't be used to transmit an enormous amount of energy that could sort of burst over a wider area?
@@ -176,7 +182,7 @@ No. The laser beam can carry its energy, and it's the reason it's effective is t
 Is there anything about the witnesses' descriptions, both in the newspaper building and in the radio station, of hearing the what sounded like a power hum surge followed by the light, and then another power surge followed by light again?
 
 [00:11:58] Michael Kelley (recording):  
-Well, it sounds like to me in- that I've heard of, would be ball lightning. Not to look on as a plasma, but God knows how it's formed. It's a real mystery. And it, you know, it can sort of waft around eerily, supporting itself by electromagnetic forces, I guess. It's a very mysterious thing to me, anyway. I wouldn't be at all surprised if that didn't make a sound.
+Well, the only thing it sounds like to me that I've heard of would be ball lightning. Not to look on as a plasma, but God knows how it's formed. It's a real mystery. And it, you know, it can sort of waft around eerily, supporting itself by electromagnetic forces, I guess. It's a very mysterious thing to me, anyway. I wouldn't be at all surprised if that didn't make a sound.
 
 [00:12:29] Linda Moulton Howe (recording):  
 Would it cause a flash of light in the building? As that woman said, it was like seeing a block of light on the wall opposite to her.
@@ -194,7 +200,7 @@ I don't know, but what happens, you know, it's rare. But sitting there with a li
 Is there any reason why the bird's wings, as opposed to their feet or something, why the bird's wings would burn off?
 
 [00:13:22] Michael Kelley (recording):  
-What the- you know, like a lightning rod further itself, or any object that's pointed, like the tip of a tree, anything that has any pointedness to it, when an electric field's around it, it concentrates on that point. And you can imagine these feathers would have that property. So if this was some sort of discharge, then the tips of these wings would be more susceptible than, of course, the top of a radio tower. The electricity will get concentrated by the fact that there's a-
+Well, the- you know, like a lightning rod itself or any object that's pointed, like the tip of a tree, anything that has any pointedness to it, when an electric field's around it, it concentrates on that point. And you can imagine these feathers would have that property. So if this was some sort of discharge, then the tips of these wings would be more susceptible than, of course, the top of a radio tower. The electricity will get concentrated by the fact that there's a-
 
 [00:13:58] Linda Moulton Howe:  
 In a further development, reporter Christie Overstreet at Channel 5 in Nashville told Ted Randall that on Saturday, July 7th, the day after the mysterious power surge in Hartsville, an equally mysterious seismic disturbance was confirmed in Franklin, Tennessee, about 18 miles from Hartsville. The Tennessee Valley Authority yesterday reported to the Tennessee Emergency Management Agency that there was indeed seismic activity in the county on Saturday, July 7th. Between 10 and 10:30 that night, hundreds of people called authorities to report what they thought was either an earthquake or an explosion. TVA reported that seismic activity registered 2.6 on the Richter scale, with an epicenter of 4 miles southeast of the city of Franklin.
@@ -266,7 +272,13 @@ Well, we, yes, we stayed in this old Soviet truck for the trip going from out of
 And during a stretch where the driver was having trouble even getting this multi-geared Soviet truck through a very muddy stretch where it was low and there was some water gathered, we all got out and we were walking along the road and it was so muddy in this one particular stretch. And I thought, well, I'm just going to go six feet or eight feet off to the right up on some grass. And as I moved up on the grassy shoulder, one of the Laotians came up behind me. And simultaneously, I knew that this person was behind me, but in front of me, coming faster than I thought it was possible to move, was this slithering turquoise and black snake moving at a tremendously rapid rate. I had to jump over it, and as I jumped over the snake, the Laotian came running up. Said to me in English, "That is one of Laos's most poisonous snakes." So when you left the muddy road trying to get out of the mud, just to go up on the shoulder, not going too far because you didn't want to get into UXO, I even ran into a poisonous snake. So it is a land that is truly, Art. It's as untouched and primeval as any place that I've ever been.
 
 [00:32:48] Art Bell:  
-Well, if the climatologists, Linda, say that it's been untouched for all this time, it hasn't changed as everything else around it has geographically from a climate point of view. Then isn't there any reason to expect that one of these creatures could still be there if it's a if the land the time hasn't touched, then why not?
+Well, if the climatologists, Linda, say that it's been untouched for all this time, it hasn't changed as everything else around it has geographically from a climate point of view. Then isn't there every reason to expect that one of these creatures could still be there? If it's a- if the land that time hasn't touched, then-
+
+[00:33:07] Linda Moulton Howe:  
+Yeah.
+
+[00:33:07] Art Bell:  
+Why not?
 
 [00:33:08] Linda Moulton Howe:  
 Exactly, and the bombing and the UXO, depending upon the intelligence of these creatures, might affect the fact that people are not going into the wrong areas. But these creatures, with sensibilities of their own, maybe different kinds of eyesight and hearing, they may be able to work around some of the stuff that was dropped there. And I think it would be very interesting.

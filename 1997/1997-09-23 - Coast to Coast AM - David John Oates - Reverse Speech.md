@@ -2541,10 +2541,19 @@ I warn you, my man had a gun, and we hear the other guy saying, "Gonna get shot.
 Wow. All right, now I've heard it. I thank you, folks. I was unable to hear that myself until just now. Weird, weird stuff.
 
 [01:52:51] David John Oates:  
-And here you say they force our battery. Force our battery. Force our battery. Okay. Yes. Our battery.
+And here you say, "They force our battery."
 
-[01:52:58] Art Bell:  
-Oh yes.
+[01:52:55] Art Bell (reversed recording):  
+They force our battery. They force our battery.
+
+[01:52:58] David John Oates:  
+Okay?
+
+[01:52:59] Art Bell (reversed recording):  
+They force our battery.
+
+[01:52:59] Art Bell:  
+Yes. Oh yes.
 
 [01:53:00] David John Oates:  
 Did you go on backup battery systems, or was referring to the batteries in the satellite, or what? Any idea?
@@ -3221,14 +3230,44 @@ Nevertheless, very congruent.
 [02:28:56] David John Oates:  
 Oh, absolutely. And well, Philip Corso definitely telling a true tale. And here is a baby with a dirty diaper. Daddy's bringing him a clean diaper.
 
-[02:29:05] Father (recording):  
-Here, Ben. I got a diaper for you. Diaper. Yeah.
+[02:29:07] Father (recording):  
+Here, Ben. I got a diaper for you.
+
+[02:29:10] Baby (recording):  
+A diaper?
+
+[02:29:11] Father (recording):  
+Yeah.
 
 [02:29:13] David John Oates:  
-And backwards. Help me out. Again. And here it is, pausing me, reverse.
+And backwards, "Help me out."
+
+[02:29:16] Baby (reversed recording):  
+Help me out.
+
+[02:29:18] David John Oates:  
+And again.
+
+[02:29:19] Baby (reversed recording):  
+Help me out.
+
+[02:29:21] David John Oates:  
+And here it is forwards, immediately reversed.
+
+[02:29:23] Baby (recording):  
+A diaper?
+
+[02:29:25] Baby (reversed recording):  
+Help me out.
 
 [02:29:27] Art Bell:  
-Diaper. Help me out. That was cute. Forward, I think.
+A diaper?
+
+[02:29:29] David John Oates:  
+Help me out.
+
+[02:29:30] Art Bell:  
+That was cute forward, I think.
 
 [02:29:31] David John Oates:  
 Oh yeah, that's just a classic reversal. I love that one. Some other classics. What are some other classics? Let me have a look here. Oh, here we go. I've played this one many times. This is a live commentary of JFK's assassination. We pick it up right at the point. Commentator realizes the shooting has occurred.

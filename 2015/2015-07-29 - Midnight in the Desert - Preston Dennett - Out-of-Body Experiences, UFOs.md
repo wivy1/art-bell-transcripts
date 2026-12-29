@@ -457,7 +457,13 @@ I would be surprised if it wasn't the case.
 Really?
 
 [00:33:52] Preston Dennett:  
-I think there's a few verified cases, not nearly as many as I would think would be out there, but almost certainly that has to be the case. I have, because there are a lot of cases in the literature, at least, where people have gone over to other people's houses and appeared, which I've tried to do, by the way. And I'm flying around in front of people. I'm like, here I am. You know, do you see me? Do you see me? Seriously. They don't see me. They cannot see me.
+I think there's a few verified cases, not nearly as many as I would think would be out there, but almost certainly that has to be the case. I have, because there are a lot of cases in the literature, at least, where people have gone over to other people's houses and appeared, which I've tried to do, by the way. And I'm flying around in front of people. I'm like, here I am. You know, do you see me? Do you see me?
+
+[00:34:14] Art Bell:  
+Seriously.
+
+[00:34:15] Preston Dennett:  
+They don't see me. They cannot see me.
 
 [00:34:18] Art Bell:  
 But you can see what they're doing, right?
@@ -847,7 +853,13 @@ Lovely, lovely.
 So I'm like, all right, you know, I'm leaving.
 
 [00:53:38] Art Bell:  
-Probably all three of them products of having died violently. And God, that was an interesting story, wasn't it? Right, of all places, Iceland.
+Probably all three of them products of having died violently. And God, that was an interesting story, wasn't it? Iceland,
+
+[00:53:47] Preston Dennett:  
+Right.
+
+[00:53:47] Art Bell:  
+Of all places, Iceland.
 
 [00:53:48] Preston Dennett:  
 It certainly touched a nerve, you know, because there's, as I said, a lot of ghost problems out there. In fact, if a person does this astral travel, at some point you're going to be called on to save a lost soul, I'm like, hey, that hasn't happened to me, and I, so I did it. I did it intentionally, and yeah, it was amazing. I found this lost. I was taken actually, to this girl who had apparently suffocated under her house. I had the impression that she was murdered, but I couldn't say how. Or, but she was scared. I'm just terrified, and I'm like, you know, it's okay, it's okay. Come with me, and she wouldn't. I'm like, you know, your mommy wants to see you.
@@ -2273,7 +2285,13 @@ You can. You know, because all our thoughts are not necessarily our own. We're p
 Have you ever influenced somebody? And in what way?
 
 [02:16:52] Preston Dennett:  
-No. You know, I have tried. I'm like, I'm here. I'm here. I'm here. I've talked to people on the other side, my brothers and sisters who are alive, and tried to get them to remember what they were doing, and they could not. It's very much about memory. This whole astral travel thing. It's about awareness. It's about intent.
+No. You know, I have tried. I'm like, I'm here. I'm here. I'm here.
+
+[02:16:56] Art Bell:  
+Right.
+
+[02:16:56] Preston Dennett:  
+I've talked to people on the other side, my brothers and sisters who are alive, and tried to get them to remember what they were doing, and they could not. It's very much about memory. This whole astral travel thing. It's about awareness. It's about intent.
 
 [02:17:13] Art Bell:  
 Right.

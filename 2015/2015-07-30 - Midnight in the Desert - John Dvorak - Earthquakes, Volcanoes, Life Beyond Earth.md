@@ -1269,10 +1269,10 @@ Let's stay with the multiverse for a moment. How might we actually find the evid
 Well, that's actually a different question from the multiverse.
 
 [01:27:24] Art Bell:  
-Well, multiverse.
+Well, multiverse. Yes. I'm sorry.
 
-[01:27:26] John Dvorak:  
-Yes. I'm sorry. Yes. There was actually a report a few months ago of a discovery, and to put it in the scientific terms, it was a pattern in the B modes of the polarization of the magnetic field on the cosmic background radiation. What that means is that astronomers were able to see the edge of the universe, and that's radiation called the CMB, the cosmic microwave background.
+[01:27:27] John Dvorak:  
+Yes. There was actually a report a few months ago of a discovery, and to put it in the scientific terms, it was a pattern in the B modes of the polarization of the magnetic field on the cosmic background radiation. What that means is that astronomers were able to see the edge of the universe, and that's radiation called the CMB, the cosmic microwave background.
 
 [01:28:00] Art Bell:  
 Okay.

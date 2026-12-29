@@ -299,7 +299,7 @@ Ah, you have a very interesting mix of a theology as I listen. That kind of seem
 I think we have to. A careful reading of many ancient texts are loaded with references to sky beings, beings emerging from funny-looking or shiny craft that emerge from the heavens.
 
 [00:27:32] Art Bell:  
-Let me take up the mantle of the born-again Christian who will come after you like a lion and rip you to shreds and say that there to be...
+Mm-hmm. Let me take up the mantle of the born-again Christian who will come after you like a lion and rip you to shreds and say that there to be...
 
 [00:27:43] William Henry:  
 A Daniel.

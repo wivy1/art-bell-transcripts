@@ -610,7 +610,13 @@ No, actually, we did not. We really didn't. Now, I may not have been on the air 
 Yeah, I've seen the video. Just curious that something that bright that was filmed over there.
 
 [00:37:26] Art Bell:  
-Well, you're absolutely right. I know. I hear you. What do you make out of that? I mean, when you see that, what do you think you're seeing?
+Oh, you're absolutely right.
+
+[00:37:27] Caller 15:  
+Not seen by so many people.
+
+[00:37:28] Art Bell:  
+I know. I hear you. What do you make out of that? I mean, when you see that, what do you think you're seeing?
 
 [00:37:34] Caller 15:  
 Definitely something. I wouldn't say, like, you know, I wouldn't say that it was parachuters or anything else. It was definitely some type of vehicle or some sort, but I'm not sure. I couldn't figure it out. I have no idea.
@@ -1693,7 +1699,13 @@ All the way to Brazil to follow John of God. So, must be a big deal. Is it possi
 Apparently so. Yeah, yeah. And he would even say that he's not doing it. That his physical body is there, but there are these entities which he describes. He knows who they are, and he'll give the names. Basically they are doctors or other very enlightened people who are dead, and he describes gives the names of them who are these various entities, and they take over his body during these operations. So it's all kind of unseen paranormal type forces that are really involved in this, and he doesn't even know what he's done when it's over.
 
 [01:50:34] Art Bell:  
-Is there any record of this going wrong, or is the success rate just you know complete? I'm trying to decide. What are we up to? Is this like a miracle?
+Is there any record of this going wrong, or is the success rate just you know complete? I'm trying to decide. What are we -
+
+[01:50:43] Claude Swanson:  
+Yeah.
+
+[01:50:45] Art Bell:  
+Is this like a miracle?
 
 [01:50:47] Claude Swanson:  
 It is like a miracle, but I don't know. I don't know about that. That's a good question. I don't know what the - I don't know who's keeping the data. You know -

@@ -1821,7 +1821,13 @@ Burdensome as it is, give the address out again.
 Okay, it's Rogue Press.
 
 [02:15:35] Art Bell:  
-Rogue Press. It figures. Rogue Press would publish that.
+Rogue Press. It figures.
+
+[02:15:36] Matthew Alper:  
+Uh-huh.
+
+[02:15:36] Art Bell:  
+Rogue Press would publish that.
 
 [02:15:37] Matthew Alper:  
 That's me.

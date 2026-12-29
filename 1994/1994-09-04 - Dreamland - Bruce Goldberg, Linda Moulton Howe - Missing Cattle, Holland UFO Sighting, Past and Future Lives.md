@@ -548,7 +548,19 @@ But basically, what we say we can photograph it. We can weigh it. We can. We can
 For some people, doctor, it is.
 
 [00:50:17] Bruce Goldberg:  
-It is, but not for scientists. Okay. All right. The lay public, you know, there's a flat-earth society too. Yeah. I'm not a member. You know, I don't have a card. Anyway, so the presence of the soul is important because it does actually show that there is a life after death. And of course, things like the documented cases and other things that we can do just only add to the data.
+It is, but not for scientists. Okay. All right. The lay public, you know, there's a flat-earth society too, but-
+
+[00:50:22] Art Bell:  
+Yeah.
+
+[00:50:22] Bruce Goldberg:  
+I'm not a member. You know, I-
+
+[00:50:23] Art Bell:  
+Okay.
+
+[00:50:23] Bruce Goldberg:  
+Don't have a card. Anyway, so the presence of the soul is important because it does actually show that there is a life after death. And of course, things like the documented cases and other things that we can do just only add to the data.
 
 What happens in between lives is very interesting. You mentioned a very good, a very dear friend and a very qualified man, Ray Moody, who of course termed the term near-death experience.
 
@@ -827,10 +839,22 @@ Turn your radio off.
 It's off.
 
 [01:22:52] Art Bell:  
-All right, go ahead. You're on the air. No, you're going to go ahead, sir. Should I move on to another call?
+All right, go ahead. You're on the air.
+
+[01:22:55] Caller 2:  
+Yes.
+
+[01:22:55] Art Bell:  
+No? Are you gonna go ahead, sir, or should I move on to another call?
 
 [01:22:58] Caller 2:  
-No, I'm on. All right, go. I want to tell you, I my father died soon after I had an opportunity to go to England, and my father appeared to me. I did not dare open my eyes, but he was there, and he said, "You know, you've already been a nice guy. Just take care of your mother." And I was, like I said, I was afraid to open my eyes, but he was there.
+No, I'm on.
+
+[01:22:59] Art Bell:  
+All right, go.
+
+[01:23:00] Caller 2:  
+I want to tell you, my father died soon after I had an opportunity to go to England, and my father appeared to me. I did not dare open my eyes, but he was there, and he said, "You know, you've already been a nice guy. Just take care of your mother." And I was, like I said, I was afraid to open my eyes, but he was there.
 
 [01:23:33] Bruce Goldberg:  
 Were you very close with your father?

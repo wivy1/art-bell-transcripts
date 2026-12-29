@@ -11,10 +11,10 @@ From the High Desert and the Great American Southwest, I bid you all good evenin
 Here's Gene DeVito. Gene, welcome to the program.
 
 [00:03:19] Gene DeVito:  
-Thank you. Welcome. Thanks for having me on.
+Thank you. Welc- Thanks for having me on.
 
-[00:03:22] Art Bell:  
-Yeah, you bet. Thank you very much for sending. When did you send that to me?
+[00:03:21] Art Bell:  
+Thank you. Yeah, you bet. Thank you very much for sending. When did you send that to me?
 
 [00:03:25] Gene DeVito:  
 You know, it was about two hours ago.
@@ -500,7 +500,13 @@ Yes.
 She's pointing over there in the eastern sky, and there is a bright orange light hovering across the sky.
 
 [00:32:11] Art Bell:  
-We've been getting here in Pahrump, Nevada. Yeah. We have been getting similar orange globes of glowing light, hovering over the valley. There have been all kinds of reports of it lately. So, we're in the middle of something or another here.
+We've been getting here in Pahrump, Nevada.
+
+[00:32:14] Caller 4:  
+Yeah.
+
+[00:32:14] Art Bell:  
+We have been getting similar orange globes of glowing light, hovering over the valley. There have been all kinds of reports of it lately. So, we're in the middle of something or another here.
 
 [00:32:26] Caller 4:  
 Absolutely. The interesting thing here, Art, is I posted. I had the presence of mind to go running to a news group called UFO, one of those news groups, and post what I saw, asking if anyone else saw it.
@@ -1187,7 +1193,13 @@ Well, remember that the egg is designed to be a pure noise generation device.
 Right.
 
 [01:17:45] Dean Radin:  
-So it is a random walk. Right. And in fact, if you look at in any detail, I've just recently finished an analysis looking at the entire year 2001 so far to see whether the eggs are behaving in a way that you would expect them to.
+So it is a random walk.
+
+[01:17:47] Art Bell:  
+Right.
+
+[01:17:47] Dean Radin:  
+And in fact, if you look at it in any detail, I've just recently finished an analysis looking at the entire year 2001 so far to see whether the eggs are behaving in a way that you would expect them to.
 
 [01:17:59] Art Bell:  
 Yes.

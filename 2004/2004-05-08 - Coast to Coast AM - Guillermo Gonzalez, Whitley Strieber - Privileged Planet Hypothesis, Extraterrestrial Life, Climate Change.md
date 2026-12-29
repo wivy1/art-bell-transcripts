@@ -308,7 +308,13 @@ Well, actually, Whitley, when I think about it, it was President Clinton was act
 He did pay attention to it. But in any case, it wasn't viewed. Our book was not viewed as a political.
 
 [00:31:03] Art Bell:  
-Absolutely not. No.
+Absolutely not.
+
+[00:31:04] Whitley Strieber:  
+No.
+
+[00:31:04] Art Bell:  
+No.
 
 [00:31:05] Whitley Strieber:  
 And when they started writing their movie, I don't recall that. You know, there's a vice president in the movie who is very sort of anti global warming, et cetera, and so forth. But that was a choice that they made. Again, it wasn't a political choice. It was simply a fictional choice. But when the movie was being written, I don't think they were looking at it as a political statement either.
@@ -458,7 +464,13 @@ Which folks you can get a autographed copy of if you wish. We're running out of 
 That's right.
 
 [00:41:47] Art Bell:  
-You can make your way to a place where you can actually get an autographed copy of The Day After Tomorrow from Whitley. Right.
+You can make your way to a place where you can actually get an autographed copy of
+
+[00:41:50] Whitley Strieber:  
+Right.
+
+[00:41:50] Art Bell:  
+The Day After Tomorrow from Whitley, right?
 
 [00:41:52] Whitley Strieber:  
 You just click on the store and if you subscribe to the website for a year, you get the copy. You get your book absolutely free.

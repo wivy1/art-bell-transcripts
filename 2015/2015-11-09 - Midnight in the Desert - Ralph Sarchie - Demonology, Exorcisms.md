@@ -41,7 +41,13 @@ It was October of 2001.
 Holy mackerel! Okay, back then I asked you about Father Malachi, and you and I share a trait. We both were friends with Father Martin, and I asked you about his death. Then, boy, there has been so much speculation and talk about Father Martin's death. Do you have any further thoughts on it, or do you think as you thought then?
 
 [00:09:11] Ralph Sarchie:  
-Well, I, you know, I'm staying with the same way that I thought back, you know, then. It's I'm not going to attribute his death to the devil, you know. But the way I look at it is this: just say, for argument's sake, God did allow that to happen. You know, the way I look at it is, Father Martin was killed because of his faith, his beliefs. Well, if that's the case, then us Catholics believe that he was martyred. He died. Because of his love and service for God. So he's considered a martyr, and that would probably be the ultimate reward for a man like Father Martin, the way I look at it.
+Well, I, you know, I'm staying with the same way that I thought back, you know, then. It's I'm not going to attribute his death to the devil, you know. But the way I look at it is this: just say, for argument's sake, God did allow that to happen. You know, the way I look at it is, Father Martin was killed because of his faith, his beliefs.
+
+[00:09:40] Art Bell:  
+Mm-hmm.
+
+[00:09:41] Ralph Sarchie:  
+Well, if that's the case, then us Catholics believe that he was martyred. He died. Because of his love and service for God. So he's considered a martyr, and that would probably be the ultimate reward for a man like Father Martin, the way I look at it.
 
 [00:09:58] Art Bell:  
 Do do excuse me. Do do Christians when martyred enjoy some benefit that you know Muslims do when martyred, or similar benefit?
@@ -1442,10 +1448,16 @@ Okay, but this is a hypothesis on your part, right? You're hypothesizing that th
 Right.
 
 [02:04:00] Caller 13 (Larry):  
-What else would it be? I this has come to me. I believe I. Okay. I can't argue with that. Spirit has told me this.
+What else would it be? I this has come to me. I believe I-
+
+[02:04:05] Art Bell:  
+Okay. I can't, I can't argue with that.
+
+[02:04:07] Caller 13 (Larry):  
+Spirit has told me this.
 
 [02:04:08] Art Bell:  
-Okay.
+Okay. Well,
 
 [02:04:09] Caller 13 (Larry):  
 So I'm just trying to pass the message on, lest anybody be deceived.

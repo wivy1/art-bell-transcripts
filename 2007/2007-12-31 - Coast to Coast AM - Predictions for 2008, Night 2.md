@@ -2466,10 +2466,10 @@ Mm-hmm. Oh, that'd be wonderful.
 Now I will say this: I've had a number of time travel guests - David Anderson, Madman Marcum, and others - and they truly have disappeared, sir. I mean, just-
 
 [02:00:29] Caller 48 (Chris):  
-If they were going to monitor time, they would definitely listen to the predictions for the year.
+If they were going to monitor time, they would definitely listen to the predictions for the year, you would think.
 
-[02:00:36] Art Bell:  
-You would think. It's a good point. It's a very good point. All right, prediction number 102. Thank you. But no kidding, the serious guests that I have had on time travel, are gone. I mean, gone, unavailable, disappeared, phone number is no longer in service, can't be contacted. All of that, so as gone as you can get, because I've looked. East of the Rockies, you're on the air. Good morning.
+[02:00:34] Art Bell:  
+Mm-hmm. It's a good point. It's a very good point. All right, prediction number 102. Thank you. But no kidding, the serious guests that I have had on time travel, are gone. I mean, gone, unavailable, disappeared, phone number is no longer in service, can't be contacted. All of that, so as gone as you can get, because I've looked. East of the Rockies, you're on the air. Good morning.
 
 [02:01:07] Caller 49:  
 All right, Art. Happy New Year.

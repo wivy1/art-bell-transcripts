@@ -359,7 +359,19 @@ Oh, well, thank you.
 Quite a bit, but you know what? I think that you'll be back.
 
 [00:16:20] Art Bell:  
-Well, I don't know about that, but I know that the format the show will certainly continue, and I appreciate the words, sir. Thank you. And I want everybody to know that I dearly, as you all know, I dearly, dearly love doing this program. It is the highlight of my life. Actually, doing the show is the best part of it. It's all the other stuff that comes along with it that has been the problem. Not doing the show itself. Doing the show itself is nothing but a pleasure. And a lot of the other stuff though that comes with it is nothing but a heartache. Anyway, it is the love of my life, along with my wife, and I'm going to miss it, of course. But all good things must end, sometime or another. This one will go on. Coast to Coast AM will continue as is. Depend upon it. Mike Siegel.
+Well, I don't know about that, but I know that the format the show
+
+[00:16:25] Caller 2 (Mark):  
+Yeah.
+
+[00:16:25] Art Bell:  
+will certainly continue, and-
+
+[00:16:27] Caller 2 (Mark):  
+Yeah.
+
+[00:16:29] Art Bell:  
+I appreciate the words, sir. Thank you. And I want everybody to know that I dearly, as you all know, I dearly, dearly love doing this program. It is the highlight of my life. Actually, doing the show is the best part of it. It's all the other stuff that comes along with it that has been the problem. Not doing the show itself. Doing the show itself is nothing but a pleasure. And a lot of the other stuff though that comes with it is nothing but a heartache. Anyway, it is the love of my life, along with my wife, and I'm going to miss it, of course. But all good things must end, sometime or another. This one will go on. Coast to Coast AM will continue as is. Depend upon it. Mike Siegel.
 
 [00:19:50] Art Bell:  
 Ah, yes, I do love ABBA. Good morning, everybody. It's great to be here. We're taking calls this hour from those who have had encounters. And of all the things I hear about, the thing I like least are shapeless black beings with glowing red eyes. That one has always, always freaked me out. All right, this hour we are doing people who have had encounters, and who should show up on the line, but a really big encounter type person on my wild card line, Jonathan Reed, Doctor Jonathan Reed. Wow! Hi there.
@@ -1751,7 +1763,7 @@ Yes, but that is due to his. What did Father Martin call it? His strong Polish w
 Yeah.
 
 [01:37:50] Kathleen Keating:  
-Yeah.
+Yeah, that he-
 
 [01:37:51] Art Bell:  
 It must be pure willpower keeping him alive.

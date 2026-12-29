@@ -928,10 +928,22 @@ Yeah, thanks. I mean, you know, the visual is just too much. All right, thank yo
 Wow,
 
 [00:50:28] Art Bell:  
-I know. Wow, right? Yeah, you have no idea.
+I know.
+
+[00:50:29] Caller 10 (Brandon):  
+That's crazy.
+
+[00:50:29] Art Bell:  
+Wow, right? Yeah, you have no idea.
 
 [00:50:34] Caller 10 (Brandon):  
-Cool. Well, thanks for taking my call, Art. I'm actually a newer fan of you. I'm a time traveler as well, and yeah, I have a suggestion for a show first, and something like an experience to tell you about.
+Cool. Well, thanks for taking my
+
+[00:50:37] Art Bell:  
+Call?
+
+[00:50:37] Caller 10 (Brandon):  
+call, Art. I'm actually a newer fan of you. I'm a time traveler as well, and yeah, I have a suggestion for a show first, and something like an experience to tell you about.
 
 [00:50:48] Art Bell:  
 Okay.
@@ -2529,10 +2541,16 @@ I'm giving you my best shot.
 All right. Well, thank you very much for the call.
 
 [01:58:24] Caller 27 (Bill):  
-You're welcome. Good night, Art,
+You're welcome. Have a good night, Art.
 
 [01:58:25] Art Bell:  
-And you have one as well. Yeah. Look, this is a different kind of program. The calls we have, as you know, are not screened. I don't control, nor do I try to control what the callers say. If they, you know, if their BS meter is going off the scale, they have a right to say so, and I'm not going to stop that. That's all I can say. It's an open talk show. Hello there, you're on the air.
+And you have one as well.
+
+[01:58:27] Caller 27 (Bill):  
+Yeah.
+
+[01:58:28] Art Bell:  
+Yeah. Look, this is a different kind of program. The calls we have, as you know, are not screened. I don't control, nor do I try to control what the callers say. If they, you know, if their BS meter is going off the scale, they have a right to say so, and I'm not going to stop that. That's all I can say. It's an open talk show. Hello there, you're on the air.
 
 [01:59:01] Caller 28:  
 Hey, Art, how's it going?

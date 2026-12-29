@@ -224,7 +224,13 @@ I see.
 And he's a friend of mine, and I told him what the scientist said, and he called the scientist who incidentally works for Los Alamos, and he denied he said it because he. The nearest I can figure out is he didn't want publicity.
 
 [00:12:07] Art Bell:  
-Well, well, I understand that, Bob. These are men with reputations, jobs, and families.
+Well, well, I understand that, Bob. These are men with reputations,
+
+[00:12:16] Bob White:  
+Sure.
+
+[00:12:16] Art Bell:  
+And jobs and families.
 
 [00:12:18] Bob White:  
 I understand it now too.
@@ -914,7 +920,13 @@ Well, well, you sure wouldn't want to meet whatever excreted something like that
 No, I wouldn't.
 
 [00:35:14] Art Bell:  
-And flaming at that, right? So, no, you wouldn't want to meet that being. So anyway, it was what the scientist said to you that made you believe you had.
+And, and flaming at that, right?
+
+[00:35:16] Bob White:  
+Right.
+
+[00:35:16] Art Bell:  
+So, no, you wouldn't want to meet that, that being. So anyway, it was what the scientist said to you that made you believe you had.
 
 [00:35:23] Bob White:  
 Well, I called him, and he just blurted it out, and I thought, well, you know, everybody will want to know this, and so I told everyone. I didn't know I was supposed to keep it quiet.
@@ -1070,7 +1082,13 @@ Otherwise, this piece of metal that we're looking at, Bob, it's aluminum and wha
 Yes. Things like gadolinium, strontium, europium, magnesium, manganese, aluminum, of course, but no tin. And they found two meteorites from Mars, and one, the guy that worked on it worked on the meteorites from Mars, and they knew they were meteorites from Mars, and they did a isotopes on strontium.
 
 [00:40:28] Art Bell:  
-Those are the ones that were in the news fairly recently, the last few years.
+Those are the ones that were in the news
+
+[00:40:30] Bob White:  
+Yes.
+
+[00:40:30] Art Bell:  
+Fairly recently, in the last few years, right?
 
 [00:40:32] Bob White:  
 Yes, well, the same guy worked on the on my object, and my readings fall right in between the two from Antarctica and from India that are from Mars. But yet they deny the measurements. This guy denies the measurements. Said they're not accurate. He did the work on it for both of these things. He did he participated in it, and he's he did this for the. Oh, he trying to think of it.
@@ -1901,10 +1919,10 @@ Well, the first revelation, and we look at-you know-here we are coming to the en
 Why? Why would you believe that they would benignly land and hand over to us a technology we may not be ready to proceed with for any number of reasons, or handle, or who knows what all? But why would, in fact, why would you even believe they're benign? And do you?
 
 [01:55:09] David B. Sereda:  
-Well, really, it's. I mean, that those are huge questions. But
+Well, really, it's- I mean, that, that, those are, those are huge questions, but-
 
 [01:55:14] Art Bell:  
-Yeah,
+Yes.
 
 [01:55:15] David B. Sereda:  
 I mean, really, we have no proof that they're benign. We have no proof that they're harmful.
@@ -2378,7 +2396,13 @@ And you get thrown out on either side of the explosion, one towards Roswell and 
 Well, there's that, David, and then there's also just the fact that such an explosion would be apparent to anybody who had been observing us at all in any way. That explosion would have been a major bell ringing, indicating a certain major advance event had occurred on Earth. It would be like ringing the great big bell, saying-
 
 [02:25:58] David B. Sereda:  
-Well, they might have been hovering around, saying, "What are these guys doing with this thing?" And in another, in again, a nuclear bomb tears into the fabric of the different dimensions, so it's not just affecting our dimension. But the curiosity is why July. Sorry, July 7th, 1947, and we tested July 5th through the 17th. The date is not clear, 1945, and you get two UFO crashes on either side of the explosion. I mean, it's really peculiar.
+Well, they might have been hovering around, saying, "What are these guys doing with this thing?"
+
+[02:26:01] Art Bell:  
+Yeah. Oh, yeah.
+
+[02:26:02] David B. Sereda:  
+And in another d- and again, a nuclear bomb tears into the fabric of the different dimensions, so it's not just affecting our dimension. But the curiosity is why July. Sorry, July 7th, 1947, and we tested July 5th through the 17th. The date is not clear, 1945, and you get two UFO crashes on either side of the explosion. I mean, it's really peculiar.
 
 [02:26:29] Art Bell:  
 Well, I don't disagree with you. So, in answer to the question, you obviously do believe we have them, and they're under some kind of guard, being held somewhere. And what reverse engineer?

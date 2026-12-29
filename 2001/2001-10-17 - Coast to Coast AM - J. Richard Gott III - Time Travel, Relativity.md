@@ -1024,10 +1024,22 @@ Yes, that's right.
 That's a good answer to the question.
 
 [01:14:07] J. Richard Gott III:  
-Yes. So the answer to why we haven't been overrun by time travel to the future is very simple. No one's built a time machine yet.
+Yes. So the answer to why we haven't been overrun by time travel to the future is very simple. No one's built a time machine-
 
-[01:14:15] Art Bell:  
-No one ever gave me that answer before. All right. That's what- why would that be? In other words, if the physical conditions that you specify could exist to allow that travel, what would prohibit it to a time prior to the invention of the machine itself?
+[01:14:14] Art Bell:  
+Yet.
+
+[01:14:14] J. Richard Gott III:  
+Yet.
+
+[01:14:16] Art Bell:  
+No one ever gave me that answer before.
+
+[01:14:18] J. Richard Gott III:  
+Right.
+
+[01:14:19] Art Bell:  
+That's what- why would that be? In other words, if the physical conditions that you specify could exist to allow that travel, what would prohibit it to a time prior to the invention of the machine itself?
 
 [01:14:37] J. Richard Gott III:  
 Well, let me give an example. In the wormhole solution, here's the way the wormhole time machine works. Let's say we have a wormhole that connects us with a distant location near Alpha Centauri.
@@ -1096,7 +1108,13 @@ But it's five years later. So just like the slowly aging astronaut, you would se
 Ah, all right,
 
 [01:17:36] J. Richard Gott III:  
-Okay, okay, and so now the two mouths are desynchronized, you see, because you've moved one of them.
+Okay.
+
+[01:17:37] Art Bell:  
+Okay.
+
+[01:17:37] J. Richard Gott III:  
+And so now the two mouths are desynchronized, you see, because you've moved one of them.
 
 [01:17:45] Art Bell:  
 Right, I understand.
@@ -1579,7 +1597,13 @@ Well, let me ask you the question that I ask everybody and never get a good answ
 Yes.
 
 [01:53:28] Art Bell:  
-Well, my mind doesn't understand that, and I don't think many minds do understand that. How can so much come possibly from so little? It just doesn't work in the world of physics, does it?
+Well,
+
+[01:53:29] J. Richard Gott III:  
+Okay.
+
+[01:53:29] Art Bell:  
+My mind doesn't understand that, and I don't think many minds do understand that. How can so much come possibly from so little? It just doesn't work in the world of physics, does it?
 
 [01:53:44] J. Richard Gott III:  
 Well, again,
@@ -1885,7 +1909,13 @@ Well,
 That is your view.
 
 [02:14:25] J. Richard Gott III:  
-Well, sure. I mean, I would say, again, speaking as a physicist, I would say that yes, your you know thought processes and things have go at you know speeds you know slower than the speed of light.
+Well, sure. I mean, I would say, again, speaking as a physicist, I would say that-
+
+[02:14:30] Art Bell:  
+Yes.
+
+[02:14:31] J. Richard Gott III:  
+Your, you know, thought processes and things have- go at, you know, speeds, you know, slower than the speed of light.
 
 [02:14:44] Art Bell:  
 Oh, well, you imagine that thought travels outside the physical brain at all, even at speeds slower than light.

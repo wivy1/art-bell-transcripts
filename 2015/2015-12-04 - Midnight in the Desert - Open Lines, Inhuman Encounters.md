@@ -1213,7 +1213,13 @@ Oh, come on! Can I just tell you?
 Yeah, you know, I mean, if you've been trying to get through since '98, but I, you know, you break a rule like this, and you know, it's a slippery slope. But go on.
 
 [01:09:51] Caller 13 (Larry):  
-The other one didn't work on Skype. Okay. What I want you to elaborate, though, is two stories. Both of them were with you. Probably two of the greatest stories I've ever heard. I remember years ago when a woman called in on the line, and she was called in. She was driving through an intersection, and she was looking back at her kids, and that they were looking back. The husband was driving. Her kids were in the back seat. Oh. They were driving. They went through the intersection.
+The other one didn't work on Skype. Okay. What I want you to elaborate, though, is two stories. Both of them were with you. Probably two of the greatest stories I've ever heard. I remember years ago when a woman called in on the line, and she was called in. She was driving through an intersection, and she was looking back at her kids, and that they were looking back. The husband was driving. Her kids were in the back seat.
+
+[01:10:19] Art Bell:  
+Oh.
+
+[01:10:19] Caller 13 (Larry):  
+They were driving. They went through the intersection.
 
 [01:10:21] Art Bell:  
 Yes.
@@ -1459,7 +1465,13 @@ All right. So I went to high school with this kid, and growing up, he was nerdy.
 You have a terrible cold, don't you?
 
 [01:26:41] Caller 15:  
-I am a little sick. Yeah. We, but
+I am a little sick. Yeah.
+
+[01:26:44] Art Bell:  
+Yeah.
+
+[01:26:45] Caller 15:  
+We, but
 
 [01:26:46] Art Bell:  
 Anyway, so the bottom line to this.

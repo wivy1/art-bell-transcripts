@@ -510,7 +510,13 @@ Yes.
 Yeah, I'd like to ask you about your experiment where you get everybody together and concentrate and concentrate on one thing, and I'd like to see if you could have everybody concentrate on asking God to show up, you know, God and the crew, Jesus and Mary.
 
 [00:39:10] Art Bell:  
-Are you so sure you really want that? Well, from what category? If you better be careful what you ask for, because the next time there are certain prescribed things that are going to occur. Next time he rolls into town, and so you might you you just might want to be real careful about that.
+Are you so sure you really want that? I-
+
+[00:39:13] Caller 4 (Walter):  
+Well, if we-
+
+[00:39:13] Art Bell:  
+Comes under the category of "you better be careful what you ask for," because the next time there are certain prescribed things that are going to occur. Next time he rolls into town, and so you might you you just might want to be real careful about that.
 
 [00:39:27] Caller 4 (Walter):  
 Well, if we're not afraid of him, maybe he'd show up.

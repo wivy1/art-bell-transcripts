@@ -26,7 +26,13 @@ Stephen. Here's a question for you. Suppose I were to say to you that Hiroshima 
 Well, I think you're onto something there because not only would it maybe teach a lesson, but it could bring about a cry, couldn't it, for you know world government and a world police force, and we've got to prevent this sort of thing from happening. See, I don't believe it's going to stay contained over there. Art, before we went into Afghanistan on our operation over there, remember the big issue was who controlled Pakistan's nuclear weapons because Osama bin Laden and Mullah Omar and some of those guys made the claim they do. And so the the I want to throw a wild card into this whole scenario right now. If for any reason the terrorists have control of some of the weapons, a couple of the weapons, I can tell you this: that I don't think Bagram Air Force or Bagram Air Force Base is, you know, in Afghanistan is a safe place to be because I think that the Taliban and Al Qaeda are pretty much kissing cousins with the Pakistani intelligence service, which is called the ISI, and that's never been satisfied. The question is who really does control? Ultimately, the Pakistani military controls theirs. Now, you asked me what the percentage of what I thought the percentage of, if there is a terrorist incident, another provocative incident, I'd say it's 99%. If not, I'd put it right now, right at this point, at 80% between Pakistan and India.
 
 [00:05:56] Art Bell:  
-Uh huh. 80%, 90%. Well, you know, you Pakistan has been claiming that it has been stopping the infiltration of the area by extremists. Have they?
+Uh huh. 80%, 90%.
+
+[00:05:57] Stephen Quayle:  
+80%. Well, you know -
+
+[00:05:59] Art Bell:  
+You know, Pakistan has been claiming that it has been stopping the infiltration of the area by extremists. Have they?
 
 [00:06:08] Stephen Quayle:  
 No.
@@ -1226,13 +1232,13 @@ Well, that's going to be one hell of a surprise for him then.
 And in some cases, I would say that.
 
 [01:30:08] Art Bell:  
-What heck of a surprise!
+One heck of a surprise!
 
 [01:30:09] Bruce Moen:  
-One heck of a surprise. It may be that that the atheist who believes there's nothing, may find himself in a place entirely alone with nothing. And I would also say that. Well,
+One heck of a surprise. It may be that that the atheist who believes there's nothing, may find himself in a place entirely alone with nothing. And I would also say that -
 
 [01:30:26] Art Bell:  
-That would be a surprise. I mean, in other words,
+Well, that would be a surprise. I mean, in other words,
 
 [01:30:29] Bruce Moen:  
 Yes,
@@ -1331,7 +1337,7 @@ Well, all forms of the supernatural, Bruce, seem to be on the increase. I mean, 
 Yes, and I would say that this is an opportunity for humankind to witness the dissolution of these of the veil of these barriers between these places where human beings exist to allow humankind to become a new form of being, one that is not separated into different areas of.
 
 [01:37:43] Art Bell:  
-We know that's one possibility. Bruce, another is that we're going to blow ourselves to bits, blow our physical world and selves to bits.
+Well, you know, that's one possibility, Bruce. Another is that we're going to blow ourselves to bits, blow our physical world and selves to bits.
 
 [01:37:55] Bruce Moen:  
 That is a possibility.
@@ -1502,7 +1508,13 @@ I haven't found him in my explorations.
 No, huh?
 
 [01:49:07] Bruce Moen:  
-No. Each of the hells I talked about earlier appears to have sort of a corporate climber who aspires to be the biggest and the best, and that's the one that's the devil or the Satan of that hell.
+No. Each of the hells I talked about earlier appears to have sort of a corporate climber who aspires to be the -
+
+[01:49:18] Art Bell:  
+Huh.
+
+[01:49:19] Bruce Moen:  
+Biggest and the best, and that's the one that's the devil or the Satan of that hell.
 
 [01:49:27] Art Bell:  
 So, in a sense, then, the creator or the God force is the architect of both heaven and hell, as you have described it.

@@ -320,7 +320,13 @@ October of 1936.
 And they were hitchhiking. It's getting in- It's getting cold by then.
 
 [00:52:10] Peter Davenport:  
-Wait until you hear what this gentleman has to describe. But they looked to the south of them and they saw this lone light coming at them in very short order. At first, they thought it was a truck headlamp, a truck coming towards them from Anchorage with one headlight out. Sure. But before they knew it, that truck in quotation marks, was hovering above them, and it scared them so badly. Two of these gentlemen, that they attempted to conceal themselves in a snowbank. Now, what I would like to do, since we have these guests in the Eastern Time Zone standing by, I think they'll enjoy this too. I presume they can hear.
+Wait until you hear what this gentleman has to describe. But they looked to the south of them and they saw this lone light coming at them in very short order. At first, they thought it was a truck headlamp, a truck coming towards them from Anchorage with one headlight out.
+
+[00:52:44] Art Bell:  
+Sure. Sure. Sure.
+
+[00:52:46] Peter Davenport:  
+But before they knew it, that truck in quotation marks, was hovering above them, and it scared them so badly. Two of these gentlemen, that they attempted to conceal themselves in a snowbank. Now, what I would like to do, since we have these guests in the Eastern Time Zone standing by, I think they'll enjoy this too. I presume they can hear.
 
 [00:52:50] Art Bell:  
 They can.

@@ -916,10 +916,10 @@ Bugs, when you had these things lying on the ground, what did you guys talk abou
 We thought there could be human, Art, and we didn't want to go to jail.
 
 [01:11:30] Art Bell:  
-But what you just described is it's what, I understand. In other words, we're not enough humans.
+But what you just described is it's what- Yeah, I understand. In other words, we're not enough humans.
 
-[01:11:38] Bugs:  
-When are you sitting there and you're looking at the sexual organs of two animals that's got identical to human beings, what do you think?
+[01:11:37] Bugs:  
+Well, Art, whenever you're sitting there and you're looking at the sexual organs of two animals that's got identical to human beings, what do you think?
 
 [01:11:46] Art Bell:  
 Robert, with what you know about Bigfoot, do they have sexual organs? The reports you get, do they have sexual organs similar to humans?
@@ -2131,7 +2131,13 @@ If we brought up bones that were hominoid, there'd be homicide police there, and
 Oh yes. Now, as a reporter and a member of the media, how far does it go that you can protect yourself?
 
 [02:13:49] Art Bell:  
-I don't know. I'd have to ask a lawyer. I don't know if it includes that much protection for me or not, and I guess that'd be a pretty key question because if there wasn't, you know, they've thrown an awful lot of reporters have been thrown in jail for contempt. That's what happens. They who is it? Well, I'm not answering. They put you in front of a judge. Well, okay, fine. Sit in jail until you decide to tell us. That's how it's done.
+I don't know. I'd have to ask a lawyer. I don't know if it includes that much protection for me or not, and I guess that'd be a pretty key question because if there wasn't, you know, they've thrown an awful lot of reporters have been thrown in jail for contempt.
+
+[02:14:05] Robert W. Morgan:  
+That's true.
+
+[02:14:05] Art Bell:  
+That's what happens. They- "Who is it?" "Well, I'm not answering." They put you in front of a judge. Well, okay, fine. Sit in jail until you decide to tell us. That's how it's done.
 
 [02:14:15] Robert W. Morgan:  
 Yeah. It's but even if you know, I would appeal directly to Bugs to understand that if these are humanoid, that he would have to stand the charges. But the charges, as I say, I doubt seriously if anything would happen under the circumstances.
@@ -2338,7 +2344,13 @@ Are you a believer in the Patterson film? You think that was real thing?
 Oh, if you'll recall, I showed you the other two Bigfoot in that film.
 
 [02:27:12] Art Bell:  
-Oh yes, I know. I remember. Yes, of course. So I'm asking you for the new audience here.
+Oh yes, I know. I remember. Yes, of course.
+
+[02:27:15] Robert W. Morgan:  
+So, so if you-
+
+[02:27:16] Art Bell:  
+Now I'm asking you for the new audience here.
 
 [02:27:17] Robert W. Morgan:  
 Oh, I see. I'm so sorry. What happened in that film? And you know they came up with this nonsense that oh the suit had been made by a Hollywood guy. Let me tell you something. If he had made a suit that well, with muscles moving in it, he would have sold that suit because Hollywood had nothing anywhere near like that. Number one. Number two, if he was playing a joke on Patterson, how did he know Gimlin wasn't going to shoot him? Three, did Patterson do it? Hell no. He didn't have enough money for that sort of thing. He had enough trouble feeding his family. So number four, we discovered that because there was something wrong with the way that female acted. She walked away in the middle. She didn't run for the forest. That bothered me. And as I told you, my adopted father, Niño Cochise, finally kept pointing and telling me, "Hey, dummy, you're looking in the wrong area." So we, one night when I was working on the eclipse and looking through it, I accidentally went off of color and I was looking at black and white. And I scanned backwards and I found the young baby.

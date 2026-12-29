@@ -1279,13 +1279,19 @@ So one, four, and five.
 Mm-hmm.
 
 [02:23:04] Art Bell:  
-One, four, and five. Okay. Yeah. And you graduated from college, and then as a student, you were as a student teacher.
+One, four, and five. Okay.
 
-[02:23:10] Airyn Bell:  
-Uh huh.
+[02:23:05] Airyn Bell:  
+Yeah.
 
-[02:23:11] Art Bell:  
-Okay. Somebody just asked if I would interview you about your whole life, we don't have time to do that.
+[02:23:05] Art Bell:  
+And you graduated from college, and then as a student, you were as a student teacher.
+
+[02:23:09] Airyn Bell:  
+Student teacher.
+
+[02:23:10] Art Bell:  
+Uh huh. Okay. Somebody just asked if I would interview you about your whole life, we don't have time to do that.
 
 [02:23:16] Airyn Bell:  
 No.

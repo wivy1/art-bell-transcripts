@@ -1673,10 +1673,10 @@ Okay. The first thing you want to do is locate your amygdala switch, and this wi
 Oh, you mean physically, you can see where it is.
 
 [01:47:55] Neil Slade:  
-Yeah.
+Yep. Right.
 
 [01:47:56] Art Bell:  
-Right. All right.
+Okay. All right.
 
 [01:47:57] Neil Slade:  
 I mean, you can go to the website and either on the Art Bell weird photo page, where we have the energy, you can see where the amygdala is, right? That little bulbous area by your ear. Or I actually have a diagram that shows where it is on the website. Says find your amygdala here. Now, if you don't have a computer, I'll explain it to you. You have two amygdala. They are little walnut or almond shaped, more like a- it's just a little nut shaped bulbous part of your brain. It's located about one inch inside each temple. So you've got one one inch on the inside of the left temple, and that controls the left hemisphere of the brain. And then you've got one on the one inch inside the right temple, and it's a little bit, it's a little bit, it's right between the your eyeball, the back of your eyeball, and your ear, and a little bit higher up than that. But just as long as you know the approximate location, that's fine because we're doing the visualization here.

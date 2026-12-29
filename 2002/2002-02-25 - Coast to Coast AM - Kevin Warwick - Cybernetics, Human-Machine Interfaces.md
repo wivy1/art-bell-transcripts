@@ -463,7 +463,25 @@ This is incredible. I, you know, I just-it's incredible that you would take this
 Oh, from a scientific point of view, it's so exciting because you get a lot of the stories of science years and years ago. This was discovered, that was done. People say, "Oh, it's all the excitement's gone. To hell has it gone!" I mean, we're out to get a new, a whole new life in front of us. It's the most exciting time ever for science.
 
 [00:34:12] Art Bell:  
-Over the next, oh, say, 20 years. Yeah. Where do you think this could go? From where we, from where you are today, about to do this implant in 20 more years, where could it go?
+Over the next, oh, say, 20 years.
+
+[00:34:15] Kevin Warwick:  
+Yeah.
+
+[00:34:16] Art Bell:  
+Where do you think this could go?
+
+[00:34:18] Kevin Warwick:  
+Uh, well -
+
+[00:34:19] Art Bell:  
+From where we, from where you are today, about to do this implant in 20
+
+[00:34:24] Kevin Warwick:  
+Yeah.
+
+[00:34:24] Art Bell:  
+More years, where could it go?
 
 [00:34:25] Kevin Warwick:  
 Well, I guess on the- I think one big aspect you talked about robots before, intelligent machines, intelligence in computers. I think in the next 20 years we're going to see that start to become comparable to humans. I really the human form of intelligence, and therefore, I would see the possibilities of upgrading human intelligence within the next 20 years as being pretty straightforward. Yeah, the brain connections, I guess.

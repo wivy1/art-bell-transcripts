@@ -2654,10 +2654,22 @@ Right. Okay. Moving on. I too just finished Chuck Missler's book, Alien Encounte
 Yes.
 
 [03:18:56] Caller 19 (Magic Christian):  
-And I understand your problem with Chuck's description that indwelt with the Holy Spirit believers cannot be abducted. I do think though that's one one of the reasons that you've heard the reports of angels because he said that he would place his holy angels in charge over thee. Yes. And I think one of the ways to best address this is from a Christian point of view because a lot of people don't understand this because they keep saying, well, you must not have really been a Christian if you got abducted.
+And I understand your problem with Chuck's description that indwelt with the Holy Spirit believers cannot be abducted. I do think though that's one one of the reasons that you've heard the reports of angels because he said that he would place his holy angels in charge over thee.
 
-[03:19:29] Derrel Sims:  
-That's true. We have people. We have children. I have cases of people, children, two months old being taken. I mean, these people have never made any decision one way or the other about anything.
+[03:19:17] Derrel Sims:  
+Yes.
+
+[03:19:18] Caller 19 (Magic Christian):  
+And-
+
+[03:19:18] Derrel Sims:  
+I think one of the ways to best address this is from a Christian point of view because a lot of people don't understand this because they keep saying, well, you must not have really been a Christian if you got abducted.
+
+[03:19:29] Caller 19 (Magic Christian):  
+That's not true.
+
+[03:19:30] Derrel Sims:  
+We have people. We have children. I have cases of people, children, two months old being taken. I mean, these people have never made any decision one way or the other about anything.
 
 [03:19:41] Caller 19 (Magic Christian):  
 But I also have a problem, Derrel, with your flat-out statement that these beings are not demons, because it's evidence in the scriptures that all kinds of flesh can be inhabited by a demon.

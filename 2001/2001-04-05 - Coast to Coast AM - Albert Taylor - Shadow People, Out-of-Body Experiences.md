@@ -876,10 +876,10 @@ And I had MRI and neurological testing, and I was looking for a physical abnorma
 All right, all right. I believe these are real. I know these are real. So I guess let's do this. Let's talk to the audience. So many out there that have had this moment of being paralyzed and are scared to death. How do you move from that, Albert, to an OBE, to moving out of your body? How do you discipline yourself to do it?
 
 [00:55:56] Albert Taylor:  
-Well, first of all, the first hurdle is fear. Once you get past that and you're not afraid to venture further, it gets a lot easier. The more afraid you are, the harder it's going to get. But if you're past the fear, you can either everything responds to I want.
+Well, first of all, the first hurdle is fear. Once you get past that and you're not afraid to venture further, it gets a lot easier. The more afraid you are, the harder it's going to get. But if you're past the fear, you can either- Everything responds to "I want." It's your desire.
 
 [00:56:11] Art Bell:  
-I wouldn't suppose you can help us to understand how to get past the fear, huh?
+I would- I wouldn't suppose you can help us to understand how to get past the fear, huh?
 
 [00:56:16] Albert Taylor:  
 That takes practice. Unfortunately, all I can say to you is that the only fearful experiences I have had were in the beginning, a long time ago, and I continue to do it to this day, and I don't have any fearful experiences.

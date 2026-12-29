@@ -553,10 +553,19 @@ Okay.
 So we sent - my brother-in-law is Bobby Fischer, the world champion. So we sent all these moves to Fischer in Iceland, and he had to agree that anybody who could go 60 moves with Korchnoi had to be playing at grandmaster-level chess.
 
 [01:22:02] Art Bell:  
-Wait a minute! Wait a minute! Your brother-in-law is Bobby Fischer, really? Now there is a fact I didn't know. My God! Well, that's fascinating.
+Wait a minute! Wait a minute! Your brother-in-law is Bobby Fischer?
+
+[01:22:05] Russell Targ:  
+Yes.
+
+[01:22:05] Art Bell:  
+Really? Now there is a fact I didn't know. My God!
+
+[01:22:10] Russell Targ:  
+That's the brother of my-
 
 [01:22:10] Art Bell:  
-That is some proof.
+Well, that's fascinating. That is some proof.
 
 [01:22:12] Russell Targ:  
 That's the brother of my former wife who's deceased.

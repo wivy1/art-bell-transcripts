@@ -176,7 +176,13 @@ Okay, but you know guests like Stan Deyo and Robert W. Felix on your shows talki
 Oh yes.
 
 [00:28:41] Caller 3 (John):  
-Earthquake activity. Yes. Even solar energy output over the last few decades has increased.
+Earthquake activity.
+
+[00:28:42] Art Bell:  
+Yes.
+
+[00:28:43] Caller 3 (John):  
+Even, uh, even solar energy output over the last few decades has increased.
 
 [00:28:48] Art Bell:  
 Yes.
@@ -1265,7 +1271,13 @@ So it's not a matter of just free spending Americans versus, say, the thrifty Ja
 It has become very tight. Japan continues to lead the world in savings, and then number two is Germany. They have also a very high savings rate as well.
 
 [01:38:27] Art Bell:  
-If the United States were to get in deep financial trouble, were to go past a recession into some sort of depression and whatever it was, and there could be any number of things that we've already discussed that could tumble us there rather quickly. Yes. One would think that would have, since we're such big consumers here, that would have a large impact on the Japanese and the Germans.
+If the United States were to get in deep financial trouble, were to go past a recession into some sort of depression and whatever it was, and there could be any number of things that we've already discussed that could tumble us there rather quickly.
+
+[01:38:40] Joseph Meyer:  
+Yes.
+
+[01:38:41] Art Bell:  
+Um, one would think that would have, since we're such big consumers here, that, that would have a large impact on the Japanese and the Germans.
 
 [01:38:52] Joseph Meyer:  
 Absolutely.
@@ -1295,7 +1307,13 @@ Yes, for sure.
 And I think the war in Iraq will continue to cost us tremendous sums of money. You know, we're being told that we're going to be pulling out once we install an Iraqi government, but this seems to me, having been through Vietnam, like a very similar situation,
 
 [01:39:48] Art Bell:  
-I too was in Vietnam, Joseph. It does have, there are some parallels, aren't there? I don't see how we're going to get out. I don't fully, I guess, understand our reasons for going in. You know, we talked about weapons of mass destruction, and of course they haven't yet been found. Do you want to stick your neck out at all and talk about the war?
+I too was in Vietnam, Joseph.
+
+[01:39:50] Joseph Meyer:  
+Yes.
+
+[01:39:50] Art Bell:  
+It does have, there are some parallels, aren't there? I don't see how we're going to get out. I don't fully, I guess, understand our reasons for going in. You know, we talked about weapons of mass destruction, and of course they haven't yet been found. Do you want to stick your neck out at all and talk about the war?
 
 [01:40:15] Joseph Meyer:  
 Well, the only thing I can say is I really question whether we had an exit strategy from when we entered the country, and I think when you do get involved in these conflicts, and certainly Vietnam is certainly something that I was part of. Your question at the time we made the commitment: Did we have an exit strategy in place?
@@ -1313,7 +1331,13 @@ So, do you think we had a good entry motive?
 Well, I think if we base it on finding the weapons of mass destruction, which at this point we've been able to find, I think we did have a very strong basis for invading the country. But I think certainly after the period of time that's gone by, I think it would be reasonable that if we were going to find these weapons, would you not think we'd have found them by now?
 
 [01:41:29] Art Bell:  
-One would think so. Look at this economically, which should be easier for you, Joseph. Yes. Do you see an economic reason why we went to war in Iraq?
+One would think so. Look at this economically, which should be easier for you, Joseph.
+
+[01:41:35] Joseph Meyer:  
+Yes.
+
+[01:41:35] Art Bell:  
+Do you, do you see an economic reason why we went to war in Iraq?
 
 [01:41:42] Joseph Meyer:  
 Well, as you know, Iraq has the second largest proven oil reserves in the world. Unfortunately, they've never had the technological support that we've given to the Saudis over the last 35 years to really develop those oil fields and bring production online.
@@ -2078,7 +2102,13 @@ Yeah. Hello, Art.
 Yes, sir.
 
 [02:41:29] Caller 16 (Douglas):  
-This is Douglas in Cedar Rapids, Iowa. Welcome. WMT 600.
+This is Douglas in Cedar Rapids, Iowa.
+
+[02:41:33] Art Bell:  
+Welcome.
+
+[02:41:33] Caller 16 (Douglas):  
+WMT 600.
 
 [02:41:35] Art Bell:  
 Way to go.

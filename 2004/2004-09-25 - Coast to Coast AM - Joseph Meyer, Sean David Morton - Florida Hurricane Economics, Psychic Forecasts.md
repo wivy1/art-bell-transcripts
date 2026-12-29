@@ -1602,13 +1602,25 @@ You know, and I asked him every question that you're asking me. I said, "Why are
 Isn't there increasing political pressure on the administration to get Bin Laden? And all the time they know he's dead anyway.
 
 [02:08:06] Sean David Morton:  
-Already, well, it still gives us an excuse to actually be certain places and kick in doors and still run around and pretend we're chasing certain people. Although I believe that in Pakistan, and remember the Pakistanis have to come up with some sort of big win, which I think might be the second in command, al-Zawahiri. I'm sorry,
+Already, well, it still gives us an excuse to actually be certain places and kick in doors and still run around and pretend we're chasing certain people. Although I believe that in Pakistan, and remember the Pakistanis have to come up with some sort of big win, which I think might be the second in command, al-, al-Za- Gosh, I'm sorry.
 
-[02:08:29] Art Bell:  
-al-Zawahiri.
+[02:08:28] Art Bell:  
+Al-Zawahiri?
+
+[02:08:29] Sean David Morton:  
+I'm sorry?
+
+[02:08:30] Art Bell:  
+Al-Zawahiri?
 
 [02:08:30] Sean David Morton:  
-al-Zawahiri. Yes. Now remember the reason.
+Al-Zawahiri, yes.
+
+[02:08:31] Art Bell:  
+Yes.
+
+[02:08:31] Sean David Morton:  
+Now remember the reason.
 
 [02:08:32] Art Bell:  
 I thought for a moment you were at a loss for words. I was going to go. Oh my God!

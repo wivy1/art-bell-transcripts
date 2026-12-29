@@ -80,7 +80,13 @@ I understand.
 Here through the line is we. All we want is just for our members, our teamsters that work for UPS, to have a chance to vote on contract. And some of the teamsters that've spoken with me that I still maintain contact with, they would like the opportunity to vote. But for example, in the state that we're from, the teamsters have threatened their members that if they cross a picket line, they will be fined $5,000, and also the union card will be taken away. And UPS has been called a closed union shop.
 
 [00:24:08] Art Bell:  
-Boy, are you on the road yourself? Some management personnel. You are. Of course, there was a tragedy. I'm sure you know about it already. Back in Nashville.
+Boy, are you on the road yourself? Some management personnel.
+
+[00:24:13] Caller 1:  
+Yes, I am.
+
+[00:24:14] Art Bell:  
+You are. Of course, there was a tragedy. I'm sure you know about it already. Back in Nashville.
 
 [00:24:21] Caller 1:  
 Mm-hmm.
@@ -2297,7 +2303,13 @@ Sure.
 And I feel for these people in the union. I mean, I'm part time too. I'm getting screwed on my wage because of the same thing. But these people have been so rude and so crude and so just, you know, really going off the wall.
 
 [02:36:17] Art Bell:  
-Well, if you think it's bad now, wait another week. Yeah. Temperatures are already short, and if this thing goes on another week, there's going to be violence. There's going to be trouble, and there's going to be trouble for the economy as a whole.
+Well, if you think it's bad now, wait another week.
+
+[02:36:21] Caller 25 (Maria):  
+Yeah.
+
+[02:36:21] Art Bell:  
+Tempers are already short, and if this thing goes on another week, there's going to be violence. There's going to be trouble, and there's going to be trouble for the economy as a whole.
 
 [02:36:31] Caller 25 (Maria):  
 Oh, and I believe that. In fact, here in Minneapolis, there was a court injunction filed limiting the picketers because somebody threw themselves in front of a car and got hit. And you know, people were doing that to me. People were rocking my car when I was trying to get in.

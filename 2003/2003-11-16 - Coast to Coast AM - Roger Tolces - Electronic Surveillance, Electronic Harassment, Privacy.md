@@ -694,10 +694,10 @@ Well, we've got some very impressive electronic systems these days. You know, we
 Yes.
 
 [00:57:49] Roger Tolces:  
-Whereby the computer systems are going to track everybody's banking profile, and if your profile shifts out of normal, then they're going to flag you, flag you, and send you in. Well, you know, you can turn that kind of computer power towards the borders of America.
+Whereby the computer systems are going to track everybody's banking profile, and if your profile shifts out of normal, then they're going to flag you, flag you, and send you in. Well, you know, you can turn that kind of computer power towards the borders of America. But that's my-
 
 [00:58:04] Art Bell:  
-But that's my. I'm with you. I mean, I have no argument. I just, I'm not sure that it all can be handled at the borders at all. And
+I'm with you. I mean, I have no argument. I just, I'm not sure that it all can be handled at the borders at all. And
 
 [00:58:13] Roger Tolces:  
 Well, how about this as well? Now we've paid to have everybody's phone pre-wired for surveillance in America. But what happens when you go down at 7-Eleven, and right now, today, tonight, you could go in there and buy yourself a $100 phone. You don't have to sign up at all. You buy a 300-minute card, and there it is. You're on. You're able to talk to whomever you want as an anonymous phone instrument, and the people that are wired are you and me. And meanwhile, the Arabs who have plenty of money to do these things, or whoever the terrorists may be, can switch phones anytime they want to swing down.
@@ -988,7 +988,13 @@ Yeah.
 And secondarily, the reflection coefficient on that is such that you have to be in direct line of sight and direct line of reflection back. So you need to have a system that has a scope on it, like a rifle. It has to be precision aimed and precision reflected back. Not easy to do. I've never met anybody that has done that successfully. You know, bugs are so much easier. And the real threat right now is these cell phone bugs because they've got cell phones that they've converted into bugs. And the way they did that is, you know, your normal cell phone has a proximity mic, whereby the microphone is tuned to not pick up background. That's why you can talk to people and be in traffic or be in a location that has a lot of noise in the background, but people don't hear it. Well, these cell phone bugs are set up so that their microphones are opposite that in the sense that they pick up every sound in a room with precision, they're made for more distant sound.
 
 [01:15:50] Art Bell:  
-God knows, normal cell phone mics aren't. In fact, actually, if I were a dictator of the USA, I would have every cell phone gathered in a giant trash compactor, and I'd have them all smashed into little bits of nothing. I hate cell phones. They have the worst audio. Maybe you can answer this for me. Yeah. For an industry that supposedly took a step forward, and I speak of the entire cell phone industry now, they all sound like pure crap to me. The audio is horrible, and it's not like we're in the 21st century at all. Why is it so bad, and can we have any expectation that it'll get better?
+God knows, normal cell phone mics aren't. In fact, actually, if I were a dictator of the USA, I would have every cell phone gathered in a giant trash compactor, and I'd have them all smashed into little bits of nothing. I hate cell phones. They have the worst audio. Maybe you can answer this for me.
+
+[01:16:09] Roger Tolces:  
+Yeah.
+
+[01:16:09] Art Bell:  
+For an industry that supposedly took a step forward, and I speak of the entire cell phone industry now, they all sound like pure crap to me. The audio is horrible, and it's not like we're in the 21st century at all. Why is it so bad, and can we have any expectation that it'll get better?
 
 [01:16:27] Roger Tolces:  
 Well, it's time-domain frequency hopping. It's direct sequence frequency hopping, and it's a multiplex, which means that your conversation is chopped up into little micro bits, and then they're time slotted in with everybody else, and that's why when you're talking to people, you sound like you hear the bits and pieces when you hit this dropout, and the time segments start to
@@ -1632,7 +1638,13 @@ Really?
 Yeah. Yeah. Some of them went for elective surgery, and other people just have time missing.
 
 [02:00:03] Art Bell:  
-Time, those seem very separate things to me. And on the one hand, I understand during the process of elective surgery, they could certainly slip something in you. Yeah. How does that cross the line at missing time?
+Time, those seem very separate things to me. And on the one hand, I understand during the process of elective surgery, they could certainly slip something in you.
+
+[02:00:12] Roger Tolces:  
+Yeah.
+
+[02:00:12] Art Bell:  
+How does that cross the line to missing time?
 
 [02:00:15] Roger Tolces:  
 Well, I had one guy that had missing time, and he came back and he said, you know, I had a little slice in my vein in the lower part of my leg.

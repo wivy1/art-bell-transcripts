@@ -825,7 +825,13 @@ Yeah.
 So then there was some reason that you know, particularly since Travis, did you really have that that altercation with him?
 
 [00:39:40] Travis Walton:  
-Well, we nearly come to blows. Yeah. You know, it'd be kind of a situation that, that cropped up with not just me but some other guys in the crew. Mike actually got in a fistfight with him, and you know he.
+Well, we nearly come to blows.
+
+[00:39:42] Art Bell:  
+Yeah.
+
+[00:39:43] Travis Walton:  
+You know, it'd be kind of a situation that, that cropped up with not just me but some other guys in the crew. Mike actually got in a fistfight with him, and you know he.
 
 [00:39:56] Art Bell:  
 So then, if you're so then if you're a cop, if you're a lieutenant or the sheriff or whoever, and you're getting told this story, you're going to figure this Allen Dalis character might have done in Travis?

@@ -1184,7 +1184,7 @@ Yeah, I'm talking about the Earth's axis. Oh, not a precession. That's fifty, a 
 So you're talking about a 12-degree wobble?
 
 [01:40:56] Edward A. Dames:  
-Yeah.
+Yeah. Mm-hmm.
 
 [01:40:59] Art Bell:  
 Really bad.
@@ -1850,7 +1850,7 @@ We can't do that as professional remote viewers. We have to do. We have to use a
 That's true. The two, I suppose, are sort of interchangeable, or people make them interchangeable. Even though I know you would object mightily and list all the things that are different about remote viewing, it's still both are predictions of our future, and they sound very similar. His just more detailed. So there would be no way in remote viewing to see or recognize which continents catch the worst of it.
 
 [02:23:29] Edward A. Dames:  
-There would be, but we remember we have an Earth that whose topography is going to change and will be changing, and so catching the worst of it over what period of time? A month, a year?
+There would be, but we remember we have an Earth that whose topography is going to change and will be changing, and so catching the worst of it over what period of time? A month, a year? And-
 
 [02:23:46] Art Bell:  
 Well, I don't know. I know this. If there were shots from the sun, Ed, you know, depending on the Earth's rotation and where these shots actually hit, yes, there would be areas that would be much harder hit than others, continents perhaps.
@@ -2060,10 +2060,10 @@ Yes, I just have a couple of questions. I want to run through real quickly for E
 That's not what I said. What I said was I have a hundred. There's 100% likelihood, as far as I'm concerned, from my perspective as a professional, that very shortly after that aforementioned event, this discontinuity, this grand conflagration, this tribulation, this cleansing will start.
 
 [02:37:08] Art Bell:  
-Yeah, it is very important that we nail this down. So you're really not nailing it down, are you? Beyond a just give us the outline.
+Yeah, it is very important that we, that we nail this down. So you're really not nailing it down, are you? Beyond- just give us the outline.
 
 [02:37:19] Edward A. Dames:  
-Well, the shuttles are the shuttles start flying again theoretically next year.
+Well, the shuttles are- the shuttles start flying again theoretically next year.
 
 [02:37:24] Art Bell:  
 Right.

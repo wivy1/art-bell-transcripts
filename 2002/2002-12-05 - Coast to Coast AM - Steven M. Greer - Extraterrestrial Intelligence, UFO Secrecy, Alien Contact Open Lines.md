@@ -941,7 +941,13 @@ Oh yes.
 And we would like to see those systems supported, and so we have a program right now where we're about to test seven different internal combustion modifications that you could retrofit and put on a car so that your SUV will be getting you know 30 to 50 miles per gallon instead of 10. So these are things that we're looking at, and some of them are extremely promising. And as soon as we have a confirm independent lab testing of them and reproduction of them, we will announce this to the public.
 
 [01:22:06] Art Bell:  
-Meanwhile, we've got the Bush administration passing legislation that increases mandatorily the gas mileage for the SUVs you talked about, 4 or 5 miles a gallon or whatever the hell it is. Not much. I mean, if they really had this technology, then what are they doing? Passing those kind of laws?
+Meanwhile, we've got the Bush administration passing legislation that increases mandatorily the gas mileage for the SUVs you talked about, 4 or 5 miles a gallon or whatever the hell it is.
+
+[01:22:17] Steven M. Greer:  
+Right.
+
+[01:22:17] Art Bell:  
+Not much. I mean, if they really had this technology, then what are they doing? Passing those kind of laws?
 
 [01:22:23] Steven M. Greer:  
 Well, because the people passing those laws are not educated on these issues, and that's just one of the things I was talking to Tom Valone today, who does a lot of work in Washington with this, and he was meeting with the prominent senators of eight on energy issues, and they're actually very open to this, and we're going to be having some further follow-up meetings with those people in the next week or two. So I think that you know people assume that because you're a senator or member of Congress that you're omniscient. On the contrary, they're so overwhelmed that they seldom understand these sorts of issues. And I think ultimately the proof of the pudding is going to be in the eating. We need to present some. This is what the challenge is I'm putting out there tonight. If someone's got that kind of system for an automobile or a zero point device and it's ready to be properly protected and put out there, they should contact us because there are a whole lot of people on both sides of the aisle in Congress and all over the world waiting for these kinds of solutions. Because remember, George Bush himself said last year in the State of Union that it was a national security imperative that we become independent of imported oil.
@@ -2163,7 +2169,19 @@ And I said, "Can you see it?" And she said, "No." I said, "Girl, if you can't se
 Did she say- she didn't say, "Hey, it just looks like an air conditioner to me," did she?
 
 [02:23:06] Caller 18:  
-No, it. She was just looking at the sky, like I was. Right. And so anyway, I went on the UFO. It was huge. It was like thousands of people were lined up on this UFO, and so I talked to. I didn't see the little fellows anymore. I walked down to an office with two ladies on each side of me.
+No, it. She was just looking at the sky,
+
+[02:23:10] Art Bell:  
+Oh, I see.
+
+[02:23:11] Caller 18:  
+like I was.
+
+[02:23:12] Art Bell:  
+Right.
+
+[02:23:12] Caller 18:  
+And so anyway, I went on the UFO. It was huge. It was like thousands of people were lined up on this UFO, and so I talked to. I didn't see the little fellows anymore. I walked down to an office with two ladies on each side of me.
 
 [02:23:34] Art Bell:  
 This is an office in a UFO. Yeah, it was with a woman on each arm.

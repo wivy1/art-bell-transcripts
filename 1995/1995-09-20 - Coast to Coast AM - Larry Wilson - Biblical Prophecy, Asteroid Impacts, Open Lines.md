@@ -77,10 +77,10 @@ Daystar.
 Yes.
 
 [00:12:20] Art Bell:  
-All right. Daystar. That's interesting.
+All right. Daystar. Huh. That's interesting.
 
 [00:12:22] Larry Wilson:  
-Kind of ironic, isn't it?
+Kind of, kind of ironic, isn't it?
 
 [00:12:27] Art Bell:  
 Well, I've had a lot of people on, Larry, of varying cuts. One of them, the one that has impressed me the most to date, was Gordon-Michael Scallion.
@@ -473,7 +473,13 @@ The eruption of Vesuvius would fulfill yet another Scallion prophecy. Are you aw
 No.
 
 [00:36:24] Art Bell:  
-I have. I did the most recent interview I did with Gordon-Michael Scallion was a very hurried interview, and he was almost beside himself with worry. And he was saying, "Watch Vesuvius very closely. If Vesuvius and Etna begin to get active, then the final phase of his predictions will begin."
+I have. I did the most recent interview I did with Gordon-Michael Scallion was a very hurried interview, and he was almost beside himself with worry. And he was saying, "Watch Vesuvius very closely. If Vesuvius and Etna begin to get active,
+
+[00:36:44] Larry Wilson:  
+Yes.
+
+[00:36:45] Art Bell:  
+Then the final phase of his predictions will begin."
 
 [00:36:49] Larry Wilson:  
 Well, the we haven't mentioned it yet, but the fourth trumpet of Revelation.

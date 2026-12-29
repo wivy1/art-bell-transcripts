@@ -784,7 +784,10 @@ It is Mackinac Island, yes.
 Mackinac. All right.
 
 [01:16:19] Stephen Simon:  
-Spoken like- we don't-
+Spoken like-
+
+[01:16:20] Caller 1:  
+We don't, we don't-
 
 [01:16:20] Art Bell:  
 I guess I said "Mack-in-ack" first, and people said, "No, no, no, it's Mackinaw."
@@ -1146,11 +1149,14 @@ You know, I actually I don't remember that. I don't remember, but I hope so.
 [01:36:23] Caller 5 (Bill):  
 We all thought it was Somewhere in Time. I saw Somewhere in Time when I was eight years old.
 
+[01:36:26] Art Bell:  
+Wow.
+
 [01:36:26] Stephen Simon:  
-Wow, oh my goodness!
+Oh my goodness!
 
 [01:36:27] Caller 5 (Bill):  
-It was- my dad pretty much forced me to watch the first five minutes of it, and then I was completely glued to it when he sees that penny, and my heart just sank, and it continues to sink. And I was just recently married, and we went to Maui, and for our honeymoon, and we were at a video store in Maui, and this girl comes in and asks the guy at the front desk if they have this movie called Somewhere in Time, and the idiot says, "No, no, I've never heard of that movie before," and I almost slapped him right there. But I helped her find it, and she ended up renting it before the end of the night. The question I wanted to ask you, first of all, was it your decision not to further develop the relationship between the parents and the children prior to the afterlife scenes where Robin Williams is reflected back on conversations with his son and with his daughter?
+Yeah. It was- my dad pretty much forced me to watch the first five minutes of it, and then I was completely glued to it when he sees that penny, and my heart just sank, and it continues to sink. And I was just recently married, and we went to Maui, and for our honeymoon, and we were at a video store in Maui, and this girl comes in and asks the guy at the front desk if they have this movie called Somewhere in Time, and the idiot says, "No, no, I've never heard of that movie before," and I almost slapped him right there. But I helped her find it, and she ended up renting it before the end of the night. The question I wanted to ask you, first of all, was it your decision not to further develop the relationship between the parents and the children prior to the afterlife scenes where Robin Williams is reflected back on conversations with his son and with his daughter?
 
 [01:37:15] Stephen Simon:  
 Well, again, none of those things are ever one person's decision. That's a joint, you know, effort on behalf of the producers, the director, and the writer, and the financing entity, and the actors. You know, it's a very hard thing to say one thing. That was something that we talked about a great deal, and we really decided not to do more of it, simply for the sense of the pacing of the film. And originally, the film started off the way it was originally written. The film actually started off with the car accident, and that the entire all of the relationships with the children and with his wife were done in flashback and kind of in a very disjointed way to give the audience the sense that the main character had, which is jumping around in time. We found it was very confusing for the audience, and so we actually re-edited the film to make it much more linear. And we did have a lot of conversations about should we do more with the family, and ultimately for reasons of pacing, and for reasons of the mystery of the film, we decided not to. But there was a lot of conversation as to whether or not maybe we should have.
@@ -1225,7 +1231,7 @@ I believe.
 How did you guys decide on that scene? That scene was so awesome. I mean-
 
 [01:43:57] Stephen Simon:  
-Well, that was always- that was a part of the book. I mean, that was Richard's idea. You know that he the whole conceit of it is that he wills himself into the past by taking everything from the present out of his sight and out of his consciousness, again creating his own reality. And that when he that the only way to get him back would be to have him find something that he took with him inadvertently. Now there's a great numbed- you know, mind-twister here that no one could ever figure out. If anyone can come up with the answer, with it good for them. Where did the watch start?
+Well, that was always a part- that was a part of the book. I mean, that was Richard's idea. You know that he the whole conceit of it is that he wills himself into the past by taking everything from the present out of his sight and out of his consciousness, again creating his own reality. And that when he that the only way to get him back would be to have him find something that he took with him inadvertently. Now there's a great numbed- you know, mind-twister here that no one could ever figure out. If anyone can come up with the answer, with it good for them. Where did the watch start?
 
 [01:44:30] Art Bell:  
 Where did the watch start? That's right.

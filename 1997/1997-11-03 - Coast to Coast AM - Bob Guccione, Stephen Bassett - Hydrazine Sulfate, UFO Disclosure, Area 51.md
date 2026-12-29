@@ -135,10 +135,10 @@ Still though, still though, when you think about it, maybe I'm just overestimati
 Right. Yeah, quite right.
 
 [00:16:27] Art Bell:  
-So at least several people had to buy off on that. They do, unfortunately.
+So, so at least several people had to buy off on that same, same arg-
 
-[00:16:32] Bob Guccione:  
-And like I said, that's just a hypothetical scenario. It may be something like that, or it may not be. But nonetheless, there's individuals involved. Isn't the government itself? It's the guys who run the government. It's key people, key civil servants that can make judgments like that, can make decisions like that. That literally will affect hundreds of thousands of lives in this country. Now, since we've been publishing stories on hydrazine sulfate, we have had thousands upon thousands of doctors get in touch with us and get in touch with Joe Gold, and they have put patients on hydrazine sulfate. We've had results back which were terrific. A lot of lives have been saved directly as a result of this $3-a-week pill.
+[00:16:31] Bob Guccione:  
+But, but they do, unfortunately. And like I said, that's just a hypothetical scenario. It may be something like that, or it may not be. But nonetheless, there's individuals involved. Isn't the government itself? It's the guys who run the government. It's key people, key civil servants that can make judgments like that, can make decisions like that. That literally will affect hundreds of thousands of lives in this country. Now, since we've been publishing stories on hydrazine sulfate, we have had thousands upon thousands of doctors get in touch with us and get in touch with Joe Gold, and they have put patients on hydrazine sulfate. We've had results back which were terrific. A lot of lives have been saved directly as a result of this $3-a-week pill.
 
 [00:17:16] Art Bell:  
 Are you keeping a good database now on those results?

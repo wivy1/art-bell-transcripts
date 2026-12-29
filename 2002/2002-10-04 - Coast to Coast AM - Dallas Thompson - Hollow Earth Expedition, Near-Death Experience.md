@@ -785,7 +785,19 @@ How? What kind of? And that firmament melted, by the way, and that's what caused
 Before, Dallas, you decided on this expedition. What were you doing in life? I mean, I want to understand somehow how you got from whatever you were doing in life to going to the North Pole to descend into a hole.
 
 [00:47:12] Dallas Thompson:  
-Well, actually, it's been a process. It started from being a young child. I learned to remove myself, kind of step outside of the aquarium, watch the process, and-
+Well, actually, it's been a process. It started from being a young child. I learned to remove myself, kind of step outside of the aquarium-
+
+[00:47:22] Art Bell:  
+Right, no, uh-
+
+[00:47:23] Dallas Thompson:  
+Watch the process-
+
+[00:47:24] Art Bell:  
+Listen.
+
+[00:47:24] Dallas Thompson:  
+The process, and-
 
 [00:47:25] Art Bell:  
 Bear with me for a second, Dallas. What were you doing before? Not so much as a child, but before you made this decision to have the expedition, what were you doing? Were you like an office worker? Were you in school? I mean, what?
@@ -875,10 +887,16 @@ Yes.
 Try and answer my question straight on. Okay, part of the. I'm asking you why your car was going backwards at 70 miles an hour.
 
 [00:51:10] Dallas Thompson:  
-I'm sorry, sir. I have my mind full of thoughts.
+I'm sorry, sir. I have a- my mind's full of thoughts.
 
 [00:51:12] Art Bell:  
-Okay, well, empty your mind for a moment. Okay, at least shallow it out a bit and try and focus on this. Why were you going backwards at 70 miles an hour?
+Okay, well, empty your mind for a moment.
+
+[00:51:14] Dallas Thompson:  
+Okay.
+
+[00:51:15] Art Bell:  
+At least shallow it out a bit and try and focus on this. Why were you going backwards at 70 miles an hour?
 
 [00:51:20] Dallas Thompson:  
 Okay, I was leaving from my cabin in Tehachapi, going to Rosedale, which is in Bakersfield, and it was in the middle of El Niño.
@@ -962,7 +980,13 @@ The story. Okay, I'm there.
 Okay, and that's the actual newspaper article and the actual photos of it.
 
 [00:52:40] Art Bell:  
-"Driver escapes death in fall from rain-slicked highway" is the story. Okay, there it is. And there's your car. Oh my God, Dallas.
+"Driver escapes death in fall from rain-slickened highway"-
+
+[00:52:44] Dallas Thompson:  
+Uh-huh.
+
+[00:52:44] Art Bell:  
+Is the story. Okay, there it is. And there's your car. Oh my God, Dallas.
 
 [00:52:52] Dallas Thompson:  
 Yes, exactly.
@@ -1700,13 +1724,13 @@ The good guys.
 Yeah.
 
 [01:18:41] Art Bell:  
-Does it? Do you mean? What do you mean by good?
+Does it? Do you mean? What do you mean by good guys?
 
 [01:18:43] Dallas Thompson:  
-Well, I mean the agencies and armed forces definitely patrol the hole. They actually have what they call a little mechanical bees or mechanical flies that fly in a swarm, and they actually micro mechanical flying insects. And it's rumored that
+Well, I mean the agencies and armed forces definitely patrol the hole. They actually have what they call a little mechanical bees or mechanical flies that fly in a swarm, and they actually micro mechanical flying insects. And it's rumored that-
 
 [01:19:06] Art Bell:  
-They protect the hole.
+They protect the hole?
 
 [01:19:07] Dallas Thompson:  
 Yeah, they have cameras built on them, and they look like a real insect. They're actually they're getting pretty popular nowadays. And the interdimensional use the rod basically as a you know to just watch and monitor, which is an interdimensional device actually. So the hole is protected, and with all this publicity, it's getting really interesting. We are shooting for our date. We may do it a week before or a week after or a couple. But we do want to do it. There's a lot of people with a lot of money that want to. Because I'm not. I don't know the exact date, but I just. There's signs you watch for, Art. The animals are a good sign to watch. By the way, when the newspapers fill up with pets that are lost and running wild, that's a great sign to understand that something is coming real quick.

@@ -393,8 +393,11 @@ Okay, so you're verifying the second fax that I've got here about the lady who c
 [00:30:34] Mike:  
 Yes, sir. And another witness who was also questioned by the FBI.
 
+[00:30:36] Art Bell:  
+Oh, my.
+
 [00:30:39] Art Bell:  
-All right, then. Several. It's hard to know which direction to go. First, why? I guess my first question is, the FBI seemed inclined to pick up anybody early on who, even as you pointed out, remotely drove sort of vehicle or whatever, so why haven't they picked this guy up?
+All right, then. Several. It's hard to know which direction to go. First, why? I guess my first question is, the FBI seemed inclined to pick up anybody early on who, even as you pointed out, remotely drove the sort of vehicle or whatever, so why haven't they picked this guy up?
 
 [00:31:05] Mike:  
 Art, that's my question itself. I imagine, in the wisdom of the FBI, that they're probably doing an in-depth investigation in which they feel that, you know, safe to maybe find out who his associates might be or what have you. I think, you know, there's underlying factors here that, that you're still not made aware of, and the public still not made aware of it and won't be, that I and Jayna are aware of. So there, there, you know, trust my judgment, and there is reasoning.
@@ -639,7 +642,7 @@ So here you are. This large collection of videotapes of IDs of witnesses. In oth
 Well, we have an individual that definitely looks a lot like John Doe No. 2. There's no doubt about that.
 
 [00:49:49] Art Bell:  
-Can you? How much can you tell us about this individual? And are you not afraid you'll spook him, or do you want to?
+Can you- Can you- How much can you tell us about this individual? And are you not afraid you'll spook him, or do you want to?
 
 [00:50:01] Mike:  
 Absolutely not. Absolutely not. I just want to. Any questions you have, I like to answer you. You might just throw them at me, and I don't know. You know what I can answer him till then.

@@ -167,7 +167,13 @@ Yes.
 I mean, forget for. I mean, what happened to the teller who deposited this check? I'll tell you. I put my own valid checks in for deposit, but forgot to sign them, and they catch it every time. And wouldn't you think you'd look hard if you're a teller? I mean, how many days does a teller see a $95,000 check in an ATM period?
 
 [00:38:31] Caller 4 (John):  
-I would imagine not too often. Yeah. The other thing is, they also said that the law is on his side because the bank waited too long; they didn't catch the mistake in time.
+I would imagine not too often.
+
+[00:38:33] Art Bell:  
+Yeah.
+
+[00:38:34] Caller 4 (John):  
+The other thing is, they also said that the law is on his side because the bank waited too long; they didn't catch the mistake in time.
 
 [00:38:44] Art Bell:  
 Well, I can't stand it. Let me tell you a little secret. We just got a call from Patrick Combs, and we're going to bring him on the air here at the top of the hour. Okay. How's that? That's great. We'll find out exactly what the deal is with Patrick, I thought it was a cool story, absolutely an excellent story, and I'm not really sure about the legal ramifications of all of this. You know, it seems like it might be his money in a way, and it seems, but it really, of course, is not his money. But then again, I bet there's going to be a lot of people that are going to run out here and duplicate this now and try and duplicate it. On the West of the Rockies line, you're on the air.
@@ -726,10 +732,16 @@ All right, listen, I'm at the bottom of the hour. Plus, I'd like you to would yo
 Yes, I would.
 
 [01:04:46] Art Bell:  
-You would? Oh, good. Okay. All right.
+You would? Oh, good.
+
+[01:04:47] Patrick Combs:  
+Okay.
+
+[01:04:47] Art Bell:  
+All right.
 
 [01:04:48] Patrick Combs:  
-I am currently refusing to give back the money.
+Listen, I am currently refusing to give back the money.
 
 [01:04:51] Art Bell:  
 All right, hold it there. That's a good hook. Hold it right there. Patrick Combs is my guest. He'll be right back.
@@ -1029,7 +1041,19 @@ Patrick. I just wanted to say that I really commend what you're doing. I think i
 Thank you very much.
 
 [01:21:12] Caller 10:  
-I think you started off with exactly what you're saying. You started off doing this because it was something neat, and now the bank's trying to push you around. Exactly. And still, you're holding on to it, saying, "Hey, it's a principle thing. It's not." Right. You're not going to push me around. I think that's pretty neat.
+I think you started off with exactly what you're saying. You started off doing this because it was something neat, and now the bank's trying to push you around.
+
+[01:21:21] Patrick Combs:  
+Exactly.
+
+[01:21:21] Caller 10:  
+And still, you're holding on to it, saying, "Hey, it's a principle thing. It's not-"
+
+[01:21:26] Patrick Combs:  
+Right.
+
+[01:21:28] Caller 10:  
+You're not going to push me around. I think that's pretty neat.
 
 [01:21:31] Patrick Combs:  
 Thank you very much. It's not, you know, I really appreciate that because it's not easy for me to stand up against this bank. I live now on a day-to-day basis, wondering if I'm going to be in court for the next two years.
@@ -2248,10 +2272,10 @@ And here we've got a $95,000 plus check that is not endorsed. He never, he never
 That is unreal. But if there is a legitimate bank on that check and a legitimate routing number, I would say it's that bank's problem. Whoever this company banks with, that sent the check out.
 
 [02:28:17] Art Bell:  
-Well, you know that's what Patrick suggested, and it seems to me if they can't get the money from Patrick, the bank is probably legally, if the case is that the non-negotiable is in fact negotiable, oh, I'll tell you, this is going to bring on many changes. Yes. Well,
+Well, you know that's what Patrick suggested, and it seems to me if they can't get the money from Patrick, the bank is probably legally, if the case is that the non-negotiable is in fact negotiable, oh, I'll tell you, this is going to bring on many changes.
 
-[02:28:38] Caller 24:  
-There'll probably be a big legal battle between banks.
+[02:28:37] Caller 24:  
+Yes. Well, there'll probably be a big legal battle between banks.
 
 [02:28:41] Art Bell:  
 Yes.

@@ -331,7 +331,13 @@ Oh yes, much better. Where are you?
 I am in Chile, in South America.
 
 [00:37:00] Art Bell:  
-Wow! Really? Ah, you are my first South American call.
+Wow! Really? Ah, you are my-
+
+[00:37:03] Caller 3:  
+Really.
+
+[00:37:03] Art Bell:  
+You are my first South American call.
 
 [00:37:06] Caller 3:  
 Really? That's nice. Ah,
@@ -541,13 +547,25 @@ The time traveling agency they bring us back.
 Agency?
 
 [00:43:19] Caller 5 (John):  
-My family was part of an experiment to where I was born in 2078, but we move back in time every five years. So right now I'm in 2034, and I can tell you this much: our gas prices are still the same.
+My family was part of an experiment to where I was born in 2078, but we move back in time every five years. So right now I'm in 2034, and I can tell you this much, Art. Gas prices are still the same.
 
 [00:43:34] Art Bell:  
 Is that right? We must have really gotten Iraq straightened out, huh?
 
 [00:43:40] Caller 5 (John):  
-No, no, no, no. The Middle East is a mess. Still a mess. There's no ISIS. I can tell you this much: there's no ISIS, but there's far, far worse.
+No, no, no, no.
+
+[00:43:41] Art Bell:  
+No, still a mess, huh?
+
+[00:43:42] Caller 5 (John):  
+The Middle East is a mess.
+
+[00:43:43] Art Bell:  
+Still a mess.
+
+[00:43:44] Caller 5 (John):  
+There's no ISIS. I can tell you this much: there's no ISIS, but there's far, far worse.
 
 [00:43:48] Art Bell:  
 Far worse than ISIS.
@@ -658,10 +676,16 @@ You said you're now in 2034. Is that correct?
 Yeah.
 
 [00:46:20] Art Bell:  
-Yeah. So in 2034, I would imagine the internet is still alive and really well.
+Yeah.
+
+[00:46:20] Caller 5 (John):  
+Yeah.
+
+[00:46:20] Art Bell:  
+So in 2034, I would imagine the internet is still alive and really well.
 
 [00:46:27] Caller 5 (John):  
-It's guess what? Are the cable companies-they've been busted on their head because of streaming. So the internet is really well. I think that's the only thing that's pretty much advanced. We don't have any flying cars. We still have bottled water.
+It's-guess what, Art? The cable companies-they've been busted on their head because of streaming. So the internet is really well. I think that's the only thing that's pretty much advanced. We don't have any flying cars. We still have bottled water.
 
 [00:46:42] Art Bell:  
 What? What? What? What? What? No flying cars?

@@ -378,7 +378,7 @@ And in space terms, that's crawling, and there are thousands of these things, an
 Mm-hmm.
 
 [00:54:16] Caller 8 (Charles):  
-Because-
+Because big expensive-
 
 [00:54:17] Art Bell:  
 What kind of - how do you get them? In other words, everything that you get into space, you've got to get to escape velocity, right?
@@ -1028,7 +1028,7 @@ Okay, agnostic. Sorry.
 That might be an agnostic. Yeah.
 
 [01:42:19] Caller 17 (Josie):  
-Yeah, because he believed that there is something more, but doesn't really know a name for it.
+Yeah, because he believes that there is something more, but doesn't really know a name for it.
 
 [01:42:24] Art Bell:  
 That's pushing even pushing the agnostic barrier a little bit. In other words, he believed in a higher power?

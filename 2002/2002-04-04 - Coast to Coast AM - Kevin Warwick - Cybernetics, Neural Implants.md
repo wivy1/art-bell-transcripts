@@ -1067,10 +1067,10 @@ And if that were to connect with one of your wires,
 Yeah, you're right. We'll see. We'll see.
 
 [01:10:32] Art Bell:  
-Oh boy! Well, anyway,
+Yeah. Oh boy! All right. Well, anyway,
 
-[01:10:35] Kevin Warwick:  
-Only one way of finding out. That's for sure.
+[01:10:34] Kevin Warwick:  
+Only one, only one way of finding out. That's for sure.
 
 [01:10:37] Art Bell:  
 Have you yet attempted a crude interface to any of the wires with any sort of with your computer interface?

@@ -1508,10 +1508,22 @@ Tell somebody about that great CC radio. I got two of them. I just wish I had th
 You have two CC radios.
 
 [02:39:48] Red Elk:  
-Yeah, I got one of them. Them rock and roll wind up. It looks like a great big old giant.
+Yeah, I got one of them. Them rock and roll wind up. It looks like a great big old giant
 
 [02:39:52] Art Bell:  
-That would be a lunchbox. That would be a handle on the side. That would be a BayGen radio with a crank. Yes.
+That would be a-
+
+[02:39:53] Red Elk:  
+lunchbox
+
+[02:39:54] Art Bell:  
+That would be a-
+
+[02:39:54] Red Elk:  
+with a handle on the side.
+
+[02:39:55] Art Bell:  
+That would be a BayGen radio with a crank. Yes.
 
 [02:39:57] Red Elk:  
 Yeah, yeah, I love it. And some of the people that come, we go out into my lodges and just crank away, you know. And but it doesn't last quite as long as they claim, and so I do it between on commercial times, just to make sure I don't, you know, have it dead when you.
@@ -1703,10 +1715,10 @@ Well, you said make them disappear in your sweat.
 Well, take a leak. Go to the bathroom. I mean, I was trying to be nice, you know.
 
 [02:50:44] Art Bell:  
-I see. I'm even trying to ask. Is
+I see. I'm even sorry I asked.
 
-[02:50:46] Red Elk:  
-It sweat in your body and goes out the drought?
+[02:50:45] Red Elk:  
+Is it sweat in your body and goes out the drought?
 
 [02:50:48] Art Bell:  
 Yeah, I thought we were talking about sweat lodge.

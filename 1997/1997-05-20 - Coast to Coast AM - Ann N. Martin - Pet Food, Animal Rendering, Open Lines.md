@@ -1537,7 +1537,13 @@ Oh, yes.
 All right. By all means, Ann. Search out the responses from newspapers and broadcast facilities, and I think that our best chance is being as public as possible. I've never, frankly, heard this discussed on the airwaves before, ever.
 
 [01:21:31] Ann N. Martin:  
-No, no. So very seldom.
+No, no.
+
+[01:21:34] Art Bell:  
+So-
+
+[01:21:34] Ann N. Martin:  
+No, very seldom.
 
 [01:21:36] Art Bell:  
 Seldom, in my case, never, and I've heard a lot of broadcasts. Believe me, for a lot of years, Ann. It's. I think you've done a very brave thing.
