@@ -236,7 +236,13 @@ How did Mark Fuhrman come out?
 Apparently, he was reliable on the Truster.
 
 [00:27:28] Art Bell:  
-I thought so. Can you tell me that? Oh yes, absolutely. Because I interviewed Mark Fuhrman.
+I thought so.
+
+[00:27:29] Caller 4 (Matt):  
+Can you tell me that?
+
+[00:27:29] Art Bell:  
+I, I- Oh yes, absolutely. Because I interviewed Mark Fuhrman.
 
 [00:27:32] Caller 4 (Matt):  
 Did you really?
@@ -417,6 +423,9 @@ Outstanding website, guy.
 
 [00:32:43] Art Bell:  
 Ah, it is something, isn't it? Well, that's the doings of Keith Rowland. I just contribute stuff.
+
+[00:32:48] Caller 7 (Cliff):  
+Yes.
 
 [00:32:49] Art Bell:  
 Where are you?
@@ -2393,7 +2402,13 @@ Okay.
 Hello.
 
 [02:54:57] Caller 30:  
-Hi. Hi. Yeah, I have two quick comments about a couple of callers earlier. The first about Pakistan. About the their standoff.
+Hi.
+
+[02:54:58] Art Bell:  
+Hi.
+
+[02:54:59] Caller 30:  
+Yeah, I have two quick comments about a couple of callers earlier. The first about Pakistan. About the their standoff.
 
 [02:55:12] Art Bell:  
 Yes. Well, there was the story as we discussed earlier that Pakistan had plans to attack India.

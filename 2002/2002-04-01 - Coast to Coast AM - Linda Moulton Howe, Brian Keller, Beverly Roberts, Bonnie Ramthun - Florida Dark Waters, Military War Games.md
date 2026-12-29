@@ -2273,13 +2273,13 @@ Oh, interesting point.
 Yes, and one that I would imagine you've gamed
 
 [02:23:12] Bonnie Ramthun:  
-That other countries have a missile defense system as well. That's gosh. That's now
+That other countries have a missile defense system as well. That's gosh. That's now I thought I was-
 
 [02:23:19] Art Bell:  
-I thought. What if you have a country that can't afford it, like Russia can't afford it, really?
+No, what if you have a country that can't afford it, like Russia can't afford it, really?
 
 [02:23:23] Bonnie Ramthun:  
-Right. Yeah, and that's the point where you know, do you trust your government or not? Do you trust your government to have the ultimate weapon and a missile defense system, and therefore to be able to say, you know, I don't know, all the beautiful Russian women come over here, we're going to nuke you.
+Right. Right. Yeah, and that's the point where you know, do you trust your government or not? Do you trust your government to have the ultimate weapon and a missile defense system, and therefore to be able to say, you know, I don't know, all the beautiful Russian women come over here, we're going to nuke you.
 
 [02:23:40] Art Bell:  
 Yeah,

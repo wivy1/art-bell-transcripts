@@ -437,13 +437,19 @@ All right. All right. All right. Try this for me, Professor. I'm imagining somet
 Yes.
 
 [00:51:30] Art Bell:  
-And this thing would go flying down into the atmosphere. The normal it would be going fast, as in reentry fast.
+And this thing would go flying down into the atmosphere.
+
+[00:51:37] William R. Forstchen:  
+Mm-hmm.
+
+[00:51:38] Art Bell:  
+The normal it would be going fast, as in reentry fast?
 
 [00:51:44] William R. Forstchen:  
 No, no, not at all.
 
-[00:51:45] Art Bell:  
-Not at all. Okay.
+[00:51:44] Art Bell:  
+No, not at all. Okay.
 
 [00:51:46] William R. Forstchen:  
 The figures I looked at, the descent from geosync down to the Earth's surface would take about 10 days. You'd have a reel of this that would be gradually unrolling. You're not going fast. You're pulling it out at a rate of maybe about 100 miles an hour, and you keep it controlled, letting it out slowly, all the way down to the Earth's surface. The rocket actually would serve to boost it down, but also as a retro rocket in those final mile or so descent to the anchor point. You have a pre-assembled anchor point that you lock your cable into. Once locked into,

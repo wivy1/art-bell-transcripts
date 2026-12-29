@@ -1312,7 +1312,13 @@ Correct, and this will catalyze that.
 You predicted that, of course, as well. Ah, in fact, here the second part of this same email says, "Please inquire of the major about further remote viewing into the collapse of our nation's economy. I've been really concerned about this since his last visit." So yeah, our economy seems a lot more fragile than I thought that it was, Ed. We can plan. We're. You know, I say that after the 9/11 disaster. You know, America used to shake this kind of thing off, even something as awful as 9/11. But I mean, it put a dent in the economy, and that dent is becoming a big dent.
 
 [01:15:04] Edward A. Dames:  
-Right. The printing presses are running as fast as they can right now. Yeah. But we're going to burn them up, and there's going to be nothing left to print anymore. This will stretch us so thin. I mean, look at California right now. I'm in the city of Angels. I go back to the island of Doom tomorrow morning, the Sandwich Islands. And by the way, there's no longer any excuse for you now that you're pulling the plug for you not for you and Ramona not to come and visit Vivian and I in you know in the Sandwich Islands.
+Right. The printing presses are running as fast as they can right now.
+
+[01:15:07] Art Bell:  
+Yeah.
+
+[01:15:07] Edward A. Dames:  
+But we're going to burn them up, and there's going to be nothing left to print anymore. This will stretch us so thin. I mean, look at California right now. I'm in the city of Angels. I go back to the island of Doom tomorrow morning, the Sandwich Islands. And by the way, there's no longer any excuse for you now that you're pulling the plug for you not for you and Ramona not to come and visit Vivian and I in you know in the Sandwich Islands.
 
 [01:15:31] Art Bell:  
 Ah, well, that may well occur anyway, as you know, my wife was born in Hawaii, and so we definitely will certainly will visit. But

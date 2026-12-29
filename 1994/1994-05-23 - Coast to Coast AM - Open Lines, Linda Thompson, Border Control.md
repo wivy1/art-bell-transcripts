@@ -1282,7 +1282,13 @@ Oh well, then say that out loud.
 Well, I was getting to that.
 
 [01:01:22] Art Bell:  
-Oh, good. Thank you very much for the call on the first-time caller line. You're on the air. Hello. Hello there. Hello. Yes, hello.
+Oh, good. Thank you very much for the call on the first-time caller line. You're on the air. Hello. Hello there.
+
+[01:01:30] Caller 18 (Kamala):  
+Hello.
+
+[01:01:31] Art Bell:  
+Yes, hello.
 
 [01:01:32] Caller 18 (Kamala):  
 Is this Art Bell?
@@ -1580,7 +1586,7 @@ Hey.
 Hey.
 
 [01:15:50] Caller 21:  
-Hey, you know, this is Missoula.
+Hey, you know, this is Missoula, Montana.
 
 [01:15:52] Art Bell:  
 Missoula, Montana. Yes, sir.

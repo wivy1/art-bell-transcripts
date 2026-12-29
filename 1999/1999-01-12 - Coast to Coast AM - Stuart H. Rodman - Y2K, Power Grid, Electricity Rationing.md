@@ -70,10 +70,25 @@ And she says, "Oh, she's absolutely right. You see, the only thing we have gone 
 Uh huh.
 
 [00:14:39] Caller 1 (Kathy):  
-The bills. And I said, "Oh, good. That means when the computers misread 2000 for 1900, I will be getting bills like they did in 1900. In other words, my $200 electric bill will read $5." And she says, "Oh, no, no, no, no. It won't do that. No, we hope not."
+The bills. And I said, "Oh, good. That means when the computers misread 2000 for 1900, I will be getting bills like they did in 1900. In other words, my $200 electric bill will read-
 
-[00:14:59] Art Bell:  
-Well, I'll tell you one thing. If that does happen, Kathy,
+[00:14:53] Art Bell:  
+I know.
+
+[00:14:54] Caller 1 (Kathy):  
+$5." And she says, "Oh, no, no, no, no. It won't do that. No, we hope not."
+
+[00:15:01] Caller 1 (Kathy):  
+And I gotta ask-
+
+[00:15:03] Art Bell:  
+Well, I'll tell you one thing.
+
+[00:15:03] Caller 1 (Kathy):  
+I gotta ask you something.
+
+[00:15:05] Art Bell:  
+I'll tell you one thing. If that does happen, Kathy,
 
 [00:15:09] Caller 1 (Kathy):  
 Yeah,
@@ -2663,7 +2678,7 @@ Oh, a lot of static. I can hear you fine now.
 Good.
 
 [02:27:14] Caller 18 (Ross Dowe):  
-A number of things to report. A couple of things. First of all, the Australian government doesn't seem to be doing very much about the Y2K situation. However, people in Australia have noted with interest that the British government is mobilising their forces in December for some strange reason, and that again in the United States and also Canada. Major exercises in the United States, I understand, are going to be tested in midyear, for a massive mobilisation for a Y2K trial.
+A number of things to report. A couple of things. First of all, the Australian government doesn't seem to be doing very much about the Y2K situation. However, people in Australia have noted with interest that the British government is mobilising their forces in December for some strange reason, and that again in the United States and also Canada. Major exercises in the United States, I understand, are going to be tested in May this year, for a massive mobilisation for a Y2K trial.
 
 [02:27:50] Art Bell:  
 That is right, and so then why do you think Australia is more or less doing nothing?
@@ -2708,7 +2723,7 @@ Really?
 Yes.
 
 [02:30:06] Art Bell:  
-Really, in great laughter. I listen. I appreciate your report, but there wouldn't be a lot of people laughing here if the system goes down, as you put it. In other words, we have millions and millions and millions of people who live in cities, and they depend on the light going on when the switch is turned. They depend on water coming out of the tap when they wish it to. They depend on a lot of things that the infrastructure provides happening, and if they don't happen, there's not a hell of a lot of reserve for a lot of people in the cities. If you live on the twentieth floor of an apartment building and you go over and turn on the tap and no water comes out, you're pretty much in trouble right away. Particularly if you have not planned. If something's coming along and the power is not there, you're in trouble, pretty much right away. I do certainly see what you're saying about Australia, though, and Australians in general being more prepared for adversity. And of course, there were thousands and even millions of people without power, hundreds of thousands certainly in Australia for a protracted period of time, and they did okay. I'm Art Bell. This is Coast to Coast AM.
+Really, in great laughter. I listen. I appreciate your report, but there wouldn't be a lot of people laughing here if the system goes down, as you put it. In other words, we have millions and millions and millions of people who live in cities, and they depend on the light going on when the switch is turned. They depend on water coming out of the tap when they wish it to. They depend on a lot of things that the infrastructure provides happening, and if they don't happen, there's not a hell of a lot of reserve for a lot of people in the cities. If you live on the twentieth floor of an apartment building and you go over and turn on the tap and no water comes out, you're pretty much in trouble right away. Particularly if you have not planned. If something's coming along in the way and the power is not there, you're in trouble, pretty much right away. I do certainly see what you're saying about Australia, though, and Australians in general being more prepared for adversity. And of course, there were thousands and even millions of people without power, hundreds of thousands certainly in Australia for a protracted period of time, and they did okay. I'm Art Bell. This is Coast to Coast AM.
 
 [02:31:48] Unknown Speaker 1:  
 KNCO Grass Valley, a service of Nevada County Broadcasters, in our 20th year of broadcast excellence. KNCO News Talk 83.

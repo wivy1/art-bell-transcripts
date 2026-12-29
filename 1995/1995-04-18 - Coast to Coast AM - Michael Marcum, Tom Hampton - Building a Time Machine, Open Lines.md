@@ -711,7 +711,13 @@ I see. All right. So you got the transformers to your house, and then you, I gue
 Yeah, basically I hooked it backwards.
 
 [00:27:05] Art Bell:  
-Yeah, that's right, backwards. So the primary was hooked to the poles. The secondary you hooked up to the power coming into your home. Yeah. What happened when you did that, by the way?
+Yeah, that's right, backwards. So the primary was hooked to the poles. The secondary you hooked up to the power coming into your home?
+
+[00:27:13] Michael Marcum:  
+Yeah.
+
+[00:27:14] Art Bell:  
+Mm-hmm. What happened when you did that, by the way?
 
 [00:27:21] Michael Marcum:  
 Well, it's - I didn't get to the big version of it. I didn't get the laser part yet. I was going to order that from New Jersey.
@@ -1989,7 +1995,19 @@ Is there a way they could do that? Now, you be careful because this is a big rad
 Yeah.
 
 [01:16:41] Art Bell:  
-Do you want to hear from anybody who would like to help you out or correspond with you? How would they do that? Well, you can either give out an address or a phone number. It's up to you.
+Do you want to hear from anybody who would like to help you out or-
+
+[01:16:46] Michael Marcum:  
+Sure.
+
+[01:16:46] Art Bell:  
+Correspond with you? How would they do that?
+
+[01:16:49] Michael Marcum:  
+Uh, well, I think-
+
+[01:16:51] Art Bell:  
+You can either give out an address or a phone number. It's up to you.
 
 [01:16:55] Michael Marcum:  
 Well, I guess I don't-
@@ -2520,7 +2538,13 @@ Yeah. Oh, yes.
 [01:48:46] Caller 18:  
 This is going to cost me a heck of a lot out of my pocket. It's, you know, we're looking at, you know, about $1,500 to $2,000 a year on that, plus increased health care.
 
-They're attacking my differential pay for being an air traffic controller, which was meant to revitalize the air traffic control field. Unfortunately, on this, I think they're overlooking the fact that there is a lot of waste.
+They're attacking my differential pay for being an air traffic controller, which was meant to revitalize the air traffic control field.
+
+[01:49:06] Art Bell:  
+Mm-hmm.
+
+[01:49:07] Caller 18:  
+Unfortunately, on this, I think they're overlooking the fact that there is a lot of waste.
 
 [01:49:11] Art Bell:  
 I don't suppose they hang portraits of Ronald Reagan up in the air traffic control area, do they?

@@ -1238,7 +1238,7 @@ Well, the dark net is like a kind of. Have you ever heard of Tor, George? Like t
 Don't cuss at me.
 
 [01:24:17] Kevin Mitnick:  
-Well, the dark net. Let's just say there is a way to.
+Well, the dark net. Let's just say there is a way to access-
 
 [01:24:19] Art Bell:  
 I'm Art. Yes, I know about Tor.
@@ -2087,7 +2087,7 @@ Yeah. Well, I couldn't tell you. It's called incident response. So when a client
 If they were really good, probably not.
 
 [02:16:54] Caller 9 (Kurt):  
-Yeah. All right.
+Yeah. All right, that's all I wanted to know. Have a nice day.
 
 [02:16:55] Kevin Mitnick:  
 Probably not. I mean, they just could have used a neighbor's wireless access point, for example. It really depends on the sophistication of the people doing it. But then again, people make stupid mistakes. Like apparently, I read in the news today that the CTO of Uber's, you know, their major, their competitor had hacked into Uber from his home, and they were able to trace back the IP address, which I thought was I thought that was like pretty insane for somebody. You know, rule number one, like a Fight Club, well, rule number one of hacking is you never do it from home or work. Yeah,

@@ -1501,7 +1501,13 @@ I think we could mention it. Yes.
 Go ahead.
 
 [01:19:48] Robert Raith:  
-We believe it's a controller device, something that links the alien to the obelisk. It's a small device with three symbols engraved on it, and it has three needles that we believe directly punctures into the arm of the wearer. That and we believe it may be some kind of contact device with the obelisk.
+We believe it's a controller device, something that links the alien to the obelisk. It's a small device with three symbols engraved on it.
+
+[01:20:00] Art Bell:  
+Yes.
+
+[01:20:00] Robert Raith:  
+And it has three needles that we believe directly punctures into the arm of the wearer. That and we believe it may be some kind of contact device with the obelisk.
 
 [01:20:12] Art Bell:  
 Holy smokes, Doctor! When and where did you recover this? This is new information, so this requires a couple of questions.
@@ -1648,7 +1654,13 @@ And couldn't cut it.
 Actually, doctor, there's more to it. Hold on, we're at the break point? Caller, hold on. We'll bring you right back. This is Coast to Coast AM. The caller is asking about the hands and the feet, most specifically.
 
 [01:29:42] Jonathan Reed:  
-Okay, they were again. They were encapsulated in this fabric, this black skin suit fabric. The fingers were in three fingered gloves, so each hand looked like it had a big mitten on it with three fingers. But actually, when you felt the fingers through the material, there were five fingers on each hand.
+Okay, they were again. They were encapsulated in this fabric, this black skin suit fabric. The fingers were in three fingered gloves, so each hand looked like it had a big mitten on it with three fingers.
+
+[01:30:00] Art Bell:  
+Right.
+
+[01:30:00] Jonathan Reed:  
+But actually, when you felt the fingers through the material, there were five fingers on each hand.
 
 [01:30:08] Art Bell:  
 Right. Exactly right. And you, when you tried to cut into this,

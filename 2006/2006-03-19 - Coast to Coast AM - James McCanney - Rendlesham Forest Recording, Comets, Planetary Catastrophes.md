@@ -2338,10 +2338,10 @@ You're welcome.
 Mr. James, what I'd like to ask is, should somebody at some point choose to cool off our planet by simply rotating our orbit just a minute, little bit? How will that affect the moon, and what will that do to our tides?
 
 [02:20:54] James McCanney:  
-Well, moving the planet is going to be a big job, but say that you did it. Your question is, how would it affect our tides? It could change. Of course, there are animals' life that is structured to those cycles in the sea and on land. So anything coupled to the moon would change. But there again, where all of the species seem to be adaptable, whether it would be critical to some, I couldn't tell you that. But as far
+Well, moving the planet is going to be a big job, but say that you did it. Your question is, how would it affect our tides? It could change. Of course, there are animals' life that is structured to those cycles in the sea and on land. So anything coupled to the moon would change. But there again, where all of the species seem to be adaptable, whether it would be critical to some, I couldn't tell you that. But-
 
-[02:21:28] Caller 19:  
-As water levels go, would that nullify everything that we're trying to stop as far as global warming goes?
+[02:21:27] Caller 19:  
+As far- as far as water levels go, would that nullify everything that we're trying to stop as far as global warming goes?
 
 [02:21:35] James McCanney:  
 Well, the tides are separate. They're due to the gravitational influence of the moon and the sun to a lesser degree, but anytime you start changing these things, you don't know of all of the side effects. One of the projects I had in my mega projects list was to take when we have this increased runoff from Antarctica and Greenland, say for example, to take that water and move it to desert areas, and so we'd have to develop ocean liners or maybe big plastic vessels. You would pull behind ocean liners. It turns out that in nineteen, I believe ninety one, Asia sent an entourage of ships into the Great Lakes and took 152 million gallons of Lake Superior lake water over to Asia, and they finally got it stopped.

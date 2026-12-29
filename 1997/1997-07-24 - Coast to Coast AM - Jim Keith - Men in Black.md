@@ -362,13 +362,19 @@ Now, when he was apprehended, the Philippine police or secret service or whateve
 All right, what do we know about what the men in black have actually done? For example, are the vast majority of the cases simple intimidation? And it's really not simple if you're intimidated. Or do we know instances where Men in Black, beyond the Doctor Hopkins story, have killed?
 
 [00:43:43] Jim Keith:  
-I don't know of any instances where a Man in Black killed anyone, but there are a lot of truly sinister stories from the old days that, like I said, involve these sort of witchcraft elements. It seems that half of the people that were involved with Men in Black back in those days were involved in eating children and abducting people and in sacrifice and so forth. I don't know in
+I don't know of any instances where a Man in Black killed anyone, but there are a lot of truly sinister stories from the old days that, like I said, involve these sort of witchcraft elements. It seems that half of the people that were involved with Men in Black back in those days were involved in eating children and abducting people and in sacrifice and so forth. I don't know-
 
-[00:44:09] Art Bell:  
-Doing what with children.
+[00:44:08] Art Bell:  
+In doing what with children?
 
 [00:44:10] Jim Keith:  
-Well, in I hate to even mention it, but did say eating? Eating, yeah.
+Well, in- I hate to even mention it, but-
+
+[00:44:14] Art Bell:  
+Did you say eating?
+
+[00:44:15] Jim Keith:  
+Eating, yeah.
 
 [00:44:16] Art Bell:  
 Eating as in Jeffrey Dahmer eating?
@@ -1349,13 +1355,13 @@ Well, I listen to you religiously every night on my way home from work at 4:00 a
 All right, well here we are.
 
 [01:48:07] Caller 15:  
-In 1984, I was-I guess in third grade, I was eight, and I'm a young one. I-we lived in White Sands, the
+In 1984, I was-I guess in third grade, I was eight, and I'm a young one. We lived in White Sands Missile Range.
 
 [01:48:18] Art Bell:  
-Range,
+Yes. Right.
 
 [01:48:18] Caller 15:  
-Right on the base,
+On the base.
 
 [01:48:19] Art Bell:  
 Right.
@@ -2300,19 +2306,19 @@ Yeah, but I've asked them anyway to try to get me two copies because somebody el
 Where are you from? I hear an accent in you. Where are you from?
 
 [02:43:27] Caller 27:  
-I'm Holland.
+From Holland.
 
 [02:43:28] Art Bell:  
-I'm sorry.
+I'm sorry?
 
 [02:43:29] Caller 27:  
-I'm Holland.
+From Holland.
 
 [02:43:30] Art Bell:  
-Holland.
+Holland!
 
 [02:43:31] Caller 27:  
-Holland. Yes.
+Yes.
 
 [02:43:32] Art Bell:  
 Wonderful. Well, you call me again. Good luck on the book. It's a great read. You will really enjoy it.

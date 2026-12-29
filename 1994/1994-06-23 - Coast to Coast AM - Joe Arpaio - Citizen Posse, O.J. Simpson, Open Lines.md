@@ -567,7 +567,13 @@ Thank you.
 I can't go to sleep at night, and, Sheriff, I voted for you too, and I'm so glad I did. I finally feel like I made a decent vote, and keep up the good work. Do you have any women in your posse?
 
 [00:33:58] Joe Arpaio:  
-Yes. Yes, ma'am. Yes, ma'am. And I- if- can I drop a dime? By the way, you have to go through FBI checks. Those that carry guns, psychological tests, drug tests, and training. So they're not just off the streets, as some critics say.
+Yes.
+
+[00:33:58] Caller 5 (Debbie):  
+And, um-
+
+[00:33:58] Joe Arpaio:  
+Yes, ma'am. Yes, ma'am. And I- if- can I drop a dime? By the way, you have to go through FBI checks. Those that carry guns, psychological tests, drug tests, and training. So they're not just off the streets, as some critics say.
 
 [00:34:11] Caller 5 (Debbie):  
 I've chased after gang members and stuff like that, so I'm not too afraid.
@@ -903,7 +909,13 @@ Yeah. Well, in other words, you're on a network right now, and-
 Well, by the way, I have 20/20 in the car with me. That's network too.
 
 [00:50:10] Art Bell:  
-Oh, they're in there right now. Yes. Well, tell Tom Jarriel I said hello.
+Oh, they're in there right now?
+
+[00:50:11] Joe Arpaio:  
+Yes.
+
+[00:50:12] Art Bell:  
+Well, tell Tom Jarriel I said hello.
 
 [00:50:13] Joe Arpaio:  
 Tom Jarriel just left the car.
@@ -951,10 +963,10 @@ Hello.
 Yes, hello there, sir. Where are you? Where are you, sir? Where are you calling from?
 
 [00:51:43] Caller 12:  
-I'm calling from Portland, Oregon. Portland.
+I'm calling from Portland, Oregon.
 
 [00:51:44] Art Bell:  
-All right.
+Portland. All right.
 
 [00:51:45] Caller 12:  
 I'm a transplant from Scottsdale up here about four years ago, and just happened to catch the show, and I wanted to call and offer a vote of confidence for the sheriff down there, and also relay a couple of things that I hear up here concerning the Phoenix area. It gets lumped into the whole Southwest Los Angeles malaise of a bunch of wackos and people who don't follow the letter of the law, basically, and get away with anything.
@@ -1145,7 +1157,13 @@ Sheriff, we're going to go ahead and leave you with- in the arms of 20/20, and i
 Well, you call me any time; I'll be glad to help you out.
 
 [01:00:51] Art Bell:  
-Sheriff Arpaio. Thank you. Okay, thank you. Take care, Sheriff Arpaio of Maricopa County. What a story that is! And if you have comments on it, we'd be more than happy to hear them.
+Sheriff Arpaio, thank you.
+
+[01:00:53] Joe Arpaio:  
+Okay, thank you.
+
+[01:00:54] Art Bell:  
+Take care. Sheriff Arpaio of Maricopa County. What a story that is! And if you have comments on it, we'd be more than happy to hear them.
 
 [01:02:01] Art Bell:  
 Well, that was quite an interview, wasn't it, with the sheriff? What a guy he is! And if half of our elected officials took their job as seriously as apparently the sheriff does, we would indeed have a lot less crime. Now I wonder how you react to what you heard. Yes, I want to talk about it a little bit.
@@ -2131,7 +2149,16 @@ All right. Appreciate the call.
 Thanks a lot.
 
 [02:03:20] Art Bell:  
-Right. Take care. Albany, Georgia, and on the first-time caller line, you're on the air. Hi. Hi there.
+Right. Take care. Albany, Georgia, and on the first-time caller line, you're on the air.
+
+[02:03:27] Caller 30 (John):  
+Hi.
+
+[02:03:27] Art Bell:  
+Hi there.
+
+[02:03:28] Caller 30 (John):  
+Um.
 
 [02:03:28] Art Bell:  
 Turn your radio off.
@@ -2369,10 +2396,10 @@ Hi. O.J.'s fax there, boy. I'm not sure about this particular case, but in a lot
 All right.
 
 [02:15:05] Caller 33 (Nathan):  
-We have a situation where I believe almost up to a quarter of children are born into poverty, or what-
+We have a situation where I believe almost up to a quarter of children are born into poverty, or what- you know.
 
 [02:15:12] Art Bell:  
-You know. That's what they say. Yes.
+That's what they say. Yes.
 
 [02:15:13] Caller 33 (Nathan):  
 Yeah. What do you think can be done about this? I mean, I'm open. I've generally called myself a liberal, but I'm coming to consider myself more of a populist.

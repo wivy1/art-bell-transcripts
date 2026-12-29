@@ -1349,7 +1349,13 @@ Oh boy! Oh boy! All right. On that note, I will leave you and say thank you.
 Check out Callahan's cartoons, Art.
 
 [01:44:17] Art Bell:  
-All right. Thank you. Yeah. Take care. Oh, that was interesting. A little verse for chupacabras. Wildcard line, you're on the air. Hello.
+All right.
+
+[01:44:18] Caller 4 (John):  
+Thank you.
+
+[01:44:18] Art Bell:  
+Yeah. Take care. Oh, that was interesting. A little verse for chupacabras. Wildcard line, you're on the air. Hello.
 
 [01:44:30] Caller 5 (Jeff):  
 Hi, Art. How you doing? This is Jeff in San Bernardino.
@@ -1592,7 +1598,13 @@ Okay,
 All right. I'll watch for it. Take care. That's the best you can do. Is you know that way you eliminate a lot of spam. Great opportunity. You go by all those. Say great opportunity. Make one million dollars while you sleep on the internet. Those you go by. I go by all the virus warnings. Oh, I'm tired of virus warnings. How about you? Pass this on to a million of your friends. So all you can do with that much email is, as I just put it, a triage and look for what appears to be important. It's the only way. Wildcard line, you're on. Whoops, would have been on the air. First-time caller line, you're on the air. Hi. Hello. Going once. Going twice.
 
 [01:58:17] Caller 9:  
-Yes, hello. Yes, I'm a psychiatrist, and
+Yes, hello. Yes.
+
+[01:58:18] Art Bell:  
+Ah.
+
+[01:58:18] Caller 9:  
+I'm a psychiatrist, and
 
 [01:58:19] Art Bell:  
 Are you?
@@ -2276,19 +2288,19 @@ No, not really. Under the right weather conditions, that you know, it's very saf
 And under the wrong weather conditions?
 
 [02:31:20] Caller 17 (Dave):  
-Well, that depends what you let yourself get into. You know, it's like anything else. It can be very safe, or you can die.
+Well, that depends what you let yourself get into. You know, it's like anything else. It can be very safe, or you can, uh-
 
-[02:31:29] Art Bell:  
-Well,
+[02:31:28] Art Bell:  
+Die.
 
-[02:31:30] Caller 17 (Dave):  
-Yeah, I wouldn't say that. Well, I would.
+[02:31:29] Caller 17 (Dave):  
+Well, yeah, I, I wouldn't say that.
 
-[02:31:32] Art Bell:  
-Well, yeah,
+[02:31:31] Art Bell:  
+Well, I would.
 
-[02:31:33] Caller 17 (Dave):  
-Yeah, you can. There are times when you can fly, and it can be very dangerous. But you either take that chance, or you just don't fly in those conditions.
+[02:31:32] Caller 17 (Dave):  
+Well, yeah. Yeah, you can. There are times when you can fly, and it can be very dangerous. But you either take that chance, or you just don't fly in those conditions.
 
 [02:31:42] Art Bell:  
 Yep, gotcha. All right, sir. Thank you very much. I've always wanted to gliding sounds so close to flying, and when I say flying, I'm talking wings. I think one of the great genetic benefits to mankind could possibly be the addition of wings. Now you know, with genetics, they can do all kinds of things. They can grow another arm for you. They can cause your body to grow another leg, or another heart, or another kidney. They do all that stuff, and they could also take a big bird's genome, no doubt, and mix it up with a human and give a human wings. Now you're talking, boy. Now you're talking. Would you like to have wings or what? Yeah, you've got to work at flapping them. I mean, being a bird isn't that easy, but occasionally you get the updraft, like gliding, and you can just sort of sit there with your wings out and hover in the breeze, aerodynamically. You know, getting enough lift, like Jonathan Livingston Seagull, right? Get enough lift to just sort of soar and observe the world. Wouldn't you like to do that? Genetics can make it happen, folks. Wings. Wildcard line. You're on the air.

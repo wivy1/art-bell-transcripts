@@ -324,7 +324,19 @@ I once had a cat. This is going to sound stupid to a lot of people. I don't care
 And so, Dr. Snow, I'm going to ask you, in essence, the same question with regard to your grandmother. Sir, how do you know what part of this was so real and so certain, or what even anecdotal proof is there that your grandmother was not a figment of your imagination?
 
 [00:32:33] Chet Snow:  
-Well, a couple of things. Of course, how can you have hard physical evidence of something that isn't a physical phenomenon? That's obvious and clear. But two things stand out to me. One was that there was a consistency about these contacts, these sightings, these appearances. These times, I guess you could say, we had together. They went on for several months, and it was a fairly regular thing. So it wasn't like a flash of light, and suddenly, "Oh my gosh, that's my grandmother." I'm thinking of her. I actually did have somewhat of an experience like that when my own mother passed away many years before. Actually, I lost my parents when I was only my 20s, and that was I don't know except that I felt very clearly, closely. It was her. With my grandmother, this went on for some time. The information that she kept giving me included things that I couldn't possibly know about.
+Well, a couple of things. Of course, how can you have hard physical evidence of something that isn't a physical
+
+[00:32:39] Art Bell:  
+Thing.
+
+[00:32:39] Chet Snow:  
+phenomenon?
+
+[00:32:40] Art Bell:  
+Right, right.
+
+[00:32:40] Chet Snow:  
+That's obvious and clear. But two things stand out to me. One was that there was a consistency about these contacts, these sightings, these appearances. These times, I guess you could say, we had together. They went on for several months, and it was a fairly regular thing. So it wasn't like a flash of light, and suddenly, "Oh my gosh, that's my grandmother." I'm thinking of her. I actually did have somewhat of an experience like that when my own mother passed away many years before. Actually, I lost my parents when I was only my 20s, and that was I don't know except that I felt very clearly, closely. It was her. With my grandmother, this went on for some time. The information that she kept giving me included things that I couldn't possibly know about.
 
 [00:33:28] Art Bell:  
 For example,
@@ -455,7 +467,19 @@ Yes, I've heard that. I haven't been in touch with him since we've been back. We
 I'd love to hear about that. And it really does fit right in. And look, I'm just a talk show host. I'm not a researcher, but I deal with the news on a daily basis, every single day. I'm deep into it, and there is a kind of a quickening going on, Doctor. Socially, economically, politically, every arena you can think of, things are quickening faster and faster and faster. Events are occurring at a faster pace. It is definitely as though we are headed toward an event of some sort.
 
 [00:41:13] Chet Snow:  
-We're going into a whole series of events or sequence of events. Edgar Cayce and all the great prophets like to talk about sequence of events. And what Gordon-Michael Scallion is talking about is very much what I saw in Mass Dreams of the Future. We called it the lighting of the ring of fire. That was the term I used in my future vision, and it does have to do with these volcanoes. And there are a lot more going off under the water than are above the water, and we're just getting more information on that. There's been a new island sighted off of the Tonga area in Southwest Pacific.
+We're going into a whole series of events or sequence of events.
+
+[00:41:18] Art Bell:  
+Yes.
+
+[00:41:18] Chet Snow:  
+Edgar Cayce and all the great prophets like to talk about sequence of events.
+
+[00:41:22] Art Bell:  
+Yes.
+
+[00:41:22] Chet Snow:  
+And what Gordon-Michael Scallion is talking about is very much what I saw in Mass Dreams of the Future. We called it the lighting of the ring of fire. That was the term I used in my future vision, and it does have to do with these volcanoes. And there are a lot more going off under the water than are above the water, and we're just getting more information on that. There's been a new island sighted off of the Tonga area in Southwest Pacific.
 
 [00:41:48] Art Bell:  
 That's right. I heard about that. And

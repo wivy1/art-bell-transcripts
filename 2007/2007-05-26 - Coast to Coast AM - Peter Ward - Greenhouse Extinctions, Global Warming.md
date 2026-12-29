@@ -422,7 +422,13 @@ The 92-year-old physicist.
 No, I have not.
 
 [00:33:52] Caller 10:  
-Okay, well, I hope you do. He's, you know, time's getting on for him. Hey, you said something for the whole audience. I came up with if you Google my name, there's apparition photos of Jesus Christ up there on the internet.
+Okay, well, I hope you do. He's, you know, time's getting on for him.
+
+[00:33:56] Art Bell:  
+Mm-hmm.
+
+[00:33:57] Caller 10:  
+Hey, you said something for the whole audience. I came up with if you Google my name, there's apparition photos of Jesus Christ up there on the internet.
 
 [00:34:07] Art Bell:  
 All right. Well, I'm sure based on that, somebody will do exactly that and Google your name. First-time caller line, you're on the air.

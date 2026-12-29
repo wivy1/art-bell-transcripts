@@ -964,7 +964,13 @@ Pat in Houston. Hi, Pat.
 Are you having a happy Halloween?
 
 [00:53:48] Art Bell:  
-Well, my Halloween. That's right. I prefer exactly what we're doing right now, Pat. What's up?
+Well, my-
+
+[00:53:50] Caller 8 (Pat):  
+It's a ghostly Halloween.
+
+[00:53:51] Art Bell:  
+That's right. I prefer exactly what we're doing right now, Pat. What's up?
 
 [00:53:56] Caller 8 (Pat):  
 Well, this is a story that happened to me several years ago, we had some very good friends, and our husbands decided to go hunting one weekend. My friends had just been able to buy a brand new house in a very plush, exclusive part of Houston, and it was a very expensive house. And we were very young, and so I wanted to go spend the night and see how her house was.

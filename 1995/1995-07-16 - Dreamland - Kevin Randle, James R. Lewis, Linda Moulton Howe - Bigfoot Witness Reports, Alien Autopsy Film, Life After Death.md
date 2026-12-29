@@ -1138,7 +1138,19 @@ Oh my God, that's a really fascinating story. I had no idea, and I did. I sat in
 A lot of people had nightmares after that.
 
 [01:22:21] Art Bell:  
-I'll bet they did. Oh, that's really interesting. East of the Rockies, you're on the air with Doctor James R. Lewis. Hi. Hello. Hi. Where are you, sir?
+I'll bet they did. Oh, that's really interesting. East of the Rockies, you're on the air with Doctor James R. Lewis. Hi.
+
+[01:22:28] Caller 4:  
+Hello.
+
+[01:22:29] Art Bell:  
+Hi.
+
+[01:22:29] Caller 4:  
+Hello.
+
+[01:22:29] Art Bell:  
+Where are you, sir?
 
 [01:22:30] Caller 4:  
 I'm calling from St. Louis.

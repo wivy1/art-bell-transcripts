@@ -294,7 +294,13 @@ That's correct.
 Okay.
 
 [00:30:16] David Pares:  
-All right. Well, a typical flight that he would do is about 210 miles from West Palm Beach down to Andros, and when he left at three o'clock in the afternoon, with all the alterations in his flight path, ended up going about 250 miles. However, the typical flight would take 75 minutes, and his flight on that day, 4 December 1970, took 47 minutes, so there was a 28-minute delta time difference.
+All right. Well, a typical flight that he would do is about 210 miles from West Palm Beach down to Andros, and when he left at three o'clock in the afternoon, with all the alterations in his flight path, ended up going about 250 miles. However, the typical flight would take 75 minutes, and his flight on that day, 4 December 1970, took 47 minutes.
+
+[00:30:46] Art Bell:  
+Wow.
+
+[00:30:46] David Pares:  
+So there was a 28-minute delta time difference.
 
 [00:30:48] Art Bell:  
 Right,
@@ -1317,7 +1323,13 @@ Yeah, that was the impetus behind everything of the detective story of correlati
 Right?
 
 [02:07:55] David Pares:  
-Bidirectional flow of energy from ground to space, space to ground, right? All of this was involved in that, and then the subsequent discovery of reading some other papers of the tripoled field structure within the clouds and antimatter gave all the various pieces of the puzzle to put together, at least from my perspective, that paralleled Alcubierre's theoretical projections of what space warp would be, what it would look like, and the manifestation of how it would occur. And that's been the whole big bugaboo about all of this: is all these other teams trying to figure out how do you artificially engage in warp space? It was non-sustainable from a thunderstorm, but given that concept of the internal structures, that's where it led me to develop this these fractal arrays, or initially these antennas that simulated what happened inside the thunderstorms, and I would also add that a banner day of when we had our first success of actually sensing the warping of space, October 15th at 6:15 p.m. I remember that date specifically because that was the date my brother called me, and we had a long conversation. He goes, "You did what?" And he was four years older than me, and he was always the guy punching me in the arm. You know what I mean?
+Bidirectional flow of energy from ground to space, space to ground, right? All of this was involved in that, and then the subsequent discovery of reading some other papers of the tripoled field structure within the clouds and antimatter gave all the various pieces of the puzzle to put together, at least from my perspective, that paralleled Alcubierre's theoretical projections of what space warp would be, what it would look like, and the manifestation of how it would occur. And that's been the whole big bugaboo about all of this: is all these other teams trying to figure out how do you artificially engage in warp space?
+
+[02:08:45] Art Bell:  
+Right.
+
+[02:08:45] David Pares:  
+It was non-sustainable from a thunderstorm, but given that concept of the internal structures, that's where it led me to develop this these fractal arrays, or initially these antennas that simulated what happened inside the thunderstorms, and I would also add that a banner day of when we had our first success of actually sensing the warping of space, October 15th at 6:15 p.m. I remember that date specifically because that was the date my brother called me, and we had a long conversation. He goes, "You did what?" And he was four years older than me, and he was always the guy punching me in the arm. You know what I mean?
 
 [02:09:29] Art Bell:  
 Yeah, sure.
@@ -1491,7 +1503,13 @@ Yes, it is, and we have run time experiments with our mechanical stopwatches bec
 I would think yes.
 
 [02:21:11] David Pares:  
-Yeah, and so we have taken actual mechanical stopwatches and have a control. We have multiple stopwatches and we go into the Faraday cage and position the watch in all different locations. Have the control watch outside. We take photos of it, digital photos, and then we make comparisons afterwards. And there's there's no differentiating, no differential of time. Now, Alcubierre also predicted that within the warp bubble itself, an observer from the ground, their ground clock would be would match identically to the clock within the craft itself. So there is no time distortion with this thing. Now you may find a time differential in the actual line of the compression field itself, where the fabric of space has been warped. You may find a time differential there, but it has no effect onto the overall bubble itself because it then expands out and everything goes back to normal there. So we have analyzed that and we don't see any of the discrepancies. And also, Gernon's flight, there wasn't any time discrepancy between the clock towers and his aircraft clock.
+Yeah, and so we have taken actual mechanical stopwatches and have a control. We have multiple stopwatches and we go into the Faraday cage and position the watch in all different locations. Have the control watch outside. We take photos of it, digital photos, and then we make comparisons afterwards. And there's there's no differentiating-
+
+[02:21:35] Art Bell:  
+Really?
+
+[02:21:35] David Pares:  
+No differential of time. Now, Alcubierre also predicted that within the warp bubble itself, an observer from the ground, their ground clock would be would match identically to the clock within the craft itself. So there is no time distortion with this thing. Now you may find a time differential in the actual line of the compression field itself, where the fabric of space has been warped. You may find a time differential there, but it has no effect onto the overall bubble itself because it then expands out and everything goes back to normal there. So we have analyzed that and we don't see any of the discrepancies. And also, Gernon's flight, there wasn't any time discrepancy between the clock towers and his aircraft clock.
 
 [02:22:30] Art Bell:  
 Gotcha. All right. So if they're small or not able to measure it at this point.

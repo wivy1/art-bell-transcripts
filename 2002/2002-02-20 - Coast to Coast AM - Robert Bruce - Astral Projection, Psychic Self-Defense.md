@@ -1502,7 +1502,7 @@ Well, that's a pretty interesting question. All right, Robert.
 Yes, my research has shown that the pregnant women are more likely to start to come under psychic attack, entity attack, primarily because entities try and attach to the unborn child. Yeah, it's horrific. And with new babies around, they also try for the new baby, and that they use a process conditioning. Usually, takes several weeks to attach to them. But the mother is very vulnerable at that time, and especially if she's suffering from depression, she could come under. She'd have be more likely to come under a psychic attack or influence. And in a case like that, where you have obviously a very strong one, it's possible that something took control of her, and basically did it, against their will. Yeah.
 
 [02:21:48] Caller 12 (Brandy):  
-They said one of the, I guess her mother-in-law testified that she walked around in circles and scratched her head until clumps of hair came out. Is that something?
+They said one of the, I guess her mother-in-law testified that she walked around in circles and scratched her head until clumps of hair came out. Is that something that-
 
 [02:21:59] Robert Bruce:  
 Yes, that is consistent with something, like with an attack.
@@ -1706,7 +1706,7 @@ Excuse me?
 It sounds like you're in downtown Sydney in the middle of the day.
 
 [02:42:13] Caller 16:  
-Yeah, doesn't it?
+Yeah, it does, doesn't it?
 
 [02:42:14] Art Bell:  
 Go ahead.

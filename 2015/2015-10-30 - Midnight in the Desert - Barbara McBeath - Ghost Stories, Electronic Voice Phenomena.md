@@ -461,7 +461,13 @@ Those were great.
 Those were pretty good stories, huh?
 
 [00:36:02] Barbara McBeath:  
-Yes, and the police officer, they when they see something, I mean, they're trained to be very, you know, I mean, they're on detail, you know. That's great. I wonder if he ever found the killer.
+Yes, and the police officer, they when they see something, I mean, they're trained to be very, you know, I mean, they're on detail, you know. That's great.
+
+[00:36:17] Art Bell:  
+Yeah.
+
+[00:36:17] Barbara McBeath:  
+I wonder if he ever found the killer.
 
 [00:36:20] Art Bell:  
 I - that would have been a good, very, very good question. I guess it could still be a cold case today. All right, let's move on. Number four.
@@ -2321,7 +2327,13 @@ You're going to have to go back and listen to it. It was like right around the b
 All right. Well, I can listen. I can go into my. You know, I'm a time traveler. Believe me, so I will go and I will listen. I promise.
 
 [02:21:00] Caller 14 (Millie):  
-All right. We thought you were haunted. Okay. Now, back in California, we lived in a haunted apartment. A man had killed his girlfriend in there, and we knew it was haunted. You know, weird things happened in it, and we had these two friends that had been together forever. We took them over to our ex-brother-in-law's house for a barbecue. Well, she kind of got a hankering towards him, and you know, we didn't say anything to the man. His name is Ron, and he was over drinking one day with us, and we had this table that my husband made by hand. It was a very strong table. You could jump up and down on it, and it wouldn't move. And he was talking about his girlfriend, and we kind of lied about it. And every time we would lie, one of the legs started bending out.
+All right. We thought you were haunted. Okay. Now, back in California, we lived in a haunted apartment. A man had killed his girlfriend in there, and we knew it was haunted. You know, weird things happened in it, and we had these two friends that had been together forever. We took them over to our ex-brother-in-law's house for a barbecue. Well, she kind of got a hankering towards him, and you know, we didn't say anything to the man. His name is Ron, and he was over drinking one day with us, and we had this table that my husband made by hand. It was a very strong table. You could jump up and down on it, and it wouldn't move.
+
+[02:21:40] Art Bell:  
+Right.
+
+[02:21:41] Caller 14 (Millie):  
+And he was talking about his girlfriend, and we kind of lied about it. And every time we would lie, one of the legs started bending out.
 
 [02:21:50] Art Bell:  
 Oh my!

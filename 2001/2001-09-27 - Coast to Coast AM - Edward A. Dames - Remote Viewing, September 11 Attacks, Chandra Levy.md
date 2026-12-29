@@ -878,7 +878,7 @@ Yes, I know, Ed. Is there anything you can do to prevent the attack as a remote 
 No, we are in the information collection business. It's our job and our job to get the information correct. It is now our responsibility to make sure that we watch the homeland for any major terrorist attacks that are in the planning and shine a spotlight.
 
 [01:06:01] Art Bell:  
-Okay, so then the best way for you to prevent it is simply the dissemination of information.
+Okay, so then the best way for you to prevent it is simply the dissemination of information, correct?
 
 [01:06:06] Edward A. Dames:  
 As far as I'm concerned, correct and openly, absolutely openly, no secrets, right out there, right in front, lay it out on the table for everybody to see, including the attack team and the FBI.

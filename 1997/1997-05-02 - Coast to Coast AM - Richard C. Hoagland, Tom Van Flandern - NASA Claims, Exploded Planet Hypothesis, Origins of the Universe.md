@@ -315,10 +315,10 @@ Well, you can break in here at any moment. You know, I don't want to monopolize.
 I was just going to amplify what you were saying before we to pick up on Europa. That there is a, it's been an evolving situation, as Richard says, and there is a strong tendency now through several years of tight budgets and highly strong competition for grants and funds of the NSF. But there's a strong tendency to stay with the standard paradigms. The challenging models can no longer successfully compete for funds because they can't get enough glowing reviews for something that's challenging to the mainstream to compete with the vastly oversubscribed mainstream research proposals. And when you put in a proposal to NASA, if you get one bad review, somebody trashes it. I had a proposal years ago where somebody said, "Given who wrote this, I'm not even going to waste my time reading it." Really? And there's no opportunity for at all, unlike say with a journal where there's peer review. At least the author can respond, but not with proposals.
 
 [00:31:18] Art Bell:  
-In other words, they just say it doesn't make the cut. And it doesn't
+In other words, they just say it doesn't make the cut, and-
 
 [00:31:21] Tom Van Flandern:  
-Make the cut, so that means the basic doesn't cut anymore. And you get all this inertia buildup. The astronomers who propose an idea like Whipple, and I don't want to slight Whipple here. He's an excellent astronomer, and he is very open-minded. But many of his followers, and the dirty snowball proponents, attach his name to this, and they consider challenging his model as almost a slight to the man himself, which isn't really reasonable. He's a great astronomer, and his legacy will be what it is, no matter what.
+It doesn't make the cut, so that means the basic doesn't cut anymore. And you get all this inertia buildup. The astronomers who propose an idea like Whipple, and I don't want to slight Whipple here. He's an excellent astronomer, and he is very open-minded. But many of his followers, and the dirty snowball proponents, attach his name to this, and they consider challenging his model as almost a slight to the man himself, which isn't really reasonable. He's a great astronomer, and his legacy will be what it is, no matter what.
 
 [00:31:54] Art Bell:  
 All right, let's try and bring this home to the people a little bit, because a lot of people are going to sit out there and they say, who cares whether it's a solid snowball or a bunch of orbiting pieces? Why should we care? What is it or even in the larger picture, science at all? What what? Why should the American people care?
@@ -404,7 +404,13 @@ First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here ag
 Last night it was Don Savage and Ray Villard from NASA. This night it is Dr. Tom Van Flandern, who is an astronomer, PhD from Yale in 1969, and Richard C. Hoagland. Back in a moment. All right, now back to Richard C. Hoagland and Dr. Tom Van Flandern. Doctor, I have a question for you. It comes from, I believe it's Joan. "Art, please ask the good doctor if light is redshifted when passing near great masses like galaxies. If this is true, could the tremendous redshifts that have been reported to be at least partly due to the mass redshifting the light light, rather than the speed of the object emitting the light, or the expansion rate of the universe, and if true, would not the Hubble constant be much lower than reported?"
 
 [00:39:12] Tom Van Flandern:  
-Okay. Well, it touches on something that I think you asked your guests last night too. That's another area where NASA sort of has started to promote and grant funding for one theory, the Big Bang, the origin of the universe. When in fact there are about six competing theories that should be on the scientific table for testing.
+Okay. Well, it touches on something that I think you asked your guests last night too. That's another area where NASA sort of has started to promote and grant funding for one theory, the Big Bang,
+
+[00:39:29] Art Bell:  
+Right.
+
+[00:39:29] Tom Van Flandern:  
+the origin of the universe. When in fact there are about six competing theories that should be on the scientific table for testing.
 
 [00:39:38] Art Bell:  
 What is your favorite?
@@ -1375,7 +1381,13 @@ No, I think. The short answer to that one is no. That that was it was great scie
 Yes, but it points to the high probability in his mind when he wrote that science fiction of life of Europa being the one place where life is most likely other than Earth to exist,
 
 [01:51:09] Richard C. Hoagland:  
-Well, no, wait, wait, is that fair? Arthur and I have known each other a long time, and obviously, I know the background of 2010. Arthur admits that he developed 2010 as the successor to 2001, correct? Based on my idea, life in the oceans of Europa.
+Well, no, wait, wait, is that fair? Arthur and I have known each other a long time, and obviously, I know the background of 2010. Arthur admits that he developed 2010 as the successor to 2001.
+
+[01:51:21] Art Bell:  
+Correct.
+
+[01:51:22] Richard C. Hoagland:  
+Based on my idea, life in the oceans of Europa.
 
 [01:51:25] Art Bell:  
 Yes.

@@ -497,10 +497,7 @@ No, if that isn't the ultimate war, I don't-
 And then I think that segued well into the snow in Israel.
 
 [00:35:21] Caller 6:  
-That's kind of sick, you know. Yeah, I got that right away.
-
-[00:35:25] Caller 6:  
-I think they're kind of sick. I, it's just, I hope they already had their kids. But then, if they did, how are they going to explain that?
+That's kind of sick, you know. Yeah, I got that right away. I think they're kind of sick. I, it's just, I hope they already had their kids. But then, if they did, how are they going to explain that?
 
 [00:35:33] Art Bell:  
 Oh my God!

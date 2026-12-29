@@ -1110,6 +1110,9 @@ I'm sorry, Mike. I'm not going to be able to hold the call. I appreciate the eff
 [02:01:08] Art Bell:  
 Let's go to the phones real quick. And hello, you're on the air with Doctor Jacobs.
 
+[02:01:15] Art Bell:  
+Hello.
+
 [02:01:15] Caller 10 (John):  
 Hello.
 

@@ -276,7 +276,19 @@ Yes, I know.
 They, you know, decided to do it six weeks prior, and they had another playmate that was supposed to do it, and at the last minute she canceled out, and Danelle had asked me to do it. Oh no, I had called to tell her because I wanted to do the Survivor show, and she's like, "I can't believe you want to go and eat bugs, and you don't want to do the Eco-Challenge with us." And I said, well, she said, "Listen, you know, we're going to go to New York. We're pulling a 24-hour training. Come to New York, train with us. If you like it, you know, then you can tell me if you want to commit to the race."
 
 [00:18:05] Art Bell:  
-Everybody thinks Survivor is so bad. Survivor is it's a walk in the park compared to Eco-Challenge.
+Everybody thinks Survivor is so bad. Survivor is-
+
+[00:18:07] Jennifer LaVoie:  
+Oh, please, it's a cakewalk.
+
+[00:18:09] Art Bell:  
+It's a walk in the park-
+
+[00:18:10] Jennifer LaVoie:  
+It is.
+
+[00:18:10] Art Bell:  
+Compared to Eco-Challenge.
 
 [00:18:12] Jennifer LaVoie:  
 It is. So I went to New York and I, you know, I committed right, you know, right then and there. I knew this is something that I wanted to do, and so I had a whopping three weeks to train for that.
@@ -1331,7 +1343,7 @@ Oh no, outside of Russia, okay? There was another one besides this one that's be
 You mean there's one occurring now?
 
 [01:37:11] Carla Wills-Brandon:  
-Yes, right now there is research being done in Russia by this acquaintance of mine. He's very excited about it. But also there was another study that was done, a repeat of this first study, and that's the I have the first one and the second one, not in great detail, but I do have.
+Yes, right now there is research being done in Russia by this acquaintance of mine. He's very excited about it. But also there was another study that was done, a repeat of this first study, and that's the I have the first one and the second one, not in great detail, but I do have them somewhere.
 
 [01:37:32] Art Bell:  
 Do you recall offhand whether the second one confirmed the first one or?

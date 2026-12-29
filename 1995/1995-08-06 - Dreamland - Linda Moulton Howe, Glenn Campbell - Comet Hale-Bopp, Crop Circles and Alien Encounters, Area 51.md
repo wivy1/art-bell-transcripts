@@ -341,7 +341,13 @@ Indeed, they are, but whether this is one big project, say another stealth aircr
 Yeah, but whatever it is, it's got to be at least a generation past the F-117. Wouldn't isn't that logical?
 
 [00:31:57] Glenn Campbell:  
-It is logical, but a generation, for example, in aviation terms, might not be too exciting to you and I. In other words, at Area 51, it is proper. The actual base, the actual area that we know is Area 51, is probably restricted to conventional weapons development. If we're going to talk about flying saucers, we're probably talking somewhere behind Area 51, either in the restricted zone.
+It is logical, but a generation, for example, in aviation terms, might not be too exciting to you and I. In other words, at Area 51, it is proper. The actual base, the actual area that we know is Area 51, is probably restricted to conventional weapons development. If we're going to talk about flying saucers, we're probably talking somewhere behind Area 51,
+
+[00:32:25] Art Bell:  
+Yes. All right.
+
+[00:32:26] Glenn Campbell:  
+Either in the restricted zone.
 
 [00:32:27] Art Bell:  
 All right, Bob Lazar, the physicist you talked about, specified there was an area south of Area 51 called I think it was S-4, wasn't it?

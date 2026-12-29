@@ -2842,7 +2842,7 @@ You know, I just want to say great programming this summer.
 Oh, thank you.
 
 [02:18:08] Caller 35:  
-Absolutely fantastic. What a way to end of the summer last night too with the doctor. But I'm calling more about Peter Davenport that you had on a couple weeks ago. I'm originally from Kingston, Ontario. I live in Toronto now, but he was talking about an event that happened in August 1995.
+Been absolutely fantastic. What a way to end of the summer last night too with the doctor. But I'm calling more about Peter Davenport that you had on a couple weeks ago. I'm originally from Kingston, Ontario. I live in Toronto now, but he was talking about an event that happened in August 1995.
 
 [02:18:28] Art Bell:  
 Yes.
@@ -2878,7 +2878,7 @@ And it was, and we just we stood there, and it was you know glowing green, shimm
 It was like sort of an extraterrestrial chemtrail.
 
 [02:22:02] Caller 35:  
-Yes, and I was emailing, I was texting with Johnny. I said, "Do you think?" Because my jaw hit the floor. I was listening to you interview Peter the next day on the podcast, and I my jaw hit the floor when he started talking about this because we saw it, and we've often talked about it, and you know, I wonder it was in the newspaper too, and they were saying it was debris left by the meteor.
+Yes, and I was email- I was texting with Johnny last week. I said, "Do you think?" Because my jaw hit the floor. I was listening to you interview Peter the next day on the podcast, and I my jaw hit the floor when he started talking about this because we saw it, and we've often talked about it, and you know, I wonder it was in the newspaper too, and they were saying it was debris left by the meteor.
 
 [02:22:32] Art Bell:  
 Yeah.

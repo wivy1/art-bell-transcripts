@@ -633,7 +633,7 @@ You know, there's actually two parts to the thing to keep in mind. First of all,
 Well, I'm sure that's true. Does that mean that the naturals are the ones who get to be the professionals ultimately, if they strive to do so, or does it mean that somebody who is not particularly intuitive to begin with can eventually get to the same level if they work hard enough, if they devote themselves to it?
 
 [01:00:10] Paul H. Smith:  
-I've actually found that the so-called naturals, or at least people who consider themselves to be naturals, oftentimes have a harder time. It's because they have preconceived notions about how to go about it, and they have a hard time getting rid of those preconceived notions. A person who doesn't consider themselves psychic or has had no experience in the past oftentimes has nothing to unlearn, and therefore they oftentimes do better.
+I've actually found that people who- the so-called natural ones, or at least people who consider themselves to be naturals, oftentimes have a harder time. It's because they have preconceived notions about how to go about it, and they have a hard time getting rid of those preconceived notions. A person who doesn't consider themselves psychic or has had no experience in the past oftentimes has nothing to unlearn, and therefore they oftentimes do better.
 
 [01:00:35] Art Bell:  
 So, if the military program was still going on today, and the two of you had to choose new recruits, from which field would you choose?

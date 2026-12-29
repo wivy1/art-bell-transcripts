@@ -735,7 +735,13 @@ No, James, you can't move on. You make the statement that we were on the moon at
 Because I got video from NASA that proves that their shadow is not even their own length.
 
 [01:01:52] Richard C. Hoagland:  
-But that's because you're trying to interpret the photographs without a full data set.
+But that's because-
+
+[01:01:52] James Collier:  
+High noon.
+
+[01:01:53] Richard C. Hoagland:  
+That's because you're trying to interpret the photographs without a full data set.
 
 [01:01:57] James Collier:  
 Oh come on, let me move on a little farther.
@@ -2642,16 +2648,25 @@ No, I'm not. You're
 Physics.
 
 [02:51:25] James Collier:  
-No, my physics is absolutely correct, and you're wrong. That thing was a hunk of junk, unbalanced, and I haven't even given you the killer yet, Richard. I'm about to give you the killer. That let's say none of this really mattered, and I think the public has heard enough here to know damn well that they didn't go to the moon, and I haven't even given you the killer. One of the things I want to tell you before I give it to you is that I have Frank Hughes on tape, NASA official, the guy who trained the astronauts, and I say to him, "How did they get out of the LM if the door opened in and there was no room?" And I said, "What was the procedure? What is the you know you told them when to piss? How did you how? What was the procedure to get out?" And he said, "We left it up to them to figure it out for themselves." Okay, now the killer here, Richard, because I've nailed the NASA officials on this is the rover. First of all, the LEM itself never flew on Earth. They all they ever did was go into a simulator and pretend that you know what any kid can do in high school. And then they went there and they made this thing flow horizontal to the moon surface. And there is no dynamics at all that'll make this hunk of junk go horizontal. You are wrong,
+No, my physics is absolutely correct, and you're wrong. That thing was a hunk of junk, unbalanced, and I haven't even given you the killer yet, Richard. I'm about to give you the killer. That let's say none of this really mattered, and I think the public has heard enough here to know damn well that they didn't go to the moon, and I haven't even given you the killer. One of the things I want to tell you before I give it to you is that I have Frank Hughes on tape, NASA official, the guy who trained the astronauts, and I say to him, "How did they get out of the LM if the door opened in and there was no room?" And I said, "What was the procedure? What is the you know you told them when to piss? How did you how? What was the procedure to get out?" And he said, "We left it up to them to figure it out for themselves." Okay, now the killer here, Richard, because I've nailed the NASA officials on this is the rover. First of all, the LEM itself never flew on Earth. They all they ever did was go into a simulator and pretend that you know what any kid can do in high school. And then they went there and they made this thing flow horizontal to the moon surface. And there is no dynamics at all that'll make this hunk of junk go horizontal. I don't care what you say.
 
-[02:52:48] Richard C. Hoagland:  
-James. You are absolutely wrong. All right, we'll take that in one second. Let me give you the rover, and then we'll go back and I would like
+[02:52:47] Richard C. Hoagland:  
+You are wrong, James. You are absolutely wrong.
 
-[02:52:53] James Collier:  
-No, no.
+[02:52:49] James Collier:  
+All right, well, we'll debate that in one second.
 
-[02:52:54] Art Bell:  
-Let Richard say something, and then go to the rover.
+[02:52:50] Richard C. Hoagland:  
+And I would like-
+
+[02:52:51] James Collier:  
+Let me give you the rover, and then we'll go back and debate-
+
+[02:52:53] Richard C. Hoagland:  
+I would like-
+
+[02:52:53] Art Bell:  
+No, no. Let Richard say something, and then go to the rover.
 
 [02:52:56] James Collier:  
 Go ahead, go ahead.
@@ -2684,7 +2699,13 @@ You're I'll hold that assertion all the way to the United States Congress. And i
 Well, you keep making assertions as if it's proof, and it's not proof; it's an assertion.
 
 [02:54:57] James Collier:  
-I know, but that assertion, I'll stand on. I'll stick my knife in the cards. I'll put them on the table, Richard. And if you find me any documented proof anywhere that showed where NASA's could show how that ship moved sideways, and I got enough film showing it moving sideways, right?
+I know, but that assertion-
+
+[02:54:58] Richard C. Hoagland:  
+Based on your opinion.
+
+[02:54:59] James Collier:  
+That assertion I'll stand on. I'll stick my knife in the cards. I'll put them on the table, Richard. And if you find me any documented proof anywhere that showed where NASA's could show how that ship moved sideways, and I got enough film showing it moving sideways, right?
 
 [02:55:16] Art Bell:  
 Okay, fair enough. You've got the film, Richard. How could they have kept that thing stable in a horizontal movement?

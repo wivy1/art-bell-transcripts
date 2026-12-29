@@ -1781,13 +1781,13 @@ Yeah.
 Okay.
 
 [02:29:31] Art Bell:  
-I'm not a staunch Republican. As a matter of fact, if you want to know the truth, I consider there to be so little difference at the presidential level between Republicans and Democrats that that's as far as I'm willing to go. I'm a staunch economic conservative. I'm a social mixture. Right. Okay.
+I'm not a staunch Republican. As a matter of fact, if you want to know the truth, I consider there to be so little difference at the presidential level between Republicans and Democrats that that's as far as I'm willing to go. I'm a staunch economic conservative. I'm a social mixture.
 
 [02:29:50] Caller 20 (Mike):  
-I understand. But you know, the president is really just a figurehead. I mean, he can veto things, but the Congress and is said overridden by two-thirds margin. It doesn't matter if he says no or not.
+Right. Okay, I understand. But you know, the president is really just a figurehead. I mean, he can veto things, but if the Congress and the Senate override him by two-thirds margin, it doesn't matter if he says no or not. Correct?
 
 [02:30:06] Art Bell:  
-Correct. Well, you're trivial. You're turning to something trivial. Something that is not trivial. A veto is a very non-trivial thing. Only in the rarest of circumstances are vetoes overridden. So it's not a trivial power.
+Well, you're trivial- You're turning to something trivial. Something that is not trivial. A veto is a very non-trivial thing. Only in the rarest of circumstances are vetoes overridden. So it's not a trivial power.
 
 [02:30:24] Caller 20 (Mike):  
 Ah, okay, but

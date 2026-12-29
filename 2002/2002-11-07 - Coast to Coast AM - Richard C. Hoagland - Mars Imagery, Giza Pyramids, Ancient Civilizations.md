@@ -518,7 +518,7 @@ Yes.
 They can do that by throwing a switch. Now, what does that say to you?
 
 [00:35:17] Caller 9:  
-Well, it could be, you know, your brain did it, really. Except-
+Well, it could be, you know, your brain doing it, really. Except, you know-
 
 [00:35:23] Art Bell:  
 It does say that, yes.

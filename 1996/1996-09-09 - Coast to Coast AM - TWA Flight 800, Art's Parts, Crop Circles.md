@@ -1374,7 +1374,13 @@ This is the mystery. I believe they create an artificial electrostatic grid, and
 That's as good a theory as any. I appreciate your call. I will tell. I'll give the audience a little bit of a tease. Next year, I'm going to Egypt. Next year, I'm going to Giza. Next year, I'm going to the pyramids. Next year, I'm going to the Sphinx. That's one one of the places that we're going to go on the next cruise. Is we're going to go into Alexandria, Egypt in North Africa. Then we're going to travel to Cairo, and we're going to go to the pyramids. It's kind of a secret. It's not even official yet. It's going to be, and I actually I have the itinerary of the next trip. The countries we're going to visit. We're going to go to every terror capital in the world, including Athens and Greece, I'll go and grab that thing, and after the top of the hour, tell you where we're going. But the one place that we're going that I really, really, really want to get to is the pyramids. I have become convinced. I really have with regard to the pyramids, and something I want to get done in my life is to personally, personally see and walk into a pyramid. So I'm going to do that next year. Doesn't that sound cool? East of the Rockies, you're on the air. Good morning.
 
 [01:20:08] Caller 17:  
-Good morning. Hi. Hello.
+Good morning.
+
+[01:20:09] Art Bell:  
+Hi.
+
+[01:20:10] Caller 17:  
+Hello.
 
 [01:20:11] Art Bell:  
 Hello.

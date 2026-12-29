@@ -1149,10 +1149,10 @@ I mean, I really don't believe in a lot of the stuff that you know, all these ps
 Why? Why? Well, if you've had it every year, why do you think it's upon us this quickly?
 
 [01:03:22] Caller 16:  
-Because it's never been this strong.
+Because I've never- it's never been this strong.
 
 [01:03:26] Art Bell:  
-Good answer. I hope to hell you're wrong.
+Good answer. I hope- I hope to hell you're wrong.
 
 [01:03:31] Caller 16:  
 So do I.

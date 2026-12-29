@@ -365,10 +365,10 @@ Like a great line in a great movie, "Free will. It's a bitch." One of my favorit
 Hi there. I'm calling from Toronto.
 
 [00:26:33] Art Bell:  
-Actually, that was not free will. Now that I come to think of it, it was- what the hell was it? Ah. Well, the sin will come to me.
+Actually, that was not free will. Now that I come to think of it, it was- what the hell was it? Ah. Well, the sin will come to me. Yes, sir.
 
-[00:26:43] Caller 8:  
-Yes, sir. Yeah, I'd like to talk. You were talking about oil earlier, and one thing that concerns me, I guess, as a Canadian. First off, I don't know if your listeners know that Canada or Alberta supplies half of the oil to the U.S. at this time, and apparently, I was reading last week right that the Chinese, which is communist, we all know, are bidding to buy the rights to the oil sands up in Alberta. They don't; their dollar doesn't float, and they have. They don't really participate in the world, in my opinion, very well with labor, the way that they pay their you know common laborers and what have you. I just think I'd really prefer to see this stay in the hands of North Americans. And so-
+[00:26:44] Caller 8:  
+Yeah, I'd like to talk- You were talking about oil earlier, and one thing that concerns me, I guess, as a Canadian. First off, I don't know if your listeners know that Canada or Alberta supplies half of the oil to the U.S. at this time, and apparently, I was reading last week right that the Chinese, which is communist, we all know, are bidding to buy the rights to the oil sands up in Alberta. They don't; their dollar doesn't float, and they have. They don't really participate in the world, in my opinion, very well with labor, the way that they pay their you know common laborers and what have you. I just think I'd really prefer to see this stay in the hands of North Americans. And so-
 
 [00:27:31] Art Bell:  
 No, it's not going to happen. The truth of the matter is, the oil market is a world market, and it doesn't matter where the oil comes from, whether it comes from our own Earth, Canada's Earth, Alaska's Earth, the Earth in the deserts under the Middle East, or the Spratly Islands. Should they discover it there, wherever the oil comes from, it's a world commodity, and it's going to be driven. The price of oil is going to be driven by the world market, which now absolutely includes China. And by the way, it was vanity, that final sin. Some of you will know the movie I'm talking about. Nevertheless, there was a line in there: "Free will, it's a bitch, huh?" And that was the moment that he chose to defy the devil with that free will. First-time caller line, you're on the air. Hi.
@@ -1142,7 +1142,7 @@ For example, 10 years ago I may have mentioned the invisible college.
 I think you did. Yes.
 
 [01:15:04] Dean Radin:  
-This refers to scientists and academics who are very, very interested in these topics, including psi, but who have been very reluctant to talk about it because there's this taboo that you're not supposed to talk about certain things.
+This- this refers to scientists and academics who are very, very interested in these topics, including psi, but who have been very reluctant to talk about it because there's this taboo that you're not supposed to talk about certain things.
 
 [01:15:19] Art Bell:  
 Of course.
@@ -2264,7 +2264,13 @@ That's really interesting. And she noted that she had done so, though not for a 
 Exactly.
 
 [02:22:50] Art Bell:  
-Your mind learns how to do it. Yeah.
+Your mind learns how to do it.
+
+[02:22:53] Dean Radin:  
+Yeah.
+
+[02:22:53] Art Bell:  
+Um.
 
 [02:22:54] Dean Radin:  
 Yeah, it takes discipline and practice. How do you get to Carnegie Hall?

@@ -755,10 +755,16 @@ Then the trajectories will diverge with time.
 Yes.
 
 [00:52:00] Michio Kaku:  
-And there's lots of debris that gets in the way of the orbit of the Earth, as we now know. These are called near-Earth objects, NEOs, and they're quite dangerous.
+And there's lots of debris that gets in the way of the orbit of the Earth, as we now know. These are called near-Earth objects.
+
+[00:52:05] Art Bell:  
+Yes.
+
+[00:52:05] Michio Kaku:  
+NEOs, and they're quite dangerous.
 
 [00:52:08] Art Bell:  
-Yeah.
+Yeah. Oh yes.
 
 [00:52:08] Michio Kaku:  
 Coming close to the Earth.

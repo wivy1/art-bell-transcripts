@@ -2107,9 +2107,9 @@ So it could be done.
 Yeah, because I have been able to move back quantumly three or four days into Earth's past. No problem.
 
 [01:40:28] Art Bell:  
-No problem.
+No problem, huh? All right.
 
-[01:40:29] Steven Gibbs:  
+[01:40:30] Steven Gibbs:  
 All right. And I made an attempt once to change the present. When I got back, I found out everything around me was changed.
 
 [01:40:38] Art Bell:  

@@ -1400,7 +1400,7 @@ Oh yeah, we have you know in the Skunk Works at Lockheed, new generations of the
 Yeah, indeed.
 
 [02:07:21] Michio Kaku:  
-Only now is the public seeing these things, and you can actually buy kits now in hobby shops and design and build stealth bombers tables.
+Only now is the public seeing these things, and you can actually buy kits now in hobby shops and design and build stealth bombers on your tables.
 
 [02:07:30] Art Bell:  
 Oh, you can get a tester kit of the aurora. So, but the question is, how much further might we be, and might we already be into the kind of areas that we just talked about?

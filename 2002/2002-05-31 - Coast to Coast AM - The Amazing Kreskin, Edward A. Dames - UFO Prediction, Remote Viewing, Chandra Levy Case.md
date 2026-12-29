@@ -1195,7 +1195,13 @@ And it melted. Yeah, so here this guy could have had bags, canvas bags, full of 
 Would that allow? You know, it was said that he moved the Coral Castle very, very, very quickly, and he would not allow the drivers of the trucks to see how he was loading them. This is how the story goes. So that wouldn't surprise you, based on what you're saying right now, would it?
 
 [01:28:40] Edward A. Dames:  
-No, because he did have block and tackle. They just don't know how he did it himself without any help. But what he did was pump water into counterbalances and lift the blocks that way, and just move them and position them. The that and just an ingenious set of gearboxes, pulleys, fulcrums, locking devices, block and tackle, that kind of thing.
+No, because he did have block and tackle.
+
+[01:28:43] Art Bell:  
+Uh-huh.
+
+[01:28:43] Edward A. Dames:  
+They just don't know how he did it himself without any help. But what he did was pump water into counterbalances and lift the blocks that way, and just move them and position them. The that and just an ingenious set of gearboxes, pulleys, fulcrums, locking devices, block and tackle, that kind of thing.
 
 [01:29:01] Art Bell:  
 Yeah. Do you then think it likely or at least possible that the pyramids in Egypt were built in the same manner?
@@ -1564,7 +1570,13 @@ So, well, in terms of geological time, that's a whole long time ago-Jurassic, 98
 It's not the only one they're finding Under the ocean.
 
 [01:51:48] Edward A. Dames:  
-And that civilization is not 98 million years old. That it's probably closer to 5,000 years old. We know that as remote viewers because associated with it are the Nazca lines. The civilization that built that city was associated in many ways with the Nazca lines in Peru.
+And that civilization is not 98 million years old. That it's probably closer to 5,000 years old.
+
+[01:51:55] Art Bell:  
+Huh.
+
+[01:51:56] Edward A. Dames:  
+We know that as remote viewers because associated with it are the Nazca lines. The civilization that built that city was associated in many ways with the Nazca lines in Peru.
 
 [01:52:10] Art Bell:  
 You also are suggesting, aren't you, that after this catastrophic event, when the dust settles, there will be others here on Earth to help us rebuild?
@@ -1699,10 +1711,10 @@ Yeah,
 Yeah. It's really all over the place right
 
 [01:59:59] Edward A. Dames:  
-Word, but it's not true. Well, I'm
+Word, but it's not true. Mm-hmm.
 
-[02:00:03] Art Bell:  
-Yeah, and here I sit with my head in the sand. West of the Rockies, you're on the air with Major Ed Dames. Good morning.
+[02:00:02] Art Bell:  
+Well, I'm... Yeah, and here I sit with my head in the sand. West of the Rockies, you're on the air with Major Ed Dames. Good morning.
 
 [02:00:10] Caller 8:  
 Hello.

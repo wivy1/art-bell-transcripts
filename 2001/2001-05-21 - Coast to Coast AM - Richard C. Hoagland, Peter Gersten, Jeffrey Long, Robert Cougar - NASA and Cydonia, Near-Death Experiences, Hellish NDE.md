@@ -2767,7 +2767,7 @@ I have to agree with you. I was rather disappointed. I thought it was anticlimac
 Peyote, yeah, sure.
 
 [03:22:37] Caller 17 (Patricia McGill):  
-And I remember one time you said, Art, that you had a hallucination from what is it, days and days, hours and hours of being without sleep.
+And I remember one time you said, Art, that you had a hallucination from a month, what is it, days and days, hours and hours of being without sleep.
 
 [03:22:49] Art Bell:  
 I went 116 hours and 15 minutes without sleep.

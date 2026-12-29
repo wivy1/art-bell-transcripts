@@ -1424,7 +1424,7 @@ And every once in a while, you will have a little electron go flip. It does that
 All right.
 
 [02:03:48] Richard C. Hoagland:  
-And this material, the limestone, is an operative, active, hyperdimensional medium.
+And this material, the limestone, is an operative, active, hyperdimensional medium, Art.
 
 [02:03:55] Art Bell:  
 Okay. Right. I've got it. Okay.

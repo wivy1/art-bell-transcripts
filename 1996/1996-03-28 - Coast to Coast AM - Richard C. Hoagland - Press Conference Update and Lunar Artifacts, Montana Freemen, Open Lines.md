@@ -334,8 +334,8 @@ And what's really interesting, if you look carefully, there are vertical lines t
 [00:28:10] Art Bell:  
 Yes. Oh, it's incredibly important.
 
-[00:28:12] Richard C. Hoagland:  
-Meaning, yes, exactly, that we're looking at a real what we call parallactic displacement, a real geometry perspective change as the Zond was arrowing behind the moon in a curving path and taking a later set of pictures. And what happened is between the frame we've got now from Jane's, and the second frame, which was actually the first one that we found, they had moved several thousand miles around the moon further, and it was further in the sequence. It wasn't the next picture. It probably was two or three pictures later.
+[00:28:11] Richard C. Hoagland:  
+Meaning, meaning, yes, exactly, that we're looking at a real what we call parallactic displacement, a real geometry perspective change as the Zond was arrowing behind the moon in a curving path and taking a later set of pictures. And what happened is between the frame we've got now from Jane's, and the second frame, which was actually the first one that we found, they had moved several thousand miles around the moon further, and it was further in the sequence. It wasn't the next picture. It probably was two or three pictures later.
 
 [00:28:42] Art Bell:  
 All right. Well, that
@@ -835,8 +835,8 @@ Why did she have a manager?
 [01:10:23] Caller 5:  
 Well, she worked at this pizza place, and the manager there, he was from Billings.
 
-[01:10:30] Art Bell:  
-I see. All right. Yes.
+[01:10:29] Art Bell:  
+Oh, I see. I see. All right. Yes.
 
 [01:10:32] Caller 5:  
 And he and his uncle were both Freemen.
@@ -1729,10 +1729,10 @@ Like if the county, excuse me, if the local police aren't up to it, and I don't 
 I'm trying to just say.
 
 [01:55:00] Caller 11 (Richard):  
-The only question left at this hour. This is your wording. The beginning of the show. Is
+The only question left at this hour. This is your wording. The beginning of the show.
 
 [01:55:02] Art Bell:  
-How it's going to end.
+Is how it's going to end.
 
 [01:55:03] Caller 11 (Richard):  
 Is how long can they hold out?
@@ -2556,13 +2556,19 @@ Well, it just seems that he's so dry. He doesn't. To me, he doesn't seem like he
 Well, maybe he'll rise to the occasion. Listen, I've got to run. You bring back memories. I'll yeah I'll jump on 38.85 here. You give me about 5 or 10 minutes after the show and I'll come up on frequency. I have no idea what kind of condition the band is in, but that brought back memories. An NCX three I think is what I had. That's a long time ago. I was KR6BK on the island of Okinawa. I was considered to be rare DXN and I had an NCX three that I operated on the island and talked back stateside all the time with that thing. Great little radios. It's all ham radio talk. I'll jump on there 38.85 after the show, but you've got to give me a few minutes to get prepared. All right, let me see where am I going. Let's do it again. East of the Rockies, you're on the air. Good morning.
 
 [02:43:33] Caller 23 (Andrew):  
-Good morning. This is Andrew. Listen to KSD in St. Louis.
+Good morning. This is Andrew. Listen to KSD.
 
-[02:43:36] Art Bell:  
-Yes, sir.
+[02:43:35] Art Bell:  
+In St. Louis. Yes, sir.
 
-[02:43:37] Caller 23 (Andrew):  
-Hi. Yes, I appreciate you trying to keep have people keep cool heads with this incident happening in Montana.
+[02:43:36] Caller 23 (Andrew):  
+Correct, sir.
+
+[02:43:37] Art Bell:  
+Hi.
+
+[02:43:38] Caller 23 (Andrew):  
+Yes, I appreciate you trying to keep have people keep cool heads with this incident happening in Montana.
 
 [02:43:47] Art Bell:  
 I just want to prevent misinformation. That's all. And boy, there's a lot of it out there right now.

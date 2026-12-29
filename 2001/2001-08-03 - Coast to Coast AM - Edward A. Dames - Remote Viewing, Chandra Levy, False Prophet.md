@@ -900,7 +900,19 @@ Yes, for instance, one of the recent cases we have is a little girl who is not w
 Precious Doe.
 
 [01:07:57] Edward A. Dames:  
-Her head was found in a garbage bag in the woods a few days later. So when I say monster hunt, I mean monster hunt. We're going to find out who that. I won't call it a person, but who the killer was, or what group of killers, and I mean it. We're going to do that. That takes a lot of work, but we've got plenty of time.
+Her head was found in a garbage bag in the woods a few days later. So when I say monster hunt,
+
+[01:08:04] Art Bell:  
+Yeah.
+
+[01:08:04] Edward A. Dames:  
+I mean monster hunt.
+
+[01:08:05] Art Bell:  
+Yeah.
+
+[01:08:05] Edward A. Dames:  
+We're going to find out who that- I won't call it a person, but who the killer was, or what group of killers, and I mean it. We're going to do that. That takes a lot of work, but we've got plenty of time.
 
 [01:08:20] Art Bell:  
 Have you ever been in a position where you gave out some preliminary information, like you just did on Chandra Levy, on the Chandra Levy case, and the murderer is still out there, and the murderer will have heard enough to be really freaked out and worried that your follow-up report is going to nail him, and putting you therefore in some danger?
@@ -912,7 +924,13 @@ Only in one case in the past, and that was with JonBenét Ramsey. There's a poss
 Toward you?
 
 [01:08:57] Edward A. Dames:  
-Yes, toward me, and in the case of Saddam Hussein, back in 1991, when the original group took the best and the brightest from the military team and formed the company back in 1989, and we had worked for a large corporation to take a look at Saddam Hussein's battle plans, and he got wind of this. And but you know, guardian angels-they're around. I hope.
+Yes, toward me, and in the case of Saddam Hussein, back in 1991, when the original group took the best and the brightest from the military team and formed the company back in 1989, and we had worked for a large corporation to take a look at Saddam Hussein's battle plans,
+
+[01:09:19] Art Bell:  
+Mm-hmm.
+
+[01:09:20] Edward A. Dames:  
+And he got wind of this. And but you know, guardian angels-they're around. I hope.
 
 [01:09:28] Art Bell:  
 I'm curious that most of the psychics people, but you know, the people call themselves psychics that I see advertised on television, even on radio, will do tell you nearly anything. You know, whether your spouse is fooling around or whatever it is, your love life, your financial life, whatever. But they will not do missing children. They will not do missing people. In fact,
@@ -1001,7 +1019,7 @@ I know you've remote viewed something awakening under Mars. You've said that
 There is something very strange going on in Mars. Even the military team, when we used it as a practice target, was picking up something very, very strange. There was an ancient civilization there. God knows how many millions of years ago, and the remnants of that civilization are there, despite the fact that the face on Mars is whether or not it's merely a geological structure or a natural terrain feature. There is still remnants of an ancient civilization on that planet.
 
 [01:21:38] Art Bell:  
-Is there any way to estimate? I know timelines are the hardest of all. When contact or the reality of extraterrestrial life might actually be established, realized, known, generally known.
+Is there any way, Ed, to estimate, and I know timelines are the hardest of all, when contact or the reality of extraterrestrial life might actually be established, realized, known, generally known.
 
 [01:21:53] Edward A. Dames:  
 I haven't figured out a good way to do that in my years of trying to make that happen. Right now, I have a small in-house effort to look at the first at the at presently detectable extraterrestrial intelligent signals. Present presently detectable. I have my doubts about whether they're electromagnetic in nature, and that's a small in-house remote viewing project that I have. Earth detectable extraterrestrial intelligent signals. Where, how are the if they are emanating from another planet, another world, you know, what form is that signal taking?
@@ -1058,7 +1076,13 @@ I let's see if I can. Let me say hypothetically this. Let's say there was a coun
 Right.
 
 [01:31:00] Edward A. Dames:  
-Let's say the doomsday machine is a bug. Is an organism. They're absolutely one of the best. Now, let's say that you're so frightened and you need this thing so fast that you don't take the time to develop an antidote. You just make the weapon itself. Now you've got a weapon, but you have no antidote. In fact, the weapon is so powerful that it and you at once you make it, you find that it's very difficult to develop an antidote, and you realize that you're having a lot of difficulty developing an antidote, and then if this thing gets loose, you're going to take out the enemy and yourself. So there is a real doomsday weapon.
+Let's say the doomsday machine is a bug. Is an organism.
+
+[01:31:05] Art Bell:  
+They're absolutely one of the best.
+
+[01:31:07] Edward A. Dames:  
+Now, let's say that you're so frightened and you need this thing so fast that you don't take the time to develop an antidote. You just make the weapon itself. Now you've got a weapon, but you have no antidote. In fact, the weapon is so powerful that it and you at once you make it, you find that it's very difficult to develop an antidote, and you realize that you're having a lot of difficulty developing an antidote, and then if this thing gets loose, you're going to take out the enemy and yourself. So there is a real doomsday weapon.
 
 [01:31:40] Art Bell:  
 Sure.
@@ -1682,13 +1706,25 @@ We're going to anoint your eyes or whatever." I'm very very interested in prophe
 Yes.
 
 [02:13:42] Edward A. Dames:  
-And I had been something. What has that much power? And I in terms of remote viewing, you see that it is not a human being. It does not have a body. Does not have a soul. It looks like a robot at first glance. But in further study, you finally get to see and discern what the false prophet is. So, more than 2,000 years ago, almost 3,000 years ago, prophecy was talking about something not born of a woman that would turn people towards this idea of Antichrist. And it turns out to be television.
+And I had been something. What has that much power? And I in terms of remote viewing, you see that it is not a human being. It does not have a body. Does not have a soul. It looks like a robot at first glance. But in further study, you finally get to see and discern what the false prophet is. So, more than 2,000 years ago, almost 3,000 years ago, prophecy was talking about something not born of a woman that would turn people towards this idea of Antichrist.
+
+[02:14:13] Art Bell:  
+Mm-hmm.
+
+[02:14:14] Edward A. Dames:  
+And it turns out to be television.
 
 [02:14:18] Art Bell:  
-Television.
+Television?
 
 [02:14:19] Edward A. Dames:  
-Television. Television. Yes, that.
+Television.
+
+[02:14:20] Art Bell:  
+Television?
+
+[02:14:21] Edward A. Dames:  
+Yes, that's what they were-
 
 [02:14:21] Art Bell:  
 I just started telling everybody in TV Guide.

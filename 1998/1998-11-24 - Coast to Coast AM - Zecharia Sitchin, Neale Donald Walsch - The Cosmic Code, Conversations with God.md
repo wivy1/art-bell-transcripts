@@ -955,7 +955,13 @@ Robert from Seattle.
 Seattle. Yes, sir.
 
 [02:09:05] Caller 5 (Robert):  
-The very windy city. I find your topic fascinating tonight, and Neale, I've got a very good question for you that just is right on to what you're just talking about. Right now, I'm working to bring 1 billion people together over a New Year's Eve, year 2000, in prayer and meditation, and wanted to see what your feeling was to bring out world peace. To see what your feeling was, as far as what do you think the outcome could be from such an event?
+The very windy city.
+
+[02:09:06] Art Bell:  
+Mm.
+
+[02:09:07] Caller 5 (Robert):  
+I find your topic fascinating tonight, and Neale, I've got a very good question for you that just is right on to what you're just talking about. Right now, I'm working to bring 1 billion people together over a New Year's Eve, year 2000, in prayer and meditation, and wanted to see what your feeling was to bring out world peace. To see what your feeling was, as far as what do you think the outcome could be from such an event?
 
 [02:09:32] Neale Donald Walsch:  
 Well, of course, I think the outcome could be astonishing and astronomical, and I wish you well in your endeavor. But I think it's important to know, as the Conversations with God dialogue teaches, and as almost every esoteric teaching, by the way, says, that we must not be attached to outcomes. And this is partly the answer to Art's query as well. To the degree that we're attached to outcomes, to that degree we're liable to push ourselves away from them. So it is important to understand a very high metaphysical principle here. I've tried very hard in these past recent years to live my life detached from the outcome, and to let the act be complete in the action itself. So, I wish you well. I hope 1 billion people join you, and I invite you to join me in being detached from any particular outcome.

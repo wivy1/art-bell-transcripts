@@ -1057,7 +1057,13 @@ Right.
 Same idea.
 
 [01:22:00] David B. Sereda:  
-I got one in front of my speakers, and I got a signal going through it. My speakers, you can hear the buzzing in the speaker. I go somewhere else in the house, and I plug another coil into another signal generator. And when I match the frequency at a distance, I can hear the second coil in the other room through my speakers, and they're the same frequency, but they're not in phase. They're slightly out of phase. That would and that's because when you have any two oscillators of any kind, it doesn't even have to be quartz that are the same frequency. You set up a line of communication.
+I got one in front of my speakers, and I got a signal going through it. My speakers, you can hear the buzzing in the speaker. I go somewhere else in the house, and I plug another coil into another signal generator. And when I match the frequency at a distance, I can hear the second coil in the other room through my speakers, and they're the same frequency, but they're not in phase. They're slightly out of phase.
+
+[01:22:23] Art Bell:  
+That would make sense.
+
+[01:22:23] David B. Sereda:  
+And that's because when you have any two oscillators of any kind, it doesn't even have to be quartz that are the same frequency. You set up a line of communication.
 
 [01:22:32] Art Bell:  
 Okay,

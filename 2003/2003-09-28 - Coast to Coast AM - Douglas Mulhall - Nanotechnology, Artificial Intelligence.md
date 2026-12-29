@@ -287,7 +287,13 @@ Hey, listen. Wait a minute. Since you're there in Europe, I'm wondering what the
 Well, I did keep an eye on the situation there. I did hear there was news before it happened that Italy were suffering power problems as well.
 
 [00:36:38] Art Bell:  
-Oh, really? Yeah, they get a lot of power. You know, I understand that they initially blamed it on the French.
+Oh, really?
+
+[00:36:39] Caller 5:  
+And they- Yeah, they get a lot of power.
+
+[00:36:40] Art Bell:  
+You know, I understand that they initially blamed it on the French.
 
 [00:36:47] Caller 5:  
 Yeah, well, you see, they get a certain amount of their power from France.
@@ -1556,10 +1562,10 @@ All right. Yeah. What a great show today, sir, and what a great guest to have on
 Well, wait a minute, one one at a time. Did you get that one, Douglas?
 
 [02:20:51] Douglas Mulhall:  
-I did actually, and it's a good question because it sounds on the surface it sounds crazy, but actually, you know, the Harry Potter movie where they put this cloak over themselves and they become just like the background
+I did actually, and it's a good question because it sounds on the surface it sounds crazy, but actually, you know, the Harry Potter movie where they put this cloak over themselves and they become just like the background does?
 
 [02:21:01] Art Bell:  
-Does. Right. Yes.
+Right. Yes.
 
 [02:21:02] Douglas Mulhall:  
 Well, there are now there are roll-up LCD screens being developed that are flexible. So the theory is that you can put these things on a blanket, and they can just like a chameleon does, learn to mimic the background and effectively make you invisible as you move through backgrounds. They will just mimic it, and effectively replicate invisibility. So this is not such a crazy idea.
@@ -1736,16 +1742,16 @@ All right. Well, let's ask Douglas about that. I have great suspicion about what
 If I said I knew something about it, I'd be lying. But I can say that one of the possibilities that nanotechnology is giving us and will give us more of is to transmit power from one place to another in vast quantities. And these diamondoid structures that we're talking about are a beautiful example of that. You know, you've got this exponential increase in computing capability because they aren't affected as much by heat. And so these transmission capabilities can give you the illusion of more out than in because you're getting it from somewhere else, and I think that's going to be one of the really important developments is is when you combine computing with energy transmission at very high speeds with very low heat generation.
 
 [02:34:03] Art Bell:  
-Okay, fine. It gets very good, but it doesn't really get to and the illusion of more out than in is not what we need. We need the actual fact of it. But I see what you're saying. It's going to get that.
+Okay, fine. It gets very good, but it doesn't really get to and the illusion of more out than in is not what we need. We need the actual fact of it. But I see what you're saying. It's going to get-
 
 [02:34:14] Douglas Mulhall:  
-That I don't profess to know anything about.
+Yeah, that, that I don't profess to know anything about.
 
 [02:34:17] Art Bell:  
-Okay, first-time caller line. You're on the air with Douglas Mulhall.
+Yeah, okay, first-time caller line. You're on the air with Douglas Mulhall. Hi.
 
-[02:34:21] Caller 12 (Rick):  
-Hi. Yeah, this is Rick from South Carolina.
+[02:34:22] Caller 12 (Rick):  
+Yeah, this is Rick from South Carolina.
 
 [02:34:24] Art Bell:  
 Hello, Rick.

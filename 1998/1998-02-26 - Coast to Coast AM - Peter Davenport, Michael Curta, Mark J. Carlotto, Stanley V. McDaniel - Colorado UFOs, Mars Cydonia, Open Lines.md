@@ -1058,7 +1058,13 @@ I'm sorry, I don't.
 Okay, well, if you'll listen on the air, Dr. Jacobs suggested that. And by the way, Michio Kaku, Professor Kaku, the other night, said the same thing. That there is contrary to what you may have seen in movies like Independence Day. Or many others, there is no reason necessarily to believe that these beings are friendly, and even if they are technologically very advanced, that their motivations toward us would be a sweetness and love, and you know, curing our ills, cleaning up our atmosphere and rivers, and so forth and so on. There's no reason to believe that they would be disposed toward thinking of us as Professor Kaku said, as anything more than an ant hill. East of the Rockies, you're on the air. Hi.
 
 [01:38:57] Caller 3 (Paul):  
-Hi, Art. Hello. This is Paul in Lincoln.
+Hi, Art.
+
+[01:38:58] Art Bell:  
+Hello.
+
+[01:38:58] Caller 3 (Paul):  
+This is Paul in Lincoln.
 
 [01:39:00] Art Bell:  
 Well, welcome to the program.

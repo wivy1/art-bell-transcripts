@@ -242,7 +242,13 @@ All right. That in turn caused the great flood.
 Great flood. Yes, it would do that.
 
 [00:25:08] Caller 3:  
-Which is why you have water levels so high up. Yes. Okay. And as far as transporting citizens or the people, I don't know. Maybe they climbed inside the water or something and froze right along with it.
+Which is why you have water levels so high up.
+
+[00:25:11] Art Bell:  
+Yes.
+
+[00:25:12] Caller 3:  
+Okay. And as far as transporting citizens or the people, I don't know. Maybe they climbed inside the water or something and froze right along with it.
 
 [00:25:21] Art Bell:  
 Huh.
@@ -851,10 +857,10 @@ If I might ask, how old are you, Monica?
 I'm 29.
 
 [00:53:29] Art Bell:  
-29\.
+29. All right.
 
 [00:53:29] Monica Watson:  
-All right. Yes. So I was, I guess I was 21.
+Yes. So I was, I guess I was 21 at the time.
 
 [00:53:31] Art Bell:  
 And so, and so there you were looking at, would you call it a craft or many crafts?
@@ -1042,8 +1048,17 @@ Right. Right.
 [01:01:10] Art Bell:  
 Got it.
 
+[01:01:11] Sue Watson:  
+Right.
+
 [01:01:11] Peter Davenport:  
-Right. Something. If I could cut in here just for a second, or I think Sue saw that object do something just before it streaked off. I'm looking forward to hearing her description of that event. But the curious thing about this object is that shortly after Sue and Monica had seen it, it streaked to the south and passed through the airspace of Sky Harbor Airport. At the same time, it was not showing up on radar, and it did not maintain radio communication with the tower, which is required under federal aviation regulations.
+Something. If I could cut in here just for-
+
+[01:01:14] Art Bell:  
+Yes.
+
+[01:01:14] Peter Davenport:  
+Just for a second, Art. I think Sue saw that object do something just before it streaked off. I'm looking forward to hearing her description of that event. But the curious thing about this object is that shortly after Sue and Monica had seen it, it streaked to the south and passed through the airspace of Sky Harbor Airport. At the same time, it was not showing up on radar, and it did not maintain radio communication with the tower, which is required under federal aviation regulations.
 
 [01:01:46] Art Bell:  
 Of course.

@@ -2162,10 +2162,10 @@ Up near Donner Pass.
 Yeah. You remember Donner Pass, right?
 
 [02:25:39] Caller 14 (Lorenia):  
-Uh-huh.
+Uh-huh. Yes.
 
 [02:25:41] Art Bell:  
-Yes. Okay, well, that's where he is. So he's in one of the least easily protected areas, I think, of all to survive in. Wildcard line, you're on the air. Hello.
+Okay, well, that's where he is. So he's in one of the least easily protected areas, I think, of all to survive in. Wildcard line, you're on the air. Hello.
 
 [02:25:53] Caller 15 (Matt):  
 Hello, Art. Hi, this is Matt from Duluth, Minnesota.

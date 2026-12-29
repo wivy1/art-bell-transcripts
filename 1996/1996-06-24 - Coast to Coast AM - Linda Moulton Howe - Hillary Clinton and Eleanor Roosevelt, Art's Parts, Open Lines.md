@@ -223,7 +223,13 @@ All right.
 I received your second newsletter today.
 
 [00:30:57] Art Bell:  
-Ah. On the moon? Yes, sir.
+Ah.
+
+[00:30:58] Caller 4 (Steve):  
+On the moon?
+
+[00:30:59] Art Bell:  
+Yes, sir.
 
 [00:30:59] Caller 4 (Steve):  
 I believe it's going to be hard to hit a moving target.
@@ -1063,10 +1069,10 @@ Where are you?
 WOAI San Antonio.
 
 [01:12:42] Art Bell:  
-San Antonio.
+San Antone, yes.
 
 [01:12:43] Caller 17:  
-Yes. Yeah. Hey, listen. I was listening to Art’s Parts a minute ago.
+Yeah. Hey, listen. I was listening to Art’s Parts a minute ago.
 
 [01:12:48] Art Bell:  
 Yes.
@@ -2992,7 +2998,13 @@ Sure. Hang. Bill Clinton can certainly do himself in, and the way they're handli
 Once again, here I am, and here's my caller. You're back on the air again, sir.
 
 [02:22:00] Caller 51 (Jim):  
-Hello, Art. Yes. Well, I was trying to think of a ticket, and actually, it would be out of the Reform Party, and Colin Powell and one of those senators who quit.
+Hello, Art.
+
+[02:22:01] Art Bell:  
+Yes.
+
+[02:22:02] Caller 51 (Jim):  
+Well, I was trying to think of a ticket, and actually, it would be out of the Reform Party, and Colin Powell and one of those senators who quit.
 
 [02:22:12] Art Bell:  
 Colin Powell doesn't want to run.
@@ -3587,10 +3599,10 @@ Well, as we- as we get it, Eddie, we'll pass it on to you. Be sure of that. Wild
 Hello, Art.
 
 [02:41:02] Art Bell:  
-Hello. From?
+Hello.
 
-[02:41:03] Caller 62:  
-Anchorage,
+[02:41:02] Caller 62:  
+Calling from Anchorage.
 
 [02:41:04] Art Bell:  
 Anchorage, Alaska. Yes, sir.

@@ -341,7 +341,13 @@ So I, he's the head science guy for Mars Exploration at headquarters. So I gentl
 Right,
 
 [00:26:56] Richard C. Hoagland:  
-An email asking him, where are these images? And he promised he would send me copies of said email. That's only one of several things that Dr. Garvin promised this morning. Number two, he said that he would try to move our target list from MGS while not removing it from the MGS list, so the surveyor still will ultimately take those pictures.
+An email asking him, where are these images?
+
+[00:26:59] Art Bell:  
+Uh-huh. And?
+
+[00:27:00] Richard C. Hoagland:  
+And he promised he would send me copies of said email. That's only one of several things that Dr. Garvin promised this morning. Number two, he said that he would try to move our target list from MGS while not removing it from the MGS list, so the surveyor still will ultimately take those pictures.
 
 [00:27:20] Art Bell:  
 Right.
@@ -1997,7 +2003,13 @@ Down here in South Carolina.
 Yes.
 
 [02:36:31] Caller 4:  
-Yeah, buddy. This is a dynamite show. Hi, hi, Dr. Ramon. Hi, Gomez. Hey, you're killing me.
+Yeah, buddy. This is a dynamite show. Hi, hi, Dr. Ramon.
+
+[02:36:37] Ramon E. Lopez:  
+Hi.
+
+[02:36:37] Caller 4:  
+Uh, Gomez. Hey, you're killing me.
 
 [02:36:40] Art Bell:  
 That's Lopez, sir. What couldn't we do for you? Do you have a question?
@@ -2006,10 +2018,16 @@ That's Lopez, sir. What couldn't we do for you? Do you have a question?
 Oh, Lopez, is it?
 
 [02:36:44] Art Bell:  
-Yes. Do you have a question?
+Yes. Uh-huh. Do you have a-
+
+[02:36:45] Caller 4:  
+Uh-huh.
+
+[02:36:45] Art Bell:  
+Do you have-
 
 [02:36:46] Caller 4:  
-Hey, the propagation on my radios are terrible out here. Yeah, sorry. Hey, you guys, look, I agree. At I'm a three day I'm three days older than you are. That humans are actually contributing to global warming, but prior to the use of oil and electricity or the implementation of, we all burn wood. Doesn't that continue to contribute to the greenhouse effect?
+Well, my- Hey, the propagation on my radios are terrible out here. Yeah, sorry. Hey, you guys, look, I agree. At I'm a three day I'm three days older than you are. That humans are actually contributing to global warming, but prior to the use of oil and electricity or the implementation of, we all burn wood. Doesn't that continue to contribute to the greenhouse effect?
 
 [02:37:18] Art Bell:  
 Oh, it absolutely does. Yes, burning of wood is banned many times when we have real bad pollution problems and air inversions and all the rest of it. We ban the burning of wood. So man, as long as he's been around, burning wood and having fire, he's been doing that, contributing it to some degree, right, Doctor?

@@ -248,10 +248,10 @@ Well, nobody's proven that yet.
 Well, take some DMT.
 
 [00:34:01] Art Bell:  
-Take some DMT. Take some DMT. That's
+Take some DMT. Take some DMT.
 
-[00:34:04] Caller 7:  
-All I gotta say, man. You guys have a good night.
+[00:34:03] Caller 7:  
+And you'll see. That's all I gotta say, man. You guys have a good night.
 
 [00:34:06] Art Bell:  
 All right, see you later. Yeah, take some DMT. Well, that doesn't mean you're receiving anything. Well, that means well, in a way, you are. You're receiving the results of all those neurons firing in directions that they're not sure of. You're getting those. You're certainly receiving that. Now, whether the brain brain actually I can hear my wife laughing in the other room. Whether the brain actually receives and transmits anything, we have not detected it electromagnetically yet. That doesn't mean it is not so. It doesn't mean that some sort of communication doesn't occur on. Oh, I don't know. Perhaps a what's the right word for it? There's a nanotechnological answer for this, but at the quantum level, that's what I meant to say. It may well be there's something occurring at the quantum level, but that's way ahead of us. And with what electromagnetic spectrum we have checked, we haven't found any transmission or anything aimed at the brain. Doesn't mean it's not there. Wildcard line, you're on the air.
@@ -919,13 +919,19 @@ Some people say that they have faith that determines them, it for them. I respec
 Of course, I love stories. I.
 
 [01:57:13] Raymond Moody:  
-But the fact is, the stories will never
+Me too. But the fact is, the stories will never
 
 [01:57:17] Art Bell:  
 Be enough.
 
 [01:57:17] Raymond Moody:  
-No amount of stories will ever get us to that point of certainty about life after death, and so that's the real question. That I think that improvement can occur. We can get a lot closer to the answer, but that it's going to take conceptual reason reasoning rather than just this.
+No amount of stories will
+
+[01:57:18] Art Bell:  
+I know.
+
+[01:57:19] Raymond Moody:  
+ever get us to that point of certainty about life after death, and so that's the real question. That I think that improvement can occur. We can get a lot closer to the answer, but that it's going to take conceptual reason reasoning rather than just this.
 
 [01:57:35] Art Bell:  
 All right. Well, science is pushing forward very, very quickly. One of the things I said at the bottom of the last hour was, you know, what how would it affect the world if science suddenly came to some sort of absolute, conclusive answer. Who knows what it might be, but in some way did determine that there is life after death. Did something or had a communication with the dead, or something that was irrefutable that proved to the world that indeed there is an existence following the physical one. What that would do to the world?

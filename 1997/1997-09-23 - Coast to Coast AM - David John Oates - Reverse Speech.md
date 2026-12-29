@@ -1961,14 +1961,20 @@ They were like you know, where you have junk. Everybody's got junk, but if you'v
 [01:26:18] David John Oates:  
 This reversal is, I beef it up.
 
-[01:26:21] Art Bell:  
+[01:26:21] Steve (recording):  
 I beef it up. I beef it up.
 
 [01:26:24] David John Oates:  
 Hear that?
 
 [01:26:24] Art Bell:  
-I beef it up. Yes.
+I beef it up.
+
+[01:26:25] Steve (recording):  
+I beef it up.
+
+[01:26:25] Art Bell:  
+Yes.
 
 [01:26:26] David John Oates:  
 Yeah, I beef it up. You know, make it sound better than what it actually is. I beef it up. I'm exa- I'm exaggerating. I'm expanding on the story. I make it up. I beef it up.

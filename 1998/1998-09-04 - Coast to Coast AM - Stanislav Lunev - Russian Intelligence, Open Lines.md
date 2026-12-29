@@ -2615,7 +2615,13 @@ Hi, Art. How are you?
 I'm fine.
 
 [03:27:33] Caller 25:  
-I wanted to tell you about when I was approximately eight years old, and I guess that was in about 1962. There weren't that many television stations. I grew up in Long Island, New York. Yes. It was maybe Channel Five, Channel Four, Channel Two, Channel Seven, Channel Thirteen.
+I wanted to tell you about when I was approximately eight years old, and I guess that was in about 1962. There weren't that many television stations. I grew up in Long Island, New York.
+
+[03:27:46] Art Bell:  
+Yes.
+
+[03:27:46] Caller 25:  
+It was maybe Channel Five, Channel Four, Channel Two, Channel Seven, Channel Thirteen.
 
 [03:27:50] Art Bell:  
 Right.

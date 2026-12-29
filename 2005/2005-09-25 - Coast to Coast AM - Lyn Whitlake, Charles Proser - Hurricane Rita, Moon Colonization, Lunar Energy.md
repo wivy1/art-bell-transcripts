@@ -536,13 +536,19 @@ Well, let me just give you one statistic: is our cars are we're adding our cars 
 Oh my God!
 
 [00:47:42] Charles Proser:  
-So they are China and India and a lot of Asia, Vietnam, et cetera. Everybody's you know trying to change over from bicycles and rickshaws and things to private cars.
+So they are China and India and a lot of Asia, Vietnam, et cetera. Everybody's you know trying to change over from bicycles and rickshaws and things
+
+[00:47:52] Art Bell:  
+Yes.
+
+[00:47:52] Charles Proser:  
+to private cars.
 
 [00:47:54] Art Bell:  
 Yes.
 
 [00:47:54] Charles Proser:  
-Yes. And you can imagine what that's going to do.
+And you can imagine what that's going to do.
 
 [00:47:56] Art Bell:  
 I can, and on a scale, people have to understand the scale. For example, in China is so gigantic that there's no comparison to be made in the U.S. I mean, they're so big with so many people that if they really do achieve everything that we have, maybe that 30 forecast is accurate or even low. And we don't have that much energy. Period.
@@ -1772,10 +1778,16 @@ That's right.
 And these are the same people looking towards space and saying there is tremendous amount of money there, and in fact, I wanted to mention space tourism as well because there's a person, Patrick Collins, who teaches in Japan, who feels that that is the engine that's going to get everybody into space.
 
 [02:16:00] Art Bell:  
-And I think I might agree with that. Yeah. Yes.
+And I think I might agree with that, actually.
+
+[02:16:02] Charles Proser:  
+Yeah.
+
+[02:16:03] Art Bell:  
+Yes.
 
 [02:16:03] Charles Proser:  
-Make a you know you realize that you'll be able to fly on the moon. I weigh 180. I'll weigh 30 pounds on the moon. I could support myself on some Nike Sport Wings, and as long as I fly in the containment where the atmosphere is -
+Make a- you know, do you- you realize that you'll be able to fly on the moon. I weigh 180. I'll weigh 30 pounds on the moon. I could support myself on some Nike Sport Wings, and as long as I fly in the containment where the atmosphere is -
 
 [02:16:20] Art Bell:  
 Nike Sport Rings?

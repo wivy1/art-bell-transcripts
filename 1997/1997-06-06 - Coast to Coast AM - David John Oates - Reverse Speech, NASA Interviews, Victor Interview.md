@@ -323,10 +323,16 @@ Right. Yeah. Anything you would put in front of a baby's face, that's exactly wh
 Absolutely correct.
 
 [00:35:57] Art Bell:  
-Baby wonder, you know, at the world. There is another which I can't recall. My favorite, one of my favorites, probably the one where she's in the bath.
+Baby wonder, you know, at the world. And then there is another which I can't recall. My favorite, one of my favorites.
 
-[00:36:09] David John Oates:  
-That's it. She mentions my name. Okay, we'll pull that one up too. And she's in the bath, trying to reach out to pick up the cup, and she can't do it. So she reaches out to me for help. And backwards, she says, "David, help me." And the interesting thing is, she actually mentions my name. And that's one of the great things about reverse speech is you get names of people and places and towns in reverse, which is fantastic for finding out information, it just leaves the lie detector for dead. Here we go, David, help me.
+[00:36:05] David John Oates:  
+Probably the one where she's in the bath.
+
+[00:36:10] Art Bell:  
+That's it.
+
+[00:36:10] David John Oates:  
+She mentions my name. Okay, we'll pull that one up too. And she's in the bath, trying to reach out to pick up the cup, and she can't do it. So she reaches out to me for help. And backwards, she says, "David, help me." And the interesting thing is, she actually mentions my name. And that's one of the great things about reverse speech is you get names of people and places and towns in reverse, which is fantastic for finding out information, it just leaves the lie detector for dead. Here we go, David, help me.
 
 [00:36:59] Art Bell:  
 I have always heard in that David help me something David. Again, I hear a second David. Ah,
@@ -347,7 +353,7 @@ Okay.
 One of the criticisms thrown at reverse speech is that well, you're just imagining or projecting into the gibberish, and so I have such very strict requirements.
 
 [00:38:01] Art Bell:  
-Well, when we get into adult reverse speech, though, that theory gets blown away because consistently, and everybody's got to think about this, the reversals trailing along with the content of what is being said forward. In other words, they are revealing either of the truth or a lie, or but in some way it relates to what's being said forward. That cannot be an accident.
+Well, when we get into adult reverse speech, though, that theory gets blown away because consistently, and everybody's got to think about this, the reversals are exactly trailing along with the content of what is being said forward. In other words, they are revealing either of the truth or a lie, or but in some way it relates to what's being said forward. That cannot be an accident.
 
 [00:38:35] David John Oates:  
 That is correct. There's just no way. You know, I'm communicating with a chap by email right now, and this man's been studying reverse phonology. Would you believe for quite some time? And one of the arguments he's throwing back at me is this is coincidence. And then I say to that, well, what are the odds on this? I mean, you look at this. You've got intelligent, grammatically correct sentences occurring every 10 seconds of speech that have direct relationship to the forward dialogue. I mean, you know, I think they just there's no way you can say that's a coincidence.
@@ -2966,7 +2972,7 @@ Hi, Art. Hey, hey, I just wanted to say I remember one time you said that you wo
 Well, yeah, you can't listen to all of this without feeling that way. There's no question about it. And this is not quite getting kicked in the shin physically, but it's as close as you're going to get, I think.
 
 [03:08:00] Caller 10:  
-And also, I've always been a little bit cynical about the government, but I'm a lot more cynical right now. And I think with programs like this, I think that this just takes a lot of the trust and in the government and what's going on and I just hope there's some way that all the Americans that are listening right now can affect NASA in some way from putting pressure on the legislators to really put some pressure on NASA. But right now, Art, my mind is so blown. I swear that I don't know how many cigarettes I've smoked just trying to calm myself down. But I'm thoroughly amazed and I just want to say God bless you and God bless David there. Oh wow, you guys are just amazing and I'm so I'm just so blown away that's really all I can say and I just got to get going. All right, thank you.
+And also, I've always been a little bit cynical about the government, but I'm a lot more cynical right now. And I think with programs like this, I think that this just takes a lot of the trust and the belief in the government and what's going on and I just hope there's some way that all the Americans that are listening right now can affect NASA in some way from putting pressure on the legislators to really put some pressure on NASA. But right now, Art, my mind is so blown. I swear that I don't know how many cigarettes I've smoked just trying to calm myself down. But I'm thoroughly amazed and I just want to say God bless you and God bless David there. Oh wow, you guys are just amazing and I'm so I'm just so blown away that's really all I can say and I just got to get going. All right, thank you.
 
 [03:08:56] David John Oates:  
 I understand how he feels. I tell you what, since my house burned down two months ago, my whole life has been turned upside down. I've seen things that I used to read about in conspiracy books, and here I am living it. Living it. I am not. It's just. I'm shocked. I really am.

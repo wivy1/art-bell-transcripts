@@ -372,10 +372,10 @@ Right.
 And suppose that you take a bowling ball, and you put it on that rubber sheet. Now think of the rubber sheet as representing empty space, and think of this bowling ball that you're going to put on it as representing something like the sun. Now, if you put the bowling ball on the rubber sheet, it's going to cause the rubber sheet to bend, right?
 
 [01:04:58] Art Bell:  
-Absolutely.
+Absolutely, yes.
 
 [01:04:59] Ronald Mallett:  
-Yes. Okay. Now suppose that you took a little marble and you were to set it on the rubber sheet somewhere, some point away from the bowling ball. What's going to happen?
+Okay. Now suppose that you took a little marble and you were to set it on the rubber sheet somewhere, some point away from the bowling ball. What's going to happen?
 
 [01:05:09] Art Bell:  
 It's going to run right down toward the bowling ball.
@@ -963,7 +963,13 @@ Okay, right. Well, Art, I mean, the thing is, is that the statement you made is 
 That's what I thought. Caller, pose your second question. We'll get that after the break. Caller?
 
 [02:19:00] Caller 12 (Philip):  
-Yes. Yeah. One quick question: Is it in your heart? Do you feel that you will be able to actualize this, see this in your lifetime at a gut level? Will you do this in your lifetime? Are you starting something that you hope will be finished by somebody else?
+Yes.
+
+[02:19:01] Art Bell:  
+Yeah.
+
+[02:19:01] Caller 12 (Philip):  
+And one quick question: Is it in your heart? Do you feel that you will be able to actualize this, see this in your lifetime at a gut level? Will you do this in your lifetime? Are you starting something that you hope will be finished by somebody else?
 
 [02:19:20] Art Bell:  
 All right, there you go.

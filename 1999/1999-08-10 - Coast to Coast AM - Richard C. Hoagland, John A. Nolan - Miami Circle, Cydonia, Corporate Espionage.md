@@ -1781,7 +1781,13 @@ Oh, Clark Kent, probably.
 This certainly is an issue. I mean, in the computer age, encryption. I guess anything encrypted can be unencrypted, but what kind of safeguards can somebody?
 
 [02:27:47] John A. Nolan:  
-Well, the first thing that you can appreciate is that most people are not going to be read. I mean, there it's so incredible the number of emails, for example, that are going out being received. There's no way that somebody's just going to willy-nilly go through every encryption protocol, nor try and just rip off your email in the first place. There are a whole bunch of things that you shouldn't say, just like you shouldn't say things in conversation. And of course, the informality of the web causes people to do more and more than perhaps they might do in a company letter headed letter if it were to go out, right?
+Well, the first thing that you can appreciate is that most people are not going to be read. I mean, there it's so incredible the number of emails, for example, that are going out being received. There's no way that somebody's just going to willy-nilly go through every encryption protocol, nor try and just rip off your email in the first place. There are a whole bunch of things that you shouldn't say, just like you shouldn't say things in conversation. And of course, the informality of the web causes people to do more and more
+
+[02:28:29] Art Bell:  
+Yes.
+
+[02:28:30] John A. Nolan:  
+than perhaps they might do in a company letter headed letter if it were to go out, right?
 
 [02:28:34] Art Bell:  
 Right.

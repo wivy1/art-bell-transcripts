@@ -1266,7 +1266,13 @@ Nothing special on the landing. Disembarked down a rampway. Looked back, and a b
 A perfect saucer.
 
 [01:29:49] Robert D. Miles:  
-Well, as I recall, it was you know it had the saucer shape. It had the portals. It was more rounded on the top and the bottom, like you know. And I hate to go back to the traditional saucer photography and those kind of things, but you know, I've seen images posted on the web and in different places of pictures of craft that look very similar to what I actually was aboard.
+Well, as I recall, it was you know it had the saucer shape. It had the portals. It was more rounded on the top and the bottom,
+
+[01:30:02] Art Bell:  
+Okay.
+
+[01:30:02] Robert D. Miles:  
+like you know. And I hate to go back to the traditional saucer photography and those kind of things, but you know, I've seen images posted on the web and in different places of pictures of craft that look very similar to what I actually was aboard.
 
 [01:30:18] Art Bell:  
 Robert, I want to read you something that somebody somebody named Roger sent me, who says, Hey Art, I've been following the UFO phenomena for 33 years, and I'm troubled by the fact that certain subjects can't or won't be discussed publicly, even by the UFO researchers or advocates who acknowledge them among themselves. And boy, what an example he gives! He says many UFO researchers have noted that UFOs have changed their appearance over the years. Now, it's not just the viewer's interpretation. Like in the 1970s, they were typically saucer-shaped metallic craft. Not so today. Indeed, it turns out that UFOs do indeed seem to change with the times and appear. Key line coming up here and appear as we expect them to. They appear as we expect them to. Now, that's interesting. So, could it be that your vision of what it looked like was filled by your own expectation or predisposition of what you thought it ought to be?

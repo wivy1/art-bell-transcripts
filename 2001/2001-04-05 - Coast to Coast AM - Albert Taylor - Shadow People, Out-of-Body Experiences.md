@@ -2132,8 +2132,14 @@ Hello?
 [01:58:50] Art Bell:  
 Hello?
 
+[01:58:50] Caller 12:  
+Hear me?
+
+[01:58:51] Art Bell:  
+Yes.
+
 [01:58:51] Caller 12:  
-Yes. Okay. Actually, I have three questions.
+Okay. Actually, I have three questions.
 
 [01:58:55] Albert Taylor:  
 Mm-hmm.
@@ -2633,10 +2639,10 @@ That's amazing. That's amazing. All right, wildcard line. You're on the air with
 Hello. Good morning, Albert.
 
 [02:26:45] Albert Taylor:  
-Good morning. Hi.
+Good morning.
 
 [02:26:46] Caller 18:  
-I have two real quick questions. The first one is, you know, we see people in comas, and especially Alzheimer patients. I'd like to stick on this a little bit more. In their later stages, obviously they get more and more dementia sets in, but they start to almost go into a semi-comatose state. When you're astral traveling, do you meet these people? Because you know we here on this plane look at it and we kind of wonder, you know, what's the point of all this? If these people, you know, their body functions is- the minds are gone. Do you see anything of those people traveling up there? And what would be the purpose of all that?
+Hi. I have two real quick questions. The first one is, you know, we see people in comas, and especially Alzheimer patients. I'd like to stick on this a little bit more. In their later stages, obviously they get more and more dementia sets in, but they start to almost go into a semi-comatose state. When you're astral traveling, do you meet these people? Because you know we here on this plane look at it and we kind of wonder, you know, what's the point of all this? If these people, you know, their body functions is- the minds are gone. Do you see anything of those people traveling up there? And what would be the purpose of all that?
 
 [02:27:26] Albert Taylor:  
 Well, I can say this: if I did have an encounter with someone who had a body that was failing or suffering from Alzheimer's or something like that, the physical abnormalities wouldn't transcend to their astral body, so they wouldn't be they wouldn't suffer from Alzheimer's or be handicapped in that sense. So I may and may have, I may have and may not have. Okay, but you wouldn't be able to tell by the astral form.

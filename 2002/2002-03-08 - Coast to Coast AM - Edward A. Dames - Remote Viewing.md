@@ -1805,10 +1805,10 @@ Yeah.
 Okay. I think that was what he was really wanting to know. West of the Rockies. You're on the air with Major Ed Dames. Hello.
 
 [02:18:25] Caller 9:  
-Yes, Major Dames. Yes.
+Yes, Major Dames?
 
-[02:18:28] Edward A. Dames:  
-Fire away.
+[02:18:27] Edward A. Dames:  
+Yes. Fire away.
 
 [02:18:29] Caller 9:  
 Yes. The question I have, I believe myself to be clairvoyant. I'm a 25-year police officer, and I've had a real strange thing happen to me within the last five years. You familiar with mercury lights and how they come on at dusk and of course go off when the sun comes up.
@@ -2066,7 +2066,19 @@ Tabloids.
 Tabloids, yeah. And I thought it was. It reminds me of this. These images that this guy's recording from wherever.
 
 [02:31:43] Art Bell:  
-Wow. And they began in unison to sing the same thing in a language unknown.
+Wow. And they began in unison to sing
+
+[02:31:46] Edward A. Dames:  
+Yes.
+
+[02:31:46] Art Bell:  
+the same thing
+
+[02:31:47] Edward A. Dames:  
+Yes.
+
+[02:31:47] Art Bell:  
+in a language unknown.
 
 [02:31:48] Edward A. Dames:  
 Yes.

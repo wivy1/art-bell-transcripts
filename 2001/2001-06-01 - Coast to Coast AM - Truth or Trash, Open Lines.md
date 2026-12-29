@@ -1990,7 +1990,13 @@ That's my name. I'm from Reno, Nevada.
 Your parents called you Checkmate.
 
 [01:24:54] Caller 38 (Checkmate):  
-That's correct. And I'm on a yacht in the middle of Lake Tahoe.
+That's correct.
+
+[01:24:57] Art Bell:  
+Okay.
+
+[01:24:57] Caller 38 (Checkmate):  
+And I'm on a yacht in the middle of Lake Tahoe.
 
 [01:25:00] Art Bell:  
 You're in the middle of Lake Tahoe right now?
@@ -2614,7 +2620,19 @@ Oh, it's great. I'm so. My name is Tom. I'm from New Jersey.
 Yes, Tom.
 
 [01:42:55] Caller 54 (Tom):  
-All right. Here's a story. So it's placed out here, and what happened was very eccentric, get a loner man out here in Piscataway, New Jersey. What he did was he was a strange man. Nobody by. He died in the year 1963. And when that happened, he had no family to, I guess, give away his stuff to, or in any kind of will of that nature. So his local parish or priest of that nature went over and checked out the house to, I guess, account for some of the things that he may have had. I guess to help them see if they could find some heirs to the whatever fortune. I apologize. Yes. Whatever fortune he might have, so they're going through all the stuff and they find that this guy pretty much lived like a pig, and there was you know stuff all over the place, and he seemed to have a fixation with paper, where he put paper and closed paper and this paper and there. But in between some of the paper, they found money, lots of money. They found, and it would actually add up to about $500,000. Oh my. Yeah. So they count all this and paper money. They do it. They keep. They count it. They put it aside, and what they do is they go home the next day. Well, this is the strange part is in the story. So when they come back the next day, when this preacher comes back the next day, the house is gone. There's not a splinter. There's not a board. Gone.
+All right. Here's a story. So it's placed out here, and what happened was very eccentric, get a loner man out here in Piscataway, New Jersey. What he did was he was a strange man. Nobody by. He died in the year 1963. And when that happened, he had no family to, I guess, give away his stuff to, or in any kind of will of that nature. So his local parish or priest of that nature went over and checked out the house to, I guess, account for some of the things that he may have had. I guess to help them see if they could find some heirs to the whatever fortune. I apologize. Yes. Whatever fortune he might have, so they're going through all the stuff and they find that this guy pretty much lived like a pig, and there was you know stuff all over the place, and he seemed to have a fixation with paper, where he put paper and closed paper and this paper and there. But in between some of the paper, they found money, lots of money. They found, and it actually added up to about a half a million dollars.
+
+[01:44:04] Art Bell:  
+Oh my.
+
+[01:44:05] Caller 54 (Tom):  
+Yeah. So they count all this and
+
+[01:44:09] Art Bell:  
+Paper money.
+
+[01:44:09] Caller 54 (Tom):  
+what they do is they keep, they count it. They put it aside, and what they do is they go home the next day. Well, this is the strange part is in the story. So when they come back the next day, when this preacher comes back the next day, the house is gone. There's not a splinter. There's not a board. Gone.
 
 [01:44:28] Art Bell:  
 The house is gone.

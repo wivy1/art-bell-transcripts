@@ -1011,10 +1011,10 @@ Everybody has. And they will operate within that as the refinement of their iden
 No, I'm with you.
 
 [01:08:52] Dannion Brinkley:  
-And as I came into this tunnel, I was more aware. You know, because I'm thinking, I'm trying to understand this, my nosy self is more interested than just going along with it. I have to
+And as I came into this tunnel, I was more aware. You know, because I'm thinking, I'm trying to understand this, my nosy self is more interested than just going along with it. I have to try to understand.
 
-[01:09:05] Art Bell:  
-Try. Well, see, so that's important to me. So there's something of you left.
+[01:09:04] Art Bell:  
+Well, see, so that's important to me. So there's something of you left.
 
 [01:09:09] Dannion Brinkley:  
 Yeah, that identity of Dannion Brinkley was the most skeptical, cynical. Still, he existed no matter what he had been through so far. And when he got to the end of this tunnel, he still had that identity. He could hold on to it. But I really wasn't that anymore. I wasn't.
@@ -3501,10 +3501,7 @@ Yeah, as the national currency.
 It's the acceptance of the United States dollar is the key. They have to move, and you got it. Europe's in place. Look where Europe is, and they got it. This all has to happen before the Chinese figure out what they're going to do about the Asian countries.
 
 [03:36:43] Caller 23:  
-You got that? No, really, this is something that has a little bit more gravity than just oh, it's just another NAFTA thing.
-
-[03:36:50] Dannion Brinkley:  
-No, this thing has teeth.
+You got that? No, really, this is something that has a little bit more gravity than just oh, it's just another NAFTA thing. No, this thing has teeth.
 
 [03:36:51] Dannion Brinkley:  
 This is the big one.

@@ -2218,16 +2218,28 @@ Okay.
 Yes, and what are you, sir?
 
 [01:33:24] Caller 15 (Matt):  
-I'm a rationalist, and I don't have to believe that.
+I'm, I'm a rationalist, and I don't ha-
 
 [01:33:26] Caller 23 (His Holy Eminence Junior):  
-You're a rationalist, which is a materialist, sir. Do you believe that there's a spiritual side to life? Do you believe in ESP? Do you believe in dreams?
+You're a rationalist, which is a materialist, sir.
+
+[01:33:26] Caller 15 (Matt):  
+Do you believe in astrology? How about that?
+
+[01:33:29] Caller 23 (His Holy Eminence Junior):  
+Do you believe that there's a spiritual side to life? Do you believe in ESP? Do you believe in, in dreams foretelling the future?
 
 [01:33:35] Caller 15 (Matt):  
-No, I believe in ESPN. Yeah, I think it's 24 hours a day, more reliable.
+No, I believe in ESPN, because that thing is 24 hours a day, more reliable.
+
+[01:33:36] Caller 23 (His Holy Eminence Junior):  
+Do you believe in that, or is it just darkness?
+
+[01:33:40] Art Bell:  
+Did you say-
 
 [01:33:40] Caller 23 (His Holy Eminence Junior):  
-Did you say just darkness, sir?
+Is it just darkness, sir?
 
 [01:33:41] Art Bell:  
 I think he just said he believes. I think he just said he believes in ESPN.
@@ -2395,7 +2407,13 @@ About their encounters with Bigfoot.
 Yes,
 
 [01:40:46] Caller 25 (Rory):  
-And one guy was telling me he was like 12 years old, and every spring and summer he would sleep outside. He would grab his sleeping bag, go out on the yard, and just crash the whole night. And every now and then, you know, he told me a bear would come into the yard and go through the garbage pit bins, and he would just curl up in the sleeping bag and just wait for them to go.
+And one guy was telling me he was like 12 years old, and every spring and summer he would sleep outside. He would grab his sleeping bag, go out on the yard, and just crash the whole night.
+
+[01:41:01] Art Bell:  
+Mm-hmm.
+
+[01:41:03] Caller 25 (Rory):  
+And every now and then, you know, he told me a bear would come into the yard and go through the garbage pit bins, and he would just curl up in the sleeping bag and just wait for them to go.
 
 [01:41:18] Art Bell:  
 Yes.
@@ -2413,7 +2431,13 @@ And he, you know, he peeks out from the sleeping bag, and he said, "You know, I 
 It is a sad state of affairs that one has to imagine Bigfoot resorting to dumpster diving. But okay.
 
 [01:42:28] Caller 25 (Rory):  
-And I said, "Well, what did you do then?" He said, "Well, that's when I really broke out into a cold sweat, and just he said I curled myself up into a tiny little ball and prayed that nothing was going to happen to me." And he heard it walk away, and he waited like 15 minutes and went running back inside the house, and this was like at the time when I talked to him, he was. This was like 30 years before. I mean, 30 years ago, and he said from that point on, he's never been out camping ever since.
+And I said, "Well, what did you do then?" He said, "Well, that's when I really broke out into a cold sweat, and just he said I curled myself up into a tiny little ball and prayed that nothing was going to happen to me."
+
+[01:42:44] Art Bell:  
+Mm-hmm.
+
+[01:42:45] Caller 25 (Rory):  
+And he heard it walk away, and he waited like 15 minutes and went running back inside the house, and this was like at the time when I talked to him, he was. This was like 30 years before. I mean, 30 years ago, and he said from that point on, he's never been out camping ever since.
 
 [01:43:05] Art Bell:  
 I see. Well, you know, I think that that Bigfoot is reduced to that, and if it is, there needs to be some sort of government program to help him out in some way. I mean, Bigfoot dumpster diving? Oh, please. Let's go on the phone to Texas. Hello.
@@ -2467,7 +2491,19 @@ Well, Art, can you hear me?
 Oh yeah.
 
 [01:45:41] Caller 15 (Matt):  
-Okay. Well, about the Big Bang theory is, you know, I don't, you know, science is pretty accurate about what they are, but you're talking about this like caller is saying that oh, you don't have all the steps planned out, but that doesn't mean that science doesn't have an actual, really good idea about how it is. Just because they haven't landed every single rung of the ladder doesn't mean they actually have a ladder. Like, you know what I mean? Like, we can go ahead and like talk about this. If you want to talk about like proving absolutes in a scientific manner, you really can't. However, I believe my atheism goes like this: I'm a minute-to-minute atheist, like any reasonable atheist should be, because right now, at this very moment, I have no proof that I should believe in some sort of god or some sort of religion. Because, well, even on a scientific level, there hasn't really been any kind of evidence to state that.
+Okay. Well, about the Big Bang theory is, you know, I don't, you know, science is pretty accurate about what they are, but you're talking about this like caller is saying that oh, you don't have all the steps planned out, but that doesn't mean that science doesn't have an actual, really good idea
+
+[01:45:59] Art Bell:  
+Mm-hmm.
+
+[01:45:59] Caller 15 (Matt):  
+about how it is.
+
+[01:46:00] Art Bell:  
+Right.
+
+[01:46:00] Caller 15 (Matt):  
+Just because they haven't landed every single rung of the ladder doesn't mean they actually have a ladder. Like, you know what I mean? Like, we can go ahead and like talk about this. If you want to talk about like proving absolutes in a scientific manner, you really can't. However, I believe my atheism goes like this: I'm a minute-to-minute atheist, like any reasonable atheist should be, because right now, at this very moment, I have no proof that I should believe in some sort of god or some sort of religion. Because, well, even on a scientific level, there hasn't really been any kind of evidence to state that.
 
 [01:46:42] Art Bell:  
 Okay, that's a fair comment. Why should he believe in God? Is what he's saying.
@@ -2590,7 +2626,13 @@ Yes, Art.
 Another chance.
 
 [01:52:39] Caller 28 (Deku Tree):  
-So you're an atheist, and but you have morals, right?
+So, so you're an atheist.
+
+[01:52:40] Caller 15 (Matt):  
+Okay.
+
+[01:52:42] Caller 28 (Deku Tree):  
+And, but you, you have morals, right?
 
 [01:52:45] Caller 15 (Matt):  
 Well, I mean, I think that inherently by what we experience in life and how we believe we want to go ahead and be treated-if you want to call that morals-sure, why not? I just call that everyday expectancy and whatnot. But go ahead. What's your question?

@@ -218,7 +218,13 @@ With what result?
 Well, this is the fascinating thing on the evidence, and what I should do is just back it up a little bit and say that Meier's evidence and the process around it is unique because it was actually examined by a good number of scientific experts in a variety of fields. I will give you just the reference point in terms of photographs. There were people like Robert Post from JPL Laboratory, 22 years at the lab. Michael Malin from Mars Orbiter and the you know NASA Mars Global Surveyor, the Malin Space Science Systems.
 
 [00:26:15] Art Bell:  
-I know of him well. Okay, of course.
+I know of him well.
+
+[00:26:16] Michael Horn:  
+Okay.
+
+[00:26:16] Art Bell:  
+Of course.
 
 [00:26:17] Michael Horn:  
 They were two of the people. Jim Dilettoso. There's a 23-page report on the actual physical examination.

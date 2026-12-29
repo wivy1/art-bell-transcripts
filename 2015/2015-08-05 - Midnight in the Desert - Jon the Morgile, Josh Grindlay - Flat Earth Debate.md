@@ -662,7 +662,13 @@ Oh my goodness, Jon. That is really sad to hear you say that.
 So are you suggesting the Hubble? Are you saying the Hubble? Hold it, Jon.
 
 [00:43:40] Josh Grindlay:  
-This is such a beautiful picture. Beautiful pictures of the universe, and you're saying, and this guy, this space artist. I like space art, by the way. I'm a science fiction fan. But you're saying that this is so much better than fiction, Jon. This is the real thing out there. These gorgeous images of galaxies,
+This is such a beautiful picture. Beautiful pictures of the universe, and you're saying, and this guy, this space artist. I like space art, by the way. I'm a science fiction fan. But-
+
+[00:43:48] Jon the Morgile:  
+But you're saying that whistleblowers are sad?
+
+[00:43:49] Josh Grindlay:  
+This is so much better than fiction, Jon. This is the real thing out there. These gorgeous images of galaxies,
 
 [00:43:56] Jon the Morgile:  
 Yep,
@@ -1355,13 +1361,19 @@ Pretty pictures are just a wonderful byproduct. What I call science is truth, an
 The contrived falsity is the globe model, and anybody can verify that we indeed live on a flat, stationary plane.
 
 [01:14:33] Josh Grindlay:  
-I think we've gone as far as we can go because you're.
+I think we've gone as far as we can go because you're simply not-
 
 [01:14:38] Jon the Morgile:  
-I've still got nine more points to make, but yeah, if you want to
+Oh, I've still got nine more points to make, but yeah, if you want to-
 
 [01:14:41] Josh Grindlay:  
-Well go as I told Art, this debate is interesting. It's been fun, and I respect your point of view. I'm not trying to put you down, but what I've tried to convince you of over the last hour and a half is that the real picture that all the rest of the world believes. I think you're in a very small minority, as I'm sure you must realize. And for some reason, I'm still fascinated to think about or understand whatever led you to adopt this view on such a recent timescale as six months ago. There must have been some remarkable thing that happened.
+Well-
+
+[01:14:42] Jon the Morgile:  
+Go.
+
+[01:14:42] Josh Grindlay:  
+As I told Art, this debate is interesting. It's been fun, and I respect your point of view. I'm not trying to put you down, but what I've tried to convince you of over the last hour and a half is that the real picture that all the rest of the world believes. I think you're in a very small minority, as I'm sure you must realize. And for some reason, I'm still fascinated to think about or understand whatever led you to adopt this view on such a recent timescale as six months ago. There must have been some remarkable thing that happened.
 
 [01:15:16] Jon the Morgile:  
 Yeah, there was. And again, I was simply compelled to look at the evidence and scrutinize both models and draw rational, verifiable conclusions. And I wish you would do the same thing.
@@ -1379,7 +1391,13 @@ Oh, Jon. Jon, listen. This gets to be the point where it's just not useful to di
 All right, this is that point. So you know what, Doctor? I'm going to thank. Hold on, Jon. Hold on, Doctor. I'm going to thank you for being here. I'm going to invite you back so we can do a show on everything that you do know about. And I
 
 [01:16:06] Josh Grindlay:  
-Well, I think I know everything about what this fellow Jon is talking about. But I find it very disappointing that somebody who clearly can at least articulate, but not describe very accurately, even his theory. Although I think I see the broad picture of it, it's I think just very unfortunate that one can come to such a limited view and perspective of what the real world is.
+Well, I think I know everything about what this fellow Jon is talking about. But I find it very disappointing that somebody who clearly can at least articulate-
+
+[01:16:17] Art Bell:  
+Yes.
+
+[01:16:17] Josh Grindlay:  
+But not describe very accurately, even his theory. Although I think I see the broad picture of it, it's I think just very unfortunate that one can come to such a limited view and perspective of what the real world is.
 
 [01:16:38] Jon the Morgile:  
 The irony that statement is now.

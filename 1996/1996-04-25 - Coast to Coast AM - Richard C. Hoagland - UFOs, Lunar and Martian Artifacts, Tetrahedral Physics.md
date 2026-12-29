@@ -1198,7 +1198,13 @@ All right. Yeah, I there are lots of questions about that. The rovers it says he
 Okay,
 
 [01:24:38] Richard C. Hoagland:  
-Here's what's interesting. LunaCorp, which is composed of ex-NASA and DoD people officials, all right. in a kind of a loose confederation, have been trying for the last couple three years to get funding for this idea.
+Here's what's interesting. LunaCorp, which is composed of ex-NASA and DoD people, officials, all right?
+
+[01:24:44] Art Bell:  
+Yes.
+
+[01:24:44] Richard C. Hoagland:  
+In a kind of a loose confederation, have been trying for the last couple three years to get funding for this idea.
 
 [01:24:52] Art Bell:  
 Why?

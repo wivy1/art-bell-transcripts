@@ -2309,7 +2309,13 @@ Louisville.
 Yes, turn your radio off, please. Turn off the radio.
 
 [02:38:51] Caller 25 (Larry):  
-Oh yes, okay. I'm a radio guy, just like yourself, and I'm not a ham, but you know, I fool with radios and dabble and listen to shortwave. Now I know better to keep my radio turned down, and I'm sure that the listeners will get a nice kick out of this and everything. But what happens if I turn my radio up all the way?
+Oh yes, okay. I'm a radio guy, just like yourself, and I'm not a ham, but you know, I fool with radios and dabble and listen to shortwave.
+
+[02:39:00] Art Bell:  
+Right.
+
+[02:39:01] Caller 25 (Larry):  
+Now I know better to keep my radio turned down, and I'm sure that the listeners will get a nice kick out of this and everything. But what happens if I turn my radio up all the way?
 
 [02:39:14] Art Bell:  
 Well, it would be repeating what you and I are saying six seconds later, and it would be horrendously confusing for you.

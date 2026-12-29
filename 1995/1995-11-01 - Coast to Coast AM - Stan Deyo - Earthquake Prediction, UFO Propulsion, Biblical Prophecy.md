@@ -990,7 +990,13 @@ There's too many right-wing nuts in this country. Somebody'd bump me off for the
 You know, actually, when it comes right down to it, and you look at the violence that has been done in America, there has been more violence done by left-wing lunatics.
 
 [00:58:35] Caller 11:  
-What? Oh, absolutely, Mr. Bell. This is a right-wing country. What are you talking about?
+What?
+
+[00:58:36] Art Bell:  
+Oh, absolutely.
+
+[00:58:37] Caller 11:  
+Mr. Bell, this is a right-wing country. What are you talking about?
 
 [00:58:42] Art Bell:  
 No, this is a generally- this is- this is a generally mid- a very- a middle-of-the-road, slightly conservative country. That's what this is from your perspective on the very far, fringy left.
@@ -1414,10 +1420,28 @@ Right.
 Okay.
 
 [01:18:37] Art Bell:  
-I know. Okay. I appreciate the call, sir. Okay, bye-bye. Thank you. First-time caller line, you're on the air.
+I know.
+
+[01:18:38] Caller 15:  
+Okay.
+
+[01:18:38] Art Bell:  
+I appreciate the call, sir.
+
+[01:18:39] Caller 15:  
+Okay, bye-bye.
+
+[01:18:40] Art Bell:  
+Thank you. First-time caller line, you're on the air.
 
 [01:18:44] Caller 16 (Dominic):  
-Hey, Art. Yes, my name is Dominic. I used to drive cab in Las Vegas.
+Hey, Art.
+
+[01:18:45] Art Bell:  
+Yes.
+
+[01:18:46] Caller 16 (Dominic):  
+My name is Dominic. I used to drive cab in Las Vegas.
 
 [01:18:48] Art Bell:  
 Oh yes,

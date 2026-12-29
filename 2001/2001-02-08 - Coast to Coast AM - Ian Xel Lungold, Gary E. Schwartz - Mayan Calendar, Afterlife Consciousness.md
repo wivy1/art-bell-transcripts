@@ -1766,10 +1766,22 @@ Yes. In fact, one of the
 Wait a minute. Let me finish.
 
 [02:22:23] Gary E. Schwartz:  
-No, no, no. I'm telling you, we agree with you. I totally agree with you. Okay.
+No, no, no. I'm telling you, we agree with you.
+
+[02:22:25] Caller 3 (Michael):  
+Okay.
+
+[02:22:25] Gary E. Schwartz:  
+I totally agree with you.
 
 [02:22:26] Caller 3 (Michael):  
-So we're with you. So the medium, just as I can go to Art Bell's computer and take down information that he is not downloading. The medium could also do that from Linda's mother and get the information without there being.
+Okay.
+
+[02:22:26] Gary E. Schwartz:  
+So we're with you.
+
+[02:22:27] Caller 3 (Michael):  
+So the medium, the medium, just as I can go to Art Bell's computer and take down information that he is not downloading. The medium could also do that from Linda's mother and get the information without there being.
 
 [02:22:40] Gary E. Schwartz:  
 We're on the same page.
@@ -2321,7 +2333,13 @@ Exactly. In fact, one of the things that we therefore propose, one of the deep i
 All right, back to the phones. West of the Rockies. You're on the air with Dr. Schwartz. Hi.
 
 [02:55:53] Caller 8 (Joy):  
-Hi. This is Joy in Honolulu. Hello. Oh, it's blessed to have you back, Art.
+Hi. This is Joy in Honolulu.
+
+[02:55:55] Art Bell:  
+Hello.
+
+[02:55:56] Caller 8 (Joy):  
+Oh, it's blessed to have you back, Art.
 
 [02:55:57] Art Bell:  
 Thank you.
@@ -2735,10 +2753,10 @@ Oh, I'm well aware. I interviewed Robert Monroe before he passed on.
 Did you really?
 
 [03:20:38] Art Bell:  
-Yes. Okay.
+Yes.
 
 [03:20:38] Gary E. Schwartz:  
-Well, I know Linda and I know a person by the name of Bruce Moen very well, and Bruce Moen has a website. He's also written at least three books on traveling to the afterlife. He's an engineer by training, scientifically oriented, and he's very interested in helping people develop their capacity to relate to the kinds of things that your caller is relating to, and I would say that's certainly one avenue to pursue.
+Okay. Well, I know Linda and I know a person by the name of Bruce Moen very well, and Bruce Moen has a website. He's also written at least three books on traveling to the afterlife. He's an engineer by training, scientifically oriented, and he's very interested in helping people develop their capacity to relate to the kinds of things that your caller is relating to, and I would say that's certainly one avenue to pursue.
 
 [03:21:09] Art Bell:  
 All right, very good. Wildcard line, you're on the air with Dr. Schwartz. Good morning.

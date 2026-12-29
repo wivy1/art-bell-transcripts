@@ -590,10 +590,10 @@ That is correct.
 And so you're only you're using a Geiger counter as you would use, say, a random number generator, something like that.
 
 [01:03:05] M. R. Franks:  
-Sure.
+Sure. Sure.
 
-[01:03:06] Art Bell:  
-Sure. Okay. I'm trying to understand all of this, professor. So bear with me. It's not easy stuff. We're at the bottom of the hour. We're going to take a break here. And I'll try and think about all of this, and then you should too. This sounds like tough stuff, but we're on our way to solving a lot of problems. How about all of that which we don't understand? These miracles, this magic. I'm Art Bell, and this is Coast to Coast AM.
+[01:03:07] Art Bell:  
+Okay. I'm trying to understand all of this, professor. So bear with me. It's not easy stuff. We're at the bottom of the hour. We're going to take a break here. And I'll try and think about all of this, and then you should too. This sounds like tough stuff, but we're on our way to solving a lot of problems. How about all of that which we don't understand? These miracles, this magic. I'm Art Bell, and this is Coast to Coast AM.
 
 [01:03:37] Ross Mitchell (recording):  
 To access the audio archives of Coast to Coast AM, log on to `coasttocoastam.com`. Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222 or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.

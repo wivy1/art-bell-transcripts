@@ -724,16 +724,16 @@ I'd like to add there that they are only open during normal business hours.
 Normal business hours. What about other places?
 
 [00:52:20] Gregory Little:  
-Oh, Amazon. You've actually got a link on your.
+Oh, Amazon. You've actually got a link on your website for Amazon.
 
 [00:52:23] Art Bell:  
 Oh, okay. So Amazon.
 
 [00:52:24] Gregory Little:  
-Oh, absolutely. All right.
+Oh, absolutely.
 
-[00:52:26] Art Bell:  
-All right. These mound builders who thought there was a heaven and hell. You mentioned something about. Just out of curiosity, you need not answer. You think there is a heaven and hell?
+[00:52:25] Art Bell:  
+All right. All right. These mound builders who thought there was a heaven and hell. You mentioned something about. Just out of curiosity, you need not answer. You think there is a heaven and hell?
 
 [00:52:39] Gregory Little:  
 Yes.
@@ -1333,13 +1333,13 @@ Well, it's you know all we have in this is just belief, and because I can't prov
 He calls himself a Christian, obviously, and yet he cursed as though he was some sort of black magician. You know.
 
 [01:21:54] Gregory Little:  
-Yeah.
+Yeah. I understand.
 
 [01:21:55] Caller 4:  
-I understand. It's taking it to such an extreme. It's like the two ends of the net, and he's just sitting there on the end of them. Yeah.
+It's taking it to such an extreme. It's like the two ends have met, and he's just sitting there on the end of them.
 
-[01:22:02] Gregory Little:  
-You may be right that we do determine. I know we determine the future, but when it comes to reality or what's going to occur, I don't know. It's possible. It's an interesting thought. I don't want a white man in a beard, though. I'll take Dolly Parton sitting there.
+[01:22:01] Gregory Little:  
+Yeah. You may- you may be right that we do determine. I know we determine the future, but when it comes to reality or what's going to occur, I don't know. It's possible. It's an interesting thought. I don't want a white man in a beard, though. I'll take Dolly Parton sitting there.
 
 [01:22:23] Caller 4:  
 Well, you see, I think about like a guest that had Pam Reynolds, who was dead for an hour and had an experience out of her body, and how she saw people that she knew, people that she didn't know. She had sort of a, you know, image of herself simply sort of being there. And she said, you know, she knew she saw a lot of people she didn't know. You know, they could have been people she knew from past lives or what have you. But it's just, you know, she went into it knowing what was going to happen, and she had a good experience.
@@ -1522,16 +1522,22 @@ Well,
 J.C. said that also.
 
 [01:33:35] Art Bell:  
-If you wish to look at the half full glass of water in this area, then you might just imagine that proof of evil, perhaps is proof of good as well in some way. You can't have one without the other.
+If you wish to look at the half full glass of water in this area, then you might just imagine that proof of evil, perhaps is proof of good as well in some way.
 
-[01:33:51] Gregory Little:  
-Right, exactly.
+[01:33:48] Gregory Little:  
+Ah, yeah, absolutely. You can't have one without the other.
 
-[01:33:52] Art Bell:  
-First-time caller line, you're on the air with Doctor Greg Little.
+[01:33:51] Art Bell:  
+Right, exactly. First-time caller line, you're on the air with Doctor Greg Little. Hi.
 
-[01:33:54] Caller 6 (Eric):  
-Hi, Doctor Little. Hello. All right. My name, well, is Eric, and I used to be a professional archaeologist. I have a master's in anthropology from Washington University, and there are a couple of things I kind of wanted to go toe to toe with you.
+[01:33:55] Caller 6 (Eric):  
+Doctor Little, hello.
+
+[01:33:56] Gregory Little:  
+Hi.
+
+[01:33:57] Caller 6 (Eric):  
+My name, well, is Eric, and I used to be a professional archaeologist. I have a master's in anthropology from Washington University, and there are a couple of things I kind of wanted to go toe to toe with you.
 
 [01:34:09] Gregory Little:  
 Okay.

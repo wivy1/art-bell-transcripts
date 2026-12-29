@@ -496,7 +496,13 @@ It's number 54.
 Number 54. Thank you.
 
 [00:28:19] Art Bell:  
-You're very welcome. That's pretty freaky stuff. Atlanta would be the center of this new place, huh? That's a new one. That's really a new one, folks. First-time caller line, you're on the air. Good morning. Yeah. Turn your radio off, please.
+You're very welcome. That's pretty freaky stuff. Atlanta would be the center of this new place, huh? That's a new one. That's really a new one, folks. First-time caller line, you're on the air. Good morning.
+
+[00:28:41] Caller 10 (Jim):  
+Yeah.
+
+[00:28:41] Art Bell:  
+Hel- uh, turn your radio off, please.
 
 [00:28:42] Caller 10 (Jim):  
 Turn it off, Rondo. I'm on.
@@ -2629,7 +2635,13 @@ Assuming I'm a government employee and not like a contractor who's doing project
 So you could take about three months of IOUs.
 
 [01:54:01] Caller 42 (John):  
-Yes. And then I would have to find another job,
+Yes.
+
+[01:54:02] Art Bell:  
+Hmm.
+
+[01:54:03] Caller 42 (John):  
+And then I would have to find another job,
 
 [01:54:06] Art Bell:  
 And possibly another state. I really appreciate your call. It's prediction number 86.
@@ -3448,10 +3460,10 @@ I appreciate your call and your prediction is number 100. Hope it doesn't come t
 Hello.
 
 [02:32:12] Art Bell:  
-Yes, sir. All right.
+Yes, sir.
 
 [02:32:13] Caller 57:  
-How are you?
+Art, how are you?
 
 [02:32:14] Art Bell:  
 I'm fine.

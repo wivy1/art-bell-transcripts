@@ -411,10 +411,16 @@ But answer your question. I think my last. I think your last caller kind of stol
 Just out of curiosity, which one would that be?
 
 [00:31:15] Caller 7:  
-You know, I don't know. I hadn't thought that far ahead yet. I think if I were God, I would make sure there was only one. And you know, maybe in the long run, that would have saved us a lot of grief throughout history. Because oh, hey! Listen, a lot of people have died in the name of religion, and various gods.
+You know, I don't know. I hadn't thought that far ahead yet. I think if I were God, I would make sure there was only one. And you know, maybe in the long run, that would have saved us a lot of grief throughout history. Because, you know-
 
-[00:31:32] Art Bell:  
-Absolutely. All right. Thank you very much. And various gods. Oh, yes. People always killing their god's name. You can't get to something as serious as killing without invoking God, whatever God. God's word in this hand and a gun in this hand. That's how it's done. First-time caller line. You're on the air. Hello.
+[00:31:28] Art Bell:  
+Oh, hey! Listen-
+
+[00:31:29] Caller 7:  
+A lot of people have died in the name of religion.
+
+[00:31:31] Art Bell:  
+And various gods. Absolutely. All right. Thank you very much. And various gods. Oh, yes. People always kill in their god's name. You can't get to something as serious as killing without invoking God, whatever God. God's word in this hand and a gun in this hand. That's how it's done. First-time caller line. You're on the air. Hello.
 
 [00:31:54] Caller 8 (Bernie):  
 Ah, good evening, Art.

@@ -973,17 +973,20 @@ And backwards, she says, "They've seen us. They're full of eyes." In other words
 [00:42:44] Kathleen Willey (reversed recording):  
 That's him. That's all of all of you. That's him. That's all of all of you.
 
-[00:42:48] Art Bell:  
-Okay. Yes. Okay. Indeed.
+[00:42:48] David John Oates:  
+Okay?
+
+[00:42:49] Art Bell:  
+Yes. Okay, indeed.
 
 [00:42:50] Kathleen Willey (reversed recording):  
 All of all of you.
 
 [00:42:51] Art Bell:  
-Yeah, that's very clear. Just do it at normal speed. Okay.
+Yeah, that's very clear. Just do it at normal speed.
 
 [00:42:54] David John Oates:  
-All right. And now I'm kind of moving through these fairly quickly, and here we, because I'm anxious to get on to Malin and Dames, which is the real
+Okay. All right. And now I'm kind of moving through these fairly quickly, and here we, because I'm anxious to get on to Malin and Dames, which is the real
 
 [00:43:02] Art Bell:  
 Meat of everything.
@@ -2910,7 +2913,19 @@ Well, I tell you what, I'm gonna have an open mind, but listening to some of you
 All right. I appreciate the call, sir. Thank you. Yeah, we're speeding towards something. I don't think there's any question about that, and the weather change is part of that. Are we the reason for it, or is it something that is occurring to us without our input? East of the Rockies, you're on the air.
 
 [02:30:32] Caller 5 (Dominic):  
-Hi, Art. Dominic from New York. Yes. I loved your show tonight. But, you remember I talked to you about we keep drilling, taking oil out of the earth. Yes. I think that that's something to do with all of our El Nino and all the weather conditions that we're having. It can't take things out of the spirit and say,
+Hi, Art. Dominic from New York.
+
+[02:30:34] Art Bell:  
+Yes.
+
+[02:30:35] Caller 5 (Dominic):  
+I loved your show tonight. But, you remember I talked to you about we keep drilling, taking oil out of the earth?
+
+[02:30:41] Art Bell:  
+Yes.
+
+[02:30:42] Caller 5 (Dominic):  
+I think that that's something to do with all of our El Nino and all the weather conditions that we're having. It can't take things out of the spirit and say,
 
 [02:30:52] Art Bell:  
 Well, look, it could well be. Oil is burned or is used as energy, and then converted to heat, which goes into the atmosphere.
@@ -3126,16 +3141,28 @@ Where will you be?
 And when will I be?
 
 [02:43:04] Caller 10 (Mike):  
-Oh, I also emailed James Redfield. You mentioned you might like to have him as a guest. Thank you. And mentioned that you'd like to have him on. He hasn't gotten back to me, but if he does, I'll email you and let you know.
+Oh, I also emailed James Redfield. You mentioned you might like to have him as a guest.
+
+[02:43:09] Art Bell:  
+Thank you.
+
+[02:43:09] Caller 10 (Mike):  
+And mentioned that you'd like to have him on. He hasn't gotten back to me, but if he does, I'll email you and let you know.
 
 [02:43:14] Art Bell:  
-What I would hope is that. Did you send me a number for James Redfield?
+What I would hope is that. Did you send me a number?
+
+[02:43:19] Caller 10 (Mike):  
+For James Redfield?
+
+[02:43:20] Art Bell:  
+Yes.
 
 [02:43:20] Caller 10 (Mike):  
-Yes. No.
+No.
 
 [02:43:21] Art Bell:  
-See,
+Yeah, see,
 
 [02:43:22] Caller 10 (Mike):  
 I've got his email address. I can send that to you, if you'd like.

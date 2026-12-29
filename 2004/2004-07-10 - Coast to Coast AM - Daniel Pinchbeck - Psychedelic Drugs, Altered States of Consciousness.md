@@ -884,7 +884,13 @@ And I in the dream I was at the top of a skyscraper, and I uncovered an occult c
 Yes.
 
 [01:30:31] Daniel Pinchbeck:  
-And I was a kind of undercover agent, and I stumbled on this thing. And then they chased me out. I was on 42nd Street, and these two kind of assassins came up to me, and they said, "Tomorrow we're going to kill you, your girlfriend, and your baby." I woke up, you know, immediately after that. It was the morning, and had tremendous anxiety over this ultrasound that Laura was going to do. And up until then, you know, the pregnancy had seemed absolutely normal. And when she did the ultrasound that day, it turned out that the baby had a slight handicap. I mean, she's now three years old. She's a very beautiful child, but she does have a slight handicap-a kind of limited range of motion in her arms. And I believe that was punishment for trespassing and going after knowledge without a kind of traditional support structure and a basis. And I believe that.
+And I was a kind of undercover agent, and I stumbled on this thing. And then they chased me out. I was on 42nd Street, and these two kind of assassins came up to me, and they said, "Tomorrow we're going to kill you, your girlfriend, and your baby." I woke up, you know, immediately after that. It was the morning, and had tremendous anxiety over this ultrasound that Laura was going to do. And up until then, you know, the pregnancy had seemed absolutely normal. And when she did the ultrasound that day, it turned out that the baby had a slight handicap. I mean, she's now three years old. She's a very beautiful child, but she does have a slight handicap-a kind of limited range of motion in her arms.
+
+[01:31:09] Art Bell:  
+Wow.
+
+[01:31:09] Daniel Pinchbeck:  
+And I believe that was punishment for trespassing and going after knowledge without a kind of traditional support structure and a basis. And I believe that.
 
 [01:31:21] Art Bell:  
 Well, how do you come to that conclusion? I mean, how do you come to the conclusion that with any amount of training or understanding of what you're doing, that it would have been all right. I mean, that's such a severe, God, that's a severe punishment, Daniel. You really, that's a lot of guilt to carry around, my friend. If you really believe that,
@@ -1466,7 +1472,25 @@ You know. So I had never thought of the gray alien abduction stuff as anything m
 We probably tried to imagine ourselves in the far future, and there you are.
 
 [02:16:36] Daniel Pinchbeck:  
-Right, but actually, I mean, I think that I mean I'm much more interested in the idea that Jose Arguelles puts forth that the future will be actually post-technological. That technology is a kind of bridging mechanism to get us from one state of consciousness to another. And I think that actually these entities are they're almost like kind of cosmic bacteria, and they are functioning on the level of consciousness very much like a different kind of virus or bacteria that are going to break down levels of densified consciousness that aren't ready for this transitional shift.
+Right, but actually, I mean, I think that I mean I'm much more interested in the idea that Jose Arguelles puts forth that the future will be actually post-technological. That technology is a kind of
+
+[02:16:44] Art Bell:  
+Yes.
+
+[02:16:44] Daniel Pinchbeck:  
+bridging mechanism
+
+[02:16:45] Art Bell:  
+Yes.
+
+[02:16:45] Daniel Pinchbeck:  
+to get us from one state of consciousness to another.
+
+[02:16:47] Art Bell:  
+Uh-huh.
+
+[02:16:47] Daniel Pinchbeck:  
+And I think that actually these entities are they're almost like kind of cosmic bacteria, and they are functioning on the level of consciousness very much like a different kind of virus or bacteria that are going to break down levels of densified consciousness that aren't ready for this transitional shift.
 
 [02:17:13] Art Bell:  
 Whew! That's quite a view of the Grays. Now I'm going to jump, and then we're going to go to the phones. But I can't resist this question because it'll answer so much for so many people. I suppose DMT. Once you got past the terrifying stage, and you got to the joyful, incredible, hard to describe with any words stage.

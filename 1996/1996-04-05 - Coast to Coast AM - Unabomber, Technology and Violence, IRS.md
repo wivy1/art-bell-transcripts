@@ -83,7 +83,19 @@ Do you have any preferences? You know what I'm talking about, don't you? When I 
 Yeah, I've heard they had like those super huge stations that they used to use to block messages from the West.
 
 [00:26:56] Art Bell:  
-Well, that plus issue their own propaganda. But see, they don't have a lot to do these days, and you know you can get to them pretty reasonably. So that was our idea.
+Well, that plus issue their own propaganda.
+
+[00:27:00] Caller 2:  
+Yeah.
+
+[00:27:00] Art Bell:  
+But see, they don't have a lot to do these days.
+
+[00:27:04] Caller 2:  
+Yeah.
+
+[00:27:04] Art Bell:  
+And you know you can get to them pretty reasonably. So that was our idea.
 
 [00:27:08] Caller 2:  
 Yeah, they probably need the cash too.

@@ -1175,7 +1175,13 @@ About the Antarctica ice shelf, how it fell into the ocean and everything.
 The Larsen B ice shelves are actually just completely disintegrated and fell into the ocean. Then up at the North Pole, they're expecting a new ocean soon. Yes.
 
 [01:04:51] Caller 11 (Willie):  
-Mm-hmm. Well, here in Missouri, we usually have pretty harsh winters, and all year this year, we've had no winter, no snow whatsoever. And I've got a theory.
+Mm-hmm. Well, here in Missouri, we usually have pretty harsh winters, and all year this year, we've had no winter.
+
+[01:05:03] Art Bell:  
+Yeah.
+
+[01:05:03] Caller 11 (Willie):  
+No snow whatsoever. And I've got a theory.
 
 [01:05:05] Art Bell:  
 I know we're having a drought all across the country.
@@ -1673,7 +1679,19 @@ I'm just very curious. I saw a couple a few years ago, and that to me is exactly
 And what did they look like?
 
 [01:19:01] Caller 13 (Jeffrey):  
-The objects that I saw were probably about the size of a beach ball, and they were seen. I saw these in Illinois, and there were other people witnessing this as well, myriad people. And actually, it traveled at an alarming rate of speed. It was at a distance and looked very small. Actually, looked like a light.
+The objects that I saw were probably about the size of a beach ball.
+
+[01:19:08] Art Bell:  
+Yeah.
+
+[01:19:08] Caller 13 (Jeffrey):  
+And they were seen. I saw these in Illinois.
+
+[01:19:10] Art Bell:  
+Right.
+
+[01:19:10] Caller 13 (Jeffrey):  
+And there were other people witnessing this as well, myriad people. And actually, it traveled at an alarming rate of speed. It was at a distance and looked very small. Actually, looked like a light.
 
 [01:19:22] Art Bell:  
 Well, you want me to throw you a curve in the whole thing?
@@ -3505,7 +3523,19 @@ There are people who are doing work with mirrors, hard scientific work in terms 
 Ooh.
 
 [02:45:17] Art Bell:  
-So I'm not saying that it was not past lives that you were seeing, but it may be that your mindset, because you were working in that area, naturally, you know, made your brain say to yourself, "Hey, past lives."
+So I'm not saying that it was not past lives that you were seeing, but
+
+[02:45:22] Caller 31 (Debbie):  
+Yeah.
+
+[02:45:23] Art Bell:  
+it may be that your mindset, because you were working in that area, naturally,
+
+[02:45:28] Caller 31 (Debbie):  
+Right.
+
+[02:45:28] Art Bell:  
+you know, made your brain say to yourself, "Hey, past lives."
 
 [02:45:31] Caller 31 (Debbie):  
 Right.

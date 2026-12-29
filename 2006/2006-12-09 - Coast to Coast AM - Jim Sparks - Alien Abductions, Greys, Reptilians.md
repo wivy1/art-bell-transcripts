@@ -1127,11 +1127,8 @@ There are a number of scientists who think that we may already have reached it.
 [02:30:06] Jim Sparks:  
 We got a shot.
 
-[02:30:07] Jim Sparks:  
-There,
-
-[02:30:07] Art Bell:  
-We're very close.
+[02:30:06] Art Bell:  
+If we're not there, we're very close.
 
 [02:30:08] Jim Sparks:  
 We got a shot. We got a shot. We still have a shot. We're close, but we have a shot, and that's the rainforest. But that's the planet is having a hard time. We've attacked her arms and her legs. The only thing left is the torso, and the lungs of the planet is the rainforest. That's the first place. That I've got a plan for this whole thing that came through them that I can share. That would work, but nonetheless, with Doug, he as so he got to know me as a person, and I kept from telling these things, and without going into a lot of details, would be kind of neat for him to put in his words too. He just got had this it sparked this immediate interest in him to produce a video regarding the phenomena and my involvement with it as an abductee, and he just just instantly like a light switch hit him to involve what he to involve his company at the time and his business at the time in producing a video, and and we did called The Visitor Phenomenon.

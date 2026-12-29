@@ -1724,10 +1724,13 @@ Well, I think really we still have a very nebulous date. Dr. Robert Schoch from 
 How much older?
 
 [01:29:07] Caroline Davies:  
-I could say anything from maybe 10,000 years older to beyond.
+I could say anything from maybe 10,000 years older to
 
-[01:29:14] Caroline Davies:  
-My particular feeling about this subject is that over the past maybe 5 to 10 years, there have been areas in different parts of the world where anthropologists, geologists, and other disciplines besides archaeologists have and Egyptologists have been going and discovering that we have actually miscalculated a lot of our history and put dates on things that weren't really accurate. And I have a feeling, maybe you know, any time from the next year to three or four, that there will be so much that's come forward in the public eye of realization that we have been miscalculating our history and who we are.
+[01:29:13] Art Bell:  
+Wow.
+
+[01:29:13] Caroline Davies:  
+Beyond. My particular feeling about this subject is that over the past maybe 5 to 10 years, there have been areas in different parts of the world where anthropologists, geologists, and other disciplines besides archaeologists have and Egyptologists have been going and discovering that we have actually miscalculated a lot of our history and put dates on things that weren't really accurate. And I have a feeling, maybe you know, any time from the next year to three or four, that there will be so much that's come forward in the public eye of realization that we have been miscalculating our history and who we are.
 
 [01:29:58] Art Bell:  
 How could we miss it by that much?

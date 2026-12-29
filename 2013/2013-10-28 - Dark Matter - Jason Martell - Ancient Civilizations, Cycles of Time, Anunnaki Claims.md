@@ -324,7 +324,13 @@ Well, we look like them. They look like us. I mean, essentially.
 Okay, these were done. Obviously, I'm not looking at them. I mean, basically in stick form, or it had to be a little better than that because you're describing it as a her.
 
 [00:53:53] Jason Martell:  
-Right. So what they did was the person who could create these drawings was called a scribe, and he used something called a stylus, which looks like an oversized screwdriver, and they would twist it and turn it to make the text in wet clay. And accompanying that, we still don't know how they did this, but they would take a piece of wet clay and carve in reverse these intricate little figurines and pictures. So they're not just stick figures; there are you know detailed figures and art. But they would carve it in reverse. Sorry, Art. They would carve it in reverse, and then when you pressed it into another piece of wet clay, it would leave the positive imprint. So it was very fascinating that they were able to even do that on such a-
+Right. So what they did was the person who could create these drawings was called a scribe, and he used something called a stylus, which looks like an oversized screwdriver,
+
+[00:54:04] Art Bell:  
+Right.
+
+[00:54:04] Jason Martell:  
+and they would twist it and turn it to make the text in wet clay. And accompanying that, we still don't know how they did this, but they would take a piece of wet clay and carve in reverse these intricate little figurines and pictures. So they're not just stick figures; there are you know detailed figures and art. But they would carve it in reverse. Sorry, Art. They would carve it in reverse, and then when you pressed it into another piece of wet clay, it would leave the positive imprint. So it was very fascinating that they were able to even do that on such a-
 
 [00:54:40] Art Bell:  
 All right. How were you able to, or how was anybody able to discern it was a female?
@@ -693,7 +699,13 @@ Well, Art, there are over 30 cultures that were aware of this large cycle of tim
 All right? That issue aside for a second of the second sun, although we'll come back to it. But Planet X, would you regard Planet X as essentially a rogue planet that visits on a very long orbital time, like 25,000 years, something like that?
 
 [01:35:37] Jason Martell:  
-Right. Well, I think the orbital pattern that is talked about in some of these ancient Sumerian texts is they give it a 3,600-year orbit around our sun. We look at the Sumerian evidence and see that they had a very advanced math system based on two numbers, six and ten. So the Sumerians had mathematical constructs and diagrams that showed how they were able to divide into very small numbers and very large numbers. Some of these numbers ticked up into the billions. So one of the numbers that they used was 360. They were the first ones to designate 360 degrees to a circle. Now, if you just take a string and attach it to a stick, put the stick into the dirt and outstretch that string, and then walk around, you know, you create a circle. But they were the first ones to actually designate 360 degrees, and they called it a shar, which meant a complete circle. So they gave the reference of Nibiru, this Planet X, as having a shar of 3,600 years, which meant a complete orbit.
+Right. Well, I think the orbital pattern that is talked about in some of these ancient Sumerian texts is they give it a 3,600-year orbit around our sun.
+
+[01:35:49] Art Bell:  
+Oh.
+
+[01:35:50] Jason Martell:  
+We look at the Sumerian evidence and see that they had a very advanced math system based on two numbers, six and ten. So the Sumerians had mathematical constructs and diagrams that showed how they were able to divide into very small numbers and very large numbers. Some of these numbers ticked up into the billions. So one of the numbers that they used was 360. They were the first ones to designate 360 degrees to a circle. Now, if you just take a string and attach it to a stick, put the stick into the dirt and outstretch that string, and then walk around, you know, you create a circle. But they were the first ones to actually designate 360 degrees, and they called it a shar, which meant a complete circle. So they gave the reference of Nibiru, this Planet X, as having a shar of 3,600 years, which meant a complete orbit.
 
 [01:36:54] Art Bell:  
 Mm hmm. So let's see, 3,600 years. So it would come and visit every 3,600 years, presumably at roughly the same distance from the Earth.
@@ -765,7 +777,13 @@ Yeah, I mean, we're essentially talking about a collision between one of the moo
 Well, I think John was hoping that Planet X is no longer with us; that it is that all that's left of it now is the asteroid belt.
 
 [01:51:47] Jason Martell:  
-Right. Well, there was a very excellent researcher, Dr. Thomas Van Flandern, and a good friend of mine that unfortunately passed away a little while ago, and he wrote a book called "The Exploded Planet Hypothesis." And you know, essentially, when we look at all of the other planets in our system, even our moon, we see extensive fragmentation from meteorites and comets and various things. So it's very possible that there was you know some type of a large you know event in the past that caused a lot of these potholes and things that we see not only on our moon but on some of the other planets.
+Right. Well, there was a very excellent researcher, Dr. Thomas Van Flandern, and a good friend of mine that unfortunately passed away a little while ago, and he wrote a book called "The Exploded Planet Hypothesis."
+
+[01:52:01] Art Bell:  
+Mm-hmm.
+
+[01:52:02] Jason Martell:  
+And you know, essentially, when we look at all of the other planets in our system, even our moon, we see extensive fragmentation from meteorites and comets and various things. So it's very possible that there was you know some type of a large you know event in the past that caused a lot of these potholes and things that we see not only on our moon but on some of the other planets.
 
 [01:52:31] Art Bell:  
 Okay. You have mentioned here something about a discovery that was made, something 2,000 years old, some kind of mechanism found in 1901 by divers. What was that?

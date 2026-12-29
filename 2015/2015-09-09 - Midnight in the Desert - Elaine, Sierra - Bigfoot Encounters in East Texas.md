@@ -293,7 +293,13 @@ Art, I have tried. Believe me, I have tried. My son set up, you know, video came
 Really?
 
 [00:24:08] Elaine:  
-Yeah. And my son saw me. He said, "Did you unplug the camera?" I said, "No." And he said, "Well, it keeps getting unplugged." And if there's and he doesn't come around either. You know, I've sat up all night trying putting food out there, trying to see him. I never see him. I he was. I had a puppy that was an aggressive dog, and she would bark and when he would come around. And so one night, my son and I saw the dog run towards the road and turn around and come back and run under the house. I said he's out there. So I told my son, I said, "Don't shine the light out there until we open the door and we're on the front porch." And so we opened the door, went on the front porch, shined the light straight ahead with a million power light, and there he was. He was hiding behind a big round bale of hay, and you could see him from his middle of his face up, and his eyes were yellow; they were glowing in the light. Right. And he just slowly, slowly sank down behind the hay bale.
+Yeah. And my son saw me. He said, "Did you unplug the camera?" I said, "No." And he said, "Well, it keeps getting unplugged." And if there's and he doesn't come around either. You know, I've sat up all night trying putting food out there, trying to see him. I never see him. I he was. I had a puppy that was an aggressive dog, and she would bark and when he would come around. And so one night, my son and I saw the dog run towards the road and turn around and come back and run under the house. I said he's out there. So I told my son, I said, "Don't shine the light out there until we open the door and we're on the front porch." And so we opened the door, went on the front porch, shined the light straight ahead with a million power light,
+
+[00:25:00] Art Bell:  
+Right.
+
+[00:25:01] Elaine:  
+and there he was. He was hiding behind a big round bale of hay, and you could see him from his middle of his face up, and his eyes were yellow; they were glowing in the light. Right. And he just slowly, slowly sank down behind the hay bale.
 
 [00:25:23] Art Bell:  
 Do you think of this creature as gentle in any way?
@@ -428,7 +434,13 @@ I'm curious. Was it general knowledge in your little area that these creatures i
 Very few people talk about it, Art.
 
 [00:35:54] Art Bell:  
-Mm-hmm. Here's somebody who, John, who says, "I'm from East Texas. It also has been known as the Boggy Creek Monster too. I heard these noises growing up." So East Texas, Elaine, seems to be a real hotspot for Bigfoot reports and creature reports of the kind that you're talking about. Were you aware of that?
+Mm-hmm. Here's somebody who, John, who says, "I'm from East Texas. It also has been known as the Boggy Creek Monster too. I heard these noises growing up." So East Texas, Elaine, seems to be a real hotspot for Bigfoot reports and creature reports of the kind that you're talking about.
+
+[00:36:21] Elaine:  
+Mm-hmm.
+
+[00:36:22] Art Bell:  
+Were you aware of that?
 
 [00:36:24] Elaine:  
 Well, I was after I saw the first one that big brown one.
@@ -748,7 +760,13 @@ Of course.
 How about communication, Elaine? Has it ever tried to communicate to you? Do you believe?
 
 [00:57:37] Elaine:  
-Yes, yes, he has. When we first met, he tried to talk love talk to me. It was like a bird singing and you know, and it had so much feeling in it. I thought, oh my gosh, this thing is got a crush on me. I got to get out of here, you know. And that's when I started boarding up my windows. And I bought wood and I made walls where the windows were. And I have a few windows that are still open, but they're covered with fall and stuff. But throughout the years, you know, come to Texas, lose your teeth and get sick. So I don't think he has a crush on me anymore. But
+Yes, yes, he has.
+
+[00:57:39] Art Bell:  
+How?
+
+[00:57:39] Elaine:  
+When we first met, he tried to talk love talk to me. It was like a bird singing and you know, and it had so much feeling in it. I thought, oh my gosh, this thing is got a crush on me. I got to get out of here, you know. And that's when I started boarding up my windows. And I bought wood and I made walls where the windows were. And I have a few windows that are still open, but they're covered with fall and stuff. But throughout the years, you know, come to Texas, lose your teeth and get sick. So I don't think he has a crush on me anymore. But
 
 [00:58:19] Art Bell:  
 You know, again, I honestly think that if you wanted to hoax this up, you could have done it. It doesn't sound like a hoax to me. Doesn't sound like you're hoaxing anybody. And why did you finally decide to come on the radio?
@@ -1189,7 +1207,13 @@ Welcome back on the air. It's great to hear you.
 Great to be here.
 
 [01:28:46] Caller 7 (Max):  
-Elaine, I actually have a background of about 20 plus years researching these animals and have had the privilege, I would say, of interacting with them in the wild here in the Pacific Northwest. I used to work a lot with the BFRO. So a lot of the stuff you're saying sounds sounds pretty familiar. And I will say, this is not the first case I've ever heard of where Bigfoots are wearing clothes of different sorts. I've heard of a case on the Pacific Northwest coast of a Sasquatch or Bigfoot, there on the coastal region, wearing what looked kind of like a rain slicker over his shoulders-not necessarily putting it on over the head and arms as a human would, but certainly propping it over their back. I've heard of that before, so certainly not the first there.
+Elaine, I actually have a background of about 20 plus years researching these animals and have had the privilege, I would say, of interacting with them in the wild here in the Pacific Northwest. I used to work a lot with the BFRO. So a lot of the stuff you're saying sounds sounds pretty familiar. And I will say, this is not the first case I've ever heard of where Bigfoots are wearing clothes of different sorts.
+
+[01:29:13] Art Bell:  
+Really?
+
+[01:29:13] Caller 7 (Max):  
+I've heard of a case on the Pacific Northwest coast of a Sasquatch or Bigfoot, there on the coastal region, wearing what looked kind of like a rain slicker over his shoulders-not necessarily putting it on over the head and arms as a human would, but certainly propping it over their back. I've heard of that before, so certainly not the first there.
 
 [01:29:36] Elaine:  
 Yeah. Well, it kind of surprised me because my little boy said, "Wow, what was that?" You know, and you could see the hair down below the shirt, and he was tall. I mean, and then the blue shirt-I thought, "Wow, I just remember the blue flannel shirt." He must have took it off somebody's clothesline.

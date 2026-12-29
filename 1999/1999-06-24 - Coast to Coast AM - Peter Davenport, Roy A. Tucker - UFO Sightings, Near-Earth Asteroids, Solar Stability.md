@@ -2862,10 +2862,16 @@ Okay, well that could be sporadic E mixed with F layer.
 Right. And then what had happened? I noticed throughout the day, well not even throughout the day, over a short period of time, relatively within an hour, it went and shifted over to from Washington over to Utah, over to Colorado, and then back down to Arizona, and then it was really strange that that one from Scotland got-
 
 [03:10:28] Art Bell:  
-Well, you know, I guess we can't rule out the possibility that this cloud of ice crystals at that kind of altitude could have some sort of-
+Well, you know, I guess we can't rule out the possibility that this cloud of ice crystals at that kind of altitude could-
+
+[03:10:35] Caller 11 (Eric):  
+Exactly.
+
+[03:10:36] Art Bell:  
+Could have some sort of-
 
 [03:10:36] Caller 11 (Eric):  
-I did. I looked at the weather map and the jet stream. If you look at the jet stream, and if those high-altitude clouds are at that altitude, they're going to be affected. They don't. They'd almost have to follow the jet stream, and it would be in that particular pattern from the north, dropping down to the south a little bit, and then going back.
+Because I did. I looked at the weather map and the jet stream. If you look at the jet stream, and if those high-altitude clouds are at that altitude, they're going to be affected. They don't. They'd almost have to follow the jet stream, and it would be in that particular pattern from the north, dropping down to the south a little bit, and then going back.
 
 [03:10:57] Art Bell:  
 So it's a point well made. I can't rule it out. Roy, Any comments?

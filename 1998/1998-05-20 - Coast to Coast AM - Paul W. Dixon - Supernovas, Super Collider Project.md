@@ -821,10 +821,10 @@ Well, if you look at a recent article in the Physics Review, it showed then that
 Well, in the creation of the atomic bomb, we have not only used two in anger, but we have detonated many, many, many tests. The recent, most recent being by India. So, if we look at the possibility of a de Sitter space penetration, it's almost incomprehensible to imagine it could be done, and we won't do it.
 
 [01:18:25] Paul W. Dixon:  
-Again, this is what many people have said. They said, "Well, we have a kind of tendency, a sort of tendency then in our species to sort of plunge ahead." Right? That's what you're saying,
+Again, this is what many people have said. They said, "Well, we have a kind of tendency, a sort of tendency then in our species to sort of plunge ahead." Right? That's what you're saying, plunge ahead.
 
 [01:18:37] Art Bell:  
-Plunge ahead. Yes, sir. That's what I'm saying.
+Yes, sir. That's what I'm saying.
 
 [01:18:39] Paul W. Dixon:  
 And regardless of any consequences, and so I'm saying then, in the light of our understanding of the de Sitter space, we should take some time out to consider it before we plunge ahead. I think it's only then the weight of public opinion which can stop this kind of development. If everyone is concerned, then it will be stopped.
@@ -1172,7 +1172,19 @@ Well, yes, if I understand correctly, in other words, that energy could be harne
 Right. Okay. It would be a negative effect.
 
 [01:52:07] Art Bell:  
-So he's not saying don't do it. Ultimately, he's just saying let's think about it. Yes.
+So he's not saying don't do it. Ultimately,
+
+[01:52:09] Caller 11:  
+Okay.
+
+[01:52:09] Art Bell:  
+He's just saying, let-
+
+[01:52:10] Caller 11:  
+Let's think about it.
+
+[01:52:11] Art Bell:  
+Yes.
 
 [01:52:12] Caller 11:  
 I gotcha. Okay. Because they're doing this sort of without doing too many tests or anything.

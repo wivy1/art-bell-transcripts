@@ -752,10 +752,16 @@ Yes, a truck, a utility truck, had actually ran a red light and hit my car.
 I have never dreamed I died. I mean, you know, like an accident or anything like that. So I can understand you would take that as a forewarning.
 
 [00:38:23] Karen:  
-Well, it was the realness of the dream in which I took it as a forewarning. If it were just a, you know, a typical dream, like my parents had told me, you know, that when- after the birth of, you know, of me and my sister, that you know that it was a common thing for mothers, you know, to have dreams that something was going to happen to their children, but not necessarily to themselves. And so they thought that maybe it was just along that line. But because of the realness of this dream and the realness of other dreams that had actually come true for me, then I knew that this was something a little bit more than just a typical dream. Does that make sense?
+Well, it was the realness of the dream in which I took it as a forewarning. If it were just a, you know, a typical dream, like my parents had told me, you know, that when- after the birth of, you know, of me and my sister, that you know that it was a common thing for mothers, you know, to have dreams that something was going to happen to their children, but not necessarily to themselves. And so they thought that maybe it was just along that line. But because of the realness of this dream and the realness of other dreams that had actually come true for me, then I knew that this was something a little bit more than just a typical dream.
+
+[00:38:59] Art Bell:  
+All right.
+
+[00:38:59] Karen:  
+Does that make sense?
 
 [00:39:00] Art Bell:  
-Yes. So, you had the dream.
+Yes. So you had the dream.
 
 [00:39:02] Karen:  
 So I had the dream, and so for months, you know, I was driving around, watching, you know, for this car, trying to be extra careful and everything, and making turns and stuff, and finally, you know, I would say when my son was probably about six or seven months old, you know, I just decided, you know, I can't live my life scared forever, and just forget about it. You know, it probably really was just a dream.
@@ -1190,10 +1196,16 @@ As I was listening to them talking and you know, having them show me, you know, 
 Your children, your husband.
 
 [01:01:51] Karen:  
-Yeah, well, the spirits, in talking to me, my guides, in talking to me, seem to be pulling me away, and you know, in their talking. But then I began to think about my husband and my son. You know, I had only had one child at the time, and he was about seven or eight months old.
+Yeah, well, the spirits, in talking to me, my guides, in talking to me, seem to be pulling me away, and you know, in their talking. But then I began to think about my husband and my son. You know, I had only had one child at the time,
+
+[01:02:05] Art Bell:  
+Right.
+
+[01:02:05] Karen:  
+And he was about seven or eight months old.
 
 [01:02:07] Art Bell:  
-Right. Right.
+Right.
 
 [01:02:08] Karen:  
 And I was thinking about my mom, and I just thought, you know, the first one that I thought of was my son. You know, he was so young, and I just felt that I couldn't leave him. My husband at the time, you know, had been working all the time. He really didn't have much experience or patience in actually caring for a son, and so I was really frightened about what was going to happen to him. My mom, when I was growing up, she had always said, you know, that if anything ever happened to her children, then she would just climb into bed and she'd never get up again. And for running through my mind, it's like you know, there's absolutely no way that I can be dead. You know, these people, I need these people, and these, you know, these people, I felt needed me at the time. And you know, my husband, I was definitely concerned about him and how he would handle things, and I was given an understanding as far as what would happen to them. They were, you know, they were trying to tell me, you know, "Don't worry about it. This is just you know your human side. You know you're just having a difficult time getting rid of your human shell."

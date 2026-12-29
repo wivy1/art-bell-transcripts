@@ -40,10 +40,16 @@ And how long did you see it from start to finish?
 At least a minute. I mean, there were two of us in the car. We were so excited. We go, "Oh my God, I can't believe what that is!" And it's the brightness of the orange was-it was like if you look.
 
 [00:11:05] Peter Davenport:  
-So you saw it at 2:30 to 2:35 hours on Tuesday morning, the 23rd of February '99. Okay. At least a minute. Okay. That was this morning. A minute is too long.
+So you saw it at 2:30 to 2:35 hours on Tuesday morning, the 23rd of February '99. Okay. At least a minute. Okay. That was this morning. A minute is too long, Art.
 
 [00:11:20] Art Bell:  
-I know. Yeah, I know. I'm telling you, Peter. I'm telling you.
+I know. Yeah, I know. I'm telling you, Peter.
+
+[00:11:22] Peter Davenport:  
+You know.
+
+[00:11:22] Art Bell:  
+I'm telling you.
 
 [00:11:23] Peter Davenport:  
 I have had conversation. I try to be as polite as I can when I talk to some of these skeptical scientists, people who put themselves in the ivory towers, and I'm polite as I can when I talk to them. But just this evening, actually, I sent out an e-message to a very skilled astronomer with whom I'm working closely on a certain project, and I asked him whether an object their cameras succeeded in photographing for 45 seconds or so had a label. Had they put a label on it yet?
@@ -287,10 +293,10 @@ Yeah, I was wondering if you remember me calling up late, doing my late predicti
 I recall something about that. Yes.
 
 [00:42:28] Caller 1 (Paula):  
-And you thought it would be Elizabeth Dole.
+And you thought it would be Elizabeth Dole, you know.
 
 [00:42:29] Art Bell:  
-Yes.
+Yes. Yes.
 
 [00:42:30] Caller 1 (Paula):  
 That it might be.

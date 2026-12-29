@@ -209,7 +209,13 @@ Yeah, I could, Art. I could talk to you probably for an hour or two about climat
 From time to time. Yeah,
 
 [00:26:46] Caller 5 (Mark):  
-There was a truck driver that called in. Excuse me. There was a truck driver that called into his show. Oh gosh, back in June or something. Yeah. Right.
+There was a truck driver that called in. Excuse me. There was a truck driver that called into his show. Oh gosh, back in June or something.
+
+[00:26:55] Art Bell:  
+Yeah.
+
+[00:26:55] Caller 5 (Mark):  
+July.
 
 [00:26:56] Art Bell:  
 Yeah.

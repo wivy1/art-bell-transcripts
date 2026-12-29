@@ -812,10 +812,10 @@ All right, 40 reasons why dogs are better than women. Actually, 39. There's one 
 Hello, can you hear me?
 
 [01:50:01] Art Bell:  
-I hear you. Yeah.
+I hear you. Yes.
 
 [01:50:02] Caller 9 (Steve):  
-I'm calling from Daytona Beach, Florida. This is Steve.
+Yeah, I'm calling from Daytona Beach, Florida. This is Steve.
 
 [01:50:04] Art Bell:  
 Hi, Steve.

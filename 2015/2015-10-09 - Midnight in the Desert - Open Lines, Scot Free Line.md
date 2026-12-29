@@ -148,8 +148,8 @@ Ah, it was marijuana.
 [00:25:19] Art Bell:  
 Marijuana. Okay, so stoked with marijuana, you're traveling through Mississippi.
 
-[00:25:24] Caller 2:  
-Marijuana.
+[00:25:23] Caller 2:  
+We were stoked with marijuana.
 
 [00:25:25] Art Bell:  
 Not a bright idea.
@@ -1523,7 +1523,13 @@ Man, what a story!
 What I put together from it.
 
 [01:25:05] Art Bell:  
-Gotcha. Thank you so very much, and take care. Wow. You know, this is why people believe in this sort of thing because it does happen, and it happens again and again and again and again. So, yes, after a while, you begin to believe that there are things beyond our physical, material existence. There are, and that's why we do this show. Those are the big questions-the really, really, really big questions. Don't you think? Let's go to Denver, Colorado, and say hello. You're on the air.
+Gotcha. Thank you so very much, and-
+
+[01:25:08] Caller 20 (Jack):  
+Yeah.
+
+[01:25:09] Art Bell:  
+And take care. Wow. You know, this is why people believe in this sort of thing because it does happen, and it happens again and again and again and again. So, yes, after a while, you begin to believe that there are things beyond our physical, material existence. There are, and that's why we do this show. Those are the big questions-the really, really, really big questions. Don't you think? Let's go to Denver, Colorado, and say hello. You're on the air.
 
 [01:25:42] Caller 21 (Matt):  
 Hey, Art.
@@ -2126,7 +2132,7 @@ Famous last words, literally.
 Yeah, I. But honestly, it scares me to this day, and I think about it sometimes. But I, for some reason, I just didn't pull the trigger. But I had it pointed right at his face, and he was probably about 35 feet.
 
 [01:54:46] Art Bell:  
-And you were doing this? Why? Why were you pointing at him?
+And you were doing this? Why? Why were you pointing at him now?
 
 [01:54:51] Caller 25:  
 Just being joking.

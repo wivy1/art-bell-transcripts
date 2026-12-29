@@ -91,10 +91,16 @@ Now what we hope it doesn't do is blow up.
 Do you recall? I think it was Africa, wherever it was. There was a lake in which-
 
 [00:24:59] Peter Ward:  
+Nyos.
+
+[00:25:00] Art Bell:  
+There you go.
+
+[00:25:00] Peter Ward:  
 Lake Nyos, 1982. Yeah, very-
 
 [00:25:03] Art Bell:  
-Right. Well, that methane apparently was on the floor of the lake, or somehow stored and then released all at once. Right.
+Right. Well, that methane- that methane apparently was on the floor of the lake, or somehow stored and then released all at once. Right.
 
 [00:25:12] Peter Ward:  
 Yep, it's just a great big burp, and that burp was both methane and carbon dioxide, and it killed 2,000 people and 8,000 cows. And they were much more worried about the cows initially because that's the whole economy. But what in one night, and it's just a silent, awful killer. But Ryskin talks about this. This guy from Northwestern University had it been pure methane, and his thought is, if the Black Sea burps out its methane content, prevailing winds blow it up over China, a lightning strike hits, and it takes China off the map because you've burned it completely out of existence.

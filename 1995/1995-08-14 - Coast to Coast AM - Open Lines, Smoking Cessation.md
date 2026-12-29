@@ -683,10 +683,22 @@ Well, that's debated.
 Well, no, he was saying that according to this UN Convention on the Rights of the Child, the child would have rights pretty much on equal footing with adults.
 
 [00:52:55] Art Bell:  
-The convention Hillary is going to, sir, is on women. On women.
+The convention Hillary is going to, sir, is on-
+
+[00:52:58] Caller 10 (Todd):  
+Oh, women.
+
+[00:52:58] Art Bell:  
+On women.
 
 [00:52:59] Caller 10 (Todd):  
-Yes. Okay. Anyway, on the UN Convention on the Rights of the Child, the child would be able to watch whatever they wanted, ostensibly, and so this V-chip would be in contravention of the UN treaty.
+Yes. Okay.
+
+[00:53:00] Art Bell:  
+Mm-hmm.
+
+[00:53:01] Caller 10 (Todd):  
+Anyway, on the UN Convention on the Rights of the Child, the child would be able to watch whatever they wanted, ostensibly, and so this V-chip would be in contravention of the UN treaty.
 
 [00:53:11] Art Bell:  
 I never thought about that.
@@ -2166,8 +2178,11 @@ The patch, yeah.
 [01:58:01] Caller 31 (Doug):  
 Ah, you know they're coming now. Three different strength.
 
+[01:58:04] Art Bell:  
+I know.
+
 [01:58:05] Caller 31 (Doug):  
-I know. Well, you gotta try the seven or the fourteen. Probably would make you sick.
+Well, you ought to try the seven or the fourteen. Probably would make you sick.
 
 [01:58:09] Art Bell:  
 I know. That's next trick. But you know, they're like $58 a box, something like that.

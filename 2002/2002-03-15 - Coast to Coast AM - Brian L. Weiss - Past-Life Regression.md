@@ -376,10 +376,10 @@ Launches typically produce a spiral effect, and a lot of times with rainbow-like
 Is that after the launch this spiral effect happens?
 
 [00:42:05] Art Bell:  
-Yes, the spiral effect, of course, because you know by then it's just about dark outright. It's just about the perfect time to observe. It's twilight, which means that up there where the missile is, it's in full sunlight, and so the trail it's leaving, which does leave multiple color swirls, multiple color swirls. Is that what you saw? Did you see colors in the swirls?
+Yes, the spiral effect, of course, because you know by then it's just about dark outright. It's just about the perfect time to observe. It's twilight, which means that up there where the missile is, it's in full sunlight, and so the trail it's leaving, which does leave multiple color swirls, multiple color swirls. Is that what you saw?
 
-[00:42:31] Caller 6 (Alexandra):  
-Yes.
+[00:42:28] Caller 6 (Alexandra):  
+Did you see colors in the swirls? Yes.
 
 [00:42:32] Art Bell:  
 Yes. Okay, I'm laying money on the fact that what we've got reported here is the launch from Vandenberg and the successful destruction. I might add of that missile that you saw and it threw out three decoys, and they nailed it anyway. How do you feel about the U.S. developing space-based defenses like this? Good idea or bad?

@@ -74,7 +74,13 @@ Yes, I do.
 Yeah, became a sun.
 
 [00:28:56] Caller 1:  
-And plus, there could be other tragic effects, not just this turning into a sun, but if the plutonium were to turn into a solid mass, then this mass could possibly work its way back Earth, and I guess fall down upon the Earth, causing all kinds of havoc. And I'll get off the air if you can answer any of those questions.
+And plus, there could be other tragic effects, not just this turning into a sun, but if the plutonium were to turn into a solid mass,
+
+[00:29:10] Art Bell:  
+Mm-hmm.
+
+[00:29:11] Caller 1:  
+then this mass could possibly work its way back to Earth, and I guess fall down upon the Earth, causing all kinds of havoc. And I'll get off the air if you can answer any of those questions.
 
 [00:29:25] Art Bell:  
 I'll do it again. Thank you very much. Actually, tonight's guest will shed, I'm sure, some light on that. My initial pass or guess would be, unless the spacecraft with the plutonium on board were to set off a chain reaction, which is I'm sure what fear is, you know, a chain nuclear type reaction that would envelop the entire planet, which is now on the edge of becoming a sun, and suddenly cause it to erupt into a sun on the 2010. Well, probably not. I mean, the amount of plutonium we're going to crash into Jupiter is not really that significant, unless you know, unless Jupiter's right there on the edge and it's about to become a sun. In which case, probably any sort of event like something crashing into it or whatever all else could also cause the same thing. Wouldn't it be weird to look up in the sky and see two suns? There are certainly systems that have two or even three suns that would be visible from the surface of the planet. Now, talk about a weather change! That'd do it. Wildcard line, you are on the air. Hello there.
@@ -833,7 +839,13 @@ Runs right down from Andros Island. So you're only, you're not the the buoys wou
 So you would contend then that the storm, as it approached, would be electrically discharged and thusly weakened, and so you have a way of not of either weakening or turning a hurricane.
 
 [01:18:24] James McCanney:  
-Great. The other possibility, which is probably more viable, is to get up above it with a satellite, and shine laser beams down through it and ionize that air with laser beams, thusly causing electrical paths that diffuse the hurricane, and so those are a couple methods that you could use. I actually presented this.
+Great. The other possibility, which is probably more viable, is to get up above it with a satellite, and shine laser beams down through it and ionize that air with laser beams, thusly causing electrical paths
+
+[01:18:40] Art Bell:  
+Huh.
+
+[01:18:41] James McCanney:  
+that diffuse the hurricane, and so those are a couple methods that you could use. I actually presented this.
 
 [01:18:45] Art Bell:  
 Well, how would you imagine that the Russians would stand technically stand by their claim to be able to create a cyclone? It would probably be the opposite of what you're talking about.
@@ -863,7 +875,19 @@ And how do you form two hurricanes across the same path? Didn't you just use tha
 That's a very good point. I've often wondered about that myself. Doesn't the energy essentially get used up as the hurricane passes and have one pass in exactly the same place? It was very odd.
 
 [01:20:56] James McCanney:  
-Yeah, and just not more than a day later. It wasn't like two weeks later. It was a couple days, but the simple calculation is that the energy of evaporation, and of course the ocean is slightly cooler when that hurricane passes, and that's because this air is rushing over it, sucking off the warmer water, so it leaves it cooler. But that's not the energy that drives the hurricane. We're talking, you know, as far as energy equation, there's no balance at all. Nowhere near the energy to provide that hurricane with the energy it needs to be a hurricane.
+Yeah, and just not more than a day later. It wasn't like two weeks later. It was a couple days, but the simple calculation is that the energy of evaporation, and of course the ocean is slightly cooler when that hurricane passes, and that's because this air is rushing over it,
+
+[01:21:18] Art Bell:  
+Right.
+
+[01:21:18] James McCanney:  
+sucking off the warmer water,
+
+[01:21:20] Art Bell:  
+Right.
+
+[01:21:21] James McCanney:  
+so it leaves it cooler. But that's not the energy that drives the hurricane. We're talking, you know, as far as energy equation, there's no balance at all. Nowhere near the energy to provide that hurricane with the energy it needs to be a hurricane.
 
 [01:21:35] Art Bell:  
 Does the fact that the physics involved is as you suggest, and not as traditional meteorologists suggest account for the lack of accuracy of their predictions. In other words, they've never been able to get science right of weather. Now I know it's going to irritate the hell out of a lot of people, but I mean they really haven't. They get it wrong a lot.

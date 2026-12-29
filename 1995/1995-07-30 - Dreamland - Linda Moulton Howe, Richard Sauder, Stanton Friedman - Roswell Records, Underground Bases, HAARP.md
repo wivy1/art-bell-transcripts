@@ -555,7 +555,13 @@ All right, I've got a dumb question for you.
 Sure.
 
 [01:00:32] Art Bell:  
-What would happen? Well, I guess it's a two-parter. First of all, what is the deepest tunnel going down hole? I guess you'd call it that. Anybody has that you're aware of, Doug?
+What would happen? Well, I guess it's a two-parter. First of all, what is the deepest tunnel going down, hole, I guess you'd call it, that-
+
+[01:00:42] Richard Sauder:  
+Yeah.
+
+[01:00:42] Art Bell:  
+Anybody has, that you're aware of, dug?
 
 [01:00:46] Richard Sauder:  
 Well, the mining industry, for example, in South Africa, their gold mines is much just 3 miles underground.

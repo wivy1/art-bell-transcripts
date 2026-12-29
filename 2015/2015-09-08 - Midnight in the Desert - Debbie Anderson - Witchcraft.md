@@ -161,7 +161,13 @@ Okay. Is it possible to kill with witchcraft?
 I certainly believe so.
 
 [00:14:30] Art Bell:  
-Oh my. Okay, all right. That is a very, very, very serious power then, isn't it?
+Oh my.
+
+[00:14:31] Debbie Anderson:  
+Yes.
+
+[00:14:31] Art Bell:  
+Okay, all right. That is a very, very, very serious power then, isn't it?
 
 [00:14:37] Debbie Anderson:  
 Yes, it is and fortunately it's one that has to be developed over a long time it's not something that someone can just get buy a book read it and be able to do and it's a power that if you are good enough to actually do it you are smart enough to very rarely if ever, use it.
@@ -857,7 +863,13 @@ Feel free to call again. Now there inevitably are people like this: people who a
 No, I'm not a Satanist. I don't believe in Satan. I don't believe in that evil dark side. To be a Satanist, you actually have to be a Christian or a Jew or a Muslim because those are the religions that believe in Satan. Sorry,
 
 [00:57:27] Art Bell:  
-I know you know that. That's why I made that the first question for Blanche Barton because I was going to go right there. You know, you can't believe in one without believing in the other. But she was too smart for me. She hit me with a no right away. Just almost broke my heart. All right, so that sounded like really good advice. Service to others, all good stuff, and it really does work. But when you're faced with, well, all right, let's look at your work. When you're faced with defending a criminal, an alleged criminal,
+I know you know that. That's why I made that the first question for Blanche Barton
+
+[00:57:33] Debbie Anderson:  
+Yeah.
+
+[00:57:33] Art Bell:  
+because I was going to go right there. You know, you can't believe in one without believing in the other. But she was too smart for me. She hit me with a no right away. Just almost broke my heart. All right, so that sounded like really good advice. Service to others, all good stuff, and it really does work. But when you're faced with, well, all right, let's look at your work. When you're faced with defending a criminal, an alleged criminal,
 
 [00:58:09] Debbie Anderson:  
 An alleged criminal, yes.
@@ -878,10 +890,16 @@ There are.
 I mean, wouldn't that be the pot calling the kettle black?
 
 [00:59:03] Debbie Anderson:  
-Oh, absolutely,
+Oh, absolutely. Absolutely.
 
 [00:59:05] Art Bell:  
-Especially in D.C. All right, let me ask you about love spells. People mostly don't want to kill other people, thank goodness. Although it certainly does occur more frequently, they're interested in something. I don't want to say more mundane because not really. Love is a very, very powerful thing, and if you're in love with somebody and it's unrequited, you know it's not returned. You might be tempted to go to somebody like Debbie, like you, and ask if a love spell could be conjured. Could it, and would it work?
+Especially in D.C.
+
+[00:59:07] Debbie Anderson:  
+Yes.
+
+[00:59:07] Art Bell:  
+All right, let me ask you about love spells. People mostly don't want to kill other people, thank goodness. Although it certainly does occur more frequently, they're interested in something. I don't want to say more mundane because not really. Love is a very, very powerful thing, and if you're in love with somebody and it's unrequited, you know it's not returned. You might be tempted to go to somebody like Debbie, like you, and ask if a love spell could be conjured. Could it, and would it work?
 
 [00:59:46] Debbie Anderson:  
 Theoretically, yes. Would I do it? No.
@@ -1271,7 +1289,19 @@ Okay, and then you have you do have ethics then, right? And you're an attorney, 
 Dean, I thought I had hard questions.
 
 [01:25:03] Debbie Anderson:  
-Number one, there a person is not is can be charged with first degree murder. They are not a first degree murderer until a judge or jury has made that determination. I look at the law in the following way: it does not matter what the person may or may not have done; it matters what the government can prove, and that is the basis of our law. It's what can be proven beyond a reasonable doubt in a court of law.
+Number one, there a person is not is can be charged with first degree murder. They are not a first degree murderer until
+
+[01:25:12] Art Bell:  
+Convicted.
+
+[01:25:12] Debbie Anderson:  
+a judge or jury has made that determination.
+
+[01:25:16] Art Bell:  
+Right.
+
+[01:25:17] Debbie Anderson:  
+I look at the law in the following way: it does not matter what the person may or may not have done; it matters what the government can prove, and that is the basis of our law. It's what can be proven beyond a reasonable doubt in a court of law.
 
 [01:25:39] Caller 7:  
 True, but
@@ -1843,7 +1873,19 @@ Oh, sure.
 Of course. Yes, you can't lie, but in presenting what's called a very zealous defense, it gets pretty close.
 
 [01:49:50] Debbie Anderson:  
-Yes, it can get close. We are the only profession, Art, that is self regulating. Doctors are regulated by the state. Engineers, professional engineers are regulated by the state. Accountants are. Nurses are. We've got. We are self regulating through our state bars, and that is something that we never want to have changed. So we actually are fairly strict. But there are yes, you can. One of the tricks in effective lawyering is to know where that line is and to push right up against it, but not to go over it.
+Yes, it can get close. We are the only profession, Art, that is self regulating. Doctors are regulated by the state. Engineers, professional engineers are regulated by the state. Accountants are. Nurses are.
+
+[01:50:06] Art Bell:  
+We've got the bar.
+
+[01:50:07] Debbie Anderson:  
+We are self regulating through our state bars,
+
+[01:50:10] Art Bell:  
+Yeah.
+
+[01:50:11] Debbie Anderson:  
+and that is something that we never want to have changed. So we actually are fairly strict. But there are yes, you can. One of the tricks in effective lawyering is to know where that line is and to push right up against it, but not to go over it.
 
 [01:50:30] Art Bell:  
 Boy, that's got to be a tight, tight rope to walk at times.

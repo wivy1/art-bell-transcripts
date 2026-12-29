@@ -134,7 +134,10 @@ Because of our security precautions.
 We don't X-ray stored. You're really wrong, sir. The baggage you carry on, that's X-rayed. You walk through a little thing to be sure you're not carrying a knife or a gun or something, and so you're taken care of. Even the baggage you check is taken care of. But things being shipped, they're not.
 
 [00:23:34] Caller 2 (Jim):  
-Well, that's debatable, but I believe no, it's not.
+Well, that's debatable, but I believe they are.
+
+[00:23:36] Art Bell:  
+No, it's not.
 
 [00:23:38] Art Bell:  
 No, it's not.

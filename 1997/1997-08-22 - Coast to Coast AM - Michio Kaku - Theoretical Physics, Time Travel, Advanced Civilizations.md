@@ -1152,7 +1152,19 @@ Then it takes energy.
 All right. Well, let's for the sake of this conversation. Let us say that we had the available energy, and we created something like a stargate. What assurance do we have that the other end? Of course, they landed on a nice sandy planet somewhere or another. What assurance do we have that we would land anywhere at all? Wouldn't the great likelihood be that we would land in the vacuum of space, someplace?
 
 [02:09:26] Michio Kaku:  
-Yeah, you would have to open up the stargate in a very careful way, so that you know where the other end is going to be. Precisely. Or you'd end up in the middle of a planet, or a sun, or star, or something like that. Right. You don't want to wind up in the middle of another sun, someplace. So that's why you know you would have to solve these equations in a very precise way that at the present time we're not smart enough. You know the equations are well defined. We're not smart enough. No one on Earth, no physicist on Earth, is yet smart enough to solve all these equations to give you all the predictions as to what happens when space warps and holes open up and stuff like that. Okay.
+Yeah, you would have to open up the stargate in a very careful way,
+
+[02:09:30] Art Bell:  
+Indeed.
+
+[02:09:30] Michio Kaku:  
+So that you know where the other end is going to be.
+
+[02:09:34] Art Bell:  
+Precisely. Or you'd end up in the middle of a planet, or a sun, or-
+
+[02:09:38] Michio Kaku:  
+Star, or something like that. Right. You don't want to wind up in the middle of another sun, someplace. So that's why you know you would have to solve these equations in a very precise way that at the present time we're not smart enough. You know the equations are well defined. We're not smart enough. No one on Earth, no physicist on Earth, is yet smart enough to solve all these equations to give you all the predictions as to what happens when space warps and holes open up and stuff like that. Okay.
 
 [02:10:02] Art Bell:  
 One other question: Would it once opened, theoretically, would it remain open to come from the other side to this side?
@@ -1350,7 +1362,13 @@ Well, at least 10,000 years until it becomes as radioactive as the surrounding. 
 That's the way we think of it. All right, Wildcard Line, you're on the air with Dr. Kaku. Hi.
 
 [02:30:18] Caller 5 (Rick):  
-Hi, I'm Rick from Madison, Wisconsin. Yes, sir. Dr. Kaku, how appropriate that you should mention the solar thing because that's really the point of my question. I like to ask a little less theoretical question. A number of years ago, I read a book by Gerard K. O'Neill. It was called Colonizing Space. I believe it was published first in 1972.
+Hi, I'm Rick from Madison, Wisconsin.
+
+[02:30:21] Art Bell:  
+Yes, sir.
+
+[02:30:22] Caller 5 (Rick):  
+Dr. Kaku, how appropriate that you should mention the solar thing because that's really the point of my question. I like to ask a little less theoretical question. A number of years ago, I read a book by Gerard K. O'Neill. It was called Colonizing Space. I believe it was published first in 1972.
 
 [02:30:40] Michio Kaku:  
 That's right. He was a Princeton astrophysicist. He died a few years ago.
@@ -1647,7 +1665,13 @@ Yes, it's a pleasure to really to listen to this program and the doctor on your 
 Oh yes, I'm well aware of that. Yes.
 
 [02:51:10] Caller 9 (Robert):  
-Yeah, and he is now developing a laptop computer with a crank.
+Yeah, and he is now developing a laptop-
+
+[02:51:14] Art Bell:  
+Computer.
+
+[02:51:15] Caller 9 (Robert):  
+With a crank.
 
 [02:51:15] Art Bell:  
 Yes, I know.
@@ -1887,7 +1911,13 @@ But it has been pointed out to me by the New York Times, in fact, that there are
 Take it or leave it, right? East of the Rockies, you're on the air with Dr. Kaku. Hi.
 
 [03:10:40] Caller 12:  
-Hi, Harrisburg, Pennsylvania. Yes, sir. Dr. Kaku, explain your analysis of the damaged nuclear reactor at Three Mile Island and how it can go critical again or even melt down.
+Hi, Harrisburg, Pennsylvania.
+
+[03:10:43] Art Bell:  
+Yes, sir?
+
+[03:10:44] Caller 12:  
+Dr. Kaku, explain your analysis of the damaged nuclear reactor at Three Mile Island and how it can go critical again or even melt down.
 
 [03:10:52] Michio Kaku:  
 Yeah, people don't realize that accidents that happen sometimes just keep on going. Like Chernobyl, for example, the reactor actually goes critical when it rains. It went critical last year. I was shocked when the Reuters news wire service carried the story, but there it was. Rainwater will slow down neutrons, and slow neutrons can fission more than fast neutrons, which is you know the opposite of common sense. So when it rains, water seeps into the core at Chernobyl, reflects the neutrons, slows them down, and the chain reaction starts up again. And radiation levels soared by a factor of 10.

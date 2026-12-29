@@ -1220,7 +1220,7 @@ All right, good enough. Wildcard line, you are on the air with Major Ed Dames.
 Well, hi there, it's a pleasure to speak with both of you gentlemen. My name is Joan. I'm calling from Tucson, Arizona, and living this close to the border, illegal immigration is a big concern of mine. This country's being invaded, so I was curious if Mr. Dames and his remote viewing had any predictions or had seen anything about the geopolitical future of the country. If we were going to become balkanized, if we were going to form this North American Union that some are advocating, if there was going to be a civil war, possibly.
 
 [02:21:05] Edward A. Dames:  
-No, my focus has been almost exclusively on geophysics and ecocide considerations. And frankly, geopolitically, the only thing I know for sure is that trying to learn how to speak Mandarin. If you can.
+No, my focus has been almost exclusively on geophysics and ecocide considerations. And frankly, geopolitically, the only thing I know for sure is that-try to learn how to speak Mandarin, if you can.
 
 [02:21:24] Art Bell:  
 That's right. You speak fluent Chinese, Mandarin, right?

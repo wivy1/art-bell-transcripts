@@ -891,10 +891,10 @@ That's beautifully put poetry. We can remember that.
 Fine, but how does that translate to some coherent gathering of these photons that would represent something that we loosely call consciousness?
 
 [00:54:56] Gary E. Schwartz:  
-Well, here's what neuroscience assumes, and it's an assumption. Neuroscience assumes that our brains are biological systems that allow us to see and hear and think and so on.
+Well, here's what neuroscience assumes, and it's an assumption. Neuroscience assumes that our brains are biological systems that allow us to see and hear and think and so on. Right?
 
 [00:55:13] Art Bell:  
-Right. Right. Yes.
+Right. Yes.
 
 [00:55:14] Gary E. Schwartz:  
 That's the normal assumption.
@@ -1370,10 +1370,10 @@ Oh, I wonder why that happens. I mean, is it a some sort of something in the min
 Well, I think it's more than that. Let me tell you what. Have you heard of what's called PTSD, which is post-traumatic stress disorder?
 
 [01:21:55] Art Bell:  
-Yes, I know about it. Yes. Okay.
+Yes, I know about it. Yes.
 
 [01:21:57] Gary E. Schwartz:  
-Well, I believe that I and I think you and many others suffer from what I call a PESD, which is a post-education stress disorder. Okay. Here's what happened to me.
+Okay. Well, I believe that I and I think you and many others suffer from what I call a PESD, which is a post-education stress disorder. Okay. Here's what happened to me.
 
 [01:22:08] Art Bell:  
 Yes.

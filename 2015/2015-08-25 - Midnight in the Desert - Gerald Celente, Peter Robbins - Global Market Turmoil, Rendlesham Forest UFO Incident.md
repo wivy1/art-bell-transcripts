@@ -398,7 +398,19 @@ Where are they going to go?
 I have no idea.
 
 [00:38:41] Gerald Celente:  
-So now you have wars going on. Oh, and going back to the commodity prices and how they're declining. Take a look over there in Saudi Arabia. They need oil to be at $100 a barrel to balance their budget. When the Arab Spring broke out in 2011, they dumped a ton of money into their economy to quiet the people down. Now you have now Saudi Arabia is floating bonds trying to keep going. They're also bomb. They're floating bonds and dropping bombs in Yemen
+So now you have wars going on. Oh, and going back to the commodity prices?
+
+[00:38:46] Art Bell:  
+Yes.
+
+[00:38:46] Gerald Celente:  
+And how they're declining?
+
+[00:38:47] Art Bell:  
+Mm-hmm.
+
+[00:38:48] Gerald Celente:  
+Take a look over there in Saudi Arabia. They need oil to be at $100 a barrel to balance their budget. When the Arab Spring broke out in 2011, they dumped a ton of money into their economy to quiet the people down. Now you have now Saudi Arabia is floating bonds trying to keep going. They're also bomb. They're floating bonds and dropping bombs in Yemen
 
 [00:39:16] Art Bell:  
 They are
@@ -700,7 +712,13 @@ Yep.
 All right, good. A lot of people feel, believe me, very strongly about this. Bobby in Coachella sends through the wormhole, "Great topic, Art. Every bit as important as Roswell, if not more so." Peter, people feel very strongly about this, don't they?
 
 [01:03:06] Peter Robbins:  
-Yes, yes. Again, I've given you a capsule of the most important aspect of the first night. John Burroughs and Jim Penniston are your best guests for that. Second night transpires, and on the third night again, the deputy base commander.
+Yes, yes. Again, I've given you a capsule of the most important aspect of the first night. John Burroughs and Jim Penniston are your best guests for that.
+
+[01:03:18] Art Bell:  
+Okay.
+
+[01:03:19] Peter Robbins:  
+Second night transpires, and on the third night again, the deputy base commander.
 
 [01:03:23] Art Bell:  
 When you say third night, do you mean they landed every night?
@@ -1301,7 +1319,13 @@ Wow, you're not a mirage. You actually are the real thing, emerging from the des
 Yes, you're right. I'm the real thing.
 
 [01:50:45] Caller 3:  
-Well, I guess because I'm one of those people who are not familiar with this event, and very quickly, Mr. Robbins, you mentioned that Larry Warren is a whistleblower, and if he is a whistleblower, what did he state or do or say that would cause such consternation amongst the military?
+Well, I guess because I'm one of those people who are not familiar with this event, and very quickly, Mr. Robbins, you mentioned that Larry Warren is a whistleblower?
+
+[01:50:59] Art Bell:  
+Yes.
+
+[01:50:59] Caller 3:  
+And if he is a whistleblower, what did he state or do or say that would cause such consternation amongst the military?
 
 [01:51:09] Peter Robbins:  
 That's a great question, and I apologize to everybody who is not familiar with this. What I should do is now that folks know that I have an issue with this and that I will be responding to it in print, will be out in a week or so. I'll send you folks the link, and you can put it online and read it for yourself. Yeah, I'm. Let's take these questions. Larry Warren was a security police officer involved on the third night who decided that what was not even the event itself, but what these men were put through after the fact to frighten them, to keep them quiet, to confuse them, resulted in lifelong post traumatic stress for many of them. Ask Penniston, ask Burroughs, ask Adrian Bustinza, who's going to be doing an interview for the first time ever on radio the night after this. Larry decided that when he left the service, suffering, angry, anomalous health problems, that he had to find a way to make it public, and he left with an honorable discharge.
@@ -1329,8 +1353,11 @@ Okay. So, kind of just summing that up, very, very basically. But I'm thinking, 
 [01:56:21] Art Bell:  
 Not really.
 
-[01:56:22] Caller 3:  
-Me neither. Darn it!
+[01:56:22] Peter Robbins:  
+Me neither.
+
+[01:56:24] Caller 3:  
+Darn it!
 
 [01:56:24] Art Bell:  
 But you said it with conviction. So I'm not exactly sure what she said. I do understand that people thinking about all this can kind of get confused and get off base. And again, Peter, I'm just blown away at all the problem that goes on with ufology.

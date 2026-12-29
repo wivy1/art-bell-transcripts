@@ -1129,7 +1129,19 @@ Well, I'm trying to listen. That's my job.
 We have so much technology that in our government, in our society, where our government can see, you know, people on the streets from satellites, and I'm questioning the motives of our government why they've kept UFOs.
 
 [01:59:30] Art Bell:  
-You would question our government's motives? Oh, for heaven's sakes! Why you wouldn't think our government would be pure and come clean about the fact that aliens are here and taking people for God knows what reason?
+You would question our government's motives?
+
+[01:59:32] Caller 11 (Desiree):  
+Yeah.
+
+[01:59:33] Art Bell:  
+Oh, for heaven's sakes!
+
+[01:59:35] Caller 11 (Desiree):  
+Why-
+
+[01:59:35] Art Bell:  
+You wouldn't think our government would be pure and come clean about the fact that aliens are here and taking people for God knows what reason?
 
 [01:59:43] Caller 11 (Desiree):  
 Or unless they're the ones doing it.

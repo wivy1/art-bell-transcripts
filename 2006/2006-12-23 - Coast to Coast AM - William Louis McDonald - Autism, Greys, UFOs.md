@@ -1145,8 +1145,11 @@ Well, you were talking about the spraying that's happening in Oregon, and even h
 [02:38:17] William Louis McDonald:  
 Okay, well, really, really quick. Some people believe that the spraying that's going on in the sky that makes the contrails could be part of the effect.
 
+[02:38:25] Caller 16 (Tom):  
+Oh, okay, that-
+
 [02:38:26] Art Bell:  
-Contrails, they call them. Yes.
+Chemtrails, they call them. Yes.
 
 [02:38:27] William Louis McDonald:  
 And other people think that the chemical spraying that goes on in forests and fields to kill the bark beetles that you know are infesting the western trees and that are wiping out whole forests here might also, you know, the pesticides may have an effect on this, and perhaps they do. Listen, Art, I have to thank a couple of people before I say goodnight. May I?

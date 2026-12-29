@@ -667,7 +667,13 @@ Yeah, it just blows my mind that you have the Attorney General of the United Sta
 Sir. Yeah, okay. Well, I appreciate your call and your sentiment and thought, but ain't going to happen. We still have this thing just barely, but we have this thing called the Constitution, right? I am Art Bell, so you can call that number. That's the national number. Welcome, everybody. I noted the news at the top of the show. I know a lot of stations join here in the second hour. Why I don't know. It seems like it should be hour one, hour two, hour three, but it happens. So we know it was ISIS now, without question. She, the wife, that is, sent out a Facebook message saying that she pledged her allegiance to the Islamic State at about eleven in the morning, and then killed a lot of people along with her husband, who I think she probably was responsible for radicalizing, but that's just my guess. And so it's here in the homeland, but that's not really what we're talking about. We're talking about well, anything you want. This is your program, Friday night. It's all you. Whatever you want to talk about, fair game. I do have one special line. It is my inhuman encounter line. Very productive, I might add. Thus far, those of you who have had a face-to-face encounter with something clearly not human. It would be area code 575-208-7787, 575-208-7787.
 
 [00:46:28] Art Bell:  
-Let us now go to that line, and see what we can find. Hello. Hello. Hello. Hi.
+Let us now go to that line, and see what we can find. Hello. Hello.
+
+[00:46:36] Caller 8:  
+Hello.
+
+[00:46:36] Art Bell:  
+Hi.
 
 [00:46:37] Caller 8:  
 Hello.
@@ -1807,10 +1813,10 @@ Okay.
 I was working in production.
 
 [01:42:09] Art Bell:  
-All right. What I'm going to ask you to do is what I've been telling everybody. I'm sincerely sorry, but it's just not good enough to be on the air. I may have made it worse actually by trying to have you repair it. So go to the Skype Echo Server and say something and wait for it to come back and you will see how you sound and you can make improvements and test and you can use that Echo Server as frequently as you like until you sound really really good. So we're going to let's see. Let's go to Iowa City, Iowa.
+All right. What I'm going to ask you to do is what I've been telling everybody. I'm sincerely sorry, but it's just not good enough to be on the air. I may have made it worse actually by trying to have you repair it. So go to the Skype Echo Server and say something and wait for it to come back and you will see how you sound and you can make improvements and test and you can use that Echo Server as frequently as you like until you sound really really good. So we're going to let's see. Let's go to Iowa City, Iowa. Hello.
 
-[01:42:47] Caller 19:  
-Hello. Oh, I'm so glad you picked up. Because if you'd waited another minute, I would have broken your two drink maximum.
+[01:42:48] Caller 19:  
+Oh, Art, I'm so glad you picked up, because I- if you'd waited another minute, I would have broken your two drink maximum.
 
 [01:42:54] Art Bell:  
 That's all right. Well, welcome.
@@ -2256,8 +2262,8 @@ But when I reached for the light, it didn't feel like the light was just dimming
 [02:00:17] Art Bell:  
 Right. Wow.
 
-[02:00:19] Caller 18 (Larry):  
-So I tried to speak, and slowly I didn't have to think about it; just came out of my mouth. I said, "The Lord is holy." It was like, "Oh, had to get it out." And immediately, this dimensional presence it flattened, like looking at an ink blot on under a microscope between the two pieces of glass, and it slid away. It didn't go through the wall. It slid away from my being able to see it, and I jumped out of bed. And I didn't have any fear. I would have thought if someone told me this was going to happen, I'd be terrified.
+[02:00:18] Caller 18 (Larry):  
+Couldn't move. So I tried to speak, and slowly I didn't have to think about it; just came out of my mouth. I said, "The Lord is holy." It was like, "Oh, had to get it out." And immediately, this dimensional presence it flattened, like looking at an ink blot on under a microscope between the two pieces of glass, and it slid away. It didn't go through the wall. It slid away from my being able to see it, and I jumped out of bed. And I didn't have any fear. I would have thought if someone told me this was going to happen, I'd be terrified.
 
 [02:00:56] Art Bell:  
 So saying the Lord is holy saved you.
@@ -2392,7 +2398,13 @@ Hello, you're on the air.
 If you're not comfortable in your own skin, you're probably just hanging out with the wrong people.
 
 [02:12:12] Art Bell:  
-Thank you. You're on the air. Hello. Oh, I didn't. Well, no, you are there. Hello. Going once, going twice. Yes.
+Thank you. You're on the air. Hello. Oh, I didn't. Well, no, you are there. Hello. Going once, going twice.
+
+[02:12:21] Caller 33:  
+Hello.
+
+[02:12:22] Art Bell:  
+Yes.
 
 [02:12:23] Caller 33:  
 Hello. Oh, I listen every night. Love your show.
@@ -2455,7 +2467,19 @@ All right, you got to get Linda Moulton Howe on your show to talk about Fukushim
 Fukushima. Yeah, you're right about that. Thank you. You're on the air. Hello. Oh, see, I had to bleep that out. Hello, you're on the air.
 
 [02:14:07] Caller 42:  
-Hey, Oh, sh- I don't know what to say. Thank you for coming back on the air. You're amazing. I love your show. Thank you.
+Hey, Oh, sh- I don't know what to say.
+
+[02:14:11] Art Bell:  
+You-
+
+[02:14:11] Caller 42:  
+Thank you for coming back on the air. You're amazing.
+
+[02:14:13] Art Bell:  
+Wow.
+
+[02:14:13] Caller 42:  
+I love your show. Thank you.
 
 [02:14:15] Art Bell:  
 Very kind, thank you. You're on the air now. Hello.

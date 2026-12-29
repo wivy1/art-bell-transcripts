@@ -1390,7 +1390,13 @@ Described as a wall of sound. Yes. Yes.
 I know of a brain phenomenon which that may have been. That's a very striking phenomenon. Now we talk a lot about clicking the amygdala,
 
 [01:10:45] Art Bell:  
-But remember this was a husband, and a wife, and children on an Indian reservation.
+But remember this was a husband, and a wife,
+
+[01:10:50] Neil Slade:  
+Yes.
+
+[01:10:50] Art Bell:  
+and children on an Indian reservation.
 
 [01:10:52] Neil Slade:  
 I'm right with you.

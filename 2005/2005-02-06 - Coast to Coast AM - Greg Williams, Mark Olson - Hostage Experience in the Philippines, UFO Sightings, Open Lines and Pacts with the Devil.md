@@ -1482,7 +1482,7 @@ All right.
 All right. Thank you very, very much for the call and take care. So there's something, many somethings out there, scurrying about the desert. Great. East of the Rockies, you're on the air. Hello.
 
 [01:41:48] Caller 7 (Laura):  
-Hi.
+Hi, Art.
 
 [01:41:48] Art Bell:  
 Hi. Hi. Turn your radio off, please, if it's on. Good. What is your first name?
@@ -1512,7 +1512,7 @@ There was just you know there was just you know he was going to hit us, and I kn
 Well, you know, I've heard these kinds of stories before. That all of a sudden the vehicle just, instead of hitting, passes through like it wasn't the right time or something for this to happen, and so it doesn't happen. Instead, it passes through, and you say you could see him and his interior as it passed through.
 
 [01:43:58] Caller 7 (Laura):  
-Yes. And the other thing is I felt our front end kind of lift, like from the force of the impending collision.
+Yes. And the other thing is, is I felt our front end kind of lift, like from the force of the impending collision.
 
 [01:44:06] Art Bell:  
 Yes.
@@ -1932,10 +1932,10 @@ You're very welcome. What is your first name?
 My name is Jeannie.
 
 [02:06:56] Art Bell:  
-Jeannie. Okay. Yes.
+Jeannie. Okay.
 
-[02:06:58] Caller 10 (Jeannie):  
-When my son Andrew was six years old, on December 25th in 1996, he was on his way to Christmas Mass with his grandmother, when a young driver who ran a red light struck the vehicle and deemed Andrew quadriplegic on a ventilator with no movement below his jaw.
+[02:06:57] Caller 10 (Jeannie):  
+Yes. When my son Andrew was six years old, on December 25th in 1996, he was on his way to Christmas Mass with his grandmother, when a young driver who ran a red light struck the vehicle and deemed Andrew quadriplegic on a ventilator with no movement below his jaw.
 
 [02:07:21] Art Bell:  
 Oh my.

@@ -1079,13 +1079,13 @@ Remember, you mean a lot to all of us.
 See you later. Yeah, it is an amazing place. It's absolutely an amazing place. Let's go to the wild card line and say, "Howdy!" You're on the air.
 
 [02:06:51] Caller 21 (John):  
-Hello, Art. This is John from Long Island, New York.
+Hello, Art. This is John from Long Island, New York. I just have a-
 
 [02:06:54] Art Bell:  
-Hi, John.
+Ah, hi, John.
 
 [02:06:55] Caller 21 (John):  
-How are you doing? I just have a couple of quick questions. Are you ever planning to move back to the United States? And the second question is, do you feel besides that disturbing letter that you got, do you feel just as comfortable being in the Philippines as, you know, you would in the United States here back home?
+How you doing? Just have a couple of quick questions. Are you ever planning to move back to the United States? And the second question is, do you feel besides that disturbing letter that you got, do you feel just as comfortable being in the Philippines as, you know, you would in the United States here back home?
 
 [02:07:14] Art Bell:  
 Okay. Let's see. I'll try and answer both questions for you. Want to take it on the air?

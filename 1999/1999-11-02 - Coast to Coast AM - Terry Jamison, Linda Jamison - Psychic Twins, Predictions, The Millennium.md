@@ -971,7 +971,13 @@ Yes, exactly. They're spirit beings on the astral plane.
 Boy, that would be that would complicate things severely.
 
 [01:14:39] Unknown Speaker 2:  
-Well, think of it this way, Art. You could have a communication with a murder victim, say, alive in the third astral plane, who will be able to give testimony against their killers through this technology, tape recorders and instruments. Yes, that receive a direct transmission from spirit beings. So the whole judicial process would have to change. Consequently,
+Well, think of it this way, Art. You could have a communication with a murder victim, say, alive in the third astral plane,
+
+[01:14:48] Art Bell:  
+Right.
+
+[01:14:48] Unknown Speaker 2:  
+who will be able to give testimony against their killers through this technology, tape recorders and instruments. Yes, that receive a direct transmission from spirit beings. So the whole judicial process would have to change. Consequently,
 
 [01:15:04] Art Bell:  
 Boy, it sure would. You know, it would be a long time before such a thing would be admitted to the courts. But

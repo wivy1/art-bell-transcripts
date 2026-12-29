@@ -1121,7 +1121,13 @@ Those are the reasons, but you know what? There was not a good financial reason 
 Yeah, I know Nevada. I think Nevada makes it pretty hard to do, but go ahead.
 
 [01:16:50] Art Bell:  
-Well, I mean, it's individual. This particular co-op is what I'm talking about. And what they said was, yes, there is provision for this, but it would require that we come out and install a new meter, another meter, which of course you have to pay for, and then they would pay me wholesale. In other words, as I sold power to them, they would pay me the wholesale price, the same price they pay other people who sell them power. Yeah, that's what they would be willing to pay, and so I balanced that. These are the things you do if you really have a system like mine. So I balance that against just instead using the power myself, and I would in effect then be offsetting their retail rate. So for me to sell it to them wholesale is really stupid. Instead, I'd be better off using it, which I am myself at what amounts to the retail rate.
+Well, I mean, it's individual. This particular co-op is what I'm talking about. And what they said was, yes, there is provision for this, but it would require that we come out and install a new meter, another meter, which of course you have to pay for, and-
+
+[01:17:04] Mark McLaughlin:  
+Sure.
+
+[01:17:04] Art Bell:  
+And then they would pay me wholesale. In other words, as I sold power to them, they would pay me the wholesale price, the same price they pay other people who sell them power. Yeah, that's what they would be willing to pay, and so I balanced that. These are the things you do if you really have a system like mine. So I balance that against just instead using the power myself, and I would in effect then be offsetting their retail rate. So for me to sell it to them wholesale is really stupid. Instead, I'd be better off using it, which I am myself at what amounts to the retail rate.
 
 [01:17:48] Mark McLaughlin:  
 Right.
@@ -1295,10 +1301,10 @@ Yes, I am. I don't have a problem with that. Well, unfortunately, though, I thin
 Okay, here you go. The world community all comes together, not the U.S., but the world community, and I know this is another pipe dream. The world community comes together, like they did with the Kyoto Protocol.
 
 [01:25:33] Art Bell:  
-You sound like a beauty contestant answering a question. World peace. The world comes together. All right, continue with.
+You sound like a beauty contestant answering a question. World peace. The world comes together. All right, continue with fantasy.
 
 [01:25:40] Mark McLaughlin:  
-Hey, hey, we know what we're talking about here.
+Hey, hey, hey, we know what we're talking about here.
 
 [01:25:42] Art Bell:  
 Yes,
@@ -1661,10 +1667,10 @@ Right?
 To see if the thing was really even was it really even real? Because it's like you know I've looked at lots of different battery operated vehicles and that battery technology just never happened, and that's why nobody's getting them.
 
 [01:39:33] Art Bell:  
-Well, they're actually they're improving battery technology all the time. We're getting
+Well, they're actually they're improving battery technology all the time. We're getting some-
 
 [01:39:39] Mark McLaughlin:  
-Incrementally.
+Incrementally, though.
 
 [01:39:39] Art Bell:  
 Oh, we're listen. We're getting some pretty big jumps actually in storage capacity, but if it's still that anyway, I need to understand more about that. It does look like a pretty good technology to you, though, generally.

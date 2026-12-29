@@ -575,7 +575,13 @@ Well, the actual deployment of all seven lasers is going to take up to more than
 I was I comfortably went strolling into the first hour of the show tonight, and then my guest, Kenneth Sewell dropped on me the fact that North Korea has a substantial fleet of submarines, albeit not new nuclear submarines, but a substantial fleet of submarines. And while I was sitting there comfortably imagining their big, no doubt big nuclear weapon couldn't possibly be delivered to the United States or anywhere near it, he shot holes in that with this submarine fleet. Now, the president's charged with protecting this country, the United States. Here I sit in the Philippines, saying this country, the United States, and it seems to me that if there is a possibility a weapon could be brought by submarine to near the shores of the U.S., the president has to take that into account.
 
 [01:35:15] Doug Beason:  
-Probably so. But boy, when you look at the logistics of that, like you said, putting a device that big into a submarine-it's a diesel submarine, one that I think that our U.S. Navy is right this minute probably on top of tracking every single vehicle that around North Korea, and something like a diesel sub, one that unlike a nuclear submarine, has to surface, has to be near the surface to go on its way. They're very quiet, but that's only when they're running on batteries, and it's impossible to get to the United States running just on batteries from North Korea, which means that they're going to be making a lot of racket with their diesel engines, and I think that if something like that were to occur, our navy would be right on top of it.
+Probably so. But boy, when you look at the logistics of that, like you said, putting a device that big into a submarine-it's a diesel submarine, one that I think that our U.S. Navy is right this minute probably on top of tracking every single vehicle that around North Korea, and something like a diesel sub, one that unlike a nuclear submarine, has to surface, has to be near the surface to go on its way. They're very quiet, but that's only when they're running on batteries, and it's impossible to get to the United States running just on batteries from North Korea, which means that they're going to be making a lot of racket with their diesel engines,
+
+[01:36:04] Art Bell:  
+Sure.
+
+[01:36:04] Doug Beason:  
+and I think that if something like that were to occur, our navy would be right on top of it.
 
 [01:36:12] Art Bell:  
 You know, I wouldn't even be asking these questions at all if we were, for example, talking about the Soviet Union, perhaps even China. I mean, here we're talking about fairly rational-I'm sorry-rational people who are not suicidal, but I'm just not sure we can say that about the North Korean government. And now we apparently have a nuclear weapon in the hands of people in a government that's absolutely crazy.
