@@ -1504,28 +1504,46 @@ Hi, who am I speaking with?
 Art Bell.
 
 [02:36:05] Caller 19 (Phil):  
-Hi, Art. I just really wanted to mention about Uri Geller and myself. I've been listening to your show now for about four years, and I've finally been able to get through. Thankfully.
+Hi, Art. I just really wanted to mention about Uri Geller and myself. I've been listening to your show now for about four years, and I've finally been able to get through. Thankfully. Hello?
 
 [02:36:18] Art Bell:  
-Hello. Okay. What about Uri Geller?
+Okay. What about Uri Geller?
 
 [02:36:20] Caller 19 (Phil):  
-Well, she had mentioned the fact that he was pretty much able to bend spoons, and then he was able to do it in front of the scientists, but not really in front of the video camera.
+Well,
+
+[02:36:20] Art Bell:  
+And yourself?
+
+[02:36:20] Caller 19 (Phil):  
+She had mentioned the fact that he was pretty much able to bend spoons, and then he was able to do it in front of the scientists, but not really in front of the video camera.
 
 [02:36:32] Art Bell:  
 Right.
 
 [02:36:33] Caller 19 (Phil):  
-Well, if you really take a look at that, in fact, he really was ultimately proven to be a charlatan to some degree. Now he probably had very good powers, and the reason I say this is I think rather, hello,
+Well, if you really take a look at that, in fact, he really was ultimately proven to be a charlatan to some degree. Now he probably had very good powers, and the reason I say this is I think rather- Hello?
 
 [02:36:49] Art Bell:  
-Yes. I'm sorry. Go ahead.
+Yes. Go ahead.
+
+[02:36:49] Caller 19 (Phil):  
+I'm sorry?
+
+[02:36:50] Art Bell:  
+Go ahead.
 
 [02:36:50] Caller 19 (Phil):  
-I'm sorry. I'm getting clicks.
+No, I'm sorry. I'm getting clicks.
 
 [02:36:51] Art Bell:  
-I hear the clicks. Go ahead. Ignore them.
+I hear the clicks. Go ahead. Ignore-
+
+[02:36:52] Caller 19 (Phil):  
+Oh, thank you.
+
+[02:36:52] Art Bell:  
+Ignore them.
 
 [02:36:54] Caller 19 (Phil):  
 The reason I say this is because I know you're very skeptical about what's his name, the main cynic of all time, and you guys sometimes even laugh at him, who has the outstanding check, James Randi.

@@ -1117,10 +1117,10 @@ No, I appreciate your honesty, really. East of the Rockies, you're on the air wi
 Hi. This is Glenn, WFOY, Saint Augustine.
 
 [01:40:32] Art Bell:  
-Saint Augustine, Florida. Yes, sir.
+Saint Augustine, Florida. Yes.
 
-[01:40:34] Caller 7 (Glenn):  
-Back when I was a kid, 1936 through 1940, there was a lot of talk about gremlins. Do you? They one picture I seen depicted that was like a gargoyle or something sitting on the out on the wingtip of a
+[01:40:33] Caller 7 (Glenn):  
+Yes, sir. Back when I was a kid, 1936 through 1940, there was a lot of talk about gremlins. Do you? They one picture I seen depicted that was like a gargoyle or something sitting on the out on the wingtip of a
 
 [01:40:52] Art Bell:  
 Oh yeah

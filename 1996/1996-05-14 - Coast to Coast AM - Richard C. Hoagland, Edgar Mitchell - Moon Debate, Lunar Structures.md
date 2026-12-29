@@ -596,7 +596,7 @@ That's right.
 All right. How did it get there? Well, I mean,
 
 [00:54:13] Edgar Mitchell:  
-Aren't you claiming it's unnatural?
+Right. Aren't you claiming it's unnatural?
 
 [00:54:15] Richard C. Hoagland:  
 At based on what we looked at, four years of data from manned and unmanned missions, I would be hard pressed to explain this as anything now but an unnatural set of explanations.
@@ -800,13 +800,19 @@ Might as well stick with it.
 Yes. All right. Very good, gentlemen. Stand by. Richard C. Hoagland of the Enterprise Mission, Apollo 14 astronaut, Doctor Edgar Mitchell. Back in a moment. We'll tell you how to get their materials. Get a pencil. When we come back, we'll go through all that. I'm Art Bell. This is CBC. Richard
 
 [01:14:55] Richard C. Hoagland:  
-Was the guy. Yeah. Okay. Sure.
+Was the guy.
 
-[01:14:56] Edgar Mitchell:  
-Sure.
+[01:14:55] Edgar Mitchell:  
+Yeah, okay, sure, sure.
 
 [01:14:56] Richard C. Hoagland:  
-The strobe photography and on the cover of Coronet magazine, there used to be this frozen image of a droplet of milk.
+The, the strobe photography
+
+[01:14:58] Edgar Mitchell:  
+Right, right.
+
+[01:14:59] Richard C. Hoagland:  
+And on the cover of Coronet magazine, there used to be this frozen image of a droplet of milk.
 
 [01:15:06] Edgar Mitchell:  
 Exactly,

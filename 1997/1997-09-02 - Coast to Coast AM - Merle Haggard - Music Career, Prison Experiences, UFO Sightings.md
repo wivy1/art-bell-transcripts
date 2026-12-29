@@ -188,7 +188,13 @@ Well, I tell you, I used to play twenty-one at Benny's place down there, and I'd
 Oh yeah.
 
 [00:20:46] Merle Haggard:  
-And I remember one incident where Elvis was in town, and so he'd invited me and my band to come out, and I'd had won $25,000 Benny had two guys following me all the time, making sure nobody robbed me, because he knew I'd been up a long time, and I went out to the international and wound up getting robbed anyway. But it was one of the strangest things you ever heard of. I had the money sitting in front of me on a table. I was eating a steak and had it in an envelope. Was going to put it in a in the case for the show, and this money was laying on this table. And I went in to shave and I turned my face to do the right side of my face, and in that period of time, the butler or the waiter came in and wheeled that table out, don't you see? And when I turned back around and the table was gone, I hollered at the other people in the room there was a couple of girls and guitar players and things. They said, "No, we didn't take it." I ran out there and I opened the door, at the time I got to the door and looked at the table, I could see this guy running at the end of the hall, and he had the 25. I think it was 23-5, to be exact. That's what it was.
+And I remember one incident where Elvis was in town, and so he'd invited me and my band to come out, and I'd had won $25,000 Benny had two guys following me all the time, making sure nobody robbed me, because he knew I'd been up a long time, and I went out to the international and wound up getting robbed anyway. But it was one of the strangest things you ever heard of. I had the money sitting in front of me on a table. I was eating a steak and had it in an envelope. Was going to put it in a in the case for the show, and this money was laying on this table. And I went in to shave and I turned my face to do the right side of my face, and in that period of time, the butler or the waiter came in and wheeled that table out, don't you see?
+
+[00:21:52] Art Bell:  
+Wow.
+
+[00:21:53] Merle Haggard:  
+And when I turned back around and the table was gone, I hollered at the other people in the room there was a couple of girls and guitar players and things. They said, "No, we didn't take it." I ran out there and I opened the door, at the time I got to the door and looked at the table, I could see this guy running at the end of the hall, and he had the 25. I think it was 23-5, to be exact. That's what it was.
 
 [00:22:21] Art Bell:  
 So he'd been following you all along, just waiting.
@@ -518,7 +524,13 @@ The jails. The jails are the product of a business that's happened, and there's 
 Yeah, that's what I've heard.
 
 [00:50:02] Merle Haggard:  
-And it's a business, and they've got unfair laws. If you're a young black man, you're going to go to jail quicker because the crack law is different. And there's things that are not right in this country, and the jails are filled with about 70% of people I don't think should be there. And it's reduced to a liberal society that we had back in the days of the mafia running Las Vegas, the need for those jails wouldn't be there. Things were handled in different ways then. And, you know, drugs is a bad thing, but there's no drug on earth as bad as wine. You know, you go downtown, you see these guys stumbling around looking up in the air. It wasn't because the of crack, it's because of wine.
+And it's a business, and they've got unfair laws. If you're a young black man, you're going to go to jail quicker because the crack law is different. And there's things that are not right in this country, and the jails are filled with about 70% of people I don't think should be there. And it's reduced to a liberal society that we had back in the days of the mafia running Las Vegas, the need for those jails wouldn't be there.
+
+[00:50:40] Art Bell:  
+Yeah.
+
+[00:50:41] Merle Haggard:  
+Things were handled in different ways then. And, you know, drugs is a bad thing, but there's no drug on earth as bad as wine. You know, you go downtown, you see these guys stumbling around looking up in the air. It wasn't because the of crack, it's because of wine.
 
 [00:51:02] Art Bell:  
 Yeah, that's right. That's absolutely right. You know, our values, our powers, our double meanings, our double standards for everything thing is really beginning to bite us in the ankle, I think. Would you end the drug war? Legalize drugs?

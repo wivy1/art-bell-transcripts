@@ -746,7 +746,13 @@ So even Einstein says time travel is possible to the future at least.
 That's true. That was in Einstein's theory of special relativity, which he brought out in 1905. Time travel to the future was possible, and his theory of curved space-time, though his general theory of relativity, which is his theory that explains gravity as being a curvature of space and time, that theory opens the door, opens the possibility for time travel to the past, even.
 
 [00:51:59] Art Bell:  
-We will get to that. I'm still thinking about time travel to the future. Okay. If you went 1,000 years into the future, aside from coming back to an alien planet, with time travel to the future, is there any sort of paradox problem contemplated at all, or no problem? It's just you're a heathen in 1,000 years in the future.
+We will get to that. I'm still thinking about time travel to the future. Okay. If you went 1,000 years into the future, aside from coming back to an alien planet, with time travel to the future, is there any sort of paradox problem contemplated at all, or...
+
+[00:52:15] J. Richard Gott III:  
+No.
+
+[00:52:15] Art Bell:  
+No problem? It's just you're a heathen in 1,000 years in the future.
 
 [00:52:19] J. Richard Gott III:  
 That's true. Right.
@@ -1977,10 +1983,22 @@ Okay. First-time caller line. You're on the air with Professor Gott. Good mornin
 Good morning.
 
 [02:22:34] Art Bell:  
-Hello. Yes, I am.
+Hello.
+
+[02:22:34] Caller 14:  
+Speaking to me?
+
+[02:22:35] Art Bell:  
+Yes, I am.
 
 [02:22:35] Caller 14:  
-Oh yeah. Where do I got a question for Professor?
+Oh yeah.
+
+[02:22:36] Art Bell:  
+Where...
+
+[02:22:36] Caller 14:  
+I got a question for Professor.
 
 [02:22:37] Art Bell:  
 Okay, where are you, sir?

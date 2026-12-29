@@ -2098,13 +2098,25 @@ You don't think it could have been some Hollywood stunt?
 I'm pretty sure it wasn't. I mean, from what I could see, it definitely looked like it was huge. I mean, it had a lot of like you could see the structure of it, and it honestly it looked like Saturn or something had come down and it was sitting in our atmosphere. You know, I mean, it looked that big from where I was.
 
 [02:00:01] Art Bell:  
-All right, well, you're right. We're both right. There are millions of people there, millions, and if something that spectacular showed up over Hollywood, I'm sure there'll be millions of supporting calls here, or somebody will call and tell us what it was. International line, you're on the air. Hello. Hello. Hi. Turn your radio off, please.
+All right, well, you're right. We're both right. There are millions of people there, millions, and if something that spectacular showed up over Hollywood, I'm sure there'll be millions of supporting calls here, or somebody will call and tell us what it was. International line, you're on the air. Hello.
+
+[02:00:17] Caller 14:  
+Hello.
+
+[02:00:18] Art Bell:  
+Hi. Turn your radio off, please.
 
 [02:00:20] Caller 14:  
 Okay.
 
 [02:00:20] Art Bell:  
-It's number one. Two. Three. Hi.
+It's number one.
+
+[02:00:22] Caller 14:  
+Hello.
+
+[02:00:22] Art Bell:  
+Hi.
 
 [02:00:24] Caller 14:  
 Yes.
@@ -2823,10 +2835,10 @@ Well, I alluded to that possibility.
 Yeah, but I assure you, I'm not, Art.
 
 [02:36:22] Art Bell:  
-Well, I'm perhaps partway convinced. It would take more. You communicate with me by email and convince me, and we'll go from there. You just you never know. I don't know. I'm kind of on the fence about you, to be honest. East of the Rockies, you're on the air. Hello. Oh, yes.
+Well, I'm perhaps partway convinced. It would take more. You communicate with me by email and convince me, and we'll go from there. You just you never know. I don't know. I'm kind of on the fence about you, to be honest. East of the Rockies, you're on the air. Hello.
 
-[02:36:39] Caller 25 (Keith):  
-Hello, Art.
+[02:36:38] Caller 25 (Keith):  
+Oh, yes. Hello, Art.
 
 [02:36:40] Art Bell:  
 Hi.
@@ -3078,13 +3090,13 @@ Big time.
 Yeah. Big big time is right. All right. Thank you very much. And if you doubt it, I used to tell my audience this: go outside on a nice night, some night, you know, the flashlight. Don't hurt yourself. And if you're able, throw off the main power switch to your house, and what you're going back into is kind of a tomb. Actually, it's a bad idea. Don't do that. But if you were to do that, you'd return to what's virtually a tomb inside. It's really weird. And I do feel for all of you in Florida. It does look. By the way, the storm track has shifted to the west. In fact, it was almost as if the hand of God or somebody moved it away from Jamaica. I wonder how many of you watched that. It was kind of bizarre. The storm was headed in a west-northwesterly direction, directly at Jamaica. The eye was going to make landfall on Jamaica, and do absolute terror. But when it got to Jamaica, it turned left. It made a hard left and went directly west. And as much damage as was done, not nearly so much as could have been done. And that jog was almost bizarre. And then it resumed a west-northwesterly course. But I mean, it was so strange that it literally came up to that point, stopped cold, and turned left, as in going further west, just skirting Jamaica. So it was an amazing thing to watch.
 
 [02:48:30] Art Bell:  
-Wild card line, you're on the air. Hello. Just skirting.
+Wild card line, you're on the air. Hello. Hello.
 
 [02:48:33] Caller 30:  
-Hello?
+Hello? Hello.
 
 [02:48:34] Art Bell:  
-Hello. Yes. Turn your radio off, please.
+Yes. Turn your radio off, please.
 
 [02:48:36] Caller 30:  
 All right, we're off.

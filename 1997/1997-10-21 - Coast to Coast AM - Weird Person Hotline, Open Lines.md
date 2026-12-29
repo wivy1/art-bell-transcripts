@@ -1240,7 +1240,13 @@ No, you saw a UFO.
 No doubt, but I don't want to say that because I have no way to prove it other than my own word.
 
 [01:15:33] Art Bell:  
-Look, a UFO is just an unidentified flying object, and you definitely saw one of those, right?
+Look, a UFO is just an unidentified flying object.
+
+[01:15:36] Caller 12:  
+Well, that's true.
+
+[01:15:36] Art Bell:  
+And you definitely saw one of those, right?
 
 [01:15:39] Caller 12:  
 By definition, I did.

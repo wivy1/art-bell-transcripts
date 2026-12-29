@@ -853,10 +853,16 @@ Isn't that something?
 There's no way he could have known that name, right?
 
 [01:32:52] Janis Amatuzio:  
-None. And then his wife proceeds to go back through the obituaries, through a series of coincidences, got in touch with Patty Harvey, and Patty actually went to Salt Lake City and met Mike, and she took a number of photographs of different people along. She showed them to Mike, and he went, "That's him."
+None. And then his wife proceeds to go back through the obituaries, through a series of coincidences, got in touch with Patty Harvey, and Patty actually went to Salt Lake City and met Mike, and she took a number of photographs of different people along. She showed them to Mike, and he went, "That's him." Picked out her-
 
 [01:33:12] Art Bell:  
-Boy, I've got to admit that that's one that nails it down, all right. Doesn't it? Amazing! Wow.
+Boy, I've got to admit that that is, that's one that nails it down, all right.
+
+[01:33:16] Janis Amatuzio:  
+Doesn't it though?
+
+[01:33:16] Art Bell:  
+That's amazing. And wow!
 
 [01:33:19] Janis Amatuzio:  
 I know.

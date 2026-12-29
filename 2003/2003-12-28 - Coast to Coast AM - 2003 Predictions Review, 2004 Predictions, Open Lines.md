@@ -436,16 +436,22 @@ Exactly, it wouldn't matter for the way things are going to change. It would be 
 So, for those who said, "Hey, space brothers, I love it. You're here." They'd be okay.
 
 [00:20:57] Caller 5 (Scott):  
-I think they would, and I think the younger.
+I think they would, and I think the younger, the older-
 
 [00:21:00] Art Bell:  
-Know we all wouldn't be French fries?
+How do you know they wouldn't be- How do you know we all wouldn't be French fries?
 
 [00:21:04] Caller 5 (Scott):  
 Well, I don't.
 
 [00:21:05] Art Bell:  
-Oh, yep, you don't. Listen, I gotta go. I gotta go. I appreciate it. Prediction. Your prediction is number five. The year of contact. All right.
+Oh, yep, you don't.
+
+[00:21:05] Caller 5 (Scott):  
+But I-
+
+[00:21:06] Art Bell:  
+Listen, I gotta go. I gotta go. I appreciate it. Prediction. Your prediction is number five. The year of contact. All right.
 
 [00:21:12] Caller 5 (Scott):  
 It's a pleasure. Thank you, Art.
@@ -2353,7 +2359,13 @@ Okay.
 That's what comes to mind. And I have another one. I rather not share, you know, because I don't want to give the terrorists any ideas.
 
 [01:51:13] Art Bell:  
-Well then, don't. Your huge wave in California is big enough. I mean, are we talking about a wiping out cities kind of wave?
+Well then, don't.
+
+[01:51:15] Caller 30 (Sergio):  
+Yeah.
+
+[01:51:15] Art Bell:  
+Your huge wave in California is big enough. I mean, are we talking about a wiping out cities kind of wave?
 
 [01:51:21] Caller 30 (Sergio):  
 Yeah, in a populated area.

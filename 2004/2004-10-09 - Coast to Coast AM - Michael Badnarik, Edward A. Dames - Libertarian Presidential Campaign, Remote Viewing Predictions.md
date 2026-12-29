@@ -1621,7 +1621,13 @@ This is actually known as a commercial plug, but that's fine. You know, I mean, 
 The number is 1-866-607-8439.
 
 [02:14:12] Art Bell:  
-607-8439. And what exactly is it that you have, and how much is it?
+607-8439.
+
+[02:14:15] Ed Dames:  
+Yes.
+
+[02:14:15] Art Bell:  
+And, and what exactly is it that you have, and how much is it?
 
 [02:14:20] Ed Dames:  
 It's many hours of remote viewing instruction, very comprehensive, cutting edge stuff. It's a set of four DVDs and a very detailed written companion guide. The entire set is $249.80, or the DVDs may be purchased separately at $79.95, along with the manual.
@@ -1834,10 +1840,10 @@ Do you have a boat? No, just kidding. I have not focused upon that. The only thi
 You believe crop circles to be a marker of safety zone?
 
 [02:24:16] Ed Dames:  
-Yes, that doesn't mean life's going to be halcyon, but it means that that the way the Earth ends up tilting and other factors, apparently, those are safe zones, and that's what most of the crop circles are. The meaning is in the place. Well, then-
+Yes, that doesn't mean life's going to be halcyon, but it means that that the way the Earth ends up tilting and other factors, apparently, those are safe zones, and that's what most of the crop circles are. The meaning is in the place. There is the meaning.
 
-[02:24:32] Art Bell:  
-If I did have a dust circle in my yard, that could be good.
+[02:24:31] Art Bell:  
+Well, then, if I, if I did have a dust circle in my yard, that could be good.
 
 [02:24:35] Ed Dames:  
 That could very be very good. I want to just point out one other thing too. Yeah, yes. That the lives of these children that have been touched by this particular incident in Africa in Zimbabwe. Think about that for a moment. Those children, I mean, they're going to go. They're going to grow up with an idea, and it's not going to go away about the Earth and protecting it. That is not going to go away. So that one thing that has happened is those children were certainly influenced at a deep, very deep psychic level with that message.
@@ -1978,7 +1984,13 @@ No.
 Ed, do you have anything at all on the current war on terror? I'm forced to ask again. I mean, I've really got to. It's it. You know, and if not, then can you add it to the list? I mean, the American people right now. I mean, look at the debate, so called, that we just had. They spent half their time on Iraq and the war on terror, and it is in our minds, and so
 
 [02:35:17] Ed Dames:  
-I'm concerned about domestic terrorism. I think that that I mean you've still got the Timothy McVeighs out there, but in terms of foreign terrorism, for press, by the way, you folks who have learned remote viewing or thinking about this as a vocation, make sure that you differentiate when you use the term terrorism between foreign and domestic. But it's so difficult to get. It really is difficult to get high explosives and other things into the country. So what you're going to see in our country is assassinations. You're going to see a bullet, a gun, a bullet, and a takedown of people that matter. That you will see more more than the high explosives.
+I'm concerned about domestic terrorism. I think that that I mean you've still got the Timothy McVeighs out there, but in terms of foreign terrorism, for press, by the way, you folks who have learned remote viewing or thinking about this as a vocation, make sure that you differentiate when you use the term terrorism between foreign and domestic.
+
+[02:35:39] Art Bell:  
+Uh-huh.
+
+[02:35:40] Ed Dames:  
+But it's so difficult to get. It really is difficult to get high explosives and other things into the country. So what you're going to see in our country is assassinations. You're going to see a bullet, a gun, a bullet, and a takedown of people that matter. That you will see more more than the high explosives.
 
 [02:36:05] Art Bell:  
 Okay, here we go again. First-time caller line, you're on the air with Major Ed Dames. Hi.

@@ -1967,7 +1967,7 @@ Nobody's ever proved that you know they crashed or anything like that. But there
 No sweat, Tom. They could do it easily. As a matter of fact, when aircraft around here crash, they hide it very easily. We've had a number of aircraft that have crashed here in the Nevada desert, where they do an awful lot of flying. I've seen it up on the side of mountains and what have you, and I can assure you, the entire area is quickly cordoned off. Traffic is stopped. Military vehicles and vans arrive. There is a cleanup accomplished without civilians being able to see at all what is going on. And when they want to move something even fairly large, they can do it at will. I've seen it happen, Tom. So if it can happen now, it could happen then. West of the Rockies, you're on the air.
 
 [02:25:13] Caller 25:  
-Hi, Art. I have to tell you, your rogue market crest is no more. Well done.
+Hi, Art. I have to tell you, your Rogue Market crashed. There's no more. All done.
 
 [02:25:20] Art Bell:  
 Oh, I know. I'm helping it along. As a matter of fact, I think everybody should sell every bit of Art Bell stock they can sell.
@@ -2414,10 +2414,16 @@ Well, it is mystifying, and also about the circuits. The only thing that I could
 Well, you heard the fax I just read. If you had a machine capable of doing what apparently they have now, and you had generations upon generations which learned. Eventually, you could end up with something that would take over.
 
 [02:45:12] Caller 31 (Ben):  
-Yeah, I guess that would be software driven because it would just go ahead and say, "Okay, this circuit is the voltage is not correct here," so it reroutes it. Maybe I don't know. I think that I'm kind of skeptic about things like that. But there's definitely some this new technology.
+Yeah, I guess that would be software driven because it would just go ahead and say, "Okay, this circuit is the voltage is not correct here," so it reroutes it. Maybe I don't know. I think that I'm kind of skeptic about things like that. But I- there's definitely some mysterious technology out there.
 
-[02:45:30] Art Bell:  
-Definitely good to be skeptical, but yeah, I'm hearing this from an awful lot of sources now, and I can imagine that one day a machine would take a look around the world and it would say, "Pollution, melting ice caps, deteriorating environment, too many people. What should we do?"
+[02:45:28] Art Bell:  
+Well, it's good- it's definitely good to be skeptical, but-
+
+[02:45:32] Caller 31 (Ben):  
+Yeah.
+
+[02:45:33] Art Bell:  
+I'm hearing this from an awful lot of sources now, and I can imagine that one day a machine would take a look around the world and it would say, "Pollution, melting ice caps, deteriorating environment, too many people. What should we do?"
 
 [02:45:49] Caller 31 (Ben):  
 Yeah,

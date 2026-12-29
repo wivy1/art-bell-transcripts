@@ -1574,11 +1574,23 @@ I know you don't, but turn it off anyway.
 [02:22:06] Caller 1:  
 This is great. Okay, I got to turn the TV down too.
 
-[02:22:09] Art Bell:  
-Not too. Yes. Okay. Things down. Yes, it is. Where are you coming from, sir?
+[02:22:10] Art Bell:  
+Not too. Yes. All things down.
+
+[02:22:11] Caller 1:  
+Okay. Is this Art?
+
+[02:22:13] Art Bell:  
+Yes, it is. Where are you calling from, sir?
 
 [02:22:14] Caller 1:  
-I'm calling from California. Okay. Yeah. This is about your back.
+I'm calling from California.
+
+[02:22:16] Art Bell:  
+Okay.
+
+[02:22:17] Caller 1:  
+Yeah. This is about your back.
 
 [02:22:19] Art Bell:  
 Mm.
@@ -1605,7 +1617,13 @@ I'm listening.
 Okay. The lady that was just on, Sylvia.
 
 [02:22:38] Art Bell:  
-Yes. Right. Yes.
+Yes.
+
+[02:22:39] Caller 1:  
+Right?
+
+[02:22:40] Art Bell:  
+Yes.
 
 [02:22:42] Caller 1:  
 Thing she... the reason I'm calling is the thing she said about the past life thing.
@@ -2130,7 +2148,13 @@ Well, one had surgery, the other went through another therapy. I thought you mig
 Yes. Okay, go ahead.
 
 [02:43:29] Caller 7:  
-He had something with a mixed with chiropractor and therapy all in one.
+He had something with a... mixed with chiropractor
+
+[02:43:34] Art Bell:  
+Yes.
+
+[02:43:34] Caller 7:  
+and therapy all in one.
 
 [02:43:36] Art Bell:  
 Let me tell you what my experience with chiropractors is, and it's very limited. But I've been to the chiropractor a few times. A lot of people suggest that, and they make me feel better for a little while. I get off the table, and I'm going, "Wow, man, that's great!" But it lasts a couple hours, few hours, and then it's back to where it was. Now that may not be the case. I mean, everybody's an individual. Nobody's condition is the same, and that makes advice very difficult. But that's been my experience with chiropractors. I've tried it and tried it, and it works for me for a little while, and then the same old thing comes back again. First-time caller line, you're on the air. Hello. Hello. Yes, hello.

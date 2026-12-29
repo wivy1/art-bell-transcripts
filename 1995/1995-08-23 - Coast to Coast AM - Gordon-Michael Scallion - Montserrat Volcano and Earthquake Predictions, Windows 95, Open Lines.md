@@ -886,7 +886,19 @@ Where in Wyoming are you?
 Green River.
 
 [01:34:12] Art Bell:  
-Green River. Yes, sir. Are what are are you listening on KUGR?
+Green River.
+
+[01:34:14] Caller 16 (Porter):  
+Mm-hmm.
+
+[01:34:15] Art Bell:  
+Yes, sir.
+
+[01:34:16] Caller 16 (Porter):  
+Um-
+
+[01:34:16] Art Bell:  
+Are-what are-are you listening on KUGR?
 
 [01:34:19] Caller 16 (Porter):  
 Yes, I am.

@@ -2747,7 +2747,19 @@ The hams. Yes.
 The hams.
 
 [02:38:07] Art Bell:  
-Yes. And we were actually- we were trying to decide between that, and there was a suggestion about boiling CBers in oil. No, no, no! Wait a minute. I thought that was drastic.
+Yes. And we were actually- we were trying to decide between that-
+
+[02:38:10] Caller 8:  
+Mm-hmm.
+
+[02:38:11] Art Bell:  
+And there was a suggestion about boiling CBers in oil.
+
+[02:38:16] Caller 8:  
+No, no, no! Wait a minute.
+
+[02:38:17] Art Bell:  
+I thought that was drastic.
 
 [02:38:18] Caller 8:  
 My background is I spent five years working graveyard with business-band radios. Then I got into CB. Yeah, there are a few. How can I put it? Troubled children out there that don't know what. Let's put it this way: their intelligence seemed to equate to four-letter words, and that's about it.
@@ -2942,7 +2954,19 @@ I'm in North Myrtle Beach, South Carolina.
 All right. Yes, you're fine to go. Go right ahead.
 
 [02:44:56] Caller 10:  
-Oh, wait, wait, wait. Turn off. Let me turn this off. Turned that radio off. Yeah, Art, I was just wondering. Maybe some point in time, maybe in the future, you could have someone on to speak on this Human Genome Project. Seems to be getting off the ground pretty well. Some very strange things are being found out within that project so far.
+Yeah.
+
+[02:44:56] Art Bell:  
+Oh, oh, wait, wait, wait. Turn off your-
+
+[02:44:58] Caller 10:  
+Let me turn this off.
+
+[02:44:59] Art Bell:  
+Turn that radio off.
+
+[02:45:01] Caller 10:  
+Yeah, Art, I was just wondering. Maybe some point in time, maybe in the future, you could have someone on to speak on this Human Genome Project. Seems to be getting off the ground pretty well. Some very strange things are being found out within that project so far.
 
 [02:45:18] Art Bell:  
 "I Think I'm a Clone Now." But what do you think about the idea of clones?

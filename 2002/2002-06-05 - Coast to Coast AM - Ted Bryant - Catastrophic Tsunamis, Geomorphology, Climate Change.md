@@ -1045,10 +1045,16 @@ Oh, one of the greatest allies of George Bush is the Australian Prime Minister J
 Yes.
 
 [02:02:38] Ted Bryant:  
-And they're probably very similar in some of their thinking, and their perspective on the world. Yeah.
+And they're probably very similar in some of their thinking,
 
-[02:02:46] Art Bell:  
-All right. Well, what I would like to do is to begin allowing the audience to ask some questions, and you're probably going to get some pretty wild ones. So, you ready?
+[02:02:42] Art Bell:  
+Mm.
+
+[02:02:43] Ted Bryant:  
+And their perspective on the world. Yeah.
+
+[02:02:45] Art Bell:  
+Mm-hmm. All right. Well, what I would like to do is to begin allowing the audience to ask some questions, and you're probably going to get some pretty wild ones. So, you ready?
 
 [02:02:55] Ted Bryant:  
 That's okay. I mean, I get wild questions from students, and I get wild questions from the public, and so yeah.

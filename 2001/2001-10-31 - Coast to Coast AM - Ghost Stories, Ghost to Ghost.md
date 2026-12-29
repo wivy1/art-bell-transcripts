@@ -298,10 +298,10 @@ Of course not.
 So I get up and I follow him into my parents' bedroom. And when I had been in there for, I guess, about 10 seconds or something, I felt a very real presence. The same kind of thing that I felt growing up, going to sleep in my room. That same kind of feeling that very hard to describe. But you know,
 
 [00:16:23] Art Bell:  
-I know the feeling. No need to describe it. Right.
+I know the feeling. No need to describe it.
 
 [00:16:27] Caller 3 (John):  
-There's something else in the room that's a sentient being of some type.
+Right. There's something else in the room that's a sentient being of some type.
 
 [00:16:31] Art Bell:  
 Absolutely.
@@ -1201,7 +1201,13 @@ That appeared to be the most deadliest cars ever.
 A lot of Corvairs died.
 
 [00:55:55] Caller 11 (Dave):  
-They weren't-they weren't like crashed or anything. They just were-they were just there. You know, they were like weathered. You know what I mean? Yes, they were weathered. It looked like vandals had maybe busted out windows, things like that.
+They weren't-they weren't like crashed or anything. They just were-they were just there. You know, they were like weathered. You know what I mean?
+
+[00:56:04] Art Bell:  
+Yes, of course. Yes.
+
+[00:56:05] Caller 11 (Dave):  
+They were weathered. It looked like vandals had maybe busted out windows, things like that.
 
 [00:56:09] Art Bell:  
 This is too weird. And you're telling me this graveyard of cars was all around you, or where was it? With reference, we were.
@@ -3205,7 +3211,13 @@ Sure.
 She had this wonderful clawfoot bathtub, which I had visited her. It was lovely. So she phoned me two months later and said that she takes a nice bubble bath every couple nights or so. That she heard the girl next door. I guess the bathtubs are right up against each other in these kind of things.
 
 [02:34:44] Art Bell:  
-Right. And they do that. They do that for the convenience of plumbing.
+Right.
+
+[02:34:45] Caller 34 (Jeremy):  
+And, um-
+
+[02:34:46] Art Bell:  
+They do that. They do that for the convenience of plumbing.
 
 [02:34:49] Caller 34 (Jeremy):  
 Yeah, and you know the walls are thin.

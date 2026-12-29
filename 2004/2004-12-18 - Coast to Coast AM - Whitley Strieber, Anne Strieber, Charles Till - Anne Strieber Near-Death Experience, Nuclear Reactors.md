@@ -107,7 +107,13 @@ Or mental problems.
 A lot of cognitive problems.
 
 [00:16:08] Art Bell:  
-Of course. Yeah.
+Of course.
+
+[00:16:08] Whitley Strieber:  
+Yeah.
+
+[00:16:08] Art Bell:  
+Yeah.
 
 [00:16:08] Whitley Strieber:  
 But now here sitting across from me, not a year later or six months later, but eight days after she walked out of the hospital, is a normal Anne Strieber.
@@ -179,7 +185,13 @@ I mean, that is now proven.
 Yeah.
 
 [00:18:13] Art Bell:  
-Is proven statistically. That's all there is to it. Sure.
+Is proven statistically.
+
+[00:18:14] Anne Strieber:  
+Yeah.
+
+[00:18:14] Art Bell:  
+That's all there is to it. Sure.
 
 [00:18:16] Anne Strieber:  
 Yeah, and I- so I wanted to thank people who prayed for me because I mean I know there's a real power to it, and I appreciate those prayers so much. I appreciate what you did so much.

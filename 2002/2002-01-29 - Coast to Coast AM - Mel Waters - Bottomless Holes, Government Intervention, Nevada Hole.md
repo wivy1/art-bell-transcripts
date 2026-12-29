@@ -2792,7 +2792,7 @@ Oh, wait for this.
 Anyway, so you decided that you would lower a sheep 1,500 feet down as low as the ice had gone into the hole.
 
 [02:09:07] Mel Waters:  
-Well, we had decided that we were going to take the sheep and put them in a crate and lower them into the hole. We led the sheep to the hole, and it just started freaking out. I mean, you know, we didn't
+Well, we had decided that we were going to take the sheep and put them in a crate and lower them into the hole. We led the sheep to the hole, and it just started freaking out. I mean, you know, we didn't make-
 
 [02:09:21] Art Bell:  
 Like every other animal.

@@ -870,7 +870,13 @@ And the answer was. Feeling overwhelming sense of love and peace in this unearth
 Good answer. All right, Jo on Skype, you're on the air with Doctor Long. Hi.
 
 [02:01:57] Caller 9 (Jo):  
-Yes. Hey, Art. Hey. Good to have you back.
+Yes. Hey, Art.
+
+[02:01:58] Art Bell:  
+Hey.
+
+[02:01:58] Caller 9 (Jo):  
+Good to have you back.
 
 [02:02:00] Art Bell:  
 Thank you.

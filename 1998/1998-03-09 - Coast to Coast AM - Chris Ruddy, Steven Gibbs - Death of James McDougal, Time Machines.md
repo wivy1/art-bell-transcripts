@@ -479,7 +479,13 @@ Well, the Western Journalism Center and Joe Farah, they were audited. It was a v
 I know. I remember that enemy number one of the White House.
 
 [00:31:30] Chris Ruddy:  
-Yeah, and they said that he clearly said he has to identify a reporter. They hated the most that it was me. Sure, what clearest sign? And Howard Kurtz of the Washington Post called me up and he said, "I never heard in all the time I've covered Washington, this White House or any White House actually name someone like a reporter being singled out." The White House for years have been encouraging the press to do stories on people they don't like, and I'm one of them. My publisher, the newspaper, the Western Journalism Center, and they turned over a congressional document, a 331-page document, the "Communication Stream of Conspiracy Commerce", and it was all about Vince Foster. They're very concerned about the Vince Foster case.
+Yeah, and they said that he clearly said he has to identify a reporter they hated the most, and it was me.
+
+[00:31:38] Art Bell:  
+I'm sure it's true.
+
+[00:31:38] Chris Ruddy:  
+What clearer sign? And Howard Kurtz of the Washington Post called me up and he said, "I never heard in all the time I've covered Washington, this White House or any White House actually name someone like a reporter being singled out." The White House for years have been encouraging the press to do stories on people they don't like, and I'm one of them. My publisher, the newspaper, the Western Journalism Center, and they turned over a congressional document, a 331-page document, the "Communication Stream of Conspiracy Commerce", and it was all about Vince Foster. They're very concerned about the Vince Foster case.
 
 [00:32:27] Art Bell:  
 All right, listen, my friend, we're out of time. We're utterly out of time. So it's good to have you on the radio every now and then, so the rest of America knows that you are still breathing.
@@ -608,13 +614,13 @@ Do you have any actual good photographs of your machine? By the way.
 Yes, I do.
 
 [00:41:56] Art Bell:  
-But I was going to make the audience aware of that shortly. Are indeed going to be sending me one.
+But I was going to make the audience aware of that shortly. You are indeed going to be sending me one.
 
 [00:42:02] Steven Gibbs:  
-Yeah, and should anything happen to you, well, our business is going to be around too much longer.
+Yeah, and should anything happen to you, well, Art Bell isn't going to be around too much longer.
 
 [00:42:08] Art Bell:  
-Honey, all right. Now, I want to know some about your machine. First of all, I mean, I'm looking at the drawing, and by the way, folks, you can see it on the website. I put the drawing up on the website. The front of the machine shows three circles, two of which say dial, three switches, one light which says witness, and so. That is the.
+Funny. All right. Now, I want to know some about your machine. First of all, I mean, I'm looking at the drawing, and by the way, folks, you can see it on the website. I put the drawing up on the website. The front of the machine shows three circles, two of which say dial, three switches, one light which says witness, and so. That is the.
 
 [00:42:37] Steven Gibbs:  
 Here, let me get out one of my catalogs. Here, tell you what everything the circle with nothing in it-that's the witness well.
@@ -926,10 +932,10 @@ Yeah.
 Anyway, it would depend. In other words, you could probably plug it in either way.
 
 [00:59:00] Steven Gibbs:  
-Yeah. Yeah. Well.
+Yeah. Yeah. Well, the open end is-
 
 [00:59:01] Art Bell:  
-Actually, you know, Steven, I just happened to think that you could factory set this by color coding, determining which is north before you send this out, and simply color coding the two plugs. Do you ever think about that?
+Actually, you know, Steven, I just happen to think that you could factory set this by color coding, determining which is north before you send this out, and simply color coding the two plugs. Do you ever think about that?
 
 [00:59:14] Steven Gibbs:  
 Yeah, I do, but it always seems like yeah yeah I know what you're talking about, but it's easier for me if I just put one color one plug red and the other one black, and then if they don't if that doesn't do the trick, then they can always reverse the connection.
@@ -1094,7 +1100,7 @@ Well, if you program the machine to go with you, the machine will go with you. B
 Well, I was wondering if it might be possible that this fellow in Australia left the machine running, and these other poor saps walked in, and away they went. Yeah, Presto, change it. Is that what you think might have occurred?
 
 [01:07:26] Steven Gibbs:  
-Yeah, yeah, that's probably a good idea. Been, guys. It could have been any number of other things too. But what was the strangest thing about this man who disappeared? The letters he sent were postmarked in the future, or should I say in the past? Because, well, you know, normally it takes a letter from Australia about around five to seven days to get to the United States.
+Yeah, yeah, that's probably a good idea. Now, however, it could have been, gosh, it could have been any number of other things too. But what was the strangest thing about this man who disappeared? The letters he sent were postmarked in the future, or should I say in the past? Because, well, you know, normally it takes a letter from Australia about around five to seven days to get to the United States.
 
 [01:07:55] Art Bell:  
 Yeah.

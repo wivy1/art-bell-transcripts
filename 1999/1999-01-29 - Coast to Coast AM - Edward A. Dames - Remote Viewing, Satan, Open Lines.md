@@ -320,7 +320,19 @@ Mm-hmm.
 Okay.
 
 [00:36:50] Edward A. Dames:  
-And it's a good story. It's when I lived in northern New Mexico with my young sons, I when I first moved there, I needed a toaster, and I went shopping for toaster. I found a toaster at unbelievably low price. These shiny toasters-they were made in China. There was one that was out of the box. I checked it out. It looked like it was well made, and I bought it.
+And it's a good story. It's when I lived in northern New Mexico with my young sons, I when I first moved there, I needed a toaster, and I went shopping for toaster.
+
+[00:37:02] Art Bell:  
+Mm-hmm.
+
+[00:37:02] Edward A. Dames:  
+I found a toaster at unbelievably low price.
+
+[00:37:06] Art Bell:  
+Mm.
+
+[00:37:06] Edward A. Dames:  
+These shiny toasters-they were made in China. There was one that was out of the box. I checked it out. It looked like it was well made, and I bought it.
 
 [00:37:19] Art Bell:  
 Yes.
@@ -1865,7 +1877,13 @@ Uh-huh.
 All right.
 
 [03:37:26] Edward A. Dames:  
-as a military-trained remote viewer, my threshold for wondering whether or not there was something at an esoteric, metaphysical, or supernatural, and the natural bleeds into the supernatural. My action threshold was children killing children. Recent events in the United States of many children killing other children, evil, which was unprecedented, and I felt that there's something at work that I cannot see, and this- and I assumed the existence of an unseen element, an idea or a force,
+as a military-trained remote viewer, my threshold for wondering whether or not there was something at an esoteric, metaphysical, or supernatural, and the natural bleeds into the supernatural. My action threshold was children killing children. Recent events in the United States of many children killing other children,
+
+[03:37:50] Art Bell:  
+Evil.
+
+[03:37:50] Edward A. Dames:  
+which I - which was unprecedented, and I felt that there's something at work that I cannot see, and this- and I assumed the existence of an unseen element, an idea or a force,
 
 [03:38:06] Art Bell:  
 Mm.

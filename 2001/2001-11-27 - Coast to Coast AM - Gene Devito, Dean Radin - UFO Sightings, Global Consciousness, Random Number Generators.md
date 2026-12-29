@@ -1202,7 +1202,19 @@ PEAR put together a very interesting little program called Shape Changer. And I 
 Mhm. Yeah, you're describing the Shapeshifter.
 
 [01:21:30] Art Bell:  
-A Shapeshifter. Thank you. Thank you. Right. Mhm. I'm telling you that I hold up my right hand. As God is my witness, that was the result again and again and again and again. How can that be?
+A Shapeshifter.
+
+[01:21:31] Dean Radin:  
+Software.
+
+[01:21:31] Art Bell:  
+Thank you. Thank you.
+
+[01:21:32] Dean Radin:  
+Right.
+
+[01:21:32] Art Bell:  
+Mhm. I'm telling you that I hold up my right hand. As God is my witness, that was the result again and again and again and again. How can that be?
 
 [01:21:42] Dean Radin:  
 Well, you've described a software program where the randomness was not true randomness. It wasn't based on noise. It was based on an algorithm in the software.

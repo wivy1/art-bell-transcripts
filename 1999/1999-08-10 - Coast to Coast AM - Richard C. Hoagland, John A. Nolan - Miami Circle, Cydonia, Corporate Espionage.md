@@ -1232,7 +1232,13 @@ Right.
 Certainly not. But we know where the legal guidelines take us. We know where we're not going to do something illegal. We're not going to go out and bribe somebody. We're not going to go out and pay somebody for the secrets to the kingdom. But we are going to very assiduously, piece by piece by piece, gather up that information that may very well represent that secret that somebody else may not wish to have out in the marketplace. And we would do that by identifying all of those places where information exists, all those information nodes. For example, in the old days, we might go out and try and recruit somebody who we might tempt with a lot of money,
 
 [01:33:11] Art Bell:  
-Right. Right.
+Right.
+
+[01:33:11] John A. Nolan:  
+Okay?
+
+[01:33:12] Art Bell:  
+Right.
 
 [01:33:12] John A. Nolan:  
 And he or she sits near a safe that is that contains all of the secret information, and so we give them a Minox. And when nobody else is looking, they take out the file and they photograph everything, and then they leave that cassette of film in a dead drop somewhere, and somebody comes along, services it, takes it back, reads what's on the film, and then we've got the secrets. Okay, that's not something that we would do. However, if it's a matter of knowing that there are five vendors who all visit a company's manufacturing facility and get tours. Then we'll darn sure go find some of the representatives from those vendor companies, and we'll start talking to them about what it is that they've learned. We'll for sure talk to people who used to work at that company. We'll for sure talk to people who work there now, if we need to, and employ a variety of techniques. That indeed, the whole first third of the book Confidential speaks to the nature of elicitation as opposed to interviewing or interrogating people in order to get them to give you information without necessarily making them suspicious or uncooperative or what have you, and in a little while, if some people in your audience would like to get a piece of paper and a pencil, we'll give a list of maybe a dozen of those kinds of things that are taken straight out of the book that speak to the kinds of techniques that we would use. And of course, it's useful for people to be aware of those things so that if they encounter them the next time that an IRS agent is auditing, it might be useful for them to be aware of those kinds of things.
@@ -1880,10 +1886,10 @@ In other words, you should always assume
 You should always assume somebody is listening, because indeed they could. I mean, Newt Gingrich would have been a lot better off a couple of years ago if he had simply assumed that somebody else was listening.
 
 [02:33:59] Art Bell:  
-Ah, yes, indeed. Cell phones are. People don't understand they're little broadcast stations, and now, of course, the scanners are keeping up quite well, even with trunked systems, which should be rather secure. They have scanners; it'll follow a trunk signal all over the place. Right.
+Ah, yes, indeed. Cell phones are. People don't understand they're little broadcast stations, and now, of course, the scanners are keeping up quite well, even with trunked systems, which should be rather secure. They have scanners; it'll follow a trunk signal all over the place.
 
-[02:34:19] John A. Nolan:  
-Exactly.
+[02:34:18] John A. Nolan:  
+Right, exactly.
 
 [02:34:19] Art Bell:  
 Just amazing what can be done. Actually, first-time caller line, you are on the air with John Nolan. Hi.

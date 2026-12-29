@@ -253,16 +253,22 @@ Yeah, it is.
 Howard has gotten away. Howard Stern has gotten away with so much. I think that whatever you bring up, Dr. Laura brings up things all the time on her program. I think you're in fair territory to speak about that issue clinically.
 
 [00:36:02] Art Bell:  
-I believe so. I yes, and I've got a medical professional who's prepared to discuss it. And this is gigantic. I when I say I get thousands of emails, I mean this was beyond all reason. I'm not. Thank you very much. I'm not going to ferret out any of them and read them to you. In many cases, they are very descriptive sexual attacks that have occurred to both men and women. And how do I translate to you the magnitude of the response that I had from last weekend? I don't even know how to translate it to you. What does it mean? Does it mean, as a young lady said a few moments ago, that these are the final days, and that Lucifer is perhaps beginning to have his way? I don't know. Has this always been going on, and it simply came to a head with the discussion on the radio about it last week? I don't know. I don't have the answers to these questions. All I can tell you is, it's monstrously big the sexual component to paranormal activity right now. International line, you're on the air. Hello. Hello there. Going once. Yes, yes.
+I believe so. I yes, and I've got a medical professional who's prepared to discuss it. And this is gigantic. I when I say I get thousands of emails, I mean this was beyond all reason. I'm not. Thank you very much. I'm not going to ferret out any of them and read them to you. In many cases, they are very descriptive sexual attacks that have occurred to both men and women. And how do I translate to you the magnitude of the response that I had from last weekend? I don't even know how to translate it to you. What does it mean? Does it mean, as a young lady said a few moments ago, that these are the final days, and that Lucifer is perhaps beginning to have his way? I don't know. Has this always been going on, and it simply came to a head with the discussion on the radio about it last week? I don't know. I don't have the answers to these questions. All I can tell you is, it's monstrously big the sexual component to paranormal activity right now. International line, you're on the air. Hello. Hello there. Going once.
+
+[00:37:18] Caller 5:  
+Art!
+
+[00:37:18] Art Bell:  
+Yes, yes.
 
 [00:37:19] Caller 5:  
 Is this me?
 
 [00:37:20] Art Bell:  
-Well, only you know that for sure. But it sounds suspiciously like you. Yes. Okay.
+Well, only you know that for sure. But it sounds suspiciously like you. Yes.
 
-[00:37:26] Caller 5:  
-My mother lived in Las Vegas, and her third husband left every morning at five o'clock and came home at seven. Never told her what he did, and he went missing. And three days, three years later, they found his body in the desert. Well, going through his things, she came upon a document from one of those old type machines that had the dotted. It's like one long piece of paper, but they have dots on each side of it.
+[00:37:25] Caller 5:  
+Okay. My mother lived in Las Vegas, and her third husband left every morning at five o'clock and came home at seven. Never told her what he did, and he went missing. And three days, three years later, they found his body in the desert. Well, going through his things, she came upon a document from one of those old type machines that had the dotted. It's like one long piece of paper, but they have dots on each side of it.
 
 [00:37:58] Art Bell:  
 Yes, that would have been the old dot matrix printer paper. Yes,
@@ -295,10 +301,16 @@ Uh-huh. All right. Well, very good. Yes, send it in, but don't be warned, folks.
 Yes, sir.
 
 [00:39:18] Art Bell:  
-Hi, Bob. Hi, Bob.
+Hi.
+
+[00:39:18] Caller 6 (Bob):  
+Bob.
+
+[00:39:19] Art Bell:  
+Hi, Bob.
 
 [00:39:19] Caller 6 (Bob):  
-You and Mr. Gates and Mr. Allen get a fiber optics line into every residence in the United States, and
+I think you, you and Mr. Gates and Mr. Allen get a fiber optics line into every residence in the United States, and
 
 [00:39:28] Art Bell:  
 That'd cure the whole problem, wouldn't it?
@@ -1788,10 +1800,10 @@ In other words, how it gets up there to do the damage?
 Yeah, do the damage. Yeah.
 
 [02:41:19] Art Bell:  
-All right, Peter. CFCs. Something that supposedly humanity has a little victory here. In other words, they've begun to see some of them claim a turnaround, and that the ozone is healed to some degree. You think that's bunk? Do you think the whole thing is bunk? Do you think CFCs never get there?
+All right, Peter. CFCs. Something that supposedly humanity has a little victory here. In other words, they've begun to see some of them claim a turnaround, and that the ozone is healed to some degree. You think that's bunk? Do you think the whole thing is bunk? Do you think CFCs never get there? What?
 
 [02:41:38] Peter Ward:  
-What? Well, I think they get there. I don't know the physics well enough to understand how they do get there. I'm just thinking if it's a pretty heavy molecule, there's a lot of updraft that takes an awful lot of stuff higher up. But it is the single most hopeful sign, and I think it's also an indication that we can do something about carbon dioxide. Because you're right, Art. The hole in the ozone is getting smaller. This is a small victory. It's an important victory, as much for understanding and dealing with other gases as it is ozone.
+Well, I think they get there. I don't know the physics well enough to understand how they do get there. I'm just thinking if it's a pretty heavy molecule, there's a lot of updraft that takes an awful lot of stuff higher up. But it is the single most hopeful sign, and I think it's also an indication that we can do something about carbon dioxide. Because you're right, Art. The hole in the ozone is getting smaller. This is a small victory. It's an important victory, as much for understanding and dealing with other gases as it is ozone.
 
 [02:42:07] Art Bell:  
 Carbon dioxide doesn't seem so simple a problem, though, does it?

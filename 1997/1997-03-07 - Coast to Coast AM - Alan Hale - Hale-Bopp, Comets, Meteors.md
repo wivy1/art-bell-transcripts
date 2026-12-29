@@ -1690,13 +1690,19 @@ Yeah, it's a colleague of mine that found a host in Memphis, and we'll be moving
 Okay. Are you taking now regular photographs of Hale-Bopp?
 
 [01:51:26] Alan Hale:  
-The only thing I'm doing to take photographs Hale-Bopp is I'm sticking a 35-millimeter camera on a tripod, and opening up the shutter for 30 or 40 seconds.
+The only thing I'm doing to take photographs Hale-Bopp is I'm sticking a 35-millimeter camera on a tripod, and opening up the shutter
+
+[01:51:33] Art Bell:  
+Really?
+
+[01:51:33] Alan Hale:  
+For 30 or 40 seconds.
 
 [01:51:35] Art Bell:  
-Really.
+Really?
 
 [01:51:35] Alan Hale:  
-Really. And you can get some gorgeous pictures that way if you have a bright enough comet.
+And you can get some gorgeous pictures that way if you have a bright enough comet.
 
 [01:51:39] Art Bell:  
 Aha! Instead of and see, I went out and bought this camera attachment for my Meade, and I've been so disappointed in what I saw in the Meade that that's a very, very good idea. So you say regular thirty-five. What speed film?
@@ -1855,10 +1861,16 @@ Okay, what I'm doing is getting rid of my radio.
 Okay, that's good.
 
 [01:56:36] Caller 7:  
-You got to turn the completely off.
+You got to turn it completely off, correct?
 
-[01:56:38] Art Bell:  
-Correct. That's correct. Yes. Very good.
+[01:56:37] Art Bell:  
+Yes, that's correct. Yes.
+
+[01:56:39] Caller 7:  
+Okay.
+
+[01:56:39] Art Bell:  
+Very good.
 
 [01:56:41] Caller 7:  
 So, Mr. Hale,
@@ -2062,10 +2074,16 @@ Yes.
 Are you aware that Caidin claims that was based on a real story or a real event?
 
 [02:12:27] Art Bell:  
-No, of course I was not aware of that. Well, you mean there really was a six million dollar man?
+No, of course I was not aware of that.
+
+[02:12:30] Caller 9 (Mark):  
+Well, he said-
+
+[02:12:31] Art Bell:  
+You mean there really was a six million dollar man?
 
 [02:12:33] Caller 9 (Mark):  
-Well, on this thing, he claimed.
+Well, on this, on this thing, he claimed.
 
 [02:12:36] Art Bell:  
 You know, you know something. Actually, six million dollars for a man is nothing. I mean, with inflation today, to create a man like that, you're talking billions, not millions.

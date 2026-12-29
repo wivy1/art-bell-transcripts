@@ -2524,10 +2524,22 @@ Are very curious and wonder if they are not, and it's going to make it appear ve
 Well, I can only speak for myself.
 
 [02:58:37] Caller 33 (Sandy):  
-Yeah,
+Yeah.
 
 [02:58:37] Art Bell:  
-And I guarantee you, no problem. Well, me neither. Well, see, there you are. Yeah, I appreciate your call.
+And I guarantee you, no problem. I don't- I don't care-
+
+[02:58:38] Caller 33 (Sandy):  
+Well, me neither, but-
+
+[02:58:40] Art Bell:  
+Well, see, there you are.
+
+[02:58:41] Caller 33 (Sandy):  
+Yeah.
+
+[02:58:41] Art Bell:  
+Um, I appreciate your call.
 
 [02:58:43] Caller 33 (Sandy):  
 Okay, thanks.

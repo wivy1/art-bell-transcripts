@@ -554,7 +554,7 @@ Yeah. Well, you may recall though that even America went through a period with s
 Wildcard line, you're on the air. Good morning.
 
 [00:37:55] Caller 9 (Chuck):  
-Yeah, how are you doing? This is Chuck down across the Panhandle, listening to you on 1200 WOAI.
+Yeah, Art, how are you doing? This is Chuck driving across the Panhandle, listening to you on 1200 WOAI.
 
 [00:38:00] Art Bell:  
 Panhandle of Texas and OAI in San Antonio. Yes, sir.
@@ -584,13 +584,16 @@ Oh, I'm talking about the door that was behind the door.
 Yeah. Oh, the second door, like the last caller.
 
 [00:38:49] Caller 9 (Chuck):  
-Yeah. Yeah.
+Yeah.
+
+[00:38:49] Art Bell:  
+Yeah, uh-huh.
 
 [00:38:50] Caller 9 (Chuck):  
-Uh huh. I think they've already been in there. Yeah.
+I think they've already been in there.
 
-[00:38:54] Art Bell:  
-I know. I have the very same suspicions myself, sir.
+[00:38:53] Art Bell:  
+Yeah. I know. I have the very same suspicions myself, sir.
 
 [00:38:58] Caller 9 (Chuck):  
 And that one guy earlier said about the pyramids in Central America and all across the world-that was another show that was on Discovery Channel last week.

@@ -931,10 +931,16 @@ Cool. Well, thanks for taking my call, Art. I'm actually a newer fan of you. I'm
 Okay.
 
 [00:50:48] Caller 10 (Brandon):  
-First, my suggestion for a show. I think it'd be really cool if you did something on cults. They're really fascinating. I studied them a little bit in college, and you know, just about how people manipulate.
+First, my suggestion for a show. I think it'd be really cool if you did something on cults. They're really fascinating. I studied them a little bit in college, and you know, just about how people manipulate-
 
-[00:51:00] Art Bell:  
-Now you're breaking up a little bit. Let me ask you a question: Have you ever thought of starting a cult?
+[00:51:01] Art Bell:  
+Now you're breaking up a little bit.
+
+[00:51:02] Caller 10 (Brandon):  
+Other people and, you know, get them to-
+
+[00:51:03] Art Bell:  
+Let me ask you a question: Have you ever thought of starting a cult?
 
 [00:51:07] Caller 10 (Brandon):  
 Ah, no, no, no. That would be inhumane. That's not right. That's not cool. But

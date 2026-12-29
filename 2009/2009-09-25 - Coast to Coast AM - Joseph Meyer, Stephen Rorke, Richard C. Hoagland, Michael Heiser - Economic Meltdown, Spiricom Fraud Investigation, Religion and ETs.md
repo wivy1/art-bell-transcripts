@@ -362,7 +362,13 @@ He could have. Was there any diagnosis that you're aware of? Actual diagnosis?
 Oh yeah. Oh yeah. He O'Neil died in care at the Torrance State Mental Hospital in Pennsylvania. He was his diagnosis was that of schizophrenia, and I have that on the death certificate indicated that other conditions besides the one that led to his death were schizophrenia and a couple of other.
 
 [00:56:58] Art Bell:  
-Boy, this is pretty heavy stuff. You're blowing this wide open. Question: How many times, if at all, were other people present while this communication was going on? Because even though we get camera shots showing the rear of, not showing the mouth or the throat or anything else, were there other people present when this occurred?
+Boy, this is pretty heavy stuff. You're blowing this wide open. Question.
+
+[00:57:04] Stephen Rorke:  
+Mm-hmm.
+
+[00:57:05] Art Bell:  
+How many times, if at all, were other people present while this communication was going on? Because even though we get camera shots showing the rear of, not showing the mouth or the throat or anything else, were there other people present when this occurred?
 
 [00:57:22] Stephen Rorke:  
 No. In short, there are tapes in the Metascience files. Some of them, you know, quite disappointing. Where we have Meek visiting O'Neil in his burnt out husk of a home, sitting for hours on tape, just waiting with this, you know, the thirteen tone droning occurring in the background, hoping for some communication, but no.

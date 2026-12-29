@@ -790,10 +790,25 @@ No, I don't think so. I think that the face on Mars, for example, to me, this is
 Yes,
 
 [01:10:32] Kevin Randle:  
-Doctor Jack Kasher had a series of what he called his proofs, proving that the object seen on that piece of film was not ice crystals. And here, and he has some amazing proof from the point of view of science of why it couldn't be ice crystals. And you know about the now later mission?
+Doctor Jack Kasher had a series of what he called his proofs, proving that the object seen on that piece of film was not ice crystals. And here, and he has some amazing proof from the point of view of science of why it couldn't be ice crystals.
+
+[01:10:49] Art Bell:  
+And you know about the now later mission, don't-?
 
 [01:10:50] Kevin Randle:  
-Oh, absolutely, yes. But the point is, after you used to be able to watch the NASA missions in real time, and people were downloading the signal and watching it on the NASA Select Channel. Exactly. After that piece of film was discovered, NASA decided to delay everything by two hours or four hours or whatever. Exactly. And the question has to be asked: Why? Why are you delaying the signals now? And the answer has got to be because somebody found something in one of those signals we didn't want the American public to know about.
+Oh, absolutely, yes. But the point is, after you used to be able to watch the NASA missions in real time, and people were downloading the signal and watching it on the NASA Select Channel.
+
+[01:11:01] Art Bell:  
+Exactly.
+
+[01:11:01] Kevin Randle:  
+After that piece of film was discovered, NASA decided to delay everything by two hours or four hours or whatever.
+
+[01:11:08] Art Bell:  
+Exactly.
+
+[01:11:09] Kevin Randle:  
+And the question has to be asked: Why? Why are you delaying the signals now? And the answer has got to be because somebody found something in one of those signals we didn't want the American public to know about.
 
 [01:11:20] Art Bell:  
 God, that's an incredible thought. I mean, to imagine that we have been lied to for so many years is just an amazing thought. And these people from NASA are so nice, and they explain things away. I'll read this letter later, and they seem to have a reason for everything. But when you look at the overall picture, the face Europa, comet Hale-Bopp observations, all the rest of it, it's like they don't want to know, or that is maybe better said, they know and they don't want us to know.

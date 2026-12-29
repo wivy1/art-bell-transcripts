@@ -2156,13 +2156,19 @@ Okay.
 Take care. I did. In a car too, you know. Take this road. Take that road. It's obviously over there. I did it with somebody else too. I mean, why not? That lady claims she actually reached the golden, glowing end of a rainbow. I never made that. As this fellow said, it always, it always moved, tantalized me, and moved, and then of course finally disappeared before I could reach the very end of it. West of the Rockies, you're on the air. Hi.
 
 [02:47:21] Caller 25 (Vern):  
-Hello. Hello.
+Hello.
+
+[02:47:22] Art Bell:  
+Hello.
+
+[02:47:23] Caller 25 (Vern):  
+Uh, this-
 
 [02:47:23] Art Bell:  
-Turn your radio off, please.
+Turn, turn your radio off, please.
 
 [02:47:25] Caller 25 (Vern):  
-Yes, it's off now.
+Yep, it's off now.
 
 [02:47:26] Art Bell:  
 Okay, good.

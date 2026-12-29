@@ -758,13 +758,16 @@ Yes. Hello.
 Where are you?
 
 [01:00:42] Caller 6:  
-Nashville, Tennessee.
+Nashville, Tennessee, as a matter of fact.
 
 [01:00:44] Art Bell:  
-All right. Nashville to Nashville. Hometown boy.
+All right. Nashville to Nashville.
+
+[01:00:46] William Henry:  
+A hometown boy.
 
 [01:00:47] Caller 6:  
-I'm calling to support him in some way. I don't necessarily believe in all of this in sort of faith sense, but I do. I do read ancient books, the New Testament, the Old Testament, the Nag Hammadi, the Dead Sea Scrolls. I just want to support him on some of the things he's saying about the text, at least. I'm not sure if any of this is going to unfold.
+That's right. I'm calling to support him in some way. I don't necessarily believe in all of this in sort of faith sense, but I do. I do read ancient books, the New Testament, the Old Testament, the Nag Hammadi, the Dead Sea Scrolls. I just want to support him on some of the things he's saying about the text, at least. I'm not sure if any of this is going to unfold.
 
 [01:01:15] William Henry:  
 I didn't realize I was stepping into a crucifixion tonight.
@@ -968,7 +971,7 @@ Yes?
 Okay. Because, well, I'm not a Bible scholar or anything, but I have studied Bible somewhat and various sources in that. And I know in Genesis there's two accounts of creation, and one mentions Yahweh, and that's Genesis one, and everything there evolves in a cosmic sense.
 
 [01:19:22] William Henry:  
-Right.
+Right. Then you have the creation of man.
 
 [01:19:22] Caller 9:  
 Where Yahweh spoke the world into existence, he spoke man into existence, and then in Genesis two we see God being referred to as Elohim.

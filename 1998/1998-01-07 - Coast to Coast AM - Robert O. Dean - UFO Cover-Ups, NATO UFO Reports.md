@@ -2132,7 +2132,13 @@ And I get. I have. I'm unnamed. I got a comment to make, and I think Bob should 
 Well, I think we just lost our caller. Too bad. I don't know which comment was, but you hung up on yourself. West of the Rockies, you're on the air with Robert O. Dean.
 
 [02:00:40] Caller 7:  
-Hi, Art. Hello. Hi, Robert. My question is, if these beings are fourth dimensional or tenth dimensional or whatever they are, it seems to me that aligning yourself with a, oh, a primitive fundamentalist religious group here on Earth and trying to change them, or trying to change a power-driven government, or a world government, or a secret group, or whatever, is kind of foolish. Wouldn't you rather align yourself with a more advanced spiritual alien being for betterment of the Earth?
+Hi, Art.
+
+[02:00:41] Art Bell:  
+Hello.
+
+[02:00:41] Caller 7:  
+Hi, Robert. My question is, if these beings are fourth dimensional or tenth dimensional or whatever they are, it seems to me that aligning yourself with a, oh, a primitive fundamentalist religious group here on Earth and trying to change them, or trying to change a power-driven government, or a world government, or a secret group, or whatever, is kind of foolish. Wouldn't you rather align yourself with a more advanced spiritual alien being for betterment of the Earth?
 
 [02:01:28] Robert O. Dean:  
 Well, your point is very well made, and
@@ -2382,7 +2388,7 @@ Yes, John, it's one of my favorite books.
 Yeah, I wrote to him and he wrote me back. Yeah.
 
 [02:12:18] Robert O. Dean:  
-It's one of the books on my recommended reading list that I will be more than happy to send you if you want to buy that tape. I think it's an important book. I've talked to Bramley a few times, and I don't agree necessarily with everything he says, but he's done his homework, and there's some pretty frightening things in there, which indicates that we have been involved in one way or another with extraterrestrial intelligence for one hell of a long time. Now whether it's all benevolent or whether there might be some aspects to it that are not, I guess we're going to have to wait and see.
+It's, it's one of the books on my recommended reading list that I will be more than happy to send you if you want to buy that tape. I think it's an important book. I've talked to Bramley a few times, and I don't agree necessarily with everything he says, but he's done his homework, and there's some pretty frightening things in there, which indicates that we have been involved in one way or another with extraterrestrial intelligence for one hell of a long time. Now whether it's all benevolent or whether there might be some aspects to it that are not, I guess we're going to have to wait and see.
 
 [02:12:58] Art Bell:  
 Pretty important question.

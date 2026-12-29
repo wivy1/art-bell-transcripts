@@ -991,10 +991,16 @@ Well, my lips are sealed. When they open the tombs on Cydonia, I'll issue a pres
 All right, we'll leave it right there. West of the Rockies, you're on the air with Terence McKenna. Hello.
 
 [01:47:50] Caller 4 (Ryan):  
-Hello. Hello.
+Hello.
 
 [01:47:51] Art Bell:  
-Hi. Where are you, sir?
+Hello.
+
+[01:47:52] Caller 4 (Ryan):  
+Um, hi.
+
+[01:47:53] Art Bell:  
+Where are you, sir?
 
 [01:47:54] Caller 4 (Ryan):  
 I am in San Francisco. My name is Ryan.
@@ -1905,10 +1911,16 @@ Yes.
 I'm sure you probably know that he did not mean that your guest was in a conspiracy with Satan, knowingly perpetrating lies and deception.
 
 [02:44:15] Art Bell:  
-Well, he made it sound that way. I mean, the tone of the voice and so forth. Right.
+Well, he made it sound that way.
+
+[02:44:17] Caller 20:  
+I know.
+
+[02:44:17] Art Bell:  
+I mean, the tone of the voice and so forth.
 
 [02:44:21] Caller 20:  
-Well, what you probably understand. By the way, I'm halfway through your book and I enjoy it very much.
+Right. Well, what you probably understand. By the way, I'm halfway through your book and I enjoy it very much.
 
 [02:44:28] Art Bell:  
 The Quickening.

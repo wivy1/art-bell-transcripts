@@ -475,7 +475,13 @@ Well, that would be the easy answer, and maybe the only answer, because by now w
 I remember that show.
 
 [00:35:28] Art Bell:  
-Do you? It was incredible. Yeah, Bugs was his name, and to this day I still kind of buy that story. But you're right, no body, no conviction in court. That's for sure. So, in this case, we could say a lot of years have passed. We don't have a body yet, so I don't know. It's a good thought, sir. Thank you. Take care. What do the rest of you think? We've had a lot of Bigfoot stories. To me, Bugs being about one of the best I ever heard. Though we didn't get the bodies, we got that close. And then, of course, something happened. Actually, Bugs' wife intervened with veto power. You're on the air, Coast to Coast AM with Art Bell. Top of the day to you.
+Do you?
+
+[00:35:29] Caller 10 (Anthony):  
+Yes, I do. Bugs.
+
+[00:35:29] Art Bell:  
+It was incredible. Yeah, Bugs was his name, and to this day I still kind of buy that story. But you're right, no body, no conviction in court. That's for sure. So, in this case, we could say a lot of years have passed. We don't have a body yet, so I don't know. It's a good thought, sir. Thank you. Take care. What do the rest of you think? We've had a lot of Bigfoot stories. To me, Bugs being about one of the best I ever heard. Though we didn't get the bodies, we got that close. And then, of course, something happened. Actually, Bugs' wife intervened with veto power. You're on the air, Coast to Coast AM with Art Bell. Top of the day to you.
 
 [00:36:13] Caller 11 (Patty):  
 Hi, Art. I'm thrilled to talk to you. This is Patty from Florida, and I first want to talk about the war we're fighting in Iraq. And I think it was last year, Dick Cheney said if the U.S. became an Islamic nation, all threats of terrorism would end in our country.

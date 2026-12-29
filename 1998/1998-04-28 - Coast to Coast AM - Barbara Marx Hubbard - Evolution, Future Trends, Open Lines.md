@@ -20,7 +20,13 @@ Oh, thank you. It's one of those things, Barbara. You know, I guess it's the top
 I'm a New Yorker. You know, I was born in New York City.
 
 [00:04:49] Art Bell:  
-Well, then you know. Yes. Remember the old days of WABC?
+Well, then you know.
+
+[00:04:50] Barbara Marx Hubbard:  
+Yes.
+
+[00:04:51] Art Bell:  
+Remember the old days of WABC?
 
 [00:04:53] Barbara Marx Hubbard:  
 I do.
@@ -203,10 +209,10 @@ Yes, and you see, it's interesting because one of the ways I look at a problem i
 Have you done a lot of travel?
 
 [00:16:53] Barbara Marx Hubbard:  
-I have done a fair amount of travel.
+I have done a fair amount of travel, yes.
 
 [00:16:57] Art Bell:  
-Yes. Okay. In America, I mean, you are correct. We have begun to clean up the rivers. Certainly, the air is better in some cities, though it's still kind of pathetic above most.
+Okay. In America, I mean, you are correct. We have begun to clean up the rivers. Certainly, the air is better in some cities, though it's still kind of pathetic above most.
 
 [00:17:05] Barbara Marx Hubbard:  
 Right.

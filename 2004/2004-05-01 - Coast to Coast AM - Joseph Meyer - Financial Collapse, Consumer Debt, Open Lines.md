@@ -1955,7 +1955,13 @@ Oh, that's very- Hold on a second. That's extremely interesting. Could that be t
 Well, I think the answer to that is simply good paying jobs are very scarce. I think we all know that. And if you lose a good paying job, there's a possibility you could be unemployed for as long as a year. And even if you do find a comparable position, it's probably only going to pay half of what you were earning before. So I think you have people they've been unemployed now for a period of time. They've exhausted their unemployment benefits, and I think they're basically going back to work just to bring in some food and put it on the table.
 
 [02:37:01] Art Bell:  
-So that's a yes, ma'am. Yes. And the first part of the question about the cash and Warren Buffett.
+So that's a yes, ma'am.
+
+[02:37:02] Joseph Meyer:  
+Yes.
+
+[02:37:03] Art Bell:  
+And the first part of the question about the cash and Warren Buffett.
 
 [02:37:06] Joseph Meyer:  
 Well, I think Warren Buffett, as I said, is a very astute investor, and I think he has his eye on certain companies that he would like to buy, certainly at much more reasonable levels. He is short the dollar, but he is long the other foreign currencies that I had mentioned earlier. I believe he's long the Canadian dollar, New Zealand dollar, Australian dollar. So he's hedging his bet, Art, by being short the dollar and long these stronger currencies.

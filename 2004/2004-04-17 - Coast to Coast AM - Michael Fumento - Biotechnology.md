@@ -584,7 +584,13 @@ Right now, it's always been the case where they made a serendipitous discovery. 
 Uh-huh. Well, I imagine that would. Oh my God! Look at that new hair.
 
 [00:57:04] Michael Fumento:  
-Right now, they're probably making a heck of- I know they're making a lot more money off the baldness thing than they are off the original. That's gone on throughout history. With biotech, it's different though. With biotech, for example, with Enbrel, they said we know how Enbrel works. It works by keeping a certain protein from binding with a certain receptor on a cell. Now, what other diseases might be affected in the same way? Let's look at, say, Crohn's disease. And as I recall, sure enough, Crohn's. No, I know for a fact, psoriasis and psoriatic arthritis respond very well to Enbrel. I believe Crohn's disease, that's a disease of the kidney, responds very well to Enbrel. It's even being tested for cancer. There are certain cancers that use the same sort of cell receptor binding technology. So, this rheumatoid arthritis thing could turn out to be good for who knows fifteen different diseases, in maybe three or four different classes.
+Right now, they're probably making a heck of- I know they're making a lot more money off the baldness thing than they are off the original.
+
+[00:57:10] Art Bell:  
+Yeah, I'm sure.
+
+[00:57:10] Michael Fumento:  
+Well, that's gone on throughout history. With biotech, it's different though. With biotech, for example, with Enbrel, they said we know how Enbrel works. It works by keeping a certain protein from binding with a certain receptor on a cell. Now, what other diseases might be affected in the same way? Let's look at, say, Crohn's disease. And as I recall, sure enough, Crohn's. No, I know for a fact, psoriasis and psoriatic arthritis respond very well to Enbrel. I believe Crohn's disease, that's a disease of the kidney, responds very well to Enbrel. It's even being tested for cancer. There are certain cancers that use the same sort of cell receptor binding technology. So, this rheumatoid arthritis thing could turn out to be good for who knows fifteen different diseases, in maybe three or four different classes.
 
 [00:58:05] Art Bell:  
 Well, Michael, if we continue at the current pace, or it continues to speed up as it seems to be doing, in the you know in 2025 or so, what kind of world are we going to be living in? What kind of things might be possible if you sort of do a little projection?

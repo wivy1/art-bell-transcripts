@@ -1827,7 +1827,13 @@ Yes, of course.
 These original studies, they didn't even know that they were in an experiment. They didn't even know that they were participating. They were just meditating.
 
 [01:54:17] Art Bell:  
-The implications of this are incredible. Just absolutely incredible. I mean, if it can be proven statistically to work, then I can see governments sponsoring actions of this kind.
+The implications of this are incredible.
+
+[01:54:21] Garland Landrith:  
+Now, now I have an answer-
+
+[01:54:22] Art Bell:  
+Just absolutely incredible. I mean, if it can be proven statistically to work, then I can see governments sponsoring actions of this kind.
 
 [01:54:37] Garland Landrith:  
 Well, that's exactly what the people, the Transcendental Meditation people, tried to do. They tried to get the government to sponsor it because they said we can reduce your crimes. As a matter of fact, they even did a demonstration project in Washington D.C.

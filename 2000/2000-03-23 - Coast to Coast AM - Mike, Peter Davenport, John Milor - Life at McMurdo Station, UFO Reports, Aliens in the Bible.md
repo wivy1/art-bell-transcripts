@@ -1655,7 +1655,19 @@ Gotcha.
 And see, the pope. I mean, you don't need to go twist Mary's arm, or you don't need to go beg to the pope to ask the saint to go to Jesus. You can go straight to Jesus in the scripture.
 
 [02:13:09] Art Bell:  
-Okay, okay. All right. Good luck, John. I know I already stepped in it. East of the Rockies, you're on the air with John Milor. Hi. Hi. You're going to have to yell at us, dear. You're not very loud. Where are you?
+Okay, okay. All right. Good luck, John.
+
+[02:13:11] John Milor:  
+I know I already stepped in it, but...
+
+[02:13:12] Art Bell:  
+East, east of the Rockies, you're on the air with John Milor. Hi.
+
+[02:13:16] Caller 2:  
+Hi.
+
+[02:13:17] Art Bell:  
+You're going to have to yell at us, dear. You're not very loud. Where are you?
 
 [02:13:20] Caller 2:  
 I'm in Wisconsin.
@@ -2546,10 +2558,10 @@ I have an actual like a disc, a real glowing disc over a tree, and I'm no more t
 All right, sold. Now here's the deal. Number one, you've got this on videotape, right?
 
 [02:55:15] Caller 11 (Art):  
-I have several of them.
+I have several of them, yes.
 
 [02:55:16] Art Bell:  
-Yes. Okay, I have the ability to take single shots, you know, snappy shots.
+Okay, I have the ability to take single shots, you know, snappy shots.
 
 [02:55:22] Caller 11 (Art):  
 Okay.

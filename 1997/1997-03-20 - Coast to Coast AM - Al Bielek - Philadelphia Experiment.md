@@ -144,6 +144,9 @@ All right, so I understand a magnetic field; it's a magnet. A gravity field, tho
 [00:11:55] Al Bielek:  
 That is not easily done. A gravity field is something which is a matter, which is shall we say, the field is dependent upon matter coalescing. At the same time, the matter will not coalesce without a gravity field. Precisely what produces the gravity field in the first place, I couldn't tell you, and I don't know if any physicists could.
 
+[00:12:16] Art Bell:  
+All right.
+
 [00:12:17] Al Bielek:  
 It is, however, directly locked to the magnetic field and the electric field effects, and in a very strange way, there is a direct interrelationship by the propagation rate. As I recall now, and my physics is a little rusty, in terms of c, which is the postulated speed of light as we measure here on Earth, the magnetic field will propagate at about 0.6 c. The gravity field propagates at the rate of two c, according to what I remember of this, and you have a peculiar relationship.
 
@@ -739,22 +742,22 @@ Oh, absolutely! You begin to pulse something, and the duty cycle goes down, and 
 Yes, he was running at approximately eight megawatts peak pulse power per transmitter output, and they never pushed it beyond that. That was already much too high for the human element, and of course the magnetic field was being pumped by two 75 kV alternators, which were also pulsed, and due to the mass inertia effects of these huge, humongous cores, they could pump much more power out on a pulse basis than CW. This has been, of course, the principle they've used in certain Navy equipment over the years. The rotating mechanical mass has stored energy, and consequently, you can extract the mechanical energy in electrical form under a pulse basis for a period of time. So the current level was enormous. Four coils were driven. They had very strange windings on those generators, and we'll go into that particularly. But the whole system had to be put together and tested piecemeal.
 
 [00:51:40] Art Bell:  
-May I ask another question? The RF was it fed to what dipoles, rotating dipoles, or what?
+May I ask another question? The RF output, Al, was it fed to what, dipoles, rotating dipoles, or what?
 
-[00:51:49] Al Bielek:  
-It was fed to a very special quadrif phase antenna, which was designed by T. Townsend Brown, who figured in the background of this project off and on.
+[00:51:48] Al Bielek:  
+No. It was fed to a very special quadraphase antenna, which was designed by T. Townsend Brown, who figured in the background of this project off and on.
 
 [00:51:59] Art Bell:  
-Quadrif phase.
+Quadraphase.
 
 [00:52:01] Al Bielek:  
-I'm sorry.
+I'm sorry?
 
 [00:52:01] Art Bell:  
-Quadrif phase. I'm familiar.
+Quadraphase. I'm familiar.
 
 [00:52:03] Al Bielek:  
-Quadrif phase. That means the antenna had four segments, each one of which was driven by one transmitter.
+Quadraphase. That means the antenna had four segments, each one of which was driven by one transmitter.
 
 [00:52:10] Art Bell:  
 Oh.
@@ -817,7 +820,7 @@ Correct.
 Ah, so how many human beings, men, were on the ship at the time of the test?
 
 [00:53:50] Al Bielek:  
-At the time of the test, there was a total of a 25 personnel, including Duncan and I. There were 10 officers and 15 they could put normally. The normal complement was 150 personnel, but for the actual test in the Philadelphia Harbor, they only wanted a skeleton crew. And some of those Navy personnel enlisted were on deck as observers, and the rest were below deck, shielded by the steel. And Duncan and I, of course, were in a control room which was totally shielded by steel, so we were not exposed to the direct field effects.
+At the time of the test, there was a total of a 25 personnel, including Duncan and I. There were 10 officers and 15 enlisted, which they could put normally. The normal complement was 150 personnel, but for the actual test in the Philadelphia Harbor, they only wanted a skeleton crew. And some of those Navy personnel enlisted were on deck as observers, and the rest were below deck, shielded by the steel. And Duncan and I, of course, were in a control room which was totally shielded by steel, so we were not exposed to the direct field effects.
 
 [00:54:26] Art Bell:  
 So you were several levels of steel protected.

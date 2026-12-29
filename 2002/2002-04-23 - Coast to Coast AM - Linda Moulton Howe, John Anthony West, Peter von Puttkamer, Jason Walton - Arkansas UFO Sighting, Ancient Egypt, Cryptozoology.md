@@ -1599,7 +1599,13 @@ And the curator at the time, a fellow named Francis Kermode, who was actually a 
 But it actually doesn't look anything like that, and it doesn't look like a rotting basking shark or any of these other famous explanations of you know. In the past, people have found you know lumps on the beach, or they found things that looked like sea serpents, and they proved to be like a rotting basking shark carcass. You know, as it rots away, you end up with a spine, a little head, and these fins that jut out, so it looks like a sea serpent. But
 
 [02:20:06] Art Bell:  
-But reports of sea serpents have been around as long as men have been plying the seas. Yes. Right.
+But reports of sea serpents have been around as long as men have been plying the seas.
+
+[02:20:12] Peter von Puttkamer:  
+Yes.
+
+[02:20:13] Art Bell:  
+Right?
 
 [02:20:14] Peter von Puttkamer:  
 Absolutely.

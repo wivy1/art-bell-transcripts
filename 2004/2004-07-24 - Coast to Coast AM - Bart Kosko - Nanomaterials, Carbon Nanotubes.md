@@ -119,7 +119,13 @@ Well, maybe though, maybe it was exactly what you just suggested. It might be a 
 Yes.
 
 [00:34:20] Art Bell:  
-Hello. Hello. Turn your radio. Turn your radio off, please.
+Hello.
+
+[00:34:21] Caller 5:  
+Hello, how you doing?
+
+[00:34:21] Art Bell:  
+Turn your, turn your radio, turn your radio off, please.
 
 [00:34:23] Caller 5:  
 I just did, sir.
@@ -221,7 +227,13 @@ Ah, yes. Turn your radio off.
 Okay, hold on.
 
 [00:37:24] Art Bell:  
-The hazards of screen talk radio. Yes. Okay. Go ahead.
+The hazards of unscreened talk radio.
+
+[00:37:25] Caller 7 (Jermaine):  
+Sorry about that.
+
+[00:37:26] Art Bell:  
+Yes. Okay. Go ahead.
 
 [00:37:27] Caller 7 (Jermaine):  
 Let's talk about time. Is my favorite subject
@@ -1346,10 +1358,16 @@ I think about that. There's been only 27 amendments to the Constitution, but Bin
 No, you're absolutely correct. You're absolutely correct. And eventually, I suppose, at the end of this, should it continue, and it shows every sign of continuing, it's going to deepen and it's going to get worse before it ever gets better, if it ever gets better.
 
 [02:23:48] Bart Kosko:  
-And just point out as an evidentiary matter, since we apparently were wrong about weapons of mass destruction in Iraq, they may turn up. But as it is now, the evidence is we miscalculated. Is it also possible that we have overestimated the terrorist threat? Obviously, there's a threat, but have we overestimated? And if you're always going to argue, be better safe than sorry, you know, then we'll be living in a police state. So I think, then, given that and the political nature, let alone a presidential election of the context, I think there's a real case to be made that we overdid it. And as bad as that is, and we're overdoing it now.
+And just point out as an evidentiary matter, since we apparently were wrong about weapons of mass destruction in Iraq, they may turn up. But as it is now, the evidence is we miscalculated. Is it also possible that we have overestimated the terrorist threat? Obviously, there's a threat, but have we overestimated? And if you're always going to argue, be better safe than sorry, you know, then we'll be living in a police state. So I think, then, given that and the political nature, let alone a presidential election of the context, I think there's a real case to be made that we overdid it. And as bad as that is,
 
-[02:24:22] Art Bell:  
-We're overdoing it now. Yeah.
+[02:24:20] Art Bell:  
+And we're overdoing it now.
+
+[02:24:22] Bart Kosko:  
+We're overdoing it now.
+
+[02:24:23] Art Bell:  
+Yeah.
 
 [02:24:23] Bart Kosko:  
 And then when the next one goes off, whatever that is, it could be tomorrow. It could be 10 years from now. But when it goes off, it will only ratchet up the level of surveillance and those activities to catch an occasional criminal. If you just look though at the error rates, for example,

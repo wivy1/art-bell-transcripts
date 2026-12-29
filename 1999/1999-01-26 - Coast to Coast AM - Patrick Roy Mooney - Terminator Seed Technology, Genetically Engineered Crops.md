@@ -1470,7 +1470,7 @@ Yeah. Why would they come up with this to kill food seeds but not weeds? And if 
 All right. Well, yeah. I think your question is clear. Now he's saying, kill the you know the crops that turn into heroin or into cocaine or naturally grow up like pot plants or whatever. Why go after food first?
 
 [01:57:32] Patrick Roy Mooney:  
-Yeah. Well, I guess it's a good point. But it's a I mean they can go after everything. The companies that have got patents on this are not exclusive in what they say they will go after. But of course, it's easier to talk about developing this as a humanity, in one way or another, for rice or wheat or major crops like that, soybeans.
+Yeah. Well, I guess it's a good point. But it's a I mean they can go after everything. The companies that have got patents on this are not exclusive in what they say they will go after. But of course, it's easier to talk about developing this as, as a benefit to humanity, in one way or another, for rice or wheat or major crops like that, soybeans.
 
 [01:57:53] Art Bell:  
 Yeah, unless you're some poor little guy in Bangladesh trying to knock out a little crop and feed a few people.
@@ -2719,7 +2719,13 @@ He said you're dying.
 I mean, but he must have not. They don't quite. They're not that blunt about it, are they?
 
 [03:07:47] Caller 28 (Dave):  
-Well, he told me that since April, I've got congestive heart failure. I have blood pressure, enlarged heart, and it's the same. And I've watched these planes, especially over in eastern Oklahoma, from Oklahoma City east to the Missouri line. You see these 747s come over, and I seen one one morning about ten o'clock in the morning, and he was really putting the stuff out, and there was actually a rainbow behind him, so he was flying east into the sun.
+Well, he told me that since April, I've got congestive heart failure. High blood pressure, enlarged heart, and emphysema.
+
+[03:07:59] Art Bell:  
+God!
+
+[03:08:01] Caller 28 (Dave):  
+And I've watched these planes, especially over in eastern Oklahoma, from Oklahoma City east to the Missouri line. You see these 747s come over, and I seen one one morning about ten o'clock in the morning, and he was really putting the stuff out, and there was actually a rainbow behind him, so he was flying east into the sun.
 
 [03:08:24] Art Bell:  
 Okay, but see that doesn't automatically mean he was spraying. It could have been a contrail.

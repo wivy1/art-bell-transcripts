@@ -344,10 +344,16 @@ Yeah, New Mexico.
 Just think, you know, it just occurred to me with the resolution of my new studio cameras, if I got flesh-eating disease before before a five-hour show would end, you would see most of me gone. I got to run, sir. Thank you very much for the call. East of the Rockies, you're on the air. Hi. Hello. Going once. Going twice.
 
 [00:32:11] Art Bell:  
-Wildcard line, you're on the air.
+Wildcard line, you're on the air. Hi.
 
 [00:32:12] Caller 5:  
-Hi, Art. Yes. Oh, no way! Amazing. Fantastic. Yeah, I've got a pretty good theory as to what's going on.
+Art?
+
+[00:32:13] Art Bell:  
+Yes.
+
+[00:32:13] Caller 5:  
+Oh, no way! Amazing. Fantastic. Yeah, I've got a pretty good theory as to what's going on.
 
 [00:32:19] Art Bell:  
 Good. I want to hear it. Where are you?
@@ -1913,7 +1919,16 @@ is just a power or an ability, or I don't care, pick your word. But if you can, 
 I don't look at as a power. I look at it as information, and the person on the receiving end, let's say in principle, can sense or know what that intent is and make the subconscious decision to accept or reject. So it's information coming in, which the other individual, the healer, for example, has said subconsciously, "Hey, I'm willing to help you in whatever way I can." If it's accepted, then it's positive. If it's rejected, then it's just bounced away and has no impact.
 
 [02:29:31] Art Bell:  
-Okay, east of the Rockies, you are on the air with Dale Graff. Hi. Hello. Hello. Yes, sir. Where are you?
+Okay, east of the Rockies, you are on the air with Dale Graff. Hi. Hello.
+
+[02:29:36] Dale Graff:  
+Hello.
+
+[02:29:36] Caller 10:  
+Hello.
+
+[02:29:37] Art Bell:  
+Yes, sir. Where are you?
 
 [02:29:38] Caller 10:  
 I'm in West Virginia.
@@ -2075,10 +2090,28 @@ Bingo.
 And I also think that even as people work in remote viewing or any form of psi or start remembering dreams or do meditation, you automatically start bringing the hemisphere activities closer in sync. So you can go either way. You can do it alla natural, or you can use techniques like the Hemi-Sync.
 
 [02:38:19] Art Bell:  
-All right, west of the Rockies, you are on the air with Dale Graff. Where are you, please? Is this me? Well, only you know that for sure. But it sounds like you. Where are you?
+All right, west of the Rockies, you are on the air with Dale Graff. Where are you, please?
+
+[02:38:24] Caller 12 (Kyle):  
+Is this me?
+
+[02:38:25] Art Bell:  
+Well, only you know that for sure.
+
+[02:38:26] Caller 12 (Kyle):  
+Okay, cool.
+
+[02:38:26] Art Bell:  
+But it sounds like you. Where are you?
 
 [02:38:28] Caller 12 (Kyle):  
-I'm in Salem, Oregon. Okay. This is Kyle. We saw the lights in Keizer, by the way. That's like two miles away from our house. Anyways, Art, I just wanted to tell you that you're a total riot. My brother and I sit here and do our 3D animation, just crack up all night, every night. Anyways, I want to warm up to you really quick, Art. I used to live in Henderson, Nevada. Of course. We used to go to Pahrump all the time to get illegal fireworks for the Fourth of July and stuff. And we had a firework fight once. And one of them.
+I'm in Salem, Oregon.
+
+[02:38:29] Art Bell:  
+Okay.
+
+[02:38:30] Caller 12 (Kyle):  
+This is Kyle. We saw the lights in Keizer, by the way. That's like two miles away from our house. Anyways, Art, I just wanted to tell you that you're a total riot. My brother and I sit here and do our 3D animation, just crack up all night, every night. Anyways, I want to warm up to you really quick, Art. I used to live in Henderson, Nevada. Of course. We used to go to Pahrump all the time to get illegal fireworks for the Fourth of July and stuff. And we had a firework fight once. And one of them.
 
 [02:38:57] Art Bell:  
 Would you please quit advertising my town? Besides, I have a guest. Do you have a question for my guest?
@@ -2348,7 +2381,13 @@ Oh, I get the idea, indeed. You mean like twelve Saddam Husseins?
 Yeah. Yeah. In fact, I'm pretty sure that's what's really going on anyway.
 
 [02:53:08] Art Bell:  
-Yes. Oh my. Listen, we're at a choice point here. Okay. We're at the top of the hour. I've got one more hour, and you are welcome to it if you can stay around. Your choice. Dale. Hello, Dale.
+Yes. Oh my. Listen, we're at a choice point here.
+
+[02:53:11] Dale Graff:  
+Okay.
+
+[02:53:11] Art Bell:  
+We're at the top of the hour. I've got one more hour, and you are welcome to it if you can stay around. Your choice. Dale. Hello, Dale.
 
 [02:53:24] Dale Graff:  
 Oh yes, hello.
@@ -2600,16 +2639,28 @@ All right, first-time caller line. You're on the air with Dale Graff and Art Bel
 Yes. Good evening, Art.
 
 [03:09:12] Art Bell:  
-You're going to have to speak up, good and loud. Okay.
+You're going to have to speak up, good and loud. You're not-
 
 [03:09:14] Caller 19 (Andrea):  
-Good evening, Art. Hi. And good evening, Mr. Graff.
+Okay. Good evening, Art.
 
-[03:09:17] Art Bell:  
+[03:09:15] Art Bell:  
+Hi there.
+
+[03:09:16] Caller 19 (Andrea):  
+And good evening, Mr. Graff.
+
+[03:09:17] Dale Graff:  
 Hello.
 
 [03:09:17] Caller 19 (Andrea):  
-Hi, my name is Andrea, and I'm calling from New Jersey. Okay. Can you hear me now?
+Hi, my name is Andrea, and I'm calling from New Jersey.
+
+[03:09:21] Art Bell:  
+Okay.
+
+[03:09:22] Caller 19 (Andrea):  
+Can you hear me now?
 
 [03:09:22] Art Bell:  
 Just fine.

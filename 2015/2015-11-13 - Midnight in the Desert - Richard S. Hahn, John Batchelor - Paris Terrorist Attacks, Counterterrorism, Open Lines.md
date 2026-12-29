@@ -665,7 +665,13 @@ Well, we better wake up before this thing. And by the way, you've got hum in you
 Hello, Art.
 
 [01:10:10] Art Bell:  
-Hi. Go ahead. Good evening. Good evening. He's gone. I have a feeling he pushed the wrong button. You know, I know you can get excited and do that. Instead, we'll pick on. Crypto Lord here. Hello,
+Hi. Go ahead.
+
+[01:10:13] Caller 4:  
+Good evening.
+
+[01:10:14] Art Bell:  
+Good evening. He's gone. I have a feeling he pushed the wrong button. You know, I know you can get excited and do that. Instead, we'll pick on. Crypto Lord here. Hello,
 
 [01:10:33] Caller 5 (Crypto Lord):  
 Art. How you doing tonight?

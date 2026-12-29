@@ -798,7 +798,19 @@ It all falls down to one very simple phrase, but one phrase that is so deep, it'
 Yeah, but let's get specific. What kind of national security? This would be something in the deep, dark past. These are relic-like things. Unless you have argument with that.
 
 [01:20:36] Don Ecker:  
-Well, I do. Oh, I do. Okay. It's not there. Although I have no doubt that there are relics up there, I believe that there are ongoing, current processes up there, even as we speak. Look, there's so much about the moon that most people are not even aware of. Let me give you just a couple of very short little things that will make you think about this.
+Well, I do.
+
+[01:20:37] Art Bell:  
+Oh.
+
+[01:20:37] Don Ecker:  
+I do.
+
+[01:20:38] Art Bell:  
+Okay.
+
+[01:20:38] Don Ecker:  
+It's not there. Although I have no doubt that there are relics up there, I believe that there are ongoing, current processes up there, even as we speak. Look, there's so much about the moon that most people are not even aware of. Let me give you just a couple of very short little things that will make you think about this.
 
 [01:20:59] Art Bell:  
 Sure.
@@ -1567,11 +1579,23 @@ What?
 [02:29:08] Don Ecker:  
 That's an antenna. That's from the spacecraft itself.
 
-[02:29:13] Caller 4:  
-Oh. Oh, okay. Oh, I see now. Okay. All right. Well, that's all. Thanks.
+[02:29:13] Art Bell:  
+Oh.
+
+[02:29:14] Caller 4:  
+Oh, okay. Oh, I see now. Okay.
+
+[02:29:16] Don Ecker:  
+Yeah.
+
+[02:29:16] Caller 4:  
+All right. Well, that's all. Thanks.
 
 [02:29:18] Don Ecker:  
 You bet.
+
+[02:29:18] Caller 4:  
+All right, bye.
 
 [02:29:18] Art Bell:  
 Okay. Thank you very much. Oh, oh, no kidding.
@@ -1847,10 +1871,16 @@ Okay, sure.
 Well, caller, just before you leave and Don comments, what makes you think that we're all not being subjected to the vision right now that we live in a world with cars and buildings and cities and stuff all around us when really it's a nuclear wreck?
 
 [02:44:34] Don Ecker:  
-A lot of the Matrix.
+A la the Matrix.
 
 [02:44:35] Art Bell:  
-The Matrix. That's right. Right. Exactly right. just carrying it to the ridiculous. Okay, Don, go ahead.
+The Matrix. That's right.
+
+[02:44:37] Caller 6 (Scott):  
+Right.
+
+[02:44:37] Art Bell:  
+Exactly right. Just carrying it to the ridiculous. Okay, Don, go ahead.
 
 [02:44:42] Don Ecker:  
 Okay, first off, let me say that for the almost 15 years that I've been involved in this research, I have intentionally stayed away from questions about the abduction phenomena. There are a number of reasons for that. To begin with, we truly don't know overall what this experience really means. I know I've talked to people, probably hundreds now in those 15 years, that have alleged that something has happened to them, and I've seen the physical scarring on people that have undergone the abduction process or believe that they have, and they've many of these people have expressed anxiety that this was an ongoing process. There have been people that have been truly detrimentally affected by this, and there are some that welcome it. So, you know, it's something that's very subjective. There's been very little real evidence that.
@@ -2202,7 +2232,7 @@ So you know, let's face it; it's not good odds, and if we send somebody, I would
 Did you see Mission to Mars?
 
 [03:13:48] Don Ecker:  
-Yes.
+Yes, I did.
 
 [03:13:49] Art Bell:  
 Yes. Were you surprised as I was? I mean, NASA was a very close consultant on that film.
@@ -2210,8 +2240,14 @@ Yes. Were you surprised as I was? I mean, NASA was a very close consultant on th
 [03:13:55] Don Ecker:  
 I know.
 
-[03:13:55] Art Bell:  
-I know. Didn't it surprise you that not only was the face the main feature of the story about Mars itself, but it was the face with relation to aliens? I mean, I just, I almost, I try to picture the NASA consultant finally figuring out what this was all about. How could NASA possibly have agreed to consult on a film that not only would be about the face, but about aliens?
+[03:13:56] Art Bell:  
+And-
+
+[03:13:56] Don Ecker:  
+I know.
+
+[03:13:57] Art Bell:  
+Didn't it surprise you that not only was the face the main feature of the story about Mars itself, but it was the face with relation to aliens? I mean, I just, I almost, I try to picture the NASA consultant finally figuring out what this was all about. How could NASA possibly have agreed to consult on a film that not only would be about the face, but about aliens?
 
 [03:14:25] Don Ecker:  
 Well, the only thing that blew me away. That makes sense, Art, is that they now. I don't know this one way or the other, but they must have gotten a huge consulting fee. You know, I wanted to point out that over the last 10 years,

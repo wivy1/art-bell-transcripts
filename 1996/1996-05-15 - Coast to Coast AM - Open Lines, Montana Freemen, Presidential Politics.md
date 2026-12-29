@@ -226,7 +226,13 @@ I would agree with that. I guess I should have prefaced it by saying I don't thi
 Well, it's an idea. I would think you could barely get away with it, even if you deputized the people. I just, but I appreciate the suggestion, and I understand why you made it, but I don't think that they would go for it. No, it's going to have to be legitimate law enforcement, and I don't think the government and the law enforcement agencies, even the state agencies, can, in effect, give away their power for the sake of political expediency. First-time caller line, you're on the air.
 
 [00:32:38] Caller 5 (John):  
-Yeah, hi, Art. Hello. This is John.
+Yeah, hi, Art.
+
+[00:32:39] Art Bell:  
+Hello.
+
+[00:32:40] Caller 5 (John):  
+This is John.
 
 [00:32:41] Art Bell:  
 Hi, John.
@@ -415,7 +421,13 @@ Crunching. I mean, we gotta have some bone crunching. Yeah.
 Also, I got a suggestion about the Freemen. Why don't you just herd a bunch of goats in there and wait for the chupacabra to take them care of?
 
 [00:40:43] Art Bell:  
-Boy, that is cruel. That really is cruel. And and put up little chupacabra invitations on the fence all the way around. Oh yeah. Oh yeah. I don't know, sir. You're pretty. Anyway, thank you. Right. The Eighth Amendment requires me to end this call now. Any further discussion along those lines, and the Eighth Amendment, police would come and close me down.
+Boy, that is cruel. That really is cruel. And and put up little chupacabra invitations on the fence all the way around.
+
+[00:40:51] Caller 8 (Brian):  
+Oh yeah. Oh yeah.
+
+[00:40:53] Art Bell:  
+I don't know, sir. You're pretty. Anyway, thank you. Right. The Eighth Amendment requires me to end this call now. Any further discussion along those lines, and the Eighth Amendment, police would come and close me down.
 
 [00:41:54] Art Bell:  
 Good morning, everybody. Good to be here. Bob Dole's quit the Senate. Going to run full time for the presidency. Will that do it? Can he get the women? Can he get the independents? Can he keep Mister Buchanan in check so his own party isn't torn apart? All really good questions. How and what to do with the Freemen? That's the other thing we've been talking a lot about. How to end that situation without violence? Listen, a little heads-up for you on Dreamland coming up this week, May 19th on Dreamland. Brad and Sherry Steiger, authors of the Teaching Power of Dreams and the Mysteries of Animal Intelligence. That should be good. We've been wanting to get Sherry Steiger on here for a long time, along with Brad. They're great guests. Coming up, June 2nd, Dr. Pepsi Togar, author of Why God Wants Us to Dream. June 19th, Dr. Angela Brown Miller, author of Embracing Death. June 23rd, Paul Stonehill, researcher of Russian and Chinese paranormal phenomena. June 30th, Robert G. Teets, author of West Virginia UFOs: Close Encounters in the Mountain State. And then July 7th, Mike and Mike Rogers and Travis Walton, authors of Fire in the Sky: The Walton Experience. So that gives you a little heads-up of what's coming up on Dreamland in the near future. I just got a fax here that is astounding, and I guess I'm going to just have to give it to you and ask you if it happened. It's from Keith and Edie at KOGO San Diego. Art, I just saw on CNN a story, a report of a chupacabra attacking another chupacabra. There was no blood left at the scene of the attack. Witnesses claim there was only a blur of fangs and red eyes. Ooh, have any of the rest of you heard that? A chupacabra fight? Wow. Anybody want to do what ifs, Art? What if? What if God came down to Earth and gave the planet a few scenarios? Somehow, I don't think God gives scenarios. We do that anyway. We, the people of the planet, would be able to make the choice, but majority would rule, and only one plan could go into effect. All right. Well, let's see what it is. One, in six months, God would end the existence of the planet, and all those worthy would come to heaven to be with Him for eternity. All those who were not worthy would go to hell. Pretty similar to what many believes going to happen. Only this time, God gives us the exact time and date of the end. Two, God would give us the gift of reincarnation. However, no one would ever be able to go to heaven, and He would never return. He'd give up on us because we would choose this world over his heaven. Ooh, cool. God would simply-this is number three. God would simply leave. We would not be reincarnated, but we would also never have to deal with karma or with his rules and commandments. We'd be able to live life however we wanted, and never have to have any spiritual consequences for anything we did. In other words, they're like modern life today, right? From what I gather, these are pretty much the three major types of afterlife structures. Well, what do you guys think? One, in six months, God would end it all here on the planet and divide us up between those going on the up escalator and those going down. God would give us the gift of reincarnation, but nobody would ever go to heaven. In other words, we'd just keep coming back again and again and again. And three, God would give up on us and leave. Of those three, what would you choose? Oof. Look, we well understand the Freemen are listening to this program, and so is the FBI and the ATF and everybody out there. Art, flood the Freemen out, just as you would fight a fire. Keep pouring water in, making their habitat uncomfortable. That plus the sound of constant water rushing in has to eventually drive them out. Bill in Vegas, or this? How about giving the Freemen a dose of harp to confuse them and render them ineffective? Then the Freemen and the government would think exactly alike. Our black project money would have a practical use. No one would get hurt, and we could forget the whole thing. Sam in Seattle. Well, Sam, I doubt they could focus it that carefully. So the people of Jordan and adjacent Montana communities would also begin to get very confused. West of the Rockies, you're on the air.
@@ -589,7 +601,13 @@ I had a question about the standoff up in Montana.
 Where are you, by the way, in Arkansas?
 
 [00:53:34] Caller 12 (Ken):  
-I'm in El Dorado. Okay. Mm-hmm. I have a novel idea. I think. Why don't we try them by the Constitution, the Bill of Rights, Article Five, Six, and Seven, which basically states that they have a trial by a jury of their own peers. Now.
+I'm in El Dorado.
+
+[00:53:36] Art Bell:  
+Okay.
+
+[00:53:37] Caller 12 (Ken):  
+Mm-hmm. I have a novel idea. I think. Why don't we try them by the Constitution, the Bill of Rights, Article Five, Six, and Seven, which basically states that they have a trial by a jury of their own peers. Now.
 
 [00:53:59] Art Bell:  
 Yes. What does that mean?
@@ -1561,13 +1579,25 @@ Yes, sir.
 And there's actually a fallacy of logic called the "You Do It Too" fallacy.
 
 [01:38:10] Art Bell:  
-I know. Yeah. No, no, no. You're absolutely correct.
+I know.
+
+[01:38:10] Caller 26 (Randall):  
+Yeah.
+
+[01:38:11] Art Bell:  
+No, no, no. You're absolutely correct. And-
 
 [01:38:13] Caller 26 (Randall):  
 I just thought that was interesting.
 
 [01:38:15] Art Bell:  
-It is interesting. It's a totally fallacious argument. It's ridiculous.
+It is interesting.
+
+[01:38:16] Caller 26 (Randall):  
+Yeah.
+
+[01:38:16] Art Bell:  
+It's a totally fallacious argument. It's ridiculous.
 
 [01:38:24] Art Bell:  
 It's absolutely ridiculous. “Well, they can do it 'cause that's what the Fed does.” Well, it's wrong. A lot of people think the government imports drugs. Well, it doesn't. Certain people in the government, no doubt, are mixed up in drugs, and citing that doesn't mean the drug dealer on the street can tell the cop, “Hey, you can't arrest me. So-and-so's doing it.” Just doesn't work that way. You can never, ever justify wrongdoing by citing other wrongdoing. It just, at least for me, doesn't work that way. It's either right or it's wrong. Both cases, all cases, the law really is the law, and yes, that applies to the federal government and the Fed as well. First-time caller line, you're on the air.
@@ -1702,10 +1732,16 @@ And I had three things.
 All right. Turn your radio off. That's number one.
 
 [01:44:14] Caller 28:  
-Okay. Turn it down. Is that okay?
+Okay, I turned it down. Is that okay?
 
 [01:44:15] Art Bell:  
-No, all the way off, please. Okay, that's good.
+No, all the way off, please.
+
+[01:44:17] Caller 28:  
+Okay.
+
+[01:44:17] Art Bell:  
+Yeah, that's good.
 
 [01:44:19] Caller 28:  
 First of all, this Chupacabra thing. I was just curious to know. I was after after we after I get off the line here, I was wondering if you can go in depth more because I don't know anything about it. It's pawning my interest and it's pretty interesting. The second thing, the Freemen thing, maturity level. To know that there's people actually actually out there thinking this way is beyond me. And the gun control thing.
@@ -3451,16 +3487,28 @@ It's just way of scaring people. Way of way of controlling people. The chupacabr
 Well, all right, sir. Why don't you start us out here?
 
 [03:07:26] Caller 52:  
-Start it out. Yeah. Well.
+Start it out?
+
+[03:07:28] Art Bell:  
+Yeah.
+
+[03:07:28] Caller 52:  
+Well.
 
 [03:07:29] Art Bell:  
-Spew a little. In other words, spew a little chupacabra repellent. Probably.
+Spew a little. In other words, spew a little chupacabra repellent.
 
-[03:07:35] Caller 52:  
-See,
+[03:07:34] Caller 52:  
+Pardon me?
 
 [03:07:35] Art Bell:  
-The reason you can't hear me is because you're not. you're talking all the time.
+See-
+
+[03:07:35] Caller 52:  
+I can't, I can't hear you.
+
+[03:07:36] Art Bell:  
+See, the reason you can't hear me is because you're not- you're talking all the time.
 
 [03:07:39] Caller 52:  
 Okay.

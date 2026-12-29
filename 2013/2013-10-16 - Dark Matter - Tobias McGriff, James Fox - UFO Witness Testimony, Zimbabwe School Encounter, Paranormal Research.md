@@ -532,7 +532,13 @@ Oh no, I'm with you all the way here, James. And you said that there was telepat
 Yes.
 
 [01:26:23] Art Bell:  
-Yes. Do you know the nature of it?
+To some of them.
+
+[01:26:23] James Fox:  
+Yes.
+
+[01:26:24] Art Bell:  
+Do you know the nature of it?
 
 [01:26:26] James Fox:  
 Yes, it said the images that were and having these women now they could articulate better than when they were really young, 11 years old. They were trying to, you know, articulate that experience, but it came through. The communication was all through the eyes of these beings, and the beings were rather small, three and a half, four feet tall, which is about the size of the kids at that time.
@@ -1445,10 +1451,10 @@ Make a humming noise?
 Didn't make any noise at all. No.
 
 [03:01:28] James Fox:  
-Okay.
+Okay, yeah.
 
 [03:01:28] Art Bell:  
-Yeah. I could hear crickets a quarter of a mile away, no humming.
+I could, I could hear crickets a quarter of a mile away, no humming.
 
 [03:01:32] James Fox:  
 Oh, wow, wow!

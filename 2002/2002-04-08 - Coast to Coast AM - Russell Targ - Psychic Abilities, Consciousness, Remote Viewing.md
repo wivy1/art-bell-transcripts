@@ -190,8 +190,14 @@ Boy, lucky you.
 [00:32:04] Caller 5:  
 Well, actually, and my house is about 10 minutes away. We can go out. There's a group of us. There's a little park out the end of the street, and we just go down there and just watch the launches.
 
-[00:32:12] Art Bell:  
-Oh, you're kidding! That must be, I guess. To you, does it ever get routine, or is it so cool every time?
+[00:32:08] Art Bell:  
+Oh, you're kidding!
+
+[00:32:09] Caller 5:  
+Right.
+
+[00:32:10] Art Bell:  
+That must be, I guess. To you, does it ever get routine, or is it so cool every time?
 
 [00:32:21] Caller 5:  
 It is so cool every time because I want to go

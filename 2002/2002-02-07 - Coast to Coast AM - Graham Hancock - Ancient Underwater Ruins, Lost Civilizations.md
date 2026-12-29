@@ -201,7 +201,25 @@ We are not constitutionally at war with them. How about that?
 Yeah, right. That's what I was wondering. I was pretty sure we weren't.
 
 [00:39:08] Art Bell:  
-And on the other hand, they're calling it a war, not a police action. So exactly. I guess in today's modern world, you can have wars that aren't constitutional. I don't know how that happens, but what happens because they say it. Yeah, exactly. We are at war, right?
+And on the other hand, they're calling it a war, not a police action. So-
+
+[00:39:12] Caller 3 (Maurice):  
+Exactly.
+
+[00:39:13] Art Bell:  
+I guess, I guess in today's modern world, you can have wars that aren't constitutional.
+
+[00:39:19] Caller 3 (Maurice):  
+I don't know how that happens, but-
+
+[00:39:20] Art Bell:  
+Well, it happens because they say it.
+
+[00:39:21] Caller 3 (Maurice):  
+Yeah, exactly. That's-
+
+[00:39:22] Art Bell:  
+We are at war, right?
 
 [00:39:23] Caller 3 (Maurice):  
 Pretty much the point I'm trying to get at here is they say we're at war, but we're not officially at war against Afghanistan.
@@ -225,7 +243,13 @@ Yes.
 And I was just wondering how you try somebody for treason if we're not officially at war.
 
 [00:40:18] Art Bell:  
-Well, the answer is you don't, and they're not going to. They're holding that option open, but they don't have the proof required. Treason is really kind of a weird thing to prove. So you know what's going to happen to him. Whether he would be considered, for example, under the Geneva Convention and how it proceeds against him is going to be really interesting to follow. I have no idea, but just you know, as a general rule, a rose by any other name is still a war, and we're still kicking the you know what out of him. So that's okay. I mean, that's what you do, as far as I'm concerned. We're doing the right thing. West of the Rockies, you're on the air. Hello. Hello. Hello. Yes, yes, you have arrived. You're on the air.
+Well, the answer is you don't, and they're not going to. They're holding that option open, but they don't have the proof required. Treason is really kind of a weird thing to prove. So you know what's going to happen to him. Whether he would be considered, for example, under the Geneva Convention and how it proceeds against him is going to be really interesting to follow. I have no idea, but just you know, as a general rule, a rose by any other name is still a war, and we're still kicking the you know what out of him. So that's okay. I mean, that's what you do, as far as I'm concerned. We're doing the right thing. West of the Rockies, you're on the air. Hello. Hello.
+
+[00:40:57] Caller 4 (Mike):  
+Hello.
+
+[00:40:57] Art Bell:  
+Yes, yes, you have arrived. You're on the air.
 
 [00:40:59] Caller 4 (Mike):  
 Hi, Art. How you doing?
@@ -619,13 +643,13 @@ Yes, Art.
 Yes.
 
 [01:09:42] Caller 13:  
-You were talking about.
+You were talking earlier about-
 
 [01:09:44] Art Bell:  
-Turn your radio off, please.
+Turn, turn your radio off, please.
 
 [01:09:45] Caller 13:  
-Yes. Oh, you're talking about animal communicators, but you ever talk about animals who communicate?
+It's off. Oh, you're talking about animal communicators, but you ever talk about animals who communicate?
 
 [01:09:51] Art Bell:  
 Well, you couldn't have animal communicators without animals that communicate, right?
@@ -720,7 +744,13 @@ Yes, it is. Yeah.
 Do you have one that you can pick up?
 
 [01:18:31] Graham Hancock:  
-I don't. They're all hands free.
+I, I don't. They're, they're-
+
+[01:18:32] Art Bell:  
+Oh, no.
+
+[01:18:33] Graham Hancock:  
+They're all hands free, I'm afraid.
 
 [01:18:34] Art Bell:  
 I see. All right. Well, anyway, it's good to hear you again, and you know, I started out, Graham, by saying that the last couple of years, and it's been a while since you and I have spoken.
@@ -1565,7 +1595,13 @@ Or how it may look. But it can be predictive as well. Absolutely.
 All right, west of the Rockies, you are on the air with Graham Hancock. Good morning.
 
 [02:40:54] Caller 20 (Jack):  
-Okay, hi, Art. Hello, and Graham. Yeah, Art for you. We had a storm. I'm in the darkness of Coos Bay. My name is Jack. I'm in the darkness of Coos Bay.
+Okay, hi, Art.
+
+[02:40:56] Art Bell:  
+Hello.
+
+[02:40:56] Caller 20 (Jack):  
+And, and Graham. Yeah, Art for you. We had a storm. I'm in the darkness of Coos Bay. My name is Jack. I'm in the darkness of Coos Bay.
 
 [02:41:04] Art Bell:  
 Oregon.
@@ -2072,10 +2108,10 @@ Hi. Where are you?
 I'm in Temecula.
 
 [03:07:09] Art Bell:  
-Temecula. All right. Yeah.
+Temecula. All right.
 
-[03:07:11] Caller 30:  
-I had a question for Graham. You had a caller, or Art had a caller. I believe it was last week. He was talking about Hollow Earth.
+[03:07:10] Caller 30:  
+Yeah. I had a question for Graham. You had a caller, or Art had a caller. I believe it was last week. He was talking about Hollow Earth.
 
 [03:07:18] Art Bell:  
 Uh huh.

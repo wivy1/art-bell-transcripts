@@ -1519,7 +1519,25 @@ All right. I've had some guests on my show from Utah. These are straight folks. 
 Mm-hmm.
 
 [01:35:58] Art Bell:  
-And, God, Albert, I've got to tell you, they've been on the show probably a dozen times now, and they do EVP recordings. And Albert, I have gone six ways from Sunday trying to shoot a hole in what they do, and I can't.
+And, God, Albert, I've got to tell you, they've been on the show probably a dozen times now, and they do EVP -
+
+[01:36:07] Albert Taylor:  
+Right.
+
+[01:36:07] Art Bell:  
+recordings.
+
+[01:36:08] Albert Taylor:  
+Right.
+
+[01:36:08] Art Bell:  
+And Albert, I have gone six ways from Sunday trying to shoot a hole in what they do,
+
+[01:36:14] Albert Taylor:  
+Uh-huh.
+
+[01:36:15] Art Bell:  
+and I can't.
 
 [01:36:16] Albert Taylor:  
 Right. Well, I understand that.
@@ -1678,7 +1696,13 @@ Oh, sorry. I get so excited talking to you.
 I know. I know.
 
 [01:43:56] Albert Taylor:  
-It's like a way station. It maybe it's you know when people suffer traumas during the death process, it's like a place that they go to try to recover from that traumatic experience. And I went there astrally, and it you know it looked like a train station, almost like a waiting room for a train station. But beyond that, people - they actually were. There was something or someone arriving to when these people had recovered enough to transfer them onto a higher plane of consciousness.
+It's like a way station. It maybe it's you know when people suffer traumas during the death process, it's like a place that they go to try to recover from that traumatic experience. And I went there astrally, and it you know it looked like a train station, almost like a waiting room for a train station.
+
+[01:44:18] Art Bell:  
+Really?
+
+[01:44:18] Albert Taylor:  
+But beyond that, people - they actually were. There was something or someone arriving to when these people had recovered enough to transfer them onto a higher plane of consciousness.
 
 [01:44:29] Art Bell:  
 So you've actually been able to visit, you know.
@@ -1765,7 +1789,13 @@ Oh gosh, Albert! You can go online, folks, and find out about it. It's fascinati
 Okay.
 
 [01:47:22] Art Bell:  
-These computers are spitting out random number patterns. They're all connected back to the mainframe at Princeton. It's been found, Albert, that it's been going on for years now. When large events like 9/11 occur, it virtually goes off the chart. And the way they do the measurement is,
+These computers are spitting out random number patterns.
+
+[01:47:28] Albert Taylor:  
+Mm-hmm.
+
+[01:47:30] Art Bell:  
+They're all connected back to the mainframe at Princeton. It's been found, Albert, that it's been going on for years now. When large events like 9/11 occur, it virtually goes off the chart. And the way they do the measurement is,
 
 [01:47:48] Albert Taylor:  
 Oh, I rem I did read something on this.
@@ -2599,7 +2629,13 @@ Right.
 But I've never had one, you know, from the sleeping paralysis type of thing.
 
 [02:22:41] Albert Taylor:  
-Right, there's different ways that what you had was called a spontaneous control. Well, spontaneous, controlled out-of-body experience. Some people through the nap process, if you fell asleep, or even I've heard of reports of people writing me who've been jogging and get into that rhythm and find themselves above their bodies. So that's what you had was something that sometimes happens to us that's spontaneous.
+Right, there's different ways that what you had was called a spontaneous control. Well, spontaneous, controlled out-of-body experience. Some people through the nap process, if you fell asleep, or even I've heard of reports of people writing me who've been jogging and get into that rhythm and find themselves above their bodies.
+
+[02:23:01] Art Bell:  
+Mm-hmm.
+
+[02:23:02] Albert Taylor:  
+So that's what you had was something that sometimes happens to us that's spontaneous.
 
 [02:23:07] Art Bell:  
 You want to hear the -

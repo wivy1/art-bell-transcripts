@@ -500,7 +500,25 @@ No.
 I mean, look what. Look at the. From my perspective.
 
 [00:45:55] Art Bell:  
-Yeah, but I mean, all those years of essentially the same message, and we're still a tiny minority, is is my point. And technologically, zoom away we go. Element 92. I just finished talking to Senator Harry Reid before I had you on. Yeah, I hear about the storage and transportation. Even more scary part: the transportation, all this nuclear crap. So we're racing down this technological, perhaps suicidal, path, and the message, you know, that we are more than we are, and probably part of something much bigger. And I don't know that it's getting through.
+Yeah, but I mean, all those years of essentially the same message, and we're still a tiny minority, is is my point. And technologically, zoom away we go. Element 92. I just finished talking to Senator Harry Reid before I had you on-
+
+[00:46:10] Brad Steiger:  
+Yeah, I heard.
+
+[00:46:10] Art Bell:  
+About the storage
+
+[00:46:11] Brad Steiger:  
+Mm-hmm.
+
+[00:46:11] Art Bell:  
+And transportation. Even more scary part: the transportation, all this nuclear crap.
+
+[00:46:15] Brad Steiger:  
+Mm-hmm. Mm-hmm.
+
+[00:46:16] Art Bell:  
+So we're racing down this technological, perhaps suicidal, path, and the message, you know, that we are more than we are, and probably part of something much bigger. And I don't know that it's getting through.
 
 [00:46:30] Brad Steiger:  
 It's much more than that, and it is getting through. I say, from my perspective, it has grown enormously.
@@ -1007,7 +1025,7 @@ I am.
 Yeah, I know you are.
 
 [01:17:08] Art Bell:  
-Very similar. And so, I don't know. Do we imagine a connection? Do we imagine a connection between ufology, these things that are obviously seen? We've got photographs of them, and and the existence. I mean, have they been here that long? For example.
+Yes, very similar. And so, I don't know. Do we imagine a connection? Do we imagine a connection between ufology, these things that are obviously seen? We've got photographs of them, and and the existence. I mean, have they been here that long? For example.
 
 [01:17:28] Brad Steiger:  
 Oh yes.
@@ -1043,7 +1061,25 @@ Yeah, that's right. But it's all connected. All connected. And now
 You can't separate it.
 
 [01:19:00] Art Bell:  
-And now, well, you know, I talk to the remote viewers. I think they probably navigate in a source of non locality. I think that all kinds of things may exist in this non locality, and everything exists in this non locality. So a single source may be absolutely true in the end. Do you think? And I ask you, I've asked you this over many programs, that the veil is lifting or thinning, or that more and more of this appears to be going on, and we're headed some towards some sort of a revelation-like event.
+And now, well, you know, I talk to the remote viewers. I think they probably navigate in a source of non locality. I think that all kinds of things may exist in this non locality,
+
+[01:19:14] Brad Steiger:  
+Absolutely.
+
+[01:19:14] Art Bell:  
+And everything exists
+
+[01:19:15] Brad Steiger:  
+Absolutely.
+
+[01:19:16] Art Bell:  
+In this non locality. So a single source may be absolutely true in the end.
+
+[01:19:21] Brad Steiger:  
+Mm-hmm. Mm-hmm.
+
+[01:19:22] Art Bell:  
+Do you think? And I ask you, I've asked you this over many programs, that the veil is lifting or thinning, or that more and more of this appears to be going on, and we're headed some towards some sort of a revelation-like event.
 
 [01:19:38] Brad Steiger:  
 You've asked me that many, many times, as you said, and I think my answer has been a little different each time. This time, I'm going to say, I, to me, the evidence is extraordinarily firm that the veil is becoming exceedingly thin, and I think we are in a cycle where phenomena. People are having such incredible experiences. People who didn't dream of having them, who even scoffed at them, are having profound spiritual, metaphysical experiences. I think the veil is becoming very, very thin, and now you're going to ask what I think that means, and I think it's the fact that the seen and unseen world, or the shadow world as I call it, with the shadow people, is becoming more and more visible, and I think it's not just happening. See, before it was happening to people of a certain sensitivity, a certain rapport.
@@ -2148,16 +2184,22 @@ All right. It's the first item under what's new on my website, and you've got to
 She's just bringing it to me now, love. Okay.
 
 [02:01:09] Art Bell:  
-Oh wow. Now look at that! Look at that, Brad. That the man who built the Coral Castle built what you're looking at there. It's clearly a magnetic rotational, and God, it almost looks like there was a movie which I can't think of the title of right now, which had something that looked like, almost looked like this, and was it some sort of a portal or time?
+Oh wow. Now look at that! Look at that, Brad. That the man who built the Coral Castle built what you're looking at there. It's clearly a magnetic rotational, and God, it almost looks like there was a movie which I can't think of the title of right now, which had something that looked like, almost looked like this, and was it some sort of a portal or time transport?
 
 [02:01:40] Brad Steiger:  
-Was it Contact?
+Yeah, was it Contact?
+
+[02:01:42] Art Bell:  
+Um.
+
+[02:01:43] Brad Steiger:  
+Now-
 
 [02:01:44] Art Bell:  
-No. No, not a Contact.
+No, not a Contact.
 
 [02:01:44] Brad Steiger:  
-Sherry saying it looks like the Lutz that we have in Rainbow Conspiracy, this incredible huge artifact that was found on government land, and the picture was given to us, and as some kind of device that has little hieroglyphics all over it.
+Sherry's saying it looks like the whatsit that we have in Rainbow Conspiracy, this incredible huge artifact that was found on government land, and the picture was given to us, and as some kind of device that has little hieroglyphics all over it.
 
 [02:02:03] Art Bell:  
 Yeah, we've just got to remember this is inside a building that was impossible to build.

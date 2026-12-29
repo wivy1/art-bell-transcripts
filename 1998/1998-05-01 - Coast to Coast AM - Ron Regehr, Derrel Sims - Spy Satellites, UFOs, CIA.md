@@ -2247,7 +2247,13 @@ Yes.
 The following Monday, General Samford called a press release. It was the biggest press release since the end of World War II, and attempted to explain to the press that what they had seen our best interceptors that's been ours trying to intercept have been tracked by our best radars at the time. Tried to explain that these were either a temperature inversion, a meteor, or the planet Mars and Jupiter.
 
 [02:13:08] Derrel Sims:  
-That's the reason they threatened these people, and they quit their career because of ionized air. Yeah, right. Some bad air out there, all right. But it wasn't that.
+That's the reason they threatened these people, and they quit their career because of ionized air.
+
+[02:13:14] Ron Regehr:  
+Yeah, right.
+
+[02:13:15] Derrel Sims:  
+Some bad air out there, all right. But it wasn't that.
 
 [02:13:17] Art Bell:  
 Now the both of you left your intelligence work, respectively, and I spent a little bit of time earlier in the program asking you about then the kind of individual that becomes a lifer. In other words, the one who does not make waves, integrates into the system, and doesn't want to know anything he shouldn't know, doesn't want to tell anything he shouldn't tell, and becomes the perfect little soldier. And over a period of time, isn't that generally what we end up with? And so should we be surprised that we have this kind of information wall? In other words, these are people who don't make waves. They're not going to come forward. They're not going to say anything. They're probably, for the most part, going to go to their graves with their information.
@@ -2442,13 +2448,13 @@ You were paying attention while I talked, weren't you?
 Oh my! All right, we'll come back to that in a moment. Wildcard line, you're on the air. Hello.
 
 [02:31:13] Caller 16:  
-Hello. Hello there.
+Hello.
 
-[02:31:14] Art Bell:  
-Oh hi.
+[02:31:13] Art Bell:  
+Hello there.
 
-[02:31:15] Caller 16:  
-How are you?
+[02:31:14] Caller 16:  
+Oh hi. How are you?
 
 [02:31:15] Art Bell:  
 We're all fine.
@@ -2649,7 +2655,7 @@ Why would you think Cheyenne Mountain would go into a lockdown condition for fla
 You know, I'm so afraid it's going to melt through a mile of granite. I have no idea. Those are very hot flares, thermite flares or something.
 
 [02:39:34] Art Bell:  
-Yes. Which one of you are book? Ron, I think you've got a book, don't you?
+Yes, uh-huh. Um, which one of you are bo- Ron, I think you've got a book, don't you?
 
 [02:39:41] Ron Regehr:  
 Yes, sir.
@@ -3048,7 +3054,13 @@ All right. Well, what can we do for you?
 Should I give any background on that person I was talking about, or just come up with a question?
 
 [03:04:17] Art Bell:  
-Well, I don't know. It's up to you. Well, it's your nickel.
+Well, I don't know. It's up to you.
+
+[03:04:19] Caller 21:  
+Well-
+
+[03:04:19] Art Bell:  
+It's your nickel.
 
 [03:04:20] Caller 21:  
 Then about it's over 20 years ago, and I was a new individual. So we worked boats together in the Gulf of Mexico. I was an engineer on his boat at that time. I later became a captain. He was a charter boat captain down in Florida and an Air Force Reserve officer, had something to do with intelligence. And we were tied up one night out there. It's quiet. We didn't have anywhere to go, and we were playing a game of chess. And I was a UFO buff and read about it all the time. And I just happened to bring it up. I said, you know, I wonder if those things really exist because I've read about it and it seems plausible. It wouldn't seem like this whole universe was created just for us alone. And I'm just really curious. And he got a real far-off look in his eyes. He said, "I know they do." So, what are you talking about? And he says, "Well, I had they taken a photograph, a photographer, into a craft over. I think he mentioned somewhere in the Midwest, and took pictures. And he said they took the beings out, and I guess they froze them for dissection later. He said, 'But don't say anything about this.' He got a startled look on his face. Don't you say anything about this? I'm still in the reserve. And I just wonder, is there any? You hear rumors about that sort of thing? Is there any basis to it?

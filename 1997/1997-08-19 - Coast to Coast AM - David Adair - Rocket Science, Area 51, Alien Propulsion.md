@@ -461,10 +461,16 @@ I don't think that pure logic thinks of it as killing them.
 No, but it's better to build than destroy. So if you're going to destroy, which no, it would be destroying. If you kill an organism or a plant or any type of life form, that's destructive, and destruction is not logical. So.
 
 [00:36:34] Art Bell:  
-Well, boy, I might argue with you a little bit there. It might be logical if the alternative is complete destruction. In other words, extermination. Extermination. Extermination. Yes. Right.
+Well, boy, I might argue with you a little bit there. It might be logical if the alternative is complete destruction. In other words, if-
 
-[00:36:48] David Adair:  
-I just don't think it's going to happen that way. I really don't.
+[00:36:44] David Adair:  
+Extermination.
+
+[00:36:45] Art Bell:  
+Extermination, yes.
+
+[00:36:46] David Adair:  
+Right. Um, I just don't think it's going to happen that way. I really don't.
 
 [00:36:51] Art Bell:  
 I guess we'll find out, huh?
@@ -2281,8 +2287,11 @@ All right, east of the Rockies, you're on the air with David Adair. Good morning
 [02:54:18] Caller 10 (Sean):  
 Hello, Mr. Bell. Hello, Mr. Adair. Sean from Murphy, North Carolina.
 
-[02:54:22] David Adair:  
-Yes, sir. Oh, my wife was born there.
+[02:54:22] Art Bell:  
+Yes, sir.
+
+[02:54:23] David Adair:  
+Oh, my wife was born there.
 
 [02:54:25] Caller 10 (Sean):  
 Wow. I was wondering, a hydrogen bomb uses a fusion reaction to detonate. Could and basically, did this rocket engine use a self-contained fusion reaction and focused it to power itself?

@@ -227,7 +227,13 @@ That's correct.
 Ah, and in fact, made a court appearance. Could it be, Frances, that noting the national publicity surrounding this, and knowing that the Phoenix, in fact, Arizona media, if not national, would possibly be reporting on his court appearance, that he could somehow divert the media attention from that court appearance, in other words, could that be a motivation?
 
 [00:30:03] Frances Barwood:  
-Well, he's been in court for I think about two weeks now, and it's been every day, you know, morning session, afternoon session, and it's 23 counts that he's been indicted for.
+Well, he's been in court for I think about two weeks now,
+
+[00:30:07] Art Bell:  
+Uh-huh.
+
+[00:30:07] Frances Barwood:  
+and it's been every day, you know, morning session, afternoon session, and it's 23 counts that he's been indicted for.
 
 [00:30:17] Art Bell:  
 So there's nothing particularly unusual about this day. It was not a day of some resolution or announcement or finality or something.
@@ -482,7 +488,13 @@ You know, let me finish it. Relativity, Einsteinian relativity, is not logical. 
 So, in other words, even if I had Einstein here explaining it all, I'd be getting faxes telling, saying, "Damn it, tell Albert to get to the point."
 
 [00:55:58] Richard C. Hoagland:  
-Well, you'd have faxes saying that. Oh no, it goes against common sense. It violates Occam's razor. That's what this gentleman is referring to. And this is a fallacious myth about science, because a lot of what we believe now in science is not the simplest explanation. It is the correct explanation. How do we know it's correct? Because it predicts. This idea that only the simplest theory is the correct one is totally off the beam. If I were to take the entire evening, I could go through discovery after discovery.
+Well, you'd have faxes saying that. Oh no, it goes against common sense. It violates Occam's razor. That's what this gentleman is referring to.
+
+[00:56:04] Art Bell:  
+Yes, uh-huh.
+
+[00:56:06] Richard C. Hoagland:  
+And this is a fallacious myth about science, because a lot of what we believe now in science is not the simplest explanation. It is the correct explanation. How do we know it's correct? Because it predicts. This idea that only the simplest theory is the correct one is totally off the beam. If I were to take the entire evening, I could go through discovery after discovery.
 
 [00:56:33] Art Bell:  
 I know.
@@ -620,7 +632,13 @@ So I ran the pattern for the 20th. I ran. I ran the program and bingo, the patte
 Mm-hmm.
 
 [01:02:44] Richard C. Hoagland:  
-Not only is Orion at 19.5 at 19.5 on Mars that evening, but a little bit away, several hundred miles around the planet, at Cydonia, Leo is dead set on the meridian with the face, the Martian Sphinx, looking at its counterpart in the Martian sky, and simultaneously on the moon at Tranquility, the hallmark of the first landing on July 20th, back in '69, after umpteen revolutions and precessions and nutations, because these bodies are rolling and pitching like ships in a high sea in three dimensions. Sure, this is not a static universe; it's a constantly moving set of spinning little objects.
+Not only is Orion at 19.5 at 19.5 on Mars that evening, but a little bit away, several hundred miles around the planet, at Cydonia, Leo is dead set on the meridian with the face, the Martian Sphinx, looking at its counterpart in the Martian sky,
+
+[01:03:00] Art Bell:  
+Mm-hmm.
+
+[01:03:00] Richard C. Hoagland:  
+and simultaneously on the moon at Tranquility, the hallmark of the first landing on July 20th, back in '69, after umpteen revolutions and precessions and nutations, because these bodies are rolling and pitching like ships in a high sea in three dimensions. Sure, this is not a static universe; it's a constantly moving set of spinning little objects.
 
 [01:03:22] Art Bell:  
 Understood.

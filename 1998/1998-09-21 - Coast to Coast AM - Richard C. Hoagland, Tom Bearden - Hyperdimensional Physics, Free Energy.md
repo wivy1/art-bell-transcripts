@@ -462,8 +462,14 @@ In proportion.
 [00:29:11] Art Bell:  
 Meaning the speed of radio signal?
 
+[00:29:13] Richard C. Hoagland:  
+Radio waves.
+
+[00:29:14] Art Bell:  
+Yes.
+
 [00:29:14] Richard C. Hoagland:  
-Yes. That's right.
+That's right.
 
 [00:29:15] Art Bell:  
 I've got you.

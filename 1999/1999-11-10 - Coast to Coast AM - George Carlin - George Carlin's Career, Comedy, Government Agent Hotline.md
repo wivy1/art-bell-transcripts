@@ -838,7 +838,13 @@ Not necessarily at all times.
 No. Oh. Oh.
 
 [01:09:12] Caller 7:  
-Especially certain agencies that are trying to be run like private industries, and they put their hand out and basically can request whatever from whomever. But as far as on the local scale, your police department.
+Especially certain agencies that are trying to be run like private industries, and they put their hand out and basically can request whatever from whomever.
+
+[01:09:25] Art Bell:  
+Mm-hmm.
+
+[01:09:25] Caller 7:  
+But as far as on the local scale, your police department.
 
 [01:09:29] Art Bell:  
 Yeah. Well.
@@ -1486,7 +1492,13 @@ Yeah, but
 In the meantime, there's plenty of negative things we can cover.
 
 [01:45:32] George Carlin:  
-Absolutely, but I think let me just try and make a pass at the positive things. I want to say this much: I don't believe very much in groups. I don't like what I call the clotting of human beings. I really love individuals. As I meet them one at a time, even a kind of an inane person or someone who's kind of goofy or is even kind of bad news. There's something interesting. Like a guy who just raped his dog is at least interesting. You look in his eyes and you kind of see something there. But it's the groups. It's when they begin to surrender the beauty of the human individual mind to a group mind and group thought. Suddenly they start having little hats and little sayings, and express you know passwords, and they have a list of things they're going to do, and they have fight songs and teen jackets and things. And I think they lose the beauty of individual humanity, which I believe in. I think we're a magnificent species.
+Absolutely, but I think let me just try and make a pass at the positive things. I want to say this much: I don't believe very much in groups. I don't like what I call the clotting of human beings.
+
+[01:45:47] Art Bell:  
+Yeah.
+
+[01:45:47] George Carlin:  
+I really love individuals. As I meet them one at a time, even a kind of an inane person or someone who's kind of goofy or is even kind of bad news. There's something interesting. Like a guy who just raped his dog is at least interesting. You look in his eyes and you kind of see something there. But it's the groups. It's when they begin to surrender the beauty of the human individual mind to a group mind and group thought. Suddenly they start having little hats and little sayings, and express you know passwords, and they have a list of things they're going to do, and they have fight songs and teen jackets and things. And I think they lose the beauty of individual humanity, which I believe in. I think we're a magnificent species.
 
 [01:46:33] Art Bell:  
 Are you not though somewhat in contradiction with yourself though? Because you earlier said that until we erase the borders, the nationalism, all the rest of it. Well, once you've done all that, you've got a bunch of people that are holding hands and you know talking about love, and that's it.

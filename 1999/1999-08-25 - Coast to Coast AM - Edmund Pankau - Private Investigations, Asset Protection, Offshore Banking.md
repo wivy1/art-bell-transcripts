@@ -1714,10 +1714,10 @@ And it's just it does two things. Number one, it introduces them to a whole new 
 Knowledge is power.
 
 [01:55:41] Edmund Pankau:  
-Yeah, knowledge is power, and the more knowledge, more power. So, people just wake up one day and say, the world is not what I thought it was.
+Yeah, knowledge is power, and the more knowledge, more power. So, people just wake up one day and say, the world is not what I thought it was. And the other thing-
 
-[01:55:54] Art Bell:  
-Okay. Now let me teach you about email. What's your email address?
+[01:55:56] Art Bell:  
+Okay. Now, now let me, let me teach you about email. What's your email address?
 
 [01:56:01] Edmund Pankau:  
 The best one is `ejpankau@aol.com`.

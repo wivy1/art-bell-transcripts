@@ -191,7 +191,13 @@ Gotcha.
 I didn't do this. I didn't make up a picture just so I could get some attention. I'm. I'd rather not have that attention. But I saw something very strange that really moved me. I. You know, I don't know how to explain.
 
 [00:08:54] Art Bell:  
-It's been my experience, Keith, that when people see something they can't explain, and it makes them a little nervous, because they don't know what it is. It's outside their frame of reference. Right. They try, of course, to explain it away as best they can.
+It's been my experience, Keith, that when people see something they can't explain, and it makes them a little nervous, because they don't know what it is. It's outside their frame of reference.
+
+[00:09:04] Keith:  
+Right.
+
+[00:09:05] Art Bell:  
+They try, of course, to explain it away as best they can.
 
 [00:09:07] Keith:  
 Right. Which is understandable.
@@ -380,10 +386,34 @@ Uh huh.
 All right. Are you on a portable phone, per chance?
 
 [00:14:58] Steven M. Sambol:  
-A portable phone. Yes. Yeah.
+A portable phone?
+
+[00:15:00] Art Bell:  
+Yes.
+
+[00:15:00] Steven M. Sambol:  
+Yeah.
 
 [00:15:01] Art Bell:  
-Yeah, I thought so. I could hear a little. Oh. All right. So you've had a long, long career then, as a weatherman, meteorologist. Right. Man, I wonder if that works.
+Yeah, I thought so. I could hear a little.
+
+[00:15:03] Steven M. Sambol:  
+Oh.
+
+[00:15:04] Art Bell:  
+All right. So you've had a long, long career then, as a weatherman.
+
+[00:15:10] Steven M. Sambol:  
+Mm-hmm.
+
+[00:15:10] Art Bell:  
+Meteorologist.
+
+[00:15:12] Steven M. Sambol:  
+Right.
+
+[00:15:12] Art Bell:  
+Weatherman, I wonder if that works.
 
 [00:15:13] Steven M. Sambol:  
 Also, did some radio broadcasting in New York City.

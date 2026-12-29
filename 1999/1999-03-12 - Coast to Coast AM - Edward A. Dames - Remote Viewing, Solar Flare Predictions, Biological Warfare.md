@@ -965,10 +965,10 @@ There is no prophylaxis once you get it. People, you may be led to be to believe
 Well, they are giving anthrax shots to our military right now, Ed. As a matter of fact, it's mandatory. There are some in the military who are refusing to take them, and they're being disciplined severely-
 
 [01:11:16] Edward A. Dames:  
-Or discharged.
+Or discharged. Yes.
 
 [01:11:18] Art Bell:  
-Yes. Yeah, or discharged. Right.
+Yeah, or discharged. Right.
 
 [01:11:19] Edward A. Dames:  
 Yes, and but even with a vaccine like that, even with a vaccine like that, if you are if the titers if the toxicological insult if you are hit with a lot of spores of pulmonary anthrax, that vaccine is not going to help you. And the vaccine must be you must have booster shots over a six month to one year period before you could even hope to survive a pulmonary anthrax attack.

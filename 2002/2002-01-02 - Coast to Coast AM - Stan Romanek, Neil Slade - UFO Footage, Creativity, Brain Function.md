@@ -2069,19 +2069,19 @@ Now, a very interesting thing I came across when studying the biofeedback and Dr
 Right?
 
 [02:15:46] Neil Slade:  
-Most of us don't have control of our heart rate, or our brain waves, or the blood flow, because we're just not conscious of those mechanisms. But what biofeedback does is it amplifies the feedback and makes us conscious of those things we are presently.
+Most of us don't have control of our heart rate, or our brain waves, or the blood flow, because we're just not conscious of those mechanisms. But what biofeedback does is it amplifies the feedback and makes us conscious of those things we are presently-
 
-[02:16:03] Art Bell:  
-Right.
+[02:16:02] Art Bell:  
+Right. Right.
 
 [02:16:03] Neil Slade:  
-When you become conscious of those deeper levels of mechanism, then you can exercise control.
+When you become conscious of those deeper levels of mechanism, then you can exercise control over them.
 
 [02:16:12] Art Bell:  
-Yeah, it is the first stage of control.
+Yeah, it is the first stage of control. Sure.
 
 [02:16:15] Neil Slade:  
-Sure, is becoming conscious now.
+Is becoming conscious. Now-
 
 [02:16:17] Art Bell:  
 Of course.
@@ -2153,10 +2153,10 @@ This is what gave him the psychic energy. Very often to do many of these feats, 
 Yeah, it just
 
 [02:21:21] Neil Slade:  
-It happens when she's emotionally charged, rather than when she's, you know, just kind of, well-
+It happens when she's emotionally charged, rather than when she's, you know, just kind of laid back.
 
-[02:21:29] Art Bell:  
-I investigate ghosts a lot, and I talked to a lot of ghost investigators, and every single one of them will tell you that young teenage girls have more incidents of poltergeist activity and a general paranormal activity surrounding them than any other demographic group in the world. Young teenage girls, hormones raging, emotional as hell, just every which way but loose. Right at a certain age, even boys can to some degree empathize with that period of time. And apparently this energy produces paranormal events in the immediate area of these people. You know about that?
+[02:21:27] Art Bell:  
+Well, I investigate ghosts a lot, and I talked to a lot of ghost investigators, and every single one of them will tell you that young teenage girls have more incidents of poltergeist activity and a general paranormal activity surrounding them than any other demographic group in the world. Young teenage girls, hormones raging, emotional as hell, just every which way but loose. Right at a certain age, even boys can to some degree empathize with that period of time. And apparently this energy produces paranormal events in the immediate area of these people. You know about that?
 
 [02:22:26] Neil Slade:  
 No, this is the first time I've heard it. It does seem to me more likely that females, being of the, you know, emotional, you know, more nonverbal, right-brained type of.

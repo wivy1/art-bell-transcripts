@@ -2208,7 +2208,13 @@ They're showing you that they're all together. Number one.
 Yeah.
 
 [01:54:31] James Van Praagh:  
-That's what that means-that they're all together. They can also affect things electronically. First through dream state, secondly electronically: radios, smoke machines, telephones, televisions. Happens all the time. I get a sense they want to know that you're protected, very protected, because lately you felt like you've been very alone, by yourself. And you understand that?
+That's what that means-that they're all together. They can also affect things electronically. First through dream state, secondly electronically: radios, smoke machines, telephones, televisions. Happens all the time. I get a sense they want to know that you're protected, very protected, because lately you felt like you've been very alone, by yourself.
+
+[01:54:52] Caller 6 (Carol):  
+Uh-huh.
+
+[01:54:52] James Van Praagh:  
+And you understand that?
 
 [01:54:54] Caller 6 (Carol):  
 Yeah.
@@ -3072,10 +3078,22 @@ Oh, that's wonderful.
 In Seattle, actually.
 
 [02:19:49] Caller 13 (Barbara):  
-In Seattle. I saw you 2 years ago at Body Mind and Spirit. Yes. It was phenomenal. With the Mustang car.
+In Seattle. I saw you 2 years ago at Body Mind and Spirit.
+
+[02:19:52] James Van Praagh:  
+Yes.
+
+[02:19:53] Caller 13 (Barbara):  
+It was phenomenal.
+
+[02:19:54] James Van Praagh:  
+With the Mustang car?
+
+[02:19:56] Caller 13 (Barbara):  
+No.
 
 [02:19:56] James Van Praagh:  
-No.
+Is that the one?
 
 [02:19:57] Caller 13 (Barbara):  
 No.

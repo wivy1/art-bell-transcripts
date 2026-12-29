@@ -143,7 +143,13 @@ Yes.
 So use your just use your fingers and see how big the two glyphs in the field across the fence are.
 
 [00:10:41] Art Bell:  
-Oh, very, very, very good point. Yes. Oh, that's easy to do. Sure.
+Oh, very, very, very good point. Yes. Oh, that's-
+
+[00:10:45] Richard C. Hoagland:  
+Okay?
+
+[00:10:45] Art Bell:  
+Easy to do. Sure.
 
 [00:10:46] Richard C. Hoagland:  
 That gives you the scale. So we're dealing with hundreds of feet. Now the one you can see the face up there upside down.
@@ -323,10 +329,16 @@ I'm there.
 Notice in that space, there's a totally different thing.
 
 [00:15:35] Art Bell:  
-Yeah. All right. Yeah, that's where the big difference is.
+Yeah.
+
+[00:15:35] Richard C. Hoagland:  
+All right?
+
+[00:15:35] Art Bell:  
+Yeah, that's where the big difference is.
 
 [00:15:37] Richard C. Hoagland:  
-That's the biggest difference.
+That's the big- that's the- that's the biggest difference.
 
 [00:15:39] Art Bell:  
 Yes.
@@ -638,7 +650,13 @@ By the way, speaking of numbers, Richard, the Arecibo message you indicated to m
 I know it was November '74. I'm just-
 
 [00:29:28] Art Bell:  
-All right. November of '74. Let's stick with that. Yeah. As a matter of curiosity, this is 2001, right?
+All right. November of '74. Let's stick with that.
+
+[00:29:31] Richard C. Hoagland:  
+Yeah.
+
+[00:29:32] Art Bell:  
+Um, as a matter of curiosity, this is 2001, right?
 
 [00:29:35] Richard C. Hoagland:  
 Yep, and that was 27 years ago.
@@ -665,7 +683,19 @@ Morton has proven that this field, this piece of real estate, is mathematically 
 I'm here.
 
 [00:30:50] Richard C. Hoagland:  
-You'll see that they put it in the field so that the tram lines. These are these 10-foot-wide irrigation tracks, so they can get tractors in, and they have these long things with wheels that roll big sprinkler units down the field.
+You'll see that they put it in the field so that the tram lines. These are these 10-foot-wide irrigation tracks, so-
+
+[00:30:58] Art Bell:  
+Yes.
+
+[00:30:58] Richard C. Hoagland:  
+They can get tractors in, and, and they have these long things with wheels that-
+
+[00:31:02] Art Bell:  
+Right.
+
+[00:31:02] Richard C. Hoagland:  
+Roll big sprinkler units down the field.
 
 [00:31:04] Art Bell:  
 That's what those lines are?
@@ -674,7 +704,7 @@ That's what those lines are?
 That's what those lines are. Yeah.
 
 [00:31:06] Art Bell:  
-Right.
+Right, right.
 
 [00:31:07] Richard C. Hoagland:  
 They arrange. Remember, they could arrange it any as they could have rotated this thing any way around, right?
@@ -737,7 +767,13 @@ And also then related to image number 6, which is the decoding of the Arecibo me
 And they also need to see the placement of these messages with respect to the telescope. I agree. God.
 
 [00:33:22] Richard C. Hoagland:  
-Now we only had an hour tonight, right? So obviously we have just begun to whet people's appetites. I want to make a little announcement here. I'm going to do an in-person speaking thing at the Bay Area UFO conference. I do one conference every year, and that's the one I've chosen to do. Right. This year it's September 15th and 16th. I'll be there for two days. We're going to give two workshops. The first workshop is going to be on the tidal model, the thing we discussed the last time, and how it relates to this. And then the second workshop is going to be on this. And there will be new news, I'm sure, by that time. I mean, that's what three weeks away, two weeks away.
+Now we only had an hour tonight, right? So obviously we have just begun to whet people's appetites. I want to make a little announcement here. I'm going to do an in-person speaking thing at the Bay Area UFO conference. I do one conference every year, and that's the one I've chosen to do.
+
+[00:33:37] Art Bell:  
+Right.
+
+[00:33:38] Richard C. Hoagland:  
+This year it's September 15th and 16th. I'll be there for two days. We're going to give two workshops. The first workshop is going to be on the tidal model, the thing we discussed the last time, and how it relates to this. And then the second workshop is going to be on this. And there will be new news, I'm sure, by that time. I mean, that's what three weeks away, two weeks away.
 
 [00:33:55] Art Bell:  
 This is big news, Richard.

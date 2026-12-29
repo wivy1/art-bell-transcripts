@@ -2662,7 +2662,16 @@ Yeah.
 Well, I don't know. Personally, I have an atheist view of this, I find the whole concept of God as an arbitrary claim, which means that requires no proof because it has no proof. And I find it hard to understand how somebody that lives their life on faith, which means that they require no proof.
 
 [03:25:32] Chuck Missler:  
-Oh, that's not true. That's not true. It's not true that faith requires no proof. No, quite the contrary. I think that faith without proof is nonsense.
+Oh, that's not true. That's abusing the term faith.
+
+[03:25:33] Mark Eastman:  
+No, that's not true.
+
+[03:25:34] Caller 20 (Dave):  
+It's not true that faith requires no proof?
+
+[03:25:36] Chuck Missler:  
+No, quite the contrary. I think that faith without proof is nonsense.
 
 [03:25:40] Mark Eastman:  
 Yeah,

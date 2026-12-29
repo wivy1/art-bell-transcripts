@@ -1015,7 +1015,13 @@ All the doors were locked. I'm in the shower taking shower, and the light switch
 She's in the apartment messing around, right?
 
 [01:46:08] Caller 12:  
-You know, she's going to come over, you know, try to scare me because you know I'd heard certain things and felt certain things in the house. And I got out of the shower and dried off, you know, just kind of casually walked through the living room and looked around and wasn't anybody there. And there was a time when in the springtime I had windows that I would open and draw the curtains back and use a ceiling fan. And I woke up one morning about one thirty or two, which is nothing unusual when I'm at home. And I lit a cigarette and was sitting there smoking it or laying there, and I felt somebody sit down on the bed. It's a water bed, and there's a mirrored headboard. Yes. So I look at the headboard, you know, because I'm kind of curious because I'm the only one there, and there's no one there. But you could feel the bed move. You know, we're talking about a full motion mattress.
+You know, she's going to come over, you know, try to scare me because you know I'd heard certain things and felt certain things in the house.
+
+[01:46:14] Art Bell:  
+Mm-hmm.
+
+[01:46:15] Caller 12:  
+And I got out of the shower and dried off, you know, just kind of casually walked through the living room and looked around and wasn't anybody there. And there was a time when in the springtime I had windows that I would open and draw the curtains back and use a ceiling fan. And I woke up one morning about one thirty or two, which is nothing unusual when I'm at home. And I lit a cigarette and was sitting there smoking it or laying there, and I felt somebody sit down on the bed. It's a water bed, and there's a mirrored headboard. Yes. So I look at the headboard, you know, because I'm kind of curious because I'm the only one there, and there's no one there. But you could feel the bed move. You know, we're talking about a full motion mattress.
 
 [01:47:07] Art Bell:  
 Oh, I know. I know. You could feel the displacement of the water. There would be no doubt about the fact that something was on the bed.

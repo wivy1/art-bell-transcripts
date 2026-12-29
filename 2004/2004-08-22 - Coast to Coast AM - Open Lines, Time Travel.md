@@ -1825,7 +1825,13 @@ Yeah, it was major league tinkering with radios and messing around with eight-tr
 That's fascinating, and that kind of figures too. Any ill effects because of time travel?
 
 [02:17:49] Caller 23:  
-Not that I've experienced. Some of the ill effects that I've heard of, which is why they want me to use their equipment, are, for instance, materializing 30,000 or 40,000 feet above the ground.
+Not that I've experienced. Some of the ill effects that I've heard of, which is why they want me to use their equipment,
+
+[02:17:57] Art Bell:  
+Yes.
+
+[02:17:57] Caller 23:  
+are, for instance, materializing 30,000 or 40,000 feet above the ground.
 
 [02:18:05] Art Bell:  
 That would be bad.
@@ -1879,7 +1885,13 @@ But they don't monitor you to the point where they know what you're doing, what 
 You sound like an advocate for the technology.
 
 [02:20:04] Caller 23:  
-Only because it's really what kind of a the Patriot Act that's coming out is a real dangerous thing, and it threatens to actually expose this organization, and it's one organization I'd like to go ahead and keep a lid on.
+Only because it's really what kind of a the Patriot Act that's coming out is a real dangerous thing, and it threatens to actually expose this organization,
+
+[02:20:15] Art Bell:  
+Really?
+
+[02:20:16] Caller 23:  
+and it's one organization I'd like to go ahead and keep a lid on.
 
 [02:20:20] Art Bell:  
 Apparently, although I wonder how you figure this call is okay.
@@ -2128,16 +2140,37 @@ And those clocks were all 23 minutes off, and the one lady insisted because the 
 Right.
 
 [02:35:17] Caller 24 (Crystal):  
-And then a bus pulled in, and she told him he was early. But he wasn't, and it was exactly 23 minutes off. I've got it.
+And then a bus pulled in, and she told him he was early. But he wasn't,
 
-[02:35:28] Caller 24 (Crystal):  
-So the entire city lost the 23 minutes.
+[02:35:23] Art Bell:  
+So you're saying-
 
-[02:35:30] Art Bell:  
-I've got it. So he-
+[02:35:23] Caller 24 (Crystal):  
+and it was exactly 23
+
+[02:35:25] Art Bell:  
+I got it.
+
+[02:35:25] Caller 24 (Crystal):  
+minutes off.
+
+[02:35:27] Art Bell:  
+I've got it.
+
+[02:35:27] Caller 24 (Crystal):  
+So the entire city
+
+[02:35:29] Art Bell:  
+Mm-hmm.
+
+[02:35:29] Caller 24 (Crystal):  
+lost the 23 minutes.
+
+[02:35:31] Art Bell:  
+I've got it. And, and-
 
 [02:35:32] Caller 24 (Crystal):  
-Did, but we did not.
+So he did, but we did not.
 
 [02:35:33] Art Bell:  
 All right.

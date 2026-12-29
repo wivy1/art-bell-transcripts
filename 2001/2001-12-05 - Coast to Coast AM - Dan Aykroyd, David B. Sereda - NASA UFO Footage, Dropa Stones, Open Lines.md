@@ -329,7 +329,13 @@ Yes, Barb.
 About David Blaine.
 
 [00:32:47] Art Bell:  
-The man who the magician. Yes. Mm-hmm.
+The man who-
+
+[00:32:48] Caller 6 (Barb):  
+The magician.
+
+[00:32:49] Art Bell:  
+Yes. Mm-hmm.
 
 [00:32:51] Caller 6 (Barb):  
 He is amazing. And after
@@ -1084,7 +1090,13 @@ Or is it a foreign species in a foreign star system? And I think that David's bo
 Well, they must, or we'd already be gone. They certainly would have the power if they can do what they're doing, whether it's traverse, you know, dimensions or traverse the amount of space required to get here. They could instantly get rid of us if they really wanted to. So the question is, what are they doing? Observing? This is for either one of you. Do you think they're observing? Do you think they will step in at some point if we're about to wink ourselves out? Or why have they not contacted us after all?
 
 [01:28:23] Dan Aykroyd:  
-Well, they, you know, they're abducting. Some species are abducting people all the time. Yeah, I know. If you and so that's a contact. It's not a. It is. It is kind of a positive contact. Many of these abductees, and I've been in a room with them. You say, would you want to be visited again and taken again? And you know, three quarters of the hands go up.
+Well, they, you know, they're abducting. Some species are abducting people all the time.
+
+[01:28:28] Art Bell:  
+Yeah, I know.
+
+[01:28:29] Dan Aykroyd:  
+If you- and so that's a contact. It's not a. It is. It is kind of a positive contact. Many of these abductees, and I've been in a room with them. You say, would you want to be visited again and taken again? And you know, three quarters of the hands go up.
 
 [01:28:41] Art Bell:  
 Yes, I know.

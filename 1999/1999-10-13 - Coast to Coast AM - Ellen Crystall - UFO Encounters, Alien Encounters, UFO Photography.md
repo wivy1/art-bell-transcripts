@@ -235,7 +235,19 @@ Well, what do you want to know?
 Okay, okay. He sent you a picture, supposedly, of.
 
 [00:32:47] Art Bell:  
-No, he never did. He was supposed to send me a picture of the lash up of the bug zappers, but he never did that.
+No, he never did. He was supposed to send me a picture of the lash up
+
+[00:32:52] Caller 2:  
+Yeah.
+
+[00:32:52] Art Bell:  
+of the bug zappers, but
+
+[00:32:54] Caller 2:  
+Yeah.
+
+[00:32:54] Art Bell:  
+he never did that.
 
 [00:32:55] Caller 2:  
 He never did that.
@@ -622,13 +634,13 @@ Okay.
 Oh, now.
 
 [00:42:51] Caller 7:  
-Air conditioning, maybe. Nice talk to you, Art.
+Air conditioning, maybe. Well, nice to talk to you, Art.
 
 [00:42:52] Art Bell:  
-Now it's fixed.
+Now, now, now it's fixed. All right.
 
-[00:42:53] Caller 7:  
-All right. Well, good. I actually have about a three-minute story to tell you, if I can. And it actually comes to mind. It's a true story. And the other day, before I went to bed here in Atlanta, I heard you talking about something in regards to propelling objects through the air using magnetics, as far as propulsion and not using a thrust. Right. Basically, my father encountered an engineer who was developing this technology. And my father had a company that was in Minneapolis. He used to work for Control Data, which was a big superpower, and he used to be making computer, I'm sorry, supercomputers along with Cray. 1992, he got laid off and started his own company.
+[00:42:54] Caller 7:  
+Well, good. I actually have about a three-minute story to tell you, if I can. And it actually comes to mind. It's a true story. And the other day, before I went to bed here in Atlanta, I heard you talking about something in regards to propelling objects through the air using magnetics, as far as propulsion and not using a thrust. Right. Basically, my father encountered an engineer who was developing this technology. And my father had a company that was in Minneapolis. He used to work for Control Data, which was a big superpower, and he used to be making computer, I'm sorry, supercomputers along with Cray. 1992, he got laid off and started his own company.
 
 [00:43:39] Art Bell:  
 By the way, sir, let me quickly interject. Cray computers go for about 10 million bucks apiece.
@@ -1331,7 +1343,7 @@ That's great. Great welcome. You know, somebody comes from God knows where, and 
 Yeah, kill them now and sort them out later.
 
 [01:41:55] Ellen Crystall:  
-Yeah, that that that shows are the great intelligence of the human race. You understand. They shoot it down.
+Yeah, that- that- that shows our- our- the great intelligence of the human race. You don't understand it, shoot it down.
 
 [01:42:01] Art Bell:  
 Now you saw aliens. You actually saw alien creatures.
@@ -3216,10 +3228,10 @@ Okay. I first took a picture in 1984. We saw the craft. I took the picture. I go
 Mm-hmm.
 
 [03:39:43] Ellen Crystall:  
-I walked around with the photo for about six months until, and I talk about this in Silent Invasion, I met two people who had worked with the government chasing craft in Colorado, and they looked at the photo and said, "That's a Tesla field." And I said, "What's that?" And they said, "Well, the scientist Nikola Tesla had these, had created these energy fields that was supposed to be theoretical." Blah blah blah. Since then, I've also taken thousands of pictures of Tesla fields. They seem to come as small as tennis balls and as large as about three, three hundred feet or so, like a dome. I have them over houses, over trees, over fields. We're walking in them. Everybody who's taken pictures of UFOs gets Tesla fields at some point. There's a fog, also that that falls in line with these Tesla globes. It's some kind of energy field. It's supposed to protect something inside of it, whether it's a piece of equipment or a craft. Or a Tesla's idea was to put a dome over a city so that it would protect the city from any incoming missiles. There's always that that military destructive slant to it. But apparently the aliens, for whatever reason, use these Tesla globes. And Tesla, supposedly, at one point in his life, was in touch with aliens. You figure it out.
+I walked around with the photo for about six months until, and I talk about this in Silent Invasion, I met two people who had worked with the government chasing craft in Colorado, and they looked at the photo and said, "That's a Tesla field." And I said, "What's that?" And they said, "Well, the scientist Nikola Tesla had these, had created these energy fields that was supposed to be theoretical." Blah blah blah. Since then, I've also taken thousands of pictures of Tesla fields. They seem to come as small as tennis balls and as large as about three, three hundred feet or so, like a dome. I have them over houses, over trees, over fields. We're walking in them. Everybody who's taken pictures of UFOs gets Tesla fields at some point. There's a fog, also that that falls in line with these Tesla globes. It's some kind of energy field. It's supposed to protect something inside of it, whether it's a piece of equipment or a craft. Or a Tesla's idea was to put a dome over a city so that it would protect the city from any incoming missiles. There's always that that military destructive slant to it. But apparently the aliens, for whatever reason, use these Tesla globes. And Tesla, supposedly, at one point in his life, was in touch with aliens. You figure it out, 'cause I can't figure it out.
 
 [03:41:15] Art Bell:  
-Actually, I have never heard that.
+Now, I- I really- I- actually, I have never heard that.
 
 [03:41:17] Ellen Crystall:  
 Yeah, that's I have. That's by that's Tesla's own words. Yeah, he claimed he was in touch with aliens, but it's not. They left it out of the biographies.

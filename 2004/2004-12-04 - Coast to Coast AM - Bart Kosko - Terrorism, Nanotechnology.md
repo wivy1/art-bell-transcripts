@@ -321,7 +321,13 @@ Quite well, sir.
 Ah, this is Kevin in Roanoke, Virginia.
 
 [00:34:55] Art Bell:  
-Roanoke, Virginia. Yes, sir.
+Roanoke, Virginia.
+
+[00:34:56] Caller 5 (Kevin):  
+Yes, sir.
+
+[00:34:56] Art Bell:  
+Yes, sir.
 
 [00:34:58] Caller 5 (Kevin):  
 Got a story about you talking about electricity voltage spikes like all coming off your antenna.

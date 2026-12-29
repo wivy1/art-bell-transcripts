@@ -932,7 +932,13 @@ I would say percentage wise about 10%.
 10%. They've gone off to do things, and they've changed the names, and we've controlled remote viewing. In the case of one student who failed my military course, that wasn't even a graduate. Then we have scientific remote viewing, and God knows what else. And more power to the students if they use these techniques to for their own benefit to see if and to research for research reasons. But to try to attempt to promulgate their results using these very loose protocols as being equivalent to what they learned in a professional development development courses is just not right.
 
 [01:18:46] Art Bell:  
-All right, Wildcard Line, you're on the air with Major Ed Dames. Hi. Hi. Hi. Where are you, sir?
+All right, Wildcard Line, you're on the air with Major Ed Dames. Hi.
+
+[01:18:50] Caller 9 (Kevin):  
+Hi.
+
+[01:18:50] Art Bell:  
+Hi. Where are you, sir?
 
 [01:18:52] Caller 9 (Kevin):  
 This is Kevin in Houston.
@@ -1787,10 +1793,10 @@ That that would be something that we could do in training. A fairly easy target 
 All right, good. Wildcard line, you're on the air with Major Ed Dames. Hi.
 
 [02:18:56] Caller 19 (James):  
-Yes, sir. This is James
+Yes, Art. This is James in San Francisco.
 
 [02:18:58] Art Bell:  
-In San Francisco. Yes, sir.
+Yes, sir.
 
 [02:18:58] Caller 19 (James):  
 And I'm reading Admiral Byrd's diary of 1947 when he flew into the North Pole, supposedly.
@@ -1838,10 +1844,16 @@ Where are you, please?
 I'm calling from Columbia, Missouri.
 
 [02:22:00] Art Bell:  
-All right. Go ahead. Hello. Yes, go ahead, dear. You're on the. Oh,
+All right. Go ahead.
 
-[02:22:05] Caller 20:  
-Thank you. I'm. This is this is really unusual. I had just gotten information last week from the library about Major Ed Dames, and I'm in the process of writing him a letter. But I won't go into the contents of the letter. What my question is, this that I graduated from the Silva Mind Control Course in 1974, and much of what he's talking about sounds like it's similar, but I was disappointed in Silva because there seemed to be something missing, and it was sort of vague and maybe hit and miss. How similar is what you're doing, or how similar is the Silva technique to what you're doing?
+[02:22:03] Caller 20:  
+Hello?
+
+[02:22:03] Art Bell:  
+Yes, go ahead, dear. You're on the air.
+
+[02:22:04] Caller 20:  
+Oh, thank you. I'm. This is this is really unusual. I had just gotten information last week from the library about Major Ed Dames, and I'm in the process of writing him a letter. But I won't go into the contents of the letter. What my question is, this that I graduated from the Silva Mind Control Course in 1974, and much of what he's talking about sounds like it's similar, but I was disappointed in Silva because there seemed to be something missing, and it was sort of vague and maybe hit and miss. How similar is what you're doing, or how similar is the Silva technique to what you're doing?
 
 [02:22:47] Art Bell:  
 No, I'm going to just guess that the major will say that that mind course might be a good gateway to what he does. Major,

@@ -173,13 +173,25 @@ Very, very small spoilers.
 They are very small, just to make sure that I'm not full of it.
 
 [00:29:53] Art Bell:  
-All right. Yeah. Okay. I'll take that.
+All right. Yeah. Okay.
+
+[00:29:54] Caller 2 (Steve):  
+Okay.
+
+[00:29:54] Art Bell:  
+I'll take that.
 
 [00:29:55] Caller 2 (Steve):  
 Well, George, Georgia makes out with the guy, who is nowhere near as hot as me, and he's an idiot, and she gets the promotion.
 
 [00:30:05] Art Bell:  
-All right, stop there! Don't, no, no, stop right there! All right, okay, stop right there. That's enough. Thank you. It's a very cool series. No question about it. It's called Dead Like Me, and George is way cool. And I don't like TV, but I mean, I would volunteer. I really would volun- You know me and TV. I avoid it like the plague. But I would volunteer to have me soul snatched by George. I really would. I mean, there's got to be an occasion, one of these seasons, where they can kill off a talk show host, right? So I'd love to be killed and have my soul taken by George. I mean, it's really a cool program. So if you haven't seen it up until now, as he suggested, the 25th would be the premiere of the second season on Showtime, and it's very, very different. East of the Rockies, you're on the air. Hi.
+All right, stop there! Don't, no, no, stop right there! All right.
+
+[00:30:07] Caller 2 (Steve):  
+Okay.
+
+[00:30:07] Art Bell:  
+Stop right there. That's enough. Thank you. It's a very cool series. No question about it. It's called Dead Like Me, and George is way cool. And I don't like TV, but I mean, I would volunteer. I really would volun- You know me and TV. I avoid it like the plague. But I would volunteer to have me soul snatched by George. I really would. I mean, there's got to be an occasion, one of these seasons, where they can kill off a talk show host, right? So I'd love to be killed and have my soul taken by George. I mean, it's really a cool program. So if you haven't seen it up until now, as he suggested, the 25th would be the premiere of the second season on Showtime, and it's very, very different. East of the Rockies, you're on the air. Hi.
 
 [00:30:55] Caller 3 (Frank):  
 Ah, good morning, Art.

@@ -686,10 +686,16 @@ Oh, you got to understand, it was a process too. I mean, it took me almost, you 
 Sure, but once you made.
 
 [00:57:44] Lori Toye:  
-Of course, my parents were quite concerned. Horrified. Probably thought I had gone off the deep end or something. Yes.
+Of course, my parents were quite concerned.
 
-[00:57:49] Art Bell:  
-Yes.
+[00:57:46] Art Bell:  
+Horrified, probably.
+
+[00:57:46] Lori Toye:  
+I mean, they probably thought I had gone off the deep end or something.
+
+[00:57:48] Art Bell:  
+Yes. Yes.
 
 [00:57:49] Lori Toye:  
 But my friends overall were very supportive. I was surrounded by good people who understood what the whole process was about, and they encouraged me. That was sort of where the strength was coming from, and that was good. That was very good. But it's not an easy job being a prophet by any means.
@@ -1232,7 +1238,13 @@ Islands, watch out. But you know, there is a protected area that is partially in
 All right, east of the Rockies, you're on the air with Lori Toye. Hi.
 
 [01:30:29] Caller 3 (Mike):  
-Hello. Hi. Hello, Lori. This is Mike from Milwaukee.
+Hello, Art. This is Mike.
+
+[01:30:30] Lori Toye:  
+Hi.
+
+[01:30:31] Caller 3 (Mike):  
+Hello, Lori. This is Mike from Milwaukee.
 
 [01:30:34] Art Bell:  
 Milwaukee, yes.
@@ -1594,6 +1606,9 @@ Well, not no, not so much anymore, Lori. Too many hours of similar prophecy have
 [01:50:34] Caller 8 (Albert):  
 Hello, Art. Hello, Lori. This is Albert in Austin.
 
+[01:50:36] Lori Toye:  
+Hi.
+
 [01:50:37] Art Bell:  
 Austin, Texas. Yes, sir.
 
@@ -1796,7 +1811,13 @@ Just wanted to say, you mentioned a while ago about people sometimes say that yo
 Sure.
 
 [01:58:02] Caller 11 (Steve):  
-Well, I know about 20 years ago, I started going to church. I'm not going to get religious on here or anything like that, but talk about prophecy and things like that. And when I was about 13, 14 years old, I got to noticing things that I'd never been taught before. We moved here from Louisville, Kentucky. Yes, sir. Okay, and I'd never heard of things about prophecy, about mark of the beast, things like that. But since the past, oh, I'd say about the past four years, my family and I, my wife, two daughters, we've become real survival-minded, I guess you could say. And I found your show working a weekend job, night times, you know. But anyway, I just want to pass on to you-you've got a great show.
+Well, I know about 20 years ago, I started going to church. I'm not going to get religious on here or anything like that, but talk about prophecy and things like that. And when I was about 13, 14 years old, I got to noticing things that I'd never been taught before. We moved here from Louisville, Kentucky.
+
+[01:58:25] Art Bell:  
+Yes, sir.
+
+[01:58:26] Caller 11 (Steve):  
+Okay, and I'd never heard of things about prophecy, about mark of the beast, things like that. But since the past, oh, I'd say about the past four years, my family and I, my wife, two daughters, we've become real survival-minded, I guess you could say. And I found your show working a weekend job, night times, you know. But anyway, I just want to pass on to you-you've got a great show.
 
 [01:58:57] Art Bell:  
 All right, my friend. Thank you so very much. Yeah, it's kind of odd, and in a way, you forced me to think about it for the first time, Lori. I've heard so many prophecies that are very much like yours, knowing what's going to occur here, and yet I'm comfortable-even comfortable. I can use that word. staying where I am, knowing it's going to happen.
@@ -2231,7 +2252,13 @@ Fairbanks, Alaska.
 Fairbanks, way up there.
 
 [02:28:59] Caller 20:  
-Yep. Okay. You're going to take a cruise up here pretty quick.
+Yep.
+
+[02:29:00] Art Bell:  
+Okay.
+
+[02:29:00] Caller 20:  
+You're going to take a cruise up here pretty quick.
 
 [02:29:03] Art Bell:  
 That's a fact.
