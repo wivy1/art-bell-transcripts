@@ -2789,10 +2789,16 @@ Okay, well, thank you.
 Right, thank you. That's how you know. That's how a brain begins to germinate an idea. You're sitting there going, "There has just got to be a better way," and maybe you've got it, James. Maybe you've got it.
 
 [02:08:30] James Cox:  
-I hope so. And the thing is, it's green technology. It's this is friendly to the environment in terms of the global warming problem. Keep in mind that rocket reaction systems, jet engines, rockets are nothing more than blow torches that are heating the atmosphere up.
+I hope so. And the thing is, it's green technology. It's this is friendly to the environment in terms of the global warming problem. Keep in mind that rocket reaction systems, jet engines, rockets are nothing more than blow torches that are-
+
+[02:08:48] Art Bell:  
+Sure.
+
+[02:08:48] James Cox:  
+Heating the atmosphere up.
 
 [02:08:49] Art Bell:  
-That's right. No.
+That's right. No, that's right.
 
 [02:08:50] James Cox:  
 And I don't want to get anybody mad at me, but we need to now, over the next 10 years or so, start the path of transforming our technology over to reactionless propulsion.

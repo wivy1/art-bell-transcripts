@@ -1247,16 +1247,22 @@ I would never renounce the United States. Communists, communists,
 Communists in China, Philippines. We all know is run by China.
 
 [02:08:03] Art Bell:  
-Philippines is run by China. That's right, JC. You need some sort of geologic and political education as well. I'm -
+Philippines is run by China?
+
+[02:08:05] Caller 13 (J.C.):  
+That's right.
+
+[02:08:06] Art Bell:  
+JC. You need some sort of geologic and political education as well. I'm -
 
 [02:08:11] Caller 13 (J.C.):  
-Excuse me, sir. I'm sorry for you,
+Excuse me, sir.
 
 [02:08:12] Art Bell:  
-Buddy.
+I'm sorry for you, buddy.
 
-[02:08:13] Caller 13 (J.C.):  
-That I am stupid.
+[02:08:12] Caller 13 (J.C.):  
+Are you insinuating that I am stupid?
 
 [02:08:14] Art Bell:  
 It's clear why Edna left you, and I wouldn't use that word, but I wouldn't, I wouldn't, I wouldn't stop you from using it.
@@ -1307,7 +1313,13 @@ Yes.
 It would be about. It would. I believe, that's 1.5 cubic kilometers of water. It would create a sphere about 900 miles big.
 
 [02:10:39] Art Bell:  
-So, in other words, you think something slammed into the Earth, creating creating, for example, what are today the oceans of the world? It may have been a different geographic lineup that long ago crashed into the Earth, and a big chunk came out, became the Moon, and there was a hole there, and that eventually filled with water. As good a theory as any, east of the Rockies in Saint Paul, you're on the air, Carolyn.
+So, in other words, you think something slammed into the Earth, creating -
+
+[02:10:43] Caller 14 (Mark):  
+Yeah.
+
+[02:10:44] Art Bell:  
+Creating, for example, what are today the oceans of the world? It may have been a different geographic lineup that long ago crashed into the Earth, and a big chunk came out, became the Moon, and there was a hole there, and that eventually filled with water. As good a theory as any, east of the Rockies in Saint Paul, you're on the air, Carolyn.
 
 [02:11:08] Caller 15 (Carolyn):  
 Oh, thank you. I was... Earlier in the program, they mentioned the group meditation worldwide to heal Earth.

@@ -112,7 +112,19 @@ Good morning. This is Jonathan from Houston.
 Hi, Jonathan.
 
 [00:24:27] Caller 3 (Jonathan):  
-That big old long mold word you were trying to say, that's "Stachybotrys." Yes. That's not too good. No, no. We have that down here in Houston quite a bit. Now it's come from the East Coast all the way down to the South down here. And now that's I find it highly unusual that you guys in the West, where it's so dry and parching, would have mold problems.
+That big old long mold word you were trying to say, that's "Stachybotrys."
+
+[00:24:31] Art Bell:  
+Yes.
+
+[00:24:33] Caller 3 (Jonathan):  
+That's not too good.
+
+[00:24:34] Art Bell:  
+No, no.
+
+[00:24:35] Caller 3 (Jonathan):  
+We have that down here in Houston quite a bit. Now it's come from the East Coast all the way down to the South down here. And now that's I find it highly unusual that you guys in the West, where it's so dry and parching, would have mold problems.
 
 [00:24:50] Art Bell:  
 Right, right. I mean, here we are in little Pahrump with the county buildings closed, and now as of this afternoon, the high school closed. A real shocker. I just happened to have it as it was breaking news. I was kind of cool. I was down at my radio station, and by God, there as I spoke, it happened, and so we got it on the air as breaking news. But it is, gosh, it is. I just can't figure it. I guess the answer is it can happen anywhere where there's water. It's just.
@@ -295,10 +307,22 @@ I see. Well, yeah, there's something about some number of virgins waiting over o
 Good morning. This is James from Rutland, Mass.
 
 [00:34:00] Art Bell:  
-Hi, James. How are you?
+Hi, James.
 
-[00:34:02] Caller 6 (James):  
-Okay. All right. UFOs. Of all the shows and material I've come across and whatnot, I've never come across. How would you measure how fast, like how far they would be going in the sky? Do you know what I mean?
+[00:34:01] Caller 6 (James):  
+How are you?
+
+[00:34:02] Art Bell:  
+Okay.
+
+[00:34:03] Caller 6 (James):  
+All right. UFOs.
+
+[00:34:06] Art Bell:  
+Mm-hmm.
+
+[00:34:07] Caller 6 (James):  
+Of all the shows and material I've come across and whatnot, I've never come across. How would you measure how fast, like how far they would be going in the sky? Do you know what I mean?
 
 [00:34:21] Art Bell:  
 How fast an object would be going?
@@ -340,13 +364,37 @@ You got Southbound Bob here in California.
 Southbound, huh?
 
 [00:36:09] Caller 7 (Bob):  
-Yeah, we're going southbound tonight. Okay. I got a theory about the UFOs and why that there's so many of them.
+Yeah, we're going southbound tonight.
+
+[00:36:10] Art Bell:  
+Okay.
+
+[00:36:10] Caller 7 (Bob):  
+Hey, I got a theory about the UFOs
+
+[00:36:14] Art Bell:  
+Okay.
+
+[00:36:14] Caller 7 (Bob):  
+and why that there's so many of them.
 
 [00:36:17] Art Bell:  
 Why?
 
 [00:36:19] Caller 7 (Bob):  
-That I think that they're coming down here to watch, possibly in 16 months, like the feller Hazlewood said the other day about the Nibiru. Yeah. About the doing the shift, and that they're coming to watch it scientifically, gonna watch the cataclysm maybe of it.
+That I think that they're coming down here to watch, possibly in 16 months, like the feller Hazlewood said the other day about the
+
+[00:36:32] Art Bell:  
+Nibiru?
+
+[00:36:33] Caller 7 (Bob):  
+Yeah.
+
+[00:36:34] Art Bell:  
+The tenth planet?
+
+[00:36:34] Caller 7 (Bob):  
+About the doing the shift, and that they're coming to watch it scientifically, gonna watch the cataclysm maybe of it.
 
 [00:36:44] Art Bell:  
 Yeah, there was a movie, sir, that I cannot recall the name of it. It doesn't really matter, but it involved time travelers who would travel, as you would, with you know a group of travelers, and they would go back to various times in history when various cataclysms had occurred, and they were time tourists. They would check into a hotel about a week before a comet or something was going to smash into a particular area, and then they would watch the event and scurry away in time, you know, just sort of as tourist observers of a cataclysm. And you have to imagine that if time travel is possible, or if visitors from elsewhere are here, that they would very likely be aware of any cataclysm that might occur here prior to our being aware of it with their technology. West of the Rockies, you're on the air. Hello.
@@ -1092,7 +1140,13 @@ Okay, and that's what a close encounter does. We're seeing now in the thousands 
 Well, there's a pretty good basic question of the thousands of reports of all this that MUFON has processed, if you were to guess what percentage of the people regarded what happened to them as a warm and fuzzy situation that made them feel wonderful and great, as opposed to those who weren't so happy with what happened to them,
 
 [01:36:24] George Zeiler:  
-You know, I really can't answer that question. Okay, I because I don't know.
+You know, I really can't answer that question.
+
+[01:36:27] Art Bell:  
+Okay.
+
+[01:36:27] George Zeiler:  
+I, because I don't know.
 
 [01:36:30] Art Bell:  
 Well, there are a number of people who have written books that suggest this phenomena is real, but it's not warm and fuzzy little creatures at all, and that we all need to be very wary of what we're dealing with here. It may not be something with our best interests in mind, and as you pointed out, with what's been done to cows and some people, and you know this whole thing, it just doesn't necessarily seem friendly. It doesn't seem overtly hostile, because after all, and I agree with the people who say with that technology they could vaporize us. Well, right, probably they could. So they haven't done that yet. So not overtly hostile, but not real friendly either.
@@ -1502,7 +1556,19 @@ Well, we'll certainly try, sir.
 Okay.
 
 [01:58:16] Art Bell:  
-Go ahead. Hello. Yes, proceed. Go ahead. Hello, sir. You're on the air, so go ahead.
+Go ahead.
+
+[01:58:17] Caller 12 (Tim):  
+Hello?
+
+[01:58:18] Art Bell:  
+Yes, proceed. Go ahead.
+
+[01:58:19] Caller 12 (Tim):  
+Hello?
+
+[01:58:20] Art Bell:  
+Sir, you're on the air, so go ahead.
 
 [01:58:22] Caller 12 (Tim):  
 Okay. I'd like to speak with George a minute. I've had
@@ -1510,8 +1576,8 @@ Okay. I'd like to speak with George a minute. I've had
 [01:58:26] Art Bell:  
 George is right here listening to you now, sir.
 
-[01:58:28] Caller 12 (Tim):  
-Right. My first dealings with the ETs is about 58 years ago. So I've had a leg up on some of this stuff probably about the time you fellers were born. And my first sighting was in '47. But I've made quite a study of the cattle mutilations, and I've been in contact with one of the old military fellers that's been deeply involved with all of, even picking up some crashes that's been on your program. I don't know that I should mention his name or not.
+[01:58:27] Caller 12 (Tim):  
+Okay. Right. My first dealings with the ETs is about 58 years ago. So I've had a leg up on some of this stuff probably about the time you fellers were born. And my first sighting was in '47. But I've made quite a study of the cattle mutilations, and I've been in contact with one of the old military fellers that's been deeply involved with all of, even picking up some crashes that's been on your program. I don't know that I should mention his name or not.
 
 [01:59:03] Art Bell:  
 I don't mind.
@@ -1789,10 +1855,22 @@ Certainly.
 Are you aware of the reports of the Russian ICBM sites that were had actually begun to activate with ICB or with ICBM sites that were activated by discs hovering above them? Had you heard that?
 
 [02:18:30] George Zeiler:  
-No, but I heard that there were responses to UFO sightings that had caused ICBM troubles. No, the Russians to think that it was us indeed launching.
+No, but I heard that there were responses to UFO sightings that had caused
 
-[02:18:46] Art Bell:  
-Yes, indeed. All right, hold on. An investigator and deputy international director for MUFON, George A. Zeiler, is my guest, and we'll get right back to him.
+[02:18:40] Art Bell:  
+ICBM troubles?
+
+[02:18:41] George Zeiler:  
+No, the Russians to think that it was us
+
+[02:18:44] Art Bell:  
+Indeed.
+
+[02:18:44] George Zeiler:  
+launching.
+
+[02:18:45] Art Bell:  
+Indeed, launching. Yes, indeed. All right, hold on. An investigator and deputy international director for MUFON, George A. Zeiler, is my guest, and we'll get right back to him.
 
 [02:20:59] Art Bell:  
 All right, back now to George Zeiler. George, I've got a request from Misty in Montague, California. Please, she says, ask George to tell more about the Vandenberg missile thing. I hadn't heard anything about this. So, what do you know? Say it again.
@@ -1885,7 +1963,13 @@ That works.
 Apparently, you don't understand it. So, swamp gas. That's a great explanation.
 
 [02:24:30] Art Bell:  
-And stars exploding, right? Supernovas. Supernovas. Sure. West of the Rockies, you're on the air with George Zeiler. Hello.
+And stars exploding, right? Supernovas.
+
+[02:24:34] George Zeiler:  
+Supernovas, sure.
+
+[02:24:36] Art Bell:  
+West of the Rockies, you're on the air with George Zeiler. Hello.
 
 [02:24:40] Caller 15 (Dave):  
 Hello. This is Dave from Oregon.

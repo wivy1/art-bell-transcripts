@@ -4082,7 +4082,7 @@ Aloha, Art. Calling from Honolulu, KHVH.
 You just made it in.
 
 [02:44:26] Caller 34:  
-Yeah. We missed the last Dreamland, but we heard Dana Hoagland, and so I kind of mixed up for it.
+Yeah. We missed the last Dreamland, but we heard Dana Hoagland, and so it kind of makes up for it.
 
 [02:44:31] Art Bell:  
 Yeah.

@@ -257,16 +257,28 @@ Yeah, kind of an unhappy one. They've broken down all the barriers going in one 
 There you go.
 
 [00:25:50] Art Bell:  
-Let me read you this, and I-it's from a good, reliable source, and you might want to look into it. A Scottish auxiliary coastguard officer said Tuesday that he believes he has found the secret lair of the legendary Loch Ness monster. George Edwards, 45, spotted the 35-foot-wide cave in the bottom of the Scottish Loch on a sonar scan as he cruised over the water, Edwards believes the mysterious cave could be a major breakthrough in the search for this monster, which many people believe lies in the 23-mile-long Loch. He believes the cave could be the entrance to a tunnel that connects Loch Ness to another Loch, and they've got a whole story up on the internet. But this comes from a friend that I trust. So in other words, they may have found the home of Nessie.
+Let me read you this, and I-it's from a good, reliable source, and you might want to look into it. A Scottish auxiliary coastguard officer said Tuesday that he believes he has found the secret lair of the legendary Loch Ness monster. George Edwards, 45, spotted the 35-foot-wide cave in the bottom of the Scottish Loch on a sonar scan as he cruised over the water, Edwards believes the mysterious cave could be a major breakthrough in the search for this monster, which many people believe lies in the 23-mile-long Loch. He believes the cave could be the entrance to a tunnel that connects Loch Ness to another Loch, and they've got a whole story up on the internet. But this comes from a friend that I trust. So in other words, they may have found the home of-
 
 [00:26:41] Jim Forbes:  
-Yeah, Nessie in the lake.
+Nessie.
+
+[00:26:41] Art Bell:  
+Yeah.
+
+[00:26:43] Jim Forbes:  
+Nessie in the lake.
 
 [00:26:44] Art Bell:  
 Yeah. Would they send you if you know if this turned out to be something, you know, at least possible? Would your network? Would you production companies send you all the way over to Scotland?
 
 [00:27:00] Jim Forbes:  
-Without a doubt. Without a doubt, especially Forbes being from Aberdeen.
+Without a doubt.
+
+[00:27:01] Art Bell:  
+They would?
+
+[00:27:01] Jim Forbes:  
+Without a doubt, especially Forbes being from Aberdeen.
 
 [00:27:07] Art Bell:  
 Here's another thing. Do you know that the weird quotient, and there's somebody I forget who it is who keeps track of weirdness, has been going up, and it's going up each year toward the millennium. In other words, things are in fact getting weirder, stranger. There is more material for people like Jim Forbes than ever before.
@@ -1053,10 +1065,10 @@ I have seen those photographs, and the appearance. I would agree with you, and i
 Is anybody going to dig this thing up? Do you know?
 
 [01:16:53] Jim Forbes:  
-I don't know.
+I don't know. I don't know.
 
-[01:16:54] Art Bell:  
-I don't know. All right, west of the Rockies, you're on the air with Jim Forbes from Strange Universe. Hello.
+[01:16:56] Art Bell:  
+All right, west of the Rockies, you're on the air with Jim Forbes from Strange Universe. Hello.
 
 [01:17:02] Caller 7 (Tim):  
 Good morning, Art. Tim in Denver.
@@ -1452,7 +1464,13 @@ No.
 No matter how hot it might be. I mean, let's take the ultimate example. I've got videotape of a saucer landing. Now we're testing your theory.
 
 [01:38:22] Jim Forbes:  
-That's the difference. Paying for a story and paying for videotape that is previously shot are two different things. You acquire videotape. Is it any different than paying a photographer to go take that picture?
+That's the difference. Paying for a story and paying for videotape that is previously shot are two different things.
+
+[01:38:29] Art Bell:  
+Ah.
+
+[01:38:29] Jim Forbes:  
+You acquire videotape. Is it any different than paying a photographer to go take that picture?
 
 [01:38:37] Art Bell:  
 Okay, so you might then pay for a special piece of videotape.

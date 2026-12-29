@@ -533,7 +533,13 @@ But I mean, we're talking not about Art in the sandbox. We're talking about accr
 All right. Well, let's talk about the three very important ones that said it didn't work, and this recently played a role in the Supreme Court.
 
 [01:02:34] Art Bell:  
-I tell you what. I'll tell you what, Doctor. So three that said it didn't work. We'll do that when we get back. Okay. Great. We're at the half-hour point here. Richard C. Hoagland, Doctor Eugene Mallove are my guests. We're talking about cold fusion and lots more stuff. I'm Art Bell. This is Coast to Coast AM.
+I tell you what. I'll tell you what, Doctor. So three that said it didn't work. We'll do that when we get back from the break.
+
+[01:02:38] Eugene Mallove:  
+Okay, good.
+
+[01:02:38] Art Bell:  
+We're, we're at the half-hour point here. Richard C. Hoagland, Doctor Eugene Mallove are my guests. We're talking about cold fusion and lots more stuff. I'm Art Bell. This is Coast to Coast AM.
 
 [01:03:41] Ross Mitchell (recording):  
 Reach Art Bell in the Kingdom of Nye. From west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
@@ -671,22 +677,31 @@ Yes.
 This is printed right on the cover by the Italian Physical Society. Now, just because it's the Italian Physical Society doesn't mean it's right or wrong. Okay. I didn't read it. All right. Now, in here, the very first article is by Dr. Michael McKubre of SRI International. Remember, he was funded, and he and others-he was a primary funding-funded cold fusion group by the Electric Power Research Institute. That's the arm of the all the electric utilities which are now frying. Okay. They funded him, and in 1994, they held-they made a final report of the final report of the original experiments and said, "Look, we have proved Pons and Fleischmann. Period. End of story." Now we have further results, even better that show through better processes that have been developed, thanks to Dr. Les Case in New Hampshire, who has a catalytic cold fusion process that does it in high temperature gas, and it's much simpler than the original electrochemical method. Right here on page 7 is a beautiful curve. It shows over numerous experiments the absolute correlation of the production of helium, the transmutation of heavy hydrogen from the water to helium. A straight line showing that very high correlations between the production of helium and the excess heat that they've got in those experiments, and it's irrefutable. Okay, fine. All right, now that's the proof of it. Now let's say what. Let's talk about what that means. That one graph, and then I want to switch to another one, which is even more remarkable. What this means is that in every gallon of water, whether it's from the brook, the lake, your snowbank, or your ocean, right? In every gallon of water, there's the equivalent of 300 gallons of gasoline. Period. That's the God's honest truth, and you can get it with no deadly radiation, as you would have if you ever succeeded in hot fusion.
 
 [01:18:36] Art Bell:  
-Where's the machine, Doctor? Not there. Why not? 12 years. Why not? Because of spirit.
+Where's the machine, Doctor?
 
-[01:18:43] Eugene Mallove:  
-Because of-
+[01:18:37] Eugene Mallove:  
+Not there.
 
-[01:18:43] Art Bell:  
-Wait. Wait a minute. I'm sorry. What was that?
+[01:18:39] Art Bell:  
+Why not? 12 years. Why not?
+
+[01:18:41] Richard C. Hoagland:  
+Conspiracy.
+
+[01:18:44] Art Bell:  
+Because of- wait, wait a minute. I'm sorry. What was that word?
 
 [01:18:46] Eugene Mallove:  
-Enough questions. Conspiracy.
+Fair enough question. Fair question.
 
-[01:18:48] Richard C. Hoagland:  
+[01:18:46] Richard C. Hoagland:  
+Conspiracy.
+
+[01:18:48] Art Bell:  
 Conspiracy.
 
 [01:18:48] Eugene Mallove:  
-No, no, no, no. Listen. We have to.
+No, no, no, no. Listen. We have to-
 
 [01:18:51] Richard C. Hoagland:  
 This is where Gene and I part company.
@@ -722,7 +737,13 @@ A, not enough money. B, some of our friends, okay, in cold fusion, didn't do the
 Was this the company? I love the clean energy. Clean energy channel. Was this the one that said they could take nuclear waste and clean it up?
 
 [01:22:13] Eugene Mallove:  
-That was an offshoot of the process. It was an offshoot. Okay, that's been done about by four companies.
+That was an offshoot of the process.
+
+[01:22:14] Art Bell:  
+It was an offshoot of the process. Okay.
+
+[01:22:14] Eugene Mallove:  
+It's an offshoot, and that's been done about by four companies.
 
 [01:22:17] Art Bell:  
 So they didn't present that as cold fusion, but rather as a way to clean up waste, right?
@@ -1028,10 +1049,22 @@ Oh, that's cold fusion. If you're talking just cold fusion, you expand the pool.
 And you know, a very viable device was demonstrated on Good Morning America. I come back to this terrible word, the C word, because I think because it is so fragile. You know, you're pioneering a physics that's into the unknown, simultaneously with an engineering trying to capture the physics and put it in a bottle and make it work every time. That is such a fragile economic situation. It only takes someone saying "boo" to make investors run. That worked.
 
 [01:39:40] Art Bell:  
-No, but I mean that is called. You want another good news? That is called science, right? Repeatability, 100% of the time. That's science.
+No, but I mean that is called-
+
+[01:39:41] Eugene Mallove:  
+But you want to know the good news?
+
+[01:39:43] Art Bell:  
+That is called science, right? Repeatability, 100% of the time. That's science.
 
 [01:39:47] Richard C. Hoagland:  
-No, no, no, no, nothing is ever 100%. I know nothing.
+No, no, no, no, nothing is ever 100%.
+
+[01:39:49] Art Bell:  
+I know.
+
+[01:39:49] Richard C. Hoagland:  
+Nothing.
 
 [01:39:50] Eugene Mallove:  
 Meteorite.
@@ -1039,8 +1072,11 @@ Meteorite.
 [01:39:50] Richard C. Hoagland:  
 Go out to your garage and turn your key on. I'll tell you, you probably have one chance in a hundred that it won't start.
 
-[01:39:56] Eugene Mallove:  
-Right, and you cannot predict when a meteorite will come down. Therefore, there was a huge controversy as Richard and you know Art at the beginning of the nineteenth century. How could stones possibly be falling from the sky? You couldn't command it. That was a natural phenomenon that could not be commanded at will. But once it was understood what was going on, of course, they're falling from the sky.
+[01:39:56] Art Bell:  
+Right.
+
+[01:39:57] Eugene Mallove:  
+And you cannot predict when a meteorite will come down. Therefore, there was a huge controversy as Richard and you know Art at the beginning of the nineteenth century. How could stones possibly be falling from the sky? You couldn't command it. That was a natural phenomenon that could not be commanded at will. But once it was understood what was going on, of course, they're falling from the sky.
 
 [01:40:17] Art Bell:  
 Well, you could go to space if you had the ability and get rocks and throw them at Earth reliably.
@@ -1250,13 +1286,19 @@ And that is, by the way, just the beginning, the tip of the iceberg of more expe
 You know, I hope both of you gentlemen understand that over the years, I have had some pretty high-profile people come on my program and announce, "We've got it!" I tell you, we've got it.
 
 [01:54:17] Eugene Mallove:  
-But let me be clear, because we do not want to create any misimpression at all here. Okay. Okay. I am not saying at all that a free energy device will be announced in our magazine next month. I'm not in May. I'm not saying that. Okay. In other words, it's not going to run your house or anything. It's not going to spin wheels or anything. Okay. Okay.
+But let me be clear, because we do not want to create any misimpression at all here. Okay. Okay. I am not saying at all that a free energy device will be announced in our magazine next month. I'm not in May. I'm not saying that. Okay. In other words, it's not going to run your house or anything. It's not going to spin wheels or anything. Okay?
+
+[01:54:43] Art Bell:  
+Okay.
+
+[01:54:43] Eugene Mallove:  
+But-
 
 [01:54:44] Art Bell:  
-What?
+But?
 
 [01:54:45] Eugene Mallove:  
-But it will be so irrefutable by the processes demonstrated in the concrete experiment. It will be so irrefutable that there will be no choice but to get on the wagon and say, "Look, clearly there is a profound energy source in space." You know, it won't be any choice. Okay, for those who do the experiments now. Obviously, I am not predicting the scientific establishment caving in under any circumstances. But I am telling you, my good friends, that when you properly do some rather simple experiments, okay, when you do them, you see the genie. He's there. He's been here for a hell of a long time, and he is ready to come out.
+It will be so irrefutable by the processes demonstrated in the concrete experiment. It will be so irrefutable that there will be no choice but to get on the wagon and say, "Look, clearly there is a profound energy source in space." You know, it won't be any choice. Okay, for those who do the experiments now. Obviously, I am not predicting the scientific establishment caving in under any circumstances. But I am telling you, my good friends, that when you properly do some rather simple experiments, okay, when you do them, you see the genie. He's there. He's been here for a hell of a long time, and he is ready to come out.
 
 [01:55:35] Richard C. Hoagland:  
 Art, do you remember on your show, however many times I have said that about 100 years ago, in the heyday of Maxwell and those other giants of classical physics of the nineteenth century, we somehow took a wrong turn?

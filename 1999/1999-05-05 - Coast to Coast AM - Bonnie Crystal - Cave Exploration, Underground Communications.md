@@ -1237,12 +1237,12 @@ I believe it is.
 Science doesn't know a lot about that.
 
 [01:31:00] Bonnie Crystal:  
-I don't study bugs.
+I'm not- I don't study bugs. But-
 
-[01:31:01] Art Bell:  
-Yeah, but you see a lot of bugs.
+[01:31:03] Art Bell:  
+Yeah, but you see a lot of them.
 
-[01:31:01] Bonnie Crystal:  
+[01:31:03] Bonnie Crystal:  
 But I know that it's like a chemical light process, and it produces a light very similar to fireflies.
 
 [01:31:14] Art Bell:  
@@ -2350,7 +2350,13 @@ Have a question for Bonnie.
 Sure.
 
 [02:37:37] Caller 9 (Dave):  
-Bonnie, good morning. Are you familiar with Admiral Byrd and his theory of the hollow earth? And when he traveled there, he came across life forms and things that, well, aliens, to be exact. You have an opinion about that, or do cavers talk about that?
+Bonnie, good morning.
+
+[02:37:39] Bonnie Crystal:  
+Morning.
+
+[02:37:39] Caller 9 (Dave):  
+Are you familiar with Admiral Byrd and his theory of the hollow earth? And when he traveled there, he came across life forms and things that, well, aliens, to be exact. You have an opinion about that, or do cavers talk about that?
 
 [02:37:57] Art Bell:  
 Well, yeah. Actually, let's modify the question a little bit. I doubt you've met aliens other than big lizards, right?
@@ -2556,8 +2562,14 @@ You've got it.
 [02:46:48] Bonnie Crystal:  
 You know-
 
-[02:46:48] Art Bell:  
-I've heard- I'm sorry. Somebody asked earlier, Bonnie, if I might. I want to get this in. We have military no-fly zones. Remember this? Do we have military no-caving zones?
+[02:46:49] Art Bell:  
+Somebody asked-
+
+[02:46:49] Bonnie Crystal:  
+I've heard there-
+
+[02:46:50] Art Bell:  
+I'm sorry. Somebody asked earlier, Bonnie, if I might. I want to get this in. We have military no-fly zones. Remember this? Do we have military no-caving zones?
 
 [02:47:00] Bonnie Crystal:  
 Yes, there are some military no-caving zones. As a matter of fact-

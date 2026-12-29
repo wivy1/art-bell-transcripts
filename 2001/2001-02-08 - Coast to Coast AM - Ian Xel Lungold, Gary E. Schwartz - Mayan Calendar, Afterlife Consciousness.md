@@ -2366,7 +2366,19 @@ The answer is absolutely yes. It is a serious problem, and there are other serio
 That's true.
 
 [02:48:49] Gary E. Schwartz:  
-Because if I died, you know, big deal. Right. I'd continue. Or, I feel much more comfortable about stealing and doing other kinds of things because I can make up for it later.
+Because if I died, you know, big deal. I'd be able to continue.
+
+[02:48:52] Art Bell:  
+Right.
+
+[02:48:52] Gary E. Schwartz:  
+Or-
+
+[02:48:52] Art Bell:  
+Correct.
+
+[02:48:53] Gary E. Schwartz:  
+I feel much more comfortable about stealing and doing other kinds of things because I can make up for it later.
 
 [02:49:00] Art Bell:  
 Well, now that one would depend on the nature of the afterlife. In other words, if there was a negative learned as well as a positive, it might straighten people out too.

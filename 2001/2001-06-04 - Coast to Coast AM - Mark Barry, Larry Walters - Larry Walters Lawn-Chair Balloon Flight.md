@@ -164,10 +164,10 @@ Well, I think it was a BB or a pellet gun. Because his intentions was to shoot t
 Good powers of observation on the part of a pilot who must have been passing the lawn chair, right? Fairly quickly.
 
 [00:09:12] Mark Barry:  
-Exactly. So you can imagine if they wanted to report that or not.
+Exactly. So you can imagine if they wanted to report that or not. So he-
 
 [00:09:15] Art Bell:  
-Well, he-
+Well, did-
 
 [00:09:16] Mark Barry:  
 He caused quite a bit of trouble with the FAA at that time. They went crazy.

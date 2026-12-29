@@ -548,7 +548,19 @@ Yes. In fact, the last words that the Mossad agent, who I came to really respect
 Huh. And so you didn't like make a decision to stay in the car. I mean, someone says you're a dead man, and somebody from the Mossad says you're a dead man, and most people would stay in the car and say, "Well, okay, I get your point."
 
 [00:59:48] Craig Winn:  
-Well, unless you really thought that you were called to do it. I felt that I was being called to do it, and so I recognized that if Yahweh, who's the name of the God of the Bible, if he genuinely wanted me to do this, he was not going to allow me to get killed before I had a chance to report back to the American people what I had learned. And if I was wrong, then so be it. I was willing to take that risk. Somebody doesn't take that kind of a risk. How are we ever going to know?
+Well, unless you really thought that you were called to do it. I felt that I was being called to do it, and so I recognized that if Yahweh, who's the name of the God of the Bible, if he genuinely wanted me to do this, he was not going to allow me to get killed before I had a chance to report back to the American people what I had learned. And if I was wrong, then so be it.
+
+[01:00:10] Art Bell:  
+All right, so you're -
+
+[01:00:10] Craig Winn:  
+I was willing to take that risk.
+
+[01:00:11] Art Bell:  
+You're out of the -
+
+[01:00:11] Craig Winn:  
+And if somebody doesn't take that kind of a risk, how are we ever going to know?
 
 [01:00:15] Art Bell:  
 Well, that's right. So you're out of the vehicle. Now what?

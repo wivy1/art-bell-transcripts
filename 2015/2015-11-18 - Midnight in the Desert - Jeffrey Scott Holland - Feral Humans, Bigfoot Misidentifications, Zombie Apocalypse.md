@@ -536,7 +536,13 @@ It's from ZZ Top to zombies. Okay. So my guest is Jeffrey Scott Holland. I'm rem
 It's been said,
 
 [00:47:21] Art Bell:  
-Jeffrey Scott Holland snapped in some unusual. Yeah, that's right. Sorry, but you took me into the world of zombies, and now I don't know what to do. Let me just, because we're there, sort of ask you: Is it your opinion that that mankind one day could face what we see in these horrible movies, and by that I mean a general snapping, if you will, of the great part or a great part of the population, which would then be out there, virtual zombies, and you know, I mean, take care of your own face, right?
+Jeffrey Scott Holland snapped in some unusual-
+
+[00:47:23] Jeffrey Scott Holland:  
+It looks good on a mug shot card, doesn't it?
+
+[00:47:26] Art Bell:  
+Yeah, that's right. Sorry, but you took me into the world of zombies, and now I don't know what to do. Let me just, because we're there, sort of ask you: Is it your opinion that that mankind one day could face what we see in these horrible movies, and by that I mean a general snapping, if you will, of the great part or a great part of the population, which would then be out there, virtual zombies, and you know, I mean, take care of your own face, right?
 
 [00:48:07] Jeffrey Scott Holland:  
 Yes, indeed. And in fact,
@@ -1081,7 +1087,7 @@ Okay.
 Oh, they did. They did a thing on zombies, didn't they?
 
 [01:22:16] Caller 6 (Al):  
-Did yeah, and
+They did, yeah, and-
 
 [01:22:17] Art Bell:  
 I never saw it. Tell me about it.
@@ -1243,10 +1249,7 @@ It'll do until the Walking Dead gets here.
 Well, Jazz, I don't know what to say. Be glad you're in Australia because if it's like everything else, it'll begin here.
 
 [01:31:01] Caller 8 (Jazmunda):  
-Yeah, probably.
-
-[01:31:02] Art Bell:  
-All Hollywood disasters begin in the U.S.
+Yeah, probably. All Hollywood disasters begin in the U.S.
 
 [01:31:05] Art Bell:  
 Yeah, and a lot of them, by the way, in Las Vegas. Usually, Vegas is the first to fall.
@@ -1321,10 +1324,16 @@ You witnessed this with your eyes and ears.
 Yeah, and I literally almost jumped out of my shoes. It scared the living
 
 [01:33:40] Art Bell:  
-Yeah stuff out of you.
+Yeah, stuff out of you. Mm-hmm.
 
 [01:33:43] Caller 9:  
-Yeah. What happened was there was still air in them.
+Yeah.
+
+[01:33:44] Art Bell:  
+Um, okay.
+
+[01:33:45] Caller 9:  
+What happened was there was still air in them.
 
 [01:33:48] Art Bell:  
 Yeah.
@@ -1516,7 +1525,7 @@ No, I'm not. Art, look it up. You got your little iPhone thingamajigger there.
 Yeah.
 
 [01:40:47] Caller 11:  
-Zombie ammunition, Hornady Manufacturing.
+Look up zombie ammunition, Hornady Manufacturing.
 
 [01:40:50] Art Bell:  
 Seriously?
@@ -2071,7 +2080,7 @@ Yes, Art. I just wanted to make a comment about one of your previous callers, an
 Yes.
 
 [02:00:03] Caller 17 (William):  
-Well, first off, that's the exact same ammo Hornet's been selling for years. They just changed the little polymer tip in it, red to green.
+Well, first off, that's the exact same ammo Hornady's been selling for years. They just changed the little polymer tip in it, red to green.
 
 [02:00:11] Art Bell:  
 Well, let me assume the spirit of one of my earlier callers who said that. Well, why, Art, Do you think we're having all these zombie apocalypse TV shows and movies? They're getting us ready. Now I find there is zombie ammunition. Well, how about same reason?

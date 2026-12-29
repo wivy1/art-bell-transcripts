@@ -104,10 +104,10 @@ You expected an answer from that?
 [00:09:48] Steven Schiff:  
 An answer from the Department of Defense. Second of all, there's normally a certain protocol of offer to help when there's a congressional inquiry, and this one basically said, "You know, why is this on my desk? We sent it over the National Archives." And one column, columnist described me as offended by that. I wasn't offended; I was surprised. So I wrote again to the Secretary of Defense, and I said, "Is this the answer you really intend to stand from? You know, from the inquiry I made?"
 
-And I got back another letter from a special assistant to Secretary Aspin that you might say was written in more diplomatic language, but essentially said the same thing: "Go check with the National Archives." So okay, I can get a hint. So I contacted the National Archives. National Archives responded that they don't have any information about Roswell,
+And I got back another letter from a special assistant to Secretary Aspin that you might say was written in more diplomatic language, but essentially said the same thing: "Go check with the National Archives." So okay, I can get a hint. So I contacted the National Archives. National Archives responded that they don't have any information about Roswell.
 
 [00:10:37] Art Bell:  
-And
+Hmm.
 
 [00:10:37] Steven Schiff:  
 And they ended it. There was rather - I can find it in context - humorous, a statement in the letter that said to me from the National Archives, "You know, Congressman, we've received a lot of requests lately at the National Archives about the Roswell incident." I'm thinking, well, if the Defense Department is sending everybody to you, I'm not entirely surprised.
@@ -371,10 +371,16 @@ What authority would it normally take to destroy, to order a destruction?
 Actually, if these are permanent records, there is no such authority.
 
 [00:27:07] Art Bell:  
-There is no.
+There is no such-
 
 [00:27:08] Steven Schiff:  
-Doesn't exist. There can always be special circumstances, I guess. But the military has a system for disposing of records in any event, and the system is, as a form is filled out when records are destroyed, that at least records what they were and who destroyed them. And again, authority means under what military regulation, because the military paperwork is identified under military regulations, and someone's supposed to put down ‘According to this Air Force regulation, this is why they're destroyed.’ That paperwork doesn't exist in this particular case. The military's response is it doesn't exist for the records of 1950 either. Implication: Whatever happened, happened, and it shouldn't have. But it's not a conspiracy. But I think that those records had the most likely chance of having good information in internal communication in the military about what happened at Roswell.
+Doesn't exist.
+
+[00:27:09] Art Bell:  
+Mm-hmm.
+
+[00:27:09] Steven Schiff:  
+There can always be special circumstances, I guess. But the military has a system for disposing of records in any event, and the system is, as a form is filled out when records are destroyed, that at least records what they were and who destroyed them. And again, authority means under what military regulation, because the military paperwork is identified under military regulations, and someone's supposed to put down ‘According to this Air Force regulation, this is why they're destroyed.’ That paperwork doesn't exist in this particular case. The military's response is it doesn't exist for the records of 1950 either. Implication: Whatever happened, happened, and it shouldn't have. But it's not a conspiracy. But I think that those records had the most likely chance of having good information in internal communication in the military about what happened at Roswell.
 
 [00:28:02] Art Bell:  
 I too-
@@ -1049,9 +1055,18 @@ Well, let me tell you, I think I hope that people have had the opportunity to wa
 All right.
 
 [01:20:50] Steven Schiff:  
-One is the constant bringing up of the National Rifle Association. The National Rifle Association, apparently, one individual who was investigating this matter in some relation with the National Rifle Association misrepresented herself to potential witnesses as being associated with the Congress. If that occurred, I can't defend it.
+One is the constant bringing up of the National Rifle Association. The National Rifle Association, apparently, one individual who was investigating this matter in some relation with the National Rifle Association misrepresented herself to potential witnesses as being associated with the Congress.
+
+[01:21:13] Art Bell:  
+Mm-hmm.
+
+[01:21:14] Steven Schiff:  
+If that occurred, I can't defend it.
 
 [01:21:16] Art Bell:  
+There-
+
+[01:21:16] Steven Schiff:  
 Not defensible.
 
 [01:21:17] Art Bell:  
@@ -1328,7 +1343,7 @@ But you're getting too streamlined, too political, like Rush Limbaugh.
 No, I'm not.
 
 [01:55:44] Caller 7:  
-All you,
+All you talk about-
 
 [01:55:45] Art Bell:  
 I will, I will, I will discuss anything on any given night, sir. Do you wait a minute? What about you? Wait a minute. Wait a minute.
@@ -1346,7 +1361,7 @@ No, I do not.
 No, you do not.
 
 [01:55:58] Caller 7:  
-I hear you. I hear you talking only about political people, about political situations.
+But I hear you. I hear you talking only about political people, about political situations.
 
 [01:56:05] Art Bell:  
 Then you're not listening.
@@ -2281,10 +2296,7 @@ Hi, Art. I'm calling from America's finest city, San Diego, California.
 Yes, sir.
 
 [02:39:04] Caller 22:  
-Had a couple things. First, on this Doc Democrat in the Waco hearing, all I got to say is the Doc is the best thing the Republicans have going for him.
-
-[02:39:14] Caller 22:  
-And as far as Janet Reno,
+Had a couple things. First, on this Doc Democrat in the Waco hearing, all I got to say is the Doc is the best thing the Republicans have going for them. And as far as Janet Reno,
 
 [02:39:16] Art Bell:  
 Yes,
@@ -2840,7 +2852,13 @@ Yes.
 Oh hi, Greg from Sacramento, K-S-
 
 [03:15:56] Art Bell:  
-T, 650. Yes, sir.
+T.
+
+[03:15:56] Caller 30 (Greg):  
+T, 650?
+
+[03:15:57] Art Bell:  
+Yes, sir.
 
 [03:15:59] Caller 30 (Greg):  
 First of all, Susan Smith, you know, she got 30 years, obviously, and she's under what a 30-day suicide watch right now. And so, evidently, going to Sacramento Bee today, she'll be able to thirty days, she'll be able to get a cafeteria job or something. And I just can't imagine what the African American women are going to do to her. Number one, in any prison, male or female, crime against children,

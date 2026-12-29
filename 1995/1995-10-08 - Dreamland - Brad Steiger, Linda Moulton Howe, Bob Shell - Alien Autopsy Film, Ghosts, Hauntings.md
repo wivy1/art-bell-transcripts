@@ -82,10 +82,16 @@ Okay. Well, I won't interrupt any further.
 But I don't think he was ever officially involved in it. But anyway, I called him up when I first got into this, and I said, Jim, let me tell you this story. I told him about the film, and I said, well, maybe it is. And he said, well, I figured it was a matter of time. And I said, Jim, am I getting myself in any personal danger by getting involved in this? He said, let me get back to - let me get back to you on that. So he called me back three days later after talking to some of his friends. He said, Bob, I don't think you have anything to worry about because if they had wanted this hushed up, Santilli and the cameraman both would have been dead a week ago.
 
 [00:05:55] Linda Moulton Howe (recording):  
-He said that. Yeah.
+He said that?
 
 [00:05:56] Bob Shell (recording):  
-Okay. And so, based on that assurance from him, I went ahead and got involved in it. And I have had no sign that anybody is monitoring me, following me. Nobody's threatened me. I see no intelligence involvement at all, which really surprises the hell out of me.
+Yeah.
+
+[00:05:58] Linda Moulton Howe (recording):  
+Okay.
+
+[00:05:59] Bob Shell (recording):  
+And so, based on that assurance from him, I went ahead and got involved in it. And I have had no sign that anybody is monitoring me, following me. Nobody's threatened me. I see no intelligence involvement at all, which really surprises the hell out of me.
 
 [00:06:17] Linda Moulton Howe (recording):  
 Anything else? Any other information that's come to you from sources verifying it in some way?
@@ -207,10 +213,10 @@ And by the way, the wreckage photographs-I repeat, the wreckage photographs-to i
 Let me just tell you very quickly that my book, The Art of Talk, is hopefully you've got a pen and pencil there now. My book, The Art of Talk, is available to be ordered right now. We'll be shipping this week. Shipping this week if you order now. In addition, I poured my heart and soul into that book, and I think you're going to love it. It is of the highest quality. It's a hardcover book, and you can order it right now, throughout the night, if you can get through. The number is 1-800-864-7991. Take it down, 1-800-864-7991. Now, when we come back, it's off to the strange world of Brad Steiger. This is something I've been waiting for some time to do. A large honor indeed to interview Brad Steiger. It is next.
 
 [00:18:00] Art Bell:  
-And the world famous Brad Steiger. Brad, welcome to the program.
+And the world famous Brad Steiger. Brad, welcome to the program first.
 
 [00:18:09] Brad Steiger:  
-First, thank you, Art. Pleasure to be with you.
+Thank you, Art. Pleasure to be with you.
 
 [00:18:10] Art Bell:  
 Brad, have you really written over 100 books?
@@ -887,10 +893,10 @@ Yes.
 When we came back to pick it up, the man was mad as blazes at us, and he said, "Don't get me involved in this type of thing." And we said, "Well, what do you mean?" Yeah, we kind of explained to him what it was. He says, "Yeah, yeah, right, Bigfoot." And well, what's the trouble? He says, "Well, you're trying to get me involved in some divorce proceedings, aren't you?" We said, "What do you mean?" We said, "Well, this is - I mean, he says it's-it appears to be human or and human-like. I mean, and obviously you got this in somebody's bed, and now you're trying to bring me. So, I mean, he wouldn't even talk to us. But we were intrigued. In other words, it misled this top forensic scientist who does this for police departments all the time at one of the major universities.
 
 [01:05:47] Art Bell:  
-Well, no, wait - I still - I'm a little unclear. He was saying it was human-like, or first,
+Well, no, wait - I still - I'm a little unclear. He was saying it was human-like, or it was-
 
 [01:05:52] Brad Steiger:  
-First he said it was human hair.
+Well, first, first he said it was human hair.
 
 [01:05:54] Art Bell:  
 Yeah,
@@ -1477,7 +1483,25 @@ Well, it's scaring me. I call it.
 [01:35:34] Brad Steiger:  
 This was done. The Nazis tried to steal this information in World War II. These two scientists in Chicago had staff of thousands put all this together, and I put it. They bring me. They brought me. Their heirs brought me this material. I spent two years putting it together, called the Roadmap of Time, which I thought was a tricky little title too.
 
-But France and England loved it. But what was anyway? This is time cycles, Art, and we're in it. We're entering a period of volcanism. Yes, sir. Entering a period of volcanism and dramatic earth changes, and it's nothing that's happened because we're evil and nasty. It's just the roadmap of time. It's the calendar of time. It's just like winter comes for us here in the Midwest, not because of any particular thing we have done or haven't done. It's the season. This is the season for volcanism and storms and hurricanes. Even before we started mucking it up with global warming and so forth.
+But France and England loved it. But-
+
+[01:35:58] Art Bell:  
+What was the-
+
+[01:35:58] Brad Steiger:  
+Anyway, this is, this is time cycles, Art.
+
+[01:36:01] Art Bell:  
+Yes, sir.
+
+[01:36:01] Brad Steiger:  
+And we're in it. We're entering a period of volcanism.
+
+[01:36:04] Art Bell:  
+Yes.
+
+[01:36:04] Brad Steiger:  
+We're entering a period of volcanism and dramatic earth changes, and it's nothing that's happened because we're evil and nasty. It's just the roadmap of time. It's the calendar of time. It's just like winter comes for us here in the Midwest, not because of any particular thing we have done or haven't done. It's the season. This is the season for volcanism and storms and hurricanes. Even before we started mucking it up with global warming and so forth.
 
 [01:36:33] Art Bell:  
 Brad, is there, as we understand it, and there are the Mayan calendar, and people who feel there may be errors in the Mayan calendar, and feel that literally the end of time is not far ahead.
@@ -1662,7 +1686,7 @@ Exactly.
 All right. Very good. Somebody's been waiting a long time here. First-time caller line. You're on the air with Brad Steiger. Hi.
 
 [01:44:19] Caller 7 (Jack):  
-No problem with the call. My name is Jack. Calling from Philadelphia, Washington.
+No problem with the call. My name is Jack. Calling from Olympia, Washington.
 
 [01:44:23] Art Bell:  
 Hello, Jack.

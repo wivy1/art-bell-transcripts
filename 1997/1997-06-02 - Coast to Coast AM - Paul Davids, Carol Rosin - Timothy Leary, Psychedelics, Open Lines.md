@@ -133,10 +133,16 @@ That is not the way the law reads, though it doesn't say beyond all doubt. It sa
 But how are you going to feel if someday down the way we find out that Timothy McVeigh actually is not the not guilty of this?
 
 [00:27:45] Art Bell:  
-I would feel terrible. Terrible
+I would feel terrible.
 
 [00:27:46] Caller 2 (Stu):  
-Result of new technology or whatever.
+As a result of
+
+[00:27:47] Art Bell:  
+I would- I would feel-
+
+[00:27:48] Caller 2 (Stu):  
+New technology or whatever.
 
 [00:27:49] Art Bell:  
 I would feel terrible, and that is why I asked you to name one person that you know of that's been executed, who it was later found out didn't do the crime.

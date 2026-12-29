@@ -1949,10 +1949,13 @@ They're all detonated or take place at zero ground level.
 Well, when they initially report earthquakes, zero ground level. I mean, are you sure? Most most most, sir, most earthquakes are initially set at 33 kilometers deep, and they're just automatic 33 kilometers, and then later they do the work and find out how deep it really was. And you're telling me these were all at ground level?
 
 [01:39:35] Caller 24 (David):  
-It said the depth was zero.
+It said the depth was zero. And I'll send that to you. And that's the reason
 
-[01:39:38] Caller 24 (David):  
-And I'll send that to you. And that's the reason I sent it for you to begin with is because it was very interesting. And my note to you was: It looks like they're testing something up there.
+[01:39:41] Art Bell:  
+All right.
+
+[01:39:41] Caller 24 (David):  
+I sent it for you to begin with is because it was very interesting. And my note to you was: It looks like they're testing something up there.
 
 [01:39:47] Art Bell:  
 Send it to me, sir.

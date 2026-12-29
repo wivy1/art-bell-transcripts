@@ -827,10 +827,10 @@ You've never felt drawn to the hole personally, have you? I mean, in terms of, y
 You mean in terms of some sort of spiritual involvement or
 
 [00:26:38] Art Bell:  
-No suicide. No,
+No, suicide, Mel, suicide.
 
 [00:26:39] Mel Waters:  
-Oh no, no. The. I mean, I keep the lid on it there because it's an attractive nuisance. You don't want local kids there climbing on the wall and falling in.
+Oh no. Oh, oh no, no. I mean, I keep the lid on it there because it's an attractive nuisance. You don't want local kids there climbing on the wall and falling in.
 
 [00:26:52] Art Bell:  
 There's actually no way of knowing whether people have gone in, because they'd be gone.
@@ -1322,7 +1322,13 @@ If the a hundred, well, the monofilament and the lead would certainly survive 10
 Not a cat.
 
 [00:38:13] Art Bell:  
-No, not a cat. No cats. But a person, maybe like a media person, one of these anchors from maybe one of the Seattle KOMO stations or something. You know, lower them down.
+No, not a cat.
+
+[00:38:14] Mel Waters:  
+No cats.
+
+[00:38:14] Art Bell:  
+No cats. But a person, maybe like a media person, one of these anchors from maybe one of the Seattle KOMO stations or something. You know, lower them down.
 
 [00:38:29] Mel Waters:  
 Oh boy. Again, I'm in I'm intrigued. Again, I've been running line down there for quite a while, and I don't think I've hit bottom. That the weight seems to be hanging plumb over there, and like I say, we've been throwing things down there for a long, long, long, long time, and you know this hole has not filled up. It keep. I don't know. Maybe it's getting incinerated down there. I don't know.
@@ -1337,7 +1343,7 @@ That this is my hole, and this is the truth about it.
 God, it's an amazing story, Mel. Who else besides your wife, the people you've tried to talk to at the university, and yourself? I guess your neighbors know about the hole.
 
 [00:39:25] Mel Waters:  
-Oh yeah, there's probably good. Oh well, you know, in terms, you know, not families, but individuals, probably good 20 people that use the hole regularly
+Yeah. Oh yeah, there's probably good. Oh well, you know, in terms, you know, not families, but individuals, probably good 20 people that use the hole regularly
 
 [00:39:37] Art Bell:  
 To throw junk into.
@@ -3506,13 +3512,31 @@ All right. What can you tell us about the Minuteman? I know of the Minuteman, bu
 Well, it again, this is back in 1967, because I certainly don't know anything about the current weapon system.
 
 [02:42:47] Art Bell:  
-Sure.
+Sure, sure.
 
 [02:42:48] Robert Salas:  
 But back then, the Minuteman One missile system was an intercontinental ballistic missile, of course, nuclear warhead, and it could have reached targets that you know were. Well, yeah, no. Again, I don't want to even talk about the range of the missiles.
 
 [02:43:13] Art Bell:  
-All right, to say ICBM, right? To say ICBM is right. To say ICBM is to say that it could reach another continent. Intercontinental ballistic missile. So, right, could have made it to the other side. Right. These are the big bad ones.
+All right, to say ICBM, right? To say ICBM is right. To say ICBM is to say that it could reach another continent. Intercontinental ballistic missile.
+
+[02:43:24] Robert Salas:  
+Right.
+
+[02:43:24] Art Bell:  
+So-
+
+[02:43:24] Robert Salas:  
+Right.
+
+[02:43:25] Art Bell:  
+Could have made it to the other side.
+
+[02:43:27] Robert Salas:  
+Right.
+
+[02:43:27] Art Bell:  
+These are the big bad ones.
 
 [02:43:29] Robert Salas:  
 Yes.

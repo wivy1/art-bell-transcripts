@@ -3553,10 +3553,22 @@ What I'm saying is that what I'm saying is that you guys do not understand the S
 The right of the citizens are the militia as a whole. The right of the individual private citizen. If you look over in the legal definitions of the militia, the militia is any able-bodied male between the ages of 17 and 45 who is not an elected official or a member of the military.
 
 [02:46:15] Caller 38 (Charlie, Big C):  
-When Oswald took that gun and pointed it at John Kennedy's head, was he part of the militia? When when when Robert Kennedy was shot after the victory celebration, was was that was that guy part of the militia?
+When Oswald took that gun and pointed it at John Kennedy's head, was he part of the militia?
 
-[02:46:28] Caller 41:  
-Not an American.
+[02:46:20] Caller 41:  
+Come back?
+
+[02:46:20] Caller 38 (Charlie, Big C):  
+When Robert Kennedy was shot after the victory celebration-
+
+[02:46:24] Caller 41:  
+He was not an American!
+
+[02:46:25] Caller 38 (Charlie, Big C):  
+Was that guy part of the militia?
+
+[02:46:26] Caller 41:  
+Sirhan Sirhan was not an American.
 
 [02:46:29] Caller 38 (Charlie, Big C):  
 You are asked

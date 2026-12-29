@@ -251,13 +251,25 @@ Well, it was real there. They said it was. That was the information coming in fr
 I don't have a frog.
 
 [00:13:23] Art Bell:  
-Yeah,
+Yeah, but you look at the work going on at Princeton.
 
-[00:13:24] Art Bell:  
-But you look at the work going on at Princeton. Yeah, and it makes sense that it would work because if you, if you with a human mind, can influence a random number generator, which they have
+[00:13:26] Beverly Jaegers:  
+Yeah.
 
-[00:13:34] Art Bell:  
-Proven, I think conclusively at Princeton, then there is every reason to imagine that you could do other influencing at greater levels as you became more proficient, kind of like biofeedback.
+[00:13:27] Art Bell:  
+And it makes sense that it would work because if you, if you with a human mind, can influence a random number generator,
+
+[00:13:33] Beverly Jaegers:  
+Mm-hmm.
+
+[00:13:33] Art Bell:  
+Which they have proven,
+
+[00:13:35] Beverly Jaegers:  
+Mm-hmm.
+
+[00:13:35] Art Bell:  
+I think conclusively at Princeton, then there is every reason to imagine that you could do other influencing at greater levels as you became more proficient, kind of like biofeedback.
 
 [00:13:49] Beverly Jaegers:  
 That is how Uri Geller. Why Uri Geller was originally recruited for the program because he was purported to be able to do effects like that, not magically. And as it, I don't know what occurred, but he apparently wasn't able to do what they thought he could do. And he was originally recruited by one of the astronaut corps.
@@ -1241,13 +1253,13 @@ Have you ever considered remote viewing your own death?
 Well, there's a way that you can do that. You just look ahead one year at a time, and when you don't see yourself, you're not there.
 
 [01:10:45] Beverly Jaegers:  
-So, what does that, you know, well,
+So, what does that, you know, with-
 
-[01:10:45] Art Bell:  
-I guess that, yeah, that says you're not there.
+[01:10:46] Art Bell:  
+Well, I guess that, yeah, that says you're not there.
 
 [01:10:50] Beverly Jaegers:  
-With that, in the quality, you can get a cup of coffee, but nevertheless, that really isn't part of what we're doing. I'm very much a theorist, but not in that particular area. That's one reason I write books and try to keep people's thoughts focused on what they have that they're not using.
+With that and a quarter, you can get a cup of coffee, but nevertheless, that really isn't part of what we're doing. I'm very much a theorist, but not in that particular area. That's one reason I write books and try to keep people's thoughts focused on what they have that they're not using.
 
 [01:11:15] Art Bell:  
 Would you say that a person who is going to begin to learn to do what you do needs to be a stable, emotionally stable person?
@@ -1568,10 +1580,7 @@ Yes, I, I, to be honest with you, my dear, I cannot think of a single profession
 Really, I find everything so interesting. Like I chose biochemistry because I like physics and math and biological functions and everything. So I'm really interested in knowing about everything. And it seems like this really gives you an opportunity to touch on things that you can't, you know, always get from the book.
 
 [01:26:37] Art Bell:  
-Well,
-
-[01:26:38] Art Bell:  
-Let's face it. If it would give you in your career a really serious edge, it might not be something that you would talk about with your colleagues or those who are presently teaching you. You wouldn't talk about it, but you would sure as heck use it.
+Yeah, let's face it. If it would give you in your career a really serious edge, it might not be something that you would talk about with your colleagues or those who are presently teaching you. You wouldn't talk about it, but you would sure as heck use it.
 
 [01:26:51] Caller 1:  
 Yeah, yeah, yeah. How how would I go about you know learning how to do this? How would I you know tap into that source?
@@ -1844,10 +1853,13 @@ The instant of creation, Beverly.
 Let me ask the guys when we get to the conference and see if they want to use that as a target.
 
 [01:35:44] Art Bell:  
-Okay,
+Okay, well, tell them that a lot of us out here would be really, really interested in-
 
-[01:35:45] Art Bell:  
-Well, tell them that a lot of us out here would be really, really interested in that particular target. All right,
+[01:35:50] Beverly Jaegers:  
+Hmm.
+
+[01:35:50] Art Bell:  
+In that particular target. All right?
 
 [01:35:52] Beverly Jaegers:  
 Including all of us, I'm sure.
@@ -2287,10 +2299,7 @@ And what he did say, believe me, was that they had had control groups of Christi
 No, I don't think there is. If there is a Creator, He does not wear a certain church on His arm.
 
 [01:56:10] Art Bell:  
-All
-
-[01:56:12] Art Bell:  
-Right. Well, listen, Beverly, it has been some kind of joy having you on the air this morning. Again, if you would please give out your website address.
+All right. Well, listen, Beverly, it has been some kind of joy having you on the air this morning. Again, if you would please give out your website address.
 
 [01:56:22] Beverly Jaegers:  
 Okay, it's
@@ -2602,10 +2611,7 @@ Yes.
 You're kidding.
 
 [02:11:39] Art Bell:  
-No,
-
-[02:11:40] Art Bell:  
-I wouldn't kid about something as serious as this.
+No, I wouldn't kid about something as serious as this.
 
 [02:11:42] Caller 13 (John):  
 Okay. My name is John. I'm calling from Clarinda, Iowa, the birthplace of Glenn Miller.
@@ -3079,10 +3085,7 @@ Hello. Oh. I just wanted to mention the lady's name was Kathleen Keating.
 Of course, thank you.
 
 [02:31:23] Caller 20 (Julie):  
-And
-
-[02:31:24] Caller 20 (Julie):  
-I listened to the program also a couple weeks ago. My name's Julie.
+And I listened to the program also a couple weeks ago. My name's Julie.
 
 [02:31:28] Art Bell:  
 Right, Julie.
@@ -3226,10 +3229,10 @@ I really hurt myself badly.
 And you came back on the air.
 
 [02:35:08] Art Bell:  
-I acknowledged
+I did.
 
 [02:35:09] Caller 22 (Marcus):  
-About 45 minutes. You still came back on.
+I followed you about 45 minutes. You still came back on, and-
 
 [02:35:12] Art Bell:  
 I did, and I actually, you know what? I actually didn't know how seriously I was hurt.

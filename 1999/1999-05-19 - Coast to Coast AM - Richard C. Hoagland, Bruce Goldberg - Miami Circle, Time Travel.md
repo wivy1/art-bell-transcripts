@@ -1967,13 +1967,13 @@ You bet.
 I was yawning.
 
 [01:50:32] Art Bell:  
-Where are you?
+Where are-
 
-[01:50:33] Caller 6:  
-Huh?
+[01:50:32] Caller 6:  
+I was yawn- Huh?
 
 [01:50:34] Art Bell:  
-Where? If you yawned and made any noise at all, you'd lose about five minutes of normal content. So anyway, where are you?
+Where are you- If you yawned and made any noise at all, you'd lose about five minutes of normal content. So anyway, where are you?
 
 [01:50:43] Caller 6:  
 I'm from Minnesota, but I'm going into Chicago.

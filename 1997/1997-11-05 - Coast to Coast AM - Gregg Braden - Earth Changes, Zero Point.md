@@ -352,7 +352,7 @@ So what scientists do what oceanographers will do is go out to the spreading cen
 Wow! So we get a very good scientific look at what has happened geologically with our magnetic fields over the last 4.5 million years.
 
 [00:23:42] Gregg Braden:  
-Well, we can go back even farther than that, and for what we're saying tonight, at least 14 times.
+Well, we can go back even farther than that, and for what we're saying tonight, at least 14 times in the last-
 
 [00:23:48] Art Bell:  
 For the sake of this discussion, believe me, 14 times in the last four. Now, do you have some reason to believe? Well, maybe I shouldn't even ask that yet. What happens when one of these changes occurs? To the best of your knowledge, is there any way for you to know when our poles reverse or change? What effect it has on Earth?
@@ -1298,7 +1298,19 @@ Oh, I know.
 In the last few moments, if I could, with just a couple of sentences, recap before we take those callers. Are you okay with that?
 
 [01:49:52] Art Bell:  
-I'm okay with that, but there's even something I want to do before that. Okay. And I've got to pull you to do it, I guess. Okay. You've got two books. One is Awakening to Zero Point, and the other is Walking Between the Worlds: The Science of Compassion. I take it that's your latest.
+I'm okay with that, but there's even something I want to do before that.
+
+[01:49:54] Gregg Braden:  
+Okay.
+
+[01:49:55] Art Bell:  
+And I've got to pull you to do it, I guess.
+
+[01:49:56] Gregg Braden:  
+Okay.
+
+[01:49:57] Art Bell:  
+You've got two books. One is Awakening to Zero Point, and the other is Walking Between the Worlds: The Science of Compassion. I take it that's your latest.
 
 [01:50:07] Gregg Braden:  
 Yes, it is.
@@ -1832,7 +1844,13 @@ Top of the morning, everybody. Gregg Braden is my guest, and we are talking abou
 Oh, what a great question! Again, because we haven't experienced it directly, all I can do is share what the ancient traditions and the texts say from those who have gone through apparently something like this before. And what they say is actually, it's one of those options that she gave to us. She said that, or the texts say, is as we move into this, we'll certainly know something's happening as we move up toward it. As we witness all these tremendous changes in the systems around us, and at some point, we essentially go into a waking dream, or we go to sleep, or we move into an altered state, and we may not know that we've even been in that state until we awaken from it. It's like the Hopi talk about: as we wake up in one dream, it's not until we wake up in a new dream that we know the old dream even existed. So I believe, and, Art, what you felt in the King's Chamber in the pyramid, that total awakening in your body, that reference, that reference feeling, is what they suggest: is as our bodies tingle with these new magnetic parameters and new frequencies.
 
 [02:27:41] Art Bell:  
-That's a good answer. Okay. First-time caller line, you're on the air with Gregg Braden. Hello.
+That's a good answer.
+
+[02:27:42] Gregg Braden:  
+Okay.
+
+[02:27:42] Art Bell:  
+First-time caller line, you're on the air with Gregg Braden. Hello.
 
 [02:27:47] Caller 8:  
 Me?
@@ -2114,13 +2132,16 @@ Or to order your books, 1-800-243-1438, and that's a 24-hour number.
 That's correct.
 
 [02:39:44] Art Bell:  
-Okay, doc. West of the Rockies, without a lot of time, you're on the air with Gregg Braden. Good evening.
+Okey-doke. West of the Rockies, without a lot of time, you're on the air with Gregg Braden. Good evening.
 
 [02:39:49] Caller 13 (Phil):  
 Good morning. This is Phil in Oregon.
 
+[02:39:51] Gregg Braden:  
+Good morning, Phil.
+
 [02:39:51] Art Bell:  
-Good morning, Phil. Morning is correct. Thank you.
+Morning is correct. Thank you.
 
 [02:39:53] Caller 13 (Phil):  
 Mhm. I was curious: has man's use of weapons of mass destruction and their effects on the electromagnetic spectrum contributed significantly to what you are proposing?

@@ -1100,13 +1100,19 @@ Well, I don't know about national security concerns because I'm not quite sure w
 Depends on where it's coming from.
 
 [01:36:20] Seth Shostak:  
-Well, of course. I mean, if we're coming from the moon, you know, or as it was, in Independence Day, right? That SETI found the aliens when they were passing the moon. I've got to say, those guys, you know, they didn't do a very good job, did they?
+Well, of course. I mean, if we're coming from the moon, you know, or as it was, in Independence Day, right? That SETI found the aliens when they were passing the moon. I've got to say, those guys, you know, they didn't do a very good job, did they? But-
 
-[01:36:34] Art Bell:  
-But even a signal from say Zeta Reticuli was Zeta Reticuli, right? Would certainly have some national security concerns.
+[01:36:35] Art Bell:  
+Even a signal from, say, Zeta Reticuli, Zeta Reticuli-
+
+[01:36:40] Seth Shostak:  
+Right.
+
+[01:36:40] Art Bell:  
+Would certainly have some national security concerns.
 
 [01:36:44] Seth Shostak:  
-Well, I don't know why. Mean, that's as we said, 35 light years away. I think that's a long way. Each light year is 6 trillion miles. Multiply that by 35, and the facts are that just picking up the signal doesn't alert the Zeta Reticulans, right? If I pick up Art Bell in my car, I don't expect that Art Bell is going to jump into the back seat, right? Because you don't know who's tuned you in, and they don't know that we've tuned them in. So, if you want to...
+Well, I don't know why. I mean, that's, as we said, 35 light years away, I think. That's a long way. Each light year is 6 trillion miles. Multiply that by 35, and the facts are that just picking up the signal doesn't alert the Zeta Reticulans, right? If I pick up Art Bell in my car, I don't expect that Art Bell is going to jump into the back seat, right? Because you don't know who's tuned you in, and they don't know that we've tuned them in. So, if you want to...
 
 [01:37:13] Art Bell:  
 All of this though is based on the speed of light, right? In other words, based on the fact that they cannot travel faster than the speed of light.
