@@ -578,10 +578,10 @@ So your mom was really good at what she did.
 She was good on the short term, you know. Like I said, she'd really never ended up with anything to show for her efforts.
 
 [00:56:23] Art Bell:  
-Well, in the movie, *The Grifters*, the short con was something as simple as switching a ten for a
+Well, in the movie, *The Grifters*, the short con was something as simple as-
 
 [00:56:29] Kent Walker:  
-Twenty.
+Switching a ten for a twenty.
 
 [00:56:31] Art Bell:  
 Yeah, switching a ten for a twenty, that kind of thing, really small time stuff, or maybe even you could certainly equate that with shoplifting, for example.
@@ -2078,10 +2078,10 @@ I spoke with my brother this morning. He has since he's been extradited to Calif
 And so, what does he say to you when you talk to him? What does he say to you now?
 
 [02:27:03] Kent Walker:  
-I think he's starting to get it. He's starting to realize what his big brother went through for him. He's starting to realize the mistakes he's made. I think there's a little bit of shame. I'm not sure if there's regret yet or remorse, but I think it's coming. It's going to take a while, but it's the best way to put it. I don't mean to oversimplify it, but it's the best way to put it. Is I think he's finally getting it. He finally got
+I think he's starting to get it. He's starting to realize what his big brother went through for him. He's starting to realize the mistakes he's made. I think there's a little bit of shame. I'm not sure if there's regret yet or remorse, but I think it's coming. It's going to take a while, but it's the best way to put it. I don't mean to oversimplify it, but it's the best way to put it. Is I think he's finally getting it. He finally got it.
 
-[02:27:28] Art Bell:  
-It. Beginning to.
+[02:27:29] Art Bell:  
+Beginning to.
 
 [02:27:29] Kent Walker:  
 Yeah.

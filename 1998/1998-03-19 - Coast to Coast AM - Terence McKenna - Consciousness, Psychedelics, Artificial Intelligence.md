@@ -61,7 +61,13 @@ I think that's great. The next book, The Gropening.
 The Gropening, yeah.
 
 [00:36:27] Caller 1:  
-That's wonderful. I ordered After Dark, your newsletter. Can't wait to get it. But tell me something. Sure. The Art of Talk.
+That's wonderful. I ordered After Dark, your newsletter. Can't wait to get it. But tell me something.
+
+[00:36:34] Art Bell:  
+Sure.
+
+[00:36:34] Caller 1:  
+The Art of Talk.
 
 [00:36:35] Art Bell:  
 Yes.
@@ -1261,7 +1267,16 @@ Okay, I'd like to recount briefly what I think are mysterious sequences of event
 Yes.
 
 [03:18:51] Caller 6 (John):  
-And I started fooling around with some of the shapes, and then I had a dream that ended with me standing next to the building in Midtown Manhattan where the ball drops on New Year's Eve. Yes. And there were a group of short, wide, dark beings. Excuse me. Wearing the same color blue that you have on, Art, in your commercial.
+And I started fooling around with some of the shapes, and then I had a dream that ended with me standing next to the building in Midtown Manhattan where the ball drops on New Year's Eve.
+
+[03:19:05] Art Bell:  
+Mm-hmm.
+
+[03:19:06] Terence McKenna:  
+Yes.
+
+[03:19:06] Caller 6 (John):  
+And there were a group of short, wide, dark beings. Excuse me. Wearing the same color blue that you have on, Art, in your commercial.
 
 [03:19:16] Art Bell:  
 Oh.
@@ -1417,7 +1432,19 @@ Well, concerning time, you mean?
 Yeah. In other words, are you aware that you have only been gone for X number of minutes, or is it an experience?
 
 [03:44:43] Terence McKenna:  
-There is elongation of time, not a spectacular elongation of time, but what is interesting is the sense that you only do it once, and that no matter how many times you do it never repeats. You just go back to the same one again. It's bizarre, and so if you did it early in life, I first smoked DMT when I was about 20. I always seem then to be 20 again going into it. The other thing about DMT that suggests a time aspect is you feel like you have fetal body proportions, that your head is very large compared to your torso. And now that you've gotten me onto this subject, I'm recalling a DMT trip years ago where I did it with two women who sat across from me, and at one point in the experience, I opened my eyes, and these were both women, probably 25 years old, and one of them was running backward in time, changing into a 15-year-old, a 12-year-old, an 8-year-old, and the other one, her hair was turning white, her gums were retracting, her skin was. Wow. Talk about amazement, and I didn't say anything at the time because I didn't know whether it was would be interpreted personally. My personal feeling was it wasn't a statement about the personalities of either of these women or how I felt about them. That I was actually seeing time run forward and backwards at the same time. It was a lesson to me out of the DMT place, but it was definitely a strong hit of a kind of time we're not accustomed to.
+There is elongation of time, not a spectacular elongation of time, but what is interesting is the sense that you only do it once, and that no matter how many times you do it never repeats. You just go back to the same one again. It's bizarre, and so if you did it early in life, I first smoked DMT when I was about 20. I always seem then to be 20 again going into it. The other thing about DMT that suggests a time aspect is you feel like you have fetal body proportions, that your head is very large compared to your torso. And now that you've gotten me onto this subject, I'm recalling a DMT trip years ago where I did it with two women who sat across from me, and at one point in the experience, I opened my eyes, and these were both women, probably 25 years old, and one of them was running backward in time, changing into a 15-year-old, a 12-year-old, an 8-year-old, and the other one, her hair was turning white, her gums were retracting,
+
+[03:46:05] Art Bell:  
+Wow.
+
+[03:46:05] Terence McKenna:  
+Her skin was- It was-
+
+[03:46:07] Art Bell:  
+Wow.
+
+[03:46:08] Terence McKenna:  
+You know, talk about amazement, and I didn't say anything at the time because I didn't know whether it was would be interpreted personally. My personal feeling was it wasn't a statement about the personalities of either of these women or how I felt about them. That I was actually seeing time run forward and backwards at the same time. It was a lesson to me out of the DMT place, but it was definitely a strong hit of a kind of time we're not accustomed to.
 
 [03:46:41] Art Bell:  
 Oh, that's a remarkable story. That really, I'm going to give that some serious thought over time in the linear world. First-time caller line, you're on the air with Terence McKenna. Hello, where are you, please?
@@ -1859,7 +1886,13 @@ Well, ibogaine was made was put in that Schedule One in that week of hysteria ba
 The answer, Terence, is they're McKenna is their chicken. Now we're out of time. I want to ask you one quick question. One of our network employees just came back from Hawaii, Honolulu, and elsewhere, and said the island is like a crispy critter. It's so dry. It's they. She had never seen Hawaii in the state it's in right now. Is that true?
 
 [04:51:21] Terence McKenna:  
-Yeah, the way the El Nino works is these huge storms in California. That's all our winter water, and we until a week ago had not seen them since before Halloween. Wow. Now we're getting weak rain occasionally, but people who didn't store water are in trouble, and the coffee people are screaming.
+Yeah, the way the El Nino works is these huge storms in California. That's all our winter water, and we until a week ago had not seen them since before Halloween.
+
+[04:51:35] Art Bell:  
+Wow.
+
+[04:51:36] Terence McKenna:  
+Now we're getting weak rain occasionally, but people who didn't store water are in trouble, and the coffee people are screaming.
 
 [04:51:47] Art Bell:  
 Boy, that's almost impossible to imagine, recalling the Hawaii that I saw when I was living on Maui. Listen, that's it. We've gone through all the hours, Terence, and once again you have been ever so gracious. What a wonderful interview! And aside from a few interruptions, your new phone system in the wilderness is working just spiffy. Terence, gotta say good night.

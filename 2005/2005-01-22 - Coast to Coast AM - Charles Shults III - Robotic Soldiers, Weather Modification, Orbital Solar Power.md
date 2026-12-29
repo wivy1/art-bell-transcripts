@@ -2261,7 +2261,13 @@ Yes, unfortunately, my cell phone battery is dead. I just found that out.
 Uh huh. Now, with regard to the nothing can go wrong scenario for our power station,
 
 [02:27:57] Charles Shults III:  
-Well, obviously, we want lots of backups, and this is a prime example of that sort of failure. Yes. Single point failures are the worst.
+Well, obviously, we want lots of backups, and this is a prime example of that sort of failure.
+
+[02:28:04] Art Bell:  
+Yes.
+
+[02:28:04] Charles Shults III:  
+Single point failures are the worst.
 
 [02:28:06] Art Bell:  
 Yes. Yes. All right. Okay, I've got a. I had a caller. He's gone now too. I tell you, technically, this night is really in trouble. Let's take a few calls and see what kind of questions we get. First-time caller line. Unless the world has collapsed, you're on the air.

@@ -202,7 +202,13 @@ Well, in the days of the internet, it's no longer possible to be a recluse or ha
 Actually, you could look at it the exact opposite way. Now, with the internet and all the rest of technology, it is possible to be a recluse. In other words, you don't physically have to go anywhere. It all comes to you.
 
 [00:10:40] Richard C. Hoagland:  
-All comes to you. That's right. Including people. In fact, this is a really elegant segue into what I was going to do before the break. Yesterday, I had an old friend of mine who was an optical and acoustic engineer drop by, who's been part of our project for several years. He just appeared suddenly out of nowhere on his way back from the East Coast, driving back to Los Angeles. More people have stopped by this mountain since I've been here.
+All comes to you.
+
+[00:10:41] Art Bell:  
+Yeah, that's right.
+
+[00:10:41] Richard C. Hoagland:  
+Including people. In fact, this is a really elegant segue into what I was going to do before the break. Yesterday, I had an old friend of mine who was an optical and acoustic engineer drop by, who's been part of our project for several years. He just appeared suddenly out of nowhere on his way back from the East Coast, driving back to Los Angeles. More people have stopped by this mountain since I've been here.
 
 [00:11:04] Art Bell:  
 That's right. I'm sure they have.
@@ -928,10 +934,16 @@ All right. So this could slowly be built to literally a planetary scale.
 It may not have to be slowly. This is where Frances Barwood comes back into the picture.
 
 [01:04:20] Art Bell:  
-Yeah, let's talk about Frances. Very important. She's going to do a radio program, by the way, today. That's right. This morning on KFYI, she's going to be filling in for Barry Young.
+Yeah, let's talk about Frances. Very important. She's going to do a radio program, by the way, today.
+
+[01:04:26] Richard C. Hoagland:  
+That's right.
+
+[01:04:26] Art Bell:  
+This morning on KFYI, she's going to be filling in for Barry Young.
 
 [01:04:30] Richard C. Hoagland:  
-In fact, the last time she did that, I was one of her guests.
+Yes, in fact, the last time she did that, I was one of her guests.
 
 [01:04:33] Art Bell:  
 Really?
@@ -967,7 +979,13 @@ And they have creamed her for daring to ask the unthinkable question.
 I know.
 
 [01:06:27] Richard C. Hoagland:  
-Simply for asking the question of doing her job for her constituents and saying, "What the hell flew over this city that was two miles wide and was seen by tens of thousands of people that you don't want to talk about?" And everything in the kitchen sink has been thrown at an honest political representative who dared ask the unthinkable, and the neatest thing is that her opponent has $200,000. I think Frances' war chest at the last count was what, 1,000 bucks. I think I heard tonight, and yet she is beating her opponent in every county that I have data now for in terms of polling in Arizona. Now this is telling you something profound. It means that people are listening to radio. They're listening to your show. They're listening to the local radio shows there. They're listening to her positions. She has some very interesting positions on a wide range of issues, but her core issue is really our openness in government. It's basically if you believe in the Constitution, if you believe in government of, by, and for people, at some point people have to count, and Frances Barwood is a lone voice saying people should count. That's right. And that's why on Monday night on the 20th at the Tempe Palms, I'm going to be showing up. It's one of these dinners where actually, you know, they charge you some money, and then a major percentage of that money goes to the candidate.
+Simply for asking the question of doing her job for her constituents and saying, "What the hell flew over this city that was two miles wide and was seen by tens of thousands of people that you don't want to talk about?" And everything in the kitchen sink has been thrown at an honest political representative who dared ask the unthinkable, and the neatest thing is that her opponent has $200,000. I think Frances' war chest at the last count was what, 1,000 bucks. I think I heard tonight, and yet she is beating her opponent in every county that I have data now for in terms of polling in Arizona. Now this is telling you something profound. It means that people are listening to radio. They're listening to your show. They're listening to the local radio shows there. They're listening to her positions. She has some very interesting positions on a wide range of issues, but her core issue is really our openness in government. It's basically if you believe in the Constitution, if you believe in government of, by, and for people, at some point people have to count, and Frances Barwood is a lone voice saying people should count.
+
+[01:07:33] Art Bell:  
+That's right.
+
+[01:07:34] Richard C. Hoagland:  
+And that's why on Monday night on the 20th at the Tempe Palms, I'm going to be showing up. It's one of these dinners where actually, you know, they charge you some money, and then a major percentage of that money goes to the candidate.
 
 [01:07:47] Art Bell:  
 Sure.
@@ -1517,7 +1535,13 @@ Of course, yes.
 Yes, thank you.
 
 [01:33:47] Richard C. Hoagland:  
-Well, hot new news tonight. I cannot tell you my source. It is not on NASA's official website yet, but according to an impeccable source that I talked to this afternoon, not only did NASA conduct the experiment three days ago, but they announced through a phone call to my source that it turned out to be positive. They are getting null gravity, less gravity over the spinning superconducting disc at the Huntsville, Marshall Space Flight Center experiment. Oh my! That is predicted by standard theory.
+Well, hot new news tonight. I cannot tell you my source. It is not on NASA's official website yet, but according to an impeccable source that I talked to this afternoon, not only did NASA conduct the experiment three days ago, but they announced through a phone call to my source that it turned out to be positive. They are getting null gravity, less gravity over the spinning superconducting disc at the Huntsville, Marshall Space Flight Center experiment.
+
+[01:34:16] Art Bell:  
+Oh my!
+
+[01:34:16] Richard C. Hoagland:  
+That is predicted by standard theory.
 
 [01:34:19] Art Bell:  
 Oh my!

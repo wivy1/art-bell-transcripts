@@ -158,7 +158,13 @@ Can you do it? Okay, so let me just say that when you are bending someone to you
 Yeah, well, that's usually the way it works out in movies. Love spells are cast, and
 
 [00:16:26] Tish Owen:  
-Well, it works out that way in real life too. That's right. The thing about doing any kind of magic spell is magic. Once you fire it and let go of it, can go in three or four different directions. Several of which you didn't intend. One of which might be downright pleasant, and one of which might actually work. And so I advise people to pray like a lawyer.
+Well, it works out that way in real life too.
+
+[00:16:28] Art Bell:  
+That's right.
+
+[00:16:28] Tish Owen:  
+The thing about doing any kind of magic spell is magic. Once you fire it and let go of it, can go in three or four different directions. Several of which you didn't intend. One of which might be downright pleasant, and one of which might actually work. And so I advise people to pray like a lawyer.
 
 [00:16:48] Art Bell:  
 Pray like a lawyer.
@@ -570,7 +576,13 @@ Well, there is that. Oh, there is that. Oh, all right. You may have started some
 So then, there's this karmic thing to look out for. In other words, what you do comes back three times, or ten times, or whatever. What is it? Three?
 
 [00:37:40] Tish Owen:  
-Depends on. I think it depends. Yeah. So I would say at least three.
+Depends on. I think it depends.
+
+[00:37:42] Art Bell:  
+Yeah.
+
+[00:37:42] Tish Owen:  
+So I would say at least three.
 
 [00:37:45] Art Bell:  
 All right.
@@ -1206,7 +1218,13 @@ Right.
 But still, didn't he have to live that through?
 
 [01:10:57] Tish Owen:  
-Yes, I agree. But there was no. He was living it. Oh yeah. He wasn't just observing it. He wasn't just looking at it like it was a movie. He hadn't been told nothing there could hurt him. He was standing there in about the you know the third century, and living it, and so that's the difference. That's not how I would have handled it, but I also would have. I would have got him back. I never. I've never had one I couldn't get back.
+Yes, I agree. But there was no. He was living it.
+
+[01:11:05] Art Bell:  
+Oh yeah.
+
+[01:11:05] Tish Owen:  
+He wasn't just observing it. He wasn't just looking at it like it was a movie. He hadn't been told nothing there could hurt him. He was standing there in about the you know the third century, and living it, and so that's the difference. That's not how I would have handled it, but I also would have. I would have got him back. I never. I've never had one I couldn't get back.
 
 [01:11:27] Art Bell:  
 I'm happy to hear that. I always worry about that possibility.
@@ -1610,7 +1628,19 @@ Yeah, I just wanted to say hello to Tish. I'm one of her. I'm the producer, actu
 Oh, really? How you doing, hun?
 
 [01:31:16] Caller 3 (Zaracon):  
-I'm doing well. Feeling a lot better, dear. Yeah. And I wanted to say to our friend in Portland that you have not talked to a witch until you talk to Tish. Yeah. And she knows her stuff very well.
+I'm doing well. Feeling a lot better, dear.
+
+[01:31:18] Tish Owen:  
+Good.
+
+[01:31:18] Caller 3 (Zaracon):  
+And I wanted to say to our friend in Portland that you have not talked to a witch until you talk to Tish.
+
+[01:31:26] Art Bell:  
+Yeah.
+
+[01:31:28] Caller 3 (Zaracon):  
+And she knows her stuff very well.
 
 [01:31:30] Tish Owen:  
 I appreciate that.
@@ -2747,8 +2777,17 @@ Right.
 [02:20:06] Art Bell:  
 You mean like I see dead people?
 
-[02:20:08] Tish Owen:  
-Yeah. Yeah. I have a family. Yeah. And so, and some of that, I think some of that, if you want to talk about heredity, I think that's what we're talking about.
+[02:20:09] Caller 16:  
+Yeah, I have a family.
+
+[02:20:09] Tish Owen:  
+Yeah. Yeah.
+
+[02:20:13] Caller 16:  
+And then
+
+[02:20:13] Tish Owen:  
+And so, and some of that, I think some of that, if you want to talk about heredity, I think that's what we're talking about.
 
 [02:20:18] Art Bell:  
 I'm so glad I don't see dead people.

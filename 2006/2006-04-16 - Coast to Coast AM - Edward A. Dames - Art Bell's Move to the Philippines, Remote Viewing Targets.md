@@ -512,7 +512,13 @@ From Ukraine, yes. In fact, I'm moving to, as I mentioned on a couple of shows a
 Nor does my bride. Isn't that it's rather interesting and statistically unusual?
 
 [00:41:23] Edward A. Dames:  
-In those two countries, both the Philippines and Ukraine, and as well as many other countries, the family is so important. Family and friends. Correct. And it can be cold here. The standard of living, by our standards, is high, but it's cold. It can be emotionally cold.
+In those two countries, both the Philippines and Ukraine, and as well as many other countries, the family is so important. Family and friends.
+
+[00:41:31] Art Bell:  
+That's correct.
+
+[00:41:32] Edward A. Dames:  
+And it can be cold here. The standard of living, by our standards, is high, but it's cold. It can be emotionally cold.
 
 [00:41:40] Art Bell:  
 Well, a lot of gals all around the world have formed their opinion of the United States based on our movies and our television, and you know we have so much media that comes from the U.S. We're king of the world in that category.
@@ -2342,24 +2348,40 @@ There's a number of operations in the unit that will never be made public becaus
 Right.
 
 [02:17:22] Edward A. Dames:  
-Mel Riley and Joe McMoneagle pinpointed a calculator, sketched a calculator. Now they've never seen; they knew nothing about this agent. They were given this target blind. They both described a calculator that was being used to communicate communicate to Moscow. Long story short, there was a radio hidden in this calculator, and that's how the codes were being transmitted.
+Mel Riley and Joe McMoneagle pinpointed a calculator, sketched a calculator. Now they've never seen; they knew nothing about this agent. They were given this target blind. They both described a calculator that was being used to communicate communicate to Moscow. Long story short, there was a radio hidden in this calculator, and that's how the codes were being transmitted to Moscow.
 
 [02:17:44] Art Bell:  
-All right. Now we can't, of course, confirm that. What about your personal? I don't know if predictions are the right word.
+All right. Now we can't, of course, confirm that. What about your personal... I don't know if predictions are the right word, but...
 
 [02:17:51] Edward A. Dames:  
-I think I think one of my favorite is, and this was only two remote viewing sessions by myself, not my team, and that was EgyptAir Flight 990. When I said that there was an altercation in the cabin, there was actually fistfights going on in the cabin, and that's what brought brought that plane down.
+I think I think one of my favorite is, and this was only two remote viewing sessions by myself, not my team, and that was EgyptAir Flight 990. When I said that there was an altercation in the cabin, there was actually fisticuffs going on in the cabin,
 
-I remember everybody laughed at me, and even you said, "Ed, you're sticking your neck out."
+[02:18:03] Art Bell:  
+Oh yeah.
+
+[02:18:04] Edward A. Dames:  
+and that's what brought brought that plane down.
+
+[02:18:06] Art Bell:  
+I recall.
+
+[02:18:06] Edward A. Dames:  
+And everybody laughed at me, and even you said, "Ed, you're sticking your neck out."
 
 [02:18:09] Art Bell:  
 Yeah, I remember.
 
 [02:18:10] Edward A. Dames:  
-I said, "When that voice recorder is found at the bottom of the ocean, that's where it'll be."
+But I said, "When that voice recorder is found at the bottom of the ocean and they play..."
 
 [02:18:13] Art Bell:  
-Yeah. Yep. Okay, I remember. Wildcard line, you're on the air with Major Ed Dames.
+That's where it'll be.
+
+[02:18:14] Edward A. Dames:  
+Yeah.
+
+[02:18:14] Art Bell:  
+Yep. Okay, I remember. Wildcard line, you're on the air with Major Ed Dames.
 
 [02:18:18] Caller 25:  
 Hi, Art. God bless you. Major Dames, I have a question. It's not so much about politics, but more about science. Because whenever we find, for example, something like another creature, other than our own species, able to communicate in a sophisticated way, this is a thing of interest, and it adds to our understanding of the diversity and beauty, and as well as just our understanding about the universe. And when I was 15, I discovered a kind of communication in yellow jackets in which one of them knows where the nest is, but the other ones don't because the nest has been illuminated at night by artificial light or it's been moved by the experimenter or something like this. And they're all searching for it, and then one finds it, and then she needs to tell the other ones where it is. And the method that they use there are two possible interpretations of what I saw, and there's an ambiguity between the two. And I want to see if you have the insight, either with or without remote viewing, to figure out which of these two possibilities is the real one. I can't find out because this species is almost extinct. It's been replaced by a European one that's been introduced here.

@@ -1484,7 +1484,13 @@ So I just stopped in my tracks, and I told her, I said, "I've got to go back ins
 I'm beginning to get very suspicious of what you're calling your little voice.
 
 [01:53:51] Neal Sibley:  
-Yeah, well, I was too. I mean, it's- this is new for me. I'm gonna let me kind of give you a little background where I was coming from. I never really believed. To me, you know, I had a Christian background, but to me, the the what they call spiritual warfare and this, I kind of felt like things just kind of rock on, and when you die, the supernatural kicks in. You know what I'm saying? I did not believe in supernatural, but yet the Bible is supernatural, and the whole
+Yeah, well, I was too. I mean, it's- this is new for me. I'm gonna let me kind of give you a little background where I was coming from. I never really believed. To me, you know, I had a Christian background, but to me, the the what they call spiritual warfare and this, I kind of felt like things just kind of rock on, and when you die, the supernatural kicks in. You know what I'm saying? I did not believe in supernatural.
+
+[01:54:12] Art Bell:  
+Uh-huh.
+
+[01:54:12] Neal Sibley:  
+But yet the Bible is supernatural, and the whole
 
 [01:54:18] Art Bell:  
 It is yes.
@@ -2264,7 +2270,13 @@ I didn't know a single Bible verse until I started this thing. So I'm not the be
 I'm not involved in the Bible. I'm just involved in the art. Well, not the art, but the Bell family versus the Kennedys. I mean, you see the similarities there.
 
 [02:40:07] Neal Sibley:  
-Well, see that the Bell family, after this occurred, really has not been bothered by this. This entity. Yeah. So it did not carry down from generation to generation.
+Well, see that the Bell family, after this occurred, really has not been bothered by this. This entity.
+
+[02:40:16] Art Bell:  
+Yeah.
+
+[02:40:16] Neal Sibley:  
+So it did not carry down from generation to generation.
 
 [02:40:22] Caller 3:  
 Yes.

@@ -161,7 +161,13 @@ But it's just like hunting, you know. If you go out and you see one deer in the 
 But law enforcement, you see, frequently requires. Now, now there were two things going on. One was pilots being a bit of entrepreneur and bringing back drugs, so they didn't have to bring back an empty airplane. I mean, there's good profit, so they do it. The other was that our DEA was had ongoing sting operations. 60 Minutes ran a big piece on that, and in the sting, they participated in undercover work. Part of that would involve allowing some shipments to get through, to get to the right people. Now, do I believe this was, as is suggested, some overall policy to hook the nation on drugs? No, I don't. Do I think there was dirty dealing going on? Yup, I do. Not a policy, but individual, and then some government-sponsored sting work that looked very much like government drug dealing. That's what I think happened. West of the Rockies, you're on the air. Hi.
 
 [00:34:48] Caller 4 (Pete):  
-Well, good evening, Art. This is Pete in lovely liberal Portland. Yes, sir. You know, I don't have my computer set up right for cruising the web. I don't have the right software or hardware, and the $15 a month for cruising. So, have you got the picture of the purported missile over on the Art Bell Nevada BBS?
+Well, good evening, Art. This is Pete in lovely liberal Portland.
+
+[00:34:52] Art Bell:  
+Yes, sir.
+
+[00:34:53] Caller 4 (Pete):  
+You know, I don't have my computer set up right for cruising the web. I don't have the right software or hardware, and the $15 a month for cruising. So, have you got the picture of the purported missile over on the Art Bell Nevada BBS?
 
 [00:35:10] Art Bell:  
 No.
@@ -170,10 +176,10 @@ No.
 Oh.
 
 [00:35:11] Art Bell:  
-No, I don't. Although my vacation pictures are there now, by the way. Oh.
+No, I don't. Although my vacation pictures are there now, by the way.
 
-[00:35:15] Caller 4 (Pete):  
-Okay. You know, tune in for that. You know, back when I guess it was the first day after the plane went down, and they were showing all those interviews on TV of people saying something was rising up from the surface of the water towards the plane. I was thinking of a missile, but I wasn't thinking a friendly fire incident until just recently.
+[00:35:14] Caller 4 (Pete):  
+Oh. Okay. You know, tune in for that. You know, back when I guess it was the first day after the plane went down, and they were showing all those interviews on TV of people saying something was rising up from the surface of the water towards the plane. I was thinking of a missile, but I wasn't thinking a friendly fire incident until just recently.
 
 [00:35:36] Art Bell:  
 Well, it's entirely possible, Pete. Thank you. Again, I you get up there and you take a look at that photograph and you let me know. You tell me what that is, or what kind of chance there is that what you're seeing is a missile, the right place, the right time, the right angle, and it is certainly an anomaly that looks an awful lot like a missile to me. But again, when you're taking a photograph like that, you're taking the photograph of people because they were trying to capture a photograph. You know, they were at a fundraiser, I believe, political fundraiser, and they were trying to get the people in the picture. So, what they got in the sky as a small part of the picture was not the target. It just showed up. What is it? Wildcard line, you're on the air. Hi.
@@ -434,10 +440,10 @@ How you doing?
 Okay. Where are you?
 
 [00:56:27] Caller 12 (Mike):  
-Moses Lake, Washington. This is
+Moses Lake, Washington. This is Mike.
 
 [00:56:29] Art Bell:  
-Mike. Hi, Mike.
+Okay. Hi, Mike.
 
 [00:56:30] Caller 12 (Mike):  
 I got a question for you.
@@ -1745,10 +1751,16 @@ Four wings, and it looks like they're possibly. I've been trying to discern what
 I quite agree, but it's a little hard to know the angle of the photograph. In other words, whether it was taken at a proper angle, and the reference is so far off that it's you know you really can't depend on what you're seeing there. It almost looks like the missile is going down instead of up.
 
 [02:03:13] Caller 28 (Paul):  
-Well, that's what that's exactly what I was getting at. You can, with some enhancement, you can see that that there's it appears to be going there. There seems to be something similar to a cylinder going in several different directions, but there's the main cylinder, which this flare is at the end of. I'll call it a flare, I guess. Yeah. I've been adjusting for colors, and I can see clearly that there is some orange or yellow tint to that. I believe
+Well, that's what that's exactly what I was getting at. You can, with some enhancement, you can see that that there's it appears to be going there. There seems to be something similar to a cylinder going in several different directions, but there's the main cylinder, which this flare is at the end of. I'll call it a flare, I guess.
+
+[02:03:33] Art Bell:  
+Yeah, flare.
+
+[02:03:33] Caller 28 (Paul):  
+I've been adjusting for colors, and I can see clearly that there is some orange or yellow tint to that spot.
 
 [02:03:41] Art Bell:  
-That's correct. Yes.
+I believe that's correct. Yes.
 
 [02:03:43] Caller 28 (Paul):  
 And I'm seeing now. I don't know very much about missiles, but something along the line of a Nexa set or something like that is coming to mind. Something that has now I don't know what I'm talking about with the Nexa set, but something that has like a pair of wings on each side of it that go out in sort of a V from the body, and that's-I can see four wings. I can see two definitely on the right side. Do
@@ -1772,7 +1784,7 @@ Well, I'll tell you, you can drive yourself crazy with that kind of thing. You c
 Once again, I do seem to be here. Sometimes it surprises me. Another day on Earth. How about that, dear Art? I saw the photo of the missile on a daytime talk show called Day and Date. So I guess it's getting around now. The photo was enlarged, but it was clear that it was some kind of missile. When I was in the Air Force, I was able to see many types of missiles. The missile in the photo was too large for a Stinger, too long and slender for a Phoenix, but it did remind me of a Sparrow or Sidewinder. That photo is in my mind anyway. It sure is in the right direction for the FBI. Yeah, obviously that's Jeff in Denver. Art, this is your old retired border buddy. I've written you a couple of times about the TWA crash. I had a gut feeling, from the first, that it was a missile that brought down the plane because of the denials from the first eyewitnesses, are simply not reliable. 200 eyewitnesses saying the same thing, not reliable. Your own air force pilot saying it was a missile, unreliable. That's a sure tip-off. And you know the people who are saying these initial witnesses are now not being heard from are dead right. They're not. There are several things problematic about the way this investigation is going. One is the news conferences, which are less than revealing, and in my opinion, somewhat hypocritical. In other words, they're saying we are definitely releasing to you all the information as it gets to us, and then in the next sentence, they're saying, "Yes, we're just telling you about the chemical traces now because it just broke in the media." Yes, we knew 10 days ago. So, little hypocrisy there. That's a problem. All the eyewitnesses they had that now you no longer hear from. That to me is a problem. So I don't know what to think about all of this, and all I can do is pass on to you what I get. And I think this photograph is absolutely important. All right, it's important. I don't care what you say. It's important. This was a photograph taken at the right time, at the right place, at the right angle, and it caught something streaking through the sky. Whatever in the hell it is, it was something at that, you know, just seconds before that airplane exploded. So it's important. You want to see it? Go up to my web page and take a look, dear Art. I am 65 miles due east of you in Henderson, Nevada. I have two compasses, both read a 12-degree shift from magnetic north. I know it's accurate because I align my telescope to true north, Polaris, and can physically see the difference. Is this a sudden shift or has it been occurring gradually over the past few days? Well, at least the last couple of days, I would say. We began hearing about it yesterday, and strangely, Keith in Magnetic Volcano now does not see any Delta, but everybody else is. So I don't know what to tell you about that. East of the Rockies, you're on the air.
 
 [02:10:06] Caller 29:  
-Yeah. All right. How you doing?
+Yeah. Art, how you doing?
 
 [02:10:08] Art Bell:  
 Okay.

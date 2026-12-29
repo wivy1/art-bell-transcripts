@@ -1997,10 +1997,16 @@ I just won't go.
 It's clear. That's clear. All right, east of the Rockies, you're on the air with Brian Walker. Good morning.
 
 [02:14:31] Caller 8:  
-Morning, Art. Hi, Brian.
+Morning, Art.
 
-[02:14:32] Brian Walker:  
-Good morning.
+[02:14:32] Art Bell:  
+Hi.
+
+[02:14:32] Caller 8:  
+Brian.
+
+[02:14:33] Brian Walker:  
+Morning.
 
 [02:14:33] Art Bell:  
 Where are you, sir?

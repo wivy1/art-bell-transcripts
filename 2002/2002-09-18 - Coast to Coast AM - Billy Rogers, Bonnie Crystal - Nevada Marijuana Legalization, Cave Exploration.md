@@ -1968,7 +1968,13 @@ Hi, my name is Catherine. I'm in Oregon, but I live in Kauai, Hawaii.
 Oh.
 
 [02:28:00] Caller 2 (Catherine):  
-And on the North Shore there, we have a wet cave, and it is an old lava tube. Yeah. And they've done explorations, Jacques Cousteau and stuff, and they've made it I think something like 800 feet down, and they were going to send a thing even farther. Do you know of that one?
+And on the North Shore there, we have a wet cave, and it is an old lava tube.
+
+[02:28:07] Bonnie Crystal:  
+Yeah.
+
+[02:28:08] Caller 2 (Catherine):  
+And they've done explorations, Jacques Cousteau and stuff, and they've made it I think something like 800 feet down, and they were going to send a thing even farther. Do you know of that one?
 
 [02:28:21] Bonnie Crystal:  
 Yes, and that's a very interesting cave. And there's quite a few very interesting things. So in fact, the longest lava cave in the world is there in Hawaii. It's called Kazumura Cave, and it's 41 miles long and 3,600 feet deep.
@@ -2058,10 +2064,10 @@ So how long does that mean you can stay like underwater?
 It increases tremendously the length of time that you can spend underwater, 12 to 24 hours, maybe.
 
 [02:32:51] Art Bell:  
-Oh my God! Really? I have no idea.
+Oh my God! Really? I had no idea. 12 to 24 hours.
 
 [02:32:54] Bonnie Crystal:  
-12 to 24 hours. Depends on how much work you're doing underwater, and you know, how much oxygen you're using, how much you're inhaling, exhaling, and that sort of thing.
+Depends on how much work you're doing underwater, and you know, how much oxygen you're using, how much you're inhaling, exhaling, and that sort of thing.
 
 [02:33:02] Art Bell:  
 Would the water in a cave, by nature, because of how deep it is, either be cold or hot?

@@ -892,7 +892,7 @@ Radiation sickness for a while.
 Preston, I know this that they have considered using nuclear explosions or controlled explosions in satellites to focus beams. Is that
 
 [00:48:42] Preston Nichols:  
-To focus a laser?
+Yeah, to focus a laser.
 
 [00:48:43] Art Bell:  
 Yeah.

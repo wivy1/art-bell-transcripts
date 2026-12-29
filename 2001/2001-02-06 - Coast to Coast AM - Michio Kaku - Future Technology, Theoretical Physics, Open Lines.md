@@ -134,7 +134,19 @@ Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-825
 Kingdom of Nye from the Kingdom of Nye, Coast to Coast, this is Coast to Coast AM with Art, with Art Bell from the desert of the sea. This is Art Bell, and the. This is Maggie.
 
 [00:23:32] Art Bell:  
-That's Maggie, and if you want to see Maggie right now on the What's New portion of our website, you'll see Maggie the Liner Girl. And when you go there, just click on the picture, and you'll get the big version, and you'll see a levitating Maggie. And if you have comments on Maggie, a lot of you are obviously in an emailing mood, so fire off an email to Maggie's dad. That would be Paul. That's P-A-U-L, `paul@2330.com`. `paul@2330.com` is his email address. Well, just one more brief little thing. You're going to love this. Scientists have succeeded in growing sperm in a laboratory for the first time, paving the way for infertile men to produce their own genetic offspring. The team from the Machida district of Tokyo also believes they'll be able to reprogram male cells into producing eggs, so that men can both father and mother children. This could allow gay men to be parents together. At the moment, the technique which clones embryo cells and turns them into sperm has been attempted only with mice. But now it's men, so that men can be pregnant. You know, I used to joke about that-that men. What? What if men could be pregnant? And it figures. In my lifetime, it's going to be possible. East of the Rockies, you are on the air. Good morning. Hello. Yes, turn your radio down, off. Actually, off, all the way off. How you doing? I'm doing all right. Where are you?
+That's Maggie, and if you want to see Maggie right now on the What's New portion of our website, you'll see Maggie the Liner Girl. And when you go there, just click on the picture, and you'll get the big version, and you'll see a levitating Maggie. And if you have comments on Maggie, a lot of you are obviously in an emailing mood, so fire off an email to Maggie's dad. That would be Paul. That's P-A-U-L, `paul@2330.com`. `paul@2330.com` is his email address. Well, just one more brief little thing. You're going to love this. Scientists have succeeded in growing sperm in a laboratory for the first time, paving the way for infertile men to produce their own genetic offspring. The team from the Machida district of Tokyo also believes they'll be able to reprogram male cells into producing eggs, so that men can both father and mother children. This could allow gay men to be parents together. At the moment, the technique which clones embryo cells and turns them into sperm has been attempted only with mice. But now it's men, so that men can be pregnant. You know, I used to joke about that-that men. What? What if men could be pregnant? And it figures. In my lifetime, it's going to be possible. East of the Rockies, you are on the air. Good morning. Hello?
+
+[00:25:15] Caller 2:  
+Hello.
+
+[00:25:16] Art Bell:  
+Yes, turn your radio down, off. Actually, off, all the way off. That's good.
+
+[00:25:19] Caller 2:  
+How you doing?
+
+[00:25:20] Art Bell:  
+I'm doing all right. Where are you?
 
 [00:25:20] Caller 2:  
 I'm in Bonne Terre, Missouri.
@@ -2534,7 +2546,19 @@ However, I don't think it's a big deal. For the most part, it's going to be bann
 Or body parts.
 
 [03:26:00] Michio Kaku:  
-Or body parts, and that's about the limit, I think, of cloning. Cloning is going to be a very secondary thing. We're going to have to live with the fact that a tiny fraction of the human race will be clones. But so what? We live with test tube babies, and when test tube baby that Louise Brown was first born. The Pope himself denounced Louise Brown, the first test tube baby, in a papal encyclical. And today, maybe your best friend is a test tube baby. We live with test tube babies now. People demand test tube babies. That's true. A cloning, there's no demand for cloning. The average person does not necessarily want to clone themselves unless they have no heirs, right?
+Or body parts, and that's about the limit, I think, of cloning. Cloning is going to be a very secondary thing. We're going to have to live with the fact that a tiny fraction of the human race will be clones. But so what? We live with test tube babies, and when test tube baby that Louise Brown was first born. The Pope himself denounced Louise Brown, the first test tube baby, in a papal encyclical. And today, maybe your best friend is a test tube baby. We live with test tube babies now. People demand test tube babies.
+
+[03:26:31] Art Bell:  
+That's true. That's true.
+
+[03:26:33] Michio Kaku:  
+Now cloning, there's no demand for cloning. The average person
+
+[03:26:36] Art Bell:  
+Yeah.
+
+[03:26:36] Michio Kaku:  
+does not necessarily want to clone themselves unless they have no heirs, right?
 
 [03:26:40] Art Bell:  
 Yet,

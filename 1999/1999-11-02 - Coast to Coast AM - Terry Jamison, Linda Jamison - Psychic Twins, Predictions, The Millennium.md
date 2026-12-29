@@ -143,7 +143,13 @@ No, it's terrible too because where we were, I was. I just walked in the buildin
 Well, the Hawaiian press and media is commenting that there is so little violence in Hawaii, and they're so shocked at this occurring.
 
 [00:29:09] Caller 2 (Cat):  
-I know. Well, on the paper because I'm originally from Southern California, so in the paper it keeps saying this is the worst mass murder in the history of Hawaii. Yep. But I mean, what makes me nervous is it's like the chain reaction, you know, that comes from something like this. I mean, you hear about these things that happen, then all of a sudden it's like it just keeps happening, or else maybe the media just keeps reporting it. I don't know. I don't know.
+I know. Well, on the paper because I'm originally from Southern California, so in the paper it keeps saying this is the worst mass murder in the history of Hawaii.
+
+[00:29:17] Art Bell:  
+Yep.
+
+[00:29:17] Caller 2 (Cat):  
+But I mean, what makes me nervous is it's like the chain reaction, you know, that comes from something like this. I mean, you hear about these things that happen, then all of a sudden it's like it just keeps happening, or else maybe the media just keeps reporting it. I don't know. I don't know.
 
 [00:29:32] Art Bell:  
 No, no, these things, with regard to their frequency, are common to modern life.

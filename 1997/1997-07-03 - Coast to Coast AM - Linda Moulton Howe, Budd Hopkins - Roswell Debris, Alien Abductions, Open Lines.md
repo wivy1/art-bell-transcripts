@@ -543,10 +543,10 @@ Absolutely, you're absolutely right. No, that's that is the report. People, and 
 She, how did you manage to put all this together so quietly?
 
 [01:14:00] Budd Hopkins:  
-Well, what happened is when I worked with this woman Linda Cortile, and we explored this her experience. Everything she remembered under hypnosis, which was that she was floated out this window and lifted up into the craft. She didn't see anything out the window. She was just except the blue beam of light around her. In actual fact, as we discovered later from the witnesses, there was one alien above her and two below her, and she was in a fixed position in between, with her in a paralyzed state, and her head couldn't move. So she's staring straight ahead and didn't see any other aliens. So she was lifted up into the craft, and a fairly it sounds a little wild to say this routine series of medical quasi medical experiments or test procedures took place, and then she was returned. So there was never any sense that we had witnesses, or b that there were aliens above and below her in midair. How
+Well, what happened is when I worked with this woman Linda Cortile, and we explored this her experience. Everything she remembered under hypnosis, which was that she was floated out this window and lifted up into the craft. She didn't see anything out the window. She was just except the blue beam of light around her. In actual fact, as we discovered later from the witnesses, there was one alien above her and two below her, and she was in a fixed position in between, with her in a paralyzed state, and her head couldn't move. So she's staring straight ahead and didn't see any other aliens. So she was lifted up into the craft, and a fairly it sounds a little wild to say this routine series of medical quasi medical experiments or test procedures took place, and then she was returned. So there was never any sense that we had witnesses, or b that there were aliens above and below her in midair.
 
 [01:15:07] Art Bell:  
-Did the story develop? In other words, did you hear first from her?
+How did the story develop? In other words, did you hear first from her?
 
 [01:15:11] Budd Hopkins:  
 Well, I heard the story first from her about that incident, you know, because I'd been working with her on other things.
@@ -2176,10 +2176,10 @@ I have something here-an article. I got a few things, if you don't mind. I don't
 Great,
 
 [02:48:30] Caller 25 (Robert):  
-And that was back in the latter part of '95. I've never heard another word about
+And that was back in the latter part of '95. I've never heard another word about it.
 
 [02:48:34] Art Bell:  
-It. Just let me run right out and get some goat's milk. Yum.
+Just let me run right out and get some goat's milk. Yum.
 
 [02:48:37] Caller 25 (Robert):  
 I just wonder, with all of these animal mutilations, all this secrecy, is it possible that these companies are actually, quietly, without the red tape, running checks through the blood of various animals in different parts of the world for reasons such as this?

@@ -394,7 +394,13 @@ We'll get back to you right after the break. You're listening to the annual Ghos
 Want to take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [00:22:51] Art Bell:  
-By the way, this is the original, the very original of this. Welcome to the Halloween 2003 Ghost to Ghost program. In a moment, we continue. Incidentally, you might want to check out the webcam photograph this evening. It's pretty neat. There's no way my wife Ramona though can look devilish. She's just beautiful, even when she actually sits there and puts on a face and tries to look devilish. She's actually she's just beautiful no matter what. So you might take a look though. And now back to our friend with his dog. Yes, sir, continue please. Yes.
+By the way, this is the original, the very original of this. Welcome to the Halloween 2003 Ghost to Ghost program. In a moment, we continue. Incidentally, you might want to check out the webcam photograph this evening. It's pretty neat. There's no way my wife Ramona though can look devilish. She's just beautiful, even when she actually sits there and puts on a face and tries to look devilish. She's actually she's just beautiful no matter what. So you might take a look though. And now back to our friend with his dog. Yes, sir, continue please.
+
+[00:23:34] Caller 2 (Eric):  
+Yes.
+
+[00:23:35] Art Bell:  
+Yes.
 
 [00:23:38] Caller 2 (Eric):  
 So let's see. I think I was just saying that my next door neighbor, the old lady, had been telling me that a newlywed couple back in the 1950s they purchased my house, and shortly after that the husband was killed in a car accident just a couple blocks from the home, and a neighbor apparently found out about that right away, and she rushed to get the wife just a few minutes after it happened. And she arrived on the scene, and she found her husband's body. It was decapitated, and it was a very grisly experience.
@@ -460,10 +466,10 @@ Yeah.
 So, the first thing that I had that happened to me, the first unit that I was assigned to, and I did work in the psychiatric unit, which was stationed on the third floor.
 
 [00:27:30] Art Bell:  
-Strange enough, anyway. Yes, I was a medic in the Air Force.
+Strange enough, anyway. Yes, I was a medic in the Air Force. Thank you.
 
 [00:27:34] Caller 3 (Rob):  
-Thank you. Really?
+Really?
 
 [00:27:34] Art Bell:  
 Yeah.
@@ -1810,7 +1816,7 @@ There he was. That bird took you to the grave.
 That bird led me to his grave.
 
 [01:41:46] Art Bell:  
-Huh. Yeah, I see why you winced a little bit at White Bird.
+Uh-huh. Yeah, I see why you winced a little bit at White Bird.
 
 [01:41:49] Caller 16 (Peter):  
 Yeah.

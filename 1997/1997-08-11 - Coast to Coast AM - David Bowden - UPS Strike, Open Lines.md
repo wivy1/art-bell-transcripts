@@ -577,6 +577,9 @@ They start at $8 an hour.
 [00:47:38] Art Bell:  
 8 bucks an hour.
 
+[00:47:39] Caller 3:  
+That's correct.
+
 [00:47:39] Caller 6:  
 8 bucks an hour. That's correct. And then they work their way up. They have to go through a progression. In, I think we have a few drivers that are pre-loaders that also drive air routes, and they're working. I mean, we have five of them, and they work an average of 41 hours a week, and they're part time, and they're drawing part-time benefits. And also, there's a few things on this contract that I think a lot of people don't realize on this new contract that they're offering.
 
@@ -662,7 +665,13 @@ All right. So the advice you would both give your union is go ahead and let ther
 Correct.
 
 [00:52:33] Caller 6:  
-Also, let me point out one thing on this new contract, and that is that UPS, in sort of a roundabout way, on a part timer they're offering them $1 an hour raise plus a $1,500 bonus. Okay. And when you're a part timer and you're going to school, $1,500 is a lot of money. You bet. So if you know it's I'm not saying this is what they're doing, but it's almost like buying a vote. You know, if you think about it. I mean, in sort of a roundabout way, it is. But I still think it would be defeated if it was put out for a vote. Well, rather it be that way than let Bill Clinton.
+Also, let me point out one thing on this new contract, and that is that UPS, in sort of a roundabout way, on a part timer they're offering them $1 an hour raise plus a $1,500 bonus. Okay. And when you're a part timer and you're going to school, $1,500 is a lot of money.
+
+[00:52:52] Art Bell:  
+You bet.
+
+[00:52:53] Caller 6:  
+So if you, you know, it's - I'm not saying this is what they're doing, but it's almost like buying a vote. You know, if you think about it. I mean, in sort of a roundabout way, it is. But I still think it would be defeated if it was put out for a vote. Well, rather it be that way than let Bill Clinton.
 
 [00:53:09] Art Bell:  
 I would think that the longer time goes by.
@@ -1745,10 +1754,22 @@ Yes, sir.
 I'm a driver, a full-time driver. I was the first one and the only one to come in my center, and all this bashing, I just don't understand because nobody knows what they're standing out there for. We don't know what's in the contract. There's hundreds of issues in the contract. We haven't seen the contract that the union has offered UPS. UPS showed us what they were prepared to give. Everybody, you know, everybody's so angry and everybody's so hateful. If the job was that bad, they could just leave. They don't keep, we don't keep nobody there hostage. And I don't know what's going. I mean, it's unreal.
 
 [02:04:54] Art Bell:  
-Well, there is a lot of hate and anger on both sides. And what I, my only opinion is the one I just gave, and that is that it's time for intervention. And for the sake of absolutely,
+Well, there is a lot of hate and anger on both sides. And what I, my only opinion is the one I just gave, and that is that it's time for intervention. And for the sake of us -
 
 [02:05:04] Caller 17:  
-Because there's guys out there that worked with guys for years that are trying to kill the guy that's next to him because he came inside. Yeah. And I don't understand what's going on. A guy handed me a piece of paper the other day through the fence, and one a couple of things here that they're saying that they do not want UPS to have control over is if you can be immediately fired without a warning letter for certain things. Well, the union wants these guys that have violent acts of threats toward another employee, sexual harassment, without being immediately terminated. I don't understand how could you guys even vote for something like that? Self contracting, we voted into the last contract, we didn't even know it. We didn't have a clue.
+Absolutely, because there's guys out there that worked with guys for years that are trying to kill the guy that's next to him
+
+[02:05:10] Art Bell:  
+Yeah.
+
+[02:05:11] Caller 17:  
+because he came inside.
+
+[02:05:12] Art Bell:  
+Yeah.
+
+[02:05:13] Caller 17:  
+And I don't understand what's going on. A guy handed me a piece of paper the other day through the fence, and one a couple of things here that they're saying that they do not want UPS to have control over is if you can be immediately fired without a warning letter for certain things. Well, the union wants these guys that have violent acts of threats toward another employee, sexual harassment, without being immediately terminated. I don't understand how could you guys even vote for something like that? Self contracting, we voted into the last contract, we didn't even know it. We didn't have a clue.
 
 [02:05:54] Art Bell:  
 So you're saying you don't think the issues are out there and the membership doesn't understand what they're striking for?
@@ -1874,7 +1895,19 @@ And I don't understand why Mr. Carey won't allow these people to vote on it.
 Well, I can tell you what I have discerned. I think the earlier caller's nailed it. They said, "Look, there's a lot of people out there, part timers. They've been working two or three years. They might work another year or two. They're not going to be career employees. There's a lot of them, and they would probably vote to go back to work."
 
 [02:11:43] Caller 19:  
-I understand that, and from what I understand is, I have a friend who is a personnel manager for UPS, and what they do is they hire college kids for their part time. Sure. What they do is they groom them for management.
+I understand that, and from what I understand is, I have a friend who is a personnel manager for UPS, and what they do is they hire college kids
+
+[02:11:53] Art Bell:  
+Mm-hmm.
+
+[02:11:54] Caller 19:  
+for their part time.
+
+[02:11:55] Art Bell:  
+Sure.
+
+[02:11:55] Caller 19:  
+What they do is they groom them for management.
 
 [02:11:57] Art Bell:  
 Right.
@@ -2075,7 +2108,13 @@ It's a pleasure to talk to you. I've been listening to you for a couple of years
 Well, thanks. I'm just different, I guess.
 
 [02:24:55] Caller 22:  
-Well, I'd like to get to the point about not presenting the contract to the rank and file for a vote. Yes. I am a union member. I have some binding arbitration going on myself right now. But I think the gist of the point of this is that unions are basically purely representational, somewhat like the government we have right now. Just as we wouldn't send the budget amendment to the American people for a vote, and we wouldn't send the flag burning issue, say, to the American people for a vote. Union members, rank and file people, elect people to represent them. It is true in these issues.
+Well, I'd like to get to the point about not presenting the contract to the rank and file for a vote.
+
+[02:25:04] Art Bell:  
+Yes.
+
+[02:25:05] Caller 22:  
+I am a union member. I have some binding arbitration going on myself right now. But I think the gist of the point of this is that unions are basically purely representational, somewhat like the government we have right now. Just as we wouldn't send the budget amendment to the American people for a vote, and we wouldn't send the flag burning issue, say, to the American people for a vote. Union members, rank and file people, elect people to represent them. It is true in these issues.
 
 [02:25:37] Art Bell:  
 Yep.

@@ -643,7 +643,13 @@ You saw that show?
 No, I didn't see the show, but I heard it on your show.
 
 [00:30:40] Art Bell:  
-Right. Okay. All right. Anyway, listen. Your opportunity has arrived to make prediction number lucky seven.
+Right. Okay. All right. Anyway, listen. Your opportunity has arrived
+
+[00:30:44] Caller 7 (Linda):  
+Okay.
+
+[00:30:44] Art Bell:  
+to make prediction number lucky seven.
 
 [00:30:46] Caller 7 (Linda):  
 Oh, that's great. That's even perfect.
@@ -2764,13 +2770,31 @@ Ah, I got a prediction for you.
 I used to live in a place called Blue Ridge Summit. Do you know where that is?
 
 [02:06:19] Caller 36 (Chris):  
-Yeah. Yes, I do. Yeah. I've been many times.
+Yeah.
+
+[02:06:19] Art Bell:  
+Yeah.
+
+[02:06:20] Caller 36 (Chris):  
+Yes, I do.
+
+[02:06:21] Art Bell:  
+Yeah.
+
+[02:06:21] Caller 36 (Chris):  
+I've been many times.
 
 [02:06:22] Art Bell:  
 What a place! I've lived right up on the mountaintop near where the president flies to. Anyway.
 
 [02:06:27] Caller 36 (Chris):  
-Yeah. Yeah. Howard Stern's girlfriend gets pregnant. You like Howard?
+Yeah.
+
+[02:06:29] Art Bell:  
+Yeah.
+
+[02:06:30] Caller 36 (Chris):  
+Howard Stern's girlfriend gets pregnant. Do you like Howard?
 
 [02:06:37] Art Bell:  
 Yes, I like that one. That's a good one. Ah, yeah. I'm putting it down right now.

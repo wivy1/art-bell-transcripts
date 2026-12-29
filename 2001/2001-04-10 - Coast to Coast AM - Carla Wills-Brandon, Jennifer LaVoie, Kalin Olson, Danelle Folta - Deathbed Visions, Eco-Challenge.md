@@ -1937,10 +1937,16 @@ Well, on this island, 100 years ago, we suffered the greatest natural disaster. 
 Yes.
 
 [02:21:35] Carla Wills-Brandon:  
-And so apparitions are incredibly common around here. I mean, anybody who lives in an old house has a story to tell about a lingering apparition. Now, some theories suggest that that's like an imprint, almost like a hologram. That's not really a spirit, but it's an imprint, sort of like a photograph. Whereas in other situations, there are groups of individuals around here who actually go to these homes and they take photographs, and these photographs are just incredible. And I've actually done some of these photographing deals myself. Some of these apparition spirits, ghosts, lingering souls, seem to communicate and know what's going on in the here and now. So there are a variety of different levels of spirit.
+And so apparitions are incredibly common around here. I mean, anybody who lives in an old house has a story to tell about a lingering apparition. Now, some theories suggest that that's like an imprint, almost like a hologram. That's not really a spirit, but it's an imprint, sort of like a photograph. Whereas in other situations, there are groups of individuals around here who actually go to these homes and they take photographs, and these photographs are just incredible. And I've actually done some of these photographing deals myself. Some of these apparition spirits, ghosts, lingering souls, seem to communicate and know what's going on in the here and now. So there are a variety of different levels of spirit, in my opinion.
 
 [02:22:24] Art Bell:  
-Well, that's exactly where I was going to go. Yeah. I have run into two kinds of ghost stories. One is the sort of ghost story that you hear where somebody is doing something again and again and again. Maybe a hanging themselves or some violent death seems to bring this on a lot. They're doing some repetitive action. A woman in a white dress is seen walking down a lonely road late at night, again and again and again and again in some repetitive tape loop of hell. It must be. You would imagine that.
+Well, that's exactly where I was going to go.
+
+[02:22:27] Carla Wills-Brandon:  
+Yeah.
+
+[02:22:28] Art Bell:  
+I have run into two kinds of ghost stories. One is the sort of ghost story that you hear where somebody is doing something again and again and again. Maybe a hanging themselves or some violent death seems to bring this on a lot. They're doing some repetitive action. A woman in a white dress is seen walking down a lonely road late at night, again and again and again and again in some repetitive tape loop of hell. It must be. You would imagine that.
 
 [02:22:59] Carla Wills-Brandon:  
 Oh, definitely.

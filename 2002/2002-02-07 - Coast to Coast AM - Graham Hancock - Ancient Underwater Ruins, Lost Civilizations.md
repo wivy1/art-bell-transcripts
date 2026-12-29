@@ -1128,13 +1128,25 @@ Well, you'd be certainly to be commended for not only talking and researching as
 No, as far as I'm concerned, I've seen a lot more evidence on this than has so far been made public. And by the way, the story of the Indian underwater cities is hardly known about at all in the U.S. I think you must be one of the first shows to be talking about it.
 
 [01:54:16] Art Bell:  
-Believe me, you're absolutely correct. Now we were aware of it; we'd had the headlines fairly recently, but no details, Graham.
+Believe me, you're absolutely correct. Now we were aware of it; we'd had the headlines fairly recently,
+
+[01:54:24] Graham Hancock:  
+Yeah.
+
+[01:54:24] Art Bell:  
+But no details, Graham.
 
 [01:54:26] Graham Hancock:  
 Yeah, that's right. The story just hasn't been picked up in the U.S. for some reason. But it will be. It'll gradually start dawning on people.
 
 [01:54:39] Art Bell:  
-Well, same deal with one in Cuba. The story is there if you have the right people doing the research, but it's not hitting. Well, it did briefly hit CNN, just briefly, but you know, it's just not being embraced yet?
+Well, same deal with one in Cuba. The story is there if you have the right people doing the research,
+
+[01:54:46] Graham Hancock:  
+Mm.
+
+[01:54:46] Art Bell:  
+But it's not hitting. Well, it did briefly hit CNN, just briefly, but you know, it's just not being embraced yet?
 
 [01:54:55] Graham Hancock:  
 Yeah, that's right, and it's very difficult to embrace. See, what happens is if somebody wanting to run a news item on this on the TV rings up some academic expert and says, "Well, what do you think of this story?" He's going to say, "Ah, it's rubbish. Forget about it."

@@ -1373,7 +1373,13 @@ Well, as a matter of fact, I have decided to come out with some of that, and I g
 So you were talked to?
 
 [01:24:52] Travis Walton:  
-Yeah, more than once by people that I feel represented probably a government agency, certainly some organization that's intent on discrediting this case and the subject in general.
+Yeah, more than once by people that I feel represented probably a government agency, certainly some organization
+
+[01:25:02] Art Bell:  
+Fascinating.
+
+[01:25:02] Travis Walton:  
+That's intent on discrediting this case and the subject in general.
 
 [01:25:08] Art Bell:  
 All right, Travis. Somebody else wants to know what sense of these creatures, the two types, did you have? Did you have any sense that they were not wanting to harm you? In other words, trying to relax you, or did you think they were demonic or evil? What sense did you have?

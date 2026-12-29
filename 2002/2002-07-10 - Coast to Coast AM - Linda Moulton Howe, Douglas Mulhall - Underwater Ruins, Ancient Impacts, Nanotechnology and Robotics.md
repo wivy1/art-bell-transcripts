@@ -377,7 +377,13 @@ Viruses do that, don't they?
 Any many living organisms do that, but actually there's a fine difference here, and that this brings us to the third part, and that is assembly, and that is these little self-replicating mechanisms being able to put themselves together into larger machines that assemble themselves, and that is exactly again what DNA does with the human body. It instructs different cells to organize themselves in different ways to create a human being or any other type of living entity. Except,
 
 [00:54:39] Art Bell:  
-But they're imperfect machines because of a number of things from our point of view, I mean, we get disease, we die, we have mortality. So, from our point of view, in some ways, it's an imperfect process. Absolutely. Okay, so.
+But they're imperfect machines because of a number of things from our point of view, I mean, we get disease, we die, we have mortality. So, from our point of view, in some ways, it's an imperfect process.
+
+[00:54:57] Douglas Mulhall:  
+Absolutely.
+
+[00:54:57] Art Bell:  
+Okay, so.
 
 [00:54:58] Douglas Mulhall:  
 And the argument goes that a more exact way of doing it is electronic and mechanical. So most people, when they hear about nanotechnology today, they think, "Oh, it's biology." But actually, this part of it is much more directed towards computing and electronics and mechanical replication. So, although I use DNA as an example, that would be in some ways the ultimate of what nanotechnologists are trying to do.

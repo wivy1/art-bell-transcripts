@@ -361,7 +361,19 @@ How are you? This is Desert Chad from San Francisco.
 Yes.
 
 [00:26:49] Caller 6 (Desert Chad):  
-Yes. The other night, George had a guest on talking about the giant triangles that are being seen over the populated areas, like over the freeways, over the cities. Yes. Do you remember back in, I think it was like ninety eight. You took a call from a guy, who was claiming to be from Area 51. He was running. It sounded like he was out of breath, and he was warning us about these black triangles. We're going to be seeing.
+Yes. The other night, George had a guest on talking about the giant triangles that are being seen over the populated areas, like over the freeways,
+
+[00:26:56] Art Bell:  
+Yeah.
+
+[00:26:57] Caller 6 (Desert Chad):  
+over the cities.
+
+[00:26:57] Art Bell:  
+Yes.
+
+[00:26:58] Caller 6 (Desert Chad):  
+Do you remember back in, I think it was like ninety eight. You took a call from a guy, who was claiming to be from Area 51. He was running. It sounded like he was out of breath, and he was warning us about these black triangles. We're going to be seeing.
 
 [00:27:09] Art Bell:  
 Yes.
@@ -619,7 +631,13 @@ I guess my only question about electric cars would be, it's interesting, but you
 It's about a penny per mile to run a small vehicle. Do you have no golf cart or anything like that?
 
 [00:37:37] Art Bell:  
-No, I have some small electric. Oh, I don't know what you'd call them. Scooters? Yeah, scooters. I guess
+No, I have some small electric. Oh, I don't know what you'd call them.
+
+[00:37:41] Caller 12:  
+Scooters?
+
+[00:37:42] Art Bell:  
+Yeah, scooters, I guess.
 
 [00:37:44] Caller 12:  
 Those things are like next to nothing. You have to realize a car weighs under 2,000 pounds is about a penny a mile to run. If you get a 4,000-pound vehicle, it's about two cents per mile.
@@ -889,7 +907,13 @@ Well, I think they talk themselves out of it working. I think that they put toge
 Or could they have discontinued the one program publicly and you know sort of had it reborn as a black ops type thing that we're just simply not hearing about any more than we heard about the first program when it was underway?
 
 [01:09:54] Lynne McTaggart:  
-I mean, it's very possible. I think that this is what the government does. I mean, we have evidence for that in the you know the Stargate program and evidence since that you know that this is the kind of thing they do if they have something very sensitive and they're concerned about all of us out here being able to use that same ability. Yes. Then they keep it quiet.
+I mean, it's very possible. I think that this is what the government does. I mean, we have evidence for that in the you know the Stargate program and evidence since that you know that this is the kind of thing they do if they have something very sensitive and they're concerned about all of us out here being able to use that same ability.
+
+[01:10:15] Art Bell:  
+Yes.
+
+[01:10:15] Lynne McTaggart:  
+Then they keep it quiet.
 
 [01:10:17] Art Bell:  
 Indeed.

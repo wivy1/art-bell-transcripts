@@ -1511,10 +1511,13 @@ I don't, because I don't know.
 Arp got totally thrown out of astronomy because.
 
 [02:23:18] Art Bell:  
-All right, caller, let him respond. You said, "Do you know what I'm talking about?" Yeah.
+All right, caller, let him respond. You said, "Do you, do you know what I'm talking about?"
+
+[02:23:23] Caller 12 (Walt):  
+Yeah, okay.
 
 [02:23:24] Richard Massey:  
-No, actually, no, I don't, and I don't think NASA really are in the habit of blanking out patches of the universe and sort of putting secret signs over certain portions of the sky. That we really are out there to try and understand what's going on, and you know, we really we honestly do have the best intentions to try and understand for ourselves. I mean, we become scientists because we're curious about these things, so we don't want to hide things away. And you're right that the way that we that progress is usually made is by finding things that don't fit the current picture, and therefore we have to go and rearrange the current picture. In terms of the sort of redshift of quasars in particular galaxies, we do know that just like a Doppler effect, if the sort of source the quasar is moving and it might well be moving within a galaxy, it might have its own velocity, then that does add to the redshift. That just the redshift can be caused by the universe expanding and also by things moving, just as we're all familiar with the Doppler shift of a passing police siren. And so we do know that objects that are moving have their own redshift and therefore change the relate change the redshift distance relationship a little bit.
+So, no, actually, no, I don't, and I don't think NASA really are in the habit of blanking out patches of the universe and sort of putting secret signs over certain portions of the sky. That we really are out there to try and understand what's going on, and you know, we really we honestly do have the best intentions to try and understand for ourselves. I mean, we become scientists because we're curious about these things, so we don't want to hide things away. And you're right that the way that we that progress is usually made is by finding things that don't fit the current picture, and therefore we have to go and rearrange the current picture. In terms of the sort of redshift of quasars in particular galaxies, we do know that just like a Doppler effect, if the sort of source the quasar is moving and it might well be moving within a galaxy, it might have its own velocity, then that does add to the redshift. That just the redshift can be caused by the universe expanding and also by things moving, just as we're all familiar with the Doppler shift of a passing police siren. And so we do know that objects that are moving have their own redshift and therefore change the relate change the redshift distance relationship a little bit.
 
 [02:24:40] Art Bell:  
 All right, John in Ohio, you're on with Professor Richard Massey.

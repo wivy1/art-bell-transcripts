@@ -1448,7 +1448,13 @@ Yeah, if you could maybe clarify one. I heard the last part of his call.
 Oh, all right. Well, then thank you for the call. But obviously, you're not going to be able to reasonably comment on it. I I swear I'd play it. I'd play it back if I had the ability to do that. I should have recorded it so I could do exactly that. Darn. Well, we do have it, of course, at the network, and it could be played back from there, but not tonight as the recording continues. East of the Rockies, you're on the air. Hello.
 
 [01:20:43] Caller 20 (Mike):  
-Hi. Hi. This is Mike from Flint.
+Hi.
+
+[01:20:43] Art Bell:  
+Hi.
+
+[01:20:44] Caller 20 (Mike):  
+This is Mike from Flint.
 
 [01:20:45] Art Bell:  
 Hello, Mike.

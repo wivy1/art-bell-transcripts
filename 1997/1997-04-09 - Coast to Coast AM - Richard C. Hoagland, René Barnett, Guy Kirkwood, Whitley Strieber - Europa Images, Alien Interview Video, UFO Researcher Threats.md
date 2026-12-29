@@ -1189,10 +1189,10 @@ Oh, of course.
 So a statement like that is obviously not based on any scientific knowledge at all. And you would think that someone in the position that this man was supposed to be in, if the video was real, would have enough basic scientific knowledge not to make a statement as silly as that.
 
 [01:17:20] Art Bell:  
-So it's a giant mixed bag. Yeah, it is a
+So it's a giant mixed bag.
 
 [01:17:23] Whitley Strieber:  
-Mixed bag.
+Yeah, it is a mixed bag.
 
 [01:17:23] Art Bell:  
 And let me tell you something, Whitley. When I get various photographs, and I get them all the time from people, some that seem very genuine, some seem like obvious hoaxes. I put them all up. That's my attitude. I put them up on the website and let people decide for themselves.

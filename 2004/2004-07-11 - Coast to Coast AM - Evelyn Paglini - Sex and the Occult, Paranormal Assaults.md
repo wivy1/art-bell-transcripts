@@ -90,10 +90,10 @@ That's right. That's how it goes.
 And my friend who lives in St. Pete had you know sent me a sympathy card already and everything, and I called her and told her I was so excited. You know, Maggie is back. Maggie is back.
 
 [00:25:50] Art Bell:  
-You know, non-animal people, hon, they don't understand. You know, they hear stuff like sympathy card and all the rest of that, and they go, "Oh my God, it's just an animal." They but they don't understand. Only they really
+You know, non-animal people, hon, they don't understand. You know, they hear stuff like sympathy card and all the rest of that, and they go, "Oh my God, it's just an animal." They but they don't understand. Only animal-
 
 [00:26:02] Caller 1 (Joy):  
-Don't.
+They really don't.
 
 [00:26:03] Art Bell:  
 Only animal people can understand. Thank you very much. It's equivalent to losing a family member. You know, no, no, it isn't. It is losing a family member, and I know all the non-pet people out there go, "Oh, jeez," but it's true. Believe me, it's true. Wildcard line, you're on the air.
@@ -972,10 +972,13 @@ But that's natural love enhanced, right?
 That's natural love enhanced.
 
 [01:15:41] Art Bell:  
-But if you're essentially going against a
+But if you're essentially-
 
-[01:15:45] Evelyn Paglini:  
-Person's free will, you have to continue it.
+[01:15:44] Evelyn Paglini:  
+Going against a person's free will, you have to continue it.
+
+[01:15:45] Art Bell:  
+Forcing. Forcing.
 
 [01:15:47] Art Bell:  
 Yes, if you're forcing somebody, then you've got to reinforce it. How? How often? For example,
@@ -1761,10 +1764,10 @@ It's a four-hour crash course in the craft, and then they get into the introduct
 And it comes in what form? Is on a
 
 [02:04:42] Evelyn Paglini:  
-In a cassette tape or a CD
+In a cassette tape or a CD.
 
-[02:04:44] Art Bell:  
-Or a CD?
+[02:04:43] Art Bell:  
+Cassette tape or a CD?
 
 [02:04:45] Evelyn Paglini:  
 Yeah.

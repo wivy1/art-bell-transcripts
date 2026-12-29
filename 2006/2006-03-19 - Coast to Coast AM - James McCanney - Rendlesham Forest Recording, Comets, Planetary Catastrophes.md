@@ -680,19 +680,37 @@ Those are calcium, aluminum, and what are the -
 Calcium, calcium, and aluminum?
 
 [00:46:24] James McCanney:  
-Yeah, and they are formed under extreme high temperatures, and then they found other materials that were. Let me read
+Yeah, and they are formed under extreme high temperatures, and then they found other materials that were. Let me read kind of a laundry list.
 
 [00:46:34] Art Bell:  
-Kind of a lot of this. No, no, no. Wait a minute. Now, most of the time, if you boil water, usually you don't get aluminum. Do you?
+No, no, no. Wait a minute. Now, most of the time, if you boil water, usually you don't get aluminum.
 
 [00:46:43] James McCanney:  
-No. In a composite form with other materials. So these are little like pebbles, micro pebbles, pebbles of minerals,
+No.
+
+[00:46:43] Art Bell:  
+Do you?
+
+[00:46:44] James McCanney:  
+No, and in a -
+
+[00:46:44] Art Bell:  
+No?
+
+[00:46:45] James McCanney:  
+In a composite form with other materials. So these are little like pebbles, micro pebbles,
+
+[00:46:54] Art Bell:  
+Pebbles.
+
+[00:46:54] James McCanney:  
+Of minerals.
 
 [00:46:56] Art Bell:  
-Pebbles. Minerals.
+Pebbles of minerals.
 
-[00:46:57] James McCanney:  
-That you would find, for example, in a volcanic area or something like that. In the -
+[00:46:56] James McCanney:  
+Minerals that you would find, for example, in a volcanic area or something like that. In the -
 
 [00:47:04] Art Bell:  
 Well, it still doesn't sound like water.
@@ -832,10 +850,10 @@ And so now we have a formed over here, flew over there, and it kind of rings of 
 Sounds like there was a lot of gaseous wind.
 
 [00:55:18] James McCanney:  
-Oh, Art!
+Oh, Art! Well, it's getting -
 
 [00:55:23] Art Bell:  
-Well, it's just trying to help you.
+Just trying to help you.
 
 [00:55:24] James McCanney:  
 Yes, yes, I appreciate that, but it's really the big question now to me is why are they riding this extinct dinosaur and bringing it back? That is the big question. We've talked about this before on the air. Why are they? I believe that there was sufficient data that I had in like '79 when I was happened to be at Cornell. I felt there was plenty of data at that time to conclusively say that the dirty snowball comet model couldn't possibly be true. And now we have all of this piled on top of it, and they are still sticking to their story.
