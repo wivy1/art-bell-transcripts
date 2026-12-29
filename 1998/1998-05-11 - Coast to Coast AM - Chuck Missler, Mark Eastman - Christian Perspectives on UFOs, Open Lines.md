@@ -1348,7 +1348,19 @@ Except in our linear measurement time world.
 Exactly. We measure time here because we're confined to our particular domain of the cosmos. We have a gravitational field that gives us the sense of time that we have.
 
 [01:42:04] Art Bell:  
-All right. You say these beings are interdimensional. Yes. Because of apparent evidence that they can materialize, dematerialize, morph, travel at speeds impossible for physical craft, 25,000 miles an hour and so forth through the atmosphere, that kind of thing. Is that correct?
+All right. You say these beings are interdimensional.
+
+[01:42:07] Mark Eastman:  
+Yes.
+
+[01:42:07] Art Bell:  
+Because of apparent evidence
+
+[01:42:11] Mark Eastman:  
+Yes.
+
+[01:42:11] Art Bell:  
+that they can materialize, dematerialize, morph, travel at speeds impossible for physical craft, 25,000 miles an hour and so forth through the atmosphere, that kind of thing. Is that correct?
 
 [01:42:22] Mark Eastman:  
 That is correct.
@@ -1513,7 +1525,19 @@ According to the Bible, Adam knew in quotes his wife Eve, and conceived and then
 Cain and Abel and a lot of.
 
 [02:00:08] Art Bell:  
-Then after his brother Abel, after Abel's death, Cain was banished to Nod, where he knew again in quotes his wife and begot Enoch. Sure. Where did Cain's wife come from? Adam and Eve. It didn't say he knew his sister.
+Then after his brother Abel, after Abel's death, Cain was banished to Nod, where he knew again in quotes his wife and begot Enoch.
+
+[02:00:17] Chuck Missler:  
+Sure.
+
+[02:00:17] Art Bell:  
+Where did Cain's wife come from?
+
+[02:00:20] Chuck Missler:  
+From Adam and Eve.
+
+[02:00:20] Art Bell:  
+It didn't say he knew his sister.
 
 [02:00:22] Chuck Missler:  
 I know, but obviously he did because Adam and Eve had many children.
@@ -1666,7 +1690,13 @@ If we're on the net, it's alienencounters.com.
 Is it really?
 
 [02:11:01] Mark Eastman:  
-And the link there's a there's two links to Chuck's website and my website up on your website there, Art. Oh yes. Yes. So.
+And the link there's a there's two links to Chuck's website and my website up on your website there, Art, for tonight's guest.
+
+[02:11:07] Art Bell:  
+Oh yes.
+
+[02:11:07] Mark Eastman:  
+So.
 
 [02:11:08] Art Bell:  
 All right. We are going to return to the subject in one moment, but I am told that I should not let Chuck Missler get away without commenting on the Y2K problem. I've got so many guests who are so interested in this problem, Chuck. How serious, honestly, is this Y2K thing?

@@ -122,7 +122,13 @@ Well, if there can be shadow people, then why not shadow cats?
 I know. It just it's weird. I don't know. I mean, do you think it was? I mean, something. I mean, do you really think it was a shadow cat? Is that possible?
 
 [00:35:48] Art Bell:  
-Well, yes, but you're the witness. So the question is, do you think it's possible? Is that what it was? You saw it. I didn't. Could it be? I can answer. Yes. You can. You should be able to tell us.
+Well, yes, but you're the witness. So the question is, do you think it's possible? Is that what it was? You saw it. I didn't. Could it be?
+
+[00:35:55] Caller 2 (Lindsay):  
+I think-
+
+[00:35:55] Art Bell:  
+I can answer yes. You can. You should be able to tell us.
 
 [00:35:58] Caller 2 (Lindsay):  
 I think so. I really think so. But I just wanted to tell you about that. I thought since you have cats and stuff.
@@ -221,7 +227,13 @@ Your card appears on the other side of glass. This is in a restaurant where peop
 Yeah, well that that sounds like a magician's trick. Thank you. That sounds like a magician's trick, right? But not the levitation thing. Now, if his claim is that he actually levitates, really, really, really levitates, then I want to speak to him. If his claim is that he's just very good magician and that it is a trick, I'm talking about his claim now, not what you think, because I know some of you think he's the absolute legit real thing. Others think he's a trickster magician. I'd be interested in what he has to say, and it would be you got to admit it would be an interesting interview to see what claims he actually makes. So Blaine, people, tell Mr. Blaine I would like to speak with him. If you know his email address or how to get hold of his production company or his whoever, just pass along that Art Bell's looking for David Blaine. We'll see. We'll see. I definitely would like to hear what he has to say. West of the Rockies, you are on the air. Good morning. I think we just missed them. East of the Rockies, you're on the air. Good morning.
 
 [00:41:20] Caller 4 (Donna):  
-Yes. Hi. Hi. Hi. I've been trying to get to this line for a while now.
+Yes. Hi.
+
+[00:41:21] Art Bell:  
+Hi.
+
+[00:41:21] Caller 4 (Donna):  
+Hi. I've been trying to get to this line for a while now.
 
 [00:41:24] Art Bell:  
 Well, hallelujah. Here.
@@ -1904,13 +1916,31 @@ Yeah, not like some of our callers in the last seven years. They seem to disappe
 This is an old timer. Well, look, you know, like the song says, forty thousand men and women every day. What's up?
 
 [03:37:50] Caller 12 (Missing Learjet Tim):  
-You know what's up. Yeah. What's up? Last year when you took your predictions,
+You know what's up?
+
+[03:37:51] Art Bell:  
+Yeah.
+
+[03:37:51] Caller 12 (Missing Learjet Tim):  
+Well, uh, what's up? Last year when you took your predictions,
 
 [03:37:57] Art Bell:  
 Yes,
 
 [03:37:57] Caller 12 (Missing Learjet Tim):  
-I think number forty-two, right, is where I played. And what's up? What was your prediction?
+I think number forty-two,
+
+[03:37:59] Art Bell:  
+Right.
+
+[03:38:00] Caller 12 (Missing Learjet Tim):  
+is where I played. And what's up?
+
+[03:38:03] Art Bell:  
+What was your prediction?
+
+[03:38:03] Caller 12 (Missing Learjet Tim):  
+Space station.
 
 [03:38:03] Art Bell:  
 It was yours, right?
@@ -1955,10 +1985,22 @@ Wow. Well, you never know. That's not a high confidence prediction by any means.
 But it was an interesting session by a very at the time a very skilled viewer.
 
 [03:39:31] Art Bell:  
-All right, east of the Rockies, you're on the air with Major Dames. Hi. Hello.
+All right, east of the Rockies, you're on the air with Major Ed Dames. Hi.
+
+[03:39:35] Caller 13 (Ann):  
+Hello?
+
+[03:39:35] Art Bell:  
+Hello!
 
 [03:39:36] Caller 13 (Ann):  
-Hello. Hello. Hello. Oh hi.
+Hello?
+
+[03:39:37] Art Bell:  
+Hello!
+
+[03:39:37] Caller 13 (Ann):  
+Oh hi.
 
 [03:39:38] Art Bell:  
 Oh hi.

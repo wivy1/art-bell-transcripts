@@ -676,11 +676,8 @@ Yeah, yeah.
 [00:43:34] Art Bell:  
 And good. I mean, it was good and bad.
 
-[00:43:36] Unknown Speaker 3:  
-Turns
-
-[00:43:37] Michael Marcum:  
-Through experience.
+[00:43:36] Michael Marcum:  
+Best way to learn's through experience.
 
 [00:43:38] Art Bell:  
 Yeah, and so at this point, you're out of jail. You want to build something even bigger and better. And there was a good aspect of your being on the show. I mean, you got donations, you got money from people, and help from people. You got some. I believe you got some transformers, right?
@@ -1549,7 +1546,7 @@ All your long stories are I'm noticing short. So we've got a good long show not 
 [01:31:49] Leo Ashcraft (recording):  
 Dark Matter News. I'm Leo Ashcraft.
 
-[01:31:52] Unknown Speaker 4 (recording):  
+[01:31:52] Unknown Speaker 3 (recording):  
 And 1985 is not his year, but Dr. Brown is about to change all that.
 
 [01:31:59] Michael J. Fox (recording):  

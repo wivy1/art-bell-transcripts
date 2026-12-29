@@ -1105,7 +1105,19 @@ Six years ago, on March 16th at 10 minutes to 6 in the evening, it was still lig
 Yes.
 
 [01:14:08] Caller 17:  
-And it had it was like a pulsating. I don't know what it could be like an energy source or something. You could look at it; it was bright, but was it moving? It was standing still, and it had a green forked, like curved tail behind it, just like a comet. You'd think that it was standing still over three fir trees at the end of my driveway.
+And it had it was like a pulsating. I don't know what it could be like an energy source or something. You could look at it; it was bright, but-
+
+[01:14:16] Art Bell:  
+Was it moving?
+
+[01:14:17] Caller 17:  
+It was standing still.
+
+[01:14:19] Art Bell:  
+Ah.
+
+[01:14:19] Caller 17:  
+And it had a green forked, like curved tail behind it, just like a comet. You'd think that it was standing still over three fir trees at the end of my driveway.
 
 [01:14:30] Art Bell:  
 I wouldn't like that.
@@ -1159,7 +1171,19 @@ Because I was trying to, rather than going to my bookshelf and looking, do you k
 Now I should be able to immediately tell you, and I can't. I'm sorry. It'll come to me.
 
 [01:17:44] Caller 18 (Jack):  
-And they stole the idea from Kurt Vonnegut for Soylent Green, by the way. Soylent Green, yeah. I'm thinking about Crossfire. You had Hurricane Hugo in 1989, and I lost my cable for about six weeks. And before that, you know, Crossfire was Tom Braden on the left, and Pat Buchanan, of course, on the right. Yes. And after I got my cable back six weeks later, it was when Michael Kinsley was first there. Do you know what ever happened to Tom Braden?
+And they stole the idea from Kurt Vonnegut for Soylent Green, by the way, it seemed like to me.
+
+[01:17:49] Art Bell:  
+Soylent Green, yeah. Mm-hmm.
+
+[01:17:50] Caller 18 (Jack):  
+I'm thinking about Crossfire. You had Hurricane Hugo in 1989, and I lost my cable for about six weeks. And before that, you know, Crossfire was Tom Braden on the left, and Pat Buchanan, of course, on the right.
+
+[01:18:05] Art Bell:  
+Yes.
+
+[01:18:05] Caller 18 (Jack):  
+And after I got my cable back six weeks later, it was when Michael Kinsley was first there. Do you know what ever happened to Tom Braden?
 
 [01:18:12] Art Bell:  
 I do not, and I only know rumors about Kinsley. Actually,
@@ -1618,7 +1642,13 @@ You do?
 For sure.
 
 [01:42:54] Art Bell:  
-Couldn't it have been though? I mean, the time was right. It could have been. No, huh? Trash, huh?
+Couldn't it have been though? I mean, the time was right. It could have been. No, huh?
+
+[01:43:00] Caller 33:  
+No.
+
+[01:43:00] Art Bell:  
+Trash, huh?
 
 [01:43:01] Caller 33:  
 Yeah, definitely.
@@ -2161,7 +2191,13 @@ And I know a girl from Oregon who went almost to the same thing, so that's why I
 That's incredible. All right, thank you very much. My God, we're cynical out there. Wildcard line, you're on the air. Hello, what do you think of Dolores's story?
 
 [02:02:33] Caller 46:  
-I have to say, it is truth. Really? about five years ago, I about wouldn't believe it. I was pretty naive about the government, but listening to so much talk show lately, I think you you've been
+I have to say, it is truth.
+
+[02:02:36] Art Bell:  
+Really?
+
+[02:02:37] Caller 46:  
+Um, about five years ago, I about wouldn't believe it. I was pretty naive about the government, but listening to so much talk show lately, I think you you've been
 
 [02:02:45] Art Bell:  
 You've been ruined.
@@ -2215,7 +2251,13 @@ Well, mine's a celebrity sighting.
 A celebrity sighting?
 
 [02:04:24] Caller 47 (Jeff):  
-This past Sunday, I was walking down the frozen food aisle of a grocery store here in Salt Lake. Yes. And ran into Margaret Thatcher.
+This past Sunday, I was walking down the frozen food aisle of a grocery store here in Salt Lake.
+
+[02:04:30] Art Bell:  
+Yes.
+
+[02:04:30] Caller 47 (Jeff):  
+And ran into Margaret Thatcher.
 
 [02:04:32] Art Bell:  
 Margaret Thatcher.
@@ -2449,7 +2491,13 @@ And I'm heading off, and I hear I hear my friend fall. You know, he's down along
 Yeah.
 
 [02:10:01] Caller 53 (Todd):  
-So I walk over, and then it wasn't Bruce. Bruce does not smell that bad, just to put it succinctly. Really. The hair stood up on the back of my neck. I was looking for a tree to climb, but because the snow gets pretty deep there in the winter times, the branches they you know are all small and stunted. Scared the heck out of me. I just backed up, took off, turned out I had passed Bruce. It was not Bruce, and basically, I believe we were peeked by a Bigfoot and ended up smelling him.
+So I walk over, and then it wasn't Bruce. Bruce does not smell that bad, just to put it succinctly.
+
+[02:10:09] Art Bell:  
+Really.
+
+[02:10:09] Caller 53 (Todd):  
+Uh, the hair stood up on the back of my neck. I was looking for a tree to climb, but because the snow gets pretty deep there in the winter times, the branches they you know are all small and stunted. Scared the heck out of me. I just backed up, took off, turned out I had passed Bruce. It was not Bruce, and basically, I believe we were peeked by a Bigfoot and ended up smelling him.
 
 [02:10:31] Art Bell:  
 All right, Todd, can you hold on?
@@ -2818,7 +2866,13 @@ But for children, I mean, we could get through those stalks without much trouble
 Sure.
 
 [02:20:25] Caller 64 (Milo):  
-So we kind of crept down this precipice in the dank and dark jungle is the way it felt to us as little children. And we came upon a big, huge slab of rusty steel, leaning up against a you know, just kind of leaning up against the side of the mountain. Yeah. And there was, but there was enough room for us to crawl into the hole that this big slab was covering, and we went in there. And when there was enough light in there, when our eyes adjusted, we found ourselves in this cave, full of little miniature temples, like made out of porcelain, with blue ink, you know, with blue detailing, little porcelain urns. And we, you know, we played around in these little urns for a while, and then we figured out that that the tops of the temples were actually lids, and we pushed one of these urn lids aside, and we looked in there, and there was a skull in there.
+So we kind of crept down this precipice in the dank and dark jungle is the way it felt to us as little children. And we came upon a big, huge slab of rusty steel, leaning up against a you know, just kind of leaning up against the side of the mountain.
+
+[02:20:47] Art Bell:  
+Yeah.
+
+[02:20:48] Caller 64 (Milo):  
+And there was, but there was enough room for us to crawl into the hole that this big slab was covering, and we went in there. And when there was enough light in there, when our eyes adjusted, we found ourselves in this cave, full of little miniature temples, like made out of porcelain, with blue ink, you know, with blue detailing, little porcelain urns. And we, you know, we played around in these little urns for a while, and then we figured out that that the tops of the temples were actually lids, and we pushed one of these urn lids aside, and we looked in there, and there was a skull in there.
 
 [02:21:41] Art Bell:  
 Oh yes.

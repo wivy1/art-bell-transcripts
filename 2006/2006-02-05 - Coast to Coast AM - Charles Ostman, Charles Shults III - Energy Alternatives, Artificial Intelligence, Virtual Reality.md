@@ -749,10 +749,10 @@ That's a little scary, isn't it?
 Well, it's kind of like putting a skateboard at the top of the hill. Once you get moving, you're really out of control.
 
 [00:51:33] Art Bell:  
-Uh huh. And it might make, for example, as in the Forbin Project, a logical decision down the road that it thinks is for the benefit of humankind. But you know, that decision might include eliminating half of the population for whatever reason.
+Uh huh. And it might make, for example, as in the Forbin Project, a logical decision down the road that it thinks is for the benefit of humankind. But you know, that decision might include eliminating half of the population for whatever reason. I mean-
 
 [00:51:50] Charles Shults III:  
-I mean, that's a valid-that's a valid worry. Yes.
+That's a valid-that's a valid worry. Yes.
 
 [00:51:56] Art Bell:  
 So you agree? Then we have to proceed very carefully in this area.

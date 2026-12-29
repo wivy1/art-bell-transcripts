@@ -199,13 +199,13 @@ You bet, I'm with you.
 I was afraid you might have fallen asleep during all that. Doctor, what? Just let me get your reaction to this, if I might. This breaking news of all these earthquakes, volcanic possible volcano warnings of all things in the Mammoth area. There is a great deal of geologic activity going on on the Earth right now. Now I know this is not your field of expertise, but maybe you'd wish to comment on it.
 
 [00:45:15] Nicholas J. Begich:  
-Yeah, I would actually. You know, this has come up periodically as we've spoken about the HAARP project. In fact, you know, this whole issue was coming up earlier today in another program I was on, and you know, the issue of a destabilized Earth, if you will, that you know, all of us, anyone who's been following the news for any length of time, recognizes that in fact the Earth has demonstrated releases of energy in a number of ways. Most recently, if you look historically in the last decade, the increase in frequency, magnitude, and depth of earthquake activity.
+Yeah, I would actually. You know, this has come up periodically as we've spoken about the HAARP project. In fact, you know, this whole issue was coming up earlier today in another program I was on, and you know, the issue of a destabilized Earth, if you will, that you know, all of us, anyone who's been following the news for any length of time, recognizes that in fact the Earth has demonstrated releases of energy in a number of ways. Most recently, if you look historically in the last decade, the increase in frequency, magnitude, and depth of earthquake activity
 
 [00:45:52] Art Bell:  
 Yes, sir.
 
 [00:45:53] Nicholas J. Begich:  
-Is there well documented? No one can argue with that. If you look at anomalous weather patterns in terms of intensity, unusual patterns of weather, and not just in the United States, but globally around the world. And then, if you look at one other factor, the heights of the North Sea, which have been measured for over 30 years. Each of these things we document actually in our book, because it's a demonstration that the Earth is undergoing some major changes of, and because this is a way the Earth generates an energy release.
+is there, well documented. No one can argue with that. If you look at anomalous weather patterns in terms of intensity, unusual patterns of weather, and not just in the United States, but globally around the world. And then, if you look at one other factor, the heights of the North Sea, which have been measured for over 30 years. Each of these things we document actually in our book, because it's a demonstration that the Earth is undergoing some major changes of, and because this is a way the Earth generates an energy release.
 
 [00:46:28] Art Bell:  
 Yes.

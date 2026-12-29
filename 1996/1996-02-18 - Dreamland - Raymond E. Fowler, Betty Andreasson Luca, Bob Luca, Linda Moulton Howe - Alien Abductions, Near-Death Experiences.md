@@ -181,7 +181,13 @@ It's getting very, very strange this whole thing, and this paraphysical side, th
 Okay, Raymond, where from here? How does this line of investigation now proceed? If anything, it probably gets weirder. What method of continuing investigation do you see occurring?
 
 [00:33:44] Raymond E. Fowler:  
-Well, I'm hoping that people within UFO research know me and for some reason have some respect for me. Oh yes. They're going to think, you know, I've gone off the deep end, or they're going to say, hey, he's right. We should start documenting some of this other stuff and see where it leads us to. And this is science. You have your peers review your work and say, well, let's look at some of these reports and let's not ignore all of this stuff that's coming out and let's see if what he says has any merit to it. What I'm hoping it will be is a catalyst for the nuts and bolts hardware enthusiasts out there to say, "Hey, we're just looking at one part of this. Let's look at the other side too. Otherwise, we aren't looking at the whole phenomenon." It's like the blind men trying to describe an elephant. No one describes the tail. You know what I mean?
+Well, I'm hoping that people within UFO research know me and for some reason have some respect for me.
+
+[00:33:56] Art Bell:  
+Oh yes.
+
+[00:33:56] Raymond E. Fowler:  
+They're going to think, you know, I've gone off the deep end, or they're going to say, hey, he's right. We should start documenting some of this other stuff and see where it leads us to. And this is science. You have your peers review your work and say, well, let's look at some of these reports and let's not ignore all of this stuff that's coming out and let's see if what he says has any merit to it. What I'm hoping it will be is a catalyst for the nuts and bolts hardware enthusiasts out there to say, "Hey, we're just looking at one part of this. Let's look at the other side too. Otherwise, we aren't looking at the whole phenomenon." It's like the blind men trying to describe an elephant. No one describes the tail. You know what I mean?
 
 [00:34:42] Art Bell:  
 Yes, of course. Yeah, you're very much out on the edge. On the fringe. Yeah, with the fringe. And as you say, your colleagues are at the moment silent. Do you think they are just absorbing what you have said, or afraid to comment on it? Period.
@@ -700,7 +706,13 @@ And you as well. That's Betty Andreasson Luca and her husband Bob, and I would g
 Now, all the way back to Philadelphia. Everybody's on the East Coast tonight. It's Linda Moulton Howe, Emmy Award-winning, well, reporter, I guess. Linda, how should I introduce you? I always lose track. Emmy-winning. I know you've done documentaries, right?
 
 [01:15:11] Linda Moulton Howe:  
-Yeah, well, I've been a television producer for a long time, and one of the programs that I produced that a lot of people listening might know is UFO Report: Sightings on Fox. That became the Sightings series. Sure. And prior to that, my work had been in nonfiction documentaries, focused mostly on environmental problems and medicine and science, which is how I got into trying to find out what was happening to all of the animals worldwide in the unusual animal death called animal mutilation.
+Yeah, well, I've been a television producer for a long time, and one of the programs that I produced that a lot of people listening might know is UFO Report: Sightings on Fox. That became the Sightings series.
+
+[01:15:24] Art Bell:  
+Sure.
+
+[01:15:25] Linda Moulton Howe:  
+And prior to that, my work had been in nonfiction documentaries, focused mostly on environmental problems and medicine and science, which is how I got into trying to find out what was happening to all of the animals worldwide in the unusual animal death called animal mutilation.
 
 [01:15:44] Art Bell:  
 And that led you down a very strange path.
@@ -730,7 +742,13 @@ His book is based on using the discipline of remote viewing, and the text basica
 Yes.
 
 [01:18:33] Linda Moulton Howe:  
-And that this genetic harvesting now is for their present, which would be a distant future, and that we're all somehow all tied together, and I find this especially interesting. People can argue all they want to about remote viewing. The fact is that something extraordinary is happening on the planet. Things are interacting with humans and plants and animals, and in even military encounters where I have transcripts of interviews, even if they have not been made public, the issue of something coming from another time, which could be also called another dimension, is one of the prevalent themes. And I think that probably our government, as they have begun to discover some of this over time, probably felt that the term UFO and extraterrestrials was far more comprehensible to the world than travelers from a distant future. Sure. And that may be another part of this story that they haven't wanted anyone to discuss. But you know, we are all discussing it, and we are getting to the end of this century. And I think that people are ready to hear this.
+And that this genetic harvesting now is for their present, which would be a distant future, and that we're all somehow all tied together, and I find this especially interesting. People can argue all they want to about remote viewing. The fact is that something extraordinary is happening on the planet. Things are interacting with humans and plants and animals, and in even military encounters where I have transcripts of interviews, even if they have not been made public, the issue of something coming from another time, which could be also called another dimension, is one of the prevalent themes. And I think that probably our government, as they have begun to discover some of this over time, probably felt that the term UFO and extraterrestrials was far more comprehensible to the world than travelers from a distant future.
+
+[01:19:36] Art Bell:  
+Sure.
+
+[01:19:36] Linda Moulton Howe:  
+And that may be another part of this story that they haven't wanted anyone to discuss. But you know, we are all discussing it, and we are getting to the end of this century. And I think that people are ready to hear this.
 
 [01:19:49] Art Bell:  
 Well, we all know that the government has, in fact, an ongoing, I guess, program with remote viewing. Now, they may have their own specific national security reasons for it, or maybe they have made discoveries that they have not even hinted at yet in this whole program.
@@ -988,7 +1006,13 @@ And I think that this man is describing exactly what happened to him, and it und
 Absolutely, fascinating. You said there was more. Yes,
 
 [01:41:29] Linda Moulton Howe:  
-After this, because this story had so many parts to it, I thought tonight I would just admit that these beings then just walk off. They have absolutely shocked him to his core. He is standing there numb. They walk off. He thinks it's all over. Sure. And here comes a Bigfoot, 8 foot tall, 4 inch long, solid black hair, doesn't even look at him and just goes striding right by him, standing there numb as can be, and the continues right behind those beings.
+After this, because this story had so many parts to it, I thought tonight I would just admit that these beings then just walk off. They have absolutely shocked him to his core. He is standing there numb. They walk off. He thinks it's all over.
+
+[01:41:49] Art Bell:  
+Sure.
+
+[01:41:49] Linda Moulton Howe:  
+And here comes a Bigfoot, 8 foot tall, 4 inch long, solid black hair, doesn't even look at him and just goes striding right by him, standing there numb as can be, and the continues right behind those beings.
 
 [01:42:07] Art Bell:  
 Oh boy!

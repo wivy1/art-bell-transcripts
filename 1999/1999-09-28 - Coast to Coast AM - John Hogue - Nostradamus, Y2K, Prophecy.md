@@ -991,7 +991,13 @@ Stop eating so much. Stop fishing the ocean so much.
 It's basically the first step is that we have to look at what it is in us that makes us overconsume, makes us. We got to look at ourselves like
 
 [01:22:16] Art Bell:  
-Our humanity, John. Yep. We are consumers. Even people in third world countries, they may not have what we have, but they want what we have.
+Our humanity, John.
+
+[01:22:19] John Hogue:  
+Yeah.
+
+[01:22:19] Art Bell:  
+We are consumers. Even people in third world countries, they may not have what we have, but they want what we have.
 
 [01:22:26] John Hogue:  
 Sure, but it's mathematically impossible. It's not going to happen. You know that the estimate is made that if everybody consumed like Americans, the world could sustain a population of 2.5 billion people.

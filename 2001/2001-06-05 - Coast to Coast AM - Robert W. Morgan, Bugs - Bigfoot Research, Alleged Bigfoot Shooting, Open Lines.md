@@ -2182,13 +2182,19 @@ I mean, obviously, we've seen that in previous elections.
 No, but I'm talking about Bill of Rights, the whole smear, and probably added protections beyond that because they're obviously fairly rare, right?
 
 [02:19:59] Robert W. Morgan:  
-Well, well, in comparison to the human being, yes, they're very, very rare, absolutely. But you know, all of our history books, all of our anthropology books, our psychology, everything is going to have to make a shift because so much is involved here. The stuff, the mythology that we have built around ourselves, you know, that we're kings of the universe, you know, and all this other stuff. It's going to take a- it's going to be a major earthquake, and there's going to be a lot of scrambling to explain. But these people, yes, under our constitution, they have a hallux. I think you and I have gone through this before. But for your new listeners, they have a hallux, which is the big toe. This is only in humans. They have the buttocks that they that we sit on. That is not Pongidae. That is not apes. That's human. They have an articulated speech that you and I have heard. The recordings come back in which they actually repeat English words, even though they have their own language. They come back using English words in a proper way.
+Well, well, in comparison to the human being, yes, they're very, very rare, absolutely. But you know, all of our history books, all of our anthropology books, our psychology, everything is going to have to make a shift because so much is involved here. The stuff, the mythology that we have built around ourselves, you know, that we're kings of the universe, you know, and all this other stuff. It's going to take a- it's going to be a major earthquake, and there's going to be a lot of scrambling to explain. But these people, yes, under our constitution, they have a hallux. I think you and I have gone through this before. But for your new listeners, they have a hallux, which is the big toe. This is only in humans. They have the buttocks that they that we sit on. That is not Pongidae. That is not apes. That's human. They have an articulated speech that you and I have heard. The recordings come back in which they actually repeat English words.
+
+[02:21:04] Art Bell:  
+Words, yes.
+
+[02:21:04] Robert W. Morgan:  
+Even though they have their own language. They come back using English words in a proper way.
 
 [02:21:10] Art Bell:  
-That's
+That's right.
 
 [02:21:10] Robert W. Morgan:  
-Right. When they responded, "You're not welcome," in that particular phrase, they were imitating what other people had said to them. That was cognitive. So here we have cognitive thought. We have the opposing thumb. Now we have the hyoid bone. They habitually walk erect. I mean, what the hell more do you have to have? Of course, humans have an interesting thing. Every time an ape or something gets close to them, they come up with a new, oh yes, but we do this, you know. The gorillas are not worth a damn. They don't have cognitive thought. I think that's nonsense. Koko has proven this many times over. So we're in a bit of a dilemma here, and I think of all things, and I have to agree with him. And I know you don't like to have your popo padded, but the fact is, I think he gave this information to the right man.
+They- when they responded, "You're not welcome," in that particular phrase, they were imitating what other people had said to them. That was cognitive. So here we have cognitive thought. We have the opposing thumb. Now we have the hyoid bone. They habitually walk erect. I mean, what the hell more do you have to have? Of course, humans have an interesting thing. Every time an ape or something gets close to them, they come up with a new, oh yes, but we do this, you know. The gorillas are not worth a damn. They don't have cognitive thought. I think that's nonsense. Koko has proven this many times over. So we're in a bit of a dilemma here, and I think of all things, and I have to agree with him. And I know you don't like to have your popo padded, but the fact is, I think he gave this information to the right man.
 
 [02:21:59] Art Bell:  
 Well, thanks.
@@ -2719,10 +2725,10 @@ Okay, but let me ask you this, detective: if we proceed down there and dig up bo
 Not necessarily. If you started out as an archaeological dig, it's completely out of our jurisdiction until we're called in to investigate a homicide. If the archaeologists think it actually is a homicide, until then the police have nothing that they can do about it.
 
 [02:42:07] Robert W. Morgan:  
-Okay, so under Texas law, we would be protected to go down, exhume the bones, and turn them over to science to discover exactly what
+Okay, so under Texas law, we would be protected to go down, exhume the bones, and turn them over to science to discover exactly what they are.
 
 [02:42:19] Art Bell:  
-They are without interference from the law.
+Without interference from the law.
 
 [02:42:21] Caller 13 (William):  
 Without interference from the law, that's pretty common in most states.
@@ -3448,12 +3454,12 @@ Oh, it's possible.
 And those bodies could be long gone.
 
 [03:22:52] Robert W. Morgan:  
-I would be damn disappointed if they didn't monitor your show because it's a good it's a wealth of information.
+I would be damn disappointed if they didn't monitor your show because it's a good it's a wealth of information. But I'll tell you-
 
 [03:23:01] Art Bell:  
-Oh, they do
+Oh, they do.
 
-[03:23:02] Robert W. Morgan:  
+[03:23:03] Robert W. Morgan:  
 On the south slopes of Mount Rainier. They had a special forces training camp. This was just about three years ago. They had so much trouble with Bigfoot in the area, and they were ordered not to shoot that they had to move the special ops camp.
 
 [03:23:22] Art Bell:  

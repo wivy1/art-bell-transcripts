@@ -1863,7 +1863,7 @@ The flight 800.
 Thank you, Art.
 
 [02:46:44] Art Bell:  
-No, all right, Candice. You know, I have questions about Flight 800, too, myself. I
+Yeah, all right, Candice. You know, I have questions about Flight 800, too, myself. I
 
 [02:46:51] Candice DeLong:  
 The the it's my understanding there was absolutely no evidence whatsoever recovered, and the plane was almost 100% recovered. That's why the man in charge of the investigation, Jim Kallstrom, was adamant that the that no findings be made until all as much of the plane of all of the plane, if possible, was recovered. There's no indication whatsoever that an explosive device went into that plane. What a lot of people saw burning in the sky-that was a projectile-was a part of the plane shooting from the plane down to the water. So, if you looked across the dark sky and you saw a glowing projectile and just lasted a matter of seconds before it was in the water, it could have been interpreted as something going from the ground level up to the plane, as opposed to the something when the plane exploded the gas tanks. That's how they've determined it happened, and a piece of the plane shooting down to the ocean. I know there was another rumor.

@@ -894,7 +894,19 @@ I don't know. I fought with everybody on this.
 I know what you're talking about. I know it is expensive to put in photographs and color photographs even more so, but it's important to your story.
 
 [01:08:12] Ellen Crystall:  
-That's right, because people want to see what you're talking about. They want to take your word for it, and you know, like I am, show me. And when you can't see in a photograph, it's annoying. And what I ultimately did, because so many people asked me, what aside from doing presentations where I put my photos in slide form, then everybody can see clearly the nice, clear color pictures. Sure. I made some of the photographs available for sale because there was no just no because people were asking me for photos, and I said, what am I going to do? So I matted them, made them all nice.
+That's right, because people want to see what you're talking about. They want to take your word for it, and you know, like I am, show me. And when you can't see in a photograph, it's annoying. And what I ultimately did, because so many people asked me, what aside from doing presentations where I put my photos in slide form, then everybody can see
+
+[01:08:17] Art Bell:  
+Right.
+
+[01:08:18] Ellen Crystall:  
+Clearly the nice, clear color pictures.
+
+[01:08:20] Art Bell:  
+Sure.
+
+[01:08:21] Ellen Crystall:  
+I made some of the photographs available for sale because there was no just no because people were asking me for photos, and I said, what am I going to do? So I matted them, made them all nice.
 
 [01:08:53] Art Bell:  
 Shemp me. How? What exactly? Describe in words how much detail is in the photograph or photographs?
@@ -1721,10 +1733,22 @@ Oh, you gotta have a plan. So I guess yeah,
 I know this was my plan.
 
 [02:06:09] Art Bell:  
-No, knocking is perfectly logical. Okay.
+No, knocking is perfectly logical.
 
 [02:06:11] Ellen Crystall:  
-What else you gonna do? Kick it. Unless they had a doorbell, and then. Anyway. Yeah. So I came down the street about one mile an hour, and I was shining my flashlight. You know, you make stupid jokes like here shippy shippy whatever. You know, I'm talking to myself out loud, which everybody tends to do in these situations. And I'm shining the flashlight, and I come past some forest, and the flashlight catches on something like fluttery. So I'm thinking, oh, it's a moth.
+Okay. Well,
+
+[02:06:11] Art Bell:  
+What else you gonna do? Kick it?
+
+[02:06:13] Ellen Crystall:  
+Unless they had a doorbell, and then. Anyway.
+
+[02:06:18] Art Bell:  
+Yeah.
+
+[02:06:18] Ellen Crystall:  
+So I came down the street about one mile an hour, and I was shining my flashlight. You know, you make stupid jokes like here shippy shippy whatever. You know, I'm talking to myself out loud, which everybody tends to do in these situations. And I'm shining the flashlight, and I come past some forest, and the flashlight catches on something like fluttery. So I'm thinking, oh, it's a moth.
 
 [02:06:46] Art Bell:  
 Yes.
@@ -2717,8 +2741,17 @@ Yeah. Oh yeah.
 [03:12:11] Art Bell:  
 You know, I think people are compelled to try to reproduce what they saw.
 
+[03:12:15] Ellen Crystall:  
+Absolutely.
+
 [03:12:15] Caller 9 (Claudia):  
-Yeah, that's what it is. It is. Yeah. Like you have to sit down. I did like ten in a row. They're poster size. They're huge, and I still look at it to this day, and I can't believe that I did it, and I've never drew again. I have no desire to draw.
+Yeah, that's what it is. It is.
+
+[03:12:16] Ellen Crystall:  
+Yeah. Yep.
+
+[03:12:17] Caller 9 (Claudia):  
+Like you have to sit down. I did like ten in a row. They're poster size. They're huge, and I still look at it to this day, and I can't believe that I did it, and I've never drew again. I have no desire to draw.
 
 [03:12:30] Ellen Crystall:  
 Well, any event that makes an impact on a person's life, the most obvious expression is either writing or drawing.

@@ -147,10 +147,16 @@ And so we did. And so, if you would describe what we have pictured here,
 Okay. On the top line, you basically have this is all in binary. So this picture is basically the product of two prime numbers. A prime number is divisible by one and by itself, and these two primes are 23 and 73. So it's a grid produced 23 across and 73 down. And the idea is that they sent this dot dash dot dash dot dash for about three minutes, and intelligent extraterrestrials are supposed to realize that they eventually put it together as this 23 by 73 grid, and they ink in the ones and they leave the zeros blank, and you wind up with a little pictogram, a little picture.
 
 [00:12:27] Art Bell:  
-And that's what we've got on the website. You need to see this, folks. It's
+And that's what we've got on the website.
+
+[00:12:28] Richard C. Hoagland:  
+And-
+
+[00:12:28] Art Bell:  
+You need to see this, folks. It's really important.
 
 [00:12:29] Richard C. Hoagland:  
-Really important. On the top, you've got the decimal equivalent, you know, numbers one to ten of the binary. And then the next line, you've got atomic elements that are in DNA, things like hydrogen, carbon, nitrogen, oxygen, phosphorus.
+Yeah, and on the top, you've got the decimal equivalent, you know, numbers one to ten of the binary. And then the next line, you've got atomic elements that are in DNA, things like hydrogen, carbon, nitrogen, oxygen, phosphorus.
 
 [00:12:43] Art Bell:  
 Right.

@@ -203,10 +203,19 @@ I think it really does do that because it, you know, even what we tried to conve
 Yeah, that sounds quite true, isn't it? The show sort of I don't know. You come away with the impression that look, every second you're here, it could happen. You know, death could happen any time, any way, in the most unexpected way, at the most unexpected time.
 
 [00:12:03] Hank Cohen:  
-So make it count while you have your chance to live. Exactly.
+So make it count while you have your chance to live.
 
-[00:12:06] Art Bell:  
-Yeah, that's right. George, George, I'm sorry. See, that's what fans, that's what fans do. Ellen, do you believe in the do you think there's an afterlife?
+[00:12:04] Ellen Muth:  
+Exactly.
+
+[00:12:04] Art Bell:  
+Yeah. Yeah, that's right. George, George-
+
+[00:12:09] Ellen Muth:  
+Ellen.
+
+[00:12:09] Art Bell:  
+I'm sorry. See, that's what fans, that's what fans do. Ellen, do you believe in the do you think there's an afterlife?
 
 [00:12:19] Ellen Muth:  
 It's funny you should ask that because that's probably the one question that I get asked.
@@ -359,7 +368,10 @@ Absolutely,
 Yeah.
 
 [00:25:32] Art Bell:  
-Hank, there have been introduction of different nameless reapers in certainly in the first season. Like, for example, the man who reaped George's soul, then the kid. Remember the kid? I that was really interesting. The kid who reaped the animal souls. Right.
+Hank, there have been introduction of different nameless reapers in certainly in the first season. Like, for example, the man who reaped George's soul, then the kid. Remember the kid? I that was really interesting. The kid who reaped the animal souls.
+
+[00:25:46] Hank Cohen:  
+Right.
 
 [00:25:47] Ellen Muth:  
 Right.
@@ -497,10 +509,13 @@ By the way, you two are the gravelings. These creatures that precipitate the dea
 Yeah.
 
 [00:31:25] Art Bell:  
-How does that work? That's right.
+How does that work? That's right?
 
-[00:31:27] Hank Cohen:  
-Mhm. Yeah, yeah, they are, and I would just like to add that I think our visual effects and created, you know, by our visual effects people, the gravelings are. They were nominated for an Emmy, and we will find out how we do tomorrow night at the Creative Arts Awards.
+[00:31:27] Ellen Muth:  
+Mhm.
+
+[00:31:29] Hank Cohen:  
+Yeah, yeah, they are, and I would just like to add that I think our visual effects and created, you know, by our visual effects people, the gravelings are. They were nominated for an Emmy, and we will find out how we do tomorrow night at the Creative Arts Awards.
 
 [00:31:41] Art Bell:  
 Oh, no kidding!

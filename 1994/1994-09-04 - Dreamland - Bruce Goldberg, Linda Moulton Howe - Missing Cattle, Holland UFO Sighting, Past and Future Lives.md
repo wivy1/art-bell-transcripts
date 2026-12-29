@@ -380,7 +380,13 @@ All right, something I really want to ask you about, and it's that moment. In ot
 [00:39:23] Bruce Goldberg:  
 Well, it did. What happened was that see, what happened first in dealing with my colleague here, she went to the life that she went through. The first was a life in which she drowned on board a ship in about the early 1700s, and she went through the death experience, including the suffocation and everything that the helplessness and the hopelessness of drowning, what it means, which is not something that people you know would want to think of how to spend a nice Sunday evening, and that experience, which was very emotional, but of course perfectly safe.
 
-At the same time, when I saw that, when I saw the intensity, this is a woman who was, you know, I knew her. She was a very bright, very, very quick mind, very, very global, very open-minded person. But here was a woman who is not an actress. She wasn't a theater major. She was a social work major, and here she was going through these contortions, these intense things. Yes. Boy, this is if this isn't real, then you know I'm gonna I'm gonna eat my proverbial hat.
+At the same time, when I saw that, when I saw the intensity, this is a woman who was, you know, I knew her. She was a very bright, very, very quick mind, very, very global, very open-minded person. But here was a woman who is not an actress. She wasn't a theater major. She was a social work major, and here she was going through these contortions, these intense things.
+
+[00:40:08] Art Bell:  
+Yes.
+
+[00:40:08] Bruce Goldberg:  
+I said, boy, this is if this isn't real, then you know I'm gonna I'm gonna eat my proverbial hat.
 
 And as it turned out, this was very critical in an immediate relief of that particular phobia, which again I didn't know existed. And within about three or four days, when I saw her next, she was swimming in the you know in the ocean, not just watching it. And that was to me extremely impressive. I said, "Boy, this is you know, this is like when when the student is ready, the teacher will be there." And necessity is the mother of the proverbial invention.
 
@@ -685,7 +691,13 @@ Sure. As a matter of fact, in Past Lives, Future Lives, you understand, when I w
 Sure.
 
 [01:06:47] Bruce Goldberg:  
-So I had to wait until the new book. The Search for Grace has three appendices in the back. Appendix C has the actual self-analytic exercise, but Appendix A and B will give the complete background of how this therapy works. What we call transpersonal psychology. It will also tie in the space-time continuum in quantum physics. Yes. And it will give examples, diagrams, and it's very simply written so that you don't have to be a physicist or a scientist to understand it. What we're saying here.
+So I had to wait until the new book. The Search for Grace has three appendices in the back. Appendix C has the actual self-analytic exercise, but Appendix A and B will give the complete background of how this therapy works. What we call transpersonal psychology. It will also tie in the space-time continuum in quantum physics.
+
+[01:07:05] Art Bell:  
+Yes.
+
+[01:07:06] Bruce Goldberg:  
+And it will give examples, diagrams, and it's very simply written so that you don't have to be a physicist or a scientist to understand it. What we're saying here.
 
 [01:07:14] Art Bell:  
 All right, hold it. We'll tackle this when we come back. We've got a bottom of the hour break right now. Dr. Bruce Goldberg is my guest. His book, his latest book, The Search for Grace, was recently a CBS movie. I hope you had an opportunity to see it. We will be opening the telephone lines and taking questions for Doctor Goldberg. So if you're of a mind to ask one, put your dialing finger up to the telephone and get going. Coming up shortly.
@@ -1203,7 +1215,19 @@ My name's Ron from Maury Island, KVI country.
 Maury Island. All right.
 
 [01:42:12] Caller 10 (Ron):  
-I'd like to tell Doctor Goldberg an experience I had in 1976. Sure. I was in Bisbee, Arizona, and this was late at night, around 11 o'clock, and I was on my way home. I was living in a teepee up in the Zacatecas Canyon. All right. There.
+I'd like to tell Doctor Goldberg an experience I had in 1976.
+
+[01:42:18] Bruce Goldberg:  
+Sure.
+
+[01:42:21] Caller 10 (Ron):  
+I was in Bisbee, Arizona, and this was late at night, around 11 o'clock, and I was on my way home. I was living in a teepee up in the Zacatecas Canyon.
+
+[01:42:34] Art Bell:  
+All right.
+
+[01:42:35] Caller 10 (Ron):  
+There.
 
 And I looked up at the sky and noticed this. It was a half moon, and there was a mass of clouds blowing from the west towards the east, but it wouldn't pass the moon. And I thought that was quite unusual. So I kept staring at it, figuring something else was going to happen. And sure enough, one cloud man burst across the moon, leaving these gossamer trails behind. And then two more followed that. And I looked back into the cloud mass, and there was cookie cutter shaped in the cloud mass. And these three running cloud men, which I call them, just went across the moon and over to the east. And I was wondering if that had any special significance.
 
@@ -1598,7 +1622,13 @@ Okay, the kundalini. You conquered the chakras, and you showed a different sort 
 Vortexes. You don't conquer them. You simply have them.
 
 [02:04:11] Art Bell:  
-All right, all right. Well, we're going to have to hold it there. He's going on and on. Doctor Goldberg, we're out of time. Sure. It really has been a pleasure. Go ahead and give out one more time the number.
+All right, all right. Well, we're going to have to hold it there. He's going on and on. Doctor Goldberg, we're out of time.
+
+[02:04:15] Bruce Goldberg:  
+Sure.
+
+[02:04:15] Art Bell:  
+It really has been a pleasure. Go ahead and give out one more time the number.
 
 [02:04:19] Bruce Goldberg:  
 Okay, the number is 1-800-527-6248. 

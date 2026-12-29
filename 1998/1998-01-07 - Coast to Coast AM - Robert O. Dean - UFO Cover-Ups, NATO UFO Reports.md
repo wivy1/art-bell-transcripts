@@ -1903,7 +1903,10 @@ I had a couple of questions for Robert. If I would.
 Go.
 
 [01:46:33] Caller 4 (Dan):  
-You were speaking about the Majestic Twelve or whatever they're called now. Do they employ Men in Black? Well, apparently they do. Who is it that's paying the bills up to those yo-yos over at Site 51?
+You were speaking about the Majestic Twelve or whatever they're called now. Do they employ Men in Black?
+
+[01:46:43] Robert O. Dean:  
+Well, apparently they do. Who is it that's paying the bills up to those yo-yos over at Site 51?
 
 [01:46:48] Art Bell:  
 If A is true that there is this group, there would have to be, whether you call them Men in Black or you call them something else, there would have to be an active arm of containment for that group. That's logical, right?

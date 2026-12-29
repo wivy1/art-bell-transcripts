@@ -4183,10 +4183,10 @@ Listen,
 When the North Pole magnetic pole gets to North Pole, supposedly it will become South Pole, and the North Pole or the South Pole will come north.
 
 [03:01:43] Art Bell:  
-That'd be very bad. Listen, I and
+That'd be very bad. Listen, I-
 
 [03:01:45] Caller 36 (Cliff):  
-it would short circuit every electrical thing in the world.
+And it would short circuit every electrical thing in the world.
 
 [03:01:48] Art Bell:  
 Sure, it would. It would cause havoc. Sir, I've got to run. Thank you very, very much for the call. Particularly, gee, maybe we ought to be having more animal stories, huh? That was really weird. This desert tortoise. He wanted something with us. Now, of course, desert tortoise really you know can't do a lot. I mean, it's got a little chomper mouth, right? It eats eats vegetation with it. But this guy, he wanted something. We finally got him going. You know, he took off into the desert. You worry about him because if they get out near roads, you know, they get squished.

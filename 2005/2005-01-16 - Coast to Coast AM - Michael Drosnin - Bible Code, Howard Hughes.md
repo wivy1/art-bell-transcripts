@@ -1442,7 +1442,7 @@ Could ever be, because you could manipulate everybody.
 It is the ultimate "money doesn't buy happiness" story. Howard Hughes did not have a moment of happiness in those last 20 years of his life.
 
 [02:06:53] Art Bell:  
-That's
+God, that's sad.
 
 [02:06:53] Michael Drosnin:  
 They were years of increasing terror, and it was terror that mounted, not day by day, but practically minute by minute.
@@ -1505,7 +1505,13 @@ By the way, Howard chose Alaska.
 Oh my God.
 
 [02:13:51] Michael Drosnin:  
-He actually said, "I'm not asking that the president stop these tests, but I do suggest that he move them
+He actually said, "I'm not asking that the president stop these tests,
+
+[02:13:58] Art Bell:  
+Uh-huh.
+
+[02:13:58] Michael Drosnin:  
+but I do suggest that he move them
 
 [02:14:00] Art Bell:  
 To Alaska.

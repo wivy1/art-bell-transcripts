@@ -1094,13 +1094,13 @@ We've learned new stuff.
 There, there you go. And so they really do need to understand that, or they will, without cause, shred your credibility. You know, and they'll just say, well, if what he said then is not what he says now, then why should we believe anything he says?
 
 [01:25:01] Richard C. Hoagland:  
-Well, that's because we're not a politician; we're trying to find out the truth. Now, let's get back to data, speaking
+Well, that's because we're not a politician; we're trying to find out the truth. Now, let's get back to data, speaking of names.
 
 [01:25:06] Art Bell:  
-Of names. Sure, sure.
+Sure, sure, sure.
 
 [01:25:08] Richard C. Hoagland:  
-Sure. This connection with Egypt is so incredibly fascinating and should not exist. The real piece de resistance here is when I got to the point where I said, okay, so we're flying to the moon under the banner of Osiris, not Apollo,
+This connection with Egypt is so incredibly fascinating and should not exist. The real piece de resistance here is when I got to the point where I said, okay, so we're flying to the moon under the banner of Osiris, not Apollo,
 
 [01:25:26] Art Bell:  
 Right?
@@ -1169,10 +1169,10 @@ No, I see the aha here.
 It had to be the overriding objective of the entire Apollo program, not science, not rocks, not landing sites, not crew safety, not communications, not the lighting. Nothing else could matter. Art.
 
 [01:30:35] Art Bell:  
-All right. All
+All right. I-
 
 [01:30:36] Richard C. Hoagland:  
-Right. Landing according to this configuration.
+Landing according to this configuration.
 
 [01:30:38] Art Bell:  
 Yes.
@@ -1361,10 +1361,10 @@ The man who ended Apollo abruptly after six missions. And Farouk El-Baz's brothe
 I do.
 
 [01:37:25] Richard C. Hoagland:  
-So when I told Boris, my dear friend Boris Said, and John, not John, Joe Schor, that the fix was in because I showed them this data. You know they're on their own tonight, and they have not called me from Egypt, and it's because they are involved in something so much bigger than they ever imagined they'd be involved
+So when I told Boris, my dear friend Boris Said, and John, not John, Joe Schor, that the fix was in because I showed them this data. You know they're on their own tonight, and they have not called me from Egypt, and it's because they are involved in something so much bigger than they ever imagined they'd be involved in.
 
 [01:37:46] Art Bell:  
-In. Is it true that Boris Said? Can you confirm that he is in Egypt now with a Fox Television camera?
+Is it true that Boris Said? Can you confirm that he is in Egypt now with a Fox Television camera?
 
 [01:37:54] Richard C. Hoagland:  
 He called me from the airport on route. That's how I told you I was going to get a call from him. I know he's there tonight.

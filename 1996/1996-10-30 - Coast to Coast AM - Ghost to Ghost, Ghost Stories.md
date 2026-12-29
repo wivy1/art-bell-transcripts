@@ -1849,16 +1849,13 @@ Do you ask? Do you ask about? I understand. Do you ask about Daggett ever?
 Well, now it's funny. I asked her tonight and-
 
 [01:37:54] Art Bell:  
-Well, listen. We're not going to have time. I'm at a break point. That's a hell of a story though, sir, and I appreciate it. Daggett in the chair.
-
-[01:38:00] Caller 19 (Ron):  
-No, thank you.
+Well, listen. We're not going to have time. I'm at a break point. That's a hell of a story though, sir, and I appreciate it. Daggett in the chair. No, thank you.
 
 [01:38:14] Art Bell:  
-Back.
+We'll be right back. I think.
 
 [01:38:35] Art Bell:  
-To the lines we go. First-time caller, line, you're on the air. Hi.
+All right, back to the lines we go. First-time caller, line, you're on the air. Hi.
 
 [01:38:39] Caller 20:  
 Good morning, Mr. Bell.

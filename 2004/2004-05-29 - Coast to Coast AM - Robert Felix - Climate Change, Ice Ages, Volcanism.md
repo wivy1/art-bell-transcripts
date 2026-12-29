@@ -1553,10 +1553,10 @@ The ice ages, previous ice ages, have lasted for about 5,000 years. The ice star
 Yes.
 
 [02:16:12] Robert Felix:  
-During the last ice age, sea levels were 370 feet lower than they are today. Absolutely.
+During the last ice age, sea levels were 370 feet lower than they are today. That's where the-
 
 [02:16:20] Art Bell:  
-That's correct. Yes.
+Absolutely. That's correct. Yes.
 
 [02:16:21] Robert Felix:  
 That's where the water comes from that builds up all that ice. And for an example, the Bering Strait, which I think is about 170 feet deep at its deepest point right now, that was above water, and so there was a giant land bridge that connected Asia to Alaska.

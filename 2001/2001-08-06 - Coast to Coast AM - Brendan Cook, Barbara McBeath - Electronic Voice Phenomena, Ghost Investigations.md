@@ -683,7 +683,7 @@ I feel like until they feel like justice has been served, I think that that coul
 Why would you think that graveyards? This is another thing that bothers me. Is that graveyards would be a rich location in which to go searching for electronic voice phenomena. If, in other words, if I were a ghost, you know, I don't do a lot of visiting of graveyards here in life. You know, they're kind of depressing in their way, right? And, of course, I understand, too. You may not feel that way at all, but for most people, graveyards are not exactly, you know, a
 
 [00:48:29] Barbara McBeath:  
-Happy place.
+A happy place.
 
 [00:48:30] Art Bell:  
 That's right. And so, then, if you're a ghost, are you, for example, required to hang around your old decaying physical body?

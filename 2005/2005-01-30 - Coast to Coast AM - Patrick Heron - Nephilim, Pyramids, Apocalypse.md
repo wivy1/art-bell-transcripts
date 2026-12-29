@@ -89,7 +89,7 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 Here nightly at your service. Good morning, everybody. We're going to go back to open lines for the next segment. Then, at the top of the hour, we host Patrick Heron, and I believe he's coming to us all the way from Dublin. So that'll be interesting, and he's got a lot of interesting stuff to say about the Nephilim. Have you? And I've certainly been very curious about the Nephilim. So I think that it is his view that they built the pyramid. Boy, would he have a fight with Zahi Hawass? Anyway, coming at the top of the hour, open lines, twists now and then. To the line reserved for those who are calling for a first time ever, a noble effort indeed. First-time caller line, you're on the air. Hi.
 
 [00:24:53] Caller 2 (Paul):  
-Okay. All right. This is Paul in Fremont.
+Okay. Art, this is Paul in Fremont.
 
 [00:24:55] Art Bell:  
 Hello, Paul.

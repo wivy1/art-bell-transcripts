@@ -350,7 +350,13 @@ Art.
 Yes.
 
 [00:17:47] Caller 5 (Frankie):  
-How you doing? Frankie. Frankie, 18-wheeling out here by Boston.
+How you doing? Frankie.
+
+[00:17:49] Art Bell:  
+Frankie.
+
+[00:17:50] Caller 5 (Frankie):  
+18-wheeling out here by Boston.
 
 [00:17:53] Art Bell:  
 Boston, huh? All right.
@@ -1297,8 +1303,14 @@ Oh wow! Here we go.
 [01:04:48] EVP recording:  
 I'm walking. I'm walking.
 
-[01:04:56] Art Bell:  
-And now that. Wow. You know, I really say wow because. I wonder if anybody recalls a recent movie. We're taking a break here, in which they said "dead man walking." They were referring to a prisoner about to be executed. Dead man walking. Clearly, that said, I'm walking. I'm walking.
+[01:04:54] Art Bell:  
+There it is. I'm walking. I'm walking.
+
+[01:04:56] Brendan Cook:  
+And now that-
+
+[01:04:57] Art Bell:  
+Wow. You know, I really say wow because. I wonder if anybody recalls a recent movie. We're taking a break here, in which they said "dead man walking." They were referring to a prisoner about to be executed. Dead man walking. Clearly, that said, I'm walking. I'm walking.
 
 [01:07:35] Art Bell:  
 Barbara McBeath and Brendan Cook are my guests, and we are listening to voices from the other side. It will continue momentarily.
@@ -1547,7 +1559,13 @@ Yes, he must have paced back and forth. He was incarcerated there for, I think, 
 Well, you know, something else that's interesting about this guy is he was in there for over 40 years. He had been released. He basically went on the front lawn of the prison, ate his lunch, came back in, and asked if he could be let back in his cell.
 
 [01:21:27] Art Bell:  
-There are a lot of prisoners that do that. Yeah. They actually become accustomed to their cell and not at all comfortable with the outside world.
+There are a lot of prisoners that do that.
+
+[01:21:29] Barbara McBeath:  
+Yeah.
+
+[01:21:30] Art Bell:  
+They actually become accustomed to their cell and not at all comfortable with the outside world.
 
 [01:21:35] Barbara McBeath:  
 Right. They've been incarcerated so long they don't know how to adjust. You know.

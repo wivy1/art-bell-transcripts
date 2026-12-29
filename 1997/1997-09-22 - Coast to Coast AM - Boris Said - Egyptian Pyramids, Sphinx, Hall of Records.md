@@ -391,6 +391,9 @@ Exactly. He also, around the back of the Sphinx, discovered a tunnel about 2 met
 [00:55:27] Art Bell:  
 Whether or not you can drill underground.
 
+[00:55:27] Boris Said:  
+Whether or not-
+
 [00:55:29] Boris Said:  
 That's right. If we get underground and there's a tablet that says "Made in Atlantis," well, eureka! Nobody will believe it anyway, right? So I thought we needed some other corroboration besides just the records, and so Danley did his work, and we filmed all of that, and we got some wonderful footage. And also, we found an interesting thing. I had been told, and I got to go back away, Art. Here in 1992, one of the plateau guards for a princely sum of, I don't know, $20 or something took me late one night down a well.
 
@@ -831,6 +834,9 @@ Now at that point, I have to tell you, we were not in this thing for the money. 
 
 [01:18:26] Art Bell:  
 Take editorial content.
+
+[01:18:26] Boris Said:  
+Censor-
 
 [01:18:28] Boris Said:  
 That's right, because I was afraid that it would wind up another Geraldo's vault where they would not use the stuff in the pyramid, the sonic stuff, or any of that good stuff, and it would just become a treasure hunt. So I wouldn't sign the and basically you know sell out. I guess my other investors. I at the time I probably should have thought a lot more about it than I did, but I just said no, and that was the end of that. And I figured, well, it's a disagreement between two associates.

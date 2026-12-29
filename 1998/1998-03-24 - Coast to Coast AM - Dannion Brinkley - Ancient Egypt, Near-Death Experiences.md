@@ -29,13 +29,13 @@ Washington D.C. Oh, you're in the center of power, huh?
 Well, I believe that where you are is the center of power. But I come to the National Institute for Health for about seven years at the office of Alternative Medicine, AMPAC board meetings, and then I study legislature that that deals with veterans' administrations and managed care systems and things like that.
 
 [00:00:53] Art Bell:  
-Mm-hmm. Dannion, how I am about that kind of stuff?
+Mm-hmm. Dannion-
 
-[00:00:57] Dannion Brinkley:  
-I do. I certainly do.
+[00:00:53] Dannion Brinkley:  
+How I am about that kind of stuff.
 
-[00:00:57] Art Bell:  
-You just got back from? I couldn't believe it. I got a message from you saying that you had gone to Egypt, which I knew you were going to do, but that you also went to Syria.
+[00:00:55] Art Bell:  
+I do. I certainly do. You just got back from- I couldn't believe it. I got a message from you saying that you had gone to Egypt, which I knew you were going to do, but that you also went to Syria.
 
 [00:01:08] Dannion Brinkley:  
 Mm-hmm.

@@ -941,13 +941,10 @@ Yes. Hi. Where are you?
 I'm calling from Abilene, Kansas.
 
 [01:17:45] Art Bell:  
-Abilene, Kansas.
-
-[01:17:47] Caller 9:  
-All right.
+Abilene, Kansas. All right.
 
 [01:17:47] William Henry:  
-In there? Nice little town.
+Been there. Nice little town.
 
 [01:17:48] Caller 9:  
 Yeah. Okay. Well, I was. I've heard William Henry speaking about quite a few interesting things. He sounds knowledgeable, in quite a few areas in that, and I hear him speaking a lot about Yahweh, and I was wondering, does he believe that Yahweh created the earth, or Yahweh was a man, and does he base that on the Bible? And I have just a few more questions and another statement, I guess.

@@ -197,16 +197,16 @@ I would like to encourage people to vote for a third party with a little somethi
 So you're going to just give them money?
 
 [00:27:10] Caller 3 (Towasi):  
-No, that's.
+No, that's-
 
 [00:27:11] Art Bell:  
-Well, see, and how
+Well, see, and how can you-
 
-[00:27:14] Caller 3 (Towasi):  
-Can how can how can you compete
+[00:27:12] Caller 3 (Towasi):  
+That's how it works now.
 
-[00:27:16] Art Bell:  
-With political parties that damn near do that? I mean, George Bush had an interior decorator for his campaign office in Austin, an interior decorator.
+[00:27:13] Art Bell:  
+How can, how can you compete with political parties that damn near do that? I mean, George Bush had an interior decorator for his campaign office in Austin, an interior decorator.
 
 [00:27:25] Caller 3 (Towasi):  
 That's pretty sick. But here's my encouragement. My encouragement is that one of the candidates.
@@ -1318,10 +1318,10 @@ In the United States, this is case officers operating in the United States.
 Wow.
 
 [01:17:09] John A. Nolan:  
-Yeah. There's a bunch of material on that. As a matter of fact, Mr. Gore talked to Khrushchov. that, and Khrushchov told him stick it in your ear. You know, Al said, "Hey, get these guys out of here. Why are you sending so many more spies to the United States? We're supposed to be friends." And he said, "Hey, we'll do what we want to do." But the interesting thing
+Yeah. There's a bunch of material on that. As a matter of fact, Mr. Gore talked to Khrushchov. that, and Khrushchov told him stick it in your ear. You know, Al said, "Hey, get these guys out of here. Why are you sending so many more spies to the United States? We're supposed to be friends." And he said, "Hey, we'll do what we want to do." But the interesting thing is-
 
 [01:17:30] Art Bell:  
-Is, to be honest, though, that's no different than the French.
+To be honest, though, that's no different than the French.
 
 [01:17:33] John A. Nolan:  
 Oh no, that's no different than the French. But the interesting part is that at Lourdes now there are 2,300 people.
@@ -2594,7 +2594,13 @@ Yes, because
 See?
 
 [02:10:26] John A. Nolan:  
-There isn't an encryption protocol that is not susceptible to being decrypted, except for what, of course, are known throughout the trade as one-time pads.
+There isn't an encryption protocol that is not susceptible to being-
+
+[02:10:34] Art Bell:  
+Decrypted.
+
+[02:10:35] John A. Nolan:  
+Decrypted, except for what, of course, are known throughout the trade as one-time pads.
 
 [02:10:41] Art Bell:  
 Yeah.

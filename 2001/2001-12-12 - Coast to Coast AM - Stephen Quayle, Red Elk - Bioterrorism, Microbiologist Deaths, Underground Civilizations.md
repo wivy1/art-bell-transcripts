@@ -476,7 +476,13 @@ Oh yes, the tunnels, my friend. Gee, Mr. Bell, it's hard to say not to say what 
 How did you find these tunnels?
 
 [00:43:45] Red Elk:  
-Well, it just it. It's just knowledge passed down. All right, and then you're taught how to go to them in spirit.
+Well, it just it. It's just knowledge passed down.
+
+[00:43:53] Art Bell:  
+All right, how-
+
+[00:43:54] Red Elk:  
+And then you're taught how to go to them in spirit.
 
 [00:43:58] Art Bell:  
 All right, all right. How long? How long have these tunnels? How long has the knowledge of these tunnels been passed down?
@@ -560,13 +566,25 @@ Balls, you know, with air in between.
 Would you call them worlds?
 
 [00:46:57] Red Elk:  
-In their own right, yes. Mr., or Major, Dames, is it?
+In their own right, yes.
+
+[00:46:59] Art Bell:  
+Uh-huh.
+
+[00:47:00] Red Elk:  
+Mr., or Major, Dames, is it?
 
 [00:47:04] Art Bell:  
 Yes.
 
 [00:47:05] Red Elk:  
-He's made mention of being concerned about the people below, and this gentleman is quite aware that we are not alone just because we walk here and got miners occasionally that, you know, work every day in mines.
+He's made mention of being concerned about the people below, and this gentleman is
+
+[00:47:12] Art Bell:  
+That's true.
+
+[00:47:13] Red Elk:  
+Quite aware that we are not alone just because we walk here and got miners occasionally that, you know, work every day in mines.
 
 [00:47:20] Art Bell:  
 Well, how could we, Red Elk? How could we be on the surface and not be aware in some manner or another of these worlds, or at least the immediate world that would be closest to us? You know, an entire underground world. I know that's where you're going. How could we not be aware of it with all the drilling we do and the sounding and the sonar and the blah blah blah, whatever?

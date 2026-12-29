@@ -2561,7 +2561,7 @@ Hello, there was that. This is Tremein here in the Sunshine Coast in British Col
 Yes.
 
 [02:44:41] Scott Stevens:  
-Right.
+All right.
 
 [02:44:41] Caller 10 (Tremein):  
 Yeah. There was a question. Few calls back regarding the power. I'm surprised you didn't bring up HAARP at 1 billion watts at least.

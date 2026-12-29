@@ -2222,13 +2222,19 @@ Is he, in the work that he's familiar with? In the power plants, is he also awar
 Yes.
 
 [01:59:51] Stuart H. Rodman:  
-As I'm calling them, the digital, the DCS equipment, and the other automated systems that are referred to.
+As I'm calling them, the digital, the DCS equipment, and the other automated systems that-
+
+[01:59:56] Caller 10:  
+Right.
+
+[01:59:56] Stuart H. Rodman:  
+Are referred to.
 
 [01:59:57] Caller 10:  
 Right.
 
-[01:59:59] Stuart H. Rodman:  
-Do you disagree that these particular systems are problematic?
+[02:00:00] Art Bell:  
+Do you, um, do you disagree that these particular systems are problematic?
 
 [02:00:12] Caller 10:  
 They are. You know, we have somewhere between 30 and 50 billion PLCs in the world. One-tenth of those are date related. Of that number, somewhere between 3% and 5% of those we know will fail. But you also have to understand that power companies communicate via the transmission lines from site to site, station to station.

@@ -2777,7 +2777,13 @@ No, not yet.
 Okay.
 
 [02:42:15] James A. Peters:  
-Don't know what they eat, man. Now we've had reports of insects milling about in a cloud, and rods flying through the cloud. You know, similar to maybe how a predatory fish would swim through a school of-
+Don't know what they eat, man. Now we've had reports of insects milling about in a cloud, and rods flying through the cloud. You know, similar to maybe how a predatory fish would-
+
+[02:42:26] Art Bell:  
+Yeah.
+
+[02:42:26] James A. Peters:  
+Swim through a school of-
 
 [02:42:27] Art Bell:  
 Sure, sure.
@@ -2997,6 +3003,9 @@ Skyfish at `pacbell.net`.
 
 [02:44:52] Art Bell:  
 Yes, sir.
+
+[02:44:52] Jose Escamilla:  
+Yeah.
 
 [02:44:53] Caller 9 (Jerry):  
 All right, I got you. And, Art, appreciate your show, buddy.

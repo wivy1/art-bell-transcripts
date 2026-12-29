@@ -562,8 +562,8 @@ April 13th.
 [00:49:59] Lori Toye:  
 Yeah, I was born on Friday the thirteenth.
 
-[00:50:01] Art Bell:  
-Oh, you really are.
+[00:50:05] Art Bell:  
+Were you really? All right.
 
 [00:50:07] Lori Toye:  
 I really was. I really was.

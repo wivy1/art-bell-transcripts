@@ -1055,13 +1055,13 @@ Yes.
 Where basically we've told those guys, you know, sorry, you're out of luck. You weren't with us when we went in. You're not going to be with us on the gravy train. The wild card here is: are the Europeans really pissed off enough to get off the plan and simply throw their own monkey wrench politically into the works and make public, regardless of what the plan is, what they find on Mars? And that's the possibility that I think is at least fifty-fifty.
 
 [00:59:48] Art Bell:  
-All right. So they would be angry and angry enough so that they would blow. Go ahead.
+All right. So they would be angry and angry enough so that they would blow-
 
-[00:59:58] Richard C. Hoagland:  
-Blow the
+[00:59:56] Richard C. Hoagland:  
+Now, would you like to have- Go ahead.
 
-[00:59:59] Art Bell:  
-Lid off this entire thing.
+[00:59:58] Art Bell:  
+Blow the lid off this entire thing.
 
 [01:00:01] Richard C. Hoagland:  
 Well, we have data. Remember, I try not, Art, and you know keep holding my feet to the fire because it's very important you do. I try to back up things I say. It's sometimes very hard in the political realm. I mean, scientifically, this is duck soup. You know, the tidal model. I have no doubt in my mind now that we're 99% right with the tidal model. The politics are so much more difficult because in politics they can always change their mind. Tomorrow something else can happen, so they decide, oh no, we're going to do this as opposed to that. And you're not privy to 99.99% of what's going on in the back rooms. Like what happened when Baker really went to Germany, to France, and to Russia about the reparation of forgiveness of debts to Iraq. We don't know, right? We have no idea what the quid pro quo is and whether it's changed these politics. But let me tell you why I think maybe the Europeans have the bit in their teeth and they want to break cover and come out with some real, honest to God data. It goes back to Professor Neukum when he gave his quote to the BBC and said that he had received emails from all over the world. That means this audience, guys and gals, it means you, and that these people had told him NASA is lying about Mars.
@@ -1175,7 +1175,13 @@ The face on Mars. Now.
 Now remember, this is the
 
 [01:08:16] Art Bell:  
-This is a picture revisited. We had this on before, and it is remarkable in that the sun is not at an angle to be illuminating what you are seeing on the one side of the face on Mars. I mean, it is glowing. There's no question about it. There it is, folks. Go take a look for yourself.
+We- this is a picture revisited. We had this on before,
+
+[01:08:19] Richard C. Hoagland:  
+Yeah. Yeah.
+
+[01:08:20] Art Bell:  
+and it is remarkable in that the sun is not at an angle to be illuminating what you are seeing on the one side of the face on Mars. I mean, it is glowing. There's no question about it. There it is, folks. Go take a look for yourself.
 
 [01:08:36] Richard C. Hoagland:  
 And look at the geometry of the face.
@@ -1214,7 +1220,7 @@ At the top, you see the face there, and you see on the lower right there's somet
 Yes, I do.
 
 [01:10:39] Richard C. Hoagland:  
-That.
+What the heck is that?
 
 [01:10:40] Art Bell:  
 What is it?

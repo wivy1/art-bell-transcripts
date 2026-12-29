@@ -989,7 +989,7 @@ Was it flying or was it walking?
 Pardon?
 
 [02:23:40] Art Bell:  
-Was it flying or was it walking?
+Was it flying or was it on the ground?
 
 [02:23:41] Caller 15 (John):  
 Oh yes, it was flying. It was flying above us.

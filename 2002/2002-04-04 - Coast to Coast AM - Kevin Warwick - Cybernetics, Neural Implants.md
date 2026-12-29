@@ -316,7 +316,13 @@ Yeah, it was beautiful.
 Yeah.
 
 [00:29:46] Caller 4:  
-Anyway, okay, and the earth changes. Yes. I'm coming home from Las Vegas. I go in every day.
+Anyway, okay, and the earth changes.
+
+[00:29:49] Art Bell:  
+Yes.
+
+[00:29:49] Caller 4:  
+I'm coming home from Las Vegas. I go in every day.
 
 [00:29:54] Art Bell:  
 Uh huh.
@@ -866,10 +872,22 @@ Oh no, no, I still I had local around where the connection was, but I still coul
 Did you feel any immediate difference?
 
 [00:57:58] Kevin Warwick:  
-Oh yeah, yeah, yeah. Well, not difference in the sense of loss of feeling or so on, but when he fired it in, yeah, there was a sort of like a bolt of electricity running down thumb and finger and so on. So, wow, like a mini electric shock, I guess.
+Oh yeah, yeah, yeah. Well, not difference in the sense of loss of feeling or so on, but when he fired it in, yeah, there was a sort of like a bolt of electricity running down thumb and finger and so on. So-
+
+[00:58:11] Art Bell:  
+Wow.
+
+[00:58:11] Kevin Warwick:  
+Like a mini electric shock, I guess.
 
 [00:58:14] Art Bell:  
-Oh wow. Oh okay.
+Oh wow.
+
+[00:58:16] Kevin Warwick:  
+Oh yeah.
+
+[00:58:16] Art Bell:  
+Okay?
 
 [00:58:18] Kevin Warwick:  
 And to be honest, I mean, jumping ahead, we talk more about the operation, but jumping ahead over the last few weeks since then, there's still I get occasional zings, as it were. I don't know how else to describe it, but sort of electrical impulses that sort of shoot down a finger. It's not painful at all. In fact, from a scientific point of view, it's quite exciting.
@@ -1565,7 +1583,13 @@ And so, how do we avoid going down that road?
 Well, I guess that's my route is the scientific route, and is looking at the cyborg alternative. Is it's rather than having machines acting against you, it's saying, hey, there are all these advantages. Why don't we link up? Why don't we? We've got to admit it's going ahead, as you say. So why can't we team up? If you can't beat them, join them. Become cyborgs. Upgrade humans. Give ourselves extra capabilities by linking up with the technology much more closely.
 
 [01:56:11] Art Bell:  
-Huh. I certainly that is one way to look at it. That you're upgrading, like you would a program, 4.2 to 4.3 to five point- What? Yeah. Oh my. Well.
+Huh. I certainly that is one way to look at it. That you're upgrading, like you would a program, 4.2 to 4.3 to five point-
+
+[01:56:20] Kevin Warwick:  
+Yep.
+
+[01:56:21] Art Bell:  
+Whatev- Yeah. Oh my. Well.
 
 [01:56:23] Kevin Warwick:  
 And we have to admit, humans have a bunch of abilities. We sense the world in certain ways. Our brain is of a certain size. There's nothing technically wrong with something having more senses, having a much more powerful brain, and certainly evolution would point to that happening in the future. It just with technology, it really has the potential there to really speed up evolution, really whiz it forward.

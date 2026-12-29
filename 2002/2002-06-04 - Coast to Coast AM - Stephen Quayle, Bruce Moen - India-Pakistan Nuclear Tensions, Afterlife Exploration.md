@@ -473,7 +473,19 @@ Communicate with the dead. That's good. Through what means, Bruce?
 Well, in the beginning, it was well. I can't say the beginning, but in my early approach to it, it was using techniques that were taught, as you mentioned in the introduction, at a place called the Monroe Institute, and in a program called Lifeline.
 
 [00:41:11] Art Bell:  
-Well, I know about the Monroe Institute. I interviewed Mr. Monroe before he passed. Ah, fascinating, fascinating man, isn't he? I was going to say wasn't he, but I shouldn't keep him in the present tense, huh?
+Well, I know about the Monroe Institute. I interviewed Mr. Monroe before he passed.
+
+[00:41:16] Bruce Moen:  
+Ah.
+
+[00:41:17] Art Bell:  
+Fascinating, fascinating man.
+
+[00:41:20] Bruce Moen:  
+Isn't he? I was going to say wasn't he, but I should- Isn't he?
+
+[00:41:23] Art Bell:  
+Keep him in the present tense, huh?
 
 [00:41:25] Bruce Moen:  
 Yeah,
@@ -1496,10 +1508,16 @@ The the second book is called Voyage Beyond Doubt. I started a monster with this
 All right.
 
 [01:51:31] Bruce Moen:  
-All right,
+And some of the-
 
 [01:51:33] Art Bell:  
-Let's talk. Oh, actually, two things. Sure. we've got to get to that, but we didn't finish the story about the man and the woman, who were living together, and he was trying to convince them; otherwise, he'd have to give them the boot.
+All right, let's talk. Oh, actually, two things.
+
+[01:51:36] Bruce Moen:  
+Sure.
+
+[01:51:36] Art Bell:  
+We've got to get to that, but we didn't finish the story about the man and the woman, who were living together, and he was trying to convince them; otherwise, he'd have to give them the boot.
 
 [01:51:48] Bruce Moen:  
 I'm glad you came back to that. He called himself a preacher, and he said, "I went to their home and I counseled them, and I told them they either had to get married or live in separate houses." He said, "These people always did the same thing to me. They pulled out a Bible, and they opened it to a passage in which Jesus is being questioned. It's the story of a man marries a woman, he dies, and according to Hebrew law at the time, if he had a brother, she's now the wife of the brother,
@@ -1702,6 +1720,9 @@ All right. Once again, back to my guest Bruce Moen and this young lady. And youn
 [02:06:56] Caller 1 (Jenny):  
 Yeah. Art, I went back, and the very next day, as a matter of fact, and I was a little bit apprehensive about sitting down with my grandfather again at his beach and sharing with him my beliefs about the fact that we live, we can live many times in the physical. He doesn't need to be in this isolation anymore, and I'd been reluctant simply because I'd only known my grandfather to be non-religious. He refused to go to church. Right. We never talked about any religious beliefs at all. But I went ahead and shared this information with him, and he began. He just listened a great deal, and finally he stood up and he was staring out at the lake. And I didn't quite know what to do next, so I was just standing there, and he turned around and said something that completely changed my life. He said to me, "You know something, Jenny? The Masons believed in reincarnation too."
 
+[02:07:57] Art Bell:  
+Hmm.
+
 [02:07:58] Caller 1 (Jenny):  
 Well, two things there, Art. What is this about Masons? I did not know. Was he saying he had been a Mason? And number two, the Masons believe in reincarnation, and he'd even been open to that.
 
@@ -1835,7 +1856,13 @@ And Bruce, I'm looking forward to reading your books, and I'm very, very interes
 Do you have a question specifically,
 
 [02:17:34] Caller 3:  
-Or what I found out later was what this was. I watched this movie called Doctor Mudd, and what happened was his wife got a presidential pardon to allow him to be released from this island because he saved everybody's life from yellow fever. Yes. And she, at the end of this movie, it was like a documentary. At the end of the movie, it showed her meeting him at that cell, and I believe that that was her who greeted us at that door.
+Or what I found out later was what this was. I watched this movie called Doctor Mudd, and what happened was his wife got a presidential pardon to allow him to be released from this island because he saved everybody's life from yellow fever.
+
+[02:17:56] Art Bell:  
+Yes.
+
+[02:17:56] Caller 3:  
+And she, at the end of this movie, it was like a documentary. At the end of the movie, it showed her meeting him at that cell, and I believe that that was her who greeted us at that door.
 
 [02:18:07] Art Bell:  
 Oh,

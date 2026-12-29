@@ -645,10 +645,10 @@ Well, all right, I suppose so. But for the knowledge to be similar and scattered
 Yeah, well, you need ships too.
 
 [01:10:15] Art Bell:  
-And you need ships too.
+And you need ships too, is the other point.
 
 [01:10:16] Richard L. Thompson:  
-Is the other point? Gotta have good ships at some point.
+Gotta have good ships at some point.
 
 [01:10:18] Art Bell:  
 Because we're talking about continents away at a time when, well, I don't know. I guess the evidence is pretty strong that it happened. The overriding question is how.

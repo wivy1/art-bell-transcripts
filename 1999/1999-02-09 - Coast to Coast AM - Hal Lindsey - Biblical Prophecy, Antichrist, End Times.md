@@ -1250,7 +1250,13 @@ That's right.
 Because they have no hope.
 
 [01:29:16] Art Bell:  
-That's right. I interviewed, for example, the Hopi elders, and
+That's right. I interviewed, for example, the Hopi elders.
+
+[01:29:23] Hal Lindsey:  
+Mm-hmm.
+
+[01:29:23] Art Bell:  
+Hopi elders, and
 
 [01:29:24] Hal Lindsey:  
 I bet that was fascinating.
@@ -1265,13 +1271,13 @@ Yeah, they have no real opportunity or purpose or hope.
 That's correct.
 
 [01:30:09] Hal Lindsey:  
-I'm part Cherokee Apache.
+I'm part Chiricahua Apache.
 
 [01:30:11] Art Bell:  
 Ah, I didn't know that.
 
 [01:30:14] Hal Lindsey:  
-I'm Scot, Dutch, French, and Cherokee.
+I'm Scot, Dutch, French, and Chiricahua.
 
 [01:30:20] Art Bell:  
 But there is yet another one. In other words, everybody seems to be sensing the same thing. Now, they may say it differently than you might, or that a true believer might. But everybody seems to be sensing about the same thing.

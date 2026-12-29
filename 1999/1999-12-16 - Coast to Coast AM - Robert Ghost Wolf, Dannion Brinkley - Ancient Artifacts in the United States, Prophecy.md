@@ -761,7 +761,7 @@ Mm-hmm.
 But as Dannion was just saying, if we can change the way we perceive, if we can somehow eliminate the separations and become together as a people-
 
 [00:36:21] Dannion Brinkley:  
-Without having to-
+Without having a near-death experience.
 
 [00:36:22] Robert Ghost Wolf:  
 With the power of that thought, we can change the outcome of what's coming. I mean, it's coming.

@@ -722,7 +722,7 @@ This is pretty. This is pretty funny. Good evening, Mel.
 Hi.
 
 [00:23:20] Caller 6 (Barry):  
-My name is Barry. I'm just hop, skipping, and jumping away from you down here in Yakima.
+My name is Barry. I'm just a hop, skip, and a jump away from you down here in Yakima.
 
 [00:23:24] Art Bell:  
 Oh!
@@ -1148,13 +1148,13 @@ Yes.
 Yes.
 
 [00:32:45] Caller 9:  
-I was wondering what was the Mel said that he had a triangular one-pound weight on the end of the line.
+I was wondering, when- what was the- Mel said that he had a triangular one-pound weight on the end of the line.
 
 [00:32:54] Art Bell:  
 You're right.
 
 [00:32:55] Caller 9:  
-Yeah, I was wondering what elements were was that weight or is that weight composed?
+Yeah, I was wondering what elements were- was that weight, or is that weight composed of?
 
 [00:33:01] Mel Waters:  
 It's a standard lead fishing weight.
@@ -3287,7 +3287,7 @@ I want to call in for a Chupacabra encounter.
 Yeah. Oh, Yes.
 
 [02:28:30] Caller 26 (Mike):  
-Down in Puerto Rico, I was currently and previously in the Navy, and we were stationed down there for reasons I don't need to get into. And there was a time when there was a lot of rain and there was a flood in Ponce, and we were walking down a road, and all of a sudden the chupacabra jumped out of the ground, and it jumped into the front of us, and we proceeded to circle the chupacabra, and it spun around in circles and started hissing at us and this and that and everything else. We didn't quite know what it was, and there were some Puerto Rican nationals around there, that saw us encounter this thing and ran over and told us to get away from it because it's a blood sucker.
+Had down in Puerto Rico. I was currently in- previously in the Navy, and we were stationed down there for reasons I don't need to get into. And there was a time when there was a lot of rain and there was a flood in Ponce, and we were walking down a road, and all of a sudden the chupacabra jumped out of the ground, and it jumped into the front of us, and we proceeded to circle the chupacabra, and it spun around in circles and started hissing at us and this and that and everything else. We didn't quite know what it was, and there were some Puerto Rican nationals around there, that saw us encounter this thing and ran over and told us to get away from it because it's a blood sucker.
 
 [02:29:11] Art Bell:  
 Right. First-time caller line, you're on the air.

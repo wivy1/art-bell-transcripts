@@ -776,7 +776,7 @@ So in other words, you would not sense their being. You would not sense any emot
 If we're looking at the present location of a person, and that person has already died. That's correct.
 
 [01:18:19] Art Bell:  
-Who? That's really eerie. That must be one of the more difficult, unpleasant parts of remote viewing. Remote viewing is not all pleasant by any means, is it?
+Whew. That's really eerie. That must be one of the more difficult, unpleasant parts of remote viewing. Remote viewing is not all pleasant by any means, is it?
 
 [01:18:30] Ed Dames:  
 I think it is very exciting, but those kinds of cases will cause many people to actually begin to cry, and they have to break away from their remote viewing session for a number of minutes and come back and restart. It's very similar. You're not really there. It's not like being there. You're picking up a person the way they exist as a pattern of information. So you're not. It's not really like being next to the person in an out-of-body experience.

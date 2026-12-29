@@ -750,7 +750,13 @@ Cool. You know, I once in a while I'll get emails from folks who say, oh, you kn
 All right, here are a few questions from Big Dick Richard Hoagland. How much Mars astronomy can be done with the rover Pancams? What are the engineering constraints? Power, lighting, computer memory, and so forth. Can you actually do Mars astronomy with them?
 
 [01:29:21] Jim Bell:  
-Yes, actually, and we have. And I had an article in Sky & Telescope a few months ago, Sky & Telescope magazine, called "Backyard Astronomy from Mars" because we had a luxury situation back in the summer of '05 of being able to have so much power that we could run the rovers at night as well as the daytime. Wow! And this is when it was summer at the landing sites, and we had so much solar power coming in. The solar panels were kept pretty clean by the dust by the wind, clean of dust by the wind, that we could wake up the rovers at night and do some astronomy. Now, the cameras on the rovers that my group runs here at Cornell are not telescopes; they're cameras, and it's sort of the equivalent of taking a 100mm lens on a 35mm camera. If you're familiar with photography,
+Yes, actually, and we have. And I had an article in Sky & Telescope a few months ago, Sky & Telescope magazine, called "Backyard Astronomy from Mars" because we had a luxury situation back in the summer of '05 of being able to have so much power that we could run the rovers at night as well as the daytime.
+
+[01:29:45] Art Bell:  
+Wow!
+
+[01:29:46] Jim Bell:  
+And this is when it was summer at the landing sites, and we had so much solar power coming in. The solar panels were kept pretty clean by the dust by the wind, clean of dust by the wind, that we could wake up the rovers at night and do some astronomy. Now, the cameras on the rovers that my group runs here at Cornell are not telescopes; they're cameras, and it's sort of the equivalent of taking a 100mm lens on a 35mm camera. If you're familiar with photography,
 
 [01:30:16] Art Bell:  
 I am.
@@ -779,10 +785,16 @@ Will that be a steady decay, or will it speed up at some point as the gravitatio
 It'll be. It's predicted to be steady until the thing actually starts interacting with the upper atmosphere, which will be very, very late. So it'll be steady over the next few millions of years.
 
 [01:32:46] Art Bell:  
-Boy, that'd be something to see. Oh yeah. As it. Oh my God. Oh
+Boy, that'd be something to see, wouldn't it?
+
+[01:32:47] Jim Bell:  
+Oh yeah.
+
+[01:32:48] Art Bell:  
+As it- Oh my God.
 
 [01:32:49] Jim Bell:  
-Yeah.
+Oh yeah.
 
 [01:32:51] Art Bell:  
 All right. What about our own moon? Is our own moon absolutely stable in its orbit, or is it also slowly decaying?

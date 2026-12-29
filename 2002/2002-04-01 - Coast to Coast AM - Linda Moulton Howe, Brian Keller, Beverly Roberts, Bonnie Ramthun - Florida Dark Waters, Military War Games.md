@@ -503,10 +503,16 @@ But what secrets do they reveal? It was actually almost scary. And then when I g
 So there's a reason for that, I'm sure.
 
 [00:52:32] Bonnie Ramthun:  
-Yeah, I'm sure there's some kind of psychology. They
+Yeah, I'm sure there's some kind of psychological thing.
 
 [00:52:33] Art Bell:  
-Sort of, yeah, they put you in a sort of a state. Did you come back from the interview also cold and shaky?
+They sort of, yeah, they put you in a sort of a state.
+
+[00:52:36] Bonnie Ramthun:  
+Right.
+
+[00:52:36] Art Bell:  
+Did you come back from the interview also cold and shaky?
 
 [00:52:41] Bonnie Ramthun:  
 Yeah, I did, and the reason I did is because they managed to impress upon me that if I revealed secrets that were important to the country, then people would die. You know, Robert Hanssen, the FBI spy, may burn in hell forever. He got people killed because of the secrets he revealed.

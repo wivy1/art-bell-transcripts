@@ -2388,10 +2388,10 @@ Yeah, well, did he always tell lies? I mean, were we were simply naive virgins b
 No, World War II was a different era, a different kind of war. Yes, they had security. They use censorship, but it was propaganda. It was considered to be in the national interest to do so. What happened after the war is that they had gotten used to the military had gotten used to having the right to classify whatever they wanted to classify. They didn't have any censorship stamps in Washington, but they had a lot of secret stamps in Washington. So when they had something they wanted to censor, they stamped it secret, top secret, and instead that still goes on. And I don't recognize the secrecy stamp anymore. I have I'm the worst security violator in Washington because if it's something that the American people are entitled to know, I don't care what stamp is on it because the proper stamp should be censored. They censor the news by stamping the news secret, and then that way they manage the news. We talked earlier about managing the news.
 
 [03:10:23] Art Bell:  
-That's how
+Sure.
 
-[03:10:24] Jack Anderson:  
-They manage the news.
+[03:10:23] Jack Anderson:  
+That's how they manage the news.
 
 [03:10:25] Art Bell:  
 Well, I think a lot of news Jack is managed by omission. If you know if you listen to shortwave stations around the world, you will hear things that absolutely ought to be big news here, and they are not. They're not even mentioned. That doesn't mean that didn't happen. It just means for some reason the press here decided, in their pack way, not to report it.

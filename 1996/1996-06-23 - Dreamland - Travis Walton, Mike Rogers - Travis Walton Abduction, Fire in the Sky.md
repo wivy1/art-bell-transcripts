@@ -1208,13 +1208,13 @@ And you go out into the surrounding areas and take other trees, and they don't s
 All right. Well, that's obviously anomalous then, and maybe somebody will help you out with it. What about other obvious tests? For example, did anybody go up there and look for radiation above ambient level? Did anybody look for?
 
 [01:15:58] Mike Rogers:  
-In 1975,
+In 1975 they did.
 
 [01:16:00] Art Bell:  
 They did.
 
 [01:16:01] Travis Walton:  
-They did. Yeah, and they found some, and it was kind of funny the way they just kind of swept it under the rug.
+Yeah, and they found some, and it was kind of funny the way they just kind of swept it under the rug.
 
 [01:16:10] Mike Rogers:  
 Yeah, there's quite a bit of physical evidence connected with this thing, which a lot of people just don't realize. And there were also abnormal magnetic readings there. Travis, I'm sure, remembers off the top of his head what those were.

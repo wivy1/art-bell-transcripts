@@ -506,10 +506,10 @@ I understand. Yes.
 Next thing I know, I'm now they didn't have nothing perfected yet. They're just working on it. Next thing I know, I'm out in the middle of wilderness. I didn't know where I was. I didn't know nothing.
 
 [00:58:39] Art Bell:  
-You mean you're in a lab one moment, and then in the next moment you're just
+You mean you're in a lab one moment, and then in the next moment you're-
 
 [00:58:43] Caller 3 (Chuck):  
-Like that. I'm out in the woods.
+Just like that. I'm out in the woods.
 
 [00:58:44] Art Bell:  
 The woods.
@@ -1826,7 +1826,7 @@ It.
 Oh, I see the computer. You mean it's a full floor of a computer?
 
 [01:45:18] Caller 10 (Harvey):  
-Yes, sir. It has the I got- I can't think of what you call them, but the. Oh wow! The thing that holds the mental capacity.
+Yes, sir. It has the- Golly, I can't think of what you call them, but the- Oh wow! The thing that holds the mental capacity.
 
 [01:45:30] Art Bell:  
 Yes.
@@ -2051,7 +2051,7 @@ Fungus. Yes.
 Yes.
 
 [01:54:53] Art Bell:  
-Yes,
+Yes, and-
 
 [01:54:54] Caller 12 (Willow):  
 And now it's happening.
@@ -2060,7 +2060,13 @@ And now it's happening.
 Well, it, you know, you've got a really good point there. I have never heard so many fungus and mold stories in my whole life, and in fact, who predicted that? Ed Dames, Major Ed Dames.
 
 [01:55:11] Caller 12 (Willow):  
-Who was him? Yep. Also, mad cow disease.
+Who was him? Ah.
+
+[01:55:12] Art Bell:  
+Yep.
+
+[01:55:14] Caller 12 (Willow):  
+Also, mad cow disease.
 
 [01:55:16] Art Bell:  
 Yes.
@@ -3326,10 +3332,16 @@ Right?
 And this problem, this one is no doubt headed to the same place. They are essentially, I'm told, the modern Pink Floyd.
 
 [02:41:36] Caller 21 (Josh and Omar):  
-Yeah, they're kind of industrial, sort of like that. Yeah. Were one of the guys a fan of your show or something?
+Yeah, they're kind of industrial, sort of like that.
+
+[02:41:39] Art Bell:  
+Yeah.
+
+[02:41:39] Caller 21 (Josh and Omar):  
+Were one of the guys a fan of your show or something, or-
 
 [02:41:42] Art Bell:  
-Or oh, that's what I've heard. And if it's true, then I would like to interview somebody from Tool.
+Oh, that's what I've heard. And if it's true, then I would like to interview somebody from Tool.
 
 [02:41:48] Caller 21 (Josh and Omar):  
 Yeah, the guy's a really weird guy. I met him once. I think you'd like him.

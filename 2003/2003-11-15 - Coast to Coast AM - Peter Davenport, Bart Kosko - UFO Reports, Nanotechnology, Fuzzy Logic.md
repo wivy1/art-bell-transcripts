@@ -1031,7 +1031,13 @@ I think you know. We said we know that the brain uses about a fourth of its proc
 So I've heard. Well, and only what a tenth of our entire brain, or something.
 
 [02:02:00] Bart Kosko:  
-Something like that. But an awful lot of those neurons and all those wires in that gray mass is devoted to that. When we have implants, initially for the blind, and then just for failing eyes as you age, that are comparable to the eye. Yes. Not there yet, but we will definitely get there someday.
+Something like that. But an awful lot of those neurons and all those wires in that gray mass is devoted to that. When we have implants, initially for the blind, and then just for failing eyes as you age, that are comparable to the eye.
+
+[02:02:11] Art Bell:  
+Yes.
+
+[02:02:11] Bart Kosko:  
+Not there yet, but we will definitely get there someday.
 
 [02:02:14] Art Bell:  
 Sure.
@@ -1085,7 +1091,13 @@ All body, just for sentimental reasons. I want to have all those parts. May have
 When you discuss this with your family, what sort of reaction do you get?
 
 [02:05:33] Bart Kosko:  
-Well, my daughter grew up always hearing it from me. She thought it was quite natural, as do most young people, Art, thanks to Austin Powers and the power of television. But the older generation, it's quite uncomfortable with it. Oh, yes. It's an expensive, an obscene form of burial, perhaps, and worse. And it's often seen as anti-religious, and that's just not logically right. I mean, you can be just as religious whether or not you go into the tank and you get up, and I would suspect you know a lot more about first causes if you wait a while and find out what science has to say about that in 100 years or 1,000 years.
+Well, my daughter grew up always hearing it from me. She thought it was quite natural, as do most young people, Art, thanks to Austin Powers and the power of television. But the older generation, it's quite uncomfortable with it.
+
+[02:05:46] Art Bell:  
+Oh, yes.
+
+[02:05:48] Bart Kosko:  
+It's an expensive, an obscene form of burial, perhaps, and worse. And it's often seen as anti-religious, and that's just not logically right. I mean, you can be just as religious whether or not you go into the tank and you get up, and I would suspect you know a lot more about first causes if you wait a while and find out what science has to say about that in 100 years or 1,000 years.
 
 [02:06:10] Art Bell:  
 Are you really satisfied, intellectually, Professor, that being frozen in such manner would sufficiently preserve you-excuse the term-freezer burn, you know, and whatever all else might go on in that process-to actually have your consciousness revived intact? Do you really believe that, or what are the odds?
@@ -1145,7 +1157,13 @@ Yes,
 They are not putting those kind of clamps on. They would love the idea of America ceding the biotech future to someone other than Americans. You have to be careful, of course, and most researchers are, but you can't stop the progress of science here. And too many people, for a variety of reasons, on the political left and the political right, which ultimately I think boil down to fear and ignorance, would really hamper American ingenuity, progress, the patenting system, and all that. And the net effect is, you'll have a short-term victory, a feel-good kind of victory, and you'll turn around and you'll see it coming out of other countries, countries that may be very hostile to this one.
 
 [02:15:58] Art Bell:  
-Well, professor, a lot of it is, frankly, driven by religion. Absolutely. Let's face it, right? Religious belief.
+Well, professor, a lot of it is, frankly, driven by religion.
+
+[02:16:02] Bart Kosko:  
+Absolutely.
+
+[02:16:02] Art Bell:  
+Let's face it, right? Religious belief.
 
 [02:16:06] Bart Kosko:  
 It is indeed
@@ -1529,7 +1547,13 @@ It's like you ever remember those things you swing around? It's got the weight i
 I have no idea about this. Do you, professor?
 
 [02:48:04] Bart Kosko:  
-Yes, I do. Of course. When a great triumph of fuzzy logic was a fuzzy washing machine, which controls how you inject chemicals, but when you look at how you swish the water back and forth, things like that, you can randomize that strategy and encode the randomness in a form of mathematical chaos, and does exactly the caller said act like noise.
+Yes, I do.
+
+[02:48:05] Art Bell:  
+Okay, good.
+
+[02:48:05] Bart Kosko:  
+Of course, one of the great triumphs of fuzzy logic was a fuzzy washing machine, which controls how you inject chemicals, but when you look at how you swish the water back and forth, things like that, you can randomize that strategy and encode the randomness in a form of mathematical chaos, and does exactly the caller said act like noise.
 
 [02:48:22] Art Bell:  
 To achieve what goal?

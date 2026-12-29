@@ -2822,10 +2822,10 @@ Well, maybe they were smarter than we give them credit for. Maybe they knew that
 Well, there's a lot of evidence that states that the Mayans may, in fact,
 
 [02:27:28] Art Bell:  
-Maybe that's where the old expression "both sides of your mouth" maybe that's where it comes from. That could
+Maybe that's where the old expression "both sides of your mouth" maybe that's where it comes from. I don't know.
 
 [02:27:35] Caller 28:  
-Very well be it.
+That could very well be it.
 
 [02:27:36] Art Bell:  
 All I know is the reverse speech business is going to rock you back on. Did you hear the first show?

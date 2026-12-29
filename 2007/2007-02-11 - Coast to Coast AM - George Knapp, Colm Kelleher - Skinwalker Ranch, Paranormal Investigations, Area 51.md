@@ -759,16 +759,22 @@ Yeah, because I saw it. I saw it in a well, it was in a leaden container that wa
 Oh, oh, oh! I had no idea you'd seen it.
 
 [01:35:18] George Knapp:  
-Yeah. When Bob thought he was going to be-I probably shouldn't say this, but I'll go ahead. When Bob thought he was going to be taken out, he had this particle accelerator in his house, and he had this container of it with the 115 in it right in front of it, and he was ready to flip a switch and say goodbye to Las Vegas. I think I don't know if that was a dramatic gesture or what it was, but thank God he didn't do it.
+Yeah. When Bob thought he was going to be-I probably shouldn't say this, but I'll go ahead. When Bob thought he was going to be taken out, he had this particle accelerator in his house, and he had this container of it with the 115 in it right in front of it, and he was ready to flip a switch and say goodbye to Las Vegas. I think I don't know if that was a dramatic gesture or what it was, but thank God he didn't do it. Now-
 
 [01:35:42] Art Bell:  
-Now I have no-I've never heard this.
+I have ne-I've never heard this.
 
 [01:35:44] George Knapp:  
 Yeah, yeah. Well, it's not a pretty picture. I've really made some effort over the years. I guess obviously not enough effort to find that stuff because it's obtainable. I think it's obtainable.
 
 [01:36:00] Art Bell:  
-There was a movie in which they called something like that unobtainium. It is obtainable. So you actually, now again, you actually saw this stuff. You saw some of the experiments. This is really important.
+There was a movie in which they called something like that unobtainium.
+
+[01:36:04] George Knapp:  
+Yeah, right.
+
+[01:36:05] Art Bell:  
+It is obtainable. So you actually, now again, you actually saw this stuff. You saw some of the experiments. This is really important.
 
 [01:36:15] George Knapp:  
 I did. They had it in a lead-cased, disc-shaped container. They also, at one point, had done, like I said, these experiments with this cloud chamber, where this it appeared to bend the smoke that was floating around inside this cloud chamber. I couldn't figure out how they did it. I'm not a scientific expert. I guess they could have pulled the wool over my eyes, but they were doing these experiments for themselves, Bob, and some of his cohorts, and having fun with it.

@@ -70,10 +70,16 @@ All right, fine. The reason I brought it up is because it is the most remarkable
 
 Now tonight, I've got a new photograph of a new crop circle, not yet on the web page because I don't have the imagery. It’s at Wiltshire, England, and it just occurred July 29th. It is three Julia sets combined with 194 circles. It is the doggonest thing. It's a mile long. It's the doggonest thing you have ever seen in your life.
 
-And I just wanted to ask you, generally, these things, Richard, obviously are not the work. Whatever they are, they're not the work of a couple of guys with a board and plank, you know. No, no. These are something, and they're increasing now, and they're get they're really something, Richard. They're
+And I just wanted to ask you, generally, these things, Richard, obviously are not the work. Whatever they are, they're not the work of a couple of guys with a board and plank, you know. No, no. These are something, and they're increasing now, and they're get they're really something, Richard. They-
 
 [00:03:53] Richard C. Hoagland:  
-Also increasingly mathematical and geometrical, and they're increasingly, if I may use the term, hyperdimensional art. You. Someone is trying to communicate the importance of a changing physics.
+They're also increasingly mathematical and geometrical, and they're increasingly, if I may use the term, hyperdimensional art.
+
+[00:04:00] Art Bell:  
+You mean-
+
+[00:04:00] Richard C. Hoagland:  
+Someone is trying to communicate the importance of a changing physics.
 
 [00:04:05] Art Bell:  
 Yes.

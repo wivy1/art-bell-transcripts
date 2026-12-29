@@ -851,7 +851,13 @@ All.
 Yes.
 
 [00:55:13] Caller 1 (Steve):  
-Okay. In the beginning, it was simply to develop new weapons. America needed new weapons to counter the Soviet threat. Right. The reason, you ready? You holding on your seat for this one? I don't think anybody knows this one.
+Okay. In the beginning, it was simply to develop new weapons. America needed new weapons to counter the Soviet threat.
+
+[00:55:23] Art Bell:  
+Right.
+
+[00:55:24] Caller 1 (Steve):  
+The reason, you ready? You holding on your seat for this one? I don't think anybody knows this one.
 
 [00:55:29] Art Bell:  
 Yes.
