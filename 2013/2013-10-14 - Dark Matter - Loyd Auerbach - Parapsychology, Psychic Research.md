@@ -475,7 +475,13 @@ For whatever you can tell me, I'm sure some of it you probably don't want to tal
 The Forever Family does, Foundation does basically Skype readings. Part of it is it's not perfect. It's not as good as the very extensive and unfortunately expensive process that Windbridge does. But the mediums will come to Forever Family. They'll fill out an application. There's a bit of a background check that's there as well, and then they have to do readings for I think it's five people right now, and they do them by Skype. And then those readings are scored by both the sitters and judges to see how well they did. And one of the things that the that's being judged is whether they're making generalizations, whether they're, you know, are each of the you look at each of the statements, not just the overall reading, but you do consider the overall reading as well. You know, coming at this also with a background in psychic entertainment, it's not hard for people to convince other people that they're psychic. It's not hard to do a reading and convince somebody that you know all about them, especially if you talk about the person's the sitter's personality.
 
 [00:50:07] Art Bell:  
-Right. Here's a question for you: the ability that some talented entertainment psychics have to figure out what they should be saying. What is that process? As they're talking with you, they'll ask little questions and probe a little bit. And if they get one answer, it means they go in one direction. They get another, they go in another direction. Right? What is that?
+Right. Here's a question for you: the ability that some talented entertainment psychics have to figure out what they should be saying. What is that process? As they're talking with you, they'll ask little questions and probe a little bit. And if they get one answer, it means they go in one direction. They get another, they go in another direction. Right?
+
+[00:50:31] Loyd Auerbach:  
+Well-
+
+[00:50:31] Art Bell:  
+What is that?
 
 [00:50:31] Loyd Auerbach:  
 That's generally called cold reading.
@@ -787,10 +793,16 @@ Be healthy, get green, whatever. You know, in again, intention.
 Yeah, it's intention. That's right. It's absolutely right.
 
 [01:13:08] Art Bell:  
-And you think it works?
+And you think it- you think it works?
 
 [01:13:10] Loyd Auerbach:  
-To some degree, there seems to be an effect.
+There's an-
+
+[01:13:11] Art Bell:  
+To some degree?
+
+[01:13:11] Loyd Auerbach:  
+There seems to be an effect.
 
 [01:13:14] Art Bell:  
 All right.
@@ -1468,7 +1480,13 @@ On a personal basis, yeah, yeah. I mean, and in a couple of ways. One has been, 
 And you felt it valid?
 
 [02:06:48] Loyd Auerbach:  
-Absolutely. And more importantly, it helped me quite a bit. I did that after my father died with a psychic I knew and had worked with for years, with Annette Martin. And she never met my father, but she picked up on very specific things about him. And you know, I got some. It wasn't resolution I was looking for because honestly, I was in the hospital when he passed, and I sensed him passing. I mean, I knew he was there. And in fact, we had something happen in the waiting room. Oh, yeah, we were. My mother, one of my brothers, and I were heading back to the waiting room after they kind of called it. He was in the ICU, and they basically took him off everything because his organs were failing. And I sensed him there, and I sensed him kind of moving away. And then we went to the waiting room to wait for my other brother to come up from Brooklyn to where we were in Westchester County. And as we walked, this is about 5 o'clock in the morning. We walked into the waiting room, and the TV came on, and it changed channel to a hockey game to a sports channel. And my father was a sports producer, and there was no one else in the waiting room, and it was not on a timer, and it wasn't exactly 5 o'clock. So, you know, I checked all those things out. So I was, I felt like it was him, but still, I just wanted to, you know, to still have a kind of a last goodbye kind of thing
+Absolutely. And more importantly, it helped me quite a bit. I did that after my father died with a psychic I knew and had worked with for years, with Annette Martin. And she never met my father, but she picked up on very specific things about him. And you know, I got some. It wasn't resolution I was looking for because honestly, I was in the hospital when he passed, and I sensed him passing. I mean, I knew he was there. And in fact, we had something happen in the waiting room.
+
+[02:07:20] Art Bell:  
+Oh?
+
+[02:07:21] Loyd Auerbach:  
+Yeah, we were- my mother, one of my brothers, and I were heading back to the waiting room after they kind of called it. He was in the ICU, and they basically took him off everything because his organs were failing. And I sensed him there, and I sensed him kind of moving away. And then we went to the waiting room to wait for my other brother to come up from Brooklyn to where we were in Westchester County. And as we walked, this is about 5 o'clock in the morning. We walked into the waiting room, and the TV came on, and it changed channel to a hockey game to a sports channel. And my father was a sports producer, and there was no one else in the waiting room, and it was not on a timer, and it wasn't exactly 5 o'clock. So, you know, I checked all those things out. So I was, I felt like it was him, but still, I just wanted to, you know, to still have a kind of a last goodbye kind of thing
 
 [02:08:12] Art Bell:  
 Sure, sure.
@@ -2401,7 +2419,7 @@ Yeah, yeah.
 My mother and father passed within about three months of each other. My father was an ex-Marine, and he always said, "You suck it up and you go on, and you be a man about it." And so that's what I did. And about 18 months later, I found myself waking up about every night, feeling as if I was smothered. And I was in a room, and I had to get to a window and look out. And how it manifests. I just wanted to share with the viewers: if you don't grieve, it manifests.
 
 [03:26:11] Art Bell:  
-We have internet viewers. We have radio folks here listening. But I'll tell you something. I said it earlier. If it doesn't get you now, it's going to get you later, and that's basically what you're saying.
+We don't have viewers. We have radio folks here listening. But I'll tell you something. I said it earlier. If it doesn't get you now, it's going to get you later, and that's basically what you're saying.
 
 [03:26:23] Caller 14 (Mike):  
 Yes, and I had I've gone to the doctor. He sent me to a therapist, and the therapist sat me down and told me if you do not grieve, it's like putting potatoes in a boiling pot. Sooner or later, it's going to boil over.

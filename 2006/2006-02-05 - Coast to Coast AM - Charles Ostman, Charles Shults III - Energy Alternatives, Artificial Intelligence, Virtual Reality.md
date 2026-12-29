@@ -1277,7 +1277,13 @@ Yes.
 The sort of interface you would achieve.
 
 [01:18:35] Art Bell:  
-Well, yes, but again, what I'm saying is, what am I saying? I, you know, you've just blown me away here. In other words, the control for this virtual doll would be across the internet, and so to you, this virtual doll would be alive and doing everything you wanted.
+Well, yes, but again, what I'm saying is, what am I saying? I, you know, you've just blown me away here. In other words, the control for this virtual doll would be across the internet, and so to you, this virtual doll would be alive and-
+
+[01:19:00] Charles Shults III:  
+That's right.
+
+[01:19:01] Art Bell:  
+Doing everything you wanted.
 
 [01:19:04] Charles Shults III:  
 That's correct. There's even a technical name for it. It's called a haptic interface.
@@ -1556,10 +1562,22 @@ It would be two separate people from that moment on, because at that point they 
 And so, you're sure that in something that identical, there would not be a quantum connection that would go way beyond what we can imagine right now.
 
 [01:38:28] Charles Shults III:  
-You know, that's a very good question. Yes, nobody really knows the answer to that at this point. I suspect there will not be, but only a direct experiment could answer that question.
+You know, that's a very good question.
+
+[01:38:30] Art Bell:  
+Yes, it is.
+
+[01:38:30] Charles Shults III:  
+Nobody really knows the answer to that at this point. I suspect there will not be, but only a direct experiment could answer that question.
 
 [01:38:39] Art Bell:  
-And how far? How far might we be from that direct experiment?
+And how far?
+
+[01:38:39] Charles Shults III:  
+Consider, you know, consider-
+
+[01:38:41] Art Bell:  
+How far might we be from that direct experiment?
 
 [01:38:46] Charles Shults III:  
 Well, to give you an example, a few years back they were doing some research in capturing the model of simple organisms, and they decided to pick the simplest organism with a well-developed neural system of its own, and the whole organism is a little nematode, like a little worm, and it was about a little over 900 cells in its entire body.
@@ -1785,6 +1803,9 @@ All right, I have just had a blast with you. I'm going to turn you over to the a
 
 [01:52:42] Charles Shults III:  
 All right, I'm always ready for anything.
+
+[01:52:44] Art Bell:  
+From Manila, the Philippines, I'm Art Bell.
 
 [01:52:56] Art Bell:  
 What an absolutely fascinating world, or a scary world, depending on how you look at it. Sir Charles Shults is presenting to us, and not 50 years from now, not 100 years from now, but very imaginably soon-two, three, four, five years. A lot of the stuff described is right upon us now. Your turn to ask questions is coming up, and I imagine you have many, Sir Charles. Are you ready?

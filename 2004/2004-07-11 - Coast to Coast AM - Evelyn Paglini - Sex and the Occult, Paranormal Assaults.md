@@ -438,7 +438,13 @@ Well, first of all, I didn't do the movie. I wrote with Whitley Strieber The Com
 Yes.
 
 [00:38:44] Art Bell:  
-And Whitley and I wrote that book because of what we think is going on with the weather, and obviously people decided it was a very good story and made it into a movie, which by the way now is like number thirty or something of all time movies, and has made well over $500 million at this point. So it's incredible. I mean, it's incredible what it has done. Hopefully, it'll wake people up. I mean, you start hearing stories about tornadoes up in BC, and it's time to wake up.
+And Whitley and I wrote that book because of what we think is going on with the weather, and obviously people decided it was a very good story and made it into a movie, which by the way now is like number thirty or something of all time movies,
+
+[00:39:00] Caller 8 (Gerald):  
+Yes.
+
+[00:39:01] Art Bell:  
+And has made well over $500 million at this point. So it's incredible. I mean, it's incredible what it has done. Hopefully, it'll wake people up. I mean, you start hearing stories about tornadoes up in BC, and it's time to wake up.
 
 [00:39:16] Caller 8 (Gerald):  
 Yes, I believe on your theory there.
@@ -933,7 +939,19 @@ Yeah.
 That's incredible. Okay, and so
 
 [01:13:28] Evelyn Paglini:  
-You're going to mix that into, let's say, a sugo, a sauce. Okay, that would be ingested by your subject. Or you could mix it in, as I mentioned, the wine, or a meatloaf, or a sandwich.
+You're going to mix that into, let's say, a sugo, a sauce.
+
+[01:13:35] Art Bell:  
+Mm.
+
+[01:13:35] Evelyn Paglini:  
+Okay, that would be ingested by your subject.
+
+[01:13:38] Art Bell:  
+Uh-huh.
+
+[01:13:38] Evelyn Paglini:  
+Or you could mix it in, as I mentioned, the wine, or a meatloaf, or a sandwich.
 
 [01:13:43] Art Bell:  
 Yeah, I guess it doesn't matter. But it's a binding agent.
@@ -2382,7 +2400,13 @@ Hi, Doctor Paglini. Hi, my name is Kathy, and I'm from Eagle River, Alaska.
 Hi, Kathy.
 
 [02:37:41] Caller 16 (Kathy):  
-Very quickly, I had a near-death experience. I was diagnosed with breast cancer, told to go home, get ready to die. Did eight chemo drugs. Have always, all of my life, been in tune with things. Since I finished the chemo, I'm into menopause, and my feelings and insight have been tremendously higher. I never astral planed before. Less than a month ago. Well, not that I knew it was astral planing. Let's put it that way. The other night, I astral projected and was gone. I mean, I went out the top of my head and went somewhere else. Actually, I was at a casino, but anyway, what happened was my husband inadvertently woke me up, and so I got sucked back really fast
+Very quickly, I had a near-death experience. I was diagnosed with breast cancer, told to go home, get ready to die. Did eight chemo drugs. Have always, all of my life, been in tune with things. Since I finished the chemo, I'm into menopause, and my feelings and insight have been tremendously higher. I never astral planed before. Less than a month ago. Well, not that I knew it was astral planing. Let's put it that way. The other night, I astral projected and was gone. I mean, I went out the top of my head and went somewhere else.
+
+[02:38:26] Art Bell:  
+Mm-hmm.
+
+[02:38:27] Caller 16 (Kathy):  
+Actually, I was at a casino, but anyway, what happened was my husband inadvertently woke me up, and so I got sucked back really fast
 
 [02:38:38] Evelyn Paglini:  
 And hard. Yeah.

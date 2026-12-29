@@ -1150,8 +1150,8 @@ They sent you? Did they send you the money?
 [01:01:48] Mel Waters:  
 Oh yeah, it appeared regularly in my account. I got the money, Johnny on the spot. It was great. You know, they allowed me to bring my dogs with me, which I don't know if you know about transporting dogs across the seas, but you normally can't bring dogs.
 
-[01:02:04] Art Bell:  
-I know. Well, without quarantine for a long period of time.
+[01:02:02] Art Bell:  
+It's a big deal. I know. Well, without quarantine for a long period of time.
 
 [01:02:06] Mel Waters:  
 They were not in quarantine. They just said, "Hey."
@@ -2303,13 +2303,19 @@ Radiates.
 I don't even know how to describe it there.
 
 [01:43:11] Art Bell:  
-In other words, if you touch it with your hand, is it hot or does it just produce radiant heat?
+In other words, if you touch it with your hand, is it hot or does it just
+
+[01:43:14] Mel Waters:  
+No.
+
+[01:43:14] Art Bell:  
+Produce radiant heat that-
 
 [01:43:16] Mel Waters:  
-That there is heat around it, but it itself is not hot.
+It is- there is heat around it, but it itself is not hot. How does that-
 
-[01:43:19] Art Bell:  
-How does that? Oh, this is really weird, Mel.
+[01:43:20] Art Bell:  
+Oh, this is really weird, Mel.
 
 [01:43:22] Mel Waters:  
 So they are, you know, that's what you know. That's the thing there, and so we have this you know hole in there, and again, from my understanding, they have known about that hole up there. It's for it has been known since the 1800s. It has been known exactly the way it is. I can tell you that some of the people that I talked with towards the end of everything on my way back said it was a spiritual site for them up there. I asked the-

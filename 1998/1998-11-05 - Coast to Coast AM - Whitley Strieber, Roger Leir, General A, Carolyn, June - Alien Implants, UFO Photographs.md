@@ -732,7 +732,13 @@ Yes, Art. Again, when you are dealing with someone who has a history of alleged 
 That means, without going into a great explanation about isotopes, that these are things that are not found on Earth. Period. I mean, isotopes not naturally found on Earth, correct?
 
 [00:59:43] Roger Leir:  
-That's correct. Of course, you're always going to get the opinion from the scientists that can look in that direction. They can say, well, of course, you can buy anything at Oak Ridge. Well, that's true. So you could have them make an isotope, which is not found here.
+That's correct. Of course, you're always going to get the opinion from the scientists that can look in that direction. They can say, well, of course, you can buy anything at Oak Ridge. Well, that's true. So you could have them make an isotope, which is-
+
+[00:59:59] Art Bell:  
+Yes.
+
+[00:59:59] Roger Leir:  
+Not found here.
 
 [01:00:00] Art Bell:  
 So, in other words, you could have one concocted at a scientific lab for a great amount of money, then have it somehow put in your ear with- or foot, or leg,

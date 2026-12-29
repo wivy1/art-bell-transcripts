@@ -283,7 +283,13 @@ Yeah.
 What a bummer that was! If you could just rush that along.
 
 [00:31:28] Caller 4 (Steve):  
-And then when you got out of work, you could slow the clock down, and for every hour with your significant other, you could make it go one third slower.
+And then when you got out of work, you could slow the clock down,
+
+[00:31:32] Art Bell:  
+That's right.
+
+[00:31:32] Caller 4 (Steve):  
+and for every hour with your significant other, you could make it go one third slower.
 
 [00:31:37] Art Bell:  
 Absolutely, I love it. All right, thank you. Sure, I love the idea. Speed it up at school or work, bring it home, and when you get into the pleasure dome that you call home, you slow it down, and therefore you do not, save for any short period during any given 24-hour time, you don't get older, you don't get younger, because at the end of it all, you have sped up work and the part you didn't like or school, and then slowed down the parts you did like. So there's no net gain, no net loss. Yeah, I like it. West of the Rockies, you're on the air. Good morning.
@@ -516,7 +522,13 @@ David, a little later in the show, you have a very open mind because I got a fax
 Yeah, it is. It is considering he's coming in to slam me.
 
 [00:47:13] Art Bell:  
-All right. Well, so be it. We'll see. Let's begin. Let's get your story out first. Now we've got a whole series of photographs on my website right now that you have provided for us that we've pulled off another website someplace because we've got the bandwidth to handle it. And these seem to have to do with the tether with NASA's tether experiment. So I guess that's where we ought to begin, perhaps with your contact with a Michael Boyle. Start the story for me. I mean, how did you get into all of this?
+All right. Well, so be it. We'll see.
+
+[00:47:16] David B. Sereda:  
+Yeah.
+
+[00:47:17] Art Bell:  
+Let's begin. Let's get your story out first. Now we've got a whole series of photographs on my website right now that you have provided for us that we've pulled off another website someplace because we've got the bandwidth to handle it. And these seem to have to do with the tether with NASA's tether experiment. So I guess that's where we ought to begin, perhaps with your contact with a Michael Boyle. Start the story for me. I mean, how did you get into all of this?
 
 [00:47:49] David B. Sereda:  
 Well, with my experience in working with many of the top nuclear scientists in the United States and Russia for the past 15 years or 10 years or so on nuclear fusion, I had access to many of the most brilliant physicists in this country and the next, and working as a spokesperson and communications person for them in the investment community and with the government, I had a good working knowledge of, in a general sense, of how science works and how to have conversations. So, a photographer named Mike Boyle in Canada back in 1994 had noticed on a cable TV station some phenomenal NASA footage of what appeared to be UFOs, and he phoned me up and was really excited about the footage and said he saw balls of light zipping away from the Earth's atmosphere, something that you could you would never see a meteorite or shooting star capable of doing, and the fact that these objects were zipping away from the Earth and shooting out into space was indicative of them having internal energy to escape Earth's powerful gravity, and so Mike suggested that we get a hold of the man who owned the footage and try to conduct a scientific investigation.
@@ -567,7 +579,19 @@ Well, not necessarily. No, not actually not. Okay, the first problem with the wa
 Right.
 
 [00:51:52] David B. Sereda:  
-The reason being is space is about minus 273 degrees centigrade. It's freezing. Right. But as soon as you put an object in space, whether it's a satellite or your finger or a ball of water, the intense radiation from the sun destroys it. It bombards it. The water basically would be destroyed into it would separate into hydrogen and oxygen and burn off into various gases and would disappear. So the first.
+The reason being is space is about minus 273 degrees centigrade.
+
+[00:51:57] Art Bell:  
+Right.
+
+[00:51:57] David B. Sereda:  
+It's freezing.
+
+[00:51:58] Art Bell:  
+Right.
+
+[00:51:58] David B. Sereda:  
+But as soon as you put an object in space, whether it's a satellite or your finger or a ball of water, the intense radiation from the sun destroys it. It bombards it. The water basically would be destroyed into it would separate into hydrogen and oxygen and burn off into various gases and would disappear. So the first.
 
 [00:52:17] Art Bell:  
 Wait a minute. Wait a minute, David. Again, it couldn't be in the form of water in space anyway. Now you're talking about 40-foot-wide balls of water.
@@ -1001,7 +1025,13 @@ Exactly.
 I think I've got it.
 
 [01:29:11] David B. Sereda:  
-They wanted a controlled experiment. Once that public perception had gotten out from Jack Kasher's STS-48, they were worried, and Jack Kasher just had a little ball of something that zipped out into space, and the Martin Stubbs collection has footage making high speed 45-degree turns. There are some footage of an... I have footage of an object moving over the curvature of the Earth and disappearing on the horizon, confirming it couldn't be dust near the camera lens because of disappearing on the horizon and moving over the curvature. And this one little ball, which I don't know if you've seen this footage, moves over a conservative 1,000 miles of Earth space distance in four seconds, and when you do some math on that, that comes to 0.88 million miles per hour. A meteorites and shooting stars top at about 45,000 miles an hour. Right. To Doctor Nuth, so something going 0.8 million miles an hour is extremely high velocity. The other thing about it is the space shuttle, according to Nuth, is usually orbiting the Earth at around 300 miles, and the top of the atmosphere is at 100 miles.
+They wanted a controlled experiment. Once that public perception had gotten out from Jack Kasher's STS-48, they were worried, and Jack Kasher just had a little ball of something that zipped out into space, and the Martin Stubbs collection has footage making high speed 45-degree turns. There are some footage of an... I have footage of an object moving over the curvature of the Earth and disappearing on the horizon, confirming it couldn't be dust near the camera lens because of disappearing on the horizon and moving over the curvature. And this one little ball, which I don't know if you've seen this footage, moves over a conservative 1,000 miles of Earth space distance in four seconds, and when you do some math on that, that comes to 0.88 million miles per hour. A meteorites and shooting stars top at about 45,000 miles an hour.
+
+[01:30:02] Art Bell:  
+Right.
+
+[01:30:03] David B. Sereda:  
+To Doctor Nuth, so something going 0.8 million miles an hour is extremely high velocity. The other thing about it is the space shuttle, according to Nuth, is usually orbiting the Earth at around 300 miles, and the top of the atmosphere is at 100 miles.
 
 [01:30:18] Art Bell:  
 Right.
@@ -1037,10 +1067,16 @@ It did blow my mind. I literally stood in front of the mirror last night for hal
 Absolutely. Yeah, absolutely.
 
 [01:33:51] David B. Sereda:  
-It was so stunning to me that, and I connected the whole thing back to Sirius, you know, back to where I believe these crafts are from, and these are the ancient godfathers and godmothers of our civilization.
+It was so stunning to me that, and I connected the whole thing back to Sirius, you know, back to where I believe these crafts are from, and these are the ancient godfathers and godmothers of our civilization. And the fact-
 
 [01:34:06] Art Bell:  
-And maybe truly our fathers and mothers. Yeah. What do you think would be? And obviously this is just speculation, but I mean, what do you think their motivation for continually visiting here would be?
+Maybe, maybe truly our fathers and mothers, huh?
+
+[01:34:08] David B. Sereda:  
+Yes.
+
+[01:34:09] Art Bell:  
+What do you think would be? And obviously this is just speculation, but I mean, what do you think their motivation for continually visiting here would be?
 
 [01:34:19] David B. Sereda:  
 Okay, well I've got some scientific data on that, and again, going back to the water balls, one of the first things I said to Doctor Nuth, and remember, the Sirians are known as the water gods, who in Egypt said they ruled the planet 10,000 years ago from the waters. Now, water balls being dropped on our atmosphere seems kind of odd at first, but when you consider-
@@ -1130,10 +1166,16 @@ When is your book going to be out, by the way?
 Well, I'm looking for a publisher now, and believe me, it's quite difficult when you know considering the circumstances. I ended up showing it to Dan Aykroyd, and he was blown away by the book. He wrote an awesome foreword to it, which I think you've read.
 
 [01:41:26] Art Bell:  
-I have. Dan Aykroyd, of course, had his own sighting.
+I have. Dan Aykroyd, of course, had his own sighting, so...
 
 [01:41:29] David B. Sereda:  
-So once you've had a sighting, and I had my first in 1968 when I was a little kid in Berkeley, the question about UFOs is gone from day one.
+Mm-hmm. Once you've had a sighting, and I had my first in 1968 when I was a little kid in Berkeley, the question about UFOs is gone
+
+[01:41:39] Art Bell:  
+Yep.
+
+[01:41:39] David B. Sereda:  
+from day one.
 
 [01:41:39] Art Bell:  
 I know.

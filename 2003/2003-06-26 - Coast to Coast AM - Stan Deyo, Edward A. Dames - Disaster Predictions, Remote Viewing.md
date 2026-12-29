@@ -487,7 +487,13 @@ That's right.
 Boeing Corporation is now teaching the Chinese how to make Boeing aircraft. That's great financially in the short run, but suicide in the long run. So there's a couple of reasons why we can't. The war would have to stop very, very quickly. It would be a blitzkrieg on our part, and I have reason to believe that we're going to preempt, so we might be able to get one of those weapons, but they're going to be able to pop another one on the peninsula.
 
 [00:54:09] Art Bell:  
-But you have remote viewed the fact that North Korea is going to use a nuclear weapon. Can you tell us anything about what you actually remote viewed with regard to that? I mean, how do you come upon the determination that these people are going to explode a nuke? What do you see that leads you to that?
+But you have remote viewed the fact that North Korea is going to use a nuclear weapon. Can you tell us anything about what you actually remote viewed with regard to that?
+
+[00:54:19] Edward A. Dames:  
+Yes.
+
+[00:54:19] Art Bell:  
+I mean, how do you come upon the determination that these people are going to explode a nuke? What do you see that leads you to that?
 
 [00:54:27] Edward A. Dames:  
 If you think of an internet database search, we go in with these the search terms that we use in our business are interpreted literally. We teach this in our workshops. In fact, I'll be in Las Vegas. If you'd like to see how this works, I'm teaching an intermediate workshop right up the street from you this weekend. and come in and you know the students can strut their stuff where you can see how we actually set problems up and solve them.

@@ -1389,7 +1389,13 @@ So that's on Rick Cowles's site.
 Yes, it is.
 
 [02:10:16] Gary North:  
-Okay, I have not. I've talked with Rick about it. I will certainly go to those sites. That is a good site, by the way. Euy2k is a first-rate site. I recommend it. It's great. Rick is a very reliable guy. So I'm certainly willing to see if finally there is one company.
+Okay, I have not. I've talked with Rick about it. I will certainly go to those sites. That is a good site, by the way. Euy2k is a first-rate site. I recommend it.
+
+[02:10:25] Caller 5:  
+It's great.
+
+[02:10:25] Gary North:  
+Rick is a very reliable guy. So I'm certainly willing to see if finally there is one company.
 
 [02:10:30] Caller 5:  
 Can we talk about something?

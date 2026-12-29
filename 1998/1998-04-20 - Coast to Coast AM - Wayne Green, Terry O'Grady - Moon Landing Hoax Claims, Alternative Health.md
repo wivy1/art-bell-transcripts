@@ -1776,7 +1776,13 @@ Okay. Hancock, New Hampshire. 03449. I hope you got a big box.
 Oh sure, and a very friendly post office.
 
 [01:22:37] Art Bell:  
-So, anyway, let's hit it again. It's Wayne Green, Hancock, New Hampshire. 03449. No, I didn't mean that. Even though we'll hit that again, I meant there's two things. One is send a self-addressed stamped envelope, right? No more, and you will return what?
+So, anyway, let's hit it again. It's Wayne Green, Hancock, New Hampshire. 03449. No, I didn't mean that. Even though we'll hit that again, I meant there's two things. One is send a self-addressed stamped envelope.
+
+[01:22:51] Wayne Green:  
+Right.
+
+[01:22:51] Art Bell:  
+No more, and you will return what?
 
 [01:22:53] Wayne Green:  
 And I will send them a list of Wayne Green stuff. And don't please don't make it a little tiny envelope.
@@ -2937,7 +2943,10 @@ Yes.
 And one of the things I really always felt about Paul McCartney was he wrote very subconsciously. Even John Lennon used to mention that.
 
 [02:05:41] Art Bell:  
-Oh, do I agree? Oh, sure.
+Oh, do I agree.
+
+[02:05:42] Wayne Green:  
+Oh, sure.
 
 [02:05:42] Caller 7:  
 Songs like "Let It Be," he would say to like his partner John Lennon that he did not even know what he was writing about.

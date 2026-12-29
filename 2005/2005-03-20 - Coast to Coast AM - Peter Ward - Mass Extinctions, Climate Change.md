@@ -968,7 +968,19 @@ Right.
 So we have all this natural CO2 coming from the volcanoes. So it's not as if we're putting out the majority of CO2. It's just our SUVs and our industries putting enough extra out there.
 
 [01:04:54] Art Bell:  
-So are we a factor? Yes or no? Yeah. Oh yes, you said totally, huh? All right, hold it right there. We're at the bottom of the hour. My guest is Peter Ward. He's a scientist. Make no mistake about that. And I'll refresh your knowledge of his knowledge as we move through the show, but he's a very serious scientist talking about the possibility of. Well, I was going to say alien life, but maybe what we're talking about right now is the possibility of our lives, perhaps being suspect. I'm Art Bell.
+So are we a factor? Yes or no?
+
+[01:04:56] Peter Ward:  
+Oh, yes.
+
+[01:04:57] Art Bell:  
+Yeah. Oh, yes, you said.
+
+[01:04:58] Peter Ward:  
+Totally.
+
+[01:04:59] Art Bell:  
+Totally, huh? All right, hold it right there. We're at the bottom of the hour. My guest is Peter Ward. He's a scientist. Make no mistake about that. And I'll refresh your knowledge of his knowledge as we move through the show, but he's a very serious scientist talking about the possibility of. Well, I was going to say alien life, but maybe what we're talking about right now is the possibility of our lives, perhaps being suspect. I'm Art Bell.
 
 [01:06:27] The Flirtations (recording):  
 Just can't win, yeah. Please guide me, oh why? Can I

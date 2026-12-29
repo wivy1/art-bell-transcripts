@@ -1075,7 +1075,7 @@ Most of them were about average. I did. I was awarded the Army Achievement Medal
 Non-Morse intercept analyst.
 
 [00:46:35] Vance Davis:  
-Right, and that's all I can really say.
+Right, and that's all I can really say. That's the unclassified version.
 
 [00:46:37] Art Bell:  
 In other words, you were an electronic spy.
@@ -1090,7 +1090,13 @@ Well, yeah.
 You know, it's self explanatory if you look at the title.
 
 [00:46:48] Art Bell:  
-Yeah. Yeah. Yeah, that's what you were. All right. So then you are there. You are suddenly out of the service. It was a discharge under honorable conditions, correct?
+Yeah.
+
+[00:46:49] Vance Davis:  
+Yeah.
+
+[00:46:49] Art Bell:  
+Yeah, that's what you were. All right. So then you are there. You are suddenly out of the service. It was a discharge under honorable conditions, correct?
 
 [00:46:59] Vance Davis:  
 Correct. Yes.

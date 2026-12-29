@@ -1262,7 +1262,13 @@ I mean, it's silly. The only thing that they want maybe do not want to disclose 
 You really, really raise a good point. There have been a lot of ufologists, basically amateur investigators, compared to somebody with a career as a detective. It would be an interesting assignment, wouldn't it?
 
 [02:19:31] Mark Fuhrman:  
-Oh, it'd be great. I'd love it to go after it as a detective, a detective. Oh, absolutely. Whichever the way the chips fall, too. You report not what you want, but you report what really occurred. And I think the one thing that people don't understand in this is there's people that have nothing to gain and actually are very afraid at even talking. And tell Lieutenant Marcellus, Dot was getting ready to die. Is the only he was the intelligence officer that was first assigned to go out and look at this wreck.
+Oh, it'd be great. I'd love it.
+
+[02:19:33] Art Bell:  
+To go after it as a detective, a trained detective.
+
+[02:19:35] Mark Fuhrman:  
+Oh, absolutely. Whichever the way the chips fall, too. You report not what you want, but you report what really occurred. And I think the one thing that people don't understand in this is there's people that have nothing to gain and actually are very afraid at even talking. And tell Lieutenant Marcellus, Dot was getting ready to die. Is the only he was the intelligence officer that was first assigned to go out and look at this wreck.
 
 [02:20:02] Art Bell:  
 Do you mean Major Marcel?
@@ -1796,7 +1802,13 @@ And they say no. It is reasonable they would say no, referring to their own life
 Well, I think it counts in a court of law when he's sworn to tell the truth.
 
 [03:05:47] Art Bell:  
-Well, yeah, there you are. So he said, "Look, he said, yeah, I agree." So he said, "So that destroyed his credibility." Knowing, look, hindsight, sir, is indeed 2020, if not better, and it's easy to look back and say that now, and sure he'd answer it differently, knowing what he now knows about the way it turned out.
+Well, yeah, there you are. So he said, "Look, he said, yeah, I agree." So he said, "So that destroyed his credibility." Knowing, look, hindsight, sir, is indeed 2020, if not better, and it's easy to look back and say that now.
+
+[03:06:02] Caller 10:  
+Right.
+
+[03:06:02] Art Bell:  
+And sure he'd answer it differently, knowing what he now knows about the way it turned out.
 
 [03:06:07] Caller 10:  
 Right.

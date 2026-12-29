@@ -1145,7 +1145,13 @@ But you can reside in a loving state where you feel the flow of loving awareness
 Doctor.
 
 [01:52:41] Russell Targ:  
-That is, you are that flow of loving awareness. Yeah. It's available.
+That is, you are that flow of loving awareness.
+
+[01:52:43] Art Bell:  
+Yeah.
+
+[01:52:43] Russell Targ:  
+It's available.
 
 [01:52:44] Art Bell:  
 Yeah. Yes, Doctor. When do you think that all of this information, which sounds, you know, if somebody's just listening and turned on the last 15 minutes or something, like New Age claptrap, when do you think that this information that you and I and a lot of my audience know is absolutely true, and actual physics are going to meet? It's headed. You know, you can see the two roads headed toward an intersection somewhere down line. I wonder how far away that is.

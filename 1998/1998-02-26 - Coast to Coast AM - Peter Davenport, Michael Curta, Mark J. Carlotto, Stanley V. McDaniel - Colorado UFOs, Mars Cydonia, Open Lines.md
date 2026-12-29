@@ -305,7 +305,13 @@ The 14th of November, Friday night, and we now think we have evidence that there
 With space junk.
 
 [00:30:17] Art Bell:  
-All right. Well, look, we can also look back as you mentioned El Paso, a big event, a good half kiloton explosion, according to the astronomer we had on Sunday, and then there's the Greenland event that is in the full kiloton range. Yep. And now we've got this flurry of reports, like we're having right now tonight in Colorado, and there's no meteor shower to account for all of this, the astronomers are telling us nothing. So, what's coming to Earth? What is coming to Earth? And if these are bolides or meteors, then should we expect a big surprise to come soon? One has to ask oneself.
+All right. Well, look, we can also look back as you mentioned El Paso, a big event, a good half kiloton explosion, according to the astronomer we had on Sunday, and then there's the Greenland event that is in the full kiloton range.
+
+[00:30:33] Michael Curta:  
+Yep.
+
+[00:30:34] Art Bell:  
+And now we've got this flurry of, of reports, like we're having right now tonight in Colorado, and there's no meteor shower to account for all of this, the astronomers are telling us nothing. So, what's coming to Earth? What is coming to Earth? And if these are bolides or meteors, then should we expect a big surprise to come soon? One has to ask oneself.
 
 [00:31:04] Michael Curta:  
 Certainly, and boy, I for one hope not. If the one that this lady described tonight was truly the size of a full moon and seen for four minutes, God help us if it hit somewhere. And I'm sure we would have known about it by now if we would have felt it if it came down somewhere you know around here or if it was that big, we wouldn't be talking on the radio. I don't believe.
@@ -2378,7 +2384,7 @@ I think it does. I mean I've been in motel rooms for sex listening to your show.
 Michael, you've been in motel rooms having sex, listening to my show.
 
 [02:45:23] Caller 15 (Michael Hemmingson):  
-Oh yeah. Well, I mean, also in my own. Oh, I mean, you just sex and Art Bell go hand in hand. Do I? I don't know why. You know, and my girlfriend can't stand listening to you. Sorry, you know, there's something about your voice.
+Oh yeah. Well, I mean, also in, in my own, my own home. I mean, I mean, you just- Sex and Art Bell go hand in hand. Do I? I don't know why. You know, and my girlfriend can't stand listening to you. Sorry, you know, there's something about your voice.
 
 [02:45:41] Art Bell:  
 Well, does not sort of take away from the magic of the moment or something?
@@ -2951,7 +2957,13 @@ Well, in spots you can't, but especially through Indiana, you just perfect. You 
 Vortexes.
 
 [03:08:37] Caller 21:  
-Yeah. Anyway, I have noticed, and this is kind of just a mundane thing, but I've noticed that these, you know, the U-Haul trucks now that they have like the Kansas and Nebraska, and they got the pictures on the side of them. Yeah. Have you seen the one for Nevada yet?
+Yeah. Anyway, I have noticed, and this is kind of just a mundane thing, but I've noticed that these, you know, the U-Haul trucks now that they have like the Kansas and Nebraska, and they got the pictures on the side of them.
+
+[03:08:51] Art Bell:  
+Yeah.
+
+[03:08:52] Caller 21:  
+Have you seen the one for Nevada yet?
 
 [03:08:53] Art Bell:  
 Let me guess.

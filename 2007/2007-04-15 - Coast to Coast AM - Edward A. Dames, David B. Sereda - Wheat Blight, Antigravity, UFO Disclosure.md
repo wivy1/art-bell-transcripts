@@ -443,7 +443,13 @@ All right, all that said, David, how did we shoot it down?
 Well, the way we shot it down. Now, when I asked Boyd the question, he I said, "There's no way it could have been a bullet." He just started laughing. He said, "We have all kinds of things out there," but the question is, what did we have in 1943? And the only thing I could find was that when Tesla died on January the 7th, going into the eighth of 1943, very recently released, and I'd never had these when I was director of the Tesla Foundation in L.A. FBI documents clearly state that there was a race to get the Tesla death ray in 1943. In fact, Tesla had a meeting with Roosevelt the next morning, January the 8th, 1943, to talk and discuss the development of the death ray. So, and in fact, the documents state, which I have in my possession, they're kind of like Majestic documents on Tesla, that the Tesla death ray was our only possible defense against atomic weapons, and that is what I believe shot it down. The way the death ray works is it fires a ray that disables, it disables all the electronics. That means the spark plugs in the piston engines in the aircraft. I mean, Boyd Bushman is saying that he was flying the fastest aircraft we had at that time, which I think was an F-86 or possibly another experimental aircraft, and it basically shorts out all the electrical. So in the UFO, the same thing, you know, theoretically would happen. You would fire the Tesla death ray at it. In fact, one time, very recently, I just kind of disclosed a little bit this on a radio show. Someone said that they have a witness who was at Roswell during the time of the crash, and there are certain people that say there were lightning storms certain days of that particular week. Nobody knows the exact day of the Roswell incident. This woman said it was a clear sky, and she saw a bright flash of light in the sky, like a lightning strike. But there were no clouds, and there was no.
 
 [01:06:38] Art Bell:  
-No, no, no. Wait a minute. There were newspaper headlines. Yeah. So we can pretty well place the apparent or the alleged day of the crash, can't we?
+No, no, no. Wait a minute. There were newspaper headlines.
+
+[01:06:42] David B. Sereda:  
+Yeah.
+
+[01:06:43] Art Bell:  
+So we can pretty well place the apparent or the alleged day of the crash, can't we?
 
 [01:06:48] David B. Sereda:  
 Well, we have the week. We have the we have July. You know, is it the you know is it the first, the second, third, fourth, fifth, sixth, seventh, eighth, ninth? I mean, we have the dates of when Jesse Marcel actually came to the site and led the, you know-
@@ -811,13 +817,25 @@ Well, it would also back a lot of what Lazar has said.
 Absolutely, I believe after talking to Mr. Bushman that Bob Lazar is for real. He had true access, but I don't think he's a know-it-all. I don't think he understands how these things work. In fact, Lazar-
 
 [01:53:35] Art Bell:  
-Well, he never. He never. Now, wait a minute. He never claimed to understand exactly how they work.
+Well, he never. He never. Now, wait a minute.
+
+[01:53:38] David B. Sereda:  
+Yeah.
+
+[01:53:38] Art Bell:  
+He never claimed to understand exactly how they work.
 
 [01:53:41] David B. Sereda:  
 Yeah, I know.
 
 [01:53:41] Art Bell:  
-His claims were quite limited, although he certainly claimed hands-on. He claimed. Yeah. And by the way, his claims have always been very consistent. They've never been enlarged on. As you do interviews with Bob Lazar, you get the same story every time.
+His claims were quite limited, although he certainly claimed hands-on. He claimed-
+
+[01:53:48] David B. Sereda:  
+Yeah.
+
+[01:53:49] Art Bell:  
+And, and by the way, his claims have always been very consistent. They've never been enlarged on. As you do interviews with Bob Lazar, you get the same story every time.
 
 [01:54:00] David B. Sereda:  
 Where is he today? That's what I want to know.

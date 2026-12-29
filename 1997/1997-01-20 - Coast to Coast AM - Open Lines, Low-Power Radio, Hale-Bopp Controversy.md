@@ -278,16 +278,22 @@ Well, you've got to ask yourself: Would you pay $1,000 to nap?
 No, I think he's getting a raw deal. You know.
 
 [00:32:42] Art Bell:  
-Well, no, I didn't ask that. I mean,
+Well, no, I didn't ask that. I said-
 
 [00:32:45] Caller 4 (Spartacus):  
-In terms of trying to, you know, help him build a-
+Oh, I mean, I- in terms of trying to, you know, help- help him build a-
 
 [00:32:48] Art Bell:  
-Yeah, I- no, I understand. Would you pay $1,000 to help him?
+Yeah, I- no, I understand. Would you pay $1,000?
 
 [00:32:53] Caller 4 (Spartacus):  
-Well, of course, I would feel like he's the underdog with the way they've beat up on him, and yes, I would just to say I did it, yeah.
+To help an un- well, of course, I would feel like he's the underdog with the way they've beat up on him, and yes, I would pay a thousand dollars.
+
+[00:33:02] Art Bell:  
+For a one-hour nap?
+
+[00:33:03] Caller 4 (Spartacus):  
+Just to say I did it, yeah.
 
 [00:33:04] Art Bell:  
 Thing of it is, though, if you paid $1,000, you wouldn't want to sleep.
@@ -899,7 +905,16 @@ You had a guy on there a couple weeks ago, about a week and a half, two weeks ag
 That's correct.
 
 [01:04:35] Caller 12:  
-Well, you had a guest on there. He said that he had been involved in remote viewing back a ways in the '70s, and they had come up with- they'd come across some cases where the- they were all getting the exact same thing, very accurate, but it was accurately wrong. Ah. He never could explain that.
+Well, you had a guest on there. He said that he had been involved in remote viewing back a ways in the '70s, and they had come up with- they'd come across some cases where the- they were all getting the exact same thing, very accurate, but it was accurately wrong.
+
+[01:04:51] Art Bell:  
+Uh-
+
+[01:04:51] Caller 12:  
+And he never could explain that.
+
+[01:04:52] Art Bell:  
+Yes.
 
 [01:04:53] Art Bell:  
 That's correct. Yes.
@@ -1211,13 +1226,25 @@ Actually.
 All right. Thank you.
 
 [01:14:47] Caller 16 (Jessie):  
-But it - it certainly, I mean, from the from just to take a survey of the calls that you've had tonight, it certainly sounds like people that are in their own mind calling into question all of his remote viewing data and the effectiveness of remote viewing itself.
+But it - it certainly, I mean, from the from just to take a survey of the calls that you've had tonight, it certainly sounds like people that are in their own mind calling into question all of his remote viewing data and-
+
+[01:15:00] Art Bell:  
+Yes.
+
+[01:15:01] Caller 16 (Jessie):  
+The effectiveness of remote viewing itself.
 
 [01:15:03] Art Bell:  
-Yes. Well. Yes.
+Yes. Well-
 
 [01:15:04] Caller 16 (Jessie):  
-Assuming also that the companion doesn't exist and that hasn't, to my mind, been proven.
+And assuming also that the companion doesn't exist.
+
+[01:15:07] Art Bell:  
+Yes.
+
+[01:15:07] Caller 16 (Jessie):  
+And that hasn't, to my mind, been proven.
 
 [01:15:10] Art Bell:  
 I've made that same statement several times. But I know the way the public reacts, and when you have a fraud, that becomes the story, and everything else gets forgotten. Forgotten.
@@ -1330,10 +1357,7 @@ But then again, so it has- so it having to buy a whole new transmitter and-
 [01:19:40] Art Bell:  
 Yep.
 
-Oh, it would create entire new industries, sir. Plus, it would be a lot of fun.
-
-[01:19:45] Caller 17 (Don):  
-Why not?
+Oh, it would create entire new industries, sir. Plus, it would be a lot of fun. Why not?
 
 [01:22:37] Giles Hudson:  
 USA Radio Network News. This is Giles Hudson. President Clinton takes time to give thanks as he and his family wrap up a series of inaugural balls in Washington.
@@ -1624,10 +1648,10 @@ President Clinton.
 President Clinton? No, you know I never have tried. I suppose I could.
 
 [01:40:15] Caller 21 (Dave):  
-Yeah.
+Yeah. I- I-
 
 [01:40:15] Art Bell:  
-Is that what you would ask him?
+Is that- is that what you would ask him?
 
 [01:40:17] Caller 21 (Dave):  
 I would. I would tell him he should be ashamed of himself. We have many problems in an inauguration party. $42 million, $12 million of taxpayers' money. Ridiculous. All right. Throw it into the question.
@@ -3077,10 +3101,10 @@ You're in it. Well-
 I know.
 
 [02:31:49] Caller 43 (Ed):  
-One of the technicians.
+One of the- one of the technicians.
 
 [02:31:51] Art Bell:  
-I know.
+I- I know.
 
 [02:31:52] Caller 43 (Ed):  
 Yeah, I'm not quite done yet, but so far, damn, it's a barn burner.

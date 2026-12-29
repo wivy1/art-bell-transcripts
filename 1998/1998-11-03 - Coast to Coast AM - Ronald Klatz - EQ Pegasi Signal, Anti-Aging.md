@@ -1108,7 +1108,19 @@ And that's a beautiful thought, and I really hope that's true. But let's say tha
 Okay.
 
 [01:13:07] Ronald Klatz:  
-And in the meantime, to hedge my bets, I was to go out and buy myself one of these Soul Catchers, or volunteer for a study involving it, and I was to make a clone of my psyche, of- not my psyche, of my mental processes.
+And in the meantime, to hedge my bets, I was to go out and buy myself one of these Soul Catchers,
+
+[01:13:13] Art Bell:  
+Mm-hmm.
+
+[01:13:14] Ronald Klatz:  
+or volunteer for a study involving it, and I was to make a clone of my psyche,
+
+[01:13:19] Art Bell:  
+Mm-hmm.
+
+[01:13:20] Ronald Klatz:  
+of- not my psyche, of my mental processes.
 
 [01:13:22] Art Bell:  
 Consciousness, of all that you are.
@@ -1144,7 +1156,13 @@ Not necessarily. You're assuming that compassion and that goodness are component
 You're right. I am. You're right.
 
 [01:14:17] Ronald Klatz:  
-Maybe there is the counterpart in the psychology in the way that we have trained ourselves to be, or maybe not. The problem with talking about issues of the soul is that we don't have experimentation. We don't have a way of getting our hands around it. It's all mythology. It's good feelings inside. I have a feeling. You know, I believe in God. I believe that God loves me and that God loves us all and that we're here to do good work on the planet. And I believe that my work in anti-aging medicine is a good work for all of mankind. And I like to believe that it's even perhaps even inspired it sometimes.
+Maybe there is the counterpart in the psychology in the way that we have trained ourselves to be.
+
+[01:14:24] Art Bell:  
+Hmm.
+
+[01:14:25] Ronald Klatz:  
+Or maybe not. The problem with talking about issues of the soul is that we don't have experimentation. We don't have a way of getting our hands around it. It's all mythology. It's good feelings inside. I have a feeling. You know, I believe in God. I believe that God loves me and that God loves us all and that we're here to do good work on the planet. And I believe that my work in anti-aging medicine is a good work for all of mankind. And I like to believe that it's even perhaps even inspired it sometimes.
 
 [01:14:56] Art Bell:  
 Do you believe that there-

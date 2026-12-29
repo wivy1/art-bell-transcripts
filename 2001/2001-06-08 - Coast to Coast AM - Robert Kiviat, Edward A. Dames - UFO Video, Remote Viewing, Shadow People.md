@@ -542,7 +542,13 @@ It's actually not a problem. One has to become very aware of the ego. You're rig
 How hard has it been for you to learn to send your ego out the door?
 
 [00:49:55] Ed Dames:  
-It pops up in the basic course and in basic training. And I'm the director, as you know, of the Technical Remote Viewing Institute, which is a center for excellence. But there's 20 years of research, government. Indeed. And it once it goes out the door, it's out. Once you recognize the damage that it can cause in terms of destroying your ability to describe a remote target. You'll never let it enter a session again. So we train that away. In other words, we train the student to recognize when it's entering into the description of a target. We train that in the first week of training. The other higher level courses, TRV 200 and 300 at the institute, it's gone. It's no longer a problem.
+It pops up in the basic course and in basic training. And I'm the director, as you know, of the Technical Remote Viewing Institute, which is a center for excellence for this. 20 years of, of research, government.
+
+[00:50:07] Art Bell:  
+Indeed.
+
+[00:50:08] Ed Dames:  
+And it, it- once it goes out the door, it's out. Once you recognize the damage that it can cause in terms of destroying your ability to describe a remote target. You'll never let it enter a session again. So we train that away. In other words, we train the student to recognize when it's entering into the description of a target. We train that in the first week of training. The other higher level courses, TRV 200 and 300 at the institute, it's gone. It's no longer a problem.
 
 [00:50:38] Art Bell:  
 So you can do that completely.

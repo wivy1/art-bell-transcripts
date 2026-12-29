@@ -779,10 +779,22 @@ Well, if you, I guess, are sufficiently along the trail and your merit badge are
 Yes.
 
 [01:18:00] Art Bell:  
-Maybe that's the case. But then there are a lot of- Are you able to recognize- are new souls recognizable by their, oh, I don't know, I guess we might say lack of civility?
+Maybe that's the case.
+
+[01:18:02] Carol Bowman:  
+Yeah.
+
+[01:18:03] Art Bell:  
+But then there are a lot of- Are you able to recognize- are new souls recognizable by their, oh, I don't know, I guess we might say lack of civility?
 
 [01:18:17] Carol Bowman:  
-Hard to say. Maybe they're stubborn souls. Maybe they're new, maybe they're stubborn. I don't know. Maybe they're locked into a pattern, but you hear people say, "I looked into that child's eyes and they look like an old soul."
+Hard to say. Maybe they're stubborn souls.
+
+[01:18:21] Art Bell:  
+Stubborn.
+
+[01:18:21] Carol Bowman:  
+Maybe they're new, maybe they're stubborn. I don't know. Maybe they're locked into a pattern, but you hear people say, "I looked into that child's eyes and they look like an old soul."
 
 [01:18:33] Art Bell:  
 Oh, sure.

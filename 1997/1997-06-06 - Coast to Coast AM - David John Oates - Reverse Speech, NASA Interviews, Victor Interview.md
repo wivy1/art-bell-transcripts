@@ -3188,10 +3188,22 @@ I've got to agree. I don't see how anybody could come away from listening to tho
 Yeah. And you know I hope this tape of this program gets distributed as far and as wide as possible. It's time for truth. We just can't we can't do this anymore. And they can't call themselves a public agency with the cover-up that's going on. It must change.
 
 [03:12:29] Caller 12 (Ken):  
-Now another aspect of this was very interesting for those of us that are interested in political truth, weighing the statements of our leaders, right, and ascertaining their honesty. Right. I think that's an incredible area that we should look at. Right.
+Now another aspect of this was very interesting for those of us that are interested in political truth, weighing the statements of our leaders,
 
-[03:12:43] David John Oates:  
-Well, I don't think there's any doubt what we're hearing is not the truth. And so the question in my mind is how deep does the cover-up go?
+[03:12:37] David John Oates:  
+Right.
+
+[03:12:37] Caller 12 (Ken):  
+And ascertaining their honesty.
+
+[03:12:39] David John Oates:  
+Right.
+
+[03:12:40] Caller 12 (Ken):  
+I think that's an incredible area that we should look at.
+
+[03:12:44] David John Oates:  
+Right. Well, I don't think there's any doubt what we're hearing is not the truth. And so the question in my mind is how deep does the cover-up go?
 
 [03:12:52] Caller 12 (Ken):  
 Sure.

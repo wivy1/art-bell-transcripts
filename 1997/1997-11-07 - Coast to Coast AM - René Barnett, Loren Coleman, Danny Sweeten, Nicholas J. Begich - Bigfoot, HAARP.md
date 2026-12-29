@@ -846,7 +846,13 @@ Perhaps it would depend on how it was interacting with the system and what they 
 Yes.
 
 [01:44:48] Nicholas J. Begich:  
-And in the midst of that, then we add in another factor that's not natural. That's a lot of power. And in one case, because you're talking about compasses, you're dealing with magnetic lines of force and orientation of the needle. One of the applications of HAARP is to deliberately pump energy into the magnetic lines of force surrounding the planet, and this is what's visualized when that happens. Bingo. Okay, you have these magnetic lines moving from the south pole to the north pole and intersecting the earth. The closer you get to the poles, the closer to the ground these magnetic field lines are, which is one of the reasons HAARP is located in Alaska to be close to these magnetic field lines intersection point, so you can push a lot of energy in by narrowing the distance you have to cover.
+And in the midst of that, then we add in another factor that's not natural. That's a lot of power. And in one case, because you're talking about compasses, you're dealing with magnetic lines of force and orientation of the needle. One of the applications of HAARP is to deliberately pump energy into the magnetic lines of force surrounding the planet, and this is what's visualized when that happens.
+
+[01:45:10] Art Bell:  
+Bingo.
+
+[01:45:11] Nicholas J. Begich:  
+Okay, you have these magnetic lines moving from the south pole to the north pole and intersecting the earth. The closer you get to the poles, the closer to the ground these magnetic field lines are, which is one of the reasons HAARP is located in Alaska to be close to these magnetic field lines intersection point, so you can push a lot of energy in by narrowing the distance you have to cover.
 
 [01:45:32] Art Bell:  
 Uh-huh.
@@ -1041,10 +1047,31 @@ I am in Austin, Texas.
 Yes, sir.
 
 [01:59:04] Caller 8:  
-Dr. Begich, sir. Yeah. When and if HAARP goes up, how will it affect Howard Stern and Baba Booey?
+Dr. Begich, sir.
 
-[01:59:10] Art Bell:  
-I missed the very end of that. Oh, too bad. It was the typical Howard Stern question, and the answer-the answer to your question, caller-is that an intense HAARP signal could only improve Howard. What about Baba Booey's teeth? Same thing. All right. Thank you. West of the Rockies, you're on the air with Doctor Nick Begich. Hello. Hello there. Now they're listening to the radio. First-time caller line. You're on the air with Doctor Nick Begich.
+[01:59:05] Nicholas J. Begich:  
+Yeah.
+
+[01:59:05] Caller 8:  
+When and if HAARP goes up, how will it affect Howard Stern and Baba Booey?
+
+[01:59:10] Nicholas J. Begich:  
+I missed the very end of that.
+
+[01:59:12] Art Bell:  
+Oh, too bad. It was the typical Howard Stern question, and the answer-the answer to your question, caller-is that an intense HAARP signal could only improve Howard.
+
+[01:59:24] Caller 8:  
+What about Baba Booey's teeth?
+
+[01:59:25] Art Bell:  
+Same thing.
+
+[01:59:26] Caller 8:  
+All right.
+
+[01:59:27] Art Bell:  
+Thank you. West of the Rockies, you're on the air with Doctor Nick Begich. Hello. Hello there. Now they're listening to the radio. First-time caller line. You're on the air with Doctor Nick Begich.
 
 [01:59:38] Caller 9:  
 Yeah. Hi. How you doing tonight?

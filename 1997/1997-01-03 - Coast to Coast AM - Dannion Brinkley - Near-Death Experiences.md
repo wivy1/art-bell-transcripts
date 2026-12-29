@@ -2252,11 +2252,11 @@ When I was on the other side, I met a lot of spiritual beings. About 14 of them 
 [03:02:43] Art Bell:  
 In what manner did they appear to you? In the physical, as beings of light?
 
-[03:02:52] Dannion Brinkley:  
-Beings of light. Light.
+[03:02:51] Dannion Brinkley:  
+As brilliant, beautiful beings of light, Art.
 
 [03:02:53] Art Bell:  
-As beings of light.
+Light. As beings of light.
 
 [03:02:54] Dannion Brinkley:  
 Continuously emanating fields of energy. Every single one of us who are listening and who are not listening, we are in a physical body, but we are light beings. We exist in multi-dimensional colors that are so beautiful and so wondrous that when I first when I saw him the first time, I was so amazed at the wonderment and the beauty of who we are, as opposed to how we deal with ourselves in a physical form. Over there, we continuously emanate. We're radiant. We're wondrous in colors and pastels and hues and patterns, and it's our natural selves. Whereas here, we deal with a physical, simple body. I think that the nature of energy medicines like qigong and the things that are happening in interactive auric field studies and that stuff really gives us a better perspective on who we are really, as opposed to physically.

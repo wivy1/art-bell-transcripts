@@ -1119,13 +1119,13 @@ But no, no, no, no, no, no. And if it goes straight up and stops,
 No no no no.
 
 [01:18:02] Art Bell:  
-When it's going up, it's being propelled, it's being shot, and
+When it's going up, it's being propelled, it's being shot. And so-
 
-[01:18:06] James Collier:  
-So that doesn't make any difference. Even though it doesn't, even though it's propelled,
+[01:18:07] James Collier:  
+That doesn't make any difference, Art. Even though it does it, even though it's propelled, no matter-
 
 [01:18:10] Art Bell:  
-Is that Richard? Is he right?
+Is that- Richard, Is he right?
 
 [01:18:12] Richard C. Hoagland:  
 Actually, James is right on this one.
@@ -2378,7 +2378,7 @@ So how can you put out a 90-minute tape and not provide the best evidence?
 Wait, I'll give you what I've got. Believe me, this tape is just the beginning of my investigation. Because remember, I did it to send to NASA. So what I've got is the analysis. What I do have, and several of the things I do have, we've already talked about the shadows that obviously show you that keep altering themselves on the moon surface, and when they walk out from outside the LM, their shadow, the LM is one time its length, and they go to three, and then it goes to less than their leg. But that isn't the thing now.
 
 [02:30:12] Richard C. Hoagland:  
-When wait wait wait, we have already documented that NASA has a lot more footage than it's publicly admitting. There are 11, maybe 12, now copies of one Apollo 10 frame, AS 4822, AS10-32-4822. 12 different versions, all masquerading under one frame number. That means if you use that rule of thumb, there's 12 times more film that we haven't seen. So when they put it out in various formats, I can see where they might get a bit confused. That proves is there's something weird going on. You know, Jim, look, you strike me, particularly when you wrote that first book, Votescam, as a pretty decent guy out for the truth. What I want to know is why not once this evening have you even raised the possibility that our model for this weirdness might be right, and that what you could be seeing is part of a bigger problem? I was, and the government went and found out something extraordinary, and because of people like Pat Robertson, remember how the show started?
+When wait wait wait, we have already documented that NASA has a lot more footage than it's publicly admitting. There are 11, maybe 12, now copies of one Apollo 10 frame, AS 4822, AS10-32-4822. 12 different versions, all masquerading under one frame number. That means if you use that rule of thumb, there's 12 times more film that we haven't seen. So when they put it out in various formats, I can see where they might get a bit confused. All that proves is there's something weird going on. You know, Jim, look, you strike me, particularly when you wrote that first book, Votescam, as a pretty decent guy out for the truth. What I want to know is why not once this evening have you even raised the possibility that our model for this weirdness might be right, and that what you could be seeing is part of a bigger problem? I was, and the government went and found out something extraordinary, and because of people like Pat Robertson, remember how the show started?
 
 [02:31:14] James Collier:  
 Yeah.
@@ -2753,10 +2753,16 @@ That assertion I'll stand on. I'll stick my knife in the cards. I'll put them on
 Okay, fair enough. You've got the film, Richard. How could they have kept that thing stable in a horizontal movement?
 
 [02:55:24] Richard C. Hoagland:  
-Because you're dealing with frictionless environments. All right, it did have a lot-ten thousand of ten thousand pounds of thrust. He's right, coming down. It was coming down in a forward direction. As it came down, it pitched over. That's what the little 100-pound thrusters are designed for. The key is, and have you ever tried to balance a pencil on your let's say your index finger? Yeah. All right. Have you ever seen jugglers balancing, you know, large objects? The key is to keep the thrust vector through the center of gravity. That's what the gimbal nozzle on the engine was designed to do. It wasn't maintaining an attitude only using the 100-pound thrusters outside the windows. It was using thrust vector control by gimballing the entire engine so that with a little bit of tilt forward, You had a component of velocity in the forward direction, or sideways, or even back if it was in a hover, like a helicopter. If you see a Bell helicopter tilting slightly, it can move backwards and forwards. There's no difference in force between rotor blades and rocket thrust in a vacuum. Not provided it's under control,
+Because you're dealing with frictionless environments. All right, it did have a lot-ten thousand of ten thousand pounds of thrust. He's right, coming down. It was coming down in a forward direction. As it came down, it pitched over. That's what the little 100-pound thrusters are designed for. The key is, and have you ever tried to balance a pencil on your let's say your index finger? Yeah. All right. Have you ever seen jugglers balancing, you know, large objects? The key is to keep the thrust vector through the center of gravity. That's what the gimbal nozzle on the engine was designed to do. It wasn't maintaining an attitude only using the 100-pound thrusters outside the windows. It was using thrust vector control by gimballing the entire engine so that with a little bit of tilt forward, You had a component of velocity in the forward direction, or sideways, or even back if it was in a hover, like a helicopter. If you see a Bell helicopter tilting slightly, it can move backwards and forwards. There's no difference in force between rotor blades and rocket thrust in a vacuum.
+
+[02:56:34] James Collier:  
+Not in-
+
+[02:56:34] Richard C. Hoagland:  
+Provided it's under control.
 
 [02:56:36] James Collier:  
-Richard. Not in your wildest dreams are you going to equate a rotor helicopter to that gimbal? A gimbal engine means if a person puts your hand, your palm up straight with your fingers pointing at the ceiling, and where the heel of your palm is is the thruster engine, and tilt it over a little bit. And just think about it. At best, it would push it in that direction upward, except it's falling on its own weight, and so as soon as you gimble the engine over, which means move it moves.
+Richard, not in your wildest dreams are you going to equate a rotor helicopter to that gimbal? A gimbal engine means if a person puts your hand, your palm up straight with your fingers pointing at the ceiling, and where the heel of your palm is is the thruster engine, and tilt it over a little bit. And just think about it. At best, it would push it in that direction upward, except it's falling on its own weight, and so as soon as you gimble the engine over, which means move it moves.
 
 [02:57:07] Richard C. Hoagland:  
 It was also throttleable. Remember that-
@@ -2798,10 +2804,13 @@ No, I don't. Simon Newcomb, before the Wright brothers, who was a very prestigio
 Oh, don't give me flat Earth stuff. I know. I am saying, look. As far as I'm investigating, I am putting forth this challenge to anyone listening, and I am willing to agree with you, Richard. If anyone out there, NASA, Grumman, or anyone else, can tell me what moved that ship horizontal 10, 12, 15 miles along the surface of the moon,
 
 [02:58:52] Richard C. Hoagland:  
-You kept telling me it's impossible. Someone who gives you the answer,
+You kept telling me it's impossible. Someone who gives you the answer, you, you, you know, James-
 
-[02:58:56] Richard C. Hoagland:  
-You know, James. I have come to the conclusion. We're now what? Aren't we? What three and a half, four hours into this?
+[02:58:57] James Collier:  
+I'll take the-
+
+[02:58:57] Richard C. Hoagland:  
+I, I have come to the conclusion. We're now what, Art, we're what, three and a half, four hours into this?
 
 [02:59:02] Art Bell:  
 Four and a half, almost.

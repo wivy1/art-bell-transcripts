@@ -1107,7 +1107,13 @@ Sure. You can use dowsing rods over there, and some people can't use dowsing rod
 Huh?
 
 [02:00:42] Doug Ruby:  
-These formations are formed by an ultrasound, which might be up in the frequencies of microwave. And this energy remains in the field for quite some time, and how they are formed-they're formed very rapidly. For instance, last year, in the same area where your formation that you've got on the internet that was just formed yesterday, this snowflake type geometrical formation, right about in the same area last year, they had the Julia set, and this thing was 915 feet in length.
+These formations are formed by an ultrasound, which might be up in the frequencies of microwave. And this energy remains in the field for quite some time, and how they are formed-they're formed very rapidly. For instance, last year, in the same area where your formation that you've got on the internet that was just formed yesterday, this snowflake type geometrical formation, right about in the same area last year, they had the Julia set.
+
+[02:01:15] Art Bell:  
+Right.
+
+[02:01:15] Doug Ruby:  
+And this thing was 915 feet in length.
 
 [02:01:19] Art Bell:  
 Right.
@@ -1392,10 +1398,10 @@ Let me read this to you, see if it makes sense. Doug has likened crop circles to
 Question.
 
 [02:25:39] Art Bell:  
-You bet. That's from Mark in Los Angeles.
+You bet. That's from Mark in Los Angeles, actually.
 
-[02:25:41] Doug Ruby:  
-Actually, they're right here, Mark. We're not dealing with somebody that's off planet, sending this stuff across space and saying, “Oh, I hope they receive this message.” They're right here. They know I've done this. They know this show's on tonight, and they're probably very happy. I would say so. Don't, you know. I hope that answered your question. By the complexity, even though everything came to a halt there for a few years with the hoaxers, things are becoming more on track all the time. You're going to see some more programs on crop circles, and the crop circles are coming back. Even though what you see out there in the media is so stifled in this country that it's tough to get any information on it. It is coming back again.
+[02:25:44] Doug Ruby:  
+They're right here, Mark. We're not dealing with somebody that's off planet, sending this stuff across space and saying, “Oh, I hope they receive this message.” They're right here. They know I've done this. They know this show's on tonight, and they're probably very happy. I would say so. Don't, you know. I hope that answered your question. By the complexity, even though everything came to a halt there for a few years with the hoaxers, things are becoming more on track all the time. You're going to see some more programs on crop circles, and the crop circles are coming back. Even though what you see out there in the media is so stifled in this country that it's tough to get any information on it. It is coming back again.
 
 [02:26:29] Art Bell:  
 Doug, after tonight, you are going to be approached by a number of television programs who are going to want to bring cameras and get a visual demonstration of what you have so exquisitely laid out tonight. That's going to happen, Doug. Are you willing to do that?

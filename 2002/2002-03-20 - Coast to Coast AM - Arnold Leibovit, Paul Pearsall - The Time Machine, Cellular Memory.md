@@ -2405,10 +2405,16 @@ Well, aloha, kākou a pau.
 Aloha,
 
 [02:43:59] Art Bell:  
-Take care. All right. Well, aloha, doctor. What are the statistics? How many people before their demise agree to organ donation? Do you have any idea? Percentages?
+Take care. All right. Well, aloha, doctor. What are the statistics? How many people before their demise agree to organ donation? Do you have any idea?
+
+[02:44:13] Paul Pearsall:  
+Yeah, I used to know that.
+
+[02:44:13] Art Bell:  
+Percentage-wise?
 
 [02:44:14] Paul Pearsall:  
-I think it's going to. I don't know. It's a very low percent. The saddest thing I do, Art, is to go around on rounds and see these patients praying and praying for their life and for an organ, and and to see how and they feel so badly when they see them wasted. The other.
+Yeah, I think it's gonna- I don't know. It's a very low percent. The saddest thing I do, Art, is to go around on rounds and see these patients praying and praying for their life and for an organ, and and to see how and they feel so badly when they see them wasted. The other.
 
 [02:44:31] Art Bell:  
 Well, that that was going to be my next question. Should that stop? Should that waste stop? Should there be? I don't know. You hate to say it because it's a personal thing, and there ought not be laws about personal things like this. But gosh, you're somebody about to die, and you know wasted organs.

@@ -35,7 +35,13 @@ It's good to have you. So, you're welcome to comment on anything I started out w
 Yeah, well, you know, we, I did, as you know, I also looked to try and to find a source of that, and actually found a source earlier than, more than Before It's News, and there were just some earmarks of that that just didn't seem right, especially since none of the other news media was covering it, and even looking at the Vatican site, there was no press release on it.
 
 [00:11:28] Art Bell:  
-That's right. I know. I know. I know. I know. But if you, for example, let's see, where's the text? If you were to go to Google right now and put in something like Pope and what would be the word hellfire? Put in Pope space hellfire.
+That's right. I know.
+
+[00:11:30] Loyd Auerbach:  
+You know.
+
+[00:11:30] Art Bell:  
+I know. I know. I know. But if you, for example, let's see, where's the text? If you were to go to Google right now and put in something like Pope and what would be the word hellfire? Put in Pope space hellfire.
 
 [00:11:50] Loyd Auerbach:  
 Pope Francis in hellfire.
@@ -848,7 +854,13 @@ It keeps repeating, or you know, that's kind of how we know it's not evidence fo
 So then you've got to wonder sometimes when you're in contact with something that you think might be on the other side, whether you're really in contact with something on the other side in contemporary time, or you're in contact with what was and still is. If you seek it, does that make sense? Put it that way.
 
 [01:16:14] Loyd Auerbach:  
-Yeah, I think so. I think so. You know, we do wonder with any of the cases whether or not it's our own ESP picking up on something through time, and you know, are we picking up on something that happened here? Is it really? In reality, we don't know if it's an imprint or that spot for whatever reason allows us to peer into the past. I mean, that's another way of looking at it. And you know, we can certainly tell the future. We might be able, certain, can look into the past.
+Yeah, I think so. I think so. You know, we do wonder with any of the cases whether or not it's our own ESP picking up on something
+
+[01:16:23] Art Bell:  
+Uh-huh.
+
+[01:16:24] Loyd Auerbach:  
+through time, and you know, are we picking up on something that happened here? Is it really? In reality, we don't know if it's an imprint or that spot for whatever reason allows us to peer into the past. I mean, that's another way of looking at it. And you know, we can certainly tell the future. We might be able, certain, can look into the past.
 
 [01:16:43] Art Bell:  
 Okay, listen. A lot of people want to talk to you, and I've hogged you far too long. So, with this many lines ringing, I better do something. Trish Ray, hello, hello, Trish. All that time and she's not there. All that waiting-that's crazy. Okay, let's go to the phones. Portland, Oregon, I believe. You're on the air with Loyd.
@@ -947,7 +959,19 @@ You did hear a cat in the background, yeah.
 I thought it might have been a cat. All right, Scott on Skype. You're on the air with Loyd. Hi.
 
 [01:21:22] Caller 2 (Scott):  
-Hi, Art. Hi, Loyd. Hi. I've wondered about this for decades, 30 years at least. I am pretty good at psychometry, holding something, an object, and getting impressions from it about the person or the object or the history. Yeah. Am I getting the information from the person or from the object, or is it both? Because the first few times it freaked me out, but like you were talking earlier, there's no strain or grunting or anything with it. It's just a matter of holding it, relaxing it, and going with whatever impressions I pick up.
+Hi, Art. Hi, Loyd.
+
+[01:21:24] Loyd Auerbach:  
+Hi.
+
+[01:21:25] Caller 2 (Scott):  
+I've wondered about this for decades, 30 years at least. I am pretty good at psychometry, holding something, an object, and getting impressions from it about the person or the object or the history.
+
+[01:21:40] Loyd Auerbach:  
+Yeah.
+
+[01:21:41] Caller 2 (Scott):  
+Am I getting the information from the person or from the object, or is it both? Because the first few times it freaked me out, but like you were talking earlier, there's no strain or grunting or anything with it. It's just a matter of holding it, relaxing it, and going with whatever impressions I pick up.
 
 [01:22:01] Loyd Auerbach:  
 Well, you know, psychometry is actually fairly easy. It's of all the psychic abilities, it's one of the easier ones, I should say, for people to at least tap into a little bit. And when I was talking about hauntings a few minutes ago, if you think about a house, a house is just a big object. So when people are having these experiences, they're kind of doing psychometry on the house or parts of the house. What you're picking up on, we're not sure. And this is where we get these models of what's going on with hauntings too. We're not sure if the information is imprinted in the object that you're holding, or if the object is some kind of focal point, it's a focus. It's kind of like the coordinates in a remote viewing experiment that lets you zero in on the target, which is the person or the history of that object. So it's still kind of up in the air for either one of those things, but people do amazing things with psychometry. That's how some police psychics actually work too, and archaeological psychics have worked with psychometry quite a bit.
@@ -1316,7 +1340,13 @@ One of the effects that's reported with hallucinogens is synesthesia. That you k
 That's right.
 
 [01:55:08] Loyd Auerbach:  
-As it's playing. That's right. It's a switching. It's a switching of sensory input and perception. That's what synesthesia is, and there is now some study going on. My colleague Ed May actually, with his colleague in India Sonali Marwaha and Christine Simmonds-Moore at the University of West Georgia, are all doing research on synesthesia, and that people with some degree of synesthesia may actually be psychic. That may be an indicator of psychic ability. As it turns out, Joe McMoneagle, who was viewer number one for the Stargate program for the U.S. Army remote viewing program, and Angela Ford, who pretty wasn't designated as number two, but was one of the better viewers, are both synesthetes. Both have both some degree of synesthesia. About 4% of the population has synesthesia to some degree or another. And right now there is there's some plan to get some research money to look into this question, and also to do some genetic testing on the people who have shown that they have these abilities, and see if you can identify genetically the synesthesia connection to this too.
+As it's playing.
+
+[01:55:09] Art Bell:  
+That's right.
+
+[01:55:09] Loyd Auerbach:  
+It's a switching. It's a switching of sensory input and perception. That's what synesthesia is, and there is now some study going on. My colleague Ed May actually, with his colleague in India Sonali Marwaha and Christine Simmonds-Moore at the University of West Georgia, are all doing research on synesthesia, and that people with some degree of synesthesia may actually be psychic. That may be an indicator of psychic ability. As it turns out, Joe McMoneagle, who was viewer number one for the Stargate program for the U.S. Army remote viewing program, and Angela Ford, who pretty wasn't designated as number two, but was one of the better viewers, are both synesthetes. Both have both some degree of synesthesia. About 4% of the population has synesthesia to some degree or another. And right now there is there's some plan to get some research money to look into this question, and also to do some genetic testing on the people who have shown that they have these abilities, and see if you can identify genetically the synesthesia connection to this too.
 
 [01:56:12] Art Bell:  
 By the way, Joe McMoneagle. I don't know if you know this or not. I'm sure you very well must, but he had an NDE. He definitely flatlined, and oh, what a story! What a story he tells.

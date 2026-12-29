@@ -261,7 +261,13 @@ I can't answer that.
 You can't answer that. Okay.
 
 [00:32:31] Art Bell:  
-No, I don't know the answer to that either. Yeah. So I've been a big help. Thank you very much for calling, and take care. No, no, no. Answer is I don't know. And as far as miracles are concerned, well, I don't know about that either. There are miracles, but whether they occur in these sorts of areas or not, I don't know. First-time caller line, you're on the air.
+No, I don't know the answer to that either.
+
+[00:32:33] Caller 4 (Ron):  
+Yeah.
+
+[00:32:34] Art Bell:  
+So I've been a big help. Thank you very much for calling, and take care. No, no, no. Answer is I don't know. And as far as miracles are concerned, well, I don't know about that either. There are miracles, but whether they occur in these sorts of areas or not, I don't know. First-time caller line, you're on the air.
 
 [00:32:54] Caller 5:  
 Hello.

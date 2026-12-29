@@ -1757,7 +1757,19 @@ Hello.
 Yes, sir. You're on the air. Where are you?
 
 [02:45:49] Caller 16:  
-Crown Point, New York. Okay. Good morning, Art, Ed. Hi. My question is, I've just become kind of well heeled through an inheritance, and it's in blue chip stock. And I was, I've been seriously considering, you know, way before about not leaving my money in the stock market and getting it out, and pretty much taking the rest of the year off. Excuse me. And really doing, enjoying myself, doing the things that I've been wanting to do the last few years, and that's basically it.
+Crown Point, New York.
+
+[02:45:51] Art Bell:  
+Okay.
+
+[02:45:52] Caller 16:  
+Good morning, Art, Ed.
+
+[02:45:54] Ed Dames:  
+Hi.
+
+[02:45:54] Caller 16:  
+My question is, I've just become kind of well heeled through an inheritance, and it's in blue chip stock. And I was, I've been seriously considering, you know, way before about not leaving my money in the stock market and getting it out, and pretty much taking the rest of the year off. Excuse me. And really doing, enjoying myself, doing the things that I've been wanting to do the last few years, and that's basically it.
 
 [02:46:23] Art Bell:  
 Well, boy, that's good advice for anybody, Ed. If you were to advise somebody like that who's got money in stocks, based on what you know and what you know is coming. What would you say to him?

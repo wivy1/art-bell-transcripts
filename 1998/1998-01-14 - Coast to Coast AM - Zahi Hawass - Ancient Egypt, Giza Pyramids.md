@@ -569,7 +569,13 @@ Nothing.
 That's right, huh? Nothing. All right, doctor. I've got a very hard question for you now. I have private information that in the last week, I repeat, the last week while you have been gone, there has been an excavation from the area of the three great pyramids under the water table towards the Sphinx. Do you know anything about that?
 
 [00:49:32] Zahi Hawass:  
-Yes, we there is no one can really excavate when I am away. I mean, this excavations is a kind of a bland type work. Oh. We then what we did in the last month we did clean shafts in the plateau.
+Yes, we there is no one can really excavate when I am away. I mean, this excavations is a kind of a bland type work.
+
+[00:49:42] Art Bell:  
+Oh?
+
+[00:49:42] Zahi Hawass:  
+We, we then what we did in the last month we did clean shafts in the plateau.
 
 [00:49:49] Art Bell:  
 Clean them.
@@ -1103,7 +1109,13 @@ Hi. I'd like to ask a doctor about a possible chamber below the Sphinx's foot.
 Yes.
 
 [01:20:50] Caller 8 (Jack):  
-The front foot. Yes. I a little while back, I heard in the news that they were going to look for something under there.
+The front foot.
+
+[01:20:51] Art Bell:  
+Yes.
+
+[01:20:53] Caller 8 (Jack):  
+I, I a little while back, I heard in the news that they were going to look for something under there.
 
 [01:20:59] Art Bell:  
 Well, that's we've been talking about that.

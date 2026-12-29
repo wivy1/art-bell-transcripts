@@ -1247,7 +1247,13 @@ You could still frame it, rewind, take a look at it again. And where this story 
 Holy smokes. Well, did did the when it came out on video, is this something, you know, you don't want to accuse a movie studio, of course, or anybody production company or anybody or advertising, of perpetrating something like this. But you gotta know, a gazillion people went out and rented that movie to try to find that ghost shot.
 
 [01:23:43] Richard Roeper:  
-Exactly, and we would of course never accuse them of perpetuating this. Never, but is it a bad thing that it happened to them? I don't think so. I mean, you know, I mean, it doesn't really hurt the movie for people to say, hey, rent out this mediocre comedy because there's this great ghosting, and maybe you want to even buy a copy for yourself. So, they probably didn't create it, but it probably didn't bother them too much. I mean, sometimes it's not a bad thing to be.
+Exactly, and we would of course never accuse them of perpetuating this.
+
+[01:23:48] Art Bell:  
+Never.
+
+[01:23:48] Richard Roeper:  
+But is it a bad thing that it happened to them? I don't think so. I mean, you know, I mean, it doesn't really hurt the movie for people to say, hey, rent out this mediocre comedy because there's this great ghosting, and maybe you want to even buy a copy for yourself. So, they probably didn't create it, but it probably didn't bother them too much. I mean, sometimes it's not a bad thing to be.
 
 [01:24:09] Art Bell:  
 Well, hey, I got one so current that I bet you don't even know about it.
@@ -1478,7 +1484,13 @@ Here's one that pull tabs from pop cans are helping buy some kid a kidney. If tr
 Yeah, yeah. They've been collecting pull tabs for this kid for the last 15 or 20 years, and that's another one of those unfortunate ones where people are trying to perform a good deed, and it's like, you know, there ain't anybody out there who wants those pull tabs.
 
 [01:37:53] Art Bell:  
-All right, and this one more complex. Just heard this one. Two duck hunters in Minnesota go hunting in the winter on a frozen lake with their new Jeep Cherokee. They are going to use dynamite to blow a hole in the ice and then shoot ducks, which will land in the open water. Yeah. One guy throws the dynamite, but his dog chases after it. The retriever grabs a stick of dynamite, begins running toward the men. Thinking quickly but shaking, the other man shoots the dog, but barely hits it. And the poor scared shot dog runs under the jeep, which is then blown up and sinks along with the killed dog.
+All right, and this one more complex. Just heard this one. Two duck hunters in Minnesota go hunting in the winter on a frozen lake with their new Jeep Cherokee. They are going to use dynamite to blow a hole in the ice and then shoot ducks, which will land in the open water.
+
+[01:38:13] Richard Roeper:  
+Yeah.
+
+[01:38:14] Art Bell:  
+One guy throws the dynamite, but his dog chases after it. The retriever grabs a stick of dynamite, begins running toward the men. Thinking quickly but shaking, the other man shoots the dog, but barely hits it. And the poor scared shot dog runs under the jeep, which is then blown up and sinks along with the killed dog.
 
 [01:38:35] Richard Roeper:  
 That one I have heard, and that you know it's a funny one. It sounds a little bit more like a Roadrunner Wile Coyote cartoon than actual truth. But I like that one.
@@ -2622,7 +2634,19 @@ Yeah, so I took the phone off the hook, and I get in my van, and I'm just I can'
 Actually, I tell people across this country that where I live, you can look and you can see the Milky Way literally from one horizon all the way to the other horizon.
 
 [02:23:16] Chad Martin:  
-Yes, I know. I've seen it. Right. It's incredible. So I'm enjoying the view, and God, I hope I can describe this right. It's the entrance. I need to get right on this. At the, I see a pinpoint of light. At the second, at the second I see the pinpoint of light. It burst out to the sides. I would say like a lighthouse beacon. Yeah. You know the light got wider as it went out.
+Yes, I know. I've seen it.
+
+[02:23:18] Art Bell:  
+Right.
+
+[02:23:19] Chad Martin:  
+It's incredible. So I'm enjoying the view, and God, I hope I can describe this right. It's the entrance. I need to get right on this. At the, I see a pinpoint of light. At the second, at the second I see the pinpoint of light. It burst out to the sides. I would say like a lighthouse beacon.
+
+[02:23:38] Art Bell:  
+Yeah.
+
+[02:23:38] Chad Martin:  
+You know the light got wider as it went out.
 
 [02:23:42] Art Bell:  
 Right.

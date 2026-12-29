@@ -1663,7 +1663,7 @@ Yeah, it's quite common knowledge. You know, Art, you just played a call from a 
 Right.
 
 [01:51:12] Caller 12:  
-Which I find amazing. If he was arrested, how was it? He was calling you that same night. So, and when they have these people in court, there was one gentleman that was, I believe, he was from. He may have been from Gallatin County, which is Bozeman, but I believe he was from Missoula. That was arrested because he was violating his parole, and they told him if he leaves the county, he will be violating his parole, and he'll be arrested. No one was attacked down at the arraignment. This is the courthouse. This is four blocks away from my office. I mean, if there was a riot or fights or anything like that, This is a small enough town. I mean, Billings is a town of 80,000 people. Everybody knows everything that's going on in this town.
+Which I find amazing. If he was arrested, how was it he was calling you that same night? So, and when they have these people in court, there was one gentleman that was, I believe, he was from. He may have been from Gallatin County, which is Bozeman, but I believe he was from Missoula. That was arrested because he was violating his parole, and they told him if he leaves the county, he will be violating his parole, and he'll be arrested. No one was attacked down at the arraignment. This is the courthouse. This is four blocks away from my office. I mean, if there was a riot or fights or anything like that, This is a small enough town. I mean, Billings is a town of 80,000 people. Everybody knows everything that's going on in this town.
 
 [01:51:52] Art Bell:  
 Moreover, it is also true that prior to the arrival of the FBI, actual relatives of the people in the compound and neighbors, farmers, were arming themselves, had had two meetings with the sheriff there, and they were going to take matters into their own hands, deputize people, and go take care of it themselves. That's how terrorized the people in that area are.
@@ -2481,7 +2481,13 @@ Nine tubes. Yeah.
 And it's really a nice, nice little radio. That's what I'm listening to you on.
 
 [02:41:02] Art Bell:  
-Well, excellent. It's a good radio. It's I had it. It was the NCX series. Yes. Is that what yours is?
+Well, excellent. It's a good radio. It's I had it. It was the NCX series.
+
+[02:41:09] Caller 22:  
+Yes.
+
+[02:41:10] Art Bell:  
+Is that what yours is?
 
 [02:41:11] Caller 22:  
 Yeah, it's that series, but I don't think the guy realized what he had, and you know, for 100 bucks, I had to buy it. You know, it worked. I plugged it in, and it's really got a good tone to it. It's got you can put earphones on it and everything. It's really a nice radio.

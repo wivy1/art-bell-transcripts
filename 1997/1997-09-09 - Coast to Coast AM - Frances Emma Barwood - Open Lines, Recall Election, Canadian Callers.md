@@ -119,7 +119,13 @@ But I think that it was a little cleaner back then. They weren't smoking the pap
 Well, I guess that could be true. But I mean, even people who chew raw tobacco supposedly get cancer, right?
 
 [00:28:32] Caller 2 (Jim):  
-Yeah, that's true too. I guess they get it in their mouths. Yeah. Anyway, I just wanted to tell America that I'm experiencing a divine transformation, and everybody can receive one.
+Yeah, that's true too. I guess they get it in their mouths.
+
+[00:28:36] Art Bell:  
+Yeah.
+
+[00:28:38] Caller 2 (Jim):  
+Anyway, I just wanted to tell America that I'm experiencing a divine transformation, and everybody can receive one.
 
 [00:28:45] Art Bell:  
 How?
@@ -683,7 +689,13 @@ Now think what Castro would pay for a nuke.
 Boy, those are wonderful thoughts, aren't they?
 
 [00:53:37] Art Bell:  
-Mm-hmm. Trouble is, we all know who he'd use it against. I don't know. I'm trying to give it some thought. There's got to be a use. There's 100 of them. It's reported out there. And we'll think of something. I appreciate your call, sir. Yep. I found this, so we'll be right back.
+Mm-hmm. Trouble is, we all know who he'd use it against. I don't know. I'm trying to give it some thought. There's got to be a use. There's 100 of them. It's reported out there. And we'll think of something. I appreciate your call, sir.
+
+[00:53:52] Caller 8:  
+Yep.
+
+[00:53:53] Art Bell:  
+I found this, so we'll be right back.
 
 [00:54:21] Art Bell:  
 Jim in Las Vegas says, "Hey Art, why not use a Baylis Clockwork Generator on the Cassini Space Probe?" Well, Jim, the problem is the Baylis Clockwork Generator requires somebody to turn the crank. Now, I suppose you could send it out there and hope that as it wound down slowly, some six-fingered alien hand would come along and give it a good crank, but I wouldn't bet on that. On my international line, you're on the air. Good morning.
@@ -2945,7 +2957,13 @@ Okay. Well, there's one theory. I had trouble with that because I recorded this 
 Oh yes.
 
 [02:36:12] Caller 31:  
-Okay. Well, I had trouble with that theory, but now I'm beginning to believe because he had that scientist on like two weeks ago. He has a like Asian name. He was talking about. Michio Kaku. Yeah. If you go back and kill your father, he said that scientifically, and he didn't mention the term timeline shift, but it sounded exactly like that, except in scientific terms.
+Okay. Well, I had trouble with that theory, but now I'm beginning to believe because he had that scientist on like two weeks ago. He has a like Asian name. He was talking about—
+
+[02:36:22] Art Bell:  
+Michio Kaku.
+
+[02:36:23] Caller 31:  
+Yeah. If you go back and kill your father, he said that scientifically, and he didn't mention the term timeline shift, but it sounded exactly like that, except in scientific terms.
 
 [02:36:35] Art Bell:  
 Well, no, that's exactly right. He said exactly the same thing. That yes, you might blink out or whatever in one timeline, but that wouldn't be true in another.
@@ -3326,7 +3344,13 @@ Hi, Art. How are you?
 Okay.
 
 [02:49:47] Caller 34:  
-Say a question on the 100 missing nukes. Yeah. In your opinion, what organization would our country have that would be the most capable of trying to keep track of that type of thing and preventing some kind of disaster?
+Say a question on the 100 missing nukes.
+
+[02:49:51] Art Bell:  
+Yeah.
+
+[02:49:52] Caller 34:  
+In your opinion, what organization would our country have that would be the most capable of trying to keep track of that type of thing and preventing some kind of disaster?
 
 [02:50:02] Art Bell:  
 CIA.
@@ -3857,7 +3881,13 @@ When I went to Alaska, you know who was on the ship? Baywatch.
 Baywatch.
 
 [03:11:00] Art Bell:  
-That's right. Oh, I couldn't. We got to cruise with Baywatch. It was extremely disconcerting all the way to Alaska. Oh. And it's it they were filming a special Baywatch that will occur in 1998. And I have certain selected photographs that I took. I may put them on. I've been contemplating whether I should put them up on the net or not.
+That's right. Oh, I couldn't. We got to cruise with Baywatch. It was extremely disconcerting all the way to Alaska.
+
+[03:11:08] Caller 42:  
+Oh.
+
+[03:11:09] Art Bell:  
+And it's it they were filming a special Baywatch that will occur in 1998. And I have certain selected photographs that I took. I may put them on. I've been contemplating whether I should put them up on the net or not.
 
 [03:11:23] Caller 42:  
 Oh shoot! Why not?

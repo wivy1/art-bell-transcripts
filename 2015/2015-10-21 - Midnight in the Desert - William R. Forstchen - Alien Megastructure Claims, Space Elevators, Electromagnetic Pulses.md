@@ -1337,7 +1337,13 @@ Yugo, it is. It's the truth. And you know, I mean, I've seen worse in third worl
 There's the vulnerability, and I mean, we can pull up Sun Tzu quotes or from any number of military writers across history of knowing your weakest. You better know your weakest spot, because if your enemy does and you don't, you've had it.
 
 [01:51:23] Art Bell:  
-We were talking about America earlier, and you know the deteriorated space program. Well, that's not all that's deteriorated, and I think it accounts for why people. I mean, there's a lot going wrong with America right now that we're not fixing. We're Americans. We used to do things. Now we've sort of stopped, and so if you want to account for the popularity of Trump, look to that kind of thing. You know he's right about so much of what he says about China, and I don't want to get political here, but yeah, folks, look, we're a mess, and we're getting older. And I don't just mean older in our bodies and physical years. I'm talking about what we built that built this nation to be the great thing it is, or was. We've kind of let it run down. True.
+We were talking about America earlier, and you know the deteriorated space program. Well, that's not all that's deteriorated.
+
+[01:51:32] William R. Forstchen:  
+Mm-hmm.
+
+[01:51:32] Art Bell:  
+And I think it accounts for why people- I mean, there's a lot going wrong with America right now that we're not fixing. We're Americans. We used to do things. Now we've sort of stopped, and so if you want to account for the popularity of Trump, look to that kind of thing. You know he's right about so much of what he says about China, and I don't want to get political here, but yeah, folks, look, we're a mess, and we're getting older. And I don't just mean older in our bodies and physical years. I'm talking about what we built that built this nation to be the great thing it is, or was. We've kind of let it run down. True.
 
 [01:52:15] William R. Forstchen:  
 Let me point out that what's become a wonderful personal experience for me, and that's my fiance's mother. When she, when her mother was a young woman, 23, 24 years old, she was contracted with NASA to write the trans lunar injection software. She was part of a team, one woman on a team, software to run in a 40k computer that would guide Apollo to the moon, and she was doing calculations by hand on a piece of paper for a computer that had yet to even be built. That was the can do spirit of America of 50 years ago. Want to go to the moon? Okay, let's get a team together, write the software before the computer's even built, build it, let's fly it, let's go.
@@ -1481,7 +1487,13 @@ Yes. Okay, you can hear me.
 I do.
 
 [02:03:07] Caller 5 (Michelle):  
-Sorry, I'm on 4G, so I'm gonna try and get talk to you. It's a really big honor for me to talk to you, Doctor Forstchen. Thank you. I actually was a student of yours about 15 years ago, and I've been wanting to try and talk to you for years now. I've heard you on the radio on other shows. Oh my God. Always blown me away. But I was in your classroom. I have two things I want to tell you. I was in your classroom on September 11th. Oh my God. I will never forget what you said that day. You said that we were all just shell shocked, and you said that every nation goes through a crisis like this at some point in their history, and how we respond to it will define us as a nation. And then you gave a prayer for those people who had died, and you dismissed the class.
+Sorry, I'm on 4G, so I'm gonna try and get talk to you. It's a really big honor for me to talk to you, Doctor Forstchen. Thank you. I actually was a student of yours about 15 years ago, and I've been wanting to try and talk to you for years now. I've heard you on the radio on other shows. Oh my God. Always blown me away. But I was in your classroom. I have two things I want to tell you. I was in your classroom on September 11th. Oh my God. I will never forget what you said that day. You said that we were all just shell shocked, and you said that every nation goes through a crisis like this at some point in their history, and how we respond to it will define us as a nation.
+
+[02:03:55] Art Bell:  
+Wow.
+
+[02:03:55] Caller 5 (Michelle):  
+And then you gave a prayer for those people who had died, and you dismissed the class.
 
 [02:03:58] Art Bell:  
 Wow!

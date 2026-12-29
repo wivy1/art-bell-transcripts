@@ -419,7 +419,13 @@ I wanted to let you know that there is going to be a report about the bees on, I
 Yes, I had heard that. We discussed it last night. Somebody said CBS was going to do a story on it. Is that coming up tomorrow night?
 
 [00:38:27] Caller 9:  
-Yes, tomorrow night. Yeah. And I must have missed that portion of your program. However, I've been listening since I was like 11 years old, and I'm almost 21 now. So you definitely have done the right thing all this time.
+Yes, tomorrow night. Yeah.
+
+[00:38:29] Art Bell:  
+Mm-hmm.
+
+[00:38:29] Caller 9:  
+And I must have missed that portion of your program. However, I've been listening since I was like 11 years old, and I'm almost 21 now. So you definitely have done the right thing all this time.
 
 [00:38:42] Art Bell:  
 Well, I appreciate that.
@@ -698,7 +704,13 @@ So if you're fighting a robot, the best tip is to go for the sensors because whe
 So they're also going to be the best protected, though, aren't they? In other words, if you're building a robot and you know it's going to go into combat, then you're going to protect the most sensitive parts.
 
 [01:09:26] Daniel H. Wilson:  
-Yeah, camera, whatever. That's true. In a robot uprising, which is what I consider, that you're not necessarily fighting military robots. If it's a robot uprising, that means all the servant robots decide to come at you. You know, so now you're fighting your Roomba, right? But as it turns out, the sensors are the most delicate, and they also have the most constraints because a lot of times they'll have to be. For instance, a camera has to be line of sight. It has to have. You can't put it behind a thick piece of steel. For instance, I actually worked for Northrop Grumman for a little while, which is a big military defense contractor, and we were working on an autonomous boat. So it's just an unmanned surface vehicle, a boat that drives itself, and we were not allowed to use any active sensors. So sensors that bounce signals off of other things, like a laser rangefinder or ultrasonic sensors, operate the way bats echolocate, because that gives away your location immediately, and so it was much harder to design this thing without.
+Yeah, you know.
+
+[01:09:26] Art Bell:  
+The camera, whatever.
+
+[01:09:28] Daniel H. Wilson:  
+That's true. In a robot uprising, which is what I consider, that you're not necessarily fighting military robots. If it's a robot uprising, that means all the servant robots decide to come at you. You know, so now you're fighting your Roomba, right? But as it turns out, the sensors are the most delicate, and they also have the most constraints because a lot of times they'll have to be. For instance, a camera has to be line of sight. It has to have. You can't put it behind a thick piece of steel. For instance, I actually worked for Northrop Grumman for a little while, which is a big military defense contractor, and we were working on an autonomous boat. So it's just an unmanned surface vehicle, a boat that drives itself, and we were not allowed to use any active sensors. So sensors that bounce signals off of other things, like a laser rangefinder or ultrasonic sensors, operate the way bats echolocate, because that gives away your location immediately, and so it was much harder to design this thing without.
 
 [01:10:34] Art Bell:  
 Then what do you use for sensors then? If you can't do that?

@@ -11,7 +11,13 @@ From the high desert in the great American Southwest, I bid you all good evening
 I can't. I can't read this one on the air. Point to another area to find out where the bathroom is. Oh, gee. Questions that really need answers. I have many more, and I'll dribble them in. I liked the first one. The first person to look at the cow and say, "I think I'll squeeze these dangly things here and drink whatever comes out." First-time caller line, you're on the air. Hello.
 
 [00:18:13] Caller 1:  
-Good day, Art. Good day. I was calling about your cat's near-death experience. I wanted to share. My cat had died seven times. I was introduced to this cat when I started working at a veterinary hospital, and he was a cat that someone had brought in to basically put down because he was wetting in certain spots of the house, and they were having difficulty in changing him. I love disposable pets. Isn't that great? I'm not. I'm not laying it on thick enough, I guess. Art, isn't that great?
+Good day, Art.
+
+[00:18:14] Art Bell:  
+Good day.
+
+[00:18:15] Caller 1:  
+I was calling about your cat's near-death experience. I wanted to share. My cat had died seven times. I was introduced to this cat when I started working at a veterinary hospital, and he was a cat that someone had brought in to basically put down because he was wetting in certain spots of the house, and they were having difficulty in changing him. I love disposable pets. Isn't that great? I'm not. I'm not laying it on thick enough, I guess. Art, isn't that great?
 
 [00:18:42] Art Bell:  
 Isn't that wonderful?
@@ -118,7 +124,7 @@ One of the satellites, either rock or roll. I'm not sure which one.
 Yeah, that's right. The XM satellites are named Rock and Roll, and man, they are rocking and rolling. XM's everywhere.
 
 [00:27:54] Caller 3 (Rick):  
-I love it. Love it. Could you buy without it? I have a question for you. I drive a truck, and I've been interested in getting a mobile amateur radio. Now, I bought an amateur radio that I used. Now I had to convert it. Of course, it was a 10-meter radio.
+I love it. Love it. Couldn't get by without it. I have a question for you. I drive a truck, and I've been interested in getting a mobile amateur radio. Now, I bought an amateur radio that I used. Now I had to convert it. Of course, it was a 10-meter radio.
 
 [00:28:11] Art Bell:  
 So, in other words, you were using it as a CB radio, and you converted it.
@@ -1147,7 +1153,13 @@ There still is a Spindrift, but it isn't as our experiments aren't as controlled
 But Bruce and John Klingbeil were essentially the driving force behind the organization during the period when the experiments were well controlled.
 
 [01:57:35] Bill Sweet:  
-He was the founders and the driving force behind Spindrift. Yes, that's right. And I think this problem they ran into, and you're talking about the suicides and everything. I think what bothers people kind of like the movies that we all saw as kids, the Frankenstein movies. You know, the townsfolk would go up to the castle and burn it down because they didn't understand the experiments that Dr. Frankenstein was doing.
+They were the founders and the driving force behind Spindrift. Yes, that's right.
+
+[01:57:38] Art Bell:  
+Got it.
+
+[01:57:39] Bill Sweet:  
+And I think this problem they ran into, and you're talking about the suicides and everything. I think what bothers people kind of like the movies that we all saw as kids, the Frankenstein movies. You know, the townsfolk would go up to the castle and burn it down because they didn't understand the experiments that Dr. Frankenstein was doing.
 
 [01:57:55] Art Bell:  
 Right.

@@ -209,7 +209,13 @@ That's right.
 Okay.
 
 [00:11:51] Deek Richards:  
-So we're standing in the chow line there at 0530, 0600. I guess it was. I don't remember there, but I was still outside the tent when we heard this big, huge bang and a thud, that's right. You could feel the vibration right underneath your feet.
+So we're standing in the chow line there at 0530, 0600. I guess it was. I don't remember there, but I was still outside the tent when we heard this- when we heard this big, huge bang and a thud.
+
+[00:12:10] Art Bell:  
+That's right.
+
+[00:12:10] Deek Richards:  
+And you could feel the vibration right underneath your feet.
 
 [00:12:12] Art Bell:  
 Uh huh.
@@ -1763,7 +1769,13 @@ We've got new news on that front.
 Go.
 
 [01:15:53] Richard C. Hoagland:  
-Okay. And this source is a little more volatile, so bear with us. It's- he says, "Hi, Richard. Oh my God!" Sounds like what's-his-name on- the guy from Hawaii. "Just talk to my neighbor. This could be bigger than you think. Are you ready for this? He is taking equipment, a lot of equipment, 138 truckloads of equipment." Let me repeat that: "138 truckloads of equipment from Miramar to a place north by Oxnard to a place called Port Hueneme," spelled H-U-E.
+Okay. And this source is a little more volatile, so bear with us. It's- he says, "Hi, Richard. Oh my God!" Sounds like what's-his-name on- the guy from Hawaii. "Just talk to my neighbor. This could be bigger than you think. Are you ready for this? He is taking equipment, a lot of equipment, 138 truckloads of equipment."
+
+[01:16:20] Art Bell:  
+Huh.
+
+[01:16:21] Richard C. Hoagland:  
+Let me repeat that: "138 truckloads of equipment from Miramar to a place north by Oxnard to a place called Port Hueneme," spelled H-U-E.
 
 [01:16:34] Art Bell:  
 That would be Port Hueneme.

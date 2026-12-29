@@ -977,7 +977,7 @@ But-
 Into this project.
 
 [01:52:00] Ed Sherwood:  
-But let me just add a positive thing to that, though. I would like to say to the audience that despite us saying that we have not seen a non-manmade formation in England since 2001, and that most and that the phenomenon from what we consider to be the primary source has mostly stopped, if you look back 20 years, look at what has appeared over the last 20 years as non-manmade pictographic formations. We have had several hundred in that time, so the fact that it has not is not continuing, does not take away the fact that we have already had an incredible series of visual communications and other things referenced in them.
+But let me just add a positive thing to that, though. I would like to say to the audience that despite us saying that we have not seen a non-manmade formation in England since 2001, and that most and that the phenomenon from what we consider to be the primary source has mostly stopped, if you look back 20 years, look at what has appeared over the last 20 years as non-manmade pictographic formations. We have had several hundred in that time, so the fact that it has not con- it does- is not continuing does not take away the fact that we have already had an incredible series of visual communications and other things referenced in them.
 
 [01:52:47] Art Bell:  
 Okay, and you maintain, both of you, that it has stopped because it is understood.

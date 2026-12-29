@@ -2046,7 +2046,19 @@ Well-
 When you were out-
 
 [02:18:45] Elaine:  
-No, I never felt him following me. I just felt his presence, you know. And like I said, he'd come out at sunset and at night. If I felt his presence, I'd maybe go out on the front porch or something, but I didn't really go out. I I you know I don't you know. Yeah. My bloodhound always tells me when he's close by. You know-
+No, I never felt him following me. I just felt his presence, you know. And like I said, he'd come out at sunset and at night. If I felt his presence, I'd maybe go out on the front porch or something, but I didn't really go out. I I you know I don't-
+
+[02:19:04] Caller 20:  
+Mm-hmm.
+
+[02:19:05] Elaine:  
+You know-
+
+[02:19:05] Caller 20:  
+Yeah, yeah.
+
+[02:19:07] Elaine:  
+I have a blood- my bloodhound always tells me when he's close by. You know-
 
 [02:19:13] Caller 20:  
 Mm-hmm.

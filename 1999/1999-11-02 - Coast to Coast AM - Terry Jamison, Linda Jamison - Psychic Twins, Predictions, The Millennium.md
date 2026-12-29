@@ -2395,7 +2395,7 @@ Just a tiny bit louder, please.
 Yeah.
 
 [02:07:58] Caller 28 (James):  
-Sure. I can just go ahead. I just wanted to get your opinion on a few things, and one was if you, what your feelings were about the John Bonnet murder.
+Sure. I can just go ahead. I just wanted to get your opinion on a few things, and one was if you, what your feelings were about the JonBenet murder.
 
 [02:08:08] Unknown Speaker 60:  
 I was waiting for that question.

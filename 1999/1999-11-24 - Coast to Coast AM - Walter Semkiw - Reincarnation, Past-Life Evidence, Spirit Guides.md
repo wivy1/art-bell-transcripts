@@ -1330,7 +1330,13 @@ No, I understand.
 And we need the structure, and children need that structure, families need the structure. So I'm not anti-religion in any way, but I think the real reason why reincarnation was taken out of the doctrines of all the great, you know, these three great religions is exactly what you're saying: is the church loses its power.
 
 [01:54:30] Art Bell:  
-And if you don't go to church, you don't put coin in the plate either. Yep. I've got several faxes here and several questions for you from listeners already, and they're just piling in. One was a valid one. Art, your guest was about to talk about why we forget from lifetime to lifetime, this conversation took a different turn. Could you please return to the question? It's a very important question. Why we consciously forget from lifetime to lifetime, seemingly not taking lessons forward. Why?
+And if you don't go to church, you don't put coin in the plate either.
+
+[01:54:33] Walter Semkiw:  
+Yep.
+
+[01:54:34] Art Bell:  
+I've got several faxes here and several questions for you from listeners already, and they're just piling in. One was a valid one. Art, your guest was about to talk about why we forget from lifetime to lifetime, this conversation took a different turn. Could you please return to the question? It's a very important question. Why we consciously forget from lifetime to lifetime, seemingly not taking lessons forward. Why?
 
 [01:55:02] Walter Semkiw:  
 Well, I mean, the it was kind of the illustration of of that I had with my ex-wife, where if I had known what was going on, I would not have suffered.

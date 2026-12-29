@@ -545,7 +545,7 @@ Richard Hoagland apparently has been getting calls on exactly the same thing. So
 This object is four times, approximately four times, the size of the planet Earth, and it's headed our way. And it's basically it. But I have a now. I don't know how your commercial break is, but I'll start right now.
 
 [00:53:42] Art Bell:  
-We're all right. Go... Go ahead. Go ahead. Go ahead.
+We're all right. Go ahead. Go ahead. Go ahead.
 
 [00:53:43] Courtney Brown:  
 Okay. Wherever there are beings, they organize themselves, and we now know that in the galaxy out there, there is something called a galactic federation, a council.

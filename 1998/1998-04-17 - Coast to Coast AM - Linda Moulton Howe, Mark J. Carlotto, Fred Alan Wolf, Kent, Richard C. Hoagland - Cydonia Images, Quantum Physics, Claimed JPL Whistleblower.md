@@ -548,7 +548,13 @@ Well, see, people think that somehow you need some great big massive machine to 
 No, I haven't seen it.
 
 [01:09:45] Fred Alan Wolf:  
-Well, if you saw Twelve, the Twelve Monkeys, oh yes, that was a blown up two-hour version of a 20-minute movie, which is a masterpiece. I highly recommend anybody to find the videotape of La Jetée and watch it. It's well worth seeing.
+Well, if you saw Twelve, the Twelve Monkeys?
+
+[01:09:49] Art Bell:  
+Oh yes.
+
+[01:09:50] Fred Alan Wolf:  
+That was, that was a blown up two-hour version of a 20-minute movie, which is a masterpiece. I highly recommend anybody to find the videotape of La Jetée and watch it. It's well worth seeing.
 
 [01:10:03] Art Bell:  
 The premise, the premise, I take it, was the same?
@@ -925,7 +931,13 @@ His bully pulpit. In other words, he can speak with the authority of Harvard, an
 I you know I honestly I there may be some value in the public's mind, but in people in the academic the world the academic world just because you're a professor doesn't mean a darn thing to them because they're professors too. So you know it's like Woody Allen said I would never join a club that would nominate me as a member.
 
 [01:31:07] Art Bell:  
-One one avenue of research with regard to a subject we were talking about earlier is SETI. Huh. Is SETI a fraud?
+One one avenue of research with regard to a subject we were talking about earlier is SETI.
+
+[01:31:15] Fred Alan Wolf:  
+Uh-huh.
+
+[01:31:15] Art Bell:  
+Is SETI a fraud?
 
 [01:31:17] Fred Alan Wolf:  
 No.
@@ -1225,7 +1237,19 @@ All right, you were employed by JPL as of about what date?
 June 13th of '97.
 
 [01:43:54] Art Bell:  
-And apparently they liked the fact that you were ex-military. You'd been a courier. Ah yes. You had a secret clearance or better, and they liked all of that and hired you.
+And apparently they liked the fact that you were ex-military. You'd been a courier.
+
+[01:43:59] Kent:  
+Ah yes.
+
+[01:43:59] Art Bell:  
+You had a secret clearance or better,
+
+[01:44:01] Kent:  
+Yeah.
+
+[01:44:01] Art Bell:  
+and they liked all of that and hired you.
 
 [01:44:05] Kent:  
 Yes, a gentleman by the name of Mr. Skyler hired me down there, and he had made the comment. He said that they like the fact that I had a secret or better security clearance there in the military, and I had just made a quick statement, you know, a gopher. What's he need? Well, he says you might be handling some sensitive documents here and there. I said, okay, no problem.

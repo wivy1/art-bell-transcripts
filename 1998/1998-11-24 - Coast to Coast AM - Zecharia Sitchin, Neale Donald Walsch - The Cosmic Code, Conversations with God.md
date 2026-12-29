@@ -376,7 +376,19 @@ Well, it's not either/or. It could be both/and.
 Okay. There are times now. Life is nothing but a million choices, a million forks in the road, decisions, decisions, decisions. You make the right ones. You make the wrong ones. And if you listen to yourself carefully, intuitively, you inevitably make the right ones. That's what I believe to be true. But I don't know that I can ascribe those correct intuitive decisions to God. How do you?
 
 [00:55:38] Neale Donald Walsch:  
-I ascribe them to God, and I have no need for anyone else to use that language. And I have no need for anyone else to go there with me. I simply wrote in these books what my experience was, and the description that I have honestly given them in my construction, in my experience, in my reality, it sure feels like God to me. And so I shared it that way, honestly and openly with people, saying to them, "I have no need for you to believe this. I'm not proselytizing. I'm not trying to convince anyone of anything, but I'm sharing the experience from the for what it's worth department." And two million people have said, "Hey, this is a fascinating piece of material." It's been translated into 24 languages, and it's selling around the world.
+I ascribe them to God, and I have no need for anyone else to use that language. And I have no need for anyone else to go there with me. I simply wrote in these books what my experience was, and the description that I have honestly given them in my construction, in my experience, in my reality, it sure feels like God to me. And so I shared it that way, honestly and openly with people, saying to them, "I have no need for you to believe this. I'm not proselytizing. I'm not trying to convince anyone of anything, but I'm sharing the experience from the for what it's worth department." And two million people have said, "Hey, this is a fascinating piece of material."
+
+[00:56:17] Art Bell:  
+Yeah.
+
+[00:56:17] Neale Donald Walsch:  
+It's been translated into 24 languages,
+
+[00:56:19] Art Bell:  
+Wow.
+
+[00:56:19] Neale Donald Walsch:  
+and it's selling around the world.
 
 [00:56:23] Art Bell:  
 So, anyway, this voice that asked you if you really wanted the answer to these questions.

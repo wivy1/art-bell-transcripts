@@ -1981,6 +1981,9 @@ It's only been around 100 years.
 [02:17:46] Caller 12 (Steve):  
 Yeah, yeah, exactly, exactly. Can I put that as a blurb on the front of it?
 
+[02:17:51] Eric Burdon:  
+Sure.
+
 [02:17:52] Art Bell:  
 Well, just put in there that soon their generation will die and things will change.
 

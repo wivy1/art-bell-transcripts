@@ -1993,7 +1993,7 @@ I agree. Yeah, I do think so. The same thing happened when we first put - when t
 Well, it may well depend upon what ultimately happens. In other words, perhaps the word they're expecting will be not what they're expecting.
 
 [02:43:02] Stanton Friedman:  
-Yeah, you could say if these guys are really nasty,
+Yeah, you could say if these guys are really nasty, evil,
 
 [02:43:06] Art Bell:  
 And then you got trouble. Really.

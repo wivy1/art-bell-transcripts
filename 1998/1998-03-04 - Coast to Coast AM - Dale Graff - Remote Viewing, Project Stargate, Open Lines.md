@@ -464,7 +464,13 @@ And not the other.
 And not the other. And of course, what ends up happening is the ones with the filter survive and become healthy frogs, and the other ones become mutated.
 
 [00:34:45] Art Bell:  
-Actually, a high actually the results of that test showed that a very high percentage of those exposed simply died. The few that lived mutated.
+Actually, a high actually the results of that test showed that a very high percentage of those exposed simply died.
+
+[00:34:53] Caller 5:  
+Mm.
+
+[00:34:53] Art Bell:  
+The few that lived mutated.
 
 [00:34:56] Caller 5:  
 Mm-hmm. Yeah. Well, another thing that's very interesting is the way the UVB is indexed. Like instead of giving us the milliwatts per meter reading. Now that's the number we need. Instead of giving us that, they play all these games to justify their jobs. Like in Canada, the machine would cost less than $200. First of all, to measure milliwatts per meter. Instead, here in Canada, they're done in only two cities, Montreal and in Toronto, and they do the readings for the whole country. And they're not even based on any local daily readings. They you watch factor in. They factor in elevation.
@@ -2897,10 +2903,10 @@ Okay. I wanted to make a comment that one type of remote influencing would be li
 Yeah. Right. But in a dream thing, that's usually an agreed upon situation, so it's like a consent. You're into the dream, or another way of looking at it is this: there's an intent for a dream image. Somebody has an image in mind that wants the other person to dream about. And I have examples of this interaction in the wilderness, by the way. Okay. So it's an agreed upon thing. So the dreamer may have perceived through his own psi abilities, his own natural ESP abilities, what the intended objective is, and simply incorporated into the dream of his own. So there's a question of where is it coming from? Is it being added in by the dreamer through his own psi ability, or is it being inserted by another person?
 
 [03:22:36] Art Bell:  
-Indeed, because once the permission has been granted, there is the conscious. Right.
+Indeed, because once the permission has been granted, there is the conscious-
 
 [03:22:41] Dale Graff:  
-Once the permission is granted, that becomes a mutual type of thing. And I've seen many, many examples of co-dreams. In fact, there's been a lot of some research done that, where people have identical dreams, and these can be sought. It can be very beneficial. So, yeah, I don't call that remote influencing. It's in a sense it is, but and it's an agreed upon type of situation. It's like just going to a party together in a way. So, I can see that's a possible thing.
+Right. Once the permission is granted, that becomes a mutual type of thing. And I've seen many, many examples of co-dreams. In fact, there's been a lot of some research done that, where people have identical dreams, and these can be sought. It can be very beneficial. So, yeah, I don't call that remote influencing. It's in a sense it is, but and it's an agreed upon type of situation. It's like just going to a party together in a way. So, I can see that's a possible thing.
 
 [03:23:09] Art Bell:  
 All right.

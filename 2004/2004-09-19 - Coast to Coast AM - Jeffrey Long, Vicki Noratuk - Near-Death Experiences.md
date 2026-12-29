@@ -1564,7 +1564,7 @@ All of this makes sense to me, but you know, it's so classic in the way I don't 
 [01:55:50] Jeffrey Long:  
 Yeah, this is a the gate is what's referred to as a boundary in near-death experiences. That can be a stream passing a trail. It can be a fence. Actually, gates are less frequent boundaries, but very often in near-death experiences, people encounter things that they know they can't pass through. And the sense is, if they pass through this, and sometimes they're told this during the experience, you can't come back.
 
-[01:56:13] Art Bell:  
+[01:56:13] Vicki Noratuk:  
 Right.
 
 [01:56:14] Jeffrey Long:  

@@ -941,10 +941,10 @@ Yes, I have. As a matter of fact, just last month I investigated a location in S
 Sexually?
 
 [01:08:40] Joshua P. Warren:  
-Sometimes, and sometimes just bruising them,
+Sometimes.
 
-[01:08:44] Art Bell:  
-And I, in a case like this, what kind of class would you put an entity of that sort in? Is that a ghost? Is that some kind of evil entity? Do you believe there are evil entities separate from disincarnate souls?
+[01:08:42] Art Bell:  
+And sometimes just bruising them, and I- in a case like this, what kind of class would you put an entity of that sort in? Is that a ghost? Is that some kind of evil entity? Do you believe there are evil entities separate from disincarnate souls?
 
 [01:09:04] Joshua P. Warren:  
 Well, simply based on what we can document and the evidence that we have, I can't make any distinction at this point between one type of spirit and another. For example, here in life, I mean, we have people we consider good people and bad people, and every shade in between.
@@ -1913,7 +1913,7 @@ Yeah, I tend to think that everything is related in some form.
 Precisely, exactly. And how about all of these studies that when people are prayed for, they recover at two or three times the rate of those who are not prayed for. Now, I asked my guest the other night, Dean Radin, would it be his view that if you took a whole bunch of atheists and had them concentrate as hard as they could on making someone well, and used and had another group of religious folks who did the same thing, would the results be equal? His thought was they would.
 
 [02:27:41] Joshua P. Warren:  
-Well, I don't know about that because I think that people who are religious they do have a strong belief in the unseen possibilities and you can call that the work of God or whatever you wish.
+Well, I don't know about that because I think that people who are religious they do have a strong belief in the unseen possibilities and you can call that the work of God or whatever you wish, but-
 
 [02:27:57] Art Bell:  
 But the power of the mind may not demand a faith belief.

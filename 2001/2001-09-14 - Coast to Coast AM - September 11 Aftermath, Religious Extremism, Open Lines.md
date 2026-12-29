@@ -1853,7 +1853,13 @@ At this time. Well, they did a couple days or so ago.
 Okay, so that you're saying that's changed.
 
 [01:59:44] Caller 30:  
-That's changed. Oh yeah, now it's mostly engineers and trained rescue personnel.
+That's changed. Oh yeah, now it's mostly engineers.
+
+[01:59:46] Art Bell:  
+Okay.
+
+[01:59:46] Caller 30:  
+And trained rescue personnel.
 
 [01:59:48] Art Bell:  
 Got you.

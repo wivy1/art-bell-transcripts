@@ -2129,7 +2129,13 @@ And like I said, I believe that if aliens have ever gone past our solar system, 
 Would you think there's a fair chance we actually might uncover some sort of robotic obelisk if we dig around enough on moon?
 
 [02:39:00] Michio Kaku:  
-I can't rule it out. It is the most mathematically efficient way to explore the solar system. Forget Captain Kirk. The self-replicating von Neumann probes on the moon would be the ideal place to colonize and investigate the galaxy, because you know Enterprises and Captain Kirks are very expensive and there are very few of them. But self-replicating robotic probes self-replicate. They live off the land. You don't have to do anything. They simply replicate and explore other moons. And our moon is ideal because it circles a planet that has liquid water. Liquid water is a universal solvent, and any alien that came through our solar system millions, billions of years ago would have picked out our Earth as the possible mother of life in the future, and they would have left a probe on the moon, waiting for us.
+I can't rule it out. It is the most mathematically efficient way to explore the solar system. Forget Captain Kirk. The self-replicating von Neumann probes on the moon-
+
+[02:39:16] Art Bell:  
+Yes.
+
+[02:39:17] Michio Kaku:  
+-would be the ideal place to colonize and investigate the galaxy, because you know Enterprises and Captain Kirks are very expensive and there are very few of them. But self-replicating robotic probes self-replicate. They live off the land. You don't have to do anything. They simply replicate and explore other moons. And our moon is ideal because it circles a planet that has liquid water. Liquid water is a universal solvent, and any alien that came through our solar system millions, billions of years ago would have picked out our Earth as the possible mother of life in the future, and they would have left a probe on the moon, waiting for us.
 
 [02:39:55] Art Bell:  
 Yeah. Let me ask you a question about that probe. Let's say we find one, Professor. All right.

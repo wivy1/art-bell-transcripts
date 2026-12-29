@@ -473,7 +473,7 @@ Is it ahead of us? And if it is, how dangerous is it?
 I would maintain that it's extremely dangerous, because anything that offers you these type of possibilities is going to have negative consequences that will be equally as large.
 
 [00:34:26] Art Bell:  
-Do we have any way of knowing? is just a shot in the dark question, Elton. But do we have any way of knowing, really, what the state of the art is right now? In other words, I'm sure that if Elton Elliott can come on here and talk about it, our government, other governments, are way deep into it, far into it, and secretly so.
+Do we have any way of knowing? This is just a shot in the dark question, Elton. But do we have any way of knowing, really, what the state of the art is right now? In other words, I'm sure that if Elton Elliott can come on here and talk about it, our government, other governments, are way deep into it, far into it, and secretly so.
 
 [00:34:50] Elton Elliott:  
 Actually, what's really fascinating about this technology is how it snuck up on everybody, or at least the possibilities of this technology. The one key thing about nanotechnology is it isn't science; it's engineering. You know, I mean, the difference is is that it's engineering in the sense that it breaks no physical law, so we can. It's just a matter of learning how to do it, as opposed to say discovering a whole new scientific theory. Because of that, oftentimes it it is considered. Oftentimes it's simply dismissed by engineers because, after all, they deal with things that they can build.
@@ -830,7 +830,7 @@ No, no, absolutely not. Because that's along the notions that life is limited to
 Could it be a great jump from the smart brick to the smart spaceship? The spaceship created from seawater?
 
 [01:02:10] Elton Elliott:  
-No, absolutely, absolutely not. I think that I think one of the things that I've written about is nanovascular spacecraft, and these are.
+No, absolutely, absolutely not. I think that I think one of the things that I've written about is nanovascular spacecraft, and these are-
 
 [01:02:21] Art Bell:  
 Well, explain that.

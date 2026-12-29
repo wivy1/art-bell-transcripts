@@ -647,7 +647,13 @@ Really.
 What do you see?
 
 [00:52:59] Art Bell:  
-I don't know, Richard. It looks honeycombed to me. Ah. Word I would use.
+I don't know, Richard. It looks honeycombed to me.
+
+[00:53:05] Richard C. Hoagland:  
+Ah.
+
+[00:53:05] Art Bell:  
+Is the word I would use.
 
 [00:53:08] Richard C. Hoagland:  
 That's a perfect term. A comet should not be regularly honeycombed.

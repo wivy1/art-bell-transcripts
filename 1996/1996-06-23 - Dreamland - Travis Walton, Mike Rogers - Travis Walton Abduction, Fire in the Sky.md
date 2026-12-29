@@ -227,10 +227,10 @@ And the other guys, they didn't seem to be looking back. Right at first, I looke
 All right, in the movie Fire in the Sky. They showed a totally frantic drive, bumping up and down, crashing nearly into things, just really applying the pedal to the metal and trying to get the hell out of there as fast as possible.
 
 [00:12:11] Mike Rogers:  
-Well, that is a very accurate scene of all the things that they did in the film to detract a little from the actual reality of what happened. That was something that was almost identical to what really did happen. That's the way it really was. I mean, we-I literally flew down that road, and it was-it was a rougher road than they showed in the film, and there was these humps in the road, and I kept hitting them and flying over them and crashing down on the, you know, on the other side, and I mean, the UFO had scared the hell out of us. I'm sure this drive was scaring them too. Sure.
+Well, that is a very accurate scene of all the things that they did in the film to detract a little from the actual reality of what happened. That was something that was almost identical to what really did happen. That's the way it really was. I mean, we-I literally flew down that road, and it was-it was a rougher road than they showed in the film, and there was these humps in the road, and I kept hitting them and flying over them and crashing down on the, you know, on the other side, and I mean, the UFO had scared the hell out of us. I'm sure this drive was scaring them too.
 
-[00:12:42] Art Bell:  
-How far do you think you got before you stopped?
+[00:12:41] Art Bell:  
+Sure. How far do you think you got before you stopped?
 
 [00:12:45] Mike Rogers:  
 Not very far, really. Especially at the speed I was going, we'd only covered a quarter of a mile at best. Maybe not even that far from where the object was to where I stopped the truck. And where I stopped the truck was partly due to because there was a great big pile of dirt, and I couldn't go over it the way I headed at it. I had to go around it usually at a slow rate of speed. And I knew I was just going to nose the truck right into it. And so I braked, and that's where I stopped. But we'd already put enough distance between us and it. That in fact also we'd made a left-hand turn in the road, which put the object to my left and out my window, where I could look back that way. And once I was in that position, once the truck was stopped, you know where it was, and I looked over there, I could see that it wasn't following us, and that you could still see a little of the glow through the trees, even though there was a lot of dense foliage between us and it at that time.

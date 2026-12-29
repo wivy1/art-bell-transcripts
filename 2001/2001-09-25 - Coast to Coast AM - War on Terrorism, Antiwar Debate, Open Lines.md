@@ -2097,7 +2097,13 @@ It used to be a lot easier getting in with the less affiliates.
 Sure.
 
 [01:33:44] Caller 19 (Dave):  
-Congratulations on that, but yeah, I'm completely amazed. The fact is, people have to wake up. There's no debating that we are at war.
+Congratulations on that, but-
+
+[01:33:45] Art Bell:  
+Thank you.
+
+[01:33:46] Caller 19 (Dave):  
+Yeah, I'm completely amazed. The fact is, people have to wake up. There's no debating that we are at war.
 
 [01:33:54] Art Bell:  
 Well, that's my thing too. But as you listen tonight, it's obvious to me that the more time that goes by, the more of this we're going to be getting. So I think the window for action might be closing.
@@ -2437,8 +2443,11 @@ War on drugs. Okay. You got a woman that saves $1,200 to take her children to th
 [01:48:33] Art Bell:  
 What does that have to do?
 
-[01:48:34] Caller 21 (Lauren):  
-You talk about freedom, Dirk. What is your point?
+[01:48:34] Caller 20 (Dirk):  
+You talk about freedom?
+
+[01:48:35] Caller 21 (Lauren):  
+Dirk, what is your point?
 
 [01:48:36] Caller 20 (Dirk):  
 All right, now my point is reversing this over to war on terrorism. Now they're going to openly walk around. They're going to take whatever they want, whenever they want from you. Search anything they want from you. You walk. You can't even go into a courthouse with a pen in your pocket. Excuse me.

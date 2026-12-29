@@ -1095,7 +1095,13 @@ All right. Next question.
 Yes.
 
 [01:43:50] Art Bell:  
-From patient one through today, would I, being frozen today, have a better chance because of technological advances since patient one than patient one has?
+From patient one through today, would I, being frozen today, have a better chance because of technological advances since patient one-
+
+[01:44:05] Brian Shock:  
+Mm-hmm.
+
+[01:44:05] Art Bell:  
+Than patient one has?
 
 [01:44:07] Brian Shock:  
 I believe so. I see a real improvement in procedure. It goes by fits and starts. It's not always possible to evaluate what we're doing better in one case than another, and every case is still unique. There have been so few so far, it's really hard to make some overall judgment. But I would say, in general, it is improving.
@@ -2585,13 +2591,13 @@ Thank you. There is that, isn't there, Brian? In other words, if we were to be a
 Oh, I think it really depends on the individual. I mean, if you pick someone like, say, Benjamin Franklin, I think he would be overjoyed at seeing the present day. As a matter of fact, Benjamin Franklin actually wrote something like that. He had observed that if flies were drowned in Madeira wine and then allowed to dry out in sunlight, they would frequently appear to come back to life. And he rather fancifully suggested that perhaps when he was near death, he might be preserved in a cask of wine, and who knows, maybe someone might bring him back. Of course, that was never done, though.
 
 [03:07:56] Art Bell:  
-A cask of wine. Interesting. Wine is a preservative, isn't it?
+A cask of wine. Interesting. Interesting. Wine is a preservative, isn't it?
 
 [03:08:04] Brian Shock:  
 It could be the alcohol content, yes.
 
 [03:08:06] Art Bell:  
-Then just lay it out in the sun.
+Mm-hmm. Then just lay it out in the sun.
 
 [03:08:09] Brian Shock:  
 And I don't know exactly how one might do that, but I really think it was more of a joke than anything else.

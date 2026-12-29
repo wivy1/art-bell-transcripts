@@ -289,7 +289,7 @@ Yeah.
 What a tremendous success that was, and I will do it again.
 
 [00:25:29] Caller 4:  
-Hi, Art Bell. I'm just so happy to see you. Anyway, my prediction is.
+Okay. Hi, Art Bell. I'm just so happy to see you. Anyway, my prediction is.
 
 [00:25:35] Art Bell:  
 Yes.

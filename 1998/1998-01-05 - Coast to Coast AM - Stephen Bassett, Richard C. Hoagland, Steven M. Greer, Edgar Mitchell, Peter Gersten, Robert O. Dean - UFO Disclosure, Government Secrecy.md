@@ -628,7 +628,13 @@ I'm not. I don't know. I can't say what individual of the modern astronauts, the
 Oh, I'm not asking. Not asking for names.
 
 [01:51:09] Edgar Mitchell:  
-But I am not aware of any really weaponization of space issues that have gone with the shuttle. Now, there's an appropriate military activity here: oversight, navigation, communications. To me, are all appropriate military type activities. Right. The real issue here is active weaponry in space.
+But I am not aware of any really weaponization of space issues that have gone with the shuttle. Now, there's an appropriate military activity here: oversight, navigation, communications. To me, are all appropriate military type activities.
+
+[01:51:31] Steven M. Greer:  
+Right.
+
+[01:51:32] Edgar Mitchell:  
+The real issue here is active weaponry in space.
 
 [01:51:35] Art Bell:  
 Yes.
@@ -761,13 +767,13 @@ It's the Bob and Peter show now.
 Yeah.
 
 [02:13:27] Art Bell:  
-All right. Well, both of you gentlemen had an opportunity to hear Dr. Greer, and of course Dr. Mitchell, and before them all, Richard C. Hoagland. What's your take on what you heard?
+All right. Well, both of you gentlemen had an opportunity to hear Dr. Greer, and of course Dr. Mitchell, and before them all, Richard Hoagland. What's your take on what you heard?
 
 [02:13:42] Peter Gersten:  
 Who are you addressing that to?
 
 [02:13:44] Art Bell:  
-Anybody wants to grab it?
+Oh, anybody who wants to grab it.
 
 [02:13:45] Peter Gersten:  
 Well, let me. I've been sitting here patiently for the last five hours listening to this and taking notes. I must have about seven hours of notes right in front of me. I feel like I'm in court, ready to sum up on a murder case. So if I just have a couple of minutes.

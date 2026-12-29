@@ -1272,13 +1272,19 @@ Okay, now let's get into the other ones that we know about, the ones that we act
 Right.
 
 [01:25:07] Edward A. Dames:  
-So we're going the place that they demark. It took us about. It took me about a year to really find the location. It's very difficult to find the location. To find the location that turns out to be elegant in terms of agenda. It's an elegant place. So we're going to go there and wait, and I'm going to film this too. In fact, I'm going to film it with IR as well as low-level light cameras as well, and see and put this on film and see what we have, and then take that to some people. I've talked about this in your show before. I think that meeting will be important, and their terms are you cannot know what their terms are unless you use remote viewing. All right. Now they're the ones
+So we're going the place that they demark. It took us about. It took me about a year to really find the location. It's very difficult to find the location. To find the location that turns out to be elegant in terms of agenda. It's an elegant place. So we're going to go there and wait, and I'm going to film this too. In fact, I'm going to film it with IR as well as low-level light cameras as well, and see and put this on film and see what we have, and then take that to some people. I've talked about this in your show before. I think that meeting will be important, and their terms are you cannot know what their terms are unless you use remote viewing.
+
+[01:25:53] Art Bell:  
+All right. Um-
+
+[01:25:56] Edward A. Dames:  
+Now they're the ones that are responsible for-
 
 [01:25:57] Art Bell:  
 Since we don't know what their terms are. We don't know what their terms are. Right.
 
 [01:26:00] Edward A. Dames:  
-I know what the terms for meeting are. The terms for meeting.
+Yeah, I know what the terms for meeting are. The terms for meeting are-
 
 [01:26:02] Art Bell:  
 Perhaps you know that, but you don't know their final major agenda.
@@ -1554,7 +1560,7 @@ So in this case, the prevention may be worse than the cure. If when we're dealin
 All right, you teased me with moving on here. Something that you say will be very controversial. That's all we've had this morning. I mean, how could it be more controversial than what we've done so far?
 
 [01:40:02] Edward A. Dames:  
-Oh, it can be. There's something I'd like to try. Something I'd like to show you. We talked about the advent of mind warfare, particularly with regard to the Chinese. The Chinese are pulling ahead of the rest of the world in terms of mind warfare.
+Oh, it can be. There's something I'd like to try. Something I'd like to show you. We talked about the advent of mind warfare, particularly with regard to the Chinese. The Chinese are pulling ahead of the rest of the world in terms of mind warfare. Remember the-
 
 [01:40:15] Art Bell:  
 Oh, I've heard that. Yes.

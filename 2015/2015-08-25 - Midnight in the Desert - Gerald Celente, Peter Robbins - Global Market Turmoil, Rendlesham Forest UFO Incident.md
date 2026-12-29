@@ -217,13 +217,28 @@ But you don't go over that yellow line.
 I know.
 
 [00:19:43] Gerald Celente:  
-You're going 5 miles over the speed limit. Where would you come from?
+You're going 5 miles over the speed limit. Where would you- where'd you come from? Have anything to drink?
 
 [00:19:46] Art Bell:  
-Go straight to jail without passing Go. I know.
+Go, go straight to jail without passing Go.
+
+[00:19:47] Gerald Celente:  
+Yeah.
+
+[00:19:48] Art Bell:  
+I know.
 
 [00:19:48] Gerald Celente:  
-Get out of your car. Let me see your license and registration.
+Get out of your car.
+
+[00:19:50] Art Bell:  
+Mm-hmm.
+
+[00:19:50] Gerald Celente:  
+Let me see your license and registration.
+
+[00:19:52] Art Bell:  
+Yep.
 
 [00:19:52] Gerald Celente:  
 Put your hands on the roof.
@@ -1522,10 +1537,10 @@ No, maybe you think it was stolen from a video game.
 Quite possibly. Well, just exactly, basically, exactly the same thing. An alien artifact. The person touches it, and he starts having these visions that, and basically, it sounds basically the exact same thing.
 
 [02:05:13] Art Bell:  
-Yeah. Okay. Got it.
+Yeah. Okay. Got it. Thank you.
 
-[02:05:13] Peter Robbins:  
-Thank you. First of all, Art, you really should have Jim Penniston and John Burroughs on the show. I'm talking, you know, as an outside investigator of not even their case. If that's the case, one thing I do not believe is that Jim created this. I think he's a true victim, and I think he either believes this happened to him or he's so involved and invested in it that it's very difficult to back out now.
+[02:05:14] Peter Robbins:  
+Well, first of all, Art, you really should have Jim Penniston and John Burroughs on the show. I'm talking, you know, as an outside investigator of not even their case. If that's the case, one thing I do not believe is that Jim created this. I think he's a true victim, and I think he either believes this happened to him or he's so involved and invested in it that it's very difficult to back out now.
 
 [02:05:42] Art Bell:  
 Maybe it's look. It's really hard to buy into anything that suddenly pops up 30 years later.

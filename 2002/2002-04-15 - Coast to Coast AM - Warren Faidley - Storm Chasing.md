@@ -65,7 +65,19 @@ I was so busy talking to Pahrump residents, you know, on the station that I didn
 Yeah, yeah. Oh, and I did want to mention to you. I wish KNYE was a little stronger signal. How come I can't get you down here?
 
 [00:15:25] Art Bell:  
-I don't. You can't get us there, huh? Well, the reason is because, of course, you're in your own valley. Yeah. A very, very serious valley, I might add.
+I don't. You can't get us there, huh?
+
+[00:15:27] Caller 1 (John):  
+No.
+
+[00:15:27] Art Bell:  
+Well, the reason is because, of course, you're in your own valley.
+
+[00:15:30] Caller 1 (John):  
+Yeah.
+
+[00:15:30] Art Bell:  
+A very, very serious valley, I might add.
 
 [00:15:33] Caller 1 (John):  
 Well, that's the problem.
@@ -161,7 +173,13 @@ You made it both ways.
 Yeah.
 
 [00:20:05] Art Bell:  
-That was dangerous. We were to zero visibility, and when I say zero, I mean as you were driving, you could not see the hood of your car. People don't understand how bad it can get. Yeah. I appreciate the call, sir. There's one here. Went out to a gas station in the middle of that. My God. And when I say zero visibility, it's a in areas where we have snow, that you can certainly get to zero visibility there. We were to zero visibility with dust. It probably just took paint right off cars. First-time caller line, you're on the air. Hello.
+That was dangerous. We were to zero visibility, and when I say zero, I mean as you were driving, you could not see the hood of your car. People don't understand how bad it can get.
+
+[00:20:16] Caller 3 (Denny):  
+Yeah.
+
+[00:20:17] Art Bell:  
+I appreciate the call, sir. There's one here. Went out to a gas station in the middle of that. My God. And when I say zero visibility, it's a in areas where we have snow, that you can certainly get to zero visibility there. We were to zero visibility with dust. It probably just took paint right off cars. First-time caller line, you're on the air. Hello.
 
 [00:20:42] Caller 4 (Jason Crow):  
 Hi, Art. Jason Crow.

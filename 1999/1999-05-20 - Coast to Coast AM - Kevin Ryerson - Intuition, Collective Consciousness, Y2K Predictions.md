@@ -977,10 +977,10 @@ Mm-hmm.
 As well as the community center, which is circular and really belongs out in Marin County.
 
 [01:26:28] Kevin Ryerson:  
-Interesting. Yeah, Marin has a circular building. Used to live right next to it.
+Interesting. Yeah, Marin has a circular building. Used to live right next to it. City center.
 
 [01:26:33] Caller 5:  
-City center. The courtrooms there are circular, which is the weirdest thing I've ever seen.
+Yeah. The courtrooms there are circular, which is the weirdest thing I've ever seen.
 
 [01:26:37] Kevin Ryerson:  
 Well, he designed it a little bit after the Knights of the Round Table, so everyone's equal. That doesn't step higher than you do.
@@ -1550,13 +1550,25 @@ Kali Yuga, yeah.
 Yeah, a period of darkness. The Hopi prophecy spoke of a 400-year period of darkness that they feel we're coming out of. And you know what I like is that I once heard, of above all people, defined nicely by Oprah Winfrey, where she said that avatars like Jesus came here not to teach us about their divinity, but to teach us about our divinity.
 
 [02:05:29] Caller 11 (Debbie):  
-Exactly. Beautiful. Yes, I completely agree. That it's within us ultimately.
+Exactly. Beautiful. Yes, I completely agree.
+
+[02:05:31] Kevin Ryerson:  
+Mm-hmm.
+
+[02:05:31] Caller 11 (Debbie):  
+That it's within us ultimately.
 
 [02:05:33] Kevin Ryerson:  
 Exactly.
 
 [02:05:34] Caller 11 (Debbie):  
-Yeah. Well, thanks, Art, and thanks for having your guest. And I really hope you'll get in touch with me, and that you'll take the opportunity to talk about Baba on your show someday.
+Yeah. Well, thanks, Art.
+
+[02:05:36] Art Bell:  
+All right.
+
+[02:05:36] Caller 11 (Debbie):  
+And thanks for having your guest. And I really hope you'll get in touch with me, and that you'll take the opportunity to talk about Baba on your show someday.
 
 [02:05:43] Art Bell:  
 You've got it.

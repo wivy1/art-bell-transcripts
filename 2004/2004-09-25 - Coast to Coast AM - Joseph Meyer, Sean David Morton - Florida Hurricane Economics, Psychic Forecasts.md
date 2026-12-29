@@ -912,10 +912,10 @@ It's been drifting towards the actual axis. In other words, there's the magnetic
 Yes,
 
 [00:59:56] Sean David Morton:  
-The finding of this was is that they found that as magnetic and true north began to drift closer and closer together, that there would-and this was in the report in the '50s-that you would see massive storm fronts, amazing hurricanes, hurricanes that they would have to reclassify because they would move beyond, I think, the force five that they are, the classification now. The melting of the polar ice caps, all of these things that you find, the quickening on all of the things that are happening now, would begin to occur as the magnetic field of the planet, as magnetic north began to move towards true north.
+The finding of this was is that they found that as magnetic and true north began to drift closer and closer together, that there would-and this was in the report in the '50s-that you would see massive storm fronts, amazing hurricanes, hurricanes that they would have to reclassify because they would move beyond, I think, the force five that they are, the classification now. The melting of the polar ice caps, all of these things that you find, the quickening on all of the things that are happening now, would begin to occur as the magnetic field of the planet, as magnetic north began to move towards true north. Now-
 
 [01:00:32] Art Bell:  
-Now, this is all very interesting. Do you believe that? Do you believe the Earth was actually knocked off its axis by atomic testing?
+All right. This is all very interesting. Do you believe that? Do you believe the Earth was actually knocked off its axis by atomic testing?
 
 [01:00:40] Sean David Morton:  
 Wasn't a question of believing it or not. This made the front cover of Look magazine in 1967, and was then studied extensively by the RAND Corporation in Santa Monica, who built a gigantic model of the Earth.

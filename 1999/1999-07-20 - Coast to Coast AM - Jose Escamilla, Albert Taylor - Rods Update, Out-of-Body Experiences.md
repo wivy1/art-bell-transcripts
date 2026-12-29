@@ -607,7 +607,13 @@ If you want to take a ride, stick around because we are going to tell you how. W
 All right. Since the passing of Robert Monroe, who I had the distinct honor of interviewing, probably the person best known now for out-of-body experiences is Albert Taylor, and a lot of people out there want to know specifically what this is. So I guess we're going to have to tell them and tell them how they can do it. But why you? So many people don't have this, but Albert Taylor not only has it, but has it almost at will. How? Why you?
 
 [01:06:19] Albert Taylor:  
-I ask myself that same thing, Art. You know, and a lot of people, some people have told me why it was me because I really can't say for sure. But for some reason, with the background that I have and all that, it doesn't- I didn't come from a woo-woo kind of background or upbringing. I'm a very rational person. I've been very- I have a very- What do you call it? Very. I can't even think of the word. I've always been working in aerospace, and I've always succeeded in everything that I've done. I've always been able to present legitimate and valuable information to NASA and a bunch of other people. So this thing, I guess, because I have all those credentials, maybe that helps to add credibility to this thing that's so unbelievable, and that maybe that is what it takes to actually get the information out to people who would otherwise be skeptical.
+I ask myself that same thing, Art. You know, and a lot of people, some people have told me why it was me because I really can't say for sure. But for some reason, with the background that I have and all that, it doesn't- I didn't come from a woo-woo kind of background or-
+
+[01:06:40] Art Bell:  
+Right.
+
+[01:06:40] Albert Taylor:  
+Upbringing. I'm a very rational person. I've been very- I have a very- What do you call it? Very. I can't even think of the word. I've always been working in aerospace, and I've always succeeded in everything that I've done. I've always been able to present legitimate and valuable information to NASA and a bunch of other people. So this thing, I guess, because I have all those credentials, maybe that helps to add credibility to this thing that's so unbelievable, and that maybe that is what it takes to actually get the information out to people who would otherwise be skeptical.
 
 [01:07:22] Art Bell:  
 Okay. Well, I love asking you hard questions. So here's another one.

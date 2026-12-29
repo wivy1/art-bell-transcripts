@@ -926,10 +926,10 @@ Okay, stay good and close to your phone for me.
 Okay, here is the number one idea: feedback loops, as we said, apply to all systems, and the system contains A and B. So A could be an electron and B could be a proton in an atom, and therefore you will have feedback loops, and hence what we call systemic memory or learning in atoms. A could be hydrogen and B could be oxygen, making a water molecule. Therefore, water molecules can learn, which of course would explain homeopathy, just like atoms learning would explain what's called psychometry in parapsychology, reading watches, for example. A could be one strand of DNA and B could be another strand of DNA, and therefore DNA itself could be learning. A could be one neuron and B could be another neuron, two neurons, which would provide you with a neural feedback network, which is how the brain learns. But A could also be one heart cell and B could be another heart cell, and therefore hearts could learn, which made predictions about organ transplants and personality changes. A could be the heart itself, and B could be the brain. So you could have learning within the whole body. A could be one person, and B could be another person.
 
 [01:06:15] Art Bell:  
-Yeah, there's evidence of that. I think we talked about that. The lady who had the transplant. Exactly.
+Yeah, there's evidence of that. I think we talked about that. The lady who had the transplant.
 
-[01:06:20] Gary E. Schwartz:  
-Well, there's actually evidence for all of this. But just to finish the logic, A could be the Earth, and B could be the Sun. Or A could be one galaxy, and B could be another galaxy. It doesn't matter.
+[01:06:19] Gary E. Schwartz:  
+Exactly. Well, there's actually evidence for all of this. But just to finish the logic, A could be the Earth, and B could be the Sun. Or A could be one galaxy, and B could be another galaxy. It doesn't matter.
 
 [01:06:33] Art Bell:  
 Right.
@@ -1874,7 +1874,13 @@ Then they come back into their bodies. They discover that they're actually still
 Well, now you've introduced a third theory.
 
 [02:26:32] Gary E. Schwartz:  
-No. Yeah, we haven't introduced it. It's all based on the concept of information and energy functioning as a feedback loop. It's the same theory.
+No.
+
+[02:26:32] Caller 3 (Michael):  
+And, uh-
+
+[02:26:33] Gary E. Schwartz:  
+Yeah, we haven't introduced it. It's all based on the concept of information and energy functioning as a feedback loop. It's the same theory.
 
 [02:26:40] Caller 3 (Michael):  
 Well, let me give you some more proof.
@@ -2654,10 +2660,13 @@ What through the website number?
 The website is `www.livingenergyuniverse`. That's one word: `livingenergyuniverse.com`. We are always searching for people who are like yourself, have had these kinds of experiences, and are then also validating them. So you're, as you said, you're both a medium and a sitter. That's and you're also doing this scientifically. By the way, I was also a jazz musician, so I appreciate music. I still am. And anyway, so I feel well blessed to be on this whole program and have for Art to have invited me on this. But for your comment, for example, to come through right now, it's very important that your book get written. It's very important that it be that we can and one of the things that's very interesting about our research is that we can provide scientific validation under even double-blind conditions.
 
 [03:07:19] Caller 9 (John):  
-That's why I did all these multiple sittings because I now after five of them, it's just too it's you know the probability is getting astronomical. Sure.
+That's why I did all these multiple sittings because I now after five of them, it's just too it's you know the probability is getting astronomical.
+
+[03:07:28] Art Bell:  
+Sure.
 
 [03:07:28] Gary E. Schwartz:  
-Taken detailed notes on this? Have you kept records?
+Have you taken detailed notes on this? Have you kept records?
 
 [03:07:31] Caller 9 (John):  
 Yeah, I'm taping them all and corroborating all the data and researching and aligning all the ones that are working. And I'm flabbergasted. As a matter of fact, I'm even flabbergasted that I'm on the phone because I've never called Art and even attempted. And today I just had my last medium sitting, which was mind blowing. I knew I'd never go to sleep tonight because it was so unbelievable. And then on the way back from my recording studio, I turned Art's show on. And then what is absolutely on but you talking about this? That's just too synchronic.

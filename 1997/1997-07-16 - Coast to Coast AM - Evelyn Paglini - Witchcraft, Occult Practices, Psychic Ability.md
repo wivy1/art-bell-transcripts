@@ -94,8 +94,8 @@ But I would resist its wearing.
 [00:14:23] Evelyn Paglini:  
 You don't have to wear it, okay? You can put it in your environment as an accent, and you can also do a meditation and a visualization using the color of pink as a candle, and using maybe a little bit of attraction oil, so that you can magnetize to you, to your environment, and to your family some peace, some love, and some harmony.
 
-[00:14:51] Art Bell:  
-Evelyn, are there people who are natural witches? In other words, who have power though they may not have used it or may not have abused it, but have more natural ability than others.
+[00:14:49] Art Bell:  
+Mm-hmm. Evelyn, are there people who are natural witches? In other words, who have power though they may not have used it or may not have abused it, but have more natural ability than others.
 
 [00:15:15] Evelyn Paglini:  
 Yes, there are. Everyone has latent psychic ability and intuition, but there are some people who have been born into a family, and it's hereditary, as mine is. There are others out there who just have, maybe from a past incarnation, the ability to have a sixth sense, second sight, sensitivity, insight, and an affinity toward natural magic. They know what tools to use. They know what herbs to use. They know what essential oils. Your wife, for instance, immediately went for the salt.
@@ -2380,7 +2380,13 @@ Yeah, you were very right in doing so.
 Very good. Do you have any idea what it could have been?
 
 [03:15:38] Evelyn Paglini:  
-If you did not see horns, then what you had was, especially if it was humanoid, then you had a discarnate entity that was trying to make contact with you.
+If you did not see horns,
+
+[03:15:40] Caller 24:  
+Mm-mm.
+
+[03:15:41] Evelyn Paglini:  
+Then what you had was, especially if it was humanoid, then you had a discarnate entity that was trying to make contact with you.
 
 [03:15:48] Caller 24:  
 You know that was not humanoid.
@@ -2410,22 +2416,31 @@ Yes. Yes. I'm Tammy from Bakersfield.
 Yes, Tammy.
 
 [03:17:21] Caller 25 (Tammy):  
-Yes. And the one thing I've been very, very puzzled over is I have been for many years thinking very seriously about doing past life regression. Basically, due to my family, they sometimes tell me that once in a while, when I am talking in my sleep, that I'm speaking in an entirely different language.
+Yes. And the one thing I've been very, very puzzled over is I have been for many years thinking very seriously about doing past life regression. Basically, due to my family, they sometimes tell me that once in a while, when I am talking in my sleep,
 
-[03:18:02] Evelyn Paglini:  
-Oh.
+[03:17:55] Art Bell:  
+Yes.
+
+[03:17:56] Caller 25 (Tammy):  
+That I'm speaking in an entirely different language.
+
+[03:18:02] Art Bell:  
+Ah.
 
 [03:18:03] Caller 25 (Tammy):  
-Right.
+Right. And
+
+[03:18:04] Art Bell:  
+Ah.
 
 [03:18:04] Evelyn Paglini:  
-Oh, speaking in tongues.
+Speaking in tongues.
 
 [03:18:06] Art Bell:  
-Tongues,
+Tongues, yeah.
 
 [03:18:06] Evelyn Paglini:  
-Yeah. Yeah. Very definitely, you could get a hypnotist that is into regression therapy. He would first take you back into your childhood to find out if you had been exposed to that language, and then he would regress you into another incarnation to find out just exactly where it came from. There may also be some kind of maladies that you are experiencing, or fears or phobias that you are experiencing in this lifetime that can be attributed to a past incarnation. I do therapeutic hypnosis, so I know of which I speak.
+Yeah. Very definitely, you could get a hypnotist that is into regression therapy. He would first take you back into your childhood to find out if you had been exposed to that language, and then he would regress you into another incarnation to find out just exactly where it came from. There may also be some kind of maladies that you are experiencing, or fears or phobias that you are experiencing in this lifetime that can be attributed to a past incarnation. I do therapeutic hypnosis, so I know of which I speak.
 
 [03:18:42] Art Bell:  
 All right, you've taken people into past lives.
@@ -2440,7 +2455,25 @@ Is there any question about it? Is there any doubt about it?
 No, I've had it verified. We've done documentation.
 
 [03:18:55] Art Bell:  
-This has always intrigued me. I have talked to many who have done the same thing, and they do claim that they can gather evidence under hypnosis, specific evidence, and then go and confirm that, and check it out, and it checks out.
+This has always intrigued me. I have talked to many who have done the same thing, and they do claim that they can gather evidence under hypnosis,
+
+[03:19:04] Evelyn Paglini:  
+Yes.
+
+[03:19:05] Art Bell:  
+Specific evidence, and then go and confirm that,
+
+[03:19:08] Evelyn Paglini:  
+And check it out.
+
+[03:19:09] Art Bell:  
+And check it out,
+
+[03:19:09] Evelyn Paglini:  
+Yeah.
+
+[03:19:10] Art Bell:  
+And it checks out.
 
 [03:19:11] Evelyn Paglini:  
 It does.

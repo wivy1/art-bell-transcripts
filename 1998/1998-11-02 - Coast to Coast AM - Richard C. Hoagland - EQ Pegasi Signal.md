@@ -109,8 +109,8 @@ Right.
 [00:10:47] Richard C. Hoagland:  
 So-called Doppler shift. Well, that's how we left our audience on Friday night. On Sunday, on the 1st of November, there is posted on the web from a Japanese amateur astronomer a very high precision radio spectrum analysis of the same signal. And guess what? In two days, it has fallen by about 1.5 megahertz, which translates to a rough curve that will bring it to zero the first week at Earth in December.
 
-[00:11:17] Art Bell:  
-You know-
+[00:11:19] Art Bell:  
+You know, you know, you know-
 
 [00:11:19] Richard C. Hoagland:  
 Science is nothing if it's not prediction.
@@ -920,7 +920,13 @@ Yes.
 I got a call from an intelligence source, and I know this source, okay. This individual told me that one of the reasons you had been forced off the air was to prevent you from covering this December event. And I put that on the shelf with all the other stuff because, of course, you and I know each other, and we, you know. Now, of course, I'm looking back and I'm saying, why was this person linking your, you know, need to go into hiatus for a couple of weeks with an event that we didn't even know was going to happen?
 
 [00:54:29] Art Bell:  
-Well, even though he's obviously wrong, linking it in the manner that he did, but to say that is strange.
+Well, even though he's obviously wrong-
+
+[00:54:34] Richard C. Hoagland:  
+But it was like calling attention-
+
+[00:54:34] Art Bell:  
+Linking it in the manner that he did, but to say that is strange.
 
 [00:54:40] Richard C. Hoagland:  
 This is how those folks think. Remember, they're into puzzles. They're into funny, complicated head games.

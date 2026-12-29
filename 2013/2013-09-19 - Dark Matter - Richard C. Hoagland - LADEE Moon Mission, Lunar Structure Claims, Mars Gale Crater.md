@@ -2559,7 +2559,13 @@ This is good, Richard.
 This is how I know that we are on the cusp of something huge. It's been a long time.
 
 [02:28:03] Art Bell:  
-This is good. This is good, Richard. Number nine is better, but this is good. All right, listen. Now, what you want to do? I'm going to instruct them to begin. Go ahead, open up the lines and begin to get some calls for Richard. Please, you can start now because we're going to do that shortly, Richard. We've really got to. You got me with number nine, buddy.
+This is good. This is good, Richard. Number nine is better, but this is good. All right, listen.
+
+[02:28:09] Richard C. Hoagland:  
+Now, what you want to do-
+
+[02:28:09] Art Bell:  
+I'm going to instruct them to begin. Go ahead, open up the lines and begin to get some calls for Richard. Please, you can start now because we're going to do that shortly, Richard. We've really got to. You got me with number nine, buddy.
 
 [02:28:27] Richard C. Hoagland:  
 It only took us 3 hours, 27 minutes and 10 seconds.

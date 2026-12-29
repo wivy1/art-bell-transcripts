@@ -633,7 +633,13 @@ Yes, he was. Hey, I heard a really unique theory on what happened to Flight 800.
 All right.
 
 [00:44:17] Caller 7 (Kansas Corn Conservative):  
-Did a little checking on it myself here. Turns out there's a restricted area, military restricted area, that parallels the coast of Long Island, 8 nautical miles.
+Did a little checking on it myself here. Turns out there's a restricted area, military restricted area, that parallels the coast of Long Island.
+
+[00:44:26] Art Bell:  
+That's it.
+
+[00:44:26] Caller 7 (Kansas Corn Conservative):  
+8 nautical miles.
 
 [00:44:28] Art Bell:  
 That's true.

@@ -1024,7 +1024,13 @@ Yeah, because I get I we were going to get this person or whoever it was and fin
 I don't know what to tell you. I really appreciate your story.
 
 [01:35:20] Caller 7:  
-Yeah, appreciate. Well, we like listening to you guys out there. Believe it or not, we a lot of us listen to you. Thank you. You guys really entertaining us through the night, and keep up the good work.
+Yeah, appreciate. Well, we like listening to you guys out there. Believe it or not, we a lot of us listen to you.
+
+[01:35:25] Art Bell:  
+Thank you.
+
+[01:35:25] Caller 7:  
+You guys really entertaining us through the night, and keep up the good work.
 
 [01:35:27] Art Bell:  
 I do believe it. Thank you very much, sir. All right, that clears that line now. Only Guam on that line. See, I've got the only. It's the only way I'm going to get Guam through here tonight. Now, there's yet another law enforcement officer. Well, these fellows work at night. You know, they work at night, and many times they work in pairs, and they are trained observers. So, yeah, you give them a little more credibility. Stuff is happening everywhere. Absolutely everywhere. Line, you're on the air. Hello.

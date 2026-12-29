@@ -1843,7 +1843,13 @@ All right, fair enough. On our toll-free line, top of the morning, you're on the
 Hi, I said turn down my radio.
 
 [02:21:10] Art Bell:  
-Yes, turn it off. Don't just turn it down. Turn it all the way off, please. We're talking with Al Bielek, who was in the Philadelphia Experiment. Caller, where you? I'm curious. Where are you calling from, please?
+Yes, turn it off. Don't just turn it down. Turn it all the way off, please. We're talking with Al Bielek, who was in the Philadelphia Experiment. Caller, where are you-
+
+[02:21:19] Caller 8:  
+I'm curious.
+
+[02:21:20] Art Bell:  
+Where are you calling from, please?
 
 [02:21:22] Caller 8:  
 I'm calling from Eugene, Oregon.

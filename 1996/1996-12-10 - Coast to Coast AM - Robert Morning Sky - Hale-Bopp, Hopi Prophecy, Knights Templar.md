@@ -413,7 +413,13 @@ Exactly.
 The tail is in the in the proof is in the pudding. I mean, we've got photographs, so I don't think anybody can. Well, I guess they can if they want. At any rate, so we've got the comet, the long-tailed one, maybe, and Bahana. Bahana now, Bahana will look at us according to Hopi prophecy.
 
 [00:51:43] Robert Morning Sky:  
-Yes, what we what the prophecy suggests is that seven seasons later, and again my interpretation is seven years. Seven seasons later, we should see the arrival of the great white companion. I am satisfied at the moment. I'll repeat, I'm satisfied that Hale-Bopp fulfills the long tail comet with the evidence that we have, the data that we have. The story tells us that the great white companion will pause prior to its arrival, return its return to Earth. Now, if this is a heavenly body, if this is a comet, what the stories are telling us is that that comet, that body, is going to stop in its trajectory in its path towards the Earth. I find that astounding. I I cannot cannot begin to for a moment believe that that is describing a natural phenomenon. The purifier, which will come with the Great White Companion, will also pause and wait to see what the reception will be like on planet Earth.
+Yes, what we what the prophecy suggests is that seven seasons later, and again my interpretation is seven years. Seven seasons later, we should see the arrival of the great white companion. I am satisfied at the moment. I'll repeat, I'm satisfied that Hale-Bopp fulfills the long tail comet with the evidence that we have, the data that we have.
+
+[00:52:06] Art Bell:  
+All right.
+
+[00:52:07] Robert Morning Sky:  
+The story tells us that the great white companion will pause prior to its arrival, return its return to Earth. Now, if this is a heavenly body, if this is a comet, what the stories are telling us is that that comet, that body, is going to stop in its trajectory in its path towards the Earth. I find that astounding. I I cannot cannot begin to for a moment believe that that is describing a natural phenomenon. The purifier, which will come with the Great White Companion, will also pause and wait to see what the reception will be like on planet Earth.
 
 [00:52:56] Art Bell:  
 Believe me, that will get everybody's attention if a couple of great things out there appear to head in our direction and stop.
@@ -1171,7 +1177,7 @@ Yes, sir, they are. They're here to my home, my office, in my house.
 You're going to be busy.
 
 [02:24:50] Robert Morning Sky:  
-Well, I hope, sir. I really hope that's the case because I really think it's a significant time. And in these last couple of moments, Art, again to you and Mr. Shramek, thank you for starting the new examination of the comet Hale-Bopp. Thank you for being such a demented renegade. It has been an honor for me to speak to you these many times. And keep going, guy. You've got a feather in the making there.
+Well, I hope, sir. I really hope that's the case because I really think it's a significant time. And in these last couple of moments, Art, again to you and Mr. Shramek, thank you for starting the new examination of the comet Hale-Bopp. Thank you for being such a demented renegade. It has been an honor for me to speak to you these many times. And keep going, guy. You've got a feather in the making there. Thank you.
 
 [02:25:15] Art Bell:  
 Yeah, that's me, a demented renegade. But again, I say, you know, if you don't do something different, then it's not possible to discern the difference between yourself and anybody else because everybody else out there is following right along in certain prescribed footsteps. Now you've really had your neck out for a long time, and there've been a lot of people who've taken a chop at it. Are you going to remain low profile? Are you going to not be making many appearances as you have not been?

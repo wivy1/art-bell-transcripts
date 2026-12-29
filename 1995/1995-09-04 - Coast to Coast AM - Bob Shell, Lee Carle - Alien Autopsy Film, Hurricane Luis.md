@@ -1300,7 +1300,19 @@ Going to tell- I'm going to tell you one reason why I know why, because I do pro
 And I don't really understand that because I've seen nothing in the Bible as I read it that says that God created intelligent human creatures only once, only once on this planet. But it says nothing about other planets.
 
 [01:16:13] Art Bell:  
-That's exactly right, and I react the same way. Nevertheless, some people are challenged to the point of real anger. I know this, Bob. Oh yes, I know it because I've had the calls.
+That's exactly right, and I react the same way. Nevertheless, some people are challenged to the point of real anger. I know this, Bob.
+
+[01:16:22] Bob Shell:  
+Oh yes.
+
+[01:16:22] Art Bell:  
+Because-
+
+[01:16:23] Bob Shell:  
+I know it too.
+
+[01:16:23] Art Bell:  
+Because I've had the calls.
 
 [01:16:25] Bob Shell:  
 I've talked to some of them.
@@ -3402,7 +3414,13 @@ Rubber for houses. I remember that. I forget the context.
 Yeah, because it would be earthquake resistant.
 
 [03:10:53] Art Bell:  
-Oh, that's right. Yeah, that's right. Yeah. Actually. Some some some new form of very pliable. Well, I said rubber. I know that sounds silly, but something that would move back and forth if it had to.
+Oh, that's right. Yeah, that's right. Yeah.
+
+[03:10:56] Caller 28 (Dwayne):  
+Um, act-
+
+[03:10:56] Art Bell:  
+Some some some new form of very pliable. Well, I said rubber. I know that sounds silly, but something that would move back and forth if it had to.
 
 [03:11:06] Caller 28 (Dwayne):  
 Right. Well, actually, they're already doing that in Japan.

@@ -1642,13 +1642,25 @@ Yeah.
 Oh gosh, it's on. It should work. Oh, well, I.
 
 [02:43:58] Art Bell:  
-We only have a few moments anyway. Let's see what we can do.
+We only have a few moments anyway.
+
+[02:44:00] Budd Hopkins:  
+Right.
+
+[02:44:00] Art Bell:  
+Let's see what we can do.
 
 [02:44:02] Budd Hopkins:  
 Okay.
 
 [02:44:04] Art Bell:  
-So I guess you know we're at sort of a summary point anyway with all of this. Right. And what do you think as a result of what you've written in your latest book? I mean, is there any greater summary that we can now give the people about abductions in general? Since you're such a world-class guy on it,
+So I guess you know we're at sort of a summary point anyway with all of this.
+
+[02:44:08] Budd Hopkins:  
+Right.
+
+[02:44:09] Art Bell:  
+And what do you think as a result of what you've written in your latest book? I mean, is there any greater summary that we can now give the people about abductions in general? Since you're such a world-class guy on it,
 
 [02:44:23] Budd Hopkins:  
 Well, that they are first infinitely more widespread than anybody thinks. That the whole subject should be absolutely at the dead center of thinking on of the scientific community, the mental health community, and the population as a whole. That the UFOs have the ability to create invisibility when they need to go through their operations, and that there are beings who are occasionally operating here amongst us who are partially alien in nature. These are really enormous issues to be faced and extremely radical.

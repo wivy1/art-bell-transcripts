@@ -2030,8 +2030,11 @@ Well, actually, you're right. It doesn't. Let me rephrase that. You know how thi
 [02:14:14] Robert D. Miles:  
 Absolutely.
 
+[02:14:15] Art Bell:  
+Uh-huh.
+
 [02:14:16] Robert D. Miles:  
-Huh. Yeah. And but I also know that that words are very, very powerful and they unlock memories and feelings that are deep rooted in our psyche. And the fact that we're discussing it tonight, you know, the answers don't have to be complex.
+Yeah. And but I also know that that words are very, very powerful and they unlock memories and feelings that are deep rooted in our psyche. And the fact that we're discussing it tonight, you know, the answers don't have to be complex.
 
 [02:14:31] Art Bell:  
 So you think the basic goodness is something we recognize in ourselves deep down.

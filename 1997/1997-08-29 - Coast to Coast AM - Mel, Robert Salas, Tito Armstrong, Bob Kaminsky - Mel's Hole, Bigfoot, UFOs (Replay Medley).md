@@ -1913,7 +1913,13 @@ Yeah. Okay. I hear you. Where's Ace now?
 Ace is home. I called him to say that I was going to be doing this program. He said he couldn't stay up and listen to it because he had to go to work tomorrow.
 
 [01:22:29] Art Bell:  
-Okay. But so the point is, you've got an eyewitness. Now, did you go to the media with that? Was there a story in the newspaper about you and Ace?
+Okay. But so the point is, you've got an eyewitness.
+
+[01:22:32] Caller 13 (Dan Doty):  
+Mm-hmm.
+
+[01:22:33] Art Bell:  
+Now, did you go to the media with that? Was there a story in the newspaper about you and Ace?
 
 [01:22:38] Caller 13 (Dan Doty):  
 No, everybody ignored it.
@@ -2510,7 +2516,13 @@ I had a question for you about your Cusco bumper music.
 Yes.
 
 [01:53:35] Caller 15 (Mark):  
-There's a piece you've been playing for about the last two and a half years. I've been listening to you, and it starts out with a pounding drum beat, and it's not the one that was just on. And I was wondering.
+There's a piece you've been playing for about the last two and a half years. I've been listening to you.
+
+[01:53:40] Art Bell:  
+Mm-hmm.
+
+[01:53:40] Caller 15 (Mark):  
+And it starts out with a pounding drum beat, and it's not the one that was just on. And I was wondering.
 
 [01:53:48] Art Bell:  
 Oh yes, huh.
@@ -2975,7 +2987,13 @@ Yes, I'm going to call for input on the for bugs.
 Yeah.
 
 [02:06:53] Caller 23 (Sky):  
-I find it more believable than not. By what margin, I'm not sure. And I'll tell you why. One, I myself am a hunter. I've been a sniper before, also. He did sound to know exactly what he's talking about as far as the firearms, especially when he was speaking about the 300. That is definitely something that can, you know, reach out and touch someone. The way he, you know, described everything, and just, you know, what weapons, you know, were doing to the creature, you know, would make sense. And just, I don't know, just the sound of his voice, like it was an actual experience.
+I find it more believable than not. By what margin, I'm not sure. And I'll tell you why. One, I myself am a hunter. I've been a sniper before, also. He did sound to know exactly what he's talking about as far as the firearms, especially when he was speaking about the 300. That is definitely something that can, you know, reach out and touch someone.
+
+[02:07:13] Art Bell:  
+Mm-hmm.
+
+[02:07:17] Caller 23 (Sky):  
+The way he, you know, described everything, and just, you know, what weapons, you know, were doing to the creature, you know, would make sense. And just, I don't know, just the sound of his voice, like it was an actual experience.
 
 [02:07:33] Art Bell:  
 Yeah, I know it hit me that way too.

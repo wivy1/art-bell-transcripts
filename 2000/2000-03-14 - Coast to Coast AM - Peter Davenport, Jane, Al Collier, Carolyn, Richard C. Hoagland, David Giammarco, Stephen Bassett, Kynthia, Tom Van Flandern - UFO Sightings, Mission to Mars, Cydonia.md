@@ -593,10 +593,22 @@ Unless, Art, there is a fast track hidden agenda. Because look at what we've bee
 Yes,
 
 [00:41:27] Richard C. Hoagland:  
-Brought in by George Bush to take the place of the astronaut who used to head the program, who was going to get to the bottom of why NASA was telling reporters and Congress that it was going to lie to everybody about things related to Mars and the SNAP 100 reactor. Dan Goldin says on Pinnacle on CNN on Sunday that suddenly we're going to be on Mars within 10 years. Now politically, there's no way the American people do not have this burning desire.
+Brought in by George Bush to take the place of the astronaut who used to head the program, who was going to get to the bottom of why NASA was telling reporters and Congress that it was going to lie to everybody about things related to Mars and the SNAP 100 reactor. Dan Goldin says on Pinnacle on CNN on Sunday that suddenly we're going to be on Mars within 10 years.
+
+[00:41:48] Art Bell:  
+Yeah.
+
+[00:41:49] Richard C. Hoagland:  
+Now politically, there's no way. The American people do not have this burning desire.
 
 [00:41:54] Art Bell:  
-I'm not even sure about scientifically. Yeah, at the pace we're going right now.
+I'm not even sure about scientifically, you know,
+
+[00:41:56] Richard C. Hoagland:  
+Yeah.
+
+[00:41:56] Art Bell:  
+At the pace we're going right now.
 
 [00:41:58] Richard C. Hoagland:  
 Well, that's another interesting discussion, you know. I have a feeling that we know much more now than we knew before Kennedy, you know, committed us to Apollo. And in fact, yeah, if you had any kind of commitment from Congress and the American people, we could easily go in 10 years because we've got all the bits and pieces. We don't have to invent almost anything. It's all there to be reassembled in various new ways, but we don't have to invent from scratch, which we did with Apollo. But the fact of the matter is, Dan Goldin suddenly saying within 10 years. Now wait a minute, Daniel, my boy. Unless you somehow dangle in front of the American people or in front of Congress or both a real juicy reason to go to Mars, you ain't going to get a dime to go to Mars. Particularly after you keep losing all these unmanned missions.

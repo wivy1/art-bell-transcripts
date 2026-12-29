@@ -1397,7 +1397,13 @@ Right, but that also can be done with single rockets. We can also, with a fracti
 Mars is an interesting place. Mars apparently once had an atmosphere and once had water.
 
 [01:55:23] Michio Kaku:  
-That's right. Our Viking has photographed riverbeds and ocean beds.
+That's right.
+
+[01:55:24] Art Bell:  
+I'm told.
+
+[01:55:24] Michio Kaku:  
+Our Viking has photographed riverbeds and ocean beds.
 
 [01:55:30] Art Bell:  
 Is that now a fairly conclusive piece of knowledge?

@@ -1189,10 +1189,16 @@ Oh oh no, that's all right. Go right ahead. What have you got?
 Well, because of course you know all the signals, no matter how interesting they've been, have always turned out to be human-made and satellites or something like that.
 
 [01:40:35] Art Bell:  
-Yes, yes, yes.
+Yes, yes, yes. But-
 
 [01:40:37] Seth Shostak:  
-But this particular observing run has been interesting because, lamentably, the second telescope that we normally use to check out whether signals are ET or just AT&T, if you will, just interference, right? That telescope in Jodrell Bank, England, is not working. It's got a mechanical problem that had developed just as our observing run was getting underway.
+But this particular observing run has been interesting because, lamentably, the second telescope that we normally use to check out whether signals are ET or just AT&T, if you will, just interference.
+
+[01:40:51] Art Bell:  
+Right.
+
+[01:40:52] Seth Shostak:  
+That telescope in Jodrell Bank, England, is not working. It's got a mechanical problem that had developed just as our observing run was getting underway.
 
 [01:41:01] Art Bell:  
 Yes,
@@ -1411,10 +1417,10 @@ Yeah, that's right. Would you have to go?
 I don't think so. Curious as that sounds, it's because it's going to begin very sort of simply, very slowly, right? If we get a signal, suppose we got the real signal. Suppose that happened in the next 10 minutes.
 
 [01:53:48] Art Bell:  
-Yes, suppose. What would happen?
+Yes, suppose it did.
 
-[01:53:50] Seth Shostak:  
-Well, you know, the telescope would sort through all the signals that it found in the last five minutes of observing, and you know, our equipment would check it all out and would come up with a handful of signals that look like there might be it. It does that every five minutes. Nothing special there, right? And it would, you know, then decide that well, all of these signals but one look like they're interference, and this one that looks good looks good enough that I ought to move the telescope off.
+[01:53:49] Seth Shostak:  
+What would happen? Well, you know, the telescope would sort through all the signals that it found in the last five minutes of observing, and you know, our equipment would check it all out and would come up with a handful of signals that look like there might be it. It does that every five minutes. Nothing special there, right? And it would, you know, then decide that well, all of these signals but one look like they're interference, and this one that looks good looks good enough that I ought to move the telescope off.
 
 [01:54:17] Art Bell:  
 So
@@ -1714,7 +1720,13 @@ Oh yeah, absolutely. Yeah, and they're not being planted in the ground yet. We'r
 All right, I want to read you a bit of a story. See if you agree with this from Boston. Astronomers on alien planets almost certainly have the Earth listed as a world teeming with life, according to a leading scientist, Dr. Roger Angel from the University of Arizona in Tucson, said. Earth observers were about 20 years away from identifying distant planets on which life exists. Therefore, it was likely that other civilizations in distant star systems, assuming they exist, have already come to the same conclusion about the Earth." He said, quote, "I'm convinced that if there were aliens with technology a bit more advanced than ours, they would know that there's life on this planet." Does that make sense?
 
 [02:18:31] Seth Shostak:  
-It does. It does. But it's life on this planet, not necessarily intelligent life. Obviously, intelligent humans have been broadcasting our presence into space for what 50, 60, 70 years, something like that.
+It does. It does. But it's life on this planet, not necessarily intelligent life. Obviously, intelligent humans have been broadcasting our presence into space for what 50, 60, 70 years,
+
+[02:18:43] Art Bell:  
+Right.
+
+[02:18:43] Seth Shostak:  
+Something like that.
 
 [02:18:44] Art Bell:  
 Right.

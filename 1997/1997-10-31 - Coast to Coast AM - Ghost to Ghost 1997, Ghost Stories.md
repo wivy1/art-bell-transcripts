@@ -2854,7 +2854,13 @@ More Ghost to Ghost in a moment. And here we go with the stretch run for 1997 an
 Good morning. Are you there?
 
 [04:33:52] Art Bell:  
-Ah, am I here? Were you referring to mentally or physically?
+Ah, am I here?
+
+[04:33:54] Caller 34 (Ken):  
+Thanks.
+
+[04:33:54] Art Bell:  
+Were you referring to mentally or physically?
 
 [04:33:57] Caller 34 (Ken):  
 No, no, no, no. Anyway, hi, I'm Ken, calling from Kohala, Hawaii.

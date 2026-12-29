@@ -483,7 +483,7 @@ And I have a pretty. I have a- I have a job there that I- This is such a crazy s
 I'll excuse the pun. This story is nothing to shake a stick at.
 
 [00:39:38] Caller 5 (Frank):  
-Yeah, I mean it's- I know it's a crazy story, but the this woman, which I'm gonna, We'll just go ahead and call her a witch. Art. That witch, She got to my door and she like smelled at me. And
+Yeah, I mean it's- I know it's a crazy story, but the this woman, which I'm gonna, We'll just go ahead and call her a witch. It's hard to- That witch, she got to my door and she like smelled at me. And
 
 [00:39:51] Art Bell:  
 Wait, wait, wait, wait, wait, wait. She did you say she got to your door or in your door?
@@ -1082,7 +1082,7 @@ So anyway, John, if they get here and they don't know a darn thing about religio
 Well, I think people will get over it. I mean, you know, you stop and think about it. We could be a lot better off if we never fallen for this. I mean, you think of all the energy we've spent fighting each other about. You're wrong. I'm right. You're wrong. I'm right. You know,
 
 [01:04:47] Art Bell:  
-Right?
+Right. Right.
 
 [01:04:47] Caller 12 (John):  
 It's crazy.

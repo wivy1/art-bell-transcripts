@@ -2017,7 +2017,13 @@ No, they looked at them. You know, they looked at them. Well, you can tell if a 
 Well, she- I mean, this is a good point, folks. It is a good point. There are geographic and cultural differences across the country.
 
 [02:23:12] Rosalie Osias:  
-But you know, it would work in one place, not in male-dominated arenas, and not in the legal system, and really, there are no differences. You know, a judge is a judge is a judge anywhere in the country, okay? And lawyers, male lawyers, are the same anywhere in the country.
+But you know, not, not-
+
+[02:23:12] Caller 14 (Anastasia):  
+Right. It would work in one place-
+
+[02:23:14] Rosalie Osias:  
+Not in male-dominated arenas, and not in the legal system, and really, there are no differences. You know, a judge is a judge is a judge anywhere in the country, okay? And lawyers, male lawyers, are the same anywhere in the country.
 
 [02:23:30] Caller 14 (Anastasia):  
 If you have very-
@@ -2491,7 +2497,13 @@ To Delilah, and all of that have done it, and they done it by getting their thig
 That's right.
 
 [02:44:46] Caller 20 (Mike):  
-And the- you know, you've got to get the attention first, and then you can apply your tactics, your intelligence, and I have sat up all night long listening to the station, and I hung up like Art instructed to when men were calling in. I've had many companies. I'm retired now. I'm 51 years old. Soon be 52. And I'm not retired because I want to be. Any man that sets up and says that, well, take two twins that are identical that are fashion models. If they walked into a public place and say they sold widgets or real estate or houses, and one had on tight jeans and a silk blouse showing a little cleavage, and one had on Reeboks, and the other one had on high heels and an ankle bracelet, who do you think would get the deal, or get the attention, or get the appointment? Just something that small and all that. And I've had companies where I set up the sale, and just the mere fact over the telephone of saying that I'll have one of our ladies call on you, and iron out the differences. That got the appointment.
+And the- you know, you've got to get the attention first,
+
+[02:44:49] Rosalie Osias:  
+That's true.
+
+[02:44:51] Caller 20 (Mike):  
+And then you can apply your tactics, your intelligence, and I have sat up all night long listening to the station, and I hung up like Art instructed to when men were calling in. I've had many companies. I'm retired now. I'm 51 years old. Soon be 52. And I'm not retired because I want to be. Any man that sets up and says that, well, take two twins that are identical that are fashion models. If they walked into a public place and say they sold widgets or real estate or houses, and one had on tight jeans and a silk blouse showing a little cleavage, and one had on Reeboks, and the other one had on high heels and an ankle bracelet, who do you think would get the deal, or get the attention, or get the appointment? Just something that small and all that. And I've had companies where I set up the sale, and just the mere fact over the telephone of saying that I'll have one of our ladies call on you, and iron out the differences. That got the appointment.
 
 [02:46:05] Art Bell:  
 All right. Well, that says it very well. I mean, that he really is exactly right, isn't he?

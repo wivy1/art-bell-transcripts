@@ -499,7 +499,13 @@ Who called herself Harlot, and I interviewed this young lady,
 Yes,
 
 [00:28:39] Art Bell:  
-And turns out she called herself a witch, Father, but what she really was a Satanist. Ah. I interviewed her over a period of I don't know about four hours or so, and trust me, she was the real McCoy. She scared me to death,
+And turns out she called herself a witch, Father, but what she really was, was a Satanist.
+
+[00:28:46] Malachi Martin:  
+Ah.
+
+[00:28:47] Art Bell:  
+I interviewed her over a period of I don't know about four hours or so, and trust me, she was the real McCoy. She scared me to death,
 
 [00:28:58] Malachi Martin:  
 And it really scared the out of you.
@@ -2527,7 +2533,13 @@ Right. And I tell them, well, you know, there's no real reason for this. These p
 No, no, no. I'm convinced that in a case like the Paducah, it's a demonic origin.
 
 [02:02:18] Art Bell:  
-It was a prayer group. Yep. A prayer group, and this young fellow was warning people ahead of time that something horrible was going to happen. He actually warned them.
+It was a prayer group.
+
+[02:02:20] Malachi Martin:  
+Yep.
+
+[02:02:21] Art Bell:  
+A prayer group, and this young fellow was warning people ahead of time that something horrible was going to happen. He actually warned them.
 
 [02:02:30] Malachi Martin:  
 Yep.

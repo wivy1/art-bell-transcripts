@@ -20,7 +20,13 @@ Hi. I am a complete neophyte when it comes to the Mayan calendar, and I ought no
 Okay. Well, it's important to understand first off that there are several Maya calendars. The Maya were very, very interested in astronomy, so naturally they were tracking the moon and Venus as well as larger astronomical cycles. But it can really be boiled down into two different calendar systems. The short count is also known as the 260-day sacred calendar. This is sort of the key building block of the Mayan understanding of time.
 
 [00:07:06] Art Bell:  
-All right. Well, we of course constructed our calendar based on the death of Christ. I think. On what did they base their calendar? How, in other words, how did they measure? From what point did they measure?
+All right. Well, we of course constructed our calendar based on the death of Christ. I think.
+
+[00:07:13] John Major Jenkins:  
+Mm-hmm.
+
+[00:07:15] Art Bell:  
+On what did they base their calendar? How, in other words, how did they measure? From what point did they measure?
 
 [00:07:22] John Major Jenkins:  
 Well, this, right off, points out a fundamental difference in the way that the Maya conceive of time. The Maya long count calendar is the 5,125-year-long period that we are currently in. Now, technically speaking, this cycle began back in 3114 BC, and it ends in the year that we call 2012. But the important distinction is that the Maya were anchoring their time to the end date. In other words, following you know standard Mayan ideas about you know birth happens at the end of a time cycle or process. The analogy being, for example, the human gestation period. You know that's a nine-month-long period of time. It's a nine-month cycle of unfolding, and the birth moment in that process happens at the end. So, this is an interesting point to consider because other researchers who have looked at the Maya calendar, the Maya Long Count calendar, and have tried to decipher or solve the mystery of what it represents, have been erroneously looking at the beginning date for some explanation, whereas it's really something that occurs on the end date.
@@ -650,7 +656,13 @@ All right. So pretty much anywhere, or they can pick up the phone, or probably `
 As well, yes.
 
 [01:04:28] Art Bell:  
-All right. The caller that I saw on the line, I'm going to bring him back for part two, but I really want to expand on part one. He said, "Well, you're kind of sugar coating, kind of sugar coating what's going to happen." And frankly, I've interviewed a lot of people like yourself, and you try to stay on the positive side of things, and you talk about growth, spiritual change, evolution, but the reality of the physical change from our current today perspective could be horrible. You want to cover that aspect of it?
+All right. The caller that I saw on the line, I'm going to bring him back for part two, but I really want to expand on part one. He said, "Well, you're kind of sugar coating, kind of sugar coating what's going to happen." And frankly, I've interviewed a lot of people like yourself, and you try to stay on the positive side of things, and you talk about growth, spiritual change, evolution, but the reality of the physical change from our current today perspective could be horrible.
+
+[01:05:02] John Major Jenkins:  
+Mm-hmm.
+
+[01:05:06] Art Bell:  
+You want to cover that aspect of it?
 
 [01:05:08] John Major Jenkins:  
 Sure, sure. Well, I try to keep a positive outlook because basically, if there are going to be sudden catastrophes, earthquakes, volcanic eruptions, these kind of you know a pole shift of drastic nature, I don't think there is any way we can prepare for it. I mean, we're toast. What I think, however, you know, if this event is more about an energetic opportunity to grow spiritually, and we all turn 80 and the earthquakes haven't happened, then we may have missed the boat. So I don't know. I'm not a spiritual guru or anything, but I think that we're being confronted by the threat of imminent death, and that's a real fundamental thing. So I think that it's our own relationship to death God that is being called into question here, and of course that's a very personal thing. I mean this has to do with. I believe in reincarnation, and I believe that we're on this journey of spiritual unfolding. So it's how we're oriented towards death that I think determines how we're oriented to this kind of millennial threat.
@@ -740,7 +752,13 @@ Yes, certainly. A quick comment on that. I would like to say that you know there
 So, right? Well, our universe basically is a complex interweaving of multi dimensions. Right, and the one thing I point out in my book, there's a large chapter on the shamanistic techniques of vision journeys. And this early site, this early Mayan site that I write about, called Izapa. Well, two things happened there. The early Izapans invented this Long Count calendar, which pinpoints 2012 as a transformative time. They also created the Maya creation myth, which is the mythological telling of that astronomical process. The third factor in this early Maya context at Izapa is that that was the place where a very early mushroom cult existed in Mesoamerica. Were utilizing these tools of vision to have an understanding of the very complex nature of reality and what I call the galactic cosmology, which is basically about our changing relationship to the galactic center. Was then incorporated and built into their basic institutions, such as king accessions. For example, the Maya institution of king accessions is like the ball game, another metaphor for this astronomical process of the solar king, the December solstice sun, moving into union with his throne in the womb of the great mother.
 
 [01:14:56] Caller 3:  
-That's really interesting. I have another quick question, or just a quick comment? I'm wondering if you think that we may have lost many of the keys to these ideas you're thinking about because of the missionaries burned. I don't know what the actual percentage is, but we lost about 90% of what the Maya actually wrote when they burned all of the codices as they thought that they were satanic, which was the common view back then of anything that wasn't Christian. So I wonder if you feel like we have enough of the Mayan material to really be able to judge what they were thinking, or if we may have lost some of the major keys to understanding?
+That's really interesting. I have another quick question, or just a quick comment.
+
+[01:15:00] Art Bell:  
+Okay.
+
+[01:15:00] Caller 3:  
+I'm wondering if you think that we may have lost many of the keys to these ideas you're thinking about because of the missionaries burned. I don't know what the actual percentage is, but we lost about 90% of what the Maya actually wrote when they burned all of the codices as they thought that they were satanic, which was the common view back then of anything that wasn't Christian. So I wonder if you feel like we have enough of the Mayan material to really be able to judge what they were thinking, or if we may have lost some of the major keys to understanding?
 
 [01:15:28] Art Bell:  
 Oh, good question.

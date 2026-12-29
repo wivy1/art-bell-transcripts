@@ -1411,7 +1411,13 @@ Oh, I see. So they supply the raw product,
 Yeah.
 
 [01:07:38] Art Bell:  
-And they get it refined in Russia.
+And they get it refined
+
+[01:07:40] Caller 26:  
+Yeah.
+
+[01:07:40] Art Bell:  
+In Russia.
 
 [01:07:42] Caller 26:  
 And also, plus that, they get you know world class you know information about how to produce. I mean, bomb and other you know.
@@ -2428,7 +2434,13 @@ In his courtroom, or in between, shuttling him from the jail to the courtroom.
 Wow. I've got to ask. I mean, how did this come to you?
 
 [01:44:18] Caller 44:  
-Well, really, it really didn't come to me. It's just kind of, I'm just kind of just a quick prediction that something might happen like that. That.
+Well, really, it really didn't come to me. It's just kind of, but I'm just kind of, just a quick prediction that something might happen like that?
+
+[01:44:28] Art Bell:  
+Mm-hmm.
+
+[01:44:29] Caller 44:  
+That.
 
 [01:44:30] Art Bell:  
 So, I don't know.
@@ -2695,7 +2707,13 @@ Thanks again for all the great years of entertainment.
 Thank you, my friend. All right, that's eerie stuff. I mean, these really have been pretty wild predictions tonight. Not at all typical of what you would expect to get. They've been varied, unusual, and many of them the kinds of things that should they occur. You really would want to have that person on and probe a little into what else they know. Wildcard line, you're on the air. Hi.
 
 [01:57:04] Caller 50 (Raul):  
-Hey, Art, you're the man. It's Raul in Tampa Bay. How you doing?
+Hey, Art, you're the man.
+
+[01:57:06] Art Bell:  
+How you doing?
+
+[01:57:06] Caller 50 (Raul):  
+It's Raul in Tampa Bay. How you doing?
 
 [01:57:08] Art Bell:  
 I'm doing great, sir.

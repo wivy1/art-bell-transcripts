@@ -695,7 +695,7 @@ Well, we did things in the laboratory and things, you know, standard things. But
 The what detector?
 
 [00:51:25] Ingo Swann:  
-Well, it was an instrument at that time that was designed to try to detect quarks, quarks which
+Well, it was an instrument at that time that was designed to try to detect quarks, quarks which were some-
 
 [00:51:34] Art Bell:  
 Oh, quarks. Yes, quarks.
@@ -1328,7 +1328,13 @@ No. No. Is the location you're talking about still a matter classified matter?
 It's been well. I mean, it never even got to the point where it needed to be classified. I mean, you can just wipe this away without even classifying it. That place is not there anymore. That I know.
 
 [01:36:10] Art Bell:  
-Not there anymore. No. Are there other places that are there now?
+Not there anymore.
+
+[01:36:12] Ingo Swann:  
+No.
+
+[01:36:14] Art Bell:  
+Are there other places that are there now?
 
 [01:36:17] Ingo Swann:  
 Oh yes. I mean, I've just finished reading two books. One of them is the soul catcher. Oh, The Catchers of Heaven.
@@ -1945,11 +1951,17 @@ So it was assigned. I didn't know where that. It was just assigned by coordinate
 [02:26:34] Art Bell:  
 Human biological experiment.
 
-[02:26:36] Ingo Swann:  
-Yes. Yes, it was just dreadful, and I can almost start weeping again. I ended up, you know, this was just so horrible that finally I just broke into tears, and this was terrible, terrible, terrible.
+[02:26:35] Ingo Swann:  
+Oh yes. Yes. Yes, it was just dreadful, and I can almost start weeping again. I ended up, you know, this was just so horrible that finally I just broke into tears, and this was terrible, terrible, terrible.
 
 [02:26:55] Art Bell:  
-To in remote viewing something like that. How much transference of the pain and the horror. Oh, apparently there's a lot.
+To in remote viewing something like that. How much transference of the pain and the horror-
+
+[02:27:05] Ingo Swann:  
+Oh, almost-
+
+[02:27:05] Art Bell:  
+Apparently there's a lot.
 
 [02:27:06] Ingo Swann:  
 It can be almost complete. You know, early in my career, I worked with the New York Police Department to help find solve crimes.
@@ -2183,10 +2195,22 @@ Well, let's think about this. Take our president, for example, President Clinton
 Oh dear, I don't talk about individuals.
 
 [02:35:49] Art Bell:  
-Well, a generic president. All right, let's talk about a generic president. A generic president has an idea of a social change he wants to make, and he's going to make this by executive order. Can this president, this generic president, be certain that this idea, this inspiration, was his own? Now we're talking about power.
+Well, a generic president. All right, let's talk about a generic president. A generic president has an idea of a social change he wants to make, and he's going to make this by executive order.
+
+[02:36:04] Ingo Swann:  
+Yes.
+
+[02:36:06] Art Bell:  
+Can this president, this generic president, be certain that this idea, this inspiration, was his own? Now we're talking about power.
 
 [02:36:19] Ingo Swann:  
-Yes, I know. Well, if we're talking about generic presidents, it's my impression that they work for the real powers that rule the world.
+Yes, I know. Well, if we're talking about generic presidents,
+
+[02:36:22] Art Bell:  
+Yes.
+
+[02:36:22] Ingo Swann:  
+it's my impression that they work for the real powers that rule the world.
 
 [02:36:27] Art Bell:  
 That's what I've heard too.

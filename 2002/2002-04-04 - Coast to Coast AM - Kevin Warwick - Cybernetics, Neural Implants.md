@@ -1277,10 +1277,16 @@ Wow. Ah, all right. Well, that brings on many questions. In other words, when we
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:26:35] Art Bell:  
-As of this last Sunday, it's a nine-hour spread to where Professor Kevin Warwick is. He's the first human cyborg in the world, and so we are spanning those nine hours at the speed of light for you, and that's who we're interviewing. Think about that: the first at anything. How often do you get to be the first at anything? The first human cyborg. More in a moment. Stay right there. Right back now to Great Britain and to Professor Kevin Warwick. Professor, I was thinking about this, and of course, in the case of somebody with a spinal cord severance, or you know, any nerve that is severed, you would go in with the kind of thing that you've got and shotgun fire at one of the severed ends. I suppose in an you know an early experiment. However, in your case, essentially, you fired into a parallel situation because your nerves are all still connected, both to your fingers, your arm, and your brain on the other end. Right.
+As of this last Sunday, it's a nine-hour spread to where Professor Kevin Warwick is. He's the first human cyborg in the world, and so we are spanning those nine hours at the speed of light for you, and that's who we're interviewing. Think about that: the first at anything. How often do you get to be the first at anything? The first human cyborg. More in a moment. Stay right there. Right back now to Great Britain and to Professor Kevin Warwick. Professor, I was thinking about this, and of course, in the case of somebody with a spinal cord severance, or you know, any nerve that is severed, you would go in with the kind of thing that you've got and shotgun fire at one of the severed ends. I suppose in an you know an early experiment. However, in your case, essentially, you fired into a parallel situation because your nerves are all still connected, both to your fingers, your arm, and your brain on the other end, right?
 
 [01:27:40] Kevin Warwick:  
-That's exactly right. I didn't have a there's no problem that I was trying to correct or anything like that, so it's firing directly into nerves that were fully functioning. And yeah, yeah.
+That's exactly right. I didn't have a-
+
+[01:27:42] Art Bell:  
+Yeah.
+
+[01:27:42] Kevin Warwick:  
+there's no problem that I was trying to correct or anything like that, so it's firing directly into nerves that were fully functioning. And yeah, yeah.
 
 [01:27:50] Art Bell:  
 Okay, so the connections are not only melding themselves in the direction of your arm, but in the direction of your brain at the same time.
@@ -1964,10 +1970,16 @@ I haven't, no. No.
 Okay. It's a role-playing game, and it's evolved into a series of novels and all sorts of you know spin-off stuff has come from it. It deals with futuristic technology, and they have source books that go into theoretical. I'm sure that nobody has done scientific research on it. Detail on the very subjects that you're discussing, everything from say wired reflexes to make a human faster.
 
 [02:20:55] Kevin Warwick:  
-Yep.
+Yep, yep.
 
 [02:20:56] Caller 12:  
-Yep. To subdermal radio implants, to augmented strength and you know all sorts of other things using the techniques that you're talking about here, and it's just really amazing to me to see it come to life. You may find it an interesting subject to look at. You know, if you have free time, you don't, you know, you want to do something to get away from your work.
+To subdermal radio implants-
+
+[02:21:00] Kevin Warwick:  
+Right, right.
+
+[02:21:00] Caller 12:  
+to- to augmented strength and you know all sorts of other things using the techniques that you're talking about here, and it's just really amazing to me to see it come to life. You may find it an interesting subject to look at. You know, if you have free time, you don't, you know, you want to do something to get away from your work.
 
 [02:21:21] Art Bell:  
 Professor, is it possible that through an interface of the type that you have now or one down the line, there could be augmented strength? In other words, that the human body could be made to actually physically do things that it cannot do now.
@@ -2171,7 +2183,19 @@ Oh, I did.
 I interviewed him. Incredible. I mean, so if that can be done.
 
 [02:34:54] Kevin Warwick:  
-Yeah. Well, to be honest, one of the things we're looking at here with the spinally injured, of course, someone with a spinal injury, the sexual capabilities are in a sense removed. I mean, can we bring them back again? So it's looking at the whole thing, really. Yeah.
+Yeah. Well, to be honest, one of the things we're looking at here with the spinally injured, of course, someone with a spinal injury, the sexual-
+
+[02:35:03] Art Bell:  
+Is gone.
+
+[02:35:03] Kevin Warwick:  
+capabilities are-
+
+[02:35:04] Art Bell:  
+Yeah.
+
+[02:35:04] Kevin Warwick:  
+in a sense removed. I mean, can we bring them back again? So it's looking at the whole thing, really. Yeah.
 
 [02:35:10] Art Bell:  
 He actually patented the process.
@@ -2180,10 +2204,22 @@ He actually patented the process.
 I don't blame him.
 
 [02:35:13] Art Bell:  
-God help us all. Well, I don't either. West of the Rockies, you're on the air with Professor Warwick.
+God help us all. Well, I don't either.
 
-[02:35:19] Caller 14:  
-Hello, Dr. Warwick, isn't it? I've always understood that the heat factor would be a problem in increasing human performance. Would that be a problem in this application?
+[02:35:15] Kevin Warwick:  
+Yeah.
+
+[02:35:16] Art Bell:  
+West of the Rockies, you're on the air with Professor Warwick. Hello.
+
+[02:35:20] Caller 14:  
+Dr. Warwick?
+
+[02:35:21] Kevin Warwick:  
+Yeah.
+
+[02:35:21] Caller 14:  
+Isn't it- I- I've always understood that the heat factor would be a problem in increasing human performance. Would that be a problem in this application?
 
 [02:35:33] Kevin Warwick:  
 Do you mean heat externally to the body or heat

@@ -102,8 +102,8 @@ So you're telling me it took the skeptics' point of view?
 [00:16:13] Caller 2:  
 Right. That's what they're trying to say is all these lights that people are seeing in Arizona and all that is all just these stealths that they're getting out of there without, and people catching it. And that's what they're trying to blame it, you know, on the military.
 
-[00:16:29] Art Bell:  
-Methinks hogwash.
+[00:16:28] Art Bell:  
+Well, methinks hogwash.
 
 [00:16:31] Caller 2:  
 Yeah, and another thing, if you don't mind me saying, I don't know what you or George the other night was saying something about dreams of dreaming something.
@@ -388,7 +388,13 @@ Yeah, but you know the problem is where do you go to see one?
 You don't go somewhere to see one. They come to see you, and you know once it happens, you'll begin to get a lot of enthusiasm for what it is.
 
 [00:31:23] Caller 7 (Bill):  
-Yeah. Well, well, don't get me wrong. I mean, I grew up on the other side of the coin. I grew up in what you wanted to call a haunted house. So from the time I was born, that kind of stuff was normal for me. But UFO stuff, I never really got into. But anyway, I knew this elderly man. I used to collect the early wind-up cylinder machines and phonographs, the Victors, Columbias, Edisons, and around 1970. I'm excuse me. I'm out here in the middle of the desert, wandering around here because I get better reception with the cell phone. Around 1970, I met this elderly man who dealt in these phonographs and stuff. And over the years, we got to be really you know good friends and close friends.
+Yeah. Well, well, don't get me wrong. I mean, I grew up on the other side of the coin. I grew up in what you wanted to call a haunted house. So from the time I was born, that kind of stuff was normal for me. But-
+
+[00:31:35] Art Bell:  
+I see.
+
+[00:31:36] Caller 7 (Bill):  
+UFO stuff, I never really got into. But anyway, I knew this elderly man. I used to collect the early wind-up cylinder machines and phonographs, the Victors, Columbias, Edisons, and around 1970. I'm excuse me. I'm out here in the middle of the desert, wandering around here because I get better reception with the cell phone. Around 1970, I met this elderly man who dealt in these phonographs and stuff. And over the years, we got to be really you know good friends and close friends.
 
 [00:32:09] Art Bell:  
 I can hear you crunching across the desert.

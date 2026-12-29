@@ -779,13 +779,31 @@ Well, I understand that. I grew up on radio. I like radio. I can do it in my paj
 Yeah, I'm just kidding. I know what you mean. Anyway, fine. So then, what about then? Light is a good choice, you think, to pursue.
 
 [01:01:34] Stanton T. Friedman:  
-Well, certainly lasers are worth looking at, yes, but they're just indicative. Okay, we go from the microwave spectrum, if you will, to lasers because we suddenly realize we could build lasers today that could produce signals that could be seen from nearby solar systems. So, aha! If we could do it,
+Well, certainly lasers are worth looking at, yes, but they're just indicative. Okay, we go from the microwave spectrum, if you will, to lasers because we suddenly realize we could build lasers today that could produce signals that could be seen from nearby solar systems.
+
+[01:01:54] Art Bell:  
+Hmm.
+
+[01:01:55] Stanton T. Friedman:  
+So, aha! If we could do it,
 
 [01:01:57] Art Bell:  
 They could do it.
 
 [01:01:58] Stanton T. Friedman:  
-They could do it. Same psychology. But what's the next step beyond that? You think it stops there?
+They could do it.
+
+[01:01:59] Art Bell:  
+Same psychology.
+
+[01:01:59] Stanton T. Friedman:  
+But what's the next step beyond that?
+
+[01:02:00] Art Bell:  
+Well, who knows?
+
+[01:02:01] Stanton T. Friedman:  
+Do you think it stops there?
 
 [01:02:01] Art Bell:  
 Yeah, who knows?
@@ -863,22 +881,28 @@ But what if the other guy figures out how they work before we do? How do we defe
 How carefully have you investigated these stories of UFOs over our ICBM sites, actually shutting massively shutting down a bunch of ICBMs? Then a report from Russia of an ICBM site that was activated and began to go into launch mode that they ripped apart. You remember those stories?
 
 [01:08:05] Stanton T. Friedman:  
-Yeah, and I know that the- what's his name- Salas
+Yeah, and I know that the- what's his name- Salas- Linda has done a nice job, Linda Howe-
 
-[01:08:08] Art Bell:  
-Linda has done a nice job, Linda Moulton Howe.
+[01:08:11] Art Bell:  
+That's right.
 
-[01:08:10] Stanton T. Friedman:  
-That's right. The Salas case up in-
+[01:08:11] Stanton T. Friedman:  
+On the Salas case up in-
 
 [01:08:13] Art Bell:  
 That's right.
 
 [01:08:15] Stanton T. Friedman:  
-I want to say Montana.
+I want to say Montana, yes.
 
 [01:08:16] Art Bell:  
-Yes, yeah, many interviews on the show and others. Yes,
+Yeah, many interviews on the show-
+
+[01:08:19] Stanton T. Friedman:  
+Yeah.
+
+[01:08:19] Art Bell:  
+And others. Yes.
 
 [01:08:20] Stanton T. Friedman:  
 And so yeah, I think that there is an obvious interest. You want a real far out story, and this one I haven't been able to verify, except a little.

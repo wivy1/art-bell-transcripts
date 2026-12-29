@@ -752,7 +752,13 @@ No, in Canada.
 In Canada.
 
 [00:55:16] Charles Till:  
-In that specific kind of reactor, the Canadian kind of reactor is specialized to Canada. It's built one or two other places, but it's fundamentally a Canadian development.
+In that specific kind of reactor.
+
+[00:55:18] Art Bell:  
+Oh, I see.
+
+[00:55:18] Charles Till:  
+The Canadian kind of reactor is specialized to Canada. It's built one or two other places, but it's fundamentally a Canadian development.
 
 [00:55:27] Art Bell:  
 All right. What's different between a Canadian reactor, for example, and a U.S. reactor, or a Russian reactor?

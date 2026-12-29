@@ -2454,7 +2454,7 @@ Organophosphate poisoning.
 What the hell is that?
 
 [02:11:58] Caller 23 (Carol):  
-That's what I wanted to know. It's like an insecticide, or it wasn't insecticide.
+That's what I wanted to know. It's like an insecticide, or it was an insecticide.
 
 [02:12:09] Art Bell:  
 What were you doing? Eating insecticide?

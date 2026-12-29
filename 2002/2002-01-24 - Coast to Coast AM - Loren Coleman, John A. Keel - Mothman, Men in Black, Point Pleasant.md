@@ -239,7 +239,19 @@ Yes, I see. Well,
 And that that comforts.
 
 [00:37:48] Art Bell:  
-I would never. I understand it comforts you, and I would never in a million years try and talk you out of your faith. I mean, you don't do that. People have faith in things. That's it. They believe. Yeah. So that's fine. I'm glad it makes you comfortable. I wish I was comfortable. I'm not.
+I would never. I understand it comforts you, and I would never in a million years try and talk you out of your faith. I mean, you don't do that.
+
+[00:37:59] Caller 3 (Don):  
+Yeah.
+
+[00:37:59] Art Bell:  
+People have faith in things. That's it. They believe.
+
+[00:38:01] Caller 3 (Don):  
+Yeah.
+
+[00:38:01] Art Bell:  
+So that's fine. I'm glad it makes you comfortable. I wish I was comfortable. I'm not.
 
 [00:38:06] Caller 3 (Don):  
 Well, I'm not comfortable. A lot of bad things can happen from this, besides destroying the entire world. Don't get me wrong.
@@ -2537,7 +2549,13 @@ Good morning, Art. Good morning, John.
 Morning.
 
 [03:03:43] Caller 11:  
-Just the wall. Let's see where to start at. About two years ago, I moved into this house and have now left there. But I tried to talk to you last week, Art. I had the bad cell phone. Ah. Anyhow, activity started in the house shortly after we moved in, but we would just hear voices every now and then, like little girl laughter, stuff like that, doors opening and shutting, and it never really got anywhere else until just like last year that it really started picking up and started hearing a lot of heavy footsteps up and down the stairs, different things going on, and it started attacking my girlfriend.
+Just the wall. Let's see where to start at. About two years ago, I moved into this house and have now left there. But I tried to talk to you last week, Art. I had the bad cell phone.
+
+[03:03:57] Art Bell:  
+Ah.
+
+[03:03:58] Caller 11:  
+Anyhow, activity started in the house shortly after we moved in, but we would just hear voices every now and then, like little girl laughter, stuff like that, doors opening and shutting, and it never really got anywhere else until just like last year that it really started picking up and started hearing a lot of heavy footsteps up and down the stairs, different things going on, and it started attacking my girlfriend.
 
 [03:04:28] Art Bell:  
 Attacking?

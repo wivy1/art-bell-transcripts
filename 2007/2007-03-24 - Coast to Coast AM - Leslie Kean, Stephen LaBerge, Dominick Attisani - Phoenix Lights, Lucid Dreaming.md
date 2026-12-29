@@ -142,7 +142,7 @@ Excuse me.
 Was the press conference his idea?
 
 [00:17:16] Leslie Kean:  
-He says it was entirely his idea, and that nobody pressured him, nobody influenced him, and that's what he says. That he just wanted people to lighten up, and so he decided to do this. Again, hopefully, we'll learn more about all of that as you know as things unfold. But that's what he says. Yes, it's his idea.
+He says, he says it was entirely his idea, and that nobody pressured him, nobody influenced him, and that's what he says. That he just wanted people to lighten up, and so he decided to do this. Again, hopefully, we'll learn more about all of that as you know as things unfold. But that's what he says. Yes, it's his idea.
 
 [00:17:37] Art Bell:  
 Leslie, this is just asking for your opinion as a reporter. But you know the reason he gave is he didn't want to panic the populace. Okay, fair enough. And I, you know, I think that something like that could panic the populace if the government had hardcore evidence that something from somewhere else was in our skies at any given time. Is it your opinion that for the very same reason they would probably make the very same decision?
@@ -289,7 +289,7 @@ Don't you find it-
 Take a while.
 
 [00:26:52] Art Bell:  
-I found it really intriguing. It's coming out that only rather 25% of the reports the French are disclosing were completely inexplicable. 25%. Now that's a far far higher number, Leslie, than any other government has ever admitted.
+I found it really intriguing. It's coming out that only, only, rather, 25% of the reports the French are disclosing were completely inexplicable. 25%. Now that's a far far higher number, Leslie, than any other government has ever admitted.
 
 [00:27:15] Leslie Kean:  
 That's true. Although, wasn't that comparable to the Project Blue Book? Didn't they have something like 30% or 33%? I thought it was when you actually looked at the data. I think they claimed it was lower, but isn't it when you actually looked at it that it was much higher? I don't exactly remember.
@@ -484,7 +484,7 @@ Thank you. It is difficult. I mean, I wasn't trying to diminish that. I get it's
 I know.
 
 [00:40:02] Leslie Kean:  
-But I'm very grateful that you know there hasn't been any kind of public attack or ridicule so far. I think I've just been very careful about how I present it, and that's the key thing.
+But I'm very grateful that you know there hasn't been any kind of public attack or ridicule so far. I think I've just been very careful about how I present it, and that's the key thing. So-
 
 [00:40:12] Art Bell:  
 Stay careful. Yes, there's almost an obligatory chuckle at the end of any UFO story.
@@ -699,7 +699,13 @@ Okay. All right, gentlemen. What are there any practical applications for develo
 Well, that.
 
 [01:05:00] Art Bell:  
-Other than entertainment, right? You know, entertaining yourself.
+Other than, other than entertainment.
+
+[01:05:03] Stephen LaBerge:  
+Right.
+
+[01:05:03] Art Bell:  
+You know, entertaining yourself.
 
 [01:05:04] Stephen LaBerge:  
 Of course, that's sort of the lowest common denominator. That's the place you'd start. There's maybe another four general areas that people have reported, you know, described. I've gotten maybe 20,000 letters from lucid dreamers over the years describing different activities they do in the lucid dream. So, just to enumerate some general areas, there's rehearsal for living, really trying out as a kind of flight simulator for life. Dominick mentioned the Star Trek holodeck idea that you've got a virtual reality, as it were, where you can practice things. So, people have overcome performance anxiety, phobias of some kinds. Well, they say they have. In any case, creative problem solving is another area. The idea that dreaming has long been the source of creativity in art, science, business, the many different areas. Lucid dreaming allows people to deliberately use that creativity of the dream state. Say another area would be overcoming nightmares, personal development. Generally speaking, the healing dream. Our scientific research that we might have a little time to get into found very strong mind body relationships during the dream state. During lucid dreaming. If you dream,

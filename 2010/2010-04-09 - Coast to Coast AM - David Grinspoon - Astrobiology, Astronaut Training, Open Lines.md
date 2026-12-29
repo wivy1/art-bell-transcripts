@@ -742,7 +742,7 @@ Yeah, well, it's quite possible. I mean, it depends on what you really mean by s
 Well, I would not have used that word, but that's exactly what I was driving at.
 
 [01:57:06] David Grinspoon:  
-Yeah, and you know, and it's again, it's something that you certainly can't rule out, and you know, I think some scientists may have a bias against it because it starts to sound whatever creationist or whatever to them. And but it's funny because I'm sure creationists would be offended by the idea too.
+Yeah, and you know, and it's again, it's something that you certainly can't rule out, and you know, I think some scientists may have a bias against it because it starts to sound whatever creationist or whatever to them. And but it's funny because I'm sure creationists would be offended by the idea too. But-
 
 [01:57:22] Art Bell:  
 That's right. It offends just about everybody, I guess.

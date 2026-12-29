@@ -326,7 +326,13 @@ Friday afternoon.
 Yeah, but how, sir, would that affect the workers, the emergency people who come, and then the people who even come in contact with the clothing of the children? That
 
 [00:17:14] Caller 1:  
-I never heard anything about that. All I heard was all these kids up there in the school coming down sick, and I got to go home. And I didn't hear anything else about emergency personnel coming down sick or anything else or anybody checking into the hospital. But the state health department went up there and they were doing some checking on the playground and the schools and all that stuff to see if they come up with anything. And that's a pretty remote, desolate area from any military facilities. It's national park area, national river. There's canoeists and hikers and people up there all the time, and nobody else has ever Complained of any sickness besides those school kids. I just think that one kid went home and everybody else wanted to also.
+I never heard anything about that. All I heard was all these kids up there in the school coming down sick, and I got to go home. And I didn't hear anything else about emergency personnel coming down sick or anything else or anybody checking into the hospital. But the-
+
+[00:17:33] Art Bell:  
+All right, let's-
+
+[00:17:34] Caller 1:  
+State health department went up there and they were doing some checking on the playground and the schools and all that stuff to see if they come up with anything. And that's a pretty remote, desolate area from any military facilities. It's national park area, national river. There's canoeists and hikers and people up there all the time, and nobody else has ever Complained of any sickness besides those school kids. I just think that one kid went home and everybody else wanted to also.
 
 [00:18:09] Art Bell:  
 Well, spring fever. Interesting, interesting idea, Joyce. How would you react to that? He says just spring fever.

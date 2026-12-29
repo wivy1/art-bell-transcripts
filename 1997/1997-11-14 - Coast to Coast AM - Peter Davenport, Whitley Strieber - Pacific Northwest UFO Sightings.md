@@ -70,7 +70,13 @@ Actually, ma'am, I've got a photograph which I've uploaded to my website, which 
 Okay.
 
 [00:07:26] Art Bell:  
-And 26 seconds, and that's a camera hack, and it's printed right there at the bottom, so that must be accurate.
+And 26 seconds, and that's a camera hack, and it's printed right there at the bottom, so-
+
+[00:07:31] Caller 1:  
+Oh, okay.
+
+[00:07:31] Art Bell:  
+That must be accurate.
 
 [00:07:32] Caller 1:  
 And they said though that it had went over and debris or went down around Coulee City, which-
