@@ -32,7 +32,7 @@ I'm glad to have you. And I know it's a particular stress because I know you're 
 All right, Congressman. Let's go back a little bit before we get to what's happened. And one of the reasons I want to have you on: How in the world did you get involved in the beginning in all of this? In other words, why call for an investigation into what happened in Roswell? What piqued your interest?
 
 [00:03:42] Steven Schiff:  
-Well, first I just want to, Art, get in one thing, and hope we can get to it at some point, but this is just for listeners in New Mexico. There was a article in the Albuquerque Journal Saturday morning, written by a gentleman named Richard Parker, who's the Albuquerque Journal's Washington correspondent, about the General Accounting Report that I released, received Friday and released Friday, that states my conclusion that this was a balloon, and I have never stated any conclusion. So, to say the least, this article is way off. So, at the appropriate time, I'd like to go back and -
+Well, first I just want to, Art, get in one thing, and hope we can get to it at some point, but this is just for listeners in New Mexico. There was a article in the Albuquerque Journal Saturday morning, written by a gentleman named Richard Parker, who's the Albuquerque Journal's Washington correspondent, about the General Accounting Report that I released, received Friday and released Friday, that states my conclusion that this was a balloon, and I have never stated any conclusion. So, to say the least, this article is way off. So, at the appropriate time, I'd like to go back and explain what I did say.
 
 [00:04:19] Art Bell:  
 Oh, we, we absolutely will.
@@ -2531,7 +2531,7 @@ the thing, you know, but this is how they try to twist things around, you know, 
 Well, I think today is going to be the day when we either get down to the truth of what happened at Waco, or we find out we're never going to.
 
 [02:55:28] Caller 25:  
-Yeah. One other quick thing too on that Vince Foster of him committing suicide or not. Thing that people just don't seem to want to comment on is the fact of his frequent flyer miles to Switzerland, those jet trips he was making over since the late '80s, and what was he doing there for an hour, then coming back to the United States, and nobody's addressed that. So I find that.
+Yeah. One other quick thing too on that Vince Foster of him committing suicide or not. Thing that people just don't seem to want to comment on is the fact of his frequent flyer miles to Switzerland, those jet trips he was making over since the late '80s, and what was he doing there for an hour, then coming back to the United States, and nobody's addressed that. So I find that kind of curious.
 
 [02:55:52] Art Bell:  
 Well, one can only imagine, and one can imagine a very great deal indeed. Thank you.
@@ -2829,10 +2829,10 @@ Yeah, thanks for taking my call, Art.
 As far as Roswell goes, two quick topics. What would be wrong with having the GAO look into the communications of other major UFO sightings that the UFO clubs and watch groups all have very well documented?
 
 [03:18:26] Art Bell:  
-Well, all they've got to do is go to people like Congressman Schiff or others who would make such a request of the GAO and and
+Well, all they've got to do is go to people like Congressman Schiff or others who would make such a request of the GAO.
 
-[03:18:34] Caller 31:  
-Find out like which was the first UFO sighting after the Roswell incident and start seeing exactly when records start showing. And because it would be hard to delete just UFO activity off of all of those logs. There ought to be a paper trail someplace.
+[03:18:33] Caller 31:  
+And, and find out like which was the first UFO sighting after the Roswell incident and start seeing exactly when records start showing. And because it would be hard to delete just UFO activity off of all of those logs. There ought to be a paper trail someplace.
 
 [03:18:49] Art Bell:  
 Well, that- all those records are gone. That is the story. The- thank you. The Albuquerque Journal, as the congressman will tell you here in a few moments, if you get to hear the repeat, got things way out of context, and the big story should have read, "GAO discovers two years of records that would have would have told us the truth about Roswell to be missing, to have been destroyed without proper authorization." By who? By nobody knows who. Two years of records of communications that would have told us the truth, gone. Now, what is a mother to think? West of the Rockies, you're on the air.

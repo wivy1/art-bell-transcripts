@@ -1999,10 +1999,7 @@ Hello. Where are you coming from?
 I'm from Las Vegas, and I want to thank you guys for taking my call. It's very interesting and pretty believable. I just wanted to ask a question about Tesla. One caller got cut off. It seems kind of interesting. Is there any more information that we could get about Tesla?
 
 [02:47:07] Art Bell:  
-Oh, there's all kinds of information about Tesla. If you're interested in his history,
-
-[02:47:12] Art Bell:  
-Is that what you mean, caller?
+Oh, there's all kinds of information about Tesla. If you're interested in his history, is that what you mean, caller?
 
 [02:47:14] Caller 31:  
 More about his study or his notes or anything like that.

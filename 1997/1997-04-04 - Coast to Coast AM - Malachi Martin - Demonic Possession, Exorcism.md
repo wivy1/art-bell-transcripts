@@ -179,7 +179,13 @@ I see.
 And they made that decision, which passed down the line. In those days, Art, it's not the same today. In those days, there was one central hub in the Roman Catholic Church. It was the Vatican, and out of it, picturesquely, you can see it in your imagination. There ran pipes,
 
 [00:19:24] Art Bell:  
-Flowed to everywhere. Father, hold on. Sure. We'll be right back to you. We're at the bottom of the hour. My guest is Father Malachi Martin. From the High Desert, you're listening to the CBC Radio Network.
+Flowed to everywhere. Father, hold on.
+
+[00:19:26] Malachi Martin:  
+Sure.
+
+[00:19:27] Art Bell:  
+We'll be right back to you. We're at the bottom of the hour. My guest is Father Malachi Martin. From the High Desert, you're listening to the CBC Radio Network.
 
 [00:19:38] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.

@@ -492,10 +492,16 @@ Well, good morning, Art, and thanks for having me here. And I know I speak for a
 Thank you. We have some hum on the telephone.
 
 [00:47:52] Simeon Hein:  
-We do have
+We do have that.
 
 [00:47:53] Art Bell:  
-A worse. Are you on some sort of headset, Doctor?
+Uh, worse.
+
+[00:47:54] Simeon Hein:  
+Worse, okay.
+
+[00:47:54] Art Bell:  
+Are you on some sort of headset, Doctor?
 
 [00:47:56] Simeon Hein:  
 Yes, hold on.

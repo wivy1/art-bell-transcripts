@@ -3387,7 +3387,7 @@ This is an internet service provider here in the valley.
 I know, I understand, but I still have to be careful. Listen, program's over. Tell everybody good night.
 
 [03:17:16] Caller 45:  
-Off back to that website.
+I'll fax you that website.
 
 [03:17:18] Art Bell:  
 All right, tell everybody good night.

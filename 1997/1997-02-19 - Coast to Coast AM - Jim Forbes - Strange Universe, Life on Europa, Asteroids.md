@@ -571,7 +571,16 @@ It doesn't take much.
 But we don't have that technology.
 
 [00:52:15] Jim Forbes:  
-We don't have that technology, and actually, even Shoemaker is saying, "I wouldn't." He's saying, "Look, I'm not advocating we spend billions of dollars in getting the technology now." I'm saying, first, let's figure out what it is we're facing. As I said to him, is what you're describing is we're wandering through the universe with a blindfold on, and we don't know whether there's a real danger or not, and we won't until we take the blindfold off. That's exactly right, and that's where comets present even the greater danger because again, not only are they coming from the Oort cloud, we can't see them. Comets, because you know asteroids for the most part are metal, metallic rocks.
+We don't have that technology, and actually, even Shoemaker is saying, "I wouldn't." He's saying, "Look, I'm not advocating we spend billions of dollars in getting the technology now." I'm saying, first, let's figure out what it is we're facing. As I said to him, is what you're describing is we're wandering through the universe with a blindfold on, and we don't know whether there's a real danger or not, and we won't until we take the blindfold off.
+
+[00:52:39] Art Bell:  
+That's right.
+
+[00:52:39] Jim Forbes:  
+And he said, "That's exactly right." And that's where comets present even the greater danger because again, not only are they coming from the Oort cloud, we can't see them. Comets, because you know asteroids for the most part are metal, metallic-
+
+[00:52:55] Art Bell:  
+Rocks.
 
 [00:52:55] Jim Forbes:  
 Exactly, comets are frozen gases, and as they come whizzing by the sun, those gases begin to melt and cause essentially they're little booster rockets. So it's not exactly like letting the air out of a balloon, but it's the difference between a curveball and a fastball, and so even if we had the technology to divert, which we do not, a comet-all bets are off because it doesn't stay as steady in the rotation as, of course, an asteroid does.
@@ -2018,10 +2027,22 @@ Okay. Turn your radio off, please.
 Turn it what?
 
 [02:11:58] Art Bell:  
-Turn your radio off. Okay. Standard instruction one on one. When you get on the air, always turn your radio off.
+Turn your radio off.
+
+[02:12:00] Caller 21 (Jennifer):  
+Okay.
+
+[02:12:00] Art Bell:  
+Standard instruction one on one. When you get on the air, always turn your radio off.
 
 [02:12:05] Caller 21 (Jennifer):  
-I know. I was waiting. All right. Okay. I was calling because I had a couple of questions. I was wondering what you thought about crop circles.
+I know. I was waiting.
+
+[02:12:07] Art Bell:  
+All right.
+
+[02:12:08] Caller 21 (Jennifer):  
+Okay. I was calling because I had a couple of questions. I was wondering what you thought about crop circles.
 
 [02:12:19] Art Bell:  
 What do I think about crop circles? I think they are not, but for a few of them, done by human beings.
@@ -3275,7 +3296,13 @@ That's life. Literally.
 Have you tried or maybe next time that you fly, you should try one of those surgical masks? I know it might look funny.
 
 [03:05:45] Art Bell:  
-You know what the problem with that is? Yeah, that's exactly it. I mean, if you wear a mask onto an airplane,
+You know what the problem with that is?
+
+[03:05:47] Caller 41 (Robin):  
+What?
+
+[03:05:47] Art Bell:  
+Yeah, that's exactly it. I mean, if you wear a mask onto an airplane,
 
 [03:05:50] Caller 41 (Robin):  
 Yeah.

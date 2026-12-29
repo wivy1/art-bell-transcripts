@@ -610,10 +610,22 @@ Oh, yes.
 Very much more sensitive. So it would make sense, Brendan, if the what you're actually recording really is an audible sound, as opposed to being impressed on some sort of electromagnetic media.
 
 [00:46:12] Brendan Cook:  
-That's exactly it. And honestly, at this point, using the condenser mic as much as we have so far, I am under the impression it is some kind of audible sound.
+That's exactly it. And honestly, at this point, using the condenser mic as much as we have so far,
+
+[00:46:19] Art Bell:  
+Uh-huh.
+
+[00:46:20] Brendan Cook:  
+I am under the impression it is some kind of audible sound.
 
 [00:46:23] Art Bell:  
-Oh my! Oh, okay. That's a revelation all in itself. Then.
+Oh my!
+
+[00:46:23] Brendan Cook:  
+It has to be.
+
+[00:46:24] Art Bell:  
+Oh, well, okay. That's a revelation all in itself then.
 
 [00:46:27] Brendan Cook:  
 Well, it is, and like I said, it comes from using the condenser mic. I think just hearing these voices and how much audio information is in these ones that we did record with the condenser mic - it just, I mean, it's amazing.
@@ -646,7 +658,7 @@ Mixer and yeah.
 Mixer and all the rest of it. And what about the locations? You tend, you guys, even though you say all the time that you can get these voices virtually anywhere, you say that still. I mean, I notice you go to graveyards, prisons, old psychiatric facilities, that sort of thing.
 
 [00:47:27] Barbara McBeath:  
-You have to have the electrical power to be.
+You have to have the electrical power to be able to use that stuff, you know.
 
 [00:47:31] Brendan Cook:  
 Well, now, yeah, yeah, now. It's really anywhere that is connected with you know a lot of emotion. I think that's what we look at, and when you go to places like, obviously cemeteries have a lot of emotion connected to them, churches, mausoleums, hospitals, you know, things like that. There, there, and I think what's happening is these spirits are feeding off that emotion.
@@ -2560,7 +2572,13 @@ Well, it's going to really depend on that spirit. We have had the occasion to re
 Do you recall what he said?
 
 [02:16:07] Barbara McBeath:  
+Yeah, but-
+
+[02:16:07] Brendan Cook:  
 I don't think you can repeat it on the air.
+
+[02:16:08] Barbara McBeath:  
+I can't repeat it.
 
 [02:16:10] Art Bell:  
 Oh really?
@@ -2641,10 +2659,16 @@ Sure.
 All right. Let's do it. Let's play this again. And you again. So for the audience, you hear what, ma'am?
 
 [02:18:12] Caller 15:  
-I hear I'm anyone. Just like. Oh yeah. All right.
+I hear I'm anyone. Just like-
 
-[02:18:28] Art Bell:  
-You know what? I agree. I mean, I agree too. Uh huh.
+[02:18:21] Art Bell:  
+Oh yeah. All right. You know what? I agree. I mean, it-
+
+[02:18:31] Barbara McBeath:  
+I agree too.
+
+[02:18:32] Brendan Cook:  
+Uh-huh.
 
 [02:18:32] Caller 15:  
 So what I think is that some of these things you think aren't immediate responses, I think they are, because I disagreed with probably only about three of your what you said, but everyone hears it differently.

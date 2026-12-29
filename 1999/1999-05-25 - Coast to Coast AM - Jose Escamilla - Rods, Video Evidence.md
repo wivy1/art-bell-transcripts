@@ -688,7 +688,7 @@ Okay, the shot that they see there with the door frame that was taken April 4th 
 Dark streak.
 
 [00:46:32] Jose Escamilla:  
-It's a dark streak. It's translucent. You can see the, you know, the top of the doorjamb there, but they're definitely translucent. We feel that they are highly translucent. The membrane is translucent, and the way the sun shines on them, maybe sometimes they're against clouds or the blue sky, and they appear dark brown or something. But they're definitely translucent. I mean,
+It's a dark streak. It's translucent. You can see the, you know, the top of the doorjamb there, but they're definitely translucent. We feel that they are highly translucent. The membrane is translucent, and the way the sun shines on them, maybe sometimes they're against clouds or the blue sky, and they appear dark brown or something. But they're definitely translucent. I mean, it gives us an indication of soft bodies.
 
 [00:46:52] Art Bell:  
 Well, I think what the person wants to know is, in other words, if we're seeing a creature, then there would be some internal structure. So, is there anything like that that you see in the somewhat translucent ones?

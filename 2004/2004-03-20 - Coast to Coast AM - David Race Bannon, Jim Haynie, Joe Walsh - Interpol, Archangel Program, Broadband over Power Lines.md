@@ -1323,11 +1323,17 @@ Yes, sir.
 [02:25:11] Caller 7 (Kenny):  
 And I wanted to sort of make a comment and ask a question. Being from Arizona, the child pornography issue is really an outrage to me because our state voted Sandra Day O'Connor as its Person of the Year after she was the swing vote to lift a ban on child pornography on the internet, and I just didn't quite understand the mentality of while we were getting ready to go to war.
 
-[02:25:40] Art Bell:  
-You're telling me something I didn't know. What do you mean lift a ban on child pornography? Since when? Since when is that
+[02:25:39] Art Bell:  
+Wait a minute. You're telling me something I didn't know. What do you mean lift a ban on child pornography?
+
+[02:25:45] Caller 7 (Kenny):  
+Well-
+
+[02:25:45] Art Bell:  
+Since when, since when is child-
 
 [02:25:47] Caller 7 (Kenny):  
-Happened at the time that we were going to war with Iraq?
+That happened at the time that we were going to war with Iraq.
 
 [02:25:50] Art Bell:  
 Yeah. Since when is child pornography legal on the internet? I never heard of that.

@@ -635,7 +635,13 @@ Is this possibly at a grid point on the planet?
 I wouldn't know about grid points. Other than I know they.
 
 [00:20:40] Art Bell:  
-Do you know anything about the grid points, sir? Well, I well I know I've yes, thank you, sir, from Austin. I've heard about grid points, but I would have no way of knowing where they are and whether this is one of them. I wouldn't know. Now this is just a hole, and he's right. There was something a little paranormal about it when you consider the dog story. I hold on, all right. Stand by. We'll be right back to you. This is CBC. All right, Mel. Here comes some more people. First-time caller line. You're on the air with Mel with a hole.
+Do you know anything about the grid points, sir? Well, I well I know I've yes, thank you, sir, from Austin. I've heard about grid points, but I would have no way of knowing where they are and whether this is one of them. I wouldn't know. Now this is just a hole, and he's right. There was something a little paranormal about it when you consider the dog story. I tell you, Mel, hold on, all right?
+
+[00:21:02] Mel Waters:  
+Mm-hmm.
+
+[00:21:02] Art Bell:  
+Stand by. We'll be right back to you. This is CBC. All right, Mel. Here comes some more people. First-time caller line. You're on the air with Mel with a hole.
 
 [00:22:02] Caller 5:  
 Art, why don't you have somebody? I know you're connected with somebody that's got radar available. Radar would be the way to go to find out the depth.
@@ -1979,7 +1985,19 @@ Oh, did she? All right. Well, close enough then. So you may have driven the Bigf
 Ah, be unfortunate.
 
 [01:24:47] Art Bell:  
-Yeah, unfortunate. 10 or 12 feet tall. Mm-hmm. Ah, hairy.
+Yeah, be unfortunate.
+
+[01:24:48] Caller 13 (Dan Doty):  
+Yeah.
+
+[01:24:49] Art Bell:  
+Ten or twelve feet tall.
+
+[01:24:51] Caller 13 (Dan Doty):  
+Mm-hmm.
+
+[01:24:52] Art Bell:  
+Ah, hairy?
 
 [01:24:54] Caller 13 (Dan Doty):  
 Very.

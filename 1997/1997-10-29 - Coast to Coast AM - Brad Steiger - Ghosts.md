@@ -1061,7 +1061,13 @@ No, I put my hand inside of it.
 Oh, okay. Did you feel it?
 
 [02:03:01] Brad Steiger:  
-Mm-hmm. Mm-hmm. Okay. Oh. It was. It made my hand tingle. It was ice cold. It was tingly.
+Mm-hmm. Mm-hmm.
+
+[02:03:03] Caller 3:  
+Okay. Oh.
+
+[02:03:04] Brad Steiger:  
+It was. It made my hand tingle. It was ice cold. It was tingly.
 
 [02:03:08] Caller 3:  
 Oh, okay. Also, another question. Are you a Roman Catholic?
@@ -1268,7 +1274,25 @@ I don't recall that.
 Or a light beam?
 
 [02:13:22] Caller 4 (Jan):  
-Didn't go as far as the light or any of that. Now this time, and it's interesting because I have visited with a woman just by chance out of Arizona has a publishing company there that she had had more than one near-death experience. Mm hmm. Because she had called on some business and they said, oh, she died of a cardiac, but you know she came back. So she called up and said, wow, I've been there twice. Mm hmm. She went out of body her first time and she did in her second. She had that same, you know, and the only way she could explain is, well, maybe just go to the next level of it quicker, or he don't go through that, or I don't know.
+Didn't go as far as the light or any of that. Now this time, and it's interesting because I have visited with a woman just by chance out of Arizona has a publishing company there that she had had more than one near-death experience.
+
+[02:13:36] Brad Steiger:  
+Mm-hmm.
+
+[02:13:37] Caller 4 (Jan):  
+Because she had called on some business and they said, oh, she died of a cardiac, but you know she came back.
+
+[02:13:42] Brad Steiger:  
+Mm-hmm.
+
+[02:13:42] Caller 4 (Jan):  
+So she called up and said, wow, I've been there twice.
+
+[02:13:44] Brad Steiger:  
+Mm-hmm.
+
+[02:13:45] Caller 4 (Jan):  
+She went out of body her first time and she did in her second. She had that same, you know, and the only way she could explain is, well, maybe just go to the next level of it quicker, or he don't go through that, or I don't know.
 
 [02:13:57] Art Bell:  
 All right, well, this is quite remarkable, and I think you should be communicating this to Brad.
@@ -1760,7 +1784,13 @@ Right. Hieroglyphs.
 Right. Okay.
 
 [02:52:57] Caller 6 (Bob):  
-Basically, everything involved with it. Mm-hmm. And I started to put elements of it together, separating parts of it here and there, and it seemed like certain things went together with other things, and I started combining these, and soon I was getting portraits and pictures, and things that you know I couldn't understand, but yet were very Egyptian.
+Basically, everything involved with it.
+
+[02:53:00] Brad Steiger:  
+Mm-hmm.
+
+[02:53:00] Caller 6 (Bob):  
+And I started to put elements of it together, separating parts of it here and there, and it seemed like certain things went together with other things, and I started combining these, and soon I was getting portraits and pictures, and things that you know I couldn't understand, but yet were very Egyptian.
 
 [02:53:39] Brad Steiger:  
 And may I ask what your ethnic heritage is?
@@ -1816,11 +1846,23 @@ That's right.
 [02:56:37] Caller 7 (Jim):  
 Yes. Yeah. So I can't believe in reincarnation. I believe John the Baptist was reincarnated from Elias or Elijah.
 
-[02:56:50] Art Bell:  
-Mm-hmm. Mm-hmm. All right.
+[02:56:50] Brad Steiger:  
+Mm-hmm. Mm-hmm.
+
+[02:56:51] Art Bell:  
+All right, well-
 
 [02:56:52] Brad Steiger:  
-Well, those are interesting observations. Thank you. Those, you're a thinking, thoughtful person. You have a good night.
+Those are interesting observations.
+
+[02:56:54] Caller 7 (Jim):  
+Thank you.
+
+[02:56:54] Brad Steiger:  
+It shows you're a thinking, thoughtful person.
+
+[02:56:57] Caller 7 (Jim):  
+You have a good night.
 
 [02:56:58] Art Bell:  
 All right. Take care. And thank you very much for the call. I think the Bible is a wonderful work. I have doubt that it is the precise, precisely translated word for word. I think that there is interpretation of man involved in it, and I don't know about all the translations. And so I don't, you know, people who believe it literally. I'm like you, Brad. I would never argue with them, nor would I attempt to disrupt their faith in any way. But from my own point of view, I don't take it necessarily completely literally.
@@ -1873,8 +1915,11 @@ Oh, just fine. Not a lot of time. What's on your mind?
 [03:04:56] Caller 9:  
 Oh, I just bet I call. I did have a question for him. By the way, I'm calling from Minnesota. I'm reading the Saint Croix out here.
 
-[03:05:02] Brad Steiger:  
-Yes, sir. Mm-hmm.
+[03:05:02] Art Bell:  
+Yes, sir.
+
+[03:05:03] Brad Steiger:  
+Mm-hmm.
 
 [03:05:03] Caller 9:  
 I live in a really old house built in 1857. Mm-hmm. The guy who built the house settled the town, and what I understood, took two Indian wives. Mm-hmm. And legend has it, I guess you'd say that he murdered them both in the house. And I mean, it's the spooky old house kind of thing. But it's always had that you know someone's watching you air about it. And I have friends you know that are three hundred pounds of testosterone that won't come in the house at night. And you know myself, I'm over 300 pounds, and I just get spooked about this house. But what I was wondering is, I mean, have you ever heard of anything in the way of a spirit protecting its own house?

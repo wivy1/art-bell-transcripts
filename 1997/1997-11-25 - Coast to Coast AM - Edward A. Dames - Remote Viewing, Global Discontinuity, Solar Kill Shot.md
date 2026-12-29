@@ -1976,16 +1976,16 @@ Talk about the beginnings of it in the military, of course. Do you want to elabo
 It began as a discovery by Ingo Swann, one of the West's greatest natural psychics, and that that breakthrough discovery was the coordinate remote viewing (CRV) structure in 1983. '82, '83. It took him many years to develop it, but that was the breakthrough. That, in fact, I took that from him, took it into the deep dark world of intelligence, began to work out the bugs so it could be militarily useful. In 1989, 2 years prior to retirement, I founded PSI TECH and began to develop the techniques, civilianize the techniques, and improve them until now they can be taught on videotape. Very powerful techniques, and they're self-correcting, there have been individuals that could not be trained. There were two females that went into the CIA Stargate program. They failed my remote viewing course in the military, and we have had two commercial students out of a 10-day commercial course that we just finished teaching fail. One because he was mentally imbalanced, and the other because she refused to stop smoking marijuana, and she couldn't focus. She would go into a stream of consciousness type of thing.
 
 [02:53:46] Art Bell:  
-Very interesting. All right, Wildcard Line, you're on the air with Major Ed Dames. Hi. Hi.
+Very interesting. All right, Wildcard Line, you're on the air with Major Ed Dames. Hi.
 
 [02:53:52] Caller 18 (Dan):  
-Good morning. This is Dan in Virginia.
+Hi. Good morning. This is Dan in Virginia.
 
 [02:53:54] Art Bell:  
 Yes, sir.
 
 [02:53:54] Caller 18 (Dan):  
-I have about three points I'd things happen in threes. You've mentioned two, like you know, the solar flare, the plant pathogen, and heavy boots.
+I have about three points I'd like to hit on real fast. Ed, usually things happen in threes. You've mentioned two, like you know, the solar flare, the plant pathogen, and have you viewed-
 
 [02:54:07] Edward A. Dames:  
 We haven't picked up anything like that, although I'm not writing off the possibility of a of something of asteroid or larger size being directed at the sun in order to cause the event that I'm describing.

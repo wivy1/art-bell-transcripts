@@ -567,10 +567,10 @@ Right, but that might be something that the average person, Evelyn, wouldn't not
 Yeah, and others around them will catch on much quicker than they will. They have to be. It has to be pointed out. But those persons that are in the pursuit of magic and knowledge are well aware.
 
 [00:53:55] Art Bell:  
-So, would you advise somebody? Would you advise?
+So then would you advise somebody? Would you advise?
 
 [00:53:58] Evelyn Paglini:  
-As the change, they have to realize that they are now being in touch with evil entities and forces.
+As the focus begins to change, they have to realize that they are now being in touch with evil entities and forces.
 
 [00:54:03] Art Bell:  
 So, if your friends start telling you you're changing, listen.

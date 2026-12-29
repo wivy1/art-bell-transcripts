@@ -622,10 +622,16 @@ Okay. Why?
 Pardon me.
 
 [01:16:38] Art Bell:  
-Why? In other words, if it'll take off vertically, what is the issue? Is the issue that there's a lot of thrust?
+Why? In other words, if it'll take off vertically, what-
 
-[01:16:44] Paul Moller:  
-There, for the time being, is control amongst other things. That whatever system, highway in the sky system, it's going to have. It can't be that advanced within this period of time because it takes a finite time to have a system first that can even take you off from a vertiport reliably, controlling you in relationship to everybody else.
+[01:16:42] Paul Moller:  
+Well-
+
+[01:16:42] Art Bell:  
+What is the issue? Is the issue that there's a lot of thrust?
+
+[01:16:43] Paul Moller:  
+The issue there, for the time being, is control amongst other things. That whatever system, highway in the sky system, it's going to have. It can't be that advanced within this period of time because it takes a finite time to have a system first that can even take you off from a vertiport reliably, controlling you in relationship to everybody else.
 
 [01:17:02] Art Bell:  
 I see.

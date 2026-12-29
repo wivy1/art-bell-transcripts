@@ -1263,10 +1263,10 @@ I think the answer is never.
 Never,
 
 [01:44:30] Seth Shostak:  
-Never. We got very close in 1997. We were looking up the phone numbers, but it didn't happen. And so yes, that's the answer. Never, never. We're very very very conservative. That's something that I think people probably don't expect to be the case. But we don't clearly. We don't call you know up other observatories and break up their observing schedule and maybe force them to mount a new receiver on their telescopes every time we get a signal that at
+Never. We got very close in 1997. We were looking up the phone numbers, but it didn't happen. And so yes, that's the answer. Never, never. We're very very very conservative. That's something that I think people probably don't expect to be the case. But we don't clearly. We don't call you know up other observatories and break up their observing schedule and maybe force them to mount a new receiver on their telescopes every time we get a signal that at first looks-
 
-[01:45:01] Art Bell:  
-Something that exciting, Seth, and you called, and Jodrell was down, and you called another observatory, do you would your expectation be they would be sufficiently excited at getting such a call to do as you asked?
+[01:45:00] Art Bell:  
+If you got something that exciting, Seth, and you called, and Jodrell was down, and you called another observatory, do you would your expectation be they would be sufficiently excited at getting such a call to do as you asked?
 
 [01:45:15] Seth Shostak:  
 I'm obviously speaking for unseen colleagues, but I think the answer is yes. I think they would do it, and part of that comes from the fact that they know that we're conservative. That we wouldn't have made the phone call unless we ourselves were convinced that it was worth it.

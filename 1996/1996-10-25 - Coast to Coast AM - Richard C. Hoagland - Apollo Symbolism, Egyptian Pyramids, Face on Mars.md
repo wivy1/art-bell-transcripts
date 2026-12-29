@@ -626,16 +626,16 @@ Well, maybe mine. I don't know whether it's yours.
 Anyway.
 
 [00:45:55] Art Bell:  
-All right. Anyway, the
+All right. Anyway, um-
 
 [00:45:56] Richard C. Hoagland:  
-Fact that I have not received the call, I was expecting midweek.
+The fact that I have not received the call I was expecting midweek-
 
 [00:46:00] Art Bell:  
-All right.
+All right. Look, I, I'm-
 
 [00:46:00] Richard C. Hoagland:  
-Look, I'm already very, very.
+Is already very, very-
 
 [00:46:02] Art Bell:  
 Yeah. Let's tell them what's going on. All right. There's a rumor floating around on the internet. I can certainly do it this way, which says that Zahi Hawass has been removed from Giza. That in fact Zahi Hawass is now in a different part of Egypt, and this rumor goes on. I've received it from at least 10 different people trying to confirm it. That the Fox News group camera crew, along with what's his name, Richard

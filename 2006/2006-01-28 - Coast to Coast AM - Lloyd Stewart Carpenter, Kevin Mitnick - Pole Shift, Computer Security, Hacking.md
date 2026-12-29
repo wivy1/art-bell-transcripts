@@ -167,7 +167,7 @@ Very dangerous. And you know what I'm worried about? A new technique of oil dril
 You realize there are people who would say nonsense, the earth is incredibly strong, and we're like little ants just you know making little tapping noises, and so how would you answer that?
 
 [00:16:19] Lloyd Stewart Carpenter:  
-I would answer that by saying that the earth is an ecosystem that is sensitive, and if you're pounding sound waves at it, you know you have a volcano that gives off. People 50 miles away feel an earthquake from it. We are all sensitive to what happens on this earth with those kind of anomalies. And when the country of Australia makes an outcry because of this, and pretty much blames the oil companies, and this is going on all over. Methane gas, the last time it escaped wildly, caused the ice age. 90% of everybody in the world died. All the dinosaurs died. And the oil explorers that are out there right now are so afraid that they won't, they will not shoot the sound wave straight down. They figured out a way to come in sideways, with the hope that they won't be up there if there's a flashback of methane gas, because it's frozen on the ocean floor, if it melts.
+I would answer that by saying that the earth is an ecosystem that is sensitive, and if you're pounding sound waves at it, you know you have a volcano that gives off. People 50 miles away feel an earthquake from it. We are all sensitive to what happens on this earth with those kind of anomalies. And when the country of Australia makes an outcry because of this, and pretty much blames the oil companies, and this is going on all over. Methane gas, the last time it escaped wildly, caused the ice age. 90% of everybody in the world died. All the dinosaurs died. And the oil explorers that are out there right now are so afraid that they won't, they will not shoot the sound wave straight down. They figured out a way to come in sideways, with the hope that they won't be up there if there's a flashback of methane gas, because it's frozen on the ocean floor. If it melts, that's a problem.
 
 [00:17:17] Art Bell:  
 Yes, I've heard of this slant drilling that they're doing, and you're saying they're doing it in order to avoid the possibility of a blowback?
@@ -326,7 +326,7 @@ Yes, it startled scientists because they change those atomic clocks in a very re
 It is. It is true. It is true. All right. So you think all of this is a -
 
 [00:28:06] Lloyd Stewart Carpenter:  
-Very important issue, and then also the Earth wobbling in a way that's totally different. The Chandler wobble is so minute; it took amazing measurements to even find it. It took a novice, a non-scientist, to discover the Chandler wobble. A man named Chandler, and then he was finally validated by the scientific community. They went, "Wow, how did he figure that out?" Because it was so subtle. But the wobble that happened after the tsunami almost was like a drunkard rocking back and forth. I mean, it was a real wobble, and it was on the front page of the New York Times.
+Well, that's a very important issue, and then also the Earth wobbling in a way that's totally different. The Chandler wobble is so minute; it took amazing measurements to even find it. It took a novice, a non-scientist, to discover the Chandler wobble. A man named Chandler, and then he was finally validated by the scientific community. They went, "Wow, how did he figure that out?" Because it was so subtle. But the wobble that happened after the tsunami almost was like a drunkard rocking back and forth. I mean, it was a real wobble, and it was on the front page of the New York Times.
 
 [00:28:38] Art Bell:  
 Lloyd, how close to this do you think we are?
@@ -578,7 +578,7 @@ I would think so, but don't forget. Now that we have voice over IP, we have you 
 Yes
 
 [00:48:39] Kevin Mitnick:  
-That you have a lot of data to shift through. So you have to think about well if you have all these types of data, how are they determining what pieces of information need to be sent to an analyst to?
+That you have a lot of data to shift through. So you have to think about well if you have all these types of data, how are they determining what pieces of information need to be sent to an analyst to investigate?
 
 [00:48:53] Art Bell:  
 Well, obviously, by very large computers that are looking for keywords and can monitor and do a great many things at one time, right?
@@ -1100,7 +1100,13 @@ And I just saw in a recent news release that the company was fined like $15 mill
 Well, I suppose in the large financial picture of the U.S., it is a drop in the bucket, but it's still a lot of money and wow.
 
 [01:26:12] Kevin Mitnick:  
-Well, to these you know to an individual company, I think the loss of public confidence is much worse. And because of that incident, what had happened is it created this backlash in the private investigation community, where they where there's a lot of databases out there that that people could obtain information about you, and several of these companies started masking the social security number. Some of them have not done that, and usually you'd have to demonstrate a real need to know that you're a real business, and they would send somebody out to your you know place of business to verify you are real, and then they would allow you to have access to the information. But you have to think about it: a Nigerian fraud ring could simply open up a corporation, rent an office space, put in furniture, put in computers, and they look and feel like a real legitimate business.
+Well, to these you know to an individual company, I think the loss of public confidence is much worse. And because of that incident, what had happened is it created this backlash in the private investigation community, where they where there's a lot of databases out there that that people could obtain information about you, and several of these companies started masking the social security number. Some of them have not done that, and usually you'd have to demonstrate a real need to know that you're a real business, and they would send somebody out to your you know place of business to verify you are real, and then they would allow you to have access to the information. But you have to think about it: a Nigerian fraud ring could simply open up a corporation, rent an office space,
+
+[01:27:02] Art Bell:  
+Yes.
+
+[01:27:02] Kevin Mitnick:  
+Put in furniture, put in computers, and they look and feel like a real legitimate business.
 
 [01:27:08] Art Bell:  
 Uh huh. And but they've got to learn to write better scripts. They really do. I mean they're pathetic. I actually somewhere here I've got the recording of one. I actually called this guy in Africa, and I went through the whole thing with him, and I finally got him so exasperated. You know I should look up that audio. I've got it here somewhere. It was an absolute riot. Have you ever done that? Have you ever called one of them?
@@ -2009,7 +2015,13 @@ I can tell. Caller, pose your question.
 We could use the spoofing to call the Coast to Coast show more often.
 
 [02:19:28] Art Bell:  
-Oh, please. Either ask a question or I'm pushing the next button.
+Oh, please.
+
+[02:19:30] Kevin Mitnick:  
+Call the what more often?
+
+[02:19:31] Art Bell:  
+Either ask a question or I'm pushing the next button.
 
 [02:19:35] Caller 5 (Rick):  
 Okay, Kevin. In the '70s and '80s, you know, a lot of the focus was on the tricks with the telephone and that sort of thing. And with the focus now primarily on the internet, in a way, it seems like the phone-phreaking tricks are making a comeback because a lot of people are not aware of them and that sort of thing, where you can actually take over someone's phone service and that sort of stuff.

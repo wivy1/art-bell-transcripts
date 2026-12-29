@@ -677,16 +677,34 @@ Yes.
 I saw forgiveness. I saw his eyes. I saw a man, a human being. Isn't this what it's all about? You know, to forgive. This is this comes down to our basic instincts, human beings. This guy is human, just like me, just like you, Art. Let's forgive. Let's turn the other cheek. That's all I gotta say. I know a lot of people are gonna think that's strange, but I think that's just a twist.
 
 [00:37:27] Art Bell:  
-Well, let's explore this a little bit, shall we? Okay, so forgive and forget, and today is a new day, and we are Christians after all. So, so then how do we dispose of? Well, maybe that's the wrong word. How do we handle Saddam from here? From your point of view, I mean, if you were in charge, what would you do?
+Well, let's explore this a little bit, shall we? Okay, so forgive and forget, and-
+
+[00:37:33] Caller 16 (Louis):  
+Not really forget.
+
+[00:37:33] Art Bell:  
+Today is a new day, and we are Christians after all. So-
+
+[00:37:37] Caller 16 (Louis):  
+Right.
+
+[00:37:38] Art Bell:  
+So then how do we dispose of? Well, maybe that's the wrong word. How do we handle Saddam from here? From your point of view, I mean, if you were in charge, what would you do?
 
 [00:37:50] Caller 16 (Louis):  
 That is the $64,000 question.
 
 [00:37:52] Art Bell:  
-Well, yes, so but
+Well, yes,
 
-[00:37:54] Caller 16 (Louis):  
-At the beginning, I would probably you know I don't know this is hard to say, but you know Bush would can somehow take a page from maybe Tony Blair, and I really don't know how to express my-
+[00:37:52] Caller 16 (Louis):  
+But-
+
+[00:37:52] Art Bell:  
+So, see-
+
+[00:37:53] Caller 16 (Louis):  
+But at the beginning, I would probably you know I don't know this is hard to say, but you know Bush would can somehow take a page from maybe Tony Blair, and I really don't know how to express my-
 
 [00:38:06] Art Bell:  
 Oh wait, he could pardon him.

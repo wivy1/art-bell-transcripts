@@ -1139,7 +1139,13 @@ Yeah, we
 You had light, so you're saying you must have stood there, or sat there. I don't know what position you were in.
 
 [01:34:38] Richard Picciotto:  
-The lady, we were tossed around. I was thrown. I thrown. I started around from the sixth floor where I ended up was where the third floor was.
+The lady, we were tossed around. I was thrown. I-
+
+[01:34:40] Art Bell:  
+Thrown.
+
+[01:34:40] Richard Picciotto:  
+I started around from the sixth floor where I ended up was where the third floor was.
 
 [01:34:45] Art Bell:  
 Yeah, so oh God, so didn't you ask yourself in that instant? You know, I my God, I seemed to be alive.

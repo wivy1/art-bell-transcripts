@@ -255,7 +255,13 @@ That's folly. That's pure folly.
 I agree.
 
 [00:14:33] Rodger Skinner:  
-That's like saying, Art, let's take away the stop signs and the red lights on the highways.
+That's like saying, Art,
+
+[00:14:34] Art Bell:  
+I agree.
+
+[00:14:34] Rodger Skinner:  
+Let's take away the stop signs and the red lights on the highways.
 
 [00:14:38] Art Bell:  
 Oh, thank you. That's exactly right. I mean, even as a pirate, I recognize that you just can't set it all loose, and that's what a lot of people want to do. There's a lot of pirates out there who think all regulation should be gone.
@@ -339,7 +345,13 @@ You know, I know it's just, but you know, kind doom the whole whole idea here. I
 It might, but on the other hand, it would get the big money interests broadcasters, who are going to fight this tooth and nail. You know they are.
 
 [00:19:34] Rodger Skinner:  
-Well, are we really going to put them out of business? Are the big 100,000-watt stations here in the Miami area going to go out of business if I put on a 900-watt station? I don't think so.
+Well,
+
+[00:19:35] Art Bell:  
+Out of the way.
+
+[00:19:35] Rodger Skinner:  
+Are we really going to put them out of business? Are the big 100,000-watt stations here in the Miami area going to go out of business if I put on a 900-watt station? I don't think so.
 
 [00:19:45] Art Bell:  
 Well, I've been around too long. I don't think so either. But do you? Have you seen advertising?
@@ -1633,13 +1645,13 @@ Okay. All right. One other thing, and then let's make room for somebody else. Ok
 Okay.
 
 [01:14:48] Caller 15 (Mel):  
-Last night I was listening to this young gentleman on your show talking about being an ambassador, not an ambassador, but that
+Last night I was listening to this young gentleman on your show talking about being an ambassador, not an ambassador, but -
 
 [01:14:58] Art Bell:  
-Was the night before. Yeah,
+That was the night before.
 
 [01:15:00] Caller 15 (Mel):  
-An envoy.
+Yeah, an envoy.
 
 [01:15:01] Art Bell:  
 And he was a copy editor for the Los Angeles Times.
@@ -2116,10 +2128,10 @@ Well, if you look at it isolated as is it a good thing or a bad thing, I think t
 That's right.
 
 [01:40:18] Pat Murphy:  
-Well, it didn't work as well as they thought it did, so they had to go back to local programming. I think you're going to see through this cycle where you have all these big stations that are big groups like Jacor, Heritage, or whoever buying, and they're not going to be able to make the profits that they had imagined they were going to be able to make. So then they'll
+Well, it didn't work as well as they thought it did, so they had to go back to local programming. I think you're going to see through this cycle where you have all these big stations that are big groups like Jacor, Heritage, or whoever buying, and they're not going to be able to make the profits that they had imagined they were going to be able to make.
 
 [01:40:36] Art Bell:  
-Have to turn around and sell off.
+So then they'll have to turn around and sell off.
 
 [01:40:38] Pat Murphy:  
 Exactly, but they're going to have to sell off at a loss, so they're going to get burnt, and they're not going to come back and revisit that area. They're going to have to sell to local broadcasters again, who are going to take the initiative to offer local programming.
@@ -2663,7 +2675,7 @@ I plan on applying for a station, and if I get it, I plan on being able to suppo
 That's a wonderful concept, but here comes the tough, hard to answer question. Let's say that the FCC allows such a thing, and low power commercial stations begin to pop up all over the place. Then let's say I'm a guy with money, and I come to you and a lot of other people, and I start buying your stations. Now, would there be some rule in this that would not allow you to sell the station so that the very consolidation that you're so concerned about now would not occur at your level?
 
 [02:09:59] Rodger Skinner:  
-Exactly. If you read my petition, it's about 25 pages. In there, you'll see ownership restrictions that I have proposed as a starting point. I propose that anyone applying for a low power FM station must live within 50 miles of the station's proposed antenna site. I put 50 miles because I realize some people commute. You know, they live outside the town. They would also not be allowed to sell to anyone who also you know did not meet those local restrictions, so it would guarantee local ownership.
+Exactly. Good point. If you read my petition, it's about 25 pages. In there, you'll see ownership restrictions that I have proposed as a starting point. I propose that anyone applying for a low power FM station must live within 50 miles of the station's proposed antenna site. I put 50 miles because I realize some people commute. You know, they live outside the town. They would also not be allowed to sell to anyone who also you know did not meet those local restrictions, so it would guarantee local ownership.
 
 [02:10:38] Art Bell:  
 All right,

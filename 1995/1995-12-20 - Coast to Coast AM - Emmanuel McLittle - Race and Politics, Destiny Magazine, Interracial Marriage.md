@@ -9,7 +9,7 @@ From the High Desert and the Great American Southwest. I bid you all good evenin
 
 Emmanuel McLittle is the founder, publisher, and editor in chief of something called Destiny Magazine. Grew up on Detroit's west side, so a lot of the hometown folk are going to be listening in Detroit. Attended Mumford High School, getting by with poor reading skills, non-existent study habits, and a lackluster work ethic, like millions of young black males. He was programmed angry during his senior year in high school. Emmanuel and his wife, now of 27 years, Sharon, became parents. They married. Both finished high school at a later time, a high school dropout, Emmanuel eventually took a job as a security guard at Mercy College of Detroit. Very pedestrian thus far.
 
-While at Mercy, the school made tuition available to all full-time employees. And here's where I think Emmanuel takes off. Recognizing the opportunity, he found himself working to complete high school in the evenings while working during the day. At 21 years of age, he began his freshman year at Mercy College and caught fire with a thirst for reading. That'll do it. His favorite areas of interest were psychology, history, political science. In two years, he earned an associate degree. The quote, "taste of achievement," end quote, hooked him. In just 18 additional months, and I'll tell you, it's like a drug. This high school dropout graduated with a 3.6 grade point average, a bachelor of arts degree in sociology. The anger had been replaced with a drive to do something about the dark conditions, the very inner city he grew up in. A couple of more years, he earned a master's degree in psychology from the University of Detroit. By now, he was a different person altogether. A candidate for U of D's doctoral program, he had additional schooling to support his growing family. In the first job as a parole officer for the state of Michigan, a slow transformation, a morphing, I guess, of the morphing of Emmanuel. His political ideals began to take shape. Nothing would be the same after that. And now, I guess, well, we're going to find out. I wonder if he would label himself Emmanuel McLittle. Welcome to McLittle. Welcome to the program. How are you?
+While at Mercy, the school made tuition available to all full-time employees. And here's where I think Emmanuel takes off. Recognizing the opportunity, he found himself working to complete high school in the evenings while working during the day. At 21 years of age, he began his freshman year at Mercy College and caught fire with a thirst for reading. That'll do it. His favorite areas of interest were psychology, history, political science. In two years, he earned an associate degree. The quote, "taste of achievement," end quote, hooked him. In just 18 additional months, and I'll tell you, it's like a drug. This high school dropout graduated with a 3.6 grade point average, a bachelor of arts degree in sociology. The anger had been replaced with a drive to do something about the dark conditions, the very inner city he grew up in. A couple of more years, he earned a master's degree in psychology from the University of Detroit. By now, he was a different person altogether. A candidate for U of D's doctoral program, he had additional schooling to support his growing family. In the first job as a parole officer for the state of Michigan, a slow transformation, a morphing, I guess, of the morphing of Emmanuel. His political ideals began to take shape. Nothing would be the same after that. And now, I guess, well, we're going to find out. I wonder if he would label himself. Emmanuel Little, welcome to- McLittle, Welcome to the program. How are you?
 
 [00:04:09] Emmanuel McLittle:  
 Good evening, Art. How are you? I'm glad to be here.
@@ -494,10 +494,22 @@ I don't. So, in other words, I don't care whether you live in Timbuktu or in Det
 I'm not as glad as me.
 
 [00:52:25] Art Bell:  
-But no, but I am. I do question your attitude about mixed marriages, and that's where we have our difference. Now, you say you have a lot of differences with Farrakhan. I don't. I don't see that you have that many differences. Well,
+But no, but I am. I do question your attitude about mixed marriages, and that's where we have our difference. Now, you say you have a lot of differences with Farrakhan. I don't. I don't see that you have that many differences.
 
 [00:52:39] Emmanuel McLittle:  
-Because Farrakhan, because you seem to look at surface. Okay, Farrakhan. You seem to look at surface, and you hear some of the things coming from me. That you hear some of the things coming from Louis Farrakhan.
+Well, because you-
+
+[00:52:39] Art Bell:  
+Farrakhan-
+
+[00:52:40] Emmanuel McLittle:  
+Because you- because you seem to look at surface.
+
+[00:52:42] Art Bell:  
+Okay, Farrakhan-
+
+[00:52:43] Emmanuel McLittle:  
+You seem to look at surface, and you hear some of the things coming from me. That you hear some of the things coming from Louis Farrakhan.
 
 [00:52:52] Art Bell:  
 Yes.
@@ -1036,7 +1048,7 @@ When did I? No,
 Or I,
 
 [01:18:47] Art Bell:  
-Or I. I'll even requalify that. What did I say that led you to believe that?
+All right, all right. I'll even requalify that. What did I say that led you to believe that?
 
 [01:18:51] Emmanuel McLittle:  
 Well, what I've been hearing is challenges to the decisions that I've made, and the seeking for contrast. And I say to you, well, you're going to be shocked.
@@ -1066,7 +1078,13 @@ You see though, I'm running the show.
 You're the one looking. I'm not looking.
 
 [01:19:26] Art Bell:  
-You're absolutely right. I'm running the show, and so I'm seeking people from Detroit, not for what you call contrast, but I thought rather to let you talk with the people from the exact same area that you came from, so that for what I presume to be the same reason that you publish Destiny Magazine,
+You're absolutely right. I'm running the show, and so I'm seeking people from Detroit, not for what you call contrast, but I thought rather to let you talk with the people from the exact same area that you came from.
+
+[01:19:41] Emmanuel McLittle:  
+For what reason?
+
+[01:19:41] Art Bell:  
+And so that for what I presume to be the same reason that you publish Destiny Magazine,
 
 [01:19:48] Emmanuel McLittle:  
 Which is in every state of the union.
@@ -2239,7 +2257,7 @@ No, I tend to agree with you
 For human beings.
 
 [02:25:27] Caller 14:  
-In that extent, I tend to agree with ask you a personal question?
+In that extent, I tend to agree with you. Um, could I ask you a personal question?
 
 [02:25:32] Emmanuel McLittle:  
 Yes, sir.

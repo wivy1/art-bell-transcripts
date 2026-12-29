@@ -167,13 +167,13 @@ Back now to Lori Toye. Lori, I have struggled all my life to understand the life
 I think that I understand the teachings. I'm not certain that any of us probably will ever understand it until we go through it ourselves. But I think it's a question that all of us have.
 
 [00:21:18] Art Bell:  
-All right. Let me try this. Since I sort of buy into the idea, and I do, of reincarnation, I
+All right. Let me try this. Since I sort of buy into the idea, and I do, of reincarnation, what-
 
 [00:21:26] Lori Toye:  
-Do too.
+I do too.
 
 [00:21:26] Art Bell:  
-What is okay? What is the process then that removes one eventually from the cycle? If you can lay it out in layman's words, what kind of growth has to occur?
+What is- okay, what is the process then that removes one eventually from the cycle? If you can lay it out in layman's words, what kind of growth has to occur?
 
 [00:21:38] Lori Toye:  
 Well, the way that I understand it is, it's spiritual growth that we learn to grow in love and compassion, and I think we're pretty low on the level there. But to learn to live with peace and respect for one another, that's what I understand, at least from the teachings that I've been given.
@@ -269,10 +269,16 @@ Okay, but they did explain. Now this might give some explanation. They talked ab
 Makes sense.
 
 [00:26:39] Lori Toye:  
-And that I would assume then are it have to be fairly large, to have that type of a trail. I I don't I'm not a scientist. All right, there is another.
+And that, I would assume then, Art, it'd have to be fairly large to have that type of a trail. I- I don't- I'm not a scientist.
 
 [00:26:49] Art Bell:  
-Okay, that's easy. There's another way to ask about it then. You have seen the effects of this asteroid hit, correct?
+All right, there is another-
+
+[00:26:49] Lori Toye:  
+I don't study these types of things, but-
+
+[00:26:50] Art Bell:  
+There- okay, that's easy. There's another way to ask about it then. You have seen the effects of this asteroid hit, correct?
 
 [00:26:58] Lori Toye:  
 Yes, and they went on to explain. the master teachers went on to explain that that after the impact of this asteroid on the Earth's surface, that it would throw off tectonic plates, and that that impact itself would be so jarring that it would totally upset the Ring of Fire because Nevada is close to the Ring of Fire, close to California.
@@ -1742,10 +1748,7 @@ No, neither do I really.
 I don't think that that's what the message is about anyway. I think it's really about...
 
 [01:56:43] Art Bell:  
-Well, for some people it is.
-
-[01:56:44] Art Bell:  
-For some people it is. I mean, they'll say, Oh my God, I've got to get to some place where it's safe.
+Well, for some people it is. For some people it is. I mean, they'll say, Oh my God, I've got to get to some place where it's safe.
 
 [01:56:49] Lori Toye:  
 Of course, of course. But also, also, it speaks to, you know, to the spiritual nature too, and you got to take it all together, all at once, in order to really comprehend it. That's not to sugarcoat the prophecies.
@@ -1814,13 +1817,22 @@ Maybe you're right, sir.
 I mean, that's the way I feel about it. That's why I mean you know we're according to her we're destined to drop off into the sea.
 
 [02:00:15] Art Bell:  
-No no no. Actually you didn't listen carefully. I think San Diego, she said, would in some form still be there, isn't that right, Lori? Mm-hmm.
+No no no. Actually you didn't listen carefully. I think San Diego, she said, would in some form still be there, isn't that right, Lori?
+
+[02:00:23] Lori Toye:  
+Mm-hmm.
 
 [02:00:23] Art Bell:  
 Did you hear that, sir?
 
 [02:00:24] Lori Toye:  
-Oh, that's correct. San Diego is one of the few California California towns that do remain after the times of changes. The Baja Peninsula does break up south of San Diego, but San Diego is one of the few California cities that remains intact after the times of changes.
+In fact, San Diego is one of the few California-
+
+[02:00:25] Caller 12:  
+Oh, that's encouraging.
+
+[02:00:27] Lori Toye:  
+California towns that do remain after the times of changes. The Baja Peninsula does break up south of San Diego, but San Diego is one of the few California cities that remains intact after the times of changes.
 
 [02:00:42] Art Bell:  
 Did you hear that, sir?

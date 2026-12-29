@@ -107,7 +107,19 @@ No, not at all. Not at all. So, but here's what I was thinking. There might be o
 Okay.
 
 [00:11:40] Art Bell:  
-And that would be we'd end up with all of these ravishing beauties looking 20 years younger. Yeah. In this super romantic environment. My God, you're going around the earth every, you know, getting a sunrise and sunset or whatever every 45 minutes, something like that. Mm-hmm. Incredibly romantic. I mean, the gals' expectations would be sky high, right?
+And that would be we'd end up with all of these ravishing beauties looking 20 years younger.
+
+[00:11:46] David Adair:  
+Yeah.
+
+[00:11:46] Art Bell:  
+In this super romantic environment. My God, you're going around the earth every, you know, getting a sunrise and sunset or whatever every 45 minutes, something like that.
+
+[00:11:58] David Adair:  
+Mm-hmm.
+
+[00:11:59] Art Bell:  
+Incredibly romantic. I mean, the gals' expectations would be sky high, right?
 
 [00:12:05] David Adair:  
 Yeah.

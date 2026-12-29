@@ -1176,13 +1176,19 @@ Have you ever heard of Saint Vincent of Lérins?
 Yes.
 
 [01:59:05] Caller 5 (Timothy):  
-Well, he had said that the way that we could tell what is the truth is that which has been believed everywhere, always, and by all.
+Well, he had said that the way that we could tell what is the truth is that which has been believed everywhere, always,
+
+[01:59:13] Malachi Martin:  
+Mm-hmm.
+
+[01:59:13] Caller 5 (Timothy):  
+And by all.
 
 [01:59:14] Malachi Martin:  
-And.
+Mm-hmm.
 
 [01:59:16] Caller 5 (Timothy):  
-At that time, no pope had ever claimed to be prime over all the other bishops.
+And at that time, no pope had ever claimed to be prime over all the other bishops.
 
 [01:59:22] Malachi Martin:  
 Yes, he had.

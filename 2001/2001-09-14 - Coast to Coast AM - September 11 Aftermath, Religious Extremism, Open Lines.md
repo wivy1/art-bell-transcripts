@@ -1020,7 +1020,7 @@ And that would be?
 Oh God, I want to say Evans or someone, but that you wouldn't even have him on your show, and I was very surprised.
 
 [01:09:08] Art Bell:  
-There is a very, very small list of people that I have on.
+There is a very, very small list of people that I don't have on.
 
 [01:09:12] Caller 17 (Sharon):  
 Yeah, and he's one of them.

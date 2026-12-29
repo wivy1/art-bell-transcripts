@@ -1082,7 +1082,13 @@ If you haven't been fortunate enough to go to a place like that, or live in the 
 Uh-huh. And I don't know that we fully measured, nor do we fully understand the long-term effects of such air breathing in and out every day, every day, every day. Right.
 
 [01:40:51] Paul Mayewski:  
-Well, without a doubt, I think that there is certainly clear evidence that changes in air quality have had a dramatic effect on human health, and that's in some cases it's air quality that we trap ourselves in within buildings, and but it's also air quality right outdoors, and it's not just in cities; it's downwind from industrial sources, downwind from large population areas, and in some cases, the chemicals are things that we understand fairly well, like nitric and acid and sulfuric acids that are part of acid rain. But some of these chemicals are also things which we don't understand, haven't even really started to measure as well yet. Things like lead in the atmosphere, which many people, well, which the medical field has demonstrated, have a dramatic effect on our nervous system.
+Well, without a doubt, I think that there is certainly clear evidence that changes in air quality have had a dramatic effect on human health, and that's in some cases it's air quality that we trap ourselves in within buildings, and but it's also air quality right outdoors, and it's not just in cities; it's downwind from industrial sources, downwind from large population areas, and in some cases, the chemicals are things that we understand fairly well, like nitric and acid and sulfuric acids that are part of acid rain. But some of these chemicals are also things which we don't understand, haven't even really started to measure as well yet. They include
+
+[01:41:34] Art Bell:  
+That's what I thought.
+
+[01:41:35] Paul Mayewski:  
+Things like lead in the atmosphere, which many people, well, which the medical field has demonstrated, have a dramatic effect on our nervous system.
 
 [01:41:47] Art Bell:  
 Well, I know, for example, that cancer rates in adult males, and this is very interesting, and this is non-smoking adult males that we're talking about here, since the Second World War have gone up 300%, 300% since the Second World War. That seems ah, keen to me.

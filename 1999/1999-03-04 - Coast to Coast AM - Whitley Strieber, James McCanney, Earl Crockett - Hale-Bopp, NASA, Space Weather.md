@@ -137,7 +137,13 @@ Well, something unimaginable, something that was nothing.
 Part of the so-called nonsensical physics-that's what I call it.
 
 [00:07:41] Art Bell:  
-Well, it is true that whenever you get a good physicist on the air, and I've had some of the best, you ask them about the Big Bang, and they say, "Oh yes." And you ask them, "Well then, how did it occur? From where did all of this come?" And there's a real long silence on the line, and they say, "Well, actually, that's you know that's something we don't know."
+Well,
+
+[00:07:42] James McCanney:  
+Physics of the ridiculous.
+
+[00:07:43] Art Bell:  
+It is true that whenever you get a good physicist on the air, and I've had some of the best, you ask them about the Big Bang, and they say, "Oh yes." And you ask them, "Well then, how did it occur? From where did all of this come?" And there's a real long silence on the line, and they say, "Well, actually, that's you know that's something we don't know."
 
 [00:08:06] Earl Crockett:  
 Well, that's where they say things like, "Well, that's a ridiculous question. That's like asking where is a mile north of the North Pole."
@@ -224,7 +230,13 @@ Yes, yes. That if we were to become aware of what was around the sun right now, 
 Oh, absolutely. And in fact, I'm amazed they've kept the bottle on this long. They have kept the cork on this one for 20 years.
 
 [00:14:27] Art Bell:  
-Kept the cork on what, guys? Yeah. Now we were discussing comets, but let's get- cut to the chase here. Kept the cork on what?
+Kept the cork on what, guys?
+
+[00:14:29] Whitley Strieber:  
+Yeah.
+
+[00:14:29] Art Bell:  
+Now we were discussing comets, but let's get- cut to the chase here. Kept the cork on what?
 
 [00:14:36] James McCanney:  
 Well, the basic thing we're talking about here are, is that comets are, an electrical plasma property around the nucleus, which is not a ice ball, but just an asteroidal body, rocky body, and it through electrical processes is dragging in the cometary tail,
@@ -1111,8 +1123,11 @@ Based on what?
 [00:53:08] Earl Crockett:  
 Based on their photo analysis.
 
-[00:53:10] Art Bell:  
-What material did you give them to analyze? Yes.
+[00:53:10] Whitley Strieber:  
+What material did you give them to analyze?
+
+[00:53:13] Art Bell:  
+Yes.
 
 [00:53:13] Earl Crockett:  
 Gave them the two photos that were available on the web.

@@ -674,13 +674,19 @@ Right,
 And that the actual letter that is the result of those eighteen sessions is posted on a website, the and the link is available through either my website or your.
 
 [01:21:59] Art Bell:  
-Yeah, I know we've got a link up tonight. Every time you're on, we murder your website, and then people say it's a conspiracy. You said I could see it, I can't see it. The website is down. It's nothing. You got it.
+Yeah, I know we've got a link up tonight. Every time you're on, we murder your website, and then people say it's a conspiracy. You said I could see it, I can't see it. The website is down. It's nothing.
+
+[01:22:07] Edward A. Dames:  
+No, no, we fixed that, Art.
+
+[01:22:08] Art Bell:  
+You got it fi- Oh, do you now?
 
 [01:22:09] Edward A. Dames:  
-Oh, do you? Yeah, we fixed that. So the letter went to Thomas Ridge, who's the new director for the Office of Homeland Security, and he's the former governor of Pennsylvania. And when it went to the FBI field office in Philadelphia, and to the FBI resident agent in State College, Pennsylvania, which is where very close to there, where the originator of the NBC Anthrax letter lives.
+Yeah, we, we fixed that. So the letter went to Thomas Ridge, who's the new director for the Office of Homeland Security, and he's the former governor of Pennsylvania. And when it went to the FBI field office in Philadelphia, and to the FBI resident agent in State College, Pennsylvania, which is where very close to there, where the originator of the NBC Anthrax letter lives.
 
 [01:22:34] Art Bell:  
-Oh, I'll be damned! Do you have fixed it?
+Oh, I'll be damned! You have fixed it.
 
 [01:22:37] Edward A. Dames:  
 And we also say to where he works.

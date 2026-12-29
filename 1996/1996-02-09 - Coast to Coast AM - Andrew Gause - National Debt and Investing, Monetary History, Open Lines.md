@@ -1280,7 +1280,13 @@ You want to do one more hour?
 Anytime.
 
 [01:20:51] Art Bell:  
-Can you? No, not anytime. Like right now.
+Can you? No, not anytime.
+
+[01:20:53] Andrew Gause:  
+Right now?
+
+[01:20:54] Art Bell:  
+Like right now.
 
 [01:20:54] Andrew Gause:  
 That's fine.

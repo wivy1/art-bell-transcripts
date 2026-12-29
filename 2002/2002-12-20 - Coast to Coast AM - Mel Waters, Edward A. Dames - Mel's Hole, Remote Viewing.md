@@ -743,7 +743,7 @@ Well, living things would be the one category that could continue to proliferate
 Anyway, this ice-nine in fiction does that. It can literally attach itself to all the water and render it impossible to deal with. I mean, it would be no longer water, and you can imagine a world without water.
 
 [00:32:03] Art Bell:  
-No, of course.
+Yeah, of course.
 
 [00:32:04] Mel Waters:  
 Well, scientists have speculated. You can go on the internet and search for like ice-nine.

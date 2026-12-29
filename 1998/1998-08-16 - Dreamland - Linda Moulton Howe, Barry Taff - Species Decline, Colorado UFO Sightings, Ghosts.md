@@ -1625,10 +1625,10 @@ Oh, oh yes, I'm familiar with the group. I get email from them, in copious amoun
 And you know, I mean, I made it clear, you know, on the show that you know I understand how science functions of replicating your data in controlled environments and you know the you know replicability the whole thing. When I said if this phenomena worked in accordance with the scientific method per se, we'd either and it never occurred we wouldn't be discussing it. If it occurred all the time, again it'd be no mystery, be part of our world. The fact that it occurs some of the time and not all the time tells us one very important thing, and that is we're ignorant.
 
 [02:49:11] Art Bell:  
-We're ignorant about a
+We're ignorant, huh?
 
 [02:49:12] Barry Taff:  
-Very powerful and dramatic aspect of the world we live in.
+About a very powerful and dramatic aspect of the world we live in.
 
 [02:49:17] Art Bell:  
 If in other words, if we were smart enough, sensitive enough to this phenomena, it would be your view that we could we would see its manifestation virtually any time.

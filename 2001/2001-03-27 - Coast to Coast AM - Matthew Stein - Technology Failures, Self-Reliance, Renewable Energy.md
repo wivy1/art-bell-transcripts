@@ -644,10 +644,22 @@ Okay. Okay, I transferred it. I transferred it into my urine. In fact, I didn't 
 So really, you should say then you eliminated the energy.
 
 [00:41:01] Caller 6:  
-Right. I trapped it and then eliminated it through the toilet. And when I flushed, it didn't flush.
+Right. I trapped it and then eliminated it through the
+
+[00:41:04] Art Bell:  
+Yeah, yeah.
+
+[00:41:05] Caller 6:  
+Toilet. And when I flushed, it didn't flush. And so-
 
 [00:41:08] Art Bell:  
-And so that's all that was in there. I mean, yeah, you didn't put anything else.
+That's all that was in there. I mean,
+
+[00:41:10] Caller 6:  
+Yeah.
+
+[00:41:11] Art Bell:  
+You didn't put anything else.
 
 [00:41:12] Caller 6:  
 Nope. Nothing different. Same thing I've been doing for four months, and I had to call Roto-Rooter. I spent all day or all night last night and all day today until about 2 o'clock, plunging and sticking things in there and trying to get it to drain and everything you could imagine, and nothing was working. So they came in and spent about an hour with their big-
@@ -1148,13 +1160,25 @@ Have you eaten bugs?
 No, but I have eaten forage for plants. To be honest with you, I-
 
 [01:40:56] Art Bell:  
-Would you eat a bug? Have you seen Survivor on TV? Yeah. Have you seen those big ugly? Oh, you haven't seen it.
+Would you eat a bug? Have you seen Survivor on TV?
+
+[01:40:59] Matthew Stein:  
+Yeah.
+
+[01:41:00] Art Bell:  
+Have you seen those big ugly-
+
+[01:41:00] Matthew Stein:  
+No, I haven't seen it.
+
+[01:41:02] Art Bell:  
+Oh, you haven't seen it.
 
 [01:41:03] Matthew Stein:  
-No,
+No, but-
 
 [01:41:03] Art Bell:  
-But well, they have these big ugly, gushy, horrible worms that they had to eat. I mean, if you had to, could you eat one of those?
+Well, they have these big ugly, gushy, horrible worms that they had to eat. I mean, if you had to, could you eat one of those?
 
 [01:41:13] Matthew Stein:  
 Yeah, if I had to, but you know, to be honest with you, some of the advice in my book-things like if you got these worms, if you dry them up and pound them up and put them in kind of like some stew-they're really not too bad.
@@ -2366,7 +2390,13 @@ It is indeed. Remember, international line, folks. Give it a shot. Check my webs
 Oh, now isn't this interesting? The engineer at KPUA, Glenn, in Hawaii, Mountain View, Hawaii, has just sent me a fast blast saying, "Hey Art, 10.085 megahertz, loud and clear in Hawaii. Note: second low signal blast halfway between the loud bursts." I'll be damned! That's the same as it was on 3.39. It's not strong enough here where I am to be hearing the second burst. Although I haven't run the beam all the way around. I haven't run the log periodic all the way around. But if they're hearing this very strongly in Hawaii, then I hope somebody in Alaska will quickly check 10.085 megahertz and see how loud it is in Alaska. This is really interesting. Looks like we've got them again, folks. It's the same signal. There's no question about it, and what I just got from this engineer in Hawaii confirms that. Wouldn't surprise me a bit. Have you taken a look at the solar numbers? Could they resist toying about with the ionosphere churned up as it is right now? Oh my! Wildcard line, you're on the air. Hello.
 
 [02:36:22] Caller 18:  
-Great, Art. Yes. MindSpring Earth. What happened? Are you not advertising that anymore? I want to get it.
+Great. Art?
+
+[02:36:24] Art Bell:  
+Yes.
+
+[02:36:24] Caller 18:  
+MindSpring Earth. What happened? Are you not advertising that anymore? I want to get it.
 
 [02:36:28] Art Bell:  
 Oh, you want to get what?
@@ -2666,7 +2696,13 @@ It's cute. I had a dream that I have to tell you about.
 Okay. Okay. You know, I've got to do a show on dreams soon because I've been having a lot of really weird dreams lately.
 
 [02:43:26] Caller 21:  
-So have I. Really weird. Earthquake.
+So have I.
+
+[02:43:27] Art Bell:  
+Really weird.
+
+[02:43:27] Caller 21:  
+This is about an earthquake.
 
 [02:43:28] Art Bell:  
 Oh.
@@ -2735,7 +2771,13 @@ Sarin nerve gas-
 During the Gulf War. There.
 
 [02:45:06] Art Bell:  
-Oh yes. Uh huh. Well, they were. Listen, there were exposures to all kinds of things, and I suspect sarin.
+Oh yes. Uh huh. Well, they were. Listen, there were exposures to all kinds of things,
+
+[02:45:12] Caller 22 (Tim):  
+Oh yeah.
+
+[02:45:12] Art Bell:  
+And I suspect sarin.
 
 [02:45:14] Caller 22 (Tim):  
 Yeah,

@@ -631,7 +631,7 @@ I wish you were on the radio more.
 Thank you.
 
 [01:14:03] Caller 14 (Maggie):  
-Anyway, my story is about my best friend. He was 47, and he died suddenly. He was also in an anoxic coma. That means he had been without oxygen.
+Anyway, my story is about my best friend. He was 47, and he died suddenly. He was also in an anoxic coma. That means he had been without oxygen for too long.
 
 [01:14:19] Art Bell:  
 Right. So, brain dead or partially brain dead?

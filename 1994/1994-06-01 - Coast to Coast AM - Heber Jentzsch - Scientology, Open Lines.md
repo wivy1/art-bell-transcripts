@@ -3330,7 +3330,7 @@ Because most cases of what they refer to as blood poisoning is actually a staphy
 Oh, that was actually the staph infection.
 
 [03:13:42] Caller 42:  
-That was a staph infection, and it doesn't come in clusters. But what happens is that every once in a while they have a statistical cluster.
+That was a staph infection, and it doesn't come in clusters. But what happens is that every once in a while they have a statistical cluster. You know, it doesn't always come in clusters.
 
 [03:13:50] Art Bell:  
 Statistical? Yeah, that's right. That's what they're calling it-a statistical cluster.

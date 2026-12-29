@@ -739,7 +739,7 @@ You are familiar, of course, with what occurred to John Mack, Professor.
 Oh yes,
 
 [00:55:09] Art Bell:  
-Harvard. And they virtually keel hauled him, and he, by the skin of his teeth, held on to his job.
+Harvard. And they virtually keel hauled him, and he, by the skin of his teeth, held on to his job, but it was horrible.
 
 [00:55:18] Alan Vaughan:  
 Yeah, I think the president of Harvard, as I recall, said, "Well, this is really an issue of academic freedom." And so that saved the day. But you know, if that Lynch Committee had had their way, it would have been the beginning of the Black Ages, the Dark Ages again.

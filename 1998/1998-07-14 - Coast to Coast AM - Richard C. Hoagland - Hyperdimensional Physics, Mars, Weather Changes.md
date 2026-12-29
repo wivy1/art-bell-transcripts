@@ -2171,20 +2171,29 @@ I thought it was a very good article, and
 [02:08:39] Richard C. Hoagland:  
 I heard I was even mentioned.
 
+[02:08:40] Caller 8 (Richard):  
+Yeah, they mentioned you too.
+
 [02:08:40] Art Bell:  
-Yeah, yeah, you were. As a matter of fact, that's right. I don't know. I'm more interested in the demographics. In other words, you wouldn't normally presume that, say, a lot of old ladies would go and buy a Penthouse, right? True. So when they get all the figures together after the month, it'll be interesting to see the demographics of their sales.
+Yeah, you were. As a matter of fact, that's right. I don't know. I'm more interested in the demographics. In other words, you wouldn't normally presume that, say, a lot of old ladies would go and buy a Penthouse, right? True. So when they get all the figures together after the month, it'll be interesting to see the demographics of their sales.
 
 [02:09:01] Caller 8 (Richard):  
-Uh-huh. Yes, I agree. I agree. All right. Well, let's shift gears for a second here, Richard. I'd like to ask you what do we know about the Phoenix Lights, you know, on March 13th and subsequent nights, and also, there was a UPN show. I'm sure everybody's pretty familiar with, where they put forth some kind of a hologram theory. Or yeah. You know what I'm talking about? Hologram.
+Uh-huh. Yes, I agree. I agree. All right. Well, let's shift gears for a second here, Richard. I'd like to ask you what do we know about the Phoenix Lights, you know, on March 13th and subsequent nights, and also, there was a UPN show. I'm sure everybody's pretty familiar with, where they put forth some kind of a hologram theory. Or yeah. You know what I'm talking about?
+
+[02:09:26] Art Bell:  
+Hologram.
 
 [02:09:26] Richard C. Hoagland:  
-Total baloney.
-
-[02:09:27] Caller 8 (Richard):  
-Okay.
+Total baloney, okay?
 
 [02:09:28] Art Bell:  
-Yep. All right. But his first question. We don't have a lot of time, Richard. Yep. We are down line from the Phoenix Lights a long way now. What do we know?
+Yep. All right. But his first question. We don't have a lot of time, Richard.
+
+[02:09:32] Richard C. Hoagland:  
+Yep.
+
+[02:09:32] Art Bell:  
+We are down line from the Phoenix Lights a long way now. What do we know?
 
 [02:09:38] Richard C. Hoagland:  
 Well, we know that something physical appeared to tens of thousands of people. Linda's had a lot of interviews. I've talked at great length with Dilettoso and Mike Tanner and other folks. We know they were not flares, all right. We now have an astronomer who was the former scientist. He was kind of my equivalent at CNN, who went to Phoenix, conducted his own investigation, and has come to an independent conclusion of any of us that in fact there was something real, physical in the skies over Phoenix, and it was obviously operating on some kind of physics that is not currently known. Now, was it ours or was it theirs? There is evidence in both directions, and one of the things I'm going to present at the dinner on Monday night, the 20th, is evidence that that Washington was in the loop, and there was a lot of phone calls and a lot of reaction to whatever took place over Phoenix. We have had a number of people over the years are breaking cover, and kind of revealing things that they probably shouldn't.

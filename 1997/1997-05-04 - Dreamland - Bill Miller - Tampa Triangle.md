@@ -414,10 +414,10 @@ Sure.
 And she was sitting. In fact, this happened right around the corner from my sister's house. This happened in the early '50s. She was sitting in her easy chair and just went up in smoke, and the amazing thing was that there was there wasn't a lot of smoke that came out of the apartment or anything. None of the furnishings were damaged, and all that was left was her foot. Everything else was what? Yeah, all that was left with it when the firemen came in. Her landlord did smell smoke in the morning, finally, but it wasn't like it was. In fact, the landlord thought that the insulation on the irrigation pump had overheated, or you know, had burned through, and so it wasn't a major smoke that she was smelling. And so when they finally opened the door to Mary Hardy Reeser's apartment and went inside, they found this burned easy chair
 
 [00:30:33] Art Bell:  
-And
+Ah.
 
 [00:30:34] Bill Miller:  
-A foot and nothing more.
+And a foot and nothing more.
 
 [00:30:36] Art Bell:  
 Sounds exactly like what I described to you.

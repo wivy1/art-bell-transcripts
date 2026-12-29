@@ -1681,10 +1681,16 @@ Yeah. Well, gosh, I'm just a southern girl born and raised on the island.
 Okay, would you turn your radio off for me in the background, please?
 
 [02:32:54] Caller 15:  
-Please turn the radio off in the background.
+Can you turn the radio off in the background?
 
 [02:32:58] Art Bell:  
-There you go. You know, I get better. I get a better connection to Guam across the date line than I sometimes get over the hill to Las Vegas. I can't believe it.
+There you go. You know, I get better.
+
+[02:32:59] Caller 15:  
+And so
+
+[02:32:59] Art Bell:  
+I get a better connection to Guam across the date line than I sometimes get over the hill to Las Vegas. I can't believe it.
 
 [02:33:04] Caller 15:  
 That's because we're in the future.

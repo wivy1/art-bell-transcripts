@@ -1267,13 +1267,19 @@ Oh yeah,
 Very snowy. My superpower is that I get to hit get parking spaces open for me. No matter where I go, I get the closest non handicapped spot to the door that I'm going. They just open up for me. People that drive with me don't believe it, and they see it happen over and over again.
 
 [01:17:33] Art Bell:  
-All right, all right. Here's the question for you. Then, do you think that you, in other words, you know where you're going? All right.
+All right, all right. Here's the question for you. Then, do you think that you, in other words, you know where you're going, all right?
 
 [01:17:42] Caller 20 (Chuck):  
 Right.
 
 [01:17:43] Art Bell:  
-So prior to getting there, you may be pushing somebody who has one of those close parking spots into leaving early by some really devious method.
+So
+
+[01:17:43] Caller 20 (Chuck):  
+Right.
+
+[01:17:43] Art Bell:  
+Prior to getting there, you may be pushing somebody who has one of those close parking spots into leaving early by some really devious method.
 
 [01:17:56] Caller 20 (Chuck):  
 Close, sir. Very close. What I do is I use the law of attraction to get somebody to leave, and I developed after I read The Secret by Rhonda Byrne.

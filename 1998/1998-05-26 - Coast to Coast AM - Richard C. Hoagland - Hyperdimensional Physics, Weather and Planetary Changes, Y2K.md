@@ -428,13 +428,13 @@ Greenberg is what I would call an obsessive compulsive.
 He's a mathematician, a professor at the University of Washington.
 
 [00:29:06] Richard C. Hoagland:  
-But you had a physicist on the other night. It turned out not to be a physicist. It turned out to be a psychiatrist.
+But you had a physicist on the other night. It turned out not to be a physicist. It turned out to be a psychiatrist. All right?
 
 [00:29:11] Art Bell:  
-All right. Well, no, you
+Well, no, he-
 
 [00:29:11] Richard C. Hoagland:  
-Didn't know the fine structure constant.
+Who didn't know the fine structure constant.
 
 [00:29:13] Art Bell:  
 He did not say he was a degreed physicist.
@@ -515,13 +515,25 @@ Well they tried.
 It wouldn't make. They've tried and they have failed. As we'll get on later in the morning, it wouldn't make a darn bit of difference because the geometry is irrespective of Cydonia, it stands on its own. It has an historical database, broad and wide and deep, and it is predictive in terms of things we can observe in the universe around us.
 
 [00:33:24] Art Bell:  
-But Richard, that's some of the stuff I want to talk about tonight. Right, but doesn't a mathematical argument on the other side of the Cydonia question saying these things are not at all natural? And here is the math.
+But Richard-
+
+[00:33:24] Richard C. Hoagland:  
+And that's some of the stuff I want to talk about tonight.
+
+[00:33:25] Art Bell:  
+Right, but doesn't a mathematical argument on the other side of the Cydonia question saying these things are not at all natural, and here is the mathematical proof, doesn't that deserve examination?
 
 [00:33:36] Richard C. Hoagland:  
-No, what he doesn't deserve examination is that if you find this geometry, he can prove with his mathematical tools, yes, that it can be just chance.
+No, what he is saying is that if you find this geometry, he can prove with his mathematical tools-
+
+[00:33:43] Art Bell:  
+Yes.
+
+[00:33:43] Richard C. Hoagland:  
+That it can be just chance. And maybe he can.
 
 [00:33:46] Art Bell:  
-And well, if he can prove that,
+Well, if he can prove that-
 
 [00:33:48] Richard C. Hoagland:  
 The fact is that just because I prove a pattern could be due to chance doesn't make it due to chance.
@@ -533,10 +545,10 @@ Well, everybody shoves around numbers, though. I remember before the last examin
 The problem with Greenberg is he's still stuck back at the water's edge. You know, he is not acknowledging at all that, for instance, one of the key geometric numbers that comes out of this Cydonia work is 19.5. That number, that angle, is showing up over and over and over again in fields of inquiry light years from Cydonia. I don't. I don't necessarily disprove that. Generate that geometry is irrelevant to what that geometry can be used to predict. And the fact that that geometry predicts fundamental astrophysical phenomenon, which we now observe, such as major vorticular cyclonic activity at 19.5 latitude on planets ranging from Jupiter, Neptune, you know, peak latitude of sunspots. There are star spots. You know that other stars have sunspots.
 
 [00:35:28] Art Bell:  
-Oh, sure they do. Well, you
+Well, sure they do.
 
 [00:35:29] Richard C. Hoagland:  
-Say that now because of the benefit of 1990 science. But many, many years ago, there were major debates in the astronomical community: did other stars, like our sun, our star, have solar cycles, have stellar cycles? Did they have spots? And people like Wilson at Mount Wilson, and Bob Jastrow, and there's a gal whose name I forget at Harvard, have spent a lot of their careers measuring now with very subtle, powerful techniques, indirect techniques, the spottedness of other stars.
+Well, you say that now because of the benefit of 1990 science. But many, many years ago, there were major debates in the astronomical community: did other stars, like our sun, our star, have solar cycles, have stellar cycles? Did they have spots? And people like Wilson at Mount Wilson, and Bob Jastrow, and there's a gal whose name I forget at Harvard, have spent a lot of their careers measuring now with very subtle, powerful techniques, indirect techniques, the spottedness of other stars.
 
 [00:36:03] Art Bell:  
 Well, why not? I mean, wouldn't the basic physics involved in a star probably be the same?
@@ -653,10 +665,16 @@ This is a danger of theory outstripping observation. Now, let's get back to this
 Think they could hit you with a laser?
 
 [00:48:32] Richard C. Hoagland:  
-Probably. You hear that, guys? Now, now, Art. Anyway, I want to get rid of the
+Probably.
+
+[00:48:33] Art Bell:  
+You hear that, guys?
+
+[00:48:35] Richard C. Hoagland:  
+Now, now, Art. Anyway, I want to get rid of the higher desert, huh?
 
 [00:48:40] Art Bell:  
-Higher desert, huh?
+Does-
 
 [00:48:41] Richard C. Hoagland:  
 Anyway, they were supposed to conduct their own gravity experiment, and this was back in '95.

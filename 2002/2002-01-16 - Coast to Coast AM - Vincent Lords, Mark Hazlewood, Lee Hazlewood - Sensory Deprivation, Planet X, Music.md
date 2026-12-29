@@ -206,10 +206,16 @@ Yes.
 Oh, Vincent, you said you do have a computer though? You have a hard time spending time near it.
 
 [00:15:50] Vincent Lords:  
-Right. I mean, it crashes all the time. It.
+Right. I mean, it crashes all the time. It-
+
+[00:15:53] Art Bell:  
+Do you think that you-
+
+[00:15:53] Vincent Lords:  
+Just acts weird.
 
 [00:15:54] Art Bell:  
-You think there's some way you could keep it going long enough to get me a photograph?
+Do you think there's some way you could keep it going long enough to get me a photograph?
 
 [00:15:58] Vincent Lords:  
 There's actually a photograph on my website.
@@ -901,8 +907,8 @@ You've heard this from NASA?
 [00:52:49] Mark Hazlewood:  
 No, I have heard from someone else. It's simply hearsay that has spoken to someone who was in NASA that they said they know about it absolutely. Two things they know for sure: it's inbound, it's going to pass late May, early June. That's absolutely what they know. What they're speculating is that it will cause a pole shift this time, and if that happens, there's speculation is two thirds of the population will perish within that hour of the shift. Other than
 
-[00:53:24] Art Bell:  
-One hour?
+[00:53:23] Art Bell:  
+Within- within one hour?
 
 [00:53:25] Mark Hazlewood:  
 Within one hour, the shift will take anywhere from 45 minutes to an hour. The rest of the speculation goes within six months after that. Two thirds of that third will perish because exposure to the elements and starvation. So we're looking at 10% of the population if this scenario does hold up. But I would suggest, you know, given all that, that there's only one in a hundred people own a computer in this world. How hard would it be if you were informed, you know, that you live on the railroad tracks. The train is coming, and you're informed how to get off the tracks and where to go to be safe. There's a lot of safe places to be,
@@ -1079,10 +1085,16 @@ Okay. Mid-'70s, there was starting of an increase of volcanism and seismic activ
 Deep quakes are interesting. There was one down off the coast of South America a few years ago. It was really, really interesting. It was like 800 and something miles deep. That's really deep, and it was felt all the way across North America. You know, I mean, that's incredible. One of the deepest quakes ever recorded. I'm remembering that.
 
 [01:10:12] Mark Hazlewood:  
-There's also the weather changes that has happened in the last seven years, which everyone is aware of. Now, when you talk about weather alone, I suppose you could blame it on global warming. But when you're talking about the combination of the uptick of volcanism and seismic activity and weather, in combination, which the major media is not letting out. Good point. Putting this together, it's a
+There's also the weather changes that has happened in the last seven years, which everyone is aware of. Now, when you talk about weather alone, I suppose you could blame it on global warming. But when you're talking about the combination of the uptick of volcanism and seismic activity and weather, in combination, which the major media is not letting out.
+
+[01:10:40] Art Bell:  
+Good point.
+
+[01:10:40] Mark Hazlewood:  
+Not putting this together.
 
 [01:10:41] Art Bell:  
-Good point.
+It's a good point.
 
 [01:10:42] Mark Hazlewood:  
 It does not make any sense at all. And Earth is not being singled out. Every planet in this solar system is experiencing some significant changes. I don't know if you've noticed that Saturn is a lot brighter. Our moon is developing an atmosphere. Mars is called a dust storm, an unprecedented dust storm. That is true. The solar cycles are way out of sync. Oh, way out. The ancient Egyptians identified all the solar cycles we know about, plus another major one.
@@ -1226,7 +1238,7 @@ Yeah, goes down like matchsticks, basically, in a big quake. Yeah. A dome, a dom
 Yeah. In fact, just in the last three weeks, I've run across a website that you, if someone could ask about, because I can't rattle off the top of my head, where people are building rammed earth dome homes for just $1,000. I mean, they're just taking earth. They're putting in sandbags. They're putting barbed wire to hold it together, and then finishing it off. And they look like beautiful little hobbits, you know. And not spending much money doing it. That's the point here, because not everyone.
 
 [01:23:29] Art Bell:  
-I've seen some new domes here in Pahrump, where I live. They're building some dome houses. It's kind of neat. And gee, I wonder if this is why they're doing it.
+You know, it's interesting. I've seen some new domes here in Pahrump, where I live. They're building some dome houses. It's kind of neat. And gee, I wonder if this is why they're doing it.
 
 [01:23:42] Mark Hazlewood:  
 Well, whether it's the reason or not, they're perhaps they're acting instinctively, and they're just doing the right thing without knowing the reason why. For you, you don't need to know the reason why really for the up and coming events. I mean, there's been survivalists that have been gathering together for years, and they just know something's going to happen here. And they're following their instincts.
@@ -1754,7 +1766,13 @@ Yeah, I've waited 40 years. I way back in college began to read the works of Imm
 Well, now wait a minute. I now see that's kind of a you took off right at the very end into sort of a different territory. But what do you mean if we don't straighten up? The way I'm hearing this, this is on the way. It is, and whether we straighten up or we don't straighten up, it's toast time.
 
 [01:58:34] Caller 6 (Michael):  
-No, it's a little bit more complex than that. Is it? There is. In other words, the event that's coming is basically if we here how we say do what's necessary in ourselves to prepare for the coming. Yes. Then the outworking will actually be beneficial. I think Mark alluded to that.
+No, it's a little bit more complex than that. Is it? There is. In other words, the event that's coming is basically if we here how we say do what's necessary in ourselves to prepare for the coming.
+
+[01:58:58] Art Bell:  
+Yes.
+
+[01:58:58] Caller 6 (Michael):  
+Then the outworking will actually be beneficial. I think Mark alluded to that.
 
 [01:59:04] Art Bell:  
 He did. Yes, but that's at the other side of nevertheless two-thirds of the population going.

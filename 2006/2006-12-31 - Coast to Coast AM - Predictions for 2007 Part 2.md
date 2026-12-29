@@ -1809,7 +1809,7 @@ Into it.
 Yeah, but I think the United States, before we would get into a ground battle with North Korea,
 
 [02:03:05] Caller 45 (Bob):  
-They'll fry them. I think he will.
+He'll fry them. I think he will.
 
 [02:03:07] Art Bell:  
 I believe that.

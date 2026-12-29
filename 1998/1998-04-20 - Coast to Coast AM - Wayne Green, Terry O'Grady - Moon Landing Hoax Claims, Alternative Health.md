@@ -1518,7 +1518,13 @@ Yep. Repeating sounds. Repeating the sound of words. Of course, it was in Japane
 Well, I know. So what is we get a little ohayo gozaimasu from the plant or something? I mean, what did it say?
 
 [01:14:00] Wayne Green:  
-Well, it started out just making a regular sound, and then the woman kept repeating the word, and the plant adapted to repeating that word. You know, you interviewed the woman who had a transplant, and who
+Well, it started out just making a regular sound, and then the woman kept repeating the word, and the plant adapted to repeating that word.
+
+[01:14:16] Art Bell:  
+That's hard, very hard to believe.
+
+[01:14:16] Wayne Green:  
+But you know, you interviewed the woman who had a transplant, and who
 
 [01:14:23] Art Bell:  
 Oh yes.

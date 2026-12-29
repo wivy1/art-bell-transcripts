@@ -248,7 +248,13 @@ Yes, Dave.
 Well, unlike a couple callers ago, I choose not to be lowered in that hole. But anyways, I was calling to find out if you've heard any other additional information on Mel's hole.
 
 [00:31:34] Art Bell:  
-Well, if you'll just wait 15 minutes, Mel Waters, or 20 minutes, Mel Waters will be here, and so not only will we find out about Mel's Hole, but we'll find out about this new incredible hole that he has been led to.
+Well, if you'll just wait 15 minutes, Mel Waters, or 20 minutes, Mel Waters will be here.
+
+[00:31:43] Caller 4 (Dave):  
+I'll do that.
+
+[00:31:43] Art Bell:  
+And so not only will we find out about Mel's Hole, but we'll find out about this new incredible hole that he has been led to.
 
 [00:31:50] Caller 4 (Dave):  
 Well, that sounds good because the last time I caught anything, it was just on the Best of Art Bell when you were probably out of town or something.
@@ -1634,16 +1640,22 @@ Right?
 That there's been a lot of differences made in that area, and none of these. See, you get a really good picture on the TerraServer.
 
 [01:22:10] Art Bell:  
-Well, yeah, pretty good. You
+Well, yeah, pretty good.
 
-[01:22:12] Mel Waters:  
-Could see, you could basically see a car on the road with the TerraServer.
+[01:22:11] Mel Waters:  
+You could see, you could basically see a car on the road with the TerraServer.
 
 [01:22:16] Art Bell:  
 Yeah, yeah,
 
 [01:22:17] Mel Waters:  
-That's from the satellite. So I mean, you'd see a hole, you'd see outbuildings, you.
+That's from the satellite. So I mean,
+
+[01:22:18] Art Bell:  
+That's right.
+
+[01:22:18] Mel Waters:  
+You'd see a hole, you'd see outbuildings, you.
 
 [01:22:20] Art Bell:  
 All right, all right. Let's direct people again. Let's say it again. So listeners who want to go to TerraServer right now and help us out, tell them where to go again.
@@ -1808,7 +1820,13 @@ And said, you know what, Art, you're right. Normal time travel could not explain
 And that is
 
 [01:31:02] Art Bell:  
-A parallel universe. That is to say, a universe in which similar things occurred, but with very different outcomes. And a lot of our best scientific minds now, Mel, are saying that indeed that could very well be the case. You know, there could be a universe in which the Nazis won the war, and so there could be a universe in which the dime that you came to be in possession of on that
+A parallel universe.
+
+[01:31:06] Mel Waters:  
+Hmm.
+
+[01:31:07] Art Bell:  
+That is to say, a universe in which similar things occurred, but with very different outcomes. And a lot of our best scientific minds now, Mel, are saying that indeed that could very well be the case. You know, there could be a universe in which the Nazis won the war, and so there could be a universe in which the dime that you came to be in possession of on that
 
 [01:31:33] Mel Waters:  
 So the B on it might have stood for Berlin.
@@ -3491,10 +3509,16 @@ Well, there may be a relationship, obviously.
 Now, and so that I'm going to look at.
 
 [02:41:11] Art Bell:  
-But I mean, what do you want in email? Do you want some support? Do you want? Oh, yeah. You're going to get media contacts.
+But I mean, what do you want in email? Do you want some support? Do you want-
+
+[02:41:14] Mel Waters:  
+Oh, yeah.
+
+[02:41:15] Art Bell:  
+You're going to get media contacts. You're gonna-
 
 [02:41:16] Mel Waters:  
-What I really want is the people that have good, serious opinions about this, that understand some of this. That I described a lot of things that occurred. I don't understand any of them. I only described them. You know, I mean, going back to what I started with, talking about Ellensburg and bringing it up to today.
+Well, I- what I really want is this: the people that have good, serious opinions about this, that understand some of this. That I described a lot of things that occurred. I don't understand any of them. I only described them. You know, I mean, going back to what I started with, talking about Ellensburg and bringing it up to today.
 
 [02:41:38] Art Bell:  
 Yeah, I am. Well, I get it. I'll put it out. You want somebody who might understand all of this,

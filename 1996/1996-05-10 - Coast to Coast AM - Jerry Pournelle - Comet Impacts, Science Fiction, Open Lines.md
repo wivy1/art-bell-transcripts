@@ -389,7 +389,13 @@ Huh.
 Very strange.
 
 [00:36:07] Jerry Pournelle:  
-That is very strange, and I must say that I haven't seen a bit of it. Mm-hmm. I'm astonished.
+That is very strange, and I must say that I haven't seen a bit of it.
+
+[00:36:11] Art Bell:  
+Mm-hmm.
+
+[00:36:12] Jerry Pournelle:  
+I'm astonished.
 
 [00:36:14] Art Bell:  
 Doctor, what do you think the possibility or probability is that there is extraterrestrial life, anybody, anywhere, other than ourselves?
@@ -527,7 +533,13 @@ Yeah, yeah, it could be.
 There have been a couple, there are a couple things I want to talk to you about. One is something that I've noticed doing talk radio over the years, and that is things are quickening socially, economically, politically, almost every way you can imagine. Even earth changes, earthquakes, and all the rest of it. There seems to be more of it all going on, and it seems to be happening faster. So we're headed, it seems, like some toward some sort of change.
 
 [00:46:09] Jerry Pournelle:  
-It could be, of course, as you get more people and you get the communications are better, of course. I mean, when I was a young man, they had a big tornado in Tupelo, Mississippi. I was in Memphis, and we saw people being brought up to the Memphis hospitals on flatcars from the railroad. There were that many, but nationally, almost nobody knew about it. Today, that would be on television if you see what I mean. I certainly did. Yeah, I think you're right. The pace of bizarre happenings is picking up. It is also the case that more of them get reported.
+It could be, of course, as you get more people and you get the communications are better, of course. I mean, when I was a young man, they had a big tornado in Tupelo, Mississippi. I was in Memphis, and we saw people being brought up to the Memphis hospitals on flatcars from the railroad. There were that many, but nationally, almost nobody knew about it. Today, that would be on television if you see what I mean.
+
+[00:46:46] Art Bell:  
+I certainly do.
+
+[00:46:46] Jerry Pournelle:  
+Well, yeah, I think you're right. The pace of bizarre happenings is picking up. It is also the case that more of them get reported.
 
 [00:46:57] Art Bell:  
 It's true. How do you feel? You'll recall the Unabomber and his manifesto, which call which decry technology and the march of technology and the fact that we're not keeping up with technology and it will eventually ruin civilization. How do you feel about that?
@@ -545,10 +557,16 @@ If you, one of my friends is Wendell Berry, who is a farmer in Kentucky and wrot
 In a sense, we have.
 
 [00:48:05] Jerry Pournelle:  
-And the American people are not. You know, if you could conserve your way into prosperity, Bangladesh would be the richest nation on earth. Mm-hmm.
+And the American people are not. You know, if you could conserve your way into prosperity, Bangladesh would be the richest nation on earth.
 
-[00:48:13] Art Bell:  
-Let's take a few phone calls and let the audience ask you some questions. Are you up for that?
+[00:48:11] Art Bell:  
+Mm-hmm. Let's take a few phone calls and let the audience ask you some questions.
+
+[00:48:18] Jerry Pournelle:  
+Sure.
+
+[00:48:18] Art Bell:  
+Are you up for that?
 
 [00:48:19] Jerry Pournelle:  
 Sure.
@@ -3398,7 +3416,13 @@ Great.
 And I hope you don't file him away too deep. Hope he comes back.
 
 [03:02:58] Art Bell:  
-Well, hey, I don't do that. Listen, what do you think about? What do you think? Let me ask you. Uh huh. What you think the outcome of Doctor Mitchell and Hoagland together will be?
+Well, hey, I don't do that. Listen, what do you think about? What do you think? Let me ask you.
+
+[03:03:05] Caller 48 (Sampson):  
+Uh-huh.
+
+[03:03:05] Art Bell:  
+What you think the outcome of Doctor Mitchell and Hoagland together will be?
 
 [03:03:13] Caller 48 (Sampson):  
 Well, to be honest with you, Art, I'm not quite the Hoagland fan that you are, but

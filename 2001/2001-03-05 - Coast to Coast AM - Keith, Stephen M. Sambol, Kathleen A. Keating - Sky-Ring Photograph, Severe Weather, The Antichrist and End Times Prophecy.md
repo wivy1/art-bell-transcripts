@@ -2441,7 +2441,19 @@ Kathleen. I couldn't get on your site tonight.
 You and a few thousand others.
 
 [02:15:08] Caller 7:  
-I know. I've been listening the whole time. So what I did is I did some faithful internet searching. Mhm. And don't give the name. I'm not going to give the name.
+I know. I've been listening the whole time. So what I did is I did some faithful internet searching.
+
+[02:15:15] Kathleen A. Keating:  
+Mhm.
+
+[02:15:16] Caller 7:  
+And-
+
+[02:15:17] Art Bell:  
+Don't give the name.
+
+[02:15:18] Caller 7:  
+I'm not going to give the name.
 
 [02:15:19] Art Bell:  
 Thank you.
@@ -3257,10 +3269,22 @@ Can you hook me up with him, Kathleen?
 You bet. I'll be talking to him tomorrow, Art.
 
 [02:54:21] Art Bell:  
-Would you please get contact information for him and get him to me, or get it to me? All right, thank you. Caller, very quickly. Yeah.
+Would you please get contact information for him and get him to me,
 
-[02:54:30] Caller 17 (Marlene):  
-Art, there's been some talk here over another radio show during the day, the Morning Express, and they've talked. Some callers have called in, and they were talking about HAARP. So sometime, could you have another show on HAARP?
+[02:54:25] Kathleen A. Keating:  
+I sure will.
+
+[02:54:25] Art Bell:  
+Or get it to me? All right, thank you.
+
+[02:54:26] Kathleen A. Keating:  
+Uh-huh.
+
+[02:54:27] Art Bell:  
+Caller, very quickly.
+
+[02:54:28] Caller 17 (Marlene):  
+Yeah. Art, there's been some talk here over another radio show during the day, the Morning Express, and they've talked. Some callers have called in, and they were talking about HAARP. So sometime, could you have another show on HAARP?
 
 [02:54:43] Art Bell:  
 Yes, of course.

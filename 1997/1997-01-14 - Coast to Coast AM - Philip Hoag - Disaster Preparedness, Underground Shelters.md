@@ -1145,90 +1145,114 @@ Right. 1-800-327-7656. That's 1-800-327-7656, or you can send us a check or mone
 It's like 315 pages or more. It's a big book.
 
 [01:39:00] Philip Hoag:  
-326 pages with 312 pictures, illustrations, and charts.
+326 pages
+
+[01:39:01] Art Bell:  
+Thank you.
+
+[01:39:01] Philip Hoag:  
+With 312 pictures, illustrations, and charts.
 
 [01:39:04] Art Bell:  
-Mm-hmm. And it shows exactly how you build all this. It really is very, very, very instructional. All right. Back to the lines. First-time caller line. You're on the air with Philip Hoag.
+Mm-hmm. And it shows exactly how you build all this. It really is very, very, very instructional. All right. Back to the lines. First-time caller line. You're on the air with Philip Hoag. Hi.
 
-[01:39:16] Caller 7 (Dick):  
-Hi. Hey, Art. How you doing? All right. Let me turn my radio off.
+[01:39:16] Caller 7 (Big John):  
+Hey, Art. How you doing?
+
+[01:39:17] Art Bell:  
+All right.
+
+[01:39:18] Caller 7 (Big John):  
+Let me turn my radio off.
 
 [01:39:20] Art Bell:  
 Thank you.
 
-[01:39:21] Caller 7 (Dick):  
-How you doing tonight? I've got a couple questions. First is Dick John calling out of Tucson, KTUC.
+[01:39:21] Caller 7 (Big John):  
+How you doing tonight? I've got a couple questions. First, this is Big John calling out of Tucson, KTUC.
 
 [01:39:28] Art Bell:  
 Yes, sir.
 
-[01:39:31] Caller 7 (Dick):  
-Today I was out photographing one of the big planes that fly around Davis-Monthan here, and then this other plane, real nice looking jet. I think it was someone drove by and asked if it was a B. What is it? A B? Fifty two? Yeah, B-52, new one I guess. Thing is humongous, outrageous, you know.
+[01:39:31] Caller 7 (Big John):  
+Today I was out photographing one of the big planes that fly around Davis-Monthan here, and then this other plane, real nice looking jet. I think it was someone drove by and asked if it was a B. What is it? A B?
+
+[01:39:46] Philip Hoag:  
+Fifty-two?
+
+[01:39:46] Caller 7 (Big John):  
+Yeah, B-52, new one I guess. Thing is humongous, outrageous, you know.
 
 [01:39:53] Philip Hoag:  
 It's an old 1952-vintage bomber that they've upgraded electronically.
 
-[01:39:58] Caller 7 (Dick):  
+[01:39:58] Caller 7 (Big John):  
 Yeah, yeah, this thing is amazing though. It's like real sleek and everything else, you know.
 
 [01:40:04] Philip Hoag:  
 Or it may have been then the B-2 bomber.
 
-[01:40:08] Caller 7 (Dick):  
+[01:40:08] Caller 7 (Big John):  
 Anyway, I was able to get a photograph, but anyway, my question is, I don't know if you can answer this or not, but I've got some a couple acres down by Mexico. It's about 6 miles from the border there, here in Arizona, and I was wondering, you know, a lot of people told me that Mexico is a sleeping giant, and I was wondering, you think maybe one day is that property there? You think maybe it might be in a war zone at one time, or I don't know. What do you think?
 
 [01:40:37] Philip Hoag:  
 Well,
 
-[01:40:38] Caller 7 (Dick):  
+[01:40:38] Caller 7 (Big John):  
 Is it a good place to build? You know, I mean, to put a shelter on?
 
 [01:40:42] Philip Hoag:  
 Well, you know, if it's a rural place and it's isolated, and you've got water, I think that it's a viable potential in the event of a conventional war. And the Soviets and the Russians have always looked at nuclear war as something that they used in combination with conventional warfare.
 
-[01:41:08] Caller 7 (Dick):  
+[01:41:08] Caller 7 (Big John):  
 Right.
 
 [01:41:09] Philip Hoag:  
 There's always a potential that you could see troops moving up through Mexico, the Soviets do have some military installations in Mexico, and they have some heavily, you know, they obviously had a pawn sitting there in Nicaragua. They heavily armed Nicaragua with more
 
-[01:41:33] Caller 7 (Dick):  
+[01:41:33] Caller 7 (Big John):  
 That's right
 
 [01:41:33] Philip Hoag:  
 Munitions and equipment that they ever needed for security forces. They had larger and greater plans, and you got your buddy Castro over there who,
 
-[01:41:44] Caller 7 (Dick):  
+[01:41:44] Caller 7 (Big John):  
 Right,
 
 [01:41:44] Philip Hoag:  
 For years, was putting over 50% of the nation's concrete resources into underground shelters. He didn't do that for any idle reasons.
 
-[01:41:54] Caller 7 (Dick):  
+[01:41:54] Caller 7 (Big John):  
 Right, that's amazing. I didn't know that. That's a lot. No wonder why they're broke.
 
 [01:41:59] Philip Hoag:  
 And you start looking at the defenses we have south on the southern borders of the United States, and it's a joke. You know, we've been shutting down military bases. You know.
 
-[01:42:12] Caller 7 (Dick):  
+[01:42:12] Caller 7 (Big John):  
 Yeah. Well, you can down in that area. The war on drugs is evident because when you come back, you get stopped by the army, and they check you out, make sure you don't have any drugs. I guess.
 
 [01:42:23] Philip Hoag:  
 You mean the war on the government's competitors?
 
-[01:42:26] Caller 7 (Dick):  
+[01:42:26] Caller 7 (Big John):  
 Well, that's a possibility. I don't know. That's up to you, you and Art to discuss on the air, I guess.
 
 [01:42:33] Philip Hoag:  
-Well, I'm not an expert there.
+Well, I'm not an expert there, but
 
-[01:42:34] Caller 7 (Dick):  
-Yeah, but so the army, you know, they support Wachuka down there, and back in '93, I guess they had a bunch of soldiers come back from the war there, and they were all wearing the blue berets. Of the it was the first time I ever saw that. You remember that, Art?
+[01:42:34] Caller 7 (Big John):  
+Yeah.
+
+[01:42:35] Philip Hoag:  
+We need some humor.
+
+[01:42:35] Caller 7 (Big John):  
+But so the army, you know, and there's Fort Huachuca down there, and back in '93, I guess they had a bunch of soldiers come back from the war there, and they were all wearing the blue berets. Of the it was the first time I ever saw that. You remember that, Art?
 
 [01:42:54] Art Bell:  
 Yeah. Oh, yes.
 
-[01:42:55] Caller 7 (Dick):  
+[01:42:55] Caller 7 (Big John):  
 Yeah. Anyway, I'll let you go.
 
 [01:42:57] Art Bell:  
@@ -1983,10 +2007,16 @@ I see.
 I apologize for the way I'm doing it, but I think sometimes asking questions of people is better than just giving them the answer.
 
 [02:18:33] Art Bell:  
-I see. All right. Well, the answers are obvious. Barbara Boxer, as a matter of fact, just introduced a bill that will put, interestingly seeks to put quality controls on U.S. manufactured weapons, quality controls. And she makes a case that we have quality controls for imported weapons. Why not for those made here? First-time caller line, you're on the air.
+I see. All right. Well, the answers are obvious. Barbara Boxer, as a matter of fact, just introduced a bill that will put, interestingly seeks to put quality controls on U.S. manufactured weapons, quality controls. And she makes a case that we have quality controls for imported weapons. Why not for those made here? First-time caller line, you're on the air. Hi.
 
 [02:19:09] Caller 21:  
-Hi. Hi. Hi. My question pertains to that. The guy was talking earlier in the evening. He said that one of the things that we would want to hang on to would be gold. And I never could understand what use that would be. You know, hanging on to something that, like, you know, you can't eat, you can't burn it. It's not fuel or nothing. What good would it be?
+Hi.
+
+[02:19:10] Art Bell:  
+Hi.
+
+[02:19:10] Caller 21:  
+My question pertains to that. The guy was talking earlier in the evening. He said that one of the things that we would want to hang on to would be gold. And I never could understand what use that would be. You know, hanging on to something that, like, you know, you can't eat, you can't burn it. It's not fuel or nothing. What good would it be?
 
 [02:19:34] Art Bell:  
 Well, throughout all of history, gold has been a medium of exchange. Now, in an emergency, food, weapons, water,
@@ -2067,22 +2097,37 @@ P.O. Box.
 4755\.
 
 [02:21:20] Art Bell:  
-In Pahrump. Pahrump. Yes, yes, yes. P-A-H.
+In Pahrump.
+
+[02:21:21] Caller 21:  
+Pahrump?
+
+[02:21:22] Art Bell:  
+Yes, yes, yes. P-A-H.
+
+[02:21:26] Caller 21:  
+Uh-huh.
 
 [02:21:27] Art Bell:  
-Huh. R-U-M-P.
+R-U-M-P.
 
-[02:21:29] Caller 21:  
-Nevada.
+[02:21:28] Caller 21:  
+R-U-M-P. Nevada.
 
 [02:21:29] Art Bell:  
 Yes, the place destroyed by the Martians. Zip code 89041.
 
 [02:21:35] Caller 21:  
-89041 dash. Dash. Oh, okay. Dash.
+89041.
 
-[02:21:40] Art Bell:  
-4755\.
+[02:21:37] Art Bell:  
+Dash.
+
+[02:21:38] Caller 21:  
+Dash? Oh, okay. Dash.
+
+[02:21:39] Art Bell:  
+Dash 4755\.
 
 [02:21:41] Caller 21:  
 4755\.

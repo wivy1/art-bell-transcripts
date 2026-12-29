@@ -573,11 +573,8 @@ And whether it's 10,000 or 100,000 years ago.
 [01:04:48] Robert Ghost Wolf:  
 Isn't it also strikingly similar to the face on Mars?
 
-[01:04:51] Robert Ghost Wolf:  
-Yeah, of course.
-
-[01:04:52] Art Bell:  
-And there's no way. There is no way that there could have been any communication between continents, from what we know. If what we know is correct, which it obviously is not.
+[01:04:51] Art Bell:  
+Yeah, of course. And there's no way. There is no way that there could have been any communication between continents, from what we know. If what we know is correct, which it obviously is not.
 
 [01:05:04] Robert Ghost Wolf:  
 Well, they didn't have internet like we know it. But they did have ways of communication. They used consciousness. It's like I often go into the discussion about the Mayan and the Toltec cities and all the thousands and thousands of miles of beautifully engineered roads that they had, and yet they had no wheels. So why would they go to that extensive method of engineering to create roads for a civilization that had no wheels? But they must have had means of travel.

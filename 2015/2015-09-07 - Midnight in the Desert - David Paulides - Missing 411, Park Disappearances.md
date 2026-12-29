@@ -761,7 +761,7 @@ Oh, there's a few. There was a case out of Arkansas where a woman and her brothe
 That's pretty bizarre. All right, let's take a few calls. Let's try it. Debbie on Skype, hello.
 
 [01:23:05] Caller 1 (Debbie):  
-Hi, Art. Can you hear me? Okay.
+Hi, Art. Can you hear me okay?
 
 [01:23:06] Art Bell:  
 I hear you.

@@ -2254,7 +2254,13 @@ I got it. All right,
 That was horrible. This is a true story. And so finally, the next door neighbor came home up to his vacation house next door to Gary's house and pulled into the driveway, and here was Vern's car, and he had a hose going from the exhaust pipe up into the cabin of the car.
 
 [02:11:07] Art Bell:  
-And how much time had passed since he committed? Oh my God! So this decomposing guy was entering the dreams of his friends, begging to be buried. Well, they do tell these stories about suicide, don't they? You're on the air, Ghost to Ghost AM '05. Hi. Hello. Yes.
+And how much time had passed since he committed sui-
+
+[02:11:10] Caller 26 (Raven):  
+Six months.
+
+[02:11:11] Art Bell:  
+Oh my God! So this decomposing guy was entering the dreams of his friends, begging to be buried. Well, they do tell these stories about suicide, don't they? You're on the air, Ghost to Ghost AM '05. Hi. Hello. Yes.
 
 [02:11:35] Caller 27 (Marilyn):  
 Yeah. Okay, it's me.

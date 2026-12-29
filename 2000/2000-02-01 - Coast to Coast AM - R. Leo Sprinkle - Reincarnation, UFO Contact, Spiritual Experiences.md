@@ -1911,19 +1911,31 @@ Do you know if there's any truth to that?
 Oh yeah, sure. They had a very serious Y2K problem at the Pentagon, which they actually announced that New Year's Eve. They actually came on CNN and said that they had had some satellites, very important ones, go down, and yes, oh yes, and computers. They had quite a bit of trouble. The one thing I will notice about Y2K, despite the fact that by and large there was no problem, there have been an awful lot of things that have gone wrong, and every single one of them always times it, no matter what it is, no matter what went down, no matter what computers has developed, they always say, "But it's not Y2K related." I don't care what it is. Even in the radio industry, the ratings are late. Now normally the ratings should have been out like three weeks ago, but something happened to the computers and the diaries they call them, and but it's not Y2K related. That was latest, and I don't know how many of those I've heard. It's a standard disclaimer line, but not Y2K related. International line, you're on the air. Hi.
 
 [02:26:58] Caller 18:  
-Hi, Mr. Bell. I was wondering if you could get a guest on. It's you're
+Hi, Mr. Bell. I was wondering if you could get a guest on. It's called, uh-
 
-[02:27:01] Art Bell:  
-Going to have to yell at me.
+[02:27:00] Art Bell:  
+Sir, you're going to have to yell at me. A guest?
 
 [02:27:02] Caller 18:  
-A guest. Yeah, there's a guest called Jack Van Impe. I was wondering if you ever had him on before. Jack Van, Jack Van Impe. Yes,
+Yeah, there's a guest called Jack Van Impe. I was wondering if you ever had him on before.
 
-[02:27:10] Art Bell:  
-I've had him on.
+[02:27:06] Art Bell:  
+Jack Van Impe?
+
+[02:27:07] Caller 18:  
+Jack Van Impe.
+
+[02:27:09] Art Bell:  
+Yes, I've had him on.
 
 [02:27:11] Caller 18:  
-Well, you have had him on. Yes. What do you think, possibly, to get him on back on again?
+Oh, you have had him on.
+
+[02:27:12] Art Bell:  
+Yes.
+
+[02:27:12] Caller 18:  
+What do you think possibility of getting him on back on again?
 
 [02:27:15] Art Bell:  
 Certainly possible.

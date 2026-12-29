@@ -3227,10 +3227,22 @@ Hey there. How are you doing?
 Fine. Used to receive you on analog C-band satellite on Galaxy 5.
 
 [03:02:47] Art Bell:  
-Oh yes, transponder 18, I believe, right?
+Oh yes, transponder 18,
 
 [03:02:49] Caller 14 (Gary):  
-Yeah, on the 18. Yeah, The Nashville Network used to put you up on- yes. Uplink you and-
+Yeah.
+
+[03:02:49] Art Bell:  
+I believe, right?
+
+[03:02:50] Caller 14 (Gary):  
+Yeah, on the 18. Yeah, The Nashville Network used to put you up on-
+
+[03:02:53] Art Bell:  
+Yes.
+
+[03:02:54] Caller 14 (Gary):  
+Uplink you and-
 
 [03:02:55] Art Bell:  
 Yes, I'm so glad that you have brought this up. And that feed, of course, has gone away.
