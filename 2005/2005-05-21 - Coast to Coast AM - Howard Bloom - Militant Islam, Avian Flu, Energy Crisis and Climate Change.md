@@ -193,7 +193,7 @@ Slaves? Oh, slaves. Well, then why pay a slave?
 To raise taxes for our government.
 
 [00:21:00] Art Bell:  
-See. All right. Well, that might be your future, sir, but it's certainly not the one that I'm looking forward to. Yeah, I think the robots actually would eventually get smart, form a union, don't you? All right, we're going to be in open lines from now until the top of the hour. So if you have something startling, interesting, compelling, pick up that phone and dial the number that we're going to provide for you shortly. From the hideout in the middle of the darkness, with the moon creeping through, and actually quite beautiful up there in the desert night. I'm Art Bell, and this is Coast to Coast AM. Don't touch that dial.
+I see. All right. Well, that might be your future, sir, but it's certainly not the one that I'm looking forward to. Yeah, I think the robots actually would eventually get smart, form a union, don't you? All right, we're going to be in open lines from now until the top of the hour. So if you have something startling, interesting, compelling, pick up that phone and dial the number that we're going to provide for you shortly. From the hideout in the middle of the darkness, with the moon creeping through, and actually quite beautiful up there in the desert night. I'm Art Bell, and this is Coast to Coast AM. Don't touch that dial.
 
 [00:23:13] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
@@ -883,7 +883,7 @@ No, Howard. The one thing that I'm not sure about, and I think the average Ameri
 Well, no.
 
 [01:14:41] Art Bell:  
-How much of a is there really that line? Is there a line there, or is it beginning to blur? Is-
+How much of a- Is there really that line? Is there a line there, or is it beginning to blur? Is-
 
 [01:14:49] Howard Bloom:  
 Well, you're right. Islamic militancy, according to some of my Islamic friends, is mainstream Islam. And according to some of my Islamic friends, Islamic democratic movements are the fringes, but we have to root for the fringes, and we also have to be realistic. When I said to one of my Islamic friends, "If even 5% of the or 10% of the world's population, the world's Muslim population, were militant, that would be more than all of the people in Germany, Britain, and France combined in the days of World War II, in the days of the Nazis," and he said, "10%? Are you kidding me?" And I wondered, had I gotten the figure too high? Should it be down to 5%? He said, "It's 70% at least."
@@ -1024,10 +1024,16 @@ You have a social responsibility.
 I suppose.
 
 [01:31:01] Howard Bloom:  
-If people don't, there's an old saying, and you probably know it much better than I do. But it goes something like this: If the good do not speak up, then the bad will surely sweep them away. And we are the men of good conscience of our time. And in as insignificant as we feel, I mean, Winston Churchill once upon a time did something astonishing. He literally saved Western civilization from one of the most determined masters of influence who had ever existed on the planet Earth, and that master of influence was Adolf Hitler, and Adolf Hitler had the conviction and drive to stick to what he was doing for most of his life. Nobody would stand against him because nobody would go out on the line. Well, Winston Churchill was a pudgy little kid who had been beaten up all the time that he was going through the British private school system. He had gone out in military service. He was the most shameless self-publicist in the world. Every time he got into a military adventure, he wrote it up and sent it back to the papers in England, so he could be regarded as nothing but this person making a spectacle of himself. In the 1930s, everyone deserted him. He felt that there was a danger coming from Germany, and everybody shunned him. Those were his wilderness years. He had a drinking problem. He had a smoking problem. He had a weight problem. But he had courage, and he was willing to persist even in the most dismal depression that you can possibly imagine. That man was cast out into the desert, and your own body and emotions eat you away when you were in that state. And he wouldn't give up. And there must have been many days and many hours when he wanted to. And if he hadn't spoken up on behalf of you and me, we wouldn't be here. We wouldn't be having this conversation today. I would be dead because I'm Jewish. I would be turned to the equivalent of pork rinds. And you certainly wouldn't have the freedom of speech.
+If people don't, there's an old saying, and you probably know it much better than I do. But it goes something like this: If the good do not speak up, then the bad will surely sweep them away. And we are the men of good conscience of our time. And in as insignificant as we feel, I mean, Winston Churchill once upon a time did something astonishing. He literally saved Western civilization from one of the most determined masters of influence who had ever existed on the planet Earth, and that master of influence was Adolf Hitler, and Adolf Hitler had the conviction and drive to stick to what he was doing for most of his life. Nobody would stand against him because nobody would go out on the line. Well, Winston Churchill was a pudgy little kid who had been beaten up all the time that he was going through the British private school system. He had gone out in military service. He was the most shameless self-publicist in the world. Every time he got into a military adventure, he wrote it up and sent it back to the papers in England, so he could be regarded as nothing but this person making a spectacle of himself. In the 1930s, everyone deserted him. He felt that there was a danger coming from Germany, and everybody shunned him. Those were his wilderness years. He had a drinking problem. He had a smoking problem. He had a weight problem. But he had courage, and he was willing to persist even in the most dismal depression that you can possibly imagine. That man was cast out into the desert, and your own body and emotions eat you away when you were in that state. And he wouldn't give up. And there must have been many days and many hours when he wanted to. And if he hadn't spoken up on behalf of you and me, we wouldn't be here. We wouldn't be having this conversation today. I would be dead because I'm Jewish. I would be turned to the equivalent of pork rinds. And-
+
+[01:32:57] Art Bell:  
+Yes.
+
+[01:32:58] Howard Bloom:  
+And you certainly wouldn't have the freedom of speech.
 
 [01:33:00] Art Bell:  
-Not.
+Absolutely not.
 
 [01:33:01] Howard Bloom:  
 So if it came down to a very, very fragile human being, because Winston Churchill was a very fragile human being, and if he hadn't dared speak from the midst of his fragility, what would you and I have left today?
@@ -1530,7 +1536,13 @@ Oh, I'm sorry.
 That's all right. Go ahead.
 
 [02:17:59] Caller 12:  
-What it is is I live in Pensacola, Florida, and we are. Pardon me?
+Okay. What it is is I live in Pensacola, Florida, and we are-
+
+[02:18:02] Howard Bloom:  
+Right.
+
+[02:18:03] Caller 12:  
+Pardon me?
 
 [02:18:04] Art Bell:  
 Yeah, he said, "Okay."

@@ -1030,10 +1030,22 @@ That's great. Yes, I definitely had contact, and when this was, as a matter of f
 Huh.
 
 [01:29:54] Caller 8:  
-But especially in 1974, and gosh, I've got so much to tell you. I've got to be.
+But especially in 1974, and gosh, I've got so much to tell you. I've got to be as succinct as possible.
 
 [01:29:59] Art Bell:  
-Why? I think. But yeah, boil it down as best you can. What in that period of time happened? I mean, when you say contact, what do you mean?
+Why? I think. But yeah, boil it down as best you can.
+
+[01:30:02] Caller 8:  
+Yeah.
+
+[01:30:02] Art Bell:  
+What in- what in that period of time happened? I mean, when you say contact,
+
+[01:30:06] Caller 8:  
+Okay.
+
+[01:30:06] Art Bell:  
+What do you mean?
 
 [01:30:07] Caller 8:  
 All right, I had a most unusual opportunity to meet a group of people that were working out of a major record company in Hollywood when I was a professional musician, which I am now anyway.
@@ -1120,13 +1132,13 @@ Well, I have had encounters since I was about five years old, but during the mid
 And what was the substance?
 
 [01:35:07] Caller 9:  
-Well, this is really interesting, Art. Basically, they were telling me about all the nuclear power in the world and where we were headed, and I really found this most interesting because if what they were saying was true, we have already had World War III. Because back then they were saying it was going to happen within the next eight years.
+Well, this is really interesting, Art. Basically, they were telling me about all the nuclear power in the world and where we were headed, and I really found this most interesting because if what they were saying was true, we have already had World War III. Because back then they were saying it was going to happen within the next eight years. It didn't.
 
 [01:35:31] Art Bell:  
-It didn't. At least in this timeline, it didn't seem to be.
+At least in this timeline, it didn't seem to be.
 
 [01:35:34] Caller 9:  
-Really.
+Yeah, really.
 
 [01:35:35] Art Bell:  
 Yeah.
@@ -1980,7 +1992,13 @@ No, wait a minute. You were in your car and you were driving.
 Yes.
 
 [02:15:26] Art Bell:  
-Right. So how? Don't know. When you were approached, where were you?
+Right. So how-
+
+[02:15:28] Caller 17:  
+Don't know.
+
+[02:15:28] Art Bell:  
+Where- when you were approached, where were you?
 
 [02:15:30] Caller 17:  
 I was. What all I remember is that I was driving. I saw something coming up behind the car in the trees,

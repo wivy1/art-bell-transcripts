@@ -128,7 +128,7 @@ In the morning, we woke up. Nurse comes in, addresses me by name, and without th
 Uh huh.
 
 [00:09:22] Gordon-Michael Scallion:  
-And she says, "But nothing to, because she's about." And I decided not to tell her anything. When the doctor did come in, I asked him. I said, "By the way, what's in these IVs?" He said, "Well," he says, "you were very dehydrated when you came in here." He said, "So it's kind of a saline solution for you." And I said, "No, what else is in it though? You got two. What else is in there?" They said, "No, these are just things to maintain your body," and he said, "there's no drugs in here," and it was at that moment that my stomach just became a knot. It was at that point that it was like oh God, there really is something wrong with my mind. I really have snapped, and everything I experienced, I cannot possibly tell these people that. I just need to get out of here.
+And she says, "But nothing to be concerned about." And I decided not to tell her anything. When the doctor did come in, I asked him. I said, "By the way, what's in these IVs?" He said, "Well," he says, "you were very dehydrated when you came in here." He said, "So it's kind of a saline solution for you." And I said, "No, what else is in it though? You got two. What else is in there?" They said, "No, these are just things to maintain your body," and he said, "there's no drugs in here," and it was at that moment that my stomach just became a knot. It was at that point that it was like oh God, there really is something wrong with my mind. I really have snapped, and everything I experienced, I cannot possibly tell these people that. I just need to get out of here.
 
 [00:10:03] Art Bell:  
 Well, at this point, you're obviously. I'm sure you wanted to ask him what might have caused you to lose your voice, or did he have any hint yet?
@@ -1211,7 +1211,7 @@ Oh, geez.
 [02:17:40] Art Bell:  
 All right.
 
-[02:17:43] Gordon-Michael Scallion:  
+[02:17:43] Caller 7 (Ray):  
 Yeah, scary stuff.
 
 [02:17:46] Art Bell:  
@@ -1542,7 +1542,7 @@ Cold and rainy and wet.
 I know.
 
 [02:33:28] Caller 15 (Doug):  
-I'm just not feeling good now. Just wish America a good night, and that's all I got to say tonight.
+I'm just not feeling good, and I just wish America a good night, and that's all I got to say tonight.
 
 [02:33:33] Art Bell:  
 All right. Well, you said it. Thank you, and you said good night. So I'll take this opportunity just to save myself to give you the number again. If you want a copy of Gordon-Michael Scallion's rare appearance. He does not come on the air frequently. You can call 1-800-917-4278. That's 1-800-917-4278. Thank you all very much. Tomorrow night, the trustor, you're not going to believe it. What a program that'll be. From the high desert, good night.

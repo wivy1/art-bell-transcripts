@@ -536,7 +536,13 @@ I mean, it would have gone from two to I mean, I'm going up on about 11 gigahert
 The wide band spectrum, absolutely. If you had a let's theorize for a minute. If you had an intentional white noise source in the microwave band, and you amplified it, you could do that. It's not that hard to do.
 
 [00:53:38] Art Bell:  
-Well, would can you speculate at all? Do you think, for example, that the United States possesses the ability to do that? I mean, I saw it done. So I, somebody can do it. Surprise me at all?
+Well, would can you speculate at all? Do you think, for example, that the United States possesses the ability to do that? I mean, I saw it done. So I, I-
+
+[00:53:51] Charles Shults III:  
+-surprise me at all.
+
+[00:53:52] Art Bell:  
+Somebody can do it.
 
 [00:53:53] Charles Shults III:  
 Wouldn't surprise me the least.
@@ -1163,10 +1169,10 @@ Again,
 That's what started the fire.
 
 [01:40:10] Art Bell:  
-Again, human error.
+Again, human error. Again.
 
 [01:40:12] Charles Shults III:  
-Again, exactly.
+Exactly.
 
 [01:40:13] Art Bell:  
 All right,
@@ -2174,13 +2180,19 @@ Yeah.
 So that means you need 1 million square meters. Well, that's a kilometer on each side, and that's 100% efficiency of collection, and we don't have that. So, so you know you.
 
 [02:37:57] Art Bell:  
-No, although I think even with current, do you know where we are currently? At what percentage can a spacecraft of efficiency can a spacecraft panel collect now? You know, pretty high, isn't it?
+No, although I think even with current, do you know where we are currently? At what percentage can a spacecraft of efficiency can a spacecraft panel collect now?
+
+[02:38:09] Caller 12:  
+Oh, you can, you can get to 30-
+
+[02:38:09] Art Bell:  
+You know? Pretty high, isn't it?
 
 [02:38:11] Caller 12:  
-30% now, with
+30% now, with-
 
 [02:38:13] Art Bell:  
-You're talking about in orbit.
+You're talking about in orbit?
 
 [02:38:15] Caller 12:  
 Yeah, you can get 30% with good, reproducible, reasonably priced for spacecraft solar cells. Now, the kind of solar cells you buy for putting on your roof or something are much less efficient.
@@ -2285,7 +2297,7 @@ Well, do you think it's corny looking?
 No, I don't.
 
 [02:42:25] Caller 14:  
-Oh, well,
+Oh, well, I think-
 
 [02:42:25] Art Bell:  
 I think it's very chilling.

@@ -428,7 +428,13 @@ So if Mars had been out orbiting the universe and away from the Sun, it could no
 Oh, never really, never considered really that. I just what they made sort of sense is you know we used to have 360-day calendar, and up till about somewhere around 700 BC, all the cultures all over the world changed to the 365 day and a quarter, and they feel that that's you know not only studying they use the Bible, the Torah, all the Incas and stuff like that.
 
 [00:41:57] Art Bell:  
-Well, listen, I would love to continue this with you, but unfortunately I am at the top of the hour, so we'll talk again about this sometime. All right? Okay. Take care. I just don't see how it could have happened because as nobody can hear you scream in space, planetary wise, if Mars had been out there zooming around, it certainly would not have had atmosphere and water or anything else, because it would not have been near a nourishing star. This is Coast to Coast AM.
+Well, listen, I would love to continue this with you, but unfortunately I am at the top of the hour, so we'll talk again about this sometime. All right?
+
+[00:42:05] Caller 6 (Daryl):  
+Okay.
+
+[00:42:06] Art Bell:  
+Take care. I just don't see how it could have happened because as nobody can hear you scream in space, planetary wise, if Mars had been out there zooming around, it certainly would not have had atmosphere and water or anything else, because it would not have been near a nourishing star. This is Coast to Coast AM.
 
 [00:44:22] Art Bell:  
 In a moment, coming up, we've got a serious heavyweight, and I mean heavyweight, Doctor Barry Taff. Wait till you hear about this fellow. He's, well, he's, well. I'll read the bio in a moment. It's absolutely amazing what he's done.
@@ -476,7 +482,13 @@ Maybe that's a good thing.
 Well, perhaps depending on who you're dealing with, but it's you know, it's like the old oxymoron of you know military intelligence or government intelligence. You can't use
 
 [00:51:24] Art Bell:  
-Yes. So, of course. All right. A lot of my audience has never heard you before. You did the original investigation on the real entity story, the one Barbara Hershey was in.
+Yes.
+
+[00:51:25] Barry Taff:  
+So it's-
+
+[00:51:25] Art Bell:  
+Of course. All right. A lot of my audience has never heard you before. You did the original investigation on the real entity story, the one Barbara Hershey was in.
 
 [00:51:38] Barry Taff:  
 Right.
@@ -716,7 +728,13 @@ And now, obviously, she could have done it, but she was a very small, diminutive
 Okay.
 
 [01:09:00] Barry Taff:  
-But at the same time, the fuse box was torn out of the wall and thrown at her. Some kind of ladders were thrown at her. Okay. And but we still were suspicious. But beyond that, the investigation continued. Her son said there were some records that we put on. There were some heavy rock albums that dealt with weird demonic garbage. He said if these particular records were on, the phenomena would peak and you know always occur. So just to you know to see if anything would happen, we put the records on and we tolerated this insufferable music. And sure enough, when the records reached their peak, their crescendo, the lights appeared.
+But at the same time, the fuse box was torn out of the wall and thrown at her. Some candelabras were thrown at her.
+
+[01:09:06] Art Bell:  
+What?
+
+[01:09:07] Barry Taff:  
+And, but we still were suspicious. But beyond that, the investigation continued. Her son said there were some records that we put on. There were some heavy rock albums that dealt with weird demonic garbage. He said if these particular records were on, the phenomena would peak and you know always occur. So just to you know to see if anything would happen, we put the records on and we tolerated this insufferable music. And sure enough, when the records reached their peak, their crescendo, the lights appeared.
 
 [01:09:35] Art Bell:  
 Well, they drove Noriega out with it, know.
@@ -827,10 +845,22 @@ He was being hung by an entity
 By a force we couldn't see.
 
 [01:19:40] Art Bell:  
-Now somehow, some way, somebody got a picture of this. I mean, you can actually see him there, strung up to this damn rafter. Right. How would anybody have the presence of mind to take a photograph? I mean, because
+Now somehow, some way, somebody got a picture of this. I mean, you can actually see him
+
+[01:19:46] Barry Taff:  
+Right.
+
+[01:19:46] Art Bell:  
+there, strung up to this damn rafter.
+
+[01:19:48] Barry Taff:  
+Right.
+
+[01:19:48] Art Bell:  
+How would anybody have the presence of mind to take a photograph? I mean, if some-
 
 [01:19:53] Barry Taff:  
-The only way, see Gary Boehm, who was the man who basically saved Jeff Wheatcraft's life that night, the only way he could see was by firing the flash in the camera because he didn't have a flashlight on. He already pushed it down through the crawl hole, so he had to fire the camera, and in doing so, he captured the pictures. He would have fallen on his face if he tried to navigate that distance without a flash. So we have these pictures. Jeff, there were deep rope wounds in his neck, and to say he was traumatized would be an understatement. He all remembers is walking suddenly, blacking out, and then feeling a choking, and then Barry came to his rescue.
+Because the only way, see, Gary, Gary Boehm, who was the man who basically saved Jeff Wheatcraft's life that night, the only way he could see was by firing the flash in the camera because he didn't have a flashlight on. He already pushed it down through the crawl hole, so he had to fire the camera, and in doing so, he captured the pictures. He would have fallen on his face if he tried to navigate that distance without a flash. So we have these pictures. Jeff, there were deep rope wounds in his neck, and to say he was traumatized would be an understatement. He all remembers is walking suddenly, blacking out, and then feeling a choking, and then Barry came to his rescue.
 
 [01:20:28] Art Bell:  
 Well, what's happened to him? I mean, somebody who goes through this-I've got to tell you, professional or not-not only would I be out of there, but I think I'd be traumatized for the rest of my life.
@@ -947,7 +977,13 @@ So, in other words, then in a in an all you do eventually enter a true altered s
 Correct. In one of the chapters of my book, called "The Memory of Things to Come," one of our subjects precognized the Guatemalan earthquake before it happened, while under a Ganzfeld, and it so disturbed her that she wanted nothing to do with this again. And the nature of this whole aspect of how one can see through space and time, and you know, at great distances, I discuss at length in my book because it implies that consciousness does not know time or does not know space, and that what we understand as birth and death are just different manifestations of one thing. That consciousness seems to be able to exist quite easily away from the body or externally, and the body just sort of encapsulates it for the time being.
 
 [01:34:54] Art Bell:  
-I hear you. I'm going to take you down several different roads, and you may not understand why I'm doing it, but I'll get there. Okay. I want to read a fax that I just got. “Hi, Art, there was an excellent report on remote viewing the other night on Los Angeles UPN 13 with Major Ed Dames, a man I've interviewed. I'm sure you know who he is. If I had recorded it, it would be up on the web. It's one thing to hear him talking about it, but the report actually showed one of his top remote viewers actually working a target. The target was chosen by the news cameraman and the photographer chose the reference numbers. The target was a recent helicopter crash in LA, and the remote viewer accurately identified not only the helicopter but the cause of the crash as well, without any clues or idea what the target could have been. It was in short amazing. It really made a believer out of the reporter and a lot of other people too. Looks like the major's company PSI TECH is doing well.” Thank you, David, in Central California. Now, we have talked about entities, ghosts, poltergeists, whatever the hell they are. We've talked about altered states, and now, for a second, remote viewing is remote viewing. Doctor, in your opinion, real?
+I hear you. I'm going to take you down several different roads, and you may not understand why I'm doing it, but I'll get there.
+
+[01:34:59] Barry Taff:  
+Okay.
+
+[01:34:59] Art Bell:  
+I want to read a fax that I just got. “Hi, Art, there was an excellent report on remote viewing the other night on Los Angeles UPN 13 with Major Ed Dames, a man I've interviewed. I'm sure you know who he is. If I had recorded it, it would be up on the web. It's one thing to hear him talking about it, but the report actually showed one of his top remote viewers actually working a target. The target was chosen by the news cameraman and the photographer chose the reference numbers. The target was a recent helicopter crash in LA, and the remote viewer accurately identified not only the helicopter but the cause of the crash as well, without any clues or idea what the target could have been. It was in short amazing. It really made a believer out of the reporter and a lot of other people too. Looks like the major's company PSI TECH is doing well.” Thank you, David, in Central California. Now, we have talked about entities, ghosts, poltergeists, whatever the hell they are. We've talked about altered states, and now, for a second, remote viewing is remote viewing. Doctor, in your opinion, real?
 
 [01:36:11] Barry Taff:  
 Oh yes, I mean essentially, what remote viewing is-it's a combination of telepathy, clairvoyance, precognition, retrocognition. It's an integration of all these different aspects of psi that we've given a scientific label to because science doesn't like terms like telepathy and precognition because it goes back too far in time. It rings more of psychical research than of modern science. But when remote viewing works, which is not all the time, but when it does work, it can be incredibly precise and detailed. And one of the reasons why there's so much, such an attempt to, I guess, disinform people on what went on with the government's programs for the last 25 years was that it worked very well, and they never quite figured out, nor does anyone else, how it works or why it works. It's sort of like, you know, again, we can't see the forest for the trees, and the people that spent all this money want to make sure that no one uses it against them. So what they do is they basically deny it worked. They reevaluate the statistical models and programs they had, and said all it was coincidence, it was luck.

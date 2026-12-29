@@ -133,10 +133,10 @@ No.
 This morning I heard you say they were aluminum magnetic.
 
 [00:25:50] Art Bell:  
-No, Andy. Aluminum is specifically non-magnetic. Oh,
+No, Andy. Aluminum is specifically non-magnetic.
 
 [00:25:56] Caller 2 (Andy):  
-I must have misread you.
+Oh, I must have misread you.
 
 [00:25:58] Art Bell:  
 Yes, you must have misheard me. I don't have readers, Andy. non-magnetic. So the theory would be that in a large magnetic field, you might wish to use aluminum as a conductor, a non-affected conductor, in a strong magnetic field. First-time caller line, you're on the air. Hi. Going once. Gone. Wildcard line, you're on the air. Top of the morning.
@@ -808,7 +808,7 @@ Is it?
 Yes.
 
 [01:02:36] Art Bell:  
-Is it really? In other words, is it time Americans took up guns, turned this government over, overthrew the overthrow the government, and change things and take them? I don't know what you would consider back to their constitutional beginnings. I'm sure that's what you and others would claim. it time to do that? Is that what you're saying?
+Is it really? In other words, is it time Americans took up guns, turned this government over, overthrew the overthrow the government, and change things and take them? I don't know what you would consider back to their constitutional beginnings. I'm sure that's what you and others would claim. Is it time to do that? Is that what you're saying?
 
 [01:02:59] Caller 13:  
 Yes.
