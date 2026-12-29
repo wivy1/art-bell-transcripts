@@ -1045,10 +1045,16 @@ You're kidding?
 No,
 
 [01:04:44] Art Bell:  
-I had no idea this could be the way it goes. You're really serious, huh?
+I had no idea this could be-
+
+[01:04:45] Edmund Pankau:  
+That's the way it goes.
+
+[01:04:48] Art Bell:  
+You're really serious, huh?
 
 [01:04:50] Edmund Pankau:  
-Take a new name.
+Pick a new name.
 
 [01:04:52] Art Bell:  
 I had no idea this could be done.
@@ -1854,7 +1860,13 @@ Well, you can do that, but if you use that information, you can be charged with 
 Fascinating for personal gain, like a stock tip or something like that.
 
 [01:39:00] Edmund Pankau:  
-Well, something a little stronger than that. It was sort of like blackmail.
+Well, something, something a little stronger than that.
+
+[01:39:03] Art Bell:  
+Strong- even stronger.
+
+[01:39:03] Edmund Pankau:  
+It was, it was, it was sort of like blackmail.
 
 [01:39:06] Art Bell:  
 Oh, oh, oh, oh, oh. Yes, the FCC has now passed a law which forces manufacturers, interestingly, to block out the cellular band, for example, in scanners.

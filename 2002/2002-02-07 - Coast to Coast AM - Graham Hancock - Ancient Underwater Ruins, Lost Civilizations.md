@@ -1239,7 +1239,13 @@ Now, did I understand the title of the book correctly? Is it called Underworld?
 Yeah. Yeah. It's called Underworld, and the subtitle is Flooded Kingdoms of the Ice Age. And I'm sorry, it's not available in the U.S. yet. My publishers are Crown in New York, and they're planning to publish it in the fall. But it's available on Amazon.co.uk in the UK.
 
 [02:03:34] Art Bell:  
-Oh, it is. Oh, okay. All right, good. Some people are going to go for it. I know it. All right. What happened? What's going on? No, you know, before I even get to Malta here, let me ask you about this. I've been reading a nightly story about global warming.
+Oh, it is. Oh, okay.
+
+[02:03:36] Graham Hancock:  
+Yeah.
+
+[02:03:36] Art Bell:  
+All right, good. Some people are going to go for it. I know it. All right. What happened? What's going on? No, you know, before I even get to Malta here, let me ask you about this. I've been reading a nightly story about global warming.
 
 [02:03:49] Graham Hancock:  
 Yes.

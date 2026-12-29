@@ -1395,10 +1395,10 @@ And either to become immortal or to erase the possibility of ever becoming immor
 Very true, Art. Very true. You've pretty much hit on the kernel of my angst.
 
 [01:59:02] Art Bell:  
-Yes, your angst. It's and
+Yes, your angst.
 
 [01:59:04] Ronald Klatz:  
-It's certainly no fun to you know it's no fun to be the last man to die.
+It's, you know, and it's certainly no fun to you know it's no fun to be the last man to die.
 
 [01:59:13] Art Bell:  
 Yeah,
@@ -1407,7 +1407,7 @@ Yeah,
 Of aging-related disease. Now is it?
 
 [01:59:16] Art Bell:  
-This has hit you fairly recently, Doctor.
+It sounds like this has hit you fairly recently, Doctor, hasn't it?
 
 [01:59:20] Ronald Klatz:  
 Well, the world has changed in a very profound way in the last last five, six, seven years.

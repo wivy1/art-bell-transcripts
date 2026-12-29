@@ -189,7 +189,7 @@ Oh, Dr. Greer.
 Yeah, Dr. Greer has said on your show and on at least two occasions over the last two years that he has approximately 200 witnesses that have information about what the government is hiding.
 
 [00:10:44] Art Bell:  
-That's right.
+That's right. Yes.
 
 [00:10:44] Peter Gersten:  
 UFOs.
@@ -1797,13 +1797,25 @@ There you go.
 Part of the Intuition Network Sacred Sites School of Conscious Evolution. We hope to be inside the King's Chamber of the Great Pyramid on the Autumn Equinox.
 
 [02:19:28] Art Bell:  
-Oh, that would be interesting, indeed. Are they opening it back up?
+Oh, that would be interesting.
+
+[02:19:30] Jeffrey Mishlove:  
+Indeed.
+
+[02:19:31] Art Bell:  
+Are they opening it back up?
 
 [02:19:33] Jeffrey Mishlove:  
 Yeah.
 
 [02:19:34] Art Bell:  
-They are? All right. There was word from Dr. Hawass they may leave it closed. He was actually lobbying, I think, to have it- He actually said it was going to stay closed.
+They are?
+
+[02:19:34] Jeffrey Mishlove:  
+Mm-hmm.
+
+[02:19:35] Art Bell:  
+All right. There was word from Dr. Hawass they may leave it closed. He was actually lobbying, I think, to have it- He actually said it was going to stay closed.
 
 [02:19:43] Jeffrey Mishlove:  
 Well, then perhaps you know more than I do at this point.
@@ -2013,7 +2025,13 @@ Well, I surely agree with that as well. It's good to hear it from her and from o
 Maybe it's mass compassion that we want rather than concentration.
 
 [02:43:35] Art Bell:  
-Well, uh, I guess they're almost synonymous. In other words, if you are concentrating on healing, then that is a compassionate thing you are doing. Yes.
+Well, uh, I guess they're almost synonymous. In other words, if you are concentrating on healing, then that is a compassionate thing you are doing.
+
+[02:43:47] Jeffrey Mishlove:  
+Yeah.
+
+[02:43:47] Art Bell:  
+Yes.
 
 [02:43:48] Jeffrey Mishlove:  
 Yeah.
@@ -2196,10 +2214,16 @@ I suppose only time will tell.
 Yes, indeed. First-time caller line, you're on the air with Dr. Mishlove. Hello.
 
 [02:56:57] Caller 9:  
-Good morning, Art, and good morning, Dr. Mishlove. Good morning. Earlier in the program, there was a discussion of attention deficit disorder in the. right.
+Good morning, Art, and good morning, Dr. Mishlove.
+
+[02:57:00] Jeffrey Mishlove:  
+Good morning.
+
+[02:57:01] Caller 9:  
+Earlier in the program, there was a discussion of attention deficit disorder in the proliferation-
 
 [02:57:06] Art Bell:  
-If you would yell at us a little bit,
+That's right. If you would yell at us a little bit,
 
 [02:57:08] Caller 9:  
 Okay. There was a discussion of the proliferation of attention deficit disorder cases.
@@ -2213,8 +2237,8 @@ And I'd like to offer some thoughts on it and see what your thoughts might be. T
 [02:58:33] Art Bell:  
 Doctor.
 
-[02:58:34] Caller 9:  
-I think he has a great
+[02:58:34] Jeffrey Mishlove:  
+I think he has a great point.
 
 [02:58:36] Art Bell:  
 Yeah, so do I. I just don't know what percentage of the problem to lay off to that. But I acknowledge that also that it is a very good point and it's a factor. I just don't know how much of a factor.

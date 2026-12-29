@@ -553,7 +553,7 @@ Y'all get out of here. Are you for real?
 What would you expect me to use?
 
 [00:41:09] Caller 11 (Professor Alien Storm):  
-Okay, I look forward to
+Okay, I look forward to seeing you there.
 
 [00:41:10] Art Bell:  
 Art Bell happens to be my real name.
@@ -1303,10 +1303,10 @@ Yeah, and I found the cat box.
 Ah, oh, isn't that a wonderful page?
 
 [01:09:23] Caller 21 (Judy):  
-It is. It's very amusing and entertaining, and I'm really glad that I found it because it was so entertaining. I mean, I was cracking up, and people were like coming over and looking over my shoulder. You know,
+It is. It's very amusing and entertaining, and I'm really glad that I found it because it was so entertaining. I mean, I was cracking up, and people were like coming over and looking over my shoulder. You know, I was in a public place.
 
 [01:09:35] Art Bell:  
-these are. This is a whole section of our website that has nothing but unusual cat photographs, and believe me when I tell you, some of these are a flat out riot.
+These are- This is a whole section of our website that has nothing but unusual cat photographs, and believe me when I tell you, some of these are a flat out riot.
 
 [01:09:46] Caller 21 (Judy):  
 Oh yeah, and the little stories that set them up and everything-it's absolutely true.

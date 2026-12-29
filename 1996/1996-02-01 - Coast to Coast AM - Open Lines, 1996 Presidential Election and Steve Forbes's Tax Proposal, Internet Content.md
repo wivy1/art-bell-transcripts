@@ -1589,10 +1589,16 @@ Mm-hmm.
 Remember that?
 
 [01:23:47] Caller 15 (Tony):  
-Yeah.
+Yeah. Oh, yeah.
 
 [01:23:48] Art Bell:  
-Oh, yeah. Kind of like Dad, right? Well, Ronald Reagan. Most Americans love him or hate him. Had the same sort of deep fondness for Reagan as the father figure.
+He's kind of like Dad, right?
+
+[01:23:50] Caller 15 (Tony):  
+Right.
+
+[01:23:50] Art Bell:  
+Well, Ronald Reagan. Most Americans love him or hate him. Had the same sort of deep fondness for Reagan as the father figure.
 
 [01:24:01] Caller 15 (Tony):  
 Right?
@@ -3622,12 +3628,12 @@ All right. Then they will not be able to enforce it. Now, let let us assume let 
 If the bill was written such that it was just the provider of information, then I wouldn't have a problem with it. But in fact, it's not. It very specifically puts the burden of censoring on the carrier. And there's things like IRC, Internet Relay Chat. You're aware of that. They have a channel dedicated to you.
 
 [02:45:41] Art Bell:  
-Yes, sir. But as you pointed out, it's technologically impossible. Exactly.
+Yes, sir. But as you pointed out, it's technologically impossible. So they-
 
 [02:45:45] Caller 35:  
-So
+Exactly. So I'm at risk of going-
 
-[02:45:45] Art Bell:  
+[02:45:46] Art Bell:  
 They cannot. They cannot. No, no. You're not at risk. If they technologically cannot prove that you knowingly-that's an important word-and that's in the bill-that you knowingly allowed the passage of this or encouraged it even, then they would prosecute you. They can't do that.
 
 [02:46:06] Caller 35:  
@@ -3985,7 +3991,13 @@ And- and there's- there's just got to be a better way. And I, you know, I don't 
 Look, sir, in every area of society, laws that apply to pornography and children are vague. Of necessity, they are vague. A supreme, wait a minute. A Supreme Court justice even said, "I'm not exactly sure how to define pornography, but I know it when I see it."
 
 [03:01:28] Caller 37 (Mark):  
-Yeah, yeah, agree, and I don't disagree with your premise on pornography specifically, or and specifically to children. I just think it shouldn't be allowed. It's not allowed through the mails. It's not allowed to be openly sold over a counter, even if it's a specialty shop or anything like that. But it's some of the other writing that's actually-
+Yeah, yeah, agree, and I don't disagree with your premise on pornography specifically, or and specifically to children. I just think it shouldn't be allowed. It's not allowed through the mails. It's not allowed to be openly sold over a counter, even if it's a
+
+[03:01:47] Art Bell:  
+Right.
+
+[03:01:47] Caller 37 (Mark):  
+specialty shop or anything like that. But it's some of the other writing that's actually-
 
 [03:01:52] Art Bell:  
 Like wh- All right, all right.

@@ -87,13 +87,7 @@ After the sighting, yeah, I can understand these things do something to you, don
 It was life changing.
 
 [00:08:06] Art Bell:  
-Yeah, life changing. That's right.
-
-[00:08:08] Kim Shaffer:  
-All right.
-
-[00:08:08] Art Bell:  
-Well, go ahead and tell us about it: where, when, all the rest of that sort of thing.
+Yeah, life changing. That's right. All right. Well, go ahead and tell us about it: where, when, all the rest of that sort of thing.
 
 [00:08:13] Kim Shaffer:  
 My son and myself were actually working on a an automobile on August the 2nd, and we generally look at the sky. And I turned around and I saw this little thing in the sky. It was going in and out of a cloud bank, and I thought it was a balloon. And I told my son to keep an eye on it, and I went in the house and got my binoculars, and I came back outside, and I was dumbfounded when I put my binoculars on it because it was a very reflective, copper-colored disc, and it was the most perfect symmetry that one could see.

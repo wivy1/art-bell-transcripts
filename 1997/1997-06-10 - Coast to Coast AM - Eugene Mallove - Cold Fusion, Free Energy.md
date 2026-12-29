@@ -40,7 +40,13 @@ All right, let me read you what I've got here from the media alert release. It s
 Yes, that is accurate according to my conversations with the head of Clean Energy Technologies or CETI as it said they've got a twist to this I'm not sure exactly what it is but my understanding it is it has something to do with a instead of just a static cell it is something where water flows through and gets heat from this unusual cold fusion process whatever the cold fusion process may be but this process this newer technology that they are bringing out flows through piping and maintains a very very extraordinary heating of water to the extent that it was stated as hundreds of watts. There's no particular reason in my mind to think that it couldn't be scaled to almost any level.
 
 [00:14:03] Art Bell:  
-All right. Well, what I was trying to be clear on here is Dr. Patterson's technology, the patented coated bead technology. Apparently, is not used. So, what is it then? A sort of a modification of Dr. Patterson's patent, or does this still actually qualify under his patent? I'm confused.
+All right. Well, what I was trying to be clear on here is Dr. Patterson's technology, the patented coated bead technology apparently is not used.
+
+[00:14:15] Eugene Mallove:  
+Mm-hmm.
+
+[00:14:15] Art Bell:  
+So, what is it then? A sort of a modification of Dr. Patterson's patent, or does this still actually qualify under his patent? I'm confused.
 
 [00:14:25] Eugene Mallove:  
 I my working assumption, not having seen the device myself, we'll wait to see it on ABC, is that it uses particulates of some kind. That is, small particles could be a variant of that bead, but nonetheless not in a static mode. In other words, not held together in a tight, small place like a few cubic centimeters, such as the Patterson cell normally has. But perhaps these beads or some other particulate flowing through in unusual manner in piping and still producing this continuous supply of heat. That is my understand, my latest understanding. But you know, I must say, Patterson cell is by no means the only cold fusion cell that is working on this planet today. I mean, there are numerous cold fusion and quote processes which are producing heat regularly in some instances, not so regularly.
@@ -560,7 +566,13 @@ Well, they have had input power to it. You have to understand that. Ultimately, 
 All right, I want to know how much electrical input does this water heater need to operate?
 
 [01:12:19] Eugene Mallove:  
-Okay, the one they have today. Yes, since I do not have the technical specifications I cannot say. But I can say what I have seen before of their technology. Here's the way it works. They have had little tiny cells demonstrated at various symposia and cold fusion meetings and commercial exhibits, which have, let's say, one watt of input power and several tens of watts of output power running continuously. And any engineer with a an electric meter measuring the input current and voltage and measuring the temperature in and the temperature out could easily determine that the output was about 30 or so times the input power.
+Okay, the one they have today. Yes, since I do not have the technical specifications I cannot say. But I can say what I have seen before of their technology.
+
+[01:12:29] Art Bell:  
+All right.
+
+[01:12:29] Eugene Mallove:  
+Here's the way it works. They have had little tiny cells demonstrated at various symposia and cold fusion meetings and commercial exhibits, which have, let's say, one watt of input power and several tens of watts of output power running continuously. And any engineer with a an electric meter measuring the input current and voltage and measuring the temperature in and the temperature out could easily determine that the output was about 30 or so times the input power.
 
 [01:13:03] Art Bell:  
 All right. Now we get to matters of measurement. Art, would you please ask the doctor if this overunity is merely pointing out an error in units, i.e., perhaps a unit of electricity is not equal to a unit of heat,
@@ -1481,7 +1493,13 @@ It could be steam pressures and so forth. Yes, it's a serious matter. The fact i
 That's really still true today, isn't it? In other words, cold fusion, at its best, is not ready to replace nuclear power plants.
 
 [02:20:23] Eugene Mallove:  
-No, it is not. But it could very quickly. Okay, you see, we have to use the. I would use the paradigm of aviation, and I would use the paradigm of the computer. Now, one many of your listeners may not be aware that between 1903 and 1908, the Wright brothers were flying in broad daylight in Ohio, and they were still dismissed by the establishment. Scientific American, the major eastern media, major all media, refused to acknowledge they had did it, they had done it. Okay, but of course, what happened was once the technology began to be believed, as it did in 1908, after a demonstration in Fort Myer, Virginia, it was a rapid scale up, and we have a very quick introduction of the airplane into World War One and then into commercial service. Computers, personal computers in particular, and even large frame computers came up in the century very rapidly in a very unexpected way, and have obviously revolutionized everything. So I believe that once the first cold fusion devices break through into the marketplace, and I think that can happen.
+No, it is not. But it could very quickly. Okay, you see, we have to use the. I would use the paradigm of aviation, and I would use the paradigm of the computer. Now, one many of your listeners may not be aware that between 1903 and 1908, the Wright brothers were flying in broad daylight in Ohio, and they were still dismissed by the establishment. Scientific American, the major eastern media, major all media,
+
+[02:20:48] Art Bell:  
+That's right.
+
+[02:20:49] Eugene Mallove:  
+refused to acknowledge they had did it, they had done it. Okay, but of course, what happened was once the technology began to be believed, as it did in 1908, after a demonstration in Fort Myer, Virginia, it was a rapid scale up, and we have a very quick introduction of the airplane into World War One and then into commercial service. Computers, personal computers in particular, and even large frame computers came up in the century very rapidly in a very unexpected way, and have obviously revolutionized everything. So I believe that once the first cold fusion devices break through into the marketplace, and I think that can happen.
 
 [02:21:33] Art Bell:  
 Then the acceleration will be rapid.

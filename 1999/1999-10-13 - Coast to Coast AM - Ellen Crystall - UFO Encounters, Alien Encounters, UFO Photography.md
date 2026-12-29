@@ -1418,10 +1418,16 @@ Thin.
 Beige skin, not gray. Beige skin.
 
 [01:42:32] Art Bell:  
-Beige. What's that?
+Beige?
 
-[01:42:34] Ellen Crystall:  
-Beige skin. Beige, like a pale white.
+[01:42:33] Ellen Crystall:  
+What's that?
+
+[01:42:34] Art Bell:  
+Beige skin?
+
+[01:42:35] Ellen Crystall:  
+Beige, like a pale white.
 
 [01:42:41] Art Bell:  
 I was going to say, I'm sort of beige.
@@ -1991,10 +1997,16 @@ Pens. Pens.
 You know, like holding pens.
 
 [02:15:35] Ellen Crystall:  
-Holding areas. Well, yeah, I mean it could be for any reason, but I mean I talk to people.
+Holding areas.
+
+[02:15:37] Art Bell:  
+Mm-hmm.
+
+[02:15:37] Ellen Crystall:  
+Well, yeah, I mean it could be for any reason, but I mean I've talked to people.
 
 [02:15:45] Art Bell:  
-About the breeding thing?
+How about the breeding thing?
 
 [02:15:50] Ellen Crystall:  
 Well, it's not working. Whatever they're doing isn't working. I mean, it should be obvious. The people tend to say like the aliens are experimenting. This always bothered me.
@@ -3354,13 +3366,13 @@ Hemlock, H E M L O C K, Farms, Hawley, H A W L E Y, Pennsylvania. One eight four
 What do you want from people?
 
 [03:42:53] Ellen Crystall:  
-Money. No. No,
+Money. No. No, I -
 
 [03:42:56] Art Bell:  
-I. Yeah, that's why you're selling a book, right?
+Yeah, that's why you're selling a book. But I mean -
 
 [03:42:59] Ellen Crystall:  
-No, I wanted to get information out. I mean, I like to hear from people what they've experienced. Please, if you can include a stamped address, so, you know, an SASE, it helps me.
+Right. No, I wanted to get information out. I mean, I like to hear from people what they've experienced. Please, if you can include a stamped address, so, you know, an SASE, it helps me.
 
 [03:43:18] Art Bell:  
 So you do try to write back to them.

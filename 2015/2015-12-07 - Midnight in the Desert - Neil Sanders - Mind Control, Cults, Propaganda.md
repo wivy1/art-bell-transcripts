@@ -418,13 +418,19 @@ Well, absolutely. I mean, you know, it's monstrous. Using terrorism for any mean
 Well, let me ask you a question and just flush this out. Are you personally also upset with or disgusted by American imperialism?
 
 [00:41:12] Neil Sanders:  
-Not just American imperialism. I think the foreign policy of a lot of nations is despicable.
+Not just American imperialism. I think the foreign policy of a lot of nations is despicable. And I think-
 
 [00:41:18] Art Bell:  
 Including is that including yours?
 
 [00:41:20] Neil Sanders:  
-Yeah, absolutely. And I think a lot of what we do is couched in flowery rhetoric, and it uses suspiciously fortuitous world events to cover up what is essentially going to be of economic benefit to the invading country.
+Yeah, absolutely. And I think a lot of what we do is couched in flowery rhetoric, and it uses
+
+[00:41:29] Art Bell:  
+Well, yeah.
+
+[00:41:29] Neil Sanders:  
+Suspiciously fortuitous world events to cover up what is essentially going to be of economic benefit to the invading country.
 
 [00:41:43] Art Bell:  
 Yeah, I'm sure that's true. And we can look back to what we did in Iraq as the reason for ISIS being where it is right now. And I do look at it that way. And boy, what a mess that was! However, no, there's no saying he was a good guy. I mean, and there's really no saying Assad's a good guy either. Now they're very, very strong hands in their country when they have control.
@@ -634,7 +640,13 @@ Well, again, in the same way that I understand why the IRA formed and can unders
 Okay, our president referred to ISIS as a death cult.
 
 [01:05:41] Neil Sanders:  
-Yeah, I mean, to an extent, that's true, but also that's just very catchy copy, isn't it?
+Yeah.
+
+[01:05:41] Art Bell:  
+The other day. Think that's accurate?
+
+[01:05:42] Neil Sanders:  
+I mean, to an extent, that's true, but also that's just very catchy copy, isn't it?
 
 [01:05:47] Art Bell:  
 Well, it is. Yeah, it is very catchy. Death cult. However, you are likening ISIS to a cult, though, right?

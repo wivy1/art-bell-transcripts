@@ -112,8 +112,20 @@ And he's disappeared.
 [00:11:19] Roger Leir:  
 He was devastated after giving this information out at a press conference in Roswell during the anniversary celebration.
 
-[00:11:32] Art Bell:  
-Oh, I remember that. Yes, of course, I remember that.
+[00:11:31] Art Bell:  
+Oh! Oh, I remember that.
+
+[00:11:33] Roger Leir:  
+Remember?
+
+[00:11:34] Art Bell:  
+Yes.
+
+[00:11:34] Roger Leir:  
+Yeah.
+
+[00:11:34] Art Bell:  
+Of course, I remember that.
 
 [00:11:36] Roger Leir:  
 Well, when he got back, they pulled his funding from the department, closed up the department. He lost his job, wound up in a divorce situation, and now we can't find him anywhere.

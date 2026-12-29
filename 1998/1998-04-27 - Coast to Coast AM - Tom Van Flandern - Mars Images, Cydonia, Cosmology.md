@@ -205,7 +205,13 @@ Well, some of the people that came out against artificiality a bit too early and
 Well, right now, yeah, right now NASA really doesn't have a position. They have not commented. They've been totally silent on the matter. Do you expect them to remain silent, or do you think they'll have something to say at some point here?
 
 [00:34:41] Tom Van Flandern:  
-No, I expect them to remain silent because there are thousands of scientists within NASA, and they're as divided as the public is over artificial versus natural. Too many people have too much at stake on this one, and so it's it NASA is to be complimented greatly, I think, for sort of getting together enough to agree to take these pictures of Cydonia. Yes. Ahead of many of the other interesting targets on Mars, just because of the possibility that there could be something really special here, and I can only hope now that we're able to be persuasive over the next few weeks that we have indeed found something very special here, so that they will continue photographing the area of Cydonia and some of the anomalous objects we haven't even glanced at yet.
+No, I expect them to remain silent because there are thousands of scientists within NASA, and they're as divided as the public is over artificial versus natural. Too many people have too much at stake on this one, and so it's it NASA is to be complimented greatly, I think, for sort of getting together enough to agree to take these pictures of Cydonia.
+
+[00:35:18] Art Bell:  
+Yes.
+
+[00:35:18] Tom Van Flandern:  
+Ahead of many of the other interesting targets on Mars, just because of the possibility that there could be something really special here, and I can only hope now that we're able to be persuasive over the next few weeks that we have indeed found something very special here, so that they will continue photographing the area of Cydonia and some of the anomalous objects we haven't even glanced at yet.
 
 [00:35:46] Art Bell:  
 So then you would have to imagine that inside NASA right now, quietly where we can't hear it, there is a gigantic debate going on. Probably lots of fighting.
@@ -217,7 +223,13 @@ Yes, I would imagine that. Yes.
 Can they do it? Can they go back and reimage Cydonia over the next few months without great threat to the spacecraft or great threat to the remainder of the mission?
 
 [00:36:12] Tom Van Flandern:  
-That's an important question. Well, the circumstances are that Mars is now wrapping around the far side of the sun from Earth. The result is that it's going to be too close to our line of sight to the sun for the next few weeks for communications. Ah. So the spacecraft will be shut down during that period to conserve power, and somewhere near the end of May, it will emerge again from this conjunction condition, and we'll be able to power it up and communicate again. And there will be then an additional period of time when it could take photographs of Cydonia every nine days, as it has it did during the month of April.
+That's an important question. Well, the circumstances are that Mars is now wrapping around the far side of the sun from Earth. The result is that it's going to be too close to our line of sight to the sun for the next few weeks for communications.
+
+[00:36:31] Art Bell:  
+Ah.
+
+[00:36:32] Tom Van Flandern:  
+So the spacecraft will be shut down during that period to conserve power, and somewhere near the end of May, it will emerge again from this conjunction condition, and we'll be able to power it up and communicate again. And there will be then an additional period of time when it could take photographs of Cydonia every nine days, as it has it did during the month of April.
 
 [00:37:03] Art Bell:  
 Would we get what you were hoping for, or could we get that? That is a look at the face the way you want it during that period.

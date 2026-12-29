@@ -631,11 +631,11 @@ Holy mackerel! And you saw this.
 [00:49:17] Wayne Green:  
 Yes, indeed.
 
-[00:49:22] Art Bell:  
-That is incredible. So
+[00:49:20] Art Bell:  
+Hmm. That is incredible.
 
 [00:49:25] Wayne Green:  
-Yes, this is coming along. I'm publishing a magazine on the subject called Cold Fusion, and most of my contributors are from Japan, because that's where the major funding is in this. The United States government has done everything it can to stop any any development in the United States of this.
+So yes, this is coming along. I'm publishing a magazine on the subject called Cold Fusion, and most of my contributors are from Japan, because that's where the major funding is in this. The United States government has done everything it can to stop any any development in the United States of this.
 
 [00:49:48] Art Bell:  
 Why? Why? We have air.

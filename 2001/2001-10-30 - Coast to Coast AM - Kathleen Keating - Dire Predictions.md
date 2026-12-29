@@ -323,7 +323,13 @@ I'm calling from Western Canada.
 Yes, sir.
 
 [00:24:10] Caller 7:  
-And just the break prior to your show, there was some information about the warning that was issued. Yes. Heard about that?
+And just the break prior to your show, there was some information about the warning that was issued.
+
+[00:24:17] Art Bell:  
+Yes.
+
+[00:24:17] Caller 7:  
+Heard about that?
 
 [00:24:18] Art Bell:  
 Oh, yes.
@@ -626,7 +632,13 @@ But it's probably true. I know that certainly workers in Colombia make a lot fro
 Yeah, absolutely, because it couldn't be anything among sane people but a popular idea. I mean, if they have such a drug war, it would seem that that would be you know one of the first things they would have done.
 
 [00:37:57] Art Bell:  
-60%. Yeah, I mean, most of it has got to be going for weapons and the war effort and so forth. Now, so yeah, I agree completely. Absolutely. All right, thank you.
+60%. Yeah, I mean, most of it has got to be going for weapons and the war effort and so forth. Now, so yeah, I agree completely. Blow them to hell.
+
+[00:38:04] Caller 11 (Larry):  
+Absolutely.
+
+[00:38:05] Art Bell:  
+All right, thank you.
 
 [00:38:06] Caller 11 (Larry):  
 Thank you, sir.
@@ -1061,7 +1073,13 @@ Yes.
 And of course the Muslims are in there too, trying to, they're getting rid of all the Jewish artifacts and anything of history that is true history is being destroyed, so that we're setting the stage not only for the end of Christianity, but the alien deception is part of the Temple Mount problem, in that we're going to see them taking an active role. We're probably even going to be shown holograms that will have, you know, been doctored to give us what they feel is history.
 
 [01:03:45] Art Bell:  
-I was thinking that's what we should do to the Taliban. That we have the we're the ones with the good technology in that area. Sure. Why not use it on them?
+I was thinking that's what we should do to the Taliban. That we have the we're the ones with the good technology in that area.
+
+[01:03:54] Kathleen Keating:  
+Sure.
+
+[01:03:55] Art Bell:  
+Why not use it on them?
 
 [01:03:57] Kathleen Keating:  
 Well, that's a good question.
@@ -1154,7 +1172,13 @@ We could hope for that and pray for that.
 In recent days, it doesn't seem like that's a likely course, does it?
 
 [01:08:37] Kathleen Keating:  
-No, not when we're going by leaps and bounds towards the new world order. Yeah. Because it's going to come from security. We need security, so we're going to give away everything just to get it. We need peace, and it's going to be that horrific in this country that we're going to beg for the national ID card. We're going to beg for our freedom to be taken away.
+No, not when we're going by leaps and bounds towards the new world order.
+
+[01:08:41] Art Bell:  
+Yeah.
+
+[01:08:41] Kathleen Keating:  
+Because it's going to come from security. We need security, so we're going to give away everything just to get it. We need peace, and it's going to be that horrific in this country that we're going to beg for the national ID card. We're going to beg for our freedom to be taken away.
 
 [01:08:55] Art Bell:  
 Well, fear will do that, won't it?
@@ -2567,7 +2591,13 @@ I think they are going to attack the United States ultimately and invade it.
 Right.
 
 [02:09:35] Kathleen Keating:  
-And I have no doubts about that. And that comes not only from visionaries but from government sources. Yeah. And that's the sad thing about it.
+And I have no doubts about that. And that comes not only from visionaries but from government sources.
+
+[02:09:42] Caller 28 (Dieter):  
+Yeah.
+
+[02:09:42] Kathleen Keating:  
+And that's the sad thing about it.
 
 [02:09:45] Caller 28 (Dieter):  
 And is there? Would there be any? I mean, does the Al Qaeda network have anything to do with this?

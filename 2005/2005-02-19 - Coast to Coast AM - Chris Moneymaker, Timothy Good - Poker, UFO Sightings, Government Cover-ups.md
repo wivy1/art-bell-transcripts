@@ -1062,7 +1062,13 @@ Yes, well, are they our creators?
 Well, what I understand is that they genetically upgraded the existing beings on this planet, the basic humans that when they first appeared, the basic creatures.
 
 [01:35:04] Art Bell:  
-So there was already life existent on Earth when they arrived, and they did the upgrade.
+So there was already life existent on Earth when they arrived, and they did -
+
+[01:35:09] Timothy Good:  
+Apparently.
+
+[01:35:09] Art Bell:  
+They did the upgrade.
 
 [01:35:10] Timothy Good:  
 Yes, yes. I mean, we were you know just vaguely out of the ape stage, and so it is said. So it is said by a lot of contactees. I have a lot of reports of this in Alien Base, my book, which specializes in contact stories. And there's a marvelous story by Albert Coe, who encountered an alien being and his spacecraft in Canada in 1920. And he had meetings throughout his life with this person and with one or more of these people. And I find that story very compelling.

@@ -137,7 +137,7 @@ Well, then where?
 Wow! Amazing.
 
 [00:22:18] Art Bell:  
-Yeah. Big enough to demolish a house.
+Yeah. How- big enough to demolish a house?
 
 [00:22:21] Caller 4 (Mike):  
 Well, it did a lot of damage to it, and it totally totaled the vehicle today.
@@ -611,7 +611,19 @@ I am completely in complete agreement with you. It looks so hopeless in that sen
 Well, we'll come back to that, Doctor. I'm in a little town called Pahrump, Nevada, in the high desert. I wonder if you know where that is.
 
 [00:52:42] Orrin Pilkey:  
-Well, I think you're not far from Yucca Mountain, judging from the introduction here. Is that true? I don't know where that town is. No.
+Well, I think you're not far from Yucca Mountain, judging from the
+
+[00:52:45] Art Bell:  
+That's-
+
+[00:52:46] Orrin Pilkey:  
+Introduction here. Is that true?
+
+[00:52:48] Art Bell:  
+Yeah.
+
+[00:52:48] Orrin Pilkey:  
+I don't know where that town is. No.
 
 [00:52:50] Art Bell:  
 No, that's all right. We're about 65 miles to the west of Las Vegas, and kind of not all that far from Yucca Mountain. So I am very, very, very interested in what you have to say about Yucca Mountain. I'm very concerned about Yucca Mountain and what they're going to put there, and they tell me that we're going to have to be custodians of this very dangerous stuff for tens, if not hundreds of thousands of years, and mankind has done nothing for that period of time.

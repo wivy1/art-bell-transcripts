@@ -1330,7 +1330,19 @@ But did you sort of challenge him with some of the questions that the debate rai
 Yes, I did.
 
 [01:22:46] Caller 1:  
-Yes. I'm sorry, I missed it, Father Martin. Yeah, my Irish grandmother, God bless her soul, when she had me.
+Uh-huh.
+
+[01:22:46] Art Bell:  
+Yes.
+
+[01:22:46] Caller 1:  
+I'm sorry I missed it. Father Martin?
+
+[01:22:48] Malachi Martin:  
+Yeah.
+
+[01:22:49] Caller 1:  
+My Irish grandmother, God bless her soul, when she had me.
 
 [01:22:53] Malachi Martin:  
 Oh, where she come from?
@@ -1420,10 +1432,10 @@ Strange signs, but there are strange things happening all over the place, Art, a
 Paducah, Paducah, Kentucky. A 14-year-old walks in and kills three classmates, wounds six others, and gives only as an explanation those who know him that he was angry at us, at society.
 
 [01:26:40] Malachi Martin:  
-Oh boy. Oh boy.
+Oh boy. Oh boy. Oh boy.
 
-[01:26:42] Art Bell:  
-Oh boy. Yeah. You know, you see statistics today indicating that crime, violent crime, is down, but the very nature of crime has utterly changed. At one time, Father, when one person would take the life of another, there usually was a reason. Man catches a wife in bed with somebody else.
+[01:26:43] Art Bell:  
+Yeah. You know, you see statistics today indicating that crime, violent crime, is down, but the very nature of crime has utterly changed. At one time, Father, when one person would take the life of another, there usually was a reason. Man catches a wife in bed with somebody else.
 
 [01:27:03] Malachi Martin:  
 All robbery,
@@ -2101,10 +2113,22 @@ It seems so cosmically unfair. If there is no such, you know, I listen to and I 
 Yes, yes,
 
 [01:50:14] Art Bell:  
-And they will forward the theory of karmic work off. You know that from one lifetime to another. Yeah.
+And they will forward the theory of karmic work off. You know
 
-[01:50:21] Malachi Martin:  
+[01:50:19] Malachi Martin:  
 Yeah.
+
+[01:50:19] Art Bell:  
+that
+
+[01:50:19] Malachi Martin:  
+Yeah.
+
+[01:50:19] Art Bell:  
+from one lifetime to another.
+
+[01:50:20] Malachi Martin:  
+Yeah. Yeah. Yeah.
 
 [01:50:21] Art Bell:  
 But if there is not that, and that we all begin roughly equally, it just doesn't seem fair.

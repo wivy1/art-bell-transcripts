@@ -2348,10 +2348,16 @@ Several seven bodies or however you want to put it.
 Sure.
 
 [01:58:11] Caller 13:  
-Do you have any idea why they will not publish the complete works of Charles Darwin in this country? Why they only publish the one volume called his, you know, Speculations on Evolution of the Species? Because he wrote about seven bodies and seven.
+Do you have any idea why they will not publish the complete works of Charles Darwin in this country? Why they only publish the one volume called his, you know, Speculations on Evolution of the Species?
+
+[01:58:28] Art Bell:  
+Hmm.
+
+[01:58:29] Caller 13:  
+Because he wrote about seven bodies and seven.
 
 [01:58:33] James Van Praagh:  
-Did he? I don't even know. I did he really? I know I did not know that.
+Did he? See, I don't even know. I- did he really? I know I did not know that.
 
 [01:58:36] Caller 13:  
 Well, but they only publish it in England, and when you go in an English bookstore, they ask you if you want the only book that the Americans ever want, or that if you want the complete work.

@@ -482,7 +482,13 @@ Oh no, no heavens, heavens, no.
 Where are you?
 
 [01:05:33] Art Bell:  
-My board operator is in. Yeah, he. Well, yeah, my board operator is in D.C. I'm in the state of Nevada near Las Vegas.
+My board operator is in-
+
+[01:05:33] Timothy Good:  
+Because I heard D.C. mentioned at some point.
+
+[01:05:35] Art Bell:  
+Yeah, he- Well, yeah, my board operator is in D.C. I'm in the state of Nevada near Las Vegas.
 
 [01:05:40] Timothy Good:  
 Oh my goodness me! You're about eight hours away. Yeah, I would say.
@@ -712,7 +718,13 @@ Do you know? I've never looked, Art.
 I see.
 
 [01:28:33] Timothy Good:  
-I've never looked, Art, because I've got, you know, I've got them all, including some original prints. Yeah.
+I've never looked, Art, because I've got, you know, I've got them all, including some original prints.
+
+[01:28:37] Art Bell:  
+In your book.
+
+[01:28:38] Timothy Good:  
+Yeah.
 
 [01:28:39] Art Bell:  
 Right. Well, listen, it has been quite an evening, and I want to thank you for being on. We're going to cut it a little short here, but again, I want to thank you for being on and joining us tonight.

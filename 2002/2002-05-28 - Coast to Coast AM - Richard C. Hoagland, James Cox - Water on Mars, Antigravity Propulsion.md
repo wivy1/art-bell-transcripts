@@ -515,7 +515,13 @@ Yeah, I have it full screen.
 Okay, so you've got the close-ups.
 
 [00:18:40] Art Bell:  
-Ah, yeah. The arrows. Oh, yeah.
+Ah, yeah.
+
+[00:18:41] Richard C. Hoagland:  
+The arrows.
+
+[00:18:41] Art Bell:  
+Oh, yeah.
 
 [00:18:41] Richard C. Hoagland:  
 All right. We now know we put a major piece up on the web tonight. Mike and I wrote this over the weekend, and we've been kind of sitting on it to wait for the right time. Tonight was the right time because of this NASA announcement. This was released of a region of Mars at about 2 degrees north and 29 degrees west, near the equator. Okay, and it's a region called a chaos region. Mars has several of these. They're areas where, on the visible images, it looks like something had just shattered the ground, like it was a drinking glass, and it had cracked. And you have all these fractures.
@@ -2294,13 +2300,16 @@ Oh sure.
 And how does your landlord handle it?
 
 [01:49:29] James Cox:  
-They know I'm a good tenant and I'm very respectful of my neighbors. So there's really hasn't been any problem. No problem. Yeah.
+They know I'm a good tenant and I'm very respectful of my neighbors. So there's really hasn't been any problem.
+
+[01:49:36] Art Bell:  
+No problem.
+
+[01:49:37] James Cox:  
+Yeah.
 
 [01:49:38] Art Bell:  
-Okay.
-
-[01:49:39] Art Bell:  
-And the man below you, even then, no problem?
+Okay. And the man below you, even then, no problem?
 
 [01:49:43] James Cox:  
 The only problem is at night. He needs to you know get his sleep. But during the day it's you know people turn their radios up and are allowed to make a little bit of noise. But basically at night you know after nine o'clock when people want to get their sleep you have to.

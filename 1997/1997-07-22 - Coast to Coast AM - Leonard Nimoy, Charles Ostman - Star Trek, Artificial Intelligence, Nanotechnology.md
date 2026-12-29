@@ -1583,10 +1583,10 @@ By today's standards, I would call it nanotechnology. Now, I don't know what the
 Well, what I call it is a replicator.
 
 [01:40:31] Charles Ostman:  
-Yes, that'd be fine. And some people call it attaining godness or something. I'm not quite done it to that level of you know theological reference. But the point I'm trying to get at is, what killed off the Krell in that story were monsters of the id. I.e., even though in the conscious mind their lives were benign and beyond predatory activities and so forth, the hidden subconscious came to life in ways that they couldn't possibly imagine, and all these terrible demons and monsters were created, which essentially exterminated entire race. Right.
+Yes, that'd be fine. And some people call it attaining godness or something. I'm not quite done it to that level of you know theological reference. But the point I'm trying to get at is, what killed off the Krell in that story were monsters of the id. I.e., even though in the conscious mind their lives were benign and beyond predatory activities and so forth, the hidden subconscious came to life in ways that they couldn't possibly imagine, and all these terrible demons and monsters were created, which essentially exterminated entire race in a fortnight.
 
 [01:41:02] Art Bell:  
-That's right.
+Right. That's right.
 
 [01:41:03] Charles Ostman:  
 Now, would that actually occur here in this implementation? I honestly don't know. But I might suggest the following: that this is an evolutionary process. Forgive me, my use of the word again. But all right. That organisms I think scatter throughout the universe have gone through this series of steps, a series of tests, if you will.
@@ -2147,7 +2147,7 @@ Have you been following the Pathfinder photos on the internet pretty close?
 I would not say. I did at first. I followed them very closely, and then I began to sort of, I guess, the interest waned a little bit because, well, they're rocks.
 
 [02:22:12] Caller 16:  
-Well, yeah, that's what I'm getting at. The only thing you've seen of the horizon, okay, what are those two mountains that they call, what?
+Well, yeah, that's what I'm getting at. The only thing you've seen of the horizon, okay, what are those two mountains that they call, what, Twin Peaks?
 
 [02:22:21] Art Bell:  
 Twin Peaks? Yeah.

@@ -530,10 +530,10 @@ Yeah, sure, it'll get sick.
 It's sick and fat.
 
 [00:38:08] Art Bell:  
-Of course, you couldn't feed it. That's right.
+Of course, you couldn't feed it just chocolate.
 
-[00:38:10] Lorraine Day:  
-You have to feed your body what it needs to build new cells. Otherwise, you get sick and die.
+[00:38:09] Lorraine Day:  
+That's right. You have to feed your body what it needs to build new cells. Otherwise, you get sick and die.
 
 [00:38:16] Art Bell:  
 Sure.
@@ -1141,13 +1141,13 @@ Well, again, the protein is. Let me give you an illustration of that. Protein is
 Right.
 
 [01:22:26] Lorraine Day:  
-The fastest period of time, the fastest growth in any human being's life is from birth to six months, where you will double your birth weight. Correct.
+The fastest period of time, the fastest growth in any human being's life is from birth to six months, where you will double your birth weight. Correct?
 
 [01:22:35] Art Bell:  
-Correct.
+Correct. Sure.
 
 [01:22:35] Lorraine Day:  
-Sure. Okay, so that is the period of time when you need the highest percentage of protein in your diet.
+Okay, so that is the period of time when you need the highest percentage of protein in your diet.
 
 [01:22:43] Art Bell:  
 Okay. And then after that, only for repair, something like that.
@@ -1279,7 +1279,13 @@ Well, I mean, the thing is that we certainly, if we hadn't raised animals, you k
 Yes, I've heard.
 
 [01:32:53] Lorraine Day:  
-And not only that, when an animal dies or a human dies, rigor mortis sets in. Correct.
+And not only that, when an animal dies or a human dies, rigor mortis sets in.
+
+[01:32:59] Art Bell:  
+Right.
+
+[01:32:59] Lorraine Day:  
+Correct?
 
 [01:33:00] Art Bell:  
 Right.
@@ -2131,7 +2137,7 @@ But just before you do, you said never another vaccination, Doctor. You said tha
 Not by vaccination.
 
 [02:18:48] Art Bell:  
-How have they been eradicated? Yes, they have.
+How have they been er- Yes, they have.
 
 [02:18:49] Lorraine Day:  
 No.
@@ -2139,14 +2145,14 @@ No.
 [02:18:50] Art Bell:  
 Polio?
 
-[02:18:51] Lorraine Day:  
-No. No.
+[02:18:50] Lorraine Day:  
+No. No. No.
 
-[02:18:51] Art Bell:  
-No.
+[02:18:52] Art Bell:  
+No, no, no?
 
 [02:18:52] Lorraine Day:  
-No. No. No. If you look, if you look on my website, you will see a book reference there showing that, in fact, these are government statistics showing that the incidence of polio was coming down dramatically long before vaccinations, because of better sanitation and things like that. So the incidence was coming way down with the introduction of both the oral and the injectable polio vaccine. The slope of the curve did not change one bit, meaning that it had no effect, except that after vaccinations were introduced, 80% of all cases of polio were caused by the vaccination that the child received.
+No. No. If you look, if you look on my website, you will see a book reference there showing that, in fact, these are government statistics showing that the incidence of polio was coming down dramatically long before vaccinations, because of better sanitation and things like that. So the incidence was coming way down with the introduction of both the oral and the injectable polio vaccine. The slope of the curve did not change one bit, meaning that it had no effect, except that after vaccinations were introduced, 80% of all cases of polio were caused by the vaccination that the child received.
 
 [02:19:35] Art Bell:  
 So you're saying the polio vaccine didn't kill polio? Polio died a natural death.
@@ -2643,10 +2649,16 @@ All right. When do you anticipate that American health authorities will have no 
 Well, they're already doing that. They're already talking about steps that they're taking to make sure that they don't have it here. Although I'm sure they know that it's already here. Even Stan Prusiner says it is most likely in this country. He's being politically correct. I would think that within three years they would not be able to avoid it. Although I can't tell, they can lie a lot. They did in the AIDS epidemic for a long, long time, and they continue to lie.
 
 [02:47:36] Art Bell:  
-Yes, but with the pressure of knowing what's happening in Europe, it seems to me that at some point it will-
+Yes, but with the pressure of knowing what's happening in Europe,
+
+[02:47:39] Lorraine Day:  
+Yeah.
+
+[02:47:39] Art Bell:  
+It seems to me that at some point it'll-
 
 [02:47:42] Lorraine Day:  
-Break.
+It will break.
 
 [02:47:43] Art Bell:  
 Yeah, you'll reach a critical point, and they're going to have to say something.

@@ -1282,7 +1282,13 @@ Okay. When they left, many of the males, and I believe the Bible even refers to 
 Yes.
 
 [01:43:56] Alex Collier:  
-They slept with the marts. Yes. They left offspring.
+They slept with them, Art.
+
+[01:43:57] Art Bell:  
+Yes.
+
+[01:43:57] Alex Collier:  
+They left offspring.
 
 [01:43:59] Art Bell:  
 Yes, I know.
@@ -2713,7 +2719,13 @@ Okay. My question is, I was born in 1948, and in August, and for the longest tim
 All right, Frenchie, stop and listen. The one problem that I've had with a lot of people who follow reincarnation, apparently like Frenchie, is that everybody exposed to their prior lives turns out to have been royalty or kings, or it seems like you rarely talk to people who were common folk, you know, the way most of us are now, and that should be the most common remembrance.
 
 [03:14:02] Alex Collier:  
-Yeah, there's been a lot more Indians than there have chiefs. That's right. There really have been. But you know, to answer your question, Frenchie, you know, everybody has cellular memory, and any kind of an experience can trigger it. You know, your subconscious could bring it forth, and people think it's just a daydream. There's a lot more to it. No one really understands here on Earth how our mind really works. You know, and the mind records information holographically. That's the way it works. So try to think in a holographic way. In other words, when you see yourself in that position, move yourself around that vision. In other words, just don't see it three dimensionally. Experience it fourth dimensionally, fifth dimensionally. Smell it, taste it. You know, imagine yourself doing all of that, and maybe it'll help trigger more.
+Yeah, there's been a lot more Indians than there have chiefs.
+
+[03:14:07] Art Bell:  
+That's right.
+
+[03:14:07] Alex Collier:  
+There really have been. But you know, to answer your question, Frenchie, you know, everybody has cellular memory, and any kind of an experience can trigger it. You know, your subconscious could bring it forth, and people think it's just a daydream. There's a lot more to it. No one really understands here on Earth how our mind really works. You know, and the mind records information holographically. That's the way it works. So try to think in a holographic way. In other words, when you see yourself in that position, move yourself around that vision. In other words, just don't see it three dimensionally. Experience it fourth dimensionally, fifth dimensionally. Smell it, taste it. You know, imagine yourself doing all of that, and maybe it'll help trigger more.
 
 [03:15:04] Art Bell:  
 Sure. My complaint is, you rarely hear somebody call and say, "Hey, Art." You know, every time I go to a fast food place and somebody says, "Would you like fries with that?" I flash to a prior life. You never hear that.

@@ -95,7 +95,13 @@ I don't know. Did you? I seen. I can't remember where it was, but a scientist, a
 Oh yes, of course.
 
 [00:13:00] Caller 2 (Matthew):  
-And there's a, I believe an astronomer said that there's pretty much no way she could have come up with this star chart by random. That he's thinking that this is just one more, you know, proof that this happened. That this intelligence, whatever it was, was from the Zeta Reticuli system. I don't know if you caught that on the news anywhere.
+And there's a, I believe an astronomer said that there's pretty much no way she could have come up with this star chart by random.
+
+[00:13:10] Art Bell:  
+Mm-hmm.
+
+[00:13:11] Caller 2 (Matthew):  
+That he's thinking that this is just one more, you know, proof that this happened. That this intelligence, whatever it was, was from the Zeta Reticuli system. I don't know if you caught that on the news anywhere.
 
 [00:13:29] Art Bell:  
 Ah, no, not particularly. But who knows? They may have been. That's a very popular place in the UFO world, Zeta Reticuli.
@@ -119,7 +125,13 @@ Yes, it is me. Hi.
 Hi there. So, I came to you before, and you said nothing.
 
 [00:14:25] Caller 3 (Tiger Lily):  
-I know. I heard the bleep, and then I couldn't hear your voice at all. So I started talking.
+I know. I heard the bleep, and then I couldn't hear your voice at all.
+
+[00:14:29] Art Bell:  
+Oh, okay.
+
+[00:14:29] Caller 3 (Tiger Lily):  
+So I started talking.
 
 [00:14:31] Art Bell:  
 Well, as look, so everybody knows when you call on Skype. If you hear audio like my voice, music, whatever we happen to have on at the moment, it means you're going to get through. So just relax, turn down your device, and wait until- You sent me that, huh? I love it.
@@ -716,7 +728,13 @@ He said my birthday too, and that freaked me out. And I heard it all, and I was 
 You should also keep in mind the way I began the call. You know, you're not going to live very much longer, so you should take that as like a double warning.
 
 [00:47:29] Caller 9:  
-Oh, definitely. I've got a story I've been wanting to tell you for years, and it's something I don't think anybody has ever experienced before with Bigfoot.
+Oh, definitely. I've got a story I've been wanting to tell you for years,
+
+[00:47:34] Art Bell:  
+All right.
+
+[00:47:35] Caller 9:  
+And it's something I don't think anybody has ever experienced before with Bigfoot.
 
 [00:47:41] Art Bell:  
 Okay.
@@ -770,12 +788,18 @@ Yeah, and the guy he had his foot on the brake, and the red lights was hitting t
 Yes,
 
 [00:48:58] Caller 9:  
-I look up and I see Bigfoot standing there, and I knew it was Bigfoot. Anyway,
+I look up and I see Bigfoot standing there, and I knew it was Bigfoot. Anyway, I-
 
 [00:49:05] Art Bell:  
-And you knew this why? I mean, you describe it.
+And you knew this why? I mean, you-
 
-[00:49:08] Caller 9:  
+[00:49:07] Caller 9:  
+I knew because I've-
+
+[00:49:08] Art Bell:  
+Describe it.
+
+[00:49:10] Caller 9:  
 Okay, it was. I'm sitting there and I'm looking at it. It was kind of reddish, but I'm pretty sure it was red, though. Even though that there was light on it that was red, the eyes were glowing reddish orange.
 
 [00:49:23] Art Bell:  
@@ -1911,10 +1935,10 @@ You know, I was just hoping it was kind of like an open lines night.
 Well, it is an open lines night on every other line, but you've called the "I'm Losing My Mind." So you're going to have to quickly sound like you're losing your mind, or I can't keep you here.
 
 [01:35:35] Caller 22:  
-No, I'm not losing my mind on this. Yeah, I'm sorry about that, big guy.
+No, I'm not losing my mind on this. Yeah, I'm sorry about that, big guy. Thank you.
 
-[01:35:44] Art Bell:  
-Thanks, thanks for the try and the call. Maybe I'm losing mine. Yeah, the clothes part. It's dark over there, right? The clothes part walks right past Jesus. Probably has red eyes, right? And then it's over. Raging into the night, indeed. And don't be offended by my bumper music, but Amy, hi there.
+[01:35:43] Art Bell:  
+All right. Thanks, thanks for the try and the call. Maybe I'm losing mine. Yeah, the clothes part. It's dark over there, right? The clothes part walks right past Jesus. Probably has red eyes, right? And then it's over. Raging into the night, indeed. And don't be offended by my bumper music, but Amy, hi there.
 
 [01:36:07] Caller 23 (Amy):  
 Hi there, Art. I had a funny story, and it's regarding the very subject you just mentioned-bumper music.
@@ -2205,10 +2229,16 @@ You wish? You see, there is an edge of that going on here. There really is. I me
 I think what's happening is.
 
 [01:46:43] Art Bell:  
-Oh my God! I just looked at the clock and it's 11:11. That's it. We're done now.
+Oh my God! I just looked at the clock and it's 11:11. That's it.
 
-[01:46:51] Caller 26 (Chelsea):  
-That's it. Now.
+[01:46:49] Caller 26 (Chelsea):  
+Yeah.
+
+[01:46:50] Art Bell:  
+We're done now.
+
+[01:46:52] Caller 26 (Chelsea):  
+That's it. Yep.
 
 [01:46:55] Art Bell:  
 Well, okay. I guess there's a little of that going on, but you do have to admit some of these people are right. I mean, the world is kind of nuts right now, isn't it?
@@ -2397,7 +2427,13 @@ I'm well, thank you.
 That's great. I just wanted to give a plug to your new YouTube channel.
 
 [01:56:01] Art Bell:  
-Oh. I do have a new. The things you're going to see on that channel, I'm telling you. I hope you don't blush.
+Oh. I do have a new-
+
+[01:56:03] Caller 29 (Jazmunda):  
+YouTu- Go ahead.
+
+[01:56:04] Art Bell:  
+The things you're going to see on that channel, I'm telling you. I hope you don't blush.
 
 [01:56:11] Caller 29 (Jazmunda):  
 It's `youtube.com/c/ArtBell51`.
@@ -2698,7 +2734,13 @@ This is Millie. Hi, I'm Millie, and I'm in Central Arkansas.
 Okay.
 
 [02:09:42] Caller 33 (Millie):  
-And I've got two quick stories for you tonight. We're talking about the shadow people.
+And I got two quick stories for you tonight.
+
+[02:09:45] Art Bell:  
+Okay.
+
+[02:09:46] Caller 33 (Millie):  
+We're talking about the shadow people?
 
 [02:09:49] Art Bell:  
 Yes.
@@ -2764,7 +2806,13 @@ Yeah, you never know.
 No, you never know. Indeed, don't go to Alaska.
 
 [02:12:01] Caller 33 (Millie):  
-Yeah, and then I've seen a UFO. My husband and I were in a park in Tucson. This is both in Tucson, and we were kind of in an argument. Things had happened. My husband, my excuse me, my grandfather passed away, and we were taking care of my grandma, and she was a handful. And we were kind of arguing, and his back was to it. He was kind of leaning back on his, laying back on his elbow, and I was sitting Indian style in the park, and I was talking. And I look up, and it's it was huge. Honest, it had to take up two blocks worth in the sky, and it was really low. It was like hovering right over where my grandma's house was. Basically, but I mean, it would take up the whole two-block radius. It was silver, and it had like black. You could see windows in it.
+Yeah, and then I've seen a UFO. My husband and I were in a park in Tucson. This is both in Tucson, and we were kind of in an argument. Things had happened. My husband, my excuse me, my grandfather passed away, and we were taking care of my grandma, and she was a handful. And we were kind of arguing, and his back was to it. He was kind of leaning back on his, laying back on his elbow, and I was sitting Indian style in the park,
+
+[02:12:31] Art Bell:  
+Yes.
+
+[02:12:31] Caller 33 (Millie):  
+And I was talking. And I look up, and it's it was huge. Honest, it had to take up two blocks worth in the sky, and it was really low. It was like hovering right over where my grandma's house was. Basically, but I mean, it would take up the whole two-block radius. It was silver, and it had like black. You could see windows in it.
 
 [02:12:55] Art Bell:  
 You know, I never know what to say to people like you. Welcome to the club. I mean, almost everybody you talk to has seen a UFO.

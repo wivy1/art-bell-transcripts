@@ -1808,10 +1808,10 @@ And I've listened for over three years. I own a piece of property in Michigan wh
 No, you're making eminently good sense. It depends on the depth of the well. Some wells that are less than 100 feet can be pumped by hand pump, but that's not the way we'd like to do it. Sure, if you could have a small generator or solar power, something of that nature, I think that would be a good investment to do. That sounds like a very good property, and I would keep that property. I would strongly recommend that you begin to get up into that area, make your friends, get things rolling. This is not so easy to do as I have found. It's expensive. It's difficult. The transition tough. You're in a position to do it. I would recommend you do it.
 
 [02:24:03] Caller 11 (Bernada):  
-It's my family's there and everything, so that's
+It's my family's there and everything, so-
 
 [02:24:07] Gary North:  
-You have a tremendous advantage over most.
+That's- You have a tremendous advantage over most.
 
 [02:24:10] Caller 11 (Bernada):  
 And two other quick questions. Bill Clinton has wanted to put a computer in every school for or for every student in every all of the schools, and we have all these home computers also. What about that? I mean,

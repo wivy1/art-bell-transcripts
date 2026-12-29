@@ -239,10 +239,10 @@ Right.
 I was a little concerned about that. Was there any? Would there be any basis to my concern for that? Do you think?
 
 [00:33:57] Kevin FitzGerald:  
-Well, concern in the sense
+Well, concern in the sense of?
 
 [00:33:59] Art Bell:  
-Of of the possibility of something the baboon had then being transferred to the AIDS patient, who would then perhaps transfer it to somebody else, and so forth and so on.
+Of the possibility of something the baboon had then being transferred to the AIDS patient, who would then perhaps transfer it to somebody else, and so forth and so on.
 
 [00:34:11] Kevin FitzGerald:  
 Right, right. Well, I think the situation. I actually never did know all the details of that situation. And I think this is similar in the sense to the baboon heart, in the sense that these were done as drastic last resort measures to keep someone alive.
@@ -1555,13 +1555,13 @@ Uh huh. Hey, you want to know something really cool?
 What?
 
 [02:42:18] Caller 15:  
-Three comets. Remember, Halley's comet came by.
+I've seen three comets. Remember, Halley's comet came by.
 
 [02:42:22] Art Bell:  
-Ah, Halley's, yes. And
+Ah, Halley's, yes.
 
 [02:42:23] Caller 15:  
-then I saw what's the Japanese one?
+And then I saw what's the Japanese one?
 
 [02:42:25] Art Bell:  
 Hyakutake.
@@ -2260,13 +2260,13 @@ Thank you.
 And I'm calling about you. You had the fellow on that was kind of rabid about paramilitarists, whatnot, and the get-together that's going on down in San Diego is apparently a survival convention type thing, and it's they're they're having foods, equipment, things like that, information. There's a guy that I don't know the names, but there's a fellow I believe that was from the Green Berets. It's going to be speaking there, and also a guy that was a whistleblower on the CIA or within the CIA.
 
 [03:12:01] Art Bell:  
-All right. Well, see, yeah, but what I objected to was where he was coming from with it. Right, you
+All right. Well, see, yeah, but what I objected to was where he was coming from with it.
 
 [03:12:07] Caller 26:  
-right but
+Right, but I mean, that's, that's-
 
 [03:12:07] Art Bell:  
-know, painting everybody who would go to something like this as a salivating anti-government militia bomb-carrying twerp. You know, I mean,
+You know, painting everybody who would go to something like this as a salivating anti-government militia bomb-carrying twerp. You know, I mean,
 
 [03:12:17] Caller 26:  
 God forbid you should prepare your family for something like an earthquake or a volcano or societal unrest, things like that.
@@ -2356,16 +2356,10 @@ All right.
 On the clones would have, you know, these people that say they're going to come back another life and so forth. That's one way to come back, right? Have yourself cloned just before you die.
 
 [03:14:47] Art Bell:  
-Well, no, you wouldn't really come back. It would be a an exact copy of. Well, you
-
-[03:14:54] Caller 28 (Keith):  
-You you
-
-[03:14:55] Art Bell:  
-Don't ask me questions like
+Well, no, you wouldn't really come back. It would be a an exact copy of. Well, you, you, you, you, you- Don't ask me questions like that.
 
 [03:14:58] Caller 28 (Keith):  
-That. Okay, and then I used to. I grew up in Washington, by the way, and we used to go hunting and fishing a lot around the hole, and we used to hear about it at the local local little restaurant. And the guys would tell you, "Be careful now, when you're up there." I'd never seen it, but they used to tell us that you know there's a big hole that goes forever. So I don't know, you know, I kind of wish I would have seen it, so I could have told you I'd seen it. I just heard about it when I was a kid.
+Okay, and then I used to. I grew up in Washington, by the way, and we used to go hunting and fishing a lot around the hole, and we used to hear about it at the local local little restaurant. And the guys would tell you, "Be careful now, when you're up there." I'd never seen it, but they used to tell us that you know there's a big hole that goes forever. So I don't know, you know, I kind of wish I would have seen it, so I could have told you I'd seen it. I just heard about it when I was a kid.
 
 [03:15:26] Art Bell:  
 The whole thing is really intriguing, isn't it?

@@ -1033,10 +1033,10 @@ And I understand that even that class is going to be discontinued.
 Ah, that's right. It's all done by fellow hams now. Yeah. So things are rapidly changing, and they're trying to do this to draw people back into ham radio. And I hope they do it because we need a technical base in this country. People who know how to do things beyond pulling out one black box and putting in another black box to fix what's wrong. That's not a real technician. Right.
 
 [02:03:39] Gordon-Michael Scallion:  
-Well, although any time there's a hurricane, a flood, a cyclone, a natural disaster of any type, you will find a ham there with his radio relaying messages. That's one of the you know I've been involved with the civil defense for 30 years, and that's one of the parts of ham radio that I always felt very good about. I felt that was a contribution that I could make. You know, so my station is here for our
+Well, although any time there's a hurricane, a flood, a cyclone, a natural disaster of any type, you will find a ham there with his radio relaying messages. That's one of the you know I've been involved with the civil defense for 30 years, and that's one of the parts of ham radio that I always felt very good about. I felt that was a contribution that I could make. You know, so my station is here for our town if they need it.
 
 [02:04:05] Art Bell:  
-Town if they need it. That's right, as is mine. A lot of hams are of course standing by tonight. All right, we're going to break here, and when we come back, I'm going to open up the phone lines for Gordon-Michael Scallion. So if you have a question for our nation's premier intuitive, that's what we're going to do when we come back. Gordon-Michael Scallion here tonight.
+That's right, as is mine. A lot of hams are of course standing by tonight. All right, we're going to break here, and when we come back, I'm going to open up the phone lines for Gordon-Michael Scallion. So if you have a question for our nation's premier intuitive, that's what we're going to do when we come back. Gordon-Michael Scallion here tonight.
 
 [02:04:56] Unknown Speaker 3 (recording):  
 AM 840 KXNT
@@ -2290,7 +2290,13 @@ All right, fine.
 Did I pass?
 
 [03:25:04] Art Bell:  
-I couldn't do it. Yeah, you passed that one, but now I've got one you can't do. I bet. What's that? It's even easier. And you're going to fall all over yourself. You ready?
+I couldn't do it. Yeah, you passed that one, but now I've got one you can't do, I bet.
+
+[03:25:08] Caller 10:  
+What's that?
+
+[03:25:08] Art Bell:  
+It- it's even easier. And you're going to fall all over yourself. You ready?
 
 [03:25:12] Caller 10:  
 Okay.
@@ -2931,10 +2937,22 @@ Yeah, I was just watching the guy on the news try the ATM machines, and I think 
 Yeah, actually, in spots all across from actually from New York to Las Vegas to the spots where large crowds were going to show, a lot of people showed up, but a lot of people stayed home. And I think you're right about that. A lot of people said, Nah, you know, I think I'd rather bring this in at home.
 
 [03:51:35] Caller 17 (Robert):  
-Yeah. And you know, Art, I never regretted buying some food because one time I decided to try some, and the stuff I got was pretty good. Oh, I know. know. And I just kept on eating it till it was
+Yeah. And you know, Art, I never regretted buying some food because one time I decided to try some,
+
+[03:51:42] Art Bell:  
+Uh-huh.
+
+[03:51:42] Caller 17 (Robert):  
+And the stuff I got was pretty good, you know, the freeze-dried.
+
+[03:51:44] Art Bell:  
+Oh, I- I know. I know.
+
+[03:51:45] Caller 17 (Robert):  
+And I just kept on eating it till it was gone.
 
 [03:51:47] Art Bell:  
-Gone. Well, you know that's exactly. Well, you might've done a little early here, but that's what I told people. You're never going to go wrong stocking up on food because you can always eat your investment. I mean, big deal.
+Well, I- you know that's exactly. Well, you might've done a little early here, but that's what I told people. You're never going to go wrong stocking up on food because you can always eat your investment. I mean, big deal.
 
 [03:51:58] Caller 17 (Robert):  
 Especially if you buy the good stuff.
@@ -3831,7 +3849,13 @@ Okay. Where are you?
 Anchorage, Alaska.
 
 [04:21:07] Art Bell:  
-Oh, Anchorage, huh? Yep. How cold is it up there?
+Oh, Anchorage, huh?
+
+[04:21:09] Caller 28:  
+Yep.
+
+[04:21:09] Art Bell:  
+How cold is it up there?
 
 [04:21:12] Caller 28:  
 Oh, probably about 10 below.
@@ -3918,7 +3942,19 @@ And I just had a little funny observation tonight. Nothing happened, of course. 
 Are you in the police force?
 
 [04:22:35] Caller 29:  
-No. Okay. No, not at all. But there were eight law enforcement officers in a little town called West Carrollton, Ohio. Yes. That surrounded one car, and I thought, my God, what did this person do?
+No.
+
+[04:22:35] Art Bell:  
+Okay.
+
+[04:22:36] Caller 29:  
+No, not at all. But there were eight law enforcement officers in a little town called West Carrollton, Ohio-
+
+[04:22:44] Art Bell:  
+Yes.
+
+[04:22:45] Caller 29:  
+That surrounded one car, and I thought, my God, what did this person do?
 
 [04:22:51] Art Bell:  
 What did they do?
@@ -4065,7 +4101,19 @@ But okay, the prediction is that you, Art, and I are going to meet in person som
 Somewhere during the year.
 
 [04:25:35] Caller 30 (Damien):  
-Yeah. You and I will meet in person, and as we look into each other's eyes. Yes. As I as I see your glowing red eyes bearing down on me, your life will begin will become to enhance for the better.
+Yeah. You and I will meet in person, and as we look into each other's eyes-
+
+[04:25:42] Art Bell:  
+Yes, as I-
+
+[04:25:43] Caller 30 (Damien):  
+Our lives-
+
+[04:25:43] Art Bell:  
+As I see your glowing red eyes bearing down on me-
+
+[04:25:46] Caller 30 (Damien):  
+Right. Your life will begin will become to enhance for the better.
 
 [04:25:51] Art Bell:  
 It will enhance me for seeing your beet red eyes?
@@ -4077,7 +4125,13 @@ Yeah.
 Your glowing red eyes?
 
 [04:25:56] Caller 30 (Damien):  
-Those glowing red eyes will enhance your life even better and greater. And at the same time, it will more enhance my life too. Really. A mutual exchange of energy, positive positive energy.
+Those glowing red eyes will enhance your life even better and greater. And at the same time, it will more enhance my life too.
+
+[04:26:04] Art Bell:  
+Really?
+
+[04:26:05] Caller 30 (Damien):  
+A mutual exchange of energy, positive positive energy.
 
 [04:26:11] Art Bell:  
 You know, I don't know about positive energy from somebody with a name like yours.
@@ -4173,7 +4227,13 @@ You know, it occurs to me that I've got all these oldies, and I think I've got $
 To make this commercial more believable-
 
 [04:30:27] Art Bell:  
-Well, I'm very sorry to be reporting a fatality in Las Vegas. It seems a young man fell off a light pole and died instantly. I'm told in Las Vegas just over the hill. And I guess there's going to be some of that sort of thing going on. There have been some arrested and so forth and so But that's kind of a yearly event in Las Vegas. Usually people don't die who fall off light poles. But it depends, I suppose, on how you land. So that's very sad. Yeah, that's it. Anybody can do this. And name every every song on any given CD, and I have selected one here. You've already got one of the songs on it. If you can name the others, I will send you a personal check, an Art Bell, a Motabelle personal checking account check for $100. Do I feel safe? I hear my wife laughing in the other room. It was either a laugh or a scream. I can't tell which. What? You think anybody could do that? I don't. That's what I think too. Money's safe. First-time caller line, you're on the air. Hi.
+Well, I'm very sorry to be reporting a fatality in Las Vegas. It seems a young man fell off a light pole and died instantly. I'm told in Las Vegas just over the hill. And I guess there's going to be some of that sort of thing going on. There have been some arrested and so forth and so But that's kind of a yearly event in Las Vegas. Usually people don't die who fall off light poles. But it depends, I suppose, on how you land. So that's very sad. Yeah, that's it. Anybody can do this. And name every every song on any given CD, and I have selected one here. You've already got one of the songs on it. If you can name the others, I will send you a personal check, an Art Bell, a Motabelle personal checking account check for $100. Do I feel safe? I hear my wife laughing in the other room. It was either a laugh or a scream. I can't tell which.
+
+[04:31:22] Ramona Bell:  
+What?
+
+[04:31:22] Art Bell:  
+You think anybody could do that? I don't. Yeah, that's what I think too. Money's safe. First-time caller line, you're on the air. Hi.
 
 [04:31:31] Caller 31 (Jessica):  
 Hello.

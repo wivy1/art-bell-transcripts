@@ -14,7 +14,13 @@ Here is Richard C. Hoagland, advisor to NASA, to Walter Cronkite, and winner of 
 Darn, you actually heard about that, huh? A little later in this hour, we're going to get to another email that my friend Arthur Clarke has been sending you. This one was sent, I guess, Saturday on the 7th to the team that just launched the Mars Odyssey back to Mars. And there's some very interesting stuff contained in that email, which everybody's going to want to hear about. But first, let's talk about this picture. It's too bad that most people don't have computers yet.
 
 [00:04:48] Art Bell:  
-Just before we do, Richard, last night's program, the program I did here. Yes. Anybody who left that program early last night was out of their minds.
+Just before we do, Richard, last night's program, the program I did here.
+
+[00:04:53] Richard C. Hoagland:  
+Yes.
+
+[00:04:54] Art Bell:  
+Anybody who left that program early last night was out of their minds.
 
 [00:04:57] Richard C. Hoagland:  
 They missed something.
@@ -2078,7 +2084,13 @@ That's just a dark force entity. I mean, that's a disincarnate spirit that's jus
 Yes,
 
 [02:08:07] Thunder Strikes:  
-You're talking about an evil person. Okay, this could be somebody like, say, Jeffrey Dahmer that decides to come back in and-
+You're talking about an evil person.
+
+[02:08:09] Art Bell:  
+Okay.
+
+[02:08:09] Thunder Strikes:  
+This could be somebody like, say, Jeffrey Dahmer that decides to come back in and-
 
 [02:08:13] Art Bell:  
 You're kidding.

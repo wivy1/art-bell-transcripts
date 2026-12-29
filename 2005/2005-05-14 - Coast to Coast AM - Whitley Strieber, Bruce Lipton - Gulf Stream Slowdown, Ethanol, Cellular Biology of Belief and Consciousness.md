@@ -862,7 +862,13 @@ All right, then let me ask you, give you a scenario, and ask you if this would w
 Yes.
 
 [01:43:13] Art Bell:  
-Could I, over a period of time, go into a meditative state and virtually will that tumor to shrink and eventually disappear altogether? Could I be successful? I mean, is that -
+Could I, over a period of time, go into a meditative state and virtually will that tumor to shrink and eventually disappear altogether?
+
+[01:43:28] Bruce Lipton:  
+Yes.
+
+[01:43:28] Art Bell:  
+Could I be successful? I mean, is that -
 
 [01:43:31] Bruce Lipton:  
 That is the way people - essentially the way people do it.

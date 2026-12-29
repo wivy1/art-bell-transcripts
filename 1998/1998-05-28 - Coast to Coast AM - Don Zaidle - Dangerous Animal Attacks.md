@@ -296,7 +296,19 @@ Protective of their food. Yeah, and you don't want to be the next meal, I guess.
 No.
 
 [00:23:29] Art Bell:  
-You hear about all kinds of things in the media, the popular media. I mean, people being eaten by alligators and all kinds of horrible things have been in the press from time to time. Yes. So that does happen, but I imagine 99.9% of it never hear about. You never hear about, right?
+You hear about all kinds of things in the media, the popular media. I mean, people being eaten by alligators and all kinds of horrible things have been in the press from time to time.
+
+[00:23:42] Don Zaidle:  
+Yes.
+
+[00:23:42] Art Bell:  
+So that does happen, but I imagine 99.9% of it never-
+
+[00:23:47] Don Zaidle:  
+You never hear about.
+
+[00:23:48] Art Bell:  
+You never hear about, right?
 
 [00:23:49] Don Zaidle:  
 You never hear about it. At the best, you'll hear about it on a local level, but very little of it gets national attention. Reason for this is number one, it is not politically correct to report on this kind of stuff, unless of course you take great pains to say, oh, but the animal was just you know being true to its nature and yada yada yada yada, which is true, but it's this type of explanation is always couched in a defensive tone of the animals and saying, well, it's all man's fault and yada yada yada. The second reason is officials tend to want to downplay and gloss over and obfuscate and even in some cases deny that these sort of things happen. For and you know there's lot of reasons, but the two simplest ones are: one, it's difficult to attract tourists with the enticement "Come vacation amongst our scenic vistas and killer wildlife." You know. And secondly, you know, when you've got a financial axe to grind with regard to the animals in your particular state or bailiwick, whatever it is, it's difficult to generate support if the animal you're trying to generate the support for is known to kill and eat its supporters.
@@ -648,7 +660,13 @@ Well, this is the truth now. This is the utter truth. And we both sort of laid d
 Bit the hell out of you.
 
 [00:48:13] Art Bell:  
-Bit the hell out of me. And like an idiot, I dropped the cat. Of course, natural reaction. But I picked it right back up again. I'm bleeding like a. Oh man! This time it went down to the bone. All right, now this. It's been two years. When I say this cat was feral, I mean this cat really was feral. It must never have come in contact with a human being. And of course now, he's like halfway domesticated, and I mean halfway.
+Bit the hell out of me. And like an idiot, I dropped the cat. Of course, natural reaction. But I picked it right back up again.
+
+[00:48:20] Don Zaidle:  
+And it bit you again.
+
+[00:48:21] Art Bell:  
+I'm bleeding like a st- Oh man! This time it went down to the bone. All right, now this. It's been two years. When I say this cat was feral, I mean this cat really was feral. It must never have come in contact with a human being. And of course now, he's like halfway domesticated, and I mean halfway.
 
 [00:48:42] Don Zaidle:  
 Mm-hmm.
@@ -966,7 +984,13 @@ I see.
 You have to remember it's about 2 a.m. here.
 
 [01:05:48] Art Bell:  
-Well, is that phone going to ring? Make a ringing sound? Yeah, probably. I see. Okay. Well, you may have to disable the ring because now that we've got that number up, people are going to start calling it 940-748-2048. Right, is a number, and you can get an autographed copy. It's a pretty good sized book, actually, isn't it?
+Well, is that phone going to ring? Make a ringing sound?
+
+[01:05:54] Don Zaidle:  
+Yeah, probably.
+
+[01:05:55] Art Bell:  
+I see. Okay. Well, you may have to disable the ring because now that we've got that number up, people are going to start calling it 940-748-2048. Right, is a number, and you can get an autographed copy. It's a pretty good sized book, actually, isn't it?
 
 [01:06:11] Don Zaidle:  
 Yeah, about it's about 240 pages.

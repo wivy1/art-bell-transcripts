@@ -971,7 +971,13 @@ We're the ones that are keeping it going, so they can make all the mistakes they
 Well, there is perhaps one mistake they can't afford to make, and that's one they may be making right now, and that's to absolutely lose the confidence of the investor. If that occurs, and it's you know it's you've said it. I mean, it really is close. It's close. When people are afraid to put their money someplace because they think there's crooks there, then, oh, I tell you, you could be. I mean, it could be just a collapse. Period.
 
 [01:09:35] Gerald Celente:  
-There can be a collapse, and it's not going to be a question of faith. It's going to be a question of fact. They're going to have to show the numbers now. They won't be able to hide them, and as I said earlier, they call these things. They make up these phony things like golden parachutes. It's hush money. They paid off these people to shut their mouths as they threw them out. Sure. Now they have to show the bottom line, and the bottom line, Art, is going to be they're not making money, and that's what investor confidence is all about. Hey, they're paying dividends. The company's making money. Boy, money will flow into the stock market. These I used to call it criminal optimism.
+There can be a collapse, and it's not going to be a question of faith. It's going to be a question of fact. They're going to have to show the numbers now. They won't be able to hide them, and as I said earlier, they call these things. They make up these phony things like golden parachutes. It's hush money. They paid off these people to shut their mouths as they threw them out.
+
+[01:09:58] Art Bell:  
+Sure.
+
+[01:09:58] Gerald Celente:  
+Now they have to show the bottom line, and the bottom line, Art, is going to be they're not making money, and that's what investor confidence is all about. Hey, they're paying dividends. The company's making money. Boy, money will flow into the stock market. These I used to call it criminal optimism.
 
 [01:10:18] Art Bell:  
 Huh.
@@ -1139,13 +1145,25 @@ Oh, this is you want to hear something that I again with the news and these idio
 Oh well, now don't forget. Don't forget the government first, Gerald.
 
 [01:20:32] Gerald Celente:  
-Oh, the government first, but in anticipation of reprisals of a biological attack if we attack Iraq. Hey, guess what? I have a solution. Don't attack Iraq.
+Oh, the government first.
+
+[01:20:33] Art Bell:  
+Yeah.
+
+[01:20:33] Gerald Celente:  
+But in anticipation of reprisals of a biological attack if we attack Iraq. Hey, guess what? I have a solution. Don't attack Iraq.
 
 [01:20:43] Art Bell:  
-Well, I mean, you know, but wait a minute. There's also the possibility that we'll be attacked with smallpox whether or not we attack Iraq. I mean, these are people. That is
+Well-
 
-[01:20:53] Gerald Celente:  
-Now I'm
+[01:20:44] Gerald Celente:  
+I mean, you know-
+
+[01:20:45] Art Bell:  
+But, but, but, but, but wait a minute. There's also the possibility that we'll be attacked with smallpox whether or not we attack Iraq. I mean, these are people-
+
+[01:20:51] Gerald Celente:  
+Well, that is the- that is- now I'm, I'm, I'm, I'm-
 
 [01:20:54] Art Bell:  
 These people are devoted to killing us now. If that's a way to kill us, they're going to try.

@@ -1502,10 +1502,10 @@ Economically or in terms of militarily,
 Both.
 
 [01:42:55] Edward A. Dames:  
-If we knew economically, it would be the end of our country, perhaps Canada's economy as well, because right now we have to use we don't have sustainable farming to begin with.
+If we knew economically, it would be the end of our country, perhaps Canada's economy as well, because right now we have to use we don't have sustainable farming to begin with. It's-
 
 [01:43:12] Art Bell:  
-It's I can only assume a weapon of this sort could not be a chemical agent that would have to be sprayed everywhere. This would have to be some sort of bioengineered item that would perpetuate its own existence, like some sort of horrible virus that would sweep across all of our wheat.
+I can only assume a weapon of this sort could not be a chemical agent that would have to be sprayed everywhere. This would have to be some sort of bioengineered item that would perpetuate its own existence, like some sort of horrible virus that would sweep across all of our wheat.
 
 [01:43:32] Edward A. Dames:  
 Well, it's exactly that. It would either be a fungi or a virus, and there are a number that attack wheat. Now we they have to be careful too, because soy and rice, for instance, are also grasses. Maize, sorghum, wheat, corn-they're all grasses. So you've got to be really careful when you genetically engineer this new particular agent that has to be highly virile and fast acting. Take out-

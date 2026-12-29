@@ -1765,8 +1765,14 @@ I'm curious about something with regard to Einstein. Don't you suppose, Professo
 [02:13:00] Michio Kaku:  
 Mm-hmm.
 
+[02:13:01] Art Bell:  
+Hmm. Mm-hmm.
+
+[02:13:02] Michio Kaku:  
+Right.
+
 [02:13:02] Art Bell:  
-Right. Yes. Do you suppose? Do you suppose? And with his intellect, he still handed us the cherry bomb and the match. I mean, he really did, and there had to be that moment for him.
+Yes. Mm-hmm. Do you suppose? Do you suppose? And with his intellect, he still handed us the cherry bomb and the match. I mean, he really did, and there had to be that moment for him.
 
 [02:13:13] Michio Kaku:  
 Well, it happened in stages. First of all, he knew it was a cherry bomb, but he did not have the match. And originally, he thought the match was impossible. And in the 1920s, journalists would always ask him about E equals MC squared and whether a bomb could be made. And you know, as you point out, yeah, it is a cherry bomb. It's there, but there's no match. You see, and what shocked him was that the match was finally created in the late '30s with the chain reaction. Einstein never thought that there could be a chain reaction that could then set off. He made one reference to a chain reaction, by the way.
@@ -2156,10 +2162,10 @@ So you're figuring they're watching already.
 They're probably watching already, and they're probably a great distance away, so they're not going to be able to come visit us anytime soon. However, it does mean that we have to realize that we're probably not alone in the universe. That the moon is the most likely place for a visitation.
 
 [02:41:42] Art Bell:  
-Sure.
+Sure. Sure.
 
 [02:41:42] Michio Kaku:  
-Sure. And that if we go back to the moon, I think that should be in the back of the mind of anyone who wants to set up a permanent moon base.
+And that if we go back to the moon, I think that should be in the back of the mind of anyone who wants to set up a permanent moon base.
 
 [02:41:49] Art Bell:  
 Right. Let's say it is, and let's say you discover the obelisk, Professor.

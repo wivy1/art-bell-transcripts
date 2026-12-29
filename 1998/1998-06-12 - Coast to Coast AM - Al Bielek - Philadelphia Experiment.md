@@ -20,7 +20,19 @@ Yeah, this is Scott. I'm calling from Denver.
 Yes, sir.
 
 [00:03:11] Caller 1 (Scott):  
-KHOW 630. KHOW. That's right. Yeah, we're talking about the Y2K deal. Yes. And I went up and I looked at for Gary North's webpage. I also came up with another one, which is www dot.
+KHOW 603.
+
+[00:03:12] Art Bell:  
+KHOW. That's right.
+
+[00:03:13] Caller 1 (Scott):  
+And yeah, we're talking about the Y2K deal.
+
+[00:03:16] Art Bell:  
+Yes.
+
+[00:03:17] Caller 1 (Scott):  
+And I went up and I looked at for Gary North's webpage. I also came up with another one, which is www dot.
 
 [00:03:23] Art Bell:  
 No, I would rather not give it on the air.
@@ -263,7 +275,13 @@ I would see a special antenna mounted on the highest point on the ship, which pr
 Do you when you say electric, do you mean use that antenna E field? Do you mean like RF energy?
 
 [00:16:47] Al Bielek:  
-Yes, it was RF energy, but it's standard output from any transmitter. But they were primarily concerned with that E field of the electric component. There are two components to a radiated radio system or a radio energy that is electric field and magnetic field at right angles to each other. That's right. Yes. Now the electric field is the principal component they were concerned with there because that established part of the field system, which was required. The other part was a rotating magnetic field. The electric field was inside the magnetic field. It rotated at different speeds, one twice the other, and the rotating field at a specific frequency with specific modulations, which were literally Tesla's designs because this was an analog system running all the time with special modulation.
+Yes, it was RF energy, but it's standard output from any transmitter. But they were primarily concerned with that E field of the electric component. There are two components to a radiated radio system or a radio energy that is electric field and magnetic field at right angles to each other.
+
+[00:17:06] Art Bell:  
+That's right. Yes.
+
+[00:17:08] Al Bielek:  
+Now the electric field is the principal component they were concerned with there because that established part of the field system, which was required. The other part was a rotating magnetic field. The electric field was inside the magnetic field. It rotated at different speeds, one twice the other, and the rotating field at a specific frequency with specific modulations, which were literally Tesla's designs because this was an analog system running all the time with special modulation.
 
 [00:17:39] Art Bell:  
 Yeah, it would have been analog at that time. All right, that's very interesting. Now, what frequency was it on?
@@ -287,7 +305,13 @@ No, that's absolutely correct.
 So 160 megahertz of rotating RF and electrical energy. And was it? Let me ask this:
 
 [00:18:20] Al Bielek:  
-If you're thinking about a rotating antenna, the antenna was not physically rotating. Oh. Oh. Oh. It was a fixed antenna, what we call a quad phase antenna, which means it had four elements isolated from each other, fed by four separate transmitters. Oh. And they were electrically rotated by means of the phasing of the signals being fed in from precedents electronics, feeding the final stages of the two of the four transmitters.
+If you're thinking about a rotating antenna, the antenna was not physically rotating. Oh. Oh. Oh. It was a fixed antenna, what we call a quad phase antenna, which means it had four elements isolated from each other, fed by four separate transmitters.
+
+[00:18:38] Art Bell:  
+Oh.
+
+[00:18:39] Al Bielek:  
+And they were electrically rotated by means of the phasing of the signals being fed in from precedents electronics, feeding the final stages of the two of the four transmitters.
 
 [00:18:49] Art Bell:  
 Oh no, I've got you. I've got you. Now that's new. I don't remember that from the other interview. So now I understand there was no physical rotation going on. There were four radiating elements.
@@ -920,7 +944,13 @@ Correct. And he then introduces himself. Turns to General, I've been waiting for
 So then, yeah, obviously by then you're beginning to catch on, I guess.
 
 [00:55:59] Al Bielek:  
-We're beginning to catch on. There was something drastically wrong. No. Back to him. We talk with him some more, and then he puts it on. He says, "We've got a very serious problem here." I said, "Okay, what?" He says, "You came from the Eldridge here. We don't really know how you got here." But that the Eldridge is no longer in the harbor. That it's in hyperspace, and that it's creating this artificial bubble called hyperspace. And our technician will understand what I'm talking about. And it's growing, and we don't know how big it will grow. He says we got to shut that equipment off. He says we can't do it from here. He says we can shut our system down. He says it's apparent to us that the two systems locked up, hyperspace, and pulled the Eldridge out into hyperspace. And this bubble is growing, and we don't know how big it'll get or how long this system may run before it breaks down. He says you got to go back there and shut off the equipment. I says oh that's great. We don't know how we got here, and how are we going to get back there? Of course. And he then sprung it on me. He says, "Won't you?" He says, "Here at Montauk, we have solved these problems. We can send you anywhere as we want, literally in this galaxy at any time we want. Says we can send you back to the next to the Eldridge, and we will send you back, and you will get back there. You will shut the equipment off any way you can. If you have to smash it, whatever you have to do.
+We're beginning to catch on. There was something drastically wrong. No. Back to him. We talk with him some more, and then he puts it on. He says, "We've got a very serious problem here." I said, "Okay, what?" He says, "You came from the Eldridge here. We don't really know how you got here." But that the Eldridge is no longer in the harbor. That it's in hyperspace, and that it's creating this artificial bubble called hyperspace. And our technician will understand what I'm talking about. And it's growing, and we don't know how big it will grow. He says we got to shut that equipment off. He says we can't do it from here. He says we can shut our system down. He says it's apparent to us that the two systems locked up, hyperspace, and pulled the Eldridge out into hyperspace. And this bubble is growing, and we don't know how big it'll get or how long this system may run before it breaks down. He says you got to go back there and shut off the equipment. I says oh that's great. We don't know how we got here, and how are we going to get back there?
+
+[00:56:54] Art Bell:  
+Of course.
+
+[00:56:55] Al Bielek:  
+And he then sprung it on me. He says, "Won't you?" He says, "Here at Montauk, we have solved these problems. We can send you anywhere as we want, literally in this galaxy at any time we want. Says we can send you back to the next to the Eldridge, and we will send you back, and you will get back there. You will shut the equipment off any way you can. If you have to smash it, whatever you have to do.
 
 [00:57:14] Art Bell:  
 All right, here's a question for you that I've always wondered about.
@@ -1004,7 +1034,13 @@ Wait a minute, hold it. You're telling me your brother was buried, except for hi
 Yes. Except for his head and shoulders. Oh. He was in the steel. He was dying, but he was also crying at the same time. So I went over to him to try and comfort him. I knew it was hopeless. So did Duncan. Duncan looked at this whole scenario, seeing sailors who were obviously out of their minds milling around on deck. Some of them were wavering in and out of reality. And he headed for the railing and looked at me like, "Will, aren't you coming along?"
 
 [01:05:23] Art Bell:  
-You know, is it possible? I have a question. The field collapsed erratically, and no doubt not evenly at all. Correct. Is it possible that some of the sailors were in portions of the collapsed field that caused what you observed? This horrible death.
+You know, is it possible? I have a question. The field collapsed erratically, and no doubt not evenly at all. And so,
+
+[01:05:36] Al Bielek:  
+Correct.
+
+[01:05:37] Art Bell:  
+Is it possible that some of the sailors were in portions of the collapsed field that caused what you observed? This horrible death.
 
 [01:05:45] Al Bielek:  
 That's very possible. The analysis of precisely what happened is probably nearly impossible today. But as the fields collapsed and as the ship came back to the normal reality and the sailors with everything didn't come back evenly and in complete synchronization like it left, because the fields were collapsing randomly. Consequently, the effects were random.
@@ -1301,7 +1337,7 @@ So without the answer to that, you can't have an attitude about it, I guess. Fir
 Yeah, hi. I'm calling from Biloxi. Yes, sir. I have two questions, two quick ones. Number one, how long were you held in the future in 1983? And my second question would be, when your what was his name? Duncan? No, Duncan was it? Your partner?
 
 [01:28:38] Al Bielek:  
-Yeah, Stalker, my brother.
+Yes, Duncan, my brother.
 
 [01:28:40] Caller 6:  
 No, no, no. The partner in the on the time travel thing. You went overboard with him.
@@ -1310,7 +1346,7 @@ No, no, no. The partner in the on the time travel thing. You went overboard with
 Yeah, that was Duncan.
 
 [01:28:45] Caller 6:  
-Oh, that was Stalker. Okay, I'm sorry. You said he jumped back overboard, went back to the future. Did he go back to the future, or did he just
+Oh, that was Duncan. Okay, I'm sorry. You said he jumped back overboard, went back to the future. Did he go back to the future, or did he just
 
 [01:28:53] Al Bielek:  
 He went back to the future in the Montauk sometime in the period of late '82 to '83. I'm not sure where.
@@ -2573,7 +2609,25 @@ Yes, it is. And it went down and then it went back up. Now there's the possibili
 Well, if it were going horizontally, the Earth is curved. If it was not maintaining a certain altitude and simply traversed the horizon, it would appear to be up and go down and then go back up again.
 
 [02:26:01] Peter Davenport:  
-Yep. And that object was then reported from Vancouver, Washington, by a couple who had a very good look at it. And just Wednesday night of last week, we got a report from a young gentleman, a musician, who was coming out of a facility down there, and he saw the object going from west to east. He believes it was. So the object we presume may have made a turn somewhere down near Portland, Oregon. Again, again, meteorite, not. Yep. And all of them reported the object was absolutely silent. Nothing was heard. But that was one of I estimate about four dozen good cases during the month of April. Art, and I almost regret focusing on this case as interesting as it is, because it ignores the case that was reported to us on the 11th of April, a commercial airliner in airspace above Edwards Air Force Base. Oh, that was called up by Joshua Control, Joshua Center. That's the air traffic control center at Edwards Air Force Base. They called up this particular airline pilot. I've spoken with him myself. They apprised him that he had two objects that had just passed his aircraft, going the opposite direction from his direction of flight, and they did an instant 180-degree turn, change of direction, and they're now pursuing his aircraft. And they suddenly were seen to accelerate on radar. This is a radar sighting case.
+Yep. And that object was then reported from Vancouver, Washington, by a couple who had a very good look at it. And just Wednesday night of last week, we got a report from a young gentleman, a musician, who was coming out of a facility down there, and he saw the object going from west to east. He believes it was. So the object we presume may have made a turn somewhere down near Portland, Oregon.
+
+[02:26:27] Art Bell:  
+Again,
+
+[02:26:28] Peter Davenport:  
+Again.
+
+[02:26:29] Art Bell:  
+Meteorite, not.
+
+[02:26:30] Peter Davenport:  
+Yep. And all of them reported the object was absolutely silent. Nothing
+
+[02:26:36] Art Bell:  
+Mm.
+
+[02:26:37] Peter Davenport:  
+Nothing was heard. But that was one of I estimate about four dozen good cases during the month of April. Art, and I almost regret focusing on this case as interesting as it is, because it ignores the case that was reported to us on the 11th of April, a commercial airliner in airspace above Edwards Air Force Base. Oh, that was called up by Joshua Control, Joshua Center. That's the air traffic control center at Edwards Air Force Base. They called up this particular airline pilot. I've spoken with him myself. They apprised him that he had two objects that had just passed his aircraft, going the opposite direction from his direction of flight, and they did an instant 180-degree turn, change of direction, and they're now pursuing his aircraft. And they suddenly were seen to accelerate on radar. This is a radar sighting case.
 
 [02:27:42] Art Bell:  
 Yo, wow!
@@ -2606,10 +2660,22 @@ Yeah, there's. I'll tell you, you're right. In the career military, there's a lo
 Absolutely.
 
 [02:29:12] Art Bell:  
-Unbelievable
+Unbelievable amounts of it.
 
-[02:29:13] Peter Davenport:  
-Amounts of it. And everybody's afraid of losing his career, losing his promotion, losing his retirement pension. That's right. And consequently, they can be leaned on. Of course, let me be fair with those people in the military. They are under civilian control. They can do nothing that they are not allowed by their superior officer to do or say. We all understand that, but I think it is unfortunate. Is the most polite thing I can say, and that in a democracy, the military can be in a position where they deny the civilians. Yeah,
+[02:29:14] Peter Davenport:  
+And everybody's afraid of losing his career, losing his promotion, losing his
+
+[02:29:18] Art Bell:  
+That's right.
+
+[02:29:18] Peter Davenport:  
+Retirement pension.
+
+[02:29:19] Art Bell:  
+That's right.
+
+[02:29:20] Peter Davenport:  
+And consequently, they can be leaned on. Of course, let me be fair with those people in the military. They are under civilian control. They can do nothing that they are not allowed by their superior officer to do or say. We all understand that, but I think it is unfortunate. Is the most polite thing I can say, and that in a democracy, the military can be in a position where they deny the civilians. Yeah,
 
 [02:29:52] Art Bell:  
 Military. The military is under civilian control constitutionally, but when you're in the Air Force, you are under the control of if you are enlisted, your first sergeant, and you're a commanding officer, and a whole lot of people above that before you would ever think about civilian control. So if somebody tells you to shut your mouth, you know somebody like your commander, you shut your mouth.

@@ -709,10 +709,10 @@ It's all primarily limestone. Exactly. And as a matter of fact, they were sort o
 Well, Zahi, let me stop you there. He says a lot of things. Yes. Now, I know that you've got to maintain some sort of relationship, so you probably have to be careful of what you're saying. And if you do tell me that, so I know. Okay. Your what? What is your impression of Zahi Hawass, the man?
 
 [01:01:59] Sean David Morton:  
-He was a wonderfully nice man. He's well respected by the people that work for him. You know, in Egypt, he's controversial. Some people, you know, love
+He was a wonderfully nice man. He's well respected by the people that work for him. You know, in Egypt, he's controversial. Some people, you know, love him.
 
 [01:02:09] Art Bell:  
-Him. And some don't.
+And some don't.
 
 [01:02:10] Sean David Morton:  
 Other people hate him. Well, none of people. None of the people that I met hated him. All the people that I saw who worked there and worked for him were devoted to the guy. I mean, he's a wonderfully nice man. He's like you know everybody's sort of Egyptian papa.
@@ -1069,10 +1069,10 @@ No. Might it happen? This is how I once again how I view history is that it's so
 Right?
 
 [01:41:21] Sean David Morton:  
-And incarnating for this reason is that we have to take these classes. Now, when you look at these world leaders like a Mao or a Stalin or a Hitler, on the personal level they seem very harsh, and of course they're brutal and they kill and murder and maim millions of people. On the other level, on the spiritual level, when you look at people who are actually, when you look at them as unkillable immortal souls, you might look at them, and I almost hate to say this, in the same aspect as the teacher that you hated in high school, but who made you learn your lessons. He was the math teacher. I
+And incarnating for this reason is that we have to take these classes. Now, when you look at these world leaders like a Mao or a Stalin or a Hitler, on the personal level they seem very harsh, and of course they're brutal and they kill and murder and maim millions of people. On the other level, on the spiritual level, when you look at people who are actually, when you look at them as unkillable immortal souls, you might look at them, and I almost hate to say this, in the same aspect as the teacher that you hated in high school, but who made you learn your lessons. He was the math teacher.
 
 [01:41:50] Art Bell:  
-Remember that. All right, Sean, hold on. We're at the bottom of the hour. We're going to find out about Sean's hit rate when we come back and see what he sees for our future. What do you say?
+I remember that. All right, Sean, hold on. We're at the bottom of the hour. We're going to find out about Sean's hit rate when we come back and see what he sees for our future. What do you say?
 
 [01:44:43] Art Bell:  
 Florida, with what the White House says, right emphasis there, is a minor injury, an ankle injury, they believe, and they're not even sure about that. They say though, the injury is minor. Now, let me give you a small caveat here, and that is that when it comes to the health of presidents, they lie. I'm not saying they're lying, and I'm not saying this is more than a minor injury because I don't know that to be the case at all. Not at all. I just know that they lie. So keep that in the back of your mind as you listen to the reports as they develop over the next several hours. And we'll just kind of keep that in mind. My guest is Sean David Morton. The program is electrifying. There are a lot of specific details and prophecies that are being made. The information has been of a great volume and great interest, and a lot of people want a copy of the program. So please write down the phone number. You can call it 24 hours a day. If it is busy now, you call it later. This applies to any guest I have, or to ordering the newsletter, whatever. It's kind of the utility number. It's 1-800-917-4278. And if you would just please write it down, you will save me great amounts of headache. That's 1-800-917-4278. Back now to Sean David Morton and Sean. We have talked a little bit about Earth changes and there's some whoppers coming. But you don't see the Gordon-Michael Scallion cracking up and falling off of California and all the rest of it. What do you see?

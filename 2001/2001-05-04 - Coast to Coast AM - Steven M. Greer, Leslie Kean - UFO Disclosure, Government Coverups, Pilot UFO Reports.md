@@ -608,7 +608,13 @@ All right, Doctor, our planet is being ever so constantly poisoned by our use of
 It'd be free energy. Yeah.
 
 [01:41:02] Art Bell:  
-Free energy. Yeah. Well, that may be the problem.
+Free energy.
+
+[01:41:04] Steven M. Greer:  
+Yeah.
+
+[01:41:04] Art Bell:  
+Well, that may be the problem.
 
 [01:41:05] Steven M. Greer:  
 It would be free and unmetered, and that is the problem. And this is not something just connected to UFOs. There has actually been classification of advanced systems. I have a Bell Labs scientist who has documented, I think he said, 28 devices that people have invented over the years that have been classified by national security order because they would generate energy without being able to sell the energy or meter it. And what that means, of course, is that you don't need an electric bill. Those of you in California paying huge electric bills- that's all nonsense. But of course, that's very good news for the long-term situation with the Earth. But I do say that it would be a multi-trillion-dollar economic alteration that would occur. And I guess those who have a massive interest in electric power generation, fossil fuels, coal, oil, etc., would not find this to be really a great thing. Unfortunately, we need to learn to say, "Look, there's been 100 years of a free ride for those industries, and it's time that we put humanity first, that we put the Earth first, that we allow these technologies to be used for peaceful purposes." It is a big change, but I think that you know the problem is that people are looking at all this in a fear-minded way. They need to look at the good side of this. They need to look at a hopeful future for humanity, and we have to be wise and cautious, but at the same time, we have to be hopeful. And it's time for us to have a new vision for what humanity can become. Yes, these technologies are real, and we have witnesses who can be subpoenaed by the Congress who have worked directly on those kinds of technologies, and I'll tell you something else: we have people who have witnessed or worked directly on what are called alien reproduction vehicles. These anti-gravity things that run- they're kick-started by a 24-volt marine battery, and they have interstellar- They can go faster than the speed of light. They tap into the zero-point energy field. They have anti-gravity effect. They can go to space and back. They're being manufactured by Lockheed, Northrop, and others up there near Palmdale, and over the years, and they are real.
@@ -809,12 +815,21 @@ That's it. Once- I mean, once you've seen it, you know, and the rest is only, "W
 That's right. You know, I saw a black disc at about 2,000 feet over my head, standing perfectly still, making no noise, and it was the same night as the Holland, Michigan UFO sightings.
 
 [01:58:19] Art Bell:  
-Yes, I've run the tape on the Holland, Michigan sightings a number of times. It's incredibly-
+Yes, I've run the tape on the Holland,
+
+[01:58:21] Caller 4 (Doug):  
+I know.
+
+[01:58:21] Art Bell:  
+Michigan sightings a number of times. It's incredibly dramatic.
 
 [01:58:24] Caller 4 (Doug):  
 Incredible.
 
 [01:58:24] Art Bell:  
+Yeah.
+
+[01:58:24] Caller 4 (Doug):  
 Yes, sir.
 
 [01:58:25] Caller 4 (Doug):  

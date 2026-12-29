@@ -1336,19 +1336,25 @@ Let's just take that at face value and move on quickly. They're much more intere
 During the heating, the camera is not looking at looking away from the direction of motion, so it doesn't feel the full force of the atmospheric friction.
 
 [01:17:58] David John Oates:  
-And reverse on this one is her ships carry survivor, and there's the ship once again. The ship carries
+And reverse on this one is her ships carry survivor, and there's the ship once again.
 
-[01:18:07] Michael Malin (reversed recording):  
-Survivor. The ship carries survivor.
+[01:18:06] Michael Malin (reversed recording):  
+The ship carries survivor. The ship carries survivor.
 
-[01:18:13] David John Oates:  
-And again. The ship carries survivor.
+[01:18:11] David John Oates:  
+And again.
+
+[01:18:12] Michael Malin (reversed recording):  
+The ship carries survivor.
+
+[01:18:14] David John Oates:  
+Okay?
 
 [01:18:14] Art Bell:  
-Okay. Yes. Oh, yes.
+Yes. Oh, yes.
 
 [01:18:15] David John Oates:  
-Yep. Excellent, clear vessel.
+Yep. Exceptionally clear reversal.
 
 [01:18:17] Richard C. Hoagland:  
 Now, let me pause here. This reference to her is very interesting for reversals that we'll get to in a couple of minutes. And the big question is, who is the her that Malin is referring to?
@@ -2874,10 +2880,10 @@ Okay.
 And then once you found them, you can then put the forward part and the reverse part on a computer if you wish, and it makes it easy to play as David does on the air.
 
 [02:26:49] Caller 3 (John):  
-Do you have any conscious memory of how that ended up turning out the reversals on that?
+Do you have any conscious memory of how that ended up turning out the reversals on that? Did it end up-
 
 [02:26:55] Art Bell:  
-Did it? It was. It was so long ago.
+It was- It was so long ago.
 
 [02:26:58] Caller 3 (John):  
 Did it work out towards his benefit or against his benefit?

@@ -382,10 +382,16 @@ Special effects on that were quite effective, and -
 They were quite good, and it won, I believe, in Great Britain recently for special effects, and we'll have to see what happens.
 
 [00:39:02] Caller 8 (Jeff):  
-Well, great! I wish you guys the best of luck, and I hope you're honored and you get some accolades for that. And thanks for giving us the heads-up on many topics over the years.
+Well, great! I wish you guys the best of luck, and I hope you're honored and you get some accolades for that. And thanks for giving us the heads-up on many topics over the years, Art.
 
 [00:39:10] Art Bell:  
-Take care. All right, appreciate it. Take care, my friend. And don't forget, speaking of heads up, this Thursday-that's right, this coming Thursday. So set your VCRs and DVRs and such right now. The ABC special on UFOs between 8 and 10 o'clock nationwide, 7 Central Time, I think. But check it out. Get out your guide. You don't want to miss this because obviously it will be a topic for discussion on the program, and we'll see what kind of treatment ufology gets. You're on the air, Coast to Coast AM with Art Bell. Good morning. Now that I push the button, you're on the air. Hello.
+Take care. All right.
+
+[00:39:11] Caller 8 (Jeff):  
+Appreciate it.
+
+[00:39:11] Art Bell:  
+Take care, my friend. And don't forget, speaking of heads up, this Thursday-that's right, this coming Thursday. So set your VCRs and DVRs and such right now. The ABC special on UFOs between 8 and 10 o'clock nationwide, 7 Central Time, I think. But check it out. Get out your guide. You don't want to miss this because obviously it will be a topic for discussion on the program, and we'll see what kind of treatment ufology gets. You're on the air, Coast to Coast AM with Art Bell. Good morning. Now that I push the button, you're on the air. Hello.
 
 [00:39:52] Caller 9 (Melissa):  
 Ah yes.

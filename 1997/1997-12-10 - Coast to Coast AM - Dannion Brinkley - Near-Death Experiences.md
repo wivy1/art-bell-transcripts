@@ -296,7 +296,13 @@ Yeah, I had to learn to walk and feed myself and think again. All I had was this
 Before we get to that, and I did jump ahead to that, Dannie. When you were gone, when you were dead, when you were out of your body, where were you?
 
 [00:26:09] Dannion Brinkley:  
-Well, in the early parts of being out of my body, I was in the room. I traveled and watched my body. I watched them work on it. I watched the paramedics come. I knew all the conversation that had gone on, and I was particularly amazed by it. I was floating above it, or I was behind it, or beside my body most of the time on the way to the hospital. And then I became aware of the fact when he said he's gone. I began to move through a tunnel, and I believe that we are multidimensional beings, and I've learned so much about it. But in those early days, I didn't know where it was. Sure. But we live in this dimension, and at the time when our particular job and task is done, we enter a state or a transitional nature that we call death, where the body gut shuts down and frees the spiritual and ethereal body, and then you return to where you came from, and you move on to go to be to cities and crystal cities and cities of lights, or levels of consciousness where you go and look back through the information, see your relatives.
+Well, in the early parts of being out of my body, I was in the room. I traveled and watched my body. I watched them work on it. I watched the paramedics come. I knew all the conversation that had gone on, and I was particularly amazed by it. I was floating above it, or I was behind it, or beside my body most of the time on the way to the hospital. And then I became aware of the fact when he said he's gone. I began to move through a tunnel, and I believe that we are multidimensional beings, and I've learned so much about it. But in those early days, I didn't know where it was.
+
+[00:26:46] Art Bell:  
+Sure.
+
+[00:26:47] Dannion Brinkley:  
+But we live in this dimension, and at the time when our particular job and task is done, we enter a state or a transitional nature that we call death, where the body gut shuts down and frees the spiritual and ethereal body, and then you return to where you came from, and you move on to go to be to cities and crystal cities and cities of lights, or levels of consciousness where you go and look back through the information, see your relatives.
 
 [00:27:13] Art Bell:  
 Can you remember, Dannion? Can you remember during that period of time whether you had, as you and I now have it, you sound good and awake and conscious right now. You're conscious and thinking and aware of things that are around you and what's happening to you.
@@ -688,7 +694,13 @@ Hey, hey, I know you do.
 Hey, all right. Anyway, listen. Let's stick with the chronology here, right? So you.
 
 [00:59:22] Dannion Brinkley:  
-So I got on an airplane. Yeah. When I got on that airplane to fly home, and I had two days at home, and I was making sure I was trying to get Art Bell books out, and keeping in my mind all the responsibilities that you know you try to piece together. And I'm trying to create a mind shift in people born between 1940 and 1964 as they face losing their moms and dads. That mind perspective, that paradigm shift, is to search for your spirituality so that you can deal with something that is now in your life: the loss of your mom and dad, brothers and sisters, and aunts and uncles, and how to take that and let it be a spiritual growth place, understanding the near-death experience, and I try to do that through CIA and practical application.
+So I got on an airplane.
+
+[00:59:24] Art Bell:  
+Yeah.
+
+[00:59:24] Dannion Brinkley:  
+When I got on that airplane to fly home, and I had two days at home, and I was making sure I was trying to get Art Bell books out, and keeping in my mind all the responsibilities that you know you try to piece together. And I'm trying to create a mind shift in people born between 1940 and 1964 as they face losing their moms and dads. That mind perspective, that paradigm shift, is to search for your spirituality so that you can deal with something that is now in your life: the loss of your mom and dad, brothers and sisters, and aunts and uncles, and how to take that and let it be a spiritual growth place, understanding the near-death experience, and I try to do that through CIA and practical application.
 
 [01:00:08] Art Bell:  
 I know you do. Stick with the story.
@@ -796,7 +808,13 @@ Yeah, that's you know, and what would happen if we did that? I would die. I mean
 Yeah, so I was calling you. I remember I was calling you like every day and trying to talk to you when you were conscious. And I kept asking, "Do you want me to come?" And you kept saying, "No, no." A few days, no, and then you said, "Well, maybe."
 
 [01:06:45] Dannion Brinkley:  
-I knew where I was, Art. I mean, I was lying there in more pain than I thought that was possible. They're telling me that my brain is blowing blood vessels. Not that it had. Yeah. It's blowing them.
+I knew where I was, Art. I mean, I was lying there in more pain than I thought that was possible. They're telling me that my brain is blowing blood vessels. Not that it had.
+
+[01:06:55] Art Bell:  
+Yeah.
+
+[01:06:55] Dannion Brinkley:  
+It's blowing them.
 
 [01:06:56] Art Bell:  
 Yeah.
@@ -1053,8 +1071,8 @@ Yeah, South Korea and North Korea, and that money was just created. They just in
 [01:41:00] Art Bell:  
 If it's true, what shall we do?
 
-[01:41:03] Dannion Brinkley:  
-You got it. I mean, when I came back after that, and I entered those levels, I knew I was even greater than I even think that I could possibly be. And it's learning about that now. But it's really learning about applying all this stuff to everyday life out here among people, going and looking for the same things that I'm looking for. That I found them, and at least a way that I can measure to see how it works and to watch the future and to be able to make a plan in these changing and wondrous times. But by the time 2004 gets here, and I say that the roundoff product would be 2012 to '13. I mean, that's what I wrote all this down, you know. And I never knew about the Mayans, knew anything about them in 1975, and I wouldn't have cared. They were some Indians somewhere in Central America, and that's how I thought about that. Then all of a sudden, their time is the same timetable, except mine's maybe a little further than that.
+[01:41:01] Dannion Brinkley:  
+What shall we do? You got it. I mean, when I came back after that, and I entered those levels, I knew I was even greater than I even think that I could possibly be. And it's learning about that now. But it's really learning about applying all this stuff to everyday life out here among people, going and looking for the same things that I'm looking for. That I found them, and at least a way that I can measure to see how it works and to watch the future and to be able to make a plan in these changing and wondrous times. But by the time 2004 gets here, and I say that the roundoff product would be 2012 to '13. I mean, that's what I wrote all this down, you know. And I never knew about the Mayans, knew anything about them in 1975, and I wouldn't have cared. They were some Indians somewhere in Central America, and that's how I thought about that. Then all of a sudden, their time is the same timetable, except mine's maybe a little further than that.
 
 [01:42:07] Art Bell:  
 Well, they're all similar, Dannion. Tomorrow night I'm going to interview Robert Ghost Wolf, Native American.
@@ -1138,7 +1156,13 @@ I swear it's not, Art. And not only that, I've been them. I mean, hey guys, I've
 How do we do that in a world so consumed with itself, so much danger, with so much going on around it? People are so busy just trying to survive every day, getting to work, Dannion, making a living, trying to take care of their kids. They barely have time to consider any sort of spiritual anything. To them, it's you know a million miles away.
 
 [01:50:43] Dannion Brinkley:  
-Think about this, Art. Let them get struck by lightning. Let them have open heart surgery, and let them have a brain surgery. Yeah. And they better figure out how to find this time, Bubba.
+Think about this, Art. Let them get struck by lightning. Let them have open heart surgery, and let them have a brain surgery.
+
+[01:50:52] Art Bell:  
+Yeah.
+
+[01:50:53] Dannion Brinkley:  
+And they better figure out how to find this time, Bubba.
 
 [01:50:56] Art Bell:  
 There's got to be an easier way, Dannion.
@@ -1212,7 +1236,13 @@ Send me a postcard, please.
 Send a postcard to Dannion Brinkley, P.O. Box 1919 in Aiken. That's A I K E N, Aiken, South Carolina, not Georgia. South Carolina, zip code 29802.
 
 [01:58:08] Dannion Brinkley:  
-And I can match it and make sure they get out because I've gotten a few returns. I mean, you're talking thousands and thousands and thousands of books, but it still drives me crazy because it's my word and all the things and the nice things that people have said as I've gone through this, Art. So many of your listeners and the nice things that they say and the opportunities they give me, I appreciate it, and I want everybody to have their books because I think they're good. I mean, and I think they've set up a way that I can really, in this next book, is and just the stuff I'm learning about what's happening that I can just help people more and more. I stay in healthcare because I know that medicine is better living through chemistry, and that's where healthcare is going. And the control of vitamins, you know, all my issues, the access to medical treatment. Oh yes, you know, I'm ever, you know, maybe I'll get another chance when I know more about this to tell people. But access to medical treatment, actor, and how I deal with those because I know if we can look at the near-death experience and use practical application of the things that you learn from it, and use caring about each other and prayer, we can change it.
+And I can match it and make sure they get out because I've gotten a few returns. I mean, you're talking thousands and thousands and thousands of books, but it still drives me crazy because it's my word and all the things and the nice things that people have said as I've gone through this, Art. So many of your listeners and the nice things that they say and the opportunities they give me, I appreciate it, and I want everybody to have their books because I think they're good. I mean, and I think they've set up a way that I can really, in this next book, is and just the stuff I'm learning about what's happening that I can just help people more and more. I stay in healthcare because I know that medicine is better living through chemistry, and that's where healthcare is going. And the control of vitamins, you know, all my issues, the access to medical treatment act.
+
+[01:59:02] Art Bell:  
+Oh yes.
+
+[01:59:03] Dannion Brinkley:  
+You know, I, um, every- you know, maybe I'll get another chance when I know more about this to tell people. But access to medical treatment act, and how I deal with those because I know if we can look at the near-death experience and use practical application of the things that you learn from it, and use caring about each other and prayer, we can change it.
 
 [01:59:25] Art Bell:  
 All right, Dannion, here they come. Hello, first-time caller line. You're on the air with Dannion Brinkley. Good morning.
@@ -1827,7 +1857,13 @@ He's like a brother to me, and yes, I talked to him just I think yesterday or th
 Oh, I love his books too. He's just a great guy.
 
 [02:22:24] Dannion Brinkley:  
-I think that hospice work, like what you're talking about, I mean, for people who don't know that, I've been a hospice volunteer for 19 years, and I just have 158 person. So when I talk about near-death experiences and stuff like you know, Kathy, I do this every day. I don't live in some tower. I'm in nursing homes, and I'm dealing with hospice programs. And this last lady was breast cancer, and it was you know pretty terrible. But helping her there because I'm going to be that person again, and I find a value of myself when I'm the difference that spirituality makes. Yeah. When someone's scared of facing that other side, and I kind of
+I think that hospice work, like what you're talking about, I mean, for people who don't know that, I've been a hospice volunteer for 19 years, and I just have 158 person. So when I talk about near-death experiences and stuff like you know, Kathy, I do this every day. I don't live in some tower. I'm in nursing homes, and I'm dealing with hospice programs. And this last lady was breast cancer, and it was you know pretty terrible. But helping her there because I'm going to be that person again, and I find a value of myself when I'm the difference that spirituality makes.
+
+[02:23:00] Caller 4 (Kathy):  
+Yeah.
+
+[02:23:00] Dannion Brinkley:  
+When someone's scared of facing that other side, and I kind of
 
 [02:23:04] Caller 4 (Kathy):  
 I bless you for that because you know I'll tell you, my parents have both passed, and my dad, bizarrely enough, he was very pragmatic and linear, logical person, but he got some very deep spiritual beliefs before he died, and he said, "I swear to you, if there's any way I can tell you what happens, I'll I will." And he did. It was a year and a half after he died, but I had a communication with him, and I know it was him.

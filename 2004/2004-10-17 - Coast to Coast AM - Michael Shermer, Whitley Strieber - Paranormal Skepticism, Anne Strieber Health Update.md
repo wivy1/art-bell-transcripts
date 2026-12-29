@@ -266,7 +266,13 @@ Yes.
 And she was reading to me about HDTV. HDTV ready is the article's topic, and in big letters it has analog TV is to be phased out by the FCC in 2006.
 
 [00:27:24] Art Bell:  
-That's right. Yeah, that's right. That's right. Here comes digital television, and it's going to have to happen. And the answer I've got HDTV, sir, and not only is it ready, but when most Americans see real high definition television, their jaw is going to drop as far as it did on the day that they first saw color from black and white.
+That's right. Yeah, that's right.
+
+[00:27:25] Caller 5 (Bill):  
+Right.
+
+[00:27:26] Art Bell:  
+That's right. Here comes digital television, and it's going to have to happen. And the answer I've got HDTV, sir, and not only is it ready, but when most Americans see real high definition television, their jaw is going to drop as far as it did on the day that they first saw color from black and white.
 
 [00:27:48] Caller 5 (Bill):  
 Oh, it's phenomenal! But just check this little caveat about the equipment on the second page.
@@ -863,7 +869,7 @@ Okay, but look, there's nothing in remote viewing that needs explaining because 
 Oh.
 
 [00:59:58] Michael Shermer:  
-Yeah, I've looked into this, and what happens when remote viewers are remote viewing is is they're doing this kind of psychological game where they're drawing little pictures of things, and then at some point somebody has to make an interpretation of whether that drawing is a hit or a miss, and that's where the subjectivity comes in. It's not an objective science. It's not where you have a multiple choice and they've statistically gotten a significant number of hits above chance. And when you do set it up like that, there is no effect that needs explaining. It's the same thing with all the psychics. There's simply nothing to explain. Whether quantum effects are weird or not, they don't have to be employed because there's nothing to explain. When you put psychics under controlled conditions, they the effect fades. It disappears. They only operate well when there's this subjective element of what constitutes a hit. So I'm getting a red dress. What does that mean? Oh, the red dress means my mother gave it to me when I was eight. Okay, that's a hit? No, no, that's too subjective.
+Yeah, I've looked into this, and what happens when remote viewers are remote viewing is is they're doing this kind of psychological game where they're drawing little pictures of things, and then at some point somebody has to make an interpretation of whether that drawing is a hit or a miss, and that's where the subjectivity comes in. It's not an objective science. It's not where you have a multiple choice and they've statistically gotten a significant number of hits above chance. And when you do set it up like that, there is no effect that needs explaining. It's the same thing with all the psychics. There's simply nothing to explain. Whether quantum effects are weird or not, they don't have to be employed because there's nothing to explain. When you put psychics under controlled conditions, they the effect fades. It disappears. They only operate well when there's this subjective element of what constitutes a hit. So I'm getting a red dress. What does that mean? Oh, the red dress means my mother gave it to me when I was eight. Okay, that's a hit? No, no, that's too subjective because-
 
 [01:00:59] Art Bell:  
 No, but if there's a target, for example, of a remote viewer staring at a bridge in Great Britain, and somebody over on the side draws a bridge and the surrounding countryside, I mean that's a pretty good hit, isn't it?

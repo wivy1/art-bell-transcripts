@@ -237,7 +237,13 @@ So there's no question about it. No, has absolutely nothing to do with that. Thi
 Right.
 
 [00:34:44] Art Bell:  
-Meaning miracle with regard to his hearing. There is no way on God's green earth that somebody with a cochlear implant, just minutes after having it activated, could conduct a cell telephone conversation. No way. No way. It takes months and months and months and months before they can even begin to put together the sounds they are hearing with anything that is anywhere close to intelligible. Absolutely. And so, what happened and is happening now with Rush, his words, not mine. His word, miraculous. So, my hesitation to do more of these is born of talking to experts, of talking to guests that I've had on, of talking to people, as you well know, who are involved in monitoring the graphs that we presented on the web page, as proof and all the rest of it.
+Meaning miracle with regard to his hearing. There is no way on God's green earth that somebody with a cochlear implant, just minutes after having it activated, could conduct a cell telephone conversation. No way. No way. It takes months and months and months and months before they can even begin to put together the sounds they are hearing with anything that is anywhere close to intelligible.
+
+[00:35:11] Jim Larranaga:  
+Absolutely.
+
+[00:35:12] Art Bell:  
+And so, what happened and is happening now with Rush, his words, not mine. His word, miraculous. So, my hesitation to do more of these is born of talking to experts, of talking to guests that I've had on, of talking to people, as you well know, who are involved in monitoring the graphs that we presented on the web page, as proof and all the rest of it.
 
 [00:35:39] Caller 3 (Steve):  
 Right.
@@ -446,7 +452,13 @@ I don't have any official like documentation. Here's what actually happened on t
 Is there any international treaty that exists that probably says that nobody should be tampering with the weather. That nobody should even be doing experiments with weather.
 
 [00:53:24] Jim Larranaga:  
-Yeah, yeah. By 1977, the ENMOD treaty, Environmental Modification Treaty, was we signed it and participating countries signed it, which prevents us from doing really using weather as really a coercion tool. And we did sign that, but you know treaties are meant to be broken. And the research I have says that while we've signed it, the military still has does a lot of testing or what they consider benevolent attempts to just take a look at it. Ah. It did tie our hands to some degree. I think that we would have really taken off had we not signed that. But I think that that did slow things down a bit.
+Yeah, yeah. By 1977, the ENMOD treaty, Environmental Modification Treaty, was we signed it and participating countries signed it, which prevents us from doing really using weather as really a coercion tool. And we did sign that, but you know treaties are meant to be broken. And the research I have says that while we've signed it, the military still has does a lot of testing or what they consider benevolent attempts to just take a look at it.
+
+[00:53:58] Art Bell:  
+Ah.
+
+[00:53:58] Jim Larranaga:  
+But it did tie our hands to some degree. I think that we would have really taken off had we not signed that. But I think that that did slow things down a bit.
 
 [00:54:09] Art Bell:  
 Huh. These sorts of treaties, we've either always had workarounds, or you know, for example, this whole Star Wars thing, we're just about worked completely around that one now, and we're beginning to deploy all kinds of weapons. So, if we could control the weather, we would be doing it because the weather is probably a bigger weapon than we can manufacture in any other way, short of perhaps a hydrogen bomb, and I'm not even sure it's short of that.
@@ -629,7 +641,13 @@ Heavy feeling in the air. That's exactly right, and that's what you get after th
 Mm-hmm.
 
 [01:08:03] Art Bell:  
-And so that's that, and that may be the least of it all. Oh yeah. In other words, there could be health consequences that go beyond that. But if there were, or even if there was the chance of health consequences, and they really are doing this, they couldn't possibly tell us about it, could they?
+And so that's that, and that may be the least of it all.
+
+[01:08:05] Jim Larranaga:  
+Oh yeah.
+
+[01:08:06] Art Bell:  
+In other words, there could be health consequences that go beyond that. But if there were, or even if there was the chance of health consequences, and they really are doing this, they couldn't possibly tell us about it, could they?
 
 [01:08:18] Jim Larranaga:  
 Oh, I don't think so. And again, I think, even if it got leaked out somehow, people wouldn't believe it. You'd always have people stand saying that can't be. They would never do that. But again, what they did back in the 1950s, where they were testing, you know, I think they were just flu germs, basically. They were not that serious. But I mean, people do die from the flu, and it could be serious if you're the right age. But what's to prevent them from doing something they consider not that harmful? Let's do a weather study and see if we can make it cloudy over this region of the country, and let's watch people's behaviors. We'll document. We'll just see if there's do suicide rates go up or you can do very simple things and just watch behavior patterns of populations.
@@ -868,7 +886,13 @@ It's a good point.
 Very good point. And so that would be a very strong argument against tampering in these areas where you're not really sure of the results. Sure, a Cray computer might be able to tell you. Look, go here and mess around, and the effect you have is going to be very widespread indeed. But maybe the Cray then cannot tell you what else might occur, or it may well be that there's a terrible ice storm in northeastern Canada that's produced that otherwise would not have occurred, or droughts in the West, or whatever.
 
 [01:28:35] Jim Larranaga:  
-Well, you actually make a good point in your book too on Superstorm that we become so desensitized to violent weather. Oh, we're kind of used to it. Oh, it's that nasty storm we get every so many years, and everyone kind of laughs it off like, oh, it's just global warming. And but that's a danger that you get so used to, and so it becomes reckless in your negligence of it. Yes. And it is a very fragile system, and I think that that's the problem with HAARP and some of these other technologies. That you know, people have been complaining about HAARP for years. Well, as you mentioned, it's just now up and running full bore. So there's a lot to be witnessed and watched, and you make some forecasts in your own book that are just frightening.
+Well, you actually make a good point in your book too on Superstorm that we become so desensitized to violent weather. Oh, we're kind of used to it. Oh, it's that nasty storm we get every so many years, and everyone kind of laughs it off like, oh, it's just global warming. And but that's a danger that you get so used to, and so it becomes reckless in your negligence of it.
+
+[01:28:58] Art Bell:  
+Yes.
+
+[01:28:58] Jim Larranaga:  
+And it is a very fragile system, and I think that that's the problem with HAARP and some of these other technologies. That you know, people have been complaining about HAARP for years. Well, as you mentioned, it's just now up and running full bore. So there's a lot to be witnessed and watched, and you make some forecasts in your own book that are just frightening.
 
 [01:29:21] Art Bell:  
 Have you heard of- you've heard of course of the Taos hum, right?
@@ -1762,7 +1786,19 @@ Okay. Yeah. Before I get to my comment, the previous caller made a comment about
 And do you believe they're following that law and that treaty?
 
 [02:26:08] Caller 19:  
-Of course not. They didn't under MKUltra. They're not going to follow it then. They're not going to follow it now or in the future. One crucial thing is there was a UN study. I don't know if you heard, Mr. Bell and Mr. Larranaga. As far as grain crops, you know, you're talking about grass not dying in the winter. There was a commission reporting the best science, saying that an increase of approximately four degrees more would be the upper level of tolerance for grain crops, which are of course related to grasses. And this would result in anywhere from 25 to 30% loss of the total harvest. And then if you add into that climate-related problems from increase in plant pests and disease, and the growing problem of water shortage. Right, we're talking disaster on a worldwide level. That's right. And I think any kind of government that would sanction and practice that kind of abomination certainly doesn't deserve its citizens' report. Excuse me, support, and certainly I think would stand to be judged by God in the end. And touching on that subject, if you look at the definition of social justice, and as defined in the books of Jeremiah and Isaiah, and if you look at the definition of oppressors in those books and others, and if you look in Revelations, especially under Revelation 18, that really seems to fit. If we assume that we're living in the end times, that really seems to have fit America. Sad enough to say.
+Of course not. They didn't under MKUltra. They're not going to follow it then. They're not going to follow it now or in the future. One crucial thing is there was a UN study. I don't know if you heard, Mr. Bell and Mr. Larranaga. As far as grain crops, you know, you're talking about grass not dying in the winter. There was a commission reporting the best science, saying that an increase of approximately four degrees more would be the upper level of tolerance for grain crops, which are of course related to grasses. And this would result in anywhere from 25 to 30% loss of the total harvest. And then if you add into that climate-related problems from increase in plant pests and disease, and the growing problem of water shortage.
+
+[02:27:07] Art Bell:  
+Right.
+
+[02:27:08] Caller 19:  
+We're talking disaster on a worldwide level.
+
+[02:27:13] Art Bell:  
+That's right.
+
+[02:27:13] Caller 19:  
+And I think any kind of government that would sanction and practice that kind of abomination certainly doesn't deserve its citizens' report. Excuse me, support, and certainly I think would stand to be judged by God in the end. And touching on that subject, if you look at the definition of social justice, and as defined in the books of Jeremiah and Isaiah, and if you look at the definition of oppressors in those books and others, and if you look in Revelations, especially under Revelation 18, that really seems to fit. If we assume that we're living in the end times, that really seems to have fit America. Sad enough to say.
 
 [02:28:08] Art Bell:  
 All right, sir. I appreciate the call and the observation. Thank you. First-time caller line. You're on the air with Jim Larranaga and Art Bell. Good morning.

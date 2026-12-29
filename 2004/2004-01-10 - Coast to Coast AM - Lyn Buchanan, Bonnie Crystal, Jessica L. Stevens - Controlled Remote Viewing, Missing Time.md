@@ -296,10 +296,16 @@ Well, about 45 minutes later, we put her about the truck stop there at Kramer Ju
 Ah, well, maybe that's where her runaway hour or whatever went.
 
 [00:24:39] Caller 2:  
-Well, the first time it happened to me, that whole area was under construction. Well, you know, I got a truck and I came-
+Well, the first time it happened to me, that whole area was under construction.
 
-[00:24:42] Art Bell:  
-I've got a- you're in a truck right now, I take it, right?
+[00:24:40] Art Bell:  
+Well, you know, I-
+
+[00:24:40] Caller 2:  
+And I drive a truck and I came up-
+
+[00:24:41] Art Bell:  
+I, you know, I- Ma'am, I've got a- you're in a truck right now, I take it, right?
 
 [00:24:49] Caller 2:  
 Yes, sir.

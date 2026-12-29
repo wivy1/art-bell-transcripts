@@ -244,10 +244,10 @@ Well, you know, I don't think the real main force has begun moving yet, but it's
 Well, well, to me, Art, I just wonder. You know, it seems to me that you know, from reading the news from Iraq, that the whole country is just you know, a pot that's just boiled over, and it really seems to me that this is a Pentagon PR stunt because it seems what we're doing is trying to say that we win this battle in Fallujah, and now somehow the war is going to be won. But you know, I mean, you know, but this is a PR stunt where we send in people and our guys die.
 
 [00:30:30] Art Bell:  
-Yeah.
+Yeah, I- I-
 
 [00:30:30] Caller 5:  
-Yeah. And also, you know, Art, you've had people on before about you know Gulf War syndrome. How many more people are going to be coming down with diseases from being exposed to depleted uranium?
+And also, you know, Art, you've had it on- people on before about you know Gulf War syndrome. How many more people are going to be coming down with diseases from being exposed to depleted uranium?
 
 [00:30:40] Art Bell:  
 Many,

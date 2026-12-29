@@ -33,7 +33,7 @@ Yeah.
 Because I knew if it were that way, they would really be in bad shape up there.
 
 [00:09:57] Art Bell:  
-Yeah, that really I really did have time to think those two things. First, I was not sure we were going to survive it because it just kept building in waves, and pictures were tilting on the wall, and you know this place was really rocking. And I've got a giant building up here, a racquetball court, which is you know like 20 some odd feet in the air. I've got a 100-foot tower out there. I was visualizing it, a sort of... You imagine what-
+Yeah, that really I really did have time to think those two things. First, I was not sure we were going to survive it because it just kept building in waves, and pictures were tilting on the wall, and you know this place was really rocking. And I've got a giant building up here, a racquetball court, which is you know like 20 some odd feet in the air. I've got a 100-foot tower out there. I was visualizing it, a sort of... You can imagine what-
 
 [00:10:24] Jim Berkland:  
 Oh, sure. Well, the Anchorage Tower went down in the Good Friday earthquake in Alaska.
@@ -1157,8 +1157,8 @@ Yeah, Keith is really, really good at this kind of stuff. So, why is it, Laurie,
 [01:29:31] Laurie Jacobson:  
 Great question. You know, if we knew the answers, then we could capture these images on film all the time. One of the psychics I worked with said it was like tuning in a radio, and sometimes you can get the station clearly, and sometimes you can't.
 
-[01:29:50] Art Bell:  
-Do you know what night vision equipment is, Laurie?
+[01:29:49] Art Bell:  
+Mm-hmm. Do you know what night vision equipment is, Laurie?
 
 [01:29:52] Laurie Jacobson:  
 Yes.

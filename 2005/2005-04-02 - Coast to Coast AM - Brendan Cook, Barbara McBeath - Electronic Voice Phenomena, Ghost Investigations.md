@@ -738,7 +738,13 @@ Good
 Once again, Barbara McBeath and Brendan Cook. We'll try and switch around the first credits here a little bit. All right, guys, a couple of more questions from the audience. Cameron in Richmond, Virginia says, "Hi, Art. Question for your guests: If multiple identical sound recorders were set up in parallel, two or more, do they usually both receive the EVP, or does it inevitably occur on only one?"
 
 [01:09:31] Brendan Cook:  
-No, there's. I mean, every member of the GIS, the five of us, all record. We all have separate recorders, and varying by proximity to each other, we all record the same thing. There are times when how often? I would say about if we're next to each other.
+No, there's. I mean, every member of the GIS, the five of us, all record. We all have separate recorders, and varying by proximity to each other, we all record the same thing. There are times when -
+
+[01:09:46] Art Bell:  
+How often?
+
+[01:09:47] Brendan Cook:  
+I - I would say about if we're next to each other.
 
 [01:09:53] Art Bell:  
 Right?
@@ -1530,7 +1536,13 @@ To me, listening to this over and over and over again, and this is what really b
 A child drowning is what you think?
 
 [01:57:16] Brendan Cook:  
-Yeah, I mean, I can't take it any other way. And you know, we've played this for quite a few people that aren't in our group that don't normally listen to EVP. Yes. Didn't tell them what they were going to be listening for. Other than everything you hear in this clip, should not have been there at the time. And they all come up with the same conclusion that this sounds like a child being murdered.
+Yeah, I mean, I can't take it any other way. And you know, we've played this for quite a few people that aren't in our group that don't normally listen to EVP.
+
+[01:57:26] Art Bell:  
+Yes.
+
+[01:57:28] Brendan Cook:  
+Didn't tell them what they were going to be listening for. Other than everything you hear in this clip, should not have been there at the time. And they all come up with the same conclusion that this sounds like a child being murdered.
 
 [01:57:41] Art Bell:  
 Oh my God! All right. Anything else we should know before I play it.
@@ -1605,22 +1617,31 @@ No, but this makes me want to.
 Yeah. I guess.
 
 [02:05:17] Brendan Cook:  
-I mean, I tried everything to rationalize this and try and pass it off as, you know, could it be a radio signal that we've picked up? And then I started thinking, radio show playing.
+I mean, I tried everything to rationalize this and try and pass it off as, you know, could it be a radio signal that we've picked up? And then I started thinking -
+
+[02:05:27] Barbara McBeath:  
+Can you imagine a radio show playing -
 
 [02:05:29] Art Bell:  
 That didn't sound -
 
 [02:05:30] Barbara McBeath:  
-No.
+other than yours?
 
 [02:05:31] Art Bell:  
 No, that didn't sound like any radio show.
 
 [02:05:33] Barbara McBeath:  
-Uh huh.
+Uh-uh.
 
 [02:05:33] Art Bell:  
-Period. No. No way. No way. Wow. All right, you got me on that one. You really got me on that one. I guess let's just move on. I don't know. Maybe we'll come back to this. That was really disturbing.
+Period.
+
+[02:05:34] Barbara McBeath:  
+No.
+
+[02:05:34] Art Bell:  
+No way. No way. Wow. All right, you got me on that one. You really got me on that one. I guess let's just move on. I don't know. Maybe we'll come back to this. That was really disturbing.
 
 [02:05:51] Barbara McBeath:  
 Yes, it is. You want to go to the next one?

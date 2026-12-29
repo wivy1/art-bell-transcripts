@@ -41,7 +41,19 @@ One-hit wonder. Hold On to What You Got. That was great record, boy.
 Oh man, what absolutely great! I love your bumper music. Absolutely the best.
 
 [00:13:06] Art Bell:  
-So do I. I only wish I knew the titles. Really. All right, sir. Thank you. Right. Okay. Well, hey, Hold On, just Hold On, not Hold On to What You Got. That was perhaps where I was making my mistake looking for a reference. I understand songs. You know, I hear from people all the time with reference to my own bumper music, and I just play what I like. You know, I sort of when I hear a song I like, I add it to my bumper music and it drives people out there crazy. And a lot of times they say, "Why is that? Who does it? I've got to know." And most times I don't know myself, so I really can't answer. I had to know that. West of the Rockies, you're on the air.
+So do I. I only wish I knew the titles.
+
+[00:13:09] Caller 1:  
+Really.
+
+[00:13:09] Art Bell:  
+All right, sir. Thank you.
+
+[00:13:10] Caller 1:  
+Hey, thank you.
+
+[00:13:11] Art Bell:  
+Right. Okay. Well, hey, Hold On, just Hold On, not Hold On to What You Got. That was perhaps where I was making my mistake looking for a reference. I understand songs. You know, I hear from people all the time with reference to my own bumper music, and I just play what I like. You know, I sort of when I hear a song I like, I add it to my bumper music and it drives people out there crazy. And a lot of times they say, "Why is that? Who does it? I've got to know." And most times I don't know myself, so I really can't answer. I had to know that. West of the Rockies, you're on the air.
 
 [00:13:47] Caller 2:  
 Hi. Art Bell, how are you?
@@ -68,7 +80,13 @@ Do you have? Do you think that has something to do with what they're doing in Ir
 No, I well only in a loose sense. It may be related to terrorism. My guesses about what these so-called chemtrails are range pretty much from a mass inoculation because they know you know something's happening. That's one possibility. Yeah. The other that I strongly consider is whether an attempt at weather modification. I believe it's one of those two. That's my best guess.
 
 [00:14:39] Caller 2:  
-Because you know with Saddam Hussein over there, and they say they're going to him next, you know, for the terrorists. Right. Well, I was wondering, do you think that this has something to do with that chemical weapons that they say that he has?
+Because you know with Saddam Hussein over there, and they say they're going to him next, you know, for the terrorists.
+
+[00:14:46] Art Bell:  
+Right.
+
+[00:14:47] Caller 2:  
+Well, I was wondering, do you think that this has something to do with that chemical weapons that they say that he has?
 
 [00:14:54] Art Bell:  
 I would not have immediately made that connection, sir. But you know, anything is possible. I gave you what. What are my two best guesses? I don't see how his. You know, unless they're aware of something that they have a mass inoculation for, that's really what's going on in the air. Or it might be weather modification. But when you consider the scale of what's going on, what is allegedly in these chemtrails, I think one of my guesses would make the most sense. But you know, it's anybody's game. Who knows what it is? West of the Rockies, you're on the air. Hi.
@@ -569,7 +587,13 @@ Good. How you doing?
 All right.
 
 [00:33:30] Caller 9 (Melanie):  
-Hey, just a couple things. Actually, it was really weird that you mentioned that song earlier. Yes. Because about a month ago I had heard it and I was trying to find out what it was and I had no idea. So now I know.
+Hey, just a couple things. Actually, it was really weird that you mentioned that song earlier.
+
+[00:33:35] Art Bell:  
+Yes.
+
+[00:33:37] Caller 9 (Melanie):  
+Because about a month ago I had heard it and I was trying to find out what it was and I had no idea. So now I know.
 
 [00:33:45] Art Bell:  
 Oh well, Ian Gomm, I've never heard of.
@@ -1754,10 +1778,16 @@ And yeah. Oh my god.
 Yeah.
 
 [01:14:27] Leland Gregory:  
-And although the term beater brush sounds nice, it isn't. And so he had to call 911 and explain that what happened was he was vacuuming in his robe. Yeah. And somehow the robe came undone.
+And although the term beater brush sounds nice, it isn't. And so he had to call 911 and explain that what happened was he was vacuuming in his robe.
 
-[01:14:41] Art Bell:  
-Oh yeah, right. Sure. Actually, you know, at a critical time like that for the person making the call, it would be a close call between bleeding to death and making the call.
+[01:14:38] Art Bell:  
+Yeah, that one-
+
+[01:14:39] Leland Gregory:  
+And somehow the robe came undone.
+
+[01:14:40] Art Bell:  
+Yeah, sure, right. Oh yeah, right. Sure. Actually, you know, at a critical time like that for the person making the call, it would be a close call between bleeding to death and making the call.
 
 [01:14:56] Leland Gregory:  
 There was a call like that, which there was a man, a person was walking by the house and they heard someone screaming from inside and moaning, and they yelled in, "Do you need, you know, are you okay? Yeah, I'm fine. I'm fine. Ow, ow. Now, are you okay? Yeah, I'm fine. Ow." And they said, "Look, I'm going to call the emer, you know, call the ambulance." No, don't, don't, don't. And they called anyway. And what happened was they found the man. He somehow had his unit stuck in the drain of the sink.
@@ -2183,7 +2213,13 @@ Well, that probably has one foot in the electric socket and the other one in the
 That gives some people some idea of the kind of calls you can get, and you really can get those kinds of calls. And I just, you know, I how did that lady keep? You know, I think she wanted her address. I think she wanted to personally go meet this lady.
 
 [01:26:42] Leland Gregory:  
-Yeah, but you notice how professionally she stayed. She didn't start yelling back. Oh yeah. She kept her calm. She took the information down. She kept the tape rolling. She didn't hang up.
+Yeah, but you notice how professionally she stayed. She didn't start yelling back.
+
+[01:26:47] Art Bell:  
+Oh yeah.
+
+[01:26:47] Leland Gregory:  
+She kept her calm. She took the information down. She kept the tape rolling. She didn't hang up.
 
 [01:26:52] Art Bell:  
 Nobody can be paid enough to take calls like that, right?
@@ -4159,7 +4195,13 @@ You know, cops deal with snakes all the time. I watch the show Cops a lot.
 Mm-hmm.
 
 [02:08:59] Art Bell:  
-And they've shown a lot of calls where cops have gone to people's backyards, and they have these gigantic snakes. Right. And believe me, cops are like regular people, and a lot of cops, they don't like snakes.
+And they've shown a lot of calls where cops have gone to people's backyards, and they have these gigantic snakes.
+
+[02:09:08] Leland Gregory:  
+Right.
+
+[02:09:09] Art Bell:  
+And believe me, cops are like regular people, and a lot of cops, they don't like snakes.
 
 [02:09:14] Leland Gregory:  
 Oh my goodness,

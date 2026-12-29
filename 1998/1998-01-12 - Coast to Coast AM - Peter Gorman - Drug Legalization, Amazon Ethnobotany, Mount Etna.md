@@ -443,7 +443,13 @@ Good morning, everybody. My guest is Peter Gorman. Peter Gorman is the editor in
 We will get phone calls. My guest is Peter Gorman. He is editor in chief of High Times magazine. Many of you know that magazine probably from your youth, as do I. It is considered, or was considered to be, the voice of the counterculture, and if you look at present conditions, it really can still make that claim. We have talked about marijuana and the drug laws extensively in the last hour. Peter Gorman is also an environmentalist, and Peter, there's a lot of stuff going on environmentally that I would like to ask your opinion about. We've got deformed frogs showing up worldwide now. We now know for sure that it is ultraviolet radiation. We have a very large ozone hole, thinning ozone over the U.S. We have a more environmental disaster is underway in the sea, for example, than you can shake a fishing pole at. We've got Pfiesteria coming out of North Carolina into the Atlantic and now up in the North Atlantic, something that kills fish and puts bloody sores on them, and now is beginning to affect people. We've got simple-celled organisms in the Antarctic beginning to show actual genetic change. I could really go on and on and on and rattle on what's wrong in the environment, and it really is wrong. And I wonder where you think it's going.
 
 [00:50:10] Peter Gorman:  
-That's a tough one. I mean, I know without trying to be wild and extravagant, I think that I'm not sure how much you know is the hand of whatever, and how much is our hand. Yeah. But I feel quite certain that we've played a large, you know, we stirred the pot, and in a lot of areas we can really see where we've done that. If you look, for instance, in Seattle or in the Northwest, when you have clear cutting and the fall here, you've got you know nine feet of flooding in the middle of big cities, and people say, "Whoops, just must be heavy rains." When the trees, the roots of the trees acted like sponges and are you know absorbing that rain and are no longer there, or if you look, some beautiful islands like the Andaman Islands in the Indian Ocean, and you know, see that. Hey, let's cut all the trees down here, and whoops, all the coral reefs die. I'm, you know, certainly nobody who's an environmentalist or even an armchair environmentalist could look at any of these phenomena and not realize, you know, that we have done a great deal of disservice to the planet. But I mean, you know, do I pin it particularly on feeding cows with parts of? I'm not sure.
+That's a tough one. I mean, I know without trying to be wild and extravagant, I think that I'm not sure how much you know is the hand of whatever, and how much is our hand.
+
+[00:50:27] Art Bell:  
+Yeah.
+
+[00:50:28] Peter Gorman:  
+But I feel quite certain that we've played a large, you know, we stirred the pot, and in a lot of areas we can really see where we've done that. If you look, for instance, in Seattle or in the Northwest, when you have clear cutting and the fall here, you've got you know nine feet of flooding in the middle of big cities, and people say, "Whoops, just must be heavy rains." When the trees, the roots of the trees acted like sponges and are you know absorbing that rain and are no longer there, or if you look, some beautiful islands like the Andaman Islands in the Indian Ocean, and you know, see that. Hey, let's cut all the trees down here, and whoops, all the coral reefs die. I'm, you know, certainly nobody who's an environmentalist or even an armchair environmentalist could look at any of these phenomena and not realize, you know, that we have done a great deal of disservice to the planet. But I mean, you know, do I pin it particularly on feeding cows with parts of? I'm not sure.
 
 [00:51:39] Art Bell:  
 Your phone's cutting out, honest. Do you have call?
@@ -815,9 +821,15 @@ Well, I get a.
 No, I hate to tell you, I don't have a subscription number right off the bat. We're in New York City, and we're about 30 bucks for a year subscription.
 
 [01:23:22] Art Bell:  
-See, that's why they're giving you a year off. Exactly. Number.
+See, that's why they're giving you a year off.
 
-[01:23:26] Peter Gorman:  
+[01:23:24] Peter Gorman:  
+Exactly.
+
+[01:23:25] Art Bell:  
+Number. How-
+
+[01:23:27] Peter Gorman:  
 You know what? If you call my voicemail, the same number I gave out, you'll be able to get back to you and give you the particulars.
 
 [01:23:34] Art Bell:  
@@ -2063,7 +2075,13 @@ Meetings of what?
 Trying to get the wolf off the endangered and threatened list, just like the people down south want the alligator off the endangered and threatened list.
 
 [02:49:24] Art Bell:  
-You want to go hunt wolves, Will? Will, Will, Will. Yes. You want to go hunt wolves?
+You want to go hunt wolves, Will? Will, Will, Will.
+
+[02:49:27] Caller 28 (Will):  
+Yes.
+
+[02:49:27] Art Bell:  
+You want to go hunt wolves?
 
 [02:49:29] Caller 28 (Will):  
 We want to bring their population down by trapping them, like they used to in the old days.

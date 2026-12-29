@@ -1100,10 +1100,10 @@ Oh, right, right. And I'm saying with Mel, here's a person who's taken a lot of 
 I do.
 
 [01:59:12] Caller 11:  
-Oh no, and I know you do. That means not you, because I know you don't have the time. But there's people who have the ability to go out there and find out whether this man is wasting our time, or whether he's got something. And if
+Oh no, and I know you do. That means not you, because I know you don't have the time. But there's people who have the ability to go out there and find out whether this man is wasting our time, or whether he's got something. And if he-
 
 [01:59:24] Art Bell:  
-That's true, but without his permission, I'm not just going to willy-nilly give his phone number out. That's what I said. I've got a message into him now, requesting permission to give his phone number to the press. Now, if he refuses to allow that, I would say that would increase the suspicion of many that his story is a whale of a tale. I do not put Mel's story into the same class as the Hale-Bopp business because with the Hale-Bopp business, we had a tenured professor at a major U.S. university giving us physical evidence that turned out to be fraudulent. Mel is giving us a whale of a tale, and so far has supplied no physical evidence for examination.
+That's true, but without his permi- I'm not just going to willy-nilly give his phone number out. That's what I said. I've got a message into him now, requesting permission to give his phone number to the press. Now, if he refuses to allow that, I would say that would increase the suspicion of many that his story is a whale of a tale. I do not put Mel's story into the same class as the Hale-Bopp business because with the Hale-Bopp business, we had a tenured professor at a major U.S. university giving us physical evidence that turned out to be fraudulent. Mel is giving us a whale of a tale, and so far has supplied no physical evidence for examination.
 
 [02:00:11] Caller 11:  
 Can he send you photos? Can he? Can he get some kind of?
@@ -1289,13 +1289,13 @@ Right.
 That's the answer.
 
 [02:15:38] Caller 14 (Travis):  
-Or in Carbondale. Okay. Well, one of my manager friends said he charges like a lot of money for his show, and you know that your sense makes a lot, or your
+Or in Carbondale. Okay. Well, one of my manager friends said he charges like a lot of money for his show, and you know that your sense makes a lot, or your ex-
 
 [02:15:49] Art Bell:  
-Explanation.
+Explanation?
 
 [02:15:51] Caller 14 (Travis):  
-There you go. Sorry, I'm nervous. So.
+There you go. Sorry, I'm nervous. So, goodbye.
 
 [02:15:52] Art Bell:  
 Oh, that's all right. All right. Thank you very much for the call. No, that's the answer. That is the answer, and that's his choice. He has material that's so far out on the edge. But you know the answer. I've said this for a couple of years now about Howard. He's actually a very talented person. But he chooses to be out on that edge that will eliminate him from the middle-sized markets. He just doesn't play. Oh, that's his choice, and that's your answer. First-time caller line. You're on the air. Hello.

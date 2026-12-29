@@ -292,7 +292,13 @@ So you're leading a sort of a charge against?
 Yes, I am. The Christian Legion against media pornography and Hollywood is the stronghold of the pornographers, and there's more pornografization in our media than just sex. If you've ever seen the food shows that are coming out of Hollywood, where they garnish all this food and dress it up, make it look all succulent and everything.
 
 [00:24:12] Art Bell:  
-Get back to sex for a second. Do you honestly think sex is? I mean, sex has a place, right, JC? No. Even you've probably had, haven't you had sex?
+Get back to sex for a second. Do you honestly think sex is? I mean, sex has a place, right, JC?
+
+[00:24:17] Caller 3 (J.C.):  
+No!
+
+[00:24:18] Art Bell:  
+Even you've probably had, haven't you had sex?
 
 [00:24:21] Caller 3 (J.C.):  
 Listen.
@@ -667,7 +673,13 @@ Oh, absolutely. And I've discussed it with my colleagues here, and once again, i
 And then you check into it, and lo and behold, it is.
 
 [00:38:53] Caller 7 (George):  
-It's bona fide research. Sure. The hard numbers are there.
+It's bona fide research.
+
+[00:38:54] Art Bell:  
+Sure.
+
+[00:38:55] Caller 7 (George):  
+The hard numbers are there.
 
 [00:38:56] Art Bell:  
 Oh yes.
@@ -1405,7 +1417,13 @@ Well, now that's an interesting question. There is this concept of legal death. 
 That's right.
 
 [01:36:22] Ralph Merkle:  
-But the relationship between a legal declaration of death and death by current medical criteria is already a little bit loose. Yes. You can be well. For example, if you say "do not resuscitate."
+But the relationship between a legal declaration of death and death by current medical criteria is already a little bit loose.
+
+[01:36:31] Art Bell:  
+Yes.
+
+[01:36:32] Ralph Merkle:  
+You can be- Well, for example, if you say "do not resuscitate."
 
 [01:36:37] Art Bell:  
 Yes.

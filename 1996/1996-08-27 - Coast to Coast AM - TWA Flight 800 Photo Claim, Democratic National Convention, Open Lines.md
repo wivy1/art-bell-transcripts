@@ -350,10 +350,10 @@ Okay, I've turned it off.
 Good. Okay,
 
 [00:51:59] Caller 9 (Sal):  
-I want to say one thing: that you are the only single most, the single most entertaining thing to listen to at three o'clock in the morning, and that you're God, I worship you. That's
+I want to say one thing: that you are the only single most, the single most entertaining thing to listen to at three o'clock in the morning, and that you're a god, I worship you. That's all.
 
-[00:52:14] Art Bell:  
-All. Well, thank you. I'm not God. I'm not God. Nor am I the Antichrist. So I really can't take credit for either one. Not God, and I'm definitely not the Antichrist. How do I know that? Well, there was a Catholic priest that came on our cruise, and he looked at me and he said, "Actually, I asked him. I said, 'Father, do you think I'm the Antichrist?'" And he said, "Well, you know what? First, I did, but you're not." So that's my best evidence. Catholic father looked me right in the eye and told me I wasn't. Be fun to hear from him. God, that was a great cruise. First time caller line, you're on the air. Hello.
+[00:52:15] Art Bell:  
+Well, thank you. I'm not God. I'm not God. Nor am I the Antichrist. So I really can't take credit for either one. Not God, and I'm definitely not the Antichrist. How do I know that? Well, there was a Catholic priest that came on our cruise, and he looked at me and he said, "Actually, I asked him. I said, 'Father, do you think I'm the Antichrist?'" And he said, "Well, you know what? First, I did, but you're not." So that's my best evidence. Catholic father looked me right in the eye and told me I wasn't. Be fun to hear from him. God, that was a great cruise. First time caller line, you're on the air. Hello.
 
 [00:53:05] Caller 10:  
 Hello. Art?
@@ -458,10 +458,10 @@ Why is it? You know, I'm just a regular guy here. Yet I watched. This is about C
 What he does is tell people what they want to hear, and that works every time. If you tell people what they want to hear, they immediately settle for it because it meets their expectations. And he is an expert at doing that, sir.
 
 [00:57:32] Caller 12 (Mike):  
-And so how come? It seems to me that we're more as as a society. I think we're more concerned about what's inside of or what's on the outside of a package than what's on the inside. If it looks good, we think it's great, and we don't really care about the substance of what it might be. And I think that that's kind of the thing that that bothers me. That we, if it were a Republican that were doing the same thing or had the same track record, I would think the same thing about him. Doesn't matter if it's a Democrat or Republican. Anyway, I just wanted to run that by you. See what
+And so how come? It seems to me that we're more as as a society. I think we're more concerned about what's inside of or what's on the outside of a package than what's on the inside. If it looks good, we think it's great, and we don't really care about the substance of what it might be. And I think that that's kind of the thing that that bothers me. That we, if it were a Republican that were doing the same thing or had the same track record, I would think the same thing about him. Doesn't matter if it's a Democrat or Republican. Anyway, I just wanted to run that by you. See what you thought.
 
-[00:58:04] Art Bell:  
-You thought. Well, I think you're right, is what I think. Thank you very much for the call. I think you're right. That is Mr. Clinton's talent. That he is a good politician. Look, I would never take that away from him. Now I don't know how much of a compliment that is, a good politician, but that's what he is, a good politician. He has refined it to a new level. He's a mighty morphin' man. He can be and will be what you want him to be. And if it requires that he sign welfare bills that he wouldn't have signed in a trillion years, otherwise he signs them. I mean, we're talking about a man who is president and wants desperately to be president again, and will do whatever it takes to achieve that. And I believe he will be reelected. Under the category of greatest lies to our children, Jackie submits the following: "I'll love you no matter what." Usually said right after you've done something that would blow the love out of the most maternal mother ever seen on the face of the earth-something truly horrible. They wind it up by saying, "I'll love you no matter what." Guess that's true. First-time caller line, you're on the air. Hi. Hello.
+[00:58:05] Art Bell:  
+Well, I think you're right, is what I think. Thank you very much for the call. I think you're right. That is Mr. Clinton's talent. That he is a good politician. Look, I would never take that away from him. Now I don't know how much of a compliment that is, a good politician, but that's what he is, a good politician. He has refined it to a new level. He's a mighty morphin' man. He can be and will be what you want him to be. And if it requires that he sign welfare bills that he wouldn't have signed in a trillion years, otherwise he signs them. I mean, we're talking about a man who is president and wants desperately to be president again, and will do whatever it takes to achieve that. And I believe he will be reelected. Under the category of greatest lies to our children, Jackie submits the following: "I'll love you no matter what." Usually said right after you've done something that would blow the love out of the most maternal mother ever seen on the face of the earth-something truly horrible. They wind it up by saying, "I'll love you no matter what." Guess that's true. First-time caller line, you're on the air. Hi. Hello.
 
 [00:59:37] Caller 13 (Marion):  
 Hello. This is Marion from
@@ -1411,11 +1411,8 @@ What do you know about this?
 [01:51:00] Caller 24 (Mike):  
 Well, he's this guy. He's got, like you said, he's got two cats or two rats, as big as tom cats.
 
-[01:51:06] Art Bell:  
-They're
-
-[01:51:07] Caller 24 (Mike):  
-Big, I guess.
+[01:51:06] Caller 24 (Mike):  
+They're big, I guess.
 
 [01:51:08] Art Bell:  
 Yeah.
@@ -1826,7 +1823,13 @@ I'm located in California.
 All right. You're a little hard to hear, so you'll have to speak up. Go right ahead.
 
 [02:12:26] Caller 30:  
-I'm calling. I have an idea regarding the changing of the magnetic field due north. Yes. We recently have had several major power outages here, and I have heard through an unconfirmed source of some major testing going on in the North Pole, and I would just like to present that to Art, and maybe he could research research it more.
+I'm calling. I have an idea regarding the changing of the magnetic field due north. I've-
+
+[02:12:34] Art Bell:  
+Yes.
+
+[02:12:35] Caller 30:  
+We recently have had several major power outages here, and I have heard through an unconfirmed source of some major testing going on in the North Pole, and I would just like to present that to Art, and maybe he could research research it more.
 
 [02:12:51] Art Bell:  
 I'll tell him about it.

@@ -1613,7 +1613,13 @@ I love the idea of the machine guns on the car. I love Mad Comics carried a wond
 Well. That goes back to Ben Hur. You remember Ben Hur?
 
 [02:50:12] Caller 10:  
-Sure, it does. Absolutely.
+Sure, it does.
+
+[02:50:12] Art Bell:  
+Yeah.
+
+[02:50:12] Caller 10:  
+Absolutely.
 
 [02:50:13] Art Bell:  
 Yeah.

@@ -248,7 +248,13 @@ Well, we as professionals, we go into a problem set with no biases whatsoever, z
 All right. All right, Ed. I want to give you a chance to promote your remote viewing courses. There may just be a lot of people interested in it right now. So if they want to learn about remote viewing, your style, how do they do it, Ed?
 
 [00:35:05] Edward A. Dames:  
-Well, I wasn't prepared to do that tonight, but since you suggested, that's nice of you. Sure. They can go to my website at `learnrv.com`. That's where I teach, and I teach for free the events techniques, or they can order products. Or, I only have nine spots left in my next workshop, so that's a problem. The number they to order the DVDs to teach that we used to teach this are 866-607-8439.
+Well, I wasn't prepared to do that tonight, but since you suggested, that's nice of you.
+
+[00:35:09] Art Bell:  
+Sure.
+
+[00:35:10] Edward A. Dames:  
+They can go to my website at `learnrv.com`. That's where I teach, and I teach for free the events techniques, or they can order products. Or, I only have nine spots left in my next workshop, so that's a problem. The number they to order the DVDs to teach that we used to teach this are 866-607-8439.
 
 [00:35:37] Art Bell:  
 Okay, let's see if I've got it all straight. `learnrv.com`. That's easy, or a toll free number 866-607-8439. Correct?
@@ -1113,7 +1119,7 @@ No, I mean I've seen FBI documents that state that it was a crash weather balloo
 Yep, that's right. All right, Jeffrey in North Hollywood, California. You're on with David.
 
 [02:34:27] Caller 13 (Jeffrey):  
-Hey, last caller. Looks like. How you guys doing? I'm sort of ironic that I live right down the street, or actually, I have two places where that UFO crashed in North Hollywood on Magnolia Boulevard, believe it-
+Hey, last caller, looks like. How you guys doing? I'm- It's sort of ironic that I live right down the street, or actually, I have two places where that UFO crashed in North Hollywood on Magnolia Boulevard, believe it-
 
 [02:34:38] David B. Sereda:  
 Really?

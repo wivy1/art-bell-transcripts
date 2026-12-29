@@ -2191,10 +2191,10 @@ Well, that explains a lot. I mean, when you can't explain it otherwise, it's God
 That's precisely why they say it, because that's the only way you can deal with it. And there may be some logic to that. You get into Betty E. G. or Betty Eadie's theory, and then also with what Mike Rigby had to say.
 
 [02:00:52] Art Bell:  
-Well, or maybe
+Well, or-
 
 [02:00:53] Caller 25 (Ron):  
-I chose this.
+Maybe I chose this, see?
 
 [02:00:53] Art Bell:  
 Either that, or then there's another possibility, and that is that there is such a thing as reincarnation, and you're serving out what you're meant to be serving out, or try to conquer or fight in this life.
@@ -2842,10 +2842,10 @@ Yes, sir. I'm calling from Washington.
 Yes, sir.
 
 [02:34:17] Caller 32:  
-Mount Rainier, Washington, and I was calling to say in regards to angels, and I am actually an angel. I believe I am, and
+Mount Rainier, Washington, and I was calling to say in regards to angels, and I am actually an angel. I believe I am, and I have a-
 
 [02:34:30] Art Bell:  
-Why do you? Wait a minute! Wait a minute! Wait a minute! Why do you believe? I can't let that go by. Why do you believe you're an angel?
+Why do you- Wait a minute! Wait a minute! Wait a minute! Why do you believe? I can't let that go by. Why do you believe you're an angel?
 
 [02:34:37] Caller 32:  
 Well, okay, let's put it as what you would say a holy spirit.
@@ -3219,7 +3219,13 @@ Yes, yes. So you claim?
 Well, you know, just because I support Clinton doesn't mean I'm a liberal. It just means I support Clinton by reason of default, because the Republicans don't have any credible alternative to our problem.
 
 [02:50:32] Art Bell:  
-Well, frankly, having heard many of your arguments, I thought you were going to claim some sort of insanity. You support him by virtue of insanity. Some of the arguments are crazy, Doc.
+Well, frankly, having heard many of your arguments, I thought you were going to claim some sort of insanity. You support him by virtue of-
+
+[02:50:39] Caller 36 (Doctor New Democrat):  
+No, I just-
+
+[02:50:40] Art Bell:  
+-insanity. Some of the arguments are crazy, Doc.
 
 [02:50:44] Caller 36 (Doctor New Democrat):  
 Hey, just because I believe in universal health care, if that makes me a liberal, then I'm proud to be a liberal. But that's the only issue I might be liberal on. You know my positions on crime. I'm for the death penalty for kids, and my position on welfare is workfare. You got to work for your money. Now that's conservative.

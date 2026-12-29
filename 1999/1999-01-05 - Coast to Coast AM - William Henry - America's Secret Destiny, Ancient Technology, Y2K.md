@@ -2079,10 +2079,16 @@ Back now to my guest, and it is for some people, William, very hard to follow. C
 Yeah,
 
 [02:26:12] Art Bell:  
-I mean, a lot of it for a lot of people, is really hard to follow. So, what you're saying here is,
+I mean, a lot of it for a lot of people, is really hard to follow.
+
+[02:26:17] William Henry:  
+Yeah.
+
+[02:26:17] Art Bell:  
+So, what you're saying here is,
 
 [02:26:20] William Henry:  
-What I'm saying is that the creator beings that were responsible for the redesign of the human species are coming back.
+What I'm saying is that the creator beings that were responsible for the redesign of the human species are coming back soon.
 
 [02:26:32] Art Bell:  
 In July,

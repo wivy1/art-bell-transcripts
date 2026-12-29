@@ -93,7 +93,13 @@ Very good lawyer.
 And you're beautiful.
 
 [00:16:22] Rosalie Osias:  
-Well, I'm looking at your photo. You know something? No one knew I was beautiful. And I'm knocking on doors and I'm calling, and no one is giving me that appointment, and what I started doing was advertising in a provocative way, as an attorney. Why? Because bankers are all men. Women don't own banks, and my target were men. I wanted those men to stop and look and say, "What is this? Who is this?"
+Well, thank you, but-
+
+[00:16:23] Art Bell:  
+I'm looking at your photo.
+
+[00:16:24] Rosalie Osias:  
+You know something? No one knew I was beautiful. And I'm knocking on doors and I'm calling, and no one is giving me that appointment, and what I started doing was advertising in a provocative way, as an attorney. Why? Because bankers are all men. Women don't own banks, and my target were men. I wanted those men to stop and look and say, "What is this? Who is this?"
 
 [00:16:49] Art Bell:  
 All right. So, so what did you do? Go to journals and so forth that go right in, you know, that they trade type things, yeah?
@@ -111,10 +117,16 @@ And I got the immediate attention.
 Oh, I'm sure.
 
 [00:17:08] Rosalie Osias:  
-And not only did I get the immediate attention of those bankers, I got the appointments at the next convention, those bankers wanted to meet me. I didn't have to go knocking on their doors, and I represent 40 banks. I could represent more than 40 banks if I wanted to right now. So I generated the interest, and I generated that income from the provocative advertisements. I lured, you know, I targeted that male desire for sexuality, a very normal desire. I kept the business though because I'm good, because at the end of the day-
+And not only did I get the immediate attention of those bankers, I got the appointments at the next convention, those bankers wanted to meet me. I didn't have to go knocking on their doors, and I represent 40 banks. I could represent more than 40 banks if I wanted to right now. So I generated the interest, and I generated that income from the provocative advertisements. I lured, you know, I targeted that male desire for sexuality, a very normal desire. I kept the business though because I'm good, because at the end of the day, it doesn't matter how-
 
 [00:17:50] Art Bell:  
-You just matter. You've got to be at the end of the day. You've got to be good. That's right. Better deliver. Absolutely. That's right.
+You've got to be. You've got to be. At the end of the day, you've got to be good. That's right, or you-
+
+[00:17:53] Rosalie Osias:  
+Well, better deliver. Absolutely.
+
+[00:17:55] Art Bell:  
+That's right.
 
 [00:17:56] Rosalie Osias:  
 People want to make money. They don't care. You know, sexuality can open the door for you. It gives you the window of opportunity.
@@ -472,7 +484,13 @@ Remember, you know, some young producers, female producers, got all hot and both
 What generally happens to women who bring sexual harassment charges? I mean, they whatever it might be, they bring the charges. There's a big brouhaha. They keep their job probably for a while, but what happens to them? Do they ever really break through the glass ceiling, or are they forever marked?
 
 [01:01:44] Rosalie Osias:  
-They don't break through the glass ceiling. That's for sure. You know, it's out in the paper. There's discussions of the tremendous case of the Smith Barney case. You know, with all those women yelling and screaming that they were harassed. Oh yes. I mean, I don't. You know, to me, I mean, I worked for large law firms before I opened up my own, and I don't ever remember working for a firm where men didn't look at me or men didn't ask me out, or a partner didn't put his arm around me. And you know, when I started out of law school, I also conformed to what I was told to do. You know, wear that conservative suit, look as ugly as possible, look like a man.
+They don't break through the glass ceiling. That's for sure. You know, it's out in the paper. There's discussions of the tremendous case of the Smith Barney case. You know, with all those women yelling and screaming that they were harassed.
+
+[01:02:00] Art Bell:  
+Oh yes.
+
+[01:02:01] Rosalie Osias:  
+I mean, I don't. You know, to me, I mean, I worked for large law firms before I opened up my own, and I don't ever remember working for a firm where men didn't look at me or men didn't ask me out, or a partner didn't put his arm around me. And you know, when I started out of law school, I also conformed to what I was told to do. You know, wear that conservative suit, look as ugly as possible, look like a man.
 
 [01:02:32] Art Bell:  
 When did the light bulb go on suddenly?
@@ -616,7 +634,22 @@ Yeah, it's okay. It's okay. The accent has something to do with it. I'm driving 
 Rosalie.
 
 [01:13:05] Caller 3 (Steve):  
-Rosalie, I'm sorry. Okay. Osias. Yes. And just with the comments about women looking good as opposed to you know ugly women can fix themselves up and everything, it reminded me of the other famous trial that has gone on here lately with Marcia Clark. She changed her image during the trial, and boy, everybody at least out here was talking about how good looking she was, and it made her almost more credible.
+Rosalie, I'm sorry.
+
+[01:13:06] Rosalie Osias:  
+Okay.
+
+[01:13:06] Art Bell:  
+Steve.
+
+[01:13:06] Caller 3 (Steve):  
+And Osias.
+
+[01:13:07] Rosalie Osias:  
+Yes.
+
+[01:13:08] Caller 3 (Steve):  
+And just with the comments about women looking good as opposed to you know ugly women can fix themselves up and everything, it reminded me of the other famous trial that has gone on here lately with Marcia Clark. She changed her image during the trial, and boy, everybody at least out here was talking about how good looking she was, and it made her almost more credible.
 
 [01:13:33] Art Bell:  
 The only problem, sir, she lost the case.
@@ -832,7 +865,13 @@ I love Honolulu. I wanted to say I agree with you a hundred percent. Oh my God. 
 You- excuse me. A stripper?
 
 [01:22:49] Caller 7 (Holly):  
-A stripper, and I've been a stripper for 18 years, and I've gotten to know a little bit about men in that time, and I just want to say that everything that you've said, Rosalie, is right on. I mean, completely. I've literally used my physical attributes, feminine, wild, whatever, to make a really good living. Never had to work for a man. Wow. Was able to have a job anywhere I went. I've worked in gentlemen's clubs. I've worked in dives, and everywhere I've worked, you know, I love men. I adore men, just like you do. And I just want to say that everything you're saying is right on. And also, I want to. I agree with the man who called in and said, sexuality and what people are attracted to is a very relative thing. I've seen women who aren't conventionally beautiful get on stage and seduce a room just by paying attention, making eye contact. You know, I just agree that there's all women are sexy to me. I think all women are sexy. There are no ugly women.
+A stripper, and I've been a stripper for 18 years, and I've gotten to know a little bit about men in that time, and I just want to say that everything that you've said, Rosalie, is right on. I mean, completely. I've literally used my physical attributes, feminine, wild, whatever, to make a really good living. Never had to work for a man.
+
+[01:23:11] Art Bell:  
+Wow.
+
+[01:23:11] Caller 7 (Holly):  
+Was able to have a job anywhere I went. I've worked in gentlemen's clubs. I've worked in dives, and everywhere I've worked, you know, I love men. I adore men, just like you do. And I just want to say that everything you're saying is right on. And also, I want to. I agree with the man who called in and said, sexuality and what people are attracted to is a very relative thing. I've seen women who aren't conventionally beautiful get on stage and seduce a room just by paying attention, making eye contact. You know, I just agree that there's all women are sexy to me. I think all women are sexy. There are no ugly women.
 
 [01:23:52] Rosalie Osias:  
 Well, all women can be sexy, not all women project themselves as being sexy.
@@ -949,7 +988,13 @@ I just wanted to say she's very right. Hello, Rosalie. Again, aloha. You're very
 Well, how many women can say they bought their first home at 20? Not many.
 
 [01:32:38] Caller 7 (Holly):  
-Exactly. And you know, I have homes here on the islands, homes on the mainland. I work two days a week. You know, I love my work. Yeah. And I've never understood it. And the other thing I've never understood is the feminist position to me, which is very hypocritical of saying women should have the right to do what they want with their body when it comes to abortion, but when I want to make money with my body, it's degrading and it's putting women down. It sets them back a hundred years. When I feel like the ultimate feminist weapon, making money off exactly what just comes naturally to men, you know, I've just always felt that's very hypocritical to say that on their- that premise.
+Exactly. And you know, I have homes here on the islands, homes on the mainland. I work two days a week. You know, I love my-
+
+[01:32:45] Art Bell:  
+Wow.
+
+[01:32:46] Caller 7 (Holly):  
+My, my work. Yeah. And I've never understood it. And the other thing I've never understood is the feminist position to me, which is very hypocritical of saying women should have the right to do what they want with their body when it comes to abortion, but when I want to make money with my body, it's degrading and it's putting women down. It sets them back a hundred years. When I feel like the ultimate feminist weapon, making money off exactly what just comes naturally to men, you know, I've just always felt that's very hypocritical to say that on their- that premise.
 
 [01:33:28] Rosalie Osias:  
 Well, you're not going to get an argument from me.

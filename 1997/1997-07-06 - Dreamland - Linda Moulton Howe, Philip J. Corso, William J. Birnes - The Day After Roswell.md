@@ -1232,7 +1232,19 @@ Hi, hi, Ms. Howe. I want to go back to this whole concept of this war going on i
 Yes.
 
 [02:39:11] William J. Birnes:  
-And obviously nobody is going to say to General Trudeau to the Army R and D, "Well, look, fellas, I think you're too close to getting a beat on these ETs, so we've got to shut you down because we're making a deal with them for the Planet Earth." That's not what happened on the surface. I have my doubts about what was happening underneath. In reality, what was being said, the pretext, everything happens with a pretext. The pretext was very clear. You've got three military services fighting for one military budget. How do you carve up the military part? You've heard this a million times from every defense secretary. How do you carve the pie up? Well, if the army is building rockets, if the navy is building rockets, if the air force is building rockets, you have three rockets, three development streams, three R and Ds, three distributors. No, combine it into one. But you boys in the military can't stop fighting with each other. So I'll tell you what we're going to do. We're going to make a civilian agency that will be responsible to the defense department for funneling military missions into a civilian organized program. And on the surface, that's good old-fashioned Americana. That's the way it's supposed to work. However, there was a much deeper and more sinister aspect to this. One, it wasn't all that clean to begin with, because who was part and parcel of the management of this? It was the civilian intelligence. It was these civilian intelligence agencies. This was being run in part out of the CIA.
+And obviously nobody is going to say to General Trudeau to the Army R and D, "Well, look, fellas, I think you're too close to getting a beat on these ETs, so we've got to shut you down because we're making a deal with them for the Planet Earth." That's not what happened on the surface. I have my doubts about what was happening underneath. In reality, what was being said, the pretext, everything happens with a pretext. The pretext was very clear. You've got three military services fighting for one military budget. How do you carve up the military part? You've heard this a million times
+
+[02:39:48] Art Bell:  
+Sure.
+
+[02:39:48] William J. Birnes:  
+from every defense secretary. How do you carve the pie up?
+
+[02:39:51] Art Bell:  
+Of course.
+
+[02:39:51] William J. Birnes:  
+Well, if the army is building rockets, if the navy is building rockets, if the air force is building rockets, you have three rockets, three development streams, three R and Ds, three distributors. No, combine it into one. But you boys in the military can't stop fighting with each other. So I'll tell you what we're going to do. We're going to make a civilian agency that will be responsible to the defense department for funneling military missions into a civilian organized program. And on the surface, that's good old-fashioned Americana. That's the way it's supposed to work. However, there was a much deeper and more sinister aspect to this. One, it wasn't all that clean to begin with, because who was part and parcel of the management of this? It was the civilian intelligence. It was these civilian intelligence agencies. This was being run in part out of the CIA.
 
 [02:40:46] Art Bell:  
 Well, how do we know this? Bill, do you have any tangible proof? Tell me one thing that you can show that the CIA was somehow involved in NASA to the point where it was utilizing NASA for its own purposes.

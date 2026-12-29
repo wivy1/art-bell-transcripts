@@ -2111,7 +2111,13 @@ Well, there is.
 A huge gap.
 
 [02:19:52] Art Bell:  
-Oh, but there are gaps between many people, and that doesn't mean we can't have discussions. Oh no. But that's what makes an interesting discussion.
+Oh, but there are gaps between many people, and that doesn't mean we can't have discussions.
+
+[02:19:56] Caller 11 (Sally):  
+Oh no.
+
+[02:19:57] Art Bell:  
+But that's what makes an interesting discussion.
 
 [02:19:59] Caller 11 (Sally):  
 Yeah, and I was kind of positioning myself with each one of you. I think, Art, you know, I think I my starting point is where you start from. You know that when I was, I must have been really young when I made the decision that I was never going to be hurt, and so the best you know the best defense is a good offense.

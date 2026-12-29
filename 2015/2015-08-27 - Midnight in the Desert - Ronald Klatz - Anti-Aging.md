@@ -521,7 +521,19 @@ Right, right, right.
 You know, feeling and looking like a great 65-year-old when you're 75, 85, maybe 95.
 
 [00:36:56] Art Bell:  
-Sounding good. All right, let's discuss Lex, the wonder dog. Okay. That seems like quite a jump from where we just were, but I guess it relates somehow. How?
+Sounding good. All right, let's discuss Lex, the wonder dog.
+
+[00:37:03] Ronald Klatz:  
+Okay.
+
+[00:37:03] Art Bell:  
+That seems like quite a jump from where we just were,
+
+[00:37:05] Ronald Klatz:  
+Oh, yeah.
+
+[00:37:06] Art Bell:  
+But I guess it relates somehow. How?
 
 [00:37:09] Ronald Klatz:  
 Okay. Well, oh my goodness! Back when I was a young man, before I even knew you, Art,

@@ -3217,7 +3217,13 @@ Yes. Well, I have to relay a story that I had, and you know, I was born in Japan
 Yes.
 
 [02:10:35] Caller 84 (Ron):  
-As a Japanese American, and my father was an army civilian, so he had access to all these homes in Japan. And so, anyway, what happened was, you know, we got a place for ourselves, our family. But you know, it was kind of weird. Well, I thought from the beginning, you know, we have four rooms, and you know, it was a big house and whatever. But anyway, you know, it just seemed somewhat awkward to me, and you know, I had a lot of nightmares at that time. Meaning, like I, you know, I kept seeing an old man that that came that came upon my body, and so you know, I didn't know you know what the hell is going on. And you know, I used to tell my mother that the ceiling of her room, the master bedroom, was very very weird. I mean, it had a shape of a dog's. What do you call those? It seemed like there was a dog's pattern on the ceiling.
+As a Japanese American.
+
+[02:10:37] Art Bell:  
+Uh-huh.
+
+[02:10:37] Caller 84 (Ron):  
+And my father was an army civilian, so he had access to all these homes in Japan. And so, anyway, what happened was, you know, we got a place for ourselves, our family. But you know, it was kind of weird. Well, I thought from the beginning, you know, we have four rooms, and you know, it was a big house and whatever. But anyway, you know, it just seemed somewhat awkward to me, and you know, I had a lot of nightmares at that time. Meaning, like I, you know, I kept seeing an old man that that came that came upon my body, and so you know, I didn't know you know what the hell is going on. And you know, I used to tell my mother that the ceiling of her room, the master bedroom, was very very weird. I mean, it had a shape of a dog's. What do you call those? It seemed like there was a dog's pattern on the ceiling.
 
 [02:11:43] Art Bell:  
 Okay, where are we going with this, Ron?

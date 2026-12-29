@@ -1970,7 +1970,7 @@ To some small extent.
 Is it possible that one- There have been several movies done about savants. One was a very interesting one in which some super-duper new uncrackable national security code was devised, mathematically devised, couldn't be broken. And they, the storyline was, they put a few puzzles in puzzle magazines just for the fun of it to see if anybody would crack the code, in effect. And this little fellow who was mentally retarded in every other way except mathematically looked at the paper and saw it immediately, and phoned a number. And of course, then there was the drama. They chased after him and so tried to kill him and all the rest of it. But there is always that possibility, isn't there?
 
 [02:37:46] Brian Greene:  
-Yeah, there is. There are certain minds which don't function in the usual predictable ways.
+Yeah, there is. There are certain minds which don't function in the usual predictable ways that most of us do.
 
 [02:37:54] Art Bell:  
 Would that have been Einstein?

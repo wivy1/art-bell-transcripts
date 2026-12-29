@@ -1118,7 +1118,13 @@ These are huge, gigantic installations. You can pick them up by satellite. That'
 So it's hard to do.
 
 [01:36:41] Michio Kaku:  
-Hard to do. Now Iraq's trying to get them. Okay. Now that means one. That means several things. Okay, one, it's trying. Okay, it's trying to get some of this aluminum tubing, very specially machined and milled aluminum tubing. Two, it means they don't have it yet. They don't have ultra centrifuges. Now it takes thousands of these ultra centrifuges to make a bomb. Pakistan has several thousand. How do we know that? Because during the Reagan administration winked at Pakistan as it assembled several thousand. We estimate close to maybe 10,000 of these machines, ultra centrifuge machines, and that's how it built the uranium bomb. Pakistan prefers uranium. India prefers plutonium in terms of how the Asian subcontinent is shaping up. Right.
+Hard to do. Now Iraq's trying to get them. Okay. Now that means one. That means several things. Okay, one, it's trying. Okay, it's trying to get some of this aluminum tubing, very specially machined and milled aluminum tubing. Two, it means they don't have it yet. They don't have ultra centrifuges. Now it takes thousands of these ultra centrifuges to make a bomb. Pakistan has several thousand. How do we know that? Because during the Reagan administration winked at Pakistan as it assembled several thousand. We estimate close to maybe 10,000 of these machines, ultra centrifuge machines, and that's how it built the uranium bomb. Pakistan prefers uranium. India prefers plutonium in terms of how the Asian subcontinent is shaping up.
+
+[01:37:24] Art Bell:  
+Right.
+
+[01:37:24] Michio Kaku:  
+Okay?
 
 [01:37:25] Art Bell:  
 Right.

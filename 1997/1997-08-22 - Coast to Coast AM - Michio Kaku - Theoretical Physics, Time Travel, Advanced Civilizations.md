@@ -197,7 +197,19 @@ Well, I would suspect that even if, like 1% of type zero civilizations make it t
 Do you imagine the odds to be that tall?
 
 [00:30:33] Michio Kaku:  
-I think. Well, we're being tested in some sense. We're at that juncture, that same juncture that these other civilizations have also faced. Yes. We're at that very. In other words, the generation of humans now alive is the most important generation of humans that have ever walked the earth. They're the only generation that have within it the power to master element 92, uranium, and pollution. And this is the coming of age of any type zero civilization. We're being tested right now. This very generation now alive is the most important generation of all the generations that have walked the earth for the last 2 million years, ever since we separated from the apes. So that's why it's important for us to understand that in outer space, very few type zeros have actually made it to type one and type two.
+I think. Well, we're being tested in some sense. We're at that juncture, that same juncture
+
+[00:30:38] Art Bell:  
+I agree.
+
+[00:30:38] Michio Kaku:  
+that these other civilizations have also faced.
+
+[00:30:41] Art Bell:  
+Yes.
+
+[00:30:41] Michio Kaku:  
+We're at that very- In other words, the generation of humans now alive is the most important generation of humans that have ever walked the earth. They're the only generation that have within it the power to master element 92, uranium, and pollution. And this is the coming of age of any type zero civilization. We're being tested right now. This very generation now alive is the most important generation of all the generations that have walked the earth for the last 2 million years, ever since we separated from the apes. So that's why it's important for us to understand that in outer space, very few type zeros have actually made it to type one and type two.
 
 [00:31:19] Art Bell:  
 So the odds are not with us.
@@ -209,7 +221,13 @@ Not with us. However, there are so many stars out there. There's so many galaxie
 Are we searching in a totally foolish way? We are looking for radio and television emissions at two gigahertz and four gigahertz in those areas where we think they might transmit. But in fact, wouldn't the period of time in any civilization's growth, type zero forward, when they would be transmitting in this spectrum, be a very short period indeed?
 
 [00:32:12] Michio Kaku:  
-Well, if they self-destruct, it would be a very short period indeed. However, I think people are searching the stars in the wrong way, and I've talked to the president of the SETI League and the president of the SETI Institute, and they agree with me that because of budget cuts, they're looking at stars in the wrong way. See, if I'm an alien in a Type II or Type III civilization, I'm not going to send on one band signal. See, we're talking right now on one band signal, that creates a lot of energy loss as it goes around mountains and valleys and what have you. Sure. It's much better to smear the message across the entire spectrum, smear it across the entire spectrum, and then reassemble it at the other end. Now that takes quite advanced electronics. Even today, our military would have a hard time doing that, but in physics, you can do that.
+Well, if they self-destruct, it would be a very short period indeed. However, I think people are searching the stars in the wrong way, and I've talked to the president of the SETI League and the president of the SETI Institute, and they agree with me that because of budget cuts, they're looking at stars in the wrong way. See, if I'm an alien in a Type II or Type III civilization, I'm not going to send on one band signal. See, we're talking right now on one band signal, that creates a lot of energy loss as it goes around mountains and valleys and what have you.
+
+[00:32:40] Art Bell:  
+Sure.
+
+[00:32:40] Michio Kaku:  
+It's much better to smear the message across the entire spectrum, smear it across the entire spectrum, and then reassemble it at the other end. Now that takes quite advanced electronics. Even today, our military would have a hard time doing that, but in physics, you can do that.
 
 [00:32:56] Art Bell:  
 Are you talking about a more advanced form of spread spectrum technology?
@@ -239,7 +257,13 @@ Which is stupid because if that one frequency hits a white dwarf star, hits an e
 It's just part of the white noise.
 
 [00:34:10] Michio Kaku:  
-That's right. Exactly. All you would hear listening in on one frequency is white noise because a Type two or a Type three civilization would smear the signal over all frequencies. Sure. You see, and if you just zero in on one frequency, that you hear white noise, that shh sound, basically.
+That's right. Exactly. All you would hear listening in on one frequency is white noise because a Type two or a Type three civilization would smear the signal over all frequencies.
+
+[00:34:20] Art Bell:  
+Sure.
+
+[00:34:21] Michio Kaku:  
+You see, and if you just zero in on one frequency, you hear white noise, that shh sound, basically.
 
 [00:34:27] Art Bell:  
 Sure. Sure.
@@ -835,7 +859,13 @@ Well, NASA itself admits that 2,300 people could be killed in a maximum accident
 How many people?
 
 [01:36:12] Michio Kaku:  
-2,300 would die of cancer by ingesting plutonium into their lungs, and would come down with a fatal disease because they've got plutonium exposure. Now that's NASA's numbers. I've looked at NASA's numbers because you know I'm a physicist. I can go through their computer calculations pretty quickly. Sure. And I think they've underestimated the dangers by a factor of a hundred. I think that perhaps 200,000 people could be killed in a maximum accident because they have all their radiation landing within 2 square miles. Now, give me a break. The winds blow more than 2 miles.
+2,300 would die of cancer by ingesting plutonium into their lungs, and would come down with a fatal disease because they've got plutonium exposure. Now that's NASA's numbers. I've looked at NASA's numbers because you know I'm a physicist. I can go through their computer calculations pretty quickly.
+
+[01:36:28] Art Bell:  
+Sure.
+
+[01:36:29] Michio Kaku:  
+And I think they've underestimated the dangers by a factor of a hundred. I think that perhaps 200,000 people could be killed in a maximum accident because they have all their radiation landing within 2 square miles. Now, give me a break. The winds blow more than 2 miles.
 
 [01:36:46] Art Bell:  
 Indeed, they do.

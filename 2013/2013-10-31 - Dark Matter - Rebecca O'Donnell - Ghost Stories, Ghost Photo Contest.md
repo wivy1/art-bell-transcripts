@@ -1554,7 +1554,13 @@ Well, I'm glad to be on. Can't believe it. I'm actually kind of a shock.
 Well, you actually are. Yes.
 
 [01:54:13] Caller 18 (Aku):  
-Yeah. Well. Well. Oh yeah. Roswells. First of all, I'm a big fan of yours. Been for a long time.
+Yeah. Well. Well. Oh yeah. Roswells. First of all,
+
+[01:54:17] Art Bell:  
+Thank you.
+
+[01:54:18] Caller 18 (Aku):  
+I'm a big fan of yours. Been for a long time.
 
 [01:54:22] Art Bell:  
 Finnish Roswells. Excellent.
@@ -1680,13 +1686,19 @@ Hey, Art. How you doing? Roswells.
 Thank you.
 
 [02:08:21] Caller 20 (Darren):  
-When I was in college, I worked at one of the most haunted radio stations in America. It was.
+When I was in college, I worked at one of the most haunted radio stations in America. It was the old-
 
 [02:08:27] Art Bell:  
 Oh, many stations actually are haunted.
 
 [02:08:30] Caller 20 (Darren):  
-Really? Well, I didn't know that when I took this job. I was an overnight DJ on a classic rock station. It was K-Sky Radio in Deadwood, South Dakota.
+Oh, really? Well, I didn't know that when I took this job.
+
+[02:08:32] Art Bell:  
+Oh, yes.
+
+[02:08:34] Caller 20 (Darren):  
+I was an overnight DJ on a classic rock station. It was K-Sky Radio in Deadwood, South Dakota.
 
 [02:08:40] Art Bell:  
 Okay, Deadwood.

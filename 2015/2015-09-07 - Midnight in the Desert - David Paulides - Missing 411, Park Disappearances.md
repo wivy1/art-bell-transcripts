@@ -1213,7 +1213,13 @@ Exactly. And thank you both. I'll take it off the air.
 All right. I don't know that there was a question there to answer, but there are, there certainly are places that don't feel right. As a parent, you know about them when you come up against them. On the phone, you're on the air with David. Hi.
 
 [02:06:40] Caller 11 (Ray):  
-Hi, Art. This is Ray in Citrus Heights. I have two questions, and I'll take the answers off the air. All right. Number one, I want the an approximation of the ratio of male to female abductions from the national parks and forests. And number two, I know why he won't answer as to a hypothesis, but what I would like to know is why he thinks the feds are being so secretive about this incident, these incidents. And I'll take my answers off the air. Thank you.
+Hi, Art. This is Ray in Citrus Heights. I have two questions, and I'll take the answers off the air.
+
+[02:06:45] Art Bell:  
+All right.
+
+[02:06:46] Caller 11 (Ray):  
+Number one, I want the an approximation of the ratio of male to female abductions from the national parks and forests. And number two, I know why he won't answer as to a hypothesis, but what I would like to know is why he thinks the feds are being so secretive about this incident, these incidents. And I'll take my answers off the air. Thank you.
 
 [02:07:07] Art Bell:  
 Okay. So the ratio of male to females?
@@ -1222,7 +1228,13 @@ Okay. So the ratio of male to females?
 Probably 80-20.
 
 [02:07:13] Art Bell:  
-More males. Yeah. Wow. Really. All right. His second question. I think we just sort of answered that a moment ago, or the best we could. If they don't have an answer, then I guess they're just going to say leave it alone. I want to come back to your current investigation, which is moving into urban areas, and again, you said it's mostly young men, and then many times they end up later just floating in the water. Whereas most crimes, most violent crimes, are actually committed by men, young men, and generally against women. So this kind of runs against the grain, doesn't it?
+More males?
+
+[02:07:14] David Paulides:  
+Yeah.
+
+[02:07:15] Art Bell:  
+Wow. Really. All right. His second question. I think we just sort of answered that a moment ago, or the best we could. If they don't have an answer, then I guess they're just going to say leave it alone. I want to come back to your current investigation, which is moving into urban areas, and again, you said it's mostly young men, and then many times they end up later just floating in the water. Whereas most crimes, most violent crimes, are actually committed by men, young men, and generally against women. So this kind of runs against the grain, doesn't it?
 
 [02:07:59] David Paulides:  
 You know, there's a it does. There's a series of disappearances and deaths in Manchester, England, and the men disappeared and they were found in the canals of the city. And you could Google Manchester canal deaths and see. And the community it's still happening right now, and the community was is up in arms because there's a lot that have disappeared since 2009 and been found in the canals under the same exact conditions that I write about in this last book. Namely, many times they can't determine the cause of death. In every instance, there's no witness to what happened. It doesn't make a lot of sense because a lot of those canals, you can stand up in them. They call them the pusher. Some people think that the people were just pushed in, but you got to apply logic to that. So what? You're pushed in the water just because you hit the water doesn't mean you're dead.

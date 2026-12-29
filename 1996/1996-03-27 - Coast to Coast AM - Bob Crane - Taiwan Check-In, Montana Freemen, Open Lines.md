@@ -825,7 +825,13 @@ Right? You want to pick your fights carefully, and this is not one to be picked,
 Yeah, I mean, the only reason they're really wanting to bring them in so much is Garfield County, where they're at, is a really, really small county. If you've never been up to Montana, I mean, there might be four or five thousand people in that whole county. They don't have the kind of resources to deal with this sort of thing.
 
 [01:09:55] Art Bell:  
-Well, they really didn't in Waco either. That's true. But so I appreciate your call, sir. And there's another Montanan who is glad the local authorities and the federal authorities are there. I sure would like to get that call played back. I'm going to see what I can do about that. The trouble is, we have ongoing recording of the program, so I don't know. 
+Well, they really didn't in Waco either.
+
+[01:09:58] Caller 5 (Tim):  
+That's true.
+
+[01:09:59] Art Bell:  
+But so I appreciate your call, sir. And there's another Montanan who is glad the local authorities and the federal authorities are there. I sure would like to get that call played back. I'm going to see what I can do about that. The trouble is, we have ongoing recording of the program, so I don't know. 
 
 Our dear caller from Montana was a misguided fool. Although his heart's probably in the right place, he's a bit confused. His China comment almost makes him sound a bit damaged.
 
@@ -945,7 +951,13 @@ No sympathy, and any letters to the editor are all negative.
 Yeah, the NBC last night in their report was trying to say that the Freemen are saying why they've got all kinds of sympathizers out there and people that are going to rush to their defense in this. And I'm not hearing that.
 
 [01:19:31] Caller 7 (Randy):  
-Right. One thing I'd like to mention is something that you talked about earlier: as a sovereign nation within our nation. Yes. And it's I'd like to pose an interesting comparison of the Native American Indian reservations. When you set foot across the Indian reservation line,
+Right. One thing I'd like to mention is something that you talked about earlier: as a sovereign nation within our nation?
+
+[01:19:42] Art Bell:  
+Yes.
+
+[01:19:43] Caller 7 (Randy):  
+And it's I'd like to pose an interesting comparison of the Native American Indian reservations. When you set foot across the Indian reservation line,
 
 [01:19:56] Art Bell:  
 You are on sovereign.
@@ -2061,7 +2073,13 @@ Okay. Charlie. Charlie. No, this. No, wait. Wait a minute. Hold on here. Let's s
 Yes.
 
 [02:27:05] Art Bell:  
-You are. All right. Yes. All right then. Let's see. Here is your debater, gentlemen. It's all yours.
+You are. All right.
+
+[02:27:06] Caller 18 (Charlie Liberal):  
+Yes.
+
+[02:27:07] Art Bell:  
+All right then. Let's see. Here is your debater, gentlemen. It's all yours.
 
 [02:27:14] Caller 18 (Charlie Liberal):  
 Yes, I'm simply saying that no society, no society can allow violent protest. We're a free society. We can allow people to say whatever they want to say as long as they don't get into the violent end of it. But when they start reaching that point and we allow it, our society will collapse. There is no question about that.
@@ -3071,7 +3089,13 @@ Okay, and if you see something sticking above, granted, it'd be hard to imagine 
 Look, sir, I'm not an expert on these photographs. What I'm saying is, if you look at the floor, no, no, Now you pause for a moment. I'm not an expert on these. Richard Hoagland is, and I have him on frequently. And the next time I have him on, you can call up and say, "Are you kidding? How do you come by what you're telling me?" And he will give you the measurements and tell you what objects were used to reference and how he came to the conclusions about the size of the objects. He did. I can't do that.
 
 [03:02:10] Caller 27:  
-I guess the only thing, yeah, is that if you blow up an image, my background's in digital imagery as well, and if you blow up an image and your pixels become distorted, uh-huh, or if you blow it up such that you know you're enhancing a digital image basically when you put it in a computer, and the pixels become larger and larger until that you know you can no longer tell what the image actually is.
+I guess the only thing, yeah, is that if you blow up an image, my background's in digital imagery as well, and if you blow up an image and your pixels become distorted,
+
+[03:02:23] Art Bell:  
+Uh-huh.
+
+[03:02:24] Caller 27:  
+Or if you blow it up such that you know you're enhancing a digital image basically when you put it in a computer, and the pixels become larger and larger until that you know you can no longer tell what the image actually is.
 
 [03:02:39] Art Bell:  
 Oh, I agree with you.

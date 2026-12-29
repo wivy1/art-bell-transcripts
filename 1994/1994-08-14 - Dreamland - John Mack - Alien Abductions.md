@@ -319,10 +319,10 @@ Well, it depends. Thomas Bullard found more men in his survey. Other people have
 Barrier, kind of a barrier.
 
 [00:33:41] John Mack:  
-Because to be so helpless, so so passively unable to do anything is really terrible for women and men. But it's, it's particularly shame-
+Because to be so helpless, so so passively unable to do anything is really terrible for women and men. But it's, it's particularly shameful for men, and they -
 
 [00:33:55] Art Bell:  
-Traumatic.
+Traumatic or shameful, yeah.
 
 [00:33:56] John Mack:  
 They don't often tell you about it.

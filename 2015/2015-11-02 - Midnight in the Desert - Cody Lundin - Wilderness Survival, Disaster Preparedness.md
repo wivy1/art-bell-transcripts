@@ -1158,7 +1158,13 @@ I'm sure of that. It's dying, and a lot of things are changing around us. I mean
 So you're saying it's the same with the radio stuff as it is with cable and network TV?
 
 [01:26:56] Art Bell:  
-Yeah, of course, of course, yeah, of course. Sure. It's just you know, fortunately for somebody like yourself or myself, we are the talent. So it doesn't matter ultimately how we get delivered to receptive eyes or ears-there'll always be a way. It's going to be tough on the people who own the hardware, big AM stations and FM stations. Now, tough on them. Going to be tough on cable. Going to be tough on everybody. It's going to be tough on DIRECTV. Going to be tough on everybody. So, but that doesn't mean that you can't get your show to people and I can't get my show to people. We're the talent. There's always a way, just a different tube to send it down. You know,
+Yeah, of course, of course.
+
+[01:26:57] Cody Lundin:  
+Huh.
+
+[01:26:58] Art Bell:  
+Yeah, of course. Sure. It's just you know, fortunately for somebody like yourself or myself, we are the talent. So it doesn't matter ultimately how we get delivered to receptive eyes or ears-there'll always be a way. It's going to be tough on the people who own the hardware, big AM stations and FM stations. Now, tough on them. Going to be tough on cable. Going to be tough on everybody. It's going to be tough on DIRECTV. Going to be tough on everybody. So, but that doesn't mean that you can't get your show to people and I can't get my show to people. We're the talent. There's always a way, just a different tube to send it down. You know,
 
 [01:27:42] Cody Lundin:  
 Right. Thank God for that.

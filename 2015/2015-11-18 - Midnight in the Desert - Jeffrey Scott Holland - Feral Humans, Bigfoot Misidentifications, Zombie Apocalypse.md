@@ -31,14 +31,26 @@ Salutations, Art. It's good to speak to you again.
 [00:09:55] Art Bell:  
 And we have not spoken since 1979.
 
-[00:09:58] Jeffrey Scott Holland:  
+[00:10:01] Jeffrey Scott Holland:  
 Something.
 
-[00:09:59] Art Bell:  
-1997\. That's so long. Yeah, it's a long, long time.
+[00:10:02] Art Bell:  
+1997\.
+
+[00:10:04] Jeffrey Scott Holland:  
+Okay.
+
+[00:10:06] Art Bell:  
+That's so long.
+
+[00:10:06] Jeffrey Scott Holland:  
+1997\.
+
+[00:10:07] Art Bell:  
+Yeah, it's a long, long time.
 
 [00:10:08] Jeffrey Scott Holland:  
-Okay. 1997. 17 years ago?
+17 years ago?
 
 [00:10:09] Art Bell:  
 Yeah, 17 years ago. Good lord.
@@ -736,11 +748,11 @@ Oh, most definitely, because a homeless person needs water, and sometimes they'l
 [01:05:54] Art Bell:  
 Just one little question before you go. Can I do that?
 
-[01:05:58] Caller 1:  
-Sure.
+[01:05:57] Caller 1:  
+Sure. Sure.
 
 [01:05:58] Art Bell:  
-Sure. Just because Jeffrey got us there, if you woke up one morning and you turned on the radio and TV and there were those kind of messages and a zombie apocalypse had begun, and no matter what the cause, how would you handle it?
+Just because Jeffrey got us there, if you woke up one morning and you turned on the radio and TV and there were those kind of messages and a zombie apocalypse had begun, and no matter what the cause, how would you handle it?
 
 [01:06:19] Caller 1:  
 Well, my TV went in the dumpster a long time ago. We're using the upper and lower sidebands and just being on the road. I do drive a truck. I handle it every day, Art. And the way I handle it is just by the power of love is stronger. Love has never slept. Love never will sleep. And there's a lot of evil out there, and zombies is part of the evil. So be it.

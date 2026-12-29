@@ -166,10 +166,10 @@ And we had been walking for some time, and nothing outstanding happened, other t
 Dog fun.
 
 [00:10:25] Jonathan Reed:  
-Right. Exactly. Yep.
+Right. Exactly.
 
-[00:10:27] Art Bell:  
-Of course.
+[00:10:26] Art Bell:  
+Yep. Of course.
 
 [00:10:27] Jonathan Reed:  
 And Susie, you know, being still young, she was about seven years old. Still had a lot of vim and vigor, and was able to, you know, tackle the hills and the trails without any problem. So she would, like I say, take off after almost anything. We had been walking for some time, and all of a sudden she took off, and I heard her barking up ahead on the trail. And the barking changed its tone. It got very, very serious. It was almost as if the dog was being treed instead of the dog treeing something else.
@@ -1978,7 +1978,13 @@ I'm in Silver Spring, Maryland.
 All right.
 
 [01:42:18] Caller 14 (Felix):  
-My name is Felix. I wanted to just sort of commend Doctor Reed for his bravery, and I wish him best of luck as far as getting his life back.
+My name is Felix. I wanted to just sort of commend Doctor Reed for his bravery.
+
+[01:42:23] Jonathan Reed:  
+Thank you.
+
+[01:42:23] Caller 14 (Felix):  
+And I wish him best of luck as far as getting his life back.
 
 [01:42:26] Jonathan Reed:  
 Thank you.

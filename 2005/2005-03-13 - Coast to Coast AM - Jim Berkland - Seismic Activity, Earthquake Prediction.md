@@ -380,7 +380,13 @@ No, that actually that was what I was calling you to have you ask him. Is there 
 Really, you were going to ask that? Well, I will ask Jim Berkland tonight. I'm sure he will chuckle at me and say, "Well, exactly like you just did."
 
 [00:29:22] Caller 7:  
-No, actually, it's a very, very interesting idea. I wonder if there could be any way of doing it because I think that would be preferable to having an explosion. An explosion, right?
+No, actually, it's a very, very interesting idea. I wonder if there could be any way of doing it because I think that would be preferable to having-
+
+[00:29:31] Art Bell:  
+An explosion.
+
+[00:29:32] Caller 7:  
+An explosion, right?
 
 [00:29:34] Art Bell:  
 Yes, yes. I'm with you all the way, sir. I thought of this some time ago and suggested it on air. And I have another idea I'd like to run by everybody tonight. Perhaps equally as unworkable. I don't know, but this involves suicide bombers or homicide bombers or people with dynamite and C4 and stuff like that strapped to their chest. I really would like to run this by all of you. Now, this comes from the mind of an amateur radio operator. I'm a ham operator, right? But I think a lot of you are going to be able to perhaps, maybe, resonate with this idea. How many times have you driven by a highway location where they're doing construction work, building a bridge, or you know whatever the people who work on our highways do? You know, a lot of times they'll tunnel through mountains, and you know when they do, they have explosives on the site. They've got a lot of dynamite or whatever it is they use to you know blow the rocks out of the way so they can get a road through. Inevitably, you will see signs on the highway that say "No Two-Way Radio Use." Am I right? Have you ever seen those? Turn off all two-way radios and communication devices, and you know why? Because they're worried that the RF, the radio frequency, that's that comes from your transmitter, will prematurely detonate the explosives.
@@ -1672,13 +1678,25 @@ Right.
 And I raised my hand and said, "How do you do?"
 
 [02:04:29] Art Bell:  
-Parkfield. Go back to Parkfield for a moment. They really stuck their neck out on that.
+Parkfield. Go back to Parkfield for a moment.
+
+[02:04:30] Jim Berkland:  
+Yes.
+
+[02:04:31] Art Bell:  
+They really stuck their neck out on that.
 
 [02:04:33] Jim Berkland:  
 Yeah.
 
 [02:04:33] Art Bell:  
-Now, what can you tell me? I would love to know what information they based that prediction on, and I'd also love to know a little of the politics that went into making the decision to publicly make that prediction.
+Now, what can you tell me? I would love to know what information they based that prediction on, and I'd lo-
+
+[02:04:42] Jim Berkland:  
+Went back through-
+
+[02:04:42] Art Bell:  
+I'd also love to know a little of the politics that went into making the decision to publicly make that prediction.
 
 [02:04:50] Jim Berkland:  
 Oh well, that was a huge political decision.

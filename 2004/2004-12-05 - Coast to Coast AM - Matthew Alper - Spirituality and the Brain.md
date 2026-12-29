@@ -768,13 +768,25 @@ So you don't think you're abnormal?
 No, I think I fall probably somewhere in the middle of the bell curve.
 
 [01:03:08] Art Bell:  
-How would you handle in the middle? I don't know about the middle. Well, how would you handle it if
+How would you han- In the middle? I don't know about the middle.
+
+[01:03:11] Matthew Alper:  
+Well-
+
+[01:03:12] Art Bell:  
+How would you handle it if-
 
 [01:03:13] Matthew Alper:  
-Most people don't dedicate such a chunk of their life to just to exploring, you know, a spiritual realm.
+Well, most people don't dedicate such a chunk of their life to just to exploring, you know, a spiritual realm.
 
 [01:03:20] Art Bell:  
-That's true. Unnatural. That's true. But in terms of the firmness of your atheistic belief, you're you know, right, pretty hardcore.
+That's true. Unnatural. That's true. But in terms of the firmness of your atheistic belief, you're- you're, you know,
+
+[01:03:27] Matthew Alper:  
+Right, and that-
+
+[01:03:27] Art Bell:  
+pretty- pretty hardcore.
 
 [01:03:29] Matthew Alper:  
 Yes.
@@ -1761,13 +1773,25 @@ Uh huh.
 The rogue, and it's 123 Seventh Avenue, Suite 164, Brooklyn, New York, 11215. Or hopefully local bookstores carry it. I know Barnes & Noble does. So all of those options stand. But to secure a signed copy, you'd have to order from my website, which those books I send out personally, and I will even personalize the signatures.
 
 [02:16:11] Art Bell:  
-Matthew, here's an interesting question. You're from Brooklyn, right?
+Matthew, here's an interesting question. You're from Brooklyn, right? You think there's a-
 
 [02:16:17] Matthew Alper:  
 Yeah, I'm from Brooklyn.
 
 [02:16:18] Art Bell:  
-You think there's a? I was talking to a friend earlier who lives in Phoenix. He's from the Bronx, and he said that when he moved from the Bronx to Phoenix, Arizona, the difference was like going to a different, to another planet, and it took him years, literally years, to adjust. And he's still not fully adjusted. He said, "One day I went out and I saw somebody with a gun strapped to their hip, and he said I was afraid to go out of my apartment for months." So I wonder if there's like a Brooklyn part of the brain.
+You think there's a- I- I was talking to a friend earlier who lives in Phoenix. He's from the Bronx.
+
+[02:16:23] Matthew Alper:  
+Mm-hmm.
+
+[02:16:23] Art Bell:  
+And he said that when he moved from the Bronx to Phoenix, Arizona,
+
+[02:16:30] Matthew Alper:  
+Mm-hmm.
+
+[02:16:31] Art Bell:  
+the difference was like going to a different, to another planet, and it took him years, literally years, to adjust. And he's still not fully adjusted. He said, "One day I went out and I saw somebody with a gun strapped to their hip, and he said I was afraid to go out of my apartment for months." So I wonder if there's like a Brooklyn part of the brain.
 
 [02:16:53] Matthew Alper:  
 Brooklyn part of the brain. I don't know about that one. I've actually traveled pretty comfortably throughout the world at this point, so it hasn't inhibited me in any way.

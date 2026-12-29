@@ -103,7 +103,7 @@ Mm-hmm. Well, I'd almost be willing to bet a subprime nickel that they're down h
 Yeah, could be. I don't know. I can't guess why they're here. It's just, it's pretty crazy to see.
 
 [00:22:46] Art Bell:  
-Well, if you suddenly see, I don't know, if you suddenly see something like the oceans rising suddenly, you know, Noah-like, then perhaps you can conclude they didn't like what they saw. East of the Rockies, you're on the air. Good morning.
+Mm-hmm. Well, if you suddenly see, I don't know, if you suddenly see something like the oceans rising suddenly, you know, Noah-like, then perhaps you can conclude they didn't like what they saw. East of the Rockies, you're on the air. Good morning.
 
 [00:23:05] Caller 2:  
 Yes, sir.
@@ -436,7 +436,13 @@ Well, one thing, and I'll let you go. I want to thank you for having a Robert Zi
 Oh yes.
 
 [00:36:08] Caller 8:  
-He was advocating building ships for various purposes instead of concentrating on the space station. And I think that's something we really need to do.
+He was advocating building ships for various purposes instead of concentrating on the space station.
+
+[00:36:21] Art Bell:  
+Mm-hmm.
+
+[00:36:23] Caller 8:  
+And I think that's something we really need to do.
 
 [00:36:27] Art Bell:  
 Well, it looks as though the space program, in total, is in trouble. I mean, real trouble. There's going to be. You may recall I interviewed Mr. Bigelow, and he's absolutely correct. There's going to be a number of years that the U.S. doesn't have any way, really, to get into space or to get men into space. And during that period of time, we're going to virtually have to hand the keys to the International Space Station to the Russians. And I hope they don't change the locks. Wildcard line, you're on the air. Hello.
@@ -763,7 +769,13 @@ So you probably need a special pair of sunglasses.
 You would have to need some kind of device so that the enemy or the people outside cannot see the fact that you are two eyeballs floating in midair without a body. So that is a technical problem that we still have to work on.
 
 [01:00:53] Art Bell:  
-All right, an atomic laser. How would that work?
+All right, an atomic laser.
+
+[01:00:55] Michio Kaku:  
+Mm-hmm.
+
+[01:00:56] Art Bell:  
+Um, how, how would that work?
 
 [01:01:00] Michio Kaku:  
 Okay, well everybody knows that laser light is made out of light, and all the photons are vibrating in unison. That's called coherence. That's why laser light is so dazzling because the light all vibrates in unison. Now matter also vibrates, but it's chaotic. It's decoherent. However, recently the Nobel Prize was given to some scientists, like at MIT, that created supercold materials predicted by Einstein called Bose-Einstein condensates. Einstein condensates are so cold that all the atoms vibrate in unison. So I have a gigantic atom that you can see that's visible. All the atoms are vibrating in unison on a very large scale. We've never seen this before. We call this a super atom. So all the atoms now are vibrating in unison. Now, if you shine laser light on this object, you can actually push the atoms out, and the atoms are all vibrating in unison, and you can create beams of this. This would be an atomic laser, a laser that pushes atoms, not just particles of light. Now, this has enormous implications for several directions. First is quantum teleportation. Maybe we can physically teleport atoms which are coherent and push them in the forward direction. Second, the CIA is very interested in this because this is the stuff of quantum computers. By 2020, the power of silicon will be exhausted. Silicon Valley could gradually become a rust belt, just like the rust belt of Pennsylvania, and we can enter the post-silicon era. And we could have a depression around 2020.
@@ -1051,13 +1063,31 @@ For example, I believe that you and I have spoken of this before, but precogniti
 No, could you refresh my memory?
 
 [01:29:18] Art Bell:  
-Sure. I lived long ago in Santa Barbara, California. I lived in a little what were called garden apartments, and I worked for a radio station in Santa Barbara. And I came home from work one day, as I would do every day. I would come home from work, sit down, and watch the evening news. Now, I had to have actually, I had no choice but to park my car, sort of directly in front of the sliding glass doors to the apartment, so I could look right out the door and I see my car.
+Sure. I lived long ago in Santa Barbara, California.
+
+[01:29:22] Michio Kaku:  
+Mm-hmm.
+
+[01:29:23] Art Bell:  
+I lived in a little what were called garden apartments, and I worked for a radio station in Santa Barbara. And I came home from work one day, as I would do every day. I would come home from work, sit down, and watch the evening news.
+
+[01:29:40] Michio Kaku:  
+Mm-hmm.
+
+[01:29:41] Art Bell:  
+Now, I had to have- actually, I had no choice but to park my car, sort of directly in front of the sliding glass doors to the apartment, so I could look right out the door and I see my car.
 
 [01:29:56] Michio Kaku:  
 Okay,
 
 [01:29:57] Art Bell:  
-So I come home, park the car, go inside, turn on the TV, watch the news. I begin to have wave after wave after wave. That's the only way I can describe it. It was so strong that it felt like ocean waves crashing over my brain, saying, "Your car is going to be hit. Your car is going to be hit." It was ridiculous. I felt it was ridiculous, so I got up, went across the room, opened the curtains, looked out at my car. It was fine. I said a four-letter word, went over and sat back down and watched the news. The moment I sat down, the moment it came crashing back, someone's going to hit your car. Someone's going to hit your car.
+So I come home, park the car, go inside, turn on the TV, watch the news. I begin to have wave after wave after wave. That's the only way I can describe it. It was so strong that it felt like ocean waves crashing over my brain, saying, "Your car is going to be hit. Your car is going to be hit." It was ridiculous. I felt it was ridiculous, so I got up, went across the room, opened the curtains, looked out at my car. It was fine. I said a four-letter word, went over and sat back down and watched the news.
+
+[01:30:29] Michio Kaku:  
+Mm-hmm.
+
+[01:30:30] Art Bell:  
+The moment I sat down, the moment it came crashing back, someone's going to hit your car. Someone's going to hit your car.
 
 [01:30:37] Michio Kaku:  
 Right.
@@ -1069,7 +1099,13 @@ So I said another four-letter word, got up, disturbed the newscast which I wante
 Oh!
 
 [01:31:07] Art Bell:  
-Ah, yeah. No joke, no lie, no exaggeration. It freaked me out so badly, I sunk to my knees, but revived myself quickly enough to yell at him, "Hey, I saw that." Okay, okay, I'm stopping. You know, it was no big deal - a bent fender and so forth, but nothing awful. But I tell you, Professor, I swear to you, what I just said is exactly true.
+Ah, yeah. No joke, no lie, no exaggeration. It freaked me out so badly, I sunk to my knees,
+
+[01:31:12] Michio Kaku:  
+Mm-hmm.
+
+[01:31:13] Art Bell:  
+but revived myself quickly enough to yell at him, "Hey, I saw that." Okay, okay, I'm stopping. You know, it was no big deal - a bent fender and so forth, but nothing awful. But I tell you, Professor, I swear to you, what I just said is exactly true.
 
 [01:31:32] Michio Kaku:  
 Wow, that's really spooky, huh?

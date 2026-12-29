@@ -710,7 +710,13 @@ It's both. Are you saying then that it is both? It is a dimensional-
 Portal.
 
 [00:45:51] Art Bell:  
-Portal, and it's an actual physical hole as well.
+Portal.
+
+[00:45:51] Dallas Thompson:  
+Exactly.
+
+[00:45:51] Art Bell:  
+And it's an actual physical hole as well?
 
 [00:45:54] Dallas Thompson:  
 Exactly that merges into a higher vibration and frequency that is a higher dimension. So time becomes now.
@@ -1118,7 +1124,13 @@ Really?
 Yes.
 
 [01:00:04] Art Bell:  
-But in order for this to happen, first Mother Earth must shake us off like a fly on a horse's tail. Right.
+But in order for this to happen, first Mother Earth must shake us off like a fly on-
+
+[01:00:10] Dallas Thompson:  
+Right, and-
+
+[01:00:10] Art Bell:  
+Fly on a horse's tail, right?
 
 [01:00:11] Dallas Thompson:  
 Exactly. And third, there's different images that I see. I see it could be a red shift or a blue shift. It could be from Planet X, which we just heard from Ed Dames is actually real and inbound. A lot of people I have attempted to tell them, you know what? What?
@@ -2288,10 +2300,10 @@ Were Nephilim real beings? Were they-
 Nephilim were giants, actually, once they breeded with humans.
 
 [01:40:41] Art Bell:  
-Oh yes, but were they cast down? No.
+Oh yes, but were they cast down? No?
 
 [01:40:47] Dallas Thompson:  
-Was that, Art?
+What was that, Art?
 
 [01:40:47] Art Bell:  
 Were they cast down? Were the Nephilim cast down, or are these were those aliens?

@@ -381,7 +381,13 @@ Oh. Oh, oh, gee. See, that was ghosty. That was kind of ghosty. That was kind of
 Play it again and see if you can make out something different.
 
 [00:33:28] Art Bell:  
-Okay. I know that after you come back from a place like this, you all sit down, and first of all, everybody should know you don't just find these. These don't happen, you know, just like that. No, these take hours upon hours upon hours upon hours to collect, and then hours and hours and hours and hours to search for on the recordings when you get home. Right.
+Okay. I know that after you come back from a place like this, you all sit down, and first of all, everybody should know you don't just find these. These don't happen, you know, just like that.
+
+[00:33:40] Brendan Cook:  
+No.
+
+[00:33:41] Art Bell:  
+These take hours upon hours upon hours to collect, and then hours and hours and hours and hours to search for on the recordings when you get home. Right.
 
 [00:33:52] Brendan Cook:  
 Right, and we should also mention, you know, the voices that we play on your show are the best of the best. I mean, not all EVP sounds anywhere near this loud. You know, this is like you mentioned, you know, a bunch of different investigations after hours and hours, and here is the best of the best. The majority of them are very whispery and in the background, and you know, we talk over them so you can't even hear what they're saying. So we don't want to give people the impression that all EVP sounds just like this.
@@ -1179,7 +1185,7 @@ No, no. Actually, it was an old man's headstone. I remember I noted that on the 
 All right, here it comes, number ten. Oh, good Lord! Oh my goodness! Are you sure that there wasn't a baby? It was 1 in the morning. It seems unlikely, but God, that sounds like a baby crying. Really does.
 
 [01:23:03] Barbara McBeath:  
-There was just the four of us in this cemetery. Barry wasn't with us at that time, but there was just four of us in there.
+I know. There was just the four of us in this cemetery. Barry wasn't with us at that time, but there was just four of us in there.
 
 [01:23:10] Art Bell:  
 Four of you.
@@ -1338,7 +1344,7 @@ No, on that one, we've had people say it's Native American.
 Native American. Oh, I'm sorry. That's right.
 
 [01:36:54] Brendan Cook:  
-We don't speak any foreign languages, so it's. I just I can't make any English out of either one of those two voices.
+Yeah, we don't speak any foreign languages, so it's- I just, I can't make any English out of either one of those, those two voices.
 
 [01:37:02] Art Bell:  
 All right, we've only got a very short time. Number thirteen, one more time, please.

@@ -389,7 +389,7 @@ And they voted unanimously to repeal it. It's in the. Can I mention a paper?
 A like as in newspaper, you mean?
 
 [00:38:53] Caller 6 (Tawasi):  
-Yes.
+Yes, yeah.
 
 [00:38:54] Art Bell:  
 Yeah. Sure.
@@ -971,7 +971,13 @@ That's right, because the more modern equipment is far more sensitive.
 But the older X-ray machines, they zap film like goodbye.
 
 [01:13:38] Marcus Allen:  
-They would zap it, and if you were a professional, you were always advised to get the film hand searched. Gotcha. I mean, we're talking maybe 10, 20 years ago.
+They would zap it, and if you were a professional, you were always advised to get the film hand searched.
+
+[01:13:45] Art Bell:  
+Gotcha.
+
+[01:13:46] Marcus Allen:  
+I mean, we're talking maybe 10, 20 years ago.
 
 [01:13:49] Art Bell:  
 Gotcha.
@@ -1178,7 +1184,7 @@ Your hair falls out. Yeah.
 Okay. That is one of the.
 
 [01:19:04] Art Bell:  
-We've all seen it with cancer victims. Underlying.
+We've all seen it with cancer victims undergoing-
 
 [01:19:07] Marcus Allen:  
 That's right. Cancer victims are familiar with this as an effect.
@@ -1310,7 +1316,13 @@ Quite correct. Actually, toward the south, which would mean that a lot of us in 
 That's the main point that you would actually identify increased solar flare levels.
 
 [01:23:27] Art Bell:  
-Marcus, you're quite right about that. However, we can go back because we've been documenting solar flares, perhaps not as well as now with spacecraft out there 1 million miles parked and testing the solar winds or putting their electronic finger up to the solar winds. Not that well, but we've been watching solar flares. And during the Apollo launches, we would know if we look back in the records, like a weather forecast, what the solar conditions were during those missions. Right.
+Marcus, you're quite right about that. However, we can go back because we've been documenting solar flares, perhaps not as well as now with spacecraft out there 1 million miles parked and testing the solar winds or putting their electronic finger up to the solar winds. Not that well, but we've been watching solar flares. And during the Apollo launches, we would know if we look back in the records, like a weather forecast, what the solar conditions were
+
+[01:23:55] Marcus Allen:  
+Mm-hmm.
+
+[01:23:55] Art Bell:  
+During those missions, right?
 
 [01:23:57] Marcus Allen:  
 Correct.
@@ -1324,8 +1336,8 @@ Specifically on Apollo 16, there was a major flare.
 [01:24:03] Art Bell:  
 Amazing.
 
-[01:24:05] Marcus Allen:  
-During it's called an M-class flare.
+[01:24:04] Marcus Allen:  
+During this- during- it's called an M-class flare.
 
 [01:24:07] Art Bell:  
 Yes.
@@ -1501,10 +1513,22 @@ Well, I watched a lot of live TV in my early days, Marcus, and I can tell you ri
 A lot of things did go wrong. One of the things that would want to have been avoided at all costs is any astronaut throwing up in his helmet.
 
 [01:35:59] Art Bell:  
-That would not be good. Dying wouldn't be good. Twitching wouldn't be good. Anything, any adverse
+That would not be good. Dying wouldn't be good. Twitching wouldn't be good. Anything, anything seems -
+
+[01:36:06] Marcus Allen:  
+Any adverse reaction
+
+[01:36:07] Art Bell:  
+That's right.
 
 [01:36:07] Marcus Allen:  
-Reaction would have been, let's say, a non-starter. Yeah. But obviously, until anybody has carried out the experiments, nobody actually knows. Now, at some point, I'm sure you're going to say to me, "Well, if this is true and it didn't happen, why didn't the Russians blow the whistle? Why didn't the Russians gain their political advantage on America not doing it as they were telling the world they were doing it?" This is an obvious question to ask. Absolutely.
+would have been, let's say, a non-starter.
+
+[01:36:10] Art Bell:  
+Yeah.
+
+[01:36:11] Marcus Allen:  
+But obviously, until anybody has carried out the experiments, nobody actually knows. Now, at some point, I'm sure you're going to say to me, "Well, if this is true and it didn't happen, why didn't the Russians blow the whistle? Why didn't the Russians gain their political advantage on America not doing it as they were telling the world they were doing it?" This is an obvious question to ask. Absolutely.
 
 [01:36:37] Art Bell:  
 All right. So...
@@ -1525,7 +1549,13 @@ That explains that they would scream bloody murder.
 Exactly. Of course they would, because one of the points that has been made quite clearly is that the Russians were, if not as advanced, certainly very close in understanding the dangers of space travel, and they had made a perfectly straightforward announcement. Because when the Russians were tracking their spacecraft, they were using one of the big radio telescopes in Britain, Jodrell Bank, which is near Manchester in the middle of the country, and Bernard Lovell was the director of the Jodrell Bank telescope, and he liaised and worked with the Russians quite extensively in the mid to late 1960s. One of the points that he has made, that Mr. Bernard Lovell has made, is that the Russians told him that they were not going to be sending any of their cosmonauts beyond the Van Allen radiation belts until they could ensure the safe return of their astronauts, of their cosmonauts.
 
 [01:38:33] Art Bell:  
-Well, since when? Yeah, but since when did the Russians care so much about anybody's life, that of animals or that of their cosmonauts or anything else? I mean, I've heard all kinds of stories. Cosmonauts died. That, in fact, even before low Earth orbit was achieved, cosmonauts died. Nobody was ever told about it. Isn't that true?
+Well, since when did-
+
+[01:38:34] Marcus Allen:  
+Due to the-
+
+[01:38:34] Art Bell:  
+Yeah, but since when did the Russians care so much about anybody's life, that of animals or that of their cosmonauts or anything else? I mean, I've heard all kinds of stories. Cosmonauts died. That, in fact, even before low Earth orbit was achieved, cosmonauts died. Nobody was ever told about it. Isn't that true?
 
 [01:38:52] Marcus Allen:  
 Exactly. Yes.
@@ -2083,7 +2113,19 @@ So from that point on, we relied on NASA telling us what was going on.
 So are you suggesting that NASA may have left out the part about the man in the capsule escaping and parachuting, no doubt, into the ocean somewhere and being retrieved? The rocket, continuing on, or what?
 
 [02:07:12] Marcus Allen:  
-No, I'm saying that the rocket would have been launched. Yes. We saw it live on television. Yes. It disappeared from sight.
+No, I'm saying that the rocket would have been launched.
+
+[02:07:14] Art Bell:  
+Yes.
+
+[02:07:14] Marcus Allen:  
+And we saw it live on television.
+
+[02:07:16] Art Bell:  
+Yes.
+
+[02:07:17] Marcus Allen:  
+It disappeared from sight.
 
 [02:07:19] Art Bell:  
 Yes.
@@ -2164,7 +2206,13 @@ And that is a question which has exercised a few people.
 Well, maybe you use some sort of something metallic that sticks out on the non-sun side of the spacecraft, and irradiates the heat into space.
 
 [02:15:06] Marcus Allen:  
-Well, that would be the obvious solution, but because space is a vacuum, the heat has nowhere to go. Yes. When you do it on Earth, you're radiating the heat out into the atmosphere.
+Well, that would be the obvious solution, but because space is a vacuum, the heat has nowhere to go.
+
+[02:15:14] Art Bell:  
+Yes.
+
+[02:15:14] Marcus Allen:  
+When you do it on Earth, you're radiating the heat out into the atmosphere.
 
 [02:15:18] Art Bell:  
 Well, okay. So where does the heat go?

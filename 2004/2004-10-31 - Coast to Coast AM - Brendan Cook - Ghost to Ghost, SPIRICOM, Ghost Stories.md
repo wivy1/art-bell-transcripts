@@ -1709,7 +1709,13 @@ Oh yeah, absolutely.
 But again, I'm not so sure how comfortable it makes me feel with the nature of what we've been learning about death-it's
 
 [02:23:16] Caller 22 (Fran):  
-That-that's true. That's very true. I sure is. I listen to your program all the time, and I have a lot of questions going through my mind that I never had before. Because, like you said, well, we were Catholics, so we believed you die, you go to heaven. But so many things have happened to me that you know I know that there's an afterlife, but I think that Tony was determined to let me know.
+That-that's true. That's very true. I, I-
+
+[02:23:18] Art Bell:  
+Sure is.
+
+[02:23:19] Caller 22 (Fran):  
+I listen to your program all the time, and I have a lot of questions going through my mind that I never had before. Because, like you said, well, we were Catholics, so we believed you die, you go to heaven. But so many things have happened to me that you know I know that there's an afterlife, but I think that Tony was determined to let me know.
 
 [02:23:40] Art Bell:  
 Tony did. Thank you very much for the call. Well, yes, so much disturbing about-it's so contrary to what most of us believe about the nature of death, right? We've got the-I don't know-maybe you could throw in purgatory some and then heaven, and then you got hell, and you've got all that stuff. But none of what we've been hearing, none from the electronic voice phenomena to the stories to any of the rest of it, would suggest that's what it is. Not to me, anyway. West of the Rockies, you're on the air. Hi.
@@ -1886,7 +1892,7 @@ Or through something to
 Out of the door. Door was open. She went out of the door.
 
 [02:30:26] Art Bell:  
-Got it.
+Got it. Got it.
 
 [02:30:27] Caller 23:  
 What makes the story even more bizarre is the fact when he was telling me the story, I was kind of like, "Well, okay, whatever." He says, "I was telling my dad about this story," and he says, "What house was that?" And he explained to him where that house was at. He goes, "Well, his dad used to be a cop. Was my rookie year as a cop. I got a call in that house, and a lady was shot in that house and killed through the window, that front door, that front window there in the house.
@@ -2081,10 +2087,10 @@ Okay. One time I was visiting. I was with friends with Beijing in Beijing, China
 Yes.
 
 [02:42:43] Caller 27 (Richard):  
-And I was in my hotel room, the Hua Bay Hotel to be exact, and while I was in there, I was taking a shower. The AC was on inside the place, very low, but you could see some steam in the shower. But what happened was there was a knock on my door inside the shower, well, on the outside the bathroom. The door pushed open, and a and it got super cold in the bathroom. And I'm sitting, standing in the hot water of the shower, and a gigantic plume comes into the bathroom, blows open the shower curtain. I knew right there what it was. I knew definitely was an entity, and it felt like it maybe even might have been a warrior, an old Chinese warrior from way back, and that that and then I put a whole bunch of those red Chinese dream catchers around my room. It went away after
+And I was in my hotel room, the Hua Bay Hotel to be exact, and while I was in there, I was taking a shower. The AC was on inside the place, very low, but you could see some steam in the shower. But what happened was there was a knock on my door inside the shower, well, on the outside the bathroom. The door pushed open, and a and it got super cold in the bathroom. And I'm sitting, standing in the hot water of the shower, and a gigantic plume comes into the bathroom, blows open the shower curtain. I knew right there what it was. I knew definitely was an entity, and it felt like it maybe even might have been a warrior, an old Chinese warrior from way back, and that that and then I put a whole bunch of those red Chinese dream catchers around my room. It went away after that.
 
-[02:43:38] Art Bell:  
-That. Yeah, I think I would have too. I utilize dream catchers as well.
+[02:43:39] Art Bell:  
+Yeah, I think I would have too. I utilize dream catchers as well.
 
 [02:43:44] Caller 27 (Richard):  
 Yes, I got one more quick experience to try to tell you about. I've had a lot of them at Honolulu Airport. I worked in Hawaii for a while. Even had friends who worked who I worked with and held down out there while working. And there's an instance where I worked. I was working at an apartment complex doing security in Hawaii, and I broke the sink, the handle to the sink, when I was on duty on this first night on my post out there, and the handle broke up into a whole bunch of pieces in my hand, and I was walking around that same building later that night, and I could feel something weird already over there just to begin with. I'm walking down. I'm looking down on the floor, one of the hallways. I'm walking through, and right there, smack dab in the middle of the floor, is a handle, just like the one I was that fits on that sink that I broke. So I didn't have to make an instant report or write it up or anything. I just put the handle on the sink and said, "Thank you, gave me this."

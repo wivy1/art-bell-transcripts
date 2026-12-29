@@ -488,13 +488,13 @@ That's of course yes. All right. Any other favorites? You have a chapter here ca
 What that was is an early UFO buff who edited a magazine about UFOs and ran a UFO organization. Right. He claimed that he was contacted by three men in black, who told him the ultimate secret about UFOs, what they were really about, and then took him. Well, initially he said that they were government, and they told him to shut up about it. As time went on, and as the dollar signs kind of arose in his back brain, the story got more convoluted, and he went to the planet Kazik, where everybody was naked, and it was quite a joyride he had in the UFO. But originally it was just him being involved in UFOs, and then three men in black contacting.
 
 [00:53:15] Art Bell:  
-An entire clothing-optional planet.
+You mean an entire clothes-optional planet?
 
 [00:53:17] Jim Keith:  
-Yeah.
+Yeah. Mm-hmm.
 
 [00:53:18] Art Bell:  
-Mm. Wow.
+Wow.
 
 [00:53:19] Jim Keith:  
 Yeah. And apparently this story had a good deal of currency among UFO buffs back then. But you know the Men in Black were really quite apparent right at the beginning of UFO research around '47 through the early '50s. In fact, the one of the earliest encounters that took place 13 days before the famous Kenneth Arnold encounter, where he saw the UFOs over I think it was Mount Rainier, was the Maury Island affair, and that was the sighting of three donut shaped UFOs that allegedly dropped metal and slag upon a boat near Tacoma, and after this took place, a man in black the following day contacted the leading witness, man named Harold Dahl, and told him to keep his mouth shut about it. So, so it goes right back to the beginning of UFO research.

@@ -57,7 +57,13 @@ Oh, I've never imagined that we were. There are cycles and cycles within cycles,
 Right. Well, of course, you know there's a real open question about that because take a company like DuPont, which went on a program of massively reducing its atmospheric emissions just as a company,
 
 [00:08:46] Whitley Strieber:  
-And of course DuPont being a chemical company, it has heavy-duty emissions. And what they found was that a program that they had budgeted millions of dollars for became so cost effective so quickly that it's become a profit center because in reducing their emissions they increase their efficiency so much they also reduce their costs.
+And of course DuPont being a chemical company, it has heavy-duty emissions. And what they found was that a program that they had budgeted millions of dollars for became so cost effective so quickly that it's become a profit center.
+
+[00:09:05] Art Bell:  
+Mm-hmm.
+
+[00:09:06] Whitley Strieber:  
+Because in reducing their emissions they increase their efficiency so much they also reduce their costs.
 
 [00:09:13] Art Bell:  
 Well, emissions as a general rule, Whitley, when you're talking about energy emissions or significant emissions, absolutely equate to efficiency.
@@ -186,7 +192,13 @@ Oh yes.
 And some scientists at the University of Norway said that the Gulf Stream had slowed down, which is what had caused this winter situation. Now, this was the destruction of hundreds of millions of trees. It nearly blew over the steeple at Notre Dame Cathedral in Paris. 130-mile-an-hour winds roaring across Europe.
 
 [00:18:20] Art Bell:  
-I recall. I remember the reports. Yes, stunning.
+I recall. I remember the reports. Yes.
+
+[00:18:22] Whitley Strieber:  
+Stunning.
+
+[00:18:22] Art Bell:  
+Uh-huh.
 
 [00:18:23] Whitley Strieber:  
 And that was associated with just a slowing of the Gulf Stream.
@@ -1557,7 +1569,7 @@ I understand, and a lot of those you do put on your website, though, don't you?
 Yes, we do.
 
 [01:51:06] Art Bell:  
-What criterion does something have to meet to either go on your website or come up to the level of broadcast?
+Uh-huh. What criterion does something have to meet to either go on your website or come up to the level of broadcast?
 
 [01:51:15] Brendan Cook:  
 Well, for one, it's got to be audible. You know, we prefer interaction, just because that tends to be almost more proof. If there's some kind of interaction, it rules out cell phones or radio transmissions.
@@ -1719,7 +1731,13 @@ You just talk to the air.
 It takes a little getting used to.
 
 [01:59:42] Barbara McBeath:  
-And you know, and you don't have to go out at night if there's city ordinances, or if a person is afraid, they should never go by themselves. They should take at least somebody with them, and just take a stroll through the cemetery. They're very peaceful during the day, and because many of these voices that we have played on the shows have been recorded during the day,
+And you know, and you don't have to go out at night if there's city ordinances, or if a person is afraid, they should never go by themselves.
+
+[01:59:54] Art Bell:  
+Mm-hmm.
+
+[01:59:55] Barbara McBeath:  
+They should take at least somebody with them, and just take a stroll through the cemetery. They're very peaceful during the day, and because many of these voices that we have played on the shows have been recorded during the day,
 
 [02:00:12] Art Bell:  
 Okay,
@@ -1998,7 +2016,19 @@ Whatever it is, it's not good. Oh, not good at all. Yeah, that's a moan, all rig
 I just think it sounds like a stereotype of what people would imagine a ghost to sound like, you know, an old haunted home.
 
 [02:17:38] Art Bell:  
-But has it ever occurred to you that that old stereotype that most myths are, you know, they have some vestige of truth in them, and most stereotypes have some vestige of reason for being that stereotype? In other words, that did occur to you?
+But has it ever occurred to you that that old stereotype that most myths are, you know, they have some vestige of truth in them,
+
+[02:17:48] Barbara McBeath:  
+Yes.
+
+[02:17:48] Art Bell:  
+And most stereotypes have some vestige of reason for being that stereotype?
+
+[02:17:54] Barbara McBeath:  
+Yes.
+
+[02:17:54] Art Bell:  
+In other words, that did occur to you?
 
 [02:17:57] Barbara McBeath:  
 Yes.
@@ -2313,7 +2343,13 @@ And I was just wondering, why do they think that they are being communicated wit
 Okay.
 
 [02:31:55] Barbara McBeath:  
-Well, when we go out on an investigation and we go to these locations that have reported ghost activity, we invite these who is ever there to join in our conversation and talk with us. And most of the time, we will get at least a voice within that first hour. Sometimes we won't get anything at a place that we've gotten voices before. We won't get anything on a certain night, but we always talk to them like they are a living person. We're respectful. Most of the time, they'll join in our conversation and talk with us amongst ourselves when we're talking and respond to things that we're talking about amongst each other. Can you hear these at the time when we record them? Most of the time, we can't. We don't hear them usually until we go back home and listen to our tape.
+Well, when we go out on an investigation and we go to these locations that have reported ghost activity, we invite these who is ever there to join in our conversation and talk with us. And most of the time, we will get at least a voice within that first hour. Sometimes we won't get anything at a place that we've gotten voices before. We won't get anything on a certain night, but we always talk to them like they are a living person. We're respectful. Most of the time, they'll join in our conversation and talk with us amongst ourselves when we're talking and respond to things that we're talking about amongst each other.
+
+[02:32:52] Caller 4 (Matt):  
+Can you hear these? Can you hear these voices?
+
+[02:32:53] Barbara McBeath:  
+At the time when we record them? Most of the time, we can't. We don't hear them usually until we go back home and listen to our tape.
 
 [02:33:04] Art Bell:  
 But on rare occasion, a couple of times tonight, you did hear something.

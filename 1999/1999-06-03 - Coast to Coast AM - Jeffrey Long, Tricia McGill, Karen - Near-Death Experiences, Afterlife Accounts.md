@@ -959,7 +959,13 @@ All right.
 And then-
 
 [00:47:55] Art Bell:  
-Were you- sorry for the interruptions. Were you aware consciously that you were dead or might be dead? Were any of those thoughts in your mind?
+Were you- sorry for the interruptions.
+
+[00:47:56] Karen:  
+That's okay.
+
+[00:47:57] Art Bell:  
+Were you aware consciously that you were dead or might be dead? Were any of those thoughts in your mind?
 
 [00:48:06] Karen:  
 No, actually, at first I didn't know what had happened. I didn't know where I was. And my three guides ended up telling me, you know, I had asked them, you know, where I was, and because I had been taken from my body so quickly,

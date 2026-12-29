@@ -287,7 +287,19 @@ Oh, absolutely, it is. Those kinds of powers are real. Now, we're not talking ab
 Oh, I know
 
 [00:23:33] Bob Larson:  
-The sort of you know go in the woods and dance naked and pretend. We're talking about the real thing of real malevolency, where people genuinely have evil aims. And then, of course, you can willfully allow yourself by creating circumstances of grave moral evil, and by just playing with the occult, by venturing into territory where you're unprotected, don't know what you're doing, and don't have God's presence with you.
+The sort of you know go in the woods and dance naked and-
+
+[00:23:35] Art Bell:  
+I know.
+
+[00:23:36] Bob Larson:  
+And pretend. We're talking about the real thing.
+
+[00:23:37] Art Bell:  
+The real thing.
+
+[00:23:38] Bob Larson:  
+Of real malevolency, where people genuinely have evil aims. And then, of course, you can willfully allow yourself by creating circumstances of grave moral evil, and by just playing with the occult, by venturing into territory where you're unprotected, don't know what you're doing, and don't have God's presence with you.
 
 [00:24:04] Art Bell:  
 Ouija boards,

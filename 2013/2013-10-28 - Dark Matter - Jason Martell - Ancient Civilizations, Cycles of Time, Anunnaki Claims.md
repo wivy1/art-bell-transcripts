@@ -417,7 +417,7 @@ Well, it's interesting you would mention that because there are those who sugges
 That's a good point. They're almost like large cement blocks that came out of a mill or something. And now Egypt is a really great example because you're familiar with this topic too. Now the alignments that we see at Giza are part of this marker system. There's a crypt in Dendera, Egypt, where on one of the walls it looks like some of the Egyptians are holding up large light bulbs. I recently recreated a version of this bulb and actually made it function for the History Channel. But in that same area of Dendera, there is also a very large relief of an astronomical zodiac, and what a lot of people don't understand is that again these monuments are built as some type of large marker. Giza is an excellent example. Through the work of Robert Bauval, we learned about a decade ago that the three pyramids of Giza are a terrestrial map of Orion. Right.
 
 [01:04:09] Art Bell:  
-That's right.
+That's right. Mm-hmm.
 
 [01:04:10] Jason Martell:  
 We can use star charting and constellation software, Redshift, and various other programs so that you can say, "Where are the stars going to be above me tonight, or where were the stars above me at 10,500 BC?"

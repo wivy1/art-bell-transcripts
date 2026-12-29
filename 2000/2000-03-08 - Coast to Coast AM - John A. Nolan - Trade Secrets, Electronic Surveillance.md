@@ -1042,7 +1042,13 @@ There's a lot of guys who have a lot of secrets out there. Sure. There's a lot o
 Yep.
 
 [01:07:02] Art Bell:  
-There's boy, we could just go on and on in every category you can. Business. Sure. G. Wiz, there's secrets you wouldn't want a competitor to know about. If you were an inventor, you might have a really big secret until the patent was approved.
+There's boy, we could just go on and on in every category you can. Business.
+
+[01:07:09] John A. Nolan:  
+Sure.
+
+[01:07:09] Art Bell:  
+Gee whiz, there's secrets you wouldn't want a competitor to know about. If you were an inventor, you might have a really big secret until the patent was approved.
 
 [01:07:18] John A. Nolan:  
 You're absolutely right.
@@ -1684,7 +1690,13 @@ Yes, I was entering. I was entering Canada at Fort Erie.
 Yes.
 
 [01:37:35] Caller 7:  
-And they took my word processor and my disks and kept them and denied me entry to the country. Wow! And they kept them for two months.
+And they took my word processor and my disks and kept them and denied me entry to the country. And-
+
+[01:37:42] Art Bell:  
+Wow!
+
+[01:37:43] Caller 7:  
+They kept them for two months.
 
 [01:37:44] Art Bell:  
 That's really, really, really interesting because we were talking about the difference between Britain and the U.S. And John, let's address Canada for a second. Is how does Canada stack up in the scale between, say, Britain and the U.S.? Is Canada closer to Britain in terms of what it can do and will do for national security?
@@ -1837,7 +1849,13 @@ Yep. Yep.
 That's an excellent question, and you see that in all of those totalitarian countries.
 
 [01:43:04] Art Bell:  
-Well, can you give an excellent answer to it? Me. I'm sorry, I might have missed your excellent answer. What was that?
+Well, can you give an excellent answer to it? Me. I'm sorry, I-
+
+[01:43:11] John A. Nolan:  
+Not very.
+
+[01:43:11] Art Bell:  
+Might have missed your excellent answer. What was that?
 
 [01:43:12] John A. Nolan:  
 Not very.
@@ -2873,10 +2891,16 @@ Yeah, exactly, and so that's the major disincentive is is the getting caught par
 You and I talked about something on the air, off the air, briefly before we went on, and because I was talking about the weather. I mean, they're having you know like tornadoes and Wisconsin. We are having weather that is outrageously wrong. 80s along the east coast in winter. I mean, just a full-blown tornado season all winter long in the American South. It's been blanking believable, and you had a comment or two about that. You want to?
 
 [02:21:02] John A. Nolan:  
-Yeah, I and frankly, I only know on the periphery. I don't even know that I know. I know. I know that I've been told by people who claim to have knowledge of some advanced climatological research and applications of some of the research done by various countries in order to wreak havoc with another country's crops, for example, in a particular
+Yeah, I and frankly, I only know on the periphery. I don't even know that I know. I know. I know that I've been told by people who claim to have knowledge
+
+[02:21:13] Art Bell:  
+Yes.
+
+[02:21:13] John A. Nolan:  
+Of some advanced climatological research and applications of some of the research done by various countries in order to wreak havoc with another country's crops, for example, in a particular year.
 
 [02:21:33] Art Bell:  
-Year. Weather wars. Do you remember? I know you do because we talked about the Russians actually publicly offered to put out the terrible fires in Southeast Asia that were raging.
+Weather wars. Do you remember? I know you do because we talked about the Russians actually publicly offered to put out the terrible fires in Southeast Asia that were raging.
 
 [02:21:46] John A. Nolan:  
 Yes,

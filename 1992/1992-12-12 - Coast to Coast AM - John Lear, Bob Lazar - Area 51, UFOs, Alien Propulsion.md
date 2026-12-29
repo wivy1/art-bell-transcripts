@@ -724,7 +724,13 @@ I've noticed that every time two people don't agree, the standard thing seems to
 That is the standard, standard modus operandi.
 
 [01:11:02] Art Bell:  
-In other words, if you don't agree with me, you've got to be CIA. Absolutely. This has to be disinformation. And boy, these charges and countercharges just fly in the magazines, don't they?
+In other words, if you don't agree with me, you've got to be CIA.
+
+[01:11:05] John Lear:  
+Absolutely.
+
+[01:11:05] Art Bell:  
+This has to be disinformation. And boy, these charges and countercharges just fly in the magazines, don't they?
 
 [01:11:12] John Lear:  
 That's the way it works.
@@ -1262,7 +1268,13 @@ And the bottom line is, yes, you could very easily build a time machine-not very
 Well, Billy Meier, I understand, went back to the 15th century in France in his stories and gave the Frenchman some information on a battery-operated light, which he later looked up in a encyclopedia when he got back to our time. Wow! You heard about that, probably?
 
 [01:52:53] John Lear:  
-No, I didn't hear about that. Oh well, apparently when Bob was at the test site, he found they told him that there was a solution to the paradox. If you went back in time and killed your father, would you still be alive? The answer is yes, you would. Yes, you would still be alive, but you could go back and kill him. And the reason he would still be alive is is you can't affect future events. Time is compartmentalized.
+No, I didn't hear about that.
+
+[01:52:54] Caller 12:  
+Oh, well.
+
+[01:52:55] John Lear:  
+But apparently when Bob was at the test site, he found they told him that there was a solution to the paradox. If you went back in time and killed your father, would you still be alive? The answer is yes, you would. Yes, you would still be alive, but you could go back and kill him. And the reason he would still be alive is is you can't affect future events. Time is compartmentalized.
 
 [01:53:18] Art Bell:  
 All right, we've got to hold it there, caller. John, we've got to hold it there. We'll be right back. Boy, do I want to ask you about this. Stay right where you are. You're listening to the CBC and BRN radio networks.
@@ -1285,7 +1297,7 @@ Yeah?
 It could. Yes. It has been done. I mean, we don't. I don't know whether we possess the technology to do it, but certainly someone has it.
 
 [01:58:11] Art Bell:  
-Would you endeavor do it?
+Would you endeavor to do it?
 
 [01:58:15] John Lear:  
 It's interesting how it works. You could do go forward, but then you'd have to come back. So I don't know whether, unless I could come back, whether I'd want to go forward in time.
@@ -3264,7 +3276,13 @@ So there you go, sir. John, we'll be right back with yet a bit more. Stay right 
 
 Good morning, everybody. Once again from Las Vegas, the high desert. Hasn't this been special? We've had John Lear with us. He's here for a couple more moments. Bob Lazar was here for a couple of hours, and it has been an enchanting night, to say the least. I'm Art Bell. It's been a pleasure to be with you this week in the fleeting moments of the show. I want to do as I always do, say thank you for a wonderful week of talk radio. It really has been a pleasure, folks.
 
-And now back to John Lear. John, are you there? Ah. All right. We don't have a whole lot of time left, and so to be sure that I get it in, John, that tape that explains everything. Why not take one more crack at giving out the address?
+And now back to John Lear. John, are you there?
+
+[04:03:27] John Lear:  
+Ah.
+
+[04:03:28] Art Bell:  
+All right. We don't have a whole lot of time left, and so to be sure that I get it in, John, that tape that explains everything. Why not take one more crack at giving out the address?
 
 [04:03:39] John Lear:  
 It's TriDot Corporation. That's T-R-I-D-O-T Corporation, 1324. That's 1324 South Eastern, and that's in Las Vegas, Nevada, 89104, and it's $29.95 plus $3 shipping and handling.

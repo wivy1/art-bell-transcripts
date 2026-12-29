@@ -1315,10 +1315,10 @@ Hi, Blair. Long time no hear.
 Yes, sir. Hey, my prediction has to do with Mother Earth farting. You know, let me explain this. By this action in the sea, the seabeds fissuring and releasing gas, she'll rebuild the ozone around 2010 or so. What do you think?
 
 [01:31:56] Art Bell:  
-I don't think that a sudden release of methane, if that's what you're talking about, and that's certainly be
+I don't think that a sudden release of methane, if that's what you're talking about, and that's certainly po-
 
 [01:32:01] Caller 30 (Blair):  
-Other than the methane gas. And basically, I think it has to do with the José Argüelles lensing effect that he wrote about, in The Mayan Factor when our solar system and sun lines up with the center of the galaxy. You know the refracting light that goes through a magnifying glass upon magnifying glass from the center of our galaxy. Mother Earth, and I think it might replenish our ozone. Matter of fact, I'm booking a flight yesterday to Cancun, Mexico, to see Graham Hancock and José Argüelles at a conference.
+It could be other than the methane gas. And basically, I think it has to do with the José Argüelles lensing effect that he wrote about, in The Mayan Factor when our solar system and sun lines up with the center of the galaxy. You know the refracting light that goes through a magnifying glass upon magnifying glass from the center of our galaxy. Mother Earth, and I think it might replenish our ozone. Matter of fact, I'm booking a flight yesterday to Cancun, Mexico, to see Graham Hancock and José Argüelles at a conference.
 
 [01:32:33] Art Bell:  
 No kidding. Listen, say hello to Graham for me. I need to do another program with Graham. He's a brilliant guy.

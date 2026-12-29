@@ -2396,7 +2396,13 @@ Could be. Could very well be.
 Live free or die, sir.
 
 [02:17:12] Caller 24 (Andy):  
-Yes, but I'll tell you, this India thing too is, you know, we've had nukes for a long time, and so is the Soviet Union. Yeah. And if somebody else wants to experiment with them, I mean, you know, we're a free country. Why can't we be a free world?
+Yes, but I'll tell you, this India thing too is, you know, we've had nukes for a long time, and so is the Soviet Union.
+
+[02:17:21] Art Bell:  
+Yeah.
+
+[02:17:21] Caller 24 (Andy):  
+And if somebody else wants to experiment with them, I mean, you know, we're a free country. Why can't we be a free world?
 
 [02:17:31] Art Bell:  
 Well, I guess we can be, but when it comes to things nuclear, if they experiment with it, which they have already (past tense), and then Pakistan blows one off, and then China blows one off, and then North Korea blows one off, just sort of humor me here and tell me where you think that's going to lead.

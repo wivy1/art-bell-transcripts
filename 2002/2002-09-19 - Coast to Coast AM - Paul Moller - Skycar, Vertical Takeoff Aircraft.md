@@ -1829,7 +1829,13 @@ And you had the first question. I'm sorry, what the first question was?
 The first question was, are you catching a whole lot of static from the oil industry regarding how efficient these vehicles are being?
 
 [02:43:24] Paul Moller:  
-Well, I think that you know anything that increases our freedom is going to be utilized even more than perhaps in the past we've utilized it. So, while it may be fuel efficient, I think that the oil industry probably is going. Maybe they'll be threatened by the fact that we can run on alcohol, for example. But from the point of view of fuel consumption, generally, you know, every year we use more fuel because people want more freedom. They want to go further. They want to go faster, and this is going to allow them to do that
+Well, I think that you know anything that increases our freedom is going to be utilized even more than perhaps in the past we've utilized it. So, while it may be fuel efficient, I think that the oil industry probably is going. Maybe they'll be threatened by the fact that we can run on alcohol, for example. But from the point of view of fuel consumption, generally, you know, every year we use more fuel because people want more freedom. They want to go further. They want to go faster,
+
+[02:43:51] Art Bell:  
+That's right.
+
+[02:43:51] Paul Moller:  
+And this is going to allow them to do that
 
 [02:43:53] Art Bell:  
 On a personal basis.
@@ -1837,8 +1843,8 @@ On a personal basis.
 [02:43:55] Paul Moller:  
 That's the important thing.
 
-[02:43:57] Art Bell:  
-West of the Rockies, you're on the air with Dr. Paul Moller. Hello.
+[02:43:56] Art Bell:  
+Wow. West of the Rockies, you're on the air with Dr. Paul Moller. Hello.
 
 [02:44:00] Caller 16:  
 Hi, Art. Hi, Doctor. I've had a couple of questions. The first question I had is when you're actually getting into the higher elevations, when you're getting to 30,000 feet, you're looking at extreme, you know, temperature differences, and I was wondering what you're working on as far as the system was like for breaking away ice reduction, whether doing fluid movement or using ice breakers, and I was also wanted to know if you're familiar with Eclipse Aviation and the things that they're changing with actually having the big highway routes and the things like that that are changing with the FAA.
@@ -1880,7 +1886,7 @@ How much study has your company done on the social impact, the social, political
 What it does, and what this type of vehicle would do, making assumptions that there'll be many other competing vehicles that have similar characteristics, is that it makes use of this enormous natural resource that is really unused today. We have this incredible major ground transportation problem, and we have this wonderful medium in which to solve it, but we haven't made that connection. I always say that if we could get to the moon, and let me tell you, from an engineering point of view, getting to the moon is a hell of a lot more difficult than what I've done, and we did it, and we did it successfully. It was just a matter of national priorities. If we decide we want to put this kind of vehicle in the hands of every American, we can do it. It's just ah, it just maybe has to get a lot worse on the highway before congressmen can't get to the airport, and then they'll start thinking about alternatives.
 
 [02:48:09] Art Bell:  
-I don't know how much worse it has to get. Listen, here's something. In the first years, doctor, isn't it likely that the rich will soar over the poor? I mean, that's a pretty brutal way to put it. But I mean, that's kind of
+I don't know how much worse it has to get. Listen, here's something. In the first years, doctor, isn't it likely that the rich will soar over the poor? I mean, that's a pretty brutal way to put it. But I mean, that's kind of the way-
 
 [02:48:28] Paul Moller:  
 I think that may be true if you envision a vehicle as something that you necessarily purchase. But you know, one of the reasons we don't like to use taxis, or at least a lot of people I know don't like to use it, because they don't like to have somebody else in their car that they don't know.

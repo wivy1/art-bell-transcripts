@@ -368,13 +368,25 @@ They're going to cover up with real images of Cydonia.
 Oh yes.
 
 [00:27:57] Richard C. Hoagland:  
-On March 10, the conspiracy will be exposed. Yeah. Oh yes. You know, you think Goldin had been in there writing their copy, right?
+On March 10, the conspiracy will be exposed.
+
+[00:27:59] Art Bell:  
+Yeah. Oh yes.
+
+[00:28:00] Richard C. Hoagland:  
+You know, you think Goldin had been in there writing their copy, right?
 
 [00:28:02] Art Bell:  
 Well, you did. Look, everybody needs to know. You wrote the book on this, and because the film decided not to credit, I'm sure glad Time Magazine did. I mean, this has been virtually your adult life's work.
 
 [00:28:16] Richard C. Hoagland:  
-Oh, for the last 20 years, it has. Yes. Because it's important. Look, if we really are not alone, if we really have lineal ancestral roots to go to a place like Mars, if somehow Mars is intruded in our biosphere and has tinkered and tweaked and made us who and what we are in the environment, what it is today. We need to know. And NASA did a report, as we all know, the Brookings report, 30 years ago, where it basically said, you know, if we find it, we're going to hide it because you can't take it. Brian De Palma, I think, sucker punched NASA.
+Oh, for the last 20 years, it has.
+
+[00:28:18] Art Bell:  
+Yes.
+
+[00:28:18] Richard C. Hoagland:  
+Because it's important. Look, Art, if we really are not alone, if we really have lineal ancestral roots to go to a place like Mars, if somehow Mars is intruded in our biosphere and has tinkered and tweaked and made us who and what we are in the environment, what it is today. We need to know. And NASA did a report, as we all know, the Brookings report, 30 years ago, where it basically said, you know, if we find it, we're going to hide it because you can't take it. Brian De Palma, I think, sucker punched NASA.
 
 [00:28:48] Art Bell:  
 All right, well, that's a good. We're running a little late here. Let's bring David Giammarco on and find out whether Brian De Palma sucker punched somebody or got sucker punched himself or what in the world's going on. David, welcome to the program.
@@ -692,7 +704,13 @@ And that little scene with a kid up front gives it away because Daddy couldn't e
 Yes.
 
 [00:47:27] Richard C. Hoagland:  
-And they met for the first time since FDR. Yes. And Stalin and Churchill had met on ships.
+And they met for the first time since FDR-
+
+[00:47:30] Art Bell:  
+Yes.
+
+[00:47:30] Richard C. Hoagland:  
+And Stalin and Churchill had met on ships.
 
 [00:47:33] Art Bell:  
 Yes.
@@ -782,7 +800,13 @@ It was basically further to what the original piece was that I'd written, delved
 Are you getting any feedback from all of this from people?
 
 [00:51:43] David Giammarco:  
-Well, when that piece ran, I was already here in L.A., so I haven't spoken to anybody back in Canada yet. But when the first piece ran, that Richard I guess has on the website right now, I got a lot of interesting calls from people, from fellow reporters who said, you know, that was quite a great piece, and we're all very intrigued by this. You know, the funny thing is that you know most entertainment journalists, you know, they don't do any digging. They didn't see any reason to go beyond the surface of this movie and just write about you know the actors involved and their motivations or what it was like pretending to be an astronaut. They really didn't dig deep into this. Yeah. And you know, and I have to thank Richard for alerting me to a much bigger story behind this. And look, the fact of the matter is, I don't think this film would be getting this much attention if it wasn't for the fact that NASA was behind this film. If this was just some filmmaker making a movie about you know a mission to Mars and there being a face on Mars and whatnot, that's one thing. But the fact that NASA has endorsed this movie and then trailers start running saying that NASA is part of a conspiracy to cover this up by the studio, you know this it takes it to a whole new level.
+Well, when that piece ran, I was already here in L.A., so I haven't spoken to anybody back in Canada yet. But when the first piece ran, that Richard I guess has on the website right now, I got a lot of interesting calls from people, from fellow reporters who said, you know, that was quite a great piece, and we're all very intrigued by this. You know, the funny thing is that you know most entertainment journalists, you know, they don't do any digging. They didn't see any reason to go beyond the surface of this movie and just write about you know the actors involved and their motivations or what it was like pretending to be an astronaut. They really didn't dig deep into this.
+
+[00:52:22] Art Bell:  
+Yeah.
+
+[00:52:23] David Giammarco:  
+And you know, and I have to thank Richard for alerting me to a much bigger story behind this. And look, the fact of the matter is, I don't think this film would be getting this much attention if it wasn't for the fact that NASA was behind this film. If this was just some filmmaker making a movie about you know a mission to Mars and there being a face on Mars and whatnot, that's one thing. But the fact that NASA has endorsed this movie and then trailers start running saying that NASA is part of a conspiracy to cover this up by the studio, you know this it takes it to a whole new level.
 
 [00:52:53] Art Bell:  
 And of course, you contacted NASA as well with regard to those trailers, and they didn't want to talk to you at all, did they?
@@ -995,7 +1019,19 @@ Well, first, my first take is that as I was sitting here listening and watching 
 It will. The numbers are going into orbit. I can't believe it. My publisher can't believe it.
 
 [01:05:56] Stephen Bassett:  
-I saw the movie. I like the movie. I quickly recognize the weaknesses in it. It had all the hallmarks of a conflicted, very convoluted production. Yes. To sheer genius mixed in with some interesting things, but clearly it is an important movie in many respects because it's one of the only movies ever to deal with extraterrestrial phenomena and to use material which is not only part of the research effort but is still in contention and is immediately verifiable. This is a very rare thing. It hasn't happened.
+I saw the movie. I like the movie. I quickly recognize the weaknesses in it. It had all the hallmarks of a conflicted-
+
+[01:06:07] Art Bell:  
+Very conflicted.
+
+[01:06:07] Stephen Bassett:  
+Production.
+
+[01:06:08] Art Bell:  
+Yes.
+
+[01:06:09] Stephen Bassett:  
+To sheer genius mixed in with some interesting things, but clearly it is an important movie in many respects because it's one of the only movies ever to deal with extraterrestrial phenomena and to use material which is not only part of the research effort but is still in contention and is immediately verifiable. This is a very rare thing. It hasn't happened.
 
 [01:06:35] Art Bell:  
 Well, if it had not been Cydonia, if it had not been the face, I don't think we'd be here tonight talking about.
@@ -1226,7 +1262,13 @@ Mama Mars. So you have seen the movie?
 Yes.
 
 [01:32:37] Art Bell:  
-And you have seen the face, probably in your dreams as much as I'm feeling. Yes. And we would like to have your comments. And Thomas Van Flandern, good morning to you.
+And you have seen the face, probably in your dreams as much as I'm feeling.
+
+[01:32:41] Kynthia:  
+Yes. Yes.
+
+[01:32:43] Art Bell:  
+And we would like to have your comments. And Thomas Van Flandern, good morning to you.
 
 [01:32:48] Tom Van Flandern:  
 Yes, good morning, Art.
@@ -1622,7 +1664,13 @@ Distorted and weird.
 Right, but again, coming back to my core question, when you take Kynthia's additions to the old photographs, what do the numbers look like regarding, if you've even run them, regarding whether or not this is an artificial object?
 
 [02:06:52] Tom Van Flandern:  
-Well, it's a combination of her work and the finding, the incredible finding in the MGS images, that when we find out what is where on the mesa and get the eyes back in their right place, the nose and so on in the mouth. Yes. Once it's all straightened out again and we can reconstruct the view as it would be from overhead, the most amazing thing happens, and this is what is absolutely convincing to me. We see secondary facial features that could only reasonably be there if this were a constructed mesa. We see an eyebrow over the eye socket. We see a round pupil inside the eye socket. At the end of the nose ridge, we see two small round objects that look like attempt to portray nostrils. What was a mouth in the Viking image is parted lips in the MGS image, and so on. All these secondary facial features that appear only in the correct location on the mesa with the correct size, shape, and orientation, and nowhere else, is absolutely convincing to me. The statistical odds against that are trillions to one, far beyond that this would happen by chance, so that's what makes it compelling that the face must be artificial.
+Well, it's a combination of her work and the finding, the incredible finding in the MGS images, that when we find out what is where on the mesa and get the eyes back in their right place, the nose and so on and the mouth.
+
+[02:07:11] Art Bell:  
+Yes. Yes.
+
+[02:07:13] Tom Van Flandern:  
+Once it's all straightened out again and we can reconstruct the view as it would be from overhead, the most amazing thing happens, and this is what is absolutely convincing to me. We see secondary facial features that could only reasonably be there if this were a constructed mesa. We see an eyebrow over the eye socket. We see a round pupil inside the eye socket. At the end of the nose ridge, we see two small round objects that look like attempt to portray nostrils. What was a mouth in the Viking image is parted lips in the MGS image, and so on. All these secondary facial features that appear only in the correct location on the mesa with the correct size, shape, and orientation, and nowhere else, is absolutely convincing to me. The statistical odds against that are trillions to one, far beyond that this would happen by chance, so that's what makes it compelling that the face must be artificial.
 
 [02:08:21] Art Bell:  
 Trillions to one and beyond.
@@ -1697,7 +1745,19 @@ That was his phrase. Which is a stunning change from the previous positions of e
 Oh no, it's true. I mean, how can they make such a statement without sort of apologizing for what they might have thought in the past?
 
 [02:15:40] Tom Van Flandern:  
-Well, he was questioned closely by the reporters at the press conference about exactly what he meant by that, and there was some quick backpedaling there, and hastily added that the consensus in the field is that the parent body was probably no more than moon size, but that there were really very few lines of evidence that constrained it. Oh! In the meantime, they have discovered evidence of like geological layering. Oh yes, of the asteroid,
+Well, he was questioned closely by the reporters at the press conference about exactly what he meant by that, and there was some quick backpedaling there, and hastily added that the consensus in the field is that the parent body was probably no more than moon size, but that there were really very few lines of evidence that constrained it.
+
+[02:16:08] Art Bell:  
+Huh.
+
+[02:16:08] Tom Van Flandern:  
+In the meantime, they have discovered evidence of like geological layering-
+
+[02:16:15] Art Bell:  
+Oh yes.
+
+[02:16:15] Tom Van Flandern:  
+On the asteroid,
 
 [02:16:17] Art Bell:  
 Which would have, which means it would have been part of a larger body, a planet.
@@ -1820,7 +1880,13 @@ Which of course was just the point when all the new missions kept disappearing, 
 Hey, Richard, how much would it cost us to put on a man mission to Mars?
 
 [02:28:40] Richard C. Hoagland:  
-Well, the numbers range from 0.5 trillion, 500 billion, right? To a guy named Lowell Wood at one of the national labs, the Lawrence Livermore Lab in California, who calculated ways to do it for between 8 and 10 billion. So, you know, have it. Let's say it costs $250 billion. Yes. Imagine the science and technology and the wondrous heritage and history to be learned when we land in Cydonia and the astronauts find the libraries and the engineering and science of an immensely old civilization that De Palma hints about in this movie. In other words, you can't cost benefit this out because you're missing most of the reason for going, which is what's there waiting for us.
+Well, the numbers range from 0.5 trillion, 500 billion, right? To a guy named Lowell Wood at one of the national labs, the Lawrence Livermore Lab in California, who calculated ways to do it for between 8 and 10 billion. So, you know, have it. Let's say it costs a quarter of a trillion dollars.
+
+[02:29:03] Art Bell:  
+Yes.
+
+[02:29:04] Richard C. Hoagland:  
+Imagine the science and technology and the wondrous heritage and history to be learned when we land in Cydonia and the astronauts find the libraries and the engineering and science of an immensely old civilization that De Palma hints about in this movie. In other words, you can't cost benefit this out because you're missing most of the reason for going, which is what's there waiting for us.
 
 [02:29:27] Art Bell:  
 All right, well said. We're out of time. Ask Mr. Goldin whether everybody whether he just came into a large inheritance or he got some money from someplace we don't know about, because I sure don't know where we're going to get that kind of money right now or in the next 10 years. Richard, thank you as always. Erudite, just a wonderful person to have on the air. And Tom Van Flandern, Professor, thank you. And I guess we're out of time.

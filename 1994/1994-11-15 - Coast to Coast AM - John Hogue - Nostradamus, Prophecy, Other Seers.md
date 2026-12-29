@@ -253,7 +253,13 @@ And the way I did it, John, was not because it came to me suddenly, but I've lea
 [00:27:00] John Hogue:  
 Well, you know, there's been a lot of ancient study, even in China, about earthquake science concerning not only looking at objective symptoms of things in the cosmos and our local atmosphere, solar system that might influence that, but also in the way animals behave, the way that there seems to be an electromagnetic wave of energy that some sensitive people feel before an earthquake. I know I've had a few experiences of that, and growing up in Southern California, I've weathered a few whoppers like the Sylmar quake.
 
-And I know in my own situation, I was once when I was finishing this book, sitting here in Seattle. I was- it was a sultry summer day, and suddenly I noticed that all the animals and the birds stopped making noises. That's right. I kind of got up and went. That's kind of that we might have an earthquake soon, and then we did within three hours have a 4.3, which actually was big enough to shake things.
+And I know in my own situation, I was once when I was finishing this book, sitting here in Seattle. I was- it was a sultry summer day, and suddenly I noticed that all the animals and the birds stopped making noises.
+
+[00:27:52] Art Bell:  
+That's right.
+
+[00:27:52] John Hogue:  
+I kind of got up and went, hmm. That's kind of that we might have an earthquake soon, and then we did within three hours have a 4.3, which actually was big enough to shake things.
 
 [00:28:03] Art Bell:  
 A lot of the prophets that I've had on this program, John, have talked about incredible earth changes. I've heard things from a massive meteor or asteroid of some sort hitting in southern Nevada, of all places. Thank you very much. To California falling, cracking off, and falling off into the ocean with nothing left but islands on up through Washington. I've seen maps that show that. What do your prophets say about that possibility? Earth changes.

@@ -3734,10 +3734,10 @@ Well, wouldn't the merging of those kinds of materials require something at a na
 I would. I have no idea. I would assume it had to be some kind of technological process that we're not at any level at this point.
 
 [03:19:54] Art Bell:  
-Well, nanotechnology is the promise of ultimately of microscopic or submicroscopic machines capable of creating and duplicating and replicating themselves until finally you end up with what is ordered. In other words, like a
+Well, nanotechnology is the promise of ultimately of microscopic or submicroscopic machines capable of creating and duplicating and replicating themselves until finally you end up with what is ordered. In other words, a little-
 
 [03:20:13] David Adair:  
-Replicator from Star Trek.
+Like a replicator from Star Trek.
 
 [03:20:14] Art Bell:  
 Yes, sir.
@@ -3746,7 +3746,7 @@ Yes, sir.
 The same thing.
 
 [03:20:16] Art Bell:  
-Along those lines, yes.
+Yep. Along those lines, yes.
 
 [03:20:18] David Adair:  
 Right, that I understand. But for this thing to have done what it, the way it looks, yeah. Once again, it goes back to where it looks like alloys that grew. That's the only way I can describe it.

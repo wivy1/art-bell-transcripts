@@ -254,10 +254,16 @@ This is where it was.
 That's where it was.
 
 [00:31:03] William H. Doleman:  
-We centered our whole grid system on that, and ran. And I asked him, "Well, how much uncertainty is there in this location?" And he said, "Possibly as much as 200 feet." So we went 200 feet on either side as well. In any event, when Mr. Hyndman was done with his geophysical prospecting and the conductivity, and he called me, he said, "Well, I've got hot spots, and they looked to me like they're right along the alignment of the furrow." So we dug the first test pits. We did were in those anomalies because he actually did the conductivity survey first. He did the metal detection survey later, and so we put test pits into those. And later we put backhoe trenches into them.
+We centered our whole grid system on that, and ran. And I asked him, "Well, how much uncertainty is there in this location?" And he said, "Possibly as much as 200 feet." So we went 200 feet on either side as well. In any event, when Mr. Hyndman was done with his geophysical prospecting and the conductivity, and he called me, he said, "Well, I've got hot spots, and they looked to me like they're right along the alignment of the furrow." So we dug the first test pits. We did were in those anomalies because he actually did the conductivity survey first. He did the metal detection survey later, and so we put test pits into those. And later we put backhoe trenches into them, and...
 
 [00:31:45] Art Bell:  
-And yeah, I saw the shot of the big backhoe trench when it was finished, and they showed you pointing to an exact area in that trench.
+Yeah, I saw the shot of the big backhoe trench
+
+[00:31:49] William H. Doleman:  
+Yeah.
+
+[00:31:49] Art Bell:  
+when it was finished, and, and they showed you pointing to an exact area in that trench.
 
 [00:31:54] William H. Doleman:  
 Right.
@@ -809,10 +815,16 @@ I said, "Okay, this is my chance to go look at this thing."
 Huh.
 
 [01:09:29] William H. Doleman:  
-And so I parked my vehicle at the top of the hill so Ali could see it as he towed his backhoe in, and then went in search of this thing. And I came across it, and I looked at it, and essentially what we're talking is about a 10-foot-wide, 100-foot-long, eroded, flat-bottomed, kind of straight-sided depression.
+And so I parked my vehicle at the top of the hill so Ali could see it as he towed his backhoe in, and then went in search of this thing. And I came across it, and I looked at it, and essentially what we're talking is about a 10-foot-wide, 100-foot-long, eroded, flat-bottomed, kind of straight-sided
 
-[01:10:02] Art Bell:  
-Depression. Okay. Well, as an archaeologist, what did that look like to you? I mean, did it look like water erosion, or did it look like something went skidding through there? I mean, of the two, as an archaeologist, what would you think created that?
+[01:09:58] Art Bell:  
+Mm-hmm.
+
+[01:09:58] William H. Doleman:  
+uh, depression.
+
+[01:10:01] Art Bell:  
+Huh. Depression. Okay. Well, as an archaeologist, what did that look like to you? I mean, did it look like water erosion, or did it look like something went skidding through there? I mean, of the two, as an archaeologist, what would you think created that?
 
 [01:10:26] William H. Doleman:  
 Well, I looked at it and I said, okay, what could have created this?

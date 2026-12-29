@@ -1785,10 +1785,28 @@ Okay, boil it down to English. What could that show us?
 It will show us where the water is, and if the gamma ray spectrometer maps during the next couple year mission that it's supposed to
 
 [02:39:51] Art Bell:  
-Richard, does that mean they could find water below the surface of Mars?
+Richard, does that mean they could find water below the surface-
+
+[02:39:55] Richard C. Hoagland:  
+Yes.
+
+[02:39:56] Art Bell:  
+Of Mars?
 
 [02:39:56] Richard C. Hoagland:  
-Yes, within a few inches. Oh, it has to be very close.
+Within a-
+
+[02:39:56] Art Bell:  
+It does?
+
+[02:39:57] Richard C. Hoagland:  
+Within a few inches.
+
+[02:39:58] Art Bell:  
+Oh.
+
+[02:39:58] Richard C. Hoagland:  
+It has to be very close.
 
 [02:39:59] Art Bell:  
 Oh, really?

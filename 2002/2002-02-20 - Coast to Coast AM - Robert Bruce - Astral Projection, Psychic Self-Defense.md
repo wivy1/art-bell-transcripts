@@ -857,7 +857,13 @@ But it's yes, it's very unfair.
 I guess if what you're saying is true in a percentage of the cases, then yes, I you would say it is unfair.
 
 [01:14:04] Robert Bruce:  
-Yes, of course, it's unprovable by modern science. They don't recognise it. Anything paranormal.
+Yes.
+
+[01:14:05] Art Bell:  
+I, uh-
+
+[01:14:05] Robert Bruce:  
+Of course, it's unprovable by modern science. They don't recognise it. Anything paranormal.
 
 [01:14:14] Art Bell:  
 Well, I wonder if that's about to change.

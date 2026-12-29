@@ -528,7 +528,13 @@ Oh, you're exactly right, Stephan. The placebo effect. I always wondered what th
 30 to 35% is in the literature.
 
 [01:15:48] Art Bell:  
-That by itself is, as you point out, it's absolutely astounding, and everybody just glosses right over it.
+That by itself is, as you point out, it's absolutely-
+
+[01:15:51] Stephan A. Schwartz:  
+It's amazing!
+
+[01:15:51] Art Bell:  
+astounding, and everybody just glosses right over it.
 
 [01:15:54] Stephan A. Schwartz:  
 Absolutely.

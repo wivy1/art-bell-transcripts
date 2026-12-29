@@ -1552,7 +1552,13 @@ Excuse me. We're all the same race. We're the human race.
 No, we're not. We're not all the same race. We're all the same. Boom.
 
 [01:31:15] Caller 24 (Curtis):  
-We're all the same species. We're just. That's right. But we're not the same species. We're the same species, but we're just different races. But I don't see why we can't work together as the collective. Nobody's just a good one. We
+We're all the same species. We're just-
+
+[01:31:18] Caller 23 (Douglas):  
+That's right, but we're not all the same race.
+
+[01:31:19] Caller 24 (Curtis):  
+We're the same species, but we're just different races. But I don't see why we can't work together as the collective. Nobody's just a good one. We
 
 [01:31:23] Caller 23 (Douglas):  
 Couldn't work together.
@@ -2449,7 +2455,19 @@ How are you doing?
 All right.
 
 [02:12:39] Caller 35 (Leonard):  
-Good, Good. I just like to comment on subject that's been kind of kicked around here the last couple hours. Sure. With this Turner Diary thing and whatnot. I'm a Black American, and I just like to kind of bring another angle to this discussion because a lot's been said, but there's a lot that really hadn't been said.
+Good, Good. I just like to comment on subject that's been kind of kicked around here the last couple hours.
+
+[02:12:52] Art Bell:  
+Sure.
+
+[02:12:53] Caller 35 (Leonard):  
+With this Turner Diary thing and whatnot.
+
+[02:12:55] Art Bell:  
+Yeah.
+
+[02:12:57] Caller 35 (Leonard):  
+I'm a Black American, and I just like to kind of bring another angle to this discussion because a lot's been said, but there's a lot that really hadn't been said.
 
 [02:13:16] Art Bell:  
 Oh, there's a lot that hadn't been said. You're right. You know what I would like to do? I'd like to find another one of these guys and let you debate him. Would you like to do that?

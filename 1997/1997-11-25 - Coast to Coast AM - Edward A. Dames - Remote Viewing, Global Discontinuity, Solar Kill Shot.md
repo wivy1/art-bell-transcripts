@@ -992,10 +992,10 @@ Well, I could say a number of things about that. Starting when you make a new or
 About thirty. How many does it take? Doesn't take much. You mentioned earlier the next use of a nuclear weapon in anger, so I'm going to ask: When is that going to be? Who's going to use it? What do you know?
 
 [01:19:19] Edward A. Dames:  
-When we what we use as a search cue is that we know works. Of course, is next. So our we were concerned about Lebed's announcement that the special atomic demolition munitions that the Russians had, the
+When we what we use as a search cue is that we know works. Of course, is next. So our we were concerned about Lebed's announcement that the special atomic demolition munitions that the Russians had,
 
-[01:19:35] Art Bell:  
-100 backpack nukes,
+[01:19:34] Art Bell:  
+The 100 backpack nukes,
 
 [01:19:36] Edward A. Dames:  
 Allegedly the 100 backpack nukes were missing. We were very concerned about that because the Russian mafia is very powerful entity, and so what the company did as an initiative project is we targeted the search cue. We used the search cue of next nuclear weapon attack, and we qualified that with intent to kill and a massive casualties. I believe I don't have the target folder in front of me. The project folder. We needed to eliminate work against military weapons testing, for instance. We just put next military, next atomic weapon use, or next nuclear weapon use. We would get all kinds of trash. For instance, nuclear weapons tests and those kinds of things. We wanted to look at the use of a weapon in anger.

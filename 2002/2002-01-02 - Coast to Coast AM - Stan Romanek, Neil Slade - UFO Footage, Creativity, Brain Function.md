@@ -743,10 +743,10 @@ Well, no,
 No, wait. There's a few unusual things, but-
 
 [00:38:51] Art Bell:  
-What do you mean that you don't want to talk about? Do you mean there isn't anything, or there might be something, but you'd rather not?
+What do you mean that you don't want to talk about? Do you mean there isn't anything, or there might be something, but you'd rather not talk about it?
 
 [00:38:58] Stan Romanek:  
-Well, there's some things there's some changes, but they're still under investigation, and you know I wouldn't want to ruin the investigation part of that.
+Well, there's some things that- there's some changes, but they're still under investigation, and you know I wouldn't want to ruin the investigation part of that.
 
 [00:39:06] Art Bell:  
 Oh, really? Okay. How long an investigation do they anticipate this might be?
@@ -1199,13 +1199,13 @@ Sure.
 All right, good. Neil Slade is my guest. I'm Art Bell. This is Coast to Coast AM. We're going to be exploring all kinds of things about the brain tonight. My guest is Neil Slade. Now we're going to talk a little bit more about UFOs, but we're also going to talk about the brain. We're going to talk about the spirit, the soul, and all the recent news on near death, including the interview I did with Pam, the Lancet article, and all of this other breaking news, this breaking news about the fact that apparently when it's over, it's not over. You know, it occurs to me somewhat interesting that the somewhat less than amazing Randi is willing to go on programs where he's got lots of company in the skeptic, doubting, let's make fun of it category, and not so willing to go on a program like this one where we have people of an opposite nature. Now, perhaps that has something to do with what Neil Slade is telling us about the ability of somebody to conduit something when there are those who believe that it might be possible in the room versus the other way around. Maybe that explains why Randi isn't too anxious to get over here on this program. What do you think?
 
 [01:01:47] Neil Slade:  
-Oh, I think that that's certainly part of it,
+Oh, I think that that's certainly part of it.
 
 [01:01:50] Art Bell:  
-Undoubtedly.
+Yeah.
 
 [01:01:51] Neil Slade:  
-I mean, there is a mental energy field that surrounds a person and groups of people. It's cosmic intelligence. It's the stuff that.
+Undoubtedly. I mean, there is a mental energy field that surrounds a person and groups of people. It's cosmic intelligence. It's the stuff that.
 
 [01:02:09] Art Bell:  
 And then there's little black clouds that follow people like Randi around.

@@ -119,7 +119,13 @@ Spiritually, but also in terms of their cosmological understanding of the nature
 Right?
 
 [00:16:02] John Major Jenkins:  
-They were interested in the sky as well. You bet. They were very interested in the pole star because to them, in the far northern latitudes, the pole star was sort of like that magical place around which the entire sky revolves. To them, that was the cosmic center and heart of creation. But as people migrated southward into the Americas, that ancient belief in the pole star, as you might say, God or the center of creation changed, and the Maya, driven by this interest in identifying the true cosmic heart and source, eventually realized that it was this place along the Milky Way in the constellation Sagittarius.
+They were interested in the sky as well.
+
+[00:16:05] Art Bell:  
+You bet.
+
+[00:16:05] John Major Jenkins:  
+And they were very interested in the pole star because to them, in the far northern latitudes, the pole star was sort of like that magical place around which the entire sky revolves. To them, that was the cosmic center and heart of creation. But as people migrated southward into the Americas, that ancient belief in the pole star, as you might say, God or the center of creation changed, and the Maya, driven by this interest in identifying the true cosmic heart and source, eventually realized that it was this place along the Milky Way in the constellation Sagittarius.
 
 [00:16:51] Art Bell:  
 Did the Maya believe in what we call creation? Did they have a view?
@@ -410,13 +416,13 @@ Well, what I've found in corresponding with other researchers that are doing wor
 Let me tell you an interesting story. My wife and I got to go on a trip to Europe some time ago, and we went to Rome and to the Vatican and to the Sistine Chapel. And when you walk in the main front door of the Sistine Chapel, the first thing you see is enough to put you on the floor. It's a gigantic globe with all the astrological signs around it. I mean, it's enough to floor you. All my life, I thought, you know, that Catholicism and religion in general poo pooed anything that had to do with astrology. But boy, you sure get a different impression when you walk into the Sistine Chapel.
 
 [00:46:30] John Major Jenkins:  
-There's some amazing information encoded in the astrological zodiac. Paul LaViolette has pointed out that the two signs that are adjacent, the galactic center. Yes. They point to it.
+There's some amazing information encoded in the astrological zodiac. Paul LaViolette has pointed out that the two signs that are adjacent, the galactic center.
 
-[00:46:44] Art Bell:  
-Sagittarius,
+[00:46:42] Art Bell:  
+Yes.
 
-[00:46:44] John Major Jenkins:  
-The archer, that arrow in the Sagittarius constellation points right to the galactic center. As well, the one right next door to that, Scorpio, the stinger, the tail of the Scorpion constellation points right to the galactic center.
+[00:46:42] John Major Jenkins:  
+They point to it. Sagittarius, the archer, that arrow in the Sagittarius constellation points right to the galactic center. As well, the one right next door to that, Scorpio, the stinger, the tail of the Scorpion constellation points right to the galactic center.
 
 [00:46:59] Art Bell:  
 Now, trying to unravel all of this is a little like intelligence work. You grab little pieces from here and there, and I guess try to put them all together into one picture that tells you what you want to know.
@@ -466,8 +472,20 @@ Yeah. In other words, I as I listen to you, John, one moment it sounds like you'
 [00:51:22] John Major Jenkins:  
 Right. It's probably a little bit of both. The Maya used different time cycles in their you know mythology of world ages. They did have basically a similar idea that after a certain period of time, the world renews itself. So that's shared between the Christian tradition and the Maya tradition. Although, my understanding is that the Christian tradition is basically apocalyptic and that time definitely ends.
 
-[00:51:57] Caller 1 (Laura):  
-No, it doesn't end. No. Because there's a new earth and a new heaven and we continue on. Okay. And read Revelation. That goes for everybody out there.
+[00:51:55] Caller 1 (Laura):  
+No, it doesn't end.
+
+[00:51:57] Art Bell:  
+No?
+
+[00:51:58] Caller 1 (Laura):  
+Because there's a new earth and a new heaven and we continue on.
+
+[00:52:02] John Major Jenkins:  
+Okay.
+
+[00:52:03] Caller 1 (Laura):  
+And read Revelation. That goes for everybody out there.
 
 [00:52:09] John Major Jenkins:  
 So heaven comes down to earth. It's like the heaven energies come down to earth and enliven the earth and renew it and we begin a new cycle.

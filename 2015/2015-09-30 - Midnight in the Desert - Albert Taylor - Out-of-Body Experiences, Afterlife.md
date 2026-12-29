@@ -1321,7 +1321,19 @@ Like ayahuasca?
 Yeah, yeah, yeah, ayahuasca, sure.
 
 [01:58:34] Albert Taylor:  
-Yeah, yeah, yeah. Well, that many indigenous people and now a lot of modern people are experiencing having spiritual experiences with drugs. I think it was Timothy Leary had experimented with LSD in the past and had spiritual experiences. Yes, it is possible. Is it preferable? No. Wouldn't you like to just be able to do it by practicing a few things that you don't have to worry about the law or damaging your physical body or something like that? You want to do it since it's a very natural part of our existence, you want to do it naturally because that way you can do it as many times as you want. But yes, people have reported having spiritual, high consciousness experiences by using various types of drugs.
+Yeah, yeah, yeah. Well, that many indigenous people and now a lot of modern people are experiencing having spiritual experiences with drugs. I think it was Timothy Leary had experimented with LSD in the past-
+
+[01:58:51] Art Bell:  
+Yes.
+
+[01:58:51] Albert Taylor:  
+And had spiritual experiences.
+
+[01:58:53] Art Bell:  
+Yes.
+
+[01:58:53] Albert Taylor:  
+Yes, it is possible. Is it preferable? No. Wouldn't you like to just be able to do it by practicing a few things that you don't have to worry about the law or damaging your physical body or something like that? You want to do it since it's a very natural part of our existence, you want to do it naturally because that way you can do it as many times as you want. But yes, people have reported having spiritual, high consciousness experiences by using various types of drugs.
 
 [01:59:29] Art Bell:  
 Okay,

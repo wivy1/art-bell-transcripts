@@ -1175,7 +1175,7 @@ Where they looked like they were secure, but they really weren't. But by and lar
 Yes, the servers.
 
 [01:40:30] Lauren Weinstein:  
-Now they didn't crack any encryption or anything like that. The encryption between the PC and the computers was just fine. It was just that the servers had had holes in the way they were set up, and so they got mass numbers of cards. Now there's ways to do these things better, so that that kind of thing is less likely to happen. But absolute security? No, you're never going to have.
+Now they didn't crack any encryption or anything like that. The encryption between the PC and the computers was just fine. It was just that the servers had had holes in the way they were set up, and so they got mass numbers of cards. Now there's ways to do these things better, so that that kind of thing is less likely to happen. But absolute security? No, you're never going to have absolute-
 
 [01:40:52] Art Bell:  
 So I agree with you. Absolute security, no. So my question still remains: Am I basically as safe ordering something on the internet as I am going into a store and ordering it that way?

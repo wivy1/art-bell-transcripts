@@ -569,7 +569,13 @@ I mean, they were essentially concerned with more of my, you know, for lack of a
 All right. Well, let's take this back to Edward Teller. When you had a conversation with Edward Teller, did you talk about your playtime? Did you talk about?
 
 [00:55:41] Bob Lazar:  
-Well, I was talking about at that time the static ramjet engine that that was in fact that was in the front of the paper. Ah. So we were talking about. In fact, at that time I had filed patents on it, of how the device operated, without the need for fuel pumps and things of that sort because of the type of fuel it used.
+Well, I was talking about at that time the static ramjet engine that that was in fact that was in the front of the paper.
+
+[00:55:47] Art Bell:  
+Aha.
+
+[00:55:48] Bob Lazar:  
+So we were talking about- In fact, at that time I had filed patents on it, of how the device operated, without the need for fuel pumps and things of that sort because of the type of fuel it used.
 
 [00:56:03] Art Bell:  
 What is a static ramjet engine?
@@ -836,7 +842,13 @@ What specifically? What devices?
 Devices that led to, and I'm going to, it's going to be hard. Night vision scopes, for example, fiber optics, for example, the transistor, for example, a lot of leaps. That, by the way, particularly the transistor, there's not much of a paper trail for. If you look back at the development in Bell Labs of the transistor, there's not a big paper trail. Yes, it arrived, but there's not a big paper trail about how it arrived.
 
 [01:18:41] Bob Lazar:  
-Well, I'm so skeptical of something like that. The reason being, well, let me tell you. Certainly, you've seen pictures of the first transistor. We know it was developed at Bell Labs. We know there were a couple guys working on it. But you know what the first transistor was? It was essentially just-I mean, it was more along lines of a diode, just a p a p n and a p junction, just on a big slab of silicon. It really couldn't do anything. Certainly, if we had been given that advanced technology at that time, wouldn't it have been something a little more down the road?
+Well, I'm so skeptical of something like that. The reason being, well, let me tell you. Certainly, you've seen pictures of the first transistor. We know it was developed at Bell Labs. We know there were a couple guys working on it.
+
+[01:18:55] Art Bell:  
+Mm-hmm.
+
+[01:18:56] Bob Lazar:  
+But you know what the first transistor was? It was essentially just-I mean, it was more along lines of a diode, just a p a p n and a p junction, just on a big slab of silicon. It really couldn't do anything. Certainly, if we had been given that advanced technology at that time, wouldn't it have been something a little more down the road?
 
 [01:19:26] Art Bell:  
 A lot of it was. A lot of it, they had no idea. And well,
@@ -1535,10 +1547,22 @@ However, I did not get to go in one part of the craft, so I really can't say wha
 Yes.
 
 [02:32:29] Bob Lazar:  
-And the floor itself was hexagonal in shape and made of little square hexagons like that of thin metal. There's a little notch cut out. So basically, to operate it, you just stuck your hand in the notch and pushed, and the entire thing collapsed flat and left a hole open. However, since you're, when it's, I'm getting tangled with my words here trying to because there's so many other things going through my mind. When it's extended and it the opening is closed off, it's a very strong structure because you're standing on the top of hexagons. The metal is relatively thick, even though it's an. Am I? You kind of have a an idea of what I'm trying to present here.
+And the floor itself was hexagonal in shape and made of little square hexagons like that of thin metal. There's a little notch cut out. So basically, to operate it, you just stuck your hand in the notch and pushed, and the entire thing collapsed flat and left a hole open. However, since you're, when it's, I'm getting tangled with my words here trying to because there's so many other things going through my mind. When it's extended and it the opening is closed off, it's a very strong structure because you're standing on the top of hexagons. The metal is relatively thick, even though-
+
+[02:33:17] Art Bell:  
+You bet.
+
+[02:33:17] Bob Lazar:  
+It's, it's an- Am I- You kind of have a, an idea of what I'm trying to present here?
 
 [02:33:23] Art Bell:  
-I absolutely do. Of course, I understand how it derives the strength. Yes.
+I absolutely do.
+
+[02:33:24] Bob Lazar:  
+A visual?
+
+[02:33:25] Art Bell:  
+Of course, I understand how it derives the strength. Yes.
 
 [02:33:28] Bob Lazar:  
 So yes, it's very easy to collapse one way, but that's one simple thing I thought would find uses somewhere somehow. Something that could be made right now. In fact, I've fashioned one out of thin metal. I have absolutely no use for it, but it's just one of those strange things. I've never seen anything like it, and it's certainly something that could be, I don't know, used in some sort of architecture somewhere.
@@ -1715,7 +1739,13 @@ Sure. Three who went down before you. Three who died. So there you are. What do 
 Well, basically followed in their footsteps up to that point. What we did find was that the reactor operated at least the lower part of the reactor, the base plate, operated like a little cyclotron, and in fact, the first cyclotrons were almost exactly that size. They accelerated particles to a high speed in a circular fashion along the base plate. The particles were then diverted by electrical and magnetic fields up into a target area, which is what was inside the domed part of the reactor. These and this is now where we get into some exotic material. One of the elements we identified in the reactor, essentially the fuel, or at least seemed to be, was an awful lot of static here.
 
 [02:50:59] Art Bell:  
-Yeah, there is a lot of static. It's coming from the phone that Gene is on. Gene, maybe what you ought to do is hang that phone up and then pick it up when you have a comment. All right. Wow. All right. Ah, there we go. Oh, there we go. Okay, now we're in business.
+Yeah, there is a lot of static. It's coming from the phone that Gene is on. Gene, maybe what you ought to do is hang that phone up and then pick it up when you have a comment. All right. Wow. All right.
+
+[02:51:23] Bob Lazar:  
+Ah, there we go.
+
+[02:51:24] Art Bell:  
+Oh, there we go. Okay, now we're in business.
 
 [02:51:26] Bob Lazar:  
 Right.
@@ -2033,7 +2063,13 @@ And for the record, Art, you know, Bob had a very good memory of all the major t
 All right. Well, these are random questions. Bob, somebody asked if the anti-gravity field has to extend all the way to the ground in order for a saucer to fly, or if it has to simply surround the disc itself or the bottom of the disc.
 
 [03:17:49] Bob Lazar:  
-No, it really just has to surround the disc itself. In fact, that's how the what I was talking to that other gentleman in Australia. Yes. That is essentially what we were talking about. That the field produced around the craft is like a toroid, a big donut, essentially. However, with the bottom extended, is you know the pedestal, the effect of the emitters pointing in that direction. But the field does completely surround the craft.
+No, it really just has to surround the disc itself. In fact, that's how the what I was talking to that other gentleman in Australia.
+
+[03:17:59] Art Bell:  
+Yes.
+
+[03:18:00] Bob Lazar:  
+That is essentially what, what we were talking about. That the field produced around the craft is like a toroid, a big donut, essentially. However, with the bottom extended, is you know the pedestal, the effect of the emitters pointing in that direction. But the field does completely surround the craft.
 
 [03:18:22] Art Bell:  
 All right. Here's another one. Please ask Bob if the principles that you've been describing tonight have any relevance in what you've heard of stories with regard to the infamous Philadelphia experiment.
@@ -2285,7 +2321,13 @@ No, absolutely not.
 What EM effects are produced near an operating saucer?
 
 [03:39:35] Bob Lazar:  
-Well, dramatic ones. Anything you'd see around a, you know, any sort of electromagnetic pulse, but you see a tremendous electromagnetic disturbance. Actually, you have an optical disturbance too. Wow, one that is quite fascinating. If you are directly under the craft, you will only see the sky above it. And here again is what I was describing as the bending of light. You know, this is also a potential fantastic camouflage. Should we be able to duplicate a system like this for military vehicles and what have you? Because the way the gravitational field is formed around the craft, the light is bent around it too. So looking up directly at the craft, you will see it. To actually see it, you need to step back out of the field, well, you're not really in the field, but yeah, if you kind of see what I mean there are certain from certain viewpoints the craft is completely invisible.
+Well, dramatic ones. Anything you'd see around a, you know, any sort of electromagnetic pulse, but you see a tremendous electromagnetic disturbance. Actually, you have an optical disturbance too.
+
+[03:39:50] Art Bell:  
+Wow.
+
+[03:39:50] Bob Lazar:  
+One that is, one that is quite fascinating. If you are directly under the craft, you will only see the sky above it. And here again is what I was describing as the bending of light. You know, this is also a potential fantastic camouflage. Should we be able to duplicate a system like this for military vehicles and what have you? Because the way the gravitational field is formed around the craft, the light is bent around it too. So looking up directly at the craft, you will see it. To actually see it, you need to step back out of the field, well, you're not really in the field, but yeah, if you kind of see what I mean there are certain from certain viewpoints the craft is completely invisible.
 
 [03:40:41] Art Bell:  
 All right, do gravity waves intermodulate radio or light waves in any way?

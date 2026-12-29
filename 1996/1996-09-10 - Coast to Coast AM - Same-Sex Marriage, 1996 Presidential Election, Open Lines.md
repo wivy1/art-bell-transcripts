@@ -232,7 +232,13 @@ Think so?
 Yeah, I think probably Clinton's got a glass chin.
 
 [00:34:17] Caller 3:  
-I think a couple of qualifying things could be if they make it for federal matching funds. Yes. If they're on the ballot in all 50 states, that would seem fair, wouldn't it?
+I think a couple of qualifying things could be if they make it for federal matching funds.
+
+[00:34:25] Art Bell:  
+Yes.
+
+[00:34:25] Caller 3:  
+If they're on the ballot in all 50 states, that would seem fair, wouldn't it?
 
 [00:34:29] Art Bell:  
 Yes, it would. Thank you very much for the call. I, you know, I don't know. On the ballot in all states would seem to be one good criterion. Federal matching funds. Ah, maybe. Why not just on the ballot? It seems to me, if you're on the ballot in all of the states, you have demonstrated sufficiently support to be worthy of being part of the debate. That's my take, but I don't think it's going to play, folks. On the first-time caller line, you're on the air.
@@ -316,7 +322,13 @@ Yeah. Well, I saw a picture of it in a magazine.
 Oh.
 
 [00:38:08] Caller 5:  
-But it was more like a cartoon sketch, what have you. Oh. but if this thing looks anything like the picture that I saw.
+But it was more like a cartoon sketch, what have you.
+
+[00:38:11] Art Bell:  
+Oh.
+
+[00:38:12] Caller 5:  
+But if this thing looks anything like the picture that I saw.
 
 [00:38:16] Art Bell:  
 You want to see a really ugly picture?
@@ -1414,9 +1426,27 @@ Well, it's as though it's. I guess it's not going to be much to him, but it's no
 Taxes?
 
 [01:59:50] Caller 19 (Cheryl):  
-I understand that, but I'm saying you know, and like you had said earlier, Art, maybe it's just not time yet. Yeah. Look at how the acceptance of just the gay lifestyle has changed over the years. Oh yeah, in the last, you know, and it's almost like, well, maybe you, you know, maybe you. And I'm so sorry, I've already, I've forgotten your name. I didn't write it down. Max. Max. Max or Matt.
+I understand that, but I'm saying you know, and like you had said earlier, Art, maybe it's just not time yet.
 
-[02:00:15] Art Bell:  
+[01:59:59] Art Bell:  
+Yeah.
+
+[01:59:59] Caller 19 (Cheryl):  
+Look at how the acceptance of just the gay lifestyle has changed over the the years.
+
+[02:00:05] Caller 18 (Max):  
+Oh yeah, in the last decade especially.
+
+[02:00:06] Caller 19 (Cheryl):  
+You know, and it's almost like, well, maybe you, you know, maybe you. And I'm so sorry, I've already, I've forgotten your name. I didn't write it down.
+
+[02:00:12] Caller 18 (Max):  
+Max.
+
+[02:00:13] Caller 19 (Cheryl):  
+Max. Max or Matt?
+
+[02:00:15] Caller 18 (Max):  
 Max.
 
 [02:00:16] Caller 19 (Cheryl):  
@@ -2830,7 +2860,19 @@ Yeah. Yeah. And I buy that. No, I guess the only thing I was trying to lay down 
 Yeah, you want to do a Harry Browne to it. I hear you.
 
 [03:15:55] Caller 37 (George):  
-Yeah, yeah. It's the coming over the border thing. I mean, who can blame the Mexicans for wanting to come over the border? Not me. If they're starving to death on the other side, not me. We got freebies over here.
+Yeah, yeah. It's the coming over the border thing. I mean, who can blame the Mexicans for wanting to come over the border?
+
+[03:16:01] Art Bell:  
+Not me.
+
+[03:16:01] Caller 37 (George):  
+If they're starving to death on the other side,
+
+[03:16:04] Art Bell:  
+Not me.
+
+[03:16:04] Caller 37 (George):  
+We got freebies over here.
 
 [03:16:05] Art Bell:  
 That's right. No, you're correct. Or even look, I don't even blame them. Forget the freebies. Who can blame them for wanting to come to a land of opportunity? Not me. I don't blame them for that. However, you can get too many cooks in the kitchen, then the pot gets spoiled. You know, I'm also aware of that. But that's a whole different argument. That's an immigration thing. We'll do that on another night. East of the Rockies, you're on the air. Hello.

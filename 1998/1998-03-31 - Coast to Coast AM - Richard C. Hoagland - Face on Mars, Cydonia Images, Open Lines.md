@@ -599,7 +599,13 @@ When my friends are unjustly accused, I get a little bit upset.
 My position hasn't changed. I think that metaphors are extremely interpretive. They may be useful, but the public doesn't understand a lot of them. To which I will get, well, you underestimate your audience. But when you get something like the feet are cold, all right, well that could mean a lot of things. Could mean that subconsciously this person is getting cold feet about what they're saying or thinking or planning. It could mean that some little part in a spacecraft is going to freeze and blow up. Who the hell knows?
 
 [01:03:14] Richard C. Hoagland:  
-Sure, I totally agree. But on the other hand, we sound like lawyers, don't we? Or basically economists. On the other hand, when you hear a line from Malin in reverse, hear the lie with satellite seven. Yeah. And this is a scientist who is the principal investigator on a mission to Mars, not Jupiter, not Saturn, not Earth, not Alpha Centauri, but to Mars. And you start simply counting the numbers of missions to Mars that we've had, and lo and behold, the spacecraft that's in most contention, Mars Observer is satellite seven in the series of satellites we've sent to Mars because they are technically all satellites of the sun. You really have to pause as part of the larger picture.
+Sure, I totally agree. But on the other hand, we sound like lawyers, don't we? Or basically economists. On the other hand, when you hear a line from Malin in reverse, hear the lie with satellite seven.
+
+[01:03:26] Art Bell:  
+Yeah.
+
+[01:03:27] Richard C. Hoagland:  
+And this is a scientist who is the principal investigator on a mission to Mars, not Jupiter, not Saturn, not Earth, not Alpha Centauri, but to Mars. And you start simply counting the numbers of missions to Mars that we've had, and lo and behold, the spacecraft that's in most contention, Mars Observer is satellite seven in the series of satellites we've sent to Mars because they are technically all satellites of the sun. You really have to pause as part of the larger picture.
 
 [01:03:58] Art Bell:  
 The thing is, I just don't pause as long as you do. Well, now, Vince, before we went on the air, Vince said, "Be sure and ask Richard about the symbology of the Kennedy assassination." What that has to do with all this?
@@ -623,7 +629,13 @@ He was obviously struck by the NASA announcement. He has known of me. He's known
 Right.
 
 [01:05:05] Richard C. Hoagland:  
-As with any other beat, you know there are reporters that cover certain stories in certain fields more than others do. Sure. There's the White House press corps. Sarah's part of that. There's the State Department. There's the Pentagon. You know there's freelancers, kind of national correspondents like John Holliman, who have a wide ranging mandate, but is particularly intrigued with NASA. So they pitch him a lot of NASA stories. And then there are people who are science journalists like Dave Perlman, whose sole beat is science and NASA. NASA to take pictures of the face on Mars. Images may answer mystery of rock. This was 3/27/98. This story.
+As with any other beat, you know there are reporters that cover certain stories in certain fields more than others do.
+
+[01:05:13] Art Bell:  
+Sure.
+
+[01:05:14] Richard C. Hoagland:  
+There's the White House press corps. Sarah's part of that. There's the State Department. There's the Pentagon. You know there's freelancers, kind of national correspondents like John Holliman, who have a wide ranging mandate, but is particularly intrigued with NASA. So they pitch him a lot of NASA stories. And then there are people who are science journalists like Dave Perlman, whose sole beat is science and NASA. NASA to take pictures of the face on Mars. Images may answer mystery of rock. This was 3/27/98. This story.
 
 [01:05:48] Art Bell:  
 Okay.
@@ -785,13 +797,25 @@ Well, what I have said very specifically, what I said at our press conference th
 But even having said all of that, Richard, if the deceit is coming from the very top, then it's got to be for a reason of that magnitude, and if not, then what?
 
 [01:18:52] Richard C. Hoagland:  
-Well, there are two reasons. One is a, I mean, this is a very bona fide line of questioning, and I'm heartened that you're thinking in the same direction because frankly, this is the conclusion that I have moved toward as we have gotten more and more data. Initially, as I said in Monuments, in my book, The Monuments of Mars. And by the way, I'm going to give a couple of commercials tonight for 800 numbers because I think it's vital that people document the history of this, that they read the documentation, which my book is, you know, several hundred pages and thousands of footnotes and specific references in order to understand the backdrop against which these images are now going to be or not to be taken. Yes. So I will give out at the end of this hour when you give me a little warning an 800 number, and I will do that a couple more times more frequently than I normally do because it's critical people do their own homework and come up to speed on this before it hits the you know what. The issue of are they protecting us from ourselves? Are they protecting us from knowledge that we are not the first?
+Well, there are two reasons. One is a, I mean, this is a very bona fide line of questioning, and I'm heartened that you're thinking in the same direction because frankly, this is the conclusion that I have moved toward as we have gotten more and more data. Initially, as I said in Monuments, in my book, The Monuments of Mars. And by the way, I'm going to give a couple of commercials tonight for 800 numbers because I think it's vital that people document the history of this, that they read the documentation, which my book is, you know, several hundred pages and thousands of footnotes and specific references in order to understand the backdrop against which these images are now going to be or not to be taken.
+
+[01:19:30] Art Bell:  
+Yes.
+
+[01:19:31] Richard C. Hoagland:  
+So I will give out at the end of this hour when you give me a little warning an 800 number, and I will do that a couple more times more frequently than I normally do because it's critical people do their own homework and come up to speed on this before it hits the you know what. The issue of are they protecting us from ourselves? Are they protecting us from knowledge that we are not the first?
 
 [01:19:52] Art Bell:  
 Yes.
 
 [01:19:52] Richard C. Hoagland:  
-That we are heir to an extraordinary legacy. Yes. If they would let us know that some incredible catastrophe has overwhelmed previous cycles of civilization.
+That we are heir to an extraordinary legacy.
+
+[01:19:56] Art Bell:  
+Yes.
+
+[01:19:56] Richard C. Hoagland:  
+If they would let us know that some incredible catastrophe has overwhelmed previous cycles of civilization.
 
 [01:20:04] Art Bell:  
 Yes.
@@ -1880,7 +1904,13 @@ All right, Richard, hold on. We're at the top of the hour. In the markets where 
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [02:47:35] Art Bell:  
-The easiest way to tell you about a product is to tell you what it did for me. Play. See Snappy for yourself and discover the company behind this amazing technology. They're on the web now at `www.play.com`. That's P-L-A-Y dot com. All right. While I'm trying to have enough classes, you're not to play an April Fool's joke on you. My guest is Richard C. Hoagland, and for sure he's not joking. But I do have a couple of questions for you, Richard. Sure. Michael in Arlington, Virginia, writes the following: Hoagland is simply wrong in his reading of the New Mexico constitutional provisions. The two provisions he cites, referring to a judge's or twelve citizens' power to convene a grand jury, must be read together. I.e., there still must be a showing of a capital, felonious, or notorious offense before any grand jury could be convened. Now, hold on before you answer that, because another fax comes in saying, Art, Richard has obvious beliefs in a super secret, all powerful society. I find it a real dichotomy in Richard's logic. Such a society would easily control the governor and prosecutors in New Mexico, successfully derailing any legitimate grand jury hearing,
+The easiest way to tell you about a product is to tell you what it did for me. Play. See Snappy for yourself and discover the company behind this amazing technology. They're on the web now at `www.play.com`. That's P-L-A-Y dot com. All right. While I'm trying to have enough classes, you're not to play an April Fool's joke on you. My guest is Richard C. Hoagland, and for sure he's not joking. But I do have a couple of questions for you, Richard.
+
+[02:48:07] Richard C. Hoagland:  
+Sure.
+
+[02:48:09] Art Bell:  
+Michael in Arlington, Virginia, writes the following: Hoagland is simply wrong in his reading of the New Mexico constitutional provisions. The two provisions he cites, referring to a judge's or twelve citizens' power to convene a grand jury, must be read together. I.e., there still must be a showing of a capital, felonious, or notorious offense before any grand jury could be convened. Now, hold on before you answer that, because another fax comes in saying, Art, Richard has obvious beliefs in a super secret, all powerful society. I find it a real dichotomy in Richard's logic. Such a society would easily control the governor and prosecutors in New Mexico, successfully derailing any legitimate grand jury hearing,
 
 [02:49:05] Richard C. Hoagland:  
 And that, that is an important fact. I think that this factor is confusing what we have posited exists in the agency in NASA with what exists in the state government of New Mexico.
@@ -2447,7 +2477,13 @@ Yeah. Well, I don't have to do that tonight. Thank goodness.
 No. No, that's right. We'll be back. East of the Rockies, you're on the air with Richard C. Hoagland.
 
 [03:23:13] Caller 20:  
-Yes, Mr. Hoagland, I heard you talking about Santiago, Chile, electrogravitic machines on the STS-80 video. Now that's at 33 degrees, and I've heard you talk about Phoenix, Arizona, Baghdad, Iraq, and I know you're aware that John F. Kennedy was killed in Dallas, Texas, at 33 degrees. That's right. What is it about 33 degrees?
+Yes, Mr. Hoagland, I heard you talking about Santiago, Chile, electrogravitic machines on the STS-80 video. Now that's at 33 degrees, and I've heard you talk about Phoenix, Arizona, Baghdad, Iraq, and I know you're aware that John F. Kennedy was killed in Dallas, Texas, at 33 degrees.
+
+[03:23:35] Richard C. Hoagland:  
+That's right.
+
+[03:23:36] Caller 20:  
+What is it about 33 degrees?
 
 [03:23:38] Richard C. Hoagland:  
 Well, in the Masonic tradition, thirty third degree is the highest degree possible. It kind of opens the door to the inner sanctum of secrets. In terms of the physics, the hyperdimensional model, which is where I think all the secret society stuff stems from, in terms of ancient handed down information, 33 is a number of turns in the tetrahelix model of DNA, which is why it was important in the beginning. The DNA is kind of like an antenna that decodes information from higher dimensions into three dimensions, and basically sets the parameters for whatever organism is going to be produced. The 33 is a number of turns in a given length of that code, which defines who we are as human beings.

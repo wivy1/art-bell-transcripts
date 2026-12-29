@@ -26,7 +26,7 @@ Well, look, I always play the devil's advocate as well.
 Well, you want me to be-
 
 [00:01:20] Chris Ruddy:  
-That's the job of- that's the job of a press.
+That's the job of- that's the job of a pre- a free press.
 
 [00:01:22] Art Bell:  
 You want me- You want me to be the conspiratorial guy? I can do that.
@@ -692,10 +692,10 @@ Utilizes the you know approximately yeah it plugs right into your wall outlet so
 Yeah, but by the time it gets out to the electromagnet, it's stepped up to I think around 200 volts.
 
 [00:44:32] Art Bell:  
-200 volts. Wow. So that gets to be a very serious electromagnet. No question about that. All right, so that the top switch applies the power to the electromagnet. Yeah.
+200 volts. Wow. So that gets to be a very serious electromagnet. No question about that. All right, so that the top switch applies the power to the electromagnet.
 
-[00:44:45] Steven Gibbs:  
-Yeah.
+[00:44:44] Steven Gibbs:  
+Yeah. Yeah.
 
 [00:44:45] Art Bell:  
 All right, the middle switch. Does what?
@@ -1279,11 +1279,17 @@ Yeah, yeah. Like Nexus, Fate, and Alternate Perceptions.
 [01:14:07] Art Bell:  
 I see. Is your device UL approved?
 
-[01:14:22] Steven Gibbs:  
-Yeah, it's- yeah, I approved it.
+[01:14:15] Steven Gibbs:  
+Yeah, it's- yeah, it's- yeah, it's- yeah, I approved it.
 
 [01:14:22] Art Bell:  
-Oh, Steven, you know, do you know what the lost? Do you know that when you have a device that you plug directly into the wall, that you don't use a little step-down transformer, you've got to have a UL approval. But and you get a little sticker there on the back says UL approved, or it's on a cord. A lot of times when you buy something, your device is not necessarily UL approved.
+Oh God, Steven, you know, do you know, do you know what the law's- Do you know that when you have a device that you plug directly into the wall,
+
+[01:14:30] Steven Gibbs:  
+Yeah.
+
+[01:14:30] Art Bell:  
+That you don't use a little step-down transformer, you've got to have a UL approval. But and you get a little sticker there on the back says UL approved, or it's on a cord. A lot of times when you buy something, your device is not necessarily UL approved.
 
 [01:14:44] Steven Gibbs:  
 Yeah, no, not necessarily. No.
