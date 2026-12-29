@@ -374,7 +374,7 @@ Who is the first guy who would encounter cases of radiation poisoning on the pol
 The doctor. Yes, of course.
 
 [00:20:53] Richard C. Hoagland:  
-He's the one treating them with these stopgap measures. Why do you think he doesn't want to come home? Because if he comes home, they'll put him in a sealed room and throw away the key. Whereas if he's at the pole, he has freedom for five months, and maybe somebody doesn't want him talking, so they're flying airplanes in to pick him up against his own wishes. This thing just gets stranger.
+He's the one treating them with these stopgap measures. Why do you think he doesn't want to come home? Because if he comes home, they'll put him in a sealed room and throw away the key. Whereas if he's at the pole, he has freedom for five months, and maybe somebody doesn't want him talking, so they're flying airplanes in to pick him up against his own wishes. This thing just gets stranger and stranger.
 
 [00:21:18] Art Bell:  
 It is- it's stranger and stranger. You're right. What in the hell is going on down there? We're certainly not getting- we're not getting the straight story, you know, from people who are down there, and I don't really expect we will. It may even be that the majority of them don't know what's going on.

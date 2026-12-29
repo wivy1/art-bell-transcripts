@@ -722,10 +722,10 @@ Well, 30 and 30 is 60. Plus 10 is 70. Plus 10 is 80. Right?
 Yep.
 
 [01:05:05] Art Bell:  
-And then 80 -
+And then -
 
 [01:05:08] Scott Flansburg:  
-Plus 5.
+80 plus 5?
 
 [01:05:09] Art Bell:  
 5\. 85. 89. 92.
@@ -1161,7 +1161,13 @@ That's true. Yes.
 Everything you said is possible, except for the number of passengers. So if you want to call that a coincidence, that's cool. But I really do think that whoever came up with this plan thought this out because these are religious based ideas and religion and calendars. You know, religion is just man trying to avoid the end of time of their own. You know, death. You know, so religion and time all come together. And I mean, why wouldn't they take the time to consider all these numbers? They have the people, they have the time, and they understand us. I mean, you know, we're English is the most dominant language on the planet, so it's not like we're a third world country.
 
 [01:54:58] Art Bell:  
-You talk about number patterns in the Bible, Scott. There are people doing, as you know, Bible code work. Now, if they're not using the number zero in their work, is it valid?
+Mm-hmm. You talk about number patterns in the Bible, Scott. There are people doing, as you know, Bible code work.
+
+[01:55:07] Scott Flansburg:  
+Mm-hmm.
+
+[01:55:07] Art Bell:  
+Now, if they're not using the number zero in their work, is it valid?
 
 [01:55:14] Scott Flansburg:  
 Well, zero, I believe, is the number that answers the question about a creator. You know, before there was one, there was none, and there were no-

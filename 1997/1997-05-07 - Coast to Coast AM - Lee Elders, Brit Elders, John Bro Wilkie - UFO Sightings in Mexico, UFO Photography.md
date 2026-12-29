@@ -584,7 +584,7 @@ And so the oh, that's a good point. And so you think if they cannot do anything 
 They certainly don't want to publicize it because every year they get large amounts of money to develop new fighter programs and bomber programs.
 
 [00:52:21] Art Bell:  
-Uh huh. Yep, that's all possible. Anyway, I mentioned Linda Moulton Howe before the bottom of the hour, and she was talking yesterday about this very strange organism, that's something between a plant and an animal, if you can believe that. And it lies dormant at the bottom of the sea or any water bed, and it is not brought to life, in effect, until a certain amount of pollutants, or ultraviolet radiation, or whatever, gets to it. When that gets to it, it's like it's a key that suddenly activates it. And I was wondering if there might be some relationship to maybe I watched this Robin Cook's Invasion too carefully the other day, but the premise was much the same. Did you two happen to see that?
+Uh huh. Yep, that's all possible. Anyway, I mentioned Linda Howe before the bottom of the hour, and she was talking yesterday about this very strange organism, that's something between a plant and an animal, if you can believe that. And it lies dormant at the bottom of the sea or any water bed, and it is not brought to life, in effect, until a certain amount of pollutants, or ultraviolet radiation, or whatever, gets to it. When that gets to it, it's like it's a key that suddenly activates it. And I was wondering if there might be some relationship to maybe I watched this Robin Cook's Invasion too carefully the other day, but the premise was much the same. Did you two happen to see that?
 
 [00:53:17] Lee Elders:  
 No, we missed it, unfortunately. But I heard it was a very good show.
@@ -755,16 +755,16 @@ Okay. Doing the same kind of things.
 That was a shuttle mission that from which some remarkable footage came. Yes.
 
 [01:13:26] John Bro Wilkie:  
-So through a long series of events, on June 28, 1995, I was reading a magazine article by a fellow named Bill Hamilton. Oh
+So through a long series of events, on June 28, 1995, I was reading a magazine article by a fellow named Bill Hamilton.
 
 [01:13:36] Art Bell:  
-Yes,
+Oh yes.
 
 [01:13:37] John Bro Wilkie:  
 He was on your show a couple weeks ago.
 
 [01:13:39] Art Bell:  
-We all know Bill.
+Right. We all know Bill.
 
 [01:13:40] John Bro Wilkie:  
 Now, in his article, he was referring to the same objects that I had been seeing. He called his article "Sky Dancer." The difference is, I'm in the San Fernando Valley, and the article subjects were from Antelope Valley, approximately 15 miles, 20 miles to the north of us.
@@ -1217,10 +1217,10 @@ And I'm saying that the triangle. I have a theory about that, and as you know, s
 And you think this is has something to do with God or?
 
 [01:33:56] Caller 4:  
-Yes. The devil.
+Yes.
 
-[01:33:57] Art Bell:  
-I see. All right. Well, how do you two react when you hear about? When you hear about the religious angle, how do you guys react to that?
+[01:33:56] Art Bell:  
+The devil? I see. All right. Well, how do you two react when you hear about? When you hear about the religious angle, how do you guys react to that?
 
 [01:34:06] Brit Elders:  
 I don't know that it plays into it too much, other than creation, exists in everything as far as I'm concerned. And you have to take this on a very, very personal level because everyone's religion is different. So I have a tough time attaching any religious aspect to it. There's not enough communication going on with E.T.s to attach anything to it.

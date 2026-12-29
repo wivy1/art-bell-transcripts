@@ -1219,8 +1219,14 @@ Yes.
 [01:45:08] Howard Storm:  
 So when it was over, I was like really relieved, and it was like, "Boy, I never want to do that again. Whatever you do, don't show me my life."
 
-[01:45:17] Art Bell:  
-I'm not looking forward to it myself. Yeah. I mean, there are things that I know that I'm not going to want to review.
+[01:45:19] Art Bell:  
+I'm not looking forward to it myself.
+
+[01:45:21] Howard Storm:  
+Yeah.
+
+[01:45:21] Art Bell:  
+I mean, there are things that I know that I'm not going to want to review.
 
 [01:45:25] Howard Storm:  
 Yeah. And they said, "Do you have any questions?" And I went like, "Questions?" I said, "I've got about a million questions." And they said, "Go ahead, ask anything you want." So, I had the most wonderful experience of asking questions, and they would answer everything I asked. And they were very kind teachers because the things that I asked, they would try and explain it in a way that I could understand. And of course,

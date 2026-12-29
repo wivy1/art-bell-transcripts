@@ -29,7 +29,13 @@ Which was?
 Jacques Villeneuve would be the Formula One world champion, and he is.
 
 [00:19:13] Art Bell:  
-Well, you know, we're getting close to the time, Dave, where we will pull out the predictions from the Bell family vault and begin doing new predictions. That occurs generally on this program between Christmas and the New Year. Yours will be the first reviewed, and it'll get a ding, ding, ding, ding. All right, thank you. All right, anything else?
+Well, you know, we're getting close to the time, Dave, where we will pull out the predictions from the Bell family vault and begin doing new predictions. That occurs generally on this program between Christmas and the New Year. Yours will be the first reviewed, and it'll get a ding, ding, ding, ding.
+
+[00:19:35] Caller 1 (Dave):  
+All right, thank you.
+
+[00:19:36] Art Bell:  
+All right, anything else?
 
 [00:19:39] Caller 1 (Dave):  
 That should do it.
@@ -1057,20 +1063,32 @@ And where would you respond to? And which way would you be pointing? Anything wi
 [01:22:08] Art Bell:  
 China.
 
-[01:22:12] Edward A. Dames:  
+[01:22:09] Edward A. Dames:  
 That's right.
 
-[01:22:12] Art Bell:  
-So, so we pull out. We pull out.
+[01:22:10] Art Bell:  
+So, so-
 
-[01:22:15] Edward A. Dames:  
-Yeah. What?
+[01:22:13] Edward A. Dames:  
+We pull out.
+
+[01:22:15] Art Bell:  
+We'd pull out.
+
+[01:22:16] Edward A. Dames:  
+Yeah. What- what would you respond?
 
 [01:22:16] Art Bell:  
-What would you do? Leave the South Koreans to fight their own battles.
+Leave the South Koreans to fight their own battles.
 
-[01:22:19] Edward A. Dames:  
-There wouldn't be a battle. In other words, we'd fight a ground war. We'd fight a ground war for so long, but if we couldn't retaliate with weapons of mass destruction, because you'd be bombing a bunch. All the military would be piled up on the borders. All you'd have left is is skinny civilians up north.
+[01:22:20] Edward A. Dames:  
+There wouldn't be a battle.
+
+[01:22:22] Art Bell:  
+In other words-
+
+[01:22:23] Edward A. Dames:  
+We'd fight- we'd fight a ground war. We'd fight a ground war for so long, but if we couldn't retaliate with weapons of mass destruction, because you'd be bombing a bunch. All the military would be piled up on the borders. All you'd have left is is skinny civilians up north.
 
 [01:22:36] Art Bell:  
 All right, Major Ed Dames, PSI TECH's Ed Dames is my guest. When we come back, we're getting close to the discontinuity.

@@ -380,13 +380,13 @@ Lloyd, how close to this do you think we are?
 I think it's close enough so people ought to just take stock of themselves and say, you know, how am I doing? You know, am I the kind of a person that I'm going to like myself for how I've lived my life? And am I? I'm not talking about just being good. I'm talking about is my life a test? Like some of these people out there say, it is. Like everybody in the world that's religious, they say it's a test. If it's really a test, do I want to take the test? I like what the Islamics say. You know, it doesn't have anything about accepting Muhammad. It just has to do with a personal relationship with the Creator. I believe in that. I think they're right, and I'm a Christian, and I have the same belief.
 
 [00:29:20] Art Bell:  
-For those who believe that God helps those who help themselves,
+All right. For those who believe that God helps those who help themselves-
 
 [00:29:25] Lloyd Stewart Carpenter:  
-No, I think -
+No, I think in this situation God's standing back and watching what's happening.
 
 [00:29:25] Art Bell:  
-No. But hear me out, Lloyd. Lloyd. Lloyd. Lloyd. Lloyd. Lloyd. Hear me out. For those who believe that God helps those who help themselves, there are going to be safer places on Earth to be if something like this occurs. Where are those, and how much safer?
+No, but hear me out. Hear me- hear- Lloyd. Lloyd. Lloyd. Lloyd. Lloyd. Hear me out. For those who believe that God helps those who help themselves, there are going to be safer places on Earth to be if something like this occurs. Where are those, and how much safer?
 
 [00:29:44] Lloyd Stewart Carpenter:  
 Well, I would call this an equal opportunity cataclysm. But if you were trying to find a place that would be a bit safer, you don't want to be in California or in anywhere on the coast. I think probably the safest place in the United States of America to live would be probably northern Oklahoma. You would just probably just die from the drought.
@@ -2089,11 +2089,14 @@ This is Rick from Virginia, and I was calling regarding where you'd mentioned ea
 [02:18:31] Art Bell:  
 Oh,
 
-[02:18:31] Caller 5 (Rick):  
-Right. And
+[02:18:31] Kevin Mitnick:  
+Right.
 
-[02:18:32] Kevin Mitnick:  
-Well, you want to be with people spoofing and change your voice to a woman.
+[02:18:31] Caller 5 (Rick):  
+And, well, Art, by the way-
+
+[02:18:33] Kevin Mitnick:  
+Do you want to be able to call people spoofing and change your voice to a woman?
 
 [02:18:37] Caller 5 (Rick):  
 Right. Right. Well, by the way, Art, regarding you calling some of the South African numbers, I have a. Is your email the same as always?

@@ -1181,7 +1181,7 @@ Well, I'm not worried overall that we're going to build a superintelligent creat
 That's getting awfully close to creation itself, in a way, isn't it?
 
 [01:00:56] Mark Pesce:  
-I'm not sure if it's creation so much as it's us learning. Really, what this is is a process of learning about ourselves, and the more that we learn about ourselves, the more we can express it in external forms.
+I'm not sure if it's creation so much as it's us learning. Really, what this is is a process of learning about ourselves, and the more that we learn about ourselves, the more we can express it in external forms, in the computer.
 
 [01:01:07] Art Bell:  
 Yeah, but Mark, see, if you have created something capable of emotional decision-making and consciousness, then you've created a being. You created-
@@ -1418,7 +1418,13 @@ And be fruitful,
 And be fruitful, and so that within 72 hours, everything would become gray goo.
 
 [01:24:40] Mark Pesce:  
-Everything would become copies of that one thing. It would be as a superbug swept the surface of the Earth. Do we- the technology for creating something like that cannot be more than about 10 to 15 years away, because we're simply too close to it right now.
+Everything would become copies of that one thing. It would be as if a superbug swept the surface of the Earth.
+
+[01:24:50] Art Bell:  
+Do we-
+
+[01:24:51] Mark Pesce:  
+The technology for creating something like that cannot be more than about 10 to 15 years away, because we're simply too close to it right now.
 
 [01:25:00] Art Bell:  
 Oh really?
@@ -2327,10 +2333,10 @@ On materialism, not on consumption, because we will still be consuming things, b
 Designs. We'll be consuming designs. That's an interesting concept. So then everything we know about, oh, money and the way everything is transacted, all of that is going to change, isn't it?
 
 [02:37:00] Mark Pesce:  
-I believe so. Yes. Yes.
+I believe so. Yes.
 
-[02:37:02] Art Bell:  
-That's no minor change. All right. Bottom of the hour. I'm going to try much harder to be good and get to the phones. Oh, there goes the international line. Don't forget the international line. 800-893-0903.
+[02:37:01] Art Bell:  
+Yes. That's no minor change. All right. Bottom of the hour. I'm going to try much harder to be good and get to the phones. Oh, there goes the international line. Don't forget the international line. 800-893-0903.
 
 [02:38:29] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
@@ -3037,8 +3043,8 @@ But at some point, nanotechnology, for example, would allow a virtual duplicatio
 [03:37:36] Mark Pesce:  
 In the twinkling of an eye.
 
-[03:37:39] Art Bell:  
-So then, how do we separate ourselves from God at that point?
+[03:37:37] Art Bell:  
+So then how- In a twinkling of an eye. So then, how do we separate ourselves from God at that point?
 
 [03:37:42] Mark Pesce:  
 Well, you have to, I think, be careful about psychological ego inflation. That's probably going to be one of the major psychiatric disorders of a nanotechnology world.

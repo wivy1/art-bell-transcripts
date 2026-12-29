@@ -831,10 +831,28 @@ You have seven children.
 Yes.
 
 [01:02:31] Art Bell:  
-Wow. Four of them were out there. How old were they? Are they?
+Wow.
+
+[01:02:32] Sue Watson:  
+Yeah.
+
+[01:02:32] Art Bell:  
+Four of them were out there. How old were they? Are they?
 
 [01:02:35] Sue Watson:  
-I'm trying to remember. Seven years ago, they were anywhere from 22 years to 11 years.
+I'm trying to remember.
+
+[01:02:36] Art Bell:  
+No, were they?
+
+[01:02:37] Sue Watson:  
+Seven years ago,
+
+[01:02:38] Art Bell:  
+Yeah.
+
+[01:02:38] Sue Watson:  
+They were anywhere from 22 years to 11 years.
 
 [01:02:41] Art Bell:  
 Oh, so there were some good observers there. And when the rest of you got together, you know, as a family afterwards, and obviously you're going to talk about this a little bit, right in the beginning at least.
@@ -977,10 +995,22 @@ Yes, but you see, Peter. Though this kind of story, you would think, as we move 
 Absolutely, and when you look at the tripe that they trump up into these stories that we see night after night after night that mean absolutely nothing and do nothing constructive for the American people or their nation, I agree with you. Something like the Phoenix Lights, they yawn and go back to sleep, and in that case, it's very important to understand that it wasn't a case of the press failing to cover it. It was a case of the press refusing to cover it. For example, you mentioned the press. Friday morning, the 14th of March, 1997, I spent hours calling every newspaper that I could think of off the top of my head in the United States, all the papers in Seattle, the Los Angeles Times. I called the Arizona Republic. I called newspapers on the East Coast, the New York Times. My phone bill shows these calls clearly. Nobody was interested. Nobody, absolutely nobody returned my calls. What in heaven's name is going on, Art? This is unbelievable. And I would hearken back to what to our last witness, Sue Watson, very clear thinker. I don't think she really communicated to the audience as clearly as she could how big that object was above her house. It was five widths of her fist side by side above her head, between 100 and 120 times the diameter of a full moon. That was the width of the object.
 
 [01:16:21] Art Bell:  
-Well, you know what? It did come through to me the minute she said that her children were waving. That did the trick for me because you don't do that until you're close enough that you think you can see someone through a little window, or someone if they were looking could see you that close. That's just the normal human reaction. You don't wave until it's that close. Yep.
+Well, you know what? It did come through to me the minute she said that her children were waving. That did the trick for me because you don't do that until you're close enough that you think you can see someone through a little window, or someone if they were looking could see you that close.
+
+[01:16:39] Peter Davenport:  
+Yeah.
+
+[01:16:39] Art Bell:  
+That's just the normal human reaction. You don't wave until it's that close.
+
+[01:16:42] Peter Davenport:  
+Yep.
+
+[01:16:43] Art Bell:  
+So.
 
 [01:16:44] Peter Davenport:  
-So that's right. It and we have reason to believe that that object may have been at about 10,500 feet above their head.
+That's right. It and we have reason to believe that that object may have been at about 10,500 feet above their head.
 
 [01:16:53] Art Bell:  
 Then it would have been monstrous.

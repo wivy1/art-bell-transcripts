@@ -311,10 +311,16 @@ Well, no. It starts with Ooga, ooga, ooga. That's how it starts out, and then th
 Is it ooga-chaka, ooga-chaka, ooga-chaka?
 
 [00:36:00] Caller 6:  
-Like that.
+Something like that.
 
 [00:36:01] Art Bell:  
-The ooga-chaka. Well, then I know what it is. Huh. So I'll dredge it out and play it for you before the night ends.
+The ooga-chaka. Well, then I know what it is.
+
+[00:36:03] Caller 6:  
+Uh-huh.
+
+[00:36:05] Art Bell:  
+So I'll dredge it out and play it for you before the night ends. How's that?
 
 [00:36:10] Caller 6:  
 Okay. And I wanted to tell you too. I hope you and your wife have better health.
@@ -1055,7 +1061,13 @@ Exactly, I start diverting from A and C to B. I'm you know filtering people from
 So at this point, you're probably having to actually call people back up.
 
 [01:23:55] Richard Picciotto:  
-Yeah, well, you know, and that's exactly what happened. Some people were coming up, some people were waiting to go down. I know, I know. You know, some horrendous stories that I, you know, that I could go into. How a company split because, you know, some of them tried to go down. You know, same company was on the 15th floor, almost to the 15th floor. So they didn't want to go back up to the 16th to go down. So they're going to, you know, they're waiting for the 15th for that to clear out. But if they would have went to the 16th, which a company split, one of the companies I know split, and some guys, you know, ran up to 16 and ran across on 16 to get to B, and then went down B. And you know, when I'm talking about company, I'm talking about a company of firemen,
+Yeah, well, you know, and that's exactly what happened. Some people were coming up, some people were waiting to go down.
+
+[01:24:01] Art Bell:  
+Ay yi yi.
+
+[01:24:02] Richard Picciotto:  
+You know, some horrendous stories that I, you know, that I could go into. How a company split because, you know, some of them tried to go down. You know, same company was on the 15th floor, almost to the 15th floor. So they didn't want to go back up to the 16th to go down. So they're going to, you know, they're waiting for the 15th for that to clear out. But if they would have went to the 16th, which a company split, one of the companies I know split, and some guys, you know, ran up to 16 and ran across on 16 to get to B, and then went down B. And you know, when I'm talking about company, I'm talking about a company of firemen,
 
 [01:24:41] Art Bell:  
 Right?
@@ -2132,7 +2144,13 @@ East of the Rockies, you're on the air with the chief. Hello. East of the Rockie
 Good morning. I've heard stories where Bush has kind of ignored warnings about hijacking. And I'm wondering, do you think he's partly to blame because he didn't do more to get the security better in the airports before the attack happened?
 
 [02:39:29] Art Bell:  
-All right. Let's take that question, Chief. A tough one. Yeah. It's a tough one. I mean, look, the warnings go back to the last administration, really, and then now apparently to this administration too. How are you digesting this present controversy, you know where we are with it right now?
+All right. Let's take that question, Chief. A tough one.
+
+[02:39:33] Richard Picciotto:  
+Yeah.
+
+[02:39:33] Art Bell:  
+It's a tough one. I mean, look, the warnings go back to the last administration, really, and then now apparently to this administration too. How are you digesting this present controversy, you know where we are with it right now?
 
 [02:39:51] Richard Picciotto:  
 Personally, I think it's spin. It's political spin is what's going on. There are warnings and there are threats coming every day, hundreds if not thousands of threats a day. There are people that have to put some kind of they have to put them in some kind of order and put some kind of validity on every threat. I mean, if some crackpot calls up and says that there's a bomb on this place, that place, or the other place, do we just close that place down? New York City yesterday, they closed down the Brooklyn Bridge for hours because there was a threat of a bomb. Now I don't know what the validity of it was, but obviously it was pretty, you know, pretty good. Yeah, it's not true. New York City gets threats daily. They must just New York City gets hundreds of threats a day. I mean, if terrorist knows that they can destroy a country just by making threats, you know, they'll make phone calls every day, and they do. You know, we have agencies. Do things get? I don't think Bush or anyone in our government, and I hope not, intentionally knew that this was happening and says, "Well, I'm just going to let it happen or I'm going to ignore it." I think it's just, you know, based on the volume of threats that we get, you know, it was, unfortunately, it was you know it wasn't you know it's easy to Monday morning quarterback to say after all you know this threat should have been taken seriously. I know. Well, every threat should be taken seriously, but when there's thousands of them a day, you have to somehow rate them. And you know, if you get a threat from an from someone who you know who's inside on you know a double agent, you take that a lot more seriously than an anonymous phone call.

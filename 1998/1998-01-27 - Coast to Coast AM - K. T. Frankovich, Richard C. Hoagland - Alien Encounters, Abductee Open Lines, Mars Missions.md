@@ -458,7 +458,13 @@ Ah, was there with my brother and my cousin, and we had gone into the back, up n
 I don't know the area, but near a dam.
 
 [00:15:02] Caller 5 (Pete):  
-Yeah, yeah, it's up there. It's a big. It's like a big wildlife. It's a big state park outside Allegheny State Park. It's pretty big. And what had happened was we went hiking back into where the forest rangers area was, and there's a place back there called Carl Seemo's Rock. And this was on a Sunday night, and it was approximately just before dusk. The sun was just starting to set, and we were sitting there, and you know we were young and dumb, but we were we had a few beers. And the reason why I didn't think nothing of anything until over the last few years, as I gotten older. Okay, I'm 40 now. This happened when I was 16. Right. Okay. What had happened was we were all sitting there, and we had the fire going, and we were talking and whatever you do when you're camping out like that, and all of a sudden we looked up and it was pretty decent night out, and the sun hadn't quite gone down, but this thing, it was like huge. It looked like a domino, a giant domino.
+Yeah, yeah, it's up there. It's a big. It's like a big wildlife. It's a big state park outside Allegheny State Park. It's pretty big. And what had happened was we went hiking back into where the forest rangers area was, and there's a place back there called Carl Seemo's Rock. And this was on a Sunday night, and it was approximately just before dusk. The sun was just starting to set, and we were sitting there, and you know we were young and dumb, but we were we had a few beers. And the reason why I didn't think nothing of anything until over the last few years, as I gotten older. Okay, I'm 40 now. This happened when I was 16.
+
+[00:15:39] Art Bell:  
+Right.
+
+[00:15:40] Caller 5 (Pete):  
+Okay. What had happened was we were all sitting there, and we had the fire going, and we were talking and whatever you do when you're camping out like that, and all of a sudden we looked up and it was pretty decent night out, and the sun hadn't quite gone down, but this thing, it was like huge. It looked like a domino, a giant domino.
 
 [00:16:03] Art Bell:  
 All right, I can picture that.
@@ -908,8 +914,18 @@ Right. No point of reference whatsoever. So this is what you're fighting mentall
 Understood.
 
 [00:40:30] K. T. Frankovich:  
-At that time, when he did that, something caught my eye, my peripheral vision eyes. I caught the glimpse of something moving, and I looked to the tree next to him. Right. In that tree, there was the strangest creature I have ever seen in all my life. Now, the creature's head was not turned towards me. The creature's head was away from me in the opposite direction, so I could not see it. I could only see the body. Right.
+At that time, when he did that, something caught my eye, my peripheral vision eyes. I caught the glimpse of something moving, and I looked to the tree next to him.
 
+[00:40:43] Art Bell:  
+Right.
+
+[00:40:44] K. T. Frankovich:  
+In that tree, there was the strangest creature I have ever seen in all my life. Now, the creature's head was not turned towards me. The creature's head was away from me in the opposite direction, so I could not see it. I could only see the body.
+
+[00:41:01] Art Bell:  
+Right.
+
+[00:41:02] K. T. Frankovich:  
 My first thought, and this is when I really became aware of thinking thoughts. My first thought was, "That's a possum," and then I stood there staring at it, and I said, "No, this is not a possum. This fur is too long. This fur is too fine, and this fur is way too thick. And the body is all wrong for a possum. It was a very full body. It moved slowly, as you would think of a sloth moving, a very slow movement.
 
 [00:41:41] Art Bell:  
@@ -936,7 +952,13 @@ Long hair.
 [00:42:44] K. T. Frankovich:  
 Very shiny looking fur, very healthy looking, very, very thick, very thick.
 
-I can remember standing there and thinking, move your head, move your head, so I can see you. I wanted to see the head very badly. Right. I didn't see any tail, and I could not see any paws. I was looking for paws. I could not see them because the body blocked it. At that, while I was standing there observing this, something very strange happened next. And I want to reiterate to everybody that it is my instinct to stand there and observe. It would not have been my reaction to leave under any circumstance.
+I can remember standing there and thinking, move your head, move your head, so I can see you. I wanted to see the head very badly.
+
+[00:42:58] Art Bell:  
+Right.
+
+[00:42:58] K. T. Frankovich:  
+I didn't see any tail, and I could not see any paws. I was looking for paws. I could not see them because the body blocked it. At that, while I was standing there observing this, something very strange happened next. And I want to reiterate to everybody that it is my instinct to stand there and observe. It would not have been my reaction to leave under any circumstance.
 
 [00:43:28] Art Bell:  
 Would have been mine. Get out of there quick.
@@ -948,13 +970,25 @@ Well, it wasn't mine.
 All right, so you stood there and-
 
 [00:43:34] K. T. Frankovich:  
-I had no thought of it, no conscious thought whatsoever. The next thing I found myself doing was tugging both leashes. The dogs stood up immediately, and I turned and kept on walking as if nothing had occurred. Now, when I took about fifteen steps away from this sight, I stopped dead cold in my tracks. In fact, I said out loud, "I hope you can swear on this program." I said, "What the hell was I looking at?" You can say that. Thank you. At that point, I tugged both leashes and I ran back as fast as I could with the dogs, and they were very excited because they were running. Right. Now it was my intention when I got back there to sit down on the ground, because if you're familiar with observing wildlife, this is an action which is not aggressive. Right. You want to be still and.
+I had no thought of it, no conscious thought whatsoever. The next thing I found myself doing was tugging both leashes. The dogs stood up immediately, and I turned and kept on walking as if nothing had occurred. Now, when I took about fifteen steps away from this sight, I stopped dead cold in my tracks. In fact, I said out loud, "I hope you can swear on this program." I said, "What the hell was I looking at?"
 
-[00:44:34] Art Bell:  
-Right,
+[00:44:08] Art Bell:  
+You can say that.
 
-[00:44:35] K. T. Frankovich:  
-And if you think of this from the aliens' point of view, I had to look very intimidating. Here I had these two huge black dogs with me. I'm bigger than it is, and I want to come back for more. So I rationalized very quickly. The best thing to do was to go back. If he was there, sit down on the ground.
+[00:44:09] K. T. Frankovich:  
+Thank you. At that point, I tugged both leashes and I ran back as fast as I could with the dogs, and they were very excited because they were running.
+
+[00:44:20] Art Bell:  
+Right.
+
+[00:44:20] K. T. Frankovich:  
+Now it was my intention when I got back there to sit down on the ground, because if you're familiar with observing wildlife, this is an action which is not aggressive.
+
+[00:44:32] Art Bell:  
+Right. You want to be still and-
+
+[00:44:34] K. T. Frankovich:  
+Right, and if you think of this from the aliens' point of view, I had to look very intimidating. Here I had these two huge black dogs with me. I'm bigger than it is, and I want to come back for more. So I rationalized very quickly. The best thing to do was to go back. If he was there, sit down on the ground.
 
 [00:45:00] Art Bell:  
 All right, and the dogs?
@@ -978,7 +1012,19 @@ Gone. Now, I thought to myself, no, it couldn't have gone very far. And I watche
 At this point, you could have set them loose.
 
 [00:45:25] K. T. Frankovich:  
-Yes, but I didn't want to. I wanted them with me. I'm no fool. Right. Even though they're sleeping attack dogs, I'm still no fool. They both sat down immediately, laid down on the ground, put their heads down. So my, I knew I was on top of it. It was right there.
+Yes, but I didn't want to. I wanted them with me.
+
+[00:45:28] Art Bell:  
+Right.
+
+[00:45:28] K. T. Frankovich:  
+I'm no fool.
+
+[00:45:30] Art Bell:  
+Right.
+
+[00:45:31] K. T. Frankovich:  
+Even though they're sleeping attack dogs, I'm still no fool. They both sat down immediately, laid down on the ground, put their heads down. So my, I knew I was on top of it. It was right there.
 
 [00:45:44] Art Bell:  
 Still there,
@@ -2231,7 +2277,13 @@ Given that Bill was a nice boy tonight, and given that his jaw muscles are worki
 Absolutely, beyond my understanding, Richard.
 
 [02:21:17] Richard C. Hoagland:  
-You got the program, run it yourself, Art. The numbers that I cannot lie.
+You got the program, run it yourself, Art. The numbers-
+
+[02:21:21] Art Bell:  
+That I can do.
+
+[02:21:21] Richard C. Hoagland:  
+-cannot lie.
 
 [02:21:22] Art Bell:  
 That I can do. Wildcard line, you're on the air with Richard C. Hoagland. Hello.

@@ -914,7 +914,7 @@ Well, people that tends to get people's attention. It can solve your problem. So
 Oh, you can even do better than that. Under current laws, you can sell electricity
 
 [00:57:11] Art Bell:  
-Back to the company.
+Yes. Back to the company?
 
 [00:57:12] Richard Perez:  
 That's right, and you can have your solar winding up being used in your neighbor's house and the house down the way, and so on.
