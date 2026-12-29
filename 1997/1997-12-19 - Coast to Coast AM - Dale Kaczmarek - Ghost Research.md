@@ -551,7 +551,13 @@ Was she in any way disturbed psychologically? Do you know?
 We don't know that for a fact. We do know that this happened during a holy time, around Easter. These things seem to culminate around times of very holiness, Easter, Christmas, etc. She was going to be coming into her first communion, confession. Probably a lot of, again, a lot of pressure put on her, and I think this kind of just was like the straw that broke the camel's back, and these things began happening. The baseline of this whole thing was they had to tear the house down completely. It was deemed unsafe to live in. People were given a settlement. They moved elsewhere because
 
 [01:16:23] Art Bell:  
-There are laws, aren't there, in many states that if you have a haunted house, you must, in a sale, disclose that to buyer, or you've not made a deal.
+There are laws, aren't there, in many states that-
+
+[01:16:26] Dale Kaczmarek:  
+Exactly.
+
+[01:16:27] Art Bell:  
+If you have a haunted house, you must, in a sale, disclose that to buyer, or you've not made a deal.
 
 [01:16:33] Dale Kaczmarek:  
 Nyack, New York, perfect example of that. The woman had moved into a house, put on a deposit. Later, found out the house was inhabited by no more than six or seven different ghosts.

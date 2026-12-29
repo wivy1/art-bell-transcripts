@@ -543,10 +543,16 @@ Wow, that's simply amazing.
 A wonderful thing, but then you can look at the downside. Somebody who was, let's say, interested in destroying things using this sort of technology, could tag the particles so that they would attach to crops, and then on command could send a low-level radio signal that would destroy all the crops. You know, that would be the downside of that sort of technology.
 
 [01:10:49] Art Bell:  
-I've also heard that nanotechnology, for example, might be used to construct what would seem to be or would be very much like a virus that, for example, might go out and kill one specific race of people. That it could be-
+I've also heard that nanotechnology, for example, might be used to construct what would seem to be or would be very much like a virus that, for example, might go out and kill one specific race of people. That it could be that s-
 
 [01:11:04] Charles Shults III:  
-That this targeted virus scenario, yes, indeed, making machinery that has some processing power on that scale, you literally could make it go out, identify specific markers in cells, like specific types of traits, such as red hair or whatever you can imagine, and kill those people. And a targeted virus is a very real threat, and it's something that you have to know they've got to be working on.
+And this targeted virus scenario, yes, indeed.
+
+[01:11:07] Art Bell:  
+Yeah.
+
+[01:11:07] Charles Shults III:  
+Making machinery that has some processing power on that scale, you literally could make it go out, identify specific markers in cells, like specific types of traits, such as red hair or whatever you can imagine, and kill those people. And a targeted virus is a very real threat, and it's something that you have to know they've got to be working on.
 
 [01:11:28] Art Bell:  
 Are they working on it?

@@ -702,10 +702,16 @@ Yeah, that one. That one will make your head hurt a little bit.
 But that's good. There's nothing in the universe at all. The one that's very popular now is that the idea that there is some kind of an infinite sea, if you like, beyond our bubble, our expanding bubble universe, that there is a bigger, eternal cosmos, people sometimes say, just to have a different word, in which different bubbles go off at different places and different times,
 
 [01:31:36] Art Bell:  
-Bubbles of nothing
+Bubbles of nothing?
 
 [01:31:38] John Gribbin:  
-Of energy, yeah, which turns into matter and so on, and that removes the problem of the beginning by saying there never was one that the cosmos to use that word has always existed. That's very appropriate. I mean, you mentioned at the top of the program that I worked with Fred Hoyle. I don't know if people know that he died a couple of days ago, and this was one of his ideas: the idea of an eternal, expanding, infinite universe within which what we call the Big Bang was just a local event. So there are real possibilities that people investigate and probe, but of course we'll never, unless we build that time machine, we'll never be able to go to the Big Bang and see for sure which idea is correct.
+Of energy.
+
+[01:31:40] Art Bell:  
+Energy?
+
+[01:31:40] John Gribbin:  
+Yeah, which turns into matter and so on, and that removes the problem of the beginning by saying there never was one that the cosmos to use that word has always existed. That's very appropriate. I mean, you mentioned at the top of the program that I worked with Fred Hoyle. I don't know if people know that he died a couple of days ago, and this was one of his ideas: the idea of an eternal, expanding, infinite universe within which what we call the Big Bang was just a local event. So there are real possibilities that people investigate and probe, but of course we'll never, unless we build that time machine, we'll never be able to go to the Big Bang and see for sure which idea is correct.
 
 [01:32:21] Art Bell:  
 Professor, I again, I'm unable to grasp the concept that it has always been here. Now, if it's always been here, we sort of understand. I think we understand, don't we, by measuring quasars, how quickly everything is moving away from everything else. By now, if it's always been here, we should have long ago had nothing but black space about us, shouldn't we?

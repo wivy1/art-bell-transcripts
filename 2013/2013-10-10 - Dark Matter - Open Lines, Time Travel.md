@@ -526,7 +526,7 @@ Okay. All right. Well, this will do. All right. Well, first of all, I just want 
 Ah, the good old days. Yeah, old days actually.
 
 [00:40:07] Caller 10:  
-Yeah, they really were. Just a couple of things. Would like to hear something on the shroud sometime. I've heard something here a few months ago. A
+Yeah, they really were. Just a couple of things. Would like to hear something on the shroud sometime. I've heard something here a few months ago. They got some new-
 
 [00:40:21] Art Bell:  
 Shroud of Turin?
@@ -2410,25 +2410,25 @@ Hey, I thank you a lot. And oh, the other thing too, I'm going to try and do whi
 Stained. I always spill coffee on myself.
 
 [02:38:53] Caller 46:  
-I am going to try and move a paper or tip something over in the next hour.
+I am going to try and move a paper or tip something over in the next hour. And if it works, if it works...
 
-[02:38:59] Art Bell:  
-Anything, don't
+[02:39:00] Art Bell:  
+Don't tip anything over. I do that on my own.
 
-[02:39:00] Caller 46:  
-Anything. And if it works, if it works...
+[02:39:04] Caller 46:  
+Okay, I won't.
 
-[02:39:01] Art Bell:  
-I do that on my own.
+[02:39:05] Art Bell:  
+All right, I'll look for it.
 
-[02:39:05] Caller 46:  
-All right.
+[02:39:07] Caller 46:  
+Well, if it happens-
 
-[02:39:07] Art Bell:  
+[02:39:08] Art Bell:  
 I'll look for it.
 
-[02:39:08] Caller 46:  
-Well, if it happens, let people know.
+[02:39:09] Caller 46:  
+If it happens, let people know.
 
 [02:39:11] Art Bell:  
 It's your fault. That's what it'll be. Your fault.

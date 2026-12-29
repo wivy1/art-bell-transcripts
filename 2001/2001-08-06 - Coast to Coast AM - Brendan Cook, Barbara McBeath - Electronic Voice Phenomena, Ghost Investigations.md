@@ -1565,7 +1565,13 @@ All right, now this one. This one you should like. We were invited into a mortua
 A man in black walking past the room where they do
 
 [01:38:16] Brendan Cook:  
+Embalmings.
+
+[01:38:16] Barbara McBeath:  
 The embalmings.
+
+[01:38:17] Art Bell:  
+Mm-hmm.
 
 [01:38:17] Barbara McBeath:  
 He's been seen several times by different people that work there.

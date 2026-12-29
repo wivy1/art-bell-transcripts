@@ -293,10 +293,10 @@ Come on. Well, okay. I guess we can't avoid calling them that when they're in cr
 Is the face that appears up in image number 2, right a few hundred feet away.
 
 [00:14:39] Art Bell:  
-Holy crap. Here five days
+Holy crap.
 
 [00:14:40] Richard C. Hoagland:  
-Later.
+Appeared five days later.
 
 [00:14:41] Art Bell:  
 I just can't say the other thing. So holy crap. Richard, obviously...
@@ -665,16 +665,16 @@ Yeah. Now we come back to last night because five days after the Persian carpet,
 Soon, soon. You know, the collective is pretty smart, Richard, and a lot of people said it in a lot of different ways and believed a lot of different things. But again, in two hours or more, two and a half hours of taking calls, everybody collectively, no matter what they believed, said they felt it means soon.
 
 [00:27:14] Richard C. Hoagland:  
-I think it means real soon. So let's go back to the one that appeared last night, or the one that you heard about last night, the head,
+I think it means real soon. So let's go back to the one that appeared last night, or the one that you heard about last night, the head, the face.
 
 [00:27:24] Art Bell:  
-The face. Yes, yes, yes.
+Yes, yes, yes.
 
 [00:27:25] Richard C. Hoagland:  
-All right, if you go back up at the top,
+All right, if you go back up-
 
 [00:27:26] Art Bell:  
-Up at the top,
+Up at the top, up at the top.
 
 [00:27:27] Richard C. Hoagland:  
 And up at the top, yes, the image number 2. Notice how close it is. Notice it's also oriented with the forehead toward the little reservation where the telescope and the labs are and all that.

@@ -1263,16 +1263,22 @@ I'm sorry. Yes, I was because what had happened is my husband was in the vehicle
 Okay,
 
 [01:05:26] Caller 4 (Maria):  
-And tumbled about five at the time. You
+And tumbled about five at the time.
 
 [01:05:27] Bruce Goldberg:  
 You then repressed or just blocked out the whole experience. Is that what you're saying?
 
 [01:05:30] Caller 4 (Maria):  
-I guess I don't remember
+I guess I don't remember anything.
 
 [01:05:31] Bruce Goldberg:  
-Anything. Now, have you gone through a lot of bereavement as a result of losing your parents?
+All right.
+
+[01:05:32] Caller 4 (Maria):  
+I mean-
+
+[01:05:32] Bruce Goldberg:  
+Now, have you gone through a lot of bereavement as a result of losing your parents?
 
 [01:05:35] Caller 4 (Maria):  
 Yeah, I have, but I'm most of the time I'm at peace with it. Finally, with their loss.

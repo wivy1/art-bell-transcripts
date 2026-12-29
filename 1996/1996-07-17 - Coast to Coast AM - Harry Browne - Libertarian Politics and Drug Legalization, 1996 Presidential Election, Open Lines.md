@@ -1716,10 +1716,10 @@ I got mixed opinions. I keep on contradicting myself.
 I know.
 
 [03:10:59] Caller 19 (Brian):  
-And one way, I'm an ex drug user. I'm no longer doing it because not because it was illegal, but because it's bad for me. Okay. And I think making this stuff legal now, to a lot of people, yeah, it's going to give them the right to, hey, let's go do it. Let's. I mean, it's free. Let's really, let's string string
+And one way, I'm an ex drug user. I'm no longer doing it because not because it was illegal, but because it's bad for me. Okay. And I think making this stuff legal now, to a lot of people, yeah, it's going to give them the right to, hey, let's go do it. Let's. I mean, it's free. Let's really, let's string yourself out on it.
 
-[03:11:19] Art Bell:  
-yourself out on it. This is the one place I disagree with Harry. I think that America has gone so far in the wrong direction for such a long time, and we're so close to the point of no return, if we have not already passed it, that to allow the kind of freedom that he would immediately allow her, as far as he could do so, there would be a period of great disruption because we're not ready.
+[03:11:20] Art Bell:  
+This is the one place I disagree with Harry. I think that America has gone so far in the wrong direction for such a long time, and we're so close to the point of no return, if we have not already passed it, that to allow the kind of freedom that he would immediately allow her, as far as he could do so, there would be a period of great disruption because we're not ready.
 
 [03:11:46] Caller 19 (Brian):  
 I do have a question for you, though, Art.

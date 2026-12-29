@@ -2334,7 +2334,13 @@ Sounds like a line from a movie, huh?
 Yes.
 
 [02:34:59] Roy A. Tucker:  
-I don't lose much sleep at night thinking about impacts. I feel pretty lucky as far as the impact threat. I look at this more hunting for near-Earth objects more as a sport, really. I feel like I go in my backyard and my observatory is my bass boat, and I'm going to go out trolling at nights. So I do it for fun, and I think about the impact threat. And I-
+I don't lose much sleep at night thinking about impacts. I feel pretty lucky as far as the impact threat. I look at this more hunting for near-Earth objects more as a sport, really. I feel like I go in my backyard and my observatory is my bass boat, and I'm going to go out trolling at nights. So I do it for fun.
+
+[02:35:23] Art Bell:  
+Mm-hmm.
+
+[02:35:23] Roy A. Tucker:  
+And I think about the impact threat. And I-
 
 [02:35:27] Art Bell:  
 Actually, isn't it somebody like you who is most likely to discover something awful like that, rather than the large observatories?

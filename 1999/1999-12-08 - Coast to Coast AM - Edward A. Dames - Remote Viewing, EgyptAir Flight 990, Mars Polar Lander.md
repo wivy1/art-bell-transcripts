@@ -1355,10 +1355,16 @@ Sure.
 Fascinating. It opens areas of thought and inspection I don't often think about, and my question to Major Ed Dames is this: Is that whether or not his remote viewing could see if there are possibilities of change in what seems to be some of the givens? I'm wondering if part of our problem as a race globally is that we've taken almost everything and made it into a business. Whether or not it's the healthcare system, our own sense of survival, our lives, even what we've done with the health of the earth, yes, it's like business, the profits of it. It supersedes our sense of humanity, our common sense, and I'm wondering whether or not we, as a species, can change where we're coming from. Do you know what I mean?
 
 [01:33:09] Art Bell:  
-In other words, for example, will the companies that sell storable food, if it gets rough, begin to give it away? So that where you
+In other words, for example, will the companies that sell storable food, if it gets rough, begin to give it away? That could-
 
-[01:33:21] Caller 4 (Rosemarie):  
-Give where you give something back, yeah, exactly.
+[01:33:19] Caller 4 (Rosemarie):  
+So that- where you give, where you give something back. Yeah.
+
+[01:33:24] Art Bell:  
+Yeah.
+
+[01:33:24] Caller 4 (Rosemarie):  
+Exactly.
 
 [01:33:24] Art Bell:  
 All right, all right, Ed. That is an interesting question. Will the nature of humanity change as times get difficult, or will it be a change for the worse?

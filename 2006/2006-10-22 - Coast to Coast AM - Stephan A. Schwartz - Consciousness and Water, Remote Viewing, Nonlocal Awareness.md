@@ -828,10 +828,16 @@ It's true. So there's the answer to the question. It certainly is political, and
 Oh, I see it happening. Let me give you another one. It takes 1,000 tons of water to grow a ton of grain. So when you when grain moves around the world, what's really moving around the world is water. And when that water is not available to grow that grain. What's going to happen? There are huge, huge problems that are coming along. As the ice melts, the current predictions are that if the ice sheets completely melt, that the sea will rise 21 feet. They are now talking that by the end of this century, it will rise 3 feet. Now that doesn't sound like very much, but if you look, if you hold your feet, you hold your hand 3 feet off the ground, and you imagine that the water is now that deep, and you see a plane going out in all directions, you will be astonished at how much of it covers. I mean, I live in Virginia Beach, and I live on the water, and if the water came up 3 feet, my living room would be a swimming pool.
 
 [01:51:48] Art Bell:  
-Well, I think that's
+Mm-hmm. Well, I think that's-
 
 [01:51:50] Stephan A. Schwartz:  
-You live in Manila, for instance. The Philippines are going to be devastated by the rise in seawater.
+You live in Manila, for instance.
+
+[01:51:52] Art Bell:  
+That's right.
+
+[01:51:52] Stephan A. Schwartz:  
+The Philippines are going to be devastated by the rise in seawater.
 
 [01:51:57] Art Bell:  
 No question about it. I can see the water from my window, and 3 feet would probably put it at the base of my building.

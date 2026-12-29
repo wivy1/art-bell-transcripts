@@ -2544,10 +2544,10 @@ But my background is in medicine and science, and in history. In the last 15 yea
 Yes,
 
 [02:25:43] Caller 29 (Amos):  
-I'm in my eighty-fourth year, and I'm very, very adamant about the great lie that's being promoted for 51 years now. That is, according to Doctor Henry Morris, the basis of all harmful philosophies and evil practices in the world
+I'm in my eighty-fourth year, and I'm very, very adamant about the great lie that's being promoted for 51 years now. That is, according to Doctor Henry Morris, the basis of all harmful philosophies and evil practices in the world today.
 
 [02:25:58] Art Bell:  
-Today. Which is what?
+Which is what?
 
 [02:25:59] Caller 29 (Amos):  
 And that is this damnable, evil, bloody religion called science. I'm speaking of the pagan religion of evolutionism. There's not a stick of science to support it. Not one tiny iota.

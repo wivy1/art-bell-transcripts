@@ -1618,10 +1618,10 @@ How about how about booze?
 Ah, yeah, I've done that on occasion.
 
 [01:29:01] Art Bell:  
-All right. Well, thanks for the story, and I don't blame you a bit. I've had one really disagreeable experience with the Ouija board that I will not talk about. I used them
+All right. Well, thanks for the story, and I don't blame you a bit. I've had one really disagreeable experience with the Ouija board that I will not talk about. Thank you.
 
 [01:29:12] Caller 12:  
-A lot up to that point.
+I used them a lot up to that point.
 
 [01:29:13] Art Bell:  
 Yeah, yeah, yeah.

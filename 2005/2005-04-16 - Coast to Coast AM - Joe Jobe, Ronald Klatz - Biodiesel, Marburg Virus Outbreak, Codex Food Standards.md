@@ -1098,13 +1098,19 @@ I have something for your listeners.
 Proceed.
 
 [01:40:55] Ronald Klatz:  
-Also, I've been getting emailed, by the way, from some people who are listening to the show on our website. You're familiar with it, `worldhealth.net`. Now
+Also, I've been getting emailed, by the way, from some people who are listening to the show. On our website, you're familiar with it, `worldhealth.net`?
 
 [01:41:03] Art Bell:  
-Everybody is `worldhealth.net`. Yes,
+Now everybody is. `worldhealth.net`.
+
+[01:41:06] Ronald Klatz:  
+Dot net.
+
+[01:41:06] Art Bell:  
+Yes.
 
 [01:41:07] Ronald Klatz:  
-`worldhealth.net`. On our website, you can sign up for our biotech newsletter. It's on the top left-hand corner on the home page, and if anyone signs up for the biotech newsletter this week, I'm going to put out a special report on how to protect against viral infection, how to improve your immunity with what natural substances we have that are out there. As you may recall, I wrote the book Infection Protection a few years ago,
+Mm-hmm. `worldhealth.net`. On our website, you can sign up for our biotech newsletter. It's on the top left-hand corner on the home page, and if anyone signs up for the biotech newsletter this week, I'm going to put out a special report on how to protect against viral infection, how to improve your immunity with what natural substances we have that are out there. As you may recall, I wrote the book Infection Protection a few years ago,
 
 [01:41:38] Art Bell:  
 Yes,
@@ -1506,7 +1512,7 @@ No, I guess I'm not that worried, but I don't want to. You know, as as I'm still
 Yeah, I'm as puzzled as you are. Things are happening that are not explained, and there are
 
 [02:06:03] Ronald Klatz:  
-Black things. That's the point.
+They're black things. That's the point.
 
 [02:06:05] Art Bell:  
 Yes,

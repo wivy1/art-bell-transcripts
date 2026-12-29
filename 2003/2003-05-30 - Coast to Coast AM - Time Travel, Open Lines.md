@@ -2333,10 +2333,16 @@ And I've traveled back in time, exactly. I'll try to keep it short.
 All right, you've traveled back in time to this time, or you've traveled from this time back.
 
 [02:10:43] Caller 22:  
-From this time to some type of start of creation. I'm not sure, but what had happened is, is a doctor had bought a home. He was his name is Doctor. I don't know if
+From this time to some type of start of creation. I'm not sure, but what had happened is, is a doctor had bought a home. He was- his name is Doctor- I don't know if I should say-
 
 [02:11:00] Art Bell:  
-All right. No, don't. We don't need the name. It's not important.
+Well, all right. No, don't.
+
+[02:11:01] Caller 22:  
+Okay.
+
+[02:11:01] Art Bell:  
+We don't need the name. It's not important.
 
 [02:11:03] Caller 22:  
 All right. And he invited us to a barbecue as a housewarming, and he had dozens of birds and whatnot in his garage, and I thought nothing of this, and my wife and I-we had a great time. We were, you know, joking and laughing, and there were several other neighbors. And he came up with a, with a, for instance, of, have you ever gone back in time? And you know, after the dinner and everything, you know, I thought it was a joke. And he pulled out a contraption and put it in the backyard, and it was about the size of a small triangular phone booth. And I laughed. I thought it was ridiculous. And I said, "How can you travel in time back on that?" And he said, "Well, let me show you."

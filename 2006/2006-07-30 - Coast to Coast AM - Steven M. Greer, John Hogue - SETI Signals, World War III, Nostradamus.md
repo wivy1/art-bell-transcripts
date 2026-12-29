@@ -695,10 +695,10 @@ Well, terror can I always when you've been in 30 years of prophecy work, you're 
 Well, I certainly hope you're right. With referencing what's going on right now is a little drama east of the Rockies. You're on the air with John Hogue and Art Bell. Hi,
 
 [02:06:28] Caller 2:  
-Hey, Art. Hi, John. It's a pleasure to talk to you, Art. I got a comment and a question. I just have to say that your description of driving your driving escapade in Manila was outright funny. The horns and the nonstop, no one stopping. Sounds like it's
+Hey, Art. Hi, John. It's a pleasure to talk to you, Art. I got a comment and a question. I just have to say that your description of driving your driving escapade in Manila was outright funny. The horns and the nonstop, no one stopping. Sounds like India.
 
 [02:06:44] Art Bell:  
-Absolutely true, sir. Stop signs here are decoration only.
+It's absolutely true, sir. Stop signs here are decoration only.
 
 [02:06:48] Caller 2:  
 But my question to you, John, is: What do you think about 2012? Does anything in Nostradamus come, in your opinion, of impending disaster in that year?

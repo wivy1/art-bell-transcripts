@@ -2310,10 +2310,28 @@ Yes.
 I have to move the cat over to read it. It's called *The Demon-Haunted World*, just published by Random House. It's the subtitle is Science as a Candle in the Dark. What a title for a book! The Demon-Haunted World. Think about that. Close your eyes and think about that from the preeminent science historian and explicator of our times, all right? The demon haunted world-that's how he views planet Earth and all of us.
 
 [02:31:35] Art Bell:  
-Well, it may-that
+Well, it may-
 
 [02:31:36] Richard C. Hoagland:  
-May explain many things. Let me get to my punchline, Arthur. Please, he has a whole chapter on Maxwell. When was the last time you heard anybody, except me and maybe Tom Bearden, mention Maxwell? And suddenly, Carl Sagan is devoting an entire chapter in his new book. He also has a chapter called "The Man in the Moon and the Face on Mars," where, guess what? He recommends that the new NASA missions going back to Cydonia make Cydonia a priority and rephotograph it, and finally tell us the truth.
+Haunted by demons. Now let me get to my punchline.
+
+[02:31:37] Art Bell:  
+That may explain many things.
+
+[02:31:38] Richard C. Hoagland:  
+Let me get to my punchline, Arthur.
+
+[02:31:39] Art Bell:  
+Okay.
+
+[02:31:40] Richard C. Hoagland:  
+Please. He has a whole chapter on Maxwell.
+
+[02:31:43] Art Bell:  
+Mm-hmm.
+
+[02:31:44] Richard C. Hoagland:  
+When was the last time you heard anybody, except me and maybe Tom Bearden, mention Maxwell? And suddenly, Carl Sagan is devoting an entire chapter in his new book. He also has a chapter called "The Man in the Moon and the Face on Mars," where, guess what? He recommends that the new NASA missions going back to Cydonia make Cydonia a priority and rephotograph it, and finally tell us the truth.
 
 [02:32:12] Art Bell:  
 Do you think, Richard, that it could be sort of a, as you know, he's not well.
