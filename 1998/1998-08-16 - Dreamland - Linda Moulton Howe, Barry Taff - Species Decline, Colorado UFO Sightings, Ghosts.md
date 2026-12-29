@@ -770,7 +770,13 @@ Right, exactly.
 Was this? My God, I can barely imagine that. Was this your first official investigation of this kind?
 
 [01:21:27] Barry Taff:  
-Oh no, my first case actually was even more extraordinary. One of my first cases took place in 19. Well, the first case took place in '58, but we had a case in '70 where another clear indication, which is again in Chapter 1, of a haunting of a house in the Hyde Park district near Inglewood, and the Forum here in Los Angeles. Yes, and the people in the house were killed in a car accident. The neighbors didn't know that they were dead, but they kept seeing them taking out the garbage, doing the lawn.
+Oh no, my first case actually was even more extraordinary. One of my first cases took place in 19. Well, the first case took place in '68, but we had a case in '70 where another clear indication, which is again in Chapter 1, of a haunting of a house in the Hyde Park district near Inglewood, and the Forum here in Los Angeles.
+
+[01:21:46] Art Bell:  
+Yes.
+
+[01:21:47] Barry Taff:  
+And the people in the house were killed in a car accident. The neighbors didn't know that they were dead, but they kept seeing them taking out the garbage, doing the lawn.
 
 [01:21:56] Art Bell:  
 Right.

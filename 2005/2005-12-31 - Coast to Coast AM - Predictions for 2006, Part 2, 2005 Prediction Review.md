@@ -3187,7 +3187,7 @@ Hey, Art. It's Wade from Portland. Happy New Year.
 Happy New Year.
 
 [02:14:03] Caller 60 (Wade):  
-Just a comment first. A couple of calls back. I thought that guy said that Bin Laden was going to get killed by a dirty blonde. Not a dirty blonde.
+Just a comment first. A couple of calls back. I thought that guy said that Bin Laden was going to get killed by a dirty blonde. Not a dirty bomb.
 
 [02:14:12] Art Bell:  
 Hey, buddy. The way our CIA works, I wouldn't rule it out.

@@ -188,13 +188,7 @@ Baby, you know if he had had a dog with him, you would have been toast.
 Oh, we would have been toast. I was praying he didn't bring a dog, but he brought a toolkit, and he didn't find it.
 
 [00:25:59] Art Bell:  
-Look how things have changed.
-
-[00:26:01] Caller 2:  
-Yeah, you.
-
-[00:26:01] Art Bell:  
-How much did you have? I'm curious. Like a lid.
+Look how things have changed. Yeah, you- How much did you have? I'm curious. Like a lid?
 
 [00:26:05] Caller 2:  
 We, oh yep, about a lid we had an ounce on us, and we didn't.
@@ -2552,19 +2546,25 @@ That was pretty bad, Art.
 Well, scot-free. Thank you very much for the call and take care. Let's go out of the country. I know to Japan. It's Michelle. Hi.
 
 [02:10:27] Caller 31 (Michelle):  
-Hi. So two things. First of all, I sent you an email, and I don't know if you've gotten it yet. I also sent it on to Keith. I sent it earlier today for me, so would have been a few hours before the show started. And why?
+Hi. So two things. First of all, I sent you an email, and I don't know if you've gotten it yet. I also sent it on to Keith. I sent it earlier today for me, so would have been a few hours before the show started.
 
 [02:10:43] Art Bell:  
-What were you?
+And why? What were you-
 
 [02:10:44] Caller 31 (Michelle):  
-Well, I saw the lights again, and this time they were bright enough that I could get a moderately decent picture.
+Well, I saw the lights again, and this time they were bright enough that I could get a moderately decent picture. They look kind of grainy 'cause-
 
 [02:10:50] Art Bell:  
-This is Mount Fuji. She's talking about Mount Fuji, right?
+Okay, this is Mount Fu- She's talking about Mount Fuji, right?
 
 [02:10:54] Caller 31 (Michelle):  
-Yeah. Huh. And also, what I did was I sent maybe three pictures of the lights. Two zoomed in, and then one kind of zoomed out.
+Yeah.
+
+[02:10:55] Art Bell:  
+Uh-huh.
+
+[02:10:55] Caller 31 (Michelle):  
+And also, what I did was I sent maybe three pictures of the lights. Two zoomed in, and then one kind of zoomed out.
 
 [02:11:03] Art Bell:  
 Oh, bless your heart! You sent photographs. All right, well, I will. I promise I'll look for them.

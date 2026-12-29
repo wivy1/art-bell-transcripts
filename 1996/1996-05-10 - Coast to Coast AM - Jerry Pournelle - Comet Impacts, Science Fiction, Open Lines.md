@@ -50,7 +50,13 @@ Well, that's terrific.
 And it's just-I think it's one of the best works ever done on the subject. For those who haven't ever read it, it's a classic. And could you, would you give them a brief outline of the premise of *Lucifer's Hammer*?
 
 [00:22:13] Jerry Pournelle:  
-Well, *Lucifer's Hammer* starts off with a comet. You, somebody-it's in fact-it starts at a Hollywood party, and an amateur astronomer has just discovered a comet and having a good time telling everybody about its coming and it's going to come close to the Earth. Well, as time goes on, it turns out it's going to get a lot closer than they thought. Indeed, it turns out it's going to get very close, like it's going to hit us, or pieces of it are. And that's the first half of the book: is that it's coming. The second half is what happens afterwards, because it makes an unholy mess of things.
+Well, *Lucifer's Hammer* starts off with a comet. You, somebody-it's in fact-it starts at a Hollywood party, and an amateur astronomer has just discovered a comet and having a good time telling everybody about its coming and it's going to come close to the Earth. Well, as time goes on, it turns out it's going to get a lot closer than they thought. Indeed, it turns out it's going to get very close, like it's going to hit us, or pieces of it are.
+
+[00:22:43] Art Bell:  
+Mm-hmm.
+
+[00:22:44] Jerry Pournelle:  
+And that's the first half of the book: is that it's coming. The second half is what happens afterwards, because it makes an unholy mess of things.
 
 [00:22:53] Art Bell:  
 Well, you know, it was strangely prophetic in a lot of ways. We have had a lot of very recent close calls in the last few years. I remember. I remember. I think it was '89, wasn't it? That they announced sort of the day after. Gee, a big one almost hit.

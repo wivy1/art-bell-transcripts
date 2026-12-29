@@ -1345,10 +1345,10 @@ I want -
 What category of people?
 
 [02:04:21] Stanton Friedman:  
-Okay, several. One of them is, of course, Roswell people - people who were there, people who know about MJ-12, people who, like General DuBose said to me when he was 80, "What can they do to me now?" Somebody's already calling.
+Okay, several. One of them is, of course, Roswell people - people who were there, people who know about MJ-12, people who, like General DuBose said to me when he was 80, "What can they do to me now?" Somebody's already calling. Oh.
 
-[02:04:34] Art Bell:  
-Oh, you shouldn't give that out till the end of the program.
+[02:04:37] Art Bell:  
+You shouldn't give that out till the end of the program.
 
 [02:04:39] Stanton Friedman:  
 Yeah, sorry about that, but anybody, don't call until later, please.

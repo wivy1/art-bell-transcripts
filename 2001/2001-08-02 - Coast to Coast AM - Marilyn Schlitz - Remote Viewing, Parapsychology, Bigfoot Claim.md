@@ -2144,7 +2144,19 @@ Yeah, they're all around us all the time.
 Sure. And I actually love the concept of consciousness as nature, consciousness as the whole. It's that great organizing intelligence that we're all part of, and so when we are able to do these kinds of things like remote viewing, somehow we're able to tap into an interconnectedness that we don't see ordinarily. You know what I mean?
 
 [01:51:44] Art Bell:  
-Yes, I'm relatively sure that the capabilities that we're talking about tonight of the mind, or even of mass minds, are absolutely real. I've conducted some pretty significant experiments of my own here on the radio, utilizing millions of people. We've created rain where there should not and was not rain. We've done all kinds of things, and we did it to the point that it began to scare me. And I stopped because we actually got to the point where there was a deadly hurricane headed toward the Carolina coast, and people wanted me to conduct an experiment with that. We had brought rain to Texas and the Northwest and up into all sorts of various areas where there simply was no rain forecast. Clouds appeared. It rained. It was amazing. But then they wanted me to turn a hurricane, and I thought, you know, I really don't know what the hell I'm doing. And it may just be that I would turn a hurricane or slow a hurricane, and that it would build to catastrophic proportions and then come ashore. And I don't know what I'm doing, so I'm going to stop. And I've stopped.
+Yes, I'm relatively sure that the capabilities that we're talking about tonight of the mind, or even of mass minds, are absolutely real. I've conducted some pretty significant experiments of my own here on the radio, utilizing millions of people. We've created rain where there should not and was not rain. We've done all kinds of things, and we did it to the point that it began to scare me.
+
+[01:52:08] Marilyn Schlitz:  
+Mm.
+
+[01:52:09] Art Bell:  
+And I stopped.
+
+[01:52:10] Marilyn Schlitz:  
+Why?
+
+[01:52:10] Art Bell:  
+Because we actually got to the point where there was a deadly hurricane headed toward the Carolina coast, and people wanted me to conduct an experiment with that. We had brought rain to Texas and the Northwest and up into all sorts of various areas where there simply was no rain forecast. Clouds appeared. It rained. It was amazing. But then they wanted me to turn a hurricane, and I thought, you know, I really don't know what the hell I'm doing. And it may just be that I would turn a hurricane or slow a hurricane, and that it would build to catastrophic proportions and then come ashore. And I don't know what I'm doing, so I'm going to stop. And I've stopped.
 
 [01:52:50] Marilyn Schlitz:  
 That sounds like right action.
@@ -2678,7 +2690,13 @@ Is that subtle? That's pretty macro.
 Well, yeah, yeah, macro indeed, subtle, but subtle, yes, in a way, in other words, subtle as compared to a tree jumping back on a stump, for sure. So one can imagine two things. One, it is so subtle that it's our imaginations doing the work for us. Yeah. But of course, your work would tend to argue with that fact. So yeah, as you said, he pointed out something very interesting. It is subtle.
 
 [02:30:05] Marilyn Schlitz:  
-In most of the experiments, like if you're looking at mind over matter kind of experiments, if that's the right way to think about it, which it might not be, you know, but let's just think about it that way for a minute. Then most of the experiments that we've done involve some systems that have randomness. So we're really kind of looking for busy, noisy systems, so that this kind of subtle influence can take place. And human physiology is one of those places where it's a complex system, and you can have multiple gateways in. I think that I wouldn't rule out the possibility that people could fell a tree with their mind, but I have seen no data to support it, and short of data, I would probably think that it's not the most parsimonious explanation. So I would definitely agree with what he was saying, and I think it's just really important to hold the whole, even when like for myself, I get enthusiastic about the more the furthest reaches of our potential, and I think it's important also to just think about how important it is for us to think about the mind body connection and the importance of relaxation and meditation.
+In most of the experiments, like if you're looking at mind over matter kind of experiments, if that's the right way to think about it, which it might not be, you know, but let's just think about it that way for a minute. Then most of the experiments that we've done involve some systems that have randomness. So we're really kind of looking for busy, noisy systems, so that this kind of subtle influence can take place. And human physiology is one of those places where it's a complex system, and you can have multiple gateways in. I think that I wouldn't rule out the possibility that people could fell a tree with their mind.
+
+[02:30:44] Art Bell:  
+Mm.
+
+[02:30:44] Marilyn Schlitz:  
+But I have seen no data to support it, and short of data, I would probably think that it's not the most parsimonious explanation. So I would definitely agree with what he was saying, and I think it's just really important to hold the whole, even when like for myself, I get enthusiastic about the more the furthest reaches of our potential, and I think it's important also to just think about how important it is for us to think about the mind body connection and the importance of relaxation and meditation.
 
 [02:31:15] Art Bell:  
 Doctor, is there any work going on in this field without commenting on it specifically that you are aware of that the public has not been made aware of?

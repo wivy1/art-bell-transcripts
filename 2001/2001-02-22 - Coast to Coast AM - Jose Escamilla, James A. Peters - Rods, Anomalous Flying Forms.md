@@ -1460,7 +1460,7 @@ Yeah. Yeah. So I wouldn't doubt it, man. You see a cat playfully jumping at some
 I wonder. I wonder if a cat. You think cats eat rods?
 
 [01:33:02] Jose Escamilla:  
-Who knows, man? You know, one of our entomologist friends from Denver said, you know, the enzymes that these things are burning to be able to travel at that kind of, you know, those kind of high speeds and make right angle turns and maneuvers and things. You know, they're burning a lot of enzymes. You know, their metabolic rate is really high, very high.
+Who knows, man? You know, one of our biologist friends from Denver said, you know, the enzymes that these things are burning to be able to travel at that kind of, you know, those kind of high speeds and make right angle turns and maneuvers and things. You know, they're burning a lot of enzymes. You know, their metabolic rate is really high, very high.
 
 [01:33:19] Art Bell:  
 Yes,

@@ -1474,7 +1474,7 @@ Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. Eas
 Hey, don't you know you are on a ride, and it's what you make of it that counts. Uri Geller is here with us this night, and he'll be right back. Oh, I almost interrupted my infamous stinger. I can't do that. Listen, I am trying at the last moment to see if I can get the attention of Jane Seymour, who of course was in Somewhere in Time, as you know. I'm going to the Somewhere in Time reunion at Mackinac Island in Michigan. It's going to be some a plane flight. You ought to check the weather forecast for the Northwest. There is the mother of all storms coming in, so I don't know what's going to happen. We'll see. But I thought it'd be a real kick to get Jane Seymour on the air and just talk to her a few minutes about Somewhere in Time. It's such a very special, special movie for me. So if you have any influence with Jane Seymour, I'm making my back channel calls already. But any of you have any influence with her, I'd sure love to have her here tomorrow night for a few minutes. All right, back to Uri Geller.
 
 [01:58:06] Uri Geller:  
-Actually, Art, let's all influence her right now to get on your show tomorrow. Come on, let's give it a 15-second try. Come on, Jane Seymour, get on our bill tomorrow.
+Actually, Art, let's all influence her right now to get on your show tomorrow. Come on, let's give it a 15-second try. Come on, Jane Seymour, get on Art Bell tomorrow.
 
 [01:58:19] Art Bell:  
 Yeah, everybody, give it just a few intense moments of thought for me here. Come on, Jane. All right, listen, I've got a fax here.

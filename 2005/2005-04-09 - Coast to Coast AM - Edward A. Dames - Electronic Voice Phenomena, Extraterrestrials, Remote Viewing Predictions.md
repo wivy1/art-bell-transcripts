@@ -2065,7 +2065,7 @@ Projects for me.
 If you could indulge me, I'd like to share with you a letter that was written to Joseph McMoneagle and his subsequent response to my letter. And I'm certainly not here to question your veracity or the credibility of your guest here, but I'd like to share. If you have a moment, I'd like to share a letter to him, which in which basically is only a synopsis of one of the remote viewing experiences I did have while I was.
 
 [02:49:17] Art Bell:  
-Okay, but rather than reading two letters, sir, just give us the gist of it.
+Okay, but rather than reading two, two letters, sir, just give us the gist of it.
 
 [02:49:21] Caller 23:  
 May I just? It's a lot easier. It's very short. It'll take up the same time as any guest.

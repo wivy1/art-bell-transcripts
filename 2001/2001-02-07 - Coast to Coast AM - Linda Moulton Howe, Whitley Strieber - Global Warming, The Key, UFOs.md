@@ -947,7 +947,16 @@ Yeah, it's the same here. Same, the way people react to it, my life as well.
 All right. Not a lot of time. First-time caller line, you're on the air with Whitley Strieber. Hello.
 
 [01:40:51] Caller 5 (Cheryl):  
-Hello. Hi, hi, hi, Art.
+Hello.
+
+[01:40:52] Art Bell:  
+Hi.
+
+[01:40:52] Whitley Strieber:  
+Hi.
+
+[01:40:53] Caller 5 (Cheryl):  
+Hi, Art.
 
 [01:40:54] Art Bell:  
 Hi.

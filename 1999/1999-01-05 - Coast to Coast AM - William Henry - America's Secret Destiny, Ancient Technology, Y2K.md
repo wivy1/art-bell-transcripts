@@ -609,7 +609,7 @@ Yes. I'm also saying. See, in the Essene tradition, again, Jesus was an Essene. 
 Yeah, and I know we're going to get quite a photograph we've got up on the web right now of one of those doorways. I suspect. Do you imagine it is, right?
 
 [00:49:21] William Henry:  
-What I'm presenting is the device that's called a pillar of Osiris, a tulip tree. There's numerous names for it, and I believe that this is the device that they were using to open these gateways.
+What I'm presenting is the device that's called a pillar of Osiris, a Tula tree. There's numerous names for it, and I believe that this is the device that they were using to open these gateways.
 
 [00:49:35] Art Bell:  
 Now, who was Jesus, William? Was he the Son of God as we know it, Big G?

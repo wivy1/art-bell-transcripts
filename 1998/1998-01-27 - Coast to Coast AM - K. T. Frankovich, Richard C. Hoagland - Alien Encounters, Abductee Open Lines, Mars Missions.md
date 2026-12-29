@@ -248,7 +248,13 @@ Yes, it is. I just wanted to say hello, and I missed your show like always. And 
 Do you really?
 
 [00:09:36] Caller 3 (Norm):  
-Yes. Oh, great!
+Yes.
+
+[00:09:37] Art Bell:  
+Oh.
+
+[00:09:37] Caller 3 (Norm):  
+It's great.
 
 [00:09:37] Art Bell:  
 What do you hear? I imagine you're hearing a lot of Chinese.
@@ -2228,7 +2234,13 @@ The desert will answer. Yeah. Yeah, I think your intuition is onto something her
 East of the Rockies, you're on the air with Richard C. Hoagland. Hi.
 
 [02:41:18] Caller 15:  
-Hello. Hello. Hello, Mr. Bell. Mr. Hoagland.
+Hello.
+
+[02:41:19] Art Bell:  
+Hello.
+
+[02:41:19] Caller 15:  
+Hello, Mr. Bell. Mr. Hoagland.
 
 [02:41:22] Richard C. Hoagland:  
 Yes, sir.

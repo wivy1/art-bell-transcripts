@@ -1944,16 +1944,22 @@ Sure.
 [01:26:12] Caller 50 (Cindy):  
 Okay, that's what it looked like. But there was no fire. And for some reason, everything just looked strange. But I couldn't quite place my put my finger on it. So I could hear his truck real close, but I still couldn't see it.
 
-And I saw the dust rising off the road, but I couldn't see the truck. So I had to, I had to tinkle. But for some reason, I was afraid to get out of my truck. I opened the door and I had my.
+And I saw the dust rising off the road, but I couldn't see the truck. So I had to, I had to tinkle. But for some reason, I was afraid to get out of my truck. I opened the door and I had my foot up-
 
 [01:26:34] Art Bell:  
-Wait, wait, wait! You had, you had what?
+Excu- wait, wait, wait! You had, you had to what?
 
 [01:26:36] Caller 50 (Cindy):  
-Tinkle,
+Tinkle.
 
 [01:26:37] Art Bell:  
-Tinkle, tinkle! I want to. Yeah. All right.
+Tinkle, tinkle! I want to-
+
+[01:26:38] Caller 50 (Cindy):  
+Yeah.
+
+[01:26:38] Art Bell:  
+All right.
 
 [01:26:38] Caller 50 (Cindy):  
 Okay, so I opened up my truck door, but I was afraid to step out on the ground, and I didn't know why. I thought, well, maybe there's a snake under there. Maybe I'm kind of getting some kind of, you know, feeling about that. So I closed my truck door and I laid down on my seat and I thought, well, I'll just have to hold it for a few minutes till he gets here.

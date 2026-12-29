@@ -461,13 +461,13 @@ I believe that I could make a presentation right now in federal court, based on 
 I take it you wouldn't be in great fear of the jury being shown the official military explanation of what actually occurred, in their opinion. At Roswell, you made all the old dummies and everything. Well, I laughed.
 
 [01:02:10] William Louis McDonald:  
-In my opinion, they'd laugh. I laughed.
+In my opinion, they'd laugh.
 
-[01:02:13] Art Bell:  
-Everybody laughs.
+[01:02:12] Art Bell:  
+I laughed.
 
-[01:02:14] William Louis McDonald:  
-When have you met somebody that doesn't laugh, other than say, what's his name, Philip? You know the gentleman from Popular Science.
+[01:02:12] William Louis McDonald:  
+Everybody laughs. When have you met somebody that doesn't laugh, other than say, what's his name, Philip? You know the gentleman from Popular Science.
 
 [01:02:24] Art Bell:  
 No, actually, I don't know. Phil Klass. Oh, Phil Klass.
@@ -1622,7 +1622,13 @@ All right, all right. That's where I'm going to call a halt to it. Thank you bot
 Well, it's more than little. See, people get really, really emotionally involved with their points of view.
 
 [02:39:36] Art Bell:  
-Well, it's not a trivial question. It's you know either they're our friends or they're our mortal enemies.
+Well, it's not a trivial question.
+
+[02:39:39] William Louis McDonald:  
+It's, it's not.
+
+[02:39:39] Art Bell:  
+You know, either they're our friends or they're our mortal enemies.
 
 [02:39:43] William Louis McDonald:  
 Well, and I prefer to err on the side of protecting my children, and you know I've got little ones and I've got older ones.

@@ -903,7 +903,7 @@ Yes. It's going to be. Corso has said there are records. He has alluded to speci
 Well, how can they say Colonel Who?
 
 [01:44:45] Stephen Bassett:  
-Now, now, now, I'm joking. They basically, I think, refer him to the Air Force, which is then going to refer him to the archives, which is then going to say we don't have anything. I mean, it's the usual thing. I mean, it would be astounding if they actually come forward with the classified records. Well, hey, no problem. But he's anticipating that not happening. Now, Peter's this FOIA stuff. He's not the only one that's filed FOIAs, but these things have been kind of like a Chinese torture for the government, just drip, drip, drip.
+Now, now, now, I'm joking. They basically, I think, refer him to the Air Force, which is then going to refer him to the archives, which is then going to say we don't have anything. I mean, it's the usual thing. I mean, it would be astounding if they actually come forward with the Roswell records. Well, hey, no problem. But he's anticipating that not happening. Now, Peter's this FOIA stuff. He's not the only one that's filed FOIAs, but these things have been kind of like a Chinese torture for the government, just drip, drip, drip.
 
 [01:45:16] Art Bell:  
 Yes.
@@ -1661,7 +1661,25 @@ Oh, okay.
 Where are you?
 
 [02:51:24] Caller 3:  
-New York City, Long Island. Yes, sir. All right. And I don't share the optimism that a near future the government is going to make any disclosure. And the reason why I believe this is because Michael Lindemann, he said, such an event would be a metaleva. What means from that point in time in history, things are unpredictable, and also concomitant with that is that we have Dr. Leir who's pulling out implants and abductees, which the government would have. These are the questions that are going to be raised once you open up to subject. And I do believe there's a silent war going on because I can personally verify some incidents that I have witnessed myself and have been documented by Dr. MacKenzie. I had a UFO encounter, but I don't want to take you time upon that. But I think the ramifications are so vast that I think the only choice the government has is to keep silent, and let people gradually come along around to their own realization of what's coming, what's going on.
+New York City.
+
+[02:51:25] Art Bell:  
+Okay.
+
+[02:51:25] Caller 3:  
+Long Island.
+
+[02:51:26] Art Bell:  
+Yes, sir.
+
+[02:51:26] Caller 3:  
+On Long Island.
+
+[02:51:26] Art Bell:  
+All right.
+
+[02:51:27] Caller 3:  
+And I don't share the optimism that in the near future the government is going to make any disclosure. And the reason why I believe this is because Michael Lindemann, he said, such an event would be a metaleva. What means from that point in time in history, things are unpredictable, and also concomitant with that is that we have Dr. Leir who's pulling out implants and abductees, which the government would have. These are the questions that are going to be raised once you open up to subject. And I do believe there's a silent war going on because I can personally verify some incidents that I have witnessed myself and have been documented by Dr. MacKenzie. I had a UFO encounter, but I don't want to take your time up on that. But I think the ramifications are so vast that I think the only choice the government has is to keep silent, and let people gradually come along around to their own realization of what's coming, what's going on.
 
 [02:52:29] Art Bell:  
 All right. So you don't then share the optimism with regard to the timetable. How do you address that, Steve?

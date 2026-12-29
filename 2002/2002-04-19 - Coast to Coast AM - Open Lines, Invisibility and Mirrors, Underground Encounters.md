@@ -3072,7 +3072,13 @@ Right. The best thing I could describe is it's like an LPH type vessel where you
 Gotcha.
 
 [03:02:27] Caller 31 (Mark):  
-We have a lot of visitation and traffic, and on this protector dive, we had more than normal. I'll get to that real quick. Basically, our mission was to locate, identify what it was, and whose it was, and determine how hot it was as far as radiation source.
+We have a lot of visitation and traffic.
+
+[03:02:29] Art Bell:  
+Gotcha.
+
+[03:02:29] Caller 31 (Mark):  
+And on this particular dive, we had more than normal. I'll get to that real quick. Basically, our mission was to locate, identify what it was, and whose it was, and determine how hot it was as far as radiation source.
 
 [03:02:49] Art Bell:  
 Right.

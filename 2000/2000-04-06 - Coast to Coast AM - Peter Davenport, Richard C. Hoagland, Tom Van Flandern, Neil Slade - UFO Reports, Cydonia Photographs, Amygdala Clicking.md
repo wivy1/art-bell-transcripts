@@ -683,7 +683,13 @@ Yes, above in the sky.
 So it was very high, but it was directly above you?
 
 [00:26:52] Caller 9 (Bosco):  
-Not directly above me. At an angle, at about 45 degrees angle.
+Not directly above me. At an angle, at-
+
+[00:26:54] Art Bell:  
+Okay.
+
+[00:26:55] Caller 9 (Bosco):  
+I would say about 45 degrees angle.
 
 [00:26:56] Art Bell:  
 Oh, okay.

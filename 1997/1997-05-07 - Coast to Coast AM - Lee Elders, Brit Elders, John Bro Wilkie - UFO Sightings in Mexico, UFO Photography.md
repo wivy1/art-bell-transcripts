@@ -824,10 +824,10 @@ All right, John. If we can, we've in the interest of time here, we've got to get
 Seeing, I don't have a camera. I would go constantly over to Martha's house. She had this camera, and we would shoot together. Okay, so we had dozens and dozens of hours. I sent you this picture, Art, because I've been showing people these pictures, and this one people react to. If you remember, I sent you several.
 
 [01:18:56] Art Bell:  
-I reacted to it. All right.
+I reacted to it. All right. Yes.
 
 [01:18:57] John Bro Wilkie:  
-Yes. Okay. Now the thing about this picture, when this object or objects, pair of objects, passed through the frame, it went through in a frame and a half. This wasn't something that just kind of zoomed by on its leisure. If you know anything about the cameras, there's approximately 30 frames per second. That's
+Okay. Now the thing about this picture, when this object or objects, pair of objects, passed through the frame, it went through in a frame and a half. This wasn't something that just kind of zoomed by on its leisure. If you know anything about the cameras, there's approximately 30 frames per second. That's
 
 [01:19:17] Art Bell:  
 Correct.
@@ -1559,7 +1559,25 @@ Thank you. Bye.
 We were having an interesting discussion yesterday toward the end of the program about the speed of thought. Now, I have no idea what the speed of thought is, or whether in fact even thought can be transferred. But if you read all popular culture regarding UFOs, nearly all of it implies that communication is telepathic. If that is true, then having a large number of people attempting to communicate at one time is a non-trivial matter. About two weeks after we did it last time, Phoenix exploded with sightings. I will try it again next week, despite the harsh criticism and pleadings I might add of many not to do it. I will try it again with you, with your help, next week, and we'll see what happens. West of the Rockies, you're on the air. Hi.
 
 [01:52:33] Caller 11 (Charlotte King):  
-Hi. Hello. Hi. Hi. Hi. This is Charlotte.
+Hi.
+
+[01:52:35] Art Bell:  
+Hello.
+
+[01:52:35] Caller 11 (Charlotte King):  
+Hi.
+
+[01:52:36] Art Bell:  
+Hi.
+
+[01:52:36] Caller 11 (Charlotte King):  
+Hi.
+
+[01:52:37] Art Bell:  
+Hi.
+
+[01:52:38] Caller 11 (Charlotte King):  
+This is Charlotte.
 
 [01:52:39] Art Bell:  
 Charlotte, I can barely hear you.
@@ -1616,7 +1634,13 @@ Yeah, you sure are.
 I've talked to Brit and Lee privately before, and I talked to Linda last night after she got off your show.
 
 [01:54:09] Art Bell:  
-Oh. And I… did she urge you to speak publicly?
+Oh.
+
+[01:54:09] Caller 11 (Charlotte King):  
+And I…
+
+[01:54:12] Art Bell:  
+Did she urge you to speak publicly?
 
 [01:54:14] Caller 11 (Charlotte King):  
 Well, I've talked to her about this before for several years.

@@ -521,25 +521,25 @@ Yep.
 And they were just-they were worried about their cars. They-they were talking about how they were trying to depressurize their cars by opening the windows.
 
 [00:39:08] Art Bell:  
-That's right. That's right. Yes. It
+That's right. That's right. Yes.
 
 [00:39:09] Caller 8:  
-Was nuts. You got grit in your teeth. It was just crazy.
+It was nuts. You got grit in your teeth. It was just crazy.
 
 [00:39:13] Art Bell:  
 I still-I took a shower, and I'm still picking grit out of my teeth and my eyes.
 
 [00:39:17] Caller 8:  
-You hear?
+In your hair?
 
 [00:39:18] Art Bell:  
-Yeah.
+Yeah, it was unbelievable.
 
 [00:39:18] Caller 8:  
-It's amazing.
+Yeah, it's amazing. It's amazing.
 
-[00:39:19] Art Bell:  
-It's amazing. Okay. Well, thank you very much. That's a taste, folks. Just giving you a little taste of what went on here today. The valley is strewn with things. It just blew everywhere. I mean, metal and wood and houses just turned into matchsticks, and many of the mobile homes turned over, simply turned over. That kind of thing. Just awful. Good morning. You're on the air.
+[00:39:20] Art Bell:  
+Okay. Well, thank you very much. That's a taste, folks. Just giving you a little taste of what went on here today. The valley is strewn with things. It just blew everywhere. I mean, metal and wood and houses just turned into matchsticks, and many of the mobile homes turned over, simply turned over. That kind of thing. Just awful. Good morning. You're on the air.
 
 [00:39:43] Caller 9:  
 Hey, Art.
@@ -938,7 +938,7 @@ I hear KNYE very good, very good.
 All right, sir. Did you hear us doing the reports during this mess?
 
 [00:49:16] Caller 15 (Charles):  
-No, I was too busy fighting this.
+No, I was too busy fighting this thing down here.
 
 [00:49:18] Art Bell:  
 I hear you.
@@ -1015,8 +1015,11 @@ Well, the weatherman,
 [00:50:32] Art Bell:  
 Because as I mentioned, my immediate neighbor here, a fellow named Dave, part of his roof is gone, and I mean it's gone down to where you can see the insulation flapping up.
 
-[00:50:40] Art Bell:  
-Oh yeah. And if it rains, that's not going to be good at all.
+[00:50:40] Caller 16 (Bill):  
+Oh yeah.
+
+[00:50:41] Art Bell:  
+And if it rains, that's not going to be good at all.
 
 [00:50:44] Caller 16 (Bill):  
 Well, there's the city's dark. Most areas there's no power.

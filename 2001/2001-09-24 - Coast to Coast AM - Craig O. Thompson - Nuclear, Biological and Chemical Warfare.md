@@ -485,7 +485,7 @@ And I don't. And that's what really makes me nervous because I have heard absolu
 All right. Well, I imagine you'll be hearing about it real soon. Don't worry about it. There'll be so much security there, you won't know what to do. You'll be so busy if you're really in security. First-time caller line, you're on the air. Hello.
 
 [00:38:08] Caller 11 (George):  
-Yes. All right. It's a pleasure to talk to you, George from Queens, New York.
+Yes, Art. It's a pleasure to talk to you. George from Queens, New York.
 
 [00:38:12] Art Bell:  
 Hey, George.
@@ -1628,13 +1628,25 @@ Well, and you know, if we'd only been discussing this for the number of years th
 Well, I agree with that too. Wildcard line, you're on the air with Craig O. Thompson. Good morning.
 
 [02:36:43] Caller 23:  
-Good morning. Hi, Art. Hi, Mr. Thompson. Morning. Thank you for the information, albeit it's very unsettling. Good messenger.
+Good morning. Hi, Art.
 
-[02:36:52] Craig O. Thompson:  
-Yeah, right.
+[02:36:44] Art Bell:  
+Hi.
 
-[02:36:54] Caller 23:  
-I noticed on your website that you were an instructor on the Navajo Reservation.
+[02:36:45] Caller 23:  
+Mr. Thompson.
+
+[02:36:46] Craig O. Thompson:  
+Good morning.
+
+[02:36:46] Caller 23:  
+Thank you for the information, albeit it's very unsettling.
+
+[02:36:51] Craig O. Thompson:  
+Just the messenger.
+
+[02:36:52] Caller 23:  
+Yeah, right. I noticed on your website that you were an instructor on the Navajo Reservation.
 
 [02:37:01] Craig O. Thompson:  
 Yes, as a matter of fact, I was.

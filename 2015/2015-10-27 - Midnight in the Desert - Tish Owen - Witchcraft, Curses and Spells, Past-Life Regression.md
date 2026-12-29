@@ -828,7 +828,13 @@ And yes, you should. And members of the family suffered, and there was you know 
 Mm.
 
 [00:49:34] Tish Owen:  
-Yes. Is there something out there? Very probably, because there's been so much negative energy put into this idea of the Bell Witch. But I will tell you this, and I have people that are willing to swear of it. The guys came in to film for this A&E show. Lovely people. We had about 20 people that were, you know, sound and lights and hair and the whole nine yards. And when they left after we kind of, you know, sat back and recovered of the six-hour shooting that we did, we had weird stuff happen in the shop.
+Yes. Is there something out there? Very probably, because there's been so much negative energy put into this idea of the Bell Witch. But I will tell you this, and I have people that are willing to swear of it. The guys came in to film for this A&E show.
+
+[00:49:52] Art Bell:  
+Mm-hmm.
+
+[00:49:53] Tish Owen:  
+Lovely people. We had about 20 people that were, you know, sound and lights and hair and the whole nine yards. And when they left after we kind of, you know, sat back and recovered of the six-hour shooting that we did, we had weird stuff happen in the shop.
 
 [00:50:09] Art Bell:  
 Oh.

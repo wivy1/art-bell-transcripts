@@ -371,7 +371,7 @@ It is a war in a certain sense. I really think it is, and it-it's-it's taken a v
 They're going to come forward. They're going to stop.
 
 [00:41:16] Budd Hopkins:  
-Sure, absolutely. And so, witness intimidation is the basic method that the debunkers have used. And that's not just inductions, of course. That's all cases. That's whether it's somebody from the military coming forward about a military experience or cover up information or whatnot, or whether this is a simple sighting report. If you're a police sergeant and you're hoping to make lieutenant, and you've had a low-level sighting, you're not going to come forward with that at all.
+Sure, absolutely. And so, witness intimidation is the basic method that the debunkers have used. And that's not just abductions, of course. That's all cases. That's whether it's somebody from the military coming forward about a military experience or cover up information or whatnot, or whether this is a simple sighting report. If you're a police sergeant and you're hoping to make lieutenant, and you've had a low-level sighting, you're not going to come forward with that at all.
 
 [00:41:46] Art Bell:  
 No, I didn't see one of those. All right, Budd, hold tight. We'll get back to you after the top of the hour.
@@ -1118,7 +1118,7 @@ Absolutely. I have a huge network. I've worked with now over 600 people one on o
 But I was about to ask how you vet the cases. In other words, there are probably people constantly writing you. I can only imagine how many letters.
 
 [01:49:57] Budd Hopkins:  
-Oh, it's awful. I would say, incidentally, that I receive every single day through letters or phone calls or whatever at least two new potentially strong abduction cases. Now that's amongst all the other letters that are more ambivil I mean two a day that that require investigation. Now this could be in South Africa or Zimbabwe. Incidentally, I'm going to be traveling very shortly to first to Australia, to several cities giving lectures, and then to I'm going to Germany to Dusseldorf to a conference, and then to Acapulco, and then to Brazil. And this is all before Christmas.
+Oh, it's awful. I would say, incidentally, that I receive every single day through letters or phone calls or whatever at least two new potentially strong abduction cases. Now that's amongst all the other letters that are more ambiv- more ambiguous. But, but I mean two a day that that require investigation. Now this could be in South Africa or Zimbabwe. Incidentally, I'm going to be traveling very shortly to first to Australia, to several cities giving lectures, and then to I'm going to Germany to Dusseldorf to a conference, and then to Acapulco, and then to Brazil. And this is all before Christmas.
 
 [01:50:43] Art Bell:  
 That's a lot of travel.

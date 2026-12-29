@@ -1048,7 +1048,13 @@ Yeah, he was just lying there nonchalantly, like ah, nothing to worry. Just kick
 But in yeah, but what I'm trying to get at is, in every other way, fully materialized.
 
 [01:37:53] Caller 8:  
-He is partly see-through. He wasn't totally solid. Uh-huh. Yeah, he's like partly there, partly not, type of thing. I've seen a lot of those before, like that.
+He is partly see-through. He wasn't totally solid.
+
+[01:37:57] Art Bell:  
+Uh-huh.
+
+[01:37:58] Caller 8:  
+Yeah, he's like partly there, partly not, type of thing. I've seen a lot of ghosts before, like that.
 
 [01:38:04] Art Bell:  
 Well, if you get a chance to check my website, you'll see a picture of a lady halfway through a door. And when I say through a door, I don't mean walking through a door. I mean I'm coming through a door.
@@ -1615,10 +1621,10 @@ It is indeed. I have preserved away the first-time caller line for haunted Guam 
 And back into the night we go with our caller, and we had left off where?
 
 [02:30:21] Caller 14 (Katie):  
-My parents had just come from Phoenix to Dayton,
+My parents had just come from Phoenix to Dayton to visit.
 
 [02:30:24] Art Bell:  
-Division. Oh, that's right. Yes. Uh-huh.
+Oh, that's right. Yes. Uh-huh.
 
 [02:30:26] Caller 14 (Katie):  
 This house was built in 1897. It's very old house. And I kept telling my family while they were there, this house is haunted. Things move by themselves. You can hear the footsteps, door slam upstairs. Nobody's up there. The dog refuses to go upstairs. There's somebody up there, and my sister refused to believe me, so she decided she was going to stay the night in the house with us.

@@ -68,10 +68,10 @@ No, Barbara is fine. She is just getting a little older. She's not able to do st
 So she's kind of retiring, or not fully.
 
 [00:25:39] Brendan Cook:  
-No, no, I don't. I don't want to say retired. I mean, we still do stuff all the time. It's just you know. She just
+No, no, I don't. I don't want to say retired. I mean, we still do stuff all the time. It's just, you know.
 
 [00:25:46] Jimmy Chunga:  
-Doesn't do all of them.
+She just doesn't do all of them.
 
 [00:25:47] Brendan Cook:  
 Exactly.

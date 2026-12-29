@@ -1661,13 +1661,13 @@ Hi, thank you. I have a question, and then if you'll permit me a comment on a se
 Okay.
 
 [02:08:23] Caller 6 (Jane):  
-The question is, and I think your clocks partially have answered it. Once you have focused on something with remote viewing, is it possible, either through prayer, concentration, meditation, to change something you've seen in the future, hopefully for the better?
+The question is, and I think your clocks partially have answered it. Once you have focused on something with remote viewing, is it possible, either through prayer, concentration, meditation, to change something you've seen in the future, hopefully for the better? In other words -
 
 [02:08:48] Art Bell:  
-In other words, no, that's a really good question. Something that has been remote viewed as an event that will occur could prayer, mass prayer, or attention, mere word prayer, could that change the event? Ed.
+No, that's a really good question. Something that has been remote viewed as an event that will occur could prayer, mass prayer, or attention, mere word prayer, could that change the event? Ed.
 
 [02:09:00] Edward A. Dames:  
-Two separate things. Our prayer is an invocation for an outside, intelligent outside agency to help. For instance,
+Two separate things, Art. Prayer is an invocation for an outside, intelligent outside agency to help. For instance,
 
 [02:09:08] Art Bell:  
 Intervention.

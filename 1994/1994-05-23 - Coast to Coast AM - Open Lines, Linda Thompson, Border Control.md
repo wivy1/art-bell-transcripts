@@ -3006,7 +3006,13 @@ Yeah, I agree. There, that's wrong.
 All right. Well, then we agree. Thanks for the call, Wild Card Line. You're on the air. Good morning.
 
 [02:09:34] Caller 40 (Don):  
-Hi, Art. Hello. Don, out in Palm Springs, KPSI.
+Hi, Art.
+
+[02:09:35] Art Bell:  
+Hello.
+
+[02:09:36] Caller 40 (Don):  
+Don, out in Palm Springs, KPSI.
 
 [02:09:37] Art Bell:  
 Yes, sir.

@@ -70,10 +70,10 @@ Coachella Valley, huh?
 Yes.
 
 [00:08:52] Art Bell:  
-All right. Wait,
+All right. And-
 
 [00:08:53] Caller 2:  
-How's that? How Vegas? Did that Vegas snow out there in Vegas?
+Hey, how's that? How Vegas? Did that Vegas snow out there in Vegas?
 
 [00:08:58] Art Bell:  
 You know, everybody asks me that. Wow, did you have snow? Well, I'm 65 miles west of Las Vegas, and the answer is no, we did not have it here. But my understanding is the palm trees in Las Vegas were indeed coated with white.

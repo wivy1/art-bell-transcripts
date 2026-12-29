@@ -130,7 +130,19 @@ Okay, that's right.
 All right. Well, that removes one large one. Plus, we've got to imagine that it could be authentic film, and Mr. Santilli could be playing it for all it's worth, and frankly, an awful lot of people, if they had their hands on that film, would play it for all it's worth. So that doesn't surprise me.
 
 [00:16:40] George Wingfield:  
-No. Well, he certainly has played it for all it's worth. I mean, he's got deals going now with Channel 4 Television in Britain, and he's going to be showing a documentary which includes much of the footage in Britain and France, Germany, and Italy. And I think he's quite pleased. He is in quite a good position financially now as regards what he paid out initially on the film, which is reported to be 100,000 bucks. But at the same time, he is approaching experts to get their verification about some things on this. He's certainly approaching experts. I mean, he doesn't seem to be afraid of the experts. He says, "Okay, I can't be 100% certain it's genuine, but I'm going to put it in front of the appropriate experts who can authenticate it and to verify that we are dealing with the right thing."
+No. Well, he certainly has played it for all it's worth. I mean, he's got deals going now with Channel 4 Television in Britain, and he's going to be showing a documentary which includes much of the footage in Britain and France, Germany, and Italy. And I think he's quite pleased. He is in quite a good position financially now as regards what he paid out initially on the film, which is reported to have been 100,000 bucks.
+
+[00:17:07] Art Bell:  
+What's his-
+
+[00:17:08] Linda Moulton Howe:  
+But at the same time, he is approaching experts to get their verification about some things on this.
+
+[00:17:13] Art Bell:  
+All right.
+
+[00:17:13] George Wingfield:  
+He's certainly approaching experts. I mean, he doesn't seem to be afraid of the experts. He says, "Okay, I can't be 100% certain it's genuine, but I'm going to put it in front of the appropriate experts who can authenticate it and to verify that we are dealing with the right thing."
 
 [00:17:26] Art Bell:  
 All right, you two. Now, the big question: What about those photographs? Are they proprietary? Is there a chance you could get them to us? Could they appear on the internet? Is there any way people can see them?

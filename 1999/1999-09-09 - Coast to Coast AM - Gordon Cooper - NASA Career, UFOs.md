@@ -986,7 +986,7 @@ That's a really good point, and it goes- Then let me ask you about this. I've lo
 That's right. You can't very well look up in the sky when you're riding down a freeway somewhere.
 
 [01:07:45] Art Bell:  
-Not live for long. So, was it kind of the same way with you? In other words, you did get to look out the window, but they kept you pretty busy too, didn't they?
+Not and live for long. So, was it kind of the same way with you? In other words, you did get to look out the window, but they kept you pretty busy too, didn't they?
 
 [01:07:55] Gordon Cooper:  
 Oh yeah, absolutely. Every space flight was very busy.

@@ -478,7 +478,7 @@ Oh yeah, sorta.
 All right. Well, look, I've got to run. We're way out of time here. I yeah, I've trapped a couple of mice, and I don't kill them. I generally put them in a little bottle with a hole punched in it, and carry them as far away as I can from my house, and let them run free in the field. I don't believe in killing. I just don't, and I know that puts me at odds with many. But to me, life is life, and it is really precious, and I really mean it.
 
 [01:00:44] Art Bell:  
-Well, now we're 119 going on 100. Excuse me, to 119 going on 220. It's hard to think of those sorts of ages, isn't it? Even though it's short, it's long compared to human life. 219 years for a nation. We're but a kitten, a kitten in nationhood.
+Well, now we're 119 going on a hundred and - excuse me, 219 going on 220. It's hard to think of those sorts of ages, isn't it? Even though it's short, it's long compared to human life. 219 years for a nation. We're but a kitten, a kitten in nationhood.
 
 Talking about anything you want to talk about. I've got about 12 topics out on the table. I'll roll them past again at about in about another hour. For now, back to the lines directly west of the Rockies. You're on the air. Hello.
 
@@ -1626,10 +1626,10 @@ All right.
 Thanks.
 
 [02:34:20] Art Bell:  
-Thank you very much for the call. East of the Rockies, you're on the air. Hello there. Whoops, I didn't punch it. There you are. East of the Rockies, you're on the-
+Thank you very much for the call. East of the Rockies, you're on the air. Hello there. Whoops, I didn't punch it. There you are. East of the Rockies, you're on the air.
 
 [02:34:29] Caller 23 (Larry):  
-Yes. Good morning. This is Larry in St. Augustine, WFLY.
+Yes, Art. Good morning. This is Larry in St. Augustine, WFOY.
 
 [02:34:33] Art Bell:  
 How you doing?
@@ -2131,7 +2131,13 @@ There you go. Sometimes almost as painful.
 Yeah, no doubt.
 
 [03:14:07] Caller 28:  
-You know, Charles always - he always gets me fired up. Being a devotee of Ayn Rand and Objectivist epistemology, you know, you know, I really, honestly believe that production is mankind's highest calling. Highest calling to be a productive individual, no matter what your field. And you know, it seems that Charles would be happy if the whole world was just one giant looters' festival that the productive were robbed.
+You know, Charles always - he always gets me fired up. Being a devotee of Ayn Rand and Objectivist epistemology, you know, you know, I really, honestly believe that production is mankind's highest -
+
+[03:14:23] Art Bell:  
+Calling.
+
+[03:14:24] Caller 28:  
+Highest calling to be a productive individual, no matter what your field. And you know, it seems that Charles would be happy if the whole world was just one giant looters' festival that the productive were robbed.
 
 [03:14:35] Art Bell:  
 Charles, look, Charles works for the government.

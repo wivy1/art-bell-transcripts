@@ -1236,13 +1236,19 @@ Right now, when we build magnets, we're very, very limited by the kinds of atoms
 Right.
 
 [01:53:12] Wil McCarthy:  
-And most of them are not strongly magnetic, and most of them, when you assemble them together into bulk substances, are not strongly magnetic. With artificial atoms, with quantum dots, we can construct artificial atoms which have properties that don't occur in natural atoms. We can put in very large numbers of electrons. For example, we can make atoms that are not symmetrical. Normal atoms, natural atoms that we find, you know, in any ordinary material, are spherical. The electric field of the nucleus is a sphere, and that defines the shape of the electron cloud. But we can make artificial atoms that are square, or pancake-shaped, or rod-shaped, or even asymmetrical, to create properties that don't occur in nature. And this will allow us to create very strong magnetic fields.
+And most of them are not strongly magnetic, and most of them, when you assemble them together into bulk substances, are not strongly magnetic. With artificial atoms, with quantum dots, we can construct artificial atoms which have properties that don't occur in natural atoms. We can put in very large numbers of electrons. For example, we can make atoms that are not symmetrical. Normal atoms, natural atoms that we find, you know, in any ordinary material, are spherical. The electric field of the nucleus is a sphere, and that defines the shape of the electron cloud. But we can make artificial atoms that are square, or pancake-shaped, or rod-shaped, or even asymmetrical, to create properties that don't occur in nature.
+
+[01:53:58] Art Bell:  
+Does that mean-
+
+[01:53:58] Wil McCarthy:  
+And this will allow us to create very strong magnetic fields.
 
 [01:54:01] Art Bell:  
 That's what I was going to ask. Super magnet? We could make a super magnet.
 
 [01:54:04] Wil McCarthy:  
-Absolutely, and with super magnets, with magnetic fields that are much stronger than we can easily produce today, it will be possible to do things like, for example, counteract gravity. There was a picture that got circulated.
+Absolutely, and with super magnets, with magnetic fields that are much stronger than we can easily produce today, it will be possible to do things like, for example, counteract gravity. There was a picture that got circulated in a lot of magazines.
 
 [01:54:18] Art Bell:  
 That's exactly where I was going, buddy. Exactly, space travel. Space travel. It has application for space travel, doesn't it?

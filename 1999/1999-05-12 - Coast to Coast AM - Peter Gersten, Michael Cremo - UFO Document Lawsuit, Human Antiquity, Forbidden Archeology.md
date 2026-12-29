@@ -388,10 +388,10 @@ That's where you begin to identify with the cause
 Oh.
 
 [00:32:12] Art Bell:  
-of your captor.
+of your captors.
 
 [00:32:13] Peter Gersten:  
-Yeah, the abductor. Well, I guess those people that have these contact benevolence would disagree because they describe- they don't describe an abduction scenario. They describe you know a beautiful angelic kind of contact
+Yeah, the abductor. Well, I guess those people that have these contacts benevolent would disagree because they describe- they don't describe an abduction scenario. They describe you know a beautiful angelic kind of contact
 
 [00:32:26] Art Bell:  
 Yes.

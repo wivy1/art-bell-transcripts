@@ -1958,7 +1958,7 @@ Yes, sir.
 Just something hit me when you guys were talking earlier. You know, Joyce, you say when you heal these people and you kind of get these symptoms sometimes. Do you ever worry about working with an HIV person that you could contract the disease?
 
 [02:28:27] Art Bell:  
-No.
+Yeah.
 
 [02:28:28] Joyce Hawkes:  
 Good question. No, I don't, because I really pay attention to clearing my body at all levels energetically after I do a healing, and what drives that is the desire to continue this gift as long as I can be of help.

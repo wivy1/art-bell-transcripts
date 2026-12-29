@@ -1772,10 +1772,13 @@ Hi. Hi. Okay, this sort of ties into the story you're telling now. How much abou
 I thought last night's guest was absolutely amazing.
 
 [02:15:22] Caller 8:  
-Yeah, he was
+Yeah, he was.
 
-[02:15:24] Art Bell:  
+[02:15:23] Art Bell:  
 In more ways than one.
+
+[02:15:24] Caller 8:  
+He was.
 
 [02:15:25] Caller 8:  
 To start, let me tell you, both my son and I have autism. My son is more severe.
@@ -2057,7 +2060,13 @@ I have no problem believing we went to the moon. Believe me.
 Now, on the matter of the solar power arrays and microwave transmission to Earth, that can be made absolutely safe because the antenna that's receiving the power has to send a signal, lock-in signal to the transmitting antenna.
 
 [02:35:15] Art Bell:  
-Yeah, I've got all that, but you know a guy named Murphy, obviously. Sure, but and I know I don't think you could. It's you shouldn't say that. It's like saying unsinkable. It just can't be. Well, all right, absolutely safe. It just can't be.
+Yeah, I've got all that, but you know a guy named Murphy, obviously.
+
+[02:35:19] Caller 12:  
+Sure, but-
+
+[02:35:19] Art Bell:  
+And I- no, I don't think you could. It's you shouldn't say that. It's like saying unsinkable. It just can't be. Well, all right, absolutely safe. It just can't be.
 
 [02:35:30] Caller 12:  
 There always are some extreme possibilities, obviously, but the point is you can make it sufficiently safe that it's not going to cause any great damage, and the power densities are not that high. That it's not going to go scorching the earth, any event. It might possibly expose some creatures or something to a little bit more power than they're getting from the sun. But you know the power densities are only factor of ten times or something like that.

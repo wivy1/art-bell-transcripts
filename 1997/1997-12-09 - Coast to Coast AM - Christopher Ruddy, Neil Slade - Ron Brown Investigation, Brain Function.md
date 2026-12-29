@@ -1019,13 +1019,25 @@ Mm-hmm.
 Competitive consciousness.
 
 [01:15:42] Art Bell:  
-All right. Here's where I have the hard
+All right. Here's where I have the hard time with it.
 
-[01:15:44] Neil Slade:  
-That we're talking about are purely non-competitive.
+[01:15:43] Neil Slade:  
+And the skills that, that we're talking about are purely non-
 
 [01:15:48] Art Bell:  
-Yes. Yes. Why, though, would any negative motivation for wanting to wield this power, most power you can describe in the world, from nuclear power to any other kind of power, has both positive and negative uses. Now, it's hard. It's easy for me to imagine that this power exists, that we have it latent or developing in our brains. It's hard for me to imagine that we can only use it for good, and cannot use it for reasons ranging from personal profit to evil.
+Yes.
+
+[01:15:49] Neil Slade:  
+Competitive.
+
+[01:15:50] Art Bell:  
+Yes.
+
+[01:15:50] Neil Slade:  
+Okay?
+
+[01:15:51] Art Bell:  
+Yes. Why, though, would any negative motivation for wanting to wield this power, most power you can describe in the world, from nuclear power to any other kind of power, has both positive and negative uses. Now, it's hard. It's easy for me to imagine that this power exists, that we have it latent or developing in our brains. It's hard for me to imagine that we can only use it for good, and cannot use it for reasons ranging from personal profit to evil.
 
 [01:16:26] Neil Slade:  
 Sure.

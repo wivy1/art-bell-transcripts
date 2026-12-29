@@ -332,7 +332,7 @@ How smart or how dumb is that? I mean, to actually a comet after all is well. Wh
 People used to think there's absolutely no chance there could be life in the outer reaches of our solar system, out where the comets are, the Oort cloud. And then more and more people are starting to think, you know, any big rock with ice in it, there could be some liquid in there, especially when a comet comes closer to the sun. If you have liquid water, you have organic material, and comets are filled of organic material. Why not? And so, actually, people are getting a little more concerned that you know it isn't a slam dunk. There's no life out there at all.
 
 [00:54:14] Art Bell:  
-All right, let me understand how great the danger really is, because after all, the Earth is pummeled by things that burn up in our atmosphere and sometimes don't burn up all the way and hit Earth. Right.
+All right, let me understand how great the danger really is, because after all, the Earth is plummeted by things that burn up in our atmosphere and sometimes don't burn up all the way and hit Earth. Right.
 
 [00:54:25] Peter Ward:  
 That's correct.

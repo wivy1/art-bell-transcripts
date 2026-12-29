@@ -786,10 +786,10 @@ Do you get to pick what you do, or are assignments handed to you? Do they say, "
 I think it's a joint venture between us. I pitch ideas, and they're very supportive of the ideas, and they come to me similarly, and we're very much in lockstep.
 
 [01:03:54] Art Bell:  
-All right, first-time caller line. You're on the air with Jim Forbes. Hi. Yeah.
+All right, first-time caller line. You're on the air with Jim Forbes. Hi.
 
-[01:03:59] Caller 4:  
-Hi. I was just wondering. Back in June 30th of 1908, there was a blast over the Tunguska basin in the Soviet Union.
+[01:03:58] Caller 4:  
+Yeah, hi. I was just wondering. Back in June 30th of 1908, there was a blast over the Tunguska basin in the Soviet Union.
 
 [01:04:09] Art Bell:  
 That's right.
@@ -3344,7 +3344,13 @@ Well, yeah, he was talking about that.
 Oh, I missed that.
 
 [03:06:15] Art Bell:  
-Okay, yeah, he was talking about that. Yeah, he was standing right down there on the edge of it with Mr. Shoemaker of Shoemaker-Levy 9, and they were talking about it. Right.
+Okay, yeah, he was talking about that. Yeah, he was standing right down there on the edge of it with Mr. Shoemaker of Shoemaker-Levy 9, and they were talking about it.
+
+[03:06:24] Caller 41 (Robin):  
+Right.
+
+[03:06:24] Art Bell:  
+Yeah.
 
 [03:06:24] Caller 41 (Robin):  
 Right. Have you seen that?
@@ -3407,7 +3413,13 @@ Yes, that's me.
 Hi, Art. It's Anatoly from Florida.
 
 [03:08:24] Art Bell:  
-Yes, sir. Yes, I just- Where in Florida are you?
+Yes, sir.
+
+[03:08:25] Caller 42 (Anatoly):  
+Yes, I just-
+
+[03:08:25] Art Bell:  
+Where, where in Florida are you?
 
 [03:08:27] Caller 42 (Anatoly):  
 It's Margate.

@@ -782,7 +782,13 @@ You can see that this boundary- graphic extends to the equator. All right.
 Yes.
 
 [01:10:38] Richard C. Hoagland:  
-Okay. Now, what you want to do is to take the colors that you see the blues, the reds, the yellows, the greens and translate them into the presence or absence of neutrons. Now, here's where things get a little dicey. Water, if it's down there, is composed of hydrogen and oxygen H2O.
+Okay. Now, what you want to do is to take the colors that you see the blues, the reds, the yellows, the greens
+
+[01:10:45] Art Bell:  
+Yes.
+
+[01:10:45] Richard C. Hoagland:  
+and translate them into the presence or absence of neutrons. Now, here's where things get a little dicey. Water, if it's down there, is composed of hydrogen and oxygen H2O.
 
 [01:10:56] Art Bell:  
 Right.
@@ -3308,10 +3314,28 @@ Anyway, basically, calling about tonight's show as far as the Brookings Institut
 Ah, yes.
 
 [03:37:41] Caller 24 (Richard):  
-Yeah, I would love to see a show, and like it's a suggestion for a future show, whether it's done in the month of March or sometime soon or a month after that, whatever. But could you please, Art? You know, have a show where there's like a real, honest reevaluation of this report, like 2002 style. Like if you were to possibly get some experts, you know, in a panel of your choosing.
+Yeah, I would love to see a show, and like it's a suggestion for a future show, whether it's done in the month of March or sometime soon or a month after that, whatever. But could you please, Art? You know, have a show where there's like a real, honest reevaluation of this report, like 2002 style. Like if you were to possibly get some experts,
+
+[03:38:10] Art Bell:  
+You know what I think, sir?
+
+[03:38:10] Caller 24 (Richard):  
+In a panel of your choosing, you know.
 
 [03:38:12] Art Bell:  
-You know what I think, sir? What I have suggested. I'm going to tell you a little secret. I have suggested to people who have the money to fund such a thing that there should be a second Brookings report, and that idea is being worked on. The Brookings Institution claims to be busy with other things, so even if funded, they might not do it. But I would like to see a second Brookings report. I'm sure that I really don't have. Look, this is something you could not have a public, full public discussion about. You just couldn't do it. I don't think you could do it. Maybe you could. What do I know? I'll consider it.
+Now, you know what I think, sir?
+
+[03:38:14] Caller 24 (Richard):  
+What?
+
+[03:38:14] Art Bell:  
+I have suggested- I'm going to tell you a little secret.
+
+[03:38:18] Caller 24 (Richard):  
+Okay.
+
+[03:38:18] Art Bell:  
+I have suggested to people who have the money to fund such a thing that there should be a second Brookings report, and that idea is being worked on. The Brookings Institution claims to be busy with other things, so even if funded, they might not do it. But I would like to see a second Brookings report. I'm sure that I really don't have. Look, this is something you could not have a public, full public discussion about. You just couldn't do it. I don't think you could do it. Maybe you could. What do I know? I'll consider it.
 
 [03:38:55] Caller 24 (Richard):  
 Okay. Like out of curiosity, exactly, how big is this vocal minority, as far as you know?

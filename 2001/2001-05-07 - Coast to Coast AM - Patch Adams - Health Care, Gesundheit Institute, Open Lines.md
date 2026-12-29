@@ -407,13 +407,25 @@ Any time where they think that the most expensive, highest tech will give them a
 Are they okay? Are they wrong in thinking that?
 
 [00:34:25] Patch Adams:  
-Wrong. I mean, I'm not the judge here. You know, I. What I'm, yeah, what I'm getting, the system is messed up. Yeah, what I'm getting, the system is unhealthy.
+Wrong. I mean, I'm not the judge here. You know, I-
+
+[00:34:30] Art Bell:  
+What I'm- yeah, what I'm getting-
+
+[00:34:30] Patch Adams:  
+The system is messed up.
+
+[00:34:32] Art Bell:  
+Yeah, what I'm getting-
+
+[00:34:32] Patch Adams:  
+The system is unhealthy.
 
 [00:34:34] Art Bell:  
-Yes, but all I'm getting at here is people
+Yes, but all I'm getting at here is, what-
 
 [00:34:36] Patch Adams:  
-Who are unhealthy and are rich. They want, even the middle class, they say, "I want the best."
+People who are unhealthy and are rich. They want, even the middle class, they say, "I want the best."
 
 [00:34:45] Art Bell:  
 Okay.
@@ -1361,7 +1373,13 @@ You really think so?
 Oh, yeah. I mean, look, people are not going to kick into a wild project like this, as you would say. You know, just for nothing. I mean, they don't know who owns it, what could potentially happen with it in the future.
 
 [01:44:57] Art Bell:  
-But why not? Okay. Well, wait. I mean, why not be that crazy? What's
+But why not?
+
+[01:44:58] Caller 5 (Jeff):  
+Okay, well, wait.
+
+[01:44:58] Art Bell:  
+Well, I mean, why not be that crazy? What's, what's-
 
 [01:45:01] Caller 5 (Jeff):  
 Because people do not very few people are going to be willing to take that kind of a leap of faith. What he should do, he should allow benefactors or donors to literally buy stock in the hospital. The more you contribute,
@@ -1739,7 +1757,19 @@ No, if I wanted a touchy feely eye, I'd have said, hey, make me up a touchy feel
 Oh, it looks evil though. It looks, it gives your imagination of you know you're talking all.
 
 [02:12:01] Art Bell:  
-I'm not putting down your kind of eye. I'm just saying that's what I wanted was an evil eye. Oh well. So cook me up an evil eye, would you? Okay. All right, I'll look for it. That's right. I remember we had the evil eye thing. And I'll still take you if you've got a good evil eye, I'll take it. I like evil eyes. I don't know why. So. No touchy. If I want touchy feely eyes, we'll ask for them. Right now, I want an evil eye. And even then, I wanted an evil eye. East of the Rockies, you're on the air. Good morning.
+I'm not putting down your kind of eye. I'm just saying that's what I wanted was an evil eye.
+
+[02:12:06] Caller 10 (Rick):  
+Oh, well.
+
+[02:12:07] Art Bell:  
+So cook me up an evil eye, would you?
+
+[02:12:10] Caller 10 (Rick):  
+Okay.
+
+[02:12:11] Art Bell:  
+All right, I'll look for it. That's right. I remember we had the evil eye thing. And I'll still take you if you've got a good evil eye, I'll take it. I like evil eyes. I don't know why. So. No touchy. If I want touchy feely eyes, we'll ask for them. Right now, I want an evil eye. And even then, I wanted an evil eye. East of the Rockies, you're on the air. Good morning.
 
 [02:12:39] Caller 11:  
 Hey, how you doing? Great show.
@@ -2105,10 +2135,16 @@ Thank you.
 Can I bring you back into some of the subjects you were talking about?
 
 [02:24:22] Art Bell:  
-Anything you want to talk about? Oh, great. Open lines. What do you want? Okay,
+Anything you want to talk about.
 
-[02:24:25] Caller 16:  
-There was there's a program called Praise the Lord, and there was a surgeon on there who wrote a book.
+[02:24:23] Caller 16:  
+Oh, great.
+
+[02:24:23] Art Bell:  
+It's open lines. What do you want to talk about?
+
+[02:24:24] Caller 16:  
+Okay. There was- there's a program called Praise the Lord, and there was a surgeon on there who wrote a book.
 
 [02:24:30] Art Bell:  
 You're talking about that? That was Jim and Tammy Bakker's program, wasn't it? PTL.

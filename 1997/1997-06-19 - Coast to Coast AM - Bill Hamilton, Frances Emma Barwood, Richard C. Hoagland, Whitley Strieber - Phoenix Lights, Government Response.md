@@ -119,7 +119,7 @@ Well, he-I have never seen him behave in this fashion. This seems out of charact
 Yes, and Frances Barwood along the way.
 
 [00:16:14] Bill Hamilton:  
-Yes. Now we're conducting a serious, ongoing investigation. We're talking to-you know-we're having new witnesses come forth who may be put a little put off by all of this. We have filed An FOIA request with the FAA, and the request was to seek any and all records, documents, and audiotapes regarding unidentified objects, flight flares, or any other unusual airborne phenomenon in the vicinity of Phoenix on that particular night.
+Yes. Now we're conducting a serious, ongoing investigation. We're talking to-you know-we're having new witnesses come forth who may be put a little put off by all of this. We have filed An FOIA request with the FAA, and the request was to seek any and all records, documents, and audiotapes regarding unidentified objects, lights, flares, or any other unusual airborne phenomenon in the vicinity of Phoenix on that particular night.
 
 [00:16:50] Art Bell:  
 All right. Hopefully, you'll get some sort of a cogent answer to that. I, but I wouldn't hold my breath if this is as serious as it would appear to be. Now, you said one other thing when you called me earlier. You said that Phoenix has got FBI crawling all over it.

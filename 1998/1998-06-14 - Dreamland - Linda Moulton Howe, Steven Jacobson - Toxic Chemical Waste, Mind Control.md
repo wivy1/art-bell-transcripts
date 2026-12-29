@@ -1046,7 +1046,13 @@ I agree.
 They're not listening to the message of the lyrics.
 
 [01:36:47] Art Bell:  
-I absolutely agree with your all your general assessments. What I have not yet had proven to me is a conscious evil effort to manipulate society toward a complete breakdown, which is what you would have to have before you would accept some sort of global governance, some great savior to come along and save your butt and pull your butt out of the fire. You follow me? I accept all your premises, but you haven't yet, for me, made the connection to the specific dark conspiracy to do what you think is underway.
+I absolutely agree with your all your general assessments. What I have not yet had proven to me is a conscious evil effort to manipulate society toward a complete breakdown, which is what you would have to have before you would accept some sort of global governance, some great savior to come along and save your butt and pull your butt out of the fire. You follow me?
+
+[01:37:15] Steven Jacobson:  
+Yeah.
+
+[01:37:15] Art Bell:  
+I accept all your premises, but you haven't yet, for me, made the connection to the specific dark conspiracy to do what you think is underway.
 
 [01:37:26] Steven Jacobson:  
 Well, I think perhaps then you need to hear these audio cassettes because one, it's not it's different than a conversation. It's very tightly scripted, leading from the beginning to its conclusion to show how all these things fit together.

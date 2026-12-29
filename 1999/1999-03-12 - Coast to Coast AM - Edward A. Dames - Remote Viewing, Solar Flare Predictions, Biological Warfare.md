@@ -38,7 +38,13 @@ Let me make it as short and painless as possible. Then I was the operations and 
 Nightline program.
 
 [00:04:09] Edward A. Dames:  
-Yes. Yes. That's correct.
+Yes. Yes.
+
+[00:04:10] Art Bell:  
+Mm-hmm.
+
+[00:04:10] Edward A. Dames:  
+That, that's correct.
 
 [00:04:12] Art Bell:  
 Boy, what a shocker that was for everybody! One night, there's Ted Koppel actually revealing to all of America that we had this program for 20 years called remote viewing. Now, what is everybody will say, and this will prevent the questions, I hope. Everybody writes to me and says, "God, what is remote viewing? What is it?"

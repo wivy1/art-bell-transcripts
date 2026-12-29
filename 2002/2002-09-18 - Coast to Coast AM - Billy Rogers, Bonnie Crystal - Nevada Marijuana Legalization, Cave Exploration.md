@@ -19,7 +19,13 @@ Really?
 Absolutely.
 
 [00:06:12] Art Bell:  
-So you've listened,
+Really?
+
+[00:06:12] Billy Rogers:  
+Absolutely.
+
+[00:06:12] Art Bell:  
+So you've listened?
 
 [00:06:14] Billy Rogers:  
 Been listening for about six or seven years, especially on those long drives to Las Vegas from Texas. You keep me awake at night, and always a pleasure to listen to.

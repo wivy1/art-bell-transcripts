@@ -1868,7 +1868,13 @@ That's true, and I suppose trade with the U.S. and Europe and in Asia.
 Well, sure. I mean, we're trading now only we're not getting any of it.
 
 [02:02:13] Art Bell:  
-Well, there is also... There has also been the proposition forwarded that if the East does split, that the West, several provinces in the West, may join the U.S.
+Well, there- there is al-
+
+[02:02:14] Caller 23:  
+Ottawa's getting it, that's all.
+
+[02:02:15] Art Bell:  
+There has also been the proposition forwarded that if the East does split, that the West, several provinces in the West, may join the U.S.
 
 [02:02:27] Caller 23:  
 Yes, that's possible, and the East Coast may join with the U.S., which may or may not be a good thing. But I don't believe Canada is well.

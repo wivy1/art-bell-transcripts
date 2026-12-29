@@ -187,7 +187,7 @@ I'm listening.
 Okay, and we did a really neat 45-minute powwow where we just talked about real simple values. I have, I've been inspired by God, and I really believe I'm a vehicle of God, and He's given me a very simple philosophy to teach children, and in real simply, it starts with one O, and then it goes to two. The one O is one God, and two E's, which is everything and everyone, and then eight S's. Somehow, sometime, something, somewhere, some more summer, and I'm really all over the place right now.
 
 [00:32:49] Art Bell:  
-All right. I'll tell you what. Hold it right there. I'm going to agree with you that our children are our future, and that if we don't eventually go back to some of the original values that we've - oh, I don't know, they've just sort of worn away, haven't they? They haven't died a quick death. They've just sort of worn away. We did a whole show on this not very long ago on what's wrong with our country? What's wrong with the world right now? And I remain convinced that this wonderful technological world that we live in now has succeeded in isolating people to the point where they're not interacting with each other any longer. They're interacting at an arm's length or more. You can now go onto the internet and write something about somebody without taking any responsibility for what you write at all, and put a little handle instead of your name. Not take any responsibility. Communicate across large distances, but not face to face. So, I don't know. The world has changed in a lot of somewhat negative ways. And either we move a little bit in the opposite direction, or I think we face a very uncertain future. And certainly, the only way it's going to change is going to be with our children. So he's right about that as well. Wildcard line, you're on the air.
+All right, all right. I'll tell you what. Hold it right there. I'm going to agree with you that our children are our future, and that if we don't eventually go back to some of the original values that we've - oh, I don't know, they've just sort of worn away, haven't they? They haven't died a quick death. They've just sort of worn away. We did a whole show on this not very long ago on what's wrong with our country? What's wrong with the world right now? And I remain convinced that this wonderful technological world that we live in now has succeeded in isolating people to the point where they're not interacting with each other any longer. They're interacting at an arm's length or more. You can now go onto the internet and write something about somebody without taking any responsibility for what you write at all, and put a little handle instead of your name. Not take any responsibility. Communicate across large distances, but not face to face. So, I don't know. The world has changed in a lot of somewhat negative ways. And either we move a little bit in the opposite direction, or I think we face a very uncertain future. And certainly, the only way it's going to change is going to be with our children. So he's right about that as well. Wildcard line, you're on the air.
 
 [00:34:16] Caller 6 (Joe):  
 Hello, Art. This is Joe from L.A. It's a pleasure to speak to you again. I just want to pile on another bee story to the mounting stories.
@@ -796,7 +796,13 @@ And it's only happened a couple of times.
 It sounds to me like you're going to go back to this Devils Hole area. Do you have an expectation that something major is still there?
 
 [01:48:52] Ryan S. Wood:  
-Yes, I have an expectation that there's still evidence there, and I think there's evidence at you know one of the talks that I had at last year's crash retrieval conference was I had a experimental plane archaeologist come and present, and after his presentation, he'd been to 100 different classified airplane crashes. Some of it, you know, very super secret. Some of it, you know, both stealth fighter crashes and so forth. And I walked away with a profound happiness that there's no way in hell that they can cover up a crash effectively. If it impacts the ground and spreads around, they can't pick it all up.
+Yes, I have an expectation that there's still evidence there, and I think there's evidence at you know one of the talks that I had at last year's crash retrieval conference was I had a experimental plane archaeologist come and present, and after his presentation, he'd been to 100 different classified airplane crashes. Some of it, you know, very super secret. Some of it, you know, both stealth fighter crashes and so forth. And I walked away with a profound happiness that there's no way in hell that they can cover up a crash effectively. If it impacts the ground and spreads around, they can't -
+
+[01:49:37] Art Bell:  
+Oh, I see.
+
+[01:49:38] Ryan S. Wood:  
+- pick it all up.
 
 [01:49:39] Art Bell:  
 Yeah,
@@ -919,10 +925,16 @@ Well, I don't think it's that bad. I mean, I've been to MUFON conferences and be
 Heated debates are fine, but when it degenerates into personal attacks, which inevitably it does, I've watched. I've watched it over the years, Ryan. Ufology just decimates itself; it really does.
 
 [02:01:12] Ryan S. Wood:  
-Well, I just want to do what I can do, and that is to focus on what I think is the important stuff, and that's crashes and the documents and the papers.
+Well, I just want to do what I can do, and that is to focus on what I think is the important stuff, and that's crashes and the documents and the paper trail.
 
 [02:01:26] Art Bell:  
-Oh, it's important work. It's important work, Ryan. There's no question about it. It's just that I hate to see ufology do this to itself. God knows, there's few enough who are investigating all of this sort of thing, as you are. Very few of us, indeed, in the world, and we seem to just eternally fight with each other. Maybe it's just the nature of man. Let's take some calls and see what we've got. Randy in Georgia, you're on the air with Ryan Wood. Hello.
+Oh, it's important work. It's important work, Ryan.
+
+[02:01:30] Ryan S. Wood:  
+Yeah.
+
+[02:01:30] Art Bell:  
+There's no question about it. It's just that I hate to see ufology do this to itself. God knows, there's few enough who are investigating all of this sort of thing, as you are. Very few of us, indeed, in the world, and we seem to just eternally fight with each other. Maybe it's just the nature of man. Let's take some calls and see what we've got. Randy in Georgia, you're on the air with Ryan Wood. Hello.
 
 [02:01:53] Caller 8 (Randy):  
 Hi, Art. How you doing?
@@ -958,10 +970,10 @@ Always, always.
 Did you get any answers?
 
 [02:03:28] Caller 8 (Randy):  
-No, but the cockpit was the same cockpit that was used on the X-plane that we did build and it flew in the '80s. It was
+No, but the cockpit was the same cockpit that was used on the X-plane that we did build and it flew in the '80s.
 
 [02:03:38] Ryan S. Wood:  
-A single seat or two seats or
+Yeah, was it a single seat or two seats or-
 
 [02:03:41] Caller 8 (Randy):  
 Did I what?

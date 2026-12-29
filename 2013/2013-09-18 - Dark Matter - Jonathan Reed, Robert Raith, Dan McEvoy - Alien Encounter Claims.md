@@ -352,7 +352,19 @@ I was crawling the ground. The air felt different. It felt spongy and thick and 
 Quick question: Do you think that the effect that stayed with you for like a couple of hours that you just described to us was from being in continued proximity to that body? I mean, I would do the same thing, try and crawl away from it. But I'm just wondering: Do you think that continuing effect was because the body was there, or just from what happened when you cracked that thing in the skull?
 
 [00:36:45] Jonathan Reed:  
-I think it was a combination of things, of events. As I tried to crawl away, using what little logic I could find that made any sense, I started to hear a sound-a sound in the forest-and it was like a low, ebbing, harmonic tone. And I didn't know what it was. I didn't know where it was coming from. But in my mind, I thought, "Well, maybe it's another hiker. Maybe somebody's got a radio or a boombox or something." And I'm hearing the sound, and I thought, "Yes, I need help. I hope you know that this is what it is." And so I would kind of crawl a little further, and I kind of propped myself up next to a tree, and then I'd get sick again, and I'd throw up, and I'd you know just lose all control of my body. But I didn't see anything, but I still could hear this sound. I could almost feel this sound, and it was almost like it was scratching in my ears, almost a tactile feeling. And I went a little farther, and I'd fall down, and then I'd prop myself up against a tree, and I'd get sick again. And finally, I got almost angry, and I got up and I kind of ran through the brush, and actually fell down in this little ravine, and then I realized I was next to something that was unbelievable. It was a big black shaped, diamond shaped object that I estimated to be approximately 9.5 feet long by about 2 to 3 feet high and about 3 to 4 feet wide. And it was black.
+I think it was a combination of things, of events. As I tried to crawl away, using what little logic I could find that made any sense, I started to hear a sound-a sound in the forest-and it was like a low, ebbing, harmonic tone. And I didn't know what it was. I didn't know where it was coming from. But in my mind, I thought, "Well, maybe it's another hiker. Maybe somebody's got a radio or a boombox or something." And I'm hearing the sound, and I thought, "Yes, I need help. I hope, you know, that this is what it is."
+
+[00:37:27] Art Bell:  
+Right.
+
+[00:37:27] Jonathan Reed:  
+And so I would kind of crawl a little farther, and I kind of propped myself up next to a tree, and then I'd get sick again, and I'd throw up, and I'd you know just lose all control of my body.
+
+[00:37:40] Art Bell:  
+Mm-hmm.
+
+[00:37:40] Jonathan Reed:  
+But I didn't see anything, but I still could hear this sound. I could almost feel this sound, and it was almost like it was scratching in my ears, almost a tactile feeling. And I went a little farther, and I'd fall down, and then I'd prop myself up against a tree, and I'd get sick again. And finally, I got almost angry, and I got up and I kind of ran through the brush, and actually fell down in this little ravine, and then I realized I was next to something that was unbelievable. It was a big black shaped, diamond shaped object that I estimated to be approximately 9.5 feet long by about 2 to 3 feet high and about 3 to 4 feet wide. And it was black.
 
 [00:38:48] Art Bell:  
 We've got a photograph. Yeah, we've got a picture, folks, of this on the website. Big picture.

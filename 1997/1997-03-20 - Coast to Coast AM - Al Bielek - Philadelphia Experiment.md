@@ -397,7 +397,13 @@ And we continued working after that.
 What were you doing? Were you a labor person, setting up coils, building things, or what were you doing?
 
 [00:26:34] Al Bielek:  
-We were brought on board by the Navy, and apparently because of our fathers' connections, we both had degrees, PhDs in physics. We both graduated in the summer of '39 from Harvard, and brother Duncan from University of Edinburgh in Edinburgh, Scotland. And we enlisted in the Navy in September of '39. Went through a 90-day wonder school training, as we called it, and. 1940 we became part of the project. Now, what did we do is what you asked. Basically, we had to be brought up to speed of what we thought we knew everything, but we quickly found out we didn't know what the cutting edge of science and technology was far ahead of the schools. When we were brought up to speed, our task was twofold: one, to give whatever assistance we could theoretically, or in terms of building some specialized equipment, and secondly, to learn and understand what the whole system was about, because at a later date, the two of us were designated as the people who operated the equipment when it came to the point of onboard equipment on an operating ship.
+We were brought on board by the Navy, and apparently because of our fathers' connections, we both had degrees, PhDs in physics. We both graduated in the summer of '39 from Harvard, and brother Duncan from University of Edinburgh in Edinburgh, Scotland. And we enlisted in the Navy in September of '39. Went through a 90-day wonder school training, as we called it.
+
+[00:27:00] Art Bell:  
+Yeah.
+
+[00:27:00] Al Bielek:  
+And in January 1940 we became part of the project. Now, what did we do is what you asked. Basically, we had to be brought up to speed of what we thought we knew everything, but we quickly found out we didn't know what the cutting edge of science and technology was far ahead of the schools. When we were brought up to speed, our task was twofold: one, to give whatever assistance we could theoretically, or in terms of building some specialized equipment, and secondly, to learn and understand what the whole system was about, because at a later date, the two of us were designated as the people who operated the equipment when it came to the point of onboard equipment on an operating ship.
 
 [00:27:40] Art Bell:  
 So, in other words, they at that point already were anticipating a live experiment down line, and you had to be brought up to speed, know know the theory, and understand how to operate the equipment,
@@ -913,7 +919,7 @@ Just about 20 minutes when we had orders to shut the equipment down. And
 Were these orders issued prior? What I'm getting at here is, in the condition that you were in, disappeared. Were you able to communicate with them, or did you have orders to, you know, in 20 minutes shut down?
 
 [00:59:02] Al Bielek:  
-Orders in advance as to the profile of the test, as to how we were to proceed, and there was to be about 20 minutes, and they were hoping they would be able to communicate with us by radio for an actual shutdown, As a matter of fact, they made the attempt to communicate with us, but as I remember now, we didn't get much of any communication through because that type of field barrier is a barrier to RF communications.
+We had orders in advance as to the profile of the test, as to how we were to proceed, and there was to be about 20 minutes, and they were hoping they would be able to communicate with us by radio for an actual shutdown, As a matter of fact, they made the attempt to communicate with us, but as I remember now, we didn't get much of any communication through because that type of field barrier is a barrier to RF communications.
 
 [00:59:27] Art Bell:  
 Oh, I bet you were creating more noise across every frequency. We were. I'm sure we were.
@@ -1336,11 +1342,9 @@ Uh huh.
 And after we got done with that tour, they sat us down in front of a TV set, large screen color TV, which of course didn't exist in 1943.
 
 [01:29:14] Art Bell:  
-What was that like? Seeing that, I
+What was that like? Seeing that, I can't-
 
 [01:29:16] Al Bielek:  
-Can't.
-
 Well, that was rather interesting because we watched this, and there were over several hours discussions about man and the moon, the Cold War, views of modern cities with their freeways and their incredible traffic jams. But the thing that really got to us was one of the commercials, in which they were saying, "On your next vacation trip to Hawaii, why not fly with us in our 747 jet?" And then they show a picture of a 747 jet. Well, to somebody in this era, that doesn't mean anything. But to somebody from 1943, well, this is what the hell is that?
 
 [01:29:52] Art Bell:  

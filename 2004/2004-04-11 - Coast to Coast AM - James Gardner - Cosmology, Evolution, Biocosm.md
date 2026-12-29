@@ -710,7 +710,13 @@ Yes, well, we have not yet connected, not so much as one verifiable signal from 
 You know, it's the famous, you know, Fermi paradox. Where are they? And I, my answer to that is, we've only searched a tiny fraction of the, you know, of the.
 
 [00:55:53] Art Bell:  
-I'm not sure that's accurate. I think that Seth would say yes. We haven't searched that much, but actually, they've made a fairly healthy run at it so far. You know, it's nowhere near complete. I'm not suggesting that, but you know, they've done a lot of looking with no results yet.
+I'm not sure that's accurate. I think that Seth would say yes. We haven't searched that much, but actually, they've made a fairly healthy run at it so far. You know, it's nowhere near complete.
+
+[00:56:06] James Gardner:  
+Right.
+
+[00:56:06] Art Bell:  
+I'm not suggesting that, but you know, they've done a lot of looking with no results yet.
 
 [00:56:12] James Gardner:  
 Yeah, but I think there's. I think Seth would agree, and certainly I think there's a lot of looking to do. For one thing, we've only just begun to look at what is called optical SETI,
@@ -1214,7 +1220,13 @@ Well, I think, and I think that's a very interesting possibility because once it
 Given and do you think that that kind of life is extremely common and that complex life like human beings is extremely or even fairly rare, or how rare would you?
 
 [01:35:59] James Gardner:  
-I think it's I it's certainly rarer. My only, and again, we'll know a lot more when we have more samples to judge from. I think it is somewhat rare, but not extraordinarily rare in the galaxy, in the universe as a whole. I think that it's likely that simple life is relatively commonplace, and that we're likely to find it even in our own solar system. By simple, I mean bacterial life.
+I think it's I it's certainly rarer. My only, and again, we'll know a lot more when we have more samples to judge from. I think it is somewhat rare, but not extraordinarily rare in the galaxy, in the universe as a whole. I think that it's likely that simple life is relatively commonplace, and that we're likely to find it even in our own solar system.
+
+[01:36:31] Art Bell:  
+Mm-hmm.
+
+[01:36:32] James Gardner:  
+By simple, I mean bacterial life.
 
 [01:36:35] Art Bell:  
 If everything that you are saying is so in the manner in which we evolved and came to be here, then if you were to write up a set of rules, ten of them, say, and they were to replace, say, the Ten Commandments, in what way would they be different than, you know, the tablets?
@@ -1469,7 +1481,13 @@ We might be. And monkeys are still monkeys for the same reason that you know tha
 Okay, but even all that said, there should be a scientific clue somewhere of, you know, of the process underway, even at a macro level.
 
 [01:54:14] James Gardner:  
-And it might show up, but it's again our time frame is so we are biased in favor of sort of seeing rapid changes, and changes occur, you know, they can occur over geological periods, millions of years.
+And it might show up, but it's again our time frame is so we are biased in favor of sort of seeing rapid changes,
+
+[01:54:24] Art Bell:  
+Uh-huh.
+
+[01:54:24] James Gardner:  
+And changes occur, you know, they can occur over geological periods, millions of years.
 
 [01:54:30] Art Bell:  
 So then, if we could get some sort of life established in some soup that we would create in some sort of biodome, then we could conceivably attempt to prove that theory. We could shock that environment in some incredibly crippling manner and see if there was an evolutionary answer.
@@ -1661,7 +1679,13 @@ Oh boy, I don't know the answer to that question because I'm. I guess I'm not as
 And that's as much of a tip of the hat to religion as you're really going to be making, right?
 
 [02:06:27] James Gardner:  
-Well, I guess other than to say that you know that when we talk about the end point of the evolutionary process that I'm hypothesizing, I think you're talking about a state of development, sophistication, intelligence that, you know, the ultra skeptic Michael Shermer said. Just as I, as the old saying goes, with regard to sufficiently advanced technology being indistinguishable from magic, sufficiently evolved mind is indistinguishable from our from the traditional notion of divinity of God.
+Well, I guess other than to say that you know that when we talk about the end point of the evolutionary process that I'm hypothesizing, I think you're talking about a state of development, sophistication, intelligence that, you know, the ultra skeptic Michael Shermer said. Just as I, as the old saying goes, with regard to sufficiently advanced technology being indistinguishable from magic,
+
+[02:07:03] Art Bell:  
+Yes.
+
+[02:07:04] James Gardner:  
+Sufficiently evolved mind is indistinguishable from our from the traditional notion of divinity of God.
 
 [02:07:13] Art Bell:  
 Okay. Have you devoted in your studies very much time to religion? I mean, you must have taken moments and looked really hard at the Bible and looked at it literally and compared it with what you think might be so, and you just had to have done that. Yeah,
@@ -1823,7 +1847,13 @@ And in the Golden Rule, there's like a dozen of those. The Islamic being the mos
 Or one of my frequent guests, Dr. Michio Kaku, he is fond of saying that the theory of everything, that which brings it all together, that magic moment, may be an equation no longer than your thumb. What do you think, James?
 
 [02:20:57] James Gardner:  
-I think that's very possibly true. It would be interesting when you have him on next time to ask him what he thinks about the possibility that superstring theory, which is his field of expertise, seems to allow millions and zillions of different kinds of universes, with no one of them mathematically favored, and in only a tiny fraction of which would be life-friendly. And how can that mystery be solved?
+I think that's very possibly true. It would be interesting when you have him on next time
+
+[02:21:04] Art Bell:  
+Yes.
+
+[02:21:06] James Gardner:  
+To ask him what he thinks about the possibility that superstring theory, which is his field of expertise, seems to allow millions and zillions of different kinds of universes, with no one of them mathematically favored, and in only a tiny fraction of which would be life-friendly. And how can that mystery be solved?
 
 [02:21:33] Art Bell:  
 And I would ask of Dr. Kaku and yourself because you're really sort of in the same. I don't know. You're over there standing there with Dr. Kaku in a lot of the ways you believe,

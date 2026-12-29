@@ -1438,7 +1438,13 @@ Hi, this is Jeff from Peoria.
 Yes, Jeff, how's Peoria?
 
 [01:16:18] Caller 23 (Jeff):  
-Oh, it's pretty great. Good. Kind of an island of peace in this stormwind, I think.
+Oh, it's pretty great.
+
+[01:16:19] Art Bell:  
+Good.
+
+[01:16:20] Caller 23 (Jeff):  
+Kind of an island of peace in this storm we're in, I think.
 
 [01:16:23] Art Bell:  
 So far.

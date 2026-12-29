@@ -945,7 +945,19 @@ Yeah, sure. To be honest, my thoughts are that the whole you know soul recycling
 As a matter of fact, generally, Jim, from birth or from the moment that a person can relate their sexuality or their feelings of their sexuality, they're saying, "I'm in the wrong body."
 
 [01:52:07] Jim Elvidge:  
-Mm-hmm. Yeah, it might not be what they were expecting for one reason or another, and one of the things I find kind of interesting is the whole nature versus nurture argument, especially as it relates to identical twin studies. So, identical twins who have not been separated, grew up with the same genetics or nearly the same genetics in the same environment, and yet one of them is has one set of values; the other has another set of values. One of them is homosexual; the other one's heterosexual. You know what explains these differences? Could be something that it's more the soul. It's more, you know, their you know innate nature and where they were previously, or their whole history of their soul evolution could be completely different than their sibling.
+Mm-hmm. Yeah, it might not be what they were expecting for one reason or another, and one of the things I find kind of interesting is the whole nature versus nurture argument, especially as it relates to identical twin studies. So, identical twins who have not been separated, grew up with the same genetics or nearly the same genetics in the same environment, and yet one of them is has one set of values; the other has another set of values.
+
+[01:52:34] Art Bell:  
+Mm-hmm.
+
+[01:52:35] Jim Elvidge:  
+One of them is homosexual; the other one's heterosexual.
+
+[01:52:37] Art Bell:  
+Mm-hmm.
+
+[01:52:38] Jim Elvidge:  
+You know what explains these differences? Could be something that it's more the soul. It's more, you know, their you know innate nature and where they were previously, or their whole history of their soul evolution could be completely different than their sibling.
 
 [01:52:54] Art Bell:  
 Fascinating. Maybe we could just call it a recycling error.

@@ -1011,7 +1011,7 @@ Well, they use springs or wells or cisterns for the water supply,
 But I mean, still, that's a brutal way to live. And you know, maybe you talked your wife into everything else, but when you took her there to live with the Minimites and she found out it was basically a hole in the ground, how did she handle that?
 
 [01:37:02] Eric Brende:  
-Well, actually, the spring water that we got was very good. It was wonderfully tasty and it was perfectly sanitary. I think when you run into really serious problems with drinking water, it's oftentimes in cities. That's why typhoid, you know, 100 years ago, 150 years ago, was concentrated in industrialized cities because you had large amounts of people working in these factories and they didn't have good enough water and there was raw sewage overflowing. That was actually a bad technological side effect.
+Well, actually, the spring water that we got was very good. It was wonderfully tasty and it was perfectly sanitary. I think when you run into really serious problems with drinking water, it's oftentimes in cities. That's why typhoid, you know, 100 years ago, 150 years ago, was concentrated in industrialized cities because you had large amounts of people working in these factories and they didn't have good enough water and there was raw sewage overflowing. And that was actually a bad technological side effect.
 
 [01:37:34] Art Bell:  
 I know, but you're still not telling me how your wife reacted to the facilities being that away.

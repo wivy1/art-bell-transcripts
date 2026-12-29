@@ -854,7 +854,7 @@ Right. It's kind. It's kind of constantly rolling downhill, so to speak.
 Yeah.
 
 [00:57:43] Bob Lazar:  
-Which is the opposite of how our vehicles travel. We always accelerate air, throw exhaust out the back, do something to propel something forward, and in the air anyway. And this eventually operates the opposite.
+Which is the opposite of how our vehicles travel. We always accelerate air, throw exhaust out the back, do something to propel something forward, and in the air anyway. And this essentially operates the opposite.
 
 [00:58:02] Art Bell:  
 Now, is it dependent on a local field of gravity? In other words, obviously these ships are designed to fly through interstellar space, and I wonder what if they're using gravity in that manner. Then how does local gravity, I wonder, affect them? In other words, the Earth has gravity, and when they're within our field, is it any different than when they're in interstellar space in terms of the way it operates?

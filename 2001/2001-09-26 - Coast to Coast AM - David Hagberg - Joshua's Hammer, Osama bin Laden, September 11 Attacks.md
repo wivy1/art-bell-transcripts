@@ -1994,7 +1994,7 @@ Well, you'd have to keep it on an operational, logistic basis of names, places, 
 Okay, they're kicking us out, and they're kicking the Red Cross and the UN and all those guys. They're kicking them all out. They've arrested them. They've they're stealing the food. No, it doesn't work.
 
 [02:52:39] Art Bell:  
-David, we're out of time. Listen, it has been such a pleasure having you.
+David, we're out of time. Listen, it has been such a pleasure having you on the air.
 
 [02:52:44] David Hagberg:  
 Despite the fact it's o'dark-thirty here, it has been a great pleasure. I could get addicted to late-night radio, and you've been a wonderful, a wonderful host.

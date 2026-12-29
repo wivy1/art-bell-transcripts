@@ -669,10 +669,7 @@ Yes, Dan.
 Big fan. It's an honor to talk to you.
 
 [00:42:10] Art Bell:  
-Well, thank you.
-
-[00:42:11] Caller 9 (Dan):  
-Thank you.
+Well, thank you. Thank you.
 
 [00:42:12] Caller 9 (Dan):  
 I got a prediction for you. I predict that in the year 2005, an anti-communist group in North Korea will unseat the dictator Kim Jong Il.
@@ -1014,7 +1011,7 @@ Well, I figure it's time. Well, first of all, the visitors or the aliens that co
 Sure, could be. I have long suspected that. Well, I mean, really, if time travel is ever going to be possible, then we should be visited from time to time, shouldn't we?
 
 [00:58:30] Caller 14 (Kerry):  
-Yeah, but you know, I've thought about that for years and years, and I figured that's probably what's really going on. Now the government's known about it, but we're going to know about it as you know.
+Yeah, but you know, I've thought about that for years and years, and I figured that's probably what's really going on. Now the government's known about it, but we're going to know about it as, you know, as everybody else.
 
 [00:58:41] Art Bell:  
 So, what should I put down? Time travelers reveal themselves?
@@ -1205,7 +1202,13 @@ All right.
 I predict there's going to be a very destructive volcano.
 
 [01:10:56] Art Bell:  
-A volcano. Uh huh. Okay. Very. Any idea where?
+A volcano.
+
+[01:10:58] Caller 17 (Peggy):  
+Uh huh.
+
+[01:11:00] Art Bell:  
+Okay. Very. Any idea where?
 
 [01:11:03] Caller 17 (Peggy):  
 No, I wish I could, but I just see the pictures. I can see the visions of them.

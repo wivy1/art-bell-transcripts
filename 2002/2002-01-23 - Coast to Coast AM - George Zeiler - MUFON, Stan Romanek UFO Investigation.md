@@ -124,7 +124,13 @@ Sounds as bad as here. We it's either hot and humid here, or we have a hurricane
 Well, okay. Now here's one more thing about the this whole mold business. Now, when I was in high school, I don't remember one story ever any place of any place closing because of mold, of high schools and you know county buildings and such closing because of mold. Now maybe it happened, and I wasn't paying attention, but I don't remember anything like that. Not on the scale that we've got now.
 
 [00:26:37] Caller 3 (Jonathan):  
-Well, there's side effects like people are getting rashes from it. That's right. That's right. Lung allergies and it just it's really bad. I mean I come from a house here where three of the members of a four-member family here get allergies real bad, and if we have any of this mold or anything in your air system ducts or
+Well, there's side effects like people are getting rashes from it and-
+
+[00:26:40] Art Bell:  
+That's right. That's right.
+
+[00:26:41] Caller 3 (Jonathan):  
+Lung allergies and it just it's really bad. I mean I come from a house here where three of the members of a four-member family here get allergies real bad, and if we have any of this mold or anything in your air system ducts or
 
 [00:26:56] Art Bell:  
 Sure.
@@ -1492,7 +1498,13 @@ And you know, I think we have to get away from the traditional approaches that h
 Well as bad and as hard as all of this is to contemplate and talk about. Again, I say, you know, the specter of these ufologists tearing each other to pieces over this sort of thing just boils me alive, and I just I don't understand why it's going on. It may be part of some sort of disinformation campaign. It wouldn't take very much because people are human, and they have egos, I suppose, and all you have to do is put a pin in the right place in an ego, and it just goes nuts.
 
 [02:09:02] George Zeiler:  
-I'm always right, and the truth is that all of us may have a single piece. We may be looking at such traditional approaches that we haven't looked to the real issues that may solve what it is. We've come a long way in police science. We've come a long way in our space science, but you know, having trust in a few individuals, and that's what it boils down to. They have trust in a few individuals, and so they become icons, and so they're automatically right. But you know, energetic effect of combining them, Art, is really what's going to propel us into the future.
+I'm always right, and the truth is that all of us may have a single piece. We may be looking at such traditional approaches that we haven't looked to the real issues that may solve what it is. We've come a long way in police science. We've come a long way in our space science, but you know, having trust in a few individuals, and that's what it boils down to. They have trust in a few individuals, and so they become icons, and so they're automatically right. But you know, the-
+
+[02:09:45] Art Bell:  
+Well, George, even-
+
+[02:09:45] George Zeiler:  
+Synergistic effect of combining them, Art, is really what's going to propel us into the future.
 
 [02:09:52] Art Bell:  
 Even some of the very best people that I've dealt with, who are really, really good people, have fallen into the trap of getting into these gigantic fights with other people in the field. And I understand how they fall into it, and I understand how it happens. But I also understand that it has to be stopped somehow, or a very difficult case is going to be impossible to prove. All right, let's continue. First-time caller line, you're on the air with George Zeiler. Hi.

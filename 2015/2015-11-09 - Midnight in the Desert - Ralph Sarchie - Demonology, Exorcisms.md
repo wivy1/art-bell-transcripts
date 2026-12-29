@@ -1570,8 +1570,14 @@ Sorry, Art.
 [02:19:21] Art Bell:  
 That's all right. Bill, it's your turn.
 
+[02:19:26] Caller 18 (Bill):  
+Hi, Art.
+
+[02:19:27] Art Bell:  
+Yes.
+
 [02:19:27] Caller 18 (Bill):  
-My answer: respect and kindness. I'm an atheist, and I have a good friend who is a Christian. And when it comes down to it, we don't argue the faith like what you just told him. So I think that's why he's received like Father was received in kindness, and you know, with warmth is kindness and respect.
+Um, answer: respect and kindness. I'm an atheist, and I have a good friend who is a Christian. And when it comes down to it, we don't argue the faith like what you just told him. So I think that's why he's received like Father was received in kindness, and you know, with warmth is kindness and respect.
 
 [02:19:52] Art Bell:  
 Well, you could be absolutely right. I'm going to have to sit down and think about this really, really hard because the last two priests I had on were very conservative in the church.

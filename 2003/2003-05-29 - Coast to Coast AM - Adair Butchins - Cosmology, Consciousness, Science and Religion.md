@@ -143,10 +143,16 @@ The other thing I wanted to mention to you, being an amateur inventor, I did des
 Email me a chair.
 
 [00:31:58] Caller 1:  
-Not not not. No. Email.
+Not not not. No. Email you-
 
 [00:32:03] Art Bell:  
-Wait a minute. Are you calling from South Africa? You got a deal for me? No, okay.
+Wait a minute. Are you calling from South Africa?
+
+[00:32:05] Caller 1:  
+No, I'm not.
+
+[00:32:05] Art Bell:  
+You got a deal for me? No, okay.
 
 [00:32:07] Caller 1:  
 A description or plans.

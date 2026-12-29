@@ -461,10 +461,10 @@ Oh, absolutely.
 Because there wasn't any thought of that. In fact, I hate to date myself, but let me tell you this: I can remember as a young kid, there was no television.
 
 [00:58:28] Art Bell:  
-Now, see, I don't quite remember that. What I remember, I
+Now, see, I don't quite remember that. What I remember is-
 
 [00:58:30] Jim Marrs:  
-Remember when there was no television.
+I can remember when there was no television.
 
 [00:58:32] Art Bell:  
 I remember the first round little TV that came in a giant box. My dad put an antenna out on the fence, and lo and behold, images appeared. So that dates me.
@@ -650,10 +650,16 @@ There would be a lot of fear, and when people get fearful, they do crazy things.
 Yeah. Okay. Well, that might be the goal of government anyway. So there are a number of people who say, whether UFOs are real or not, there may come a time when the government would, if necessary, stage an event for the very purpose that you just named.
 
 [01:13:40] Jim Marrs:  
-Certainly has happened before. The Nazis themselves burned down the Reichstag, their Congress, and then blamed it on the communists, and then set off a whole nationwide pogrom of people, the Jews and the Communists and everybody else.
+Certainly has happened before. The Nazis themselves burned down the Reichstag, their Congress, and then blamed it on the communists, and then set off a whole nationwide pogrom against all kinds of people, the Jews and the Communists and everybody else.
 
 [01:13:57] Art Bell:  
-Well, we've certainly seen it in foreign affairs. Vietnam is another good example. Exactly the Gulf of Tonkin. We wanted something to happen. We made it happen.
+Well, we've certainly seen it in foreign affairs. Vietnam is another good example.
+
+[01:14:01] Jim Marrs:  
+Exactly.
+
+[01:14:01] Art Bell:  
+The Gulf of Tonkin. We wanted something to happen. We made it happen.
 
 [01:14:05] Jim Marrs:  
 Well, here's the thing. You know, I'm a Vietnam era guy. In fact, I was in the army during Vietnam. I didn't. I didn't go overseas, but I had hoped that we would have learned something from that because going into Vietnam, we were pretty naive and we pretty well believed what we were told and we believed, you know. But coming out of Vietnam, I thought we had wised up some. But then you see the Gulf War. Okay, and here's a guy who had been a two-bit, tin-pot dictator, but he was our two-bit, tin-pot dictator. And then all of a sudden, he on his international bank loans and becomes a the new Hitler. And people, you know, and to me, it was a very blatant. It was an economic situation. Saddam Hussein goes to our ambassador, April Glaspie, and says, "What are y'all going to do if I invade Kuwait?" And he was told, "Well, that's an Arab question. We don't have any particular thought on that." What does that sound like? It sounded like do what you want to do. And yet, when he does it, all of a sudden, President Bush is drawing a line in the sand. And I was absolutely astounded. I look around here and I see all the people I live around and my neighbors and friends and everybody, and everybody's tying yellow ribbons. They're just they're falling for it. And then, of course, we defeat the third largest military force in the world in a matter of you know weeks. And then, as we're about to close it all down and claim the final victory, I don't know. I guess he picked up the telephone, told those international bankers he'd start paying his interest, and it all stopped. Right? Yep. He's still there. So you know what's that all about?
@@ -2303,7 +2309,13 @@ Called right back, and we actually got right back through again. Believe it or n
 Well, that's how you're supposed to be able to do it.
 
 [03:09:08] Caller 19 (Jim):  
-Hey, that was great. Hey, I just I heard you mention something this morning. I just wanted to put a different twist on it, if if for me, you're probably going to be able to articulate this a lot better than me, but I'm going to try it anyways. You know, I think you said something about what if we were ET? What if we came in, we were like a microorganism, we evolved into humans? Sure. Okay. Now this is kind of strange. You know how like in some environments, if you introduce a plant to another environment and it causes a lot of havoc and
+Hey, that was great. Hey, I just I heard you mention something this morning. I just wanted to put a different twist on it, if if for me, you're probably going to be able to articulate this a lot better than me, but I'm going to try it anyways. You know, I think you said something about what if we were ET? What if we came in, we were like a microorganism, we evolved into humans?
+
+[03:09:26] Art Bell:  
+Sure.
+
+[03:09:27] Caller 19 (Jim):  
+Okay. Now this is kind of strange. You know how like in some environments, if you introduce a plant to another environment and it causes a lot of havoc and
 
 [03:09:36] Art Bell:  
 Yes,

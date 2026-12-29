@@ -1177,7 +1177,13 @@ Hey, Art, Ned from New York City, listening to you on WABC.
 Yes, sir.
 
 [01:06:45] Caller 7 (Ned):  
-Dr. Moller, you've accomplished some tremendous breakthroughs and technical problems that you have conquered. The other caller took out some of the wind from my sail, but just real quickly, the guys who said they couldn't see selling anything for under $1 million or find a market for it sound very much like the people at Hewlett-Packard who told Steve Wozniak, "What would anybody want to do with a personal computer?"
+Dr. Moller, you've accomplished some tremendous breakthroughs and technical problems that you have conquered.
+
+[01:06:49] Paul Moller:  
+Thank you.
+
+[01:06:50] Caller 7 (Ned):  
+The other caller took out some of the wind from my sail, but just real quickly, the guys who said they couldn't see selling anything for under $1 million or find a market for it sound very much like the people at Hewlett-Packard who told Steve Wozniak, "What would anybody want to do with a personal computer?"
 
 [01:07:05] Paul Moller:  
 That's correct.

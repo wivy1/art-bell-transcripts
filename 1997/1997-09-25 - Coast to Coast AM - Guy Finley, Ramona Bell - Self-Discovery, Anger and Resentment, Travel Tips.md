@@ -1032,7 +1032,13 @@ Yes,
 That's the whole point. I think you're getting at is that you have to be aware of all the alternative choices.
 
 [01:22:32] Guy Finley:  
-That's right. That's right. And that one of those choices happens to first mandate that I'm aware of what I am being given as the only choices. Because sometimes, like let's say you go on a scene, officer, and something's happening, and you start to have a negative reaction to it because it reminds you of something that happened to you when you were a kid. But you can wake up and catch that reaction, and realize that what it's telling you to do is not the appropriate action, and there is a higher choice. That's understandable, isn't it? Sure. Okay. That's all I'm saying. That waking up in the moment to what our nature is telling us to do is the first order of business because it allows us to taste, to be aware of what we're being given as alternatives, and there are always higher alternatives, except of course when someone's got a gun on us.
+That's right. That's right. And that one of those choices happens to first mandate that I'm aware of what I am being given as the only choices. Because sometimes, like let's say you go on a scene, officer, and something's happening, and you start to have a negative reaction to it because it reminds you of something that happened to you when you were a kid. But you can wake up and catch that reaction, and realize that what it's telling you to do is not the appropriate action, and there is a higher choice. That's understandable, isn't it?
+
+[01:23:04] Caller 1 (John):  
+Sure.
+
+[01:23:05] Guy Finley:  
+Okay. That's all I'm saying. That waking up in the moment to what our nature is telling us to do is the first order of business because it allows us to taste, to be aware of what we're being given as alternatives, and there are always higher alternatives, except of course when someone's got a gun on us.
 
 [01:23:25] Caller 1 (John):  
 Hello,
@@ -1400,7 +1406,37 @@ Oh, well, I leave both of them on.
 I see.
 
 [01:43:29] Caller 4:  
-To try to get an example across is if there was somebody that murdered the rapist. Yes. See, you got to look at the consequences. You, that person would make them less of a person than the rapist for killing them. Then you got to face the consequences of sure going to jail, spending the time, sure the money, whatever. Sure. All right. Then who's going to take care of the wife while you're while that person's in jail or the kids? Yep. So you got to think of all that. You know the consequences.
+To try to get an example across is if there was somebody that murdered the rapist.
+
+[01:43:39] Art Bell:  
+Yes.
+
+[01:43:41] Caller 4:  
+See, you got to look at the consequences. You, that person would make them less of a person than the rapist for killing them. Then you got to face the consequences of-
+
+[01:43:53] Art Bell:  
+Sure.
+
+[01:43:54] Caller 4:  
+Going to jail, spending the time-
+
+[01:43:57] Art Bell:  
+Sure.
+
+[01:43:58] Caller 4:  
+The money, whatever.
+
+[01:43:59] Art Bell:  
+Sure.
+
+[01:44:00] Caller 4:  
+All right. Then who's going to take care of the wife while you're while that person's in jail or the kids?
+
+[01:44:04] Art Bell:  
+Yep. Yep.
+
+[01:44:06] Caller 4:  
+So you got to think of all that. You know the consequences.
 
 [01:44:09] Art Bell:  
 You're exactly right. You do.
@@ -1739,16 +1775,16 @@ There's no question about it.
 I mean, you can do better than that. You have done better than that so much. I will just leave the my phone call with this question for you to ask while you're on vacation.
 
 [02:06:43] Art Bell:  
-Well, I gave him. No, let me finish. I gave, I did use that, but then I used many other examples of a lesser nature, of a less extreme nature as well as the program went on. So, I think I proved my point, not just at that first level,
+Well, I gave him. No, let me finish. I gave, I did use that, but then I used many other examples of a lesser nature, of a less extreme nature as well as the program went on. So, I think I proved my point, not just at that first level, but at-
 
 [02:07:01] Caller 7 (Jake):  
-But you had a mindset. It seems to me, you asked him, "Do you have call holding?" He said no, and then he proceeded to you go into his exposition. You asked him again.
+You had a mindset. It seems to me, you asked him, "Do you have call holding?" He said no, and then he proceeded to you go into his exposition. You asked him again.
 
 [02:07:12] Art Bell:  
-That's
+That's because I-
 
 [02:07:13] Caller 7 (Jake):  
-Because you had distanced yourself from wanting to understand what he. In my estimation, at the inception, and by the way, this is Jake from South Florida.
+You had distanced yourself from wanting to understand what he. In my estimation, at the inception, and by the way, this is Jake from South Florida.
 
 [02:07:24] Art Bell:  
 Okay, Jake. The reason I asked a second time is because when I hear an interruption of the audio, that generally indicates that the party on the other end has call waiting.

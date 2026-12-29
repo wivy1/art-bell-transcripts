@@ -359,7 +359,13 @@ No.
 And I also have realized now that I have been remote viewing all my life.
 
 [00:33:49] Art Bell:  
-Well, you know, people say that, but I'm not so sure that you've been remote viewing. Well, you probably are psychic. But remote viewing is such a specific discipline. You must go to school virtually or get tapes that will instruct you, because it's so specific in protocols. It's probably fair to say you've been psychic all your life.
+Well, you know, people say that, but I'm not so sure that you've been remote viewing.
+
+[00:33:52] Caller 6 (Jenny):  
+No, I'm sure. I'm sure.
+
+[00:33:53] Art Bell:  
+Well, you probably are psychic. But remote viewing is such a specific discipline. You must go to school virtually or get tapes that will instruct you, because it's so specific in protocols. It's probably fair to say you've been psychic all your life.
 
 [00:34:12] Caller 6 (Jenny):  
 Well, that's probably true. As a matter of fact, when I was a teenager, it happened to me all the time, and I was living in such a dysfunctional family and was so afraid that I sort of suppressed it because it frightened me.

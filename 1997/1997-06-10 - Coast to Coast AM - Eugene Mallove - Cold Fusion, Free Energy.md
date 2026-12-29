@@ -1190,10 +1190,10 @@ Sure.
 My name is Richard from Tennessee.
 
 [02:04:39] Art Bell:  
-Yes, sir. Okay.
+Yes, sir.
 
-[02:04:42] Caller 7 (Richard):  
-First off, is how soon do you think it would be before the average person could build one or buy one of these things, and how much would it cost?
+[02:04:40] Caller 7 (Richard):  
+Okay. First off, is how soon do you think it would be before the average person could build one or buy one of these things, and how much would it cost?
 
 [02:04:51] Art Bell:  
 All right, that's an awfully good question. Let's not go with the build part. Let's go with the when is somebody going to put a water heater like you're about to see on ABC's Good Morning America this morning. When is somebody going to put that on the market?

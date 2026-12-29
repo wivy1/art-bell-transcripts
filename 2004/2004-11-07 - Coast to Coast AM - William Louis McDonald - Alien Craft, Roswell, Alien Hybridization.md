@@ -673,7 +673,7 @@ Bill, if you listened to that, and you did listen to that warning, supposed warn
 Exactly. That's why they were here. The nuclear age. It's like interstellar smoke signals going out into space.
 
 [01:02:12] Art Bell:  
-What other conclusion can there be? We don't have-
+What other conclusion can there be? We don't have records-
 
 [01:02:16] William Louis McDonald:  
 An atomic explosion rips the fabric of space-time as well as in many spectrums, not just the visible light and in the heat spectrums. It's got to be detectable in a number of ways that could only be described as quantum and other ways that can only be described as you know within you know the fabric of space-time itself.

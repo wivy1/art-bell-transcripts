@@ -1256,7 +1256,13 @@ No, no, no. I've had you a while.
 All right. Well, I don't have the answer. I'm sorry. I wish I could help you out. KDWN 720 is 50,000 watts in Las Vegas, and there's almost no way not to hear it there. It is always possible that you could be in some really, really weird area where there's a mix that occurs with some other station just right there at- in your block, literally. You know, that close, but otherwise it's unimaginable that you couldn't hear KDWN. I mean, you can hear them in- up and down the coast of California and about 12 or 13 other states, much less right there in Las Vegas. Hard to miss. First-time caller line. You're on the air. Hello.
 
 [02:23:14] Caller 12 (Mike):  
-Hello, Art. Yes. I salute you. You're the man.
+Hello, Art.
+
+[02:23:15] Art Bell:  
+Yes.
+
+[02:23:15] Caller 12 (Mike):  
+I salute you. You're the man.
 
 [02:23:18] Art Bell:  
 Thank you.

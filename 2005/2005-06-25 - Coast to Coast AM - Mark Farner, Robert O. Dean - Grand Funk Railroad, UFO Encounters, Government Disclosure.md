@@ -578,7 +578,13 @@ Mm-hmm.
 Wow. Do you think this person before they leave us will want to make this public?
 
 [00:37:09] Mark Farner:  
-I don't know. There was, you know, quite a fear put into them the whole family.
+I don't know. There was, you know, quite a fear put into them.
+
+[00:37:14] Art Bell:  
+Mm-hmm.
+
+[00:37:14] Mark Farner:  
+The whole family.
 
 [00:37:16] Art Bell:  
 Yeah, I've heard that story a lot, Mark.

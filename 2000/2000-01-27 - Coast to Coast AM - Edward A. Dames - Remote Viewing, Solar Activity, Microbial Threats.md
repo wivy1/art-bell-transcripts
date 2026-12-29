@@ -1469,7 +1469,7 @@ No, I don't think I would open it because I think it's just a matter of respect.
 But it would be ethical to show the world where it is.
 
 [01:53:56] Edward A. Dames:  
-It appears to be art because I'm locking on to a location, and I would not be able to do that if it were not the arc itself, or the original arc. So I would just get I would be off in a place that had nothing to do with the arc. For instance, a good example, a really good example, is when I professionally remote viewed the cause of you leaving the air, and got this scenario of you laying in the crypt in the tomb on the Giza plateau.
+It appears to be, Art, because I'm locking on to a location, and I would not be able to do that if it were not the Ark itself, or the original Ark. So I would just get I would be off in a place that had nothing to do with the Ark. For instance, a good example, a really good example, is when I professionally remote viewed the cause of you leaving the air, and got this scenario of you laying in the crypt in the tomb on the Giza plateau.
 
 [01:54:30] Art Bell:  
 I remember, yes.

@@ -1352,7 +1352,13 @@ We've all hoped that. I wrote about that in my earlier book called Fuzzy Thinkin
 Okay, first-time caller line, you're on the air with Professor Kosko. Hi.
 
 [02:37:29] Caller 5:  
-Hello. Hi. Yeah. Anyway, Time Magazine had an article. They called it nano surgery a few years back. About what the last caller was referring to. But my question is: first of all, I want to thank you both for your time. But back in the '80s, I remember reading an article in Popular Science magazine, and they discussed quantum wires. And it sounded like very similar to the carbon rods you were talking about. And I'm wondering if this is a precursor. But they compared it.
+Hello.
+
+[02:37:30] Art Bell:  
+Hi.
+
+[02:37:30] Caller 5:  
+Yeah. Anyway, Time Magazine had an article. They called it nano surgery a few years back. About what the last caller was referring to. But my question is: first of all, I want to thank you both for your time. But back in the '80s, I remember reading an article in Popular Science magazine, and they discussed quantum wires. And it sounded like very similar to the carbon rods you were talking about. And I'm wondering if this is a precursor. But they compared it.
 
 [02:38:05] Art Bell:  
 You're wondering if carbon wires or
@@ -1430,7 +1436,13 @@ All right, caller.
 I yeah.
 
 [02:42:55] Art Bell:  
-All right, thank you very much. East of the Rockies, you're on the air with Professor Kosko. Hello. Hello. Yes.
+All right, thank you very much. East of the Rockies, you're on the air with Professor Kosko. Hello.
+
+[02:43:01] Caller 7 (Keith):  
+Hello?
+
+[02:43:01] Art Bell:  
+Hello. Yes.
 
 [02:43:02] Caller 7 (Keith):  
 Oh, hi, Art.

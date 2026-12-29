@@ -755,10 +755,10 @@ It's not actually too too far off. Mount Fuji sits on top of the fault, and it's
 Well, here's an obvious question you cannot answer, and that is, do you expect something of this magnitude or sort could occur in the next year, 5 years, 10 years, 100 years?
 
 [01:21:05] Peter Hadfield:  
-Oh yeah, absolutely. How far
+Oh yeah, absolutely.
 
 [01:21:07] Art Bell:  
-Out?
+How, how far out?
 
 [01:21:08] Peter Hadfield:  
 Oh, I was actually expecting it a couple of years back because there is an earthquake in Otago, which is a lot runs a lot more on a sort of like clockwork. It runs every 71.5 years, give or take a year, and I was expecting because that one was expected in about 1995, '96, that that normally does trigger the Suruga quake. So I would have expected that, but this is a game that's very difficult to play, making these kind of predictions. I would not be the least bit surprised if we look back and the if you put me in a let's say in a time capsule and put me forward 20 years from now, and I looked at all the newspapers and discovered there had been an earthquake in December 1999. I wouldn't have been the least bit surprised. You know, it could be this month or it could be two years from now. The only thing I do know is the longer we leave it, of course, the worse it's going to be.
