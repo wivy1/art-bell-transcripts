@@ -2471,11 +2471,14 @@ But I caught glasses. You know, I'd be walking, and somebody would. I'd be walki
 [02:37:52] Art Bell:  
 Okay, so you're saying the process of the mental discipline of martial arts taught you to do exactly what we're talking about, and that is
 
-[02:38:00] Caller 19 (Ed):  
-Just by trying to feel and listen.
+[02:37:59] Caller 19 (Ed):  
+Just by, just by trying to feel and listen.
 
-[02:38:02] Garland Landrith:  
-Yeah, beautiful. Beautiful.
+[02:38:02] Art Bell:  
+Yeah.
+
+[02:38:03] Garland Landrith:  
+Beautiful. Beautiful.
 
 [02:38:04] Caller 19 (Ed):  
 Because it's not. It's a bunch of things involved. It's not just one. It's not something that you can really hear, but it's something. The best way I can explain it is it's more of a feeling than a hearing.

@@ -364,7 +364,7 @@ What it would hasten is their demise. Have you ever been to Jerusalem?
 Yeah, I wouldn't
 
 [00:15:56] Art Bell:  
-Have you been to Israel?
+Been to Israel?
 
 [00:15:57] Alex Heard:  
 No, I haven't.
@@ -3122,7 +3122,7 @@ Oh no, no, no, no! They're all taking advantage of it. Even the BayGen with a li
 Yeah, this geek was saying that you know a lot of this that from what he could tell was completely overblown.
 
 [02:20:55] Art Bell:  
-And it might
+And it might be.
 
 [02:20:56] Caller 11 (Gina):  
 That the majority of the systems are going to work just fine, you know. He says you are going to get a, you know, you are going to get a little hitch in your get along somewhere along the line.

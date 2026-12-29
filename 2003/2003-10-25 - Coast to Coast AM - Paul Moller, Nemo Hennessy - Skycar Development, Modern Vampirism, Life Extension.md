@@ -2048,10 +2048,10 @@ Yeah, isn't it a tough moment for you when you have to tell the young lady of yo
 What seems to be true, is that, and there are many theories. Even we are not certain, but the people who are attracted to actually wanting to endure, and are willing to actually do something about it, and develop experiences and test them, and face a lot of these fears. Very, very small fraction of the human population. As a consequence, what we found is that generally, in terms of mates and relationships, the people who get along with each other share those views. It's very rare to find someone who is truly a vampire who will not be attracted to another person who is, and it's very rare that relationships will work out that are not.
 
 [02:36:27] Art Bell:  
-Do-
+Do they-
 
 [02:36:27] Nemo Hennessy:  
-They self-correcting problem?
+It's a self-correcting problem.
 
 [02:36:29] Art Bell:  
 Do they happen?
@@ -2060,10 +2060,13 @@ Do they happen?
 Pardon me?
 
 [02:36:31] Art Bell:  
-Do they happen, such relationships?
+Do they happen?
 
 [02:36:32] Nemo Hennessy:  
 Oh yes.
+
+[02:36:32] Art Bell:  
+Such relationships?
 
 [02:36:33] Nemo Hennessy:  
 Yes. Yes.

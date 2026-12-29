@@ -413,7 +413,13 @@ But this is the important part.
 Okay.
 
 [00:33:23] Caller 2:  
-The person that walks out of the UFO. Yes. Is going to have the appearance of the late President John F. Kennedy, and I believe that that is in accordance with the Bible Revelation chapter 13.
+The person that walks out of the UFO-
+
+[00:33:26] Art Bell:  
+Yes.
+
+[00:33:27] Caller 2:  
+is going to have the appearance of the late President John F. Kennedy, and I believe that that is in accordance with the Bible Revelation chapter 13.
 
 [00:33:38] Art Bell:  
 You believe you believe this person will be the Antichrist, don't you?
@@ -620,7 +626,13 @@ Oh yeah. They got a big signal.
 I'm about 100 miles south of James Bay.
 
 [00:50:16] Art Bell:  
-Well, let me tell you something. We're about to invade Canada. Really? I can't say any more than that, but the Canadian invasion plan has been laid. Believe me.
+Well, let me tell you something. We're about to invade Canada. I can't-
+
+[00:50:20] Caller 5 (Colin):  
+Really?
+
+[00:50:20] Art Bell:  
+I can't say any more than that, but the Canadian invasion plan has been laid. Believe me.
 
 [00:50:26] Caller 5 (Colin):  
 Yeah, I know. Like, hey, do you catch that thing with all those fishermen out in BC, man?
@@ -1040,7 +1052,13 @@ Well, not quite.
 Not quite.
 
 [01:10:02] Art Bell:  
-Not quite, because Spock had. He was half human. That's right, and the emotions and all the rest of it kept creeping in.
+Not quite, because Spock had, um-
+
+[01:10:04] Caller 10 (Floyd):  
+He was half human.
+
+[01:10:05] Art Bell:  
+That's right, and, and the emotions and, and all the rest of it kept creeping in.
 
 [01:10:10] Caller 10 (Floyd):  
 Right, but the father didn't.
@@ -1784,7 +1802,25 @@ Well, in the ultimate extension of, and forgive me for paraphrasing, what I thin
 Well, you'd have to wonder who would decide: are the useless eaters?
 
 [02:00:49] Charles Ostman:  
-I shudder to offer an opinion. I'm not. I'm not sure. I'm in a frame of mind this moment to suggest a thing. But could there be, in a sense, a kind of a Sim Earth on a very large and complex scale as being its model, by which it determines how to allocate resources and/or how to manipulate resource distribution? Yes, I can see that. Absolutely. And if it's for the general health of the planetary population and the planetary's biosphere's capacity for supporting life,
+I shudder to offer an opinion. I'm not. I'm not sure. I'm in a frame of mind this moment to suggest a thing. But could there be, in a sense, a kind of a Sim Earth on a very large and complex scale as being its model, by which it determines how to allocate resources and/or how to manipulate resource distribution?
+
+[02:01:10] Art Bell:  
+Hmm.
+
+[02:01:10] Charles Ostman:  
+Yes, I can see that.
+
+[02:01:11] Art Bell:  
+Mm-hmm.
+
+[02:01:12] Charles Ostman:  
+Absolutely.
+
+[02:01:12] Art Bell:  
+Mm-hmm.
+
+[02:01:12] Charles Ostman:  
+And if it's for the general health of the planetary population and the planetary's biosphere's capacity for supporting life,
 
 [02:01:19] Art Bell:  
 Yes.

@@ -866,10 +866,16 @@ Yes.
 And I really believe that when your identity is stolen, that to make it easier for the victim, that the ident that the burden of proof shouldn't shift to the victim, but should shift to the bureau.
 
 [01:15:28] Art Bell:  
-Normally, however, in most cases I've heard of, the bank or the institution does realize that it's a ripoff, and restitution is made. And I always wondered who actually pays for that when that money. Thanks
+Normally, however, in most cases I've heard of, the bank or the institution does realize that it's a ripoff, and restitution is made. And I always wondered who actually pays for that. When that money-
 
 [01:15:42] Kevin Mitnick:  
-To the issuers, the card issuers, but at the end of the day, we're all paying for it because that's why they're charging us higher interest rates, right? So I mean, so everybody is paying for the thievery that's going on. But actually, the first, you know, the first line, the first line of the attack is going to be the issuer. Okay. In the instance of credit cards,
+The banks do. The issuers, the card issuers, but at the end of the day, we're all paying for it.
+
+[01:15:48] Art Bell:  
+Sure, sure.
+
+[01:15:48] Kevin Mitnick:  
+Because that's why they're charging us higher interest rates, right? So I mean, so everybody is paying for the thievery that's going on. But actually, the first, you know, the first line, the first line of the attack is going to be the issuer. Okay. In the instance of credit cards,
 
 [01:16:03] Art Bell:  
 How severe is it? I wonder how much money they're having to pony up every year to pay off, you know, the frauds and things.
@@ -968,7 +974,7 @@ Fascinating. All right, we should be on some sort of track here, and I want to t
 Well, with social engineering, the best definitions or the best information can be found in the old Art of Deception book. But real quickly, it's basically where the bad guy uses manipulation, deception, and influence tactics. I'm talking about the same influence tactics that sales and marketing people use
 
 [01:20:25] Art Bell:  
-To
+Yes.
 
 [01:20:26] Kevin Mitnick:  
 To persuade or to influence rather a trusted person inside a company to either reveal information or to do some sort of action item that lets the bad guy in or gives the bad guy the information. It's simply the art of getting a person to say yes to comply with a request, and this request is what benefits the bad guy.
@@ -1742,10 +1748,10 @@ Although I hear people complaining that ZoneAlarm is a burden on them because it
 Well, that's a good thing. But what they can do is go into the configuration and minimize those messages. But then if you minimize those messages too much,
 
 [02:01:15] Art Bell:  
-You're taking away the whole. You're taking
+You're taking away the whole point.
 
 [02:01:16] Kevin Mitnick:  
-Away the whole benefit.
+You're taking away the whole benefit.
 
 [02:01:17] Art Bell:  
 Got it. ZoneAlarm, good. What else?
@@ -1760,10 +1766,10 @@ I really fell in love with AVG. It was really a good program, I thought, and the
 Yeah, I mean, yeah, definitely. As long as those definitions are up to date,
 
 [02:01:50] Art Bell:  
-Go
+Right.
 
 [02:01:50] Kevin Mitnick:  
-With AVG. If you're under Windows,
+You know, go with AVG. If you're under Windows,
 
 [02:01:55] Art Bell:  
 Yes.
@@ -2018,10 +2024,16 @@ How old are you now?
 Yeah, I mean, when you get old, you know, I grew out of it. You know, when you get older, you you have
 
 [02:15:26] Art Bell:  
-Other higher priorities.
+Other priorities.
+
+[02:15:27] Kevin Mitnick:  
+Higher priorities in-
+
+[02:15:28] Art Bell:  
+That's right.
 
 [02:15:28] Kevin Mitnick:  
-That's right in life, and you know, playing you know playing games is not one of them these days.
+In life, and you know, playing you know playing games is not one of them these days.
 
 [02:15:34] Art Bell:  
 All righty, then. Here comes the general public, first-time caller line. You're on the air with Kevin Mitnick. Good morning.

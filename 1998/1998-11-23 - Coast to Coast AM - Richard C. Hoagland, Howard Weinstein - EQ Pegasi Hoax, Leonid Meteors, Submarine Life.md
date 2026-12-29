@@ -1466,10 +1466,22 @@ Yes. Actually, I preferred the book. I thought the book was even better.
 Right. I thought it was a good. I've read the book. I've seen the movie. I still think Das Boot is the finest submarine movie ever made.
 
 [01:21:33] Art Bell:  
-All right, sticking with it. All right, here's one more: "Art, Please ask Howard. I just had to send this to you when I heard him. During the movie Hunt for Red October, there was an FFG-51 Reuben James that picked up the Russian crew. Well, it was actually the USS Wadsworth FFG-9 that did that. They used the Reuben James because it was in the news at that time. I was stationed on board the USS Wadsworth at the time that movie shot." Does that sound right?
+All right, sticking with it. All right, here's one more: "Art, Please ask Howard. I just had to send this to you when I heard him. During the movie Hunt for Red October, there was an FFG-51 Reuben James that picked up the Russian crew. Well, it was actually the USS Wadsworth FFG-9 that did that. They used the Reuben James because it was in the news at that time. I was stationed on board the USS Wadsworth at the time that movie shot."
+
+[01:22:06] Howard Weinstein:  
+Mm-hmm.
+
+[01:22:07] Art Bell:  
+Does that sound right?
 
 [01:22:08] Howard Weinstein:  
-Yeah, that sounds right to me. Absolutely. I'm not familiar with now the FFG-9, the Wadsworth. I think is an FFG-7 class ship.
+Yeah, that sounds right to me.
+
+[01:22:10] Art Bell:  
+Hmm.
+
+[01:22:11] Howard Weinstein:  
+Absolutely. I'm not familiar with now the FFG-9, the Wadsworth. I think is an FFG-7 class ship.
 
 [01:22:18] Art Bell:  
 Okay.

@@ -1154,10 +1154,16 @@ Huh.
 So I'm kind of like the ice.
 
 [01:43:22] John Cogan:  
-Yeah, I see. Oh, it's hot down there. I know. I've driven through Death Valley, and oh, I can tell you,
+Yeah, I see. Oh, it's hot down there. I know. I've driven through Death Valley, and ooh, I can tell you, isn't that something?
 
-[01:43:31] Art Bell:  
-Isn't that something? Yeah, Death Valley probably was around 127 today, it'd be a good guess. So we here, I mean, they call it Death Valley for a reason. People have died there. A lot of people have died there, and so in that sense, we're like the ice. Now, what do you think? Are you expecting the possibility? I know you've studied the Mayan calendar, for example, right?
+[01:43:32] Art Bell:  
+Yeah, Death Valley probably was around 127 today, it'd be a good guess.
+
+[01:43:35] John Cogan:  
+Ooh.
+
+[01:43:36] Art Bell:  
+Uh-huh. So we here, I mean, they call it Death Valley for a reason. People have died there. A lot of people have died there, and so in that sense, we're like the ice. Now, what do you think? Are you expecting the possibility? I know you've studied the Mayan calendar, for example, right?
 
 [01:43:56] John Cogan:  
 Yes.

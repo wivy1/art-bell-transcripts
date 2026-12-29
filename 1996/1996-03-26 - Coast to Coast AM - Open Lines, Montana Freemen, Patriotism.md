@@ -126,10 +126,22 @@ Oh well, I just want to call and say hi. I've been to your fair city before. I h
 Oh, you did?
 
 [00:27:13] Caller 3 (Stephen):  
-Yeah, I sure did. Yeah, you got a great town. Yeah, you know, there's a beautiful view coming out on the highway. Oh yes. Coming, and when you get Vegas, you go over that last rise, last hill,
+Yeah, I sure did. Yeah, you got a great town. Yeah, you know, there's a beautiful view coming out on the highway.
 
-[00:27:24] Art Bell:  
-And you look down over the valley, and it's covered in green, and there's a lot of farming here.
+[00:27:19] Art Bell:  
+Oh yes.
+
+[00:27:20] Caller 3 (Stephen):  
+Coming, and when you get Vegas, you go over that last rise of the mountain.
+
+[00:27:23] Art Bell:  
+Last hill, and you look down over the valley, and it's-
+
+[00:27:26] Caller 3 (Stephen):  
+It's beautiful.
+
+[00:27:26] Art Bell:  
+covered in green, and there's a lot of farming here.
 
 [00:27:28] Caller 3 (Stephen):  
 Beautiful. Yeah, that's how I found Pahrump. I drove and drove and drove, and I thought I thought I was lost. I thought I passed it up, and I looked over to my left, and there was the green. Somebody was. I saw the farms, and that-
@@ -691,7 +703,13 @@ These are 10 men calling themselves the Freemen. They are not connected, as far 
 Do they call themselves the militia?
 
 [01:00:15] Art Bell:  
-No, I don't think so. Oh. They call themselves Freemen.
+No, I don't think so.
+
+[01:00:16] Caller 10 (Tim):  
+Oh.
+
+[01:00:17] Art Bell:  
+They call themselves Freemen.
 
 [01:00:19] Caller 10 (Tim):  
 Oh.
@@ -1011,7 +1029,19 @@ And didn't see any activity of military. There are women and some younger folks 
 Well, that's been a point of dispute, and I said I'd heard reports there were women there and children, and there may in fact be. I don't know.
 
 [01:18:26] Caller 14 (Steve):  
-Well, I can guarantee that there are. I was just there on Sunday, Saturday, and Sunday. Yes. They give a school a class usually once a week. That they usually have 25 people or so that come out to the class, and teach from their point of view what's going on. Another point that might be interesting for you is that they're not writing bad checks. What they have done is perfected a number of Uniform Commercial Code type liens against many different kind of people that they feel have trumped on their constitutional rights. These liens have been perfected and upheld in various courts, and then based on those liens, they're reassigning some of that lien credit to various people, and then they run back run it back through the system. So it's not a check on any bank account per se, and they're not writing bad checks claiming they have money in a bank. In fact, they actually have a special collection account for the liens with the United States Treasury.
+Well, I can guarantee that there are. I was just there on Sunday-
+
+[01:18:28] Art Bell:  
+Uh-huh.
+
+[01:18:29] Caller 14 (Steve):  
+Saturday and Sunday.
+
+[01:18:30] Art Bell:  
+Yes.
+
+[01:18:30] Caller 14 (Steve):  
+They give a school, a class usually once a week. That they usually have 25 people or so that come out to the class, and teach from their point of view what's going on. Another point that might be interesting for you is that they're not writing bad checks. What they have done is perfected a number of Uniform Commercial Code type liens against many different kind of people that they feel have trumped on their constitutional rights. These liens have been perfected and upheld in various courts, and then based on those liens, they're reassigning some of that lien credit to various people, and then they run back run it back through the system. So it's not a check on any bank account per se, and they're not writing bad checks claiming they have money in a bank. In fact, they actually have a special collection account for the liens with the United States Treasury.
 
 [01:19:28] Art Bell:  
 Well, if they're writing checks on accounts that have money in them, then there's not a problem. But apparently, these checks cannot be redeemed for cash, so that's a bad check.
@@ -1626,7 +1656,13 @@ Yeah, exactly. No, and never, never, ever dreaming that this thing would get thi
 Why do you think it has?
 
 [01:53:33] Caller 20 (Murph):  
-Just like anything, how does anything get out of control? One thing leads to another. Yep. it's but but at this point, it has grown into, I believe, a volatile situation. There was a piece in a paper the other day. They had someone in Indiana, in the Midwest, somewhere, who was a licensed arms dealer, had received an order from these gentlemen For the list was was unbelievable. Hundreds and hundreds of thousands. Well, it was it was $1.4 million worth of arms and armament. And of course, the guy did not fill the order because the money was no good. But he did report it. He was an honest arms dealer, and didn't want to lose his license or anything. So he first thing he did was report it. But the list was incredible. They had it in the paper, and I wish I had it in front of me because it had you know tens of thousands of rounds of ammunition and anti.
+Just like anything, how does anything get out of control? One thing leads to another.
+
+[01:53:38] Art Bell:  
+Yep.
+
+[01:53:38] Caller 20 (Murph):  
+Um, it's- but, but at this point, it has grown into, I believe, a volatile situation. There was a piece in a paper the other day. They had someone in Indiana, in the Midwest, somewhere, who was a licensed arms dealer, had received an order from these gentlemen For the list was was unbelievable. Hundreds and hundreds of thousands. Well, it was it was $1.4 million worth of arms and armament. And of course, the guy did not fill the order because the money was no good. But he did report it. He was an honest arms dealer, and didn't want to lose his license or anything. So he first thing he did was report it. But the list was incredible. They had it in the paper, and I wish I had it in front of me because it had you know tens of thousands of rounds of ammunition and anti.
 
 [01:54:33] Art Bell:  
 Okay, well the word is out they are very heavily armed.

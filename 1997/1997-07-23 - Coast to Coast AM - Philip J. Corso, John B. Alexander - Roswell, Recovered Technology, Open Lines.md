@@ -1845,7 +1845,7 @@ Hello, Art.
 Hello.
 
 [02:08:23] Caller 2 (Jack):  
-This is Jack from Seattle. Turn my radio.
+This is Jack from Seattle. I'll turn my radio off.
 
 [02:08:26] Art Bell:  
 Okay, Jack. Thank you. That's important to do. Have it close by, folks, so you can just turn that sucker off. Otherwise, it's very confusing.

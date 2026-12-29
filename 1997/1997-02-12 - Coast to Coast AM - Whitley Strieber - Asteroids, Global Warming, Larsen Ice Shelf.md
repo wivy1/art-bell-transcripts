@@ -323,7 +323,13 @@ That's what they say.
 According to the religious, there's absolutely no question about it. Yeah, and if the asteroid were coming, there'd be a lot of fun and a lot of sin going on.
 
 [00:28:45] Whitley Strieber:  
-Yeah, I might try to do some things in Las Vegas that I would never otherwise attempt if I knew there was an asteroid coming. It's true. Well, I mean, I might take some pretty heavy odds. Why not?
+Yeah, well, I might
+
+[00:28:45] Art Bell:  
+At least for a while.
+
+[00:28:46] Whitley Strieber:  
+Try to do some things in Las Vegas that I would never otherwise attempt if I knew there was an asteroid coming. It's true. Well, I mean, I might take some pretty heavy odds. Why not?
 
 [00:29:00] Art Bell:  
 Ah, now there's another interesting question, and that is how the Las Vegas oddsmakers would approach this entire thing. I'm sure they'd take bets on it, Whitley. I'm sure they would. And with regard to large bets made on sporting events, I suppose their attitude would be much like the credit companies. What the hell?
@@ -2120,16 +2126,22 @@ Ah, it's unbelievable. I want to tell you that I'm one of the weird nuts of the 
 Well, this is the home for people of your sort. So, oh, where are you?
 
 [03:00:18] Caller 23 (Virginia):  
-I'm in Saint Paul, Minnesota, and my name is Virginia, and I have been Nutville, USA, as long as I've been. I got a bump on the head when I was eight years old, but I don't know that anybody ever decided that I had been injured. But you see, I write poetry. I write about God. I write about religion. I write about everything that makes people look at me like I'm crazy. And I've been writing about space and all the different things and talking to people. But you know what happens? We then get excluded from anything and everything because you see, you're one of those nuts. Now you come along with all this.
+I'm in Saint Paul, Minnesota, and my name is Virginia, and I have been Nutville, USA, as long as I've been. I got a bump on the head when I was eight years old, but I don't know that anybody ever decided that I had been injured. But you see, I write poetry. I write about God. I write about religion. I write about everything that makes people look at me like I'm crazy. And I've been writing about space and all the different things and talking to people. But you know what happens? We then get excluded from anything and everything because you see, you're one of those nuts.
+
+[03:00:51] Art Bell:  
+Well, do you, do you-
+
+[03:00:51] Caller 23 (Virginia):  
+Now you come along with all this.
 
 [03:00:53] Art Bell:  
-Do you think
+Do you think-
 
 [03:00:54] Caller 23 (Virginia):  
-a fountain of all the things?
+a fountain of all the things that affect us.
 
-[03:00:56] Art Bell:  
-Wait, wait, wait, wait, wait.
+[03:00:55] Art Bell:  
+Wait, wait, wait, wait, wait, wait, wait.
 
 [03:00:58] Caller 23 (Virginia):  
 Yes.
@@ -2150,7 +2162,13 @@ Until I hear you now. Now I'm okay. You see, your program tells me I'm run on th
 Well, then we serve some purpose.
 
 [03:01:23] Caller 23 (Virginia):  
-Bless you. You can't know how grateful I am. But then, of course, I'm still within the circle of people who have put me out of their circle and don't believe me. You know, because they don't listen to Art Bell at night.
+Bless you. You can't know how grateful I am. But then, of course, I'm still within the circle of people who have put me out of their circle and don't believe me. You know,
+
+[03:01:36] Art Bell:  
+Well, look-
+
+[03:01:36] Caller 23 (Virginia):  
+Because they don't listen to Art Bell at night.
 
 [03:01:37] Art Bell:  
 Yeah, well, look, to hell with ’em.
@@ -2516,7 +2534,7 @@ I don't either.
 Yeah, but you might want to open a line. I bet you get a lot of women that call and said that they've gotten pregnant by no man. I bet you.
 
 [03:20:23] Art Bell:  
-All right. Well, let's see an immaculate conception line, huh? Maybe first caller line. You're on the air. Hi.
+All right. Well, let's see an immaculate conception line, huh? Maybe. First-time caller line, you're on the air. Hi.
 
 [03:20:31] Caller 32 (John):  
 Hi. Yes. This is John in Eugene.
@@ -2525,7 +2543,7 @@ Hi. Yes. This is John in Eugene.
 Hello, John.
 
 [03:20:34] Caller 32 (John):  
-Hi. Yes. a tenured professor of religion, and I've kind of clued in on what Whitley Strieber said when he was talking about the devil, and he called it a he. And I know that we're all raised to believe that you know the devil is a he and that God is a he, but that's why I'm writing a book.
+Hi. Yes. I'm a tenured professor of religion, and I've kind of clued in on what Whitley Strieber said when he was talking about the devil, and he called it a he. And I know that we're all raised to believe that you know the devil is a he and that God is a he, but that's why I'm writing a book.
 
 [03:20:58] Art Bell:  
 At what university are you tenured?
@@ -2573,10 +2591,16 @@ Well,
 professor,
 
 [03:22:39] Caller 32 (John):  
-there's there's many there's many scriptures other than the Bible, such as the Vedas, and getting back to how
+there's there's many there's many scriptures other than the Bible,
+
+[03:22:43] Art Bell:  
+Uh-huh.
+
+[03:22:44] Caller 32 (John):  
+such as the Vedas, and getting back to HAL-
 
 [03:22:47] Art Bell:  
-only one tenured could say such a thing.
+Only one tenured could say such a thing.
 
 [03:22:51] Caller 32 (John):  
 Well, getting back to HAL for a moment, Art. HAL found itself with all of this knowledge, and it just went on an ego trip. It decided it was going to take over because it possessed all this knowledge, but it forgot one thing, Art. It had a programmer. It had a creator. And so, if Lucifer is that shining, you know, HAL 2000 allegory, the creator is, you know, quite different. The creator is the, you know, the all, the one without a beginning, and so on and so forth. But, however, just to simplify it. Lucifer is the lower self or the false self, the ignorant self, and God, the divine principle, is the higher self. That is, when a human becomes fully conscious of who and what he or she is, and merges with that universal consciousness, then they realize that they are, and always have been, of the God nature or the divine nature.

@@ -77,10 +77,34 @@ Well, I would say the one of the main signs is that some two startling events. F
 Oh, wait a minute! Now that you just pulled that one out, and I we need to examine that a little bit. I had not heard that the sun's magnetic field has doubled in the last how long, please?
 
 [00:11:15] Lloyd Stewart Carpenter:  
-Since 1963, it has doubled in strength. Good God. According to Russian scientists that are very respected by American scientists, and all the other planets' magnetic field has also increased substantially, except the Earth, and it has decreased. Oh. That's one thing. The other thing is, is you know, when you and I were kids, we're always taught the Earth is not round perfectly; it's sort of like an egg.
+Since 1963, it has doubled in strength.
+
+[00:11:17] Art Bell:  
+Good God.
+
+[00:11:18] Lloyd Stewart Carpenter:  
+According to Russian scientists that are very respected by American scientists, and all the other planets' magnetic field has also increased substantially, except the Earth, and it has decreased.
+
+[00:11:31] Art Bell:  
+Oh.
+
+[00:11:31] Lloyd Stewart Carpenter:  
+That's one thing. The other thing is, is you know, when you and I were kids, we're always taught the Earth is not round perfectly; it's sort of like an egg.
 
 [00:11:37] Art Bell:  
-Are we? I'm sorry. We've - I've got to go back. You - this is very serious. Of course. If you're really sure, I mean, you say Russian scientists. Well, a lot of things are printed in Pravda that turn out to be, frankly, BS. This is fascinating. Okay.
+Are - are - wait a minute. I'm sorry.
+
+[00:11:38] Lloyd Stewart Carpenter:  
+Well, it's changed shape.
+
+[00:11:39] Art Bell:  
+We've - I've got to go back. You - this is very serious.
+
+[00:11:41] Lloyd Stewart Carpenter:  
+Of course.
+
+[00:11:42] Art Bell:  
+If you're really sure, I mean, you say Russian scientists. Well, a lot of things are printed in Pravda that turn out to be, frankly, BS. This is fascinating. Okay.
 
 [00:11:54] Lloyd Stewart Carpenter:  
 These are respected scientists that meet in world teams and announce to the world what's going on, and if they're disagreed with, they're laughed out, and if they're agreed with, they're studied.
@@ -1163,7 +1187,7 @@ And then I changed the name to Mitnick Security because I thought it would be be
 So it's Mitnick, the name you know.
 
 [01:30:47] Kevin Mitnick:  
-Yeah, my last name Mitnick, with a C-K. Right. I figured it's good for the brand, right? So I, you know, I go around the world. I'm going to Israel in mid February to speak in, I think, Tel Aviv, and then I come back and I go to Utah to a university. Then I go to South Africa.
+Yeah, my last name Mitnick, with a C-K. Right. I figured it's good for the brand, right? So I, you know, I go around the world. I'm going to Israel in mid February to speak in, I think, Tel Aviv, and then I come back and I go to Utah to a university. Then I go to South Africa, which is going to be interesting.
 
 [01:31:07] Art Bell:  
 Have you ever been to Israel?
@@ -1781,7 +1805,13 @@ Right, right. Have you heard -
 Have you heard any credible rumors that it's been broken, or is there is a standing rumor that it has not been?
 
 [02:09:11] Kevin Mitnick:  
-I haven't heard anything on the street, so to speak, that it has been cracked. But what PGP does is it uses a it uses public key cryptography, the Rivest, Shamir and Adleman, RSA, and what and you're using a public key cryptography to create a key, a fixed key, so to speak. So, and then the this key is transmitted to the other party, and then they're able to share the same. I'm trying to explain it where it's not complex.
+I haven't heard anything on the street, so to speak, that it has been cracked. But what PGP does is it uses a it uses public key cryptography, the Rivest, Shamir and Adleman, RSA, and what and you're using a public key cryptography to create a key, a fixed key, so to speak. So, and then the this key is transmitted to the other party, and then they're able to share
+
+[02:09:43] Art Bell:  
+Yeah, yeah.
+
+[02:09:43] Kevin Mitnick:  
+the same - I'm trying to explain it where it's not complex.
 
 [02:09:49] Art Bell:  
 Okay.

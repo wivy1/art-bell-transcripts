@@ -233,7 +233,13 @@ If you like it, one of our writers, Jon Gettman, he's the former national direct
 I know of it. Yes.
 
 [00:27:48] Peter Gorman:  
-Okay, they've been around for since 1970. Yep. Well, some years ago, Jon, about four years ago, Jon came to me, and he said, "Peter, there is new material on marijuana in the brain, how it works, what receptor sites are involved, what its mechanisms are. These are studies commissioned by the U.S. government. Do you want a story on it?" Now, this is dull as dishwater for people who are not chemists. Okay, but in it, in his two-part study, he was able to show, using U.S. government data, that marijuana does not work along the same lines that the government claims addictive substances work. Period. It does not affect the same areas of the brain. It does not affect serotonin, etc., etc. After that, he decided. Well, you know, marijuana has been placed on Schedule One, which means it's got no medical use and it's got high potential for abuse. So he petitioned, essentially sued the federal government, saying, On what grounds do you have high potential for abuse? On what scientific grounds? Well, normally this is a sort of lawsuit and petition that the federal government's allowed to toss down the wastebasket. Except in this case, as of two weeks ago, the DEA acknowledged we have no scientific grounds to place marijuana in the schedule. There is no scientific grounds based on new material from the U.S. government on which to say marijuana has a high potential for abuse. Therefore, we are tossing it back to Health and Human Services for a binding arbitration on where shall this indeed be placed.
+Okay, they've been around for since 1970.
+
+[00:27:51] Art Bell:  
+Yep.
+
+[00:27:51] Peter Gorman:  
+Well, some years ago, Jon, about four years ago, Jon came to me, and he said, "Peter, there is new material on marijuana in the brain, how it works, what receptor sites are involved, what its mechanisms are. These are studies commissioned by the U.S. government. Do you want a story on it?" Now, this is dull as dishwater for people who are not chemists. Okay, but in it, in his two-part study, he was able to show, using U.S. government data, that marijuana does not work along the same lines that the government claims addictive substances work. Period. It does not affect the same areas of the brain. It does not affect serotonin, etc., etc. After that, he decided. Well, you know, marijuana has been placed on Schedule One, which means it's got no medical use and it's got high potential for abuse. So he petitioned, essentially sued the federal government, saying, On what grounds do you have high potential for abuse? On what scientific grounds? Well, normally this is a sort of lawsuit and petition that the federal government's allowed to toss down the wastebasket. Except in this case, as of two weeks ago, the DEA acknowledged we have no scientific grounds to place marijuana in the schedule. There is no scientific grounds based on new material from the U.S. government on which to say marijuana has a high potential for abuse. Therefore, we are tossing it back to Health and Human Services for a binding arbitration on where shall this indeed be placed.
 
 [00:29:38] Art Bell:  
 Wow.
@@ -785,7 +791,13 @@ All right, logical answer. East of the Rockies, you're on the air with Peter Gor
 I'm in Kentucky.
 
 [01:23:02] Art Bell:  
-Kentucky. All right. Yes. What is your first name?
+Kentucky.
+
+[01:23:03] Caller 3 (Tina):  
+Uh-huh.
+
+[01:23:03] Art Bell:  
+All right. Yes. What is your first name?
 
 [01:23:05] Caller 3 (Tina):  
 Tina.
@@ -1328,10 +1340,16 @@ Thank you very much. Thank you and take care. West of the Rockies, you're on the
 This is Andy in Anderson.
 
 [01:57:30] Art Bell:  
-Anderson. Anderson. Oh, Anderson, California. All right. Yeah.
+Anderson. Anderson. Oh, Anderson, California. All right.
 
 [01:57:35] Caller 14 (Andy):  
-All right. Yeah, yeah. I read High Times a hundred years ago.
+Yeah, uh-huh.
+
+[01:57:36] Art Bell:  
+All right.
+
+[01:57:36] Caller 14 (Andy):  
+Yeah, I, uh, I read High Times a hundred years ago.
 
 [01:57:40] Art Bell:  
 I know. It feels that way, doesn't it?
@@ -1352,7 +1370,13 @@ Yeah, it was a piece I did about 14 years ago about a substance called Nunu, and
 Is this the stuff you blow up somebody's nose?
 
 [01:58:28] Peter Gorman:  
-Yeah. That's right. You know, I'll tell you what, I collected that for the American Museum of Natural History, and it's in permanent display over there in the beautiful new Hall of South American Peoples. The how to, you know, the equipment used to make it as well as to use it, as well as the snuff itself. It's a very potent substance for communing with the spirit world. For let's say, breaching the dimensional barrier, if you happen to believe there are some, and if you don't, it's a very powerful tool for communing with deep parts of yourself.
+Yeah.
+
+[01:58:28] Art Bell:  
+That's right.
+
+[01:58:30] Peter Gorman:  
+You know, I'll tell you what, I collected that for the American Museum of Natural History, and it's in permanent display over there in the beautiful new Hall of South American Peoples. The how to, you know, the equipment used to make it as well as to use it, as well as the snuff itself. It's a very potent substance for communing with the spirit world. For let's say, breaching the dimensional barrier, if you happen to believe there are some, and if you don't, it's a very powerful tool for communing with deep parts of yourself.
 
 [01:59:02] Art Bell:  
 Do you believe that, Peter, that there are multi dimensions?
@@ -1514,7 +1538,13 @@ Should I turn my radio down?
 Oh, you should turn it off.
 
 [02:08:06] Caller 19:  
-Turn it off. Okay. Yep. I had a couple questions for Mr. Gorman.
+Turn it off. Okay.
+
+[02:08:07] Art Bell:  
+Yep.
+
+[02:08:08] Caller 19:  
+I had a couple questions for Mr. Gorman.
 
 [02:08:10] Art Bell:  
 Okay.
@@ -1784,10 +1814,16 @@ Right.
 And so we are now in a window. Expect more seismic activity and volcanic activity. I'll tell you, it's going to be an interesting year, sir.
 
 [02:30:52] Caller 22:  
-Oh, it's starting off to be one. Yep.
+Oh, it's starting off to be one.
+
+[02:30:54] Art Bell:  
+Yep.
+
+[02:30:55] Caller 22:  
+Okay.
 
 [02:30:55] Art Bell:  
-Okay. Nice. See you later. East of the Rockies, you are on the air. Good morning.
+Nice. See you later. East of the Rockies, you are on the air. Good morning.
 
 [02:31:00] Caller 23 (Vince):  
 Hi, Art. It's Vince in Chicago.

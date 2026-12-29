@@ -1252,7 +1252,13 @@ Yeah.
 Gordon, I've got to do this. Hawaii. What do you see for the islands?
 
 [01:54:38] Gordon-Michael Scallion:  
-A lot of volcanism, which is is it's natural for that part of the world. Correct. But I see clearly at least 25% of that landmass giving way to the sea. The biggest problem I see there is the huge tsunamis that I have seen being being hit multiple times. I think six to seven times, if I remember correctly.
+A lot of volcanism, which is is it's natural for that part of the world.
+
+[01:54:44] Art Bell:  
+Correct.
+
+[01:54:44] Gordon-Michael Scallion:  
+Um, but I, I see clearly at least 25% of that landmass giving way to the sea. The biggest problem I see there is the huge tsunamis that I have seen being being hit multiple times. I think six to seven times, if I remember correctly.
 
 [01:55:07] Art Bell:  
 In other words, as these West Coast changes occur, obviously,
@@ -1493,7 +1499,13 @@ The stones themselves were quarried on site. Many of them. If you would remove t
 I was watching them cut holes, and they used a form of a laser. Is the only way I could describe it because it was a loud humming sound and a very sharp a light that would occur at the stone, but between the instrument and the stone, I didn't observe any light. But when it hit the stone, it was a light. So they actually cut these stones from from using a laser technology.
 
 [02:16:00] Art Bell:  
-But that implies a technological civilization that did not exist, and that implies that there have been previous civilizations on this very Earth, really, that have come and gone. Yes? No?
+But that implies a technological civilization that did not exist, and that implies that there have been previous civilizations on this very Earth, really, that have come and gone. Yes?
+
+[02:16:13] Gordon-Michael Scallion:  
+Yeah.
+
+[02:16:14] Art Bell:  
+No?
 
 [02:16:15] Gordon-Michael Scallion:  
 Yeah. For me, you know, and I have a technical background, so I tend to look at things a little differently. And when if you if you go into that pyramid, and I was there, I wondered. I actually wondered how many Egyptologists actually have gone inside and spent the kind of time I did inside of the Great Pyramid because if you went to the Grand Gallery there and observed the magnificence of this gallery, 30 feet high, stones weighing up to 50 tons, polished, perfectly straight, you can see the you can see tracks that have been cut and grooved in the thing. Perfect.
@@ -1541,7 +1553,13 @@ The chemicals and many of those things that's another story. I see much of the w
 Water water, worth the price of gold.
 
 [02:20:17] Gordon-Michael Scallion:  
-Right. I mean, who? I wouldn't have believed 10 years ago that you know you're buying a bottle of water for a couple of dollars. True. And so you know it's going to increase that that much. So we're going to have problems. We solve some of the problems. Other the problems are going to be difficult. Fresh drinking water is going to be a major problem. There will be some technology that will come out, filtration systems. There'll be a lot of that that will be it'll be forced out. We already have these technologies.
+Right. I mean, who? I wouldn't have believed 10 years ago that you know you're buying a bottle of water for a couple of dollars.
+
+[02:20:24] Art Bell:  
+That's true.
+
+[02:20:24] Gordon-Michael Scallion:  
+Um, and, and so you know it's going to increase that that much. So we're going to have problems. We solve some of the problems. Other the problems are going to be difficult. Fresh drinking water is going to be a major problem. There will be some technology that will come out, filtration systems. There'll be a lot of that that will be it'll be forced out. We already have these technologies.
 
 [02:20:48] Art Bell:  
 It would it would have to. One other question. We now have AIDS. We have other things that are attacking us. We have Ebola Zaire, and Ebola, several other varieties, things that are attacking human beings, diseases, the flesh eaters, the rest of it, that are occurring now on a scale that rivals the increase in activity in every other area we've talked about. What's going on with disease?
@@ -1667,7 +1685,13 @@ Anybody with a telephone anywhere in the world will be able to call in a predict
 Sure.
 
 [02:31:21] Gordon-Michael Scallion:  
-They're afraid to even admit it to themselves. Yes. They can call this in, and this database is updated on an hourly basis and tabulated. And any time that we get a consensus of something's going to happen, we post it on this network, this phone network as a early warning system.
+They're afraid to even admit it to themselves.
+
+[02:31:23] Art Bell:  
+Yes.
+
+[02:31:23] Gordon-Michael Scallion:  
+They can call this in, and this database is updated on an hourly basis and tabulated. And any time that we get a consensus of something's going to happen, we post it on this network, this phone network as a early warning system.
 
 [02:31:38] Art Bell:  
 Oh, that's fascinating.

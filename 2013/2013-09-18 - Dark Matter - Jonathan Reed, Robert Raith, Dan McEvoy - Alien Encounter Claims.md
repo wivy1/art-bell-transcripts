@@ -1345,10 +1345,16 @@ Bye, Gary.
 And we both left the freezer door and the door to the garage completely open. It could have run away any time it wanted, and I was hoping it would. But
 
 [01:51:26] Art Bell:  
-I know it's crazy to ask you, but I mean this thing has now been in the freezer, you know, days and days. It should be pretty much, you know, like a steak after being in the freezer for
+I know it's crazy to ask you, but I mean this thing has now been in the freezer, you know, days and days. It should be pretty much, you know, like a steak after being in the freezer for a few days.
 
 [01:51:40] Jonathan Reed:  
-Well, well, I would assume that too, Art, except for the fact that there are creatures in our world that live at 52 degrees below zero all their life.
+Well.
+
+[01:51:41] Art Bell:  
+Rock hard.
+
+[01:51:41] Jonathan Reed:  
+Well, I would assume that too, Art, except for the fact that there are creatures in our world that live at 52 degrees below zero all their life.
 
 [01:51:54] Art Bell:  
 There are. It's true.
@@ -2089,7 +2095,7 @@ Thank you.
 My question is for Doctor Reed, obviously. Did the did Freddie did the alien ever relay to you through telepathy or otherwise as to its possible origin and why it might have been in the forest that day? Why did you run into it? Did he hint to you in any way for the possibilities of this? Thank you for taking my question. I'll take my answer off the air.
 
 [02:39:40] Art Bell:  
-Sure, it's a good one too.
+Sure, it's a good one too. Go ahead, Doctor.
 
 [02:39:42] Jonathan Reed:  
 Yes, yes, he did. After a period of years of communicating with this little guy, I have kind of built up some idea about how he formulates his communication. First of all, he's a genetically engineered worker. He is designed and built to do the same type of job that we would send a rover to do on Mars. But the only difference is he's biology. He was designed to be in our environment, in our atmosphere.

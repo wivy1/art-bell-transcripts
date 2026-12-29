@@ -749,13 +749,19 @@ Double-peaked solar cycles are unusual, but not unknown. But yeah, you know, pre
 Could there be a triple peak?
 
 [00:55:39] Ramon E. Lopez:  
-I'm not sure that a triple peak has been observed.
+I'm not sure that a triple peak has
+
+[00:55:42] Art Bell:  
+Ever happened?
+
+[00:55:42] Ramon E. Lopez:  
+been observed in-
 
 [00:55:45] Art Bell:  
-So that
+So that would be-
 
 [00:55:45] Ramon E. Lopez:  
-Would be, you know, we really don't understand the solar cycle in many ways. There are pieces of it that we do understand, but we don't know why it has an 11-year period, why the sunspot number is a particular value, why sometimes it shuts off altogether.
+But, you know, we really don't understand the solar cycle in many ways. There are pieces of it that we do understand, but we don't know why it has an 11-year period, why the sunspot number is a particular value, why sometimes it shuts off altogether.
 
 [00:56:02] Art Bell:  
 Yes, yeah, that

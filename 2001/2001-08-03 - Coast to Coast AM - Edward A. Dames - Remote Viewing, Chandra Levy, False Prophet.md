@@ -724,7 +724,13 @@ Well, first we're going to focus on one specific piece of the puzzle and use tha
 So, in other words, you're looking at the status of the victim.
 
 [00:50:57] Edward A. Dames:  
-We're no, we're going to actually turn our attention to that point in time where the victim died. Oh. We want to remote view the circumstances connected with the victim's death first.
+We're no, we're going to actually turn our attention to that point in time where the victim died.
+
+[00:51:03] Art Bell:  
+Oh.
+
+[00:51:03] Edward A. Dames:  
+We want to remote view the circumstances connected with the victim's death first.
 
 [00:51:10] Art Bell:  
 Okay.

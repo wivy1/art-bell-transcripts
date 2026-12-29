@@ -200,7 +200,13 @@ Well, not necessarily the top of the heap, but people are there. The very best a
 Is that is the top of the heap, Doctor.
 
 [00:25:19] Courtney Brown:  
-That is the top of the heap. Yes. And they are in fact not going to be able. This story will have to break eventually. They're not going to be able to keep it. But you know, everybody is looking at themselves and saying, I mean, we even know from the astronomer that we've been dealing with. We've been actually dealing with calling a few others, but we've been knowing just from him that even he's saying that he's getting information sent to him from others. They're putting this together and they're talking amongst themselves. And again, this is and
+That is the top of the heap. Yes.
+
+[00:25:20] Art Bell:  
+Yeah.
+
+[00:25:20] Courtney Brown:  
+And, and, and they are in fact not going to be able. This story will have to break eventually. They're not going to be able to keep it. But you know, everybody is looking at themselves and saying, I mean, we even know from the astronomer that we've been dealing with. We've been actually dealing with calling a few others, but we've been knowing just from him that even he's saying that he's getting information sent to him from others. They're putting this together and they're talking amongst themselves. And again, this is and
 
 [00:25:46] Art Bell:  
 Again, this is not one source. We've got the pictures from this gigantic telescope. I've got them. You've got them. Whitley's got them. We've all got them. We're the only reason we're not putting it again. We have been bound to our word, not to release this man's name nor the name of the university until he's prepared to do it. He's talking with his family because he knows that all hell is going to break loose, and so I don't blame him. I'd be talking with my family before I did this too, and by the way, I did talk to my family before I did this show. How about you?

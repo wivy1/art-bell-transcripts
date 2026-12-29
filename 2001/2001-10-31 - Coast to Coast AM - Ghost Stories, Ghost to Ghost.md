@@ -223,7 +223,13 @@ But then I, you know, took another peek, and on that peek, it was still there.
 Oh, that's bad. Because usually, when you come out from under the covers, it's gone.
 
 [00:11:49] Caller 2 (Anthony):  
-No, it wasn't. Okay. It was gone. It was still there. And then I went under the covers again, and I did not return up from the covers, and I fell back asleep, but get this. Yes. Now, this is the kicker. When I woke up the next morning,
+No, it wasn't. Okay. It was gone. It was still there. And then I went under the covers again, and I did not return up from the covers, and I fell back asleep, but get this.
+
+[00:12:04] Art Bell:  
+Yes.
+
+[00:12:04] Caller 2 (Anthony):  
+Now, this is the kicker. When I woke up the next morning,
 
 [00:12:09] Art Bell:  
 Yes, sir.
@@ -253,7 +259,13 @@ My name is John. I'm calling from Colorado Springs, Colorado.
 All right, John.
 
 [00:13:32] Caller 3 (John):  
-Got kind of an unusual story. Just to give you a little bit of background, I grew up in a small town in Minnesota. Yes. Grew up with a pretty good knowledge of the spirit world, or demons, or ghosts, or what have you. That that stuff existed. I believe that it existed. Sure. Always felt like there was something in my room when I was growing up. Used to have strange dreams. Sometimes I would have dreams where I felt like I was being spiritually attacked. Or when I woke up, I couldn't speak. Or when I'd go to sleep, it seemed like the moments between being awake and going to sleep be a lot of fear.
+Got kind of an unusual story. Just to give you a little bit of background, I grew up in a small town in Minnesota. Yes. Grew up with a pretty good knowledge of the spirit world, or demons, or ghosts, or what have you. That that stuff existed. I believe that it existed.
+
+[00:13:51] Art Bell:  
+Sure.
+
+[00:13:51] Caller 3 (John):  
+Always felt like there was something in my room when I was growing up. Used to have strange dreams. Sometimes I would have dreams where I felt like I was being spiritually attacked. Or when I woke up, I couldn't speak. Or when I'd go to sleep, it seemed like the moments between being awake and going to sleep be a lot of fear.
 
 [00:14:13] Art Bell:  
 There is a lot of fear. That's when people have OBEs. That's when they have things that freeze them in place. I mean, paralyze them completely. That's when I think you're susceptible to best seeing across the veil. Anyway.
@@ -1159,7 +1171,13 @@ And we're like, "Wow, look at that! There's a shack back in the woods." So we al
 With a shotgun.
 
 [00:54:31] Caller 11 (Dave):  
-Yeah, it looks like someone's sitting there with a shotgun. We, of course, take off. We run. Gotcha. And we catch our breath and we say, you know, I don't think I think you know, just we're seeing things. You know, there was nothing there. It's dark out, you know. Let's go back. Let's go back and see if it really was a shack there. So we do. We go back, and instead of we still see the shack. It doesn't look like the door's open now. So I decide. Well, me and the guy, a friend of the girl, stay behind, and we decide to venture and see what's going on. The closer we get to the shack, it just vanishes.
+Yeah, it looks like someone's sitting there with a shotgun. We, of course, take off. We run.
+
+[00:54:38] Art Bell:  
+Gotcha.
+
+[00:54:38] Caller 11 (Dave):  
+And we catch our breath and we say, you know, I don't think I think you know, just we're seeing things. You know, there was nothing there. It's dark out, you know. Let's go back. Let's go back and see if it really was a shack there. So we do. We go back, and instead of we still see the shack. It doesn't look like the door's open now. So I decide. Well, me and the guy, a friend of the girl, stay behind, and we decide to venture and see what's going on. The closer we get to the shack, it just vanishes.
 
 [00:55:12] Art Bell:  
 The shack vanishes?
@@ -1642,7 +1660,13 @@ Maybe a cow trying to get out?
 Do you think animals have souls?
 
 [01:17:06] Caller 15 (Heather):  
-I didn't used to, but there's another. Can I tell you something else real quick? Really. I was in my apartment one time and I was sitting there. It was 8:30 at night and I was reading a book. It was I mean, I was wide awake. Okay, and my boyfriend was in the living room watching TV. And I looked down at the end of my bed, and something I couldn't see it. Four little paw prints jump up on the bed like a kitten or a puppy. Starts running towards me, and right when it got to my leg, it disappeared. I go, "What the hell is that?" So I know that wasn't a person. It's obviously a little animal. So I'm assuming that. I guess they do. I mean, I don't know if they have souls. I really don't think they do. But I can. I. I don't know. I don't know. Maybe. Maybe animals are like that too. They don't know if they're dead or not. Maybe they do. Has nine lives.
+I didn't used to, but there's another. Can I tell you something else real quick?
+
+[01:17:10] Art Bell:  
+Real quick.
+
+[01:17:10] Caller 15 (Heather):  
+I was in my apartment one time and I was sitting there. It was 8:30 at night and I was reading a book. It was I mean, I was wide awake. Okay, and my boyfriend was in the living room watching TV. And I looked down at the end of my bed, and something I couldn't see it. Four little paw prints jump up on the bed like a kitten or a puppy. Starts running towards me, and right when it got to my leg, it disappeared. I go, "What the hell is that?" So I know that wasn't a person. It's obviously a little animal. So I'm assuming that. I guess they do. I mean, I don't know if they have souls. I really don't think they do. But I can. I. I don't know. I don't know. Maybe. Maybe animals are like that too. They don't know if they're dead or not. Maybe they do. Has nine lives.
 
 [01:17:44] Art Bell:  
 All right. Thanks for the story.
@@ -2134,7 +2158,13 @@ Ah, Mike from Sarasota, Florida.
 Okay, Mike.
 
 [01:44:32] Caller 22 (Mike):  
-Ah, this happened when I was about five years old, and it was kind of like a nightmare the way you remember it, but it actually happened. And I was laying in my bed, and you know, my parents were in the living room, and all of a sudden I felt this like, you know, this presence like everybody talks about, and something like staring at me. And I looked out the window from my bedroom. Yes. And there was a- I you've been calling them shadow people. There was a shadow, you know, the head of a person, and this was like in '66. You know how they wore the men would wear those hats and the long coats. It was winter time. Yes. That's what he was dressed in, and that's all you could make out. Anyhow, I just laid there for I don't know how long. I finally was able to just scream, and my parents came running in, and they were like, "What's wrong?" I was saying, "You know, there's a man at the window. A man at the window." And my parents, you know, ran over, and like I said, it was winter time. All the windows were frosted up, but my window was there was no frost on it.
+Ah, this happened when I was about five years old, and it was kind of like a nightmare the way you remember it, but it actually happened. And I was laying in my bed, and you know, my parents were in the living room, and all of a sudden I felt this like, you know, this presence like everybody talks about, and something like staring at me. And I looked out the window from my bedroom.
+
+[01:44:58] Art Bell:  
+Yes.
+
+[01:44:59] Caller 22 (Mike):  
+And there was a- I you've been calling them shadow people. There was a shadow, you know, the head of a person, and this was like in '66. You know how they wore the men would wear those hats and the long coats. It was winter time. Yes. That's what he was dressed in, and that's all you could make out. Anyhow, I just laid there for I don't know how long. I finally was able to just scream, and my parents came running in, and they were like, "What's wrong?" I was saying, "You know, there's a man at the window. A man at the window." And my parents, you know, ran over, and like I said, it was winter time. All the windows were frosted up, but my window was there was no frost on it.
 
 [01:45:37] Art Bell:  
 Sure.
@@ -2341,7 +2371,13 @@ Good for you. Next time, don't let him talk you into the meditation thing.
 Yeah, I'm not doing that again.
 
 [01:54:08] Art Bell:  
-Thank you. Take care. Oh my. Yeah, when you get yelled at by a ghost, when it shakes its finger at you, get out of my house. You don't go down and meditate. You get out of the house. East of the Rockies, you're on the air. Hello.
+Thank you.
+
+[01:54:09] Caller 24 (Debbie):  
+Thanks, Art.
+
+[01:54:09] Art Bell:  
+Take care. Oh my. Yeah, when you get yelled at by a ghost, when it shakes its finger at you, get out of my house. You don't go down and meditate. You get out of the house. East of the Rockies, you're on the air. Hello.
 
 [01:54:27] Caller 25:  
 Hi, Art. How are you tonight?

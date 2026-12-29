@@ -1313,7 +1313,13 @@ Yeah, that was Duncan.
 Oh, that was Stalker. Okay, I'm sorry. You said he jumped back overboard, went back to the future. Did he go back to the future, or did he just
 
 [01:28:53] Al Bielek:  
-He went back to the future in the Montauk sometime in the period of late '82 to '83. I'm not sure where. Have you ever met him again? Months had a severe accident, aged very rapidly and essentially died. And since the technology at that point had advanced to the point, plus we had time travel, he went back and contacted father and says, "Your son is dying. Get busy and make a new son." So his fifth wife, the new Duncan, was born in 1951, but the personality of the old Duncan did not enter the body until 1963, and that we've been able to prove under hypnosis. But that is the fact that what happened because when you try to take him back earlier than '63, he's on the decks of the Eldridge, and he had no interest in the whole foot-up experiment. Suddenly it hit him in the face. There is yes, there's many problems here in terms of the whole story.
+He went back to the future in the Montauk sometime in the period of late '82 to '83. I'm not sure where.
+
+[01:29:00] Caller 6:  
+Have you ever met him again?
+
+[01:29:00] Al Bielek:  
+few months had a severe accident, aged very rapidly and essentially died. And since the technology at that point had advanced to the point, plus we had time travel, he went back and contacted father and says, "Your son is dying. Get busy and make a new son." So his fifth wife, the new Duncan, was born in 1951, but the personality of the old Duncan did not enter the body until 1963, and that we've been able to prove under hypnosis. But that is the fact that what happened because when you try to take him back earlier than '63, he's on the decks of the Eldridge, and he had no interest in the whole foot-up experiment. Suddenly it hit him in the face. There is yes, there's many problems here in terms of the whole story.
 
 [01:29:48] Art Bell:  
 Yep, it is weird, but of course it would be.

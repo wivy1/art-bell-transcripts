@@ -842,7 +842,19 @@ And I wonder why she's just charging harassment, then. It's a good point.
 My thing, I think, to just get the publicity because sexual harassment is such a wide publicized charge-
 
 [00:55:09] Art Bell:  
-Almost political crime. Correct. Yeah. Correct. It's true.
+Almost political crime.
+
+[00:55:11] Caller 12 (Reggie):  
+Correct.
+
+[00:55:12] Art Bell:  
+Yeah.
+
+[00:55:12] Caller 12 (Reggie):  
+Correct.
+
+[00:55:12] Art Bell:  
+It's true.
 
 [00:55:13] Caller 12 (Reggie):  
 If you notice the difference between her incident and what happened with Anita Hill and Clarence Thomas, supposedly Clarence Thomas's incidents happened numerous times, which made her charges more valid.
@@ -2604,7 +2616,13 @@ Good morning, Mr. Bell. This is a socialist from Kansas City.
 Well, well, well. What a- It can't be complete night without you.
 
 [02:12:59] Caller 30:  
-Yeah. I'll say it for Charlie. I don't care about your birthday. I laughed so hard last night when he said he didn't care about your rabbit.
+Yeah. I'll say it for Charlie. I don't care about your birthday.
+
+[02:13:06] Art Bell:  
+Well, that's fine.
+
+[02:13:06] Caller 30:  
+I laughed so hard last night when he said he didn't care about your rabbit.
 
 [02:13:12] Art Bell:  
 Well, I don't. That's right. And I think I compared him to a growth on the foot too.
@@ -4099,7 +4117,7 @@ Boy.
 And-
 
 [03:13:47] Art Bell:  
-Is there any part of this that there wasn't a witness for?
+Is there any part of this that there wasn't a witness for? I mean-
 
 [03:13:51] Caller 47 (Tad):  
 Yeah, you know, and-

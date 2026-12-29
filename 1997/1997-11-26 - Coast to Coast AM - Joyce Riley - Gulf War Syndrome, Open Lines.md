@@ -395,7 +395,7 @@ Bring VIPs. Yeah. Like who?
 Well, I'll have to check around and see that they, you know, the caliber of people that would fit in with the
 
 [00:37:28] Art Bell:  
-Bring Brett. Signature.
+Bring, bring Brett Favre. I need a signature.
 
 [00:37:30] Caller 4 (Robert):  
 Ah, well, okay. Well, I'll see what I can do.

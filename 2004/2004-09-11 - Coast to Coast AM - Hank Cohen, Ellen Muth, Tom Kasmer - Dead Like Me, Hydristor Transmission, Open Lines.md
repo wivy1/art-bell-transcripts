@@ -242,10 +242,10 @@ Gravelings. That's right from the show.
 And then people who die from natural causes and then come back remember a light, you know, in a tunnel. And it's very interesting because it's kind of saying, you know, if you die happy, then what you get is happiness. But if you die in a dark, morbid sense, that's what you get as well.
 
 [00:14:35] Art Bell:  
-This
+This is a, this-
 
 [00:14:36] Hank Cohen:  
-Ellen, remember the episode where you guys were having to monitor people's quote last thoughts.
+Yeah. Ellen, remember the, remember the episode where you guys were having to monitor people's quote last thoughts.
 
 [00:14:41] Ellen Muth:  
 Yeah.
@@ -743,10 +743,10 @@ But your dad was for it.
 Yeah, he's very supportive.
 
 [00:40:46] Art Bell:  
-Well, it's you know it's I'm
+Well, it's, you know, it seems like-
 
 [00:40:49] Hank Cohen:  
-Glad I'm glad your dad won that fight.
+I'm glad, I'm glad your-I'm glad your dad won that fight.
 
 [00:40:51] Art Bell:  
 Yeah.
@@ -2889,10 +2889,16 @@ Thanks. And also, I was just going to say too, I was fascinated with your show a
 Oh, wasn't that something?
 
 [02:37:30] Caller 25 (Keith):  
-Yeah, you know we're in a world of what you know-global world terrorism, hate crime, black crime, corporate corruption. The Amish-I've never heard a story. Amish man goes nuts, kills twelve. No, you
+Yeah, you know we're in a world of what you know-global world terrorism, hate crime, black crime, corporate corruption. The Amish-I've never heard a story. Amish man goes nuts, kills twelve.
 
 [02:37:42] Art Bell:  
-Never heard that. Actually, it was the Minimites. It wasn't exact, or it was a sect of the Amish or something. But he was calling them the Minimites, and I thought that was a rather unique name. And it was a unique show. To begin to take the position that you're going to minimize everything technical in your life, and we live in an extremely technical society. Not something I'd likely do, but hearing about it was absolutely fascinating. First-time caller line, you're on the air. Hi.
+No, you never hear that.
+
+[02:37:42] Caller 25 (Keith):  
+You know?
+
+[02:37:43] Art Bell:  
+Actually, it was the Minimites. It wasn't exact, or it was a sect of the Amish or something. But he was calling them the Minimites, and I thought that was a rather unique name. And it was a unique show. To begin to take the position that you're going to minimize everything technical in your life, and we live in an extremely technical society. Not something I'd likely do, but hearing about it was absolutely fascinating. First-time caller line, you're on the air. Hi.
 
 [02:38:12] Caller 26 (Joseph):  
 Hello, Art. This is Joseph. I live in the land of fire and ice out here in New Mexico.

@@ -448,10 +448,28 @@ In all seriousness, Art, my predictions have been so true. The FBI has been to s
 Yeah, well, you know, that's the thing about predictions-they're too true. You do get a knock on the door. I mean, there's no question about it. Well, go ahead, risk it, stick your neck out. What's going to happen?
 
 [00:38:47] Caller 7 (Professor):  
-You've already heard most of my predictions. It is amazing how accurate the people are tonight. My predictions that I have given, and many have come true. Like I said, to the point that I've had the attention of the FBI. It was a good visit. It was two Christian agents, and they quoted Bible scripture at me, and we had a Bible study. I kid you not, Art. You and I have had discussions over the years where you know I've even elicited from you a comment that the Bible was the owner's manual for life here on this planet. Sure. I mean, one time, another time, you said I had to listen.
+You've already heard most of my predictions. It is amazing how accurate the people are tonight. My predictions that I have given, and many have come true. Like I said, to the point that I've had the attention of the FBI. It was a good visit. It was two Christian agents, and they quoted Bible scripture at me, and we had a Bible study. I kid you not, Art. You and I have had discussions over the years where you know I've even elicited from you a comment that the Bible was the owner's manual for life here on this planet.
+
+[00:39:14] Art Bell:  
+Sure.
+
+[00:39:14] Caller 7 (Professor):  
+I mean, one time, another time, you said I had to-
 
 [00:39:17] Art Bell:  
-We are a little short on time, so right. Let's not review history, but rather look forward. What do you see? What do you see coming?
+Listen, we are a little short on time, so-
+
+[00:39:19] Caller 7 (Professor):  
+Right.
+
+[00:39:19] Art Bell:  
+Let's not review history, but rather look forward. What do you see com-
+
+[00:39:22] Caller 7 (Professor):  
+All right.
+
+[00:39:23] Art Bell:  
+What do you see coming?
 
 [00:39:23] Caller 7 (Professor):  
 There are targets here in America. They would be the Sears Tower, the St. Louis Arch. I have said it on other radio shows, including the Transamerica Tower. Just landmarks, good old American landmarks. Things that. But here's the thing, Art. They're along waterways and coastal areas, and the reason is is because those areas are not covered by the effectual, fervent prayer of righteous people. I'm not kidding you. That is what is saving America right now. In the Bible, America is totally destroyed. Satan hates America because of the light that we represented for years. I kid you not. And this is known by many people in government. You know, FBI agents and Sandia, people along that line, people that have been working for years to bring this to the attention of the American people. It is that effectual, fervent prayer of righteous people that is holding back the gun confiscation, the all-out attacks at sporting events and religious events. You were going to see all sorts of people, as the Canadian man was, go on the rampage because they've been programmed at various military bases and mind controlled, you know, we have the new
@@ -931,7 +949,13 @@ Well, your show is my hope for the education of the rest of the people out there
 Oh, sorry to hear that. I hope that's not true.
 
 [01:08:46] Caller 13:  
-I certainly hope that's not true. Another thing that I, you know, you mentioned something about the flu. Yes. What I recall for the flu is it's a virus that is the only way the flu can happen is it's from waterfowl to pig to person to human?
+I certainly hope that's not true. Another thing that I, you know, you mentioned something about the flu.
+
+[01:08:54] Art Bell:  
+Yes.
+
+[01:08:54] Caller 13:  
+What I recall for the flu is it's a virus that is the only way the flu can happen is it's from waterfowl to pig to person to human?
 
 [01:09:07] Art Bell:  
 Yeah, something like that
@@ -1369,10 +1393,16 @@ Ah, very soon. Within two, three months. I have some other ones too. I can email
 Well, I'm willing to listen. How do these come to you?
 
 [01:29:22] Caller 18:  
-I take 160 online newsletters a day, and I travel to every city in the country in a motorhome, and I sleep on wheels. And for some reason, I think I'm not grounded to the earth all the time. And when all these different events and numbers and cities keep popping up over and over again, like I'll pick up a quarter and it'll say New York on it, and then I'll read something in one newsletter and cross, you know, 22 different industries, and all these things start looking like patterns. And then when I sleep, it just pops up like that was the answer to the question. Wow. So that's how I get them.
+I take 160 online newsletters a day, and I travel to every city in the country in a motorhome, and I sleep on wheels. And for some reason, I think I'm not grounded to the earth all the time. And when all these different events and numbers and cities keep popping up over and over again, like I'll pick up a quarter and it'll say New York on it, and then I'll read something in one newsletter and cross, you know, 22 different industries, and all these things start looking like patterns. And then when I sleep, it just pops up like that was the answer to the question.
 
-[01:29:54] Art Bell:  
-All right. So you're on the road all the time.
+[01:29:52] Art Bell:  
+Wow.
+
+[01:29:53] Caller 18:  
+So that's how I get them.
+
+[01:29:53] Art Bell:  
+Fascinating. All right. So you're on the road all the time.
 
 [01:29:57] Caller 18:  
 Yeah, but it's great. I have a good time, and I'm on the internet a lot, and I read tons of magazines and articles, and that's all I do.
@@ -2293,7 +2323,13 @@ Well, it was such a shock, I woke up, and I said, "I got to figure out when and 
 Yeah.
 
 [02:07:27] Caller 32 (Lane):  
-So I started walking around, and I concluded I was in Arlington sometime after 2008. Wow! And I ran across the monument, and it was an obelisk that was standing there, and it was showed three Roman soldiers carved on the obelisk. Two had their swords outstretched and were defending their fallen comrade from a pack of wolves. And then I went around and read the other side of the monument, and it commemorated a tactical nuclear war that was fought in the Middle East. 17 cities were lost.
+So I started walking around, and I concluded I was in Arlington sometime after 2008.
+
+[02:07:36] Art Bell:  
+Wow!
+
+[02:07:37] Caller 32 (Lane):  
+And I ran across the monument, and it was an obelisk that was standing there, and it was showed three Roman soldiers carved on the obelisk. Two had their swords outstretched and were defending their fallen comrade from a pack of wolves. And then I went around and read the other side of the monument, and it commemorated a tactical nuclear war that was fought in the Middle East. 17 cities were lost.
 
 [02:08:07] Art Bell:  
 Hold on, sir. I've got to take a break. Hold on. All right.
@@ -2371,7 +2407,13 @@ I have witnessed and experienced certain incidences that have caused my life to 
 All right, rather than get into that aspect of it, what is your knowledge?
 
 [02:14:40] Caller 33:  
-Well, I would like to comment about the man in the park. The one spoke of the very intelligent man who made all the predictions. Yes. Most likely, he is what he is, and my question to him is if he has very dark eyes, and if you ever caught him as you walked away, looking at the back of your head, and this involves telepathy, a lot of your individuals this evening have been talking about stuff like in the series Left Behind, the Wailing Wall, the disarmament, all these other issues which I have seen and witnessed myself. To get to the point, sir.
+Well, I would like to comment about the man in the park. The one spoke of the very intelligent man who made all the predictions.
+
+[02:14:48] Art Bell:  
+Yes.
+
+[02:14:49] Caller 33:  
+Most likely, he is what he is, and my question to him is if he has very dark eyes, and if you ever caught him as you walked away, looking at the back of your head, and this involves telepathy, a lot of your individuals this evening have been talking about stuff like in the series Left Behind, the Wailing Wall, the disarmament, all these other issues which I have seen and witnessed myself. To get to the point, sir.
 
 [02:15:25] Art Bell:  
 Good.

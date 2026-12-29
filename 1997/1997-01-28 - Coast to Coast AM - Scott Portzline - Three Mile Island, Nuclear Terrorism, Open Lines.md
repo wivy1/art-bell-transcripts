@@ -1256,10 +1256,16 @@ Yes, Will.
 A friend of mine and I were in Sweden and Finland at the time when Chernobyl blew up. Clouds went over us. Tragically, the rain fell in the mountains of Sweden and northern Finland. The lapps had to destroy their reindeer. They couldn't sell their meat.
 
 [01:38:42] Scott Portzline:  
-Yes, sir. They
+Yes, sir.
 
 [01:38:42] Caller 12 (Will):  
-Became very poor. Russia, the nuclear power plants in Russia are walking time bombs. They have taken over, bought nuclear plants from them, and they have found minute fracture cracks in their containment vessels, the Finns have had to redo them all over again. It is a hideous disaster, and there are people in Russia don't give a darn. They'll let those power plants blow.
+They became very poor. Russia, the nuclear power plants in Russia are walking time bombs.
+
+[01:38:51] Art Bell:  
+There's absolutely-
+
+[01:38:51] Caller 12 (Will):  
+The Finns have taken over, bought nuclear plants from them, and they have found minute fracture cracks in their containment vessels, the Finns have had to redo them all over again. It is a hideous disaster, and there are people in Russia don't give a darn. They'll let those power plants blow.
 
 [01:39:11] Art Bell:  
 Well, he has a unfortunately a very good point.

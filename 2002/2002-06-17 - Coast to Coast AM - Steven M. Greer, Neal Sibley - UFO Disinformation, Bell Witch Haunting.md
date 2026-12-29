@@ -792,6 +792,12 @@ And of course they passed Back then, everybody in Tennessee, you had a still on 
 That's it.
 
 [01:14:32] Art Bell:  
+And this-
+
+[01:14:32] Neal Sibley:  
+Talk about a wild party.
+
+[01:14:33] Art Bell:  
 And this is all pretty well documented.
 
 [01:14:36] Neal Sibley:  
@@ -1874,7 +1880,13 @@ Well, it was just this light sort of dancing around the room. It was flickering.
 Right.
 
 [02:19:29] Neal Sibley:  
-But it ain't supposed to be in my room, you know what I'm saying? And it's not; it's obviously supernatural. And what was so incredible about it was you expected to hear lightning or thunder because it was so it had like so much power. All right, so I'm having to go face this thing and basically perform an exorcism. Now, you know, this is my first try, and I did see *The Exorcist*.
+But it ain't supposed to be in my room, you know what I'm saying? And it's not; it's obviously supernatural. And what was so incredible about it was you expected to hear lightning or thunder because it was so it had like so much power. All right, so I'm having to go face this thing and basically perform an exorcism. Now, you know, this is my first try.
+
+[02:19:50] Art Bell:  
+At an ex-
+
+[02:19:50] Neal Sibley:  
+I did see *The Exorcist*.
 
 [02:19:53] Art Bell:  
 At an exorcist? Oh, I see. You saw The Exorcist.

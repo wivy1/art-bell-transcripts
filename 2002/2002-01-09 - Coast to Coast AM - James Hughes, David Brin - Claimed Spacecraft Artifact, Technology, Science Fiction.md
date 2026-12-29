@@ -1665,7 +1665,13 @@ And I'm perfectly willing to discuss just about everything.
 Though in the same breath, you seem to be a little bit of a debunker.
 
 [01:37:29] David Brin:  
-I'll tell you why. I'll tell you why. I find the universe so much more interesting than the dumb UFO fantasies.
+I'll tell you why. I'll tell you why. I find the universe so much more interesting-
+
+[01:37:36] Art Bell:  
+Mm-hmm.
+
+[01:37:36] David Brin:  
+Than the dumb UFO fantasies.
 
 [01:37:38] Art Bell:  
 Yeah. Right. Okay. Do you think that the United States possesses anti-gravitic technology?
@@ -2060,19 +2066,17 @@ I am prepared.
 [01:59:05] Art Bell:  
 You sound like you are. So here we go. First-time caller line. You're on the air with David Brin.
 
-[01:59:10] David Brin:  
-Hi.
-
-[01:59:11] Caller 1 (Devin):  
-This is Devin in Maui.
+[01:59:10] Caller 1 (Devin):  
+Hi, this is Devin in Maui.
 
 [01:59:13] Art Bell:  
 Maui, Hawaii.
 
-Devin in Hawaii. Yes.
+[01:59:13] David Brin:  
+Hi, Devin in Hawaii?
 
-[01:59:16] Caller 1 (Devin):  
-Doing it, Mr. Brin. I'm a big fan of yours. I'm very familiar with the Earth series as well as the Uplift series, and I just want to want you to know that you're one of the best science fiction writers out there.
+[01:59:15] Caller 1 (Devin):  
+Yes. Doing it, Mr. Brin. I'm a big fan of yours. I'm very familiar with the Earth series as well as the Uplift series, and I just want to want you to know that you're one of the best science fiction writers out there.
 
 [01:59:27] David Brin:  
 Well, thank you very much.

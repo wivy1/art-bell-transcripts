@@ -678,7 +678,13 @@ That's one of the most widespread.
 Yes.
 
 [01:38:25] Ben Chertoff:  
-Yes. Came out in Thierry Meyssan's book, "The Big Lie," which was actually a bestseller in France for a period of time. The no plane theory comes from this perceived lack of debris, and of course, the World Trade Center was very well covered by the media. The Pentagon is a much more secure location. There are very few, many fewer cameras there. Of course. Get up close, and also just the nature of the crash. I mean, the planes that hit the World Trade Center were hitting into a at that level, it's fairly thin steel. The Pentagon is made out of reinforced concrete, and when a plane hits it, a plane is very, very thin aluminum, and the plane isn't going to leave, you know, a cartoon cutout of itself. There's not going to be a plane that's just sitting there intact. I mean, the thing was coming in upwards of 500 miles an hour and hit reinforced concrete. It literally disintegrated.
+Yes. Came out in Thierry Meyssan's book, "The Big Lie," which was actually a bestseller in France for a period of time. The no plane theory comes from this perceived lack of debris, and of course, the World Trade Center was very well covered by the media. The Pentagon is a much more secure location. There are very few, many fewer cameras there.
+
+[01:38:48] Art Bell:  
+Of course.
+
+[01:38:48] Ben Chertoff:  
+You can't really get up close, and also just the nature of the crash. I mean, the planes that hit the World Trade Center were hitting into a at that level, it's fairly thin steel. The Pentagon is made out of reinforced concrete, and when a plane hits it, a plane is very, very thin aluminum, and the plane isn't going to leave, you know, a cartoon cutout of itself. There's not going to be a plane that's just sitting there intact. I mean, the thing was coming in upwards of 500 miles an hour and hit reinforced concrete. It literally disintegrated.
 
 [01:39:22] Art Bell:  
 It also hit part of the ground first, apparently, right?

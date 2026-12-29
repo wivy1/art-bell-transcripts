@@ -1573,7 +1573,13 @@ Listen, I want to. God, that was. I want to tell you two things. One, if you wou
 One other little item: we know we're going on in a whole bunch of new affiliate areas this morning. Love to hear from you by fax. We do have a 24 hour a day fax service, which sounds pretty fancy. It's really just a fax machine in my living room. The number is area code 702-727-8499. Let me give that to you again. I'd love to hear from somebody in New York, confirming we're on way back in New York, Rochester, area code 702-727-8499. West of the Rockies, you're on the air.
 
 [01:54:16] Caller 17 (Scott):  
-Well, hello, Art. Hello. Scott from Graham, Washington.
+Well, hello, Art.
+
+[01:54:17] Art Bell:  
+Hello.
+
+[01:54:18] Caller 17 (Scott):  
+Scott from Graham, Washington.
 
 [01:54:20] Art Bell:  
 Hello, Scott.
@@ -3077,7 +3083,13 @@ We continue with your calls to the Kingdom of Nye and Coast to Coast AM with Art
 Hey there, it's Halloween. Have I freaked you out yet? Have they? Well, stay tuned. From the high desert, where the moon hangs by about half, it's kind of eerie out there right now. This is Coast to Coast. Now, Ghost to Ghost AM. And now back to our ghostly young lady. And you're back on the air again. Hello.
 
 [02:54:25] Caller 30 (Angela):  
-Hi. Hi. Okay. My brother was really devastated about this young lady when he found out that she is passing away. He was a friend.
+Hi.
+
+[02:54:26] Art Bell:  
+Hi.
+
+[02:54:27] Caller 30 (Angela):  
+Okay. My brother was really devastated about this young lady when he found out that she is passing away. He was a friend.
 
 [02:54:35] Art Bell:  
 All right, get get into that telephone and talk up now.
@@ -3345,10 +3357,10 @@ Kind of like about now.
 Well, no, it's not cold up here yet.
 
 [03:07:02] Art Bell:  
-No, I meant the time. Oh, yeah.
+No, I meant the time. It's a little before four.
 
-[03:07:05] Caller 35 (Mary):  
-And I was asleep in bed, and I woke up, and I was sleeping on my left side, and all of a sudden I woke up, and I turned over to my right side, and I was facing the door of the bedroom, and being cold, I had the habit of throwing the covers over my head. Well, I did that this time, and all of a sudden, about maybe two, three minutes passed, and I started getting scared, very, very frightened. And I tried to come out from under the covers, and I couldn't pull them off. And I mean, I clawed at them and just pulled, and I couldn't.
+[03:07:04] Caller 35 (Mary):  
+Oh, yeah. Mm-hmm. And I was asleep in bed, and I woke up, and I was sleeping on my left side, and all of a sudden I woke up, and I turned over to my right side, and I was facing the door of the bedroom, and being cold, I had the habit of throwing the covers over my head. Well, I did that this time, and all of a sudden, about maybe two, three minutes passed, and I started getting scared, very, very frightened. And I tried to come out from under the covers, and I couldn't pull them off. And I mean, I clawed at them and just pulled, and I couldn't.
 
 [03:07:43] Art Bell:  
 Oh, I wouldn't like that.

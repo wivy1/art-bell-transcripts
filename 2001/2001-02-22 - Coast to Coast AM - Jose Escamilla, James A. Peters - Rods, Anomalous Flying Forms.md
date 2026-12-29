@@ -194,7 +194,13 @@ So he dropped his beer, and I saw the beads of the beer come out really slow. Yo
 In slow motion, yeah.
 
 [00:31:07] Caller 2 (Al):  
-In slow motion. Right.
+Slow motion.
+
+[00:31:07] Art Bell:  
+Yeah.
+
+[00:31:07] Caller 2 (Al):  
+Right.
 
 [00:31:08] Art Bell:  
 Uh-huh.
@@ -1052,7 +1058,13 @@ Sure, sure. I mean, if an insect,
 Holy moly!
 
 [01:10:24] Jose Escamilla:  
-If an insect passes by the camera lens, real fast, real close, I mean, it's not going to create a shadow like that. You're just going to see a dark blur. This, and clearly, you can see both things are in focus. Man, that rod is coming from sunlight, going into the shadows.
+If an insect passes by the camera lens, real fast, real close, I mean, it's not going to create a shadow like that. You're just going to see a dark blur. This, and clearly, you can see both things are in focus. Man, that rod is coming from sunlight, going-
+
+[01:10:36] Art Bell:  
+Yep.
+
+[01:10:36] Jose Escamilla:  
+Into the shadows.
 
 [01:10:37] Art Bell:  
 Yes. Oh, it definitely is. I'm watching this one again, and there goes the guy falling. He's actually he's doing what he's jumping in a-
@@ -1091,7 +1103,13 @@ How does that go to suggesting, though, that a rod has actual mass?
 Well, the mass of the rod. I mean, you have to figure. You know, if the sunlight can if the shadow can overshadow most of the torso, you know, it's definitely got mass. I mean, we've got footage of them going in the ocean and they fall in, they leave a bubble trail.
 
 [01:11:40] Art Bell:  
-If it's that big, if it's 4 feet long, let's say. Mm. This is so so convincing. Then how can we not see it? In other words, how can we not see it with normal vision? Now, I can see them in the manner occasionally that I talked about, but that's sort of a out of the corner of your eye. Did I really see that kind of thing? I know that's what I'm seeing, but what if it's that big? How are our eyes not able to see it, but a camera can?
+If it's that big, if it's 4 feet long, let's say.
+
+[01:11:43] Jose Escamilla:  
+Mm-hmm.
+
+[01:11:45] Art Bell:  
+This is so so convincing. Then how can we not see it? In other words, how can we not see it with normal vision? Now, I can see them in the manner occasionally that I talked about, but that's sort of a out of the corner of your eye. Did I really see that kind of thing? I know that's what I'm seeing, but what if it's that big? How are our eyes not able to see it, but a camera can?
 
 [01:12:12] Jose Escamilla:  
 Well, our brain cancels out a lot of stuff. You know, we're not looking for this. You know, I've seen them. I've seen big ones, man. I mean, and they're big. You know, I've seen them with a naked eye. It's just that I'm used to seeing them.
@@ -1535,7 +1553,13 @@ You know, we certainly need to. Now, I'm God. I'm looking at another video. This
 Which one's that?
 
 [01:34:59] Art Bell:  
-Let me see. Which one is it? Ta ta ta ta. ML3RM. Ah, you know what? Now I'm not sure. It was a- it was another jumper. Ah, it might be. Let's see, clear image of cave rod two. I think it's close-up image of a cave rod. That's it. Oh yeah, close-up image of a cave rod.
+Let me see. Which one is it? Ta ta ta ta. ML3RM. Ah, you know what? Now I'm not sure. It was a- it was another jumper. Ah, it might be. Let's see, clear image of cave rod two. I think it's close-up image of a cave rod. That's it.
+
+[01:35:19] Jose Escamilla:  
+Oh yeah, yeah.
+
+[01:35:20] Art Bell:  
+Close-up image of a cave rod.
 
 [01:35:22] Jose Escamilla:  
 Oh, that's one of the best ones too, man. That one shows the camera angle that was shot at shows the base jumper going into the hole. Now the guy is ready to open his chute. He's out of focus because the camera, you know, he's out of range of the focal length of the camera, and the rod zips through in between him and the camera.
@@ -2354,7 +2378,13 @@ Right. The rock carvings. I was wondering if you'd come across any written repor
 Yeah. Yes.
 
 [02:22:27] Caller 6:  
-And the author the authors have also written a companion book called the Encyclopedia of Heaven that lists various saints and other things religious. Now, the entry I came across regarded a saint, and I can't remember his specific name, but his story follows this outline. A century ago, the saint had been praying to God, and the focus of his prayer was that he was asking God to reveal the evil spirits that surround us each and every day. Now, God answered the saint's prayer and opened the saint's eyes in such a way that he was able to view the evil demons and spirits, and those spirits filled the air as though bees. Wow. The entry goes on to say the swarms of evil spirits continually surround us, waiting to jump into any of our orifices and cause us to sin whenever we allow ourselves to become hosts of impurity, and this was God's explanation for this. And once you started talking about these rods, you know the story instantly came up to mind because I thought it was kind of freaky that you could just look into thin air and see swarms of hidden spirits that you normally would not be able to perceive on a day-to-day basis.
+And the author the authors have also written a companion book called the Encyclopedia of Heaven that lists various saints and other things religious. Now, the entry I came across regarded a saint, and I can't remember his specific name, but his story follows this outline. A century ago, the saint had been praying to God, and the focus of his prayer was that he was asking God to reveal the evil spirits that surround us each and every day. Now, God answered the saint's prayer and opened the saint's eyes in such a way that he was able to view the evil demons and spirits, and those spirits filled the air as though bees.
+
+[02:23:05] Art Bell:  
+Wow.
+
+[02:23:05] Caller 6:  
+The entry goes on to say the swarms of evil spirits continually surround us, waiting to jump into any of our orifices and cause us to sin whenever we allow ourselves to become hosts of impurity, and this was God's explanation for this. And once you started talking about these rods, you know the story instantly came up to mind because I thought it was kind of freaky that you could just look into thin air and see swarms of hidden spirits that you normally would not be able to perceive on a day-to-day basis.
 
 [02:23:36] Art Bell:  
 Hey, that's as good a shot as any. Yeah.
@@ -2621,7 +2651,19 @@ Well, I'll tell you guys, next time you get out of the cave, I'll supply a coupl
 There you go.
 
 [02:38:28] Caller 8:  
-Jose, I met you a couple of years ago at the San Mateo Marriott when Richard Hoagland was doing a gig there, and you introduced me to rods and gave me a tape, and I was quite intrigued. When was this? A couple years ago.
+Jose, I met you a couple of years ago at the San Mateo Marriott when Richard Hoagland was doing a gig there, and you introduced me to rods,
+
+[02:38:36] Jose Escamilla:  
+When was this?
+
+[02:38:36] Caller 8:  
+And gave me a tape, and I was quite intrigued. I was-
+
+[02:38:39] Jose Escamilla:  
+When was this?
+
+[02:38:40] Caller 8:  
+A couple years ago.
 
 [02:38:41] Jose Escamilla:  
 Over in San Francisco?
@@ -2983,8 +3025,20 @@ Thank you, Cindy.
 [02:45:10] Caller 10 (Cindy):  
 One of my questions was: Was there any ever any documentation or any idea that these rods can move anything physical?
 
-[02:45:21] Art Bell:  
-Can move anything physical? Yeah. In other words, if they smack into something, have you ever seen a rod move anything? Cause anything to move, you know, mass on mass colliding with mass.
+[02:45:20] Art Bell:  
+Hmm.
+
+[02:45:21] James A. Peters:  
+Can move anything physical?
+
+[02:45:22] Art Bell:  
+Yeah. In other words, if they smack into something, have you ever seen a rod-
+
+[02:45:26] Caller 10 (Cindy):  
+Move anything.
+
+[02:45:27] Art Bell:  
+Cause anything to move, you know, mass on mass colliding with mass.
 
 [02:45:31] James A. Peters:  
 Well, other than if-
@@ -2993,7 +3047,7 @@ Well, other than if-
 Referee,
 
 [02:45:33] James A. Peters:  
-I mean, if you want to say if they hit a windshield of a car, they're getting the car's moving. The rod, they're not moving the car.
+I mean, if you want to say if they hit a windshield of a car, they're getting- the car's moving the rod. They're not moving the car.
 
 [02:45:40] Jose Escamilla:  
 Yeah,
@@ -3799,8 +3853,11 @@ Now remember that the fields around us are very. There's energy around us everyw
 [03:19:16] Jose Escamilla:  
 That's what it looked like. Yeah.
 
-[03:19:16] Caller 17 (Kim):  
-Well, for sure what may be happening is I mean this thing this energy is moving around and what happens is it collects perhaps collects water collects particles as it's moving and these particles shape become shaped just like you think take a magnet drop iron filings on it. The iron filings take on the shape of a field. Now maybe this is the actual field you can't see, but the particles start forming. They hit somebody's shoulder. All these particles drop to the ground, but the field itself will continue traveling through and carry on, and then probably eventually collect enough particles to be seen again.
+[03:19:17] Art Bell:  
+Yeah.
+
+[03:19:17] Caller 17 (Kim):  
+Well, for sure, for sure what may be happening is I mean this thing this energy is moving around and what happens is it collects perhaps collects water collects particles as it's moving and these particles shape become shaped just like you think take a magnet drop iron filings on it. The iron filings take on the shape of a field. Now maybe this is the actual field you can't see, but the particles start forming. They hit somebody's shoulder. All these particles drop to the ground, but the field itself will continue traveling through and carry on, and then probably eventually collect enough particles to be seen again.
 
 [03:19:48] Jose Escamilla:  
 But then we have the problem about the swallow trying to eat one of these things.
@@ -4061,7 +4118,13 @@ Had to make a plug, dude.
 No doubt, some new stuff too.
 
 [03:30:11] Jose Escamilla:  
-Oh yeah. All right, that's. I'm going to show the ocean footage, all the good stuff.
+Oh yeah. Yeah.
+
+[03:30:12] Art Bell:  
+All right, that's May-
+
+[03:30:12] Jose Escamilla:  
+I'm going to show the ocean footage, all the good stuff.
 
 [03:30:15] Art Bell:  
 That's May 25th.

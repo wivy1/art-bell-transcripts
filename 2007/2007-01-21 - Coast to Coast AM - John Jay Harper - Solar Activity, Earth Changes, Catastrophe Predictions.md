@@ -1157,7 +1157,13 @@ Well, stress is something that you have to either learn to deal with or get away
 Right. You must adapt. In other words, you know, if you're sensing this, does working? Are you working for hospice, for example?
 
 [02:27:02] Art Bell:  
-Well, that's what she indicated. Yes. Yeah. And she's just got a lot of stress. So you have to either find a way to deal with it in some detached manner, or get away from it. One of the two, or it'll end up killing you.
+Well, that's what she indicated. Yes.
+
+[02:27:04] John Jay Harper:  
+Yeah.
+
+[02:27:05] Art Bell:  
+And she's just got a lot of stress. So you have to either find a way to deal with it in some detached manner, or get away from it. One of the two, or it'll end up killing you.
 
 [02:27:15] John Jay Harper:  
 That's correct.

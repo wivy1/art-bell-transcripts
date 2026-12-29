@@ -737,10 +737,10 @@ It comes from an issue of which I, in the book, go back into the whole history o
 Well, it could be, it could happen, and they preempted once, and I wouldn't be surprised to see them preempted again. And is that what Iran wants? They want to become a martyr nation. Now think back to the Cold War, John. What, as imbalanced as it was, you describe that. What stopped the world from being destroyed at the end of the Cold War? What stopped it from turning hot? The answer: neither side was suicidal.
 
 [01:44:38] John Hogue:  
-Yeah, and it was not faith based. It was politically and economically based. There was a lot. It was you know the it wasn't like a religion. It didn't have a religious quality in it. It ended up being a showdown between ideologies and economies. But this is about God told me to do this. Just
+Yeah, and it was not faith based. It was politically and economically based. There was a lot. It was you know the it wasn't like a religion. It didn't have a religious quality in it. It ended up being a showdown between ideologies and economies. But this is about God told me to do this. Just like-
 
 [01:45:00] Art Bell:  
-Like communism tried to be a replacement for religion,
+Well, communism tried to be a replacement for religion,
 
 [01:45:03] John Hogue:  
 It did. But if it truly could have been, it'd still be there, flourishing. The you know, but then you have somebody who's the most powerful man in the world saying to Hafiz, reported in Israeli newspapers, talking to Mahmoud Abbas, who later became the president of the Palestinian Authority, basically saying God told me to strike Iran, and I struck it. Yeah, this is our president saying that God told him to do these things. God told him to strike Iraq. One wonders then. It beyond one's political persuasion, one has to wonder. And when you look at the dearth of information that shows a very comprehensive long-term preparation for a war, also with Iran, that obviously God's telling him to hit Iran too, as much as God's telling Ahmadinejad that the Twelfth Imam is coming, as God is telling the Prime Minister of Israel that the Emmanuel, the Messiah, is coming. And in these three messianic equations is this headlong disaster that hopefully, talking about this on an international show, starting a debate. I know a lot of people are listening that are involved in this process that are listening to this show tonight. Maybe something can be done to stop this. I am.
@@ -755,10 +755,10 @@ Yep. Witnesses there.
 I didn't hear that. When when did he? When was that said?
 
 [01:46:44] John Hogue:  
-He said that a month. It was the June, I believe, of nine of two thousand three. A month after mission accomplished, he went to Sharm el-Sheikh to try to sort out the roadmap to peace between Ariel Sharon and Mahmoud Abbas, who was the head of the Palestinian Authority. I think he was the prime minister then, and there was a. This is a resort in the Sinai coast and the Gulf of Aqaba, where they were trying to sort out their problems, and the story goes that Abbas had come to him saying that I was able to get the other factions to talk with Fatah, his group. That means Islamic Jihad and Hamas were open now to talking about uniting together to discuss peace. And the witnesses said that George Bush exploded, saying, "We don't want to talk to terrorists. You know, we're not going to talk to them." And Abbas, I
+He said that a month. It was the June, I believe, of nine of two thousand three. A month after mission accomplished, he went to Sharm el-Sheikh to try to sort out the roadmap to peace between Ariel Sharon and Mahmoud Abbas, who was the head of the Palestinian Authority. I think he was the prime minister then, and there was a. This is a resort in the Sinai coast and the Gulf of Aqaba, where they were trying to sort out their problems, and the story goes that Abbas had come to him saying that I was able to get the other factions to talk with Fatah, his group. That means Islamic Jihad and Hamas were open now to talking about uniting together to discuss peace. And the witnesses said that George Bush exploded, saying, "We don't want to talk to terrorists. You know, we're not going to talk to them." And Abbas-
 
 [01:47:50] Art Bell:  
-Can I can see him saying that.
+I, I can, I can see him saying that.
 
 [01:47:51] John Hogue:  
 Yeah, and Abbas, taken aback, recovered and said, "But these are our brothers. They are our people. We have to talk to them. We can't just cut them out of the negotiation, for better or worse. They're part of this problem and the solution."

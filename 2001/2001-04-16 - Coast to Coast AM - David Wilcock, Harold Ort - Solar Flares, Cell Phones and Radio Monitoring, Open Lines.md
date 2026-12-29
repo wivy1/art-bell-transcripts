@@ -1619,7 +1619,19 @@ And the FCC walks in, what do they usually do to Johnny? What is Johnny's fate?
 Johnny's fate at the moment is he can cease and desist at the moment and stop broadcasting. I don't think at the moment they're going to walk out with his equipment or you know like years ago with a CB radio crusher truck out in the middle of the street, which would have been neat, still would be neat in some cases. But you know he's going to get a verbal warning. It's like the cop pulling you over, typically, and then you might get depending on the seriousness and depending on your attitude, you know, cease and desist, and you will probably get a letter in the mail explaining your actions, like with the cop. You want to say, hey, I'm sorry, I'm on your road.
 
 [01:34:18] Art Bell:  
-Most of these Johnnies would say, "Hey, look, damn it, these are airwaves. These are my airwaves. They don't belong to the government. They don't belong to anybody else. These are my airwaves. If I want to transmit trash about Bill Clinton or George W., I'm going to do it."
+Most of these Johnnies would say,
+
+[01:34:20] Harold Ort:  
+Hey.
+
+[01:34:21] Art Bell:  
+"Look, damn it, these are airwaves."
+
+[01:34:23] Harold Ort:  
+This is my right.
+
+[01:34:23] Art Bell:  
+"These are free airwaves. They don't belong to the government. They don't belong to anybody else. These are my airwaves. If I want to transmit trash about Bill Clinton or George W., I'm going to do it."
 
 [01:34:33] Harold Ort:  
 And technically, you know, in the grand scheme of things, that sounds good. It sounds good, but boy, you know, it's like when the door shuts and it's dark. When the guy with the FCC with the badge comes by and says, "Hey, you've been busted," I would imagine the attitude would change. If it were me, I- my attitude would say, "Hey, what do you want me to do? You want my firstborn?" You know, because $10,000 or $30,000 is a lot of money to give up for. You know, I just- I've always said I don't want to be in jail with Willie.
@@ -1955,7 +1967,19 @@ Yeah, 88%.
 So is your magazine going to increasingly take that into account?
 
 [01:52:56] Harold Ort:  
-Yeah, we are every month. We are. Yeah, we're more of a computer-controlled- and again, trying to, and we're changing the cover too. You know, you change the package, not just for the sake of change, but for the sake of saying, "Hey, look, we've got a lot to offer," and for the 12-year-old and for the 90-year-old guy, you know, there's a lot to offer in this magazine and with this hobby. Whether it is the marriage of computers and radios, if you look at Joe Cooper's column in there, utility radio, we're talking about those oddball military frequencies, embassies, and aircraft, and all that sort of thing. Even embassies, yes. Yeah, yeah, good stuff. It gets a little bit highbrow, but you know, you interest the young fellow in there that's got the computer at the house. He wants to hear some interesting intrigue. You know, you can always sell spies and intrigue, and that's there. You marry the computer with the radio. How to track the frequencies? How to do it? If they're already into the keyboard, they're going to love radio. You know, this is just- we're using this as an extension of radio. You know, not a- not an enemy, if you will.
+Yeah, we are every month. We are. Yeah, we're more of a computer-controlled- and again, trying to, and we're changing the cover too. You know, you change the package, not just for the sake of change, but for the sake of saying, "Hey, look, we've got a lot to offer," and for the 12-year-old and for the 90-year-old guy, you know, there's a lot to offer in this magazine and with this hobby. Whether it is the marriage of computers and radios, if you look at Joe Cooper's column in there, utility radio, we're talking about those oddball military frequencies, embassies, and aircraft, and all that sort of thing.
+
+[01:53:31] Art Bell:  
+Even embassies.
+
+[01:53:31] Harold Ort:  
+Good stuff.
+
+[01:53:32] Art Bell:  
+Yes, indeed.
+
+[01:53:32] Harold Ort:  
+Yeah, yeah, good stuff. It gets a little bit highbrow, but you know, you interest the young fellow in there that's got the computer at the house. He wants to hear some interesting intrigue. You know, you can always sell spies and intrigue, and that's there. You marry the computer with the radio. How to track the frequencies? How to do it? If they're already into the keyboard, they're going to love radio. You know, this is just- we're using this as an extension of radio. You know, not a- not an enemy, if you will.
 
 [01:53:59] Art Bell:  
 Well, the spies are still using shortwave. I mean, you can go up and you can hear. I've heard these number-counting stations. It's cheap.
@@ -3797,7 +3821,13 @@ Because of yeah, and so.
 And they all said that maybe it was maybe photographed or something at Area 51.
 
 [03:23:51] Art Bell:  
-Yeah, I know that's near me, and you know what, where I live, it does look like the moon.
+Yeah, I know. That's near me.
+
+[03:23:53] Caller 20 (Brad):  
+But-
+
+[03:23:53] Art Bell:  
+And you know what? Where I live, it does look like the moon.
 
 [03:23:58] Caller 20 (Brad):  
 It does look like that moon.

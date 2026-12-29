@@ -125,7 +125,13 @@ Well, this doctor who helped you-how did? What was his advice to you?
 He said it could be done. It was going to take a lot of mental preparation, and we went through. We had codes that if I wouldn't react with a certain way at a certain time, he'd pull me out. He had to legally. We had a contract that if I was showing, you know, signs of physical or mental stress, right, then that was part of the deal. Get me out of there. I had code words every day that I had to repeat to him, and or they would pull me out.
 
 [00:12:36] Art Bell:  
-Nine days. All right. In nine days, what began to occur to
+Nine days. All right. In nine days, what-
+
+[00:12:40] Vincent Lords:  
+Right.
+
+[00:12:41] Art Bell:  
+What began to occur to you?
 
 [00:12:45] Vincent Lords:  
 Just a lot of it was what I would consider to be dreams. Since I knew I was going to be in a box for nine days, I realized physically, yes, I have to be in this box. Mentally, you know, I can go in my little special place or whatnot. However, that little special place sort of now seems like it might have been what some people call astral projections. I would actually see myself levitating out of this box and into the parking lot, and I just assumed it might have been a dream. However, when they pulled me out, it was exactly the same. I mean, the setup, the people, the press. It was totally unreal. It was like I had been out of the box for the nine days.
@@ -941,10 +947,16 @@ Within one hour, the shift will take anywhere from 45 minutes to an hour. The re
 Like where?
 
 [00:54:10] Mark Hazlewood:  
-Well. Well,
+Well, um-
 
-[00:54:11] Art Bell:  
-I mean, all right. Let's backtrack before we get to safe places. What specifically will happen? I've heard people talk about pole shifts and all the rest of it, but what do you actually believe occurs? What happens to the land masses and the oceans, and you know what's likely to occur?
+[00:54:12] Art Bell:  
+Well, I mean, all right. Let's backtrack before we get to
+
+[00:54:14] Mark Hazlewood:  
+Okay.
+
+[00:54:14] Art Bell:  
+safe places. What specifically will happen? I've heard people talk about pole shifts and all the rest of it, but what do you actually believe occurs? What happens to the land masses and the oceans, and you know what's likely to occur?
 
 [00:54:31] Mark Hazlewood:  
 Well, the worst part of the situation, the part of the whole scenario, besides the earthquakes, besides the winds, that's going to cause the greatest number to perish is the water. You know, when the Earth pauses and the shift happens, the water-maybe the plates will stop at a certain point and butt up against each other, and there will be mountain building and subduction. But the water will not stop. There's nothing stopping the water. The plates stop themselves hitting each other, but the water will come over the shorelines.
@@ -1190,13 +1202,13 @@ I know. I know. Believe me, I know.
 And a certain percentage of these people actually understand what the cause is. Most are simply given the visions, and they don't. The cause, the passage of Planet X, is not identified. But like I said, Gordon is certainly one of those that know that there's going to be a celestial body involved in these changes.
 
 [01:14:34] Art Bell:  
-And you're suggesting. I will say one thing about remote viewers. You brought that up. And again, this is going to underline probably for some people some of what you're saying. But remote viewers like Ed Dames have a certain barrier that, no matter what they do, they cannot see past something so big happens, something so profound occurs that they have no reference for what's on the other side of it. It is so big or catastrophic that it's just a barrier and they can't see past it. And one has to wonder if it's not exactly this they might be talking about. I would suggest that this is it.
+And you're suggesting. I will say one thing about remote viewers. You brought that up. And again, this is going to underline probably for some people some of what you're saying. But remote viewers like Ed Dames have a certain barrier that, no matter what they do, they cannot see past something so big happens, something so profound occurs that they have no reference for what's on the other side of it. It is so big or catastrophic that it's just a barrier and they can't see past it. And one has to wonder if it's not exactly this they might be talking about.
 
-[01:15:21] Mark Hazlewood:  
-I mean, I found the
+[01:15:19] Mark Hazlewood:  
+Well, I would suggest that this is it. I mean, I found the, like we said, the archaeological evidence of the ruins from past civilizations.
 
-[01:15:25] Art Bell:  
-Like we said the archaeological evidence of the ruins from past civilizations. Stay good and close to the phone for me. You yes well that's obvious. I mean now we know that is true that they have come and gone before, and roughly mathematically about when you're suggesting this thing is going to happen. How sure of this on a scale of one to ten? How sure are you that this information is legit and accurate, time wise, and in every other way?
+[01:15:30] Art Bell:  
+Stay good and close to the phone for me. You yes well that's obvious. I mean now we know that is true that they have come and gone before, and roughly mathematically about when you're suggesting this thing is going to happen. How sure of this on a scale of one to ten? How sure are you that this information is legit and accurate, time wise, and in every other way?
 
 [01:15:59] Mark Hazlewood:  
 I would have never written this book if I didn't know for sure. Okay, but that knowing is my knowing, and each person has to find their own individual knowing. The reason I wrote this book is because after poring through shelves of books with scant information about this Planet X and thousands of pages of websites that talk about Planet X, I suddenly developed the clarity of the simplicity of what is about to happen, and I thought to myself, no one out there yet, as far as I can see, has presented this in such a way, so where someone with no knowledge can look at all the angles of this very, very quickly.

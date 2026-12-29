@@ -176,7 +176,7 @@ He closed off by saying that this was an independent commission. Certainly, it w
 Sir, Sir, hello? Hello? Pause. Take a breath. My guest last night hardly even referred to that report. He referred to the article in Popular Mechanics. That's why he was here, and that's what he was discussing for 3 hours.
 
 [00:17:22] Caller 5:  
-Well, he really did. He made a lot of political comments about the motivations, the psychology of those supposedly hating.
+Well, he really did. He made a lot of political comments about the motivations, the psychology of those supposedly hating Bush-
 
 [00:17:28] Art Bell:  
 He did say- Oh yeah, he did say that he thought it was politically motivated, and I think it is too.

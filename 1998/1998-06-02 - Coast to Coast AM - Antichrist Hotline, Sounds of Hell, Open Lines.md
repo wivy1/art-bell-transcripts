@@ -3943,7 +3943,7 @@ From coming to power?
 Yes. And Ken Starr is-his name gives it away. He's trying to prevent this person with all his might. And
 
 [02:35:08] Art Bell:  
-you're talking about Bill Clinton?
+Are you talking about Bill Clinton?
 
 [02:35:10] Caller 41:  
 No.

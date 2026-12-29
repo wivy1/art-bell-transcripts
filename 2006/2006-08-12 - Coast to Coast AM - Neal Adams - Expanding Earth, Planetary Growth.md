@@ -640,10 +640,40 @@ Why wouldn't you think that I would ask that question? I can't tell you what the
 Well, yeah, but I'm talking about satellites.
 
 [01:24:12] Neal Adams:  
-And I agree with you. Then they, then we have satellites who should measure these things. But you know, you can measure the top of a mountain wave or a rock that sits on top of something and get a measurement that's off. You also have the weight of the Earth. They're supposedly measuring the weight of the Earth, and they should be able to tell from that. There's three different methods of doing this. I haven't found a clear method that tells me exactly what it is. Now, Samuel Warren Carey, who is a scientist, I'm remember, I'm not a scientist. It's not like somebody's going to open my - their books to me immediately any day and say, "Sure, Mr. Adams, Mr. Comic Book Cartoonist, I'm going to show you everything that we have here." I have asked. Samuel Warren Carey did, and when he investigated he found a discrepancy in that there was a growth of about six and a half to eight inches per year. Now, this is a book that's I don't know about 25 years old and it was just at the beginning of this process. Now I'm paying somebody to do the same process. What seems to be the case is not the case. For example, I ran into one story with one group that essentially said that they ran into a discrepancy and they adjusted for the discrepancy. Kind of go, "What? You adjusted? You mean -"
+And I agree with you. Then they, then we have satellites who should measure these things. But you know, you can measure the top of a mountain wave or a rock that sits on top of something and get a measurement that's off. You also have the weight of the Earth. They're supposedly measuring the weight of the Earth, and they should be able to tell from that. There's three different methods of doing this. I haven't found a clear method that tells me exactly what it is. Now, Samuel Warren Carey, who is a scientist, I'm remember, I'm not a scientist. It's not like somebody's going to open my - their books to me immediately any day and say, "Sure, Mr. Adams, Mr. Comic Book Cartoonist, I'm going to show you everything that we have here." I have asked. Samuel Warren Carey did, and when he investigated he found a discrepancy in that there was a growth of about six and a half to eight inches per year. Now, this is a book that's I don't know about 25 years old and it was just at the beginning of this process. Now I'm paying somebody to do the same process. What seems to be the case is not the case. For example, I ran into one story with one group that essentially said that they ran into a discrepancy and they adjusted for the discrepancy.
+
+[01:25:26] Art Bell:  
+Okay.
+
+[01:25:26] Neal Adams:  
+Kind of go, "What? You adjusted? You mean every year for apparently -"
 
 [01:25:29] Art Bell:  
-Well, you know, satellites are relatively new, Neal. They're relatively new, so they might do something like that. I could buy that, but I can understand. All right, theoretically.
+Well, you know, satellites are relatively new,
+
+[01:25:32] Neal Adams:  
+Yeah.
+
+[01:25:32] Art Bell:  
+Neal. They're relatively new,
+
+[01:25:34] Neal Adams:  
+Right, exactly.
+
+[01:25:34] Art Bell:  
+so they might do something like that.
+
+[01:25:35] Neal Adams:  
+Exactly.
+
+[01:25:35] Art Bell:  
+I could buy that, but -
+
+[01:25:36] Neal Adams:  
+And I can understand that.
+
+[01:25:36] Art Bell:  
+All right, theoretically.
 
 [01:25:37] Neal Adams:  
 Theoretically, you find something wrong. Theoretically, you know, you're going to adjust it. You're not going to do it. Theoretically, though, you have no plan. It's just, you know, we're going to adjust it. We're going to adjust it. Turns out -
@@ -1067,10 +1097,28 @@ Okay. And now, but now, do you see any correlation or any that would relate to t
 You know, you don't have to go very far to convince me on this one. I am not -
 
 [02:16:43] Art Bell:  
-And it would also account for the people who believe that oil is continuous - the process of creation. Oil is a continuous process.
+And it would also account for the people who believe that oil is contin-
+
+[02:16:48] Neal Adams:  
+Yeah.
+
+[02:16:48] Art Bell:  
+The process of
+
+[02:16:49] Neal Adams:  
+That's what he's talking about, yeah.
+
+[02:16:49] Art Bell:  
+creation of oil is a continuous process.
+
+[02:16:51] Neal Adams:  
+Yeah.
+
+[02:16:51] Art Bell:  
+Yes, of course.
 
 [02:16:52] Neal Adams:  
-Yes, of course. I think that I would, in all honesty, what I do generally is I give things percentages. I would have to give that theory at least a 50% chance of being true, and that to me is a very big deal. And I think that it ought to be investigated from that point of view. I think right before we switch to hydrogen energy, we ought to come to a conclusion and then stop digging oil up out of the ground.
+I think that I would, in all honesty, what I do generally is I give things percentages. I would have to give that theory at least a 50% chance of being true, and that to me is a very big deal. And I think that it ought to be investigated from that point of view. I think right before we switch to hydrogen energy, we ought to come to a conclusion and then stop digging oil up out of the ground.
 
 [02:17:17] Art Bell:  
 Well, even if it's true, that doesn't mean that it's being created at a rate that will sustain us in any way. No matter how you want to talk about it.

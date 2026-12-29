@@ -642,7 +642,7 @@ No, huh? You don't recommend the use of Ouija boards and that sort of thing, rig
 No, I don't. I believe that those are different entities.
 
 [01:03:06] Art Bell:  
-Different entities. But a Ouija board is nothing more than a, you know, it's just cardboard.
+Different entities. But a Ouija board is nothing more than a, you know, it's just a cardboard board, and -
 
 [01:03:12] Barbara McBeath:  
 You're inviting something in.

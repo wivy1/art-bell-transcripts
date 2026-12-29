@@ -605,10 +605,16 @@ Sure.
 And you know, one of the previous callers said something about, well, you know, what I find interesting is when you ask some of these callers, "Well, what would you do?" You kind of get this deadly silence.
 
 [00:31:05] Art Bell:  
-Yeah.
+Yeah. Yeah.
 
 [00:31:06] Caller 5 (Dan):  
-It's like, well, let's see, let's lay low for a while. Well, I think we've been laying low for far too long. And
+It's like, well, let's see, let's lay low for a while. Well, I think we've been laying-
+
+[00:31:11] Art Bell:  
+Yeah, that's-
+
+[00:31:11] Caller 5 (Dan):  
+We've been laying low for far too long. And
 
 [00:31:14] Art Bell:  
 Yeah, if you want to know the truth, I'm still afraid we might lay low or that we might do not do what we ought to do. Now it looks like, and certainly all the talk from the president has been wonderful, and it looks like we're going to do it. But I, you know, I'm hoping we don't back away.
@@ -1842,7 +1848,13 @@ Well, here we are again. A long night of weirdness.
 Yes.
 
 [01:21:18] Caller 16 (Bill):  
-After listening to callers, the oh, this is Bill in Palm Desert, yes, California,
+After listening to callers, the oh, this is Bill in Palm Desert,
+
+[01:21:21] Art Bell:  
+Yes, Bill.
+
+[01:21:22] Caller 16 (Bill):  
+California.
 
 [01:21:22] Art Bell:  
 Yes, Bill. Right.
@@ -3191,7 +3203,37 @@ Well, you know that's not going to happen.
 Well, I know, but I mean, just this is just absolutely obnoxious. What do you what's going to happen next?
 
 [02:15:19] Art Bell:  
-I couldn't agree more. I listen, I've got to run. We're at the bottom of the. Have a good night. Yeah, you too. Thank you. All right, everybody, let's rock. West of the Rockies, you are on the air. Good morning.
+I couldn't agree more.
+
+[02:15:20] Caller 26 (Brad):  
+Where's it gonna go from here?
+
+[02:15:21] Art Bell:  
+Listen, I've got to run.
+
+[02:15:22] Caller 26 (Brad):  
+Cool.
+
+[02:15:22] Art Bell:  
+We're at the bottom of the hour.
+
+[02:15:23] Caller 26 (Brad):  
+Yeah, have a good night.
+
+[02:15:24] Art Bell:  
+Yeah, you too.
+
+[02:15:24] Caller 26 (Brad):  
+Thanks.
+
+[02:15:24] Art Bell:  
+Thank you.
+
+[02:15:25] Caller 26 (Brad):  
+Bye.
+
+[02:16:09] Art Bell:  
+All right, everybody, let's rock. West of the Rockies, you are on the air. Good morning.
 
 [02:16:14] Caller 27:  
 Good morning. How are you doing, Art?

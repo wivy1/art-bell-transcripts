@@ -1895,10 +1895,10 @@ All right, Professor Kaku. As always, it's been a totally fascinating night, and
 Well, my pleasure.
 
 [02:46:17] Art Bell:  
-Good night, sir. Okay.
+Good night, sir.
 
 [02:46:18] Michio Kaku:  
-Good night.
+Okay. Good night.
 
 [02:46:22] Art Bell:  
 It really always is a pleasure to speak with one of the greatest minds that we can bring to you, and that's Dr. Michio Kaku. Tomorrow night, Dr. Evelyn Paglini, who's a real witch, will be here. She's going to be talking about something I've been dying to talk about for a very long time, and that's mirror magic. From the high desert, I'm Art Bell. Good night.

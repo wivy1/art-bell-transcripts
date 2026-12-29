@@ -1951,19 +1951,16 @@ Well, that's what happens to most people, and then they start after they've had 
 Yes, vividly. I understand that.
 
 [01:44:13] Beverly Jaegers:  
-Yes, it's what we're. well, I didn't exactly mean you. I was hoping she was still there. But when you open yourself to just any old thing that wants to come through, then you're going to be a
+Yes, it's what we're. well, I didn't exactly mean you. I was hoping she was still there. But when you open yourself to just any old thing that wants to come through, then you're going to be a victim.
 
 [01:44:28] Art Bell:  
-Victim. Yeah, victim tattooed right across your forehead. First time calling a line. You're on the air with Beverly Jaegers. Hi.
-
-[01:44:34] Beverly Jaegers:  
-Hi.
+Yeah, victim tattooed right across your forehead. First-time caller line. You're on the air with Beverly Jaegers. Hi.
 
 [01:44:34] Caller 5:  
-Yeah, I have a couple questions to ask you.
+Hi. Yeah, I have a couple questions to ask you.
 
-[01:44:36] Beverly Jaegers:  
-Sure. Where are you?
+[01:44:36] Art Bell:  
+Sure. Where are you, hon?
 
 [01:44:37] Caller 5:  
 I'm in Washington State.

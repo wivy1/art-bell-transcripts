@@ -116,10 +116,10 @@ So we're talking just about a year and a half ago, coming up on almost two years
 I mean, that by itself should have been a world-class headline story: 40 million fish dying in the estuaries there in North Carolina. North Carolinians, prepare yourself. What you're going to hear is going to scare the hell out of you, but why wasn't that major world class news in '95?
 
 [00:12:49] Rodney Barker:  
-Well, actually, I did. I mean, CNN covered it. A lot of the national media covered it. It was fragmentary, and I mean, North Carolina understandably did not did not want to have a lot of publicity out on it. But it was reported. There have been fish kills in our coastal waters for quite some time, but certainly nothing like this before. What
+Well, actually, I did. I mean, CNN covered it. A lot of the national media covered it. It was fragmentary, and I mean, North Carolina understandably did not did not want to have a lot of publicity out on it. But it was reported. There have been fish kills in our coastal waters for quite some time, but certainly nothing like this before.
 
-[00:13:11] Art Bell:  
-Was killing them?
+[00:13:10] Art Bell:  
+What was killing them?
 
 [00:13:12] Rodney Barker:  
 Well, that was what I didn't know until I went over to a meeting instead of going fishing, and it was a meeting of state officials, and there were angry fishermen and crabbers, and there were some scientists there, and that's where I first learned about what has been called the cell from hell.
@@ -149,10 +149,16 @@ May I ask this? Do you have microscopic photographs of this thing?
 Yeah, there are pictures in the book. Not not a lot of pictures, but there's a picture of the organism, not only as it's seen enlarged, but also as we'll get to, I'm sure, a little later, feeding on human blood.
 
 [00:15:35] Art Bell:  
-Feeding on human blood. All right, Rodney. So everybody knows your work is not fiction, and everything you're telling us is dead true fact, and actually, you wrote about the botanist, I guess, who discovered all this. Is that correct? I
+Feeding on human blood. All right, Rodney. So everybody knows your work is not fiction, and everything you're telling us is dead true fact, and actually, you wrote about the botanist, I guess,
+
+[00:15:50] Rodney Barker:  
+Yeah.
+
+[00:15:51] Art Bell:  
+who discovered all this. Is that correct?
 
 [00:15:52] Rodney Barker:  
-Certainly do. It's mainly her, told through her eyes. It's her story and her discovery, and it's been confirmed in prestigious scientific journals around the world.
+I certainly do. It's mainly her, told through her eyes. It's her story and her discovery, and it's been confirmed in prestigious scientific journals around the world.
 
 [00:16:01] Art Bell:  
 All right, stay right where you are, Rodney, and we'll be back to you. Rodney Barker and the Waters Turned Blood is my guest. Stand by, North Carolina.
@@ -164,10 +170,10 @@ This is the CBC Radio Network.
 Now back to Los Angeles, and Rodney Barker. Rodney, all right. You said something just prior to the break about human blood. What? What does this new horrible little thing killing fish have to do with human blood?
 
 [00:16:47] Rodney Barker:  
-Well, what happened, Art? Is it the way this whole story evolved? Is it in North Carolina there were there was a mysterious mortality in the veterinary school with the fish pathologists, and something was killing the fish that they didn't know what, couldn't explain it, and the scientist there who was working with it finally gave up, and he turned for help to a female aquatic botanist named Dr. Joanne Burkholder, and this woman over the next couple of years identified what the killer was. Where
+Well, what happened, Art? Is it the way this whole story evolved? Is it in North Carolina there were there was a mysterious mortality in the veterinary school with the fish pathologists, and something was killing the fish that they didn't know what, couldn't explain it, and the scientist there who was working with it finally gave up, and he turned for help to a female aquatic botanist named Dr. Joanne Burkholder, and this woman over the next couple of years identified what the killer was.
 
-[00:17:23] Art Bell:  
-Was she? Was she at a university?
+[00:17:22] Art Bell:  
+Where was she? Was she at a university or a-
 
 [00:17:24] Rodney Barker:  
 Yeah, North Carolina State University.
@@ -857,10 +863,10 @@ Well, it's been like his book when it came out. There's been a two-minute snitch
 All right, sir, I appreciate the call.
 
 [01:12:09] Rodney Barker:  
-Yeah, I was in Charlotte the beginning of last week, and in Charlotte is more inland; it's not on the coast. And he's right in terms of the regional coverage. I did a couple of TV spots and a couple of radio shows there. I mean, I don't know what it takes to sort of blanket the media. I've done a number of national shows. I was on Dateline two weeks ago, as well as Good Morning America and CNN, and there is the New York Times. And I know in Raleigh this has been a big story. And all
+Yeah, I was in Charlotte the beginning of last week, and in Charlotte is more inland; it's not on the coast. And he's right in terms of the regional coverage. I did a couple of TV spots and a couple of radio shows there. I mean, I don't know what it takes to sort of blanket the media. I've done a number of national shows. I was on Dateline two weeks ago, as well as Good Morning America and CNN, and there is the New York Times. And I know in Raleigh this has been a big story. And-
 
 [01:12:38] Art Bell:  
-Right, if I play the bureaucrat who thinks Rodney Barker is full of it and that this is just some sort of overblown non-story that Rodney Barker is blowing up to sell books. How do you answer it?
+All right, if I play the bureaucrat who thinks Rodney Barker is full of it and that this is just some sort of overblown non-story that Rodney Barker is blowing up to sell books. How do you answer it?
 
 [01:12:54] Rodney Barker:  
 Well, I mean, I say go to the newspapers, go to the down on the coast, talk to the doctors who are seeing the patients, take a trip down through all those coastal towns and cities that I do, see how seriously they take it. Talk to the people who've been given money to do research, see how seriously they take it. The only people who are going to be talking like that are going to be the bureaucrats who I challenge and reveal and expose in the book. And for the most part, I am getting endorsement from both the scientific circles, from the medical circles, and certainly from the population.

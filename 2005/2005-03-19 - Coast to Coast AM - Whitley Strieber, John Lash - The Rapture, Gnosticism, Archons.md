@@ -1009,7 +1009,13 @@ Yes.
 You know, and there's a lot of raw materials out there. They're not the kind of raw materials that we can live on, but there's a lot of inorganic materials out there, and the Archons are described as kind of engineers and technicians who live in the solar system and kind of sustain it. They kind of live in the structure that they maintain, and so they do have that engineering possibility. But that's not the real threat. Gnostics were concerned about warning us about the way that they intrude upon our minds, into our mental software into the syntax of our language and our belief systems, and they go into that in great detail.
 
 [01:39:53] Art Bell:  
-Okay, so the hardware was there, but it was no big deal. They were much more concerned with the intrusion into the mind, or I guess again, if you're looking at their motives, we started talking about motives. That's right. Yeah. And their interest in our mind would perhaps explain what they seem to do. This jealousy, is it - is that the right word?
+Okay, so the hardware was there, but it was no big deal. They were much more concerned with the intrusion into the mind, or I guess again, if you're looking at their motives, we started talking about motives.
+
+[01:40:09] John Lash:  
+That's right, yes.
+
+[01:40:10] Art Bell:  
+And their interest in our mind would perhaps explain what they seem to do. This jealousy, is it - is that the right word?
 
 [01:40:22] John Lash:  
 Envy is the word.

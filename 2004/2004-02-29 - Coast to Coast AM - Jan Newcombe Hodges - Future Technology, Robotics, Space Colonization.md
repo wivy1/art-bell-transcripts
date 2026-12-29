@@ -2008,7 +2008,7 @@ Yeah, it's a sequence of frequencies that activate an output of a number.
 Yeah, yeah. I think I've got it. And I, you know, how many? Hey, Jan, how many people like you out across the country do you suppose there are working in small labs on the kinds of things that you're working on? How common or uncommon are you?
 
 [01:54:01] Jan Newcombe Hodges:  
-I'm pretty uncommon.
+I'm pretty uncommon, Art.
 
 [01:54:02] Art Bell:  
 Pretty uncommon.
@@ -2385,8 +2385,8 @@ Well, you know the checkers are really going to hate you.
 [02:08:18] Jan Newcombe Hodges:  
 I know, but the robotics industry when that came in, I had a lot of people in the factories hate me too. Until they found out that
 
-[02:08:28] Art Bell:  
-Yes,
+[02:08:27] Art Bell:  
+I'll bet. Yes.
 
 [02:08:28] Jan Newcombe Hodges:  
 Until I set up curriculums where they could come and be retrained, and because they knew the job the robot was essentially replacing, they now knew how to program it for that particular job. The robot ran 24 hours a day, so they could run as many shifts as they want. All of a sudden, they got pay raises.

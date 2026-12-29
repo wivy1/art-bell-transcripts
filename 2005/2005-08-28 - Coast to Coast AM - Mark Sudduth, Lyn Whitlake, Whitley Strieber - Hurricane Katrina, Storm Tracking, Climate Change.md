@@ -238,8 +238,14 @@ So, the first machine that you tried to deploy went belly up. It's not transmit.
 [00:18:48] Mark Sudduth:  
 Yes. Yes.
 
-[00:18:48] Art Bell:  
-And the whole idea of these is to be sort of like robots, have eyes, and to transmit live to the internet. Correct.
+[00:18:49] Art Bell:  
+And the whole
+
+[00:18:49] Mark Sudduth:  
+It is-
+
+[00:18:49] Art Bell:  
+idea of these is to be sort of like robots, have eyes, and to transmit live to the internet. Correct.
 
 [00:18:54] Mark Sudduth:  
 Right. It's alive and kicking, but something happened and it's not transmitting to the internet. We have two more opportunities. We're getting ready to set up in just a little bit.
@@ -1334,7 +1340,13 @@ Isn't that odd? Actually, isn't it more normal for a hurricane as it begins to a
 Well, it's really variable. It depends on how it's coming ashore, as to whether or not it's going to exactly what's going to happen. They will stop sometimes and churn for a while as they make landfall, because the friction of the land surface is greater than the friction of the water against the air, the moving air, and it does tend to slow it down. And but then what will happen is that the hurricane will literally kind of roll up the front of a high pressure system, and they can get to going pretty fast when they do that, even over land.
 
 [01:58:48] Art Bell:  
-Yes. Well, I've heard that there's effectively absolutely nothing affecting this hurricane. In other words, in terms of systems or winds that would push it or direct it in any way, it's virtually with nothing.
+Yes. Well, I've heard that there's effectively absolutely nothing affecting this hurricane. In other words, in terms of systems or winds that would push it or
+
+[01:59:01] Whitley Strieber:  
+No.
+
+[01:59:01] Art Bell:  
+direct it in any way, it's virtually with nothing.
 
 [01:59:04] Whitley Strieber:  
 No, there's a high, but it's pretty stable. It's not moving over the central United States and over across North Texas-it's that is not moving.

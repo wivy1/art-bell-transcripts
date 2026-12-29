@@ -239,7 +239,19 @@ Hey, Doctor, do me a favor and back away from the phone just a little bit. Your 
 Okay.
 
 [00:23:44] Art Bell:  
-There you go. Oh, that's much better. Okay. Okay. So you looked at the RNA.
+Yeah, there you go.
+
+[00:23:44] Roger Leir:  
+Better?
+
+[00:23:45] Art Bell:  
+Oh, that's much better. Yeah.
+
+[00:23:46] Roger Leir:  
+Okay.
+
+[00:23:46] Art Bell:  
+Yeah, okay. So you looked at the RNA.
 
 [00:23:49] Roger Leir:  
 We're looking at the RNA, and suddenly we get a match in the GenBank, a database match.
@@ -2117,7 +2129,13 @@ That's true.
 I get a lot of faxes, particularly after we do a show, of very dedicated, serious, honest folks trying to convert me.
 
 [01:56:29] Art Bell:  
-Well, of course. Okay. Why do you two think the Brookings Institution concluded that it would be basically a social disaster if ET, if contact was made, if it was imminent, if it was here?
+Well, of course.
+
+[01:56:30] Richard C. Hoagland:  
+Okay.
+
+[01:56:30] Art Bell:  
+Why do you two think the Brookings Institution concluded that it would be basically a social disaster if ET, if contact was made, if it was imminent, if it was here?
 
 [01:56:42] Michael Heiser:  
 It was 40 years ago.

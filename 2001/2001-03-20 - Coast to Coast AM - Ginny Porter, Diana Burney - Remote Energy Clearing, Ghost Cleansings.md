@@ -248,7 +248,13 @@ Yeah, I know. I know.
 Uh huh. But then the radio would be going off.
 
 [00:24:28] Caller 4:  
-Oh. Oh. It is you. Okay. I'm calling from Florida, and I agree with you totally about the power situation, and it really angers me. You know, we live out in the country, and we have about 5 acres, and right before Y2K. I called a solar company. Good for you. And had yeah, but unfortunately, to do my house would have cost me about $30,000.
+Oh. Oh. It is you. Okay. I'm calling from Florida, and I agree with you totally about the power situation, and it really angers me. You know, we live out in the country, and we have about 5 acres, and right before Y2K. I called a solar company.
+
+[00:24:49] Art Bell:  
+Good for you.
+
+[00:24:49] Caller 4:  
+And had- yeah, but unfortunately, to do my house would have cost me about $30,000.
 
 [00:24:56] Art Bell:  
 Yep.
@@ -692,7 +698,19 @@ Yeah, I know, but you know, none of that. Whatever it is, we can argue that unti
 Just a point is, if the state of California decides to seize back the power companies here that are transferring power to other states, it's all on you, people.
 
 [00:39:41] Art Bell:  
-Well, that may be, but you're still- you're missing my point. I mean, you are so what? Well, we are everybody. If everybody begins to put a little bit of alternative power onto the grid,
+Well, that may be, but you're still- you're missing my point. I mean, you are- so what?
+
+[00:39:47] Caller 11:  
+Well, we already provide-
+
+[00:39:47] Art Bell:  
+If everybody- if everybody begins to put a little bit of-
+
+[00:39:50] Caller 11:  
+We do that.
+
+[00:39:50] Art Bell:  
+alternative power onto the grid,
 
 [00:39:52] Caller 11:  
 We are doing that. Anyone in the state of California who does any type of solar, any type of their own generating through natural gas, et cetera, et cetera, the state is already covering costs for 50% of that conversion.
@@ -2078,7 +2096,13 @@ That a home that may be 25 years old may have had several families living in it 
 Enough to kill two cats, probably.
 
 [01:55:54] Ginny Porter:  
-Yeah. Well, unfortunately, that's no laughing matter, actually. Yeah. But anyway, the other thing we find is we, in addition to divorce energy, we find hatred, we find rage, we find terror, we find a multitude of energies, but some emotions. But some of these are very, very, very serious. Then I would, and I feel like this is the way I feel. I would honestly like to see for any rental house or any house that's sold that it would be cleared because I feel like at least clear the boards so that the next person coming in would be able to move in without having the energies, the resident energies from whoever has lived in it since the time it was constructed. And the other thing that's really interesting to me is occasionally, especially in the south, we find battleground energies on certain locations, and these are some of the most intense energies that you can imagine because you think about it: if people were out there killing each other with all the emotion and anger and all that they have and putting every single bit of themselves into it.
+Yeah. Well, unfortunately, that's no laughing matter, actually.
+
+[01:55:58] Art Bell:  
+Yeah.
+
+[01:55:58] Ginny Porter:  
+But anyway, the other thing we find is we, in addition to divorce energy, we find hatred, we find rage, we find terror, we find a multitude of energies, but some emotions. But some of these are very, very, very serious. Then I would, and I feel like this is the way I feel. I would honestly like to see for any rental house or any house that's sold that it would be cleared because I feel like at least clear the boards so that the next person coming in would be able to move in without having the energies, the resident energies from whoever has lived in it since the time it was constructed. And the other thing that's really interesting to me is occasionally, especially in the south, we find battleground energies on certain locations, and these are some of the most intense energies that you can imagine because you think about it: if people were out there killing each other with all the emotion and anger and all that they have and putting every single bit of themselves into it.
 
 [01:57:06] Art Bell:  
 Sure.
@@ -2687,7 +2711,13 @@ Hello, Art. This is Larry in Seattle.
 Yes, Larry.
 
 [02:23:20] Caller 17 (Larry):  
-Hey, I just attended a seminar with Doctor Scott Pearl. Eric Scott Pearl. Yes. He was on your radio show here several months ago.
+Hey, I just attended a seminar with Doctor Scott Pearl. Eric Scott Pearl.
+
+[02:23:25] Art Bell:  
+Yes.
+
+[02:23:26] Caller 17 (Larry):  
+He was on your radio show here several months ago.
 
 [02:23:28] Art Bell:  
 Yes, he was.
