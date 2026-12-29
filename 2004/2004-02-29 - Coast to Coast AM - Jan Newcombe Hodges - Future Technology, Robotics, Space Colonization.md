@@ -453,10 +453,10 @@ Trinity.
 Yes.
 
 [00:37:15] Art Bell:  
-Get into that phone and yell at us.
+Get into that phone and yell at us. Really.
 
-[00:37:17] Caller 11 (Trinity):  
-Really? Well, what? What? I heard that you're you have some gray areas that you're not sure about. Is there some areas or questions that you've heard that I can help respond to?
+[00:37:18] Caller 11 (Trinity):  
+Well, what? What? I heard that you're - you have some gray areas that you're, that you're not sure about. Is there some areas or questions that you've heard that I can help respond to?
 
 [00:37:31] Art Bell:  
 I don't feel any gray areas. There are gray areas for a lot of people in this.
@@ -1071,7 +1071,7 @@ I work closely with a lot of agencies.
 [01:03:30] Art Bell:  
 Oh, you do.
 
-[01:03:35] Jan Newcombe Hodges:  
+[01:03:31] Jan Newcombe Hodges:  
 Yes.
 
 [01:03:35] Art Bell:  
@@ -1698,7 +1698,13 @@ Okay. Having said all that, time travel. What do you mean time travel? Do you me
 No.
 
 [01:32:16] Art Bell:  
-No. You mean information from information? Information from the past or the future?
+No. You mean information from the -
+
+[01:32:17] Jan Newcombe Hodges:  
+Information.
+
+[01:32:18] Art Bell:  
+Information from the past or the future?
 
 [01:32:22] Jan Newcombe Hodges:  
 I believe you can transmit it both ways.
@@ -2377,7 +2383,13 @@ Oh, you're mid-50s?
 Yeah.
 
 [02:05:53] Art Bell:  
-Uh-huh. Well, you know what happened to Tesla, right?
+Uh-huh.
+
+[02:05:53] Jan Newcombe Hodges:  
+Yeah.
+
+[02:05:53] Art Bell:  
+Well, you know what happened to Tesla, right? When -
 
 [02:05:55] Jan Newcombe Hodges:  
 Oh, yes.
@@ -2461,7 +2473,13 @@ You probably don't get a lot of invitations to speak in front of unions and thin
 I have an invitation. I have to speak in Chicago, a medical association thing in August. That's the type of people I speak with.
 
 [02:09:01] Art Bell:  
-Uh huh. Yeah, I wouldn't think the unions probably would want to hear from you. Inventing things that really would take away jobs and that sort of thing. No more checkers. The job would just disappear. The shopping cart would do it all, record everything, take care of inventory, and probably ask you to jump in and take you out to the car or something. From the high desert, in the middle of the night. I'm Art Bell, and this is Coast to Coast AM.
+Uh huh. Yeah, I wouldn't think the unions probably would want to hear from you.
+
+[02:09:05] Jan Newcombe Hodges:  
+Yeah.
+
+[02:09:05] Art Bell:  
+Inventing things that really would, would take away jobs and that sort of thing. No more checkers. The job would just disappear. The shopping cart would do it all, record everything, take care of inventory, and probably ask you to jump in and take you out to the car or something. From the high desert, in the middle of the night. I'm Art Bell, and this is Coast to Coast AM.
 
 [02:09:32] Ross Mitchell (recording):  
 Find out more about tonight's guest. Log on to `coasttocoastam.com`.

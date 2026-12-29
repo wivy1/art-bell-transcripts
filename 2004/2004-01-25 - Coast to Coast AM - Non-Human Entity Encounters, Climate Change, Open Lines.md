@@ -49,7 +49,13 @@ Quite well, thank you.
 Great. First, your topic. I think what I feel the last couple of years, Art, is that the summers have gotten a lot hotter. The sun seems it seems to be hotter, and I do agree with what you're saying. I think something rash is going to happen. I feel.
 
 [00:25:53] Art Bell:  
-I can feel it coming. Yeah. I know it's coming. I just, I, all of me feels it. It's just one of those knowing things, which I wouldn't expect to mean much to you, but.
+I can feel it coming.
+
+[00:25:54] Caller 1 (Paul):  
+Yeah.
+
+[00:25:55] Art Bell:  
+I know it's coming. I just, I, all of me feels it. It's just one of those knowing things, which I wouldn't expect to mean much to you, but.
 
 [00:26:03] Caller 1 (Paul):  
 Oh, I absolutely agree with you, and I feel you know it's going to cause chaos. Where the world may go into war. I feel people are going to have to move underground, and I feel we're going to have to make artificial growing environments.
@@ -1628,7 +1634,13 @@ Wow.
 The beaches were packed.
 
 [01:38:05] Art Bell:  
-That's a very interesting report. Yeah. You know that's not the only report like this. In fact, there was a report about a similar area, I believe, off the coast of North Carolina, and yet another story off the coast of Florida somewhere, of all of a sudden these shockingly cold. And I really mean you're right when you say it. Yes, rightly. Shocked. Ice, ice cold water where there should have been entirely tolerable water to swim in, and I'm talking about ice cold, really freaky stories. So you actually experienced it?
+That's a very interesting report.
+
+[01:38:07] Caller 21 (Morris):  
+Yeah.
+
+[01:38:07] Art Bell:  
+You know, you know that's not the only report like this. In fact, there was a report about a similar area, I believe, off the coast of North Carolina, and yet another story off the coast of Florida somewhere, of all of a sudden these shockingly cold. And I really mean you're right when you say it. Yes, rightly. Shocked. Ice, ice cold water where there should have been entirely tolerable water to swim in, and I'm talking about ice cold, really freaky stories. So you actually experienced it?
 
 [01:38:37] Caller 21 (Morris):  
 Oh yes, I did. And I live more inland mountain area. We've had 41 inches of snow in one storm, and we had 40 degree below zero, and one evening, all our pipes froze.
@@ -2375,7 +2387,13 @@ Restaurants would change. The entire restaurant experience would change.
 We'd all live longer, and we'd overpopulate even more.
 
 [02:08:21] Art Bell:  
-We'd do nothing but sit around, eat lima beans and peas, and scowl at each other. Yeah. All right. Well, look, I got to go. We're at the top of the hour.
+We'd do nothing but sit around, eat lima beans and peas, and scowl at each other.
+
+[02:08:26] Caller 28 (Sheila):  
+Yeah.
+
+[02:08:27] Art Bell:  
+All right. Well, look, I got to go. We're at the top of the hour.
 
 [02:08:29] Caller 28 (Sheila):  
 Thank you very much. You have a good morning.
@@ -2429,7 +2447,13 @@ Absolutely,
 And so it's happened over and over again.
 
 [02:13:55] Art Bell:  
-Over and over again. Now there's quite a bit of evidence if you read this article that it's happening now. Yeah. That we're about to go through the throw the switch phase and boom, it's going to change like that.
+Over and over again. Now there's quite a bit of evidence if you read this article that it's happening now.
+
+[02:14:01] Caller 29 (Doug):  
+Yeah.
+
+[02:14:02] Art Bell:  
+That we're about to go through the throw the switch phase and boom, it's going to change like that.
 
 [02:14:07] Caller 29 (Doug):  
 And that throwing of the switch phase reminded me of a study of rocks, magnetic, during the last, I guess-
@@ -2771,7 +2795,13 @@ Tell your friend to call me.
 Okay.
 
 [02:29:50] Art Bell:  
-All right. Take care. Yeah. We'll have to ask him that question. All right. We're in open lines, and that's where we're going to remain. Anything you want to talk about is fair game. Although this article is worthy of some discussion, I'm Art Bell.
+All right.
+
+[02:29:51] Caller 36:  
+Bye.
+
+[02:29:51] Art Bell:  
+Take care. Yeah. We'll have to ask him that question. All right. We're in open lines, and that's where we're going to remain. Anything you want to talk about is fair game. Although this article is worthy of some discussion, I'm Art Bell.
 
 [02:30:08] Ross Mitchell (recording):  
 Miss part of the show? Listen online with Streamlink. Log on to `coasttocoastam.com`.

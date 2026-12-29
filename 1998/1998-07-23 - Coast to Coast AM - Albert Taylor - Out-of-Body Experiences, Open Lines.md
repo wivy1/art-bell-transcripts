@@ -767,7 +767,7 @@ Yeah, it's kind of like you know, Batman: The Ride out here. You stand in line f
 Now, are most out-of-body experiences fast?
 
 [00:54:48] Albert Taylor:  
-No, no, they vary. It all depends on the individual. I've been out for three hours at one time, and so it just depends on the individual.
+No, no, they vary. It all depends on the individual. I've been out for three hours at one time, and so it just depends on the individual. But I'll tell you-
 
 [00:54:58] Art Bell:  
 How do you measure time?
@@ -866,7 +866,7 @@ Oh yes.
 That's what I'm talking about.
 
 [01:04:53] Art Bell:  
-Absolutely.
+Absolutely, yeah.
 
 [01:04:54] Albert Taylor:  
 The people who experience it aren't afraid of it. It's the people who generally have read about it, heard about it, are not necessarily experiencers, draw upon their everyday life to insert fear into the experience. But the people who actually have done it find out it is the most incredible and wondrous thing that could ever happen to them.
@@ -1043,10 +1043,10 @@ Well, he said that he met some people that
 Oh, okay.
 
 [01:22:37] Art Bell:  
-That were dead, right?
+That were dead, remember?
 
 [01:22:38] Albert Taylor:  
-Now that it could be a multitude of non-physicals that you could meet. You could meet someone who is an astral traveler like yourself. You can meet someone who's astral traveling and not know it because not everybody remembers. I like to say that 99% of us travel out of body every night, but only about 20 to 25% of us remember. You could meet deceased relatives. You could meet non-physicals who've never incarnated on Earth. You can meet angelic-like creatures, if you want to call them that, angels, guides, and so there's a multitude of life, if you want to call non-physical life, to meet beyond the body and higher than the astral plane.
+Right. Now, that- it could be a multitude of non-physicals that you could meet. You could meet someone who is an astral traveler like yourself. You can meet someone who's astral traveling and not know it because not everybody remembers. I like to say that 99% of us travel out of body every night, but only about 20 to 25% of us remember. You could meet deceased relatives. You could meet non-physicals who've never incarnated on Earth. You can meet angelic-like creatures, if you want to call them that, angels, guides, and so there's a multitude of life, if you want to call non-physical life, to meet beyond the body and higher than the astral plane.
 
 [01:23:18] Art Bell:  
 All right, wildcard line. You're on the air with Albert Taylor.

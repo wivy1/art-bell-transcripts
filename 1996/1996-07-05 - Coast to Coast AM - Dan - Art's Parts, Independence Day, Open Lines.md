@@ -1836,7 +1836,13 @@ A script.
 Yeah, I mean that's what makes me wonder why you're into conservatism and things like that, but you seem so unordinary.
 
 [01:57:57] Art Bell:  
-I am unordinary. I'm not. Look, you know, people call me a conservative. I am a conservative economically. I've been an economic conservative for a lot of my life, but I'm not totally politically conservative. I'm a great mixture of many things, my friend. So you can't put me in a class with people who preach conservatism. I'm not Rush Limbaugh. Oh no. I'm not G. Gordon Liddy. I'm me, and I'm a mixture of many things.
+I am unordinary. I'm not. Look, you know, people call me a conservative. I am a conservative economically. I've been an economic conservative for a lot of my life, but I'm not totally politically conservative. I'm a great mixture of many things, my friend. So you can't put me in a class with people who preach conservatism. I'm not Rush Limbaugh. I'm not-
+
+[01:58:26] Caller 22 (Aaron):  
+Oh no.
+
+[01:58:27] Art Bell:  
+I'm not G. Gordon Liddy. I'm me, and I'm a mixture of many things.
 
 [01:58:31] Caller 22 (Aaron):  
 Oh, I don't think of you as that way at all. In fact, I really respect you. That you know, you bring such diversity to everything, and your topics. But what disgusts me is that the way America is, it's like they don't believe in diversity. Like they want to preach it.
@@ -2205,10 +2211,16 @@ Yeah.
 For a good reason.
 
 [02:16:13] Caller 27:  
-Exactly. But he's told me that he's seen things that he couldn't explain. Things in the air that even the control tower. And. No, he's kind of quiet about it. You know, he doesn't
+Exactly. But he's told me that he's seen things that he couldn't explain. Things in the air that even the control tower. And-
 
-[02:16:32] Art Bell:  
-Air. I know. I talked with a good old friend of mine for years and years and years. John Lear, who is the son of Bill Lear, who invented the Learjet. Bill and I, John and I, have been friends, and I talked to him about coming on the program, which he is considering, and he may do. But he said, you know what? I've got a very good job right now. He's flying. He he. Every now and then, John will call me from 35 or 40 thousand feet. He hasn't done it in a while. He called me from Honolulu the other day, and he said, I've got an awfully good job right now, and if I go public again on this stuff, it's at risk. So I understand that. I respect that, and I wanted to let you know what John had said, and I don't think he'd mind. He lost one very good job because of his outspokenness with regard to UFOs. All right, on my international line, you're on the air. Hello.
+[02:16:27] Art Bell:  
+No.
+
+[02:16:27] Caller 27:  
+He's real- he's kind of quiet about it. You know, he doesn't tell me-
+
+[02:16:29] Art Bell:  
+I know. I, I know, sir. Listen on the air. I, I, I, I know. I talked with a good old friend of mine for years and years and years. John Lear, who is the son of Bill Lear, who invented the Learjet. Bill and I, John and I, have been friends, and I talked to him about coming on the program, which he is considering, and he may do. But he said, you know what? I've got a very good job right now. He's flying. He he. Every now and then, John will call me from 35 or 40 thousand feet. He hasn't done it in a while. He called me from Honolulu the other day, and he said, I've got an awfully good job right now, and if I go public again on this stuff, it's at risk. So I understand that. I respect that, and I wanted to let you know what John had said, and I don't think he'd mind. He lost one very good job because of his outspokenness with regard to UFOs. All right, on my international line, you're on the air. Hello.
 
 [02:17:27] Caller 28:  
 Hi, Art. I'm calling you from Japan.

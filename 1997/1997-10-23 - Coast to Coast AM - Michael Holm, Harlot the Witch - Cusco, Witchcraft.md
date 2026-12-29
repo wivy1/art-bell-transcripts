@@ -887,7 +887,13 @@ I think that a lot of the LDS faith is dead accurate, dead accurate on a lot of 
 All right. He ends up after those two questions saying, "Tough questions." So far, she's answered everything like a fundamentalist Christian. I'd be very curious to see if she continues to tell the truth or covers up two of Satan's greatest lies,
 
 [01:31:41] Harlot the Witch:  
-Mr. Bell. Like I said, I draw the line nowhere. Satan's lies are Satan's truths. He must lie. He must be deceptive. He must have a diverse heart.
+Mr. Bell?
+
+[01:31:42] Art Bell:  
+Mm-hmm.
+
+[01:31:43] Harlot the Witch:  
+Like I said, I draw the line nowhere. Satan's lies are Satan's truths. He must lie. He must be deceptive. He must have a diverse heart.
 
 [01:32:02] Art Bell:  
 And so then, must you as a follower?
@@ -920,7 +926,13 @@ The black room.
 Mm-hmm. That's where we practice unholy arts. My- as a matter of fact, my entire coven is here.
 
 [01:34:29] Art Bell:  
-Across America, Harlot, how many covens like the one that you have there exist? Do you believe?
+Across America,
+
+[01:34:31] Harlot the Witch:  
+Mm-hmm.
+
+[01:34:31] Art Bell:  
+Harlot, how many covens like the one that you have there exist? Do you believe?
 
 [01:34:37] Harlot the Witch:  
 I believe that there are many, but I think a lot of them, out of that they're not prepared yet to actually come out publicly. I think they live not so much in fear, but they're just not ready at that point in time to make a difference and to impact the area that they live in.
@@ -932,7 +944,19 @@ Why are you? Why are you coming out publicly? Why are you ready to say all of th
 Because I have a purpose, and my purpose has been let known to me in visions. My purpose, I am being primed for an ascension. I have a ritual coming up here before All Hallows Eve, that is of the most unholy kind. The only victim in this ritual will be me. I am the victim. I will be alive. No, nobody's going to behead me, and nobody's going to do that. I will be alive. This is part of my ascension. For years as a child, Art, I would cry in my bed at night. I would just cry in my bed, feeling sorry for the devil and what God did to him. As a child, I would wake up screaming in the middle of the night, hating God, virtually hating God for what he did to my master.
 
 [01:35:56] Art Bell:  
-There are people, many Harlot, who will say, what you're saying represents not a religion, not a belief, not a worship of that devil that you say you worship, but rather a mental illness.
+There are people, many,
+
+[01:35:58] Harlot the Witch:  
+Mm-hmm.
+
+[01:35:59] Art Bell:  
+Harlot, who will say, what you're saying represents not a religion, not a belief, not a worship of that devil that you say you worship, but
+
+[01:36:14] Harlot the Witch:  
+Mm-hmm.
+
+[01:36:14] Art Bell:  
+rather a mental illness.
 
 [01:36:17] Harlot the Witch:  
 That's their prerogative. My parents, when I was, I think it was 18, 18 or 19, did take me for examination. They took me to many doctors and many things. I was hooked up to more machinery than it would seem like to my eyes, anyway, than an auto body shop had. They did brain scans, they did different things on me, and so forth and so forth.
@@ -1328,7 +1352,7 @@ I decided at one time, Mr. Bell, excuse me for the first time tonight, I am goin
 That's quite all right.
 
 [02:03:59] Harlot the Witch:  
-Go out of chair here. There was a time in my life that I decided to see if there was a chance that God could impact my life.
+Pull out a chair here. There was a time in my life that I decided to see if there was a chance that God could impact my life.
 
 [02:04:13] Art Bell:  
 Mm-hmm.

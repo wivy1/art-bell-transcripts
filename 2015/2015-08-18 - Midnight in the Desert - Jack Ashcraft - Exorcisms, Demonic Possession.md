@@ -707,7 +707,7 @@ Right?
 Because the Vatican is occupied by non-Catholics. So,
 
 [01:17:49] Art Bell:  
-Oh, you're going to get a letter. I'm sure of it. Well, all right. What do you know about the ability of somebody like Blanche or anybody on the other side? Able to - is - can a curse really be made and work?
+Whew. Oh, you're going to get a letter. I'm sure of it. Well, all right. What do you know about the ability of somebody like Blanche or anybody on the other side? Able to - is - can a curse really be made and work?
 
 [01:18:13] Jack Ashcraft:  
 Well, certainly. However, the only way they can have an effect is if the target of that curse is not in a state of sanctifying grace. The further they move from Christ and His protection, the more susceptible they are to that sort of an attack.

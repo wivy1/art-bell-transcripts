@@ -146,10 +146,10 @@ Mm hmm. Well, when Robert F. Kennedy was assassinated, that same week in the Dic
 All right, so you firmly believe in that? Then there's one other thing: you've studied motion pictures and no doubt television on the subject of ufology.
 
 [00:12:25] Bruce Rux:  
-Oh yes, yeah, very.
+Oh yes. Yeah, very extensively.
 
 [00:12:28] Art Bell:  
-How extensive? Way it is possible to put hidden messages in television and television programs and movies. You're aware of that?
+It is possible to put hidden messages in television and television programs and movies. You're aware of that?
 
 [00:12:38] Bruce Rux:  
 You mean the subliminal type thing?
@@ -361,7 +361,13 @@ They did. What they were saying all through that 20 pages was, "You don't want t
 With any reason?
 
 [00:21:02] Bruce Rux:  
-No, no reason. Well, they said there's nothing to it. Don't bother. Don't talk about this. You know, and that's what made a true believer, quote unquote, out of Spielberg.
+No.
+
+[00:21:04] Art Bell:  
+No reason?
+
+[00:21:04] Bruce Rux:  
+Well, they said there's nothing to it. Don't bother. Don't talk about this. You know, and that's what made a true believer, quote unquote, out of Spielberg.
 
 [00:21:13] Art Bell:  
 What made a believer out of you? I mean, as you investigated this connection between Hollywood and these movies, when did it all go click for you?
@@ -429,10 +435,10 @@ Pentagram. Yeah. Funny, isn't it? What's even funnier about that, actually, the 
 Una momento. Now I interviewed Travis, and I interviewed his boss. Okay. And while you're absolutely correct that they took a great deal of dramatic license, and do you know who it was that did that? The screenwriter. Well, I mean that's what Hollywood does, though.
 
 [00:26:15] Bruce Rux:  
-I know, but you know who that screenwriter was.
+I know, but do you know who that screenwriter was?
 
 [00:26:17] Art Bell:  
-No,
+No, who?
 
 [00:26:18] Bruce Rux:  
 That was Tracy Tormé. Tracy Tormé has actually sat in on some of Budd Hopkins' regression sessions. Okay, and he was also a one of the producers of that movie.
@@ -770,7 +776,7 @@ Now, for years and years and years, the Cold War ravaged away. We were told to g
 Yes, that started again during Reagan's administration too, when we went to that major major defense buildup, just like we had under Eisenhower.
 
 [00:47:15] Art Bell:  
-As a matter of fact, that's correct. And I would almost be willing to bet that you would consider that genre of movies, motion pictures, to be trying to achieve exactly what it is you're talking about, the alien movie of today. Doing
+As a matter of fact, that's correct. And I would almost be willing to bet that you would consider that genre of movies, motion pictures, to be trying to achieve exactly what it is you're talking about, the alien movie of today doing.
 
 [00:47:31] Bruce Rux:  
 Bingo, dead on.
@@ -1135,7 +1141,19 @@ That's okay. It's The 50 Greatest Conspiracies of All Time, and one that he wrot
 That was an exploding bullet.
 
 [01:08:21] Bruce Rux:  
-Yes, .22 caliber lead azide, poison exploding bullet. It's a CIA issue weapon. And Hinckleys were very, very, very good friends of the Bushes. In fact, John Hinckley's brother had a dinner date arrangement with Neil Bush of the later Silverado Savings and Loan scandal fame for the same night that John shot President Reagan.
+Yes, .22 caliber lead azide, poison exploding bullet. It's a CIA issue weapon.
+
+[01:08:28] Art Bell:  
+My God.
+
+[01:08:28] Bruce Rux:  
+And the Hinckleys were very, very, very good friends of the Bushes.
+
+[01:08:32] Art Bell:  
+My God.
+
+[01:08:32] Bruce Rux:  
+In fact, John Hinckley's brother had a dinner date arrangement with Neil Bush of the later Silverado Savings and Loan scandal fame for the same night that John shot President Reagan.
 
 [01:08:42] Art Bell:  
 Good Lord. Coincidence?

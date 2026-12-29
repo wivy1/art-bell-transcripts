@@ -1100,13 +1100,31 @@ Yes, sir.
 Did Ed Dames? It seems to me you mentioned that he was going to tell us how the pyramids were built. Did he say anything about that? I caught most of it, and I missed like the first hour.
 
 [01:35:55] Art Bell:  
-Well, I read a fax from somebody who claimed to have remotely viewed how it was done, and I read that fax, but Ed, the major did not did not tackle that. Now,
+Well, I read a fax from somebody who claimed to have remotely viewed how it was done, and I read that fax, but Ed, the major did not did not tackle that, no.
 
 [01:36:10] Caller 9 (Sandy):  
-Oh, I see. Okay, and there wasn't anything. He didn't say anything about it to you. Okay, shoot. Well, maybe that's what I heard.
+Oh, I see. Okay, and there wasn't anything. He didn't say anything about it to you?
+
+[01:36:18] Art Bell:  
+No.
+
+[01:36:19] Caller 9 (Sandy):  
+Okay, shoot.
+
+[01:36:20] Art Bell:  
+No.
+
+[01:36:21] Caller 9 (Sandy):  
+Well, maybe that's what I heard.
 
 [01:36:22] Art Bell:  
-All right. Well, maybe it is. Thank you very much for the call, Art. I think the real reason for our attack on Iraq is buried in the psychology of our president. Even before his election, President Clinton was labeled a draft dodger hater of the armed services. After the election, Clinton seemed to be looking for any reason to use the armed forces. Haiti, Bosnia, just the ticket to show the American people he wasn't afraid to use the forces that he had held in contempt. Now, a couple of months before the election, Saddam has pulled Clinton's chain. What can he do? Clinton is trapped. Got to do something. If he lets Saddam run amok, he'll look weak. If he gets us involved in another war with Iraq or an internal conflict, he'll probably lose the election. The possible irony in this situation is incredible. Saddam made President Bush look unbeatable in '92, and he still lost to Clinton. By ending the war and not going after Saddam, President Bush may have inadvertently cost President Clinton his re-election, maybe character doesn't matter after all. Scott in Butte Creek Farm, Oregon. Well, I don't know about that. Is this political? Well, surely there are going to be points in it for the president, unless we get involved in some massive war. And when I'll tell you, when you stick little pins in Saddam, or maybe big ones like we are right now, you might expect a reaction. And I think there is going to be one. Anyway, we'll be right back.
+All right. Well,
+
+[01:36:23] Caller 9 (Sandy):  
+Okay.
+
+[01:36:23] Art Bell:  
+maybe it is. Thank you very much for the call, Art. I think the real reason for our attack on Iraq is buried in the psychology of our president. Even before his election, President Clinton was labeled a draft dodger hater of the armed services. After the election, Clinton seemed to be looking for any reason to use the armed forces. Haiti, Bosnia, just the ticket to show the American people he wasn't afraid to use the forces that he had held in contempt. Now, a couple of months before the election, Saddam has pulled Clinton's chain. What can he do? Clinton is trapped. Got to do something. If he lets Saddam run amok, he'll look weak. If he gets us involved in another war with Iraq or an internal conflict, he'll probably lose the election. The possible irony in this situation is incredible. Saddam made President Bush look unbeatable in '92, and he still lost to Clinton. By ending the war and not going after Saddam, President Bush may have inadvertently cost President Clinton his re-election, maybe character doesn't matter after all. Scott in Butte Creek Farm, Oregon. Well, I don't know about that. Is this political? Well, surely there are going to be points in it for the president, unless we get involved in some massive war. And when I'll tell you, when you stick little pins in Saddam, or maybe big ones like we are right now, you might expect a reaction. And I think there is going to be one. Anyway, we'll be right back.
 
 [01:38:38] Art Bell:  
 We'll be right back.
@@ -1445,10 +1463,16 @@ That's good. Hey, I'm glad to hear that Ross Perot finally threw his hat in the 
 Not a not not a big surprise.
 
 [01:56:30] Caller 14:  
-Yeah, he was a little late, but I'm going to vote for him. I don't care if he gets Wile E. Coyote running with him. I'm voting for him. The other thing on the why are we bombing bombing those?
+Yeah, he was a little late, but I'm going to vote for him. I don't care if he gets Wile E. Coyote running with him. I'm voting for him. The other thing on the why are we bombing bombing those guys over there?
 
 [01:56:44] Art Bell:  
-Ross Ross Ross Perot. Yeah. Before we get to that, Ross Perot isn't going to win the election, but I do. I am in favor of his being included in the debates because his talk about our debt is exactly right, and if he forces the other two to have to address that issue, then we all win. So I don't think Ross is going to win. I don't think I'm. No, he won't. I'm probably not. I'm not going to vote for him this time. I did last time.
+Ross Ross Ross Perot. Yeah. Before we get to that, Ross Perot isn't going to win the election, but I do. I am in favor of his being included in the debates because his talk about our debt is exactly right, and if he forces the other two to have to address that issue, then we all win. So I don't think Ross is going to win. I don't think I'm-
+
+[01:57:06] Caller 14:  
+No, he won't, man.
+
+[01:57:06] Art Bell:  
+I'm probably not. I'm not going to vote for him this time. I did last time.
 
 [01:57:09] Caller 14:  
 Well, that is a reform party, finally now.

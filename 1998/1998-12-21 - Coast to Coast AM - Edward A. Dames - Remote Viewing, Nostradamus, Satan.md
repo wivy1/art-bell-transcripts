@@ -667,7 +667,13 @@ Yes.
 If you are any number of religious, any, and you belong to any number of denominations, and any number of religions, I think that you assume that Satan is real.
 
 [00:46:39] Art Bell:  
-Yep. But for the sake of a purely academic discussion here, if Satan is real, it seems to me that remote viewing him, what he's all about, has got to be one of the most dangerous things you've ever taken on.
+Yep. But for the sake of a purely academic discussion here, if Satan-
+
+[00:46:44] Edward A. Dames:  
+I understand.
+
+[00:46:44] Art Bell:  
+If Satan is real, it seems to me that remote viewing him, what he's all about, has got to be one of the most dangerous things you've ever taken on.
 
 [00:46:58] Edward A. Dames:  
 That's correct. I absolutely agree. I don't know if I'm making a mistake or not, but it's already in the works. We're going to do it.
@@ -1366,10 +1372,16 @@ As you begin to remote view the profile of Satan-
 Now, we want to profile Satan's activities.
 
 [01:30:50] Art Bell:  
-Activities.
+Activities, and you-
 
 [01:30:52] Edward A. Dames:  
-And particularly his failures.
+Particularly
+
+[01:30:52] Art Bell:  
+his failures.
+
+[01:30:53] Edward A. Dames:  
+his failures.
 
 [01:30:53] Art Bell:  
 Failures, and as you do that, you will actually come across names of people that are being used?
@@ -1468,7 +1480,7 @@ Led by a figure called the Khutuktu, was for all intents and purposes a bad guy.
 You know, a friend of mine, Dannion Brinkley, repeats endlessly: we are all powerful spiritual beings. But dare-
 
 [01:36:35] Edward A. Dames:  
-I did not feel very powerful when I remoted this particular entity. But put it that way.
+I did not feel very powerful when I remote viewed this particular entity. But put it that way.
 
 [01:36:43] Art Bell:  
 Who was, I think you made the analogy, a lieutenant of Satan.

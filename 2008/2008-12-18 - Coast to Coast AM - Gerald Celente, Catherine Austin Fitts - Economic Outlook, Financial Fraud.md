@@ -1260,7 +1260,13 @@ Good. Let me turn my engine off here. Art, it's a pleasure. I've been a listener
 Thank you.
 
 [02:23:57] Caller 6 (Doug):  
-And you're a voice for sanity in this economy that we have. I wonder if you would, you know, talk a little bit more specifically about, you know, you mentioned, you know, opportunities in the real economy, and you've already answered it with the last couple of callers to a degree. But you know, what might someone do as far as, you know, searching the internet? Are there resources that you know of that are really good for sustainability? You know, what type of, what areas to put our money into and our energy into? Like I feel that, I feel like Coast to Coast is probably one of the most important assets we have on this planet, and the communication industry. You know, things like that. Could you speak a little bit more specifically about those things? And I'll take my answer off the air. Thank you so much for your words.
+And you're a voice for sanity in this economy that we have. I wonder if you would, you know, talk a little bit more specifically about, you know, you mentioned, you know, opportunities in the real economy, and you've already answered it with the last couple of callers to a degree. But you know, what might someone do as far as, you know, searching the internet? Are there resources that you know of that are really good for sustainability? You know, what type of, what areas to put our money into and our energy into? Like I feel that, I feel like Coast to Coast is probably one of the most important assets we have on this planet, and the communication industry.
+
+[02:24:34] Catherine Austin Fitts:  
+Uh-huh.
+
+[02:24:35] Caller 6 (Doug):  
+You know, things like that. Could you speak a little bit more specifically about those things? And I'll take my answer off the air. Thank you so much for your words.
 
 [02:24:44] Art Bell:  
 You're very welcome. Thank you for the call. Go ahead, Catherine.

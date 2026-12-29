@@ -1211,10 +1211,10 @@ The book is Trends 2000.
 Is it available generally in bookstores across America?
 
 [02:09:10] Gerald Celente:  
-Yes, it is, Art. It is.
+Yes, it is, Art.
 
 [02:09:12] Art Bell:  
-All right. When we come back, we'll tell them how they can get a copy of your newsletter. Gerald Celente is my guest. Trends 2000. A trends generally is what we're talking about from the high desert. I'm Art Bell, and this is Coast to Coast AM. Gerald, you've got a newsletter as well. Tell me a little bit about your newsletter.
+It is. All right. When we come back, we'll tell them how they can get a copy of your newsletter. Gerald Celente is my guest. Trends 2000. A trends generally is what we're talking about from the high desert. I'm Art Bell, and this is Coast to Coast AM. Gerald, you've got a newsletter as well. Tell me a little bit about your newsletter.
 
 [02:09:36] Gerald Celente:  
 It's a quarterly, Art, and we look at the major trends that are shaping the future in business, politics, science, the consumer, environmental, and it costs $185 a year, or it's we have a an introductory offer at $99. Our 800 number is 1-800-25-TREND.

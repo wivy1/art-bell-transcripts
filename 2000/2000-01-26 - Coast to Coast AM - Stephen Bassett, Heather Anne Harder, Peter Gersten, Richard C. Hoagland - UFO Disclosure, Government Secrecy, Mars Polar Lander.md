@@ -996,10 +996,10 @@ Yes,
 Was brother of until he died unceremoniously and much too soon last year of my good friend and colleague, the physicist Dr. Bruce De Palma, who worked with us for five years on the hyperdimensional physics coming from Cydonia.
 
 [01:39:48] Art Bell:  
-How interesting!
+Mm-hmm. How interesting!
 
 [01:39:49] Richard C. Hoagland:  
-The key question, of course, is from you to members of the cast, hopefully De Palma, but if not, crew members, cast members. How much of the relationship between Bruce De Palma and Enterprise has wound up in Brian De Palma director's script of NASA missions going to a place on Mars called Cydonia? And the last scene is they find the face. I mean, that is the last 2001 kind of scene in the movie. Now this is going to happen the 25th of February and the 10th of March. Date absolutely unquestionably certain.
+Now, the key question, of course, is from you to members of the cast, hopefully De Palma, but if not, crew members, cast members. How much of the relationship between Bruce De Palma and Enterprise has wound up in Brian De Palma director's script of NASA missions going to a place on Mars called Cydonia? And the last scene is they find the face. I mean, that is the last 2001 kind of scene in the movie. Now this is going to happen the 25th of February and the 10th of March. Date absolutely unquestionably certain.
 
 It has been our projection based on a lot of research we have done that I can't get into tonight, but in a future program, in the next few days or weeks, we will have time to really lay out with proper web documentation. It is our position now that disclosure, in fact, is going to happen this year, but it will begin with what we have said all along is the only natural way to begin this process of disclosure, namely with dead artifacts safely millions of miles away that we can kick around and discuss and play games with and theorize about without the presence of those nasty aliens that might be in our midst.
 

@@ -446,10 +446,10 @@ Tell me what you remember about growing up. I mean, I started out the show talki
 I remember the tension was always there, and you know, I've obviously been asked this question a lot. The best way I can describe it is as all I knew. I'm a father, and I have an eight-year-old son, and he's not learning what I learned when I was a kid. Thank God.
 
 [00:50:26] Art Bell:  
-Right.
+Right, right.
 
 [00:50:27] Kent Walker:  
-Right. But you know, I'll tell him, hey, you know what? You got to take out the trash now. And
+But you know, I'll tell him, hey, you know what? You got to take out the trash now. And
 
 [00:50:30] Art Bell:  
 Right.
@@ -1937,13 +1937,19 @@ Hi, Art. This is Eric calling from Winnipeg, Manitoba.
 Yes, sir.
 
 [02:16:33] Caller 7 (Eric):  
-Well, excellent show. Has a very spooky and surreal quality to it. It's quite amazing. I wanted to ask your guest. Based on everything he's said, I'm very convinced that his mother fits into one of two categories. And what I wondered whether or not any of the psychologists, psychiatrists, ever described his mother as being either a sociopath or a psychopath. Having been subjected to a PCL-R test or evaluation, she's a psychopathic checklist revised.
+Well, excellent show. Has a very spooky and surreal quality to it. It's quite amazing. I wanted to ask your guest. Based on everything he's said, I'm very convinced that his mother fits into one of two categories. And what I wondered whether or not any of the psychologists, psychiatrists, ever described his mother as being either a sociopath or a psychopath. Having been subjected to a PCL-R test or evaluation?
+
+[02:17:04] Kent Walker:  
+I'm not a doctor -
+
+[02:17:04] Caller 7 (Eric):  
+Which is the psychopathic checklist, checklist revised.
 
 [02:17:06] Kent Walker:  
 Yeah.
 
-[02:17:07] Art Bell:  
-Yeah. Okay.
+[02:17:06] Art Bell:  
+Yeah, yeah. Okay.
 
 [02:17:08] Kent Walker:  
 I'm not a doctor, so there's a little bit of Greek there for me. I can tell you this though, she was examined by many doctors. And the problem is this: my mother would sit down and figure out, okay, what symptoms should I show to help? Yeah, exhibit to help lessen my sentence, and so she could fool the best of them. Like I said, I've spoken with a lot of behavioral therapists. I've talked to people who would know, and I've not found an answer that I feel comfortable with yet. And none of the answers they can give, they would always say, "Well, you know, with your mother, she is so unique that it's almost impossible to tell because you can't tell if she's lying or not." So it's one of those questions that I wish I could give you an answer to, but as far as I'm concerned, it's just what she is at this point.

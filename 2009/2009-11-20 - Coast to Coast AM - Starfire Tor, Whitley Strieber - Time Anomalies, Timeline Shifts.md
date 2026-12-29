@@ -224,13 +224,13 @@ Nelson Mandela is a person that I call a time shift, living dead person. In fact
 You know, I think that he's alive. I don't want to stick my neck out, but I think that he's alive. I'm not sure.
 
 [00:37:29] Starfire Tor:  
-That is correct. In this current dominant timeline, Nelson Mandela, thankfully, is alive. Okay.
+That is correct. In this current dominant timeline, Nelson Mandela, thankfully, is alive. Okay?
 
 [00:37:37] Art Bell:  
-Yeah,
+Ay yi yi. Yes.
 
 [00:37:38] Starfire Tor:  
-Yeah, yeah. So, but your brain remembers, as is also documented, on my Inter-Dimension list. My brain remembers too that Nelson Mandela died. Now, let's check a memory marker for you, Art. Do you remember any of the circumstances surrounding his death?
+So, but your brain, your brain remembers, as is also documented, on my Inter-Dimension list. My brain remembers too that Nelson Mandela died. Now, let's check a memory marker for you, Art. Do you remember any of the circumstances surrounding his death?
 
 [00:37:59] Art Bell:  
 His death.
@@ -665,7 +665,19 @@ So I'm going to have to give that some thought.
 Well, I absolutely hope you will, and I hope that your listeners will too. It's just one of those sort of wake up moments for me when I was studying this, going where is all of this human energy going? Intent absolutely works. Where is it going? Well, it's going to war. War that makes peace. That's where it's going. I mean, where do you think it's going, Art?
 
 [01:37:07] Art Bell:  
-I don't know, and I told you I'm going to have to give some thought to this. War brings peace. Peace brings war. I.
+I don't know, and I told you I'm going to have to give some thought to this. War brings peace.
+
+[01:37:13] Starfire Tor:  
+Yeah.
+
+[01:37:14] Art Bell:  
+Peace brings war.
+
+[01:37:14] Starfire Tor:  
+Right, well, this was-
+
+[01:37:16] Art Bell:  
+I-
 
 [01:37:17] Starfire Tor:  
 Yeah, it's a big one.

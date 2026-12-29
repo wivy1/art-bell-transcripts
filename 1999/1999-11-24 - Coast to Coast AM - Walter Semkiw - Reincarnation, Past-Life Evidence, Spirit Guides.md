@@ -799,10 +799,16 @@ Oh, actually, I did. I asked you to watch What Dreams May Come and The Sixth Sen
 Right, and I did.
 
 [01:00:28] Art Bell:  
-Oh, you all cool. Yeah. All right, we'll get to that. But
+Oh, you- oh, cool.
+
+[01:00:29] Walter Semkiw:  
+Yeah.
+
+[01:00:30] Art Bell:  
+All right, we'll get to that.
 
 [01:00:30] Walter Semkiw:  
-For just as an example, in that movie, there's a family that is together in the beginning, and then they all sooner or later die, and then they meet on the other side, and then at the end of the movie, the husband and wife, Robin Williams and his wife, decide to come and incarnate again as
+But for just as an example, in that movie, there's a family that is together in the beginning, and then they all sooner or later die, and then they meet on the other side, and then at the end of the movie, the husband and wife, Robin Williams and his wife, decide to come and incarnate again as
 
 [01:00:51] Art Bell:  
 Another, as a couple again.
@@ -915,7 +921,13 @@ And I think basically that's the whole process of incarnating into Earth in a nu
 I know, but where is the progression? That's what is missing for me in the concept of reincarnation. In other words, we still have to begin as babies without an ego, without spirituality specifically, and we progress. We get an ego. We begin to mellow as we age. We become more spiritual until the end, when our ego sort of leaves, and we tend to take earthly possessions and say, "The hell with this! Who needs them?"
 
 [01:16:35] Walter Semkiw:  
-Well, there definitely is a progression, and people. One thing that's also very obvious to me in doing this research, past life research, is people bring in their level of spiritual progression from before. And the reason that I'm talking you to you today, and the reason that I've done all this research and have pursued it, is because I worked on all this stuff before, and I brought it with me. And I remember in another life.
+Well, there definitely is a progression, and people. One thing that's also very obvious to me in doing this research, past life research, is people bring in their level of spiritual progression from before. And the reason that I'm talking you to you today, and the reason that I've done all this research and have pursued it, is because I worked on all this stuff before, and I brought it with me. And I remember-
+
+[01:17:04] Art Bell:  
+In another life.
+
+[01:17:05] Walter Semkiw:  
+Hmm?
 
 [01:17:06] Art Bell:  
 In another life, is that what you mean?
@@ -2268,7 +2280,19 @@ And the same to you.
 And that's about it for tonight.
 
 [02:43:05] Art Bell:  
-All right. All righty. All right. The Northeast is absolutely short-spoken this morning. Happy Thanksgiving. Well, the very same to all of you out there, whether you plan to indulge in that foul turkiness or not. Actually, in our home, we have a choice: turkey and roast, and for me it's the roast, and I watch the others imbibe the turkey. East of the Rockies, you're on the air. Hello.
+All right.
+
+[02:43:07] Caller 15 (Phil):  
+All righty.
+
+[02:43:07] Art Bell:  
+All right.
+
+[02:43:08] Caller 15 (Phil):  
+Have a good one.
+
+[02:43:08] Art Bell:  
+The Northeast is absolutely short-spoken this morning. Happy Thanksgiving. Well, the very same to all of you out there, whether you plan to indulge in that foul turkiness or not. Actually, in our home, we have a choice: turkey and roast, and for me it's the roast, and I watch the others imbibe the turkey. East of the Rockies, you're on the air. Hello.
 
 [02:43:41] Caller 16:  
 Hey, Art, how you doing?

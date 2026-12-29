@@ -344,7 +344,13 @@ Yeah.
 Well, that'd be a hard one to take. Well, anyway-
 
 [00:16:58] Jeffrey Long:  
-You know what, Art? It's interesting. This Terence McKenna. I heard about Terence McKenna just this past Sunday. I was at a National Institute for Discovery Science meeting we have here in Las Vegas.
+You know what, Art? It's interesting. This Terence McKenna. I heard about Terence McKenna just this past Sunday. I was at a National Institute for Discovery Science meeting-
+
+[00:17:10] Art Bell:  
+Yes.
+
+[00:17:11] Jeffrey Long:  
+-we have here in Las Vegas.
 
 [00:17:11] Art Bell:  
 Yes.
@@ -1508,7 +1514,7 @@ Yeah, I guess they do. They have a big party.
 Yeah, they do. It's a celebration. Anyway, sorry to interrupt. Go on.
 
 [01:19:34] Art Bell:  
-No, that's quite all right, Karen. Obviously, something in you, and here's what I guess I want to ask. Obviously, you're struggling really, very strongly with what they're telling you, and you're not feeling like this is what you want to do at all. And you must have had some growing antagonism toward the whole process that was going on.
+No, that's quite all right, Karen. Obviously, something in you, and here's what I guess I want to ask. Obviously, you're struggling really, very strongly with what they're telling you, and you're not feeling like this is what you want to do at all. And you must have had some growing antagonism toward the whole process that was going on, or-
 
 [01:20:00] Karen:  
 No, you know what? It wasn't antagonism. It was just extreme, extreme grief over leaving my son.
