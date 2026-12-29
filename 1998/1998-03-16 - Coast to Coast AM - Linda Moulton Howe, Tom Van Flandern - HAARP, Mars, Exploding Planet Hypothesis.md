@@ -752,10 +752,16 @@ Well, it made me think that he doesn't take seriously the possibility that the s
 Do you think that the recent, very interesting work done on showing the symmetrical features of the face, where not one eye but two and so forth and so on, do you think that might have caused him to make that statement?
 
 [01:39:28] Tom Van Flandern:  
-Well, it's difficult to read someone else's mind, but I and Mike Malin is in a difficult situation too. He can't promise us pictures because there are so many things that can go wrong with this experiment: instrument failure, Martian dust storms, so on.
+Well, it's difficult to read someone else's mind, but I and Mike Malin is in a difficult situation too. He can't promise us pictures because there are so many things that can go wrong with this experiment.
 
-[01:39:45] Art Bell:  
-Yes, yes.
+[01:39:42] Art Bell:  
+Oh, yes.
+
+[01:39:42] Tom Van Flandern:  
+Instrument failure, Martian dust storm, so on.
+
+[01:39:44] Art Bell:  
+Oh, yes. Yes, yes.
 
 [01:39:45] Tom Van Flandern:  
 And even if all goes well, the mapping mission is still at the mercy of whatever happens to go pass under the lens of the camera. So he's in no position to guarantee what we'll get, and therefore doesn't want to make promises and create unrealistic expectations.
@@ -851,22 +857,22 @@ No reference. In this way, we discuss what properties are possible in a universe
 And by the way, where can people get that book?
 
 [01:54:05] Tom Van Flandern:  
-Well, linking to your website will allow them to link to mine, where there are instructions, or one can order from the publisher, North Atlantic Books, or through the major bookstores such as Well, I shouldn't.
+Well, linking to your website will allow them to link to mine, where there are instructions, or one can order from the publisher, North Atlantic Books, or through the major bookstores such as- Well, I shouldn't probably mention-
 
 [01:54:20] Art Bell:  
 Yeah, doesn't matter. B. Dalton is one that I can think of.
 
 [01:54:23] Tom Van Flandern:  
-Barnes and Noble is another in the area.
+Yeah, and Barnes and Noble is another in this area.
 
-[01:54:26] Art Bell:  
-In other words, nationwide.
+[01:54:25] Art Bell:  
+Barnes and Noble, sure. In other words, nationwide.
 
 [01:54:27] Tom Van Flandern:  
-Yes, and it's called *Dark Matter, Missing Planets, and New Comets*.
+Yes.
 
-[01:54:31] Art Bell:  
-Huh?
+[01:54:27] Art Bell:  
+And it's called *Dark Matter, Missing Planets, and New Comets*, huh?
 
 [01:54:31] Tom Van Flandern:  
 That's right.

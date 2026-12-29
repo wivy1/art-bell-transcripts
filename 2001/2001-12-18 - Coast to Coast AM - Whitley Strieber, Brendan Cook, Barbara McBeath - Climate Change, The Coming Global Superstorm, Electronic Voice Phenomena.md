@@ -555,7 +555,13 @@ I have heard about her, and I really would have liked to have heard that show.
 Right, but you know, nobody can answer the question: where was Pam for that hour? Where was she? Where was? Where could she possibly have been? How in heaven's name could she have described what went on in the operating room in incredible detail, accounting for the hour, plus accounting for where she went to the other side, meeting relatives, and the whole thing. It is a profound story, a totally backed up by every medical record you could imagine. It and if that doesn't cause you to start believing that there's consciousness after death, then I don't know what will. And I'm pretty hard to convince. I've always been a doubter on the subject.
 
 [00:50:00] Barbara McBeath:  
-No, I personally believe that the consciousness continues on. Even though the body dies, we do continue. There's been too many documented cases of not in the extreme of hers, but people that have been pronounced clinically dead and have experienced near death.
+No, I personally believe that the consciousness continues on. Even though the body dies, we do continue. There's been too many documented cases of not in the extreme of hers, but people that have been pronounced clinically dead and-
+
+[00:50:18] Art Bell:  
+That's right.
+
+[00:50:19] Barbara McBeath:  
+And have experienced, you know, the other side.
 
 [00:50:22] Art Bell:  
 That's right. But you see, one argument always made by the critics in cases like that would be, well, you know, the brain doesn't die instantly. It takes the brain a little bit of time to die, and during that process, people see, you know, dies from the outside moving inward, and so they tend to see a white light or something in the middle, and that's how a lot of neurologists have explained away this phenomena that so many millions now have experienced. But in the case of Pam, it's a little harder to explain that one away because there was no activity, no zero brain activity measured by some of the best medical people in the entire world. So that's a little different.

@@ -3657,7 +3657,13 @@ New Orleans. New Orleans.
 Right.
 
 [02:39:43] Art Bell:  
-New Orleans. And you're downplaying the crime thing?
+New Orleans.
+
+[02:39:45] Caller 31 (Brian):  
+Right.
+
+[02:39:45] Art Bell:  
+And you're downplaying the crime thing?
 
 [02:39:46] Caller 31 (Brian):  
 Well, crime's obviously horrible right now, but violent crime on a whole has not gone up in the last 10 years. Look at the statistic chart, Art.

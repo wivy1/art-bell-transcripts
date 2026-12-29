@@ -581,7 +581,19 @@ You're doing what you're doing. We're all doing what we're doing in life because
 That's fact.
 
 [00:46:37] Gerald Celente:  
-And the same thing holds true for a society. And the current events that we see, the future that's going to happen, is a result of the actions and the implications of those actions that occur. But you know, what happens is that people today, particularly, are really blind to the future because of the abundance of junk news rather than real news. Oh. So they don't see those important things that are going on. Instead, you know, we have super coverage of Michael Jackson, yes, Britney Spears, things we should know very little about.
+And the same thing holds true for a society. And the current events that we see, the future that's going to happen, is a result of the actions and the implications of those actions that occur. But you know, what happens is that people today, particularly, are really blind to the future because of the abundance of junk news rather than real news.
+
+[00:47:03] Art Bell:  
+Oh.
+
+[00:47:03] Gerald Celente:  
+So they don't see those important things that are going on. Instead, you know, we have super coverage of Michael Jackson,
+
+[00:47:10] Art Bell:  
+Yes.
+
+[00:47:10] Gerald Celente:  
+You know, Britney Spears, things we should know very little about.
 
 [00:47:13] Art Bell:  
 We have infotainment.
@@ -1106,7 +1118,13 @@ Exactly. And then you have other things, current events. You pick something up, 
 Clean foods. Describe what you mean by clean.
 
 [01:33:35] Gerald Celente:  
-Well, clean is more than just organic. It's not genetically modified. It's not irradiated. It's brought to market in the most sanitary conditions, and you're going to see more. There's going to be more mad cow. Again, current events form future trends. Yes. You think it's the end of the mad cow? You know, scares are going to happen.
+Well, clean is more than just organic. It's not genetically modified. It's not irradiated. It's brought to market in the most sanitary conditions, and you're going to see more. There's going to be more mad cow. Again, current events form future trends.
+
+[01:33:51] Art Bell:  
+Yes.
+
+[01:33:51] Gerald Celente:  
+You think this is the end of the mad cow, you know, scares that are going to happen?
 
 [01:33:56] Art Bell:  
 I hope so, but I guess it won't be.
@@ -1151,7 +1169,19 @@ Yeah. No. Okay. Look, I like it. You're talking to somebody who likes beef. So d
 Well, what we're saying is that there's going to be a market for people because we're going where the economics are going. That are not going to want to eat that meat. Give them another choice. And so that so we're going to see growth in those kind of areas, just like we saw growth in gourmet coffees and microbrews. You're going to start seeing more and more growth in higher quality products. The other thing too is the real estate market, we think, is going to stay good for a pretty long time because they're going to have to keep interest rates low. I mean, it's an easy equation. Interest rates go up, bam, the economy. If you start.
 
 [01:35:26] Art Bell:  
-So, so real estate's a good thing to be in. Yeah, real estate. Land, God is not making any more of it. That's right. So, so there you are. Real estate will always be a good place to be.
+All right, so, so real estate's a good thing to be in. In other words,
+
+[01:35:28] Gerald Celente:  
+Yeah, real estate is.
+
+[01:35:28] Art Bell:  
+Land, God is not making any more of it, and
+
+[01:35:31] Gerald Celente:  
+That's right.
+
+[01:35:32] Art Bell:  
+So, so there you are. Real estate will always be a good place to be.
 
 [01:35:35] Gerald Celente:  
 And we're very bullish on gold and have been from our Trends Journals since nineteen, what, I think two thousand and one. That was our trend going.
@@ -1292,7 +1322,13 @@ Well, and again, that's what I'm doing myself. And this band that I'm putting to
 Well, as I said, if all this turns music around, maybe it'd be almost worth it.
 
 [01:41:56] Gerald Celente:  
-I agree. You know, it's going to happen. Well, hard are dying for entertainment. They're dying for a good time. Only the people that really have their heads buried in the sand don't know how bad it is. Look, look at the people. Look again at the latest polls. What if 45% of the people are worried about having jobs or losing them? You know, these are real numbers. When people are working like crazy, they don't have. They're working harder. They're earning less. You know, I talked about how different it is in Europe than here. We're working nine full work weeks longer than the Europeans. That's true. We're not number one. We're number thirty-seventh in healthcare according to the World Health Organization. We're number fourteenth when it comes to longevity. That's a big one. I want to be number one with longevity. You know, people know how bad things are, and they want to be entertained.
+I agree. You know, it's going to happen. Well, hard are dying for entertainment. They're dying for a good time. Only the people that really have their heads buried in the sand don't know how bad it is. Look, look at the people. Look again at the latest polls. What if 45% of the people are worried about having jobs or losing them? You know, these are real numbers. When people are working like crazy, they don't have. They're working harder. They're earning less. You know, I talked about how different it is in Europe than here. We're working nine full work weeks longer than the Europeans.
+
+[01:42:31] Art Bell:  
+That's true.
+
+[01:42:31] Gerald Celente:  
+We're not number one. We're number thirty-seventh in healthcare according to the World Health Organization. We're number fourteenth when it comes to longevity. That's a big one. I want to be number one with longevity. You know, people know how bad things are, and they want to be entertained.
 
 [01:42:49] Art Bell:  
 All right, Jesse from South Shore, Kentucky writes, "I don't think people give in to martial law, referring to something you said earlier. People in this country will only take so much of this, and then there'll be a major rebellion. If this happens, I'll for sure be listening to Coast to Coast AM from Canada." Oh well, not if there's martial law. Unless you're up in Canada too.
@@ -1589,7 +1625,13 @@ But you're not advising that.
 No, not at all. And I don't advise buying stocks and companies because I don't believe a damn thing they say. And so I go, I like the real thing. And if there is another, I'm going to tell you when people ask me what did I do at 9/11, I'll tell you what I did when 9/11 happened because, as you know from my writings, I wrote in Trends 2000, "You're waking up in the new millennium," and terrorism is pandemic. I mean, it didn't surprise me one bit. Only the type of, oh, a USA Today story, December 14th, 2000, and one of our top ten trends. And for the year of 2001, December 14th, 2000, 2001 will not be our year, trendseer says, and I went on to say that a wave of anti-Americanism would sweep the globe, and Americans wouldn't be safe at home or abroad. So when 9/11 happened, I wasn't surprised. The first thing I did was I called up. I had all my money for the business. We had a lot of money in the money markets. So I called up. I said, "You know, why you transfer it to our bank over here?" Boom. Sorry, we can't do that. What do you mean can't do that? Well, the markets are closed. I said, yeah, I know. I know, Wall Street. I can't get the money out.
 
 [02:02:09] Art Bell:  
-Yeah, we'll convert that to a. Yeah, right. Darn it. Yeah, I did. I took it out, so I understand the emotion that brought on that.
+Yeah, we'll convert that to a
+
+[02:02:11] Gerald Celente:  
+Yeah, right.
+
+[02:02:12] Art Bell:  
+Darn it. Yeah, I did. I took it out, so I understand the emotion that brought on that.
 
 [02:02:17] Gerald Celente:  
 So then, what I did is, I then went to the bank, got the money out of the bank, and transferred more of that money into gold coins, because I'm watching these things. I'm an hour and 45 minutes north of New York City. This is we're in a this is like a bomb shelter for New York City.
@@ -1742,7 +1784,13 @@ That's true. And what they need to do is to bring back people into it is probabl
 Yeah.
 
 [02:13:06] Gerald Celente:  
-And they're not. And that's not what the religion is about. The religion became, you have to do this. If you don't do this, you're going to go to hell. Yeah. So we see it declining very rapidly, and we see a new millennium religion, by the way, replacing it.
+And they're not. And that's not what the religion is about. The religion became, you have to do this. If you don't do this, you're going to go to hell.
+
+[02:13:13] Art Bell:  
+Yeah. Yeah.
+
+[02:13:14] Gerald Celente:  
+So we see it declining very rapidly, and we see a new millennium religion, by the way, replacing it.
 
 [02:13:20] Art Bell:  
 Oh. Oh.
@@ -2012,7 +2060,13 @@ Hello? Hello? Are you guys there?
 Ah, well, mostly.
 
 [02:26:35] Caller 11:  
-Okay, here you go. This is my deal. I'm a member of the 75th Fighter Squadron. I'm active duty, and right now, I heard Joe or Gerald talk a while back about the statistical significance as far as the average age in the military back during the Vietnam War was around 19. Now, in the military now, the average age is around 34, and he mentioned that most of us, or most of the military, has a life to get back to. That's true. However, it is a volunteer workforce, and I'm wondering what statistics he has to back up his statement that you know we're a lot of people are more interested in getting home back to normal life rather than defending our country.
+Okay, here you go. This is my deal. I'm a member of the 75th Fighter Squadron. I'm active duty, and right now, I heard Joe or Gerald talk a while back about the statistical significance as far as the average age in the military back during the Vietnam War was around 19. Now, in the military now, the average age is around 34.
+
+[02:26:58] Art Bell:  
+Mm-hmm.
+
+[02:26:59] Caller 11:  
+And he mentioned that most of us, or most of the military, has a life to get back to. That's true. However, it is a volunteer workforce, and I'm wondering what statistics he has to back up his statement that you know we're a lot of people are more interested in getting home back to normal life rather than defending our country.
 
 [02:27:19] Art Bell:  
 By the way, sir, where are you?
@@ -2189,7 +2243,22 @@ Daytona Beach, Florida. My name is Bill, and I'm on 1150 AM.
 Okay, Bill.
 
 [02:37:35] Caller 12 (Bill):  
-Gerald, you were talking about gold. Yes. What do you think of silver? You know, I silver fan.
+Gerald, you were talking about gold.
+
+[02:37:38] Gerald Celente:  
+Yes.
+
+[02:37:38] Caller 12 (Bill):  
+What do you think of silver?
+
+[02:37:39] Art Bell:  
+Hmm.
+
+[02:37:40] Gerald Celente:  
+You know, I
+
+[02:37:41] Caller 12 (Bill):  
+Silver fan.
 
 [02:37:42] Gerald Celente:  
 Silver has more of an industrial use, and now, for instance, look what's happening. A lot of silver used to be used, you know, in the photographic industry, and now it's digital. And if things get, you know, I'm not saying silver isn't a good play, but I like gold because of what gold stands for. And gold isn't, you know, gold. Yeah, it's used for jewelry, and you know, it goes up in that aspect as well. But you know, if things get really bad, and they might, and we think they're going to get worse rather than get better, you want to have something that's going to buy you. You hear the stories of World War II, you know these aren't fake things, and that's not ancient history. You know, a gold coin bought your way to freedom.
@@ -2315,7 +2384,13 @@ Do I equate it to what? I didn't hear the other part of it.
 The two rats jumping the ship.
 
 [02:42:31] Gerald Celente:  
-Oh, rats jumping the ship. Yes. No, no, they're not. They're not. You know, I mean, they're obviously rats. I mean, it's not only you know. It's this is a worldwide. This is a worldwide malignancy.
+Oh, rats jumping the ship.
+
+[02:42:32] Art Bell:  
+Yes.
+
+[02:42:33] Gerald Celente:  
+No, no, they're not. They're not. You know, I mean, they're obviously rats. I mean, it's not only you know. It's this is a worldwide. This is a worldwide malignancy.
 
 [02:42:44] Art Bell:  
 But yes, But what he was saying was the fact that so many CEOs are bailing out, taking their millions and running. Does that mark or delineate where things are beginning to fall apart?
@@ -2336,7 +2411,7 @@ Yes,
 They become insensitive to these stories. These are major stories. Hey, you know, Britney Spears got married and annulled in one day, and you see all the footage that CNN ran of Michael Jackson's arraignment.
 
 [02:43:58] Art Bell:  
-Ah, oh yes, ah, of course. I mean, you could not have missed it. Yes, strange.
+Ah, oh yes, ah, of course. I mean, you could not have missed it. Yes, strange times.
 
 [02:44:05] Gerald Celente:  
 Just think of that headline: Regulators allege widespread sales abuse with mutual fund industry. Well, don't you think that should be a headline story, day after day?
@@ -2351,13 +2426,19 @@ And that's why I said it's a demoralized society, and that's why there won't be 
 Okay, West of the Rockies, you're on the air with Gerald Celente. Hello.
 
 [02:44:39] Caller 15:  
-Yes, all right.
+Yes, Art.
 
 [02:44:40] Art Bell:  
 Yes.
 
 [02:44:41] Caller 15:  
-Okay, I have a question for Gerald. Yes. If you seem to think that if we pull out of these small countries and stuff like that, that they probably would leave us alone, but would they still want our monetary help?
+Okay, I have a question for Gerald.
+
+[02:44:44] Art Bell:  
+Yes.
+
+[02:44:46] Caller 15:  
+If, you seem to think that if we pull out of these small countries and stuff like that, that they probably would leave us alone, but would they still want our monetary help?
 
 [02:44:58] Gerald Celente:  
 Of course. Yeah, the business of the world is business. As I said earlier, who would have thought that the great demons of the Cold War, China and Russia, would have become the two, you know, most ardent capitalistic countries in the world? It's about money.

@@ -754,10 +754,10 @@ Coming to you from a land where it's a little after four o'clock in the afternoo
 Well, I'm ready.
 
 [02:01:13] Art Bell:  
-Okay, then here they come. Wildcard line, you are on the air with Whitley Strieber.
+Okay, then here they come. Wildcard line, you are on the air with Whitley Strieber. Hello.
 
-[02:01:18] Caller 8 (George):  
-Hello. Hi, Art, and Whitley. My name is George. I'm from Ohio, and I've been an abductee all my life. It happened to me first when I was five years old in 1951. Again, when I was 21 years old in 1967, after I just returned from Vietnam and was at a duty station in California, that experience I remember totally, and did get help with regression on the examination part. I got to say that I was scared to death when I realized where I was, and this person stepped into the light, and I saw him. I couldn't talk, but I thought, "Oh my God, I'm going to die!" And immediately, this being in my head said, "You're not going to die. You're going to be just fine. We're going to do a few things, and we're going to put you back where we found you." And my fear was completely gone; it was like it was old home week. But what I wanted to stress was, I had a very spiritual experience during this abduction, and I do have some knowledge of the subject since I'm involved, and I'm here to help if you need it, and I can email you.
+[02:01:19] Caller 8 (George):  
+Hi, Art, and Whitley. My name is George. I'm from Ohio, and I've been an abductee all my life. It happened to me first when I was five years old in 1951. Again, when I was 21 years old in 1967, after I just returned from Vietnam and was at a duty station in California, that experience I remember totally, and did get help with regression on the examination part. I got to say that I was scared to death when I realized where I was, and this person stepped into the light, and I saw him. I couldn't talk, but I thought, "Oh my God, I'm going to die!" And immediately, this being in my head said, "You're not going to die. You're going to be just fine. We're going to do a few things, and we're going to put you back where we found you." And my fear was completely gone; it was like it was old home week. But what I wanted to stress was, I had a very spiritual experience during this abduction, and I do have some knowledge of the subject since I'm involved, and I'm here to help if you need it, and I can email you.
 
 [02:02:37] Whitley Strieber:  
 Well, sure, you can. It's simple to email me. You can email me at `whitley@unknowncountry.com`. Now let's ask - let me ask you -

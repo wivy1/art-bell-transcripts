@@ -1368,10 +1368,10 @@ Okay.
 So. I
 
 [01:10:46] Art Bell:  
-Probably have some more Bob Dole. We need to give Bob Dole equal time.
+You probably have some more Bob Dole. We need to give Bob Dole equal time.
 
 [01:10:49] David John Oates:  
-Yeah, I've just. There's a little bit of a lock mode right now while it's reprocessing the sound. So for the affiliates who've joined in, let me just restate my theory once again while we're waiting for my computer to get ready.
+Yeah, I'm just in a little bit of a lock mode right now while it's reprocessing the sound. So for the affiliates who've joined in, let me just restate my theory once again while we're waiting for my computer to get ready.
 
 [01:11:01] Art Bell:  
 All right.

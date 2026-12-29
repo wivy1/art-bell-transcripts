@@ -418,10 +418,10 @@ No, but I also wanted to say, you know, I never heard that I'm chupacabra, excep
 Oh yeah.
 
 [00:37:00] Caller 6 (Barbie):  
-And but you know I listen to you every night, so. Well, how does
+And but you know I listen to you every night, so. That's really interesting.
 
-[00:37:05] Art Bell:  
-A vampire bat suck all the blood out of a goat?
+[00:37:03] Art Bell:  
+Well, how does a vampire bat suck all the blood out of a goat?
 
 [00:37:08] Caller 6 (Barbie):  
 I don't know. They don't.
@@ -790,10 +790,22 @@ All right. Well, it was a typo then.
 Yeah, I was thinking it might have been the writing on the fax or whatever. But hey, I wanted to talk to you about Ed and Richard's show.
 
 [00:46:51] Art Bell:  
-I beg your pardon, Ed.
+I beg your pardon? Ed?
 
 [00:46:52] Caller 11 (Mitch):  
-Yeah. Oh, oh, Ed, Edgar Mitchell and Richard Hoagland. Yes. Yeah. While they were speaking, and boy, I tell you, it's almost like pulling teeth with Edgar sometimes, isn't it? I mean, he's a brilliant man, but his delivery is somewhat plodding. He is a true scientist. I mean, the man is brilliant. There's no no question. He deserves his Ph.D.
+Yeah, Ed.
+
+[00:46:53] Art Bell:  
+Oh, oh, Ed, Ed Mitchell.
+
+[00:46:54] Caller 11 (Mitch):  
+Edgar Mitchell and Richard Hoagland.
+
+[00:46:55] Art Bell:  
+Yes. Mm-hmm.
+
+[00:46:56] Caller 11 (Mitch):  
+Yeah. While they were speaking, and boy, I tell you, it's almost like pulling teeth with Edgar sometimes, isn't it? I mean, he's a brilliant man, but his delivery is somewhat plodding. He is a true scientist. I mean, the man is brilliant. There's no no question. He deserves his Ph.D.
 
 [00:47:12] Art Bell:  
 Well, I think that's what Created the magic was the contrast of Hoagland, who is rapid fire. Yeah, he's a he's a laser machine gun man. Yeah, that's right. And Mitchell, who is, as you point out, plotting and very scientific and very careful with his words. It's like the rabbit in the hare, almost something like that. And yet, there was a meeting, a slow meshing of the minds that was magical to listen to.
@@ -1842,7 +1854,13 @@ Serfs.
 Serfs. Serfs. Slaves. Slaves. Slaves and serfs. Great. All right. Well, thank you. That's depressing. You know, wouldn't you think that somebody from another galaxy, another place, would have transcended the need for war, even if we haven't, even if we're still the good old warlike Americans that that we've always been? Somehow, you would think that the others would have transcended that. But I guess not. Maybe that's not true at all, and maybe the ones that do end up ruling are the most warlike of all. Klingons. Let's see, east of the Rockies, you're on the air. Good morning.
 
 [01:35:05] Caller 25:  
-Hello, Art. Hello. I was wondering if you're a ham radio operator. You must have listened down on three eight nine four five.
+Hello, Art.
+
+[01:35:06] Art Bell:  
+Hello.
+
+[01:35:06] Caller 25:  
+I was wondering if- Well, you're a ham radio operator. You must have listened down on three eight nine four five.
 
 [01:35:13] Art Bell:  
 Three eight nine four five.
@@ -1875,7 +1893,13 @@ Okay, well, you got to put the decimal in there, or we don't know what you're ta
 Every single night they're out there playing music and noise and really computer game noises, and it's just sickening. And I've written to the FCC, but they don't seem to care. A friend of mine says they've been out there for years on that frequency.
 
 [01:36:00] Art Bell:  
-Yeah. Well, the FCC has reduced its monitoring, as you know. Yeah. And so I don't know. I think the best thing to do is to sort of just shame them into good behavior.
+Yeah. Well, the FCC has reduced its monitoring, as you know.
+
+[01:36:06] Caller 25:  
+Yeah.
+
+[01:36:07] Art Bell:  
+And so I don't know. I think the best thing to do is to sort of just shame them into good behavior.
 
 [01:36:15] Caller 25:  
 Well, this is a good way to do it.
@@ -2861,14 +2885,17 @@ Well, that's all right. I can barely pronounce it myself.
 [02:28:53] Caller 38:  
 Let me ask you one question.
 
+[02:28:54] Art Bell:  
+Mm.
+
 [02:28:55] Caller 38:  
-On the radio show before you, at least where I'm at, out here in X Y Z. There was a guy called in
+On the radio show before you, at least where I'm at, out here in X Y Z. There was a guy that called in about a-
 
 [02:29:02] Art Bell:  
-About. X. Excuse me. X X Y Z.
+X, excuse me. X, X Y Z?
 
 [02:29:04] Caller 38:  
-Let me just say XYZ because I don't want to go into it.
+Let me just, let me just say XYZ because I don't want to go into it.
 
 [02:29:08] Art Bell:  
 All right.

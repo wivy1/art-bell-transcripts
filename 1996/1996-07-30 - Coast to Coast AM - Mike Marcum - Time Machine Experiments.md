@@ -1848,10 +1848,10 @@ And that instead of the police coming because you have not, obviously, you're no
 Yeah.
 
 [01:04:24] Art Bell:  
-But you may be. I mean, have you ever thought they might come
+But you may be. I mean, have you ever thought they might-
 
 [01:04:31] Mike Marcum:  
-In and help?
+Put me in the nuthouse?
 
 [01:04:33] Art Bell:  
 Well, I was going to approach it more gently, but yes. Yes. Yes.

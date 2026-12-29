@@ -2566,10 +2566,10 @@ Right.
 I mean, there's just no question about it. So, if you were in Baghdad, what would you do?
 
 [02:46:52] Caller 29 (Albert):  
-I personally would think he would be a
+I personally would think he would be a bad example.
 
 [02:46:56] Art Bell:  
-out there twisting, twisting in the wind by himself.
+Out there twisting, twisting in the wind by himself.
 
 [02:47:00] Caller 29 (Albert):  
 Exactly.

@@ -271,7 +271,13 @@ That's negative. I would never lie to you. I never lied to the American public. 
 All right, all right, all right. Good enough. I appreciate that. It's just that that's you know I would imagine our own politicians listening to this would potentially be frightened out of their socks.
 
 [00:32:03] Edward A. Dames:  
-It was extremely frightening to members of Congress that were briefed on the existence of our programs. Exactly. The heads of the Senate and the House Intelligence Committees-they were frightened to death because in a world an ideal world where there were no secrets, politicians had a very difficult time surviving in that world. They were the ones that were the most brittle.
+It was extremely frightening to members of Congress that were briefed on the existence of our programs.
+
+[00:32:07] Art Bell:  
+Exactly.
+
+[00:32:07] Edward A. Dames:  
+Specifically the heads of the Senate and the House Intelligence Committees-they were frightened to death because in a world an ideal world where there were no secrets, politicians had a very difficult time surviving in that world. They were the ones that were the most brittle.
 
 [00:32:22] Art Bell:  
 Yeah, they have a tough enough time as it is. So, if Bob Dole's campaign people came to PSI TECH and said, "Look, we're in trouble with this campaign. We've got this guy Clinton. We need to know what's going on," and they laid cash on the table at PSI TECH. Now, I know you've done work, for example, looking at Japanese car companies for American car companies.
@@ -535,10 +541,16 @@ Uh-huh. I guess you can look right to the future and left to the past. Is it pos
 We can we can get distances and yeah we can get distances in time for unknowns for instance if you give me something and you don't know what where it was what time it was fabricated what era or age we can establish.
 
 [01:00:31] Art Bell:  
-What I'm referring to though is, and we're at the bottom of the hour here. There are known events in time in the thread of time. As you look back, you can calibrate what you see. That's correct. That's what I wanted to know. We can
+What I'm referring to though is, and we're at the bottom of the hour here. There are known events in time in the thread of time. As you look back, you can calibrate what you see.
+
+[01:00:41] Edward A. Dames:  
+That's correct.
+
+[01:00:42] Art Bell:  
+That's what I wanted to know. All right.
 
 [01:00:43] Edward A. Dames:  
-Bracket the event.
+We can bracket the event.
 
 [01:00:44] Art Bell:  
 Exactly, Major. Stay right there. We'll be right back to you, Major Ed Dames. PSI TECH. Ed Dames is with me. He'll be right back.
@@ -648,7 +660,13 @@ You Know, unknown quantity, and water is going to be a real problem. So, and the
 Yeah, it's very close to what the Native Americans believe that Earth is almost a living entity, and that we have insulted Earth and continue to insult Earth, and in fact, you're saying we have insulted Earth to the degree that it's too late.
 
 [01:13:42] Edward A. Dames:  
-I think yes, that's correct. I remember once years ago, I found a pelican on the beach with it sitting very still, and a brown pelican. And I picked it up and it bit me a few times. I put it in the trunk of my car. I was felt really bad for it because it was covered with ants, small ants. Oh. And I took it to a vet, and the vet called me up and said, Hey, we dusted the pelican with it was just with a powder, an antibiotic powder, and it's fine now. It was just sick, and all of a sudden I realized that it knew to land and have those ants eat these lice that were attacking it, these mites that were attacking the bird.
+I think yes, that's correct. I remember once years ago, I found a pelican on the beach with it sitting very still, and a brown pelican. And I picked it up and it bit me a few times. I put it in the trunk of my car. I was felt really bad for it because it was covered with ants, small ants.
+
+[01:14:01] Art Bell:  
+Oh.
+
+[01:14:02] Edward A. Dames:  
+And I took it to a vet, and the vet called me up and said, Hey, we dusted the pelican with it was just with a powder, an antibiotic powder, and it's fine now. It was just sick, and all of a sudden I realized that it knew to land and have those ants eat these lice that were attacking it, these mites that were attacking the bird.
 
 [01:14:25] Art Bell:  
 Yes.
@@ -1343,7 +1361,13 @@ Yeah, I believe that there's probably going to be big changes, but I believe the
 We may be just entering a period of time that which I call the quickening that will bring faster changes, bigger changes, and we may have been through these cycles before.
 
 [02:08:13] Caller 1 (Dan):  
-Yeah, it's true. The second part, and I'll hang up and hopefully I can get your list answer to this. It revolves around the remote viewing. Yes. Have you done much research into it? I went on his page, and there's not everything is email, email, email.
+Yeah, it's true. The second part, and I'll hang up and hopefully I can get your list answer to this. It revolves around the remote viewing.
+
+[02:08:25] Art Bell:  
+Yes.
+
+[02:08:25] Caller 1 (Dan):  
+Have you done much research into it? I went on his page, and there's not everything is email, email, email.
 
 [02:08:30] Art Bell:  
 Right, that's what I understand. There's a second site. Oh, I should have mentioned that. I just talked to Keith.

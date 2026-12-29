@@ -1898,7 +1898,19 @@ Where is it you live?
 I'm in Seattle area.
 
 [02:34:39] Art Bell:  
-Oh, you're in Seattle. Yes. Oh my gracious. Yeah. Yes. By then, according to your own words, then, well, yeah. Let's hear this. Okay. So, how did you rationalize staying in Seattle?
+Oh, you're in Seattle.
+
+[02:34:41] Robert Felix:  
+Yes.
+
+[02:34:42] Art Bell:  
+Oh my gracious.
+
+[02:34:43] Robert Felix:  
+Yeah.
+
+[02:34:44] Art Bell:  
+Yes. By then, according to your own words, then, well, yeah. Let's hear this. Okay. So, how did you rationalize staying in Seattle?
 
 [02:34:52] Robert Felix:  
 Well, first, what I did is I as I got the truck and I sold stuff, and the rest I loaded into a truck and put my Jeep on a trailer and I headed off for Arizona.

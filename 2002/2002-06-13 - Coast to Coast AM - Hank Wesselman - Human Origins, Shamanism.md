@@ -726,7 +726,13 @@ And where was the plane from? Where to where?
 It was from Addis Ababa to Newark, New Jersey.
 
 [00:44:43] Art Bell:  
-Oh man! You oh oh my! Oh my God! You could convert a man in a flight like that.
+Oh man! You got- Oh, oh my!
+
+[00:44:45] Hank Wesselman:  
+Long flight.
+
+[00:44:46] Art Bell:  
+Oh my God! You could convert a man in a flight like that.
 
 [00:44:48] Hank Wesselman:  
 18 hours.
@@ -1298,7 +1304,13 @@ Yeah.
 Right. And so I don't deny the absolute possibility of creation at all. I rather lean toward it actually, but in hand with evolution.
 
 [01:14:34] Hank Wesselman:  
-Well, you know, the Polynesians have a very interesting way of looking at this. You know, you're talking to the anthropologist now. The Polynesians have a word, a sacred word, which is spelled I A O, yao. Yes. Yao. This is the sacred name, and each one of those syllables has a meaning. The syllable E, the I at the beginning, that's really symbolic of the creation, there was a creative act, and it only happened once.
+Well, you know, the Polynesians have a very interesting way of looking at this. You know, you're talking to the anthropologist now. The Polynesians have a word, a sacred word, which is spelled I A O, yao.
+
+[01:14:49] Art Bell:  
+Yes.
+
+[01:14:49] Hank Wesselman:  
+Yao. This is the sacred name, and each one of those syllables has a meaning. The syllable E, the I at the beginning, that's really symbolic of the creation, there was a creative act, and it only happened once.
 
 [01:15:04] Hank Wesselman:  
 And then, ah, the letter A, that symbolizes or stands for the subdivision of the primordial stuff, the primordial stuff out of which everything is made, into the manifested world of time and space, matter and energy, awareness, consciousness, each of the other. And the letter O, when the O function of the sacred name began to operate, it allowed humanity to create reality using divine power. It's a very interesting way of looking at this. Unfortunately, we live in a time in which human beings really seek power largely through the material world. They tended to neglect the spiritual dimension, which is all around us all the time.
@@ -1591,7 +1603,13 @@ And it was in this dark forest at night that I had a direct encounter with what 
 Can you describe it?
 
 [01:30:50] Hank Wesselman:  
-I can. I discovered in this state that my thoughts were like actions. If I wanted to look at something, I kind of floated over and I could look at it very closely. I wasn't sure what I was walking on or how I was getting around, but I was hyper aware, hyper aroused, you could say. And we'll talk about that in a few moments. In terms of some very unusual things I can do with my brain, apparently. Well, under these trees, I suddenly became aware of the fact that there was a human-like silhouette. It looked like a tall door-like form that didn't seem to have any arms or legs, with a little head on top, and it was completely black and featureless. Oh! And as I focused on it, the power sensations in my body just kept going up and up and up, and I found myself sort of picked up off the ground. And I mean, it really felt like there were searchlights flashing out of my eyes. I suppose I would have screamed if I could have screamed, but God, I couldn't do anything. I was completely and utterly paralyzed next to my wife in bed.
+I can. I discovered in this state that my thoughts were like actions. If I wanted to look at something, I kind of floated over and I could look at it very closely. I wasn't sure what I was walking on or how I was getting around, but I was hyper aware, hyper aroused, you could say. And we'll talk about that in a few moments. In terms of some very unusual things I can do with my brain, apparently. Well, under these trees, I suddenly became aware of the fact that there was a human-like silhouette. It looked like a tall door-like form that didn't seem to have any arms or legs, with a little head on top, and it was completely black and featureless.
+
+[01:31:32] Art Bell:  
+Oh!
+
+[01:31:32] Hank Wesselman:  
+And as I focused on it, the power sensations in my body just kept going up and up and up, and I found myself sort of picked up off the ground. And I mean, it really felt like there were searchlights flashing out of my eyes. I suppose I would have screamed if I could have screamed, but God, I couldn't do anything. I was completely and utterly paralyzed next to my wife in bed.
 
 [01:31:55] Art Bell:  
 We have people on this program that describe what you're describing as called something called shadow people, for better name, lack of a better name.
@@ -1915,10 +1933,10 @@ Well, I think that all of us play all of them. I you know I don't think that we 
 Well, it's another way of asking. Do you think we will make an evolutionary leap and suddenly be all warm and relatively, relatively fuzzy, or will we blow ourselves to smithereens? Right now, if you look around the world, it's looking an awful lot like the smithereens one there.
 
 [01:54:56] Hank Wesselman:  
-The smithereens scenario is definitely on the horizon, and it's getting a lot closer. And I think a lot of people are freaked out about it. I certainly am.
+The smithereens scenario is definitely on the horizon, and it's getting a lot closer. And I think a lot of people are freaked out about it. I certainly am. You know?
 
 [01:55:05] Art Bell:  
-You know, right? Exactly. When somebody comes to kill you, when the barbarians are at the gate and they have no desire but to, you know, to kill as many of you as possible, then you really have very little choice. And the more likely response, despite the hope that there would be many who would rise and have this epiphany that we're talking about, that I do believe in, it looks to me like the barbarians are here too soon.
+Right. Exactly. When somebody comes to kill you, when the barbarians are at the gate and they have no desire but to, you know, to kill as many of you as possible, then you really have very little choice. And the more likely response, despite the hope that there would be many who would rise and have this epiphany that we're talking about, that I do believe in, it looks to me like the barbarians are here too soon.
 
 [01:55:34] Hank Wesselman:  
 Yeah,
@@ -1963,10 +1981,28 @@ Yeah, yeah.
 $1 billion a day on defense.
 
 [01:56:57] Hank Wesselman:  
-Well, in terms of the object games, the military game is probably the deadliest of all the object games. Well, we're you know we're talking about it. It's really played by various grades of trained killers who are programmed to regard their craft as acceptable, even admirable. Yes. If those they kill believe in a different god or political,
+Well, in terms of the object games, the military game is probably the deadliest of all the object games. Well, we're you know we're talking about it. It's really played by various grades of trained killers who are programmed to regard their craft as acceptable,
+
+[01:57:11] Art Bell:  
+Yes.
+
+[01:57:11] Hank Wesselman:  
+Even admirable.
+
+[01:57:12] Art Bell:  
+Yes.
+
+[01:57:12] Hank Wesselman:  
+If those they kill believe in a different god or political system.
 
 [01:57:15] Art Bell:  
-Actually patriotic. Yes. Yes.
+Actually patriotic.
+
+[01:57:17] Hank Wesselman:  
+Yes.
+
+[01:57:17] Art Bell:  
+Yes. Yeah.
 
 [01:57:18] Hank Wesselman:  
 And you know history reveals that players of the military game can kill men, women, and children with boundless enthusiasm. I mean,
@@ -2026,7 +2062,13 @@ Wyrd. That's where the word weird comes from.
 Is it really?
 
 [02:03:28] Hank Wesselman:  
-Yes, it is. W y r r d. Weird. Wow. Celtic word. That's the great web that connects everything everywhere. It's the great web of life.
+Yes, it is. W y r r d. Weird.
+
+[02:03:31] Art Bell:  
+Wow.
+
+[02:03:31] Hank Wesselman:  
+Old Celtic word. That's the great web that connects everything everywhere. It's the great web of life.
 
 [02:03:38] Art Bell:  
 Is this also what scientists are now beginning to call This non-locality-I hear a lot of talk about non-locality, the concept that everything is connected to everything, and that people like remote viewers and others extract information from what they call the non-locality. It's just words for connected everything, consciousness connected.

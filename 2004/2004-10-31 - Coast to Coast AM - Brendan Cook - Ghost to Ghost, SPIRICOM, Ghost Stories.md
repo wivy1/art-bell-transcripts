@@ -1712,7 +1712,7 @@ But again, I'm not so sure how comfortable it makes me feel with the nature of w
 That-that's true. That's very true. I sure is. I listen to your program all the time, and I have a lot of questions going through my mind that I never had before. Because, like you said, well, we were Catholics, so we believed you die, you go to heaven. But so many things have happened to me that you know I know that there's an afterlife, but I think that Tony was determined to let me know.
 
 [02:23:40] Art Bell:  
-Tony did. Thank you very much for the call. Well, yes, so much disturbing about-it's so contrary to what most of us believe about the nature of death, right? We've got the-I don't know-maybe throwing purgatory some and then heaven, and then you got hell, and you've got all that stuff. But none of what we've been hearing, none from the electronic voice phenomena to the stories to any of the rest of it, would suggest that's what it is. Not to me, anyway. West of the Rockies, you're on the air. Hi.
+Tony did. Thank you very much for the call. Well, yes, so much disturbing about-it's so contrary to what most of us believe about the nature of death, right? We've got the-I don't know-maybe you could throw in purgatory some and then heaven, and then you got hell, and you've got all that stuff. But none of what we've been hearing, none from the electronic voice phenomena to the stories to any of the rest of it, would suggest that's what it is. Not to me, anyway. West of the Rockies, you're on the air. Hi.
 
 [02:24:16] Caller 19 (Sandy):  
 Hi.

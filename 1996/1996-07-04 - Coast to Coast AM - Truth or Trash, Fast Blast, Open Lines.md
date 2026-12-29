@@ -445,10 +445,10 @@ Trash, huh?
 Yeah, the story just seemed too generic, and I don't know. It didn't seem like it. I don't know. It just seemed too simple to be truth.
 
 [00:30:11] Art Bell:  
-Sometimes, of course, the simplest things are true. Where it
+Sometimes, of course, the simplest things are true. Where-
 
 [00:30:14] Caller 11:  
-Could be.
+Could, could be.
 
 [00:30:15] Art Bell:  
 Yeah. All right. All right. Thank you very much. All right. Well, they have trashed your story, Vinnie.

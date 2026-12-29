@@ -1844,13 +1844,13 @@ Okay, I appreciate the question. Now Noah was much closer to creation than we ar
 But with the closer to creation gene pool that was essentially unlimited within its kind, there's a Hebrew word called baramin there that's used. It broadly means kind. Our genetic information is limited. It's been damaged. It's decreased. So the genetic information or the gene pool is much larger. So you have no problem with twos. In fact, today in various areas of the world, I've extensively explored in Papua New Guinea. You can begin with two individuals under those conditions where they don't have all the ultraviolet radiation that we have. Two individuals, I mean two kinds, two birds or two kinds, and you don't have the accelerated damage that we have where we're exposed to more cosmic radiation. So there really isn't a problem.
 
 [02:41:01] Art Bell:  
-Papua New Guinea is not that far from an area where they have more ozone depletion than we have here. But
+Papua New Guinea is not that far from an area where they have more ozone depletion than we have here.
 
 [02:41:10] Carl Edward Baugh:  
-In well, Papua New Guinea is quite a distance from the Antarctic
+But in- well, Papua New Guinea is quite a distance from the Antarctic area.
 
 [02:41:15] Art Bell:  
-Area. Well, yeah, but it's at least got the amount of depletion we have here, if not more.
+Well, yeah, but it's at least got the amount of depletion we have here, if not more.
 
 [02:41:21] Carl Edward Baugh:  
 But they also have a tremendous factor in that they have a three-tiered rainforest.
@@ -1958,7 +1958,13 @@ Right.
 When we get to the rib proportion to the body, if we have enough of the fossil remaining, the rib section containing, of course, the lungs. Rib section is considerably small in relation to that of mammals. Oh. So we know that the lung capacity was quite small. In fact, paleontology admits now in the technical footnotes that dinosaurs did have small lungs.
 
 [02:44:22] Caller 15 (Matthew):  
-And pre-flood, you were talking about the oxygen concentration on Earth. Yes. Would that be high enough to actually poison us?
+And pre-flood, you were talking about the oxygen concentration on Earth.
+
+[02:44:27] Carl Edward Baugh:  
+Yes.
+
+[02:44:27] Caller 15 (Matthew):  
+Would that be high enough to actually poison us?
 
 [02:44:31] Art Bell:  
 No, he wasn't saying it was that much higher. He was saying the pressure was higher, but the oxygen content, I think, slightly higher. Is that correct, Doctor?

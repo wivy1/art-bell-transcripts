@@ -277,7 +277,13 @@ And you know, I also want to say that on the frog thing.
 Yes.
 
 [00:27:54] Caller 4:  
-You know, there are many prominent scientists, including a Dr. Bill Wattenburg out of KGO in San Francisco. Yes. Who do not believe that we have an ozone depletion due to something we have done, and I think that we should listen to some of these scientists before we make a judgment. You know, groups like the Sierra Club in our.
+You know, there are many prominent scientists, including a Dr. Bill Wattenburg out of KGO in San Francisco.
+
+[00:28:01] Art Bell:  
+Yes.
+
+[00:28:01] Caller 4:  
+Who do not believe that we have an ozone depletion due to something we have done, and I think that we should listen to some of these scientists before we make a judgment. You know, groups like the Sierra Club in our.
 
 [00:28:16] Art Bell:  
 Just a matter of curiosity. What does Bill think the frogs are, the deformities are due to?
@@ -1966,7 +1972,7 @@ Yes.
 One of the ways that they send out biological weapons is through rodents.
 
 [01:39:26] Art Bell:  
-That would be one way of doing it, indeed. Thank you. That would be a way of doing it. Or what about insects? I would think that would work very well, too. Wildguard line, you're on the air.
+That would be one way of doing it, indeed. Thank you. That would be a way of doing it. Or what about insects? I would think that would work very well, too. Wild Card line, you're on the air.
 
 [01:39:40] Caller 29:  
 Hello, Art Bell. Actually, my interest is a little bit different tonight. Just different angle. I'm curious to know whatever happened about the volcano in Iceland. Did it indeed flood? I mean, I didn't hear anything about it at all. I mean, I kept on top of it and a while
@@ -2056,7 +2062,7 @@ Really, I would think it would drive people away for miles.
 Yeah. Anyway, I just thought I, you know, I just wanted to throw that out into the world of Art Bell.
 
 [01:42:03] Art Bell:  
-About all I know, thank you. About Iceland, is that is as you'll well recall from all history books, where Pat Boone descended descended toward the center of the earth. Remember that? Oh my God! And it was, I believe, in a volcano, was it not? That he descended west of the Rockies. You're on the air. Hi.
+About all I know, thank you. About Iceland, is that is as you'll well recall from all history books, where Pat Boone descended descended toward the center of the earth. Remember that? That's all I know about Iceland. And it was, I believe, in a volcano, was it not, that he descended? West of the Rockies, you're on the air. Hi.
 
 [01:42:31] Caller 30 (Gordon):  
 Oh yes. This is Gordon from Enomqua.
@@ -2242,7 +2248,7 @@ Yeah, I can imagine. Yeah. Well, anyways, I think that would be a great show if 
 Sure agree with that.
 
 [01:55:08] Caller 32 (John):  
-Oh yeah, definitely. And can't believe it got on right after Charlie Liberal. Wow, how did that guy get on so often?
+Oh yeah, definitely. And can't believe I got on right after Charlie Liberal. Wow, how did that guy get on so often?
 
 [01:55:14] Art Bell:  
 Ah, it's called dialing, dialing and dialing and dialing and dialing and having a nice bank of government phones with which to dial. Remember, when you hear Charlie, those are your taxpayer dollars at work.
@@ -2592,7 +2598,13 @@ Thank you. Everybody's got questions. All right, go ahead.
 I believe it was back in June. There was a man talking about the Philadelphia Experiment, and he was planning to prove it to a group of individuals. And I'm not sure exactly who it was or what all that entailed.
 
 [02:05:20] Art Bell:  
-Well, when I was on vacation in Russia, they replayed a program by Al Bielek. Could that have been it? Turn your radio off, sir. Sir, good. Could that have been it?
+Well, when I was on vacation in Russia, they replayed a program by Al Bielek. Could that have been it? Turn your radio off, sir.
+
+[02:05:29] Caller 36:  
+Mm-hmm. It's off.
+
+[02:05:30] Art Bell:  
+Sir, good. Could that have been it?
 
 [02:05:33] Caller 36:  
 It was before you went to Russia.
@@ -3270,7 +3282,13 @@ Yeah, Art.
 Hello.
 
 [02:34:50] Caller 46:  
-Hi. Why don't we sometime have a program where we go down those paths in ideas and thoughts and talk instead of just shutting the door? You know, the drugs and the border thing about Harry Browne. Well,
+Hi. Why don't we sometime have a program where we go down those paths in ideas and thoughts and talk instead of just shutting the door? You know, the drugs and the border thing about Harry Browne.
+
+[02:35:08] Art Bell:  
+Well, I-
+
+[02:35:08] Caller 46:  
+Maybe you could have him-
 
 [02:35:09] Art Bell:  
 Well, yeah, but see, dear, there's. I like everything else about Harry Browne. So, what else do you want to talk about? I would vote for the guy if it weren't for those two very important critical items.

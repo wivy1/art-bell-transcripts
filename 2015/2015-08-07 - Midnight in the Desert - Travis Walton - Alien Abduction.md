@@ -522,7 +522,7 @@ No, they were unable to get control of me, and I was thinking of fighting my way
 Plan B. All right. Can you describe the room you were in?
 
 [00:47:24] Travis Walton:  
-It was very small, dimly lit, cramped. Not at all like depicted in the movie. It was not organic looking. It was not cluttered. Very featureless, metallic surfaces. I saw no writing or symbols. But you know, they may see in a broader spectrum of light than we do, and there may have been something
+It was very small, dimly lit, cramped. Not at all like depicted in the movie. It was not organic looking. It was not cluttered. Very featureless, metallic surfaces. I saw no writing or symbols. But you know, they may see in a broader spectrum of light than we do, and there may have been something apparent to them.
 
 [00:47:50] Art Bell:  
 That you didn't see. Yeah.

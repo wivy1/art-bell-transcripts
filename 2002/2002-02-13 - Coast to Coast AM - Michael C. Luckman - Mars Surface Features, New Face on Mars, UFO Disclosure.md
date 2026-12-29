@@ -751,10 +751,16 @@ Is an amateur astronomer, and he had been in contact with Arthur C. Clarke, and 
 All right. Well, now I'm looking at the face, and I'm about to tell the audience how to go see the face. When you first see the face, you go, "Holy crap, it's that strong!" But what you have done here, I want to ask you about this. As I launch people towards seeing this, obviously there is not this natural color on Mars. I mean, when we look at this face that I'm about to tell people how to get to, you know, it's got pigment to it. It's got yeah.
 
 [00:48:24] Michael C. Luckman:  
-We've put the pigmentation in not to change any of the contouring at all, but simply to so that people could see exactly, you know, just for purposes of making it a little bit more dramatic. The black and white image, and all right.
+We've put the pigmentation in not to change any of the contouring at all, but simply to so that people could see exactly, you know, just for purposes of making it a little bit more dramatic.
+
+[00:48:37] Art Bell:  
+Well, you've done that.
+
+[00:48:37] Michael C. Luckman:  
+The black- the black and white image, and-
 
 [00:48:39] Art Bell:  
-And now, what I want to ask you is the following: Other than the pigmentation which you've added, is there any other alteration in this photograph whatsoever?
+All right. And now, what I want to ask you is the following: Other than the pigmentation which you've added, is there any other alteration in this photograph whatsoever?
 
 [00:48:47] Michael C. Luckman:  
 No, none at all.
@@ -1333,7 +1339,13 @@ Hopefully,
 Hopefully.
 
 [01:22:33] Art Bell:  
-There are many in the UFO community, Michael, that believe there are good guys and bad guys among the Heinz 57 aliens that are out there.
+There are many in the UFO community, Michael, that believe there are good guys and bad guys-
+
+[01:22:40] Michael C. Luckman:  
+Well, I think there are good guys and bad guys.
+
+[01:22:40] Art Bell:  
+Among- among the Heinz 57 aliens that are out there.
 
 [01:22:44] Michael C. Luckman:  
 Well, I do. I don't know about the variety, the number of, you know, I don't know about that, but I do think that the majority of the beings out there are positive. But I also think there could be some absolutely vicious ones out there. You know, but on the other hand, I think that you know, looking at the overall situation that we find ourselves in, that it would make sense for us to you know attempt a contact as opposed to just not doing that.
@@ -1428,10 +1440,16 @@ Called I believe it's called Evidence. That's put together by the that's distrib
 Well, I certainly agree with that. I don't know if it's irrefutable proof, and I'm not even sure what irrefutable proof would be. Short of you know somebody landing and submitting to examination of craft and body and all the rest of that, that's irrefutable. But you know, photographs, videotape- I don't know. Irrefutable, not necessarily, in my opinion.
 
 [01:34:37] Michael C. Luckman:  
-Yeah. Well, as you know, I mean, there was an amazing incident that occurred when at the end of that tether, where instrumentation was changed, and NASA has absolutely no explanation for that at all. It happened with the tether.
+Yeah. Well, as you know, I mean, there was an amazing incident that occurred when at the end of that tether, where instrumentation was changed, and NASA has absolutely no explanation for that at all. And it happened all at the same time.
 
 [01:34:50] Art Bell:  
-The yes, the tether instrument experiment, where they laid out this tether, and they got so much more power than they expected that it literally flash burned the tether right off the spacecraft.
+Ah, the tether. The- yes, the tether instrument-
+
+[01:34:52] Michael C. Luckman:  
+Yeah.
+
+[01:34:53] Art Bell:  
+Experiment, where they laid out this tether, and they got so much more power than they expected that it literally flash burned the tether right off the spacecraft.
 
 [01:35:04] Michael C. Luckman:  
 Right.
@@ -1506,7 +1524,19 @@ Yeah. Well, sure. It could be that. But then, on the other hand, you know, you l
 You, too, then believe that we were originally created to mine gold?
 
 [01:40:29] Michael C. Luckman:  
-Ah, yeah. Well, you know, if somebody hears about the Sitchin beliefs just in those terms as their first introduction to it, it sounds will, I know, will off the wall. But no, it's, I do think that we work.
+Ah, yeah. Well, you know, if somebody hears about the Sitchin beliefs just in those terms as their first introduction to it, it sounds-
+
+[01:40:39] Art Bell:  
+Ludicrous.
+
+[01:40:39] Michael C. Luckman:  
+You know, it sounds a little-
+
+[01:40:40] Art Bell:  
+I know. Ludicrous.
+
+[01:40:40] Michael C. Luckman:  
+A little off the wall. But no, it's- I do, I do, I do think that we work.
 
 [01:40:46] Art Bell:  
 No, I have interviewed Zecharia many times, and so I know what he believes, and I know what you're saying with regarding that just that statement. But I mean, that is kind of the that is the basis of what he argues. After all,
@@ -1710,10 +1740,22 @@ It sure as hell does.
 It looks like a primitive.
 
 [01:52:15] Art Bell:  
-You know, I finally just got it now. Just now, Richard. Yeah, it's simian. Yup.
+You know, I finally just got it now. Just now, Richard.
+
+[01:52:17] Richard C. Hoagland:  
+You see it?
+
+[01:52:18] Art Bell:  
+Yeah, it's simian. Yup.
 
 [01:52:19] Richard C. Hoagland:  
-Now the reason this is so crucial, everybody, is because the message of Cydonia is the fusion of two species,
+Now the reason this is so crucial, everybody,
+
+[01:52:22] Art Bell:  
+It's true.
+
+[01:52:22] Richard C. Hoagland:  
+Is because the message of Cydonia is the fusion of two species,
 
 [01:52:27] Art Bell:  
 Right,
@@ -1869,10 +1911,10 @@ Why do you think they've done that? After all, they've said, Michael.
 Well, you know, you can come up with a you can postulate a number of different points of view on it. One might be depending on what they feel. I mean, what this thermal imaging camera equipment will be able to tell, of course, the layering and should be able to answer once and for all whether this is an artificial, whether the Cydonia face is artificial or not.
 
 [01:56:34] Art Bell:  
-Yeah, but why would they? Based on what they've said, why would they care? I mean, they have been tricks of light and shadow since the very beginning. Even stridently, adamantly poo pooing this whole thing, and now all of a sudden it's an area of high.
+Yeah, but why would they? Based on what they've said, why would they care? I mean, they have been tricks of light and shadow since the very beginning. Even stridently, adamantly poo pooing this whole thing, and now all of a sudden it's an area of high interest. How does that happen?
 
 [01:56:48] Michael C. Luckman:  
-Well, the public has demanded, you know, answers on the Cydonia face has become such a cause célèbre that I, you know, you could argue it both ways that either they want to put the thing to rest or that perhaps they want to let us in on what they perhaps may already know or highly suspect that this is the real McCoy, and that this is proof positive of a of an ancient civilization on Mars.
+Well, the public is- the public has demanded, you know, answers on the Cydonia face has become such a cause célèbre that I, you know, you could argue it both ways that either they want to put the thing to rest or that perhaps they want to let us in on what they perhaps may already know or highly suspect that this is the real McCoy, and that this is proof positive of a of an ancient civilization on Mars.
 
 [01:57:19] Art Bell:  
 And you believe,

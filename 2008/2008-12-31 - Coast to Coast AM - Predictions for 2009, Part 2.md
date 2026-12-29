@@ -1654,10 +1654,10 @@ My name is Michelle, and I'm calling from Washington State.
 Okay.
 
 [01:16:33] Caller 28 (Michelle):  
-But I'm listening on 1190 KEX, the big one on my CC radio
+But I'm listening on 1190 KEX, the big one on my CC radio.
 
-[01:16:38] Art Bell:  
-In Portland. Right.
+[01:16:37] Art Bell:  
+Oh, yes. In Portland. Right.
 
 [01:16:40] Caller 28 (Michelle):  
 Yes, longtime listener, first-time caller. So I hope I have a cute one. Now I haven't heard your voice in a long time, but I did used to keep track of you before you retired and retired and came back and retired.
@@ -3196,10 +3196,10 @@ I have heard of it. Yes, sir.
 It's a great one. Hey, I've got a hot prediction coming in.
 
 [02:23:17] Art Bell:  
-All right, number 97. Yeah,
+All right, number 97.
 
-[02:23:18] Caller 53 (Joey):  
-I think that this is going to be the year that we capture Osama bin Laden.
+[02:23:19] Caller 53 (Joey):  
+Yeah, I think that this is going to be the year that we capture Osama bin Laden.
 
 [02:23:26] Art Bell:  
 Wouldn't that be something?

@@ -183,7 +183,13 @@ You know, Einstein and his E equals M C squared.
 Right.
 
 [00:33:07] Caller 3 (Ken):  
-In effect, you can take mass and change it into energy, or you can take energy and change it into mass. Sure. That's what it means.
+In effect, you can take mass and change it into energy, or you can take energy and change it into mass.
+
+[00:33:16] Art Bell:  
+Sure.
+
+[00:33:17] Caller 3 (Ken):  
+That's what it means.
 
 [00:33:18] Art Bell:  
 Sure.
@@ -234,7 +240,19 @@ Uh huh.
 You know, so you burn a log in the fireplace, you're taking all that mass, or a little bit of mass, a
 
 [00:35:01] Art Bell:  
-Log mass. Well, let's talk larger scale. When you burn down significant portions of the rainforest, yes, you're converting quite a bit of mass. That's correct. So the two either might balance out, or on balance, we might even be shrinking.
+Log mass. Well, let's talk larger scale. When you burn down significant portions of the rainforest.
+
+[00:35:09] Caller 3 (Ken):  
+Yes?
+
+[00:35:09] Art Bell:  
+You're converting quite a bit of mass.
+
+[00:35:12] Caller 3 (Ken):  
+That's correct.
+
+[00:35:13] Art Bell:  
+So the two either might balance out, or on balance, we might even be shrinking.
 
 [00:35:19] Caller 3 (Ken):  
 Well, I doubt that because don't forget that most of the vegetation on Earth is in the ocean. It's a little hard to burn that off.
@@ -1178,7 +1196,13 @@ Well, just like that, only in today's technology.
 Yeah, only in today's technology.
 
 [01:42:02] Caller 17:  
-I had I had I had a thing or two for you. I was wondering, out of the clear blue, this has nothing to do with what you're talking about at all. But and you might run this by Richard Hoagland there when you talk to him because yeah, you know what déjà vu? Everybody talks about having déjà vu. Sure. What do you think that is?
+I had I had I had a thing or two for you. I was wondering, out of the clear blue, this has nothing to do with what you're talking about at all. But and you might run this by Richard Hoagland there when you talk to him because yeah, you know what déjà vu? Everybody talks about having déjà vu.
+
+[01:42:18] Art Bell:  
+Sure.
+
+[01:42:19] Caller 17:  
+What do you think that is?
 
 [01:42:20] Art Bell:  
 Déjà vu is simply the feeling that you have been this place before and done this thing before, whatever. Okay. So it's either a real memory or there are just things that remind you of something,
@@ -2581,7 +2605,13 @@ Well, you can send a check.
 Well, I would like to know the number where I could send the check.
 
 [02:45:36] Art Bell:  
-Well, they'll give you that. Oh. If you call that eight hundred number and say, "Give me the address where I can send the check?"
+Well, they'll give you that.
+
+[02:45:37] Caller 38:  
+Oh.
+
+[02:45:37] Art Bell:  
+If you call that eight hundred number and say, "Give me the address where I can send the check?"
 
 [02:45:41] Caller 38:  
 Okay.

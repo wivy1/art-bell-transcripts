@@ -116,8 +116,8 @@ Oh yeah, but I was talking to neighbors, and we're all saying, "Yeah, yeah, we f
 [00:15:17] Art Bell:  
 Last word I have is 6.6 from KITV.
 
-[00:15:21] Caller 2 (Janice):  
-Right. Right.
+[00:15:19] Caller 2 (Janice):  
+6.6. Right. Right.
 
 [00:15:22] Art Bell:  
 All right. Well, then you're okay.

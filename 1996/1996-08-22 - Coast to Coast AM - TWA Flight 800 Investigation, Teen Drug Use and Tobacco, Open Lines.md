@@ -1108,10 +1108,10 @@ But it is a possibility.
 Well, it is a possibility. It's a possibility that you, from down there in Texas, maybe had a relative on that plane,
 
 [01:32:11] Caller 15:  
-Which
+Which I had-
 
 [01:32:12] Art Bell:  
-I had lots of insurance. Maybe you did
+Lots of insurance. Maybe you did it.
 
 [01:32:15] Caller 15:  
 That's a possibility, also.
@@ -1357,13 +1357,13 @@ Politically enlighten.
 Politics. Politics is about pragmatism, and sometimes you can't get everything that you want in politics. Bill Clinton understood that it came down to one fact: if he did not sign this, he was probably going to get thrown out of office. Get Bob Dole in there, who was going to sign one that was even tougher than that.
 
 [01:49:05] Art Bell:  
-That was
+So-
 
 [01:49:05] Caller 19 (Charlie):  
-The two
+That was the two solutions.
 
 [01:49:06] Art Bell:  
-Solutions. So then, what you're really telling me is, Bill Clinton, without thinking twice, compromised his own principles, possibly starving children to death because I remember that kind of rhetoric from you. No,
+So then, what you're really telling me is, Bill Clinton, without thinking twice, compromised his own principles, possibly starving children to death because I remember that kind of rhetoric from you. No,
 
 [01:49:17] Caller 19 (Charlie):  
 You could say Lincoln did that when he signed the Emancipation Proclamation that didn't free all the slaves in all the states. But the thing is, he couldn't do that because if he had, other states would have joined the South, and they would have, and they would have rebounded against the United States. He didn't have a choice. That's what that's what politics is about. It's about being pragmatic and understanding that you don't sometimes get everything that you want. That's being intelligent. Because you being a right-wing extremist doesn't understand that.

@@ -534,10 +534,10 @@ It's in another universe. It may well be there. I mean, you might be immortal in
 Exactly.
 
 [01:32:23] Charles Seife:  
-But, you know, one of the things, one of the laws of information is that the universe is trying very hard to dissipate it. This is the law of entropy. That if there's information stored in a packet, the universe is trying very hard to spread out that information, destroy it. And how we avoid this universe's destructive influences by energy we consume.
+But, you know, one of the things, one of the laws of information is that the universe is trying very hard to dissipate it. This is the law of entropy. That if there's information stored in a packet, the universe is trying very hard to spread out that information, destroy it. And how we avoid this universe's destructive influence is by energy. We consume energy.
 
 [01:32:46] Art Bell:  
-Stay away from black holes.
+Stay- stay away from black holes.
 
 [01:32:47] Charles Seife:  
 Exactly. Steer clear. But so long as I mean, the reason we eat is to keep the information in ourselves intact, away from the destructive influence of nature, we keep we have this error correction mechanism that prevents errors from building up, and so by consuming energy, we defeat the universe's dissipation. But as soon as that energy consumption stops, we start losing. Our bodies decay.

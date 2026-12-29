@@ -1845,7 +1845,13 @@ Yep. But Halley's comet is largely ice, and the feeling is that while that would
 Now, then, of curiosity, should we? Let's say we detected something like this, and we said to ourselves, okay, next time around in three years next time around it's going to hit us. It would seem like a high probability. You know we can get the numbers crunch better when it gets closer, but a high probability it's going to hit us. And we had three years' warning. What could we do about it?
 
 [02:03:19] William R. Alschuler:  
-I think the best bet would probably be to try to divert it. There's an argument going on about this, but if we tried to blow it up, something that was say 10 miles in diameter disintegrated into things which were a mile in diameter, which sprayed us. That maybe some would miss us, but some would still hit. Yes. Would do major damage. So it might be a wiser course to try to implant rocket motors on the thing, or maybe to somehow put up shielded bomb explosions, which forced it to take a slightly different path and miss us altogether.
+I think the best bet would probably be to try to divert it. There's an argument going on about this, but if we tried to blow it up, something that was say 10 miles in diameter disintegrated into things which were a mile in diameter, which sprayed us. That maybe some would miss us, but some would still hit.
+
+[02:03:38] Art Bell:  
+Yes.
+
+[02:03:38] William R. Alschuler:  
+Would do major damage. So it might be a wiser course to try to implant rocket motors on the thing, or maybe to somehow put up shielded bomb explosions, which forced it to take a slightly different path and miss us altogether.
 
 [02:03:55] Art Bell:  
 And do we have the technology to accomplish that now?

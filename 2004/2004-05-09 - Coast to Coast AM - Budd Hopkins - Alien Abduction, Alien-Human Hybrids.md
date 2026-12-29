@@ -610,7 +610,19 @@ Well, not necessarily a camcorder, but a digital camera that's kind of stuck on 
 At least a digital camera, huh?
 
 [00:41:13] Caller 10 (Jason):  
-Yeah, and that way you can you could if you know that you could have your picture taken while you're doing something wrong, there'd be less chance of you actually doing because let's face it, most of everybody today lives or works under some kind of surveillance, be it a camera or you know somebody monitoring your behavior on a keyboard or something like that. Well, you know, logging in and logging out on the Internet. There's a record of what you do.
+Yeah, and that way you can you could if you know that you could have your picture taken while you're doing something wrong, there'd be less chance of you actually doing because let's face it, most of everybody today lives or works under some kind of surveillance, be it a camera or you know somebody monitoring your behavior on a keyboard or something like that.
+
+[00:41:32] Art Bell:  
+Mm. Well.
+
+[00:41:34] Caller 10 (Jason):  
+You know, logging in and logging out on the Internet.
+
+[00:41:37] Art Bell:  
+Mm-hmm.
+
+[00:41:38] Caller 10 (Jason):  
+There's a record of what you do.
 
 [00:41:41] Art Bell:  
 People who are in combat, sir, have their attention divided. I doubt that taking photographs would be I don't know real high on their list.
@@ -967,7 +979,19 @@ Right? Right, but assuming-
 They don't really want to do it, nothing happens.
 
 [01:41:03] Art Bell:  
-Right, of course, but assuming they volunteer, yeah, then you do take advantage of right. So I'd like to understand a couple of basic things about hypnosis as you know them, how really effective is hypnosis? I mean, for example, is it true or not that a person under hypnosis would always be telling you the truth, or is that incorrect?
+Right, of course, but assuming they volunteer,
+
+[01:41:06] Budd Hopkins:  
+Yeah.
+
+[01:41:06] Art Bell:  
+Then you do take advantage of-
+
+[01:41:08] Budd Hopkins:  
+Right.
+
+[01:41:09] Art Bell:  
+So I'd like to understand a couple of basic things about hypnosis as you know them, how really effective is hypnosis? I mean, for example, is it true or not that a person under hypnosis would always be telling you the truth, or is that incorrect?
 
 [01:41:33] Budd Hopkins:  
 Well, that is a complex question. Let's start with the situation that the person has a period of missing time about which they're certain. In other words, to go back to the case of the young man in England, something happened. He went to bed in one place and he woke up in another place, and he woke up, you know, six, seven, eight hours later. How? What happened in all of that time? How did he get from one place to another? I mean, you start with the existence of a gap, of a mystery, of a problem. So we know that there's something that has to be recovered. Some kind of memory has to be recovered because he has some idea where how he got from one place to another. So you're starting with something that is a fixed viable period of time that has to be really understood as to where he went. Now, in terms of a person's perceptions under hypnosis, it isn't that the person is a truth machine, but the person is reporting his or her perceptions of what's going on at the time. Now, those perceptions might be to give an example, under hypnosis, a person who is nearsighted, who goes to bed. Let's say this abduction takes place at night during sleep, and he's awakened and taken out, or she goes to bed without their glasses on, and they're in a ship. They're not going to be describing anything that they couldn't, that they would have had trouble seeing with any kind of clarity. In other words, they'll say things are hazy off in the distance there, but I can see these figures standing close to me, or something of that sort. It's not any kind of magic trip into some sort of way of perceiving things.

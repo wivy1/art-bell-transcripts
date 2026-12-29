@@ -3310,7 +3310,7 @@ My follow-up question is: if you did believe that, let's just say, then what do 
 Well, I'm going to be a crispy critter. Is there any doubt about that? I'm in the desert. I'm near Death Valley. The sun is as intense here as it gets. So I will be one of the first to, you know, probably fry.
 
 [02:29:01] Caller 26 (Nick):  
-Yeah. Well, I just wondered what you thought about that, and if it bothered you any, or if
+Yeah. Well, I just wondered what you thought about that, and if it bothered you any, or if you-
 
 [02:29:07] Art Bell:  
 I have a kind of a laissez-faire attitude about the whole thing. I mean, you know, life is short anyway.

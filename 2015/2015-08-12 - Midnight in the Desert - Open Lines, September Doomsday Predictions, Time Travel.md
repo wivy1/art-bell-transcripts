@@ -817,7 +817,13 @@ Not good against the American dollar. I think we're buying 60¢ to the dollar. I
 Yeah, you know, it's the world right now, sir. Everybody is so scared that everybody is rushing to the dollar for safety.
 
 [00:44:45] Caller 7 (Jay):  
-Yes, it seems like seems that way. Yeah. Anyway, I called about the time traveler thing.
+Yes, it seems that way.
+
+[00:44:47] Art Bell:  
+Mm-hmm.
+
+[00:44:48] Caller 7 (Jay):  
+Yeah. Anyway, I called about the time traveler thing.
 
 [00:44:52] Art Bell:  
 Oh yes. In what sense? I mean, are you claiming to be one?

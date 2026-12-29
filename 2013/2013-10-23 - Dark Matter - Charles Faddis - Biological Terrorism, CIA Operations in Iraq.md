@@ -146,7 +146,13 @@ All right. You were actually head of the CIA's Weapons of Mass Destruction Terro
 Well, I actually became head of that unit after. Well, it depends on when the beginning of the Iraq situation is. I became head of that unit 2006, I guess. But one of the reasons I became head of that unit is because I have been heavily involved with things concerning weapons of mass destruction, really throughout the bulk of my career, I had done a whole slew of things prior to that that had to do with WMD. So it was natural for me to be the guy that was put in that position.
 
 [00:32:25] Art Bell:  
-All right. Now, remember, you don't have to answer everything, but I mean, I've got to ask. Absolutely. Ultimately, we didn't find WMDs in Iraq, or some have said that they got them the hell out of Iraq and that they went to Syria. Do you know which is the case?
+All right. Now, remember, you don't have to answer everything, but I mean, I've got to ask.
+
+[00:32:29] Charles Faddis:  
+Right. Absolutely.
+
+[00:32:31] Art Bell:  
+Ultimately, we didn't find WMDs in Iraq, or some have said that they got them the hell out of Iraq and that they went to Syria. Do you know which is the case?
 
 [00:32:48] Charles Faddis:  
 So I have. I heard during my time, I spent almost a year in Iraq.
@@ -1031,7 +1037,13 @@ Yeah, I'm familiar with it.
 Yes. Is that something to be concerned about?
 
 [02:51:56] Charles Faddis:  
-Well, I think what you know, we have come. Let me take this slant on it. I said before I started working terrorism a number of years ago. These days, when we think of terrorism, we think Al Qaeda and then maybe some of the affiliated groups. That's right. That's not the definition of terrorism. That's not the world of terrorism. That it is not limited to purely Islamic extremist groups motivated by that. When I was first cutting my teeth in the world of counterterrorism, it was all working Marxist-Leninist terrorist groups, or state-sponsored, you know, Palestinian groups and guys like that, and by and large, none of those groups were motivated by religion. So we can face terrorist threats from groups that don't have anything to do with Islam or, for that matter, religion. You know, sort of end of days groups. Aum Shinrikyo, which was the sect in Tokyo years ago that actually released nerve gas in the subway, was basically one of these. You know, the end of times is here. Group, and we're going to kind of hurry us along down that road. So yeah, yeah.
+Well, I think what you know, we have come. Let me take this slant on it. I said before I started working terrorism a number of years ago. These days, when we think of terrorism, we think Al Qaeda and then maybe some of the affiliated groups.
+
+[02:52:13] Art Bell:  
+That's right.
+
+[02:52:14] Charles Faddis:  
+That's not the definition of terrorism. That's not the world of terrorism. That it is not limited to purely Islamic extremist groups motivated by that. When I was first cutting my teeth in the world of counterterrorism, it was all working Marxist-Leninist terrorist groups, or state-sponsored, you know, Palestinian groups and guys like that, and by and large, none of those groups were motivated by religion. So we can face terrorist threats from groups that don't have anything to do with Islam or, for that matter, religion. You know, sort of end of days groups. Aum Shinrikyo, which was the sect in Tokyo years ago that actually released nerve gas in the subway, was basically one of these. You know, the end of times is here. Group, and we're going to kind of hurry us along down that road. So yeah, yeah.
 
 [02:53:06] Art Bell:  
 If time runs end, we'll end it.
@@ -1334,7 +1346,13 @@ No, and I have nothing exciting to say. A, I don't know anything about it other 
 Bruce in Washington, you're on the air with Charles. Hi,
 
 [03:26:31] Caller 13 (Bruce):  
-Yes, sir. Thanks for coming back on the air. On the air, I just I've listened to you since you came on here in Seattle, and anyway, just awesome. Hey, my question has to do with I read a book called One Second After by William R. Forstchen. I think his last name is, and it has to do with the EMP attack and the use of that by terrorists against the United States. Oh yes, and then kind of a trailer. I came into the show late. Did you ask about Roswell, New Mexico?
+Yes, sir. Thanks for coming back on the air. On the air, I just I've listened to you since you came on here in Seattle, and anyway, just awesome. Hey, my question has to do with I read a book called One Second After by William R. Forstchen. I think his last name is, and it has to do with the EMP attack and the use of that by terrorists against the United States.
+
+[03:26:54] Art Bell:  
+Oh yes.
+
+[03:26:54] Caller 13 (Bruce):  
+And then kind of a trailer. I came into the show late. Did you ask about Roswell, New Mexico?
 
 [03:27:02] Art Bell:  
 No, I didn't.

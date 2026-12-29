@@ -1388,10 +1388,10 @@ That is very true.
 And the phone company, well, at least the old good, good old AT&T. Boy, were they powerful! I mean,
 
 [02:04:12] Kevin Mitnick:  
-Before deregulation in 1984, they were
+Oh, before deregulation in 1984.
 
 [02:04:14] Art Bell:  
-Like a government within a government. They were incredible.
+They- they were like a government within a government. They were incredible.
 
 [02:04:18] Kevin Mitnick:  
 And it's kind of funny to say that you know AT&T or the phone network was kind of like the hacker playground before the internet. It was how I consider hacking also is like you think about Star Trek, you know, going where no man has gone before, exploring space. Well, in the hacker mindset, it's the network, you know, is the universe, and you're exploring, not you know, to do dastardly deeds, but because you're interested. How do things work? What's out there?

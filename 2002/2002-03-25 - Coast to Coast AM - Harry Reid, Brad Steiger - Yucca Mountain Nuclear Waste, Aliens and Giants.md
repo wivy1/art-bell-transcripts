@@ -638,7 +638,7 @@ Well, you know that's now that it's what you know 30 some years later. I see tha
 Yeah, but other than my program, Brad, some other programs perhaps like it, the work you do, and some others do. I mean, we're still a very tiny minority, right? And so, the larger picture is that if that's the message, it's not being received. And/or if it is being received, it's not being acted on. In other words, the world is going straight down a technological, perhaps even suicidal path.
 
 [01:14:24] Brad Steiger:  
-See, I
+See, I, I-
 
 [01:14:25] Art Bell:  
 At a million miles an hour.
@@ -803,13 +803,13 @@ I think we have to think about that. That we were hoping the special would be 90
 So unfortunately, Bigfoot suffered on the cutting room floor when he had to go to an hour.
 
 [01:27:46] Brad Steiger:  
-But we did get the E.T.s in there and the possibility. And Alex Hamilton Brown, who put this together, went to Russia and Israel and recorded some recent sightings there where giants had been seen, close encounter situation after UFO touchdowns. But yes, I think we have to at least consider
+But we did get the E.T.s in there and the possibility. And Alex Hamilton Brown, who put this together, went to Russia and Israel and recorded some recent sightings there where giants had been seen, close encounter situation after UFO touchdowns. But yes, I, I think we have to at least consider-
 
 [01:28:09] Art Bell:  
 The possibility.
 
 [01:28:10] Brad Steiger:  
-Yeah, yeah, the possibility that there's some link up, and that some of these skeletal remains might be more Sasquatch, Bigfoot type creatures than. But again, they are probably hominids. I mean, they are certainly.
+That there should be- Yeah, yeah, the possibility that there's some link up, and that some of these skeletal remains might be more Sasquatch, Bigfoot type creatures than. But again, they are probably hominids. I mean, they are certainly.
 
 [01:28:28] Art Bell:  
 Did anything like this, Brad, survive the great flood? In other words, there were the Nephilim, and God was very upset about all that, and flooded everything. And Noah took off of you know what was left that was clean that could reproduce, and you know that whole story. Right. So how would the giants have survived?

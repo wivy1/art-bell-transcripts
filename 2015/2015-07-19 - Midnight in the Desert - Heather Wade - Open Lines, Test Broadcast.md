@@ -232,10 +232,22 @@ You know, they are fragile things. And you remember that, you know, five or so y
 Oh, I don't remember that day. Actually, most of my phones that have gone off third floor, they're toast.
 
 [00:28:38] Caller 2 (James):  
-Oh,
+Oh, you still there?
 
-[00:28:38] Art Bell:  
-You still there? I haven't had one go in the toilet yet. Hello. Hello. Yes, it looks like we somehow lost connection.
+[00:28:39] Art Bell:  
+I haven't had one go in the toilet yet.
+
+[00:28:40] Caller 2 (James):  
+Hello?
+
+[00:28:41] Art Bell:  
+Hello?
+
+[00:28:43] Caller 2 (James):  
+Hello?
+
+[00:28:44] Art Bell:  
+Yes, it looks like we somehow lost connection.
 
 [00:28:47] Caller 2 (James):  
 I think I've lost one.
@@ -943,9 +955,15 @@ You know, it is a big planet, Art, and there's got to be places that civilizatio
 Well, they claim Bigfoot's still out there, right?
 
 [01:05:26] Heather Wade:  
-They do, and some people even claim that Bigfoot could be Neanderthal, maybe.
+They do, and some people even claim that Bigfoot could be Neanderthal?
 
 [01:05:33] Art Bell:  
+Mhm.
+
+[01:05:33] Heather Wade:  
+Maybe.
+
+[01:05:34] Art Bell:  
 Mhm. Absolutely. All right, let's do it. Brighton, Michigan, I believe you are on midnight. Hello.
 
 [01:05:40] Caller 8 (Nathan):  
@@ -1831,10 +1849,10 @@ Yeah, I do. I do now.
 Okay. I said you knew where I was. Why? Because of the caller ID, I guess, right?
 
 [01:56:46] Art Bell:  
-Yes. Yes, I do. Some rudimentary caller ID here. So yes. Yes.
+Yes. Yes, I do have some rudimentary caller ID here. So yes.
 
 [01:56:50] Caller 15:  
-I talked to you once before. I got through a long time ago when you were on Westwood One yet, and so I wanted to talk to you again, and thank you for coming back. This is great. You have charisma on the air like no other broadcaster.
+Yes. I talked to you once before. I got through a long time ago when you were on Westwood One yet, and so I wanted to talk to you again, and thank you for coming back. This is great. You have charisma on the air like no other broadcaster.
 
 [01:57:08] Art Bell:  
 Oh, thank you.

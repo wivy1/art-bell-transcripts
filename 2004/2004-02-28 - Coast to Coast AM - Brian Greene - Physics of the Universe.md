@@ -1493,7 +1493,13 @@ No, not necessarily. They're all, again, things which I think are beyond the bou
 That you can prove,
 
 [01:56:12] Brian Greene:  
-That I can see, that I can reproduce in the laboratory.
+That I can see,
+
+[01:56:13] Art Bell:  
+Mm-hmm.
+
+[01:56:13] Brian Greene:  
+That I can reproduce in the laboratory.
 
 [01:56:15] Art Bell:  
 Mm-hmm. Okay, now let's jump to IBM for a second. They did make some remarkable-I thought it was remarkable-discovery about I forget whether it was a molecule of light or a molecule, some something or another that was in two places at one time. Right?

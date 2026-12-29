@@ -1490,7 +1490,13 @@ Hi, welcome. Welcome back. Glad to have you back on your show.
 Thank you.
 
 [02:24:53] Caller 16 (Bill):  
-Hi, Linda. Hi, this is Bill in West Hartford, Connecticut. I'm an amateur astronomer, amateur scientist, and I have a question for you about the crop circles and about the lights that have been observed by a few people. And you mentioned the hypothesis of what they might be these certain lights that that seem to have expelled the nodes on the crop circles as well as made the crop circles in general. My question is, on the one hand, you say that possibly, answer may be these. They may be wavelengths or frequencies from some kind of a dimension, another dimension, whatever that may be. That's the correct scientific statement. Then you say they may be angels. Well, I don't know what an angel is. How can that be a scientific statement?
+Hi, Linda. Hi, this is Bill in West Hartford, Connecticut. I'm an amateur astronomer, amateur scientist, and I have a question for you.
+
+[02:24:59] Linda Moulton Howe:  
+Yeah.
+
+[02:25:00] Caller 16 (Bill):  
+About the crop circles and about the lights that have been observed by a few people. And you mentioned the hypothesis of what they might be these certain lights that that seem to have expelled the nodes on the crop circles as well as made the crop circles in general. My question is, on the one hand, you say that possibly, answer may be these. They may be wavelengths or frequencies from some kind of a dimension, another dimension, whatever that may be. That's the correct scientific statement. Then you say they may be angels. Well, I don't know what an angel is. How can that be a scientific statement?
 
 [02:25:33] Linda Moulton Howe:  
 No, I-

@@ -1075,10 +1075,25 @@ Yeah, I mean, this is you know, this is we can't prove this. You know, we don't 
 That'd be my bet. Wildcard line, Diana from California. You're on with Lynne.
 
 [02:11:54] Caller 11 (Diana):  
-Hello. I am so happy to be on with both Art and Lynne. Oh my gosh. So excited. Lynne! I read your book, The Field. Excellent book, excellent. Thank you. And I was kind of laughing about you saying that reality not set in stone. That's pretty much what I would tell my now ex husband when he couldn't find his keys, and he tried to tell me, "You know, I used him to open the door." And I'm going, "No, no, I don't. And you can't tell me I do because you know you can't change reality now because it's already set." But a friend of mine does actually work weather, and she also affects machinery. In fact, lately when she goes into the bank or the post office or the DMV, lately the machine and you know the monitor in front of the people that she goes up to, it goes blank, and she's like, "Hope they don't notice it's me." And she really works the weather too. I don't know if you know about two years ago in Indiana where they weren't going to have any snow for Christmas, and then they ended up with the biggest blizzard they'd had in recorded history.
+Hello. I am so happy to be on with both Art and Lynne. Oh my gosh. So excited. Lynne! I read your book, The Field. Excellent book, excellent. Thank you. And I was kind of laughing about you saying that reality not set in stone. That's pretty much what I would tell my now ex husband when he couldn't find his keys, and he tried to tell me, "You know, I used him to open the door." And I'm going, "No, no, I don't. And you can't tell me I do because you know you can't change reality now because it's already set." But a friend of mine does actually work weather, and she also affects machinery. In fact, lately when she goes into the bank or the post office or the DMV, lately the machine and you know the monitor in front of the people that she goes up to, it goes blank, and she's like, "Hope they don't notice it's me." And she really works the weather too. I don't know if you know about two years ago in Indiana where they weren't going to have any snow for Christmas.
+
+[02:13:05] Lynne McTaggart:  
+Mm-hmm.
+
+[02:13:06] Caller 11 (Diana):  
+And then they ended up with the biggest blizzard they'd had in recorded history.
 
 [02:13:10] Lynne McTaggart:  
-Wow. Yeah, it's I mean it's quite amazing. There's you know there are it stands to reason that if people can if they show in the laboratory that people can affect bacteria or they can affect you know a plant or whatever that why not affect the weather? You know, it needs a study. Well, of course, there's been this one little study that Roger Nelson did, showing around Princeton there was always sun around graduation day, and he actually did a study comparing the weather in Princeton with surrounding areas on graduation, and he felt it was just the good wishes of everybody hoping for a really nice day around graduation that did it. And there certainly was almost like a mental umbrella that covered Princeton at the time.
+Wow.
+
+[02:13:10] Art Bell:  
+There you go.
+
+[02:13:11] Caller 11 (Diana):  
+Yeah.
+
+[02:13:11] Lynne McTaggart:  
+It's- I mean, it's quite amazing. There's you know there are it stands to reason that if people can if they show in the laboratory that people can affect bacteria or they can affect you know a plant or whatever that why not affect the weather? You know, it needs a study. Well, of course, there's been this one little study that Roger Nelson did, showing around Princeton there was always sun around graduation day, and he actually did a study comparing the weather in Princeton with surrounding areas on graduation, and he felt it was just the good wishes of everybody hoping for a really nice day around graduation that did it. And there certainly was almost like a mental umbrella that covered Princeton at the time.
 
 [02:14:02] Art Bell:  
 Well, how safe would it be if humanity really does discover that even singular intention, a single person, can affect the weather as an example, it's already chaotic enough, Lynne. Maybe this power should not be in the hands of individuals. That's a little worrisome. If indeed individuals have as much power as a million people, which I, which by the way I doubt.

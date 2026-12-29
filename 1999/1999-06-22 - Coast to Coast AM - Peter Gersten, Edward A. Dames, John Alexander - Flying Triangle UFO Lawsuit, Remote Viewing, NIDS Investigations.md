@@ -500,7 +500,13 @@ Exactly. Yeah.
 So something like that could get out of control.
 
 [00:28:51] Peter Gersten:  
-Yeah. Well, that's you know, this is maybe a first step in not having that happen. Actually, I was gonna- You want to know? I was gonna subpoena a third person, Dr. Michael Wolf, but through different sources, I put out that I wanted to speak to him. He spoke to me, and we eliminated the need for him to be served with a subpoena.
+Yeah. Well, that's you know, this is maybe a first step in not having that happen.
+
+[00:28:56] Art Bell:  
+Mm-hmm.
+
+[00:28:57] Peter Gersten:  
+Actually, I was gonna- You want to know? I was gonna subpoena a third person, Dr. Michael Wolf, but through different sources, I put out that I wanted to speak to him. He spoke to me, and we eliminated the need for him to be served with a subpoena.
 
 [00:29:14] Art Bell:  
 So what do you know?

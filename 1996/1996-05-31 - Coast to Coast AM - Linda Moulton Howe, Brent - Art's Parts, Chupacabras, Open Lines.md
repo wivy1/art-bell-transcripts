@@ -686,8 +686,11 @@ Right.
 [01:13:58] Linda Moulton Howe:  
 That has to be manufactured.
 
+[01:14:00] Art Bell:  
+Right.
+
 [01:14:00] Brent:  
-Right. Right.
+Right.
 
 [01:14:01] Linda Moulton Howe:  
 So that right there, anything that is coming up to what is known as 1100 aluminum or four nines aluminum, separates it away from anything that would be found naturally on the earth. And when you get into that category, whether it was a Zeta Reticuli or a Epsilon Eridani or a system in another galaxy, and they produced 99.999 aluminum, it's going to be the same element, whether it's on the Earth in this solar system or any other planetary system.
@@ -918,10 +921,16 @@ So these are not typical dog attacks at all, are they?
 No, no, and this is now going by a veterinarian's examination of several animals, ranging from birds to rabbits to goats. The holes are well defined. I've seen the photographs and the videotape myself. The punctures have ranged on an average of three-quarters of an inch by a quarter of an inch, and then there are these other strange ones, like the four-inch long. Well, there's no known fang that is a would make a four-inch straight tunnel from the lower jaw into the brain, as the doctor Soto said. What could make this kind of a penetrating hole and not leave any hemorrhaging along the root of it, these are the kinds of anomalies that we don't understand. And when you then go to the fact that people in Puerto Rico and Mexico and in further geographic areas are describing a creature that sounds similar, I think you also have to give some deference to those large now numbers of eyewitness testimony.
 
 [01:32:38] Art Bell:  
-All right, west of the Rockies, you're on the air with Linda Moulton Howe. Hello,
+All right, west of the Rockies, you're on the air with Linda Moulton Howe. Hello.
 
 [01:32:41] Caller 4:  
-Art. Hi, I'm with 1190 KEX in Oregon.
+Hello, Art.
+
+[01:32:42] Art Bell:  
+Hi.
+
+[01:32:42] Caller 4:  
+I'm with 1190 KEX in Oregon.
 
 [01:32:44] Art Bell:  
 Yes,
@@ -2124,16 +2133,22 @@ Good night. The passing of Timothy Leary, and I'm sorry, we were in the process 
 Hello.
 
 [02:48:58] Art Bell:  
-Yes, sir. Yes, you're on the air.
+Yes, sir.
+
+[02:48:58] Caller 30:  
+Yeah, Art?
+
+[02:48:59] Art Bell:  
+Yes, you're on the air.
 
 [02:49:00] Caller 30:  
 Oh. Turn that off.
 
 [02:49:03] Art Bell:  
-Turn yes. Yeah,
+Turn- Yes, turn-
 
 [02:49:04] Caller 30:  
-I'm at work right now.
+Yeah, I'm at work right now.
 
 [02:49:05] Art Bell:  
 All right.
@@ -2145,7 +2160,13 @@ I was just going to ask you about the Roswell incident.
 Yes.
 
 [02:49:10] Caller 30:  
-Did you see that Star Trek episode, the Deep Space Nine? No one that aired.
+Did you see that Star Trek episode, the Deep Space Nine?
+
+[02:49:12] Art Bell:  
+No.
+
+[02:49:12] Caller 30:  
+The one that aired-
 
 [02:49:14] Art Bell:  
 No, I don't watch Deep Space Nine.
@@ -2235,7 +2256,13 @@ Okay. Have you seen Karate Kid Part Two?
 I have seen portions of it. Yes.
 
 [02:52:46] Caller 32 (Matt):  
-Okay. I just met the young lady that was in the storyline over in Okinawa where yes the Karate Kid meets. I one of my favorites. I was wondering if anybody knew of any other kind of work she's ever done, any other movies or anything. Because
+Okay. I just met the young lady that was in the storyline over in Okinawa where-
+
+[02:52:54] Art Bell:  
+Yes.
+
+[02:52:54] Caller 32 (Matt):  
+The Karate Kid meets. I one of my favorites. I was wondering if anybody knew of any other kind of work she's ever done, any other movies or anything. Because
 
 [02:53:03] Art Bell:  
 Well, let us ask.
@@ -2538,7 +2565,13 @@ And when you've got women and children in there, if you're a real man, you get t
 Well, I mean, I heard that they had already taken one man into custody and had tortured him and everything. Did you hear that?
 
 [03:06:33] Art Bell:  
-Yes, I've heard that. Yeah. Yeah. I don't know if I believe that. I don't think the FBI actually tortures people.
+Yes, I've heard that.
+
+[03:06:34] Caller 38:  
+Yeah.
+
+[03:06:34] Art Bell:  
+Yeah. I don't know if I believe that. I don't think the FBI actually tortures people.
 
 [03:06:39] Caller 38:  
 Okay. Well, thanks.

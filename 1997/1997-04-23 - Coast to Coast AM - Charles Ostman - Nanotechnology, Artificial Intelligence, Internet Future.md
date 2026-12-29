@@ -77,7 +77,7 @@ And I understand this. I mean, before the internet days, people would travel aro
 Well, tell us.
 
 [00:10:40] Charles Ostman:  
-Because I visualize a realm in where experiential conveyance becomes the methodology by which education, marketing, the interaction between other people throughout the world. Right now we have something called Virmal, which is a virtual reality modeling language that allows us to have interactive 3D environments come through the wire and appear on your computer screen or screens.
+Because I visualize a realm in where experiential conveyance becomes the methodology by which education, marketing, the interaction between other people throughout the world. Right now we have something called Virmal, which is a virtual reality modeling language that allows us to have interactive 3D environments come through the wire and appear on your computer screen or TV set.
 
 [00:11:00] Art Bell:  
 Right. Right.
@@ -871,10 +871,10 @@ Sure.
 On the wild card line, you're on the air with Charles Ostman. Hi.
 
 [01:21:10] Caller 1:  
-Hello. Hello.
+Hello.
 
-[01:21:12] Art Bell:  
-Where are you?
+[01:21:11] Art Bell:  
+Hello. Where are you?
 
 [01:21:13] Caller 1:  
 I'm in Davis, California.
@@ -907,7 +907,13 @@ Actually, his writings. If you read his writings, they're very thoughtful.
 Sure, I understand. I can appreciate. I'm not putting someone down for having an alternative perspective. Quite the opposite. And I might point out as well that up until recently, or one time ago actually, there was a group called the Assembler Multitude, founded by a gentleman by the name of Ted Kaler, who's a very wonderful, extraordinarily bright guy.
 
 [01:23:22] Art Bell:  
-Okay, well, listen, we're moving a little bit away from your question. Okay. The answer, I think, ma'am, are you still there?
+Okay, well, listen, we're moving a little bit away from her question.
+
+[01:23:25] Charles Ostman:  
+Okay.
+
+[01:23:26] Art Bell:  
+The answer, I think, ma'am, are you still there?
 
 [01:23:28] Caller 1:  
 Yeah.
@@ -1606,7 +1612,7 @@ That's pretty much correct. Yeah.
 All right. Wildcard line. You're on the air with Charles Ostman. Hi.
 
 [01:49:26] Caller 9 (JC):  
-Hi. Yes. Good evening. Thanks for taking my call.
+Yes. Good evening. Thanks for taking my call.
 
 [01:49:28] Art Bell:  
 Yes, sir. Where are you?

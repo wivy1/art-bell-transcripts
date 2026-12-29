@@ -930,7 +930,13 @@ And I'm sure, if he should pass away for some reason, you would call and claim a
 I'd just be celebrating. That's all.
 
 [01:14:39] Art Bell:  
-Oh God! See, you know, I'd be celebrating. That's terrible. Oh, yes. You know, so you tried to find a way around the political assassination thing.
+Oh God! See, you know, I'd be celebrating. That's terrible.
+
+[01:14:43] Caller 22 (Sally):  
+Oh, it is.
+
+[01:14:44] Art Bell:  
+So, you know, so you tried to find a way around the political assassination thing, and-
 
 [01:14:50] Caller 22 (Sally):  
 Oh

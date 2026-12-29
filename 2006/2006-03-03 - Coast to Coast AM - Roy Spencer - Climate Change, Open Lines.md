@@ -347,10 +347,10 @@ Right, right. Yeah, it's you know for a long time there's been this issue that t
 Yes.
 
 [00:35:08] Roy Spencer:  
-And the conclusion from a panel of people that are working on this, and I can't say too much, is basically going to back off on that quite a bit and say that it
+And the conclusion from a panel of people that are working on this, and I can't say too much, is basically going to back off on that quite a bit and, and say that-
 
 [00:35:19] Art Bell:  
-Is consistent.
+It is consistent.
 
 [00:35:20] Roy Spencer:  
 Yeah, well, to within you know our ability to measure these things, you know, there's errors in every kind of measurement, whether it's the surface thermometers or satellite data. So within our ability to measure these things, you know, they're probably not inconsistent.
@@ -779,10 +779,10 @@ Oh.
 No, I no, I I have definite feelings about policy, and that is, let's see if I can put it in a nutshell. In order to solve this energy problem, to where we have energy sources that don't produce a lot of carbon dioxide, it is going to take research and development. It is going to take technological advancement. Which countries of the world can afford that? It's the countries that have built enough wealth to where we can invest the money into that. Now, my feeling of current legislation about restricting CO2 production; those things are going to hardly put a dent in the problem, but they are going to hurt the economies and therefore hurt our ability to do research and development to find the to finally solve these problems about how we're going to solve our energy needs in the next 50 to 100 years.
 
 [01:08:42] Art Bell:  
-Isn't that though kind of a negative feedback situation? In other words, that the size of the problem is so gigantic that, from your point of view, what we're doing right now is just virtually insignificant in moving towards solving it. So we aren't
+Isn't that though kind of a negative feedback situation? In other words, that the size of the problem is so gigantic that, from your point of view, what we're doing right now is just virtually insignificant in moving toward solving it. So-
 
 [01:08:58] Roy Spencer:  
-Going to solve it until we develop energy technologies that are much cleaner. For instance, there are a couple of coal-fired power plants that are working now. I think one is in Texas, one is in North Dakota, that removes most of the carbon dioxide during the burning of coal. It's called a clean coal technology, and then they just pump the carbon dioxide back into the ground. So that's one possibility. And then you've heard about hydrogen, and that technology is actually farther out than I think most people realize. There are too many technical problems with it. Not the least of which is you know where do you get the hydrogen? It doesn't occur naturally. You have to make it, and that takes energy.
+We aren't going to solve it until we develop energy technologies that are much cleaner. For instance, there are a couple of coal-fired power plants that are working now. I think one is in Texas, one is in North Dakota, that removes most of the carbon dioxide during the burning of coal. It's called a clean coal technology, and then they just pump the carbon dioxide back into the ground. So that's one possibility. And then you've heard about hydrogen, and that technology is actually farther out than I think most people realize. There are too many technical problems with it. Not the least of which is you know where do you get the hydrogen? It doesn't occur naturally. You have to make it, and that takes energy.
 
 [01:09:41] Art Bell:  
 Well, isn't that true of most of these? In other words, even even solar panels, in mass, take energy to produce. It's oh, it's almost always going to take energy. It seems like.
@@ -2236,10 +2236,10 @@ And it's taken a long time. In another couple of thousand years, this place migh
 Well, it might, or it might be in runaway climate change, and that would be my vote. I think that we're getting close to, and I realize that I buy into some of the you know fringeier theories, although it's not as fringe as it was. I buy into this feedback thing. To me, it makes sense. That it feeds upon itself. Come on, think about it. If the top, what eighth, seventh, sixth of the world is ice, whatever it is. It reflects. It's white. It reflects the heat from the sun, and therefore it is not absorbed. When that ice begins a melting cycle, that cycle has to feed, has to feed on itself as the ice becomes no longer white and becomes water. It's dark. It then absorbs heat. So you've got a lot more heat going into the earth, going into the water, and remember the water is the major a conduit for carrying these different temperature currents about the globe. Right. Anyway, it feeds on itself. It's a feedback cycle. It's what we were talking about with Doctor Spencer. So the more it happens, the more it happens. The more ice melts, the more the heat can be absorbed, and the least amount of heat or a lesser amount of heat will be reflected. Duh. International line, you're on the air. Hello.
 
 [02:20:32] Caller 23:  
-Having you on the line is like, geez, what do I want to talk with New World Order? I definitely agree, though, that the humans' role in crushing the earth-we're definitely playing a role in raping the land. Like, come on, how could we not? But my biggest beef, I guess, in life, really, in everything, in all of my existence, seems to be this Christian nation that I'm stuck in. And just my comment is like, the book is dead. Hopefully, the next time we come around, we can lose all the religious aspects of it and focus a little more on the land. That what
+Having you on the line is like, geez, what do I want to talk with New World Order? I definitely agree, though, that the humans' role in crushing the earth-we're definitely playing a role in raping the land. Like, come on, how could we not? But my biggest beef, I guess, in life, really, in everything, in all of my existence, seems to be this Christian nation that I'm stuck in. And just my comment is like, the book is dead. Hopefully, the next time we come around, we can lose all the religious aspects of it and focus a little more on the land. That-
 
 [02:21:06] Art Bell:  
-Do you what do you think would happen in our world? What different kind of world we would have, sir, if we had no religion?
+What do you, what do you think would happen in our world? What different kind of world we would have, sir, if we had no religion?
 
 [02:21:17] Caller 23:  
 Oh, paradise! Paradise for starters is little things, is like respecting a tree, maybe not eating meat. People that eater like eating meat four or five times a week. Like I just think so much comes with it. Like it's here for us. This is this. You know, it's normal to eat meat. No, it's not.

@@ -1238,7 +1238,7 @@ Uh-huh.
 I felt there was a lot of drugs, a lot of drunkenness, a lot of fooling around, and that Kennedy never swam across the channel, I don't think he was responsible, but I do think that the whole story was, you know, doctored up
 
 [01:24:11] Art Bell:  
-To be much milder.
+To be much milder. That's interesting.
 
 [01:24:13] Joseph DeLouise:  
 Yeah, we had to make it much milder because what I said, you know, I could have been arrested, but years later proved out that I was right.
@@ -2878,7 +2878,7 @@ It does take a lot of people to make the world
 Right, and you can't change it. The world will always be the same: good things, bad things. This one reason I tell people: a lot of bad things that happen to you are the good things once they turn around.
 
 [02:46:02] Art Bell:  
-That
+That, of course, is true.
 
 [02:46:02] Joseph DeLouise:  
 Remember, I had a lady come to me, and I told her I feel real good with your job. I feel a raise. Well, she called me up three weeks later. She says I got fired. You were absolutely wrong. About a month and a half later, she calls me up. Joseph, you were right. I got a different job. It's better. I'm making more money. And I said, Well, you know, yeah, but

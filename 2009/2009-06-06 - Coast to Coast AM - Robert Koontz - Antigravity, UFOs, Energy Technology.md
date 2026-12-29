@@ -760,10 +760,22 @@ Well, you do an experiment where there are gauge where you can engineer gauge tr
 Okay.
 
 [01:54:55] Robert Koontz:  
-I believe in energy conservation. I'm not saying that the violate these free energy devices violate energy conservation. I use energy conservation. I wouldn't know what to do without energy and momentum conservation. But with these experiments, when they gain one unit of energy, they also generate at the same time one unit of negative energy, so that the total energy is constant. You see what I mean?
+I believe in energy conservation. I'm not saying that the violate these free energy devices violate energy conservation. I use energy conservation. I wouldn't know what to do without energy and momentum conservation. But with these experiments, when they gain one unit of energy, they also generate at the same time one unit of negative energy, so that the total energy is constant.
+
+[01:55:24] Art Bell:  
+Mm-hmm.
+
+[01:55:25] Robert Koontz:  
+You see what I mean?
 
 [01:55:27] Art Bell:  
-Yes. I think I do.
+Yes.
+
+[01:55:28] Robert Koontz:  
+Okay.
+
+[01:55:28] Art Bell:  
+I think I do.
 
 [01:55:29] Robert Koontz:  
 You, if you gain energy, means the energy conservation tells us the energy is constant. So if we gain a unit of positive energy, then there's got to be a unit of negative energy produced at the same time. It's as simple as it gets.

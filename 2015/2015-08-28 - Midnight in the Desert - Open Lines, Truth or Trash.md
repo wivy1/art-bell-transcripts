@@ -282,10 +282,10 @@ What is your name again? First name.
 Johnny.
 
 [00:14:13] Art Bell:  
-Johnny. Okay, Johnny. You are now juror number one.
+Johnny. Okay, Johnny. You are now juror number one, okay?
 
 [00:14:18] Caller 8 (Johnny):  
-Okay. Sure.
+Sure.
 
 [00:14:19] Art Bell:  
 Hold tight. All right. I'm going to this call and say hello there. What is your first name?
@@ -843,7 +843,7 @@ So, my story, it involves a bit of rock and roll. The first time I ever got on a
 Really?
 
 [00:35:27] Caller 17 (Sandra):  
-Yes. So you have to imagine.
+Yes. So you have to imagine this is my-
 
 [00:35:30] Art Bell:  
 No, no, wait a minute. You were on an airplane, right?
@@ -1875,10 +1875,10 @@ Yeah, yeah. All right. I, you know, don't know what to do with that. Oh God. Let
 Hello.
 
 [01:07:17] Art Bell:  
-Ralph, turn your device off.
+Ralph, turn, turn your device off.
 
 [01:07:20] Caller 29 (Ralph):  
-I turn it off.
+I'm turning it off.
 
 [01:07:22] Art Bell:  
 Okay.

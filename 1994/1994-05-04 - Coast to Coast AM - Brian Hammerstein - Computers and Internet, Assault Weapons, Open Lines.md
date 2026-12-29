@@ -1847,13 +1847,13 @@ You can't do it.
 Well, I mean, you probably will be able to somewhere.
 
 [01:43:51] Art Bell:  
-Well, not
+Well, not legally.
 
 [01:43:52] Caller 20 (Jerry):  
-Legally.
+Illegally.
 
 [01:43:53] Art Bell:  
-Legally. Oh, illegally. Illegally. All right. Yes.
+Oh, illegally. Illegally. All right. Yes.
 
 [01:43:55] Caller 20 (Jerry):  
 All right. Then you're caught with it, right?
@@ -2091,10 +2091,16 @@ All right. Well, then you. Thanks for the call, sir. But you can't argue. Look, 
 Ah, no.
 
 [01:56:43] Art Bell:  
-Okay. That's all I'm taking on this line. Thank you very much for the call. If you believe in the assault ban, if you want the assault ban, if you think these are killer weapons that shouldn't be around, call me at area code 702-727-1222. Hello there. Do you believe in the assault ban? Hello there. Hello.
+Okay. That's all I'm taking on this line. Thank you very much for the call. If you believe in the assault ban, if you want the assault ban, if you think these are killer weapons that shouldn't be around, call me at area code 702-727-1222. Hello there. Do you believe in the assault ban? Hello there.
 
-[01:57:05] Caller 25:  
-Yes. No, I don't believe in the assault ban.
+[01:57:04] Caller 25:  
+Hello.
+
+[01:57:05] Art Bell:  
+Yes.
+
+[01:57:06] Caller 25:  
+No, I don't believe in the assault ban.
 
 [01:57:07] Art Bell:  
 Okay. Well, thanks for the call. Then that's all I'm taking on that line. People who believe in the assault ban. Area code 702-727-1222. If you believe in the assault ban, I'm dogmatic about this. We're just going to hang in there. Hello there. Do you believe in the assault ban?
@@ -3406,8 +3412,14 @@ Hello.
 [02:46:16] Art Bell:  
 Hello. Hello.
 
+[02:46:18] Caller 46 (Vita):  
+Hello.
+
+[02:46:19] Art Bell:  
+Hello.
+
 [02:46:19] Caller 46 (Vita):  
-Hello. Is this Art Bell?
+Is this Art Bell?
 
 [02:46:20] Art Bell:  
 Yes, it is.

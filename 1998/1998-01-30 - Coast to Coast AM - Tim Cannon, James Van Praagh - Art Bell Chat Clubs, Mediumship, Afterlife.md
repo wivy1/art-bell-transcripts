@@ -59,10 +59,10 @@ Oh, listen! I frequently said, James, if you could see microwave energy, if you 
 You bet. They'd regulate it. Of course they would. And yet we have animals that can hear at a very high frequency, don't we?
 
 [00:05:38] Art Bell:  
-Oh yes. Yes.
+Oh yes.
 
 [00:05:39] James Van Praagh:  
-You know, we just put that off. And there are individuals who are sensitive, they're much more sensitive than others. And really, all I do is my antenna is a little bit up more than most people. And maybe it's because I've meditated more. I was. I feel I was born this way, more sensitive.
+Yes. You know, we just put that off. And there are individuals who are sensitive, they're much more sensitive than others. And really, all I do is my antenna is a little bit up more than most people. And maybe it's because I've meditated more. I was. I feel I was born this way, more sensitive.
 
 [00:05:53] Art Bell:  
 Well, that's where I was going next. How did all this begin for you, and when did you realize that you had this ability?
@@ -254,7 +254,7 @@ Well, I was about let's see, 14 years ago. I went to a medium from England. A la
 So in other words, there was proof.
 
 [00:18:13] James Van Praagh:  
-Right. Yes. After two years, almost the days that I would do that.
+Right. Yes. After two years, almost to the day he said I would do this.
 
 [00:18:15] Art Bell:  
 Yeah, I don't know whether I could handle that or not. James, hold on. We're at the top of the hour. Can you imagine that? Beginning to call things and say things and realize that you're absolutely correct about those who have passed away, which means you are in communication with those who have gone to the other side, the other dimension, however you want to put it. Remarkable. James Van Praagh is my guest. We'll be right back. Now, I think America's number one medium, James Van Praagh. That's quite a title, huh?
@@ -1247,10 +1247,10 @@ Yeah, I would like. Can they tell me what they really think? You know, it's so i
 All right,
 
 [01:19:35] James Van Praagh:  
-Have had the experience?
+Have had the experience? No.
 
 [01:19:36] Art Bell:  
-No. All right, good enough. Let's turn to the audience and see what lay is out there right now. East of the Rockies, you're on the air with James Van Praagh. Good morning.
+All right, good enough. Let's turn to the audience and see what lay is out there right now. East of the Rockies, you're on the air with James Van Praagh. Good morning.
 
 [01:19:44] Caller 1 (Ryan):  
 Good morning.
@@ -2099,7 +2099,7 @@ So the answer is yes.
 Yeah.
 
 [01:52:42] Art Bell:  
-Yeah. Wow. West of the Rockies, you're on there with James Van Praagh. Hello.
+Yeah. Wow. West of the Rockies, you're on the air with James Van Praagh. Hello.
 
 [01:52:47] Caller 11 (Jim):  
 Ah, great show. Jim, Farmington, New Mexico.

@@ -2192,7 +2192,7 @@ Art.
 Yes.
 
 [02:31:26] Caller 37:  
-Hi. Hi. I'm so happy to get through. I knew I was going to get through. I was laying in bed, sleeping, and my grandson got up to go to the bathroom, and my husband turned on the radio, and I just got up and called you.
+Hi. Hi. I'm so happy to get through. I knew I was going to get through. I was laying in bed, sleeping, and my grandson got up to go to the bathroom, and my husband turned on the radio, and I just got up and called you and got through.
 
 [02:31:42] Art Bell:  
 Okay.

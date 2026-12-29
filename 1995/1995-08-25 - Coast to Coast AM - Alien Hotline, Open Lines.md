@@ -125,7 +125,13 @@ Thank you for letting me talk, Art.
 Take care. From Princeton, Minnesota, east of the Rockies, you're on the air. Good morning. Hello there. No, you're not. West of the Rockies, you're on the air. Good morning.
 
 [00:24:26] Caller 2:  
-Good morning, Art. Hi. How you doing?
+Good morning, Art.
+
+[00:24:27] Art Bell:  
+Hi.
+
+[00:24:27] Caller 2:  
+How you doing?
 
 [00:24:28] Art Bell:  
 Ah, very well. Thank you.
@@ -1360,11 +1366,9 @@ West of the Rockies, you're on the air. Hello.
 Yeah, I was talking about the, the- want to talk about the thing that's on Monday?
 
 [01:07:32] Art Bell:  
-Of the show coming up Monday?
+Of the show coming up Monday? Yes.
 
 [01:07:34] Caller 17:  
-Yes.
-
 Yeah. There's something about it being on the Fox Network. They have some other shows about UFOs and stuff there, and the Fox Network seems more an entertainment network. It seems whatever's on there is taken less seriously.
 
 [01:07:47] Art Bell:  
@@ -2638,7 +2642,13 @@ Oh, the stars. What about what is your planet's name?
 Vega Six.
 
 [01:54:11] Art Bell:  
-Vega Six. Yeah. Well, we just don't have enough time here. Do you want to hold on?
+Vega Six.
+
+[01:54:12] Caller 28:  
+Yeah.
+
+[01:54:13] Art Bell:  
+Well, we just don't have enough time here. Do you want to hold on?
 
 [01:54:16] Caller 28:  
 Sure.

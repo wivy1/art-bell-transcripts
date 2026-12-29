@@ -1666,10 +1666,10 @@ Everything is connected to everything else, just as the mystics said thousands o
 Right.
 
 [02:58:02] Russell Targ:  
-But in particular, the experiments that are interesting, the hot new field in modern physics, is these experiments in quantum interconnectedness, where electrons or photons or particles that are created together, twin particles, are then separated. Yet the particles, which are now separated from each other, if you do something to one of the particles, the other one knows it, even though they're traveling away from each other at the speed of light. So Einstein first talked about this and called it a spooky telepathic connection, and didn't think it would occur.
+But in particular, the experiments that are interesting, the hot new field in modern physics, is these experiments in quantum interconnectedness, where electrons or photons or particles that are created together, twin particles, are then separated. Yet the particles, which are now separated from each other, if you do something to one of the particles, the other one knows it, even though they're traveling away from each other at the speed of light. So Einstein first talked about this and called it a spooky telepathic connection, and didn't think it would occur. Although-
 
 [02:58:40] Art Bell:  
-He actually said "spooky"?
+He actually, he actually said "spooky"?
 
 [02:58:42] Russell Targ:  
 Yes. And this is now seen in the laboratory. He used the word telepathic as well. He's facetiously, of course. But we now see in the physics laboratory that these twin particles remain connected after they're separated. So identical twins are genetically the same. They have the same DNA, same atoms and molecules.

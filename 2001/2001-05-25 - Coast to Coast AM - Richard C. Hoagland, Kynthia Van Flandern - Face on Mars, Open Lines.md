@@ -728,7 +728,19 @@ So we then were tracking the politics, and I again come back. I'm one of the onl
 Yes.
 
 [00:58:53] Richard C. Hoagland:  
-And then we kept pulsing them. You know, Peter would call every day. Right. Talk to you. We'd go on the air.
+And then we kept pulsing them. You know, Peter would call every day.
+
+[00:58:56] Art Bell:  
+Right.
+
+[00:58:56] Richard C. Hoagland:  
+I'd talk to you.
+
+[00:58:57] Art Bell:  
+I know.
+
+[00:58:57] Richard C. Hoagland:  
+We'd go on the air.
 
 [00:58:58] Art Bell:  
 I know. Yes.
@@ -1979,16 +1991,34 @@ Astrologically.
 Sure.
 
 [01:58:44] Caller 8 (Barbara):  
-We have been doing for the last 2,000 years Pisces as a millennia, and the things that the energies that Pisces is about lies, deception, illusion, delusion, no real magic, just illusion of a magic. It's that's some of the bad things. Not it's bad. Good things too. It's not all bad. It's one extreme or the other. It's about Christianity millennia above all else. It's about we're supposed to learn about Christianity in this millennia, and I don't think we're all doing a very good job of that. Well, you know, that's another story too.
+We have been doing for the last 2,000 years Pisces as a millennia, and the things that the energies that Pisces is about lies, deception, illusion, delusion, no real magic, just illusion of a magic. It's that's some of the bad things. Not it's bad. Good things too. It's not all bad. It's one extreme or the other. It's about Christianity millennia above all else. It's about we're supposed to learn about Christianity in this millennia, and I don't think we're all doing a very good job of that.
+
+[01:59:22] Art Bell:  
+Well, you know-
+
+[01:59:22] Caller 8 (Barbara):  
+That's another story too.
 
 [01:59:24] Art Bell:  
-Having said all the things I've said at times about Christianity, I don't think that what we're beginning to experience right now in any way challenges anything at all with regard to Christianity. No,
+Having said all the things I've said at times about Christianity, I don't think that what we're beginning to experience right now in any way challenges anything at all with regard to Christianity. I, I-
 
 [01:59:37] Caller 8 (Barbara):  
-Because this is what you were saying: the veils of deception are lifting, and the truth is starting to come out, and we're all starting to see what the truth of Christianity really is.
+No, because this is what you were saying: the veils of deception are lifting, and
+
+[01:59:42] Art Bell:  
+No, no, you-
+
+[01:59:42] Caller 8 (Barbara):  
+the truth is starting to come out, and we're all starting to see
+
+[01:59:45] Art Bell:  
+No.
+
+[01:59:45] Caller 8 (Barbara):  
+what the truth of Christianity really is.
 
 [01:59:47] Art Bell:  
-Yes, but no, you said that I didn't.
+No, no. Yes, but no, you, you, you said that. I didn't.
 
 [01:59:49] Caller 8 (Barbara):  
 Oh, I'm sorry. Well, that's okay. That's what I mean, though. That's how I feel about it. Is that because this millennia is almost over, we're all seeking the truth of religion, and heretofore all we've gotten is a bunch of deception. A lot of the truth, but enough deception to keep us guessing. And I think every religion has all the answers and a lot of lies, and we just need to put the truth together from all of them, and then we will all have the right answers. And it's all coming real soon because this millennia is almost over, and we're starting to see the truth everywhere. I mean, the government lies to us. Everybody lies and deceives. Heck, most of the time we lie and deceive ourselves, don't we?
@@ -2693,7 +2723,13 @@ Hello.
 Hello.
 
 [02:34:38] Art Bell:  
-Hello. Hello. Hello. Hello. Hello.
+Hello.
+
+[02:34:38] Caller 16:  
+Hello.
+
+[02:34:39] Art Bell:  
+Hello. Hello. Hello.
 
 [02:34:40] Caller 16:  
 Oh, I'm sorry.

@@ -2041,7 +2041,7 @@ I think so. Yes.
 Okay. Which really, really bothered me as far as her case is concerned, because I would imagine if she really wanted to fit in in a male-oriented institution, that she would be willing to do something as simple as that. She wants to make an issue out of her hair.
 
 [01:51:36] Art Bell:  
-I kind of tire of the whole thing. I tire of this whole battle of the sexes and women breaking into men's institutions and the whole thing. I'm tired of-
+I kind of tire of the whole thing. I tire of this whole battle of the sexes and women breaking into men's institutions and the whole thing. I'm tired of it.
 
 [01:51:47] Caller 29 (Janet):  
 Well, I think there should be, you know, a reasonable separation. I mean, there are certain things that are sort of indigenous to the genders, and they enjoy participating in together.

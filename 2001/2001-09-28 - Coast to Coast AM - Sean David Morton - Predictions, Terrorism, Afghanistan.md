@@ -41,13 +41,31 @@ No kidding.
 Yes, because they know of his work in the past. My phone battery is about to go dead.
 
 [00:08:21] Art Bell:  
-I can hear it.
+I can hear it. Yes.
 
 [00:08:22] Caller 1:  
-Yes, that's what I found out. All right, I listened to me for 20 minutes, and he told me that there were things in place up there that they're doing to take care of this, and he told me what to do on a personal level.
+That's what I found out.
+
+[00:08:25] Art Bell:  
+All right, I-
+
+[00:08:25] Caller 1:  
+He listened to me for 20 minutes, and he told me that there were things in place up there that they're doing to take care of this,
+
+[00:08:32] Art Bell:  
+Thank God.
+
+[00:08:32] Caller 1:  
+And he told me what to do on a personal level.
 
 [00:08:34] Art Bell:  
-Bless your heart. Thank you. Okay, bye. Very, very, very interesting. Wow, that is very interesting. So a sheriff up there confirmed the FBI was aware of a threat similar the one Ed Dames, or precisely similar to the one Ed Dames talked about last night. My, my, my, my. That is interesting. Wow. East of the Rockies, you're on the air. Hello.
+Bless your heart. Thank you.
+
+[00:08:35] Caller 1:  
+Okay, bye-bye.
+
+[00:08:36] Art Bell:  
+Very, very, very interesting. Wow, that is very interesting. So a sheriff up there confirmed the FBI was aware of a threat similar the one Ed Dames, or precisely similar to the one Ed Dames talked about last night. My, my, my, my. That is interesting. Wow. East of the Rockies, you're on the air. Hello.
 
 [00:08:57] Caller 2 (Maggie):  
 Hello.
@@ -808,7 +826,13 @@ I sure agree with that.
 And Clinton wouldn't do it, you know. And you know he destroyed most of our network. And if you remember, also the one other thing that I wanted to point out here, not to pin blame on anybody, but when remember when it was the whole wag the dog scenario, when Monica Lewinsky was making her announcement about what our fun loving president did to her in her Kmart blue dress, and Clinton manufactured some kind of outrage and blew up this baby milk factory in Afghanistan.
 
 [01:09:15] Art Bell:  
-I remember that. I recall. Yeah.
+Yes.
+
+[01:09:16] Sean David Morton:  
+You remember that?
+
+[01:09:16] Art Bell:  
+I recall. Yeah.
 
 [01:09:16] Sean David Morton:  
 And of course, Osama bin Laden came out and said, "I'm looking for volunteers to go against the United States because he had some relatives who were killed in his blast." We find out that it was not a munitions factory; they were making Alka-Seltzer, aspirin, and baby formula.

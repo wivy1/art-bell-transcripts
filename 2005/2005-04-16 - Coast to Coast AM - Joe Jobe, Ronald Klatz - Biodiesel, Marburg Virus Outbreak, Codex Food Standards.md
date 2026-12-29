@@ -810,7 +810,7 @@ Go on.
 I do hope that, but I'm. I mean, there's. I think there's reason to be concerned. My question was that if you wanted to test a new, even deadlier form of Marburg, which this certainly is, with the ability to spread through the air, as we now are learning, this can. Wouldn't you go right back to Africa, where horrible as it would be, the world would say, "Oh yeah, another outbreak in Africa. What else is new?"
 
 [01:17:41] Ronald Klatz:  
-Well, that is a very sad fact. Is that the world doesn't really, you know, the world expects horrors to occur in Africa because they're happening all the time. Whether it be civil wars or disease outbreaks or famine or, you know, God only knows what other miseries and. Africa is probably a testbed, certainly a testbed for infectious disease. So could this be another example of it? Well, that's a good question, aren't?
+Well, that is a very sad fact. Is that the world doesn't really, you know, the world expects horrors to occur in Africa because they're happening all the time. Whether it be civil wars or disease outbreaks or famine or, you know, God only knows what other miseries and. Africa is probably a testbed, certainly a testbed for infectious disease. So could this be, you know, could this be another, another example of it? Well, that's a good question, Art.
 
 [01:18:17] Art Bell:  
 How hard would it be for a terrorist to go to this part of Africa and perhaps come up with a blood sample?
@@ -1056,10 +1056,10 @@ Well, we live in dangerous times, Art, and it doesn't make me feel comfortable. 
 Would you travel to Africa now?
 
 [01:38:17] Ronald Klatz:  
-Not right now.
+Not right now, no.
 
 [01:38:19] Art Bell:  
-No. No.
+No.
 
 [01:38:20] Ronald Klatz:  
 Well, I'll tell you why I wouldn't travel to Africa. I wouldn't travel to Africa not because of Marburg. I mean, I don't think I'd be concerned about Marburg right now. As a matter of fact, that would not stop me from traveling to Africa. What concerns me is, is I have some colleagues who are in Africa doing doing other types of biological research, separate and apart from the infectious disease. They're doing they're doing work on they're doing work actually in stem cell technology. But the areas of Africa that they're at are have epidemic amounts of Anopheles mosquitoes that carry malaria, and one mosquito bite is all it takes, and you have almost a 100% risk of developing malaria unless you are taking anti-malarial drugs, which in and of themselves are not safe.
@@ -1560,7 +1560,7 @@ Are far, far ahead of us on clinical studies.
 Really?
 
 [02:09:48] Ronald Klatz:  
-Yeah, because it's so difficult. It's so we have a health system, in my opinion, that is broken. That is broken and may be broken beyond repair. You, it is so incredibly expensive, incredibly difficult, and incredibly time consuming to conduct clinical research, even even in cases where people are doomed. And you know, for well, the example that I was talking about with the lubricant for HIV.
+Yeah, because it's so difficult. It's so we have a health system, in my opinion, that is broken. That is broken and may be broken beyond repair. You, it is so incredibly expensive, incredibly difficult, and incredibly time consuming to conduct clinical research, even even in cases where people are doomed. And you know, for well, the example that I was talking about with, with the lubricant for, for, for HIV.
 
 [02:10:18] Art Bell:  
 Right. Right. Exactly. Right.

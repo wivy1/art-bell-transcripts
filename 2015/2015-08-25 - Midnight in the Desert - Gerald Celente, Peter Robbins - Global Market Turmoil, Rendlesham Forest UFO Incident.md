@@ -1660,7 +1660,7 @@ All right. Well, then.
 Everything in it. I'm sorry I even said anything more than that.
 
 [02:11:30] Art Bell:  
-Okay. Then in a week and a half the truth can be known. Right.
+Okay. Then in a week and a half the truth can be known, right?
 
 [02:11:34] Peter Robbins:  
 Indeed. Yes.

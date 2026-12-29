@@ -2184,7 +2184,13 @@ How did I do it?
 Oh, you snored on 3840.
 
 [01:57:51] Art Bell:  
-It wasn't me that did that. That was no. Wait a minute. No. Wait. Wait. Wait. Wait. Wait. Wait. I know who that was. That was a friend of mine named Ben. And one night he fell asleep on the microphone, keyed it, and snored on 3840.
+It wasn't me that did that.
+
+[01:57:55] Caller 21 (Ray):  
+Actually, your, your, your identifier went off.
+
+[01:57:55] Art Bell:  
+That was- No, wait a minute. No. Wait. Wait. Wait. Wait. Wait. Wait. I know who that was. That was a friend of mine named Ben. And one night he fell asleep on the microphone, keyed it, and snored on 3840.
 
 [01:58:08] Caller 21 (Ray):  
 Yeah, but your identifier went off, and everybody thought it was you.

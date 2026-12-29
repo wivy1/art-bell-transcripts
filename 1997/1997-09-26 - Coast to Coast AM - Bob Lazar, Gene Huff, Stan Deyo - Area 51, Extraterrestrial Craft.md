@@ -206,10 +206,10 @@ That's what I thought was going to happen. Instead, where did we leave off?
 Well, actually, with busy work, they were kind of.
 
 [00:28:19] Bob Lazar:  
-Well, that's
+Well, that's, you know-
 
-[00:28:20] Gene Huff:  
-You know he had anticipated busy work, but now you had to go to work the first day.
+[00:28:21] Gene Huff:  
+He had anticipated busy work, but now you had to go to work the first day.
 
 [00:28:25] Bob Lazar:  
 Yeah, essentially. I guess essentially it was to get caught up with what was going on, and really, to my surprise, the security was a little more than oppressive. You know, generally, you're just assigned a badge and shown the general procedures and things of that sort. This was a little different.
@@ -1334,10 +1334,16 @@ I'm sorry, this second I can't. It was Finnish scientists. It was carried on NBC
 Why, that's a tremendous discovery there.
 
 [02:12:17] Art Bell:  
-Well, it is. It just when you mentioned to me the tremendous gravitational field and the effect on your biological hand, it immediately flashed to that experiment in Finland. So there you are. Anyway, so you
+Well, it is. It just when you mentioned to me the tremendous gravitational field and the effect on your biological hand, it immediately flashed to that experiment in Finland. So there you are.
+
+[02:12:31] Bob Lazar:  
+Hmm.
+
+[02:12:32] Art Bell:  
+Anyway, so you pushed on this-
 
 [02:12:33] Bob Lazar:  
-Have they left one more question. Have they levitated anything non-conductive, something with no water in it, like just a well, I don't know what a
+Have they lev- One more question. Have they levitated anything non-conductive, something with no water in it, like just a well, I don't know what a
 
 [02:12:41] Art Bell:  
 Well, they levitated
@@ -1847,13 +1853,19 @@ What pushed me to go public essentially was fear.
 Fear of what? Fear of death? Fear of prosecution? Fear of?
 
 [03:01:15] Bob Lazar:  
-Well, just fear in general. I imagine you can add them all together, and that was essentially what I was feeling at the time. You know, at that time, I had nothing other than what I had said to anybody, for the most part, if I suddenly disappeared off the face of the earth, nobody
+Well, just fear in general. I imagine you can add them all together, and that was essentially what I was feeling at the time. You know, at that time, I had nothing other than what I had said to anybody, for the most part, if I suddenly disappeared off the face of the earth-
 
 [03:01:35] Art Bell:  
-Would have noticed.
+Nobody would have noticed.
 
 [03:01:36] Bob Lazar:  
-Well, not only would nobody would have noticed, I certainly have friends and family that would miss me, but no one would have known exactly what happened.
+Well, not only would nobody would have noticed, I certainly have friends and family that would miss me,
+
+[03:01:40] Art Bell:  
+Well, yes.
+
+[03:01:41] Bob Lazar:  
+But no one would have known exactly what happened.
 
 [03:01:43] Art Bell:  
 And people disappear all the time.
@@ -1918,7 +1930,7 @@ Sure.
 [03:05:20] Bob Lazar:  
 We
 
-[03:05:20] Art Bell:  
+[03:05:20] Gene Huff:  
 So essentially you knew the brothel business at that point.
 
 [03:05:24] Bob Lazar:  

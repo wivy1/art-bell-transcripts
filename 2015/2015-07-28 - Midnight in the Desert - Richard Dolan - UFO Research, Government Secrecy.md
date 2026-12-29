@@ -603,7 +603,7 @@ Right.
 [01:32:57] Richard Dolan:  
 You can say that. There Were a few times when I interviewed this man that I actually was afraid he was going to die in front of me. His health was that bad. It was actually really, really frightening at times. He was a sweet man, and I genuinely liked him. He told a story that is very difficult to prove and really difficult to corroborate. And so, for that reason, I'm careful about it to this day. On the other hand, I have a hard time thinking that he was lying to me.
 
-And what he said was that back in the late '50s, he was a young man. He was assigned to work for underneath a man who was a CIA station chief in the U.S. Even though CIA was supposed to be only international, that was never solely true, he said, and they had a U.S. component. And his job was to analyze UFO photographs coming in from overseas. That was his initial job. That morphed into him and his boss being sent, supposedly, by President Eisenhower to go to what we call Area 51, because Eisenhower, according to the story, was frustrated in his attempts to get information about the ET program that was there, got tired of being stonewalled, and said, "You guys are going to find out. If you do not find out, I will send in the army to invade the areas." This man said to me. Can you imagine? What he claimed is that he went in with his boss, and there were two other CIA people with him, accompanied by a local Area 51 officer who gave them a tour. This man said he saw a Roswell craft. He said he saw this would be in 1959- a live alien being behind glass that was there that communicated with him telepathically briefly. The message: "We mean you no harm." That's according to this man.
+And what he said was that back in the late '50s, he was a young man. He was assigned to work for underneath a man who was a CIA station chief in the U.S. Even though CIA was supposed to be only international, that was never solely true, he said, and they had a U.S. component. And his job was to analyze UFO photographs coming in from overseas. That was his initial job. That morphed into him and his boss being sent, supposedly, by President Eisenhower to go to what we call Area 51, because Eisenhower, according to the story, was frustrated in his attempts to get information about the ET program that was there, got tired of being stonewalled, and said, "You guys are going to find out. If you do not find out, I will send in the army to invade the area." This man said to me. Can you imagine? What he claimed is that he went in with his boss, and there were two other CIA people with him, accompanied by a local Area 51 officer who gave them a tour. This man said he saw a Roswell craft. He said he saw this would be in 1959- a live alien being behind glass that was there that communicated with him telepathically briefly. The message: "We mean you no harm." That's according to this man.
 
 [01:35:00] Art Bell:  
 That's gigantic. You know, there. I'm sorry, Richard. There is a reason that the legal world gives way more weight to dying declarations or people who even think they're dying. There's a reason for that. People tend not to lie when they're dying.
@@ -1200,6 +1200,9 @@ That's what I've read.
 [02:23:03] Richard Dolan:  
 I've never been connected with Serpo at all. Never.
 
+[02:23:04] Caller 9 (Amy):  
+Some people also-
+
 [02:23:07] Caller 9 (Amy):  
 Okay. I was also going to say that some people-
 
@@ -1383,8 +1386,8 @@ I would guess experiment.
 [02:32:35] Art Bell:  
 Uh huh. We do live in an area that just has sighting after sighting after sighting, Richard. This is an amazing area. I mean, there's no two ways about it. We're close to Area 51.
 
-[02:32:45] Richard Dolan:  
-I mean, that's a heck of an interesting thing. I wouldn't. My go-to position wouldn't be UFO, but my go-to position would be a some kind of U.S. military shenanigans.
+[02:32:44] Richard Dolan:  
+That's interesting. I mean, that's a heck of an interesting thing. I wouldn't. My go-to position wouldn't be UFO, but my go-to position would be a some kind of U.S. military shenanigans.
 
 [02:32:55] Art Bell:  
 Absolutely. That there are plenty of them out here. If you live here, you see it all the time. We're coming toward the end of the show, so I want to give you shameless plug time. Whatever you want to plug.

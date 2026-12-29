@@ -452,7 +452,13 @@ I just started listening to Coast when you did your last few regular shows.
 Yes.
 
 [00:38:23] Caller 7 (Janie):  
-And when George started doing his part full time. Yes. And I wondered, why did you, where did you live? Do you live where you do now? Or did you move there after you retired?
+And when George started doing his part full time.
+
+[00:38:28] Art Bell:  
+Yes.
+
+[00:38:28] Caller 7 (Janie):  
+And I wondered, why did you, where did you live? Do you live where you do now? Or did you move there after you retired?
 
 [00:38:35] Art Bell:  
 Oh no, I've lived here for perhaps 13 years longer than you've been listening to me. So I've been here a long time, dear.
@@ -569,7 +575,25 @@ Absolutely, yes, it was a mixture of both man and machine in that instance.
 I've heard we have done some incredible. I mean, for example, it really is possible to disable a city with some kind of generated electromagnetic pulse, right? I mean, virtually bring a city to its knees.
 
 [00:50:44] Charles Shults III:  
-Well, it is, but understand that the cities that are most vulnerable are first world cities that have a lot of technology and electronics in the first place, like us, like us, exactly. One of the things that people didn't realize is, and this became a very effective weapon accidentally. We release chaff sometimes from aircraft as a shield for attack. For instance, a missile may be homing in on a plane or radar tracking it. Sure. And recently, the chaff has been made as fibers of carbon, for instance, or strings of metal tinsel. The carbon filaments that they have tried have turned out to have a secondary effect that became very useful, and that is that they will short out power wires and bring generators down.
+Well, it is, but understand that the cities that are most vulnerable are first world cities that have a lot of technology and electronics in the first place.
+
+[00:50:52] Art Bell:  
+Like us.
+
+[00:50:53] Charles Shults III:  
+Like us, exactly. One of the things that people didn't realize is, and this became a very effective weapon accidentally. We release chaff sometimes from aircraft as a shield for attack.
+
+[00:51:05] Art Bell:  
+Right.
+
+[00:51:05] Charles Shults III:  
+For instance, a missile may be homing in on a plane or radar tracking it.
+
+[00:51:09] Art Bell:  
+Sure.
+
+[00:51:09] Charles Shults III:  
+And recently, the chaff has been made as fibers of carbon, for instance, or strings of metal tinsel. The carbon filaments that they have tried have turned out to have a secondary effect that became very useful, and that is that they will short out power wires and bring generators down.
 
 [00:51:25] Art Bell:  
 Oh, that's right. And we did some of that in Iraq one, didn't we?
@@ -587,7 +611,13 @@ Right. We didn't want to bring the infrastructure down, and you know the whole t
 Well, it must have been wild to work in the fields that you did, and having done so, I'm sure you can project where they would be by now, and sort of have knowledge of where they would be by now. And in your saying, we're pretty close. We could fight a war like that, say in another.
 
 [00:52:10] Charles Shults III:  
-Oh yes, I would say based on what I saw back then, and the things that I'm doing, and other people in the field are doing, I would say we're very close to it. Yes. And of course, we also have to consider some of the no goes, like the DARPA vehicle challenge, and that's going to have another run next year. But we will see where that goes. That was a very ambitious project, and I think a lot of the people who got into that really discovered how hard it is to make your wonderful idea fly in the real world.
+Oh yes, I would say based on what I saw back then, and the things that I'm doing, and other people in the field are doing, I would say we're very close to it. Yes.
+
+[00:52:19] Art Bell:  
+And, and-
+
+[00:52:19] Charles Shults III:  
+Now, of course, we also have to consider some of the no goes, like the DARPA vehicle challenge, and that's going to have another run next year. But we will see where that goes. That was a very ambitious project, and I think a lot of the people who got into that really discovered how hard it is to make your wonderful idea fly in the real world.
 
 [00:52:36] Art Bell:  
 Why do you think DARPA funded that? I mean, do you really think they were looking for, you know, just fielding for new ideas? Because they ought to be far ahead of anything that was launched into that.
@@ -1204,7 +1234,13 @@ Well, I don't know of any case where we've introduced a strange organism where i
 But you must have some reason to believe it could be catastrophic.
 
 [01:46:21] Charles Shults III:  
-I feel that the risks involved are great enough that we shouldn't take the risk. Wow. If we want to study this hardware, if we want to study anything we bring back, if we want to study organisms from Mars, there are two ways we can do it in safety. Number one is to put a base on the moon and do it there, where it's in utter isolation. And the other is to send a biological laboratory to Mars, much like the rover, but far more advanced, with the ability to work with biological materials and do some sort of an assay on them. That would be our safest method of handling this.
+I feel that the risks involved are great enough that we shouldn't take the risk.
+
+[01:46:28] Art Bell:  
+Wow.
+
+[01:46:28] Charles Shults III:  
+If we want to study this hardware, if we want to study anything we bring back, if we want to study organisms from Mars, there are two ways we can do it in safety. Number one is to put a base on the moon and do it there, where it's in utter isolation. And the other is to send a biological laboratory to Mars, much like the rover, but far more advanced, with the ability to work with biological materials and do some sort of an assay on them. That would be our safest method of handling this.
 
 [01:46:56] Art Bell:  
 Well, that's a pretty giant-sized fear. For example, a base on the moon, they bring a sample back, open it up, and all of a sudden you're not hearing from the moon base anymore.
@@ -1785,7 +1821,13 @@ And in this case, we would be using a number of mirrors to reflect and aim each 
 That's remarkable, and you really imagine transfer of sufficient amounts of power. Give me an idea to power a city, two cities, ten cities, states, what?
 
 [02:29:50] Charles Shults III:  
-With our first collectors, we'll probably go for between 1 to 5 billion watts of power, and that's enough to power a couple of good sized cities. On later versions, or as the thing grows, we'd be moving up to 30, 50, 100 gigawatts, and there's nothing that limits the technology to that. We literally could go into the trillions of watts very easily. Wow! I would envision that eventually we would replace almost all fossil fuels on Earth and use radiant power from space.
+With our first collectors, we'll probably go for between 1 to 5 billion watts of power, and that's enough to power a couple of good sized cities. On later versions, or as the thing grows, we'd be moving up to 30, 50, 100 gigawatts, and there's nothing that limits the technology to that. We literally could go into the trillions of watts very easily.
+
+[02:30:12] Art Bell:  
+Wow!
+
+[02:30:12] Charles Shults III:  
+I would envision that eventually we would replace almost all fossil fuels on Earth and use radiant power from space.
 
 [02:30:18] Art Bell:  
 Got it. All right, hold it right there, Sir Charles. Eventually, replace it all with that technology. Think about it.

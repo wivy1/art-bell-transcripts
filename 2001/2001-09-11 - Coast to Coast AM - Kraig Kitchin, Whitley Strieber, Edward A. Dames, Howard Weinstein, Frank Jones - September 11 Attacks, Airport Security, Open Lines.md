@@ -1050,10 +1050,10 @@ Thank you.
 Take care. So as you can see, it's being followed around the world, as it is here. The financial markets are a deep dive in Asia and in Europe, and of course, our financial markets are closed. West of the Rockies, you're on the air. Now you're on the air. Hello. Hello there.
 
 [01:17:56] Caller 15:  
-Hey, I'm listening. Listening to you on Talk Radio 950 AM here in Lewiston, and here
+Hey, I'm listening. Listening to you on Talk Radio 950 AM here in Lewiston, and-
 
 [01:18:05] Art Bell:  
-In where, sir?
+Here in where, sir?
 
 [01:18:06] Caller 15:  
 Lewiston, Idaho.

@@ -677,10 +677,10 @@ I'm in New York, yes.
 And actually, you-that is the very same place Father Malachi Martin is. He's been an advisor to a couple of popes. Remarkable man. And my faxer says why I should ask Malachi Martin about you. What do you think a Catholic priest would have to say about what you're saying?
 
 [01:00:11] Benjamin Creme:  
-He would think I was talking about the devil, as you said, the Antichrist.
+He would think I was talking about the devil, as you said, the Antichrist. Yes.
 
-[01:00:15] Art Bell:  
-Yes. Yes.
+[01:00:16] Art Bell:  
+Yes.
 
 [01:00:16] Benjamin Creme:  
 Surely would.
@@ -1244,7 +1244,13 @@ Okay.
 I liked a lot of the spiritual messages and love and everything else, but what I did see also in the book was that it was basically a call to world socialism. Because
 
 [01:48:47] Art Bell:  
-Yeah, I caught a little part of that too. In other words, all of the resources would be shared and that sort of thing. Yeah, I heard that.
+Yeah, I caught a little part of that too. In other words, all of the resources would be shared
+
+[01:48:53] Caller 9 (Vance):  
+Yes.
+
+[01:48:53] Art Bell:  
+And that sort of thing. Yeah, I heard that.
 
 [01:48:55] Caller 9 (Vance):  
 So that that alarms me a little bit because, in a way, our Christian society has brought a respect to the individual and for our own efforts and you know gaining, and if people don't make an effort, they don't gain as much at least.
@@ -1526,10 +1532,10 @@ I see.
 Just forget all the Roswell crap and give your love to the men in black.
 
 [01:58:58] Art Bell:  
-Hung up. Give my love to the men in black. You know, I mean, that's the kind of thing that a guy in black would say. Forget all that Roswell crap and give your love to men in black. Well, that's something a man in black would say. Wildcard line, you're on the air.
+Hung up. Give my love to the men in black. You know, I mean, that's the kind of thing that a guy in black would say. Forget all that Roswell crap and give your love to men in black. Well, that's something a man in black would say. Wildcard line, you're on the air. Hello.
 
-[01:59:16] Caller 14:  
-Hello. Oh, hello, Art. Yeah, I'm glad I got through. I don't know if you were aware. In 1982, there was an advertisement that was it appeared in all the world papers. Some of them, I guess, were full page ads in London and.
+[01:59:17] Caller 14:  
+Oh, hello, Art. Yeah, I'm glad I got through. I don't know if you were aware. In 1982, there was an advertisement that was it appeared in all the world papers. Some of them, I guess, were full page ads in London and.
 
 [01:59:35] Art Bell:  
 About Maitreya?
@@ -2936,7 +2942,13 @@ I see. Well, if you do a search and you're looking for specific phrases in somet
 Oh yeah, well.
 
 [02:57:15] Art Bell:  
-In other words, why not just say it? Yeah. Yeah. Thanks for the call. Why not just say it? Thou shalt not kill. It's very clear. Why would God put predictions about when presidents are going to be killed in a code that would have to be deciphered by a computer into the Bible? That part bothers me a little bit, but I'm open to the possibility that it is scientifically verifiable. Believe me, I'm open. First-time caller line, you're on the air.
+In other words, why not just say it?
+
+[02:57:20] Caller 29 (Ray):  
+Yeah.
+
+[02:57:21] Art Bell:  
+Yeah. Thanks for the call. Why not just say it? Thou shalt not kill. It's very clear. Why would God put predictions about when presidents are going to be killed in a code that would have to be deciphered by a computer into the Bible? That part bothers me a little bit, but I'm open to the possibility that it is scientifically verifiable. Believe me, I'm open. First-time caller line, you're on the air.
 
 [02:57:55] Caller 30 (Jeffrey):  
 Oh, hi, Art. It's a real pleasure to get a hold of you.

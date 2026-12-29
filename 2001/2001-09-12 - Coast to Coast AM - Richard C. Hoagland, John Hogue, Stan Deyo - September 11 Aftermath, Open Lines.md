@@ -867,10 +867,10 @@ I know. I feel the same way. I go through long periods of sort of disbelief, and
 I walk the street. You could hear a pin drop on the ground. Everybody's quiet. No one's talking.
 
 [01:17:01] Art Bell:  
-Where? Where? Oh, wait a minute. Where are you? Oh,
+Where? Where? Oh, wait a minute. Where are you?
 
 [01:17:03] Caller 12:  
-I'm in North Hollywood, California.
+Oh, I'm in North Hollywood, California.
 
 [01:17:04] Art Bell:  
 North Hollywood. All right.
@@ -1562,7 +1562,13 @@ Your favorite.
 Yeah.
 
 [02:13:56] Caller 20 (Vince):  
-Well, I'll make it quick. Sure. I would like to emphasize that this is not a crime, but an act of war, and so because of that, I would be against going and getting Indians and bringing them back to put them on trial. That's not what you do in war. You go out and you annihilate them.
+Well, I'll make it quick.
+
+[02:13:57] Art Bell:  
+Sure.
+
+[02:13:58] Caller 20 (Vince):  
+I would like to emphasize that this is not a crime, but an act of war, and so because of that, I would be against going and getting Indians and bringing them back to put them on trial. That's not what you do in war. You go out and you annihilate them.
 
 [02:14:12] Art Bell:  
 Yes.

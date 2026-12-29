@@ -1938,7 +1938,7 @@ How are you doing, Barbara? I have a question. My question was: Can someone curs
 All right, well, so can somebody curse you? You mean a living person or a spirit?
 
 [02:31:11] Caller 19 (Matthew):  
-Can a person control these ghosts to come out?
+Can a person control these ghosts to come after somebody or taunt them?
 
 [02:31:15] Barbara McBeath:  
 I myself would not. I myself do not believe that that situation would be ghosts. I think that that would be a completely different kind of entity.

@@ -943,7 +943,13 @@ Wait, no, just one, uno momento. Okay. I saw it, and I described it in very prec
 But you tried to explain it. Now, how would you like it if everybody just said to you, "I don't believe it"? How would you like that?
 
 [01:21:02] Art Bell:  
-Well, a lot of people have said that.
+Well -
+
+[01:21:03] Caller 12:  
+Do you have people out there that -
+
+[01:21:03] Art Bell:  
+A lot of people have said that.
 
 [01:21:05] Caller 12:  
 What? Huh?
@@ -1787,7 +1793,13 @@ You know, let me say this.
 And killed her,
 
 [02:04:26] Art Bell:  
-Sir. Let me say right. Let me say this. Then, that many years ago, that story stood out. That story was horrifying, and not typical, and not something you heard every day. I know. And we were all shocked as hell, and nobody's ever forgotten it. Now today, this kind of story is becoming routine.
+Sir. Let me say right. Let me say this. Then, that many years ago, that story stood out. That story was horrifying, and not typical, and not something you heard every day.
+
+[02:04:40] Caller 24:  
+I know.
+
+[02:04:41] Art Bell:  
+And we were all shocked as hell, and nobody's ever forgotten it. Now today, this kind of story is becoming routine.
 
 [02:04:50] Caller 24:  
 Right now, you know, you're on KRAM here in St. Louis.
@@ -3140,7 +3152,13 @@ So they were total twerps that came down off the ramp. How would we treat them?
 That would be a good question. I wouldn't know. I would imagine, under at least in this country, I think that most things, depending on how many there were actually there, if there was just a shipload, probably be with God.
 
 [03:09:49] Art Bell:  
-No, I'm going with your scenario that they would be landing all over there. Would be thousands and thousands of them, and they were all mental basket cases. Basket cases. That's right. Now, as you know, our Constitution prohibits slavery of human beings.
+No, I'm going with your scenario that they would be landing all over there. Would be thousands and thousands of them, and they were all mental -
+
+[03:10:00] Caller 42 (Mark):  
+Basket cases.
+
+[03:10:01] Art Bell:  
+Basket cases. That's right. Now, as you know, our Constitution prohibits slavery of human beings.
 
 [03:10:09] Caller 42 (Mark):  
 Well, yeah, supposedly, but I would imagine that under the circumstances right now, I would say the scenario would go that they would be put institutionalized and studied, and their technology would be whisked away and reverse engineered as quick as they possibly could, and use it for other purposes. I don't really think that you know the whole world would be so benevolent as to you know give them a box each of fresh flowers and thank them for dropping by and ask them when they're coming back.

@@ -1906,16 +1906,16 @@ All right, very good, sir. Thank you. You know, I'm a member of SAG now. I was- 
 Oh, good for you!
 
 [02:29:44] Art Bell:  
-And I just got a big check the other day for some sort of residual. I've never had a 59¢ check before. That's the truth. East of the Rockies, you're on the air with Stephen Simon.
+And I just got a big check the other day for some sort of residual. I've never had a 59¢ check before. That's the truth. East of the Rockies, you're on the air with Stephen Simon. Hi.
 
 [02:29:59] Stephen Simon:  
 Don't spend it in one place.
 
 [02:30:00] Art Bell:  
-Yes, thank you. All right.
+Yes, thank you.
 
 [02:30:01] Caller 15:  
-Art Bell?
+Yes. Art Bell?
 
 [02:30:02] Art Bell:  
 Yes.

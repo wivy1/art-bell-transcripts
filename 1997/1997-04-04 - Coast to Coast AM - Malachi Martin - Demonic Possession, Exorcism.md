@@ -2273,10 +2273,10 @@ Absolutely, that's the ruination of many good seminaries. That's the difficulty.
 It must be if it's yielded that far.
 
 [02:53:42] Malachi Martin:  
-Yeah.
+Yeah. Yeah.
 
-[02:53:43] Art Bell:  
-Yeah. All right. Wildcard line, you're on the air with Father Malachi Martin. Hi.
+[02:53:44] Art Bell:  
+All right. Wildcard line, you're on the air with Father Malachi Martin. Hi.
 
 [02:53:48] Caller 9 (Robert):  
 Thank you, Mr. Bell.

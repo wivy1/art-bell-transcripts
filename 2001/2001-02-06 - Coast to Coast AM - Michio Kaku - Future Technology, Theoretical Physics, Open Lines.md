@@ -1763,7 +1763,7 @@ Well-
 in the novel, *The Invisible Man*.
 
 [02:19:04] Art Bell:  
-Would there be, conceivably, another universe as populated as this one, and very much like or very much different from this one?
+Would, would there be, conceivably, another universe as populated as this one, and very much like or very much different from this one?
 
 [02:19:14] Michio Kaku:  
 Well, we don't know. However, the speculation is that if there's another bubble just a millimeter away from our bubble,

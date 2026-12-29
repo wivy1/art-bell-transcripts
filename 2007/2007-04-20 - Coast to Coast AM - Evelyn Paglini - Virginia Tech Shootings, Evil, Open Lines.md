@@ -983,7 +983,13 @@ Hello, this is Matt Beasley calling from Tennessee.
 Okay, Matt, I can't allow you to give your last name on the air, so let's begin afresh. Your name is Matt, and you're calling from Tennessee.
 
 [01:41:29] Caller 17 (Matt):  
-Yes, I live in the Bible Belt. Yes, sir. I have a question or answer to your question.
+Yes, I live in the Bible Belt.
+
+[01:41:32] Art Bell:  
+Yes, sir.
+
+[01:41:32] Caller 17 (Matt):  
+I think I have a question or answer to your question.
 
 [01:41:37] Art Bell:  
 Proceed. I'm listening. Go ahead.
@@ -1223,7 +1229,13 @@ Okay, this is about in Utah, and I want I wanted to say that I think that evilne
 In other words, let me be clear: you think that evil is an external force, right?
 
 [02:02:41] Caller 25:  
-It's a force that's in this world. Yeah, yeah, and it has the same qualities.
+It's a force that's in this world.
+
+[02:02:44] Caller 25:  
+Yeah, yeah, and, and it, it has the same qualities.
+
+[02:02:44] Art Bell:  
+Okay, well, that is what you're saying.
 
 [02:02:48] Art Bell:  
 Okay, that is what you're saying then: that evil is an external force, and the problem with that is that if you believe it makes it too easy to say, "Well, oh, then okay, there's not a damn thing I can do about it. You know, it's Lucifer, and he's expanding his domain, and he's taking over more and more souls, and so there's really nothing I can do about it but hide, get my gun, and cower in the corner. Because evil's going to come and get me." But if in fact it's a change in all of us, then there is at least something that can be done, something that's in our control. I guess I don't want to believe it's out of our control. I don't want to believe that we're little puppets, marionettes, dancing at the end of a string, and that free will actually doesn't exist. It's just something that we believe. It's all a joke. There is no free will. It's actually Lucifer pulling on our strings, and we're doing the dance. Card line, you're on the air.
@@ -1265,7 +1277,13 @@ Hello.
 Hi. Turn your radio off, please.
 
 [02:08:19] Caller 28 (Kathy):  
-Hi. Hi. I'm calling from Louisiana.
+Hi, um-
+
+[02:08:20] Art Bell:  
+Hi.
+
+[02:08:21] Caller 28 (Kathy):  
+I'm calling from Louisiana.
 
 [02:08:23] Art Bell:  
 Yes, ma'am.

@@ -274,7 +274,13 @@ Well, thank you very much.
 And you take care. Yeah, I looked at that situation with the school bus, and they probably had no choice. And as I say, if you do something like that, you pretty well expect to get shot. You don't do that to children, disadvantaged or any other children. You hop on a school bus, threaten, blow it up. You're going to get shot, and I would say deservedly so.
 
 [00:34:13] Art Bell:  
-On the first-time caller line, you're on the air. Hi. Oh, I can barely hear you.
+On the first-time caller line, you're on the air. Hi.
+
+[00:34:18] Caller 3:  
+Hi.
+
+[00:34:19] Art Bell:  
+Oh, I can barely hear you.
 
 [00:34:20] Caller 3:  
 Oh my goodness, I'll talk louder. Can you hear me now?

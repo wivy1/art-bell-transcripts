@@ -24,7 +24,13 @@ That sounds like that might be three. All right. A lot of my audience will have 
 I don't think Mark Burnett has too much free time on his hands. He always seems to be on the go.
 
 [00:05:05] Art Bell:  
-Yeah. Why don't you identify yourself when you say something? Oh. Unfortunately, this is radio, so we almost have to do that.
+Yeah. Why don't you identify yourself when you say something?
+
+[00:05:09] Jennifer LaVoie:  
+Oh, okay.
+
+[00:05:09] Art Bell:  
+Unfortunately, this is radio, so we almost have to do that.
 
 [00:05:12] Jennifer LaVoie:  
 That's right. This is Jennifer.
@@ -1829,7 +1835,7 @@ That's fine.
 And they are very simple. Is that what makes us think that when we expire, that's where it ends? This hole in the ground, so to speak, for lack of better terminology, there has to be something. I mean, we have spirit, and that has to go someplace in our passing, and so therefore I agree with that these visions people have of relatives or not are real exist. Oh, definitely because I mean I know it from my own personal experience. My mother passed away. It will be 20 years this past July, and my mother made me a promise before she passed away, and she said that promise was a very simple one. I would always be looked after. Now I took it to be financially, of course, but what she meant was any time I've been in trouble, she's been there. I've seen her.
 
 [02:15:39] Art Bell:  
-All right, I appreciate your calling. I wouldn't change a word of that. I you know, is that normal too? In other words, do people who have passed actually appear to care for their loved ones who are still there?
+All right, I appreciate your call, and I wouldn't change a word of that. I you know, is that normal too? In other words, do people who have passed actually appear to care for their loved ones who are still there?
 
 [02:15:58] Carla Wills-Brandon:  
 My husband, as I told you earlier, the strap in Texas. The day after his father passed, he came downstairs and he saw his father sitting on the couch, whole and healthy. And previous to that, he had been very ill. And then he saw him one second time at his residence. That's called an after death communication, and those two are incredibly common. Yes.
