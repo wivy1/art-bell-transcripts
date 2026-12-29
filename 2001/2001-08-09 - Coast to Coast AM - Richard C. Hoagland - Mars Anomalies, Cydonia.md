@@ -1103,7 +1103,13 @@ Yeah, which were actually discovered in 1877 by an Italian astronomer named Schi
 Well, that was the debate when I was a child, Richard. They were talking about the canals, and about half the scientists were saying these are engineered canals for the moving of water on Mars. That's what everybody thought when I was a child,
 
 [00:46:28] Richard C. Hoagland:  
-From the polar caps. Yeah, and the other half thought those first half were crazy.
+From the polar caps. Yeah.
+
+[00:46:29] Art Bell:  
+Right.
+
+[00:46:30] Richard C. Hoagland:  
+And the other half thought those first half were crazy.
 
 [00:46:32] Art Bell:  
 Right,

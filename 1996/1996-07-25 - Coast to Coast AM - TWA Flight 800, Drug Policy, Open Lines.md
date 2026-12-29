@@ -1071,7 +1071,25 @@ Okay, I'm sorry.
 That what I really am worried about more than anything else. The crime argument aside, is that we would end up with a whole lot more addicts. Now, argue against that.
 
 [00:58:54] Caller 12:  
-Argue against that. Yeah, sure. The the yes argument against that is that legalization, regulation, and taxation end up with the weakening of substances, not the strengthening of substances. Smart people want a buzz; they don't want to get inebriated, Art. And the proof-
+Argue against that?
+
+[00:58:55] Art Bell:  
+Yeah, sure.
+
+[00:58:55] Caller 12:  
+Well, um, the, uh, I, the, uh-
+
+[00:58:59] Art Bell:  
+Yes?
+
+[00:59:00] Caller 12:  
+Argument against that is that-
+
+[00:59:01] Art Bell:  
+Yes.
+
+[00:59:02] Caller 12:  
+Legalization, regulation, and taxation end up with the weakening of substances, not the strengthening of substances. Smart people want a buzz; they don't want to get inebriated, Art. And the proof-
 
 [00:59:17] Art Bell:  
 Now, wait a minute.
@@ -3198,12 +3216,16 @@ It was a B-24.
 Yes.
 
 [02:23:57] Art Bell:  
-Liberator. Not not a B-52. I as I said at the time, I didn't think it could possibly be,
+Liberator. Not a B-52. I-
+
+[02:24:00] Caller 36 (Bob):  
+Right.
+
+[02:24:00] Art Bell:  
+As I said at the time, I didn't think it could possibly be, and it wasn't.
 
 [02:24:03] Caller 36 (Bob):  
-And it wasn't.
-
-Right. I was listening, and I never heard if anybody called in and explained it or not.
+You're right. I was listening, and I never heard if anybody called in and explained it or not.
 
 [02:24:09] Art Bell:  
 Actually, it was a horrible nightmare because she called in right at the end of the show. Nobody had time to call in and correct what she said.
@@ -4553,10 +4575,10 @@ Well, that's right. Harry Browne, Harry Browne has squarely said, even though th
 Well, for anybody missed the Libertarian convention on C-SPAN, our party platform is about 20 pages. Where I imagine the party platforms of the other two, two well, I call them one party, two branches. Phone books,
 
 [03:06:53] Art Bell:  
-Phone books. Yeah.
+Phone books. Yeah. Well, if you-
 
 [03:06:54] Caller 51 (Steve):  
-Well, if you will be 20 kilograms.
+Will be 20 kilograms.
 
 [03:06:56] Art Bell:  
 Yeah, that's right. All right. Well, listen, I'll say it again since you asked. Yeah, sure. We're going to have a full five hours of Harry Browne during the Republican convention. Then maybe, to be absolutely fair, we'll play him again during the Democrat convention. I don't know. Actually, I'm willing to interview all of the candidates, and I say it again. That includes Bill Clinton. That includes Bob Dole. God, I would love to interview Bob Dole, and I would give him a truly fair interview, and why this man has-I, you know-I've issued an official invitation to Bob Dole's campaign. I sent them information on all the affiliates, how big we are, the whole ball of wax. And anybody who's listened to this show for any period of time knows darn well-even Bill Clinton-I'd give a fair interview to. And why they have not yet come to us and said, "Yeah, come on," I mean, Bob Dole is short of money, right? That's what I'm hearing. He's having trouble getting his message out because he's short of money, and here I am, with 10 or 20 million listeners any given moment, and and he and he's not responded. He's not responded to me. I am astounded, and frankly, if they don't, you know, you know, this this might sound very egotistical, but I promise you, it's not. It has nothing to do with me. It has to do with the size of the forum, and the fact that I give fair interviews to everybody I interview. I think it's my style of interviewing. I don't go after people. I ask sometimes fair and hard questions, but I don't go after them. I'm no Katie Couric, and so why I haven't heard from the Dole campaign absolutely astounds me. Wildcard line, you're on the air. Hi.

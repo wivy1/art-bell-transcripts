@@ -1498,7 +1498,13 @@ Yeah, well, good move.
 I mean, I'm not going to tell a supervisor that. I didn't even want to tell you my name here, you know. I mean, it was-
 
 [02:00:18] Art Bell:  
-It's nuts. Yeah, I'm with you. I really appreciate the call, sir. Look, all I can say is that that is the heart of what this program is about. It's about things we do not understand, and what you just heard obviously was a very true story. So we are here to explore that which is not explored elsewhere, and that was at the very core of what we do here. What warned him? We talk of guardian angels. We talk of many. We talk of dimensions. We talk of ghosts. We talk of oh so many things here on this program. But something warned him. That was a real call. You could tell it was real. So that's what we're here for. That's why we're here. West of the Rockies, you're on the air.
+Yeah.
+
+[02:00:19] Caller 20:  
+It's nuts!
+
+[02:00:20] Art Bell:  
+Yeah, I'm with you. I really appreciate the call, sir. Look, all I can say is that that is the heart of what this program is about. It's about things we do not understand, and what you just heard obviously was a very true story. So we are here to explore that which is not explored elsewhere, and that was at the very core of what we do here. What warned him? We talk of guardian angels. We talk of many. We talk of dimensions. We talk of ghosts. We talk of oh so many things here on this program. But something warned him. That was a real call. You could tell it was real. So that's what we're here for. That's why we're here. West of the Rockies, you're on the air.
 
 [02:01:10] Caller 21:  
 Hi, Art. How are you?

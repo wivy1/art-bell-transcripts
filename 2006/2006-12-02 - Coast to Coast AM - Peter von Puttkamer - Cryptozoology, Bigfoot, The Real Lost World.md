@@ -859,10 +859,16 @@ So-
 Growing. In other words, these appear to be or seem to be solid in the sense of well, I don't know, like something that was. I don't even know what you're talking about. In other words, I can imagine what you're talking about, but I can't imagine how a spider web turns into that and then gets.
 
 [01:46:23] Peter von Puttkamer:  
-What you're seeing are giant, elongated, what look like sugar-coated formations hanging from the walls, and they get referred to as carrots too because they can kind of resemble that. But they're organic. I mean, they're they're. So the question was, are these microbes eating the spider webs? Is that what we're seeing? Are we seeing microbiology at work here? And as the spider webs are abandoned over time, that these colonies of micro macro life, as it were, microbiology starts growing down the spider web. So Hazel basically, you know, studied it and was actually quite blown away because what she's figured out, and this is what she's going back to find out more about, is that these are basically microbes that are eating the glass walls that is silica walls of the caves, and what we're seeing
+What you're seeing are giant, elongated, what look like sugar-coated formations hanging from the walls, and they get referred to as carrots too because they can kind of resemble that. But they're organic. I mean, they're they're. So the question was, are these microbes eating the spider webs? Is that what we're seeing? Are we seeing microbiology at work here? And as the spider webs are abandoned over time, that these colonies of micro macro life, as it were, microbiology starts growing down the spider web. So Hazel basically, you know, studied it and was actually quite blown away because what she's figured out, and this is what she's going back to find out more about, is that these are basically microbes that are eating the glass walls that is silica walls of the caves, and what we're seeing-
+
+[01:47:37] Art Bell:  
+Silica.
+
+[01:47:38] Peter von Puttkamer:  
+Wha-
 
 [01:47:38] Art Bell:  
-Silica. No, wait a minute. They're eating silica.
+Silica. No, wait a minute. They're eating silica?
 
 [01:47:40] Peter von Puttkamer:  
 They're eating silica, and that's never been observed before in a cave ever. It's

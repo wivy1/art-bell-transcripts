@@ -680,16 +680,16 @@ Well, it's first of all the surge. There again, you look at the initial informat
 Well, I, you know what, this could all be true, but I would find it hard to believe that they would do this to screw up the Northeast for whatever political reason they might have. I don't see that as a-
 
 [01:01:58] James McCanney:  
-I don't myself either, but there are people who
+I don't myself either, but there are people who believe that.
 
 [01:02:01] Art Bell:  
 Much easier, yeah, much easier for me to believe that they were doing some sort of Tesla experiment and they had a big oops,
 
 [01:02:07] James McCanney:  
-Big oops, yeah. And there is remind you of the one shuttle experiment which I was familiar with the guys down in San Diego.
+Big oops, yeah. And there is remind you of the one shuttle experiment which I was familiar with the guys down in San Diego who-
 
 [01:02:16] Art Bell:  
-You're talking about the tether, I bet.
+You're talking about the tether, I bet, right?
 
 [01:02:18] James McCanney:  
 Our famous tether experiment, yes, where they let the tether out, and I had mentioned to these scientists that if you do that, you're going to be tapping into a local electric battery up there. And their idea was that it would just drag through the Earth's magnetic field, which was very weak, and cause this very weak current. And they were hoping to get 12 volts out of it to power some computers.

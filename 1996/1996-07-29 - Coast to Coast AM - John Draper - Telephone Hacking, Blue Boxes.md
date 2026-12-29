@@ -3902,7 +3902,13 @@ Well, I really I want to thank you for hanging in there so long.
 [02:19:43] John Draper:  
 Yeah. Okay.
 
-Ah, great. No problem. Don't worry. Back earlier before the break, you asked me a question about reading files off of a person's hard disk from a machine.
+Ah, great. No problem. Don't worry. Back earlier before the break, you asked me a question about reading files off of a person's hard disk-
+
+[02:19:55] Art Bell:  
+That's right.
+
+[02:19:55] John Draper:  
+From a machine.
 
 [02:19:56] Art Bell:  
 Yeah.

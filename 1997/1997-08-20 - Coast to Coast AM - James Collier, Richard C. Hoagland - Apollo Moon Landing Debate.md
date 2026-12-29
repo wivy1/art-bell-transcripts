@@ -2861,10 +2861,10 @@ I know, Richard. Richard, and there's a lot of high school kids out there listen
 Can you find me an engineer who will look at the LEM design and tell me that he agrees with you?
 
 [02:57:48] James Collier:  
-Yeah, I'll find you. Who? Who?
+Yeah, I'll find you plenty.
 
 [02:57:49] Richard C. Hoagland:  
-You're writing a book. You got a video. Give me one name of one engineer who's built his reputation by the time says this thing won't fly.
+Who? Who? You're writing a book. You got a video. Give me one name of one engineer who's built his reputation by the time says this thing won't fly.
 
 [02:57:57] James Collier:  
 Richard, I'm on the Art Bell show with 10 million listeners, and I want any person out there who will disagree with me to write me and tell me what it is, and I will put it in the video and put it in the book. I have not found it. Have you?

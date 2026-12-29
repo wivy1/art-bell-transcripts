@@ -550,10 +550,10 @@ All right. Is there any sort of percentage you can give me or numbers that you c
 Okay. Well, I this is a really interesting question, Art, because I was actually wondering, you know, are there times when people can, you know, heal, and sometimes when they're not very effective? And there are actually studies showing that certain people, when people aren't well in every way, when a healer isn't well in every way, if he's not, you know, if he isn't, you know, healthy physically and also in a positive frame of mind, his healing doesn't work very well. Now that was another interesting study, but in terms of percentages, I think it really depends on the intention master. To say, you know, there are some studies showing that prayer works, and there's, and I have problems with some of the big prayer studies that have been out now. There's some real problems with the way they've been set up.
 
 [00:49:48] Art Bell:  
-I've been hearing that
+I've been hearing that.
 
 [00:49:49] Lynne McTaggart:  
-Studies show. Sorry,
+Some studies show- Sorry?
 
 [00:49:51] Art Bell:  
 I've been hearing that that there are, you know, a few problems with some of the stuff that's been supposedly solid science.

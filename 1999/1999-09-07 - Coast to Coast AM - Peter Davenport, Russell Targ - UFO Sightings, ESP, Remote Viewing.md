@@ -1981,7 +1981,13 @@ Hey, I was wanting to ask Russell with Major Dames if how he compares with his p
 Would you rephrase that question, please?
 
 [03:18:08] Caller 8 (Alan):  
-You know, Doctor or Major Ed Dames, you know the predictions about what's going to happen and stuff.
+You know, Doctor or Major Ed Dames,
+
+[03:18:10] Art Bell:  
+Yes.
+
+[03:18:10] Caller 8 (Alan):  
+You know the predictions about what's going to happen and stuff.
 
 [03:18:12] Art Bell:  
 Yes.

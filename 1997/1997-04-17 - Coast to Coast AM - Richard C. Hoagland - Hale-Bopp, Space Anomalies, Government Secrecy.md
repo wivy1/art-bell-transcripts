@@ -2039,10 +2039,10 @@ Yes, deterrence. And indeed, reflecting on history, though we got close, it work
 Well, but again, you're taking history as we've been given it through the official channels. Are you sure it worked? Are you sure the Cold War really existed at all? That it wasn't one huge shaggy dog story to keep us all occupied while the really important events of history were quietly going on underground and behind the scenes.
 
 [02:33:50] Art Bell:  
-Well, we've had an opportunity to crush some SSATs and other things that were clearly. Oh, lots of neat toys that
+Well, we've had an opportunity to crush some SS-18s and other things that were clearly-
 
-[02:33:57] Richard C. Hoagland:  
-Were never used.
+[02:33:56] Richard C. Hoagland:  
+Yeah, lots of neat toys that were never used.
 
 [02:33:58] Art Bell:  
 But they were clearly they could have been used.

@@ -482,13 +482,31 @@ Absolutely, and we can make a an intelligent determination once we found out exa
 He's great. Wayne's great.
 
 [00:46:21] Mike Castle:  
-He got really he really invigorated me to four in the morning. You know, but be as it may, I really think this, Art, and I think the audience that's are listening would agree. Art Bell could probably get on that radio right now and call for a private mission to Mars, and within one month you would have machinery, equipment, and funds, and probably those
+He got really he really invigorated me to four in the morning. You know, but be as it may, I really think this, Art, and I think the audience that's are listening would agree. Art Bell could probably get on that radio right now and call for a private mission to Mars, and within one month you would have machinery, equipment, and funds, and probably those two policemen from Illinois would volunteer to go along.
 
-[00:46:42] Art Bell:  
-Two policemen from Illinois would volunteer to go along. I'm serious. You never know, but you never know. But I think it would really work. All I want now is somebody to come forward with a Learjet. Would you be willing to participate in a private mission with somebody who owns a Learjet to get this?
+[00:46:45] Art Bell:  
+Ha, ha, ha.
+
+[00:46:45] Mike Castle:  
+I'm serious.
+
+[00:46:47] Art Bell:  
+You never know, but-
+
+[00:46:48] Mike Castle:  
+You never know, but I think it would really work.
+
+[00:46:50] Art Bell:  
+All I want now is somebody to come forward with a Learjet.
+
+[00:46:54] Mike Castle:  
+Absolutely.
+
+[00:46:54] Art Bell:  
+Would you be willing to participate in a private mission with somebody who owns a Learjet to get this?
 
 [00:46:59] Mike Castle:  
-I certainly would. I certainly would, and I think Richard Overland and along with William Thomas, if he's listening to me, I'm sure he is. I think a collective effort here, using our combined talents, of making some good judgments on what this is, I think would bode very well. And Richard convinced me that he can find these things once we get in the air.
+I certainly would. I certainly would, and I think Richard Hoagland and along with William Thomas, if he's listening to me, I'm sure he is. I think a collective effort here, using our combined talents, of making some good judgments on what this is, I think would bode very well. And Richard convinced me that he can find these things once we get in the air.
 
 [00:47:28] Art Bell:  
 That would be the other job, I guess.

@@ -1232,10 +1232,10 @@ Yeah.
 À la Hoagland, or you know, you could believe a lot of different things.
 
 [01:12:25] Caller 19 (Kit):  
-Yeah, that's true. And
+Yeah, that's true. And, um-
 
 [01:12:26] Art Bell:  
-They are mysterious. I'm dying to see them.
+But they are mysterious. I'm dying to see them.
 
 [01:12:29] Caller 19 (Kit):  
 Yeah, that's cool. What's my other thing? I forgot. I forgot what else I was going to say. I'm all nervous. I've been trying to call you for like a month.
@@ -4049,7 +4049,13 @@ School district, yes.
 School district, said that well we have to teach these young people at an early age what's appropriate.
 
 [03:14:04] Art Bell:  
-Well, she said that. No, what she said is that the age of innocence has changed.
+Well, she said that-
+
+[03:14:04] Caller 55 (Mike):  
+Well, where is kissing-
+
+[03:14:05] Art Bell:  
+No, what she said is that the age of innocence has changed.
 
 [03:14:10] Caller 55 (Mike):  
 Well, you know when you're six years old, you learn that people... people that like you, you know, your mother, your father, your grandparents, your aunts and uncles, everybody that loves you, and what do they do? They give you kisses. You know, from the time you're born, you get kisses on the cheeks, and that's how you express affection and that you like somebody. So you know, when I was in kindergarten, that I'll never forget my very first day of school, standing in line outside the door, I saw the cutest little girl, and I wanted her to know I liked her, and so I walked up and gave her a kiss on the cheek. You know, we were friends for life. So I don't understand it.

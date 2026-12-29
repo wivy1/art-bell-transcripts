@@ -674,10 +674,10 @@ Wait a minute, I'm on your website.
 Yeah.
 
 [00:39:50] Art Bell:  
-All right. Go to
+All right.
 
 [00:39:52] Rob Riggs:  
-Introduction.
+Go to introduction.
 
 [00:39:53] Art Bell:  
 If I go to intro at the bottom of the page, I did intro at the top, and oh, okay, here I am. I'm there.

@@ -367,13 +367,25 @@ Everybody laughed. There were even people on the carrier listening who were laug
 Yes.
 
 [00:32:59] Caller 6 (Matt):  
-But the CO said, "Well, Ivan, that's the way you put it. But if you go down there and you encounter something, don't say they didn't warn you. But they said, 'Ah, we'll see you later next time.'" And they tracked the bear off radar, and then they came back to the carrier. The next day, they got a message from Atlantic Fleet in Norfolk asking for the last known position of the bear. Its course
+But the CO said, "Well, Ivan, that's the way you put it. But if you go down there and you encounter something, don't say they didn't warn you. But they said, 'Ah, we'll see you later next time.'" And they tracked the bear off radar, and then they came back to the carrier. The next day, they got a message from Atlantic Fleet in Norfolk asking for the last known position of the bear. Its course,
 
 [00:33:24] Art Bell:  
-Had to be. Went down, right?
+Had to be.
+
+[00:33:24] Caller 6 (Matt):  
+Speed.
+
+[00:33:25] Art Bell:  
+Went down, right?
 
 [00:33:26] Caller 6 (Matt):  
-The bear never arrived in Cuba, and the Russian naval attaché had gone to the Pentagon asking for help.
+The bear never arrived in Cuba,
+
+[00:33:28] Art Bell:  
+Of course.
+
+[00:33:28] Caller 6 (Matt):  
+And the Russian naval attaché had gone to the Pentagon asking for help.
 
 [00:33:32] Art Bell:  
 And so, all you need to tell us now is who had the last laugh.
@@ -1294,10 +1306,10 @@ Hi.
 Hi. Turn your radio off, please.
 
 [01:13:22] Caller 18 (Vicky):  
-Okay. It's
+Okay.
 
 [01:13:23] Art Bell:  
-Number one.
+It's number one.
 
 [01:13:25] Caller 18 (Vicky):  
 Okay, it's off.

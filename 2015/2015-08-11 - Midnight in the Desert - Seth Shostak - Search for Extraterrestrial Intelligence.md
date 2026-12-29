@@ -1457,12 +1457,18 @@ Maybe, but again, you know the distances involved.
 Yeah,
 
 [01:35:11] Art Bell:  
-Just they don't work with the math. Even if you're talking about it bouncing all the way around the Earth
+Just they don't work with the math. Even if you're talking about it bouncing all the way around the Earth.
 
 [01:35:17] Caller 10 (Dave):  
-Off the Van Allen belt. Oh, I'm just saying.
+Off of the Van Allen belt?
 
 [01:35:19] Art Bell:  
+Oh.
+
+[01:35:19] Caller 10 (Dave):  
+I'm just saying.
+
+[01:35:20] Art Bell:  
 Oh, well, you're getting further out now.
 
 [01:35:21] Caller 10 (Dave):  

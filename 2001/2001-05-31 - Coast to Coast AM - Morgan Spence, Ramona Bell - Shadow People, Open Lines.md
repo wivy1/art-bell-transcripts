@@ -959,10 +959,10 @@ And this is oversimplified thinking. You know, we- you know, I have a primitive 
 You're doing quite well under the circumstances.
 
 [01:13:59] Morgan Spence:  
-Well, thank you. But if I were to go with my initial instinct, it would be fight or flight. Well, I can't very well fight you or the phone, which is
+Well, thank you. But if I were to go with my initial instinct, it would be fight or flight. Well, I can't very well fight you or the phone, which is-
 
 [01:14:09] Art Bell:  
-Now. I understand that if we really wanted to hear fight or flight, you would just simply hand the phone Doctor Reed right now and say, "You're on. Go."
+Now, I understand that if we really wanted to hear fight or flight, you would just simply hand the phone to Doctor Reed right now and say, "You're on. Go."
 
 [01:14:18] Morgan Spence:  
 Right and run away, but I'm not going to do that.

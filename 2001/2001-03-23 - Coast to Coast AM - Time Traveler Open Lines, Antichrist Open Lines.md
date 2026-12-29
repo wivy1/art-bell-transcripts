@@ -5416,10 +5416,10 @@ You are hate.
 I am the opposite of God. I must be what God is not.
 
 [03:17:57] Art Bell:  
-Hate personified.
+Hate personified. Evil personified.
 
 [03:17:59] Caller 38:  
-Evil person. I can be nothing else.
+And I can be nothing else.
 
 [03:18:05] Art Bell:  
 Must be a rough life. I mean, always being so negative.

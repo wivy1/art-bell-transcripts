@@ -1949,13 +1949,25 @@ Not exactly the cleanest emitter. No, coal, right?
 But he doesn't talk about natural gas, is what you would want to think, because that's the cleanest of the fossil fuels. We don't have it.
 
 [01:46:25] Art Bell:  
-Well, but maybe that's why he doesn't talk about it. In other words, yeah, trying to bring
+Well, but maybe that's why he doesn't talk about it. In other words-
 
-[01:46:29] Mark McLaughlin:  
-That's exactly right, but that's all the point I was trying to make.
+[01:46:28] Mark McLaughlin:  
+That- yeah, I'm trying to bring- that's exactly right, but that's all the point I was trying to make, actually.
 
 [01:46:32] Art Bell:  
-Actually, yeah. Well, he's just being realistic. If we don't have enough, then what's the point of talking about that as something we can do? Because we
+Oh, okay.
+
+[01:46:32] Mark McLaughlin:  
+Yeah.
+
+[01:46:32] Art Bell:  
+Okay. Well, he's just being realistic. If we don't have enough-
+
+[01:46:35] Mark McLaughlin:  
+Yeah.
+
+[01:46:36] Art Bell:  
+Then what's the point of talking about that as something we can do? Because we can't.
 
 [01:46:39] Mark McLaughlin:  
 Because we're building 125 of them. That's why you know it's like some it's like the great answer, but I don't know if we'll have enough to keep them going. You know what I mean?

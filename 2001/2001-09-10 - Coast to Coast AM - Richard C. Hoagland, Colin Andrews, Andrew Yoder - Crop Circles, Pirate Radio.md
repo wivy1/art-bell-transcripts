@@ -401,10 +401,10 @@ What we found on the ground, which I was talking with Richard this afternoon abo
 So, are you agreeing then, Colin, that this could not have, in these cases, have been done from the ground? It would have had to have been, no matter who did it, from the air.
 
 [00:29:39] Colin Andrews:  
-I would tend to think that that was the case. I can't say that it positively is so, Art. I'm certainly have in the last few years become a little more careful. You know, we have seen extraordinary patterns made by people. Some of them, you know, on camera, and so therefore, I, you know, I being
+I would tend to think that that was the case. I can't say that it positively is so, Art. I'm certainly have in the last few years become a little more careful. You know, we have seen extraordinary patterns made by people. Some of them, you know, on camera, and so therefore, I, you know, I think-
 
 [00:29:57] Art Bell:  
-Careful.
+You're being careful. I understand.
 
 [00:29:58] Colin Andrews:  
 Yeah, I think being careful is the right way to go.

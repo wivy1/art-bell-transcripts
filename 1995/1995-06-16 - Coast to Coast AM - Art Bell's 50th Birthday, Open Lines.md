@@ -479,10 +479,16 @@ Is that?
 I hadn't been following the local news.
 
 [00:39:59] Art Bell:  
-Oh. Do you think that could be? If you came out of a coma after three months, how likely is it you would say
+Oh.
+
+[00:40:01] Caller 7:  
+When I first started listening to you-
+
+[00:40:01] Art Bell:  
+Do you think that could be? If you came out of a coma after three months, how likely is it you would say it?
 
 [00:40:07] Caller 7:  
-It? I had been tracking O.J. That would be like going to heck for three months. I can't take that. I mean, I never really had that much faith in our justice system, and this is just-I mean, if you got the buck, you can buy.
+If I had been tracking O.J., that would be like going to heck for three months. I can't take that. I mean, I never really had that much faith in our justice system, and this is just-I mean, if you got the buck, you can buy.
 
 [00:40:22] Art Bell:  
 So, in other words, it would not be the first question out of your mouth.

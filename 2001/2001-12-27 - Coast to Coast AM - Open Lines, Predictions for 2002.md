@@ -1102,10 +1102,10 @@ I would say the technologies are there. In other words, we are a technological s
 Yeah. Now here's one for you. If the rock or whatever it was, and as it got closer, certainly the point of impact could be determined, right?
 
 [01:18:16] Caller 17 (Joe):  
-Yes, but that would require probably. Well, that might require what's called a couple of oppositions. You know, it might take about two years or more to
+Yes, but that would require probably. Well, that might require what's called a couple of oppositions. You know, it might take about two years or more to-
 
 [01:18:27] Art Bell:  
-Really pin it down.
+To really pin it down.
 
 [01:18:28] Caller 17 (Joe):  
 Accumulate the data. Accumulate the precise observations. Precise, precise positional observations.

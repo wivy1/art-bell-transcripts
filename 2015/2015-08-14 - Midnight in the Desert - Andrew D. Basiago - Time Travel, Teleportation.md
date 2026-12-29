@@ -414,10 +414,16 @@ Got it.
 So he had been sent there, let's say, 1968. I was sent there from '72. So when we met each other as father and son in front of the dais where Lincoln would soon be arriving to give the Gettysburg Address, I said, "Dad, what are you doing here?" But he looked younger than he did back at the house and back at the time lab in East Hanover. And then he said, "You know, I looked older." And he said, "That's when I discovered you were destined to be in the project."
 
 [01:00:00] Art Bell:  
-All right. I assume by now a lot of people have gone to `artbell.com` and looking at these photographs. Now there is one more photograph below, which says it is you disappearing as you return to 1972, so
+All right. I assume by now a lot of people have gone to `artbell.com` and looking at these photographs. Now there is one more photograph below, which says it is you disappearing as you return to 1972.
+
+[01:00:15] Andrew D. Basiago:  
+Right, that's-
+
+[01:00:16] Art Bell:  
+So this-
 
 [01:00:17] Andrew D. Basiago:  
-This is the fifth paradox. Yes, in the photo,
+That's the fifth paradox. Yes, in the photo,
 
 [01:00:21] Art Bell:  
 Very very interesting photograph.

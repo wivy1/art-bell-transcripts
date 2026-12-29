@@ -1994,13 +1994,13 @@ Questions. First off, I'm a person who's been through past life regression and h
 Okay. Good.
 
 [01:56:53] Caller 8 (Bonnie):  
-And I'm curious. Spend
+And I'm curious-
 
 [01:56:54] Elaine Stevens:  
-Your time
+Spend your time in the library.
 
 [01:56:54] Caller 8 (Bonnie):  
-As to how unusual that is. Is there like a percentage of people that you have worked with that that have experienced that?
+As to how unusual that is. Is there like a percentage of people that you have worked with that have experienced that?
 
 [01:57:04] Elaine Stevens:  
 It's very unusual, Bonnie, because what happens is we connect to the past life generally at an emotional level, as opposed to, as I said, a historical data level.

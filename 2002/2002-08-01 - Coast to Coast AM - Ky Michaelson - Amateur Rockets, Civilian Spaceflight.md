@@ -1505,13 +1505,19 @@ It happens. Well, I think it probably happens a lot.
 Yeah, I think it probably does too. So, so they settled this how?
 
 [01:37:36] Ky Michaelson:  
-Well, what happened is then the Space Transportation Department was put in the place in 1984, I believe, to facilitate people like me to put rockets in space. And the bottom line is they never even had a licensing. I mean, they didn't even have a piece of paper that they could send out for me to even fill. And there was like 25 members of this CATS group that went in there to be licensed, and every one of them was so dishearted because of all the red tape that they got in Washington D.C. They they quit.
+Well, what happened is then the Space Transportation Department was put in the place in 1984, I believe, to facilitate people like me to put rockets in space. And the bottom line is they never even had a licensing. I mean, they didn't even have a piece of paper that they could send out for me to even fill. And there was like 25 members of this CATS group that went in there to be licensed, and every one of them was so dishearted because of all the red tape-
+
+[01:38:08] Art Bell:  
+Yeah.
+
+[01:38:08] Ky Michaelson:  
+That they got in Washington D.C., they quit.
 
 [01:38:10] Art Bell:  
-And
+Yeah.
 
 [01:38:11] Ky Michaelson:  
-Out of that whole bunch, we were the only ones that go out to the Black Rock Desert and launch a rocket, and the rocket that we did launch reached the speed of 3,205 miles an hour, which is the fastest vehicle ever built by a civilian, an amateur, and unfortunately, when it reached what's known as max Q,
+And out of that whole bunch, we were the only ones that go out to the Black Rock Desert and launch a rocket, and the rocket that we did launch reached the speed of 3,205 miles an hour, which is the fastest vehicle ever built by a civilian, an amateur, and unfortunately, when it reached what's known as max Q,
 
 [01:38:29] Art Bell:  
 Yeah,

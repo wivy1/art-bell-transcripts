@@ -2408,10 +2408,10 @@ We have a zoo here, but I also have a mystery, and I was hoping maybe you could 
 I'm your guy.
 
 [02:09:32] Caller 32 (Justin):  
-So I've been waking up the last two days in a row, and it's really interesting. I noticed
+So I've been waking up the last two days in a row, and it's really interesting. I noticed the first day-
 
 [02:09:38] Art Bell:  
-This upsets you. I mean, consider the alternative.
+This upsets you? I mean, consider the alternative.
 
 [02:09:42] Caller 32 (Justin):  
 Yeah, thank God. I've been waking up the last two days in a row, and I've found what appears to be some sort of markings in black ink on my left hand.

@@ -2257,10 +2257,10 @@ All right. Herr Wilhelm.
 All right. You're missing. You're missing the most important excavation Vendyl is on. He is about to unearth the Ark of the Covenant, the Tabernacle tent, and all of the temple artifacts of the ancient Hebrew temple.
 
 [02:25:55] Art Bell:  
-No, sir, I've not missed it. I am aware of that search as well, and I've seen a number of programs on it recently, and so I am very well aware of it. Is just
+No, sir, I've not missed it. I am aware of that search as well, and I've seen a number of programs on it recently, and so I am very well aware of it. Is just-
 
 [02:26:06] Caller 23 (Herr Wilhelm):  
-He's going back in November and December, and he will probably unearth it, probably then.
+Are you aware he's going back in November and December, and he will probably unearth it, probably then?
 
 [02:26:12] Art Bell:  
 Well, yeah, I am aware of it. Thank you for the call, sir. And here's what I would say: whether it's the Ark of the Covenant, truly an important find, or Noah's Ark on Mount Ararat, proving so many things at one time, it is going to force the world. It is going to force the world to look at the Bible afresh, wouldn't you say? To discover the Ark of the Covenant, to discover Noah's Ark. Either one of these two would cause the entire world, all religions, to review suddenly what's contained in the Bible. It would change many, many things. There would, of course, be people who would not believe anything. But for the vast majority, if it is proven to them scientifically, oh, believe me, it's going to bring on a lot of changes. East of the Rockies, you're on the air. Good morning.

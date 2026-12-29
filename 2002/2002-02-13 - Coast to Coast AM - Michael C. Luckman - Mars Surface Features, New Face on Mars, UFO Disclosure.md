@@ -1195,7 +1195,7 @@ Oh, really?
 Absolutely.
 
 [01:11:07] Art Bell:  
-Now, what was it about Mr. Falwell and Moral Majority that drove?
+Now, what was it about Mr. Falwell and Moral Majority that drove you?
 
 [01:11:13] Michael C. Luckman:  
 I don't want to get into particulars. I mean, it you know, it kind of you know, I think it kind of speaks for itself to anyone who was.

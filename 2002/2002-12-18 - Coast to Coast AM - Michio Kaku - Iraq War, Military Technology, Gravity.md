@@ -951,7 +951,7 @@ Yeah, well, anti-gravity is very, very difficult because you have to have negati
 We've never seen a bit, even a tiny little negative matter.
 
 [01:33:53] Michio Kaku:  
-No, if there was negative matter in the Earth, this is not antimatter, by the way. Antimatter we think falls down. Okay, antimatter is positive energy; it falls down. Negative matter, okay, is different from antimatter, would actually fall up. If there was negative matter when the Earth was very young, it would have fallen up billions of years ago and would be in outer space, almost by definition. So we looked for
+No, if there was negative matter in the Earth, this is not antimatter, by the way. Antimatter we think falls down. Okay, antimatter is positive energy; it falls down. Negative matter, okay, is different from antimatter, would actually fall up. If there was negative matter when the Earth was very young, it would have fallen up billions of years ago and would be in outer space, almost by definition. So we looked for it.
 
 [01:34:16] Art Bell:  
 Even deep within the bowels of the Earth, there wouldn't be.

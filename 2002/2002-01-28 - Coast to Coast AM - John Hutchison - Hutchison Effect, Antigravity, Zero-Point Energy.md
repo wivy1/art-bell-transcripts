@@ -425,10 +425,10 @@ They made donations.
 Of stuff.
 
 [00:17:05] John Hutchison:  
-Basically, yeah, they gave stuff and sometimes we had to purchase stuff, but it was very cheap. We had so much army surplus, so much other types of surplus, and the old wire, even back 100 years ago, let's say, was available in the scrapyards. Nobody wanted it except me. Except
+Basically, yeah, they gave stuff and sometimes we had to purchase stuff, but it was very cheap. We had so much army surplus, so much other types of surplus, and the old wire, even back 100 years ago, let's say, was available in the scrapyards. Nobody wanted it except me.
 
 [00:17:40] Art Bell:  
-You. All right, hold on, John, hold it right there. You've got to see this, folks, to my website artbell.com to program tonight's guest info and the videos. Seeing is believing. I'm Art Bell.
+Except you. All right, hold on, John, hold it right there. You've got to see this, folks, to my website artbell.com to program tonight's guest info and the videos. Seeing is believing. I'm Art Bell.
 
 Back now to John Hutchison, and John, it says here that your effect has been very well documented and seen many times by credentialed scientists and engineers. Now, if a credentialed scientist or engineer were to actually witness what I'm seeing on videotape,
 

@@ -1340,7 +1340,13 @@ As the bottom, yeah.
 And August as- oh my God!
 
 [01:51:25] Sean David Morton:  
-And then, but remember, this is the Nasdaq. Now we're not talking about the Dow Jones. Dow Jones has a tendency to create an artificial bubble. In and remember, according to the cycle, the last time we had you know the last year of the horse, if you will, China. This is the year of the Blackwater horse, but the year of the Fire Horse, which was 1966. You also had a huge amount of war, an oil crisis at the same time, the escalation of the Vietnam War, and you had a record stock market in that same year, which was also the last time you had, astrologically speaking, a an opposition of Pluto and Saturn.
+And then, but remember, this is the Nasdaq. Now we're not talking about the Dow Jones.
+
+[01:51:29] Art Bell:  
+Yeah.
+
+[01:51:29] Sean David Morton:  
+Dow Jones has a tendency to create an artificial bubble. In and remember, according to the cycle, the last time we had you know the last year of the horse, if you will, China. This is the year of the Blackwater horse, but the year of the Fire Horse, which was 1966. You also had a huge amount of war, an oil crisis at the same time, the escalation of the Vietnam War, and you had a record stock market in that same year, which was also the last time you had, astrologically speaking, a an opposition of Pluto and Saturn.
 
 [01:51:58] Art Bell:  
 So, in other words, you believe all this could occur even with an oil shock?

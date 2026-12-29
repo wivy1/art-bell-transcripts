@@ -883,10 +883,10 @@ All right, let's go east of the Rockies. Michelle in Albany, New York, with Dr. 
 Hello, I've been wanting to ask this question for quite some time, but it seems like no matter where I'm at, whether it's from city to city, town to town, and I just moved from California to New York, I hear outside and almost feel this low, deep, bassy-sounding, pulsating, intermittent noise. But anybody else I ask if they can hear it, they can't. Is it power lines? Do you happen to know what it is?
 
 [02:37:57] Nicholas J. Begich:  
-You're hearing what is referred to often as the Taos Hum or the Kokomo Hum. It's also heard in many places around the world. Great Britain has 500 cases reported annually. There was a congressman from New Mexico in conjunction with Los Alamos Labs and one of the other major labs went out and analyzed this and found that 1 to 3% of the population hear this low rumbling diesel sound. They did not identify a source, but they said it was a coherent signal, which means it was not natural. It is man-made, but I don't know that we had the. I think we had the fox in the henhouse making the inspection. So we probably
+You're hearing what is referred to often as the Taos Hum or the Kokomo Hum. It's also heard in many places around the world. Great Britain has 500 cases reported annually. There was a congressman from New Mexico in conjunction with Los Alamos Labs and one of the other major labs went out and analyzed this and found that 1 to 3% of the population hear this low rumbling diesel sound. They did not identify a source, but they said it was a coherent signal, which means it was not natural. It is man-made, but I don't know that we had the- I think we had the fox in the henhouse making the inspection. So we probably need to hear from an independent source.
 
 [02:38:33] Art Bell:  
-On that note, Doctor. We're out of time, buddy. That's it. It has been my pleasure to have you on the air. Obviously, we will do it again. You have a very good night, and again, thanks for appearing.
+All right. On that note, Doctor. We're out of time, buddy. That's it. It has been my pleasure to have you on the air. Obviously, we will do it again. You have a very good night, and again, thanks for appearing.
 
 [02:38:45] Nicholas J. Begich:  
 Hey, thanks for having me. My best to everyone this holiday season.

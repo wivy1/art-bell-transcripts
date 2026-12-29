@@ -3133,10 +3133,10 @@ Well, I was just going to ask you about what happened with the IRC thing, but yo
 Oh, it was some kind of victory. Let me tell you.
 
 [02:01:01] Caller 41 (Carrie):  
-I yeah, I was going to say how it war, but sounds like you won. So, no, the other thing was. And
+I-yeah, I was going to say, "How went the war?" But sounds like you won. So, no, the other thing was, you know-
 
 [02:01:08] Art Bell:  
-It wasn't me. It was you know these were people who I mean I barely know my way around IRC at all, but these people really knew what they were doing and they got together and it took about an hour, hour and a half and they got it all turned around.
+And it wasn't me. It was you know these were people who I mean I barely know my way around IRC at all, but these people really knew what they were doing and they got together and it took about an hour, hour and a half and they got it all turned around.
 
 [02:01:22] Caller 41 (Carrie):  
 Oh, that was quick.

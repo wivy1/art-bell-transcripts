@@ -181,10 +181,8 @@ And Alert Lab.
 [00:14:04] Art Bell:  
 Alert Labs. Wow. And so you see, folks, you don't need a special license nor anything else to listen to what Harry's talking to you about. This is hot stuff, and it's going on daily, and he monitored during nine eleven. This kind of stuff is wild, and so that is Mount Weather. I'll be damned. I'll be listening, okay.
 
-And
-
 [00:14:27] Harry Helms:  
-The main FEMA station, FEMA headquarters, is WGY 903.
+And the main FEMA station, FEMA headquarters, is WGY 903.
 
 [00:14:32] Art Bell:  
 Oh, really?

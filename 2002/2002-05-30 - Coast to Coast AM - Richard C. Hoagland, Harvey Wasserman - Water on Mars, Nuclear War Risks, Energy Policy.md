@@ -1648,16 +1648,22 @@ Seventy targets. Right. Why don't we talk about it that way? Seventy possible ta
 Number one, you got to stop creating it. The reactor's got to be shut.
 
 [01:29:12] Art Bell:  
-Okay, but
+Okay, but-
 
 [01:29:13] Harvey Wasserman:  
-But but but that number
+Then number two-
 
 [01:29:14] Art Bell:  
-Harvey, like you said, that's history. You know, it's
+Harvey, like you said, that's history.
 
 [01:29:16] Harvey Wasserman:  
-Created. Number two is it's got to stay where it is. You cannot move this stuff. You've got 70 targets, but if you start moving it, you got 3,000 targets. And you know, all you got to do is hit one of them. You wipe out a freeway. You wipe out I 70 or I 80 or I 90, and you've got a disaster on your hands of unparalleled importance. And the amount of radiation that could spread from just one of these shipments is very high.
+Okay, number two-
+
+[01:29:16] Art Bell:  
+You know, it's created.
+
+[01:29:18] Harvey Wasserman:  
+Number two is it's got to stay where it is. You cannot move this stuff. You've got 70 targets, but if you start moving it, you got 3,000 targets. And you know, all you got to do is hit one of them. You wipe out a freeway. You wipe out I 70 or I 80 or I 90, and you've got a disaster on your hands of unparalleled importance. And the amount of radiation that could spread from just one of these shipments is very high.
 
 [01:29:43] Art Bell:  
 Right.

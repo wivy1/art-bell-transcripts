@@ -887,7 +887,13 @@ Well, no no one knows what's coming. I mean, if we did know the future, we'd all
 The nuclear weapons they have. Do you think it could get to the point with respect to the pressure, the Chinese pressure, that it would be a use them or lose them kind of deal?
 
 [01:46:35] Christopher Ruddy:  
-Well, I don't think the I think Russia knows it has a great strategic advantage in nuclear weapons now over the U.S. and tactical.
+Well, I don't think the I think Russia knows it has a great strategic advantage in nuclear weapons now.
+
+[01:46:41] Art Bell:  
+Mm-hmm.
+
+[01:46:41] Christopher Ruddy:  
+Over the U.S. and tactical and-
 
 [01:46:44] Art Bell:  
 For the moment,

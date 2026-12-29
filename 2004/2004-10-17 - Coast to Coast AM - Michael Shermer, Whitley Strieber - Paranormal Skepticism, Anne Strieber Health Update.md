@@ -1825,10 +1825,28 @@ Just run the country like a corporation. Just you know, run it as a business. It
 Well, you know, all the politicians have to understand the amount of faith out there and be careful with it.
 
 [01:55:04] Michael Shermer:  
-Well, of course, right? You'll never get elected. You don't tread that fine line. I understand that,
+Well, of course.
+
+[01:55:05] Art Bell:  
+Right.
+
+[01:55:05] Michael Shermer:  
+You'll never get elected-
+
+[01:55:06] Art Bell:  
+Mm-hmm.
+
+[01:55:06] Michael Shermer:  
+You don't tread that fine line. I understand that,
 
 [01:55:09] Art Bell:  
-But what about people? People seem to have so many talents for which there is really no explanation. Witching, water witching, is certainly one of them. Maybe there's even a little science, perhaps mixed in with this. I don't know, but it does seem that some people are blessed with the ability to find water. Have you ever looked into that?
+Mm-hmm.
+
+[01:55:09] Michael Shermer:  
+But-
+
+[01:55:11] Art Bell:  
+What about people? People seem to have so many talents for which there is really no explanation. Witching, water witching, is certainly one of them. Maybe there's even a little science, perhaps mixed in with this. I don't know, but it does seem that some people are blessed with the ability to find water. Have you ever looked into that?
 
 [01:55:33] Michael Shermer:  
 Yep. There's been a number of really good controlled tests of water witches in a laboratory where there are buckets of water and these are opaque boxes in which inside there are big five-gallon jugs of Arrowhead water or just empty jugs of Arrowhead water. And the water witcher, the water dowser, has to determine which boxes have the water and which don't when they can't see through the boxes.

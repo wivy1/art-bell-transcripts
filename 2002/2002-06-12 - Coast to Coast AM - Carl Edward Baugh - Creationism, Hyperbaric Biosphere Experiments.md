@@ -1919,13 +1919,31 @@ But they also have a tremendous factor in that they have a three-tiered rainfore
 That's true,
 
 [02:41:30] Carl Edward Baugh:  
-And that the lower level gets
+And that the lower level gets-
 
 [02:41:33] Art Bell:  
-Triple canopy. Okay, triple canopy. I got it. Okay, west of the Rockies. You're on the air with Doctor Baugh. Hello.
+Triple canopy. Okay.
+
+[02:41:34] Carl Edward Baugh:  
+Triple canopy.
+
+[02:41:35] Art Bell:  
+I got it. Okay, west of the Rockies. You're on the air with Doctor Baugh. Hello.
 
 [02:41:38] Caller 14 (Macy):  
-Hi, Art. Hello, Doctor. It's good to speak to you again, Doctor. Thank you. I came to I came from California to Texas to see you.
+Hi, Art.
+
+[02:41:39] Art Bell:  
+Hello.
+
+[02:41:39] Caller 14 (Macy):  
+Hi, Doctor. It's good to speak to you again, Doctor.
+
+[02:41:42] Carl Edward Baugh:  
+Thank you.
+
+[02:41:43] Caller 14 (Macy):  
+I came to- I came from California to Texas to see you.
 
 [02:41:45] Carl Edward Baugh:  
 Well, fine. And what's your name?

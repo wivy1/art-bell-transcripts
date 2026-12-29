@@ -424,7 +424,13 @@ And he uses this real shrewd sixteenth century pun. He calls them demies, which 
 That's close enough for me, John. Pirates is a good enough analogy, I think, to what we understand to be modern terrorism. I think that's close enough for me.
 
 [01:19:14] John Hogue:  
-Yeah, and he says the words. He says they use subterfuge and ambush. That they are three, and you know he was talking about the axis of evil 450 years ago, before the president's speechwriters coined the phrase for the president, and they have been implied to be Persia, Mesopotamia, Iraq, and the Great Mongol from the East, which is either China or North Korea. So it would seem, and one could argue that one could look at biblical prophecy and beyond trying to see it as fundamentally written in stone. One can look a little more at it as well. It's several thousand years farther back. They might not have seen things as clearly as somebody from 500 years ago would see. So I sometimes-
+Yeah, and he says the words. He says they use subterfuge and ambush. That they are three, and you know he was talking about the axis of evil 450 years ago, before the president's speechwriters coined the phrase for the president.
+
+[01:19:32] Art Bell:  
+Axis of evil.
+
+[01:19:34] John Hogue:  
+And they have been implied to be Persia, Mesopotamia, Iraq, and the Great Mongol from the East, which is either China or North Korea. So it would seem, and one could argue that one could look at biblical prophecy and beyond trying to see it as fundamentally written in stone. One can look a little more at it as well. It's several thousand years farther back. They might not have seen things as clearly as somebody from 500 years ago would see. So I sometimes-
 
 [01:20:13] Art Bell:  
 Do you think the phrase "axis of evil" was just a perhaps unhappy coincidence?

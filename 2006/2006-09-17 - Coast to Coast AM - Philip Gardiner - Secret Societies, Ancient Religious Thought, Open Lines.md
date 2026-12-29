@@ -304,7 +304,7 @@ Art.
 Yes.
 
 [00:38:42] Caller 8:  
-Okay, I've been listening to you for decades and decades. No, no, no. I've been listening to you since '93, but it was from yesterday night, somebody said they'd been saying something like that. But I wanted to comment about - you were talking about making a trip to Vietnam. I know you were thinking about it,
+Okay, I've been listening to you for decades and decades. No, no, no. I've been listening to you since '93, but it was from yesterday night, somebody said they'd been saying something like that. But I wanted to comment about - you were talking about making a trip to Vietnam. I know you were- are thinking about it.
 
 [00:39:04] Art Bell:  
 Thinking hard about it. Yes,
@@ -1357,7 +1357,7 @@ Well, I've studied the five major world religions that I you know in high school
 You said you were having a lot of trouble. What kind of trouble?
 
 [02:10:21] Caller 14 (Colin):  
-Just well, just with religion and
+Just- well, just with religion and trying-
 
 [02:10:24] Art Bell:  
 Only with religion. I mean, what made you suddenly go from studying religion and possibly even being part of it to having trouble, there must have been something in your life that happened.
@@ -1366,7 +1366,13 @@ Only with religion. I mean, what made you suddenly go from studying religion and
 Well, no, at the seminary there was separate things that happened. That with the Catholic Church, when I can tell you that the scandal did not surprise me one bit. And so that
 
 [02:10:45] Art Bell:  
-Okay, yep. All right. All right. I'm going to hold it there. I so something obviously that was disturbing to him that shouldn't have happened in the seminary occurred. Well, something like that. Or as most of you know, I think some time ago I lost my wife. And there's a moment where you're tempted to be angry with God for something like that, but in the end, you it didn't turn out that way for me. I guess it could have, but I didn't get angry at God because I don't know His ways and I don't know what's meant to be and what is not meant to be and what God has done and where God really does have His hand involved and I loosely use the name God. I was just in China where Buddhism and Taoism are the two major religions. It was very interesting. Our guide, the guide who was taking us around Hong Kong, said that during the week he's a Buddhist and during the weekend he's a Taoist. For those of you familiar with the religion, you might get a kick out of that. Let's go to the international line and say hello there. You're on the air.
+Okay.
+
+[02:10:46] Caller 14 (Colin):  
+Yep. And, uh-
+
+[02:10:46] Art Bell:  
+All right. All right. I'm going to hold it there. I so something obviously that was disturbing to him that shouldn't have happened in the seminary occurred. Well, something like that. Or as most of you know, I think some time ago I lost my wife. And there's a moment where you're tempted to be angry with God for something like that, but in the end, you it didn't turn out that way for me. I guess it could have, but I didn't get angry at God because I don't know His ways and I don't know what's meant to be and what is not meant to be and what God has done and where God really does have His hand involved and I loosely use the name God. I was just in China where Buddhism and Taoism are the two major religions. It was very interesting. Our guide, the guide who was taking us around Hong Kong, said that during the week he's a Buddhist and during the weekend he's a Taoist. For those of you familiar with the religion, you might get a kick out of that. Let's go to the international line and say hello there. You're on the air.
 
 [02:11:57] Caller 15:  
 Hey, Art. How's it going?

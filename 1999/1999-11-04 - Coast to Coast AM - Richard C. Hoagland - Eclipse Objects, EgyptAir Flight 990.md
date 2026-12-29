@@ -128,13 +128,19 @@ So there's one going on in Egypt, David, as we speak, which has not been mention
 Right,
 
 [00:13:51] Richard C. Hoagland:  
-Showing B-1s and a whole flotilla of aircraft from six other nations. There are 11 nations participating with us in this exercise. They're storming the beaches at Alexandria. They're doing mock, you know, routines out in the desert of Egypt, and you have not seen one frame or heard one word about this simultaneous with the coverage of whatever happened to Flight and this, of course, was attacked by Gaddafi. It was attacked by Saddam Hussein, as provocative as aimed against them, and you know their nations, and as a reason for terrorism, this would make one hell of a good reason. But for some curious reason, it hasn't been mentioned at all that that activity is going on tonight, even as we're having this conversation. It's called Bright Star.
+Showing B-1s and a whole flotilla of aircraft from six other nations. There are 11 nations participating with us in this exercise. They're storming the beaches at Alexandria. They're doing mock, you know, routines out in the desert of Egypt, and you have not seen one frame or heard one word about this simultaneous with the coverage of whatever happened to Flight and this, of course, was attacked by Gaddafi. It was attacked by Saddam Hussein, as provocative as aimed against them, and you know their nations, and as a reason for terrorism, this would make one hell of a good reason. But for some curious reason, it hasn't been mentioned at all that that activity is going on tonight, even as we're having this conversation.
+
+[00:14:36] Art Bell:  
+Hmm.
+
+[00:14:37] Richard C. Hoagland:  
+It's called Bright Star.
 
 [00:14:39] Art Bell:  
-Bright
+Bright Star.
 
-[00:14:39] Richard C. Hoagland:  
-Star. Anyway, I'm sitting here looking at this Milwaukee Journal Sentinel article, which says that while Waukesha County is staging a mock bioterrorist attack beginning November 6, it's called Operation Wake Up Call, and federal and local officials will embark on the first of its kind in the nation disaster drill, built around a mock anthrax attack, which of course mirrors exactly what Nightline did several weeks ago
+[00:14:40] Richard C. Hoagland:  
+Anyway, I'm sitting here looking at this Milwaukee Journal Sentinel article, which says that while Waukesha County is staging a mock bioterrorist attack beginning November 6, it's called Operation Wake Up Call, and federal and local officials will embark on the first of its kind in the nation disaster drill, built around a mock anthrax attack, which of course mirrors exactly what Nightline did several weeks ago
 
 [00:15:09] Art Bell:  
 That's right.
@@ -472,19 +478,31 @@ Well, unless there was some Arctic at another point on Earth. Well, you see, rig
 How far south?
 
 [00:36:39] Caller 2 (Eric):  
-I think probably south in as in south of South Dakota, maybe Missouri or south of that. South of
+I think probably south in as in south of South Dakota, maybe Missouri or south of that.
 
-[00:36:45] Art Bell:  
-Don't you know where I am?
+[00:36:44] Art Bell:  
+I'm south of that. Don't you know where I am?
 
 [00:36:46] Caller 2 (Eric):  
 Oh no, no, you're further west.
 
 [00:36:48] Art Bell:  
-Oh oh no! Listen, I'm look. I'm closer to Los Angeles than just about anything else. Las Vegas, if you look at a map, I'm. You're rising. No, I'm sinking. According to what you just said, I am sinking,
+Oh oh no! Listen, I'm- Look, I'm closer to Los Angeles than just about anything else. Las Vegas,
+
+[00:36:54] Caller 2 (Eric):  
+Oh.
+
+[00:36:54] Art Bell:  
+If you look at a map, I'm- So-
+
+[00:36:56] Caller 2 (Eric):  
+You'd be rising.
+
+[00:36:57] Art Bell:  
+No, I'm sinking. According to what you just said, I am sinking. And I'm-
 
 [00:37:02] Caller 2 (Eric):  
-And I'm. So I, I think that part is probably rising because of plate tectonics, but. I know the perfect
+So I think that part is probably rising because of plate tectonics, but. I know the perfect
 
 [00:37:09] Art Bell:  
 Way to comment. Well, okay, in that case, I'd be a brand new mountain here.

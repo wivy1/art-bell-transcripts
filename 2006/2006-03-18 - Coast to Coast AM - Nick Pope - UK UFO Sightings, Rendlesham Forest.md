@@ -388,10 +388,16 @@ Yeah, I got a question. I've seen your movies, and now you brought up the story 
 Not plural. I only had one.
 
 [00:24:54] Caller 5 (Tim):  
-Yeah, I saw that movie. Plus, you're talking about global warming. So, is the next progression then a deep freeze? And
+Yeah, I saw that movie.
 
-[00:25:02] Art Bell:  
-Entirely certainly entirely possible. The premise in the movie, sir, is also not only possible, but actually more or less underway right now. The current that keeps England and Europe, most of Europe, temperate, is beginning to splinter and stop.
+[00:24:56] Art Bell:  
+Yeah.
+
+[00:24:56] Caller 5 (Tim):  
+Plus, you're talking about global warming. So, is the next progression then a deep freeze? And in the movie-
+
+[00:25:03] Art Bell:  
+Entirely- certainly entirely possible. The premise in the movie, sir, is also not only possible, but actually more or less underway right now. The current that keeps England and Europe, most of Europe, temperate, is beginning to splinter and stop.
 
 [00:25:20] Caller 5 (Tim):  
 So, will it affect just the North Pole or North and South?

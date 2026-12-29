@@ -991,19 +991,19 @@ Who?
 You know True, no metaphysics. It's hard to believe and accept, but nevertheless, the groups working with the government are very capable of, shall we say, shoving souls around and putting them anywhere as they want.
 
 [01:39:56] Art Bell:  
-Where are you calling from, then?
+Where are you calling from, ma'am?
 
 [01:39:57] Caller 5:  
-Portland,
+Salt Lake City.
 
 [01:39:58] Art Bell:  
-Oregon. Okay. Any other questions?
+Okay. Any other questions?
 
 [01:39:59] Caller 5:  
 Ah, that's fine. Thanks very much.
 
 [01:40:01] Art Bell:  
-Thank you very much, and good morning. This, yes, you're beginning to get a bit metaphysical on us now, Al, but you say I'm sure it all winds together.
+All right. Thank you very much, and good morning. This, yes, you're beginning to get a bit metaphysical on us now, Al, but you say I'm sure it all winds together.
 
 [01:40:11] Al Bielek:  
 It all locks together, but I'll try to keep it to hard science and things which are directly observable.

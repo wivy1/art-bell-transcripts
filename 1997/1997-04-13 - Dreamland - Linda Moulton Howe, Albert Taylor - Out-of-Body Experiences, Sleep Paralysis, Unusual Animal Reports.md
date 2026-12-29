@@ -1458,7 +1458,7 @@ And you know, it's been difficult, but we still have our faith. And in any event
 Mm-hmm.
 
 [01:48:17] Caller 4 (John):  
-He says you're simply not ready, though. He always said that, and I almost- I've been-
+He says you're simply not ready, though. He always said that, and I almost- I've been feeling-
 
 [01:48:22] Art Bell:  
 A prie- excuse me, a priest told you that?

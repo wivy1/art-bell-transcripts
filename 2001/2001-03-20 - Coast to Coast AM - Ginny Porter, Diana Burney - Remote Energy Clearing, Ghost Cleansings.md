@@ -3131,13 +3131,19 @@ Uh-huh.
 So anyhow, try to try to really nail something down with the new equipment versus the old equipment, and considering the technology change right now, I would have to give a little bit more thought as to whether I really could think back and say I saw anything that was very disturbing, but what I did see is how we're all concerned about the energy crunch. Back in the '70s, I used to fly the New York route for oh a year or two or three, regular. And when we had what I call these phony fuel crunch, where there was supposed to be no more fuel in the world,
 
 [02:43:10] Art Bell:  
-Talking about in the '70s. Yeah,
+Talking about in the '70s?
 
 [02:43:12] Caller 21 (Dave):  
-You know I would be letting down.
+Yeah. You know I would be letting down.
 
 [02:43:14] Art Bell:  
-Well, it wasn't that there was no more fuel in the world. They were ticked off at us and they cut us off.
+Well, it wasn't that there was no more fuel in the world.
+
+[02:43:17] Caller 21 (Dave):  
+That's right.
+
+[02:43:18] Art Bell:  
+They were ticked off at us and they cut us off.
 
 [02:43:20] Caller 21 (Dave):  
 Yeah, Art, I'll tell you, you could be letting down and going into LaGuardia, and you would actually see ships out on the horizon.

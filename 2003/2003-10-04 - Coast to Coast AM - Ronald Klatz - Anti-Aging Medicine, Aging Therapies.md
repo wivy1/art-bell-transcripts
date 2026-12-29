@@ -2433,13 +2433,19 @@ That's how it goes. But with an under an anti-aging scenario where life expectan
 Well, there would be positive things. For example, right now, I don't think people really particularly pay attention to ecological problems that will manifest themselves, for example, in 100 years, because
 
 [02:40:06] Ronald Klatz:  
-They don't think they're going to be around to worry about.
+They don't think they're going to be around to worry about it.
 
 [02:40:08] Art Bell:  
-Being honest, yeah. To be really brutally honest, most people know damn well they're not going to be here in 100 years. So, who the hell cares? And
+Being honest, yeah. To be really brutally honest, most people know damn well they're not going to be here in 100 years.
+
+[02:40:13] Ronald Klatz:  
+Right.
+
+[02:40:13] Art Bell:  
+So, who the hell cares? It's a-
 
 [02:40:15] Ronald Klatz:  
-When do people become philosophical? They become philosophical after the age of 35 or 40.
+And when do people become philosophical? They become philosophical after the age of 35 or 40.
 
 [02:40:22] Art Bell:  
 Oh, I've noticed the process well underway.

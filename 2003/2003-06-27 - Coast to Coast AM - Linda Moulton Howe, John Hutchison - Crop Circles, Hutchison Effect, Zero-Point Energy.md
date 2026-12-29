@@ -1190,10 +1190,10 @@ Premiere Radio Networks presents Coast to Coast AM with George Noory, and now fi
 Magic of the Night. You know, John Hutchison is my guest, and if what he says is true, then he's levitated objects in the air. There's proof of it-stills, video, levitated material things in the air. And we'll talk about what those are. He's developed a power cell, a battery that scavenges whatever it is out there for power. And you know, if all of this really were true, the Canadian government, yeah, they'd take his lab, and they'd probably truss him up like a Christmas turkey. In a moment, we'll continue. You know, I've always been very, very skeptical about people with claims, whether it be a carburetor that goes 150 miles, or whether it be a little black box that produces more output than it does, you know, have input. In other words, an energy generating device. All of these things. They have fairs where people bring these things and demonstrate them. And can I look in the box? Oh, you can't look in the box. That's proprietary. You know, can't look in the box. But they make these claims. And I've always been, and I think properly, extremely skeptical of these claims. However, here we have John, who's talking about levitating things, who's talking about turning metals into a moving jelly-like substance as a result of this radiation process that he's come up with. And I would normally be every bit as skeptical, and the battery, of course, 1 volt, nearly continuous, and builds right back up again, hardly any current, but nevertheless 1 volt. Now, you know, normally I just sort of laugh this off, I think, but I put up this recent antenna, you all know about, thousand foot loop times two, two thousand foot loops, and I'll be damned if there's not all kinds of anomalous energy coming from this thing, you know, about 400 volts. I don't know what kind of current yet, AC and DC components. I mean, really weird. This is coming from. Well, I don't know where the hell it's coming from. Is really the bottom line. It's pretty anomalous right now. Since I've got you on the line, John, you know about it, maybe or something about it. Where do you think it's coming from?
 
 [01:29:35] John Hutchison:  
-I think it's coming from what the old timers are used to call the ether. The
+I think it's coming from what the old timers, Art, used to call the ether.
 
 [01:29:41] Art Bell:  
-Ether. Well, it's like saying.
+The ether. Well, it's like saying-
 
 [01:29:43] John Hutchison:  
 Yeah, that's going way back in time.
@@ -2162,7 +2162,13 @@ Yeah, I tend to get that way, and then I have I tend to also live quite a social
 Well, then you're not as much of a recluse as I imagined you might be. Kind of stuck in your lab doing this sort of thing,
 
 [02:07:07] John Hutchison:  
-And I'm a fairly sociable character. Art, I get on some I get sidetracked. I like to get into some engineering projects and restoration of some old ham radio equipment set from radio sales or something like that. You know, or I might get an inspiration to build a cannon or something on the lathe. This sort of a
+And I'm a fairly sociable character. Art, I get on some I get sidetracked. I like to get into some engineering projects and restoration of some old ham radio equipment set from radio sales or something like that, you know.
+
+[02:07:21] Art Bell:  
+Yes. Uh-huh.
+
+[02:07:22] John Hutchison:  
+Or I might get an inspiration to build a cannon or something on the lathe. This sort of a
 
 [02:07:27] Art Bell:  
 Cannon.

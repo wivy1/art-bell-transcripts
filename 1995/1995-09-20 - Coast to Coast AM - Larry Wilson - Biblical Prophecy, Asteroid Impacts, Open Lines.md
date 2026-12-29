@@ -1636,10 +1636,10 @@ But now, now this has reached new heights out here. This, this is really ridicul
 Well, there may be heights in L.A.—
 
 [02:03:01] Caller 13 (John):  
-Well,
+Well, or lows.
 
-[02:03:01] Art Bell:  
-or lows. Yeah, thank you.
+[02:03:02] Art Bell:  
+Yeah, thank you.
 
 [02:03:03] Caller 13 (John):  
 Anyway, hello, hello from all of us out there, Artiste and John and Tyler and all the rest of us out there on the IRC channel.

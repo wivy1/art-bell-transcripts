@@ -1922,7 +1922,19 @@ It's positive.
 Well, that's exactly what this book is doing. I'm showing people what's coming down the line. I don't have all the answers, and I often wonder about the devil and why he exists at all. But that's -
 
 [02:52:52] Caller 18 (Leah):  
-You're saying. Okay, you're relating this to the Titanic. You're saying if you showed me the Titanic and told me not to get on it, you're relating that to your book. And so, so you're saying through your book, you're telling people not to be involved in this Armageddon that's coming. How is that possible?
+But you're saying- Okay, you're relating this to the Titanic. You're saying if you showed me the Titanic and told me not to get on it-
+
+[02:52:58] Patrick Heron:  
+Yeah, it's a metaphor.
+
+[02:52:58] Caller 18 (Leah):  
+You're relating that to your book?
+
+[02:53:00] Patrick Heron:  
+It's just-
+
+[02:53:00] Caller 18 (Leah):  
+And so you're saying through your book, you're telling people not to be involved in this Armageddon that's coming. How is that possible?
 
 [02:53:07] Patrick Heron:  
 I'm showing them the- I'm what I'm doing is giving the showing them first of all that this is exactly what's going to happen. The Jews are back in Israel. Writing is on the wall. The next thing that's coming down is going to be the apocalypse. But we don't have to be there. There's an escape route and a way out.

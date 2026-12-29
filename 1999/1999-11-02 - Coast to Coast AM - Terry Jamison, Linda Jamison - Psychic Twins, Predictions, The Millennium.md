@@ -233,10 +233,10 @@ Oh, it was about 10 o'clock, about three weeks ago.
 Okay, and it just sped across the sky or what?
 
 [00:32:14] Caller 3 (Bobby):  
-It pretty much went straight down, but like remember during Desert Fox, how you talked about Desert
+It pretty much went straight down, but like remember during Desert Fox, how you talked about the-
 
 [00:32:20] Art Bell:  
-Storm?
+Desert Storm?
 
 [00:32:22] Caller 3 (Bobby):  
 No, no, the Desert Fox operation when you talked about the comms that went down, like at twelve, and they never found it.

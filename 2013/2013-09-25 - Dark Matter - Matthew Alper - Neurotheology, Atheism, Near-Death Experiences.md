@@ -671,10 +671,28 @@ No, that's just me.
 No, that's just you. You know, people. You know that you make people very angry, right?
 
 [01:06:56] Matthew Alper:  
-Well, I mean, what I'm suggesting here essentially would invalidate anyone's beliefs, whether you believe in the power of the crystal at your bedside or-
+Well, I mean, what I'm suggesting here essentially would invalidate anyone's beliefs, whether you believe in the power of the crystal-
+
+[01:07:07] Art Bell:  
+It would.
+
+[01:07:07] Matthew Alper:  
+At your bedside or-
 
 [01:07:08] Art Bell:  
-Agree. It does them all in. I absolutely agree. Right. Yeah, I agree. All right, hold on. We're going to take a brief break here and think about all this. Think really hard about all this. When we come back, we'll talk about near-death experiences. That should be an interesting one. What do you think? Light? Do you see the light down end of the hall? There's a light.
+I agree. It does them all in.
+
+[01:07:11] Matthew Alper:  
+All of them.
+
+[01:07:11] Art Bell:  
+I absolutely agree.
+
+[01:07:12] Matthew Alper:  
+Right. No.
+
+[01:07:12] Art Bell:  
+Yeah, I agree. All right, hold on. We're going to take a brief break here and think about all this. Think really hard about all this. When we come back, we'll talk about near-death experiences. That should be an interesting one. What do you think? Light? Do you see the light down end of the hall? There's a light.
 
 [01:09:35] Ross Mitchell (recording):  
 You're listening to Dark Matter with Art Bell. For you to really matter, please dial 1-855-REAL-UFO. That's 1-855-732-5836.

@@ -844,7 +844,7 @@ Thank you.
 I mean, with such great humor.
 
 [00:46:07] Joy Gilbert:  
-I do, I do, because during when it happened, Art, you know, obviously if you talk to me a day after it happened, I was in shock. I was devastated. Even though I was feeling the love that I had felt all my life from these beings with them and knowing that they had been with me all my life, knowing they'd save my daughters, knowing that these beings were always leading me and caring for me, and yet I saw them physically. I saw what they looked like, and yes, that's devastating to have somebody touch you with a hand that the skin skin texture different than the skin texture. But what they
+I do, I do, because during when it happened, Art, you know, obviously if you talk to me a day after it happened, I was in shock. I was devastated. Even though I was feeling the love that I had felt all my life from these beings with them and knowing that they had been with me all my life, knowing they'd save my daughters, knowing that these beings were always leading me and caring for me, and yet I saw them physically. I saw what they looked like, and yes, that's devastating to have somebody touch you with a hand that the skin skin texture different than the skin texture. But what they do is-
 
 [00:46:46] Art Bell:  
 What is it like, scaly?

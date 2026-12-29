@@ -872,19 +872,31 @@ Oh well, Charles Ostman is actually a friend of mine.
 Oh no kidding!
 
 [00:56:01] John McKinnon:  
-I had worked in. I was director of multimedia productions at a software company in Berkeley, California, and had the opportunity to meet Charles on a number of times. And I wanted to, of course, after I heard him on his show, I was like, "Oh my god!" Well, yet Charles is very difficult to understand, and his conversation and discourse is very
+I had worked in. I was director of multimedia productions at a software company in Berkeley, California, and had the opportunity to meet Charles on a number of times. And I wanted to, of course, after I heard him on his show, I was like, "Oh my god!" Well, yet Charles is very difficult to understand, and his conversation and discourse is-
 
 [00:56:27] Art Bell:  
-Rapid and very technical.
+Very rapid and very technical.
 
 [00:56:29] John McKinnon:  
-Right, and he actually speaks a different language than just about it.
+Right, and he actually speaks a different language than-
 
-[00:56:33] Art Bell:  
-Pretty much, he does.
+[00:56:34] Art Bell:  
+Just about. That's right, he does.
 
 [00:56:35] John McKinnon:  
-However, he's brilliant. Yes, and I thought if I could distill this and put it in layman's terms within the framework of a documentary, that I would be doing a great thing.
+Pretty much the rest of us.
+
+[00:56:36] Art Bell:  
+He does.
+
+[00:56:36] John McKinnon:  
+However, he's brilliant.
+
+[00:56:37] Art Bell:  
+Yes.
+
+[00:56:38] John McKinnon:  
+And I thought if I could distill this and put it in layman's terms within the framework of a documentary, that I would be doing a great thing.
 
 [00:56:48] Art Bell:  
 So here you were, Charles Ostman,

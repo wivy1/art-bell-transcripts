@@ -550,10 +550,16 @@ That's okay, sir. Go ahead.
 I predict that the that Hoover Dam is going to break, and that Lake Mead is going to come rushing down the Colorado River, and it's going to refill that Salton Sea in that entire area because I believe there's going to be a snow melt.
 
 [00:29:40] Art Bell:  
-Now, now, why would okay, but why would Hoover Dam
+Now, now, why would Hoover D-
+
+[00:29:41] Caller 10 (Jim):  
+Colorado.
+
+[00:29:42] Art Bell:  
+Okay, but why would Hoover Dam
 
 [00:29:43] Caller 10 (Jim):  
-Earthquake
+Big earthquake.
 
 [00:29:44] Art Bell:  
 Break? Oh, earthquake.

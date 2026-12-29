@@ -1393,19 +1393,19 @@ You were talking to him.
 We had a number sequence we went through, and when we went when we got to twelve and a half, I looked over and he was not there.
 
 [01:33:20] Art Bell:  
-The number sequence, I take it, was part of
+The number sequence, I take it, was part of-
 
 [01:33:24] Caller 14:  
-This
+Part of, yeah.
 
 [01:33:24] Art Bell:  
 This thing that you two were putting together.
 
 [01:33:26] Caller 14:  
-Right, right. And and
+Right, right. And-
 
 [01:33:29] Art Bell:  
-So then these men came, guys in suits, no doubt.
+And so then these men came, guys in suits, no doubt.
 
 [01:33:34] Caller 14:  
 Yes.

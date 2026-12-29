@@ -935,7 +935,13 @@ But as long as you have a scanner that was built prior to the law,
 Then you're good to go.
 
 [00:58:09] Art Bell:  
-You're grandfathered in, and you can listen to all the calls you want, right?
+You're grandfathered in, and you can-
+
+[00:58:10] Harold Ort:  
+Right.
+
+[00:58:10] Art Bell:  
+Listen to all the calls you want, right?
 
 [00:58:11] Harold Ort:  
 Sure. Well, you can. Still illegal. You can. Everybody that has it does, you know. But yeah, you don't. You don't. Basically, you don't talk about it. You don't broadcast that and say, "Hey, I sit here and listen to Grandma and Susie." The same with cordless phones. You know, those frequencies are in scanners,
@@ -1121,13 +1127,19 @@ Yeah, I mean, it would be. I thought about it, and it should be legal, but they 
 But that's the beauty of it, that they would you know when you're irritating the system so nicely and so painlessly, it's so effortless. When what do you program your scanner? You plug it into a phone jack.
 
 [01:07:26] Art Bell:  
-Yeah,
+Yeah, you stream-
 
 [01:07:26] Harold Ort:  
 Whatever you do computers.
 
 [01:07:28] Art Bell:  
-You stream the audio, and that's it.
+You stream the audio, and-
+
+[01:07:29] Harold Ort:  
+Done.
+
+[01:07:29] Art Bell:  
+And that's it.
 
 [01:07:30] Harold Ort:  
 Yeah, that's right. Yeah, that's not even- I could even do that. It's not rocket science. Perfect. It's- it- and I would think that you'd have one heck of an audience.
@@ -1643,10 +1655,10 @@ Have they?
 Yeah,
 
 [01:32:51] Art Bell:  
-And I would think that would be very difficult most times. I mean, it is-
+And I would think that would be very difficult most times. I mean, it-
 
 [01:32:54] Harold Ort:  
-Very yeah. You've got to they're relying on a lot of you know depending on the shortwave frequency, you know, a few blocks, a few miles away, you can be causing interference to another service, maybe a harmonic frequency.
+It is very, yeah. You've got to- yeah, they're relying on a lot of you know depending on the shortwave frequency, you know, a few blocks, a few miles away, you can be causing interference to another service, maybe a harmonic frequency.
 
 [01:33:08] Art Bell:  
 So that's, I assume, how they usually get caught, rather than the FCC tracking them down.
@@ -1775,7 +1787,13 @@ Well, yeah, it really is working. The enforcement is working.
 Right. You don't need to clean up but about three or four people. Years ago, there were you know when I was a kid with CB in the '60s, there weren't but about- and a lot of them, Texas and Florida- there weren't but about eight or ten, a dozen of these clowns, you know, that you could hear.
 
 [01:37:33] Art Bell:  
-Well, it's like the IRS, you know, they bust somebody high profile for evading taxes, and that scares the bejesus out of everybody else, right?
+Well, it's like the IRS, you know, they bust somebody high profile for evading taxes,
+
+[01:37:39] Harold Ort:  
+Right.
+
+[01:37:39] Art Bell:  
+And that scares the bejesus out of everybody else, right?
 
 [01:37:41] Harold Ort:  
 Well, it hasn't. That's a good effect,
@@ -1784,10 +1802,16 @@ Well, it hasn't. That's a good effect,
 And it works.
 
 [01:37:44] Harold Ort:  
-Sure, it works. Should be now.
+Sure.
+
+[01:37:44] Art Bell:  
+It works.
+
+[01:37:45] Harold Ort:  
+As it should be.
 
 [01:37:47] Art Bell:  
-That's fine, all fine and well, and I'm happy he's doing that with ham radio, but then comes Citizens Band, and boy, yeah, and you know, I don't know how much enforcement is going on in the CB bands. Do you?
+Now, that's fine, all fine and well, and I'm happy he's doing that with ham radio, but then comes Citizens Band, and boy, yeah, and you know, I don't know how much enforcement is going on in the CB bands. Do you?
 
 [01:38:05] Harold Ort:  
 Yeah, he's not the man, of course.
@@ -1925,10 +1949,10 @@ To find out what's up ahead, to find out what hazards are around.
 It's good for that stuff. You can't use a cell phone to find out where the cop is, can you?
 
 [01:44:56] Art Bell:  
-Well, I wasn't going to mention the cop, but I mean, oh, you know,
+Well, I wasn't going to mention the cop, but I mean-
 
 [01:44:59] Harold Ort:  
-But you don't want to get a ticket, right?
+Oh, you know, but you don't want to get a ticket, right?
 
 [01:45:03] Art Bell:  
 That's what radar detectors are for, and that's all.
@@ -1970,7 +1994,13 @@ And they're actually at times crushingly strong, aren't they? Very easy to hear.
 Yes, loud and clear. Yes, five by nine, as I say.
 
 [01:48:45] Art Bell:  
-But you can also listen to other aspects of space, can't you? And oh, sure. And military.
+But you can also listen to other aspects of space, can't you? And mi-
+
+[01:48:48] Harold Ort:  
+Oh, sure.
+
+[01:48:49] Art Bell:  
+And mi- and military.
 
 [01:48:50] Harold Ort:  
 And military, yeah, you can, and it's easy. A lot of frequencies. I could, you know, everything from Edwards Air Force Base to all that high flying X aircraft. And a lot of it's up in that military air band from what 225 to 400.
@@ -3344,7 +3374,19 @@ Yes, this is Lloyd calling from Winnipeg, Manitoba.
 Yes, sir.
 
 [02:58:40] Caller 13 (Lloyd):  
-Yeah, I've got a, I guess, a predicament of sorts that happened to me in 1993. And you being a radio meister of sorts, maybe you're the person that might be able to answer it for me. Okay. Usually in the evenings, I listen to CBC Radio 990 AM from 11 till 1 or so. They have various types of music and plays and stuff. Right. And then the station goes off air at 1 a.m.
+Yeah, I've got a, I guess, a predicament of sorts that happened to me in 1993. And you being a radio meister of sorts, maybe you're the person that might be able to answer it for me. Okay. Usually in the evenings, I listen to CBC Radio 990 AM.
+
+[02:58:58] Art Bell:  
+Yes.
+
+[02:58:59] Caller 13 (Lloyd):  
+From 11 till 1 or so. They have various types of music and plays and stuff, eh?
+
+[02:59:06] Art Bell:  
+Right.
+
+[02:59:06] Caller 13 (Lloyd):  
+And then the station goes off air at 1 a.m.
 
 [02:59:10] Art Bell:  
 Right.

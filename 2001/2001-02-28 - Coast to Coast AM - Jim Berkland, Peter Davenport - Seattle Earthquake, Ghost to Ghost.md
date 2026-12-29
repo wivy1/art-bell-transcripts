@@ -819,16 +819,22 @@ Oh, no kidding.
 Yeah.
 
 [01:05:58] Art Bell:  
-All right, so you moved into the house with his son, and then one other?
+All right, so you moved into the house-
+
+[01:06:01] Caller 2 (Todd):  
+Uh-huh.
+
+[01:06:02] Art Bell:  
+With his son, and then one other?
 
 [01:06:04] Caller 2 (Todd):  
-Actually, two other,
+Actually, two other people.
 
 [01:06:05] Art Bell:  
 Two others. All right.
 
 [01:06:06] Caller 2 (Todd):  
-And we all from time to time, had a number of experiences. But I think that I probably, for some reason, had the most, or kind of absorbed the brunt of the experiences. As a matter of fact, as that last guest that you just had on there, I just wanted to say that those types of stories in the house were a common type occurrence.
+Yes. And we all from time to time, had a number of experiences. But I think that I probably, for some reason, had the most, or kind of absorbed the brunt of the experiences. As a matter of fact, as that last guest that you just had on there, I just wanted to say that those types of stories in the house were a common type occurrence.
 
 [01:06:30] Art Bell:  
 What kind of like what?

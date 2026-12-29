@@ -347,16 +347,22 @@ You know, I think by the end of the exercise, there was no ambiguity about what 
 Interesting. Is there anything that you could say, knowledge that you have, that you could say tonight that would likely get you killed?
 
 [00:55:27] Charles Faddis:  
-I'm not
+Uh-
 
-[00:55:28] Art Bell:  
-Asking you to say it.
+[00:55:27] Art Bell:  
+And I'm not asking you to say it.
 
 [00:55:28] Charles Faddis:  
-Killed by our own people.
+Killed by our own people?
 
 [00:55:31] Art Bell:  
-Maybe yeah. Does that happen?
+Maybe, yeah.
+
+[00:55:32] Charles Faddis:  
+Yeah.
+
+[00:55:32] Art Bell:  
+Does that happen?
 
 [00:55:35] Charles Faddis:  
 You know, I think you know. All kidding aside, in order to get yourself targeted for lethal action, to use the euphemism or the antiseptic term, by the U.S. government, you would really have to put yourself you'd have to put yourself you know on the other side of with some group that is targeting Americans. You know, you'd have to join Al Qaeda or some similar group that's
@@ -371,10 +377,16 @@ You would have to do something like that. Now, I think what you could much more 
 Well, in the case of a CIA operative, if he were to begin to turn, that would be far more dangerous than somebody from Cleveland, Ohio, who decides to join Al Qaeda in Somalia. I mean, you could potentially do so much more damage. So, I would think you would be a special threat.
 
 [00:56:51] Charles Faddis:  
-You know, you're worried. Anytime you're worried about somebody who's been involved in that kind of stuff, you're not only worried about expertise, but you're worried about all the stuff that you carry around in your head, right? Because you carry around in your head the names of. We could talk all day about in generic terms about running assets, and nobody really cares because that that hasn't that business hasn't changed in a very long time. We start talking about identities of assets, or specific pieces of intelligence, or that kind of specificity. Then we're in a whole different
+You know, you're worried. Anytime you're worried about somebody who's been involved in that kind of stuff, you're not only worried about expertise, but you're worried about all the stuff that you carry around in your head, right? Because you carry around in your head the names of. We could talk all day about in generic terms about running assets, and nobody really cares because that that hasn't that business hasn't changed in a very long time. We start talking about identities of assets, or specific pieces of intelligence, or
+
+[00:57:17] Art Bell:  
+Mm-hmm.
+
+[00:57:18] Charles Faddis:  
+That kind of specificity, then we're in a whole different realm.
 
 [00:57:21] Art Bell:  
-Realm. When you leave the CIA, and you're going to embark on a new career, you're going to write books. Maybe you're going to go and talk shows like this, or CNN, or wherever you know end up. In other words, you're becoming media active. Does the CIA have a way of having a chat with you about where you can and where you cannot go?
+Mm-hmm. When you leave the CIA, and you're going to embark on a new career, you're going to write books. Maybe you're going to go and talk shows like this, or CNN, or wherever you know end up. In other words, you're becoming media active. Does the CIA have a way of having a chat with you about where you can and where you cannot go?
 
 [00:57:54] Charles Faddis:  
 What happens when if you're when you're working the way I was working, you're obviously undercover the entire time you're working because you know you don't run around overseas with a CIA badge.
@@ -662,10 +674,16 @@ Yeah, that's right. Close up. So if the Syrians do have biologicals, one can ima
 Well, at this point, you know, look, you're talking about a war zone. It's been going on for two years. Big chunks of territory are not under government control anymore. Stuff has been moved around. Government bases have been overrun. So, the idea that somehow or another stuff is not going to leak out of government is-it's crazy to assume that somehow, in the midst of that, that the Syrians are going to retain complete control over whatever they have. I mean, absolutely, 100% possible. Real could have already happened that chemical biological agents, if they have them, have gotten into other people's hands and been moved away.
 
 [01:52:19] Art Bell:  
-Great. We just live in wonderful times, don't we? I'm
+Great. We just live in wonderful times, don't we?
 
 [01:52:23] Charles Faddis:  
-Searching for some good news. I just haven't found any yet.
+I'm searching for some good news.
+
+[01:52:23] Art Bell:  
+I just-
+
+[01:52:24] Charles Faddis:  
+I just haven't found any yet.
 
 [01:52:25] Art Bell:  
 All right. Let's. I'll lighten it up by asking one of my favorite shows. Clearly is Homeland. I'm sure you watch it. You must watch it, right?

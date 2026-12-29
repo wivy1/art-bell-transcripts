@@ -2049,13 +2049,19 @@ But anyway, it's much less toxic than what's in a cigarette. And it turns out th
 Oh yes.
 
 [01:56:54] Ronald Klatz:  
-Desire to play with the cigarette and watch the smoke.
+Desire to play with the cigarette and watch the smoke and-
 
 [01:56:57] Art Bell:  
-Absolutely,
+Absolutely.
 
 [01:56:58] Ronald Klatz:  
-Everything that goes with it. Yes, there's a whole mantra, you know, associated with it. You know, meditation, perhaps, and people like that, and they can get the same feel from a vape cigarette, and it has a high, a very high level of success in getting people to quit. I think it's like over 50%, which is much, much higher than any of the drugs.
+Everything that goes with it.
+
+[01:56:59] Art Bell:  
+Yes.
+
+[01:57:00] Ronald Klatz:  
+You know, there's a whole mantra, you know, associated with it. You know, meditation, perhaps, and people like that, and they can get the same feel from a vape cigarette, and it has a high, a very high level of success in getting people to quit. I think it's like over 50%, which is much, much higher than any of the drugs.
 
 [01:57:23] Art Bell:  
 We're not going to find out years later that you know causes somebody's leg to get shorter than the other one or something, are we?

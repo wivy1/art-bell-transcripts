@@ -2174,10 +2174,10 @@ I looked up about the hot winds that blow across the land and will turn the eart
 Well, yeah, but it's in the Midwest, not here. I mean, the climate change they're talking about is affecting a very specific area-the central part of the country-as it did in the 1930s. So that doesn't mean that our aquifer here is going to dry up, and we're already desert. We know how to deal with desert.
 
 [02:34:59] Caller 32:  
-Yeah, but doesn't Pahrump mean big water? And
+Yeah, but doesn't Pahrump mean big water? And didn't you say there-
 
 [02:35:01] Art Bell:  
-Pahrump Means big water. Yes, but again, we are geographically located in an area that is not being affected by this climate change, they're talking about the southern plains states.
+Pahrump means big water. Yes, but again, we are geographically located in an area that is not being affected by this climate change, they're talking about the southern plains states.
 
 [02:35:14] Caller 32:  
 Right, I understand that, but it sounds like-

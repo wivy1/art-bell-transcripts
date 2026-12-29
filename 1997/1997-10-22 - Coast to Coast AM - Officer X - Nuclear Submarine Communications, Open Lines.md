@@ -1977,7 +1977,13 @@ I don't think that that's going to particularly lead to anything in this country
 That is true.
 
 [02:23:19] Caller 14 (Gerhard):  
-And so it's not really our problem. It's not. The fuel consumption is the standard of living thing here, and this is what they're going after.
+And so it's not really our problem.
+
+[02:23:22] Art Bell:  
+It's not?
+
+[02:23:22] Caller 14 (Gerhard):  
+The fuel consumption is the standard of living thing here, and this is what they're going after.
 
 [02:23:29] Art Bell:  
 So you think there's no chance that what man is doing on Earth right now is contributing to climate change?

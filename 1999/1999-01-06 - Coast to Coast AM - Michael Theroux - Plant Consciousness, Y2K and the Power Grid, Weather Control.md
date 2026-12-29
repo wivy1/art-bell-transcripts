@@ -683,7 +683,7 @@ Then there were a number of other little tip-offs, like the newspaper that he su
 It is. It's very strange. I-
 
 [00:47:51] Art Bell:  
-Do you have any thoughts on it?
+You got any- Do you have any thoughts on it?
 
 [00:47:52] Michael Theroux:  
 Well, I spoke to him on the phone after I came up with all of this information. I asked him several questions. He didn't deny that. As a matter of fact, he tried to you know say that most of the things about himself were still true. He but he said, well, this is what you know. If that's the case, take down my website because I told him I'd have to take it down because you know none of these things were panning out to be true, and he said, "Okay, call me a fraud, a liar, whatever. That's that. And it is very strange."

@@ -1821,26 +1821,20 @@ I am, and it's actually very interesting because I know exactly what you're goin
 [02:13:41] Caller 12:  
 Semiaza was the leader of the fallen angels.
 
-[02:13:46] Sean David Morton:  
+[02:13:43] Sean David Morton:  
 The leader of the fallen angels. You're exactly right.
 
-[02:13:46] Caller 12:  
-And
+[02:13:45] Caller 12:  
+Correct. Who were cast out.
 
-[02:13:47] Sean David Morton:  
-If you look in, if you look in,
+[02:13:46] Sean David Morton:  
+And if you look in, if you look in-
 
 [02:13:47] Art Bell:  
 One at a time, please.
 
 [02:13:48] Sean David Morton:  
-Sorry.
-
-[02:13:48] Caller 12:  
-If you look in the book of Enoch, it's in chapters sixty,
-
-[02:13:51] Sean David Morton:  
-sixty-nine of the of the book of Enoch, and Semiaza was in fact the leader of the fallen angels. You're absolutely correct.
+Sorry. If you look in the book of Enoch, it's in chapters sixty, sixty-nine of the book of Enoch, and Semiaza was in fact the leader of the fallen angels. You're absolutely correct.
 
 [02:13:57] Caller 12:  
 Who who by that uncanonized book, sir, was sealed up. I now I'm not a religious rightist. Okay, this this is a book that's uncanonized, but according to this treatise was sealed up in the desert until the end times, and this angel was the angel who led the original revolt of the angels, if you will, and the angels coupling with man, the beginning of the giants, the fields, and the film?

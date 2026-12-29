@@ -1061,10 +1061,10 @@ So in other words, the haunting ended when you left.
 Yeah, well, sure it did. I mean, I wasn't in the house anymore, neither were my other brothers.
 
 [01:45:30] Brad Steiger:  
-But it's not going on with your brother still living
+But it's not going on with your brother still living there?
 
 [01:45:33] Caller 2 (Alan):  
-There. No, but I'm wondering, could it have been channeled in because of my father's violent background, his alcoholism in the house,
+No, but I'm wondering, could it have been channeled in because of my father's violent background, his alcoholism in the house,
 
 [01:45:41] Brad Steiger:  
 Yeah,

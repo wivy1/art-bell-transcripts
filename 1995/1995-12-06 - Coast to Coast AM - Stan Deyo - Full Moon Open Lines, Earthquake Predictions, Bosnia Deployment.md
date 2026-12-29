@@ -835,10 +835,10 @@ I think so too.
 All right, thanks, dear. Without love, why all of this would not be tolerable, would it? Without love, there would not be a great reason to exist, save for existing and moving through your actions on a daily basis. no love is a very important component in life, huh? Wildcard line, you're on the air.
 
 [01:12:53] Caller 14:  
-Yes, Art, I disagree with you on this thing about this serviceman who's refused to wear any UN decorations and
+Yes, Art, I disagree with you on this thing about this serviceman who's refused to wear any UN decorations and things. I lis-
 
 [01:13:01] Art Bell:  
-Things. Based based based on what?
+Based on what?
 
 [01:13:03] Caller 14:  
 Well, I listened to his defense attorney. All right, he was being interviewed on a local show, and he brought out and he read chapter and verse of the Universal Code of Military Justice. It said you won't wear anything on your uniform that has not been approved by Congress, and that was that was or as uniform, and that

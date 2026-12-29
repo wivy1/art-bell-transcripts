@@ -1319,7 +1319,13 @@ All right, so, Tish, as we gather people for you, there's a well. Let me first g
 Sure, it'd be great.
 
 [01:16:53] Art Bell:  
-Tony asks, noticed in the picture that she has a wart on her chin in the spot you would expect a witch to have it. Ask her if it's real.
+Tony asks, noticed in the picture that she has a wart on her chin in the spot-
+
+[01:16:59] Tish Owen:  
+Not a wart.
+
+[01:17:00] Art Bell:  
+In the spot you would expect a witch to have it. Ask her if it's real.
 
 [01:17:04] Tish Owen:  
 It's a mole.

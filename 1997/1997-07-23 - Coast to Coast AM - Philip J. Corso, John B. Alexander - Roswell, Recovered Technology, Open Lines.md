@@ -658,8 +658,14 @@ Just in case, yeah, just in case. All right, let me read you this fax I've got, 
 [00:53:28] Philip J. Corso:  
 Art, I had a list of overt acts on their part. Maybe accidental, maybe not planned, but they were overt acts. They killed our men. They brought down aircraft, and they even experimented on civilians. So we had to consider in the military that those were hostile acts.
 
-[00:53:48] Art Bell:  
-Can you, can you, Colonel? Can you give me any details? You say hostile acts, overt acts. They killed our men, you said, and experimented on civilians. We all.
+[00:53:49] Art Bell:  
+Can you, can you-
+
+[00:53:49] Philip J. Corso:  
+By design or not, they were hostile.
+
+[00:53:51] Art Bell:  
+Colonel? Can you give me any details? You say hostile acts, overt acts. They killed our men, you said, and experimented on civilians. We all.
 
 [00:53:59] Philip J. Corso:  
 Well, von Braun even wrote of a missile that was thrown off track by them, by electromagnetism. And we were at Ramstein Air Force Base. They shot at them, and it's that's in a book also. And I and the Malmstrom Air Force Base, they flew over that and they knocked out our guidance system on our Minuteman missiles. The guidance system on every one was knocked out. And then at Baikonur, at the Cosmodrome in the Soviet Union,

@@ -117,10 +117,16 @@ Well, that's straight out. They're hypocrites. That's simple. I'll tell you, lib
 Oh, I agree with you 100%.
 
 [00:25:44] Art Bell:  
-All right. Well,
+All right.
+
+[00:25:44] Caller 1:  
+And-
+
+[00:25:44] Art Bell:  
+Well, very-
 
 [00:25:45] Caller 1:  
-Very. I see that in our state of Missouri, and you know, all we're doing is getting taxed. Our governor Carnahan has had the most highest increase of taxes of any governor, governor in the whole state in history.
+I see that in our state of Missouri, and you know, all we're doing is getting taxed. Our governor Carnahan has had the most highest increase of taxes of any governor, governor in the whole state in history.
 
 [00:26:00] Art Bell:  
 And so, you think he'll be reelected?

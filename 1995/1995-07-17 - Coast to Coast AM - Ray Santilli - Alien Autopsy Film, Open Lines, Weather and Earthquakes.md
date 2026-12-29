@@ -532,7 +532,13 @@ Oh, you mean Zhirinovsky?
 Yeah, I didn't pronounce it correct. I'm from Oklahoma City.
 
 [00:54:37] Art Bell:  
-Well, that's no excuse. No, I don't think so. I don't think he's got a lot of popular support. I think it very well could be somebody from the military. Okay. And whatever happens after Yeltsin, it's going to be more of an iron hand.
+Well, that's no excuse. No, I don't think so. I don't think he's got a lot of popular support. I think it very well could be somebody from the military.
+
+[00:54:51] Caller 9:  
+Okay.
+
+[00:54:51] Art Bell:  
+And whatever happens after Yeltsin, it's going to be more of an iron hand.
 
 [00:54:56] Caller 9:  
 And one other question I'd like to ask, and I'll turn off my radio and go back on: Do both not Western Europe and the Muslim countries both have to worry about Russia almost equally?
@@ -1097,13 +1103,13 @@ Right.
 Sometimes, sometimes they'll recognize, you know, like their family. Sometimes not. My brother would stand in the hall and he just have this look like he was staring straight at the face of evil itself, pointing at the corner of the wall. You know, and he was just speechless, just totally terrified. He grew out of it. He hasn't done in the last couple years.
 
 [01:11:33] Art Bell:  
-Are you sure that's not a convenient term that we adults use to explain things away? In other words, it went away, so he or she grew out of it. How how the hell do we know they weren't seeing something? Well, you've got a very good point there.
+Are you sure that's not a convenient term that we adults use to explain things away? In other words, it went away, so he or she grew out of it. How how the hell do we know they weren't seeing something?
 
-[01:11:48] Caller 15:  
-It's very possible. Myself, I've had some instances that were really weird, and I've well, you know, even
+[01:11:45] Caller 15:  
+Well, you've got a very good point there. It's very possible. Myself, I've had some instances that were really weird, and I've- well, you know, I don't want to go out-
 
 [01:11:59] Art Bell:  
-Even even now, sir, occasionally something takes over. Just for a moment, flash.
+Even, even, even now, sir, occasionally something takes over. Just for a moment, flash.
 
 [01:12:07] Caller 15:  
 Yeah.
@@ -1346,13 +1352,13 @@ Finally got in. Listen, I haven't heard you or anybody, I don't believe, comment
 Yes, I have.
 
 [01:17:24] Caller 18 (Jim):  
-Oh, have you? I must have missed
+Oh, have you? I must have missed-
 
-[01:17:26] Art Bell:  
-about an hour ago. I talked about it.
+[01:17:25] Art Bell:  
+About an- about an hour ago I talked about it. They-
 
 [01:17:27] Caller 18 (Jim):  
-Okay, I was well. I do a little security work here, and I guess I must have missed that.
+Okay, I was- well, I do a little security work here, and I guess I must have missed that.
 
 [01:17:33] Art Bell:  
 Well, they did. They went down a long ways, and they didn't find his body. I didn't think they buried people that deep that long ago.
@@ -2026,10 +2032,16 @@ I think you'll like it. It'll cover most likely postage, the envelope, and what 
 You're still setting me up for a terrible ordeal, and well, I really did. I went through a terrible ordeal, and at the time, I was working for only KDWN in Las Vegas.
 
 [01:53:57] Caller 27 (Phil):  
-Right.
+Right. Right.
 
 [01:53:57] Art Bell:  
-All right. So thousands come in. Right. I go to the radio station and I say, "Help!" And they say, "Why? You opened your big mouth," and they were right. I did. "So you're on your own, buddy." And I was, and I was licking and a-licking and a-licking and, and kicking myself in the pants the whole time. So I don't do it anymore.
+All right. So thousands come in, right?
+
+[01:54:00] Caller 27 (Phil):  
+Mm-hmm.
+
+[01:54:00] Art Bell:  
+I go to the radio station and I say, "Help!" And they say, "Why? You opened your big mouth," and they were right. I did. "So you're on your own, buddy." And I was, and I was licking and a-licking and a-licking and, and kicking myself in the pants the whole time. So I don't do it anymore.
 
 And I, you know, I wouldn't charge $5. Then you know what I'd get? I'd get a bunch of messages saying, "Boy, are you ugly? The biggest waste of $5 I ever made." Do I need that kind of heartache?
 
@@ -2807,17 +2819,17 @@ Oh, thank you.
 [02:35:03] Ray Santilli:  
 Yeah.
 
-[02:35:03] Art Bell:  
-And
+[02:35:04] Art Bell:  
+And I-
 
 [02:35:05] Ray Santilli:  
 Well, where would they be published?
 
 [02:35:07] Art Bell:  
-Oh, in our - I have a little Art Bell After Dark newsletter, and, okay.
+Oh, in our - I have a little Art Bell After Dark newsletter, and-
 
 [02:35:13] Ray Santilli:  
-Strictly for that, that's fine.
+Okay. Strictly for that, that's fine.
 
 [02:35:14] Art Bell:  
 Strictly for that.

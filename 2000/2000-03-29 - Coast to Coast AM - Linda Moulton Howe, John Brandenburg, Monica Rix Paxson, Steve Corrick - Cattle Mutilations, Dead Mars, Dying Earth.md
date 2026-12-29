@@ -1625,7 +1625,7 @@ It's like you must pick up your room before you can go out and play. You know, d
 Growing.
 
 [01:53:50] John Brandenburg:  
-It's growing, and that will help support the Mars mission. You can assemble a Mars vehicle, and the you know using the space station as a place stage that.
+It's growing, and that will help support a Mars mission. You can assemble a Mars vehicle, and the- you know, using the space station as a place to stage that from.
 
 [01:54:01] Art Bell:  
 Well, then try this one out. Let's say we get a mission to Mars.

@@ -1698,13 +1698,19 @@ Ultimately,
 Yes,
 
 [01:40:08] Benjamin Baruch:  
-It's going to be an alliance of many nations. I think we're looking at the Russians, the Chinese, the Nicaraguans, the Cubans, the Libyans, the Iranians. You know, the list goes on. I could just
+It's going to be an alliance of many nations. I think we're looking at the Russians, the Chinese, the Nicaraguans, the Cubans, the Libyans, the Iranians. You know, the list goes on. I could just keep talking.
 
 [01:40:23] Art Bell:  
 That is a pretty good list, actually. You know,
 
 [01:40:26] Benjamin Baruch:  
-I think it would be basically the communist and Muslim Arab lines, and unfortunately, we're being painted as the bad guys in many corners of the world today.
+I think it would be basically the communist and Muslim Arab alliance.
+
+[01:40:32] Art Bell:  
+Hmm.
+
+[01:40:33] Benjamin Baruch:  
+And unfortunately, we're being painted as the bad guys in many corners of the world today.
 
 [01:40:41] Art Bell:  
 Yeah, and actually, one can understand a case for how we are painted to be the bad guys of colonialists, the you know the big bullies on the block, and all the rest of that. And so you can sort of try and see it from their point of view, but even if you struggle to try to be fair like that, we still have to go kill these radicals before they kill us, and they have every intent to try and kill us. I mean, they're proving that again and again. They're just going to kill people until they are killed. So end of that discussion. Well,

@@ -1754,13 +1754,13 @@ You know, I mean, it's definitely not Monty Python, but they do have these emoti
 Look, if there's somebody out there, and there are many being abducted, who have not read your book, or you know, can't get your book, or whatever, and in a sentence or paragraph, you had to advise them. What would you tell them?
 
 [01:38:11] Michelle LaVigne:  
-In a sentence, or a
+In a sentence, I would tell-
 
 [01:38:12] Art Bell:  
-Paragraph.
+Or a paragraph.
 
 [01:38:14] Michelle LaVigne:  
-Sentence or paragraph, I think I would tell them that they have to be true to their own heart and as far as anything else that they're exposed to, whether it be my book or someone else's book or a television show or a radio show guest, that they have to learn to be discerning in what they believe and what they don't believe. That they have to start keeping a log in a journal of what happens to them. Not only does it help you with your memories, but it also helps you to work out the emotions so that the next time you recall it, these things tend to flash back in your mind. The emotions won't hit you as hard. You have to start. You have to start taking control. You have to start saying, "Okay, I realize this is happening to me, and I can't stop it from happening. So how am I going to not only live with it, but I have to learn to cope with it? I have to try to turn it around and be my own boss here."
+Oh, in a sentence or paragraph, I think I would tell them that they have to be true to their own heart and as far as anything else that they're exposed to, whether it be my book or someone else's book or a television show or a radio show guest, that they have to learn to be discerning in what they believe and what they don't believe. That they have to start keeping a log in a journal of what happens to them. Not only does it help you with your memories, but it also helps you to work out the emotions so that the next time you recall it, these things tend to flash back in your mind. The emotions won't hit you as hard. You have to start. You have to start taking control. You have to start saying, "Okay, I realize this is happening to me, and I can't stop it from happening. So how am I going to not only live with it, but I have to learn to cope with it? I have to try to turn it around and be my own boss here."
 
 [01:39:11] Art Bell:  
 Well, as I said to you at the beginning of the program, a lot of that sounds touchy feely, but if the true fact is that you're going to be abducted and there's nothing you can do about it, you might as well, I suppose, learn to accept it and be psychologically sound with it. And Michelle, I we're out of time.

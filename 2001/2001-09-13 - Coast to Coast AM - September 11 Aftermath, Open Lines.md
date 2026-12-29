@@ -701,7 +701,31 @@ Art.
 Yes.
 
 [00:47:46] Caller 15:  
-Morning. I just want to tell you. First of all, I'm here. I'm at work actually right now, right on the West Side Highway at Houston Street, and you know you're hearing about people standing out there cheering for all the emergency folks going in and going out, and they're still out there. It's pouring rain, and their people are still out there with their signs and clapping and cheering. I know supporting these people, and it's just it's incredible. Through it, you know, through what's blinding, like you were talking about, yeah, and
+Morning. I just want to tell you. First of all, I'm here. I'm at work actually right now, right on the West Side Highway at Houston Street, and you know you're hearing about people standing out there cheering for all the emergency folks going in and going out, and they're still out there. It's pouring rain, and their people are still out there with their signs and clapping and cheering.
+
+[00:48:12] Art Bell:  
+I know.
+
+[00:48:12] Caller 15:  
+Supporting these people, and it's just, it's incredible.
+
+[00:48:15] Art Bell:  
+Through a-
+
+[00:48:15] Caller 15:  
+You know, the-
+
+[00:48:16] Art Bell:  
+Through what's-
+
+[00:48:16] Caller 15:  
+Lightning, like you were talking about.
+
+[00:48:18] Art Bell:  
+Yeah.
+
+[00:48:19] Caller 15:  
+And-
 
 [00:48:19] Art Bell:  
 Through a devastating day. I mean, it has been for those out there, the workers and the relatives alike. It's been devastating with the reports of oh, we found some survivors, and imagine how the hopes go up, and then the story gets squashed.

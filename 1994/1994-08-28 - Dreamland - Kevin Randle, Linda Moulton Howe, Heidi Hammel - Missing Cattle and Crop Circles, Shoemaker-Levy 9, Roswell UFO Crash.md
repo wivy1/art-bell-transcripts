@@ -911,13 +911,13 @@ Bakersfield. All right, KNZR. Kevin, what about it? What about this reluctance? 
 [01:07:18] Kevin Randle:  
 I think that's part of it. I think part of it is the natural inertia of the government to declassify anything that has been classified. I think part of it is studies done by the government that suggest that if we announced that there were alien civilizations, there would be some sort of a reaction by the people. 
 
-I know that the Brookings Institution did a study in 1962 where they interviewed representatives of various disciplines such as anthropologists, economists, theologians. What would happen if there was a confrontation between people of Earth and an alien
+I know that the Brookings Institution did a study in 1962 where they interviewed representatives of various disciplines such as anthropologists, economists, theologians. What would happen if there was a confrontation between people of Earth and an alien race?
 
 [01:07:53] Art Bell:  
-Race?
+Right.
 
 [01:07:54] Kevin Randle:  
-Right. Not necessarily face to face, but through radio astronomy, and they determined it would be disastrous for our society. We believe that the reason it was originally classified was they didn't know what they were dealing with. There's a line in the Roswell movie that I absolutely love, where they're sitting around talking about this, and one of the generals said, "Well, the people would think that we're not in control of the skies," and the Secretary of Defense says, "And they'd be right," and so that may be part of it as well. 
+Not necessarily face to face, but through radio astronomy, and they determined it would be disastrous for our society. We believe that the reason it was originally classified was they didn't know what they were dealing with. There's a line in the Roswell movie that I absolutely love, where they're sitting around talking about this, and one of the generals said, "Well, the people would think that we're not in control of the skies," and the Secretary of Defense says, "And they'd be right," and so that may be part of it as well. 
 
 But we also understand that when they were attempting to hide things, the government, the military, the government representatives went in and threatened people. Frankie Rowe, who was twelve at the time, was told that if she ever talked about what she'd seen, she'd be taken out in the desert and she wouldn't come home. Glenn Dennis, the Roswell mortician, was told they would be picking his bones out of the sand. The Chaves County Sheriff was told that not only would he be killed, but the entire family would be eliminated. So there was a large number of civil rights violations that were involved in this as well. 
 

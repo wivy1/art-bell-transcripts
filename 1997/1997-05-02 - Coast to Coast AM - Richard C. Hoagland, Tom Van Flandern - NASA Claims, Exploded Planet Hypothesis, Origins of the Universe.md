@@ -353,13 +353,19 @@ All right. I have a question. Tom, it's for you.
 Mm-hmm.
 
 [00:35:30] Art Bell:  
-If this planet blew up 3.2 million years ago, is that what you said?
+If this planet blew up 3.2 million years ago, is that what you said you thought?
 
 [00:35:36] Tom Van Flandern:  
-You thought. Yes.
+Yes.
 
-[00:35:38] Art Bell:  
-How frequently does Hale-Bopp come come by?
+[00:35:36] Art Bell:  
+Uh-huh.
+
+[00:35:37] Tom Van Flandern:  
+Uh-
+
+[00:35:37] Art Bell:  
+Um, how frequently does Hale-Bopp come come by?
 
 [00:35:42] Tom Van Flandern:  
 Currently, the last time around was about 4,000 years ago. The period is now a little shorter. It'll be about 2,400 years to the next return. Okay.

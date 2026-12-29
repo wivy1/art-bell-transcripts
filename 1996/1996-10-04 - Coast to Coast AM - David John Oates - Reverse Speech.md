@@ -2379,10 +2379,10 @@ And you've been working on this for
 13 years.
 
 [01:50:03] David John Oates:  
-Yeah.
+Yeah. And, uh, my-
 
 [01:50:05] Art Bell:  
-And so it's kind of like an adult lifetime work for you, really.
+So it's kind of like an adult lifetime work for you, really.
 
 [01:50:08] David John Oates:  
 Oh, it really has been. Yeah, it really has. It's occupied my most of my adult life. It's been said to me by many people. You know, it really no one else could have. It needed one person to be totally committed and dedicated to this to pull it off. You know, and a lot of people have said that to me. And that's you know that's what I did. I'm a just I'm really just a normal everyday Aussie. I really am, and I got obsessed with it. You know.

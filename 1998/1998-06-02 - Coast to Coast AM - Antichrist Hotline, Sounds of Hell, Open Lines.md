@@ -1516,10 +1516,16 @@ How many hours is that?
 Okay. Well, check this out. I have a record that you did a lot of good, a lot better, a lot more good than that guy in Denver. I'm sure with your record and what you did, and let's do it again, Art. Let's save a bunch of kids. Let's help some kids out.
 
 [01:18:18] Art Bell:  
-You're referring to Vietnam.
+You're referring to Vietnam. All right.
 
 [01:18:19] Caller 18 (Carl):  
-All right. Let's do it. All right. Thank you, people, listeners. Let's get Art Bell to have a radio telethon.
+Let's do it.
+
+[01:18:20] Art Bell:  
+All right. Thank-
+
+[01:18:20] Caller 18 (Carl):  
+People- people, listeners. Let's get Art Bell to have a radio telethon.
 
 [01:18:26] Art Bell:  
 No, I wouldn't do it. No,

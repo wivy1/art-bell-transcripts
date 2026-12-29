@@ -2251,7 +2251,7 @@ What is the most interesting answer you ever got to your question?
 Basically, I guess it runs along the lines of some of the same things that people say that, you know, just the fact that we have arms and legs here and are standing up is like a miracle in itself. Like that very fact, you know. I mean,
 
 [01:53:03] Art Bell:  
-What is for a lot of people. All right, sir. Well, I appreciate the call. I can imagine that you would have some difficulty in a small Pennsylvania town walking around asking people that kind of question. So yes, you're weird. Probably though, no more than say about 5 on a scale of 10. East of the Rockies, you're on the air, hi.
+Well, it is for a lot of people. All right, sir. Well, I appreciate the call. I can imagine that you would have some difficulty in a small Pennsylvania town walking around asking people that kind of question. So yes, you're weird. Probably though, no more than say about 5 on a scale of 10. East of the Rockies, you're on the air, hi.
 
 [01:53:27] Caller 18 (Ray):  
 Hi, Art. This is Ray from Peoria. How you doing?

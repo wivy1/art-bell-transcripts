@@ -1172,13 +1172,13 @@ Well, it's not like that, but it's just like, for instance,
 Or actually, your new Russian wife would only have
 
 [01:31:56] Brian Walker:  
-Right. Having too many people around would be difficult, just because it would upset the flow of things. And trying to relay what I want done to someone else, and not being concerned about wanting to look over their shoulders and stuff like that, it's a very difficult thing.
+Right. Having too many people around would be difficult, just because it would upset the flow of things. And trying to relay what I want done to someone else, and not being concerned about wanting to look over their shoulders and stuff like that, it's a very difficult thing-
 
-[01:32:12] Art Bell:  
-I see that
+[01:32:10] Art Bell:  
+Yeah, yeah. I see that.
 
 [01:32:12] Brian Walker:  
-To give up. This one guy that does come work. He comes a couple days a week.
+To give up. This one guy that does come work. He comes a couple days a week and helps me.
 
 [01:32:16] Art Bell:  
 It's kind of like packing your own parachute, right?

@@ -226,10 +226,10 @@ Could have fooled me. I thought the prosecutor was Starr.
 Ah, Starr. I mean, I'm talking the Whitewater Commission as being led by Al D'Amato.
 
 [00:34:02] Art Bell:  
-Yes, that's
+Yes, that's true.
 
 [00:34:03] Caller 3:  
-True. And you know, he's not the cleanest politician around. And you know, Newt Gingrich has dirt in his record. So it seems like it seems that the Republican Party has a lot of dirt. And also the fact that Bob Dole himself was, you know, one of Nixon's greatest acolytes, and that seems to generate a lot of distrust in the American people. So I think those are issues that that are really tarnishing the Republican Party, and rightly so. And you know, so I think it says less about the American people, which was something you proposed last week, than it says about the Republican Party.
+And you know, he's not the cleanest politician around. And you know, Newt Gingrich has dirt in his record. So it seems like it seems that the Republican Party has a lot of dirt. And also the fact that Bob Dole himself was, you know, one of Nixon's greatest acolytes, and that seems to generate a lot of distrust in the American people. So I think those are issues that that are really tarnishing the Republican Party, and rightly so. And you know, so I think it says less about the American people, which was something you proposed last week, than it says about the Republican Party.
 
 [00:34:35] Art Bell:  
 All right, I appreciate the call. Well, it's both, but the American people are just - they have stopped listening. That's, I think, what's happened. There has been such a consistent pounding over things that over allegations and things that really ended up going nowhere that they've just stopped listening. That's all. Am I wrong?

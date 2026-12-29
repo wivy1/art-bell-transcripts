@@ -1147,7 +1147,25 @@ If business can decide what to pay you, if business can pay you anything that it
 There's no connection there because it's a matter of supply and demand. But within that supply and demand, they are constantly trying to reduce by downsizing, by forcing people off welfare to use them as a competing army of slave labor that can be used to batter down the wage levels. All of this claims to get rid of the welfare state is another attack on wages because once you force millions of people into a scarce job market to compete for those jobs, you deliberately depress the wages of everybody. And people have been conned into actually voting for that, and they're cutting their own throats.
 
 [02:24:59] Harry Browne:  
-Well, you're covering a lot of ground there, and I think we're getting away from the issue. But you point out that business is trying to make more profits, which is exactly what you're trying to do. You want to make as much money as you can for your family, and I don't blame you. And everybody who works for a company, who manages a company, wants to make as large a profit as possible in order to reward the shareholders and to make as much money for themselves, and we all do. But the fortunate thing is that if government is not involved, then the only way we make a lot of money is by providing something that somebody is willing to pay for, and the way we do that is by satisfying them and finding out what it is they need and want and giving it to them. Federal Express is successful because it has provided a service that wasn't available before. Microsoft is successful because it has provided something that has revolutionized the PC industry.
+Well, you're covering a lot of ground there, and I think we're getting away from the issue. But you point out that business is trying to make more profits, which is exactly what you're trying to do. You want to make as much money as you can for your family, and I don't blame you. And everybody who works for a company, who manages a company, wants to make as large a profit as possible in order to reward the shareholders and to make as much money for themselves, and we all do. But the fortunate thing is that if government is not involved, then the only way we make a lot of money is by providing something that somebody is willing to pay for, and the way we do that is by satisfying them and finding out what it is they need and want and giving it to them.
+
+[02:25:38] Art Bell:  
+You're damn right. I-
+
+[02:25:38] Harry Browne:  
+Federal-
+
+[02:25:39] Art Bell:  
+Look, I-
+
+[02:25:39] Harry Browne:  
+Federal Express is successful
+
+[02:25:41] Art Bell:  
+Right.
+
+[02:25:41] Harry Browne:  
+Because it has provided a service that wasn't available before. Microsoft is successful because it has provided something that has revolutionized the PC industry.
 
 [02:25:49] Art Bell:  
 You absolutely. You don't need to repeat it, Harry. Your answer was pristine. He was dead wrong. Here's a kind of an off the wall question, and I'm going to ask it. It was asked of Jimmy Carter when he was a candidate. We've got Independence Day, the motion picture. We've got Roswell. We've got America suddenly fascinated with UFOs and things that they think the government is hiding. If you were elected president, would you release whatever information the government has with regard to UFOs or any contact that may have been made, or any vehicles that we may be possess and possessing in back engineering? Would you do that?

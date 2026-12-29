@@ -773,10 +773,10 @@ Could have, it could have begun taking photographs as early as November 8, I bel
 Let's approach it from this angle: if you were in NASA and you wanted to do the whole thing secretly, would it be possible? In other words, could you take photographs and either store them for transmission later, or take the transmissions as they as the pictures were generated and do the whole thing secretly? Could it be done?
 
 [01:23:28] Stanley McDaniel:  
-Well, the argument against that is that it takes too many people to run the mission, and therefore it couldn't be hidden. I don't know how that would be given the government's activities. It's possible. I think that a whole clandestine operation could be underground, underneath JPL or somewhere. Or at
+Well, the argument against that is that it takes too many people to run the mission, and therefore it couldn't be hidden. I don't know how that would be given the government's activities. It's possible. I think that a whole clandestine operation could be underground, underneath JPL or somewhere.
 
 [01:23:49] Art Bell:  
-Perhaps another large Earth station somewhere else on Earth.
+Or at perhaps another large Earth station somewhere else on Earth.
 
 [01:23:54] Stanley McDaniel:  
 Yeah, who knows? I mean, if there was a deliberate need to do that, it certainly could be done. I imagine.

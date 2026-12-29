@@ -2802,13 +2802,13 @@ Might be the mark of the beast.
 No, I don't think so.
 
 [02:12:24] Art Bell:  
-Do you realize how much human misery you're responsible for? I mean, in order to get a crown or a bridge, generally the requirements are: teeth get shaved with was horrible.
+Do you realize how much human misery you're responsible for? I mean, in order to get a crown or a bridge, generally the requirements are: teeth get shaved with- was horrible, horrible.
 
 [02:12:41] Caller 45:  
-Oh yeah, and sometimes and
+Oh yeah, and sometimes-
 
 [02:12:43] Art Bell:  
-Then root canals down in there. First, you got to have the root canal, and then they shave the tooth and take.
+And then root canals down in there. First, you got to have the root canal, and then they shave the tooth and take.
 
 [02:12:50] Caller 45:  
 Well, I like how they try and talk to you when you can't say anything when your face is sliding off your skull. But yeah, there's just thousands and thousands of people that can't stand-

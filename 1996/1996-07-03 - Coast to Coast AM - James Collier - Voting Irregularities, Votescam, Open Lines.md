@@ -2377,10 +2377,10 @@ It has to be totally public, but almost everywhere it's totally secret.
 And you'll find that out soon as you start to check.
 
 [01:47:54] Art Bell:  
-All right. On behalf of the broadcast and news media, James, I've got to tell you this. You think a lot of them are in on it. I think that a lot of them are lazy, and I I think that accounts for more of the go along to get along than does
+All right. On behalf of the broadcast and news media, James, I've got to tell you this. You think a lot of them are in on it. I think that a lot of them are lazy, and I I think that accounts for more of the go along to get along than does conspiracy.
 
 [01:48:13] James Collier:  
-Conspiracy. No, the upper level knows absolutely knows. I mean, the reporter, like the guy from Nashville, he isn't assigned to it. If he was, he'd find out, and he would get fired if he tried to.
+No, the upper level knows absolutely knows. I mean, the reporter, like the guy from Nashville, he isn't assigned to it. If he was, he'd find out, and he would get fired if he tried to.
 
 [01:48:25] Art Bell:  
 Yeah, I'm not calling him lazy. I'm just calling most election reporters. You know, they sit there and read the numbers off. Yeah, that's

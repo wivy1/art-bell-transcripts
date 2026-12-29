@@ -2081,10 +2081,22 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. 
 My guest is Professor Kevin Warwick in Great Britain, the first human cyborg dream lover. You take this technology on out a little bit, and it's Britney Spears for all or one, if you follow me. There are some aspects of this that are so astounding that it's hard to even think about them. It's like thinking about how high is the sky. Dream lover, oh yes. All right, Professor Warwick has a couple of books you may want to investigate. Both of them, and you can get both of them. The first one really isn't available in America, but if you go to Amazon dot com dot uk, you'll get there. It's called In the Mind of the Machine. Sounds like an absolutely fascinating book. His new book is The Quest for Intelligence. You might chase after both of these. I mean, when you're listening to somebody as committed as this man is to have actually turned himself into a cyborg, you might want to listen to what he has to say, Professor. That's something that I just wanted to cover very quickly. I was sort of joking about Britney Spears there, but really, once you have a brain connection of this sort, one can only imagine some of the possibilities, which would include a full-blown sexual experience, for example, that you would experience as though you were there.
 
 [02:28:20] Kevin Warwick:  
-Oh, completely, absolutely, yes. I mean, for you, it might be Britney Spears. For other people. I mean, it wouldn't. I mean, it raises all sorts of questions as to husband and wife relationships. I mean, sure, you'd go to the local video library and pull out probably some sort of flashcard memory or something.
+Oh, completely, absolutely, yes. I mean, for you, it might be Britney Spears. For other people. I mean, it wouldn't. I mean, it raises all sorts of questions as to husband and wife relationships. I mean, if-
 
-[02:28:41] Art Bell:  
-Yeah, yeah. Take it home and
+[02:28:34] Art Bell:  
+Sure, you'd go to the local video library and pull out-
+
+[02:28:37] Kevin Warwick:  
+Yeah.
+
+[02:28:38] Art Bell:  
+Probably some sort of flashcard memory or something.
+
+[02:28:41] Kevin Warwick:  
+Yeah, yeah.
+
+[02:28:42] Art Bell:  
+Take it home and-
 
 [02:28:43] Kevin Warwick:  
 That's it. I think for me, it'd probably be Meg Ryan. But

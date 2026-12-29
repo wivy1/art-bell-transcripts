@@ -1465,10 +1465,10 @@ All right, good. Let's field some calls then. Coming up next, we'll get more int
 It is spontaneous radio, the best of it as it occurs. I'm Art Bell. It's good to be here this morning. My guest is Dr. Rod Lewis. He follows Major Ed Dames. Subject: remote viewing, and I guess a little beyond. Isn't it fascinating? All right, I think this sums it up very well. Art, the subject of remote viewing, is so fascinating. I'm reminded of books by science fiction author Philip K. Dick, such as Ubik, where there were agencies which employed psi talents to foretell or change the future. Other agencies employing anti psi talents to nullify the psi talents. Once again, it may be that science fiction may be becoming science fact. Yet in this case, it seems awfully far out there. Fascinating. Yet if what seems to be around the corner is true, somewhat scary as well. Does that sum it up pretty well?
 
 [02:07:57] Dr. Rod Lewis:  
-It turned out, Art, and let me, if you wouldn't mind if I kind of dropped a bombshell on your audience. I didn't intend to go public with this. They
+It sure does, Art, and let me, if you wouldn't mind if I kind of dropped a bombshell on your audience. I didn't intend to go public with this.
 
 [02:08:07] Art Bell:  
-Love bombshells.
+They love bombshells.
 
 [02:08:08] Dr. Rod Lewis:  
 Okay, well this is going to be a first that anybody's heard. We were going to publish it in our next issue of the CE Chronicles, but I'll go ahead and throw out a teaser. All these things we're hearing about aliens, especially the alien autopsy film, we have the inside information on what that's all about. But there is a concerted effort going on right now to convince the general public that extraterrestrials exist; that they're real; that they're here. The Alien Autopsy film was a production. Unfortunately, the body is not human. That's correct, but it is not extraterrestrial and has nothing to do with Roswell. But it was designed by Ray Santilli and his Merlin Group specifically to introduce to the people, the general public, the idea that aliens do exist.

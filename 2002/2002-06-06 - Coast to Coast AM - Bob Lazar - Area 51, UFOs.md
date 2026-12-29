@@ -1316,10 +1316,10 @@ And they came up with some fantastic cameras. In fact, I was just told the other
 Yeah, we got a lot of you know scientific advance from defense, if you wish to call it that, and the defense industry. Of course, you know they develop the latest stuff. I guess so. That's not a surprise. So, you applied to EG&G
 
 [01:06:07] Bob Lazar:  
-I sent a resume to everywhere that was in driving distance. Now there wasn't a whole lot in Las Vegas, but you know I gave it a shot. And what I also did was I sent one to Dr. Teller, who was at Livermore at that time. Hoping he would
+I sent a resume to everywhere that was in driving distance. Now there wasn't a whole lot in Las Vegas, but you know I gave it a shot. And what I also did was I sent one to Dr. Teller, who was at Livermore at that time.
 
-[01:06:22] Art Bell:  
-Remember you, I'm sure.
+[01:06:21] Art Bell:  
+Hoping he'd remember you, I'm sure.
 
 [01:06:23] Bob Lazar:  
 Right, and I referenced our meeting and so on and so forth. And you know, any suggestions, you know, just pass them along. And I believe it wasn't too long after that that I got a call from EG&G

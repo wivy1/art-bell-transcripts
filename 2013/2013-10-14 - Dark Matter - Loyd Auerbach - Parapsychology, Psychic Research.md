@@ -1714,10 +1714,22 @@ How hard is it being in academia and dealing with this sort of thing? How hard i
 It's very hard, and you know, frankly, I have a degree in parapsychology. Back when in the '80s, there was a degree program, master's program in parapsychology at John F. Kennedy University. I could not go to most universities and teach with that degree because they would say, "Well, that doesn't count." Because it's, and I've had people tell me that parapsychology is not a real field, so that doesn't count.
 
 [02:24:14] Art Bell:  
-Wow. Why are we behind? Why were the Russians so much more involved and may still be in these fields of research than we are here in the U.S.? That's a cultural thing.
+Wow. Why are we behind? Why were the Russians so much more involved and may still be in these fields of research than we are here in the U.S.?
 
-[02:24:27] Loyd Auerbach:  
-Yeah, it's a cultural thing, and even the sciences have a slight cultural difference over there. Yeah, you know, we and the Chinese especially have a big cultural difference in how they approach things, and that's you know, it's partly a philosophical background. It's the history of the country and the religions that are there, and they have a very different approach to things instead of the Western empirical model that came out of very strict 19th century Victorian England.
+[02:24:28] Loyd Auerbach:  
+That's a cultural thing.
+
+[02:24:28] Art Bell:  
+Which-
+
+[02:24:29] Loyd Auerbach:  
+Yeah, it's a cul-
+
+[02:24:29] Art Bell:  
+Is it?
+
+[02:24:30] Loyd Auerbach:  
+It's a cultural thing, and even the sciences have a slight cultural difference over there. Yeah, you know, we and the Chinese especially have a big cultural difference in how they approach things, and that's you know, it's partly a philosophical background. It's the history of the country and the religions that are there, and they have a very different approach to things instead of the Western empirical model that came out of very strict 19th century Victorian England.
 
 [02:24:56] Art Bell:  
 We still are pretty Victorian here in a lot of ways, aren't we?

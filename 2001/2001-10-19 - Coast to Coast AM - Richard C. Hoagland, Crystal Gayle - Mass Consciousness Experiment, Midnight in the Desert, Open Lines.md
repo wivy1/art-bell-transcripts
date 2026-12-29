@@ -736,10 +736,10 @@ Yes.
 What I really called to discuss with you is that really we must document this success of an experiment for, well, if for no other reason, for posterity. You know, the scientists usually the established minds in academia do tend to be fairly rigid, and they may not accept this, no matter what you do, but sooner or later they will move over, and new folks will come in and replace them.
 
 [01:09:08] Art Bell:  
-Do we
+Do we-
 
 [01:09:08] Caller 7 (Raquel):  
-Then they might be open to what has happened.
+And then they might be open to what has happened.
 
 [01:09:12] Art Bell:  
 Yeah, I know, I know. But do we really want that to happen? I mean, if I were to stop it right now, if I were to stop it right now, it might be known to the people who have listened to this program, but it might not go further. Now, on the other hand, if we nail it, which I know we can do, I don't even have a doubt. Then, what are the implications of that? This is a power that I don't even begin to understand. Do you?

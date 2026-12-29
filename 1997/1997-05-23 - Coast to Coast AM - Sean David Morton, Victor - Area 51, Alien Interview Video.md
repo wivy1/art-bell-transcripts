@@ -2012,11 +2012,17 @@ Well, he claims to be a prophet.
 [03:11:17] Art Bell:  
 That is pinned down to within a couple of weeks, either way. I mean, come on.
 
-[03:11:21] Caller 5:  
-Late August, early September. That's what he said. Okay, good.
+[03:11:20] Caller 5:  
+Okay, so we're looking at late August, early September.
+
+[03:11:23] Art Bell:  
+That's what he said.
+
+[03:11:24] Caller 5:  
+Okay, good. So then we'll look for that.
 
 [03:11:24] Sean David Morton:  
-So that's about a three-week area for you, for the quake north of Hokkaido,
+That's about a three-week area for you, for the quake north of Hokkaido,
 
 [03:11:30] Caller 5:  
 Which is up

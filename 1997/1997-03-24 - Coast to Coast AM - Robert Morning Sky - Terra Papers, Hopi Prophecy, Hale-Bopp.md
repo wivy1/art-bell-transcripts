@@ -1085,10 +1085,10 @@ Hi.
 How are you?
 
 [01:56:22] Art Bell:  
-I'm all right. Where are
+I'm all right. Where are-
 
 [01:56:22] Caller 7:  
-My radio buttons?
+Let me turn my radio off. Sorry.
 
 [01:56:24] Art Bell:  
 Yeah, that's good. Get that sucker off. Where are you?

@@ -295,7 +295,7 @@ Oh, yeah.
 Do listeners? You mean they get-
 
 [00:12:11] Ken Goddard:  
-The author's dream is to be surrounded by hundreds of copies of your books, and you have this illusion that people will be climbing over each other and grab the last one.
+They- the author's dream is to be surrounded by hundreds of copies of your book, and you have this illusion that people will be climbing over each other and grab the last one.
 
 [00:12:19] Art Bell:  
 Yeah.

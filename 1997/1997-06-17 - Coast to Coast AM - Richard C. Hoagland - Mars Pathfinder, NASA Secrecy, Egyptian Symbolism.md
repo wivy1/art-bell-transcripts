@@ -809,13 +809,19 @@ So what? So in other words, to speak clearly, what appears to be going on is Egy
 That appears to be the pattern. Now there appears to be a breakthrough where some of the most interesting secrets which have been uncovered as part of these latest expeditions may, in fact, be revealed. And in fact, it's even stronger. There's a strong indication, Art, that they may be revealed on your show, and they may be revealed through your good offices. All right. That I cannot firmly say tonight. Negotiations are intensely underway in the background.
 
 [00:59:11] Art Bell:  
-Attorneys are being consulted. Things are going on. This is
+Attorneys are being consulted. Things are going on, and-
 
 [00:59:14] Richard C. Hoagland:  
-Non-trivial.
+This is non-trivial.
 
 [00:59:15] Art Bell:  
-Yeah, very non-trivial. If we reveal what's going on, Richard, I think yourself and myself, we're going to be persona non grata in Egypt, and it may be worse than that. Would you agree with that?
+Yeah, very non-trivial.
+
+[00:59:16] Richard C. Hoagland:  
+What is important-
+
+[00:59:16] Art Bell:  
+If we reveal what's going on, Richard, I think yourself and myself, we're going to be persona non grata in Egypt, and it may be worse than that. Would you agree with that?
 
 [00:59:33] Richard C. Hoagland:  
 That's the downside. The upside is that the Art Bell audience, as politically astute as it has demonstrated, it now is, can in fact strike a major blow for openness and democracy, and maybe that's what we're here for.
