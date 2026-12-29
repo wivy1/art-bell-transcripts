@@ -66,7 +66,13 @@ Because I took
 These are. Let me tell you something. These are theories.
 
 [00:17:47] Caller 1 (Scott):  
+Mm-hmm.
+
+[00:17:48] Art Bell:  
 They're theories.
+
+[00:17:49] Caller 1 (Scott):  
+Yeah.
 
 [00:17:50] Art Bell:  
 They honestly nobody knows quite for sure. As a matter of fact, even why the Levitron works. One night I'm going to have the inventor of the Levitron on it has been offered to me, but you know I don't. I don't want to make it sound like a commercial, so I've been a little hesitant to do it. He is a physicist, and I would like to know how much he understands. What I do know is that he doesn't fully understand why it works.
@@ -1326,7 +1332,13 @@ And they're doing this in order to
 For biological research.
 
 [01:25:07] Art Bell:  
-Biological research. Yeah. What about disease?
+Biological research.
+
+[01:25:09] Caller 14 (Mike):  
+Yeah.
+
+[01:25:10] Art Bell:  
+What about disease?
 
 [01:25:12] Caller 14 (Mike):  
 The main purpose that I know that that they caused the problems at least was through they use the anti gravity environment as a cloning environment.
@@ -1581,7 +1593,13 @@ Yeah.
 You know, I couldn't say.
 
 [01:35:24] Caller 17 (Pat):  
-Also, one day I was bored and my mom was watching this little baby and I went around with my tape recorder and taped her and backwards. I
+Also, one day I was bored and my mom was watching this little baby and I went around with my tape recorder and taped her and, uh-
+
+[01:35:33] Art Bell:  
+Uh-huh.
+
+[01:35:33] Caller 17 (Pat):  
+Backwards-
 
 [01:35:34] Art Bell:  
 A young budding David Oates, huh?
@@ -2294,10 +2312,10 @@ And interesting. Without giving too much information, there's also, or frighteni
 A transportation tragedy.
 
 [02:13:59] Caller 25:  
-And I heard you mention sports a moment ago. If I remember correctly, because I was about 18 years old at the time, all of the East Coast teams in 1997 took the victories. Not just the NBA and the IHL, but the Bills won the 1998 Super Bowl, and the baseball went. The baseball World Series also went to the east to the to an East Coast team. I remember there was a fire somewhere down in Florida that year as well that involved the Coast Guard. It was something near the water that the Coast Guard had to be called in on. And a
+And I heard you mention sports a moment ago. If I remember correctly, because I was about 18 years old at the time, all of the East Coast teams in 1997 took the victories. Not just the NBA and the IHL, but the Bills won the 1998 Super Bowl, and the baseball went. The baseball World Series also went to the east to the to an East Coast team. I remember there was a fire somewhere down in Florida that year as well that involved the Coast Guard. It was something near the water that the Coast Guard had to be called in on. And, uh-
 
 [02:14:39] Art Bell:  
-Fire in Florida?
+A fire in Florida?
 
 [02:14:40] Caller 25:  
 Yes, it was. It was like a large hotel right on the water. A huge tourist attraction spot, and the Coast Guard were called in on that, and there were rescues from high floors and so forth. It was a big thing down there in Florida, right on the Miami shoreline. That later that year, sometime I believe it was like September of this year, late September or late September. I was only 18 years old at the time, and I wasn't paying much attention.
@@ -2414,10 +2432,10 @@ Okay. Listen, on this interesting thing, though, They've got some kind of sweeps
 You mean it's like an IQ test for Canadians?
 
 [02:20:09] Caller 26:  
-Yes, but the mathematical doesn't
+Yes, but the mathematical-
 
-[02:20:11] Art Bell:  
-Seem really fair.
+[02:20:10] Art Bell:  
+That doesn't seem really fair.
 
 [02:20:12] Caller 26:  
 That's what I was wondering.

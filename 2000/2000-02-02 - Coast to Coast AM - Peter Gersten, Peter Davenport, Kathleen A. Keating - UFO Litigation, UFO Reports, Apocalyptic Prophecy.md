@@ -948,10 +948,10 @@ That's right.
 And the people who believe, as the Bible suggests, things will occur,
 
 [01:01:05] Kathleen A. Keating:  
-Are
+Mm-hmm.
 
 [01:01:05] Art Bell:  
-Expecting the antichrist.
+Are expecting the antichrist.
 
 [01:01:07] Kathleen A. Keating:  
 Right.
@@ -1637,7 +1637,7 @@ Disappearing. Something similar, like earthquake behavior, you know, cats cling 
 Oh yes.
 
 [01:38:19] Kathleen A. Keating:  
-Yeah, things like that. But you're going to see the the smaller animals and birds just
+Yeah, things like that. But you're going to see the the smaller animals and birds just disappear.
 
 [01:38:25] Art Bell:  
 Go go away.

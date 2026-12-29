@@ -683,10 +683,16 @@ I always say that the best way to start is to go back to that time, a time when 
 No, no, no, no. No, this was a message. It wasn't a you know I wouldn't define it as a voice. It's you got me thinking about it. It was the only way I've ever been able to describe it is ocean waves crashing, big, giant ocean waves crashing over my brain, telling me that somebody was about to hit my car. Now, there were no voices, there were no lights, there was none of that, but it was irresistible. It was giant. It was unmistakable. There was nothing subtle about it. It was big.
 
 [01:28:06] Laurie Nadel:  
-And you experienced it physiologically as kind of pressure of some kind, like shockwave pressure.
+And you experienced it physiologically as kind of pressure of some kind, like shockwave-
+
+[01:28:12] Art Bell:  
+Mental pressure.
+
+[01:28:13] Laurie Nadel:  
+Mm-hmm.
 
 [01:28:14] Art Bell:  
-Mm-hmm. Yeah.
+Yeah.
 
 [01:28:15] Laurie Nadel:  
 Okay. Before you mentioned that you'd had intuitive, subtle, intuitive feelings.

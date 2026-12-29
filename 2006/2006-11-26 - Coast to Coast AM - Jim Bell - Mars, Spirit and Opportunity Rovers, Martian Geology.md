@@ -1283,7 +1283,13 @@ It certainly is.
 I don't know what else you can say about it.
 
 [02:28:49] Art Bell:  
-Well, thank God it's the one I was looking for. Yeah.
+Well, thank God it's the one I was looking for.
+
+[02:28:51] Jim Bell:  
+Yeah.
+
+[02:28:51] Art Bell:  
+And I- I'm-
 
 [02:28:53] Jim Bell:  
 Yeah. No, I hadn't. I hadn't seen this one before. You know, I try to look at all the images, but you know, we do have 160,000 of them so far, and some days I have to sleep. So.

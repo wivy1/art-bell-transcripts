@@ -863,7 +863,13 @@ That's interesting.
 It's their timing, Art. Not mine. The timing is somebody else's. We can't, you know, we. It's not our call.
 
 [01:12:50] Art Bell:  
-All right. As some people might not want to face what you see coming. They also get angry when they hear you speak about it. How do you? I know that you get these same reactions. I'm sure after you do each program by email and all the rest of it. How do you handle it? What do you tell them? Do you write back to people and what do you say to them?
+All right. As some people-
+
+[01:12:51] Edward A. Dames:  
+They call the shots.
+
+[01:12:52] Art Bell:  
+As some people might not want to face what you see coming. They also get angry when they hear you speak about it. How do you? I know that you get these same reactions. I'm sure after you do each program by email and all the rest of it. How do you handle it? What do you tell them? Do you write back to people and what do you say to them?
 
 [01:13:15] Edward A. Dames:  
 Well, for one thing, I don't have to do this anymore. I mean, it's over. We were here 1999. The hammer's about to fall. We're gonna have to start dodging Thor's hammer pretty soon. And I don't have to do this anymore. People who I've moved based upon my information, I'm in place and I'm in paradise. My company here is here. My employees are safe. We have fresh water. So I acted on information that I gleaned from technical remote viewing. I took a big risk. You know, I left Beverly Hills, California.

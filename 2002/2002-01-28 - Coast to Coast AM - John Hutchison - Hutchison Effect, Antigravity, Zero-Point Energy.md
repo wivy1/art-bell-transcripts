@@ -1552,7 +1552,7 @@ Me personally fly up in the air? No.
 No, okay.
 
 [01:14:05] John Hutchison:  
-No. I would love to. That's you know a kid's dream, but no.
+No. No. I would love to. That's you know a kid's dream, but no.
 
 [01:14:09] Art Bell:  
 All right, well somebody named Frode, F R O D E, in Trondheim, Norway says. Art, I corresponded with John years ago. Get to the part of levitation. He did that too. So when he means levitation, he means that you were able to suspend objects in midair.
@@ -2344,10 +2344,16 @@ Okay,
 They would operate all equipment on the outside. I would had proper grounding and shielding. You need that here where you get too many X-rays and other odd types of things that would happen.
 
 [01:46:08] Caller 11:  
-Okay, so it's safe to assume that a human form anywhere even you know near the equipment would suffer probably irreparable damage. Correct.
+Okay, so it's safe to assume that a human form anywhere even you know near the equipment would suffer probably irreparable damage. Correct?
 
 [01:46:21] John Hutchison:  
-I would probably think yes. Yeah, because everybody was cautious and would you know would seal the area off, and if it was media, they would be cautious. And if it was control experiments, they're cautious. And
+I would probably think yes.
+
+[01:46:24] Caller 11:  
+Yeah.
+
+[01:46:25] John Hutchison:  
+Because everybody was cautious and would you know would seal the area off, and if it was media, they would be cautious. And if it was control experiments, they're cautious. And
 
 [01:46:37] Art Bell:  
 Okay,

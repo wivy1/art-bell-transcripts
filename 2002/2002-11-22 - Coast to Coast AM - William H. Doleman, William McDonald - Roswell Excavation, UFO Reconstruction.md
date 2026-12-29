@@ -539,13 +539,25 @@ Again, to basically make it moist, not dripping wet or anything like that.
 Just moist.
 
 [00:48:29] William H. Doleman:  
-And I took more photographs of it, and there was a little hint of it still there, not much, but a little hint of it. Armed with that, I went back thinking, "Okay, this was created by the backhoe." I said, "Okay, I'm going to call the fellow that did the backhoe excavation and ask him if it could have been created by his backhoe. Sure. And I also emailed him the same photograph that was on the show last night or tonight.
+And I took more photographs of it, and there was a little hint of it still there, not much, but a little hint of it. Armed with that, I went back thinking, "Okay, this was created by the backhoe." I said, "Okay, I'm going to call the fellow that did the backhoe excavation and ask him if it could have been created by his backhoe."
+
+[00:48:50] Art Bell:  
+Sure.
+
+[00:48:51] William H. Doleman:  
+And I also emailed him the same photograph that was on the show last night
+
+[00:48:55] Art Bell:  
+Right.
+
+[00:48:55] William H. Doleman:  
+or tonight.
 
 [00:48:56] Art Bell:  
 Right.
 
 [00:48:56] William H. Doleman:  
-Right. Last night, now. And he got back to me and he said, "No, it could not have been my backhoe bucket. I don't dig that way." And furthermore, I felt it with my backhoe. Now, when this guy says he felt something through a backhoe, a lot of people are going to go, "What?"
+Last night, now. And he got back to me and he said, "No, it could not have been my backhoe bucket. I don't dig that way." And furthermore, I felt it with my backhoe. Now, when this guy says he felt something through a backhoe, a lot of people are going to go, "What?"
 
 [00:49:14] Art Bell:  
 Oh no, I understand.
@@ -1373,7 +1385,13 @@ That's why when all these guys go off and all this monkey business about well, t
 Yeah.
 
 [01:48:21] William McDonald:  
-Either they met the burden of proof that was established by Len Stringfield's testimony from his three army physicians or it didn't. Yeah. And it did, and you know that's the bottom line. It's like with the Wright-Patterson witness. I'm still trying to figure out whether he's really the witness or the guy that murdered the witness and took the story. Either way, he has a boss who's 87 years old that also confirms story, who's a retired general living up in Wyoming, and he also describes the exact same thing. So what am I supposed to do as a detective? I mean, you have this body of information; it's sifting together and dovetailing nicely. And these people can't all be connected to each other, and they sure as heck can't be connected to the Skunk Works people. And yet, the descriptions of the spacecraft are the same. And for the fewer people that saw the bodies, the descriptions are similar enough that they fall within the pattern of believability that we as detectives accept in the end.
+Either they met the burden of proof that was established by Len Stringfield's testimony from his three army physicians or it didn't.
+
+[01:48:29] Art Bell:  
+Yeah.
+
+[01:48:29] William McDonald:  
+And it did, and you know that's the bottom line. It's like with the Wright-Patterson witness. I'm still trying to figure out whether he's really the witness or the guy that murdered the witness and took the story. Either way, he has a boss who's 87 years old that also confirms story, who's a retired general living up in Wyoming, and he also describes the exact same thing. So what am I supposed to do as a detective? I mean, you have this body of information; it's sifting together and dovetailing nicely. And these people can't all be connected to each other, and they sure as heck can't be connected to the Skunk Works people. And yet, the descriptions of the spacecraft are the same. And for the fewer people that saw the bodies, the descriptions are similar enough that they fall within the pattern of believability that we as detectives accept in the end.
 
 [01:49:22] Art Bell:  
 And you believe, based on what you know, that they were all dead.

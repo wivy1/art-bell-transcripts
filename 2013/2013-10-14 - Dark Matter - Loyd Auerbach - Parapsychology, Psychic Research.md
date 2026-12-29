@@ -373,7 +373,13 @@ Well, then they're as idiotic as Congress.
 Yeah, that's about the size of it.
 
 [00:39:43] Art Bell:  
-All right, so you've kind of been on all sides of this. In other words, you've been connected to paranormal television shows, I guess, in some way. Hopefully, as
+All right, so you've kind of been on all sides of this. In other words, you've been connected to paranormal television shows.
+
+[00:39:51] Loyd Auerbach:  
+Mm-hmm.
+
+[00:39:52] Art Bell:  
+I guess, in some way. Hopefully, as an advisor.
 
 [00:39:54] Loyd Auerbach:  
 Not the more recent ones, not the more recent ones, with only a couple of exceptions. I really am not involved with most of the ghost hunting shows because-

@@ -792,10 +792,16 @@ Pretty Woman, Roy Orbison.
 Oh, I'm glad I didn't have the million up for you.
 
 [00:42:42] Caller 7 (Bert):  
-Listen, can I run something else by you?
+Listen, can I- can I run something else by you?
 
-[00:42:46] Art Bell:  
-Yeah, why not? Yeah, sure.
+[00:42:47] Art Bell:  
+Yes, of course.
+
+[00:42:47] Caller 7 (Bert):  
+While I got you.
+
+[00:42:48] Art Bell:  
+Sure.
 
 [00:42:48] Caller 7 (Bert):  
 This is a little hard to put into words, but has anybody on your show, speaking from a metaphysical standpoint, talked about the fact that some things of a phenomenal nature have only a relative reality?
@@ -3367,10 +3373,16 @@ You know, as far as you know,
 I think that's a laudable goal.
 
 [03:10:25] Caller 18:  
-I mean, nobody wants to see anything suffer, you know, before it's killed. Nope.
+I mean, nobody wants to see anything suffer, you know, before it's killed, but-
 
 [03:10:30] Art Bell:  
-Nope. And if improvements can be made, if they can keep after McDonald's and other big restaurant chains and producers and meat packers and all the rest of it, slaughterhouses, if they can keep after all these people and get good changes, I'm behind that.
+Nope. Nope.
+
+[03:10:31] Caller 18:  
+But-
+
+[03:10:31] Art Bell:  
+And if- if improvements can be made, if they can keep after McDonald's and other big restaurant chains and producers and meat packers and all the rest of it, slaughterhouses, if they can keep after all these people and get good changes, I'm behind that.
 
 [03:10:47] Caller 18:  
 Yes, I'm behind that too.
@@ -3387,8 +3399,8 @@ That's right.
 [03:11:02] Caller 18:  
 And not only that, what I wanted to bring up-
 
-[03:11:05] Art Bell:  
-It's also good for you, no matter what.
+[03:11:04] Art Bell:  
+It's also- it's also good for you, no matter what.
 
 [03:11:08] Caller 18:  
 Sure. Sure it is.

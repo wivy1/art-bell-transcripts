@@ -116,7 +116,13 @@ I'm sure it does. I mean, I can feel the process occurring in my own brain as I'
 Oh, sure. I track it backwards constantly. It's fairly common in reverse to see what someone has said forwards to appear backwards prior to them saying it forwards, I will frequently get a complete sentence in reverse, and only to see that same exact same sentence repeated forwards three or four, five minutes later. And so you are actually tracking the unconscious mapping, mapping, mapping out the out the thought processes, and then transferring it to the conscious.
 
 [00:10:53] Art Bell:  
-All right, that makes sense. You, as is obvious now to the audience, have varying amounts of stuttering problems. Correct. Have you had that all your life?
+All right, that makes sense. You, as is obvious now to the audience, have varying amounts of stuttering problems yourself.
+
+[00:11:01] David John Oates:  
+Correct.
+
+[00:11:01] Art Bell:  
+Have you had that all your life?
 
 [00:11:03] David John Oates:  
 Yeah. Yes, I've had it all my life. It was extremely severe when I was a teenager. At high school, I could barely talk. You know, I could barely get one. I could barely string two words together. It's actually one of the reasons why I got into ham radio because I wanted to overcome this, you know. And then when I started doing reverse speech, and then had to suddenly find myself doing radio interviews, I was forced into a position where I just simply had to become bold and confident and just go and take the and just go and take it and run run with it, you know.
@@ -527,10 +533,10 @@ All right. Now give me the reverse playback of that again.
 Okay.
 
 [00:31:53] Art Bell:  
-Damn your lust. Never see lovers.
+Damn your lust. Never see lovers. Yeah.
 
 [00:31:55] David John Oates:  
-Damn your lust. Never see lovers. That's right. Now let's do another one on the same vein. This is actually on my second computer, and this is another conversation that he's repeating with Nicole. Let's just cue this one up, and we'll run it forward first.
+That's right. Now let's do another one on the same vein. This is actually on my second computer, and this is another conversation that he's repeating with Nicole. Let's just cue this one up, and we'll run it forward first.
 
 [00:32:12] Art Bell:  
 Okay.
@@ -923,7 +929,19 @@ Your accent, I understand. Play it again, please.
 Here, here, here. This is straight backwards with three speeds.
 
 [00:52:35] Art Bell:  
-All right. Ah. Yes. Yes, I've got it, and it is necessary to adjust for the accent. Correct. She, of course, is listening to you, and her speech patterns are forming around you naturally, of course.
+All right. Ah. Yes. Yes, I've got it, and it is necessary to adjust for the accent.
+
+[00:52:53] David John Oates:  
+Correct.
+
+[00:52:54] Art Bell:  
+She, of course, is listening to you, and her speech patterns are forming
+
+[00:52:57] David John Oates:  
+Right. That is correct.
+
+[00:52:57] Art Bell:  
+around, around you naturally, of course.
 
 [00:52:59] David John Oates:  
 And see, that's one of the great convincers about reverse speech as well, because you do hear accents in reverse. It's quite easy to pick out an American or an Australian, because the accents become very pronounced, you know. Once you get used to the accent of reverse speech itself, because it's got this melodious sing-song tone to it, you know, and it tends to take. I've been training. I've been training classes this for seven years now, and it tends to take new students probably a good three or four months to settle into the backward sounds and begin to pull them out of the tape. And they're quite fast, you know. They're normally only one or two seconds long, and they frequently occur in the high tones of speech. And I think it's probably one of the reasons why it hasn't been discovered before, because it's like learning any foreign language. You've got to sit down and get used to the intonation and get used to the words. And
@@ -1721,7 +1739,19 @@ Well, okay.
 One of the things I wanted to ask you though was, I came in late from work one evening and I only caught two minutes of the program, and you were doing an interview with Andrew McDonald.
 
 [01:45:36] Art Bell:  
-I've never interviewed Andrew McDonald. I so not only did you come in, I think you did. Who? No, I don't recognize the name,
+I've never interviewed Andrew McDonald.
+
+[01:45:39] Caller 2:  
+I-
+
+[01:45:40] Art Bell:  
+So not only did you come in-
+
+[01:45:42] Caller 2:  
+I think you did.
+
+[01:45:43] Art Bell:  
+Who? No, I don't recognize the name.
 
 [01:45:46] Caller 2:  
 The Turner Diaries.
@@ -2612,7 +2642,19 @@ And suddenly, every sound stopped. It was like we were in a vacuum.
 Yes.
 
 [02:23:18] Caller 12:  
-Usually the crickets there are deafening. Nothing. Nothing. No. And the air was a vacuum. And I looked down into this little pool of water and I saw this little tiny baby, maybe nine months old, with a little white dress on, laying in the bottom of the water. Now she wasn't there when we sat down there. You know, just talking and looking into the water.
+Usually the crickets there are deafening. Nothing.
+
+[02:23:20] Art Bell:  
+Nothing.
+
+[02:23:20] Caller 12:  
+Nothing.
+
+[02:23:21] Art Bell:  
+No.
+
+[02:23:22] Caller 12:  
+And the air was a vacuum. And I looked down into this little pool of water and I saw this little tiny baby, maybe nine months old, with a little white dress on, laying in the bottom of the water. Now she wasn't there when we sat down there. You know, just talking and looking into the water.
 
 [02:23:42] Art Bell:  
 Huh.
@@ -3071,7 +3113,13 @@ Yes.
 All right.
 
 [02:50:52] Caller 19 (Jane):  
-I really hated that I missed the first hour. Okay. Also, I wanted to ask the sleep paralysis thing. Yes. Recently, I heard a show on sleep disorders, and the lady was saying that when you're in the REM state, the dream state,
+I really hated that I missed the first hour. Okay. Also, I wanted to ask the sleep paralysis thing.
+
+[02:50:59] Art Bell:  
+Yes.
+
+[02:50:59] Caller 19 (Jane):  
+Recently, I heard a show on sleep disorders, and the lady was saying that when you're in the REM state, the dream state,
 
 [02:51:09] Art Bell:  
 Yes.

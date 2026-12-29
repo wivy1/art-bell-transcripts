@@ -106,7 +106,13 @@ Well, we're working on a great fraud case right now for Encounters. There was a 
 Really?
 
 [00:13:14] Sean David Morton:  
-The alien falls down off the roof. Oh my! They bring the alien body in the house. The women are screaming. The men go out to get the truck to rescue everybody. The men disappear. The alien disappears. I mean, it was it was great.
+The alien falls down off the roof.
+
+[00:13:15] Art Bell:  
+Oh my!
+
+[00:13:15] Sean David Morton:  
+They bring the alien body in the house. The women are screaming. The men go out to get the truck to rescue everybody. The men disappear. The alien disappears. I mean, it was it was great.
 
 [00:13:29] Art Bell:  
 I've never even heard about this.
@@ -317,7 +323,13 @@ Go ahead and name them.
 Well, no, because I don't like talking negatively about people on you know on the radio. It's just not my thing. But he did claim originally in his story that he had actually seen physically seen alien beings at the base, and then as he became more famous, he then claimed that he never saw aliens that he didn't see anything like it, and yet there was a story that he was working on a saucer, and that.
 
 [00:29:39] Art Bell:  
-All right, I don't remember any claims. I think that I know who you're talking about, and I think I've interviewed this individual a number of times. Yes. And I don't recall any claims, Sean, that he ever saw any alien being at all.
+All right, I don't remember any claims. I think that I know who you're talking about, and I think I've interviewed this individual a number of times.
+
+[00:29:46] Sean David Morton:  
+Yes.
+
+[00:29:47] Art Bell:  
+And I don't recall any claims, Sean, that he ever saw any alien being at all.
 
 [00:29:53] Sean David Morton:  
 Well, like like I said, it's the original part of the story was that he actually on one occasion had actually seen something, and there were hypnosis transcripts, which I can't get I can't get you far into this because it's not a like I said, it's not you know, it's not really negative. It's just you know, I believe his story. I think he's legitimate. I think that he's changed his story slightly from that there was alien technology and that he saw an alien on the base simply because you know he got a lot more famous, and I think he was going for the credibility, and you know he's doing a big movie now, and it just seemed to me as if you know maybe that's why the story got altered for some reason. I think that there's alien technology there. I think that some very credible witnesses have actually physically seen alien beings at the facility.
@@ -465,7 +477,13 @@ It absolutely is in the middle of yet another one, everybody, and it kind of cap
 Yes, I am.
 
 [00:45:23] Art Bell:  
-I've got a fax, Sean, from St. Louis, and it says, "All right, thank you, thank you, thank you." Please ask Sean to comment on the Bolivian earthquake on 8 June 94 and any correlation to China's resumed nuclear testing. Oh boy. So what about this earthquake?
+I've got a fax, Sean, from St. Louis, and it says, "All right, thank you, thank you, thank you." Please ask Sean to comment on the Bolivian earthquake on 8 June 94 and any correlation to China's resumed nuclear testing.
+
+[00:45:39] Sean David Morton:  
+Oh boy.
+
+[00:45:40] Art Bell:  
+So what about this earthquake?
 
 [00:45:43] Sean David Morton:  
 Well, we spoke about this, I guess, night night before last.
@@ -602,7 +620,13 @@ The area that's very, very hot at the moment is Klamath Falls and Bend, Oregon.
 Really.
 
 [00:59:30] Sean David Morton:  
-And remember that that when you have quakes in the center part of Northern California, moving up through Oregon and eventually culminating right at Mount Rainier. Right. Mount Rainier is a is sits on the top of a large earthquake flue, or should I say, I'm sorry, a volcano flue. And there is a huge amount of magma, a magma bubble, which volcanists call a pluton, that's making its way up towards the surface. And as this pluton, which is very, very large, begins to make its way up towards the surface, it's going to do one of two things. It's either going to cause cracks in the Earth's surface, which is going to cause much much greater volcanoes, or I'm sorry, earthquakes, or the pressure has to be relieved via a volcano.
+And remember that that when you have quakes in the center part of Northern California, moving up through Oregon and eventually culminating right at Mount Rainier.
+
+[00:59:39] Art Bell:  
+Right.
+
+[00:59:40] Sean David Morton:  
+Mount Rainier is a is sits on the top of a large earthquake flue, or should I say, I'm sorry, a volcano flue. And there is a huge amount of magma, a magma bubble, which volcanists call a pluton, that's making its way up towards the surface. And as this pluton, which is very, very large, begins to make its way up towards the surface, it's going to do one of two things. It's either going to cause cracks in the Earth's surface, which is going to cause much much greater volcanoes, or I'm sorry, earthquakes, or the pressure has to be relieved via a volcano.
 
 Now, this side of the planet is actually naturally very, very hot. That's why it's called the Ring of Fire. So there is a great deal of validity to the fact that Mount Rainier is getting ready to go. And if Mount Rainier goes, this would fall in directly to the Indian prophecy which talked about when little sister speaks, big brother will answer. Little sister specifically being Mount St Helens blowing in May of 1980.
 
@@ -740,7 +764,13 @@ Well, the problem is, is that is that this same source was telling me, and it wa
 I can tell you that this evening the tensions are up between North and South Korea. Both of their militaries are on heightened alert, and we're over there testing our anti-missile missile as best we can. They're exercising it like crazy, so something is about to pop.
 
 [01:10:54] Sean David Morton:  
-Well, it's oh goodness. I mean, all I can do is hope that it doesn't happen. I mean, I am seeing some kind of attack on Tokyo. I'm seeing. I mean, hopefully we'll be able to stop it. And this gets into a lot of the prophetic work that I was talking about and the fact that I've been seeing an attack, a bomb missing Tokyo, and destroying a building that's outside of Tokyo, and taking out a large region of a place called Mount Fujiyama. Wow! So things are things are going to get very nasty over there very, very quickly.
+Well, it's oh goodness. I mean, all I can do is hope that it doesn't happen. I mean, I am seeing some kind of attack on Tokyo. I'm seeing. I mean, hopefully we'll be able to stop it. And this gets into a lot of the prophetic work that I was talking about and the fact that I've been seeing an attack, a bomb missing Tokyo, and destroying a building that's outside of Tokyo, and taking out a large region of a place called Mount Fujiyama.
+
+[01:11:30] Art Bell:  
+Wow!
+
+[01:11:31] Sean David Morton:  
+So things are things are going to get very nasty over there very, very quickly.
 
 [01:11:35] Art Bell:  
 All right, let's.
@@ -1845,7 +1875,13 @@ Couple things, quick things I wanted to ask you about. Also, it seemed like this
 Yeah,
 
 [02:18:29] Caller 13 (Mike):  
-They're talking about all this civil unrest. Yes. And the more I think about it, and I've had dreams related to this, I have a feeling that you're not going. If you try to win these wars physically, you're not. You're going. They're just going to beat you, and you're going to lose. I think the only way the good or the positive forces are going to win is to do it psychically.
+They're talking about all this civil unrest.
+
+[02:18:32] Sean David Morton:  
+Yes.
+
+[02:18:32] Caller 13 (Mike):  
+And the more I think about it, and I've had dreams related to this, I have a feeling that you're not going. If you try to win these wars physically, you're not. You're going. They're just going to beat you, and you're going to lose. I think the only way the good or the positive forces are going to win is to do it psychically.
 
 [02:18:51] Sean David Morton:  
 Well, wow, you've hit on a really excellent point because that's going to be a lot of what the future is going to be about. I would also say that it is our job to constantly work for the enlightenment of all sentient beings, and I take that vow very, very seriously. It is also the future has a lot to do with working for your own enlightened self-interest, but also a dog with no teeth is going to get kicked all day. So my suggestion is a well-armed populace is a populace that is can I say not exactly a wise populace, but the best defense against anybody any tyrant, any individual that's going to take away your rights.
@@ -2106,7 +2142,13 @@ Yeah.
 Is that going to be available through Wendell Stevens UFO Archives?
 
 [02:41:48] Sean David Morton:  
-I presume. I Wendell, you know Wendell prints the books himself, and he only makes about 5,000 copies of them a year. Yeah. But book 3 is out, and it's fascinating. He really saved a lot of the good stuff for the end, and he talks all about Atlantis and Lemuria and an exact timeline of Earth history, and it's pretty fascinating stuff.
+I presume. I Wendell, you know Wendell prints the books himself, and he only makes about 5,000 copies of them or so, and
+
+[02:41:54] Caller 15 (Carol):  
+Yeah.
+
+[02:41:55] Sean David Morton:  
+but book 3 is out, and it's fascinating. He really saved a lot of the good stuff for the end, and he talks all about Atlantis and Lemuria and an exact timeline of Earth history, and it's pretty fascinating stuff.
 
 [02:42:06] Caller 15 (Carol):  
 Oh, because we have followed the thing with Billy Meier since 1980, and I mean the whole thing is just totally fascinating. And you know they've had a real hard time trying to debunk any of his stuff, even you know under scientific evaluation.

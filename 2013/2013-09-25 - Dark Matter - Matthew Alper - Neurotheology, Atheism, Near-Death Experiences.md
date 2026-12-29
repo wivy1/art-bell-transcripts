@@ -749,13 +749,31 @@ Well, no, I don't believe I will because I believe that I've done ample research
 Can one ever do enough ketamine?
 
 [01:19:21] Matthew Alper:  
-Do enough ketamine? Meaning what? Well, I don't. Honestly, I don't play with ketamine. I mean, no, no, maybe if I were younger and it were out there, it didn't come out.
+Do enough ketamine? Meaning what?
+
+[01:19:25] Art Bell:  
+I'm-
+
+[01:19:25] Matthew Alper:  
+Well, I don't. Honestly, I don't play with ketamine. I mean, I think that's, that's, that's-
+
+[01:19:28] Art Bell:  
+No?
+
+[01:19:29] Matthew Alper:  
+No, no.
+
+[01:19:30] Art Bell:  
+No, okay.
+
+[01:19:30] Matthew Alper:  
+Maybe if I were younger and it were out there, it didn't come out.
 
 [01:19:32] Art Bell:  
-What you said, I'm.
+What you said, I'm sorry.
 
 [01:19:34] Matthew Alper:  
-No, no. I was done with my experimentation at age 19. I ended up having a very bad LSD trip that basically landed me in a mental hospital. So, you know, and I learned a lot about the chemistry of the brain while I was there.
+No, no. I was, I was done with my experimentation at age 19. I ended up having a very bad LSD trip that basically landed me in a mental hospital. So, you know, and I learned a lot about the chemistry of the brain while I was there.
 
 [01:19:49] Art Bell:  
 Well, now wait a minute. Wait a minute. Let's go back to an earlier segment. You said you had a bad LSD trip, landed you in a mental hospital.

@@ -478,10 +478,10 @@ Yeah.
 Well, yeah, then you know a little bit.
 
 [00:27:37] Art Bell:  
-A little bit about it.
+A little bit.
 
-[00:27:40] Caller 3 (Rob):  
-So, at any rate, this first unit that I was on was an open bay unit. So it just had the rows of beds on each side of the ward. Didn't have any privacy or anything.
+[00:27:38] Caller 3 (Rob):  
+About it. So, at any rate, this first unit that I was on was an open bay unit. So it just had the rows of beds on each side of the ward. Didn't have any privacy or anything.
 
 [00:27:52] Art Bell:  
 Yeah, straight ward.
@@ -2050,10 +2050,10 @@ And they said, they said, "well, it was really cute how your son let her back up
 Yes.
 
 [01:57:33] Caller 20 (Sarah):  
-And he, they go, "Yeah, we saw two children playing on the stairs." And I said, "Well, that's impossible, you know, because we just have the one child." Right. And so kind of, at that point, realized that they'd seen two children, and after that, I was, always, you know, thinking that maybe she had a little playmate in the middle of the night that she got up to go play with,
+And he, they go, "Yeah, we saw two children playing on the stairs." And I said, "Well, that's impossible, you know, because we just have the one child." Right. And so kind of, at that point, realized that they'd seen two children, and after that, I was, always, you know, thinking that maybe she had a little playmate in the middle of the night that she got up to go play with. And so-
 
 [01:58:00] Art Bell:  
-And so the playmate took her back to safety.
+And the playmate took her back to safety.
 
 [01:58:05] Caller 20 (Sarah):  
 Yeah.

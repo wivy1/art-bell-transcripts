@@ -796,7 +796,13 @@ That's really something.
 It blew away my understanding of what it is to be human.
 
 [01:13:23] Art Bell:  
-Well, it blows away our understanding of a lot. Yeah, if that really is the nature of everything, then the life we think we're leading is kind of like just one piece of a multifaceted matrix.
+Well, it blows away our understanding of a lot.
+
+[01:13:26] Whitley Strieber:  
+Yeah.
+
+[01:13:27] Art Bell:  
+If that really is the nature of everything, then the life we think we're leading is kind of like just one piece of a multifaceted matrix.
 
 [01:13:42] Whitley Strieber:  
 Exactly, but what the interesting thing is that it didn't feel. You would think that something like that would feel aimless, like everything was kind of happening, but it didn't feel that way at all. It felt like that I my soul, which is kind of expressing itself through all of these lives, has an aim that is much larger than any one of these lives sees. And for a few moments on that night, I was in the greater consciousness that is the real me, and I thought to myself, "My goodness, it's a big thing to be a human being. It is much bigger, much bigger than we have imagined."

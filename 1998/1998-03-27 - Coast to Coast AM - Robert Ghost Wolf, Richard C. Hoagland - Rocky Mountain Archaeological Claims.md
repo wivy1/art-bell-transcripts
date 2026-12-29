@@ -367,7 +367,13 @@ Is this like Admiral Byrd? Believe me, in a blizzard at 14,000 feet, you all cou
 Well, the other thing about the mountains is the weather's really unstable. You know, it's like you can get up and it's sunny, and three hours later you're in the middle of a snowstorm.
 
 [00:43:08] Art Bell:  
-Right. So, and particularly so this year with our friend El Niño. Oh yes, storm after storm raging over that area. Very dangerous journey indeed. All right, look, I want you to give out your website so that you can help absorb the amount of bandwidth that we're trying to get these photographs.
+Right. So, and particularly so this year with our friend El Niño. Just
+
+[00:43:12] Robert Ghost Wolf:  
+Oh yes.
+
+[00:43:13] Art Bell:  
+storm after storm raging over that area. Very dangerous journey indeed. All right, look, I want you to give out your website so that you can help absorb the amount of bandwidth that we're trying to get these photographs.
 
 [00:43:29] Robert Ghost Wolf:  
 Okay, we have these posted up at `www.wolflodge.org`. That's `www.wolflodge.org`, aren't she?
@@ -574,7 +580,13 @@ Obviously.
 So, we're crawling through the rocks, having fun, slipping and sliding, bringing a camera crew with us. At one point, we realized it was ridiculous to bring all the equipment up because there was no way we could carry it. We brought video cams and everything, but you couldn't get up there with them. Huh? So, next time we'll have to bring people to carry them, I guess. As we move down, this is where I found what I felt. If I had only come to find this, it would have been worth the whole trip. And what I'm looking at as I'm getting in front of the Griffin and climbing up the hill, and right before me is a Sphinx.
 
 [01:01:31] Art Bell:  
-Yeah, folks, there's no question about it. In fact, here's a fax just in. I asked people to do this on purpose to go up there and look before we told them what it was. Art, wow! We see the sphinx. This is incredible. This is a 13-year-old from Vancouver, B.C. Wow. So everybody's seeing it. You have found in the Rockies a sphinx complete
+Yeah, folks, there's no question about it. In fact, here's a fax just in. I asked people to do this on purpose to go up there and look before we told them what it was. Art, wow! We see the sphinx. This is incredible. This is a 13-year-old from Vancouver, B.C.
+
+[01:01:51] Robert Ghost Wolf:  
+Wow.
+
+[01:01:52] Art Bell:  
+So everybody's seeing it. You have found in the Rockies a sphinx complete
 
 [01:02:02] Robert Ghost Wolf:  
 With headdress.
@@ -787,7 +799,19 @@ And then, and then, right where this castle-like formation is, because it looks 
 May I ask you to finish up on something again? The GPS.
 
 [01:26:13] Robert Ghost Wolf:  
-When I looked at the patterns, you know that the GPS has a little viewfinder screen on the front. That's right. And so as I was going through all these things, we were just recording locations, and there were points where, just like a compass in certain areas around certain sacred sites, won't make any sense. It'll spin backwards. It'll be like anti magnets. Right. The polarities will be reversed. There were places where we had trouble reading the GPS, but where these main formations were, and there are others. Yes. Where these main formations were, when we came back later on that evening, and we're sitting here looking at these things, I'm staring at the GPS, and we're drawing the locations on a piece of paper. Right. And I am sitting there having a cigarette because, excuse me, folks, I do smoke. And I was sitting there having a cigarette and a cup of coffee very quickly, and looking straight up at the sky. And I'm looking at Orion. I'm looking down at the GPS. And I'm looking up at Orion. I'm looking down at the GPS. And I said, "My God, there it is."
+When I looked at the patterns, you know that the GPS has a little viewfinder screen on the front.
+
+[01:26:17] Art Bell:  
+That's right.
+
+[01:26:18] Robert Ghost Wolf:  
+And so as I was going through all these things, we were just recording locations, and there were points where, just like a compass in certain areas around certain sacred sites, won't make any sense. It'll spin backwards. It'll be like anti magnets. Right. The polarities will be reversed. There were places where we had trouble reading the GPS, but where these main formations were, and there are others.
+
+[01:26:45] Art Bell:  
+Yes.
+
+[01:26:45] Robert Ghost Wolf:  
+Where these main formations were, when we came back later on that evening, and we're sitting here looking at these things, I'm staring at the GPS, and we're drawing the locations on a piece of paper. Right. And I am sitting there having a cigarette because, excuse me, folks, I do smoke. And I was sitting there having a cigarette and a cup of coffee very quickly, and looking straight up at the sky. And I'm looking at Orion. I'm looking down at the GPS. And I'm looking up at Orion. I'm looking down at the GPS. And I said, "My God, there it is."
 
 [01:27:11] Art Bell:  
 All right, hold it right there. Robert Ghost Wolf is my guest with comments in a moment. Richard C. Hoagland. I'm Art Bell.
@@ -982,7 +1006,13 @@ Well, I'm breathless. I almost don't know what to say. I mean, these pictures st
 Well, Art called me this morning, Robert. He, I was very chastened. It was like I've got to show you this secret stuff, and don't you tell anybody. But oh my God! And I you know logged on the web live when he was on the phone, and sure enough, his awe was vindicated.
 
 [01:41:42] Art Bell:  
-Richard, you and I are going to do a show Tuesday night, Wednesday morning. Yes. And we will go into this and many, many other things at that time. I really appreciate your coming on though this morning just to give us your reaction.
+Richard, you and I are going to do a show Tuesday night, Wednesday morning.
+
+[01:41:47] Richard C. Hoagland:  
+Yes.
+
+[01:41:48] Art Bell:  
+And we will go into this and many, many other things at that time. I really appreciate your coming on though this morning just to give us your reaction.
 
 [01:41:56] Richard C. Hoagland:  
 Well, I am heartened that we're making progress. The Cydonia announcement yesterday is good news. If they follow up, this is astonishingly correlative. Robert, you and I obviously need to talk off the air. That would be very good. And to compare some notes.
@@ -1243,7 +1273,19 @@ I honestly don't know.
 So whatever it costs.
 
 [02:05:17] Robert Ghost Wolf:  
-Whatever they figured out, that was something that I sort of just sprung on them this afternoon. So there's a lot of people aren't going to have these, and they're going to want them. And there's a lot of people going to want the photographs to examine them. Yep. To make sure that we didn't do some studio wonderman with computer enhancement.
+Whatever they figured out, that was something that I sort of just sprung on them this afternoon. So there's a lot of people aren't going to have these, and they're going to want them. And there's a lot of people going to want the photographs
+
+[02:05:25] Art Bell:  
+Yep.
+
+[02:05:25] Robert Ghost Wolf:  
+to examine them.
+
+[02:05:26] Art Bell:  
+Yep.
+
+[02:05:27] Robert Ghost Wolf:  
+To make sure that we didn't do some studio wonderman with computer enhancement.
 
 [02:05:31] Art Bell:  
 Yeah, I know damn well you didn't.
@@ -1285,7 +1327,13 @@ I'm willing to talk to other media. I'm willing to present the photographs for e
 I understand.
 
 [02:07:43] Robert Ghost Wolf:  
-It's like this is what I found. This is what you people kept asking me to start showing because I've talked about places that I've been how many times now on your show and things that I've seen. And people want you to come to like the photographs of the amulets. I mean, the amulets are real. Yep. And in that amulet, if you go back to those amulets, there was an absolute depiction of Horus, the god Horus, the hawked god, or we could call it Rigel, the eagle winged eagle god. But they were definite. These came from mounds, and I've so much of this, but I've never recorded it because when I would go to these places, I would go with my elders for the purposes of learning, so that I would understand that there was more to our history than I might have conceived. And I have my obligations to these people, to our own heritage that is already crumbling, and as we can see by the devastation of so many sites, they cannot be allowed to be known until the world becomes a place where they start protecting these locations.
+It's like this is what I found. This is what you people kept asking me to start showing because I've talked about places that I've been how many times now on your show and things that I've seen. And people want you to come to like the photographs of the amulets. I mean, the amulets are real.
+
+[02:07:55] Art Bell:  
+Yep.
+
+[02:07:56] Robert Ghost Wolf:  
+And in that amulet, if you go back to those amulets, there was an absolute depiction of Horus, the god Horus, the hawked god, or we could call it Rigel, the eagle winged eagle god. But they were definite. These came from mounds, and I've so much of this, but I've never recorded it because when I would go to these places, I would go with my elders for the purposes of learning, so that I would understand that there was more to our history than I might have conceived. And I have my obligations to these people, to our own heritage that is already crumbling, and as we can see by the devastation of so many sites, they cannot be allowed to be known until the world becomes a place where they start protecting these locations.
 
 [02:08:47] Art Bell:  
 I couldn't agree more. All right, Robert, hold on. All right, we are now going to go to the phones. If you have a question for Robert Ghost Wolf, now would be a good time, and I can see you're already all warmed up for it, so that's coming next. Robert Ghost Wolf and you. This is Coast to Coast AM. I'm Art Bell.
@@ -1363,7 +1411,13 @@ This is Dan calling from Minneapolis.
 Okay, Dan. Impressions?
 
 [02:14:23] Caller 9 (Dan):  
-I'm looking at the archangel Gabriel. Yes. And I'm just amazed. And I was wondering if, like, well, I know you talked about how big they were, but compared to the other pictures, the archangel Gabriel looks to me like it's a lot bigger than the rest of them. I was wondering if that was kind of true or not.
+I'm looking at the archangel Gabriel.
+
+[02:14:26] Art Bell:  
+Yes.
+
+[02:14:26] Caller 9 (Dan):  
+And I'm just amazed. And I was wondering if, like, well, I know you talked about how big they were, but compared to the other pictures, the archangel Gabriel looks to me like it's a lot bigger than the rest of them. I was wondering if that was kind of true or not.
 
 [02:14:47] Robert Ghost Wolf:  
 It's pretty big, but it's pretty high up, and I couldn't get to it. Okay. So I can only do a guesstimation, and I could be off by 15 feet, 20 feet, a guesstimation. Looking at it from the angle that we looked at it, the interesting thing to me about the archangel is, if we look really at the face of it, at the face of it, it's like almost identical to the face on Mars. It is. It's very definite too. I mean, it's not an accident.
@@ -1600,7 +1654,13 @@ No, no, there isn't. And I'm sure that there is a lot more of these everywhere. 
 I can tell you, off Okinawa.
 
 [02:34:27] Caller 15:  
-Off Okinawa. That's right. And I think there's going to probably you know there's I know that they're around. I've spent a lot of time traveling out in the west and seen some mysteries myself. I'm sure that this will stick. That's the key is will it stick? And I think that that with the internet and you having radio at the same time, people won't be able to push things away as they used to.
+Off Okinawa.
+
+[02:34:29] Art Bell:  
+That's right.
+
+[02:34:29] Caller 15:  
+Right. And I think, and there's going to probably you know there's I know that they're around. I've spent a lot of time traveling out in the west and seen some mysteries myself. I'm sure that this will stick. That's the key is will it stick? And I think that that with the internet and you having radio at the same time, people won't be able to push things away as they used to.
 
 [02:34:54] Art Bell:  
 Well, with only yeah, with only radio, you know, if we were to come on the air and do a radio program and we were to describe this to people without having the backup of these photographs, it would be very easy to dismiss.
@@ -1666,7 +1726,13 @@ Yeah, I am. Yeah, that was places like that exist.
 Right, right. Also, Robert, are do you find a similarity between Hopi last names and Polynesian last names? I kind of see that similarity.
 
 [02:38:05] Robert Ghost Wolf:  
-I'm not familiar with Polynesian last names. I there's a lot of similarities between Hopi writings and Mayan writings and Korean writings. One of the people who went to the sites in Arizona with me, the petroglyphs and the caves that I took them to, where I took these pictures in the caves down there, was the Grand Dowmaster Master Lee from Korea. Oh yeah, and he was fascinated with the similarities.
+I'm not familiar with Polynesian last names. I there's a lot of similarities between Hopi writings and Mayan writings and Korean writings. One of the people who went to the sites in Arizona with me, the petroglyphs and the caves that I took them to, where I took these pictures in the caves down there, was the Grand Dowmaster Master Lee from Korea.
+
+[02:38:28] Caller 16 (Ian):  
+Oh yeah.
+
+[02:38:28] Robert Ghost Wolf:  
+And he was fascinated with the similarities.
 
 [02:38:35] Caller 16 (Ian):  
 And the last thing, Robert, are you familiar with the sighting in May of 1996 near the Dinnebito, Rocky Ridge area of the Navajo Hopi Reservation?

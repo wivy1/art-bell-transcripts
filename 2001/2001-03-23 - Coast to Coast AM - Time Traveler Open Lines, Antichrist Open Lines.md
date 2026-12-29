@@ -538,7 +538,13 @@ Pointy stuff.
 Pointy stuff. Yeah.
 
 [00:40:18] Art Bell:  
-In our society today, where we argue about how we're going to put people to death, you're going to be tortured with pointy stuff-
+In our society today, where we argue about-
+
+[00:40:21] Caller 5:  
+It can happen.
+
+[00:40:22] Art Bell:  
+How we're going to put people to death, you're going to be tortured with pointy stuff-
 
 [00:40:26] Caller 5:  
 By sort of like biker guys. I may volunteer for it, or I may be forced to do it.

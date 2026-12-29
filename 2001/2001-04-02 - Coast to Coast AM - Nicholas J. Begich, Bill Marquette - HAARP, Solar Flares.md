@@ -1685,7 +1685,13 @@ Yeah, exactly.
 All right. Well, that's even shadow people. 137. My. East of the Rockies. You're on the air. Hello.
 
 [02:36:42] Caller 13:  
-Hi, Art. Hello. I have an idea for a segment that could drive an open line section,
+Hi, Art.
+
+[02:36:42] Art Bell:  
+Hello.
+
+[02:36:43] Caller 13:  
+I have a idea for a segment that could drive an open line section,
 
 [02:36:48] Art Bell:  
 And that would be?

@@ -401,7 +401,13 @@ But one of the reasons that is so is because anybody who would do harm to that w
 Well, they would hang them if they raped them.
 
 [00:36:22] Art Bell:  
-Well, there you are, right there. That's what I mean. That that that. But what does that say? Does that say? Does that be rape? Does that say that that is a very civilized society, or a very barbaric society? Which
+Well, there you are.
+
+[00:36:23] Dannion Brinkley:  
+Right there.
+
+[00:36:24] Art Bell:  
+That's what I mean. That that that. But what does that say? Does that say? Does that be rape? Does that say that that is a very civilized society, or a very barbaric society? Which
 
 [00:36:37] Dannion Brinkley:  
 This is, you know, Hammurabi's code of laws that that created the way the whole system that created our torts and our systems, know. Now, I'm not going to pass judgment on that. I just know that whatever the way that they're doing it, Damascus is a clean city.

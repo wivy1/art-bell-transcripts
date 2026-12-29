@@ -1533,10 +1533,10 @@ I can hear you, but not well.
 Let me see if I can make it better. Can you hear me now?
 
 [01:53:10] Art Bell:  
-Oh, much better. Yes. Okay.
+Oh, much better. Yes.
 
-[01:53:12] Caller 25:  
-What I'm going to tell you, I've never told anyone before. It started many years ago. I was born 1949 on in April. In April 5, 1952, five days before my third birthday, my older brother died. The only memories I really have of him is him laying in his coffin. He was buried two days before my third birthday, and on my third birthday, he came back and talked to me. I was a very little child, but I remember that very clearly.
+[01:53:11] Caller 25:  
+Okay. What I'm going to tell you, I've never told anyone before. It started many years ago. I was born 1949 on in April. In April 5, 1952, five days before my third birthday, my older brother died. The only memories I really have of him is him laying in his coffin. He was buried two days before my third birthday, and on my third birthday, he came back and talked to me. I was a very little child, but I remember that very clearly.
 
 Since that time, and I'm 44 years old now, every April 10, no matter where I have been in this world, he always comes back and talks to me again.
 

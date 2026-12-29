@@ -1404,10 +1404,10 @@ Well, then what does he put down? No.
 Well, that's a personal choice.
 
 [01:22:22] Art Bell:  
-But I mean, if he, I mean,
+But I mean, if he, if he-
 
 [01:22:24] Edmund Pankau:  
-If he wants to get a license, that's what he has to do.
+I mean, if he wants to get a license, that's what he has to do.
 
 [01:22:26] Art Bell:  
 Okay.
@@ -1749,7 +1749,7 @@ And continue to get my disability? Yes.
 Good question.
 
 [01:32:59] Edmund Pankau:  
-Certainly. What you would do is set up a bank account in the U.S., a trust account, and have the money sent to that bank here, and then you have the bank sweep your account once a month or whatever, and transfer the money to wherever you want it to go, or you open an account with an attorney or somebody you trust, let them get the money, cash the check, and see that it gets to you if you don't want it traceable down to Belize.
+Oh, certainly. What you would do is set up a bank account in the U.S., a trust account, and have the money sent to that bank here, and then you have the bank sweep your account once a month or whatever, and transfer the money to wherever you want it to go, or you open an account with an attorney or somebody you trust, let them get the money, cash the check, and see that it gets to you if you don't want it traceable down to Belize.
 
 [01:33:28] Caller 12:  
 Now, my question on that is, by all that's righteous with the government, you're supposed to inform them of your living address, and
@@ -3175,7 +3175,16 @@ Oh, really?
 If they don't, record the calls and send them a letter saying, "You know, I am going to come after you under the Fair Credit Reporting Act."
 
 [02:38:04] Caller 25 (Dick):  
-Yeah, they offered to like lower it too on me. They called me over the phone and they offered to lower it down to like $500-something. Yeah.
+Yeah, they offered to like lower it too on me.
+
+[02:38:06] Edmund Pankau:  
+Pardon?
+
+[02:38:06] Caller 25 (Dick):  
+They called me over the phone and they offered to lower it down to like $500-something.
+
+[02:38:10] Edmund Pankau:  
+Yeah.
 
 [02:38:11] Art Bell:  
 Huh.

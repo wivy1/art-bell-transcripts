@@ -531,7 +531,13 @@ Did you get to Amsterdam on that trip or not?
 I well, on another trip, yes.
 
 [00:51:25] Caller 7 (Jim):  
-Okay. Well, yeah. Regardless, so you know, people forget that you know the dollar has slid. Of course, nobody needs to go to Paris, and people do need to drive to work. You know, but let me just make sort of a an unemotional economic point that you know it doesn't take into account personal pain. But you know, all the cities and counties are strapped for cash right now, and all of the transit systems are just about bust. Yeah. And so, any you know, as gas goes up in price, not only do people use less of it; it's good for the environment, yada da. But people are going to ride the public transit more. So, you know, in a strange way, this is good for the cities' empty coffers.
+Okay. Well, yeah. Regardless, so you know, people forget that you know the dollar has slid. Of course, nobody needs to go to Paris, and people do need to drive to work. You know, but let me just make sort of a an unemotional economic point that you know it doesn't take into account personal pain. But you know, all the cities and counties are strapped for cash right now, and all of the transit systems are just about bust.
+
+[00:51:46] Art Bell:  
+Yeah.
+
+[00:51:47] Caller 7 (Jim):  
+And so, any you know, as gas goes up in price, not only do people use less of it; it's good for the environment, yada da. But people are going to ride the public transit more. So, you know, in a strange way, this is good for the cities' empty coffers.
 
 [00:51:59] Art Bell:  
 In a lot of areas, though, there is no mass transit to be riding.
@@ -913,7 +919,13 @@ Yeah.
 What what we need, and so if it gets down and dirty.
 
 [01:12:11] Caller 12:  
-Well, that's something else I wanted to talk about. If it does get down and dirty, if we're talking about the Mad Max world where it's just complete anarchy in the streets. Yes. I don't think it'll get to that point. The government, if you listen to the guests that you and George have on the show, we talk about the government wanting more control. They want to control our internet traffic, monitor it. They want ID tags. I mean, depending on who you listen to, they want to know where we're at every second of the day. So, if you go by that idea that the government wants more control, which we're being led to believe. Do you think they're just going to turn the country over to anarchy, or are they going to have an answer for it?
+Well, that's something else I wanted to talk about. If it does get down and dirty, if we're talking about the Mad Max world where it's just complete anarchy in the streets.
+
+[01:12:21] Art Bell:  
+Yes.
+
+[01:12:22] Caller 12:  
+I don't think it'll get to that point. The government, if you listen to the guests that you and George have on the show, we talk about the government wanting more control. They want to control our internet traffic, monitor it. They want ID tags. I mean, depending on who you listen to, they want to know where we're at every second of the day. So, if you go by that idea that the government wants more control, which we're being led to believe. Do you think they're just going to turn the country over to anarchy, or are they going to have an answer for it?
 
 [01:12:54] Art Bell:  
 I don't think anybody ever turns something over to anarchy.
@@ -1228,7 +1240,13 @@ And if you realize that the reason that we have surpluses and that we're feeding
 Absolutely.
 
 [01:25:07] Caller 16 (Stephanie):  
-All of the majority of the food throughout the world now is all produced with petroleum. That's right. And as that petroleum goes up in price, so will the average cost of every single item in the department store. Everything. The cotton that people wear on their backs-it takes almost a third of a pound of chemically produced products to produce a pound of cotton. Our whole world is based on petroleum, and unless people can take back more control of their lives, do without a little less, cooperate with their neighbors more, create community gardens. I mean, even if you take two people that have completely different points of view on ideology or religion or whatever it is, if you have one neighbor that's responsible for growing tomatoes and he may hate the guts of his other neighbor, but that neighbor is the one that's producing lettuce. Don't you think those two people are going to get along a lot better? It has a lot of social implications to it in terms of local production of food and cooperative production of food.
+All of the majority of the food throughout the world now is all produced with petroleum.
+
+[01:25:13] Art Bell:  
+That's right.
+
+[01:25:14] Caller 16 (Stephanie):  
+And as that petroleum goes up in price, so will the average cost of every single item in the department store. Everything. The cotton that people wear on their backs-it takes almost a third of a pound of chemically produced products to produce a pound of cotton. Our whole world is based on petroleum, and unless people can take back more control of their lives, do without a little less, cooperate with their neighbors more, create community gardens. I mean, even if you take two people that have completely different points of view on ideology or religion or whatever it is, if you have one neighbor that's responsible for growing tomatoes and he may hate the guts of his other neighbor, but that neighbor is the one that's producing lettuce. Don't you think those two people are going to get along a lot better? It has a lot of social implications to it in terms of local production of food and cooperative production of food.
 
 [01:26:13] Art Bell:  
 In the same sense that firearms make for a more polite society. Hey, listen, you want to hold on through the break here?
@@ -2606,7 +2624,13 @@ Absolutely.
 So it's going to get real expensive, and this is going to bring on certain changes.
 
 [02:37:08] Caller 30:  
-You have some very you have some logistical problems in America. Yes. And the logistical problems I'd like to refer to are the whole infrastructure that was set up around the car and the automobile, as you know, starting in the '50s and the '60s. You have freeways. You have an infrastructure that is basically designed around the automobile.
+You have some very you have some logistical problems in America.
+
+[02:37:11] Art Bell:  
+Yes.
+
+[02:37:12] Caller 30:  
+And the logistical problems I'd like to refer to are the whole infrastructure that was set up around the car and the automobile, as you know, starting in the '50s and the '60s. You have freeways. You have an infrastructure that is basically designed around the automobile.
 
 [02:37:29] Art Bell:  
 It's fact.
@@ -2729,7 +2753,19 @@ I wish you hadn't asked me that. Probably.
 Yeah, I.
 
 [02:43:38] Art Bell:  
-You know, unless, as you say, there is a complete attitude change, and frankly, I don't see that happening. Right. Mhm. So, thank you very, very much for the call. It is indeed a very, very, very important show. If you absorb it, if you understand it, then you understand the dire situation that is presented. Wildcard line, you're on the air. Hello.
+You know, unless, as you say, there is a complete attitude change,
+
+[02:43:42] Caller 31:  
+Right.
+
+[02:43:42] Art Bell:  
+And frankly, I don't see that happening.
+
+[02:43:45] Caller 31:  
+Right.
+
+[02:43:45] Art Bell:  
+Mhm. So, thank you very, very much for the call. It is indeed a very, very, very important show. If you absorb it, if you understand it, then you understand the dire situation that is presented. Wildcard line, you're on the air. Hello.
 
 [02:44:00] Caller 32 (Jim):  
 Good evening, Art.

@@ -1910,10 +1910,10 @@ Yeah. And, Art, I've got my first newsletter and it's fantastic.
 I'm glad you're enjoying it.
 
 [03:46:41] Caller 5 (Frankie):  
-I bought your book and
+I bought your book and I enjoyed that.
 
 [03:46:44] Art Bell:  
-I enjoyed that. Thank you. Ah, thank you for calling.
+Thank you. Ah, thank you for calling.
 
 [03:46:47] Caller 5 (Frankie):  
 Dannion.

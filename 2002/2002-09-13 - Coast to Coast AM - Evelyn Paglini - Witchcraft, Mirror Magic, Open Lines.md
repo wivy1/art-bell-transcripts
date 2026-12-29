@@ -2186,10 +2186,10 @@ But yeah, I want to talk to you. I want to know how long it's been going on. Whe
 All right. Did you get Evelyn's phone number?
 
 [02:34:27] Caller 12 (Tuesday):  
-I have Evelyn's phone number on it, and I've left a message with Missy, and they told me that you were going to be on. I've set our emails on it. It's just that I'm at- I'm-
+I have Evelyn's phone number on it, and I've left a message with Missy, and they told me that you were going to be on. I've sent Art emails on it. It's just that I'm at- I'm-
 
 [02:34:39] Evelyn Paglini:  
-You're at your end.
+You're at your wit's end. I understand you need some help.
 
 [02:34:39] Caller 12 (Tuesday):  
 I am. I feel like I'm getting all this advice, and you know, and I do all these things, and nothing's helping. And I'm getting help from big people, and nothing's helping. So.
@@ -2318,10 +2318,10 @@ Yes, you could find a weakness within the body and cause a disease to erupt. Yes
 Okay. Well, what I also like to know, what I can do to keep him away, because I know you said that through the mirrors they can get to you, even, you know, through the mirrors.
 
 [02:40:04] Art Bell:  
-All right.
+All right. In other words-
 
 [02:40:04] Evelyn Paglini:  
-First of all, you can put, depending on your religious persuasion, you should cleanse your mirror, as I had mentioned, with a glass cleaner. Either put the sign of the crucifix, the Star of David, a pentacle. Use some protection oil or some rosemary oil, and that will stop them, anything evil coming through any mirror.
+Well, first of all, you can put, depending on your religious persuasion, you should cleanse your mirror, as I had mentioned, with a glass cleaner. Either put the sign of the crucifix, the Star of David, a pentacle. Use some protection oil or some rosemary oil, and that will stop them, anything evil coming through any mirror.
 
 [02:40:30] Art Bell:  
 But somebody like that ex-husband of hers, her ex-boyfriend, whatever.

@@ -177,7 +177,7 @@ Yeah, Art. You know what? I understand you're at the level of, I should say, cal
 Many things, sir. Many things, but not bored. I can assure you, not bored.
 
 [00:31:35] Caller 4 (Mike):  
-I know everybody.
+Bored. I know. Everybody's-
 
 [00:31:36] Art Bell:  
 This is the most interesting subject material on the face of the globe. You know, while every other radio program in the world is doing the same old stuff, I'll call it stuff.

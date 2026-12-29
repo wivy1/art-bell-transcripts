@@ -551,10 +551,10 @@ Well, that's right. So you're out of the vehicle. Now what?
 Oh, I cross what's called no man's land, which is a terrible mix of barbed wire and fences and and in broken buildings and and armed guards roaming around. And that's about 200 yards long. And there's a van that has been described to me that blinks its lights three times. I see it. We have a series of passwords that we will exchange. I get in this van. We exchange the passwords, and the driver says nothing more. And from that point on, we go through streets that are lined with men and boys carrying automatic weapons.
 
 [01:01:00] Art Bell:  
-And
+Mm-hmm.
 
 [01:01:01] Craig Winn:  
-They're
+And they're-
 
 [01:01:02] Art Bell:  
 That's almost all of Israel.
@@ -1292,10 +1292,10 @@ That's it.
 That's it. Karl Rove, who I know, recognized that if he had a wartime president going into the congressional elections, he could take back the Senate. He did. I'm sorry, but that that is the reason. That is the only other reason that any country sends in its troops. There's only four reasons, and the fourth is always bad. It's always political.
 
 [01:53:48] Art Bell:  
-Yeah, of course you can
+Yeah. Well, of course you can- you can never cite that.
 
-[01:53:50] Craig Winn:  
-Never cite that. That man had a very low rating as a president. It shot up to 90% when I wrote *Tea with Terrorists*. His political rating was 90%, and I predicted because I wrote *Tea with Terrorists* three years in advance. Now it's only a year and a half in advance, where I predicted everything that was going to happen, including that this war was going to go terribly wrong because it was being waged for the wrong reasons, without any ideas to why we were being killed, and that as a result, this man would lose his midterm election.
+[01:53:49] Craig Winn:  
+This war served- That man had a very low rating as a president. It shot up to 90% when I wrote *Tea with Terrorists*. His political rating was 90%, and I predicted because I wrote *Tea with Terrorists* three years in advance. Now it's only a year and a half in advance, where I predicted everything that was going to happen, including that this war was going to go terribly wrong because it was being waged for the wrong reasons, without any ideas to why we were being killed, and that as a result, this man would lose his midterm election.
 
 [01:54:21] Art Bell:  
 Well,
@@ -1661,10 +1661,10 @@ More or less.
 “We’re going to get those guys”?
 
 [02:15:03] Art Bell:  
-More or less, he said that. What would you have recommended as a remedy? Is what I'm trying to get to here. Versus to
+More or less, he said that. What would you have recommended as a remedy? Is what I'm trying to get to here. Versus-
 
 [02:15:09] Caller 8:  
-Admit the reason for the reason it happened. Now to get back to what your guest was saying, Osama bin Laden was a member of the CIA. He's also very close to the Bush family. Salam.
+To- to admit the reason for the reason it happened. Now to get back to what your guest was saying, Osama bin Laden was a member of the CIA. He's also very close to the Bush family. Salam.
 
 [02:15:20] Art Bell:  
 All right, all right. I'm going to hold it right there. All right, let me instead of listening to her go down the path, I could hear her going down. There are a lot of people who think that our government, in some conspiratorial manner, is tied up with actual with these actual operations, and somehow, in some way, secretly ordering these things to happen rather than trying to prevent them, they're actually behind them. I guess

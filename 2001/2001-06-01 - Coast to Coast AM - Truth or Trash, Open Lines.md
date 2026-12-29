@@ -3883,10 +3883,10 @@ Hi. I have a cat that went would hang out at the San Jose Law Library for years 
 I listen here. I'm sorry. We're right in the middle of a jury here. Did you hear the Victoria's Secret story?
 
 [02:23:28] Caller 78:  
-I buy that. You know why? I had a friend whose dog swallowed a razor blade, and
+I buy that. You know why? I have a friend whose dog swallowed a razor blade.
 
 [02:23:32] Art Bell:  
-lived.
+And- and- and lived?
 
 [02:23:33] Caller 78:  
 Yeah, they sewed the stomach back up, and I had a cat that had a like a kebab got kebab through the stomach, and the vet sewed her back up too, and she lived another 17 years.

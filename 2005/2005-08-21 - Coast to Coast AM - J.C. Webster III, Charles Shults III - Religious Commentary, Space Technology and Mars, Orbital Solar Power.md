@@ -2624,7 +2624,7 @@ Right?
 That sack of BBs could spread out and destroy many of the satellites in that orbit and make it uninhabitable for satellites for thousands of years.
 
 [01:51:31] Art Bell:  
-My,
+My God.
 
 [01:51:32] Charles Shults III:  
 That was a serious concern.

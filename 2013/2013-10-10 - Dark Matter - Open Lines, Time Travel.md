@@ -535,10 +535,16 @@ I believe the provenance of that is still in question, right? They're not sure,
 And seems to indicate that it might not be at all. So,
 
 [00:40:43] Art Bell:  
-See, there it
+See, there you-
 
-[00:40:43] Caller 10:  
-Just be kind of, yeah, just kind of interesting. And I'd also like to hear some stuff about what the Catholics have been saying about the aliens and all their work that they've done with astronomy.
+[00:40:44] Caller 10:  
+It'd just be kind of-
+
+[00:40:44] Art Bell:  
+Yeah, that's what I mean.
+
+[00:40:45] Caller 10:  
+Yeah, just kind of interesting. And I'd also like to hear some stuff about what the Catholics have been saying about the aliens and all their work that they've done with astronomy.
 
 [00:41:00] Art Bell:  
 The Catholics have been very open. Actually, a lot of cardinals have had things to say, bishops about the possibility of aliens. I must say, if I could time travel, I would surely. My visit would be, I guess to the birth of Christ. I would. I'm not a particularly, as you all know, religious guy. I'm just not. But given a choice of places to go, that's where I'd go. I would want to see it with my own eyes, wouldn't you? The whole thing, follow it for as long as I could. Right on through the early years, and as he became a carpenter, and see it for myself, witness some of the miracles. Wouldn't that be something? Dark Matter, you're on the air. Hello.
@@ -655,7 +661,13 @@ Okay. Thank you, my friend, and take care. You know, I guess that said it the wa
 Just turned it off. Sorry, Art.
 
 [00:47:20] Art Bell:  
-Oh, that's quite all right. Everybody's going to have their radio on. I know. That's okay.
+All right.
+
+[00:47:21] Caller 13:  
+Good evening.
+
+[00:47:21] Art Bell:  
+No, that's quite all right. Everybody's going to have their radio on. I know. That's okay.
 
 [00:47:24] Caller 13:  
 I'm just calling about there was caves in the Midwest that you reported on years ago that they found like Egyptian artifacts. Whatever. Whatever become of that?
@@ -1698,7 +1710,13 @@ Well, I grew up in kind of a haunted house, you could say. It all started with t
 Why? I mean, whatever's in your closet, if there's something in there, keeping the closet door open is just an invitation for it to come and get you.
 
 [01:58:45] Caller 35 (Ben):  
-Well, it never would do. I never would hear anything in the closet if I had the closet door open. But every time I closed that closet door, I would hear something in there. Oh. And I could hear footsteps walking down the hall, and you could. I'd open up the door, and there wouldn't be anybody there. And I would. My little sister said people were talking to her, like in her room, when nobody was there, just saying her name.
+Well, it never would do. I never would hear anything in the closet if I had the closet door open. But every time I closed that closet door, I would hear something in there.
+
+[01:58:53] Art Bell:  
+Oh.
+
+[01:58:53] Caller 35 (Ben):  
+And I could hear footsteps walking down the hall, and you could. I'd open up the door, and there wouldn't be anybody there. And I would. My little sister said people were talking to her, like in her room, when nobody was there, just saying her name.
 
 [01:59:10] Art Bell:  
 Right.
@@ -2215,7 +2233,13 @@ Now I got a Cat C15 in this truck, but there ain't no way this thing is going to
 Yes, sir.
 
 [02:31:35] Caller 44:  
-And I really believe that when I hit that tunnel vision. It threw me forward damn near an hour. Wow. And I mean, I will never erase that. I have on my GPS forever. I got three different fields for route information. I look at that every night because I make the same run every night. And every time I get to the point where I had that tunnel vision, I get freaked out.
+And I really believe that when I hit that tunnel vision. It threw me forward damn near an hour.
+
+[02:31:42] Art Bell:  
+Wow.
+
+[02:31:44] Caller 44:  
+And I mean, I will never erase that. I have on my GPS forever. I got three different fields for route information. I look at that every night because I make the same run every night. And every time I get to the point where I had that tunnel vision, I get freaked out.
 
 [02:31:59] Art Bell:  
 That's pretty pretty convincing, actually. I really appreciate the story. And if I do the same thing, I keep it forever. Yep, all right, sir.
@@ -2377,7 +2401,13 @@ And the other thing was, my truck's governed at 61 and a half miles an hour, and
 Right.
 
 [02:41:47] Caller 47:  
-It would not do that to save my life. I mean, I'm calling this truck everything but the color it is, you know, and cursing it out. Anyways, I get to the stop in Camden that I've got to be there by five. Hit the dock, pull the brakes, send my arrived call into my dispatcher. Not even 30 seconds later, my cell phone's going off, and he's cursing me out. Would you quit screwing around? And he stopped himself in mid sentence. He was about to tell me get going and get there. He goes, "How the hell did you get there on time?" I go, I told him I said, "dude, I don't know what's going on. It's my GPS has got to be screwed up because it's saying it's only 4:30. There's no possible way it's 4:30." He goes, "Dude, it's 4:30." I mean I was completely shocked. I don't know how I made it from Hazleton, Pennsylvania to Camden, Delaware in you know less than an hour and a half. I don't know how it happened, and then I've never I haven't had it happen since. But the other bizarre part was I parked at my Dover stop, which was right up the road, and later that day, actually just as soon as my head hit the pillow, my cell phone went off again, and it was my aunt telling me that my father had passed. Wow. So I don't know if it was dad helping me out or what, but I mean it was the most bizarre feeling I've ever had, and it's kind of an eerie feeling every time I have to make the Camden run now. You know,
+It would not do that to save my life. I mean, I'm calling this truck everything but the color it is, you know, and cursing it out. Anyways, I get to the stop in Camden that I've got to be there by five. Hit the dock, pull the brakes, send my arrived call into my dispatcher. Not even 30 seconds later, my cell phone's going off, and he's cursing me out. Would you quit screwing around? And he stopped himself in mid sentence. He was about to tell me get going and get there. He goes, "How the hell did you get there on time?" I go, I told him I said, "dude, I don't know what's going on. It's my GPS has got to be screwed up because it's saying it's only 4:30. There's no possible way it's 4:30." He goes, "Dude, it's 4:30." I mean I was completely shocked. I don't know how I made it from Hazleton, Pennsylvania to Camden, Delaware in you know less than an hour and a half. I don't know how it happened, and then I've never I haven't had it happen since. But the other bizarre part was I parked at my Dover stop, which was right up the road, and later that day, actually just as soon as my head hit the pillow, my cell phone went off again, and it was my aunt telling me that my father had passed.
+
+[02:43:13] Art Bell:  
+Wow.
+
+[02:43:13] Caller 47:  
+So I don't know if it was dad helping me out or what, but I mean it was the most bizarre feeling I've ever had, and it's kind of an eerie feeling every time I have to make the Camden run now. You know,
 
 [02:43:30] Art Bell:  
 I so totally hear you, buddy. Thank you for the story. The impossible, right? The impossible, and yet it happened. People have these things in their life, and they do-they do happen. I know, I had one. So did he. Hello, you're on Dark Matter. Good evening.
@@ -2584,7 +2614,13 @@ Oh, sure. That was a fascinating topic.
 Oh, I've never heard another show on it. That had to be back in what the late '90s, maybe something like that.
 
 [02:55:06] Art Bell:  
-That's right. And you know the reason I did it, I found somebody because there was a movie about feral humans, and I found it really fascinating that in this even this modern day and age, actually, America is a lot bigger than you think it is. There's a lot of wild areas. Could a feral human exist? Yes, they could, and they have.
+That's right. And you know the reason I did it, I found somebody because there was a movie about feral humans, and I found it really fascinating that in this even this modern day and age, actually, America is a lot bigger than you think it is. There's a lot of wild areas. Could a feral human exist?
+
+[02:55:23] Caller 52 (Ron):  
+Exactly.
+
+[02:55:24] Art Bell:  
+Yes, they could, and they have.
 
 [02:55:28] Caller 52 (Ron):  
 Yes, I was talking to someone today about that very thing, about how much wide open space, even here in Tennessee, people think it's all populated. But that's I remember wasn't that up around the Red River Gorge area of Kentucky? So it's not far from here anyway.

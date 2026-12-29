@@ -173,10 +173,10 @@ Well, we don't know what it was that came from it. We know what it looked like.
 Okay.
 
 [00:08:18] Mike Rogers:  
-For myself personally, all I saw was a blinding light because I turned away just at that moment, just the second before that, I turned away to start the truck back up because I was feeling great apprehension. This thing was moving. It was, it was, it was. Its momentum was gaining speed, so to speak. Even though it didn't leave the spot it was in, it kind of it made slight motions within the same space it was in, and the sound that it made got more powerful to the extent that it was shaking the truck and and you know you just created a building of apprehension to that. Yes, and I turned the truck back on, and just as I turned the key on, I see this blinding flash of light in front of the truck, and I turned my head back around, and Travis was flying through the air. The other guys that were there have all described. Everybody saw it except for me. The thing that hit him, actually, and they've described it in various ways. For lack of better words, it's been called like a long blue flame, or a bolt of lightning, or yeah, Dwayne Smith described it
+For myself personally, all I saw was a blinding light because I turned away just at that moment, just the second before that, I turned away to start the truck back up because I was feeling great apprehension. This thing was moving. It was, it was, it was. Its momentum was gaining speed, so to speak. Even though it didn't leave the spot it was in, it kind of it made slight motions within the same space it was in, and the sound that it made got more powerful to the extent that it was shaking the truck and and you know you just created a building of apprehension to that. Yes, and I turned the truck back on, and just as I turned the key on, I see this blinding flash of light in front of the truck, and I turned my head back around, and Travis was flying through the air. The other guys that were there have all described. Everybody saw it except for me. The thing that hit him, actually, and they've described it in various ways. For lack of better words, it's been called like a long blue flame, or a bolt of lightning, or-
 
-[00:09:19] Travis Walton:  
-As a bolt of lightning.
+[00:09:17] Travis Walton:  
+Yeah, Dwayne Smith described it as a bolt of lightning.
 
 [00:09:21] Mike Rogers:  
 Yeah, and but you know, the picture that I painted for the cover of this book is more exactly the picture that everybody describes.

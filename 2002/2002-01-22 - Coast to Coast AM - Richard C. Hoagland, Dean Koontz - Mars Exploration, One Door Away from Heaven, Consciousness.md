@@ -1403,7 +1403,19 @@ Yeah.
 And the TV I've done was basically I went on Tom Snyder a number of times when he was on the air, and that was because you could sit and talk for 20 or 30 minute segment, and it was like real people talking to each other.
 
 [03:10:49] Art Bell:  
-Kind of like this, same format. Yes, yeah, yeah. Tom Snyder was I've enjoyed him a lot. West of the Rockies, you're on the air with Dean Koontz. Not a lot of time. Hello.
+Kind of like this.
+
+[03:10:50] Dean Koontz:  
+Yeah.
+
+[03:10:51] Art Bell:  
+Same format. Yes.
+
+[03:10:52] Dean Koontz:  
+Yeah.
+
+[03:10:53] Art Bell:  
+Yeah. Tom Snyder was- I've enjoyed him a lot. West of the Rockies, you're on the air with Dean Koontz. Not a lot of time. Hello.
 
 [03:10:59] Caller 11 (Valerie):  
 Hi, my name is Valerie, and I'm from Oregon.

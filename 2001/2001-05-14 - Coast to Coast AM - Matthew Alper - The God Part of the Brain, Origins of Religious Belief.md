@@ -798,10 +798,10 @@ No, that was very good, and I almost hate to even see that concept out there. Sh
 Hello, my name is Matthew.
 
 [01:24:48] Art Bell:  
-Matthew, also Matthew and Matthew.
+Matthew also. Matthew and Matthew. All right.
 
-[01:24:52] Caller 2 (Matthew):  
-All right. Hi. Oh, I agree with Matthew because almost every civilization believes in some sort of God and afterlife, and it is likely that humans created religion for an explanation of things. And-
+[01:24:51] Caller 2 (Matthew):  
+Yeah. Hi. Oh, I agree with Matthew because almost every civilization believes in some sort of God and afterlife, and it is likely that humans created religion for an explanation of things. And-
 
 [01:25:06] Art Bell:  
 Yes, that's his contention.

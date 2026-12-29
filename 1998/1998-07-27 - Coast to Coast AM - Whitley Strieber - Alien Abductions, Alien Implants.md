@@ -2687,10 +2687,16 @@ How do you edit something that you can't understand?
 Yeah, that sounds like
 
 [02:57:11] Caller 18 (Kim):  
-I didn't edit the content.
+I didn't edit for content.
 
 [02:57:13] Art Bell:  
-Oh, I see. You just edited for grammar, punctuation. Oh, I've got you. Okay.
+Oh, I see. You just edited for-
+
+[02:57:18] Caller 18 (Kim):  
+Grammar, punctuation.
+
+[02:57:19] Art Bell:  
+Grammar. Oh, I've got you. Okay.
 
 [02:57:20] Caller 18 (Kim):  
 Right. I was interested in finding out what kind of significance you thought the Harmonic Convergence some years ago has on the new era.

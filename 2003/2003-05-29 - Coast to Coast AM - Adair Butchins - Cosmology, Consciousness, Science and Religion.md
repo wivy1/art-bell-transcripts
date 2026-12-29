@@ -742,10 +742,22 @@ Because the arbitrary changes in the laws of physics and biology for the bodily 
 It certainly does.
 
 [01:17:13] Adair Butchins:  
-In
+Um.
 
 [01:17:14] Art Bell:  
-In fact, actually, in the Bible, there would be nothing but one contradiction following another. I'm sure, as you sit down and read it and consider all you have just said, you just run into one contradiction after another, don't you? That's right. In other words, we have God who created us and didn't care and doesn't care now. But gee whiz, look at all these specific things that were said indicating He is a loving, caring, at times intervening God who will bring us all from the grave one day and so forth and so on, right?
+In, in fact, actually, in the Bible,
+
+[01:17:16] Adair Butchins:  
+Yeah.
+
+[01:17:17] Art Bell:  
+there would be nothing but one contradiction following another. I'm sure, as you sit down and read it and consider all you have just said, you just run into one contradiction after another, don't you?
+
+[01:17:28] Adair Butchins:  
+That's right.
+
+[01:17:29] Art Bell:  
+In other words, we have God who created us and didn't care and doesn't care now. But gee whiz, look at all these specific things that were said indicating He is a loving, caring, at times intervening God who will bring us all from the grave one day and so forth and so on, right?
 
 [01:17:48] Adair Butchins:  
 Yes, I personally don't believe that. I would concede the scientific basis of morality. I think it's possible to extend the principle to all values postulated in the Platonic intersecting non-physical universe. In other words, the same ethical and aesthetic values, in their broadest sense, will prevail throughout the physical universe wherever free-willed intelligent beings exist. I find the final step towards the divine presence possible but difficult. It is much easier to consider it in pantheistic terms. In other words, that the universe, in some way, is God, than in the interventionist concept of the main religions.
@@ -1318,7 +1330,13 @@ Not my fault.
 Well, no, I'm not blaming this one on you. Don't worry about it. But it is an amazing thing actually to observe, Adair. Just a couple of things that I want to cover in our interview before we continue, and one of them is time. I wanted to ask you, since we're talking about such large issues as the Big Bang, the nature of the universe, the nature of whether we, of a creator, if there is one, and all the rest of it, then a very good question with regard to parallel universes and physics and what we believe right now is time. I wonder if you have any comments on the nature of time. Do you think time is merely a man-manufactured thing that we watch, or do you think that there's more to the nature of time that we understand? That someday man will be able to perhaps move within the time stream, either forward or in reverse, or is this just something that we made up and we watch clocks tick, and so it's really time is just our invention.
 
 [02:12:03] Adair Butchins:  
-Well, it's an interesting question because time is part of the whole construct of space-time. Yes. Space has three dimensions, and time is another dimension. By the way, before I carry on, you have my book there, do you?
+Well, it's an interesting question because time is part of the whole construct of space-time.
+
+[02:12:11] Art Bell:  
+Yes.
+
+[02:12:12] Adair Butchins:  
+Space has three dimensions, and time is another dimension. By the way, before I carry on, you have my book there, do you?
 
 [02:12:19] Art Bell:  
 I do, in front of me.

@@ -591,7 +591,13 @@ Fine. Where- where are you?
 Calling from Provo.
 
 [00:56:56] Art Bell:  
-Provo, Utah. Yes, sir.
+Provo, Utah.
+
+[00:56:57] Caller 1:  
+Yeah.
+
+[00:56:57] Art Bell:  
+Yes, sir.
 
 [00:56:58] Caller 1:  
 I was interested when your guest mentioned that there were some things going on down in St. George. I have family down there, and I hadn't heard of anything. Is there- is this the first time anything has been going on down there in St. George?

@@ -1783,7 +1783,7 @@ Hello.
 Hello.
 
 [01:15:28] Caller 27 (Kristen):  
-Hello. Hello. This is Kristen in Scranton, PA.
+Hello. This is Kristen in Scranton, PA.
 
 [01:15:31] Art Bell:  
 Hello, Kristen.

@@ -162,8 +162,14 @@ Mm-hmm. Oops. Oh, okay, sorry. Okay. Oh, hey. Sorry about that.
 [00:30:58] Unknown Speaker 1 (recording):  
 Right. And I listened to what we heard in the middle of our interview. Exact same sound. It was like.
 
-[00:31:11] Art Bell:  
-Yeah. Yeah, I heard that. Yeah. Yeah, I wonder what you got there.
+[00:31:15] Art Bell:  
+Yeah, I heard that.
+
+[00:31:16] Caller 3 (Maurice):  
+Yeah.
+
+[00:31:17] Art Bell:  
+Yeah, I wonder what you got there.
 
 [00:31:19] Caller 3 (Maurice):  
 Yeah, I was listening to it, and I was I.

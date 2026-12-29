@@ -843,10 +843,10 @@ It would have, but it would only resemble gold. It would not have the molecular 
 It would not have the molecular weight of gold. It would have. If you started with a block of silicon, it would have the molecular weight of silicon, no matter what you did to the electrons inside of it. Its weight would not change.
 
 [01:30:25] Art Bell:  
-So it would always be
+So it would always be kind of a
 
 [01:30:26] Wil McCarthy:  
-Kind of you could, for example, change its color.
+But you could, for example, change its color.
 
 [01:30:28] Art Bell:  
 It'd be kind of a cheap copy, though. Well, of anything, wouldn't it? But not quite exactly that thing.

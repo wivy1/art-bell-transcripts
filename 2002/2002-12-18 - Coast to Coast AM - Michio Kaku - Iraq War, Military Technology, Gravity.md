@@ -343,10 +343,10 @@ Well, that's a possibility.
 There is that
 
 [00:38:51] Caller 4 (Anita):  
-Kind of anxious about the war and kind of suspicious about what's going on.
+Kind of anxious about the war and kind of suspicious about what's going on, but, uh-
 
 [00:38:56] Art Bell:  
-But do you feel like? And I think it's a pretty important question. It's one the government damn well ought to be asking, in my opinion.
+Do you feel like? And I think it's a pretty important question. It's one the government damn well ought to be asking, in my opinion.
 
 [00:39:04] Caller 4 (Anita):  
 Uh-huh.

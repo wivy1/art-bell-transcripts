@@ -2148,10 +2148,16 @@ Well, did you catch this syndicated show? It's a game show, To Tell the Truth. A
 That I didn't.
 
 [01:49:12] Caller 36 (George):  
-Well, believe it or not, Seth was on Seth Shostak.
+Well, believe it or not, Seth was on-
 
-[01:49:17] Art Bell:  
-Yes. You're kidding.
+[01:49:16] Art Bell:  
+Seth Shostak?
+
+[01:49:17] Caller 36 (George):  
+Yes.
+
+[01:49:18] Art Bell:  
+You're kidding.
 
 [01:49:18] Caller 36 (George):  
 No, I'm not. And he was the person. He was the guest whose occupation you were to identify.
@@ -2337,13 +2343,19 @@ The Ten Guidelines.
 They'll take care of that.
 
 [01:55:26] Art Bell:  
-Thank you. The Ten Guidelines. Well, that's PC and really good stuff for 2002, right? The Ten Guidelines. The spirit of the Guidelines could then be talked about. First-time caller line. You're on the air.
+Thank you. The Ten Guidelines. Well, that's PC and really good stuff for 2002, right? The Ten Guidelines. The spirit of the Guidelines could then be talked about. First-time caller line. You're on the air. Hello.
 
 [01:55:45] Caller 39 (Greg):  
 Hello.
 
 [01:55:46] Art Bell:  
-Hello. Hello. Yes.
+Hello.
+
+[01:55:46] Caller 39 (Greg):  
+Art?
+
+[01:55:47] Art Bell:  
+Yes.
 
 [01:55:47] Caller 39 (Greg):  
 Yeah. This is Greg. I'm on my way to Red Bluff. North Sacramento.

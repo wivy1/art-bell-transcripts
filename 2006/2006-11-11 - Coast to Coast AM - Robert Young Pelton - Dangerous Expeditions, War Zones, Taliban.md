@@ -1158,7 +1158,7 @@ Yeah, that's for sure. Did you mention earlier that you were embedded with the C
 I've never been embedded. I don't think anybody would want to be embedded. But yeah,
 
 [02:08:08] Caller 9:  
-I thought you know, as a reporter or whatever in the
+I thought you know, as a reporter or whatever in the, um, in the city?
 
 [02:08:12] Robert Young Pelton:  
 I was a traveler. I was there. I went with two Americans who went to fight, and I was there ostensibly to take somebody's wife out of the country, but she had already left, so I stayed with the rebels in Grozny.

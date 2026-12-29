@@ -2124,10 +2124,10 @@ So you don't.
 Yeah, I think that yes, it's like if you're playing a game of solitaire, it's not fun to cheat.
 
 [02:31:26] Art Bell:  
-Well, thanks for taking the hard ones.
+All right. Well, thanks for taking the hard ones anyway.
 
 [02:31:31] J. Richard Gott III:  
-Anyway, but here I'm sort of taking off my, you know, sort of scientist hat and just talking like a regular person has to confront these issues like any anyone does.
+But here I'm sort of taking off my, you know, sort of scientist hat and just talking like a regular person has to confront these issues like any anyone does.
 
 [02:31:43] Art Bell:  
 No problem. East of the Rockies, you're on the air with Professor Gott. Good morning. Hello.

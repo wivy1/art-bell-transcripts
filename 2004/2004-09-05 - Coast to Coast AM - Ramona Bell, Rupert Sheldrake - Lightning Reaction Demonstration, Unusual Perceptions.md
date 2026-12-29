@@ -274,10 +274,10 @@ I wanted to tell you about a dream I had two nights ago.
 Why? Do you think it's prophetic or something?
 
 [00:37:07] Caller 6 (Kurt):  
-I don't know. I just know that it was vivid. It was. I rarely have vivid dreams, and this one was really, really vivid. And I had to even wake myself up because it was so bad.
+I don't know. I just know that it was vivid. It was. I rarely have vivid dreams, and this one was really, really vivid. And I had to even wake myself up because it was so bad. But-
 
 [00:37:18] Art Bell:  
-But and what do you think? Well, okay. What was it about?
+And what do you think? Well, okay. What was it about?
 
 [00:37:21] Caller 6 (Kurt):  
 It was earthquake. It was an earthquake in, of all places, Phoenix, and as well San Diego. I was in the middle of I don't know how, but dreams do that. But I was in the middle of Phoenix, and it was the worst earthquake that I've ever seen in my life. And I was right in the middle of it. And as well, San Diego flashed. I flashed into San Diego somehow, and it was just as bad, if not worse. And I jumped out of my dream because it was so bad. I was like I yelled and woke up, and then I called my dad and told him about it because he said, "Oh, don't worry about nothing. It's probably just whatever." But it wasn't anything to worry about. But I'm telling you that I never seen nothing so bad. I pray nothing happens like that because
@@ -298,7 +298,7 @@ Well, hey, how are you doing?
 Quite well.
 
 [00:38:54] Caller 7 (Paul):  
-Wouldn't it be? I'm sorry. This is Paul from Bakersfield, California.
+Hey, wouldn't it be g- I'm sorry. This is Paul from Bakersfield, California.
 
 [00:38:58] Art Bell:  
 Yes, Paul.
@@ -895,7 +895,13 @@ I agree. It's really hard to conceive of how this can happen. But I think that t
 Now, how much difference do you notice in the testing you do, Professor, between individuals? In other words, do you stumble into the occasional absolute psi genius? I mean, somebody who will score far, far beyond others in precognitive skills and so forth.
 
 [01:39:58] Rupert Sheldrake:  
-Yes, yes, there's certainly quite a big difference. I've been doing a lot of work recently on telephone telepathy and email telepathy. That's the phenomenon whereby somebody you think of someone and then they call. Yes, must know that phenomenon.
+Yes, yes, there's certainly quite a big difference. I've been doing a lot of work recently on telephone telepathy and email telepathy. That's the phenomenon whereby somebody, you think of someone and then they call.
+
+[01:40:13] Art Bell:  
+Yes.
+
+[01:40:13] Rupert Sheldrake:  
+You must know that phenomenon.
 
 [01:40:16] Art Bell:  
 I of course do. Yes.

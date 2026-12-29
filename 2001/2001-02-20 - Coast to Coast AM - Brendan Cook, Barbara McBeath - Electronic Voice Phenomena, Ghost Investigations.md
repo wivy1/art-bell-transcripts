@@ -866,10 +866,22 @@ Okay, and you know it may just be from the tape too. I don't know. I mean, we no
 It's kind of like a Doppler effect.
 
 [00:53:56] Barbara McBeath:  
-Yes, it is. It's like it's having a hard time coming through our atmosphere, or like how you yell underwater.
+Yes, it is. It's like it's having a hard time coming through our atmosphere, or like how you
+
+[00:54:01] Art Bell:  
+That's right.
+
+[00:54:02] Barbara McBeath:  
+yell underwater.
 
 [00:54:03] Art Bell:  
-That's right. Sort of. There you go. Just kind of like underwater. Yeah, kind of like underwater. That's pretty close. All right, number 10.
+That's right.
+
+[00:54:04] Barbara McBeath:  
+Distorted.
+
+[00:54:04] Art Bell:  
+There you go. Just kind of like underwater. Yeah, kind of like underwater. That's pretty close. All right, number 10.
 
 [00:54:12] Barbara McBeath:  
 Number 10, we were in that same cemetery. We had witnessed a ghost light visually. We had seen a ghost light in the cemetery on three different occasions, and we were talking about it on this particular night.
@@ -1082,7 +1094,13 @@ Hey.
 And me and him were walking down this road, and in this clip, you're going to hear Roger say he's just walking around, and then right after that, you hear a voice say, "Take care of Brendan."
 
 [01:05:59] Art Bell:  
-Take care of Brendan. Really? All right. Here it comes. Absolutely, clearly says take care of Brendan. What did you think that meant, Brendan?
+Take care of Brendan? Really?
+
+[01:06:02] Brendan Cook:  
+Yeah.
+
+[01:06:02] Art Bell:  
+All right. Here it comes. Absolutely, clearly says take care of Brendan. What did you think that meant, Brendan?
 
 [01:06:23] Brendan Cook:  
 You know, the only thing I could think of is maybe I smoked too much. That's about it.
@@ -1118,7 +1136,13 @@ You really are making a very good point. The strength of the personalities comin
 This one is really interesting because it's one that's directed right towards what we're talking about. Barbara had recorded a voice, and we were all sitting around her. She was playing this voice for us, and we were trying to figure out what this voice said. And this man's voice comes in, and he says, "It says Arthur."
 
 [01:08:40] Art Bell:  
-Oh, it says Arthur? Uh-huh. Oh, you threw this one in for me, didn't you?
+Oh, it says Arthur?
+
+[01:08:43] Brendan Cook:  
+Uh-huh.
+
+[01:08:45] Art Bell:  
+Oh, you threw this one in for me, didn't you? All right.
 
 [01:08:48] Barbara McBeath:  
 We thought you'd appreciate this.

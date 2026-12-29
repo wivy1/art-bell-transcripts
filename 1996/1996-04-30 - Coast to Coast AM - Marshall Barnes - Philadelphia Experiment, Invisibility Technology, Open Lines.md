@@ -4057,13 +4057,25 @@ Okay. Now we should not get off that. We should not let anyone bring us to doubt
 No.
 
 [03:16:35] Caller 54 (Bob):  
-Okay. Now let's take. There are other things that we can know, and we need to get our little bag of knowledge and continue to add to that, and get those wild, hairy ideas, and leave those things in the realm of belief or maybes or they say or something like that. Nice talking to you, Art. Take care, sir. You're holding the road there, man. Well, see
+Okay. Now let's take. There are other things that we can know, and we need to get our little bag of knowledge and continue to add to that, and get those wild, hairy ideas, and leave those things in the realm of belief or maybes or they say or something like that. Nice talking to you, Art.
+
+[03:16:57] Art Bell:  
+Take care, sir.
+
+[03:16:58] Caller 54 (Bob):  
+You hold her in the road there, man.
 
 [03:16:59] Art Bell:  
-You later. That's right. Don't turn into roadkill. West of the Rockies, you're on the air.
+We'll see you later. That's right. Don't turn into roadkill. West of the Rockies, you're on the air.
 
 [03:17:04] Caller 55 (Lou):  
-Good morning, Art. Hello. This is Lou from Las Cruces, New Mexico.
+Good morning, Art.
+
+[03:17:05] Art Bell:  
+Hello.
+
+[03:17:05] Caller 55 (Lou):  
+This is Lou from Las Cruces, New Mexico.
 
 [03:17:07] Art Bell:  
 Yes, sir.

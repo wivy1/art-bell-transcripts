@@ -1463,19 +1463,22 @@ I was kidnapped at a young age and kept in the closet, or in the closet until ou
 Wait, wait, wait. May I help you, already, Martha? Who kidnapped you?
 
 [01:34:39] Caller 12 (Martha):  
-They're dead now, and I'm working on a case about that. So I don't want to tell too much about
+They're dead now, and I'm working on a case about that. So I don't want to tell too much about everything.
 
-[01:34:46] Art Bell:  
-Human beings? Human beings.
+[01:34:46] Loren Coleman:  
+Human beings?
+
+[01:34:47] Art Bell:  
+Human beings.
 
 [01:34:48] Caller 12 (Martha):  
-Yes.
+Yes. Yes.
 
 [01:34:48] Art Bell:  
-All right.
+All right. Oh, I see. All right.
 
 [01:34:49] Caller 12 (Martha):  
-Oh, I see. All right.
+These are human beings, yes.
 
 [01:34:50] Art Bell:  
 I got you. All right.

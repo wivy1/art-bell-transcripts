@@ -4038,7 +4038,13 @@ I did. I turned smoking into an art form. I mean, I swear.
 Don't don't swear.
 
 [02:27:59] Danielle:  
-Okay. Well, speaking of which, use the word nefarious. I love that word. But you know, I love the word obfuscate because it sounds like you're swearing, but you're not.
+Okay.
+
+[02:27:59] Art Bell:  
+Even at this time of night.
+
+[02:28:00] Danielle:  
+Well, speaking of which, use the word nefarious. I love that word. But you know, I love the word obfuscate because it sounds like you're swearing, but you're not.
 
 [02:28:08] Art Bell:  
 Right.

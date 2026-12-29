@@ -651,7 +651,13 @@ Then, boy, are we on the wrong path.
 I had an interview with Novedades, which is a well-known newspaper in Mexico City, November 26, 1977, where I was interviewed, and I explained to the critical press that we would have contacts showing their the ability of ETs to reach out to us through a variety of ways, and during that time period, the BBC was intercepted. The radio network in London was turned off for five minutes for reasons that could not be explained. And the next day, November 27th, the Novedades newspaper carried the story that their radio system had been interrupted, and a voice had said, "Put away your weapons of destruction. The time to live together in peace is short." Essentially, he was repeating what I had told the journalist in Mexico City the day before, and that was happening at a time that the president of Israel was visiting the president of Mexico, and a spacecraft had actually come down. I am in the area of the pyramids of Mexico.
 
 [01:20:20] Art Bell:  
-Doctor, back up, back just one little bit. You're saying this message appeared on all of BBC. That's right. Well, you know what? I never heard about that.
+Doctor, back up, back just one little bit. You're saying this message appeared on all of BBC?
+
+[01:20:29] J. J. Hurtak:  
+That's right.
+
+[01:20:31] Art Bell:  
+Well, you know what? I never heard about that.
 
 [01:20:34] J. J. Hurtak:  
 I'm not saying globally. I'm speaking of Greater London.

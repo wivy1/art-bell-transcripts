@@ -1145,13 +1145,13 @@ This thing was trying to kill you.
 That's what I think. I felt like it was like partially into my body. It was pushing me down into the mattress. I mean, I was being pushed into the mattress, and like it was, it was trying to suffocate me or kill me right there. She would have woke up in the morning and thought I died in my sleep.
 
 [01:01:08] Art Bell:  
-So, in your opinion, the landlord isn't wouldn't have a thing to do with any sort of investigation of this kind. I
+So, in your opinion, the landlord isn't wouldn't have a thing to do with any sort of investigation of this kind.
 
 [01:01:15] Ken:  
-Really highly doubt
+I really highly doubt it.
 
 [01:01:16] Art Bell:  
-It. Do you think? Do you feel like you should be talking to the people who are going to next rent it and warning them?
+Do you think? Do you feel like you should be talking to the people who are going to next rent it and warning them?
 
 [01:01:22] Ken:  
 I very well probably will. You know, we've discussed this that that could end us in some type of lawsuit or something like that,
@@ -1478,10 +1478,10 @@ Yeah how do you feel about being part of this? I mean,
 Well, you know, I have real mixed feelings. I don't believe that humans should be cloned. I don't think it's something we need to do. And hopefully, maybe this research.
 
 [01:21:20] Art Bell:  
-Well, how about ancient animals, though? I mean, bringing back ancient animals is
+Well, how about ancient animals, though? I mean, bringing back ancient animals, is that such a good idea?
 
 [01:21:25] Caller 2 (Chuck):  
-That you know, I my life is tied up in carving and dealing in. I'll send you a picture of myself. I've sold probably more mammoth tusks and ivory than anybody in the country. I've sold tens of thousands of pounds of mammoth ivory, and these creatures fascinate me. We're in Fairbanks.
+You know, I my life is tied up in carving and dealing in. I'll send you a picture of myself. I've sold probably more mammoth tusks and ivory than anybody in the country. I've sold tens of thousands of pounds of mammoth ivory, and these creatures fascinate me. We're in Fairbanks.
 
 [01:21:43] Art Bell:  
 I understand that, and I understand the condition of the ground in Fairbanks. Believe me, but I still, you know, should we be? They've done movies about this, you know, dinosaurs. Remember?
@@ -2370,10 +2370,10 @@ No, not much.
 Just
 
 [01:59:26] Caller 9 (Albert):  
-Not much,
+Not much, no.
 
 [01:59:27] Art Bell:  
-No. Yeah, just kidding, buddy. All right, well, listen. I appreciate the story. Do you have any afterthoughts on what you saw, what that was?
+Yeah, just kidding, buddy. All right, well, listen. I appreciate the story. Do you have any afterthoughts on what you saw, what that was?
 
 [01:59:37] Caller 9 (Albert):  
 No, but I had other phenomenon happen in the same house to where it just we eventually just moved out of the place. But God, that was the most scariest one of all.
@@ -3192,11 +3192,9 @@ Having said that, sometime the 1970s, roughly between 1970 and 1980, I can't pin
 So how, Bill, did it get there?
 
 [02:46:03] Caller 17 (Bill):  
-Yes, how did like a you know a large circle of water about three foot, say like a big pool of water? My mother said to me, "Did you urinate on the floor?" Of course not, Mom. No, I did not. Believe me, I did not urinate do that on the floor. She she was inexplicable. She went and she got some mops and dried it up, and I was just wondering how the heck did a big pool of water get on the floor? Now that's the only thing in my whole life that is inexplicable to me that I can't explain. I don't know how it happened. Now does that mean a ghost? Would you say or a monster or ghost or something or how would you how would
+Yes, how did like a you know a large circle of water about three foot, say like a big pool of water? My mother said to me, "Did you urinate on the floor?" Of course not, Mom. No, I did not. Believe me, I did not urinate do that on the floor. She she was inexplicable. She went and she got some mops and dried it up, and I was just wondering how the heck did a big pool of water get on the floor? Now that's the only thing in my whole life that is inexplicable to me that I can't explain. I don't know how it happened. Now does that mean a ghost? Would you say or a monster or ghost or something or how would you, what would you say?
 
 [02:46:32] Art Bell:  
-You?
-
 No, Bill, I wouldn't say that. I'd just say I don't know what I'd say. I'd say I wouldn't put it in the category of a monster or a ghost or anything else. Probably, but then again, Bill, since you don't believe in anything, why would you put it in any category at all except it got you in trouble? East of the Rockies, you're on the air.
 
 [02:47:00] Caller 18 (Jimmy):  

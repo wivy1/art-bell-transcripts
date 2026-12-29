@@ -352,7 +352,19 @@ Okay, I remember several times during the show with Michael when he said to a ca
 But he did explain it. He explained it very, very well, I found.
 
 [00:16:45] Art Bell:  
-But there were several times, several callers who got responded to in that manner.
+But there were several times,
+
+[00:16:47] Caller 2:  
+Oh yeah.
+
+[00:16:47] Art Bell:  
+several callers
+
+[00:16:48] Caller 2:  
+Yes.
+
+[00:16:48] Art Bell:  
+who got responded to in that manner.
 
 [00:16:50] Caller 2:  
 Yes, and that's, you know, I understand, but he- It's hard to put my finger exactly on what I mean, but like he seemed like he was - his attitude was more genuine. It was-

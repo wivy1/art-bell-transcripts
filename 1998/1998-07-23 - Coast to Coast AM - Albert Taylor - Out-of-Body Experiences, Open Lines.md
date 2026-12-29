@@ -836,6 +836,12 @@ God, it was exciting.
 Yeah, exciting. That's what's so tough about it. You think about it; it's so exciting, and that brings you back. So you have to, if you expose yourself to many, many, many times, then you become a little bit better at handling the excitement and that type of thing. But the fact that you did it once, what I find out a lot in the people that I taught, when you open the gate once, usually it stays open. So the fact that you had one once means that you can have many, many more.
 
 [01:06:00] Art Bell:  
+Would I-
+
+[01:06:03] Albert Taylor:  
+Something to look forward to.
+
+[01:06:04] Art Bell:  
 Would I need to produce circumstances similar to Paris to have another one? I wonder.
 
 [01:06:12] Albert Taylor:  
@@ -3035,7 +3041,13 @@ Huh?
 And had to do? No, I don't know. You know, I know the moon's gravitational pull and its cycles, isn't it?
 
 [03:03:23] Art Bell:  
-Yeah, but that's because it has mass. Yeah, gravity. Yes, I know. But you see, the things the Russians would put up would have no mass to speak of at all. So they wouldn't have anything
+Yeah, but that's because it has mass. Now-
+
+[03:03:26] Caller 39 (Ruth):  
+Mass and gravity, I know.
+
+[03:03:27] Art Bell:  
+Yes, I know. But you see, the things the Russians would put up would have no mass to speak of at all. So they wouldn't have anything
 
 [03:03:37] Caller 39 (Ruth):  
 Gravitational.

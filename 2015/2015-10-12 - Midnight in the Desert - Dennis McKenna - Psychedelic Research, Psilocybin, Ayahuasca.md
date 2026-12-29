@@ -382,8 +382,14 @@ But that's not what ayahuasca did. What we found was that the ayahuasca actually
 [00:45:03] Art Bell:  
 Okay, so then maybe the average person could think of it as more trains to take
 
-[00:45:10] Dennis McKenna:  
-More trains, better vacuum cleaner.
+[00:45:09] Dennis McKenna:  
+More trains, right.
+
+[00:45:10] Art Bell:  
+To take more trains.
+
+[00:45:11] Dennis McKenna:  
+Better, better vacuum cleaner.
 
 [00:45:12] Art Bell:  
 That's right. That's right.
