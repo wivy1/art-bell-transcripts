@@ -1502,13 +1502,31 @@ Hey there.
 Just for the record, I've probably heard more programs on Coast to Coast than any of your listeners for whatever that's worth. Now that gives me my background. John, there is a video that has been published in or run in Canada and then Japan, which I have copies of, called The Dark Side of the Moon. Now it's an incredible video which shows Kissinger, Donald Rumsfeld, who was Secretary of Defense some 30 years ago, whatever, heading NASA on and on plotting this concept of making the movie with Stanley Kubrick and all that, and it proves without doubt it was fabricated in case it didn't pull off. Now I know this sounds fantastic, but I've got the video. They're publishing it elsewhere. I would love to send it to you for your observation and look it over. Now Noory seems to be resistant to look at it. He's been asked once to see it. I can probably see why, but because he thinks we went. Now, have you? Do you know the movie? The video I'm talking about?
 
 [02:02:10] Art Bell:  
-I think he does, and if he doesn't, I do. I do. You don't. Okay, John. There is a whole covey of people. I mean, quite a large number of people actually, who don't think that we ever went to the moon, and they will cite a sort of a long litany and list of evidence, you know, that will, you know, the spacesuit could not have managed to fit through this porthole, or you know, the flag didn't wave right, or any one of zillions of things. They'll say they would have died in the van, in the radiation belt, the Van Allen radiation belt, all kinds of things. They say trying to say that we did not go to the moon, and I'm sure you've heard some of that. Yeah. So, do you buy into any of it?
+I think he does, and if he doesn't, I do. John-
+
+[02:02:14] John Lear:  
+I don't.
+
+[02:02:15] Art Bell:  
+You don't. Okay, John. There is a whole covey of people. I mean, quite a large number of people actually, who don't think that we ever went to the moon, and they will cite a sort of a long litany and list of evidence, you know, that will, you know, the spacesuit could not have managed to fit through this porthole, or you know, the flag didn't wave right, or any one of zillions of things. They'll say they would have died in the van, in the radiation belt, the Van Allen radiation belt, all kinds of things. They say trying to say that we did not go to the moon, and I'm sure you've heard some of that.
+
+[02:02:56] John Lear:  
+Yeah.
+
+[02:02:57] Art Bell:  
+So, do you buy into any of it?
 
 [02:03:00] John Lear:  
 No, I think I can understand where the problem arises because some of the footage certainly was fake for various reasons, but they did go to the moon. There's no doubt in my mind.
 
 [02:03:16] Art Bell:  
-The place that you begin to differ is with respect to what they saw when they got there. That's right. Do you suppose, John, that there was knowledge of what was on the moon before the astronauts reached the moon?
+The place that you begin to differ is with respect to what they saw when they got there.
+
+[02:03:23] John Lear:  
+That's right.
+
+[02:03:24] Art Bell:  
+Do you suppose, John, that there was knowledge of what was on the moon before the astronauts reached the moon?
 
 [02:03:33] John Lear:  
 Yes, because what happened is when they sent the first ships there, you know, they couldn't get it right. They either missed it or they crashed in the moon. And the reason was is because they didn't realize the true gravity of the moon. Everybody accepts that it's one sixth that of Earth, but it's not. It's 64%. And when they got that right, then they started getting everything the rest right. But the thing is, they couldn't tell that to the public. The fact that it has only six that has 64% instead of one sixth is the reason when you saw pictures of the astronauts jumping, they could at best do a foot, maybe 18 inches. But and then when they went on walks, you know, they were just simply tired, lugging that equipment because they you know essentially more than half the gravity of Earth. And there is an atmosphere on the moon. It's equal to about 18,000 feet on Earth. As a matter of fact, they could have taken off their helmets and breathed for a little while.

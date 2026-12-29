@@ -3287,10 +3287,10 @@ Well, if that's the case now, then the U.S. hackers weren't good enough to get b
 We have best hackers in the world. I have confidence in our hackers, and I hope they take after the Chinese and beat their butts. I hope they turn their servers into liquid.
 
 [03:33:15] Caller 38 (Andy):  
-Good for you. Good for you. There you go. But yeah, I was a little bit concerned about some of the people that might have already paid up, and if it is definitely cancelled, apparently they're claiming that. Yeah,
+Good for you. Good for you. There you go. But yeah, I was a little bit concerned about some of the people that might have already paid up, and if it is definitely cancelled, apparently they're claiming that the whole thing-
 
 [03:33:27] Art Bell:  
-I'm afraid. No, I can't give you the official. That's what I heard too. That they were hacked, but I only heard it in email, so we ought not say it like it's official until we know.
+Yeah, I'm afraid. No, I can't give you the official. That's what I heard too. That they were hacked, but I only heard it in email, so we ought not say it like it's official until we know.
 
 [03:33:38] Caller 38 (Andy):  
 No worries. Okay, then I just thought I'd run it past you anyway.

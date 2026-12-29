@@ -727,7 +727,19 @@ Yes.
 His first name, and it's a fact, used to be Steve. You can check the record on that. I looked it up in the Hall of Records.
 
 [00:57:07] Art Bell:  
-Surely you jest. Not kidding. Bill Clinton used to be Steve. Yes, sir. No.
+Surely you jest.
+
+[00:57:08] Caller 11 (Steve):  
+Not kidding.
+
+[00:57:10] Art Bell:  
+Bill Clinton used to be Steve?
+
+[00:57:11] Caller 11 (Steve):  
+Yes, sir.
+
+[00:57:12] Art Bell:  
+No.
 
 [00:57:13] Caller 11 (Steve):  
 Check it out.

@@ -13,7 +13,13 @@ Now, Chris Carter, in 1992, multi-award-winning producer Chris Carter began crea
 Hello.
 
 [00:04:28] Art Bell:  
-Good to have you on the show. The bad news of the day, of course, is that your new newest child, Harsh Realm, has been treated very harshly and canceled after three, one, two, three episodes. Sorry to hear it.
+Good to have you on the show.
+
+[00:04:30] Chris Carter:  
+Thank you.
+
+[00:04:32] Art Bell:  
+The bad news of the day, of course, is that your new newest child, Harsh Realm, has been treated very harshly and canceled after three, one, two, three episodes. Sorry to hear it.
 
 [00:04:47] Chris Carter:  
 So am I.

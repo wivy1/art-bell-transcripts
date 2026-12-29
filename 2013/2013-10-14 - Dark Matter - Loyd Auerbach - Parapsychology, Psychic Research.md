@@ -2110,10 +2110,10 @@ I couldn't resist. I had to try to get through. So I've had paranormal experienc
 Wow!
 
 [03:04:37] Caller 9 (Robin):  
-And so I kind of want to go over some of these experiences with you and ask you your insight on it. First of all, the ride attraction and museum is in the basement area. Was in the... It's now closed, but it was in the basement, and we basically were pretty much in a web of electricity. I mean, I we would be thoroughly exhausted when we left that night after our shift. It felt like I mean, literally there are wires all around us, and we're in the dark, and there was always. I mean, you know, the ride, the maintenance, you know, and so forth. The sets were very elaborate. For that whole,
+And so I kind of want to go over some of these experiences with you and ask you your insight on it. First of all, the ride attraction and museum is in the basement area. Was in the... It's now closed, but it was in the basement, and we basically were pretty much in a web of electricity. I mean, I we would be thoroughly exhausted when we left that night after our shift. It felt like I mean, literally there are wires all around us, and we're in the dark, and there was always. I mean, you know, the ride, the maintenance, you know, and so forth. The sets were very elaborate. For that whole-
 
-[03:05:24] Loyd Auerbach:  
-Yeah,
+[03:05:23] Loyd Auerbach:  
+I remember. Yeah.
 
 [03:05:24] Caller 9 (Robin):  
 Yeah. I mean, the transporter room alone, just an entire room lifting up on an electrical grid up into the ceiling, and so, you know, we joked we're under that we're in a battery, and there were always odd occurrences happening, like with the we had transit doors that you know did the shoot shoot shoot, you know, when you would go from the transporter room into the transit corridor onto the bridge, and they would sometimes close and open on people, and you know we're sitting around in between shows in our Starfleet outfits, and you know Borg and Ferengi, just kind of bored, and we started to play games with it, you know, with yes or no questions. And first of all, you're working with performers, and I try to explain to people: artists, performers, dancers already work on the understanding of the suspension of disbelief.

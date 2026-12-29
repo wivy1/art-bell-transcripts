@@ -294,10 +294,22 @@ How long? I mean, do you normally, for example, take your device to a location a
 I used to do that, Art. I got my first digital recorder, I guess, about maybe 10 or 11 years ago, and back then, you know, I think it had a maximum record time of something like four hours, which back then was unheard of, and I'm thinking, oh my gosh, you know, I can go to an investigation, I can let the recorder run the whole time, and then I realize at the end of the recording, I at the end of the investigation, I'm like, holy crud, I've got a four-hour recording to listen to now. I have to sit, I have to set aside another four hours of my life to go through and listen to this, and it just it was impractical. And then I started cutting it down to a shorter recording session of maybe 15 minutes, and even that seemed to be a little bit too much. And then I noticed other investigators that concentrate on EVP were working in what they call burst sessions for maybe perhaps only two or three minutes. And I've actually even taken that to the extreme. I will do my typical recording session will run 60 seconds to a minute and a half, usually no longer. Very seldom do I go longer than two minutes on a recording session because I've found that if I'm going to get a response, I'm going to get it within that first minute.
 
 [00:30:57] Art Bell:  
-Wow, that's a wow. I mean, most of my other people that do this have spent hours and hours at it and listening for it. Yeah. So there you go.
+Wow, that's a wow. I mean, most of my other people that do this have spent hours and hours at it and listening for it.
+
+[00:31:04] Patrick Burns:  
+Yeah.
+
+[00:31:04] Art Bell:  
+So there you go.
 
 [00:31:05] Patrick Burns:  
-Yeah. All right. I think they're working too hard. I don't think they need to do that. I think once you get a knack for doing this, you know, you're going to get you're either going to get a response in the first minute or so, or you're not going to get.
+Yeah.
+
+[00:31:05] Art Bell:  
+All right, let's-
+
+[00:31:06] Patrick Burns:  
+I don't think, I think they're working too hard. I don't think they need to do that. I think once you get a knack for doing this, you know, you're going to get you're either going to get a response in the first minute or so, or you're not going to get.
 
 [00:31:17] Art Bell:  
 I think that's excellent. A lot of people in the audience can give it a try. I really, really encourage people to try this themselves. And the ones that have actually emailed me back and said, "Oh my God, it works!" And so you know something's going on here. There's no question about it. All right, let's rock and roll. All right, let's do it. Set it up for me. What are we about to hear?
@@ -570,7 +582,13 @@ But I got a follow up that said, "Come inside." You know, after saying, "Hey, co
 Our next recording at 9:34 p.m. outside Arthur Smith Antiques on the 18th of April, 2015. Tonight is a very, very special night. This is the anniversary of the death of the original owner of this shop, Arthur Smith Jr., or as he was known to his friends, Artie. Do you want me to give a message to your family, the current owners of the shop?
 
 [00:51:00] Art Bell:  
-Well, that certainly came through clearly enough. Yeah. How many? I have a question. When you're recording these, Patrick.
+Well, that certainly came through clearly enough.
+
+[00:51:05] Patrick Burns:  
+Yeah.
+
+[00:51:05] Art Bell:  
+How many? I have a question. When you're recording these, Patrick.
 
 [00:51:11] Patrick Burns:  
 Yes.
@@ -1392,10 +1410,10 @@ Can you tell us your name, please?
 There is a lot of contamination in there.
 
 [01:39:45] Art Bell:  
-Maybe, but I heard it. I had no problem hearing it.
+Maybe, but I heard it. I had no problem hearing it. Really?
 
 [01:39:48] Patrick Burns:  
-Really? Good, good, good. Yeah. So
+Good, good, good. Yeah. So
 
 [01:39:51] Art Bell:  
 It's a halting voice. I want to sleep like that.
@@ -1500,7 +1518,13 @@ Yeah. I definitely-
 How did you get camera out of that?
 
 [01:42:37] Patrick Burns:  
-It's clipped off. I had to, increase the volume on it a little bit, and raising the volume that also raises the noise floor. Yeah. So it's mixed in amongst the you know all the background noise. When I heard it at its original amplitude before I applied amplification to it, it sounded more like camera very can very quickly though camera like that camera. But I agree with you. I think this is "Go away, Chuck."
+It's clipped off. I had to, increase the volume on it a little bit, and raising the volume that also raises the noise floor.
+
+[01:42:47] Art Bell:  
+Yeah.
+
+[01:42:47] Patrick Burns:  
+So it's mixed in amongst the you know all the background noise. When I heard it at its original amplitude before I applied amplification to it, it sounded more like camera very can very quickly though camera like that camera. But I agree with you. I think this is "Go away, Chuck."
 
 [01:43:08] Art Bell:  
 Yeah, I don't even think that's a close call. We'll see what the audience thinks.
@@ -1868,8 +1892,14 @@ Yeah. But I don't believe in ghosts. I don't think it doesn't make any sense to 
 [01:55:17] Art Bell:  
 Why would there be ghosts? Is that what you're asking?
 
+[01:55:19] Caller 3 (Abby):  
+Yeah.
+
 [01:55:21] Patrick Burns:  
 Why wouldn't there be?
+
+[01:55:21] Caller 3 (Abby):  
+Sure.
 
 [01:55:22] Art Bell:  
 Why? Yeah. Better question. Why wouldn't there be? Is right.
@@ -2223,7 +2253,13 @@ Friedrich Jürgenson is the one who is traditionally credited as being the fathe
 Well, Friedrich Jürgenson, he was a not a botanist, a person that used to record the bird songs. Is that correct?
 
 [02:10:58] Patrick Burns:  
-That's Friedrich Jürgenson. That's correct. He was a film director and he picked them up by accident. He thought it was his deceased mom in his garden that he recorded.
+That's Friedrich Jürgenson. That's correct. He was a film
+
+[02:11:01] Caller 9:  
+Right.
+
+[02:11:02] Patrick Burns:  
+Director and he picked them up by accident. He thought it was his deceased mom in his garden that he recorded.
 
 [02:11:08] Caller 9:  
 Yeah, well, his one of his better friends was an engineer by the name of Konstantin Raudive, I believe his name is, and he picked up the research on this.

@@ -2768,7 +2768,13 @@ Evelyn. I was so glad that you mentioned about the psychics during the World War
 Wow!
 
 [02:23:26] Evelyn Paglini:  
-Thank you very much. I said there are people out there. It is documented.
+Thank you very much.
+
+[02:23:27] Caller 28:  
+Oh yeah, definitely.
+
+[02:23:27] Evelyn Paglini:  
+I said there are people out there. It is documented.
 
 [02:23:30] Caller 28:  
 Oh, definitely. Actually, my father dated. He was in the war. A girl in England, and her father worked for the underground in the psychic realm. Question: I wanted to ask. There are so many, I guess, supernatural unnatural things happening that people don't understand. Even our medical doctors. Do you think that we need more psychic doctors? You know, noted and really ready for strange things that happen to people.

@@ -503,7 +503,13 @@ I think we'll make it through it.
 Well, you've always been like really fair and open minded, and it's been a pleasure listening to you the whole time I have been. And
 
 [00:41:48] Art Bell:  
-Thank you. I kind of pride myself on presenting different things to you all. Some things, you know, are pretty out there, and you-it's up to you as adults to make your own minds up about whether it's truth or trash.
+Thank you.
+
+[00:41:49] Caller 10 (Blaine):  
+Keep the good work going, Art.
+
+[00:41:50] Art Bell:  
+I kind of pride myself on presenting different things to you all. Some things, you know, are pretty out there, and you-it's up to you as adults to make your own minds up about whether it's truth or trash.
 
 [00:42:05] Caller 10 (Blaine):  
 That's it. That's it. That's what you know dragged me in at the start, and that's what kept me listening for years, and what will keep me listening.
@@ -572,10 +578,16 @@ Yeah, I was picking stocks and advising clients on their allocation among asset 
 Yes, I know your type. I talk to people like you, and so you were playing the market.
 
 [00:48:10] Benjamin Baruch:  
-Okay, you can call it playing the market.
+Yeah, okay, you can call it playing the market if you want.
 
 [00:48:14] Art Bell:  
-It's kind of a slang term, of course, but and I understand that you did it at a level that rises above such a saying. Did you do it well?
+Yeah. It's kind of a slang term, of course, but-
+
+[00:48:17] Benjamin Baruch:  
+Right.
+
+[00:48:17] Art Bell:  
+And I understand that you did it at a level that rises above such a saying. Did you do it well?
 
 [00:48:24] Benjamin Baruch:  
 I did it very well for my first 2 years. I was running money in ’95 and in ’96, and I was 5,200 basis points ahead of the S&P 500, so I was in the top 1%.
@@ -649,7 +661,13 @@ I don't know. It's an interesting line to even think about. If you examine peopl
 There probably is something extra going on.
 
 [00:50:37] Art Bell:  
-Yeah, sure. And so you had how many years under your belt up there in the stratosphere of picking them right?
+Yeah.
+
+[00:50:37] Benjamin Baruch:  
+Not sure.
+
+[00:50:38] Art Bell:  
+And so you had how many years under your belt up there in the stratosphere of picking them right?
 
 [00:50:44] Benjamin Baruch:  
 I had two years. I was a rookie in terms of running money.

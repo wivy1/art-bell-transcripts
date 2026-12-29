@@ -94,7 +94,7 @@ I considered that actually.
 He did look fat. There could have been any number of little bees, normal size bees, in his gut.
 
 [00:18:24] Caller 1 (Epoch):  
-Indeed, so perhaps there.
+Indeed, so perhaps they're bees from another-
 
 [00:18:26] Art Bell:  
 I don't know. I'm making light of this, but it's actually, you know, it's very, very serious.
@@ -1371,10 +1371,10 @@ Oh yeah, there's definitely breasts there. Absolutely, yeah, very, very clear.
 I've never heard anybody say anything about that, and the people that you know that said they thought it was a hoax, they've never said anything about that, and I don't know who would think to make a hoax and then make it a female on top of that.
 
 [01:57:13] Todd Standing:  
-Yeah, the guy who says he actually had the costume, there were no breasts for the costume, so Patterson would have had to make those breasts. But I'll tell you, there are gentlemen out there that have dedicated years of knowledge and understanding of the Patterson film, and they've gone through every iota of evidence, and it's brilliant the work that they've done, which just sways me to believe that it's likely to be real because while they've gone through every millimeter and iota of everything, it's brilliant the work that they've done,
+Yeah, the guy who says he actually had the costume, there were no breasts for the costume, so Patterson would have had to make those breasts. But I'll tell you, there are gentlemen out there that have dedicated years of knowledge and understanding of the Patterson film, and they've gone through every iota of evidence, and it's brilliant the work that they've done, which just sways me to believe that it's likely to be real because while they've gone through every millimeter and iota of everything, it's brilliant the work that they've done, and it's very impressive.
 
 [01:57:40] Caller 16 (Gary):  
-And I did see that where somebody did they did have a show where they tried to recreate that, and it didn't look very good to me at all.
+I did see that where somebody did they did have a show where they tried to recreate that, and it didn't look very good to me at all.
 
 [01:57:48] Todd Standing:  
 Not even close. Yet when they do recreations, it's pathetic. And to think that Patterson did that without any help in 1967 is mind boggling.
@@ -1626,6 +1626,9 @@ You're saying the private parts, male and female, were as human. Todd, does that
 
 [02:15:21] Todd Standing:  
 Absolutely, yeah, for sure. I mean, any primate species you look at, gorillas or chimpanzees, it's all going to be very significantly similar. So, yeah, I would say a gluteus that just looks like that's what I've actually got is what we call the ass shot, and you see clear set of glutes, you know, that don't even look so much like a gorilla anymore. They look more human like because these animals are so bipedal and upright that the similarities would just be exceptional. Like he's speaking, so yeah, absolutely.
+
+[02:15:49] Art Bell:  
+Well, Todd, do you know-
 
 [02:15:49] Bugs:  
 Well, the only difference between them and a human is it, and their facial area, their forehead, like I said, was a little higher, and their mouth was kind of a pruned mouth. Their nose was a little bit pugged, and their eyes was basically about the same. Their chins had a basic face, just like a human. To me, they looked like a retarded human being, and that's what I thought they might be.

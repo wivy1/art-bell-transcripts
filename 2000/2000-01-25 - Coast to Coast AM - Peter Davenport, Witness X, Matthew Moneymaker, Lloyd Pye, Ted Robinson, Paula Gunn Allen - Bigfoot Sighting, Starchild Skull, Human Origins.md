@@ -1385,13 +1385,25 @@ It is, and there's so many things about it that you know. You asked me about hum
 All of say that again, please. All of these sutures.
 
 [01:37:36] Ted Robinson:  
-Yes, the sutures are the places. They're the actual growth centers. Yes. Between the bones.
+Yes, the sutures are the places. They're the actual growth centers.
+
+[01:37:42] Art Bell:  
+Yes.
+
+[01:37:42] Ted Robinson:  
+Between the bones.
 
 [01:37:43] Art Bell:  
 Oh, oh, oh! I see.
 
 [01:37:44] Ted Robinson:  
-Yes. Fused in adulthood.
+Which
+
+[01:37:44] Art Bell:  
+Yes.
+
+[01:37:45] Ted Robinson:  
+fuse in adulthood.
 
 [01:37:46] Art Bell:  
 Yes.
@@ -2083,7 +2095,13 @@ Yes. I have trouble accepting that hypothesis that something of extraterrestrial
 Well, now wait a minute, caller. If this being, whatever you want to call it, was half human and half something else, why would you not expect to see at least half human genetic structure?
 
 [02:29:51] Caller 1 (Calvin):  
-Well, because well, if you study your genetics, you know interspecies breeding doesn't work. So therefore, you have to be extremely closely related for a successful union to occur. That's right. Now, now, all life on Earth shares common genetic heritage because, according to the current theory of evolution, we all descended from one primordial, whatever it was. That life on Earth was a random anomalous genetic accident. If you take the purely scientific point of view, that's why we all share some sort of common genetic heritage. I find it difficult to accept that something that came from another planet, an extraterrestrial origin, would show identifiable DNA. That's the only difficulty I'm having.
+Well, because well, if you study your genetics, you know interspecies breeding doesn't work. So therefore, you have to be extremely closely related for a successful union to occur.
+
+[02:30:04] Art Bell:  
+That's right.
+
+[02:30:04] Caller 1 (Calvin):  
+Now, now, all life on Earth shares common genetic heritage because, according to the current theory of evolution, we all descended from one primordial, whatever it was. That life on Earth was a random anomalous genetic accident. If you take the purely scientific point of view, that's why we all share some sort of common genetic heritage. I find it difficult to accept that something that came from another planet, an extraterrestrial origin, would show identifiable DNA. That's the only difficulty I'm having.
 
 [02:30:40] Art Bell:  
 Well, once again, though, please bear with me when I say why would it surprise you to find common genetic structure if it's half human?
@@ -2323,13 +2341,19 @@ Yes, and he's operating some type of craft or something with gauges and dials an
 Oh no, your point is very well taken, caller. There is a lot of that, and it's simply inexplicable. I mean, they are depicting things that could not have existed at that time. Period. That's all there is to it. East of the Rockies, you're on the air with Lloyd Pye and Art Bell. Hi.
 
 [02:46:34] Caller 3 (Steve):  
-Yes. Good morning.
+Yes. Good morning. How you doing, Art?
 
 [02:46:35] Art Bell:  
-Good morning,
+Good morning. Fine.
 
-[02:46:35] Caller 3 (Steve):  
-Art. Fine. Yeah. This is Steve from Windsor, Ontario, Canada, and I'm actually a first-time caller, lucky enough to make it through on this line, I guess. Yes. The question that I have to ask is something that I asked Dr. David Jacobs and never really got an answer from him in a letter that I sent regarding a an alien alien abductions that I feel that my family's been going through. This question here is regarding progeria children. Now, as we all know, these progeria children, they don't really have a hundred percent clue yet as to what is causing progeria in these children, and I've had this sort of a crazy hypothesis in my own head going around that because they age so fast, because the aliens, when they travel in these machines of theirs, their say life slows down, sort of, because as they attain the speed of light, things slow down. Now, what if if we were they say they were using their genetics,
+[02:46:36] Caller 3 (Steve):  
+Yeah. This is Steve from Windsor, Ontario, Canada, and I'm actually a first-time caller, lucky enough to make it through on this line, I guess.
+
+[02:46:43] Art Bell:  
+Yes.
+
+[02:46:45] Caller 3 (Steve):  
+The question that I have to ask is something that I asked Dr. David Jacobs and never really got an answer from him in a letter that I sent regarding a an alien alien abductions that I feel that my family's been going through. This question here is regarding progeria children. Now, as we all know, these progeria children, they don't really have a hundred percent clue yet as to what is causing progeria in these children, and I've had this sort of a crazy hypothesis in my own head going around that because they age so fast, because the aliens, when they travel in these machines of theirs, their say life slows down, sort of, because as they attain the speed of light, things slow down. Now, what if if we were they say they were using their genetics,
 
 [02:47:45] Art Bell:  
 Their lives slow down from our perspective? Yes,
@@ -2353,7 +2377,13 @@ So possibly that you know maybe maybe their genes reflect that. I mean, this is 
 I don't know. That's as good a theory as anybody's, Lloyd.
 
 [02:48:32] Lloyd Pye:  
-I don't. I don't really think so because progeria is a genetic defect that's pretty well known. For those who don't know what it is, it's the disease that afflicts children and makes them age very rapidly, and they all have a very distinct look about themselves. That's right. Very easy to see a progeria child, but the problem there is they occur in, as far as I know, in all races across the broad spectrum of humanity. Always have, and perhaps always will. It is a fundamental genetic flaw in our gene pool, and we have many like that. And I don't think it was one that got loose and just put one put a few progeria children in their area. It would have had to be when humanity was first getting started.
+I don't. I don't really think so because progeria is a genetic defect that's pretty well known. For those who don't know what it is, it's the disease that afflicts children and makes them age very rapidly, and they all have a very distinct look about themselves.
+
+[02:48:48] Art Bell:  
+That's right.
+
+[02:48:48] Lloyd Pye:  
+Very easy to see a progeria child, but the problem there is they occur in, as far as I know, in all races across the broad spectrum of humanity. Always have, and perhaps always will. It is a fundamental genetic flaw in our gene pool, and we have many like that. And I don't think it was one that got loose and just put one put a few progeria children in their area. It would have had to be when humanity was first getting started.
 
 [02:49:19] Art Bell:  
 All right, then in fact, not a very likely scenario. Not a scenario. All right, west of the Rockies, you're on the air with Lloyd Pye. Hello,

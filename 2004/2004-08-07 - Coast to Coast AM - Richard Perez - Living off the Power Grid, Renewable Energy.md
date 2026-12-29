@@ -804,7 +804,7 @@ Ladies and gentlemen, Home Power Magazine's Richard Perez. Richard, welcome to t
 Hello, Art, and thanks for having me.
 
 [00:48:11] Art Bell:  
-Oh, you're very welcome. I cannot think of a more important subject than what we're about to talk about. Now, everybody, I think, remembers California's not too distant problems with electricity, where they had brownouts and blackouts and all kinds of troubles with the grid in California, shortages, that kind of thing. And that was a little taste, just a little taste. What kind of shape is the grid, and the electric grid across the U.S.?
+Oh, you're very welcome. I cannot think of a more important subject than what we're about to talk about. Now, everybody, I think, remembers California's not too distant problems with electricity, where they had brownouts and blackouts and all kinds of troubles with the grid in California, shortages, that kind of thing. And that was a little taste, just a little taste. What kind of shape is the grid in, the electric grid across the U.S.?
 
 [00:48:42] Richard Perez:  
 Well, I'll tell you, it's felt better. It's getting old. The power plants, the transmission line infrastructure, was by and large created 20 to 30 years ago, 40 in some cases, and even longer. The utilities have been running lean, and they haven't been investing the kind of money they should have been investing in upgrading the transmission lines and power plants. So what we've got here is a basically aged infrastructure that is stretched very, very thin, and it's not just a matter of oh, things like natural disasters, accidents-you know. Now we have to deal with things like sabotage, fuel supply limitations, and an ever-increasing demand for electricity. So what we've got is a situation where this whole structure is poised to fail, and it has failed for, well, things like the financial concerns that caused the California energy crisis. These are things I call energy sharking, Enron-like activities, and also, well, we're not sure what caused the East Coast Midwest blackout.
@@ -2151,7 +2151,7 @@ Oh yeah, and you don't need an electrician. The meters are $29, $39, $49. They'r
 Oh.
 
 [02:24:36] Richard Perez:  
-It'll tell you instantaneous consumption, and it's just the ticket for things like refrigerators, water heaters, and things that operate intermittently, and but investigate that, and your local renewable energy dealer, and there are thousands of them around the nation at this point. You can find out about them on Home Power's website. There's a searchable database on there.
+It'll tell you instantaneous consumption, and it's just the ticket for things like refrigerators, water heaters, and things that operate intermittently, and but investigate that, and your local renewable energy dealer, and there are thousands of them around the nation at this point. You can find out about them on Home Power's website. There's a searchable database on there. Can help you with that.
 
 [02:25:01] Art Bell:  
 All right, let's tell people how. Yeah, let's tell them how to get the magazine, Richard.

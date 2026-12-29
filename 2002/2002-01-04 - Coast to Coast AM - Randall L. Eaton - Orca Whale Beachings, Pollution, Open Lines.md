@@ -979,7 +979,13 @@ What happened- Right. After that, what happened was that this bright white light
 Yes.
 
 [01:28:05] Caller 9 (Jay):  
-And came to you know matched its speed. Yes. Just above and to the front of it. So obviously that flight crew had to have seen that object.
+And came to you know matched its speed.
+
+[01:28:09] Art Bell:  
+Yes.
+
+[01:28:10] Caller 9 (Jay):  
+Just above and to the front of it. So obviously that flight crew had to have seen that object.
 
 [01:28:20] Art Bell:  
 Well.
@@ -1582,7 +1588,13 @@ All right. Well, I think if I was the devil, I would certainly, like other calle
 Well, let's come right out and ask it, sir. Do you think? Obviously, you also think the devil is doing a very good job right now. In fact, would you go so far as to say that in the fight between God and the devil for the souls of mankind, the devil is in the lead right now, and we're in the fourth quarter?
 
 [01:49:10] Caller 19 (Darren):  
-I don't. I'm not so sure. He's he may be in the lead, but he's losing his lead. And I think there's especially since September 11th, you really feel the momentum of the game changing. Oh yeah, yeah, certainly.
+I don't. I'm not so sure. He's he may be in the lead, but he's losing his lead. And I think there's especially since September 11th-
+
+[01:49:20] Art Bell:  
+You really feel the momentum of the game changing, huh?
+
+[01:49:25] Caller 19 (Darren):  
+Oh yeah, yeah, certainly.
 
 [01:49:27] Art Bell:  
 Well, that's definitely the half full glass of water point of view, but September 11th in time was not very, very long ago, was it? But I think the discussion goes far beyond what happened September 11th. Evil as that was, it's more about sort of a general who's winning, who's losing kind of deal. And I think that you might imagine it, you know, if you don't mind football analogies, as the fourth quarter, and maybe even in overtime, for all we know, and one team is driving down the field toward a field goal. And believe me, it's guys in red. East of the Rockies, you're on the air. Hello.
@@ -2206,7 +2218,19 @@ Oh yes. It happened 15 years ago, and it's just something you just never ever fo
 How did this meeting occur?
 
 [02:16:15] Caller 31:  
-Well, my ex-husband was an alcoholic, and we've been going through some very trying times. Obviously. Sure. And I had come home from work late one night, and there he was. I could smell the alcohol when I walked in the room, the bedroom, and I put my purse down on the dresser, and I was mumbling, you know, kind of just disgusted. And I turned around, and you know, like in the movie Bram Stoker's Dracula.
+Well, my ex-husband was an alcoholic.
+
+[02:16:22] Art Bell:  
+Mm-hmm.
+
+[02:16:23] Caller 31:  
+And we'd been going through some very trying times, obviously.
+
+[02:16:27] Art Bell:  
+Sure.
+
+[02:16:28] Caller 31:  
+And I had come home from work late one night, and there he was. I could smell the alcohol when I walked in the room, the bedroom, and I put my purse down on the dresser, and I was mumbling, you know, kind of just disgusted. And I turned around, and you know, like in the movie Bram Stoker's Dracula.
 
 [02:16:51] Art Bell:  
 Dracula, yes.
@@ -2320,7 +2344,13 @@ Would you is there a book or anything on this that you know of?
 Yes. Many people have written on synchronicity, and I've had guests who have talked about it. But I wouldn't give you any specific recommendation. I'd say, go to the library, look up synchronicity, as subject material, and you go learn what you can, and call me back.
 
 [02:21:17] Caller 32 (Stephen):  
-All right, thanks. You know, I was wondering about those people who're burning the Harry Potter books. Oh yes. How many of them are letting their kids go out dressed up for Halloween?
+All right, thanks. You know, I was wondering about those people who're burning the Harry Potter books.
+
+[02:21:22] Art Bell:  
+Oh yes.
+
+[02:21:22] Caller 32 (Stephen):  
+How many of them are letting their kids go out dressed up for Halloween?
 
 [02:21:28] Art Bell:  
 Probably not very many. I bet there're not. I mean, those are the kind of people who would say, "You're not going out there and participating in that evil, evil night." Right?

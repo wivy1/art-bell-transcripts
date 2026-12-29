@@ -1437,7 +1437,13 @@ Indeed, so not all of the messages I get are hate filled. Karen from Englewood, 
 No, I haven't.
 
 [01:52:25] Art Bell:  
-Oh, damn it! Alan Shore is a perfect example of a person born without the guilt part of the brain. Absolutely. So you're going to have to watch that show and see what I mean.
+Oh, damn it! Alan Shore is a perfect example of a person born without the guilt part of the brain.
+
+[01:52:31] Matthew Alper:  
+Mm-hmm.
+
+[01:52:32] Art Bell:  
+Absolutely. So you're going to have to watch that show and see what I mean.
 
 [01:52:37] Matthew Alper:  
 Okay.

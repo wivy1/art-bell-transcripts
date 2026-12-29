@@ -43,8 +43,8 @@ Have you gotten your QSL card?
 [00:19:25] Art Bell:  
 No. I've never sent away. I mean, it was never a problem. Maybe it's because I'm out here, sort of in the middle of nowhere, and even though they're hearing a great deal, my signal is somewhat distinctive. So I never seem to have a problem when they come over. I speak to them. As a matter of fact, I've even talked to the Mir.
 
-[00:19:44] Caller 1 (Dennis):  
-Huh. Oh, okay. Yeah, I know. That's also in here. And the reason I brought it up, one of the things I don't have a ham license yet, but I've been checking into it, and it's not as daunting as it seems as it might seem.
+[00:19:42] Caller 1 (Dennis):  
+Uh-huh. Oh, okay. Yeah, I know. That's also in here. And the reason I brought it up, one of the things I don't have a ham license yet, but I've been checking into it, and it's not as daunting as it seems as it might seem.
 
 [00:20:00] Art Bell:  
 Oh, you'll love it.
@@ -281,7 +281,7 @@ Hi, Tim.
 Yes, I'd like to discuss with you a serious piece of libel sitting on the internet. I want to know if you've seen it yet. Yeah, on a website. So I'm sure you've probably heard of the UFO Mind website.
 
 [00:32:21] Art Bell:  
-Oh, sure. I've heard of it. Yes.
+Oh, sure, sure. I've heard of it. Yes.
 
 [00:32:23] Caller 3 (Tim):  
 There's a list called the UFO Public Nuisance Hall of Fame, and they pretty much attack every person that's ever been on your show, including you. And
@@ -2351,10 +2351,10 @@ Okay.
 And by the time we got back to Yokosuka, Japan, I was with a friend of mine who was the fellow who put this missile in question in the module where it was to be launched?
 
 [02:35:21] Art Bell:  
-Right. Okay.
+Right.
 
-[02:35:22] Caller 10 (William):  
-And he was a gunner's mate. Now, what happened was we were basically told not to discuss this, but I kind of hung around that day just to see what was going on. I happened to be on watch that day, so when they finally pulled in, a group of people came on board. They were in gray and black suits, right, with you know the alphabet agencies behind them.
+[02:35:21] Caller 10 (William):  
+Okay. And he was a gunner's mate. Now, what happened was we were basically told not to discuss this, but I kind of hung around that day just to see what was going on. I happened to be on watch that day, so when they finally pulled in, a group of people came on board. They were in gray and black suits, right, with you know the alphabet agencies behind them.
 
 [02:35:51] Art Bell:  
 Right.
@@ -3839,7 +3839,13 @@ I don't have it on me, but I believe it was. He was ridiculed for being a ufolog
 Well, they have certainly used it for fuel to suggest that there are artificial objects at Cydonia, but Richard has never been identified, as far as I know, as a ufologist.
 
 [03:51:15] Caller 32 (Chris):  
-Well, then he should be ticked off. But you know, like you hear about that explosion in space, you know, as soon as I heard you say it, the news was delivered, and there it was in the USA Today. It was in The Tennessean. Oh yes. And I was like, hey, you know, this because sometimes I hear things on your show, and I've gone all the way looking for it, and I can't find it. But there it was, national news, explosion in space. But the stuff in Mars, nah, I don't believe it anymore. I did for a while, but you know, I can't find it nowhere. So I'm gonna have to say, I just don't believe it no more.
+Well, then he should be ticked off. But you know, like you hear about that explosion in space, you know, as soon as I heard you say it, the news was delivered, and there it was in the USA Today. It was in The Tennessean.
+
+[03:51:26] Art Bell:  
+Oh yes.
+
+[03:51:27] Caller 32 (Chris):  
+And I was like, hey, you know, this because sometimes I hear things on your show, and I've gone all the way looking for it, and I can't find it. But there it was, national news, explosion in space. But the stuff in Mars, nah, I don't believe it anymore. I did for a while, but you know, I can't find it nowhere. So I'm gonna have to say, I just don't believe it no more.
 
 [03:51:46] Art Bell:  
 You can't find what nowhere no more.
@@ -3857,7 +3863,13 @@ Yes, I do. And I'm sorry.
 Well, I'm sorry too, because you're coming to a conclusion not based on facts, but based on the media that you just finished telling me is full of baloney.
 
 [03:52:18] Caller 32 (Chris):  
-Well. Well, what? You're going to have to call Newsweek.
+Well.
+
+[03:52:20] Art Bell:  
+Well, what?
+
+[03:52:20] Caller 32 (Chris):  
+You're going to have to call Newsweek.
 
 [03:52:22] Art Bell:  
 All right. All right. Thank you very much for the call. I'm sorry, but your reasoning does not track. You contradicted yourself. You, on the one hand, admitted that the news media was full of crap, but on the other hand, used that the reports of that news media to declare photographs which you incidentally haven't seen yet to be fake. I'm sorry, I find fault with that. West of the Rockies, you're on the air. Hi.

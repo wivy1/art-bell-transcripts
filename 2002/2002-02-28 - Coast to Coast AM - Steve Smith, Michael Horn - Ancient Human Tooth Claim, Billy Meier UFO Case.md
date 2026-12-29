@@ -683,7 +683,13 @@ He said it's one thing to create something that sounds like the recorders, but a
 Here you can also hear a little bit of wind in the microphone.
 
 [01:06:02] Michael Horn:  
-Yes, he was outside. Yeah, obviously. There was a Jim Dilettoso went and got another independent verification from the United States Navy Sonar Sound Lab, and the guy there, Mr. Robin Shellman, said the equipment was set up to analyze for 50 or 60 hertz line frequencies, which are common electrical outlets. Meier could not have used any electrical AC source to produce the sounds. If the device that generates the sounds were an electric motor or machine, the line frequencies would be evident, but none were detected. It goes on and on. There's an analysis, you know, more about how this is just too unusual for a guy, a farmer out in the field with a cassette recorder to come come out with. So this really is presented. Look, people can research this and find out all this evaluation that was done before 1987 that really showed that this was authentic, and that was very troublesome because the content of the conversations disturbed a lot of people.
+Yes, he was outside.
+
+[01:06:04] Art Bell:  
+Yeah, obviously.
+
+[01:06:04] Michael Horn:  
+There was a Jim Dilettoso went and got another independent verification from the United States Navy Sonar Sound Lab, and the guy there, Mr. Robin Shellman, said the equipment was set up to analyze for 50 or 60 hertz line frequencies, which are common electrical outlets. Meier could not have used any electrical AC source to produce the sounds. If the device that generates the sounds were an electric motor or machine, the line frequencies would be evident, but none were detected. It goes on and on. There's an analysis, you know, more about how this is just too unusual for a guy, a farmer out in the field with a cassette recorder to come come out with. So this really is presented. Look, people can research this and find out all this evaluation that was done before 1987 that really showed that this was authentic, and that was very troublesome because the content of the conversations disturbed a lot of people.
 
 [01:07:01] Art Bell:  
 Yeah, I hear you. All right, now before we get to that, on my site right now, people will go to my site, `artbell.com`, click on Program Tonight's Guest Info. You'll see the name Steve Smith. Steve, there are a number of. Well, first of all, we've got the MPEG-3 audio clip if people would like to download it for themselves. On thank you very much for that. Then there are several websites listed. Where would somebody see the best Billy Meier photographs?
@@ -1312,7 +1318,7 @@ They said it would have taken seven to eight minutes, and would have been it wou
 Ah, we do.
 
 [01:50:49] Michael Horn:  
-So the other thing, just to sort of get the last two in for you, destroying you know, deconstructing dams, huge dams, because they do contribute to earthquakes, as do the building of concentrated cities with immense concentrations of skyscrapers and other things. We are not yet aware of how we imbalance.
+So the other thing, just to sort of get the last two in for you, destroying you know, deconstructing dams, huge dams, because they do contribute to earthquakes, as do the building of concentrated cities with immense concentrations of skyscrapers and other things. We are not yet aware of how we imbalance the place.
 
 [01:51:07] Art Bell:  
 Yeah, but how about this? Hydroelectric power is one of the cleanest forms of production of energy that we have, and the stuff, the other stuff they're talking about that emits all these gases and is getting us into so much damn trouble. I mean, I don't know whether they mention that or not, but to disassemble the hydroelectric dams would be to take away one of the cleanest forms of energy.

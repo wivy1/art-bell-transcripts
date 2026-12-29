@@ -98,7 +98,13 @@ Hey, good evening, Art. I got two things today. First off, I'd like to be someon
 Thank you.
 
 [00:37:32] Caller 5 (Chris):  
-Second off, what you were talking about at the start of the show with the increased amount of UFOs being seen over the skies of Iran. Yes. One of the fellows that I know you've talked to a few times on your show is Dr. Steven Greer from the Disclosure Project.
+Second off, what you were talking about at the start of the show with the increased amount of UFOs being seen over the skies of Iran.
+
+[00:37:41] Art Bell:  
+Yes.
+
+[00:37:42] Caller 5 (Chris):  
+One of the fellows that I know you've talked to a few times on your show is Dr. Steven Greer from the Disclosure Project.
 
 [00:37:49] Art Bell:  
 Of course.
@@ -468,10 +474,10 @@ Yeah, well, the animal rights activist probably wouldn't let him get away with h
 Not today, no.
 
 [01:24:23] Charles Seife:  
-But so the idea was that you could have a living cat and a dead cat at the same time. Until you actually measure the cat and look at it, it is in this weird state of superposition between living and dead, and it's the act of measurement, according to the laws of quantum theory, which causes it to choose to be alive or dead. In the parallel universes view, you've got this living cat and the dead cat in two separate universes, kind of stuck together, and so it's living and dead at the same time. And the act of measurement separates those sheets. And in one universe you've got a living cat, and the other universe you've got a dead cat. So it's the act of measurement that separates those universes and the cat. It seems to us the cat you've got the superposition of cat living, cat dead, and the act of measurement causes it to choose. But in fact, it's really just separating these two sheets which were stuck together, and the superposition ends. So I mean, this seems a little complicated, but the idea of these parallel universes stuck together gets rid of all of the problems of superposition. Schrödinger's cat makes sense. Spooky action at a distance makes sense. And all you need to accept is the idea of parallel universes. That's a lot to swallow, and a lot of scientists are having trouble doing it.
+But so the idea was that you could have a living cat and a dead cat at the same time. Until you actually measure the cat and look at it, it is in this weird state of superposition between living and dead, and it's the act of measurement, according to the laws of quantum theory, which causes it to choose to be alive or dead. In the parallel universes view, you've got this living cat and the dead cat in two separate universes, kind of stuck together, and so it's living and dead at the same time. And the act of measurement separates those sheets. And in one universe you've got a living cat, and the other universe you've got a dead cat. So it's the act of measurement that separates those universes and the cat. It seems to us the cat you've got the superposition of cat living, cat dead, and the act of measurement causes it to choose. But in fact, it's really just separating these two sheets which were stuck together, and the superposition ends. So I mean, this seems a little complicated, but the idea of these parallel universes stuck together gets rid of all of the problems of superposition. Schrödinger's cat makes sense. Spooky action at a distance makes sense. And all you need to accept is the idea of parallel universes. That's a lot to swallow, and a lot of scientists are having trouble doing it. But believe it or not, you've got a growing number in the scientific community who believe in parallel universes.
 
-[01:25:49] Art Bell:  
-But believe it or not, you've got a growing number in the scientific community who believe. Oh yes, that are. Oh yes, indeed. A lot of theoretical physicists are beginning to jump on that. Although there is some recent critics mounting on the whole subject of parallel universes. Right.
+[01:25:54] Art Bell:  
+Oh yes, that are- Oh yes, indeed. A lot of theoretical physicists are beginning to jump on that. Although there is some recent critics mounting on the whole subject of parallel universes. Right.
 
 [01:26:08] Charles Seife:  
 Not just parallel universes, but string theory in general.
@@ -522,7 +528,13 @@ I tend to believe it does, but there's no way to know. I think it could be that 
 So you've sort of ruled out immortality or the continuation of consciousness after physical death. I haven't ruled it out yet, and based on everything you said early in the show, particularly when you consider other universes, who's to say that that information doesn't continue in some sort of coherent form in another universe?
 
 [01:32:16] Charles Seife:  
-It's in another universe. It may well be there. I mean, you might be immortal in one of these universes. Exactly. You know, one of the things, one of the laws of information is that the universe is trying very hard to dissipate it. This is the law of entropy. That if there's information stored in a packet, the universe is trying very hard to spread out that information, destroy it. And how we avoid this universe's destructive influences by energy we consume.
+It's in another universe. It may well be there. I mean, you might be immortal in one of these universes.
+
+[01:32:23] Art Bell:  
+Exactly.
+
+[01:32:23] Charles Seife:  
+But, you know, one of the things, one of the laws of information is that the universe is trying very hard to dissipate it. This is the law of entropy. That if there's information stored in a packet, the universe is trying very hard to spread out that information, destroy it. And how we avoid this universe's destructive influences by energy we consume.
 
 [01:32:46] Art Bell:  
 Stay away from black holes.

@@ -1106,7 +1106,7 @@ I had a laser operation last time. I had a hernia, and the doctor pulled it down
 Well, I'm glad to have cleared that up because they were using that to discredit you.
 
 [02:17:09] Philip J. Corso:  
-Yeah, they did. But they've been asking, they have so much good material they never use. I can understand that, but that's their business. They're in the business, and not so they were free to use what they did.
+Yeah, they did. But they've been asking, they have so much good material they never use. I can understand that, but that's their business. They're in the business and I'm not, so they were free to use what they did.
 
 [02:17:20] Art Bell:  
 Were you also when you got to see the interview, sir? After it was all done, and when it aired, were you surprised at what did not air?

@@ -208,7 +208,13 @@ Exactly. Well, I drive a truck. It's worth about $100,000, and they'd probably s
 They put a chain around it so you couldn't open the door. All right. Thank you very much for the call. 87¢. People are obviously beginning to sit down and do their taxes. I got another one over here, and I'll read you here in a bit. But I find that at about this time of year, I begin encountering very unhappy people as they begin to do their taxes. First-time caller line, you're on the air.
 
 [00:30:56] Caller 4 (Victor):  
-Hi, Art. Hello. This is Victor. Call will I know?
+Hi, Art.
+
+[00:30:57] Art Bell:  
+Hello.
+
+[00:30:57] Caller 4 (Victor):  
+This is Victor, uh, Caldwell, Idaho.
 
 [00:30:59] Art Bell:  
 Hi, Victor.
@@ -1313,13 +1319,25 @@ It was later on this afternoon.
 Well, I'll get it in the morning then. Thank you very much. I'll look forward to that. One world, one card. Healthcare for all. Charge to Uncle Sam. Yes, siree, sir. Sounds like a good idea. Implementation to begin after Marlon Brando's genome revision. Wildcard line, you're on the air. Hello.
 
 [01:31:51] Caller 22 (Russ):  
-Hi, Art. Hello. This is Russ in Los Angeles.
+Hi, Art.
+
+[01:31:52] Art Bell:  
+Hello.
+
+[01:31:53] Caller 22 (Russ):  
+This is Russ in Los Angeles.
 
 [01:31:54] Art Bell:  
 Yes.
 
 [01:31:55] Caller 22 (Russ):  
-You know, I want to talk a little bit about Ron Brown. Okay. And you know, a lot of people are praising him and saying he ran a great Commerce Department. Well, he ran the Commerce Department like a candy store for Clinton's special interests and his campaign people. So if you were, you know, if you were a big-time contributor to Clinton or a big supporter, you know, and you had a nice business going, there's a good chance Ron could take you over to a foreign country in a taxpayer, you know,
+You know, I wanted to talk a little bit about Ron Brown.
+
+[01:31:59] Art Bell:  
+Okay.
+
+[01:31:59] Caller 22 (Russ):  
+And, um, you know, a lot of people are praising him and saying he ran a great Commerce Department. Well, he ran the Commerce Department like a candy store for Clinton's special interests and his campaign people. So if you were, you know, if you were a big-time contributor to Clinton or a big supporter, you know, and you had a nice business going, there's a good chance Ron could take you over to a foreign country in a taxpayer, you know,
 
 [01:32:28] Art Bell:  
 No doubt,
@@ -1535,13 +1553,13 @@ Hi, Art. Jim from Ewa Beach.
 Hi, Jim Ewa Beach, Hawaii. Yes, sir.
 
 [01:50:19] Caller 27 (Jim):  
-Yeah, how you doing?
+Yeah, how you doing tonight?
 
 [01:50:19] Art Bell:  
 I'm fine.
 
 [01:50:20] Caller 27 (Jim):  
-Oh, good here. Hey, you were talking about how you were getting scared that you and Charlie were starting to agree on more more things.
+Oh, good to hear it. Hey, you were talking about how you were getting scared that you and Charlie were starting to agree on more more things.
 
 [01:50:28] Art Bell:  
 Yeah,

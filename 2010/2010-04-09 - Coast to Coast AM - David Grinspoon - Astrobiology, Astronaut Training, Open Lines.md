@@ -226,7 +226,7 @@ All right, all right. Doctor, break-
 attention to.
 
 [00:40:27] Art Bell:  
-Break point. We've got a break right here. Hold tight, Dave. Look, you know, if aliens are deciding whether or not to squish us based on watching our television, I say to you, prepare to be squished. From Manila in the Philippines, I'm Art Bell. It is. We own the night. We own the night.
+Break point. We've got a break right here. Hold tight, Dave. Look, you know, if aliens are deciding whether or not to squish us based on watching our television, I say to you, prepare to be squished. From Manila in the Philippines, I'm Art Bell. We own the night. We own the night.
 
 [00:40:49] Art Bell:  
 Good morning, everybody. My guest is Professor David Grinspoon, and among other things, Professor Grinspoon has just gone through training to be an astronaut. That's right, to be an astronaut, and he'll be participating in private low Earth orbit missions. And I, you know, I've wondered for a long time what it's like to train to be an astronaut. In this next hour, among other things, we're going to find out. Stay right there.
@@ -754,13 +754,13 @@ Again, that brings me back to, and I hate to bring up Brookings, but the Brookin
 Oh, now there's an idea that maybe there would be a specific piece of the information content, in fact, that the first message would contain, that the people who receive that message would say, not "Let's hide it because we want to hide the fact that there's aliens," but they would learn something specific that they would say, "This is knowledge that the general public shouldn't have."
 
 [01:58:28] Art Bell:  
-Well, exactly.
+Well, exactly. There you go.
 
-[01:58:30] David Grinspoon:  
-There you go.
+[01:58:29] David Grinspoon:  
+That's an interesting kind of wrinkle. I like that. We should, we should write a novel.
 
-[01:58:31] Art Bell:  
-I like that. Okay. Well, if you, okay, if you like that, then in fact, if the information, if contact occurred, and the information was that we were, in fact, seeded, and these were the seeders coming back to check on us, you would not release that information?
+[01:58:32] Art Bell:  
+Okay. Well, if you, okay, if you like that, then in fact, if the information, if contact occurred, and the information was that we were, in fact, seeded, and these were the seeders coming back to check on us, you would not release that information?
 
 [01:58:49] David Grinspoon:  
 I'm not saying that. I'd say the notion just struck me that, wow, what if there was some specific content that you didn't want people to know that would change the morality. But if you're asking me specifically, if I learned that we had been seeded, would I hide that?

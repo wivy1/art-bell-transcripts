@@ -365,10 +365,10 @@ Yes, or download Sarah Michelle Gellar now.
 That's right.
 
 [00:38:34] Sean David Morton:  
-But this is going to be- it's going to have a lot to do with you know the Internet police that are going to be protecting primarily intellectual properties. Of course, China is the largest violator of most of this. Also, I mean, the Internet is going to go interplanetary, even intergalactic. Back in April of 2000, NASA demonstrated that it could actually use standard Internet protocols to communicate with orbiting spacecraft, just like any other node on the internet. So engineers over at NASA Goddard Space Flight Test successfully contacted UoSAT-12 spacecraft through a ground station in Surrey, England, using internet, what they call ping packets. And the project is actually called Operating Missions as Nodes on the Internet, which is OMNI is actually the abbreviation for it. It was the first time that a spacecraft has ever been actually accessed through an internet address. So one of the big things that we're going to see is we'll actually see internet websites as or domain names, dot Earth, dot Jupiter, dot Moon,
+But this is going to be- it's going to have a lot to do with you know the Internet police that are going to be protecting primarily intellectual properties. Of course, China is the largest violator of most of this. Also, I mean, the Internet is going to go interplanetary, even intergalactic. Back in April of 2000, NASA demonstrated that it could actually use standard Internet protocols to communicate with orbiting spacecraft, just like any other node on the internet. So engineers over at NASA Goddard Space Flight Test successfully contacted UoSAT-12 spacecraft through a ground station in Surrey, England, using internet, what they call ping packets. And the project is actually called Operating Missions as Nodes on the Internet, which is OMNI is actually the abbreviation for it. It was the first time that a spacecraft has ever been actually accessed through an internet address. So one of the big things that we're going to see is we'll actually see internet websites as or domain names, dot Earth, dot Jupiter, dot Moon, dot Mars.
 
-[00:39:38] Art Bell:  
-Dot Mars. Oh, really?
+[00:39:39] Art Bell:  
+Oh, really?
 
 [00:39:40] Sean David Morton:  
 So that'll be kind of interesting.
@@ -641,10 +641,10 @@ The Nasdaq will recover this year, and I do believe that by October of this year
 Fair enough, I like public predictions.
 
 [00:57:43] Sean David Morton:  
-Okay, here we go. So here's here it is. I just read this one as of February 19th, which is when the prediction was made and printed in the newsletter 2001. The Nasdaq was at 2,346. Of course, it's down to I don't know what it's today 22 something, and the Dow Jones was at 10,715. So here we go. The Nasdaq will continue to a downward trend in the next six weeks through late March to early April. The bottom of this projected wave will be around April 5th to the 17th 2001 at 1,789.69. At this point, one of two things will happen. I already explained that one. Yeah.
+Okay, here we go. So here's here it is. I just read this one as of February 19th, which is when the prediction was made and printed in the newsletter 2001. The Nasdaq was at 2,346. Of course, it's down to I don't know what it's today 22 something, and the Dow Jones was at 10,715. So here we go. The Nasdaq will continue to a downward trend in the next six weeks through late March to early April. The bottom of this projected wave will be around April 5th to the 17th 2001 at 1,789.69. At this point, one of two things will happen. I already explained that one.
 
-[00:58:20] Art Bell:  
-The Dow Jones.
+[00:58:19] Art Bell:  
+Yeah. The Dow Jones.
 
 [00:58:21] Sean David Morton:  
 The floor cellar. All right. So here we go. Let me give you the Dow Jones. Dow Jones Industrial Average. It's a lot like the heartbeat of the nation, and when it has a heart attack, I literally feel it, and I focused a lot more on the Dow Jones than I have the Nasdaq because I thought that you know that most people would see that the Nasdaq you know that Yahoo just was not worth as much as Texaco and it was just sort of you know billions but billions of puffs of hot air. But as I said, I think the Dow will turn to Wow in the next few months, and that old economy industries, specifically defense and financial stocks, should return it to the lofty territory of the upper half of about you know of the 11,000 range.

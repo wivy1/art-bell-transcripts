@@ -1324,7 +1324,13 @@ Right.
 Marriage is the very basis of the society. I mean, faith that's the foundation. Is the is the family structure? I mean, we're right. Marriage is critical to what the society defines itself as.
 
 [01:49:56] Caller 18 (Max):  
-But what about? And I'll just say, my speaking as a gay person, my individual rights to also experience a loving quote unquote marriage with someone of my same sex and experience and experience the benefits of that, such as like if if my partner is in the hospital, and you know, and and I want access to him, and then they're going to tell me no. Only his, you know, his married. And if the government defines marriage as a man and a woman, then only his wife and family are going to be allowed, and so I'm not going to be allowed access to that person who I could have loved and cared for for many years, but just because it doesn't fit into what you say or what society says is marriage, and what has the right to be called marriage, then I'm losing that benefit of a relationship and of Experiencing the same things that that you experience,
+But what about? And I'll just say, my speaking as a gay person, my individual rights to also experience a loving quote unquote marriage with someone of my same sex-
+
+[01:50:09] Caller 19 (Cheryl):  
+Well, I believe you have that.
+
+[01:50:10] Caller 18 (Max):  
+And experience- and experience the benefits of that, such as like if if my partner is in the hospital, and you know, and and I want access to him, and then they're going to tell me no. Only his, you know, his married. And if the government defines marriage as a man and a woman, then only his wife and family are going to be allowed, and so I'm not going to be allowed access to that person who I could have loved and cared for for many years, but just because it doesn't fit into what you say or what society says is marriage, and what has the right to be called marriage, then I'm losing that benefit of a relationship and of Experiencing the same things that that you experience,
 
 [01:51:03] Caller 19 (Cheryl):  
 Right? And well, I agree with you that you should have every right to be that part. You know, if you're that chosen person to be there, that number one person in someone's life, I think that those changes could be affected in other ways than just embracing the concept of gay marriage. I mean, it's almost like you can, you know, there can be those kind of legalities can be changed without just accepting the fact that this minority, very small minority of you know, of marriage is going to be accepted.

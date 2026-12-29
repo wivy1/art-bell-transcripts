@@ -1356,7 +1356,13 @@ You've got your radio on, don't you? Turn your radio off.
 Is this Art?
 
 [01:26:04] Art Bell (recording):  
-Yes, it is. Extinguish your radio, please. Yes, thank you. Yes, turn your radio off.
+Yes, it is. Extinguish your radio, please.
+
+[01:26:06] Caller 10 (recording):  
+Okay, just a second.
+
+[01:26:08] Art Bell (recording):  
+Yes, turn your radio off.
 
 [01:26:09] Caller 10 (recording):  
 Who's this?
@@ -1962,10 +1968,10 @@ Well, I just know it really happened. Rhonda in Texas asks this. Apparently, the
 Well, what Cayce had a, what we were looking at is the bed is a part of an eight-step program. Okay, it's part of an eight-step program that when I went through the second near-death experience, I had the panoramic life review, went through the tunnel, had the panoramic life review. I had done better because being a hospice volunteer, I could go. Two things could happen. I could go and be at the bedside of people I knew I could help because I had found a new value of myself from the panoramic life review.
 
 [02:07:24] Art Bell:  
-Sure.
+Sure. Sure.
 
 [02:07:24] Dannion Brinkley:  
-Sure. And I could make the most difference and accomplish the most for the reason I lived at the bedside, but it was also to be able to study and learn and know how to make the centers the best thing that I could do. Watching the visions, but you know, it's just been a one-trick pony, and I want to get this job done. So, being at the bedside and watching this, I knew from the second near-death experience how I'd improved myself. I never thought I'd have a third one, Art, but how it improved to refine the centers by looking at in the boxes of knowledge the advancements in medicine.
+And I could make the most difference and accomplish the most for the reason I lived at the bedside, but it was also to be able to study and learn and know how to make the centers the best thing that I could do. Watching the visions, but you know, it's just been a one-trick pony, and I want to get this job done. So, being at the bedside and watching this, I knew from the second near-death experience how I'd improved myself. I never thought I'd have a third one, Art, but how it improved to refine the centers by looking at in the boxes of knowledge the advancements in medicine.
 
 [02:08:05] Art Bell:  
 Well, you obviously had a mission, and

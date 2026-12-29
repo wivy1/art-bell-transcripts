@@ -554,7 +554,7 @@ Yes.
 Well, first off, I remember hearing a blip about this maybe five years ago about possibly in the near future an ice age, and I was in a geology class at the time, and I had asked the professor about this, and he told me that there was no way possible that an ice age could come on this quick. But that was him. Well. Now, now I'm listening to your stuff.
 
 [00:34:28] Art Bell:  
-Okay. Well, now see, there is this thing about woolly mammoths? Now, woolly mammoths were big, old, hairy beasts, you know. Really, I mean, just beyond anything that even would play in the NFL. They're big beasts, and they were found frozen in place with little green things, buttercups, in their frozen, stiff mouths. You see, now that meant that these monsters were in an instant frozen and remained frozen. I might add, for thousands and thousands of years. That would appear to be irrefutable proof that the climate can change that way. Just ask the mammoth.
+Okay. Well, now see, there is this thing about woolly mammoths? Now, woolly mammoths were big, old, hairy beasts, you know. Really, I mean, just beyond anything that even would play in the NFL. They're big beasts, and they were found frozen in place with little green things and buttercups in their frozen, stiff mouths. You see, now that meant that these monsters were in an instant frozen and remained frozen. I might add, for thousands and thousands of years. That would appear to be irrefutable proof that the climate can change that way. Just ask the mammoth.
 
 [00:35:15] Caller 9 (Adam):  
 Right. I also have one more question.
@@ -1340,7 +1340,7 @@ Oh, without question. And in some way, you know, obviously, it's not. It's a ver
 Wouldn't some of that take the edge off your hiking?
 
 [01:15:03] Robert Zimmerman:  
-You know, we're a tool-bearing species. You come up with the solution and you solve it, and then whoa, go do it.
+Technology is- You know, we're a tool-bearing species. You come up with the solution and you solve it, and then whoa, go do it.
 
 [01:15:08] Art Bell:  
 Yes.

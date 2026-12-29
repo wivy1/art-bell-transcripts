@@ -1019,9 +1019,15 @@ Okay, John, I appreciate the call. I don't know what that maybe that was the Ame
 How you doing, Art? I've been listening to you for about 10 years now. I was an over-the-road truck driver for a while, various other jobs, and I was curious. You may have told the audience, but I don't think I ever heard. How did Father Martin actually die? Was it in an exorcism?
 
 [02:25:11] Art Bell:  
-No. No.
+No.
 
 [02:25:12] Caller 16 (Jim):  
+No?
+
+[02:25:13] Art Bell:  
+No, it was not.
+
+[02:25:13] Caller 16 (Jim):  
 Have you ever released that?
 
 [02:25:14] Art Bell:  

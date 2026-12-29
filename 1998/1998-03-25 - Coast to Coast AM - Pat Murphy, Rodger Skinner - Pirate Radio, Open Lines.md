@@ -3015,10 +3015,10 @@ You mean that's the subject?
 That's it. That's the subject of it. There's a station called Happy Hanukkah, which talks only about Hanukkah, usually only hear that in December.
 
 [02:27:03] Art Bell:  
-Oh no!
+Oh, no kidding.
 
 [02:27:04] Pat Murphy:  
-Station KOLD, which is an oldies kind of a station, a big band type thing. There's KNS Cannabis Radio, which is put on by the California Cooperative of Growers that talks about the wonders of marijuana.
+Station KOLD, which is an oldies kind of a station, a big band type thing. There's KNBS Cannabis Radio, which is put on by the California Cooperative of Growers that talks about the wonders of marijuana.
 
 [02:27:20] Art Bell:  
 Yes.

@@ -1816,7 +1816,13 @@ Yes. Delineating delineating the difference between north and true north.
 Exactly.
 
 [02:14:14] Art Bell:  
-Yes. Yes.
+Yes.
+
+[02:14:14] Caller 31 (Paul):  
+Exactly.
+
+[02:14:15] Art Bell:  
+Yes.
 
 [02:14:16] Caller 31 (Paul):  
 The magnetic axis revolves about the true axis in a wide circle, and it has a period of 26,000 years.
@@ -2371,13 +2377,13 @@ Well, one other question: How do you think? What do you think of it? Guilty or n
 Are you asking me how I think the trial will come out, or whether I think he's guilty? Both. I think the trial will be a mistrial or a hung jury, and I think he's guilty. I agree. Thanks for the call, sir. Take care, Charleston, South Carolina, west of the Rockies. You're on the air. Hi. Hello there.
 
 [02:35:41] Caller 40:  
-Hello.
+Hello, is this
 
 [02:35:42] Art Bell:  
-Yes,
+Yes.
 
 [02:35:42] Caller 40:  
-Mr. Bell.
+Mr. Bell?
 
 [02:35:43] Art Bell:  
 It is. Yes.

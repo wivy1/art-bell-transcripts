@@ -100,7 +100,13 @@ When did a president? Wait a minute. Hold on. When did a president ever mention 
 Oh, after 9/11.
 
 [00:09:50] Art Bell:  
-I know. What did he say? Well, I never heard that.
+I know. What did he say?
+
+[00:09:51] Caller 2:  
+Well, uh-
+
+[00:09:52] Art Bell:  
+I never heard that.
 
 [00:09:53] Caller 2:  
 Oh no! Wow! I can't believe that he mentioned about a shadow government, behind the scenes, a shadow government in the United States. It blew me away hearing him say shadow government.
@@ -1402,7 +1408,13 @@ All right, you answered the question. Thank you. I wanted to know how you came u
 Hello.
 
 [00:58:20] Art Bell:  
-Hello. Hello.
+Hello.
+
+[00:58:21] Caller 22 (Michael):  
+Hello.
+
+[00:58:22] Art Bell:  
+Hello.
 
 [00:58:22] Caller 22 (Michael):  
 Yes. Hello, Mr. Art Bell, and first of all, Happy New Year to you and your family.
@@ -2935,7 +2947,13 @@ Yeah, I am. I don't know. I think they, I really feel that they have a really go
 I want to believe that. I yeah. I but see, I don't believe all the way down your road, but I do want to believe. Thank you very much. And by the way, you're recorded as number 89. I want to believe that we've got a handle on it, and as ever so slight evidence of that, I would indicate so far so good tonight. I hope that I'm not slapped in the face with some horrible headline in the morning, but so far so good. We've gone through the Christmas holiday and early into the new year, very early, without incident. There's still you know the Rose Bowl parade, and I guess then the holiday sort of finishes right, and we got through it, which is a good sign, in my opinion. And if Al Qaeda really was stronger, as was suggested by an earlier caller, then I think something else would have happened by now. But I could be horribly wrong. East of the Rockies, you're on the air. Hi.
 
 [02:14:27] Caller 45 (Keith):  
-Yes, hello, Art. Hi. It's Keith in Ontario.
+Yes, hello, Art.
+
+[02:14:28] Art Bell:  
+Hi.
+
+[02:14:28] Caller 45 (Keith):  
+It's Keith in Ontario.
 
 [02:14:29] Art Bell:  
 Hey, Keith.

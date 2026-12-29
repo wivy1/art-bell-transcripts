@@ -467,10 +467,16 @@ All right. What did you? Where are you?
 I'm in Mount Juliet, Tennessee.
 
 [00:37:17] Art Bell:  
-All right. Okay.
+All right.
 
 [00:37:17] Caller 7:  
-It's Saturday night. I was outside on the front porch smoking a cigarette. Yes. And I just looked up and I saw this black object. It was huge. I mean, it was really big.
+Okay. It's Saturday night. I was outside on the front porch smoking a cigarette.
+
+[00:37:23] Art Bell:  
+Yes.
+
+[00:37:23] Caller 7:  
+And I just looked up and I saw this black object. It was huge. I mean, it was really big.
 
 [00:37:31] Art Bell:  
 Could you discern the shape?
