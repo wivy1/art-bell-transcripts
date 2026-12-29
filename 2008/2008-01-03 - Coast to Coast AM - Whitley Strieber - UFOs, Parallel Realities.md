@@ -158,7 +158,13 @@ Yeah, yeah.
 And-
 
 [00:19:03] Art Bell:  
-There was an article in an Idaho paper, sir, that was the most definitive list of things, and they found all kinds of awful things: viruses and human blood, and oh God, it went on and on. I don't. I think it was the Idaho. I have to. I'm sorry, I can't recall exactly right now.
+There was an article in an Idaho paper, sir, that was the most definitive list of things, and they found all kinds of awful things: viruses and human blood, and oh God, it went on and on.
+
+[00:19:17] Caller 2 (Larry):  
+Hmm.
+
+[00:19:18] Art Bell:  
+I don't. I think it was the Idaho. I'll have to- I'm sorry, I can't recall exactly right now.
 
 [00:19:23] Caller 2 (Larry):  
 It was. Yeah, it was an Idaho newspaper. I remember.

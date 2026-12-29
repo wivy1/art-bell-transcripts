@@ -117,7 +117,13 @@ Too tame?
 Yeah.
 
 [00:26:57] Caller 2 (Sharky):  
-My goodness. Well, he wasn't tame in the last GOP debates, but I like that. That's refreshing. One thing, though, I don't understand is a lot of people they criticize Trump so, so, so much, but meanwhile they know so little about politics.
+My goodness. Well, he wasn't tame in the last GOP debates, but I like that. That's refreshing.
+
+[00:27:03] Art Bell:  
+Yeah.
+
+[00:27:03] Caller 2 (Sharky):  
+One thing, though, I don't understand is a lot of people they criticize Trump so, so, so much, but meanwhile they know so little about politics.
 
 [00:27:12] Art Bell:  
 Is he getting criticism, really?
@@ -1603,7 +1609,7 @@ So then, so what you're basically doing is raising prices on some consumer goods
 I know to do that. I know.
 
 [01:47:42] Caller 22:  
-I'm not a rich person myself, but Trump is playing everybody for a sucker. I don't think he can win, but if he does win, I just can't wait for all the promises that will not be fulfilled because the American presidency is an dictatorship, and Donald Trump doesn't know what he wants to do either. I honestly think in other circumstances he could just as easily run as a Democrat, because if you look at a lot of what he says, he says he wants to repeal Obamacare, but he's for the individual mandate.
+I'm not a rich person myself, but Trump is playing everybody for a sucker. I don't think he can win, but if he does win, I just can't wait for all the promises that will not be fulfilled because the American presidency isn't a dictatorship, and Donald Trump doesn't know what he wants to do either. I honestly think in other circumstances he could just as easily run as a Democrat, because if you look at a lot of what he says, he says he wants to repeal Obamacare, but he's for the individual mandate.
 
 [01:48:05] Art Bell:  
 No, I'm with you, man.

@@ -971,7 +971,13 @@ And that is that's about ready to do it to us. So while we're fighting each othe
 And shot at by the sun. All right. Well, you know, I'll give you this, Ed. You have been absolutely consistent over the years. You haven't forgotten things you've said. You haven't modified things you've said. You continue to say exactly the same things, and so you get credit from me for that. You're very, very, very consistent.
 
 [01:15:18] Edward A. Dames:  
-Well, let me go. Let me remind you of one more thing, and that is this. We've used technical remote viewing, my teams, over the years, to look at some biblical ideas. One of them has been the mark of the beast, in terms of Christianity. This mark of the beast, a very interesting thing, because as you know now, the need for there's one thing that we can't avoid in this situation, Art. It's going to be almost impossible, and that's a national ID system. Really. We have to close our borders. At least in the United States, we must have an ID for every man, woman, and child. We must.
+Well, let me go. Let me remind you of one more thing, and that is this. We've used technical remote viewing, my teams, over the years, to look at some biblical ideas. One of them has been the mark of the beast, in terms of Christianity. This mark of the beast, a very interesting thing, because as you know now, the need for there's one thing that we can't avoid in this situation, Art. It's going to be almost impossible, and that's a national ID system.
+
+[01:15:51] Art Bell:  
+Really.
+
+[01:15:51] Edward A. Dames:  
+We have to close our borders. At least in the United States, we must have an ID for every man, woman, and child. We must.
 
 [01:16:00] Art Bell:  
 Oh, they're talking about it now, Ed.
@@ -1232,7 +1238,13 @@ Yeah, no, no, no. It would incapacitate a lot in industrially. It would incapaci
 Well,
 
 [01:37:58] Edward A. Dames:  
-But it would scare many, many more people. Sure. Cause extreme paranoia and panic.
+But it would scare many, many more people.
+
+[01:38:02] Art Bell:  
+Sure.
+
+[01:38:02] Edward A. Dames:  
+It would cause extreme paranoia and panic.
 
 [01:38:06] Art Bell:  
 Well, that's what terrorists do.
@@ -1289,7 +1301,13 @@ Yeah, it's you have to take a break, and this is a good thing to take a break wi
 Man-made?
 
 [01:45:34] Edward A. Dames:  
-Yes, man-made pyramids. They're raised a little bit on a platform, but they're very large, and they are definitely man-made pyramids. So we know that we're dealing with a sunken city, right? Or sunken structures. Yes. We wanted to gain some insight before National Geographic began to explore this, as to who these people were, who built this, and using the techniques and methods that we teach, we were able to establish that there is a connection, interestingly, with the Nazca lines in Peru and Lake Titicaca. That in the past, this particular, I won't call it a city necessarily, but this particular complex was associated with the same people that laid out the Nazca lines, and were living in the area of Lake Titicaca. So we have established, as far as we're concerned, some connectivity between those two sites, but we weren't we were preempted, of course, overcome by events, so we weren't able to continue our studies.
+Yes, man-made pyramids. They're raised a little bit on a platform, but they're very large, and they are definitely man-made pyramids. So we know that we're dealing with a sunken city, right? Or sunken structures.
+
+[01:45:50] Art Bell:  
+Yes.
+
+[01:45:50] Edward A. Dames:  
+We wanted to gain some insight before National Geographic began to explore this, as to who these people were, who built this, and using the techniques and methods that we teach, we were able to establish that there is a connection, interestingly, with the Nazca lines in Peru and Lake Titicaca. That in the past, this particular, I won't call it a city necessarily, but this particular complex was associated with the same people that laid out the Nazca lines, and were living in the area of Lake Titicaca. So we have established, as far as we're concerned, some connectivity between those two sites, but we weren't we were preempted, of course, overcome by events, so we weren't able to continue our studies.
 
 [01:46:42] Art Bell:  
 Yes, weren't we all?

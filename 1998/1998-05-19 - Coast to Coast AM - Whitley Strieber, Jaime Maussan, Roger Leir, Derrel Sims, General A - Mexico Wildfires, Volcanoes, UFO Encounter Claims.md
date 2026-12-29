@@ -1647,7 +1647,13 @@ I, you know, I don't know what to make of that. I just have to wait and see. Tha
 Yeah.
 
 [02:27:30] Caller 7 (Eric):  
-We first we heard it was poor, misguided farmers burning their lands. Yes. Then I also heard supposedly drug dealers supposedly starting them to divert, you know, Mexican officials. Now, this I kind of wonder frankly if there isn't some burning of the rainforest down there because that is exactly what was happening in Indonesia, and Indonesia was putting out garbage about, oh, it's just El Nino, it's just El Nino, it's just El Nino. So I just wonder.
+We first we heard it was poor, misguided farmers burning their lands.
+
+[02:27:35] Art Bell:  
+Yes.
+
+[02:27:36] Caller 7 (Eric):  
+Then I also heard supposedly drug dealers supposedly starting them to divert, you know, Mexican officials. Now, this I kind of wonder frankly if there isn't some burning of the rainforest down there because that is exactly what was happening in Indonesia, and Indonesia was putting out garbage about, oh, it's just El Nino, it's just El Nino, it's just El Nino. So I just wonder.
 
 [02:28:04] Art Bell:  
 Well one thing that I'm beginning to get the sense of, and that is, whatever the answer is, we're sure as hell not getting the truth.
@@ -2067,7 +2073,19 @@ Well, suppose I had irrefutable evidence that there is no God, as you believe th
 Well, sure, it would bother me.
 
 [02:45:06] Art Bell:  
-Okay. Really? But. All right. Well, all right. Then I rest my case, and also my show is over, so I've got to go. But I'm going to give you the honors.
+Okay.
+
+[02:45:07] Caller 12 (Daryl):  
+Absolutely, but-
+
+[02:45:08] Art Bell:  
+All right. Well, all right. Then I rest my case, and also my show is over, so I've got to go.
+
+[02:45:14] Caller 12 (Daryl):  
+Well-
+
+[02:45:14] Art Bell:  
+But I'm going to give you the honors.
 
 [02:45:16] Caller 12 (Daryl):  
 Well, good night, America.

@@ -1247,7 +1247,19 @@ Oh no, because that house had to have his possessions alone when you walked in, 
 What is important though, and what I want to get from you is what you sensed finally in that house.
 
 [01:15:18] Mary Pascarella:  
-Okay, when you go up the stairs from the first stair to the seventh stair, there's about there's a cotton batting feeling, a feeling of wrapping, and it's as though the something terrible had happened on that stairwell, and that was the first sense of something not quite right. Going up the stairs to the sewing room, I walked in, and I've been blessed with an imagination or a mind that can see time. And there was a young woman in there, I'd say fifteen or sixteen, with long brown hair and parted in the middle. And if you remember those little muumuu dresses, they had the paisley things. Yes. And she was crying. And one of our jobs as one of my jobs is, if you see something that's misplaced, you try to place it back. So I started to say some prayers and said, "Go to the white light," because I knew that then I thought that was what the haunting was. And so I said, "Go to the white light," and at that point in time, it was as though the house did not want that soul released, and you started to feel pressures and anger. And then when you walk out to the hallway, I felt that I had given her the white light, and she had gone in my mind.
+Okay, when you go up the stairs from the first stair to the seventh stair, there's about there's a cotton batting feeling, a feeling of wrapping, and it's as though the something terrible had happened on that stairwell, and that was the first sense of something not quite right. Going up the stairs to the sewing room, I walked in, and I've been blessed with an imagination or a mind that can see time. And there was a young woman in there, I'd say fifteen or sixteen, with long brown hair and parted in the middle. And if you remember those little muumuu dresses,
+
+[01:16:02] Art Bell:  
+Oh, of course. Yes.
+
+[01:16:02] Mary Pascarella:  
+They had the paisley things.
+
+[01:16:04] Art Bell:  
+Yes.
+
+[01:16:04] Mary Pascarella:  
+And she was crying. And one of our jobs as one of my jobs is, if you see something that's misplaced, you try to place it back. So I started to say some prayers and said, "Go to the white light," because I knew that then I thought that was what the haunting was. And so I said, "Go to the white light," and at that point in time, it was as though the house did not want that soul released, and you started to feel pressures and anger. And then when you walk out to the hallway, I felt that I had given her the white light, and she had gone in my mind.
 
 [01:16:50] Art Bell:  
 But there was evil, real evil, in that house.

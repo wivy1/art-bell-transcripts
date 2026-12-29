@@ -617,10 +617,22 @@ Yeah, its orbit would be quite erratic, so it would pass close to the sun. It wo
 Yeah, I heard they're trying to take Pluto's planetary status away, by the way.
 
 [00:45:23] Michio Kaku:  
-Yeah. Well, there's something called the Kuiper Belt of comets that exists outside the orbit of Pluto, and beyond that, the Oort Cloud of comets. And we think that Pluto is actually more like a comet than it is a planet. It seems to be out of water and solid ice, in fact. And that's what comets are made out of. Comets are dirty snowballs, icebergs from out of space. And by the way, we're going to slam into a comet in the next few years.
+Yeah. Well, there's something called the Kuiper Belt of comets that exists outside the orbit of Pluto, and beyond that, the Oort Cloud of comets. And we think that Pluto is actually more like a comet than it is a planet. It seems to be out of water and solid ice, in fact. And that's what comets are made out of. Comets are dirty snowballs, icebergs from out of space. And by the way, we're going to slam into a comet
+
+[00:45:51] Art Bell:  
+Yes.
+
+[00:45:51] Michio Kaku:  
+in the next few years. You know that, right?
 
 [00:45:52] Art Bell:  
-I know. Oh yes, yes. They're calling it- They're swearing on a Bible, or no, probably not a Bible. They're swearing on some whatever field manual they hold sacred that they did not cook up the name Deep Impact, which is the project name from the movie.
+I know. Oh yes, yes. They're calling it- They're swearing on a Bible,
+
+[00:45:57] Michio Kaku:  
+Mm-hmm.
+
+[00:45:57] Art Bell:  
+or- or no, probably not a Bible. They're swearing on some whatever field manual they hold sacred that they did not cook up the name Deep Impact, which is the project name from the movie.
 
 [00:46:08] Michio Kaku:  
 That's right.
@@ -965,10 +977,10 @@ Well, you know, Clinton actually thought twice about it. You know, he actually a
 You have this memo?
 
 [01:03:31] Michio Kaku:  
-We have the memo. Yeah, Dr. Earl Budin of Los Angeles was the one who got this memo, and it's been circulated now on the internet, and you can actually read it.
+We have the memo. Yeah, Dr. Earl Budin of Los Angeles was the one who got this memo, and it's been circulated now on the internet, and you can actually read it, showing that-
 
 [01:03:41] Art Bell:  
-Where can we get this? I would like to get it up.
+Where- where can we get this? I would like to get it up.
 
 [01:03:44] Michio Kaku:  
 Yeah, I'll get the web page for you. I don't have it right in front of me.

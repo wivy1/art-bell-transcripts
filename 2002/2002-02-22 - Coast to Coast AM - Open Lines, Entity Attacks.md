@@ -343,7 +343,13 @@ Well, actually, you know, I'd come to a complete stop, and she, you know, I sat 
 Yes.
 
 [00:36:18] Caller 5 (Dustin):  
-To see if, you know, there were any other cars or anything around. Of course. And there was no one around. Whenever I looked back, she wasn't there.
+To see if, you know, there were any other cars or anything around.
+
+[00:36:21] Art Bell:  
+Of course.
+
+[00:36:21] Caller 5 (Dustin):  
+And there was no one around. Whenever I looked back, she wasn't there.
 
 [00:36:25] Art Bell:  
 Disappeared.
@@ -1111,7 +1117,13 @@ Yeah, but no, honestly, you came out here right, and what was weird about the fo
 No, sir, I am bereft of explanations for anything like that. Believe me, I just all I know is that I've opened lines for stories of this kind, and they're coming in nonstop. So something is going on in the world. What Father Malachi Martin said about the increase, the exponential increase in evil, obviously is true and is continuing. It'll be interesting to see where it goes, won't it?
 
 [01:13:03] Caller 12:  
-Yeah, definitely. But I just wanted to share that with you, Art, because it was real. I understand. It did scare me, and it happened numerous times. And I haven't felt it lately, but it was some weird force out there. I just wanted to share that with you.
+Yeah, definitely. But I just wanted to share that with you, Art, because it was real.
+
+[01:13:07] Art Bell:  
+I understand.
+
+[01:13:07] Caller 12:  
+Definitely, and it did scare me, and it happened numerous times. And I haven't felt it lately, but it was some weird force out there. I just wanted to share that with you.
 
 [01:13:15] Art Bell:  
 Appreciate the call, sir.
@@ -1345,7 +1357,13 @@ Yeah. So I relaxed, and as I relaxed, it let go. Whatever it was, let go. The bu
 Right.
 
 [01:22:00] Caller 16 (Dennis):  
-And then it just blended right back into the shadows in the hallway. Uh huh. And scary to say the least. I said to myself, I said, if this ever happens again, I'm going to find out what it is.
+And then it just blended right back into the shadows in the hallway.
+
+[01:22:04] Art Bell:  
+Huh.
+
+[01:22:05] Caller 16 (Dennis):  
+And scary to say the least. I said to myself, I said, if this ever happens again, I'm going to find out what it is.
 
 [01:22:15] Art Bell:  
 You know what you got to wonder, sir?
@@ -1621,10 +1639,16 @@ And label them plus and minus or love hate or whatever you want to label them.
 All right.
 
 [01:31:58] Caller 18:  
-Take one set down and take it away from the other set and talk to it once a day. Uh huh. And say I love you, give it good thoughts, blah blah blah. The other put it back in the windowsill so it gets sunlight. The other set give it all your resentments and hates and
+Take one set down and take it away from the other set and talk to it once a day.
+
+[01:32:03] Art Bell:  
+Uh-huh.
+
+[01:32:04] Caller 18:  
+And say I love you, give it good thoughts, blah blah blah. The other put it back in the windowsill so it gets sunlight. The other set give it all your resentments and hates and et cetera.
 
 [01:32:15] Art Bell:  
-Of it as a lousy, stinking, abysmal carrot that deserves nothing but plant death.
+Think of it as a lousy, stinking, abysmal carrot that deserves nothing but plant death.
 
 [01:32:21] Caller 18:  
 That's right.
@@ -2593,7 +2617,13 @@ And we've had some buttes around.
 Okay, but what did you see?
 
 [02:05:21] Caller 25:  
-Well, what I saw was I saw a huge cloud that was going across. Well, it wasn't a huge cloud. It was a, it was more of like a dissipated cloud. Yes. It was going across the sun.
+Well, what I saw was I saw a huge cloud that was going across. Well, it wasn't a huge cloud. It was a, it was more of like a dissipated cloud.
+
+[02:05:30] Art Bell:  
+Yes.
+
+[02:05:30] Caller 25:  
+It was going across the sun.
 
 [02:05:32] Art Bell:  
 Yes.
@@ -2751,7 +2781,19 @@ Yeah, he might have been just pulling my leg, but then again, maybe not. I don't
 How many were? How many people were involved in this operation in the vicinity? In your vicinity?
 
 [02:10:44] Caller 26:  
-I was part of a small contingent of probably a dozen guys, but I know there was stuff going on elsewhere, all over the place. I suspect that it was at least what they kind of alluded to-that it was early tests on the GPS system at the time. But that was stage one. Stage two was kind of a little bit more interesting, I thought. Anyway, we were up in, like I said, up in around Canada and logging country where people like floss their teeth with rope, you know. And we were installing these metal pyramids they had us build. Yes. Roughly 14 feet high. Right. And they had to be angled at a certain degree and in very specific ways you had to build these things. And then we had to leave the area completely, just get out of there for several hours and wait for the call to go back and clean them up and build other ones. So anyway, I'm sitting in a diner and some of those people from up there they're like, "What are you doing out there?" You know. I'm like, I was just kidding around. At least I thought it was. I said, "We're talking aliens." You know, just kind of off the side, you know. And my boss.
+I was part of a small contingent of probably a dozen guys, but I know there was stuff going on elsewhere, all over the place. I suspect that it was at least what they kind of alluded to-that it was early tests on the GPS system at the time. But that was stage one. Stage two was kind of a little bit more interesting, I thought. Anyway, we were up in, like I said, up in around Canada and logging country where people like floss their teeth with rope, you know. And we were installing these metal pyramids they had us build.
+
+[02:11:20] Art Bell:  
+Yes.
+
+[02:11:21] Caller 26:  
+Roughly 14 feet high.
+
+[02:11:23] Art Bell:  
+Right.
+
+[02:11:24] Caller 26:  
+And they had to be angled at a certain degree and in very specific ways you had to build these things. And then we had to leave the area completely, just get out of there for several hours and wait for the call to go back and clean them up and build other ones. So anyway, I'm sitting in a diner and some of those people from up there they're like, "What are you doing out there?" You know. I'm like, I was just kidding around. At least I thought it was. I said, "We're talking aliens." You know, just kind of off the side, you know. And my boss.
 
 [02:11:57] Art Bell:  
 You were in uniform.
@@ -2763,7 +2805,13 @@ No, we were. I was in the military, but I was not in uniform.
 Okay.
 
 [02:12:04] Caller 26:  
-And my boss yanked me out there and gave me a verbal whiplash outside about saying that. I was like, "Geez, you know, I'm only kidding around." He's like, "You don't kid around with stuff like that, you know." Like, all right, whatever. So later that night, I'm in my room. I had my own room in this lodge, and I looked towards the closet. I just got this weird feeling. I can't really explain it, except you know, the hairs aren't standing up type thing. Yep. And I'm looking at this kind of weird, and I lay down. And like I said, I've had several experiences with shadow people before, and it was kind of the feeling that I was used to. And I was thinking to myself, "Well, something might happen tonight, you know." And this time it was worse than ever. I was laying on my side, I was asleep, and I felt the edge of the bed go down and kind of woke me up. But I was like paralyzed; I could not move. And I saw something out of the corner. I'm laying on my side, and I can.
+And my boss yanked me out there and gave me a verbal whiplash outside about saying that. I was like, "Geez, you know, I'm only kidding around." He's like, "You don't kid around with stuff like that, you know." Like, all right, whatever. So later that night, I'm in my room. I had my own room in this lodge, and I looked towards the closet. I just got this weird feeling. I can't really explain it, except you know, the hairs aren't standing up type thing.
+
+[02:12:30] Art Bell:  
+Yep.
+
+[02:12:31] Caller 26:  
+And I'm looking at this kind of weird, and I lay down. And like I said, I've had several experiences with shadow people before, and it was kind of the feeling that I was used to. And I was thinking to myself, "Well, something might happen tonight, you know." And this time it was worse than ever. I was laying on my side, I was asleep, and I felt the edge of the bed go down and kind of woke me up. But I was like paralyzed; I could not move. And I saw something out of the corner. I'm laying on my side, and I can.
 
 [02:12:57] Art Bell:  
 You actually felt the depression of the bed.
@@ -2775,13 +2823,25 @@ I felt the depression of the bed.
 Yeah.
 
 [02:13:02] Caller 26:  
-Yeah. And then out of the corner of my eye, I'm laying on my side. I saw this darker than the darkness of the room. Yes. Come over me.
+Yeah. And then out of the corner of my eye, I'm laying on my side. I saw this darker than the darkness of the room
+
+[02:13:07] Art Bell:  
+Yes.
+
+[02:13:08] Caller 26:  
+come over me.
 
 [02:13:09] Art Bell:  
 Yes.
 
 [02:13:09] Caller 26:  
-And the crushing feeling, the same description that the other callers were saying. Yes. And in my case, it don't it doesn't really so much feel like they're strangling me around the neck as much as it feels like they're suffocating me, almost like with a pillow or something. I just can't get oxygen. I
+And the crushing feeling, the same description that the other callers were saying.
+
+[02:13:14] Art Bell:  
+Yes.
+
+[02:13:14] Caller 26:  
+And in my case, it don't it doesn't really so much feel like they're strangling me around the neck as much as it feels like they're suffocating me, almost like with a pillow or something. I just can't get oxygen. I
 
 [02:13:26] Art Bell:  
 I know that feeling. Yes.
@@ -2853,7 +2913,19 @@ And of course, it's one of those days where this place is covered in contrails o
 Right.
 
 [02:17:08] Caller 27 (Blair):  
-And we both, at the same time, were looking ahead of us, and we both went. What the f is that? Huh. What was? It was a. It really looked like a black beam of light.
+And we both, at the same time, were looking ahead of us, and we both went. What the f is that?
+
+[02:17:17] Art Bell:  
+Uh-huh.
+
+[02:17:18] Caller 27 (Blair):  
+Um.
+
+[02:17:19] Art Bell:  
+What was it?
+
+[02:17:19] Caller 27 (Blair):  
+And I'm- It was a. It really looked like a black beam of light.
 
 [02:17:26] Art Bell:  
 Ah, here we go. I've been getting. I've been getting these emails lately about these black beams of light.

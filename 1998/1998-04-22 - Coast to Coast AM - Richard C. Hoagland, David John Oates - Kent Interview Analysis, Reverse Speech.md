@@ -764,16 +764,22 @@ No, they handle something. I don't think it's weapon.
 Yeah. Okay.
 
 [00:51:48] David John Oates:  
-All right. Well, next one. Well, that will do. With they handle. It is once again. They were smart. They handle. This is other people involved. We have. Yeah.
+All right. Well, next one. Well, that will do. With they handle. It is once again. They were smart. They handle. This is other people involved. We have-
 
-[00:52:01] Art Bell:  
-Constant references to they.
+[00:52:00] Art Bell:  
+Yeah, constant references to they.
 
 [00:52:03] David John Oates:  
-Correct. Yes. I hate to use the word conspiracy, but that is what these reversals deal with. We deal with. They were smart. They handle a weapon.
+Correct.
+
+[00:52:04] Art Bell:  
+Yes.
+
+[00:52:04] David John Oates:  
+I hate to use the word conspiracy, but that is what these reversals deal with. We deal with. They were smart. They handle a weapon.
 
 [00:52:12] Art Bell:  
-Exactly.
+Yeah, exactly.
 
 [00:52:13] David John Oates:  
 See a war. This is not a courier who is telling a story about pictures.

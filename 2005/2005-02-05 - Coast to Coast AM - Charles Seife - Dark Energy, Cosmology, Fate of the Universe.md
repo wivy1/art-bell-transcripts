@@ -714,10 +714,10 @@ He was?
 Yes, Hubble discovered this stuff in the 1920s.
 
 [00:56:09] Art Bell:  
-The Hubble? No, no, no.
+The Hubble? No, no, no. Hub-
 
 [00:56:12] Charles Seife:  
-Not the Hubble Space Telescope.
+Not the- not the Hubble Space Telescope.
 
 [00:56:13] Art Bell:  
 Oh.

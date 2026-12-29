@@ -473,10 +473,10 @@ Except tonight. Except tonight, I said I'm going to try to be a first-time calle
 Well, then what do you have to depend on?
 
 [00:36:39] Caller 10 (Brian):  
-Nothing. Hey, take care, Art. Great
+Nothing. Hey, take care, Art. Great to finally get through.
 
 [00:36:42] Art Bell:  
-To finally meet you first. Yeah, you take care too. If you're wrong 50% of the time or right 50% of the time, then you're just all screwed up. Premonition, intuition-it all means nothing to you. It's a toss-up. Wildcard line, you're on the air. Hello.
+Yeah, you take care too. If you're wrong 50% of the time or right 50% of the time, then you're just all screwed up. Premonition, intuition-it all means nothing to you. It's a toss-up. Wildcard line, you're on the air. Hello.
 
 [00:36:59] Caller 11:  
 Yeah, about Terri Schiavo, somebody's killing husband.
@@ -2683,10 +2683,16 @@ Oh, Kauai.
 Yes, I'd like to ask about using nanotechnology to make billions of diodes in consistent alignment, parallel, which would rectify Johnson noise, the thermal radio static. So you'd turn background ambient uniform heat into electricity.
 
 [02:45:25] Charles Ostman:  
-I think it's a wonderful idea. Wait, wait, wait. I think it's a wonderful. In fact, I think I know who you are. There's a company I tried to reach, and the website was very limited, and I won't mention on the air. But I know who this is. I think
+I think it's a wonderful idea. Wait, wait, wait. I think it's a wonderful. In fact, I think I know who you are. There's a company I tried to reach, and the website was very limited, and I won't mention on the air. But I know who this is, I think.
 
 [02:45:35] Art Bell:  
-There there are a number of people, and I've heard this over the years, who have talked about back-to-back diodes.
+I - there, there are a number of people, and I've heard this over the years,
+
+[02:45:37] Charles Ostman:  
+Yeah.
+
+[02:45:38] Art Bell:  
+Who have talked about back-to-back diodes.
 
 [02:45:41] Charles Ostman:  
 Yes, and nanodiodes would do this.

@@ -1036,10 +1036,10 @@ We
 That I get.
 
 [01:29:10] Jonathan Reed:  
-You know, he came to the point where he says, "Well, I know what this is," and I said-
+You know, he came to the point where he says, "Well, I know what this is," and I said, "No."
 
 [01:29:15] Art Bell:  
-The both of you? Was that the both of you consuming the scotch?
+Was that the both of you? Was that the both of you consuming the scotch?
 
 [01:29:17] Jonathan Reed:  
 No, I was pretty sick, and I didn't want to. I didn't want to go there. I was just drinking as much water as I could get in me. But he finally said, he says, Jonathan, I know what this is.

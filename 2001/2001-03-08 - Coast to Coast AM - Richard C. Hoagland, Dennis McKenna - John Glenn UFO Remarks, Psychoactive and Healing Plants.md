@@ -563,7 +563,13 @@ I wasn't into UFOs then. I was mostly into chasing women.
 I did a lot of that on the island. Okay, well, what I was getting at real quickly is that somebody at AFRTS got a hold of us. We went in and we were interviewed.
 
 [00:40:27] Art Bell:  
-On AFRTS, really? They were our competition. I was at KSBK, which was you remember KSBK?
+On AFRTS, really?
+
+[00:40:28] Caller 4:  
+Yeah.
+
+[00:40:29] Art Bell:  
+They were our competition. I was at KSBK, which was you remember KSBK?
 
 [00:40:34] Caller 4:  
 I sure did. You must remembered.
@@ -1010,7 +1016,13 @@ Much more difficult to become addicted or abused. And I think if the drug warrio
 Sure. Oh, right away.
 
 [01:22:01] Dennis McKenna:  
-Well, it's an herb, and we're not that concerned with.
+And they would say, well, it's an herb,
+
+[01:22:02] Art Bell:  
+Right away.
+
+[01:22:02] Dennis McKenna:  
+And we're not that concerned with it.
 
 [01:22:04] Art Bell:  
 Well, what would happen if they brought coca plants, raw coca plants, to America and began selling them on the street or in a store, you know, as they are sold in South America and used and chewed? Would it be an instant hit, or would it be sort of, hey, what's the big deal?
@@ -1145,7 +1157,13 @@ Wow.
 I'm not sure what the basis of his statement is, but I think people with an interest in DMT should pick this book up. It's quite interesting. I'm just in the middle of it.
 
 [01:40:59] Art Bell:  
-Well, that's fascinating. On the 49th day, when some say the soul is inculcated, there is a definite a spike in the DMT produced in the brain. Wow.
+Well, that's fascinating. On the 49th day, when some say the soul is inculcated, there is a definite a spike in, in the DMT, or the presence of DMT
+
+[01:41:10] Dennis McKenna:  
+Produced in the brain.
+
+[01:41:11] Art Bell:  
+In the brain. Wow.
 
 [01:41:13] Dennis McKenna:  
 That's right.
@@ -1955,7 +1973,19 @@ Wow!
 So you know the value is there. The problem is how to preserve this biodiversity, this genetic diversity, which is really what all of this rests on, and how to compensate countries. You know the problem being faced by the developing countries is that you know they need short-term economic gains, they need revenues. Their populations are expanding, their cities are overflowing. So a lot of the people go into these rainforest areas to try to, you know, make a better life.
 
 [03:06:02] Art Bell:  
-It's kind of sad, actually. It is. Farmers clear this area. They cut down the trees, burn them down, mostly burn them down, I guess, and then they get one crop out of them.
+It's kind of sad, actually.
+
+[03:06:03] Dennis McKenna:  
+It is.
+
+[03:06:04] Art Bell:  
+Farmers clear this, this area. They cut down the trees, burn them down,
+
+[03:06:07] Dennis McKenna:  
+Yeah.
+
+[03:06:08] Art Bell:  
+Mostly burn them down, I guess, and then they get one crop out of them.
 
 [03:06:13] Dennis McKenna:  
 And then they have to go to the next plot and burn down some. That's right.
@@ -2165,7 +2195,7 @@ Well, I told you because you're an idiot.
 Ah. Exactly.
 
 [03:18:45] Art Bell:  
-Right.
+All right?
 
 [03:18:45] Caller 14:  
 Thank you, Art.

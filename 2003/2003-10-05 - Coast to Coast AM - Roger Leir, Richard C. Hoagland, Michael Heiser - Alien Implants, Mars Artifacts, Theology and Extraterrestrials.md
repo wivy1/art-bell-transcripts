@@ -2234,10 +2234,10 @@ But if if if people show up and the tapes sell out and we can get other institut
 Well, it may be the first tier, really, because until this gets settled or dealt with in some way or another, it potentially is stopping everything. Richard, missions to Mars and a lot of other things that I can think about.
 
 [02:01:16] Michael Heiser:  
-I think you know another thing we're trying to offer, just from my perspective, is that look, we're not we don't want to create the impression that Richard and I or anybody else on the panel agree in toto. We do agree. I think in principle that hey, we want to know. We want the truth to be known. The people do have a right to know. From my side, it's I'm thinking. Look, you know this can theism can bear the weight of this. All right. It's on the one hand, you're correct, Art, that there will be a lot of people who will not bother to think. Well, welcome to the world of theology. I mean, this is just the way it is. You know, Richard's accustomed to uphill battles, trying to get people to think about these things. You know, in his line of
+I think you know another thing we're trying to offer, just from my perspective, is that look, we're not we don't want to create the impression that Richard and I or anybody else on the panel agree in toto. We do agree. I think in principle that hey, we want to know. We want the truth to be known. The people do have a right to know. From my side, it's I'm thinking. Look, you know this can theism can bear the weight of this. All right. It's on the one hand, you're correct, Art, that there will be a lot of people who will not bother to think. Well, welcome to the world of theology. I mean, this is just the way it is. You know, Richard's accustomed to uphill battles, trying to get people to think about these things. You know, in his line of work-
 
 [02:02:03] Richard C. Hoagland:  
-Not just the world of theology, Mike. It's the world.
+It's not just the world of theology, Mike. It's the world.
 
 [02:02:06] Michael Heiser:  
 Yeah.
@@ -2458,7 +2458,10 @@ Okay.
 Additionally, because of the international effects of space activities, and in the event of its happening of the discovery of extraterrestrial life, even though space activities are not internationalized, it is very important to take account of other major religions. So, for example, Buddhist priests are heavily politically engaged in Ceylon. So too in Burma, many politically active men, including U Nu, I think he was a member of the UN, are professionally active Buddhists. The Burmese convoked the sixth Great Buddhist Council, which brought together a huge international group of Buddhist lay and ecclesiastical leaders. And it seems likely that, at least in the case of Theravada Buddhism, with the wide participation of modern educated, politically active men, Buddhist beliefs and principles are being reinterpreted. We need, and we do not have, good observations or interpretive statements about the possible repercussions of space activities, etc., for these Buddhists.
 
 [02:15:35] Art Bell:  
-Well, that's saying they don't know. It didn't say they were astonished.
+Well, that's saying they don't know. It didn't say that-
+
+[02:15:36] Richard C. Hoagland:  
+They were astonished!
 
 [02:15:37] Art Bell:  
 Well, they didn't say it would go further. It'd be worse than
@@ -2824,10 +2827,10 @@ The mechanism is. So so you think it's how negotiable? Let's see. Let's see how 
 What does the phrase "we are Martians" mean? That we're common ancestry.
 
 [02:37:16] Art Bell:  
-It means that we that we
+It means that we-
 
-[02:37:18] Michael Heiser:  
-Both descended from the same creator.
+[02:37:17] Michael Heiser:  
+That we both descended from the same creator?
 
 [02:37:20] Art Bell:  
 No, not necessarily. What it means is that we came from Mars. We came from Mars. Mars was dying somehow.

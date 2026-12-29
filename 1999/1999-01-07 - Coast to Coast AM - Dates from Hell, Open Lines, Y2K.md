@@ -1852,7 +1852,13 @@ Yes. Yes. I was only 16, and it broke my heart. I got invited to a guy's senior 
 Dream date.
 
 [01:25:20] Caller 21:  
-Yeah. Exactly. You know, went through the whole thing. Got the gown. He got the tux. Had the corsage. The whole nine yards. Went to dinner. Had a great dinner at a really nice restaurant. Oh yes. Our prom that year was on a what's called a riverboat here in Florida. It's not.
+Yeah. Exactly. You know, went through the whole thing. Got the gown. He got the tux. Had the corsage. The whole nine yards. Went to dinner. Had a great dinner at a really nice restaurant.
+
+[01:25:35] Art Bell:  
+Oh yes.
+
+[01:25:36] Caller 21:  
+Our prom that year was on a what's called a riverboat here in Florida. It's not.
 
 [01:25:42] Art Bell:  
 Oh, that's romantic.
@@ -2227,7 +2233,13 @@ Yes, yes, Ryan.
 And I live in Summerland, which is actually in B.C. It's a small town, and I found out that all of the RCMP officers in there are given no holiday leave from New Year's until I think it's April of a year 2000 to handle with whatever problems there may be. And this, I'm talking like a town with 10,000 people in it only. So,
 
 [01:38:49] Art Bell:  
-What the heck? Yeah. Why all of this readiness in Canada?
+What the heck?
+
+[01:38:50] Caller 25 (Ryan):  
+Yeah.
+
+[01:38:51] Art Bell:  
+Why all of this readiness in Canada?
 
 [01:38:54] Caller 25 (Ryan):  
 And this was in the paper too.
@@ -2311,7 +2323,13 @@ Either that, or I can't remember if she wanted to meet at the pool hall, but wha
 Okay.
 
 [01:44:19] Caller 26:  
-So I go down to the pool hall, and I'm shooting pool as want to do at a pool hall, and she walks in, and she is fantastically stunning. Really. Easily the best looking girl I had ever seen in my life.
+So I go down to the pool hall, and I'm shooting pool as want to do at a pool hall, and she walks in, and she is fantastically stunning.
+
+[01:44:29] Art Bell:  
+Really.
+
+[01:44:30] Caller 26:  
+Easily the best looking girl I had ever seen in my life.
 
 [01:44:33] Art Bell:  
 Really.

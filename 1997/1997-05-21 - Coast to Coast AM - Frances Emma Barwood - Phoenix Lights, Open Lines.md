@@ -1926,10 +1926,10 @@ Right. I was in the Navy for six years, and I've seen the same thing.
 Yeah. So it gets handled, right?
 
 [02:09:32] Caller 16 (John):  
-Right.
+Right. Well-
 
 [02:09:32] Art Bell:  
-Well, so if it was just adultery, I understand, and I would be screeching in her behalf. But it, you know, there's more showing up now.
+So if it was just adultery, I understand, and I would be screeching in her behalf. But it, you know, there's more showing up now.
 
 [02:09:39] Caller 16 (John):  
 Well, even if she lied about the affair, I mean, that's still they're charging her for adultery. They're not charging her for lying.

@@ -1136,7 +1136,13 @@ Well, it didn't explode actually.
 Well, we were.
 
 [01:26:35] Art Bell:  
-It actually, it just what you saw was the contrail. Of course, it was launched around eight something at night. Yes. And so the sun did a job on the contrail, and it was a curly Q. It was really incredible.
+It actually, it just what you saw was the contrail. Of course, it was launched around eight something at night.
+
+[01:26:43] Caller 14 (Dennis):  
+Yes.
+
+[01:26:43] Art Bell:  
+And so the sun did a job on the contrail, and it was a curly Q. It was really incredible.
 
 [01:26:49] Caller 14 (Dennis):  
 It was. It was. We saw the entire spectacle, and that

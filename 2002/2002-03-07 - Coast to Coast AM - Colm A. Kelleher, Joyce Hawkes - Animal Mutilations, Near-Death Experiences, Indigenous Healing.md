@@ -737,7 +737,19 @@ It's really heavy. And that thing just vaulted off and whacked me on the head. I
 Yeah, I understand. So as best you're able, describe. You remember actually seeing this thing coming at you?
 
 [01:07:10] Joyce Hawkes:  
-I remember just the glint in the corner of my eye. Just and I put my hands up, but it got me on the head. Yeah. And I just remember falling, and all of a sudden I was no longer in my body. I was scooting down a long dark tunnel, the classic tunnel, as fast as could be.
+I remember just the glint in the corner of my eye.
+
+[01:07:15] Art Bell:  
+Uh-huh.
+
+[01:07:15] Joyce Hawkes:  
+Just and I put my hands up, but it got me on the head.
+
+[01:07:19] Art Bell:  
+Yep.
+
+[01:07:19] Joyce Hawkes:  
+And I just remember falling, and all of a sudden I was no longer in my body. I was scooting down a long dark tunnel, the classic tunnel, as fast as could be.
 
 [01:07:33] Art Bell:  
 Actually, classic tunnel's white.

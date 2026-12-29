@@ -643,7 +643,13 @@ A little bump in the pneumonia rate?
 Yeah.
 
 [01:07:44] Art Bell:  
-A little bump in the pneumonia. Of course. In other words, they actually they wouldn't diagnose that properly initially.
+A little bump in the pneumonia.
+
+[01:07:48] Richard Preston:  
+Of course.
+
+[01:07:49] Art Bell:  
+In other words, they actually they wouldn't diagnose that properly initially.
 
 [01:07:53] Richard Preston:  
 No, the thing is that most physicians and most first responders have never seen a biological weapon in a human being and wouldn't know it if they saw it.

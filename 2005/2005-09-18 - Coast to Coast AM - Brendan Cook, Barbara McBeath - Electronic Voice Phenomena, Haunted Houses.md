@@ -422,7 +422,13 @@ And well, police officers have a lot of them, Barbara.
 Yes, I know. Truck drivers, policemen, hospital staff, you know, very professional, well-trained people.
 
 [00:52:31] Art Bell:  
-These are the kind of people we hear from on a regular basis here on Coast, and they call because they've had those experiences. You're right, EMT people, nurses, even doctors. A lot of doctors have talked to me very privately. Yes. And so they all have them. At any rate, what do you say to the audience about how this has affected you and your religious belief or lack of it, whatever it is you are? How has all of this affected you, either one of you or both?
+These are the kind of people we hear from on a regular basis here on Coast, and they call because they've had those experiences. You're right, EMT people, nurses, even doctors. A lot of doctors have talked to me very privately.
+
+[00:52:44] Barbara McBeath:  
+Yes.
+
+[00:52:45] Art Bell:  
+And so they all have them. At any rate, what do you say to the audience about how this has affected you and your religious belief or lack of it, whatever it is you are? How has all of this affected you, either one of you or both?
 
 [00:53:03] Barbara McBeath:  
 Well, for me, it confirms what I felt before I heard voices. I've always believed that there is an afterlife, and it's just kind of a confirmation that it is.
@@ -1439,7 +1445,16 @@ But now, wait just a moment. A lot of people are going to be very upset. Harlot 
 White witches.
 
 [01:45:07] Art Bell:  
-Very positive people. Right? Oh yes, yeah. Not at all. Like I mean, to make that comparison is to make a giant leap that we ought not make. That that young lady was, you know, a Satanist. I mean, hail Satan, all that sort of thing. She said that she was going to take her son to hell with her, and it was very dramatic.
+Very positive people.
+
+[01:45:08] Barbara McBeath:  
+Right.
+
+[01:45:09] Brendan Cook:  
+Oh yes, yeah.
+
+[01:45:09] Art Bell:  
+Not at all. Like I mean, to make that comparison is to make a giant leap that we ought not make. That that young lady was, you know, a Satanist. I mean, hail Satan, all that sort of thing. She said that she was going to take her son to hell with her, and it was very dramatic.
 
 [01:45:32] Brendan Cook:  
 And without and I didn't mean to make a comparison between the two, but what I'm trying to say is there is a lot of people that get involved with it before they like these two ladies before they realize what they are getting involved with. They are ignorant about the subject, about how to conduct themselves. Anything, I mean, they have no protection at all, and they just go into it because all their friends are doing it. So hey, it's a neat thing to do.
@@ -2183,7 +2198,16 @@ And so, you think it's back?
 I think so.
 
 [02:20:34] Art Bell:  
-All right. Well, you know, the two that we have on here, Barbara and Brendan, are not exorcists. They don't. Do you? You two? You don't? No, no. You don't rid a place of some kind of spirit or something?
+All right. Well, you know, the two that we have on here, Barbara and Brendan, are not exorcists. They don't. Do you? You two? You don't?
+
+[02:20:45] Brendan Cook:  
+No.
+
+[02:20:46] Barbara McBeath:  
+No.
+
+[02:20:46] Art Bell:  
+You don't rid a place of some kind of spirit or something?
 
 [02:20:49] Barbara McBeath:  
 No, we don't.

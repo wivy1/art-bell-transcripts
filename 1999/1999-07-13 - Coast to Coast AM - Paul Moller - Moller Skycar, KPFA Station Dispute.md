@@ -1618,7 +1618,13 @@ Right. Well, a couple more questions. Well, would you be able to break off on yo
 Sure. If you stay out of this controlled airspace for us, which might be, as I suggest, something like 2,500-foot altitude at say 5,000 feet, and another 2,500 feet at 22,000 feet. If you stay out of that, you could operate just like a conventional airplane flying around, controlling it and behaving if you want to. I prefer to stay out of that region between you and I.
 
 [01:28:33] Art Bell:  
-In other words, for pleasure flight?
+In other words, for pleasure-
+
+[01:28:35] Caller 11 (Michael):  
+Right.
+
+[01:28:35] Art Bell:  
+For pleasure flight?
 
 [01:28:36] Paul Moller:  
 For pleasure flights.
@@ -1633,7 +1639,13 @@ The way you would -
 Aerobatics or things like that.
 
 [01:28:39] Art Bell:  
-Aerobatics? Oh.
+Aerobatics?
+
+[01:28:40] Caller 11 (Michael):  
+Yeah, and-
+
+[01:28:40] Art Bell:  
+Oh.
 
 [01:28:41] Caller 11 (Michael):  
 I had just two more quick questions. Do you still - one, or one real quick: Is it going to be a pressurized vehicle?

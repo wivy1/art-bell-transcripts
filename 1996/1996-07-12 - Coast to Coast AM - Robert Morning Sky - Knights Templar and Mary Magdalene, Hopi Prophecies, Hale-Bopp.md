@@ -50,7 +50,13 @@ No.
 Obviously, had he struck you head on, I don't know. I'll ask. But I would assume that had he struck you head on, and actually run over you in the classic way we imagine it, you wouldn't be here talking with me at all. So was it a glancing blow, or how were you hit?
 
 [00:05:46] Robert Morning Sky:  
-Well, I was running actually on the side of the road, and I don't want to sound like I'm tooting my own horn, but I am a dancer, and I have performed in many powwows. I'm very much aware of that. Yes. My presentation, so like to think that I'm healthy and stay in shape. And actually, what happened was when I heard, perhaps even felt, the car behind me. And I don't know. I don't know why I didn't hear it. I don't think I was caught up in any thoughts, but I turned enough to see it coming, and I literally just leaped as hard as I could to the side of the road. And I was very fortunate in that that I can't say that I actually recall the collision. But I actually, when I hit the grass, I was kind of near a ditch, and I rolled down into the ditch. And I stayed there for just a few moments, just to see if I could hear or see anything. I didn't, and as I said, it was only just a couple of blocks from home, and I managed to make my way back home.
+Well, I was running actually on the side of the road, and I don't want to sound like I'm tooting my own horn, but I am a dancer, and I have performed in many powwows, and-
+
+[00:05:56] Art Bell:  
+I'm very much aware of that, yes.
+
+[00:05:58] Robert Morning Sky:  
+My presentation, so I like to think that I'm healthy and stay in shape. And actually, what happened was when I heard, perhaps even felt, the car behind me. And I don't know. I don't know why I didn't hear it. I don't think I was caught up in any thoughts, but I turned enough to see it coming, and I literally just leaped as hard as I could to the side of the road. And I was very fortunate in that that I can't say that I actually recall the collision. But I actually, when I hit the grass, I was kind of near a ditch, and I rolled down into the ditch. And I stayed there for just a few moments, just to see if I could hear or see anything. I didn't, and as I said, it was only just a couple of blocks from home, and I managed to make my way back home.
 
 [00:06:56] Art Bell:  
 So I take it this car didn't slow, didn't stop.
@@ -1529,7 +1535,13 @@ Exactly,
 And I might burn them.
 
 [02:03:19] Robert Morning Sky:  
-That's our position, and I have spoken to two other researchers who are known on a global scale. And the question that we have is, do you tell the public? I don't think so. No. And and you're absolutely correct. I mean, what we have talked about this evening and what we have presented in our workshops is not even close to being the tip of the iceberg of what the research shows. And so I don't want to take away from the world its faith, its belief systems, what it accepts to be true. I don't want to do that.
+That's our position, and I have spoken to two other researchers who are known on a global scale. And the question that we have is, do you tell the public?
+
+[02:03:28] Art Bell:  
+I don't think so. No.
+
+[02:03:29] Robert Morning Sky:  
+And and you're absolutely correct. I mean, what we have talked about this evening and what we have presented in our workshops is not even close to being the tip of the iceberg of what the research shows. And so I don't want to take away from the world its faith, its belief systems, what it accepts to be true. I don't want to do that.
 
 [02:03:50] Art Bell:  
 No, the world is not ready for what you're saying.
@@ -1601,7 +1613,13 @@ No, no, not at all. No, no. Twenty
 Years has not changed a damn thing. And those people who gave their lives gave them valiantly and gave them with cause. And right,
 
 [02:05:58] Caller 25:  
-Right, Art, right, correct and what I'm just suggesting is that when I was very young, going into the service, as many of us do in any country, we are perhaps induced to do so, only to find out later that there was a slightly a twist in the operation, and not to demean the reason and cause for which we died for. Yes. Thank you very much.
+Right, Art, right, correct and what I'm just suggesting is that when I was very young, going into the service, as many of us do in any country, we are perhaps induced to do so, only to find out later that there was a slightly a twist in the operation, and not to demean the reason and cause for which we died for.
+
+[02:06:19] Art Bell:  
+Yes.
+
+[02:06:20] Caller 25:  
+Thank you very much.
 
 [02:06:21] Art Bell:  
 All right. Thank you. Let's see. First-time caller line. You're on the air with Robert Morning Sky. Hello.
@@ -1910,13 +1928,13 @@ I'm sorry?
 How long was he up on the cross?
 
 [02:25:30] Robert Morning Sky:  
-I hear varying versions.
+I hear varying versions-
 
 [02:25:32] Caller 33:  
-A couple of days.
+At least a couple of days.
 
 [02:25:33] Robert Morning Sky:  
-To interpret? A couple of days? No, no, no. Actually, it's a matter of hours. If one looks at the Hebrew, excuse me, at the Jewish law and the Roman law, apparently he had to have been taken down on the very same evening that he was crucified. And so, I am not making the judgment call. I am going by some of the Jewish researchers and others who suggest that he was only out for less than a day, and depending on the individual hours. And so, again, I, I don't, I don't disagree that there was a crucifixion. In fact, I believe that there was.
+Depending on who interprets. A couple of days? No, no, no. Actually, it's a matter of hours. If one looks at the Hebrew, excuse me, at the Jewish law and the Roman law, apparently he had to have been taken down on the very same evening that he was crucified. And so, I am not making the judgment call. I am going by some of the Jewish researchers and others who suggest that he was only out for less than a day, and depending on the individual hours. And so, again, I, I don't, I don't disagree that there was a crucifixion. In fact, I believe that there was.
 
 [02:26:11] Art Bell:  
 Okay, I apologize for misrepresenting your position.

@@ -910,10 +910,22 @@ Boy, I'll tell you, if a woman can be dead in every clinical manner for 40 minut
 Well, you know, I think we probably are wrong. I mean, you know, by definition, the big, the big mysteries of existence are big mysteries, and you know, to me, it just seems rather foolhardy for anybody to think that they would have a clear notion about that. I mean, let's hypothesize that there is some kind of life after death. Then, at the very minimum, we can sort of imagine that it's a trans transformation of some kind that's far more dramatic than we have ever experienced while we're alive, even just unimaginable. So, in a way, all bets are off. I mean, even the people who've come very close to death, about the most common thing they tell us is that they just don't have any words to describe what they went through, and they also say that time and space, as you and I appreciate it, evaporate at that point, so that they find themselves in a timeless, spaceless existence that they can't even describe.
 
 [01:54:05] Art Bell:  
-I'm curious. After all the work, years of work that and research that you've put into this area, have you come to the point, honestly, that you can tell me that you're very comfortable that when you die, there is an existence that goes beyond that physical death. Are you certain of that now, Doctor, in the way a religious person is comforted? No,
+I'm curious. After all the work, years of work that and research that you've put into this area, have you come to the point, honestly, that you can tell me that you're very comfortable that when you die, there is an existence that goes beyond that physical death. Are you certain of that now, Doctor, in the way a religious person is comforted?
 
-[01:54:28] Raymond Moody:  
-No, no. I am absolutely not. Now, I will say this: that number one, I think there's three ways that people have to settle this question for themselves, which is the biggest question of all: is there life after death?
+[01:54:27] Raymond Moody:  
+No, no, Art.
+
+[01:54:28] Art Bell:  
+No, huh?
+
+[01:54:29] Raymond Moody:  
+I am absolutely not.
+
+[01:54:30] Art Bell:  
+No!
+
+[01:54:30] Raymond Moody:  
+Now, I will say this: that number one, I think there's three ways that people have to settle this question for themselves, which is the biggest question of all: is there life after death?
 
 [01:54:43] Art Bell:  
 You bet.
@@ -1450,7 +1462,10 @@ Anyway, when I was in my 20s, I was driving down the road. I was a musician. I h
 Yeah. Yep.
 
 [02:44:18] Caller 17 (Tim):  
-And I'm in the ambulance and my side's crushed and I'm just trying to not, you know, get into shock. But the weird thing is too is when you're talking about Carl Jung is everything in the car was crushed except for my guitar. Even the case was crushed. But the guitar is the only thing that survived, and I played for 20 more years after that. Wow.
+And I'm in the ambulance and my side's crushed and I'm just trying to not, you know, get into shock. But the weird thing is too is when you're talking about Carl Jung is everything in the car was crushed except for my guitar. Even the case was crushed. But the guitar is the only thing that survived, and I played for 20 more years after that, so -
+
+[02:44:42] Raymond Moody:  
+Wow.
 
 [02:44:43] Art Bell:  
 All right. Well, thank you.
@@ -1519,7 +1534,10 @@ Away. My heart stopped, and I stopped breathing.
 Got it.
 
 [02:47:54] Caller 19:  
-But anywho, I at first I see nothing but blackness, and I felt completely at peace. And then I seen my dad that died about two years back, and he told me that little girl needed me. And all of a sudden, I felt like I was being thrust down, and I woke up later in the recovery room. Yep.
+But anywho, I at first I see nothing but blackness, and I felt completely at peace. And then I seen my dad that died about two years back, and he told me that little girl needed me. And all of a sudden, I felt like I was being thrust down, and I woke up later in the recovery room.
+
+[02:48:13] Raymond Moody:  
+Yep.
 
 [02:48:14] Art Bell:  
 All right. Thank you very, very much. It just goes on and on. So many.

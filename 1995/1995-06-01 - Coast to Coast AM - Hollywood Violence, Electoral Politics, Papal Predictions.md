@@ -840,7 +840,13 @@ Yes.
 Basically, that would be a result of the signal having to travel farther, wouldn't it? 23,000 miles up and back. I mean, that's a lot further than any landline would have to go.
 
 [01:04:19] Art Bell:  
-Well, it is, but they also get those delays with landline as well. Sure. And a lot of times it'll produce very annoying echo, and they've got a lot of equipment to combat that. So I'm really not sure. I know that sometimes we get great connections from Alaska. Sometimes we get very poor connections with a great deal of delay. Where where are you?
+Well, it is, but they also get those delays with landline as well.
+
+[01:04:25] Caller 14:  
+Sure.
+
+[01:04:25] Art Bell:  
+And a lot of times it'll produce very annoying echo, and they've got a lot of equipment to combat that. So I'm really not sure. I know that sometimes we get great connections from Alaska. Sometimes we get very poor connections with a great deal of delay. Where where are you?
 
 [01:04:41] Caller 14:  
 Actually, I'm in Santa Barbara.
@@ -995,7 +1001,13 @@ Well, that's true. Thank you very much for the call. I agree with that. Look at 
 West of the Rockies, you're on the air. Hi.
 
 [01:17:43] Caller 18:  
-I just fucked up. I beg your pardon. Art. Yeah, I'm sorry. I was playing with the phone, and I thought you were part of it. Hey, and yeah, when you visit over into China, do they have all the controversies like they do here with their government, or because they're communist, they're just quiet about it?
+I just hung up.
+
+[01:17:44] Art Bell:  
+I beg your pardon?
+
+[01:17:45] Caller 18:  
+Art! Yeah, I'm sorry. I was playing with the phone, and I thought you were part of it. Hey, and yeah, when you visit over into China, do they have all the controversies like they do here with their government, or because they're communist, they're just quiet about it?
 
 [01:18:01] Art Bell:  
 Well, they their attitude about dissent is a little different than ours. Yeah. They shoot people.
@@ -2116,10 +2128,16 @@ All, I'm sorry. In in all business, what?
 In major business drops, like recessions.
 
 [02:22:57] Art Bell:  
-Oh, down cycles. Yes. Down cycles.
+Oh, down cycles. Yes.
+
+[02:22:58] Caller 34 (Robert):  
+Down cycles.
+
+[02:22:59] Art Bell:  
+Uh-huh. Yes.
 
 [02:22:59] Caller 34 (Robert):  
-Yes.
+The, um-
 
 [02:23:00] Art Bell:  
 War is more likely, surely. Yes.

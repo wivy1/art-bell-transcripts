@@ -1671,10 +1671,10 @@ Yeah, but still, we're there.
 I mean, your premise here is that we would have no enemy, so they'd say goodbye.
 
 [01:41:51] Caller 21:  
-Yeah.
+Yeah. Yeah.
 
-[01:41:51] Art Bell:  
-Yeah. I I don't I don't necessarily buy all that, and Iran would still be there, and probably whoever would take over in Iraq would not necessarily ultimately be friendly to us, so I don't know. Look, I'm not saying we should have taken the army out totally, or totally disabled Iraq, but in terms of dusting Saddam, yes, sir, I think we had to do that. I mean, instead of planting all kinds of CIA guys and spending billions of dollars and all that baloney, yeah, if you're going to kill him, kill him.
+[01:41:52] Art Bell:  
+Uh, I I don't I don't necessarily buy all that, and Iran would still be there, and probably whoever would take over in Iraq would not necessarily ultimately be friendly to us, so I don't know. Look, I'm not saying we should have taken the army out totally, or totally disabled Iraq, but in terms of dusting Saddam, yes, sir, I think we had to do that. I mean, instead of planting all kinds of CIA guys and spending billions of dollars and all that baloney, yeah, if you're going to kill him, kill him.
 
 [01:42:23] Caller 21:  
 Yeah,
@@ -2676,13 +2676,28 @@ Well,
 I mean,
 
 [02:21:50] Art Bell:  
-Listen to me. You listen to me. I'm the same way. I'm getting turned off by this myself. I don't like it. I get sick.
+Listen to me. You listen to me. I'm the same way. I'm getting turned off by this myself. I don't like it. I-
 
-[02:21:58] Art Bell:  
-Yeah. Yeah.
+[02:21:56] Caller 31:  
+It's sick.
+
+[02:21:57] Art Bell:  
+Yeah.
 
 [02:21:58] Caller 31:  
-I'm 86 years old. Never seen anything like this in my life.
+It's sick.
+
+[02:21:58] Art Bell:  
+Yeah.
+
+[02:21:59] Caller 31:  
+I'm 86 years old, and
+
+[02:22:01] Art Bell:  
+Oh my.
+
+[02:22:01] Caller 31:  
+never seen anything like this in my life.
 
 [02:22:03] Art Bell:  
 Well, this is why we're mortal. You see, by the time you get to be 90, 86 to 90, you're ready to go. You throw up your arms. You say, Lord, take me. I don't want to be around here anymore.
@@ -2958,7 +2973,7 @@ I'll tell you-
 Is it helping me out? No.
 
 [02:35:37] Caller 32 (Socialist from Kansas City):  
-If you grow up someday to to make to be a millionaire, you're going to think, oh my god, I got all this money. I made it. I earn it. It's mine. I got news for you, buddy boy. You aren't you aren't conjuring up this money out of magic. You aren't making money. What you're doing is using the system. And by golly, if you make some money off the system, you deserve to pay some.
+If you- if you grow up someday to to make to be a millionaire, you're going to think, oh my god, I got all this money. I made it. I earn it. It's mine. I got news for you, buddy boy. You aren't you aren't conjuring up this money out of magic. You aren't making money. What you're doing is using the system. And by golly, if you make some money off the system, you deserve to pay some.
 
 [02:35:59] Caller 33 (Ben):  
 Money comes from work. Period. If I do the work and I earn it, it's mine. There should be no reason why I should have to pay it. I'm not making it. You were born. You or other socialist people that believe that the government needs it. I don't think the government needs my wages and my money. Why should they? If people, if it weren't welfare, maybe there is a hard time. They could stand welfare for a couple years, but then they ought to get out and try to find a job and work. It's not that hard. There are jobs everywhere.

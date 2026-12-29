@@ -94,10 +94,10 @@ Wow.
 Just from the weight of its own body, eventually killing it. Maybe less, but that's a pretty long period compared to say a great baleen whale, which probably can't stand being out of water for more than a few hours.
 
 [00:08:33] Art Bell:  
-Oh, that's amazing! A day to die. Yeah, wow, wow. Okay, so when they arrived there, doctor, was the female already dead or still?
+Oh, that's amazing! A day to die. Yeah, wow, wow. Okay, so when they arrived there, doctor, was the female already dead or still-
 
 [00:08:43] Randall L. Eaton:  
-Female? Yes, you're right, Art. The female was dead. The male has continued to try. This is yesterday. Continued through yesterday to try to strand itself, and they would drag it off using ropes, and then they started using a slightly different contraption today with some success. News reports would indicate that the male didn't seem to be able to find his way out of this bay where there's a spit. I find that very difficult to believe. Orcas are excellent navigators of the sea. They know where they are, when they are there, and how to get back to a place that they entered, and so on and so forth. So my guess is that this male orca, and certainly other local researchers, have come to the same conclusion because they understand orca society. Surely this male is closely related to that female, and probably is not its mate, but probably its son. The adult male orcas, even the great big ones with five, six foot tall dorsal fins are really the sons of the females of the orca pod, okay. And they spend their whole lives helping their mothers raise other young. Okay. So my guess is this is its son, although that that can't be confirmed yet. But it's probable based on their behavior. Now the thing is that it's not very common for orcas to strand. That's the kind of peculiar thing here. It's fairly common for pilot whales. It's fairly common for sperm whales and many others. And we can associate strandings with things like oh parasitic infections of the brain or the internal ear.
+The female? Yes, you're right, Art. The female was dead. The male has continued to try. This is yesterday. Continued through yesterday to try to strand itself, and they would drag it off using ropes, and then they started using a slightly different contraption today with some success. News reports would indicate that the male didn't seem to be able to find his way out of this bay where there's a spit. I find that very difficult to believe. Orcas are excellent navigators of the sea. They know where they are, when they are there, and how to get back to a place that they entered, and so on and so forth. So my guess is that this male orca, and certainly other local researchers, have come to the same conclusion because they understand orca society. Surely this male is closely related to that female, and probably is not its mate, but probably its son. The adult male orcas, even the great big ones with five, six foot tall dorsal fins are really the sons of the females of the orca pod, okay. And they spend their whole lives helping their mothers raise other young. Okay. So my guess is this is its son, although that that can't be confirmed yet. But it's probable based on their behavior. Now the thing is that it's not very common for orcas to strand. That's the kind of peculiar thing here. It's fairly common for pilot whales. It's fairly common for sperm whales and many others. And we can associate strandings with things like oh parasitic infections of the brain or the internal ear.
 
 [00:10:20] Art Bell:  
 Was there anything physically askew with the female that died?
@@ -214,7 +214,7 @@ Do you have any idea numerically or percentage wise how many?
 Wasn't a great number. It was a matter of perhaps ten out of something like a hundred captures.
 
 [00:25:37] Art Bell:  
-That's quite a few. I've never even heard of a whale doing that, letting all the air out eventually and just sinking. Oh my!
+That's quite a few. I've never even heard of a whale doing that, letting all the air out intentionally and just sinking. Oh my gosh!
 
 [00:25:45] Randall L. Eaton:  
 Yeah, just yeah. And they sunk the bodies to hide the evidence at the time because they were concerned about public outcry, which eventually did emerge. Now the other thing was that you and I talked in September of '98 about the trip of Keiko the whale to Iceland from Oregon.
@@ -946,7 +946,7 @@ This was as you were moving?
 Yeah, as I was driving, and I right to the right of it, there was a bright white light that about the same brilliance as Jupiter was, and it wasn't moving; it was staying, you know, relative to Jupiter. And I watched it for about 5 or 10 minutes. And I'm thinking, I've you know I've been watching Jupiter for you know a few nights, and I'm thinking that's a new light. Yeah. Well, I'm also a private pilot, and so I'm thinking that this is just a plane that's headed towards me with its landing lights on, because I'm not that far north of Chicago at that point, and I'm looking at the airplanes all stacked up going in, you know, towards Chicago, lined up. Yeah. Right. Okay. Well, all of a sudden this thing starts moving towards the south. Oh. Okay. Well, the thing that is is that if it was a plane, as it made a right-hand turn to go south. Okay. Because I'm going west, and if it's coming towards me, it would be going east.
 
 [01:27:19] Art Bell:  
-Well, then the light would have disappeared or something.
+Well, then the light would have disappeared or something. Yeah.
 
 [01:27:21] Caller 9 (Jay):  
 Exactly.
@@ -955,10 +955,10 @@ Exactly.
 Yeah. Sure.
 
 [01:27:23] Caller 9 (Jay):  
-So I would see its position light.
+So I would see its position lights.
 
-[01:27:25] Art Bell:  
-Yes. Of course.
+[01:27:24] Art Bell:  
+Yes. Yes, of course.
 
 [01:27:26] Caller 9 (Jay):  
 Well, it stayed the bright white light. Okay. And I would find it very interesting to listen to the playbacks on the approach control for Chicago.

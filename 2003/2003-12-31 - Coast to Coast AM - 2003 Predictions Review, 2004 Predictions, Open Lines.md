@@ -2035,7 +2035,13 @@ A prediction.
 Yes.
 
 [01:27:38] Caller 29 (Jude):  
-You know what? I'm going to tell you, Art. What you know? I'm from Missouri, St. Louis, Missouri, and I was. And my name's Jude, and I was just thinking. You know, I think we are in for a hell of a depression. I think we're in one. Really? Pardon me.
+You know what? I'm going to tell you, Art. What you know? I'm from Missouri, St. Louis, Missouri, and I was. And my name's Jude, and I was just thinking. You know, I think we are in for a hell of a depression. I think we're in one. I think we're in-
+
+[01:27:56] Art Bell:  
+Really?
+
+[01:27:57] Caller 29 (Jude):  
+Pardon me?
 
 [01:27:58] Art Bell:  
 Really? You think?
@@ -2407,7 +2413,13 @@ Yes.
 It may push that time back or give some kind of revelation about Australia that we just don't know.
 
 [01:45:56] Art Bell:  
-Wouldn't that be something? All right, thank you. Thank you very much. Oh yes, that would be very interesting. Anything that would confirm what we now don't know to be more than myth or legend or some dark tale passed on by man to man to man to man, generations on through the generations, but something that would actually make one of those things of, for example, the discovery of Atlantis or any land bridge. Wildcard line, you're on the air. Hi.
+Wouldn't that be something? All right, thank you.
+
+[01:45:57] Caller 34 (Hannah):  
+Wouldn't that be fun?
+
+[01:45:58] Art Bell:  
+Thank you very much. Oh yes, that would be very interesting. Anything that would confirm what we now don't know to be more than myth or legend or some dark tale passed on by man to man to man to man, generations on through the generations, but something that would actually make one of those things of, for example, the discovery of Atlantis or any land bridge. Wildcard line, you're on the air. Hi.
 
 [01:46:31] Caller 35 (Mike):  
 Hey, Art. How are you doing? This is Mike in Perrysburg, Ohio.

@@ -1790,7 +1790,7 @@ Just fine, sir.
 Cool. I'm calling from Canada up here, and Kate, I'm not trying to be crazy or anything like that, but you know, you like your guest. There is a conspiracy going on, and it involves like United States government, big business, and everything. Like I sit up here; I'm 25 years old, and my whole life I've sat here looking at the United States cause wars all around the world, and it's just for big business. And to say that someone who believes in a conspiracy is crazy or wrong is ludicrous in my eyes. Like any anything that the United States gets their hands into is crooked. Like why isn't why isn't like I'm not like I don't hate Americans, but their foreign policy is wrong. Why aren't you guys being charged with like crimes against humanity? Why can you guys go into a country under false pretenses? There's no weapons of mass destruction. Why aren't you guys going in front of a, an international tribunal?
 
 [02:48:47] Art Bell:  
-You guys, you guys. Where are you? Are you in Canada?
+You guys, you guys, you guys. Where, where are you? Are you in Canada?
 
 [02:48:49] Caller 18:  
 Yeah, I'm in Ontario.

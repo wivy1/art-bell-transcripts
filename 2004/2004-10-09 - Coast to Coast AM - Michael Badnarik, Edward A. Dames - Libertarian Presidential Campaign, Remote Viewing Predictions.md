@@ -254,7 +254,13 @@ Want to time travel? Go back to past shows on Streamlink. Sign up online at `coa
 And this hour, my guest is Michael Badnarik. He is the Libertarian Party's candidate for the office of the presidency of the United States. And he went to the debates. No, you didn't miss anything if you saw the debates. He didn't get take part in them. In fact, actually, when he got there, he was arrested, slammed in handcuffs, and I don't know, carted away to wherever it is he went. We'll ask about that in a moment. Stay right where you are. It would be absolute political heresy to have somebody in there who might present ideas and questions that could capture the imagination and the fire of the American public, and so instead of allowing such, why they arrested this candidate? 48 states, he's on the ballot in 48 states in Washington and Washington D.C., and they arrested him. Did they take you to a police station or what?
 
 [00:24:41] Michael Badnarik:  
-Absolutely, we were put into a van, handcuffed and put into a van, and they were getting ready to transport us to the police station when five college students were, you know, walking home and the same way they go home every other time, and didn't realize that they had stumbled into a zone. So they arrested, you know, three young men and two young ladies. Wow. And so we were there for about an additional hour and a half. So it was from eight o'clock when we crossed the line, and they finally, you know, released us back onto the street at 12:01, just after midnight.
+Absolutely, we were put into a van, handcuffed and put into a van, and they were getting ready to transport us to the police station when five college students were, you know, walking home and the same way they go home every other time, and didn't realize that they had stumbled into a zone. So they arrested, you know, three young men and two young ladies.
+
+[00:25:05] Art Bell:  
+Wow.
+
+[00:25:06] Michael Badnarik:  
+And so we were there for about an additional hour and a half. So it was from eight o'clock when we crossed the line, and they finally, you know, released us back onto the street at 12:01, just after midnight.
 
 [00:25:17] Art Bell:  
 12:01. By then, of course, they were well aware of who they had in custody.

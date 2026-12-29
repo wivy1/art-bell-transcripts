@@ -941,7 +941,13 @@ Okay, that was very important. Will comments. What do you make of all this?
 I helped prepare those questions, and these are key questions. And let's take a second, Art. Look a little bit closer. One of the key questions was the radar return. There's been speculation that this was a radar experiment using barium to enhance radar, and we have been able to disprove that with his answer that it actually degraded performance with a hazy-type clutter on the radar in weather that was a clear blue, cloudless sky. That indicates to me very, very fine particulates of aluminum, talcum powder-type clouds of aluminum would give you that hazy return. So I think we're really on the right track with our aluminum hypothesis here, and also the fact they've crossed into Canadian airspace makes me particularly angry.
 
 [00:36:17] Art Bell:  
-Briefly explain to the audience why aluminum, just in case they didn't hear you the other night. Sure. How aluminum, so powdery, is virtual powder, and it actually polishes the engines of aircraft. That's what we were talking about last time. But why the aluminum? What do they think that will do to our weather? What is the theory?
+Briefly explain to the audience why aluminum, just in case they didn't hear you the other night.
+
+[00:36:22] William Thomas:  
+Sure.
+
+[00:36:23] Art Bell:  
+How aluminum, so powdery, is virtual powder, and it actually polishes the engines of aircraft. That's what we were talking about last time. But why the aluminum? What do they think that will do to our weather? What is the theory?
 
 [00:36:37] William Thomas:  
 It is the theory put forward by Dr. Edward Teller in the Lawrence Livermore Lab, which actually ran computer models and the International Panel on Climate Change, which verified these models, says that if you put up 10 million tons, 10 million tons of aluminum particulates, very fine particulates, it will reflect up to 1% of incoming sunlight and chill out global warming that is now almost in a runaway condition. Now, the military, of course, have been using aluminum chaff, big tinfoil-sized pieces of aluminum, to jam radars for many years. That's why fine particulates will give a hazy return without interfering to the point where it would degrade.
@@ -1265,7 +1271,13 @@ But here's the fuzzy solution. I call it chipping away at your brain. Let's supp
 Sounds like it hurts.
 
 [01:06:52] Bart Kosko:  
-It might, but let's assume it doesn't. And they insert the little chiplet, and it feels like you just drank a cup of coffee, but nothing's changed. You're still you. There's still the continuity of self. Yes. Even though, of course, you lose that every time you fall asleep. Now we take out another chunk of your brain, another part, and we repeat this process, and we do it step by fuzzy step, and by degrees, you are uploading ultimately to a chip, because in the end, you're in that chip. What's left of your brain is a bunch of chunks floating in solution, and you've made a smooth transition without ever a break in consciousness. This is a classic fuzzy solution to a binary problem, by the way. So that itself is not a problem.
+It might, but let's assume it doesn't. And they insert the little chiplet, and it feels like you just drank a cup of coffee, but nothing's changed. You're still you. There's still the continuity of self.
+
+[01:07:03] Art Bell:  
+Yes.
+
+[01:07:03] Bart Kosko:  
+Even though, of course, you lose that every time you fall asleep. Now we take out another chunk of your brain, another part, and we repeat this process, and we do it step by fuzzy step, and by degrees, you are uploading ultimately to a chip, because in the end, you're in that chip. What's left of your brain is a bunch of chunks floating in solution, and you've made a smooth transition without ever a break in consciousness. This is a classic fuzzy solution to a binary problem, by the way. So that itself is not a problem.
 
 [01:07:30] Art Bell:  
 Well, suppose we did it though in the manner that I discussed. I would then, at that instant, be in two places. In every sense of me, I would be in two places at one time.
@@ -1628,7 +1640,13 @@ I think they've got some pretty good odds on the first act and very bad odds on 
 Definitely not going to be as much fun. Well, I mean, that is saying something. But I suppose you would separate sex and reproduction totally.
 
 [01:33:25] Bart Kosko:  
-Or if I say one other thing about cloning, because the media I think gets this wrong all the time. If you like navel oranges, you're eating clones. Almost every fruit tree in America, most around the world, is a cloned tree. That's true. We graft things on.
+Or if I say one other thing about cloning, because the media I think gets this wrong all the time. If you like navel oranges, you're eating clones. Almost every fruit tree in America, most around the world, is a cloned tree.
+
+[01:33:37] Art Bell:  
+That's true.
+
+[01:33:38] Bart Kosko:  
+We graft things on.
 
 [01:33:39] Art Bell:  
 True.
@@ -2507,7 +2525,10 @@ There is a kind of efficiency, a kind of competitive influence among gods, and t
 Yeah.
 
 [02:41:39] Bart Kosko:  
-Monotheism has been the trend. That's right. Until the new age movement.
+Monotheism has been the trend. That's right. Until the new age movement, anyway.
+
+[02:41:42] Caller 5 (Charlie):  
+All right, thanks.
 
 [02:41:42] Art Bell:  
 All right, thank you. Again, I'm getting reports from Janie in Edna, Texas: "Art, there are a bunch of light balls flying near the coast. You can see them even with the street lights. Is there some sort of meteor shower tonight?" There's kind of some kind of mass sighting going on in northern Mexico and the southern U.S. You might want to take a look. Wildcard Line. You're on the air with Dr. Bart Kosko. Hi.

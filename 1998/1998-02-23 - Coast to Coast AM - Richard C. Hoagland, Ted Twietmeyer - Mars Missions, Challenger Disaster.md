@@ -1730,10 +1730,22 @@ Well, as long as you care, I don't worry. That's why I can be so confident becau
 Yeah, that's right. Yeah, somebody's got to worry though. Your sick friend, the man that had the stroke.
 
 [02:03:37] Richard C. Hoagland:  
-Doctor David Webb. Right.
+Doctor David Webb.
 
-[02:03:40] Caller 2 (Kathy):  
-Okay. I sent thoughts of healing to him as you requested. Thank you. This is my comment. Actually, the comment really cruck. As far as the truth, the seeking of truth, I tend to agree with Richard in that even the extremely religious individuals, in all of their belief systems, there are questions and unanswered little blank points, and I think that they would acclimate themselves to the truth just as easily as we would. They would just expand their knowledge, their you know, the vastness of their knowledge in their direction of belief.
+[02:03:39] Caller 2 (Kathy):  
+Right. Okay. I sent thoughts of healing to him as you requested.
+
+[02:03:43] Richard C. Hoagland:  
+Thank you.
+
+[02:03:43] Caller 2 (Kathy):  
+Okay. This is my -
+
+[02:03:45] Art Bell:  
+Question?
+
+[02:03:46] Caller 2 (Kathy):  
+My comment. Actually, the comment really cruck. As far as the truth, the seeking of truth, I tend to agree with Richard in that even the extremely religious individuals, in all of their belief systems, there are questions and unanswered little blank points, and I think that they would acclimate themselves to the truth just as easily as we would. They would just expand their knowledge, their you know, the vastness of their knowledge in their direction of belief.
 
 [02:04:17] Art Bell:  
 All right. Having said that, do you have a... No, no, no. Do you have a question?

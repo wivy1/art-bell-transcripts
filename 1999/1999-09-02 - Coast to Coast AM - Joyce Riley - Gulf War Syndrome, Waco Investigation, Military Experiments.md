@@ -792,7 +792,7 @@ I can get it at the break.
 All right, good, good. I would like to do that, and I promised Donna that I would do that. In fact, I promised. What was her name again? I'm so sorry.
 
 [01:41:02] Joyce Riley:  
-Dana Hughes.
+Dana Hughes. Dana Hughes.
 
 [01:41:03] Art Bell:  
 Dana Hughes. That's right, Dana Hughes. I talked with her, and she said it would be of great assistance if people who had quote lost records, end quote would come forward, then they might be able to get somewhere. And there's a lot of people out there with lost records, you know, like the lost Waco records.

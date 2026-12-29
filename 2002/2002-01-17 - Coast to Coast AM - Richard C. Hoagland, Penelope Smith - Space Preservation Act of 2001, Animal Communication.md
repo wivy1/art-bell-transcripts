@@ -853,10 +853,16 @@ It needs to be a mutual process of really tuning in and seeing who's meant to be
 Well, here's one for you. I had a cat for a very short while named Ghost, and we named him Ghost because we found him under our house. You know, people dump pets; they do that. Ghost was wild. Ghost was unfortunately, I took Ghost in to get all the shots and all the usual stuff, and Ghost turned up to have feline leukemia, and Ghost had to be put down, and I was inconsolable. Oh God, I cried and cried, and so I went to the cat shelter, and I thought I would console myself by seeing what was there. And we went, Ramona and myself went to six different giant cages, you know, like with forty or fifty cats in them each, and we got to this final one about the fifth or sixth one, and here comes this little black girl cat, running across just like a streak. She ran across, she ran up my pants. No, this is the truth.
 
 [01:04:02] Penelope Smith:  
-I know.
+I know. I know.
 
 [01:04:02] Art Bell:  
-I know. Came on, threw her paws around. You know what they're doing. Threw her paws around my neck and wouldn't let go.
+Came up, threw her paws around-
+
+[01:04:05] Penelope Smith:  
+You know what they're doing.
+
+[01:04:06] Art Bell:  
+Threw her paws around my neck and wouldn't let go.
 
 [01:04:09] Penelope Smith:  
 Mm-hmm.

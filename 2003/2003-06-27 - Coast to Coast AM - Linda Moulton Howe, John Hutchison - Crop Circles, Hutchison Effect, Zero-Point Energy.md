@@ -2548,10 +2548,10 @@ And you I take it you did not bend it.
 Uncertain. We couldn't get a proper measurement on it. It seemed like a bit of. We couldn't really say that it happened or not.
 
 [02:23:46] Art Bell:  
-You know, I did say earlier in the program, I think just before you got on, that it's my view that a lot of regular scientists wouldn't do the kind of experiments you're doing, or even endeavor to do them, because they're academically tied to a rule that says that can't be, therefore I won't attempt it, and so they will never attempt it. As people like you, who are not chained to these allegedly academic realities, and so you just plow ahead and do it anyway. Is
+You know, I did say earlier in the program, I think just before you got on, that it's my view that a lot of regular scientists wouldn't do the kind of experiments you're doing, or even endeavor to do them, because they're academically tied to a rule that says that can't be, therefore I won't attempt it, and so they will never attempt it. As people like you, who are not chained to these allegedly academic realities, and so you just plow ahead and do it anyway. Is that -
 
 [02:24:18] John Hutchison:  
-That yeah? Because I like history and I like to study history. Electrical mechanical engineering, and a lot of people did some very interesting things a long time ago. You take 1927. There was a fellow by the name of T. Henry Moray who had, much like you, these long wire antennas, and he built up these using old vacuum tubes, 211s, I believe, with the four pins.
+Well, yeah, I, I, because I like history and I like to study history. Electrical mechanical engineering, and a lot of people did some very interesting things a long time ago. You take 1927. There was a fellow by the name of T. Henry Moray who had, much like you, these long wire antennas, and he built up these using old vacuum tubes, 211s, I believe, with the four pins.
 
 [02:24:42] Art Bell:  
 Yes,

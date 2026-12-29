@@ -1618,10 +1618,10 @@ Right. They're going to say we want you to issue a disclaimer.
 That's right.
 
 [01:38:58] Seth Shostak:  
-Yeah. And to say well in fact, it was-
+Yeah. And to say well in fact-
 
 [01:39:00] Art Bell:  
-Another satellite.
+It was another satellite.
 
 [01:39:01] Seth Shostak:  
 Sorry, folks, just another.
@@ -1630,10 +1630,16 @@ Sorry, folks, just another.
 That's right.
 
 [01:39:03] Seth Shostak:  
-Yeah. Now, mind you, they can say it to me, but they've also got to say it to you know a couple dozen other people.
+Yeah.
+
+[01:39:04] Art Bell:  
+Mm-hmm.
+
+[01:39:04] Seth Shostak:  
+Now, mind you, they can say it to me, but they've also got to say it to you know a couple dozen other people.
 
 [01:39:08] Art Bell:  
-Yes, indeed.
+Yes. Yes, indeed.
 
 [01:39:09] Seth Shostak:  
 They just round us all up?
@@ -1963,10 +1969,10 @@ Yeah, I think we've got a link up there, right?
 Yeah, so, you know, they ought to check that out. But in fact, we don't pay for the use of Arecibo because that observing time was granted to us almost 10 years ago, back when we were still a NASA program, on the basis of scientific merit. If you want to use Arecibo, you want to go down there, you want to observe whatever galaxies, quasars, whatever pulsars. You as a U.S. citizen can just put in a request and say, "I want 18 hours to study, you know, these two quasars or whatever," and that will be reviewed by a bunch of astronomers, and they'll say, "Okay, well, Art Bell's proposal looks okay to us. Let's give him 12 hours," and you will not pay for that time. The taxpayers have paid for that instrument. It's a national facility. You do not pay for it. You couldn't afford to pay for it.
 
 [01:54:51] Art Bell:  
-Do you have any idea how unlikely it is that they would give Art Bell 12 hours for anything at all? I mean, come on, Seth. You're going to have to have some credentials.
+Do you have any idea how unlikely it is that they would give Art Bell 12 hours for anything at all? I mean, come on, Seth. You're going to have to have some credentials. Right?
 
-[01:55:02] Seth Shostak:  
-Right? Well, I can't deny that. You know, if you're on the faculty of XYZ University, you probably, you know, get looked at a little more seriously than if you're, you know, Joe Sixpack who just had this crazy idea. But in the end, in the end, and I don't say you're Joe Sixpack. Of course.
+[01:55:03] Seth Shostak:  
+Well, I can't deny that. You know, if you're on the faculty of XYZ University, you probably, you know, get looked at a little more seriously than if you're, you know, Joe Sixpack who just had this crazy idea. But in the end, in the end, and I don't say you're Joe Sixpack. Of course.
 
 [01:55:19] Art Bell:  
 Oh no, they'd view me that way. Believe me, they'd think I was looking for the Anunnaki coming back or something.

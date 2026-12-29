@@ -323,7 +323,13 @@ I mean, just think about putting people in that kind of magnetic field.
 I've been there,
 
 [00:24:32] Lorraine Day:  
-And so I can tell you, and some people are having one MRI after another because of certain conditions, and this cannot be good for a person to be constantly in that magnetic field because there are magnetic fields on the body and on the cells. In fact, the cell, the body is a an electrical organ. You bet. We are just a big battery, and there are surface charges on every cell. And when you start fooling around with that by putting magnetic fields, we know. You see, I started doing experiments with electrical stimulation of bone healing way back in the '70s. Some of the first studies I did with Carl Brighton at the University of Pennsylvania, who was one of the original investigators, including Dr. Becker, who has written The Body Electric. And when you can cause bone to heal faster with magnetic and electrical fields. However, if you have the wrong size field or the wrong polarity, you can actually cause tumor formation.
+And so I can tell you, and some people are having one MRI after another because of certain conditions, and this cannot be good for a person to be constantly in that magnetic field because there are magnetic fields on the body and on the cells. In fact, the cell, the body is a an electrical organ.
+
+[00:24:53] Art Bell:  
+You bet.
+
+[00:24:54] Lorraine Day:  
+We are just a big battery, and there are surface charges on every cell. And when you start fooling around with that by putting magnetic fields, we know. You see, I started doing experiments with electrical stimulation of bone healing way back in the '70s. Some of the first studies I did with Carl Brighton at the University of Pennsylvania, who was one of the original investigators, including Dr. Becker, who has written The Body Electric. And when you can cause bone to heal faster with magnetic and electrical fields. However, if you have the wrong size field or the wrong polarity, you can actually cause tumor formation.
 
 [00:25:37] Art Bell:  
 Right. All right. I want to read something that you wrote, and we'll proceed from here. Getting back to mad cow, Doctor Day wrote to me, and this, you know, she welcomed me back and said, "All right, there's another big cover-up going on, and that's the mad cow epidemic and its related forms in pigs, sheep, chickens, etc., which will make AIDS seem like a day at the beach." Yes, an epidemic that is sweeping around the world and will cause unprecedented death and devastation. It's in this country right now, even though the authorities are denying it, as they always do. Now more than ever, people need to understand that there is a way to avoid this dreaded, fatal disease, but it's not just in the food chain. It's in gelatin capsules, fillers, and processed foods, cosmetics, gelatin as a binder in supplement pills, and so forth and so on. That's a pretty strong statement, Doctor.
@@ -1423,7 +1429,19 @@ Hello.
 Hello.
 
 [01:40:05] Caller 4:  
-Hi. I'm running out of battery. I'm on a cell phone. Good evening. Oh, good morning. I'm a diabetic for 25 years. I've been trying to do a lot of things to reverse it, but I just don't seem to do a good job. Okay. I've tried diet, exercise. Yes. I've been to chelation therapy and a lot of things.
+Hi. I'm running out of battery. I'm on a cell phone. Good evening. Oh, good morning. I'm a diabetic for 25 years. I've been trying to do a lot of things to reverse it, but I just don't seem to do a good job.
+
+[01:40:19] Lorraine Day:  
+Okay.
+
+[01:40:19] Caller 4:  
+I've tried diet, exercise.
+
+[01:40:21] Lorraine Day:  
+Yes.
+
+[01:40:21] Caller 4:  
+I've been to chelation therapy and a lot of things.
 
 [01:40:23] Lorraine Day:  
 Diet and exercise, but you have to be committed to doing it. On my video, Diseases Don't Just Happen, I give the way to reverse adult onset diabetes. The main cause of adult onset diabetes is too much fat and sugar in the diet and lack of exercise. The main cause of the onset of juvenile onset diabetes, that's type one diabetes in children that have to be on insulin, is drinking milk. There is a protein in the milk that is almost identical to a protein in the pancreatic cells, and the body produces antibodies against the cow's milk, and it turns on the pancreas and destroys them, and the child is a lifelong diabetic. But adult onset diabetes you can reverse by diet and exercise.
@@ -2580,7 +2598,13 @@ And again, you go to my website. You can look. I've got information on the video
 You know, Doctor Day, I want to ask you this on behalf of all of us out here who are probably like I am. Almost everything that's fun isn't good for you. Now, I suppose you would argue that it's only fun because that's what we're used to as having fun. But tell me, you can really get to the point where all you want, all you want in life, is a good carrot, or you know, a good squash, or a good bunch of celery, or something, and you don't occasionally want a big quarter pounder with fries.
 
 [02:45:26] Lorraine Day:  
-No, no, I never want a Quarter Pounder with fries, I can tell you that. No, never. But I'll tell you this: I enjoy eating. I enjoy eating as much as most people do, but it's not the main focus of my life. And so when my life is at stake, I can give up whatever is necessary, and besides that, I enjoy eating a lot. And anybody who comes to my house, whether they're a meat eater or not, always enjoys the food. I mean, and it's not just passable; it is excellent. I could cook you meal after meal after meal that you would enjoy, and you would never miss your meat.
+No, no, I never want a Quarter Pounder with fries, I can tell you that.
+
+[02:45:29] Art Bell:  
+Never?
+
+[02:45:30] Lorraine Day:  
+No, never. But I'll tell you this: I enjoy eating. I enjoy eating as much as most people do, but it's not the main focus of my life. And so when my life is at stake, I can give up whatever is necessary, and besides that, I enjoy eating a lot. And anybody who comes to my house, whether they're a meat eater or not, always enjoys the food. I mean, and it's not just passable; it is excellent. I could cook you meal after meal after meal that you would enjoy, and you would never miss your meat.
 
 [02:46:03] Art Bell:  
 Oh, that's a challenge. I'd like to see that.

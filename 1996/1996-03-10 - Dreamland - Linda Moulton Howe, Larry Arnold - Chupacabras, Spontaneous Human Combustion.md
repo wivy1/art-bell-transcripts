@@ -632,7 +632,13 @@ Most likely, yes, indeed.
 All right. Our engineer up at the network sent me a fax here and wants to know: could it be a focused microwave frequency beam? In other words, indeed, you can be cooked alive by microwave, or that that specific very narrow beam happens to be passing through the area where the person is sitting or whatever.
 
 [01:06:45] Larry Arnold:  
-We completely concur with your technician's theory. We have in our book cases where radar technicians have been burned by their radar equipment. The PAVE PAWS radar units on Cape Cod in Massachusetts have been known to catch hang gliders aflame when they've flown in front of those very strong microwave transmissions. Yes. So that's a little esoteric theory, but it has historical precedent, and we certainly could not dismiss it. We also speculate that the planet itself, under certain conditions at certain places, might produce naturally microwave-type radiation. So that if a person is standing at the right place but at the wrong time, their bodies could begin to burn from the inside out.
+We completely concur with your technician's theory. We have in our book cases where radar technicians have been burned by their radar equipment. The PAVE PAWS radar units on Cape Cod in Massachusetts have been known to catch hang gliders aflame when they've flown in front of those very strong microwave
+
+[01:07:03] Art Bell:  
+Really?
+
+[01:07:04] Larry Arnold:  
+Transmissions. Yes. So that's a little esoteric theory, but it has historical precedent, and we certainly could not dismiss it. We also speculate that the planet itself, under certain conditions at certain places, might produce naturally microwave-type radiation. So that if a person is standing at the right place but at the wrong time, their bodies could begin to burn from the inside out.
 
 [01:07:25] Art Bell:  
 Okay, Larry. When I was younger, I was a microwave engineer. I did that for a lot of years, and I used to work on towers, and I did some really stupid things in my time. And I can recall being almost at 300-foot level on a tower on top of a mountain. And I was standing there working on a VHF antenna mounting, and I was strapped in. And all of a sudden, I noticed my leg was getting hot, and getting hot and hotter and hotter. And I looked down, and I was standing right in front of a microwave dish. So microwave definitely cooks the human body. There's no question about it. But in terms of causing it to go ablaze, and then once again we get back to this problem of the amount of water present in the human body, I can understand that I could begin to microwave my leg, and if I stood there long enough, literally cook it. but ablaze and to consume the rest of my body, it doesn't track.
@@ -644,7 +650,13 @@ Well, something has to generate enough heat energy in the body that is the equiv
 All right, Art, please ask Mr. Arnold. This this is look, folks. This is a little gross. So if you want to tune out, tune out. But these are legitimate questions. Please ask ask Mr. Arnold if he can provide information about a related destructive phenomena, spontaneously exploding heads, I believe there was a case about a half year ago of a chess player whose head actually did explode while in deep concentration during a game. All over the spectators, what a mess! Bill in Monroe, Washington. Well,
 
 [01:10:06] Larry Arnold:  
-We've heard, I believe, about what Bill is referring to. That was a report that was carried by the tabloid Weekly World News. Ah. And as such, we give that report very little credence. The Weekly World News is one of the reasons that most people think spontaneous combustion is nothing more than a tabloid myth. And that paper in particular repeatedly runs stories about this phenomenon. We've tried to track them down, never knowing where one might find a credible leads, of course, and with only one exception have we ever found there to be validity to their stories. The rest of them have no support that we've been able to ascertain. And the reason that we needed one story and credibility was because we had already investigated the case. Obviously, ironically, what they worked with. With regard to that, regard is the case of upstate New York in 1986, of a retired fireman named George. We devote an entire chapter in Ablaze to his amazing internal incineration.
+We've heard, I believe, about what Bill is referring to. That was a report that was carried by the tabloid Weekly World News.
+
+[01:10:11] Art Bell:  
+Ah.
+
+[01:10:12] Larry Arnold:  
+And as such, we give that report very little credence. The Weekly World News is one of the reasons that most people think spontaneous combustion is nothing more than a tabloid myth. And that paper in particular repeatedly runs stories about this phenomenon. We've tried to track them down, never knowing where one might find a credible leads, of course, and with only one exception have we ever found there to be validity to their stories. The rest of them have no support that we've been able to ascertain. And the reason that we needed one story and credibility was because we had already investigated the case. Obviously, ironically, what they worked with. With regard to that, regard is the case of upstate New York in 1986, of a retired fireman named George. We devote an entire chapter in Ablaze to his amazing internal incineration.
 
 [01:11:00] Art Bell:  
 All right. Let's get your book. Your book is very impressive, Larry. It's almost 500 pages long. It's well documented. It's got a lot of photographs in it to prove what you're saying. Where do people get your book?

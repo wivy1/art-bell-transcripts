@@ -545,10 +545,16 @@ Well, now there is one little you might consider it a ray of hope. God forbid I 
 Yeah, they're desperate the way the German people were desperate for a leader in the early 1930s.
 
 [01:10:02] Art Bell:  
-Hell of a comparison, I'll tell you
+Hell of a comparison, boy, I'll tell you.
 
-[01:10:05] Peter Davenport:  
-To put things back on track. Yeah, and I know you probably try to avoid politics, but the way we got into this is because ufology is cheek by jowl with politics.
+[01:10:02] Peter Davenport:  
+Just anybody to put things back on track.
+
+[01:10:06] Art Bell:  
+Yeah.
+
+[01:10:07] Peter Davenport:  
+And I know you probably try to avoid politics, but the way we got into this is because ufology is cheek by jowl with politics.
 
 [01:10:19] Art Bell:  
 Sure,

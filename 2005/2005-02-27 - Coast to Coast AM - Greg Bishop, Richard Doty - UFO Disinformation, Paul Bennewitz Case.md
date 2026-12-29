@@ -179,7 +179,7 @@ Yes, Art.
 Yes.
 
 [00:14:48] Caller 5 (Nestor):  
-Oh yes. Earlier today, I emailed you a some picture about a UFO.
+Oh yes. Earlier today, I emailed you a, some, a picture about a UFO.
 
 [00:14:56] Art Bell:  
 A picture of a UFO?
@@ -872,7 +872,13 @@ Oh, an offer she couldn't refuse.
 Yes, and she's written a book about it too, which is -
 
 [00:49:25] Art Bell:  
-Many people have. It's a remarkable thing. Uh huh. At any rate, you must have-I don't know-to be on pirate radio. It must mean that you had something to say that was not well, exactly mainstream, perhaps.
+Many people have. It's a remarkable thing.
+
+[00:49:28] Greg Bishop:  
+Uh-huh.
+
+[00:49:29] Art Bell:  
+At any rate, you must have-I don't know-to be on pirate radio. It must mean that you had something to say that was not well, exactly mainstream, perhaps.
 
 [00:49:39] Greg Bishop:  
 Yeah, it was. It was. You know, it's basically what you do on your show with the open lines, etc. Except we could say do anything we wanted. There was absolutely no restriction because obviously we weren't licensed.
@@ -1943,7 +1949,13 @@ How do we know it wasn't a Richard Doty handing it to him? A Richard Doty. I did
 He didn't at the time, because as it turned out, that this document was kind of a test. He went and checked up on these names, these places, and none of the people existed. So he came back to his contact, which a lot of people know as Falcon. That's what the Bill Moore and his partner began to refer to this guy. He was from apparently from the Defense Intelligence Agency. He actually was the head of, as far as I know, the head of the operation against Bennewitz. That the orders came down from him. But Bill came back with this document and said, "Look here, these people don't exist. What's going on here?" And Falcon and Richard, were you there when this happened?
 
 [01:55:55] Richard Doty:  
-I was involved in this. Yes. Yeah. I was tasked with. Bill Moore was recruited by another person within Defense Intelligence Agency, to provide as a different disinformation. He was recruited as an asset as what the intelligence with an intelligence community, call it a spy, you know, a person that's working for you is an asset. And Bill came to New Mexico, and I was tasked with contacting Bill after he had a, I think he did a radio clip on a talk show channel.
+I was involved in this. Yes.
+
+[01:55:59] Greg Bishop:  
+Yeah, he -
+
+[01:55:59] Richard Doty:  
+I was tasked with - Bill Moore was recruited by another person within Defense Intelligence Agency, to provide as a different disinformation. He was recruited as an asset as what the intelligence with an intelligence community, call it a spy, you know, a person that's working for you is an asset. And Bill came to New Mexico, and I was tasked with contacting Bill after he had a, I think he did a radio clip on a talk show channel.
 
 [01:56:33] Greg Bishop:  
 He was going around doing publicity for the Roswell Incident.
@@ -2134,11 +2146,14 @@ Well, that whole show was a whole disinformation operation, because at the end, 
 [02:09:47] Richard Doty:  
 You know, the truth about that is that's exactly what was written. That was exactly what was written in the Red Book, which is our history of the ET, the extraterrestrial visitation. That's true. That's not a lie. That's true. I know it turned people off, but exactly that's true.
 
+[02:10:08] Art Bell:  
+It is.
+
 [02:10:08] Greg Bishop:  
 Give people the truth, and that turns them off because it's just so unbelievable.
 
 [02:10:12] Richard Doty:  
-But that worked as disinformation because it turned people off. But that's the truth. That alien liked ice cream. He liked strawberry ice cream. They didn't have teeth. They couldn't chew. Everything they took in had to be a fluid. They didn't have teeth.
+Exactly. Now people - but that worked as disinformation because it turned people off. But that's the truth. That alien liked ice cream. He liked strawberry ice cream. They didn't have teeth. They couldn't chew. Everything they took in had to be a fluid. They didn't have teeth.
 
 [02:10:29] Art Bell:  
 All right. Listen. Hold it right there. I wouldn't let you go for all the world, Richard. Can you hang in there?
@@ -2600,7 +2615,19 @@ Was President John F. Kennedy assassinated because of what he was going to tell 
 Well, I hear that story, but I have no firsthand knowledge about. No, I don't. I don't know anything about that.
 
 [02:38:51] Art Bell:  
-You know, and I wouldn't expect you to. Had you actually come up with that answer, I would have immediately pounced upon you. So, Greg?
+Okay.
+
+[02:38:51] Greg Bishop:  
+You know -
+
+[02:38:52] Art Bell:  
+And I wouldn't expect you to. Had you actually come up with that answer, I would have immediately pounced upon you.
+
+[02:38:58] Richard Doty:  
+No, I -
+
+[02:38:58] Art Bell:  
+So, Greg?
 
 [02:39:00] Greg Bishop:  
 Yeah, there was a researcher called I think it was Michael Karlinski uncovered this, and then Kenn Thomas published this in Steamshovel Press about some sort of pillow talk between JFK and Marilyn Monroe about him seeing aliens at Area 51 or somewhere out in the Southwest, and that's the reason one JFK was assassinated and two Marilyn Monroe was appeared to be suicided as it's the term is used in the business.
@@ -2720,7 +2747,13 @@ I can't. I don't. I - I couldn't understand his question. So -
 What color were the UFOs?
 
 [02:43:34] Richard Doty:  
-Oh, the craft. You mean the alien craft?
+Oh, the craft.
+
+[02:43:35] Art Bell:  
+Yes.
+
+[02:43:35] Richard Doty:  
+You mean the alien craft?
 
 [02:43:36] Art Bell:  
 Yes.
@@ -2945,7 +2978,13 @@ I know. Wait a minute. I know about that airline operation.
 Oh, you do?
 
 [02:53:17] Art Bell:  
-Yes, I do. But I don't know what you did with regard to them.
+Yes, I do.
+
+[02:53:17] Richard Doty:  
+Okay.
+
+[02:53:18] Art Bell:  
+But I don't know what you did with regard to them.
 
 [02:53:21] Richard Doty:  
 Well, I'm not going to go into details on this. It's kind of a long grind. I couldn't do it within a minute. So, but anyways, you know about it because somebody else mentioned it on one of your programs.

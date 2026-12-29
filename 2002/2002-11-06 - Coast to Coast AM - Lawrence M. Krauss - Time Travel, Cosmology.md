@@ -998,13 +998,31 @@ Well, it's nice words. The problem is, as far as I know, there's no physics behi
 Oh, okay. Well, then let's say we take our little stroll through the wormhole, and we do in fact kill Grandma. Then that's a big problem, then.
 
 [01:25:55] Lawrence M. Krauss:  
-It is a big problem, and here's another. It is a big problem, but people have come up with another solution, and that is that you're doomed to repeat the events of the past. Namely, that you know, say you want to go back in time and kill Hitler,
+It is a big problem, and here's another. It is a big problem, but people have come up with another solution, and that is that you're doomed to repeat the events of the past. Namely, that you know, say you want to go back in time and kill Hitler, okay?
 
 [01:26:08] Art Bell:  
-Okay? Yes.
+Yeah. Yes.
 
 [01:26:09] Lawrence M. Krauss:  
-Before he, you know, did all his things. Well, you go back in a wormhole, you do it, but just when you're about to pull the trigger, you trip. Okay. Yeah. And that you're doomed. That the laws of physics are such that whenever you go back in time, you cannot change the future.
+Before he, you know,
+
+[01:26:10] Art Bell:  
+Yeah.
+
+[01:26:10] Lawrence M. Krauss:  
+did all his things.
+
+[01:26:11] Art Bell:  
+Yeah.
+
+[01:26:11] Lawrence M. Krauss:  
+Well, you go back in a wormhole, you do it, but just when you're about to pull the trigger, you trip. Okay?
+
+[01:26:16] Art Bell:  
+Yeah.
+
+[01:26:16] Lawrence M. Krauss:  
+And that, and that you're doomed. That the laws of physics are such that whenever you go back in time, you cannot change the future.
 
 [01:26:23] Art Bell:  
 All right, professor, hold on, hold it right there. We'll be right back. You're doomed to just keep repeating it, time after time after time after time. Isn't it something? The world we live in.
@@ -1430,13 +1448,19 @@ Well, the nice thing about it is it doesn't—well, it takes patience, but it do
 Yeah, I know, but by the time you're the size for Frank's telescope, you don't have 10 years.
 
 [02:08:14] Lawrence M. Krauss:  
-Well, you actually for most of these objects you probably do. If you if but what you only have 10 years if you get all of them that's the point. For any given object, it's unlikely it will hit us within 10 years. But if you want to be certain that you're safe and that you're not missing anything, you have to scan the whole sky, and that's what an amateur can't do, because you have to have a network that constantly scans the whole sky, and therefore you have to have a coordinated network of lots of amateurs, if you wish, or a bunch of professionals. And so people have said we should have a coordinated deep space network, and it's not that expensive, and I and it's happening, and I think it's obviously useful that it happened. But the good news is the likelihood is extremely extremely small because the average impact time is 100 million years, and that means in any given century you've got a chance of 1 in 1 million of getting hit. And so, you know -
+Well, you actually for most of these objects you probably do. If you if but what you only have 10 years if you get all of them that's the point. For any given object, it's unlikely it will hit us within 10 years. But if you want to be certain that you're safe and that you're not missing anything, you have to scan the whole sky, and that's what an amateur can't do, because you have to have a network that constantly scans the whole sky, and therefore you have to have a coordinated network of lots of amateurs, if you wish, or a bunch of professionals. And so people have said we should have a coordinated deep space network, and it's not that expensive, and I and it's happening, and I think it's obviously useful that it happened. But the good news is the likelihood is extremely extremely small because the average impact time is 100 million years, and that means in any given century you've got a chance of 1 in 1 million of getting hit.
 
-[02:09:12] Art Bell:  
-That's pretty - well, those are good odds for us, but cosmically they're pretty bad odds.
+[02:09:09] Art Bell:  
+Huh.
+
+[02:09:09] Lawrence M. Krauss:  
+And so, you know, that's pretty good odds.
+
+[02:09:13] Art Bell:  
+Well, those are good odds for us, but cosmically they're pretty bad odds. And -
 
 [02:09:16] Lawrence M. Krauss:  
-And well, they're pretty bad in the sense that we will definitely be hit in the future. And it's you know there's going to be a lot of things in the future that are going to be challenges for life. And an impact by a comet or an asteroid is certainly one of the long-term potential disasters. There are a lot more if you actually think about it. In one of my books, I sort of start thinking about all those things, and it's kind of amazing we're still around with all the different disasters that are going to happen. If we escape that one, and if you're willing to wait, oh, just a mere 2 billion years, then we're in for a much worse experience because the sun will be 15% hotter, and we will experience a runaway greenhouse effect and look like Venus and have a temperature of 1,000 degrees.
+Well, they're pretty bad in the sense that we will definitely be hit in the future. And it's you know there's going to be a lot of things in the future that are going to be challenges for life. And an impact by a comet or an asteroid is certainly one of the long-term potential disasters. There are a lot more if you actually think about it. In one of my books, I sort of start thinking about all those things, and it's kind of amazing we're still around with all the different disasters that are going to happen. If we escape that one, and if you're willing to wait, oh, just a mere 2 billion years, then we're in for a much worse experience because the sun will be 15% hotter, and we will experience a runaway greenhouse effect and look like Venus and have a temperature of 1,000 degrees.
 
 [02:10:00] Art Bell:  
 Oh.
@@ -1655,7 +1679,7 @@ Well, I never dressed up, but I certainly watched it.
 Quintessence: The Mystery of the Missing Mass, The Fifth Essence: The Search for Dark Matter in the Universe, and Fear of Physics: A Guide for the Perplexed. Very interesting. Star Trek was more than just another television show, wasn't it? I mean, somebody obviously had an awful lot of insight into. They must have had a theoretical physicist on staff someplace or another.
 
 [02:30:24] Lawrence M. Krauss:  
-You'd think so, but they really didn't. I mean, they, you know, Gene Roddenberry used to know a little bit, and he, and but, and they used to go talk to people at JPL every now and then, but and some of the people I've talked to, some of the writers and the art directors, like to read Scientific American. It's kind of amazing how often. Kind of their intuition was very close to the real world, even when I think they really didn't know what they were doing. It's kind of amazing. One of my favorite examples is an early episode of Star Trek. They one of I think the third episode. They go too close to the gravitational field of something that they call a black star, and they get sent back in time.
+You'd think so, but they really didn't. I mean, they, you know, Gene Roddenberry used to know a little bit, and he, and but, and they used to go talk to people at JPL every now and then, but and some of the people I've talked to, some of the writers and the art directors, like to read Scientific American. It's kind of amazing how often. Kind of their intuition was very close to the real world, even when I think they really didn't know what they were doing. It's kind of amazing. One of my favorite examples is an early episode of Star Trek. They one of I think the third episode. They go too close to the gravitational field of something that they call a black star, and they get sent back in time, right?
 
 [02:31:08] Art Bell:  
 Yes. Oh yeah.
@@ -1787,10 +1811,10 @@ All the aging.
 But you just said the aging occurs as you're turning around. Why? Why?
 
 [02:40:31] Lawrence M. Krauss:  
-Well, you have to take my physics class for me to tell you that it's just it's a little complicated to explain on the radio. But it turns out that the actual well here's the way to sort of understand it. Galileo and Einstein told us that two objects moving relative to one another, you can never prove who's moving and who's standing still, right? If you've ever been on two train on a train track and you look at the one nearby, you know sometimes you don't know when you're in a subway train whether you're moving or it's the one on the other side,
+Well, you have to take my physics class for me to tell you that it's just it's a little complicated to explain on the radio. But it turns out that the actual well here's the way to sort of understand it. Galileo and Einstein told us that two objects moving relative to one another, you can never prove who's moving and who's standing still, right? If you've ever been on two train on a train track and you look at the one nearby, you know sometimes you don't know when you're in a subway train whether you're moving or it's the one on the other side, right?
 
 [02:41:03] Art Bell:  
-Right? Right, of course.
+Right, of course.
 
 [02:41:04] Lawrence M. Krauss:  
 And it's absolutely true. The laws of physics tell us you cannot prove that you're absolutely standing still and someone else is moving. You're just moving relative to one another.

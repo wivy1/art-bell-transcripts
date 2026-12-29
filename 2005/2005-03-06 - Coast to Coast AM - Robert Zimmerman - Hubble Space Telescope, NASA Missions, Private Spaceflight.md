@@ -1199,10 +1199,10 @@ But they do.
 Yeah, they try. Well, you know, then they make them no different than Saddam Hussein, as far as I'm concerned, or the Soviets who stood in other people's way, put built walls through cities to keep families apart, or the Nazis. I mean, freedom says you have the freedom to follow your dreams. And all right, you know, the naysayers always exist, and let them be small minded. You know,
 
 [01:31:12] Art Bell:  
-If-
+If that's all-
 
 [01:31:12] Robert Zimmerman:  
-Having big dreams, going into space is not denigrating the great things being done to free other people.
+Having big dreams, going into space is not, is not denigrating the great things being done to free other people.
 
 [01:31:18] Art Bell:  
 If that's all we had, Robert, that'd be great. But the trouble is, we've got a Congress that won't cut loose with the money, for the most part, for the kind of dream missions that you and I both wish for.

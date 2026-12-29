@@ -1130,7 +1130,13 @@ Uh huh. Well, all right. Then that one stays on the table, and everybody will re
 This is going to be a hard one. Could you look ahead to the moment of and manner of your own physical death?
 
 [01:32:34] Edward A. Dames:  
-I can, and we as professional remote viewers can indeed do that. Yes. Now we assume that that is the highest likelihood, the most probable future, almost a fait accompli, but we could sidestep it, perhaps. I really don't know, but we can describe the event
+I can, and we as professional remote viewers can indeed do that. Yes. Now we assume that that is the highest likelihood, the most probable future.
+
+[01:32:45] Art Bell:  
+Mm-hmm.
+
+[01:32:45] Edward A. Dames:  
+Almost a fait accompli, but we could sidestep it, perhaps. I really don't know, but we can describe the event
 
 [01:32:58] Art Bell:  
 With regard to yourself, have you done it?
@@ -1406,7 +1412,13 @@ Indeed, it does. We spend a lot of time doing that, both in the classroom and ou
 Really. So you can actually look at somebody internally and determine where there is a problem. Are you led there automatically, or does it require on the part of the student or the viewer almost a medical knowledge?
 
 [01:53:09] Edward A. Dames:  
-No, it is. It's fairly easy you learn the remote viewing protocols. However, if there is a problem that either biochemically or microbiologically complex, then a physician or someone who has that thesaurus, which armed with that lexicon, really needs to do the work. However, having said that, as trained remote viewers, we're also we're really trained observers, technical observers. Sure. So, if I not being a virologist, for instance, I could be guided the same way that an unskilled pilot could be guided from the ground into solving a problem just by virtue of looking at specific things that a technical expert would ask me to look at. They could ask a series of questions, and I could go back into the problem. In this case, being a human body, and answer a question about a molecular action site, whether or not a particular enzyme is doing something, or what a particular liquid that someone is supposed to drink tastes like. Those kinds of things.
+No, it is. It's fairly easy you learn the remote viewing protocols. However, if there is a problem that either biochemically or microbiologically complex, then a physician or someone who has that thesaurus, which armed with that lexicon, really needs to do the work. However, having said that, as trained remote viewers, we're also we're really trained observers, technical observers.
+
+[01:53:41] Art Bell:  
+Sure.
+
+[01:53:41] Edward A. Dames:  
+So, if I not being a virologist, for instance, I could be guided the same way that an unskilled pilot could be guided from the ground into solving a problem just by virtue of looking at specific things that a technical expert would ask me to look at. They could ask a series of questions, and I could go back into the problem. In this case, being a human body, and answer a question about a molecular action site, whether or not a particular enzyme is doing something, or what a particular liquid that someone is supposed to drink tastes like. Those kinds of things.
 
 [01:54:23] Art Bell:  
 I take it the AMA has not embraced this method just yet.

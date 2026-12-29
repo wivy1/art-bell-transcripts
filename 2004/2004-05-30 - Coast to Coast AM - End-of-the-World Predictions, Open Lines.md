@@ -1243,7 +1243,13 @@ Well, by June 17th, I will be Doctor Sims.
 Congratulations.
 
 [00:59:29] Caller 15 (Carl):  
-In any case, I have four things to talk about very quickly. First of all, I don't have any really insight into this, but I suspect that the end of the world will come by some bacterial method, whether it's induced by a terrorist or perhaps natural. Yes. I don't know, but I suspect.
+In any case, I have four things to talk about very quickly. First of all, I don't have any really insight into this, but I suspect that the end of the world will come by some bacterial method, whether it's induced by a terrorist or perhaps natural.
+
+[00:59:54] Art Bell:  
+Yes.
+
+[00:59:54] Caller 15 (Carl):  
+I don't know, but I suspect.
 
 [00:59:56] Art Bell:  
 All right, we've got to hurry through this because we've got a very bad connection.
@@ -1564,7 +1570,13 @@ Well, I wrote to Harry Reid, who is one of my senators here in Nevada, and I als
 I just thought it was the stupidest thing I'd ever heard of.
 
 [01:18:47] Art Bell:  
-Well, it is stupid. It's absolutely idiotic. When you consider all of the possible ways that internet can be delivered, and what really should be going on, of course, is that we put fiber to people's homes, and then that's the end of the story. Period. Exactly. But no, and then there's microwave, and there's a cable will deliver internet, and there's a ISDN, and all these different ways you can get internet, and they've got to go radiate it off the damn power lines and destroy communications.
+Well, it is stupid. It's absolutely idiotic. When you consider all of the possible ways that internet can be delivered, and what really should be going on, of course, is that we put fiber to people's homes, and then that's the end of the story. Period.
+
+[01:19:01] Caller 20 (Mark, TABwebmaster):  
+Exactly.
+
+[01:19:01] Art Bell:  
+But no, and then there's microwave, and there's a cable will deliver internet, and there's a ISDN, and all these different ways you can get internet, and they've got to go radiate it off the damn power lines and destroy communications.
 
 [01:19:17] Caller 20 (Mark, TABwebmaster):  
 Yes. Would it be possible to get Jim Haynie back on?
@@ -2569,7 +2581,19 @@ My National Guard unit's on the way to Iraq. We're getting ready to leave here p
 I see. Do you think that you've been dispatched there in some mindless way by the porno industry?
 
 [01:58:54] Caller 32:  
-No, I don't. And I have to tell you, we have numerous females in our unit. Yes. I'm a medic, and I have to tell you that there's none more compassionate that takes care of soldiers than the females in our unit. So it's kind of a godsend to have them going with us.
+No, I don't.
+
+[01:58:55] Art Bell:  
+No.
+
+[01:58:55] Caller 32:  
+And I have to tell you, we have numerous females in our unit.
+
+[01:58:59] Art Bell:  
+Yes.
+
+[01:58:59] Caller 32:  
+I'm a medic, and I have to tell you that there's none more compassionate that takes care of soldiers than the females in our unit. So it's kind of a godsend to have them going with us.
 
 [01:59:09] Art Bell:  
 Well, my guess right now is Edna's totally flipping out, and he's just lying in a pile of his own ex in the middle of the rug.
@@ -2629,7 +2653,13 @@ We couldn't afford to live. The price of getting products from point A to point 
 Don't you think the same thing has happened with the price of milk and the price of cheese and dairy products this summer? They say that a scoop of ice cream is going to cost $4 sometime this summer. So, I had a question for you. You were talking earlier about germs and about how you think that germs are going to be the end of us. How so? How specifically do you think that's going to happen?
 
 [02:01:26] Art Bell:  
-Well, I think that in level four and five. Level, what is it? Level four bio labs or five, whatever it is, the highest level, whatever high. Probably secret levels, you know, above five, whatever. Yeah, they're developing the very worst, and then trying to figure out ways to counter it. They'd almost be negligent if they were not doing that, since it's an enemy we're going to face. And one accident from that group, or maybe the other group, that you know, terrorists. I mean, think about it for a second. A lot of people have died trying to express their views as terrorists, right? And so, if they had it, would they use it? Answer in two seconds flat. Right. Right. So it's got to be something to think about.
+Well, I think that in level four and five. Level, what is it? Level four bio labs or five?
+
+[02:01:36] Caller 32:  
+Level five.
+
+[02:01:36] Art Bell:  
+Whatever it is, the highest level, whatever high. Probably secret levels, you know, above five, whatever. Yeah, they're developing the very worst, and then trying to figure out ways to counter it. They'd almost be negligent if they were not doing that, since it's an enemy we're going to face. And one accident from that group, or maybe the other group, that you know, terrorists. I mean, think about it for a second. A lot of people have died trying to express their views as terrorists, right? And so, if they had it, would they use it? Answer in two seconds flat. Right. Right. So it's got to be something to think about.
 
 [02:02:14] Caller 32:  
 Sounds like a good thing to think about. Somebody mentioned earlier about the universe expanding and galaxies colliding into each other.

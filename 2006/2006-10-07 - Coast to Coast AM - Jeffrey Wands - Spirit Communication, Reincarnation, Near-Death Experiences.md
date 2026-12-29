@@ -314,10 +314,10 @@ That's the problem, as you have well identified. I think, however, that more sca
 I don't know. You could look at it either way, sir. You could say that a nuclear Japan would destabilize the region, but how could it destabilize it any further than North Korea, one of the few remaining communist, hardline communist countries having a nuclear weapon? Maybe Japan having nukes would stabilize the region.
 
 [00:32:49] Caller 6 (Matt):  
-Yeah, actually, you know, unfortunately, because of the history of Japan's militarized past, it still is very, very raw with Koreans, with Taiwanese, and with Chinese, and even with you know Southeast Asian countries, and so to have Japan remilitarize would China wouldn't sit still for that for one thing, and they already have probably about 450 or so nuclear weapons, and you know there's going to be a very big problem. It's not something that the other countries would sit still for.
+Yeah, actually, you know, unfortunately, because of the history of Japan's militarized past, it still is very, very raw with Koreans, with Taiwanese, and with Chinese, and even with you know Southeast Asian countries, and so to have Japan remilitarize would China wouldn't sit still for that for one thing, and they already have probably about 450 or so nuclear weapons, and you know there's going to be a very big problem. It's not something that the other countries would sit still for. North Korea-
 
-[00:33:22] Art Bell:  
-How we're going to stop all this, sir? I have no idea. I mean, whether man can prevent his own demise or not, I think is very much an open question, and it's going you know the bomb is going to continue to proliferate until just about everybody finally has it, and eventually, if we don't, if there's not some major white light that descends and change changes all of our brains into these peaceful, wonderful people. We're doomed.
+[00:33:27] Art Bell:  
+Yeah. How we're going to stop all this, sir, I have no idea. I mean, whether man can prevent his own demise or not, I think is very much an open question, and it's going you know the bomb is going to continue to proliferate until just about everybody finally has it, and eventually, if we don't, if there's not some major white light that descends and change changes all of our brains into these peaceful, wonderful people. We're doomed.
 
 [00:33:49] Caller 6 (Matt):  
 Well, you know, you're right. But what it is, Art, is there needs to be a shift from the government being solely in charge of nuclear proliferation issues to the people having a say in this, which we have never had before. And if you look at the Global Nuclear Disarmament Fund website, we have recently signed the first treaty with Moscow by an NGO and a government, whereby public participation in dismantling nuclear weapons that should have been dismantled under the NPT treaty is actually now a reality because it only costs $100,000 to dismantle a nuclear weapon. You know, the average SS-24 or SSN-18, or you know, one of those ICBM-class missiles. We've never had the ability to participate, and now all that's going to change. And until the public gets the opportunity to really have a say in this issue, you're absolutely right. It's going to continue to proliferate, and there's very little hope for humanity, like Einstein and Joseph Rotblat put in their letter to President Truman in 1945.
@@ -380,7 +380,7 @@ Hello, Art. Wow.
 Hello.
 
 [00:39:12] Caller 8:  
-Every time we hear you on the radio, there's something new and interesting going on in your life.
+Every, every time we hear you on the radio, there's something new and interesting going on in your life.
 
 [00:39:17] Art Bell:  
 Yeah, I'm an open book. I don't know. I just can't keep my mouth shut. If something big is going on in my life, I share it. That's the way it is.

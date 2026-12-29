@@ -1252,7 +1252,13 @@ Yeah. How about now? Most most bigger cities do have local zoos and whatnot, and
 Right.
 
 [01:11:43] Caller 7 (Kathy):  
-If they're you know if they're supposedly trying to preserve wildlife or whatever you want to call it, in some cases, you know, should they be aware of all this going on too? We had an incident up here where there was a problem with a barbiturate. Huh. That it was either coming from the meat or it was purposely injected into the animal.
+If they're you know if they're supposedly trying to preserve wildlife or whatever you want to call it, in some cases, you know, should they be aware of all this going on too? We had an incident up here where there was a problem with a barbiturate.
+
+[01:11:59] Ann N. Martin:  
+Uh-huh.
+
+[01:12:00] Caller 7 (Kathy):  
+That it was either coming from the meat or it was purposely injected into the animal.
 
 [01:12:04] Ann N. Martin:  
 Right? Right, it does. That does happen quite often, and I think Doctor Belfield in California knew of an incident like that too.
@@ -1779,7 +1785,13 @@ My wife's pregnant right now, and I understand that. You know.
 [01:53:59] Art Bell:  
 All right.
 
-So what? So so so, sir. What, sir, sir? What would you do?
+So what? So so so, sir. What, sir, sir?
+
+[01:54:02] Caller 15:  
+Yes.
+
+[01:54:02] Art Bell:  
+What would you do?
 
 [01:54:03] Caller 15:  
 What would I do? I would I would take the wife of my life. I would say the baby must must you you know be removed, and my wife will live with not a question.
@@ -3026,7 +3038,7 @@ The Quickening? Yeah.
 Oh, you got it. Good.
 
 [02:59:54] Caller 33:  
-You're gonna have. You say that you're to have another one?
+You're gonna have. You say that you're gonna have another one?
 
 [02:59:58] Art Bell:  
 Ah, no, no. It's the second printing of the same book. What happened is we did the first printing of the book, and the doggone thing sold out in two weeks. I mean, it was gone in two weeks, and my publisher was not prepared for what happened, so they went to a second printing. That's now available. Still, first edition, exactly the same book you got.

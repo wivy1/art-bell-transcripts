@@ -23,7 +23,13 @@ Art, greetings from the nation's first capital.
 Ah, New York, eh?
 
 [00:25:08] Caller 1:  
-The Big Apple, New York City. Yes. No, if General George Washington was around, he would say, "Boys, when the smoke clears, we're going to be in the oil business." You know, it's no longer an immigration issue; it's a national security issue. The illegal invaders must be deported. You know, Art, Flight 587 that crashed into Rockaway, New York. There are witnesses who saw that jet blow up, and those witnesses all have the same account. They saw a small explosion by the wing, followed by a big explosion.
+The Big Apple, New York City.
+
+[00:25:10] Art Bell:  
+Yes, sir.
+
+[00:25:10] Caller 1:  
+No, if General George Washington was around, he would say, "Boys, when the smoke clears, we're going to be in the oil business." You know, it's no longer an immigration issue; it's a national security issue. The illegal invaders must be deported. You know, Art, Flight 587 that crashed into Rockaway, New York. There are witnesses who saw that jet blow up, and those witnesses all have the same account. They saw a small explosion by the wing, followed by a big explosion.
 
 [00:25:39] Art Bell:  
 I could not agree more with you that somehow I don't feel like we've been told the whole story on that aircraft.
@@ -1019,7 +1025,7 @@ Why?
 Well, I guess maybe it's a combination of the fact that you know I've always been totally intrigued by space and the idea of being able to travel in space is just in you know one of those things that I've always wished I could do. Secondly, is the idea of approaching a project of this size and actually carrying through and doing it, kind of like a completing a life doctorate. You know, this is kind of the thing that you know. Just
 
 [01:25:41] Art Bell:  
-I can respect that. Yes. All right.
+I can respect that. Yes. All right. Have you-
 
 [01:25:43] Brian Walker:  
 And then the third thing, if I might just add, this also having the you know in the past 22 months, I had about 11 million hits on my website and probably about close to 10,000 emails. And the kind of emails I get from people, the majority of them are so incredible. The amount of support and people telling me how the fact that I'm approaching this dream has given them the motivation to go after their dream, and I'm beginning to see that there's something much bigger maybe here that I never really expected. So there's a number of reasons that are driving me to do this.
@@ -1679,7 +1685,13 @@ See, to me that to me is so much. That to me is a lot more dangerous than what I
 Boy, had a parachute.
 
 [01:57:48] Brian Walker:  
-Yeah, but still, you have a parachute. I mean, you still- he was exposed to the elements at 15,000 feet. Oh yeah. He was drifting in an area where, I mean, there again. See, that's the kind of thing that I'm not in favor of doing because he was in an area where he could have caused an air an accident. I mean, let's say the two jets. He didn't notify.
+Yeah, but still, you have a parachute. I mean, you still- he was exposed to the elements at 16,000 feet.
+
+[01:57:54] Art Bell:  
+Oh yeah.
+
+[01:57:54] Brian Walker:  
+He was drifting in an area where, I mean, there again. See, that's the kind of thing that I'm not in favor of doing because he was in an area where he could have caused an air an accident. I mean, let's say the two jets. He didn't notify.
 
 [01:58:06] Art Bell:  
 But on the other hand, I mean, who are you going to call and say, look?

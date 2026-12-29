@@ -437,7 +437,19 @@ Right.
 And I just wanted to introduce, not that I'm a skeptic, you know, I very much believe in a lot of stuff out there, but that might be one of the possibilities, you know, people are seeing things because of you know great amounts of pressure.
 
 [01:30:42] Art Bell:  
-Actually, put more crudely, you're cooked. Really. That's what it is. You're being cooked. Yeah, it's just like a microwave oven, and you can look down a piece of. I work with high-powered microwave in the cable industry for a long time, and you can make a mistake and look down a piece of waveguide, which is really dumb, and you can go blind.
+Actually, put more crudely, you're cooked. Really.
+
+[01:30:47] Caller 1:  
+Yeah.
+
+[01:30:47] Art Bell:  
+That's what it is. You're being cooked.
+
+[01:30:49] Caller 1:  
+Yeah.
+
+[01:30:49] Art Bell:  
+It's just like a microwave oven, and you can look down a piece of. I work with high-powered microwave in the cable industry for a long time, and you can make a mistake and look down a piece of waveguide, which is really dumb, and you can go blind.
 
 [01:31:06] Caller 1:  
 Oh, and I know people who have worked in the military that have dealt with megawatt radar installations. That if they didn't duck every time the beam went by, they would basically die because of you know instant cooking, basically. But yeah, the point I wanted to make was you know it's possible the physiological you know reactions could be because of that.
@@ -539,7 +551,13 @@ Oh no, no, wait a minute. Now wait a minute. Was this done over in Scandinavia s
 No, no, I think it's done near somewhere near Canada, I believe.
 
 [01:34:06] Art Bell:  
-I may have seen the photographs you're talking about. Yeah. And it appeared to be hovering. It certainly was hovering in midair. They had an object hovering in midair inside a chamber. Is that the one?
+I may have seen the photographs you're talking about.
+
+[01:34:09] Caller 2 (Hollywood Bob):  
+Yeah.
+
+[01:34:09] Art Bell:  
+And it appeared to be hovering. It certainly was hovering in midair. They had an object hovering in midair inside a chamber. Is that the one?
 
 [01:34:18] Caller 2 (Hollywood Bob):  
 Yeah. Even ice cream melts upside down. Did you see that?
@@ -650,7 +668,13 @@ Very, very spiritual based family.
 Even so, I think technically you didn't see an angel. An angel, by definition, was never human.
 
 [01:38:26] Caller 3 (Sparrow):  
-This did not appear human. Oh no. But I knew it was this young woman.
+This did not appear human.
+
+[01:38:28] Art Bell:  
+Oh no.
+
+[01:38:29] Caller 3 (Sparrow):  
+But I knew it was this young woman.
 
 [01:38:31] Art Bell:  
 I see. All right. Have you seen? So in other words, you actually saw her in some sort of physical form?
@@ -1688,7 +1712,19 @@ Yes, sir. I try to break away from work as soon as I can. Just if I could just g
 All right. Well, here you are. What's up?
 
 [02:34:58] Caller 10:  
-Had an interesting. I guess you would call it a lost time. Oh. I was about 11 or 12 years old, as far as I can recollect. The memory was me and a friend of mine, David Schultz. We used to go fishing at the Des Plaines River quite often. Yeah. And we were coming in one night, and we didn't see anything, didn't really hear anything, but we were just overwhelmed by fear and anxiety. And I remember myself, I was just a
+Had an interesting. I guess you would call it a lost time.
+
+[02:35:04] Art Bell:  
+Oh.
+
+[02:35:05] Caller 10:  
+Yeah, I was about 11 or 12 years old, as far as I can recollect. The memory was me and a friend of mine, David Schultz. We used to go fishing at the Des Plaines River quite often.
+
+[02:35:18] Art Bell:  
+Yeah.
+
+[02:35:18] Caller 10:  
+And we were coming in one night, and we didn't see anything, didn't really hear anything, but we were just overwhelmed by fear and anxiety. And I remember myself, I was just a
 
 [02:35:34] Art Bell:  
 Raw fear and a anxiety, or something like you know, you're being watched, or there's something stalking you.

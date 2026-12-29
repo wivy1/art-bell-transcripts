@@ -795,7 +795,13 @@ All right. Exactly. That makes sense.
 Yeah, that's what they did, and this was the beginning of our stealth technology. And they weren't really trying to make anything invisible physically; they just wanted to go away on the radar.
 
 [00:45:12] Art Bell:  
-Right. I understand. Yes.
+Right.
+
+[00:45:12] Fred Bell:  
+Yeah.
+
+[00:45:12] Art Bell:  
+I understand. Yes.
 
 [00:45:13] Fred Bell:  
 Yeah. So they they they and Newport News is an area where they would where they where they end up degaussing them, and the Philadelphia shipyard was another area.
@@ -3579,10 +3585,16 @@ Yeah. Yeah. I had turned the CB off.
 All right.
 
 [02:41:30] Caller 40 (Roger):  
-Yeah, just still calling truckers there. Yeah.
+Yeah, just still calling truckers there?
+
+[02:41:32] Art Bell:  
+Yeah.
+
+[02:41:32] Caller 40 (Roger):  
+Yeah.
 
 [02:41:33] Art Bell:  
-Yeah. Yeah, I can tell. I can tell you're in a truck.
+Yeah, I can tell. I can tell you're in a truck.
 
 [02:41:35] Caller 40 (Roger):  
 Oh yeah. Yeah, I had turned everything off. But I've been listening well for about three, four years now. I've been out here for nine, just driving at night. But you got a good show there.
@@ -3936,10 +3948,10 @@ Oh, really?
 Oh yeah, right out the window.
 
 [02:59:45] Art Bell:  
-Isn't it pretty? Oh
+Isn't it pretty?
 
 [02:59:45] Caller 50 (Gary):  
-Yeah, I've been watching it for oh, better than a week now, and I got my telescope set up out on the deck of the house. I can look right out there and watch it.
+Oh yeah, I've been watching it for oh, better than a week now, and I got my telescope set up out on the deck of the house. I can look right out there and watch it.
 
 [02:59:55] Art Bell:  
 Well, I found that a pair of binoculars or a lower magnification monocular is better than a telescope, actually.
@@ -4272,7 +4284,13 @@ Well, join the crowd. I think it's worldwide. How do you manage to hear us? I ta
 I listen on the internet. When I was doing some work for a company up in Hawaii, I picked you up off of the Honolulu station. Got totally addicted, and since then I've just been plugging in every every day actually to listen to you. Or if I have to miss it, I pull it down off the internet archives. I only wish, and this is for the wonderful people at AudioNet. Please put the Art Bell show on a 28.8 stream feed instead of a 14.4 because sometimes it gets a little echoey, echoey, echoey down here.
 
 [03:09:57] Art Bell:  
-I know. Well, I'm sure they're listening in Dallas. They're good people. They're very good people, and they do a lot of work.
+I know. Well, I'm sure they're listening in Dallas. They're good people.
+
+[03:10:00] Caller 52 (Mark):  
+Yeah.
+
+[03:10:01] Art Bell:  
+They're very good people, and they do a lot of work.
 
 [03:10:03] Caller 52 (Mark):  
 They do great work. I really appreciate what we've got because you know it's about the only way that you get any really different types of news and stuff that that's really going on around the world because there's only a couple of folks that own the big news media's down here: newspapers, radios, televisions, and stuff like that. And News Limited is one of them with Murdoch, and it's pretty limited as far as global scope.
@@ -4703,7 +4721,7 @@ What I think, sir, is that if it's not all true, and it probably isn't, that som
 Yeah,
 
 [03:21:43] Art Bell:  
-I'm convinced. Thank you very much for the call, and we'll be right back. East of the Rockies, you're on the air, huh?
+I'm convinced. Thank you very much for the call, and we'll be right back. East of the Rockies, you're on the air. Hi.
 
 [03:21:57] Caller 60:  
 Hey, hey, Art.

@@ -573,7 +573,13 @@ Right.
 They succeeded, and the power of their prayer apparently was as great as the power anybody might manifest for the good.
 
 [01:17:15] Bill Sweet:  
-You have a very interesting point there, Art. We don't know how this is going to eventuate. It would seem at this point that people's goal-oriented thoughts and goal-oriented prayers are more powerful. It seems so. Yes. Than the power of good thoughts. But it's this tipping point concept that we could tip either way.
+You have a very interesting point there, Art. We don't know how this is going to eventuate. It would seem at this point that people's goal-oriented thoughts and goal-oriented prayers are more powerful. It seems so.
+
+[01:17:29] Art Bell:  
+Yes.
+
+[01:17:30] Bill Sweet:  
+Than the power of good thoughts. But it's this tipping point concept that we could tip either way.
 
 [01:17:36] Art Bell:  
 But Bill, it's subjective in the minds of the men who were praying for success in knocking those buildings down.
@@ -1713,7 +1719,13 @@ Yes, sir.
 Is it possible that the praying of all those Jews together for one cause is the reason why Israel won that war?
 
 [02:38:40] Art Bell:  
-Accomplished the seemingly impossible. Correct. Good question.
+Accomplished the seemingly impossible?
+
+[02:38:42] Caller 15 (Hayim):  
+Correct.
+
+[02:38:44] Art Bell:  
+Good question.
 
 [02:38:44] Bill Sweet:  
 Part of the reason.

@@ -575,7 +575,13 @@ Yes. It used to be the plan has been, and there's this prophecy in Nostradamus a
 Okay, well, you know, I can kind of see that, John. What I don't see is how an Israeli attack on Iran, even with a wink and a nod or more from the U.S., would become transformed into Armageddon. With the current geopolitical situation in the world, how does that happen, John?
 
 [01:13:09] John Hogue:  
-Well, let's see if you you kind you have several scenarios that that are in the prophecies. One is Iran hits back with its supersonic missiles that would be fired in a very small region that no one has ever seen used before. In the case of we have the U.S. Navy putting two major supercarrier units, fleets, into an area the size that's smaller than the Adriatic Sea. It is usually a deep-water Navy has a 200-mile radius, so they can do over-the-horizon counterattacks with its countermissile system. Sure. This is literally going to be thrusts coming up within 60 miles, 70 miles with Yakhonts and other Russian missiles codenamed Sunburn and Mosquito that are can ride the water at 9 feet at Mach 2.
+Well, let's see if you you kind you have several scenarios that that are in the prophecies. One is Iran hits back with its supersonic missiles that would be fired in a very small region that no one has ever seen used before. In the case of we have the U.S. Navy putting two major supercarrier units, fleets, into an area the size that's smaller than the Adriatic Sea. It is usually a deep-water Navy has a 200-mile radius, so they can do over-the-horizon counterattacks with its countermissile system.
+
+[01:13:49] Art Bell:  
+Sure.
+
+[01:13:51] John Hogue:  
+This is literally going to be thrusts coming up within 60 miles, 70 miles with Yakhonts and other Russian missiles codenamed Sunburn and Mosquito that are can ride the water at 9 feet at Mach 2.
 
 [01:14:10] Art Bell:  
 Okay.

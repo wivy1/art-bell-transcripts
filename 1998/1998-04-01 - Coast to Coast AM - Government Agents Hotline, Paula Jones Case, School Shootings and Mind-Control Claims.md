@@ -316,7 +316,13 @@ Right. Yeah. You don't. You know. You didn't see it. It never happened. And you'
 And this was in 1987.
 
 [00:10:51] Caller 2:  
-Right. Because I was there for nine months. Wow. Tail part of 1986 to right around the beginning of 1987.
+Right. Because I was there for nine months.
+
+[00:10:55] Art Bell:  
+Wow.
+
+[00:10:55] Caller 2:  
+Tail part of 1986 to right around the beginning of 1987.
 
 [00:11:00] Art Bell:  
 Then why are you now telling?
@@ -1186,7 +1192,13 @@ Yeah, but it's been raining like every other day here. I know why. Do.
 Ah, oh, really? Now we're getting down to something interesting. Why, pray tell, is it raining every other day here?
 
 [01:05:09] Caller 9 (Jim):  
-Well, I did a remote view on you one time. Yes. And I saw you at your computer terminal.
+Well, I did a remote view on you one time.
+
+[01:05:11] Art Bell:  
+Yes.
+
+[01:05:12] Caller 9 (Jim):  
+And I saw you at your computer terminal.
 
 [01:05:14] Art Bell:  
 Yes.
@@ -1213,10 +1225,22 @@ It's okay, but I'm not connecting how this has anything to do with the rain.
 It's because of you doing it over the air.
 
 [01:05:49] Art Bell:  
-The rain is my fault, right? Oh man! Because that's don't I have enough on me already, and now you're going to put this whole climate change on my shoulders? It couldn't be me, yeah? No, yeah?
+The rain is my fault, right? Oh man! Because that's don't I have enough on me already, and now you're going to put this whole climate change on my shoulders? It couldn't be me.
+
+[01:06:00] Caller 9 (Jim):  
+Yeah.
+
+[01:06:01] Art Bell:  
+No.
 
 [01:06:02] Caller 9 (Jim):  
-No, because it's not something you're supposed to do. Because that's a form of deception in a sense.
+Yeah.
+
+[01:06:02] Art Bell:  
+No!
+
+[01:06:06] Caller 9 (Jim):  
+Because it's not something you're supposed to do. Because that's a form of deception in a sense.
 
 [01:06:12] Art Bell:  
 Fine, fine. All right, thank you. Thanks a lot. Like there isn't already enough on me, he's going to lay the rain on me. Well, I'm not taking that one. East of the Rockies, you're on the air. Hello.
@@ -1390,7 +1414,13 @@ Oh yeah, we spent two days killing flies around here.
 That's really frightening.
 
 [01:12:14] Caller 12 (Trish):  
-Yeah. I wanted to mention one other thing. About the animals that seem to be doing weird things. Yes. We have three Belgian sheepdogs, and two of them have done some really strange things lately. One of them has a tendency to run off to town, and he ran head on into a train.
+Yeah. I wanted to mention one other thing. About the animals that seem to be doing weird things.
+
+[01:12:21] Art Bell:  
+Yes.
+
+[01:12:22] Caller 12 (Trish):  
+We have three Belgian sheepdogs, and two of them have done some really strange things lately. One of them has a tendency to run off to town, and he ran head on into a train.
 
 [01:12:35] Art Bell:  
 What?
@@ -1651,7 +1681,13 @@ A lot of serious academics and etc. And it's not a like a published book that yo
 Okay. Do you understand though why I'm skeptical?
 
 [01:34:50] Caller 14 (Peter):  
-Yeah, I do. But honestly, okay, I have an association with Brazil, and I know that there's a lot of things going on over there. I know. And because I'm a, I'm interested in a lot of the religious stuff that goes on in Brazil. There's a lot of information there, and for them, it's pretty for the for many Brazilians, the connection between spiritual and UFOs is obvious. It's so obvious to them.
+Yeah, I do. But honestly, okay, I have an association with Brazil, and I know that there's a lot of things going on over there.
+
+[01:34:57] Art Bell:  
+I know.
+
+[01:34:58] Caller 14 (Peter):  
+And because I'm a, I'm interested in a lot of the religious stuff that goes on in Brazil. There's a lot of information there, and for them, it's pretty for the for many Brazilians, the connection between spiritual and UFOs is obvious. It's so obvious to them.
 
 [01:35:18] Art Bell:  
 Well, it's the same in Mexico. I mean, it has almost become a normal thing in Mexico, and people here just don't believe that. If they really show what they're going to show tomorrow night, they will. I mean, you're going to hear some people tomorrow night that are just going to be blown away if they really show this Mexican footage.
@@ -2080,7 +2116,19 @@ And I'm just impressed to heck that I got through because I dial you almost ever
 Eventually the number comes up and you get through. That's how it works.
 
 [02:01:03] Caller 19 (Steve):  
-It was my turn. Yeah, I had a question. All right, actually, I have several. But the question I have: You've had several guests on your program talking about polar reversals. Oh yes. There's a lot of evidence for this that exists out there. There is a book that I read a long time ago. I and I only know of one other person who's ever read it, and that's my wife.
+It was my turn. Yeah, I had a question. All right, actually, I have several. But the question I have: You've had several guests on your program talking about polar reversals.
+
+[02:01:13] Art Bell:  
+Oh yes.
+
+[02:01:14] Caller 19 (Steve):  
+There's a lot of evidence for this that exists out there.
+
+[02:01:17] Art Bell:  
+I know.
+
+[02:01:17] Caller 19 (Steve):  
+There is a book that I read a long time ago. I and I only know of one other person who's ever read it, and that's my wife.
 
 [02:01:24] Art Bell:  
 Yes.
@@ -2185,7 +2233,31 @@ I get. Actually, the amount of email I get, is not to be believed. If I don't kn
 I can't believe I'm talking to you. One more thing: the next cruise or trip you go on or whatever, you know how Ramona lets you one picture of like the good-looking girl. Yeah. Don't rush into anything. Go down by the pool. Take your time.
 
 [02:05:22] Art Bell:  
-I have got. I have got. Now I'm glad you asked me about that, because my publisher was here the other day. They're reissuing The Art of Talk. You know the story of my life. Yeah. Instead of like 200 some pages, it could be 300 some pages. I'm telling something I shouldn't be telling. And I am adding to the list of beautiful women, and it's a girl that I found in Rhodes. Oh yeah. And I'm telling you, bad. Oh man, this one is the heartbreaker of all time. She's a Grecian girl, and you have never in all your life seen any anything like it.
+I have got. I have got. Now I'm glad you asked me about that, because my publisher was here the other day.
+
+[02:05:28] Caller 20 (Neal):  
+Mm-hmm.
+
+[02:05:29] Art Bell:  
+They're reissuing The Art of Talk. You know the story of my life.
+
+[02:05:33] Caller 20 (Neal):  
+Yeah, yeah.
+
+[02:05:33] Art Bell:  
+Instead of like 200 some pages, it could be 300 some pages. I'm telling something I shouldn't be telling. And I am adding to the list of beautiful women, and it's a girl that I found in Rhodes.
+
+[02:05:45] Caller 20 (Neal):  
+Oh yeah?
+
+[02:05:46] Art Bell:  
+And I'm telling you,
+
+[02:05:47] Caller 20 (Neal):  
+Bad?
+
+[02:05:47] Art Bell:  
+This- oh man, this one is the heartbreaker of all time. She's a Grecian girl, and you have never in all your life seen any anything like it.
 
 [02:05:58] Caller 20 (Neal):  
 Sounds good.

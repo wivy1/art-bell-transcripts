@@ -1268,7 +1268,7 @@ Because we are stuck on the learning curve, we are stuck on the learning- This i
 We don't get a new carrot unless we behave differently.
 
 [01:23:04] Edward A. Dames:  
-What do we want from this? Well, we want- we are in- What we really want, our deepest desires, is contact. That's what everybody wants. Contact. The intent, however, in the field is not contact per se. That's why I threw out my two teams, my scientific teams, because they were not interested in contact. They were interested in those magnificent machines that they perceived. They wanted that technology to take back and build, to have the military-industrial complex build. That is what their intent was.
+Mm-hmm. What do we want from this? Well, we want- we are in- What we really want, our deepest desires, is contact. That's what everybody wants. Contact. The intent, however, in the field is not contact per se. That's why I threw out my two teams, my scientific teams, because they were not interested in contact. They were interested in those magnificent machines that they perceived. They wanted that technology to take back and build, to have the military-industrial complex build. That is what their intent was.
 
 [01:23:39] Art Bell:  
 Sure.
@@ -2666,13 +2666,16 @@ They think one thing and they say something else. I've been shocked in my over t
 They sent a what?
 
 [02:59:03] Caller 8 (Ginny):  
-A light beam that curved around.
+A light beam that curved around Jupiter.
 
 [02:59:06] Art Bell:  
 Who's- who's they?
 
 [02:59:07] Caller 8 (Ginny):  
 I don't have the information, but I can fax it to you.
+
+[02:59:11] Art Bell:  
+All right.
 
 [02:59:11] Edward A. Dames:  
 Do you mean a ring around Jupiter, Ginny?

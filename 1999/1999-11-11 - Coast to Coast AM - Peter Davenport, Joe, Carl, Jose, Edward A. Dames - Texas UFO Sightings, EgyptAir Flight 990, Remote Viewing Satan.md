@@ -1086,7 +1086,13 @@ Boy, what a report that was.
 Yeah. Yeah. What a report that was. And if you listen carefully to Captain Carl, he sounded like he did not want to believe what he saw and was reaching out. This is my interpretation. And was reaching out for any other explanation that that might that just might explain it.
 
 [01:13:27] Peter Davenport:  
-Yeah. And I think properly so, because we do not know what that object was. We don't know what those three lights were. Anomalous? Yes, they were anomalous, but that doesn't mean that they necessarily came from somewhere other than this planet. I suspect there are a lot of things that our military and our intelligence agencies are working on that I guess conceivably could explain that. But it comes back to the points that both those gentlemen made, and that is why would they do it over Dallas? Why would they be flying in commercial air lanes and not be talking to the air traffic control system? Why would they not show up on radar? Why did they not have a transponder? Right. Why are their lights anomalous? Why did they not have standard lighting systems to alert other aircraft? I mean, if because of any one of those anomalies, if they bump into somebody up there and cause a disaster, then the people who put it there are on the hook for liability.
+Yeah. And I think properly so, because we do not know what that object was. We don't know what those three lights were. Anomalous? Yes, they were anomalous, but that doesn't mean that they necessarily came from somewhere other than this planet. I suspect there are a lot of things that our military and our intelligence agencies are working on that I guess conceivably could explain that. But it comes back to the points that both those gentlemen made, and that is why would they do it over Dallas? Why would they be flying in commercial air lanes and not be talking to the air traffic control system? Why would they not show up on radar? Why did they not have a transponder?
+
+[01:14:11] Art Bell:  
+Right.
+
+[01:14:11] Peter Davenport:  
+Why are their lights anomalous? Why did they not have standard lighting systems to alert other aircraft? I mean, if because of any one of those anomalies, if they bump into somebody up there and cause a disaster, then the people who put it there are on the hook for liability.
 
 [01:14:29] Art Bell:  
 Well, the aircrew member just said it'd be such a terrible waste of space. Peter, we're out of time. You're the National UFO Reporting Center. You are supported by donations. The address, if you would like to make some, and we would love that, is P.O. Box 45623, University Station, Seattle, Washington, a zip code of 98145. I'll give that again. The National UFO Reporting Center, P.O. Box 45623, University Station, Seattle, Washington Zip Code Nine Eight One Four Five, and there is an emergency 24-hour hotline. If something is happening right now, you can call area code 206-722-3000. That's 206-722-3000, 24 hours a day. One hell of a report, Peter. Thank you.
@@ -1689,7 +1695,13 @@ It appears to me from my research on myself, using technical remote viewing as a
 Yes.
 
 [02:10:12] Edward A. Dames:  
-Looking inside at all those shadowy pockets and things like that. Yes. It's a it's in terms of epistemology, the science of knowledge. This is a revelatory tool. It's knowledge by revelation. It gets you to a point where you can self realize. You can become self self-realized. You have knowledge of who you are, but that doesn't equal self-actualization because you have to act and choose on that knowledge. You may see true using that remote viewing, but you still have to act, make a choice, and act, and to get you to a new state of being in terms of any destiny potential. So I looked at those things, and I also wanted the perspective instead of looking from this point in my life outward along a timeline to the right, say by convention. I wanted to walk that line all the way to my own physical death, and then look back and have that perspective too to see what it was all about, and what I might have changed. What I and in in terms of a standard, standard being whatever created me or the control system that put me here, however you wish to call it. What what wasn't what was most important to guide me? If I had it to do over again, what would I have done differently? Which means, what would I do differently now?
+Looking inside at all those shadowy pockets and things like that.
+
+[02:10:15] Art Bell:  
+Yes, yes.
+
+[02:10:16] Edward A. Dames:  
+It's a it's in terms of epistemology, the science of knowledge. This is a revelatory tool. It's knowledge by revelation. It gets you to a point where you can self realize. You can become self self-realized. You have knowledge of who you are, but that doesn't equal self-actualization because you have to act and choose on that knowledge. You may see true using that remote viewing, but you still have to act, make a choice, and act, and to get you to a new state of being in terms of any destiny potential. So I looked at those things, and I also wanted the perspective instead of looking from this point in my life outward along a timeline to the right, say by convention. I wanted to walk that line all the way to my own physical death, and then look back and have that perspective too to see what it was all about, and what I might have changed. What I and in in terms of a standard, standard being whatever created me or the control system that put me here, however you wish to call it. What what wasn't what was most important to guide me? If I had it to do over again, what would I have done differently? Which means, what would I do differently now?
 
 [02:11:37] Art Bell:  
 Depending on what you believe, you may do it over again.
@@ -1853,7 +1865,13 @@ So then what happens? Somebody calls you back.
 Yes.
 
 [02:21:43] Art Bell:  
-All right. Correct. All right. Here are the numbers. Three numbers, 1-888-878-0333. That's 1-888-878-0333, or 1-877-878-1777. And I really do personally recommend them to you, particularly the first one. Now, GRV is not for everybody, is it, Ed?
+All right.
+
+[02:21:43] Edward A. Dames:  
+Correct.
+
+[02:21:44] Art Bell:  
+All right. Here are the numbers. Three numbers, 1-888-878-0333. That's 1-888-878-0333, or 1-877-878-1777. And I really do personally recommend them to you, particularly the first one. Now, GRV is not for everybody, is it, Ed?
 
 [02:22:19] Edward A. Dames:  
 No, it requires dedication and commitment to master the intermediate skills, skills that would essentially allow you to solve the problem of what brought like 990 down, or what that object was that your pilots earlier reported, that will require at least four months of instruction. It's 10 hours of instruction on both the tapes. We are offering $70 off the price last year's price of those tapes to as an incentive to buyers. So we want we've sold about 12,000 copies of tapes. So we have a lot of people out there who are on the same sheet of music. This is a standardized procedure. It's not a close your eyes, lay lay down, relax, and tell me what you see type of thing. It's very rigorous. Your eyes are open.
@@ -2102,7 +2120,19 @@ There is at least one area in North America that is extremely active in terms of
 Right.
 
 [02:37:00] Edward A. Dames:  
-We were actually at one point. There was a. You know how you buzz someone with an aircraft. I've done this before too, playing around with people. Sure. They did it to us. Sure. They did. We never got. We never got one of them to. I'll use the term loosely to land ever. We were hoping that might happen, but it did not happen. But it we got real close.
+We were actually at one point. There was a. You know how you buzz someone with an aircraft. I've done this before too, playing around with people.
+
+[02:37:09] Art Bell:  
+Sure.
+
+[02:37:09] Edward A. Dames:  
+They did it to us.
+
+[02:37:10] Art Bell:  
+Sure. They did that.
+
+[02:37:11] Edward A. Dames:  
+We never got. We never got one of them to. I'll use the term loosely to land ever. We were hoping that might happen, but it did not happen. But it we got real close.
 
 [02:37:21] Art Bell:  
 Well, you remember you and I were discussing the ranch that NIDS sponsors and what it would take to get one to land, and you remember you mentioned a mother and a child.

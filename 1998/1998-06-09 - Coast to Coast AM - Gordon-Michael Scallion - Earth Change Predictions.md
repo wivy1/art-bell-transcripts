@@ -95,7 +95,7 @@ Oh, I've got you. Okay.
 And it's about the size of a probably a beach ball, and it's swirling and moving. And I'm watching this thing, and now I'm really starting to get nervous. Up to this point, my rational mind was going through all the things it could be. You know, maybe I'm having too good a life. Maybe it's something to do with sun. I spend so much time in the sun. Maybe it's some kind of a sun-related thing to me. You know.
 
 [00:07:30] Art Bell:  
-About the IVs?
+What about the IVs?
 
 [00:07:32] Gordon-Michael Scallion:  
 Well, I didn't pay attention to the IVs at this time. They were just in my arm, and I didn't even think about that.

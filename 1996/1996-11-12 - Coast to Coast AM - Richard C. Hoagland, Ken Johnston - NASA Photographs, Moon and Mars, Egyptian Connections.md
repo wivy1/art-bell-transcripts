@@ -544,8 +544,17 @@ That's incredible. And Ken, again, there is no question about the fact that you 
 [00:55:42] Ken Johnston:  
 That's correct.
 
-[00:55:44] Richard C. Hoagland:  
-Gone. That's correct. Now what's important is that the gentleman that he's referring to, Dr. Thornton Page, who I knew and worked with at the same in the same time frame for separate reasons, but Thornton Page and I were friends. Dr. Page was a member of the original Robertson Panel.
+[00:55:43] Art Bell:  
+Gone.
+
+[00:55:44] Ken Johnston:  
+That's correct.
+
+[00:55:45] Art Bell:  
+All right.
+
+[00:55:45] Richard C. Hoagland:  
+Now what's important is that the gentleman that he's referring to, Dr. Thornton Page, who I knew and worked with at the same in the same time frame for separate reasons, but Thornton Page and I were friends. Dr. Page was a member of the original Robertson Panel.
 
 [00:56:02] Art Bell:  
 All right, hold it there. We'll come back to this, Richard. That just blows me away. Look, if you can't believe them once, then in my opinion, that lays a foundation for why you shouldn't believe them twice. We'll be right back.
@@ -674,7 +683,13 @@ They are perfectly safe. Nothing we find is going to change their perception and
 So, all right, if NASA has been manipulating images, even destroying images to prevent us from knowing some of this for so long, then why are we to imagine they will suddenly open up and do it right? Isn't the real answer that if they've done it and they've been doing it since the story, for example, Ken just told us, they will continue to do it, Richard C. Hoagland's demo demonstration or not?
 
 [01:09:30] Richard C. Hoagland:  
-Well, that would be one possible scenario, and my counter to that is that NASA is not a monolithic system. It seems clear to me now. In November of 1996, after we've gone through the remarkable summer, the August of 1996, with the press conference and the announcement of the microfossil, and then the British corroboration, oh yes, and all that,
+Well, that would be one possible scenario, and my counter to that is that NASA is not a monolithic system. It seems clear to me now. In November of 1996, after we've gone through the remarkable summer, the August of 1996, with the press conference and the announcement of the microfossil, and then the British corroboration,
+
+[01:09:54] Art Bell:  
+Oh yes.
+
+[01:09:55] Richard C. Hoagland:  
+And all that,
 
 [01:09:55] Art Bell:  
 Yes,
@@ -866,10 +881,16 @@ Yes.
 That seem designed to poke us and say, hey, you know, there's stuff I wish I could tell you, wondrous things out there that I- that eventually you will find out about?
 
 [01:31:56] Richard C. Hoagland:  
-Well, Neil Armstrong's classic. I actually ran the tape at Brevard. His classic comments at the White House two years ago at the 25th anniversary of the Apollo 11 landing on July 20th, the Osiris Resurrection date of 1969. Neil Armstrong started out his speech in the East Room of the White House, comparing himself and all the other astronauts to parrots. What do parrots do, Art? They basically tell you what other people tell them to say. That's right. They mimic.
+Well, Neil Armstrong's classic. I actually ran the tape at Brevard. His classic comments at the White House two years ago at the 25th anniversary of the Apollo 11 landing on July 20th, the Osiris Resurrection date of 1969. Neil Armstrong started out his speech in the East Room of the White House, comparing himself and all the other astronauts to parrots. What do parrots do, Art? They basically tell you what other people tell them to say.
 
 [01:32:26] Art Bell:  
-They repeat. Yes.
+That's right.
+
+[01:32:26] Richard C. Hoagland:  
+They mimic. They repeat.
+
+[01:32:27] Art Bell:  
+That's right. Yes.
 
 [01:32:28] Richard C. Hoagland:  
 And then he closed his speech with the most remarkable phraseology. He said to the students there, he said there are breakthroughs to be had for those who can remove one of truth's protective layers.
@@ -1455,7 +1476,13 @@ Because what I'm saying is that the Masonic tradition. Remember, the United Stat
 Richard, you've got to remember that people on the radio in the middle of the night half hear things and take them many times the wrong way or leap on them to forward their own agenda of dislike.
 
 [01:58:09] Richard C. Hoagland:  
-If you are a real American, meaning someone who believes in equality of opportunity, freedom of inquiry, the Bill of Rights, the Constitution, kind of hold a soft spot in your heart for Thomas Jefferson and all those guys. Sure. Then you are extolling in public what the Masonic tradition in private is teaching. What is interesting is that Kennedy apparently was seeking to extend that identical philosophy and protocol as part of a technological outreach program to our nearest planetary neighbor, to bring back information that could expand this concept of a democratic republic under under law under God. And something happened. And what we're trying to figure out, since it's clear now that that was the intent, and the participants are all part of the brotherhood who made this incredible miracle take place and happen. We got to figure out what went wrong. We have to make it go right again, and the only way that's going to happen is if a lot of people in this country get involved and demand to know the truth.
+If you are a real American, meaning someone who believes in equality of opportunity, freedom of inquiry, the Bill of Rights, the Constitution, kind of hold a soft spot in your heart for Thomas Jefferson and all those guys.
+
+[01:58:26] Art Bell:  
+Sure.
+
+[01:58:27] Richard C. Hoagland:  
+Then you are extolling in public what the Masonic tradition in private is teaching. What is interesting is that Kennedy apparently was seeking to extend that identical philosophy and protocol as part of a technological outreach program to our nearest planetary neighbor, to bring back information that could expand this concept of a democratic republic under under law under God. And something happened. And what we're trying to figure out, since it's clear now that that was the intent, and the participants are all part of the brotherhood who made this incredible miracle take place and happen. We got to figure out what went wrong. We have to make it go right again, and the only way that's going to happen is if a lot of people in this country get involved and demand to know the truth.
 
 [01:59:25] Art Bell:  
 Good enough. East of the Rockies, you're on the air with Richard C. Hoagland. Hi.

@@ -1223,13 +1223,13 @@ What does the average person? That's going to be valuable advice out there. As t
 Well, the best thing they can do is slowly start moving a portion of their wealth into the tangible markets. You mentioned North American Trading; they're brokers of gold.
 
 [01:54:16] Art Bell:  
-That's right.
+That's right. Numis-
 
 [01:54:17] Andrew Gause:  
 Give them a call.
 
 [01:54:18] Art Bell:  
-Numismatic gold. Yeah.
+Numis- numismatic gold. Yeah.
 
 [01:54:19] Andrew Gause:  
 Exactly. Call them up and say, you know, I want to buy gold and silver coins. Find a broker that deals in lawful issued constitutional gold and silver coins, and buy some. I mean, if you're not familiar with the market, familiarize yourself because we've all we've seen this so many times before that by now it's almost scientific. At that period from '77 to '80, for example, when inflation was raging, saw the average gold coin increase in value by 1,000%.
@@ -1685,10 +1685,22 @@ All right, Art, your guest is great. A great show again. Did the U.S. If the U.S
 Well, I don't think that we could count on the support of the military. The military, unfortunately falls under international law, and as recently evidenced by the Michael New case.
 
 [02:22:36] Art Bell:  
-So they're liable to be the enforcers, not the protectors.
+So they're liable to be the enforcers,
+
+[02:22:39] Andrew Gause:  
+Exactly.
+
+[02:22:40] Art Bell:  
+Not the protectors.
 
 [02:22:40] Andrew Gause:  
-Exactly. Yeah, I would be more worried about them. I'll tell you the one thing that does give me hope, though, is I see, and I'm not a member, and I don't support or promote the militias. They are your last line of defense. I think if the people decided that the military was going to act against us, and the president called out the militia, I think he could count on the people of the states to defend this country.
+Exactly.
+
+[02:22:41] Art Bell:  
+Mm-hmm.
+
+[02:22:41] Andrew Gause:  
+Yeah, I would be more worried about them. I'll tell you the one thing that does give me hope, though, is I see, and I'm not a member, and I don't support or promote the militias. They are your last line of defense. I think if the people decided that the military was going to act against us, and the president called out the militia, I think he could count on the people of the states to defend this country.
 
 [02:23:05] Art Bell:  
 Well, I don't know. There's two ways of looking at it. Oklahoma City. I've been talking about this militia thing with my audience a lot, Andrew, and what's what bothers me is it's another flashpoint. There's hot dogs in the FBI, the BATF particularly has a large group of them, and in the militia, or militias, and there are many fine, outstanding, responsible militias out there, but there's also hot dogs.

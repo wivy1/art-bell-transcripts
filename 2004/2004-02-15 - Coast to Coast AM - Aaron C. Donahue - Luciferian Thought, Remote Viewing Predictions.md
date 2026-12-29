@@ -1967,13 +1967,10 @@ All of this really is true. I mean, it tracks in an eerie kind of way, and if yo
 I don't think it's eerie. I think it's true, and I think that the faster it comes along, I think the better it will be. One question I want to ask Aaron, though, is: I think the oceans are dying. Now, if the oceans die, what happens to us?
 
 [02:28:54] Aaron C. Donahue:  
-You're correct. The oceans are dying, and it's the saddest thing. It's horrible. And you know, we're developing war. We're getting ready for a global conflict, and we're developing technologies. You don't even know the half of it. I know.
+You're correct. The oceans are dying, and it's the saddest thing. It's horrible. And you know, we're developing war. We're getting ready for a global conflict, and we're developing technologies. You don't even know the half of it. I know most of it.
 
 [02:29:06] Art Bell:  
-I bet.
-
-[02:29:07] Art Bell:  
-I bet we don't know the half of it.
+I bet. I bet we don't know the half of it.
 
 [02:29:09] Aaron C. Donahue:  
 It's horrible what we're doing to our marine life because of these technologies involving communications and you know President Bush has given the okay to develop everything between HAARP. And by the way, we're going to begin. I'm going to get in trouble for this, but I have to do it because I'm so incensed by it. We are if you if we reelect President Bush,

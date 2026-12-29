@@ -1067,7 +1067,13 @@ That's right. They actually have all the data.
 And where did they? Out of curiosity, Roger, where did they turn out be becoming resonant?
 
 [01:54:21] Roger Tolces:  
-Oh, you know, I don't remember. It's been such a long time. I don't. I'd have to go back and look at the paper. But there was a tremendous amplification factor when you consider that the size of the bed. It was. Oh. It was considerable, and if you're that proximity to the source, like laying right on it, it could be a substantial problem.
+Oh, you know, I don't remember. It's been such a long time. I don't. I'd have to go back and look at the paper. But there was a tremendous amplification factor when you consider that the size of the bed. It was-
+
+[01:54:33] Art Bell:  
+Uh-oh.
+
+[01:54:33] Roger Tolces:  
+It was considerable, and if you're that proximity to the source, like laying right on it, it could be a substantial problem.
 
 [01:54:41] Art Bell:  
 Okay, wild card line. You're on the air with Roger Tolces and Art Bell. Hi.
@@ -1079,7 +1085,13 @@ How you doing, Art? Roger and Art.
 I'm just fine, sir.
 
 [01:54:48] Caller 11:  
-I have some points to make here, and I like your opinions, especially Roger's and yours, Art. During World War II, the Navajo code talkers they spoke over open lines, and everybody knew that everybody was listening, especially the Japanese. And certain things that they could talk about, for instance, they called tanks turtles, and they had a different, you know, they used basically animal names for different battleships or whatever. But I'm sure Al Qaeda knows, you know, about this program as much as we do, and they're not going to, you know, chances are they're not going to get on there and say we're going to blow this up at a certain time at a certain date. You know, it'd be more like, hey, let's have coffee, and you know, I'll have mine with extra sugar. You know what I'm saying? I'm sure they can talk over open phone lines, and in the meantime, the only people that are getting affected by this is the average American being snooped on. Now, another point: World War II again. Does the phrase "John has a long mustache" mean anything? Look at how many code words were sent to the French Resistance over open lines. But then again, you know, nobody knew what it meant, and it was only intended for certain people, and they knew that meant go.
+I have some points to make here, and I like your opinions, especially Roger's and yours, Art. During World War II, the Navajo code talkers they spoke over open lines, and everybody knew that everybody was listening, especially the Japanese. And certain things that they could talk about, for instance, they called tanks turtles, and they had a different, you know, they used basically animal names for different battleships or whatever. But I'm sure Al Qaeda knows, you know, about this program as much as we do, and they're not going to, you know, chances are they're not going to get on there and say we're going to blow this up at a certain time at a certain date. You know, it'd be more like, hey, let's have coffee, and you know, I'll have mine with extra sugar. You know what I'm saying?
+
+[01:55:33] Art Bell:  
+Yeah.
+
+[01:55:33] Caller 11:  
+I'm sure they can talk over open phone lines, and in the meantime, the only people that are getting affected by this is the average American being snooped on. Now, another point: World War II again. Does the phrase "John has a long mustache" mean anything? Look at how many code words were sent to the French Resistance over open lines. But then again, you know, nobody knew what it meant, and it was only intended for certain people, and they knew that meant go.
 
 [01:56:01] Art Bell:  
 So what you're saying is, if they would use simple phrases like that, they couldn't be detected anyway.
@@ -1133,7 +1145,13 @@ Well, just think about it for a second. How could they possibly have done someth
 Good point. Wildcard line, you're on the air with Roger Tolces and Art Bell. Hi.
 
 [01:59:02] Caller 12:  
-Good morning. Good evening. Morning, whatever, gentlemen. Yes. You guys have brought up some of the very reasons tonight. I can bring up another one. This is about the NSA net, the NSA monitoring information. There is. It's very easy to disrupt, and it's very easy to bypass. You guys brought up these exact points. The logical conclusion is that it's not intended for terrorists. It never was. You were just given a reason to agree to it, a reason to give up rights to say okay to the system. It's obvious it's not made for terrorists because anyone high level enough. Let me give you an example. You got enough people mad right now that don't want it on the side of the people that don't want it. Sure, just get a million people to say the catchphrases on their phones the same day, shut it down quick. So that's the whole thing. It's easy to shut down. It's easy to bypass. Therefore, it's not made for high level terrorist.
+Good morning. Good evening. Morning, whatever, gentlemen.
+
+[01:59:06] Art Bell:  
+Yes.
+
+[01:59:06] Caller 12:  
+You guys have brought up some of the very reasons tonight. I can bring up another one. This is about the NSA net, the NSA monitoring information. There is. It's very easy to disrupt, and it's very easy to bypass. You guys brought up these exact points. The logical conclusion is that it's not intended for terrorists. It never was. You were just given a reason to agree to it, a reason to give up rights to say okay to the system. It's obvious it's not made for terrorists because anyone high level enough. Let me give you an example. You got enough people mad right now that don't want it on the side of the people that don't want it. Sure, just get a million people to say the catchphrases on their phones the same day, shut it down quick. So that's the whole thing. It's easy to shut down. It's easy to bypass. Therefore, it's not made for high level terrorist.
 
 [02:00:00] Art Bell:  
 Well, you know, it's funny. I used to joke about that. I used to say, "Why doesn't everybody get together and say bomb or nuclear or something like that?" Right in the middle of a phone conversation. I used to joke about that, but I, you may notice, I don't joke about that anymore because I'm not interested in screwing up their ability to intercept something that might mean life or death for a lot of Americans, Roger.

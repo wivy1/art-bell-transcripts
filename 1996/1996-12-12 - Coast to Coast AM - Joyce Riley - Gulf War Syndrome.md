@@ -1854,10 +1854,22 @@ Because remember those scuds that were fired
 At Israel. Yeah, but she said there was one scud, to the best of her knowledge, I believe, that contained some chemical weapons and no biologicals. That's what Joyce Riley said.
 
 [02:45:47] Caller 31:  
-And if you remember, the United States did its damnedest to keep Israel from retaliating. That's right. And possibly retaliating with its nukes. That's right.
+And if you remember,
+
+[02:45:48] Art Bell:  
+And the Israelis-
+
+[02:45:49] Caller 31:  
+The United States did its damnedest to keep Israel from retaliating.
+
+[02:45:53] Art Bell:  
+That's right.
+
+[02:45:54] Caller 31:  
+And possibly retaliating with its nukes.
 
 [02:45:57] Art Bell:  
-That's right. And so maybe we were just following our own policy, and even though chemicals and biologicals were used. We didn't make it public, so we wouldn't have to retaliate, as we were trying to prevent the Israelis from doing.
+That's right. That's right. And so maybe we were just following our own policy, and even though chemicals and biologicals were used. We didn't make it public, so we wouldn't have to retaliate, as we were trying to prevent the Israelis from doing.
 
 [02:46:12] Caller 31:  
 And the U.S. did issue a very public warning to Saddam to not use those weapons against us, otherwise there would have been apparently with retaliation.

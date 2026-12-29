@@ -887,9 +887,12 @@ Okay. And then, in regards to Atlantis,
 Yeah.
 
 [00:56:03] Caller 4 (Mickey):  
-My understanding has always been that if you look at the world and you place it on a map, you can see where each country fits in with the other country. Right.
+My understanding has always been that if you look at the world and you place it on a map, you can see where each country fits in with the other country.
 
-[00:56:13] Wendy Lockwood:  
+[00:56:12] Wendy Lockwood:  
+Right. That's the con-
+
+[00:56:13] Art Bell:  
 That's true.
 
 [00:56:13] Caller 4 (Mickey):  
@@ -3695,13 +3698,19 @@ There's a report from Fidgetland. They work on the first caller line.
 [02:57:20] Art Bell:  
 So you found a new place to live. I take it.
 
-[02:57:24] Caller 22 (Phil):  
-Yes. For the time being.
+[02:57:25] Caller 22 (Phil):  
+Yes.
 
-[02:57:25] Art Bell:  
-Sort of. Yeah.
+[02:57:26] Art Bell:  
+Sort of?
 
 [02:57:26] Caller 22 (Phil):  
+For the time being.
+
+[02:57:27] Art Bell:  
+Sort of, yeah.
+
+[02:57:27] Caller 22 (Phil):  
 For the time being, but we don't. We don't broadcast from our house.
 
 [02:57:29] Art Bell:  
@@ -3801,19 +3810,22 @@ Sure do. I'll scoot it out real quick here. It's here you go. If you send me an 
 95060\.
 
 [02:59:33] Mr. Fidget:  
-Yes, sir. Yep.
+Yes, sir.
 
-[02:59:33] Caller 23:  
+[02:59:33] Art Bell:  
+Yep.
+
+[02:59:34] Caller 23:  
 Thank you much.
 
 [02:59:35] Art Bell:  
-All right, take care. Good night.
+All right, take care.
 
-[02:59:37] Caller 23:  
-Yep.
+[02:59:36] Mr. Fidget:  
+Have a good night.
 
 [02:59:37] Art Bell:  
-East of the Rockies, you're on the air with Mr. Fidget. Hello.
+Yep. East of the Rockies, you're on the air with Mr. Fidget. Hello.
 
 [02:59:40] Caller 24 (Zach):  
 Hey there. How the hell y'all doing?

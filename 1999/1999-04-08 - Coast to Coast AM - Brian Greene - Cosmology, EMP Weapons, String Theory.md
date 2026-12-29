@@ -2027,10 +2027,10 @@ Yes, but Doctor, shouldn't that energy be applied to all matter equally from all
 It is, but even though it's applied to matter equally in all directions, it has the net effect. It turns out, and this is not obvious, but it has a net effect if it has the right sign. It turns out to wind up pushing everything away from everything else. Now, it pushes everything away from everything else equally, so it's impacting all matter in the same way. But it has a net effect of causing the universe to expand at an ever-quickening pace, and that's possibly one resolution to that experimental finding. Now, the caller asked, "What would that mean for the string theory?"
 
 [02:45:37] Art Bell:  
-Yes.
+Yes, yes.
 
 [02:45:37] Brian Greene:  
-Yes. And as I explain in the book, it turns out that string theory allows for the universe to have a cosmological constant. As yet, we don't quite understand the theory well enough to predict how big that constant would be, how much energy there would be, but it is consistent with the theory for the universe to have this energy, and therefore string theory can accommodate this experimental finding that the universe may in fact be expanding at an ever-quickening rate.
+And as I explain in the book, it turns out that string theory allows for the universe to have a cosmological constant. As yet, we don't quite understand the theory well enough to predict how big that constant would be, how much energy there would be, but it is consistent with the theory for the universe to have this energy, and therefore string theory can accommodate this experimental finding that the universe may in fact be expanding at an ever-quickening rate.
 
 [02:46:05] Art Bell:  
 Quickening. All right. First-time caller line. You're on the air with Dr. Brian Greene and Art Bell. Where are you, please?

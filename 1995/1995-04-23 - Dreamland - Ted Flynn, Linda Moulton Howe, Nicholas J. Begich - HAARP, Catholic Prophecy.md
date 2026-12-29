@@ -457,11 +457,14 @@ The you know we could get into any country. I was just in Canada a month ago. As
 
 Now, if you want to take a look at Mexico, where we just gave through the IMF and government guarantees and loans about $20 billion. If we gave Mexico $20 billion tomorrow morning, they'll need another $50 billion by dinner.
 
-[00:46:01] Ted Flynn:  
-As a matter of fact, nothing is going to turn Mexico around.
+[00:46:01] Art Bell:  
+As a matter of fact, Ted-
+
+[00:46:02] Ted Flynn:  
+Nothing is going to turn Mexico around. It's too far gone.
 
 [00:46:04] Art Bell:  
-That's right. Far gone. That's right. The 20 billion didn't even. There was a one-day spike in the Mexican stock market, and the peso kept right on falling.
+That's right. That's right. The 20 billion didn't even. There was a one-day spike in the Mexican stock market, and the peso kept right on falling.
 
 [00:46:13] Ted Flynn:  
 I just came back last Wednesday from being in Puerto Rico, Santo Domingo in the Dominican Republic, Costa Rica, and Panama. I spent 14 days in those four places cumulatively, and the stories that I was hearing about Mexico were almost unbelievable economically. To where in one state in Mexico alone, 5,000 restaurants are closing. More closed. And this is the man that I was with in Panama, who was born and brought up in Mexico. His family still in Mexico, and he is a very large distributor of goods in the Canal Zone, up in the Colón area.

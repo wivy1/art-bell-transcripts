@@ -643,7 +643,13 @@ Well, yes, they were. They were done at the same time, and-
 No, the same diameter.
 
 [01:07:50] Colm Kelleher:  
-Oh, the diameter? No. They were not the same diameter. The well, if you assume the smallest one that we know of was in the range of inches, and the largest in that formation was over 70 feet.
+Oh, the diameter? No. They were not the same diameter. The-
+
+[01:07:55] Caller 1:  
+Well, if you assume that they're-
+
+[01:07:56] Colm Kelleher:  
+The smallest one that we know of was in the range of inches, and the largest in that formation was over 70 feet.
 
 [01:08:05] Art Bell:  
 So in other words, sir, if it was kind of like an outward going spiral, I think there were 13 different sized circles. I may be wrong here, but I think.
