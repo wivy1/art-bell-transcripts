@@ -350,7 +350,13 @@ All right.
 You see, there is a constant in talk radio, and that is that Richard C. Hoagland cannot get through such an explanation in one minute. There is no way.
 
 [00:23:30] Richard C. Hoagland:  
-Well, I actually almost did. The conclusion is that we were looking at the geometry of the physics. That somebody who'd done this stuff on Mars. I'm going to say very clearly tonight and emphatically. And I want to get to the Mars stuff in a few minutes. Yep. There is stuff on Mars, and there are folks that are hiding that stuff from you because of the physics we are discussing and the implications of that physics, which has not arisen in polite circles of discussion, science or otherwise, for about 100 years. Because what we discovered was that this geometry, linked to this physics, was not brand new. It wasn't alien. It wasn't foreign. It wasn't you know hot off the presses. It was old. We humans had literally been walking down this path. Some of the giants of the founding of the science of physics 100 years ago had begun the first baby steps down this path of hyperdimensional reality. And Kaku covers this very elegantly in his book.
+Well, I actually almost did. The conclusion is that we were looking at the geometry of the physics. That somebody who'd done this stuff on Mars. I'm going to say very clearly tonight and emphatically. And I want to get to the Mars stuff in a few minutes.
+
+[00:23:43] Art Bell:  
+Yep.
+
+[00:23:43] Richard C. Hoagland:  
+There is stuff on Mars, and there are folks that are hiding that stuff from you because of the physics we are discussing and the implications of that physics, which has not arisen in polite circles of discussion, science or otherwise, for about 100 years. Because what we discovered was that this geometry, linked to this physics, was not brand new. It wasn't alien. It wasn't foreign. It wasn't you know hot off the presses. It was old. We humans had literally been walking down this path. Some of the giants of the founding of the science of physics 100 years ago had begun the first baby steps down this path of hyperdimensional reality. And Kaku covers this very elegantly in his book.
 
 [00:24:32] Art Bell:  
 He does.
@@ -449,7 +455,13 @@ Okay, so you're using this then as support for hyperdimensional physics theory.
 Oh yeah, all right. Because the hyperdimensional model predicts that these so-called constants, in fact, are subject to change. Furthermore, the model details very accurately what will produce the changes and what the results of these changes should be.
 
 [00:28:38] Art Bell:  
-Richard, you mentioned Professor Greenberg at the University of Washington. Yep. And so I'm going to do this. He has been an antagonist of yours for a long time. He sends me email all the time. He wants your butt. He wants to debate you. Now, how do you respond to that?
+Richard, you mentioned Professor Greenberg at the University of Washington.
+
+[00:28:42] Richard C. Hoagland:  
+Yep.
+
+[00:28:43] Art Bell:  
+And so I'm going to do this. He has been an antagonist of yours for a long time. He sends me email all the time. He wants your butt. He wants to debate you. Now, how do you respond to that?
 
 [00:28:58] Richard C. Hoagland:  
 He's not real.
@@ -1292,7 +1304,13 @@ Linked to other planets, linked to the sun. I mean, you're looking. If you could
 I've heard that, yes.
 
 [01:22:49] Richard C. Hoagland:  
-South Pacific. Yes, well, there has been a huge volcanic field, an incredible eruption discovered by the underwater guys at Lamont-Doherty and other you know deep sea geophysical institutions. Guess where it lives. Where? 19.5 south
+South Pacific. Yes, well, there has been a huge volcanic field, an incredible eruption discovered by the underwater guys at Lamont-Doherty and other you know deep sea geophysical institutions. Guess where it lives.
+
+[01:23:06] Art Bell:  
+Where?
+
+[01:23:06] Richard C. Hoagland:  
+19.5 south.
 
 [01:23:08] Art Bell:  
 At where?
@@ -1646,7 +1664,13 @@ Enough for me to ask you that question again, and the question is: at present ra
 Unknown at the moment. I do believe that the change is specific. It's not planetary. In other words, everything is not bad all over. There are regions. What this will force is migrations from those regions where conditions are not conducive to normal existence to regions which are more stable. That's part of the planetary grid.
 
 [01:40:28] Art Bell:  
-All right, then let's get local. America has succeeded for a whole variety of reasons. Yep. One of which is the climate has been favorable for the central part of the country to produce immense amounts food, and one can imagine there wouldn't have to be a lot of change before that changed, and the productive zone for food would move to Canada or South America or wherever it's headed. Right. But it wouldn't be here anymore, and that would be important for us. So, how about that kind of local question?
+All right, then let's get local. America has succeeded for a whole variety of reasons.
+
+[01:40:34] Richard C. Hoagland:  
+Yep.
+
+[01:40:35] Art Bell:  
+One of which is the climate has been favorable for the central part of the country to produce immense amounts food, and one can imagine there wouldn't have to be a lot of change before that changed, and the productive zone for food would move to Canada or South America or wherever it's headed. Right. But it wouldn't be here anymore, and that would be important for us. So, how about that kind of local question?
 
 [01:41:03] Richard C. Hoagland:  
 Well, all right, change is not uniform. In other words, if a certain region, let's say the breadbasket, can't grow wheat, there are other crops that could grow that would be, for instance, like a warmer climate, et cetera, et cetera. So change. I mean, the CIA was predicting this just based on global warming models of CO2 20 and 30 years ago that there would be global changes that would make major differences in certain regions. All we're saying is, yes, they were right, and maybe they had a little more insight into the fundamental drivers than were produced in those papers. It's not going to eradicate the human species. It's not going to obliterate, you know, civilization because it will be slow enough; it can be accommodated. What is the unpredictable part? Are the discontinuities, the sudden, traumatic catastrophe, which the model says is working in the data, and so we got to get a much better handle on the model to predict when such a catastrophe may in fact occur.
@@ -2036,7 +2060,13 @@ Because if the trajectory was too shallow, they would skip off the atmosphere, i
 Right.
 
 [02:06:44] Richard C. Hoagland:  
-So they had to do a couple of mid-course burns to put them back on the right trajectory, and they kept going shallow. Yep. Well, what does going shallow mean? If you look at it in terms of an Earth-Moon reference, it means the trajectory was moving farther from the center of the Earth, meaning the force of gravity, whatever this mysterious thing is, pulling that spacecraft home, was less than calculated by the computer models of gravity stored in the Houston computers.
+So they had to do a couple of mid-course burns to put them back on the right trajectory, and they kept going shallow.
+
+[02:06:50] Art Bell:  
+Yep.
+
+[02:06:51] Richard C. Hoagland:  
+Well, what does going shallow mean? If you look at it in terms of an Earth-Moon reference, it means the trajectory was moving farther from the center of the Earth, meaning the force of gravity, whatever this mysterious thing is, pulling that spacecraft home, was less than calculated by the computer models of gravity stored in the Houston computers.
 
 [02:07:16] Art Bell:  
 My question is, why was that particularly demonstrable in thirteen versus any of the other any other mission?

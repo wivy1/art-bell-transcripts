@@ -670,7 +670,13 @@ I think we take a look at the news media as a responsible entity, or the scienti
 They're going to go for somebody with a metal hat, a little twirly thing.
 
 [00:54:06] Kevin Randle:  
-And so they can go back and and say and say, well, I don't believe in this stuff. Look what I found. Instead of instead of investing investing the time and the effort in learning exactly what goes on in the UFO phenomena, you mentioned yourself the Heaven's Gate event is linked directly to the flying to the UFO phenomenon as if we're somehow responsible. In fact, I saw Harlan Ellison on the Sci Fi Channel this Sunday lamenting the fact that all these crazy people believe in flying saucers and look what it got them. You know, 39 people are dead in Southern California. Right. And and that's no more fair than to blame the Catholic for the Guyana tragedy and Jim Jones, you know he was no more a Catholic or a Christian in the sense that the people at Heaven's Gate are ufologists, and so we get tarred with that brush, and nobody bothers in the journalistic community to understand that we're not responsible for that craziness.
+And so they can go back and and say and say, well, I don't believe in this stuff. Look what I found. Instead of instead of investing investing the time and the effort in learning exactly what goes on in the UFO phenomena, you mentioned yourself the Heaven's Gate event is linked directly to the flying to the UFO phenomenon as if we're somehow responsible. In fact, I saw Harlan Ellison on the Sci Fi Channel this Sunday lamenting the fact that all these crazy people believe in flying saucers and look what it got them. You know, 39 people are dead in Southern California.
+
+[00:54:42] Art Bell:  
+Right.
+
+[00:54:43] Kevin Randle:  
+And that's no more fair than to blame the Catholic Church for the Guyana tragedy and Jim Jones, you know he was no more a Catholic or a Christian in the sense that the people at Heaven's Gate are ufologists, and so we get tarred with that brush, and nobody bothers in the journalistic community to understand that we're not responsible for that craziness.
 
 [00:55:07] Art Bell:  
 All right, well I want to talk to you about Heaven's Gate, and I want to talk to you about Dr. Steven Greer, who just recently made a very serious attempt, valiant attempt that really went nowhere in the press, and it should have. So stay right there, Kevin. We'll be back to you. It's the bottom of the hour. Once again, I'm Art Bell. We are talking ufology, the general state, I guess, of ufology in a way, with a man who should know about it, Kevin Randle. I'm Art Bell, and this is the American CBC Radio Network.

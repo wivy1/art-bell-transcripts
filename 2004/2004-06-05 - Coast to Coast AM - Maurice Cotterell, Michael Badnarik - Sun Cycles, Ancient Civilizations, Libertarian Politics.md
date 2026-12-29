@@ -465,7 +465,19 @@ And what happened then was that a new, so a neutral sheet cycle began, which the
 How did they know that? What knowledge did they have to know that?
 
 [01:08:57] Maurice Cotterell:  
-Well, first of all, we have to show a scientific approach, a rational approach to all of these questions. We can't just say I think or could it be. We have to go one step at a time logically, and then the answers become apparent and quite clear.
+Well, first of all, we have to show a scientific approach, a rational approach to all of these questions. We can't just say I think or
+
+[01:09:05] Art Bell:  
+Yes.
+
+[01:09:05] Maurice Cotterell:  
+could it be.
+
+[01:09:06] Art Bell:  
+Yes.
+
+[01:09:06] Maurice Cotterell:  
+We have to go one step at a time logically, and then the answers become apparent and quite clear.
 
 [01:09:11] Art Bell:  
 All right.

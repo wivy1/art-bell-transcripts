@@ -80,7 +80,13 @@ Well, you'll like this analogy, Art. When I've thought about what altered states
 How long does a dream take? In other words, that when I have my dream, I'm dreaming. Boy, it could be long. Seems like long periods of time because I'm very involved in doing what I'm doing, and a lot of time in the dream passes. In fact, how quickly do those dreams occur?
 
 [00:07:41] Charles T. Tart:  
-Well, you know, for about 100 years, everybody believed that dreams happened at a tremendously accelerated time space, and it's funny when you look back on it because it all sort of came down to one report written by an 80-year-old man about a dream he'd had 50 years before. It seemed to happen very fast, but somehow was what people wanted to believe. What we now know, there's a specific brainwave pattern that happens that's associated with dreaming. Right? I don't want to say that is dreaming, but if you wake people from this brainwave pattern, about 90% of the time, you get a dream report. And time runs in that dream state. It's called a stage one rapid eye movement period. Time runs at about the same rate as it runs in ordinary life.
+Well, you know, for about 100 years, everybody believed that dreams happened at a tremendously accelerated time space, and it's funny when you look back on it because it all sort of came down to one report written by an 80-year-old man about a dream he'd had 50 years before. It seemed to happen very fast, but somehow was what people wanted to believe. What we now know, there's a specific brainwave pattern that happens that's associated with dreaming. Right?
+
+[00:08:07] Art Bell:  
+Right.
+
+[00:08:07] Charles T. Tart:  
+I don't want to say that is dreaming, but if you wake people from this brainwave pattern, about 90% of the time, you get a dream report. And time runs in that dream state. It's called a stage one rapid eye movement period. Time runs at about the same rate as it runs in ordinary life.
 
 [00:08:22] Art Bell:  
 It does.
@@ -566,7 +572,13 @@ No, scientism's been around for a long time. I mean, the world of science has be
 Yes.
 
 [00:34:58] Charles T. Tart:  
-And all of a sudden, people feel like they really know it now. Like in your physics classes, were you taught the theory of gravity, or were you taught the law of gravity? What's that psychological change where a theory comes into a law? That tells you something about psychological rigidity. A paradigm shifts. Yeah. Now a paradigm's all right in a way; it focuses people. You get real precise research within certain lines, but it ignores other things. Okay, the scientific paradigm we have tends to just automatically throw out all these paranormal phenomena. But I have almost never met anyone who rejects these phenomena who's actually bothered to look at the data. And I can't respect people who aren't being scientific about it. Yeah, I mean if they want to say it's my religious conviction that this is all nonsense, I won't look. That's fine. But if they want to pretend to be scientists, they've got an obligation to look at the data, and that means thousands of experiments to read about.
+And all of a sudden, people feel like they really know it now. Like in your physics classes, were you taught the theory of gravity, or were you taught the law of gravity? What's that psychological change where a theory comes into a law? That tells you something about psychological rigidity.
+
+[00:35:13] Art Bell:  
+A paradigm shifts.
+
+[00:35:15] Charles T. Tart:  
+Yeah. Now a paradigm's all right in a way; it focuses people. You get real precise research within certain lines, but it ignores other things. Okay, the scientific paradigm we have tends to just automatically throw out all these paranormal phenomena. But I have almost never met anyone who rejects these phenomena who's actually bothered to look at the data. And I can't respect people who aren't being scientific about it. Yeah, I mean if they want to say it's my religious conviction that this is all nonsense, I won't look. That's fine. But if they want to pretend to be scientists, they've got an obligation to look at the data, and that means thousands of experiments to read about.
 
 [00:35:50] Art Bell:  
 So you spend a lot of time defending positions, I'm sure.
@@ -644,7 +656,13 @@ Oh yeah.
 And many times it runs contrary to what would seem to be the appropriate, the proper decision, or the money making decision, or whatever. I don't make it on the basis. I make it on the basis of something inside that simply says, "Do this. This is what you've got to do."
 
 [00:41:06] Charles T. Tart:  
-Well, intuition can be really valuable that way if it's used with ESP. Let me tell you an interesting study that was done several times by a parapsychologist named Douglas Dean. He would go to conventions of chief executive officers of major corporations, and after a speech on ESP, he'd give them the test of precognition, where they really have to be able to predict the future. This was a random number generated by a computer later. He found that people who scored more successfully on this were people whose companies had doubled their net worth in the last five years. You do. Now think about it.
+Well, intuition can be really valuable that way if it's used with ESP. Let me tell you an interesting study that was done several times by a parapsychologist named Douglas Dean. He would go to conventions of chief executive officers of major corporations, and after a speech on ESP, he'd give them the test of precognition, where they really have to be able to predict the future. This was a random number generated by a computer later. He found that people who scored more successfully on this were people whose companies had doubled their net worth in the last five years.
+
+[00:41:37] Art Bell:  
+Really?
+
+[00:41:37] Charles T. Tart:  
+Now think about it.
 
 [00:41:38] Art Bell:  
 I am. That's-

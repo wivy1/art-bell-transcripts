@@ -458,7 +458,13 @@ Oh my God, I can't believe I got through. I think it's easier to talk to Preside
 Well, how about that?
 
 [00:38:45] Caller 7 (Marcelo):  
-Yep, and I'm watching a program here on TV about UFOs, and I wonder if there is UFO. Why the government holds such information? Because I believe there's going to be a day that they're just not going to be wandering around. They're going to. A lot of people will see that, and will be proved, you know, that they really are there. You know, there's not going to be any way that they're going to hide that information.
+Yep, and I'm watching a program here on TV about UFOs, and I wonder if there is UFO. Why the government holds such information? Because I believe there's going to be a day that they're just not going to be wandering around. They're going to. A lot of people will see that, and will be proved, you know, that they really are there.
+
+[00:39:09] Art Bell:  
+They really-
+
+[00:39:09] Caller 7 (Marcelo):  
+You know, there's not going to be any way that they're going to hide that information.
 
 [00:39:11] Art Bell:  
 There is no way. They really are there. Case closed. See, I can do it just like they can. I've seen two of them in my lifetime. Case closed. There are UFOs. What they are, what they are, is a different question.

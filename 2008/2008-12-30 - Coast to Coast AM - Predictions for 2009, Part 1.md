@@ -247,10 +247,10 @@ My back is going to eternally be a problem for me. That's just the way it is, an
 But you're going ticking along.
 
 [00:26:00] Art Bell:  
-I'm still ticking,
+I'm still ticking.
 
 [00:26:01] Caller 6 (Ricardo):  
-Right? And condolences for your mom, by the way.
+Great. And condolences for your mom, by the way.
 
 [00:26:05] Art Bell:  
 Thank you. Thank you
@@ -1292,7 +1292,13 @@ Yeah.
 Too bad. They really needed water, you know.
 
 [01:24:31] Caller 23 (Robin):  
-Oh, I know. I know. It's going to get worse, but they also say, what is it coming into Year of the Ox? So hopefully you'll be able to just tread through it. The state's strong, and you'll be able to make it through.
+Oh, I know. I know. It's going to get worse, but they also say, what is it coming into Year of the Ox?
+
+[01:24:38] Art Bell:  
+Right.
+
+[01:24:38] Caller 23 (Robin):  
+So hopefully you'll be able to just tread through it. The state's strong, and you'll be able to make it through.
 
 [01:24:43] Art Bell:  
 Okay.
@@ -2158,13 +2164,13 @@ Well, that's another reason I believe it's going to happen, Art. For that additi
 That's right. But I suppose I could have an awful lot of listeners that have been turned into mush by you know, death rays.
 
 [02:03:47] Caller 38 (Ron):  
-I don't think that's going to happen.
+I don't think that's going to happen, Art.
 
 [02:03:51] Art Bell:  
 I'll see you later.
 
 [02:03:53] Caller 38 (Ron):  
-All right, buddy.
+All right, buddy. Thank you.
 
 [02:03:54] Art Bell:  
 Bye. The year of full disclosure could be. You know, a lot of strange things do occur when really hard financial times hit. As I mentioned earlier, we tend to have wars, and all kinds of really weird things. I mean, they do that. They take our mind off what's going on, right? And that certainly would do it. Full disclosure about what's been going on here on Earth, and done by Obama, the new guy. Maybe he'll just trot on in and say, like Carter wanted to do, "I want all the information, and I want it now. I want it on my desk right now." Before we decide about the rest of this money, how to get it there? West of the Rockies, you're on the air. Good morning.
@@ -2719,7 +2725,13 @@ Uh huh.
 And remember, you can tune a piano, but you can't tune a fish.
 
 [02:28:35] Art Bell:  
-Ah. You have a very good night, sir, and that'll be prediction number 43. George hitches himself up this year. Okay, wild card line. You're on the air. Hello.
+Ah. You have a very good night, sir, and
+
+[02:28:40] Caller 49:  
+Thank you.
+
+[02:28:40] Art Bell:  
+That'll be prediction number 43. George hitches himself up this year. Okay, wild card line. You're on the air. Hello.
 
 [02:28:51] Caller 50 (Alden):  
 Hello, Art.

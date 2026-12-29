@@ -749,7 +749,13 @@ And so 10 feet of that is in the capsule, and the rest is in the fuel tank and t
 And you, of course, are going to be up at the very top.
 
 [00:59:32] Brian Walker:  
-I'll be up at the very top. The main concern with this whole thing, obviously, is stability. The most dangerous thing I'm going to encounter is if the first few seconds of launch I am not stable. That's where my greatest risk comes in, because once I get above a certain point, the higher I get, the more of a safety factor I have because I have more time to deal with problems.
+I'll be up at the very top. The main concern with this whole thing, obviously, is stability. The most dangerous thing I'm going to encounter is if the first few seconds of launch I am not stable. That's where my greatest risk comes in, because once I get above a certain point, the higher I get, the more of a safety factor I have
+
+[00:59:52] Art Bell:  
+You bet.
+
+[00:59:52] Brian Walker:  
+because I have more time to deal with problems.
 
 [00:59:55] Art Bell:  
 And by the way, have you allowed for that? In other words, if once you've gained enough altitude, there is a sudden problem, do you have any escape route?
@@ -1679,7 +1685,13 @@ But if it comes down to someone saying, "Well, no, we're not going to let you go
 Right.
 
 [01:52:02] Brian Walker:  
-To put it, let me put it in short verse. I am not going to let the possibility of some bureaucracy prevent me when there's so many hurdles I have to overcome now. So, in due course, when I get closer to that launch date, I will begin the process of getting a waiver, but there's so many things I have to do to make sure this project comes out right. That's kind of like the last thing on my mind.
+To put it, let me put it in short verse. I am not going to let the possibility of some bureaucracy prevent me when there's so many hurdles I have to overcome now. So, in due course, when I get closer to that launch date, I will begin the process of getting a waiver,
+
+[01:52:18] Art Bell:  
+Sure.
+
+[01:52:18] Brian Walker:  
+but there's so many things I have to do to make sure this project comes out right. That's kind of like the last thing on my mind.
 
 [01:52:27] Art Bell:  
 Well, you can also, I suppose, just do what the Spider-Man did. He was climbing a building earlier today on CNN, and he, you know, he goes whether they like it or not, and he gets arrested later. So big deal.
@@ -3922,8 +3934,8 @@ Oh, sure.
 [03:35:03] Art Bell:  
 And I will definitely be there, and I will definitely contact somebody at Moody Blues for you. How about that?
 
-[03:35:09] Brian Walker:  
-Oh yeah. Hey, hey, man, that'd be fantastic. And so I want Ramona to come too.
+[03:35:08] Brian Walker:  
+Okay. Oh yeah. Hey, hey, man, that'd be fantastic. And so I want Ramona to come too.
 
 [03:35:14] Art Bell:  
 All right. You've got that. All right. She'll be there. Thank you, my friend.

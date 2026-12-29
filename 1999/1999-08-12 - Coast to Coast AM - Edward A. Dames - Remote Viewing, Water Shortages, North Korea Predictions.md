@@ -2243,7 +2243,7 @@ I could know.
 All right, I'm a yogi and I've had experience with that. I just wondered about you know it's probably just a rumor. Well, I really enjoy your show very much.
 
 [02:18:20] Art Bell:  
-Thank you, sir, and have a very, very good morning. What's left of it, that is. Listen, everybody, we are now in the beginning hour between now and dawn wherever you are, of being able to see probably the best part of the meteor shower, though even the next few days will be interesting. If you have an opportunity to get outside and spend a few minutes looking at the sky, you'll get a real treat. West of the Rockies, you're on the air with Major Ed Dames. Hi.
+Thank you, sir, and have a very, very good morning. What's left of it, that is. All right, listen, everybody, we are now in the beginning hour between now and dawn wherever you are, of being able to see probably the best part of the meteor shower, though even the next few days will be interesting. If you have an opportunity to get outside and spend a few minutes looking at the sky, you'll get a real treat. West of the Rockies, you're on the air with Major Ed Dames. Hi.
 
 [02:18:53] Caller 19 (Mike):  
 Yes, this is Mike. I'm calling from Seattle. I listen on KOMO 1000 Talk Radio,

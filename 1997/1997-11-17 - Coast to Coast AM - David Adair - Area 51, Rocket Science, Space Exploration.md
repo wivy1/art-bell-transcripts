@@ -3230,7 +3230,13 @@ And you're right. My Ramona's in the bedroom.
 Mine's in her room. I'm 47, and approximately 12 years ago, I. I better shut the radio. I call. I was in a state hospital in Massachusetts, and there I met Armstrong, Aldrin, and Collins. And it's not funny, but they were totally wiped out.
 
 [02:58:59] Art Bell:  
-You know, I'm not going to go further with that, except to say this. Most of the astronauts, the majority of astronauts, have had, you know, whether or not you believe the story he just told, have had severe marital, mental, and just about every kind of breakdown type trouble you can imagine. David, you got any idea why that might be?
+You know, I'm not going to go further with that, except to say this. Most of the astronauts, the majority of astronauts, have had, you know, whether or not you believe the story he just told, have had severe marital, mental, and just about every kind of breakdown type trouble you can imagine. David,
+
+[02:59:25] David Adair:  
+Mm-hmm.
+
+[02:59:26] Art Bell:  
+You got any idea why that might be?
 
 [02:59:28] David Adair:  
 Yeah, for some of these men, it's pretty obvious. They hammer at a goal, where this becomes their only goal in life and their career, which is the pinnacle for them to be able to like fly to the moon and back. Well, when they come back, it's such an emotional letdown personally because what do you do to top that? And it leaves them hanging, and a lot of them were just not mentally and emotionally set for that.
@@ -3653,7 +3659,13 @@ He absolutely said that. Yes. Interesting. Oh yes, you're not the only one out t
 Well, I'm sure, and it would be a dangerous thing to get them all collected in one place.
 
 [03:15:47] Art Bell:  
-Well, I think that was the dream of CSETI, really. Right. And I wish that it would come true. And maybe if we just keep pushing, there's a fellow that I'm working with who is a Washington lobbyist who's trying to get things going in Washington, and has worked with Dr. Greer. And they're doing, they're making some very serious efforts now. So maybe- East of the Rockies, you're on the air with David Adair and Art Bell. Hello.
+Well, I think that was the dream of CSETI, really.
+
+[03:15:53] David Adair:  
+Right.
+
+[03:15:53] Art Bell:  
+And I wish that it would come true. And maybe if we just keep pushing, there's a fellow that I'm working with who is a Washington lobbyist who's trying to get things going in Washington, and has worked with Dr. Greer. And they're doing, they're making some very serious efforts now. So maybe- East of the Rockies, you're on the air with David Adair and Art Bell. Hello.
 
 [03:16:18] Caller 23:  
 Yes, I was wondering if some of the thought control techniques, like Major Ed Dames uses with remote viewing, yeah, if that type of thing could be used to, you know, get better control, like these pilots that can't control the emotions or whatever, to give them better control.

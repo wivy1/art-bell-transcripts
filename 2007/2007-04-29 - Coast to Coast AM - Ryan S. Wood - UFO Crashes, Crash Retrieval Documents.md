@@ -220,7 +220,13 @@ I have a radio. Hold on one second. Okay.
 Turn it down for just the time you're on the air here.
 
 [00:34:53] Caller 6 (Joe):  
-And I apologize for that, Art. And anyway, I'm highly allergic to bees. I was walking along Zuma Beach, and I walked the whole distance of this beach, and I see all of these bees just washing out of the water. All of them on their backs, all of the ears, legs up in the air, flailing. And I'm being conscious of the bees since I'm allergic, and I'll be damned if I wasn't all the way at the end, and I stepped dead on one of the bees on my right big toe, and for a moment I just started cussing, and because I knew what the impending reaction was going to be, and nothing happened. The bee was very much alive when it stung me, and absolutely nothing happened, Art, and we heard nothing about it on the news here in L.A. Nothing was reported locally. Nothing was put in the beach reports. Nothing, and I mean thousands, thousands and thousands of bees washing out of the ocean just in the surf. So anyway, nothing, no questions really. I just want to put that out there, and I'll listen to you on the radio. Thank you.
+And I apologize for that, Art. And anyway, I'm highly allergic to bees. I was walking along Zuma Beach, and I walked the whole distance of this beach, and I see all of these bees just washing out of the water. All of them on their backs, all of the ears, legs up in the air, flailing. And I'm being conscious of the bees since I'm allergic, and I'll be damned if I wasn't all the way at the end, and I stepped dead on one of the bees on my right big toe, and for a moment I just started cussing, and because I knew what the impending reaction was going to be,
+
+[00:35:29] Art Bell:  
+Mm-hmm.
+
+[00:35:29] Caller 6 (Joe):  
+and nothing happened. The bee was very much alive when it stung me, and absolutely nothing happened, Art, and we heard nothing about it on the news here in L.A. Nothing was reported locally. Nothing was put in the beach reports. Nothing, and I mean thousands, thousands and thousands of bees washing out of the ocean just in the surf. So anyway, nothing, no questions really. I just want to put that out there, and I'll listen to you on the radio. Thank you.
 
 [00:35:56] Art Bell:  
 All right.

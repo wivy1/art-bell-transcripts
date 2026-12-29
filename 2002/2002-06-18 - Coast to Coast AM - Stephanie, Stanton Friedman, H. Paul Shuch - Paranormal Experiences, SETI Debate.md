@@ -2318,6 +2318,9 @@ All right. Another subject. I've got a quick blast here from Lex in Virginia Bea
 [02:32:29] Stanton Friedman:  
 Yeah, I'm satisfied that many Earthlings have indeed been abducted by aliens.
 
+[02:32:33] Art Bell:  
+Are you?
+
 [02:32:34] Stanton Friedman:  
 Yes, I am. I'm well acquainted with, say, Budd Hopkins, David Jacobs, John Mack. I'm satisfied that their research is quite legitimate. What it all means, I don't know. One can think of reasons for, you know, whether it's hybridization or lab experiments. I cut up a frog when I was in school. Maybe alien guys to get their degree have to pick up a certain number of abductees.
 

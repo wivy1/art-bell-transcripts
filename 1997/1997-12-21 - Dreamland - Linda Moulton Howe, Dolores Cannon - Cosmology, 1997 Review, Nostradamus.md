@@ -977,7 +977,19 @@ I'm calling from Las Vegas.
 All right.
 
 [01:15:11] Caller 1:  
-My question. I have read some of the works of Nostradamus, and he gave some specific ideas as to when extraterrestrials or alien people would make themselves known to us here on Earth. Yeah. And can you comment on some of those?
+My question. I have read some of the works of Nostradamus, and he gave some specific ideas as to when extraterrestrials or alien people would make themselves known
+
+[01:15:21] Dolores Cannon:  
+Yes.
+
+[01:15:21] Caller 1:  
+to us here on Earth.
+
+[01:15:22] Dolores Cannon:  
+Yeah.
+
+[01:15:22] Caller 1:  
+And can you comment on some of those?
 
 [01:15:25] Dolores Cannon:  
 Okay. Yeah. That's people always ask me that. Did he have any quatrains dealing with the UFOs or aliens? And yes, he did. I was surprised when I found this out. He called them the others are the watchers, and he said he called them the others because they were like us but other than us, and he called them the watchers because they've been watching mankind since the beginning of time, but by the time I got into the third volume that I was writing, there were specific quatrains that that he they would make contact after the time of troubles. We have to go through this first, because if we get past this, we'll be going into the thousand years of peace and what the time of what he called the great genius, the man who would have wonderful inventions to benefit mankind. And he said at that time we would be living in space on space cities, platforms, and we would be traveling in space. By that time we would have open contact with the aliens and be part of the galactic community, and it would be solidified by that time. But first we have to get through the time of troubles because actually they are afraid of us. We are so violent. That's why we're quarantined, actually, over here in this part of the universe.
@@ -1127,7 +1139,19 @@ In the quatrain, the name Diane is in the French, but in the interpretation, Dia
 All right, West of the Rockies, you're on the air with Dolores Cannon. Where are you calling from, please?
 
 [01:23:22] Caller 5:  
-Lansing, Michigan. All right. Yes. My question would be, if the Antichrist was able to be, let's say, picked up in some form and contained, would that affect the outcome of Miss Fuller's quatrain things there?
+Lansing, Michigan.
+
+[01:23:24] Art Bell:  
+All right.
+
+[01:23:25] Caller 5:  
+Yes.
+
+[01:23:27] Dolores Cannon:  
+Yeah.
+
+[01:23:27] Caller 5:  
+My question would be, if the Antichrist was able to be, let's say, picked up in some form and contained, would that affect the outcome of Miss Fuller's quatrain things there?
 
 [01:23:45] Art Bell:  
 Quatrain things?
@@ -1616,7 +1640,13 @@ Quatrains 97. It's one of the popular ones. Stefan Paulus, I believe, he has a b
 I don't know the number. You have to read the entire.
 
 [01:47:27] Caller 11 (Graham):  
-Quatrain talks about 45 degrees. The sky will be a light fire. Yeah. Of a great new city. That one.
+Quatrain talks about 45 degrees. The sky will be alight. Fire approaches
+
+[01:47:30] Dolores Cannon:  
+Yeah, yeah.
+
+[01:47:30] Caller 11 (Graham):  
+the great new city? That one?
 
 [01:47:32] Dolores Cannon:  
 Yeah, that one.

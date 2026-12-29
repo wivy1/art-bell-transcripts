@@ -1084,10 +1084,16 @@ That's for me.
 That's for you. I couldn't answer it, Steve. Why are you still here?
 
 [00:54:43] Steven Gibbs:  
-Well, that's because I'm not in any position to travel to any faraway period as yet, and not only that, it's not as simple as one might think in locating the right type of grid point to go physically. Well-
+Well, that's because I'm not in any position to travel to any faraway period as yet, and not only that, it's not as simple as one might think in locating the right type of grid point-
 
 [00:55:06] Art Bell:  
-Oh, all right then.
+Well-
+
+[00:55:06] Steven Gibbs:  
+To go physically.
+
+[00:55:07] Art Bell:  
+Oh, all right then. Let-
 
 [00:55:08] Steven Gibbs:  
 Mike Mazurkiewicz had good luck because he's up close to a place you know where there was UFO sightings. But since I'm really not in a position to go anyplace, since I would have to probably start all over again. Huh. I guess kind of like it here for now.

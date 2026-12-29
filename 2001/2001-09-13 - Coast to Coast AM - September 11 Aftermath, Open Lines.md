@@ -977,7 +977,13 @@ Sure, you're right. He just about pictured it almost exactly, except for the hor
 Do you think it's over yet?
 
 [01:07:21] Caller 19 (Mark):  
-No, it's not. As a matter of fact, it's still. It's just starting, I believe. And as big and as powerful this country is, they've kind of lost the pride and the power, but I think that a lot of things are going to change. The people who hate the United States are going to still be out there. I agree with that. And our borders are so open; it's unbelievable.
+No, it's not. As a matter of fact, it's still. It's just starting, I believe. And as big and as powerful this country is, they've kind of lost the pride and the power, but I think that a lot of things are going to change. The people who hate the United States are going to still be out there.
+
+[01:07:38] Art Bell:  
+I agree with that.
+
+[01:07:39] Caller 19 (Mark):  
+And our borders are so open; it's unbelievable.
 
 [01:07:43] Art Bell:  
 Well, until just recently, I was reading today that if you are coming across the Canadian border, for example, you can presently expect about a 12-hour wait.
@@ -1457,7 +1463,13 @@ Would have been in the Twin Towers when they came down.
 Oh yeah, it's like a melting.
 
 [01:39:42] Art Bell:  
-And now all those races and all of those people are buried beneath the rubble, without respect to race or religion. So when we avenge this, we're avenging it not just for white guys; we're avenging it for everybody who got killed.
+And now all those races and all of those people are buried beneath the rubble,
+
+[01:39:47] Caller 30:  
+Yeah.
+
+[01:39:47] Art Bell:  
+without respect to race or religion. So when we avenge this, we're avenging it not just for white guys; we're avenging it for everybody who got killed.
 
 [01:39:57] Caller 30:  
 We're avenging it for everybody in the world, because we have NATO, we have countries that have never been behind us before. Now all of a sudden, saying, "Hey, wait a minute! If we let him get away with this, we're next."

@@ -209,7 +209,19 @@ That that is so. That is so clear. I, you know, I don't know that I've ever hear
 Right. Well, I think that is because, well, for several reasons, her emotions were totally intense. And reverse speech is a right brain function. It's essentially coming from the right brain. But in this case, she was totally and completely congruent. She had to get the message over to me as fast as she could.
 
 [00:13:34] Art Bell:  
-I understand that, but how physically? In other words, I'm thinking of the phrase, "The house is on fire." Right, I know. Now, when you take that and you reverse it, it is not going to come out to, "The house is on fire." It just simply is. Now, reverse speech. Everybody is a precise reversal. We're not playing any tricks here. He slows it down so you can hear it a little bit better. But the first one he plays is at regular speed. So help me out here, David. How can the house is on fire be the house is on fire backwards?
+I understand that, but how physically? In other words, I'm thinking of the phrase, "The house is on fire."
+
+[00:13:42] David John Oates:  
+Right.
+
+[00:13:43] Art Bell:  
+All right, now, when you take that and you reverse it, it is not going to come out to, "The house is on fire."
+
+[00:13:50] David John Oates:  
+Right.
+
+[00:13:50] Art Bell:  
+It just simply is. Now, reverse speech, everybody, is a precise reversal. We're not playing any tricks here. He slows it down so you can hear it a little bit better. But the first one he plays is at regular speed. So help me out here, David. How can the house is on fire be the house is on fire backwards?
 
 [00:14:08] David John Oates:  
 Right. Well, when you if you try to analyze it by looking at the phonetics or the letters, it won't work. To do totally with the sounds of speech. Some people make the mistake of trying to read the text and reverse it in their mind. It just doesn't work that way. It's to do with all the subtle nuances and the inflections and the emotions.

@@ -1955,7 +1955,19 @@ It wa- it is.
 Yeah, because I heard on the radio just not too long ago you were saying that you seen one.
 
 [01:11:27] Art Bell:  
-Just one. Yes, one. And but it was a real doozy, real close-up, very, very. I mean, reach out and touch it, kind of close, you know. Really, kind of like Close Encounters of the Third Kind, you know, where the ship pulls over you and the moon and the stars disappear and they're blanked out. That close, that big, and that will modify your thinking on the subject. I guarantee you forever. Now, considering that I went to be almost 50 years old before I ever saw anything, I can easily imagine that a lot of people will go their entire lives and never see a thing, never. It's odds. First-time caller line, you're on the air.
+Just one.
+
+[01:11:27] Caller 25:  
+You and your wife.
+
+[01:11:28] Art Bell:  
+Yes, one.
+
+[01:11:29] Caller 25:  
+And-
+
+[01:11:29] Art Bell:  
+But it was a real doozy, real close-up, very, very. I mean, reach out and touch it, kind of close, you know. Really, kind of like Close Encounters of the Third Kind, you know, where the ship pulls over you and the moon and the stars disappear and they're blanked out. That close, that big, and that will modify your thinking on the subject. I guarantee you forever. Now, considering that I went to be almost 50 years old before I ever saw anything, I can easily imagine that a lot of people will go their entire lives and never see a thing, never. It's odds. First-time caller line, you're on the air.
 
 [01:12:12] Caller 26:  
 Hello.
@@ -4407,13 +4419,25 @@ You are exercising your First Amendment privilege.
 Oh sure.
 
 [02:50:01] Art Bell:  
-Sure. Well, so it would appear.
+Uh-huh.
+
+[02:50:01] Caller 61 (Thor):  
+Sure.
+
+[02:50:02] Art Bell:  
+Well, so it would appear-
 
 [02:50:04] Caller 61 (Thor):  
-What they did are... Excuse me.
+What they did, Art, is-
 
 [02:50:05] Art Bell:  
-Okay. Let me finish.
+Excuse me.
+
+[02:50:05] Caller 61 (Thor):  
+Okay.
+
+[02:50:06] Art Bell:  
+Let me finish.
 
 [02:50:07] Caller 61 (Thor):  
 All right.

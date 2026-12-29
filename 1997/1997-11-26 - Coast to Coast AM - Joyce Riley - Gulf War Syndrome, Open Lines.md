@@ -72,7 +72,13 @@ And you're in the song.
 You know what? It's in. I have a special stack of music that people send, and so it's going to be that. I haven't heard it yet, but I'm sure I have it.
 
 [00:21:03] Caller 1:  
-Well, I went to the down here to Camper Arena on the 16th and saw Merle Haggard and met him. Yeah. Met his son Noel and all the musicians.
+Well, I went to the down here to Camper Arena on the 16th and saw Merle Haggard and met him.
+
+[00:21:10] Art Bell:  
+Yeah.
+
+[00:21:11] Caller 1:  
+Met his son Noel and all the musicians.
 
 [00:21:14] Art Bell:  
 Right.
@@ -107,7 +113,13 @@ You're talking about Clearwater, Florida, right?
 No, Clearwater, British Columbia.
 
 [00:26:11] Art Bell:  
-Oh. Oh, that's how you got on. Yeah. All right. Anyway, what's going on?
+Oh. Oh, that's how you got on.
+
+[00:26:13] Caller 2 (Jessie):  
+Yeah.
+
+[00:26:14] Art Bell:  
+All right. Anyway, what's going on?
 
 [00:26:16] Caller 2 (Jessie):  
 Okay. First of all, I want to know how the dog is doing.

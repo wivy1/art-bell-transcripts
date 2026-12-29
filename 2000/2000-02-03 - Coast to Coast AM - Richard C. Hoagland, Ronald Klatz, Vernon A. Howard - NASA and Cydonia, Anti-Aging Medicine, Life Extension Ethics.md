@@ -233,7 +233,13 @@ Okay.
 So you go to Touchstone Pictures and you'll find the Mission To Mars link there.
 
 [00:17:34] Art Bell:  
-Kind of like the movie without the special effects in yet. Yes. All right. Thank you very much. All right. So you know, then folks, go to Touchstone Pictures, owned I might add by ABC, and say, Hey, you know, as you develop the site over there, let's have some links to the guy who was out front on all of this 13 years ago, Richard C. Hoagland. I mean, don't you wonder a little bit after NASA's attitude about Cydonia, how the consultants could walk onto that movie set with their heads in the air? You know, they should have gone in, sort of hanging them down a little bit, under the circumstances. But who knows how they went in? All I know is you ought to send them a message. Go to the touchtone site and do that. I'm Art Bell.
+Kind of like the movie without the special effects in yet.
+
+[00:17:38] Richard C. Hoagland:  
+Yes.
+
+[00:17:39] Art Bell:  
+All right. Thank you very much. All right. So you know, then folks, go to Touchstone Pictures, owned I might add by ABC, and say, Hey, you know, as you develop the site over there, let's have some links to the guy who was out front on all of this 13 years ago, Richard C. Hoagland. I mean, don't you wonder a little bit after NASA's attitude about Cydonia, how the consultants could walk onto that movie set with their heads in the air? You know, they should have gone in, sort of hanging them down a little bit, under the circumstances. But who knows how they went in? All I know is you ought to send them a message. Go to the touchtone site and do that. I'm Art Bell.
 
 [00:21:20] Art Bell:  
 Those of you with a sense of justice, and those of you that have a computer, will go over to the Touchstone site and reach out and touch somebody at Touchstone. That's what I think about all this. Anyway, back to Richard C. Hoagland in a moment because there's a lot more going on. All right. 
@@ -304,7 +310,13 @@ Yeah.
 And you put on those black robes, and you suddenly you know are invested with a whole new perspective on the human condition. So I think you know we can be very encouraged that finally this subject, this crucial subject of secrecy, black projects, who knows what, and at what level, will get its day in court. And my hat is off to Peter.
 
 [00:26:50] Art Bell:  
-I feel the same way, and I hope that a lot of people show up in that courtroom and around that courtroom as this hearing occurs. So, in a way, the judge's decision is supported, and that you know the people can let let them know. Look, we support what you did. Go ahead, go.
+I feel the same way, and I hope that a lot of people show up in that courtroom and around that courtroom as this hearing occurs. So, in a way, the judge's decision is supported,
+
+[00:27:03] Richard C. Hoagland:  
+Well, what is going on-
+
+[00:27:04] Art Bell:  
+and that, you know, the people can let, let them know. Look, we support what you did. Go ahead, go.
 
 [00:27:07] Richard C. Hoagland:  
 Well, think of the backdrop to this, because at the same time that this is progressing in downtown Phoenix, a Phoenix son is running for the presidency, two three thousand miles away in the state of South Carolina.
@@ -457,7 +469,13 @@ Yes,
 We have enough evidence, circumstantial evidence, that it put the command and control authority into an absolute tizzy fit, ranging up to the President of the United States, and something bizarre physically happened to him at exactly the same time, to go into court and say we need to know more.
 
 [00:37:15] Art Bell:  
-It's going to be a really interesting week. Yep. That's what I would say. In other words, as I look at where this can go, any direction at all is going to be really interesting.
+It's going to be a really interesting week.
+
+[00:37:18] Richard C. Hoagland:  
+Yep.
+
+[00:37:19] Art Bell:  
+That's what I would say. In other words, as I look at where this can go, any direction at all is going to be really interesting.
 
 [00:37:27] Richard C. Hoagland:  
 And we haven't even gotten to the headline in the New York Times, which is what I wanted to talk about tonight.
@@ -656,7 +674,19 @@ So it's a complex thing, no doubt. We're in the middle of unraveling the human g
 Well, it's going to be Gattaca. That's absolutely for sure. Everything that was in that movie will come to pass.
 
 [00:55:34] Art Bell:  
-But then, when they take the next step and they begin to be able to manipulate that which they now understand, then, then all kinds of things would begin to be possible. Ordering your body, for example, to grow a new limb. Yes. A new liver. Yes. You could actually order your body to change your eye color, if you like, or your hair color, or your facial features. If this discovery was made and implemented before those of us in our fifties now finally die, what about even the far out possibility of ordering our bodies to get younger?
+But then, when they take the next step and they begin to be able to manipulate that which they now understand, then, then all kinds of things would begin to be possible. Ordering your body, for example, to grow a new limb?
+
+[00:55:53] Ronald Klatz:  
+Yes.
+
+[00:55:55] Art Bell:  
+A new liver?
+
+[00:55:57] Ronald Klatz:  
+Yes. You could actually order your body to change your eye color, if you like, or your hair color, or your facial features.
+
+[00:56:06] Art Bell:  
+If this discovery was made and implemented before those of us in our fifties now finally die, what about even the far out possibility of ordering our bodies to get younger?
 
 [00:56:24] Ronald Klatz:  
 Not far out at all, Art. There are at least five technologies that are on the horizon right now. Some of them closer than others.
@@ -752,10 +782,22 @@ Absolutely, he is a member of the Academy of the American Academy of Anti-Aging 
 I know,
 
 [01:05:54] Ronald Klatz:  
-Which is the fifth, the fifth on my list. And you're talking about real time virtual immortality, and we could do it almost today. As a matter of fact, we could do it today. We could do it.
+Which is the fifth, the fifth on my list. And you're talking about real time virtual immortality, and we could do it almost today. As a matter of fact, we could do it today.
 
 [01:06:05] Art Bell:  
-I had a feeling. All right, Doctor Vernon Howard. Yes. Every time I've had Doctor Klatz on, we get to the point that we've just now reached, and then a million questions are begged.
+We could do it. I had a feeling. All right, Doctor Vernon Howard.
+
+[01:06:11] Vernon A. Howard:  
+Yes.
+
+[01:06:12] Art Bell:  
+Every time I've had Doctor Klatz on,
+
+[01:06:14] Vernon A. Howard:  
+Yes.
+
+[01:06:15] Art Bell:  
+we get to the point that we've just now reached, and then a million questions are begged.
 
 [01:06:20] Vernon A. Howard:  
 Yes.
@@ -2173,7 +2215,13 @@ Dr. Howard, any comments on that?
 [02:57:23] Vernon A. Howard:  
 Well, it's interesting listening to this conversation between you. How many of these issues have been explored through a variety of myths and stories and artworks that have been bequeathed to us over the centuries, particularly the past 200 years? 
 
-On the point of a death by accident in Bernard Shaw's play, Back to Methuselah. That's one of the major issues in the opening scene where Adam turns to Eve and says, "Look at this dead fawn. Isn't that strange? Someday this will happen to me. however long I live, however many years equal to the grains of sand on the beach. Sooner or later, I'm going to trip up and end up like the fawn." In Janáček's opera, The Makropulos Case, it's the story of a 337-year-old woman who was bored out of her mind. But partly, the moral of that story is that she lived a long time, but she kept repeating herself. She had something like a 320-year singing career, and that's a record, I think, in fiction. Indeed. And so, I think what Dr. Klatz indirectly is referring to and calling for, and what many of these stories call for, is some recognition of the necessity of renewal. Otherwise, boredom is a threat.
+On the point of a death by accident in Bernard Shaw's play, Back to Methuselah. That's one of the major issues in the opening scene where Adam turns to Eve and says, "Look at this dead fawn. Isn't that strange? Someday this will happen to me. however long I live, however many years equal to the grains of sand on the beach. Sooner or later, I'm going to trip up and end up like the fawn." In Janáček's opera, The Makropulos Case, it's the story of a 337-year-old woman who was bored out of her mind. But partly, the moral of that story is that she lived a long time, but she kept repeating herself. She had something like a 320-year singing career, and that's a record, I think, in fiction.
+
+[02:58:28] Art Bell:  
+Indeed.
+
+[02:58:29] Vernon A. Howard:  
+And so, I think what Dr. Klatz indirectly is referring to and calling for, and what many of these stories call for, is some recognition of the necessity of renewal. Otherwise, boredom is a threat.
 
 [02:58:44] Art Bell:  
 All right, it's a threat if I keep people waiting too long. First-time caller, line, you're on the air with doctors Klatz and Howard. Hi.

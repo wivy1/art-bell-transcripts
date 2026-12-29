@@ -119,7 +119,7 @@ Now, why would they be calling up the guard?
 Including in Washington, it turns out that they have these annual drills, and they bring in people from around the country to train with other units and other guard guard divisions.
 
 [00:13:21] Art Bell:  
-I know, but they also, Richard, before every war, we have, you know, they always have deployments to those particular hotspot areas, and they say, "Oh, this has been planned for two and a half years now, Operation So and So."
+I know, but they also, Richard, before every war, we have, you know, they always have deployments to those particular hotspot areas, and they always say, "Oh, this has been planned for two and a half years now, Operation So and So."
 
 [00:13:35] Richard C. Hoagland:  
 So there's one going on in Egypt, David, as we speak, which has not been mentioned at all in connection with the EgyptAir, you know, tragedy. There's an operation called Bright Star. There was a photograph on the cover of Jane's Weekly, the famed defense journal,

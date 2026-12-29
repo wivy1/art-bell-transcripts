@@ -164,7 +164,13 @@ Right.
 Go ahead and do it again.
 
 [00:14:54] David John Oates:  
-And you actually hear the one I got to play after this one. Yeah. Backwards. Just a classic example of reverse speech. You know they are speaking in reverse from as early as a four months of age. They're uttering simple single word backwards, which gradually increase in complexity as they get older. And the next one I'm about to play you was recorded approximately 11 months of age. My daughter's in a bathtub. She's trying to pick up a cup. She can't pick up the cup, and she reaches out to me for help. Gibberish. A very typical baby sounds, and in reverse she says David help me. David help.
+And you wait till you hear the one I got to play after this one.
+
+[00:14:57] Art Bell:  
+Yeah.
+
+[00:15:01] David John Oates:  
+Backwards. Just a classic example of reverse speech. You know they are speaking in reverse from as early as a four months of age. They're uttering simple single word backwards, which gradually increase in complexity as they get older. And the next one I'm about to play you was recorded approximately 11 months of age. My daughter's in a bathtub. She's trying to pick up a cup. She can't pick up the cup, and she reaches out to me for help. Gibberish. A very typical baby sounds, and in reverse she says David help me. David help.
 
 [00:15:55] Art Bell:  
 Isn't that amazing? I am of course always convinced she is saying David help me David.
@@ -608,13 +614,25 @@ Exactly correct. And here we have Patsy Ramsey. She's been interviewed on the TV
 We feel like there are at least two people on the face of this earth that know who did this, and that is the killer, and someone that that person may have confided in.
 
 [00:30:23] David John Oates:  
-And in reverse, she tells us who the person is. Reverse will simply says, I'm that person. I'm Josephine.
+And in reverse, she tells us who the person is. Reversal simply says, "I'm that person."
+
+[00:30:28] Patsy Ramsey (reversed recording):  
+I'm that person.
 
 [00:30:30] Art Bell:  
 My God.
 
-[00:30:31] David John Oates:  
-I'm Josephine. And once more. I'm Josephine. I mean, you know, it pretty well speaks for itself.
+[00:30:31] Patsy Ramsey (reversed recording):  
+I'm that person.
+
+[00:30:33] David John Oates:  
+And once more.
+
+[00:30:34] Patsy Ramsey (reversed recording):  
+I'm that person.
+
+[00:30:35] David John Oates:  
+I mean, you know, it pretty well speaks for itself.
 
 [00:30:38] Art Bell:  
 Just give it to me one more time at regular speed, please. I know, I'm always causing you trouble.
@@ -671,7 +689,13 @@ Straight backwards. Hear it again. Nice little girl, sister, never knew that you
 Okay, we have a couple of minutes before the top of the hour, and you are welcome to run in that couple of minutes. Anything you want?
 
 [00:35:18] David John Oates:  
-Okay. Well, this is a reversal on me, which was recorded back in 1988, right when I began my public career with reverse speech. I began researching from in 1983, but in '87, '88 I published my first book. I did some small lectures, and here is me after one of my lectures, and I'm literally saying to someone, I've suddenly been thrust into this role where I have people coming to me and saying, David, I want to know what's going on inside my head. Been suddenly thrust into this role where I have people coming to me and saying, David, I want to know what's going on this is actually a very good example to illustrate the principle of what I call speech complementarity, where the forwards and the reverse relate to each other. It's actually one of the things that convinced me back in the early stages was this direct contextual relationship. Sure. And where I say all I do is play tapes backwards, we actually hear a reversal that says what happens when we play tapes backwards. And the reversal says, look at that. And there's a little bit of gibberish followed by all I am inside, which is what reverse speech accesses. All that we are inside. Yes, yes, yes. All I am inside.
+Okay. Well, this is a reversal on me, which was recorded back in 1988, right when I began my public career with reverse speech. I began researching from in 1983, but in '87, '88 I published my first book. I did some small lectures, and here is me after one of my lectures, and I'm literally saying to someone, I've suddenly been thrust into this role where I have people coming to me and saying, David, I want to know what's going on inside my head. Been suddenly thrust into this role where I have people coming to me and saying, David, I want to know what's going on this is actually a very good example to illustrate the principle of what I call speech complementarity, where the forwards and the reverse relate to each other. It's actually one of the things that convinced me back in the early stages was this direct contextual relationship.
+
+[00:36:20] Art Bell:  
+Sure.
+
+[00:36:21] David John Oates:  
+And where I say all I do is play tapes backwards, we actually hear a reversal that says what happens when we play tapes backwards. And the reversal says, look at that. And there's a little bit of gibberish followed by all I am inside, which is what reverse speech accesses. All that we are inside. Yes, yes, yes. All I am inside.
 
 [00:36:42] Art Bell:  
 And all I heard all I am inside.
@@ -1409,7 +1433,25 @@ Very clear. Now she's the next one. She talked about going to churches and sitti
 I have went into churches, I guess I've been coast to coast, and I have been to these churches and I have sat in their congregations. I have become active in their churches.
 
 [01:20:47] David John Oates:  
-But reversal says she was before. She's saying she was active in the churches, but backwards she says fed massacre. Fed massacre. Fed massacre. Fed massacre. So you know, part of her motivation to massacre or destroy the Christian faith, I would imagine. Yeah. This next one is just an incidental reversal. There's no real significance to it. It just reverse speech will often give extra information behind an act someone is performing or something they're talking about.
+But reversal says she was before. She's saying she was active in the churches, but backwards she says "Fed massacre."
+
+[01:20:54] Harlot (reversed recording):  
+Fed massacre. Fed massacre.
+
+[01:20:56] Art Bell:  
+Hm.
+
+[01:20:57] Harlot (reversed recording):  
+Fed massacre.
+
+[01:20:58] David John Oates:  
+So you know, part of her motivation to massacre or destroy the Christian faith, I would imagine.
+
+[01:21:08] Art Bell:  
+Yep.
+
+[01:21:09] David John Oates:  
+This next one is just an incidental reversal. There's no real significance to it. It just reverse speech will often give extra information behind an act someone is performing or something they're talking about.
 
 [01:21:21] Harlot (recording):  
 He's in the war room, what we call the black room, right now.

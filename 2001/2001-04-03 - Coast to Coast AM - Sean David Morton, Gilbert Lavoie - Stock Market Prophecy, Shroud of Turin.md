@@ -416,7 +416,13 @@ Well, first of all, what you have is you have a—if you have a negative, okay?
 Right?
 
 [01:25:36] Gilbert Lavoie:  
-That concept of a negative really didn't come into existence until photography came, you know. That's right. Was invented.
+That concept of a negative really didn't come into existence until photography came, you know.
+
+[01:25:41] Art Bell:  
+That's right.
+
+[01:25:42] Gilbert Lavoie:  
+Was invented.
 
 [01:25:43] Art Bell:  
 You're correct.
@@ -527,7 +533,13 @@ All right. The argument about how old this shroud is.
 Okay.
 
 [01:29:43] Art Bell:  
-I know that there's been carbon dating, which would seem to argue with the time period that it ought to be in. Right. When Jesus was crucified. So when does carbon dating say this shroud is from, and why is it wrong?
+I know that there's been carbon dating, which would seem to argue with the time period that it ought to be in.
+
+[01:29:52] Gilbert Lavoie:  
+Right.
+
+[01:29:53] Art Bell:  
+When Jesus was, was crucified. So when does carbon dating say this shroud is from, and why is it wrong?
 
 [01:30:04] Gilbert Lavoie:  
 Okay. The carbon dating occurred in 1988. And that is, I have been studying the cloth about 10 years when that came out. Being a physician, I deal with data all the time, and we're trained to look at data, and so we're also trained to question data if it comes back and it doesn't seem to fit the circumstances. Well, anyway, when the 1988 data came back on the carbon dating, I accept I accepted that date.
@@ -1079,10 +1091,16 @@ As if suspended in midair, right? And it's very interesting. Many years ago, whe
 So years later, you remembered what he said.
 
 [02:22:11] Gilbert Lavoie:  
-Yeah, yeah. And it's- I said that night, I said, "Well, maybe you're right." You know, I just didn't really think very much of it. But that indeed, he was right that night, and that indeed is what you have. And again, those pictures are there for people to look at and decide for themselves. I mean, that's- this is the way I see it.
+Yeah, yeah. And it's- I said that night, I said, "Well, maybe you're right." You know, I just didn't really think very much of it. But that indeed, he was right that night, and that indeed is what you have. And again, those pictures are there for people to look at and decide for themselves. I mean, that's- this is the way I see it. And if you see it, you see it.
 
-[02:22:28] Art Bell:  
-And if you see it, you see it. So you- we have no way that this image could have been transferred to the shroud. We've not been able to duplicate it, and we now know that it was a vertical picture, as though suspended in midair, not in the crucified position, right?
+[02:22:29] Art Bell:  
+So, so, so we-
+
+[02:22:30] Gilbert Lavoie:  
+You don't, you don't.
+
+[02:22:31] Art Bell:  
+We have, we have no way that this image could have been transferred to the shroud. We've not been able to duplicate it, and we now know that it was a vertical picture, as though suspended in midair, not in the crucified position, right?
 
 [02:22:48] Gilbert Lavoie:  
 Right.
@@ -1625,10 +1643,22 @@ The concept of a God, an all-powerful being, with the ability to create the univ
 Yeah.
 
 [03:14:06] Caller 6 (Brian):  
-Something I'm not really comfortable. I want to be part of.
+Something I'm not really-
+
+[03:14:07] Art Bell:  
+Comfortable with.
+
+[03:14:07] Caller 6 (Brian):  
+Sure that I want any part of.
 
 [03:14:09] Art Bell:  
-I'm same here. I'm with you. I'm with you. Yeah. And the other caller said, "And you know, and we'll put down, we'll put all these dinosaurs in, and we'll throw in all kinds of artifacts, and we'll really make it hard to believe in me. And then we'll see what those lowly humans do. We'll see if they can get over these obstacles." It's not my kind of God.
+I'm- same here. I'm with you. I'm with you.
+
+[03:14:11] Caller 6 (Brian):  
+Yeah.
+
+[03:14:11] Art Bell:  
+And the other caller said, "And you know, and we'll put down, we'll put all these dinosaurs in, and we'll throw in all kinds of artifacts, and we'll really make it hard to believe in me. And then we'll see what those lowly humans do. We'll see if they can get over these obstacles." It's not my kind of God.
 
 [03:14:28] Caller 6 (Brian):  
 Yeah, it seems kind of petty for a being that has the ability to create the entire universe. I mean, what point?

@@ -760,7 +760,13 @@ Yes, Harry. Good morning.
 Good morning.
 
 [01:39:45] Caller 4 (Gregory):  
-I saw you on C-SPAN at the convention, and I was very impressed. Thank you. And I want to make a few statements here. Art.
+I saw you on C-SPAN at the convention, and I was very impressed.
+
+[01:39:51] Harry Browne:  
+Thank you.
+
+[01:39:51] Caller 4 (Gregory):  
+And I want to make a few statements here. Art.
 
 [01:39:54] Art Bell:  
 Yes, sir.
@@ -856,7 +862,13 @@ Oh, I'm in Bellingham.
 Bellingham, Washington. All right.
 
 [01:55:56] Caller 6:  
-Yes. Harry. Yes. I'm really thrilled to talk to you, and I missed the beginning of the show, so maybe Art already asked this question, but I'm a transsexual, and other than that, though, I'm very, very conservative. But I'm really upset with the Republican Party's anti-gay and lesbian and bisexual and transgendered position. Where's the Libertarian Party on these issues?
+Yes. Harry?
+
+[01:55:59] Harry Browne:  
+Yes.
+
+[01:55:59] Caller 6:  
+I'm really thrilled to talk to you, and I missed the beginning of the show, so maybe Art already asked this question, but I'm a transsexual, and other than that, though, I'm very, very conservative. But I'm really upset with the Republican Party's anti-gay and lesbian and bisexual and transgendered position. Where's the Libertarian Party on these issues?
 
 [01:56:24] Art Bell:  
 You're right. We did in a way cover it, but go ahead, Harry.
@@ -1084,7 +1096,7 @@ Well, then don't then don't buy the free services. That's the answer: is to quit
 East of the Rockies, you're on the air with Harry Browne.
 
 [02:19:43] Caller 10:  
-Hello. I think it has something to do with garbage in and garbage out. When you start with a false premise, and I have to say that I think Mr. Browne is starting from a false premise. I don't think the problem is government. I think the problem is big business controlling government. Big business getting itself too much into that control of the government. And I don't think, for instance, we would hear from the Socialist Workers Party or the Workers' World Party to have take over C-SPAN or hundreds of stations as they do on the Art Bell show, precisely because, unlike the Libertarian Party, they don't coincide with the ultra white wing element of the Republican Party. I see, Mr. Browne, at least on domestic policy, maybe not international, being a Newt Gingrich squared to the 12th power. And when you ignore the fact that you take the government out of the picture, which is controlled by big business, to turn this pretended blind eye to the 2010 corporate rogue element, which would then not have to go through the middleman to dominate our lives to exercise this total dictatorial control over us.
+Hello. I think it has something to do with garbage in and garbage out. When you start with a false premise, and I have to say that I think Mr. Browne is starting from a false premise. I don't think the problem is government. I think the problem is big business controlling government. Big business getting itself too much into that control of the government. And I don't think, for instance, we would hear from the Socialist Workers Party or the Workers' World Party to have take over C-SPAN or hundreds of stations as they do on the Art Bell show, precisely because, unlike the Libertarian Party, they don't coincide with the ultra white wing element of the Republican Party. I see you, Mr. Browne, at least on domestic policy, maybe not international, being a Newt Gingrich squared to the 12th power. And when you ignore the fact that you take the government out of the picture, which is controlled by big business, to turn this pretended blind eye to the 2010 corporate rogue element, which would then not have to go through the middleman to dominate our lives to exercise this total dictatorial control over us.
 
 [02:20:55] Art Bell:  
 All right, caller, pause for a moment. Here we've got a good one, Harry. This sounds like Bill Clinton in a debate with you.
@@ -2064,7 +2076,13 @@ No, I know.
 You know, I would have been interested to hear what he has to say about the federal government's role in regulating foreign trade. You know, as far as protecting our industry.
 
 [03:29:45] Art Bell:  
-Well, we talked about that, and he said, "No, there is no reason to regulate it at all. There should be simply open trade." I said, "Well, all right, fine." What about Japan, that has their barriers? Yeah. In other words, we would have a trade deficit. He said, "No, that would just mean the Japanese are stupid." And I'm not sure that.
+Well, we talked about that, and he said, "No, there is no reason to regulate it at all. There should be simply open trade." I said, "Well, all right, fine." What about Japan, that has their barriers?
+
+[03:29:57] Caller 25 (Tim):  
+Yeah. Yeah.
+
+[03:29:57] Art Bell:  
+In other words, we would have a trade deficit. He said, "No, that would just mean the Japanese are stupid." And I'm not sure that.
 
 [03:30:06] Caller 25 (Tim):  
 Well, it seems to me that you need some kind of control to keep free enterprise against trading partners like Japan from ruining our industry.

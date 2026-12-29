@@ -742,7 +742,13 @@ You know, it is. It is the pulse of the people. It is not. It's not a robot. It 
 Right.
 
 [01:13:43] Sean David Morton:  
-I talked about that the market was going to go before Christmas. You would see the market go to 10,000 and well beyond that. That was also printed in my newsletter in November, and we've seen the market go to somewhere around ten thousand five. I think it's up to almost 10,000.
+I talked about that the market was going to go before Christmas. You would see the market go to 10,000 and well beyond that.
+
+[01:13:50] Art Bell:  
+Mm-hmm.
+
+[01:13:51] Sean David Morton:  
+That was also printed in my newsletter in November, and we've seen the market go to somewhere around ten thousand five. I think it's up to almost 10,000.
 
 [01:13:58] Art Bell:  
 Oh yeah, you nailed it.

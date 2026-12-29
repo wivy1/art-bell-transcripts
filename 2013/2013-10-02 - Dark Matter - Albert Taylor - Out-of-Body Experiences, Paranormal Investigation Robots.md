@@ -524,7 +524,25 @@ Yeah, that would make me real popular in my neighborhood. I'm sure.
 I could see your yard now piled high with these old VCRs, but I can see they would have some pretty good parts in them, actually, mechanical parts and otherwise, to build from. So
 
 [01:42:09] Albert Taylor:  
-I can see the citation from the city right now. I can visualize it and the dollar sign behind it. But yeah, that's the thing about being a member of this club that I'm a member of is that you don't realize, and it's a kind of a subculture, robot builders, and you don't realize what type of everyday technology that surrounds us that's in everyone's home right now that has multiple uses. The infrared sensor inside of a remote control, the infrared reader in a VCR, the motors that run the tape, all these little things can be used, and adding in when you add, marry all these things to a microcontroller, a brain that's capable of reading the data coming off of these sensors, and then-
+I can see the citation from the city right now.
+
+[01:42:13] Art Bell:  
+Yeah.
+
+[01:42:13] Albert Taylor:  
+I can visualize it and the dollar
+
+[01:42:15] Art Bell:  
+Yes.
+
+[01:42:16] Albert Taylor:  
+sign behind it.
+
+[01:42:17] Art Bell:  
+Yes.
+
+[01:42:17] Albert Taylor:  
+But yeah, that's the thing about being a member of this club that I'm a member of is that you don't realize, and it's a kind of a subculture, robot builders, and you don't realize what type of everyday technology that surrounds us that's in everyone's home right now that has multiple uses. The infrared sensor inside of a remote control, the infrared reader in a VCR, the motors that run the tape, all these little things can be used, and adding in when you add, marry all these things to a microcontroller, a brain that's capable of reading the data coming off of these sensors, and then-
 
 [01:43:00] Art Bell:  
 What do you use for a brain? I'm curious. What do you use for the brain?

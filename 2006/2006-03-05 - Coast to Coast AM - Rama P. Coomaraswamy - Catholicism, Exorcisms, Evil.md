@@ -827,10 +827,16 @@ I would say they're very, very few and far between, because most people don't re
 Well, let's talk about that a little bit. You're quite right. Most people don't believe in an entity, the devil, or in evil. What is the nature of evil?
 
 [00:49:03] Rama P. Coomaraswamy:  
-Wow, that's the $64 million question. It - I don't know how I can answer that.
+Wow, that's the $64 million question.
+
+[00:49:07] Art Bell:  
+Mm-hmm.
+
+[00:49:10] Rama P. Coomaraswamy:  
+It's - I don't know how I can answer that.
 
 [00:49:12] Art Bell:  
-Well, can you answer this? Is there an entity behind evil? Do you believe there's an entity behind many evil actions?
+Well, can you, can you answer this? Is there an entity behind evil? Do you believe there's an entity behind evil - many evil actions?
 
 [00:49:25] Rama P. Coomaraswamy:  
 Well, I think there's no question that Satan is alive and well, if I can use the colloquial expression, and as a Catholic, I certainly am obliged to believe in the reality of the fact that Satan is around and does influence people.
@@ -1067,7 +1073,7 @@ That's a point I hadn't considered. You always think up. Most people always thin
 I think actually it's interesting. Max Mueller, who mistranslated a passage, talked about being reincarnated as a cockroach.
 
 [01:04:44] Art Bell:  
-Well, the last survivors, they say. So, when you write about something as controversial as The Destruction of the Christian Tradition, how do your colleagues respond? What kind of response have you had?
+Mm-hmm. Well, the last survivors, they say. So, when you write about something as, as controversial as The Destruction of the Christian Tradition, how do your colleagues respond? What kind of response have you had?
 
 [01:05:03] Rama P. Coomaraswamy:  
 Well, I can tell you that the first edition, which I put out, oh, must be twenty twenty five years ago. I was told by the bishop's associate that they were going to put me under interdict.
@@ -1412,16 +1418,16 @@ So, are these not the result of a larger evil impressing itself disproportionate
 I think when you don't use the sacraments which Christ established in the way in which He established them, you open yourself up to evil influences.
 
 [01:30:44] Art Bell:  
-Wow. So, you are saying that there is an external evil that is visited upon those who open themselves to it. Fair?
+Wow. So, you are saying that there, there is an external evil that is, is visited upon those who open themselves to it. Fair?
 
 [01:30:56] Rama P. Coomaraswamy:  
-Yes, yes, I would put you. I think you could put it that way.
+Yes, yes, I would put - you could - I think you could put it that way.
 
 [01:31:03] Art Bell:  
-So you feel the church has strayed that far, and well,
+So you feel the church has strayed that far, and -
 
 [01:31:07] Rama P. Coomaraswamy:  
-Let me quote Malachi. He said, "The new church is, in a sense, a dying institution. The church itself is not dying. The church is going underground, much like it did in the English Reformation. But the structure of the church as we have known it, God is letting it die because it isn't working to save souls." That's almost a direct quote from Malachi.
+Well, let me quote Malachi. He said, "The new church is, in a sense, a dying institution. The church itself is not dying. The church is going underground, much like it did in the English Reformation. But the structure of the church as we have known it, God is letting it die because it isn't working to save souls." That's almost a direct quote from Malachi.
 
 [01:31:40] Art Bell:  
 Wow, he was really something, and so are you. And I, I, I wonder. You mentioned earlier sanctions that very nearly got you, and you, and the way you fought it. I would think with a lot of what you've said tonight, that how can you be Catholic? How can they continue to allow you to be officially Catholic, saying these things?

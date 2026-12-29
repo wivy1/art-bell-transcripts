@@ -188,10 +188,22 @@ The satellite.
 Oh, did they really?
 
 [00:15:59] Caller 4 (Joe):  
-Yeah. And I don't. Oh well. I think that was your network. It wasn't our station because it came in. I know where it is. The new radio. Yeah. Okay.
+Yeah.
 
-[00:16:13] Art Bell:  
-All right.
+[00:16:00] Art Bell:  
+Okay, well.
+
+[00:16:03] Caller 4 (Joe):  
+I- and I don't think it was-
+
+[00:16:04] Art Bell:  
+Oh well.
+
+[00:16:05] Caller 4 (Joe):  
+I think that was your network. It wasn't our station because it came in. I know where it is. The new radio. Yeah, I know.
+
+[00:16:12] Art Bell:  
+Okay. All right.
 
 [00:16:14] Caller 4 (Joe):  
 Talk about the terrorism, and I was very disheartened. I like the Canadians' approach to it. Now they're going to put sealed steel doors so that.
@@ -212,10 +224,10 @@ And the pilot said, "Well, the passengers make it a bunch of them make it hurt, 
 Ask the Israelis.
 
 [00:16:54] Caller 4 (Joe):  
-Yeah, but we don't have to get that way, Art.
+Yeah, but we don't have to get that way, Art. Come on, we're-
 
 [00:16:56] Art Bell:  
-Come on. Oh, yes, we do, and yes, we do, and putting bars on the doors actually making the door and the bulkhead there bulletproof seems like a really good idea to me. And there's going to be a lot of different messages go out now. I think that in a lot of cases they may not recommend, but they're not going to be dissatisfied if the passengers rush the hijackers, because there are many more passengers than there are hijackers usually, right? So they're outnumbered, which is one reason, no doubt, the hijackers wanted to keep the number on those four planes low, just in case there was something like that. Makes sense, right? Not to save lives, just so that they wouldn't get jumped by too many people. West of the Rockies, you're on the air. Hello.
+Oh, oh, yes, we do, and, and, and yes, we do, and putting bars on the doors actually making the door and the bulkhead there bulletproof seems like a really good idea to me. And there's going to be a lot of different messages go out now. I think that in a lot of cases they may not recommend, but they're not going to be dissatisfied if the passengers rush the hijackers, because there are many more passengers than there are hijackers usually, right? So they're outnumbered, which is one reason, no doubt, the hijackers wanted to keep the number on those four planes low, just in case there was something like that. Makes sense, right? Not to save lives, just so that they wouldn't get jumped by too many people. West of the Rockies, you're on the air. Hello.
 
 [00:17:44] Caller 5 (Scott):  
 Hey, Art. How are you?

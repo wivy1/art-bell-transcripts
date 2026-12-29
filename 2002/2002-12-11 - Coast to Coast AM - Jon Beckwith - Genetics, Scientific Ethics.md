@@ -758,7 +758,7 @@ Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8
 It is our guest is honored guest is Professor Jon Beckwith from Harvard, and we're talking about genetics and really the state of the world right now. Moment, we'll talk for a second about smallpox. That's an interesting subject. All right. As recently as the newscast this hour, Professor, we're hearing that the United States is beginning to give vaccine shots to the U.S. military for smallpox. Smallpox vaccine shots, and that health workers, I guess, also can voluntarily decide to take it or not. There's a lot of arguments about vaccines in general, and I guess if you were in the military, Professor, and they offered you a smallpox vaccine shot, would you take it?
 
 [01:29:17] Jon Beckwith:  
-Well, I would have some reservations.
+Wow. I would have some reservations.
 
 [01:29:21] Art Bell:  
 Oh, you would.

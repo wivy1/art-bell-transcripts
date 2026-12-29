@@ -286,10 +286,28 @@ Yeah. Funny, I just took out a missile silo.
 You took out a missile silo. Pretty ambitious for a 13-year-old.
 
 [00:16:16] Caller 2:  
-Oh, I know. It's fun too. And the guy he's had on talking about the ray guns. Yeah. He's on the money.
+Oh, I know. It's fun too.
+
+[00:16:21] Art Bell:  
+Well.
+
+[00:16:21] Caller 2:  
+And the guy you just had on talking about the ray guns?
+
+[00:16:23] Art Bell:  
+Yeah?
+
+[00:16:24] Caller 2:  
+He's on the money.
 
 [00:16:25] Art Bell:  
-He is on the money, huh? So you got the real thing. Particle beam weapons in the hands of 13-year-olds,
+He is on the money, huh?
+
+[00:16:27] Caller 2:  
+So you got the real thing.
+
+[00:16:28] Art Bell:  
+Particle beam weapons in the hands of 13-year-olds,
 
 [00:16:31] Caller 2:  
 You bet you. And let me tell you something, they're fun.

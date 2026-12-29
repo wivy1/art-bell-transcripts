@@ -515,7 +515,13 @@ I'll be doggone. Amazing.
 Yeah, he is amazing.
 
 [00:49:00] Art Bell:  
-Randi. Yeah. All right. Well, one of the things that we've already faced, the buildings in New York came down, the Pentagon. We're facing terrorism, and I think almost everybody would like to know what you know, if anything, about what this country or the world, for that matter, faces ahead with terrorism.
+Randi. Yeah. All right. Well, one of the things that we've already faced, the buildings in New York came down, the Pentagon. We're facing terrorism,
+
+[00:49:10] Sylvia Browne:  
+Yes.
+
+[00:49:10] Art Bell:  
+And I think almost everybody would like to know what you know, if anything, about what this country or the world, for that matter, faces ahead with terrorism.
 
 [00:49:20] Sylvia Browne:  
 You know what I'm the most concerned about? Not you know everybody's worried about airplanes. What I'm the most concerned about is our transportation. I'm worried about our trucks, our trains. What better way to cripple us? Our than to cripple us with our food products coming in and out.
@@ -1307,10 +1313,28 @@ Yeah. Problem is, Sylvia, that his contention is that the greatest fear man has,
 Yes, and it's not so much that; it's a fear of annihilation. It's a fear that I will no longer cease to be.
 
 [01:48:52] Art Bell:  
-That's right. Exactly. All right, and because of that greatest fear of all, our brain, in a protective mode, automatically concocts the fact that it ain't so. So, have you ever considered, Sylvia, the fact that it might all be crap: ghosts, spirit world, the other side, God, heaven, hell, all of it?
+That's right. Exactly. All right, and because of that greatest fear of all, our brain, in a protective mode, automatically concocts the fact that it ain't so. So, have you ever considered, Sylvia, the fact that it might all be crap: ghosts,
+
+[01:49:10] Sylvia Browne:  
+Never.
+
+[01:49:10] Art Bell:  
+Spirit world, the other side, God, heaven, hell,
+
+[01:49:13] Sylvia Browne:  
+No.
+
+[01:49:13] Art Bell:  
+All of it?
+
+[01:49:13] Sylvia Browne:  
+Never.
+
+[01:49:14] Art Bell:  
+Just-
 
 [01:49:14] Sylvia Browne:  
-Just never, never, never once, never even,
+Never, never, never once, never even,
 
 [01:49:17] Art Bell:  
 Never.

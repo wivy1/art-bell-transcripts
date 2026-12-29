@@ -428,10 +428,22 @@ Well, and then I you know I was doing well. I did a lot of good work over there.
 They sent you. Did they send you the money?
 
 [00:17:16] Mel Waters:  
-Oh yeah, it appeared regularly in my account. I got the money, Johnny on the spot. It was great. You know, they allowed me to bring my dogs with me, which I don't know if you know about transporting dogs across the seas, but you normally can't bring dogs.
+Oh yeah, it appeared regularly in my account. I got the money, Johnny on the spot. It was great. You know, they allowed me to bring my dogs with me, which I don't know if you know about transporting dogs across the seas, but you normally
+
+[00:17:31] Art Bell:  
+Big deal.
+
+[00:17:31] Mel Waters:  
+can't bring dogs.
 
 [00:17:32] Art Bell:  
-I know. Well, without quarantine for a long period of time.
+I know.
+
+[00:17:33] Mel Waters:  
+Yeah.
+
+[00:17:33] Art Bell:  
+Well, without quarantine for a long period of time.
 
 [00:17:35] Mel Waters:  
 They were not in quarantine. They just said, "Hey."
@@ -1316,16 +1328,22 @@ Oh.
 And said, look, would you be interested in coming down and discussing with us? You know what you're doing, the research that you're doing, and you know talk about. You know, I have no believe me, Art. I have no commercial interest in this at all. But they do.
 
 [00:50:40] Art Bell:  
-Okay, that's fine. Okay, fine.
+Okay, that's fine.
+
+[00:50:41] Mel Waters:  
+Okay?
+
+[00:50:41] Art Bell:  
+Fine.
 
 [00:50:42] Mel Waters:  
 You know, there's not going to be a patented bottle of Mel's magic elixir here. Okay.
 
 [00:50:47] Art Bell:  
-Yeah. Okay.
+Yeah. Okay, fine.
 
 [00:50:48] Mel Waters:  
-Fine. This is their thing. But we you know we swap notes. We talked around a lot, and there are some specific.
+This is, this is their thing. But we you know we swap notes. We talked around a lot, and there are some specific.
 
 [00:50:54] Art Bell:  
 They knew who you were because of my program because of the show. You. Coverage and yeah okay.

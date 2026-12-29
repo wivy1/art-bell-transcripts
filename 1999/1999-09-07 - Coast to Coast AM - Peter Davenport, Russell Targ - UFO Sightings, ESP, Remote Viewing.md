@@ -710,7 +710,7 @@ But we do have-
 19- It was '95 was the end of the remote viewing program.
 
 [01:37:58] Art Bell:  
-But we do have discernible enemies.
+But we do have discernible enemies still.
 
 [01:38:02] Russell Targ:  
 Well, we have no principal enemy who's threatening to end the world as we know it.

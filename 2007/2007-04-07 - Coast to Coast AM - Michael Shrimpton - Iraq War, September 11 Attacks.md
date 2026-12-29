@@ -428,7 +428,7 @@ Ah, but Bin Laden was in at one point. Bin Laden was in China in November 2001. 
 Okay, let's say I bought that. Let's say I bought that, Michael, at face value. You've yet to answer why China would particularly care enough to essentially blackmail the U.S. administration into not blaming Iraq for its involvement in 9/11.
 
 [01:24:39] Michael Shrimpton:  
-Well, China would absolutely not want the U.S. submit. China certainly did not want President Bush to win in 2004. China has been working against British and American interests in the Middle East right from 9/11, indeed from before. If you think about Bin Laden goes over the Khunjerab Pass about November 2001. Bin Laden goes across the Khunjerab Pass between Pakistan and China in a convoy of Toyota Land Cruisers. They were playing a shell game, switching him from one Land Cruiser to another, just in case you guys picked him up. Now, China actually sheltered Bin Laden, and it's only after some months, early 2002, that we have Bin Laden moving back into Pakistan. So you've got the Chinese working against you and against us. You've got the Chinese working very closely with the French and the Germans.
+Well, China would absolutely not want the U.S. submit. China certainly did not want President Bush to win in 2004. China has been working against British and American interests in the Middle East right from 9/11, indeed from before. If you think about Bin Laden goes over the Khunjerab Pass about November 2001. Bin Laden goes across the Khunjerab Pass between Pakistan and China in a convoy of Toyota Land Cruisers. They were playing a shell game, switching him from one Land Cruiser to another, just in case you guys picked him up. Now, China actually sheltered Bin Laden, and it's only after some months, early 2002, that we have Bin Laden moving back into Pakistan. So you've got the Chinese working against you and against us. You've got the Chinese working very closely with the French and the Germans, and-
 
 [01:25:29] Art Bell:  
 Okay, okay, but Michael, you still are not answering my question. Why would China use economic blackmail to prevent the U.S. administration from putting the blame where it should be? Why?
@@ -506,13 +506,19 @@ Correct.
 And I expected a much, much bigger reaction. I expected perhaps even military action. So, would it be your opinion that indeed they were in Iranian waters when they were picked up? What do you think about that?
 
 [01:45:01] Michael Shrimpton:  
-No, I think the captain made it quite clear at the press conference yesterday that they were 1.7 nautical miles inside Iraqi territorial waters. I have absolutely no problem with that whatsoever. It's perfectly clear the Iranians came inside Iraqi territorial waters, seized our guys, and it's perfectly clear that that was planned.
+No, I think the captain made it quite clear at the press conference yesterday that they were 1.7 nautical miles inside Iraqi territorial waters. I have absolutely no problem with that whatsoever. It's perfectly clear the Iranians came inside Iraqi territorial waters, seized our guys, and it's-
+
+[01:45:18] Art Bell:  
+Okay.
+
+[01:45:18] Michael Shrimpton:  
+Perfectly clear that that was planned.
 
 [01:45:20] Art Bell:  
 All right, then the muted reaction to it-
 
 [01:45:24] Michael Shrimpton:  
-Political problems, political problems again. The Blair government is not going to stand up to Iran. Tony Blair has been humiliated over this, and as with Iraq, he has allowed himself to be humiliated. He's allowed himself to be humiliated because of the mess he's got himself into with the EU, France, and Germany, and that's why we need to get out of there and we need to get us more serious figure in as prime minister.
+Political problem, political problems again. The Blair government is not going to stand up to Iran. Tony Blair has been humiliated over this, and as with Iraq, he has allowed himself to be humiliated. He's allowed himself to be humiliated because of the mess he's got himself into with the EU, France, and Germany, and that's why we need to get out of there and we need to get us more serious figure in as prime minister.
 
 [01:45:48] Art Bell:  
 So you want the UK out of the EU?

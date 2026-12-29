@@ -1412,7 +1412,7 @@ Yes.
 You said also due to the prayers.
 
 [02:04:23] Terry Grossman:  
-Yes.
+Yes. Absolutely.
 
 [02:04:24] Art Bell:  
 Well, well, oh really? Do you believe there is a conscious existence, or that the soul, or any other part of us, or our consciousness survives physical death, Doctor?

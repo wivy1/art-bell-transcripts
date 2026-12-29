@@ -1472,7 +1472,7 @@ What insane individual, Art, would wipe out all cattle on planet Earth? What ins
 Yeah, but you see, you're not going to put me in a happy position by saying that. You still put me in the category of cattle or sheep, and there's lots of implications to go along with that. I mean, that's even though I may live, it's just because somebody's interested in something I've got, not because they particularly like me.
 
 [02:24:06] William Louis McDonald:  
-Every species has a predator, aren't even us.
+Every species has a predator, Art. Even us.
 
 [02:24:09] Art Bell:  
 All right, west of the Rockies, you're on the air with Bill McDonald. Hello. Hello.

@@ -452,7 +452,13 @@ Okay, well that's one of the appeals I'm making. I appreciate your input. I'm so
 Exactly. If it was over Southern Nevada like that, it would have been Los Angeles Center, and if it was working towards the northwest, like you said, it would eventually work into Oakland Center's airspace.
 
 [00:32:28] Art Bell:  
-Okay. Well, maybe somebody at one of those centers saw something or knows something and can help out. Thank you very much. He's exactly right. And if anybody in one of those disciplines, you know, air traffic controllers or at one of the centers, can help us out, I would appreciate it. Now you can send me email at `artbell@aol.com`. You can fax us, particularly if you saw this, we would enjoy getting a fax. This was a non-trivial daytime serious sighting, and I guess we sat and talked about it for about the rest of the day.
+Okay. Well, maybe somebody at one of those centers saw something or knows something
+
+[00:32:34] Caller 5 (Clint):  
+Yeah.
+
+[00:32:34] Art Bell:  
+and can help out. Thank you very much. He's exactly right. And if anybody in one of those disciplines, you know, air traffic controllers or at one of the centers, can help us out, I would appreciate it. Now you can send me email at `artbell@aol.com`. You can fax us, particularly if you saw this, we would enjoy getting a fax. This was a non-trivial daytime serious sighting, and I guess we sat and talked about it for about the rest of the day.
 
 [00:33:05] Ramona Bell:  
 Yeah, we did. And to be very honest with you. This is something that we don't go out. We don't solicit this. We don't go out seeking UFOs or anything else. We don't know if it was or not. But to be honest with you folks, it disturbs me greatly to have to say it, you know, because these are the things I accept this anyway, as something that will occur in our lifetimes. You know, there will be some kind of encounters with things that
@@ -3056,7 +3062,19 @@ Yes, sir.
 I told my father about you, and he lives in Michigan. He lives right outside of Detroit. Do you know what station he can pick you up at?
 
 [02:34:14] Art Bell:  
-WCHB in Detroit, 1200. 1200. Right, and they are due to increase power to 25,000 watts sometime in the next month or two, I believe. And so, if he's not in the pattern right now, he will be shortly.
+WCHR in Detroit, 1200.
+
+[02:34:17] Caller 41 (Mark):  
+1200?
+
+[02:34:18] Art Bell:  
+Right, and they are due to increase power to 25,000 watts sometime in the next month or two, I believe.
+
+[02:34:26] Caller 41 (Mark):  
+Mm-hmm.
+
+[02:34:27] Art Bell:  
+And so, if he's not in the pattern right now, he will be shortly.
 
 [02:34:30] Caller 41 (Mark):  
 Okay. What time would you be starting over there?
@@ -3454,7 +3472,19 @@ More real than, uh, make you imagine it, anyway. Yeah, that caller you had a cou
 Yes, sir.
 
 [02:52:32] Caller 46 (Kevin):  
-A good friend of my mother's goes out there once a month, and she brought back some photos with her that she had taken out there on an instant camera. There was not a cloud in the sky, and she took about 25 photos, and every photo came back with something-an image. Whether it was a picture of what looked to be Jesus, others looked to be Mary, some looked to be angels. You can see crosses in the formation of what looked to be like clouds.
+A good friend of my mother's goes out there once a month, and she brought back some photos with her that she had taken out there on an instant camera. There was not a cloud in the sky, and she took about 25 photos, and every photo came back with something-an image.
+
+[02:52:50] Art Bell:  
+Mm-hmm.
+
+[02:52:51] Caller 46 (Kevin):  
+Whether it was a picture of what looked to be Jesus,
+
+[02:52:54] Art Bell:  
+Mm-hmm.
+
+[02:52:54] Caller 46 (Kevin):  
+others looked to be Mary, some looked to be angels. You can see crosses in the formation of what looked to be like clouds.
 
 [02:53:01] Art Bell:  
 I think there's going to be more and more of this.
@@ -3591,7 +3621,13 @@ KYOS.
 Right.
 
 [03:04:11] Caller 49:  
-And last year in '96 on Easter Sunday, my friend and I we were getting ready to go back to my house, and I we came to a stop sign, and she looked to the left, I looked to the right, and I seen a UFO, right? So I told her, I go, let's follow it. So we followed it, and it's like it knew what direction we were gonna go before we went, right? And we zigzagged through town. And ever since then, it's like sometimes our lights follow me. Okay, I don't have a car anymore, so you know, it hasn't happened. But I always see. I like the sky, and I see a lot of things. And I just seen something the other night, me and my neighbor. And we watched it, and but I've seen like orange football-shaped ones. I've seen my son and I. We seen like a triangle. They were like in a triangle in the sky.
+And last year in '96 on Easter Sunday, my friend and I we were getting ready to go back to my house, and I we came to a stop sign, and she looked to the left, I looked to the right, and I seen a UFO, right? So I told her, I go, let's follow it. So we followed it, and it's like it knew what direction we were gonna go before we went, right? And we zigzagged through town.
+
+[03:04:41] Art Bell:  
+Mm-hmm.
+
+[03:04:42] Caller 49:  
+And ever since then, it's like sometimes our lights follow me. Okay, I don't have a car anymore, so you know, it hasn't happened. But I always see. I like the sky, and I see a lot of things. And I just seen something the other night, me and my neighbor. And we watched it, and but I've seen like orange football-shaped ones. I've seen my son and I. We seen like a triangle. They were like in a triangle in the sky.
 
 [03:05:11] Art Bell:  
 Yep.

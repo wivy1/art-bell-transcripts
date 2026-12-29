@@ -590,28 +590,40 @@ I see.
 All right,
 
 [00:31:35] Caller 4:  
-Just an idea, and I want to ask you one last question before I hang up Art Bell. This is really important.
+Just an idea, and I want to ask you one last question before I hang up, Art Bell.
+
+[00:31:39] Art Bell:  
+Sure.
+
+[00:31:39] Caller 4:  
+This is really important.
 
 [00:31:40] Art Bell:  
-Sure. Sure.
+Sure.
 
 [00:31:41] Caller 4:  
-Okay. You know, like how in different programs, like the Music Awards, they give the Tonys and they give the Emmys for motion pictures. Is there any kind of a thing that we could write into for an award so we can vote for our favorite talk show radio host?
+Okay. You know, like how in different programs, like the Music Awards, they give the Tonys and they give the Emmys for motion pictures?
+
+[00:31:48] Art Bell:  
+Hmm.
+
+[00:31:48] Caller 4:  
+Is there any kind of a thing that we could write into for an award so we can vote for our favorite talk show radio host?
 
 [00:31:56] Art Bell:  
 Not that I know of, sir. But I appreciate the vote of confidence. Thank you. Ah, it's bad enough that there's a new movie out, Doctor, called Mars Attacks.
 
-[00:32:06] Caller 4:  
+[00:32:06] Lee Shargel:  
 Yeah.
 
 [00:32:08] Art Bell:  
-Ah, it's a-I guess a parody of the old Mars Attacks movie. The old
+Ah, it's a-I guess a parody of the old Mars Attacks movie.
 
-[00:32:12] Caller 4:  
-Topps baseball
+[00:32:12] Lee Shargel:  
+The old Topps baseball card.
 
 [00:32:13] Art Bell:  
-Card. Yeah, that's right. And guess where they attacked? You know they. You know where they attacked? Pahrump, Nevada. Now, calculate the odds of that one, little Pahrump, Nevada. I mean, recently ballooned to 20,000 people. Of all the places they could choose in the whole United States, Pahrump, Nevada. Impossible. East of the Rockies, you're on the air with Doctor Shargel. Hi.
+Yeah, that's right. And guess where they attacked? You know they. You know where they attacked? Pahrump, Nevada. Now, calculate the odds of that one, little Pahrump, Nevada. I mean, recently ballooned to 20,000 people. Of all the places they could choose in the whole United States, Pahrump, Nevada. Impossible. East of the Rockies, you're on the air with Doctor Shargel. Hi.
 
 [00:32:34] Caller 5:  
 Hello, Burlington, Vermont, calling.
@@ -622,11 +634,17 @@ Yes, sir.
 [00:32:36] Caller 5:  
 You mentioned HAARP. I would like to know if you could expand upon what HAARP has to do with the coming communications.
 
-[00:32:46] Art Bell:  
-Good. Good question. Yep.
+[00:32:45] Art Bell:  
+Good. Good.
+
+[00:32:46] Lee Shargel:  
+Good question.
+
+[00:32:47] Art Bell:  
+Yep.
 
 [00:32:48] Lee Shargel:  
-There are two things that we need to know about HAARP. Being one, the other one is a system called Sarinet.
+There are two things that we need to know about, HAARP being one, the other one is a system called Sarinet.
 
 [00:32:56] Art Bell:  
 What is that?

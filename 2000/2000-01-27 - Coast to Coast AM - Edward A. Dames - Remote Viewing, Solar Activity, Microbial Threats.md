@@ -209,10 +209,10 @@ Well, it might be that it's kind of like picking up. I consider it like a radio 
 Yes.
 
 [00:27:50] Caller 2:  
-But you don't necessarily know that there's a TV in the next room. I think it's something like that. You're picking up something. You're not necessarily sure what it is or where it is, but you know it's there, and you're experiencing it. Right.
+But you don't necessarily know that there's a TV in the next room. I think it's something like that. You're picking up something. You're not necessarily sure what it is or where it is, but you know it's there, and you're experiencing it.
 
 [00:28:04] Art Bell:  
-Well, I've come to the conclusion that dealing in the topics that I've been dealing in, these kinds of topics for years, has begun to open my. You know, I don't know. Maybe we have something like an appendix in our brain. You know, my brain appendix is opening, and I'm beginning to have new abilities, and it's merely, I think, because I've been dealing with these topics. I think that alone causes you to begin to be a receptor for these kinds of things. That's the only conclusion I've been able to come up with so far. But it's pretty weird, weird enough that I'm almost ready to go check it out. West of the Rockies, you're on the air. Hello.
+Right. Well, I've come to the conclusion that dealing in the topics that I've been dealing in, these kinds of topics for years, has begun to open my. You know, I don't know. Maybe we have something like an appendix in our brain. You know, my brain appendix is opening, and I'm beginning to have new abilities, and it's merely, I think, because I've been dealing with these topics. I think that alone causes you to begin to be a receptor for these kinds of things. That's the only conclusion I've been able to come up with so far. But it's pretty weird, weird enough that I'm almost ready to go check it out. West of the Rockies, you're on the air. Hello.
 
 [00:28:56] Caller 3 (Greg):  
 Hey, Art, how you doing?
@@ -709,8 +709,17 @@ Okay. You attempted to remote view Satan. I can't let go of this. I thought that
 [00:50:51] Edward A. Dames:  
 An assistant. Let's call an assistant.
 
+[00:50:53] Art Bell:  
+Assistants.
+
 [00:50:54] Edward A. Dames:  
-One. One assistant. One assistant. Or one lieutenant. Yes.
+One. One assistant.
+
+[00:50:56] Art Bell:  
+One assistant.
+
+[00:50:57] Edward A. Dames:  
+Or one lieutenant. Yes.
 
 [00:51:00] Art Bell:  
 I have wondered since you've done that, you have been different. I think that you have been different, and people I talk to that know you think that you have been different. Now, I said, could you have been possessed? And you said, no. You thought not. Could you have been affected, as you really search deeply within yourself, Ed? Do you think you came away from that in some manner affected?
@@ -1092,10 +1101,10 @@ But there's a degree of connectedness. If you are, and and I don't know how to e
 So in the scientific community, you don't talk about things like that. Those are put in the back closet. I talk about it all the time. So let me give you another personal example. As an individual who I felt was very connected, and I asked this individual to pray for the daughter of a doctor, the daughter was sent home with a grapefruit-sized tumor in her stomach. She was sent home to die. This individual began to pray every night for this little girl, and the doctor, the father, said, "Whatever you're doing, keep on doing it. The girl, the tumor is shrinking. And in two weeks, this little girl was back in the school with no tumor. Well, I really subjected that case to my expertise.
 
 [01:27:28] Art Bell:  
-Why
+Boy, I bet.
 
 [01:27:28] Edward A. Dames:  
-I bet. The TRV is a skill, and and watched what was happening. And what was happening was the individual himself, who was praying for this little girl, had no effect. There was no connection directly to the little girl, but at the little girl and inside of her was an angel working on this tumor. This light being that was working on this tumor each night as this little girl slept. So as if the person who is praying facilitates or flips a switch somewhere if they're connected, and facilitates this healing where angels become the engineers of the prayer, the effectors.
+The TRV is a skill, and and watched what was happening. And what was happening was the individual himself, who was praying for this little girl, had no effect. There was no connection directly to the little girl, but at the little girl and inside of her was an angel working on this tumor. This light being that was working on this tumor each night as this little girl slept. So as if the person who is praying facilitates or flips a switch somewhere if they're connected, and facilitates this healing where angels become the engineers of the prayer, the effectors.
 
 [01:28:09] Art Bell:  
 Oh, that's really interesting. The only thing it brings up is really where you were a little while ago, and that is why one little girl's tumor would be taken by an angel, and so many other innocents, despite the prayers, intense prayers of relatives, so many innocents die unaccountably.

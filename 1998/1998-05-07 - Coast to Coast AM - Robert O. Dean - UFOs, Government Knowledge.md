@@ -560,7 +560,7 @@ Yeah, I have another question for you, real quick. One of the nights that you ha
 Yes.
 
 [00:40:04] Caller 5:  
-Did I? I'm not sure. I listened to the whole program, but I wasn't sure if you had discussed it with him about the lady that called in that had the boogeyman watching over.
+I'm not sure. I listened to the whole program, but I wasn't sure if you had discussed it with him about the lady that called in that had the boogeyman watching over.
 
 [00:40:16] Art Bell:  
 You know, I don't know about the boogeyman, but yeah, I remember.
@@ -1382,7 +1382,13 @@ What the hell does that have to do with anything? And the sheriff, a man that I 
 What kind of oath did you sign?
 
 [01:24:29] Robert O. Dean:  
-When I left SHAPE? Oh, I signed an oath binding me for life, never to divulge anything that I had seen while I had been in SHAPE, and that was almost five years.
+When I left SHAPE?
+
+[01:24:30] Art Bell:  
+Mm-hmm.
+
+[01:24:30] Robert O. Dean:  
+Oh, I signed an oath binding me for life, never to divulge anything that I had seen while I had been in SHAPE, and that was almost five years.
 
 [01:24:39] Art Bell:  
 Under penalty of
@@ -1715,7 +1721,13 @@ All right. What is if you had to give us sort of a summary of what's in the tape
 I'm in it. Well, actually, I'm most of it. I give a an hour and a half presentation there, including slides. I give the political background. I give the historical overview. I show slides to verify the information, and I've been pleased at the response. People seem to appreciate it, and it won three awards.
 
 [01:45:53] Art Bell:  
-Yeah, that's what I've heard. That it did win three awards, as a matter of fact. Yes.
+Yeah, that's what I've heard. That it did win three awards,
+
+[01:45:55] Robert O. Dean:  
+Yeah.
+
+[01:45:56] Art Bell:  
+As a matter of fact. Yes.
 
 [01:45:57] Robert O. Dean:  
 So I'm proud of it, and people can buy that. And I would be pleased because it tells essentially what I try to get out to the people: The Greatest Story Never Told. 888-338-8581.
@@ -3104,7 +3116,13 @@ That's correct.
 Yeah, yeah. Is that correct, why you're a little nervous about looking that up?
 
 [03:21:13] Art Bell:  
-I was a little nervous after I looked it up, and of course, you can read about how it will poison all the water. That's right.
+I was a little nervous after I looked it up, and of course, you can read about how it will poison
+
+[03:21:19] Caller 15 (Marshall):  
+All the water.
+
+[03:21:20] Art Bell:  
+That's right.
 
 [03:21:21] Caller 15 (Marshall):  
 Yeah, yeah. I've been listening to your show for oh, off and on for about two years, but pretty heavily within the last couple months. A buddy of mine turned me on to your show, and it was cool. I didn't know that too many other people liked Cusco until I heard your show.
@@ -3401,10 +3419,10 @@ Art Bell.
 That's who it is.
 
 [03:36:47] Caller 21:  
-Oh, okay. Well, I actually got through.
+Oh, okay. Wow, I actually got through. Amazing.
 
 [03:36:49] Art Bell:  
-Amazing. It would seem so.
+It would seem so.
 
 [03:36:52] Caller 21:  
 Pardon me.

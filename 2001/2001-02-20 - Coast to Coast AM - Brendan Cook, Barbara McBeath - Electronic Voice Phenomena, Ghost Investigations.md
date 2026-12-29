@@ -973,8 +973,17 @@ So the whistling ghost, we'll call it.
 [00:57:35] Brendan Cook:  
 Yeah.
 
+[00:57:36] Art Bell:  
+All right.
+
 [00:57:36] Barbara McBeath:  
-All right. It's like somebody strolling by, whistling, and what's interesting too is I'm the only one that recorded this. There was other recorders going at the time, and I'm the only one that recorded this.
+It's like somebody strolling by, whistling, and what's interesting too is I'm the only one that recorded this. There was other recorders going at the time, and I'm the only one that
+
+[00:57:47] Art Bell:  
+That got it.
+
+[00:57:47] Barbara McBeath:  
+recorded this.
 
 [00:57:48] Art Bell:  
 Oh, now that is interesting. All right, here we go. The whistling ghost. Oh, yes, that was too clear. I heard the. I don't know if I'd call it a whistle. I heard the noise, increasing in volume and obviously getting closer to you. Are you two ever in fear? I mean, how can you hear this stuff and occasionally not? You must be freaked out occasionally.
@@ -1667,7 +1676,13 @@ And we just a while ago figured out that first word was.
 Yeah, it didn't sound that polite to me. Ah. Okay, number 23.
 
 [01:30:42] Brendan Cook:  
-All right. This one was recorded by Barbara and Roger, they were in the cemetery by themselves. We weren't with them on this occasion, and they were the only ones in their car. And this is another example of them getting in the car with you. They were driving around the cemetery, and Roger had asked Barbara for a camera.
+All right. This one was recorded by Barbara and Roger, they were in the cemetery by themselves. We weren't with them on this occasion,
+
+[01:30:49] Art Bell:  
+Mm-hmm.
+
+[01:30:49] Brendan Cook:  
+and they were the only ones in their car. And this is another example of them getting in the car with you. They were driving around the cemetery, and Roger had asked Barbara for a camera.
 
 [01:31:00] Art Bell:  
 Yes.

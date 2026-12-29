@@ -1104,7 +1104,7 @@ Not who's your daddy.
 All right, my prediction 2006 from the Satanic feminist: Mexico will go to war over our border fence. We will continue to insist that it needs to be built. They will try diplomatic measures first, and I believe that I think it'll go to a bloody conflict. It'll be short-lived, but I think it'll be very bloody, and it'll rock everybody. It'll rock our entire hemisphere.
 
 [00:51:18] Art Bell:  
-That will not rock me, all right. I mean, we have every right. We have every right to build a fence if we want to, right?
+That'd rock me all right. I mean, we have every right. We have every right to build a fence if we want to, right?
 
 [00:51:26] Caller 18 (Patty):  
 I believe we do too. Good fences make good neighbors, you know.

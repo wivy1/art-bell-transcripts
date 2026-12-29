@@ -1642,7 +1642,13 @@ But if a spirit was assigned to be that person's guardian angel, wouldn't they h
 You're really on this angel thing, huh?
 
 [01:25:47] Caller 22:  
-Well, I'm just saying maybe. Maybe. Maybe that. That's all I had to say.
+Well, I'm just saying maybe.
+
+[01:25:49] Art Bell:  
+Maybe.
+
+[01:25:50] Caller 22:  
+Maybe that. That's all I had to say.
 
 [01:25:52] Art Bell:  
 All right, I appreciate it. Thank you. I'm just saying the evidence that was gathered by these people was pretty impressive. It was Gregory Paxson last night, and you can be sure that we're going to have him on again. He was, you know, awesome. Hello there, you're on the air.

@@ -845,7 +845,13 @@ You did locate a Noriega, didn't you?
 It was a shell game type of thing because these were targets that knew we were after them, and they. What we had to do because it takes us at least two hours. Took the military team at least two hours to come up with some type of conclusion that could be useful to a targeting team. The target had already moved. The person had moved on to the next target. So there are two ways around that. We can use the term "next" in terms of next location or next target location, or we can go into the target's mind, present time. Let's say Muammar Gaddafi, the, and attempt to discern where he is looking at moving next. So there's more than one way to skin a cat.
 
 [01:08:00] Art Bell:  
-Actually, in their mind. Yep. We've talked about this before. That is, remote viewing, remote sensing. Some people call it. Princeton has done a lot of research. They call it remote sensing, but they absolutely believe it is a valid discipline. And I have asked experts who did the work at Princeton, and I will ask you again: Is it possible to remotely not just sense or view, but influence? In other words, to actually cause somebody to imagine they're having an idea, or to affect their behavior or thinking in any way?
+Actually, in their mind.
+
+[01:08:02] Edward A. Dames:  
+Mm-hmm. Yep.
+
+[01:08:04] Art Bell:  
+We've talked about this before. That is, remote viewing, remote sensing. Some people call it. Princeton has done a lot of research. They call it remote sensing, but they absolutely believe it is a valid discipline. And I have asked experts who did the work at Princeton, and I will ask you again: Is it possible to remotely not just sense or view, but influence? In other words, to actually cause somebody to imagine they're having an idea, or to affect their behavior or thinking in any way?
 
 [01:08:41] Edward A. Dames:  
 I was up at Princeton about three or four months ago, and they're about 15 years behind in the remote perceiving or remote viewing arena. But you know, they're the world's leaders in terms of psychokinesis work.
@@ -2273,7 +2279,13 @@ Yeah, there are. No,
 It's actually a pretty intelligent comment. You can buy an underground missile silo.
 
 [03:00:26] Caller 21:  
-Yeah, there's a guy that bought one. Apparently, he bought the last one in town. In town. Damn. And yeah, he spent a pretty fortune. And I thought, my God, that's the he's got the cream of the cream. He's got the best place to be.
+Yeah, there's a guy that bought one. Apparently, he bought the last one in town. In town.
+
+[03:00:30] Art Bell:  
+Damn.
+
+[03:00:31] Caller 21:  
+And yeah, he spent a pretty fortune. And I thought, my God, that's the he's got the cream of the cream. He's got the best place to be.
 
 [03:00:37] Art Bell:  
 You know, isn't it ironic that that which would eliminate all life on Earth, possibly, or from which a missile would have come, that would have been part of eliminating all life on Earth, would be the one thing that might protect you.

@@ -233,7 +233,25 @@ Hello, Aaron.
 I was just curious if you'd heard anything about the-I don't know what government agency it is-but wanting to immunize children for hepatitis. And I was just curious if you thought this was related to the digital angel that I've been reading about.
 
 [00:26:38] Art Bell:  
-Oh, I don't know. Okay. Digital angel, huh? Just a way for the Mark, the Big Brother, to keep track of us. Yes. Uh huh. Well, immunizations. I don't know. Digital angel. I think he refers to something so small that it could be injected into your body. Oh. They really had something like that and it could keep more or less keep track of you, why? I think people would get rather upset about that, don't you? Imagine that you get down to get an injection of something or another to prevent something you think, or even just a shot of whatever to prevent some infection because you bumped into something and inside it you receive a digital angel. Not really an angel. West of the Rockies, you're on the air. Hello.
+Oh, I don't know.
+
+[00:26:39] Caller 5 (Aaron):  
+Okay.
+
+[00:26:40] Art Bell:  
+Digital angel, huh?
+
+[00:26:42] Caller 5 (Aaron):  
+Just a way for-
+
+[00:26:43] Art Bell:  
+The mark.
+
+[00:26:44] Caller 5 (Aaron):  
+The Big Brother, to keep track of us. Yes.
+
+[00:26:47] Art Bell:  
+Uh huh. Well, immunizations. I don't know. Digital angel. I think he refers to something so small that it could be injected into your body. Oh. They really had something like that and it could keep more or less keep track of you, why? I think people would get rather upset about that, don't you? Imagine that you get down to get an injection of something or another to prevent something you think, or even just a shot of whatever to prevent some infection because you bumped into something and inside it you receive a digital angel. Not really an angel. West of the Rockies, you're on the air. Hello.
 
 [00:27:33] Caller 6 (Gary):  
 Hello, Mr. Bell. This is Gary out of Seattle.
@@ -803,7 +821,13 @@ Well, that's you're still using fossil fuels though, and that does that still pu
 Well, but see, the fundamental issue of using fossil fuels is still a serious problem. You know, the U.S. has good, you know, strong sources or vast, I guess, is depending on how you want to look at it. Tremendous sources of coal, and that's local and within the country. If you're thinking of national security and energy issues, but coal is the dirtiest of all the hydrocarbon fuels. The U.S. used to have as much oil as Saudi Arabia. We were the number one producer. We produced by far the greatest amount of oil for the world.
 
 [00:57:35] Art Bell:  
-So it's a finite. Oh yeah, oil is a finite thing. It's going to be gone. When will it be gone?
+So it's a finite-
+
+[00:57:35] Mark McLaughlin:  
+In the 1950s.
+
+[00:57:36] Art Bell:  
+Oh yeah, oil is a finite thing. It's going to be gone. When will it be gone?
 
 [00:57:41] Mark McLaughlin:  
 No one can tell you that.
@@ -1148,10 +1172,16 @@ You'll see more and more. The California has a tremendous amount of wind potenti
 Ecological groups that bitch about the birds, hadn't it?
 
 [01:14:20] Mark McLaughlin:  
-Yeah, they're figuring that out. I mean, they put them in flyways, and they do say, yeah. I mean, they're not doing that. They can, we can figure things out how to kind of ameliorate some of these issues, you know. But think, you know, this definitely has to be done. No, I'm really impressed that you're so you can be pretty. You feel like you can be pretty much disconnected from the grid at your house.
+Yeah, they're figuring that out. I mean, they put them in flyways, and they do say, yeah. I mean, they're not doing that. They can, we can figure things out how to kind of ameliorate some of these issues, you know. But think, you know, this definitely has to be done. No, I'm really impressed that you're- So you can be pre- You feel like you can be pretty much disconnected from the grid at your house.
 
 [01:14:42] Art Bell:  
-Absolutely, yeah, that's great. In fact, when power failures occur in the neighborhood, I don't even know they've occurred. I actually don't know they even happen until I happen to look and I see all my neighbors gathered around, you know, looking up here and wondering why there's light up here nowhere else.
+I am, absolutely, 'cause-
+
+[01:14:43] Mark McLaughlin:  
+Yeah, that's great.
+
+[01:14:44] Art Bell:  
+In fact, when power failures occur in the neighborhood, I don't even know they've occurred. I actually don't know they even happen until I happen to look and I see all my neighbors gathered around, you know, looking up here and wondering why there's light up here nowhere else.
 
 [01:15:00] Mark McLaughlin:  
 Does the Nevada utility allow you to have your meter run reverse when you're when you have enough power to put back in?
@@ -1310,7 +1340,7 @@ If you can handle the riots.
 Well, that's my point.
 
 [01:23:38] Mark McLaughlin:  
-I know. Hey, right. I know. But you know, see. Well, you're right. You know what? It almost always does come down to the wallet. It almost always does.
+I know. Hey, Art, I know. But you know, see. Well, you're right. You know what? It almost always does come down to the wallet. It almost always does.
 
 [01:23:48] Art Bell:  
 Not almost.
@@ -1475,7 +1505,19 @@ I think your wolf cry is absolutely justified. I just think you're- you're a how
 Tell them, tell me about it. I feel like I'm just spitting in the wind.
 
 [01:28:48] Art Bell:  
-Oh well, you are. You are. I mean, everything you're saying, when you boil it down, goes against everything we're doing right now. Our whole produce and consume economy is based on what we're doing, and what you're talking about would tear all of that. Shred it, sort of.
+Oh well, you are.
+
+[01:28:49] Mark McLaughlin:  
+It's hard.
+
+[01:28:49] Art Bell:  
+You are.
+
+[01:28:50] Mark McLaughlin:  
+It's hard.
+
+[01:28:50] Art Bell:  
+I mean, everything you're saying, when you boil it down, goes against everything we're doing right now. Our whole produce and consume economy is based on what we're doing, and what you're talking about would tear all of that. Shred it, sort of.
 
 [01:29:06] Mark McLaughlin:  
 It's a flagrant abuse of the natural resources and lots of things. You know. I know. I mean, we're discussing this now, and maybe we're not getting calls. I don't know, but
@@ -2048,7 +2090,13 @@ I read a white book. It was published by jointly with Congress and Vatican. It h
 Well, let's first of all address that. Do you think that's true or false? Eight years away from total exhaustion.
 
 [01:53:44] Mark McLaughlin:  
-No, I don't. I don't buy it. No, no. I don't. I don't really think. I'm surprised that that would be in a paper of significance. It doesn't make sense to me. It just doesn't make sense.
+No, I don't. I don't buy it.
+
+[01:53:45] Art Bell:  
+No?
+
+[01:53:46] Mark McLaughlin:  
+No. I don't. I don't really think. I'm surprised that that would be in a paper of significance. It doesn't make sense to me. It just doesn't make sense.
 
 [01:53:57] Art Bell:  
 Caller.
@@ -2204,7 +2252,7 @@ All right, east of the Rockies, you're on the air with Mark McLaughlin. Hello.
 Hi, I was wondering why we stay Neanderthal when it comes to energy. I mean, yeah, we need to produce and get the better technologies, but I mean, like I live here in Florida. Why don't we try out wind power with the large windmills like they have over in Germany, Norway? Yeah, and over in Germany for heat at night where it's cold, they have those. I'm sure you've heard of them, Mark. Where it's like bricks and they've got them in a metal heating container. Well, through the night when the factories are shut down, yeah, the straw heats up, and then through the day there's no electric at all except for the factories.
 
 [02:02:16] Mark McLaughlin:  
-I'll tell you. He's been telling me all night. It's because you can get cheaper power from fossil fuels in Florida than you can from any other source.
+Art'll tell you. He's been telling me all night. It's because you can get cheaper power from fossil fuels in Florida than you can from any other source.
 
 [02:02:23] Art Bell:  
 Yep. That's exactly what it is. And it's also because companies, countries like Germany and other countries in Europe are mainly sort of socialistic, and they're willing to take taxpayer money and gosh, money that comes from incredible tax on gasoline that pushes it to $4 and $5 a gallon.
@@ -2213,7 +2261,25 @@ Yep. That's exactly what it is. And it's also because companies, countries like 
 Well, I think they can manhandle the private sector much more there. You know what I mean?
 
 [02:02:49] Art Bell:  
-Well, yes, I do. We're not all that manageable here. You pointed out yourself. Four or five dollars, riots. Yeah. And you're absolutely right. Riots. You bet we'd have riots. Yeah, I know. Okay. West of the Rockies, you're on the air with Mark McLaughlin. Hi.
+Well, yes, I do. We're not all that manageable here. You pointed it out yourself.
+
+[02:02:53] Mark McLaughlin:  
+Mm-hmm.
+
+[02:02:53] Art Bell:  
+Four or five dollars? Riots.
+
+[02:02:55] Mark McLaughlin:  
+Yeah.
+
+[02:02:55] Art Bell:  
+And you're absolutely right. Riots. You bet we'd have riots.
+
+[02:02:58] Mark McLaughlin:  
+Yeah, I know.
+
+[02:02:59] Art Bell:  
+Okay. West of the Rockies, you're on the air with Mark McLaughlin. Hi.
 
 [02:03:03] Caller 14 (John):  
 Hi, this is John calling from Laguna Beach.
@@ -2423,7 +2489,13 @@ Okay, can you help him understand, Mark? Why is hydrogen going to cost fossil fu
 Well, back to the two main principles: either you strip the hydrogen from a hydrocarbon, which is a fossil fuel, we know the ramifications there, or you're going to use another power source to create the hydrogen, which is just an energy carrier. And until you can replace that power source with something other than fossil fuel, it's not a good. It just doesn't seem to make sense yet.
 
 [02:19:13] Art Bell:  
-It seems cleaner for the end user, but for the environment as a whole. Oh yeah, environment as a whole.
+It seems cleaner for the end user, but for the-
+
+[02:19:15] Mark McLaughlin:  
+Oh yeah.
+
+[02:19:16] Art Bell:  
+Environment as a whole.
 
 [02:19:17] Mark McLaughlin:  
 That's right.

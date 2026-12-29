@@ -296,7 +296,13 @@ Did not create differences, and we would be quite arrogant to attempt to get rid
 Yeah, but wouldn't we also be arrogant to prevent that change? In other words, as it occurs naturally, whether it's black and brown, or Asian, or white, or whatever intermarrying.
 
 [00:34:26] Emmanuel McLittle:  
-I don't believe it's occurring naturally. I believe it's forced on us. It's being pushed on us. It is just now happening in the last 40 years that we have crossed each other's lines and don't get the impression that I am advocating that we don't deal with each other in different races. I think it's quite possible for you and I to work in the same marketplace, that we do business together, that we be great friends, and that we sit and have and break bread together. But it is my view that I should not mix with your wife, and that you should not mix with my sister. That if you carry that mixing to its ultimate conclusion, then the races do disappear, and it would be an odd thing for it to happen for human beings, as well as for it to happen to trees and or animals, this great variety that exists in everything else on Earth, ought to exist in the human race as well. And I am suspicious and have been suspicious for 20 years about this ongoing effort to get rid of it.
+I don't believe it's occurring naturally. I believe it's forced on us. It's being pushed on us. It is just now happening in the last 40 years that we have crossed each other's lines and don't get the impression that I am advocating that we don't deal with each other in different races. I think it's quite possible for you and I to work in the same marketplace, that we do business together, that we be great friends, and that we sit and have and break bread together. But it is my view that I should not mix with your wife, and that you should not mix with my sister. That if you carry that mixing to its ultimate conclusion, then the races do disappear,
+
+[00:35:07] Art Bell:  
+Yeah.
+
+[00:35:07] Emmanuel McLittle:  
+And it would be an odd thing for it to happen for human beings, as well as for it to happen to trees and or animals, this great variety that exists in everything else on Earth, ought to exist in the human race as well. And I am suspicious and have been suspicious for 20 years about this ongoing effort to get rid of it.
 
 [00:35:32] Art Bell:  
 But-
@@ -437,7 +443,13 @@ Yes. Yes.
 So
 
 [00:40:59] Emmanuel McLittle:  
-It was that bread, honey, and sweet milk that he should have brought home to his community. It was the departure of the time that men and women should transcend the first blush marriage, which is usually quite sexual, that transcends itself 7 or 8 or 10 years, depending on the couple, and you get down to where the rubber meets the road in terms of trying to work out the things that divide men and women.
+It was that bread, honey, and sweet milk that he should have brought home to his community. It was the departure of the time that men and women should transcend the first blush of marriage, which is usually quite sexual, and that transcends itself 7 or 8 or 10 years, depending on the couple,
+
+[00:41:22] Art Bell:  
+Yes.
+
+[00:41:22] Emmanuel McLittle:  
+And you get down to where the rubber meets the road in terms of trying to work out the things that divide men and women.
 
 [00:41:30] Art Bell:  
 I'll bite. I that's I agree with that. But why would a black-white relationship not mature after this initial sexual rush as any other relationship in the same race would, or hopefully?
@@ -590,7 +602,13 @@ I agree.
 will tell you that.
 
 [00:54:41] Art Bell:  
-No, I agree with you. I'm just saying, and I'll repeat what I said last hour, and then we'll get to phones because a lot of people want to talk to you. But we both realize that most marriages begin with a mainly sexual or passionate attraction. Then, after months or years pass, one of two things happens: either they find their differences are irreconcilable, and the original sexual attraction is gone, or they fall in a deeper, more mature love and understanding of each other. That, you know-
+No, I agree with you. I'm just saying, and I'll repeat what I said last hour, and then we'll get to phones because a lot of people want to talk to you. But we both realize that most marriages begin with a mainly sexual or passionate attraction.
+
+[00:54:56] Emmanuel McLittle:  
+Yes.
+
+[00:54:56] Art Bell:  
+Then, after months or years pass, one of two things happens: either they find their differences are irreconcilable, and the original sexual attraction is gone, or they fall in a deeper, more mature love and understanding of each other. That, you know-
 
 [00:55:16] Emmanuel McLittle:  
 Wrong, wrong again.
@@ -1333,10 +1351,10 @@ Yes.
 And had I married a man of my own race, I wouldn't have that in my life.
 
 [01:25:08] Art Bell:  
-All right, ma'am.
+All right, ma'am. Thank you.
 
-[01:25:08] Emmanuel McLittle:  
-Thank you. Let me let me just say one other thing. Had you married a man of your own race, you may have been forced to deal with unresolved conflicts with your dad.
+[01:25:09] Emmanuel McLittle:  
+Let me just say one other thing. Had you married a man of your own race, you may have been forced to deal with unresolved conflicts with your dad.
 
 [01:25:22] Caller 4:  
 Oh well, okay. I disagree with you, sir. And I just I find a tremendous amount of personal paranoia around some of the things. I mean, that's I hear a tremendous amount of paranoia in some of your responses, and I, you know, I was just questioning that. Thank you, Art. I appreciate you allowing me the time.
@@ -1477,7 +1495,19 @@ No.
 Doggone! I'm having a hard. I guess I'm just not getting it.
 
 [01:35:13] Emmanuel McLittle:  
-We have been living in the time of wise men, wise men would have told us in the early '60s that to mix white and black children together does not necessarily ensure proper education. That proper education can occur in an all-black classroom, in an all-white classroom,
+We have been living in the time of wise men, wise men would have told us in the early '60s that to mix white and black children together
+
+[01:35:23] Art Bell:  
+Yes.
+
+[01:35:23] Emmanuel McLittle:  
+Does not necessarily ensure
+
+[01:35:26] Art Bell:  
+Right.
+
+[01:35:26] Emmanuel McLittle:  
+Proper education. That proper education can occur in an all-black classroom, in an all-white classroom,
 
 [01:35:35] Art Bell:  
 Right.
@@ -1917,8 +1947,8 @@ Exactly.
 [01:57:36] Emmanuel McLittle:  
 With regards to who you're married to.
 
-[01:57:39] Caller 9 (Pete):  
-Well, let me tell you a little something about myself. My father is was the assistant executive secretary of the Michigan Education Association,
+[01:57:38] Caller 9 (Pete):  
+Mm-hmm. Well, let me tell you a little something about myself. My father is was the assistant executive secretary of the Michigan Education Association,
 
 [01:57:50] Emmanuel McLittle:  
 Which was me.
@@ -2509,7 +2539,13 @@ And well, oh yeah, I don't deny that that there may be an added complication, bu
 You agree that there was an added complication in interracial marriages?
 
 [02:29:51] Art Bell:  
-Oh, absolutely. But only because we're all the same, Emmanuel. Only because of the present state of society, not because of. In other words, that external complication comes because of external pressures, not not because of some basic cultural or significant difference born of skin color.
+Oh, absolutely. But only because we're all the same, Emmanuel. Only because of the present state of society, not because of. In other words, that external complication comes because of external pressures,
+
+[02:30:08] Emmanuel McLittle:  
+I see.
+
+[02:30:08] Art Bell:  
+Not because of some basic cultural or significant difference born of skin color.
 
 [02:30:16] Emmanuel McLittle:  
 I see.
@@ -2662,10 +2698,22 @@ You cannot spoil children and expect them to be obedient.
 Because because the stress that comes up through the trunk of a tree and stretches its limbs out to be huge is similar to the same kind of stress that's in human beings. And if you don't let that stress force you to create ways to get your own food, your own housing, so many other things, and the wonderful psyche that God has given us never happens, never grows.
 
 [02:41:15] Caller 18 (Alicia):  
-Absolutely not. It takes oppression and resistance. The men should know because they go to a gym, and they work out on equipment to force pressure against the muscle, to build definition.
+Absolutely not. It takes oppression and resistance. The men should know because they go to a gym, and they work out on equipment to force pressure against the muscle,
+
+[02:41:26] Emmanuel McLittle:  
+Yeah.
+
+[02:41:26] Caller 18 (Alicia):  
+To build definition.
 
 [02:41:28] Emmanuel McLittle:  
-I wish they'd do the same for their hearts. I don't see a nation full of men. I see a nation of feminized men, who love comfort and won't stand up and won't have conviction. Don't stick with their women and children. That's our whole problem: is the lack of men.
+I wish they'd do the same for their hearts.
+
+[02:41:30] Caller 18 (Alicia):  
+Oh, absolutely.
+
+[02:41:30] Emmanuel McLittle:  
+I don't see a nation full of men. I see a nation of feminized men, who love comfort and won't stand up and won't have conviction. Don't stick with their women and children. That's our whole problem: is the lack of men.
 
 [02:41:45] Caller 18 (Alicia):  
 Emmanuel, I hope you can reach your people because I can't.

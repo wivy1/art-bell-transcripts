@@ -113,7 +113,13 @@ Oh, fascinating.
 Oh yes, it is.
 
 [00:14:11] John Shepherd:  
-Because I heard a lot of this through WJR radio when I was living on the southeast side there in Detroit, during this time, I was glued to that radio. It was mysterious. I was hearing these incredible stories about this object that sat down in a farmer's field that had was like a large oval shape and had a quilted surface to it. And the farmer that owned the field and his son went out there to look at it. Didn't get very close, and to where the point where the son said something like, "Look at that awful thing," and it started to glow and it lifted off the ground and took off. And it was really just had me transfixed. I have no other words for it. And something unusual happened shortly thereafter because I was so fascinated with these sightings. I spent nights outside watching with a. I had a Tasco 10-power handheld spotting scope. Nothing fancy. I would sit out there evenings and watch the sky and watch the sky. See lots of planes go over. You know the regular kind of thing.
+Because I heard a lot of this through WJR radio when I was living on the southeast side there in Detroit.
+
+[00:14:18] Art Bell:  
+Mm-hmm.
+
+[00:14:19] John Shepherd:  
+During this time, I was glued to that radio. It was mysterious. I was hearing these incredible stories about this object that sat down in a farmer's field that had was like a large oval shape and had a quilted surface to it. And the farmer that owned the field and his son went out there to look at it. Didn't get very close, and to where the point where the son said something like, "Look at that awful thing," and it started to glow and it lifted off the ground and took off. And it was really just had me transfixed. I have no other words for it. And something unusual happened shortly thereafter because I was so fascinated with these sightings. I spent nights outside watching with a. I had a Tasco 10-power handheld spotting scope. Nothing fancy. I would sit out there evenings and watch the sky and watch the sky. See lots of planes go over. You know the regular kind of thing.
 
 [00:15:14] Art Bell:  
 Sure.
@@ -2929,7 +2935,7 @@ I see. And what type of music is that? What is it?
 Well, it sounds very Peruvian.
 
 [03:16:32] Caller 37:  
-Peruvian. Well, it's not exactly Aztec, but...
+Peruvian. Uh-huh. Well, it's not exactly Aztec, but...
 
 [03:16:36] Art Bell:  
 Well, very close.

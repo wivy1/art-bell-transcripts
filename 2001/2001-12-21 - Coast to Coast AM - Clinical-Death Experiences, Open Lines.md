@@ -249,14 +249,26 @@ And you know, I'm telling you, I and you know, I mean, I'm 16 years old. I never
 [00:43:39] Art Bell:  
 How old are you? How old are you now?
 
-[00:43:43] Caller 3 (Roy):  
+[00:43:41] Caller 3 (Roy):  
 Well, I'm 59 right now.
 
-[00:43:44] Art Bell:  
-59\. This is a long time ago. Yeah. When you think back to that, is it clear?
+[00:43:43] Art Bell:  
+59\.
 
-[00:43:48] Caller 3 (Roy):  
-It's very clear. It's very clear that this was a protection. It was a materialization of a spirit. It was so strong that I mean, I immediately put the car in park, and I expected to see someone in the back seat.
+[00:43:43] Caller 3 (Roy):  
+This is a long time ago.
+
+[00:43:44] Art Bell:  
+Yeah. When you think back to that, is it clear?
+
+[00:43:49] Caller 3 (Roy):  
+It's very clear.
+
+[00:43:50] Art Bell:  
+Huh.
+
+[00:43:51] Caller 3 (Roy):  
+It's very clear that this was a protection. It was a materialization of a spirit. It was so strong that I mean, I immediately put the car in park, and I expected to see someone in the back seat.
 
 [00:44:01] Art Bell:  
 Yeah.
@@ -1591,7 +1603,19 @@ Oh, okay. When I died, I went inside myself, and my heart gave out. Well, I was 
 But I'm trying to figure out what you mean by you went inside yourself. I mean, to us, to me, for example, I'm inside myself now. So what do you mean?
 
 [02:20:19] Caller 16 (Diana):  
-No, I mean when I went inside myself, I was like inside where the baby was, and the baby looked huge. Oh. I was way smaller than the baby. It sounds dumb, but it's true.
+No, I mean when I went inside myself, I was like inside where the baby was.
+
+[02:20:25] Art Bell:  
+Oh.
+
+[02:20:25] Caller 16 (Diana):  
+And the baby looked huge.
+
+[02:20:27] Art Bell:  
+Oh.
+
+[02:20:28] Caller 16 (Diana):  
+I was way smaller than the baby. It sounds dumb, but it's true.
 
 [02:20:31] Art Bell:  
 No, no, no, no. I got you. Okay.
@@ -1828,7 +1852,7 @@ Then you should try it.
 I want to turn to my left, and I want to look and see what it was or who it was. I think perhaps maybe the death angel, or maybe the life creator, the force, the life force. Maybe they send messengers to bring you where you're supposed to go.
 
 [02:42:27] Art Bell:  
-I don't blame you. I do it. I would want to do the exact same thing if that had happened to me. Wow, what a story! So there was a presence with her waiting. Now, what does- That it's not all in our hands. I mean, why would there be a presence there waiting, unless it was somewhat unsure, the outcome was unsure? Other than again, you would think God or the Creator would know for sure that you're dead. Mean, maybe He doesn't, and maybe it's not entirely within the Lord's hands whether you're going to die or return to your body. Maybe it's just not. Maybe He doesn't wish it to be entirely in His hands. And so there's somebody there just in case the most probable occurs, and you need guidance from there forward. In this case, of course, she didn't. But she was aware enough and knew that they had dropped, you know, in the middle of trying to revive her dead body, they has dropped scalpel and it stabbed her in the arm. Now, like Pam Reynolds, how can you possibly account for these stories without colliding with this wall of oh my God, there's something on the other side, you know, all this is real. It's not a joke. It's not a wish. It's not a hope. It's not even a faith. It's a fact that there is something beyond. How many stories like this can you hear from obviously a very articulate people who don't sound one little bit like they're making it up, do they? Wildcard line, you're on the air. Hello.
+I don't blame you. I do it. I would want to do the exact same thing if that had happened to me. Wow, what a story! So there was a presence with her waiting. Now, what does that suggest? Hmm? That it's not all in our hands. I mean, why would there be a presence there waiting, unless it was somewhat unsure, the outcome was unsure? Other than again, you would think God or the Creator would know for sure that you're dead. Mean, maybe He doesn't, and maybe it's not entirely within the Lord's hands whether you're going to die or return to your body. Maybe it's just not. Maybe He doesn't wish it to be entirely in His hands. And so there's somebody there just in case the most probable occurs, and you need guidance from there forward. In this case, of course, she didn't. But she was aware enough and knew that they had dropped, you know, in the middle of trying to revive her dead body, they has dropped scalpel and it stabbed her in the arm. Now, like Pam Reynolds, how can you possibly account for these stories without colliding with this wall of oh my God, there's something on the other side, you know, all this is real. It's not a joke. It's not a wish. It's not a hope. It's not even a faith. It's a fact that there is something beyond. How many stories like this can you hear from obviously a very articulate people who don't sound one little bit like they're making it up, do they? Wildcard line, you're on the air. Hello.
 
 [02:44:31] Caller 18:  
 Hello.

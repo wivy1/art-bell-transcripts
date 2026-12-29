@@ -716,7 +716,13 @@ About 10 years ago, there was a doctor I don't remember his name who interviewed
 What?
 
 [00:52:38] Paul Pearsall:  
-It's not just a pump. That's the most powerful mechanical pump. It is certainly a pump too, but just think if you describe the heart. Now I'm going to do this from memory, so I hope I don't make mistakes. If doctors hear it here, but you can, it can pump blood 6 feet in the air. Think of the power. It beats at least 100,000 times a day. It's got more than 3 billion pulsations in an average lifetime. Two gallons of blood per minute through the whole body through a vessel system that could be wrapped around the planet 2.5 times.
+It's not just a pump. That's the most powerful mechanical pump. It is certainly a pump too, but just think if you describe the heart. Now I'm going to do this from memory, so I hope I don't make mistakes. If doctors hear it here, but you can, it can pump blood 6 feet in the air. Think of the power. It beats at least 100,000 times a day. It's got more than 3 billion pulsations in an average lifetime. Two gallons of blood per minute through the whole body
+
+[00:53:01] Art Bell:  
+My God.
+
+[00:53:02] Paul Pearsall:  
+through a vessel system that could be wrapped around the planet 2.5 times.
 
 [00:53:06] Art Bell:  
 Holy moly!
@@ -770,7 +776,13 @@ It is immensely powerful. So, and then we also talked already a little about cel
 Well, but you know, if you prove that, doctor, then you raise ethical questions for heart transplant surgeons that have never been raised before. I mean, it's tough enough as it is right now, and I wonder if you've been told that by some of them because it's obvious to me. If you prove what you're telling us tonight, and I have a feeling you will to this audience, then then they've got ethical problems that go beyond the ones they've got already.
 
 [00:57:27] Paul Pearsall:  
-Well, you know, the good news for me as a scientist, Art, is that actually just the opposite. We'll talk a little later. I'm a transplant recipient, not of a heart, but a bone marrow transplant, because I almost died of cancer, as you described earlier. And the good news here is because transplant is such a sacred process that when we interview these donor families and recipient families, as we'll discuss this evening, this is a source of relief, not fear or ethical dilemma, because we are we to say that by taking that sacred gift, it's nothing but a piece of tissue. It is not. It is a sacred gift, and the research we'll present tonight actually documents how important that is and how gracious a gift that is, rather than alarming people away from it.
+Well, you know, the good news for me as a scientist, Art, is that actually just the opposite. We'll talk a little later. I'm a transplant recipient, not of a heart, but a bone marrow transplant, because I almost died of cancer, as you described earlier. And the good news here is because transplant is such a sacred process that when we interview these donor families
+
+[00:57:47] Art Bell:  
+Yes.
+
+[00:57:47] Paul Pearsall:  
+and recipient families, as we'll discuss this evening, this is a source of relief, not fear or ethical dilemma, because we are we to say that by taking that sacred gift, it's nothing but a piece of tissue. It is not. It is a sacred gift, and the research we'll present tonight actually documents how important that is and how gracious a gift that is, rather than alarming people away from it.
 
 [00:58:10] Art Bell:  
 Okay, I guess I get that a piece of the donor more than just a you know a pump a physical pump then goes to the recipient.
@@ -2021,7 +2033,13 @@ You follow my point?
 I certainly do.
 
 [02:25:06] Paul Pearsall:  
-Now here it comes. They, this man who had donated his heart to this other man, raced against the man to whom he had donated his heart in the marathon. My student interviews them afterwards. Dream interview. Wish I could have been there because it was not good research, not carefully done. And the donor had lost in the marathon to his recipient, and he told my student, "You know why I lost? My heart wasn't in it." So they just broke up in laughter, but I don't know where we are in time. But that's not the full story.
+Now here it comes. They, this man who had donated his heart to this other man, raced against the man to whom he had donated his heart in the marathon.
+
+[02:25:14] Art Bell:  
+Uh-huh.
+
+[02:25:15] Paul Pearsall:  
+My student interviews them afterwards. Dream interview. Wish I could have been there because it was not good research, not carefully done. And the donor had lost in the marathon to his recipient, and he told my student, "You know why I lost? My heart wasn't in it." So they just broke up in laughter, but I don't know where we are in time. But that's not the full story.
 
 [02:25:34] Art Bell:  
 That's not the full story.

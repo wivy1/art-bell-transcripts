@@ -2372,7 +2372,13 @@ Yeah. And then in September, I'm going to be down in Phoenix with the Art Bell C
 Wow.
 
 [03:00:22] Robert Ghost Wolf:  
-And I'll be bringing out some new information, new prophecies, and some new information on what's going on with you know the healing and whatnot. Because I've sort of taken a year off from public appearances because I'm working very hard putting these healing centers together up here. And then I'm going to be with David Oates in at the Sky Festival, July 18th to 19th, down in San Diego. We're going to pull him out of the closet. It won't burn you out.
+And I'll be bringing out some new information, new prophecies, and some new information on what's going on with you know the healing and whatnot. Because I've sort of taken a year off from public
+
+[03:00:34] Art Bell:  
+I know.
+
+[03:00:35] Robert Ghost Wolf:  
+appearances because I'm working very hard putting these healing centers together up here. And then I'm going to be with David Oates in at the Sky Festival, July 18th to 19th, down in San Diego. We're going to pull him out of the closet. It won't burn you out.
 
 [03:00:49] Art Bell:  
 All right. First-time caller line, you're on the air with Robert Ghost Wolf. Hello.

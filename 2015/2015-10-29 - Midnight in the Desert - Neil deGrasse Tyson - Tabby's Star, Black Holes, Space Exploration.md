@@ -556,7 +556,19 @@ So it's a great question. So I'm gonna give you an unorthodox answer first, and 
 Well, I've been watching these silly debates, and not once have I heard a question about space.
 
 [01:00:13] Neil deGrasse Tyson:  
-Precisely, or science even forget, but science or technology as though this is some optional thing that maybe we'll get to if we have time when there is no health, wealth, or security without it. So I am astonished that it has not only not been addressed directly by the candidates, the journalists are not going there either. Maybe they think that science is not going to sell in the debate ratings. I don't know, but it's a travesty if we're going to have debates where science is not the theme, is at least one of the topics of the debates, because somebody's got to recognize that there is no modern society as we have come to build it without the contributions of science and technology to it. That's all. That's pure and simple.
+Precisely, or science even forget, but science or technology
+
+[01:00:17] Art Bell:  
+Indeed.
+
+[01:00:17] Neil deGrasse Tyson:  
+As though this is some optional thing that maybe we'll get to if we have time when there is no health, wealth, or security without it. So I am astonished that it has not only not been addressed directly by the candidates, the journalists are not going there either. Maybe they think that science is not going to sell in the debate ratings. I don't know, but it's a travesty if we're going to have debates where science is not the theme, is at least one of the topics of the debates,
+
+[01:00:50] Art Bell:  
+Thank you.
+
+[01:00:50] Neil deGrasse Tyson:  
+Because somebody's got to recognize that there is no modern society as we have come to build it without the contributions of science and technology to it. That's all. That's pure and simple.
 
 [01:01:03] Art Bell:  
 Okay. Well, here's another mystery you can try and explain while there is not much interest among the public, or maybe that's wrong. There is while there's not much money getting poured into it, if any at all. Look at Hollywood. That's all they're doing. Did you see The Martian? Great movie, actually.

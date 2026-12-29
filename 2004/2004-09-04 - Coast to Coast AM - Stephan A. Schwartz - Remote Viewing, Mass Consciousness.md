@@ -876,7 +876,13 @@ Conventional thinking says, well, you know, there's got to be a communication th
 But it's not a transmission.
 
 [00:55:29] Art Bell:  
-But it's not. Exactly right. It's not a transmission.
+But it's not.
+
+[00:55:30] Stephan A. Schwartz:  
+It's a state of beingness.
+
+[00:55:30] Art Bell:  
+Okay, exactly right. It's not a transmission. It's something-
 
 [00:55:33] Stephan A. Schwartz:  
 There's nothing. There's not information is not being transmitted. It's it has to do with the state of beingness of the thing. It's what Einstein called spooky action at a distance.
@@ -1337,7 +1343,13 @@ You think so?
 You betcha. We understand dimly and darkly, through a glass darkly, how the complexity of these systems, and if you twiddle with them, you often produce unintended consequences that are as bad or worse than the, you know, because you just don't understand. So that's again, that's why most traditions have a, an invocation of some kind that it's not my will, but you know, it's not my will, but thine. It's the great force or the transcendent deity or whatever it is, you know, however you want to express that, the Christ spirit, whatever, that you surrender to that process, that you are surrendering to the collective, and they all have that because of that exact problem. Unintended consequences is a very big deal, as we see hundreds of times. Look at the what's going on in the current elections with the 527s funding apparatus? That all came out of what was supposed to be an attempt to correct the system.
 
 [01:24:54] Art Bell:  
-Well, it's all about mass intentions. Yes, it is absolutely the 527s. All right, hold tight. We'll be right back. This is Saturday night, isn't it? I'm Art Bell, and this is Coast to Coast AM.
+Well, it's all about mass intentions.
+
+[01:24:57] Stephan A. Schwartz:  
+Yes, it is. Absolutely.
+
+[01:24:58] Art Bell:  
+The 527s. All right, hold tight. We'll be right back. This is Saturday night, isn't it? I'm Art Bell, and this is Coast to Coast AM.
 
 [01:26:21] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
@@ -1595,13 +1607,13 @@ If it gets any worse, I'm applying for federal discrimination action.
 It is. It's very sad, you know, to see those few people clustered out under the eaves of some building in the rain. It really is. It seems very unfair.
 
 [01:39:43] Art Bell:  
-That's true.
+Yeah.
 
-[01:39:44] Stephan A. Schwartz:  
-You all are a persecuted.
+[01:39:43] Stephan A. Schwartz:  
+That's true. You all are a persecuted-
 
 [01:39:44] Art Bell:  
-You need not get on my side. That's quite right. So that's affected social change. I mean, you're right.
+You need not get on my side. That's quite right. So that's affected social change. I mean, you're right about that.
 
 [01:39:52] Stephan A. Schwartz:  
 We can do it. That's my point. We can do this by emphasizing the things which are life affirming and that are that work with liberty and self empowerment of individuals and groups, which is the core. You know, the thing that de Tocqueville said when he came here in the 1830s was Americans are a people who have an absolutely committed belief in the fact that human beings can make their lot better.

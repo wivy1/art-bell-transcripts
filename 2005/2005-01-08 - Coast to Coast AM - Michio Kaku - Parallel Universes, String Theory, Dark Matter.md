@@ -1730,7 +1730,19 @@ And under Newtonian physics, for example, the weather cannot be predicted. There
 And that was how many times bigger than a googol?
 
 [02:36:51] Michio Kaku:  
-A googol, 10 to the 100, a one with 100 zeros after it. That's a lot. That was the first estimate for the amount of information necessary to code the universe. And this is all in my book, Parallel Worlds.
+A googol, 10 to the 100, a one with
+
+[02:36:53] Art Bell:  
+Oh.
+
+[02:36:53] Michio Kaku:  
+100 zeros after it.
+
+[02:36:55] Art Bell:  
+That's a lot of Googling.
+
+[02:36:55] Michio Kaku:  
+That was the first estimate for the amount of information necessary to code the universe. And this is all in my book, Parallel Worlds.
 
 [02:37:02] Art Bell:  
 And what I forget, it was about a week away. Is that -

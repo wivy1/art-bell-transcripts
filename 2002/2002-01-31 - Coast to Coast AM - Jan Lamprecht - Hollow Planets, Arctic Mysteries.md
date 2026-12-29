@@ -164,7 +164,13 @@ And on my website, under latest news, there are two sections that might be of in
 All right, I am slowly making my way to your website right now. It's getting a lot of very heavy traffic, so I'll have it up here shortly. But we've got a link.
 
 [00:19:00] Jan Lamprecht:  
-I'm sure it does. Sitting here in Africa and being served from here to you. Ah yes. Okay. With regard to gravity, yeah. Now we're getting into the interesting stuff. You were talking there about being pushed or pulled and that sort of thing. I looked into some of that. I'm very open to those ideas. I like the pushing theory. One thing I'll tell you that I discovered. That I told Dr. Van Flandern. I assume that is who you've been talking to about some of these things.
+I'm sure it does. Sitting here in Africa and being served from here to you.
+
+[00:19:05] Art Bell:  
+Ah yes.
+
+[00:19:07] Jan Lamprecht:  
+Okay. With regard to gravity, yeah. Now we're getting into the interesting stuff. You were talking there about being pushed or pulled and that sort of thing. I looked into some of that. I'm very open to those ideas. I like the pushing theory. One thing I'll tell you that I discovered. That I told Dr. Van Flandern. I assume that is who you've been talking to about some of these things.
 
 [00:19:29] Art Bell:  
 Oh, I know him well. Yes, of course.

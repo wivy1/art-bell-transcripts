@@ -448,10 +448,10 @@ Which you know is like a reminiscent of a Godfather movie.
 Yes, but- and send it to you?
 
 [00:48:52] Colm Kelleher:  
-Yeah, put it in the mail and send it to us. Put it in the mail because that was the only way we could actually examine the head because we had the tongue removed, we had the left eye gone, and then we had the greenish substance underneath the jaw. Yeah,
+Yeah, put it in the mail and send it to us. Put it in the mail because that was the only way we could actually examine the head because we had the tongue removed, we had the left eye gone, and then we had the greenish substance underneath the jaw, so-
 
 [00:49:11] Art Bell:  
-I shouldn't be laughing. Did they UPS it or what?
+Yeah, I sh- I shouldn't be laughing. Did they UPS it or what?
 
 [00:49:14] Colm Kelleher:  
 Did they what?

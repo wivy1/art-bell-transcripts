@@ -232,10 +232,10 @@ There's something very dramatic about it and scary, and it, you know, those big 
 Well, all right, I, you know, are there more sightings going on?
 
 [00:20:38] Whitley Strieber:  
-Well, as I say, the ranchers reported one other sighting from a friend of his.
+Well, as I say, the ranchers reported one other sighting from a friend of his. Yes, so -
 
 [00:20:43] Art Bell:  
-Yes, so one other. Well, that's not too much yet, but you have to wonder-is something?
+One other. Well, that's not too much yet, but you have to wonder-is something?
 
 [00:20:47] Whitley Strieber:  
 Well, they're liable to be more. I mean, there's.
@@ -939,7 +939,7 @@ How old are you?
 43. Well, as you get older, Eric, life seems to speed up.
 
 [01:31:38] Eric Brende:  
-Oh, I've noticed.
+Oh, I've noticed that, yeah.
 
 [01:31:39] Art Bell:  
 I'm not exactly sure what it is, you know, what that's all about, but these days, and especially with the technology, I do acknowledge that it causes the days to blur together, sort of, in the sense that they're so filled and active with all of these things that you're sort of denouncing that they blur together, and I wonder if you go live the Minimite life like you did, whether life slows down.

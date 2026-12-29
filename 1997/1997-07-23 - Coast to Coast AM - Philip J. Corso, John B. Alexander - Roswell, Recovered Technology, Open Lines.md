@@ -746,7 +746,7 @@ Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1
 Once again, here I am, and I suggest you listen very closely. Colonel Philip J. Corso is my guest. He wrote The Day After Roswell, probably one of the hottest books in the country right now. Doctor John Alexander is with us. Both of them in Las Vegas. Back now to my two guests, Doctor John Alexander and Retired Colonel Philip Corso. Gentlemen, you're back on the air again. John, where would you think it would be appropriate we take the story now?
 
 [01:00:22] John B. Alexander:  
-Well, we have kind of gone all over. I think what Phil did from his perspective for research and development. Let me maybe I'll add another note, if I might. I have had the opportunity to talk to a number of Phil's contemporaries, and the story is very interesting. And I've got to tell you, it's a paradox. I'm talking about people who went on to have ranks at three and four star general levels, who were colonels at the time.
+Wow. Well, we have kind of gone all over. I think what Phil did from his perspective for research and development. Let me maybe I'll add another note, if I might. I have had the opportunity to talk to a number of Phil's contemporaries, and the story is very interesting. And I've got to tell you, it's a paradox. I'm talking about people who went on to have ranks at three and four star general levels, who were colonels at the time.
 
 [01:00:57] Art Bell:  
 Right.
@@ -1052,7 +1052,13 @@ Well, one day, I was discussing with the general some of these items.
 Yes.
 
 [01:17:12] Philip J. Corso:  
-And I told him this, General. We have this integrated circuit. What are we unleashing on the world? We don't know what this thing will do.
+And I told him this, General. We have this integrated circuit. What are we unleashing on the world?
+
+[01:17:18] Art Bell:  
+Right.
+
+[01:17:19] Philip J. Corso:  
+We don't know what this thing will do.
 
 [01:17:20] Art Bell:  
 Right.
@@ -1947,10 +1953,10 @@ Yeah, I'm ringing up, but you got Major Ed Dames on tonight, haven't you?
 No, I do not. I had Colonel Corso on tonight, along with Doctor John Alexander.
 
 [02:15:17] Caller 4 (Julia):  
-Well, you've got to forgive me. I'm actually ringing from somewhere I don't have access to. Might not have access to a radio, and two, I can't receive the station over here anyway. But
+Oh, right. Well, you've got to forgive me. I'm actually ringing from somewhere I don't have access to- One, I don't have access to a radio, and two, I can't receive the station over here anyway. But
 
 [02:15:27] Art Bell:  
-Interesting. You should mention Dames, though, because I've got a fax in front of me from Major Dames and Colonel Corso, an eyewitness to the alien bodies and to the alien technology, said on this program this evening that the bodies of these aliens Deteriorated very rapidly, and Ed Dames, who has commented in the past on Roswell, just faxed me and said the bodies are deteriorated in quotes to the point where they disappeared. And Ed Dames has said in the past that he believes that Roswell was in effect covered up with time travel.
+Interesting you should mention Ed Dames, though, because I've got a fax in front of me from Major Dames and Colonel Corso, an eyewitness to the alien bodies and to the alien technology, said on this program this evening that the bodies of these aliens Deteriorated very rapidly, and Ed Dames, who has commented in the past on Roswell, just faxed me and said the bodies are deteriorated in quotes to the point where they disappeared. And Ed Dames has said in the past that he believes that Roswell was in effect covered up with time travel.
 
 [02:16:11] Caller 4 (Julia):  
 Yeah, yeah, I find it quite interesting. Actually, it's a bit scary, though, isn't it? Interesting and scary.
@@ -2368,7 +2374,13 @@ And they have no control. They still haven't figured out all of the technology.
 Yeah.
 
 [02:39:20] Art Bell:  
-And they can't control what flies in our skies, then they're not going to admit it's there, because they can't do a damn thing about it.
+And they can't control what flies in our skies, then they're not going to admit it's there.
+
+[02:39:27] Caller 11:  
+Yeah.
+
+[02:39:27] Art Bell:  
+Because they can't do a damn thing about it.
 
 [02:39:30] Caller 11:  
 Yeah. So I think then the government's going. I think that they're going at a wrong angle. I think that if they told us we'd all be much happier and more stable because we'd have a common foe to unite against. If you were talking about World War II, while all of us, all allies, went against a common foe, and for a while there, we're all united, even with Russia.

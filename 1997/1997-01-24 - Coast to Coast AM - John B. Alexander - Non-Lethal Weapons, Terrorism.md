@@ -2589,7 +2589,19 @@ Two things I wanted to ask you. Have you ever heard of a lady by the name of Mae
 Familiar name, yes.
 
 [03:27:23] Caller 30:  
-You know, she was back in the ’60s. She was a broadcast journalist. She was a conspiracy theorist. Ah. Quite fascinating shows. Another thing I wanted to ask you or mention was somebody called the other night and was asking if you'd heard of the Jack Van Impe News Program.
+You know, she was back in the ’60s. She was a broadcast journalist.
+
+[03:27:28] Art Bell:  
+Uh-huh.
+
+[03:27:29] Caller 30:  
+Who would- she was a conspiracy theorist.
+
+[03:27:35] Art Bell:  
+Ah.
+
+[03:27:35] Caller 30:  
+Quite fascinating shows. Another thing I wanted to ask you or mention was somebody called the other night and was asking if you'd heard of the Jack Van Impe News Program.
 
 [03:27:50] Art Bell:  
 Yes.

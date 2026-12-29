@@ -1031,10 +1031,16 @@ That program will then grade you on your ability to, you know, to do that. And I
 I find it very interesting, and it's - it's. I think it's something that a lot of people would find useful, and I think probably one of the reasons that it works is that it is a fairly innocuous type of endeavor. In other words, well, there's nothing to really win by doing this. It's not something you're not trying to gain monetarily by doing.
 
 [01:14:44] Art Bell:  
-No. You're not trying to. No, but the implication is incredible, and that is that your mind can affect an operating microprocessor generating random numbers that result in pictures. Now, that clearly is a demonstration of mind over machine
+No. You're not trying to. No, but the implication is incredible, and that is that your mind can affect an operating microprocessor generating random numbers that result in pictures. Now, that clearly is a demonstration of mind over machine.
 
-[01:15:03] Neil Slade:  
-Over machine. Yes. Have you ever played the game with coins, where you flip a coin and see if you can influence the number of heads or tails coming up?
+[01:15:02] Neil Slade:  
+Over machine.
+
+[01:15:03] Art Bell:  
+Over machine.
+
+[01:15:04] Neil Slade:  
+Yes. Have you ever played the game with coins, where you flip a coin and see if you can influence the number of heads or tails coming up?
 
 [01:15:16] Art Bell:  
 That'd be a cruder form. No, I've never really played with that, but
@@ -1340,7 +1346,13 @@ If you give yourself a good what?
 Jog. Boom. That was a joke, Neil.
 
 [01:33:26] Neil Slade:  
-Sorry, I missed it. Sorry. So this is where the switch is located. Okay. Now, when the switch is clicked backwards,
+Sorry, I missed it.
+
+[01:33:28] Art Bell:  
+Sorry.
+
+[01:33:29] Neil Slade:  
+So this is where the switch is located. Okay. Now, when the switch is clicked backwards,
 
 [01:33:36] Art Bell:  
 Okay,

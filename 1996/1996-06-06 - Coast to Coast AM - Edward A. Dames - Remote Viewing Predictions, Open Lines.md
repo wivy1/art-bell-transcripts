@@ -389,10 +389,16 @@ All right. By the way, how's Comet doing?
 Comet is doing better all the time. Okay, better all the time. I mean, we're talking about a real wildcat here, and you know, notch by notch, day by day, he becomes a little more human-like.
 
 [00:33:39] Caller 5 (Ed):  
-Oh.
+Oh. Okay.
 
-[00:33:40] Art Bell:  
-Okay. Civilized. All right. You're welcome. Take care. Now, what should I do with the seed when it arrives? Suppose I just munch it up like a sunflower seed and eat it. Ooh, remember Alien? That was about the worst movie I ever saw at the time, since The Exorcist and the spinning head. Remember Alien when the thing burst out of the guy's belly? Obviously, eating the demon seed would run the risk of probably something like that: being asleep in the middle of the night and suddenly seeing what appear to be foul-smelling tree branches sprouting from my abdomen. Oh boy! First-time caller line, you're on the air. Hello.
+[00:33:42] Art Bell:  
+Civilized.
+
+[00:33:42] Caller 5 (Ed):  
+Thank you.
+
+[00:33:43] Art Bell:  
+All right. You're welcome. Take care. Now, what should I do with the seed when it arrives? Suppose I just munch it up like a sunflower seed and eat it. Ooh, remember Alien? That was about the worst movie I ever saw at the time, since The Exorcist and the spinning head. Remember Alien when the thing burst out of the guy's belly? Obviously, eating the demon seed would run the risk of probably something like that: being asleep in the middle of the night and suddenly seeing what appear to be foul-smelling tree branches sprouting from my abdomen. Oh boy! First-time caller line, you're on the air. Hello.
 
 [00:34:29] Caller 6 (Ted):  
 Hi, This is Ted. I'm calling from Las Vegas.
@@ -2507,7 +2513,13 @@ How you doing?
 Feeling regal.
 
 [02:15:45] Caller 33 (Mitch):  
-It's been a lot of fun. Yeah. Would you mind if briefly at the top of my call here I give a caller clinic, just a brief one?
+It's been a lot of fun, huh?
+
+[02:15:47] Art Bell:  
+Yeah.
+
+[02:15:48] Caller 33 (Mitch):  
+Would you mind if briefly at the top of my call here I give a caller clinic, just a brief one?
 
 [02:15:55] Art Bell:  
 Well, you can try. It doesn't do any good.

@@ -675,7 +675,19 @@ I'm sure he's very cute.
 Yes, he's cute.
 
 [00:53:24] Matthew Alper:  
-So, what having said that humans are the first creature to really possess an advanced sense of self-conscious awareness, I believe that even though this made us the most powerful species on Earth, because it allowed us the power of self-modification. So, for instance, if it gets cold out, let's say we get hit with another ice age, we don't have to wait millions of years to develop a thicker coat of fur. We can say I am cold, and we can sew ourselves one. So we have this advanced capacity for self-modification. However, on the drawback of that was once we became aware of the fact that we exist, we became equally aware of the fact that one day we won't, and that empirically we know that's true as a fact. That living things die; they deceased. So, with that knowledge, the anxiety created by this awareness of death, of inevitable death, that not only is it inevitable, but that it can come at any given moment. We just know that it will come. We don't know when.
+So, what having said that humans are the first creature to really possess an advanced sense of self-conscious awareness, I believe that even though this made us the most powerful species on Earth, because it allowed us the power of self-modification. So, for instance, if it gets cold out, let's say we get hit with another ice age, we don't have to wait millions of years to develop a thicker coat of fur. We can say I am cold, and we can sew ourselves one. So we have this advanced capacity for self-modification. However, on the drawback of that was once we became aware of the fact that we exist, we became equally aware of the fact that one day we won't, and that empirically we know that's true as a fact. That living things die; they deceased. So, with that knowledge, the anxiety created by this awareness of death, of inevitable death,
+
+[00:54:17] Art Bell:  
+Yes.
+
+[00:54:18] Matthew Alper:  
+that not only is it inevitable, but that it can come at any given moment.
+
+[00:54:22] Art Bell:  
+Yes.
+
+[00:54:22] Matthew Alper:  
+We just know that it will come. We just- we don't know when.
 
 [00:54:26] Art Bell:  
 Right.
@@ -693,7 +705,13 @@ Well, probably. The only thing is, they have found in studies done on atheists t
 Interesting. So you're an atheist, aren't you?
 
 [00:55:45] Matthew Alper:  
-Yes. I used to consider myself an agnostic, but with all the evidence verifying, you know, my initial theories, I'm more and more convinced that this that what I'm suggesting is the case. Therefore, leaving me to believe that chances are there is no spiritual reality, there is no God, there are no spirits, there is no soul, there's no ghost in the machine, and that basically we are material products, and that when the brain ceases to exist, so does consciousness, and that will be the end.
+Yes. I used to consider myself an agnostic, but with all the evidence verifying, you know, my initial theories,
+
+[00:55:53] Art Bell:  
+Yes.
+
+[00:55:54] Matthew Alper:  
+I'm more and more convinced that this that what I'm suggesting is the case. Therefore, leaving me to believe that chances are there is no spiritual reality, there is no God, there are no spirits, there is no soul, there's no ghost in the machine, and that basically we are material products, and that when the brain ceases to exist, so does consciousness, and that will be the end.
 
 [00:56:21] Art Bell:  
 All right. I have a lot of people who send me email, and here's one for you. Okay, "Dear Art, I spent so many years ironing all contradictions in my soon to be released book out, The Truth About Love, that it is so annoying that I stay up all night trying to get through to Matthew Alper to just ask one simple little question. Since you, sir Matthew, are an exception to your own theory, that is to say, you're an atheist. How do you explain that your theory can be valid and hold this glaring exception? Evolutionary adaptation is there to serve us, not fool us." Elizabeth.
@@ -1536,7 +1554,13 @@ Exactly, environmental reinforcement or enforcement. But the fact that these sub
 But my God, Matthew, the future that this portends. As I said earlier, we're now recognizing these areas of the brain. I think most people out there listening probably agree. Yeah, yeah, they probably exist. All right. The next step in that is manipulation of those areas, and boy, boy, Matthew, the future that that could be.
 
 [01:57:54] Matthew Alper:  
-Well, we'll be able, if we so choose, to reinvent our species. I mean, the next stage of evolution will not be forced through natural selection; it'll be consequence of human manipulation, genetic manipulation.
+Well, we'll be able, if we so choose, to reinvent our species. I mean, the next stage of evolution will not be forced through natural selection; it'll be-
+
+[01:58:04] Art Bell:  
+Programmed.
+
+[01:58:04] Matthew Alper:  
+a consequence of human manipulation, genetic manipulation.
 
 [01:58:09] Art Bell:  
 Yeah,

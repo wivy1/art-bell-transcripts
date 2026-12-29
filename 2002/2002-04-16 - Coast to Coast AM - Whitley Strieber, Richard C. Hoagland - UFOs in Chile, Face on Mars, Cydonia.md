@@ -131,7 +131,13 @@ And out of communication, I can't find them.
 Okay, but this is a serious close encounter of the third kind, right?
 
 [00:11:21] Whitley Strieber:  
-Oh yeah, but there's been there was another one in Australia at virtually the same time. Australia. Yeah, and I'll quote this. This is near Alice Springs. There's been a quite an extraordinary wave of UFOs near Alice Springs in the past month, and this is what's so interesting about this. One of the investigators says, quote, "The witness told me she saw a triangular shaped craft, and then three silvery beings came out of it and walked toward her."
+Oh yeah, but there's been there was another one in Australia at virtually the same time.
+
+[00:11:26] Art Bell:  
+Australia.
+
+[00:11:27] Whitley Strieber:  
+Yeah, and I'll quote this. This is near Alice Springs. There's been a quite an extraordinary wave of UFOs near Alice Springs in the past month, and this is what's so interesting about this. One of the investigators says, quote, "The witness told me she saw a triangular shaped craft, and then three silvery beings came out of it and walked toward her."
 
 [00:11:54] Art Bell:  
 Silvery beings again.
@@ -1709,7 +1715,13 @@ So now I see an application here, Richard, for very space travel, obviously you 
 No, it's about eight or nine months.
 
 [01:48:13] Art Bell:  
-Eight or nine months. Okay, round trip, 18 months. All right, that's right. So, how much faster with this kind of engine?
+Eight or nine months.
+
+[01:48:14] Richard C. Hoagland:  
+With a chemical-
+
+[01:48:14] Art Bell:  
+Oh, okay, round trip, 18 months. All right, that's right. So, how much faster with this kind of engine?
 
 [01:48:20] Richard C. Hoagland:  
 Depending, well, you'd have to look at all the numbers and you know the various sizings and all that, but I would say ballpark, you could probably cut it by a third.

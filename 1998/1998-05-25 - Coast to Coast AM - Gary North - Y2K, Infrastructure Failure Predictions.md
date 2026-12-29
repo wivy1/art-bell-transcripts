@@ -263,7 +263,13 @@ What do you mean rationing of money?
 It means that you will be limited on what you can spend and what you can take out in the form of cash. You will not be able to get access to cash, which will create probably an enormous havoc problem for coin-operated vending machines and anybody connected with that industry. That industry will be in really big trouble a year from now. And then, as people realize that they can't get their cash out, that their money has been locked up on a permanent basis, then they're going to look to say, "What can I do with my money? Where should I put my money? What kinds of things do I need now with my credit card or with my checks? Because if it's this bad now, what should I do with my money?" And that is when I think you will begin to see selling, perhaps even earlier, but selling out of the stock market around the world of people saying, "I'm going to buy things. I'm going to buy consumer durables. I'm going to get my hands on stuff instead of electronic promises to pay."
 
 [00:27:29] Art Bell:  
-Does this mean that people go out and run their credit cards up to the limit? That kind of thing. Yes. Let me tell you an interesting story, Gary. We once were talking about the possibility of a comet. Like we'd get about three or four months' notice that a comet was going to crash into the Earth, and we were talking just humorously about running our credit cards right up to the limit because who cares, right? And so, some lady in my audience called. It was either Visa or MasterCard, one of the big ones, and actually asked them, and they put a management person on the phone and gave her an honest answer. They said, "You know, we've actually considered that, and our answer would be we would allow everybody to run their cards right up to the limit because what do we have to lose? On the one hand, if the comet hits, we're all gone anyway. But on the other hand, if it misses, look how much money we've made.
+Does this mean that people go out and run their credit cards up to the limit? That kind of thing?
+
+[00:27:33] Gary North:  
+Yes. That's exactly right.
+
+[00:27:34] Art Bell:  
+Let me tell you an interesting story, Gary. We once were talking about the possibility of a comet. Like we'd get about three or four months' notice that a comet was going to crash into the Earth, and we were talking just humorously about running our credit cards right up to the limit because who cares, right? And so, some lady in my audience called. It was either Visa or MasterCard, one of the big ones, and actually asked them, and they put a management person on the phone and gave her an honest answer. They said, "You know, we've actually considered that, and our answer would be we would allow everybody to run their cards right up to the limit because what do we have to lose? On the one hand, if the comet hits, we're all gone anyway. But on the other hand, if it misses, look how much money we've made.
 
 [00:28:22] Gary North:  
 That's correct.
@@ -1313,10 +1319,10 @@ They were.
 We did, and management overruled us. Do you have any the argument being we can't afford two extra characters for a date in that record? I mean, look how many records we got. We'll have to buy an extra disk drive.
 
 [01:46:16] Art Bell:  
-Yeah,
+Yeah, and they were expensive then.
 
-[01:46:16] Caller 6:  
-And they were expensive then. Oh yeah, I mean $50,000. I mean, and I mean, I at one point was ripped a new one from both sides for wanting to include mechanism to take care of this problem in some systems because you know the argument that I was given was, "Who cares? We won't be working here by then." And, Art, this was in a criminal justice system.
+[01:46:18] Caller 6:  
+Oh yeah, I mean $50,000. I mean, and I mean, I at one point was ripped a new one from both sides for wanting to include mechanism to take care of this problem in some systems because you know the argument that I was given was, "Who cares? We won't be working here by then." And, Art, this was in a criminal justice system.
 
 [01:46:46] Art Bell:  
 Great.
@@ -1439,7 +1445,13 @@ Okay. The Arkansas. Well, the Texas is probably pretty much in the same shape be
 How are you going to pay them? You're going to do it. You're going to write a check.
 
 [01:55:23] Caller 7:  
-You have to write a check, or you can go down and pay them in cash. I do. I got it. We're back. I do it every
+You have to write a check, or you can go down and pay them in cash. I do it.
+
+[01:55:27] Gary North:  
+Yeah, I got it. We're back to the problem, sir.
+
+[01:55:28] Caller 7:  
+I do it every two weeks
 
 [01:55:30] Art Bell:  
 Caller, hold on a second. Caller, hold on a sec. Go ahead, Gary.
@@ -1547,7 +1559,13 @@ The embedded chip problem is one of the biggest problems that the hospitals are 
 God, I try this one. I work for a gigantic company called Jacor. If I were to call Jacor and have somebody high in management, which I could do, call our suppliers, mainly General Electric, Hughes, the satellite people, MCI, the people we depend on for our communication links to get this program on the air, and demand to know if these companies are Y2K compliant. So I'll know whether I'll be on the air or not. What kind of answer would I get?
 
 [02:04:06] Gary North:  
-I'll tell you what the answer you're going to get. You'll get a form letter, and by the way, you should do this. Absolutely, you should do this. I will. You're going to get a form letter back. If you get anything back, it will say, "We are very diligent. We've known about this problem for, and it goes down to months. They'll say maybe 1995. The real conservative ones. We've already heard from one caller that it's been in there for 20 years or more.
+I'll tell you what the answer you're going to get. You'll get a form letter, and by the way, you should do this. Absolutely, you should do this.
+
+[02:04:13] Art Bell:  
+Well, I will.
+
+[02:04:13] Gary North:  
+You're going to get a form letter back. If you get anything back, it will say, "We are very diligent. We've known about this problem for, and it goes down to months. They'll say maybe 1995. The real conservative ones. We've already heard from one caller that it's been in there for 20 years or more.
 
 [02:04:30] Art Bell:  
 Right,

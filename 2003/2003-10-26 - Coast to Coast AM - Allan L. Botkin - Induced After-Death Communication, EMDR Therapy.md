@@ -212,7 +212,13 @@ How's your weather there now? How's the wind at the moment?
 Right now the wind is it's a bit on the calm side, but weather reports are saying it's supposed to be picking up probably by morning, and we got an advisory going till 2 p.m. tomorrow.
 
 [00:27:59] Art Bell:  
-All right. Well, they just closed, according to the network, they closed LAX. Yeah. Just closed it altogether, and they're moving Monday night football's game. It's a big deal. 650 homes, 27,000, I've heard, without power. Do you have power?
+All right. Well, they just closed, according to the network, they closed LAX.
+
+[00:28:05] Caller 2:  
+Yeah.
+
+[00:28:05] Art Bell:  
+Finally just closed it altogether, and they're moving Monday night football's game. It's a big deal. 650 homes, 27,000, I've heard, without power. Do you have power?
 
 [00:28:15] Caller 2:  
 Yeah, we got power over here, but it's been it's kind of been flickering on and off. We lost two major radio stations on the FM band, and they've been on and off, and one of the major ones that have like an eighty thousand you know range are completely out.
@@ -680,7 +686,13 @@ Yes, so I've had some nightmares about Vietnam, and I wake up in the middle of t
 Right.
 
 [00:52:18] Art Bell:  
-I've got a million questions, but I'll go with a few of yours. I mean, John Edward, James Van Praagh. I know James; he's very good friend. George Anderson. All of these people claim to be able to bring us information from dead relatives. Yeah. Do you believe that they are doing that?
+I've got a million questions, but I'll go with a few of yours. I mean, John Edward, James Van Praagh. I know James; he's very good friend. George Anderson. All of these people claim to be able to bring us information from dead relatives.
+
+[00:52:36] Allan L. Botkin:  
+Yeah.
+
+[00:52:37] Art Bell:  
+Do you believe that they are doing that?
 
 [00:52:40] Allan L. Botkin:  
 You know, before I stumbled into what I'm doing, and I basically stumbled in through it through experimenting on variations of this eye movement treatment.
@@ -1484,10 +1496,22 @@ But anyway, the 98% dropped to about 70%.
 So, so people who seek it can you know the chances are about 70%, best I can figure, but that's considerably lower than the 98%.
 
 [01:50:59] Art Bell:  
-You're right. These are surprises. Yeah. What about people with significant religious disposition, very strong fundamentalist type believers?
+You're right. These are surprises.
 
-[01:51:12] Allan L. Botkin:  
-Well, whether my experiences is whether they're strong fundamentalists or perhaps or the new perhaps more enlightened new age type person, it's the same thing. If they come with certain expectations and beliefs, percentage goes down. And sometimes it's hard to get that stuff to quiet down.
+[01:51:01] Allan L. Botkin:  
+Yeah.
+
+[01:51:02] Art Bell:  
+What about people with significant religious disposition,
+
+[01:51:07] Allan L. Botkin:  
+Right.
+
+[01:51:07] Art Bell:  
+Very strong fundamentalist type believers?
+
+[01:51:11] Allan L. Botkin:  
+Right. Well, whether my experiences is whether they're strong fundamentalists or perhaps or the new perhaps more enlightened new age type person, it's the same thing. If they come with certain expectations and beliefs, percentage goes down. And sometimes it's hard to get that stuff to quiet down.
 
 [01:51:38] Art Bell:  
 You believe in ghosts?
