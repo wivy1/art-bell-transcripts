@@ -1110,10 +1110,10 @@ But it is.
 It does because if you're going to buy something, you can go check on the reputation of that seller, and see what previous buyers have had to say about that seller.
 
 [01:33:21] Art Bell:  
-That's true.
+That's true. That's true.
 
-[01:33:22] Howard Rheingold:  
-That's true. It works only because of that. And now, if you could extend that reputation system to this world in which we're carrying devices around, think of it. You're surrounded every day in big cities by strangers, or you're in a train. Some of these strangers, they may have common cause with you. They may want to ride in the direction you're going, or want to buy something you have to sell, or maybe a good candidate for a date on Saturday night, but you don't know who they are and whether to trust them.
+[01:33:24] Howard Rheingold:  
+It works only because of that. And now, if you could extend that reputation system to this world in which we're carrying devices around, think of it. You're surrounded every day in big cities by strangers, or you're in a train. Some of these strangers, they may have common cause with you. They may want to ride in the direction you're going, or want to buy something you have to sell, or maybe a good candidate for a date on Saturday night, but you don't know who they are and whether to trust them.
 
 [01:33:54] Art Bell:  
 Yeah.

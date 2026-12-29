@@ -152,7 +152,19 @@ Another conspiracy, right?
 Of course. Oh, look at the conspiracies with the AMA and the various cancer cures that have come along, and these are pretty well documented.
 
 [00:11:12] Art Bell:  
-Well, yes, course. With Dr. Day and then with Bob Guccione, who I talked to, he's right in the middle of a whole lot of legal action in that arena. Yeah. And so I don't look. I don't reject the idea that there can be conspiracies. There can be people for financial reasons hiding things. I don't reject it, but I don't automatically embrace it either.
+Well, yes, course. With Dr. Day and then with Bob Guccione, who I talked to,
+
+[00:11:22] Wayne Green:  
+Mm-hmm.
+
+[00:11:22] Art Bell:  
+He's, he's right in the middle of a whole lot of legal action in that arena.
+
+[00:11:28] Wayne Green:  
+Yep.
+
+[00:11:29] Art Bell:  
+And so I, I don't- Look, I don't reject the idea that there can be conspiracies. There can be people for financial reasons hiding things. I don't reject it, but I don't automatically embrace it either.
 
 [00:11:42] Wayne Green:  
 Well, I don't either. They have to have a lot of evidence before I say. Well, I guess I agree with that.
@@ -2874,7 +2886,13 @@ I wonder what I said.
 Radio stations don't like dead air,
 
 [02:03:11] Caller 7:  
-Especially WLS is a pretty major station. Oh yeah, I was serious. Expect them to shut off like that.
+Especially WLS is a pretty major station.
+
+[02:03:13] Art Bell:  
+Oh yeah, that's serious.
+
+[02:03:14] Caller 7:  
+I wouldn't expect them to, to shut off like that.
 
 [02:03:16] Art Bell:  
 It wasn't me, folks.
@@ -2982,7 +3000,19 @@ Well, didn't Jesus say we are all divine?
 I think he said we have potential to be divine. But right now, why is music right now so negative?
 
 [02:06:12] Art Bell:  
-Why is what? Music so negative? I agree with that comment. Why is it? It may be because we're getting older, and we just view it as negative trash. Because my dad viewed what I listened to as negative trash, that which I now declare my love for. So, but it does. It really does. If you listen to the crap, there. I know the kids are listening to, and that includes my 16-year-old. Yep. It is horrible.
+Why is what? Music so negative? I agree with that comment. Why is it? It may be because we're getting older, and we just view it as negative trash. Because my dad viewed what I listened to as negative trash, that which I now declare my love for. So, but it does. It really does. If you listen to the crap they're-
+
+[02:06:31] Wayne Green:  
+I know.
+
+[02:06:32] Art Bell:  
+The kids are listening to, and that includes my 16-year-old.
+
+[02:06:35] Wayne Green:  
+Yep.
+
+[02:06:35] Art Bell:  
+It is horrible.
 
 [02:06:37] Caller 7:  
 Yeah, like Marilyn Manson. People are very destructive.

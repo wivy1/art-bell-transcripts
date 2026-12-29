@@ -230,7 +230,13 @@ Yes.
 That something and and doctor, I must tell you, with the program I did last night, with so many other programs, with the remote viewers, all these different people, American natives, they're all saying roughly the same thing: something's coming, something big,
 
 [00:21:16] Malachi Martin:  
-Something coming. But that sums it up. Ah, I mean, sums up our mentality. And you know, if I could break into you, of course, that betrays my Irish blood. We Irish are always interrupting each other. Quite right. To improve for the person is saying, in fact, I say this much to you: no matter what, along the entire spectrum of belief, from fuddy duddy Roman Catholic priest like me, over to something radically different, radically different in belief. There is a common sensation today that we are passing through a window, as people have the expression, from one era, from one condition, human condition, to another condition. And half of our confusion and our squabbling and our impatience today and our fears, above all our fears, because fears are a very dominant factor today in public and private life and personal life, that is due to the fact that we all sense, without being able to pin it down authoritatively, that we are indeed passing through a window of opportunity.
+Something coming. But that sums it up. Ah, I mean, sums up our mentality. And you know, if I could break into you, of course, that betrays my Irish blood. We Irish are always interrupting each other.
+
+[00:21:28] Art Bell:  
+Quite right.
+
+[00:21:29] Malachi Martin:  
+To improve for the person is saying, in fact, I say this much to you: no matter what, along the entire spectrum of belief, from fuddy duddy Roman Catholic priest like me, over to something radically different, radically different in belief. There is a common sensation today that we are passing through a window, as people have the expression, from one era, from one condition, human condition, to another condition. And half of our confusion and our squabbling and our impatience today and our fears, above all our fears, because fears are a very dominant factor today in public and private life and personal life, that is due to the fact that we all sense, without being able to pin it down authoritatively, that we are indeed passing through a window of opportunity.
 
 [00:22:27] Art Bell:  
 What kind of quickening is going on?
@@ -395,7 +401,13 @@ We'll be right back, and when we come back, Major Dames, I'm Art Bell. Well, oka
 Thank you very much, Art. Thank you for having me. It's a pleasure.
 
 [00:37:41] Art Bell:  
-It is a pleasure. It is. It is indeed. And you did say, did you not, doctor, that remote viewing you thought was nitroglycerin for the soul?
+Now, it's-
+
+[00:37:41] Malachi Martin:  
+It is a pleasure.
+
+[00:37:42] Art Bell:  
+It is. It is indeed. And you did say, did you not, doctor, that remote viewing you thought was nitroglycerin for the soul?
 
 [00:37:50] Malachi Martin:  
 Yes, understood in that sense. Yes, I did regard it as nitroglycerin for the soul in the sense that it has the potential for a powerful explosion in the human soul.
@@ -1706,7 +1718,19 @@ You're 76.
 That's great.
 
 [02:04:55] Art Bell:  
-And I, I even, even at 51, I look at the changes that are going on in society, and I have sort of come to the conclusion that as we get older, and society continues to change and change and change. Yes. By the time we're ready to go, or near ready to go,
+And I, I even, even at 51, I look at the changes that are going on in society, and I have sort of come to the conclusion that as we get older, and society continues to change and change and change.
+
+[02:05:08] Malachi Martin:  
+Yes.
+
+[02:05:08] Art Bell:  
+By the time we're ready to go,
+
+[02:05:10] Malachi Martin:  
+Yes.
+
+[02:05:10] Art Bell:  
+Or near ready to go,
 
 [02:05:12] Malachi Martin:  
 Yes,
@@ -2500,7 +2524,19 @@ And I'll tell you something, caller. Too, if you do read that, do read in the It
 I read in the English.
 
 [02:27:20] Malachi Martin:  
-Okay, it doesn't matter. In double Dutch, it's just as good. If you read it and cultivate him, you'll find that you begin to get great instruction from it. Do you understand me? And enlightenment, and encouragement too. Right. Enlightenment above all. You begin to understand human frailty and human goodness and God's justice and that sort of business. You know.
+Okay, it doesn't matter. In double Dutch, it's just as good. If you read it and cultivate him, you'll find that you begin to get great instruction from it. Do you understand me?
+
+[02:27:32] Caller 6:  
+Right, right.
+
+[02:27:32] Malachi Martin:  
+And enlightenment, and encouragement too.
+
+[02:27:35] Caller 6:  
+Right.
+
+[02:27:35] Malachi Martin:  
+Enlightenment above all. You begin to understand human frailty and human goodness and God's justice and that sort of business. You know.
 
 [02:27:42] Caller 6:  
 Besides,

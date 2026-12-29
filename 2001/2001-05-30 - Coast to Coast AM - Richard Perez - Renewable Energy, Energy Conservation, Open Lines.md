@@ -1193,10 +1193,16 @@ Yes, to companies like PG&E, which is oh, going to wind up costing Californians 
 Tax dollars?
 
 [01:16:00] Richard Perez:  
-Yes. California is floating the largest bond issue, actually second largest bond issue in history, to prop up these failing utilities. So you know the sticker price that you're seeing is not all. There's a lot of this, approximately half concealed in your taxes, and I'm not even going to get to the environmental damage and what that costs.
+Yes. California is floating the largest bond issue, actually second largest bond issue in history, to prop up these failing utilities. So you know the sticker price that you're seeing is not all. There's a lot of this, approximately half concealed in your taxes, and I'm not even going to get to the environmental damage
+
+[01:16:24] Art Bell:  
+Sure.
+
+[01:16:24] Richard Perez:  
+And what that costs. All right?
 
 [01:16:25] Art Bell:  
-All right. Sure. Well, that's obvious all around us right now. A lot of the people listening to me right now, because we're being heard across the entire nation and well beyond, are saying, "Ah, well, yeah, that's California, and they did. I've, you know, I've heard they did something wrong with deregulation, and so there's not really going to be a power squeeze everywhere. It's just stupid politicians in California." Is that wrong?
+Sure. Well, that's obvious all around us right now. A lot of the people listening to me right now, because we're being heard across the entire nation and well beyond, are saying, "Ah, well, yeah, that's California, and they did. I've, you know, I've heard they did something wrong with deregulation, and so there's not really going to be a power squeeze everywhere. It's just stupid politicians in California." Is that wrong?
 
 [01:16:51] Richard Perez:  
 That is wrong. Yes, the grid is stretched thin in a number of states. We can expect to have blackouts this summer in New England, Massachusetts, New York, that area. We can also expect them up and down the West Coast here, Oregon, Washington, you know, potentially Arizona, Nevada, and certainly California. We've already seen them there.

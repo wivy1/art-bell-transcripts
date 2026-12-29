@@ -1275,7 +1275,13 @@ Okay.
 And I'm sorry that I admitted that detail.
 
 [01:28:50] Art Bell:  
-That's all right. I did. I mean, I don't expect you to hit everything. It's just that there was a question out of the blue. That's a good one too. Yeah. All right. So now presumably you've just landed on Jupiter. Small point here, but you know Jupiter. Well, Jupiter. It's such a big place, Robert. It's just so big that the gravity alone would turn you into jelly if you were on Jupiter. So, describe what happened. I guess when the craft comes down, it lands. It said we're about. She said we're about to land. The landing occurs. Anything special there? And then what?
+That's all right. I did. I mean, I don't expect you to hit everything. It's just that there was a question out of the blue.
+
+[01:28:55] Robert D. Miles:  
+That's a good one too.
+
+[01:28:56] Art Bell:  
+Yeah. All right. So now presumably you've just landed on Jupiter. Small point here, but you know Jupiter. Well, Jupiter. It's such a big place, Robert. It's just so big that the gravity alone would turn you into jelly if you were on Jupiter. So, describe what happened. I guess when the craft comes down, it lands. It said we're about. She said we're about to land. The landing occurs. Anything special there? And then what?
 
 [01:29:31] Robert D. Miles:  
 Nothing special on the landing. Disembarked down a rampway. Looked back, and a beautiful saucer-shaped craft that I was getting out of. Probably 150 feet in diameter.
@@ -1641,10 +1647,10 @@ And and you know you've had a lot of guests and you'll have a lot more that'll t
 I thought you were describing the present state of the planet.
 
 [01:51:26] Robert D. Miles:  
-I think that's pretty much it. Isn't it? Well,
+I think that's pretty much it. Isn't it?
 
 [01:51:28] Art Bell:  
-Yeah, yes. In other words, that we continue in this desperate, crazy existence we have right now, and it gets worse. The weather changes, the earth changes, all of it as one possible disastrous future.
+Well, yeah, yes. In other words, that we continue in this desperate, crazy existence we have right now, and it gets worse. The weather changes, the earth changes, all of it as one possible disastrous future.
 
 [01:51:44] Robert D. Miles:  
 And you know, I don't think that there's everyone out there that wants that outcome. And I think that we, as individuals and as a collective group that is connected up, can make a change in that reality. Because reality, as I've been told and shown, is basically agreement. And that if we can agree to rid ourselves of these, I won't call them negative impressions, although we're certainly being bombarded with negative impressions all the time. But with those negative possibilities, that we can take back control, we can wrestle back control of our planet and of our future, and we don't have to experience that level now. To say that we won't, you know, I have no idea. That that really hangs in the balance, and that's one of the reasons I appreciate the opportunity to be on your show, is because the message is we need to change that, and we need to have examples and models, and we need to know about. And thanks to you, and other people like you, we hear about the good things too. We hear about the new types of energy devices, and we experience the changes in society every day that are for the good and for the better, because mankind can work together. This, you know, we can.

@@ -599,7 +599,13 @@ Well, I know that you also began to have concerns about your own immune system w
 Well, it must have been in the late '80s or early '90s.
 
 [00:47:37] Art Bell:  
-That's right, late '80s, I think. Yeah. And you had a confrontation, I guess, with the hospital over policies with regard to AIDS and blood that was all around and everything. And you finally decided, for your own benefit, you were going to toss it in.
+That's right, late '80s, I think.
+
+[00:47:39] Lorraine Day:  
+Yeah.
+
+[00:47:40] Art Bell:  
+And you had a confrontation, I guess, with the hospital over policies with regard to AIDS and blood that was all around and everything. And you finally decided, for your own benefit, you were going to toss it in.
 
 [00:47:59] Lorraine Day:  
 Well, actually, I had operated on more AIDS patients than any surgeon in the country, and I'd been doing that without any particular protection other than what we usually wear in the operating room. I'd been doing that for nine years of the epidemic. I had been talking to the Centers for Disease Control and the government and organized medicine, saying, "Look, if drug addicts can get AIDS from a needle stick, well, certainly a healthcare worker could get AIDS from a needle stick."
@@ -2140,13 +2146,31 @@ Yeah, good question. I've interviewed Dr. Duesberg. He presents a compelling cas
 Yes, I know. I know Dr. Duesberg, and I've read his work. I have a document, House Bill 15090 Subcommittee for Defense Appropriations for 1970, where they actually asked for a virus to be made, a microorganism, and this is the exact quote that does not now exist for which would destroy human beings' immune system and for which there would be no cure. We have evidence that that was funded, and that was funded in the early '70s. And I have a former, I have a friend who is a former British MI6 agent, who was in the MI6 in Britain at the time that all of this was going on, who confirms this. And so I do agree with Dr. Duesberg that you can't get any disease until your immune system is suppressed. Dr. Duesberg has said publicly, which I do not agree with, he said that there would be no AIDS in Africa if they just had McDonald's there, I guess as though McDonald's would be nutritious food, but certainly a bad diet does suppress the immune system. But it's not all that simple, as Dr. Duesberg suggests. Certainly, when you have a suppressed immune system, you are more prone to getting any kind of disease. But there is a lot of evidence and documentation that indeed this was a man-made virus.
 
 [02:37:11] Caller 21 (Patrick):  
-Oh, that kind of this was not actually one of the questions, but that prompts your response and also the fact that Art says that he's had Dr. Duesberg on. Are either of you familiar with the book? And Art, if you have discussed on your show by Leonard Horowitz, Emerging Viruses Ebola.
+Oh, that kind of this was not actually one of the questions, but that prompts your response and also the fact that Art says that he's had Dr. Duesberg on. Are either of you familiar with the book? And Art, if you have discussed on your show by Leonard Horowitz,
+
+[02:37:27] Lorraine Day:  
+Yes.
+
+[02:37:27] Caller 21 (Patrick):  
+Emerging Viruses
+
+[02:37:28] Lorraine Day:  
+Yes.
+
+[02:37:28] Art Bell:  
+Oh yes.
+
+[02:37:28] Caller 21 (Patrick):  
+Ebola.
+
+[02:37:29] Lorraine Day:  
+Yes.
 
 [02:37:29] Art Bell:  
 Yes, I've had him on.
 
 [02:37:30] Caller 21 (Patrick):  
-Yeah, okay. What do this? I do have a couple after this, but what are your thoughts on his work or his you know his book?
+Yeah, okay. What- what- this- I do have a couple after this, but what are your thoughts on his work or his you know his book?
 
 [02:37:37] Lorraine Day:  
 Well, he has not given the facts of the Kimberly Bergalis case correctly, and I'm not quite sure why he didn't do that because I was an expert witness for Kimberly Bergalis, the woman who got AIDS from her dentist, and he has taken those facts and turned them upside down, and I just don't know what his motivation is for doing that.

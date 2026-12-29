@@ -33,7 +33,7 @@ And they took me out into the field, and right off the bat, I was finding things
 You mean they thought you thought they were like the old gold prospectors that would scatter nuggets out in the field?
 
 [00:07:51] Ray Crowe:  
-Yeah, exactly. Yeah. But the group that took me out was the kind that oh, they like to ride back and forth in their cars with their guns and things like that, and dressed in camo gear. And I'd been a naturalist most of my life, and I like to just get out and snoop around on foot. And so I had them deliberately leave me behind, which is something if they were setting me up, they wouldn't have known about. But they weren't gone 15 minutes before I found this had a set of Bigfoot tracks going down the side of the road, and that's when I thought I was being set up. But then again, I found a-
+Yes, exactly. Uh-huh. But the group that took me out was the kind that oh, they like to ride back and forth in their cars with their guns and things like that, and dressed in camo gear. And I'd been a naturalist most of my life, and I like to just get out and snoop around on foot. And so I had them deliberately leave me behind, which is something if they were setting me up, they wouldn't have known about. But they weren't gone 15 minutes before I found this had a set of Bigfoot tracks going down the side of the road, and that's when I thought I was being set up. But then again, I found a-
 
 [00:08:23] Art Bell:  
 Who chose? They chose the location, right?
@@ -297,7 +297,7 @@ This is one of you know. Being a skeptic, this is one of the reports I report th
 All right. Well, I've got one for you, Ray. Stand by just a second. I want you to listen to this, Ray. Of somebody that I respect very, very much, Linda Moulton Howe, who appears on my Sunday show, Dreamland, got what seems to be a very, very credible tape of an alleged Bigfoot scream or yell, actually recorded in the forest, and it was quite a long story that I'm not going to burden you with, right now, Ray. But here is that sound. Now I'd be very much disinclined to run up and grab a hunk of hair of that thing.
 
 [00:31:26] Ray Crowe:  
-You know, as a matter of fact, I know the fellow who took that tape originally.
+You know, as a matter of fact, I know the fellow who took that tape originally down in Los Angeles.
 
 [00:31:29] Art Bell:  
 Oh, you do? You do. What can you tell us? What about it? What do you know?
@@ -1266,7 +1266,13 @@ Absolutely brilliant. Relaxed. The rest of them were either nervous or dour, lik
 Yeah. Well, this all came about today, and I think it just rattled him. He wasn't expecting it. I don't find it to be a big deal.
 
 [02:01:35] Art Bell:  
-I'm kind of angry about it. Yeah. I'm even a little angry at Buchanan for reacting immediately and dumping Pratt like a hot potato.
+I'm kind of angry about it.
+
+[02:01:37] Caller 12 (Alan):  
+Yeah.
+
+[02:01:38] Art Bell:  
+I'm even a little angry at Buchanan for reacting immediately and dumping Pratt like a hot potato.
 
 [02:01:45] Caller 12 (Alan):  
 Right.

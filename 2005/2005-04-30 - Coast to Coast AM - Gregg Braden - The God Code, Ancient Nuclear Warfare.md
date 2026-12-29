@@ -1652,7 +1652,13 @@ Yes.
 And the other thing is genetic engineering, and Gregg is feeding fuel to the fire of I don't know. You could call it blasphemy to be tampering with our genetic code. So I was wondering if he'd care to comment on either of those issues.
 
 [02:21:32] Art Bell:  
-Let's tackle both. Sure. You know the whole evolution creation thing.
+Let's tackle both.
+
+[02:21:33] Gregg Braden:  
+Sure.
+
+[02:21:34] Art Bell:  
+Sure. You know the whole evolution creation thing.
 
 [02:21:37] Gregg Braden:  
 Well, first of all, this is one of the reasons. Again, the code I translated the first part of this code in '01. I went through some personal things, as you can imagine, processes in coming to terms with how I wanted to release it.
@@ -1909,8 +1915,14 @@ Gotcha. Wildcard line, you're on the air with Gregg Braden. Hi.
 [02:42:11] Caller 18 (Michael):  
 Hello, Art. It's a pleasure to be on the show. My name is Michael. Gregg, I'd like to talk to you about a few things. I don't think you're aware of it, but I believe that you may very well be the next Oppenheimer in history. It seems like what you're talking about is not so much a message, but possibly the Tetragrammaton. This Yahweh, you know, is actually the Jewish Tetragrammaton Yud Hey Vav Hey for the unspeakable name of God, and this is supposed to be the name that God spoke when creation was manifested, and it's believed that if mankind ever actually understands this name and is able to pronounce it, that all life in the universe would cease to exist. This is a very strong part of Jewish mysticism and Kabbalah, and I'm wondering if you're aware of this, and if you're aware of the possible ramifications of the work that you're doing, that you may not actually be decoding a message, but you may actually be undoing creation itself.
 
+[02:43:10] Art Bell:  
+Lighting a fuse.
+
+[02:43:12] Caller 18 (Michael):  
+Exactly.
+
 [02:43:12] Art Bell:  
-Lighting a fuse. Lighting a fuse. Yeah. Okay. What about it, Gregg?
+Lighting a fuse. Yeah. Okay. What about it, Gregg?
 
 [02:43:15] Gregg Braden:  
 The answer- I'm aware of that. That's one of the reasons that we took so long speaking with many experts, including many rabbis, in the field about the interpretation of those traditions and those texts, and precisely what it is that they say to us. To translate a code of this nature requires something that is called a primer. Once we find the way the code works with one word, we can, if we can find that word in other places in the code, it tells us what we need to do. It appears that the name, the ancient name of God that you're referring to, is that primer. Once we found that primer in one part of the code, as we look for that in other places, it tells us what parameters have to be in place.

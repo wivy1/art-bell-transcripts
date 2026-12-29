@@ -850,7 +850,13 @@ Yes, sir.
 [01:13:07] Caller 3 (Tom):  
 Oh my God! I finally got through. Ah, this is incredible.
 
-I've had out-of-body experiences. I think starting back when I was about 13. Yeah. They were nightmares and things like that.
+I've had out-of-body experiences. I think starting back when I was about 13.
+
+[01:13:16] Robert Monroe:  
+Yes.
+
+[01:13:17] Caller 3 (Tom):  
+I thought they were nightmares and things like that.
 
 [01:13:19] Robert Monroe:  
 Yeah.

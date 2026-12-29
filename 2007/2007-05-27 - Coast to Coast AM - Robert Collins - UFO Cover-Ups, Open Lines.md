@@ -798,7 +798,7 @@ Well, you're right about that. They're expanding Area 51. All right, Robert, hol
 All right. Robert Collins has a website: www.ufoconspiracy.com. Good domain name, and his book is Exempt from Disclosure. Robert, why exempt from disclosure?
 
 [01:00:16] Robert Collins:  
-Well, it's a typical label they put on documents they don't want to downgrade, so they'll put at the bottom either exempt from the exempt. Well, actually, it'll say exempt from downgrade,
+Well, it's a typical label they put on documents they don't want to downgrade, so they'll put at the bottom either exempt from- exempt- Well, actually, it'll say exempt from downgrade,
 
 [01:00:34] Art Bell:  
 Meaning downgrade in security level.
@@ -1251,7 +1251,13 @@ Right.
 And you're certain of the authenticity of the documents?
 
 [01:27:17] Robert Collins:  
-Well, here we. I'm not certain of anything. I don't know if the documents are really, really authentic. But the FBI did make a visit to Kit Green about me.
+Well, here we. I'm not certain of anything. I don't know if the documents are really,
+
+[01:27:24] Art Bell:  
+Mm-hmm.
+
+[01:27:24] Robert Collins:  
+really authentic. But the FBI did make a visit to Kit Green about me.
 
 [01:27:32] Art Bell:  
 All right. Kit Green. Who's that?

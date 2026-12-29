@@ -122,7 +122,13 @@ Well, or at least an aircraft in their airspace. Yeah. And I also think that the
 McCarran.
 
 [00:14:12] Art Bell:  
-McCarran National Airport. And we had no luck there. And then finally, we got the number for
+McCarran.
+
+[00:14:12] Ramona Bell:  
+McCarran National Airport.
+
+[00:14:13] Art Bell:  
+And we had no luck there. And then finally, we got the number for
 
 [00:14:18] Ramona Bell:  
 Edwards Air Force Base.
@@ -629,7 +635,13 @@ Yeah, we didn't see a second one.
 Yeah, it was like was hiding behind the jet.
 
 [00:39:08] Art Bell:  
-Yeah, we didn't see that. Fine. Ah, we did not see that.
+Okay, we didn't see that.
+
+[00:39:10] Caller 10:  
+Pardon?
+
+[00:39:10] Art Bell:  
+Ah, we did not see that.
 
 [00:39:11] Caller 10:  
 Yeah.
@@ -3166,7 +3178,13 @@ I understand. Now look, the weather is changing, sir.
 Yeah.
 
 [02:38:53] Art Bell:  
-I didn't. I didn't state that as a question. I'm convinced our weather is changing. Oh yeah, well, and if you listen to my guest Sunday, if you looked at the Standlee data from Australia on the website, or even if you talk to the National Weather Service people, as a matter of fact, I heard last hour, top of the hour news, they are now predicting, ha ha ha, surprise, this is going to be an unusually severe hurricane season, something you would be also concerned about in Tampa. They are now predicting an unusual number of strong hurricanes. Oh, what a surprise!
+I didn't. I didn't state that as a question. I'm convinced our weather is changing.
+
+[02:38:59] Caller 42 (Ron):  
+Oh yeah, well, I'm-
+
+[02:38:59] Art Bell:  
+And if you listen to my guest Sunday, if you looked at the Stan Deyo data from Australia on the website, or even if you talk to the National Weather Service people, as a matter of fact, I heard last hour, top of the hour news, they are now predicting, ha ha ha, surprise, this is going to be an unusually severe hurricane season, something you would be also concerned about in Tampa. They are now predicting an unusual number of strong hurricanes. Oh, what a surprise!
 
 [02:39:30] Caller 42 (Ron):  
 Oh, well, I'll have to be watching that because I've actually been taking some of the advice I've been hearing on your program. I've been trimming back some of the trees in my yard and trying to lock things down so I won't have anything come through the house or go into the neighbors' yards or anything like that.
@@ -3792,7 +3810,13 @@ Yeah.
 What makes anybody think that there are not people out there or beings out there that have been able to do the same thing a lot quicker than we have, or maybe they've been doing it longer than we have?
 
 [03:19:40] Art Bell:  
-No, only a fool would dismiss the probability. You notice I didn't say it's an absolute because I don't know what these things are, but yeah, I mean there are all those suns, more than you can count. We're way out here in the suburbs. If you look at where the Earth really is, where our system really is. Right. And of course, it's likely that life has evolved and that some of it would have become very advanced technologically. Look at the last decade or two decades of advancement made by mankind, and then project that 100, 200 years, which is a cosmic blink, and so it's almost guaranteed.
+No, only a fool would dismiss the probability. You notice I didn't say it's an absolute because I don't know what these things are, but yeah, I mean there are all those suns, more than you can count. We're way out here in the suburbs. If you look at where the Earth really is, where our system really is.
+
+[03:20:01] Caller 53 (Mike):  
+Right.
+
+[03:20:01] Art Bell:  
+And of course, it's likely that life has evolved and that some of it would have become very advanced technologically. Look at the last decade or two decades of advancement made by mankind, and then project that 100, 200 years, which is a cosmic blink, and so it's almost guaranteed.
 
 [03:20:25] Caller 53 (Mike):  
 Right. I was just kind of curious, like you know, the Area 51 and you know the government getting involved in that thing in Brazil, like you were talking about earlier with one of your other callers.

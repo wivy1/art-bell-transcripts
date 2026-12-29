@@ -464,7 +464,7 @@ Yes.
 Remember something like that?
 
 [00:55:06] Art Bell:  
-Yes. Oh yes.
+Yes. Oh yes, of course.
 
 [00:55:07] Bruce Lipton:  
 Well, I met that woman, and she's actually one of the first ones that she had a severe allergy to strawberries that caused her to get hives in one of her personalities, and when she changed personality, that strawberry that allergy didn't affect her.
@@ -1135,7 +1135,13 @@ Yeah, as I started to integrate my personalities, it was gone.
 In another personality, it was gone. Wow.
 
 [02:23:48] Caller 2:  
-Gone, and I don't have it anymore because now I'm more I'm well. My personalities are integrated. I've worked through. I've gone back and been in therapy and talked about the abuse. Brought it all to the front of my mind in my now conscious mind, which was it's an extremely, extremely difficult thing to do, and so. But my thing now is what you're talking about. I know and like in my conscious mind that I am a worthwhile person. That I can function in society. I can do this, but then I will go. My it must be my subconscious mind, and I will go and sabotage myself because for all those years, my parents were telling me, you know, you need to be punished for this. You need to, you know, you were bad. You need to, you know, and a lot of it had to do with money in the house. And-
+Was gone, and I don't have it anymore.
+
+[02:23:50] Bruce Lipton:  
+Exactly.
+
+[02:23:50] Caller 2:  
+Because now, now I'm more, I'm well. My personalities are integrated. I've worked through. I've gone back and been in therapy and talked about the abuse. Brought it all to the front of my mind in my now conscious mind, which was it's an extremely, extremely difficult thing to do, and so. But my thing now is what you're talking about. I know and like in my conscious mind that I am a worthwhile person. That I can function in society. I can do this, but then I will go. My it must be my subconscious mind, and I will go and sabotage myself because for all those years, my parents were telling me, you know, you need to be punished for this. You need to, you know, you were bad. You need to, you know, and a lot of it had to do with money in the house. And-
 
 [02:24:52] Art Bell:  
 All right, well, obviously, doctor, the audience, including this young lady, certainly has been listening intensely to what you've been saying. As she had lupus, in one personality that changed, and it was no longer there. How common is this? Because it certainly centrally supports everything you've been saying.

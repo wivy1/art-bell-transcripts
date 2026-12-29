@@ -1710,7 +1710,13 @@ Well.
 And I started listening to you up there.
 
 [02:09:53] Art Bell:  
-Believe me, you're in a very haunted place. There could be a book called "Haunted Hawaii."
+Believe me, you're in a very haunted place.
+
+[02:09:56] Caller 1 (Cat):  
+Yes.
+
+[02:09:57] Art Bell:  
+There could be a book called "Haunted Hawaii."
 
 [02:09:59] Caller 1 (Cat):  
 Oh, I believe it. I believe it. I actually have a couple comments first, and then a question for Laurie.
@@ -1908,7 +1914,13 @@ The little boy looking through the window.
 Oh, it's Three Men.
 
 [02:21:32] Art Bell:  
-Oh, Three Men and a Baby. Yeah. Now that's real. That's real. Somehow, I forget the story or how it happened, but one frame, one frame in that movie really is there, and you can find that frame of that child looking out the window. You can find that. There's no question about it. You can actually find it in the movie. You can go rent the movie if you have a very good VCR, and you can go frame by frame, you can find that. I. It'll give you the chills, but I'm not sure you want to, but you can. West of the Rockies. You're on the air with Laurie Jacobson. Hello.
+Oh, Three Men and a-
+
+[02:21:34] Laurie Jacobson:  
+Three Men and a Baby.
+
+[02:21:34] Art Bell:  
+Three Men and a Baby. Yeah. Now that's real. That's real. Somehow, I forget the story or how it happened, but one frame, one frame in that movie really is there, and you can find that frame of that child looking out the window. You can find that. There's no question about it. You can actually find it in the movie. You can go rent the movie if you have a very good VCR, and you can go frame by frame, you can find that. I. It'll give you the chills, but I'm not sure you want to, but you can. West of the Rockies. You're on the air with Laurie Jacobson. Hello.
 
 [02:22:13] Caller 4:  
 Good evening, Art and Laurie.
@@ -2421,7 +2433,13 @@ And it's a real serious light.
 Hey, I love your show, man.
 
 [02:56:45] Art Bell:  
-Okay, thank you, my friend. Fantastic. Take care.
+Okay, thank you, my friend.
+
+[02:56:46] Caller 10 (Daryl):  
+Fantastic.
+
+[02:56:47] Art Bell:  
+Take care.
 
 [02:56:47] Caller 10 (Daryl):  
 Bye bye.
@@ -2925,7 +2943,13 @@ Hi, Paul.
 So I'm so glad you survived your earthquake.
 
 [03:21:09] Art Bell:  
-We did. Yeah. But believe me, it's indelibly imprinted in my brain forever.
+We did.
+
+[03:21:10] Caller 19 (Paul):  
+Yeah.
+
+[03:21:10] Art Bell:  
+But believe me, it's indelibly imprinted in my brain forever.
 
 [03:21:16] Caller 19 (Paul):  
 Yeah, yeah. It's so you know I always find when you describe things, I get a real sense of what they were like. And when you were describing, you know, things waving through.
@@ -3099,7 +3123,19 @@ Movement. Period.
 Yeah, and the odds of it, I mean, the odds of it just being your pure paranoia, I doubt it. Because, like I say, from what I can figure out, the second one was within about five or six seconds of when you said it on the radio. And from what I can figure out, looking at my watch, so I think you probably felt a smaller one, which is quite amazing. And
 
 [03:28:07] Art Bell:  
-Well, I don't want any more big ones. Yeah. Not at all. Ever. Not. Not like that.
+Well, I don't want any more big ones.
+
+[03:28:09] Caller 21:  
+Yeah.
+
+[03:28:09] Art Bell:  
+Not at all. Ever. Not.
+
+[03:28:11] Caller 21:  
+Yeah.
+
+[03:28:11] Art Bell:  
+Not like that.
 
 [03:28:12] Caller 21:  
 And when I used to live in southeastern Alaska, we didn't get very many earthquakes there. The other part, I did, but in Anchorage we did. But in southeastern Alaska, we would get little ones that would be two, two and a half, like that.

@@ -128,13 +128,19 @@ No, I have never retired.
 Well, well, in other words, you're not working in San Francisco in that very stressful position anymore, right?
 
 [00:12:23] Lorraine Day:  
-Well, I was working night and day. I lived on about four hours' sleep a night for 20 years. I was not working at night anymore, but I was working a very heavy load. I was on the air doing a lot of confrontational things on the AIDS virus because I was a pariah to the news media in general.
+Well, I was working night and day. I lived on about four hours' sleep a night for 20 years. I was not working at night anymore, but I was working a very heavy load. I was on the air doing a lot of confrontational things on the AIDS virus because-
 
-[00:12:46] Art Bell:  
-I know.
+[00:12:42] Art Bell:  
+Right.
+
+[00:12:42] Lorraine Day:  
+I was a pariah to the news media in general.
+
+[00:12:45] Art Bell:  
+I know. I know.
 
 [00:12:47] Lorraine Day:  
-I know. And so I was still doing a lot of stressful work. I had also gone through a lot of stressful things in my personal life, and I was I had a certain amount of anger about what had happened to me. Anger is very destructive. I mean, I had had my life threatened by various organizations, and this was unfair. It was wrong, and I was angry about it. But you see, anger, repressed anger, is one of the major causes of death in our society. From all diseases, anger causes a major outpouring of several hormones from the adrenal glands, these are very destructive to the immune system. They break down your immune system.
+And so I was still doing a lot of stressful work. I had also gone through a lot of stressful things in my personal life, and I was I had a certain amount of anger about what had happened to me. Anger is very destructive. I mean, I had had my life threatened by various organizations, and this was unfair. It was wrong, and I was angry about it. But you see, anger, repressed anger, is one of the major causes of death in our society. From all diseases, anger causes a major outpouring of several hormones from the adrenal glands, these are very destructive to the immune system. They break down your immune system.
 
 [00:13:34] Art Bell:  
 All right, is this a universal thing? Let me ask you. I'm on the air five hours a night. I've been on the air. You know, I did a show with you a decade ago, I think.
@@ -514,13 +520,22 @@ I have a bunch of questions for you.
 Yes.
 
 [00:45:30] Caller 2 (Nancy):  
-Are you aware of Kathy Keeton and the article that she wrote with that controversial treatment, hydrazine sulfate?
+Are you aware of Kathy Keeton and the article that she wrote with that controversial treatment?
+
+[00:45:39] Lorraine Day:  
+Hydrazine sulfate?
 
 [00:45:40] Art Bell:  
 Yes.
 
 [00:45:41] Caller 2 (Nancy):  
-Yes. Yes. I want. I'm sorry. Go ahead.
+Yes.
+
+[00:45:42] Lorraine Day:  
+Yes-
+
+[00:45:42] Caller 2 (Nancy):  
+And I want- I'm sorry. Go ahead.
 
 [00:45:44] Art Bell:  
 All right, stop there and let her respond, doctor.

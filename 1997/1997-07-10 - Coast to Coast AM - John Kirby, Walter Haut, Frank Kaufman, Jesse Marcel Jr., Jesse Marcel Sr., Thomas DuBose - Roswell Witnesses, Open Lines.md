@@ -647,10 +647,10 @@ No, Corso wasn't there. So no, I don't. I don't agree with that. Wasn't shot.
 So Colonel Corso's book, he took secondhand accounts or firsthand accounts and incorporated that into the book, and when I read that, I was very surprised, and so I went back and specifically asked Frank about that. But he claimed that no no creature was shot; they happened to be dead at the time.
 
 [01:00:59] Art Bell:  
-Nevertheless, there it is: eyewitness testimony of bodies inside. Wow, that's pretty remarkable.
+Nevertheless, there it is: eyewitness testimony of bodies inside. Wow.
 
-[01:01:07] John Kirby:  
-Now, Art, you know, you talked to Ray Santilli in the past.
+[01:01:05] John Kirby:  
+That's pretty remarkable. Now, Art, you know, you talked to Ray Santilli in the past.
 
 [01:01:10] Art Bell:  
 Yes,
@@ -989,7 +989,13 @@ That's right. That's right. I totally agree. Well, I've got two more short thing
 Okay, if they are short.
 
 [01:23:38] John Kirby:  
-These are real short, about 52 seconds, and then 44 seconds. Go. Probably should wrap it up.
+These are real short, about 52 seconds, and then 44 seconds.
+
+[01:23:41] Art Bell:  
+Go.
+
+[01:23:41] John Kirby:  
+Probably should wrap it up.
 
 [01:23:42] Art Bell:  
 Go.
@@ -2690,7 +2696,13 @@ I got one question for you about the show you had on the pyramids way back. Was 
 The Great Pyramid, yes, from the King's to Queen's chamber.
 
 [02:55:05] Caller 24:  
-Okay, because I saw a thing today, and I think it was the other one they sent the robot up to. The other thing was a little piece of information I just found out about Arizona, having to do with the Grand Canyon. I was wondering if you heard of a guy named David Hatcher Childress. No. He wrote a bunch of books, Lost Cities of North America, this, this, and they had a bunch of lost cities. Well, this one, 1909, April 5th, the Arizona Gazette. This guy named Kincaid coming down the Colorado saw some strange cave.
+Okay, because I saw a thing today, and I think it was the other one they sent the robot up to. The other thing was a little piece of information I just found out about Arizona, having to do with the Grand Canyon. I was wondering if you heard of a guy named David Hatcher Childress.
+
+[02:55:22] Art Bell:  
+No.
+
+[02:55:23] Caller 24:  
+He wrote a bunch of books, Lost Cities of North America, this, this, and they had a bunch of lost cities. Well, this one, 1909, April 5th, the Arizona Gazette. This guy named Kincaid coming down the Colorado saw some strange cave.
 
 [02:55:40] Art Bell:  
 Yes.
@@ -3187,10 +3199,16 @@ Really?
 Oh yeah, we.
 
 [03:13:19] Art Bell:  
-Well, I mean, if you were to say something in your native tongue,
+Well, I mean, if you were to say something in your native tongue, whatever-
 
 [03:13:22] Caller 30:  
-Whatever, I would not be permitted to do it this time, or I would be immediately disconnected. Really? Really. But I could tell you some interesting things, though.
+Which I would not be permitted to do this time, or I would be immediately disconnected.
+
+[03:13:27] Art Bell:  
+Really?
+
+[03:13:28] Caller 30:  
+Really. But I could tell you some interesting things, though.
 
 [03:13:32] Art Bell:  
 Well, I'm all ears.

@@ -1026,10 +1026,16 @@ I know. If there's no atmosphere on the moon, how should that have gone?
 Well, it depends on. Remember, these were wire mesh wheels.
 
 [01:14:58] James Collier:  
-How should dust that have left the wire mesh wheels gone?
+How should the dust that have left the wire mesh wheels gone?
 
 [01:15:02] Richard C. Hoagland:  
-Depending upon the interaction of the dust and where the dust is picked up and the rotation of the wheel. Yeah. Well, it will. It will. It will look somewhat like a fan. All right. It will not look like a stream of water arcing, because all the dust is not catching up the same radius from the wheel.
+Depending upon the interaction of the dust and where the dust is picked up and the rotation of the wheel?
+
+[01:15:09] James Collier:  
+Yeah.
+
+[01:15:10] Richard C. Hoagland:  
+Well, it will. It will. It will look somewhat like a fan. All right. It will not look like a stream of water arcing, because all the dust is not catching up the same radius from the wheel.
 
 [01:15:23] James Collier:  
 All right. Let me give you the law of physics, Mister Hoagland. The law of physics.

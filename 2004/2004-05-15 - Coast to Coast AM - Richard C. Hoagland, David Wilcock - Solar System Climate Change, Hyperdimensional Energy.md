@@ -599,10 +599,10 @@ But people can see this is what I'm trying to get through to them. If you look a
 Yep.
 
 [01:00:31] Art Bell:  
-That much is obvious. Oh yeah, any planet.
+That much is obvious.
 
-[01:00:33] Richard C. Hoagland:  
-Just go look at a map of the planets. Go to NASA's website and download some of those stunning globes.
+[01:00:32] Richard C. Hoagland:  
+Oh yeah, any planet. Just go look at a map of the planets. Go to NASA's website and download some of those stunning globes.
 
 [01:00:39] Art Bell:  
 Right. I take it this hit you as well, David?

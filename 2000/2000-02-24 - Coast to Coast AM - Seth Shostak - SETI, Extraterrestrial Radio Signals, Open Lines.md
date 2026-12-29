@@ -1052,7 +1052,13 @@ Okay, so yeah, there are many arguments. It would be personally for me really sa
 I haven't got the book yet. No, we we all everybody at the institute ordered it en masse, I think.
 
 [01:11:40] Art Bell:  
-Yeah, I can imagine. I can imagine. I'm sure in some future funding hearing that book's going to come out, isn't it?
+Yeah, I can imagine. I can imagine.
+
+[01:11:42] Seth Shostak:  
+Well, you know-
+
+[01:11:43] Art Bell:  
+I'm sure in some future funding hearing that book's going to come out, isn't it?
 
 [01:11:49] Seth Shostak:  
 That's a possibility. But you know, I mean, these arguments, to be honest, have been made in the past, and that's the nature of science. You know, some people say yes, some people say no, but it's also the nature of science to say, look, you know, we can sit around here like like sitting around in the bars of Spain in 1491, arguing about whether there might be another continent between Europe and Japan. And that makes for an interesting discussion, and maybe you could sell a few books about it too.
@@ -1658,10 +1664,10 @@ All right. So then the criticism that what you're doing, is simply impossible, i
 Well, I certainly don't think so. I don't certainly not on that basis. The criticism usually isn't with the technology. The criticism usually is of the kind that we were discussing in the last hour. Things like, well, how many planets are out there that are kind of like the Earth, or how many of those kinds of planets would have life, or even more controversial. Just because you have life, are you going to cook up intelligent life that's going to build radio transmitters? That's you know a pretty unanswered question, and we don't have a lot of insight into that. It happened here, but you know keep in mind if the dinosaurs hadn't been wiped out 65 million years ago, there'd still be dinosaurs in Puerto Rico and not people.
 
 [01:49:55] Art Bell:  
-Well, maybe I don't know. That's a whole separate argument, but at least it certainly is possible. And the fact that we are here says it's possible. I guess I've got to stand by that argument. We are here. We are doing it. Therefore, in my mind, it should be happening somewhere else if life is out there. And I really err on the side strongly that life is out there. I believe it is. Yeah.
+Well, maybe I don't know. That's a whole separate argument, but at least it certainly is possible. And the fact that we are here says it's possible. I guess I've got to stand by that argument. We are here. We are doing it. Therefore, in my mind, it should be happening somewhere else if life is out there. And I really err on the side strongly that life is out there. I believe it is. And-
 
 [01:50:25] Seth Shostak:  
-Well, obviously, I agree, and everybody who does this sort of work also agrees. We wouldn't do it otherwise. If astronomy has taught us nothing else in the past 450 years, it's taught us that every time we thought we were special, we were wrong. So
+Yeah. Well, I- obviously, I agree, and everybody who does this sort of work also agrees. We wouldn't do it otherwise. If astronomy has taught us nothing else in the past 450 years, it's taught us that every time we thought we were special, we were wrong. So
 
 [01:50:39] Art Bell:  
 Well, here since you brought up possibly being wrong, everybody believes that the speed of light cannot be exceeded. Now, if that was wrong somehow, that the speed of light can indeed be exceeded in some manner, then the equation radically changes. If it doesn't take, say, 20,000 years to get to your destination, but if you can do it virtually instantly or close to, then you've got a whole different ballgame, right?

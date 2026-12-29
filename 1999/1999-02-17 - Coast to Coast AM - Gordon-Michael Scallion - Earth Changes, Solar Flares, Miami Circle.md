@@ -445,7 +445,13 @@ Virtually a generator.
 Yeah.
 
 [00:44:12] Art Bell:  
-Actually, a generator. Really. And of course, engines are generators or motors are generators. I should have said motor really, and that's what we are as a giant kind of motor. I guess I remember you saying that you thought there had been a shift of magma or plasma. I'm not sure which. I'll ask you now that that shift had occurred or was going to occur. Is it a very tiny shift with giant results for us or what?
+Actually, a generator.
+
+[00:44:13] Gordon-Michael Scallion:  
+Really.
+
+[00:44:14] Art Bell:  
+And of course, engines are generators or motors are generators. I should have said motor really, and that's what we are as a giant kind of motor. I guess I remember you saying that you thought there had been a shift of magma or plasma. I'm not sure which. I'll ask you now that that shift had occurred or was going to occur. Is it a very tiny shift with giant results for us or what?
 
 [00:44:42] Gordon-Michael Scallion:  
 The shift, I believe, was significant. One of the longstanding predictions for cataclysmic events on the Earth that Cayce published was that when certain volcanoes became active, and he talked about Italy becoming active, and he also talked about Pelée very specifically in Martinique. He talked about those. He says if either of those become active, then mega earth changes would occur, and then he said something to the effect that somehow they were in harmony together. He passed over in 1945, so we didn't have the ability to go back and ask him what he meant or if he could update that, because since he said that, there has been activity in Italy. Of course, many times during the war, there was significant activity, such that they bombed the volcano to keep the smoke out, so the bombers could get to their missions. What I see is an actual passageway, if you will, or conduit that goes between South America, the Caribbean. It's like a Y there, and all the way under the Atlantic Ocean, and then up where Italy is, in particular, Etna and Vesuvius. So, if you can see like an underground river of magma flowing between those two places, my prediction was that I think things had changed since Cayce's time, and I felt that if there was ever any significant activity in the Caribbean, and at the same time that there was activity at Etna, if they both simultaneously became active, very active, then that was kind of a key to me that that prediction about the underground magma connection was true, and that we were getting real close. And of course, that now has happened. That happened in January.

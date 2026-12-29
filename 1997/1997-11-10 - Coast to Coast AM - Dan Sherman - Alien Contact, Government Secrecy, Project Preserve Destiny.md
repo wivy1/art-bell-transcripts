@@ -491,7 +491,25 @@ Exactly. Yeah.
 All right.
 
 [00:33:44] Dan Sherman:  
-And then the second box, I had to do it, and that was another tone, was that was put in my ear, and I listened to another tone, and then I would try to get to that one, and the first one took me a couple days, I think, the second one a little bit shorter, and third, and by the time I was the tenth one, it was pretty simple. I could just, as soon as I clicked on it, it was done, basically. Huh. And then we went into series of combinations of lines being flattened at the same time. Okay. Gradual process.
+And then the second box, I had to do it, and that was another tone, was that was put in my ear.
+
+[00:33:49] Art Bell:  
+Okay.
+
+[00:33:50] Dan Sherman:  
+And I listened to another tone, and then I would try to get to that one, and the first one took me a couple days, I think, the second one a little bit shorter, and third, and by the time I was the tenth one, it was pretty simple. I could just, as soon as I clicked on it, it was done, basically.
+
+[00:34:07] Art Bell:  
+Huh.
+
+[00:34:08] Dan Sherman:  
+And then we went into series of combinations of lines being flattened at the same time.
+
+[00:34:16] Art Bell:  
+Okay.
+
+[00:34:16] Dan Sherman:  
+It was a gradual process.
 
 [00:34:18] Art Bell:  
 All right, this makes sense to me. In other words, they were in effect training you in a mental process.
@@ -697,8 +715,8 @@ Okay.
 [00:53:04] Dan Sherman:  
 So I never got to the point where I thought that I could communicate with somebody else, you know, another human being. I never got that impression.
 
-[00:53:15] Art Bell:  
-Yet, that was the stated goal, right? Of the project, though.
+[00:53:14] Art Bell:  
+Hmm. And yet that was the stated goal, right? Of the project, though.
 
 [00:53:19] Dan Sherman:  
 Well, it was. Now we're extrapolating here because they told me that I would be providing communication link worldwide, right? Well, I could be just the conduit.
@@ -1745,10 +1763,10 @@ Yes.
 The story. But I kind of have some doubts as to what they'll find because when you search out DNA, you have to be looking for something. And if you don't know what you're looking for, I mean, this is my
 
 [02:14:08] Art Bell:  
-Then you've got a really big job. Yeah. Yeah.
+Then you've got a really big job. Yeah.
 
 [02:14:10] Dan Sherman:  
-Exactly. I mean, they're having a hard enough time just finding things that they actually know exist.
+Yeah. Exactly. I mean, they're having a hard enough time just finding things that they actually know exist.
 
 [02:14:16] Art Bell:  
 No, that's absolutely true. Or this, higher. Would you please ask Dan if he'd be willing to speculate about what the aliens and the government are up to? In other words, what's going on? The big picture. Any thoughts?
@@ -2548,8 +2566,11 @@ Well, again, we're getting into areas of information I have absolutely no idea a
 [03:03:35] Caller 21:  
 So. Well, I'm going. What's your conjecture? I mean, you might as well throw it in the pot.
 
-[03:03:40] Art Bell:  
-Well, sure. All right. As long as we know it's that.
+[03:03:40] Dan Sherman:  
+Well, sure.
+
+[03:03:41] Art Bell:  
+All right. As long as we know it's that.
 
 [03:03:43] Dan Sherman:  
 Yeah. Exactly. I think a lot of it obviously has to do with public relations hype, and I think a lot of people are approached by people that they think are alien, or excuse me, government contacts or government officials or whatever. But I'm sure that that there's a just like the abduction scenario. I'm sure there's a faction out there that's actually true, and but for the what reasons they're contacting them, that's where I get lost. I have no idea. I mean, I don't know other than maybe disinformation. I have no idea why they would want to silence you know somebody who has been abducted.

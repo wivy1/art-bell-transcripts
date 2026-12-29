@@ -2222,7 +2222,13 @@ You know I guess evolution implies that if there's going to be a change that it'
 Uh-huh.
 
 [02:30:10] Jeffrey Long:  
-And aren't when we're talking about you know an evolution potentially leading to the development of some part of the brain which would allow a near-death experience as part of an evolutionary process that's really not consistent. When you face a life-threatening event the normal psychological reaction is fight or flight. Yeah. You know there's a very strong nervous reaction, sweating, increased muscle tone, increased alertness. It is totally if you will the opposite of what's occurring with near death experienced dissociation. You know peace harmony. This is not fight or flight.
+And aren't when we're talking about you know an evolution potentially leading to the development of some part of the brain which would allow a near-death experience as part of an evolutionary process that's really not consistent. When you face a life-threatening event the normal psychological reaction is fight or flight.
+
+[02:30:28] Art Bell:  
+Yeah.
+
+[02:30:28] Jeffrey Long:  
+You know there's a very strong nervous reaction, sweating, increased muscle tone, increased alertness. It is totally if you will the opposite of what's occurring with near death experienced dissociation. You know peace harmony. This is not fight or flight.
 
 [02:30:44] Art Bell:  
 What you described is exactly right. Right. When I was in the Air Force in Amarillo, I had a lump discovered in my left shoulder blade, and I worked in a hospital. I was a medic, and so I knew the doctors. You know, they were all friends. Air Force doctors are a different breed, believe me.
@@ -2804,7 +2810,13 @@ I'm calling from Menlo Park, California.
 Menlo Park. All right,
 
 [02:55:06] Caller 5 (Sharon):  
-And it would be my battery running low. Oh. I have two quick questions. The first question is: Is there an address or a phone number where you can get in touch with the Near Death Research Foundation?
+And it would be my battery running low.
+
+[02:55:08] Art Bell:  
+Uh-oh.
+
+[02:55:09] Caller 5 (Sharon):  
+Okay. I have two quick questions. The first question is: Is there an address or a phone number where you can get in touch with the Near Death Research Foundation?
 
 [02:55:18] Art Bell:  
 Yes, we can give you. If you're ready to, can you write?
@@ -2966,7 +2978,13 @@ Well, it depends if they're an open-minded person.
 Let's say an average psychologist.
 
 [03:02:26] Tricia McGill:  
-The average psychologist. Yes. Would probably walk away with the feeling of God, that was an interesting story, but you know, I don't know what to make of it. They, I don't think. Well, I'm not sure about this. But I don't think the average psychologist would dismiss it right offhand and say, "Oh, she's hallucinating."
+The average psychologist?
+
+[03:02:26] Art Bell:  
+Yes.
+
+[03:02:27] Tricia McGill:  
+Would probably walk away with the feeling of God, that was an interesting story, but you know, I don't know what to make of it. They, I don't think. Well, I'm not sure about this. But I don't think the average psychologist would dismiss it right offhand and say, "Oh, she's hallucinating."
 
 [03:02:44] Art Bell:  
 All right. All right. Here is one more good question. Then it's back to the phones.
@@ -3341,7 +3359,13 @@ Okay. There's the good news and some bad news.
 The modern version of the tunnel, by the way, is due to budgetary cuts. The light at the end of the tunnel has been turned off.
 
 [03:14:27] Tricia McGill:  
-Yeah, I've heard that one. Yeah. The good news, there's good news and bad news. The bad news is we're all going to die. Yep. The good news is there is no death. So anybody who's had a fearful experience by listening to this, they should know that it's just the opposite. We do not go into oblivion. We are not extinguished. We do not just disappear. Our consciousness does live on.
+Yeah, I've heard that one. Yeah. The good news, there's good news and bad news. The bad news is we're all going to die.
+
+[03:14:34] Art Bell:  
+Yep.
+
+[03:14:34] Tricia McGill:  
+The good news is there is no death. So anybody who's had a fearful experience by listening to this, they should know that it's just the opposite. We do not go into oblivion. We are not extinguished. We do not just disappear. Our consciousness does live on.
 
 [03:14:50] Art Bell:  
 All right. Again, the address, if you would like to relate an experience to these two, is N-D-E-R-F, P.O. Box 36543, that's P.O. Box 36543, Las Vegas, Nevada, zip code 89133, that's 89133. Well, Dr. Long, Dr. McGill, thank you both. We'll do it again sometime. This has been absolutely riveting. And of course, Dr. McGill, after your experience, assuming all works out well, you'll be back on the air with us.

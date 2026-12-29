@@ -376,10 +376,22 @@ That would be great. I'd love to hear any information that you or anybody else c
 No, I'm sure that I talked about it at the time, sir. But '96, that's a long time ago. I'm going to have to, as the witnesses would say, refresh my memory.
 
 [00:34:55] Caller 5 (Leonard):  
-Yes. Looking at this, though, you know how someone's someone can see something and they'll describe it to someone else. Yeah. They'll describe it to somebody else. Yeah. Down the line.
+Yes. Looking at this, though, you know how someone's someone can see something and they'll describe it to someone else.
+
+[00:35:05] Art Bell:  
+Yes.
+
+[00:35:05] Caller 5 (Leonard):  
+They'll describe it to somebody else.
+
+[00:35:07] Art Bell:  
+Yes.
+
+[00:35:07] Caller 5 (Leonard):  
+Down the line.
 
 [00:35:08] Art Bell:  
-Yeah.
+Yes.
 
 [00:35:08] Caller 5 (Leonard):  
 Everything gets bigger.
@@ -1426,7 +1438,13 @@ All right, caller. Thank you very much.
 Thank you.
 
 [02:11:22] Art Bell:  
-Take care. There are stories like that, doctor, and I've heard them, and I've heard some really amazing stories. Every bit as detailed and on the other side horrific as the good ones. There was a young lady. Get this: she was a church volunteer. Her name was Sarah. Most moving story I ever heard. I play it again and again if I could. And she was on her way home from church. Get this: church volunteer work, and she was hit by a car. Oh my! Really hard from the rear, and it just it threw her. I don't know, 150 feet or something or another, and she was dead. She was clinically dead for a very long period of time. I can't recall how long, but she went to a hellish place, and she described it in incredible detail. More like a visitor than a you know a permanent resident, but she got to travel around and look in these various areas where she saw what she described as millions of tormented souls. And it was you would have had to have heard the story. My relating it just is insufficient, but it went on for hours. It was incredible. So there are these things. Do you believe, doctor, that there is a? See how can I ask this? Do you believe in good and evil?
+Take care. There are stories like that, doctor, and I've heard them, and I've heard some really amazing stories. Every bit as detailed and on the other side horrific as the good ones. There was a young lady. Get this: she was a church volunteer. Her name was Sarah. Most moving story I ever heard. I play it again and again if I could. And she was on her way home from church. Get this: church volunteer work, and she was hit by a car.
+
+[02:11:55] Janis Amatuzio:  
+Oh my!
+
+[02:11:56] Art Bell:  
+Really hard from the rear, and it just it threw her. I don't know, 150 feet or something or another, and she was dead. She was clinically dead for a very long period of time. I can't recall how long, but she went to a hellish place, and she described it in incredible detail. More like a visitor than a you know a permanent resident, but she got to travel around and look in these various areas where she saw what she described as millions of tormented souls. And it was you would have had to have heard the story. My relating it just is insufficient, but it went on for hours. It was incredible. So there are these things. Do you believe, doctor, that there is a? See how can I ask this? Do you believe in good and evil?
 
 [02:12:50] Janis Amatuzio:  
 Yes, I do. I believe there are opposite polarities.

@@ -428,7 +428,37 @@ I'd like to talk about it too.
 Yes, and I wanted to mention that. You know, I do think there's a reason not to go for Badnarik or one of the third-party people because this is a very serious issue, and Kerry has been very consistent against it, despite what the other side is saying. And Bush implied to Nevada voters that he had an open mind.
 
 [00:35:55] Art Bell:  
-Listen, I'm sorry, I can tell you right. Hold it, I can tell you right now. In the Review-Journal, which is the Las Vegas newspaper. Yes. It quoted Kerry as saying definitively, "No wiggle room. If he's elected president, there will be no dump site at Yucca Mountain." Period. He made that absolute statement. Okay. This, we're in a swing state here in Nevada, right? And so that means a lot. We'll see how much it means shortly.
+Listen, I'm sorry, I can tell you right. Hold it, I can tell you right now. In the Review-Journal, which is the Las Vegas newspaper.
+
+[00:36:02] Caller 9:  
+Yes.
+
+[00:36:03] Art Bell:  
+It quoted Kerry as saying definitively, "No wiggle room. If he's elected president, there will be no dump site
+
+[00:36:10] Caller 9:  
+Right.
+
+[00:36:10] Art Bell:  
+at Yucca Mountain." Period. He made
+
+[00:36:12] Caller 9:  
+Right.
+
+[00:36:12] Art Bell:  
+that absolute
+
+[00:36:13] Caller 9:  
+Okay.
+
+[00:36:13] Art Bell:  
+statement. This, we're in a swing state here in Nevada,
+
+[00:36:16] Caller 9:  
+Right.
+
+[00:36:16] Art Bell:  
+And so that means a lot. We'll see how much it means shortly.
 
 [00:36:18] Caller 9:  
 And, Art, I wanted to ask you, isn't that site about 75 miles by the- as the crow flies from where you are?
@@ -1109,13 +1139,31 @@ No, practically speaking, no. I mean, philosophically, technically, yeah. I can'
 Well, what about the evidence there is? I mean, like the Bible, for example. I mean, you know, there's
 
 [01:13:06] Michael Shermer:  
-Bible. The Bible has written all over it evidence of its human construction. It's socially, culturally bound. It's an edited book. It's obviously an edited book. All biblical scholars agree. Virtually all biblical scholars agree that this is the case. It's obviously edited. The authors are writing against each other. They're arguing amongst themselves. There were books that were left out. Well, why were they left out? Because there was a committee that voted which books should go in, which books should go out.
+Bible. The Bible has written all over it evidence of its human construction. It's socially, culturally bound. It's an edited book. It's obviously an edited book. All biblical scholars agree. Virtually all biblical scholars agree that this is the case. It's obviously edited. The authors are writing against each other. They're arguing amongst themselves. There were books that were left out. Well, why were they left out? Because there was a committee that voted
 
-[01:13:33] Art Bell:  
-What do you mean a committee that voted?
+[01:13:30] Art Bell:  
+Well, yes.
 
-[01:13:34] Michael Shermer:  
-Yeah, there was. Yeah. So you know, and the stories are very human. You know, they have written all over them the culture of the times. I mean, the laws of Deuteronomy and Leviticus, for example, are absurd. I mean, you know that adulterous women should be put to death. But gee, that's not something we would obey today. Disobedient children should be stoned to death. Come on, you know, and about not wearing certain clothing fabrics together, not eating certain kinds of foods. These were rules written for people 4,000 years ago.
+[01:13:30] Michael Shermer:  
+which books should go in,
+
+[01:13:31] Art Bell:  
+There was.
+
+[01:13:31] Michael Shermer:  
+which books should go out. What do you mean a committee that voted? Yeah.
+
+[01:13:35] Art Bell:  
+Yeah, there was.
+
+[01:13:35] Michael Shermer:  
+Yeah.
+
+[01:13:36] Art Bell:  
+I know.
+
+[01:13:36] Michael Shermer:  
+So you know, and the stories are very human. You know, they have written all over them the culture of the times. I mean, the laws of Deuteronomy and Leviticus, for example, are absurd. I mean, you know that adulterous women should be put to death. But gee, that's not something we would obey today. Disobedient children should be stoned to death. Come on, you know, and about not wearing certain clothing fabrics together, not eating certain kinds of foods. These were rules written for people 4,000 years ago.
 
 [01:14:11] Art Bell:  
 I'm not in favor of any of that in a very different context. But I don't know that that invalidates the whole Bible and the you know the fact that I mean you obviously then don't embrace the concept that Jesus walked on Earth as a man, huh?
@@ -2083,7 +2131,13 @@ Well, the Sox got through tonight.
 I say the odds of them going on to win the series is astronomical. Yeah. I'd like to propose one of Art's mass consciousness experiments.
 
 [02:18:25] Art Bell:  
-No, no, no, no, no, no. So I like. Do you have any? Well, no. The answer is no. I'm not. I'm not doing them for. You know, I have a serious talk with you about that maybe. But in the meantime, caller, no.
+No, no, no, no, no, no.
+
+[02:18:31] Michael Shermer:  
+So I like this.
+
+[02:18:32] Art Bell:  
+No. Do you have any? Well, no. The answer is no. I'm not. I'm not doing them for. You know, I have a serious talk with you about that maybe. But in the meantime, caller, no.
 
 [02:18:40] Caller 14:  
 Okay.
@@ -2194,7 +2248,19 @@ Okay, it's off.
 That's good.
 
 [02:21:53] Caller 16:  
-All right. Listen, I wanted to bring the NDE subject up to it. Good. There's a good. There's a Dr. Elisabeth Kubler-Ross that did a study of about 20,000 patients who went through that, and one of the things that popped out to me was that people who were blind from birth,
+All right. Listen, I wanted to bring the NDE subject up too.
+
+[02:21:58] Art Bell:  
+Good!
+
+[02:21:58] Caller 16:  
+There's a-
+
+[02:21:59] Art Bell:  
+Good!
+
+[02:21:59] Caller 16:  
+There's a Dr. Elisabeth Kubler-Ross that did a study of about 20,000 patients who went through that, and one of the things that popped out to me was that people who were blind from birth,
 
 [02:22:14] Art Bell:  
 Yes,
@@ -2326,13 +2392,31 @@ What does he believe about John Edwards and the type of where he can contact the
 Okay, look, that's a great question. It's very specific. There's several techniques at work, and first of all, as I mentioned earlier, anybody can talk to the dead. It's getting them to talk back. That's the hard part, and what are the techniques that they use to make it seem like they're doing that? It's called a cold reading technique and warm reading technique. Cold reading technique-you literally read somebody cold, you've never met. Throw out lots and lots of comments and questions, hundreds of them in a one-hour reading, dozens in a two-minute reading, and you see what sticks. And oftentimes, you'll get one or two of these kinds of specific things. I wrote an article about this: how to be a psychic for a day. There's a on our web page. We have the techniques and the kinds of statements that you just made. There's hundreds of those that work really well with people, like the watch. He's telling me something about the watch. Turns out most people keep most men keep their dad's watch, women jewelry, the flag at the funeral-that's a common one. There's a whole list of these things that are true for general psychic readings. Like I'm getting something about a scar on your left knee. Do you have a box of photos in your cupboard you've been meaning to put in a photo album? If it's a woman, you have an earring that you've lost the pair to, but you're hanging on to it in case you find it. Dozens of things like that are very successful. Not for everyone every time, but if you rattle off a couple dozen of those, you'll get three or four very specific, really weird hits, such that people like the caller will say, "Wow, it's incredible. I can't explain how he got X." Well, that's how you explain it. That they throw out a lot of things like that.
 
 [02:29:58] Art Bell:  
-So from your point of view, nothing but frauds. Psychologically well armed frauds.
+So from your point of view, nothing but frauds.
+
+[02:30:01] Michael Shermer:  
+Yep.
+
+[02:30:02] Art Bell:  
+Psychologically well armed
+
+[02:30:04] Michael Shermer:  
+Yep.
+
+[02:30:04] Art Bell:  
+frauds.
 
 [02:30:05] Michael Shermer:  
 It's an act.
 
 [02:30:06] Art Bell:  
-It is all an act. Yep. There's nobody communicating.
+It is all an act.
+
+[02:30:07] Michael Shermer:  
+Yep.
+
+[02:30:08] Art Bell:  
+There's nobody communicating.
 
 [02:30:09] Michael Shermer:  
 Nope. Absolutely not. I to me, there's no gray area in this one at all. It's pure fraud.

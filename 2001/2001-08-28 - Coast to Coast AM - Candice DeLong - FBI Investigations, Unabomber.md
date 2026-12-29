@@ -791,7 +791,13 @@ About six years.
 Six years. When you began versus now, do you see more people that you catch for whatever it may be that are totally unrepentant?
 
 [00:39:25] Caller 9 (Rick):  
-Absolutely. Yeah. Absolutely, it really scares me. It seems like most of, even the younger people, are just out for what they can get now, and they have absolutely no future vision at all. They just want to live for today, and it's very scary to me.
+Absolutely.
+
+[00:39:26] Art Bell:  
+Yeah.
+
+[00:39:28] Caller 9 (Rick):  
+Absolutely, it really scares me. It seems like most of, even the younger people, are just out for what they can get now, and they have absolutely no future vision at all. They just want to live for today, and it's very scary to me.
 
 [00:39:44] Art Bell:  
 What do you think has caused that? Any ideas?

@@ -626,7 +626,7 @@ Well, the caller has a point. The caller said, "Look, the Lord had a choice. He 
 Listen, listen. That is because-
 
 [00:17:18] Caller 3:  
-A woman is- Without women on this world, we are barbaric. I hate to say it, Anglo-Saxons.
+A woman is- Without women on this world, we are barbaric. I hate to say it, Anglo-Saxons are mean.
 
 [00:17:25] J.C.:  
 Oh, yeah, you're white-bashing, Huh? It's all the Anglo-Saxons' fault.

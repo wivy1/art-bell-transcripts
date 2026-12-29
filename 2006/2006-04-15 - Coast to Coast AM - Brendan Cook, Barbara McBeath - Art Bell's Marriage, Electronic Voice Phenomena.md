@@ -2695,10 +2695,16 @@ Oh yeah, yeah. You can go to our website, listen to the clips. There is an email
 If I could say what I heard on number two, what I heard, I think, is an immediate response. The question was, does anyone want to talk to us? And what I hear is, I'm anyone.
 
 [02:17:52] Art Bell:  
-Oh really? Really? As opposed to, I'm really warm.
+Oh really?
 
-[02:17:54] Caller 15:  
-Right. No, I hear, I hear the, I hear the warm as one.
+[02:17:53] Brendan Cook:  
+Really?
+
+[02:17:53] Art Bell:  
+As opposed to, I'm really warm.
+
+[02:17:53] Caller 15:  
+Yes. Right. No, I hear, I hear the, I hear the warm as one.
 
 [02:17:59] Art Bell:  
 Really.

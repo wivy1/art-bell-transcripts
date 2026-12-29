@@ -759,7 +759,13 @@ That's right.
 They start to output coherent data, coherent spikes, and like you were mentioning, the spike starts to move towards higher levels of coherency prior even to the event occurring. And so,
 
 [01:30:29] Art Bell:  
-Some kind of rift in spacetime. It's really weird. Yeah. All right, here comes a big one. I lay this-
+Some kind of rift in spacetime. It's really weird.
+
+[01:30:33] Nassim Haramein:  
+Yeah.
+
+[01:30:34] Art Bell:  
+All right, here comes a big one. I lay this-
 
 [01:30:36] Nassim Haramein:  
 Just on that subject, or just one more.
@@ -992,7 +998,13 @@ Very good. You know that's a little bit of what we're describing. It's a little 
 You have to remember this.
 
 [01:51:34] Art Bell:  
-No, no, no, no. Go ahead, caller.
+Go ahead.
+
+[01:51:34] Caller 4:  
+Go ahead.
+
+[01:51:35] Art Bell:  
+No, no, no, no, no. Go ahead, caller.
 
 [01:51:38] Caller 4:  
 When you have fields propagating between two elements, they take time to travel, and during that, you know, you're not just generate. You know, they travel at the speed of light, so people forget that they think they happen instantaneously. But in the time that the fields travel, let's say one from one element to the other, you can adjust the conditions in the facing element so that when that field arrives, it'll be pushing on one and pulling on the other. Very, it's possible to do. It's a simple formula, actually.

@@ -778,7 +778,19 @@ That's the, I mean, the sound of the water. Now, that's not a voice. Even if we'
 Right.
 
 [01:15:47] Edward A. Dames:  
-Or a dead person. So how does that get on electromagnetically reproduced? What modulates that?
+Or a dead person.
+
+[01:15:48] Art Bell:  
+Right.
+
+[01:15:48] Edward A. Dames:  
+So how does that get on electromagnetically reproduced?
+
+[01:15:53] Art Bell:  
+Beats me.
+
+[01:15:53] Edward A. Dames:  
+What modulates that?
 
 [01:15:54] Art Bell:  
 I have no idea.
@@ -787,7 +799,7 @@ I have no idea.
 Neither do I.
 
 [01:15:56] Art Bell:  
-A concept, an idea, a memory. I don't know, Ed.
+A concept, an idea, a memory. I don't know, Ed. I don't know.
 
 [01:16:01] Edward A. Dames:  
 I think a memory. I think a memory is the closest that we've come to in order to establish some element in terms of modeling the mechanics and the dynamics of this. But what I'm about to say leads me to think that there's no way that the best of my professionals and I can model this because of what we found out in terms of the child's voice.
@@ -1111,10 +1123,10 @@ You're moving.
 Yeah, I have a lot of travel to do. I have some opera. I'm traveling too much. I'll be in Japan next month, and right around to the Ukraine. And I've got some things to do and places to go before the stuff hits the fan. And I'll probably end up more in the northern belts than in Polynesia.
 
 [01:41:20] Art Bell:  
-So you're out of Polynesia for a very specific reason-business-wise,
+So you're out of Polynesia for a very specific reason.
 
-[01:41:28] Edward A. Dames:  
-And operationally, and survival-wise. Yeah, in that order.
+[01:41:27] Edward A. Dames:  
+Business-wise and operationally, and survival-wise. Yeah, in that order.
 
 [01:41:35] Art Bell:  
 What do you expect to befall the area where you now live?
@@ -1254,8 +1266,8 @@ All right, it's something called Vanguard ET contact attempt, and that's coming 
 [01:54:28] Edward A. Dames:  
 It is, in fact, if that's successful, and there's every reason to believe that it should be, after doing this for 20 years, and if that's successful, I'm going to bring back a very prominent person to do the filming, and then I'm going to invite you to be there as a witness too.
 
-[01:54:45] Art Bell:  
-What exactly is involved?
+[01:54:44] Art Bell:  
+Huh. What exactly is involved?
 
 [01:54:47] Edward A. Dames:  
 Watching, just watching. That's all. They put on the show and interact, and you watch.

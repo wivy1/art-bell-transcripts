@@ -199,7 +199,13 @@ Yes.
 Are you planting them, or what's happening?
 
 [00:29:06] Art Bell:  
-I'm not sure what I'm going to do with them. They're kind of like I would say they're like beans. Now I guess those are like seeds, but they're the size of a you know pretty good size bean, and do I want to plant them? Do I want rotting flesh, uncontrollable plants? No, not particularly. So I've just got them safely squirreled away.
+I'm not sure what I'm going to do with them. They're kind of like I would say they're like beans. Now I guess those are like seeds, but they're the size of a you know pretty good size bean.
+
+[00:29:17] Caller 3 (Ed):  
+Mm-hmm.
+
+[00:29:18] Art Bell:  
+And do I want to plant them? Do I want rotting flesh, uncontrollable plants? No, not particularly. So I've just got them safely squirreled away.
 
 [00:29:31] Caller 3 (Ed):  
 Oh wow! Well, I hope they don't start growing on their own.

@@ -1577,10 +1577,10 @@ Well, in this case, it was the function of weakening it. You're disturbing the a
 Scott, who are we at war with?
 
 [01:48:18] Scott Stevens:  
-What if it's ourselves?
+What if it's ourselves? What if it? Truly.
 
 [01:48:20] Art Bell:  
-What if it? Well, then that would be nothing new.
+Well, then that would be nothing new.
 
 [01:48:23] Scott Stevens:  
 True. I mean, but we're at war with somebody. We're definitely at war with somebody.

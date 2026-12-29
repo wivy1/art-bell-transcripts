@@ -927,7 +927,13 @@ $10.
 [01:04:57] Peter Davenport:  
 And I am- on that subject, I am within a month of starting a newsletter, a monthly newsletter that will be nothing but four to eight pages of descriptions of the reports that come into the hotline. It will be available very soon.
 
-And we also have a 30-minute video that was done just in December of this year. An interview with me. We just yesterday obtained the copyrights to it from the television studio that was involved in the production of it. $14.95. Send us a check and a couple dollars for mailing and postage, or mailing and handling. And it's 30 minutes of an interview with me talking about many of the individual cases I've not had a chance to even touch on during this program. And the one thing it includes is a number of shots of the written reports and the illustrations of ships that have been described to us over the hotline over the last six months. It's stunning.
+And we also have a 30-minute video that was done just in December of this year. An interview with me. We just yesterday obtained the copyrights to it from the television studio that was involved in the production of it.
+
+[01:05:29] Art Bell:  
+Mm-hmm.
+
+[01:05:30] Peter Davenport:  
+$14.95. Send us a check and a couple dollars for mailing and postage, or mailing and handling. And it's 30 minutes of an interview with me talking about many of the individual cases I've not had a chance to even touch on during this program. And the one thing it includes is a number of shots of the written reports and the illustrations of ships that have been described to us over the hotline over the last six months. It's stunning.
 
 [01:06:00] Art Bell:  
 All right, very good. East of the Rockies, you're on the air with Peter Davenport. Hello.
@@ -1420,7 +1426,13 @@ Yes, Art. That's my question.
 Okay, good. It's a good one. Are we?
 
 [01:32:44] Peter Davenport:  
-I'm not a specialist in this field, but I think on the subject a great deal. We have a young fellow up here who's a member of MUFON who is an outstanding artist. He's worked with alleged abductees, and some of the images that he has drawn, as described by these abductees, are very similar to many of the characters on television. The gentleman who calls clearly has- he has his mind open and his eyes open. I have to compliment him. I agree with that observation. It has me wondering too. It's almost as if somebody is attempting to get us ready for something. It's true. But that is sheer surmise on my part.
+I'm not a specialist in this field, but I think on the subject a great deal. We have a young fellow up here who's a member of MUFON who is an outstanding artist. He's worked with alleged abductees, and some of the images that he has drawn, as described by these abductees, are very similar to many of the characters on television. The gentleman who calls clearly has- he has his mind open and his eyes open. I have to compliment him. I agree with that observation. It has me wondering too. It's almost as if somebody is attempting to get us ready for something.
+
+[01:33:20] Art Bell:  
+It's true.
+
+[01:33:20] Peter Davenport:  
+But that is sheer surmise on my part.
 
 [01:33:23] Art Bell:  
 All right. Well, I'm glad you're willing to do a little of that anyway. On the first-time caller line, you're on the air with Peter Davenport. Hi.
