@@ -628,10 +628,16 @@ Welcome back.
 Thank you.
 
 [00:36:55] Caller 12:  
-I'll try and be brief. Okay. This past summer, I believe I was buzzed by one of those insect-sized surveillance planes that the government has been developing. In the reason I think that
+I'll try and be brief.
+
+[00:36:56] Art Bell:  
+Okay.
+
+[00:36:57] Caller 12:  
+This past summer, I believe I was buzzed by one of those insect-sized surveillance planes that the government has been developing. And the reason I think this is because-
 
 [00:37:06] Art Bell:  
-How small, how small?
+Insect? How small, how small?
 
 [00:37:08] Caller 12:  
 It was about 10 feet away from me, so I would guess it was about. It looked kind of like a dragonfly, but it wasn't a dragonfly. It had a body that maybe about.
@@ -739,10 +745,16 @@ Well, believe me when I tell you, I've heard this from not just you but many peo
 Yeah, but it's something else to this here. Let me tell you what happened later.
 
 [00:41:21] Art Bell:  
-Very quickly. Okay,
+Very quickly.
 
-[00:41:21] Caller 14:  
-Very quickly. Okay, so I went on, and I never told nobody until I talked with George about it about five months ago. Yes. Okay. Now, back in before that car passed through me, it was a guy that I knew that had gotten killed, and I just saw last week this guy in the paper in the obituary saying that he had just died, and I know this guy got killed back in '88. I know I remember it vividly. So I was thinking, in some kind of way, I must have got knocked into another time zone. Yeah, another dimension.
+[00:41:22] Caller 14:  
+Okay, very quickly. Okay, so I went on, and I never told nobody until I talked with George about it about five months ago.
+
+[00:41:30] Art Bell:  
+Yes.
+
+[00:41:30] Caller 14:  
+Okay. Now, back then, before that car passed through me, it was a guy that I knew that had gotten killed, and I just saw last week this guy in the paper in the obituary saying that he had just died, and I know this guy got killed back in '88. I know I remember it vividly. So I was thinking, in some kind of way, I must have got knocked into another time zone. Yeah, another dimension.
 
 [00:42:02] Art Bell:  
 Yeah, I've got the picture. Well, that goes along with like the Nelson Mandela stuff. And as far as the car passing through you, buddy, it just wasn't your time. That's about all I can offer up. From the High Desert, I'm Art Bell.
@@ -2706,16 +2718,25 @@ I'm actually an SGI member out here, and I thought it was kind of odd that you j
 Yes. Yes.
 
 [02:46:36] Caller 23 (Steve):  
-And why can't we apply this to the war that's going on? And I'm sure there's more people praying for the war to end than there are the fanaticism of the people that are trying to cause it. So why can't we change those negative things into a positive thing, Doctor? On a mass scale.
+And why can't we apply this to the war that's going on? And I'm sure there's more people praying for the war to end than there are the fanaticism of the people that are trying to cause it. So why can't we change those negative things into a positive thing?
 
-[02:46:59] Art Bell:  
-No.
+[02:46:58] Art Bell:  
+Doctor?
+
+[02:46:58] Caller 23 (Steve):  
+On a mass scale.
 
 [02:46:59] Garland Landrith:  
-Could you repeat it a little bit better? I mean, I couldn't quite understand it a little bit differently.
+Hmm.
+
+[02:46:59] Art Bell:  
+Yeah.
+
+[02:47:01] Garland Landrith:  
+Could you repeat it a little bit better? I mean, I couldn't quite understand it. A little differently.
 
 [02:47:05] Art Bell:  
-Okay. He was basically saying we have the war going on, right? And terrorism, and I'm paraphrasing here, but why can we not get some sort of mass meditation that would change something at that level, moderate and stop a war, stop people from fighting with each other and wanting to kill each other and whatever all?
+Well, okay. He was basically saying we have the war going on, right? And terrorism, and I'm paraphrasing here, but why can we not get some sort of mass meditation that would change something at that level, moderate and stop a war, stop people from fighting with each other and wanting to kill each other and whatever all?
 
 [02:47:28] Garland Landrith:  
 I think we can. I think the secret again comes to allowing. See, there's different levels of power of the mind. The mind has more power the more quiet it is, and I think we could do a lot more if we can learn how to let go a little bit. And it is possible. Of course, the other possibility is you could try to think a negative thought while you're in that power the position. I guess you were talking about that with bin Laden, but I think that you can end up with a lot of bad karma whenever you put stuff like that. But in a way, I guess that bin Laden, such an amazing person, I mean, amazingly bad. That maybe it isn't bad. Who knows? I don't know. There's too many things going on there.

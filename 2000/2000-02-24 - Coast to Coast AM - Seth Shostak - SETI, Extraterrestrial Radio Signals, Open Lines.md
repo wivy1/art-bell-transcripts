@@ -1763,13 +1763,7 @@ That's right.
 Well, okay, fine, but still a possibility that, in other words, that one day a signal that you would hear, instead of traversing 20,000 light years, hopped across in some spectacular manner and got here very quickly. You could it it is within the realm of possibility that you could get that kind of surprise.
 
 [01:56:37] Seth Shostak:  
-It's certainly possible. Yeah.
-
-[01:56:39] Art Bell:  
-Now,
-
-[01:56:40] Seth Shostak:  
-Mind you, it's not such a concern to me that signals that we're looking for here we assume are traveling at the speed of light, all right? Because you know, even even the farthest star in the Milky Way galaxy on the other side of the galaxy, right? The other side of town, as it were. The other side of town is a hundred thousand light years away, and you know that's a bit of a distance.
+It's certainly possible. Yeah. Now mind you, uh, it- it's not such a concern to me that signals that we're looking for here we assume are traveling at the speed of light, all right? Because you know, even even the farthest star in the Milky Way galaxy on the other side of the galaxy, right? The other side of town, as it were. The other side of town is a hundred thousand light years away, and you know that's a bit of a distance.
 
 [01:57:04] Art Bell:  
 That's a hundred thousand years to get there at the speed of light.

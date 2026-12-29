@@ -700,7 +700,13 @@ Hmm.
 [01:18:56] Raymond Fowler:  
 What you have is, it's something-
 
-Usually you don't have an object that comes down and goes from point A to B. You do some point some sometimes, but most of these sightings you have, they come down, they go around a very, very local area, and it like something pulls them up on a kind of a rubber band. You know, it's almost like and they come down in a falling leaf motion, almost like they didn't have any weight or mass, and then they just sucked right up. It's almost like They aren't aerodynamic. They just lower them down to do their thing and then take it up again.
+Usually you don't have an object that comes down and goes from point A to B. You do some point some sometimes, but most of these sightings you have, they come down, they go around a very, very local area, and it like something pulls them up on a kind of a rubber band. You know, it's almost like and they come down in a falling leaf motion, almost like they didn't have any weight or mass.
+
+[01:19:25] Art Bell:  
+Hmm.
+
+[01:19:26] Raymond Fowler:  
+And then they just sucked right up. It's almost like they aren't aerodynamic. They just lower them down to do their thing and then take it up again.
 
 [01:19:36] Art Bell:  
 Oh, that's fascinating. All right, Ray, we're at the bottom of the hour and I'm going to ID the station and then perhaps we'll take a few calls if you're up for it. All right, stay right there. Ray Fowler is my guest. This is Area 2000

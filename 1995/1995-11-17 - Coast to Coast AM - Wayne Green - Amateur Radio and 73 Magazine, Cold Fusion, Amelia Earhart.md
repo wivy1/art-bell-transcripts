@@ -918,13 +918,13 @@ Why?
 Supposing the that this became generally known that this was causing all of this trouble.
 
 [00:58:00] Art Bell:  
-Well, then the
+Well, then they'd have to-
 
 [00:58:01] Wayne Green:  
-Lawsuits would be in the trillions.
+They- the lawsuits would be in the trillions.
 
-[00:58:05] Art Bell:  
-Make the silicone breast thing look like nothing.
+[00:58:03] Art Bell:  
+I see. Mm-hmm. Make the, uh, silicone breast thing look like nothing.
 
 [00:58:08] Wayne Green:  
 Exactly. You see, this started over 100 years ago, and they have no way to really stop it. Now the dentists are having over twice as many tumors as other occupations because they're handling this mercury all the time.

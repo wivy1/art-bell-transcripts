@@ -3166,7 +3166,13 @@ So then you very well could have been part of a crash retrieval project.
 Yeah, I mean because they kept it very very hush hush. We're unable to talk to anybody on the ship. We had to go through a oh a not a psychiatric thing, but a questioning seminar of what we saw, what we understood of it, what we thought we saw, what it could have been, and pretty much we all got together and agreed just a lie so we wouldn't get in trouble in the military because we were all 18, 19 years old. We were scared out of our mind because they're telling us that they're going to throw us in the brig, so we just decided to lie about it and said we had no idea what it was, but we knew it was something that wasn't meant for a military ship or a military aircraft.
 
 [02:37:25] Art Bell:  
-My my my. I would ask if you are in the mood to do so, to contact me privately, okay. Can you do that? My, it's `artbell@mindspring.com` or `artbell@aol.com`. It doesn't matter; either address will work. Provide me with a way to get hold of you.
+My my my. I would ask if you are in the mood to do so, to contact me, uh, privately.
+
+[02:37:33] Caller 42 (Scott):  
+Okay.
+
+[02:37:34] Art Bell:  
+Can you do that? My, it's `artbell@mindspring.com` or `artbell@aol.com`. It doesn't matter; either address will work. Provide me with a way to get hold of you.
 
 [02:37:45] Caller 42 (Scott):  
 You said mindspring.

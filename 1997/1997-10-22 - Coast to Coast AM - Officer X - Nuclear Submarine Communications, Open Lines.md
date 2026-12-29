@@ -1815,10 +1815,10 @@ So once they get in here, there's not a hell of a lot they can do.
 Huh. Interesting. So you, yeah, you solved it. I was always wondering what you did.
 
 [02:15:44] Art Bell:  
-Yep, it was quite an ongoing thing.
+Yep.
 
-[02:15:47] Caller 13 (Dan):  
-One last one I got to ask you: When Sean David Morton was on, he said that there was a craft photographed on the moon. It might have been the dark side of the moon. I don't know, but it was the numerical designation was E dash something with four digits. Do you remember the designation?
+[02:15:45] Caller 13 (Dan):  
+It was quite an ongoing thing. One last one I got to ask you: When Sean David Morton was on, he said that there was a craft photographed on the moon. It might have been the dark side of the moon. I don't know, but it was the numerical designation was E dash something with four digits. Do you remember the designation?
 
 [02:16:05] Art Bell:  
 I'm sorry, I don't. And we just replayed that show the other night.

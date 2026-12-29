@@ -1793,7 +1793,19 @@ Yeah. Yeah.
 Now, this sounds a little too convenient here.
 
 [02:09:16] Art Bell:  
-No, I'm telling you that we had a cane in our house and it was always. Well, I just told the story. I told you the truth. That's the truth. Okay. So,
+No, I'm telling you that we had a cane in our house and it was always. Well, I just told the story.
+
+[02:09:20] Neal Sibley:  
+Yeah.
+
+[02:09:20] Art Bell:  
+I told you the truth. That's the truth.
+
+[02:09:23] Neal Sibley:  
+Okay, so-
+
+[02:09:23] Art Bell:  
+So-
 
 [02:09:23] Neal Sibley:  
 So you really don't know, then?

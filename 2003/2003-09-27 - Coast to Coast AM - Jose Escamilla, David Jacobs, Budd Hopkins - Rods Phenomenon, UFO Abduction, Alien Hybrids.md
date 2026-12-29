@@ -106,7 +106,10 @@ Well, no, but there is one possibility you've got to acknowledge, Jose, and that
 [00:13:57] Jose Escamilla:  
 No, they are correct in low shutter shooting. I've already covered that ground.
 
-[00:14:02] Jose Escamilla:  
+[00:13:59] Art Bell:  
+I- right.
+
+[00:14:00] Jose Escamilla:  
 I've mentioned it many, many, many times on your show, on other television shows and radio shows. Look, if you shoot at low shutter setting, you're going to get fooled. You're going to think you see something, but it's not the real deal. That's why I developed the Sky Fishing Protocol.
 
 [00:14:14] Art Bell:  
@@ -784,13 +787,20 @@ So in other words, it's all in the family.
 [01:28:15] David Jacobs:  
 It's all in the family, right? It's intergenerational, and that's the one thing that all abductees have in common. But let me just make a little minor adjustment to what you just said, Art. My first book actually was called The UFO Controversy in America, and then years later in 1992, I published *Secret Life*, which was about abductions. And I think it was on your show about for that originally. And then
 
-[01:28:39] Art Bell:  
+[01:28:40] Art Bell:  
 That may well be.
 
-Yeah,
+[01:28:40] David Jacobs:  
+*The Threat* came out and-
 
-[01:28:40] Art Bell:  
-*The Threat* hit me right between the eyes. Yeah, well, I guess that's why I said that. It really hit me between the eyes.
+[01:28:41] Art Bell:  
+Yeah, *The Threat* hit me right between the eyes.
+
+[01:28:43] David Jacobs:  
+Yeah, well-
+
+[01:28:43] Art Bell:  
+I guess that's why I said that. It really hit me between the eyes.
 
 [01:28:45] David Jacobs:  
 I think it hits everybody right between the eyes, but not in the way that I would want.
@@ -1248,11 +1258,17 @@ Well, I don't know about another hour, Art. It's 4 o'clock in the morning here.
 [02:07:11] Art Bell:  
 How about another half hour?
 
-[02:07:13] David Jacobs:  
-Well, okay,
+[02:07:15] David Jacobs:  
+Well, okay. Half an hour.
 
-[02:07:13] Art Bell:  
-Half an hour. We're trying to finish. All right, done deal. Half an hour. Dr. David Jacobs is my guest. We're talking about abductions.
+[02:07:16] Art Bell:  
+All right. We'll try and finish.
+
+[02:07:17] David Jacobs:  
+Half an hour sounds good.
+
+[02:07:17] Art Bell:  
+All right, done deal. Half an hour. Dr. David Jacobs is my guest. We're talking about abductions.
 
 [02:08:55] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255, east of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
@@ -1755,10 +1771,13 @@ You're the second person to say that. Actually, I've heard it from many of this 
 [02:42:03] Caller 2 (Mary):  
 Huh. But I'd like to say that the best part of figuring this all out came from Whitley Strieber when I read the book Communion.
 
-[02:42:12] Art Bell:  
-Oh yes. That was in 1987.
+[02:42:15] Art Bell:  
+Oh yes.
 
-[02:42:17] Art Bell:  
+[02:42:17] Caller 2 (Mary):  
+And that was in 1987.
+
+[02:42:20] Art Bell:  
 All right. Well, then here's I guess a critical question for you, and it goes right back to what I was saying a few moments ago. You say a critical part was when you read Communion. A lot of people outside the abduction community believe that these are induced memories. That these are things that are sort of you know when you read Communion or when you read a book about abduction, suddenly you begin remembering things that didn't really happen, Things that you just took from the book. What do you say to that?
 
 [02:42:51] Caller 2 (Mary):  

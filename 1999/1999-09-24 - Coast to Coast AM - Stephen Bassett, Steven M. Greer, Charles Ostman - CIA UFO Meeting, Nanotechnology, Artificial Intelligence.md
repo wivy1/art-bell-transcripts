@@ -712,7 +712,13 @@ That's exactly right.
 And a computer chip.
 
 [01:10:34] Charles Ostman:  
-That is precisely. Let me explain the background. Good Lord! I may. Well, there's a long story behind this. I'll make it short if I can. Back in the late '80s, there were a couple of companies, one called BSI in particular, that patented the first demonstratable sort of manufacturing process that allowed biomolecules, that is things like peptides and proteins and enzymes and things of that ilk, to be bonded to the surface of your choice. Could be anything: glass, metal, even Teflon for that matter. And how that is done. And I don't. Again, I promise I won't get too elaborate here. But somewhat in the same way that a computer chip is made, that is to take what's called a root tile of silicon, you grow these big rods of silicon, you slice into these thin wafers. Onto the surface of the wafer is then coated a photosensitive resin of sorts, a pattern that represents the wiring connection of that circuit is then cast onto it. It's exposed to a hardening, kind of like a photograph in a way.
+That is precisely. Let me explain the background of that, if I may.
+
+[01:10:36] Art Bell:  
+Good Lord! Yeah.
+
+[01:10:37] Charles Ostman:  
+Well, there's a long story behind this. I'll make it short if I can. Back in the late '80s, there were a couple of companies, one called BSI in particular, that patented the first demonstratable sort of manufacturing process that allowed biomolecules, that is things like peptides and proteins and enzymes and things of that ilk, to be bonded to the surface of your choice. Could be anything: glass, metal, even Teflon for that matter. And how that is done. And I don't. Again, I promise I won't get too elaborate here. But somewhat in the same way that a computer chip is made, that is to take what's called a root tile of silicon, you grow these big rods of silicon, you slice into these thin wafers. Onto the surface of the wafer is then coated a photosensitive resin of sorts, a pattern that represents the wiring connection of that circuit is then cast onto it. It's exposed to a hardening, kind of like a photograph in a way.
 
 [01:11:26] Art Bell:  
 Right.
@@ -1092,13 +1098,19 @@ We have a somewhat different approach. We take a particular molecule, shave it h
 That's right.
 
 [01:51:19] Charles Ostman:  
-It's a kind of a strange argument, and I'm not saying I like this. I'm just saying this is the way. It's reality.
+It's a kind of a strange argument, and I'm not saying I like this. I'm just saying this is the way-
 
-[01:51:24] Art Bell:  
-It is reality. And
+[01:51:23] Art Bell:  
+It's reality.
+
+[01:51:24] Charles Ostman:  
+It is reality.
+
+[01:51:25] Art Bell:  
+Uh.
 
 [01:51:25] Charles Ostman:  
-But let me go back to the evolutionary path.
+And, but let me go back to the evolutionary path, because-
 
 [01:51:27] Art Bell:  
 All right. Before we get back into the evolutionary path, here's the difference. Do you remember back in the Carter days? You old enough to remember Jimmy Carter?

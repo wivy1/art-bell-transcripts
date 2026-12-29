@@ -831,7 +831,16 @@ Do you- can you remember the name of the book?
 Of course, The Day When the Gods Arrived. No, The Day When the Gods Died.
 
 [00:57:21] Caller 5 (Pete):  
-The Day When the Gods Died. And who was the author?
+The Day When the Gods Died.
+
+[00:57:23] Erich von Däniken:  
+The Gods Died.
+
+[00:57:24] Caller 5 (Pete):  
+And what was the author?
+
+[00:57:24] Erich von Däniken:  
+And the author-
 
 [00:57:25] Erich von Däniken:  
 Yes.
@@ -930,7 +939,13 @@ Okay, the dash, is that a straight dash or underscore?
 It's a straight dash.
 
 [01:02:30] Art Bell:  
-Straight dash. All right. Well, I'm sure that we've got a link on my website to yours right now.
+Straight dash.
+
+[01:02:31] Erich von Däniken:  
+Yes.
+
+[01:02:31] Art Bell:  
+All right. Well, I'm sure that we've got a link on my website to yours right now.
 
 [01:02:36] Erich von Däniken:  
 I hope so. Thank you.

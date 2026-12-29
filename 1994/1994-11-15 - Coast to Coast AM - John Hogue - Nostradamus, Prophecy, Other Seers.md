@@ -422,7 +422,13 @@ Let me correct. That's an awful lot of specific accuracy.
 Right. I mean, it when you look at the famous prophecy of the flight of the King Louis XVI and his family, they tried to escape the Republican France. And in it, he describes the night he will come by the forest of Reines. A married couple, devious route, Queen White Stone, a monk king in gray in Varennes. Now, first off, on this quatrain is number 20.
 
 [00:43:21] Art Bell:  
-John, we've got to pause right there. Okay, hold a- hold on quatrain 20. We'll be right back. John Hogue, the world's leading expert on Nostradamus, will be back with us in a moment. This is CBC.
+John, we've got to pause right there.
+
+[00:43:23] John Hogue:  
+Okay.
+
+[00:43:23] Art Bell:  
+Hold a- hold on quatrain 20. We'll be right back. John Hogue, the world's leading expert on Nostradamus, will be back with us in a moment. This is CBC.
 
 [00:44:04] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell on the CBC Radio Network.
@@ -757,12 +763,18 @@ Well, if something like that wouldn't change your life forevermore, I cannot thi
 Well, and what I try to do in applying it to this book is that taking the personal experience to the impersonal, to the collective. If the prophets are indicating that all humanity is going to have a brush with sudden death in the coming decades on a collective level, a global level, hopefully we can use that as the same shock to change the way we live.
 
 [01:15:01] Art Bell:  
-Maybe it will take that, and one can only wonder about the form it will take. Look, I've got several several questions, so we've got to try to run through them quickly and then get the lines open at the top of the hour. Right. All right.
+Maybe it will take that, and one can only wonder about the form it will take. Look, I've got several several questions, so we've got to try to run through them quickly and then get the lines open at the top of the hour.
+
+[01:15:10] John Hogue:  
+Right.
+
+[01:15:11] Art Bell:  
+All right.
 
 Could you have John address Nostradamus's prophecy on the description of the Antichrist? I've heard that the Antichrist was born February 2, 1965. I believe there is mention of a man in dark blue or a dark blue turban. Thanks, Adolf in Wichita, Kansas.
 
 [01:15:30] John Hogue:  
-Okay, the blue turban interpretation comes from one of the finer scholars of the last generation of Nostradamus- Nostradamians. That was Erika Cheetham, and that was in lieu of her interpretation that it was blue or black terminus of the ayatollahs of Iran, definitely a potential candidate.
+Okay, the blue turban interpretation comes from one of the finer scholars of the last generation of Nostradamus- Nostradamians. That was Erika Cheetham, and that was in lieu of her interpretation that it was blue or black turbans of the ayatollahs of Iran, definitely a potential candidate.
 
 But just quickly before I get into that, Nostradamus predicted three antichrists that would take us three steps towards Armageddon. The first was Napoleon. Second was Hitler or Hitler. The third is a contemporary who will make his moves shortly after, a few years after a celestial event with a comet. That's either dating 1986 or 1994 with comet Shoemaker-Levy hitting Jupiter, and the previous one being Halley's Comet. Now, so we're definitely in the time to see who that is.
 
@@ -1074,7 +1086,19 @@ Mentioned- you mentioned Thailand. Bangkok, John, is in the process, according t
 Yes, and Bombay is even worse right now.
 
 [01:41:43] Art Bell:  
-Even worse. Yes, we've got to get to these phone lines. So okay, yes, talk, talk around them here on the toll-free line. You're on the air with John Hogue. Good morning.
+Even worse.
+
+[01:41:44] John Hogue:  
+Yes.
+
+[01:41:44] Art Bell:  
+Let- we've got to get to these phone lines, so-
+
+[01:41:46] John Hogue:  
+Okay, yes.
+
+[01:41:47] Art Bell:  
+Talk, talk around them. Here on the toll-free line. You're on the air with John Hogue. Good morning.
 
 [01:41:52] Caller 4:  
 Good morning. I was wondering, you touched on things like Armageddon and the Antichrist, but I never hear you talk about the prophecy that's probably one-third of the Bible. And why don't you give credence to Jesus Christ?
@@ -1308,7 +1332,7 @@ All right, thank you. That's a good straight-out question.
 [02:01:36] John Hogue:  
 Yes.
 
-[02:01:37] Art Bell:  
+[02:01:37] John Hogue:  
 That's a good straight answer.
 
 [02:01:39] Art Bell:  
@@ -2110,7 +2134,13 @@ There have been very recent difficulties, as you know, for the monarchy.
 Oh, yes.
 
 [02:55:39] Art Bell:  
-All right. Well, let's keep moving. I've got four of them. Okay. Two. I once read in an Nostradamus book of the total destruction of New York City, which I believe was called New World City. Do you still see this?
+All right. Well, let's keep moving. I've got four of them.
+
+[02:55:41] John Hogue:  
+Okay.
+
+[02:55:42] Art Bell:  
+Two. I once read in a Nostradamus book of the total destruction of New York City, which I believe was called New World City. Do you still see this?
 
 [02:55:50] John Hogue:  
 Well, it's based on the Garden of the World, which has been interpreted since the mid-'40s to be the Garden State, a kind of old law of Nostradamus that you pick something nearby the real event when you really want to talk about New York or the New City. And again, the prophecy dealing with an earthquake or natural disasters hitting the New City could also apply to New York. He also might have described it as the Hollow Mountains

@@ -1238,13 +1238,25 @@ No, I'm. Oh, the Manchurian Candidate.
 You know, I think they're practicing on a lot of young kids just to see what they'll do, and isn't that the most horrible thing?
 
 [02:15:43] Art Bell:  
-If true, it is the most horrible thing. Yes, thank you. The Manchurian Candidate syndrome. Well, maybe certainly you could conclude that if there was experimentation going on, that the young, most impressionable minds would be the first affected. Isn't that true of everything? Not the older folks. Diseases come along, and who does it get? It always gets the young people and the old people first. Right? They are the first affected. Those with the either undeveloped immune systems or the slightly worn out immune systems, they are the first to go. Right? Right. East of the Rockies, you're on the air. Hi. Hello.
+If true, it is the most horrible thing. Yes, thank you. The Manchurian Candidate syndrome. Well, maybe certainly you could conclude that if there was experimentation going on, that the young, most impressionable minds would be the first affected. Isn't that true of everything? Not the older folks. Diseases come along, and who does it get? It always gets the young people and the old people first. Right? They are the first affected. Those with the either undeveloped immune systems or the slightly worn out immune systems, they are the first to go. Right? Right. East of the Rockies, you're on the air. Hi.
 
-[02:16:25] Caller 8 (Rick):  
-Hello. Rick down here on Old Cape Cod.
+[02:16:23] Caller 8 (Rick):  
+Hello.
+
+[02:16:24] Art Bell:  
+Hello.
+
+[02:16:24] Caller 8 (Rick):  
+Rick down here on Old Cape Cod.
 
 [02:16:27] Art Bell:  
-Cape Cod. Yes. All right, Rick.
+Cape Cod.
+
+[02:16:28] Caller 8 (Rick):  
+Yes.
+
+[02:16:28] Art Bell:  
+All right, Rick.
 
 [02:16:29] Caller 8 (Rick):  
 Yes. I sorry I missed the talking to the doctor there, but we have this PAVE PAWS radar, PAVE PAWS, and there's three of them in the country: one in Sacramento, one in Bangor, and one here on the Cape.
@@ -1298,7 +1310,13 @@ Now I wonder what they're up to.
 Well, they're having fun.
 
 [02:18:00] Art Bell:  
-Having fun. Yes. All right. Thank you very much.
+Having fun.
+
+[02:18:01] Caller 8 (Rick):  
+Yes.
+
+[02:18:02] Art Bell:  
+All right. Thank you very much.
 
 [02:18:04] Caller 8 (Rick):  
 Take care.

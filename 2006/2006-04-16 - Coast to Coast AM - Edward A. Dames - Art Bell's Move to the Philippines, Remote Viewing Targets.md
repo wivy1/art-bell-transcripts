@@ -1247,16 +1247,22 @@ I believe that
 Really does it. Doesn't evolve. It's evolution's up there, and I think that those acts by doing that will result in contact. And I really hope when that happens that they are not the Ferengi.
 
 [01:25:15] Art Bell:  
-I hope they're not too. Yes, they are. And I consider it about a 50-50 proposition. Why should we imagine that they would have our best interests in mind? Now that means they could either actively be not our friends, or they could be so superior to us that they simply would not notice us any more than we notice, you know, the ant hill.
+I hope they're not too.
+
+[01:25:16] Edward A. Dames:  
+If they are-
+
+[01:25:16] Art Bell:  
+And I consider it about a 50-50 proposition. Why should we imagine that they would have our best interests in mind? Now that means they could either actively be not our friends, or they could be so superior to us that they simply would not notice us any more than we notice, you know, the ant hill.
 
 [01:25:33] Edward A. Dames:  
-I don't. I don't think those circles are for them. I think they're for us, and we need their conundrum -
+I don't. I don't think those circles are for them. I think they're for us, and we need- they're a conundrum.
 
 [01:25:39] Art Bell:  
 I hope you're right.
 
 [01:25:40] Edward A. Dames:  
-To be solved.
+They're a puzzle to be solved.
 
 [01:25:41] Art Bell:  
 I hope you're correct.
@@ -1436,7 +1442,13 @@ Good morning.
 Yes, sir.
 
 [01:38:12] Caller 10:  
-Hello, Art. Hello, Ed. Hi. I am so blessed to be on the line after nine years of listening to Coast to Coast, Art, and following your show and your personality.
+Hello, Art. Hello, Ed.
+
+[01:38:14] Art Bell:  
+Hi.
+
+[01:38:15] Caller 10:  
+I am so blessed to be on the line after nine years of listening to Coast to Coast, Art, and following your show and your personality.
 
 [01:38:28] Art Bell:  
 I appreciate all that, sir. Do you have a question for Ed?
@@ -1814,7 +1826,10 @@ My comment will is if hopefully this is true, and I do believe in what you're sa
 Yeah, that's right.
 
 [01:56:09] Caller 16:  
-And the last thing we really need right now is another hurricane.
+And the last thing we really need right now
+
+[01:56:11] Art Bell:  
+Is another hurricane.
 
 [01:56:12] Caller 16:  
 So I mean, you know, I appreciate you, you know, letting me get through. And it's my first time calling. I really enjoy your show, but it's something that's really important.

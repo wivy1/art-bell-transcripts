@@ -746,13 +746,19 @@ Hello.
 Yes, sir.
 
 [01:31:20] Caller 2:  
-Oh, I did get through.
+Oh, I did get through. First time.
 
 [01:31:21] Art Bell:  
 Yes, you. Yes, you have.
 
 [01:31:24] Caller 2:  
-Fabulous. I'm a fairly new listener to your program, and welcome. You know, better late than never, late bloomer. But this program that Doctor-I heard the majority of Doctor Steven Greer's program, and you know, I agree. I mean, this is far too important to ignore. And you know, we're at a point in history, a pivotal point, I believe. You know, the classic, you know, crux of crisis and opportunity with technology.
+Fabulous. I'm a fairly new listener to your program, and-
+
+[01:31:26] Art Bell:  
+Welcome.
+
+[01:31:27] Caller 2:  
+I- you know, better late than never, late bloomer. But this program that Doctor-I heard the majority of Doctor Steven Greer's program, and you know, I agree. I mean, this is far too important to ignore. And you know, we're at a point in history, a pivotal point, I believe. You know, the classic, you know, crux of crisis and opportunity with technology.
 
 [01:31:51] Art Bell:  
 Then you heard Rhiannon, who worked with the project.

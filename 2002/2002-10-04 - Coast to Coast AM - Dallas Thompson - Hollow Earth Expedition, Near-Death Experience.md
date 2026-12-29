@@ -1544,13 +1544,37 @@ All right. Hold on. That's.
 It's important you see this.
 
 [01:14:29] Art Bell:  
-All right. Amazing.
+All right, fine.
 
-[01:14:31] Dallas Thompson:  
-S-O-L-O-T-R-E-K.
+[01:14:30] Dallas Thompson:  
+Amazing.
+
+[01:14:31] Art Bell:  
+S. Sp-
+
+[01:14:32] Dallas Thompson:  
+O-L.
+
+[01:14:33] Art Bell:  
+Uh-huh.
+
+[01:14:33] Dallas Thompson:  
+O-T-R-E-K.
 
 [01:14:36] Art Bell:  
-SoloTrek. `solotrek.com`. Right. Okay.
+Solo-
+
+[01:14:37] Dallas Thompson:  
+Trek.
+
+[01:14:38] Art Bell:  
+Trek dot com.
+
+[01:14:39] Dallas Thompson:  
+Correct.
+
+[01:14:39] Art Bell:  
+Right. Okay.
 
 [01:14:41] Dallas Thompson:  
 Yeah, I'm excited. It's beautiful.

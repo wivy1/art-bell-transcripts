@@ -517,7 +517,13 @@ Yeah,
 You mentioned somebody, Stan Meyer, who before he passed did demonstrate, I guess, successfully a patent. Is that correct? Demonstrating that you can run a car on hydrogen on water.
 
 [01:19:46] Robert Koontz:  
-Yes, Stan Meyer. I have seven of his patents on my website. Okay. Now he demonstrated at least one of them. I'm not sure, maybe more, to the patent examining board that he could make hydrogen at a very fast rate, so fast that he could power a car with it. Now, let me stop here and say that most scientists would say that's impossible because they would say that it takes more energy to do this, and you get out the law of energy conservation. Okay. Now the problem is that these scientists, these physicists, do not take into consideration the possibility of gauge transformations. Something called gauge transformations. Excuse me. You may recall when John Hutchison did his experiments, I said that he used canceling electromagnetic waves. Now you know about the law of energy conservation. Now generally people say that energy is neither created nor destroyed.
+Yes, Stan Meyer. I have seven of his patents on my website. Okay. Now he demonstrated at least one of them. I'm not sure, maybe more, to the patent examining board that he could make hydrogen at a very fast rate, so fast that he could power a car with it. Now, let me stop here and say that most scientists would say that's impossible because they would say that it takes more energy to do this than you get out. The law of energy conservation.
+
+[01:20:24] Art Bell:  
+Mm-hmm.
+
+[01:20:24] Robert Koontz:  
+Okay. Now the problem is that these scientists, these physicists, do not take into consideration the possibility of gauge transformations. Something called gauge transformations. Excuse me. You may recall when John Hutchison did his experiments, I said that he used canceling electromagnetic waves. Now you know about the law of energy conservation. Now generally people say that energy is neither created nor destroyed.
 
 [01:20:56] Art Bell:  
 Right.

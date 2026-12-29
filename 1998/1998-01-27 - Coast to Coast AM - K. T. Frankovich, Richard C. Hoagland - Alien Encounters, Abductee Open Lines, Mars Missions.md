@@ -1987,7 +1987,13 @@ Right.
 Now that's insane. I mean, no one in the right mind, who's an engineer, is going to believe that you're going to send a man.
 
 [02:06:33] Art Bell:  
-Call the wildcard lines area 702-727-1295. But we can't. You know what I recall, Richard? I recall that there was a woman who was supposed to go to orbit with Mir and did not go because the spacesuit would not fit. But he was on the ground. That's right.
+Call the wildcard lines area 702-727-1295. But we can't. You know what I recall, Richard? I recall that there was a woman who was supposed to go to orbit with Mir and did not go because the spacesuit would not fit, they said.
+
+[02:06:50] Richard C. Hoagland:  
+But she was on the ground.
+
+[02:06:51] Art Bell:  
+That's right.
 
 [02:06:52] Richard C. Hoagland:  
 Yeah, they. I forget her name, but there was in the and it was part of this whole. You know, is it safe? Is it not safe? And they substituted another. In fact, Wolf was substituted for her. Okay, because the spacesuit didn't fit.

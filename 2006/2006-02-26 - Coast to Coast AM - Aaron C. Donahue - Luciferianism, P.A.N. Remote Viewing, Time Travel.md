@@ -695,7 +695,13 @@ I'm not sure. I'm not sure in your case what I'm talking about?
 Well, I can tell you this: at the time of my near-death experience, I was a Satanist.
 
 [00:53:40] Art Bell:  
-I'll tell you, always. Oh, you were. That's a good. That's a good place. I got a break. I've got to do a break. Whenever I get into a very interesting guest, I blow off my break. So hang tough. I'll be right back.
+I'll tell you, always. Oh, you were. That's a good-
+
+[00:53:44] Aaron C. Donahue:  
+Yes, and so-
+
+[00:53:44] Art Bell:  
+That's a good place. I got a break. I've got to do a break. Whenever I get into a very interesting guest, I blow off my break. So hang tough. I'll be right back.
 
 [00:53:54] Art Bell:  
 It never fails. I get into a topic I really want to talk about, and I blow off my breaks. And so we only have time before the next one to ask you about. You said you were a Satanist.
@@ -1180,8 +1186,8 @@ Well, I didn't think there was a curse on me in the first place.
 [01:27:27] Aaron C. Donahue:  
 It was never supposed to be. It was never supposed to be that way. You know, life is funny. You have all this irony, and and you know, in my last show with a pinion, and the thing is, I'm here to make sure Christianity goes away. Not here. I don't want Christianity to be on the planet.
 
-[01:27:47] Art Bell:  
-I mean, here you are talking to, let's face it, a Christian nation.
+[01:27:46] Art Bell:  
+All right, now, I mean, here you are talking to, let's face it, a Christian nation.
 
 [01:27:51] Aaron C. Donahue:  
 You bet.
@@ -1406,7 +1412,13 @@ Fascinating.
 Every time, cross culturally, you get it. You know, all all people get that. That's in level one truth. That's a powerful, powerful symbol, a powerful message.
 
 [01:43:44] Art Bell:  
-A level one truth. Yeah. That that money or that six six six is money. How will it finally manifest itself? Do you know?
+A level one truth.
+
+[01:43:47] Aaron C. Donahue:  
+Yeah.
+
+[01:43:47] Art Bell:  
+That that money or that six six six is money. How will it finally manifest itself? Do you know?
 
 [01:43:55] Aaron C. Donahue:  
 Absolutely. Well, first of all, the technology was given to me from the entity, and of course, I was born with an ability to. I have a love of mathematics. I don't want to get into that here. It'd really drive people crazy. But what I'm going to say is that I use mathematics as a means to identify the highest probability, and I'm also involved with creating these probabilities. We create the realities. If you understand the process of psychokinetic activity and you put it into work, I'm a magician. I've been practicing magic all my life. I was born into this.
@@ -1523,7 +1535,13 @@ When you start seeing poultry in America affected because of migrating birds.
 Yes.
 
 [01:50:48] Aaron C. Donahue:  
-There's more than just one source for this. That's one source, and I've been talking about the migrating birds being the first road sign of human carnage and death. 1997. This is documented. There was a my father did a news story where I made this prediction 1997, and I saw a virus successfully mutating and becoming something that affects humans, and it begins in migrating birds here in the West. This is the road sign here in the West. So when you start seeing that this spring and in this fall, you get clobbered twice with this organism, and it starts affecting our poultry in the United States. Right. When you start seeing that, you need to be prepared for 2008 because you're going to get clobbered. After that point, you might have a few deaths here and there.
+There's more than just one source for this. That's one source, and I've been talking about the migrating birds being the first road sign of human carnage and death. 1997. This is documented. There was a my father did a news story where I made this prediction 1997, and I saw a virus successfully mutating and becoming something that affects humans, and it begins in migrating birds here in the West. This is the road sign here in the West. So when you start seeing that this spring and in this fall, you get clobbered twice with this organism, and it starts affecting our poultry in the United States.
+
+[01:51:29] Art Bell:  
+Right.
+
+[01:51:30] Aaron C. Donahue:  
+When you start seeing that, you need to be prepared for 2008 because you're going to get clobbered. After that point, you might have a few deaths here and there.
 
 [01:51:37] Art Bell:  
 All right. So you're saying the mutation is going to occur in 2008.

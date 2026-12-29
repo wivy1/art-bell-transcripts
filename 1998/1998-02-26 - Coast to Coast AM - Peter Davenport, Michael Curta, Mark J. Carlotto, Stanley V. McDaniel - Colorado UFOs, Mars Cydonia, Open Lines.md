@@ -371,7 +371,19 @@ If I can add something here, real quick.
 Sure.
 
 [00:33:22] Michael Curta:  
-I tried calling NORAD. We usually have pretty good communications with NORAD here. They've called us on some things, referred people to us on things, and I've called them for information, and they're generally, while they don't give you a whole lot of information. They do, you know, answer your questions to the best of their ability. Tonight, when I tried calling, I got absolutely no answer at Cheyenne Mountain, which is no answer. No answer. Now whether they were not even a tape machine, nothing. Now whether they were not answering their phone because of this and they were getting too many calls, I don't know. I also, you may or may not know, about a mile from me here, we have a huge downlink facility for Falcon Air Force Base, which is a satellite control facility, Cheyenne Mountain, and the Space Command, and I can look out my window and see the huge. We have like eight geodesic domes here. That's the downlink for this, and I also tried calling the Space Command and also got no answer. What? And that that just strikes me as really odd. I have to, and again, assuming here that they just were inundated with calls and decided not to answer, but I tried multiple times and nobody answered the phone, no voicemail, no anything.
+I tried calling NORAD. We usually have pretty good communications with NORAD here. They've called us on some things, referred people to us on things, and I've called them for information, and they're generally, while they don't give you a whole lot of information. They do, you know, answer your questions to the best of their ability. Tonight, when I tried calling, I got absolutely no answer at Cheyenne Mountain, which is unusual.
+
+[00:33:47] Art Bell:  
+No answer?
+
+[00:33:48] Michael Curta:  
+No answer. Now whether they were just-
+
+[00:33:50] Art Bell:  
+Not even a tape machine?
+
+[00:33:51] Michael Curta:  
+Nothing. Now whether they were not answering their phone because of this and they were getting too many calls, I don't know. I also, you may or may not know, about a mile from me here, we have a huge downlink facility for Falcon Air Force Base, which is a satellite control facility, Cheyenne Mountain, and the Space Command, and I can look out my window and see the huge. We have like eight geodesic domes here. That's the downlink for this, and I also tried calling the Space Command and also got no answer. What? And that that just strikes me as really odd. I have to, and again, assuming here that they just were inundated with calls and decided not to answer, but I tried multiple times and nobody answered the phone, no voicemail, no anything.
 
 [00:34:39] Peter Davenport:  
 And let me guess, we'll hear from them that they took no phone calls tomorrow in a press release.

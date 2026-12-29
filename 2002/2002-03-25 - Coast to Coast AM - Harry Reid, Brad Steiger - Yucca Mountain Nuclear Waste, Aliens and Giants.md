@@ -32,7 +32,13 @@ Well, from the time that he made that statement till today, the science has been
 Oh, great!
 
 [00:05:50] Harry Reid:  
-So President Bush simply should not have done this. We learn in the and Time magazine that came out today that he was know, we're trying to get rid of soft money, you know, corporate money, and so Time Magazine has gone into a review as to what money President Bush took in soft money, and $25,000. We know that he took from the Nuclear Energy Institute, this single group of people that's trying to put nuclear waste in Nevada. So he had plenty of information not to do what he did. Just withhold what he was doing until he had some evidence to show it was sound science. He didn't wait to do that. I think it was unfair. I think he misled the American, not only the people of Nevada, but the American people. This, I'll stop by just saying this: the number one issue in America today, with every environmental group. Now, you on any issue, you usually get some environmental groups that don't always agree one way or the other, but here they all agree that transportation of nuclear waste cannot be done safely.
+So President Bush simply should not have done this. We learn in the and Time magazine that came out today that he was know, we're trying to get rid of soft money, you know, corporate money, and so Time Magazine has gone into a review as to what money President Bush took in soft money, and $25,000. We know that he took from the Nuclear Energy Institute, this single group of people that's trying to put nuclear waste in Nevada. So he had plenty of information not to do what he did. Just withhold what he was doing until he had some evidence to show it was sound science. He didn't wait to do that. I think it was unfair. I think he misled the American, not only the people of Nevada, but the American people. This, I'll stop by just saying this: the number one issue in America today, with every environmental group. Now, you on any issue, you usually get some environmental groups that don't always agree one way or the other,
+
+[00:06:47] Art Bell:  
+Right.
+
+[00:06:47] Harry Reid:  
+but here they all agree that transportation of nuclear waste cannot be done safely.
 
 [00:06:53] Art Bell:  
 What are the options? What else could be done besides sending it out here to us?
@@ -770,10 +776,10 @@ Horns.
 Men, giants with horns.
 
 [01:23:33] Brad Steiger:  
-Yes, with double rows of teeth, and some in Death Valley. They were found with the on their spine.
+Yes, with double rows of teeth, and some in Death Valley. They were found with the- on their spine they had-
 
 [01:23:41] Art Bell:  
-Death Valley here, where I am, you mean? Not Death Valley?
+Death Valley here, where I am, you mean? That Death Valley?
 
 [01:23:45] Brad Steiger:  
 Yeah, Death Valley, which was once a harbor, which was once a very lush area, and they found huge skeletons there of 7 feet tall females, and their spines had buds, which indicated they had tails.
@@ -1175,7 +1181,13 @@ Very similar. And so, I don't know. Do we imagine a connection? Do we imagine a 
 Oh yes.
 
 [01:51:12] Art Bell:  
-Do you think the giants were? We have ample evidence of people who have seen flying things since as long as man could carve the image of flying things into rocks.
+Do you think the giants were? We have ample evidence of people who have seen flying things since as long as man could carve the
+
+[01:51:19] Brad Steiger:  
+Right.
+
+[01:51:19] Art Bell:  
+image of flying things into rocks.
 
 [01:51:21] Brad Steiger:  
 That's right, I think. And then that extraordinary book that will soon be re-released in quality paperback, The Source.

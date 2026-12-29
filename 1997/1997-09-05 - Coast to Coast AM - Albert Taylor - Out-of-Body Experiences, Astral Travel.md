@@ -200,7 +200,13 @@ None of that is going to be interrupted just because the soul is capable of temp
 All right. So that's another way of saying if it's your time, you're going to go.
 
 [00:31:55] Albert Taylor:  
-Exactly. Exactly. So it's not caused by leaving the body. It is time for you to go. Period. Matter of fact, when I leave the body, I've done some incredible experiences since the last time I talked to you. I get tons of letters about people asking me to pull them out of body. So I have done some experiments like that, and you can literally pull someone out of body. But no one that I have done this to, and I don't do this very often, but no one that I've done this to has been injured in any way, shape, or form. And a lot of times, I find when I've gone to visit people in the past, I have found that they're out of body; they're just in sort of a dream state, and they don't know it. I was able to communicate with them sometimes, and sometimes they would remember me being there, and sometimes they wouldn't.
+Exactly. Exactly. So it's not caused by leaving the body. It is time for you to go. Period.
+
+[00:32:01] Art Bell:  
+Hmm.
+
+[00:32:03] Albert Taylor:  
+Matter of fact, when I leave the body, I've done some incredible experiences since the last time I talked to you. I get tons of letters about people asking me to pull them out of body. So I have done some experiments like that, and you can literally pull someone out of body. But no one that I have done this to, and I don't do this very often, but no one that I've done this to has been injured in any way, shape, or form. And a lot of times, I find when I've gone to visit people in the past, I have found that they're out of body; they're just in sort of a dream state, and they don't know it. I was able to communicate with them sometimes, and sometimes they would remember me being there, and sometimes they wouldn't.
 
 [00:32:39] Art Bell:  
 So somebody can actually request of you to be pulled from their body.
@@ -314,10 +320,10 @@ Correct.
 And prove, therefore, that you can travel astrally.
 
 [00:37:55] Albert Taylor:  
-Correct.
+Correct. Correct.
 
 [00:37:57] Art Bell:  
-Correct. Now, what proof can you offer that you or anybody else has done this?
+Now, what proof can you offer that you or anybody else has done this?
 
 [00:38:03] Albert Taylor:  
 Well, in the book, initially, what I did do, I mean, what I did, is I would go to several friends of mine that I worked with on the space station, several engineers, and sometimes I would tell them I'm just going to describe. I've never been there physically, and I'm just going to describe in as much detail as I can. I can remember when I get back what your particular apartment looks like. I had some people set up a number or a letter on the back of the door of a closet or something like that, and I would go and see what the letter was and come back and document it. Then check on it later. One person I had, I found out that when I got to her, I knew she was married, but when I got to her house, I found out that her and her husband didn't sleep in the same bed. And I also found out that she slept with a heating pad or something on her leg. So when I came back to the physical, I approached her, a prominent doctor. I approached her and said, you know, I didn't know you and your husband slept in separate beds, and she began to tell me, "Yeah, he sleeps over there because he has sleep apnea or something like that. He snores, and it's better for him to be a long way away from me." And then I said to her that I thought there was something wrong with your leg because I perceived it as this white object, and she told me that it was a heating pad or something that she wore around her leg at night. So I did that over and over again because first of all, I wanted to know, am I dreaming this? Because I've been having these experiences all my life since I was five, and I always thought they were dreams. I never thought, I never realized that they had any correlation or anything to do with the physical world. So I was trying to find out, am I just having a great lucid dream? But once I did it over and over again, and I wasn't wrong at all in my descriptions of the places that I'd been to, I was shocked. I thought, well, oh my God, this is real. So now, what do I do with this? What does it mean that I can do this? What am I and what are we that we can leave our physical body and see these type of things? So I had to start exploring that new avenue, so to speak, because the after I became convinced that no longer was a question in my mind.
@@ -326,10 +332,10 @@ Well, in the book, initially, what I did do, I mean, what I did, is I would go t
 I understand that your book Soul Traveler is going to be made into a motion picture. Is that correct?
 
 [00:40:26] Albert Taylor:  
-Yes.
+Yes. Yes. Yes.
 
-[00:40:27] Art Bell:  
-Yes. Yes. Who's doing that? When's it going to be? What's going on?
+[00:40:29] Art Bell:  
+Who's doing that? When's it going to be? What's going on?
 
 [00:40:31] Albert Taylor:  
 You know it's funny, really funny, Art. I have done, I think I've done your program, Coast to Coast, and Dreamland, and numerous other programs. This was the first time that I'd ever gotten a briefing before coming on the air. This never happened. I was told what I should say and what I should not say, but I will say this: there are four major studios looking at Soul Traveler right now. We are negotiating with all of them. Everyone is very enthusiastic. This whole ball of wax, this whole thing. I wrote the screenplay, and I wrote it since the last time I spoke to you and I did your show, and it was because of your show, Art. So I want to thank you for that.
@@ -1879,11 +1885,11 @@ But I want you to stop putting your thumb in your ears when the commercial comes
 [02:25:39] Caller 6:  
 Oh, I pay attention to the commercial because I know that's the dream commercial.
 
-[02:25:41] Art Bell:  
-I see.
+[02:25:42] Art Bell:  
+Oh, I see.
 
-[02:25:44] Albert Taylor:  
-Yeah. Well, it sounds like you're using that to achieve an altered state of consciousness.
+[02:25:43] Albert Taylor:  
+Ah. Yeah. Well, it sounds like you're using that to achieve an altered state of consciousness.
 
 [02:25:49] Caller 6:  
 Yes, and I would like to collaborate with you about this if we could contact each other. I don't have email to call Art, Art, Art Bell to really give information, so I don't know what to do.
@@ -1997,10 +2003,10 @@ I think you meant Sedona, Arizona.
 Yes.
 
 [02:35:23] Art Bell:  
-Okay. Yeah.
+Okay.
 
-[02:35:24] Albert Taylor:  
-So I'm not sure if a geographical location does or does not have an effect on it because I have been able to have experiences and have had students who've had experiences irregardless of geographical location. So I don't really know about that part.
+[02:35:23] Albert Taylor:  
+Yeah. So I'm not sure if a geographical location does or does not have an effect on it because I have been able to have experiences and have had students who've had experiences irregardless of geographical location. So I don't really know about that part.
 
 [02:35:39] Art Bell:  
 All right, east of the Rockies, you're on the air with Albert Taylor. Good morning.

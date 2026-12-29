@@ -636,8 +636,8 @@ I don't think so. No.
 [00:49:29] Art Bell:  
 Good. That's nice to hear.
 
-[00:49:31] Dean Radin:  
-Yeah, we're dealing with phenomena that have been around since the beginning of humanity. I'm reasonably sure that all major governments are tracking research in this area, because the moment somebody gets a breakthrough, that's a major threat. But I don't think that there's very much secret government research going on at the moment.
+[00:49:29] Dean Radin:  
+I think- no, we're- Yeah. No, we're dealing with phenomena that have been around since the beginning of humanity. I'm reasonably sure that all major governments are tracking research in this area, because the moment somebody gets a breakthrough, that's a major threat. But I don't think that there's very much secret government research going on at the moment.
 
 [00:49:53] Art Bell:  
 Okay, actually, if a human, this is pure speculation, but I think it's good speculation. If I developed a superpower, and I could influence others or influence things, if I could set this pencil on end and knock it over with my mind, I'll tell you, Doctor. I don't think I'd tell a soul. I wouldn't tell anybody because, number one, people like yourself, well, no, you're a good guy. Other people like yourself would get me and dissect me quickly, and or other human beings. Once they found out I really could do what I claimed I could do, would hate my guts. And I might seem like a novelty at first, but if I could do things that other people couldn't do, they would hate me eventually.

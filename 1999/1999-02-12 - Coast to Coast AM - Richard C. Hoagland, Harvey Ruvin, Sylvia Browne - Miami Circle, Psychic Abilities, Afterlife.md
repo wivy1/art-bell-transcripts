@@ -1341,7 +1341,13 @@ That's right.
 And believe me, he's not scared of taxes. So he could say that to them, but I couldn't say that to them, Sylvia. I've never been there. I've never had this experience. I'm not so sure that I could sit and counsel a person about to take their last breath and tell them that they're not that there's not a chance they may not exist on the last breath. And so
 
 [02:11:05] Sylvia Browne:  
-Right, and that's why I think you shouldn't do it because you see that just shows that you would not be a hypocrite to do that.
+Right, and that's why I think you shouldn't do it because you see that just shows
+
+[02:11:08] Art Bell:  
+Right.
+
+[02:11:08] Sylvia Browne:  
+that you would not be a hypocrite to do that.
 
 [02:11:10] Art Bell:  
 Right.
@@ -1395,7 +1401,13 @@ And I've seen you talk before about everybody having their own guardian angel.
 That's right.
 
 [02:12:33] Caller 7:  
-To help you out, and I was wondering if you could explain how you could reach that guardian angel and get that help when you need to.
+To help you out.
+
+[02:12:34] Sylvia Browne:  
+Yeah.
+
+[02:12:34] Caller 7:  
+And I was wondering if you could explain how you could reach that guardian angel and get that help when you need to.
 
 [02:12:40] Sylvia Browne:  
 Well, you know, it really isn't that hard. I think everybody makes everything so hard, whether it's religion or whatever, I've always believed that the road to spirituality is love God, do good, and then shut up and go home. The same thing with the guide. Just say to, you know, the guide, I know that you're there. You know, it's very much like the old prayer. You know, angel of God, my guardian dear. You know, the Catholic prayer. Just say, look. I say when I'm in trouble, get your tail in here. I say to God, anybody that's not busy, get them in here. But everyone has their own special angel as well as a guide who has lived a life on Earth that did make a contract with you before you came down. It would be no different than if Art and I were standing on the other side and Art said, Sylvia, I've got to go down into that hellhole again, and would you watch out for me? And I said, you got it. So Art comes down, and then I'm his guide. But then, aside from that, there's a different phylum of angels, which never have to come to Earth and live life. But they're beautiful beings that protect us.
@@ -2405,7 +2417,7 @@ I have always stayed away from 900 lines only because of the public perception o
 Well, and I think those of us, and I will include her too, that are trying to do a good job, it sort of diminishes us, you know. It really it makes it very. I don't know. It just seems to be so taking a gift that I really believe is from God, and that you have to. Let's I hate the word channel, but let's say infuse.
 
 [03:29:54] Art Bell:  
-I don't like the word channel either, by the way. Something that has always, as with the 900 numbers,
+I don't like the word channel either, by the way. Something that has always, as with the 900 numbers, not-
 
 [03:30:01] Sylvia Browne:  
 I don't like that.

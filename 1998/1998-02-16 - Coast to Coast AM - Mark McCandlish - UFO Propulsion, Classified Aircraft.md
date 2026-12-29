@@ -146,10 +146,10 @@ You see, my problem is I can't draw. I draw stick people, you know. So I need so
 Well, I'd love to, Art.
 
 [00:26:54] Art Bell:  
-All right, good.
+All right, good. All right, so-
 
 [00:26:54] Mark McCandlish:  
-All right, so I'll be your composite sketch artist.
+I'll be your composite sketch artist.
 
 [00:26:55] Art Bell:  
 Yeah, there you go. I've never seen it since. The question is, what do you know is or is not currently going on out at Area 51?
@@ -1067,7 +1067,7 @@ I do have, however, I am willing to put together a reading list of the many tech
 Please.
 
 [02:02:55] Mark McCandlish:  
-Okay. It's Mark McCandlish, 2205 Drive, number 158, in Redding, California, 96002. Now there are a number of people who I've lost track of that I've corresponded with in the past that I'd like to reestablish contact with, and if they're listening, I'd like to talk to them again. And, Art, once again, I'd like to say it's been a real honor and a pleasure to be on your program. I only wish we'd had more time.
+Okay. It's Mark McCandlish, 2205 Hilltop Drive, number 158, in Redding, California, 96002. Now there are a number of people who I've lost track of that I've corresponded with in the past that I'd like to reestablish contact with, and if they're listening, I'd like to talk to them again. And, Art, once again, I'd like to say it's been a real honor and a pleasure to be on your program. I only wish we'd had more time.
 
 [02:03:26] Art Bell:  
 Well, we do have more time. We have an hour. I just I wanted to get that information. Oh, I wanted to get that information out before we finished up this hour.
@@ -1634,16 +1634,28 @@ Well, it's all pretty technical, but the coils that were described on the vehicl
 Okay, that makes sense.
 
 [02:36:31] Mark McCandlish:  
-Now you know this may in fact be the component that he is trying to suggest would have to be there. Yeah.
+Now you know this may in fact be the component that he is trying to-
+
+[02:36:38] Art Bell:  
+Suggest would have to be there.
+
+[02:36:39] Mark McCandlish:  
+Suggest would have to be there, yeah.
 
 [02:36:41] Art Bell:  
-Yeah. Okay, I've got you. Wildcard line, you're on the air with Mark McCandlish. Oh, hello.
+Yeah. Okay, I've got you. Wildcard line, you're on the air with Mark McCandlish. Hello.
 
 [02:36:45] Caller 12:  
-Calling from Spokane.
+Oh, hello. Calling from Spokane.
 
 [02:36:47] Art Bell:  
-Yes, sir. KGA.
+Yes, sir.
+
+[02:36:47] Caller 12:  
+KGA.
+
+[02:36:48] Art Bell:  
+KGA.
 
 [02:36:50] Caller 12:  
 In 1908, in Tunguska, there was a explosion that destroyed 1,000 square miles. I wanted to know if you thought possibly that could have been Tesla experimenting with his version of this EMP thing.
@@ -1697,7 +1709,13 @@ All right, West of the Rockies, you're on the air with Mark McCandlish. Good mor
 Yeah, hi, Art. Mark.
 
 [02:41:25] Art Bell:  
-Hi. Where are you, sir?
+Hi.
+
+[02:41:25] Mark McCandlish:  
+Yes.
+
+[02:41:25] Art Bell:  
+Where are you, sir?
 
 [02:41:27] Caller 14:  
 I'm doing fine.

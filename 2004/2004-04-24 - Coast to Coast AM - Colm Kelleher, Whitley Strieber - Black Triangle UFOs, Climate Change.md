@@ -1054,7 +1054,7 @@ Beyond the obvious in terms of that there it is be it is not just simply a hallu
 Okay.
 
 [02:15:02] Colm Kelleher:  
-There is a, obviously, there's a long tradition in the Native American traditions that do associate these objects, especially orbs and orbs of light, with the afterlife, and that, you know, the particular ranch up in Utah was host to numerous different types of orbs.
+There is a, obviously, there's a long tradition in the Native American traditions that do associate these objects, especially orbs and orbs of light, with the afterlife, and that, you know, the particular ranch up in Utah was host to numerous different types of orbs. Blue orbs.
 
 [02:15:23] Art Bell:  
 Oh no, I didn't. I hadn't heard that.
@@ -1063,7 +1063,13 @@ Oh no, I didn't. I hadn't heard that.
 White orbs. Yeah. There's a long many many different traditions in the Native American culture associate those orbs with the souls of the dead.
 
 [02:15:41] Art Bell:  
-Yes. Yes. So and then there's time travel. I mean, there's every reason. It doesn't take a great imaginative mind to think that, well, one day time travel may well be invented. That day could be far into the future because it takes a very great deal of power, we think, to accomplish it, but it might be done. And if so, then there's every reason to believe that we could be visited by people, say, from our future. It's not so unreasonable.
+Yes. Yes.
+
+[02:15:42] Colm Kelleher:  
+So-
+
+[02:15:43] Art Bell:  
+So and then there's time travel. I mean, there's every reason. It doesn't take a great imaginative mind to think that, well, one day time travel may well be invented. That day could be far into the future because it takes a very great deal of power, we think, to accomplish it, but it might be done. And if so, then there's every reason to believe that we could be visited by people, say, from our future. It's not so unreasonable.
 
 [02:16:16] Colm Kelleher:  
 That's- yeah. From what I know, the physics of time travel is getting more mainstream all the time.

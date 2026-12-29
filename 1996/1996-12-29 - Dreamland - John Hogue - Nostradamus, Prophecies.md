@@ -415,10 +415,16 @@ I think yes. It's really a question back to the mice and men syndrome. It's like
 Well, again, I really think the forest analogy is the best one. You keep putting out little fires, you keep putting them out, putting putting them out, and it's not a matter of when there's going to be a big tragic fire. Whether there's going to be one, it's a matter of when. There's going to be one. We see it year after year after year after year in the forest areas of the West and the Northwest.
 
 [00:49:54] John Hogue:  
-And to use your metaphor, there have been Forest Service people who have seen this problem and are now beginning to do control burns where they do burn a lot of the undergrowth in large-scale burnings. It is true. I'm a bush fireman myself, and it and you see that happening now. It is true,
+And to use your metaphor, there have been Forest Service people who have seen this problem and are now beginning to do control burns where they do burn a lot of the undergrowth in large-scale burnings.
 
-[00:50:13] Art Bell:  
-But they're still the minority.
+[00:50:08] Art Bell:  
+It is true.
+
+[00:50:08] John Hogue:  
+I mean, I used to be a bush fireman myself, and it- and you see that happening now. So-
+
+[00:50:12] Art Bell:  
+It- it is true, but they're still the minority.
 
 [00:50:15] John Hogue:  
 But you know it is true. And the way I look at it is that we're on an uphill battle. It's like the mountain peak is still way above us. But I celebrate every step that I can take towards it.
@@ -935,7 +941,19 @@ Well, I thought that referred to spaceship.
 Well, it can, however, it can refer to locusts. It can refer to locust plague. It can refer to Huey helicopters. It can refer to Apache helicopters who really look like locusts. It's one has to keep all the potentials open, so that when something does come that stirs you, then you might see it. You know, you might recognize what the prophecy means.
 
 [01:27:09] Art Bell:  
-John, are you sure that the Chernobyl or Wormwood prophecy is yet totally fulfilled? I ask that because 60 Minutes and lots of other credible organizations have recently done stories on the deteriorating sarcophagus that was placed over Chernobyl. Yeah. It's cracking. Yeah. It's beginning to leak, and they're concerned about an explosion.
+John, are you sure that the Chernobyl or Wormwood prophecy is yet totally fulfilled? I ask that because 60 Minutes and lots of other credible organizations have recently done stories on the deteriorating sarcophagus that was placed over Chernobyl.
+
+[01:27:28] John Hogue:  
+Yeah.
+
+[01:27:28] Art Bell:  
+It's cracking.
+
+[01:27:29] John Hogue:  
+Yeah.
+
+[01:27:29] Art Bell:  
+It's beginning to leak, and they're concerned about an explosion.
 
 [01:27:34] John Hogue:  
 I wish they would talk about another important point of the IAEA. Maybe we can tell everybody about this. That most there are 10 to 11 Chernobyl-style reactors.
