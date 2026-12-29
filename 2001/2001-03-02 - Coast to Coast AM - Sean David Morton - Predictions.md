@@ -1655,7 +1655,13 @@ If we make the choice to live more in tune with the Earth, then they believe tha
 All right, Sean, east of the Rockies, you're on the air with Sean David Morton. Hi.
 
 [02:38:35] Caller 6:  
-Hello. Hi. What a wonderful privilege. Can you tell me if you feel that the big one isn't going to happen in California? The earthquake isn't going to happen until 2010. Can you tell me what you see for Hawaii and the Illinois region in the way of weather and earthquakes and tornadoes, etc.?
+Hello.
+
+[02:38:36] Art Bell:  
+Hi.
+
+[02:38:36] Caller 6:  
+What a - what an honor and privilege. Can you tell me if you feel that the big one isn't going to happen in California? The earthquake isn't going to happen until 2010. Can you tell me what you see for Hawaii and the Illinois region in the way of weather and earthquakes and tornadoes, etc.?
 
 [02:38:56] Art Bell:  
 I take it you're in Illinois. You must be in Illinois.

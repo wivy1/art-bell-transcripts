@@ -1082,7 +1082,13 @@ Yeah, I know. I was in Newark. I saw them go out.
 Yep. So you know, if it's really cold and the lights are out for a day or so, you know, things will get back to normal. But if the airport shut down, the hospitals are closed, the subway stop, et cetera, et cetera, et cetera, for more than a few days, and whether it's New York or Boston or Minneapolis, I think you're going to be facing some really severe social problems. People are going to get hungry. People are going to be cold. People are not going to be able to flush their toilets. I mean, you know, it just goes on and on.
 
 [01:51:44] Art Bell:  
-Going to be in bad tempers, huh? I never even thought about the toilets. My God, not alone. That's an ugly thought. West of the Rockies, you're on the air with Ed Yourdon and Art Bell. Hello. Hello. Yes, hi. Where are you?
+Going to be in bad tempers, huh? I never even thought about the toilets. My God, not alone. That's an ugly thought. West of the Rockies, you're on the air with Ed Yourdon and Art Bell. Hello.
+
+[01:51:54] Caller 2:  
+Hello?
+
+[01:51:55] Art Bell:  
+Yes, hi. Where are you?
 
 [01:51:57] Caller 2:  
 Oh, hi. I'm in Sacramento.

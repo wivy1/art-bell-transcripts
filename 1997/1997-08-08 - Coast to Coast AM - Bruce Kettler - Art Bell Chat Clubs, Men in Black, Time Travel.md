@@ -711,10 +711,10 @@ It was not from Lanulos. It was someone from another solar system that had no bu
 Ah, in other words, an infusion of some technology was all right, but it was beginning to occur too quickly.
 
 [00:47:38] Caller 5:  
-Yes, and then they got the idea. The
+Yes, and then they got the idea.
 
 [00:47:41] Art Bell:  
-Men in black.
+The men in black.
 
 [00:47:41] Caller 5:  
 Well, we want to recreate the Roman Empire in the modern world on Earth, but we need it to be precisely correct. And then somebody got to thinking. They got the great idea. Why don't we scratch Rome, redo Atlantis? Atlantis had technology, so why don't we just make America like Atlantis then? And that's what they've been doing very hard, and one humorous note and was what Teddy Roosevelt did in 1898. You'll recall Teddy Roosevelt and the Rough Riders going to Cuba in 1898.
@@ -2618,13 +2618,25 @@ Exactly.
 And that's all it takes in most cases, huh?
 
 [02:03:24] Caller 19:  
-In most cases, and then another thing we do is, I mean, once the evidence is gone, how are you going to prove it's one against the other? Okay.
+In most cases, and then another thing we do is, I mean, once the evidence is gone,
+
+[02:03:27] Art Bell:  
+Yes.
+
+[02:03:28] Caller 19:  
+How are you going to prove it's one against the other? Okay.
 
 [02:03:32] Art Bell:  
 My word against yours.
 
 [02:03:33] Caller 19:  
-That's right. God, it's insidious stuff. I mean, the media.
+That's right.
+
+[02:03:35] Art Bell:  
+God, it's insidious stuff.
+
+[02:03:35] Caller 19:  
+And, I mean, the media.
 
 [02:03:37] Art Bell:  
 Listen, I've got to go.

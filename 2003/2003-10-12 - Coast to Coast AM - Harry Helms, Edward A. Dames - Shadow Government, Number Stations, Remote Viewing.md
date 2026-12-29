@@ -44,7 +44,13 @@ Yes, they should, but it should be done in accordance with established constitut
 But if we had a nuclear attack, Harry, isn't the Constitution temporarily out the window?
 
 [00:09:32] Harry Helms:  
-The plans that could be made to accommodate it could be made in accordance with the Constitution, and the problem is that some of these powers could be activated for some very dubious national emergency. For example, you might remember President Nixon imposed wage and price controls in the '70s and declared a national emergency. The problem is that it is the president who decides what is and what is not a national emergency. So the president could, by signing the appropriate executive order, in effect rule like a czar for, say, a period of up to six months before Congress could overrule him.
+The plans that could be made to accommodate it could be made in accordance with the Constitution, and the problem is that some of these powers could be activated for some very dubious national emergency. For example, you might remember President Nixon imposed wage and price controls in the '70s
+
+[00:09:53] Art Bell:  
+Yes.
+
+[00:09:54] Harry Helms:  
+And declared a national emergency. The problem is that it is the president who decides what is and what is not a national emergency. So the president could, by signing the appropriate executive order, in effect rule like a czar for, say, a period of up to six months before Congress could overrule him.
 
 [00:10:17] Art Bell:  
 Do you think that this power? Well, you have no way of knowing, of course, whether it will be used inappropriately. But that's obviously your concern.
@@ -355,10 +361,10 @@ And had gotten zero in the way of results or satisfaction.
 So you believe that this was not Cuban? Obviously, you believe this was in the United States, do you think it was being done by an arm of one of our governments?
 
 [00:25:36] Harry Helms:  
-Well, here's how it gets even better, Art. You're probably familiar with the principle of the directional AM loop antenna, which lets you reject stations from certain directions and get some rough direction finding on the direction find
+Well, here's how it gets even better, Art. You're probably familiar with the principle of the directional AM loop antenna, which lets you reject stations from certain directions and get some rough direction finding on the location.
 
 [00:25:53] Art Bell:  
-Or or pick up stations you want to pick up while rejecting the others, or pick up the rejected. And yes, uh huh.
+Direction find or pick up stations you want to pick up while rejecting the others, or pick up the rejected. And yes, uh huh.
 
 [00:26:00] Harry Helms:  
 The signal was coming from apparently a location right in the middle of the Nevada Test Site.
@@ -407,8 +413,11 @@ In the Las Vegas area.
 [00:27:42] Harry Helms:  
 Ah. So
 
+[00:27:43] Art Bell:  
+Hmm.
+
 [00:27:45] Harry Helms:  
-Well, one of the chief engineers.
+Well, one of the chief engineers-
 
 [00:27:46] Art Bell:  
 You know, you know what, Harry? I don't know if I buy that. A pirate to create that strong a signal.
@@ -936,7 +945,13 @@ To reach Art Bell in the Kingdom of Nye, from West of the Rockies, dial 1-800-61
 You know, come to think of it, over the years I've interviewed every single remote viewer out there. Any note or distinction, and there is one thing that I note about all of them that I'll ask Ed about in a moment. No doubt about it. Over the years, I have interviewed the inner circle of the very best of the remote viewers in all the world, and when I bring up Ed, some of the topics that you and I have discussed in the fields we will plow tonight, they don't put you down. They don't say anything bad. In fact, Ed, they won't say anything at all. They actually refuse. If you bring up topics like the existence of God or the devil or Lucifer or extraterrestrials or anything of that venue, anything of that sort, they don't want to talk about it. Why is that?
 
 [01:07:14] Edward A. Dames:  
-Well, it's I when I started out when I broke the news of the existence of this project to the public in 1990, I started it out as a business. My first few years, it was as a consulting firm, scientific consulting firm to business, Fortune 500 companies, and it's pretty hard. You're going to get the business thrown out, the baby with the bathwater. If you start instead of talking about deep space propulsion projects and which of your hydrogen-based automobile power plant projects are going to fail, that kind of thing, that's one thing. But to all of a sudden start talking to your client about angels, extraterrestrials, and other dimensional intelligences and those kinds of things, you're going to lose some work and you're going to lose some credibility because you pushed beyond the envelope.
+Well, it's I when I started out when I broke the news of the existence of this project to the public in 1990, I started it out as a business. My first few years, it was as a consulting firm, scientific consulting firm to business,
+
+[01:07:36] Art Bell:  
+Yes.
+
+[01:07:36] Edward A. Dames:  
+Fortune 500 companies, and it's pretty hard. You're going to get the business thrown out, the baby with the bathwater. If you start instead of talking about deep space propulsion projects and which of your hydrogen-based automobile power plant projects are going to fail, that kind of thing, that's one thing. But to all of a sudden start talking to your client about angels, extraterrestrials, and other dimensional intelligences and those kinds of things, you're going to lose some work and you're going to lose some credibility because you pushed beyond the envelope.
 
 [01:08:14] Art Bell:  
 That's true. I mean, so you're really not stepping on any toes other than your own when you do that, right?
@@ -1561,7 +1576,13 @@ It, yes, sir.
 Well, they're going to use one or two. They're upping the level of nuclear blackmail now.
 
 [01:52:38] Art Bell:  
-Well, did you? Yes, but did you set a timetable? Is what I'm asking. Did you say that very shortly after the war in Iraq got underway, that they would use one on a show that you did not do with me?
+Well, did you-
+
+[01:52:38] Edward A. Dames:  
+They're not getting what-
+
+[01:52:39] Art Bell:  
+Yes, but did you set a timetable? Is what I'm asking. Did you say that very shortly after the war in Iraq got underway, that they would use one on a show that you did not do with me?
 
 [01:52:50] Edward A. Dames:  
 Yeah. Yes. What I said was that it appears that they're going to wait until the U.S. commits a whole lot of forces overseas before they use one.
@@ -1633,8 +1654,18 @@ Yes.
 Aaron Eckhart, the star. I had to train for the movie that I'm in, Suspect Zero.
 
 [02:00:21] Art Bell:  
-You're hearing. Oh, really?
+Hey, you're kidding.
 
+[02:00:21] Edward A. Dames:  
+He's the star of that movie too.
+
+[02:00:22] Art Bell:  
+Oh, really?
+
+[02:00:23] Edward A. Dames:  
+Mm-hmm. He and Ben Kingsley.
+
+[02:00:24] Art Bell:  
 I thought it was quite good, quite a good piece of science fiction. But I mean, the dynamics, the science behind that, pretty fair in the movie. I'd judge it, and pretty good movie at that. So anyway, are you suggesting that something will go wacky with our magnetic field and open us to something of that sort, or that there's going to be such a large shot from the sun, such a disturbance that our magnetic field simply won't save us?
 
 [02:00:50] Edward A. Dames:  
@@ -2097,7 +2128,7 @@ Nevertheless, though, if I assume that
 I assume that the buying gold is one way out, but if you buy gold, you know, and you have to go to the gas pump, how do you buy gas? What do you do to buy gas? So there's some practical issues there too. You go to the bank with your gold, you know, and the banks are closed.
 
 [02:33:01] Art Bell:  
-But Ed, if you have a good idea of what precipitates the collapse, then by extension, you should perhaps have some ideas about how you'd protect yourself against the effects of it.
+But Ed, if you have a good idea of what precipitates the collapse, then by extension, you should perhaps have some ideas about how you'd protect yourself against the effects of it. Or maybe not. Maybe not.
 
 [02:33:11] Edward A. Dames:  
 I can only speak personally. Art, I can only speak of myself personally. What I would do, and I don't think I would like to say what that is on the air. It might be viewed as not too patriotic.
@@ -2305,7 +2336,7 @@ Yeah, yeah.
 I mean, I experienced some things about...
 
 [02:43:41] Edward A. Dames:  
-There... A lot of these abductions, for instance, the gentleman that was Art's guest
+There... What are these... A lot of these abductions, for instance, the gentleman that was Art's guest
 
 [02:43:48] Art Bell:  
 Mm.

@@ -1103,7 +1103,13 @@ Okay, Steve, KFMB, of course. Get into that phone and yell at us because you're 
 Okay, I am very disappointed at the fact that you aren't being broadcast out here in the weekends.
 
 [01:42:38] Art Bell:  
-Well, that will change. There are two things that will change with KFMB. One is that they will begin the weekend broadcasts, uh huh. Probably by the end of the month, and the other is that they will begin carrying Dreamland at the end of the month. So
+Well, that will change. There are two things that will change with KFMB. One is that they will begin the weekend broadcasts.
+
+[01:42:45] Caller 10 (Steve):  
+Uh-huh.
+
+[01:42:46] Art Bell:  
+Probably by the end of the month, and the other is that they will begin carrying Dreamland at the end of the month. So
 
 [01:42:53] Caller 10 (Steve):  
 Very well. One comment on this Iraqi thing.
@@ -2048,10 +2054,16 @@ There are some who think that was Tesla's doing.
 Yeah, that was a pretty interesting little.
 
 [02:30:09] Art Bell:  
-It was either that or something from space. It was
+It was either that or something from space. Kaboom.
 
-[02:30:12] Caller 22:  
-An interesting little story they had on there talking about him.
+[02:30:11] Caller 22:  
+It was an interesting little story they had on there
+
+[02:30:13] Art Bell:  
+Uh-huh.
+
+[02:30:13] Caller 22:  
+talking about him.
 
 [02:30:15] Art Bell:  
 I appreciate the call, sir. Thank you. Yes, Nikola Tesla, very interesting individual. We've done quite a few shows on Tesla. Snake, go to bed with the snake. Stupid. Qualifies as one of the dumber things that I've heard anybody do. You know, I'm still not over it. I got so wrapped up in this story yesterday. I mean, utterly wrapped up, completely absorbed, totally gone, that I blew off the primary. I blew it off. I sat here thinking briefly that primary day was today. I mean, now that it's after midnight today, and I'm wrong. It was yesterday. It's too late. It's gone. My chance is gone. Sure sign of a junkie. You don't even know what else is going on around you. I I really, when something like this happens, I really do become a total news junkie. Even to the point where I'll sit there and watch CNN's repetitive reports again and again. A wild card line. You're on the air. Hello.
@@ -2702,10 +2714,10 @@ Simple questions like, "Have you eaten paint chips when you were a child?" Stand
 Now I can't remember. Can you remember whether you ate paint chips or not?
 
 [03:04:29] Caller 32:  
-I
+No.
 
 [03:04:30] Art Bell:  
-Remember that I ate erasers. I mean, didn't you eat a few erasers when you were a kid?
+I remember that I ate erasers. I mean, didn't you eat a few erasers when you were a kid?
 
 [03:04:36] Caller 32:  
 No, I was a good guy.
@@ -2732,7 +2744,7 @@ And secret of your success.
 Or an explanation of my weirdness. Well,
 
 [03:04:52] Caller 32:  
-Sir, I do enjoy the show. It's sometimes aggravating with some of the people who call in believe that Democrats are the party of family values and stuff. But it helps pass the night away.
+Sir, I do enjoy the show. It's sometimes aggravating with some of the people who call in believe that Democrats are the party of family values and stuff. But it helps pass the night away when you-
 
 [03:05:05] Art Bell:  
 Wait, wait a minute. You're not saying Democrats are not the party of family values, are you?

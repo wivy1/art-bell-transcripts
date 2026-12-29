@@ -382,7 +382,7 @@ Well, there goes even tea time at the Baumanns for you,
 Robert, you've been awfully quiet.
 
 [00:30:01] Art Bell:  
-Yeah, this is some collision story.
+Yeah, this is some collision story. Holy moly.
 
 [00:30:04] Robert Ghost Wolf:  
 Well, you know, there's all these things that we're talking about, which people have to keep sending those faxes in. We have to keep the light on.
@@ -961,7 +961,13 @@ All right. Both in that movie, which was astounding, I thought.
 Oh, it's magnificent.
 
 [01:06:17] Art Bell:  
-And in the story that young lady told the other morning, Dan, maybe it's true that you that people die, and they in effect judge themselves, and in effect condemn themselves to hell. In other words, they cannot forgive themselves, and so they place themselves in that horrible place and they keep themselves there.
+And in the story that young lady told the other morning, Dan, maybe it's true that you that people die, and they in effect judge themselves, and in effect condemn themselves to hell. In other words, they cannot forgive themselves, and so they-
+
+[01:06:38] Dannion Brinkley:  
+I can accept that.
+
+[01:06:39] Art Bell:  
+They place themselves in that horrible place and they keep themselves there.
 
 [01:06:44] Dannion Brinkley:  
 See, I know that's possible. After when you passed into the Crystal City, when I began to move toward these cities, like seeing Denver from the desert, you know, like going into Denver, they were beautiful cities and they were lighted. They were like built of glass. As I moved into these places, and I began to expand outward. Before I had the visions, I was really aware that there were multi levels and multi dimensions, and that I could live in simultaneous thought patterns and places.
@@ -1150,7 +1156,13 @@ In the modern world, the most famous dead guy around, Dannion Brinkley. He's a v
 I don't know.
 
 [01:21:21] Art Bell:  
-He gets taller. I told that one to my lawyer earlier today, and this long silence on the phone, and he told me one. Anyway, listen, back to serious stuff here. I said when I was coming in a little while ago, I was coming into this hour. I said, "It's hard to be around you for extended periods of time, and I think it's hard for you to be around people for extended periods."
+He gets taller. I told that one to my lawyer earlier today, and-
+
+[01:21:29] Dannion Brinkley:  
+That's funny.
+
+[01:21:30] Art Bell:  
+This long silence on the phone, and he told me one. Anyway, listen, back to serious stuff here. I said when I was coming in a little while ago, I was coming into this hour. I said, "It's hard to be around you for extended periods of time, and I think it's hard for you to be around people for extended periods."
 
 [01:21:49] Dannion Brinkley:  
 Oh yeah, I mean, I have a, you know, Art. There's a lot of things about the spiritual nature of ourselves, and especially the intuitive part about it. I pick up so much about people, and you know, and I am intense, but because look what runs through me, you know, when you get literally electrocuted, and I guess I've had that kind of intensity, but I am so much aware and cognizant of things going on, like

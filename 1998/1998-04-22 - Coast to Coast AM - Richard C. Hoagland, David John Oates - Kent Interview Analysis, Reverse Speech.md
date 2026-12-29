@@ -41,13 +41,13 @@ Yeah, it appeared to be pretty genuine. Yeah, it had subtle things to it that ma
 All right.
 
 [00:06:02] Richard C. Hoagland:  
-So after you went ahead and put him on the air and did the interview, I called him at the motel where he was, which was
+So after you went ahead and put him on the air and did the interview, I called him at the motel where he was, which was Ohio at that time.
 
 [00:06:13] Art Bell:  
-Ohio at that time.
+That's right.
 
 [00:06:14] Richard C. Hoagland:  
-That's right. And we probably talked for about 30 minutes. Linda had interviewed him or talked to him in the previous two hours. It took me a long time to get through because he was on the phone with her.
+And we probably talked for about 30 minutes. Linda had interviewed him or talked to him in the previous two hours. It took me a long time to get through because he was on the phone with her.
 
 [00:06:24] Art Bell:  
 Right.

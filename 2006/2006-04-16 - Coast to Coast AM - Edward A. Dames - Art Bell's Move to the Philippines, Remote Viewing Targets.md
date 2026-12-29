@@ -167,10 +167,10 @@ I see.
 And when I saw the videotape of their wedding, and I saw this woman who was just so angelic and beautiful, and had a heart as big as the moon, and loves me more than a thousand women could love me, I said, "This is the woman for me. I just hope she'll take me."
 
 [00:24:51] Art Bell:  
-Well, I'm glad she did, sir, and I'm happy for you. It is, and I guess we didn't get into it enough. But there is just a gigantic. It's as though you're going. The only way I can think to put it is, it's like you're going into another dimension. And I just don't mean the senses now, but in terms of the cultural differences, they're very drastic. Filipinos are very close family-wise. Family is everything. When you marry a Filipina, you really marry the family. Do a little reading. There's really no way in short moments or even longer moments to explain it all. Wildcard line, you're on the air.
+Well, I'm glad she did, sir, and I'm happy for you. It is, and I guess we didn't get into it enough. But there is just a gigantic. It's as though you're going. The only way I can think to put it is, it's like you're going into another dimension. And I just don't mean the senses now, but in terms of the cultural differences, they're very drastic. Filipinos are very close family-wise. Family is everything. When you marry a Filipina, you really marry the family. Do a little reading. There's really no way in short moments or even longer moments to explain it all. Wildcard line, you're on the air. Hi.
 
 [00:25:29] Caller 4:  
-Hi. Hey, Art, how you doing? I want to congratulate you.
+Hey, Art, how you doing? I want to congratulate you.
 
 [00:25:31] Art Bell:  
 Thank you.
@@ -209,10 +209,10 @@ I may do that eventually, but I'm going to begin with a condo for a lot of pract
 Okay. Can you tell us what the personalities are like of the people? Over all the years of Imelda Marcos and all those. I mean, if there's a disagreement, there's a disagreement.
 
 [00:26:37] Art Bell:  
-Okay. I. You know, I can try. This is what I've been trying to do: is impart to you the cultural differences, and it's not easy. You can do some reading on the net and sort of catch up on it, but it's very drastically different. They still have bridges. I went sailing under the Marcos Bridge, for example. And while he was a dictator, many people in the Philippines feel still feel that that Marcos was an okay guy, and not everything he did was bad. He created a great deal of infrastructure. For those of you who are cell phone fanatics, they're actually ahead of us over there. They've got 3G deployed all over the country, even even the most remote province you could go to, way out in the middle of nowhere. You've got 3G technology, and I guess they've done that because they sort of waited and deployed all their technology a little later than we did. We put a lot of copper up east of the Rockies. You're on the air.
+Okay. I. You know, I can try. This is what I've been trying to do: is impart to you the cultural differences, and it's not easy. You can do some reading on the net and sort of catch up on it, but it's very drastically different. They still have bridges. I went sailing under the Marcos Bridge, for example. And while he was a dictator, many people in the Philippines feel still feel that that Marcos was an okay guy, and not everything he did was bad. He created a great deal of infrastructure. For those of you who are cell phone fanatics, they're actually ahead of us over there. They've got 3G deployed all over the country, even even the most remote province you could go to, way out in the middle of nowhere. You've got 3G technology, and I guess they've done that because they sort of waited and deployed all their technology a little later than we did. We put a lot of copper up. East of the Rockies. You're on the air. Hi.
 
 [00:27:34] Caller 5:  
-Hi. Hello.
+Hello.
 
 [00:27:34] Art Bell:  
 Hello.
@@ -443,10 +443,10 @@ Oh.
 And I remember that because in my mind I think that he waited for me to come home before he let go.
 
 [00:35:09] Art Bell:  
-Clearly, yeah. I'll tell you our pets. It's the toughest part of this whole thing. Everything else is just stuff, as I said a little earlier. It's just stuff, but my cats have been part of my life as children, so I'm trying to do the right thing. And in the case of my wild guy, Comet, he would not stand up. It looks like there may be a 30-day quarantine. He wouldn't stand up to that. It, he just wouldn't. It would be so wrong to try and take him. And Dusty, you know, I think I'm at a kind of a limit. I'm going to take my. I'm two two of my cats. That would be about the best I can do in the kind of setting I'm going to be in, but Yeti and Abby doze have no idea what's coming up for them. Perhaps quarantine, perhaps not. As I said, research on the web shows about half the time there is no quarantine. The other half of the time, it looks like there is quarantine. And I have their shot records all set and ready to go. We'll see. That's about in the condo kind of environment I'm going to be in. That's about the most I can manage is two. Wild card line, you're on the air.
+Clearly, yeah. I'll tell you our pets. It's the toughest part of this whole thing. Everything else is just stuff, as I said a little earlier. It's just stuff, but my cats have been part of my life as children, so I'm trying to do the right thing. And in the case of my wild guy, Comet, he would not stand up. It looks like there may be a 30-day quarantine. He wouldn't stand up to that. It, he just wouldn't. It would be so wrong to try and take him. And Dusty, you know, I think I'm at a kind of a limit. I'm going to take my. I'm two two of my cats. That would be about the best I can do in the kind of setting I'm going to be in, but Yeti and Abby doze have no idea what's coming up for them. Perhaps quarantine, perhaps not. As I said, research on the web shows about half the time there is no quarantine. The other half of the time, it looks like there is quarantine. And I have their shot records all set and ready to go. We'll see. That's about in the condo kind of environment I'm going to be in. That's about the most I can manage is two. Wild card line, you're on the air. Hi.
 
 [00:36:26] Caller 9:  
-Hi. Hello, Art.
+Hello, Art.
 
 [00:36:27] Art Bell:  
 Yes, sir.

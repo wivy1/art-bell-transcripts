@@ -871,7 +871,7 @@ Well, the projector is not projecting an image. It is not projecting an image. I
 And that that is creation in one of its truest forms, huh?
 
 [01:12:44] Edward A. Dames:  
-Well, it's just no. It's just technology. You grab whatever is present in terms of material and you make something with it. In this case, it's nitrogen, carbon, and oxygen in the Earth's atmosphere. The thing, the stuff is gathered up, put together, solidified like you would like. Think of solid oxygen or solid nitrogen. We have to freeze it.
+Well, it's just no. It's just technology. You grab whatever is present in terms of material and you make something with it. In this case, it's nitrogen, carbon, and oxygen in the Earth's atmosphere. The thing, the stuff is gathered up, put together, solidified like you would like. Think of solid oxygen or solid nitrogen. We have to freeze it. They don't.
 
 [01:13:07] Art Bell:  
 If I could give you a television that worked and let you haul it back to the 1800s, they'd have burned you at the stake. It would be magic. And so maybe there's an analogy there.
@@ -1558,7 +1558,7 @@ You're right.
 And any scenario you could visit, whether it's a meteor hit or a terrorist act, nothing makes sense, and we could find nothing physical. Well, it isn't physical. It's a complete and sudden and utter collapse of the nation's economy, and that's what take that's what they were seeing, and why the nation virtually overnight is gone.
 
 [02:02:08] Art Bell:  
-I wonder how many mourned Rome in the years following its fall. But you are convinced, are you not, that it is the USA? You're.
+I wonder how many mourned Rome in the years following its fall. But you are convinced, are you not, that it is the USA you're speaking of?
 
 [02:02:22] Edward A. Dames:  
 I'm convinced of that, and it took us a lot of work of saying what the heck we can't find anything, and yet what's going down? It's the economy. Economy collapses just virtually overnight, bam, one fell swoop, and that's what takes. That's what they're seeing as taking the country down. Whether or not we pop back up is a different story. But I was saying.
@@ -2077,7 +2077,7 @@ Are starvation, pestilence, and including this. This is what they mean by pestil
 Now, I take it, I guess I don't really even have to imagine, Ed, but this-you spoke of the economic collapse of this great nation, the house of cards. Clearly, this could be or would be a trigger for that. Is that correct?
 
 [02:33:41] Edward A. Dames:  
-No, no, I don't think that this is a minor thing. This collapse of this house is only a couple of the latter-day prophets seeing something. It is not. It doesn't affect people globally. It affects one nation, and then other nations suffer the consequences.
+No, no, I don't think that this is a minor thing. This collapse of this house is only a couple of the latter-day prophets seeing something. It is not. It doesn't affect people globally. It affects one nation, and then other nations suffer the consequences economically.
 
 [02:34:00] Art Bell:  
 You see, I'm looking at it the other way around. In other words, if something like this occurred, certainly it would be economic ruin.

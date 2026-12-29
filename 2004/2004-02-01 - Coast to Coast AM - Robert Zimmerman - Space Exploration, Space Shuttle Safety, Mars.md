@@ -2435,13 +2435,19 @@ I'd be the poet.
 Yeah, East of the Rockies, you're on the air with Robert Zimmerman. Hi.
 
 [02:41:33] Caller 18:  
-Good afternoon.
+Good aft- Good evening.
 
 [02:41:35] Art Bell:  
-Good evening. Morning.
+Morning.
 
 [02:41:35] Caller 18:  
-How are you doing? Good morning. Yes. Mr. Zimmerman, how are you doing?
+How are you doing? Good morning.
+
+[02:41:37] Art Bell:  
+Yes.
+
+[02:41:37] Caller 18:  
+Mr. Zimmerman, how are you doing?
 
 [02:41:38] Robert Zimmerman:  
 Oh, I'm doing great.

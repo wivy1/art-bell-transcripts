@@ -623,13 +623,13 @@ Well, we have precognition.
 Yes, I believe that. I know that.
 
 [00:33:23] Wayne Green:  
-And well, not only know it; it is proven, fairly proven scientifically. There's a book, The Conscious Universe, by Dean Radin, that just demolishes any skeptic. With the
+And well, not only know it; it is proven, fairly proven scientifically. There's a book, The Conscious Universe, by Dean Radin, that just demolishes any skeptic with the mathematics on it.
 
 [00:33:38] Art Bell:  
-Oh, I have no doubt. That's one I can give you firsthand. I've had several cases.
+Oh, I have- Look, I have no doubt. That's one I can give you firsthand. I've had several cases.
 
-[00:33:43] Wayne Green:  
-That explains, or that you know, that brings up the whole question of what the heck time is.
+[00:33:42] Wayne Green:  
+Now, if precognition works, that explains, or that you know, that brings up the whole question of what the heck time is.
 
 [00:33:49] Art Bell:  
 It does. It absolutely does.
@@ -2345,8 +2345,20 @@ Always interested. As a matter of fact, most of the new books that I get are rec
 [01:47:45] Caller 5 (John):  
 Uh-huh. Well, this book-you have to satisfy two requirements for this book. You have to be under 16 years of age, or you have to be over 65.
 
+[01:47:56] Art Bell:  
+Okay.
+
 [01:47:56] Wayne Green:  
-Okay. I qualify at 75. I do. I do. Can't read it. But what is it?
+Okay. I qualify at 75.
+
+[01:47:58] Art Bell:  
+I don't.
+
+[01:47:59] Caller 5 (John):  
+Okay.
+
+[01:47:59] Art Bell:  
+I don't. So I can't read it, but what is it?
 
 [01:48:01] Caller 5 (John):  
 Well, I would recommend this to you, Art, too, and also to Mr. Rich.
@@ -2904,15 +2916,12 @@ No, we can't.
 And yet, but we have scientific proof.
 
 [02:11:47] Art Bell:  
-Okay. Well, I might have said before time existed. Okay. Wildcard line, you're on the air with Wayne Green and Art Bell.
-
-[02:11:56] Art Bell:  
-Hello.
+Okay. Well, I might have said before time existed. Okay. Wildcard line, you're on the air with Wayne Green and Art Bell. Hello.
 
 [02:11:57] Caller 8:  
 Hello. Hello, Wayne.
 
-[02:11:59] Art Bell:  
+[02:11:59] Wayne Green:  
 Hi.
 
 [02:11:59] Caller 8:  

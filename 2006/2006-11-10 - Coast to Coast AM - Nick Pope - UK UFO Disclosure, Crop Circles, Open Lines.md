@@ -609,10 +609,10 @@ Indeed, Nick. Now that you have left government, do you plan to write a book?
 Well, I've written some previous books, but of course, I had to be very careful about what I said. And again, if I write a book in the future, again, I'm still bound by my secrecy oath, so I would have to submit that book to the government for clearance. But I don't rule out at some stage in the future writing a book where I perhaps go just about as far as I can, you know. But it's that would take about a year of my time, and at the moment it's not a priority. But yes, I think I have got some interesting things to say, and I will perhaps return to that issue in the future.
 
 [01:37:19] Art Bell:  
-It very much sounds as though you do. I mean, one question I posed to you about well, if you were not bound by the secrecy, is there anything you could really tell us that would shock us? And basically, you gave us a yes. There really is
+It very much sounds as though you do. I mean, one question I posed to you about well, if you were not bound by the secrecy, is there anything you could really tell us that would shock us? And basically, you gave us a yes. There really is, so-
 
 [01:37:34] Nick Pope:  
-Without a qualified yes. It wasn't a sort of "We have a spaceship in a hangar somewhere" yes, but it was a "Well, I could tell you some things which you'd find interesting, surprising, disturbing, whatever."
+Yes, without- a qualified yes. It wasn't a sort of "We have a spaceship in a hangar somewhere" yes, but it was a "Well, I could tell you some things which you'd find interesting, surprising, disturbing, whatever."
 
 [01:37:48] Art Bell:  
 Huh? And I would think then that if that's true in Britain, it's certainly true, or would be true for the United States as well.
@@ -1392,10 +1392,22 @@ South of me, yeah, I'm in Luzon. Anyway, I have thought for all my life that one
 Yes, exactly. Oh, also I wanted to ask you this too before going to Iraq, Mark. What service was you in in Vietnam?
 
 [02:32:39] Art Bell:  
-Ah, Air Force. I was. Oh yes. I was a flyboy.
+Ah, Air Force. I was a-
 
-[02:32:43] Caller 15 (Kevin):  
-Well, I know.
+[02:32:40] Caller 15 (Kevin):  
+Air Force.
+
+[02:32:41] Art Bell:  
+Oh yes. I was a surgical-
+
+[02:32:42] Caller 15 (Kevin):  
+Oh, you was a flyboy.
+
+[02:32:43] Art Bell:  
+Uh, well-
+
+[02:32:44] Caller 15 (Kevin):  
+And I know-
 
 [02:32:46] Art Bell:  
 Okay, anyway,

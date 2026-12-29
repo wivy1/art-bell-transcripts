@@ -553,10 +553,10 @@ Well, I tend to agree with that.
 Where somebody besides Americans would have seen them.
 
 [00:38:15] Art Bell:  
-Yeah, I do agree with that. I really do agree with that. Actually, now, prior to my sighting, our sighting, I should say, my wife and I have that incredible craft. I mean, it was so close you could have thrown a rock, if you hadn't been in total shock. These kinds of sightings were prolific in Belgium, and then I think we had one of the first ones in the U.S. And following our sighting, there were well, of course, the rest is history. There have been sightings all over the country, thousands of them of these triangles. East of the Rockies. You're on the air.
+Yeah, I do agree with that. I really do agree with that. Actually, now, prior to my sighting, our sighting, I should say, my wife and I have that incredible craft. I mean, it was so close you could have thrown a rock, if you hadn't been in total shock. These kinds of sightings were prolific in Belgium, and then I think we had one of the first ones in the U.S. And following our sighting, there were well, of course, the rest is history. There have been sightings all over the country, thousands of them of these triangles. East of the Rockies. You're on the air. Hello.
 
 [00:38:51] Caller 7 (Jacy):  
-Hello. Hello.
+Hello.
 
 [00:38:52] Art Bell:  
 Hello.

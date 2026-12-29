@@ -455,10 +455,16 @@ Ah, there is a way to escape and reverse the damage that's already done, even if
 20 years.
 
 [00:34:20] Lorraine Day:  
-However, even babies have gotten it, so it can be a very short incubation period. And once the symptoms start, death is usually very rapid within a year or so. Okay, so but the thing is that you can reverse all disease. They say this is 100% fatal, but that's not true.
+However, even babies have gotten it, so it can be a very short incubation period. And once the symptoms start, death is usually very rapid within a year or so. Okay, so but the thing is that you can reverse all disease. They say this is 100% fatal, but that's not true. You can reverse it.
 
 [00:34:42] Art Bell:  
-You can. I know, but I remember the way you reversed your cancer. Right. Incredible story to be sure. But you drank enough carrot juice to turn into a carrot. You turned orange, right?
+I know, but I remember the way you reversed your cancer.
+
+[00:34:46] Lorraine Day:  
+Right.
+
+[00:34:46] Art Bell:  
+Incredible story to be sure. But you drank enough carrot juice to turn into a carrot. You turned orange, right?
 
 [00:34:55] Lorraine Day:  
 Only my palms.

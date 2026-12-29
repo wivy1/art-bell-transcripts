@@ -1631,7 +1631,13 @@ Well, that would be an analogy. There is obviously something going on in mail th
 Well, it documents the force that we're trying to talk about here.
 
 [01:59:27] Gregg Braden:  
-Well, this is the first experiment. The second one, Art, I think you're going to find really interesting. It was conducted by the U.S. Army, 1993. It was Intelligence and Security Command, 1993. And what they did was they took human DNA from a donor. They actually scraped tissue from the inside of the mouth of the donor of the donor's leukocytes, white blood cells, is what they had. And this is a very interesting experiment. In the same building, so this is happening in the same building. They placed the donor in one room of the building, and the donor's DNA in a very sensitive machine in another room of the same building.
+Well, this is the first experiment. The second one, Art, I think you're going to find really interesting. It was conducted by the U.S. Army, 1993. It was Intelligence and Security Command, 1993. And what they did was they took human DNA from a donor. They actually scraped tissue from the inside of the mouth of the donor-
+
+[01:59:50] Art Bell:  
+Yes.
+
+[01:59:51] Gregg Braden:  
+of the donor's leukocytes, white blood cells, is what they had. And this is a very interesting experiment. In the same building, so this is happening in the same building. They placed the donor in one room of the building, and the donor's DNA in a very sensitive machine in another room of the same building.
 
 [02:00:11] Art Bell:  
 Yes.

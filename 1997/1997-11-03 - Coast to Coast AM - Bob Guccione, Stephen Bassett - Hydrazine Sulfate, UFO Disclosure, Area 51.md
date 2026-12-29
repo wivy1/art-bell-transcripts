@@ -153,7 +153,13 @@ All right, Bob, hold tight on that point. We're at the bottom of the hour, and w
 Bob Guccione, publisher, Penthouse Magazine, is here. He recently lost his wife Kathy, but the battle for hydrazine sulfate continues. We'll tell you more about it in a moment. Back to Bob Guccione. Bob, you said it virtually attacks and eliminates every sort of cancerous tumor. Is that accurate, or can you expand exactly what it affects?
 
 [00:20:12] Bob Guccione:  
-No, it does. There are some cancers and some certain cancers at certain stages of development which are not, and again in certain people that are not affected by hydrazine. Hydrazine works on about 67% of terminal patients. It works on a far greater percentage of people if they catch it early enough. But when cases are considered terminal, that is to say, when a doctor tells the patient there's nothing further we can do for you, there's nothing further in medicine. It's at that point that the efficacy of hydrazine sulfate is rated at about 67%. Those are the statistics found by Gold and other researchers in this country, and they are precisely the same as the statistics arrived at in the Russian trials, which were conducted over 17 years. I'm sorry, 14 years with human patients.
+No, it does. There are some cancers and some certain cancers at certain stages of development which are not, and again in certain people that are not affected by hydrazine. Hydrazine works on about 67% of terminal patients. It works on a far greater percentage of people if they catch it early enough. But when cases are considered terminal, that is to say, when a doctor tells the patient there's nothing further we can do for you, there's nothing further in medicine. It's at that point that the efficacy of hydrazine sulfate is rated at about 67%.
+
+[00:20:53] Art Bell:  
+That's astounding.
+
+[00:20:54] Bob Guccione:  
+Those are the statistics found by Gold and other researchers in this country, and they are precisely the same as the statistics arrived at in the Russian trials, which were conducted over 17 years. I'm sorry, 14 years with human patients.
 
 [00:21:12] Art Bell:  
 Are there any statistics at all, Bob, for people who begin using it at a stage prior to a fatal diagnosis?

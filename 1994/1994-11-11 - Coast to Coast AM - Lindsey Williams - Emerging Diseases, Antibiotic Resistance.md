@@ -568,7 +568,7 @@ I have never heard of a documented case.
 So, in nature, at least in the animal world, it is- it's- it's not common. Of course, we are not the animal world. We are doing things animals would never do to ourselves and our environment.
 
 [00:52:10] Lindsey Williams:  
-Well, animals have never processed sugar and white flour. They have never put chemicals on their soil so that they intentionally destroy the immune system. They never developed antibiotics, and the worst, when yet, vaccinations. No one really knows what the long-term ramifications are going to be.
+Well, animals have never processed sugar and white flour. They have never put chemicals on their soil so that they intentionally destroy the immune system. They never developed antibiotics, and the worst one yet, vaccinations. No one really knows what the long-term ramifications of vaccinations are going to be.
 
 [00:52:31] Art Bell:  
 There was a recent story that I found incredible, Lindsey. It said that since World War II, cancer in men has gone up 300%, 300% since the end of the Second World War. These are now non-smoking-related cancers, and I found that astounding. Why would cancer triple in that many years and not be smoking related?
@@ -1546,7 +1546,7 @@ Oh my!
 So that's why I'm not going to tell you anything more about who I am or anything like that.
 
 [01:59:50] Art Bell:  
-All right, caller, good enough. Also, Lindsey, there was a story about a half a year, maybe even a year ago, about somewhere in the Midwest, which had a horrendous HIV infection rate, and nobody could figure out why, even though they had not had the general run-of-the-mill method of contracting it.
+All right, caller, good enough. Also, Lindsey, there was a story about a half a year, maybe even a year ago, about a school somewhere in the Midwest, which had a horrendous HIV infection rate, and nobody could figure out why, even though they had not had the general run-of-the-mill method of contracting it.
 
 [02:00:14] Art Bell:  
 Yeah, that's right.

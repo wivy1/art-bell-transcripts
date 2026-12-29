@@ -311,10 +311,10 @@ Right.
 So yeah, I guess I shouldn't have said metaphor. It's more like how we interpret that. How do we interpret our encounter with the cosmic source?
 
 [00:34:36] Art Bell:  
-Then you are telling me. I'm trying to grasp this. That in 2012 we will be in that alignment that only occurs once every 26,000 years.
+Then you are telling me. I'm trying to grasp this. That in 2012 we will be in that alignment that only occurs once every 26,000 years. Yes?
 
-[00:34:50] John Major Jenkins:  
-Yes. Yeah. Yeah. Imagine that there's an etheric wind blowing forth from the galactic center, and the door that opens us to that etheric wind, which can offer the opportunity for growth, is the solstice doorway. So when the December solstice sun comes into convergence with the galactic center, and the Maya, by the way, were observing this convergence happening in the sky 2,000 years ago. They were observing the December solstice sun slowly moving towards the Milky Way, and they were projecting forward to the year we call 2012 and calling it a time of rare alignment.
+[00:34:48] John Major Jenkins:  
+Yeah. Yeah. Imagine that there's an etheric wind blowing forth from the galactic center, and the door that opens us to that etheric wind, which can offer the opportunity for growth, is the solstice doorway. So when the December solstice sun comes into convergence with the galactic center, and the Maya, by the way, were observing this convergence happening in the sky 2,000 years ago. They were observing the December solstice sun slowly moving towards the Milky Way, and they were projecting forward to the year we call 2012 and calling it a time of rare alignment.
 
 [00:35:34] Art Bell:  
 But all right, here's a clincher question, not clincher perhaps, but interesting. How the hell would the Maya know? I mean, their calendar is only, what, 100 years BC or something?
@@ -743,7 +743,13 @@ Which is probably what I'm feeling. And do you think that as we move closer and 
 I would like to think so, but I think it's a function of how open people are to growing.
 
 [01:17:53] Art Bell:  
-Well, you don't have to be a great intuitive, sensitive, psychic kind of person to see all the changes around us that are happening. I mean, even socially, young people are killing young people mindlessly, little blank-eyed youth wandering around with guns, taking life to see how it feels. That kind of thing. Right. More and more of that kind of thing. That's what I'm talking about. I mean, even the fair dullard out there can see these changes occurring. Even the environmental ones. You don't have to be an atmospheric scientist to look at nearly any major city in the U.S. and see on most days this giant brown pall hanging above it. These are things we can see.
+Well, you don't have to be a great intuitive, sensitive, psychic kind of person to see all the changes around us that are happening. I mean, even socially, young people are killing young people mindlessly, little blank-eyed youth wandering around with guns, taking life to see how it feels. That kind of thing.
+
+[01:18:14] John Major Jenkins:  
+Right. Right.
+
+[01:18:16] Art Bell:  
+More and more of that kind of thing. That's what I'm talking about. I mean, even the fair dullard out there can see these changes occurring. Even the environmental ones. You don't have to be an atmospheric scientist to look at nearly any major city in the U.S. and see on most days this giant brown pall hanging above it. These are things we can see.
 
 [01:18:44] John Major Jenkins:  
 Right. Right.

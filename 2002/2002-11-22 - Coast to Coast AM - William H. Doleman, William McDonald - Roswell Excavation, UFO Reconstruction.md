@@ -740,7 +740,13 @@ Oh yes, good morning. I know it's the end of a very, very long day for you. I un
 Yeah, it was a little closer to half a mile, but if you connect the dots between the furrow skip site debris field area where we worked and the final crash site, coordinates for which were given to me by Tom Carey. This thing that you're discussing, in which I discovered, is pretty much right on the line. Those dots.
 
 [01:07:44] Art Bell:  
-Oh, really? Really? Yeah. In other words, you can draw a line to the. You're saying the final site, which was miles away, right?
+Oh, really? Really?
+
+[01:07:46] William H. Doleman:  
+Yeah.
+
+[01:07:46] Art Bell:  
+In other words, you can draw a line to the. You're saying the final site, which was miles away, right?
 
 [01:07:51] William H. Doleman:  
 Which was miles away.

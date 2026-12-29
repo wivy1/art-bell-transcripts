@@ -2558,7 +2558,13 @@ Well, there have been a lot of changes. And you're in the situation I'm in. If y
 Right, and it's like I'm trying to get married to one of the local girls here in June.
 
 [02:10:34] Art Bell:  
-I see. Well, congratulations. I wish you well. And when you leave Okinawa, you will miss it like crazy for a while. Believe me.
+I see. Well, congratulations. I wish you well.
+
+[02:10:38] Caller 36:  
+Thanks, Art.
+
+[02:10:39] Art Bell:  
+And when you leave Okinawa, you will miss it like crazy for a while. Believe me.
 
 [02:10:45] Caller 36:  
 I think I will. My fiancée, she wants to go to Europe, so we'll see what Europe is all about. Wants to go to Europe. I'd like to make a comment. I'm very glad that a show like yours is around. I'm getting so sick of the Rush Limbaugh crowds on the talk radio. It just makes me sick.

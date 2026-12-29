@@ -338,7 +338,13 @@ Well, there's several answers to that.
 What would yours be?
 
 [00:52:28] Ingo Swann:  
-Well, it depends on the ego of the natural psychic. A lot depends on that, and they have already developed their whatever it is they've developed, and they believe in it, and they don't like the idea that somebody can train them to do better for some reason. It's a very curious response.
+Well, it depends on the ego of the natural psychic. A lot depends on that.
+
+[00:52:35] Art Bell:  
+Uh-huh.
+
+[00:52:36] Ingo Swann:  
+And they have already developed their whatever it is they've developed, and they believe in it, and they don't like the idea that somebody can train them to do better for some reason. It's a very curious response.
 
 [00:52:49] Art Bell:  
 The ego.

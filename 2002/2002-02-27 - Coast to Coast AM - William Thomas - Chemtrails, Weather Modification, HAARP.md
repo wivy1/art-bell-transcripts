@@ -1500,7 +1500,13 @@ Yes, we have information as of about two hours ago.
 Really, before airtime? Wow!
 
 [01:27:37] William Thomas:  
-Just before airtime, I received a call from S. T. Brendt, responding to my inquiry on any further updates from our Deep Sky source. And in fact, we have some boggling updates from Mr. Deep Sky.
+Just before airtime, I received a call from S. T. Brendt, responding to my inquiry on any further updates
+
+[01:27:45] Art Bell:  
+Right.
+
+[01:27:46] William Thomas:  
+from our Deep Sky source. And in fact, we have some boggling updates from Mr. Deep Sky.
 
 [01:27:52] Art Bell:  
 Really,
@@ -1530,7 +1536,19 @@ He called the, I assume, a senior, but the air traffic controllers at O'Hare in 
 Yes.
 
 [01:29:25] William Thomas:  
-All three airports in New York, LAX, Los Angeles, San Francisco. He called Atlanta. That's the biggest airport in the United States.
+All three airports in New York,
+
+[01:29:27] Art Bell:  
+Uh-huh.
+
+[01:29:28] William Thomas:  
+LAX, Los Angeles, San Francisco.
+
+[01:29:31] Art Bell:  
+Mm-hmm.
+
+[01:29:32] William Thomas:  
+He called Atlanta. That's the biggest airport in the United States.
 
 [01:29:35] Art Bell:  
 Right.

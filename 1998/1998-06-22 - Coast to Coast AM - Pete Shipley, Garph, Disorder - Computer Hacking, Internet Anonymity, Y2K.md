@@ -101,10 +101,10 @@ Okay.
 But I'd enjoy hearing him on your show.
 
 [00:16:36] Art Bell:  
-All right. Well, I'll tend to it. I'll see what I can do. He pronounces it Ike, huh? Yeah, I guess I understand that. I would too. He is a very interesting individual. He advertised, I think, for a while on my website, and I've been told by many he would be an interesting interview. So, no doubt. West of the Rockies, you're on the air.
+All right. Well, I'll tend to it. I'll see what I can do. He pronounces it Ike, huh? Yeah, I guess I understand that. I would too. He is a very interesting individual. He advertised, I think, for a while on my website, and I've been told by many he would be an interesting interview. So, no doubt. West of the Rockies, you're on the air. Good morning.
 
 [00:17:00] Caller 3 (Hans):  
-Good morning. Yes, Mr. Bell. This is Hans in Seattle. We listen to you on KOMO 1000 AM.
+Yes, Mr. Bell. This is Hans in Seattle. We listen to you on KOMO 1000 AM.
 
 [00:17:05] Art Bell:  
 The monster called KOMO. Yes.
@@ -173,10 +173,22 @@ Yeah, that's right.
 Anyway, I wanted to really mention really quickly. You had your guest on. You were talking about the Mars stuff and the asteroid hits and with Dr.
 
 [00:18:43] Art Bell:  
-With Dr. Rice on Friday night, Saturday,
+With Dr. Rice on Friday night, Saturday, yes.
 
 [00:18:45] Caller 3 (Hans):  
-Yes. Yeah, I was trying to. No, actually, before that. Okay. Oh, he's the one that's going around talking at different places in Houston and coming up to Seattle here in the next, you know, couple months. He has a book. Charles Graham, I can't remember.
+Yeah, I was-
+
+[00:18:46] Art Bell:  
+Yes.
+
+[00:18:46] Caller 3 (Hans):  
+I was trying to, um... No, no, actually before that. Um, oh, uh...
+
+[00:18:50] Art Bell:  
+Okay.
+
+[00:18:51] Caller 3 (Hans):  
+Oh, he's the one that's going around talking at different places in Houston and coming up to Seattle here in the next, you know, couple months. He has a book. Charles Graham, I can't remember.
 
 [00:19:02] Art Bell:  
 Oh, oh, Graham Hancock.
@@ -4160,7 +4172,13 @@ Yes, sir.
 Hello. Hi. I'm kind of like a, you know, a newbie or a wannabe hacker, and I just kind of wondered, like, if you guys could recommend any other path, you know, besides getting subscriptions to 2600 and Blacklisted.
 
 [03:45:28] Pete Shipley:  
-Okay, I've got a book you want to buy and read. This is my. I have nothing to do with this book. This is not anything that makes you make you money. Buy TCP/IP Illustrated Volumes 1, 2, and 3. Read them back to back. Okay. How do you spell that? You will be walk. You'll walk on water.
+Okay, I've got a book you want to buy and read. This is my. I have nothing to do with this book. This is not anything that makes you make you money. Buy TCP/IP Illustrated Volumes 1, 2, and 3. Read them back to back.
+
+[03:45:40] Caller 30 (Andrew):  
+Okay, how do you spell that?
+
+[03:45:40] Pete Shipley:  
+If you do this, you will be walk- you'll walk on water.
 
 [03:45:44] Caller 30 (Andrew):  
 How do you spell that?
@@ -4829,7 +4847,13 @@ No, I just.
 Do you know anybody who's? Do you know anybody who's got a machine?
 
 [04:20:05] Caller 42 (Lance):  
-No. Okay. Well, I mean, it's worth a try with what the problems are.
+No.
+
+[04:20:06] Art Bell:  
+Okay.
+
+[04:20:06] Caller 42 (Lance):  
+Well, I mean, it's worth a try with what the problems are.
 
 [04:20:09] Art Bell:  
 I've let's put it this way, sir. I've heard about what Wilhelm Reich has supposedly done, but I have a feeling that a lot of these early scientists could be equated to a lot of the early gunfighters. That their reputations grew beyond reality in the retelling, particularly after they've passed away. If you follow me. East of the Rockies, you're on the air. Hello.

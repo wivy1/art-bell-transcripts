@@ -516,7 +516,7 @@ Well, we've got that up here in Alberta.
 No, no, wait a minute. Is not consistent with any predator that we know of, including the vampire bat, which bites its victims and then laps up the blood. It does not suck the blood from its victims.
 
 [00:51:40] Caller 8 (Paul):  
-Uh-huh. But you know, we're finding cows up here mutilated, and think it's the cults, the devil worshippers, and stuff like that.
+Uh-huh. But you know, we're finding cows up here mutilated, and it's- they think it's the cults, the devil worshippers, and stuff like that.
 
 [00:51:49] Art Bell:  
 Really?

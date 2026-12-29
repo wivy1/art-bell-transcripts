@@ -1094,7 +1094,25 @@ Now up in Montana and Idaho, and in that area, they don't throw up welcome banne
 Right, which is why I was undercover as a National Geographic researcher and photographer.
 
 [01:00:24] Art Bell:  
-Really? Do you guys run that by National Geographic? I mean, don't you have? Oh, you don't? No. I mean, what if somebody calls up National Geographic and says, "Listen, is so and so, whatever name you're using, on your staff?" Then what?
+Really?
+
+[01:00:25] Candice DeLong:  
+Mm-hmm.
+
+[01:00:25] Art Bell:  
+Do you guys run that by National Geographic? I mean, would- don't you have-
+
+[01:00:29] Candice DeLong:  
+No.
+
+[01:00:29] Art Bell:  
+Oh, you don't?
+
+[01:00:30] Candice DeLong:  
+No.
+
+[01:00:31] Art Bell:  
+I mean, what if somebody calls up National Geographic and says, "Listen, is so and so, whatever name you're using, on your staff?" Then what?
 
 [01:00:38] Candice DeLong:  
 We said we were freelance. We were doing a story for National Geographic. We were freelance, but you know, it's an interesting question, Art. People in small towns, you know, they tend to mind their own business. They kind of, you know, ask you who are you and what are you doing, but they wouldn't even dream of picking up a phone and checking on you unless you were really, really involved in some suspicious activity. But we walked around with a clipboard and, you know, cameras around our neck,
@@ -1901,13 +1919,13 @@ Well, on the example I gave of the clerk taken out of the convenience store, rap
 Sure.
 
 [01:49:23] Candice DeLong:  
-Well, without getting into gruesome and horrible details about how she was murdered or what sex acts. She suffered. Those things would have to be known. An autopsy report would have to. You know, you can't do anything till you've got your autopsy report because you have to know a lot of things. A very different type of individual will torture someone before they kill them, as opposed to someone who will immediately kill someone and then maybe have sex, some kind of sexual activity with the body, or mutilate them after death. Torture is what the word we use for something done to a victim before they're dead. Mutilate is something a word we use for after they're dead. Very different types of people commit those different acts, and we know this through tremendous amount of research that's been done by especially by the early profilers. Research has been done interviewing these guys in prison, learning how they operate, the experience of the investigators, and statistics play a role in profiling. Let me give you one that I talk about in my book. Highly significant, and I've been and I've quoted a different statistic for the last five weeks since I've been a media consultant on the Chandra Levy case. But before we get onto that, this is a statistic I use in my book, and this gives you an example of how important statistics can be. Although that they're not probable cause for a for an arrest or search warrant, but just
+Well, without getting into gruesome and horrible details about how she was murdered or what sex acts. She suffered. Those things would have to be known. An autopsy report would have to. You know, you can't do anything till you've got your autopsy report because you have to know a lot of things. A very different type of individual will torture someone before they kill them, as opposed to someone who will immediately kill someone and then maybe have sex, some kind of sexual activity with the body, or mutilate them after death. Torture is what the word we use for something done to a victim before they're dead. Mutilate is something a word we use for after they're dead. Very different types of people commit those different acts, and we know this through tremendous amount of research that's been done by especially by the early profilers. Research has been done interviewing these guys in prison, learning how they operate, the experience of the investigators, and statistics play a role in profiling. Let me give you one that I talk about in my book. Highly significant, and I've been and I've quoted a different statistic for the last five weeks since I've been a media consultant on the Chandra Levy case. But before we get onto that, this is a statistic I use in my book, and this gives you an example of how important statistics can be. Although that they're not probable cause for a for an arrest or search warrant, but just, just-
 
 [01:50:44] Art Bell:  
-An investigative tool,
+An investigative tool.
 
 [01:50:46] Candice DeLong:  
-Right? 95% of the time, approximately 95% of the time, a child under 10 years old dies of blunt force trauma to the head in their own home. The killer was an adult primary caretaker. Who are the primary caretakers of adult? Usually, mom, dad, and or adult babysitter. What we know about children? Wait, okay. First of all, what you are looking at when you have a child under 10 years old killed in their own home and they died of a skull fracture,
+Right. 95% of the time, approximately 95% of the time, a child under 10 years old dies of blunt force trauma to the head in their own home. The killer was an adult primary caretaker. Who are the primary caretakers of adult? Usually, mom, dad, and or adult babysitter. What we know about children? Wait, okay. First of all, what you are looking at when you have a child under 10 years old killed in their own home and they died of a skull fracture,
 
 [01:51:21] Art Bell:  
 Right?
@@ -2708,10 +2726,10 @@ Thousands. Thousands of people who are gone without explanation, without conclus
 A lot of people go missing and they're never even reported missing. You know, I mean, there's 280 million people in this country.
 
 [02:39:18] Art Bell:  
-Well, then, and now when a
+Well, then, an obvious-
 
 [02:39:19] Candice DeLong:  
-Child goes missing, that's noticed.
+Now when a child goes missing, that's noticed.
 
 [02:39:22] Art Bell:  
 Yeah, but then an obvious follow-up question is, then really, how many unsolved crimes do we have versus solved by percentage?

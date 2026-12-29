@@ -674,7 +674,13 @@ Right.
 And one of my friends there has been trying to keep Hawaiian land snails alive. And this sounds like, gee, why bother keeping snails alive? In that Hawaii is the home to many thousands of species of snails found nowhere else on Earth. We humans, very stupidly in the 1940s and 1950s introduced a number of new predators on the island. And in a refrigerator, this one man is keeping the last three or four specimens of many of these species alive. And he can't get them to breed in captivity. There's none left in the wild. And so he presides over the death of species, and these things one by one drop off the Earth. That's an amazing thing to have to go through. And we all lose loved ones, and it's hard to love a snail when you realize you're seeing something that has been on the planet for millions of years.
 
 [01:09:42] Art Bell:  
-All right, answer me this: Why is this snail important, one way or the other?
+All right, answer me this:
+
+[01:09:44] Peter D. Ward:  
+Sure.
+
+[01:09:45] Art Bell:  
+Why is this snail important, one way or the other?
 
 [01:09:49] Peter D. Ward:  
 Well, let's put it this way: If we were to go back 64 million years ago and see a little tiny rat-like creature that had survived the giant catastrophic death of the dinosaurs via impact, who would say that that little rat would someday be us? And who could say that that snail, that humble little snail itself, through odd evolutionary scenarios, does not also lead to intelligence?

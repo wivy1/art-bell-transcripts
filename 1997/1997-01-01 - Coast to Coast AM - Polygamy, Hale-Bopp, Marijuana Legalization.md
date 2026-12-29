@@ -1012,10 +1012,10 @@ It could be. It could be. But look here. Look here. Look. Here's how to think of
 And you think he's going to do it regardless?
 
 [01:05:42] Art Bell:  
-Yeah, I do. But I mean, people die. They walk in front of eighteen wheelers. Smush. They're gone. They get diseases. They slowly deteriorate, and they go that way. There's lots. Everybody's going to go one time or another.
+Yeah, I do. But I mean, people die. They walk in front of eighteen wheelers. Smush. They're gone. They get diseases. They slowly deteriorate, and they go that way. There's lots. Everybody's going to go one time or another, right?
 
 [01:05:54] Caller 16:  
-Right. [unclear: Land of] glory.
+[unclear: Land of] glory.
 
 [01:05:55] Art Bell:  
 And you know, if that's his thing and his way, it's really not suicide because he thinks he may go somewhere else. Then,

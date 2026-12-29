@@ -393,10 +393,10 @@ All right.
 Okay, bye-bye.
 
 [00:37:55] Art Bell:  
-Have a good night. West of the Rockies. You are on the air.
+Have a good night. West of the Rockies. You are on the air. Hello.
 
 [00:37:59] Caller 8 (Olin):  
-Hello. Yes, this is Olin in Culver City.
+Yes, this is Olin in Culver City.
 
 [00:38:02] Art Bell:  
 I've heard that name.

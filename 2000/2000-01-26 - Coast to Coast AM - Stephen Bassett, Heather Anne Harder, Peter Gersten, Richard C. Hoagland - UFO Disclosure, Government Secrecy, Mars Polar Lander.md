@@ -801,8 +801,8 @@ That was
 [01:27:25] Art Bell:  
 Anyway. The Monica Lewinsky story broke, and everything else came to a screeching halt. And not getting better. Would that? God, wouldn't that have been the ideal time for the president to do something very diversionary, like reveal something that would grab the headlines?
 
-[01:27:45] Stephen Bassett:  
-Is, and I know that I think Peter may not remember this, but Dick certainly does. Sent a whole bunch of faxes that were sent in to the top people in the White House, even even including Hillary and her chief of staff, making that exact suggestion. And the faxes basically stated that there were people, and I think you know who we're talking about, that would come to Washington immediately and meet with the president if he wanted to bring that issue into play to try to stop this endless nonsense that was going on. I mean, it's a certain amount of self-interest there.
+[01:27:44] Stephen Bassett:  
+Oh, fact is, and I know that I think Peter may not remember this, but Dick certainly does. Sent a whole bunch of faxes that were sent in to the top people in the White House, even even including Hillary and her chief of staff, making that exact suggestion. And the faxes basically stated that there were people, and I think you know who we're talking about, that would come to Washington immediately and meet with the president if he wanted to bring that issue into play to try to stop this endless nonsense that was going on. I mean, it's a certain amount of self-interest there.
 
 We did get, you know, there was an acknowledgement, I think, from the president that that information was received because the day after the State of the Union, he made a UFO statement. That was the famous statement about Social Security, the one that actually Dr. Harder referred.
 
@@ -1994,7 +1994,13 @@ Now, what do you mean by that?
 It's like they get everyone to go to the mission to Mars to.
 
 [02:39:12] Art Bell:  
-Oh, I see. Oh, I see. All right. Why all the diversions? Why all of the concentration on Mars? Well, the obvious answer is it's closer.
+Oh, I see. Oh, I see. All right. Why all the-
+
+[02:39:14] Richard C. Hoagland:  
+We're talking diversions.
+
+[02:39:15] Art Bell:  
+Why all of the concentration on Mars? Well, the obvious answer is it's closer.
 
 [02:39:21] Richard C. Hoagland:  
 Well, there's also an even more obvious answer. It's livable. Venus is Earth-sized, but its atmosphere is 1,000 degrees Fahrenheit. It's 100 times the surface pressure of the air that we're breathing tonight, and it's mostly carbon dioxide. Venus is the closest approximation of hell that we're going to find in this dimension.
@@ -2101,7 +2107,13 @@ Okay.
 All right, "Dear Art. Here's an interesting tidbit on the Mars Polar Lander for Richard. The longitude and latitude of landing site given by NASA is 195 degrees west by 76 degrees south. The 195 in 195 degrees is a variation of the hyperdimensional number 19.5 commonly found at Cydonia. The 76 is 76 degrees, which is symbolic of the year 1976, a year in which the Viking spacecraft took the first pictures of Cydonia. Therefore, the real location of the Mars Polar Lander, which is at Cydonia is encoded in the official latitude and longitude given by NASA."
 
 [02:46:36] Richard C. Hoagland:  
-I agree. In fact, no, no, there's hard data here. There's a story now on the MSNBC website related to the decision by the project to change the landing site,
+I agree.
+
+[02:46:37] Art Bell:  
+Ha ha, I knew you would. I knew-
+
+[02:46:37] Richard C. Hoagland:  
+In fact- In fact, no, no, there's hard data here. There's a story now on the MSNBC website related to the decision by the project to change the landing site,
 
 [02:46:48] Art Bell:  
 Right?
@@ -2258,10 +2270,10 @@ The title of the article was "Mars Flag Unfurled in Space," and that was that wa
 Yeah, no, our this is very true. There is an official Mars flag for the first man Mars mission that was flown quietly with both end fair on the last shuttle mission to repair the Hubble.
 
 [02:54:27] Caller 5 (Dave):  
-Which they had to hurry up. Which they had to hurry up. First of all, we know what happened on the unfortunate Challenger incident, and these people, in the face of Y2K, in the face of extreme weather, somehow had to get that shuttle up there.
+Which they had to hurry up. Which they had to hurry up. First of all, we know what happened on the unfortunate Challenger incident, and these people, in the face of Y2K, in the face of extreme weather, somehow had to get that shuttle up there, for whatever reason.
 
 [02:54:44] Richard C. Hoagland:  
-Whatever reason, to their own launch rules in terms of the last day. Remember how it was only supposed to be Saturday? They went to Sunday.
+Oh, they even violated their own launch rules in terms of the last day. Remember how it was only supposed to be Saturday? They went to Sunday.
 
 [02:54:50] Caller 5 (Dave):  
 Yes, they do.

@@ -1935,7 +1935,13 @@ It is, and I'm Art Bell. Good morning, everybody. It is good to be with you. In 
 Here, let me read this to you. All right. Subject: Art Bell has passed away. For immediate release. Pahrump, Nevada. Radio talk show host Arthur Bell, known to his fans as Art Bell was pronounced dead at 5:30 a.m. Pacific time on Thursday, February 20th, 1997. He was 51 years of age. At approximately 4:24 a.m. Pacific time, Thursday, February 20th, 1997, Art Bell suffered massive chest pain shortly after going off the air and was immediately taken to the Pahrump Medical Center at 1330 Highway 160, only 10 minutes from his home. The cause of death has tentatively been determined to be cardiac arrest, pending further investigation. Attending doctors worked on him for almost an hour before he was pronounced dead. He is survived by his widow Ramona and his teenage son Arthur Bell Jr. Art Bell began his career in radio at age 11 using a ham radio setup, and continued his interest in ham radio up until the end of his life. His interest in ham radio was spurred by his father, a World War II veteran. Art Bell's autobiography, The Art of Talk, gives a full detailing of his life in radio as well as his interest in the paranormal and the NASA space program. Art Bell hosted two shows, Coast to Coast, broadcast live weeknights at 11 p.m. Pacific and 2 a.m. Eastern for five hours, and Dreamland, broadcast live Sunday nights at 7 p.m. Pacific or 10 Eastern for three hours. Coast to Coast and Dreamland programs were also available on C-band satellite. Satcom One, old F one transponder five, five point eight wide band audio. Both Dreamland and Coast to Coast were carried by stations all over the world, and that's it. Now it's no wonder people thought I was dead. Doesn't that sound realistic to you, caller? You're back on the air.
 
 [02:26:59] Caller 19:  
-Hi there. Hi. Boy, I never talked to a dead guy before.
+Hi there.
+
+[02:26:59] Art Bell:  
+Hi.
+
+[02:26:59] Caller 19:  
+Boy, I never talked to a dead guy before.
 
 [02:27:02] Art Bell:  
 Well, this is your-

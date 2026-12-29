@@ -855,10 +855,7 @@ Yep. Anything. Who knows? It just the monthly charts don't don't look like that,
 I appreciate the call. All right. We'll be right back.
 
 [00:52:41] Art Bell:  
-Interesting facts, Art-you may not have heard, but yesterday in San Diego, the U.S.-Mexican border crossing southbound was closed for five hours because of a near riot. A church apparently formed a group called Pastors for Peace. They organized an effort to get computers into Cuba to assist in medical care. U.S. Customs received info weeks back about the effort, challenged the church with potential criminal action should the group attempt the border crossing. said that due to longstanding embargoes, no computers go to Cuba. The church rented trucks, had over 300 computers, for what they say is to help the many people who are being seriously hurt by our embargo. So the whole border got closed down going southbound for about five hours. There are a lot of border guards. There is military. I think that we are anticipating some difficulties at the Mexican border. That's just my take on things. First-time caller line, you're on the air.
-
-[00:53:50] Art Bell:  
-Hi.
+Interesting facts, Art-you may not have heard, but yesterday in San Diego, the U.S.-Mexican border crossing southbound was closed for five hours because of a near riot. A church apparently formed a group called Pastors for Peace. They organized an effort to get computers into Cuba to assist in medical care. U.S. Customs received info weeks back about the effort, challenged the church with potential criminal action should the group attempt the border crossing. said that due to longstanding embargoes, no computers go to Cuba. The church rented trucks, had over 300 computers, for what they say is to help the many people who are being seriously hurt by our embargo. So the whole border got closed down going southbound for about five hours. There are a lot of border guards. There is military. I think that we are anticipating some difficulties at the Mexican border. That's just my take on things. First-time caller line, you're on the air. Hi.
 
 [00:53:51] Caller 8:  
 Hi.
@@ -2429,7 +2426,7 @@ Oh, yeah.
 All right, sir. Thank you. See, we're heard in Belize. Listen to us in Belize. Hello, down in Belize, East of the Rockies, you're on the air. Good morning.
 
 [01:47:35] Caller 23 (Matt):  
-Good morning, and greetings from Matt, the all-night studying, almost graduated college student in Central Kansas. How's it going, all right?
+Good morning, and greetings from Matt, the all-night studying, almost graduated college student in Central Kansas. How's it going, Art?
 
 [01:47:42] Art Bell:  
 All right, Dorothy Country.

@@ -2249,7 +2249,19 @@ And you know I think those kind of things, while that's still available, that co
 Ma'am, you understand, ma'am, understand that murder could have been committed by a person. I mean, there was domestic abuse going on there, so
 
 [02:12:25] Caller 10:  
-Very definitely, definitely, and so you know, not to say that that individual that could have murdered her couldn't have been attacked by this entity and caused it. You know, caused the person to do it too. So I truly believe everything you've said, but as much this valid, that would even validate your efforts try to you know push this forward because I do believe everything you said and I think you're right on the trail, but those kinds of researches tell you know and you've done everything you can. You're a very brave woman, I'll tell you, and I don't think you have any alternatives. But you're incredible, so thank you so much.
+Very definitely, definitely, and so you know, not to say that that individual that could have murdered her couldn't have been attacked by this entity and caused it. You know,
+
+[02:12:35] Art Bell:  
+Yeah, yeah.
+
+[02:12:35] Caller 10:  
+Caused the person to do it too.
+
+[02:12:37] Deborah Moffitt:  
+Right.
+
+[02:12:37] Caller 10:  
+So I truly believe everything you've said, but as much this valid, that would even validate your efforts try to you know push this forward because I do believe everything you said and I think you're right on the trail, but those kinds of researches tell you know and you've done everything you can. You're a very brave woman, I'll tell you, and I don't think you have any alternatives. But you're incredible, so thank you so much.
 
 [02:13:04] Art Bell:  
 Thank you. Yes, six years. There's no way to get away from it. There's no way to run away from it. There's no way to stop it. And God knows she had everybody in there. A lot of people you know and I know tried and didn't have any luck with it. So let's go to I don't know where it is, but on the phone you're on the air.

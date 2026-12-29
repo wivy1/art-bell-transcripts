@@ -194,7 +194,13 @@ Well, it does work, doesn't it?
 I'm sure it does. It would impress me.
 
 [00:21:01] Art Bell:  
-All right, back to Roper for a moment. It made all the wire services. What were the essential results of the survey?
+All right, back to Roper for a moment.
+
+[00:21:07] Barbie Taylor:  
+Yes.
+
+[00:21:08] Art Bell:  
+It made all the wire services. What were the essential results of the survey?
 
 [00:21:14] Barbie Taylor:  
 Essentially, there was a significant number of people who checked some of these questions related to these rather paranormal or odd experiences that they had that could also be contributed to maybe being abducted at one time. And in fact, they did it a number of times. They did the study, I believe, maybe even three times. Now, this was all before I even worked at the Bigelow Foundation, but I believe they did it about three times because they were so surprised with the results that they were getting. And then once the results were analyzed and they put together the booklet, part of what they were saying to therapists is that you need to pay attention that there is the potential that what might seem as though a client is having some kind of experience related to child abuse or sexual abuse may actually be related to an abduction situation. So they wanted to educate therapists. And after that, and this was during the time I was at the Bigelow Foundation, they had a team of experts who went around the country and once a month were offering free seminars for therapists to talk to them about what they found in the Roper study and to talk with them more about the potential that people could have had an abduction experience. So it was really quite an educational opportunity for therapists who maybe would not have been exposed to that material through any other way.

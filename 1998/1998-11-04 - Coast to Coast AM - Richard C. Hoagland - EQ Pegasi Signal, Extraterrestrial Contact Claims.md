@@ -1314,7 +1314,13 @@ We will see.
 Well, we'll see. All right.
 
 [01:13:29] Richard C. Hoagland:  
-Anyway, all right. The reason we got excited is because we got some real radio engineers. There's a gentleman tonight in Los Angeles who has been in this field for probably 30, 40 years, who is building a system with antenna and feed horns and all that, so Enterprise can do its own confirmation. All right. I'm going to keep his name held back for the time being until he's got something, and then we'll put him on the air and we'll let everybody see the data on the web. All right.
+Anyway, all right. The reason we got excited is because we got some real radio engineers. There's a gentleman tonight in Los Angeles who has been in this field for probably 30, 40 years, who is building a system with antenna and feed horns and all that, so Enterprise can do its own confirmation. All right.
+
+[01:13:47] Art Bell:  
+Mm-hmm.
+
+[01:13:47] Richard C. Hoagland:  
+I'm going to keep his name held back for the time being until he's got something, and then we'll put him on the air and we'll let everybody see the data on the web. All right.
 
 [01:13:54] Art Bell:  
 Sure.

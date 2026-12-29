@@ -1370,7 +1370,19 @@ Yes. Four different times, and he talks about the dungeon. So we know that. Four
 That's a total duh. A total duh. Obviously, it's the horrible scream that goes on, right?
 
 [01:53:20] Barbara McBeath:  
-Yes. Horrible scream. Horrible. Now being tormented or tortured.
+Yes.
+
+[01:53:21] Art Bell:  
+Horrible scream.
+
+[01:53:22] Barbara McBeath:  
+Horrible.
+
+[01:53:23] Art Bell:  
+Now-
+
+[01:53:23] Barbara McBeath:  
+Like he's being tormented or tortured.
 
 [01:53:25] Art Bell:  
 Exactly. Now listen, I'm going to play it again, folks, and if that is not torture, forget torment. What you're hearing there is absolute torture. Listen to the quality of the scream. Listen very carefully.

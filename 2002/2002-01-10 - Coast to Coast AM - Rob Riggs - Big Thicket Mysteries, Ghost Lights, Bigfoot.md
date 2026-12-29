@@ -1610,13 +1610,16 @@ The thing stood upright like a man?
 Yeah.
 
 [01:34:52] Rob Riggs:  
-And was in the trees?
+And was in the trees? Came down out of the tree?
 
 [01:34:54] Caller 2:  
-Came down out of the trees. It came out of a tree that was behind me.
+It came out of a tree that was behind me.
+
+[01:34:57] Rob Riggs:  
+Mm-hmm.
 
 [01:34:58] Art Bell:  
-Mm-hmm. And it tore that thing in half.
+And it tore that thing in half?
 
 [01:35:01] Rob Riggs:  
 Mm-hmm.

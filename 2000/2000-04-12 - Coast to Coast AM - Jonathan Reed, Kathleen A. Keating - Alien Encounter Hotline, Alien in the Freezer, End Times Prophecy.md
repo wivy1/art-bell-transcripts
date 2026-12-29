@@ -1979,7 +1979,13 @@ That's been suggested to him, anyway.
 Well, I don't mean that.
 
 [01:52:25] Art Bell:  
-Wildcard line, you're on the air with Kathleen Keating. Hello. Hello. Yes. Hello.
+Wildcard line, you're on the air with Kathleen Keating. Hello.
+
+[01:52:28] Caller 5:  
+Hello.
+
+[01:52:29] Art Bell:  
+Yes. Hello.
 
 [01:52:30] Caller 5:  
 Okay. Yeah. First, before I give Kathleen my question, I'd like to thank you, Art, for helping me make it through a lot of midnight shifts in a steel mill.
@@ -2078,13 +2084,22 @@ Have you always truly believed this, Kathleen, or have you ever wondered? You mu
 I reached a point where I did. I felt that it was over. It didn't matter what you did. But then I started to. I don't know whether God touched me or I woke up. I got to a point in my life where the only thing that made sense was God, and that was because I got myself into a corner where I couldn't get out. I couldn't rationalize one way or the other. It didn't make sense that there had to be something more beyond what we see here. That the love that we feel for one another had to have been instilled in us by a greater being and certainly God, and I found that out, and my life changed after that.
 
 [01:58:36] Art Bell:  
-All right, east of the Rockies, you're on the air with Kathleen Keating. Hi. Hello.
+All right, east of the Rockies, you're on the air with Kathleen Keating. Hi.
 
-[01:58:42] Caller 6 (Mike):  
-Hello. Hi. I just want to make a- My name is Mike. I'm from Chicago.
+[01:58:41] Caller 6 (Mike):  
+Hello.
+
+[01:58:42] Art Bell:  
+Hello.
+
+[01:58:43] Caller 6 (Mike):  
+Hi. I just want to make a- My name is Mike. I'm from Chicago.
 
 [01:58:47] Art Bell:  
 All right, Mike.
+
+[01:58:47] Kathleen Keating:  
+Hi, Mike.
 
 [01:58:48] Caller 6 (Mike):  
 I just want to make a comment about how, like, the Roman Catholic Church almost is like they put themselves above the other religions, where like it almost like everything revolves around them.

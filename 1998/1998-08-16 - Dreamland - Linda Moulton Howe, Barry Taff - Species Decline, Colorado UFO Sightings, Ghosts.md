@@ -1478,7 +1478,13 @@ Would you do it? What's the point? You're trying to keep a society functional an
 You're absolutely correct. All right, east of the Rockies, you're on the air with Dr. Taff and Art Bell. Hello there.
 
 [02:42:25] Caller 5:  
-Hello, Art. Yes. Yes. Yes. I have five ghosts in my home.
+Hello, Art.
+
+[02:42:26] Art Bell:  
+Yes.
+
+[02:42:26] Caller 5:  
+Yes. Yes. I have five ghosts in my home.
 
 [02:42:29] Art Bell:  
 You have five ghosts.

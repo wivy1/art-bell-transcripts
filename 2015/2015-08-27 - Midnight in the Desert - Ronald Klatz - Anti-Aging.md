@@ -209,7 +209,13 @@ Okay, in spite of the fact that I had the best health insurance that you can buy
 Yeah,
 
 [00:16:23] Ronald Klatz:  
-I'm paying $1,000 a month premiums. I don't know what the doctor billed the insurance company, but my end of it was over $100 just for those five minutes. Now that would be okay, but that was just my deductible. Now the only reason why that whole thing-so I'm assuming that his billing was in the neighborhood of three or four or five hundred dollars-and the only reason why that happened was that he was not allowed to just see me on professional courtesy. The insurance companies and the situation has, you know, has gotten to the point where there is no wiggle room anymore, and where everybody's running scared, and everybody is just running down the track and with their eyes closed off the precipice.
+I'm paying $1,000 a month premiums.
+
+[00:16:26] Art Bell:  
+Uh-huh.
+
+[00:16:27] Ronald Klatz:  
+I don't know what the doctor billed the insurance company, but my end of it was over $100 just for those five minutes. Now that would be okay, but that was just my deductible. Now the only reason why that whole thing-so I'm assuming that his billing was in the neighborhood of three or four or five hundred dollars-and the only reason why that happened was that he was not allowed to just see me on professional courtesy. The insurance companies and the situation has, you know, has gotten to the point where there is no wiggle room anymore, and where everybody's running scared, and everybody is just running down the track and with their eyes closed off the precipice.
 
 [00:17:13] Art Bell:  
 Well, well, doctor, I would feel sorry for you, except that you simply got a dose of your own. You know, right? I mean, that's what it boils down to.
@@ -851,7 +857,13 @@ There's plenty of cells in the amniotic fluid.
 Right.
 
 [00:52:20] Ronald Klatz:  
-You can take stem cells from fat, which is adult stem cells. You can take stem cells from the placenta.
+You can take stem cells from fat, which is adult stem cells.
+
+[00:52:25] Art Bell:  
+Mm-hmm.
+
+[00:52:26] Ronald Klatz:  
+You can take stem cells from the placenta.
 
 [00:52:29] Art Bell:  
 Okay, are I'm sorry, doctor. Are adult stem cells
@@ -965,7 +977,25 @@ Okay, and depending on the cell, if it's your skin, you know it happens very qui
 Right.
 
 [00:59:12] Ronald Klatz:  
-And when it gets to a certain shorter length, it starts to. I can't say. The end of the chromosome that is covered by the telomere starts to become exposed, and when that area of the chromosome becomes more exposed, things happen that are associated with aging, and the body changes in its production of proteins, in its ability to repair DNA, in its ability to be more youthful. And so, you don't want really short chromosomes, or really short telomeres, rather, because as the telomeres become shorter, they become more aged in their manifestation.
+And when it gets to a certain shorter length, it starts to. I can't say. The end of the chromosome that is covered by the telomere starts to become exposed, and when that area of the chromosome becomes more exposed, things happen that are associated with aging, and the body changes in its production of proteins, in its ability to repair DNA, in its ability to be more youthful. And so, you don't want really short chromosomes,
+
+[00:59:52] Art Bell:  
+No.
+
+[00:59:52] Ronald Klatz:  
+or really short telomeres, rather,
+
+[00:59:53] Art Bell:  
+I don't. No.
+
+[00:59:54] Ronald Klatz:  
+because as the telomeres become shorter, they become more aged
+
+[00:59:58] Art Bell:  
+Right.
+
+[00:59:58] Ronald Klatz:  
+in their manifestation.
 
 [00:59:59] Art Bell:  
 I think mine are already short enough. If we could increase the length of these telomeres, if there was technology to have a little blue pill for the telomeres, whatever, if they could be longer, would that change things?
@@ -1485,7 +1515,19 @@ Yes, sir.
 Okay, let's go to Ben on Skype. You are on the air with Doctor Klatz. Hi,
 
 [01:34:15] Caller 1 (Ben):  
-Hi, Art. Ben in Tucson. Doctor Klatz, just curious. I just another method of ingesting the THC is to juice the leaves. That's what I do, and you don't get high, you don't get stoned or anything like that, but if you juice the leaves, you get all the nutrients without the THC. So I don't know if you've heard of that before, but that works very well.
+Hi, Art. Ben in Tucson. Doctor Klatz, just curious. I just another method of ingesting the THC is to juice the leaves. That's what I do, and
+
+[01:34:28] Ronald Klatz:  
+Okay.
+
+[01:34:28] Caller 1 (Ben):  
+you don't get high, you don't get stoned or anything like that, but if you juice the leaves, you get all the nutrients without the THC.
+
+[01:34:35] Ronald Klatz:  
+Mm-hmm.
+
+[01:34:36] Caller 1 (Ben):  
+So I don't know if you've heard of that before, but that works very well.
 
 [01:34:38] Ronald Klatz:  
 I have. In order to activate the THC, you need to heat it. It's very interesting. The THC only becomes a psychoactive chemical. There's a chemical reaction that occurs when you heat it. So people will bake the marijuana into brownies. That'll get them high, or they'll smoke it. That'll get them high as well, or they'll vape it.

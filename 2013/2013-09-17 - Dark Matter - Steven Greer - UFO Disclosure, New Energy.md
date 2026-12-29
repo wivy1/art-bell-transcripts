@@ -365,7 +365,25 @@ Okay.
 And you know, about the time he gets rolling on this, a former CIA director and a bunch of goons show up at his SCIF, his secure facility, and basically threaten him and his wife and tell him to stop working on it, and he does. And we're out the resources and funds we provided, and this guy runs with his tail between his legs. All right. So this kind of now, this is something that in a court of law, I can prove happened.
 
 [01:23:27] Art Bell:  
-Oh, you had money. You had money invested, doctor. You had money invested, right? I remember well. I remember when you raised that money. I remember now. Since it got squashed, and since he got threatened, I'm sure you have the exact details, don't you, of what was said to him and how it was done?
+Oh, you had money. You had money invested, doctor. You had money invested, right?
+
+[01:23:32] Steven Greer:  
+No, not invested. It was a grant.
+
+[01:23:32] Art Bell:  
+I remember well.
+
+[01:23:34] Steven Greer:  
+It was a g-
+
+[01:23:34] Art Bell:  
+I remember when you raised that money.
+
+[01:23:37] Steven Greer:  
+Sure.
+
+[01:23:38] Art Bell:  
+I remember now. Since it got squashed, and since he got threatened, I'm sure you have the exact details, don't you, of what was said to him and how it was done?
 
 [01:23:49] Steven Greer:  
 Oh, sure. And in fact, the people at the Naval Research Labs who brokered the relationship with this gentleman were appalled and shocked at how this was all played out, and

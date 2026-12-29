@@ -188,7 +188,7 @@ Yep. Oh yeah.
 So I'm wondering, do you have a Starbucks now?
 
 [00:31:31] Art Bell:  
-No. You know, I think we may have just gotten a Starbucks, or the rumor is it's coming. I'm not sure which is true. I haven't actually seen it, but it might be inside one of the stores or something. So-
+You know what? I think we may have just gotten a Starbucks, or the rumor is it's coming. I'm not sure which is true. I haven't actually seen it, but it might be inside one of the stores or something. So-
 
 [00:31:45] Caller 2 (Ryan):  
 Oh man.
@@ -410,7 +410,13 @@ Okay, go ahead.
 Fine. Unleash that on us.
 
 [00:49:07] Howard Bloom:  
-Okay. Michael Jackson is the most astonishing person I have ever met in my life, and I've worked with some extraordinarily important, interesting people. You know, I've worked with. I helped build the career for Prince. I worked with Billy Idol. I worked with Paul Simon. I worked with John Mellencamp. I worked with Bette Midler. A lot of very, very impressive people,
+Okay. Michael Jackson is the most astonishing person I have ever met in my life, and I've worked with some extraordinarily important, interesting people. You know, I've worked with-
+
+[00:49:18] Art Bell:  
+Obviously. Yeah.
+
+[00:49:19] Howard Bloom:  
+I helped build the career for Prince. I worked with Billy Idol. I worked with Paul Simon. I worked with John Mellencamp. I worked with Bette Midler. A lot of very, very impressive people,
 
 [00:49:30] Art Bell:  
 Indeed.
@@ -656,7 +662,19 @@ Well, okay. My, we're talking about basic values and personal values here. My pe
 Those are the only choices. That's it. That's it. So I mean, that is what George Bush is doing, is it not?
 
 [01:14:50] Howard Bloom:  
-That's what apparently he has effectively done in Afghanistan. Here's another little story from another one of my Islamic friends. In the first two weeks after 9/11, one of my Islamic friends would not dare open his mouth about how he felt in the Islamic community because there was a sense of secret joy pulsing through the upper middle class, professional Islamic community here in New York City. And if he showed that he did not share this joy, he was afraid of being deemed un-Islamic.
+That's what apparently he has effectively done in Afghanistan. Here's another little story from another one of my Islamic friends. In the first two weeks after 9/11, one of my Islamic friends would not dare open his mouth about how he felt in the Islamic community because there was a sense of secret joy pulsing through the upper middle class, professional Islamic community
+
+[01:15:13] Art Bell:  
+Yes.
+
+[01:15:13] Howard Bloom:  
+here in New York City.
+
+[01:15:15] Art Bell:  
+Uh-huh.
+
+[01:15:15] Howard Bloom:  
+And if he showed that he did not share this joy, he was afraid of being deemed un-Islamic.
 
 [01:15:21] Art Bell:  
 Got it. Sure.
@@ -1682,7 +1700,13 @@ Well, there's one little reassuring note here.
 Yes, that'd be good.
 
 [02:39:07] Howard Bloom:  
-And that is that if we manage to do what we've been up against, possibly doing ever since the 1950s, which is destroying the human race, and if we go even further and nucleate this place so much that we destroy the entire multicellular experiment, there's a whole other life form just waiting to take over and feast on the remains. And it's unicellular life. It's the bacterial community which has already learned how. I mean, it's got a research and development capacity that goes beyond Osama and you and me, and it's already learned how to handle high degrees of nuclear radio- or radioactivity, and it does it. It is a bacterium called radiodurans, which manages to back up all of its information systems in tiny, compacted little pockets, so that no matter how badly its genome is damaged by radioactivity, it can reconstruct it.
+And that is that if we manage to do what we've been up against, possibly doing ever since the 1950s, which is destroying the human race, and if we go even further and nucleate this place so much that we destroy the entire multicellular experiment,
+
+[02:39:25] Art Bell:  
+Yes.
+
+[02:39:25] Howard Bloom:  
+there's a whole other life form just waiting to take over and feast on the remains. And it's unicellular life. It's the bacterial community which has already learned how. I mean, it's got a research and development capacity that goes beyond Osama and you and me, and it's already learned how to handle high degrees of nuclear radio- or radioactivity, and it does it. It is a bacterium called radiodurans, which manages to back up all of its information systems in tiny, compacted little pockets, so that no matter how badly its genome is damaged by radioactivity, it can reconstruct it.
 
 [02:40:02] Art Bell:  
 And so the real answer is-
@@ -1766,7 +1790,13 @@ Who will take over? China. China's got a population of 1.2 billion and it's got 
 But Howard, that's still a big risk for China to sit back and either aid covertly or just watch it happen. Because once they start flying, the probability of China being included or including themselves at some point is almost inevitable. I mean, as I was saying, every war game that the war gamers play just about ends up the same way. And when they start to fly, they really fly. Well, in other words, ultimately something's going to push it to the brink.
 
 [02:44:16] Howard Bloom:  
-Right. There's always that possibility, but China's made this mistake before. China has counted on the barbarians to eliminate each other.
+Right. There's always that possibility, but China's made this mistake before.
+
+[02:44:21] Art Bell:  
+Yep.
+
+[02:44:22] Howard Bloom:  
+China has counted on the barbarians to eliminate each other.
 
 [02:44:25] Art Bell:  
 Yes.

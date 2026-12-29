@@ -1368,18 +1368,15 @@ What's your best guess?
 Are you Art Bell?
 
 [01:26:14] Art Bell (recording):  
-No, I'm Harry. Turn, turn off the radio. West of the Rockies, you're on the air.
+No, I'm Harry. Turn, turn off the radio. West of the Rockies, you're on the air. Hi.
 
-[01:26:17] Caller 11 (recording):  
+[01:26:19] Caller 11 (recording):  
 Hi.
 
-[01:26:19] Art Bell (recording):  
-Hi.
-
-[01:26:21] Caller 11 (recording):  
+[01:26:20] Art Bell (recording):  
 Hello.
 
-[01:26:24] Caller 11 (recording):  
+[01:26:22] Caller 11 (recording):  
 Who am I calling?
 
 [01:26:24] Art Bell (recording):  
@@ -3010,10 +3007,7 @@ All right.
 Sorry, you caught me.
 
 [03:10:07] Art Bell:  
-All right. Wildcard line, you're on the air with Dannion Brinkley.
-
-[03:10:10] Art Bell:  
-Hello.
+All right. Wildcard line, you're on the air with Dannion Brinkley. Hello.
 
 [03:10:11] Caller 18 (Cayman):  
 Hello.

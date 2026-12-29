@@ -251,13 +251,10 @@ None of us do.
 And I've been, you know, like happy to be around. You know, like it makes you appreciate appreciate the, you know, the little things more.
 
 [00:25:48] Art Bell:  
-Every day.
-
-[00:25:49] Art Bell:  
-Yes.
+Every day. Yes.
 
 [00:25:50] Caller 3:  
-Take a deep breath and you know, get up in the morning and your eyes pop open and you say, "Wow, I made it through another one."
+Yeah. Take a deep breath and you know, get up in the morning and your eyes pop open and you say, "Wow, I made it through another one."
 
 [00:25:55] Art Bell:  
 Well, I, I, okay, thank you. It's interesting when I get up in the morning. I'm just, I'm slow to enter the world. I can't say that my eyes pop open and I say, "What a beautiful day, my God! Look at the sun streaming through." No, the way it works for me is, I wake up, stumble out, grab a cup of coffee, and sit there and try and inject life into my veins. And then, sometime later, an hour or two later, I'm able to observe the world in approximately that fashion and say, "Whoa, beautiful!" West of the Rockies, you're on the air. Hello,

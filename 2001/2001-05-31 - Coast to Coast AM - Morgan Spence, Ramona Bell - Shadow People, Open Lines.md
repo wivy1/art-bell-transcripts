@@ -1463,7 +1463,13 @@ The linear way of thinking is going to win, and you're going to say, I don't kno
 Exactly. You're going to brainwash yourself.
 
 [02:06:05] Art Bell:  
-Yes. Yeah. As you were brainwashed as a child, which is a circle back to the beginning of our conversation.
+Yes.
+
+[02:06:06] Morgan Spence:  
+Right.
+
+[02:06:06] Art Bell:  
+Yeah. As you were brainwashed as a child, which is a circle back to the beginning of our conversation.
 
 [02:06:12] Morgan Spence:  
 Absolutely.
@@ -1516,11 +1522,8 @@ Well, you will before the night is over get some calls that will say, "You bet y
 [02:09:28] Morgan Spence:  
 Yes. Right.
 
-[02:09:29] Art Bell:  
-Well,
-
 [02:09:30] Morgan Spence:  
-Now here I want to address one thing. As far as this thing goes about evil,
+Well, now here I want to address one thing. As far as this thing goes about evil,
 
 [02:09:36] Art Bell:  
 Yes,

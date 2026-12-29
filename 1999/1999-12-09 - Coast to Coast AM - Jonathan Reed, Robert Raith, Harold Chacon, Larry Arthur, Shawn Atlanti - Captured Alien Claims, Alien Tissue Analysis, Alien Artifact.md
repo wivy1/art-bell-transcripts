@@ -1782,6 +1782,7 @@ How much of it came out?
 [02:23:56] Art Bell:  
 Yep.
 
+[02:23:57] Jonathan Reed:  
 Actually viewable?
 
 [02:23:58] Art Bell:  

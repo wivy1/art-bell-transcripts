@@ -247,7 +247,7 @@ It's a very serious problem. Drive-by shootings almost every night. They have 90
 Well, I lived in Las Vegas, yes, Sheriff, for many, many years.
 
 [00:15:21] Joe Arpaio:  
-Where are you calling from?
+No, where are you calling from?
 
 [00:15:23] Art Bell:  
 I'm actually in a place called Pahrump, Nevada, which is about 65 miles west of Las Vegas.
@@ -2817,7 +2817,7 @@ Yes, Art Bell.
 Hello.
 
 [02:35:14] Caller 39 (Jeff):  
-Hi, first-time caller, Jeff, from up in Everett, Washington.
+Hi, I'm a first-time caller, Jeff, from up in Everett, Washington.
 
 [02:35:17] Art Bell:  
 Everett, yes, Jeff. Hi.

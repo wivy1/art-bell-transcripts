@@ -746,10 +746,16 @@ You didn't say that.
 Absolutely not. I remind you to hark back to my first 10 minutes, or to the after the break.
 
 [00:57:49] Art Bell:  
-I do remember.
+I do remember the-
 
-[00:57:51] Edward A. Dames:  
-The reason I left the service. The test, the environmental damage that the Department of Defense had cavalierly afflicted upon our own garden, and that was unconscionable.
+[00:57:50] Edward A. Dames:  
+One of the reasons I left the service.
+
+[00:57:52] Art Bell:  
+The test.
+
+[00:57:53] Edward A. Dames:  
+The environmental damage that the Department of Defense had cavalierly afflicted upon our own garden, and that was unconscionable.
 
 [00:58:06] Art Bell:  
 My next question would be one you couldn't answer, huh?
@@ -1610,7 +1616,13 @@ All right, go ahead. Just go for it.
 All right. First of all, in your board of directors, is John B. Alexander one of the members?
 
 [01:55:21] Edward A. Dames:  
-Not any longer, but he is still a confidant and an advisor.
+Not any longer, but-
+
+[01:55:21] Caller 4 (Patrick):  
+Colonel Alexander?
+
+[01:55:23] Edward A. Dames:  
+Not any longer, but he is a good- he's still a confidant and an advisor.
 
 [01:55:27] Art Bell:  
 I like John Alexander. John Alexander is my friend,

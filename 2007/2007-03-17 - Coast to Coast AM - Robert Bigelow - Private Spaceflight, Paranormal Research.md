@@ -643,7 +643,7 @@ Okay. Well, you said something earlier that caught my attention, and you were la
 Well, we would because first of all, you wouldn't start World War Three over that kind of an event. It's not life-threatening. You know, it's not threatening any other sovereign country, and you know, trade and commerce would proceed merrily on its way. So nobody is getting harmed in the process physically. There's you know, you wouldn't start a war over that. Also, there is so much ambiguity about the '67 space treaty that we mentioned earlier, and that a lot of folks feel that it just doesn't hold water anymore. India is declaring a space program, and other countries, even Britain has, I mean, a lunar program. India intends to package send a package to the moon, and Russia and China have now partnered in that regard.
 
 [01:11:13] Art Bell:  
-I think even Germany said-
+I think even Germany said something about this.
 
 [01:11:15] Robert Bigelow:  
 Even Germany, even England, yes, a number of countries have. So I think you know, the '67 treaty probably is going to be interpreted quite differently through application.
@@ -763,7 +763,13 @@ No, not yet, as of this time.
 How would you react to such a request?
 
 [01:24:14] Robert Bigelow:  
-Well, it would have to be an awfully good reason. I mean, you know, we are Americans and we feel as patriotic as the next guy. But we would have to really be convinced that such a demand it would have to get into the context of not just probably a request but an actual demand. We have already experienced something in a different kind of way. Other. Other, in a different context, and we-
+Well, it would have to be an awfully good reason. I mean, you know, we are Americans and we feel as patriotic as the next guy. But we would have to really be convinced that such a demand it would have to get into the context of not just probably a request but an actual demand. We have already experienced something in a different kind of way. Other. Other, in a different context, and-
+
+[01:24:49] Art Bell:  
+Oh?
+
+[01:24:51] Robert Bigelow:  
+And we-
 
 [01:24:53] Art Bell:  
 Can you talk about it?
@@ -1161,8 +1167,8 @@ Oh my gosh, you have indeed set the highest standards for excellence in radio br
 [02:20:45] Art Bell:  
 Thank you very much.
 
-[02:20:46] David Kagan:  
-I mean-
+[02:20:45] David Kagan:  
+Literally. I mean, literally throughout-
 
 [02:20:47] Art Bell:  
 This is David who wrote a book called Sunstroke, which was about a satellite that returned energy. It was a science fiction book about a satellite that returned energy to Earth, and of course, in science fiction, so in that book, the satellite began to wander, and of course the field of energy began to burn its path across buildings and humanity and everything in its way. David Kagan, is that correct?

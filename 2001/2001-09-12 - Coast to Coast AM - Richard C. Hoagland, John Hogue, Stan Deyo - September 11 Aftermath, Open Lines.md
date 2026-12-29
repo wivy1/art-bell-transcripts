@@ -1456,7 +1456,7 @@ No, no, don't get me wrong. I'm not. I'm just sort of pre-warning. This is the s
 I think I understand that, but I appreciate your point of view. Where do you stand on all of this now, other than what you just said? If you were the guy in charge of answering what has happened in New York, what would you do?
 
 [02:06:13] Caller 18:  
-Who? The question.
+Whew. Tough question.
 
 [02:06:15] Art Bell:  
 Uh-huh. Yes. I make my living asking.
@@ -1577,10 +1577,22 @@ Well, that's why I believe that we should, prior to the attack, the president sh
 Absolutely, 100% agree with you. We need that declaration from the United States Congress official vote because that's what we're at. Otherwise, it's just a military strike, a tit for tat thing, and that that won't work.
 
 [02:15:15] Art Bell:  
-Agreed, sir. Thank you very much. Absolutely agreed. On my international line, you are on the air. Where are you calling from, please? Turn your radio or your computer off and tell me where you're calling from, please. Hello. Hello. Yes, sir.
+Agreed, sir. Thank you very much. Absolutely agreed. On my international line, you are on the air. Where are you calling from, please? Turn your radio or your computer off and tell me where you're calling from, please. Hello.
+
+[02:15:29] Caller 21:  
+Hello.
+
+[02:15:29] Art Bell:  
+Yes, sir.
 
 [02:15:30] Caller 21:  
-Oh my God, I'm on the line. Yes, Art.
+Oh my God, I'm on the line.
+
+[02:15:32] Art Bell:  
+Yes.
+
+[02:15:32] Caller 21:  
+Art.
 
 [02:15:33] Art Bell:  
 Actually, you're on the air, sir. Where are you?

@@ -1589,7 +1589,13 @@ The only mechanism I can see that could bring that about would be the apathy tow
 Oh well, thank God we have no apathy in this country, so we're-
 
 [02:44:10] Peter Cochrane:  
-Well throughout the Western world. You see a growing disenchantment with politics and the system, and certainly in the UK, you have to worry about the prospect of people getting in control by default. There are people who are in politics, who are inside the system, who have declared the kind of things that they want to do that frankly worry me, and I feel that democracy is the best system we've come up with yet. But if people abdicate their responsibility to actually take part in democracy, then we may get just deserts in that sense. But I agree with the caller. The 1984 scenario is very, very difficult to bring about. In truth, if we have got and continue to maintain responsible government.
+Well throughout the Western world. You see a growing disenchantment with politics and the system, and certainly in the UK, you have to worry about the prospect of people getting in control by default. There are people who are in politics, who are inside the system, who have declared the kind of things that they want to do that frankly worry me, and I feel that democracy is the best system we've come up with yet. But if people abdicate their responsibility to actually take part in democracy,
+
+[02:44:53] Art Bell:  
+Mm-hmm.
+
+[02:44:54] Peter Cochrane:  
+Then we may get our just deserts in that sense. But I agree with the caller. The 1984 scenario is very, very difficult to bring about. In truth, if we have got and continue to maintain responsible government.
 
 [02:45:10] Art Bell:  
 All right, international line. You're on the air with Peter Cochrane. Hi.

@@ -2387,10 +2387,10 @@ Not here. I'm at this phone.
 Okay.
 
 [02:34:34] Kal Korff:  
-I can try to. Depends on who's in the building.
+I can try to. Depends on who's in the building. You know, it's-
 
-[02:34:39] Art Bell:  
-You know. No, I understand. It's late. It's early.
+[02:34:40] Art Bell:  
+No, I understand. It's late. It's early.
 
 [02:34:42] Kal Korff:  
 Do you need me to send you something?

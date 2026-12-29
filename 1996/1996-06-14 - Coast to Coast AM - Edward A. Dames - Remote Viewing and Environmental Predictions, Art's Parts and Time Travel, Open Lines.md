@@ -1133,10 +1133,10 @@ We need stable people. They have to be emotionally stable. They're going to be u
 May wish they'd never seen. Is it? Is it? What do we know about the nature of the threat of the future, Major? Knowing some of the things that you know, can we change them? And if we can, should we?
 
 [01:51:19] Edward A. Dames:  
-I don't know. I assume that corporately, as a race, we can change things because I know that we have a certain range of response to change. We can change things within a certain range as individuals. So I assume that that extends to us corporately. Whether or not we should is an eschatological problem, and it
+I don't know. I assume that corporately, as a race, we can change things because I know that we have a certain range of response to change. We can change things within a certain range as individuals. So I assume that that extends to us corporately. Whether or not we should is an eschatological problem, and-
 
 [01:51:40] Art Bell:  
-Is.
+It is, yes.
 
 [01:51:41] Edward A. Dames:  
 I just can't answer that. I'm just an average guy.

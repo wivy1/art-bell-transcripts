@@ -448,7 +448,13 @@ Thanks for taking my call. Okay, my ghost story happened about 15 years ago. I w
 Right.
 
 [00:55:57] Caller 9 (Brian):  
-And as I gained, like it started to freak me out. It started to get bigger, and I didn't know how to take it. So I was telling the person on the phone, like, "Hey, man, this like thing's growing in the corner of my vision. I can't stop it." And as I got more afraid of it, it became bigger and bigger, and as I looked at it, it began to materialize into what I could barely tell was a face. And as the fear continually grew, it started to become more relevant in my vision. And I would look at it, and it would take on a newer, clearer form. And from what I could see of its face, it didn't look human. It looked like the best I've been able to explain to family and friends is like a punched all face. And it freaked me out because I couldn't tell what it was. But I was immediately I was like, "Is this real? What's going on?" My mind's going in like a million directions.
+And as I gained, like it started to freak me out. It started to get bigger, and I didn't know how to take it. So I was telling the person on the phone, like, "Hey, man, this like thing's growing in the corner of my vision. I can't stop it." And as I got more afraid of it, it became bigger and bigger, and as I looked at it, it began to materialize into what I could barely tell was a face. And
+
+[00:56:24] Art Bell:  
+Wow.
+
+[00:56:27] Caller 9 (Brian):  
+as the fear continually grew, it started to become more relevant in my vision. And I would look at it, and it would take on a newer, clearer form. And from what I could see of its face, it didn't look human. It looked like the best I've been able to explain to family and friends is like a punched all face. And it freaked me out because I couldn't tell what it was. But I was immediately I was like, "Is this real? What's going on?" My mind's going in like a million directions.
 
 [00:57:00] Art Bell:  
 Yeah, boy, that's a new one for me. I've never heard of this, and I do indeed understand what you're talking about. It was in something in your eye. In other words, it was in your own vision. How long did it last?

@@ -962,10 +962,10 @@ Yes, sir. And where are you?
 Well, I'm in Denver, Art. I can't listen that late on Sundays here.
 
 [01:09:00] Art Bell:  
-No, I understand. Go right ahead. Okay.
+No, I understand. Go right ahead.
 
 [01:09:02] Caller 14:  
-Well, I don't know how scary this is, but it's true. One night I was sleeping and I woke up to find myself- you talk about feeling a presence, and it wasn't a divine presence, but it felt kind of ominous to me. In fact, I was kind of frightened, but I felt like a weight on top of my body, and I started feeling myself spinning on the bed, which, like I said, it did frighten me, and I wasn't having any of it, so I started. Not that I'm particularly, well, I am religious, but anyway, I started reciting the Lord's Prayer, but it wasn't having any effect, and I said to myself, "Well, geez, what a good this does, you know." And-
+Okay. Well, I don't know how scary this is, but it's true. One night I was sleeping and I woke up to find myself- you talk about feeling a presence, and it wasn't a divine presence, but it felt kind of ominous to me. In fact, I was kind of frightened, but I felt like a weight on top of my body, and I started feeling myself spinning on the bed, which, like I said, it did frighten me, and I wasn't having any of it, so I started. Not that I'm particularly, well, I am religious, but anyway, I started reciting the Lord's Prayer, but it wasn't having any effect, and I said to myself, "Well, geez, what a good this does, you know." And-
 
 [01:09:52] Art Bell:  
 Oh, ye of little faith! Tempted to say. In other words, you tried the Lord's Prayer once, and when the weight was still-
@@ -992,13 +992,19 @@ And again, it's the sense or the feeling, and another story with regard to a dog
 
 Haven't you ever felt something that your dog first felt? It'll get up and start to bark, or your cat will totally freak out, or whatever animal you have around, and then you'll feel it. Something's close. Something's near. There's a presence. Maybe nothing more than that. They feel it first, usually.
 
-On the toll-free line, you're on the air. Good morning.
+On the toll-free line, you're on the air. Good morning. Hello?
 
-[01:12:07] Caller 15:  
-Hello? Hello?
+[01:12:08] Caller 15:  
+Hello?
 
 [01:12:09] Art Bell:  
-Yes, ma'am. Turn your radio off, please. And tell us where you're calling from.
+Yes, ma'am. Turn your radio off, please.
+
+[01:12:11] Caller 15:  
+Okay.
+
+[01:12:13] Art Bell:  
+And tell us where you're calling from.
 
 [01:12:15] Caller 15:  
 Granite City, Illinois.
@@ -1634,7 +1640,7 @@ All right, I appreciate the story. It is interesting that sometimes things are h
 On our wild card line, you're on the air. Good morning.
 
 [01:55:52] Caller 24 (Aaron):  
-Oh, this is Aaron in Edmonds, Washington.
+Hello, Art, this is Aaron in Edmonds, Washington.
 
 [01:55:54] Art Bell:  
 Edmonds, Washington. Yes, sir.

@@ -371,10 +371,10 @@ Oh yes, I-
 Have you heard that one?
 
 [00:24:27] Art Bell:  
-Yes, indeed. Each one urging the other to move. Yeah.
+Yes, indeed. Each one urging the other to move.
 
-[00:24:30] Leland Gregory:  
-"I suggest you move because we're a lighthouse."
+[00:24:29] Leland Gregory:  
+Yeah, "I suggest you move because we're a lighthouse."
 
 [00:24:32] Art Bell:  
 That's right. All right, hold it right there. We'll come right back and we'll get into this CD, and you guys aren't going to believe it. Here's a very short one. A DC-10 had an exceedingly long rollout after landing with his approach speed just a little too high. San Jose Tower, American 751 Heavy, turn right at the end if able. If not, take the Guadalupe exit off of Highway 101 and make a right at the light to return to the airport. A kind of a dry way for a San Jose controller to tell the fellow, "You're about to run off the end, bud. You're coming in awful hot here." They have a very dry sense of humor. Once again, here's Leland. Hi, Leland.
@@ -2702,13 +2702,19 @@ You know what? It must have been hit when the dog stepped on it.
 Okay, watch the phone, please.
 
 [01:27:59] Leland Gregory:  
-The dog stepped on it. The dog stepped on it. Right, and people have. We got. I actually have an entire tape of callbacks where the operator would call back and the person say, you know, no, I didn't call 911. It must have happened when I hit the brakes and the phone hit the floor. And then a lot of people start getting very mean about it. No, I didn't call 911. Why would I call 911? Well, your phone called us. No, it didn't. There's no way. It's in my back pocket.
+The dog stepped on it. The dog stepped on it. Right, and people have. We got. I actually have an entire tape of callbacks where the operator would call back and the person say, you know, no, I didn't call 911. It must have happened when I hit the brakes and the phone hit the floor. And then a lot of people start getting very mean about it. No, I didn't call 911. Why would I call 911? Well, your phone called us. No, it didn't. There's no way.
+
+[01:28:25] Art Bell:  
+That's right.
+
+[01:28:25] Leland Gregory:  
+It's in my back pocket.
 
 [01:28:26] Art Bell:  
 That's right.
 
-[01:28:26] Leland Gregory:  
-That's right. Like, yeah, did you activate the keyguard? Don't know how to do that. Read the manual, you know.
+[01:28:27] Leland Gregory:  
+It's like, yeah, did you activate the keyguard? Don't know how to do that. Read the manual, you know.
 
 [01:28:34] Art Bell:  
 Yes.
@@ -3326,7 +3332,13 @@ That's right.
 Because it is illegal to call 911.
 
 [01:41:43] Art Bell:  
-That's right. Besides, it would not be au naturel. It would be all faked. And who even knows if you would make it to the CD? Exactly. Even after you got out of jail.
+That's right. Besides, it would not be au naturel. It would be all faked. And who even knows if you would make it to the CD?
+
+[01:41:50] Leland Gregory:  
+Exactly.
+
+[01:41:50] Art Bell:  
+Even after you got out of jail.
 
 [01:41:52] Leland Gregory:  
 Right. So just don't. The 911 systems are clogged as they are. I'm not encouraging anyone to make stupid phone calls. If you do decide that you're going to be oh so clever and make a stupid phone call, the next sound you hear will be a policeman knocking on your door.

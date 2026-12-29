@@ -1517,10 +1517,10 @@ One and three.
 You're right in the middle.
 
 [01:44:09] Art Bell:  
-Huh. All right. Very quickly, maybe we've got time for one more before the bottom of the hour. East of the Rockies, you're on the air with Seth and Art.
+Huh. All right. Very quickly, maybe we've got time for one more before the bottom of the hour. East of the Rockies, you're on the air with Seth and Art. Hi.
 
 [01:44:19] Caller 5:  
-Hi. Hi.
+Hi.
 
 [01:44:19] Art Bell:  
 Where are you?
@@ -1994,10 +1994,7 @@ All right. I hope you get a lot of money.
 Well, we'll put it to very good use.
 
 [02:18:27] Art Bell:  
-First-time caller line. You're on the air.
-
-[02:18:29] Art Bell:  
-Hi.
+First-time caller line. You're on the air. Hi.
 
 [02:18:31] Caller 9 (Steve):  
 Good morning, Art. This is Steve in Juneau, Alaska.

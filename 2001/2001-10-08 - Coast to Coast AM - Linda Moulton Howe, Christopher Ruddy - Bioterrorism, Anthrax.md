@@ -1097,7 +1097,7 @@ Hi. You don't normally have that hissing noise when it switches.
 That's because we have silent switches now.
 
 [02:03:28] Caller 7:  
-Oh.
+Oh, okay.
 
 [02:03:29] Art Bell:  
 So when I say West of the Rockies and you're called in on West of the Rockies, that means you.

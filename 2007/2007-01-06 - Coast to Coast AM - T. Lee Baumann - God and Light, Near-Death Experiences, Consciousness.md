@@ -44,10 +44,34 @@ Well, basically, though, the precept is that all points in time exist simultaneo
 All right. Let's. I don't think I'm going to grasp it, but let's say let's just let's go go with what you're saying. How does that affect abortion?
 
 [00:15:25] Caller 1:  
-Okay. Well, the point is, if a person's conception and their death simultaneously take place, yes, because every point in time exists simultaneously. Yes. And abortion simply prevents that person from fulfilling an entire lifespan. Yes. Oh, I thought you would get this immediately.
+Okay. Well, the point is, if a person's conception and their death simultaneously take place-
+
+[00:15:33] Art Bell:  
+Yes.
+
+[00:15:33] Caller 1:  
+Because every point in time exists simultaneously.
+
+[00:15:37] Art Bell:  
+Yes.
+
+[00:15:37] Caller 1:  
+And abortion simply prevents that person from fulfilling an entire lifespan.
+
+[00:15:47] Art Bell:  
+Yes.
+
+[00:15:50] Caller 1:  
+Oh, I thought you would get this immediately.
 
 [00:15:52] Art Bell:  
-No, because
+No.
+
+[00:15:53] Caller 1:  
+Because-
+
+[00:15:54] Art Bell:  
+I'm not.
 
 [00:15:55] Caller 1:  
 If every point in time-
@@ -607,7 +631,13 @@ You have to realize that we are confined to four dimensions, and we live with ti
 But is that - you're telling me that's what the experiment proved that it traveled in this experiment without regard to time?
 
 [00:58:49] T. Lee Baumann:  
-Exactly, exactly. And you know the first experiment, the double slit experiment, was so. I mean, the results were so unpredictable that the physicists then developed a whole series of experiments afterwards.
+Exactly, exactly.
+
+[00:58:51] Art Bell:  
+Huh.
+
+[00:58:52] T. Lee Baumann:  
+And you know the first experiment, the double slit experiment, was so. I mean, the results were so unpredictable that the physicists then developed a whole series of experiments afterwards.
 
 [00:59:07] Art Bell:  
 All right, we'll talk about all that in a moment. We're hard up against a break here. Dr. Lee Baumann is my guest.
@@ -1284,7 +1314,13 @@ I have a question about once when I was ill, and right before I didn't pass out,
 I wasn't clear. I'm sorry, doctor.
 
 [02:20:17] T. Lee Baumann:  
-Not familiar with the grid. Certainly, I've heard various scenarios for different type of near death like experiences. The grid, I cannot give or even give an opinion on. I'm not familiar with it.
+I am not familiar with the grid.
+
+[02:20:20] Art Bell:  
+Right.
+
+[02:20:20] T. Lee Baumann:  
+Certainly, I've heard various scenarios for different type of near death like experiences. The grid, I cannot give or even give an opinion on. I'm not familiar with it.
 
 [02:20:37] Art Bell:  
 Okay. Can you describe what you mean by the a grid?

@@ -550,7 +550,7 @@ But they do.
 It just happens to them. They're talking. They're sitting there talking, minding their own business, and all of a sudden-
 
 [00:46:52] Art Bell:  
-There's some guy.
+There's some guy in there.
 
 [00:46:53] Bonnie Crystal:  
 Someone from Sweden comes in.

@@ -1320,10 +1320,7 @@ Yeah.
 You don't think the bottom would fall right out of the market for pot if they allowed it nationwide, do you?
 
 [01:09:39] Art Bell:  
-The bottom fall out?
-
-[01:09:40] Art Bell:  
-What do you mean?
+The bottom fall out? What do you mean?
 
 [01:09:40] Willie Nelson:  
 Well, I don't know. I think the bottom would fall out of the black market end of it. Once they legalized it, I mean, those guys would have to figure out something else to sell.
@@ -1371,10 +1368,10 @@ You know. You know, we were talking about reincarnation. Your place, your place 
 I think I've been around a few times.
 
 [01:11:58] Art Bell:  
-Yep. Yeah, I do too. West of the Rockies, you're on the air with the guy who's been around a few times, Willie. Willie Nelson.
+Yep. Yeah, I do too. West of the Rockies, you're on the air with the guy who's been around a few times, Willie. Willie Nelson. Hi.
 
 [01:12:07] Caller 9 (Tony):  
-Hi. Hi, this is Tony in Palm Desert.
+Hi, this is Tony in Palm Desert.
 
 [01:12:09] Art Bell:  
 Hi, Tony.

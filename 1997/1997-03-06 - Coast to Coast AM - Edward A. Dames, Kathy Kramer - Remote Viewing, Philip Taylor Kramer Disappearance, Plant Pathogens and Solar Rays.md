@@ -973,10 +973,10 @@ To the west, I'm sorry, to the east more, probably another 100 miles.
 Little to the east of Vancouver, yeah, right.
 
 [01:43:59] Edward A. Dames:  
-Right in that area there, and other are your a lot of Europeans end up describing the area around Liechtenstein and Switzerland. So both
+Right in that area there, and other are your a lot of Europeans end up describing the area around Liechtenstein and Switzerland. So-
 
 [01:44:12] Art Bell:  
-Of these are cold areas, and I presume that bears somewhat on it.
+Both of these are cold areas, and I presume that bears somewhat on it.
 
 [01:44:17] Edward A. Dames:  
 I think that my guess, my hunch before was that cold areas, for reasons that we talked about, water, fresh water, were important. Why? Why specifically the collective unconscious points viewers to these areas and areas like these? I don't know yet, but I know that these are sanctuaries. All right, there is, and they're not in large cities.

@@ -569,10 +569,10 @@ That we represent an important voice that now must be included in the dialogue, 
 Well, Richard, if what you anomalous guys say turns out to be true, you represent the main reason to go to Mars.
 
 [00:38:52] Richard C. Hoagland:  
-That's what you
+That's what Peter pointed out.
 
 [00:38:53] Art Bell:  
-Pointed out. The main reason to go to Mars.
+The main, the main reason to go to Mars.
 
 [00:38:55] Richard C. Hoagland:  
 That is what Peter pointed out, and that was a point on which Garvin blinked. He said, "Well, I'm not really prepared to talk about that today. I came here to talk about your images and your requests and how we're trying to fulfill those." So it was that I used as the break point to get into the politics of Brookings,
@@ -1523,7 +1523,7 @@ I wouldn't want to give them that out.
 No, I guess I wouldn't either. Now, there's-I want to talk to you a little bit about using the sun or using solar winds to travel in space. There are solar winds, aren't there? These particles that are just washing along like ocean waves.
 
 [02:01:14] Ramon E. Lopez:  
-That's right. Just a million miles an hour, generally blowing out from
+That's right. Just a million miles an hour, generally blowing out from the sun.
 
 [02:01:18] Art Bell:  
 A million miles an hour. So I've read lots of good science fiction where they put up these giant solar sails, and they catch these waves, and pretty soon, before you know it, they're doing darn near the speed of light.

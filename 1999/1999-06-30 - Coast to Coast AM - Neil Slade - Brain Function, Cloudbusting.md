@@ -2419,7 +2419,7 @@ Yes.
 They don't actually transmit those low frequencies. What they do is, they take two higher frequencies, if you can grasp the concept, carrier waves. They beat carrier waves, and they beat them together until they get very close to zero beat within a few cycles of zero beat, and that's how they achieve the frequencies that are then transmitted. So controversial, they believe they may indeed affect human behavior.
 
 [02:06:37] Caller 9:  
-Yeah. Yeah. Yes. Well, this is getting up to the question of a potential thing arising and it also mentions the book by the Air Force on a radiofrequency dosimetry book, about the dosage of frequencies we put out and how it affects the human brain.
+Yeah. Yeah. Yes. Well, this is getting up to the question of a potential thing arising and it also mentions the book by the Air Force on a radiofrequency dosimetry handbook, about the dosage of frequencies we put out and how it affects the human brain.
 
 [02:06:56] Art Bell:  
 Yes.

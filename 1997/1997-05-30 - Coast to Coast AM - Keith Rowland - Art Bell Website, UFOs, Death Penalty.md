@@ -83,7 +83,7 @@ All right. I would imagine then, if it is on television news, that it's getting 
 Hello. Hello, Art.
 
 [00:12:09] Art Bell:  
-Yes, that would be.
+Yes, that would be me.
 
 [00:12:09] Caller 2 (Will):  
 Yeah. Hello, Art. Art, I was listening to you. I listen to you almost every night. This is Will from Chicago.

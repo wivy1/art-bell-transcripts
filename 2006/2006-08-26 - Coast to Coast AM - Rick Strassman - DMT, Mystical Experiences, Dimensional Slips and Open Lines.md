@@ -1427,10 +1427,10 @@ Well, it actually kind of relates to what we're talking about tonight.
 Uh huh. And I've Googled her a million times and can't. She's like she fell off the face of the earth, but anyway, just wondered whether you might know where it happened to her.
 
 [02:19:34] Art Bell:  
-No, I'm sorry, I don't. And that's you're right. I mean, that's happened to a number of my guests. They have just virtually fallen off the face of the Earth. Certainly, that relates to the time travel guests that I've had. Of the people that I considered to have legitimately been working on time travel, they're all gone. They're literally all gone. Doctor, I've mentioned them before. Doctor David Anderson is a very good example of that. And then, of course, well, you all remember the man who stole some transformers. He's gone too. Wildcard line, you're on the air.
+No, I'm sorry, I don't. And that's you're right. I mean, that's happened to a number of my guests. They have just virtually fallen off the face of the Earth. Certainly, that relates to the time travel guests that I've had. Of the people that I considered to have legitimately been working on time travel, they're all gone. They're literally all gone. Doctor, I've mentioned them before. Doctor David Anderson is a very good example of that. And then, of course, well, you all remember the man who stole some transformers. He's gone too. Wildcard line, you're on the air. Hello.
 
 [02:20:11] Caller 29 (Bruce):  
-Hello. Hi, Bruce here from California, KFI Country. How you doing?
+Hi, Bruce here from California, KFI Country. How you doing?
 
 [02:20:14] Art Bell:  
 Hey, Bruce.

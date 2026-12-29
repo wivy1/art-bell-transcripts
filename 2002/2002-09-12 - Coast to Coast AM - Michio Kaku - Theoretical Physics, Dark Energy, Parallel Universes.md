@@ -1157,9 +1157,15 @@ I don't know.
 And if there's no pressure on him, he's not going to do nothing.
 
 [01:41:00] Art Bell:  
-Well, he sat back and allowed the cruises to come in before, as he overplayed his hands.
+Well, he's, he sat back and allowed the cruises to come in before, as, as-
 
-[01:41:07] Michio Kaku:  
+[01:41:05] Michio Kaku:  
+He overplayed his hand.
+
+[01:41:07] Art Bell:  
+His choice. Overplayed?
+
+[01:41:08] Michio Kaku:  
 Overplayed his hand. He thought that American casualties would be so great that Americans would leave because Americans cannot stand casualties. You know, too many widows on Nightline every night talking about their dead sons.
 
 [01:41:20] Art Bell:  

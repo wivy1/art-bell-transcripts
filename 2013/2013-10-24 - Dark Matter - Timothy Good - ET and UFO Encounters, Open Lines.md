@@ -100,7 +100,19 @@ Wow, that is a wow. They get that kind of. I'm curious, Timothy, on radar, how w
 Well, I wouldn't. I wouldn't know. I don't have the technical expertise to answer that one, Art. But that's amazing. Certainly, the radar is extremely sophisticated and getting increasingly sophisticated, if not completely perfected by now.
 
 [00:21:43] Art Bell:  
-Oh, I can only imagine what the top level, you know, military stuff is able to do. They're always way, way ahead of the rest of us. That's amazing. That's really amazing. You can tell the type of an engine on radar, direct, reflect radar. Incredible. Okay, so I can see how your interest was sparked. Now, for me, it didn't take a sighting, and it was really funny, Timothy. After I got interested in ufology, really fascinated by it, I had you know my own little sighting or big sighting, and at that point, life changes, and you know what you saw.
+Oh, I can only imagine what the top level, you know, military stuff is able to do. They're always way, way ahead of the rest of us. That's amazing. That's really amazing.
+
+[00:21:54] Timothy Good:  
+Yeah.
+
+[00:21:54] Art Bell:  
+You can tell the type of an engine on radar, direct, reflect radar. Incredible.
+
+[00:22:00] Timothy Good:  
+Uh-huh.
+
+[00:22:02] Art Bell:  
+Okay, so I can see how your interest was sparked. Now, for me, it didn't take a sighting, and it was really funny, Timothy. After I got interested in ufology, really fascinated by it, I had you know my own little sighting or big sighting, and at that point, life changes, and you know what you saw.
 
 [00:22:29] Timothy Good:  
 Yeah.
@@ -488,7 +500,13 @@ Actually, it's just over the hill from me, Timothy.
 Good.
 
 [01:05:54] Art Bell:  
-Literally over the hill, I can look at the hill that divides myself from Area 51. And when I take the back way to go to Las Vegas, I can pass very near it. So, or I can drive right to the mailbox. I mean, I'm that close.
+Literally over the hill, I can look at the hill that divides myself from Area 51.
+
+[01:05:59] Timothy Good:  
+Uh-huh.
+
+[01:06:00] Art Bell:  
+And when I take the back way to go to Las Vegas, I can pass very near it. So, or I can drive right to the mailbox. I mean, I'm that close.
 
 [01:06:11] Timothy Good:  
 Yeah, yeah.

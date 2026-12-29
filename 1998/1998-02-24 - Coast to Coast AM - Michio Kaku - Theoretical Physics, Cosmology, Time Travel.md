@@ -83,7 +83,19 @@ Right.
 Einstein comes along and says, "Oh, wait a minute. That's too simple. The stage can be curved. And if you are playing, you know Cyrano de Bergerac, or you're playing Brad Pitt on a stage that's curved, and you try to walk across that stage, then you feel a force tugging at you. It's impossible to walk in a straight line, and that Einstein said is gravity. So gravity is caused by the fact that the stage on which the actors act and dance and play and sing is bent, is warped, is curved, and as a consequence, that gives you the illusion of gravity. Now let's add some higher dimensions, and let's let them be curved as well. Okay, and these dimensions can ripple.
 
 [00:15:39] Art Bell:  
-But wait, wait, wait, wait. The illusion of gravity. I can't grasp that gravity is more than an illusion. If I drop this lighter, it hits the desk. It doesn't stay in space. It doesn't rise up. It inevitably hits the desk. How can that be described as an illusion?
+But wait, wait, wait, wait. The illusion of gravity. I can't grasp that gravity is more than an illusion. If I drop this lighter, it hits the desk.
+
+[00:15:52] Michio Kaku:  
+Right.
+
+[00:15:52] Art Bell:  
+It doesn't stay in space. It doesn't rise up. It inevitably hits the desk.
+
+[00:15:56] Michio Kaku:  
+That's correct.
+
+[00:15:57] Art Bell:  
+How, how can that be described as an illusion?
 
 [00:16:00] Michio Kaku:  
 Well, the illusion is when we call it a force. Because what is force? Well, force is what makes an object move. But then that's circular, right?

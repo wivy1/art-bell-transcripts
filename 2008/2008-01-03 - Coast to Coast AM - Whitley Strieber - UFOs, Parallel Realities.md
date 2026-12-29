@@ -769,7 +769,7 @@ I know.
 So it was. It was. How did you move from one to the next?
 
 [01:11:14] Whitley Strieber:  
-Well, the thing that was weird was that I actually didn't at first I did, but then I was in all of them at once. It was I can't even describe what it was like. It was like I was inside all of these different consciousnesses and all of these different lives, all at the same time.
+Well, the thing that was weird was that I actually didn't. At first I did, but then they were- I was in all of them at once. It was I can't even describe what it was like. It was like I was inside all of these different consciousnesses and all of these different lives, all at the same time.
 
 [01:11:35] Art Bell:  
 Wow!
@@ -1224,10 +1224,10 @@ Somebody can, yeah. Somebody can sit out there and listen to all this and say, "
 I'm a horror novelist, a highly imaginative person. I'm really good at describing strange things that happened to me. But at the same time, I'm a professional writer of scary, weird stories. And now I'm suddenly claiming that they're all real. I mean, it's easy to deny that. I'm not Carl Sagan, that's for sure.
 
 [01:57:03] Art Bell:  
-So maybe both sides live in some fear of that door opening. Maybe all sides.
+So maybe both sides live in some fear of that door opening. Maybe all sides, because we're talking about-
 
 [01:57:09] Whitley Strieber:  
-I think you're making a really fascinating point because either they're out there banging on the door and we're not opening it, or they don't want it opened either. And there's a lot of reasons why that second thing might be true, especially because the last thing they would want may be for us to just be totally concentrated on them and not living our lives and unfolding in the way that they would like to watch and learn.
+I think you're making- I think you're making a really fascinating point because either they're out there banging on the door and we're not opening it, or they don't want it opened either. And there's a lot of reasons why that second thing might be true, especially because the last thing they would want may be for us to just be totally concentrated on them and not living our lives and unfolding in the way that they would like to watch and learn.
 
 [01:57:38] Art Bell:  
 Well, we might end up wrecking their lives or their dimension.

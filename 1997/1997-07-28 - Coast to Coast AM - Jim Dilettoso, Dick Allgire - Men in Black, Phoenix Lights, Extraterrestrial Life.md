@@ -1031,10 +1031,19 @@ That's it. Off, off, off. And where are you?
 I'm calling from Atlanta.
 
 [01:08:53] Art Bell:  
-Atlanta, Georgia. Yes, sir. Have you GST?
+Atlanta, Georgia.
+
+[01:08:54] Caller 19:  
+Yes, sir.
+
+[01:08:54] Art Bell:  
+WGST?
 
 [01:08:56] Caller 19:  
-Yes, sir. Planet Radio.
+Yes, sir.
+
+[01:08:56] Art Bell:  
+Planet Radio.
 
 [01:08:59] Caller 19:  
 You know it.

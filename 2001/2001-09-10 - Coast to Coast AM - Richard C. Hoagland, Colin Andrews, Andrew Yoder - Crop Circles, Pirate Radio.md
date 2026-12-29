@@ -282,7 +282,13 @@ It could be somebody with a very big ego.
 I'll restrain myself. All right, and any other differences?
 
 [00:18:43] Richard C. Hoagland:  
-Well, the solar system line. If you look where our solar system is on the one on the right, and the one on the left here, you've got three raised planets, which indicate that whoever these guys are, they're claiming that we live on three planets in our quote solar system. And then at the very bottom, and now what you can do is slide your cursor down and kind of straddle the screen so you see image 5, and you keep part of image 4 just the bottom at the top of your screen.
+Well, the solar system line. If you look where our solar system is on the one on the right, and the one on the left here, you've got three raised planets, which indicate that whoever these guys are, they're claiming that we live on three planets in our quote solar system.
+
+[00:18:59] Art Bell:  
+Mm-hmm.
+
+[00:19:00] Richard C. Hoagland:  
+And then at the very bottom, and now what you can do is slide your cursor down and kind of straddle the screen so you see image 5, and you keep part of image 4 just the bottom at the top of your screen.
 
 [00:19:10] Art Bell:  
 All right, Richard, hold that thought as we have people going to image 5. We're going to break here at the bottom of the hour. Colin Andrews just ahead. A lot of people wanting to know what it is Colin's going to have to say about this because he's made some pretty wild statements about 80% of the crop circles out there being fake. We'll get into all that. I'm Art Bell. This is Coast to Coast AM.

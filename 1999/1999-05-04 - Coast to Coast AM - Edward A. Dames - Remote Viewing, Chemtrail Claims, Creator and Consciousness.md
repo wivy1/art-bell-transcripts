@@ -783,7 +783,13 @@ Years ago, the answer would have been unequivocally on my part, unequivocally ye
 Well, here's the biggie. Then suppose you remote viewed mine or anybody else's death, and you told them the circumstances, the rough time, and how it would happen. Could they change it?
 
 [01:15:04] Edward A. Dames:  
-It brings in- it seems- appears to bring in the paradox problem, but many times in these cases it doesn't. For instance, sometimes at the unconscious level, a person has chosen to check out. Now they may not consciously accept this when you tell them. As a remote viewer, you can see true, and you can say, "Hey, it looks like the psychological makeup of this individual is such that they have chosen to check out." And therefore, if you tell them, "Well, you're going to die of, let's say, liver disease," they may just accept that and check out anyway. And more often than not, in my business, that is what we have found.
+It brings in- it seems- appears to bring in the paradox problem, but many times in these cases it doesn't. For instance, sometimes at the unconscious level, a person has chosen to check out. Now they may not consciously accept this when you tell them.
+
+[01:15:22] Art Bell:  
+I hear you.
+
+[01:15:22] Edward A. Dames:  
+As a remote viewer, you can see true, and you can say, "Hey, it looks like the psychological makeup of this individual is such that they have chosen to check out." And therefore, if you tell them, "Well, you're going to die of, let's say, liver disease," they may just accept that and check out anyway. And more often than not, in my business, that is what we have found.
 
 [01:15:47] Art Bell:  
 Would you not worry that if you told somebody, "Okay, you're going to be checking out in three years, liver disease," wouldn't you worry that, kind of like voodoo, you had- you could never really be quite sure that you hadn't, in effect, caused that?

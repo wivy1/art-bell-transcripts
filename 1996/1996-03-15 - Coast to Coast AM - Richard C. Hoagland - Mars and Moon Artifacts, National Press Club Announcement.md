@@ -761,11 +761,11 @@ Why did we spend $2 billion on a Hubble space?
 [01:04:41] Art Bell:  
 All right. That that really is good answer. All right. All right. So that photograph is up there, and let's remind everybody else what else is up there. This New York Times article, incredible article, saying mankind would be destroyed if we get this information is up there, and coming back to the New York Times article for a second, it seems to be missing from the New York Times archives. Is that correct?
 
-[01:05:05] Richard C. Hoagland:  
-Yes. Yep.
+[01:05:04] Richard C. Hoagland:  
+Yep. Yep. Yep.
 
 [01:05:06] Art Bell:  
-Yep. I want everybody to know that. So, if they call the New York Times trying to get a copy of this,
+I want everybody to know that. So, if they call the New York Times trying to get a copy of this,
 
 [01:05:12] Richard C. Hoagland:  
 Yep.

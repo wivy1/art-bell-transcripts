@@ -719,7 +719,7 @@ Well, we could name the company and do some other things, but we're not going to
 All right, then there is another possibility, and that is that an investigative agency of some sort might contact you.
 
 [01:11:50] Edward A. Dames:  
-What? Well, I can't see why, Art. Who cares? I mean, what investigative agency?
+What? Well, I can't see why, Art. Who cares? I mean, what investigative agency would care about-
 
 [01:11:55] Art Bell:  
 That's true. That's true. Now, the one thing that bothered me and still does, as you know, there was a request, a very specific request for an investigation, which got a certain city council member in big trouble.
@@ -2147,7 +2147,13 @@ And again, we have a we have staff there all the time in chat rooms and bulletin
 Very good. All right, first-time caller line. You're on the air with Major Ed Dames. Hi.
 
 [02:55:49] Caller 21 (Catherine):  
-Hello. Hello. Hi, this is Catherine from Hollywood, California.
+Hello.
+
+[02:55:50] Art Bell:  
+Hello.
+
+[02:55:50] Caller 21 (Catherine):  
+Hi, this is Catherine from Hollywood, California.
 
 [02:55:53] Art Bell:  
 Hi, Catherine.

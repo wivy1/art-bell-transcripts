@@ -1726,10 +1726,16 @@ Oh, does he have like attitude?
 And he's not nice to us. An attitude doesn't even do justice. You listen on the air. This is really something. I've been meaning to say something about this. Here we've got this new female lover of a cat. I mean, this cat loves all human beings. It's unbelievable. She comes up and grabs you and hugs you around the neck. I mean that she is that lovable. She even loves my big cat. She goes over and licks him, tries to be friends. He bites her. She goes away. But the worst of it is, and I mean the worst of it is that my big cat, who has loved me, always been my friend, hates my guts now. I mean, this cat hates my guts. It's like he's holding me responsible for bringing her into the house. And when I go over and pet him now, he makes noises like that, right? And then if I keep petting him, he will hiss at me. Now he would be on my lap just like that any other time, right? But now, do you know why he comes on my lap? Only so that he can sit there for one moment and then extend every rear claw he has and launch himself like the space shuttle from my lap, my legs like right now are like shredded wheat. I'm not kidding. I'm not. It's to the point now where I know he's so angry at me. I won't let him get on my lap. I mean this cat is ticked off, and I can't understand why. Except that I brought this other cat into the house. I mean it wasn't. It was the both of us. My wife and I we both both brought him home. But he's angry at me. This is not light anger. This is a vendetta. This is if I could scratch your eyes out, I'd do it. You're bigger, so I'm not. But I'll get you when I can. I mean he is really angry at me. I don't know what to do about it.
 
 [02:04:18] Art Bell:  
-West of the Rockies, you're on the air. Hello. Yeah.
+West of the Rockies, you're on the air. Hello.
 
 [02:04:20] Caller 23:  
-Good evening, Art. The back man in Seattle.
+Yeah, good evening, Art.
+
+[02:04:22] Art Bell:  
+Hi.
+
+[02:04:22] Caller 23:  
+The Bag Man in Seattle.
 
 [02:04:24] Art Bell:  
 Yes, sir.
@@ -1864,10 +1870,16 @@ Oh no! You mean these occurred tonight?
 Tonight, I think he said he thought it was like a meteor.
 
 [02:08:28] Art Bell:  
-Really? No, no, no, no.
+Really?
+
+[02:08:29] Caller 25:  
+Yeah.
+
+[02:08:29] Art Bell:  
+No, no, no, no.
 
 [02:08:30] Caller 25:  
-Yeah, I heard that. I just heard it in the news at 4 Eastern.
+You hadn't heard that? I just heard it in the news at 4 Eastern.
 
 [02:08:35] Art Bell:  
 4 Eastern. Okay, that'd been last hour then.
@@ -1915,16 +1927,22 @@ Yeah.
 Probably where it landed.
 
 [02:09:14] Caller 25:  
-I think so. They said it landed in New York.
+I think so. They said it landed in New York, so.
+
+[02:09:17] Art Bell:  
+Yeah, see?
 
 [02:09:18] Caller 25:  
-So. Yeah.
+Yeah.
 
 [02:09:18] Art Bell:  
-See. Yeah. There you are.
+There you are.
 
-[02:09:19] Art Bell:  
-You got it. I'm getting so good at conspiracies and theories about things that I can just I can pop them out one after another.
+[02:09:19] Caller 25:  
+You got it.
+
+[02:09:20] Art Bell:  
+I'm getting so good at conspiracies and theories about things that I can just I can pop them out one after another.
 
 [02:09:27] Caller 25:  
 I like the thing about the octopus and the water and everything.
@@ -2442,10 +2460,16 @@ There you go.
 Yeah, everything like that eventually, eventually ends up in my newsletter. All right, sir. Thank you very much for the call. And have a wonderful morning. I'm going to go fight with that machine one more time. As for everybody else, they will take breaks. A deep Ito judge, a judge Ito breath, and we'll be right back.
 
 [02:33:57] Art Bell:  
-Wildcard line, you're on the air. Hello, Howard, how you doing? Okay, okay,
+Wildcard line, you're on the air. Hello.
 
-[02:34:02] Caller 34 (Alan):  
-I got some little quick things I'd like to talk about.
+[02:34:00] Caller 34 (Alan):  
+Hi, Art, how you doing?
+
+[02:34:01] Art Bell:  
+Okay.
+
+[02:34:03] Caller 34 (Alan):  
+Okay, I got some little quick things I'd like to talk about.
 
 [02:34:07] Art Bell:  
 All right,

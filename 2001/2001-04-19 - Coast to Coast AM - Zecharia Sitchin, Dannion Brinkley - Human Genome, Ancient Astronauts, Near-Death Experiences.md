@@ -1532,7 +1532,13 @@ Good morning. Dannion Brinkley is here, and we're right at the- literally at the
 I think it does. Where did that come from?
 
 [01:46:01] Art Bell:  
-That came from a gal named Tara up in Oregon. I've got a computer in front of me, and I can read these messages that are coming in.
+That came from a gal named Tara up in Oregon.
+
+[01:46:04] Dannion Brinkley:  
+Oh, thank you.
+
+[01:46:04] Art Bell:  
+I've got a computer in front of me, and I can read these messages that are coming in.
 
 [01:46:08] Dannion Brinkley:  
 I've been there, Art.

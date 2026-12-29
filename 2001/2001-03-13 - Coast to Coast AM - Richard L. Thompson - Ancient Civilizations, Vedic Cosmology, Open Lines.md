@@ -1525,7 +1525,13 @@ Yeah. A couple of things I wanted to mention. One, I'm kind of worried about Dan
 Oh.
 
 [02:11:46] Caller 6:  
-Because, well, you've probably talked to him since then, but he was on with Mike, and after about five to seven minutes, it was very obvious that he was completely out of it.
+Because, well, you've probably talked to him since then, but he was on with Mike,
+
+[02:11:52] Art Bell:  
+Yes.
+
+[02:11:52] Caller 6:  
+and after about five to seven minutes, it was very obvious that he was completely out of it.
 
 [02:11:57] Art Bell:  
 Right.

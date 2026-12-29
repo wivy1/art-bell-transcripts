@@ -788,7 +788,13 @@ Yes.
 And I was just going over earlier the tape from, I think, 12-3, where you had Dr. Lee Shargel on there. Did you get any follow-up from him? Because he was supposed to send you the copies of the 17 classified photos that he had.
 
 [01:21:41] Art Bell:  
-No, he never got back to you. No, I do not have those 17 supposed classified photos. No.
+No.
+
+[01:21:42] Caller 5 (John):  
+He never got back to you?
+
+[01:21:42] Art Bell:  
+I, I, no, I do not have those 17 supposed classified photos. No.
 
 [01:21:47] Caller 5 (John):  
 Okay.
@@ -1102,7 +1108,13 @@ I'm Steve in Minneapolis.
 All right.
 
 [01:53:07] Caller 11 (Steve):  
-Cold Minneapolis for 14 below right now. Mm-hmm. Say, Art, about a month ago, you had Richard Hoagland on. I think right before the end of the show, he mentioned that there was something, a building or something on one of the moons of Jupiter inside the ice.
+Cold Minneapolis for 14 below right now.
+
+[01:53:10] Art Bell:  
+Mm-hmm.
+
+[01:53:12] Caller 11 (Steve):  
+Say, Art, about, about a month ago, you had Richard Hoagland on. I think right before the end of the show, he mentioned that there was something, a building or something on one of the moons of Jupiter inside the ice.
 
 [01:53:28] Art Bell:  
 Yes.

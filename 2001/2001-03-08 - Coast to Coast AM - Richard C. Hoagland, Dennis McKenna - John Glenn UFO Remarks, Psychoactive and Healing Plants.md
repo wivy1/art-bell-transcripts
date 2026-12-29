@@ -1130,7 +1130,13 @@ I believe one of your guests was Rick, Doctor Rick Strassman, on your program re
 It may have been another host.
 
 [01:39:38] Dennis McKenna:  
-Oh, he is a researcher, a colleague of mine, and others in this field, and he was one of the first researchers to do some FDA-approved research on DMT at the University of New Mexico a few years ago. He was using synthetic DMT, administering it by injection. But he has recently written a book on his research called DMT: The Spirit Molecule, and it's very interesting. He has some very interesting and provocative things to say in that book about the possible functions of DMT. For example, he suggests that at the 49th day of conception, which is in many traditions thought to be the moment that the soul enters the body, that the pineal gland, which is the source of one source, the primary source of these endogenous tryptamines, there is a spike in its synthesis of DMT. I'm not sure what the basis of his statement is, but I think people with an interest in DMT should pick this book up. It's quite interesting. I'm just in the middle of it.
+Oh, he is a researcher, a colleague of mine, and others in this field, and he was one of the first researchers to do some FDA-approved research on DMT at the University of New Mexico a few years ago. He was using synthetic DMT, administering it by injection. But he has recently written a book on his research called DMT: The Spirit Molecule, and it's very interesting. He has some very interesting and provocative things to say in that book about the possible functions of DMT. For example, he suggests that at the 49th day of conception, which is in many traditions thought to be the moment that the soul enters the body, that the pineal gland, which is the source of one source, the primary source of these endogenous tryptamines, there is a spike in its synthesis of DMT.
+
+[01:40:43] Art Bell:  
+Wow.
+
+[01:40:44] Dennis McKenna:  
+I'm not sure what the basis of his statement is, but I think people with an interest in DMT should pick this book up. It's quite interesting. I'm just in the middle of it.
 
 [01:40:59] Art Bell:  
 Well, that's fascinating. On the 49th day, when some say the soul is inculcated, there is a definite a spike in the DMT produced in the brain. Wow.
@@ -1370,7 +1376,13 @@ Well, it's hard to explain that without sort of going into the whole narrative o
 I see.
 
 [02:15:44] Dennis McKenna:  
-And that you know, and that was what the basis of that was about. I wasn't so sure I wanted to undergo this metamorphosis, and I was convinced that I was about to.
+And that you know, and that was what the basis of that was about. I wasn't so sure I wanted to undergo this metamorphosis,
+
+[02:15:52] Art Bell:  
+I see.
+
+[02:15:53] Dennis McKenna:  
+and I was convinced that I was about to.
 
 [02:15:55] Art Bell:  
 I bet you saw The Fly, didn't you?
@@ -1826,7 +1838,19 @@ Incarceration, the drug testing industry, the you know the government itself, th
 All right, wildcard line. You're on the air with Dr. Dennis McKenna. Good morning.
 
 [02:58:00] Caller 11:  
-Good morning to both of you. I have two main points. Our country is becoming more and more crazy, more and more divorces, suicides, and school shootings and workplace shootings. You see a rash of them. The main drugs that really should be taken off the market are the prescription drugs, the Prozac line, the SSRI group, and maybe we would find they would that these shootings would disappear without people going after the guns and so forth and so on. But here's my main point that I would like to ask you, Dennis, and that is the drug, the plants that were in the Amazon besides the psychedelics. They sounded like that there were wonderful ones that Nicole Maxwell. She wrote a book called Witch Doctor's Apprentice, which I think is now out of print. Yes. She was a native. Do you know about her?
+Good morning to both of you. I have two main points. Our country is becoming more and more crazy, more and more divorces, suicides, and school shootings and workplace shootings.
+
+[02:58:10] Art Bell:  
+Mm-hmm.
+
+[02:58:10] Caller 11:  
+You see a rash of them.
+
+[02:58:12] Dennis McKenna:  
+Right.
+
+[02:58:12] Caller 11:  
+The main drugs that really should be taken off the market are the prescription drugs, the Prozac line, the SSRI group, and maybe we would find they would that these shootings would disappear without people going after the guns and so forth and so on. But here's my main point that I would like to ask you, Dennis, and that is the drug, the plants that were in the Amazon besides the psychedelics. They sounded like that there were wonderful ones that Nicole Maxwell. She wrote a book called Witch Doctor's Apprentice, which I think is now out of print. Yes. She was a native. Do you know about her?
 
 [02:58:51] Dennis McKenna:  
 I knew her very well. She's she was a very good friend, and actually, I met her when I went to the Amazon as a graduate student in 1981. And she was very kind to me and my associate who was with me at the time. She was, yeah. Nicole is who passed on about three years ago, I believe. She's a great person.
@@ -1838,7 +1862,25 @@ She must have lived a very long time.
 She lived a long time. She was about 87 or 88 when she died, I believe.
 
 [02:59:26] Caller 11:  
-Exactly. What I really, I think, really set off my interest in herbs was the Prevention magazine article, February of 1996, about her and her what she found. And here we have this population problem. And in the Indian areas there near Iquitos, a mother with a girl reaching puberty just gives her one potion, one dose, and then she doesn't have a child for the next six or seven years. And the other plants are the shortest acting one, contraceptive wise, was about one year, so it went to the, and they had different other ones that worked better for arthritis, for stopping bleeding, so that if you had to extract a tooth without pain and bleeding from a hemophiliac, where it might be really a problem. I don't know what's the you were with the shamanic pharmacy.
+Exactly. What I really, I think, really set off my interest in herbs was the Prevention magazine article, February of 1996, about her and her what she found. And here we have this population problem. And in the Indian areas there near Iquitos, a mother with a girl reaching puberty just gives her one potion, one dose,
+
+[02:59:49] Dennis McKenna:  
+Mm-hmm.
+
+[02:59:49] Caller 11:  
+and then she doesn't have a child
+
+[02:59:51] Dennis McKenna:  
+Mm-hmm.
+
+[02:59:51] Caller 11:  
+for the next six or seven years.
+
+[02:59:53] Dennis McKenna:  
+Mm-hmm.
+
+[02:59:53] Caller 11:  
+And the other plants are the shortest acting one, contraceptive wise, was about one year, so it went to the, and they had different other ones that worked better for arthritis, for stopping bleeding, so that if you had to extract a tooth without pain and bleeding from a hemophiliac, where it might be really a problem. I don't know what's the you were with the shamanic pharmacy.
 
 [03:00:20] Dennis McKenna:  
 Shaman Pharmaceuticals, yeah.

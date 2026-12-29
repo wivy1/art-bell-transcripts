@@ -1582,7 +1582,25 @@ No, I just I had to throw that in there, little comedy bit there.
 Okay.
 
 [01:15:33] Caller 27:  
-Okay. Here's my prediction. We're going to have a major seismic event in Yellowstone this year, either volcanic or with earthquake or both.
+Okay.
+
+[01:15:33] Art Bell:  
+Good.
+
+[01:15:33] Caller 27:  
+Here's my prediction.
+
+[01:15:35] Art Bell:  
+Yes.
+
+[01:15:35] Caller 27:  
+We're going to have a major seismic event in Yellowstone this year.
+
+[01:15:40] Art Bell:  
+Is that-
+
+[01:15:40] Caller 27:  
+Either volcanic or with earthquake or both.
 
 [01:15:44] Art Bell:  
 Okay. At Yellowstone, that's a big one.
@@ -3283,7 +3301,13 @@ I actually have children in that age group, so
 I see. So if it were to form, if it really happened, would you be suspicious?
 
 [02:27:29] Caller 54 (Catherine):  
-Would I be suspicious? I would try to understand. I think that that's always the most important thing is to try to understand where it's coming from, what it's about, and not be afraid of it straight out.
+Would I be suspicious?
+
+[02:27:30] Art Bell:  
+Yes.
+
+[02:27:30] Caller 54 (Catherine):  
+I would try to understand. I think that that's always the most important thing is to try to understand where it's coming from, what it's about, and not be afraid of it straight out.
 
 [02:27:42] Art Bell:  
 Well, one thing that I guess I could say is that the older people certainly have screwed it up. We have screwed up the world.

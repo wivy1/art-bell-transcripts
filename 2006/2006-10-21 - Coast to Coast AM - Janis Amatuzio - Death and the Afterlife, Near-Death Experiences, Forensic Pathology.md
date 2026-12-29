@@ -1213,7 +1213,13 @@ Oh, I was told it was a wild card.
 No, you're on the West of the Rockies line, Lori, right?
 
 [02:13:53] Caller 15 (Lori):  
-Okay, yeah, Lori. Hi, Art.
+Okay, yeah, Lori.
+
+[02:13:54] Art Bell:  
+Uh-huh.
+
+[02:13:54] Caller 15 (Lori):  
+Hi, Art.
 
 [02:13:55] Art Bell:  
 Hi.

@@ -46,31 +46,49 @@ Little kids, but you can see the whole child itself.
 [00:16:13] Art Bell:  
 I'm very well aware. In fact, if you will look, thank you very much for that horrible cell phone call. Yes, indeed, you're right. I mean, that's what I just said. If you'll go look at that photograph, you will see the form of the little girl. And you were saying, well, entire forms. Well, here you're seeing an entire form. The pixel people will, as always, pick it apart, but that's all right. And so we got that link up. Keith got that link up a little earlier today. Really excellent. Hey, we got something kind of neat coming up at the bottom of the hour. Kind of unusual. The radio station that is picking us up in Guam began by picking up one hour of the show, and before you knew it, suddenly they're picking up the entire program. The audience loved it, so that now they're picking up the entire program. The thing about this program is when we're on the air now, it's like in the afternoon, 4 or 5 o'clock, something like that, on Guam, on a different day. So what they do is they run us a delay broadcast and put us where this show ought to be, you know, between midnight and five or whatever. But the radio station Guam called today and said that they're going to run a couple half hours live on Guam, and they're going to do that in this next half hour and then the half hour following that. In other words, the next hour basically is going to be live in Guam, way in the afternoon, sort of to introduce the audience to it. So we're going to be talking live to Guam here in a few minutes. That's really cool. But they should be running the program at night, not during the day. Much as I would like to be live in Guam, this program belongs on at night. Is a nighttime program. East of the Rockies, you're on the air. Hello.
 
-[00:18:04] Caller 2 (Riding Hood):  
+[00:18:04] Caller 2 (Writing Hood):  
 Oh, cool. Hello. I'd like to speak to Art.
 
 [00:18:06] Art Bell:  
 You are, sir. Turn your radio off, please.
 
-[00:18:09] Caller 2 (Riding Hood):  
-Oh, oh, this is Art. Yes. Hey, cool. This is Riding Hood down in Florida, man. Riding Hood. Riding Hood. A Riding Hood. Yes, sir.
+[00:18:09] Caller 2 (Writing Hood):  
+Oh, oh, this is Art?
+
+[00:18:11] Art Bell:  
+Yes.
+
+[00:18:12] Caller 2 (Writing Hood):  
+Hey, cool. This is Writing Hood down in Florida, man.
+
+[00:18:14] Art Bell:  
+Riding Hood?
+
+[00:18:15] Caller 2 (Writing Hood):  
+Writing Hood.
+
+[00:18:16] Art Bell:  
+Oh, Writing Hood.
+
+[00:18:17] Caller 2 (Writing Hood):  
+Yes, sir.
 
 [00:18:18] Art Bell:  
 Very good. Yes.
 
-[00:18:19] Caller 2 (Riding Hood):  
+[00:18:19] Caller 2 (Writing Hood):  
 And I'm curious why they drop the power band on the AM range when most Americans are home in the evening at that prime time.
 
 [00:18:27] Art Bell:  
 They don't necessarily. Some stations drop power, but other stations they do that so that other stations that are designed to be really long-range stations will be long-range.
 
-[00:18:40] Caller 2 (Riding Hood):  
+[00:18:40] Caller 2 (Writing Hood):  
 Ah, but I noticed like all the South American stations boost their power band range.
 
 [00:18:45] Art Bell:  
 Oh, I know. That's because they don't. They don't have the equivalent of the FCC that cares. I mean, they have something, but they just don't care. I used to work at a station in Mexico, and I can tell you the amount of power they ran on any given day depended on how the engineer wanted to tune up the transmitter that afternoon.
 
-[00:19:06] Caller 2 (Riding Hood):  
+[00:19:06] Caller 2 (Writing Hood):  
 Ah.
 
 [00:19:06] Art Bell:  
@@ -770,7 +788,13 @@ And well, it's that it's ancient and not on the radar of the current world.
 I understand.
 
 [01:17:44] Linda Moulton Howe:  
-The current world is looks at the round base of the menorah, and he what he raised the question. He said, quoting from him, he said, "The depth and breadth of knowledge that you are showing in the crop formations would be very difficult to find in one individual or even a small group," and then he pointed out the fact that the menorah that came down in 1999 was in the same field where the Kabbalah tree of life had been 2 years before, on May 3rd, 1997, near Barbury Castle. It's right near the same place, and that there were little differences, little mathematical configurations in that Kabbalistic tree of life that puzzled some people. And he raises these questions: Is there someone with knowledge about where the origin of all of these came from, these symbols, that is trying to communicate and can't communicate the way we'd like another intelligence to sit down and talk with us at coffee, that there is something profound that is going on, and that that boy Robbert in Holland, when he gets a sense of something in the unseen, that is concerned about the environment, is concerned about deceit and some kind of an antidote. It provokes me because point and counterpoint come up in these symbols.
+The current world is looks at the round base of the menorah, and he what he raised the question. He said, quoting from him, he said, "The depth and breadth of knowledge that you are showing in the crop formations would be very difficult to find in one individual or even a small group," and then he pointed out the fact that the menorah that came down in 1999 was in the same field where the Kabbalah tree of life had been 2 years before, on May 3rd, 1997, near Barbury Castle. It's right near the same place, and that there were little differences, little mathematical configurations in that Kabbalistic tree of life that puzzled some people. And he raises these questions: Is there someone with knowledge about where the origin of all of these came from, these symbols, that is trying to communicate and can't communicate the way we'd like another intelligence to sit down and talk with us at coffee, that there is something profound that is going on, and that that boy Robbert in Holland, when he gets a sense of something in the unseen, that is concerned about the environment, is concerned about deceit and some kind of an antidote. It provokes me because point and
+
+[01:19:06] Art Bell:  
+Sure.
+
+[01:19:06] Linda Moulton Howe:  
+counterpoint come up in these symbols.
 
 [01:19:08] Art Bell:  
 Sure. All right, Linda. A very important question for the audience. Some people are going to be hearing this for the first time tonight. A lot of people, because of publicity, in Britain, in Australia, in New Zealand, even here in the U.S., believe that crop circles are rubbish. That humans are creating crop circles, and to be sure, I'm certain some have been created by humans. Could you dispel for us the possibility that all of them have been created by human beings?

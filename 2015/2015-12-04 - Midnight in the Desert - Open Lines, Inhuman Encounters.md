@@ -2020,7 +2020,13 @@ Yes, sir.
 Yeah,
 
 [01:49:45] Caller 20 (Fontaine):  
-Sure could. And it seemed like it was there, almost like it was returning an old favor, or maybe it was had something to do with my ancestry. There was a link there between me and this thing. But my impression was that it was a minion of the angel of death. And so, when in your earlier calls, when you were talking about maybe that was death knocking at your door, which the calls have been excellent as usual, but the impression I had was that this was called to me because my energy had gotten high enough that I got its attention and it returned some. It gave me some kind of reward.
+Sure could.
+
+[01:49:46] Art Bell:  
+All right.
+
+[01:49:46] Caller 20 (Fontaine):  
+And it seemed like it was there, almost like it was returning an old favor, or maybe it was had something to do with my ancestry. There was a link there between me and this thing. But my impression was that it was a minion of the angel of death. And so, when in your earlier calls, when you were talking about maybe that was death knocking at your door, which the calls have been excellent as usual, but the impression I had was that this was called to me because my energy had gotten high enough that I got its attention and it returned some. It gave me some kind of reward.
 
 [01:50:25] Art Bell:  
 Well, obviously, again and again and again.
@@ -2258,6 +2264,12 @@ So saying the Lord is holy saved you.
 
 [02:01:00] Caller 18 (Larry):  
 It absolutely did, and again, back to some of the other callers. What they were saying about religion, man, I'm right on board.
+
+[02:01:08] Art Bell:  
+Yes.
+
+[02:01:09] Caller 18 (Larry):  
+And you know-
 
 [02:01:09] Art Bell:  
 All right, well, you obviously are.

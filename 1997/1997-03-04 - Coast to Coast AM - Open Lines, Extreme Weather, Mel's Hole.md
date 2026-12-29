@@ -696,10 +696,10 @@ Okay. Okay. Loihi.
 But those strange things on the bottom?
 
 [00:33:30] Art Bell:  
-Ah, yeah, the fish with four legs. Now, what's
+Ah, yeah, the fish with four legs. Now, what's that all-
 
 [00:33:33] Caller 8:  
-That all? I'll tell you. We've seen videos up here. We saw maybe the preview of what you'll see, and there's some stuff down there that is really scary looking and living right in there, the hot water, like 160 degrees or something.
+I'll tell you. We've seen videos up here. We saw maybe the preview of what you'll see, and there's some stuff down there that is really scary looking and living right in there, the hot water, like 160 degrees or something.
 
 [00:33:46] Art Bell:  
 Right.
@@ -5651,10 +5651,10 @@ Go ahead and give your call then.
 All right. Anybody wishing to look up in an international call book and write to me, it's HL9RK. Hotel Lima Nine, Romeo Kilo.
 
 [03:28:08] Art Bell:  
-HL9RK. Yep, the
+HL9RK.
 
 [03:28:10] Caller 75 (Heavy Barrel):  
-Radio kid.
+Yep, the radio kid.
 
 [03:28:11] Art Bell:  
 All right. Well, conditions on twenty have really been lousy lately, but let's do it. Let's wait till we get some good conditions and put a schedule together. How's that?

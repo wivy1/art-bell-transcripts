@@ -446,7 +446,19 @@ Yeah. Yes, I do. I just said my fear would be that I'd get, you know, once you'r
 Exactly.
 
 [00:39:29] Art Bell:  
-You would never know what you were looking back at, right? And unless you were at that first same image looking at yourself, you couldn't step back through. You'd be stuck forever, and oh my.
+You would never know what you were looking back at, right? And unless you were at that first same image looking at yourself,
+
+[00:39:36] Caller 7 (Darlene):  
+Uh-huh.
+
+[00:39:37] Art Bell:  
+You couldn't step back through.
+
+[00:39:38] Caller 7 (Darlene):  
+Right.
+
+[00:39:38] Art Bell:  
+You'd be stuck forever, and oh my.
 
 [00:39:42] Caller 7 (Darlene):  
 Well, it was really strange because I started having- in this life, I started finding shiny things everywhere. All of a sudden, and it didn't make any sense to me. And I was born psychic, so I'm used to dealing with paranormal things. But this was out of the ordinary, and this is what led me to the alchemical regression. Is that these shiny things kept appearing, and I could not.
@@ -1814,7 +1826,19 @@ I left Chicago in 1984. I founded IPC, which was the International Psychic Cente
 Where was the Mystic Eye? I'm not familiar with that.
 
 [02:19:33] Evelyn Paglini:  
-That was where people were able to come in if they were having paranormal experiences. It was like a school, so that they didn't think that they were crazy. They could come in and say, you know, I have just had a paranormal experience or a spirit vision or communication, and they would be able to get explanations and have understanding.
+That was where people were able to come in if they were having paranormal experiences.
+
+[02:19:39] Caller 10 (Sam):  
+Uh-huh.
+
+[02:19:39] Evelyn Paglini:  
+It was like a school, so that they didn't think that they were crazy.
+
+[02:19:43] Caller 10 (Sam):  
+Yeah.
+
+[02:19:44] Evelyn Paglini:  
+They could come in and say, you know, I have just had a paranormal experience or a spirit vision or communication, and they would be able to get explanations and have understanding.
 
 [02:19:54] Caller 10 (Sam):  
 I was so impressed with you.
@@ -1997,7 +2021,13 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. 
 Beware the Devil Woman. She's going to get you from behind, and that's direction it's going to come from. And that's direction, of course, where you never see it coming, right? That's because it gets you from behind when you weren't looking. I've done a couple of programs on this attack thing, and there's probably nothing that's personally scared me more that I can think of that we've done on the air than these things. Once again, Dr. Evelyn Paglini, and Tuesday, and Tuesday is a young lady who is or was being attacked. Was there any sexual nature to it?
 
 [02:29:03] Caller 12 (Tuesday):  
-Well, the attacking is still going on, and in fact, as we speak, I can feel the being crawling on my legs, attacking me, trying to distract me from what I'm doing. It did what it did for a while. After that, I would stop paying attention to it. Then it started crawling in spaces in my personal spaces, so that it could get my attention. I would do it, and of course, being uncomfortable. And at that point, I started to panic because I could not understand the intentions of this thing. I started going in and checking on my kids, and noticing that the covers would move when I went in there. I'd recover my daughter, and I could literally see the cover being picked back up again. So that's something to crawl in underneath it, back up again on it. My dog won't even come near me anymore.
+Well, the attacking is still going on, and in fact, as we speak, I can feel the being crawling on my legs, attacking me, trying to distract me from what I'm doing. Yes, it did what it did for a while. After that, I would stop paying attention to it. Then it started crawling in spaces in my personal spaces, so that it could get my attention.
+
+[02:29:26] Art Bell:  
+That would do it.
+
+[02:29:27] Caller 12 (Tuesday):  
+And of course, being uncomfortable. And at that point, I started to panic because I could not understand the intentions of this thing. I started going in and checking on my kids, and noticing that the covers would move when I went in there. I'd recover my daughter, and I could literally see the cover being picked back up again. So that's something to crawl in underneath it, back up again on it. My dog won't even come near me anymore.
 
 [02:30:01] Art Bell:  
 Wow, Evelyn, what's happening to this woman?

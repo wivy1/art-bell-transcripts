@@ -1102,16 +1102,16 @@ The ageless. So anyway, then the answer to that is we really don't know about th
 No, in many of my books, I've tried to address that subject. Not that I know any more than anyone else does. When Lyn Buchanan and some of us have an ongoing discussion about that, I guess we're going to wring all the juice out of it someday and know what the truth is. But some of our quantum people are coming in with some answers that may very well apply. We have some knowledge of what they're talking about, which is hard enough to start with. But it does. I would say the closest was Einstein, who said that time wasn't a railroad track from there to there to the end of the future, and the past, present, and future were all one. And I think he came closer to that than anyone else.
 
 [01:03:27] Art Bell:  
-So there could, I suppose, the track could take some detours, but in the end, it still ends up in San Francisco or wherever it terminates. Right. There's
+So there could, I suppose, the track could take some detours, but in the end, it still ends up in San Francisco or wherever it terminates, right?
 
 [01:03:36] Beverly Jaegers:  
-An old, an old story. What is an appointment in Gamora? Appointment in Samara, or something like that. Yeah.
+There's an old, an old story. What is it? Appointment in Gamora? Appointment in Samara, or something like that.
 
 [01:03:43] Art Bell:  
-And
+Yeah.
 
 [01:03:44] Beverly Jaegers:  
-The Bible is rife with such. And how did Jonah get in the whale? He was trying to escape something. He was told he had to do. Not a Bible freak at all. I'm anathema to this, but we have a strong belief that man does have free will, but that there is a guiding force, and it's God. And some people are going to be upset. Some people are not going to like to hear that. Other people are going to say, "Yay, yay!" But that's what most of us believe.
+And the Bible is rife with such. And how did Jonah get in the whale? He was trying to escape something. He was told he had to do. Not a Bible freak at all. I'm anathema to this, but we have a strong belief that man does have free will, but that there is a guiding force, and it's God. And some people are going to be upset. Some people are not going to like to hear that. Other people are going to say, "Yay, yay!" But that's what most of us believe.
 
 [01:04:16] Art Bell:  
 All right. Tomorrow night, I'm going to do what I've done for years, every now and then. And I just devote a night. I don't have a guest. I just take calls, and all I do is take ghost stories from the audience. Let me tell you, the lines boil, and the stories are really serious, and they're really scary as a result of that. And so it makes obviously for great programming. But Beverly, I have been-I've wanted to know about. It obviously goes to whether we have a life or a continued existence of some form of consciousness after we physically die, and these ghost stories would seem to say that. Oh, you bet. We don't just end when we physically expire. That there is something else out there, and that's why I view these stories as very important. And I wonder, from what you've seen as a sensitive, whether you have any comment on that?
@@ -3240,10 +3240,10 @@ Right.
 All right. So so now you understand a little bit of the why I interview in the manner that I do.
 
 [02:37:49] Caller 22 (Marcus):  
-I give you total commendation for that. That was so well done how you handled it. I I
+I give you total commendation for that. That was so well done how you handled it. I thought-
 
 [02:37:56] Art Bell:  
-Appreciate that. Listen, show's over. Tell them all good night.
+I appreciate that. Listen, show's over. Tell them all good night.
 
 [02:37:58] Caller 22 (Marcus):  
 Oh, okay. Also, if David Icke's out there, why don't you come back on the show? Good night, everybody.

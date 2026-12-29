@@ -923,10 +923,10 @@ Right.
 While running on the treadmill, his cells began to beat faster across town. Now that stuff sounds so bizarre that most scientists, therefore, will say I'm not going to deal with it.
 
 [01:11:56] Art Bell:  
-How was this observed? Might I ask? They had
+How was this observed, might I ask? I mean-
 
 [01:11:59] Paul Pearsall:  
-The lab technicians take these cells out to.
+They had the lab technicians take these cells out to.
 
 [01:12:02] Art Bell:  
 Oh no, no, no! I understand the why of it, but I mean, why were they particularly observing at the coincident time that the stress test was going?
@@ -2102,10 +2102,10 @@ No, I'm not. No.
 Oh, she's been around for nearly a century. It is a chicken heart that has been alive for nearly a century. That's not in the people heart field, of course. So perhaps. And my other question is.
 
 [02:35:11] Art Bell:  
-In other words, does an animal? Would an animal heart synchronize in the same way with a human heart, or even
+In other words, does an animal? Would an animal heart synchronize in the same way with a human heart?
 
 [02:35:17] Caller 2:  
-The blood cells.
+Or even the blood cells.
 
 [02:35:18] Art Bell:  
 No, it's a very good. It's an interesting.

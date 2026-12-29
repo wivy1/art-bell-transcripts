@@ -1775,10 +1775,10 @@ I mean that was it. I mean I sat in the parking lot, and as I'm sitting, you kno
 The skeptics are saying obviously you hallucinated all of that.
 
 [02:10:49] Ellen Crystall:  
-Well, it doesn't exist.
+Well, it doesn't exist, and then you're looking at it.
 
 [02:10:51] Art Bell:  
-They're saying you hallucinated, right?
+Well, I'm- they're saying you hallucinated, right?
 
 [02:10:53] Ellen Crystall:  
 What's that?
@@ -2844,7 +2844,7 @@ No.
 How do you know it was not a dream, as opposed to a real event?
 
 [03:27:17] Ellen Crystall:  
-Well, this is one of the big myths, Homer's about the abduction. All the abductees, I mean, well, most of the abductees remember some aspect of their abduction. They know it wasn't a dream.
+Well, this is one of the big misnomers about the abduction. All the abductees, I mean, well, most of the abductees remember some aspect of their abduction. They know it wasn't a dream.
 
 [03:27:34] Art Bell:  
 Yeah.

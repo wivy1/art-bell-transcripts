@@ -55,10 +55,10 @@ Yes.
 Oh, okay. Well, I believe him. I believe him.
 
 [00:15:22] Art Bell:  
-Yes, he- Yes, he shared with me where they are, and I promptly burned it. I, you know, look. Yeah. His issues were serious. The guy could be conceivably charged with murder, or something like that. And so, in the end, the decision to go forward or not had to be his. And I frankly did understand why he didn't go forward. Thank you very much. We had people calling us attorneys, and others who did suggest the man could conceivably be in a very, very great deal of trouble, and charged with something. He didn't know exactly what he had killed. He was pretty darn certain they weren't human, but on the other hand, you never know. There could be feral humans out there. There could be all kinds of things. And I guess in the end, I had to honor his wishes on the subject. West of the Rockies, you're on the air.
+Yes, he- Yes, he shared with me where they are, and I promptly burned it. I, you know, look. Yeah. His issues were serious. The guy could be conceivably charged with murder, or something like that. And so, in the end, the decision to go forward or not had to be his. And I frankly did understand why he didn't go forward. Thank you very much. We had people calling us attorneys, and others who did suggest the man could conceivably be in a very, very great deal of trouble, and charged with something. He didn't know exactly what he had killed. He was pretty darn certain they weren't human, but on the other hand, you never know. There could be feral humans out there. There could be all kinds of things. And I guess in the end, I had to honor his wishes on the subject. West of the Rockies, you're on the air. Hi.
 
 [00:16:21] Caller 2 (Ed):  
-Hi. Hi, Art. This is Ed in Los Angeles.
+Hi, Art. This is Ed in Los Angeles.
 
 [00:16:24] Art Bell:  
 Welcome.
@@ -301,10 +301,10 @@ Yeah. I suppose. I suppose some astronomers, if they were to see it and do the c
 Or like maybe that's already happening right now. Like a lot of like small meteorites been hitting around. You know.
 
 [00:29:58] Art Bell:  
-Well, it's certainly possible. I have wondered about this for a very long time. It's kind of the same thing as when we talk about SETI with Seth Shostak and so forth. Seth maintains that oh, the word would get around very quickly, and we would know instantly if we had contact from another civilization. I'm not so sure, as I'm not so sure that if something were headed toward us and there was virtually nothing that could be done, well, I just don't think we would be told because the ensuing panic. I don't know. I'll have to think about that one. There might be certain conditions under which we would be told. If it was something that was the size that smacked the dinosaurs, then I'm not so sure, and I'm not so sure that there would be all that much use in telling us? Would you want to know if something were coming at Earth and it was big enough so that it was going to extinguish all life down to and including microbial life? Would you really want to know? East of the Rockies, you're on the air.
+Well, it's certainly possible. I have wondered about this for a very long time. It's kind of the same thing as when we talk about SETI with Seth Shostak and so forth. Seth maintains that oh, the word would get around very quickly, and we would know instantly if we had contact from another civilization. I'm not so sure, as I'm not so sure that if something were headed toward us and there was virtually nothing that could be done, well, I just don't think we would be told because the ensuing panic. I don't know. I'll have to think about that one. There might be certain conditions under which we would be told. If it was something that was the size that smacked the dinosaurs, then I'm not so sure, and I'm not so sure that there would be all that much use in telling us? Would you want to know if something were coming at Earth and it was big enough so that it was going to extinguish all life down to and including microbial life? Would you really want to know? East of the Rockies, you're on the air. Hi.
 
 [00:31:03] Caller 6 (Jason):  
-Hi. Hi, Art. This is Jason here in Dallas.
+Hi, Art. This is Jason here in Dallas.
 
 [00:31:05] Art Bell:  
 Yes, sir.
@@ -433,10 +433,10 @@ He didn't hear the gunshots.
 He didn't hear the gunshot or nothing.
 
 [00:35:14] Art Bell:  
-Well, let me advise all against shooting at UFOs. Shooting at UFOs is probably not a good thing to do. One must reasonably make the assumption that if they have crossed light years, impossibly crossed untold light years to get here, that they have a technology sufficiently advanced that we would consider it to be magic. Now, pulling out a forty-five and firing at such objects is probably a poorly considered idea, not only for yourself but for the rest of humanity, since it could be viewed as a hostile action by somebody with a bigger gun. On the air, Coast to Coast AM with Art Bell.
+Well, let me advise all against shooting at UFOs. Shooting at UFOs is probably not a good thing to do. One must reasonably make the assumption that if they have crossed light years, impossibly crossed untold light years to get here, that they have a technology sufficiently advanced that we would consider it to be magic. Now, pulling out a forty-five and firing at such objects is probably a poorly considered idea, not only for yourself but for the rest of humanity, since it could be viewed as a hostile action by somebody with a bigger gun. You're on the air, Coast to Coast AM with Art Bell. Hello.
 
 [00:36:03] Caller 8 (Justin):  
-Hello. Hello, Art.
+Hello, Art.
 
 [00:36:04] Art Bell:  
 Hi.

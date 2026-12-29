@@ -149,7 +149,16 @@ Yeah. Well, you know that's a really good idea. I've never been, you know, the p
 I think I've experienced it this week because I, my wife, it's as if she has waterskied Niagara Falls and survived. And it just seems as if this is going to be okay. And you know, even if it's not, I mean, even if there is a stroke in there somewhere that has occurred today, the you know the chances of coming back from it completely are great. Three years ago, this happened to my sister, and she was devastated, completely vegetative state. I mean, she was totally destroyed. And lives alone with two cats now.
 
 [00:12:12] Art Bell:  
-In Anne's case, was there anything ahead of what happened? Was there? Oh, gee, I've got a headache, or I feel dizzy, or you know, any? No, huh? I mean, it just happened, and she fell.
+In Anne's case, was there anything ahead of what happened? Was there? Oh, gee, I've got a headache, or I feel dizzy, or you know, any, any-
+
+[00:12:19] Whitley Strieber:  
+No.
+
+[00:12:20] Art Bell:  
+No, huh? I mean, it just happened, and she fell.
+
+[00:12:23] Whitley Strieber:  
+No.
 
 [00:12:24] Whitley Strieber:  
 There was a little bit of she was fatigued the two days before, but it was not like you know, it wasn't significant. I mean, we take a long hour walk every day, and a vigorous one, and she was wanting to walk 45 minutes instead of an hour. But who would think that this minor little fatigue had to do with a dangerously catastrophic illness about to blow up in our faces?

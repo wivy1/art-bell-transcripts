@@ -952,7 +952,7 @@ My goodness! All right, let's go to Calgary, Alberta, on the phone. Hello, going
 Hello.
 
 [01:40:23] Art Bell:  
-Hello. Yes. Hi, you're on there.
+Hello. Yes. Hi, you're on the air.
 
 [01:40:26] Caller 7 (Nick):  
 Hi, this is Nick from Calgary. I know you're probably super tired of fielding questions about satanic ritual abuse, but I have one from kind of a weird angle. That's okay.
@@ -960,8 +960,11 @@ Hi, this is Nick from Calgary. I know you're probably super tired of fielding qu
 [01:40:39] Art Bell:  
 Let's hear it.
 
+[01:40:39] Blanche Barton:  
+Sure.
+
 [01:40:41] Caller 7 (Nick):  
-Sure. Okay. In the wake of the death of Jimmy Savile, this British TV presenter, entertainer. It's come out that in Britain, at least, there actually was a massive paedophile conspiracy in the 1980s and late '70s. But it wasn't Satanists.
+Okay. In the wake of the death of Jimmy Savile, this British TV presenter, entertainer. It's come out that in Britain, at least, there actually was a massive paedophile conspiracy in the 1980s and late '70s. But it wasn't Satanists.
 
 [01:41:02] Art Bell:  
 Well, God, heaven knows there's paedophiles all over the world, sir. But
@@ -1054,10 +1057,10 @@ Hi. Thank you.
 All right, you're very welcome. Thank you for calling. Interesting. Very interesting, actually. Going to I think Allentown on the phone. Hi,
 
 [01:46:05] Caller 9 (Johnny):  
-Hi. It's Johnny from Pennsylvania.
+Hi. It's Johnny from Pennsylvania. Yep.
 
 [01:46:08] Art Bell:  
-Yep. Yes, sir.
+Yes, sir.
 
 [01:46:11] Caller 9 (Johnny):  
 Am I on the air?

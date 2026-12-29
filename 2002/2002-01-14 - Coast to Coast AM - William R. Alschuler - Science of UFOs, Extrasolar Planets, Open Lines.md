@@ -1184,7 +1184,13 @@ Well, yes. I frequently interview Dr. Shostak from SETI,
 Right?
 
 [01:12:57] Art Bell:  
-And we've had really spirited, interesting discussions about exactly that. So, I would like to ask you, in your discipline as an astronomer, if such information came to you and you were either a confirming party or the discovering party, and then had it confirmed. Either way, in your honest opinion, Professor, what would happen to that information?
+And we've had really spirited, interesting discussions about exactly that. So, I would like to ask you, in your discipline as an astronomer,
+
+[01:13:07] William R. Alschuler:  
+Yeah.
+
+[01:13:07] Art Bell:  
+if such information came to you and you were either a confirming party or the discovering party, and then had it confirmed. Either way, in your honest opinion, Professor, what would happen to that information?
 
 [01:13:24] William R. Alschuler:  
 I'd do my very best to see it published as soon as possible with my name attached to it. And as far as I know, everyone else who's professionally involved with it would do the same. I've thought about this one a lot, actually, and I have this feeling since we played through the scenario of alien invasion and all kinds of interactions with aliens in science fiction books and movies, we've sort of gone through this again and again. If we haven't frightened ourselves to death, I just can't see any reason not to say something about the fact that we're here. And I would want to announce this to the world and make sure that they understood what had been found as much as possible, as much as the discoverers understood of it, and get the world's reaction. And I kind of think the world would want to reply. That's my guess.

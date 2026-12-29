@@ -728,10 +728,10 @@ Oh, there is.
 You certainly can detect it with. There is equipment. The problem is, it's not in every community.
 
 [00:59:03] Art Bell:  
-All right. Well, it's
+All right. Well,
 
 [00:59:03] Craig O. Thompson:  
-Not even in a lot of the big cities.
+And it's not even in a lot of the big cities.
 
 [00:59:05] Art Bell:  
 Oh. Well, let's just say that it was. Let's be optimistic and say it was. And we began hearing about an attack on Atlanta. If I lived 25 miles from Atlanta, should I be worried? 50 miles? 100 miles?

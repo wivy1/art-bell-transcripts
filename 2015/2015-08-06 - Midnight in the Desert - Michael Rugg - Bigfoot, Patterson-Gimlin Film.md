@@ -658,7 +658,13 @@ Pulled apart.
 But I believe that was self-defense.
 
 [00:54:27] Art Bell:  
-So, in other words, one of them or both of them took a shot at a Bigfoot. A Bigfoot took umbrage, and well, as you point out, ripped them apart, bent their rifles into U shapes.
+So, in other words, one of them or both of them took a shot at a Bigfoot.
+
+[00:54:31] Michael Rugg:  
+Yep. Mm-hmm.
+
+[00:54:33] Art Bell:  
+A Bigfoot took umbrage, and well, as you point out, ripped them apart, bent their rifles into U shapes.
 
 [00:54:43] Michael Rugg:  
 Yeah.

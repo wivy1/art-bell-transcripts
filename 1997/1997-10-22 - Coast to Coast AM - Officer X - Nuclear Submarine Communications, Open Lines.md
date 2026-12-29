@@ -1414,7 +1414,13 @@ Uh-huh.
 And later on, I cross-referenced the coordinates to the map.
 
 [01:59:46] Art Bell:  
-Found out. Oh my. Exactly. All right, I think I've got it. I've got to run. We're at the top of the hour. I heartily appreciate your call.
+Found out. Oh my, that-
+
+[01:59:47] Caller 9:  
+Exactly.
+
+[01:59:48] Art Bell:  
+Uh-huh. All right, I think I've got it. I've got to run. We're at the top of the hour. I heartily appreciate your call.
 
 [01:59:53] Caller 9:  
 All right, guy. Have fun.

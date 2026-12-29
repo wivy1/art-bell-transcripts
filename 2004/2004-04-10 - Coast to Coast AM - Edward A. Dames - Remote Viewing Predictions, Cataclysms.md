@@ -443,7 +443,7 @@ Really.
 So lots of people come here for a break.
 
 [00:49:33] Art Bell:  
-And what was the governor doing there?
+And what was the Governator doing there?
 
 [00:49:36] Edward A. Dames:  
 Strolling.

@@ -1802,10 +1802,10 @@ Thanks, Norm.
 Thanks a lot.
 
 [02:25:54] Art Bell:  
-Okay. Okay,
+Okay.
 
 [02:25:54] Caller 12 (Brent):  
-Sorry about that. Just a question that has to do with this whole ice age and with the volcanic eruptions and what have you. I've been listening to your program for some time in terms of this Planet X thing coming through, and what's occurring.
+Okay, sorry about that. Just a question that has to do with this whole ice age and with the volcanic eruptions and what have you. I've been listening to your program for some time in terms of this Planet X thing coming through, and what's occurring.
 
 [02:26:09] Art Bell:  
 Do you also, sir, see the similarity of not just Planet X, but I mean what the Hopi say, what so many others on this program have said about roughly the same timeline?
@@ -1973,7 +1973,13 @@ Yes. Yes, I have, and it's. What good is the quality of life, you know, if you'r
 Fascinating. First-time caller line. You're on the air with Robert Felix. Hi.
 
 [02:36:58] Caller 13:  
-Yeah. Hello. Hello, Robert.
+Yeah. Hello.
+
+[02:36:59] Art Bell:  
+Hello.
+
+[02:36:59] Caller 13:  
+Robert?
 
 [02:37:00] Art Bell:  
 Yes.

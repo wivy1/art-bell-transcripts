@@ -750,7 +750,7 @@ I see.
 He's an outsider. Okay, now we live in a free country, so outsiders are you know can say anything they want. But he's basically an astronomer. I have a lot of respect for his astronomical stuff, but you know if you look at his astronomical stuff, a lot of it is not grounded in a fundamental theory, because he has no fundamental theory. So my attitude is instead of belly aching about somebody else's theory, create your own. In other words, my attitude is put up or shut up.
 
 [01:31:34] Art Bell:  
-Why do you think he has this attitude about string theory? I mean, it must be based on something.
+All right. Why do you think he has this attitude about string theory? I mean, it must be based on something.
 
 [01:31:41] Michio Kaku:  
 Well, what happens is every 10 years in string theory, there is a revolution as we peel away one more layer to get to the essence of what's happening. String theory is evolving backwards, but after about 10 years, you know, the well runs dry before the next big revolution, and then you have people, you know, harping that, you know, gee, you know, we don't have any more big revolutions anymore. I mean, what have you done for me lately?

@@ -912,10 +912,22 @@ That's true. I've been doing a lot of dreaming lately.
 I heard that the nicotine thing.
 
 [00:44:43] Art Bell:  
-That's right. Yeah. Cigars. Yeah. And by the way, thank you, Catherine. I made it through last night without getting anywhere near a cigarette, and thus far tonight, I'm doing just fine. So I really do think I've passed some kind of barrier. For those who didn't hear last night, as you know, if had you listened to earlier programs, I quit smoking some time ago and went to nicotine gum. I found I was then hooked on nicotine gum, and occasionally I'd find myself chewing nicotine gum and smoking a cigarette. And I said, "This has got to stop." So I went down the Chantix trail, and boy, does that stuff cause you to dream! Oh my! But when I went back to it, I noticed yes, I'm still dreaming like crazy, but pretty much good dreams. I would say, 19 out of 20 dreams are good. So very few bad dreams, and I guess I can put up with the theater of the nighttime, as long as it keeps me away from nicotine, which thus far, I must admit, it has. So, if you're looking for a way to quit, Chantix is a doctor-prescribed thing, and it blocks the nicotine receptors in your brain, and it really works. Wildcard line, you're on the air. Hello. Yes, sir.
+That's right. Yeah. Cigars. Yeah. And by the way, thank you, Catherine. I made it through last night without getting anywhere near a cigarette, and thus far tonight, I'm doing just fine. So I really do think I've passed some kind of barrier. For those who didn't hear last night, as you know, if had you listened to earlier programs, I quit smoking some time ago and went to nicotine gum. I found I was then hooked on nicotine gum, and occasionally I'd find myself chewing nicotine gum and smoking a cigarette. And I said, "This has got to stop." So I went down the Chantix trail, and boy, does that stuff cause you to dream! Oh my! But when I went back to it, I noticed yes, I'm still dreaming like crazy, but pretty much good dreams. I would say, 19 out of 20 dreams are good. So very few bad dreams, and I guess I can put up with the theater of the nighttime, as long as it keeps me away from nicotine, which thus far, I must admit, it has. So, if you're looking for a way to quit, Chantix is a doctor-prescribed thing, and it blocks the nicotine receptors in your brain, and it really works. Wildcard line, you're on the air. Hello.
 
-[00:46:07] Caller 19 (Dave):  
-Yes, sir. Hi. Yeah.
+[00:46:05] Caller 19 (Dave):  
+Hello.
+
+[00:46:06] Art Bell:  
+Yes, sir.
+
+[00:46:06] Caller 19 (Dave):  
+Yeah. Yes, hello.
+
+[00:46:08] Art Bell:  
+Hi.
+
+[00:46:09] Caller 19 (Dave):  
+Yeah.
 
 [00:46:10] Art Bell:  
 Turn your radio off, please.
@@ -1143,7 +1155,13 @@ Yeah, this is Jeff from Pittsburgh.
 Hi, Jeff. Turn your radio off, please.
 
 [00:55:32] Caller 23 (Jeff):  
-Oh, I'm sorry, Art. I didn't realize I was on the air. Yeah, I have a - It's not a bad prediction. It's probably good for George.
+Oh, I'm sorry, Art. I didn't realize I was on the air.
+
+[00:55:36] Art Bell:  
+Yes, you are.
+
+[00:55:36] Caller 23 (Jeff):  
+Yeah, I have a - I have a - It's not a bad prediction. It's probably good for George.
 
 [00:55:43] Art Bell:  
 Okay.
@@ -2322,7 +2340,13 @@ God bless, y'all. Good night.
 Take care. Now there you go. I've wondered about chemtrails. They're made up of some pretty odd things. The reports we have had up in that Idaho newspaper. I wonder how many of you remember that. Ooh, bad, nasty stuff. First-time caller line. You are on the air. Hello.
 
 [01:58:09] Caller 47:  
-Hello. Hi. I was just. I'm on the air now.
+Hello.
+
+[01:58:10] Art Bell:  
+Hi.
+
+[01:58:11] Caller 47:  
+I was just - am I on the air now?
 
 [01:58:14] Art Bell:  
 We are. Yes.
