@@ -974,7 +974,19 @@ And remembering from the conversation with Richard Hoagland,
 Yeah.
 
 [01:25:13] Moira Timms:  
-he was talking about. I mean, I'm paraphrasing a late person's language here. That's fine. The way I understood it was like at 19.5 degrees above or below the equator is where interdimensional stuff comes into the system of a revolving sphere, or goes out. So what? The place that is opposite Etna, being the Fiji Basin, is 19.5 degrees. That is the largest subduction zone in the Pacific. One plate folds under another. So 19.5 above the equator is the Hawaiian Islands, where the biggest outpouring of volcanic
+he was talking about. I mean, I'm paraphrasing a layperson's language here.
+
+[01:25:19] Art Bell:  
+That's fine.
+
+[01:25:19] Moira Timms:  
+Something- The way I understood it was like at 19.5 degrees above or below the equator
+
+[01:25:24] Art Bell:  
+Yes.
+
+[01:25:24] Moira Timms:  
+is where interdimensional stuff comes into the system of a revolving sphere, or goes out. So what? The place that is opposite Etna, being the Fiji Basin, is 19.5 degrees. That is the largest subduction zone in the Pacific. One plate folds under another. So 19.5 above the equator is the Hawaiian Islands, where the biggest outpouring of volcanic
 
 [01:25:53] Art Bell:  
 Again correct

@@ -449,7 +449,13 @@ Okay. Just as an example, the entrance that I'm looking at that is interesting. 
 That's probably of the order of half a kilometer to a kilometer in diameter.
 
 [00:25:04] Richard C. Hoagland:  
-Oh no, not the entrance on the Tholus. The whole Tholus itself is only a mile across. Okay. So look at the size of the hole, Art, compared to the diameter of the structure, and that'll give you a rough rule of thumb.
+Oh no, not the entrance on the Tholus. The whole Tholus itself is only a mile across.
+
+[00:25:09] Tom Van Flandern:  
+Okay.
+
+[00:25:10] Richard C. Hoagland:  
+So look at the size of the hole, Art, compared to the diameter of the structure, and that'll give you a rough rule of thumb.
 
 [00:25:16] Art Bell:  
 Okay, well then bring it down to size for me. How big?

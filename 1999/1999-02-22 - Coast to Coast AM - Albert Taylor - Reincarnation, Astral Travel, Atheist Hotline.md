@@ -1564,7 +1564,19 @@ All right.
 There's got to be another explanation.
 
 [01:16:45] Art Bell:  
-Let's take what he was discussing or what I said. In other words, it is repeatable. OBEs are repeatable.
+Let's take what he was discussing or what I said.
+
+[01:16:48] Albert Taylor:  
+Mm-hmm.
+
+[01:16:49] Art Bell:  
+In other words, it is repeatable.
+
+[01:16:51] Albert Taylor:  
+Mm-hmm.
+
+[01:16:51] Art Bell:  
+OBEs are repeatable.
 
 [01:16:53] Albert Taylor:  
 Yeah.

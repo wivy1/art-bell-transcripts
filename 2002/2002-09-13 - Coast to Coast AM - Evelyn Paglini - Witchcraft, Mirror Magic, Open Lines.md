@@ -1178,7 +1178,13 @@ Whether they like it or not.
 That is correct. I said there is a way to go back to the mirror.
 
 [01:32:25] Art Bell:  
-Okay then. Okay then. Okay. Yeah. Okay. Okay then. Anne Marie in Daly City, California asks: Could a group of people working with mirrors influence world leaders to work for peace and harmony instead of the war thing? Or you know, in other words, something at that level? Yes. Yes. If the answer to that is yes, Evelyn.
+Okay then. Okay then. Okay. Yeah. Okay. Okay then. Anne Marie in Daly City, California asks: Could a group of people working with mirrors influence world leaders to work for peace and harmony instead of the war thing? Or you know, in other words, something at that level?
+
+[01:32:31] Evelyn Paglini:  
+Yes. Yes.
+
+[01:32:32] Art Bell:  
+If the answer to that is yes, Evelyn.
 
 [01:32:45] Evelyn Paglini:  
 Now there's two ways of going about it.

@@ -1814,7 +1814,22 @@ No, that means that Jim Dilettoso lied about something.
 So, what does that give Mr. Korff a license to do anything?
 
 [02:58:08] Caller 5 (Galana):  
-That gives Mr. Korff the license to let everybody know that he did lie. This is a man who said he had certain agreements. Did not have. I don't. I obviously don't know the facts of what he has, but I do know that Jim Dilettoso lied and that Howard did. Yes, he won the debate.
+That gives Mr. Korff the license to let everybody know that he did lie. This is a man who said he had, who said he had certain agreements he did not have.
+
+[02:58:15] Stephen Bassett:  
+Does it give him the license to say that, does it give him the license to say that Jim Dilettoso is defrauding his investors?
+
+[02:58:20] Caller 5 (Galana):  
+I don't, I obviously don't know the facts of what did happen, but I do know-
+
+[02:58:24] Stephen Bassett:  
+Well, he's made that allegation on the internet a number of times.
+
+[02:58:26] Caller 5 (Galana):  
+That I do know that Jim Dilettoso lied and that Kal Korff did-
+
+[02:58:26] Stephen Bassett:  
+You see, you're saying that he won the debate. Yes, he won the debate. If you're trying to say he's a wonderful guy, I'm sorry, I can't agree with you.
 
 [02:58:30] Art Bell:  
 I will tell you this. This young lady-

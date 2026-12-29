@@ -356,10 +356,16 @@ Did I sit with what?
 Yeah, as you- with your gun.
 
 [00:19:17] Witness X:  
-Oh yeah, it was right there beside me. I was just waiting for something to crash through the door or the window, you know.
+Oh yeah, it was right there beside me. I was just waiting for something to crash through the door or the window,
+
+[00:19:24] Art Bell:  
+Yep.
+
+[00:19:24] Witness X:  
+you know.
 
 [00:19:25] Art Bell:  
-Yeah. Well, see, you did. I hate to say it, but exactly what I would have done. I would have panicked. I would not have confronted the animal. I might have thought about a camera, but I'm not so sure that I'd have had the guts to, you know, to do it. So you really did exactly what I would have done. I want to thank you for coming out in the middle of the night in the cold to tell this story. When I know you really didn't want to tell it at all in the first place anyway, did you?
+Yep. Well, see, you did. I hate to say it, but exactly what I would have done. I would have panicked. I would not have confronted the animal. I might have thought about a camera, but I'm not so sure that I'd have had the guts to, you know, to do it. So you really did exactly what I would have done. I want to thank you for coming out in the middle of the night in the cold to tell this story. When I know you really didn't want to tell it at all in the first place anyway, did you?
 
 [00:19:53] Witness X:  
 No, Art, I really didn't. I'm not going to be bragging about this to my friends and stuff. That's for sure.

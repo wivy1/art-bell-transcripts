@@ -449,7 +449,13 @@ The most successful series, Star Trek, a good example.
 Yes.
 
 [00:38:00] Art Bell:  
-Uh, evolved, and I was a big Trekkie. I don't think I missed one of them. Evolved and changed, and do you anticipate that for Dark Skies-
+Uh, evolved, and I was a big Trekkie. I don't think I missed one of them. Uh, evolved and changed,
+
+[00:38:06] Bryce Zabel:  
+Sure.
+
+[00:38:06] Art Bell:  
+and do you anticipate that for Dark Skies-
 
 [00:38:10] Bryce Zabel:  
 Having to evolve as a series?

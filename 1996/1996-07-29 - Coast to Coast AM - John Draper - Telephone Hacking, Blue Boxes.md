@@ -68,13 +68,13 @@ Right.
 And they were giving away a whistle.
 
 [00:24:11] John Draper:  
-Yeah, and apparently, if you glue one of the holes up and the whistle, blow the whistle, it's it the pitch is 2600 hertz, and that's the signal used by the phone company to disconnect a long-distance call. Oh,
+Yeah, and apparently, if you glue one of the holes up and the whistle, blow the whistle, it's it the pitch is 2600 hertz, and that's the signal used by the phone company to disconnect a long-distance call.
 
-[00:24:27] Art Bell:  
-Disconnect it. To
+[00:24:26] Art Bell:  
+Oh, disconnect it?
 
-[00:24:29] John Draper:  
-Disconnect it, yeah.
+[00:24:28] John Draper:  
+To disconnect it, yeah.
 
 [00:24:30] Art Bell:  
 To disconnect it. So you glued up. Now, see, I didn't remember that part. You glued up one little hole, and that produced a 2600 hertz tone, and that would disconnect a long distance call.
@@ -299,10 +299,10 @@ If you dial two o nine o four four, one two one, that would then specify the oth
 I see. So, so
 
 [00:31:27] John Draper:  
-We call these O codes. Another name for them are called TTC codes. That's the internal telephone company jargon for the use
+We call these O codes. Another name for them are called TTC codes. That's the internal telephone company jargon for the use of those codes.
 
-[00:31:36] Art Bell:  
-Of those codes. Well, what what good was this doing you? In other words, you were then in the Modesto area. I can see how you would get to Modesto or any other city. And then what?
+[00:31:37] Art Bell:  
+Well, what what good was this doing you? In other words, you were then in the Modesto area. I can see how you would get to Modesto or any other city. And then what?
 
 [00:31:46] John Draper:  
 Well, if you left out the one two one and dialed just two o nine o four four,
@@ -374,16 +374,16 @@ How did you earn that? Sort of the the first, or or I mean, what earned you capt
 Well, I kept getting on the conference for quite a while and started talking to these kids, and I put it up on a speakerphone while I was doing my homework or other studies.
 
 [00:34:17] Art Bell:  
-I see. And
+I see.
 
 [00:34:17] John Draper:  
-I'd be listening to them talking all about this phone jargon, and I started picking up on it and understanding what was going on. And then they said, "Well, we got this other guy from San Jose, John Draper. Are you there?" And said, Yeah, I'm here. And he says, Well, how come you're using your real name?
+And I'd be listening to them talking all about this phone jargon, and I started picking up on it and understanding what was going on. And then they said, "Well, we got this other guy from San Jose, John Draper. Are you there?" And I said, "Yeah, I'm here." And he says, "Well, how come you're using your real name?"
 
 [00:34:33] Art Bell:  
-Good point. And
+Good point.
 
 [00:34:34] John Draper:  
-I said, "Well, I don't know." He says, "Why don't you use a fictitious name? It'll probably be safer." And I says, "Yeah, I guess you're right. Well, let's see. Why don't I just use the name Captain Crunch? Is that name taken?" They said, "No, that's a good name. Let's use that name." So I sort of became known as Captain Crunch in the 2111 conference, which was for my first exposure to a large group of people all over the country that were accessing this big giant party line called the 2111 conference.
+And I said, "Well, I don't know." He says, "Why don't you use a fictitious name? It'll probably be safer." And I says, "Yeah, I guess you're right. Well, let's see. Why don't I just use the name Captain Crunch? Is that name taken?" They said, "No, that's a good name. Let's use that name." So I sort of became known as Captain Crunch in the 2111 conference, which was for my first exposure to a large group of people all over the country that were accessing this big giant party line called the 2111 conference.
 
 [00:35:03] Art Bell:  
 All right, well, Captain, Captain, that was the day. Those were the days that AT&T had it all. They were the phone company, right?
@@ -662,16 +662,16 @@ That's all it is.
 Can a blue box still be used?
 
 [00:44:25] John Draper:  
-I don't believe
+I don't believe so.
 
-[00:44:29] Art Bell:  
-So.
+[00:44:28] Art Bell:  
+Hmm. Hmm.
 
 [00:44:29] John Draper:  
-I have tried, and
+I haven't tried, and I'm not going to.
 
 [00:44:32] Art Bell:  
-I'm not going to. Do you hear that, guys? He's not going to. You have truly given up your phone hacking days, right?
+Do you hear that, guys? He's not going to. You have truly given up your phone hacking days, right?
 
 [00:44:38] John Draper:  
 Absolutely, without a doubt.

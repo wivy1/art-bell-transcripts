@@ -1529,10 +1529,10 @@ Hello.
 Hello.
 
 [02:36:41] Caller 26 (Robert):  
-This is Robert.
+This is Robert. Right.
 
-[02:36:42] Art Bell:  
-Right. Yes, Robert. Go ahead.
+[02:36:43] Art Bell:  
+Yes, Robert. Go ahead.
 
 [02:36:44] Caller 26 (Robert):  
 Oh, cool. Sorry. My question was regarding have you ever remote viewed Mars? When I was a kid, I kind of started doing stuff. I never really knew what to call it, and one day I just had a wild hair and I went to what I thought was Mars, but I felt there was like a life there that kind of scared me, and I come back and-

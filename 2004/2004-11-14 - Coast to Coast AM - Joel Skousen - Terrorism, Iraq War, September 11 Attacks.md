@@ -1930,7 +1930,25 @@ Well, and all that implies, right?
 Right. This was a pre-planned terrorist event.
 
 [02:29:40] Art Bell:  
-Pre-planned terror. Well, I guess all terrorist events have to be pre-planned, right? But I mean, the building itself was pre-prepped. The way you're talking about it, inside pre-planned terrorist job is what you're saying.
+Pre-planned terror. Well, I guess all terrorist events have to be pre-planned, right?
+
+[02:29:44] Joel Skousen:  
+But I mean, the building itself was pre-prepped.
+
+[02:29:45] Art Bell:  
+But no, no, no, no. Let's say-
+
+[02:29:46] Joel Skousen:  
+The building was-
+
+[02:29:47] Art Bell:  
+The way you're talking about it, inside pre-planned
+
+[02:29:49] Joel Skousen:  
+That's right.
+
+[02:29:49] Art Bell:  
+terrorist job is what you're saying.
 
 [02:29:52] Joel Skousen:  
 Building was prepped for the collapse.

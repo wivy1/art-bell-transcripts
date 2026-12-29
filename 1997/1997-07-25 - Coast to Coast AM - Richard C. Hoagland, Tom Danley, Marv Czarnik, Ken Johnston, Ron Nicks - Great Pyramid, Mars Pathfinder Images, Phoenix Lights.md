@@ -512,7 +512,13 @@ Probably not, unless they were out over the middle of the ceiling. Granite actua
 So you could have crews upstairs digging with little picks and adzes in that dark, small, confined, terribly dusty, hot place, filling the bags, which was reason for those rooms, those enlargements. Then hauling them up to the next level chamber, and the tourists coming in down below, one flight down, would never even know it.
 
 [00:47:02] Tom Danley:  
-Oh, absolutely. The just the hole in the wall at the top of the grand gallery where you access the first layer, that's about 40 feet off the ground. So there, you know, and then that's- they would have to go through two 90 degree turns in the tunnel in order to get into that room, so it would be pretty secluded. I should mention too, there another location that I saw someone had been working, although I don't know if it was recently. Was in the Queen's Chamber. The as you enter into the room on the left side, there's what looks like the entryway to a room. There was so called niche. Yes, a niche, and that had a steel grate over it, which-
+Oh, absolutely. The just the hole in the wall at the top of the grand gallery where you access the first layer, that's about 40 feet off the ground. So there, you know, and then that's- they would have to go through two 90 degree turns in the tunnel in order to get into that room, so it would be pretty secluded. I should mention too, there another location that I saw someone had been working, although I don't know if it was recently. Was in the Queen's Chamber. The as you enter into the room on the left side, there's what looks like the entryway to a room. In other words-
+
+[00:47:46] Richard C. Hoagland:  
+This is the so-called niche.
+
+[00:47:47] Tom Danley:  
+Yes, a niche, and that had a steel grate over it, which-
 
 [00:47:52] Art Bell:  
 Right.
