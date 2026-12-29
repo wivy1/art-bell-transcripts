@@ -130,6 +130,9 @@ For those who don't know, how big a town is Ely today?
 [00:24:22] Jeremy Meador:  
 It's between 2,500 and 4,000, depending on who you talk to and who you ask exactly.
 
+[00:24:30] Art Bell:  
+And how big-
+
 [00:24:30] Jeremy Meador:  
 I think Wikipedia says 3,500. I think.
 
@@ -242,7 +245,19 @@ Right.
 And apparently, they called the police, and the police went out to the house, and they never found whatever the thing was. I guess it had went back into the forest. But here's where the story gets more interesting.
 
 [00:35:35] Art Bell:  
-It's already interesting enough. Hold on a second. It's already interesting enough now. Yeah. You said the police became involved, right?
+It's already interesting enough.
+
+[00:35:35] Jeremy Meador:  
+Depending on other-
+
+[00:35:36] Art Bell:  
+Hold on a second. It's already interesting enough now.
+
+[00:35:39] Jeremy Meador:  
+Yeah.
+
+[00:35:39] Art Bell:  
+You said the police became involved, right?
 
 [00:35:43] Jeremy Meador:  
 Yeah, the police showed up on the property.
@@ -470,7 +485,13 @@ And nowadays, the small town that was in the Dairy Valley is gone. Montello is t
 You know, that's not unusual. I mean, even with Roswell, you've got one crash site. No, wait, you've got two, and you've got bodies at another location. So, you know, what you're saying is kind of consistent with the way these things seem to be reported.
 
 [00:52:15] Jeremy Meador:  
-Yeah. Well, something interesting I forgot to tell you was the Ogden newspaper from July 8, 1952. They actually reported that this fire had burned 600 acres of land. Wait, I think it was July 8th. Yeah, July 8th. They report that this fire had burned 600 acres from the northern object. The southern object started the fire, but it wasn't as big. The fire in the southern object was reported at 11:30 in the morning, and the northern one was reported around 10:30, 10:45. So they're pretty close between the amount of witnesses. Right. The one that had crashed up north was closer to town than the one that was in the south.
+Yeah. Well, something interesting I forgot to tell you was the Ogden newspaper from July 8, 1952. They actually reported that this fire had burned 600 acres of land. Wait, I think it was July 8th. Yeah, July 8th. They report that this fire had burned 600 acres from the northern object. The southern object started the fire, but it wasn't as big. The fire in the southern object was reported at 11:30 in the morning, and the northern one was reported around 10:30, 10:45. So they're pretty close between the amount of witnesses.
+
+[00:52:53] Art Bell:  
+Right.
+
+[00:52:53] Jeremy Meador:  
+The one that had crashed up north was closer to town than the one that was in the south.
 
 [00:52:57] Art Bell:  
 And the one that was sighted in Utah-that was at about 10:30 in the morning, right?
@@ -929,10 +950,16 @@ And I guess he said they were asking for information. I don't know if you want m
 Well, let's finish with what we've got.
 
 [01:27:43] Jeremy Meador:  
-All right. Well, so the men in black were in. They're still interested in it, or the military still interested, because back I guess as soon as the last five or six years, they were talking to some of the people that went on, went to the media, or were online talking about it. I talked to Ed Pearce, the guy that made that video, the news anchor. He said he hadn't seen anything weird or had anybody come up to him. So I don't know if it's just certain people or whatnot. But somebody was impersonating me and my best friend. I don't know who, and they were calls of military base, Hill Air Force Base, was calling me and asking me questions. I don't know what that had to do with anything, but it's weird.
+All right. Well, so the men in black were in. They're still interested in it, or the military still interested, because back I guess as soon as the last five or six years, they were talking to some of the people that went on, went to the media, or were online talking about it. I talked to Ed Pearce, the guy that made that video, the news anchor. He said he hadn't seen anything weird or had anybody come up to him. So I don't know if it's just certain people or whatnot. But somebody was impersonating me and my best friend. I don't know who.
+
+[01:28:17] Art Bell:  
+Hmm.
+
+[01:28:17] Jeremy Meador:  
+And they were calls of military base, Hill Air Force Base, was calling me and asking me questions. I don't know what that had to do with anything, but it's weird.
 
 [01:28:31] Art Bell:  
-All right. Pat sent me a message here that says the kid that it be you is backing into the most interesting material. It's getting better. At first, I thought he was just reading Wikipedia. Now it's like, oh, and I've got a physical sample of some unknown material. Wow.
+All right. Pat sent me a message here that says the kid (that'd be you) is backing into the most interesting material. It's getting better. At first, I thought he was just reading Wikipedia. Now it's like, oh, and I've got a physical sample of some unknown material. Wow.
 
 [01:28:50] Jeremy Meador:  
 Yeah.
@@ -941,7 +968,7 @@ Yeah.
 So, what have you done with this material? Have you had it tested?
 
 [01:28:59] Jeremy Meador:  
-I haven't brought it to a laboratory because they want a lot of money to. They want $1,000, I was told by some of the geologists that work for. It's called the Robinson Mine, which is that big copper mine I was telling you about. I guess they employ 500 employees in the Ely area, and most a lot of them are geologists. We talked to three geologists from the mine. They gave the same kind of testing they do on the rocks at the mine. They were scratching it with knives, looking at the color, holding up to different types of charts and things. They said that it's the closest thing that it's related to is hematite, but I guess they said that it's not exactly like hematite, but that's what it's similar to. That's one rock sample. The other one that I don't have in my possession, I was shown twice. Well, this sample, it was yellow, almost like a bumblebee color. Well, this sample it was yellow, almost like a bumblebee color, like what you picture a bumble like yellow.
+I haven't brought it to a laboratory because they want a lot of money to. They want $1,000, I was told by some of the geologists that work for. It's called the Robinson Mine, which is that big copper mine I was telling you about. I guess they employ 500 employees in the Ely area, and most a lot of them are geologists. We talked to three geologists from the mine. They gave the same kind of testing they do on the rocks at the mine. They were scratching it with knives, looking at the color, holding up to different types of charts and things. They said that it's the closest thing that it's related to is hematite, but I guess they said that it's not exactly like hematite, but that's what it's similar to. That's one rock sample. The other one that I don't have in my possession, I was shown twice. Well, this sample, it was yellow, almost like a bumblebee color, like what you picture a bumble like yellow.
 
 [01:29:55] Art Bell:  
 Sure.
@@ -1811,7 +1838,7 @@ How about the rest of you? Any thoughts on that? You're on Dark Matter and on th
 Hello there.
 
 [02:39:50] Caller 13 (Patrick):  
-Oh, hey, I'm on the air.
+Oh, hey, am I- I'm on the air.
 
 [02:39:52] Art Bell:  
 Yeah, yes, you are.
