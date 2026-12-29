@@ -337,7 +337,7 @@ Eighteenth, our planet Earth will not be the only place in the crosshairs. Also 
 Called meteors. Vast majority of them will burn and disintegrate well before they hit ground. Few may not. The situation on the moon, where there is no appreciable atmosphere, is now very different. Every bit of comet debris that rains down on our satellite will hit its surface. Some meteor enthusiasts hope that will create a different sort of display. Rather than streaks of light in lunar sky, you would
 
 [00:26:59] Art Bell:  
-Look for flashes of light on the moon's surface every time a sizable meteoroid hits the ground. So, you might want to be looking at the moon too and see if you see anything up there. Now, after last night's show, I got a lot of stuff like this from Philadelphia and elsewhere. "Art, I finally noticed that every time you do a show on contrails, there is no contrail activity in this neck of the woods here in Philadelphia for the next day or two. Do you normally have nice, clear, blue skies thereafter? Do you think they are listening? By the way, since I record 100 minutes beginning at hour two, I went to the archives to hear the rest of the show. And guess night's contrail show is unavailable. Makes one think that something is up." Well, I don't know. They might have just missed it. From Grant, Nebraska, for all of you who think that dog is man's best friend, listen to this story. Joseph Cameron Tiffany doesn't need any enemies.
+Look for flashes of light on the moon's surface every time a sizable meteoroid hits the ground. So, you might want to be looking at the moon too and see if you see anything up there. Now, after last night's show, I got a lot of stuff like this from Philadelphia and elsewhere. "Art, I finally noticed that every time you do a show on contrails, there is no contrail activity in this neck of the woods here in Philadelphia for the next day or two. Do you normally have nice, clear, blue skies thereafter? Do you think they are listening? By the way, since I record 100 minutes beginning at hour two, I went to the archives to hear the rest of the show. And guess what? Last night's contrail show is unavailable. Makes one think that something is up." Well, I don't know. They might have just missed it. From Grant, Nebraska, for all of you who think that dog is man's best friend, listen to this story. Joseph Cameron Tiffany doesn't need any enemies.
 
 [00:28:10] Art Bell:  
 Tiffany of Littleton, Colorado, is recovering in a Denver hospital after being shot by his dog, his dog Samson. Authorities confirm that the golden retriever did in fact pull the trigger on his owner, but it apparently was an accident. The Perkins County Sheriff's Office said that Tiffany 39 was out hunting near Grant, Nebraska, on Saturday.
@@ -346,10 +346,10 @@ Tiffany of Littleton, Colorado, is recovering in a Denver hospital after being s
 He left his gun lying on the ground. Samson, the dog, stepped on the gun, released the safety, and pressed the trigger. The gun discharged and hit Tiffany in the foot. Tiffany is now awaiting surgery on his foot and could lose at least two toes and a small part of the foot itself. Sad. Very sad. And then this: a 12-year-old German boy
 
 [00:29:17] Art Bell:  
-Baked his dead pet mouse in a microwave oven and described the animal's meltdown live on a popular Berlin radio call-in show. According to a German newspaper on Thursday, he said, "Quote: It's starting to swell and oh no, it's sort of bursting apart." The boy named Stefan said in a live broadcast, "Yikes! The eyes just popped off and there's blood coming out of it. Poor mouse. I'm going to turn it off now." People
+Baked his dead pet mouse in a microwave oven and described the animal's meltdown live on a popular Berlin radio call-in show. According to a German newspaper on Thursday, he said, "Quote: It's starting to swell and oh no, it's sort of bursting apart." The boy named Stefan said in a live broadcast, "Yikes! The eyes just popped off and there's blood coming out of it. Poor mouse. I'm going to turn it off now."
 
 [00:29:54] Art Bell:  
-Wrote in saying, "Stop this disgusting show." Others pointed out that dead, and it's no different than cooking a raw piece of meat.
+People wrote in saying, "Stop this disgusting show." Others pointed out that the mouse was already dead, and it's no different than cooking a raw piece of meat.
 
 [00:30:07] Art Bell:  
 Stephen explained that his pet mouse, Lockie, had died suddenly before, just before he offered to cremate it in the microwave for live radio. So it was freshly dead. He had one problem. He tried to clean the microwave out before his mom got home, but he didn't get to all of the remains. His mom found many of them, and Stephen is in big, big time trouble. You might imagine poor taste. Why would you run that live on radio? I mean, we all know what happens when you put something in microwave oven. Just you know, anything that was
@@ -454,13 +454,13 @@ I have no idea. Should be interesting to find out.
 Probably Pahrump, Nevada. He's gone. So do you? That obviously obviously means that some past point there was a gigantic shift in the earth.
 
 [00:35:55] Caller 2 (Eric):  
-It could very well be yes, or the circulation or the temperature been radically different from what it is now.
+It could very well be yes, or the circulation or the temperature must have been radically different from what it is now.
 
 [00:36:02] Art Bell:  
-Very, very, very different. Oh
+Very, very, very different.
 
 [00:36:05] Caller 2 (Eric):  
-Yeah.
+Oh yeah.
 
 [00:36:06] Art Bell:  
 And if there was no Arctic, then the world must have been mostly water.

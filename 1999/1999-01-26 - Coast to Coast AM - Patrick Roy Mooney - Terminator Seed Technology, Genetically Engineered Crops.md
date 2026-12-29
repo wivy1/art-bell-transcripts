@@ -1653,10 +1653,16 @@ I'm with you.
 And that little statue that they gave you, your melted cam candle,
 
 [02:01:53] Art Bell:  
-Snuff candle. Actually,
+Snuffed candle, actually.
 
 [02:01:54] Caller 15 (Lady of Knik):  
-Your snuff candle. Well, what I was thinking, maybe you could do the first annual Kingdom of Nye Ostrich Award, and you have this ostrich with his head going in the ground, and have his neck coming up with his head embedded in his tail feathers as the ultimate of one keeping themselves in the dark. Love you, Art.
+Well- your snuff candle.
+
+[02:01:56] Art Bell:  
+That's right.
+
+[02:01:56] Caller 15 (Lady of Knik):  
+Well, what I was thinking, maybe you could do the first annual Kingdom of Nye Ostrich Award, and you have this ostrich with his head going in the ground, and have his neck coming up with his head embedded in his tail feathers as the ultimate of one keeping themselves in the dark. Love you, Art.
 
 [02:02:13] Art Bell:  
 Excellent idea. Take care. Well, she's she may be exactly right. I mean, Pat, what are we doing to ourselves, and why are we doing it to ourselves? Is it all in the name of the dollar? Is that what it's? I mean, is that the bottom true? The true bottom line?

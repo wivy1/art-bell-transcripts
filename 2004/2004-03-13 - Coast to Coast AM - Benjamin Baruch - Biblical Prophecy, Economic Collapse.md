@@ -1245,19 +1245,25 @@ All right.
 What's going to happen is America is described in Bible prophecy as an eagle, an eagle who has built her nest in the stars, much like we built our space station in the stars. The eagle's wings are plucked. America is judged before the final tribulation period described in the prophetic writings.
 
 [01:19:08] Art Bell:  
-Yeah, well,
+Yeah, well, actually, if you-
 
 [01:19:09] Benjamin Baruch:  
-Actually, will come in several ways.
+This judgment will come in several ways.
 
 [01:19:10] Art Bell:  
 Right. If you wouldn't mind, I want to know what you actually saw.
 
 [01:19:14] Benjamin Baruch:  
-Okay. What did I actually
+Okay. What did I actually see?
 
 [01:19:15] Art Bell:  
-More than what the Bible says is going to happen? What did you see?
+More than what the Bible says is going to happen.
+
+[01:19:17] Benjamin Baruch:  
+Okay.
+
+[01:19:17] Art Bell:  
+What did you see?
 
 [01:19:19] Benjamin Baruch:  
 What I actually saw was a holocaust taking place in this country. I was standing in my living room, and I was literally caught up, if you will, into the spirit. It was more than a vision, Art, because I was standing in the future.

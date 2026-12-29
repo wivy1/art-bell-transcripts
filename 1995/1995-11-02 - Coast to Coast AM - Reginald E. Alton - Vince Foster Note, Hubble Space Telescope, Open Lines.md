@@ -340,22 +340,22 @@ Oh well, of course there's a God.
 About you had a couple of questions last night. I found interesting. I can't remember now when I was dialing. I remember, but it had to do with what, what we thought. What was it that what we thought about something?
 
 [00:37:28] Art Bell:  
-Hon, I ask about a hundred questions. Oh,
+Hon, I ask about a hundred questions
 
 [00:37:30] Caller 4:  
-I'm sorry. Well,
+Oh, I'm sorry. Well,
 
 [00:37:31] Art Bell:  
-A night. Yeah,
+A night. So I'm-
 
 [00:37:33] Caller 4:  
-Well, well, well.
+Yeah, well, well, we'll forget that.
 
 [00:37:33] Art Bell:  
-I'm always asking you people what you think about something.
+I'm always asking you people, what do you think about something? It's my job.
 
 [00:37:36] Caller 4:  
-I know it was very, a very interesting one. Now, as far as the creation situation.
+I know. It was very, a very interesting one. Now, as far as the creation situation.
 
 [00:37:43] Art Bell:  
 Yes.

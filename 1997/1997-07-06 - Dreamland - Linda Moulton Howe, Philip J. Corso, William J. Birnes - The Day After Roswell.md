@@ -1088,13 +1088,13 @@ Yes, sir.
 There were some ramifications in there which something disappeared and moved in space, and even Einstein's theories talk about zero travel time in his theories, and that was very unfortunate. When I was at the White House, I didn't go up and see Einstein. I should have. And I missed out on talking to the greatest mind that ever lived. And then I also discussed this with Wilbert Smith, the Canadian genius, who was treated very badly by his government. So, and Einbund was also a piece of metal. So, as far as that, these factors that I just said, in and of this, but the main item was that I did discuss this with Hermann Oberth and Oberth thought himself. Now, not me, because I didn't know that much about it. His opinion was that it is possible.
 
 [02:16:23] Art Bell:  
-Time travel is possible,
+That time travel is possible.
 
 [02:16:25] Philip J. Corso:  
 And that was Hermann Oberth. So it was much more brilliant than I was.
 
 [02:16:29] Art Bell:  
-The reference to time travel was, it's something I'll tell you about, and you would have said what you just now said, not that you saw or traveled in time or saw a time machine or anything like it.
+So then the reference to time travel was, it's something I'll tell you about, and you would have said what you just now said, not that you saw or traveled in time or saw a time machine or anything like it.
 
 [02:16:39] Philip J. Corso:  
 Traveled in time? I wish I could. Would like to do that.

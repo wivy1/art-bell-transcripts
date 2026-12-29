@@ -841,13 +841,25 @@ Okay, you mean the physical traveling?
 No, no, I mean traveling to the realm where spirits reside. Okay, you call it heaven. I don't know.
 
 [01:14:41] Albert Taylor:  
-Okay, that's you know, you don't go anywhere. It's not like you go out to heaven or go out to a different neighborhood because everything that exists, all the different realities, exist right here and now. It's like water and water and mud. It pumps the water permeates the dirt, creating mud. The astral plane or the higher planes permeates the physical plane completely. So what it is is you're turning your thoughts and you're focusing your thoughts toward another, a higher reality. When you do that, you cease to be able to perceive the physical plane, and then all of a sudden, a new physical or new spiritual environment becomes more evident. So it's here in the now. It's right here, everywhere around us. Don't go
+Okay, that's you know, you don't go anywhere. It's not like you go out to heaven or go out to a different neighborhood because everything that exists, all the different realities, exist right here and now. It's like water and water and mud. It pumps the water permeates the dirt, creating mud. The astral plane or the higher planes permeates the physical plane completely. So what it is is you're turning your thoughts and you're focusing your thoughts toward another, a higher reality. When you do that, you cease to be able to perceive the physical plane, and then all of a sudden, a new physical or new spiritual environment becomes more evident. So it's here in the now. It's right here, everywhere around us.
 
 [01:15:26] Art Bell:  
-Somewhere. It's all here. Yeah, all these different planes
+So it's all-
+
+[01:15:26] Albert Taylor:  
+Don't go somewhere.
+
+[01:15:27] Art Bell:  
+It's all here.
+
+[01:15:28] Albert Taylor:  
+Yes.
+
+[01:15:28] Art Bell:  
+All these different planes are here.
 
 [01:15:29] Albert Taylor:  
-Are here. It's right here. But you, well, we can't perceive it. Just like right now in the physical, you can't perceive the astral plane. At least some people can. Some people can't perceive the astral plane, and some people can perceive the astral form. But I can't while I'm in the body.
+Everything. It's right here. But you, well, we can't perceive it. Just like right now in the physical, you can't perceive the astral plane. At least some people can. Some people can't perceive the astral plane, and some people can perceive the astral form. But I can't while I'm in the body.
 
 [01:15:43] Art Bell:  
 Well, actually, I was going to ask you about that. In other words, if you were to travel to me, is that is there a way I could know you are present? Would I know you are present, or is it just one of those times? And I've had them. You've had them. Everybody's had them. Where all of a sudden a little shiver goes up your spine and you feel like you're being watched.

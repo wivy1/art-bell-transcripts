@@ -1759,10 +1759,16 @@ He was an investigator for the FAA for a number of years,
 And he would come on and he would say, "Don't believe a word they would say," wouldn't he?
 
 [02:26:21] Caller 10:  
-I don't know. Again, you're
+I don't know. Again, you're putting words in my mouth.
 
 [02:26:22] Art Bell:  
-Putting. Yes, you do know if you've read, if sir, if you have read what Mr. Stich has written, then you know I'm right.
+Yes, you do know if you've read, if-
+
+[02:26:24] Caller 10:  
+If you-
+
+[02:26:25] Art Bell:  
+Sir, if you have read what Mr. Stich has written, then you know I'm right.
 
 [02:26:29] Caller 10:  
 A matter of fact, I know that you're not right because I have documents that substantiate his book from independent sources myself.

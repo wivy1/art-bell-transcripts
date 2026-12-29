@@ -899,10 +899,16 @@ Yes, we did.
 When was this? Under what conditions? What ship? Blah blah blah.
 
 [00:42:37] Terry O'Grady:  
-Well, it was the Operation Deep Freeze three or four. I'd have to check with the association to find out which one it was. I was aboard the USS Glacier AGB-4
+Well, it was the Operation Deep Freeze three or four. I'd have to check with the association to find out which one it was. I was aboard the USS Glacier AGB-4.
 
 [00:42:47] Art Bell:  
-The Icebreaker. Yes, sir.
+Yes, sir.
+
+[00:42:47] Terry O'Grady:  
+The icebreaker.
+
+[00:42:48] Art Bell:  
+Yes, sir.
 
 [00:42:49] Terry O'Grady:  
 And we loaded five. I think it was five crates of rocks and about two or three hundred ice cores at the same time. And we brought them back to the states. Where they were going, I don't know. I didn't see the bill on them, but we definitely loaded rocks from the Antarctic. In fact,
@@ -2385,10 +2391,10 @@ Yeah, hi. This is Russ from Bakersfield.
 Hi, Russ.
 
 [01:44:20] Caller 4 (Russ):  
-I'm now apparently, as of listening to you on 940 AM KFRE
+I'm now apparently, as of listening to you on 940 AM KFRE out of Fresno.
 
 [01:44:27] Art Bell:  
-Out of Fresno. Okay, but if you listen tomorrow, you can hear us on 1560 KNZR.
+Okay, but if you listen tomorrow, you can hear us on 1560 KNZR.
 
 [01:44:32] Caller 4 (Russ):  
 I didn't know that.

@@ -185,7 +185,13 @@ To which a lot of people will email me and say, "So what? So some plankton dies?
 Unfortunately, they will find out. So what? Because once again, nature is all mathematics. It's got no ideology. It doesn't agree or disagree with any particular political party. It just does what it's going to do, and we can see by carbon dioxide measurements that are taken every year in Hawaii that, to the horror of scientists, this year the carbon dioxide content of the atmosphere had increased twice as fast in the past 12 months as they had predicted, meaning that we're going to see more change. And the difficulty is, it's like the hurricane cycle. This cycle would be there if we weren't even if we didn't exist on the earth. If we weren't even here, but the changes in the atmosphere that are, in part, being caused by us, in part they're being caused by volcanic activity and all kinds of other natural phenomena.
 
 [00:19:44] Art Bell:  
-Yeah. While you brought up volcanic activity, I'm not sure it's related, but there have been like 200 earthquakes. I was going to try and get a chart up on the website. I'm going to try and do that here shortly, showing the seismic you know map of what's going on right now. It's like constant, Whitley. 200 earthquakes between Nevada and California
+Yeah. While you brought up volcanic activity, I'm not sure it's related, but there have been like 200 earthquakes. I was going to try and get a chart up on the website. I'm going to try and do that here shortly, showing the seismic you know map of what's going on right now. It's like constant, Whitley.
+
+[00:20:02] Whitley Strieber:  
+Yeah.
+
+[00:20:02] Art Bell:  
+200 earthquakes between Nevada and California.
 
 [00:20:05] Whitley Strieber:  
 In the Sierra Nevada. Yeah, absolutely correct, and it is, you know, it's right in the Mammoth Lakes area, which is of course a volcanic area and earthquake swarms are associated with volcanic activity. There's no evidence, at least they're not mentioning any evidence of volcanic activity in that area. But there have been instabilities like this emerging all over that part of the world, including, of course, in Yellowstone earlier this summer.
@@ -1486,7 +1492,7 @@ Wildcard line, you're on the air with William Thomas. Hello.
 Art, thanks for taking my call. Sandy from Texas. I got a
 
 [02:22:58] Art Bell:  
-Sandy from Texas on the cell phone. Cell phone.
+Oh, Sandy from Texas on the telephone. Cell phone.
 
 [02:23:01] Caller 7 (Sandy):  
 Yeah, unfortunately, if I use the base line, you'd know where I'm calling from.

@@ -968,10 +968,10 @@ Yes, indeed, and I was calling because I heard in the news that the Bush energy 
 All right. I haven't seen. Are you referring to the drilling in ANWR?
 
 [00:32:24] Caller 5 (Tawasi):  
-No, the Bush energy plan as has already passed the Senate, passed
+No, the Bush energy plan as has already passed the Senate, passed the House.
 
 [00:32:29] Art Bell:  
-The House. All right. Well, well, I don't know about the Senate. Are you sure the Senate?
+Okay. All right. Well, well, I don't know about the Senate. Are you sure the Senate?
 
 [00:32:33] Caller 5 (Tawasi):  
 Yeah, they ran it through the Senate before Jeffords came in. That was the qualifier.

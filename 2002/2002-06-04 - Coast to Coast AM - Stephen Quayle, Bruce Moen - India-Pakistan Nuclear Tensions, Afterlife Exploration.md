@@ -398,7 +398,13 @@ Yes, I am.
 You can honestly say that you unconditionally love all people, including the people that blew up the buildings and killed.
 
 [00:37:13] Bruce Moen:  
-No, I wouldn't say that. I would say that I have not learned to unconditionally love everything. I still.
+No, I wouldn't say that.
+
+[00:37:15] Art Bell:  
+Oh, you wouldn't?
+
+[00:37:15] Bruce Moen:  
+I would say that I have not learned to unconditionally love everything. I still have-
 
 [00:37:19] Art Bell:  
 Oh, I thought you had. I'm sorry.

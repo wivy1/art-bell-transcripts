@@ -632,7 +632,7 @@ Wait a minute. Wait a minute. He had a golden what?
 A golden tinge, a spirit being, with kind of a golden tint.
 
 [00:36:21] Art Bell:  
-Any? Oh, okay. So he was 70 feet tall.
+And he- Oh, okay. So he was 70 feet tall.
 
 [00:36:24] Caller 8:  
 Taller than the trees. I figured fifty. His knees.
@@ -764,7 +764,19 @@ Oh, I'm so sorry.
 Well, thank you. And I was maybe wondering if maybe I could get a hold of him and find out how he's doing.
 
 [00:41:38] Art Bell:  
-Well, I tell you what, I'll give James a call. Okay. All right. Thank you very much. We don't do those things on the air, however. When we have James on, we generally hold it to how he does what he does, and we talk about the topic generically. I think that people contacting their dead relatives, well, that's best left to you, and the medium, and not done in front of a national audience. However, James Van Praagh is one interesting fellow, no question about it. All right, we're going to break here at the top of the hour, and then Ted Wright. I'm Art Bell. This is Coast to Coast AM.
+Well, I tell you what, I'll give James a call.
+
+[00:41:43] Caller 9 (Amber):  
+Okay.
+
+[00:41:43] Art Bell:  
+All right?
+
+[00:41:44] Caller 9 (Amber):  
+Thank you.
+
+[00:41:44] Art Bell:  
+Thank you very much. We don't do those things on the air, however. When we have James on, we generally hold it to how he does what he does, and we talk about the topic generically. I think that people contacting their dead relatives, well, that's best left to you, and the medium, and not done in front of a national audience. However, James Van Praagh is one interesting fellow, no question about it. All right, we're going to break here at the top of the hour, and then Ted Wright. I'm Art Bell. This is Coast to Coast AM.
 
 [00:44:14] Art Bell:  
 Good morning, everybody. In a moment, Ted Wright, who has written a book called Wright's Complete Disaster Survival Manual, and it's good timing for that because once again today the tornadoes raged. We had the other day forty dead across the south in tornadoes, and I'm not sure we can argue about what's going on with the weather-El Nino-driven stuff, or a permanent change, or a temporary change. But the fact of the matter is, it's pretty bad out there. Now I live in the desert, where it ought to be pretty warm by now. Ought to be in the eighties, maybe even the low nineties. But you know what our daytime highs are? About 55 degrees, mid-fifties down into the mid-40s at night. The weather is wrong. That's for sure. And in a lot of places, the weather is deadly. So we'll talk to Ted Wright. His book, as a matter of fact, is a is recommended reading from FEMA. Ted has spent World War II in London during all the bombing, and of course, that will sharpen your survival instincts without question. And so he's got a lot to say about survival in bad situations. We'll cover a number of topics with Ted in a moment. Now, if you suffer arthritis, oh, there is one more item I want to get to you, and that is I have a whole raft of new photographs up on the website. Without one of them, by the way, is of the Dr. White experiments. Now, I want to warn you about that one. It's very graphic. Dr. White, you'll recall, was the man who was doing the monkey experiments with the heads. Well, we did obtain a photograph of those experiments, and it really is graphic, and it is on the website right now. Go take a look, but be warned-it's very, very graphic.
@@ -1181,19 +1193,31 @@ It's very, very nice if you have 24 hours' warning. There's an 80 capsule, 80 pi
 Yeah, the odds are you're not going to get a warning. I mean, how many of us sit around saying-
 
 [01:17:30] Ted Wright:  
-But it actually protects the thyroid gland immediately, and it protects children. But here's the point: potassium iodide is not available to the general public, and FEMA carried out a research as to whether they were going to stockpile it in the around the area of the 109 nuclear plants we have in this country. Do you know what the answer was? It's cheaper to pay for thyroidectomies than it is to stockpile little tiny.
+But it actually protects the thyroid gland immediately, and it protects children. But here's the point: potassium iodide is not available to the general public, and FEMA carried out a research as to whether they were going to stockpile it in the around the area of the 109 nuclear plants we have in this country. Do you know what the answer was? It's cheaper to pay for thyroidectomies than it is to stockpile
 
 [01:17:57] Art Bell:  
 You're kidding.
 
-[01:17:58] Ted Wright:  
-You're kidding. I'm not kidding. It's documented. I'll send you the documentation. Now, taking out the thyroid disturbs the whole endocrine system, and you gain weight. It's a terrible situation. That is the way it is with FEMA today.
+[01:17:57] Ted Wright:  
+little tiny p-
+
+[01:17:58] Art Bell:  
+You're kidding.
+
+[01:17:59] Ted Wright:  
+I'm not kidding. It's documented. I'll send you the documentation. Now, taking out the thyroid disturbs the whole endocrine system, and you gain weight. It's a terrible situation.
+
+[01:18:11] Art Bell:  
+They-
+
+[01:18:12] Ted Wright:  
+That is the way it is with FEMA today.
 
 [01:18:13] Art Bell:  
-They said it's cheaper to take out the thyroids
+They said it's cheaper to take out the thyroids after-
 
 [01:18:16] Ted Wright:  
-After thyroidectomies than it is to stockpile these pills because they have to be recycled.
+To pay for thyroidectomies than it is to stockpile these pills because they have to be recycled.
 
 [01:18:22] Art Bell:  
 That's incredible.
@@ -1865,7 +1889,25 @@ Well,
 I answered that. I was pretty conservative. I
 
 [01:58:18] Caller 14 (Vic):  
-Yeah. Very conservative, sir. Very conservative. And the epicenter of the blast rate. You have to remember, keeping in mind that the dust is what's going to be radioactive wherever that spreads to. I gave it a 15-minute, which you said, a 15-mile radius. Right. Protected as long as you're below ground or on the ground.
+Yeah. Very conservative, sir. Very conservative. And the epicenter of the blast rate. You have to remember, keeping in mind that the dust is what's going to be radioactive
+
+[01:58:27] Ted Wright:  
+Right.
+
+[01:58:27] Caller 14 (Vic):  
+and wherever that spreads to.
+
+[01:58:28] Ted Wright:  
+Right.
+
+[01:58:28] Caller 14 (Vic):  
+I gave it a 15-minute, what you said, a 15-mile radius.
+
+[01:58:32] Ted Wright:  
+Right.
+
+[01:58:32] Caller 14 (Vic):  
+Protected as long as you're below ground or on the ground.
 
 [01:58:34] Ted Wright:  
 Right.
@@ -1874,7 +1916,7 @@ Right.
 Well, we appreciate
 
 [01:58:36] Caller 14 (Vic):  
-Cover.
+That duck and cover.
 
 [01:58:37] Art Bell:  
 We appreciate the information.
@@ -2009,7 +2051,7 @@ I'm in Tennessee, Mister Bell.
 Tennessee, all right.
 
 [02:02:48] Caller 17:  
-Cell phone it and killing you.
+I hope my cell phone isn't killing you.
 
 [02:02:49] Art Bell:  
 No, no, sounds all right.
@@ -2195,7 +2237,13 @@ No, it's not too serious. He may or may not have to go for an operation for glau
 Okay.
 
 [02:18:48] Art Bell:  
-But assuming that he doesn't have to go for the operation, he'll be with us next Thursday. All right. Okay. Thank you very much. He's. I'm telling you, he told me straight out on the phone, “Art, we know it's true,” referring to the Catholic Church. He said, "Why do you think we have these observatories?" Cardinal Balducci, I think it is, is saying publicly, all over the Italian media, that the Church now knows it's true. I mean, this really is quite remarkable, and Father Martin said, "Yes, Art, it's true." And so, we'll talk about it with him next week. West of the Rockies, you're on the air. Hi.
+But assuming that he doesn't have to go for the operation, he'll be with us next Thursday. All right?
+
+[02:18:54] Caller 19:  
+Okay.
+
+[02:18:55] Art Bell:  
+Thank you very much. He's. I'm telling you, he told me straight out on the phone, “Art, we know it's true,” referring to the Catholic Church. He said, "Why do you think we have these observatories?" Cardinal Balducci, I think it is, is saying publicly, all over the Italian media, that the Church now knows it's true. I mean, this really is quite remarkable, and Father Martin said, "Yes, Art, it's true." And so, we'll talk about it with him next week. West of the Rockies, you're on the air. Hi.
 
 [02:19:33] Caller 20:  
 Hello.
@@ -2960,13 +3008,19 @@ Well, how many people have a time machine and are using it?
 Well, probably even fewer. But I'm glad I have it. I just, you know, believe me. If you had it there, you would think really, really, really hard before you wired yourself up and plugged yourself in.
 
 [02:40:50] Caller 26:  
-Yeah, I think I would do that. I think you're very smart to leave it unplugged. Another thing, that time wanderer. Since in the facts,
+Yeah, I think I would do that. I think you're very smart to leave it unplugged. Another thing, that time wanderer sends in the fax?
 
 [02:40:59] Art Bell:  
 Wave Rider. Yes.
 
 [02:41:00] Caller 26:  
-Wave Rider. Have you heard from him again?
+Wave Rider.
+
+[02:41:01] Art Bell:  
+Yes.
+
+[02:41:01] Caller 26:  
+Have you heard from him again?
 
 [02:41:03] Art Bell:  
 Well, the last communication I had is now on the web. It was really interesting. Thank you. As a matter of fact, the last communication I got was not number three. It was fax number two, which came out of sequence, which I thought really, really intriguing. When you consider it, you've got to go up there and read all three. And I think we left them in the sequence they came in, which is incorrect. Which in itself tells a story if you think about it. Incidentally, on the website right now, we also have an answer to the Benson cartoon, and here's somebody who wrote, “Art, I thought I'd bust a gut. Very funny. I'm from Arizona now in Missouri. Benson gets pretty weird at times. Good for you. I'm still howling with laughter.” And I really cannot describe it here on the air. But it is one of my callers' view of Benson. Benson, of course, is always writing editorial cartoons. His view of others. So we have retaliated with our view of Benson, and that is now on the website. First-time caller line. You're on the air. Hi.
@@ -3191,13 +3245,13 @@ I honestly have no way of knowing. But that you're right, it could be it.
 Mm-hmm.
 
 [02:46:47] Art Bell:  
-I appreciate it, sir. Okay,
+I appreciate it, sir.
 
 [02:46:48] Caller 29 (Chris):  
-Thank you.
+Okay, thank you.
 
 [02:46:49] Art Bell:  
-Thank you very much, and take care. Rockies, you're on the air. Good morning.
+Thank you very much, and take care. West of the Rockies, you're on the air. Good morning.
 
 [02:46:54] Caller 30 (Tom):  
 Hi, this is Tom from Sacramento.
@@ -3593,10 +3647,10 @@ It figures.
 And also, you have to be physically prepared. Your body has to go through a fasting period.
 
 [03:01:05] Art Bell:  
-Really,
+Really? I'd- I'd-
 
 [03:01:06] Caller 34 (Sianna):  
-I. You just can't go time. I mean, I know this could make sense to the most.
+Yeah, I mean, you just can't go time- I mean, I know this could make sense to the most.
 
 [03:01:12] Art Bell:  
 Oh, I'd be dead then. If you've got to be pure of body, pure of heart, then I'd fry like a McDonald's French fry.

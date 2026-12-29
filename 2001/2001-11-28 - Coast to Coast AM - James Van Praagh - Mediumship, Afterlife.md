@@ -1508,13 +1508,13 @@ Oh, that's interesting. So then, a life, a human life, could be. Are you still t
 Oh, I'm still there.
 
 [01:34:40] Art Bell:  
-Oh, good. All right, I heard something. A human life then could be. A child, human life, could be existing for no other reason than to provide a karmic lesson for the parents?
+Oh, good. All right, I heard something. A human life then could be. A child's human life could be existing for no other reason than to provide a karmic lesson for the parents?
 
 [01:34:53] James Van Praagh:  
 Yes, because perhaps in another lifetime the parents left the child.
 
 [01:34:55] Art Bell:  
-That's some concept.
+Boy. That's some concept.
 
 [01:34:57] James Van Praagh:  
 It's all balance. It's all keeping balance, and that's what it's about: is bringing back balance. That's what it is. So in another lifetime, you have to do something so that brings back the balance. We also come back in soul groups, our families, our friends. We all decide to come back together to learn because there's not only karma for the individual; there's karma for the group. There's karma for the country. There's karma for this world. There's different levels of karma.

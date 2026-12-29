@@ -1010,7 +1010,19 @@ Same thing. A Russian, Tsiolkovsky, came up with this idea in 1885 or so, and th
 That would come from the nano -
 
 [01:21:52] Charles Proser:  
-Carbon nanotubes. Yes, buckyballs expressed as carbon long carbon tubes, put together in a ribbon, and then you send a mechanical climber up and down, adding more ribbons as you go, until you can. Now mechanically, you're sending things into space, so you're not taking a big tank full of fuel, and you're getting power from the ground by hitting it with lasers, that are transformed into kinetic energy and drive the mechanical shuttles up and down the elevator. So using this, you can bring cost to orbit down to something closer to $100 a kilo to orbit. Now things start getting doable as far as putting a lot of stuff up into space, including people.
+Carbon nanotubes. Yes, buckyballs expressed as carbon long carbon tubes, put together in a ribbon, and then you send a mechanical climber up and down, adding more ribbons as you go, until you can. Now mechanically, you're sending things into space, so you're not taking a big tank full of fuel, and you're getting power from the ground by hitting it with lasers, that are transformed into kinetic energy and drive the mechanical shuttles up and down the elevator.
+
+[01:22:32] Art Bell:  
+Huh.
+
+[01:22:33] Charles Proser:  
+So using this, you can bring cost to orbit down to something closer to $100 a kilo to orbit.
+
+[01:22:42] Art Bell:  
+Wow.
+
+[01:22:42] Charles Proser:  
+Now things start getting doable as far as putting a lot of stuff up into space, including people.
 
 [01:22:45] Art Bell:  
 Very, very doable. I love the idea of a space elevator or you know a freight elevator in essence to take things up at a very inexpensive price. But how realistic is it? I've interviewed people in the nano world and they seem to really feel that not only is it possible, but it's in the near term that we could come up with this substance in the near term.

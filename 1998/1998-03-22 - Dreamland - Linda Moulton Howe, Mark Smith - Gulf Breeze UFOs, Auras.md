@@ -623,10 +623,10 @@ So something is definitely happening, and it is again, It's a measurable effect.
 Right,
 
 [00:50:43] Mark Smith:  
-From different faiths and healing traditions, praying for 12 of those heart patients. And the 12 who did not get prayed for, they had two deaths, four secondary onsets of the same heart disease, and everyone got better at a regular or a slow rate of recovery. Of the 12 who got prayed for, nobody died. There was no secondary onset, and they got better about twice to three times quicker than the group that did not get prayed
+From different faiths and healing traditions, praying for 12 of those heart patients. And the 12 who did not get prayed for, they had two deaths, four secondary onsets of the same heart disease, and everyone got better at a regular or a slow rate of recovery. Of the 12 who got prayed for, nobody died. There was no secondary onset, and they got better about twice to three times quicker than the group that did not get prayed for.
 
 [00:51:15] Art Bell:  
-For. Well, that is a small statistical sample, of course, but it's a good double-blind test. And let me tell you something, Mark, because I know it's true. I have a very, very good personal close friend named Dannion Brinkley. You probably
+Well, that is a small statistical sample, of course, but it's a good double-blind test. And let me tell you something, Mark, because I know it's true. I have a very, very good personal close friend named Dannion Brinkley. You probably
 
 [00:51:29] Mark Smith:  
 Oh, I know Dannion real well.

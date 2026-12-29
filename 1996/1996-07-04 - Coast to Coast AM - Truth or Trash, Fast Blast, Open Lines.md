@@ -1190,7 +1190,13 @@ Okay, and the stock at the time I bought it, I bought it for 5¢ a share.
 Right.
 
 [00:53:59] Caller 25 (Roger):  
-Okay. Here, about three months ago, the stock went up to $2 a share. Okay, I sold it at $1.50, and now I'm a millionaire.
+Okay. Here, about three months ago, the stock went up to $2 a share.
+
+[00:54:07] Art Bell:  
+Oh my God.
+
+[00:54:08] Caller 25 (Roger):  
+Okay, I sold it at $1.50, and now I'm a millionaire.
 
 [00:54:12] Art Bell:  
 You're a millionaire.

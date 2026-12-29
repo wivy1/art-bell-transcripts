@@ -215,7 +215,13 @@ Right.
 And this went on for over an hour and five minutes, is how long it lasted. And I was absolutely terrified. It got so scary. They were illuminating the ground below them. They were doing these gyrations that looked like a heart monitor, even going faster than a heart monitor, and that's when I realized it's like there's no way that there could be a physical being in that ship without just the g forces alone
 
 [00:38:33] Art Bell:  
-Would turn them to mush. Yes,
+Would turn them to mush.
+
+[00:38:34] Caller 4 (Dan):  
+Yes.
+
+[00:38:34] Art Bell:  
+Yes.
 
 [00:38:35] Caller 4 (Dan):  
 And at one point they started coming over to me. There were farm fields in between us, and they were lighting up the farm fields, and they were coming right at me.

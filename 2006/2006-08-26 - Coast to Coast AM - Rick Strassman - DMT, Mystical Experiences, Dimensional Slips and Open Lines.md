@@ -388,10 +388,10 @@ That's in northern New Mexico.
 Okay. How did you get involved in the sort of research, anyway?
 
 [00:43:52] Rick Strassman:  
-Oh, so it started off in my college days through my studies and through my reading. I became interested in the biological basis of mystical experience, and I also, you know, was kind of hearing stories from friends and from other researchers, who were describing states of consciousness that sounded quite you know similar to mystical states, which those individuals had undergone through the ingestion of a psychedelic drug, and so I started to think that perhaps one of the things that occurs in cases of naturally occurring mystical states is the release of some kind of psychedelic drug in the brain, and so
+Oh, so it started off in my college days through my studies and through my reading. I became interested in the biological basis of mystical experience, and I also, you know, was kind of hearing stories from friends and from other researchers, who were describing states of consciousness that sounded quite you know similar to mystical states, which those individuals had undergone through the ingestion of a psychedelic drug, and so I started to think that perhaps one of the things that occurs in cases of naturally occurring mystical states is the release of some kind of psychedelic drug in the brain, and so I-
 
 [00:44:53] Art Bell:  
-I'm so. No, wait a second, Rick. You seem to suggest that possibly all experiences of this kind are related to some sort of release, whether it be natural or otherwise, in the brain. Is that correct? Is that right?
+No, wait a second, Rick. You seem to suggest that possibly all experiences of this kind are related to some sort of release, whether it be natural or otherwise, in the brain. Is that correct? Is that right?
 
 [00:45:08] Rick Strassman:  
 Well, I think on that there's a correlate. There has to be some kind of biological correlate of consciousness of conscious experience. And I think, in terms of the first place to look for some biological correlate of an altered state of consciousness, is through a chemical, a drug, a hormone, or what have you, that has its own psychedelic properties.

@@ -1146,13 +1146,13 @@ Okay, all right. I gotcha.
 We might have an idea. I'm pretty sure that the guy Luke Skywalker, that guy up at Skywalker Ranch, George Lucas could figure out how. If I could sit down with him, I could figure out how to describe that being.
 
 [01:14:19] Art Bell:  
-Okay, where
+Okay, I-
 
 [01:14:20] Dannion Brinkley:  
-Dreams May Come from with Robin Williams gives a pretty good way. Just pin it. No, you
+Where Dreams May Come from with Robin Williams gives a pretty good way. Just pin it. Right.
 
 [01:14:26] Art Bell:  
-Finally did it. I think I've got it.
+No, you finally did it. I think I've got it.
 
 [01:14:29] Dannion Brinkley:  
 Okay. But what I realize now is who that being is. People call it God and Krishna and Jehovah and Jesus and you know everybody that's had one of these experiences has a name for this being. And what's and
@@ -2091,10 +2091,10 @@ I try to get across to people. Everybody out there, what's so cool about listeni
 And that's what the that's going to be the title of the final book, the Final Light.
 
 [02:14:04] Dannion Brinkley:  
-Well, I think it's called Still in the Light. Lose the fear and
+Well, I think it's called Still in the Light. Lose the fear and instill the light.
 
 [02:14:07] Art Bell:  
-It's still the light. Yeah, they change these titles as they go.
+Still in the Light. Yeah, they change these titles as they go.
 
 [02:14:10] Dannion Brinkley:  
 Well, Diane does all that.

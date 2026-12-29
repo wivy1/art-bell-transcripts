@@ -751,10 +751,10 @@ Yeah, that's what they say. I have never heard them scream like that. I've heard
 You've never heard a scream like that.
 
 [00:59:24] Robert W. Morgan:  
-No. Well, first of all, I've never challenged them, so they don't perceive me as a threat of any sort. So they wouldn't try to
+No. Well, first of all, I've never challenged them, so they don't perceive me as a threat of any sort. So they wouldn't try to do that.
 
-[00:59:33] Art Bell:  
-Understood it. All right. So anyway, Bugs, it sounded something like that.
+[00:59:34] Art Bell:  
+Understood. All right. So anyway, Bugs, it sounded something like that.
 
 [00:59:36] Bugs:  
 Something similar to just the first part. It didn't go on and on. It's just one shrill.
@@ -1018,10 +1018,28 @@ Yeah, and maybe go to jail for the rest of your life too.
 Yeah, yeah. I think the fellow in Modesto is overlooking the fact that if these are humanoids, then under the American Constitution, they have civil rights. And Bugs is indeed correct; he could be charged with manslaughter at least.
 
 [01:14:53] Art Bell:  
-You know what? By the time we did the original show, by the time we finished the original show, Bugs was actually going to invite me out there, and we were going to dig these bodies up. Good. This was years ago.
+You know what? By the time we did the original show, by the time we finished the original show, Bugs was actually going to invite me out there.
 
-[01:15:04] Bugs:  
-I'll go out to show Art. I ain't digging them up. I- let me tell you something. I own a farm near this place.
+[01:15:01] Robert W. Morgan:  
+Mm-hmm.
+
+[01:15:01] Art Bell:  
+And we were going to dig these bodies up.
+
+[01:15:03] Robert W. Morgan:  
+Good.
+
+[01:15:04] Art Bell:  
+But this was years ago.
+
+[01:15:05] Bugs:  
+I said I'd show you, Art. I ain't digging them up.
+
+[01:15:07] Art Bell:  
+Yeah.
+
+[01:15:08] Bugs:  
+Let me tell you something. I own a farm near this place.
 
 [01:15:10] Art Bell:  
 Yes, sir.
@@ -1510,13 +1528,19 @@ The mouth is very, very similar.
 Okay. What about you, Robert? Do you have internet access where you are?
 
 [01:36:42] Robert W. Morgan:  
-No, I'm on the line that I usually use. But what I'm going to do is I'm going to send a copy of the drawing down to you, Art, and you can forward it. But
+No, I'm on the line that I usually use. But what I'm going to do is I'm going to send a copy of the drawing down to you, Art.
 
 [01:36:51] Art Bell:  
-I can do that. Just give it a few minutes, Bugs, and the rest of these. Okay,
+Okay.
 
-[01:36:56] Bugs:  
-The third picture looks just about like it.
+[01:36:51] Robert W. Morgan:  
+And you can forward it. But-
+
+[01:36:52] Art Bell:  
+I can do that. Just give it a few minutes, Bugs, and the rest of these will load.
+
+[01:36:57] Bugs:  
+Okay. The third picture, Art, looks just about like it.
 
 [01:36:59] Art Bell:  
 Oh, really? The third one down?
@@ -1672,7 +1696,25 @@ I know. It's possible in moving them and everything that we did, but it wasn't s
 Yeah, I hear you, Mike in San Angelo, Texas, down there in Texas, where he asks, the hands, the feet. Would you describe them as leathery? Were the nails thick? Were the ears big? Was anything weird about the teeth? I mean, did you think you were looking at a meat eater or a vegetarian? Any guesses?
 
 [01:42:29] Bugs:  
-I would say, just offhand, probably a vegetarian. But then again, Art, I don't know. You know, we're talking about a total time of me looking at these animals and burying them. About how long? How long? An hour, hour and a half, two hours.
+I would say, just offhand, probably a vegetarian. But then again, Art, I don't know. You know-
+
+[01:42:39] Art Bell:  
+Well, sure.
+
+[01:42:39] Bugs:  
+We're talking-
+
+[01:42:40] Art Bell:  
+Yeah.
+
+[01:42:40] Bugs:  
+About a total time of me looking at these animals and burying them.
+
+[01:42:44] Art Bell:  
+About how long?
+
+[01:42:44] Bugs:  
+Probably a total time, an hour, hour and a half, two hours.
 
 [01:42:46] Art Bell:  
 As you guys tried to figure out what to do, huh?
@@ -2005,7 +2047,7 @@ Well, you start changing, you know, as you get older, and you start. How old are
 Oh, you are 66. Then you know better than we do.
 
 [01:59:41] Robert W. Morgan:  
-Hell, I am meaner than Kent. I bicycle. I run. I fight. You name it. I do it all. Age, a lot of ways, I think, is a mindset. I've been blessed, or whatever you want to call it, with absolute perfect health, and I'm as strong as I am now as I was when I was 30, 35.
+Hell, I'm meaner than cat dirt. I bicycle. I run. I fight. You name it. I do it all. Age, a lot of ways, I think, is a mindset. I've been blessed, or whatever you want to call it, with absolute perfect health, and I'm as strong as I am now as I was when I was 30, 35.
 
 [02:00:01] Art Bell:  
 Sure, but everybody does begin reflecting though as they get older.
@@ -2602,15 +2644,21 @@ Well, he was using halogen. They were. He said he would. They were using halogen
 Yes, he does.
 
 [02:35:38] Caller 9:  
-It was like 50 watt halogen lights. No, 500. 500, something like that.
+It was like 50-watt halogen lights, I believe.
 
-[02:35:43] Art Bell:  
-Right, right.
+[02:35:42] Art Bell:  
+No, 500.
 
-[02:35:43] Robert W. Morgan:  
-That's what he said. 500.
+[02:35:42] Caller 9:  
+Or 500, something like that, yeah.
 
 [02:35:44] Art Bell:  
+Yeah. 500.
+
+[02:35:44] Robert W. Morgan:  
+Right, right. That's what he said. 500 watts.
+
+[02:35:45] Art Bell:  
 So, any idea, Robert, what a 500-watt halogen pointed at a human would produce?
 
 [02:35:50] Robert W. Morgan:  
@@ -3271,10 +3319,10 @@ And you've seen them leave signs of the because it indicates magnitude of intell
 So they have thrown rocks so close, right near my wife's head.
 
 [03:05:46] Art Bell:  
-Well, throwing rocks, you know, that's fairly primitive, right up there with clubbing.
+Well, throwing rocks, you know, that's fairly primitive, right up there with clubbing. But-
 
-[03:05:52] Robert W. Morgan:  
-But I don't know about that. Are over there?
+[03:05:53] Robert W. Morgan:  
+Well, I don't know about that, Art. Over there-
 
 [03:05:55] Art Bell:  
 Well, if you intentionally miss, now I'll give you that.
@@ -3676,13 +3724,22 @@ Oh, really?
 I'd like to send this. I've had it for since about 1989. I'd like to send some of this for DNA testing.
 
 [03:30:24] Robert W. Morgan:  
-Yeah, Ohio State University is doing that now. Send it to Art Bell, maybe, and let him sort of.
+Yeah, Ohio State University is doing that now.
 
-[03:30:31] Caller 21 (Dave):  
-Yes.
+[03:30:28] Caller 21 (Dave):  
+Send it to Art Bell, maybe, and let him-
 
-[03:30:31] Art Bell:  
-Send me some, by all means. Okay. And send enough so I can share it with Robert.
+[03:30:30] Robert W. Morgan:  
+Yeah. Sort the- Yeah, send it to Art first.
+
+[03:30:32] Art Bell:  
+Send me some, by all means.
+
+[03:30:34] Caller 21 (Dave):  
+Okay.
+
+[03:30:35] Art Bell:  
+And send enough so I can share it with Robert.
 
 [03:30:36] Caller 21 (Dave):  
 Okay. Well, I just wanted to say that I believe the man is telling the truth. And by the way, Charlie doesn't have any reflection. People don't have reflection in their eyes. I've never seen at nighttime. I've been in nighttime, daytime, middle time combat, and I've never seen a reflection from a human eye. I have from animal eyes. They're different, as we know, but not from human eyes. I've never seen a reflection when you're with infrared vision at night time, and that's where it was developed in Vietnam with the night scopes or whatever. I've never seen any reflection of a human eye.

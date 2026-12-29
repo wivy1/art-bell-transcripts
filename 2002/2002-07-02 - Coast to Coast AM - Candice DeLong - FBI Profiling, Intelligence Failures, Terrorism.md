@@ -1081,10 +1081,10 @@ I heard
 Just a headline last week that there was a biochemist being looked at.
 
 [01:41:38] Art Bell:  
-Ah, ah, okay. Maybe I thought they
+Ah, ah, okay. Maybe...
 
 [01:41:39] Candice DeLong:  
-Named him. I don't know anything about a missing biochemist.
+But I thought they named him. I don't know anything about a missing biochemist.
 
 [01:41:41] Art Bell:  
 I see. All right. Well, do they? I don't know whether you have enough connections to know. Do they think they've got who did this?

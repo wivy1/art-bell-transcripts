@@ -2643,10 +2643,10 @@ Right. Right.
 That's like I said, the feeding of energy, and they need the sexual release or the sexual orgasm in order to get the heightened power of it, right? It seems like it's all the seduction is great, but it is the final outcome which is necessary for their feeding.
 
 [02:45:10] Art Bell:  
-Yeah, it's that energy, that orgasmic energy that
+Yeah, it's that energy, that orgasmic energy
 
 [02:45:13] Evelyn Paglini:  
-Is released,
+That is released.
 
 [02:45:14] Art Bell:  
 And they take that, they steal that from you.

@@ -707,7 +707,13 @@ Yeah. Okay. In the book, she's got a picture of where all the known major meteor
 Right.
 
 [01:07:58] Stan Deyo:  
-And look at where majority of those are: half in the United States and half in Europe. Well, let's count. We count 30% of the meteorite impact craters that have been discovered on land and water are in the southern hemisphere. 70% in the northern hemisphere. How many of those are in America? Do you remember, Holly?
+And look at where majority of those are: half in the United States and half in Europe.
+
+[01:08:04] Art Bell:  
+Mm-hmm.
+
+[01:08:05] Stan Deyo:  
+Well, let's count. We count 30% of the meteorite impact craters that have been discovered on land and water are in the southern hemisphere. 70% in the northern hemisphere. How many of those are in America? Do you remember, Holly?
 
 [01:08:17] Holly Deyo:  
 Yes, actually I do. All right, if you've got that book handy, it's on page 81 there, where it shows all the strikes to date. There's 158 known craters, and out of that 158, North America has sustained 54.
@@ -1338,8 +1344,11 @@ Well, I hope it goes well for you. If it does occur, I hope it goes well for you
 [01:59:55] Holly Deyo:  
 After today, Nate was telling us that those when those two boys were killed, it has now been considered a war. It is no longer just a peacekeeping mission.
 
-[02:00:06] Art Bell:  
-Does East Timor or the Indonesians, should they decide so, do they really have the resources and the capability to come after you?
+[02:00:06] Stan Deyo:  
+Yeah.
+
+[02:00:07] Art Bell:  
+Whew. Does East Timor or the Indonesians, should they decide so, do they really have the resources and the capability to come after you?
 
 [02:00:19] Stan Deyo:  
 They've been buying weapons from the United States. We in Australia have been training them in our tactics and our aircraft. United States. We do that too. We train our enemies too. Yeah, oh, it's cleverly done. And they have 200 million people living on a chain of islands, probably the size of three Texas's or something like that. And we're here in Australia with 20 million people. If we really stretch it, maybe eighteen and a half. Yeah, I'll let you say that in a second. But sorry, getting instructions from the boss here. And the army they've got up there outnumbers what we have in manpower, 10 to 1. It's like remember the Alamo.

@@ -1995,13 +1995,25 @@ Just like Kathleen Willey. How much? I wonder how much she got paid for that 60 
 Oh, I don't. I don't think they paid her. I would say they probably did not pay her. That's just my guess.
 
 [02:59:12] Caller 11 (Carl):  
-Okay, and
+Okay, and that guy-
 
 [02:59:14] Art Bell:  
-how? However, however, they don't need to pay her once she has appeared on 60 Minutes like that, and then she has. If she writes a book,
+However, however-
+
+[02:59:16] Caller 11 (Carl):  
+Mm-hmm.
+
+[02:59:16] Art Bell:  
+They don't need to pay her once she has appeared on 60 Minutes like that, and then she has. If she writes a book,
 
 [02:59:23] Caller 11 (Carl):  
-everybody will buy it. Yeah, she's a household name.
+Everybody will buy it.
+
+[02:59:25] Art Bell:  
+Yeah.
+
+[02:59:25] Caller 11 (Carl):  
+She's a household name.
 
 [02:59:26] Art Bell:  
 Yeah, there you are. They're all going to want to read about. I mean, how many chapters can you avoid to the? Can you? Can you write about the actual touching sequence itself?

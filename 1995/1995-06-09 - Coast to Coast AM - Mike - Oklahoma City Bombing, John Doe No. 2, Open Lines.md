@@ -414,10 +414,10 @@ All right, then let me ask something and you can react to it how you wish. In th
 Now, what you're reporting seems to point right back again to the possibility, at least, of foreign involvement. Could that account for the hesitation and so forth the FBI seems to be displaying now?
 
 [00:32:37] Mike:  
-In my opinion, I'd say my opinion is without a doubt. I mean, the gentleman that was arrested in London is an Oklahoma City native, and he was apologized. You know, the president apologized to him, so he's of Middle Eastern descent. So I would say they would. You know, my opinion, they're going forward cautiously, and I don't blame them for-
+In my opinion, I'd say my opinion is without a doubt. I mean, the gentleman that was arrested in London is an Oklahoma City native, and he was apologized. You know, the president apologized to him, so he's of Middle Eastern descent. So I would say they would. You know, my opinion, they're going forward cautiously, and I don't blame them for that.
 
 [00:32:59] Art Bell:  
-That. Well, yeah, I understand the political pressure. Now, what do you think? And this is just a guess, I'm sure, on your part, Mike, or maybe you know. KFOR is a reputable mainstream Channel Four NBC News affiliate there in the city where the bombing took place.
+Well, yeah, I understand the political pressure. Now, what do you think? And this is just a guess, I'm sure, on your part, Mike, or maybe you know. KFOR is a reputable mainstream Channel Four NBC News affiliate there in the city where the bombing took place.
 
 [00:33:18] Mike:  
 Yes, sir.

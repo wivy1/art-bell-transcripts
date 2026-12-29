@@ -1847,16 +1847,34 @@ That's pretty cool.
 Yeah, it is. You know, I call with a little bit of a serious thought in mind here.
 
 [02:16:06] Art Bell:  
-Okay,
+Okay.
 
 [02:16:07] Caller 11 (Greg):  
-having to do with environmentalism. Yeah, I mean, we're all environmentalists.
+Having to do with environmentalism.
+
+[02:16:09] Art Bell:  
+Mm.
+
+[02:16:10] Caller 11 (Greg):  
+Mm. Yeah, I mean, we're all environmentalists.
 
 [02:16:13] Art Bell:  
 No, we're not.
 
 [02:16:13] Caller 11 (Greg):  
-Well, okay, a lot of us are. But I was just wondering. Really, I'm very curious as to putting it down to real, real terms, earth, earthly terms. I mean, where would this translate in policy? Say you were President Bell, or secretary, whatever you know, secretary of the environment. Bell, how would this translate in what you would want to put forth?
+Well, okay, a lot of us are. But I was just wondering. Really, I'm very curious as to putting it down to real, real terms, earth, earthly terms. I mean, where would this translate in policy? Say you were President Bell.
+
+[02:16:32] Art Bell:  
+Mm-hmm.
+
+[02:16:33] Caller 11 (Greg):  
+Or secretary, whatever, you know, secretary of the environment Bell.
+
+[02:16:37] Art Bell:  
+Mm-hmm.
+
+[02:16:38] Caller 11 (Greg):  
+How would this translate in what you would want to put forth?
 
 [02:16:45] Art Bell:  
 All right, fine, good question, and I'll answer it. Would I really have power?
@@ -3004,7 +3022,7 @@ Yeah, you know he had made some
 Accurate.
 
 [03:07:30] Caller 27 (Floyd):  
-Yeah, he had
+Supposedly- yeah, he had read a newspaper-
 
 [03:07:31] Art Bell:  
 Accurate predictions. Yeah, I know they came to pass.

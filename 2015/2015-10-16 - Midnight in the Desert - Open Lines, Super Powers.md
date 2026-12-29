@@ -2344,10 +2344,16 @@ Okay, so I'm standing at the end of the plank,
 About to walk it. Yes.
 
 [02:05:14] Caller 32 (George):  
-And you know what you said about hands being tied behind your back and weighted.
+And you know what you said about hands being tied behind your back-
+
+[02:05:19] Art Bell:  
+Yes.
+
+[02:05:19] Caller 32 (George):  
+And weighted.
 
 [02:05:20] Art Bell:  
-I would think
+I would think, yes.
 
 [02:05:20] Caller 32 (George):  
 Makes sense. I didn't realize that in the dream, but when I hit the water, I did just sink.

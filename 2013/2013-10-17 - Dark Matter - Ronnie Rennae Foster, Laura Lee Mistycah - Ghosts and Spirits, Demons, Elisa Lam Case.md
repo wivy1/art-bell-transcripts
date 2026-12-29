@@ -2773,13 +2773,19 @@ and Mega Roswells to you.
 Thank you.
 
 [03:14:15] Caller 21 (Sarah):  
-And I'm calling in to ask these gals a question. Out here, you know, in the middle of the Pacific, that we get a lot of interesting things going on, like most other places. However, at night, when I go to bed and I'm laying there reading, and this happens nearly every night, I see what looks like big manta rays. They just kind of come in and glide through the ceiling and around the room, and sometimes they're black, and sometimes they're gray, and sometimes they're a real light color. Kind of like
+And I'm calling in to ask these gals a question. Out here, you know, in the middle of the Pacific, that we get a lot of interesting things going on, like most other places. However, at night, when I go to bed and I'm laying there reading, and this happens nearly every night, I see what looks like big manta rays. They just kind of come in and glide through the ceiling and around the room, and sometimes they're black, and sometimes they're gray, and sometimes they're a real light color.
 
 [03:14:59] Art Bell:  
-They're kind of like they're swimming.
+Kind of like they're swimming?
 
 [03:15:01] Caller 21 (Sarah):  
-Yeah, you know how a manta ray will just glide through the water. Well, that's kind of what they do. I don't feel any hostile energy, and I often will say, "What do you want?" But I'm not getting any answers, or maybe I'm not really listening. I don't know.
+Yeah, you know how a manta ray will just glide through the water?
+
+[03:15:06] Art Bell:  
+Yes, I do.
+
+[03:15:06] Caller 21 (Sarah):  
+Well, that's kind of what they do. I don't feel any hostile energy, and I often will say, "What do you want?" But I'm not getting any answers, or maybe I'm not really listening. I don't know.
 
 [03:15:25] Ronnie Rennae Foster:  
 Well, okay, so I used to have the same thing happen with dolphins and sometimes whales because I'm connected with both of them and have you know have seen them you know in the wild and had telepathic communication. And what I'm sensing is it's the same thing for you with these manta rays because they're very intelligent creatures. I swam with them in the Grand Cayman. They're phenomenal. They're gentle. They're lovely, but they're in trouble just like all the ocean creatures. We're you know I don't want to get on my soapbox, but we're polluting the ocean terribly.

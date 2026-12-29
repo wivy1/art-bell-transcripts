@@ -673,10 +673,10 @@ I was told exactly the same thing. Said it was about Vietnam when I was in Lakel
 Yeah,
 
 [01:13:07] Art Bell:  
-Absolutely right. That's right. No, that's just exactly the way it said it. We
+Absolutely right. That's right. No, that's just exactly the way it said it.
 
 [01:13:13] R. Leo Sprinkle:  
-Paid attention.
+We paid attention.
 
 [01:13:15] Art Bell:  
 That's right. Of course, it works. To come from the background that you come from-you know, hard science and military background and all the rest of it-to where you are now-that's an awfully big journey.

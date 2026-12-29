@@ -1228,10 +1228,10 @@ Uh, no, I don't believe so.
 But he lived in Wichita. Go ahead.
 
 [01:26:15] Caller 7:  
-Yeah, he originally did. Yeah. Very interesting hypothesis. Hypothesis on this parallel universe. I don't quite understand though how we can speak with someone or communicate with someone in a parallel universe if this is a linear linear type progression of you know the subatomic particles and the way they're branching
+Yeah, he originally did. Yeah. Very interesting hypothesis. Hypothesis on this parallel universe. I don't quite understand though how we can speak with someone or communicate with someone in a parallel universe if this is a linear linear type progression of you know the subatomic particles and the way they're branching off.
 
 [01:26:40] Bruce Goldberg:  
-Off. Well, it's a good question because remember now. Let me explain something. Parallel universes were discovered in Princeton University in 1957 by a man named Hugh Everett III who was working on his doctorate quantum mechanics, which is what people call quantum physics.
+Well, it's a good question because remember now. Let me explain something. Parallel universes were discovered in Princeton University in 1957 by a man named Hugh Everett III who was working on his doctorate quantum mechanics, which is what people call quantum physics.
 
 [01:26:52] Caller 7:  
 Right.

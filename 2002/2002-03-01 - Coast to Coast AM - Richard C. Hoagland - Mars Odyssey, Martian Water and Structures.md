@@ -179,19 +179,19 @@ And then you it climbed up through the clouds and it lit up the clouds and lit u
 The ones I would like to have attended would have been the Saturns. Oh, there must have been nothing in the entire world, in all the world's experience, you know, that could compare to that.
 
 [00:37:56] Richard C. Hoagland:  
-It was incomparable. The low-frequency sound, the infrasound, the sound you don't hear but you feel.
+It was incomparable. The low-frequency sound, the infrasound, the sound you don't hear but you feel. It's so low frequency.
 
 [00:38:05] Art Bell:  
 What was, Richard- What was the thrust developed by the Saturn V?
 
 [00:38:09] Richard C. Hoagland:  
-7.5 million pounds.
+7.5 million pounds thrust.
 
 [00:38:11] Art Bell:  
-7.5 million pounds of thrust. Yeah,
+7.5 million pounds of thrust.
 
 [00:38:13] Richard C. Hoagland:  
-About twice the shuttle.
+Yeah, about twice the shuttle.
 
 [00:38:14] Art Bell:  
 Yeah, I really would have enjoyed being at one of those.

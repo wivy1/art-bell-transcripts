@@ -2698,13 +2698,13 @@ You mean like real giggles or? Not that.
 There was one that- something was said about somebody used Ben-Gay and
 
 [02:06:05] Barry Boris:  
-Yeah,
+Yeah, I said that.
 
 [02:06:06] Barbara McBeath:  
-And Chanel No. 5
+And Chanel No. 5 or something.
 
 [02:06:07] Barry Boris:  
-Or something. I said old people, and I don't mean to insult anybody, but the mixture of Ben-Gay and Chanel No. 5 didn't do it for me.
+Yeah, I said old people, and I don't mean to insult anybody, but the mixture of Ben-Gay and Chanel No. 5 didn't do it for me.
 
 [02:06:18] Barbara McBeath:  
 And the ghost-it must have caught it off guard because it kind of snorted, laugh. You know, I mean, it was like it caught it off guard. And of course, so they-I mean, they have a sense of humor and they do laugh.

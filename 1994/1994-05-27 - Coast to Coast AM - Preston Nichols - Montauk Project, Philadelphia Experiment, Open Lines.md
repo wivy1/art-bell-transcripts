@@ -2730,10 +2730,10 @@ And I've seen a lot of ammo out there and been in a lot of gun stores.
 Well, it's pretty much dried up here in Albuquerque. It's dried up to about five boxes per customer. Most places,
 
 [02:07:46] Art Bell:  
-Rather, and
+Brother.
 
 [02:07:49] Caller 29 (Pat):  
-It's in. Well, you know, it's just something. You know, if you have any, it's best not to go out and just you know plink with it because you may need it somewhat sometime down the road.
+And it's in... Well, you know, it's just something. You know, if you have any, it's best not to go out and just you know plink with it because you may need it somewhat sometime down the road.
 
 [02:07:59] Art Bell:  
 Well, I certainly agree with that. I tell you, this latest thing has made me sick.

@@ -260,16 +260,22 @@ Okay.
 Okay, it's close to AM.
 
 [00:28:05] Caller 2 (Frigid Jimmy):  
-Okay. The idea
+Okay. The idea is-
 
 [00:28:09] Art Bell:  
-Is. Now, I'm not as sure that it is ready for music yet. Now that I think about it, I see the nature of your question. It's getting better all the time. I think for voice quality, it's quite sufficient.
+Now, I'm not as sure that it would be- that it is ready for music yet.
+
+[00:28:15] Caller 2 (Frigid Jimmy):  
+Mm-hmm.
+
+[00:28:15] Art Bell:  
+Now that I think about it, I see the nature of your question. It's getting better all the time. I think for voice quality, it's quite sufficient.
 
 [00:28:24] Caller 2 (Frigid Jimmy):  
-But
+Uh-huh.
 
 [00:28:24] Art Bell:  
-For music, it's marginal. It's got a little bit of a warbly sound yet to it, so there you are.
+But for music, it's marginal. It's got a little bit of a warbly sound yet to it, so there you are.
 
 [00:28:33] Caller 2 (Frigid Jimmy):  
 I would love it if it would get there because what we do is so different from most everything that's on the radio, and maybe you know if you just had even just a few people in each different locale, you know if you're talking worldwide, eventually you can accumulate quite an audience, and the challenge of that is just oh man.

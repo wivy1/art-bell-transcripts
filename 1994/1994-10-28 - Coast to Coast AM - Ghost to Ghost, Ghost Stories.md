@@ -2130,10 +2130,22 @@ Art, I can see her looking at me. That first glance, to this very day, it's a sn
 I cannot imagine that you- you know, that that would not change your life in some way, many ways, maybe.
 
 [02:21:30] Caller 31 (Rick):  
-Well, yeah, of course it did, Art. I mean, I mean, there was immediate, tangible evidence that I stopped at-
+Well, yeah, of course it did, Art. I mean, I mean, there was immediate,
+
+[02:21:34] Art Bell:  
+Sir, I've got-
+
+[02:21:34] Caller 31 (Rick):  
+Tangible evidence that I stopped at-
 
 [02:21:36] Art Bell:  
-Life. I understand, I understand, sir. I've got to go. I'm at a break. Thank you very much for the call. There's another one.
+Life. I understand, I understand, sir. I've got to go. I'm at a break.
+
+[02:21:38] Caller 31 (Rick):  
+I understand.
+
+[02:21:39] Art Bell:  
+Thank you very much for the call. There's another one.
 
 [02:22:11] Ross Mitchell (recording):  
 We continue with your calls to the Kingdom of Nye and Coast to Coast AM with Art Bell. Now here again is Art.

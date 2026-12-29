@@ -1421,7 +1421,13 @@ Yes.
 Which was, I induced, accidentally at the time, a state of receptivity or what I call a receptive mode. In other words, I gave a eye movement when I got their sadness down, and I asked, I told, I instructed them just go with whatever happens. And essentially, at the time, I was giving them that last set of eye movement just to help them relax further. And it was at that point people started having these after death communications. So then I thought, well, I wonder if I added this, you know, receptive mode thing at the end with an additional set of eye movement that, you know, I could improve on it. And that's when the 15% jumped all the way up to 98%. Then virtually everybody was having it. So I had to induce this state of receptivity.
 
 [01:44:38] Art Bell:  
-So it's a second set of instructions given at the right moment to begin the rapid eye movement. This is after you've been through the most the sadness and
+So it's a second set of instructions given at the right moment to begin the rapid eye movement. This is after
+
+[01:44:45] Allan L. Botkin:  
+Yeah, yeah.
+
+[01:44:45] Art Bell:  
+You've been through the most the sadness and
 
 [01:44:48] Allan L. Botkin:  
 After the sadness. Now, when I first sit down and start doing eye movement on the sadness, the sadness goes through the roof.

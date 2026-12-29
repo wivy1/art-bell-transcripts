@@ -1583,10 +1583,10 @@ No, I tried learning Russian, but it's a very difficult language, and at my age,
 Well, then I just- I don't know how you do it then. So she speaks a very little English, or
 
 [01:51:28] Brian Walker:  
-She started studying English just about one year ago, right after we met. She started English, and now she's very she's doing very very well. And so
+She started studying English just about one year ago, right after we met. She started English, and now she's doing very, very well. And it's actually funny-
 
-[01:51:37] Art Bell:  
-Then I mean, you got to like sit down with her then, and I guess show her a picture of the rocket and point to yourself and go, me.
+[01:51:38] Art Bell:  
+So then, I mean, you got to like sit down with her then, and I guess show her a picture of the rocket and point to yourself and go, me.
 
 [01:51:46] Brian Walker:  
 No. Actually, when we started corresponding, it was through the emails, and she had software to translate.

@@ -59,10 +59,16 @@ The last time I saw you was with Carol Rosin, as a matter of fact.
 We were at the same event in New York here about seven or eight years ago or less with talking about the pyramids
 
 [00:02:27] Richard C. Hoagland:  
-On Mars. You mean?
+On Mars, you mean?
 
-[00:02:28] Edgar Mitchell:  
-Mars. Talking about the pyramid. The I'm trying to even think of the producer's name. They're talking about the chamber under the pyramids. There was a meeting about that.
+[00:02:29] Edgar Mitchell:  
+Beg your pardon? No.
+
+[00:02:29] Richard C. Hoagland:  
+On Mars?
+
+[00:02:30] Edgar Mitchell:  
+Talking about the pyra- the- I'm trying to even think of the producer's name. They're talking about the chamber under the pyramids. There was a meeting about that.
 
 [00:02:41] Art Bell:  
 Possibly the Sphinx.

@@ -288,7 +288,13 @@ Well, no, but I just can't imagine anything you know bad coming from doing that.
 Well, suppose in the world of the good guys and the bad guys, we encouraged a bunch of the good guys to drop their guns, and then they were shot by the bad guys.
 
 [00:29:03] Caller 6 (Daniel):  
-Well, yeah, I thought about that too. I don't know.
+Well, yeah, I thought about that too, and-
+
+[00:29:05] Art Bell:  
+Mm-hmm.
+
+[00:29:07] Caller 6 (Daniel):  
+I don't know. I just-
 
 [00:29:10] Art Bell:  
 Well, that's the whole point, sir. We both don't know, and if there was really some way that I could be sure that the intent that we projected as a group would have the desired consequence and nothing more, believe me, I'd be all over it. But we don't know that, do we? Roger in London, Ontario. You're on the air.

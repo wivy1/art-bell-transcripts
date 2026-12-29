@@ -1453,13 +1453,25 @@ Well, what I want to understand is how and why can electric current, voltage, an
 Right?
 
 [01:23:55] Art Bell:  
-Well, the-
+Uh-
 
 [01:23:55] Wayne Green:  
-Current passes through.
+Well, the current passes through, not the voltage.
 
 [01:23:56] Art Bell:  
-All right, the current, yeah, that's true. How can it?
+All right, the current.
+
+[01:23:57] Wayne Green:  
+Right.
+
+[01:23:57] Art Bell:  
+Yeah, that's true.
+
+[01:23:58] Wayne Green:  
+Right.
+
+[01:23:58] Art Bell:  
+How can it?
 
 [01:24:00] Wayne Green:  
 Well, it does two things.

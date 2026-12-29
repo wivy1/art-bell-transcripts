@@ -1270,10 +1270,10 @@ He didn't want it.
 He didn't want it.
 
 [01:06:12] Art Bell:  
-Right. You would have accepted that in a New York second
+Right. You would have accepted that in a New York second, huh?
 
 [01:06:16] Joy Gilbert:  
-Home. Well, you know, I think that as you go through your life, Art, you'll see that there are certain instances where you'll experience a certain amount of pleasure or joy, and you can either identify with it and maintain it, like such as getting a new Mercedes or, you know, building a new home, which I've had both, and achieving a certain amount of what is considered, you know, you know, societal respect and success, and you find that the only thing in the end that really has any value is what you feel and what you think and what you know inside yourself. This, for me, is a knowing. It's not. It's a knowing. It's an understanding that goes beyond anything that I could have ever thought. It goes beyond anything that I could ever say. I could never ever really impart to somebody what it is I feel and what it is I know.
+Well, you know, I think that as you go through your life, Art, you'll see that there are certain instances where you'll experience a certain amount of pleasure or joy, and you can either identify with it and maintain it, like such as getting a new Mercedes or, you know, building a new home, which I've had both, and achieving a certain amount of what is considered, you know, you know, societal respect and success, and you find that the only thing in the end that really has any value is what you feel and what you think and what you know inside yourself. This, for me, is a knowing. It's not. It's a knowing. It's an understanding that goes beyond anything that I could have ever thought. It goes beyond anything that I could ever say. I could never ever really impart to somebody what it is I feel and what it is I know.
 
 [01:07:12] Art Bell:  
 Do you attribute any of your material success, cars and Mercedes and such, to what you have experienced?

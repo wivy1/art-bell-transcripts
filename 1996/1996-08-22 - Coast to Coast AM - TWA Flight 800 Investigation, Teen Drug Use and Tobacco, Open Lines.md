@@ -1114,10 +1114,10 @@ Now, something else about the bombing, or whatever you want to call it, the atta
 Yes.
 
 [01:31:13] Caller 15:  
-Just say. Do you think it might have been somebody? Well, I'm not going to say it was a military type of deal. I'm thinking is what I'm thinking is maybe the government. Maybe somebody on the plane knew too much about whatever. Are you following me on this? And okay, supposing somebody on the airplane knew a lot or knew something that they shouldn't have known, and the government contracted a third party or whatever to do
+Just say. Do you think it might have been somebody? Well, I'm not going to say it was a military type of deal. I'm thinking is what I'm thinking is maybe the government. Maybe somebody on the plane knew too much about whatever. Are you following me on this? And okay, supposing somebody on the airplane knew a lot or knew something that they shouldn't have known, and the government contracted a third party or whatever to-
 
 [01:31:56] Art Bell:  
-The job
+Do the job.
 
 [01:31:57] Caller 15:  
 Exactly, and make it look like a terrorist attack.

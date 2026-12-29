@@ -161,10 +161,10 @@ A softball.
 Yes.
 
 [00:19:36] Art Bell:  
-A softball is rising in the skies
+A softball is rising in the skies over, over-
 
 [00:19:38] Caller 2:  
-Over over. And it's silver and it's very bright. And even when the sun comes up behind it,
+Very huge. And it's silver and it's very bright. And even when the sun comes up behind it,
 
 [00:19:45] Art Bell:  
 Yes.
