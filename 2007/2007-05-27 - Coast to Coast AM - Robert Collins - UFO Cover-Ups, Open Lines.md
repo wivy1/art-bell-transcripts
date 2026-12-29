@@ -252,7 +252,13 @@ Three quick things you were mentioning about things dying in the ocean. The Book
 Right.
 
 [00:24:32] Caller 6 (Gary):  
-Point two: the solution to the Iraqi war dilemma. Listen closely. The problem is the continual influx of new insurgents and their weapons coming into Iraq from other nations. Effectively plug those holes, and you'll win the war. Here's how you do it. There's about 2,500 miles of Iraqi border. A designated border crossing every 20 miles would equal about 125 border crossings. Fill those billets with about a thousand U.S. trained Iraqi soldiers. Break them up into squad-sized units and deploy them every 20 miles along the common borders between Iraq and her neighbors. 20 miles is line of sight. Couple that with binoculars equipped with starlight and infrared for night vision. Each squad can see all the way to the next border crossing on each side.
+Point two: the solution to the Iraqi war dilemma. Listen closely. The problem is the continual influx of new insurgents and their weapons coming into Iraq from other nations.
+
+[00:24:41] Art Bell:  
+Mm-hmm.
+
+[00:24:42] Caller 6 (Gary):  
+Effectively plug those holes, and you'll win the war. Here's how you do it. There's about 2,500 miles of Iraqi border. A designated border crossing every 20 miles would equal about 125 border crossings. Fill those billets with about a thousand U.S. trained Iraqi soldiers. Break them up into squad-sized units and deploy them every 20 miles along the common borders between Iraq and her neighbors. 20 miles is line of sight. Couple that with binoculars equipped with starlight and infrared for night vision. Each squad can see all the way to the next border crossing on each side.
 
 [00:25:15] Art Bell:  
 And by the time you got done, sir, you'd have better border protection than we have here in the U.S. Now, let me offer a rebuttal to what you just said. Assuming that we could do what you said, why not, on the other hand, let them come in because they're hell bent on killing us, and kill them, which is what's going on right now.
@@ -602,8 +608,8 @@ In Dayton, Ohio, all right. Right. Do you correspond with him frequently?
 [00:50:07] Robert Collins:  
 I haven't talked to him in a couple years. He these sources are very strange people, and they will tend to tell you a lot of things, and then they'll just sit there and pull back on you.
 
-[00:50:20] Art Bell:  
-So that would imply that you've gone to Ernie at another point, and he denied it, or denied ever saying it, or what?
+[00:50:19] Art Bell:  
+Mm-hmm. So that would imply that you've gone to Ernie at another point, and he denied it, or denied ever saying it, or what?
 
 [00:50:28] Robert Collins:  
 He said he was having too many family problems, and he just didn't want to, you know, you know, get into any more conversations about it.
@@ -2328,10 +2334,16 @@ Yeah. Well, this surprised me, and this is around the time I started listening t
 Oh, I know it well.
 
 [02:23:19] Caller 35 (Sandra):  
-It was two days after 9/11. Now, I work, and for 20 years, I have worked as a professional psychic and medium, and it runs in my family. So this caught me by surprise. There was an announcement on WTAM. It was probably a little bit before 1 p.m. Eastern, and I heard it in the car radio, where they said if there are any psychics, remote viewers, mediums, they had a list of categories, and they said if there is anyone with these abilities who who would think they can help us with information about this, and they're referring to 9/11, would you please call the local office of your FBI. They specified FBI. Now, if you remember the atmosphere around nine eleven,
+It was two days after 9/11. Now, I work, and for 20 years, I have worked as a professional psychic and medium, and it runs in my family. So this caught me by surprise. There was an announcement on WTAM. It was probably a little bit before 1 p.m. Eastern, and I heard it in the car radio, where they said if there are any psychics, remote viewers, mediums, they had a list of categories, and they said if there is anyone with these abilities who who would think they can help us with information about this, and they're referring to 9/11, would you please call the local office of your FBI. They specified FBI.
+
+[02:24:01] Art Bell:  
+No kidding.
+
+[02:24:01] Caller 35 (Sandra):  
+Now, if you remember the atmosphere around nine eleven,
 
 [02:24:05] Art Bell:  
-Oh yeah, that's very well.
+Oh yes, very well.
 
 [02:24:06] Caller 35 (Sandra):  
 Yeah, they would not have been joking. This would not have been a prank. So, I heard that, and for a split second, I considered it, and I thought, "Boy, I must be crazy," because you know what the government does to you in your life if you, you know.

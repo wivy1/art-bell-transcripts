@@ -969,7 +969,13 @@ You can tell a lot about somebody by these tiny little movements going on in the
 Okay, but that would be almost influencing. In other words, remote influencing, and maybe you're not going to be willing to call it that, but I don't see how you cannot.
 
 [01:19:40] Dean Radin:  
-Well, it's not influencing in the sense of intention. It's simply presence. Your presence alone will affect people around you.
+Well, it's not influencing in the sense of intention.
+
+[01:19:44] Art Bell:  
+Oh, no.
+
+[01:19:44] Dean Radin:  
+It's simply presence. Your presence alone will affect people around you.
 
 [01:19:49] Art Bell:  
 Well, that's influencing.
@@ -1763,7 +1769,25 @@ I do understand. I guess, Doctor, we don't have much time, so I'm just going to 
 Absolutely. In fact, one of the next books I'm writing is about developing your psychic abilities and why that may not be such a great idea. For the very reason that the caller is saying.
 
 [02:17:33] Art Bell:  
-All right, I want to get this in because time is short. Your book is- your current book, Supernormal, and it's available everywhere that books and e-books are sold. That's an easy way to get it. Boy, we live in a great world now, don't we? So, your next book will deal with developing these talents and suggest that it may not be such a hot idea for what that caller just said.
+All right, I want to get this in because time is short. Your book is- your current book, Supernormal?
+
+[02:17:41] Dean Radin:  
+Mm-hmm.
+
+[02:17:42] Art Bell:  
+And it's available everywhere that books and e-books are sold.
+
+[02:17:45] Dean Radin:  
+Right.
+
+[02:17:45] Art Bell:  
+That's an easy way to get it. Boy, we live in a great world now, don't we?
+
+[02:17:49] Dean Radin:  
+Yep.
+
+[02:17:49] Art Bell:  
+So, your next book will deal with developing these talents and suggest that it may not be such a hot idea for what that caller just said.
 
 [02:18:01] Dean Radin:  
 Right. So, part of the notion of training or developing these abilities is to learn how to turn them off. It's almost more important to learn how to turn it off than to turn it on.

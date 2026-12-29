@@ -1339,10 +1339,10 @@ The trajectory takes seven months to get there.
 Yes.
 
 [01:44:28] Richard C. Hoagland:  
-There are seven symmetry spins of a tetrahedron. You can only rotate a tetrahedron seven symmetrical ways, not six, not eight,
+There are seven symmetry spins of a tetrahedron. You can only rotate a tetrahedron seven symmetrical ways, not six, not eight, seven.
 
 [01:44:36] Art Bell:  
-Seven. Seven.
+Seven.
 
 [01:44:37] Richard C. Hoagland:  
 That's where seven, by the way, in the Bible keeps coming up over and over again.
