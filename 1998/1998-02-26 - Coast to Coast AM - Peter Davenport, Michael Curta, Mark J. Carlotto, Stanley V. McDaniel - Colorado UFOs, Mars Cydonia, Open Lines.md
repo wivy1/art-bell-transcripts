@@ -575,7 +575,13 @@ Yes.
 So this is the optimal time in that sense. Between that March, late March, through to September, this is a marvelous time because they have flexibility. They also are further away from the planet. So what happens is the field of view is larger, and it's a lot harder to snap a 3 by 3 kilometer piece with the high-res camera, which is all they'll be able to do when they're in the mapping orbit later. But right now they could roll it and get, I think, practically the whole area in question in one photo, which would be terrific because the resolution would still be very, very good compared to what we've already got. Correct me, Mark, if I'm wrong about any of those facts.
 
 [00:57:26] Mark J. Carlotto:  
-No, you're exactly right. I was going to interject a few minutes ago, but you pretty much covered it. You know, the other thing I want to say, Art, is that it's in no one's interest to not take these pictures. This would be the this would be like hitting the lottery for NASA. You know what? You know what they've been looking for you know for since the very beginning,
+No, you're exactly right. I was going to interject a few minutes ago, but you pretty much covered it. You know, the other thing I want to say, Art, is that it's in no one's interest to not take these pictures. This would be the this would be like hitting the lottery for NASA. You know what?
+
+[00:57:45] Art Bell:  
+You know what?
+
+[00:57:46] Mark J. Carlotto:  
+They've been looking for you know for since the very beginning,
 
 [00:57:50] Art Bell:  
 Professor. You know what happens to a lot of people who hit the lottery?
