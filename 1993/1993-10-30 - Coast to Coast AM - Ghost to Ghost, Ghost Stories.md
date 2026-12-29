@@ -158,10 +158,10 @@ And I mean, I was just-I didn't know what to think. So I called my priest. I wen
 I do understand. Yes.
 
 [00:26:45] Caller 2:  
-I didn't want to tell anybody with the reaction of the priest that it wasn't true. I thought we'd be labeled as either liars.
+I didn't want to tell anybody with the reaction of the priest that it wasn't true. I thought we'd be labeled as either liars or-
 
 [00:26:53] Art Bell:  
-Did the priest come there?
+Did the- did the priest come there?
 
 [00:26:56] Caller 2:  
 No, he didn't even want to deal with it. He didn't want to hear about it. I mean, what I guess I figured out later. Like, what could he do? I don't know. I still don't understand why he did not help us.

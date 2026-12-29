@@ -1460,10 +1460,10 @@ There's no camps in Canada. Canada is a camp.
 Are you in Canada?
 
 [01:13:20] Caller 19 (Bill):  
-Yes, I am. Canada is a camp. Yeah. What?
+Yes, I am.
 
-[01:13:22] Art Bell:  
-Probably is.
+[01:13:21] Art Bell:  
+Canada is a camp. Yeah. What? All right. Probably is.
 
 [01:13:23] Caller 19 (Bill):  
 This is one huge institution, Art, and they're making the rules and making the rules more and more copious and burdensome every single day because they've got this exactly the kind of lack of imagination they've got running things here.
@@ -3668,7 +3668,13 @@ Listen, I want to commend you for having that guest on there, Mr. Collier.
 Oh, that's who it was, of course. Yeah, the votes. Votes fraud. Yes. Huh. Votescam.
 
 [02:25:20] Caller 44 (Dick):  
-I went and called Chancellor Broadcast and ordered those three tapes. Three tapes, they say. Yep. Yeah, Mr. Bell, what I'd like to ask you: Did you ever consider having Jean Duffey on? The lady that directed that video film *Obstruction of Justice: The Mena Connection*.
+I went and called Chancellor Broadcast and ordered those three tapes. Three tapes, they say.
+
+[02:25:25] Art Bell:  
+Yep.
+
+[02:25:26] Caller 44 (Dick):  
+Yeah, Mr. Bell, what I'd like to ask you: Did you ever consider having Jean Duffey on? The lady that directed that video film *Obstruction of Justice: The Mena Connection*.
 
 [02:25:34] Art Bell:  
 Oh, I suppose I could, but it's kind of more of the same, isn't it?

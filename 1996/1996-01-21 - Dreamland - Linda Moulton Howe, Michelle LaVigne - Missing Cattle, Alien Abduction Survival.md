@@ -1097,10 +1097,10 @@ All right.
 I'm sure.
 
 [01:09:41] Michelle LaVigne:  
-I probably couldn't hum the A above high C very, very well. When I had been doing it, I have a piano. When I had been doing it, I practiced for several days against the piano. As a matter of fact, when I actually was trying it and it didn't work, I changed the key, the pitch of the key, a couple of times in case I am stone, yeah, stone deaf or something or tone deaf.
+I probably couldn't hum the A above high C very, very well. When I had been doing it, I have a piano. When I had been doing it, I practiced for several days against the piano. As a matter of fact, when I actually was trying it and it didn't work, I changed the key, the pitch of the key, a couple of times in case I am stone, yeah, stone deaf or something or tone- stone- tone deaf.
 
 [01:10:02] Art Bell:  
-Stone... tone deaf, I think it is.
+Tone deaf. Tone deaf, I think it is.
 
 [01:10:03] Michelle LaVigne:  
 Tone deaf. There we go. Yeah.

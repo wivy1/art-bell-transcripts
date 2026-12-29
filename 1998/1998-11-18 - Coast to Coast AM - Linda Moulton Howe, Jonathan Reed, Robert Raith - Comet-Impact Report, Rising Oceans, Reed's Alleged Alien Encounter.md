@@ -3073,7 +3073,13 @@ I'm sure you've considered the fact that it was a sentient being of some sort.
 Exactly. I think the trouble I have most is feeling that I maimed this animal. If I was in the woods and I was a hunter and I would halfway injure something, I would feel that it was morally right to go back and put it out of its misery. I was left with that dilemma when I opened the freezer and it moved, in some ways I was excited to know that it wasn't dead. But then I was left with now what?
 
 [03:49:39] Art Bell:  
-Yeah, now what? I do understand. And if it was moving, the last thing you would do is reach down and grab it.
+Yeah, now what? I-
+
+[03:49:40] Jonathan Reed:  
+Yeah.
+
+[03:49:40] Art Bell:  
+I do understand. And if it was moving, the last thing you would do is reach down and grab it.
 
 [03:49:48] Jonathan Reed:  
 Oh no.

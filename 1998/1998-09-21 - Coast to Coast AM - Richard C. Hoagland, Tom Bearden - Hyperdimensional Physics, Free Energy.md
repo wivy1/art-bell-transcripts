@@ -107,7 +107,10 @@ Yeah, I always ask you about that application, application, application, applica
 That's where we're going to go tonight.
 
 [00:10:08] Art Bell:  
-Oh really? What can we do if hyperdimensional physics is real and the power can indeed be harnessed? What can we do with it, Thomas?
+Oh really? What can we do if hyperdimensional physics is real and the power can indeed be harnessed? What can we do with it?
+
+[00:10:19] Richard C. Hoagland:  
+Thomas?
 
 [00:10:20] Tom Bearden:  
 Well, that's a good question, and the answer is you can do just about anything you wish to once you develop the technology. Let me explain just a little bit. We have actually two things ongoing in the discussion so far. One, the dimensionality of a model. The dimension is really not that extraordinary. It's just a degree of freedom, basically. When you come down, something can vary in a certain direction, and mathematicians can work in any number of dimensions that you wish. But if you cut down the number of dimensions, what you're really cutting down is you're freezing the system more and more. You're not allowing it to vary or to function like it really could function.

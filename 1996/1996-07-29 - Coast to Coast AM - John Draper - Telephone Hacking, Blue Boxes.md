@@ -5039,7 +5039,7 @@ Have you have you hugged a tree? Come on. Have you really, Captain?
 Well, what do you mean? What do you know
 
 [02:53:07] Art Bell:  
-What I mean? Have you hugged a tree? I mean, I mean, are you? On the one hand, you are the quintessential. earned myth of the hacker and the guy deeply into electronics. But on the other hand, it sounds like you're beginning to say to yourself, "Maybe all this is wrong."
+What I mean? Have you hugged a tree? I mean, I mean, are you? On the one hand, you are the quintessential. earned myth of the hacker and the guy deeply into electronics. But on the other hand, it sounds like you're beginning to say to yourself, "God, maybe all this is wrong."
 
 [02:53:27] John Draper:  
 Well, I've been known to get out of technology for long periods of time,

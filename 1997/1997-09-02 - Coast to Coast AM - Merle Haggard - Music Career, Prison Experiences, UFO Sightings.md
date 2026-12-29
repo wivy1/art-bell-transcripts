@@ -2402,7 +2402,13 @@ He's the only guy that I converse with on a regular basis. I'll call Willie at a
 Huh.
 
 [03:03:29] Merle Haggard:  
-And you know, and talk. Yeah. He's one of the most interesting people in America.
+And you know, and talk.
+
+[03:03:30] Caller 12 (Becky):  
+Yeah.
+
+[03:03:30] Merle Haggard:  
+And he's, he's, he's one of the most interesting people in America.
 
 [03:03:34] Caller 12 (Becky):  
 Well, but I think he'd be real approachable, very easy to talk to as celebrities go.

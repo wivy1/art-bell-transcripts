@@ -2974,16 +2974,22 @@ Well, that was.
 I was very mad at the time, but you know, later on, I got. I thought it was funny. But another thing that I'd like to tell you, I made copies or I printed off of the my friend's computer, the MJ-12 documents.
 
 [02:07:38] Art Bell:  
-Oh,
+Oh, that must-
 
 [02:07:38] Caller 33 (Phyllis):  
-That looks very interesting.
+Very interesting.
 
 [02:07:39] Art Bell:  
-Oh, of course they are. That must have been a lot of work, though. That
+Oh, of course they are.
 
-[02:07:42] Caller 33 (Phyllis):  
-I've got a whole book here. Yeah.
+[02:07:40] Caller 33 (Phyllis):  
+Very.
+
+[02:07:40] Art Bell:  
+That must have been a lot of work, though. That- I've got a whole book here.
+
+[02:07:44] Caller 33 (Phyllis):  
+Yeah.
 
 [02:07:45] Art Bell:  
 Listen, I'm going to be talking about those tomorrow with Stanton Friedman. While I'm taping Dreamland, 1 to 4 o'clock. If you have a computer.

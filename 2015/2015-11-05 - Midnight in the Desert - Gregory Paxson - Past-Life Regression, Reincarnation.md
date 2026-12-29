@@ -393,7 +393,13 @@ Oh, that. Look, There were a lot of people around in that classroom, so people o
 I know, I know. Trust me.
 
 [00:33:07] Gregory Paxson:  
-All I can do is be amused. Why not? I mean, life is supposed to be fun, and most of it is funny.
+All I can do is be amused.
+
+[00:33:09] Art Bell:  
+Yeah.
+
+[00:33:09] Gregory Paxson:  
+Why not? I mean, life is supposed to be fun, and most of it is funny.
 
 [00:33:14] Art Bell:  
 Yep. No, I'm with you all the way. So she sat on your lap. That's pretty cool, actually.
@@ -1101,7 +1107,7 @@ I so understand all of a sudden, right?
 And it's so easy, you know. People do not have to repeat a traumatic experience over and over until it goes away, which is what most people do. They just have to change the declaration they made. So I'll ask people: Did you say anything to yourself about yourself, or about life, or about God? Yes or no?
 
 [01:07:56] Art Bell:  
-Right.
+Right. Right.
 
 [01:07:57] Gregory Paxson:  
 If the answer is yes, tell me the words you are saying, and then I want to make the least change in it I can that will get the effect I want because I don't want to manipulate it, but I do want the person to be free from a declaration they claimed in another life that will pop up in the current life.
@@ -1963,7 +1969,13 @@ Yeah, that's a very, very good question. Let me explain.
 I don't even know what that is.
 
 [01:54:53] Art Bell:  
-I do. Locked in. Yes.
+I do.
+
+[01:54:54] Gregory Paxson:  
+Locked in?
+
+[01:54:54] Art Bell:  
+Locked in, yes.
 
 [01:54:55] Gregory Paxson:  
 What is that?
@@ -2395,7 +2407,19 @@ Okay.
 You're not supposed to meet them. I did have one client who did. His story was so inexplicable. That's why he came to me in the first place. And in a regression, he described, from the point of view of the other incarnation, who was this old Cambodian guy, meeting this young blonde American in this refugee camp. My client was a guy in the financial business who sold investment programs to people with an annual income of $1 million or more, who'd made a lot of money, and for some reason he couldn't understand. He went to Cambodia, worked in the camp, gave them all his money, and he still didn't know why. And in the regression, this old Cambodian dude is driving a truck through this camp and picks up this blond guy who's a hitchhiker, and he describes my client. And then he describes feeling this amazing tingling all over his body, and then my client woke up out of trance with his eyes wide open and said, "What was that?"
 
 [02:17:10] Art Bell:  
-I so get it, and yes, you're not supposed to meet that person and realize it, right? Wow,
+I so get it, and yes, you're not supposed to meet that person and realize it.
+
+[02:17:14] Gregory Paxson:  
+Right.
+
+[02:17:15] Art Bell:  
+Right?
+
+[02:17:15] Gregory Paxson:  
+Right.
+
+[02:17:16] Art Bell:  
+Wow.
 
 [02:17:17] Gregory Paxson:  
 Right.

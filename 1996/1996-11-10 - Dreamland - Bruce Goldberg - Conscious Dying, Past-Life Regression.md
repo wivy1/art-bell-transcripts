@@ -100,7 +100,7 @@ May I ask you about something?
 Sure.
 
 [00:09:45] Art Bell:  
-Sure. I presume heading toward the state you're describing is conscious dying or in a normal OBE. They all seem to begin for people about the same way. I interviewed a fellow named Al Taylor, Albert Taylor, last week, or at least a repeat of that, and he described the way OBEs begin, and they seem to begin with a state called sleep paralysis. And I've experienced that. It's a kind of a weird feeling where you seem to be possibly in between, but you're conscious and you can't move.
+Uh, I presume heading toward the state you're describing as conscious dying or in an O- a normal OBE. They all seem to begin for people about the same way. I interviewed a fellow named Al Taylor, Albert Taylor, last week, or at least a repeat of that, and he described the way OBEs begin, and they seem to begin with a state called sleep paralysis. And I've experienced that. It's a kind of a weird feeling where you seem to be possibly in between, but you're conscious and you can't move.
 
 [00:10:19] Bruce Goldberg:  
 The hypnotic state. I think he did. He write the book The Soul Traveler, I believe.

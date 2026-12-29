@@ -630,7 +630,13 @@ Anger, hate, and loathing. I didn't. I knew I was okay. I knew what was happenin
 Okay, I get a lot of calls from people who've been abducted. Fear is a very common reaction for any abduction, almost totally common. If you were to give advice to anybody who's been abducted, scared the hell out of them, and they fear it happening again, and if it happens again, what kind of techniques would you recommend to people to overcome fear?
 
 [01:36:36] Jim Sparks:  
-Well, the M.O. is definitely fear, isolation, and confusion in the beginning, particularly in the beginning of these things. Isolated by the fact that fear, by the fact that there are otherworldly beings, isolation by the fact that what you have to say and share with other people or sound impossible to believe, and then confusion, of course, would be, where am I? Why am I here? And I have no clue. Yeah, of course. The best way, I think, to get over the fear factor, without a doubt, is just always to know, and it has been in every case that I've seen, and including myself, of course, is always to know that you're not going to die, that you will go home, you will always make it through the experience, and any awkward and weird and queer feelings or the energies that's being radiated, make yourself feel better by knowing that the reason you're feeling that way is because, after all, these are energies and feelings from another world. They're not from here, and that won't kill you either.
+Well, the M.O. is definitely fear, isolation, and confusion in the beginning, particularly in the beginning of these things. Isolated by the fact that fear, by the fact that there are otherworldly beings, isolation by the fact that what you have to say and share with other people or sound impossible to believe, and then confusion, of course, would be, where am I? Why am I here? And I have no clue.
+
+[01:37:03] Art Bell:  
+Yeah, of course.
+
+[01:37:04] Jim Sparks:  
+The best way, I think, to get over the fear factor, without a doubt, is just always to know, and it has been in every case that I've seen, and including myself, of course, is always to know that you're not going to die, that you will go home, you will always make it through the experience, and any awkward and weird and queer feelings or the energies that's being radiated, make yourself feel better by knowing that the reason you're feeling that way is because, after all, these are energies and feelings from another world. They're not from here, and that won't kill you either.
 
 [01:37:50] Art Bell:  
 Although you did say you saw some military people,
@@ -761,7 +767,19 @@ These guys were not related to any of the interactions that I've had with human 
 They came to you?
 
 [01:54:02] Jim Sparks:  
-Yeah, yeah. As a matter of fact, I was speaking at a conference, and the individual who played a big part in that company came to me and talked to me. And so he was extremely interested in what I had to say and the experiences that I go went through and a lot of the details. And so worked closely with this guy for about right at six months. This was several years ago, and so now you like a person, me like a person. You notice I don't hold back on a lot of things that I experience. Right. But if someone that specifically says, "Promise me you won't." I don't care if you say what I'm saying now, and really, do I even talk about this? And I said, "Yeah, I agreed to do that." So, but that has happened that way, yeah.
+Yeah, yeah. As a matter of fact, I was speaking at a conference, and the individual who played a big part in that company came to me and talked to me. And so he was extremely interested in what I had to say and the experiences that I go went through and a lot of the details. And so worked closely with this guy for about right at six months. This was several years ago, and so now you like a person, me like a person. You notice I don't hold back on a lot of the-
+
+[01:54:39] Art Bell:  
+That's right.
+
+[01:54:39] Jim Sparks:  
+of a lot of things that I experience.
+
+[01:54:42] Art Bell:  
+Right.
+
+[01:54:42] Jim Sparks:  
+But if someone that specifically says, "Promise me you won't." I don't care if you say what I'm saying now, and really, do I even talk about this? And I said, "Yeah, I agreed to do that." So, but that has happened that way, yeah.
 
 [01:54:58] Art Bell:  
 Mm-hmm.

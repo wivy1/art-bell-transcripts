@@ -2948,7 +2948,13 @@ Yeah, that may be. That may be in Ventura.
 Okay. Thanks much.
 
 [02:59:14] Art Bell:  
-Right. You bet. I hope I gave her the right information. There's so many stations in California now that I'm trying to figure that out, but I'm pretty sure that's on KVEN in Ventura. Well, it'll take me a moment, and I'll have to do some looking, but I'm pretty sure that is the case. I might have had the call letters incorrect. First-time caller line, you're on the air. Hi.
+Right. You bet.
+
+[02:59:15] Caller 40 (Ginny):  
+Bye-bye.
+
+[02:59:15] Art Bell:  
+I hope I gave her the right information. There's so many stations in California now that I'm trying to figure that out, but I'm pretty sure that's on KVEN in Ventura. Well, it'll take me a moment, and I'll have to do some looking, but I'm pretty sure that is the case. I might have had the call letters incorrect. First-time caller line, you're on the air. Hi.
 
 [02:59:40] Caller 41 (Bob):  
 Hey, Art, Bob, San Diego.

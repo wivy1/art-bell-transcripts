@@ -1645,8 +1645,6 @@ Great, great. And any idea when the archives of your interviews with Terence mig
 Well, the archives are a grand question that has not been answered yet. The years of archives of programs. Once you start down that path, you have a lot of work to do. We separated from the company that held the archives, and we have all the tapes and all the programs. But it's a matter of thousands upon thousands of hours of re-archiving to get them back up there. So we're trying to figure it all out.
 
 [02:15:44] Caller 7 (Roger):  
-Great.
-
 Oh, great! Well, I hope you figure it out soon.
 
 [02:15:46] Art Bell:  

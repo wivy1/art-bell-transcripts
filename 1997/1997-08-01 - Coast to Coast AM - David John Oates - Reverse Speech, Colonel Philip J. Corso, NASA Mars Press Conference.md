@@ -2715,10 +2715,10 @@ This is when the fire began that burned David's home down.
 Uh huh. That's correct.
 
 [02:44:11] Art Bell:  
-And how long ago was it?
+And whe- How long ago was it?
 
 [02:44:12] David John Oates:  
-And that was four months ago. Now.
+That was four months ago now.
 
 [02:44:14] Art Bell:  
 Four months ago.

@@ -965,10 +965,10 @@ But and the little American flag did that for you.
 Oh, without question, that was it. It's a done deal.
 
 [01:28:10] Art Bell:  
-So what do you say? You look at it and say, turn around to your companion. We'll call him, and say, Wow, or My God, or Where did these come from? No, nothing.
+So what do you say? You look at it and say, turn around to your companion. We'll call him, and say, Wow, or My God, or Where did these come from? Or...
 
 [01:28:21] Bob Lazar:  
-All I just had a smile on my face, if I remember. Walked into the back door, and then you know the introductions began. The only other person I really interfaced with was Rene. I don't remember his last name, but and I actually can't remember what in the world Rene did. But for the most part, Barry and I worked closely together. Now this is also the first time that my supervisor left me alone with Barry, and you know this is where the learning process essentially began. This is where my view of everything changed.
+No, nothing. All I just had a smile on my face, if I remember. Walked into the back door, and then you know the introductions began. The only other person I really interfaced with was Rene. I don't remember his last name, but and I actually can't remember what in the world Rene did. But for the most part, Barry and I worked closely together. Now this is also the first time that my supervisor left me alone with Barry, and you know this is where the learning process essentially began. This is where my view of everything changed.
 
 [01:29:05] Art Bell:  
 Did they tell you at that point what your specific job was? In other words, there it is, and it's sort of like, okay, what am I supposed to do?
@@ -1601,7 +1601,13 @@ Right. They are positioned directly underneath the larger rectangular gravity am
 Really?
 
 [02:35:53] Bob Lazar:  
-Yeah, it's again something very difficult to describe without drawing it exactly how this operated, but it's it was not made of in a telescopic form where you'd see something like a car antenna where it would collapse down on each section would collapse down onto one another. It was a solid piece, if you can imagine, just a solid piece of pipe, and applying an electric charge to it and having the pipe bend but remain rigid after it had done so. Anyway, this compromised the or composed the focusing system for these three amplifiers. They receive signals from other parts of the craft. The amplifiers would focus in on a certain point, and you know this is basically how the amplifiers were aimed. Ah. Very. And the craft had, again, it's kind of a lengthy explanation, but there were two different modes the craft we found would operate in. One is called Omicron, and one is called Delta. The Omicron configuration was the standard operating mode of the craft, and it's where it used one single amplifier to maintain its elevation in the sky. One of the other amplifiers was rotated 90 degrees and essentially pointed straight out ahead of the craft. So with one amplifier working, it essentially produced an anti-gravitational pillar to stand on, with the amplifier that was rotated 90 degrees, instead of what we would normally think along the lines of propulsion, where a jet would essentially exhaust material, hot gases out the back.
+Yeah, it's again something very difficult to describe without drawing it exactly how this operated, but it's it was not made of in a telescopic form where you'd see something like a car antenna where it would collapse down on each section would collapse down onto one another. It was a solid piece, if you can imagine, just a solid piece of pipe, and applying an electric charge to it and having the pipe bend but remain rigid after it had done so. Anyway, this compromised the or composed the focusing system for these three amplifiers. They receive signals from other parts of the craft. The amplifiers would focus in on a certain point, and you know this is basically how the amplifiers were aimed.
+
+[02:36:48] Art Bell:  
+Ah.
+
+[02:36:48] Bob Lazar:  
+Very... And the craft had, again, it's kind of a lengthy explanation, but there were two different modes the craft we found would operate in. One is called Omicron, and one is called Delta. The Omicron configuration was the standard operating mode of the craft, and it's where it used one single amplifier to maintain its elevation in the sky. One of the other amplifiers was rotated 90 degrees and essentially pointed straight out ahead of the craft. So with one amplifier working, it essentially produced an anti-gravitational pillar to stand on, with the amplifier that was rotated 90 degrees, instead of what we would normally think along the lines of propulsion, where a jet would essentially exhaust material, hot gases out the back.
 
 [02:37:52] Art Bell:  
 Right.
@@ -2345,7 +2351,19 @@ Do they intermodulate radio and light waves or anyway? How would you know?
 I guess you wouldn't.
 
 [03:40:53] Bob Lazar:  
-Well, I'm trying to guess here how that might happen. Well, I imagine they would because what you're doing is you're distorting. Well, is that true? I don't know for sure, so I guess I don't want to guess. That's an answer.
+Well, I'm trying to guess here how that might happen. Well, I imagine they would because what you're doing is you're distorting. Well, is that true?
+
+[03:41:10] Art Bell:  
+All right.
+
+[03:41:10] Bob Lazar:  
+I don't know for sure, so I guess I don't want to guess.
+
+[03:41:13] Art Bell:  
+All right.
+
+[03:41:13] Gene Huff:  
+That's an answer.
 
 [03:41:14] Art Bell:  
 Here's one that I don't understand. You might referring to the candle experiment. Does the flame continue to radiate heat as well as light when it's frozen? Why or why not?

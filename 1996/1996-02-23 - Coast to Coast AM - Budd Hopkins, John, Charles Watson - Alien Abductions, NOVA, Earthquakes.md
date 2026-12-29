@@ -29,7 +29,19 @@ And I think you still are this day. What would you describe what you feel about 
 Well, I think I'm certainly angry. I'm certainly saddened. And I'm profoundly shocked at the dishonesty of their presentation.
 
 [00:05:44] Art Bell:  
-All right, now you're going to go get them, and I want to tell the audience, Budd, as you do this, our network was contacted by PBS earlier in the day by an Ellen doctor, I guess, who is some official at this PBS outlet, and she said, "Look, we understand Budd's going to be on. We really want to have somebody named Denise on." Is she the producer?
+All right, now you're going to go get them, and I want to tell the audience, Budd, as you do this,
+
+[00:05:48] Budd Hopkins:  
+Mm-hmm.
+
+[00:05:49] Art Bell:  
+Our network was contacted by PBS earlier in the day
+
+[00:05:53] Budd Hopkins:  
+Mm-hmm.
+
+[00:05:53] Art Bell:  
+By an Ellen doctor, I guess, who is some official at this PBS outlet, and she said, "Look, we understand Budd's going to be on. We really want to have somebody named Denise on." Is she the producer?
 
 [00:06:07] Budd Hopkins:  
 Denise DiIanni is the name of the producer of this program.
@@ -515,7 +527,25 @@ Well, of course, I suppose anything's possible. I'd rather not speculate on that
 Well, it's from NOVA and it came from the internet. It didn't come directly from NOVA, but from a listener.
 
 [01:01:23] Budd Hopkins:  
-Because what's extremely interesting is, of course, this being a science program, they make absolute assertions there, right, about the ground traces and physical marks. What's the evidence that they present that supports their decision to, their description of this? What evidence do they present that these are everyday bruises and so forth?
+Because what's extremely interesting is, of course, this being a science program, they make absolute assertions there, right?
+
+[01:01:35] Art Bell:  
+Oh yeah.
+
+[01:01:35] Budd Hopkins:  
+About the ground traces
+
+[01:01:37] Art Bell:  
+Yeah.
+
+[01:01:37] Budd Hopkins:  
+And physical marks.
+
+[01:01:39] Art Bell:  
+Yes.
+
+[01:01:39] Budd Hopkins:  
+What's the evidence that they present that supports their decision to, their description of this? What evidence do they present that these are everyday bruises and so forth?
 
 [01:01:53] Art Bell:  
 Well, that was my question.
@@ -524,7 +554,7 @@ Well, that was my question.
 Is there any evidence at all?
 
 [01:01:57] Art Bell:  
-No, certainly not in this description which is entitled a letter from the producer, no, not any at all. NOVA just calculates that these are the following.
+No, no, certainly not, not in this description which is entitled a letter from the producer, no, not any at all. NOVA just calculates that these are the following.
 
 [01:02:08] Budd Hopkins:  
 In other words, they're simply asserting an opinion and doing absolutely no scientific research whatsoever.

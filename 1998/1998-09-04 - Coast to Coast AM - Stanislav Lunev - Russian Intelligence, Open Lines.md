@@ -1133,9 +1133,15 @@ Yes, we see pictures now of Russian civilians trying to get into their banks. I'
 Usually, but not in Russian connection. Because you are absolutely right that Russia's economy just now melting down, but it's not melted to down. And keep in mind that Russian people, Julian, about seven decades lived under totalitarian regime of communist party, and in this time when it was total repression against the whole population of the country, actually the best brain went out from Russian society. We are washed out from Russian society, and Russian people just now they are so much patience to everything, and looking only for their survival that they are not active politically or socially, and it's very difficult to wake up Russian people. But if finally it happened and Russian people will wake up, it would be very difficult to find the way how to return these people to the normal life. And what just now is going in Russia? Of course, it would be some kind revolution for all other countries, but it's not enough for Russian people to wake up and destroy all this regime.
 
 [01:25:17] Art Bell:  
-They have had hard times for so long that this is just more hard times for them. Is that right?
+They have had hard times for so long that this is just more hard times for them. Is that-
 
 [01:25:25] Stanislav Lunev:  
+Yes.
+
+[01:25:26] Art Bell:  
+Is that right?
+
+[01:25:27] Stanislav Lunev:  
 Yes, you're right, absolutely.
 
 [01:25:29] Art Bell:  

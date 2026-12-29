@@ -83,7 +83,13 @@ Yeah. Oh, you can send me email, sure. Art Bell at MindSpring dot com. That's A 
 Yeah, I don't have a computer.
 
 [00:23:38] Art Bell:  
-No. Well, you don't meet that many people these days that don't have computers. Yeah. So I'm glad to meet you. How's life without a computer? How do you do?
+No. Well, you don't meet that many people these days that don't have computers.
+
+[00:23:44] Caller 2:  
+Yeah.
+
+[00:23:45] Art Bell:  
+So I'm glad to meet you. How's life without a computer? How do you do?
 
 [00:23:50] Caller 2:  
 I'm pretty good.
@@ -641,7 +647,13 @@ Wow. Are you following this series on television about the psychic in Arizona?
 Yes, the Medium.
 
 [00:57:30] Art Bell:  
-Yes, Medium. I'm sorry. Yeah. And what's the difference, by the way, between a medium and a psychic, if any?
+Yes, Medium. I'm sorry.
+
+[00:57:31] Jeffrey Wands:  
+Yeah.
+
+[00:57:32] Art Bell:  
+And what's the difference, by the way, between a medium and a psychic, if any?
 
 [00:57:35] Jeffrey Wands:  
 I don't think there is a difference in my experience. I mean, I do get both ends of it. I get these profound psychic events that take place, and then I do deal with you know the dead people, so it's a mix. But it is kind of funny because at times I could totally relate to what goes on, you know, in that show because it's very typical of my life.

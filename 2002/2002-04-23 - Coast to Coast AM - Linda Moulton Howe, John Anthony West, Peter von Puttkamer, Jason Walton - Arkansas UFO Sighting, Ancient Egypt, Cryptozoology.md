@@ -1138,7 +1138,13 @@ Oh my god!
 And that's one of the more demonic stories about it. And the
 
 [01:35:12] Art Bell:  
-The only trouble I have with that is that if there's a paranormal aspect to these creatures, how could they eat people in this dimension where they can barely just appear, scaring the hell out of us? But I mean that's that would imply that this is some real creature, not some paranormal phenomenon.
+Well, the only trouble I have with that-
+
+[01:35:13] Peter von Puttkamer:  
+Yeah.
+
+[01:35:14] Art Bell:  
+is that if there's a paranormal aspect to these creatures, how could they eat people in this dimension where they can barely just appear, scaring the hell out of us? But I mean that's that would imply that this is some real creature, not some paranormal phenomenon.
 
 [01:35:39] Peter von Puttkamer:  
 Well, yeah, I mean I think we're talking about a flesh and blood demon here, and I mean the fact that you've got a hero of the Revolutionary War, Commodore Decatur, you know, at a firing range testing cannon shells for his war against the Barbary pirates, and he sees the Jersey Devil go by and fires into it, and some of the grape shot goes through the wing of the Jersey Devil, and it keeps flying.
@@ -2345,7 +2351,7 @@ Well, I think that's I hadn't actually heard that before. I think that's a
 In other words,
 
 [03:15:25] Peter von Puttkamer:  
-fantastic thought. I hadn't really thought of that.
+fantastic thought. I hadn't really thought of it that way.
 
 [03:15:27] Art Bell:  
 Okay, substitute. I mean, we did talk about the paranormal, right?

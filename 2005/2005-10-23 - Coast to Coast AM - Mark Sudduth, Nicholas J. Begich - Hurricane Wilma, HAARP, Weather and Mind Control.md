@@ -1111,7 +1111,19 @@ Yes,
 You know there was a Scottish press report that came out after the war, something we had speculated on, saying that the most devastating weapon was an infrasound technology where they embedded signals on the radio broadcast, broadcasting the Muslim music and prayers in a way that created fear and panic in the population. And when you look at what happened to the fourth largest army in the world, you know it kind of makes a lot more sense than the excuses we've heard, which is bombardment, you know. But think about dumping ordnance in London or any of the communities during World War II. You know, it happened consistently at civilian populations.
 
 [01:58:45] Art Bell:  
-Well, I certainly do recall the astounding headlines that people, soldiers, were giving up in these massive, incredible, right, unreasonable numbers. I mean, just giving up bloody crazy. So you think it was used? You think it was used?
+Well, I certainly do recall the astounding headlines that people, soldiers, were giving up in these massive, incredible,
+
+[01:58:58] Nicholas J. Begich:  
+Right.
+
+[01:58:58] Art Bell:  
+Unreasonable numbers. I mean, just giving up like crazy.
+
+[01:59:01] Nicholas J. Begich:  
+Bloody-
+
+[01:59:03] Art Bell:  
+So you think it was used? You think it was used?
 
 [01:59:05] Nicholas J. Begich:  
 Yeah, I do actually. You know, there's, you know, this device that they announced some years ago, this radio frequency dish that's mounted on a Humvee.

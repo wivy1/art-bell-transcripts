@@ -631,7 +631,13 @@ Well, that's correct. Again, every level of nature has a cleanup crew, and that 
 But we don't actually. Again, we don't really know what caused that first prion to malform or whatever happened to it that caused it to become malformed.
 
 [00:47:30] Lorraine Day:  
-Actually, we do. We do. We do know because again, orthodox medicine will not admit this. But all disease is caused by a violation of ten laws of health. All right. Now you know that there are laws that govern the nature, such as the law of gravity.
+Actually, we do
+
+[00:47:31] Art Bell:  
+We do.
+
+[00:47:32] Lorraine Day:  
+know. We do know because again, orthodox medicine will not admit this. But all disease is caused by a violation of ten laws of health. All right. Now you know that there are laws that govern the nature, such as the law of gravity.
 
 [00:47:48] Art Bell:  
 Right.
@@ -1690,7 +1696,13 @@ All right. Thank you. Mad cat disease, doctor?
 Yeah. Yeah.
 
 [01:55:36] Art Bell:  
-They've discovered mad cat disease. Mad cat disease. Well, look, cats. I know. I have three of them, and I promise you, if you put a vegetable, if you even if you know, you get them interested because you're eating, right? So they want some of whatever it is. If you put a vegetable down on the floor, there is no way the cat is going to sniff that, and they're going to look at you like, are you out of your mind?
+They've discovered mad cat disease.
+
+[01:55:37] Lorraine Day:  
+Mad cat disease.
+
+[01:55:39] Art Bell:  
+Well, look, cats I know. I have three of them, and I promise you, if you put a vegetable, if you even if you know, you get them interested because you're eating, right? So they want some of whatever it is. If you put a vegetable down on the floor, there is no way the cat is going to sniff that, and they're going to look at you like, are you out of your mind?
 
 [01:55:59] Lorraine Day:  
 Well, maybe if you let them go for a couple of days without food, maybe they'll be more interested. You know, you do that with kids, children. If they don't want to eat their vegetables, you can just say, well, you know, you sit there till you eat it, or you know you'll get hungry.
@@ -2038,7 +2050,13 @@ Yeah, that's true. Or carrying me away dead.
 Yeah, that's right. In your death throes.
 
 [02:10:44] Caller 12:  
-I've got a couple questions for you, Doctor Day. Yeah. First, I'll just give them to you both at the same time. What kind of damage do you foresee to our ecosystem if we stop eating animals all of a sudden? And secondly, I heard earlier that you mentioned you were a Christian, and then I also heard earlier in the program that you compared our digestive systems with other animals, and I think what you said was that we are meant to be vegetarians. Would you see that as kind of a conflict in theological thought there, and supposedly in Christian dogma, God created man and created animals for us for food. I just wondered if you could comment on those two things. Thanks.
+I've got a couple questions for you, Doctor Day.
+
+[02:10:46] Lorraine Day:  
+Yeah.
+
+[02:10:47] Caller 12:  
+First, I'll just give them to you both at the same time. What kind of damage do you foresee to our ecosystem if we stop eating animals all of a sudden? And secondly, I heard earlier that you mentioned you were a Christian, and then I also heard earlier in the program that you compared our digestive systems with other animals, and I think what you said was that we are meant to be vegetarians. Would you see that as kind of a conflict in theological thought there, and supposedly in Christian dogma, God created man and created animals for us for food. I just wondered if you could comment on those two things. Thanks.
 
 [02:11:30] Art Bell:  
 Very good point. All right, well, let's take the last one first.

@@ -331,8 +331,8 @@ Some human involvement.
 [00:33:12] Colm Kelleher:  
 Cases.
 
-[00:33:15] Art Bell:  
-Does it? I don't even know whether this is relevant or not. But I used to interview a great man, Father Malachi Martin, in New York. He was an exorcist, Catholic priest, and he was talking about the influence of evil and the amount of evil being practiced across the United States. And he said that so many people are utterly unaware of the amount of evil being practiced, even organized evil. Evil, and he said it was on an increase that you just simply would not believe. With exorcisms in the New York area being up 800%, but you know all the way across the country. And you've talked about ritual, and I don't know, it just seems like there might be something there.
+[00:33:13] Art Bell:  
+Mm-hmm. Does it? I don't even know whether this is relevant or not. But I used to interview a great man, Father Malachi Martin, in New York. He was an exorcist, Catholic priest, and he was talking about the influence of evil and the amount of evil being practiced across the United States. And he said that so many people are utterly unaware of the amount of evil being practiced, even organized evil. Evil, and he said it was on an increase that you just simply would not believe. With exorcisms in the New York area being up 800%, but you know all the way across the country. And you've talked about ritual, and I don't know, it just seems like there might be something there.
 
 [00:34:00] Colm Kelleher:  
 Well, it's an interesting thought because we've been really struck by the parallels in some of these cases, the obvious symbolism, the obvious ritual, and quite frankly, we're also taken with the kinds of skill that's being used on these animals, the surgical skill, and also the fact that nobody's been ever caught.

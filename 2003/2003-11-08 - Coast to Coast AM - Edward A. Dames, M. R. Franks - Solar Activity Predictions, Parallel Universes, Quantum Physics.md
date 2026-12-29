@@ -305,7 +305,13 @@ Well, did you, for example, did you lay out what you've laid out tonight with re
 I did, and a lot more. Yes.
 
 [00:40:37] Art Bell:  
-And a lot more. Well, what do you think about your detractors, Ed? What do you think they'll say about this apparent hit?
+And a lot more.
+
+[00:40:38] Edward A. Dames:  
+Mm-hmm.
+
+[00:40:41] Art Bell:  
+Well, what do you think about your detractors, Ed? What do you think they'll say about this apparent hit?
 
 [00:40:50] Edward A. Dames:  
 Oh, you'll know what they say. Well, it was bound to happen eventually, and well, that's fine. But watch what happens next is what I'm saying.
@@ -1028,7 +1034,13 @@ Aware or unaware.
 All right. If parallel universes and the ability to manipulate the apparent seeming power there would be that would come with the ability to manipulate like that, why doesn't it explain everything, Professor, including our current concept of God? Why doesn't it explain God?
 
 [01:29:46] M. R. Franks:  
-Well, I think it comes close. Close. I think certainly we can go back to James Jeans's classic 1932 statement that mind no longer appears. And he was an astronomer. You realize mind no longer appears as an accidental intruder into the realm of matter. We're beginning to suspect that we ought rather to hail it as the creator and governor of the realm of matter. Not, of course, our individual minds, but the mind in which the atoms, out of which our individual minds have grown, exist as thoughts.
+Well, I think it comes-
+
+[01:29:47] Art Bell:  
+Close?
+
+[01:29:48] M. R. Franks:  
+Close. I think certainly we can go back to James Jeans's classic 1932 statement that mind no longer appears. And he was an astronomer. You realize mind no longer appears as an accidental intruder into the realm of matter. We're beginning to suspect that we ought rather to hail it as the creator and governor of the realm of matter. Not, of course, our individual minds, but the mind in which the atoms, out of which our individual minds have grown, exist as thoughts.
 
 [01:30:26] Art Bell:  
 Your book, in your book, you refer a lot to the movie Frequency. Now, that was a favorite movie of mine, because it was about him.
@@ -1304,7 +1316,13 @@ But there's no question. That's a tenet of the Wiccan faith. I think it's times 
 Okay, whatever.
 
 [01:45:01] M. R. Franks:  
-Yeah, but whatever. That the spells that are not justified come back, yes, haunt you many fold. There's no question that most Wiccans believe that.
+Yeah, but whatever. That the spells that are not justified come back-
+
+[01:45:06] Art Bell:  
+Yes.
+
+[01:45:06] M. R. Franks:  
+To haunt you many fold. There's no question that most Wiccans believe that.
 
 [01:45:11] Art Bell:  
 Do you believe that's true?

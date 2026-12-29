@@ -821,7 +821,13 @@ And you know, you're sending emails to your girlfriend or whatever, and the sign
 Beep beep beep.
 
 [00:54:01] Seth Shostak:  
-Yeah. Yep. All right. Now you're not sure whether this is just more interference or maybe this is the big one. So you send an email to your girlfriend, hey, you know, Matilda, don't tell anyone, but we got a signal here. Now, why do you do that? You do it because you know you want to establish a paper trail. If it turns out that this is the signal from space that you've been waiting for, you want history to remember you as the guy who found it, right?
+Yeah.
+
+[00:54:01] Art Bell:  
+Yep.
+
+[00:54:02] Seth Shostak:  
+All right. Now you're not sure whether this is just more interference or maybe this is the big one. So you send an email to your girlfriend, hey, you know, Matilda, don't tell anyone, but we got a signal here. Now, why do you do that? You do it because you know you want to establish a paper trail. If it turns out that this is the signal from space that you've been waiting for, you want history to remember you as the guy who found it, right?
 
 [00:54:23] Art Bell:  
 Right. So you document it.
@@ -1871,7 +1877,13 @@ Yes, sir. I'd like to ask your SETI astronomer: Is there some possibility that p
 All right. Well, actually, I would translate that question a little bit. You can go ahead and answer that if you wish, but that would make me ask you about crop circles.
 
 [02:01:43] Seth Shostak:  
-Sure. Well, I'm willing to. Well, let's take them one at a time. All right. Richard, the Northern Lights are a pretty local phenomenon. They're particles that are shot out of the sun because you know the sun's a big hot body boils off these small particles of bits of atoms and things like that that fly through space and some of them get trapped in the Earth's magnetic field. They spiral on down that magnetic field like you know dirt going or dirt going down a bathtub drain. And but when they go down, they don't go quietly into that that pole there. They light up and that's the Northern and southern lights. So that's just a phenomenon right here on Earth. It's unlikely that it's any signal from aliens. I think it's just particles from the sun.
+Sure. Well, I'm willing to. Well, let's take them one at a time.
+
+[02:01:46] Art Bell:  
+All right.
+
+[02:01:46] Seth Shostak:  
+The North- Richard, the Northern Lights are a pretty local phenomenon. They're particles that are shot out of the sun because you know the sun's a big hot body boils off these small particles of bits of atoms and things like that that fly through space and some of them get trapped in the Earth's magnetic field. They spiral on down that magnetic field like you know dirt going or dirt going down a bathtub drain. And but when they go down, they don't go quietly into that that pole there. They light up and that's the Northern and southern lights. So that's just a phenomenon right here on Earth. It's unlikely that it's any signal from aliens. I think it's just particles from the sun.
 
 [02:02:21] Art Bell:  
 They are beautiful. Now, now crop circles, not so easily explained. Certainly not Doug and Dave with chains and boards. They did you know a few of them, but there have been some staggering, remarkable, obviously not human-made crop circles that have appeared in all sorts of areas in the world. And you look at them and you just know you're looking at either a natural phenomena or something that has been done by somebody not us.

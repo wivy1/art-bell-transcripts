@@ -1565,10 +1565,22 @@ Yeah.
 For example, one very famous ghost story is involves a World War II plane that was in a museum in one location, and they moved the plane, and sure enough, the ghosts move with it. Well, so you know, to me, that's you know, that's I think a memory embedded in nature.
 
 [01:49:08] Art Bell:  
-Why? Well, in other words, if they were actual beings, how does the fact that a ghost would move with an airplane or with a home? I guess I
+Why?
 
-[01:49:19] Melvin Morse:  
-Oh you're saying maybe these ghosts are living in this airplane as kind of homes.
+[01:49:09] Melvin Morse:  
+Um, well-
+
+[01:49:11] Art Bell:  
+In other words, if, if, if-
+
+[01:49:13] Melvin Morse:  
+If they were actual beings-
+
+[01:49:14] Art Bell:  
+How, how does the fact that a ghost would move with an airplane or with a home?
+
+[01:49:18] Melvin Morse:  
+I guess I- Oh, I see, you're saying maybe these ghosts are living in this airplane as kind of homes.
 
 [01:49:25] Art Bell:  
 That's what I'm suggesting. Yes.
@@ -1841,7 +1853,7 @@ Well, fine, be skeptical, but it's real. They were good scales. It's all describ
 Yeah, huh? Well, as a dog lover, it's hard to believe that dogs.
 
 [02:00:12] Art Bell:  
-Well, even though I agree with you, I agree for a change. We do agree here, and that is that if you imagine a soul of substance in a human, then anybody who's got a pet and loves your pet knows they have souls too.
+Well, you know, I agree with you. I agree for a change. We do agree here, and that is that if you imagine a soul of substance in a human, then anybody who's got a pet and loves your pet knows they have souls too.
 
 [02:00:28] Melvin Morse:  
 Yeah.

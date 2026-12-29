@@ -540,7 +540,13 @@ Subtle energy phenomena are a whole range of phenomena that relate to biological
 Talking about things like auras.
 
 [00:48:42] Simeon Hein:  
-Yes. Aura is the type of energies that bodies and living things generate, healing energies, chi energy, you know, from martial arts, things like that.
+Yes. Aura is the type of energies that bodies and living things generate, healing energies, chi energy, you know,
+
+[00:48:50] Art Bell:  
+Mm, yes.
+
+[00:48:50] Simeon Hein:  
+from martial arts, things like that.
 
 [00:48:52] Art Bell:  
 Yes.
@@ -1410,7 +1416,13 @@ I don't either. I just you know normal common sense tells me an electrostatic ch
 What people have seen a lot, and you've heard about this, of course, and the listeners, coast listeners, have heard about this. The balls of light. These are actually seen while people are making crop formations.
 
 [01:42:41] Art Bell:  
-That's right. Now you're telling me that in the man-made formations, the crop circle makers are doing this to bring on exactly this kind of phenomena. So they want to see these balls of light.
+That's right. Now you're telling me that in the man-made formations, the crop circle makers are doing this to bring on exactly this kind of phenomena.
+
+[01:42:52] Simeon Hein:  
+Yes.
+
+[01:42:52] Art Bell:  
+So they want to see these balls of light.
 
 [01:42:55] Simeon Hein:  
 Yes. They want to see the balls of light, the UFOs, whatever else happens to come in. And to be honest, the results sometimes terrify them.

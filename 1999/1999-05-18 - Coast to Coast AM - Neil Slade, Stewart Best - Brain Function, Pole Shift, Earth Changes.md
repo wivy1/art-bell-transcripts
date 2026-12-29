@@ -964,10 +964,16 @@ Mm-hmm. Well, a magnetic pole shift probably will precede the actual literal pol
 In other words, goes to zero.
 
 [00:55:24] Stewart Best:  
-Goes to zero. During that time, of course, you have all the lethal rays from the sun, etc., etc. Your- and coronal mass ejections and all that. Nothing-
+Goes to zero. During that time, of course, you have all the lethal rays from the sun, etc., etc. Your-
 
-[00:55:37] Art Bell:  
-Nothing to protect you from them, right?
+[00:55:33] Art Bell:  
+And nothing-
+
+[00:55:34] Stewart Best:  
+Coronal mass ejections and all that are headed-
+
+[00:55:36] Art Bell:  
+Nothing- nothing to protect you from them, right?
 
 [00:55:38] Stewart Best:  
 That's right, because it's the magnetic field that actually does most of the protecting. Which is one of the reasons why your satellites and/or manned satellites are below the Van Allen belt because they're protected by the Van Allen belt itself from the more lethal rays of the sun.
@@ -2536,13 +2542,13 @@ Ontario.
 All right, because that's a big place.
 
 [02:34:55] Caller 8 (John):  
-Yeah, I got a question and a comment. The comment is that you know that Cambrian event that. Oh
+Yeah, I got a question and a- and a comment. The comment is that you know that Cambrian event that-
 
 [02:35:02] Art Bell:  
-yes,
+Oh yes.
 
 [02:35:03] Caller 8 (John):  
-the pole axis of rotation shifted. Those scientists who did that-they said that took between 10 and 50 million years, so it wasn't rapid in any sense other than geological.
+The pole axis of rotation shifted. Those scientists who did that-they said that took between 10 and 50 million years, so it wasn't rapid in any sense other than geological.
 
 [02:35:16] Art Bell:  
 Well, there is, of course, some controversy about how long it took.

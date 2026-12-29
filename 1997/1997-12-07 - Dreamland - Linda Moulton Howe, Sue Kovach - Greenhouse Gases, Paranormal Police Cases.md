@@ -692,7 +692,7 @@ And that's a compilation of all current reports, or what?
 Right. That that would have been as of April 15th of '97. All missing people that were reported to the FBI's National Crime Information Computer.
 
 [00:57:13] Art Bell:  
-101,000 people. Long.
+101,000 people. Gone.
 
 [00:57:16] Sue Kovach:  
 Gone.

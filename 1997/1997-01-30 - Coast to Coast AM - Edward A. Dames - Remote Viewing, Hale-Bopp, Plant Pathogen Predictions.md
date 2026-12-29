@@ -2608,13 +2608,16 @@ All right, on the Courtney Brown book.
 Courtney's book-I think the first part of the book was is pretty is fairly accurate in terms of vignettes. It's accurate because I was Courtney's monitor in addition to being his trainer, but it fell apart after that because for other reasons that I really don't want to get into again. He took it away on his own after that.
 
 [03:06:13] Art Bell:  
-All right. Okay.
+All right.
+
+[03:06:13] Ed Dames:  
+Okay.
 
 [03:06:13] Caller 24:  
 Thank you.
 
 [03:06:14] Art Bell:  
-Right. Thank you, caller, and take care. Wildcard line, you're on the air with Major Ed Dames.
+Right. Thank you, caller, and take care. Wildcard line, you're on the air with Major Ed Dames. Hi.
 
 [03:06:19] Caller 25:  
 Good morning, Art, and good morning, Major Ed Dames. How are you?

@@ -529,10 +529,10 @@ Ramaha, yes. Oh yeah, from what I read on the internet just this evening, it say
 Okay. And but anyway, I'm glad you remember it from being in Europe, but I don't think there was much publicity about any such message taking over the BBC here in the U.S.
 
 [00:39:51] Caller 8 (Neil):  
-Probably not in the U.S. It certainly made a big splash in the German airwaves, and of course, you know, in U.S. occupying forces at the time. And most notably, there had been a huge flap of UFO activity. I mean, it was before a lot of the famous incidents in 1980, but still, there was a significant amount of UFO activity. And to your caller who says that he thinks it's a hoax, well, because of the, you just can't take over that 100,000-watt transmitters at one time. I know.
+Probably not in the U.S. It certainly made a big splash in the German airwaves, and of course, you know, in U.S. occupying forces at the time. And most notably, there had been a huge flap of UFO activity. I mean, it was before a lot of the famous incidents in 1980, but still, there was a significant amount of UFO activity. And to your caller who says that he thinks it's a hoax, well, because of the, you just can't take over that many 100,000-watt transmitters at one time.
 
-[00:40:26] Art Bell:  
-I realize that, sir, and that's the reason. That's the reason I trotted it right out here as soon as I got the text. This man is exactly right. Listen, Sean Hogan has gone to a lot of trouble. So through the top of the hour, just a few moments away, I want you to hear Sean Hogan's work. I think you heard it once, but you never heard the final polished product. So let's play a bit of this for you.
+[00:40:24] Art Bell:  
+I know. I know. I realize that, sir, and that's the reason. That's the reason I trotted it right out here as soon as I got the text. This man is exactly right. Listen, Sean Hogan has gone to a lot of trouble. So through the top of the hour, just a few moments away, I want you to hear Sean Hogan's work. I think you heard it once, but you never heard the final polished product. So let's play a bit of this for you.
 
 [00:40:49] Art Bell (recording):  
 First-time caller line, you are on the air.
@@ -1084,10 +1084,22 @@ Well, not exactly. With very few exceptions, the majority of cattle mutilations 
 Okay, but the women that have been abducted, certainly that-
 
 [01:32:54] William Louis McDonald:  
-Okay, that clearly supports my hypothesis that hybridization-
+Okay, that clearly supports my hypothesis-
+
+[01:32:57] Art Bell:  
+Yes.
+
+[01:32:57] William Louis McDonald:  
+-that hybridization-
 
 [01:32:59] Art Bell:  
-Yes. Yes. Yes. So I've got a question for you on that. Given that you've told us so much about the nature of abductions and what- the why of abductions, if a woman called up here right now and started screaming to you that she's abducted, she's been abducted since she was a child, she can't stand it. She wants it to stop. It scares her to death. I mean, what advice would you give to somebody who is being abducted, knowing what you know?
+Yes. Yes. Yes. So I've got a question for you on that.
+
+[01:33:01] William Louis McDonald:  
+Yeah, is-
+
+[01:33:01] Art Bell:  
+Given that you've told us so much about the nature of abductions and what- the why of abductions, if a woman called up here right now and started screaming to you that she's abducted, she's been abducted since she was a child, she can't stand it. She wants it to stop. It scares her to death. I mean, what advice would you give to somebody who is being abducted, knowing what you know?
 
 [01:33:29] William Louis McDonald:  
 I would advise her to seek counseling that helps her to bolster her sense of personal empowerment. Because I have no good news for her in regards to her ability to fight them off, I've heard of abductees that claim that they can focus down on the situation and make the abduction experience stop. But I don't know any of those folks personally. I've investigated a large number of abductee cases. I've dated abductees prior to being married, and most of those people that I met didn't get a choice. They were livestock from the aliens' perspective.

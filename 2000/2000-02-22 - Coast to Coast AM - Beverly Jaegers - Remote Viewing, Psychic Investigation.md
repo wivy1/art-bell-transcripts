@@ -2764,10 +2764,10 @@ Yes, I've. Oh, yes, yes, indeed. In fact, I've got a couple of his video videos.
 Oh, really?
 
 [02:20:59] Art Bell:  
-Oh, yeah.
+Oh, yeah. Oh, really.
 
 [02:21:00] Caller 15 (Mike):  
-Oh really. I'll be darned. Have you ever been to one of his concerts?
+I'll be darned. Have you ever been to one of his concerts?
 
 [02:21:03] Art Bell:  
 No, sadly, I have never had that opportunity. But he's done a couple things that I really, really, really love, and so I'd love to have him on.
@@ -3040,7 +3040,7 @@ Yeah, they actually have that power now. If there were not a giant tax attached 
 Oh, I got a lot of buddies that had their trucks repossessed and everything. You know, it's a couple more months, and this crap is going to hit the fan. You know.
 
 [02:30:38] Art Bell:  
-I know. Well, they've got no idea what is looming if trucking were to come to a screeching halt in America. America America would come to a screeching halt.
+I know. Well, they've got no idea what is looming if trucking were to come to a screeching halt in America. America would come to a screeching halt.
 
 [02:30:46] Caller 19 (Mark):  
 Oh, you bet!

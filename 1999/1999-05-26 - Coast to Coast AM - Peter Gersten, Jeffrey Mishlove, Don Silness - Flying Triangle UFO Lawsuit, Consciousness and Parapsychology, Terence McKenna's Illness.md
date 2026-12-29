@@ -828,7 +828,19 @@ How?
 You could say that the underlying quantum foam, the quantum probability field that underlies all of reality, links us in a non-local way, and there's quite a lot of research in parapsychology now showing that when masses of people concentrate on the same thing, like the Olympics opening ceremony or the Princess Diana's funeral, when measurements are made around the world independently in different laboratories of the random fluctuations in quantum mechanical devices, they discover often simultaneous deviations from chance that are correlated with the focus of human attention.
 
 [00:52:40] Art Bell:  
-So we can document the effect, but we really can't document the venue, the what, how it's happening. Can we? In other words, we can definitely document that these effects are made on external things, but we can't document quite how.
+So we can document the effect, but we really can't document the venue, the what, how it's happening. Can we? In other words, we can definitely document that these effects are made
+
+[00:52:58] Jeffrey Mishlove:  
+Mm.
+
+[00:52:58] Art Bell:  
+On external things,
+
+[00:52:59] Jeffrey Mishlove:  
+Yeah.
+
+[00:52:59] Art Bell:  
+But we can't document quite how.
 
 [00:53:02] Jeffrey Mishlove:  
 I suppose there'll always be a mystery to it, but in practical terms, you're thinking about Terence McKenna, who I know well. I've interviewed him five times on my television program.
@@ -1032,7 +1044,19 @@ I would be inclined to think so, but in a way, it's- the very question assumes a
 So your inclination is to believe we are being visited, but your inclination is also to believe that they are part of the same consciousness that we have. That is the connection we share?
 
 [01:13:42] Jeffrey Mishlove:  
-Yeah, I think that's well put. I agree with Steven Greer on that point that whatever kind of bodies and dimensions that they come in, at the level of pure consciousness, the level of being, share a commonality.
+Yeah, I think that's well put. I agree with Steven Greer on that point that whatever kind of bodies and dimensions that they come in, at the level of pure consciousness,
+
+[01:13:56] Art Bell:  
+Mm-hmm.
+
+[01:13:56] Jeffrey Mishlove:  
+The level of being,
+
+[01:13:58] Art Bell:  
+Mm-hmm.
+
+[01:13:59] Jeffrey Mishlove:  
+We share a commonality.
 
 [01:14:03] Art Bell:  
 What is the best evidence that you have of that?

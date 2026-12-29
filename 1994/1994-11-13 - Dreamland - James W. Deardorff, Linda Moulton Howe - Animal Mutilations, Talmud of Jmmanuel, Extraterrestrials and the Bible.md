@@ -334,7 +334,7 @@ Yes. You remember a week or two ago you had an abductee on your program named Ka
 I do. Yes. Uh-huh. Katharina Wilson.
 
 [00:27:34] James W. Deardorff:  
-She knows that her mother is sure that Katharina's birth was an abnormal thing that she had an alien father.
+Well, she knows that her mother is sure that Katharina's birth was an abnormal thing that she had an alien father.
 
 Well, very similar to that in this case, except that the aliens, in the case of Jmmanuel, which we believe to be his original name, there those aliens were very, very humanoid in appearance and everything. You can hardly might as well just call them humans too. Advanced.
 
@@ -533,8 +533,18 @@ What did it speak to? What did he speak to with regard to the nature of the soul
 Well, nothing particularly definite, except that it evolves through successive lifetimes and eventually, millions of lifetimes later, apparently will merge back again with the Creation. And thereby the Creation is always receiving new input from evolved souls all over the universe, from which it then evolves too, because it's continually receiving more and more knowledge and wisdom from all these evolved souls that merge with it.
 
 [00:40:02] Art Bell:  
-All right. Well, that is as much heresy as we can fit into this hour, Jim. Oh. So relax for a few moments. We'll do some news here at the top of the hour and come back. Okay.
+All right. Well, that is as much heresy as we can fit into this hour, Jim.
 
+[00:40:06] James W. Deardorff:  
+Oh.
+
+[00:40:06] Art Bell:  
+So relax for a few moments. We'll do some news here at the top of the hour and come back.
+
+[00:40:12] James W. Deardorff:  
+Okay.
+
+[00:40:14] Art Bell:  
 Well, I told you this was going to be a bit controversial. This should be an interesting program. Professor Jim Deardorff is my guest, and we'll get back with him in just a moment.
 
 [00:40:35] James W. Deardorff:  
@@ -728,7 +738,19 @@ Listen. Even even abductees have to turn their radios off when they get on the a
 Okay, hold on.
 
 [00:54:27] Art Bell:  
-Yes, thank you, everybody. You need to do that when you get on the air. Turn your radio all the way off, or you will find it confusing, and you will in fact sound confused. So hopefully, this lady has done it. All right.
+Yes, thank you, everybody. You need to do that when you get on the air. Turn your radio all the way off, or you will find it confusing, and you will in fact sound confused. So hopefully,
+
+[00:54:38] Caller 1 (Emily):  
+I'm sorry.
+
+[00:54:38] Art Bell:  
+this lady has done it.
+
+[00:54:39] Caller 1 (Emily):  
+All right.
+
+[00:54:39] Art Bell:  
+All right.
 
 [00:54:40] Caller 1 (Emily):  
 I'm sorry. Yes. So that is not foreign to me, although he probably will get a lot, a lot of challenges from the religious.
@@ -1438,7 +1460,7 @@ I'm aware that he has probably had a different past lives and perhaps a future l
 I assume that is what he means. Yes. All right.
 
 [01:38:04] James W. Deardorff:  
-There's no way of proving any of that, and I think it's just conjecture to say that so-and-so has been a past life, even if he has been told that from one of his alien contacts.
+But there's no way of proving any of that, and I think it's just conjecture to say that so-and-so has been a past life, even if he has been told that from one of his alien contacts.
 
 [01:38:14] Art Bell:  
 All right, Professor. On that note, stand by. We'll be back to you, Professor Emeritus Jim Deardorff is my guest. We'll be back.

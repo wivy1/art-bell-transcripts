@@ -779,7 +779,7 @@ Mm-hmm.
 Yeah. Oh, definitely.
 
 [01:43:04] Art Bell:  
-No, I think the man's on the right track.
+No, I think the man's on the- on the right track. And-
 
 [01:43:07] Caller 1 (Carol):  
 I do too.

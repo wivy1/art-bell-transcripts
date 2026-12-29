@@ -710,10 +710,16 @@ I see exactly what you're saying, yes.
 I know how to differentiate. I've gone into the reading room or done lectures or been writing my books or whatever, and I can be having a temperature or what, and that seems to operate independently of me.
 
 [01:07:16] Art Bell:  
-Independently of you. So, in other words, it doesn't really matter your physical or emotional.
+Independently of you.
+
+[01:07:17] Sylvia Browne:  
+Yeah.
+
+[01:07:17] Art Bell:  
+So, in other words, it doesn't really matter your physical or emotional condition.
 
 [01:07:21] Sylvia Browne:  
-That's right. So, we might have our own issues, as we all have, but that in itself, you know, my staff often says it, not to be you know macabre, but when Sylvia dies, we could put her head on the desk and her mouth would move. You know, I mean,
+That's right. Sylvia might have her own issues, as we all have, but that in itself, you know, my staff often says it, not to be you know macabre, but when Sylvia dies, we could put her head on the desk and her mouth would move. You know, I mean,
 
 [01:07:37] Art Bell:  
 Yes.

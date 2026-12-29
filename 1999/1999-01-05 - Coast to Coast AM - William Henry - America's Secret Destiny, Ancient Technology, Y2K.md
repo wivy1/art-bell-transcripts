@@ -306,10 +306,22 @@ You mean in wait a minute in you? This is in Fort Smith, Arkansas?
 Actually, the store is across the river in Van Buren, Arkansas.
 
 [00:29:28] Art Bell:  
-In Van Buren, Arkansas. Which is? I mean Fort Smith. I've heard of Van Buren. I've never even heard of it. And Van Buren has a Y2K preparedness store.
+In Van Buren, Arkansas.
+
+[00:29:29] Caller 4 (Marcia):  
+Which is a town-
+
+[00:29:29] Art Bell:  
+I mean, Fort Smith I've heard of. Van Buren I've never even heard of. And Van Buren has a Y2K preparedness store?
 
 [00:29:35] Caller 4 (Marcia):  
-Yes, and they only have a population of about 14,000.
+Yes, and-
+
+[00:29:36] Art Bell:  
+That's amazing!
+
+[00:29:36] Caller 4 (Marcia):  
+They only have a population of about 14,000.
 
 [00:29:39] Art Bell:  
 That's absolutely amazing.

@@ -334,13 +334,25 @@ Yes. Especially late at night.
 I know, but that's the time to think about this kind of stuff. I mean, it may even be related to what the rest of what we're talking about in some way. Who knows? But quantum entanglement is fascinating in almost every way. A person can talk about it and imagine, but I know you can't explain it. Nobody can yet.
 
 [00:29:50] Dean Radin:  
-Right, and I am guilty of using the word quantum in describing the way that our new random number generators work. The notion, the reason why quantum is interesting in this case is the major difference between classical and quantum mechanics is in classical mechanics or classical physics, it is assumed that objects are separate, and more importantly, that observation does not affect the thing being observed.
+Right, and I am guilty of using the word quantum in describing the way that our new random number generators work. The notion, the reason why quantum is interesting in this case is the major difference between classical and quantum mechanics is in classical mechanics or classical physics, it is assumed that objects are separate,
+
+[00:30:13] Art Bell:  
+Right.
+
+[00:30:13] Dean Radin:  
+And more importantly, that observation does not affect the thing being observed.
 
 [00:30:19] Art Bell:  
 Right.
 
 [00:30:20] Dean Radin:  
-In quantum mechanics, that's no longer true, and you observe a quanta, an individual quantum particle, say, its behavior changes, and so that's interesting because it opens the possibility that there's a physical mechanism underlying the idea of measurement or observation, and that opens the door just a crack for consciousness to
+In quantum mechanics, that's no longer true, and you observe a quanta, an individual quantum particle, say, its behavior changes, and so that's interesting because it opens the possibility that there's a physical mechanism underlying the idea of measurement or observation, and that opens the door just a crack
+
+[00:30:43] Art Bell:  
+Yes.
+
+[00:30:43] Dean Radin:  
+For consciousness to
 
 [00:30:45] Art Bell:  
 Yes, yes, yes.
@@ -933,7 +945,13 @@ Because they want to take a picture with him or a selfie so they can put it on F
 Well, yes, but that must mean that they think very highly of the Dalai Lama, and a prominent scientist probably ought not think that way.
 
 [01:16:33] Dean Radin:  
-Well, why not? I mean, he has a certain gravitas and is a Nobel Prize winner and well, political leader.
+Well, why not? I mean, he has a certain gravitas and is a Nobel Prize winner and
+
+[01:16:37] Art Bell:  
+Well, yes.
+
+[01:16:38] Dean Radin:  
+Political leader.
 
 [01:16:40] Art Bell:  
 Yes.

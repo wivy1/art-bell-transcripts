@@ -968,10 +968,16 @@ People that go down to have these experiences, usually with ayahuasca. The probl
 Let's talk a little bit.
 
 [01:14:26] Dennis McKenna:  
-I would like to say I appreciate that you sort of put in that caveat there at the end of the hour. I'm not on this program to advocate that anyone should use any of these things. I think that they should be investigated. I, you know, I disagree with the whole strategy of the war on drugs. I think that's very short sighted, and I think that people should have you know personal choice to form relationships with plants, which is basically what this is about.
+I would like to say I appreciate that you sort of put in that caveat there at the end of the hour. I'm not on this program to advocate that anyone should use any of these things. I think that they should be investigated. I, you know, I disagree with the whole strategy of the war on drugs. I think that's very short sighted, and I think that people should have you know personal choice to form relationships with plants, which is basically what this is about. And, and when I say form-
 
 [01:15:03] Art Bell:  
-I too have a lot of trouble with the war on drugs, right? Particularly the way it's being orchestrated disproportionately with regard to marijuana, for example.
+I too, I- I too have a lot of trouble with the war on drugs.
+
+[01:15:06] Dennis McKenna:  
+Right.
+
+[01:15:07] Art Bell:  
+Particularly the way it's being orchestrated disproportionately with regard to marijuana, for example.
 
 [01:15:15] Dennis McKenna:  
 Well, it doesn't. For I mean, it simply doesn't work. I think the thing to do, you know, a better approach is to enable people to make informed choices. And you know, when I say form relationships with plants, I use that term deliberately because I think when you choose to use a drug of any sort, you're choosing to have a relationship with that substance.
@@ -1243,8 +1249,8 @@ Well, yeah, it was pretty profound. I mean, it is one of the most reliably profo
 [01:44:09] Art Bell:  
 Well, you know what? That's a really good question, all by itself.
 
-[01:44:11] Dennis McKenna:  
-Compatible with physiology,
+[01:44:09] Dennis McKenna:  
+Just seems more compatible with physiology.
 
 [01:44:13] Art Bell:  
 Doctor. That's a good question, all by itself. Do you think that God or nature, however you want to phrase it, intended for man to make use of these plants and substances as has been done? Do you think it was intended that way? After all, they are here.

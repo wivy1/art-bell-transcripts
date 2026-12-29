@@ -517,7 +517,13 @@ Our entire society bends it that way. Girls play with dolls, boys play with
 Yeah.
 
 [00:42:16] Art Bell:  
-Yeah. So I wonder why that is. I just does that really need to completely change for us to get as many women in science as men?
+Yeah. So-
+
+[00:42:18] Jennifer Ouellette:  
+It's very-
+
+[00:42:18] Art Bell:  
+Wonder why that is. I just- Does that really need to completely change for us to get as many women in science as men?
 
 [00:42:26] Jennifer Ouellette:  
 No, I don't think so. I think that you know, women might approach the subject differently. They might think in a different way, but that doesn't mean they can't bring something valuable to it without sacrificing specifically what makes them, you know, uniquely female.
@@ -2116,13 +2122,19 @@ I don't know specifically. I do know the instruments, you know, have improved. T
 So you're still just using seismic data to get a good location.
 
 [02:29:13] Jennifer Ouellette:  
-I believe so. Yeah. Yes.
+I believe so. Yeah.
 
 [02:29:15] Caller 18 (Jim):  
-Okay.
+Yes. Okay.
 
 [02:29:16] Art Bell:  
-All right, Jim. What are you doing in Ankara?
+All right,
+
+[02:29:17] Caller 18 (Jim):  
+And-
+
+[02:29:17] Art Bell:  
+Jim. What are you doing in Ankara?
 
 [02:29:21] Caller 18 (Jim):  
 I'm just a technician.
@@ -2257,10 +2269,16 @@ I'm sure you get this question a lot, but I was wondering if that is actually po
 You know, it's it was obviously exaggerated for Hollywood effect. I mean, no, the science was not particularly good in that. It basically played up a lot of things that you probably couldn't back up. And but I mean, there is as in most fiction, there's a kernel of truth to it. It's just that they blew it all out of proportion. They combined a lot of stuff. So I would not use it as say a scientific treatise on what could possibly happen on global warming.
 
 [02:36:30] Art Bell:  
-Nor was it intended to be.
+Nor was it intended to be. It was done-
 
 [02:36:32] Jennifer Ouellette:  
-Nor was it intended to be. It's a great movie. It's a lot of fun.
+Nor was it intended to be. It's a great movie.
+
+[02:36:34] Art Bell:  
+You know, it's a two-hour movie. Come on, folks.
+
+[02:36:35] Jennifer Ouellette:  
+It's a lot of fun.
 
 [02:36:37] Art Bell:  
 Yeah.
@@ -2272,10 +2290,10 @@ You know.
 Yeah. Exactly right. As has all of this been a great deal of fun. Jennifer, thank you for being here.
 
 [02:36:43] Jennifer Ouellette:  
-Well, I really enjoyed -
+Well, I've really enjoyed it.
 
 [02:36:45] Art Bell:  
-Good luck with it. Hey, listen. Good luck with your new book. Obviously, it's got a lot of interest. So, back to it, you go. Thanks, and we'll do it again, Jennifer.
+Good luck with y- Hey, listen. Good luck with your new book. Obviously, it's got a lot of interest. So, back to it, you go. Thanks, and we'll do it again, Jennifer.
 
 [02:36:53] Jennifer Ouellette:  
 Okay, great. Thanks a lot.

@@ -122,10 +122,22 @@ That was the Russian Minister of Atomic Energy, by the way.
 Yeah, that's right. Yeah, that's right. Now that's going to rank up there with the top ten incredible statements of all time.
 
 [00:21:42] Edward Yourdon:  
-Oh no no, that's also the strategy of a lot of American utility companies. The official term for this is "fix on failure." Is we don't have enough time, we don't have enough money, we can't even find a lot of these so-called embedded systems. So we'll just wait and see what happens. We expect a failure rate to be fairly small, and besides, we have no alternative. So that's what's going on in this country as well as Russia. Well, in the case of Russia, it's a little bit more obvious. Yeah.
+Oh no no, that's also the strategy of a lot of American utility companies. The official term for this is "fix on failure." Is we don't have enough time, we don't have enough money, we can't even find a lot of these so-called embedded systems. So we'll just wait and see what happens. We expect a failure rate to be fairly small, and besides, we have no alternative. So that's what's going on in this country as well as Russia.
 
-[00:22:12] Art Bell:  
-From a mid-level executive in any company, all the way up to the CEO, I know how American companies are. They're short-sighted. They're short-term profit-oriented, and what's going on here is that any anybody would be foolish enough to be brave enough to go in and order a gigantic budget in their company to be put toward this effort, the next quarter, of course, they'd be down and he'd be out, and that's what's going on, huh?
+[00:22:09] Art Bell:  
+Well, from-
+
+[00:22:09] Edward Yourdon:  
+In the case of Russia, it's a little bit more obvious.
+
+[00:22:11] Art Bell:  
+Yeah.
+
+[00:22:11] Edward Yourdon:  
+But-
+
+[00:22:11] Art Bell:  
+Yeah. From a mid-level executive in any company, all the way up to the CEO, I know how American companies are. They're short-sighted. They're short-term profit-oriented, and what's going on here is that any anybody would be foolish enough to be brave enough to go in and order a gigantic budget in their company to be put toward this effort, the next quarter, of course, they'd be down and he'd be out, and that's what's going on, huh?
 
 [00:22:44] Edward Yourdon:  
 Well, that's how we got ourselves into this position. Now, you asked a moment ago when I and other programmers became aware of this. Well, basically, it was at the beginning of this decade that a lot of computer maintenance programmers could see that this was now a problem looming ahead of them, and they began going to their bosses in the '91, '92, '93 period, which unfortunately was a period of recession in this country. And they'd say to their boss, "You know, we really have to get around to fixing this stuff. It's going to cost $2 million or $3 million."

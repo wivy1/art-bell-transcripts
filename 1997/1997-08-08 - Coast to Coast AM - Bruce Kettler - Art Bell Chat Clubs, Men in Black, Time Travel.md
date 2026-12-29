@@ -4238,7 +4238,13 @@ Yes. Does he have any books out?
 He does not. What he has out is a the beginning of a series of videotapes to instruct one on how to remote view.
 
 [03:09:20] Caller 33:  
-Yes, and I don't know anything about remote viewing, so I don't want to sound like I'm ignorant, but I'm really I've listened to you for about two weeks straight now, and I really like your program.
+Yes, and I don't know anything about remote viewing, so I don't want to sound like I'm ignorant, but I'm really I've listened to you for about two weeks straight now, and I really-
+
+[03:09:30] Art Bell:  
+Well-
+
+[03:09:30] Caller 33:  
+I really like your program.
 
 [03:09:31] Art Bell:  
 Thank you. Did you hear Dr. Haaland last night?

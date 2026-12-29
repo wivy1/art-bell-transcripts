@@ -340,7 +340,13 @@ Well, those two that you just mentioned, Will and Jordan, they were both the ant
 Yeah, yeah. It was a nice outlet for me because when I yelled at Will, I got it out, and maybe I got out frustrations on other houseguests towards him too. And he was a good, easy target because he was so obviously not nice. You know,
 
 [00:19:54] Art Bell:  
-He wanted to sleep with the girls, huh? God, do you remember that?
+He wanted to sleep with the girls, huh?
+
+[00:19:56] Brittany Petros:  
+Oh, God.
+
+[00:19:57] Art Bell:  
+Do you remember that?
 
 [00:19:58] Brittany Petros:  
 Oh, yes. Oh Lord.
@@ -784,10 +790,16 @@ Oh my God, really?
 And I was like, Oh my God, oh my God! And then I went to the door and he kissed my eyelids, and I went outside, and my mom was saying George's family. I was thinking in my head, Josh just told me he loved me. I was not. I didn't give two craps what my mom was saying. And then I went to the live show, and I'm trying to talk to Julie Chen, and I'm like, "What just, what just happened right there?" And so it took me, you know, and it's crazy because you add to that the fact that I hadn't heard noise and everybody is clapping and talking and just there's- there was so much background noise I couldn't even focus. Like I couldn't even think of anything and then my mom, oh, it was horrible.
 
 [00:40:45] Art Bell:  
-You were really in love with Josh, weren't you?
+You were really in love with Josh, weren't you? Yes?
 
-[00:40:48] Brittany Petros:  
-Yes. Love is. You know what I was in love with. What. I was in love with what I thought we were gonna be or what I thought we could have been. I was in love with the idea, and unfortunately, it was extreme situations. It just life just isn't like that. It just didn't, you know.
+[00:40:49] Brittany Petros:  
+Love is- You know what I was in love with?
+
+[00:40:51] Art Bell:  
+What?
+
+[00:40:52] Brittany Petros:  
+I was in love with what I thought we were gonna be or what I thought we could have been. I was in love with the idea, and unfortunately, it was extreme situations. It just life just isn't like that. It just didn't, you know.
 
 [00:41:12] Art Bell:  
 Didn't happen.

@@ -686,7 +686,13 @@ All right.
 I like bombshells.
 
 [00:53:01] Lorraine Day:  
-I know of 300 people who have gotten well from AIDS. I didn't know about this when I was interviewed by you years ago. I didn't know there was any cure for AIDS. We are told publicly that AIDS is incurable. We are also told publicly that really cancer is incurable; that you can go into remission, but you cannot be cured. That is not true. You can be cured of cancer, as I have been cured of cancer, because you can reverse the factors that allowed the cancer to develop in the first place, and you can rebuild the immune system. Now, AIDS is just a form of cancer. AIDS is acquired immune deficiency syndrome, is an acquired condition where your immune system is deficient. Well, cancer is virtually the same thing. In fact, virtually all disease is a result of the immune system not working properly. Every doctor will admit that.
+I know of 300 people who have gotten well from AIDS. I didn't know about this when I was interviewed by you years ago. I didn't know there was any cure for AIDS. We are told publicly that AIDS is incurable. We are also told publicly that really cancer is incurable; that you can go into remission, but you cannot be cured.
+
+[00:53:26] Art Bell:  
+Mm-hmm.
+
+[00:53:27] Lorraine Day:  
+That is not true. You can be cured of cancer, as I have been cured of cancer, because you can reverse the factors that allowed the cancer to develop in the first place, and you can rebuild the immune system. Now, AIDS is just a form of cancer. AIDS is acquired immune deficiency syndrome, is an acquired condition where your immune system is deficient. Well, cancer is virtually the same thing. In fact, virtually all disease is a result of the immune system not working properly. Every doctor will admit that.
 
 [00:54:03] Art Bell:  
 Cancer is the out of control growth of cellular material, right? In other words, a tumor that just for some reason everything goes berserk. I mean, in a lot of ways, if you could control cancer, you might live forever.
@@ -2197,7 +2203,13 @@ Well, it has been a real pleasure as always. Kind of scary, but a pleasure havin
 Well, thank you so much, and tell Richard Hoagland that if I can do anything to help him, please let me know.
 
 [02:39:44] Art Bell:  
-You've got it. Okay. Doctor, thank you.
+You've got it.
+
+[02:39:45] Lorraine Day:  
+Okay.
+
+[02:39:46] Art Bell:  
+Doctor, thank you.
 
 [02:39:46] Lorraine Day:  
 Thank you.

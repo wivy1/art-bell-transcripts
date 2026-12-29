@@ -752,7 +752,19 @@ And yes, possibly great risk. The Prometheus. Look at Prometheus.
 You are aware, are you not, Howard, of the experiments that we conducted several years ago, and then most recently conducted, and got a chart from Dean Radin, which actually came from the Princeton equipment of the results that just will knock your socks off the mass concentration effort?
 
 [00:57:27] Howard Bloom:  
-I've been watching the stuff, Art, and you know me. I'm a scientist, and as a scientist, I'm a skeptic. But what I've been doing is collecting things that would support you very strangely interesting. For example, you probably know about this. This is a study that was just released. Let me go up my computer notes so I can give you the exact information. This was a study that was released in the September issue of a major medical journal. It was a study performed by the head of the Columbia University College of Physicians and Surgeons. You can't get much higher than that. Okay. And it was a study in which 199 women in Seoul, Korea, were prayed for by people in the United States and Australia. The women had no idea of which of them were being prayed for and which were not being prayed for. These were women who were undergoing in vitro fertilization.
+I've been watching the stuff, Art, and you know me. I'm a scientist, and as a scientist, I'm a skeptic. But what I've been doing is collecting things that would support you very strangely interesting. For example, you probably know about this. This is a study that was just released. Let me go up my computer notes so I can give you the exact information. This was a study that was released in the September issue of a major medical journal. It was a study performed by the head of the Columbia University College of Physicians and Surgeons.
+
+[00:58:05] Art Bell:  
+Mm-hmm.
+
+[00:58:06] Howard Bloom:  
+You can't get much higher than that.
+
+[00:58:07] Art Bell:  
+Okay.
+
+[00:58:08] Howard Bloom:  
+And it was a study in which 199 women in Seoul, Korea, were prayed for by people in the United States and Australia. The women had no idea of which of them were being prayed for and which were not being prayed for. These were women who were undergoing in vitro fertilization.
 
 [00:58:27] Art Bell:  
 Ah.
@@ -1929,13 +1941,19 @@ Hi. One thing I wanted to point out was I don't know if you ever heard of Glenn 
 Oh well, we are one and the same. Clear Channel owns Premiere.
 
 [02:36:01] Caller 1 (Tom):  
-Okay. Yeah. He's been 9 a.m. to what is it? 11 p.m.
+Okay. Yeah. He's been 9 a.m. to what is it? 11 p.m., 11 a.m.
 
 [02:36:08] Art Bell:  
-Yeah. In the morning, anyway. Yeah. Well,
+Yeah. In the morning, anyway. Yeah.
+
+[02:36:09] Caller 1 (Tom):  
+Yeah.
+
+[02:36:09] Art Bell:  
+What's he-
 
 [02:36:10] Caller 1 (Tom):  
-He had a really good speech the other day. He just a little soliloquy where he talked about how when he was a child, grandparents would calm him down when they were visiting and you know they hit the snooze button or you know tell him that not to come down and they'd say it's time to wake up and he said basically in his speech that you know this generation is waking up and we are the greatest generation we will.
+Well, he had a really good speech the other day. He just a little soliloquy where he talked about how when he was a child, grandparents would calm him down when they were visiting and you know they hit the snooze button or you know tell him that not to come down and they'd say it's time to wake up and he said basically in his speech that you know this generation is waking up and we are the greatest generation we will.
 
 [02:36:38] Art Bell:  
 Oh, that we are the greatest generation, and not our grandfathers, not our parents, but we are the greatest generation.

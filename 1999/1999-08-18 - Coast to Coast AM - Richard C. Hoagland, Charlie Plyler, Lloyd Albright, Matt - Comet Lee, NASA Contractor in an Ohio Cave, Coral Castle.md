@@ -2876,7 +2876,13 @@ It was a big brouhaha about that. It was a woman who was a drug addict and she h
 Oh, great! Oh, so that's even better.
 
 [02:39:37] Caller 5:  
-Yeah, I mean, when you see situations like that, that's not unusual here. It is. I mean, we've had situations where you know women have run up to the police department, and the ex-husband or estranged husband has followed her right there to the station and killed her right there.
+Yeah.
+
+[02:39:37] Art Bell:  
+See, I-
+
+[02:39:38] Caller 5:  
+I mean, when you see situations like that, that's not unusual here. It is. I mean, we've had situations where you know women have run up to the police department, and the ex-husband or estranged husband has followed her right there to the station and killed her right there.
 
 [02:39:54] Art Bell:  
 Yeah, I've heard that.

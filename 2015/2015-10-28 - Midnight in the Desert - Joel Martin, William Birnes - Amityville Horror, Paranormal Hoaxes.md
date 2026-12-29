@@ -677,7 +677,13 @@ I'm sure you don't.
 No, I don't. I really don't. I know he was there, and I remember him being a nice man. But if you ask me any details about the interview, no, I don't. I don't recall it. I think I may have just sat down and did the interview because I had been in broadcasting and related industry since I was a little boy, back to the golden age of TV, as they called it. And they would beat the heck out of us if we didn't do what we were supposed to do. And so I've got this obedience trait where you sit down and you do the show. The heck with everything else, you know. You can be on fire, but you'll still do the show. It's a strange kind of mentality. So I did it, and a lot of people wondered how, and I can't answer how. I don't. I really don't know.
 
 [00:45:48] Art Bell:  
-Yeah, I actually managed to finish doing a show last week after somebody fired four shots outside my studio with a rifle. Ah! I'm in a very rural area, so it can be done. But anyway, I understand your situation. Listen, there were, I am told, a number of other very, very strange deaths associated with nearly everybody close to this whole thing. Yes?
+Yeah, I actually managed to finish doing a show last week after somebody fired four shots outside my studio with a rifle.
+
+[00:45:57] Joel Martin:  
+Ah!
+
+[00:45:58] Art Bell:  
+And I'm in a very rural area, so it can be done. But anyway, I understand your situation. Listen, there were, I am told, a number of other very, very strange deaths associated with nearly everybody close to this whole thing. Yes?
 
 [00:46:19] Joel Martin:  
 Yes, I'll give you some of the- I'll go very quickly and give you some of the names. The night of the murders, I came home just drained. I was so tired because I had worked all day, and then this.
@@ -1079,7 +1085,13 @@ I don't want to be on the wrong side of this argument because I sort of agree wi
 But scientific, but it misdefines science. Science is not defined properly when somebody says, "Well, if it doesn't meet the test of the scientific method, then it can't be." Well, there are a lot of sciences that we really cannot understand and don't understand, and that goes from earthquake predictions to meteorology to human psychology. What do we do? We bring a psychiatrist into the courtroom after somebody's murdered six people in his family. I mean, there are a number of cases that are considered scientific, a number of areas of science that simply don't fly with the scientific method. Yet we consider them scientific. Call it the study of if it makes you happy, fine. Call it the study of apparitions. I don't care. But if something is clearly there, too many people witness it. Too many similarities. You talk to somebody in Paris. You talk to somebody in Germany, in Los Angeles, in New York, wherever, in the Midwest, Chicago. They'll tell you the same thing. Gee, I saw this thing go by.
 
 [01:34:15] Art Bell:  
-Yeah, I know. I know. Me of all people, I take nothing but calls all the time. So I'm absolutely fascinated by this field of study, guys. But a scientific proof, I think that bar we just haven't made that bar yet.
+Yeah, I know. I know. Me of all people, I take nothing but calls all the time. So I-
+
+[01:34:20] Joel Martin:  
+I know.
+
+[01:34:21] Art Bell:  
+I'm absolutely fascinated by this field of study, guys. But a scientific proof, I think that bar we just haven't made that bar yet.
 
 [01:34:30] Joel Martin:  
 I don't think we said proof. I think we said evidence.

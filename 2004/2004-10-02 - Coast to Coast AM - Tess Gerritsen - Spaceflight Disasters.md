@@ -450,7 +450,13 @@ That's right.
 Okay.
 
 [00:41:35] Art Bell:  
-That's right. I know. Yeah. You don't have to be one of the biggest psychics or sensitive in the world. Sensitives in the world to feel what's going on right now. You're exactly right. I think the average person with the average amount of intuitive ability can feel that something right now is very much askew, out of balance, and that something's about to happen. Right.
+That's right. I know.
+
+[00:41:36] Caller 7:  
+Yeah.
+
+[00:41:36] Art Bell:  
+You don't have to be one of the biggest psychics or sensitive in the wor- sensitives in the world to feel what's going on right now. You're exactly right. I think the average person with the average amount of intuitive ability can feel that something right now is very much askew, out of balance, and that something's about to happen. Right.
 
 [00:41:59] Caller 7:  
 Oh, you got that right. And now, you know, I just started learning about God and Jesus. Oh gosh, back in '97 or something. I wasn't raised with it. I just figured it out on my own, you know. And the reason why I kind of feel like it's Jesus coming back, type of thing, is I don't know if you know much about CB radios, but if you get out here and you talk about, you know, God, Jesus, anything religious over the CB radio, these boys out here will crucify you. You're going to get a cussing like you never had before, right?
@@ -1108,10 +1114,10 @@ No, but I have this wild imagination that says someday.
 Someday it will happen.
 
 [01:24:49] Art Bell:  
-Well, no, what maybe that men and women will be in rockets that will go very far away, perhaps even generations far away, and
+Well, no, what maybe that men and women will be in rockets that will go very far away, perhaps even generations far away-
 
 [01:24:58] Tess Gerritsen:  
-We'll need to reproduce exactly. That's true.
+And we'll need to reproduce. Exactly. That's true.
 
 [01:25:00] Art Bell:  
 Yes.
@@ -2393,13 +2399,25 @@ Mm-hmm.
 Gravity, The Surgeon, which is about the serial killer, and The Apprentice, which is the sequel to The Surgeon. The Sinner, which is the same series but about leprosy, and Body Double, which is about families killed together - serial killer families.
 
 [02:35:43] Art Bell:  
-Now, see, that's really quite a collection of odd
+Now, see, that's really quite a collection of odd-
 
 [02:35:49] Tess Gerritsen:  
-Oddities.
+Oddities, yes.
 
 [02:35:49] Art Bell:  
-Yes. Yes. Yes. So, when you have a book signing, everybody has book signings. Who writes like this? What's your crowd like?
+Yes. Yes.
+
+[02:35:50] Tess Gerritsen:  
+Yeah.
+
+[02:35:50] Art Bell:  
+So, when you have a book signing-
+
+[02:35:52] Tess Gerritsen:  
+Mm-hmm.
+
+[02:35:52] Art Bell:  
+Everybody has book signings who writes like this. What's your crowd like?
 
 [02:35:59] Tess Gerritsen:  
 For the most part, they're normal, but I do get some very strange people, and I get really interesting serial killer stories from my audience.

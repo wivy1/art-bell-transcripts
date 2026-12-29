@@ -340,7 +340,13 @@ Then do we presume the prime directive to use a Star Trekism?
 Right. Yeah. Well, that's obviously a rationale, but it doesn't necessarily mean that there's any truth to it, or that, for instance, in the prime directive, that they necessarily would try to help the environment and intervene there. I don't really know. I just haven't seen any signs of it, and I certainly, obviously, join others in hoping that there will be some kind of help. But it seems to me they're very single-minded about what they are doing with human beings, and it doesn't seem to involve the environment. Also, something to remember is many times when UFOs have landed in the cases that I dealt with, for instance, in my book Intruders, when the craft landed and sat on the ground for a short time, the soil was kind of baked into a rock-like hardness and really became almost sterile and wouldn't support life. So it isn't as if we're getting wonderful lush greenery under one UFO, we're getting almost the opposite. I wish we got greenery instead. So I don't see any signs of it. Although you know, obviously, there's no reason to give up hope.
 
 [00:40:41] Art Bell:  
-Do you make any best guesses about what their motives are? What is your best guess?
+Do you make any best guesses about what their motives are?
+
+[00:40:45] Budd Hopkins:  
+Well-
+
+[00:40:46] Art Bell:  
+What is your best guess?
 
 [00:40:47] Budd Hopkins:  
 My basic theory, which I presented in Intruders, and it's certainly been, I would say, accepted by the majority of abduction researchers, is that they have reached some kind of evolutionary dead end and need our DNA to revivify their own species.
@@ -931,7 +937,13 @@ Well, it's certainly possible. I would never discount that at all. I am. I'm afr
 Thank you. Thank you for your comment. It was a very actually a very good question. I've always been curious, and I too think there is at least the possibility, certainly within even within mainstream science, with that period of time missing at such an opportune moment in our history.
 
 [01:39:27] Budd Hopkins:  
-Well, and of course, I believe it was Crick who posited the idea that we had been artificially seeded by DNA that happened to be floating here and there. And then there is of course, there's such and there are all sorts of theories and areas of evidence and so on.
+Well, and of course, I believe it was Crick who posited the idea that we had been artificially seeded by DNA that happened to be floating here and there.
+
+[01:39:43] Art Bell:  
+And then there's Sitchin.
+
+[01:39:45] Budd Hopkins:  
+And of course, there's Sitchin. There are all sorts of theories and areas of evidence and so on.
 
 [01:39:51] Art Bell:  
 Then there's one more thing, Budd. There's one other time that's very curious in our history, recent. That of course being 1947, 1948. When you look at the whole Corso story, and I think I spent more hours interviewing the late Colonel Corso than anybody in the media. You've got to look at that time as a bit of an exponential jump in technological capability. I mean, there's no question about it. The transistor, all of that's a little foggy when you start looking into Bell Labs. The jump we took right after the alleged crash at Roswell, the idiotic performance of the Air Force in recently trying to debunk Roswell. When you look at all of that, there's a kind of a suspicious little period right around the alleged Roswell crash that should be telling us or may be telling us something as well.

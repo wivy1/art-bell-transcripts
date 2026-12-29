@@ -304,10 +304,16 @@ Well, it depends on. I don't know if it's good or bad. It just is, sir.
 It is definitely. So we think it's good news up here, though. It's like you know, kind of a completion, right?
 
 [00:26:43] Art Bell:  
-Well, people keep asking me about that. I'm not sure if it's a completion or the ending of one thing and the beginning of another. Interesting. I'm not sure. It's an event that's to be soon.
+Well, people keep asking me about that. I'm not sure if it's a completion or the ending of one thing and the beginning of another.
+
+[00:26:51] Caller 4:  
+Hmm, interesting.
+
+[00:26:53] Art Bell:  
+I'm not sure. It's an event that's to be soon.
 
 [00:26:57] Caller 4:  
-I don't know. To me, it feels kind of like a triumph for mankind. You know, that's what I think the quickening is going to be. It's just going to be like the grand finale, and everybody's just going to love it. We're going to fund this.
+I don't know. To me, it feels kind of like a triumph for mankind. You know, that's what I think the quickening is going to be. It's just going to be like the grand finale, and everybody's just going to love it. We're going to find bliss.
 
 [00:27:10] Art Bell:  
 Well, that's the optimistic view.
@@ -670,10 +676,10 @@ Yeah.
 I thank you, sir.
 
 [00:51:17] Caller 8 (Rick):  
-Welcome.
+Welcome. Thank you.
 
 [00:51:18] Art Bell:  
-Thank you. Take care. Yeah. Hey, Tom. Remember your email. You said you'd be a guest. You said you couldn't do it while you were writing the book because you didn't want to. You really had to concentrate on the book. Remember, Tom. So, come on, Tom. Take a few minutes out late at night and come be a guest. We would like to talk to you. I love what he does. West of the Rockies, you're on the air.
+Take care. Yeah. Hey, Tom. Remember your email. You said you'd be a guest. You said you couldn't do it while you were writing the book because you didn't want to. You really had to concentrate on the book. Remember, Tom. So, come on, Tom. Take a few minutes out late at night and come be a guest. We would like to talk to you. I love what he does. West of the Rockies, you're on the air.
 
 [00:51:41] Caller 9 (Jimmy):  
 Hi, Art.
@@ -1548,7 +1554,7 @@ Break away?
 Yeah, break away, especially from our governments.
 
 [01:30:38] Art Bell:  
-Okay, I'm glad to give you my take on it. If you'll listen, thank you. Yeah, I've got different views on that. I do not. I am not in sympathy with what they want to do. I understand their frustration and their cynicism and why they are feeling the way they feel. But deep down, for all its troubles, I still love this country, you know, and I still believe in our Constitution, in our Bill of Rights, and all that sort of thing. I really, really do, and I think that if states or localities began to break away, that it would be the end of all that. We are a union, and if we begin to do things that destroy and tear apart that union, there may not be another chance for something flawed, though it may be as good as we have right now. So that's my take on it. I don't agree with them, but I do understand how they have come to believe as they do. I don't know if that answers your question, but that is my opinion. In other words, I want the union to remain together. West of the Rockies, you're on the air. Hi.
+Okay, I'm glad to give you my take on it. If you'll listen, thank you. Yeah, I've got definite views on that. I do not. I am not in sympathy with what they want to do. I understand their frustration and their cynicism and why they are feeling the way they feel. But deep down, for all its troubles, I still love this country, you know, and I still believe in our Constitution, in our Bill of Rights, and all that sort of thing. I really, really do, and I think that if states or localities began to break away, that it would be the end of all that. We are a union, and if we begin to do things that destroy and tear apart that union, there may not be another chance for something flawed, though it may be as good as we have right now. So that's my take on it. I don't agree with them, but I do understand how they have come to believe as they do. I don't know if that answers your question, but that is my opinion. In other words, I want the union to remain together. West of the Rockies, you're on the air. Hi.
 
 [01:31:59] Caller 21 (Kim):  
 Hi, Art.
@@ -3739,7 +3745,7 @@ Puerto Rico.
 Well, no. The name.
 
 [03:11:48] Caller 47:  
-Land of the Chupacabra.
+What, the land of Chupacabras?
 
 [03:11:49] Art Bell:  
 Yes.

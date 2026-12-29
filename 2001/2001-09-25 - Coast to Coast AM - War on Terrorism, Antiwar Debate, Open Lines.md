@@ -865,7 +865,13 @@ Reuters has said that they will no longer refer to Osama bin Laden as terrorism,
 Exactly. That is what I'm trying to say.
 
 [00:45:25] Art Bell:  
-That is an incredible stance for a major news service. You don't think so? I think that what we're about to do does not resemble. No, no, I don't think so, sir. I think we're trying to go and kill Osama bin Laden, tear down his terrorist network, and ensure this won't happen again. And I don't see how that compares with going out to actively slaughter as many civilians as you can.
+That is an incredible stance for a major news service.
+
+[00:45:27] Caller 8 (Kurt):  
+You don't, you don't think so?
+
+[00:45:29] Art Bell:  
+I think that what we're about to do does not resemble. No, no, I don't think so, sir. I think we're trying to go and kill Osama bin Laden, tear down his terrorist network, and ensure this won't happen again. And I don't see how that compares with going out to actively slaughter as many civilians as you can.
 
 [00:45:47] Caller 8 (Kurt):  
 I understand that, sir.
@@ -964,7 +970,13 @@ And that was the only reason.
 But it was. I know, but what happened to it? It never got to the people.
 
 [00:48:22] Caller 8 (Kurt):  
-Well, we don't know that. There's still some probably getting through. I don't think he's doing his best job. Believe me. All right. But I mean, I understand. And all I'm trying to say is, American foreign policy. We have to, as citizens, we are going to be responsible for this because we elect them. We have to get. We have to understand what's going on. When we bombed, remember '98, we bombed Afghanistan. We bombed the Sudan, right?
+Well, we don't know that. There's still some probably getting through. I don't think he's doing his best job. Believe me.
+
+[00:48:28] Art Bell:  
+All right.
+
+[00:48:28] Caller 8 (Kurt):  
+But I mean, I understand. And all I'm trying to say is, American foreign policy. We have to, as citizens, we are going to be responsible for this because we elect them. We have to get. We have to understand what's going on. When we bombed, remember '98, we bombed Afghanistan. We bombed the Sudan, right?
 
 [00:48:45] Art Bell:  
 Yes.
@@ -3371,7 +3383,13 @@ Yes. Good morning.
 Good morning.
 
 [02:24:15] Caller 29:  
-I am absolutely amazed at the idealists who cannot see reality. Our world, not just the United States, is never going to be the same. No. I wish that you had taken this a step further and asked the age of the callers, especially those who are against.
+I am absolutely amazed at the idealists who cannot see reality. Our world, not just the United States, is never going to be the same.
+
+[02:24:26] Art Bell:  
+No.
+
+[02:24:27] Caller 29:  
+I wish that you had taken this a step further and asked the age of the callers, especially those who are against.
 
 [02:24:34] Art Bell:  
 Well, I think our last one, our Gandhi, our Tim, was a young fellow.

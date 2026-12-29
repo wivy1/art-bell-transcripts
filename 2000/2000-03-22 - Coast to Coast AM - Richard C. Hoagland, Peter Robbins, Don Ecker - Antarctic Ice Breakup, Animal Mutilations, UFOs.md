@@ -146,13 +146,19 @@ Well, magical, mystical. What do you mean?
 Well, I mean that if you know, this is a long show. This is not something we can do in five minutes. But if you start looking at the whole phenomena of cattle mutilations, yes, and the things that are missing, like tongues and ears and hearts and rectums and
 
 [00:07:49] Art Bell:  
-I thought, in this case, I got, I have a heavy rumor. I think a very good one that there is no blood in the hearts and
+I thought, in this case, I got, I have a heavy rumor. I think a very good one that there is no blood in the hearts.
 
 [00:07:57] Richard C. Hoagland:  
-The missing blood, which is pretty much consistent through a lot of these. This pattern remaining consistent bespeaks of. I mean, the conventional wisdom in the UFO community is that somebody is doing this, probably quote aliens, to do radiation sampling. That they're doing some kind of scientific test. Environmental
+And the missing blood, which is pretty much consistent through a lot of these. This pattern remaining consistent bespeaks of. I mean, the conventional wisdom in the UFO community is that somebody is doing this, probably quote aliens, to do radiation sampling. That they're doing some kind of scientific test-
+
+[00:08:16] Art Bell:  
+Environmental, environmental sampling
+
+[00:08:18] Richard C. Hoagland:  
+Exactly.
 
 [00:08:18] Art Bell:  
-Environmental sampling. So yeah.
+Of some kind, yeah.
 
 [00:08:20] Richard C. Hoagland:  
 My theory is, and it's been consistent ever since I laid this white paper on Linda, is that no, this is heavily symbolic. It's heavily ritual. It's a message. It has no practical use whatsoever, but it's meant to communicate fear and horror and loathing in the parts that are taken and in the meta-message for the human condition, and that whoever is behind it, whether it's terrestrial or non-terrestrial, is trying to send a message.

@@ -868,7 +868,13 @@ A whoosh.
 Then is the particles are attracted to each other and they eradicate each other and give off a huge burst of gamma radiation. Depending on the type of particle that you that that comes together with the opposite particle, it generates different output. But in the end, it turns into a lot of gamma radiation. And if you generate and store antimatter, it could be used as a wonderful source of power because it's basically the densest way of storing energy that we know of in the universe. And it also could be a terrible weapon as well.
 
 [01:35:08] Art Bell:  
-Exactly. And number one, this whoosh, as you call it, would still be a destructive whoosh, like a boom. It would potentially with more power than even the atomic bomb, right?
+Exactly. And number one, this whoosh, as you call it, would still be a destructive whoosh, like a boom.
+
+[01:35:18] Charles Shults III:  
+Yes, it would.
+
+[01:35:18] Art Bell:  
+Yeah, potentially with more power than even the atomic bomb, right?
 
 [01:35:23] Charles Shults III:  
 By well, yes, very much so.
@@ -1948,10 +1954,16 @@ And that would be a useful and economical method of getting things off the plane
 But over time.
 
 [02:44:09] Charles Shults III:  
-Over time, yes, you would replace those panels. But understand, you're manufacturing them and putting them in right there, and your material can all be recycled.
+Over time, yes, you would replace those panels. But understand, you're manufacturing them and putting them in right there.
 
-[02:44:20] Art Bell:  
-It is. I just, I you know, I've tried to shoot, and other than Sunstroke and you know, imagination, imaginings like that, I see no downside to this,
+[02:44:18] Art Bell:  
+Mm-hmm.
+
+[02:44:19] Charles Shults III:  
+And your material can all be recycled. So there's no big loss.
+
+[02:44:23] Art Bell:  
+I just, I you know, I've tried to shoot, and other than Sunstroke and you know, imagination, imaginings like that, I see no downside to this,
 
 [02:44:32] Charles Shults III:  
 And nor do I. It's an amazing technology, and it should be in force right now.

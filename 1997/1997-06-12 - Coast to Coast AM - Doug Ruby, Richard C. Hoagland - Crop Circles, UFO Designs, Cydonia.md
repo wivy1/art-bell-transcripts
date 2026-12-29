@@ -433,10 +433,10 @@ It does. What you got to understand here is when we're talking about these model
 All right, Doug, I want to ask you first of all if you can send me that video.
 
 [00:53:45] Doug Ruby:  
-Yeah, yeah.
+Yeah, no problem.
 
-[00:53:47] Art Bell:  
-I can give you a. Do you have an address? Did I give you my address earlier?
+[00:53:46] Art Bell:  
+Yeah. I can give you a- Do you have an address? Did I give you my address earlier?
 
 [00:53:54] Doug Ruby:  
 No, we can.
@@ -963,7 +963,13 @@ All right. Trust me when I tell you, we've got a lot of really heavy-duty comput
 I can also tell you this, and that, when Fred, who is my CAD man, who did all the diagrams in the book, as we went through these, and of course they're all in color on the screen, assigned colors. We just went, and the Christmas of it, we just went. You know, this stuff was intended to be in the computer. There is no doubt about that. And from, it's just something we, of course, we can't do with a book, but you could definitely, you know, the software is out there to spin them on the screen. We've already done that, but we don't, we can't put out anything where we can get off to a good enough speed.
 
 [01:46:50] Art Bell:  
-Doug, are we on a timeline? You know, that that fax that we got a little earlier. In other words, we're supposed to some sort of cosmic IQ test. I have written a book myself called The Quickening, and it suggests that human events, all areas of them, politics, social, economic, environmental, everything is beginning to speed up at an exponential rate, and I can feel in every part of my being that we are headed toward an event. Yeah. You know, I'm not a prophet, so I don't know what that event is. But I just know that we are speeding our way toward an event.
+Doug, are we on a timeline? You know, that that fax that we got a little earlier. In other words, we're supposed to some sort of cosmic IQ test. I have written a book myself called The Quickening, and it suggests that human events, all areas of them, politics, social, economic, environmental, everything is beginning to speed up at an exponential rate, and I can feel in every part of my being that we are headed toward an event.
+
+[01:47:25] Doug Ruby:  
+Yeah.
+
+[01:47:25] Art Bell:  
+You know, I'm not a prophet, so I don't know what that event is. But I just know that we are speeding our way toward an event.
 
 [01:47:35] Doug Ruby:  
 Yes.
@@ -2595,7 +2601,13 @@ Hi, Jim.
 I was watching your studio cam, and I saw behind you. It looked like a Commodore computer.
 
 [03:23:53] Art Bell:  
-As a matter of fact, there is one there, and my intent for that Commodore. Well, for one thing, if you look back there, you will see the Commodore monitor. Yeah. It's one of the best old monitors in the world, and the Commodore computer is presently doing absolutely nothing. But I had planned to use it for ham radio packet, and that's why I'm holding on to it. But otherwise, it is sitting there gathering dust.
+As a matter of fact, there is one there, and my intent for that Commodore. Well, for one thing, if you look back there, you will see the Commodore monitor.
+
+[03:24:05] Caller 27 (Jim):  
+Yeah.
+
+[03:24:05] Art Bell:  
+It's one of the best old monitors in the world, and the Commodore computer is presently doing absolutely nothing. But I had planned to use it for ham radio packet, and that's why I'm holding on to it. But otherwise, it is sitting there gathering dust.
 
 [03:24:23] Caller 27 (Jim):  
 All right, I'm old Commodore fan. Have bunch of them laying around.

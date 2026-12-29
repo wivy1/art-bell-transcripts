@@ -368,7 +368,7 @@ I'm not entirely sure. I think the main purpose is to see if it can be located a
 Suppose it is, though. Then what?
 
 [00:35:37] Caller 5 (Zach):  
-Well, what would you do when you reach a place like Mel's Hole? I-
+Well, what- what would you do when you- when you reach a place like Mel's Hole? I- I-
 
 [00:35:41] Art Bell:  
 I don't know. Probably what Mel did, and he was- he, you know, put a weight on something and lowered it as far as he could, trying to figure out if there really was a bottom. That's the test you would do, I would think. What else? Maybe throw a rock. I don't know.

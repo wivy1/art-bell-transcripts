@@ -400,7 +400,19 @@ Of course, the government knows it as well, and I think this is why they are mov
 Many, many, many.
 
 [00:49:18] Don McAlvany:  
-The federal detention centers which are now popping up, and I'm getting pictures of these sightings of foreign military equipment, whole of it. Some of it Russian, East German, UN, and so forth.
+The federal detention centers which are now popping up, and I'm getting pictures of these sightings of foreign military equipment, whole trainloads of it.
+
+[00:49:30] Art Bell:  
+Yeah.
+
+[00:49:30] Don McAlvany:  
+Some of it Russian, East German,
+
+[00:49:32] Art Bell:  
+Yeah.
+
+[00:49:32] Don McAlvany:  
+UN, and so forth.
 
 [00:49:33] Art Bell:  
 Yeah, I've got the pictures.

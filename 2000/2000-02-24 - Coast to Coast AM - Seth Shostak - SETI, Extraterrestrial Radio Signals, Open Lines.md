@@ -2839,7 +2839,7 @@ What was that?
 I think that was over in the telescope control here around the corner. Yeah, it has something to do with the telescope drive here. The operators, I, I could go up and look, but I'd have to leave the-
 
 [03:12:31] Art Bell:  
-No, no, no, no. That's right.
+No, no, no, no, no. That's all right.
 
 [03:12:33] Seth Shostak:  
 Nothing, nothing fell through the roof.
@@ -2863,7 +2863,7 @@ Okay.
 Yeah, I was wondering. What about just dimensional changes? What What about if you're sending, we're sending signals and trying to receive signals in our dimension? What if they do not live or exist in our dimension?
 
 [03:13:02] Art Bell:  
-All right. Well, that's-
+All right. Well, that's a-
 
 [03:13:02] Caller 9:  
 Are we going to have to open a door? Try to learn how to open a door.

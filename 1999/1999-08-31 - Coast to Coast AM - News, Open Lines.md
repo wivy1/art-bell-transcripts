@@ -598,10 +598,22 @@ Is that a chemtrail will begin with the X as you just talked about, and then-
 The two are right next to each other.
 
 [00:25:08] Art Bell:  
-Yeah, and that's right. And then it will kind of coalesce into a light cloud bank or what looks like a light cloud bank over time. Did that happen?
+Yeah, and that's right. And then it will kind of coalesce into a light cloud bank or what looks like a light cloud bank over time.
+
+[00:25:16] Caller 9 (Jean):  
+Mm-hmm.
+
+[00:25:17] Art Bell:  
+Did that happen?
 
 [00:25:18] Caller 9 (Jean):  
-Right. Exactly. I just noticed that, and if there's anyone in our area, the Rock Island, Moline, Illinois area-
+Right. Exactly.
+
+[00:25:20] Art Bell:  
+Mm-hmm.
+
+[00:25:21] Caller 9 (Jean):  
+I just noticed that, and if there's anyone in our area, the Rock Island, Moline, Illinois area-
 
 [00:25:27] Art Bell:  
 Can I ask you a question?

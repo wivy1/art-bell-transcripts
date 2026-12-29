@@ -2159,8 +2159,14 @@ Yeah, Art. About 10 years ago, I referenced a book because it was a clinical stu
 [02:49:14] Art Bell:  
 Yes, sir.
 
+[02:49:15] Brad Steiger:  
+Mm-hmm.
+
+[02:49:15] Art Bell:  
+Yes, sir.
+
 [02:49:15] Caller 4:  
-Yes, sir. I wonder if Brad ever crossed that book. It was a study of 2,000 individuals, about half in this country and Canada, about half in India, I think.
+And I wonder if Brad ever crossed that book. It was a study of 2,000 individuals, about half in this country and Canada, about half in India, I think.
 
 [02:49:26] Brad Steiger:  
 Right. I quoted it in one of my books, sir. And Karlis Osis, of course, did some fabulous early research in it.

@@ -479,7 +479,13 @@ Well, yes. You know what? I get a lot of psychiatrists and psychologists here, a
 Absolutely. What about you, Star? Have you had moments of when you wondered about yourself?
 
 [00:38:15] Star Johnsen-Moser:  
-Well, certainly, because when you're dealing with the unseen forces and the supernatural, what we call supernatural occurrences, of course you're going to wonder about what is real.
+Well, certainly, because when you're dealing with the unseen forces-
+
+[00:38:21] Art Bell:  
+Yes.
+
+[00:38:21] Star Johnsen-Moser:  
+And the supernatural, what we call supernatural occurrences, of course you're going to wonder about what is real.
 
 [00:38:33] Art Bell:  
 Yes.

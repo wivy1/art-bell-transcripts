@@ -2300,10 +2300,10 @@ Yes, or blood sausage.
 Great, oh, great, a blood sausage. Well, is there anything else critical that we should know?
 
 [02:19:18] Caller 20:  
-I wish you would have. I wish people would have came to the press conference. All I want you to know that the media.
+Well, I wish you would have. I wish people would have came to the press conference. All I want you to know that the media-
 
 [02:19:23] Art Bell:  
-Why did you now? That's a good question. Why did you want to hold a press conference? Why did you want to go public? What was your motive?
+Why did you- Now that's a good question. Why did you want to hold a press conference? Why did you want to go public? What was your motive?
 
 [02:19:30] Caller 20:  
 Because of the youth of today, your term the quickening is very on target.

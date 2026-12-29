@@ -755,7 +755,13 @@ And I was, I'm security out there, and I looked up. I was outside, looked up at 
 Right.
 
 [00:38:23] Caller 7:  
-And it was the most, it was huge, spectacular. It was making a turn.
+And it was the most, it was huge.
+
+[00:38:26] Art Bell:  
+Spectacular. Yes.
+
+[00:38:27] Caller 7:  
+It was making a turn.
 
 [00:38:29] Art Bell:  
 Well, you know, until you've seen something like that, you'll have one attitude. After you've seen something like that, you're never going to be the same again.

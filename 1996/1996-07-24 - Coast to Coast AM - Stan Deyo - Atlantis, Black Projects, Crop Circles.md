@@ -197,7 +197,13 @@ Oh.
 And so I only hear sporadic little bursts of it and it's gone. What are you talking about tonight?
 
 [00:24:28] Art Bell:  
-Oh well, all kinds of things. You know, flight eight hundred, of course, is big news back here, and they just recovered the black boxes. So that's big news. Yeah. Well, I don't know. We're talking about all kinds of things, Stan. What's on your mind? What's going on down there?
+Oh well, all kinds of things. You know, flight eight hundred, of course, is big news back here, and they just recovered the black boxes. So that's big news.
+
+[00:24:36] Stan Deyo:  
+Yeah.
+
+[00:24:38] Art Bell:  
+Well, I don't know. We're talking about all kinds of things, Stan. What's on your mind? What's going on down there?
 
 [00:24:42] Stan Deyo:  
 Well, somebody emailed me and said you were talking. I guess, earlier this week or late last week about Atlantis and stuff again. Is that right?
@@ -1365,7 +1371,13 @@ I have heard it mentioned. The whether I, well, I don't know. It's something out
 In theory, it's sort of like a- they think it might be like a cosmic reset switch.
 
 [01:32:54] Stan Deyo:  
-Yeah, that. How can I argue the point? I don't know. I don't have information to counter that. All I can say is I've listened to it, and I've wondered myself. Certainly, there are ancient writing that do speak of changes that will occur in time. Even as we get closer to the end of this age, things will appear to be quick quicker. I mean, just like Art says, the quickening. Even the biblical account says it's like a woman in childbirth getting toward the end. Things go faster and faster. And some of the Aboriginal dances and the American Indian dances of prophecy get faster and faster tempos toward the end of the dance for this time, indicating the speeding up of things, the quickening.
+Yeah.
+
+[01:32:54] Caller 19 (Jim):  
+And that if the government-
+
+[01:32:55] Stan Deyo:  
+How can I argue the point? I don't know. I don't have information to counter that. All I can say is I've listened to it, and I've wondered myself. Certainly, there are ancient writing that do speak of changes that will occur in time. Even as we get closer to the end of this age, things will appear to be quick quicker. I mean, just like Art says, the quickening. Even the biblical account says it's like a woman in childbirth getting toward the end. Things go faster and faster. And some of the Aboriginal dances and the American Indian dances of prophecy get faster and faster tempos toward the end of the dance for this time, indicating the speeding up of things, the quickening.
 
 [01:33:35] Caller 19 (Jim):  
 Right.

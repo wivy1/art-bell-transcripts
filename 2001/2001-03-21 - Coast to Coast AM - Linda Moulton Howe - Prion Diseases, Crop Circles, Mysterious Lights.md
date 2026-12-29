@@ -857,7 +857,7 @@ All right, there's a link on my website, folks. All you do is go to program toni
 And when you get there, click on Real X-Files.
 
 [01:27:55] Art Bell:  
-Real X-Files. Oh, okay. Here it is. I'm clicking on it as we speak. Yes.
+Real X- Oh, okay. Here it is. I'm clicking on it as we speak. Yes.
 
 [01:27:59] Linda Moulton Howe:  
 And the first story. Don't go to the top one, which I'll get to in a second. Go to “Mysterious Clouds of Light in English Crop Formation.”
@@ -1568,10 +1568,16 @@ Sure, all right. West of the Rockies, you're on the air with Linda Moulton Howe.
 Hi, this is Anthony in Fairbanks.
 
 [02:44:27] Art Bell:  
-Fairbanks, Alaska. Yes, Anthony. How you doing? Hi.
+Fairbanks, Alaska. Yes,
+
+[02:44:29] Caller 11 (Anthony):  
+Yes.
+
+[02:44:29] Art Bell:  
+Anthony. How you doing?
 
 [02:44:31] Caller 11 (Anthony):  
-Yes, I had a question. I heard a while some time ago, and in stories about crop circles and investigators, that some people, when they've spent time inside of crop circles, have later gone on and had what could be described as paranormal activity that seems to follow them home. Is that- was that- did that ever really happen, or was that just rumors? Or-
+Hi. Yes, I had a question. I heard a while some time ago, and in stories about crop circles and investigators, that some people, when they've spent time inside of crop circles, have later gone on and had what could be described as paranormal activity that seems to follow them home. Is that- was that- did that ever really happen, or was that just rumors? Or-
 
 [02:44:50] Linda Moulton Howe:  
 There is such a wide spectrum of human emotion and mental thoughts and what people describe as their ability to even see more around them, meaning frequencies, that it's hard to know from person to person. I had a very strange and interesting experience in the summer of 2000 of being out on an experiment with Ed and Chris Sherwood specifically to flash camera flashes at the center of a formation, and then, meaning taking photos while we did the flashes to see if we would get pictures of any of these translucent spheres, of which I show several dozen in the book, and it's not clear exactly what these translucent spheres are that show up in so many of the photographs from crop formations, Dr. Levengood, the biophysicist in Michigan, thinks that it's related to plasmas. What is provoking the plasmas is unclear. It would have to be, I guess, in the category of a low-energy plasma, and there's controversy about that.

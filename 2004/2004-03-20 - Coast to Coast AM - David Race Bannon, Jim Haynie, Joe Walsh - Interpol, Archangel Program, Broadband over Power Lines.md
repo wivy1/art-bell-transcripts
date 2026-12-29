@@ -257,7 +257,13 @@ Absolutely.
 Sure, Joe. You've been a ham what all your life?
 
 [00:39:03] Joe Walsh:  
-I've been a ham since 1960. And nothing but made my life vastly improve the quality of my life. I have a little bit of background in electronics, and I just absolutely I know that this is not going to work.
+I've been a ham since 1960.
+
+[00:39:06] Art Bell:  
+And-
+
+[00:39:06] Joe Walsh:  
+Nothing but made my life- vastly improved the quality of my life. I have a little bit of background in electronics, and I just absolutely I know that this is not going to work.
 
 [00:39:21] Art Bell:  
 Can you contemplate the end of your hobby?
@@ -1058,7 +1064,13 @@ A qualified interrogator will get every bit of information they want out of you.
 Uh-huh. Our enemies certainly are not bothered at all by resorting to torture. So, you know, I guess you have to ask: Should we be restricted and not able to use that method to extract information? On the one hand, when on the other hand, it could mean hundreds, thousands, even millions of American lives.
 
 [01:54:31] David Race Bannon:  
-An excellent question, and from my experience, Art, I'll give you one example. It's in the first chapter of my book. As a matter of fact, we tracked a producer of child pornography to London. I was assigned to track this individual and extract as much information as possible. And this was the type of guy who would buy and sell children across international lines. Over the course of three hours, when this individual was tortured, the information we received opened up a network that led to either the apprehension or elimination of literally hundreds of individuals all across the world. My subsequent assignments for months after that were after the individuals that he had named within his network in New York, in Seoul, South Korea, in Thailand, and all across the globe: Berlin, Ghana, etc. So, in that particular case, torture supplied us with the information that helped save the lives of thousands of children.
+An excellent question, and
+
+[01:54:33] Art Bell:  
+Mm-hmm.
+
+[01:54:33] David Race Bannon:  
+from my experience, Art, I'll give you one example. It's in the first chapter of my book. As a matter of fact, we tracked a producer of child pornography to London. I was assigned to track this individual and extract as much information as possible. And this was the type of guy who would buy and sell children across international lines. Over the course of three hours, when this individual was tortured, the information we received opened up a network that led to either the apprehension or elimination of literally hundreds of individuals all across the world. My subsequent assignments for months after that were after the individuals that he had named within his network in New York, in Seoul, South Korea, in Thailand, and all across the globe: Berlin, Ghana, etc. So, in that particular case, torture supplied us with the information that helped save the lives of thousands of children.
 
 [01:55:45] Art Bell:  
 So it's politically really easy to be against torture just because it's torture.

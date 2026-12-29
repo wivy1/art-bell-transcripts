@@ -3034,7 +3034,7 @@ And so I couldn't get through. So I finally got through when it was eleven.
 When it begins to get like that, it's really strange. All circuits are busy going from here to there, but they can still manage to get out from there to here.
 
 [02:56:56] Caller 24 (Diana):  
-Right. Exactly, and I remember I'm telling you when, when Hurricane Hugo came by, it's a very strange feeling to be on a little island and be totally isolated, because we didn't have at, you know, at our house where I was living, we didn't have electricity for almost three months after that, so we never got to see TV or anything, and it was very hard living you know after that because you know you just totally cut off from the world you know and it's very strange feeling. And WSTA stayed right on the air as long as they could, and everybody that had you know battery-operated radios, that was the only kind of communication to find out what was-
+Right. Exactly, and I remember I'm telling you when, when Hurricane Hugo came by, it's a very strange feeling to be on a little island and be totally isolated, because we didn't have at, you know, at our house where I was living, we didn't have electricity for almost three months after that, so we never got to see TV or anything, and it was very hard living you know after that because you know you just totally cut off from the world you know and it's very strange feeling. And WSTA stayed right on the air as long as they could, and everybody that had you know battery-operated radios, that was the only kind of communication to find out what was happening.
 
 [02:57:37] Art Bell:  
 That's what I, I, uh- right. Well, thank you very much.
@@ -3588,7 +3588,7 @@ All right.
 The book that I'm reading is called At Work in the Fields of the Bomb, photographs and text by Robert Del Tredici, spelled T-R-E.
 
 [03:15:24] Art Bell:  
-All right. Give all this to me online, please. Thank you. And I'll pursue it. I'm glad to pursue it. The only thing is, people are suggesting, well, I was a radiation victim. As far as I know, there is no in present generation terms there is no radiation that would affect the growing of additional digits on fingers and feet. So. I understand your reference, but I don't connect it in my mind to radiation. That would be a generation or two down line. You might get that kind of an effect. Who knows? I'm no expert, but not not you might even get damage of that kind. But I assure you, it would not cause the growth of extra digits. East of the Rockies, you're on the air. Hello.
+All right, all right. Give all this to me online, please. Thank you. And I'll pursue it. I'm glad to pursue it. The only thing is, people are suggesting, well, I was a radiation victim. As far as I know, there is no in present generation terms there is no radiation that would affect the growing of additional digits on fingers and feet. So. I understand your reference, but I don't connect it in my mind to radiation. That would be a generation or two down line. You might get that kind of an effect. Who knows? I'm no expert, but not not you might even get damage of that kind. But I assure you, it would not cause the growth of extra digits. East of the Rockies, you're on the air. Hello.
 
 [03:16:14] Caller 30:  
 Yeah, all right. About the 25th time the phone rang, finally picked up.

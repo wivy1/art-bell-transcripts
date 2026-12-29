@@ -140,7 +140,19 @@ And I said, you know, Richard, I can bring you on the air, but it's not going to
 Yeah.
 
 [00:12:22] Art Bell:  
-That quoted her as saying they were flares. Yeah. Now I remember the early reports of flares in the press. So anyway, continue.
+That quoted her as saying they were flares.
+
+[00:12:25] Jim Dilettoso:  
+Yeah.
+
+[00:12:25] Art Bell:  
+Now I remember the early reports of flares
+
+[00:12:28] Jim Dilettoso:  
+Yeah.
+
+[00:12:28] Art Bell:  
+in the press. So anyway, continue, please.
 
 [00:12:31] Jim Dilettoso:  
 Right. Well, what the actual press story says is that the names are by name. Says that she denied that they had launched flares, but she said that one of their helicopter pilots had said he had seen flares. That was as official as it ever was.
@@ -554,16 +566,34 @@ Yes, that's correct.
 Okay. I said, well, okay. Ah, where did the flares come from? Your response was the Arizona National Guard, correct?
 
 [00:49:24] Caller 1 (Richard Motzer):  
-The Air National Guard put out a an AP press release. They did not. Jim. Give me the courtesy to because I have the paper right in front.
+The Air National Guard put out a an AP press release-
+
+[00:49:28] Jim Dilettoso:  
+They did not.
+
+[00:49:30] Caller 1 (Richard Motzer):  
+Jim, give me the courtesy to- because I have the paper right in front of me.
 
 [00:49:33] Jim Dilettoso:  
 No, you have a newspaper, Richard.
 
 [00:49:34] Caller 1 (Richard Motzer):  
-I have not misled.
+I have an AP-
+
+[00:49:35] Jim Dilettoso:  
+You do not mislead the-
+
+[00:49:36] Caller 1 (Richard Motzer):  
+I have-
 
 [00:49:37] Jim Dilettoso:  
-You were misleading the people that are listening on the radio. You were paraphrasing.
+You are, you are misleading the people that are listening on the radio.
+
+[00:49:37] Caller 1 (Richard Motzer):  
+Jim, please, Jim. I'll stop and I'll wait for you, Jim.
+
+[00:49:40] Jim Dilettoso:  
+You are paraphrasing.
 
 [00:49:42] Art Bell:  
 Okay, gentlemen, hold it. There were many early reports from the military that yes, they were flares. Many early reports. I read them. Yeah, and they were in the newspaper. They were in the media.
@@ -830,7 +860,19 @@ Gentlemen, this is deteriorating to something really silly.
 No, it's getting an honesty in what the real agenda is.
 
 [01:04:56] Jim Dilettoso:  
-Okay, then my turn to talk. So we can stop this. All right, good. I have never done this for money, ever. I have never taken money for any television program or anything, any research I have ever done. When someone comes to me and proposes that a movie can be made, and I listen and I sit there and listen because that's part of what we do. Is we are very involved in major Hollywood projects, and everyone knows that. There's a parade to my office every day. I sit and listen. That does not mean that I am participating or have any designs or any reason to make a movie. If I wanted to make a movie, I just say I would have gotten involved with something, anything, with the Billy Meier case or any other case. This is not even remotely close to why I would be involved with this. And anyone that's close to this and knows me knows this for a fact. It's not why I do it.
+Okay, then my turn to talk.
+
+[01:04:58] Caller 1 (Richard Motzer):  
+Go ahead, sir.
+
+[01:04:58] Jim Dilettoso:  
+So we can stop this.
+
+[01:04:59] Art Bell:  
+All right, good.
+
+[01:05:00] Jim Dilettoso:  
+I have never done this for money, ever. I have never taken money for any television program or anything, any research I have ever done. When someone comes to me and proposes that a movie can be made, and I listen and I sit there and listen because that's part of what we do. Is we are very involved in major Hollywood projects, and everyone knows that. There's a parade to my office every day. I sit and listen. That does not mean that I am participating or have any designs or any reason to make a movie. If I wanted to make a movie, I just say I would have gotten involved with something, anything, with the Billy Meier case or any other case. This is not even remotely close to why I would be involved with this. And anyone that's close to this and knows me knows this for a fact. It's not why I do it.
 
 [01:05:55] Art Bell:  
 Richard's allegation is that you are making the ten o'clock footage UFO footage, so that you can make a movie deal.

@@ -164,7 +164,13 @@ I was an official representative at the International Telecommunication Union In
 Exactly. So, So that somebody who would intentionally go inflict interference, for example, let's say on a military frequency, would get the civilian version of court martial, right?
 
 [00:07:41] Wayne Green:  
-Yes. And deservedly they should if they get caught.
+Yes.
+
+[00:07:42] Art Bell:  
+And, and deservedly-
+
+[00:07:43] Wayne Green:  
+They should if they get caught, yes.
 
 [00:07:45] Art Bell:  
 And deservedly so, correct?
@@ -725,10 +731,10 @@ I am.
 Pardon me, that's the wrong word of our school system, because we have the lowest, the dumbest, most ignorant graduates of our schools of any country in the organized world.
 
 [00:45:36] Art Bell:  
-And
+Mm-hmm.
 
 [00:45:37] Wayne Green:  
-But we make up for it by having it be by far the most expensive school system. So, at any rate,
+And, uh, but we make up for it by having it be by far the most expensive school system. So, at any rate,
 
 [00:45:46] Art Bell:  
 There are a lot of people who think the entire educational system, school system, whatever, across country ought to be torn down and redone.
@@ -1231,10 +1237,10 @@ Oh, I didn't say it was hopeless. I just said we're going to go on to whatever i
 Well, I obviously.
 
 [01:17:56] Art Bell:  
-Yeah, obviously. I that's right. Absolutely right.
+Yeah, obviously. I that's right. Absolutely right. Obviously.
 
 [01:18:00] Wayne Green:  
-Obviously, you see, unfortunately, this is self-sustaining because the school system makes it so that we do not have the adventures, the guts to go out and make the changes that need to be changed.
+I'm- I- you see, unfortunately, this is self-sustaining because the school system makes it so that we do not have the adventures, the guts to go out and make the changes that need to be changed.
 
 [01:18:13] Art Bell:  
 All right, hold it right there. Where's the top of the hour? We'll be right back. Relax.

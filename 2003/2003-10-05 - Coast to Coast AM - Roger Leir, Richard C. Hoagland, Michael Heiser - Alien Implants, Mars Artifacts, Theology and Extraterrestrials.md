@@ -458,7 +458,7 @@ About 15%.
 So you're suggesting you you do believe that 15% of the totality of the population is implanted.
 
 [00:36:22] Roger Leir:  
-To the totalitarian of the abductee
+To the totalitarian of the abductee population.
 
 [00:36:28] Art Bell:  
 Of those who have claimed abduction.
@@ -515,7 +515,13 @@ And was it moving after you got it?
 No.
 
 [00:39:30] Art Bell:  
-No. So I guess all of this is going to remain very mysterious and unsettling until we can. I don't know how we move forward in this area, how we learn anything, but we've got to. It's too interesting. Where do you go? That's I guess the good question. Where where does your research go now?
+No. So I guess all of this is going to remain very mysterious and unsettling until we can. I don't know how we move forward in this area, how we learn anything, but we've got to. It's too interesting.
+
+[00:39:50] Roger Leir:  
+Well-
+
+[00:39:50] Art Bell:  
+Where, where do you go? That's I guess the good question. Where where does your research go now?
 
 [00:39:54] Roger Leir:  
 Well, we've got to raise the necessary funds so that we can keep the fires of scientific research going in the manner that we did with the Claw. The Claw should be a really good example of how academic science can be applied to phenomenology, ufology, or any other field that you want to investigate.
@@ -2800,19 +2806,31 @@ I think that the Christian community needs to be exposed again to what Richard's
 Yes, it's the non-negotiables.
 
 [02:34:47] Michael Heiser:  
-That doesn't the fact that there is a non-negotiable does not damage the pursuit of what Richard is trying to do. In other words, does everyone have to agree 100% with Richard C. Hoagland?
+That doesn't the fact that there is a non-negotiable does not damage the pursuit of what Richard is trying to do. In other words, does everyone have to agree 100% with Richard Hoagland?
 
 [02:35:01] Art Bell:  
-No,
+No, but-
 
 [02:35:02] Michael Heiser:  
-But to say yes. No, the the are onto something, and this matters.
+To, to, to say yes.
+
+[02:35:03] Art Bell:  
+No, the, the lar-
+
+[02:35:04] Michael Heiser:  
+You're onto something,
+
+[02:35:05] Art Bell:  
+Yes.
+
+[02:35:05] Michael Heiser:  
+And this matters.
 
 [02:35:06] Art Bell:  
-But the larger issue here is not whether Richard is precisely right or wrong. It's even a larger issue. It's well, there probably are aliens, and if their presence-if...
+But the larger issue here is not whether Richard is precisely right or wrong. It's even a larger issue. It's well, there probably are aliens, and if their presence-
 
-[02:35:19] Michael Heiser:  
-It didn't bother Aquinas, it shouldn't bother us. People just need to go back. They need to start thinking about their theology again.
+[02:35:18] Michael Heiser:  
+Yeah. If it, if it didn't bother Aquinas, it shouldn't bother us. People just need to go back. They need to start thinking about their theology again.
 
 [02:35:28] Art Bell:  
 But what if, you know, I mean, the panel has to deal with what if we run head on into a non-negotiable.
