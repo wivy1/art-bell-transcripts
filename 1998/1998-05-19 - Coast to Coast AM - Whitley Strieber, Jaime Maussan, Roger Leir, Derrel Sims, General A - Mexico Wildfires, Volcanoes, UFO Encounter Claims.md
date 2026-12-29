@@ -333,7 +333,13 @@ All right, Whitley. Thank you.
 Thank you, sir.
 
 [00:39:35] Art Bell:  
-Take care. Always. Take care, my friend. That's Whitley Strieber, author of Communion and so many other books. He's got a brand new book. If you'd like to see him, I just told you where and how and all the rest of it. A four-state network of health officials is investigating. This comes from KNBC, Channel 4 in LA, is investigating more than 100 cases of what's being called X-file type illnesses. Apparently healthy people suddenly suffer fatal or near fatal illness due to unknown causes. Researchers say the studies may also prepare state health officials in determining if sudden outbreaks of curious illnesses are the work or could be the work of bioterrorists. I'm Art Bell and this is Coast to Coast AM.
+Take, take care.
+
+[00:39:36] Whitley Strieber:  
+Great as always.
+
+[00:39:36] Art Bell:  
+Take care, my friend. That's Whitley Strieber, author of Communion and so many other books. He's got a brand new book. If you'd like to see him, I just told you where and how and all the rest of it. A four-state network of health officials is investigating. This comes from KNBC, Channel 4 in LA, is investigating more than 100 cases of what's being called X-file type illnesses. Apparently healthy people suddenly suffer fatal or near fatal illness due to unknown causes. Researchers say the studies may also prepare state health officials in determining if sudden outbreaks of curious illnesses are the work or could be the work of bioterrorists. I'm Art Bell and this is Coast to Coast AM.
 
 [00:41:55] Art Bell:  
 Back from Alaska, back from Vancouver, my affiliate CFUN, where we did Dreamland. A few photographs on the website right now. If you want to take a look at where I was, studios of CFUN, manager of CFUN, whatever I could sort of snap. And we're going to get more up in the next few days, but we've got photographs up there right now. We've got a very, very, very important statement about Dr. Zahi Hawass. The statement made by John Anthony West and Graham Hancock for all of you to read. The Radio Ink magazine cover is up there. The New York Times article is up there. A lot of things on the website for you to see this night at `www.artbell.com`. Coming up in a moment, a most unusual program. We are going to have a general class officer who will be, for obvious reasons, disguising his voice with a voice changer. We will have Dr. Roger Leir. We will have Derrel Sims, a 30-year ufologist, ex-CIA, and of course Dr. Leir, who has removed implants. And I'm sure you are familiar. I hope you are with these gentlemen by now. And again, a general class officer who we will, for purposes of anonymity, simply call General A. In the last hour, we heard from Whitley Strieber and Jaime Maussan, the 60 Minutes anchor in Mexico, who said the fires in Mexico are being fueled not only by El Nino, but by underground volcanism as well, and several volcanoes are getting ready to let go in Mexico. So there is an awful lot going on. All right, here we go. Let's bring on Dr. Roger Leir, who has been on this program now a number of times, and Derrel Sims. Derrel is having a family emergency and may or may not have to leave us at some point during the broadcast. Derrel, how's it going?
@@ -834,7 +840,7 @@ Yeah.
 So is there a program of intentional slow information being leaked out through people like yourself to make
 
 [01:33:24] General A:  
-Answer that with one word? Possibly. You hit it right on the head on it.
+Let me answer that with one word. Possibly. You hit it right on the head, Art.
 
 [01:33:35] Art Bell:  
 Even with all of this said and your relationship over 30 years with Dr. Leir and your respect for my program, there still has got to be some sort of threat to your career. Otherwise, you could give us your name, and you wouldn't have to use a voice changer, and you could just say what you were going to say. Say, "I'm authorized to say the following."
@@ -891,7 +897,13 @@ All right. Would you please describe what you saw, Mausi? Where, where, where ar
 I'm in Modesto.
 
 [01:40:18] Art Bell:  
-Modesto. Yes. Uh huh. Where were you when you saw this?
+Modesto.
+
+[01:40:18] Caller 1 (Mausi):  
+Yes.
+
+[01:40:19] Art Bell:  
+Uh huh. Where were you when you saw this?
 
 [01:40:21] Caller 1 (Mausi):  
 Well, my wife and I were coming back from L.A., going up the mountain, and from what I understand is, Roger Leir was going down the mountain, going, I believe south, because he said the object was about 800 to 1,000 feet above him. As we came up the hill, it's exactly as he said. In an instant, it just turned into daytime. The entire field of view, front to back, left to right, was completely illuminated, and an object flew directly over us.

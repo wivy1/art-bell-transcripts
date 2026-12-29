@@ -344,7 +344,19 @@ Oh, wait! One more thing. You were asking about Ed Dames.
 Yeah.
 
 [00:36:28] Art Bell:  
-With respect to the Chandra Levy case. Yes. Do I want to ask you a question? Do you find it at all odd that her remains?
+With respect to the Chandra Levy case.
+
+[00:36:30] Caller 6:  
+Yes, uh-huh.
+
+[00:36:31] Art Bell:  
+Do- I want to ask you a question. Do you find it at all odd
+
+[00:36:37] Caller 6:  
+Well-
+
+[00:36:37] Art Bell:  
+That her remains-
 
 [00:36:38] Caller 6:  
 Yes, I do. I just somehow feel that you know he said that her body was thrown in the Potomac River.

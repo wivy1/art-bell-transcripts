@@ -572,7 +572,13 @@ No. When I was a kid, I made a lot of rockets, Brian.
 Oh, okay, yeah, in CO2 cartridges.
 
 [00:49:20] Art Bell:  
-I use well, no, I made scale models of out of cardboard and then metal. More, they were more bombs than rockets, Brian. But I used Ohio Blue Tip matches as fuel. It's all I could figure out. So I would break off millions these little suckers, right? And then cram them down into the body of the rocket. The cramming part with Ohio Blue Tip matches, the cramming part is the danger part. Yep. And I eradicated actually a whole side of my mom's rug in a room. So I, you know, I dabbled a little bit, but you, you're going for the real thing, Brian. We need some history.
+I use well, no, I made scale models of out of cardboard and then metal. More, they were more bombs than rockets, Brian. But I used Ohio Blue Tip matches as fuel. It's all I could figure out. So I would break off millions these little suckers, right? And then cram them down into the body of the rocket. The cramming part with Ohio Blue Tip matches, the cramming part is the danger part.
+
+[00:49:43] Brian Walker:  
+Yep.
+
+[00:49:44] Art Bell:  
+And I eradicated actually a whole side of my mom's rug in a room. So I, you know, I dabbled a little bit, but you, you're going for the real thing, Brian. We need some history.
 
 [00:50:00] Brian Walker:  
 Sure,
@@ -1688,7 +1694,13 @@ Yeah, they wouldn't care. You'd just pay a certain amount of money to a certain 
 Yeah, or I tow it out, tow it offshore on a barge. So there's a lot of other options. I do want to launch from my home soil.
 
 [01:53:11] Art Bell:  
-I hear you. That's the way to do it. Yeah. I mean, first of all, you really live in the right place anyway.
+I hear you. That's the way to do it.
+
+[01:53:13] Brian Walker:  
+Yeah, 'cause-
+
+[01:53:13] Art Bell:  
+I mean, first of all, you really live in the right place anyway.
 
 [01:53:16] Brian Walker:  
 Yeah, the place that I want to launch from is a very, very remote section of the southeast corner of Oregon.

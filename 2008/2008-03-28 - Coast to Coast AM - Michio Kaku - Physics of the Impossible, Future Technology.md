@@ -1138,7 +1138,13 @@ Wow. I guess after experiencing something like that, you become a real true beli
 I don't know what you believe in. You believe, you have to start asking questions. Yes.
 
 [01:32:09] Michio Kaku:  
-Mm hmm. Yeah. Well, it really does kind of shake you up, you know, when you confront it firsthand. You know, close encounters of the third kind.
+Mm.
+
+[01:32:10] Art Bell:  
+Hmm?
+
+[01:32:10] Michio Kaku:  
+Yeah. Well, it really does kind of shake you up, you know, when you confront it firsthand. You know, close encounters of the third kind.
 
 [01:32:17] Art Bell:  
 Well, okay, so in the world of physics, what could account for that?

@@ -442,7 +442,13 @@ That's right.
 And she refers to, or you refer to that she has done some writing. I don't know if it's books or magazine articles, but I have gone to bookstores and they have no, nothing that she may have written, and I don't know if it is books or if it's
 
 [00:29:26] Art Bell:  
-Many years ago she wrote a book about CB radio. I know that. What else she's authored? I don't know. I'd have to look into it, but I know she wrote a landmark book about CB radio way back when.
+Many years ago she wrote a book about CB radio. I know that.
+
+[00:29:30] Caller 7 (John):  
+Uh-huh.
+
+[00:29:30] Art Bell:  
+Um, what else she's authored? I don't know. I'd have to look into it, but I know she wrote a landmark book about CB radio way back when.
 
 [00:29:38] Caller 7 (John):  
 I see.

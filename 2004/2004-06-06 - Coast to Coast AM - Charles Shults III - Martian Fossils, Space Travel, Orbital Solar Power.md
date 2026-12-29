@@ -257,7 +257,13 @@ I don't know.
 Do you? Are you familiar with the ties that Mr. Moore alleges between the Bush family and the Bin Laden family and the Carlyle Group, and going way, way, way back?
 
 [00:26:00] Art Bell:  
-Well, here we go. I don't know. Maybe there. Maybe there's something to it, but again, just straight out. Let me ask you straight out, sir. Yes. Are you one of the ones who believes that the United States orchestrated the attack or was complicit in the attack against itself?
+Well, here we go. I don't know. Maybe there. Maybe there's something to it, but again, just straight out. Let me ask you straight out, sir.
+
+[00:26:10] Caller 3 (Mike):  
+Yes.
+
+[00:26:11] Art Bell:  
+Are you one of the ones who believes that the United States orchestrated the attack or was complicit in the attack against itself?
 
 [00:26:20] Caller 3 (Mike):  
 I don't know.

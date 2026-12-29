@@ -374,8 +374,11 @@ Yeah, people knew we were coming before the race even. Before we even got to Bor
 [00:24:43] Art Bell:  
 So they were laughing for long before they actually saw you.
 
+[00:24:47] Kalin Olson:  
+Yeah.
+
 [00:24:47] Jennifer LaVoie:  
-Yeah. Oh yeah. And it was kind of it kind of made us mad though. We were like you know hey, you know we're here racing just like you are, and I think a lot of teams were you know chuckling and laughing. I mean, it was like right to our faces.
+Oh yeah. And it was kind of it kind of made us mad though. We were like you know hey, you know we're here racing just like you are, and I think a lot of teams were you know chuckling and laughing. I mean, it was like right to our faces.
 
 [00:25:03] Art Bell:  
 Well, they would probably say with you, but we both know it. We both know. We both know it was at you. We all know.
@@ -609,16 +612,40 @@ We actually we met his brother at one of our promotions. We were playing volleyb
 I take obviously then Playboy sponsored you all into the race, right?
 
 [00:35:23] Jennifer LaVoie:  
-No. No. No. Not really.
+No.
 
-[00:35:26] Kalin Olson:  
-They didn't want the race.
+[00:35:23] Art Bell:  
+No?
 
-[00:35:27] Jennifer LaVoie:  
-No, they were scared for us. They didn't really support us. I mean, they actually didn't even. Yeah. What did you just say, Kalin? That they didn't want us to do the race.
+[00:35:24] Jennifer LaVoie:  
+No.
+
+[00:35:25] Art Bell:  
+No!
+
+[00:35:25] Jennifer LaVoie:  
+No.
+
+[00:35:25] Kalin Olson:  
+Not really. They didn't want us to race.
+
+[00:35:28] Jennifer LaVoie:  
+No.
+
+[00:35:28] Kalin Olson:  
+They were scared for us.
+
+[00:35:28] Jennifer LaVoie:  
+They didn't really support us. I mean, they actually didn't even. Yeah. What did you just say, Kalin? That they didn't want us to do the race?
 
 [00:35:33] Kalin Olson:  
-They didn't want us to do the race. Yeah, they thought it was too dangerous. Yeah.
+They didn't want us to do the race.
+
+[00:35:34] Jennifer LaVoie:  
+Yeah, they thought it was too dangerous.
+
+[00:35:36] Kalin Olson:  
+Yeah.
 
 [00:35:36] Art Bell:  
 I'm with them. My most dangerous thing is I want to hang glide and my wife and my company. Nobody wants me to do it because it's too dangerous. So then how did they react when you did go and who did sponsor you?
@@ -1068,7 +1095,13 @@ They will have visions of somebody dressed in black coming to visit them. A lot 
 Sure.
 
 [01:07:59] Carla Wills-Brandon:  
-That might seem a little bit odd, but the main reason why I decided to go ahead and sit down and put together the book that I put together on this was because my three-year-old son had a deathbed vision. Oh. My father-in-law was passing. He was a hardcore atheist. Hung on till the last breath, he finally did pass in my husband's arms. But about two weeks before he passed, my three-year-old started talking about seeing somebody named Damus. And we'd be driving in the car, and I we live on an island, so I have to go to the mainland to shop a lot. And he would start talking about Damus and let Damus drive, and Damus just sort of became a part of the family. At first, I thought, well, the stress of the family and the stress of the passing of Pop, that's what's going on with my son. Well, I was sitting with a rabbi friend of mine, and I said, "you know, have you ever heard of the term Damus?" And he took out his pen. He's a real historian, and he wrote it out. And first, he wrote it out in Hebrew, and then he translated it into Aramaic. And he said, "Well, one interpretation of that word. Now, that's a very archaic word. I don't know where you're hearing that because it's not commonly used." He said, "One interpretation of that is angel of death." And every hair on the back of my neck stood up.
+That might seem a little bit odd, but the main reason why I decided to go ahead and sit down and put together the book that I put together on this was because my three-year-old son had a deathbed vision.
+
+[01:08:12] Art Bell:  
+Oh.
+
+[01:08:13] Carla Wills-Brandon:  
+My father-in-law was passing. He was a hardcore atheist. Hung on till the last breath, he finally did pass in my husband's arms. But about two weeks before he passed, my three-year-old started talking about seeing somebody named Damus. And we'd be driving in the car, and I we live on an island, so I have to go to the mainland to shop a lot. And he would start talking about Damus and let Damus drive, and Damus just sort of became a part of the family. At first, I thought, well, the stress of the family and the stress of the passing of Pop, that's what's going on with my son. Well, I was sitting with a rabbi friend of mine, and I said, "you know, have you ever heard of the term Damus?" And he took out his pen. He's a real historian, and he wrote it out. And first, he wrote it out in Hebrew, and then he translated it into Aramaic. And he said, "Well, one interpretation of that word. Now, that's a very archaic word. I don't know where you're hearing that because it's not commonly used." He said, "One interpretation of that is angel of death." And every hair on the back of my neck stood up.
 
 [01:09:22] Art Bell:  
 Sure.
@@ -2027,7 +2060,13 @@ All right, back we go to my guest, Dr. Carla Wills-Brandon. Doctor, welcome back
 Well, are you talking about the actual emanation of like the smoke vapor from the person, or the aura?
 
 [02:28:55] Art Bell:  
-Ah, both. Okay. But particularly the first. I mean, if you normally see auras, then it would be interesting to know at the moment of death what change you saw and compare that to what the doctor knows.
+Ah, both.
+
+[02:28:56] Caller 4:  
+Okay.
+
+[02:28:57] Art Bell:  
+But particularly the first. I mean, if you normally see auras, then it would be interesting to know at the moment of death what change you saw and compare that to what the doctor knows.
 
 [02:29:08] Caller 4:  
 Yes. As far as what I've seen, as I said, I've done hospice work for a few years, and I actually was there at time of death for or casting for two people. The first person I was really the person was resting very quietly. They had been pretty much non responsive for quite some time, and this was very, very early in the morning. It was about 2 o'clock, and I was just sitting there watching them breathing. And all of a sudden, I noticed that you know it was kind of an observation or a feeling as I was looking that I didn't see the next breath. You know, the chest wasn't rising. And as I was looking at the person, I did notice that there was a like a little very thin wispy kind of bluish, gray, kind of looked like smoke. Almost, it was kind of curling up from the top of the head, which would be up by the crown of the head.

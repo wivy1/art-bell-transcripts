@@ -754,13 +754,19 @@ I'll take that one first. Yes, we are. When I say we, Doctor Resnick is working 
 Okay. Actually, my involvement here is to facilitate complex technological transfers consistent with international treaty, and to facilitate military upgrades in the form of providing next generation equipment.
 
 [01:00:38] Art Bell:  
-Consistent with current treaties and current
+Consistent with current treaties and current, current-
 
 [01:00:42] Joseph A. Resnick:  
-Current. That's right. Are you reading from my script?
+That's right. Are you reading from my script?
 
 [01:00:44] Art Bell:  
-I'm not. I'm not. I'm not. I know. I didn't even print out your script.
+No, I'm not. I'm not.
+
+[01:00:46] Joseph A. Resnick:  
+Yeah.
+
+[01:00:46] Art Bell:  
+I'm not. I, I know. I didn't even print out your script.
 
 [01:00:49] Joseph A. Resnick:  
 No.
@@ -1210,10 +1216,10 @@ Little thought for all of you amateur radio operators out there to ponder. I won
 Guy, I'll defer that to you.
 
 [01:31:27] Guy Cramer:  
-Ah, it could be.
+It, it, it could be.
 
 [01:31:33] Art Bell:  
-It could be, huh? Might be. Well, you know, when you just think about it, guys, not just you, Guy, both of you. It's one of the stated goals, you know, to screw around with the ionosphere. Now, there's rumors of everything from well, the way you guys painted it sounded like babies have rosy cheeks and frogs hopped around happily, and the world and crops grow. And my God, it's the best thing that ever happened.
+Yeah? It could be, huh? Might be. Well, you know, when you just think about it, guys, not just you, Guy, both of you. It's one of the stated goals, you know, to screw around with the ionosphere. Now, there's rumors of everything from well, the way you guys painted it sounded like babies have rosy cheeks and frogs hopped around happily, and the world and crops grow. And my God, it's the best thing that ever happened.
 
 [01:32:01] Joseph A. Resnick:  
 Bees make more honey too.

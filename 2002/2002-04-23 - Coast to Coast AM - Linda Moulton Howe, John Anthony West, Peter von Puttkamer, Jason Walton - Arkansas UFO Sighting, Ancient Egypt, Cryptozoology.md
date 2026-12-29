@@ -1134,7 +1134,11 @@ Well, yeah, I mean I think we're talking about a flesh and blood demon here, and
 [01:36:13] Art Bell:  
 Oh, that's strange. Very odd story, but yeah, very odd. And then we've got we're going to jump to the United Kingdom here, and I get I can't tell you I do this program, and so we talk about this sort of thing all the time, this kind of phenomena, and I have policemen calling me all the time. Policemen encounter these things, and they, of course, they make superb witnesses because they're cops. I mean, they're trained to notice things. Even under stress. They're trained to still notice things. Take the, you know, they have their brain working a different way than ours, and it's trained to notice things.
 
-Yeah. And you've got this interview or something coming up with this police constable in.
+[01:36:55] Peter von Puttkamer:  
+Yeah.
+
+[01:36:56] Art Bell:  
+And you've got this interview or something coming up with this police constable in.
 
 [01:37:00] Peter von Puttkamer:  
 Yes. Well, what was interesting over there is it is the sightings of phantom big cats, leopards, and pumas and cougars in the British countryside is now so common that the police barely even bother going out when they hear about it because oh, just another panther on the prowl, you know. And we had our pick of policemen; like they all had personal encounters with it.
@@ -2514,7 +2518,11 @@ Chupacabra, yes.
 [03:20:54] Caller 16:  
 Chupacabra. I have a comment, maybe a question. Where is sasquatch, I believe, is a primate who has learned to use the underground for his survival. And chupacabra, I believe, is an animal from the underground worlds who has learned to use the surface for maybe some of his survival reference food.
 
-Yeah. That's a comment. And the question is, has chupacabra been described as reptilian at all? Thinking of the draconian races.
+[03:21:21] Art Bell:  
+Yeah.
+
+[03:21:22] Caller 16:  
+That's a comment. And the question is, has chupacabra been described as reptilian at all? Thinking of the draconian races.
 
 [03:21:34] Art Bell:  
 Ah, well, that's a good question. Now, in what class, Peter, would chupacabra?

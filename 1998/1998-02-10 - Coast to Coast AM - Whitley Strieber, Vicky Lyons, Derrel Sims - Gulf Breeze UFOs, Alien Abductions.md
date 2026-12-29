@@ -1820,7 +1820,13 @@ And then put on the ground. And what we'd seen from the smoke plume was the fuel
 Right?
 
 [02:24:57] Caller 3 (Todd):  
-And there is JP four everywhere, and doesn't take a whole lot for that stuff to go off. Sure. And there was exposed electrical equipment, and evidently something had sparked, and that had like set the fuel ablaze.
+And there is JP four everywhere, and doesn't take a whole lot for that stuff to go off.
+
+[02:25:02] Art Bell:  
+Sure.
+
+[02:25:03] Caller 3 (Todd):  
+And there was exposed electrical equipment, and evidently something had sparked, and that had like set the fuel ablaze.
 
 [02:25:10] Art Bell:  
 Sure, understandable.
@@ -2354,7 +2360,13 @@ Well, that's a good question. Number one, I don't think everybody in the CIA is 
 Sure.
 
 [03:02:43] Derrel Sims:  
-The so-called 007 types and so on to do the various different things. And yes, I did meet some assassins while I was there. There, they actually did exist. Yeah. Of the Cold War has changed a lot of things during that time, and then a lot has changed since then. The thing that troubles me, and there again, you know, it'd be kind of stupid me to tell you I'm spying on you and then come out here and try it, especially when I'm out here talking that, because I'm a, I believe we need an intelligence community. I think that's a necessary thing. I think it's gotten so big, it's out so out of hand that it violates. It's violating every right that we have right now. This whole thing is so out of hand. We better stop it. And you worry about aliens. I'm more worried about that sort of thing. I mean, they own the internet. I guarantee they can. They say, well, do they tap my phones? They can listen to you without the phone being lifted.
+The so-called 007 types and so on to do the various different things. And yes, I did meet some assassins while I was there. There, they actually did exist.
+
+[03:02:53] Art Bell:  
+Yeah.
+
+[03:02:54] Derrel Sims:  
+Of the Cold War has changed a lot of things during that time, and then a lot has changed since then. The thing that troubles me, and there again, you know, it'd be kind of stupid me to tell you I'm spying on you and then come out here and try it, especially when I'm out here talking that, because I'm a, I believe we need an intelligence community. I think that's a necessary thing. I think it's gotten so big, it's out so out of hand that it violates. It's violating every right that we have right now. This whole thing is so out of hand. We better stop it. And you worry about aliens. I'm more worried about that sort of thing. I mean, they own the internet. I guarantee they can. They say, well, do they tap my phones? They can listen to you without the phone being lifted.
 
 [03:03:39] Art Bell:  
 I know.

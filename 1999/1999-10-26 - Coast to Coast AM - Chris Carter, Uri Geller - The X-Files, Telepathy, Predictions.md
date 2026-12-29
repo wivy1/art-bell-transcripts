@@ -493,7 +493,13 @@ You know, whatever people, whether you're a believer or you're an agnostic or an
 Yes.
 
 [00:46:00] Uri Geller:  
-So, you know, I pray to God that there will be peace because once there will be an everlasting peace in Israel with its Arab neighbors, I think that will catch around the world, and hopefully, maybe peace will come out from that area of our globe, and that's why it's so important. I'll tell you something, Art. I very rarely talk about this, but when I fought in the Six Day War, my unit was taken to Jerusalem, and unfortunately, a horrifying event happened to me. Besides being wounded, about 25 minutes before I was wounded, suddenly a Jordanian soldier jumped out from behind a rock, and he looked me in the eye, and I had my Uzi, and he had his gun, and it was a matter of survival. It was whoever pressed the trigger first, and I beat him to it, and I actually out killed a man. And today, you know, obviously I have horrifying, recurring dreams. He comes in my dream in a nightmare, and he shakes me and says, "Why did you do this?" And his face looks at me and his black mustache. So I've been there. I've seen my friends being killed. I've seen Arabs being killed. And you know, I want peace and I want it badly. And if everyone around the world, I don't know if you believe in the power of prayer. I do. But if everyone will pray for peace, gradually, hopefully, it will come.
+So, you know, I pray to God that there will be peace because once there will be an everlasting peace in Israel with its Arab neighbors, I think that will catch around the world, and hopefully, maybe peace will come out from that area of our globe, and that's why it's so important. I'll tell you something, Art. I very rarely talk about this, but when I fought in the Six Day War, my unit was taken to Jerusalem, and unfortunately, a horrifying event happened to me. Besides being wounded, about 25 minutes before I was wounded, suddenly a Jordanian soldier jumped out from behind a rock, and he looked me in the eye, and I had my Uzi, and he had his gun, and it was a matter of survival. It was whoever pressed the trigger first, and I beat him to it, and I actually out killed a man. And today, you know, obviously I have horrifying, recurring dreams. He comes in my dream in a nightmare, and he shakes me and says, "Why did you do this?" And his face looks at me and his black mustache. So I've been there. I've seen my friends being killed. I've seen Arabs being killed. And you know, I want peace and I want it badly. And if everyone around the world, I don't know if you believe in the power of prayer. I do.
+
+[00:47:36] Art Bell:  
+I do.
+
+[00:47:36] Uri Geller:  
+But if everyone will pray for peace, gradually, hopefully, it will come.
 
 [00:47:44] Art Bell:  
 Maybe.
@@ -787,7 +793,13 @@ You know, it was before I booked you to come on the program. I had a spoon. I br
 Yeah.
 
 [01:11:41] Art Bell:  
-And the damnedest thing happened, Uri. It didn't bend. It the last thing I expected. Yes. It straightened.
+And the damnedest thing happened, Uri. It didn't bend. It s- the last thing I expected.
+
+[01:11:49] Uri Geller:  
+Yes.
+
+[01:11:50] Art Bell:  
+It straightened.
 
 [01:11:52] Uri Geller:  
 No, come on.
@@ -1165,10 +1177,22 @@ You bet.
 I think we fixed the TV tube.
 
 [01:32:00] Art Bell:  
-Huh? Wow, a TV tube.
+Huh?
+
+[01:32:01] Uri Geller:  
+Wow.
+
+[01:32:02] Art Bell:  
+A TV tube.
 
 [01:32:03] Caller 4:  
-Yes, sir. How so? My daughter's television set. The TV tube is being getting old and it's turning green.
+Yes, sir.
+
+[01:32:04] Art Bell:  
+How so?
+
+[01:32:04] Caller 4:  
+My daughter's television set. The TV tube's been getting old and it's turning green.
 
 [01:32:09] Art Bell:  
 Oh yes.
@@ -1528,7 +1552,13 @@ Yes, yes, I do, and I think something very positive and mega is coming towards u
 Well, I hope it's something good. I hope it's something wonderful. All I know is it's something big and it's coming. I hope your optimism is justified. Listen, we're coming to the top of the hour, okay? And I've got a million calls, and we can either continue for another hour if you're awake, or it's up to you. I always ask.
 
 [01:54:44] Uri Geller:  
-Oh, I'll tell you what, because I've admired you, I'm going to stay with you for another hour. Good. Then I'm going to go to sleep. So I'm with you for another hour. I love being with you, and I love being with your listeners.
+Oh, I'll tell you what, because I've admired you, I'm going to stay with you for another hour.
+
+[01:54:49] Art Bell:  
+Good.
+
+[01:54:49] Uri Geller:  
+Then I'm going to go to sleep. So I'm with you for another hour. I love being with you, and I love being with your listeners.
 
 [01:54:56] Art Bell:  
 Done. Uri, stay right there. Uri Geller is my guest. I'm Art Bell from the High Desert, the Great American Southwest, where it's finally beginning to cool off a little bit. This is Coast to Coast AM.

@@ -576,10 +576,16 @@ Do we have any idea why an individual is born into the world with this unique, o
 I don't think we really do. You know, when you analyze you know somebody like an Einstein in retrospect, you see things like his willingness to challenge authority, his willingness to ask the seemingly simple-minded questions that children ask, but as we become adults, we typically don't ask those why questions any longer. He continued to ask the why questions and take them very seriously, and oftentimes that led him to revolutionary ideas about the nature of the universe.
 
 [00:51:00] Art Bell:  
-Now these are questions very much like children ask, aren't they? The what is time? How high is the sky? Where does it all? Is there an end to it all? These kind of ultimate ideas that is that children do ask, but then soon learn not to because the adults go, oh come on, or whatever.
+Now these are questions very much like children ask, aren't they? The what is time? How high is the sky? Where does it all? Is there an end to it all? These kind of ultimate ideas that is that children do ask, but then soon learn not to because the adults go, oh come on.
+
+[00:51:18] Brian Greene:  
+Right.
+
+[00:51:19] Art Bell:  
+Or whatever.
 
 [00:51:20] Brian Greene:  
-Exactly, and it's very unfortunate because you need that kind of childlike curiosity to really be able to succeed in a field like physics, which is asking very, very basic questions. And Einstein never lost that childlike quality.
+Exactly, yeah, and it's very unfortunate because you need that kind of childlike curiosity to really be able to succeed in a field like physics, which is asking very, very basic questions. And Einstein never lost that childlike quality.
 
 [00:51:37] Art Bell:  
 Never lost it.

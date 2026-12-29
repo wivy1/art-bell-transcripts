@@ -23,7 +23,13 @@ Well, it seems like it's been very, very busy up there. We actually started gett
 So a fairly specific area, Colm.
 
 [00:06:23] Colm Kelleher:  
-Yes, there's a. There are three towns actually that seem to be the epicenter, and one of them is called Dupuyer. There's a second one called Valier, and the third one called Conrad. They form a triangle, and they're all about eighty miles to a hundred miles northwest of Great Falls, Montana. And now you probably remember we had talked before on the show, about probably fifty to seventy mutilations in the '70s that were centered around Great Falls, Montana. That's right, Malmstrom Air Force Base, a 40-mile radius around there. Well, these the epicenter of this mutilation wave seems to be about 80 miles northwest of where the main action was happening in the 1970s. And they all seem to have the same MO. In other words, most of the animals that we've heard about have their the tissue and the hide from the jaw has been stripped. One of the eyes and one of the ears is gone. Usually, the genitals and the rear end. So it's a standard MO. And one of the interesting parts of the first mutilation that happened was it also happened to be the freshest, and the law enforcement people were very very cooperative with us because
+Yes, there's a. There are three towns actually that seem to be the epicenter, and one of them is called Dupuyer. There's a second one called Valier, and the third one called Conrad. They form a triangle, and they're all about eighty miles to a hundred miles northwest of Great Falls, Montana. And now you probably remember we had talked before on the show, about probably fifty to seventy mutilations in the '70s that were centered around Great Falls, Montana.
+
+[00:06:54] Art Bell:  
+That's right.
+
+[00:06:55] Colm Kelleher:  
+Malmstrom Air Force Base, a 40-mile radius around there. Well, these the epicenter of this mutilation wave seems to be about 80 miles northwest of where the main action was happening in the 1970s. And they all seem to have the same MO. In other words, most of the animals that we've heard about have their the tissue and the hide from the jaw has been stripped. One of the eyes and one of the ears is gone. Usually, the genitals and the rear end. So it's a standard MO. And one of the interesting parts of the first mutilation that happened was it also happened to be the freshest, and the law enforcement people were very very cooperative with us because
 
 [00:07:41] Art Bell:  
 Who usually calls these in? Is it the rancher who owns the cattle usually?
@@ -344,7 +350,13 @@ Of the cases we've investigated, I would say it's probably in the 30% range.
 Where it's obvious surgical skill, but even the act of cutting out a large segment of a cow hide, for example, and not leaving any blood on the tissue that's left, is not easy to do. We actually we went through the procedure only in the last couple of months of stripping removing the hide from the head of the animal that we received from Montana, and literally that was a very painstaking operation that took probably close to three hours, and this was an expert in forensics. Granted, he hadn't done too much on cattle, but he was very used to wielding sharp knives and scalpels. And it took him three hours just to strip the hide off the head of an animal. Whereas in the field, you get large amounts of hide stripped off these animals with absolutely no incisions into the tissue. So it's very, very skillful, and also the perpetrators are obviously very highly mobile because we know of mutilations that have happened in Florida. We know they've happened in Oregon, in Washington State. So they're happening all across the country.
 
 [00:36:01] Art Bell:  
-Somebody fast blast me. We need cow cams. Well, kind of hard to get cameras on cows and just keep them there. But you know what? I have this horrid, little, strange feeling that if you did manage to get a cow cam on a cow that actually got mutilated, you'd get a result like you got up in up on the ranch between the poles.
+Somebody fast blast me. We need cow cams. Well,
+
+[00:36:04] Colm Kelleher:  
+Yeah.
+
+[00:36:05] Art Bell:  
+Kind of hard to get cameras on cows and just keep them there. But you know what? I have this horrid, little, strange feeling that if you did manage to get a cow cam on a cow that actually got mutilated, you'd get a result like you got up in up on the ranch between the poles.
 
 [00:36:23] Colm Kelleher:  
 Yeah. Well, that's definitely one of those situations where you know you put a camera on a cow. We actually had a whole herd of cows that were being monitored 24/7 for a couple of years.

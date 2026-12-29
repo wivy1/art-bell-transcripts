@@ -806,7 +806,13 @@ Well, there is a professor there who claims that it may be possible to skew some
 Right.
 
 [00:52:19] Michio Kaku:  
-However, other people have not been able to reproduce it, and that's the key. Science is based on reproducibility. So even if, for example, you claim to have a cold fusion device in your car, and a glass of water energizes your car. You have to make sure that when you mass produce these cars, that every car turns on exactly at the same time in the rain, the snow, you bet. Reproducible, right?
+However, other people have not been able to reproduce it, and that's the key. Science is based on reproducibility. So even if, for example, you claim to have a cold fusion device in your car, and a glass of water energizes your car. You have to make sure that when you mass produce these cars, that every car turns on exactly at the same time in the rain, the snow.
+
+[00:52:42] Art Bell:  
+You bet.
+
+[00:52:42] Michio Kaku:  
+It's reproducible, right?
 
 [00:52:43] Art Bell:  
 Sure.

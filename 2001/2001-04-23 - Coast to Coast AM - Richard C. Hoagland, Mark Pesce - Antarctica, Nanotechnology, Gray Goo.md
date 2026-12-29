@@ -2858,7 +2858,13 @@ Clap on.
 Clap off. All right. Thank you. And later. I don't think you would have to go to the extreme of spraying the stuff from anything, would you? Or would there be instances where you would?
 
 [03:31:19] Mark Pesce:  
-Well, I guess it would depend on what your needs were. I mean, if there is an immediate problem and you wanted an immediate application, it's the same thing we use normal materials for. Use a spray when you want to apply something directly over a particular area, and then you know it's there, rather than waiting for it to find whatever its target is.
+Well, I guess it would depend on what your needs were. I mean, if there is an immediate problem and you wanted an immediate application, it's the same thing we use normal materials for. Use a spray when you want to apply something directly over a particular area,
+
+[03:31:31] Art Bell:  
+Mm-hmm.
+
+[03:31:31] Mark Pesce:  
+and then you know it's there, rather than waiting for it to find whatever its target is.
 
 [03:31:36] Art Bell:  
 Gotcha. Gray goo. Gray goo. Wildcard line, you're on the air with Mark Pesce. Hi.

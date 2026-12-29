@@ -71,10 +71,22 @@ Well, yeah, everybody.
 Yeah.
 
 [00:17:34] Caller 2 (Tony):  
-Everybody, virtually. But here, let me get a breath of fresh air here. Ah, that feels good. She and everybody else that saw that UFO. It just came to mind to me that there are many accounts of mile-wide triangular chevron-shaped UFOs. One of which was in Hudson Valley, New York, and appeared over several different parameters of time throughout the mid '80s, and it was reported to be the same width and virtual size of the Phoenix Triangle as well as the Belgium triangles. Oh yes, you remember about those?
+Everybody, virtually. But here, let me get a breath of fresh air here. Ah, that feels good. She and everybody else that saw that UFO. It just came to mind to me that there are many accounts of mile-wide triangular chevron-shaped UFOs. One of which was in Hudson Valley, New York, and appeared over several different parameters of time throughout the mid '80s, and it was reported to be the same width and virtual size of the Phoenix Triangle as well as the Belgium triangles.
+
+[00:18:16] Art Bell:  
+Oh yes.
+
+[00:18:16] Caller 2 (Tony):  
+Do you remember about those?
 
 [00:18:17] Art Bell:  
-Yes, and the one I saw, Tony. Don't forget that one. Yeah. Where are we going? There are triangles. Yes.
+Yes, and the one I saw, Tony. Don't forget that one.
+
+[00:18:19] Caller 2 (Tony):  
+Yeah, and I-
+
+[00:18:19] Art Bell:  
+So where, where are we going? There are triangles. Yes.
 
 [00:18:21] Caller 2 (Tony):  
 Yes, and I just thought that was kind of funny, and I brought up on Michael Reagan's show the triangle in Phoenix, and that three and a half months later they talked about it on ABC, NBC, CBS, and you know I couldn't believe it. Michael Reagan, being who he is and an information source, that he had never heard of this UFO sighting, nor-
@@ -1012,7 +1024,13 @@ Yeah, I bet you they couldn't.
 How would you rate the movie on a scale of 1 to 10? How would you rate it?
 
 [01:01:54] Caller 18 (Tim):  
-I'd have to split the rating from special effects, probably a 9, but it was so full of political correctness and so full of. Oh, I don't know. Yeah, I don't know. I don't. I didn't really appreciate the way that it was portrayed. I think that it was just there was too much propaganda in it.
+I'd have to split the rating from special effects, probably a 9, but it was so full of political correctness.
+
+[01:02:03] Art Bell:  
+Was it?
+
+[01:02:03] Caller 18 (Tim):  
+And so full of... Oh, I don't know. Yeah, I don't know. I don't. I didn't really appreciate the way that it was portrayed. I think that it was just there was too much propaganda in it.
 
 [01:02:19] Art Bell:  
 Well,

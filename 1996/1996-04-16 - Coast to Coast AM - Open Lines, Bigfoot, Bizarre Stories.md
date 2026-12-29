@@ -1720,7 +1720,13 @@ I don't think he has anything to gain by telling a lie. And this guy, I have a c
 Yeah.
 
 [01:41:52] Caller 25:  
-He's not bragging to us, Art. No. It's not like he's saying I did a great thing.
+He's not bragging to us, Art.
+
+[01:41:53] Art Bell:  
+No.
+
+[01:41:54] Caller 25:  
+He's not, it's not like he's saying I did a great thing.
 
 [01:41:56] Art Bell:  
 I know. I know.
@@ -3369,7 +3375,25 @@ Right. When they did that in the campaign discussion, somebody you know was putt
 Yes.
 
 [03:14:52] Caller 51:  
-You could always see the female line head upward. Yep. You know, depending on what was being said. Right. And it seems to me that if you look at the photo ops that the president and the first lady have put out for the last six or seven months, being in classroom settings or having children in the Oval Office behind the president when he's signing something or other.
+You could always see the female line head upward.
+
+[03:14:55] Art Bell:  
+Yep.
+
+[03:14:55] Caller 51:  
+You know,
+
+[03:14:56] Art Bell:  
+Yep, yep, yep.
+
+[03:14:56] Caller 51:  
+depending on what was being said.
+
+[03:14:58] Art Bell:  
+Right.
+
+[03:14:58] Caller 51:  
+And it seems to me that if you look at the photo ops that the president and the first lady have put out for the last six or seven months, being in classroom settings or having children in the Oval Office behind the president when he's signing something or other.
 
 [03:15:14] Art Bell:  
 Yes.

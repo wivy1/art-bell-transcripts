@@ -1349,10 +1349,10 @@ Yes.
 You know, if you go to Italy, the people are Italians. I mean, they've been there a long time, and there's a lot of history, and it's a genetic pool of people. I mean, what makes Germans different than Frenchmen? It's culture and genetics, and so they and they come out of deep bases. They come out of tribal thing. America has always been an idea. The founders created an idea. And when you come to the United States, you stop being whoever you are. You know, you could live in Germany for the rest of your life, and if you're Turkish, you are never going to be German. But if you come to the United States, doesn't matter who you are. If you subscribe to the idea, then you're an American.
 
 [01:31:11] Art Bell:  
-Yep.
+Yep. Yep.
 
 [01:31:11] Stephan A. Schwartz:  
-Yep. And it's that's that makes a lot of difference. Plus, there's one other thing. America is the only country in which one race fought a war against amongst itself, a kind of family feud, literally brother against brother, over the status of another race.
+And it's that's that makes a lot of difference. Plus, there's one other thing. America is the only country in which one race fought a war against amongst itself, a kind of family feud, literally brother against brother, over the status of another race.
 
 [01:31:32] Art Bell:  
 Yes, that is amazing.
@@ -2468,7 +2468,13 @@ We did it to win a horse race.
 Right. Are you rich?
 
 [02:35:13] Stephan A. Schwartz:  
-Am I rich? No, we've. I have. We have made money out of it. It's much harder work than getting. The psychic is not a silver bullet. You can do it. Hal Puthoff raised enough money to start a private school. Russ Targ did nine straight silver calls to make. I've forgotten how many hundred thousand dollars. You can do this. People do it. I mean, it's not just a person.
+Am I rich?
+
+[02:35:14] Art Bell:  
+Yeah.
+
+[02:35:14] Stephan A. Schwartz:  
+No, we've. I have. We have made money out of it. It's much harder work than getting. The psychic is not a silver bullet. You can do it. Hal Puthoff raised enough money to start a private school. Russ Targ did nine straight silver calls to make. I've forgotten how many hundred thousand dollars. You can do this. People do it. I mean, it's not just a person.
 
 [02:35:38] Art Bell:  
 All right. Well, that's fair enough. So Russell Targ is saying made nine. Did I hear you correctly?

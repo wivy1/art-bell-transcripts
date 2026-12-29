@@ -949,7 +949,7 @@ No, he's not.
 He's not, not really. He his listeners come in, come on and say, "Dittos." Is that it? Dittos.
 
 [01:04:44] Art Bell:  
-Dittos. Yeah.
+Dittos. Yes.
 
 [01:04:45] Caller 10 (Ed):  
 Yeah. How about kilos, Art?
@@ -958,7 +958,7 @@ Yeah. How about kilos, Art?
 Kilos. Kilos. Yes.
 
 [01:04:48] Caller 10 (Ed):  
-Kilos.
+Yes. Kilos.
 
 [01:04:49] Art Bell:  
 I like it. I like it. Thank you. Yeah, sure. The reason for that, those of you who don't know, is that we all know NSA has computers, and these computers monitor constantly telephone conversations. Now you knew that, didn't you? And what they do is they look randomly. You know, they just look randomly for keywords. I'm sure they look for words like terrorist, bomb, kilo, as it relates to drugs, and so it has been suggested that to protect one's privacy, everybody during the course of a normal conversation simply occasionally utter the word kilo, kilo. Somewhere a cray deep under the NSA's building stops cold and makes some guy listen to the conversation. Yeah, you might say kilos. First-time caller line, you're on the air. Hi.
@@ -3744,10 +3744,10 @@ And I also, by the way, have a tremendous amount of confidence in TWA.
 You should.
 
 [02:47:24] Art Bell:  
-I do. I'm flying today.
+I- I sh- I do, and- and for-
 
-[02:47:26] Caller 47 (Betty):  
-I fly. I mean, I have flown in Flight 800 many times.
+[02:47:25] Caller 47 (Betty):  
+I fly 'em today. I fly. I mean, I have flown in Flight 800 many times.
 
 [02:47:29] Art Bell:  
 Really?

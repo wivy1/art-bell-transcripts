@@ -581,7 +581,13 @@ I could arrange that.
 Yeah, well, you know, that would be fine. You know, I have to be honest with you. I got to tell you, I'd rather it be after September 15th or 16th because I'm supposed to be at the Bay Area UFO Conference doing a presentation on Sitchin, and if we had it before that, I wouldn't have anything to talk. I have to change my topic.
 
 [00:55:16] Art Bell:  
-I see. No, all right, no problem. You know, do it at your convenience.
+I see. No, all right, no problem.
+
+[00:55:18] Michael Heiser:  
+You know.
+
+[00:55:18] Art Bell:  
+Do it at your convenience.
 
 [00:55:20] Michael Heiser:  
 But that would be great. I mean, my credentials are on the website. You know, I do translation work in 12 different languages. I know the languages. I know the texts. I can, when it's appropriate, sit in judgment on somebody. Does and I have very specific examples on the website that.
@@ -2195,19 +2201,31 @@ In the couch.
 In the couch.
 
 [03:02:30] Art Bell:  
-In. There was like a hole in the liner underneath, and he crawled up inside there. Somehow he got up inside there. Yeah, I know. And fell asleep.
+In the couch.
+
+[03:02:31] Caller 17 (Kathy):  
+There was like a hole in the liner underneath, and he crawled up inside there?
+
+[03:02:34] Art Bell:  
+Somehow he got up inside there. Yeah, I know. And fell asleep.
 
 [03:02:39] Caller 17 (Kathy):  
 And then he came out hours later, mewing in hunger.
 
 [03:02:42] Art Bell:  
-You got it. Huh. Yep.
+You got it.
+
+[03:02:43] Caller 17 (Kathy):  
+Uh-huh.
+
+[03:02:43] Art Bell:  
+Yep.
 
 [03:02:44] Caller 17 (Kathy):  
 Great show, Art.
 
 [03:02:44] Art Bell:  
-All right, take care and thank you. Again, though, the funniest thing, but God, it was funny. A sick kind of funny. Ah, the kind of funny that you have when your mate stubs her toe and begins screeching, holding, grabbing her toe and hopping around the room. That kind of funny. Oh, west of the Rockies, you're on the air. Hello.
+All right, take care and thank you. Again, though, the funniest thing. Well, you'll hear it in the first hour of replay, but God, it was funny. A sick kind of funny. Ah, the kind of funny that you have when your mate stubs her toe and begins screeching, holding, grabbing her toe and hopping around the room. That kind of funny. Oh, west of the Rockies, you're on the air. Hello.
 
 [03:03:11] Caller 18:  
 Hi, Art. Congratulations on the show tonight.
@@ -2432,7 +2450,13 @@ Yes.
 Yes. Hello.
 
 [03:13:47] Caller 20:  
-Yes, sir. How you doing tonight? Great show, by the way.
+Yes, sir. How you doing tonight?
+
+[03:13:49] Art Bell:  
+I'm doing all right.
+
+[03:13:49] Caller 20:  
+Great show, by the way.
 
 [03:13:50] Art Bell:  
 Thank you. Where are you?

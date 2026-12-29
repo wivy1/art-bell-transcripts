@@ -205,10 +205,28 @@ Huh.
 And a lot of people think I am.
 
 [00:28:43] Caller 3 (Rima):  
-Uh-huh. And are you? I think you said you might be planning to have him as a guest. I think that would be great. I mean, that would.
+Uh-huh. And are you? I think you said you might be planning to have him as a guest. I think that would be great. I mean, that would...
 
 [00:28:49] Art Bell:  
-Do you really? A lot of viewers. Oh well, all right, listeners. I have listeners, not viewers. Viewers. Right. TV listeners. Radios. Radios listeners. All right. You've got it. I'll see what I can do. I've been tossing the thought around in my mind and receiving warnings. Oh, I know I'm the Antichrist. Don't. Don't do that. And then others who've been saying, Oh, yes, it would be very interesting. Well. As I just told that young lady, I have no idea whether Kathleen Keating is right about who the Antichrist is. The Antichrist may not be here yet, may not be coming, or may already be here and all revved up to do his thing. I have no idea, or it may be one of us. Maybe the Antichrist has no idea who the Antichrist is. Don't know. First-time caller line, you're on the air. Good morning.
+Do you really?
+
+[00:28:50] Caller 3 (Rima):  
+be a lot of viewers.
+
+[00:28:51] Art Bell:  
+Oh well, all right, listeners. I have listeners, not viewers. Viewers.
+
+[00:28:55] Caller 3 (Rima):  
+Right, right, listeners.
+
+[00:28:55] Art Bell:  
+TV. Radios. Radios listeners.
+
+[00:28:58] Caller 3 (Rima):  
+Uh-huh.
+
+[00:28:59] Art Bell:  
+All right. You've got it. I'll see what I can do. I've been tossing the thought around in my mind and receiving warnings. "Oh, Art, don't have the Antichrist on!" Don't do that. And then others who've been saying, Oh, yes, it would be very interesting. Well. As I just told that young lady, I have no idea whether Kathleen Keating is right about who the Antichrist is. The Antichrist may not be here yet, may not be coming, or may already be here and all revved up to do his thing. I have no idea, or it may be one of us. Maybe the Antichrist has no idea who the Antichrist is. Don't know. First-time caller line, you're on the air. Good morning.
 
 [00:29:41] Caller 4 (Steve):  
 Hello, Art.

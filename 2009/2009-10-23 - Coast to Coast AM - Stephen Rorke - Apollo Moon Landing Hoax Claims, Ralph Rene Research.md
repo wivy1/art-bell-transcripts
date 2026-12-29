@@ -113,7 +113,13 @@ If anybody could have done it, then it would have been Kubrick for sure.
 Well, for sure, and I think their evidence relies on, to me, a kind of bit of evidence that strains credulity. You know, Kubrick could have had any camera he wanted. Essentially, at the time, for all practical purposes, he had more money than God. But he was interested in making a film. He needed a special camera that would do something for him in low lighting. His movie Barry Lyndon, which you know, not an incredibly complex plot, but it's just beautifully shot. These look like Victoria era paintings. The way the film came out, and supposedly he needed a NASA camera to do this. But in my mind, he could have just as easily gone to Hasselblad and kind of bought a prototype himself. So I don't know why he would have to trade his services in hoaxing the NASA films for a camera. It doesn't make much sense to me. That's this what leads me to believe it's a mockumentary.
 
 [00:33:17] Art Bell:  
-Yeah. Okay. We're back on. I'm sorry about that. A brief interruption, Doctor. Ah. You know, when we're doing a show from one side of the world to the other, I guess you have to expect something. Okay. Anyway, please continue.
+Yeah. Okay. We're back on. I'm sorry about that. A brief interruption, Doctor Rorke.
+
+[00:33:22] Stephen Rorke:  
+Ah.
+
+[00:33:23] Art Bell:  
+Ah. You know, when we're doing a show from one side of the world to the other, I guess you have to expect something. Okay. Anyway, please continue.
 
 [00:33:32] Stephen Rorke:  
 Yes. Well, so this issue of Kubrick needing a camera so bad, you know, needing this NASA camera which was intended to shoot in low lighting, needing this camera so bad to create his film Barry Lyndon, that he would participate in a moon hoax, to me, or at least hoaxing the, you know, the visual and film record of the Apollo landings, to me, it kind of strains credulity because he could have just as well gone and gotten a camera from Hasselblad that would have performed exactly as he wanted, which is what I believe he did for the film Barry Lyndon. He wasn't running around with a chest mounted Hasselblad, you know.
@@ -1099,10 +1105,22 @@ Yeah,
 You're probably familiar with this man on the moon photo, the most highly popularized image. It's called the reflected visor shot.
 
 [02:23:37] Caller 15 (John):  
-Yes. Which I have to admit, I'm not as conversant with this subject as you. I mean, I think you ask a lot of questions. I've always had pause. You know, Armstrong's the thing. Is first, maybe think about this. You know,
+Yes. Which I have to admit, I'm not as conversant with this subject as you. I mean, I think you ask a lot of questions. I've always had pause. You know, Armstrong's the thing. Is first made me think about this. You know, the way he-
 
 [02:23:48] Stephen Rorke:  
-Well, just to be clear. It's this image I refer to is on Coast to Coast for anyone to see. Yeah. You go to the website and to the image gallery. It's the most popularized image, and yet it contains like the greatest number of flaws and anomalies, and I'll point one out. Jan Lundberg, he's again the group manager of space projects for Hasselblad. That's the camera that was contracted for him to create to go to the moon and take these images. Lundberg is wondering why, in this particular image and some others, it appears like Armstrong is standing in a spotlight. If we play cut 32, it's a little over 11 seconds long. People will be amazed with how Lundberg has no explanation. This again is the group manager of the Hasselblad space projects camera, and cut 32 would really shed light on the issue of why it seems like Armstrong is standing in a spotlight.
+Well, just to be clear. It's this image I refer to is on Coast to Coast for anyone to see.
+
+[02:23:53] Caller 15 (John):  
+Yeah.
+
+[02:23:53] Stephen Rorke:  
+You go to the website and to the image gallery. It's the most popularized image, and yet it contains
+
+[02:23:58] Art Bell:  
+Yes.
+
+[02:23:59] Stephen Rorke:  
+like the greatest number of flaws and anomalies, and I'll point one out. Jan Lundberg, he's again the group manager of space projects for Hasselblad. That's the camera that was contracted for him to create to go to the moon and take these images. Lundberg is wondering why, in this particular image and some others, it appears like Armstrong is standing in a spotlight. If we play cut 32, it's a little over 11 seconds long. People will be amazed with how Lundberg has no explanation. This again is the group manager of the Hasselblad space projects camera, and cut 32 would really shed light on the issue of why it seems like Armstrong is standing in a spotlight.
 
 [02:24:45] Art Bell:  
 Okay, go.

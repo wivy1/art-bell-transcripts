@@ -86,7 +86,13 @@ Oh, that's remarkable. We have satellites that orbit the Earth at about 250 mile
 Yes.
 
 [00:24:08] Art Bell:  
-Low orbiting satellites. Yes. So the ionospheric layer extends well into what is space.
+Low orbiting satellites. So-
+
+[00:24:11] Nicholas J. Begich:  
+Yes.
+
+[00:24:12] Art Bell:  
+So the ionospheric layer extends well into what, what is space.
 
 [00:24:16] Nicholas J. Begich:  
 More or less, and when we looked at when you look at it the way it's diagrammed, in fact, we show a diagram that comes right out of the Air Force record that's in the front end of our book. It kind of lays it out in a few different layers, and I'm turning to that as I'm talking to you, and it lays out the ionospheric layering, and what you see essentially is the regions are broken into three areas. The lower region, actually 37 to 56 miles up, is the area where we see the aurora or the northern lights, as they're called, and then you have the E layer, which is approximately 56 to 93 miles up, and then the F layer, which is the high ionospheric region, which runs all the way up to 620 miles.
@@ -784,7 +790,7 @@ Begich.
 Begich. Could you tell us what HAARP stands for again? I didn't get all that. It was a high frequency.
 
 [02:05:22] Nicholas J. Begich:  
-It's a mouthful. It's a High Frequency Active Auroral Research Project. It's the acronym the military has has chosen his HAARP for that lengthy title.
+It's a mouthful. It's a High Frequency Active Auroral Research Project. It's the acronym the military has has chosen is HAARP for that lengthy title.
 
 [02:05:35] Caller 4:  
 Yeah. Okay. And is- the last time you was on Art's show, I believe I heard that there's another one of these transmitters in Puerto Rico.

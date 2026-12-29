@@ -1709,7 +1709,13 @@ They get make take phone calls. More than 50% of all the phone calls they receiv
 And they save lives.
 
 [01:12:50] Leland Gregory:  
-And they save lives. Yeah. No. And they do a great job.
+And they save lives.
+
+[01:12:51] Art Bell:  
+Yeah, no kidding.
+
+[01:12:52] Leland Gregory:  
+And they do a great job.
 
 [01:12:54] Art Bell:  
 Okay, I'm up to something's up.

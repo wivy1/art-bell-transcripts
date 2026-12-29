@@ -154,7 +154,19 @@ All right, I don't want, Richard. I don't want to put you two at loggerheads, bu
 Well, because
 
 [00:29:45] Art Bell:  
-Now, now Stephen Bassett, I know you don't. Stephen Bassett is petitioning the first government you talked about. Yep. If what you say is true, and Dr. Mitchell says is true, then it doesn't do a damn bit of good to petition the government we have elected if they're not in control. You two want to roll that one around?
+Now, now Stephen Bassett-
+
+[00:29:47] Richard C. Hoagland:  
+I don't have a lot of time.
+
+[00:29:48] Art Bell:  
+I know you don't. Stephen Bassett is petitioning the first government you talked about.
+
+[00:29:53] Richard C. Hoagland:  
+Yep.
+
+[00:29:54] Art Bell:  
+If what you say is true, and Dr. Mitchell says is true, then it doesn't do a damn bit of good to petition the government we have elected if they're not in control. You two want to roll that one around?
 
 [00:30:05] Richard C. Hoagland:  
 Okay, let me tell you why I agree with you, but I disagree with your ultimate conclusion. The way the first government, the secret one, the one that has manipulated policy on this issue, the ET issue for 50 years, has gotten away with it, is by making the second government, the one we elect, think it's a nonsense issue.

@@ -227,10 +227,22 @@ Yeah, there's an there's another whole world there.
 Yeah, there is. Okay, so what really bothers me about this, Linda, I don't scare easily. Not much scares me. I've dealt with you know reports of chupacabras and all kinds of things, but I must say, I have a phobia about red eyes. I don't know what it is about red eyes, red glowing eyes. Linda, honest to God, it scares the hell out of me.
 
 [00:33:35] Linda S. Godfrey:  
-Yeah, because it's not what we're accustomed to seeing, you know, and the eye shine at night is scary enough if it's green or yellow or white, whatever, you know, because you know you're looking at something that can see you while you can't see it.
+Yeah, because it's not what we're accustomed to seeing, you know, and the eye shine at night is scary enough if it's green or yellow or white, whatever, you know, because you know you're looking at something that can see you
+
+[00:33:50] Art Bell:  
+Yes.
+
+[00:33:50] Linda S. Godfrey:  
+While you can't see it.
 
 [00:33:51] Art Bell:  
-That's bad enough. That's right. But red, oh, red is bad, Linda.
+That's bad enough. That's right. But red,
+
+[00:33:53] Linda S. Godfrey:  
+Exactly.
+
+[00:33:54] Art Bell:  
+Oh, red is bad, Linda. Bad.
 
 [00:33:55] Linda S. Godfrey:  
 Yeah, and you know, I do get. I mean, I've been at this now for 23 years, and I started getting reports, all types of things, right from the beginning. And one thing I've noticed, and I try to go not by my own thoughts, but by what the reports are telling me. And when I started sorting these out and really looking, after I'd amassed quite a few, what connections were between eye color? I realized that anyone who was sure they were seeing a Bigfoot and it was giving off eyeshine was seeing a red color. Skinwalker types that seemed to be somewhat more on the supernatural, if you will, for lack of a better word, side, had invariably had red eye shine, and the other upright canines that just seemed like maybe a strange wolf that got up and started walking one day would invariably have the yellow, yellow, green normal canine eye shine color.
@@ -395,7 +407,13 @@ Yeah, I agree. I agree with that too. You know, I think that it does. And you kn
 Right?
 
 [00:51:21] Linda S. Godfrey:  
-You know what the conditions were. But solar flares seem to have a higher positivity rate than full moons, and to me that makes a lot of sense because when there's a sun storm, what does that affect electromagnetic systems? What does the human body? What are animal bodies? We are electro. We generate our own electromagnetic fields. That's what we are. The electromagnetic field holds all these atoms together that make up our body.
+You know what the conditions were. But solar flares seem to have a higher positivity rate than full moons, and to me that makes a lot of sense because when there's a sun storm, what does that affect? Electromagnetic systems. What is the human body? What are animal bodies? We are electro- We
+
+[00:51:43] Art Bell:  
+We are.
+
+[00:51:43] Linda S. Godfrey:  
+Generate our own electromagnetic fields. That's what we are. The electromagnetic field holds all these atoms together that make up our body.
 
 [00:51:51] Art Bell:  
 Well, look at our brains, Linda. Have you ever watched an operation where they're doing brain surgery on a guy?
@@ -929,7 +947,13 @@ Linda Godfrey is here, and we are talking about creatures. And we've got a lady,
 Yeah, I was going about 65.
 
 [01:32:51] Art Bell:  
-55. Okay, so you were going good and fast. Yeah. And this creature, six feet in size, smacks into the side of your car. That's where we were, and Linda, that's incredible. And you're telling me, I don't want to say it's normal, but you've had other reports.
+55. Okay, so you were going good and fast.
+
+[01:32:56] Caller 4 (Abby):  
+Yeah.
+
+[01:32:56] Art Bell:  
+And this creature, six feet in size, smacks into the side of your car. That's where we were, and Linda, that's incredible. And you're telling me, I don't want to say it's normal, but you've had other reports.
 
 [01:33:13] Linda S. Godfrey:  
 Yeah, it happens fairly frequently, and you know, it's just inexplicable as to why they would want to take such a chance with themselves. Most wild animals will try and just go across the road and get away from you. There are also those who cross in front of the car, almost as if they're sort of daring it to stop or playing a game with it too.

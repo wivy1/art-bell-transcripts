@@ -665,7 +665,13 @@ Okay. Well, I've certainly heard of HAARP.
 Yes.
 
 [00:59:44] Roy Spencer:  
-I have never read the details. Ah. I don't. I don't have the level of knowledge you have, but I will say that from a physics standpoint, we basically don't have to worry about anything going on in the ionosphere when we do climate forecasting, weather forecasting, explaining how the climate system works, right now, in other words, it's like the ionosphere is totally disconnected from weather. Even the stratosphere, which is the next layer up from where we live, has relatively little influence. And you're talking about way above that. Also, considering the amount of energy that's involved, a single small thunderstorm is like a small nuclear warhead going off, like a 20 kiloton at least. You've got thousands of these going on all the time around the world. Basically, the amount of energy that's involved in weather processes is so huge. I don't think we could alter weather if we tried to, with a bunch of nuclear weapons.
+I have never read the details.
+
+[00:59:46] Art Bell:  
+Ah.
+
+[00:59:46] Roy Spencer:  
+I don't. I don't have the level of knowledge you have, but I will say that from a physics standpoint, we basically don't have to worry about anything going on in the ionosphere when we do climate forecasting, weather forecasting, explaining how the climate system works, right now, in other words, it's like the ionosphere is totally disconnected from weather. Even the stratosphere, which is the next layer up from where we live, has relatively little influence. And you're talking about way above that. Also, considering the amount of energy that's involved, a single small thunderstorm is like a small nuclear warhead going off, like a 20 kiloton at least. You've got thousands of these going on all the time around the world. Basically, the amount of energy that's involved in weather processes is so huge. I don't think we could alter weather if we tried to, with a bunch of nuclear weapons.
 
 [01:00:57] Art Bell:  
 Well, you know,
@@ -770,7 +776,13 @@ Since you're not testifying now before Congress, you really could answer that qu
 Well, no, actually I can because now that I've you know given testimony. Now, since I'm a university employee, you know, university people, as you can tell from the news lately, get to say whatever they want to, right?
 
 [01:07:39] Art Bell:  
-Yeah, sure. Huh? Absolutely, yes. Just whisper it in my ear.
+Yeah, sure.
+
+[01:07:40] Roy Spencer:  
+Huh?
+
+[01:07:40] Art Bell:  
+Absolutely, yes. Just whisper it in my ear.
 
 [01:07:43] Roy Spencer:  
 Oh.

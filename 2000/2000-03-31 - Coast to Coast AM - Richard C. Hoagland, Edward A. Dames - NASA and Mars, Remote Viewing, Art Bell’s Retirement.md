@@ -1540,13 +1540,19 @@ First, for Ed Dames, I wonder what he envisions in the future for the Phoenix, A
 No, sir. I'm not taking any questions about that. I appreciate that, but I ask you not to do that.
 
 [02:32:57] Ed Dames:  
-I have no information. Future, future of the Phoenix area.
+I have no information on Phoenix area in the future.
 
 [02:33:00] Art Bell:  
+Phoenix-
+
+[02:33:00] Ed Dames:  
+or the future of the Phoenix area.
+
+[02:33:02] Art Bell:  
 Future of the Phoenix area. Phoenix, no doubt, will be affected as the rest of the globe would, wouldn't it?
 
 [02:33:07] Ed Dames:  
-I, I, I do not. As a professional in my trade, I don't have any biases at all. We go into problems that's clean, absolutely unbiased when we explore something. We don't assume anything.
+I, I, I do not. As a professional in my trade, I don't have any biases at all. We go into problem sets clean, absolutely unbiased when we explore something. We don't assume anything.
 
 [02:33:21] Art Bell:  
 All right, listen, Ed. I want to give you a chance here toward the end to hit your tapes again. This time, you give out the numbers. Okay, if you would, the entire set of videotapes, whether you want one at $49.95, I think, or the entire set, which is $70 off right now, are available by calling the following numbers, Edward.

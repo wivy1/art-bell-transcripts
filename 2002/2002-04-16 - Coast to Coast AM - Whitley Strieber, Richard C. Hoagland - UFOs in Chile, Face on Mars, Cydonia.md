@@ -1664,7 +1664,13 @@ And because you've got all that power to spare, you can have lots of ion engines
 Right.
 
 [01:47:07] Richard C. Hoagland:  
-And you basically then refuel in orbit using things like shuttles and expendables to take up the fuel, which can be mercury, it can be cesium, it can be a number of exotic metals, and you use the electricity to ionize the metals, shoot them out the back end of the ion engine at 100,000 miles per second, close to the speed of light in some cases, and that little push drives you in the other direction as a rocket.
+And you basically then refuel in orbit using things like shuttles and expendables to take up the fuel, which can be mercury, it can be cesium, it can be a number of exotic metals.
+
+[01:47:19] Art Bell:  
+Gotcha.
+
+[01:47:20] Richard C. Hoagland:  
+And you use the electricity to ionize the metals, shoot them out the back end of the ion engine at 100,000 miles per second, close to the speed of light in some cases, and that little push drives you in the other direction as a rocket.
 
 [01:47:36] Art Bell:  
 Okay. Here-
@@ -1922,7 +1928,13 @@ Well, but it's not that-that's that's the beginning. That's not the end. All rig
 It's so hard, though, to convince. You know, it gets down to the math, and you've got to understand the math. And when you understand the math, I understand the crystal clarity that comes to you. But the average person in the audience, if you look, if you can figure a way to explain this to people so that they are actually going to understand it, have at it, Richard.
 
 [02:12:23] Richard C. Hoagland:  
-Well, I've only spent what 20 years doing this, and I went over to `amazon.com` tonight because I wanted to make sure that Keith had the latest link up. And you know how they have basically public reviews of your books.
+Well, I've only spent, what, 20 years doing this?
+
+[02:12:26] Art Bell:  
+Yep.
+
+[02:12:26] Richard C. Hoagland:  
+And I went over to `amazon.com` tonight because I wanted to make sure that Keith had the latest link up. And you know how they have basically public reviews of your books.
 
 [02:12:36] Art Bell:  
 Sure.
@@ -2144,7 +2156,13 @@ See the damn doors.
 Yeah, I do, Richard.
 
 [02:18:34] Richard C. Hoagland:  
-Several hundred foot wide doors now in Monuments. This is like almost 20 years ago now.
+Several hundred foot wide doors.
+
+[02:18:36] Art Bell:  
+Yeah.
+
+[02:18:37] Richard C. Hoagland:  
+Now in Monuments, This is like almost 20 years ago now.
 
 [02:18:40] Art Bell:  
 No, I see it. I see it clearly.

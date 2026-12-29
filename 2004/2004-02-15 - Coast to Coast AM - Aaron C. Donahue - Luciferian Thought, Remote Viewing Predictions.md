@@ -1004,7 +1004,13 @@ Not Lucifer. No, Lucifer did not create these religions. These religions were cr
 Oh, the angel. I'm sorry, the angels.
 
 [01:19:12] Aaron C. Donahue:  
-That's correct. The angels are the enemy of mankind. We've been conditioned to believe that they are our friends.
+That's correct. The angels are the enemy of mankind.
+
+[01:19:14] Art Bell:  
+That's right.
+
+[01:19:15] Aaron C. Donahue:  
+We've been conditioned to believe that they are our friends.
 
 [01:19:17] Art Bell:  
 I'm having a hard time getting everything backwards. So the angels created the religions, so we would all tear each other to pieces.
