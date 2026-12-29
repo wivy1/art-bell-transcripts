@@ -638,7 +638,7 @@ So I guess it's comfortable. I don't know. You know.
 Well, how much blood and gore from the impact of your car was there?
 
 [00:17:06] Caller 1 (Rob):  
-There was none. I think it broke maybe its leg and some ribs or something, but there was no blood or nothing. So I cut part of its leg with the hunting knife to get the blood for that blood sample, you know.
+There was none. I think it broke maybe its leg and some ribs or something, but there was no blood or nothing till I cut part of its leg with the hunting knife to get the blood for that blood sample, you know.
 
 [00:17:21] Art Bell:  
 You were pretty sure it was dead at that point.

@@ -1655,7 +1655,13 @@ Yeah, because they all have a vibration. They all have a force and an energy tha
 All right. Well, this is one of those kinds of programs that I think the public really needs to be in on. I mean, they really, really, really want to talk to you. And so, here we go. First-time caller line. You are on the air with Evelyn Paglini. Hello.
 
 [02:10:50] Caller 8:  
-Hello. Hello. Hi. Good evening.
+Hello.
+
+[02:10:50] Art Bell:  
+Hello.
+
+[02:10:51] Caller 8:  
+Hi. Good evening.
 
 [02:10:52] Art Bell:  
 Good evening. Where are you?

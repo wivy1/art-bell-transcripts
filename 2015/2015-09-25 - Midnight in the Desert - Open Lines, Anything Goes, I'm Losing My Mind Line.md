@@ -1103,7 +1103,13 @@ If you had another opportunity to see your parents before you were born, what wo
 Well, I don't know. That's a good question. Take it easy on me when I misbehave. I don't know. That's a good question.
 
 [01:02:42] Art Bell:  
-Oh, that's too easy. How about just don't do it? No.
+Oh, that's too easy.
+
+[01:02:43] Caller 12:  
+What can you say?
+
+[01:02:43] Art Bell:  
+How about just don't do it? You know, it-
 
 [01:02:47] Caller 12:  
 Yeah. But I want to be around here. I'm. I'm glad to be around. You know, it's just. And the thing is, and then I got back to the house. It was three hours later. And what's funny, that gas station I told you about was torn down in 1979 before I was born, too.
@@ -1560,10 +1566,16 @@ Yes, I'm. I am mad as hell. And the thing is, you can't do anything because what
 I don't know, but I do. I
 
 [01:22:37] Caller 18 (Richard):  
-The law. Absolutely, everything's against the law. I mean, it's like I mean, I feel like an old timer because I remember when you could smoke on a cross-country flight. You know, I tell my daughter, I'm like, I remember when you could light a cigarette on an airplane. No, I don't smoke.
+The law. Absolutely, everything's against the law. I mean, it's like I mean, I feel like an old timer because I remember when you could smoke on a cross-country flight. You know, I tell my-
+
+[01:22:48] Art Bell:  
+Yeah. True.
+
+[01:22:49] Caller 18 (Richard):  
+I tell my daughter, I'm like, I remember when you could light a cigarette on an airplane. No, I don't smoke anymore.
 
 [01:22:54] Art Bell:  
-Try it now.
+Oh, try it now.
 
 [01:22:56] Caller 18 (Richard):  
 You'd be in prison, but it's like that's what I'm saying. Everything's backwards. You can't smoke, but you can smoke weed.
@@ -2157,7 +2169,13 @@ Well, okay. I guess there's a little of that going on, but you do have to admit 
 Oh yeah, for sure. Yeah.
 
 [01:47:09] Art Bell:  
-Maybe it's why the Donald is so popular. It really could be it. I haven't paid. You know, I haven't said a lot about this on the air, but I do wonder about it. The man is-I guess I'd better be careful because when people say bad things about the Donald, he comes back after him, right?
+Maybe it's why the Donald is so popular. It really could be it. I haven't paid-
+
+[01:47:15] Caller 26 (Chelsea):  
+I think so.
+
+[01:47:15] Art Bell:  
+You know, I haven't said a lot about this on the air, but I do wonder about it. The man is-I guess I'd better be careful because when people say bad things about the Donald, he comes back after him, right?
 
 [01:47:29] Caller 26 (Chelsea):  
 Well, the thing that concerns me is the bankruptcies. He's declared bankruptcies so many times it makes you wonder.

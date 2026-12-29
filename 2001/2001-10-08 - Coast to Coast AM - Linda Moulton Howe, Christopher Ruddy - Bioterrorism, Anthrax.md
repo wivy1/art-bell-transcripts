@@ -428,7 +428,19 @@ Well, I think they would love to do it if they could, as opposed to capturing.
 I mean, I'm not so sure I want to see a long trial of Osama bin Laden. Anywhere, I just sort of want to see him dead.
 
 [01:02:33] Christopher Ruddy:  
-Well, I think also they would not want him sitting in a prison somewhere where he became some sort of hostage that they could then capture American ambassadors, American businessmen, and yeah, he may be a martyr in the Muslim world, but it's probably better to have him as a martyr than as a bargaining chip in some future escalation.
+Well, I think also they would not want him sitting in a prison somewhere where he became some sort of hostage that they could then capture American ambassadors, American-
+
+[01:02:46] Art Bell:  
+Good point.
+
+[01:02:46] Christopher Ruddy:  
+Businessmen, and-
+
+[01:02:48] Art Bell:  
+Right.
+
+[01:02:48] Christopher Ruddy:  
+And yeah, he may be a martyr in the Muslim world, but it's probably better to have him as a martyr than as a bargaining chip in some future escalation.
 
 [01:02:57] Art Bell:  
 Sure. Imagine how much of a martyr as you point out, he would be if we actually had him in a jail somewhere. My God, no! I think he should be dead.

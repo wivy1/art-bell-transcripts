@@ -101,7 +101,7 @@ He'd never considered that. But here's a generator manufacturer, major one in th
 Well, that is also what Gary North said. That if it continues, if it stays off for a certain period of time, the deliveries of fuel to the plants will stop, and then the whole situation will compound itself, and we could be off for a very long time. That's what he believes.
 
 [00:09:20] Joel Skousen:  
-Well, theoretically that's possible, but in fact, one of the things that I did when Gary and I discussed this is I went and started calling some of the people and finding out. Well, what are the workarounds that you can do? And here's what I found. This was rather disturbing. First of all, most of the utility companies and the railroads had not really been working or putting any time or money into workarounds. They're spending all of the money in trying to get Y2K compliance because that's the politically correct thing to do. But so there hasn't been a lot. But when you press them, for example, let's take the situation of utilities with automated substation control systems. They're all most of them are computerized now. And I said, "well, why don't you put back in manual switches?" And he responded, "Well, they don't make them anymore."
+Well, theoretically that's possible, but in fact, one of the things that I did when Gary and I discussed this is I went and started calling some of the people and finding out. Well, what are the workarounds that you can do? And here's what I found. This was rather disturbing. First of all, most of the utility companies and the railroads had not really been working or putting any time or money into workarounds. They're spending all of the money in trying to get Y2K compliant because that's the politically correct thing to do. But so there hasn't been a lot. But when you press them, for example, let's take the situation of utilities with automated substation control systems. They're all most of them are computerized now. And I said, "well, why don't you put back in manual switches?" And he responded, "Well, they don't make them anymore."
 
 [00:10:08] Art Bell:  
 They don't make them anymore?
@@ -1478,7 +1478,7 @@ Precisely.
 Either way, we're you know scorched earth. We're done.
 
 [01:48:52] Joel Skousen:  
-And our military knows that. That's why there was a lot of protest from higher military officers and lower ranking officers over this presidential directive to the military. In fact, that Robert Bell made reference to the radical elements in the military that had protested this or had failed to see the wisdom in this change. So whenever you know they're making complaints about the certain elements and the radical elements in the military, you know they're attempting to enforce some type of political correctness on the military to keep the silence. There have been several high-ranking military resignations within the missile field, by the way, over this presidential directive.
+And our military knows that. That's why there was a lot of protest from higher military officers and lower ranking officers over this presidential directive to the military. In fact, that Robert Bell made reference to the radical elements in the military that had protested this or had failed to see the wisdom in this change. So whenever you know they're making complaints about the certain elements and the radical elements in the military, you know they're attempting to enforce some type of political correctness on the military to keep the silence. There have been several high-ranking military reservations within the missile field, by the way, over this presidential directive.
 
 [01:49:35] Caller 9 (Kyle):  
 What do you think can be done about that?
@@ -1886,10 +1886,10 @@ Couple of weeks.
 Yeah. Yeah. And so it the half life of particles that are made radioactive. It's the long term, strontium 90 and other types of heavy particles that are much, much fewer. I mean, those are very, very minuscule in terms of quantity in comparison to your radioactive dust that loses its reactivity. Those do present some long-term health problems, but they can be overcome through some means that I cover in my book.
 
 [02:19:21] Art Bell:  
-All right. West of the Rockies. You're on the air with Joel Skousen.
+All right. West of the Rockies. You're on the air with Joel Skousen. Hi.
 
 [02:19:26] Caller 18 (Greg):  
-Hi. Hi. This is Greg up in Bend, Oregon.
+Hi. This is Greg up in Bend, Oregon.
 
 [02:19:29] Art Bell:  
 Yes, sir.

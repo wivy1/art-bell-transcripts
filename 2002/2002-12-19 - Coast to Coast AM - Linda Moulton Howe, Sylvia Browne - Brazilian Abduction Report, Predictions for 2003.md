@@ -1694,10 +1694,10 @@ No, that that never made sense to me.
 No, what I am told and what I really believe is that if these people are not rehabilitated, then they're just absorbed back into the uncreated mass. In other words, you and I will keep our individuality, but they won't.
 
 [02:12:57] Art Bell:  
-Wildcard line, you're on the air with Sylvia Browne.
+Wildcard line, you're on the air with Sylvia Browne. Hello.
 
 [02:13:01] Caller 2 (Derek Law):  
-Hello. Yes. Good morning, Art and Sylvia.
+Yes. Good morning, Art and Sylvia.
 
 [02:13:04] Art Bell:  
 Good morning, sir.
@@ -2117,10 +2117,16 @@ All right. Thank you for calling. East of the Rockies. You're on the air with Sy
 Hi, Art.
 
 [02:30:02] Art Bell:  
-Hi,
+Hi.
 
 [02:30:03] Caller 8:  
-Sylvia. Yes. Hi. Yeah. I just want to say I didn't believe in any of the things that you do until from anyone. I didn't see you. I saw you first time two or three years on a TV show on the black gentleman's show.
+Hi, Sylvia.
+
+[02:30:04] Sylvia Browne:  
+Yes. Hi.
+
+[02:30:05] Caller 8:  
+Yeah. I just want to say I didn't believe in any of the things that you do until from anyone. I didn't see you. I saw you first time two or three years on a TV show on the black gentleman's show.
 
 [02:30:16] Sylvia Browne:  
 Yeah, Montel.

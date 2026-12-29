@@ -247,10 +247,10 @@ Yeah, the lineage.
 But that's what it was. It was a Viking cap. I didn't tell him that, but we both had the same experiences. He both said something similar, and his, instead of, you know, just out of the room, his was in the hallway, and it walked down the hallway and disappeared. But it was like a huge Viking.
 
 [00:23:57] Art Bell:  
-I'm with you all the way, and I can't think of anything that I would less like to see than something with glowing red eyes. That creeps me out. That always creeps me out. Glowing red eyes- I know are bad. Very bad. No matter what else, what other form the creature has, the glowing red eyes. Oh, they're very bad. And by the way, just so there's no mistake about it, if I ever encountered one of these things and I had to invoke a name to get it gone, you can bet your bottom dollar it wouldn't be my name. You all want to try that? You go right ahead. Wildcard line, you're on the air.
+I'm with you all the way, and I can't think of anything that I would less like to see than something with glowing red eyes. That creeps me out. That always creeps me out. Glowing red eyes- I know are bad. Very bad. No matter what else, what other form the creature has, the glowing red eyes. Oh, they're very bad. And by the way, just so there's no mistake about it, if I ever encountered one of these things and I had to invoke a name to get it gone, you can bet your bottom dollar it wouldn't be my name. You all want to try that? You go right ahead. Wildcard line, you're on the air. Hello.
 
 [00:24:43] Caller 5 (Robert):  
-Hello. Hello, Art.
+Hello, Art.
 
 [00:24:44] Art Bell:  
 Hi.
@@ -991,7 +991,13 @@ It's actually taken objects and then they've disappeared and then they'll reappe
 You know, that sounds a lot like a poltergeist.
 
 [01:07:17] Caller 13 (Matt):  
-Lovely. Well, you know what else it's done? One time, my brother. This was before he moved out. My older brother. He's reading a book and all of a sudden he calls me upstairs and he's like, Matt. He's like something happened. I'm like, well, what do you mean? I smelled this awful smell, and it started burning his hair.
+Lovely. Well, you know what else it's done? One time, my brother. This was before he moved out. My older brother. He's reading a book and all of a sudden he calls me upstairs and he's like, Matt. He's like something happened. I'm like, well, what do you mean? I smelt this awful smell.
+
+[01:07:34] Art Bell:  
+Yeah.
+
+[01:07:34] Caller 13 (Matt):  
+And it started burning his hair.
 
 [01:07:38] Art Bell:  
 What?
@@ -1216,13 +1222,19 @@ Yes.
 And it was just- it was really overwhelming. And then I went and I showed this picture to a friend, and she said, "I never believed you about your ghost until I went and visited a friend who went to Santa Barbara and I walked through that graveyard." She said, "I just had to get out of there. It was- I was panicking."
 
 [01:20:32] Art Bell:  
-Well, see now, there's another aspect, thank you, of all this that bothers me, and that is graveyards. Again, I'm going to say this, and I don't know how you all want to be disposed of when your time on Earth is gone, but graveyards don't sound too good to me. I mean, in terms of where I think I would like to go when my time comes, I'm leaning toward the ash idea. This graveyard thing- I don't know. Don't want to think that there's any consciousness left, and if there is, that it's stuck anywhere near a graveyard, because that wouldn't be a good place to spend a lot of after time. We're going to have our, by the way, our electronic voice phenomena people on again soon. They record voices in graveyards. So you see what I mean? Think about your own final disposal. Do you really, really want to be down six for at least part of the day? East of the Rockies, you're on the air.
+Well, see now, there's another aspect, thank you, of all this that bothers me, and that is graveyards. Again, I'm going to say this, and I don't know how you all want to be disposed of when your time on Earth is gone, but graveyards don't sound too good to me. I mean, in terms of where I think I would like to go when my time comes, I'm leaning toward the ash idea. This graveyard thing- I don't know. Don't want to think that there's any consciousness left, and if there is, that it's stuck anywhere near a graveyard, because that wouldn't be a good place to spend a lot of after time. We're going to have our, by the way, our electronic voice phenomena people on again soon. They record voices in graveyards. So you see what I mean? Think about your own final disposal. Do you really, really want to be down six for at least part of the day? East of the Rockies, you're on the air. Hi. Hello.
 
 [01:21:53] Caller 17:  
-Hi. Hello. Hello.
+Hello.
 
 [01:21:54] Art Bell:  
-Hello. Yes, sir. Yes.
+Hello.
+
+[01:21:55] Caller 17:  
+Yes, sir.
+
+[01:21:56] Art Bell:  
+Yes.
 
 [01:21:56] Caller 17:  
 Great. Hello, Art.
@@ -1606,10 +1618,10 @@ Appreciate the story, sir.
 Thank you.
 
 [01:44:53] Art Bell:  
-East of the Rockies, you're on the air.
+East of the Rockies, you're on the air. Hello.
 
 [01:44:55] Caller 23 (Jim):  
-Hello. Good morning, Art. How are you this morning?
+Good morning, Art. How are you this morning?
 
 [01:44:57] Art Bell:  
 Well, okay, sorta.
@@ -2311,7 +2323,13 @@ Thanks.
 Thank you. Wildcard line, you're on the air.
 
 [02:13:59] Caller 31:  
-Hello. Hello. Yeah, this happened about summer of '97.
+Hello.
+
+[02:14:00] Art Bell:  
+Hello.
+
+[02:14:01] Caller 31:  
+Yeah, this happened about summer of '97.
 
 [02:14:03] Art Bell:  
 It's going to have to be a real fast one because our program is ending.

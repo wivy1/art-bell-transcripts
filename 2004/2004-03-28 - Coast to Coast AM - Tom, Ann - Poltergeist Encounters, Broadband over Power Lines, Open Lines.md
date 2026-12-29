@@ -551,7 +551,13 @@ Well, once again, gave me the suggestions of videotape and electromagnetic measu
 Anything, anything caught on that yet?
 
 [00:26:54] Tom:  
-Well, I honestly haven't played anything back yet. It's been just talking and letting the recorder run, so we'll have to see what you know what we may hear.
+Well, I honestly haven't played anything back yet.
+
+[00:26:58] Art Bell:  
+Okay.
+
+[00:26:58] Tom:  
+It's been just talking and letting the recorder run, so we'll have to see what you know what we may hear.
 
 [00:27:04] Art Bell:  
 All right, buddy. Listen, I can't tell you how I appreciate this, and I would like to stay in touch with you on this story so that we can kind of follow it to whatever conclusion it might have.
@@ -1691,7 +1697,7 @@ Okay, all right.
 And anyway, I got called into the office. Actually, escorted into the office by the teacher was on a duty, and the principal started to yell at me. And I said, "Wait a minute! I said you don't have all the facts. I said the boys were attacking the girl, and I stopped them. And I said, if I have to get out, you know, attack you to stop hurting the girl, I will do that too. And the principal just smiled and he says, "Good. I'm hoping somebody would step forward to help this girl out because she is different.
 
 [01:38:04] Art Bell:  
-Well, I'm glad you did that. I don't see what the big deal is anyway. So what if somebody? I you know, but kids, I guess, are really mean, aren't But basically, so what if somebody has six fingers? So what? It's just-are we really? I guess the answer to that question is yes, we really are. I-I had an email yesterday that I just-it's like, oh man, Stone Age people. Basically, this email said, you know, " kill all the blacks, kill all the Jews. Hey, Art, you know it's the right thing to do." This kind of email, and when I see something like that, I-I wonder how far have we really come? Very far. I mean, how many of these people are there? We had the Nazis, right? And do you ever wonder could that happen again? Well, maybe it could because we have people who will discriminate against other people to the point of final solutions because they're different in some way, either religiously or physically or whatever. Some difference, and so if you're not like every other human with the five digits upon each hand, well then you know you're in for getting beatings or whatever. And if that's still really true, then how far have we come? West of the Rockies, you're on the air. Hello.
+Well, I'm glad you did that. I don't see what the big deal is anyway. So what if somebody? I you know, but kids, I guess, are really mean, aren't they? But basically, so what if somebody has six fingers? So what? It's just-are we really? I guess the answer to that question is yes, we really are. I-I had an email yesterday that I just-it's like, oh man, Stone Age people. Basically, this email said, you know, " kill all the blacks, kill all the Jews. Hey, Art, you know it's the right thing to do." This kind of email, and when I see something like that, I-I wonder how far have we really come? Very far. I mean, how many of these people are there? We had the Nazis, right? And do you ever wonder could that happen again? Well, maybe it could because we have people who will discriminate against other people to the point of final solutions because they're different in some way, either religiously or physically or whatever. Some difference, and so if you're not like every other human with the five digits upon each hand, well then you know you're in for getting beatings or whatever. And if that's still really true, then how far have we come? West of the Rockies, you're on the air. Hello.
 
 [01:39:27] Caller 13:  
 Hello.
@@ -1960,7 +1966,13 @@ And they looked natural, unless you were just looking because their fingers were
 Made for a piano.
 
 [01:52:44] Caller 15 (Marty):  
-Yes, and she asked me if you know if she could teach me something a little easier. What did I know that you know the words to that she could play for me? And I told her "Somewhere Over the Rainbow". And so she taught me how to play that song with just in a few minutes. And then she started. I asked her about her fingers. Of course, being you know 10 years old, you think you can ask people anything.
+Yes, and she asked me if you know if she could teach me something a little easier. What did I know that you know the words to that she could play for me? And I told her "Somewhere Over the Rainbow".
+
+[01:52:57] Art Bell:  
+Mm.
+
+[01:52:58] Caller 15 (Marty):  
+And so she taught me how to play that song with just in a few minutes. And then she started. I asked her about her fingers. Of course, being you know 10 years old, you think you can ask people anything.
 
 [01:53:13] Art Bell:  
 Yeah,
@@ -2500,7 +2512,13 @@ To 550 KFYI. Of course. I'm calling about something that I've been kind of putti
 So have I.
 
 [02:17:32] Caller 23 (Dennis):  
-And yeah, I've noticed that over the years, you're getting pretty savvy in a lot of stuff. But I've been studying comparative religion and comparative mythology, and I've got a major interest in, I guess, what you could call ancient prehistory. And specifically tonight, I've been thinking about. I'd like to talk about how the ancients possibly moved stones, and not just move stones, but even
+And yeah, I've noticed that over the years, you're getting pretty savvy in a lot of stuff. But I've been studying comparative religion and comparative mythology,
+
+[02:17:49] Art Bell:  
+Mm-hmm.
+
+[02:17:50] Caller 23 (Dennis):  
+and I've got a major interest in, I guess, what you could call ancient prehistory. And specifically tonight, I've been thinking about. I'd like to talk about how the ancients possibly moved stones, and not just move stones, but even
 
 [02:18:11] Art Bell:  
 As in building the pyramid, as in that sort of thing.
@@ -2734,7 +2752,13 @@ Okay.
 All right. Now go ahead.
 
 [02:28:00] Caller 27 (Ann):  
-And I was sitting there on the edge of my bed, and I was physically or pushed back on my bed. There was my husband was in the other room. I couldn't speak out. I was forced back on my bed, and my knees, my legs were forced open, and I felt an extreme cramping in my. I don't know if it was an ovary or my uterus. I don't know if I was implanted or if I was possibly an egg was extracted.
+And I was sitting there on the edge of my bed, and I was physically or pushed back on my bed. There was my husband was in the other room. I couldn't speak out. I was forced back on my bed, and my knees, my legs were forced open, and I felt an extreme cramping in my. I don't know if it was an ovary or my uterus.
+
+[02:28:24] Art Bell:  
+Mm-hmm.
+
+[02:28:24] Caller 27 (Ann):  
+I don't know if I was implanted or if I was possibly an egg was extracted.
 
 [02:28:29] Art Bell:  
 But you were attacked one way or the other.

@@ -1327,7 +1327,13 @@ And they come to change belief systems, and the one, damnable, jealous, hateful 
 Right?
 
 [01:36:38] Dannion Brinkley:  
-But he lives in the Christ consciousness, and he takes care of his people and he handles this. And for someone to tell me that that person is going to hell, that's just ridiculous.
+But he lives in the Christ consciousness,
+
+[01:36:41] Art Bell:  
+Right.
+
+[01:36:42] Dannion Brinkley:  
+and he takes care of his people and he handles this. And for someone to tell me that that person is going to hell, that's just ridiculous.
 
 [01:36:48] Art Bell:  
 I feel the same way about that. Then I feel the same way. But bottom line is, just so that I'm straight and everybody's straight here, you believe Jesus was a real man who walked upon the earth, Yehoshua ben Joseph, who was a grandmaster, but one of many, and not necessarily as described, the precise son of our Creator God.

@@ -1343,13 +1343,25 @@ And when you see something, MUFON will send you a form, and you will fill it out
 I remember two of them.
 
 [01:18:57] Art Bell:  
-And I-that's right. And but one really major one with the triangle. And I filled out a MUFON report and sent it in, and never heard another word. Now, you're very public. You're on my program. You're on-I presume-other programs from time to time, and you willingly tape and put out over the air exactly what you get. Generally, when you file a report with MUFON, it's my experience that it kind of disappears into a black hole, and the public really never hears about it.
+And I-that's right. And but one really major one with the triangle.
+
+[01:19:02] Peter Davenport:  
+Mm-hmm.
+
+[01:19:02] Art Bell:  
+And I filled out a MUFON report and sent it in, and never heard another word. Now, you're very public. You're on my program. You're on-I presume-other programs from time to time, and you willingly tape and put out over the air exactly what you get. Generally, when you file a report with MUFON, it's my experience that it kind of disappears into a black hole, and the public really never hears about it.
 
 [01:19:33] Peter Davenport:  
 I have heard these comments, but I must say that I'm really not comfortable in discussing what other people or other organizations do in this field. The field is rife with these internecine battles that take place between personalities. And I, first of all, I choose to avoid it. It drains my energy and wastes my time. Number two, I feel this is not perhaps not the proper venue for airing dirty laundry, if there would be any in this case.
 
 [01:20:05] Art Bell:  
-It may be just a matter of bureaucracy, Peter. In other words, your organization is small, fast, reactive. MUFON is rather large and has a nationwide bureaucracy.
+It may be just a matter of bureaucracy, Peter. In other words, your organization is small, fast, reactive.
+
+[01:20:14] Peter Davenport:  
+Yep.
+
+[01:20:14] Art Bell:  
+MUFON is rather large and has a nationwide bureaucracy.
 
 [01:20:20] Peter Davenport:  
 They have done a tremendous service. Walt Andrus, in particular,

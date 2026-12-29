@@ -1493,7 +1493,13 @@ The federal government, I think, is lowballing it. Talking now, $5.5 billion to 
 Okay.
 
 [02:01:23] Gary North:  
-And this, in my opinion, is the big one. We haven't talked about it. That's embedded chips. The chips that are built into the microprocessors and into all kinds of telecommunications equipment and electrical equipment, the chips themselves have been programmed with the Millennium Bug in them. The latest I have seen was David Hall. By the way, it's not the David Hall of the coin selling, but David Hall, the programmer. He hit me with a new one just in the last week. He estimates 40 billion chips have been produced, and he's estimating now above 1, possibly as high as 5%, are defective.
+And this, in my opinion, is the big one. We haven't talked about it. That's embedded chips. The chips that are built into the microprocessors and into all kinds of telecommunications equipment and electrical equipment, the chips themselves have been programmed with the Millennium Bug in them. The latest I have seen was David Hall. By the way, it's not the David Hall of the coin selling-
+
+[02:01:52] Art Bell:  
+I understand.
+
+[02:01:52] Gary North:  
+But David Hall, the programmer. He hit me with a new one just in the last week. He estimates 40 billion chips have been produced, and he's estimating now above 1, possibly as high as 5%, are defective.
 
 [02:02:09] Art Bell:  
 Oh my!

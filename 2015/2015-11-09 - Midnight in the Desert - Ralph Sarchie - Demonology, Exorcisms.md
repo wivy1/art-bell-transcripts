@@ -113,13 +113,25 @@ Well, I was off duty, and I saw some guy running from a location. I live right a
 Oh God!
 
 [00:16:28] Ralph Sarchie:  
-And you know, I immediately charged him, and I knocked him over a- there was a little chain to keep people off the grass, and I knocked him over that. And he fell down, and when I went to jump on top of him, he fired one shot, and it just so happened that it went between the trunk of my body and my right arm, and it just grazed my arm. And the second shot went into the ground. And they taught us in the academy to, if somebody grabs your weapon, is to grab the cylinder and the hammer and just hold it, and the gun cannot fire. It was a revolver at the time.
+And you know, I immediately charged him, and I knocked him over a- there was a little chain to keep people off the grass, and I knocked him over that. And he fell down, and when I went to jump on top of him, he fired one shot, and it just so happened that it went between the trunk of my body and my right arm, and it just grazed my arm. And the second shot went into the ground. And they taught us in the academy to, if somebody grabs your weapon, is to grab the cylinder and the hammer and just hold it, and the gun cannot fire.
+
+[00:17:07] Art Bell:  
+That's right.
+
+[00:17:07] Ralph Sarchie:  
+It was a revolver at the time.
 
 [00:17:09] Art Bell:  
 Sure.
 
 [00:17:10] Ralph Sarchie:  
-And I still have the scar because I grabbed that weapon so hard that that hammer went right into the palm of my hand. Wow! I didn't feel it, of course, at the time. I was, you know, worried about not getting shot. So the only senses that I really had were my sight. I don't remember hearing anything. I don't remember feeling anything. All I remember doing is seeing.
+And I still have the scar because I grabbed that weapon so hard that that hammer went right into the palm of my hand.
+
+[00:17:17] Art Bell:  
+Wow!
+
+[00:17:19] Ralph Sarchie:  
+I didn't feel it, of course, at the time. I was, you know, worried about not getting shot. So the only senses that I really had were my sight. I don't remember hearing anything. I don't remember feeling anything. All I remember doing is seeing.
 
 [00:17:36] Art Bell:  
 Yeah. I wonder would they teach cops now with semi-automatics and 15-round clips?
@@ -458,7 +470,13 @@ Yes.
 What would they be?
 
 [00:52:52] Ralph Sarchie:  
-The first stage would be the infestation. That's the external phenomenon happening at a location, right? And then the next stage is a two-part stage. It's an oppression and an obsession stage. One is an external attack. One is an internal attack. The oppression is basically we consider oppression being infestation on steroids. Things are completely out of control in the house externally, but at the same time, there's usually a lot of influence, a lot of internalized attacks from the demonic to push people further into sin, further away from God, which leads into the third stage of possession. But there are demonic possession, which is pretty self-explanatory. But there are two other stages that are also involved. The initial stage would be an invitation. There needs to be some form of an invitation in order to bring that demon or allow that demon to enter into our plane of existence and actually manipulate our physical environment.
+The first stage would be the infestation. That's the external phenomenon happening at a location, right? And then the next stage is a two-part stage. It's an oppression and an obsession stage. One is an external attack. One is an internal attack. The oppression is basically we consider oppression being infestation on steroids. Things are completely out of control in the house externally, but at the same time, there's usually a lot of influence, a lot of internalized attacks from the demonic to push people further into sin, further away from God, which leads into the third stage of possession. But there are demonic possession, which is pretty self-explanatory. But there are two other stages that are also involved. The initial stage would be an invitation. There needs to be some form of an invitation
+
+[00:53:55] Art Bell:  
+Really?
+
+[00:53:56] Ralph Sarchie:  
+in order to bring that demon or allow that demon to enter into our plane of existence and actually manipulate our physical environment.
 
 [00:54:04] Art Bell:  
 Okay, well that that would seem to run contrary to what you said earlier about the five-year-old. Remember the five-year-old?
@@ -710,7 +728,13 @@ It's a safe way to go through life, and it's usually when you're involved in som
 Okay, but that's a yes.
 
 [01:24:17] Ralph Sarchie:  
-Well, you know, I can only assume at this point. There's been a lot of things that I've heard about Father Martin over the years that within the last year have either been disproven or proven to me. So I wouldn't doubt it, but I don't know for sure, so I really can't say.
+Well, you know, I can only assume at this point.
+
+[01:24:25] Art Bell:  
+Uh-huh.
+
+[01:24:26] Ralph Sarchie:  
+There's been a lot of things that I've heard about Father Martin over the years that within the last year have either been disproven or proven to me. So I wouldn't doubt it, but I don't know for sure, so I really can't say.
 
 [01:24:41] Art Bell:  
 But you've heard these things.

@@ -48,7 +48,13 @@ Yes, it works. It does work. Let me ask you this: If you had had an opportunity 
 Or right after?
 
 [00:11:48] Art Bell:  
-No, no, no, no, prior to her encounter. I mean, now remember, she is allegedly going up to a hotel room at the invite of the president of the U.S. She is an employee of the state of Arkansas, right? All right. So here we have a classic case of big boss, little employee. A clear invitation to sexual occurrences. So if you'd had a chance to interview her prior to her visit to the suite, what would you have said?
+No, no, no, no, prior to her encounter. I mean, now remember, she is allegedly going up to a hotel room at the invite of the president of the U.S. She is an employee of the state of Arkansas, right?
+
+[00:12:04] Rosalie Osias:  
+Mm-hmm.
+
+[00:12:05] Art Bell:  
+All right. So here we have a classic case of big boss, little employee. A clear invitation to sexual occurrences. So if you'd had a chance to interview her prior to her visit to the suite, what would you have said?
 
 [00:12:29] Rosalie Osias:  
 What I would have said was, "What a tremendous opportunity you're getting." I would go right up there, and I would send everybody out, and I would stay with Bill behind closed doors, and no one's going to know what I'm doing behind those closed doors, but when I walk out of that room,

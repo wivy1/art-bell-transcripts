@@ -36,8 +36,8 @@ Oh, congratulations, Anthony.
 [00:27:38] Caller 1 (Anthony):  
 Thanks. Thanks a lot. I'm moving on up, and I'm off to college too. This, which means I have internet access. I've emailed you a couple times, but I'm waiting for a response. But you talking with me tonight is enough. And I pulled a whole bunch of pictures of you off the internet and printed up and put in my board in my room. And my roommate says it's like a shrine to you. And I'm not fooling you. You can ask Roger.
 
-[00:28:00] Art Bell:  
-No, don't make shrines to me, Anthony.
+[00:27:59] Art Bell:  
+A shrine, Anthony? No, don't make shrines to me, Anthony.
 
 [00:28:03] Caller 1 (Anthony):  
 Really? Why shouldn't I? Well,
@@ -2077,10 +2077,10 @@ And I just I got right up behind the truck and threw it into neutral and turned 
 Were you lucky to hit the DOT bar in the back of the trailer?
 
 [02:02:53] Art Bell:  
-Yeah, yeah, yeah. I knew. Don't try that. One
+Yeah, yeah, yeah. I knew. Don't try that.
 
-[02:02:57] Caller 26 (Mike):  
-Other thing, though.
+[02:02:56] Caller 26 (Mike):  
+One other thing, though.
 
 [02:02:57] Art Bell:  
 Yes.

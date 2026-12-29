@@ -1061,10 +1061,10 @@ It- I mean, it gives new meaning to the term "Satan bug."
 Satan bug, boy. All right. Somebody here asks. I'm going to drag you away from this now because I know you have other things you want to talk about.
 
 [01:17:18] Edward A. Dames:  
-Good, Art.
+Good.
 
 [01:17:20] Art Bell:  
-I've been listening to you for a year now, and I've heard many predictions of Earth changes around the millennium. I have a family in the Caribbean, Ed's in Hawaii, but I want to know how's it going to be in the Caribbean. This is somebody from New York City.
+Art, I've been listening to you for a year now, and I've heard many predictions of Earth changes around the millennium. I have a family in the Caribbean, Ed's in Hawaii, but I want to know how's it going to be in the Caribbean. This is somebody from New York City.
 
 [01:17:34] Edward A. Dames:  
 I don't know, Art. I just don't know. There's what I did was look at one particular. There's two reasons why I'm in Maui. Two reasons. One is because I know it's a safe zone. One of the reasons is that the population density is low. The resources I can live off the resources here if everything goes down. Right?

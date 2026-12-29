@@ -529,7 +529,13 @@ All right. Thank you, and take care. Well, so far, pretty thoughtful stuff. Inte
 Yes.
 
 [00:35:27] Art Bell:  
-Where? First of all, turn your radio off, please. Okay. Okay. I'm going to have to cut that out, and we'll just make it Gregory. And Gregory, where are you calling from?
+Where? First of all, turn your radio off, please.
+
+[00:35:30] Caller 11 (Gregory):  
+Okay.
+
+[00:35:31] Art Bell:  
+Okay. I'm going to have to cut that out, and we'll just make it Gregory. And Gregory, where are you calling from?
 
 [00:35:37] Caller 11 (Gregory):  
 I'm calling from Little Rock, Arkansas.
@@ -2557,7 +2563,7 @@ Yeah. Hi. Am I on the air?
 Ah, you are. Where are you?
 
 [01:51:03] Caller 48:  
-Yeah, I'm calling from Toronto on Mojo 640.
+Yeah, I'm calling from Toronto on Mojo 640 AM.
 
 [01:51:07] Art Bell:  
 Yes, sir. Yes, sir.

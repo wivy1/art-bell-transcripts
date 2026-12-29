@@ -1192,7 +1192,13 @@ There are of course always alternatives. To me, prevention is very important. Be
 I suppose if you were to go to a doctor and say, "Look, I'm preparing for Y2K. How about a little penicillin?"
 
 [01:07:20] Lia Marie Danks:  
-Yeah, there's a doctor on the net that I'm in contact with. He's trying to prepare packages of Y2K, basically antibiotics. That's what he's concentrating on, and he has been prevented from doing this.
+Yeah, there's a doctor on the net that I'm in contact with. He's trying to prepare packages of Y2K, basically antibiotics. That's what he's concentrating on,
+
+[01:07:32] Art Bell:  
+Right.
+
+[01:07:32] Lia Marie Danks:  
+And he has been prevented from doing this.
 
 [01:07:35] Art Bell:  
 What?

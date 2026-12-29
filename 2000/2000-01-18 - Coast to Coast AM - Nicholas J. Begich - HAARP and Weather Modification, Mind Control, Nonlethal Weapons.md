@@ -94,7 +94,13 @@ Yeah, good talking to you.
 Take care. Yeah, that that was in Anchorage, and I suspect it's still the case. So it'd be fun for you know to hear from somebody in Anchorage or even Fairbanks. That'd be better. When it really got that cold, nobody in their right mind you know goes outside for any reason when you don't have to. So I mean, you are stuck inside, and they have cabin fever up there, and drives a lot of people crazy. And so as a result, the way to handle it in Anchorage, my recollection is, you partied all the time. My God, there were a lot of parties. West of the Rockies, you're on the air. Hi.
 
 [00:16:17] Caller 2 (Robert):  
-Hello, Mr. Bell. This is Robert in San Joaquin Valley, California. Yes, sir. We finally got some rain over here.
+Hello, Mr. Bell. This is Robert in San Joaquin Valley, California.
+
+[00:16:20] Art Bell:  
+Yes, sir.
+
+[00:16:21] Caller 2 (Robert):  
+We finally got some rain over here.
 
 [00:16:23] Art Bell:  
 Yeah, I know. It's been drizzling here. We've had four straight days of solid cloud cover here in the desert.
@@ -409,7 +415,13 @@ Just picture, like all that audience out there, naked as Jaybirds, with all thei
 That's right, the whole underwear thing.
 
 [00:33:57] Art Bell:  
-Yeah, right. And so they're all like that. Yes. What's to be nervous about?
+Yeah, right. And so they're all like that.
+
+[00:33:59] Caller 5 (James):  
+Yes.
+
+[00:34:00] Art Bell:  
+What's to be nervous about?
 
 [00:34:01] Caller 5 (James):  
 But the main thing, actually, I did have in mind.

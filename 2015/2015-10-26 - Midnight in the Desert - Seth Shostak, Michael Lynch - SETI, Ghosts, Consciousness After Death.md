@@ -943,7 +943,13 @@ Now we go along. Now I see this entity again, so I get really curious, and so it
 Really?
 
 [01:16:02] Michael Lynch:  
-And throughout the rest of the tour, this entity stayed with the group. Now, what I'm trying to get to is when I processed that from videotape into my computer, it looked very similar to a rod, the squiggly lines, but on my videotape, it didn't. It was a solid white mass moving incredibly fast and maintaining an orbit around this group.
+And throughout the rest of the tour, this entity stayed with the group. Now, what I'm trying to get to is when I processed that from videotape into my computer, it looked very similar to a rod, the squiggly lines,
+
+[01:16:20] Art Bell:  
+Mm-hmm.
+
+[01:16:20] Michael Lynch:  
+but on my videotape, it didn't. It was a solid white mass moving incredibly fast and maintaining an orbit around this group.
 
 [01:16:30] Art Bell:  
 Wow!
@@ -1626,7 +1632,13 @@ He doesn't do it for money or anything. But-
 That's fine. In fact, it's better if he doesn't do it for money. I really am a hands-on guy. I want to see. That's why I was impressed by the doctor's photographs tonight. I want to see evidence, either photographic evidence, or I want to hear it, or whatever. So if he's got actual, you said sentences, right?
 
 [02:22:14] Caller 7:  
-Yes, Stephen Huff has whole sentences from dozens of different boxes, communications with dozens of spirits-it's all up on YouTube, so it can all be validated. But I have one quick question for the doctor in relation to these. Sometimes these spirit boxes get used by people who are speaking in English, but they do it in countries where that's not the primary language, say in Mexico or some place in Europe, and they're still getting responses even though they're in another language. Would the doctor perhaps have a possible explanation as to why that's the case?
+Yes, Stephen Huff has whole sentences from dozens of different boxes, communications with dozens of spirits-it's all up on YouTube, so it can all be validated. But I have one quick question for the doctor
+
+[02:22:28] Art Bell:  
+Go ahead.
+
+[02:22:28] Caller 7:  
+in relation to these. Sometimes these spirit boxes get used by people who are speaking in English, but they do it in countries where that's not the primary language, say in Mexico or some place in Europe, and they're still getting responses even though they're in another language. Would the doctor perhaps have a possible explanation as to why that's the case?
 
 [02:22:50] Art Bell:  
 I'd love to hear it. Sure, doctor.

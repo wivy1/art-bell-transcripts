@@ -1863,10 +1863,7 @@ Yeah.
 All right. Wild card line, you're on the air. Hello.
 
 [01:53:44] Caller 42 (Jim):  
-Yeah.
-
-[01:53:45] Caller 42 (Jim):  
-This is Jim from Austin.
+Yeah. This is Jim from Austin.
 
 [01:53:46] Art Bell:  
 Hi, Jim from Austin.
@@ -3007,10 +3004,10 @@ If you close your eyes, you can see the scaly back on it. You can see it beginni
 Okay, thanks.
 
 [02:40:34] Art Bell:  
-Thank you very much for the call. By the way, I'm in my own... I'm on my own website right now, and I'm in one of... I'm in something called the Sneaker Chat Room, if anybody wants to come in. The Sneaker Chat Room. It's on my website, `www.artbell.com`. First time I've ever been in this particular chat room, the Sneaker Chat Room. First-time caller line, you're on the air.
+Thank you very much for the call. By the way, I'm in my own... I'm on my own website right now, and I'm in one of... I'm in something called the Sneaker Chat Room, if anybody wants to come in. The Sneaker Chat Room. It's on my website, `www.artbell.com`. First time I've ever been in this particular chat room, the Sneaker Chat Room. First-time caller line, you're on the air. Hi.
 
-[02:41:06] Caller 65 (Craig):  
-Hi. Hello, Art.
+[02:41:08] Caller 65 (Craig):  
+Hello, Art.
 
 [02:41:09] Art Bell:  
 Hello there.
@@ -3070,10 +3067,7 @@ Beware.
 All right, thank you. It was him. From Ser... So now we know where he is. Syracuse, New York. Syracuse, New York. That's where he is. And you could tell he was on the move, probably using cellular. West of the Rockies, you're on the air. Hello.
 
 [02:42:35] Caller 66:  
-Yes.
-
-[02:42:36] Caller 66:  
-All right.
+Yes, Art?
 
 [02:42:36] Art Bell:  
 Yes.
@@ -3085,16 +3079,13 @@ Yes.
 Extinguish your radio for me, please.
 
 [02:42:40] Caller 66:  
-Okay.
+Okay. Hold on.
 
-[02:42:41] Caller 66:  
-Hold on. Hold it.
+[02:42:43] Art Bell:  
+Holding.
 
-[02:42:42] Art Bell:  
-Okay.
-
-[02:42:42] Caller 66:  
-I'm calling from Mexicali, Mexico.
+[02:42:43] Caller 66:  
+Okay, I'm calling from Mexicali, Mexico.
 
 [02:42:44] Art Bell:  
 All right.
@@ -3833,10 +3824,10 @@ That's one of them.
 Yeah, I think you've got a point there.
 
 [03:08:39] Art Bell:  
-All right, thank you very much. She really is cute. East of the Rockies, you are on the air.
+All right, thank you very much. She really is cute. East of the Rockies, you are on the air. Hi.
 
 [03:08:46] Caller 79 (Tim):  
-Hi. Hi, this is Tim from Casper, Wyoming.
+Hi, this is Tim from Casper, Wyoming.
 
 [03:08:48] Art Bell:  
 Hi, Tim.
@@ -4174,10 +4165,10 @@ Okay, that's what I was talking about. Okay, well, thanks a lot, Art.
 Just wanted to know about that comet.
 
 [03:23:43] Art Bell:  
-Thank you, take care. Yes, I have heard it's kind of jumping out at you now. East of the Rockies, you're on the air.
+Thank you, take care. Yes, I have heard it's kind of jumping out at you now. East of the Rockies, you're on the air. Hi.
 
 [03:23:49] Caller 85:  
-Hi. Hi, Art. How are you?
+Hi, Art. How are you?
 
 [03:23:51] Art Bell:  
 Okay.

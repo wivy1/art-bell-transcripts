@@ -137,13 +137,25 @@ Well, I know the president has had a lot to say about this lately, but then the 
 Well, that's possible. We certainly have these different interpretations, but the fact is that the measurements that have been taken do indicate that the Earth is warming and the El Nino is unprecedented in its strength, and therefore, that that.
 
 [00:18:54] Art Bell:  
-Okay, we're having a telephone connection problem here. It seems like you're cutting out on me. Okay. Every few seconds.
+Okay, we're having a telephone connection problem here. It seems like you're cutting out on me.
+
+[00:19:00] Brian O'Leary:  
+Okay.
+
+[00:19:00] Art Bell:  
+Every few seconds.
 
 [00:19:01] Brian O'Leary:  
 I'm here.
 
 [00:19:03] Art Bell:  
-Okay. I'm here. Okay. There was a problem there. It kind of cut out on us.
+Okay.
+
+[00:19:03] Brian O'Leary:  
+I'm here.
+
+[00:19:04] Art Bell:  
+Okay. There was a problem there. It kind of cut out on us.
 
 [00:19:07] Brian O'Leary:  
 I'm here.
@@ -1255,85 +1267,91 @@ To an extent, yeah. I think we're here to do God's work and learn a little bit a
 [01:45:51] Art Bell:  
 All right. Well, look, I appreciate your call, and I don't. I'm not certain that I agree with you. I, you know, I don't know that I have concluded that we are here to serve God. We may be here to learn about God, or really almost hard to discuss because it's hard to put words to. Hello, Art. Concerning what Patsy, the quote satanic witch end quote, had to say the other night, she for the most part was absolutely right. I'm a Christian, believe every word of the biblical scriptures. She obviously has knowledge of them. Satan worshippers will do anything to promote Satan. I read a short excerpt from the Satanic Bible once several years ago concerning sexual behavior. It basically stated that any type of sex with whomever or whatever is good, and of course this goes against God. Now, that I think I have a problem with. I suppose there is satanic sex, but I can't think of sex in general as satanic. I suppose, like everything else, there it could be applied. There could be a sexual experience that would be satanically inspired. I'll say that much, but I can't think of sex as ungodly. Or did he put us here and give us the ability and the desire and the passion for sex, which seems such a natural thing, to test us, to tempt us, and are we supposed to resist this? And does that mean that any sex that one has outside of the reason of procreation is of evil, is of the devil? I just can't believe that. That was from Jeff in North Carolina. He goes on. Although Patsy has been lied to by Satan, after all, he is the prince of lies. His followers are simply facing a brutal and horrific death at his hands. I hope Patsy will change sides one day. Well, Jeff, as you recall, Patsy admitted all of that and said she expects and waits for all of that to occur, and is not frightened by it and has accepted it. And that really is chilling to hear. From a friend of mine regarding propagation on the short wave bands. Friend of mine, up Bob, up in San Jose, says we have been having both solar activity and meteor showers. I was on 10-meter FM today, and there was the echo. There were weird sounds, and in about 15 minutes, I talked to Japan, England, the East Coast, and all signals were 20 to 30 over S9. So that would indicate that indeed we're beginning to get some weird occurrences in the ionosphere, and I'm not surprised by that. And I hope that the solar count continues up, and all the hams out there will know exactly what I'm talking about.        Hi, from a faxer who wishes to remain anonymous in Canada. Art, I agree wholeheartedly with your, in quotes, "feeling" about the cause of global change. It's very hard to qualify the cause with present attitudes toward the power of thought. And again, I think that there is a global change going on. I have thought this for years. I cannot prove it. I cannot prove global warming is real. I cannot prove. I certainly cannot prove that man is having an effect on this planet, but I believe that we are. What are the indicators? Frogs out there with gazillion legs, malformed frogs, frogs with eyes in their throat. Pfiesteria. This little new thing that waits at the bottom of the ocean for enough pollution to touch it, and then it takes off and begins putting open sores on fish, and it begins affecting people. I've got a new story in front of me right now indicating that sea turtles, according to scientists, now have massive, debilitating tumors. This is an Associated Press story. A fishing boat captain notices a giant sea turtle in shallow water near stand of mangroves just off the coast. He's seen them there before. Only this time, there's something horribly wrong. The green turtle, as big as the roof of a compact car, is covered with a gruesome growth of gray bulbous tissue. The mass, about half the size of the turtle itself, is slowly starving the animal by covering the eyes it uses to find food. The growths, non-cancerous tumors, have turned up in alarming numbers of sea turtles all over the world, and scientists are scrambling to find a cure while there still are some turtles left to save. Now this is associates and just out, and it's just you know the kind of thing that I'm talking about. So are you all following me on this? I cannot prove that man is what's doing this. I'm not sure anybody can prove that, but I have a very, very strong feeling, and I'm willing to admit to you that it is nothing more than a feeling that our presence, our industrial civilization, is causing this. I don't have an agenda. I'm not Al Gore. I don't think that we should all go back to the Stone Age and give up, you know, give up modern civilization. That we should give up our automobiles. That we should suddenly take a big step backward. But I do think we have a problem, and we need to do something about it. If that makes me a radical environmentalist, then so be it. I don't think it does. I think it just makes me somebody, who is aware of going on what's going on around him. Anyway, we'll get back to the phones in a moment. West of the Rockies, you're on the air. Hi.
 
-[01:53:53] Caller 20 (Jim):  
-Hi, Art. Hello. Hi, my name's Jim.
+[01:53:53] Caller 20 (Tim):  
+Hi, Art.
+
+[01:53:54] Art Bell:  
+Hello.
+
+[01:53:55] Caller 20 (Tim):  
+Hi, my name's Tim.
 
 [01:53:56] Art Bell:  
-Hi, Jim.
+Hi, Tim.
 
-[01:53:56] Caller 20 (Jim):  
+[01:53:56] Caller 20 (Tim):  
 I just wanted to talk to you about One of your callers earlier this evening that I've heard about and they're talking about witchcraft in the United States today.
 
 [01:54:07] Art Bell:  
 Okay.
 
-[01:54:10] Caller 20 (Jim):  
+[01:54:10] Caller 20 (Tim):  
 I wanted to set something straight here with a lot of people. Not everybody who believes in the science or religion of Wicca believes in the Christian view of Satan as their all power. There's a lot of us out there who are very loving people. You know, we're a nature-based religion. We don't follow the.
 
 [01:54:38] Art Bell:  
 Yep, I understand. Wicca is a nature-based religion. Basically, you worship nature.
 
-[01:54:44] Caller 20 (Jim):  
+[01:54:44] Caller 20 (Tim):  
 Yeah, exactly. And you know your guest who was on that you did the interview with the other night. I'm unfortunately I haven't been able to hear that one yet. Hoping for a repeat back up here in Washington. And you know basically for a lot of the people out there and a lot of the callers who are calling in and a lot of the response that are that's been given so far seems to be reflecting that we all believe in Satan. And-
 
 [01:55:16] Art Bell:  
 Then you don't.
 
-[01:55:17] Caller 20 (Jim):  
+[01:55:17] Caller 20 (Tim):  
 No, no. As a matter of fact, a lot of us don't.
 
 [01:55:18] Art Bell:  
 Do you believe? Do you believe in God?
 
-[01:55:21] Caller 20 (Jim):  
+[01:55:21] Caller 20 (Tim):  
 Ah, yes, I do believe there's a supreme being. There's a God and there's a goddess.
 
 [01:55:27] Art Bell:  
 And a goddess.
 
-[01:55:28] Caller 20 (Jim):  
+[01:55:28] Caller 20 (Tim):  
 Yes, there's a- it's a polarity thing. It's kind of hard to explain in a short period of time that we could probably discuss this.
 
 [01:55:35] Art Bell:  
 Okay, but in every other major area of human endeavor-
 
-[01:55:39] Caller 20 (Jim):  
+[01:55:39] Caller 20 (Tim):  
 Mm-hmm.
 
 [01:55:41] Art Bell:  
 Love, where there's love, there's hate.
 
-[01:55:45] Caller 20 (Jim):  
+[01:55:45] Caller 20 (Tim):  
 Yeah.
 
 [01:55:45] Art Bell:  
 Where there's joy, there's sorrow. There is an opposite to everything else. So why would if you do believe in a supreme being, why would you not believe that there is an opposite?
 
-[01:55:55] Caller 20 (Jim):  
+[01:55:55] Caller 20 (Tim):  
 Okay, what we firmly believe is that both the female and the male aspects of the deity hold both parts. I guess you can kind of compare it to the Roman or the Greek pantheon, where all of the gods and the goddesses there had both aspects of life within them, you know the love, the hate, the war, the peace.
 
 [01:56:19] Art Bell:  
 Yes, but you're talking of the human condition. I have good within me, and I no doubt have evil within me.
 
-[01:56:26] Caller 20 (Jim):  
+[01:56:26] Caller 20 (Tim):  
 Exactly.
 
 [01:56:27] Art Bell:  
 All right, and so do you, and so do we all, I suspect.
 
-[01:56:29] Caller 20 (Jim):  
+[01:56:29] Caller 20 (Tim):  
 Mm-hmm.
 
 [01:56:30] Art Bell:  
 Some of us disproportionately one or the other, but basically we all have both.
 
-[01:56:35] Caller 20 (Jim):  
+[01:56:35] Caller 20 (Tim):  
 Yeah.
 
 [01:56:35] Art Bell:  
 But now separate that from a supreme being. Now you say there is a supreme being, and that supreme being is like us, good and bad. That there is no ultimate good. The supreme being is not any better necessarily than we are, but shares the same foibles of good and evil.
 
-[01:56:59] Caller 20 (Jim):  
+[01:56:59] Caller 20 (Tim):  
 It's just like we are. If you were to apply this to a Christian view, we're created in the image of God. Okay. Well, our image has both the polarity of light and darkness within us. Why wouldn't the creator as well?
 
 [01:57:20] Art Bell:  
@@ -1574,7 +1592,13 @@ And how the blood is connected, and you know how it was picking up the resonance
 Well, I'm not at all comfortable, thank you, with the technology, not at all. In other words, obviously it is going to be possible. They say to produce a being, to take scrapings from you, or a sample of your DNA, and produce you minus a head and several other things, but the rest of the body would be intact: arms, legs, livers, lung, heart. And how you would keep such a aberration alive, I don't know. But they are suggesting, indeed, it will be possible. I am not comfortable with this, and I think we don't understand enough about the human spirit or soul. To definitively decide to begin producing these clones, for body parts. Without damning our own souls, and I know that seems somewhat religious, and I know it probably sounds somewhat hypocritical coming from somebody who doesn't really have his strict religious beliefs together according to the standards of those who are born again or whatever. But that's what I believe. That we're getting way out ahead of our ability to understand what we are doing. East of the Rockies, you're on the air. Hi.
 
 [02:16:25] Caller 25:  
-Hello. Hello. Hi, Art.
+Hello.
+
+[02:16:25] Art Bell:  
+Hello.
+
+[02:16:26] Caller 25:  
+Hi, Art.
 
 [02:16:27] Art Bell:  
 Hi.

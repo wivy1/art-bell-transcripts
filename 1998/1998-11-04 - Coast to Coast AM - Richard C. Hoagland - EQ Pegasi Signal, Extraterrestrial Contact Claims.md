@@ -75,7 +75,13 @@ Which indicates that not only do we have a real phenomena here, a real anomalous
 How convinced of this are you?
 
 [00:12:21] Richard C. Hoagland:  
-That there's a real signal? Very. The ATCA, the Australian Telescope Compact Array, is a miniature version of the VLA, the Very Large Array, which Jodie Foster used in the movie just south of me here in New Mexico.
+That there's a real signal?
+
+[00:12:22] Art Bell:  
+Mm-hmm.
+
+[00:12:23] Richard C. Hoagland:  
+Very. The ATCA, the Australian Telescope Compact Array, is a miniature version of the VLA, the Very Large Array, which Jodie Foster used in the movie just south of me here in New Mexico.
 
 [00:12:35] Art Bell:  
 Right.
@@ -739,7 +745,13 @@ Thank you. Anyway, the whole point of this is that the EQ designation is also bi
 Yes.
 
 [00:49:17] Richard C. Hoagland:  
-Sorry. The M-type dwarfs do flare. They're sun flares, except 1,000 times or 10,000 times brighter. Which would irradiate any planets with life on. By the way, which is another reason why Seth looking is weird. But here's where things get really interesting. EQ Pegasus. Pegasus is the flying horse, right? The horse of the wings.
+Sorry. The M-type dwarfs do flare. They're sun flares, except 1,000 times or 10,000 times brighter. Which would irradiate any planets with life on. By the way, which is another reason why Seth looking is weird. But here's where things get really interesting.
+
+[00:49:33] Art Bell:  
+Okay.
+
+[00:49:34] Richard C. Hoagland:  
+EQ Pegasi. Pegasus is the flying horse, right? The horse of the wings.
 
 [00:49:38] Art Bell:  
 Yes.
@@ -979,7 +991,13 @@ We have a red herring, the Paul Dore False Trail.
 Got that.
 
 [00:56:09] Richard C. Hoagland:  
-You build it, and then real guys show up because of you, Art. I got to tell you, you know, I'm thinking back and I'm saying to myself, if it weren't for Art and his persistence on this story, and I must tell everybody, when the hoax was revealed, when the press conference was canceled, I was ready to basically sign off this whole thing. Even the guy with C in the middle of his name felt that we had all been had, and it was talking to you, Art, and your nose for news, your you know, intuitive bump. You kept saying, "There's something here. There's something here. Something going on."
+You build it, and then real guys show up because of you, Art. I got to tell you, you know, I'm thinking back and I'm saying to myself, if it weren't for Art and his persistence on this story, and I must tell everybody, when the hoax was revealed, when the press conference was canceled, I was ready to basically sign off this whole thing.
+
+[00:56:31] Art Bell:  
+Mm-hmm.
+
+[00:56:32] Richard C. Hoagland:  
+Even the guy with C in the middle of his name felt that we had all been had, and it was talking to you, Art, and your nose for news, your you know, intuitive bump. You kept saying, "There's something here. There's something here. Something going on."
 
 [00:56:48] Art Bell:  
 Yeah.

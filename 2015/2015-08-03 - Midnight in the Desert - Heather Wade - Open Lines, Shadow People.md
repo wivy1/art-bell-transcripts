@@ -823,7 +823,13 @@ It's ten past six, many Roswells.
 Right, thank you. So you've been listening. You know what we're talking about. Do you see this sort of thing there?
 
 [01:04:34] Caller 9 (Liam):  
-Next to my computer, I have a picture, and you can kind of see in the background through my window, my back garden. And one or two times, I think I might have seen something black out there, but when I look, it's gone. Could have been anything. Anyway, I was wondering about ghost matter. If there's nothing set in stone, would you think about Midnight in the Cemetery or something like that?
+Next to my computer, I have a picture, and you can kind of see in the background through my window, my back garden. And one or two times, I think I might have seen something black out there, but when I look, it's gone. Could have been anything. Anyway, I was wondering about ghost matter.
+
+[01:04:53] Art Bell:  
+Yes.
+
+[01:04:53] Caller 9 (Liam):  
+If there's nothing set in stone, would you think about Midnight in the Cemetery or something like that?
 
 [01:05:00] Art Bell:  
 Oh, you mean for the ghost show?
@@ -1559,7 +1565,13 @@ How do you get to it?
 Well, first of all, what's happening now is it's about to be destroyed by a move in Congress started by a bill introduced by Senator Mark Warner in Virginia, unfortunately, that wants to take the UHF TV spectrum, which is the largest spectrum grant ever given to the American public in 1952, and repackage it and remove all the white spaces so we can't have them. And I would like your listeners to think seriously about how nice it would be to have about you know 15 or 16 TV channels' worth of spectrum in your portable device.
 
 [01:44:10] Art Bell:  
-Okay, well, you are aware that I mean most of the companies providing internet now, along with phone service, are increasing drastically the amount of data that you can get. And I'll tell you a little secret. If you call them up and say, "Listen, you know, I'm kind of fed up. I'm thinking of canceling," they will send you over to a retention person who probably will increase by a gigabit or more how much they give you just to save you.
+Okay, well, you are aware that I mean most of the companies providing internet now, along with phone service, are increasing drastically the amount of data that you can get. And I'll-
+
+[01:44:24] Caller 19 (Plasmon Polariton):  
+Right.
+
+[01:44:24] Art Bell:  
+I'll tell you a little secret. If you call them up and say, "Listen, you know, I'm kind of fed up. I'm thinking of canceling," they will send you over to a retention person who probably will increase by a gigabit or more how much they give you just to save you.
 
 [01:44:45] Caller 19 (Plasmon Polariton):  
 I agree with all that. But if you're a road trucker, you may not be able to get a plan because there's no connectivity out in the you know some of the rural areas along the roads. And there's a lot of areas in the southwest that are just dead for except for satellite.

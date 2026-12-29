@@ -77,7 +77,13 @@ Really.
 Yes. And if you want to bring a lot of peace and love and harmony within you, within your family, within your home and your environment, then by all means use the color of pink. Pink. Yes. And white, of course, is purity and balance, and can also help put a shield of protection and bring in the white light. And of course, there is black.
 
 [00:14:10] Art Bell:  
-Well, before we get to black, I want all the things that you described, for example, that are brought on by the color pink. But I would resist its wearing.
+Well, before we get to black, I want all the things that you described, for example, that are brought on by the color pink.
+
+[00:14:20] Evelyn Paglini:  
+Mm-hmm.
+
+[00:14:21] Art Bell:  
+But I would resist its wearing.
 
 [00:14:23] Evelyn Paglini:  
 You don't have to wear it, okay? You can put it in your environment as an accent, and you can also do a meditation and a visualization using the color of pink as a candle, and using maybe a little bit of attraction oil, so that you can magnetize to you, to your environment, and to your family some peace, some love, and some harmony.
@@ -365,7 +371,13 @@ All right. We're going to leave that for now and come back to it, and I have lot
 Sure.
 
 [00:36:55] Art Bell:  
-Let's say that somebody wishes financial gain. Now, let's say you do magic that will achieve for yourself financial gain. Father Malachi would say you would become at that point the perfectly possessed. I'm sure you heard him speak of that.
+Let's say that somebody wishes financial gain. Now, let's say you do magic that will achieve for yourself financial gain.
+
+[00:37:05] Evelyn Paglini:  
+Mm-hmm.
+
+[00:37:06] Art Bell:  
+Father Malachi would say you would become at that point the perfectly possessed. I'm sure you heard him speak of that.
 
 [00:37:14] Evelyn Paglini:  
 Yes.

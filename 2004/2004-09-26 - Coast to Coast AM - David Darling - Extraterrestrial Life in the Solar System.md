@@ -1210,10 +1210,34 @@ Yeah, yeah. Scientists don't like to be associated with anything that they consi
 So if they found it several thousand light years away, that'd be cool. But finding it here would just get you would just lose you your career.
 
 [01:13:22] David Darling:  
-Well, no, they're looking for it. Looking for it locally would cause your colleagues to think, what the heck are you doing? And it was the same with astrobiology until recently. You know, looking if you were involved in looking for you know any kind of life within the solar system, you were out on the fringe, you were out on the margins of orthodox science. You know, so that's only just become respectable. So you know, getting SETI local SETI respectable is taking even longer. You know, but it's now becoming okay.
+Well, no, they're looking for it. Looking for it locally-
+
+[01:13:27] Art Bell:  
+Yes.
+
+[01:13:28] David Darling:  
+Would cause your colleagues to think, what the heck are you doing?
+
+[01:13:31] Art Bell:  
+Uh-huh.
+
+[01:13:32] David Darling:  
+And it was the same with astrobiology until recently. You know, looking if you were involved in looking for you know any kind of life within the solar system, you were out on the fringe, you were out on the margins of orthodox science. You know, so that's only just become respectable. So you know, getting SETI local SETI respectable is taking even longer. You know, but it's now becoming okay.
 
 [01:13:55] Art Bell:  
-Here's a really serious question for you, professor. If you want to try to answer, you can. But you know, we've had controversies about the moon missions that the U.S. did. We've had controversies about trips to Mars, and then when you consider trips to other possible planets that could be could hold life, for example, you've got to go a very, very long way for a very long time under conditions that some would suggest the human body will never, ever, be able to sustain. That's a very important question. In other words, we're never going to be spacefarers. We're not cut out for it physically. We couldn't make long trips under any circumstances. What do you say to that?
+Here's a really serious question for you, professor. If you want to try to answer, you can. But you know, we've had controversies about the moon missions that the U.S. did.
+
+[01:14:06] David Darling:  
+Mm-hmm.
+
+[01:14:07] Art Bell:  
+We've had controversies about trips to Mars, and then when you consider trips to other possible planets that could be could hold life, for example, you've got to go a very, very long way for a very long time under conditions that some would suggest the human body will never, ever, be able to sustain.
+
+[01:14:31] David Darling:  
+Mm-hmm.
+
+[01:14:32] Art Bell:  
+That's a very important question. In other words, we're never going to be spacefarers. We're not cut out for it physically. We couldn't make long trips under any circumstances. What do you say to that?
 
 [01:14:46] David Darling:  
 Well, just as in the solar system, the first thing we're going to do if we ever travel to the stars is send out robot probes first.
@@ -2228,7 +2252,13 @@ Yes.
 And it was like planets were lighting up.
 
 [02:26:37] Art Bell:  
-Yes. Okay. I've got it. Look, millions of people, like the one we just talked to, millions and millions of them, professor, see these things, and sure, we can take. I don't know. Maybe we can take 90% of them and dismiss them somehow or another. Maybe even a higher percentage, but it does seem reasonable that something is happening.
+Yes. Okay. I've got it. Look, millions of people, like the one we just talked to, millions and millions of them, professor, see these things, and sure, we can take. I don't know. Maybe we can take 90% of them and dismiss them somehow or another. Maybe even a higher percentage, but it does seem reasonable-
+
+[02:27:03] David Darling:  
+Yeah.
+
+[02:27:04] Art Bell:  
+That something is happening.
 
 [02:27:05] David Darling:  
 The flying triangles, the black triangles, are really interesting. I mean, they've been on the increase since the 1990s.

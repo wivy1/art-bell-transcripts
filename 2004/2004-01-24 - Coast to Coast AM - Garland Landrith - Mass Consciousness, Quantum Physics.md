@@ -1572,7 +1572,13 @@ I'm not saying I'm responsible for the answers, but I think I can articulate the
 I'm listening.
 
 [01:39:34] Garland Landrith:  
-Anyway, but the experiment found that, and they did this pretty interestingly too. They had a person in a separate room, so they weren't even in the same room. So there was a huge wall between them and distance, and then they were looking at a television monitor.
+Anyway, but the experiment found that, and they did this pretty interestingly too. They had a person in a separate room, so they weren't even in the same room.
+
+[01:39:43] Art Bell:  
+Okay.
+
+[01:39:43] Garland Landrith:  
+So there was a huge wall between them and distance, and then they were looking at a television monitor.
 
 [01:39:48] Art Bell:  
 Oh, really?
@@ -1935,7 +1941,19 @@ Talk about. Have you considered that?
 Well, that's a. I think that would be another whole topic. But you know, I think there's some truth to it. I think consciousness is everywhere. I think the universe is consciousness, and like I was saying with this analogy of the ocean, and we're just like little waves on the ocean. But I think the same way it goes with quantum field theory. The ocean in this sense is the quantum field, and then what we see is those individual waves. We don't see the ocean, but the inner. But there's that. There is a interaction between the you know between the mind and also, with in other words, there's very similar parallels between these two analogies.
 
 [02:00:49] Art Bell:  
-Okay, take the Washington experiment that you talked about. There were thousands involved in the experiment, correct? So that that would clearly indicate that somebody believes that the power of many minds with directed intent would be more powerful than a single mind.
+Okay, take the Washington experiment that you talked about.
+
+[02:00:52] Garland Landrith:  
+Right.
+
+[02:00:53] Art Bell:  
+There, there were thousands involved in the experiment, correct?
+
+[02:00:56] Garland Landrith:  
+Right.
+
+[02:00:57] Art Bell:  
+So that that would clearly indicate that somebody believes that the power of many minds with directed intent would be more powerful than a single mind.
 
 [02:01:09] Garland Landrith:  
 Yes. Exactly. That's exactly the whole thought. Also, whether the mind is quiet or not, because the more quiet the mind is, the more powerful the mind is. If there's anxiety in the mind, it doesn't have the same kind of effect than if the mind is very quiet. And that's why we think that we're getting such huge effects with small numbers of meditators. For instance, in one of Dean Radin's studies, he actually looked at a group of meditators. He has these machines running all the time.

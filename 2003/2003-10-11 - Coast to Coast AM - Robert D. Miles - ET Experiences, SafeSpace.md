@@ -199,7 +199,13 @@ Yeah, I could not agree more. Thank you. I couldn't agree more. People in pain i
 Hello.
 
 [00:34:13] Art Bell:  
-Hello. Yes, sir.
+Hello.
+
+[00:34:13] Caller 3 (Walter):  
+Art?
+
+[00:34:13] Art Bell:  
+Yes, sir.
 
 [00:34:14] Caller 3 (Walter):  
 Yes, my name is Walter. I'm from Eatonville, Washington.

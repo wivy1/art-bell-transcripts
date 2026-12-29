@@ -2264,7 +2264,13 @@ No, no. Listen, I've seen many, and it is one of the maybe the best Super Bowl e
 Oh yeah. Well, you know, me and my buddy were definitely ecstatic about it, and we were both, you know, that whole tension.
 
 [02:57:23] Art Bell:  
-Yep. Okay. Anyway, what's on your mind?
+Yep.
+
+[02:57:24] Caller 20 (Tyrone):  
+But, um...
+
+[02:57:24] Art Bell:  
+Okay. Anyway, what's on your mind?
 
 [02:57:25] Caller 20 (Tyrone):  
 Oh, the about the life out in space. You know, us being the only life form.

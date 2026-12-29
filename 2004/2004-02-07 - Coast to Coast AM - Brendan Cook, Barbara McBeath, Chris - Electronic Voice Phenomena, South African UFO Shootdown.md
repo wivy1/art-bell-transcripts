@@ -1721,7 +1721,16 @@ Is if you remember the last show we did with you where we played some voices fro
 Yes.
 
 [01:36:26] Brendan Cook:  
-I recorded a child's voice after I'd seen him in the mirror. Now that voice is up on the website. If you play these two voices side by side, think they're the same. It sounds exactly the same.
+I recorded a child's voice after I'd seen him in the mirror. Now that voice is up on the website. If you play these two voices side by side,
+
+[01:36:36] Art Bell:  
+Think they're the same?
+
+[01:36:37] Brendan Cook:  
+It sounds exactly the same.
+
+[01:36:37] Barbara McBeath:  
+They sound the same.
 
 [01:36:39] Art Bell:  
 How interesting! One more time with feeling.
@@ -2678,7 +2687,19 @@ In the prison.
 Yes,
 
 [02:37:17] Brendan Cook:  
-And I think especially in the solitary confinement area, in the maximum security area, I think they would tie them back to back.
+And
+
+[02:37:17] Art Bell:  
+They-
+
+[02:37:18] Brendan Cook:  
+I think especially in the solitary confinement area,
+
+[02:37:21] Art Bell:  
+Uh-huh. They-
+
+[02:37:21] Brendan Cook:  
+in the maximum security area, I think they would tie them back to back.
 
 [02:37:25] Art Bell:  
 Ah, once again.

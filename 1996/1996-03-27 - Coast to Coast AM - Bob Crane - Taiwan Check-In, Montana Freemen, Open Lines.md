@@ -2169,7 +2169,13 @@ You swore an oath to support the Constitution of the United States.
 That's correct.
 
 [02:33:04] Caller 19 (David):  
-Now tell me where in the Constitution does it allow Congress, the President, or anybody else, to send federal police into Montana? Where in the Constitution does it allow them to do that?
+Now tell me where in the Constitution does it allow Congress, the President, or anybody else, to send federal police into Montana?
+
+[02:33:15] Caller 18 (Charlie Liberal):  
+'Cause the fed-
+
+[02:33:16] Caller 19 (David):  
+Where in the Constitution does it allow them to do that?
 
 [02:33:19] Caller 18 (Charlie Liberal):  
 First of all, when there is this, when there is insurrection in any state in this union-

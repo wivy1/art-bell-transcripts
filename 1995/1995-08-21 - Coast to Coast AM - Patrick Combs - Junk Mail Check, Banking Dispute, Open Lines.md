@@ -462,7 +462,13 @@ Yeah, it is. It is likely to. I caution people that my story is very different. 
 You know?
 
 [00:54:26] Patrick Combs:  
-But you are attempting fraud if you go there, you know, putting something in that you believe is junk, and you're trying to get cash for it.
+But you are attempting fraud if you go there, you know, putting something in that you believe is junk,
+
+[00:54:33] Art Bell:  
+Yeah.
+
+[00:54:33] Patrick Combs:  
+And you're trying to get cash for it.
 
 [00:54:36] Art Bell:  
 Well, go back even a step further. What were you doing? Were you having fun?
@@ -2600,7 +2606,13 @@ First time, Marian from Reno.
 Yes.
 
 [02:41:52] Caller 28 (Marian):  
-And I was in total agreement the minute I heard it. I was going, "That's great," because several years ago, they messed up first Interstate messed up my account and deducted $200 from it that I hadn't spent. So I stayed up all night, got all my records in order and everything, took it down to their bank.
+And I was in total agreement the minute I heard it. I was going, "That's great," because several years ago, they messed up- First Interstate messed up my account
+
+[02:42:04] Art Bell:  
+Yes.
+
+[02:42:04] Caller 28 (Marian):  
+And deducted $200 from it that I hadn't spent. So I stayed up all night, got all my records in order and everything, took it down to their bank.
 
 [02:42:13] Art Bell:  
 Right.

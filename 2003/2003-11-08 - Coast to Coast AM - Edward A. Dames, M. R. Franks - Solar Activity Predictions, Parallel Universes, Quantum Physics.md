@@ -938,7 +938,19 @@ Well, I'm not going to be dogmatic. All I see the paradox of Schrödinger's cat 
 Yes.
 
 [01:28:49] M. R. Franks:  
-Whether it has gone into that universe as living, which is highly probable, as living beings who are not aware that they died, that's highly probable. But it's also possible that they could have gone into a universe where our psychic friends would say they're living on another plane, very much aware of their existence. I don't want to discount that possibility
+Whether it has gone into that universe as living, which is highly probable,
+
+[01:28:55] Art Bell:  
+Uh-huh.
+
+[01:28:56] M. R. Franks:  
+as living beings who are not aware that they died,
+
+[01:28:59] Art Bell:  
+Right.
+
+[01:28:59] M. R. Franks:  
+that's highly probable. But it's also possible that they could have gone into a universe where our psychic friends would say they're living on another plane, very much aware of their existence. I don't want to discount that possibility
 
 [01:29:14] Art Bell:  
 And aware that they had transitioned, we'll say,

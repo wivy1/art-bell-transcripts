@@ -1519,7 +1519,19 @@ I don't want to do that.
 So what do you do?
 
 [02:32:41] Richard Preston:  
-Well, I take something of a fatalistic idea about this. That you know, it's sort of like whether there's going to be a big earthquake or whether a terrible hurricane is going to hit. You know, whether a nuclear war will happen next week. You have to kind of get on with your normal life. The one thing that I do is that I really would like to see our government pay attention to this problem and take kind of common, simple steps to prepare for an emergency should it be needed. Things like stockpiling medicines, having an emergency response system in place, so that emergency medical teams could be flown into a city if there was a desperate sudden need, if people were suddenly dropping from anthrax or from some other thing like smallpox, stockpiles of vaccines that could be used in an emergency. These are things that our government could do. They're rather simple. They're not terribly complicated or expensive, and they could save many, many lives in a biological emergency. Richard, finally, I'd like to see our government just get honest with us and tell us what it knows.
+Well, I take something of a fatalistic idea about this. That you know, it's sort of like whether there's going to be a big earthquake or whether a terrible hurricane is going to hit. You know, whether a nuclear war will happen next week. You have to kind of get on with your normal life. The one thing that I do is that I really would like to see our government pay attention to this problem and take kind of common, simple steps to prepare for an emergency should it be needed. Things like stockpiling medicines, having an emergency response system in place, so that emergency medical teams could be flown into a city if there was a desperate sudden need, if people were suddenly dropping from anthrax or from some other thing like smallpox, stockpiles of vaccines that could be used in an emergency. These are things that our government could do. They're rather simple. They're not terribly complicated or expensive, and they could save many, many lives in a biological emergency.
+
+[02:33:42] Art Bell:  
+Richard-
+
+[02:33:42] Richard Preston:  
+Finally, I'd like to see our government just get honest with us and tell us
+
+[02:33:45] Art Bell:  
+Sure.
+
+[02:33:45] Richard Preston:  
+what it knows.
 
 [02:33:45] Art Bell:  
 Well, that that was where my question was going. If there was an outbreak somewhere, and the government threw up a cordon, which they no doubt would, around the outbreak area of whatever it was, in your honest opinion, would they tell us?

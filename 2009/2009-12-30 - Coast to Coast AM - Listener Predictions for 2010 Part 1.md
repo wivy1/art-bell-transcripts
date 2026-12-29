@@ -861,7 +861,13 @@ You're George Bell, or I'm just mixed up.
 Okay, Bob. I need a prediction from you.
 
 [01:04:01] Caller 17 (Bob):  
-Okay. Now, I just started going to church. Okay. And I do predict, and I know for a fact, in 2010, that a lot of people that are handicapped like me are going to get out of these wheelchairs and walk. For some reason, I don't know why. I really don't know why.
+Okay. Now, I just started going to church. Okay. And I do predict, and I know for a fact, in 2010, that a lot of people that are handicapped like me are going to get out of these wheelchairs and walk.
+
+[01:04:20] Art Bell:  
+Okay.
+
+[01:04:20] Caller 17 (Bob):  
+For some reason, I don't know why. I really don't know why.
 
 [01:04:25] Art Bell:  
 Well, that would be a miracle. So-
@@ -981,7 +987,13 @@ Is that better?
 Yeah, just turn it off. That's better when it's off. Yes, go ahead.
 
 [01:10:54] Caller 20 (Scott):  
-Yes, I have a prediction for you, Art. And it is that this coming year, a specific reason why the bees are dying off will be disclosed, and that disclosure will impact certain world markets.
+Yes, I have a prediction for you, Art.
+
+[01:10:57] Art Bell:  
+Mm-hmm.
+
+[01:10:58] Caller 20 (Scott):  
+And it is that this coming year, a specific reason why the bees are dying off will be disclosed, and that disclosure will impact certain world markets.
 
 [01:11:14] Art Bell:  
 Do you have any idea why the bees are dying off?
@@ -1321,13 +1333,31 @@ Well, it was a prop aircraft. It was a like a C-119, and so we were flying, and 
 Excuse me, flying lizards?
 
 [01:30:30] Caller 27:  
-Or reptiles of some sort, maybe pterodactyls or whatever. There was two of them, and then we saw something else caught our vision, and we looked and we saw a formation of six glowing disc-shaped craft going in and out of this opening. So, yeah, we believe it's we know it's there. We just you know have to prove it and rediscover it. And I know it's going to happen by September of next year.
+Or reptiles of some sort, maybe pterodactyls or whatever. There was two of them, and then we saw something else caught our vision, and we looked and we saw a formation of six glowing disc-shaped craft-
+
+[01:30:49] Art Bell:  
+Wow.
+
+[01:30:49] Caller 27:  
+Going in and out of this opening.
+
+[01:30:51] Art Bell:  
+Uh-huh.
+
+[01:30:52] Caller 27:  
+So, yeah, we believe it's- we know it's there. We just you know have to prove it and rediscover it. And I know it's going to happen by September of next year.
 
 [01:31:04] Art Bell:  
 Well, I mean, surely the entire Earth is not hollow because, I mean, you know, we've drilled down pretty far. I mean, not real far, but pretty far. And pretty solid.
 
 [01:31:14] Caller 27:  
-The point being is, the center of gravity is located 400 miles into the Earth's crust. Once you get past that point, then the temperature starts dropping, and as you get toward the center, the inner surface of the Earth.
+The point being is, the center of gravity is located 400 miles into the Earth's crust.
+
+[01:31:18] Art Bell:  
+Mm-hmm.
+
+[01:31:19] Caller 27:  
+Once you get past that point, then the temperature starts dropping, and as you get toward the center, the inner surface of the Earth.
 
 [01:31:30] Art Bell:  
 That's a fascinating concept. All right, it is prediction number 26: rediscovery of the hollow Earth entrance. Wouldn't that be something? That's been another, as you know, I've always been fascinated with holes and the possibility of something that would go into the Earth. Not that I would do it, mind you, but it is fascinating. All right, onward to let's make it west of the Rockies, I guess. Good morning, you're on the air.
@@ -1606,7 +1636,13 @@ Did you insult him or something?
 What's that? No, absolutely not. I'm not that type of individual, and if I did, I would apologize for it. So-
 
 [01:45:12] Art Bell:  
-I see. Well, listen, I appreciate your call, but you're calling during a predict you know prediction show, and we're not taking. And I never did hear a question, so we'll just move on. First-time caller line, you are on the air. Good morning.
+I see.
+
+[01:45:13] Caller 33 (Leonard Osborne):  
+Uh-huh.
+
+[01:45:14] Art Bell:  
+Well, listen, I appreciate your call, but you're calling during a predict you know prediction show, and we're not taking. And I never did hear a question, so we'll just move on. First-time caller line, you are on the air. Good morning.
 
 [01:45:31] Caller 34:  
 Oh wow! I'm on already.
@@ -2138,7 +2174,19 @@ Hi, Art. Thanks for taking my call and happy New Year.
 Very same to you.
 
 [02:11:35] Caller 46:  
-I have a prediction for you. I've been. I know you often ask where they come from. I dream very vividly, and I've been seeing a major blackout in a city that feels like Las Vegas to me. Like there's a major power blackout, like there was in New York a couple of years ago, that covered stretch of the country. So I'm going to say my prediction is for a power blackout, a major power blackout like that in the southwest part of the U.S. But I think-
+I have a prediction for you. I've been. I know you often ask where they come from. I dream very vividly, and I've been seeing a major blackout in a city that feels like Las Vegas to me. Like there's a major power blackout, like there was in New York a couple of years ago, that covered-
+
+[02:12:00] Art Bell:  
+Sure.
+
+[02:12:00] Caller 46:  
+Stretch of the country.
+
+[02:12:02] Art Bell:  
+Right.
+
+[02:12:02] Caller 46:  
+So I'm going to say my prediction is for a power blackout, a major power blackout like that in the southwest part of the U.S. But I think-
 
 [02:12:16] Art Bell:  
 All right. What I've noticed is it's entirely possible. I mean, Las Vegas is you know if you watch catastrophe movies and stuff like that,

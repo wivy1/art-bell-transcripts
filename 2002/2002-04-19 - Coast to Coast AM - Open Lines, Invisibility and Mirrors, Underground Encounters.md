@@ -2817,7 +2817,13 @@ And Annapolis graduate as well. And first assignment was Twenty Two Area Camp Pe
 Oh, of course.
 
 [02:46:13] Caller 31 (Mark):  
-I was working there doing rescue swim work, rescue diving work on weekends for people that were lost in the currents,
+I was working there doing rescue swim work, rescue diving work on weekends
+
+[02:46:20] Art Bell:  
+Right.
+
+[02:46:20] Caller 31 (Mark):  
+for people that were lost in the currents,
 
 [02:46:22] Art Bell:  
 Sure,
@@ -2865,7 +2871,13 @@ We would have been in communication. The vessel came back; it was much too small
 But you were getting some kind of nuclear signature from it.
 
 [02:48:32] Caller 31 (Mark):  
-Right, there's residual radiation from it, and the concern was, was it a weapon, some type of concealed weapon source, or was it actually power source?
+Right, there's residual radiation from it,
+
+[02:48:35] Art Bell:  
+Uh-huh.
+
+[02:48:35] Caller 31 (Mark):  
+and the concern was, was it a weapon, some type of concealed weapon source, or was it actually power source?
 
 [02:48:42] Art Bell:  
 Right.
@@ -3108,7 +3120,25 @@ I'll say hieroglyphic-like, but more geometric patterns. There weren't large wal
 At some point in this much observation, at some point here, somebody must have begun to think not of this earth.
 
 [03:04:31] Caller 31 (Mark):  
-Well, not not thinking out loud. You know, our training is such that we're going to go through the entire process, and we've got a computer that carries every schematic of everybody's aircraft, everybody's waterborne vessel on the planet. Essentially, we can put the shapes in. We can match it. We didn't get a match. To put it as simple as I can, there wasn't a match for the marking or the pattern or the shape. So at this point, we contacted the surface vehicle. We were ordered to return to the surface with the existing still photography and video we had, several million candlepowers of light. You understand the darkness at this depth. We returned to the surface, and essentially they they download, choose the video. They went through the process, and we were held up for an additional 12 hours about a marine archaeologist. And we took the marine archaeologist down on the second dive, and again a lot of drawings made. He was making some sketches. Had some information within his own computer.
+Well, not not thinking out loud. You know, our training is such that we're going to go through the entire process, and we've got a computer that carries every schematic of everybody's aircraft, everybody's
+
+[03:04:46] Art Bell:  
+Right.
+
+[03:04:46] Caller 31 (Mark):  
+waterborne vessel
+
+[03:04:47] Art Bell:  
+Right.
+
+[03:04:47] Caller 31 (Mark):  
+on the planet. Essentially,
+
+[03:04:49] Art Bell:  
+Right.
+
+[03:04:49] Caller 31 (Mark):  
+we can put the shapes in. We can match it. We didn't get a match. To put it as simple as I can, there wasn't a match for the marking or the pattern or the shape. So at this point, we contacted the surface vehicle. We were ordered to return to the surface with the existing still photography and video we had, several million candlepowers of light. You understand the darkness at this depth. We returned to the surface, and essentially they they download, choose the video. They went through the process, and we were held up for an additional 12 hours about a marine archaeologist. And we took the marine archaeologist down on the second dive, and again a lot of drawings made. He was making some sketches. Had some information within his own computer.
 
 [03:05:47] Art Bell:  
 If
@@ -3590,7 +3620,13 @@ Right next door.
 Yeah.
 
 [03:33:35] Caller 34:  
-And so she ducks behind the pool, and I'm standing up, facing the guy. He's probably, oh, maybe, at that point, maybe 20 feet away. So I walk. I figure, you know, where he sees me, you know. So I walk up within 4 feet of the guy, and I say hello to him. You know, I'll just say his name is Bob. I said hi, Bob, and he looks right through me, like, and he looks around, and he and he and nothing. He doesn't see me.
+And so she ducks behind the pool, and I'm standing up, facing the guy. He's probably, oh, maybe, at that point, maybe 20 feet away.
+
+[03:33:46] Art Bell:  
+Uh-huh.
+
+[03:33:47] Caller 34:  
+So I walk. I figure, you know, where he sees me, you know. So I walk up within 4 feet of the guy, and I say hello to him. You know, I'll just say his name is Bob. I said hi, Bob, and he looks right through me, like, and he looks around, and he and he and nothing. He doesn't see me.
 
 [03:34:03] Art Bell:  
 This may have been angelic intervention.

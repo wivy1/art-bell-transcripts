@@ -2737,10 +2737,16 @@ And I'm calling about the rocket man. Yes. Now, if he could actually put the cam
 All right about the camera. Well,
 
 [02:43:33] Ky Michaelson:  
-We do have a camera, and we're going to be using that for that documentary that we're working on. We're going to use that footage. We would be able to see the curvature of the Earth and black sky, you know, to prove that it went into space. Huh? It's going to be cool when it
+We do have a camera, and we're going to be using that for that documentary that we're working on. We're going to use that footage. We would be able to see the curvature of the Earth and black sky, you know, to prove that it went into space.
+
+[02:43:43] Art Bell:  
+Huh.
+
+[02:43:44] Ky Michaelson:  
+It's going to be cool when it happens.
 
 [02:43:46] Art Bell:  
-Happens. What is the highest you've ever flown?
+What is the highest you've ever flown?
 
 [02:43:49] Ky Michaelson:  
 77,000 feet. You know, and then like I mentioned before, you know, we had a breakup of a rocket here. You know,

@@ -2384,7 +2384,13 @@ Well, I didn't know about the satellite, but of course the in this particular ca
 The only sighting I've ever had, of course, is of a triangle, and damn, it was close. Let's see if I can squeeze one more in. First-time caller line, you're on the air with Whitley Strieber. Hello.
 
 [02:45:58] Caller 12 (Linda):  
-Hi. Hi. Hi. This is Linda in Los Angeles.
+Hi.
+
+[02:45:59] Art Bell:  
+Hi.
+
+[02:45:59] Caller 12 (Linda):  
+Hi. This is Linda in Los Angeles.
 
 [02:46:01] Art Bell:  
 Hey, Linda.

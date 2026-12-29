@@ -44,10 +44,10 @@ Well, I'm trying to see how what's thinking about Coast to Coast is kind of this
 Yes. Turn your radio off, by the way.
 
 [00:13:33] Caller 1:  
-Oh, it's off. Okay.
+Oh, it's off.
 
 [00:13:34] Art Bell:  
-What kind of questions?
+Okay. What kind of questions?
 
 [00:13:36] Caller 1:  
 Well, for example, what do you think is unique about a Coast to Coast listener? Like, what makes someone inclined to listen to Coast to Coast?
@@ -2162,7 +2162,13 @@ Not directly, but certainly in terms of being able to harvest energy from otherw
 All right, east of the Rockies, you're on the air with Charles Ostman. Good morning.
 
 [02:24:48] Caller 19 (Tim):  
-Hello. Hi. Hi, this is Tim from St. Louis, Missouri.
+Hello.
+
+[02:24:48] Art Bell:  
+Hi.
+
+[02:24:49] Caller 19 (Tim):  
+Hi, this is Tim from St. Louis, Missouri.
 
 [02:24:51] Art Bell:  
 Yes.

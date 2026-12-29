@@ -899,7 +899,13 @@ Hi, how are you?
 Good. How are you?
 
 [01:00:54] Caller 1 (Spike):  
-Oh, pretty good. My name is Spike. I'm on the road here. I'm driving a truck, and I've been picking you up on a couple different stations: 1500 out of Minneapolis, 1330 wherever that's at. Anyway, I raise wolves as well. Uh huh. And I've been at it since probably 1975. I also have a female named Mackenzie.
+Oh, pretty good. My name is Spike. I'm on the road here. I'm driving a truck, and I've been picking you up on a couple different stations: 1500 out of Minneapolis, 1330 wherever that's at. Anyway, I raise wolves as well.
+
+[01:01:06] Teresa Martino:  
+Uh huh.
+
+[01:01:07] Caller 1 (Spike):  
+And I've been at it since probably 1975. I also have a female named Mackenzie.
 
 [01:01:15] Teresa Martino:  
 Oh, how funny!
@@ -926,7 +932,7 @@ You have to refresh my memory.
 Why are people so afraid of them? He said, when people don't understand something, they fear it. And when they fear something, they tend to want to destroy it.
 
 [01:01:53] Teresa Martino:  
-Can you remember that quote? Yeah.
+I do remember that quote, yeah.
 
 [01:01:56] Caller 1 (Spike):  
 And that I kind of wanted to bring that out as part of the thing that the people up around Montana and Wyoming have been going at it.
@@ -1349,7 +1355,13 @@ Yeah. Again, a remarkable set of coincidences, which segues to my third announce
 Yes, of course.
 
 [01:30:37] Richard C. Hoagland:  
-Doing a major presentation in downtown Phoenix, in the heart of this interesting place that apparently has connections to the moon, to Mars, to Egypt, and to Pathfinder. Mm-hmm. Well, we have now reached the point where I can announce that we are going to be doing this. It's going to be called the Monuments of Mars, a Phoenix connection question mark, and joining me as part of a rather interesting evening on the 14th of July, which is the anniversary of the first U.S. Mars flyby, Mariner 4, back in 1965. In fact, it was my first project that I conducted at a private museum, the Museum of Science in Springfield, with NASA. We had you know open radio lines. We did lasers across the valley. Sure. We had Alan Heinig on as one of our guests that night. It was my first. I was 19, shivering, you know, shaking in the knees. We put all this thing together. Well, on that anniversary, it turns out coincidentally, and we really didn't plan this. We're going to in Phoenix, in the potentially tentatively the Phoenix Civic Center itself. We're booking the major room, and we haven't quite finished the details, so I can't announce firmly that that is a done deal. But we're going to be there all evening, and the last two hours of this presentation, which will connect the face on Mars in Cydonia, the pyramids of Egypt, the hyperdimensional physics, which of course is codified in sacred geometry, the entire NASA and Russian space program. Masonic knowledge, the founding of Phoenix, which as you know we're now zeroing in on, including the role of Ulysses S. Grant and others, the lights over Phoenix seen on March 13th, and a lot more, including now a presentation by our guest of the evening here on the Art Bell Show. We're going to lay this all out for an audience live in Phoenix, and for the last two hours of this evening and the first two hours of your show, you are going to join us, Art.
+Doing a major presentation in downtown Phoenix, in the heart of this interesting place that apparently has connections to the moon, to Mars, to Egypt, and to Pathfinder.
+
+[01:30:49] Art Bell:  
+Mm-hmm.
+
+[01:30:50] Richard C. Hoagland:  
+Well, we have now reached the point where I can announce that we are going to be doing this. It's going to be called the Monuments of Mars, a Phoenix connection question mark, and joining me as part of a rather interesting evening on the 14th of July, which is the anniversary of the first U.S. Mars flyby, Mariner 4, back in 1965. In fact, it was my first project that I conducted at a private museum, the Museum of Science in Springfield, with NASA. We had you know open radio lines. We did lasers across the valley. Sure. We had Alan Heinig on as one of our guests that night. It was my first. I was 19, shivering, you know, shaking in the knees. We put all this thing together. Well, on that anniversary, it turns out coincidentally, and we really didn't plan this. We're going to in Phoenix, in the potentially tentatively the Phoenix Civic Center itself. We're booking the major room, and we haven't quite finished the details, so I can't announce firmly that that is a done deal. But we're going to be there all evening, and the last two hours of this presentation, which will connect the face on Mars in Cydonia, the pyramids of Egypt, the hyperdimensional physics, which of course is codified in sacred geometry, the entire NASA and Russian space program. Masonic knowledge, the founding of Phoenix, which as you know we're now zeroing in on, including the role of Ulysses S. Grant and others, the lights over Phoenix seen on March 13th, and a lot more, including now a presentation by our guest of the evening here on the Art Bell Show. We're going to lay this all out for an audience live in Phoenix, and for the last two hours of this evening and the first two hours of your show, you are going to join us, Art.
 
 [01:32:43] Art Bell:  
 Yes, indeed.
@@ -1601,10 +1613,10 @@ And when they when the door would come down, you could never raise it fully back
 So it's like a puzzle.
 
 [01:52:26] Richard C. Hoagland:  
-Exactly, it's a puzzle. Now the little crack at the bottom right-hand corner was big enough to show that the laser, when they focused the beam on the dark crack, disappeared. There was no facing behind it, meaning it was going into empty space, an unknown room or chamber or crevice or cavity or so. There was
+Exactly, it's a puzzle. Now the little crack at the bottom right-hand corner was big enough to show that the laser, when they focused the beam on the dark crack, disappeared. There was no facing behind it, meaning it was going into empty space, an unknown room or chamber or crevice or declivity or cavity.
 
-[01:52:51] Art Bell:  
-Some big room there.
+[01:52:50] Art Bell:  
+So there was some, some big room there.
 
 [01:52:51] Richard C. Hoagland:  
 Something behind a little eight-inch square door.

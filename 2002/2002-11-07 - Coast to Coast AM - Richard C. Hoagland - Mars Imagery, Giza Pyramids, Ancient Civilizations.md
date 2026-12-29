@@ -766,7 +766,13 @@ Of course.
 If this was a city on Mars, and you know, I think clearly, even I can concede that's what it was. When was it a city?
 
 [00:51:13] Richard C. Hoagland:  
-What a heck of a good question. That's why we have to go back. Our alignment data, the geometry that I've been talking about for years. If you stand in the center of the pyramid complex, which is off the frame to the left there, and you look across the face to that linear feature on the other side called the cliff, there is a solstice alignment. We're going to talk a bit about the solstices later on tonight, and that alignment says that that thing, whatever was done there, was done in the order of 500,000 to 300,000 years ago. It was not yesterday. And you know, when I initially proposed that,
+What a heck of a good question.
+
+[00:51:14] Art Bell:  
+Yeah.
+
+[00:51:15] Richard C. Hoagland:  
+That's why we have to go back. Our alignment data, the geometry that I've been talking about for years. If you stand in the center of the pyramid complex, which is off the frame to the left there, and you look across the face to that linear feature on the other side called the cliff, there is a solstice alignment. We're going to talk a bit about the solstices later on tonight, and that alignment says that that thing, whatever was done there, was done in the order of 500,000 to 300,000 years ago. It was not yesterday. And you know, when I initially proposed that,
 
 [00:51:55] Art Bell:  
 From 300,000 to 500,000?
@@ -850,7 +856,7 @@ It's like saying 300.
 Okay.
 
 [00:55:45] Richard C. Hoagland:  
-So we have a real overlap. In other words, these are not like looking at a terrestrial calendar. The distances and the time estimates are so vast that 50,000 years out of 300,000 is almost like hitting it right on the mark.
+So we have a real overlap. In other words, these are not like looking at a terrestrial calendar. The distances and the time estimates are so vast that 50,000 years out of 300 is almost like hitting it right on the mark.
 
 [00:56:00] Art Bell:  
 The most startling photograph up here, folks, is number one, and it's got a picture of Cairo, downtown Cairo, from the air, and it's got a picture of Mars from the air, actually from the vacuum above Mars.
@@ -3022,7 +3028,13 @@ That's part of why I think I got the phone call, and the other. Let me go back t
 Sure,
 
 [02:22:30] Richard C. Hoagland:  
-Because the reason I keep coming on and doing your show, besides you know you're a hell of a nice guy, is that there's a lot of people out there who really deserve to know what's going on, who we are, where we come from, and I'm frankly very mad and upset that this keeps being hidden from them, and they keep being lied to and whippersnapped and snookered in every fashion possible down to something as stupid as when a picture was taken. I mean, aren't you a little tired of it?
+Because the reason I keep coming on and doing your show, besides you know you're a hell of a nice guy, is that there's a lot of people out there who really deserve to know what's going on, who we are, where we come from,
+
+[02:22:42] Art Bell:  
+Mm-hmm.
+
+[02:22:43] Richard C. Hoagland:  
+And I'm frankly very mad and upset that this keeps being hidden from them, and they keep being lied to and whippersnapped and snookered in every fashion possible down to something as stupid as when a picture was taken. I mean, aren't you a little tired of it?
 
 [02:23:00] Art Bell:  
 Yes, if in fact it really is motivated by hiding everything we just talked about. It of course.

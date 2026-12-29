@@ -2778,7 +2778,7 @@ Boy, think about it. Our oldies are now really getting old.
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the Wild Card Line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [03:41:22] Art Bell:  
-Good morning, everybody. We are greeting the new year, the new millennium, and we're doing it all together. And it's kind of neat. So stick with us. Are we out of the woods entirely yet? No, not entirely. But things are going pretty well. The Sangean DT-200V is really, really, really cool radio. It's about the size of a pack of cigarettes. It's a black in color, beautiful. It's got a white digital display. It operates on two AA batteries and goes and goes and goes and goes until the Energizer Bunny's on his back with all fours in the air. I mean, this sucker really goes. It has. It has the most amazing AM sensitivity for something this size that you've ever seen in your whole life. It rivals big radios. It has FM. With FM stereo, it has television audio channels 2 through 13. It has 19 memory presets. You know, it's a shirt pocket kind of radio, but it is mwah. Normally it's $64.95. But for the next 23 minutes, you can get it for $54.95. In fact, you've got to call the C. Crane Company. They're going to close at midnight tonight, Pacific time. That's 23 minutes from now, so you can call and get the Sangean DT-200V right now. You can get the CC Recorder, all at bargain prices. You can get the CC Radio, the CC Expedition Light, the ATS-909, the BayGen Classic Radio, and of course the Zeit Atomic Clock. All of these things you can get for the next 23 minutes at a bargain price. When I say a bargain price, I really mean either that or a bargain deal. They've got something going with everything. The number to call is 1-800-522-8863. That's 1-800-522-8863. The C. Crane Company. They're still there. They're up right now, and they await your call.
+Good morning, everybody. We are greeting the new year, the new millennium, and we're doing it all together. And it's kind of neat. So stick with us. Are we out of the woods entirely yet? No, not entirely. But things are going pretty well. The Sangean DT-200V is really, really, really cool radio. It's about the size of a pack of cigarettes. It's a black in color, beautiful. It's got a white digital display. It operates on two AA batteries and goes and goes and goes and goes until the Energizer Bunny's on his back with all fours in the air. I mean, this sucker really goes. It has. It has the most amazing AM sensitivity for something this size that you've ever seen in your whole life. It rivals big radios. It has FM. With FM stereo, it has television audio channels 2 through 13. It has 19 memory presets. You know, it's a shirt pocket kind of radio, but it is mwah in quality. And normally it's $64.95. But for the next 23 minutes, you can get it for $54.95. In fact, you've got to call the C. Crane Company. They're going to close at midnight tonight, Pacific time. That's 23 minutes from now, so you can call and get the Sangean DT-200V right now. You can get the CC Recorder, all at bargain prices. You can get the CC Radio, the CC Expedition Light, the ATS-909, the BayGen Classic Radio, and of course the Zeit Atomic Clock. All of these things you can get for the next 23 minutes at a bargain price. When I say a bargain price, I really mean either that or a bargain deal. They've got something going with everything. The number to call is 1-800-522-8863. That's 1-800-522-8863. The C. Crane Company. They're still there. They're up right now, and they await your call.
 
 [03:44:12] Art Bell:  
 Now, what would the new millennium be without hearing from the pagan side of things, I know a real witch. You heard her before. Her name is Evelyn Paglini, and here she is, Evelyn. Hi.
@@ -3450,10 +3450,10 @@ Well, I I was
 And all of us have got to stay on the alert.
 
 [04:12:19] Caller 24:  
-Yeah, I was commuting on that bridge that collapsed and left town right before that happened back
+Yeah, I was commuting on that bridge that collapsed and left town right before that happened back in the big earthquake.
 
 [04:12:26] Art Bell:  
-In the bigger earthquake. You were commuting. I'm hearing something. What's all that in the background?
+You were commuting. I'm hearing something. What's all that in the background?
 
 [04:12:32] Caller 24:  
 Oh, it's our little party.
@@ -3462,7 +3462,13 @@ Oh, it's our little party.
 I see.
 
 [04:12:34] Caller 24:  
-I'm in the other room now. No, when that when that superstructure collapsed and all those people were trapped in the yes in the highway
+I'm in the other room now. No, when that when that superstructure collapsed and all those people were trapped in the-
+
+[04:12:40] Art Bell:  
+Yes. In the earthqua-
+
+[04:12:41] Caller 24:  
+That highway.
 
 [04:12:42] Art Bell:  
 Yes.
@@ -5667,10 +5673,10 @@ Yes. And I stayed there until '67.
 And you finally? And what drove you away finally?
 
 [05:18:17] Caller 45 (Bill):  
-Nothing. I'm in Anchorage. The only thing that drove me away from Fairbanks. Oh come on!
+Nothing. I'm in Anchorage. The only thing that drove me away from Fairbanks was the flood.
 
-[05:18:21] Art Bell:  
-Anchorage is the banana belt compared to Fairbanks.
+[05:18:20] Art Bell:  
+Oh come on! Anchorage is the banana belt compared to Fairbanks.
 
 [05:18:24] Caller 45 (Bill):  
 Oh yes, it is. Let's see. I got washed out during the flood.
