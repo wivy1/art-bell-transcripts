@@ -2222,10 +2222,10 @@ Ionizing a gas field.
 Ah, yeah, to create the initial power required to open the field. Yes, you could say that simply is that we're using that to ionize it. If you want to say that, the reagent is used mainly to generate the amount of energy we need to open the field.
 
 [02:02:13] Caller 7 (Anne):  
-And you
+And you don't want to-
 
 [02:02:14] David Anderson:  
-Don't have it's not your classical plasma generator where you're going to have a a big the large iron core cylindrical core with the heavy electromagnets. It's not the same type. The general approach is the same.
+But it's not, it's not, it's not your classical plasma generator where you're going to have a a big the large iron core cylindrical core with the heavy electromagnets. It's not the same type. The general approach is the same.
 
 [02:02:29] Caller 7 (Anne):  
 Your con control system. It seems to me we must be a very interesting control. I was kind of wondering if you're employing a SQUID interface with any of this.

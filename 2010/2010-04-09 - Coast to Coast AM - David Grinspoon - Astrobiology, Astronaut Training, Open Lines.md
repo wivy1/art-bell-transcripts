@@ -643,7 +643,13 @@ All right, let's move. I think this would be east of the Rockies. I think you're
 Hello?
 
 [01:49:53] Art Bell:  
-Hello, hello. Oh, you are there.
+Hello.
+
+[01:49:54] Caller 3 (David):  
+Hello.
+
+[01:49:55] Art Bell:  
+Oh, you are there.
 
 [01:49:57] Caller 3 (David):  
 Yeah, this is me, David. I've been listening to you since Richard C. Hoagland discussed the-

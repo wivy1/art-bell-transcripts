@@ -2778,17 +2778,25 @@ That's all right. What's your first name?
 Ben.
 
 [02:29:03] Art Bell:  
-Is that with B B E N, Ben? Yep.
+Is that with B B E N, Ben?
 
+[02:29:05] Caller 33 (Ben):  
+Yep.
+
+[02:29:06] Art Bell:  
 Okay, Ben. You know what you're up against here, right?
 
 [02:29:10] Caller 33 (Ben):  
 Yeah.
 
 [02:29:11] Art Bell:  
-Kansas City Socialist. All right. Here he is, Kansas City socialist, on the left. Are are we ready on the right? Yep.
+Kansas City Socialist. All right. Here he is, Kansas City socialist, on the left. Are, are, are we ready on the right?
 
-Ready on the left?
+[02:29:23] Caller 33 (Ben):  
+Yep.
+
+[02:29:23] Art Bell:  
+Ready on the left? Well?
 
 [02:29:25] Caller 32 (Socialist from Kansas City):  
 Yes, sir. I'm ready to go.

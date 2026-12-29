@@ -1271,10 +1271,10 @@ That's right. What's left is a world of rat-sized mammals and a lot of insects.
 Now, the other thing that I guess I should ask you about, because it would- it kind of fits right in, we're seeing a lot of emerging, jumping species, jumping type things come along here. Worrisome things that, for example, right now, would I go to Europe and eat beef? Not a chance.
 
 [01:57:06] Peter D. Ward:  
-Me either. Not a chance.
+Me either.
 
-[01:57:08] Art Bell:  
-And I'm even recalling some beef that I tried to down in Europe a few years ago, and wondering about that.
+[01:57:07] Art Bell:  
+Not a chance. And I'm even recalling some beef that I tried to down in Europe a few years ago, and wondering about that.
 
 [01:57:15] Peter D. Ward:  
 Me too.

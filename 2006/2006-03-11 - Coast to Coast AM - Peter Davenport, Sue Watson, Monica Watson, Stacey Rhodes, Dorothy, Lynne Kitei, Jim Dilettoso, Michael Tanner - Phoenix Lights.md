@@ -614,7 +614,13 @@ Oh, it's off now.
 Okay, good. How am I? I already indicated I'm fine. Now, now, what else do you have? Since you're from another galaxy, is that correct?
 
 [00:38:29] Caller 9 (Wade):  
-No, no. They take me up in their spacecraft all the time, and and we, you know, they do kind of experiments on me sometimes. Oh yeah. I mean, I kind of like it. No, it's just, oh, I get real scared sometimes, and I don't know if I should tell the police, but they'll just put me away in some kind of an institution, you know. And I don't want anybody to put me away and take my children from me, you know, my children. I I just I don't know what to do, sir.
+No, no. They take me up in their spacecraft all the time, and and we, you know, they do kind of experiments on me sometimes.
+
+[00:38:36] Art Bell:  
+Yes. Oh, yes?
+
+[00:38:37] Caller 9 (Wade):  
+I mean, I kind of like it. No, it's just, oh, I get real scared sometimes, and I don't know if I should tell the police, but they'll just put me away in some kind of an institution, you know. And I don't want anybody to put me away and take my children from me, you know, my children. I I just I don't know what to do, sir.
 
 [00:39:02] Art Bell:  
 Uh huh. Well, I would say I don't know. Take it slow, slow. One slow clawed hand, sir. Well, we'll talk about calls like that with Peter Davenport, who's coming up in a few moments. That should be interesting groundwork for it all. From the high desert, I'm Art Bell.
@@ -1343,7 +1349,13 @@ Right. Also, our formation was quite large. Our major intersections on my end of
 Peter, did you get many reports from the Las Vegas area that night?
 
 [01:18:01] Peter Davenport:  
-No, in fact, I got only one or two, Art, and that's the mystery of this thing. Is how something like that can go over a major city at between 8:14 and 8:40 p.m. and we get only one light. There are many, many things about my job that are more a mystery than anything else, and I don't understand how that can happen. Except to say, after what we just heard from the Phoenix area, it occurs to me that huge objects can go over a major U.S. city and we never hear about it.
+No, in fact, I got only one or two, Art, and that's the mystery of this thing. Is how something like that can go over a major city
+
+[01:18:11] Art Bell:  
+Yeah.
+
+[01:18:11] Peter Davenport:  
+At between 8:14 and 8:40 p.m. and we get only one light. There are many, many things about my job that are more a mystery than anything else, and I don't understand how that can happen. Except to say, after what we just heard from the Phoenix area, it occurs to me that huge objects can go over a major U.S. city and we never hear about it.
 
 [01:18:37] Art Bell:  
 Well, I think I know why, and I've said this many times, and I'll say it again. People going about their daily lives, whether they're in a vehicle or they're, you know, in the middle of some kind of job or doing a task or whatever, they look straight ahead. If they're driving, they look at the road, they look at the cars, they look at a lot of things, but they don't look at the sky. And even if they're walking, they tend not to look at the sky. People look at what's in front of them, not above them. And I honestly think that's how it happens, Peter. I don't know what other possible explanation there could be.

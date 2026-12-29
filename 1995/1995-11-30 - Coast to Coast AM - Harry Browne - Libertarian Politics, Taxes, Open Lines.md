@@ -1292,7 +1292,13 @@ Finished his book.
 What? What, what is that?
 
 [02:17:40] Caller 12:  
-And that is the scam, the hoax, the evil philosophy of evolutionism being passed off as science without allowing any competition at all in it in the schools throughout the land, whereas all of the great founding fathers of our sciences, from Leonardo da Vinci, Galileo, Sir Isaac Newton, the greatest of all probably, Kepler, Johann Kepler, 115 or 20 others, including Wernher von Braun and Jastrow of the space agency, these are all creationists men. And why we can allow this evil scam to really, I think it, I agree with Doctor Henry Morris, Art, who says, the quote, "Evolutionism is the basis of all harmful philosophies and evil practices in the world today."
+And that is the scam, the hoax, the evil philosophy of evolutionism being passed off as science without allowing any competition at all in it in the schools throughout the land,
+
+[02:17:53] Art Bell:  
+Mm-hmm.
+
+[02:17:54] Caller 12:  
+whereas all of the great founding fathers of our sciences, from Leonardo da Vinci, Galileo, Sir Isaac Newton, the greatest of all probably, Kepler, Johann Kepler, 115 or 20 others, including Wernher von Braun and Jastrow of the space agency, these are all creationists men. And why we can allow this evil scam to really, I think it, I agree with Doctor Henry Morris, Art, who says, the quote, "Evolutionism is the basis of all harmful philosophies and evil practices in the world today."
 
 [02:18:28] Art Bell:  
 All right, sir.

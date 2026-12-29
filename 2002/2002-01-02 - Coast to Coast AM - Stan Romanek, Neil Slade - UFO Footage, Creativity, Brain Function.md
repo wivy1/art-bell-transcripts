@@ -926,7 +926,13 @@ You've nailed it.
 You've nailed it. That's exactly what it is.
 
 [00:48:30] Neil Slade:  
-And here I am. This is it in real life. This is not a Spielberg production.
+And here I am. This is it in real life.
+
+[00:48:32] Art Bell:  
+Yeah.
+
+[00:48:32] Neil Slade:  
+This is not a Spielberg production.
 
 [00:48:36] Art Bell:  
 That's right.
@@ -1340,7 +1346,19 @@ Imaginative behavior, creative behavior, right, intuition and logic,
 Right.
 
 [01:14:03] Neil Slade:  
-Now, right in the middle of the brain, there's an organ called the amygdala, and we focus, we visualize on that. And the amygdala is a little walnut-shaped part of the brain. It's about the size of the tip of your thumb, okay, and it's located about one inch inside each temple. You've got one amygdala for your left hemisphere and one amygdala for your right hemisphere. Okay, the amygdala is a gateway of the brain. It's connected to the frontal lobes and it's connected to the more primitive parts of the brain. Now, when you wake up in the morning, your reptile brain turns on.
+Now, right in the middle of the brain, there's an organ called the amygdala, and we focus, we visualize on that. And the amygdala is a little walnut-shaped part of the brain. It's about the size of the tip of your thumb, okay, and it's located about one inch inside each temple. You've got one amygdala for your left hemisphere,
+
+[01:14:25] Art Bell:  
+And one for the right.
+
+[01:14:25] Neil Slade:  
+And one amygdala for your right hemisphere.
+
+[01:14:28] Art Bell:  
+Mm-hmm.
+
+[01:14:28] Neil Slade:  
+Okay, the amygdala is a gateway of the brain. It's connected to the frontal lobes and it's connected to the more primitive parts of the brain. Now, when you wake up in the morning, your reptile brain turns on.
 
 [01:14:41] Art Bell:  
 Absolutely.
@@ -1490,7 +1508,13 @@ Another person is Jack Schwartz. One of the first people to begin investigating 
 Okay.
 
 [01:25:46] Neil Slade:  
-The reason, and I can easily tie this into our previous discussion, as we mentioned, I had been to the amazing Randi website, and in fact, there was a thread then going that an anonymous email alerted me to, in which people were talking about my website, and people were saying things like, "Oh, Neil Slade is the most deluded person on the internet," and they brought up the issue of cloud busting.
+The reason, and I can easily tie this into our previous discussion, as we mentioned, I had been to the amazing Randi website, and in fact, there was a thread then going that an anonymous email alerted me to, in which people were talking about my website, and people were saying things like, "Oh, Neil Slade is the most deluded person on the internet."
+
+[01:26:20] Art Bell:  
+Mm-hmm.
+
+[01:26:21] Neil Slade:  
+And they brought up the issue of cloud busting.
 
 [01:26:24] Art Bell:  
 Yes.
@@ -2171,7 +2195,13 @@ And it works for you?
 Yes, it does.
 
 [02:23:42] Neil Slade:  
-You know, the brain is a physical organ, and it's going to respond to physical manipulation the same as any other part of the body. Surgeons use electric probes to discover what parts of the brain are active and what parts are damaged, and so on and so forth. And I would think, you know, the type of massage device that you're talking about would have an effect not only on the muscles external to the cranium, but probably would be causing could cause some other kinds of results within the brain as well.
+You know, the brain is a physical organ,
+
+[02:23:45] Art Bell:  
+That's right.
+
+[02:23:45] Neil Slade:  
+And it's going to respond to physical manipulation the same as any other part of the body. Surgeons use electric probes to discover what parts of the brain are active and what parts are damaged, and so on and so forth. And I would think, you know, the type of massage device that you're talking about would have an effect not only on the muscles external to the cranium, but probably would be causing could cause some other kinds of results within the brain as well.
 
 [02:24:25] Art Bell:  
 Yeah, I can already see a product here: a helmet, a brain massager.

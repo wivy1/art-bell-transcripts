@@ -194,7 +194,13 @@ Yep. What about simply looking for unusual rises in noise floors up in the 1, 2,
 Yeah, if you have lots of listening posts with lots of different frequencies that you're looking at, then it's possible you may be able to get a glimmer of the full signal. Okay, but that's still very crude. It's like having two keyholes and peering on the other side of a door through two keyholes. Right? You really have to remove the door. You really have to scan all frequencies or most of the frequencies, and then, as you point out, use a Cray computer to reassemble the signal. And that's how alien life, if they exist, that's how they're going to communicate. They're not going to communicate like we communicate, and I think it's very foolish of us to think that they're going to be just like us.
 
 [00:26:24] Art Bell:  
-Do you suppose anybody's doing it now? Publicly, SETI is not doing it. They don't have the money. But the National Security Agency and people like that-oh, they've got lots of money. They've got large budgets. Do you suppose anything like that might be going on, or do you, in fact, know something like that is going on?
+Do you suppose anybody's doing it now? Publicly, SETI is not doing it. They don't have the money. But the National Security Agency and people like that-oh, they've got lots of money. They've got black budgets.
+
+[00:26:39] Michio Kaku:  
+Mm-hmm.
+
+[00:26:40] Art Bell:  
+Do you suppose anything like that might be going on, or do you, in fact, know something like that is going on?
 
 [00:26:45] Michio Kaku:  
 Well, there was a book written by a New York Times reporter called "Out There," and he interviewed quite a few military people who were interested in looking at UFO sightings, for example, from a military point of view, because they could be Russian space probes that are confused with UFOs, right? And he got an acknowledgement from several military people that there were some very unusual sightings that are not quite consistent with meteors, but objects that you know penetrated our radar space and created quite a bit of disturbance and might have been a meteor, but then again might have been a UFO as well.

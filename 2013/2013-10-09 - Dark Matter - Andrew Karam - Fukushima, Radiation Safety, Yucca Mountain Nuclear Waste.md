@@ -1702,7 +1702,7 @@ Hey, Art, Roswells and 51s, and I guess now we're doing cesium-137 to Andy.
 [02:17:58] Art Bell:  
 137 to Andy, yes.
 
-[02:18:00] Art Bell:  
+[02:18:00] Andrew Karam:  
 Okay.
 
 [02:18:00] Caller 15 (Scott):  

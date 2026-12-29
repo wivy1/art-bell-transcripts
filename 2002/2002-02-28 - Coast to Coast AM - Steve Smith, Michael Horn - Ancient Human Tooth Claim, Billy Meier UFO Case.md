@@ -155,7 +155,13 @@ Child's tooth?
 Yeah, I said, and I asked my dentist. I said, "are you sure? Could this be simian? Could it be anything else but a human tooth?" He said, "no, it's a child's tooth."
 
 [00:17:02] Art Bell:  
-Okay, well we've got lots and lots of dentists listening right now who will, I promise you, go to my website right now and either confirm or argue with that. But it does sure look like a tooth to me. Now, is there any question at all in your father's mind that this came from a core sample that was 4,300 feet down? Any question at all?
+Okay, well we've got lots and lots of dentists listening right now who will, I promise you, go to my website right now and either confirm or argue with that. But it does sure look like a tooth to me.
+
+[00:17:16] Steve Smith:  
+Yeah.
+
+[00:17:16] Art Bell:  
+Now, is there any question at all in your father's mind that this came from a core sample that was 4,300 feet down? Any question at all?
 
 [00:17:26] Steve Smith:  
 No. In fact, when I got to talking to him about this recently, I said, well, of course, the smoking gun to this whole situation is where's the core sample? I mean, there should be an indentation in the two halves. And he said, well, whenever we inspected them, we just threw them in the trash and they were taken to the landfill.
@@ -251,7 +257,13 @@ Well, how has this affected the two of you? You know, your dad, Bill, obviously,
 We've talked about it. I mean, it's just you know what can you say? It's staggering implications. That I mean, that's I believe that I looked up that's Jurassic, you know, raptors and T. rex and all that mess. Hundred million. Yeah. Yes. Oh, yes. So you know, here humanoids of some type, a child back then, and you know the way the sedimentary rock forms, this thing had to have fallen down into the water, fallen on the bottom, and then layer after layer of sediment built up on it for millions and millions of years. This was in solid rock, you know. Right. You know what should we do from here? I wonder. In other words, I haven't a clue.
 
 [00:22:30] Art Bell:  
-Well, we have a lot of resources because we have a lot of investigative tools and people that are willing to devote time to examination of this sort of thing. Do you have any email address or any way for people to contact you if there is a resource that could develop this story?
+Well, we have a lot of resources because we have a lot of investigative tools and people that are willing to devote time to examination of this sort of thing.
+
+[00:22:41] Steve Smith:  
+Mm-hmm.
+
+[00:22:42] Art Bell:  
+Do you have any email address or any way for people to contact you if there is a resource that could develop this story?
 
 [00:22:52] Steve Smith:  
 Yeah, it's SRSmith and the number one, SRSmith1 at EarthLink dot com. SRSmith1 at EarthLink dot com.
@@ -275,7 +287,13 @@ DNA, exactly right. So you may really have a hot potato on your hands, there, a 
 Excuse me, EarthLink dot net.
 
 [00:24:27] Art Bell:  
-Dot net. I'm sorry. Dot net. Very important. EarthLink dot net. All right. So you're going to get a lot of offers of assistance, I would imagine, and advice. What I again advise you is: do not lose custodial control. Don't let your eyes off that tooth, whatever all is offered.
+Dot net. I'm sorry. Dot net. Very important. EarthLink dot net. All right. So you're going to get a lot of offers of assistance, I would imagine,
+
+[00:24:36] Steve Smith:  
+Okay.
+
+[00:24:36] Art Bell:  
+and advice. What I again advise you is: do not lose custodial control. Don't let your eyes off that tooth, whatever all is offered.
 
 [00:24:45] Steve Smith:  
 Right.
@@ -698,7 +716,13 @@ I understand. Well, I just thought it very important before we got to any of the
 Oh my goodness! Well, the truth of the matter is, he went public with in '75 as he was having him, but he had his first contacts in about 1942 when he was five years old. He's been having contacts for 60 years.
 
 [01:09:18] Art Bell:  
-All right. Everybody would ask, look, you've got the White House, you've got the Kremlin, you've got the capital of China. There are so many places that alien beings could choose to come down and begin contact with the human race. That a Swiss farmer, I mean, just you know, everybody's obviously going to say, what the hell? Why a Swiss farmer? And it's a reasonable question.
+All right. Everybody would ask, look, you've got the White House, you've got the Kremlin,
+
+[01:09:23] Michael Horn:  
+Right.
+
+[01:09:24] Art Bell:  
+you've got the capital of China. There are so many places that alien beings could choose to come down and begin contact with the human race. That a Swiss farmer, I mean, just you know, everybody's obviously going to say, what the hell? Why a Swiss farmer? And it's a reasonable question.
 
 [01:09:46] Michael Horn:  
 Okay, would you like a reasonable answer?
@@ -1547,7 +1571,13 @@ Okay, and that your sister and your mother were in the World Trade Center when i
 Right.
 
 [02:26:29] Art Bell:  
-And that you were in a restaurant with somebody chuckling that they had had something to do with taking those buildings down. You think you'd have ended up with his arms around you?
+And that you were in a restaurant with somebody chuckling that they had had something to do with taking those buildings down.
+
+[02:26:37] Michael Horn:  
+Mm-hmm.
+
+[02:26:38] Art Bell:  
+You think you'd have ended up with his arms around you?
 
 [02:26:42] Michael Horn:  
 No, probably not. No, no, probably not. Indeed, but I don't know where we, you know, we could take that to. What would we have done to each other and all this stuff? But this is the thing. This you said it. There's this animal instinct in us. There's this thing that roars up and wants vengeance. I did not understand enough about that. Until I started to train in martial arts and got over certain fears that wanted me to get involved with fighting with people, this is not the solution to you know all of this in the big sense. But in the small sense, I have to come to terms with me and you with you, and we have to figure better ways. I don't want to be attacked, and I don't want people to be harmed either. And I think we have to defend ourselves. We have to find out what that really means. And we're on this adventure. We're going to find out. I simply hope that what's in this case, because we've come to this intensely heavy moment in the discussion, I hope there'll be stuff in here, even above and beyond, that's deep within here, that people can nourish themselves on, question, criticize, accept or reject. That will at least cause us to think and strive to not incinerate ourselves.

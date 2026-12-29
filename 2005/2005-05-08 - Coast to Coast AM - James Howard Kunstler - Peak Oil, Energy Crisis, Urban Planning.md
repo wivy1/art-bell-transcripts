@@ -336,10 +336,10 @@ Shoot them down.
 That's what my husband said. Probably someone would probably get shot down.
 
 [00:33:12] Art Bell:  
-All right, thank you. Listen, thanks, dear. I got to move on, but that's an interesting vision. Little planes dispatched by our government to spy on you. Now, I understood we had drones, but I thought they were used mainly in Afghanistan and Iraq and places like that. But no, she insists they're there to look right into your house. West of the Rockies, you're on the air.
+All right, thank you. Listen, thanks, dear. I got to move on, but that's an interesting vision. Little planes dispatched by our government to spy on you. Now, I understood we had drones, but I thought they were used mainly in Afghanistan and Iraq and places like that. But no, she insists they're there to look right into your house. West of the Rockies, you're on the air. Hello.
 
 [00:33:34] Caller 6:  
-Hello. Hey, Art.
+Hey, Art.
 
 [00:33:35] Art Bell:  
 Hi.
@@ -426,10 +426,10 @@ No, no, I'm with you. She did. She did leave, right?
 Yes, she did.
 
 [00:38:42] Art Bell:  
-All right. Well, that's you know, maybe she had an OBE and she decided to visit you and repay you for whatever her perceived gripes were during your marriage. But that's a pretty horrible thought, isn't it? An ex suddenly comes to visit you with obvious evil intent. Only the name of the Lord could. Wildcard line, you're on the air.
+All right. Well, that's you know, maybe she had an OBE and she decided to visit you and repay you for whatever her perceived gripes were during your marriage. But that's a pretty horrible thought, isn't it? An ex suddenly comes to visit you with obvious evil intent. Only the name of the Lord could. Wildcard line, you're on the air. Hello.
 
 [00:39:10] Caller 8 (Jim):  
-Hello. Good evening, Art.
+Good evening, Art.
 
 [00:39:11] Art Bell:  
 Good evening.
@@ -474,10 +474,10 @@ Maybe you got to put smiley faces on there, you know, smiley faces for better mi
 I guess my thought was, have these - is there any follow-up on that, and have these things been either confirmed or challenged by either people in your world, or the Coast audience, or -
 
 [00:40:31] Art Bell:  
-All right. I will hereby challenge the stickers. Without any further investigation, I hereby challenge the sticker idea. Much as it might be a nice thing to do, if you're going to try it, I recommend smiley faces for good mileage. East of the Rockies, you're on the air. Hello.
+All right. I will hereby challenge the stickers. Without any further investigation, I hereby challenge the sticker idea. Much as it might be a nice thing to do, if you're going to try it, I recommend smiley faces for good mileage. East of the Rockies, you're on the air. Hello. Hello.
 
 [00:40:50] Caller 9:  
-Hello. Hello.
+Hello.
 
 [00:40:50] Art Bell:  
 Yes.

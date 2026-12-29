@@ -221,7 +221,13 @@ Years ago.
 Passive radar.
 
 [00:33:07] Peter Davenport:  
-Twenty and a half years ago. I came up with the idea in January, late January of 1995. I've written articles about it. I've been to. I've approached four billionaires.
+Twenty and a half years ago.
+
+[00:33:09] Art Bell:  
+Yeah.
+
+[00:33:09] Peter Davenport:  
+I came up with the idea in January, late January of 1995. I've written articles about it. I've been to. I've approached four billionaires.
 
 [00:33:19] Art Bell:  
 Okay, let me stop you. Radar folks sends out a signal, and that signal hits something and bounces back, and we go, oh, that's a plane or that's something, whatever. It that's the way it works. It sends out a signal, bounces back from the metal on the craft, and we see it on a screen. So, Peter, explain: When you say passive radar, how can that possibly be?

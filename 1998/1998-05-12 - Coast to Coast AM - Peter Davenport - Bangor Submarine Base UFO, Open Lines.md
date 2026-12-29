@@ -2630,10 +2630,10 @@ Well, thanks for the guilt.
 Yeah.
 
 [02:35:23] Art Bell:  
-Bye. I'll see you later. Wildcard line, you're on the air.
+Bye. I'll see you later. Wildcard line, you're on the air. Hello.
 
 [02:35:30] Caller 28:  
-Hello. Hello, Mr. Bell.
+Hello, Mr. Bell.
 
 [02:35:31] Art Bell:  
 Yes, sir.

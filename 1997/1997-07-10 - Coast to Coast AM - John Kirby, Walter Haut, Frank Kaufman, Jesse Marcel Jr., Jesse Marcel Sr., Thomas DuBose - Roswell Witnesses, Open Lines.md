@@ -2902,7 +2902,13 @@ Yeah, he had
 Accurate predictions. Yeah, I know they came to pass.
 
 [03:07:35] Caller 27 (Floyd):  
-Yeah, and I'm real curious about that. I'm looking forward also to next week hearing Richard Hoagland again. I'm sort of on the fence as to whether I agree with him or you. And you remember the first time I called you, I told you I was worried about myself because I found myself agreeing with you so much, and I still do. I don't worry about myself so much, but I still agree with you just a whole lot. And man, I am. I'm still trying. A whole group of us down here are petitioning KTRH to put your entire program on.
+Yeah, and I'm real curious about that. I'm looking forward also to next week hearing Richard Hoagland again. I'm sort of on the fence as to whether I agree with him or you.
+
+[03:07:47] Art Bell:  
+Uh-huh.
+
+[03:07:48] Caller 27 (Floyd):  
+And you remember the first time I called you, I told you I was worried about myself because I found myself agreeing with you so much, and I still do. I don't worry about myself so much, but I still agree with you just a whole lot. And man, I am. I'm still trying. A whole group of us down here are petitioning KTRH to put your entire program on.
 
 [03:08:13] Art Bell:  
 Well, that's the way to do it.
@@ -2980,7 +2986,7 @@ Really?
 Yeah.
 
 [03:09:59] Caller 28:  
-Well, when we watched the movie, me and my friends were thinking about it, and we were always, you know, just we saw on TV like when Ronald Reagan was shot, the IRS and all them, the Secret Service, they were always wearing black suits and they had those wires hanging up to their ears.
+Well, when I watched the movie, me and my friends were thinking about it, and we were always, you know, just we saw on TV like when Ronald Reagan was shot, the IRS and all them, the Secret Service, they were always wearing black suits and they had those wires hanging up to their ears.
 
 [03:10:18] Art Bell:  
 They always do, yeah.

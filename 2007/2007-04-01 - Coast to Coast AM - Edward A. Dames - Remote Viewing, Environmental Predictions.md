@@ -784,10 +784,16 @@ It's eclipsed by all the rest of this. We actually we've looked out on using thi
 Yeah, isn't there something that could come along, Ed, that would change all of this? What you see ahead as inevitable in the next 40 or 50 years. It seems like if man suddenly woke up, if there was some great realization, and it seems as though they're going to have to do it pretty soon. This is story after story after story. These are world-class events that are beginning to happen all around us. How can we ignore them? And for how much longer can we ignore them? Can we be that stupid? I guess
 
 [01:25:56] Edward A. Dames:  
-Because there's no "we," Art. There's no "we." There's where we doesn't exist on this planet. We're too divided. The Montreal Agreement on the ozone layer was supposed to. Yeah, I mean, we if that really was implemented and the world was united as one, we could stop the production of chlorofluorocarbons and the destruction of the ozone atmosphere, but it's not going to happen. Nor is I mean, I think you and I both agree it's not going to happen.
+Because there's no "we," Art. There's no "we." There's where we doesn't exist on this planet. We're too divided. The Montreal Agreement on the ozone layer was supposed to. Yeah, I mean, we if that really was implemented and the world was united as one, we could stop the production of the chlorofluoro- of CFCs and the destruction of the ozone atmosphere, but it's not going to happen. Nor is I mean, I think you and I both agree it's not going to happen.
+
+[01:26:25] Art Bell:  
+Well...
+
+[01:26:25] Edward A. Dames:  
+Period.
 
 [01:26:27] Art Bell:  
-Period. Certainly, I would agree that it is not happening. I don't know about that; it will not happen. The scientists from Harvard could be right. We may not be that stupid. Eventually, there may be a sudden realization, even here in the West, and we seem to be lagging behind the rest of the world, incredibly, on this issue. It we could wake up all of a sudden, there could be a change of administrations in Washington. That's inevitably going to occur, and there could be an entire new direction. So,
+Certainly, I would agree that it is not happening. I don't know about that; it will not happen. The scientists from Harvard could be right. We may not be that stupid. Eventually, there may be a sudden realization, even here in the West, and we seem to be lagging behind the rest of the world, incredibly, on this issue. It we could wake up all of a sudden, there could be a change of administrations in Washington. That's inevitably going to occur, and there could be an entire new direction. So,
 
 [01:27:00] Edward A. Dames:  
 Not going to happen.
@@ -1189,7 +1195,13 @@ Well, the truth is the truth. I mean, we could put blinders on and prefer not to
 Okay. All right, John in Washington, you're on with Major Ed Dames.
 
 [02:04:15] Caller 14 (John):  
-Hi. Hi. This is John from Bonney Lake, Washington.
+Hi.
+
+[02:04:16] Art Bell:  
+Hi.
+
+[02:04:16] Caller 14 (John):  
+This is John from Bonney Lake, Washington.
 
 [02:04:19] Art Bell:  
 Right.
@@ -1420,7 +1432,13 @@ No, absolutely not.
 Right. He says no. And by the way, caller, we don't have accents. You do.
 
 [02:23:18] Caller 22 (Nicholas):  
-Well, okay. I guess I can't win that one. But well, that's something really. I always wondered about that experience, and it was. I think it sounds.
+Well, okay. I guess I can't win that one. But...
+
+[02:23:23] Art Bell:  
+No, you can't.
+
+[02:23:23] Caller 22 (Nicholas):  
+Well, that was it really. I always wondered about that experience, and it was. I think it sounds.
 
 [02:23:32] Art Bell:  
 It sounds very much like the beginning of an OBE to me.

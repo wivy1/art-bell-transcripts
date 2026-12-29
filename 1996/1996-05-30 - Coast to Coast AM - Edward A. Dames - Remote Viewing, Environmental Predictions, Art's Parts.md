@@ -294,10 +294,16 @@ Ooh, bad, bad, bad, bad.
 I didn't know that they occurred in Colorado.
 
 [00:33:55] Art Bell:  
-Well, they normally don't. That's part of what I'm saying. Listen, this guy wrote the letter about the seed. Uh huh. Do you believe that?
+Well, they normally don't. That's part of what I'm saying. Listen, this guy wrote the letter about the seed.
 
-[00:34:06] Caller 4 (Corey):  
-I don't know.
+[00:34:03] Caller 4 (Corey):  
+Uh-huh.
+
+[00:34:03] Art Bell:  
+Do you believe that?
+
+[00:34:05] Caller 4 (Corey):  
+Uh, I, I, I don't know.
 
 [00:34:07] Art Bell:  
 I have never heard a story like this in my life.
@@ -1595,7 +1601,19 @@ Oh, you were talking about swing shift people and graveyard people the other nig
 Yes.
 
 [02:36:00] Caller 21 (Greg):  
-I'm one of those people that worked swing shift, and I worked it on and off for a couple of years, except for while I was in school and it was day shift then. But you know, for the most part, I really like swing shift. I always have. I'm adapted to it. I understand. I like being able to get up in the morning and.
+I'm one of those people that worked swing shift, and I worked it on and off for a couple of years, except for while I was in school and it was day shift then. But you know, for the most part, I really like swing shift. I always have.
+
+[02:36:11] Art Bell:  
+Well, I'm beginning-
+
+[02:36:11] Caller 21 (Greg):  
+I'm adapted to it.
+
+[02:36:12] Art Bell:  
+I understand.
+
+[02:36:12] Caller 21 (Greg):  
+I like being able to get up in the morning and, and-
 
 [02:36:14] Art Bell:  
 I'm beginning to think. I'm beginning to think after listening to this morning's program, and I'm as much of a listener as the rest of you that we're all graveyard workers.

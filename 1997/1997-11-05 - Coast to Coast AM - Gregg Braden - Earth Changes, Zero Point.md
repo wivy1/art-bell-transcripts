@@ -1691,7 +1691,7 @@ Well, hello, Art. This is Lady of Knik, Alaska, and first I got a comment, and t
 Okay.
 
 [02:20:19] Caller 7 (Lady of Knik):  
-Okay. My comment is that the Book of Genesis said that God had replenished the earth, so for Him to have to replenish it, there had to have been something here before. Next thing I want to talk about is beams. I live here in Knik, Alaska, across Cook Inlet from Fort Rich. I, where I live, I sleep in front of a big plate glass window, and as I look out north northwest, I always notice like Charlie 130s and troop moving helicopters always going that way, and it's like I even have like the AWACS comes over my house. It's almost like they use me for a heading correction. And once in a while, looking at north northwest, I don't know if it's HAARP or what it is, but at nighttime I see like someone has got a camera pointed towards the sky and it'll do like these flashes of light.
+Okay. My comment is that the Book of Genesis said that God had replenished the earth, so for Him to have to replenish it, there had to have been something here before. Next thing I want to talk about is, bein's I live here in Knik, Alaska, across Cook Inlet from Fort Rich. I, where I live, I sleep in front of a big plate glass window, and as I look out north northwest, I always notice like Charlie 130s and troop moving helicopters always going that way, and it's like I even have like the AWACS comes over my house. It's almost like they use me for a heading correction. And once in a while, looking at north northwest, I don't know if it's HAARP or what it is, but at nighttime I see like someone has got a camera pointed towards the sky and it'll do like these flashes of light.
 
 [02:21:08] Art Bell:  
 Uh huh.

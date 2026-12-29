@@ -1535,7 +1535,13 @@ I won't hold back.
 All right, a lot of people want to talk to you. First-time caller line, you're on the air with Steve Shenk. Hi, hello there.
 
 [02:11:13] Caller 1:  
-Yes, hello. Hello, hello, Art. Hello, Steve.
+Yes, hello.
+
+[02:11:14] Art Bell:  
+Hello.
+
+[02:11:14] Caller 1:  
+Hello, Art. Hello, Steve.
 
 [02:11:16] Steve Shenk:  
 Hi.

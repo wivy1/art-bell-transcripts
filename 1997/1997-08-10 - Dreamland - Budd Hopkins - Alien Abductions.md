@@ -518,7 +518,13 @@ Uh-huh.
 Part of it, how does this story, or does it generally differ from other good stories of the same genre? In other words, is it typical? Is it a typical abduction?
 
 [00:54:25] Budd Hopkins:  
-It's radically-well, the abduction of being taken into the craft, and the way she was taken in and returned-that is all extremely typical.
+It's radically-well, the abduction of being taken into the craft,
+
+[00:54:30] Art Bell:  
+Yes.
+
+[00:54:31] Budd Hopkins:  
+and the way she was taken in and returned-that is all extremely typical.
 
 [00:54:34] Art Bell:  
 Okay,
@@ -1097,7 +1103,19 @@ I'm in Jefferson City, Missouri.
 Okay.
 
 [01:48:01] Caller 3:  
-I have so many questions, I'm just going to shorten it down. You talked in your book, Witnessed, about the third man and Richard being abducted with Linda. Does she still have those experiences with them?
+I have so many questions, I'm just going to shorten it down. You talked in your book, Witnessed, about the third man and Richard being abducted
+
+[01:48:12] Budd Hopkins:  
+Mm-hmm.
+
+[01:48:13] Caller 3:  
+with Linda.
+
+[01:48:14] Budd Hopkins:  
+Mm-hmm.
+
+[01:48:15] Caller 3:  
+Does she still have those experiences with them?
 
 [01:48:18] Budd Hopkins:  
 No. She, I have to say, she did have one experience with Richard, an abduction experience that occurred after the time frame of the book. They were abducted again, and it's quite a strange experience. I have a tape recording from Richard dealing with that very briefly, but Linda is the kind of person who doesn't really want to explore her experiences. She wishes it would stop. She doesn't like what's happened. It's created a lot of havoc within her family, with her children, and so I have a feeling that she might downplay certain recollections when she talks to me.

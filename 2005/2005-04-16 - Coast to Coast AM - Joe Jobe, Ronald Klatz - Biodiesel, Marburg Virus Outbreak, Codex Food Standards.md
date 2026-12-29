@@ -1855,16 +1855,19 @@ And the question I have, based on everything that you've talked about tonight, i
 Good question.
 
 [02:31:15] Art Bell:  
-But potentially it is, I suppose, or it could be an accident. Yeah, that's we're asking that question. Has anybody? We don't know. They're not telling us here. Has
+But potentially it is, I suppose, or it could be an accident. Yeah, that's we're asking that question. Has anybody? We don't know. They're not telling us here.
 
 [02:31:25] Caller 3 (Stephen):  
-There been anything in the news about?
+Has there been anything in the news about it?
 
 [02:31:27] Art Bell:  
-No, I'm looking all over the place in the news for some answers to this, and I don't think the news is very sparse on this topic.
+No, I'm looking all over the place in the news for some answers to this, and I don't think there-
+
+[02:31:31] Ronald Klatz:  
+The news is very sparse on this topic.
 
 [02:31:33] Art Bell:  
-Yeah,
+Yeah.
 
 [02:31:34] Caller 3 (Stephen):  
 Yeah, and and the next question associated with that, with these people on vacation, and no one's asked the FBI, and no no government statement has come out about this. In your opinion, based on everything that's been happening since nine eleven, including what you've talked about tonight, does it look to you, including the deaths of 50 microbiologists in the last four years, does it look to you like this present administration really cares about what happens to people around the world, even in this country?

@@ -52,7 +52,13 @@ Well, it's not likely for the dam to break up. But what I wanted to point out is
 Yes.
 
 [00:10:12] John Dvorak:  
-And the ground is going to shake so so so fast that it's impossible to run. You'll actually be down on the ground.
+And the ground is going to shake so so so fast that it's impossible to run.
+
+[00:10:21] Art Bell:  
+So-
+
+[00:10:21] John Dvorak:  
+You'll actually be down on the ground.
 
 [00:10:23] Art Bell:  
 They'd have been falling down.
@@ -1488,7 +1494,13 @@ The probability of a larger one in 72 hours goes way up. And so, if there has be
 Doctor, is there a way to know if an earthquake that you just felt is a precursor and something big is coming, or if it's just a one-off thing? Don't worry about it.
 
 [01:42:43] John Dvorak:  
-No, the only thing which we can do is give a probability of something happening. For example, the probability of a World Series earthquake like the Loma Prieta happening over the next three days is like 1 out of 25,000 or something. If you have a Napa earthquake, the probability of a larger one in the next 72 hours is like 1 out of 20. So it goes way up for those next day or two. Well, and people in my people concerned about earthquake hazards and physics of earthquakes make a very strong point to the rescuers: understand if you're going into a wrecked building, this thing could collapse on you.
+No, the only thing which we can do is give a probability of something happening. For example, the probability of a World Series earthquake like the Loma Prieta-
+
+[01:42:58] Art Bell:  
+Right.
+
+[01:42:59] John Dvorak:  
+Happening over the next three days is like 1 out of 25,000 or something. If you have a Napa earthquake, the probability of a larger one in the next 72 hours is like 1 out of 20. So it goes way up for those next day or two. Well, and people in my people concerned about earthquake hazards and physics of earthquakes make a very strong point to the rescuers: understand if you're going into a wrecked building, this thing could collapse on you.
 
 [01:43:33] Art Bell:  
 That's true, and it seems after earthquakes, people camp out on lawns and stuff like that for exactly that reason. They've seen so many buildings collapse, they just don't want to be inside anything.
@@ -2006,7 +2018,13 @@ People are pursuing that.
 I've heard it said. I've heard it said, Doctor, that is, if we're going to discover another dimension, that's how we're going to do it by gravity.
 
 [02:21:22] John Dvorak:  
-Right, and the explanation, you know, of the four fundamental forces, the strong force, the weak force, and the gravitational force in there, people have said, why is the gravitational force so weak? It's so much weaker than the rest. And one explanation is because it goes through all these other dimensions, and the strong and weak force stay only in the three dimensions that we have.
+Right, and the explanation, you know, of the four fundamental forces, the strong force, the weak force, and the gravitational force in there, people have said, why is the gravitational force so weak? It's so much weaker than the rest.
+
+[02:21:37] Art Bell:  
+Mm-hmm.
+
+[02:21:38] John Dvorak:  
+And one explanation is because it goes through all these other dimensions, and the strong and weak force stay only in the three dimensions that we have.
 
 [02:21:48] Art Bell:  
 Okay, caller, I think that's the best we can do.

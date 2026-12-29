@@ -975,7 +975,7 @@ All right, well I've got it, and I hope to hell you're wrong. The people of the 
 [01:08:06] Caller 23 (Al):  
 Art, how's she going by?
 
-[01:08:08] Art Bell:  
+[01:08:08] Caller 23 (Al):  
 How you doing, buddy?
 
 [01:08:09] Art Bell:  
@@ -1411,7 +1411,13 @@ Okay, bye bye. I would be one excited guy if that occurred. You remember when Ro
 The official prediction show, actually the second of the prediction shows for 2007, and we're going to plunge right back into it in a moment and try and well, let's see, we're at number 86, so we're kind of on track to get this all done and get about the normal number of predictions for two shows that we get. I'm Art Bell. Stay right where you are. The predictions continue. Following the program tonight, as every year, these predictions will go into the Bell family vault to be pulled out yet next year and reviewed, and hopefully, we'll be clapping because you have done so well. On the first-time caller line, Bud from Battle Creek, Michigan. Your turn.
 
 [01:38:41] Caller 35 (Bud):  
-Hello. Hi. I this you know I've been lucky. This is the third year in a row I've been lucky enough to get you on these prediction shows.
+Hello.
+
+[01:38:42] Art Bell:  
+Hi.
+
+[01:38:43] Caller 35 (Bud):  
+Um, I this you know I've been lucky. This is the third year in a row I've been lucky enough to get you on these prediction shows.
 
 [01:38:51] Art Bell:  
 How have you done so far?

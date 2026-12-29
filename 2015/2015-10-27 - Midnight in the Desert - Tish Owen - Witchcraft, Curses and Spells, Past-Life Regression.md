@@ -2613,7 +2613,13 @@ I feel like I'm a duck. I feel like I'm having words thrown over my head.
 Hello there, on the phone line. You're on the air. Hello.
 
 [02:18:33] Caller 16:  
-Hello. Hello. Hi. I have a question.
+Hello.
+
+[02:18:34] Art Bell:  
+Hello.
+
+[02:18:35] Caller 16:  
+Hi. I have a question.
 
 [02:18:37] Art Bell:  
 Okay.

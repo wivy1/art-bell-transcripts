@@ -1361,19 +1361,13 @@ Hello.
 Hello.
 
 [00:51:27] Caller 21:  
-Hello, what?
+Hello, Art?
 
 [00:51:28] Art Bell:  
 Hello. Yes.
 
 [00:51:29] Caller 21:  
-I don't believe it. This is amazing.
-
-[00:51:31] Art Bell:  
-Okay.
-
-[00:51:32] Caller 21:  
-The first thing is you should speak to the C. Crane Company about getting a product that has automatic dialing that you can purchase.
+I don't believe it. This is amazing. Okay. The first thing is you should speak to the C. Crane Company about getting a product that has automatic dialing that you can purchase.
 
 [00:51:41] Art Bell:  
 We have it.
@@ -1598,7 +1592,13 @@ Okay. On. Oh shit! The guy from the Farsight Institute. I- my mind just slipped.
 You're referring to Courtney Brown.
 
 [01:01:19] Caller 22 (Boyd):  
-Yes, sir. Yes, sir.
+Yes, sir.
+
+[01:01:20] Art Bell:  
+Mm-hmm.
+
+[01:01:20] Caller 22 (Boyd):  
+Yes, sir.
 
 [01:01:23] Art Bell:  
 Well, I'm sure he is under duress. I would. I would agree. I would agree with that.

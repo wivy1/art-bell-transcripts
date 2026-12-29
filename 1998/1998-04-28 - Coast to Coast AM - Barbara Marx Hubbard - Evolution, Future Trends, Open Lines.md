@@ -230,7 +230,25 @@ Well, I wish I could agree with you, but the way
 I ask you as a question.
 
 [00:18:20] Art Bell:  
-Well, and I'm going to answer it. I wish I could agree. What I see happening is that the fossil fuel kings and czars are not allowing the exploration of these new energy sources. I know. In fact, they're suppressing them until all of the fossil fuel is probably, in all probability, very nearly gone. Mm-hmm. And that is exactly what's happening now. People talk a lot about zero point energy and all the rest of it, and I say to them, and they have these conferences. I say, even just supply me with any evidence, a little toy that is over unity, a little toy, you know, like the Energizer Bunny that would outdo the Energizer Bunny. Any little thing, and there's nothing.
+Well, and I'm going to answer it. I wish I could agree. What I see happening is that the fossil fuel kings and czars are not allowing the exploration of these new energy sources.
+
+[00:18:33] Barbara Marx Hubbard:  
+I know.
+
+[00:18:33] Art Bell:  
+In fact, they're suppressing them.
+
+[00:18:35] Barbara Marx Hubbard:  
+Mm-hmm.
+
+[00:18:36] Art Bell:  
+Until all of the fossil fuel is probably, in all probability, very nearly gone.
+
+[00:18:41] Barbara Marx Hubbard:  
+Mm-hmm.
+
+[00:18:42] Art Bell:  
+And that is exactly what's happening now. People talk a lot about zero point energy and all the rest of it, and I say to them, and they have these conferences. I say, even just supply me with any evidence, a little toy that is over unity, a little toy, you know, like the Energizer Bunny that would outdo the Energizer Bunny. Any little thing, and there's nothing.
 
 [00:19:04] Barbara Marx Hubbard:  
 No, no, it's not there yet. It's that's really just theoretically possible. But the renewable sources of energy and energy conservation-you know-the whole scenario of Amory Lovins that you can save more through energy conservation than you can through trying to make new sources of energy.

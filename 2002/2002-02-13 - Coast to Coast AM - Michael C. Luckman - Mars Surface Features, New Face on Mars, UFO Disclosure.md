@@ -695,7 +695,19 @@ Yes, this is Olin in Culver City, California.
 Yes, sir. We don't have a lot of time, Olin. So
 
 [00:40:37] Caller 9 (Olin):  
-Right. Last night, Harry said that he could make a gallon of hydrogen with 45 kilowatt hours at 1¢ a kilowatt hour. It's 45¢. I have my electric bill from Southern California Edison here, and it's 9.544¢ per kilowatt hour, which would be $4.29 a gallon for hydrogen. That's almost three times the price of gasoline.
+Right. Last night, Harry said that he could make a gallon of hydrogen with 45 kilowatt hours at 1¢ a kilowatt hour. It's 45¢. I have my electric bill from Southern California Edison here, and it's 9.544¢ per kilowatt hour,
+
+[00:40:54] Art Bell:  
+All right.
+
+[00:40:54] Caller 9 (Olin):  
+which would be $4.29 a gallon for hydrogen.
+
+[00:40:58] Art Bell:  
+Right.
+
+[00:40:58] Caller 9 (Olin):  
+That's almost three times the price of gasoline.
 
 [00:41:01] Art Bell:  
 Yeah, but I know. But according to him, gasoline would have to go to that price to support the change, and the air would be the winner. The air over our cities and all the rest of it, and that's a pretty hard point to argue. Even if your math is correct, that's a really hard point to argue. We've got a break here. Top of the hour coming up.
@@ -1003,7 +1015,13 @@ That's a guy.
 Yeah, I see it as a guy myself.
 
 [01:06:20] Art Bell:  
-And what is striking and really just blows me away is the, I mean the mouth is clear, the nose is clear with shadowing, the eyes are clear and the eyes are distinct. The forehead is geologically wrinkled.
+And what is striking and really just blows me away is the, I mean the mouth is clear, the nose is clear with shadowing, the eyes are clear and the eyes are distinct.
+
+[01:06:32] Michael C. Luckman:  
+Mm-hmm.
+
+[01:06:32] Art Bell:  
+The forehead is geologically wrinkled.
 
 [01:06:36] Michael C. Luckman:  
 Yeah, that's for sure.
@@ -1087,7 +1105,25 @@ So then you have clashed. You have clashed, I take it, with the religious right.
 I actually haven't. I just have my own opinions about it, and I you know, and also the Christian right isn't particularly open to the subject of UFOs.
 
 [01:11:42] Art Bell:  
-No, they're not. No, they're definitely not. As a matter of fact, I heard that Joan Rivers had somehow, I guess, invited you to be on her show to discuss the whole UFO cover-up thing. The whole business about UFOs, and somehow or another, that got retracted.
+No, they're not. No, they're definitely not. As a matter of fact, I heard that Joan Rivers had somehow, I guess, invited you to be on her show to discuss
+
+[01:11:56] Michael C. Luckman:  
+Mm-hmm.
+
+[01:11:56] Art Bell:  
+the whole UFO cover-up thing.
+
+[01:11:58] Michael C. Luckman:  
+Right.
+
+[01:11:59] Art Bell:  
+The whole business about UFOs,
+
+[01:12:01] Michael C. Luckman:  
+Yeah.
+
+[01:12:01] Art Bell:  
+and somehow or another, that got retracted.
 
 [01:12:05] Michael C. Luckman:  
 I was disinvited.
@@ -2516,7 +2552,13 @@ The Bible theme is continuing tonight.
 Yeah. Yeah, I mean anything's possible. It depends how you want to define, you know, angels or you know, extraterrestrials. I mean, some people put them in the same category. Some people put them in different categories. You know, supernatural or you know, supernatural beings, which angels have been described as being, would you know, fit into that category. But I myself don't. You know, I think in terms more in terms of extraterrestrial than an angel.
 
 [02:38:32] Caller 20 (Debbie):  
-I see. There's a website watcher.cc that talks about Van Flandern's exploded planet theory, and they say that those are those monuments are angelic as opposed to aliens. So I just wanted to throw that out there.
+I see. There's a website watcher.cc that talks about Van Flandern's exploded planet theory, and they say that those are those monuments are angelic as opposed to aliens. So
+
+[02:38:47] Michael C. Luckman:  
+Yeah.
+
+[02:38:47] Caller 20 (Debbie):  
+I just wanted to throw that out there.
 
 [02:38:49] Art Bell:  
 All right, thank you very much. So you see, Michael, as you listen to the variety of callers that we've packed into an hour here, not even an hour yet, a fairly representative portion of them have obviously been of the religious right. Now, that's why I contend that Dr. Van Flandern is absolutely right. And if we come back with evidence, irrefutable evidence that would suggest things that would upset the status quo, that we are very, very, very unlikely to hear about it right away.

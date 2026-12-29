@@ -1129,7 +1129,13 @@ Dark Matter News. I'm Leo Ashcraft. $50,000 for a two-headed albino snake. Todd 
 Corby speaks for a lot of people when he says, "Look, why go on all these shows and talk about this if you're not going to offer any opinion? Granted, he doesn't want to affect his credibility, but then why go on and just let your books speak for themselves?" I guess it is very frustrating, is what he says, and it is frustrating. And yet, I understand why you will not reach out with an opinion based on facts that seem impossible. So, what would you say the goal of your continued writing about this is, David?
 
 [02:02:20] David Paulides:  
-So, if there's no hard evidence to say what's happening, then you're guessing. Do you see any scientists out there in the academic world guessing about a hypothesis? I don't think so.
+So, if there's no hard evidence to say what's happening, then you're guessing.
+
+[02:02:27] Art Bell:  
+Right.
+
+[02:02:27] David Paulides:  
+Do you see any scientists out there in the academic world guessing about a hypothesis? I don't think so.
 
 [02:02:34] Art Bell:  
 No.
@@ -1228,10 +1234,10 @@ Hi, Tom.
 Yeah, I just wanted to state that I firmly believe that the government knows what's going on. I think that they are possibly because it's taking place in national parks. It possibly could be connected with underground bases, as that's where they're taking the victims and possibly using them for scientific studies. And that's not even throwing out the possibility of the possible treaty they have with the beings to allow that to happen at a certain percentage.
 
 [02:09:50] Art Bell:  
-Well, you know, all that sounds pretty crazy until you realize that the truth is the government has experimented on its own people. There's a lot of history, for example, in San Francisco years ago of experiments that were done with chemicals. And you know, you go, oh no, our government wouldn't do that, and yet they absolutely did. So you just can't rule it out. James, you're on the air with David.
+Well, you know, all that sounds pretty crazy until you realize that the truth is the government has experimented on its own people. There's a lot of history, for example, in San Francisco years ago of experiments that were done with chemicals. And you know, you go, oh no, our government wouldn't do that, and yet they absolutely did. So you just can't rule it out. James, you're on the air with David. Hi.
 
 [02:10:17] Caller 13 (James):  
-Hi. Hi, Art. Hi, David. It's a pleasure to speak with both of you. Art, I had emailed you a couple weeks ago about some mysterious staircases.
+Hi, Art. Hi, Dave. It's a pleasure to speak with both of you. Art, I had emailed you a couple weeks ago about some mysterious staircases.
 
 [02:10:27] Art Bell:  
 You're the one.

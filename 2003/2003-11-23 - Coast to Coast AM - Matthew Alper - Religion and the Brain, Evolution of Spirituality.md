@@ -541,7 +541,13 @@ Exactly. So
 Our, I'm sorry, our brain then is a genetic order and is ordered genetically. Is that correct?
 
 [00:49:01] Matthew Alper:  
-Well, I'm kind of pointing it more toward the specific behavior because what it does is now the socio-biological sciences looks for universal behaviors in any number of species, including Homo sapien, our species.
+Well, I'm kind of pointing it more toward the specific behavior
+
+[00:49:05] Art Bell:  
+Okay.
+
+[00:49:05] Matthew Alper:  
+because what it does is now the socio-biological sciences looks for universal behaviors in any number of species, including Homo sapien, our species.
 
 [00:49:14] Art Bell:  
 Okay.
@@ -592,7 +598,13 @@ Are you an atheist?
 Yes,
 
 [00:53:46] Art Bell:  
-You are an atheist. So an atheist, flat out. So we define it, an atheist just does not believe there is any such thing as God. Period. Right.
+You are an atheist.
+
+[00:53:47] Matthew Alper:  
+Mm-hmm.
+
+[00:53:48] Art Bell:  
+So an atheist, flat out. So we define it, an atheist just does not believe there is any such thing as God. Period. Right.
 
 [00:53:56] Matthew Alper:  
 Well, I don't believe in any form of a spiritual reality, and that encompasses all things spiritual, including a God or gods, spirits, souls, afterlives.

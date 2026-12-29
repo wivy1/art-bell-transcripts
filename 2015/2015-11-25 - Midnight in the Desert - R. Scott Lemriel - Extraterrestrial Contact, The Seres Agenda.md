@@ -554,7 +554,13 @@ Decades, yes.
 There's a reason for that. That goes back to the willingness of a certain benevolent races to intervene to save this planet from destroying itself. Because my direct contacts and the way I've been shown this history is that 12 different occasions occurred during the Cold War where these knuckleheads actually pushed the button to blow this place apart in nuclear war. That was classified, and all 12 times, a series of craft, usually two or three, would hover over the launch facilities here in the Soviet Union and shut down the launch computers. No talk, no conversation. They'd fly away and turn the launch computers back on with the launch mode shut down.
 
 [00:55:31] Art Bell:  
-Okay, well, I can't verify that. I can verify that a craft definitely hovered above our facilities, nuclear facilities, as well as the Russians. I know this for sure, and I know in one case they initiated a launch sequence. In another case, they just flat shut them down. And you're telling me there were many more instances when the button essentially
+Okay, well, I can't verify that. I can verify that a craft definitely hovered above our facilities, nuclear facilities, as well as the Russians. I know this for sure, and I know in one case they initiated a launch sequence. In another case, they just flat shut them down.
+
+[00:55:50] R. Scott Lemriel:  
+Correct.
+
+[00:55:50] Art Bell:  
+And you're telling me there were many more instances when the button essentially
 
 [00:55:55] R. Scott Lemriel:  
 12
@@ -632,7 +638,13 @@ But what Eisenhower didn't know is they were already in the Soviet Union doing t
 Okay, well then apparently, I guess that politics is the same at the galactic level.
 
 [01:02:00] R. Scott Lemriel:  
-Well, only for the tyrant races. That's not how governments work in the benevolent races. They don't work like that at all. First of all, they don't have money. Money was not created on this planet. It's been created through hundreds of millions of years by tyrants to control people, it's artificial. It has no real value, as we all know. And the imperial bloodlines that are predominantly in what people know as of history here, from Rome to everything else, were minions of imperial bloodlines from other races.
+Well, only for the tyrant races. That's not how governments work in the benevolent races.
+
+[01:02:04] Art Bell:  
+Okay.
+
+[01:02:05] R. Scott Lemriel:  
+They don't work like that at all. First of all, they don't have money. Money was not created on this planet. It's been created through hundreds of millions of years by tyrants to control people, it's artificial. It has no real value, as we all know. And the imperial bloodlines that are predominantly in what people know as of history here, from Rome to everything else, were minions of imperial bloodlines from other races.
 
 [01:02:35] Art Bell:  
 Well, money has value. I've got to argue that a little bit. I mean, it buys groceries.
@@ -1799,7 +1811,13 @@ Well, there have been some removed. There have been some removed.
 Well, and do you know any people that have had those removed that can come to you and tell you what they're like now that they're gone?
 
 [02:13:23] Caller 6 (Scott):  
-Well, do you have any people that have had near-death experiences that come back and tell you where they've been? All you're giving me is witchcraft.
+Well, do you have any people that have had near-death experiences that come back and tell you where they've been?
+
+[02:13:30] R. Scott Lemriel:  
+Well, sure.
+
+[02:13:30] Caller 6 (Scott):  
+All you're giving me is witchcraft.
 
 [02:13:33] R. Scott Lemriel:  
 No, I don't dabble in any of that nonsense. That's not where I'm coming from.

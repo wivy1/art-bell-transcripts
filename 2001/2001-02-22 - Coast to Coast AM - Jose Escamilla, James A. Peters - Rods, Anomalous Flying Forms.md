@@ -947,7 +947,25 @@ Right.
 The time it takes for the birds to cross the screen. This rod does it in two frames of video, which is less than two thirtieths of a second. So that thing, I would say, it was probably about 4 or 5 feet long.
 
 [01:08:33] Art Bell:  
-4 or 5 feet long. Yeah. That's a pretty damn big rod. I, you know, I thought they were small, but that's pretty big.
+4 or 5 feet long.
+
+[01:08:34] Jose Escamilla:  
+Yeah.
+
+[01:08:38] Art Bell:  
+That's a pretty damn big rod.
+
+[01:08:38] Jose Escamilla:  
+I used to think they were huge.
+
+[01:08:40] Art Bell:  
+I, you know,
+
+[01:08:40] Jose Escamilla:  
+Yeah.
+
+[01:08:41] Art Bell:  
+I thought they were small, but that's pretty big.
 
 [01:08:43] Jose Escamilla:  
 That's a pretty good sized object to pass by. Yeah.
@@ -1349,7 +1367,13 @@ I agree. And then at the end, you zoom in and actually show the rod. You freeze 
 Yeah, and then you can take that frame, that same rod image, and you can look at another rod that's up on the website that says rod flies over cameraman's shoulder. It's on one of the RealVideo clips. It's the same type of rod. So it's really it's an amazing shot, man. I'm really happy about that shot.
 
 [01:28:31] Art Bell:  
-Well, again, that would seem to mean that the rod understands the man is there and has decided, for some reason, to fly around him like that.
+Well, again, that would seem to mean that the rod understands the man is there
+
+[01:28:39] Jose Escamilla:  
+Right.
+
+[01:28:40] Art Bell:  
+and has decided, for some reason, to fly around him like that.
 
 [01:28:43] Jose Escamilla:  
 Yeah, and you know, talk about it. Seeing us in slow motion, the kid makes a motion with his hand. If you can notice, the kid raises his hand to do an expression as he's singing. The rod narrowly misses striking his hand.
@@ -2129,7 +2153,13 @@ When they leave the ocean and hit the air, are they breaking wind? But anyway, s
 No, no, no, no.
 
 [02:16:39] James A. Peters:  
-But no, actually, though, the reason why I say that is because in effect, what he was describing was if like breaking wind, gulping in and or body actually expanding.
+But no, actually, though, the reason why I say that is because
+
+[02:16:42] Art Bell:  
+Done worse.
+
+[02:16:42] James A. Peters:  
+in effect, what he was describing was if like breaking wind, gulping in and or body actually expanding.
 
 [02:16:49] Art Bell:  
 And in other words, taking it in and expelling it.

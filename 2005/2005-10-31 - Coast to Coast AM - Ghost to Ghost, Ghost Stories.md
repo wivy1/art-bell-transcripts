@@ -718,6 +718,12 @@ Hello, sir.
 Hi. Yeah.
 
 [00:39:47] Art Bell:  
+What is your-
+
+[00:39:47] Caller 7 (Mike):  
+I was-
+
+[00:39:47] Art Bell:  
 What is your first name, and where are you?
 
 [00:39:49] Caller 7 (Mike):  

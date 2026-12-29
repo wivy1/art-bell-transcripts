@@ -1921,12 +1921,24 @@ Yes.
 A couple of years ago, I had an opportunity to study documented medical journals from India. I've heard a couple of times on your show that there's people have made comments that there has been no definitive information, nothing really established information from any established source that documents actual reincarnation. But in India, medical journals, very highly acclaimed doctors have done extensive medical journals of cases of reincarnation of children two, three years old who have complete memory of past lives in which they go and they check out the past lives because the wife and children are still alive. There have been actually also children coming out of the womb speaking multiple languages right out of the womb. And as far as I'm concerned, I studied scores and scores of it.
 
 [02:31:49] Art Bell:  
-Do you know? Do you know Stanton Friedman, the nuclear physicist that I have on from time to time? You don't know him, but I mean you've heard him.
+Do you know? Do you know Stanton Friedman, the nuclear physicist that I have on from time to time? You ever hear him?
 
 [02:31:57] Caller 22 (Amadeus):  
-Probably.
+I don't know him.
+
+[02:31:58] Art Bell:  
+Well, you-
+
+[02:31:58] Caller 22 (Amadeus):  
+But I probab-
 
 [02:31:59] Art Bell:  
+But I mean you've heard him.
+
+[02:32:00] Caller 22 (Amadeus):  
+Probably.
+
+[02:32:01] Art Bell:  
 Well, he talks about things that he puts in his gray basket. I, you know, meaning he's not exactly sure about it one way or the other. For me, the afterlife and even reincarnation-they're in that gray basket. I think reincarnation is an absolute possibility.
 
 [02:32:16] Caller 22 (Amadeus):  

@@ -1376,10 +1376,10 @@ Well, this viewer, I'm skipping over a lot. In fact, I'm jumping over past page 
 So he got that too. Machinery involved.
 
 [02:13:16] Courtney Brown:  
-Oh yeah. There's there's. I'm skipping over a lot of the overlapping stuff because it was tremendously overlapping.
+Oh yeah. There's there's. I'm skipping over a lot of the overlapping stuff because it was tremendously overlapping. But this guy also-
 
-[02:13:24] Art Bell:  
-But this guy. Well, don't, Doctor, don't because that is to me what will verify what we heard just a couple hours ago.
+[02:13:25] Art Bell:  
+Well, don't, Doctor, don't because that is to me what will verify what we heard just a couple hours ago.
 
 [02:13:32] Courtney Brown:  
 Okay, well, let's go over it then.

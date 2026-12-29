@@ -257,7 +257,43 @@ Yep.
 So it's incredibly expensive.
 
 [00:24:58] Art Bell:  
-Yeah, if you want to, you know, people have no idea how much power they really draw. The fact of the matter is, they draw a lot of power. That's right. And if you want to put in enough alternative energy to really take care of everything, yeah, you're spending 30 or 40 grand. Well, and the average person absolutely can't do that. However, ma'am, they can do something a little less. You don't have to power your whole house. Mm-hmm. You can get a solar panel, an inverter, which will supply probably cleaner power than the electric company sends you, and you can partially subsidize what's happening at your house for a whole lot less money.
+Yeah, if you want to, you know, people have no idea how much power they really draw.
+
+[00:25:04] Caller 4:  
+Mm-hmm.
+
+[00:25:04] Art Bell:  
+The fact of the matter is, they draw a lot of power.
+
+[00:25:06] Caller 4:  
+That's right.
+
+[00:25:06] Art Bell:  
+And if you want to put in enough alternative energy to really take care of everything, yeah, you're spending 30 or 40 grand.
+
+[00:25:13] Caller 4:  
+Well-
+
+[00:25:13] Art Bell:  
+And the average person absolutely can't do that. However, ma'am, they can do something a little less.
+
+[00:25:19] Caller 4:  
+Mm-hmm.
+
+[00:25:19] Art Bell:  
+You don't have to power your whole house.
+
+[00:25:21] Caller 4:  
+Mm-hmm.
+
+[00:25:22] Art Bell:  
+You can get a solar panel, an inverter, which will supply probably cleaner power than the electric company sends you, and you can partially subsidize what's happening at your house
+
+[00:25:33] Caller 4:  
+Mm-hmm.
+
+[00:25:33] Art Bell:  
+for a whole lot less money.
 
 [00:25:35] Caller 4:  
 Okay, but I'd like to, you know, say a couple of things. First of all, anyone that hears my voice should call or contact Bush. And everybody should be outraged by this. Everybody should contact their congresspeople. And the other thing that we found that we could do here, you know, because I am out in the country, I know a lot of people can't do it, but I don't use my clothes dryer anymore. I hang my clothes out.

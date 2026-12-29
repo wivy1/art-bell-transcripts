@@ -1847,7 +1847,13 @@ It's going to be a Middle East war then.
 Right. It's going to involve Syria and a couple other Arab states over there, and it's going to get really ugly. And this is where we have to be careful with the fact that the Antichrist may have to negotiate a peace process, as the Bible says he will.
 
 [01:48:05] Art Bell:  
-The Antichrist negotiates peace. Boy, it sure is an upside down world, isn't it?
+The Antichrist negotiates peace.
+
+[01:48:07] Kathleen A. Keating:  
+Mm-hmm.
+
+[01:48:09] Art Bell:  
+Boy, it sure is an upside down world, isn't it?
 
 [01:48:11] Kathleen A. Keating:  
 It is, and I think the warning that's coming is really going to change a lot of hearts of people that are too caught in the world. And I think when we mentioned that the Muslims don't believe in Jesus, I think that they're going to be told during that warning, as we all are, who the real Messiah is and what our position is with God at that moment if we should die. I mean, we're seeing earthquakes and monumental things happening, and your global superstorms are certainly coming to pass. And we could all go at any moment. And I think that that warning is going to be a true blessing.
@@ -3083,7 +3089,22 @@ Well, you do. I mean, there are positive forces and there are negative forces an
 Okay, well, all right, caller.
 
 [02:45:05] Caller 15 (George):  
-Anyway, the question I have for Kathleen, I don't know if that helped you or not. What I did is combined physics and something called the Kabbalah, and if you look at the literal Kabbalah and subatomic particle physics, you'll find that there's a correlation, and you might find that interesting to look into. Kathleen, the question I have for you is about the new Israeli government. Do you think that Ariel Sharon and his new cabinet, or whatever they call themselves over there, are going to rebuild the Temple of David? I think that's the. I recently noted that they're now building moats like around Jericho and things like that. It looks like the they're heading towards maybe wanting to rebuild the temple.
+Anyway, the question I have for Kathleen, I don't know if that helped you or not. What I did is combined physics and something called the Kabbalah, and if you look at the literal Kabbalah and subatomic particle physics, you'll find that there's a correlation, and you might find that interesting to look into. Kathleen, the question I have for you is about the new Israeli government. Do you think that Ariel Sharon and his new cabinet, or whatever they call themselves over there, are going to rebuild the Temple of David?
+
+[02:45:40] Kathleen A. Keating:  
+I think that's-
+
+[02:45:40] Caller 15 (George):  
+And I recently noted that they're now building moats like around Jericho
+
+[02:45:45] Kathleen A. Keating:  
+Mm-hmm.
+
+[02:45:46] Caller 15 (George):  
+And things like that. It looks like the- they're heading towards maybe wanting to rebuild the temple.
+
+[02:45:52] Art Bell:  
+What do you-
 
 [02:45:52] Kathleen A. Keating:  
 I think that's definitely going to happen, and I think whether Sharon does it or somebody else, they're going to rebuild it. They're ready for it.

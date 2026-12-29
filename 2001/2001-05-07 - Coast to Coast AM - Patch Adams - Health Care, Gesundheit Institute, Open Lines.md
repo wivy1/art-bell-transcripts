@@ -1772,7 +1772,13 @@ Okay.
 All right, I'll look for it. That's right. I remember we had the evil eye thing. And I'll still take you if you've got a good evil eye, I'll take it. I like evil eyes. I don't know why. So. No touchy. If I want touchy feely eyes, we'll ask for them. Right now, I want an evil eye. And even then, I wanted an evil eye. East of the Rockies, you're on the air. Good morning.
 
 [02:12:39] Caller 11:  
-Hey, how you doing? Great show.
+Hey, Art, how you doing?
+
+[02:12:41] Art Bell:  
+Doing-
+
+[02:12:41] Caller 11:  
+Great show.
 
 [02:12:41] Art Bell:  
 Thank you.

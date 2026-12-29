@@ -1360,17 +1360,26 @@ You are going to see some amazing consolidarity amongst the Republican leadershi
 [01:59:22] Art Bell:  
 All right, listen, hold it there. We'll be right back and do more. This is Coast to Coast AM. Come back. Here we go again.
 
-[01:59:34] Art Bell:  
-Okay. We were talking about Bill Clinton.
+[01:59:34] Sean David Morton:  
+Okay.
+
+[01:59:35] Art Bell:  
+Uh, you have-
+
+[01:59:35] Sean David Morton:  
+Where'd we leave off? We were talking about Bill Clinton.
+
+[01:59:37] Art Bell:  
+Uh, yes.
 
 [01:59:38] Sean David Morton:  
-Yes.
-
-[01:59:38] Art Bell:  
 Want to finish that off?
 
+[01:59:39] Art Bell:  
+Um, sure.
+
 [01:59:40] Sean David Morton:  
-Sure. Okay. All right. Here's what we got with Clinton. The interesting thing about Clinton is that the stress point for this whole thing builds August 22nd of this next year.
+Okay. All right. Here's what we got with Clinton. The interesting thing about Clinton is that the stress point for this whole thing builds August 22nd of this next year.
 
 [01:59:52] Art Bell:  
 Okay.
@@ -1909,8 +1918,8 @@ Yes.
 [02:46:27] Caller 11 (Alan):  
 Have you seen anything on that?
 
-[02:46:30] Sean David Morton:  
-We talked about it a little bit earlier when we were simply talking about the military report, The Flight of the Kee Bird, which was a white paper that said the electromagnetic north is jumping, and that when an EM north hits true north sometime in late 2012, 2013, that there could conceivably be a massive electromagnetic pole shift. I don't. Once again, I don't think it's going to be that bad. I think there's going to be a global electrical disturbance. I think that you're going to see a huge number of the technological advancements and achievements that we've managed to develop are going to begin to sort of collapse and implode upon themselves within about the next 10-year time frame or so. The future visions that I've had of the planet, and I've written about this extensively of what the Earth looks like about 100 years from now. The North Magnetic Pole is substantially different, but does not shift altogether. It's actually closer to the border of Canada and the United States, but there is no there's no actual polar shift that I've seen from 100 years from now.
+[02:46:29] Sean David Morton:  
+Um, it's a distur- it's- we talked about it a little bit earlier when we were simply talking about the military report, The Flight of the Kee Bird, which was a white paper that said the electromagnetic north is jumping, and that when an EM north hits true north sometime in late 2012, 2013, that there could conceivably be a massive electromagnetic pole shift. I don't. Once again, I don't think it's going to be that bad. I think there's going to be a global electrical disturbance. I think that you're going to see a huge number of the technological advancements and achievements that we've managed to develop are going to begin to sort of collapse and implode upon themselves within about the next 10-year time frame or so. The future visions that I've had of the planet, and I've written about this extensively of what the Earth looks like about 100 years from now. The North Magnetic Pole is substantially different, but does not shift altogether. It's actually closer to the border of Canada and the United States, but there is no there's no actual polar shift that I've seen from 100 years from now.
 
 [02:47:39] Art Bell:  
 Okay, good. West of the Rockies, you're on the air with Sean David Morton. Hello.

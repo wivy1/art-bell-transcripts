@@ -51,7 +51,13 @@ Ah, good.
 That's where I live.
 
 [00:05:09] Art Bell:  
-Ways away. All righty. I just, I've got a million questions. So, I, where to begin? Let's see. You said, "Well, okay." You said vampirism has its fun side, and why don't we begin there? What's fun about being a vampire?
+Ways away.
+
+[00:05:10] Morgan:  
+Mm-hmm.
+
+[00:05:11] Art Bell:  
+All righty. I just, I've got a million questions. So, I, where to begin? Let's see. You said, "Well, okay." You said vampirism has its fun side, and why don't we begin there? What's fun about being a vampire?
 
 [00:05:27] Morgan:  
 Well, there's a playful side to vampirism.
@@ -372,7 +378,19 @@ Yes, I do.
 You do.
 
 [00:13:24] Morgan:  
-I have naturally pronounced canine teeth, but really, we find that people who have the bloodlust, who do not know it, are usually more miserable when they discover they have the bloodlust.
+I have naturally pronounced canine teeth, but-
+
+[00:13:28] Art Bell:  
+Really?
+
+[00:13:29] Morgan:  
+We find that people who have the bloodlust,
+
+[00:13:32] Art Bell:  
+Yes.
+
+[00:13:33] Morgan:  
+who do not know it, are usually more miserable when they discover they have the bloodlust.
 
 [00:13:40] Art Bell:  
 Until they find themselves, yes,
@@ -2067,7 +2085,13 @@ And I know that's for many people that's shocking.
 Well, okay. Let's try and put words to it. Here I sit, right? Table here, radio equipment, tape machines, that kind of stuff, all around me. When I die, will I have that kind of awareness, or can you put words to what there is left?
 
 [01:19:24] William Buhlman:  
-There'll still be. You will have an awareness of your beingness, your I-ness. You will still be in your own self conception. Will still be that of your last incarnation. You will still consider yourself Art Bell. Because people continue in the same. It's like when I I and I'm using my own life as an example. But I have thousands of people's letters and I've talked to people over the last 10 years.
+There'll still be. You will have an awareness of your beingness, your I-ness. You will still be in your own self conception. Will still be that of your last incarnation. You will still consider yourself Art Bell.
+
+[01:19:38] Art Bell:  
+Huh.
+
+[01:19:38] William Buhlman:  
+Because people continue in the same. It's like when I I and I'm using my own life as an example. But I have thousands of people's letters and I've talked to people over the last 10 years.
 
 [01:19:51] Art Bell:  
 Right.

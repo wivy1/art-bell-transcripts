@@ -1215,7 +1215,13 @@ This was in the biography of his Secretary of Agriculture, Henry A. Wallace.
 Really?
 
 [01:31:25] William Henry:  
-Really? Yeah, that's the subject of my book, One Foot in Atlantis. And Henry Wallace believed that Jesus was reincarnated and living in Mongolia in 1934. He convinced FDR that this was so, and they sent agents to Mongolia in search of Jesus. I've got a what I call a smoking gun letter in my book that's from Henry A. Wallace to the person in charge of that mission, stating that they await the casket, the sacred, most precious casket. This device was not only called the Pillar of Osiris; it was called the Casket of Osiris. Osiris being the name of an Egyptian god being. The only real substantial proof that have that that relates that they did were successful in finding this device is that in 1935 FDR ordered the Great Seal stamped on the back of the $1 bill. That Great Seal is the logo of the Egyptian god being Osiris.
+Who-
+
+[01:31:25] Art Bell:  
+Really?
+
+[01:31:25] William Henry:  
+Yeah, that's the subject of my book, One Foot in Atlantis. And Henry Wallace believed that Jesus was reincarnated and living in Mongolia in 1934. He convinced FDR that this was so, and they sent agents to Mongolia in search of Jesus. I've got a what I call a smoking gun letter in my book that's from Henry A. Wallace to the person in charge of that mission, stating that they await the casket, the sacred, most precious casket. This device was not only called the Pillar of Osiris; it was called the Casket of Osiris. Osiris being the name of an Egyptian god being. The only real substantial proof that have that that relates that they did were successful in finding this device is that in 1935 FDR ordered the Great Seal stamped on the back of the $1 bill. That Great Seal is the logo of the Egyptian god being Osiris.
 
 [01:32:22] Art Bell:  
 It is, yes.

@@ -443,16 +443,22 @@ Hi. Hi.
 Isn't that?
 
 [00:44:10] Richard C. Hoagland:  
-Let me try to move this in another direction.
+Let me, let me try to move this in another direction, okay?
 
 [00:44:12] Kynthia:  
 Wait! No! No! No!
 
 [00:44:13] Richard C. Hoagland:  
-No! Okay.
+No?
 
 [00:44:14] Kynthia:  
-Because Art in his last statement there between commercials gave me the perfect lead exactly where I was going.
+No, because-
+
+[00:44:15] Richard C. Hoagland:  
+Okay, go for it then.
+
+[00:44:16] Kynthia:  
+Because Art, Art in his last statement there between commercials gave me the perfect lead exactly where I was going.
 
 [00:44:22] Art Bell:  
 Okay, go for it.
@@ -1907,7 +1913,13 @@ I'm okay.
 All right, Barbara, KFAR, Fairbanks, Alaska.
 
 [01:58:03] Art Bell:  
-Yes, ma'am. I think actually, I think no, it's KIAK.
+Yes, ma'am.
+
+[01:58:04] Caller 8 (Barbara):  
+Uh, I want to-
+
+[01:58:05] Art Bell:  
+I think actually, I think no, it's KIAK.
 
 [01:58:07] Caller 8 (Barbara):  
 Oh, I'm so sorry. You're so right. Just as the first of the week, kind.
@@ -2507,7 +2519,13 @@ Hello.
 Yes, hello.
 
 [02:31:41] Caller 15:  
-Yes, Art. Yes. Oh, okay. I was waiting for you there.
+Yes, Art?
+
+[02:31:42] Art Bell:  
+Yes.
+
+[02:31:43] Caller 15:  
+Oh, okay. I was waiting for you there.
 
 [02:31:45] Art Bell:  
 Well, here I am.

@@ -1722,10 +1722,16 @@ Do you ever sing any other kind of music? I mean, when you're just jamming, do y
 Like what?
 
 [01:23:04] Art Bell:  
-Well, I don't know. Like like jazz or pop or blues or you know. Do you ever just? I have
+Well, I don't know. Like-
+
+[01:23:06] Willie Nelson:  
+Jazz or-
+
+[01:23:07] Art Bell:  
+Like jazz or pop or blues or, you know. Do you ever just-
 
 [01:23:12] Willie Nelson:  
-I have a reggae album coming out in a few weeks.
+I have a- I have a reggae album coming out in a few weeks.
 
 [01:23:16] Art Bell:  
 Really?
@@ -2631,10 +2637,10 @@ You know, it's… I can't remember for sure,
 Short-term memory loss on the subject.
 
 [01:58:32] Caller 26 (Don):  
-Okay, and one more question: Is there any chance you could squeeze Art in your next movie? There. Yeah,
+Okay, and one more question: Is there any chance you could squeeze Art in your next movie there?
 
 [01:58:40] Willie Nelson:  
-I'd love to.
+Yeah, I'd love to.
 
 [01:58:41] Caller 26 (Don):  
 He needs more exposure. Don't. I

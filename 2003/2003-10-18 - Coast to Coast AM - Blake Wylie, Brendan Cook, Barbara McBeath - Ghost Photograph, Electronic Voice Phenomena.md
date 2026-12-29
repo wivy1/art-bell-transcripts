@@ -1232,7 +1232,7 @@ Well, it's - well, maybe it's wonderful. I don't know, but it's as though to ach
 We didn't hear it.
 
 [01:42:33] Art Bell:  
-However, maybe on the other side, the acoustics are the same because it virtually is the same on the other side, but just in a sort of a on a different frequency or in a different.
+However, maybe on the other side, the acoustics are the same because it virtually is the same on the other side, but just in a sort of a on a different frequency or in a different... some different...
 
 [01:42:50] Barbara McBeath:  
 Opens all kinds of questions to you, doesn't it?

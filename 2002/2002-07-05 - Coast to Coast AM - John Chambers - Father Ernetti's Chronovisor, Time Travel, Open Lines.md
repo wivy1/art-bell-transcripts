@@ -537,7 +537,13 @@ Yes.
 And it was well written by Baird Spalding, and it's a five-volume book. And this, in volume 5, which was published in 1955, they talk about Baird Spalding and Steinmetz and Edison working together on a camera of past events.
 
 [01:04:40] Art Bell:  
-Really? Mm-hmm. Sounds like the Chronovisor, doesn't it?
+Really?
+
+[01:04:41] Caller 2:  
+Mm-hmm.
+
+[01:04:42] Art Bell:  
+Sounds like the Chronovisor, doesn't it?
 
 [01:04:44] Caller 2:  
 Yeah, and he Baird Spalding worked with Dr. Steinmetz for about nine years on this, and ultimately, let's see, they were able to go back in time, and Dr. Steinmetz said they could go back to 1 million years.
@@ -1077,7 +1083,13 @@ Yeah, there's an interesting one to toss in.
 Maybe you could ask Mel Gibson's father or something.
 
 [01:33:03] Art Bell:  
-I appreciate the call, sir. Thank you. Okay. Take care. Oh, interesting. This whole thing is going to haunt me until the day I die, whatever day that is. It's going to haunt me. The whole concept of time and what it is, and I guess it may be that with the exception of those who have developed the technology that we heard about tonight, or those who have developed the metaphysical ability to travel, they might have some of the answers. Or it may well be that until we leave our physical body, we don't get these answers. But we, many of us, keep trying. Wildcard line, you're on the air. Hello.
+I appreciate the call, sir. Thank you.
+
+[01:33:05] Caller 7 (David):  
+Okay.
+
+[01:33:06] Art Bell:  
+Take care. Oh, interesting. This whole thing is going to haunt me until the day I die, whatever day that is. It's going to haunt me. The whole concept of time and what it is, and I guess it may be that with the exception of those who have developed the technology that we heard about tonight, or those who have developed the metaphysical ability to travel, they might have some of the answers. Or it may well be that until we leave our physical body, we don't get these answers. But we, many of us, keep trying. Wildcard line, you're on the air. Hello.
 
 [01:33:46] Caller 8 (Joe):  
 Good morning, Art. This is Joe listening on KLBJ 590, Austin, Texas.
@@ -1101,10 +1113,16 @@ Okay.
 First, the suggestion. You had a guest on very interesting one, talking about the Bell Witch case.
 
 [01:34:03] Art Bell:  
-Oh. Yes. I'm trying to forget parts of that.
+Oh.
+
+[01:34:05] Caller 8 (Joe):  
+And you told-
+
+[01:34:05] Art Bell:  
+Oh yes. I'm trying to forget parts of that.
 
 [01:34:08] Caller 8 (Joe):  
-You told how you had lost the family heirloom with your life, your the family tree on it, the cane.
+You, you told how you had lost the family heirloom with your life, your the family tree on it, the cane.
 
 [01:34:15] Art Bell:  
 Our cane. Yes, actually, what happened is it was given, of course, to my father when my parents split. And when I was, I was actually in the Air Force when that happened. It was given to my father in his custody, and he lost it somehow in some way. And my father has now, of course, passed away, and it's missing. Yes.
@@ -2105,10 +2123,10 @@ He was an elderly man. He's another thing. He said that you couldn't use. He had
 God, I swear. All right, thank you. I, you know, I don't remember that program now. I've done a lot of programs, thousands and thousands of programs. So maybe it just, you know, flicked out of my memory. But those kind of things usually don't. Interesting. First-time caller line, you're on the air. Hello.
 
 [02:23:55] Caller 20 (Doug):  
-Yeah. Hi. Hi there.
+Yeah. Hi.
 
-[02:23:58] Art Bell:  
-Where are you, sir?
+[02:23:57] Art Bell:  
+Hi there. Where are you, sir?
 
 [02:23:59] Caller 20 (Doug):  
 I'm in Calgary, Alberta. My name is Doug.

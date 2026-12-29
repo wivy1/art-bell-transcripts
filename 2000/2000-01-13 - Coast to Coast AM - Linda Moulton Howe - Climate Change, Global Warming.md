@@ -77,7 +77,13 @@ This is an extremely, extremely dangerous situation. God, it's dangerous. Anyway
 I understand got a little snow in Manhattan. But it sure was pretty when I was there. Oh, I went to the top of the Empire State. I got some beautiful photographs, and hopefully, they all come out well, and I'll get those on the web for you too. It was really cool because we went to the top of the Empire State on a day when a front had come through, and it just blew the air absolutely, pristinely clean. And so the view, normally pretty obscured from the top of that giant building, was astounding. I mean, one of the best days of the year. And I, so I took some 35s, and I'll have those for you tomorrow too. Hopefully, west of the Rockies, you are on the air.
 
 [00:27:06] Caller 1:  
-Hi. Hi. I have a radiation alert.
+Hi.
+
+[00:27:07] Art Bell:  
+Hi.
+
+[00:27:08] Caller 1:  
+I have a radiation alert.
 
 [00:27:09] Art Bell:  
 Of what kind?
@@ -1015,10 +1021,10 @@ And actually affect something.
 Yes.
 
 [01:48:43] Art Bell:  
-Yeah. Okay. First-time caller line. You're on the air with Linda Moulton Howe.
+Yeah. Okay. First-time caller line. You're on the air with Linda Moulton Howe. Hi.
 
 [01:48:47] Caller 7 (Naomi):  
-Hi. Hi, Art.
+Hi, Art.
 
 [01:48:49] Art Bell:  
 Yes.
@@ -2001,11 +2007,8 @@ Yeah, I just want to suggest a piece of bumper music for you.
 [02:35:44] Art Bell:  
 Okay.
 
-[02:35:45] Art Bell:  
-Which would be?
-
-[02:35:46] Caller 20:  
-It's called Small Faces, Itchycoo Park.
+[02:35:45] Caller 20:  
+Which would be, uh, it's called Small Faces, Itchycoo Park.
 
 [02:35:50] Art Bell:  
 Ah, let's see, Itchycoo Park.

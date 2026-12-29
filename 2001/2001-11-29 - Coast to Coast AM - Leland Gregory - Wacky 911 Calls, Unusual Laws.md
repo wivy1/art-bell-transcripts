@@ -1607,10 +1607,16 @@ Yes.
 Oh, you put the uncensored version.
 
 [01:10:14] Leland Gregory:  
-We put the uncensored version out. We had so many requests for it. Yeah.
+We put the uncensored version out. We had so many requests for it.
 
 [01:10:17] Art Bell:  
-Well, Keith, my webmaster actually put it up on our website for a while. People sort of complained a little bit.
+Yeah. Well, Keith-
+
+[01:10:17] Leland Gregory:  
+And, uh, so we, we put it-
+
+[01:10:19] Art Bell:  
+Keith, my webmaster actually put it up on our website for a while. People sort of complained a little bit.
 
 [01:10:24] Leland Gregory:  
 It's pretty. It's it gets there.

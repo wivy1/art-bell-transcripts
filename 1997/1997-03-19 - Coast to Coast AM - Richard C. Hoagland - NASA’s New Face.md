@@ -587,13 +587,19 @@ Well, I didn't see that report. I'd love to know what news program because they 
 It was on the 9 o'clock regular CNN news.
 
 [00:49:07] Richard C. Hoagland:  
-This was in the morning. Evening.
+This was in the morning?
+
+[00:49:09] Art Bell:  
+Evening.
+
+[00:49:10] Richard C. Hoagland:  
+Evening.
 
 [00:49:10] Art Bell:  
-Evening. Yes, sir. Okay.
+Yes, sir.
 
 [00:49:11] Richard C. Hoagland:  
-Do you remember what day?
+Okay. Do you remember what day?
 
 [00:49:15] Art Bell:  
 No, my wife may. I've got the videotape in the other room, though. But I guarantee it ran.

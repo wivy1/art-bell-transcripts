@@ -654,7 +654,7 @@ Can you tell me where in the Midwest? I mean, just narrow it down a little bit. 
 There are a lot of thunderstorms in the
 
 [00:52:15] Caller 10 (Don):  
-Great Lakes region.
+The Great Lakes region.
 
 [00:52:17] Art Bell:  
 Oh, really?
@@ -2309,10 +2309,10 @@ In Montserrat, right? And I said, well, Art's going to talk about on the show, s
 Oh no, I've been mentioning Montserrat now for days.
 
 [02:20:23] Caller 39 (Jim):  
-Oh, have you?
+Oh, have you? Okay.
 
 [02:20:24] Art Bell:  
-Okay. Mm-hmm.
+Montserrat, yes. Mm-hmm.
 
 [02:20:25] Caller 39 (Jim):  
 Because why we get you till three.

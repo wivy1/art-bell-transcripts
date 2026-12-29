@@ -962,7 +962,7 @@ Oh no. Oh no.
 And how did this fellow react?
 
 [00:55:25] James Van Praagh:  
-It was hysterical. He backed up. He said to the audience, You guys, this stuff is real. Oh my God! Went on and on, and what happened, which I found was amazing. And he was very, he was great because he wasn't really open to this sort of thing. It was a first experience. Later that two days after that, I had a book signing out on Long Island, all the way out Long Island. This guy went to that book signing to tell the people at the store who was sitting there listening to me that I was real and that this changed his life. So you know, what can you do with that? That's what it's about.
+It was hysterical. He backed up. He said to the audience, You guys, this stuff is real. Oh my God! And went on and on, and what happened, which I thought was amazing. And he was very, he was great because he wasn't really open to this sort of thing. It was a first experience. Later that two days after that, I had a book signing out on Long Island, all the way out Long Island. This guy went to that book signing to tell the people at the store who was sitting there listening to me that I was real and that this changed his life. So you know, what can you do with that? That's what it's about.
 
 [00:55:56] Art Bell:  
 All right. I don't want anybody to name any names, but you say you were in front of 500 people.

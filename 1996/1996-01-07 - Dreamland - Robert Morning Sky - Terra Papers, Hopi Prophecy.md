@@ -560,7 +560,7 @@ And he shut the door behind him. The angel shut the door.
 Yes, sir.
 
 [01:01:03] Caller 2:  
-And all the people were blinded. And which that's the picture of it. They wanted to know Lot in a spiritual adultery relationship. They wanted to know Christ, and by doing it, they blinded the multitude. And which is happening today, the people in the world are becoming spiritually blinded from the truth. God has fed them the strong illusion that they believe a lie, and it's sad. It really is because you think it's the truth, but you're really following a false gospel.
+And all the people were blinded. And which that's the picture of it. They wanted to know Lot in a spiritual adultery relationship. They wanted to know Christ, and by doing it, they blinded the multitude. And which is happening today, the people in the world are becoming spiritually blinded from the truth. God has sent them the strong delusion that they believe a lie, and it's sad. It really is because you think it's the truth, but you're really following a false gospel.
 
 [01:01:31] Art Bell:  
 All right, let me get your reaction to that, Robert. That is, of course, a devout Christian, and he is politely scolding you and me and all of us for even talking of such matters. How do you generally respond to people who approach you that way?
@@ -746,7 +746,7 @@ I'm from Flint, Michigan.
 All right.
 
 [01:20:59] Caller 6:  
-And I have a couple questions. One is, do Native Americans really think differently, or have different ideas about things like success, thrility, and fear?
+And I have a couple questions. One is, do Native Americans really think differently, or have different ideas about things like success, serenity, and fear?
 
 [01:21:09] Robert Morning Sky:  
 Again, I hate to speak for anyone other than myself, but I think if you look at friends' books, material that is out there, it should be pretty evident that we do have a different perception of what success is. We don't measure it in terms of money, but in fact of moments of happiness and feeling proud. I know that people don't understand it when one of the things that we teach in the Warrior Way is that we should be able to wake up every morning and say it is a good day to die. That does not in any way manifest a death wish. What it says is that I have lived my life to its fullest. I have said I love you to those that I care about. I have done the best that I have could and defended with honor the integrity of being a warrior. And so the perception of success, I can confidently answer that yes. But again, I do not speak for anyone other than myself.

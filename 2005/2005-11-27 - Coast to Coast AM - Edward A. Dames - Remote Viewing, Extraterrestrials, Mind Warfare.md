@@ -750,7 +750,13 @@ Yeah, we threatened because we threatened to tell the Environmental Protection A
 Oh, that's beginning to toy around in some very dangerous areas. If somebody really has their mind set on doing something like this, Ed.
 
 [00:55:08] Edward A. Dames:  
-Well, you know, when you're in the military, I mean, I had this as a young as a captain, a science and technology officer. I had the mentality for a long time about, you know, screw the civilians, screw the whales, and all that stuff. You know, we want we're going to kill those commies, no matter what the cost. So if you grow up in an environment like that, as I did, then you have a certain mentality that you become habituated to, and you have to grow out of that. Hopefully,
+Well, you know, when we-
+
+[00:55:09] Art Bell:  
+Don't you worry about that?
+
+[00:55:09] Edward A. Dames:  
+When you're in the military, I mean, I had this as a young as a captain, a science and technology officer. I had the mentality for a long time about, you know, screw the civilians, screw the whales, and all that stuff. You know, we want we're going to kill those commies, no matter what the cost. So if you grow up in an environment like that, as I did, then you have a certain mentality that you become habituated to, and you have to grow out of that. Hopefully,
 
 [00:55:39] Art Bell:  
 Screw the whales and the civilians.
@@ -1176,10 +1182,16 @@ It isn't really flying around; it's projecting into our planet, and they cannot 
 Projecting around then, anyway, moving around.
 
 [01:20:25] Edward A. Dames:  
-Right, right. They get into a chamber or a vessel, and they there's a type of a switchboard that with one of their many arms they manipulate, and I don't know how they do this because I don't understand the technology, and they can point this thing around the galaxy and pop in wherever they want. How they do that, I do not know, because I don't understand physics. I don't even understand what they're looking at because in remote viewing, if you don't have a memory or an experience, you can't perceive something. I have no label. I have no way of objectifying what these things, these beetles. You know, I don't mean John.
+Right, right. They get into a chamber or a vessel, and they there's a type of a switchboard that with one of their many arms they manipulate, and I don't know how they do this because I don't understand the technology, and they can point this thing around the galaxy and pop in wherever they want. How they do that, I do not know, because I don't understand physics. I don't even understand what they're looking at because in remote viewing, if you don't have a memory or an experience, you can't perceive something. I have no label. I have no way of objectifying what these things, these beetles. You know, I don't mean John, Paul.
 
 [01:21:05] Art Bell:  
-What you're going to call them, beetles? All right. I don't understand what they're looking at. They're capable of interstellar travel, exceeding the speed of light, virtually instantaneously. You suggest popping from one place to another.
+What you're going to call them, beetles? All right.
+
+[01:21:07] Edward A. Dames:  
+I don't understand what they're looking at.
+
+[01:21:07] Art Bell:  
+But they're capable of interstellar travel, exceeding the speed of light, virtually instantaneously. You suggest popping from one place to another.
 
 [01:21:19] Edward A. Dames:  
 Correct. Correct. And we tried to get our, we tried to understand in some ways how they do this, and the only thing that we can come up with is an analogy, as laypersons, as trained observers, is that they're bypassing space time and they're going into another dimension and popping back out.
@@ -1596,10 +1608,10 @@ Well, the KGB. Remember the KGB. Now the FSB. You know, they had no qualms about
 All right. The advantage of using children is
 
 [01:43:43] Edward A. Dames:  
-They. You don't have to ask them to open their minds because their minds haven't closed yet. So they
+They. You don't have to ask them to open their minds because their minds haven't closed yet. So they think-
 
 [01:43:49] Art Bell:  
-Think they're already. One thing they don't know what they're being asked to do is impossible.
+They're already- One thing they don't know what they're being asked to do is impossible.
 
 [01:43:55] Edward A. Dames:  
 That's correct. That's correct. But you can do the same thing with closed minds if you know how to do it, and I'm going to give you an example that in a moment. Okay, it can be effectively. You can do the same thing as a brute force attack, but has to be done the right way. Now, I do not teach this. I want people to know that I teach remote viewing. I do not teach psy war fighting skills. That is not something I teach. So people need to know that right now. People want listeners want to jump on the bandwagon and say, "Oh, I want to learn this." I don't teach it. Just remote viewing.

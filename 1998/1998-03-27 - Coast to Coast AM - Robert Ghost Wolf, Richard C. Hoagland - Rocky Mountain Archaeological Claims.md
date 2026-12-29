@@ -547,7 +547,13 @@ Not reptilians, but dragons. The dragons of old. The kinds of things that we see
 Right.
 
 [00:59:38] Robert Ghost Wolf:  
-They're dragons. They come from that era. They come from that mythology. They come from those stories. You know. And again, my term for mythology is my story, rather than history, which is his story. And they always protect. They always guard. They guard places where supernatural things occur, where things happen on another level of consciousness that cannot necessarily be comprehended by the everyday layman, the everyday ordinary human being, unless they were trained at certain levels of understanding. And they're always around ancient temples. They're always around ancient sites. This got carried over into France and the Gothic buildings, where you had gargoyles. Notre Dame has gargoyles and griffins, which basically are the same all over the architecture, and they're used to put away the dark, to move away the dark. Find us. We call the griffin, the one of the two that I have photographed that I'm showing as the guardians, which meant to me that obviously there was something big going on in here.
+They're dragons. They come from that era. They come from that mythology. They come from those stories. You know. And again, my term for mythology is my story, rather than history, which is his story.
+
+[00:59:50] Art Bell:  
+Mm-hmm.
+
+[00:59:52] Robert Ghost Wolf:  
+And they always protect. They always guard. They guard places where supernatural things occur, where things happen on another level of consciousness that cannot necessarily be comprehended by the everyday layman, the everyday ordinary human being, unless they were trained at certain levels of understanding. And they're always around ancient temples. They're always around ancient sites. This got carried over into France and the Gothic buildings, where you had gargoyles. Notre Dame has gargoyles and griffins, which basically are the same all over the architecture, and they're used to put away the dark, to move away the dark. Find us. We call the griffin, the one of the two that I have photographed that I'm showing as the guardians, which meant to me that obviously there was something big going on in here.
 
 [01:00:45] Art Bell:  
 Obviously.

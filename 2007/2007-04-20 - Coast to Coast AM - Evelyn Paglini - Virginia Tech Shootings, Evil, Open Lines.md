@@ -557,10 +557,10 @@ I believe I have the bottom line as far as what's happening, and I say this as a
 And that is?
 
 [01:08:45] Caller 8 (Dennis):  
-For all of us, and that is to confess Jesus Christ as Lord, believing in your heart that God raised Him from the dead. And-
+For all of us, and that is to confess Jesus Christ as Lord, believing in your heart that God raised Him from the dead. And says that you shall-
 
 [01:08:53] Art Bell:  
-Sir, I appreciate it. It's beginning to sound like a sermon, and I'm. It's not that I'm in disagreement with this man. I just I don't want this to turn into a pulpit. It is not that. However, honestly, folks, I do believe that the move away from religion, organized religion, and it's been a mass move away from organized religion, is part of it. Somebody said earlier that these are the values that our parents instilled in us, and where did those come from? Well, it did come from a belief like that man was just talking about, didn't it? It did. It did come from that. Whether or not our parents exposed us to some sort of organized religion, they did expose us to their values, and that's where those values came from. And so there's that, and then there is this wonderful question mark technological society that we have right now that allows us to become loners, allows us to live inside of ourselves, say anything we want without consequence. There was a day when you had to look into somebody's eye and tell them what you thought, and if it resulted in a fight, then it did. But more than likely, you weren't going to say it face to face, or even picking up a telephone and having a conversation with them on the phone. You probably would not say what you'd be willing to write, let's say, in a news group or an email, particularly one in which you didn't have to sign your own name. Or a fax, or perhaps a text, or some other technological wonder that allows you to be nameless and say whatever you want to say at any given moment. Certainly, it's part of it. I think we're on to something with this. East of the Rockies, you're on the air. Hello.
+All right, sir, I appreciate it. It's beginning to sound like a sermon, and I'm. It's not that I'm in disagreement with this man. I just I don't want this to turn into a pulpit. It is not that. However, honestly, folks, I do believe that the move away from religion, organized religion, and it's been a mass move away from organized religion, is part of it. Somebody said earlier that these are the values that our parents instilled in us, and where did those come from? Well, it did come from a belief like that man was just talking about, didn't it? It did. It did come from that. Whether or not our parents exposed us to some sort of organized religion, they did expose us to their values, and that's where those values came from. And so there's that, and then there is this wonderful question mark technological society that we have right now that allows us to become loners, allows us to live inside of ourselves, say anything we want without consequence. There was a day when you had to look into somebody's eye and tell them what you thought, and if it resulted in a fight, then it did. But more than likely, you weren't going to say it face to face, or even picking up a telephone and having a conversation with them on the phone. You probably would not say what you'd be willing to write, let's say, in a news group or an email, particularly one in which you didn't have to sign your own name. Or a fax, or perhaps a text, or some other technological wonder that allows you to be nameless and say whatever you want to say at any given moment. Certainly, it's part of it. I think we're on to something with this. East of the Rockies, you're on the air. Hello.
 
 [01:10:50] Caller 9 (Kenyon):  
 Hello. This Art Bell?
@@ -725,16 +725,16 @@ Oh, it's incredible! And if you get a chance between diaper changes and late nig
 I've read it several times.
 
 [01:21:37] Caller 11:  
-Oh, you have the unabridged too? Okay, great.
+Oh, you have the unabridged too? Okay, great, great, great.
 
 [01:21:38] Art Bell:  
 Oh, absolutely.
 
 [01:21:39] Caller 11:  
-Oh, it's just so much more fleshed out, and it's wonderful.
+Oh yeah, it's just so much more fleshed out, and it's wonderful.
 
 [01:21:43] Art Bell:  
-Hi. So, very much appreciate your call. Thank you. Stephen King is consumed with evil, and he's got evil very well identified indeed. And it's in all, nearly all of his novels. I'm sure many, many, many of you are fans, but The Stand, of course, stands out as something that's just carved in my memory. My God, what a movie! And that's you may recall in the beginning of that movie, they used a piece of bumper music. Well, they wouldn't call it that. They used a piece of music that I use frequently as bumper music, and I don't need to tell you what it is. East of the Rockies, you're on the air. Hi.
+I so very much appreciate your call. Thank you. Stephen King is consumed with evil, and he's got evil very well identified indeed. And it's in all, nearly all of his novels. I'm sure many, many, many of you are fans, but The Stand, of course, stands out as something that's just carved in my memory. My God, what a movie! And that's you may recall in the beginning of that movie, they used a piece of bumper music. Well, they wouldn't call it that. They used a piece of music that I use frequently as bumper music, and I don't need to tell you what it is. East of the Rockies, you're on the air. Hi.
 
 [01:22:24] Caller 12 (Tammy):  
 Hi. My name's Tammy, first-time caller.

@@ -1559,7 +1559,13 @@ Yeah, it's a little like hitmen going to church on Sunday. East of the Rockies, 
 Hi.
 
 [02:09:01] Art Bell:  
-Hello. Yes, you. You.
+Hello.
+
+[02:09:01] Caller 13:  
+Me?
+
+[02:09:02] Art Bell:  
+Yes, you. You, you.
 
 [02:09:03] Caller 13:  
 Oh well, good. Thank you.
@@ -1976,7 +1982,13 @@ All right.
 As far as political and just completely, I know that you're into the government conspiracy thing. Go to the UN website and check it out.
 
 [02:34:52] Art Bell:  
-I'm not. I'm not really into a government conspiracy thing. Really, I'm not. You know. Well, I think that what's going on with government is what goes on with large corporations. We talked about it earlier. I think that these entities eventually, as they get big enough, reach the level of incompetence, pass it, and just keep on going. And we're long past that right now with our government. So I don't think it's a conspiracy. I think it's like a law of nature.
+I'm not. I'm not really into a government conspiracy thing. Really, I'm not. You know-
+
+[02:34:59] Caller 17:  
+Well, it's not-
+
+[02:35:00] Art Bell:  
+I think that, I think that what's going on with government is what goes on with large corporations. We talked about it earlier. I think that these entities eventually, as they get big enough, reach the level of incompetence, pass it, and just keep on going. And we're long past that right now with our government. So I don't think it's a conspiracy. I think it's like a law of nature.
 
 [02:35:22] Caller 17:  
 Well, I didn't mean to use the word conspiracy. How can I put it? I know that you're fond of saying that our government likes to keep things from us. And-

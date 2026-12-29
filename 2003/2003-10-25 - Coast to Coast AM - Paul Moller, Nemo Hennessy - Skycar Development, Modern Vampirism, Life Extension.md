@@ -1682,7 +1682,13 @@ Yes.
 There is no question in your mind that one is able to physically live way beyond the normal span of human years.
 
 [02:15:42] Nemo Hennessy:  
-Yes, definitely. And in fact, to actually answer that question does require a little bit of background. But fundamentally, even the first advertisement that you had on your program for HGH, human health-can't even say it-human growth hormone-is an example of life extension.
+Yes, definitely. And in fact, to actually answer that question does require a little bit of background. But fundamentally, even the first advertisement that you had on your program for HGH, human health-can't even say it-human growth hormone-
+
+[02:15:58] Art Bell:  
+Yes.
+
+[02:15:58] Nemo Hennessy:  
+is an example of life extension.
 
 [02:16:01] Art Bell:  
 Yeah, but I don't think the vampire method, though.

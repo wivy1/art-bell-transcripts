@@ -683,10 +683,10 @@ No.
 First glance.
 
 [00:38:58] Art Bell:  
-Which picture are you referring to? The
+Which picture are you referring to?
 
 [00:38:59] Caller 12:  
-One the lightning.
+The one with the lightning.
 
 [00:39:00] Art Bell:  
 No, it didn't scare me. I just thought it was poignant. I thought, God, there's the New York skyline at a distance, with the buildings so obviously missing the twin towers. There's a smoke curling up into the lit night sky, and behind it, there's a lightning bolt with a very severe storm ready to descend on New York City. I thought, I don't know, just poignant.

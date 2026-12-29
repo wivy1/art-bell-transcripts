@@ -44,7 +44,13 @@ Okay. There's something I want to ask you about up front that's not on your list
 Right.
 
 [00:15:00] Art Bell:  
-I'm getting increasingly frantic emails about Fukushima now. You know, things like TEPCO has no idea how to stop the leaks. Stuff like scientists have no idea where the cores of the nuclear reactors are right now. About leaking water, about tanks that are bursting. It just sounds like a mess, Linda. Serious mess. And I'm wondering what you know.
+I'm getting increasingly frantic emails about Fukushima now. You know, things like TEPCO has no idea how to stop the leaks.
+
+[00:15:13] Linda Moulton Howe:  
+Right.
+
+[00:15:13] Art Bell:  
+Stuff like scientists have no idea where the cores of the nuclear reactors are right now. About leaking water, about tanks that are bursting. It just sounds like a mess, Linda. Serious mess. And I'm wondering what you know.
 
 [00:15:30] Linda Moulton Howe:  
 Yeah, I keep up with it through a professor who teaches in Japan, as well as people on the East Coast who have been following the Fukushima. What they call it, a catastrophe equal to or greater than Chernobyl, and the most recent in-depth report I did goes back to it was August 29th, and that was right. I think it was just one week after what is called the Tokyo Electric Power Company, and that's where you hear that word TEPCO.

@@ -10,7 +10,13 @@ From the high desert in the Great American Southwest, I bid you all good evening
 All right, we've got time. Let's squeeze in a call now. West of the Rockies, you're on the air. Good morning.
 
 [00:19:08] Caller 1:  
-All right, hi. Hi. Yeah, I'm on Super Talk 1320, KCNR.
+Art, hi.
+
+[00:19:09] Art Bell:  
+Hi.
+
+[00:19:10] Caller 1:  
+Yeah, I'm on Super Talk 1320, KCNR.
 
 [00:19:13] Art Bell:  
 Why do you say that?
@@ -136,7 +142,13 @@ Does it give you a secret little thrill to do it?
 Yes.
 
 [00:24:51] Art Bell:  
-It does. Suppose. Let me pretend that I'm a pollster. All right. Mm-hmm. Hi there. We're just inquiring today. Thank you for answering the call about whether your inclination is to vote for President Clinton or the apparent nominee for the Republican Party, Bob Dole.
+It does. Suppo- let me pretend that I'm a pollster, all right?
+
+[00:24:56] Caller 2:  
+Mm-hmm.
+
+[00:24:57] Art Bell:  
+Hi there. We're just inquiring today. Thank you for answering the call about whether your inclination is to vote for President Clinton or the apparent nominee for the Republican Party, Bob Dole.
 
 [00:25:11] Caller 2:  
 Oh, absolutely.

@@ -152,10 +152,10 @@ To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The fir
 It is, and I. By the way, I just watched the latest installment of Dead Like Me with Ellen Muth, who I got to interview last week. This is where I found this music, you know, on Dead Like Me, which airs on Showtime. You guys got to see it. I mean, it's right down your alley. What a wonderful show! Ellen is cute as a bug, and it's kind of strange because during the interview last week, you may recall I asked her if, in one of the episodes coming up, she might lose her cosmic virginity, and lo and behold, just about an hour ago, it happened. We'll be right back.
 
 [00:24:30] Art Bell:  
-Music kind of sets the mood. You know, it really does. Music, and that's one thing Ellen agreed, very much agreed with last night. It almost wasn't the same episode, minus the music, she said. And there's just something about this music that really trips my trigger. Just kind of-I don't know what it is. It just sets the mood for me." Wildcard line, you're on the air.
+Music kind of sets the mood. You know, it really does. Music, and that's one thing Ellen agreed, very much agreed with last night. It almost wasn't the same episode, minus the music, she said. And there's just something about this music that really trips my trigger. Just kind of-I don't know what it is. It just sets the mood for me." Wildcard line, you're on the air. Hi.
 
 [00:25:00] Caller 4 (Tim):  
-Hi. Hi, Art. This is Tim from L.A. Listening to you on KFI.
+Hi, Art. This is Tim from L.A. Listening to you on KFI.
 
 [00:25:03] Art Bell:  
 Yes, sir. The big one, 640.

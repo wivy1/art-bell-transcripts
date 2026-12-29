@@ -620,13 +620,31 @@ Sixth one.
 Mm hmm.
 
 [00:46:11] Art Bell:  
-It all began when people would call me up at the phone and say, "Hey, Art, something really weird is happening to me. I'm having this. I'm paralyzed at night, kind of in a half sleep, half in and half out of sleep state. Paralyzed, can't move a bone. Scary as hell. I hear a buzzing sound in my head, I guess is the way to put it. And of course, this then they led me to you, and you have a book called Soul Traveler, and you maintain that our souls, our essence, may under certain circumstances actually leave our body.
+It all began when people would call me up at the phone and say, "Hey, Art, something really weird is happening to me. I'm having this. I'm paralyzed at night, kind of in a half sleep, half in and half out of sleep state. Paralyzed, can't move a bone. Scary as hell. I hear a buzzing sound in my head, I guess is the way to put it.
+
+[00:46:36] Albert Taylor:  
+Mm-hmm.
+
+[00:46:37] Art Bell:  
+And of course, this then they led me to you, and you have a book called Soul Traveler, and you maintain that our souls, our essence, may under certain circumstances actually leave our body.
 
 [00:46:54] Albert Taylor:  
 Right. Correct. Correct. 100%.
 
 [00:46:57] Art Bell:  
-Well, I have listened academically, and been fascinated by the whole prospect, and I've heard caller after caller say they have done it. And of course, I have never done it. I've had the initial stages a couple of times of this buzzing and humming and feeling of being paralyzed, but I was jerked back. And then I went on vacation to Paris. Took my wife to Paris. We love that city, despite what some people think of the French. It's a beautiful city, very romantic. And there we were in this very nice hotel, and I can't tell you whether I was asleep or not. I'm really not sure as I think back on it now.
+Well, I have listened academically, and been fascinated by the whole prospect, and I've heard caller after caller say they have done it.
+
+[00:47:07] Albert Taylor:  
+Mm-hmm.
+
+[00:47:09] Art Bell:  
+And of course, I have never done it. I've had the initial stages a couple of times of this buzzing and humming and feeling of being paralyzed, but I was jerked back. And then I went on vacation to Paris. Took my wife to Paris. We love that city, despite what some people think of the French.
+
+[00:47:30] Albert Taylor:  
+Mm-hmm.
+
+[00:47:31] Art Bell:  
+It's a beautiful city, very romantic. And there we were in this very nice hotel, and I can't tell you whether I was asleep or not. I'm really not sure as I think back on it now.
 
 [00:47:47] Albert Taylor:  
 Well, your body was asleep.

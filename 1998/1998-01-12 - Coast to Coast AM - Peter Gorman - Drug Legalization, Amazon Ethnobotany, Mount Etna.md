@@ -1418,10 +1418,10 @@ I'm in Massachusetts.
 All right, Frenchy in Massachusetts. Okay.
 
 [02:02:13] Caller 16 (Frenchy):  
-Peter, to know what Massachusetts' stand is on the legalization of marijuana, and on the if somebody is a second question would be if somebody is clinically depressed and gets prescribed Prozac, do you think this could help a person like that?
+Peter, to know what Massachusetts' stand is on the legalization of marijuana, and on the if somebody is a second question would be if somebody is clinically depressed and gets prescribed Prozac, do you think this could help a person like that? Thank you.
 
-[02:02:41] Art Bell:  
-Thank you. Well, you're not a doctor, right?
+[02:02:42] Art Bell:  
+Mm-hmm. Well, you're not a doctor, right?
 
 [02:02:44] Peter Gorman:  
 No, no, no. I'm not going to trust me.

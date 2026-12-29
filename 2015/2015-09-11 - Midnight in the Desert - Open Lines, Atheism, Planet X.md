@@ -181,7 +181,13 @@ Okay. Well, you know how today, in 2015, the language used now is abbreviated an
 Yes, yes, something like that.
 
 [00:12:24] Caller 4 (Sharon):  
-Okay. Well, I was thinking to help me remember, it would go something like this. Yes, I'm Art Bell. This is Midnight in the Desert. A B at M I T D, rocking on, on American Skype Highway M I T D fifty one, from around the world, rocking at you live, on Skype Highway M I T D fifty five. Yes, I'm Art Bell, rocking on and rock steady. So come join me in my own oasis at midnight in the desert, and that's how I'll remember.
+Okay. Well, I was thinking to help me remember, it would go something like this. Yes, I'm Art Bell. This is Midnight in the Desert.
+
+[00:12:34] Art Bell:  
+Mm-hmm.
+
+[00:12:34] Caller 4 (Sharon):  
+A B at M I T D, rocking on, on American Skype Highway M I T D fifty one, from around the world, rocking at you live, on Skype Highway M I T D fifty five. Yes, I'm Art Bell, rocking on and rock steady. So come join me in my own oasis at midnight in the desert, and that's how I'll remember.
 
 [00:12:57] Art Bell:  
 Oh well, that's sweet. Thank you very, very much.
@@ -1356,10 +1362,10 @@ Yeah, the whole thing seems to kick off really on the 13th. It's a 13th is the b
 Wait a minute! This would be God's judgment.
 
 [01:01:09] Caller 16 (Johnny):  
-This is God's judgment on the United States for the sin that we've committed, the multiple sins that we've committed.
+This is God's judgment on the United States for the sin that we've committed, the multiple sins that we've committed. Yeah, that's-
 
 [01:01:16] Art Bell:  
-Yeah, which which one?
+Which one?
 
 [01:01:18] Caller 16 (Johnny):  
 Well, one is just turning away from God. I think this it starts with you know the current schools, you know stuff like that. And Jonathan makes the argument much better than I could. But what he says is that you know we-

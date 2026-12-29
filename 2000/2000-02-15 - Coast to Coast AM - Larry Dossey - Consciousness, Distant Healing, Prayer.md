@@ -1914,7 +1914,7 @@ I'm calling from San Jose.
 Okay, you're gonna have to speak up, good and loud, because you're not too loud.
 
 [02:27:30] Caller 20:  
-You hear me? Okay, now.
+You hear me okay now?
 
 [02:27:32] Art Bell:  
 Much better.

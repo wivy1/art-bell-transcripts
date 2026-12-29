@@ -383,7 +383,13 @@ All right, here comes the public first-time caller line. You're on the air with 
 Yeah. Oh, you're asking the caller.
 
 [00:44:28] Art Bell:  
-Yeah, absolutely, caller. Are you there? Apparently not, Jim. Wildcard line. You're on the air with Jim Marrs. Good morning. Oh. Let's see what I'm doing wrong. I see what I'm doing wrong. Are you there, caller? I'm sorry, Jim. I had a wrong button pressed. East of the Rockies. Now you're on the air with Jim Marrs. Hello. Hello. Yes, sir.
+Yeah, absolutely, caller. Are you there? Apparently not, Jim. Wildcard line. You're on the air with Jim Marrs. Good morning. Oh. Let's see what I'm doing wrong. I see what I'm doing wrong. Are you there, caller? I'm sorry, Jim. I had a wrong button pressed. East of the Rockies. Now you're on the air with Jim Marrs. Hello.
+
+[00:44:47] Caller 1 (Mark):  
+Hello.
+
+[00:44:48] Art Bell:  
+Yes, sir.
 
 [00:44:49] Caller 1 (Mark):  
 I was. This is Mark in Clyde.
@@ -680,10 +686,10 @@ That's right.
 Who is our leader? Who's running the show? It's the president and the head of the CIA. And the Joint Chiefs can't get to the information. Then who's in charge? This is what we need to start focusing on.
 
 [01:23:06] Art Bell:  
-All right, and so we shall. It is the top of the hour again. We're going to break. What a good question! What's your answer?
+All right, and so we shall. It is the top of the hour again. We're going to break. What a good question! What's your answer? Who is running the show? Yanking the strings? Making and breaking presidents? This is Coast to Coast AM.
 
-[01:23:14] Ross Mitchell (recording):  
-Who is running the show? Yanking the strings? Making and breaking presidents? This is Coast to Coast AM. To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
+[01:23:46] Ross Mitchell (recording):  
+To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [01:25:41] Art Bell:  
 When it comes to information on ETs, if you're like me, you can't get enough. You need to see this spine-chilling video, Area 51: The Alien Interview. Thousands of you already have ordered this 65-minute documentary, which contains the most convincing color footage of government agents interviewing a space alien inside the infamous base at Area 51. Leaked to the public by a heavily disguised and frightened guy named Victor, this unedited video will leave your heart pounding. See for yourself why Victor fears government agents might kill him in retaliation for releasing this dramatic footage, real, judge for yourself. The cost, $19.95 plus shipping and handling. You're going to want to watch it over and over. I have. To call to order, call 1-800-510-3420 right now. Allow two weeks for delivery. The video has been featured on Extra and Strange Universe. You can only get it through this offer, 1-800-510-3420. Area 51: The Alien Interview. In a moment, Jim Marrs will be right back. Once again, here is Jim Marrs. Jim, I just got a fax from Richard Hoagland, who suggested that earlier in the day he had talked with you about the David John Oates reversals.
@@ -746,10 +752,10 @@ All right, good, Jim. Wildcard line, you're on the air with Jim Marrs. Good morn
 Good morning. This is Mr. White in Phoenix, Arizona.
 
 [01:31:22] Art Bell:  
-Yes, sir. Yes.
+Yes, sir.
 
-[01:31:23] Caller 7 (Mr. White):  
-Basically, regarding the Frances Barwood situation, I'm here in Phoenix, Arizona, so I've had the opportunity to experience that firsthand.
+[01:31:22] Caller 7 (Mr. White):  
+Yes, basically, regarding the Frances Barwood situation, I'm here in Phoenix, Arizona, so I've had the opportunity to experience that firsthand.
 
 [01:31:32] Art Bell:  
 Right.
@@ -1081,11 +1087,29 @@ One thing else. Yeah, let me leave that with you, Art, and then.
 [02:06:54] Art Bell:  
 No, no, no, no, don't, don't, don't do that. How about an address? He could write to you.
 
-[02:07:02] Jim Marrs:  
-Sure. All right. Okay. Post Office Box One Eighty Nine, Springtown, Texas.
+[02:06:59] Jim Marrs:  
+Sure.
+
+[02:07:00] Art Bell:  
+All right.
+
+[02:07:00] Jim Marrs:  
+Sure. Okay. Post Office Box One Eighty Nine, Springtown, Texas.
 
 [02:07:08] Art Bell:  
-189, Springtown, Texas. One word: Springtown, Texas. 76082. 76082. Jim Marrs, PO Box 189, Springtown, Texas, 76082. Yep. All right. Good. Wildcard line. You're on the air with Jim Marrs from Springtown, Texas.
+189, Springtown, Texas?
+
+[02:07:10] Jim Marrs:  
+Mm-hmm. One word: Springtown, Texas. 76082.
+
+[02:07:16] Art Bell:  
+76082. Jim Marrs, PO Box 189, Springtown, Texas, 76082.
+
+[02:07:25] Jim Marrs:  
+Yep.
+
+[02:07:26] Art Bell:  
+All right. Good. Wildcard line. You're on the air with Jim Marrs from Springtown, Texas.
 
 [02:07:30] Caller 15 (Carolyn):  
 Wildcard line?
@@ -1511,16 +1535,22 @@ Jim, I have the same feeling about Steve Bassett's approach. I very much respect
 Well, I believe it or not, I'm with both you two. I question it too. But again, let me reiterate my position, I think this is a position we should all take, which is let's have our cake and eat it too. Let's do both. Let's don't get split into two warring camps over let's trust the government, let's don't trust the government. Let's, hey, let's push the government. Tell them, look, do what you're supposed to do. Try to support those initiatives, and at the same time, let's do our thing and try to get on with it.
 
 [02:36:21] Art Bell:  
-All right. East of the Rockies, you're on the air with Jim Marrs.
+All right. East of the Rockies, you're on the air with Jim Marrs. Hello.
 
 [02:36:25] Caller 24:  
-Hello.
+Yes, hello.
 
 [02:36:26] Art Bell:  
-Yes. Hello. Yes, sir.
+Yes, sir.
 
 [02:36:27] Caller 24:  
-I just wanted to make a comment about how I feel that if aliens were actually shown to be absolutely true to the world, if they manifest themselves in a way that it was like, okay, they're here, how that would challenge, you know, people's views on religion and how I feel. Severely. Also, that, like in our country, with Christianity, and as Mr. Marrs said, you know, he believes, you know, he's in the Bible, and I really feel that would pretty much disprove and challenge a lot of people's religious beliefs.
+I just wanted to make a comment about how I feel that if aliens were actually shown to be absolutely true to the world, if they manifest themselves in a way that it was like, okay, they're here, how that would challenge, you know, people's views on religion and how I feel-
+
+[02:36:47] Art Bell:  
+Severely.
+
+[02:36:48] Caller 24:  
+Also, that, like in our country, with Christianity, and as Mr. Marrs said, you know, he believes, you know, he's in the Bible, and I really feel that would pretty much disprove and challenge a lot of people's religious beliefs.
 
 [02:37:09] Art Bell:  
 What would it disprove?

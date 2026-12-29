@@ -1021,7 +1021,7 @@ Yes, very true. And so, one of the things I also suspect, you know, something th
 Yes.
 
 [01:13:52] Chuck Missler:  
-And I've been through those documents, and I also been through all the debunking of years ago. And one of the suspicions that I've returned to, and it's just a suspicion. I have to be candid; I don't have inside information this one, but I suspect, for lots of reasons, that the MJ12 kind of thing does indeed exist. That it is that there is a some kind of a group that enjoys very deep cover.
+And I've been through those documents, and I also been through all the debunking of years ago. And one of the suspicions that I've returned to, and it's just a suspicion. I have to be candid; I don't have inside information on this one, but I suspect, for lots of reasons, that the MJ12 kind of thing does indeed exist. That it is that there is a some kind of a group that enjoys very deep cover.
 
 [01:14:17] Art Bell:  
 Well, you know, Stanton Friedman believes very much these are indeed authentic documents,
@@ -2347,7 +2347,7 @@ Thank you, gentlemen. I'd be interested in your thoughts on Enoch. I find him to
 Yeah, both Enoch and Elijah apparently did not go through death. They're singled out with some very distinctives. But I think the I think you're right. Enoch is one of the most intriguing characters in the Bible because he gives the first prophecy. He uttered a prophecy of the second coming of Christ even before the flood of Noah. And he obviously had this strange experience with Methuselah because he knew that his son would be as long as he was alive, the flood would be withheld. But and many people do suspect. I don't happen to agree, but many people do suspect that he might be one of the two witnesses in Revelation 11. I'm among those that hold that the Revelation 11 thing is Elijah and Moses for some subtle reasons, but there are good scholars that suspect it might be Enoch and Elijah. He's a very interesting character, and but I don't know how else further. If he is one of the two witnesses, then he does have, interestingly enough, a climactic destiny in the scenario as it reaches its climax.
 
 [03:02:16] Caller 14 (Mark):  
-I actually came up with a scenario. God obviously thought very a lot of Enoch. Now to turn Enoch against God would be a big trophy, as you were talking about earlier for Satan. Now this is just a scenario, but what if Enoch himself would have been chosen to be the antichrist, and Satan has tried to deceive him to turn him against God. I would obviously have a lot of the qualities of Enoch.
+I actually came up with a scenario. God obviously thought very a lot of Enoch. Now to turn Enoch against God would be a big trophy, as you were talking about earlier for Satan. Now this is just a scenario, but what if Enoch himself would have been chosen to be the antichrist, and Satan has tried to deceive him to turn him against God. He would obviously have a lot of the qualities of Enoch.
 
 [03:02:46] Chuck Missler:  
 I don't know what the basis for that view would be, because even though, even if he does fulfill the destiny some people ascribe to him, it's not in that mode. The Satan's man has 33 titles in the Old Testament, 13 in the New. We know a great deal about them, and none of them fit Enoch. There are there is good reason to believe that this character that has such a climactic role in the end may be a nephilim.

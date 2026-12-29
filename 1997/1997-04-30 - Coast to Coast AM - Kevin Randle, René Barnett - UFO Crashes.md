@@ -820,10 +820,10 @@ Unbelievable!
 So it's clearly a setup.
 
 [01:13:36] Art Bell:  
-Wildcard line, you're on the air with Kevin Randle.
+Wildcard line, you're on the air with Kevin Randle. Hello.
 
 [01:13:40] Caller 2 (Jeff):  
-Hello. Yes, my name's Jeff. I'm calling from Cape Girardeau, Missouri.
+Yes, my name's Jeff. I'm calling from Cape Girardeau, Missouri.
 
 [01:13:44] Art Bell:  
 Hi, Jeff.

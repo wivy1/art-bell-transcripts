@@ -914,10 +914,22 @@ And then it requires a minimum of an hour a day in front of this thing.
 Oh yes. Focusing your attention, visualizing that which you want, which is power. Okay. In other words, you are now empowering yourself, and you are taking that power and using it against your enemy to defeat your enemy, to cause confusion, to cause them, okay, to turn on themselves.
 
 [00:56:56] Art Bell:  
-I've never heard of this before. This must be of course you have a big piece of ammo in spiritual warfare, huh?
+Okay, I've never heard of this before. This must be
+
+[00:56:59] Evelyn Paglini:  
+Of course you haven't.
+
+[00:57:00] Art Bell:  
+A big piece of ammo in spiritual warfare, huh?
 
 [00:57:03] Evelyn Paglini:  
-Yes, this is strictly spiritual warfare, and I am telling it to the nation because I want them to get involved. This is the way to release that feeling of helplessness. This is a way to direct our energy, all right, in a positive manner to help stop this terrorism.
+Yes, this is strictly spiritual warfare, and I am telling it to the nation because I want them to get involved. This is the way to release that feeling of helplessness. This is a way to direct our energy
+
+[00:57:15] Art Bell:  
+All right.
+
+[00:57:16] Evelyn Paglini:  
+In a positive manner to help stop this terrorism.
 
 [00:57:20] Art Bell:  
 Well, an hour is a long time, but not it really. Not doubt if we can really fight our enemies. So when we come back from the break, we're going to find out more about the jumbo action, a jumbo double action reverse candle, and the ceremony performed in front of it. High magic, huh? On Coast to Coast AM.
@@ -2018,7 +2030,13 @@ So what they are saying to you is many times the sons of God have come down and 
 So we're kind of a mixed breed.
 
 [01:59:49] Evelyn Paglini:  
-We sure are, and the lineage of certain societies. Remember when we were talking about secret societies and their agendas and why gold is the metal of the gods, and blood is the nectar. They have called upon certain demons, certain entities, and beings in order for them to gain power in order to control or subjugate people.
+We sure are, and the lineage of certain societies. Remember when we were talking about secret societies?
+
+[01:59:57] Art Bell:  
+Yes.
+
+[01:59:57] Evelyn Paglini:  
+And their agendas and why gold is the metal of the gods, and blood is the nectar. They have called upon certain demons, certain entities, and beings in order for them to gain power in order to control or subjugate people.
 
 [02:00:14] Art Bell:  
 I officially deny even the existence of one secret society.
@@ -2243,7 +2261,19 @@ A few thousand years back, actually a little bit more than a few thousand years 
 I will have to agree that there are some individuals across the world, as well as here in this nation, for their own gain, would join in this agenda. Yes.
 
 [02:08:37] Caller 22:  
-Well, reason why I mention is I believe that I might know of certain particulars or groups that might have done so to, or what would you say, make a point. And as far as this is quite a shame that they would have done so, not too long ago, and I fairly often have contact with people that are in opposition with major deities, if you know what I mean. Yes, I do. Yes, and I believe I've had confrontations with these people almost face to face on a couple different occasions, all due to my familiarity with all aspects of spirituality and religion. And as far as it's quite a shame if they did have any particular action in as far as being in part of this, which, so
+Well, reason why I mention is I believe that I might know of certain particulars or groups that might have done so to, or what would you say, make a point. And as far as this is quite a shame that they would have done so, not too long ago, and I fairly often have contact with people that are in opposition with major deities, if you know what I mean.
+
+[02:09:05] Evelyn Paglini:  
+Yes, I do.
+
+[02:09:07] Caller 22:  
+Yes, and I believe I've had confrontations with these people almost face to face on a couple different occasions, all due to my familiarity with all aspects of spirituality and religion.
+
+[02:09:23] Evelyn Paglini:  
+Mm-hmm.
+
+[02:09:24] Caller 22:  
+And as far as it's quite a shame if they did have any particular action in as far as being in part of this, which, so
 
 [02:09:37] Evelyn Paglini:  
 They will lend their energy, they will lend their knowledge,
@@ -2270,7 +2300,13 @@ Hello. Hello. I have a quick question for you, Art, and then one for Evelyn. And
 I did do one years ago, and I talked to several survivors, and I would be willing to do it again.
 
 [02:11:11] Caller 23:  
-Ah, okay. Well, it might be the time when people are thinking about it on Veterans Day, and I do know that you did receive from some of the veterans some information last April, May. And anyhow, my question to you, Evelyn, is about the forces that you called on. You called four out of five that you knew about.
+Ah, okay. Well, it might be the time when people are thinking about it on Veterans Day, and I do know that you did receive from some of the veterans some information last April, May.
+
+[02:11:21] Art Bell:  
+Mm-hmm.
+
+[02:11:22] Caller 23:  
+And anyhow, my question to you, Evelyn, is about the forces that you called on. You called four out of five that you knew about.
 
 [02:11:30] Evelyn Paglini:  
 No, I called four and then put the fifth one when I made the call.

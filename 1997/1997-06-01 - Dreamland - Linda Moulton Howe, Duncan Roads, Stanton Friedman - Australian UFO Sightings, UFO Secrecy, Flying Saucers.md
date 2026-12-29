@@ -797,7 +797,7 @@ Sure.
 Have you been keeping up on what Dr. Greer has been doing?
 
 [01:47:47] Stanton Friedman:  
-I've been following through the internet and stuff. I've seen summaries of his work. I have very mixed feelings, partly because somebody not Doctor Greer, released the names of some of the people who provided information to this group of congressional representatives in Washington. That was definitely a no-no. That people who were to participate were assured that their names wouldn't get out unless there was a you know an amnesty kind of thing. I think he makes claims that on some cases cannot be substantiated by any evidence. He seems to be strongly against the typical abduction scenario, but without really giving any indication he's investigated it. So it's a mixed bag, and I think he used to be at least very naive about how security works. Somebody who's got friends to get their friends who have clearances to open up. Well, that's not the way it works.
+I've been following through the internet and stuff. I've seen summaries of his work. I have very mixed feelings, partly because somebody not Doctor Greer, released the names of some of the people who provided information to this group of congressional representatives in Washington. That was definitely a no-no. That people who were to participate were assured that their names wouldn't get out unless there was a you know an amnesty kind of thing. I think he makes claims that on some cases cannot be substantiated by any evidence. He seems to be strongly against the typical abduction scenario, but without really giving any indication he's investigated it. So it's a mixed bag, and I think he used to be at least very naive about how security works. I mean, get somebody who's got friends to get their friends who have clearances to open up. Well, that's not the way it works.
 
 [01:48:51] Art Bell:  
 So, in opposition to the abduction research, but at the same time, has led groups trying to call UFOs down.
@@ -845,7 +845,7 @@ And yes, you do have another intriguing show. While I was in the military, I was
 Do you have information, caller, that would bear on anything we've been discussing that you can or cannot talk about?
 
 [01:50:41] Caller 3 (Bill):  
-No, Art. I don't. I do know because this was a long time ago and things have changed an awful lot, including the computer systems that are there and what we had when I was there. When I was overseas, I do know that within minutes of at Tyuratam Missile Range in Russia, we got an emergency notification. I'm sure all the bases around the world received that just to let us know what had happened. So we were very much on top of anything that that happened.
+No, Art. I don't. I do know because this was a long time ago and things have changed an awful lot, including the computer systems that are there and what we had when I was there. When I was overseas, I do know that within minutes of a rocket launch at Tyuratam Missile Range in Russia, we got an emergency notification. I'm sure all the bases around the world received that just to let us know what had happened. So we were very much on top of anything that that happened.
 
 [01:51:22] Art Bell:  
 So it's reasonable to conclude, which it is, I guess, that we could do that. Then imagine what we can do now.

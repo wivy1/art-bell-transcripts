@@ -2444,10 +2444,10 @@ I haven't made that determination yet. Am I sharing too much? Hold on a second, 
 Yeah.
 
 [01:47:56] Art Bell:  
-Yes. Hello. Hi.
+Yes. Hello.
 
 [01:47:57] Caller 7:  
-I'm calling from Evansville, Indiana. I listen to you on WGBF 1280.
+Hi. I'm calling from Evansville, Indiana. I listen to you on WGBF 1280.
 
 [01:48:01] Art Bell:  
 Yes, sir. Yeah,
@@ -4250,7 +4250,13 @@ Oh.
 My question is, I'm kind of confused on how you're going to be exploring an interdimensional inner Earth with a physical vehicle.
 
 [02:36:02] Dallas Thompson:  
-Yes. Yeah. Good question. Yeah. Once I traverse the hole, there'll be electromagnetic bubble put around me that will navigate. Hello.
+Yes, um, once you-
+
+[02:36:02] Art Bell:  
+Yeah, that's a good question.
+
+[02:36:04] Dallas Thompson:  
+Yeah. Once I traverse the hole, there'll be electromagnetic bubble put around me that will navigate. Hello.
 
 [02:36:13] Art Bell:  
 I think she's gone.
@@ -4406,13 +4412,13 @@ Yeah. Well, that's the future.
 Yeah. Wildcard line, you're on the air with Dallas Thompson. Hello.
 
 [02:39:43] Caller 20 (Todd):  
-Yeah.
+Yeah. Hello.
 
-[02:39:44] Dallas Thompson:  
+[02:39:44] Art Bell:  
 Hello.
 
-[02:39:44] Caller 20 (Todd):  
-Hello. Oh, I'm on now.
+[02:39:46] Caller 20 (Todd):  
+Oh, I'm on now.
 
 [02:39:47] Art Bell:  
 Yes, you're on now.

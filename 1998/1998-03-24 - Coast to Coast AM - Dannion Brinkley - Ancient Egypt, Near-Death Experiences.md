@@ -380,7 +380,13 @@ Well, I think that what you know, I'm going to support President Mubarak. I thin
 By the way, earlier today, you told me this paradigm-shattering discovery occurred right in the middle of fundamentalist geography. Is that?
 
 [00:34:58] Dannion Brinkley:  
-Oh yeah. If you come right now, this place in Toshka, if you just come a few miles toward the Nile, yes, you will be right in that hotbed. You know that place where so much of that goes on. Like every, like you know, we have those hotbeds ourselves.
+Oh yeah. If you come right now, this place in Toshka, if you just come a few miles toward the Nile,
+
+[00:35:07] Art Bell:  
+Yes.
+
+[00:35:08] Dannion Brinkley:  
+You will be right in that hotbed. You know that place where so much of that goes on. Like every, like you know, we have those hotbeds ourselves.
 
 [00:35:16] Art Bell:  
 We do, yes.

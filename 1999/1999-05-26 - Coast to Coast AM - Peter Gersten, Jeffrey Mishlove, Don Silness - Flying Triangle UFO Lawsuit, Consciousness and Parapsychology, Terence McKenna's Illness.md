@@ -2301,10 +2301,22 @@ Yes, sir.
 Yeah, listening to you with the G2 and on the radio at the same time, and wondering why there's such a long lag between the two. But anyway,
 
 [03:05:28] Art Bell:  
-oh, answer. It takes a long time to process. Yeah, the video from here to there to you. Yeah. Okay. But anyway,
+oh, answer. It takes a long time to process
 
-[03:05:35] Caller 11 (Joseph):  
-do you both of you guys think that possibly all this negativity that we see on TV and on the radio, people talking about the evils of the world, tend to like perpetuate the evil?
+[03:05:30] Caller 11 (Joseph):  
+Yeah, that's what-
+
+[03:05:31] Art Bell:  
+the video from here to there to you.
+
+[03:05:33] Caller 11 (Joseph):  
+Yeah.
+
+[03:05:34] Art Bell:  
+Okay?
+
+[03:05:34] Caller 11 (Joseph):  
+But anyway, do you both of you guys think that possibly all this negativity that we see on TV and on the radio, people talking about the evils of the world, tend to like perpetuate the evil?
 
 [03:05:51] Art Bell:  
 It's an interesting. It's a very, very interesting, provocative concept, Doctor.
@@ -2490,7 +2502,13 @@ some time traveling ourselves.
 Yeah, that's right. First-time caller line, you're on the air with Dr. Mishlove. Hello.
 
 [03:15:47] Caller 14 (Chris):  
-Ah, good morning. Good morning. This is Chris calling from Milwaukee.
+Ah, good morning.
+
+[03:15:48] Art Bell:  
+Good morning.
+
+[03:15:48] Caller 14 (Chris):  
+This is Chris calling from Milwaukee.
 
 [03:15:50] Art Bell:  
 Hi, Chris.

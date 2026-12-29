@@ -1115,7 +1115,13 @@ He actually encountered Satan in Satan's what he called Satan's war room.
 Okay.
 
 [01:30:20] Art Bell:  
-The entity, he said, Satan is real, and that evil is being consistently planned. Now, at one point, Satan turned and saw his presence or felt his presence, and I thought that was a really, really, really, really scary project. And I'm not sure once you've had that encounter that you come out the same way.
+The entity, he said, Satan is real,
+
+[01:30:24] John Milor:  
+Mm-hmm.
+
+[01:30:25] Art Bell:  
+And that evil is being consistently planned. Now, at one point, Satan turned and saw his presence or felt his presence, and I thought that was a really, really, really, really scary project. And I'm not sure once you've had that encounter that you come out the same way.
 
 [01:30:51] John Milor:  
 Yeah. Well, you see, I've known people that have been plagued with demonic entities, and it's really not all the bells and whistles that you see in movies like The Exorcist. All it takes is a genuine faith in Jesus, and you'd be amazed at the kind of things that you would see in, you know, what you would consider an average church when it comes to demonic possession and deliverance from that kind of stuff.
@@ -1127,7 +1133,13 @@ Did you ever hear me interview Father Malachi Martin?
 No, I haven't.
 
 [01:31:23] Art Bell:  
-That's quite all right. He was the man after whom the movie The Exorcist was modeled. Father Martin has now passed on. As a matter of fact, I'm going to repeat on Sunday an interview I did with Father Martin. But he described in some great graphic detail many of the exorcisms that he has performed.
+That's quite all right. He was the man after whom the movie The Exorcist was modeled. Father Martin has now passed on. As a matter of fact, I'm going to repeat on Sunday an interview I did with Father Martin.
+
+[01:31:40] John Milor:  
+Mm-hmm.
+
+[01:31:41] Art Bell:  
+But he described in some great graphic detail many of the exorcisms that he has performed.
 
 [01:31:48] John Milor:  
 Yes.
@@ -2807,13 +2819,19 @@ That's what she said tonight.
 She said that too tonight. Yeah, yeah, yeah. Did she talk much about it?
 
 [03:08:15] Caller 14 (Susan):  
-Yes. We went through crop mutilations and we were talking about crop circles, animal mutilations,
+Yes. We went through crop mutilations and we were talking about crop circles, animal mu-
 
 [03:08:23] Art Bell:  
-Mutilations,
+Mutilations.
 
 [03:08:23] Caller 14 (Susan):  
-And the crop circles, and alternative realities and string theories and so on. We were talking about a lot. It was a tremendous book signing and a tremendous presentation, and she's the principal speaker on Saturday.
+Mutilations and the crop circles,
+
+[03:08:25] Art Bell:  
+Crop circles, uh-huh.
+
+[03:08:27] Caller 14 (Susan):  
+And alternative realities and string theories and so on. We were talking about a lot. It was a tremendous book signing and a tremendous presentation, and she's the principal speaker on Saturday.
 
 [03:08:40] Art Bell:  
 You know, I really should have remembered that because she promoted that on the air when she was on last week, and somehow or another it just blew right out of my mind. And because she was gone and didn't call me the following day, I thought, man, she's on the way to Oregon, but no.

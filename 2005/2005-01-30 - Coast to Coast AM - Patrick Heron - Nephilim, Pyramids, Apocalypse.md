@@ -479,10 +479,22 @@ Hello, sir. Can you hear me?
 Yes, I can.
 
 [00:40:41] Caller 11:  
-Hello. Yeah, I was disappointed yesterday. You had the Michael Horn on the radio.
+Hello. Yeah, I was disappointed yesterday. You had the Michael Horn -
+
+[00:40:46] Art Bell:  
+Yes.
+
+[00:40:46] Caller 11:  
+On the radio.
 
 [00:40:48] Art Bell:  
-That's right. Turn your radio all the way off, please.
+That's right.
+
+[00:40:48] Caller 11:  
+And -
+
+[00:40:49] Art Bell:  
+Turn your radio all the way off, please.
 
 [00:40:52] Caller 11:  
 And he was talking to - Oh, he was talking about Billy Meier.

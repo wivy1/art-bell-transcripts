@@ -969,7 +969,13 @@ So you're telling me then that the diet that you would have to assume would be m
 Not necessarily. That's one type of diet. We also like the Mediterranean diet-the diet that's rich in tomato products and olive oil and fresh fish, a little bit of chicken, lots of fresh vegetables. That diet is also associated with longevity and is a very healthy diet. So people can pick and choose. They don't just need to eat sushi and octopus and things like that. People can pick what is right for them. And the diet that I follow is quite varied and it's very enjoyable. And I don't eat sugar, but I do well with this diet and I enjoy it.
 
 [01:22:41] Art Bell:  
-And what percentage of the first level treatments for longevity would diet represent? What percent?
+And what-
+
+[01:22:42] Terry Grossman:  
+It's not a strain.
+
+[01:22:43] Art Bell:  
+What percentage of the first level treatments for longevity would diet represent? What percent?
 
 [01:22:48] Terry Grossman:  
 I don't know that I can give it a precise number, but I mean it's I think that's you know one of the most fundamental. If you eat a very bad diet, I think that it's hard to overcome a lot of the other factors. Let's put it that way. So you know a significant percent. You know so let's say 20, 25% at least.

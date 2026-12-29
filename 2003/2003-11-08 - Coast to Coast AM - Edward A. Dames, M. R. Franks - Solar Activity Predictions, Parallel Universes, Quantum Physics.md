@@ -269,16 +269,16 @@ It is like if you look at the planetary alignment and where it is with respect t
 I talked about this today. If people want more details and some might not, they can go to my website, `remoteviewing2003.com`, and take a look at some take a look at some of the details there, and maybe order a tape from today, or maybe not.
 
 [00:39:49] Art Bell:  
-How was your what was it called? Danger near. Danger
+How was your what was it called? Danger near?
 
-[00:39:54] Edward A. Dames:  
-Close.
+[00:39:53] Edward A. Dames:  
+Danger close.
 
 [00:39:54] Art Bell:  
 Danger close. I'm sorry.
 
-[00:39:56] Edward A. Dames:  
-Colloquium.
+[00:39:54] Edward A. Dames:  
+It's a remote viewing colloquium.
 
 [00:39:56] Art Bell:  
 Danger close. How was your information received by those who saw it live in Las Vegas today?
@@ -1208,7 +1208,13 @@ And of course the belief of the victim would strengthen that hex or spell. Well,
 Yes, of course you're right. And so do you suppose that's where that aspect of the I'm sure you would call it a myth? Well, it's not a myth though; it's the truth. In other words, if the person believes that the other person can do this to them, then it's more likely to occur. But it can. The key question was, can it occur, no matter what the victim believes? And if the answer to that is yes, then the powers that these people have are absolutely real.
 
 [01:43:28] M. R. Franks:  
-Oh, absolutely! I think. I think it is possible, as I said before, to kill somebody through voodoo by imagining it and putting one's concentration on it. I'm not advocating that. I understand. Certainly possible.
+Oh, absolutely! I think. I think it is possible, as I said before, to kill somebody through voodoo by imagining it and putting one's concentration on it. I'm not advocating that.
+
+[01:43:39] Art Bell:  
+I understand.
+
+[01:43:39] M. R. Franks:  
+But I think it's certainly possible.
 
 [01:43:43] Art Bell:  
 I have asked witches who tell the truth, straight out, can you kill? And the straight answer is, you bet.

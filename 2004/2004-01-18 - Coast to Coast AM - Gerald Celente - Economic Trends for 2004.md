@@ -35,13 +35,13 @@ That's right.
 Hey, I was watching the on the news a bit, and they don't know how to handle it quite right. Their power outages and whatnot. Right, last night the 57 below zero.
 
 [00:17:04] Art Bell:  
-It was 57 below zero there, and where you are? Yep,
+It was 57 below zero there, and where you are?
 
 [00:17:07] Caller 1 (Rattles):  
-And I called my neighbor this morning. He lives down the road a mile. He had 60 below.
+Yep, and I called my neighbor this morning. He lives down the road a mile. He had 60 below.
 
 [00:17:12] Art Bell:  
-60. Yeah, been in that weather. I used to live in Anchorage, and Anchorage, of course, doesn't get nearly the weather Fairbanks does. But occasionally, even the mountains and the water around Anchorage don't help, and it comes from the interior. And Anchorage, for a couple weeks, you know, during the winter, can get down to 30 and 40 below zero. So I experienced plenty of that pretty weird stuff, huh?
+60. Yeah, I've been in that weather. I used to live in Anchorage, and Anchorage, of course, doesn't get nearly the weather Fairbanks does. But occasionally, even the mountains and the water around Anchorage don't help, and it comes from the interior. And Anchorage, for a couple weeks, you know, during the winter, can get down to 30 and 40 below zero. So I experienced plenty of that pretty weird stuff, huh?
 
 [00:17:35] Caller 1 (Rattles):  
 Yeah, it's really unique when it gets to that temperature.

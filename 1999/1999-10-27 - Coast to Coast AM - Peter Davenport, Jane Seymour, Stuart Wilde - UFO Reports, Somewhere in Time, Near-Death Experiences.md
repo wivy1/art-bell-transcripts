@@ -458,7 +458,7 @@ Well, my expertise has always been in these sort of interdimensional worlds, and
 You were- wait a minute. You were flashing these at the sky?
 
 [00:58:04] Stuart Wilde:  
-Yeah, with a million candle watt lamp, you know. Because I was out in Australia, where I live, some of the time, south of Sydney, and I was watching these movements in the sky. And I'd see something like fly, let's say 20 degrees left, stop, and then fly back again. You know, so I just started flashing it. I was kind of playing around, and then bit by bit, like all of a sudden, these lights started flashing back, and then eventually it got to the point where like the rays were like coming through my walls, and I believe that they are interdimensional rather than necessarily extraterrestrial.
+Yeah, with a million candle watt lamp, you know. Because I was out in Australia, where I live, some of the time, south of Sydney, and I was watching these movements in the sky. And I'd see something like fly, let's say 20 degrees left, stop, and then fly back again. You know, so I just started flashing it. I was kind of playing around, and then bit by bit, like all of a sudden, these lights started flashing back, and then eventually it got to the point where like the greys were like coming through my walls, and I believe that they are interdimensional rather than necessarily extraterrestrial.
 
 [00:58:37] Art Bell:  
 Slow up, back up. The greys were coming through your walls.

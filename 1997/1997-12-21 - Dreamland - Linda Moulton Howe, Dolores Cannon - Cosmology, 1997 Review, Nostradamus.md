@@ -566,7 +566,13 @@ Now, let me tell you, Dolores, you probably are not aware. I have written a book
 Okay.
 
 [00:49:51] Art Bell:  
-I've been doing talk radio for about in this incarnation, for about 13 years. This program. Or the one I do at night, and I began to notice over the last several years, Dolores.
+I've been doing talk radio for about in this incarnation, for about 13 years. This program.
+
+[00:49:58] Dolores Cannon:  
+Uh-huh.
+
+[00:49:59] Art Bell:  
+Or the one I do at night, and I began to notice over the last several years, Dolores.
 
 [00:50:06] Dolores Cannon:  
 Yeah.
@@ -599,7 +605,13 @@ Yes. Well, one thing he said, he said he was giving us. You know, a lot of peopl
 Right.
 
 [00:52:05] Dolores Cannon:  
-He said he was giving us the worst case scenarios. What would happen if mankind didn't do something to stop these things? In order to shake them up, he was going to have to give them the worst. He said, if I tell you the most horrible things mankind can do to himself, will you do something to stop it? That was the whole purpose of the communication was to tell us what was going to happen so we could do something about it.
+He said he was giving us the worst case scenarios. What would happen if mankind didn't do something to stop these things?
+
+[00:52:12] Art Bell:  
+Uh-huh.
+
+[00:52:13] Dolores Cannon:  
+In order to shake them up, he was going to have to give them the worst. He said, if I tell you the most horrible things mankind can do to himself, will you do something to stop it? That was the whole purpose of the communication was to tell us what was going to happen so we could do something about it.
 
 [00:52:31] Art Bell:  
 All right, then when we return after the bottom of the hour, what I would like you to do, if you're willing, is to give us sort of a summary of what the worst case scenario is.

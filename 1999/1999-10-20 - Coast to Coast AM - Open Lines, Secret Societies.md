@@ -2231,7 +2231,13 @@ Want to take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. E
 Good morning, everybody. We're talking about secret societies. And anything else you want to talk about this night? Or put another way, we're rocking into the night in totally uncharted waters. We will be right back. Okay, Illuminati, Masons, Eastern Star people, dragons, snakes, and I'm not going to add those others. We await your call on my secret society line. You're on the air.
 
 [01:40:11] Caller 17:  
-Hello. Hello. Yeah, I'm a 32nd degree Mason.
+Hello.
+
+[01:40:12] Art Bell:  
+Hello.
+
+[01:40:13] Caller 17:  
+Yeah, I'm a 32nd degree Mason.
 
 [01:40:15] Art Bell:  
 Just one degree short of knowing the real stuff, huh?
@@ -3740,10 +3746,10 @@ Right.
 And they call it the rapture. And it seems kind of absurd to me, you know, to bring on this nuclear destruction.
 
 [02:41:13] Art Bell:  
-Well, with that, I agree. I'd really like to have Jerry Falwell right here and to be able to actually ask him if that is what he means. And I think he would disagree with that. He'd probably say, "No, of course not. That isn't what I mean." But he is, I think, looking forward to the rapture. So there you are. He really would be an interesting person to talk to. He's made some interesting remarks about ufologists and all the rest of it, and he'd be a fascinating interview. Want to do it, Jerry? Wildcard line, you're on the air.
+Well, with that, I agree. I'd really like to have Jerry Falwell right here and to be able to actually ask him if that is what he means. And I think he would disagree with that. He'd probably say, "No, of course not. That isn't what I mean." But he is, I think, looking forward to the rapture. So there you are. He really would be an interesting person to talk to. He's made some interesting remarks about ufologists and all the rest of it, and he'd be a fascinating interview. Want to do it, Jerry? Wildcard line, you're on the air. Hi.
 
 [02:41:57] Caller 27:  
-Hi. Hi. Yeah. Calling with the Illuminati.
+Hi. Yeah. Calling with the Illuminati.
 
 [02:42:01] Art Bell:  
 Are you an Illuminati?
@@ -4889,10 +4895,10 @@ Thank you. Take care.
 Thank you.
 
 [03:13:39] Art Bell:  
-Wildcard line, you're on the air.
+Bye. Wildcard line, you're on the air. Hi.
 
-[03:13:42] Caller 32 (Rocky):  
-Hi. Hi, Art. Rocky here in Woodbury, Minnesota.
+[03:13:43] Caller 32 (Rocky):  
+Hi, Art. Rocky here in Woodbury, Minnesota.
 
 [03:13:46] Art Bell:  
 Okay, Rocky, you're gonna have to yell at us a little. You're not too loud.

@@ -332,16 +332,19 @@ I was about to say that my callers are so much more intelligent, but you're prov
 Well, what leapt out at me right away was Debbie. When you say that you asked for protection the night before the trial or the jury, I'm just wondering who is it that you're asking protection from. I'm a little bit skeptical here. I get a little bit wary of people who claim to have powers that I'm not aware that I have.
 
 [00:23:28] Art Bell:  
-Okay, well, let's get an answer to your question. Ask protection from who? Who?
+Okay, well, let's get an answer to your question. Ask protection from who? Whom?
 
 [00:23:34] Debbie Anderson:  
 First of all, hi, Sharon, and thank you for calling.
 
+[00:23:37] Caller 1 (Sharon):  
+Hi, Debbie.
+
 [00:23:38] Art Bell:  
 Very, very short time. We're going to a break.
 
-[00:23:40] Debbie Anderson:  
-Of Bast and, Bast is a very fierce, protective mother cat. She and I have worked together for a long time, and she is my primary source to go to to ask to protect my clients.
+[00:23:38] Debbie Anderson:  
+I am a priestess of Bast, and Bast is a very fierce, protective mother cat. She and I have worked together for a long time, and she is my primary source to go to to ask to protect my clients.
 
 [00:23:56] Art Bell:  
 So you go to your cat?

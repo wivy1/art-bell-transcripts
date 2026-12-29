@@ -763,7 +763,13 @@ Well, that's actually interesting what you bring up. I mean, if there was a way 
 Wow. Okay. Let's see. I think we can get one in. You're on the air with Nick. Hi.
 
 [02:03:14] Caller 11 (Dean):  
-Hello. Hello. My name is Dean.
+Hello.
+
+[02:03:15] Art Bell:  
+Hello.
+
+[02:03:16] Caller 11 (Dean):  
+My name is Dean.
 
 [02:03:17] Art Bell:  
 Hi, Dean.

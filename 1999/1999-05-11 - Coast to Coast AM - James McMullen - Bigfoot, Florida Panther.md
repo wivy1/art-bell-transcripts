@@ -1804,7 +1804,13 @@ This is what I love about this kind of subject. You can't quite pin it down to t
 Yeah, yeah. I can't tell you how many times I went back there to that same hammock, thinking that somebody was going to show up again and start beating on that. You know that I can't imagine why, whoever it was or what it was was beating on a log with that huge branch. There was no rhythm to it.
 
 [02:11:05] Art Bell:  
-That's another thing that I've heard about Bigfoot that it can be attracted or communicated with in some manner by beating on a log, by beating on a tree stump or whatever. You know about that?
+That's another thing that I've heard about Bigfoot that it can be attracted or communicated with in some manner by beating on a log, by beating on a tree stump or whatever.
+
+[02:11:15] James McMullen:  
+Uh-huh.
+
+[02:11:16] Art Bell:  
+You know about that?
 
 [02:11:17] James McMullen:  
 Yeah, well, yeah, that's a possibility. I'm thinking, wondering. This may sound very far-fetched, but what if, for the sake of discussion, this particular Bigfoot was banging on that log to communicate with another one, and I just happened to come sloshing along in a foot of water and scared him off? You know what I mean?

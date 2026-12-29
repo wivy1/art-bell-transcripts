@@ -2958,7 +2958,19 @@ Washington,
 Washington, Forks, Washington.
 
 [03:00:45] Caller 44 (Don):  
-Absolutely. Really? Yeah, we're out here on the corner of the peninsula, and because of the mountains and the way, I can only get you on Oregon stations. Little scratchy.
+Absolutely.
+
+[03:00:46] Art Bell:  
+Really?
+
+[03:00:47] Caller 44 (Don):  
+Yeah, we're out here on the corner of the peninsula, and because of the mountains in the way, I can only get you on Oregon stations.
+
+[03:00:55] Art Bell:  
+Huh.
+
+[03:00:55] Caller 44 (Don):  
+Little scratchy.
 
 [03:00:56] Art Bell:  
 If I wanted to have some of my listeners arrested, could you help?

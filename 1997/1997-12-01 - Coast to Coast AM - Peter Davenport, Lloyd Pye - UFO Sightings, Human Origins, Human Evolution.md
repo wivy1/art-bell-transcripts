@@ -1214,10 +1214,10 @@ Okay, well the question is, how in the world do you believe, if you really have 
 I don't believe that. I believe that the Earth is 4.6 billion years. It started to coalesce, and I say that it's at least 4 billion years old in the shape that it's in.
 
 [02:20:56] Art Bell:  
-Okay, that's right. You did not say that. In fact, that is exactly what you said. East of the Rockies, you're on the air with Lloyd Pye.
+Okay, that's right. You did not say that. In fact, that is exactly what you said. East of the Rockies, you're on the air with Lloyd Pye. Hi.
 
-[02:21:05] Caller 9 (Cherry):  
-Hi. Hi. How are you?
+[02:21:03] Caller 9 (Cherry):  
+Hi. How are you?
 
 [02:21:05] Art Bell:  
 I am fine.
@@ -1409,10 +1409,10 @@ And to the telephones, I guess we go if you're ready.
 I'm ready. I would like to though to say if Cherry in Harlem is still listening, Cherry, you be sure to call WABC tomorrow morning.
 
 [02:36:11] Art Bell:  
-Thank you, thank you, Lloyd. First-time caller line, you're on the air with Lloyd Pye.
+Thank you, thank you, Lloyd. First-time caller line, you're on the air with Lloyd Pye. Hello.
 
 [02:36:15] Caller 12 (Al):  
-Hello. Good morning, Arthur. This is Al in San Diego. First-time caller.
+Good morning, Arthur. This is Al in San Diego. First-time caller.
 
 [02:36:19] Art Bell:  
 Yes, Al.

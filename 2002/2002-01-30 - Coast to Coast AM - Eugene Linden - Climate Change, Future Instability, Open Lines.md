@@ -365,10 +365,16 @@ Oh, by the way, Ramona's going to publish something this year. That's my predict
 Yes,
 
 [00:30:52] Caller 4:  
-Within a few feet of the hole, yes, look through it, he might see a different sky than what.
+Within a few feet of the hole,
+
+[00:30:54] Art Bell:  
+Yes.
+
+[00:30:54] Caller 4:  
+Look through it, he might see a different sky than what we norm-
 
 [00:30:59] Art Bell:  
-All right. Well, that's right down the throat of what a lot of other people have said. Now, I should tell you, Mel informs me through a third party, namely Richard Hoagland. Yes, they're in communication now, as of earlier today, I guess, and I'm told that the dime in question, the '33, a '43, rather, Roosevelt dime, will be, a picture will be taken of it and sent to us. So we'll see, we'll see.
+Yes. All right. Well, that's right down the throat of what a lot of other people have said. Now, I should tell you, Mel informs me through a third party, namely Richard Hoagland. Yes, they're in communication now, as of earlier today, I guess, and I'm told that the dime in question, the '33, a '43, rather, Roosevelt dime, will be, a picture will be taken of it and sent to us. So we'll see, we'll see.
 
 [00:31:43] Art Bell:  
 West of the Rockies, you're on the air. Hello,

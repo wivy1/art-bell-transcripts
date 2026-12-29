@@ -628,7 +628,13 @@ Yeah, and there's been so many other things happen with people that have stood u
 Even Robbie, who fast blast from Tokyo, Japan, says Stephen Hawking recently cautioned about the likelihood that ET is not friendly. So if a mind like Hawking thinks they may not be friendly, then the rest of us have to consider it a very strong possibility.
 
 [01:24:45] Butch Witkowski:  
-Yes, and you know Stephen Hawking, I've read a few of his papers, and the guy's brilliant, and you know, and if he's going to tell me to stay away, I'm going to take his word for it.
+Yes, and you know Stephen Hawking, I've read a few of his papers, and the guy's brilliant, and you know,
+
+[01:24:57] Art Bell:  
+Oh, yes.
+
+[01:24:57] Butch Witkowski:  
+and if he's going to tell me to stay away, I'm going to take his word for it.
 
 [01:25:01] Art Bell:  
 Me too. But as I pointed out, and I'm not kidding, I absolutely was- went directly into a kind of a state of shock that lasted for some hours after the encounter. I couldn't have moved. I don't think I could have moved, and I guess I wanted to take it all in. I don't know, but I couldn't have moved. I can tell you that much. I suppose if something untoward had occurred, if you know, some beam had come down or something. Of course, by then it would probably have been too late. But I, you know, something to cause me to really be in fear, I would have run. I guess, but I do understand how people just get frozen.

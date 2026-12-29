@@ -1592,7 +1592,13 @@ All right. Well, then here are some of them. First-time caller line. You're on t
 Hi. Good evening.
 
 [02:14:15] Art Bell:  
-Yes, good evening. Hi. Sorry. You're the gentleman who fast blasted me and said he's out to lunch, basically.
+Yes, good evening. Are you-
+
+[02:14:16] Caller 12:  
+I, uh-
+
+[02:14:17] Art Bell:  
+Sorry. You're the gentleman who fast blasted me and said he's out to lunch, basically.
 
 [02:14:22] Caller 12:  
 Well, I mean, I've looked at the supposed impact structure.
@@ -1877,10 +1883,10 @@ I think it does us all good to be exposed to different ideas, different than the
 Oh boy, I almost am cocky enough to say that I think the proof of the asteroid impact is there. And then, of course, we have to take on the fact of was there a prior civilization that it did destroy, and then what do we see? Man coming back and so on. Those are kind of secondary questions to the asteroid impact. Once you accept that, you can make sense out of all of these disparate facts that otherwise just swirl around like smoke, and there's no sense. Like what killed the woolly mammoths? There's a big killing field in Colombia of mastodons, millions of them. They're ripped apart, things like that. Make no sense. These four civilizations that pop up like mushrooms make no sense unless you have the key to the whole thing, which is the asteroid impact. And so I think the asteroid impact is there, and it just needs to get out and be accepted. And I think really it's very close, and some more support would be greatly appreciated. You know, from say someone in academia who might see the light, and something like that would really help. But I think it's there, and then the other will fall into place a little later, and as more evidence is presented.
 
 [02:36:12] Art Bell:  
-Okay, all right. Back to the phones we go. You're on the air with John Cogan.
+Okay, all right. Back to the phones we go. You're on the air with John Cogan. Hello.
 
 [02:36:17] Caller 16:  
-Hello. Good morning, Art.
+Good morning, Art.
 
 [02:36:18] Art Bell:  
 Good morning, sir.

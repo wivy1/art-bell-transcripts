@@ -1860,10 +1860,28 @@ Well, here's a quick example.
 I'm sorry.
 
 [01:23:47] Caller 17 (John):  
-I believe that peace itself is our world. Peace would be garnered through justice, and the only thing that stops that is our fear of knowledge. But here's an example: two, you have Arafat who says he doesn't support killing innocent civilians, while Ariel Sharon does routinely, and it's often police officers, and he calls it retaliation. But under a rule of law, with all people being equal, an innocent person dying and being advocated by the leader of the nation, being funded by American taxpayers, is a crime against humanity. And the only thing that stops that argument is censorship, and it's difficult because it affects our egos. Hey, our egos get in the way, and they say, "Okay,
+I believe that peace itself is our world. Peace would be garnered through justice, and the only thing that stops that is our fear of knowledge. But here's an example: two, you have Arafat who says he doesn't support killing innocent civilians, while Ariel Sharon does routinely, and it's often police officers, and he calls it retaliation. But under a rule of law, with all people being equal, an innocent person dying and being advocated by the leader of the nation, being funded by American taxpayers, is a crime against humanity. And the only thing that stops that argument is censorship.
+
+[01:24:23] Art Bell:  
+Okay.
+
+[01:24:23] Caller 17 (John):  
+And it's difficult because it affects our egos, eh? Our egos get in the way, and they say-
 
 [01:24:26] Art Bell:  
-Well, listen, hold on a minute. I'm not going to debate this with you, but I am going to bring in my other caller who was just here with us a moment ago. Are you there? You are.
+Okay. Well, listen, hold on a minute.
+
+[01:24:28] Caller 17 (John):  
+Okay.
+
+[01:24:28] Art Bell:  
+I'm not going to debate this with you, but-
+
+[01:24:30] Caller 17 (John):  
+Okay.
+
+[01:24:30] Art Bell:  
+I am going to bring in my other caller who was just here with us a moment ago. Are you there? You are.
 
 [01:24:37] Caller 16 (Bill):  
 I'm here.

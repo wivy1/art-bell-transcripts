@@ -491,7 +491,13 @@ Well, God help them if they look like tenpenny nails. All right. Yes, let us tak
 Yeah. Hello, Mr. Bell. Dr. Darling, I'd appreciate some elaboration on an answer you gave to an earlier line of questions from Mr. Bell regarding others observing us UFOs and not just entities observing us from 1 billion light years away. Are you suggesting that perhaps faster-than-light travel might be possible, or fill in the blank, if you would, as to how they might have arrived here? And that's my question, sir.
 
 [01:14:43] Art Bell:  
-Okay. Do you want to hang on in case you've got a follow-up? I'm curious too.
+Okay. Do you want to hang on in case you've got a follow-up?
+
+[01:14:46] Caller 1 (Lewis):  
+Sure.
+
+[01:14:46] Art Bell:  
+I'm, I'm curious too.
 
 [01:14:49] David Darling:  
 Well, again, we don't know how faster-than-light travel is possible at the moment. There are restrictions within physics, but we also know possibly of ways, speculative ways that you get around them. Obviously, people have heard of wormholes and shortcuts through space-time. If you like, we have no idea how you would be able to do that, but certainly faster-than-light travel, faster-than-light communication is not out of the question. And my response would be that if beings have arrived here, if they've arrived in their spacecraft, or if we ever hope to travel to other stars ourselves, we will probably need some form of faster-than-light travel. So I certainly don't rule out that possibility. And it would be my guess that if there are spacecraft in the vicinity of the Earth, it's quite possible that they have found this means of faster-than-light travel. They could also have taken the sublight route as well, but that obviously you know prevents you from traveling great distances, really, because these interstellar distances are so huge.

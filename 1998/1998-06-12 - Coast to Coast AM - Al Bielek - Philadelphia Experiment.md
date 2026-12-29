@@ -1376,7 +1376,13 @@ I have not had any near-death experiences. No. The business of the tunnel, howev
 Well, in the movie, it seemed like the whole ship and the whole group did sort of like a group, you know, a near-death experience.
 
 [01:31:29] Art Bell:  
-Well, that you look. You were looking at in the movie. You were looking at the end of it, the experiment. And if you recall, I think Al did describe pretty well what he saw and sensed as he fell through what was kind of a blackness. Oh. Okay. So that's not the white light, not the typical NDE experience. This was physical time travel. East of the Rockies, you're on the air with Al Bielek. Hi.
+Well, that you look. You were looking at in the movie. You were looking at the end of it, the experiment. And if you recall, I think Al did describe pretty well what he saw and sensed as he fell through what was kind of a blackness.
+
+[01:31:50] Caller 7:  
+Oh.
+
+[01:31:51] Art Bell:  
+Okay. So that's not the white light, not the typical NDE experience. This was physical time travel. East of the Rockies, you're on the air with Al Bielek. Hi.
 
 [01:31:59] Caller 8 (George):  
 Hi. How you doing, Al? Al, it's a pleasure to talk to you.
@@ -2366,10 +2372,28 @@ I would presume that's the case, but it's a very highly guarded facility. I've n
 I get the picture.
 
 [02:16:59] Peter Davenport:  
-So this object was seen up 20 miles north of Seattle, going south southwest, hovering above our assets. Yeah. Headed directly towards Bangor submarine base. The next report we got is from Bangor Submarine Base.
+So this object was seen up 20 miles north of Seattle, going south southwest.
+
+[02:17:05] Art Bell:  
+Hovering above our assets.
+
+[02:17:07] Peter Davenport:  
+Yeah. Headed directly towards Bangor submarine base.
+
+[02:17:12] Art Bell:  
+Uh-huh.
+
+[02:17:13] Peter Davenport:  
+The next report we got is from Bangor Submarine Base.
 
 [02:17:15] Art Bell:  
-All right, hold that report until after the break. Yep. Thank you very much, Peter Davenport. A very, very good investigation. Well, what do you think they might want with our assets? That's pretty curious stuff, huh? Headed toward the bottom of the hour, the top of the hour tonight with big news from the Vatican. Is Father Malachi Martin? It is going to be one whale of a week. Stay right where you are. Incredible unfolding story of something that flew north to south, then did some jogs and stops, and cruised right over our assets at the Bangor submarine base. Peter,
+All right, hold that report until after the break.
+
+[02:17:18] Peter Davenport:  
+Yep.
+
+[02:17:19] Art Bell:  
+Thank you very much, Peter Davenport. A very, very good investigation. Well, what do you think they might want with our assets? That's pretty curious stuff, huh? Headed toward the bottom of the hour, the top of the hour tonight with big news from the Vatican. Is Father Malachi Martin? It is going to be one whale of a week. Stay right where you are. Incredible unfolding story of something that flew north to south, then did some jogs and stops, and cruised right over our assets at the Bangor submarine base. Peter,
 
 [02:18:09] Peter Davenport:  
 Yeah, it's a fascinating story.
@@ -2474,7 +2498,13 @@ And this was a big one. This gentleman described it as approximately half the di
 Certainly is.
 
 [02:21:35] Peter Davenport:  
-And one significant thing: nobody has reported any sound whatsoever. There was no sonic boom, which is characteristic of a meteor in most or not most circumstances, but in circumstances in which the object was seen to apparently come as close to the ground as this one was, one is apt to hear sonic booms. And the first cut I played from about 20 miles north of Seattle had the object below solid overcast, and that was at a measured 5,000 feet above ground level. I think it is.
+And one significant thing: nobody has reported any sound whatsoever. There was no sonic boom, which is characteristic of a meteor in most or not most circumstances, but in circumstances in which the object was seen to apparently come as close to the ground as this one was, one is apt to hear sonic booms. And the first cut I played from about 20 miles north of Seattle had the object below solid overcast,
+
+[02:22:10] Art Bell:  
+Yeah.
+
+[02:22:10] Peter Davenport:  
+and that was at a measured 5,000 feet above ground level. I think it is.
 
 [02:22:15] Art Bell:  
 At the speeds you're talking about, windows should have been broken down across the state.

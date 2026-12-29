@@ -608,7 +608,7 @@ It's not unreasonable because Scott, have you followed the way the Ebola virus o
 It certainly is. It also has apparently a little refractory period of its own.
 
 [00:54:20] Art Bell:  
-Exactly, and one can only imagine that it sits there and it waits for some contact by humans, or it becomes active in its own way at a certain point. We have no way of knowing about Ebola and why it comes and why it goes any more than we do the chyphocabra.
+Exactly, and one can only imagine that it sits there and it waits for some contact by humans, or it becomes active in its own way at a certain point. We have no way of knowing about Ebola and why it comes and why it goes any more than we do the chupacabra.
 
 [00:54:41] Scott Corrales:  
 And I think you can also it does point to the cyclical nature. I said, we go back to the Moca Vampire, how it appeared, how then it disappeared. We have Chupacabras now in the mid '90s. Perhaps in the 2016s or thereabouts, we're going to get another major outbreak of sightings. If it does seem to follow this pattern, it certainly animal mutilations at large. I know that Linda Moulton Howe has written about this at length. Do follow a cyclical pattern over the decades, outbursts throughout the world, repeating themselves in different countries, as if following a rotation of some sort.

@@ -140,7 +140,13 @@ Where I had Q clearance, civilian, you know, top secret clearance. So and they r
 Sure.
 
 [00:18:50] Bob Lazar:  
-And so in the meantime, I was given busy, essentially busy work to do, or at least that's how it rang in my mind. And this is typical too at Los Alamos. You know, if you're initially hired there before your clearance goes through, sometimes you know obtaining Q clearance can take up to 13 months. So they don't just have you sit at home. You'll you know before you go to work at the lab, sit around and work on alarm systems or something like that. Doesn't you know something usually below your potential, but something to keep you busy.
+And so in the meantime, I was given busy, essentially busy work to do, or at least that's how it rang in my mind. And this is typical too at Los Alamos. You know, if you're initially hired there before your clearance goes through, sometimes you know obtaining Q clearance can take up to 13 months. So they don't just have you sit at home. You'll you know before you go to work at the lab, sit around and work on alarm systems or something like that. Doesn't you know something usually below your potential, but
+
+[00:19:21] Art Bell:  
+No, no, no.
+
+[00:19:21] Bob Lazar:  
+something to keep you busy.
 
 [00:19:22] Art Bell:  
 That rings true. I was in the Air Force. They did that to us all the time.
@@ -683,16 +689,16 @@ Remember that? Right. Right. Was that there after I had left the project?
 No, you were still in the project.
 
 [01:05:13] Bob Lazar:  
-That was right after that. Right after
+That was right after that.
 
 [01:05:14] Gene Huff:  
-They did these tests and gave him a shot,
+Right after they did these tests and gave him a shot and had him
 
 [01:05:16] Bob Lazar:  
 You know, it's kind of surprising. I forget that.
 
 [01:05:18] Gene Huff:  
-Think a strange substance, and all I remember is that you were at a Toyota dealer or something like that. And he was in such pain; his kidneys hurt so bad he thought he was going to die. And to that point, Bob had never had any health problems or had never had any sedatives or painkillers. And the doctor gave Bob a shot of Demerol. Demerol. And I called him, and he was floating on cloud nine and wasn't even coherent. And I came to his house to see what was wrong. And then he was literally high from a painkiller they gave him just so he could stand the pain in his kidneys. So whatever went through his system certainly stuck there.
+drink a strange substance, and all I remember is that you were at a Toyota dealer or something like that. And he was in such pain; his kidneys hurt so bad he thought he was going to die. And to that point, Bob had never had any health problems or had never had any sedatives or painkillers. And the doctor gave Bob a shot of Demerol. Demerol. And I called him, and he was floating on cloud nine and wasn't even coherent. And I came to his house to see what was wrong. And then he was literally high from a painkiller they gave him just so he could stand the pain in his kidneys. So whatever went through his system certainly stuck there.
 
 [01:05:58] Bob Lazar:  
 Yeah, so there was an adverse reaction to something.

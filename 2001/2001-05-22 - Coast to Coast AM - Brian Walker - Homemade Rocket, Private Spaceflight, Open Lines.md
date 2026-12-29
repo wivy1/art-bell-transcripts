@@ -434,7 +434,13 @@ Washington, Kentucky. All right.
 Lexington, Kentucky.
 
 [00:36:37] Art Bell:  
-Lexington. All right. Yes, sir. Capital. It's pretty bad connection we've got here.
+Lexington. All right.
+
+[00:36:38] Caller 5:  
+Yes, sir. Capital.
+
+[00:36:39] Art Bell:  
+It's pretty, pretty bad connection we've got here.
 
 [00:36:41] Caller 5:  
 Okay. Sorry, I'm on a cell phone. I'll make it as brief as I can. I have a question about time travel. I lived in Texas down around San Antonio about eight years ago, and they were trying to come up with this big super accelerator thing.
@@ -1165,8 +1171,8 @@ What did you do? Pay the Russians?
 [01:23:01] Brian Walker:  
 Yeah, you can go over there and you can do almost anything now there. Last year, I went over and spent a week at the cosmonaut training facility, and actually spent a week training with the cosmonauts.
 
-[01:23:12] Art Bell:  
-Really? Really?
+[01:23:10] Art Bell:  
+Really? Really? Really?
 
 [01:23:13] Brian Walker:  
 Oh yeah, I went and spent. Let's see.
@@ -1898,10 +1904,10 @@ Yeah.
 So I've been experimenting on building my own tank, and I think if you scroll down one picture below that, are you on the second page?
 
 [02:03:00] Art Bell:  
-I am. Yes. Okay.
+I am. Yes. Uh-huh.
 
 [02:03:00] Brian Walker:  
-All right. I'm still on the- My computer did something bad during the break, and I had to reboot it.
+Okay. All right. I'm still on the- My computer did something bad during the break, and I had to reboot it.
 
 [02:03:07] Art Bell:  
 The blue screen of-
@@ -2786,16 +2792,28 @@ Okay, stay good and close to the phone for me. We're having some oh connection t
 Okay,
 
 [02:40:44] Art Bell:  
-East of the Rockies, you're on the air with Brian. Hello, Rockies. Hello. Hello. Yes, hello. You're on the air.
+East of the Rockies, you're on the air with Brian. Hello, Rockies. Hello.
+
+[02:40:49] Caller 13:  
+Hello.
+
+[02:40:50] Art Bell:  
+Yes, hello. You're on the air.
 
 [02:40:51] Caller 13:  
 Hello.
 
 [02:40:53] Art Bell:  
-Going once. East to the Rockies. Going twice. Hello. Yes, speak. Yes.
+Going once. East of the Rockies. Going twice.
+
+[02:40:57] Caller 13:  
+Hello.
+
+[02:40:58] Art Bell:  
+Yes, speak, speak now.
 
 [02:40:58] Caller 13:  
-Quick question. What is he going to use for a guidance system, and is he going to hand fly it?
+Yes, quick question. What is he going to use for a guidance system, and is he going to hand fly it?
 
 [02:41:05] Art Bell:  
 Ah, okay.
@@ -3062,19 +3080,22 @@ What month and year was that?
 That was- It appeared in February 1989 with the revival of the Piper Cub on the cover.
 
 [02:56:02] Brian Walker:  
-Okay, February '89.
+Okay, February- February '89.
 
 [02:56:04] Caller 15 (Bill):  
-Yes. Okay.
+Yes.
 
 [02:56:04] Brian Walker:  
-Well, I have archives of all those magazines.
+Okay, well, I-I have archives of all those magazines.
 
 [02:56:07] Caller 15 (Bill):  
 Okay. Just another thing I wanted to say too, since I'm into science fiction a lot, having done these projects over the years, I don't know if this is accidental or a subliminal thing. Are you aware how much your ship that I've looked at on the internet bears a resemblance to Zefram Cochrane's first warp ship in the Star Trek mythology?
 
 [02:56:25] Brian Walker:  
 No, I'm not. But it's weird because someone else just emailed me saying that exact same thing about the spaceship from Space: 1999.
+
+[02:56:31] Art Bell:  
+Huh.
 
 [02:56:32] Caller 15 (Bill):  
 Oh, really? Yeah, those pods in Space: 1999.
@@ -3356,7 +3377,19 @@ But you know what? And it's-I just reached up. My computer went into hibernate b
 Yeah. West of the Rockies, you're on the air with Brian Walker. Good morning.
 
 [03:11:37] Caller 19:  
-Hello. Hello. Oh, Mr. Bell. Yes. Well, first of all, God bless you, sir. I have to inform you all of the years that you've been kind to me and allow me to speak on your show. Been so courteous to me. I thank you for all of that, sir.
+Hello.
+
+[03:11:38] Art Bell:  
+Hello.
+
+[03:11:39] Caller 19:  
+Oh, Mr. Bell.
+
+[03:11:40] Art Bell:  
+Yes.
+
+[03:11:41] Caller 19:  
+Well, first of all, God bless you, sir. I have to inform you all of the years that you've been kind to me and allow me to speak on your show. Been so courteous to me. I thank you for all of that, sir.
 
 [03:11:51] Art Bell:  
 And you're very welcome.
@@ -3488,7 +3521,13 @@ Yes.
 About three blocks from the ocean.
 
 [03:19:30] Art Bell:  
-Oh yes. Ah, well, we had a- we- let's put that. Naive in what way?
+Oh yes.
+
+[03:19:31] Caller 20 (Isometria):  
+Ah, well, we had a- we- um, I'm supposed to ask-
+
+[03:19:34] Art Bell:  
+Naive in what way?
 
 [03:19:35] Caller 20 (Isometria):  
 Well, why don't they want us to go into space? Duh, because they own space in their minds, and they have the plans to completely control everything, and of course they don't want us to be able to go into space, but I pray that this is the beginning of it, and I'm so, you know.

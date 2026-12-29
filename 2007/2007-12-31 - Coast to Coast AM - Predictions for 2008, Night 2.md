@@ -1041,10 +1041,22 @@ So, but anymore, can we believe and trust in it all? And I love you. I love you 
 Thank you so very much, and take care. And I kind of agree with this last prediction. I don't know that it's going to be tuberculosis, a resistant form of TB or whatever, but I do think some new germ, some new little thing, perhaps the bird flu? God, I hope not. Going to be doing a show on that, incidentally. Is inevitably going to sweep across the population with the very serious results. Very, very worried about that, and I think it's really population. Okay, let's go west of the Rockies. You're on the air. Good morning.
 
 [00:52:57] Caller 21 (Albert):  
-Hi. Good morning. I before I make my prediction. Oh, my name's Albert. I'm in Northern California. I wanted to ask: Are you going to be on the webcam tonight? I like the baby. She's cute.
+Hi. Good morning. I before I make my prediction. Oh, my name's Albert. I'm in Northern California.
+
+[00:53:04] Art Bell:  
+Okay.
+
+[00:53:04] Caller 21 (Albert):  
+I wanted to ask: Are you going to be on the webcam tonight?
+
+[00:53:08] Art Bell:  
+Um-
+
+[00:53:08] Caller 21 (Albert):  
+I like the baby. She's cute.
 
 [00:53:09] Art Bell:  
-Well. Yeah, I've got my baby up there. I don't know. We'll see.
+Well, yeah, I've got my baby up there. I don't know. We'll see.
 
 [00:53:13] Caller 21 (Albert):  
 Okay. I just have a quick one. I just want to say I predict that the Reverend Billy Graham will die of probably of natural causes.
@@ -1188,13 +1200,7 @@ You didn't see-
 They were engaged, and they were going to get married.
 
 [00:57:27] Art Bell:  
-So you didn't see George down on one knee, looking up lovingly toward Linda? Okay, well, we'll leave it at that.
-
-[00:57:34] Caller 23 (Jeff):  
-All right.
-
-[00:57:34] Art Bell:  
-Very, very interesting prediction number 79.
+So you didn't see George down on one knee, looking up lovingly toward Linda? Okay, well, we'll leave it at that. All right. Very, very interesting prediction number 79.
 
 [00:57:38] Caller 23 (Jeff):  
 Okay, Art. God bless.
@@ -1878,7 +1884,13 @@ Oh, yes.
 I had virtually the same thought under the same circumstances.
 
 [01:35:49] Art Bell:  
-So you think George and Linda Moulton Howe?
+So you think-
+
+[01:35:49] Caller 38 (Sierra):  
+About a year ago.
+
+[01:35:50] Art Bell:  
+You, you think George and Linda Moulton Howe?
 
 [01:35:53] Caller 38 (Sierra):  
 No, no, not her specifically, but same thing. I was falling asleep during a show, and as a matter of fact, he wasn't even- he was interviewing a man, and I just kind of woke up with this very strong idea that George was going to be engaging in a relationship with a female author that he has on the show frequently, and it, you know, would take an interesting turn that he wasn't expecting.

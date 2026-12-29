@@ -427,9 +427,6 @@ Well, I think yeah. Some of the people that worked for the remote viewing have b
 [00:36:41] Art Bell:  
 All right, east of the Rockies, you're on the air with both of my guests, Sheila Ostrander and Lynn Schroeder. Hi.
 
-[00:36:48] Art Bell:  
-Hi.
-
 [00:36:49] Caller 2 (Jack):  
 Hello, Art, and to your guests. My name is Jack. I'm in Florida.
 
@@ -476,10 +473,7 @@ Yeah, people. And I can imagine that, frankly, would be the aim of the Russians 
 Well, he did work at one of the institutes.
 
 [00:42:32] Art Bell:  
-More than it would be to create. Although they certainly are artists over there. West of the Rockies, you are on the air with my two guests, Sheila Ostrander and Lynn Schroeder.
-
-[00:42:44] Art Bell:  
-Hi.
+More than it would be to create. Although they certainly are artists over there. West of the Rockies, you are on the air with my two guests, Sheila Ostrander and Lynn Schroeder. Hi.
 
 [00:42:44] Caller 3:  
 Hi.

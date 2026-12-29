@@ -331,7 +331,7 @@ No. I'm not calling anybody a liar.
 Nor am I calling him a liar.
 
 [00:42:11] Art Bell:  
-Yes, I know he's spoken about many things like that, Stanton. But in terms of his memory of walking on the moon, uh huh, he doesn't.
+Yes, I know he's spoken about many things like that, Stanton. But in terms of his memory of walking on the moon, uh-uh, he doesn't.
 
 [00:42:21] Jay Weidner:  
 And another point I would put forth is on YouTube is the press conference for the Apollo 11 astronauts after they got back.
@@ -511,7 +511,13 @@ Yeah, the very low quality video stuff. Yeah.
 Yeah. So we agree it was low quality. I mean, after all, it was in the '60s and early '70s, and could we do better now? For example,
 
 [01:00:06] Jay Weidner:  
-Oh yeah, much better. That's the thing is that's why it's so irritating that they erased the original tapes because what we're looking at is second generation. And if I could get my hands on the first generation, then I can maybe prove that they did go even. But I don't have that proof now.
+Oh yeah, much better. That's the thing is that's why it's so irritating that they erased the original tapes because what we're looking at is second, third, fourth generation.
+
+[01:00:16] Stanton Friedman:  
+I agree with that!
+
+[01:00:18] Jay Weidner:  
+And if I could get my hands on the first generation, then I can maybe prove that they did go even. But I don't have that proof now.
 
 [01:00:25] Art Bell:  
 I just, in my mind, I cannot picture anybody, you know, who's got their hands on the moon landing film, going, you know, we don't need this anymore. Yeah, toss this one and toss this one. We need to clean this place out and toss that one. Mankind's greatest achievement, and they throw it away.
@@ -621,10 +627,22 @@ I no, I didn't say that. Again, let me give you an example of something I did th
 A second in my book, there is a picture of me with my hand on the Apollo 12 command module. I spoke to the NASA people there in Southern California, and they took me on a tour and took my picture with the command module and stuff. Strangely enough, they didn't want the North American Rockwell people to come to the presentation; only the NASA people. Don't ask me to explain that because I don't have an explanation for it. But and the point was that I they were very interested on the one hand, and on the other hand, who knew what the real stuff going on was, and I didn't.
 
 [01:12:13] Art Bell:  
-Well, all right. Again, we're closer to it. We're agreeing in more agreement than disagreement. Do you both believe it is possible? This is a straight out question that from the crash at Roswell, we built something that could take us to the moon and back real quick, not using.
+Well, all right. Again, we're closer to it. We're agreeing in more agreement than disagreement. Do you both believe it is possible? This is a straight out question that from the crash at Roswell, we built something that could take us to the moon and back real quick, not using-
+
+[01:12:32] Stanton Friedman:  
+No, I don't believe that.
+
+[01:12:33] Art Bell:  
+No?
 
 [01:12:34] Jay Weidner:  
-No, I believe that. No, I believe that. If that, in combination with what else we had, yes, not that alone though, but in combination with the other technologies that we had discovered and also developed. Don't forget, Hitler was not just financing these guys to create exotic technologies. He was also sending expeditions into Tibet, into Northern Africa, into Peru, looking for ancient advanced technologies. He admitted it, and these expeditions were run by the SS, the occult division of the SS. So he was making a major plan to try to recover as much of the past as possible and apply it. And when you take that and then you add the Roswell stuff, 1947. Hey, by 1955, you could be really far advanced, especially with the backing of the United States, which was the richest country on earth.
+I believe-
+
+[01:12:35] Stanton Friedman:  
+No, I don't believe that.
+
+[01:12:35] Jay Weidner:  
+I believe that if that, in combination with what else we had, yes, not that alone though, but in combination with the other technologies that we had discovered and also developed. Don't forget, Hitler was not just financing these guys to create exotic technologies. He was also sending expeditions into Tibet, into Northern Africa, into Peru, looking for ancient advanced technologies. He admitted it, and these expeditions were run by the SS, the occult division of the SS. So he was making a major plan to try to recover as much of the past as possible and apply it. And when you take that and then you add the Roswell stuff, 1947. Hey, by 1955, you could be really far advanced, especially with the backing of the United States, which was the richest country on earth.
 
 [01:13:33] Stanton Friedman:  
 Well, one of the problems here is that if you gave the smartest people on the planet a cheap digital wristwatch, say $25 wristwatch, back in the '30s, he would know it was a watch, and he'd know there's a battery there, but he had no way to examine the chip,

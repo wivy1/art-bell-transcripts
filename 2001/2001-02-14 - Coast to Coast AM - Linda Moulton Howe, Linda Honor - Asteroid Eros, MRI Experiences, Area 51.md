@@ -1814,10 +1814,10 @@ Yes, I believe all of that is true. So you can imagine what a size of the one yo
 I'll sure do that.
 
 [02:54:44] Art Bell:  
-All right, thank you very much, and take care. West of the Rockies, you're on the air.
+All right, thank you very much, and take care. West of the Rockies, you're on the air. Hi.
 
-[02:54:47] Caller 12 (Holly):  
-Hi. Hi. I have an interesting story. I've been used, my name's Holly, and I'm over here by the volcano. I called the other night and mentioned the rapture.
+[02:54:48] Caller 12 (Holly):  
+Hi. I have an interesting story. I've been used, my name's Holly, and I'm over here by the volcano. I called the other night and mentioned the rapture.
 
 [02:54:56] Art Bell:  
 Holly, you're by the volcano in Hawaii, right?
@@ -2258,10 +2258,10 @@ No, my back still hurts though.
 Oh, I see.
 
 [03:24:53] Art Bell:  
-My MRI, sir - thank you very much - was my back. So I suppose they were not irradiating my head. Now I've had some pretty abnormally normal experiences with my backs, but nothing paranormal. East of the Rockies, you're on the air.
+My MRI, sir - thank you very much - was my back. So I suppose they were not irradiating my head. Now I've had some pretty abnormally normal experiences with my backs, but nothing paranormal. East of the Rockies, you're on the air. Hi.
 
-[03:25:12] Caller 16:  
-Hi. Hi.
+[03:25:13] Caller 16:  
+Hi.
 
 [03:25:14] Art Bell:  
 Hello.

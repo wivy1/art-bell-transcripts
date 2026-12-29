@@ -1017,8 +1017,11 @@ No, but the casinos might toss them out after a while. I don't know, but I, you 
 [01:08:27] Caller 4 (Ken):  
 Just one last comment: the CIA has used it in remote viewing, so I know that some of it's proven, some of it's not. But I appreciate all those answers, and it was really good talking to you. And keep up the good work.
 
-[01:08:40] Art Bell:  
-All right, Ken. Thanks. All right, thank you, thank you, Seth. Hold on, we are at this nice longer bottom of the hour break.
+[01:08:40] Seth Shostak:  
+All right, Ken. Thanks.
+
+[01:08:42] Art Bell:  
+All right, thank you, thank you, Seth. Hold on, we are at this nice longer bottom of the hour break.
 
 [01:08:49] Leo Ashcraft:  
 For Dark Matter News. I'm Leo Ashcraft. Authorities say Tony Lara, known for appearing on the Discovery Channel's Deadliest Catch, died Saturday morning in Sturgis, South Dakota. According to the Associated Press, Lara, age 50, died early Saturday morning at a private residence in Sturgis. The Meade County Sheriff is currently awaiting an autopsy result. He said currently it appeared that Lara had died of a heart attack. Has the Curiosity rover found wheels on Mars and evidence of an ancient civilization on the surface of Mars? Many ufologists seem to think so. Is this object in fact the ultimate proof that life existed on the surface of our neighbor planet in the distant past? Are these the remains of an ancient civilization? It's nothing new to come across images like this from Mars lately. In this latest image beamed back by NASA's rover exploring the red planet, we clearly see what appear to be wheels on the surface of the red planet. But hold on a minute. How's that possible? The Martian crab-like creature, the pyramid, the helmet, squirrel, cube, and now axle wheels on Mars. Let's take a minute here. Are all these objects the result of pareidolia, or are we not being told something? Has Curiosity discovered the remains of an ancient Martian vehicle on the red planet? It is possible, according to many UFO hunters, who claim that Mars was inhabited in the distant past. Decide for yourself. Check out the Mars rover photos at `darkmatternews.com`.

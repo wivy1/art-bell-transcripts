@@ -93,10 +93,10 @@ Just regular, huh?
 But see, the thing was, is the night before that, I had this weird dream, and there were these white creatures hanging around me, and kind of I have flashpoints to that car, and that's what just totally startled me about it.
 
 [00:15:49] Art Bell:  
-White creatures hanging on
+White creatures hanging around you?
 
 [00:15:51] Caller 1:  
-Your own. But that was only in a dream. I woke up, and the next day I did everything just fine. And then, as I was driving down the road, it's kind of like a déjà vu. All of a sudden, I hear myself over that radio.
+White creatures. But that was only in a dream. I woke up, and the next day I did everything just fine. And then, as I was driving down the road, it's kind of like a déjà vu. All of a sudden, I hear myself over that radio.
 
 [00:16:05] Art Bell:  
 There you were. Well, it happens to me all the time. Although in my case, I'm usually listening to a show that I just did a few hours earlier. Now, taking what you said seriously, I would discard the alien aspect, probably, of what you just said, and imagine a more earthly reason for what happened to you. But hearing your own voice on the radio, AM or FM, is always a very bad sign. First-time caller line. You are on the air. Cheerio.
@@ -655,10 +655,10 @@ While I abhor the erosion of the Fourth Amendment, believe me, as much as anybod
 Well, my focus has always been that these things should be handled at the border of America. In other words, you should not be able to walk across the border of America or bring in all the amount of drugs and dope, and allow these huge containers to come off these ships without any inspection at all. I mean, we really need to focus on the borders. And you know, once the borders have been breached and these people are on the inside, I don't really know that you can stop an event. Most of the times, you're going to be trailing the event, so I really think the borders are the key.
 
 [00:57:04] Art Bell:  
-Yeah, maybe. There are awfully big borders, both to the seaside and to the land sides. It's just immense, absolutely immense.
+Yeah, maybe. There are awfully big borders, both to the seaside and to the land sides. It's just immense, absolutely immense. So I don't know.
 
 [00:57:18] Roger Tolces:  
-So we've got some very impressive electronic systems these days. You know, we've got very impressive electronic underground sensors. We've got all kinds of video, sophisticated video surveillance gear. We've got satellites. I mean, they can see human body heat from long distances away with these heat sensing devices. So it's not like you can't pick these people up. And of course, you know, heck, if you can track almost every individual in America's bank account, you know, that know your customer thing that they were trying to put through as well.
+Well, we've got some very impressive electronic systems these days. You know, we've got very impressive electronic underground sensors. We've got all kinds of video, sophisticated video surveillance gear. We've got satellites. I mean, they can see human body heat from long distances away with these heat sensing devices. So it's not like you can't pick these people up. And of course, you know, heck, if you can track almost every individual in America's bank account, you know, that know your customer thing that they were trying to put through as well.
 
 [00:57:49] Art Bell:  
 Yes.
