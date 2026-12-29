@@ -1081,13 +1081,13 @@ This Clinton, there hasn't made any sense since he's been in office.
 Well, that's a different argument.
 
 [01:20:16] Caller 16:  
-I
+Uh.
 
 [01:20:16] Art Bell:  
-Think.
+I think.
 
 [01:20:17] Caller 16:  
-I don't.
+Well, hey, hey, I don't know.
 
 [01:20:17] Art Bell:  
 I hope. I will find out about it and we'll talk about it.

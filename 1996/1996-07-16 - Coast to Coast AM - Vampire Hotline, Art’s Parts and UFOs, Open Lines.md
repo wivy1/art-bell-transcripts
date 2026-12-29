@@ -142,10 +142,16 @@ And he was looking at us.
 Yes.
 
 [00:35:55] Caller 3 (Steve):  
-And I sat there, and I was joking with him, saying, you know, it's not a good thing when a crow is sitting there just staring at you because it just sat there and stared at us. Mm-hmm. And
+And I sat there, and I was joking with him, saying, you know, it's not a good thing when a crow is sitting there just staring at you because it just sat there and stared at us.
+
+[00:36:01] Art Bell:  
+Mm-hmm.
+
+[00:36:02] Caller 3 (Steve):  
+And, um-
 
 [00:36:03] Art Bell:  
-Well, it's it. That's bad enough. But if they begin to sneer at you, that's really bad.
+Well, it's, it's, it- That's bad enough. But if they begin to sneer at you, that's really bad.
 
 [00:36:09] Caller 3 (Steve):  
 Well, this crow just had a blank look on its face. This this face. So he was looking at it too, and we're joking around. Yeah. And then the thing just vanished in thin air, right in front of us. We didn't look away and turn back, and it was gone. It just both disappeared. It just disappeared as we're both looking at it, and we just kind of both looked at each other and.
@@ -289,10 +295,10 @@ Yeah. No, something like that. I mean, who knows? No, I know of what you speak. 
 Yeah, that's what I was thinking too. If it's some drug traffickers or some nuts out there like that, but it just seemed real weird to me. I come across that, and I'm like, what in the world is this?
 
 [00:39:34] Art Bell:  
-There's a lot of weird stuff up there, boy. There's a lot
+There's a lot of weird stuff up there, boy, I'll tell you.
 
-[00:39:37] Caller 5 (Scott):  
-Of weird stuff everywhere, Art.
+[00:39:36] Caller 5 (Scott):  
+There's a lot of weird stuff everywhere, Art.
 
 [00:39:38] Art Bell:  
 Yes, sir. Thank you very much. He's he's making a very good, but short wave is really, really neat, and you really need to get into it. If you're not listening to shortwave, you need to. You can hear these weird little political stations down in Central America, and they transmit horrendously libelous stuff. Of course, they do it from the sanctity of hiding. They string up antennas and do their transmitting, and then scurry away later, and they go to different locations. And so it's kind of fun to listen to. There's a lot of pirates up there and stuff like that. Then international broadcasting itself is very interesting. Shortwave is a blast. East of the Rockies, you're on the air. Hello.
@@ -1402,10 +1408,10 @@ Yeah.
 Now we've had a number of laser stories. There is a confirmed story in California last few days of a sheriff and a driver of one of the big eighteen-wheelers that got hit with a laser, retinal damage and burns.
 
 [01:38:34] Caller 17 (Steve):  
-Yeah, I heard that the other night on your show. The hell's going
+Yeah, I heard that the other night on your show.
 
 [01:38:36] Art Bell:  
-On?
+The hell's going on?
 
 [01:38:37] Caller 17 (Steve):  
 I don't know.
@@ -3070,13 +3076,10 @@ That's correct. Are are you still there?
 Well,
 
 [02:41:18] Caller 38:  
-I heard a click. That's
+I heard a click. That's why I wondered.
 
 [02:41:20] Art Bell:  
-What I
-
-[02:41:20] Caller 38:  
-Wondered.
+Really?
 
 [02:41:21] Art Bell:  
 Well, it probably tapped.

@@ -752,7 +752,13 @@ Well, yeah, yes, but no. Let's just stay with this for a moment. So, is it your 
 Certainly, I generally think uncommon. Certainly, advanced life, anyway, and that just leads me to feel more how precious the our planet is itself.
 
 [01:15:26] Art Bell:  
-Why do you feel that way? Why do you feel? Why do you feel life is uncommon? Yes,
+Why do you feel that way? Why do you feel-
+
+[01:15:29] Richard Massey:  
+Why do I feel that life is un-
+
+[01:15:30] Art Bell:  
+Why do you feel life is uncommon? Yes.
 
 [01:15:33] Richard Massey:  
 Just because we would have already seen it if it were advanced. It would take again a blink of an eye to explore the galaxy, and they would have run into us by now.

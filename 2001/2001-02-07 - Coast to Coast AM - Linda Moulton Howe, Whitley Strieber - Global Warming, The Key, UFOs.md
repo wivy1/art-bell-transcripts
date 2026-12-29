@@ -203,10 +203,7 @@ Right, buoy's down.
 Buoy's down, exactly.
 
 [00:27:49] Whitley Strieber:  
-Then we take the temperature in Barrow, Alaska, which is very far.
-
-[00:27:55] Whitley Strieber:  
-It's 18 degrees right now. Very, very, very high for this season. It's been rising for this season steadily.
+Then we take the temperature in Barrow, Alaska, which is very far, and by the way, is 18 degrees right now. Very, very, very high for this season. It's been rising for this season steadily.
 
 [00:28:03] Art Bell:  
 I know.

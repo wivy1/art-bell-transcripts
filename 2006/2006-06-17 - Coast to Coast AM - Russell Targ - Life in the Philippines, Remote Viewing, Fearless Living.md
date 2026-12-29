@@ -299,10 +299,10 @@ It allows us to move into time when we quiet our minds.
 Uh-huh.
 
 [00:39:22] Russell Targ:  
-So, for example, the thing that most excites me at the moment is that we've been able to organize a conference on retrocausality, how the future affects the past, or how you're able to know the future. And this is going to be sponsored by the American Association for the Advancement of Science at San Diego University next week. So, be scientists, mainly physicists from all over the world, investigating how you're able to move your consciousness into the future, and I think that it'll shed a lot of light on the extent to which we don't understand time at all. But I have no.
+So, for example, the thing that most excites me at the moment is that we've been able to organize a conference on retrocausality, how the future affects the past, or how you're able to know the future. And this is going to be sponsored by the American Association for the Advancement of Science at San Diego University next week. So, be scientists, mainly physicists from all over the world, investigating how you're able to move your consciousness into the future, and I think that it'll show a lot of light on the extent to which we don't understand time at all. But I have no.
 
 [00:39:59] Art Bell:  
-So you're convinced then that we can move our consciousness into the future?
+Right. So you are, you're convinced then that we can move our consciousness into the future?
 
 [00:40:04] Russell Targ:  
 I am absolutely convinced. We have a lot of data from our work with the government, where we were asked to forecast what the Russians or what the Chinese would do a few days in the future, and I'm familiar with it from my own work, where we're forecasting changes in the silver commodity market, and we did that quite successfully, as a number of people are doing right now. So there's no doubt that not only can the future be known, it is known, and we have the opportunity to expand our awareness to participate in that.

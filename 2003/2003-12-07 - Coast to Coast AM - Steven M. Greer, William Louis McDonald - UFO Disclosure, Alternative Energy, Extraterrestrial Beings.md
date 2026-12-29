@@ -716,10 +716,10 @@ Bill, I will say this: of the abductees that I've talked to, and that would be m
 Absolutely. What is happening, Art, is these species are dying, and again, I point out EBE-2. Look at the lack of genitalia.
 
 [01:24:49] Art Bell:  
-Well, look at
+Well, now-
 
 [01:24:51] William Louis McDonald:  
-The lack of genitalia. In fact,
+Look at the lack of genitalia. In fact, I don't-
 
 [01:24:53] Art Bell:  
 Obviously he's been eliminating his spam and just hasn't been.

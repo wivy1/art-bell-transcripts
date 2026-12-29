@@ -2416,10 +2416,10 @@ Yeah, I think it was a Minuteman actually from Vandenberg.
 Oh, was there any reason for that, or?
 
 [02:34:29] Art Bell:  
-Ah, well, they launch them all the time, sir. You know, for just
+Ah, well, they launch them all the time, sir. You know, for
 
 [02:34:32] Caller 32:  
-To make sure they're still working or something.
+Oh, just to make sure they're still working or something?
 
 [02:34:34] Art Bell:  
 Well, to put satellites in orbit.
@@ -3780,7 +3780,13 @@ I've got you. Too bad they didn't include that in the news conference yesterday.
 Yeah.
 
 [03:29:16] Art Bell:  
-Would it fit right in? All right, sir. Thank you.
+Would have fit right in. All right, sir. Thank you.
+
+[03:29:19] Caller 56 (Brian):  
+Uh-huh.
+
+[03:29:23] Art Bell:  
+West of the Rockies, you're on the air. Hi.
 
 [03:29:24] Caller 57 (Sean):  
 Hi, how you doing? This is Sean calling from the Great Northwest, KOMO, KVI.

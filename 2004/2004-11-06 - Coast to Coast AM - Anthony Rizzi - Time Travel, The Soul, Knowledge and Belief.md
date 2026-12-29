@@ -443,7 +443,13 @@ And I hope that you will be able to do that tonight. I mean, some of the early s
 Time travel?
 
 [00:51:00] Art Bell:  
-Well, we'll get to time travel, but I mean, is there any way you can talk about this angular momentum problem, for example, in a way that the average
+Well, we'll get to time travel,
+
+[00:51:01] Anthony Rizzi:  
+Okay.
+
+[00:51:01] Art Bell:  
+But I mean, is there any way you can talk about this angular momentum problem, for example, in a way that the average
 
 [00:51:08] Anthony Rizzi:  
 Yeah, sure, sure.

@@ -3352,10 +3352,10 @@ You can eliminate them that way, but that is not the best way to do it. It's ver
 So then, what does a vampire hunter do?
 
 [02:38:06] Caller 29:  
-Normally, you take the head, the
+Normally, you take the head.
 
 [02:38:09] Art Bell:  
-Head,
+The head?
 
 [02:38:10] Caller 29:  
 Separated from the body, any way possible.
@@ -3367,10 +3367,10 @@ Uh huh.
 Then we bury them.
 
 [02:38:15] Art Bell:  
-That'd slow you down.
+That'd slow you up.
 
 [02:38:15] Caller 29:  
-By the feet.
+The head by the feet.
 
 [02:38:16] Art Bell:  
 I'm sorry.

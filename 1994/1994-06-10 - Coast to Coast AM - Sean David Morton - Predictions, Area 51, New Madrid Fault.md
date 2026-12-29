@@ -1741,7 +1741,7 @@ Who who by that uncanonized book, sir, was sealed up. I now I'm not a religious 
 He was the leader of the sons, the fallen sons of God. You're exactly right.
 
 [02:14:29] Caller 12:  
-Correct. Okay. Now now, do you see where I'm getting at here? I mean, the names are so close that it's somewhat scary. You know, and I just I'm wondering where, you know, all these names, and I see these names, and I read these publications, and they're one, two, three, four letters off of the classic demon names. You know, and you know, and I'm as not a religious man. I'm a Buddhist. But you know, Pat Robertson, these other folks are claiming it's a demonic situation.
+Correct. Okay. Now now, do you see where I'm getting at here? I mean, the names are so close that it's somewhat scary. You know, and I just I'm wondering where, you know, all these names, and I see these names, and I read these publications, and they're one, two, three, four letters off of the classic demon names. You know, and you know, and I'm-as I said, I'm not a religious man. I'm a Buddhist. But you know, Pat Robertson, these other folks are claiming it's a demonic situation.
 
 [02:15:11] Art Bell:  
 All right, good. Hold it there. A demonic situation, Sean. Some people would say that what you're saying and the source of what you're saying is demonic. What do you say to them?

@@ -1720,10 +1720,10 @@ We were spending $400 or $500 a month in bandwidth trying to put this stuff out 
 I believe it.
 
 [01:52:30] Brendan Cook:  
-I mean, that's $500. We just don't want
+I mean, that's $500 we just don't want to spend, but we did.
 
 [01:52:33] Art Bell:  
-To spend your own money, and you're also maintaining this non-profit, this sort of Spartan existence that you've cut out for yourself because you're not selling books and all the rest of it. I'm sure it's very tempting.
+Of your own money, and you're also maintaining this non-profit, this sort of Spartan existence that you've cut out for yourself because you're not selling books and all the rest of it. I'm sure it's very tempting.
 
 [01:52:46] Brendan Cook:  
 No, of course it's tempting. Without a doubt. I mean, in this you know the six, seven years now that we've had this going, I cannot count how many times people have approached us with, you know, will you sell me CDs of this?

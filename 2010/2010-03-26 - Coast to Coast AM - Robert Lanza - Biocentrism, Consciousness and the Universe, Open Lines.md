@@ -666,7 +666,13 @@ Thank you so much.
 Thank you for the call. Yes, yeah, those were the days of course in Las Vegas when all those lumps you saw out there in the desert-not all of them were just lumps. A lot of them contained bodies, and you know those were the days in Las Vegas where it was run in a different, oh, dare I say, more efficient way. I guess I-I really shouldn't dare to say that, but a lot of people know that's true. I mean, the mob ran Las Vegas, and it was-I guess I better be careful here-but it was run rather efficiently.
 
 [01:51:34] Art Bell:  
-East of the Rockies, you're on the air. Hello. Hello. Yes, sir.
+East of the Rockies, you're on the air. Hello. Hello.
+
+[01:51:38] Caller 5:  
+Hello. Is this-
+
+[01:51:39] Art Bell:  
+Yes, sir.
 
 [01:51:39] Caller 5:  
 Is it me?

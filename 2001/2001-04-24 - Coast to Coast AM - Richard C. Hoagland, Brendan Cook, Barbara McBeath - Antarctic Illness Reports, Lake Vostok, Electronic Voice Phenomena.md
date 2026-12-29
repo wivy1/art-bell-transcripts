@@ -17,7 +17,19 @@ It certainly is. We're about to update you with Richard C. Hoagland on what's go
 Absolutely. It just squares exactly what we were saying last night. This is so abnormal, so anomalous. Right. And when he thinks that they got the disease by somebody flying in, obviously any other contact other than the people at the base would give you, quote, "a disease" if we're talking about some kind of medical disease, an infectious pathogen which is being spread from person to person.
 
 [00:08:05] Art Bell:  
-Well, going back to the one thing that we were a little unsure about, at least I was yesterday. You know, the pillar of salt thing. Mm-hmm. We do have something. I sent you, I think, a critical email earlier today about the salts.
+Well, going back to the one thing that we were a little unsure about, at least I was yesterday. You know, the pillar of salt thing.
+
+[00:08:11] Richard C. Hoagland:  
+Mm-hmm.
+
+[00:08:12] Art Bell:  
+We do have something. I sent you, I think, a critical email earlier today.
+
+[00:08:16] Richard C. Hoagland:  
+Yes, you did.
+
+[00:08:17] Art Bell:  
+About the salts.
 
 [00:08:18] Richard C. Hoagland:  
 Yes, and I think this person is very much onto something, and I found something else tonight, which kind of coincides with it in a very surprising but confirmatory way. But before we get to that, let me give you a report, kind of live from New Zealand.

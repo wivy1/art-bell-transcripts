@@ -1211,7 +1211,7 @@ Yes.
 Did you hear tonight the report out of Moscow that the head of the Duma, the communist leadership, was saying that Yeltsin was pushing the country close to civil war?
 
 [01:07:31] Art Bell:  
-I absolutely did hear that. Yes. Okay. All right. You two, stay right there. Boy, the plot really thickens, doesn't it? That is true. That statement was made that Yeltsin is pushing the country, Russia, into civil war. That could happen. Well, boy, I'll tell you, we are really in the middle of something here. Vance Davis is here. Vance has a really strange background, say the least, including being in the NSA. He says. Richard quotes Vance as a source for the statement made last night about the missile that was fired. That is strange. I mean, you go look at a world map, folks. Look at Korea. Just find Korea on the map. It's not that hard if you have a globe in your house. And look very carefully at what they could have done versus what they did. North Korea could have fired this missile or missiles, depending on your point of view, directly south. You can see that on a map. They would have crossed nobody's territory. North Korea juts out from the south, so they could have fired it south into the ocean, but they didn't. They fired it or them East toward and over Japan. It would seem on the face of it to be a very poor decision. I mean, go look at the globe yourself or a map, and you'll see what I mean. Vance is saying he's got sources that remain in NSA that have told him all of this. We're about to let the audience ask questions, but we definitely do want to talk a little bit about Russia if Vance has information on Russia.
+I absolutely did hear that. Yes. Okay. All right. You two, stay right there. Boy, the plot really thickens, doesn't it? That is true. That statement was made that Yeltsin is pushing the country, Russia, into civil war. That could happen. I'm Art Bell. Well, boy, I'll tell you, we are really in the middle of something here. Vance Davis is here. Vance has a really strange background, say the least, including being in the NSA. He says. Richard quotes Vance as a source for the statement made last night about the missile that was fired. That is strange. I mean, you go look at a world map, folks. Look at Korea. Just find Korea on the map. It's not that hard if you have a globe in your house. And look very carefully at what they could have done versus what they did. North Korea could have fired this missile or missiles, depending on your point of view, directly south. You can see that on a map. They would have crossed nobody's territory. North Korea juts out from the south, so they could have fired it south into the ocean, but they didn't. They fired it or them East toward and over Japan. It would seem on the face of it to be a very poor decision. I mean, go look at the globe yourself or a map, and you'll see what I mean. Vance is saying he's got sources that remain in NSA that have told him all of this. We're about to let the audience ask questions, but we definitely do want to talk a little bit about Russia if Vance has information on Russia.
 
 And here they are again, Richard and Vance. And you want to say one more time, please, what you know about what's going on in Russia? I just got news on CNN that in fact the Duma has agreed to vote one more time. Soon, maybe as early as Friday, on Chernomyrdin. I don't think that he's going to get through. That's my take on it. Maybe the third time around, but maybe not at all. And what is you say? There's a general in Russia in league with Bin Laden, that hard little terrorist that we just tried to not kill when we bombed the hell out of where he was. Officially, we tried to not kill him. That's what they said. And that there's going to be a civil war in Russia. In fact, the Duma did say that Yeltsin was pushing the country towards civil war. And you're saying that is? Are you saying that's what's going to happen, Vance?
 
@@ -1543,7 +1543,13 @@ This obviously would be a question for Ed Dames, not Vance Davis.
 Yes, because I cannot answer that.
 
 [01:23:20] Art Bell:  
-I'm sorry. This whole spook stuff is really getting me down. I mean, who to believe? Even yourself. Am I being used? Are you being used? Is Richard being used?
+I'm sorry. This whole spook stuff is really getting me down. I mean, who to believe? Even yourself.
+
+[01:23:28] Vance Davis:  
+I totally agree.
+
+[01:23:28] Art Bell:  
+Am I being used? Are you being used? Is Richard being used?
 
 [01:23:32] Vance Davis:  
 I think all three of us are being used.
@@ -1707,8 +1713,14 @@ That means the Statue of Liberty. That is one implication. I believe, and Richar
 [01:29:09] Art Bell:  
 No, it wouldn't. It pisses off. Yeah. If anybody, if anybody's screwed with our Statue of Liberty, it wouldn't end freedom in the United States. It wouldn't change our government. It would piss us off, and we'd go after tooth and nail anybody who would do that. And the bombs would fall big time.
 
+[01:29:25] Vance Davis:  
+Well, let me give you an interesting-
+
+[01:29:26] Art Bell:  
+That's what would happen.
+
 [01:29:27] Vance Davis:  
-Let me give you an interesting play.
+Let me give you an interesting play, Art.
 
 [01:29:28] Art Bell:  
 Wouldn't bring down the country if they brought down the Statue of Liberty

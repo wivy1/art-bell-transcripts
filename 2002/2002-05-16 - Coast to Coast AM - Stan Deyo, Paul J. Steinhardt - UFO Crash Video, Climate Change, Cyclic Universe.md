@@ -635,10 +635,10 @@ What kind of energy are you speaking of?
 Pardon?
 
 [00:53:27] Art Bell:  
-What kind of energy are you speaking of that would-
+What kind of energy are you speaking of that, uh-
 
 [00:53:30] Paul J. Steinhardt:  
-Have this feature?
+That would have this feature?
 
 [00:53:31] Art Bell:  
 Yes, sir.

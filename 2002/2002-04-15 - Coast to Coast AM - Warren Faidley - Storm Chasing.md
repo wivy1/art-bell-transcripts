@@ -1361,7 +1361,7 @@ Yeah, there may be. Do you particularly chase? Are tornadoes your specialty, or 
 Well, I chase everything. I start in the winter with blizzards and work the way through the spring with tornadoes, and then lightning in the desert Southwest during the summer, late summer, and then of course hurricanes along the Gulf, the Atlantic, and occasionally down in Baja during the late fall. And then I usually get three or four months to relax and go through everything and do the marketing.
 
 [01:38:28] Art Bell:  
-May I ask you a question? I'm also weather nut, and when there's a hurricane, for example, I watch CNN like a lot of other people. And do you know some of the CNN correspondents by any chance? I would think you brush up against them occasionally.
+May I ask you a question? I'm also a weather nut, and when there's a hurricane, for example, I watch CNN like a lot of other people. And do you know some of the CNN correspondents by any chance? I would think you brush up against them occasionally.
 
 [01:38:46] Warren Faidley:  
 I have run into them.

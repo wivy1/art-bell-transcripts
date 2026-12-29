@@ -351,7 +351,13 @@ Funny feline.
 I just want to thank you on behalf of your cats for having me on the air tonight. I think they were the ones that really instrumented this.
 
 [00:41:33] Art Bell:  
-Oh, I couldn't agree more. Mm-hmm. I think so too. I've got so much to say about them, but I'll hold that. I want to know how it began for you. The very first inkling that came to you that you had an ability that perhaps others have not yet developed.
+Oh, I couldn't agree more.
+
+[00:41:35] Amelia Kinkade:  
+Mm-hmm.
+
+[00:41:36] Art Bell:  
+I think so too. I've got so much to say about them, but I'll hold that. I want to know how it began for you. The very first inkling that came to you that you had an ability that perhaps others have not yet developed.
 
 [00:41:50] Amelia Kinkade:  
 Well, the beauty of what I teach is that I absolutely know beyond the shadow of a doubt this is a learned skill. It's not a gift. It's a learned skill. It has to do with developing neuronets in the brain, as does any sort of talent. Where you might have had some God-given talent to begin with, but it's no different from learning to play the piano or learning to play the violin, learning to ski, learning to play football. I mean, all of those things have to do with neurophysiology and the way brain chemistry operates.

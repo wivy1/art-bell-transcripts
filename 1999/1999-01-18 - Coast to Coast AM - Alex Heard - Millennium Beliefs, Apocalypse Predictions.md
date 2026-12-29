@@ -673,7 +673,7 @@ And so he took it on himself to write up a patent application. And his idea in d
 Isn't that what Dr. White? No.
 
 [00:32:45] Alex Heard:  
-Right. Well, when he was researching it, you know, people hear that and they go, "Well, that's crazy. Why would anybody do anything like that?" Chet Fleming looked into it, and as you have already mentioned, found that there had been experiments in which dog heads had been severed and monkey heads had been severed, and White, who is
+Yeah, right. Well, when he was researching it, you know, people hear that and they go, "Well, that's crazy. Why would anybody do anything like that?" Chet Fleming looked into it, and as you have already mentioned, found that there had been experiments in which dog heads had been severed and monkey heads had been severed, and White, who is
 
 [00:33:08] Art Bell:  
 Transferred to other bodies and kept alive. I mean, in the case of Dr. White, it's pretty freaky stuff.

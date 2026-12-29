@@ -590,16 +590,22 @@ Yeah. How can he? I've asked the same questions, really. I have, and you get a w
 Okay, you're 100% right, and that's how I believe. And they bring up the argument. Well, I'm tired of the government lying to us. Well, that's what governments do. That's what they're for. I mean, they lie to us continually. But on this particular issue, they're correct.
 
 [01:19:34] Art Bell:  
-You pretty firmly believe that what you just laid out there as it was a litany of horrors to be sure is pretty much accurate, John. You really didn't put all the bad stuff in there, but
+You pretty firmly believe that what you just laid out there as it was a litany of horrors to be sure is pretty much accurate, John? You really think that-
 
-[01:19:48] John Lear:  
-No, that's essentially what it is.
+[01:19:44] John Lear:  
+Well, I didn't put all the bad stuff in there, but yeah-
+
+[01:19:48] Art Bell:  
+No?
+
+[01:19:49] John Lear:  
+That's essentially what it is.
 
 [01:19:51] Art Bell:  
-I thought you were going over the top a little with the human mutilations. Why?
+I thought you were going over the top a little with the human mutilations, and-
 
-[01:19:56] John Lear:  
-It's a fact. I mean, it happened.
+[01:19:55] John Lear:  
+Why? It's a fact. I mean, it happened.
 
 [01:19:57] Art Bell:  
 I hear these dark, quiet. Don't quote me, but there have been these things going on. Type conversations. People that I deal with who really do know what is going on have talked very quietly, John, about human mutilations, is just kind of almost at the whisper in your ear stage regarding human mutilations.

@@ -512,7 +512,13 @@ These things are proliferating all over the place.
 We're number twenty-eight.
 
 [00:37:40] Art Bell:  
-Number twenty? Are you really number twenty-eight? Yeah. Anyway, I'm glad to have you. Are you going to have a speaker?
+Number tw- Are you really number twenty-eight?
+
+[00:37:44] Caller 6 (Ron):  
+Yeah.
+
+[00:37:45] Art Bell:  
+Anyway, I'm glad to have you. Are you going to have a speaker?
 
 [00:37:48] Caller 6 (Ron):  
 Not yet, but here on one of your guests coming up, I'd like to get a hold of him, maybe.
@@ -896,7 +902,13 @@ All right, to give people an idea, now I have interviewed many times, Major Ed D
 I don't know. It's information I just don't. I cannot relate to. If it happened, it was information when I was not directly connected with the project, or it happened at some point later on. But I am not familiar with that incident.
 
 [01:14:07] Art Bell:  
-Okay, pass on that. All right. If I were a remote viewer, and you were my control, Dale. All right, what would be happening? Give me an example. I mean, you and I are in a room, and how would it work?
+Okay.
+
+[01:14:07] Dale Graff:  
+I have to pass on that.
+
+[01:14:09] Art Bell:  
+All right. If I were a remote viewer, and you were my control, Dale. All right, what would be happening? Give me an example. I mean, you and I are in a room, and how would it work?
 
 [01:14:24] Dale Graff:  
 All right. Well, first of all, we have to define how you begin the process. What is the objective? And I would assume that if you are wanting to do a remote viewing session, that there is some definition of the target.
@@ -1382,7 +1394,13 @@ Back now to Dale Graff, and Dale, I would like to describe an experiment I did a
 Right.
 
 [01:53:49] Art Bell:  
-I had, I'm going to guess, several hundred responses. Mm-hmm. But I know two things, Dale. One, my wife was here in the house with me, participating. We both felt incredibly observed. I guess is the right word. If you've ever had the feeling that people are watching you know, and you turn around, sure as hell, somebody's there watching you. Right. We had that times a thousand. I mean, it was like a million eyes roving around in the house. Now, maybe that was our psyche. Fine. Then the faxes began coming in, and people supplied me with drawings of what they thought this item was. Right now, here comes the scary part. The item was impossible to guess. It was a marble, a slab of marble, with a photograph or an etching of me, and there was a specific frame that this little piece of marble was sitting in that could not possibly have been guessed at in a million years, and yet, Dale, two people drew the object that was in my living room, nowhere near my studio cams that I've got here. I mean, precisely two people hit on the nose, and a whole bunch of people almost hit it. It was so bizarre that it gave me the heebie-jeebies until this very day. And I have just now, because I have these wonderful studio cams, I have brought the object into the studio, and I'm holding it up so everybody can see what was drawn. I wish I still had the drawings. I don't, but my wife is in the other room and will confirm everything I just said. Is that possible? Is that remote viewing? What is that?
+I had, I'm going to guess, several hundred responses.
+
+[01:53:55] Dale Graff:  
+Mm-hmm.
+
+[01:53:55] Art Bell:  
+But I know two things, Dale. One, my wife was here in the house with me, participating. We both felt incredibly observed. I guess is the right word. If you've ever had the feeling that people are watching you know, and you turn around, sure as hell, somebody's there watching you. Right. We had that times a thousand. I mean, it was like a million eyes roving around in the house. Now, maybe that was our psyche. Fine. Then the faxes began coming in, and people supplied me with drawings of what they thought this item was. Right now, here comes the scary part. The item was impossible to guess. It was a marble, a slab of marble, with a photograph or an etching of me, and there was a specific frame that this little piece of marble was sitting in that could not possibly have been guessed at in a million years, and yet, Dale, two people drew the object that was in my living room, nowhere near my studio cams that I've got here. I mean, precisely two people hit on the nose, and a whole bunch of people almost hit it. It was so bizarre that it gave me the heebie-jeebies until this very day. And I have just now, because I have these wonderful studio cams, I have brought the object into the studio, and I'm holding it up so everybody can see what was drawn. I wish I still had the drawings. I don't, but my wife is in the other room and will confirm everything I just said. Is that possible? Is that remote viewing? What is that?
 
 [01:55:40] Dale Graff:  
 Ah, that's a good question. Here we go to terminology again. Maybe it is remote viewing. Maybe it isn't. Now remember, some people define remote viewing to be only remote viewing when you follow certain protocols. We don't know what the individual doing this information gathering was doing, but I don't look at remote viewing like that. I look at it as a process, which is kind of like clairvoyance or some other form of psi perception. So I think, in my viewpoint, it could have been remote viewing. There's another possibility. It could have been a mind-to-mind type of contact. In the older days, early turn of the century, this was called telepathy. And I think even now, when people do remote viewing, there is still not enough certainty as to whether or not they're accessing the site or place or the knowledge of people at the place. I still think of these possibilities together. They may have been accessing your knowledge. So I think yes, you had a valid phenomenon. I don't quite know what to label it.
@@ -1730,10 +1748,10 @@ Fellowship of the Inner Light. Well,
 that's okay. You don't need to run through them all. Dale, there are many organizations like that. Would remote viewing lend itself to medical diagnosis? In other words, is that the lady was asking? Those kinds of organizations are they? I know you're going to turn that back on me, so I don't know what words to use. Remote sensing.
 
 [02:21:14] Dale Graff:  
-All right, I'm aware of a number of groups that explore the possibility of medical diagnostics using intuitive methods or their psi sensitivities, or if you want to call it remote viewing, but in this case you'd be accessing knowledge within someone else's mind. I would imagine that would be the source of it. Yes, I'm aware of these activities. There's been a long-standing interest throughout the country for decades in this type of thing. Usually they keep a low profile, but I'm aware of some of them. Mm-hmm.
+All right, I'm aware of a number of groups that explore the possibility of medical diagnostics using intuitive methods or their psi sensitivities, or if you want to call it remote viewing, but in this case you'd be accessing knowledge within someone else's mind. I would imagine that would be the source of it. Yes, I'm aware of these activities. There's been a long-standing interest throughout the country for decades in this type of thing. Usually they keep a low profile, but I'm aware of some of them.
 
-[02:21:46] Art Bell:  
-Edgar Cayce. I interviewed Edgar E. Cayce, who is now in his 80s, about a week ago or so, two weeks ago, and of course his father was one of the greatest remote sensors, psychics, whatever you want to call it, of all time.
+[02:21:45] Art Bell:  
+Mm-hmm. Edgar Cayce. I interviewed Edgar E. Cayce, who is now in his 80s, about a week ago or so, two weeks ago, and of course his father was one of the greatest remote sensors, psychics, whatever you want to call it, of all time.
 
 [02:22:04] Dale Graff:  
 Right.
@@ -2354,13 +2372,25 @@ Anyway, sir, it's a pleasure talking to you. And I must admit, I'm not familiar 
 Boy, does that sound like remote viewing or what?
 
 [02:59:22] Caller 15:  
-And this is like what's amazing about this. If I remember right, this is like 800 to 1,000 years ago, and I'm wondering is this where the government maybe got their inspiration from because obviously they don't have the quacks back then, so to speak, that we do now. And you kind of…
+And this is like what's amazing about this. If I remember right, this is like 800 to 1,000 years ago, and I'm wondering is this where the government maybe got their inspiration from because obviously they don't have the quacks back then, so to speak, that we do now. And you kind of have to-
 
 [02:59:40] Art Bell:  
-Don't be so sure about that. Well, I mean, hey, they were reading palms and stuff way back.
+Aw, don't be so sure about that.
 
-[02:59:46] Caller 15:  
-But I'm not trying to be too critical. But you see, you got to today you have to separate the chaff from the grain,
+[02:59:43] Caller 15:  
+Well, I mean-
+
+[02:59:44] Art Bell:  
+Hey, they were-
+
+[02:59:44] Caller 15:  
+You gotta, you gotta-
+
+[02:59:45] Art Bell:  
+They were- Hey, they were reading palms and stuff way back.
+
+[02:59:47] Caller 15:  
+I wasn't trying to be critical, but I'm not trying to be too critical. But you see, you got to today you have to separate the chaff from the grain,
 
 [02:59:53] Art Bell:  
 Right?
@@ -2591,7 +2621,7 @@ Hi. I kind of had a question. I'm a little bit late for the subject, but my gran
 Oh, I'm sorry.
 
 [03:17:17] Caller 20:  
-Yeah. Well, luckily it was after my father was born, so I just kind of the reason why I was calling is because I wondered if you all had, if either of you had any idea why they were experimenting with it in the way that they did. My grandfather described to me there was a classroom setting with about 15 to 20 people, and they locked him in the room and dosed him all. And apparently, his supervisor really, really, really wanted to be involved, and his superiors didn't want him to be. But since he was so persistent, they went ahead and gave it to him. Needless to say, he completely freaked out. My grandpa said, but he, you know, described to me, you know, what the other people were doing. But you know, I just really, you know, kind of after he told me everything that happened, I, you know, I wondered why or what was the point. You know, what did they learn?
+Yeah. Well, luckily it was after my father was born, so I just kind of the reason why I was calling is because I wondered if you all had, if either of you had any idea why they were experimenting with it in the way that they did. My grandfather described to me there was a classroom setting with about 15 to 20 people, and they locked them in the room and dosed them all. And apparently, his supervisor really, really, really wanted to be involved, and his superiors didn't want him to be. But since he was so persistent, they went ahead and gave it to him. Needless to say, he completely freaked out. My grandpa said, but he, you know, described to me, you know, what the other people were doing. But you know, I just really, you know, kind of after he told me everything that happened, I, you know, I wondered why or what was the point. You know, what did they learn?
 
 [03:18:10] Art Bell:  
 Well, okay, I'll answer that, and so will Dale. The name of the project was MK Ultra, and what were they trying to do? They were trying to learn how to, and if it was possible to control people. Remember, our agencies, intelligence agencies, and military, are in the business of controlling people. It's why there was MK Ultra. It's why there was Stargate. It's why there probably are lots of things, if not exactly like these, still going on because they're in the business of control. Dale, is that true?

@@ -314,13 +314,13 @@ Well, when cold air meets warm air, which occurs in a in the U.S. Midwest freque
 And you know, with that, you think that that is not bad enough, and then you take a look at the fires, and they continue. Not only now in California am I worried about October and November, especially, but I feel that there is going to be fires that are going to be started deliberately. I've said this once before, and I was right.
 
 [00:51:14] Art Bell:  
-You sure were. That was another one I forgot. That was right,
+You sure were. That was another one I forgot to-
 
 [00:51:17] Evelyn Paglini:  
-And five firemen died.
+That was right, and five firemen died.
 
 [00:51:19] Art Bell:  
-That's right. You said that.
+That's right. You said that it would be-
 
 [00:51:21] Evelyn Paglini:  
 I'm saying it again, and I've got it in more than one state. It is planned. It is deliberate. They are taking advantage of a dry season and the heat wave, which I also called, and has continued. They are going to take advantage of it, and there's going to be fires in several states that are arson, and that's part of what I was getting-like a homegrown terrorism.
@@ -656,7 +656,7 @@ All right, we're back. Every now and then we lose a connection. It just occurs. 
 I still do.
 
 [01:19:38] Art Bell:  
-You do that? All right. If somebody wants that, how do they get hold of you?
+You do, you do that. All right. If somebody wants that, how do they get hold of you?
 
 [01:19:43] Evelyn Paglini:  
 Well, they have a phone number of 818-700-9345. And they can also
@@ -1219,13 +1219,13 @@ Two separate things going on here, honey?
 Yeah. Could a mother could her mother have you know without being a practitioner as you are? You know, I mean, she sounded like she put a curse on her daughter.
 
 [02:05:33] Evelyn Paglini:  
-The demon seed is like the evil if you wish it upon and you continually visualize it and send it and send it. Yes, because it's a thought form and it becomes real. And yes, it will manifest on her.
+The demon seed is like the evil if you wish it upon and you continually visualize it and send it and send it. Yes, because it's a thought form and it becomes real. And yes, it will manifest on her. She needs a hell of a cleansing.
 
 [02:05:52] Art Bell:  
 And your recommendation to her, Evelyn?
 
 [02:05:54] Evelyn Paglini:  
-A hell of a cleansing.
+She needs a hell of a cleansing.
 
 [02:05:58] Art Bell:  
 Okay, `mysticalblend.com`.

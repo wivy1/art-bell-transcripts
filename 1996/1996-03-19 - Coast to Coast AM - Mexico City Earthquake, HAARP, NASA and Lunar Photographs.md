@@ -52,10 +52,16 @@ Unfortunately, they only let me have one here. That's all that's allowed.
 I wouldn't necessarily want to have three. I thought two was fine.
 
 [00:25:18] Caller 1 (Tamara):  
-Well, you know what they say. They I know three is a perfect crowd, but you never know it can be really nice.
+Well, you know what they say. I know three's supposed to be a crowd, but you never know. It can be really nice.
 
 [00:25:26] Art Bell:  
-Well, there is with my cats there is no such thing as a sexual crowd.
+Well,
+
+[00:25:27] Caller 1 (Tamara):  
+A pair and a spare.
+
+[00:25:28] Art Bell:  
+There is, with my cats there is no such thing as a sexual crowd.
 
 [00:25:33] Caller 1 (Tamara):  
 That's true.

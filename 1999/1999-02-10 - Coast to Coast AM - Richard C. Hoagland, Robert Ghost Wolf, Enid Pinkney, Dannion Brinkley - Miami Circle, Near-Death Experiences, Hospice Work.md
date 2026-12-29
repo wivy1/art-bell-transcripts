@@ -34,10 +34,10 @@ And one of the most tragic and poignant moments of this afternoon was an Indian 
 Yes.
 
 [00:06:05] Richard C. Hoagland:  
-And she cried. She wept in front of all these people because Baumann has put up a double fence. He absolutely will not even let Native Americans or Indigenous peoples from anywhere in the world come and venerate what is a very obviously now sacred site. Why not?
+And she cried. She wept in front of all these people because Baumann has put up a double fence. He absolutely will not even let Native Americans or Indigenous peoples from anywhere in the world come and venerate what is a very obviously now sacred site and a sacred tradition.
 
-[00:06:22] Art Bell:  
-Why not? I mean, everything else given, his hardening of position, his saying he'll pay to move it. Right now, why would he not allow Native Americans on the land to pray? Now that one, I don't get. Robert Ghost Wolf is here.
+[00:06:21] Art Bell:  
+Why not? Why not? I mean, everything else given, his hardening of position, his saying he'll pay to move it. Right now, why would he not allow Native Americans on the land to pray? Now that one, I don't get. Robert Ghost Wolf is here.
 
 [00:06:37] Richard C. Hoagland:  
 Well, that went to Robert. Yes.
@@ -1276,7 +1276,13 @@ But Dan, how do you really help them without really believing the things that yo
 Art, maybe they just want to tell somebody their life? A lot of times I never tell them. I don't tell everybody, “Hi, I'm Dannion. I've been dead. This is what's going to happen. Get ready.” I mean, people have different beliefs and their own belief systems. I pick and choose the people who ask the questions, but most of the time I listen. I want to know the great moments in their life. I want them to tell me they're like Little Big Man with Dustin Hoffman and like that movie about Billy the Kid that had Emilio Estevez in it. I mean, I want to hear your life story, and I don't want to. If you're a Christian or you're Jewish or you're Islamic, I'm not going to try in the final days of your life to try to change any of that. Or, and I treat my people that way. You don't do that. To be there so a person has a place to look that you are volunteer. Nobody's paying you that to be there.
 
 [01:33:16] Art Bell:  
-Again, Hal Lindsey- Hal Lindsey last night - I just want to touch on what you just mentioned. Hal Lindsey last night, and I talked about that, and the actually, you know, Christians in the world are a minority.
+Again, Hal Lindsey-
+
+[01:33:17] Dannion Brinkley:  
+Give dignity to their life.
+
+[01:33:19] Art Bell:  
+Hal Lindsey last night - I just want to touch on what you just mentioned. Hal Lindsey last night, and I talked about that, and the actually, you know, Christians in the world are a minority.
 
 [01:33:30] Dannion Brinkley:  
 Oh yeah, 2%.
@@ -1495,7 +1501,13 @@ I believe it's going to happen.
 Okay, let's put that in one hand, and then on the other hand, let's talk about the Middle East for a second, because in May, it's my understanding we argue about the dates a little and may have them wrong, but in May, early May, sometime, Yasser Arafat is going to say the Palestinians are now an independent state. Moreover, Jerusalem is their capital. When they say that, all hell's going to break loose.
 
 [01:48:59] Dannion Brinkley:  
-Well, it'll wait till May 13th. See, May 13th, because of when Netanyahu's government collapsed over the Wye peace agreement. Okay, then they have to. Then what's got to happen? They have to re-elect a new president.
+Well, it'll wait till May 13th. See, May 13th, because of when Netanyahu's government collapsed over the Wye- of the Wye peace agreement.
+
+[01:49:12] Art Bell:  
+Mm-hmm.
+
+[01:49:13] Dannion Brinkley:  
+Okay, then they have to. Then what's got to happen? They have to re-elect a new president.
 
 [01:49:19] Art Bell:  
 Right.
@@ -1764,10 +1776,10 @@ Well, remember, Art, we need volunteers for a lot of things. I mean, two things:
 Somebody wants to contact somebody because they want to volunteer. How do they do it?
 
 [02:08:51] Dannion Brinkley:  
-They would write or call Compassion in Action, and it's Compassion in Action as Post Office Box 84013, Los Angeles, California 90073, or they could call us at three two three. No, wait, wait,
+They would write or call Compassion in Action, and it's Compassion in Action as Post Office Box 84013, Los Angeles, California 90073, or they could call us at three two three. No, wait, wait, hold on.
 
 [02:09:11] Art Bell:  
-hold on. No, that that'd be wrong. That's not a good area code.
+No, that that'd be wrong. That's not a good area code.
 
 [02:09:13] Dannion Brinkley:  
 Three one zero.

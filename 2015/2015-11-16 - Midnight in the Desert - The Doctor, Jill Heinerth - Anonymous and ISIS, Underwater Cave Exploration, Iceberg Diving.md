@@ -758,7 +758,7 @@ So it was 15 years ago. 15 years ago. Yeah. So I have a little like inflatable. 
 Right.
 
 [00:56:42] Jill Heinerth:  
-So I inflate this thing, hoping that they can see the bit of orange above the ice, and I just kind of laugh because I think there's no way, you know, unless I put that helicopter in the air, they're not going to see us.
+So I inflate this thing, hoping that they can see the bit of orange above the ice, and I just kind of laugh because I think there's no way, you know, unless they put that helicopter in the air, they're not going to see us.
 
 [00:56:52] Art Bell:  
 Right.

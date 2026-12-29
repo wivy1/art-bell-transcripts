@@ -723,7 +723,7 @@ You bet.
 It was a test to try to mimic something that we saw the Russians do, and when the Russians did it, and if we were to do it too, it would actually blow portions of Earth's atmosphere into space. Complete loss. It would actually not just degrade the atmosphere, but blow huge quantities, you know, millions of tons of atmosphere right out in the outer.
 
 [00:54:28] Art Bell:  
-Can you tell me how it would achieve that?
+Good God. Can you tell me how it would achieve that?
 
 [00:54:30] Edward A. Dames:  
 No, I cannot. I cannot. That's very classified.
@@ -2385,7 +2385,7 @@ Oh, Major Ed Dames. Excuse me.
 Fire away.
 
 [02:15:30] Caller 11 (Tim):  
-You know, first of all, I have no problems of like a psy attack on like Osama bin Laden or al-Zarqawi, but is there a way to psychically attack? I guess the challenge to defend ourselves without actually hurting them, because I don't like to see.
+You know, first of all, I have no problems of like a psy attack on like Osama bin Laden or al-Zarqawi, but is there a way to psychically attack, I guess, the children to defend ourselves without actually hurting them? Because I don't like to see.
 
 [02:15:46] Edward A. Dames:  
 You can't really hurt a human being. What you can do is keep them awake at night. As a team, we found out this to be true.

@@ -214,7 +214,7 @@ And yeah, and I believe this this month, 13th to this month, is the anniversary 
 Yes,
 
 [00:34:30] Caller 3 (Walter):  
-And or the spirit of Mary, and I believe that Mary's been appearing to me over the last couple of years now, and telling me to help get the word out about the miracle there and the power that Jesus and the saints and...
+And or the spirit of Mary, and I believe that Mary's been appearing to me over the last couple of years now, and telling me to help get the word out about the miracle there and the power that Jesus and the saints and those guys have.
 
 [00:34:47] Art Bell:  
 So you think Mary has appeared to you?

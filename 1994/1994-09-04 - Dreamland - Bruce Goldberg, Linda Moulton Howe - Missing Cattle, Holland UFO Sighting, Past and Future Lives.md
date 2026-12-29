@@ -527,10 +527,10 @@ And so then, what permutations in the aura are you able to observe?
 Well, I mean, you know, you have to understand when they take these photographs. Photograph is a photograph. We don't. I don't. You know. What? What? We don't know the exact myth of what they're getting. They. It is definitely the representation of our aura or our electromagnetic field around our body. But the point is, is that it does violate most of the physical laws that we're trained in physiology.
 
 [00:49:44] Art Bell:  
-Right. I've just never understood Kirlian photography. What kind of special process is being used? What What kind of photograph? Not just regular. Well, we're
+Right. I've just never understood Kirlian photography. What kind of special process is being used? What What kind of photograph? Not just regular-
 
 [00:49:54] Bruce Goldberg:  
-Going to have to reincarnate the late Doctor Kirlian to find out because I've never done the procedure. I've just seen the photographs.
+Well, we're going to have to reincarnate the late Doctor Kirlian to find out because I've never done the procedure. I've just seen the photographs.
 
 [00:49:58] Art Bell:  
 All right.

@@ -466,10 +466,10 @@ All right. Well, thanks for the call.
 Love you.
 
 [00:15:03] Art Bell:  
-See you later. You picture that tube closing, and there it is closed. I don't have to do that. I just give acne. East of the Rockies, you're on the air.
+See you later. You picture that tube closing, and there it is closed. I don't have to do that. I just give her acne. East of the Rockies, you're on the air. Hi.
 
 [00:15:13] Caller 5:  
-Hi. Hi.
+Hi.
 
 [00:15:14] Art Bell:  
 Hello. Where are you?

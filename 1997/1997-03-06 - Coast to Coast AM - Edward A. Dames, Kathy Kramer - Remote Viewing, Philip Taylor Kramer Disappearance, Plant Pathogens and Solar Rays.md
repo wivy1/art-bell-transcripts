@@ -289,13 +289,13 @@ Does this any of this ring as possible to you, Kathy?
 It's just-it's just hearing these things. Never, I mean, it-it has. I don't-I don't know how to answer that.
 
 [00:28:04] Art Bell:  
-In other
+In other words, I-
 
-[00:28:04] Kathy Kramer:  
-Words, all right, let me,
+[00:28:05] Kathy Kramer:  
+It always hits me emotionally.
 
-[00:28:06] Art Bell:  
-Kathy, let me.
+[00:28:05] Art Bell:  
+All right, let me, Kathy, let me.
 
 [00:28:07] Kathy Kramer:  
 No matter what I hear, it always hits me emotionally.

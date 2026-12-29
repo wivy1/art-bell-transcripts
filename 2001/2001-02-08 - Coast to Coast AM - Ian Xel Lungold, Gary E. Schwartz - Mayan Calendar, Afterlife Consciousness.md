@@ -2201,7 +2201,7 @@ Well, you know that's a wonderful question. Let's assume for the moment that thi
 I really don't have an opinion. I'm not personally a spiritual person, but what I was getting at is, if indeed we were to someday have the ability to contact spirits on the other side who had passed over, and that it was indeed a better place than this, could you possibly foresee a problem in people on the physical world finding out how much of a better place that is, and
 
 [02:47:45] Art Bell:  
-Trying to take off, right?
+And trying to take off, right?
 
 [02:47:46] Caller 7:  
 And yeah, exactly, wanting to give up their lives here to pass on.

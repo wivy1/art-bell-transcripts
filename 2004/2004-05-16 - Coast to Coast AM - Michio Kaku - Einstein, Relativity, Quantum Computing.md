@@ -52,8 +52,8 @@ You mean you heard it, right?
 [00:27:07] Caller 1 (Rio):  
 Oh no, we saw it coming over the mountain.
 
-[00:27:10] Art Bell:  
-Yes.
+[00:27:08] Art Bell:  
+You saw, okay, you saw it. Yes.
 
 [00:27:10] Caller 1 (Rio):  
 It was not maybe two miles in front of us.

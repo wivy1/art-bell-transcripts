@@ -759,7 +759,7 @@ You know, you have a lot of people that have to- guys that have to work, or even
 Mm-hmm.
 
 [00:59:37] Caller 9:  
-And so, when I say I'm liberal, I'm liberal in the sense that I would like to see the minimum wage raised to something like $15 an hour, because I think then you'd find that these people have a little bit more respect for themselves, and they wouldn't have to maybe pull robberies or maybe do drugs because they're so depressed. I think there's a lot of pluses that could be had, so that's what I mean about being liberal. I think that.
+And so, when I say I'm liberal, I'm liberal in the sense that I would like to see the minimum wage raised to something like $15 an hour, because I think then you'd find that these people have a little bit more respect for themselves, and they wouldn't have to maybe pull robberies or, or maybe do drugs because you're so depressed. I think there's a lot of pluses that could be had, so that's what I mean about being liberal. I think that.
 
 [01:00:05] Art Bell:  
 So in other words, give them $15 an hour so they don't rob places.
@@ -1169,7 +1169,7 @@ That's the Trinity area, isn't it? And it was sort of carved up into numbers in 
 Well, if you were there, would you be a happy drone operator in the middle of Area 6, knowing that you're probably glowing?
 
 [01:22:15] Caller 14 (Johnny Webb):  
-Well, what concerns me about it is, is that if these drones are coming out of Area 6, they're not like an international flight where they carry gallons and gallons of fuel so they can go international. It says to me that they're working over your country. They're working over your people.
+Well, what concerns me about it is, is that if these drones are coming out of Area 6, they're not like an international flight where they carry gallons and gallons of fuel so they can go international. It says to me that they're working over your country. They're looking over your people.
 
 [01:22:29] Art Bell:  
 No doubt,
@@ -2105,7 +2105,13 @@ I can tell you just from what I've seen around town. And now I live in a town th
 Okay.
 
 [02:15:41] Caller 29:  
-People are trying to decide just simply what to do, and they're probably going to go Trump before it's over. They like the governor, but there's a lot of people in this area that work all with the penitentiary here, women's penitentiary, different things that are state, and a lot of them are mad because he did shrink a lot of that kind of stuff, and they did lose some jobs, and it was it's nothing major, but they you know there's just we're living in that part of the country where that happens. So
+People are trying to decide just simply what to do, and they're probably going to go Trump before it's over. They like the governor, but there's a lot of people in this area that work all with the penitentiary here, women's penitentiary,
+
+[02:16:05] Art Bell:  
+Mm-hmm.
+
+[02:16:05] Caller 29:  
+Different things that are state, and a lot of them are mad because he did shrink a lot of that kind of stuff, and they did lose some jobs, and it was it's nothing major, but they you know there's just we're living in that part of the country where that happens. So
 
 [02:16:18] Art Bell:  
 Governor Kasich, he really says a lot about how many jobs he's created in Ohio. I mean

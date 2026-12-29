@@ -214,10 +214,16 @@ Right. Exactly. To detangle her from some kind of animal.
 Got it.
 
 [00:28:14] Jonathan Reed:  
-But instead, there was this thing tearing my dog apart, and all I remember is the insane feeling of I have to stop this. I have to stop her from dying. I have to, and it was way too late for that.
+But instead, there was this thing tearing my dog apart, and all I remember is the insane feeling of I have to stop this. I have to stop her from dying. I have to, and it was way too late for that. But I had to stop.
 
 [00:28:33] Art Bell:  
-Oh, I so understand that. I so understand that. How long have you had you? How long? Oh, of course, yes. How long had you had her?
+Oh, I so understand that. I so understand that. How long do you ha- had you-
+
+[00:28:37] Jonathan Reed:  
+It's like your child.
+
+[00:28:38] Art Bell:  
+How long? Oh, of course, yes. How long had you had her?
 
 [00:28:42] Jonathan Reed:  
 Well, I had had her about six years.
@@ -562,7 +568,7 @@ You even had the negatives.
 Oh yes. Listen, folks, these photographs are so clear. I wish the ones that we had up on the website for you right now were as clear as the original photographs. They were so clear that people raised hell about it. Usually, it's all you know-it's a fuzzy photograph of a UFO. This was so clear that people complained. And Dr. Reed is right. I have the negatives to these photographs. Story over.
 
 [00:55:24] Jonathan Reed:  
-And we also had other people, you know, independently look at the negatives and look at the videotape, and it is exactly what it is. It's just normal negatives, normal positive prints.
+And we also had other people, you know, independently look at the negatives and look at the videotape, and it is exactly what it is. It's just normal negatives, normal positive prints. There's no, no tampering.
 
 [00:55:38] Art Bell:  
 Was there any reaction? Yeah. Was there any reaction to either by the object or the creature to the photographs being taken?
@@ -1419,8 +1425,14 @@ And then he also has been part of my ongoing team for the last 17 years.
 [01:59:01] Art Bell:  
 Okay. He'll be an interesting guy to talk to. And then there's two more. I don't know if we can get to them all, but I would like to know.
 
-[01:59:10] Jonathan Reed:  
-Yeah, Dan McEvoy is a UFO researcher. Has been for 20 plus years. He's a expatriate. He's an Army Ranger and Paratrooper. Has tremendous valor and honor and respect. And he volunteered to help research my case.
+[01:59:08] Jonathan Reed:  
+Dan, Dan. Yeah, Dan McEvoy is a-
+
+[01:59:12] Art Bell:  
+Right.
+
+[01:59:12] Jonathan Reed:  
+Is a UFO researcher. Has been for 20 plus years. He's a expatriate. He's an Army Ranger and Paratrooper. Has tremendous valor and honor and respect. And he volunteered to help research my case.
 
 [01:59:31] Art Bell:  
 Okay.
@@ -1753,7 +1765,13 @@ Doctor. In the next break, we're going to make an attempt to get hold of Doctor 
 Mm-hmm. Mm-hmm.
 
 [02:20:39] Art Bell:  
-Because anybody who had an opportunity to actually test tissue and blood samples and did a study is worth talking to. So we're going to attempt to get hold of him in the next break. It's kind of tough. Our phone system is jammed to the gills, but
+Because anybody who had an opportunity to actually test tissue and blood samples
+
+[02:20:46] Jonathan Reed:  
+Mm-hmm.
+
+[02:20:46] Art Bell:  
+And did a study is worth talking to. So we're going to attempt to get hold of him in the next break. It's kind of tough. Our phone system is jammed to the gills, but
 
 [02:20:57] Jonathan Reed:  
 Yeah, he was one of three people that did this testing. The other two are dead.
@@ -2215,10 +2233,16 @@ Okay. Have you ever heard of Robert Ghost Wolf?
 Yes, in fact, I have spoken with Robert Ghost Wolf many times.
 
 [02:51:08] Art Bell:  
-I've interviewed him.
+I've interviewed him. Sure.
 
 [02:51:10] Caller 6:  
-Sure. I remember. I've been a longtime listener since '93. He described a lot of futuristic events happening due to fluctuation in vibrational levels, and I wonder, like you're surmising, is that this is an interdimensional being?
+I remember. I've been a longtime listener, Art, since '93.
+
+[02:51:14] Jonathan Reed:  
+Yeah.
+
+[02:51:14] Caller 6:  
+He described a lot of futuristic events happening due to fluctuation in vibrational levels, and I wonder, like you're surmising, is that this is an interdimensional being?
 
 [02:51:28] Jonathan Reed:  
 Absolutely, absolutely. I we felt the same way, and when talking with Robert, he said the same thing that this was definitely that.

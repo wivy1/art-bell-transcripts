@@ -299,7 +299,7 @@ Of course.
 It can achieve that, and we do use it.
 
 [00:15:04] Art Bell:  
-All right, Father, stand by. We're at the bottom of the hour, and when we come back, I'm going to ask Father Malachi, as some TV show says on CNN, the big question with regard to MPD, whether it relates in some way to exorcisms, and how you really know the difference between a personality instilled under hypnosis and the real McCoy. This is Coast
+All right, Father, stand by. We're at the bottom of the hour, and when we come back, I'm going to ask Father Malachi, as some TV show says on CNN, the big question with regard to MPD, whether it relates in some way to exorcisms, and how you really know the difference between a personality instilled under hypnosis and the real McCoy. This is Coast to Coast AM.
 
 Father, I want to ask you what they call a big question here that I've worked up. How do you know, Father? I take it you have probably done more exorcisms than anybody else in this country. Is that?
 

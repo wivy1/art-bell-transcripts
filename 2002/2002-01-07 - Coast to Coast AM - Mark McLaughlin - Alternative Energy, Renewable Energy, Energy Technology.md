@@ -1757,7 +1757,25 @@ But what it boils down to, though, Mark, is that California then was punished se
 By poor vision.
 
 [01:44:07] Art Bell:  
-But isn't that generally right? In other words, you were right. We're not going to put any of that dirty stuff here, and they didn't. So they didn't build plants and all the rest of it, and so they were environmentally friendly and economically, it slit their throats.
+But isn't that generally right? In other words, you were right.
+
+[01:44:12] Mark McLaughlin:  
+Yeah.
+
+[01:44:12] Art Bell:  
+We're not going to put any of that dirty stuff here,
+
+[01:44:13] Mark McLaughlin:  
+That's right.
+
+[01:44:14] Art Bell:  
+and they didn't. So they didn't build plants
+
+[01:44:15] Mark McLaughlin:  
+That's right.
+
+[01:44:15] Art Bell:  
+and all the rest of it, and so they were environmentally friendly and economically, it slit their throats.
 
 [01:44:21] Mark McLaughlin:  
 Yes.

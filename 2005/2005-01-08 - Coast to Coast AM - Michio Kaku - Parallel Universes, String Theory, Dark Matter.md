@@ -1418,7 +1418,7 @@ Well, it shows that carbon dioxide will, in fact, in the real world raise temper
 Oh, I see.
 
 [02:06:47] Michio Kaku:  
-Some people thought that because of cloud activity, because water rises in temperature creates clouds. Clouds reflect the energy back into outer space. Therefore, you get a compensating effect that clouds will cool the Earth, and clouds are created by global warming. But we've taken that factor into account now, and we find that that's not enough. The temperature still rises even with cloud activity reflecting light back into outer space. We still see the fact that man-made carbon dioxide has a net increase in temperature even with this cloud activity. That was one of the main scientific criticisms of the greenhouse effect.
+Some people thought that because of cloud activity, because water rises in temperature creates clouds. Clouds reflect the energy back into outer space. Therefore, you get a compensating fact that clouds will cool the Earth, and clouds are created by global warming. But we've taken that factor into account now, and we find that that's not enough. The temperature still rises even with cloud activity reflecting light back into outer space. We still see the fact that man-made carbon dioxide has a net increase in temperature even with this cloud activity. That was one of the main scientific criticisms of the greenhouse effect.
 
 [02:07:28] Art Bell:  
 Yes.

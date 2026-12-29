@@ -592,7 +592,13 @@ And you want to pick out a cumulus cloud. It doesn't work when there's a lot of 
 But if it is a quiet, serene day-
 
 [00:40:31] Neil Slade:  
-When there's very little or no wind, is the best. No wind is- the cumulus clouds react to this type of experiment and thought process. If you try high cirrus clouds or thunderheads, it's difficult, if not impossible. But pick out a cumulus, like a white cotton candy, cotton ball type of cloud. So we know that people don't know what a cumulus cloud is. The cotton ball type of cloud.
+When there's, when there's very little or no wind, is the best. No wind is-
+
+[00:40:35] Art Bell:  
+Right.
+
+[00:40:36] Neil Slade:  
+The cumulus clouds react to this type of experiment and thought process. If you try high cirrus clouds or thunderheads, it's difficult, if not impossible. But pick out a cumulus, like a white cotton candy, cotton ball type of cloud. So we know that people don't know what a cumulus cloud is. The cotton ball type of cloud.
 
 [00:40:58] Art Bell:  
 Sure, sure, sure.
@@ -634,10 +640,16 @@ Yeah, and you know, the better proof is when you go out and do it yourself.
 You're damn right it is.
 
 [00:42:54] Neil Slade:  
-You know, I mean, I can tell you, people are going to say, "Ah, he's nuts." There's no such thing as brain energy going out through the frontal lobes. Go out, bust the- first practice clicking your amygdala a couple times in an undistracted environment, and go outside one day, bust a cloud, and you're going to say, "Holy moly! My brain can do these things. I can't believe it." So-
+You know, I mean, I can tell you, people are going to say, "Ah, he's nuts." There's no such thing as brain energy going out through the frontal lobes. Go out, bust the- first practice clicking your amygdala a couple times in an undistracted environment, and go outside one day, bust a cloud, and you're going to say, "Holy moly!
+
+[00:43:13] Art Bell:  
+Yeah, at least-
+
+[00:43:13] Neil Slade:  
+My brain can do these things. I can't believe it." So-
 
 [00:43:18] Art Bell:  
-How is the brain? I would imagine even you cannot really explain the how part of it, can you? In other words, what process suddenly takes something that has been internalized almost completely, and allows you to suddenly externalize? I mean, mind over matter is-
+How, how is the brain? I would imagine even you cannot really explain the how part of it, can you? In other words, what process suddenly takes something that has been internalized almost completely, and allows you to suddenly externalize? I mean, mind over matter is-
 
 [00:43:37] Neil Slade:  
 Well, we do have a good idea of what's going on. First of all, you have to realize the brain is like the most complex thing that we know of in the universe.
@@ -967,7 +979,19 @@ Three seconds. That's it. The whole sexual act of chimpanzees lasts about three 
 Three seconds.
 
 [01:03:44] Neil Slade:  
-Now it is not the reptile brain. You know the reptile brain only computes reproduction, very basic sexual pleasure. Okay, very basic drive. It's over quick. What actually adds on to the sexual pleasure and the experience is the frontal lobes. The more creative you get, the more intuitive you get, the more cooperative you get, the more orgasm you get. Does this make sense? Okay. Well, it's the same. It's look. Take any skill that you have.
+Now it is not the reptile brain. You know the reptile brain only computes reproduction, very basic sexual pleasure. Okay, very basic drive. It's over quick. What actually adds on to the sexual pleasure and the experience is the frontal lobes. The more creative you get, the more intuitive you get, the more cooperative you get,
+
+[01:04:13] Art Bell:  
+Mm-hmm.
+
+[01:04:13] Neil Slade:  
+The more orgasm you get. Does this make sense? Okay?
+
+[01:04:17] Art Bell:  
+Well, I-
+
+[01:04:18] Neil Slade:  
+It's the same. It's, look. Take any skill that you have.
 
 [01:04:21] Art Bell:  
 Yeah, I think the idea makes sense, but I have never done it.
@@ -1588,7 +1612,13 @@ Orgasmic therapy.
 Yes, it wasn't. It was. I wouldn't say it was orgasmic. It was more of the euphoric, feel good.
 
 [01:25:13] Art Bell:  
-Yeah. A more general feeling of
+Yeah.
+
+[01:25:14] Neil Slade:  
+A more general feeling of-
+
+[01:25:15] Art Bell:  
+I understand.
 
 [01:25:16] Neil Slade:  
 This part of the brain gave them a feeling of a general well-being. And they had a button with wires going into their head, and whenever they wanted to get a rush, they click the button, and it indeed eliminated the violent behavior in these criminals.

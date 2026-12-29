@@ -616,9 +616,12 @@ All right, you two. On that note, the script note. Hold on, we'll be right back.
 All right. This may seem off topic, but in a way, it's not. And I want to ask both of you this question. Here's a fax from Hawaii, Jerry and White. "What if the government discovered a simple 15-minute medical procedure that would increase lifespan on Earth to 150 years, and you'd be in good physical condition till about the age of 145 to 50, and then the body would stop in a period of one month without pain and suffering to the person? Which of the choices do you think would happen? A. The government would announce the new medical procedure, and we all live to 150 years. B. The government keeps it quiet and only uses the medical procedure on certain chosen people. Or C. There is a fire, and the discoverer and all his notes are destroyed. The discovery is lost." How do you? What do you gentlemen think would occur?
 
 [01:32:20] Richard C. Hoagland:  
-Nick, can I go first? Yeah, I think probably C. But I just think that's probably the major.
+Nick, you wanna go first?
 
-[01:32:28] Nicholas J. Begich:  
+[01:32:22] Nicholas J. Begich:  
+Yeah, I think probably C. I just think that's probably the nature of...
+
+[01:32:27] Richard C. Hoagland:  
 I think C too.
 
 [01:32:29] Art Bell:  

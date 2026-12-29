@@ -1346,10 +1346,16 @@ And you don't know when you're going to discover something. And the fact that yo
 No, fair enough. All right, let's return to those that are there.
 
 [01:32:40] Caller 10 (Dave):  
-Oh boy,
+Oh boy.
 
 [01:32:41] Art Bell:  
-Dave. Yeah. Hi, Dave. I heard you say, "Oh boy."
+Dave?
+
+[01:32:42] Caller 10 (Dave):  
+Yeah.
+
+[01:32:43] Art Bell:  
+Hi, Dave. I heard you say, "Oh boy."
 
 [01:32:45] Caller 10 (Dave):  
 Yeah. Well, you were just talking about something very dear to my heart, and that's prospecting. And we have a saying: you're going to lose. You're not going to win anything. You're not going to find anything if you just don't go out. And if you don't go out, you can't complain. Never find anything.

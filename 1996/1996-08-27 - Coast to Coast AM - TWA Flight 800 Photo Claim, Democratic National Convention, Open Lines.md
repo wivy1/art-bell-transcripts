@@ -854,7 +854,19 @@ Yeah.
 Well, I'd never thought of it before. Would you or have you ever kissed your rat?
 
 [01:18:09] Caller 17:  
-No, the main reason that the teeth are a little bit-you want to be leery of them. You can put a piece of wood, hardwood, in their pen or box, whatever you keep them in, and it helps keep their teeth dulled down, sharpened up where they can eat, but dulled down where they. So if you were. Do nip you? They won't. They won't do a lot of damage.
+No, the main reason that the teeth are a little bit-you want to be leery of them. You can put a piece of wood, hardwood, in their pen or box, whatever you keep them in, and it helps keep their teeth dulled down,
+
+[01:18:27] Art Bell:  
+So-
+
+[01:18:27] Caller 17:  
+Sharp enough where they can eat, but dulled down where they-
+
+[01:18:30] Art Bell:  
+So if you were-
+
+[01:18:30] Caller 17:  
+If they do nip you, they won't do a lot of damage.
 
 [01:18:32] Art Bell:  
 So in other words, if you were to kiss a rat, he might get angry and bite you.

@@ -1379,7 +1379,19 @@ Yes, yes, yes, yes. If you buy stock, you expect a return.
 No, but with certain stipulations, the stipulation would be as long as the hospital remains nonprofit. Yeah, but they don't charge. You know, they don't charge.
 
 [01:45:33] Art Bell:  
-No, I know, but okay. Listen, I've got a break here. Can you hold on through the break and we'll hash this out? All right. Stay right there. I'm Art Bell. This is Coast to Coast AM. Where we talk about strange things.
+No, I know, but okay. Listen, I've got a break here. Can you hold on through the break
+
+[01:45:37] Caller 5 (Jeff):  
+Sure, I'll hold.
+
+[01:45:38] Art Bell:  
+And we'll hash this out, all right?
+
+[01:45:39] Caller 5 (Jeff):  
+Sure thing.
+
+[01:45:40] Art Bell:  
+All right. Stay right there. I'm Art Bell. This is Coast to Coast AM. Where we talk about strange things.
 
 [01:47:17] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.

@@ -152,7 +152,7 @@ Actually, that was the night before, unless you had prefeeds.
 One thing that wasn't mentioned was the reason we can never get radio signals is because the aliens have ESP. Why would they use radio?
 
 [00:27:59] Art Bell:  
-Well, you know, actually, believe it or not, and I thank you for the call all the way from the Netherlands. Your point is well taken, very well taken. It's entirely possible that another race of beings would evolve biologically, if they're biological creatures and not machines of some sort, in a completely different way, in a different atmosphere, with different gravity, with different DNA, if they even have DNA as we understand it. So, what you just said sounds wild, but not that wild when you sit down and think about it for a minute. East of the Rockies, you're on the air. Hello.
+Well, you know, actually, believe it or not, and I thank you for the call all the way from the Netherlands. Your point is well taken, very well taken. It's entirely possible that another race of beings would evolve biologically, if they're biological creatures and not machines of some sort, in a completely different way, in a different atmosphere, with different gravity, with different DNA, if they even have DNA as we understand it. So, what he just said sounds wild, but not that wild when you sit down and think about it for a minute. East of the Rockies, you're on the air. Hello.
 
 [00:28:36] Caller 4 (Dave):  
 Hi there.

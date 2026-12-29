@@ -1219,10 +1219,10 @@ Oh, sorry. Yeah. Hello. I have a question for the doctor.
 Yeah, you've got to answer the phone when I come to you. Very important.
 
 [01:57:09] Caller 5 (Richard):  
-I was wondering if this could possibly be evidence of time travel. Maybe someone's stirring up the time stream. Ha ha!
+I was wondering if this could possibly be evidence of time travel. Maybe someone's stirring up the time stream.
 
 [01:57:15] Art Bell:  
-Good question. Very good question, actually. Richard, where are you, by the way? Richard, Richard.
+Ha ha ha. Good question. Very good question, actually. Richard, where are you, by the way? Richard, Richard.
 
 [01:57:28] Caller 5 (Richard):  
 Yes, Richard is here.

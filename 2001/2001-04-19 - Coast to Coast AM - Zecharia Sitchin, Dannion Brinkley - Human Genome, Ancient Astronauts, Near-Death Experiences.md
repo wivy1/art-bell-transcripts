@@ -344,7 +344,13 @@ And Tom Van Flandern and others. And Mars not only had a little water, had actua
 That's right.
 
 [00:32:07] Zecharia Sitchin:  
-And the question is, you know, even those like Arthur Clarke or Tom Van Flandern and others, who, you know, who are on the establishment side of the fence, say, "Look, these are not artificial structures. This is- these are not natural structures. These are artificial. These are man-made," etc. They all stop at some threshold, and the question is: so if they are not natural, who-
+And the question is, you know, even those like Arthur Clarke or Tom Van Flandern and others, who, you know, who are on the establishment side of the fence, say, "Look, these are not artificial structures. This is- these are not natural structures. These are artificial. These are man-made," etc.
+
+[00:32:36] Art Bell:  
+That's right.
+
+[00:32:36] Zecharia Sitchin:  
+They all stop at some threshold, and the question is: so if they are not natural, who-
 
 [00:32:45] Art Bell:  
 Who-
@@ -3002,7 +3008,7 @@ This is one of the boxes of knowledge, and I can cross-reference to this. You kn
 No, I understand. It's down the line somewhere.
 
 [02:58:55] Dannion Brinkley:  
-As I read it, this has to be the next movement, and I want people to be aware of that, to know as much about this Quebec City meeting as they can possibly get information about.
+As I read it, this has to be the next movement, and I want people to be aware of that, to know as much about this Quebec City meeting as they can possibly get information about so that they can watch it.
 
 [02:59:08] Art Bell:  
 I'm all for that. I'm all for that. It just wouldn't happen that quickly. They may plot it and strategize it there, and it may be the beginning of it, but it won't happen yet. East of the Rockies, you're on the air with Dannion Brinkley. Hello.
@@ -3152,10 +3158,16 @@ Oh, you're in L.A. Okay.
 And you were at the rock and roll party?
 
 [03:05:27] Caller 8 (Cindy):  
-Yes. Yes, and you weren't able to do the-
+Yes.
+
+[03:05:28] Art Bell:  
+Huh.
+
+[03:05:28] Caller 8 (Cindy):  
+Yes, and you weren't able to do the-
 
 [03:05:30] Dannion Brinkley:  
-Mind reading.
+The mind reading.
 
 [03:05:31] Caller 8 (Cindy):  
 That's right, because it was too loud.

@@ -1454,7 +1454,7 @@ It was a privilege to meet Ed and to train under him.
 So so this fax then is is is accurate. In other words, you've gone through the whole thing. It's real.
 
 [02:19:44] Caller 5 (Richard and Charles):  
-It's very real, and I did Hale-Bopp companion or the tube coming off of Hale-Bopp, and it's coming down in Africa in the spring of next year.
+It's very real, and I did also view the Hale-Bopp companion or the tube coming off of Hale-Bopp, and it's coming down in Africa in the spring of next year.
 
 [02:20:01] Art Bell:  
 Ed, you're on the line with them now. These are two of your graduates.

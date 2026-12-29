@@ -550,7 +550,7 @@ Yeah, Egyptian imagery.
 Now, why am I not surprised?
 
 [00:31:22] David Giammarco:  
-There inside the face, there is a heckload of imagery, Egyptian imagery. I'm sorry, I'm giving too much away.
+There inside the face, there is a heckload of imagery, Egyptian imagery. I'm sorry, I'm giving too much away again. I'm sorry.
 
 [00:31:31] Art Bell:  
 I can't believe it.

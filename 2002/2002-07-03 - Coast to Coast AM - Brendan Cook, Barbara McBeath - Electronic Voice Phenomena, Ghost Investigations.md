@@ -2402,7 +2402,7 @@ I literally was frozen with fear. It blew me away.
 Is your name Randy?
 
 [02:07:47] Caller 14 (Randy):  
-Yes, it is.
+Yes, it is. And it literally-
 
 [02:07:49] Barbara McBeath:  
 That's one thing that I've noticed when we've when we have audibly heard them. It sounds like it comes from nowhere. I mean, you can't pinpoint where this where it's coming from. It sounds like it's all around you.

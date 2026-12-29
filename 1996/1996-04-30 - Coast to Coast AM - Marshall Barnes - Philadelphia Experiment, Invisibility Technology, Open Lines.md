@@ -907,7 +907,13 @@ When was this? When was this?
 This was '81 through '85.
 
 [01:09:42] Marshall Barnes:  
-Now, see, that's that that is an outgrowth of what allegedly they were trying to do at the Philadelphia Experiment in terms of the radar stuff, right? Because they were trying, they were going for both optical and radar visibility, and because radar was big in World War II, I mean that's when all the developments in radar really start to take off,
+Now, see, that's that that is an outgrowth of what allegedly they were trying to do at the Philadelphia Experiment in terms of the radar stuff.
+
+[01:09:48] Caller 10 (Brian):  
+Right.
+
+[01:09:48] Marshall Barnes:  
+Because they were trying, they were going for both optical and radar invisibility, and because radar was big in World War II, I mean that's when all the developments in radar really start to take off,
 
 [01:09:59] Caller 10 (Brian):  
 Right?

@@ -40,7 +40,13 @@ Oh, pretty good. Yourself?
 Oh, fine.
 
 [00:22:48] Caller 1 (Evo):  
-Hey, want to get your take on the whole H1N1 swine flu thing?
+Hey, I wanted to
+
+[00:22:49] Art Bell:  
+Save the cold.
+
+[00:22:50] Caller 1 (Evo):  
+Get your take on the whole H1N1 swine flu thing?
 
 [00:22:57] Art Bell:  
 Yeah. Well, it scares me. As simple as that. We've got it here now in the Philippines, as you got it there. So it's you know kind of all over the world now. You know the big fear for everybody. And remember, when you have summer there, we're having winter here.

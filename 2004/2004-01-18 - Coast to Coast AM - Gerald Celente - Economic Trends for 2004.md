@@ -1595,13 +1595,19 @@ It would be a Mad Max scenario by then, anyway, wouldn't it?
 Well, again, I'm telling you what I'm doing. So I'm saying now I'm packing. I'm getting filling my cars up with gas, getting gas for the generator in my house, and I'm ready to go to Canada to get if this thing keeps escalating because I don't know if they're going to blow up the Indian Point nuclear power plant.
 
 [02:03:13] Art Bell:  
-So this was. So that right after 9/11, you were ready to.
+So this was-
+
+[02:03:13] Gerald Celente:  
+I'm watching these buildings collapse.
+
+[02:03:14] Art Bell:  
+So right, right after 9/11, you were ready to-
 
 [02:03:17] Gerald Celente:  
-I was ready to
+I was ready to go.
 
 [02:03:18] Art Bell:  
-Go leave the country.
+Leave the country.
 
 [02:03:19] Gerald Celente:  
 I was ready to leave the country.
@@ -1889,10 +1895,16 @@ All right, all right, hold it, hold it, hold it. All right, so I've got the pict
 Yeah, the church is destroying the church. It's not. It's not the media. You know these things are. You know, by the way, I'm a victim of Grab me by my little blue tie and started beating me to a pulp. She perforated my middle ear and broke my eardrum.
 
 [02:23:03] Art Bell:  
-This is a sister. This is a sister who whacked you when you were young. I mean,
+This is a sister.
 
-[02:23:10] Gerald Celente:  
-Beat me vicious.
+[02:23:03] Gerald Celente:  
+Bride of Christ.
+
+[02:23:04] Art Bell:  
+This is a sister who whacked you when you were young.
+
+[02:23:09] Gerald Celente:  
+I mean, beat me viciously.
 
 [02:23:11] Art Bell:  
 All right, I did remove her name. I don't want to. Okay, long gone. Well, maybe so. But a sister who just beat the

@@ -2156,7 +2156,13 @@ Well, I've enjoyed it immensely, and I think one of the things that our show wan
 Along those lines, Bryce, when the website gets up, will there be a place where people who are fans can come and give you ideas and feedback and whatever?
 
 [02:01:28] Bryce Zabel:  
-I'm big on feedback. The only thing I'm a little suspicious of is story ideas because it's a very litigious society out there, and we have to walk carefully there. But we want the feedback, and we want to be responsive to it.
+I'm big on feedback. The only thing I'm a little suspicious of is story ideas because it's a very litigious society out there, and-
+
+[02:01:37] Art Bell:  
+Oh, I know.
+
+[02:01:37] Bryce Zabel:  
+We have to walk carefully there. But we want the feedback, and we want to be responsive to it.
 
 [02:01:43] Art Bell:  
 Okay, so there will be something like that.

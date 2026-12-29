@@ -1540,7 +1540,13 @@ Good morning, and when I say take action, I mean if it bothers you, turn it off.
 I would like to mention, by the way, that tomorrow night Barbara Simpson is going to be here. She'll be filling in tomorrow night, and her guest is going to be James Redfield, author of The Celestine Prophecy. That's going to be a good one. That's tomorrow night, right here with Barbara Simpson. KSFO's Barbara Simpson. That's where she. That's the alma mater, KSFO in San Francisco, our affiliate in San Francisco, and I think you're going to like Barbara. So if you haven't heard her, tomorrow night would be a good night to catch her. James Redfield, author of The Celestine Prophecy. Now. Now back to Major Ed Dames. Ed, it was last Christmas you did something that I didn't think you should do. You remote viewed Satan. Was it about Christmas time? I think actually, and I guess I had a talk with you, and I cautioned you and warned you and worried about you and I thought, boy, I don't know. Remote viewing, Satan, maybe not such a cool idea. And I remember asking you as we talked about the results of that remote viewing, whether the entity or the whatever it is you want to call it that you encountered was aware that you were looking. And I recall you saying yes. And am I on track so far? Is this all right?
 
 [02:02:06] Edward A. Dames:  
-Well, as a professional remote viewer, I conducted what I call a topical search. What's called a topical search, we do not take the existence of something that may be apocryphal as a given. There may not be a Satan; it may only exist in the minds of man, or culturally, or something like that. So we conduct a series of technically probing probes when we don't know if the question is correct to see what we are dealing with, and based upon what falls out of six or seven TRV probes, we then have an idea what we're dealing with.
+Well, as a professional remote viewer, I conducted what I call a topical search. What's called a topical search, we do not take the existence of something that may be apocryphal as a given. There may not be a Satan; it may only exist in the minds of man, or culturally, or something like that. So
+
+[02:02:27] Art Bell:  
+Right.
+
+[02:02:27] Edward A. Dames:  
+We conduct a series of technical remote viewing probes when we don't know if the question is correct to see what we are dealing with, and based upon what falls out of six or seven TRV probes, we then have an idea what we're dealing with.
 
 [02:02:42] Art Bell:  
 And in this case,

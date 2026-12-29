@@ -116,7 +116,13 @@ It can go on for the classic one in the United States was about two and a half y
 Two and a half years.
 
 [00:18:20] Malachi Martin:  
-Two and a half years. Yeah, yeah. It's been written up very recently by a simple reporter who simply chronicled the entire thing. But I've existed at ones which went on for oh 17 weeks. Oh my goodness! We measure it in weeks. Sometimes it's only a week. Sometimes it's only hours. It depends. It depends on the tenacity of the demon in possession, it depends on the antecedents of the person. It depends on so many factors; you just can't predict. You go into it blind in that sense.
+Two and a half years. Yeah, yeah. It's been written up very recently by a simple reporter who simply chronicled the entire thing. But I've assisted at ones which went on for oh 17 weeks.
+
+[00:18:35] Art Bell:  
+Oh my goodness!
+
+[00:18:36] Malachi Martin:  
+We measure it in weeks. Sometimes it's only a week. Sometimes it's only hours. It depends. It depends on the tenacity of the demon in possession, it depends on the antecedents of the person. It depends on so many factors; you just can't predict. You go into it blind in that sense.
 
 [00:18:57] Art Bell:  
 You said again, you said demons. So the majority of possessions are by demons.
@@ -889,7 +895,7 @@ It is very discouraging. Very discouraging, and they do it with great hate. Grea
 Well, as I say, wouldn't that be a very clear sign?
 
 [01:49:15] Malachi Martin:  
-It is. It is odd.
+It is. It is, Art. It is.
 
 [01:49:17] Art Bell:  
 And so, if you are told to go to hell to get out of here, I don't want anything to do with you. Which I can imagine more than not, you might be told. Then, then, what do you do?

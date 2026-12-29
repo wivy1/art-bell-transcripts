@@ -631,16 +631,16 @@ Yeah, I mean, you said, did did you say you were a cop once?
 My dad was a police officer. My uncle and my dad were both police detectives. My grandfather was a police detective. My brother was a police officer, and I tried really hard to be one, but my dad wouldn't let me. So I came in through the back door as a private eye.
 
 [00:31:10] Art Bell:  
-Well, I worked with the police as a dispatcher for years. Actually, a year to be specific, one year, and cops are an entirely different breed. And you know, they begin to get really cynical about people.
+Well, I worked with the police as a dispatcher for years. Actually, a year to be specific, one year, and cops are an entirely different breed. And you know,
+
+[00:31:23] Beverly Jaegers:  
+Yes.
+
+[00:31:23] Art Bell:  
+They begin to get really cynical about people.
 
 [00:31:28] Beverly Jaegers:  
-Come
-
-[00:31:28] Art Bell:  
-Up and
-
-[00:31:28] Beverly Jaegers:  
-Do sure.
+Some of them do, sure.
 
 [00:31:30] Art Bell:  
 Most of the ones I met did, and I knew a lot of them. I mean, a lot of them handled it in okay ways, and they blew off steam in okay ways. But it was getting to them, and it got to me. I mean, when you see the way people treat each other and terrible crimes all the time, it you know, it's a very myopic view of humanity, and it tends to make you kind of cynical after a while about humanity.
@@ -1357,13 +1357,16 @@ But I'll be happy to answer those from the audience as well.
 All right. Well, then I've got one more for you here. This comes from Vancouver, British Columbia. It says, "Hello, Beverly. I'm listening to you on Art Bell right now in Vancouver, BC, and I'm wondering if you've heard the 27 Eastside Vancouver women." all prostitutes, all addicted to drugs, have disappeared without a trace. Occurred between 1995 and January of 1999. There have been no clues since January of '99. None have disappeared, but a friend of his, and he names her. I won't give the name on the air, is among the missing. Do you have you heard of this?
 
 [01:20:41] Beverly Jaegers:  
-No, sir. There's quite a few cases like that. We have the I-70 killer in our area. Uh-huh.
+No, sir. There's quite a few cases like that. We have the I-70 killer in our area.
+
+[01:20:47] Art Bell:  
+Uh-huh.
 
 [01:20:49] Beverly Jaegers:  
-Unfortunately, there are just too many of those about. But no, we haven't. I'm sorry. Okay.
+Unfortunately, there are just too many of those about. But no, we haven't. I'm sorry.
 
-[01:20:55] Art Bell:  
-All right. But that would be the kind of thing that you'd be consulted about.
+[01:20:54] Art Bell:  
+Okay. All right. But that would be the kind of thing that you'd be consulted about.
 
 [01:21:00] Beverly Jaegers:  
 Normally, yes. More the single homicide more frequently than your serial killer.
@@ -1525,7 +1528,13 @@ Well,
 Let's face it. If it would give you in your career a really serious edge, it might not be something that you would talk about with your colleagues or those who are presently teaching you. You wouldn't talk about it, but you would sure as heck use it.
 
 [01:26:51] Caller 1:  
-Yeah, yeah, yeah. How how would I go about you know learning how to do this? How would I you know tap into that source? All right. I don't know how.
+Yeah, yeah, yeah. How how would I go about you know learning how to do this? How would I you know tap into that source?
+
+[01:27:00] Art Bell:  
+All right.
+
+[01:27:00] Caller 1:  
+I don't know how to.
 
 [01:27:01] Art Bell:  
 It's a good basic question. And in other words, if she wanted to learn, Beverly, start to learn. Where does a person begin? How?
@@ -2089,10 +2098,10 @@ Hello. Where are you?
 A Chicago suburb.
 
 [01:52:12] Art Bell:  
-Chicago.
+Chicago. All right.
 
 [01:52:13] Caller 7:  
-All right. Uh huh. Beverly,
+Uh huh. Beverly,
 
 [01:52:14] Beverly Jaegers:  
 Yes,

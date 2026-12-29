@@ -14,7 +14,7 @@ All right. Thank you very much for having me. And everybody, thank you so much f
 There may be some out there, Whitley, who don't know what happened. So just a real quick recap.
 
 [00:02:05] Whitley Strieber:  
-Last Saturday night, my wife had what's called a subarachnoid hemorrhage or a bleed in the brain, with absolutely no symptoms and no warning whatsoever. Was saved by the quick work of doctors and has regained all of her faculties essentially. Right now, she is in a state of where the blood vessels, after are reacting to the blood that's been in her brain and they're narrowing. And this is they are controlling this, but it's still a very scary time for us.
+Last Saturday night, my wife had what's called a subarachnoid hemorrhage or a bleed in the brain, with absolutely no symptoms and no warning whatsoever. Was saved by the quick work of doctors and has regained all of her facilities essentially. Right now, she is in a state of where the blood vessels, after are reacting to the blood that's been in her brain and they're narrowing. And this is they are controlling this, but it's still a very scary time for us.
 
 [00:02:40] Art Bell:  
 All right, we're going to come to an update in a moment. Let me do my break very quickly right now, and then we'll get caught up on Anne Strieber. All right, now up to date, Whitley. Yep. What what's happened? I mean, since last week and since at first she was fine, sort of.

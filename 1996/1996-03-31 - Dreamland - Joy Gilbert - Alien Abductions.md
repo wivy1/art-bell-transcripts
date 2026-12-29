@@ -1147,16 +1147,16 @@ No, I well I I don't know about that. Yes and no. Yes, he does say something lik
 They were supposed to call me, Art.
 
 [01:03:05] Art Bell:  
-That's why I find your reaction so intriguing because it is utterly opposite than most people's. I would have to. It's one of those things where you had to be there, I guess. You
+That's why I find your reaction so intriguing because it is utterly opposite than most people's. I would have to. It's one of those things where you had to be there, I guess.
 
-[01:03:17] Joy Gilbert:  
-Had to be there. You have to be it.
+[01:03:16] Joy Gilbert:  
+You had to be there.
 
-[01:03:18] Art Bell:  
+[01:03:17] Art Bell:  
 Yeah.
 
-[01:03:20] Joy Gilbert:  
-You have to be there all the time.
+[01:03:17] Joy Gilbert:  
+You have to be it. Yeah. You have to be there all the time, you know.
 
 [01:03:24] Art Bell:  
 Well, do you think that some people go through life with no conscious or semi-conscious recollections like you've had?

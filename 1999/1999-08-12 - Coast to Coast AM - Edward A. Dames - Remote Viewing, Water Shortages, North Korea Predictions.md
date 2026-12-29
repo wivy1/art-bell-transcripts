@@ -284,7 +284,13 @@ Well, I and I mentioned before the tornado season that the mother of all tornado
 That's right.
 
 [00:23:49] Edward A. Dames:  
-I have to warn you again. There's going to be more of those, and in places that have never experienced tornadoes before. So when, for instance, I warn people in the Denver area about Rocky Flats, there is no more nuclear material waste material stored in Rocky Flats, but there's still a very big problem. The top layer of the soil around Rocky Flats, that down to about a centimeter or so, is contaminated. So if a high wind or a tornado rolls across that land, it's going to be fallout city for Denver. It's potentially-
+I have to warn you again. There's going to be more of those, and in places that have never experienced tornadoes before. So when, for instance, I warn people in the Denver area about Rocky Flats, there is no more nuclear material waste material stored in Rocky Flats, but there's still a very big problem. The top layer of the soil around Rocky Flats, that down to about a centimeter or so, is contaminated. So if a high wind or a tornado rolls across that land,
+
+[00:24:20] Art Bell:  
+Mm-hmm.
+
+[00:24:20] Edward A. Dames:  
+It's going to be fallout city for Denver. It's potentially-
 
 [00:24:25] Art Bell:  
 So obviously, yeah. A tornado would obviously pick up a great deal of-
@@ -1775,7 +1781,13 @@ Any, just you know, do you are you on the internet?
 No.
 
 [01:59:53] Edward A. Dames:  
-Okay, go to the library and just look up mold and that particular fungus and ergot, and it'll show you. It'll give you pictures of what it affects.
+Okay, go to the library and just look up mold and that particular fungus and ergot.
+
+[01:59:59] Caller 13 (Jan):  
+Mm-hmm.
+
+[01:59:59] Edward A. Dames:  
+And it'll show you. It'll give you pictures of what it affects. Don't, don't raise those-
 
 [02:00:03] Caller 13 (Jan):  
 Well, what is the actual name that I would look for of the mold? What's the name of it?
@@ -2369,7 +2381,13 @@ We think so.
 Okay, and my second question is, have you done hypnotic states as far as what you're doing?
 
 [02:29:27] Edward A. Dames:  
-In the early days, in the military team, when I ran the research and development for the military team, we used everything to try to augment and enhance what we could do. Everything you could think of, dowsing, you name it, including hypnagogic states. And what we've got now is the best that we can do: technical remote viewing. My company owns it.
+In the early days, in the military team, when I ran the research and development for the military team, we used everything to try to augment and enhance what we could do. Everything you could think of,
+
+[02:29:38] Art Bell:  
+So th-
+
+[02:29:39] Edward A. Dames:  
+dowsing, you name it, including hypnagogic states. And what we've got now is the best that we can do: technical remote viewing. My company owns it.
 
 [02:29:49] Art Bell:  
 That's remarkable. So you did. You even tried hypnosis.
@@ -2561,7 +2579,7 @@ They're registration marks. They're not. They're not transmitting information to
 So as we, and that's interesting because crop circles have become by the year. By the year, Ed, they've become more complex. There's no question about it, and more frequent.
 
 [02:37:35] Edward A. Dames:  
-Correct. They're purposely laid in ephemeral media, so they only last. They're only fresh for one day. And agencies that travel in time, who need to fine tune where they are in time, what day, because they'll move back to that time period again and again, perhaps, or allow somebody else to go to that specific day.
+Correct. They're purposely laid in ephemeral media, so they only last. They're only fresh for one day. And agencies that travel in time, who need to fine tune where they are in time, what day, because they'll move back to that time period again and again, perhaps, or allow somebody else to go to that specific day, where they were in time.
 
 [02:38:00] Art Bell:  
 In other words, even though it would be destroyed a week later, it would not matter because it would exist freshly and vividly on the day that it was created.

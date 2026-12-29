@@ -1079,10 +1079,10 @@ Yeah.
 Right. Right. And we'd have a locust war. If necessary, we'd nuke the locusts.
 
 [01:15:31] Caller 10:  
-Probably. They'd probably react the exact same way that they did back during the plagues, you know, in Pharaoh's time and all that with Moses and all that. But the
+Probably. They'd probably react the exact same way that they did back during the plagues, you know, in Pharaoh's time and all that with Moses and all that. But the point is-
 
-[01:15:41] Art Bell:  
-Point is, in science fiction movies, the locusts would eat the nuke up and get bigger.
+[01:15:42] Art Bell:  
+In science fiction movies, the locusts would eat the nuke up and get bigger.
 
 [01:15:47] Caller 10:  
 Well, maybe, but the point is, if things are as bad as they're going to be, as it says it's going to be in the Book of Revelation, I think this situation is going to be so chaotic. You know, the locusts are just going to be one more bad thing in a whole pot of bad things.
@@ -1567,10 +1567,10 @@ I I do. I don't do it on purpose. It just seems to happen. It's like a real. I g
 And you can stop.
 
 [01:44:37] Caller 21:  
-Yeah, things things just all of a sudden stop, and I get
+Yeah, things things just all of a sudden stop, and I get a head rush.
 
-[01:44:41] Art Bell:  
-A head rush. Yeah.
+[01:44:42] Art Bell:  
+Yeah.
 
 [01:44:42] Caller 21:  
 And while things are stopped, I've developed kind of a habit of fooling around while things are stopped. But I don't know how long it's going to be stopped.
@@ -1669,10 +1669,10 @@ I believe it's happening. My doctor said I believe it's happening, and I'm comin
 What? Well, have you done anything other than short-term profit with it?
 
 [01:47:30] Caller 21:  
-Oh yeah. Back when I was in school, I used to look under girls' dresses and stuff. You know, little harmless things. It's happened all my life. You know, bad stuff. That's why it's
+Oh yeah. Back when I was in school, I used to look under girls' dresses and stuff. You know, little harmless things. It's happened all my life. You know, bad stuff. That's why-
 
 [01:47:44] Art Bell:  
-So nice to know you're out there.
+It's so nice to know you're out there.
 
 [01:47:47] Caller 21:  
 Well, see, that's another thing. I suspect lots of people can do this. And you were talking about invisibility tonight.
@@ -2825,14 +2825,12 @@ I was working there doing rescue swim work, rescue diving work on weekends for p
 Sure,
 
 [02:46:22] Caller 31 (Mark):  
-All type emergencies, and worked with the Navy crew as well, and met a young individual as a Navy lieutenant, and later as our careers developed, stayed friends. He became a lieutenant commander, and was with the DSRV unit. Well, we
+All type emergencies, and worked with the Navy crew as well, and met a young individual as a Navy lieutenant, and later as our careers developed, stayed friends. He became a lieutenant commander, and was with the DSRV unit.
 
 [02:46:39] Art Bell:  
-Had nothing but water around. I mean, the Pacific on one side and the East China Sea on the other, so it was
+Well, we had nothing but water around. I mean, the Pacific on one side and the East China Sea on the other, so it was all water.
 
-[02:46:44] Caller 31 (Mark):  
-All water.
-
+[02:46:45] Caller 31 (Mark):  
 Plenty water, warm water, cold water. You got it. You got it all right there where it merges.
 
 [02:46:49] Art Bell:  
@@ -3295,7 +3293,7 @@ Colonel, Colonel, a straight out question is: Do you believe that you recovered 
 I've never, you know, I've had conversation with the individual, my friend, that actually was there. We're still in contact quite often. I can't definitively say that it was. I can only say that it was a an object that didn't belong there, and certainly would not have belonged there 30 or 40 years prior to when we were on site. And no visible means of you know, if you anticipate it was an aircraft and I saw a cockpit, I would say it was definitely somebody's here that was in development. But technology would not allow you to fly such a craft 30 or 40 years ago without some type of visual.
 
 [03:19:30] Art Bell:  
-You ever, and I don't suppose you did, get feedback on any of the missions like that one?
+Do you ever- Did you ever, and I don't suppose you did, get feedback on any of the missions like that one?
 
 [03:19:38] Caller 31 (Mark):  
 No, basically, once the recovery is over, we were not involved in not only this this vehicle, any vehicle, and some were quite obvious. We recovered some Korean aircraft. We've never heard back. Well, once they're recovered, they're taken for analysis. We're no longer involved in the process.

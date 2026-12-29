@@ -322,16 +322,16 @@ Even with a little pile of cash from the Dole campaign.
 Absolutely not.
 
 [00:35:16] Art Bell:  
-All right, boy, you're in a real minefield of ethical dilemma with this business. Now it is a business. It's the
+All right, boy, you're in a real minefield of ethical dilemma with this business. Now it is a business. And-
 
 [00:35:26] Edward A. Dames:  
-Only business of its kind in the world. We have a monopoly on accuracy, and we're not an institute, a center, a foundation. We have to deliver, and so we're the first in the world to guarantee 100.
+It's the only business of its kind in the world. We have a monopoly on accuracy, and we're not an institute, a center, a foundation. We have to deliver, and so we're the first in the world to guarantee 100%.
 
-[00:35:37] Art Bell:  
-I was about to say that you did and do guarantee 100 accuracy. That's
+[00:35:38] Art Bell:  
+I was about to say that. You did and do guarantee 100% accuracy?
 
-[00:35:44] Edward A. Dames:  
-Correct. But on the reports that we deliver to clients, 100 accuracy. The way we do that is to take trained remote viewers, we're rigorously trained, and we run controls, double check our work, and we run controls, and when mutually, when independently worked targets, the mutually corroborating data worked from independent viewers is the overlap of data, is what we guarantee to be 100% correct.
+[00:35:45] Edward A. Dames:  
+That's correct. But on the reports that we deliver to clients, 100% accuracy. The way we do that is to take trained remote viewers, we're rigorously trained, and we run controls, double check our work, and we run controls, and when mutually, when independently worked targets, the mutually corroborating data worked from independent viewers is the overlap of data, is what we guarantee to be 100% correct.
 
 [00:36:14] Art Bell:  
 How many of you at PSI TECH are resident viewers? I guess that'd be a way to put it, huh?
@@ -435,10 +435,10 @@ Huh.
 The metallurgical processes that you see in front of you and on the screen are really not that far from what we can do now. If we really wanted to put the money into it, we could produce the kinds of pressures that would be necessary to produce the kind of density and those kinds of alloys. It could be done, and I'm sure technicians have said as much. But they're not here yet. It slipped back.
 
 [00:50:00] Art Bell:  
-Well, this bismuth piece of the supposed skin of the craft, whatever kind of craft it is, while it could be done, I don't think it has been done. We've had people checking very carefully. Nobody's done it. They don't know what it could be-some sort of a superconductor or collector of energy on the skin of a craft of some kind. So what you say could be-it's
+Well, this bismuth piece of the supposed skin of the craft, whatever kind of craft it is, while it could be done, I don't think it has been done. We've had people checking very carefully. Nobody's done it. They don't know what it could be-some sort of a superconductor or collector of energy on the skin of a craft of some kind. So what you say could be.
 
 [00:50:31] Edward A. Dames:  
-About another generation out there of technology, and it just slipped back. But I want to illustrate how this first event occurred. In phenomenology, there is an occasional report of when a tornado passes by a certain place that later people find pieces of straw and sometimes wood right through a glass window. The window supposedly fused around the straw.
+It's about another generation out there of technology, and it just slipped back. But I want to illustrate how this first event occurred. In phenomenology, there is an occasional report of when a tornado passes by a certain place that later people find pieces of straw and sometimes wood right through a glass window. The window supposedly fused around the straw.
 
 [00:50:58] Art Bell:  
 That's right.
@@ -595,10 +595,10 @@ Are we going to be able to continue to live above ground, or are we going to hav
 Above ground structures will have to be made. This is why research like Biosphere Two is important in those kinds of hermetically sealed units. We need, first of all, first and foremost, some type of a habitat to grow crops in a very large habitat. My company has actually sketched these kinds of habitats that we use to grow crops. That these crops will be protected by high winds and will have enough light so that food can be produced by humans, and eventually these habitats for plants will become templates for cities, similar to biosphere two. It's important that we start these kinds of projects now, so that the technologies can mature, so that we work the bugs out. By the time we really need to migrate into these, the low ground structures and above ground structures they're going are are going to be necessary.
 
 [01:10:09] Art Bell:  
-But let's talk about numbers. I can understand you could do such a thing, grow crops even under those conditions, harsh as they would be. But numbers, major you even under the best of conditions with a crash program right now, America feeds itself and a good part of the world. Oh, we
+But let's talk about numbers. I can understand you could do such a thing, grow crops even under those conditions, harsh as they would be. But numbers, major you even under the best of conditions with a crash program right now, America feeds itself and a good part of the world. Without-
 
 [01:10:28] Edward A. Dames:  
-Used to up until this year,
+Oh, we used to up until this year. Uh-huh.
 
 [01:10:30] Art Bell:  
 Yeah. With without our farm belt, a major, and with what you envision, the numbers of people that could be fed would be astonishingly smaller at best.
@@ -1794,16 +1794,16 @@ Hey, good morning, Art. This is Dominic, the cab driver.
 Where are you?
 
 [02:29:07] Caller 6 (Dominic):  
-I'm in Rochester, New York. The one used to be in
+I'm in Rochester, New York. The one that used to be in Las Vegas.
 
 [02:29:09] Art Bell:  
-Rochester. Oh yes, of course. I
+Rochester. Oh yes, of course. Uh-huh.
 
-[02:29:10] Caller 6 (Dominic):  
-Couldn't hear the rest of the show, but I enjoyed the first few hours. It was glad
+[02:29:11] Caller 6 (Dominic):  
+I couldn't hear the rest of the show, but I enjoyed the first few hours. It was- It was-
 
-[02:29:16] Art Bell:  
-You enjoyed.
+[02:29:17] Art Bell:  
+Glad you enjoyed.
 
 [02:29:18] Caller 6 (Dominic):  
 Yes, now I'd like to know when he gave his number there at the end of that three thousand. There was that some other number. I'd like to have that.
@@ -2153,7 +2153,13 @@ I'm doing okay.
 This is probably the best show you've had since you've been on KABC. I'm from KABC land. I'm Larry.
 
 [02:39:42] Art Bell:  
-Another one from L.A. Right. All right, Larry.
+Another one from L.A., huh?
+
+[02:39:44] Caller 13 (Larry):  
+Right.
+
+[02:39:45] Art Bell:  
+All right, Larry.
 
 [02:39:45] Caller 13 (Larry):  
 All us nuts out here. This was a fantastic show, and the major said some things that started out pretty odd, but they went into the fantastic.

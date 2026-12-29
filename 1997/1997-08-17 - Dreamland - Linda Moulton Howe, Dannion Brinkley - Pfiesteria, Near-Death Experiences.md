@@ -188,7 +188,13 @@ Mm
 And in a wondrous kind of way, though, Art. In a wondrous kind of way, a lot of times, how do you deal with the things that are happening so fast? And discovering in the true history of Egypt, and then other places being excavated that he made mention to, and yet did not have reports on it because it's outside of his jurisdiction, but other reports to it. And even in, even as he was talking about the exciting things of Egypt's enfoldment, he left open the door. He was not the way that everybody seems to appear that he comes across in this group. He did not come across like that. He came across supportive of people researching and helping understand. He talks about not being able to understand the lost civilization. How did they lose an entire civilization from the 26th dynasty? But what was really interesting about it was when he was talking, he began to describe how tombs from the 26th dynasty could be rebuilt and redone from the 4th dynasty, and there seemed to be a place in there to open up for the possibilities. He went so far, Art, as to say that in this guy who did the robot thing to the wall to open this shaft,
 
 [00:43:20] Art Bell:  
-The inner shaft, right?
+Right.
+
+[00:43:20] Dannion Brinkley:  
+The air shaft.
+
+[00:43:21] Art Bell:  
+Right. Right.
 
 [00:43:22] Dannion Brinkley:  
 He went so far as to say that he was not hiding anything, and that he had gone to the director of tourism. And he had opened and spoken with him honestly about to open that up, to show that on a worldwide show, say, hey, let's just look at this together, and let's try to settle these issues so that we can get back to preservation. People focusing on what this mystery is all about, and how to find whatever is here in a very orderly fashion, dealing with really preservation of it.
@@ -581,7 +587,7 @@ Range, you know, it's not like it's a range. I see details, the stuff that I des
 Thank you.
 
 [01:40:22] Dannion Brinkley:  
-This is a terrific book to get a good look. And when I read it, I had I looked at it and I realized that this is the opportunity that people can get this book and get a really good global perspective on what's going on in the future and how it will evolve. And one thing that why I guess we all love Art Bell so much, Art, is that you have gathered information from so many sources that when you put it in a book form like you did, it really helps people make decisions about what to do. So I highly recommend it. So what I stand is if I'm going to be this way and there's nothing that I can do about it, and I'm going to be in places where I can deal with the toughest issues that come about, I'm just not afraid. And I'm thankful for it. But if I had to live with this and without having a spiritual place, a place to care and love, and really know that I'm giving of my spiritual, intuitive self to help people. Then I, I, I really wonder about those people who have this art developed in them from children, like the Chinese stories and the things that I'm seeing. What we really have to worry about?
+This is a terrific book to get a good look. And when I read it, I had I looked at it and I realized that this is the opportunity that people can get this book and get a really good global perspective on what's going on in the future and how it will evolve. And one thing that why I guess we all love Art Bell so much, Art, is that you have gathered information from so many sources that when you put it in a book form like you did, it really helps people make decisions about what to do. So I highly recommend it. So what I stay in is if I'm going to be this way and there's nothing that I can do about it, and I'm going to be in places where I can deal with the toughest issues that come about, I'm just not afraid. And I'm thankful for it. But if I had to live with this and without having a spiritual place, a place to care and love, and really know that I'm giving of my spiritual, intuitive self to help people. Then I, I, I really wonder about those people who have this art developed in them from children, like the Chinese stories and the things that I'm seeing. What we really have to worry about?
 
 [01:41:35] Art Bell:  
 Did you see the movie Phenomenon?

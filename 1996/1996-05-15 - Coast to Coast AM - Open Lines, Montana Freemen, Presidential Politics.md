@@ -3280,10 +3280,16 @@ Yes, this is James from Colorado.
 Hello, James.
 
 [03:04:44] Caller 51 (James):  
-Hey, I got a couple of theme songs for you for the La Cupra Chabra. One of them, you know, the song I can't wait a
+Hey, I got a couple of theme songs for you for the La Cupra Chabra. One of them, you know, the song I can't-
 
 [03:04:50] Art Bell:  
-Minute. Wait a minute, stop. The name of this animal is Chupa Cabra.
+Wait a minute. Wait a minute, stop.
+
+[03:04:52] Caller 51 (James):  
+Oh, come on.
+
+[03:04:52] Art Bell:  
+The name of this animal is Chupa Cabra.
 
 [03:04:56] Caller 51 (James):  
 Chupa Cabra.

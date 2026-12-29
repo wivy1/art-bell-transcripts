@@ -931,7 +931,7 @@ Well,
 I can only imagine that that was attempted murder.
 
 [01:04:23] Caller 8 (Alan):  
-Well, let me finish the story, and it gets even creepier. I, you know, we said a couple of quick prayers, and the room still felt creepy. We didn't sleep much that night. I was also working for my uncle, so the next day I told him what had happened, and he kind of scoffed at it. He goes, "Oh yeah, right. I've never had anyone else complain about living in that apartment." And I said, "Well, I wonder what happened." And then he got kind of serious for a minute, and he goes, "Well, there's something I didn't want to tell you." He said, "A year before you and your wife moved in, we had a couple that lived there, and the man was a drug dealer, and he wound up getting murdered in that room. Somebody came and busted in and shot him with a shotgun." And I said, "And you're trying to tell me you don't believe? You know when I'm telling you, you think it's just a bunch of mumbo jumbo." And he really didn't say much after that. And that's basically my story. Up until then, of course, I'd never believed in ghosts. And after that, I've been converted.
+Well, let me finish the story, and it gets even creepier. I, you know, we said a couple of quick prayers, and the room still felt creepy. We didn't sleep much that night. I was also working for my uncle, so the next day I told him what had happened, and he kind of scoffed at it. Says, "Oh yeah, right. I've never had anyone else complain about living in that apartment." And I said, "Well, I wonder what happened." And then he got kind of serious for a minute, and he goes, "Well, there's something I didn't want to tell you." He said, "A year before you and your wife moved in, we had a couple that lived there, and the man was a drug dealer, and he wound up getting murdered in that room. Somebody came and busted in and shot him with a shotgun." And I said, "And you're trying to tell me you don't believe? You know when I'm telling you, you think it's just a bunch of mumbo jumbo." And he really didn't say much after that. And that's basically my story. Up until then, of course, I'd never believed in ghosts. And after that, I've been converted.
 
 [01:05:17] Art Bell:  
 That's enough for me, sir.
@@ -1198,7 +1198,7 @@ He was gone that fast. And we got out of the car and we checked up and down the 
 And did you write a report up?
 
 [01:22:34] Caller 11 (Steve):  
-Oh no, no, no, no. We just you know we just talked about it with each other, and yeah, I don't think we let it go out of the car at that time. It was just from that point on, it really was something that I've thought about occasionally, and convinced me that certainly there's something out there that we're just unaware of.
+Oh no, no, no, no. We just you know we just talked about it with each other, and yeah, I don't think we let it go out of the car at that time. It was just from that point on, it really was something that I've thought about occasionally, and convinced me that certainly there's something out there that we're just not aware of.
 
 [01:22:56] Art Bell:  
 Boy, do I appreciate the story, Steve.

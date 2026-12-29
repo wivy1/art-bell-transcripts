@@ -1022,13 +1022,25 @@ Well, all right, I see that we've totally toasted Richard's site. A lot of peopl
 Well, not quite. I can get in.
 
 [01:06:49] Art Bell:  
-Well, I'm on a dial up over here. All right. Well, trust me when I tell you, many cannot. So they just
+Well, I've tried several times.
+
+[01:06:49] Richard C. Hoagland:  
+And I'm on a dial-up over here.
+
+[01:06:51] Art Bell:  
+All right. Well, trust me when I tell you, many cannot. So-
 
 [01:06:54] Richard C. Hoagland:  
-Have to be persistent.
+They just have to be persistent.
 
 [01:06:55] Art Bell:  
-Okay. So for those who haven't made it, describe in words simply what's there.
+Okay. So-
+
+[01:06:56] Richard C. Hoagland:  
+Gotta try two or three times.
+
+[01:06:57] Art Bell:  
+For those who haven't made it, describe in words simply what's there.
 
 [01:07:03] Richard C. Hoagland:  
 Radio before the internet.

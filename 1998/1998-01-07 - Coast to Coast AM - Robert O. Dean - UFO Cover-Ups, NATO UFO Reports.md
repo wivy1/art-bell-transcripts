@@ -421,16 +421,16 @@ About a UFO that hovered over one of their installations, and actually put one o
 Yeah,
 
 [00:18:16] Art Bell:  
-And they the Russians apparently ended up tearing the entire thing apart, every console after the incident, trying to figure out what was done, how was done, whatever it was. You aware that that
+And they the Russians apparently ended up tearing the entire thing apart, every console after the incident, trying to figure out what was done, how was done, whatever it was. You aware of that?
 
 [00:18:28] Robert O. Dean:  
-Happened to us?
+My friend, that happened to us.
 
 [00:18:30] Art Bell:  
 That happened to us.
 
 [00:18:31] Robert O. Dean:  
-That happened to what?
+That happened to us.
 
 [00:18:32] Art Bell:  
 I once interviewed a fellow who works in a silo here in, who worked in a silo in this country. Yeah, and he claims the same thing in that in the case he talked about, he said that they shut down some ICBMs.
@@ -2237,7 +2237,19 @@ I'm not at all surprised to hear that. I know we've got one of those facilities 
 Yeah, I interviewed Lazar again not long ago. Big long interview too.
 
 [02:06:12] Robert O. Dean:  
-Well, Bob is pretty straightforward. A lot of people criticize him, but I think he's telling basically a true story. Uh huh. All right, those bases are not uncommon. The gent the Germans developed them during the Second World War, where a plane can literally become airborne before it leaves the hangar, and the door opens and out it goes. We've taken up on that. The Germans who we brought over here after the war on Operation Paperclip.
+Well, Bob is pretty straightforward.
+
+[02:06:14] Art Bell:  
+Yes, he is.
+
+[02:06:14] Robert O. Dean:  
+A lot of people criticize him, but I think he's telling basically a true story.
+
+[02:06:18] Art Bell:  
+Uh-huh. All right.
+
+[02:06:19] Robert O. Dean:  
+But those, those bases are not uncommon. The gent- the Germans developed them during the Second World War, where a plane can literally become airborne before it leaves the hangar, and the door opens and out it goes. We've taken up on that. The Germans who we brought over here after the war on Operation Paperclip.
 
 [02:06:40] Art Bell:  
 Boy, would that be something to see!
@@ -2400,13 +2412,13 @@ No, I think that's right too. That goes way back to earlier in the show. West of
 Hi. This is very exciting, and this is a privilege. My name is Chris. I'm calling from the Kingdom of Light. I'm calling from California. California. Okay. I have a two-part question. The first one is actually what gets me the most excited. So why don't I start with part two? Part two is how big is the black budget that is unaccounted for?
 
 [02:16:35] Art Bell:  
-Now we already talked about the number of $80 billion. It might be more, might be less. Who knows? Okay.
+Now we already talked about the number of $80 billion. It might be more, might be less. Who knows?
 
 [02:16:40] Caller 13 (Chris):  
-And the second question, which is a lot more exciting, is which
+Okay. And the second question, which is a lot more exciting, is-
 
 [02:16:44] Art Bell:  
-Is really your first question?
+Which is really your first question.
 
 [02:16:46] Caller 13 (Chris):  
 Yeah, right. Which is speculation? Could it be that those aliens that are in contact with us, or with some of us, and have made a, I'm talking about the good aliens, hopefully, and have made a secret contract with some people, maybe in the secret government, have finally decided that those people that they've made a contact with are no longer trustworthy, that they're leading the planet to destruction, that they're violating the spiritual laws, and they've decided to switch sides, which is why what's going on now with the two of you and more people is actually going on?

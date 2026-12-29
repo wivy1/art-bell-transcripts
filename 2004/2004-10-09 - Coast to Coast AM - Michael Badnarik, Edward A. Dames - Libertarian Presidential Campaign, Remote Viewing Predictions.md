@@ -1693,7 +1693,7 @@ That was the coordinate remote viewing system that the father of remote viewing,
 Is that a valid manual now, Ed?
 
 [02:18:04] Ed Dames:  
-It's let's see what would how would I equate that to? It's sort of like the principles of flight as opposed to flying an F-111 or an F-17.
+It's let's see what would how would I equate that to? It's sort of like the principles of flight as opposed to flying an F-111 or an F-117.
 
 [02:18:16] Art Bell:  
 Nevertheless, it's historical and apparently accurate, caller.

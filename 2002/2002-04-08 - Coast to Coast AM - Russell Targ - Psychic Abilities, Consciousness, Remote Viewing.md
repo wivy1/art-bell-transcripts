@@ -194,7 +194,13 @@ Well, actually, and my house is about 10 minutes away. We can go out. There's a 
 Oh, you're kidding! That must be, I guess. To you, does it ever get routine, or is it so cool every time?
 
 [00:32:21] Caller 5:  
-It is so cool every time because I want to go every time.
+It is so cool every time because I want to go
+
+[00:32:24] Art Bell:  
+I thought so.
+
+[00:32:25] Caller 5:  
+Every time.
 
 [00:32:26] Art Bell:  
 I thought so. I thought you'd say that. I've never attended a launch. I would love to.

@@ -338,10 +338,10 @@ Well, you know, it's funny you say that, Whitley. But as a matter of fact, Las V
 Well, there's a possibility that that's the case, and I come at this from a totally different perspective. In the sense that the one of the things that I look at is the following: approximately 12,000 years ago, about halfway, exactly halfway around the zodiac from now, something happened to this planet. I don't say that there was an impact because I can't say that for certain. But something happened to this planet, something that changed things fundamentally, and they've stayed changed. I'll tell you what I mean. The northern Arctic, from Siberia through Alaska, for example, is full of the frozen remains of mammoths and other large animals, not particularly fast-moving animals, that got caught in some kind of very, very sudden change. These animals are found routinely with food still in their mouths, with grasses and things in their stomachs that have not grown in that area since the day they died. They find frozen trees. Like they found once in Alaska, in the North Slope of Alaska, an apple tree frozen in bloom.
 
 [00:32:27] Art Bell:  
-Frozen in bloom.
+Frozen in bloom. So something occurred instantaneously.
 
-[00:32:28] Whitley Strieber:  
-So something occurred on a fine June day, 12,000 years ago. Something incredible happened to this earth. We don't know yet what it was. There's all kinds of theories about it, ranging from a theory that was held by Einstein and believed in. It was Charles Hapgood's theory that the crust of the earth sometimes can be made to shift very suddenly. This is this was the theory that he promulgated in 1958, and that Einstein agreed with. But subsequently, scientists have felt that the equatorial bulge makes the crust much tighter than that, so it couldn't really do that. They're not sure, but the fact remains that we have from that era also dating all of these flood myths. There is an ancient South American text called the *Popol Vuh* that describes a day in which the sun shot like a comet down into the southern sky.
+[00:32:29] Whitley Strieber:  
+On a fine June day, 12,000 years ago. Something incredible happened to this earth. We don't know yet what it was. There's all kinds of theories about it, ranging from a theory that was held by Einstein and believed in. It was Charles Hapgood's theory that the crust of the earth sometimes can be made to shift very suddenly. This is this was the theory that he promulgated in 1958, and that Einstein agreed with. But subsequently, scientists have felt that the equatorial bulge makes the crust much tighter than that, so it couldn't really do that. They're not sure, but the fact remains that we have from that era also dating all of these flood myths. There is an ancient South American text called the *Popol Vuh* that describes a day in which the sun shot like a comet down into the southern sky.
 
 [00:33:37] Art Bell:  
 So it may be that one fine June day, with everything blooming and life seeming to have no end and being beautiful, that it would suddenly, without warning, simply end.
@@ -472,13 +472,13 @@ All right. Here's another one. It is my understanding, Whitley, that there are n
 Well, that's very- that could be true. There's no way to know that whether or not that's true at the present time. We do seem to be seeing more objects than we've seen in the past, though, especially with regard to comets. And comets being very visible, we are certainly recording the appearance of any number of new comets just presently. I don't think it's fair to conclude that there are more objects like asteroids and meteors out there now than there have been previously. But it's also true that there's no way to know for certain.
 
 [00:47:02] Art Bell:  
-All right, here's another good one, Art. I think Whitley will agree that there may be a quote conditioning end quote effort underway with regard to UFOs. Could this also be occurring with regard to a possible asteroid hit. NBC's two-part asteroid movie was preceded last week by three minutes to impact on the Discovery Channel. There is an upcoming NBC special titled "Asteroids: Deadly Impact" at the end of February. TBS will be hitting us with "Fire from the Sky" in March. And earlier tonight, CNN reported that scientists think that the meteor that killed the dinosaurs 65 million years ago might have actually hit off the coast of Florida. Is somebody trying to condition us for the possibility of a disaster that most of us can't even imagine, Louis?
+All right, here's another good one, Art. I think Whitley will agree that there may be a quote conditioning end quote effort underway with regard to UFOs. Could this also be occurring with regard to a possible asteroid hit. NBC's two-part asteroid movie was preceded last week by three minutes to impact on the Discovery Channel. There is an upcoming NBC special titled "Asteroids: Deadly Impact" at the end of February. TBS will be hitting us with "Fire from the Sky" in March. And earlier tonight, CNN reported that scientists think that the meteor that killed the dinosaurs 65 million years ago might have actually hit off the coast of Florida. Is somebody trying to condition us for the possibility of a disaster that most of us can't even imagine? Louis in San Diego.
 
 [00:47:50] Whitley Strieber:  
-Well, in addition to that, last month in the *Popular Science* cover story was about. Oh no, I'm sorry. It was about the ice. *The New Yorker* had a cover story about the possibility of an impact as well. It's really on people's minds right now to an extraordinary degree. It's quite true, and it's funny the way it's happened like that. I know that when I there's a lot about it in my book too. I mean, I don't know why that would be. I'm certainly not part of any consciously part of any conditioning effort, and yet a good third of my book is about this subject. Why that would be? I was even writing a novel, as I said earlier, about an impact, and I stopped because there seemed to be so much about it already that my novel would be all old hat.
+Well, in addition to that, last month in the *Popular Science* cover story was about. Oh no, I'm sorry. It was about the ice. *The New Yorker* had a cover story about the possibility of an impact as well. It's really on people's minds right now to an extraordinary degree. It's quite true, and it's funny the way it's happened like that. I know that when I there's a lot about it in my book too. I mean, I don't know why that would be. I'm certainly not part of any consciously part of any conditioning effort, and yet a good third of my book is about this subject. Why that would be? I was even writing a novel, as I said earlier, about an impact, and I stopped because there seemed to be so much about it already that my novel would be all old hat by the time it came out.
 
 [00:48:42] Art Bell:  
-Okay, well, all right. You tell us then. You wrote about it. You wrote the book. Why did you write so much about it?
+Okay, well, you- all right. You tell us then. You wrote about it. You wrote the book. Why did you write so much about it?
 
 [00:48:48] Whitley Strieber:  
 I don't honestly know. I mean, it's a very strange thing, and I would be very interested to get a group of the people who have been. I mean, after all, some writers, all of these different things, must have started with writers and directors. That's where they always start. People decided to write about this or to make films about it, and so on. Everyone seems to have decided to do it at the same time. I don't feel like I was part of any conditioning process. My guess is that none of the writers do, but somehow or another, we've all ended up doing this at the same time.
@@ -1716,10 +1716,16 @@ Yes, Mr. Strieber. Curious to ask you if- have you- are you familiar with the Bo
 It's the Book of Enoch. It is not officially recognized by the church because-
 
 [02:37:41] Whitley Strieber:  
-Oh yes, it's one of- yeah, it's in the Apocrypha. I know.
+Oh yes, it's one of- yeah, it's in the Apocrypha. I know what it is.
 
 [02:37:44] Caller 15:  
-Right. Interesting enough, you mentioned crystals in the middle of the earth. It states in Enoch that that is indeed the case in the description of hell. Interesting also is it correlates almost all the angels and the new Dead Sea Scrolls that have recently been put into print by Michael Wise, Martin Abegg, Edward Cook confirm what is being said throughout the Book of Enoch, and I was just perhaps interested if you were familiar with the book and had read it.
+Yeah, right.
+
+[02:37:45] Whitley Strieber:  
+Yeah.
+
+[02:37:46] Caller 15:  
+Interesting enough, you mentioned crystals in the middle of the earth. It states in Enoch that that is indeed the case in the description of hell. Interesting also is it correlates almost all the angels and the new Dead Sea Scrolls that have recently been put into print by Michael Wise, Martin Abegg, Edward Cook confirm what is being said throughout the Book of Enoch, and I was just perhaps interested if you were familiar with the book and had read it.
 
 [02:38:24] Whitley Strieber:  
 I don't remember. I don't- I'm not familiar with it. I am familiar, however, with the idea that the core of the Earth may be an iron crystal. That was reported on April the 4th, 1995, in *The New York Times*, and it's a fascinating hypothesis, especially because of its implications in terms of the way the Earth may, for example, if the Earth is shocked by a sufficient impact, how will it actually react to that? In other words, is this crystal going to resonate in some manner? I mean, there's all kinds of things.
@@ -2423,10 +2429,10 @@ And you know, you got another one. This Hogan, he comes on your show, and he say
 Oh, you mean Wayne Green's
 
 [03:17:53] Caller 29:  
-on the book that Wayne Green is distributing?
+on the book that Wayne Green is distributing, yeah.
 
 [03:17:56] Art Bell:  
-Yeah. Uh huh. Well, it sounds like it would make an interesting debate to me.
+Uh huh. Well, it sounds like it would make an interesting debate to me.
 
 [03:18:01] Caller 29:  
 It would be momentous.

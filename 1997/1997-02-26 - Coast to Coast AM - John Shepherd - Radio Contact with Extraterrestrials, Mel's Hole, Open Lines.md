@@ -341,13 +341,13 @@ All right. So, again, referring to this photograph, what, in God's name, is all 
 Okay, you're looking. Are you talking about the one where I'm standing down in the lower level of the accelerator lab? I'm sure.
 
 [00:34:53] Art Bell:  
-An accelerator lab. Okay.
+An accelerator lab. Okay. Yes.
 
 [00:34:57] John Shepherd:  
-For sure. Okay.
+For sure.
 
 [00:34:57] Art Bell:  
-All right. It's gigantic. Whatever it is, it towers way, way above you.
+Okay. All right. It's gigantic. Whatever it is, it towers way, way above you.
 
 [00:35:02] John Shepherd:  
 18 feet 6 inches.

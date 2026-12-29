@@ -113,7 +113,13 @@ Not at all.
 Right.
 
 [00:27:24] Art Bell:  
-He'll even joke about it. Mm-hmm. And that's because he's been there. And you're telling me that this soul travel business, if you can achieve it, takes you. Do you think to the exact same realm, or is there some sort of subtle difference, what?
+He'll even joke about it.
+
+[00:27:25] Albert Taylor:  
+Mm-hmm.
+
+[00:27:27] Art Bell:  
+And that's because he's been there. And you're telling me that this soul travel business, if you can achieve it, takes you. Do you think to the exact same realm, or is there some sort of subtle difference, what?
 
 [00:27:46] Albert Taylor:  
 Well, initially, you know, the one thing about Dannion that that really comforted me is I was having these experiences and I had no one to talk to about it because, first of all, there's people in my family who've been having it, but they were so fearful about it and so let's say affected by religious dogmas that just talking about something like this terrified them. So when I did meet Dannion, it was wonderful that I met someone that here he had a near death, but I've been having these experiences since I was five, and yet I could talk to him about the experiences in detail, and he understood and could shed some light on the subject. Now, as far as going to the actual places that a person who has a near-death experience goes to initially. I would say yes. Initially, when you leave the body via death or trauma, like a near-death experience, or via the out-of-body experience, you end up on what some people call the astral plane, or you may call it the first level, right above the physical. Most people do go to that level. Some people don't transition beyond that level. So there's a lot of spirits and people who have passed that are on the astral plane. But in the near-death experience, a lot of people transition past that and actually go to a higher level vibration, and that's where they experience the light that they talk about.

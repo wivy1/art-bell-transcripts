@@ -2944,10 +2944,10 @@ You've got to be kidding!
 In planning.
 
 [02:53:41] Art Bell:  
-Well, why not? Well, of
+Well, why not just-
 
 [02:53:42] Caller 50 (Matt):  
-Course.
+Well, of course.
 
 [02:53:43] Art Bell:  
 Why not? Why not just a full series? You know, showing the FBI getting close, closing in as they do in these series. The Unabomber just barely escaping. It could be a full 17-year run.

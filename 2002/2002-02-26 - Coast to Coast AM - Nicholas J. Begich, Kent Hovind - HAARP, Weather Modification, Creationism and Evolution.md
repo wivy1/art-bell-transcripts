@@ -773,7 +773,7 @@ I think it's down in the valley, about 17 miles away from Mount Ararat, but I do
 Yeah, I've seen the photographs. They're fairly compelling, aren't they?
 
 [00:57:19] Kent Hovind:  
-Yes, and I'm going over to Turkey next week actually, and maybe I'll get to see it. But it doesn't matter to me. I'm not sure anything would be left of a wooden boat 4,500 years old.
+Yes, and I'm going over to Turkey next week actually, and maybe I'll get to see it. But it doesn't matter to me. I'm not sure anything would be left of a wooden boat 4,400 years old.
 
 [00:57:30] Art Bell:  
 No, but it sure looks like a wooden boat up there on Ararat. Dr. Hovind, stand by. So you know we're going to be going to the lines pretty early in this program, and it should be pretty interesting, I would say.
@@ -2066,7 +2066,7 @@ The idea that all life was wiped out on the Earth, save that which was stored in
 Yeah, the Nephilim all gurgled and
 
 [02:05:33] Caller 12:  
-Exactly. Okay, so. Well, my question is related to that. The number of species on the planet today is unbelievably large. There's 750,000 species alone of insects, which means he would have had to collect 1.5 million insects alone and be able to tell the difference between male and female, which it's quite difficult to do, even for experts in some species.
+Exactly. Okay, so. Well, my question is related to that. The number of species on the planet today is unbelievably large. There's 750 species alone of insects, which means he would have had to collect 1.5 million insects alone and be able to tell the difference between male and female, which it's quite difficult to do, even for experts in some species.
 
 [02:06:06] Art Bell:  
 Okay, let's stop right there.
@@ -2195,7 +2195,7 @@ No, no, just go by the size. I mean, understand?
 Okay. This is assuming numerous different things. Okay, he's taking today's number of species. Of course, if you look at the evolutionist, he'll say every species in the world came from a rock 4.6 billion years ago.
 
 [02:10:02] Caller 12:  
-You think it means species without evolution?
+You can't get new species without evolution.
 
 [02:10:05] Kent Hovind:  
 Well, Noah brought basic kinds of animals,

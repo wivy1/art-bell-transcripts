@@ -1925,7 +1925,13 @@ Let me tackle that one.
 All right.
 
 [02:30:29] David Wilcock:  
-This ties in directly with the new/ancient paradigm of hyperdimensional physics that is exposed in a wide berth of data, and that goes all the way back to the supposedly Atlantean vision of Hermes or Thoth-Hermes Trismegistus, which is the backbone, incidentally, of the Freemasonry. And in that vision, a dragon came before Thoth-Hermes, and the dragon called itself Poimandres, and it indicated that it was a symbol for the universal mind. Now, this dragon told Hermes, among other things, that the universe was composed of spheres of existence, and that there were eight spheres altogether. Now, the Hindus date themselves as being 18,000 years old in terms of the oldest scriptures, the Vedas, which are probably the oldest documents that we still have on Earth that we can read now. And in the Vedas, they describe- Scott was mentioning earlier the chakra systems.
+This ties in directly with the new/ancient paradigm of hyperdimensional physics
+
+[02:30:39] Art Bell:  
+Mm-hmm.
+
+[02:30:40] David Wilcock:  
+that is exposed in a wide berth of data, and that goes all the way back to the supposedly Atlantean vision of Hermes or Thoth-Hermes Trismegistus, which is the backbone, incidentally, of the Freemasonry. And in that vision, a dragon came before Thoth-Hermes, and the dragon called itself Poimandres, and it indicated that it was a symbol for the universal mind. Now, this dragon told Hermes, among other things, that the universe was composed of spheres of existence, and that there were eight spheres altogether. Now, the Hindus date themselves as being 18,000 years old in terms of the oldest scriptures, the Vedas, which are probably the oldest documents that we still have on Earth that we can read now. And in the Vedas, they describe- Scott was mentioning earlier the chakra systems.
 
 [02:31:49] Art Bell:  
 Yes.

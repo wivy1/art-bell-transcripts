@@ -1426,13 +1426,13 @@ It was kind of another interesting point. Quickly here is from seeing that strai
 If you can get me a copy of those drawings, I'll get them on the website.
 
 [02:19:43] Chris:  
-Yeah, I can get those.
+Yeah, I can get those, get them there.
 
 [02:19:44] Art Bell:  
-Can you? All right. Well, that's one whale of a tale, folks. So,
+Can you? All right. Well, that's one whale of a tale, folks.
 
 [02:19:49] Mark:  
-Art.
+So, Art.
 
 [02:19:50] Art Bell:  
 Yes.

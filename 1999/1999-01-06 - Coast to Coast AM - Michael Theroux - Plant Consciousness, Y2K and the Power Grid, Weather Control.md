@@ -1046,10 +1046,16 @@ But I think it's an interesting thing to think about. Because I would hope that 
 Well, no offense, but I recall a 60 Minutes segment in which they told us that the U.S. government went to Radio Shack to buy parts for the MX missile. Remember that?
 
 [01:18:43] Michael Theroux:  
-Yes. That one was a little hard to believe,
+Yes. That one was a little hard to believe, but...
 
-[01:18:46] Art Bell:  
-But I know. I know. They said it happened. So anyway, you're hopeful, but not absolutely confident.
+[01:18:47] Art Bell:  
+I know. I know.
+
+[01:18:49] Michael Theroux:  
+Yeah.
+
+[01:18:50] Art Bell:  
+They said it happened. So anyway, you're hopeful, but not absolutely confident.
 
 [01:18:55] Michael Theroux:  
 Yeah, I'm not real. It's like I said, with the you know the recent power outages and the strange explanations, I'm a little bit more skeptical these days.

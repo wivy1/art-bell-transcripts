@@ -1259,13 +1259,13 @@ Oh my God!
 And there's more. It's it is right around the corner, aren't? That's why I'm saying this. You know, I'm going to have to dig in soon, and I'll tell you what that means.
 
 [01:48:35] Art Bell:  
-I really, really, really don't like it when my own program scares me. It's been doing that lately because we have had a number of guests who have said roughly thing that that we are now, and this is true, of course. We are entering solar cycle 23, and we are in scientists now believe what's called the rapid ascension phase of solar cycle 23. We have already had a number of ejecta. We've had a number of X-class flares, which are the largest there are. And no matter what a caller argued with me yesterday, I've got several articles here from scientists that believe this is going to be the largest solar active solar cycle in recorded history. I mean, this is mainstream science that's beginning to say this,
+I really, really, really don't like it when my own program scares me. It's been doing that lately because we have had a number of guests who have said roughly thing that that we are now, and this is true, of course. We are entering solar cycle 23, and we are in scientists now believe what's called the rapid ascension phase of solar cycle 23. We have already had a number of ejecta. We've had a number of X-class flares, which are the largest there are. And no matter what a caller argued with me yesterday, I've got several articles here from scientists that believe this is going to be the largest solar active solar cycle in recorded history. I mean, this is mainstream science that's beginning to say this, Ed.
 
 [01:49:26] Edward A. Dames:  
-Ed. Well, it looks like there's going to be a precursor event, and this, I'm going to talk about timelines in a minute, and a number of other things associated with this. And it is scary. It is very scary. The precursor event is going to be sort of a shot across the bow, and it's very easy to see why religious people like Malachi Martin and others talk about this in a religious sense, because it is a predictable thing in terms of the collective unconscious. In fact, people will begin massively to have dreams about these kinds of things as this huge event comes up over the horizon. But that would
+Well, it looks like there's going to be a precursor event, and this, I'm going to talk about timelines in a minute, and a number of other things associated with this. And it is scary. It is very scary. The precursor event is going to be sort of a shot across the bow, and it's very easy to see why religious people like Malachi Martin and others talk about this in a religious sense, because it is a predictable thing in terms of the collective unconscious. In fact, people will begin massively to have dreams about these kinds of things as this huge event comes up over the horizon. But, but, uh-
 
-[01:50:07] Art Bell:  
-Be the intuitive part of all of us, I guess.
+[01:50:06] Art Bell:  
+That would be the intuitive part of all of us, I guess, huh?
 
 [01:50:09] Edward A. Dames:  
 That's correct. That's correct. Well, psychic doesn't have any monopoly on that kind of truth. We only have a monopoly on the accuracy and the precision. At least right now, after the tapes are out in about four months, studied that'll be different.

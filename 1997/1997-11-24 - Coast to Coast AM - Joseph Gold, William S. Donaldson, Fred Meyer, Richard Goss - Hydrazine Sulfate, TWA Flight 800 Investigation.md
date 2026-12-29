@@ -615,10 +615,10 @@ Absolutely.
 When you saw the CIA's description of what occurred, and you heard the conclusion of mechanical failure on Flight 800, how did that hit you?
 
 [01:17:06] Richard Goss:  
-You know, best describe. Looked down at the ground and shook my head. You know, I couldn't believe it. And the, you know, the cartoon of the
+You know, best describe. Looked down at the ground and shook my head. You know, I couldn't believe it. And the, you know, the cartoon of-
 
 [01:17:20] Art Bell:  
-CIA cartoon.
+The CIA cartoon.
 
 [01:17:21] Richard Goss:  
 Yeah, the CIA cartoon of. What that best describes it as a cartoon, and it was a joke.

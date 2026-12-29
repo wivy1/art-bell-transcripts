@@ -233,7 +233,13 @@ Twenty one.
 Twenty one. 21 years old. And I think were you working then? I don't think you were.
 
 [00:19:43] Michael Marcum:  
-Yeah. Actually, I was living. I was working at the local. I don't even remember the name of the industrial lumber sales. I think was the name of the place.
+Yeah. Actually, I was living-
+
+[00:19:44] Art Bell:  
+You were.
+
+[00:19:45] Michael Marcum:  
+I was working at the local. I don't even remember the name of the industrial lumber sales. I think was the name of the place.
 
 [00:19:51] Art Bell:  
 Was that's right. But not rich.
@@ -311,10 +317,16 @@ Obviously, I ended up doing the most time, but they didn't get off scot-free.
 I see. Yeah, you did do some time. There's no question about that. So you got these transformers, and you got them back to your what apartment?
 
 [00:22:52] Michael Marcum:  
-Yeah. Well, I was living in a house. In
+Yeah. Well, I was living in a house.
 
 [00:22:53] Art Bell:  
-A house, okay. And how long did you have the transformers before? You know, on the door.
+In a house, okay.
+
+[00:22:54] Michael Marcum:  
+Yeah.
+
+[00:22:55] Art Bell:  
+And how long did you have the transformers before? You know, on the door.
 
 [00:23:03] Michael Marcum:  
 Probably. I'm going for memory, rough memory here. I want to say like anywhere from four to six weeks, maybe.
@@ -1839,10 +1851,10 @@ I'm just.
 It's like when I was talking to Heather like yesterday, I was like, and I was like telling her about this experiment where they were basically taking these eight Tesla magnets, which is a really, really strong magnet. But they actually got it; the tech is mature enough where they actually make that handheld. And they were actually doing, showing it off for the Discovery Channel, where they're actually taking that thing, pulsing it into some guy's brain, where, and he's counting from one to ten while this thing's pulsing in his head, and it was actually messing with his speech centers to where he couldn't talk, where he couldn't count.
 
 [01:55:19] Art Bell:  
-I believe it. I absolutely believe it. So it's
+I believe it. I absolutely believe it. So-
 
 [01:55:22] Michael Marcum:  
-Like these guys are PhDs, and it's like, oh my God, can you? You basically know more about this than I do, and you're still doing it.
+It's like, these guys are PhDs, and it's like, oh my God, how can you? You basically know more about this than I do, and you're still doing it.
 
 [01:55:31] Art Bell:  
 It's almost like you were in a timeless coma for two years. I don't know how else to think about it. I mean, you've got to ask yourself. I certainly ask. Where was Madman for two years? Where were you? Did you simply jump through that time and land on the field? It seems that way.

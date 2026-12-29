@@ -582,7 +582,7 @@ I see it every day. We call it here the spiritual awakening. When I first starte
 
 And now there are New Age bookstores everywhere. Everyone is very open and talking about this connection that they're making to their inner self.
 
-Two of the bestsellers now, in terms of books, Embraced by the Light by Betty Eadie and James Redfield, The Celestine Prophecy, bestsellers. That would have never happened 20 years ago.
+Two of the bestsellers now, in terms of books, Embraced by the Light by Betty Eadie and James Redfield, The Celestine Prophecy, bestsellers. That would have never happened 20 years ago. Never would have happened.
 
 [00:43:38] Art Bell:  
 So okay, well, there's a good answer then. Those are, I suppose, reasons to find hope. How does New Ageism differ from traditional religion, Lori?

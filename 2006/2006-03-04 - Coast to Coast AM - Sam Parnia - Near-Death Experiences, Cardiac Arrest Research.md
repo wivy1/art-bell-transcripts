@@ -1639,6 +1639,9 @@ So, in other words, sir, you're volunteering to be flatlined. Is that correct?
 [02:17:54] Sam Parnia:  
 No, I think you're doing that.
 
+[02:17:54] Caller 10 (Peter):  
+I'm sorry?
+
 [02:17:55] Art Bell:  
 I'm kidding with them. All right. Well, I don't know if there's any way you can become involved, Doctor. Is there?
 

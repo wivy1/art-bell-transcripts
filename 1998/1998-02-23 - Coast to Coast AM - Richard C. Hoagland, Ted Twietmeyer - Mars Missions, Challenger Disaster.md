@@ -1310,7 +1310,13 @@ Now, what happens when you tilt or strain sideways on a cylinder made up of sepa
 Sure, you burn a hole through,
 
 [01:33:43] Richard C. Hoagland:  
-And then the gas will escape sideways. In other words, if this doesn't go off exactly within microseconds of the timing, the sideways forces with all that enormous thrust trying to get this thing in the air, understood, and it being held down, you could do irreparable damage to the integrity of the solid boosters. And then 72 seconds later, you get catastrophe. Now, why would one want to cut off the sensor system to the pad at that critical release point? Suppose someone wanted those hold down explosive bolts to fire improperly. That the commands were literally encoded in the computer, and they wanted to cover up a deliberate sabotage in the most elegant way that would be literally untraceable, provided there was no data from the pad.
+And then the gas will escape sideways. In other words, if this doesn't go off exactly within microseconds of the timing, the sideways forces with all that enormous thrust trying to get this thing in the air,
+
+[01:33:56] Art Bell:  
+Understood.
+
+[01:33:57] Richard C. Hoagland:  
+and it being held down, you could do irreparable damage to the integrity of the solid boosters. And then 72 seconds later, you get catastrophe. Now, why would one want to cut off the sensor system to the pad at that critical release point? Suppose someone wanted those hold down explosive bolts to fire improperly. That the commands were literally encoded in the computer, and they wanted to cover up a deliberate sabotage in the most elegant way that would be literally untraceable, provided there was no data from the pad.
 
 [01:34:36] Art Bell:  
 Provided there was no data, and there was no data because somebody, a person, went in, flipped up the protector, and threw the switch to off. Ted, you never got an answer about who that was, why they did it. No satisfactory answer at all.

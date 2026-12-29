@@ -1165,16 +1165,22 @@ I suppose today in your business you almost have to be a computer expert.
 Yes.
 
 [01:08:28] Art Bell:  
-Or if not, then you got to
+Or if not, then-
 
-[01:08:29] Edmund Pankau:  
-Have somebody that works for you that is.
+[01:08:28] Edmund Pankau:  
+Or you got to have somebody that works for you that is.
 
 [01:08:31] Art Bell:  
-That is right, right, right.
+That is. Right, right.
+
+[01:08:33] Edmund Pankau:  
+Yeah.
+
+[01:08:33] Art Bell:  
+Right. And-
 
 [01:08:34] Edmund Pankau:  
-And I have people that work for me. See, Art, you and I grew up before color television.
+I have people that work for me. See, Art, you and I grew up before color television.
 
 [01:08:40] Art Bell:  
 That's correct.

@@ -1850,7 +1850,13 @@ And as I recall correctly, I'm not a physicist at all. But as I recall correctly
 Right.
 
 [02:31:13] Caller 22 (Rick):  
-That was a point which things began to stabilize. That was his explanation that things began to stabilize the universe, and it wasn't for it dropping off at that point that it never would have stabilized the universe that we know now.
+That was a point which things began to stabilize.
+
+[02:31:17] Art Bell:  
+Hmm.
+
+[02:31:18] Caller 22 (Rick):  
+That was his explanation that things began to stabilize the universe, and it wasn't for it drop- breaking off at that point that it never would have stabilized the universe that we know now.
 
 [02:31:28] Art Bell:  
 Well, I still don't understand, but that's okay.

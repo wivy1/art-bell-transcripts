@@ -565,10 +565,10 @@ Right. There was an amendment that was ratified in on December 10, 1812, and thr
 Wow!
 
 [00:50:57] Caller 10 (Two Birds):  
-And you
+And, um-
 
 [00:50:59] Art Bell:  
-Mean like one one word or sentence at a time? It just sort of
+You mean like one-one word or sentence at a time? It just sort of
 
 [00:51:02] Caller 10 (Two Birds):  
 No. They got control of the publishing industry and through bribery and so forth. They

@@ -3299,10 +3299,10 @@ And lastly, the word Christ is often used like a last name or a title, but that'
 Absolutely, he will chain us.
 
 [03:04:44] Caller 18 (Mark):  
-That if we
+That, that-
 
 [03:04:45] Kathleen A. Keating:  
-Want to be chained.
+If we want to be chained.
 
 [03:04:46] Caller 18 (Mark):  
 That that about covers my points. I'm really looking forward to my copy of your book.

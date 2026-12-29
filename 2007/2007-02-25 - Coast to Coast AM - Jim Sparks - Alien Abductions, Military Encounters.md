@@ -78,7 +78,7 @@ I'm from the Tri-Cities.
 Yes.
 
 [00:25:32] Caller 2 (Andrew Pierce):  
-My thing is I'm thinking maybe with all the experiments and like gravitational and stuff like that, that it's actually causing us to break through and we're actually going into where the shadow people live, and the shadow people are actually we're going into their realm and they're not.
+My thing is I'm thinking maybe with all the experiments and like gravitational and stuff like that, that it's actually causing us to break through and we're actually going into where the shadow people live, and the shadow people are actually we're going into their realm and they're not coming into our realm.
 
 [00:25:52] Art Bell:  
 Oh no, I think that's a perfectly reasonable observation. I mean, how many people have called and said when the shadow people perceive that we can see them, they run like scared rabbits. So you know, so yeah,
