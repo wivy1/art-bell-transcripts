@@ -908,10 +908,10 @@ Well, because of people's morality, religion, and politics.
 I think it's mostly politics. I don't hear even when I talk to people, or when I was talking, I talk to people around the country all the time, and the most religious of them all do not have problems by and large with stem cells that are derived from the you know from the right source that do not involve abortions. If it doesn't involve abortions, usually I hear no complaints.
 
 [00:55:28] Art Bell:  
-Right. Okay. All right. So stem cells.
+Mm-hmm. Right. Okay. All right. So stem cells.
 
 [00:55:31] Ronald Klatz:  
-More of the politics, and it's used as an excuse to hinder advancements in certain areas. Unfortunately, you know, it's said that there are more politics in medicine than there are politics, and that's been my observation.
+Well, I think it's more of the politics, and it's used as an excuse to hinder advancements in certain areas. Unfortunately, you know, it's said that there are more politics in medicine than there are politics, and that's been my observation.
 
 [00:55:43] Art Bell:  
 All right, doctor, where can we go with stem cells? You've told me where we are, and in repair of some things. When we really grasp this technology fully, where can we go with stem cells? What could be done?
@@ -1293,7 +1293,13 @@ Marijuana has been a has been the cornerstone of drug therapy.
 Yeah,
 
 [01:23:07] Ronald Klatz:  
-And the for the world. Well, I you know ten thousand years.
+In the- for the world.
+
+[01:23:09] Art Bell:  
+Well, I, you know-
+
+[01:23:09] Ronald Klatz:  
+For the world for the last ten thousand years.
 
 [01:23:12] Art Bell:  
 Yeah, giving Doctor Gupta credit here because I'm just a radio talk show host. He's a medical consultant to a gigantic network, and he blew the top off this what a couple years ago now.

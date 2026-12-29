@@ -320,10 +320,10 @@ Does that mean anything then, in terms of since we have an event that we can beh
 I think it means a great deal, just from my knowledge of Hopi prophecy and the knowledge of the prophecies that I, you know, have been working with. It states we are living in the times of changes now, and as the Master Teachers continuously stated as they were giving this material, they always said, "We are going. You will. You. You are in them now. The time is now, and that it's very important that we make careful choices now. That we start thinking about, you know, how we're living and and careful choices today. Careful choices.
 
 [00:29:28] Art Bell:  
-But their their now and our now may not be exactly the same now. So you're
+But their their now and our now may not be exactly the same now. So I-
 
-[00:29:34] Lori Toye:  
-Absolutely right.
+[00:29:33] Lori Toye:  
+You're absolutely right.
 
 [00:29:34] Art Bell:  
 I understand the timelines are difficult to call.
@@ -2174,16 +2174,16 @@ Yeah, total change. I mean, that's a drastic change.
 This should really change Antarctica too.
 
 [02:22:55] Lori Toye:  
-Oh yes. Oh yes. In fact, they're
+Oh yes. Oh yes. In fact, uh-
 
-[02:22:57] Caller 17:  
-In ice in the form of ice.
+[02:22:56] Caller 17:  
+A lot, a lot of fresh water down there in, in ice, in the form of ice.
 
 [02:22:59] Lori Toye:  
-Well, that's prophecy to melt, and new lands will emerge off of the South Pole. Wow.
+Well, that's prophecy to melt, and new lands will emerge off of the South Pole.
 
-[02:23:07] Caller 17:  
-Okay.
+[02:23:06] Caller 17:  
+Wow. Okay.
 
 [02:23:07] Art Bell:  
 All right, sir.

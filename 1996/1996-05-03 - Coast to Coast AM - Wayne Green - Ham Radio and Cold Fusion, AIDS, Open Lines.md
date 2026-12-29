@@ -2201,7 +2201,13 @@ Yes.
 Right.
 
 [01:51:12] Caller 5:  
-If that were to be mass produced, I don't know if I'm saying that right, but you know, if it were introduced-
+If that were to be mass produced, I don't know if I'm saying that right, but you know, if it were
+
+[01:51:18] Wayne Green:  
+Mm-hmm.
+
+[01:51:18] Caller 5:  
+Introduced-
 
 [01:51:19] Wayne Green:  
 Manufactured, right?

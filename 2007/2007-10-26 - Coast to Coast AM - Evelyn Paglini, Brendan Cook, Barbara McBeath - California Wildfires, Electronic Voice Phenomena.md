@@ -800,10 +800,19 @@ Two? Oh, I'm sorry.
 Yeah, there's two from this one.
 
 [00:57:55] Art Bell:  
-Oh, and then we go to a mausoleum. I see. There you go. Okay, so two at the Brewery Lodge. This was just a lodge, or was it actually a brewery?
+Oh, and then we go to a mausoleum. I see.
+
+[00:57:57] Brendan Cook:  
+There you go.
+
+[00:57:59] Art Bell:  
+Okay, so two at the Brewery Lodge. This was just a lodge, or was it actually a brewery?
+
+[00:58:05] Brendan Cook:  
+No, it- I believe-
 
 [00:58:05] Barbara McBeath:  
-No, it was a brewery at one time originally.
+It was a brewery at one time originally.
 
 [00:58:09] Art Bell:  
 Okay.
@@ -1271,7 +1280,13 @@ All right, this actually this is Deer Lodge Prison in Montana.
 Oh,
 
 [01:19:52] Brendan Cook:  
-Which is a huge, huge prison. It's built in the 1840s and has some pretty nasty, nasty people. Sure. But in this, and you'll kind of get the idea here. In this clip, you're going to hear GIS member Barry say, "Did the guards kill you, or did you kill yourself?" He recorded this in a place called Siberia, which was the solitary confinement area of Deer Lodge, and I believe they said they've had eight or nine deaths just in that area. And then you're going to hear an old man say, "I almost had the key."
+Which is a huge, huge prison. It's built in the 1840s and has some pretty nasty, nasty people.
+
+[01:20:01] Art Bell:  
+Sure.
+
+[01:20:02] Brendan Cook:  
+But in this, and you'll kind of get the idea here. In this clip, you're going to hear GIS member Barry say, "Did the guards kill you, or did you kill yourself?" He recorded this in a place called Siberia, which was the solitary confinement area of Deer Lodge, and I believe they said they've had eight or nine deaths just in that area. And then you're going to hear an old man say, "I almost had the key."
 
 [01:20:31] Art Bell:  
 Okay, here we go. Listen carefully.
@@ -1879,7 +1894,13 @@ And I hear on that one, I believe that it's saying he's dead. I hear he.
 Okay. But again, in a mental health facility, you know, it might not even have meaning that we would understand. I know. I guess this next one really bothers you, right?
 
 [01:46:20] Barbara McBeath:  
-Yes, it's very disturbing. Yeah. And there was no one in the building at the time that this was recorded. We had set up the laptop and had left the building. You're also going to hear water in this building. I mean, in this recording, and there's no, there was no water.
+Yes, it's very disturbing.
+
+[01:46:22] Brendan Cook:  
+Yeah. The- yeah.
+
+[01:46:23] Barbara McBeath:  
+And there was no one in the building at the time that this was recorded. We had set up the laptop and had left the building. You're also going to hear water in this building. I mean, in this recording, and there's no, there was no water.
 
 [01:46:41] Brendan Cook:  
 Now the water had been shut off at this building for, I believe, 15
@@ -2565,10 +2586,19 @@ Caller. I guess he's gone.
 Oh.
 
 [02:20:58] Art Bell:  
-Devon, are you still there? No, Devon's gone. Okay, so I guess that was it. He was wondering if it was a question. Who broke my neck? That's right.
+Devon, are you still there? No, Devon's gone. Okay, so I guess that was it. He was wondering if it was a question, as in-
 
-[02:21:08] Brendan Cook:  
-It could be. I mean, well, again, it goes back to I definitely hear broke my neck. The first part is
+[02:21:05] Barbara McBeath:  
+Who broke my neck?
+
+[02:21:06] Art Bell:  
+That's right.
+
+[02:21:08] Barbara McBeath:  
+Yeah, it could be. I mean-
+
+[02:21:10] Brendan Cook:  
+Well, again, it goes back to I definitely hear broke my neck. The first part is
 
 [02:21:16] Art Bell:  
 Questionable.

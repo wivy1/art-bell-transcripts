@@ -44,7 +44,13 @@ When I was working on the map specifically, and the Northridge quake was very un
 You're telling me you think that quake was induced by man to relieve a pressure on the San Andreas?
 
 [00:08:43] Sean David Morton:  
-There is a body of evidence to support that opinion. Yes. That in fact the Northridge quake jumped because most of the pressure was actually building on the San Andreas Fault in Palmdale.
+There is a body of evidence to support that opinion. Yes.
+
+[00:08:46] Art Bell:  
+Wow.
+
+[00:08:46] Sean David Morton:  
+That in fact the Northridge quake jumped because most of the pressure was actually building on the San Andreas Fault in Palmdale.
 
 [00:08:52] Art Bell:  
 All right. Then the next obvious question is if that would be true, and if they knew where the quake would be in the magnitude of the quake. Why wouldn't they have at least gone out on a public limb and warned the people of Northridge?
@@ -2076,7 +2082,13 @@ Yeah, I've been noticing that Sean was saying that the 1939 was the when the Chr
 Okay.
 
 [03:14:38] Caller 8 (Lakota Bear):  
-Well, in Zechariah 14, it talks about, like Art's been saying about the quickening or tribulation. Yes. That there's not going to be too many people left in all nations. In Zechariah 14:16. What's your opinion on the asteroids hitting the Earth in 2012?
+Well, in Zechariah 14, it talks about, like Art's been saying about the quickening or tribulation.
+
+[03:14:46] Sean David Morton:  
+Yes.
+
+[03:14:46] Caller 8 (Lakota Bear):  
+That there's not going to be too many people left in all nations. In Zechariah 14:16. What's your opinion on the asteroids hitting the Earth in 2012?
 
 [03:15:02] Sean David Morton:  
 Let me give you this. I'll give you the scientific facts, and I'll give you my opinion. In 2012, there was a meteor which is going to graze the outer edge of the atmosphere. You can call most astronomers and talk to them about it. They're afraid that this meteor is going to, when it grazes the outer atmosphere, actually explode. And if it does that, then you have a whole group of smaller chunks or meteorites that rain down upon the planet. In specifically the prophecies within the pyramid, it does talk about a river of fire occurring in 2012. Specifically, that everybody thinks that they've survived, holding on to their own ways and their own technology, get literally knocked into the pit or the abyss by this river of fire. The only two meteor strikes that I've seen, from a perspective of actually traveling to the future and trying to ask them about their history, is that there is a meteor strike sometime in the year 2027, and it's way up, it's near Greenland somewhere. I mean, it's south of Greenland, and this meteor that actually explodes somewhere around late 2012, early 2013, that creates this shower of rocks all across a big chunk of the world. 100 years from now, the population of the planet is approximately 1.8 billion. So that gives you an idea. But by 2050, the entire world is completely rebuilt, and by 2075, it's a wonderful place to live.

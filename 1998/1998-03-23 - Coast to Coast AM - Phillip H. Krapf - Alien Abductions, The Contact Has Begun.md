@@ -68,7 +68,13 @@ In my at the Los Angeles Times, I didn't really see too much of it. No, I've see
 Television, of course, is leading the way, right? But even in my media, it certainly is occurring, and now, I guess in New York more than Los Angeles, it is occurring in the newspaper industry. Now, when you read the L.A. Times of today, and I'm sure you want to be careful here, so maybe I ought not make it the L.A. Times. When you read any big city newspaper today, do you sort of cringe at some of what's covered, like the, you know, the presidential sex scandals and so forth?
 
 [00:13:57] Phillip H. Krapf:  
-I'm very disappointed in the way it's been covered. Yes, I find it almost bordering on disgraceful. Oh, yes, and I do read my daily newspaper, and that is the Los Angeles Times, and that's basically the only newspaper I read. I don't read it as carefully as I used to when I was working there because I was paid to read it, but I still read it pretty thoroughly. But that's the only newspaper I do read.
+I'm very disappointed in the way it's been covered. Yes, I find it almost bordering on disgraceful.
+
+[00:14:04] Art Bell:  
+Oh!
+
+[00:14:05] Phillip H. Krapf:  
+Yes, and I do read my daily newspaper, and that is the Los Angeles Times, and that's basically the only newspaper I read. I don't read it as carefully as I used to when I was working there because I was paid to read it, but I still read it pretty thoroughly. But that's the only newspaper I do read.
 
 [00:14:21] Art Bell:  
 Well, then you would be in a particularly interesting place to be able to judge the changes that have occurred since you left. No doubt about it, because as you said, you read it for a living.
@@ -326,7 +332,13 @@ I don't know. All I know is I awoke suddenly with a start.
 Okay, and when you awoke, the first thing you noticed was a light.
 
 [00:29:28] Phillip H. Krapf:  
-The light. And so I, well, okay, let's find out what's going on here. Sure. Jumped out of bed, headed for the wall switch to turn on the light in the room, and at that point, this light narrowly focused upon me, and the next thing I know,
+The light. And so I, well, okay, let's find out what's going on here.
+
+[00:29:33] Art Bell:  
+Sure.
+
+[00:29:33] Phillip H. Krapf:  
+Jumped out, jumped out of bed, headed for the wall switch to turn on the light in the room, and at that point, this light narrowly focused upon me, and the next thing I know,
 
 [00:29:47] Art Bell:  
 As in a beam, Phillip?
@@ -464,7 +476,13 @@ In this genre, I just didn't follow these stories. It didn't, if it didn't appea
 Well, that's because that's where you work. And plus, I'm sure that the pressures at the Los Angeles Times would really prevent you from moving into or even being interested in that kind of material. And so I fully understand that
 
 [00:35:16] Phillip H. Krapf:  
-I had no interest in it. I had no interest in stories of alien abductions because I didn't believe them. Sure. I didn't have any interest in extraterrestrials because I didn't think there was enough evidence to support the belief that they are here. I did not. I was not a disbeliever in the possibility of extraterrestrial life because it's a big universe out there and I thought it would be actually quite surprising if there wasn't life out there. I just never felt that the evidence there was enough evidence to support the belief that they were indeed here. And so I never read in that genre. I'd never read in the metaphysical new age genre. I wasn't interested.
+I had no interest in it. I had no interest in stories of alien abductions because I didn't believe them.
+
+[00:35:23] Art Bell:  
+Sure.
+
+[00:35:24] Phillip H. Krapf:  
+I didn't have any interest in extraterrestrials because I didn't think there was enough evidence to support the belief that they are here. I did not. I was not a disbeliever in the possibility of extraterrestrial life because it's a big universe out there and I thought it would be actually quite surprising if there wasn't life out there. I just never felt that the evidence there was enough evidence to support the belief that they were indeed here. And so I never read in that genre. I'd never read in the metaphysical new age genre. I wasn't interested.
 
 [00:35:58] Art Bell:  
 Okay, but surely since your experience, I'm sure you picked up a few books, and you've probably seen a photograph of the typical gray with a large oval black eyes. Blah blah blah. You've seen that picture, right?
@@ -1253,7 +1271,13 @@ Yes, sir. How do you know that everything they told you about why they're giving
 I don't. I take their word for it. They treated me with compassion, with consideration. They're the way I size them up. They're gentle people. I've been accused, of course, of being a devil who has come in contact with fallen angels.
 
 [01:24:31] Art Bell:  
-Of course. Oh, yes. Of course. I have that crowd. They're here. Believe me. So, but I mean, aside from that, I'm asking about your own. Here, you are a newspaper editor, surely, as you listened to them, as you dialogued with them, as you got this indoctrination, you called it, you were judging their credibility as you went along. Sure, obviously.
+Of course. Oh, yes. Of course. I have that crowd. They're here. Believe me.
+
+[01:24:36] Phillip H. Krapf:  
+So,
+
+[01:24:37] Art Bell:  
+But I mean, aside from that, I'm asking about your own. Here, you are a newspaper editor, surely, as you listened to them, as you dialogued with them, as you got this indoctrination, you called it, you were judging their credibility as you went along. Sure, obviously.
 
 [01:24:57] Phillip H. Krapf:  
 Sure, I accepted what they told me. I can't make it any simpler than that. I trust them. It's just I size them up, just as people do with other people. Who are you going to trust? Who are you going to believe?

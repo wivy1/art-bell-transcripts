@@ -548,10 +548,10 @@ Pardon?
 It doesn't matter. The electronic problem is going to occur.
 
 [00:35:58] Caller 6:  
-That's not what I'm discussing. Not the electronic problem, but the problem that the religious groups are presenting. They're saying they're happening at the year 2000. We're actually in the year
+That's not what I'm discussing. Not the electronic problem, but the problem that the religious groups are presenting. They're saying they're happening at the year 2000. We're actually in the year 2004.
 
 [00:36:08] Art Bell:  
-2000\. Well, there's going to be, of course, there is going to be millennium madness. Where are you in Canada?
+Well, there's going to be, of course, there is going to be millennium madness. Where are you in Canada?
 
 [00:36:12] Caller 6:  
 I'm in yes, in Salt Spring Island, B.C., Canada.
@@ -1708,10 +1708,10 @@ Yeah, Art, it's a real pleasure to get through on your show. You have a wonderfu
 Thank you.
 
 [02:21:23] Caller 7 (Cosmo):  
-Thank you. I just had some statements I wanted to make. Basically, you know, I feel that you know these technologies are controlled right now at this point, and if we ever reach the point to where it was out in the open, we would have a chance for our best minds to actually work on these technologies for a good purpose instead of
+Thank you. I just had some statements I wanted to make. Basically, you know, I feel that you know these technologies are controlled right now at this point, and if we ever reach the point to where it was out in the open, we would have a chance for our best minds to actually work on these technologies for a good purpose instead of, um, control purposes.
 
-[02:21:45] Art Bell:  
-Military application. Yeah.
+[02:21:46] Art Bell:  
+Mil- military application, yeah.
 
 [02:21:48] Caller 7 (Cosmo):  
 Yeah, and I think it's really unfortunate that you know we don't have the general public aware of some of the things that are going on in this world, and some of the things that our government may know that we may not know.
@@ -1780,7 +1780,7 @@ Yes.
 I'm not sure that I'd have the inmate population writing code about when the doors open.
 
 [02:24:47] Caller 8:  
-Oh no. Well, it would take a totally new system. I don't think you can update the system that they have.
+Oh no. Well, it would take a totally new system. Totally new system. I don't think you can update the system that they have.
 
 [02:24:56] Art Bell:  
 Any comments, Michael?

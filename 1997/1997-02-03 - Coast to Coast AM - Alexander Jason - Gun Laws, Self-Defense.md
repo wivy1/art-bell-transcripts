@@ -1744,10 +1744,28 @@ Right.
 Be impractical. So there are vests and there are vests. Now, the vests that stop rifle bullets have to have, by current technology, steel or ceramic in them. They can't be the Kevlar, polyaramid type fibers alone. They have to have something more than that, but for handgun bullets, you can generally stop almost all handgun bullets. The normal handgun bullets with fabric.
 
 [02:12:52] Caller 11 (John):  
-Being a big game hunter, I you know a lot of people say you you need the big bullet, but you know my magnum in that little bullet, you know I kill elk regular, and I have no problem. Sure. My other comment is with handguns and the shotgun. I think Art is kind of partial to the shotgun, and I am as well. I have no use for handguns, and that probably upsets a lot of people. I think they hurt people. I mean, myself for my home security, I'll take my 10 gauge double barrel. We'll call it short barrel, and not sawed off because sawed off is not legal. Four and a quarter inch buckshot. I mean, you don't have to aim it. All you have to do is point. Shoots through walls. I mean-
+Being a big game hunter, I you know a lot of people say you you need the big bullet, but you know my magnum in that little bullet, you know I kill elk regular.
+
+[02:13:01] Alexander Jason:  
+Mm-hmm.
+
+[02:13:02] Caller 11 (John):  
+And I have no problem.
+
+[02:13:03] Alexander Jason:  
+Sure.
+
+[02:13:03] Caller 11 (John):  
+My other comment is with handguns and the shotgun. I think Art is kind of partial to the shotgun, and I am as well. I have no use for handguns, and that probably upsets a lot of people. I think they hurt people. I mean, myself for my home security, I'll take my 10 gauge double barrel. We'll call it short barrel, and not sawed off because sawed off is not legal. Four and a quarter inch buckshot. I mean, you don't have to aim it. All you have to do is point. Shoots through walls. I mean-
 
 [02:13:33] Alexander Jason:  
-Well, that could be a hazard too, can't it? If you have- if you're shooting through walls, and could be somebody, good person on the other side, one of your family members or something. I'm not against what you're saying. I'm fine. But if you like that gun, that's a hell of a gun. But I hope you don't deny me the right to have a .22 if that's what I wanted.
+Well, that could be a hazard too, can't it? If you have- if you're shooting through walls, and could be somebody, good person on the other side, one of your family members or something.
+
+[02:13:42] Caller 11 (John):  
+Well, I mean-
+
+[02:13:42] Alexander Jason:  
+I'm not against what you're saying. I mean, fine. But if you like that gun, that's a hell of a gun. But I hope you don't deny me the right to have a .22 if that's what I wanted.
 
 [02:13:50] Caller 11 (John):  
 No, that's true.
@@ -2080,7 +2098,13 @@ You have to be able to control all the variables, and that's very difficult to s
 Yeah.
 
 [02:33:30] Alexander Jason:  
-So you have both hands in close proximity to the gun. You have gunshot residue perhaps on both hands. You have, you just can't tell. So sometimes that happens. I'm sure it does. But could I plan one? Oh gosh, I have to wear a decontamination suit. I mean, you wouldn't believe that. Well, you saw some of the stuff from the OJ trials. Sure. The depth of forensic science now, when they really go to town and collect everything properly and analyze it properly, you have a hard time getting away with something.
+So you have both hands in close proximity to the gun. You have gunshot residue perhaps on both hands. You have, you just can't tell. So sometimes that happens. I'm sure it does. But could I plan one? Oh gosh, I have to wear a decontamination suit. I mean, you wouldn't believe that. Well, you saw some of the stuff from the OJ trials.
+
+[02:33:45] Art Bell:  
+Sure.
+
+[02:33:45] Alexander Jason:  
+The depth of forensic science now, when they really go to town and collect everything properly and analyze it properly, you have a hard time getting away with something.
 
 [02:33:53] Art Bell:  
 Awful lot of difference. Awful lot of difference between now and 100 years ago,

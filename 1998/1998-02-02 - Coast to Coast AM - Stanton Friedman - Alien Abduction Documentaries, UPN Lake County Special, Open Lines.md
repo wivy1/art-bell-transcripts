@@ -197,7 +197,13 @@ About monkey story.
 Yes,
 
 [00:20:15] Caller 4 (Tom):  
-I got a newspaper here that gives a little more information on that, and it says that these monkeys only attacked women, and one of them went to a lady's house and opened the door. That's right, and bit her. When you know she went over to see who was at the door.
+I got a newspaper here that gives a little more information on that, and it says that these monkeys only attacked women, and one of them went to a lady's house and opened the door.
+
+[00:20:30] Art Bell:  
+That's right.
+
+[00:20:31] Caller 4 (Tom):  
+And bit her when, you know, she went over to see who was, who was at the door.
 
 [00:20:35] Art Bell:  
 Do you think that animals worldwide are beginning to rebel, turn on their owners, and attack?
@@ -395,7 +401,19 @@ I don't think so.
 Stanton Friedman is there, and I think that he's four time zones away from the West Coast. I don't know. I'll ask him about that. I know there some time zones in the Pacific somewhere that are on the half hour.
 
 [00:30:49] Caller 7:  
-Uh huh. Well, it's I don't know why they even want to bother with this thing. I think it's crazy. I mean, they're talking about oh well, we'll have sunset, you know, after eight, it won't be dark till almost nine o'clock at night. Well, that's right. So what? Who cares? You know, I've never bothered setting 30 clocks ahead.
+Uh huh. Well, it's I don't know why they even want to bother with this thing. I think it's crazy. I mean, they're talking about oh well, we'll have sunset, you know, after eight, it won't be dark till almost nine o'clock at night.
+
+[00:31:02] Art Bell:  
+Well, that's right.
+
+[00:31:02] Caller 7:  
+So what? Who cares? You know,
+
+[00:31:05] Art Bell:  
+I've never
+
+[00:31:05] Caller 7:  
+I don't want to bother setting 30 clocks ahead.
 
 [00:31:07] Art Bell:  
 That's right. I thank you. I have never understood the logic of that. I have wanted to start a national movement to change it. It's a nightmare twice a year for me. I've got to change my clocks, and I have more clocks than Carter has little liver pills. Oh, I've got clocks and everything. Clocks and computers, clocks and VCRs, clocks and clocks that do change themselves. I've got, I've just got clocks that go tick tock. You know, with a long pendulum on them. I've got clocks all over the house, and I've. It takes about half the day twice a year, and I just don't understand why we're doing it. First-time caller line, you're on the air.
@@ -740,7 +758,10 @@ All right. Thank you, my friend. Right. Take care. The day the animals attacked 
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. Now, here again is Art Bell.
 
 [00:44:10] Art Bell:  
-Once again, here I am coming up in a moment, four time zones to the east of us. Stanton Friedman, nuclear physicist, and victim of a UPN television show that interviewed him, I think, and then sort of took his comments and simply interspersed them in a program he never got to see. We'll talk to him about that.                 Three guys from Houston, right? Aren't we heard there was an AP report that you were mentioned in the Lewinsky tapes? Is there any truth to this? No, none that I'm aware of. I have never known Monica, met Monica, nor the president, so there'd be no reason for my name to be mentioned. But this is how these kinds of things get started. Now, let us move east, way east, to actually. Where are you located, Stan?
+Once again, here I am coming up in a moment, four time zones to the east of us. Stanton Friedman, nuclear physicist, and victim of a UPN television show that interviewed him, I think, and then sort of took his comments and simply interspersed them in a program he never got to see. We'll talk to him about that.
+
+[00:46:49] Art Bell:  
+Three guys from Houston write, "Art, we heard there was an AP report that you were mentioned in the Lewinsky tapes. Is there any truth to this?" No, none that I'm aware of. I have never known Monica, met Monica, nor the president, so there'd be no reason for my name to be mentioned. But this is how these kinds of things get started. Now, let us move east, way east, to actually. Where are you located, Stan?
 
 [00:47:22] Stanton Friedman:  
 Fredericton, New Brunswick, Canada, 73 miles east of the beautiful border town of Houlton, Maine.
@@ -755,7 +776,13 @@ Very dense snow. I'll tell you that.
 You were far enough north, weren't you, that the great ice storm missed you.
 
 [00:47:38] Stanton Friedman:  
-Well, it's interesting. It hit towns at the southern edge of New Brunswick. There were lots of power outages. We had plenty of ice. We had plenty of storm for the first time in 18 years that I've lived here. We had to have somebody shovel off the roof. There was three feet of snow over most of it. Wow! And people worry about that, but we did not lose power. Over 400,000 people in Maine did, and of course Quebec and Ontario had over 1 million. And the roads are rotten right now. Our street is one lane instead of two lanes wide. No place to put the snow. It's strange. El Nino has done its dirty work.
+Well, it's interesting. It hit towns at the southern edge of New Brunswick. There were lots of power outages. We had plenty of ice. We had plenty of storm for the first time in 18 years that I've lived here. We had to have somebody shovel off the roof. There was three feet of snow over most of it.
+
+[00:47:54] Art Bell:  
+Wow!
+
+[00:47:55] Stanton Friedman:  
+And people worry about that, but we did not lose power. Over 400,000 people in Maine did, and of course Quebec and Ontario had over 1 million. And the roads are rotten right now. Our street is one lane instead of two lanes wide. No place to put the snow. It's strange. El Nino has done its dirty work.
 
 [00:48:16] Art Bell:  
 I'll tell you, it really has, and it's clobbering California right now.
@@ -812,10 +839,34 @@ Yeah, but see, they said the 8-millimeter film was real. They brought an expert 
 He was one of the actors.
 
 [00:52:41] Art Bell:  
-He was one of the actors. Oh yeah. Well, you must have been too. I mean, well, how did you get involved with this? What happened? I called you up, of course. You said no. I haven't even seen the show yet.
+He was one of the actors.
+
+[00:52:43] Stanton Friedman:  
+Oh yeah.
+
+[00:52:44] Art Bell:  
+Well, you must have been too. I mean,
+
+[00:52:45] Stanton Friedman:  
+Well,
+
+[00:52:46] Art Bell:  
+How did you get involved with this? What happened? I called you up, of course. You said no. I haven't even seen the show yet.
 
 [00:52:53] Stanton Friedman:  
-Well, yeah. Okay, I got a call on December 31st about being interviewed for a show about UFO abductions. Right in California. Right. Okay, and they call me back the next day with all the arrangements, and on January 2nd, I caught a plane from Fredericton to Toronto. Another one to Los Angeles. Spent overnight. Was interviewed for a little over an hour the next day. Saw my daughter for three hours in L.A. Got a plane back. Now I was asked questions by somebody who obviously was very knowledgeable about UFO abductions. She did ask me to include the question in the answer. That's a standard technique on television, of course, where the interviewer doesn't appear on camera. You know, so you have an entity, a total comment. I did not see the video, the infamous video. I was not asked about the infamous video. I was asked general questions.
+Well, yeah. Okay, I got a call on December 31st about being interviewed for a show about UFO abductions.
+
+[00:53:01] Art Bell:  
+Right.
+
+[00:53:02] Stanton Friedman:  
+In California.
+
+[00:53:03] Art Bell:  
+Right.
+
+[00:53:05] Stanton Friedman:  
+Okay, and they call me back the next day with all the arrangements, and on January 2nd, I caught a plane from Fredericton to Toronto. Another one to Los Angeles. Spent overnight. Was interviewed for a little over an hour the next day. Saw my daughter for three hours in L.A. Got a plane back. Now I was asked questions by somebody who obviously was very knowledgeable about UFO abductions. She did ask me to include the question in the answer. That's a standard technique on television, of course, where the interviewer doesn't appear on camera. You know, so you have an entity, a total comment. I did not see the video, the infamous video. I was not asked about the infamous video. I was asked general questions.
 
 [00:53:55] Art Bell:  
 What did they tell you? You were being interviewed for.
@@ -827,7 +878,13 @@ Well, the show about abductions. What I was told actually was that Dick Clark Pr
 You didn't like that, did you?
 
 [00:56:03] Stanton Friedman:  
-Well, I was. I spent three days of my life. I was interviewed for three hours. They used, I would say, 30 seconds, not quite, of my interview. People acted. I got a lot of email as a result of this program. As if the interviewee has all kinds of control, knows everything in advance. That's nonsense. Never happens that way. And even when you're live, I was on. I've been on loads of programs, but Nightline, for example, a very respectable program. Oh yes, the program was to be about the UFO cover-up, the cosmic Watergate. I was on to be on with Philip Klass, who says there ain't none, if you will. I'm going in with my blacked-out government documents from the National Security Agency and the CIA. They would not allow me to bring those on camera, even though the show is about cover-up, and these prove that there is one. I argued for several minutes, but you don't win.
+Well, I was. I spent three days of my life. I was interviewed for three hours. They used, I would say, 30 seconds, not quite, of my interview. People acted. I got a lot of email as a result of this program. As if the interviewee has all kinds of control, knows everything in advance. That's nonsense. Never happens that way. And even when you're live, I was on. I've been on loads of programs, but Nightline, for example, a very respectable program.
+
+[00:56:34] Art Bell:  
+Oh yes.
+
+[00:56:35] Stanton Friedman:  
+The program was to be about the UFO cover-up, the cosmic Watergate. I was on to be on with Philip Klass, who says there ain't none, if you will. I'm going in with my blacked-out government documents from the National Security Agency and the CIA. They would not allow me to bring those on camera, even though the show is about cover-up, and these prove that there is one. I argued for several minutes, but you don't win.
 
 [00:57:02] Art Bell:  
 What did they say?
@@ -1049,7 +1106,13 @@ Yeah, and that I object to. Now I had people complaining to me that that woman w
 So were the little aliens.
 
 [01:16:28] Stanton Friedman:  
-So were the aliens. They aliens. They were listed as Alien One and Alien Two in the credits. So was the sheriff. So was the news reporter. And you know, there's a fine line between fraud and fiction. I guess it'll be interesting to see what they say about it. But you know, look, here we are talking about it. Lots of other people talking about it. And I personally believe that a lot of people watching probably learned something from Yvonne Smith's comments, from my comments. Sure. They probably learned, raised an eyebrow at the comments of the skeptic. Maybe that's good, you know. So you know, a baseball player is gets what 5 million a year if he hits gets a hit a third of the time. Third of the time, right? Okay, was this thing a hit? No, not even a third of the time.
+So were the aliens. They aliens. They were listed as Alien One and Alien Two in the credits. So was the sheriff. So was the news reporter. And you know, there's a fine line between fraud and fiction. I guess it'll be interesting to see what they say about it. But you know, look, here we are talking about it. Lots of other people talking about it. And I personally believe that a lot of people watching probably learned something from Yvonne Smith's comments, from my comments.
+
+[01:17:00] Art Bell:  
+Sure.
+
+[01:17:01] Stanton Friedman:  
+They probably learned, raised an eyebrow at the comments of the skeptic. Maybe that's good, you know. So you know, a baseball player is gets what 5 million a year if he hits gets a hit a third of the time. Third of the time, right? Okay, was this thing a hit? No, not even a third of the time.
 
 [01:17:24] Art Bell:  
 Well, it was. I think it was widely seen. The night of its airing, I really was unable to talk about anything else. That's all people wanted to talk about.
@@ -1460,7 +1523,13 @@ I listen to you all the time. And with nuclear, biological weapons?
 No. Oh, that really is actually though a good question. In other words, we're talking about pinpoint bombing in Iraq of biological sites.
 
 [02:02:19] Stanton Friedman:  
-Yeah, how much good bad stuff do you spread around? Normally, you'd expect that a nice, neat nuclear explosion will destroy, vaporize, convert, change anything nearby if it's accessible to it. Now, you notice that Hiroshima is a thriving city these days. That was a small bomb, but if you're underground, how far apart to find underground facilities? Yes, I know. And one of the reason they're there is so that if you drop a nuke, and we're working on you know bombs that penetrate through the ground before they explode, so it depends on how good a job you do, and you know if you destroy yourself with the poison gas, what have you gained?
+Yeah, how much good bad stuff do you spread around? Normally, you'd expect that a nice, neat nuclear explosion will destroy, vaporize, convert, change anything nearby if it's accessible to it. Now, you notice that Hiroshima is a thriving city these days. That was a small bomb, but if you're underground, how far apart to find underground facilities?
+
+[02:02:51] Art Bell:  
+Yes, I know.
+
+[02:02:52] Stanton Friedman:  
+And one of the reason they're there is so that if you drop a nuke, and we're working on you know bombs that penetrate through the ground before they explode, so it depends on how good a job you do, and you know if you destroy yourself with the poison gas, what have you gained?
 
 [02:03:11] Art Bell:  
 Well, right, but potentially burn everything up.
@@ -1727,7 +1796,7 @@ Well, I read the book, and I was didn't like the book. There were too many potsh
 It does. It has been said then, though, that if time travel is possible, where are the time travelers?
 
 [02:33:13] Stanton Friedman:  
-Well, you know, there's the old Fermi paradox. Enrico Fermi, great Italian scientist, set up the first nuclear chain reactor and reaction at the University of Chicago. One of the reasons I went there. He died while I was a student there. As a matter of fact, Fermi. Yes. So where are they? You know, and I think if we look, we'll see they're all over the place. Now they're not on, you know, late-night television, and I don't think you've had any aliens on yet, have you?
+Well, you know, there's the old Fermi paradox. Enrico Fermi, great Italian scientist, set up the first nuclear chain reactor and reaction at the University of Chicago. One of the reasons I went there. He died while I was a student there, as a matter of fact. Fermi asked, "So where are they?" You know, and I think if we look, we'll see they're all over the place. Now they're not on, you know, late-night television, and I don't think you've had any aliens on yet, have you?
 
 [02:33:40] Art Bell:  
 Well, this show may be an exception.

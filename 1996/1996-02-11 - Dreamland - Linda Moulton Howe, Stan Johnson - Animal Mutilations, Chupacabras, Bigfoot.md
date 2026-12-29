@@ -1337,13 +1337,25 @@ Thanks, sir.
 You know, Stan. I've got to kind of agree with him in a way. I'm a little concerned about the way you're presenting this. You know, tying it up with aliens that are protecting us in the fifth dimension, and it all seems awfully wild to me.
 
 [00:54:20] Stan Johnson:  
-Well, the how is that so many people have seen spaceships and seen stuff like that? Are they all liars too? No, and people have been say they're being abducted. Are they liars?
+Well, the how is that so many people have seen spaceships and seen stuff like that? Are they all liars too?
+
+[00:54:28] Art Bell:  
+No, and I -
+
+[00:54:29] Stan Johnson:  
+So many people has been - say they're being abducted. Are they liars?
 
 [00:54:33] Art Bell:  
-Well, there's no there's no way. Okay, Stan, Stan, there's there's no
+Well, there's no there's no way.
 
-[00:54:39] Stan Johnson:  
-Money, old fellow.
+[00:54:34] Stan Johnson:  
+I have no reason. I have no reason to do this.
+
+[00:54:36] Art Bell:  
+Okay, Stan, Stan, there's there's no -
+
+[00:54:38] Stan Johnson:  
+Not making money off of it.
 
 [00:54:40] Art Bell:  
 Uh huh. Well, yes, you are. You wrote a book.
@@ -2250,7 +2262,7 @@ Okay?
 Okay. That clears me up. Thank you very much.
 
 [01:33:42] Art Bell:  
-Yeah - you bet. That was on my program, as a matter of fact. We'll be right back.
+Yeah, that - you bet. That was on my program, as a matter of fact. We'll be right back. Although we -
 
 [01:33:47] Art Bell:  
 G M X. Back now to the phones, wildcard line, you're on the air. Hi,

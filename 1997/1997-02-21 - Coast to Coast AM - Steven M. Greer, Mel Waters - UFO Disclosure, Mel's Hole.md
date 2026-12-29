@@ -2832,10 +2832,10 @@ Right. So you would think that your fishing line with a weight on it at some poi
 Yeah, yeah, yeah.
 
 [03:00:29] Art Bell:  
-It's the line
+That's amazing.
 
 [03:00:30] Mel Waters:  
-Is not moving freely. I mean, you know, it still falls under its own weight.
+The line is not moving freely. I mean, you know, it still falls under its own weight.
 
 [03:00:36] Art Bell:  
 Oh, that's amazing. Let's let some of the audience ask you questions.

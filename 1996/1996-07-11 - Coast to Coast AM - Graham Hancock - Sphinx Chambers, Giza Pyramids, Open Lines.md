@@ -509,10 +509,16 @@ Yes.
 A couple of things bothered me. I was wondering why these shafts were aligned on different stars when the shafts conclude at the at their bases and angle off, thereby you can't see up the shafts. And I was wondering if these shafts were continued on their normal course, would they possibly align on any chambers that we are unaware of in the Great Pyramid? And had one more question.
 
 [01:09:18] Art Bell:  
-All right, well, hold that one. Let's tackle that one. Yeah, it is interesting.
+All right, well, hold that one. Let's tackle that one.
+
+[01:09:20] Caller 4 (Ken):  
+Okay.
+
+[01:09:21] Art Bell:  
+It is interesting.
 
 [01:09:21] Graham Hancock:  
-Let's tackle that one first. The shafts were never intended as sighting instruments on stars. The two shafts from the upper chamber, which cut all the way through the body of the monument and exit on the outside of the monument, the southern shaft of the upper chamber targeted the lowest of the three stars of Orion's belt in 2500 BC. But it was never intended as a sighting instrument by which that star could be seen. As a matter of fact, the shaft first goes in horizontally for about 8 feet before rising at the 45-degree angle that that targets it, like the barrel of a gun on that star. So there's a what is intended here is a symbolic connection with the star, not a not any kind of sighting instrument. And secondly, in terms of hidden chambers, the most inviting shafts are the northern and southern shafts of the lower chamber, which Egyptologists, on no good basis, like to call the Queen's Chamber.
+Yeah, let's, let's, let's, let's tackle, tackle that one first. The shafts were never intended as sighting instruments on stars. The two shafts from the upper chamber, which cut all the way through the body of the monument and exit on the outside of the monument, the southern shaft of the upper chamber targeted the lowest of the three stars of Orion's belt in 2500 BC. But it was never intended as a sighting instrument by which that star could be seen. As a matter of fact, the shaft first goes in horizontally for about 8 feet before rising at the 45-degree angle that that targets it, like the barrel of a gun on that star. So there's a what is intended here is a symbolic connection with the star, not a not any kind of sighting instrument. And secondly, in terms of hidden chambers, the most inviting shafts are the northern and southern shafts of the lower chamber, which Egyptologists, on no good basis, like to call the Queen's Chamber.
 
 [01:10:22] Caller 4 (Ken):  
 Right.
@@ -749,7 +755,13 @@ And I started to talk about the possibility that, in a sense, it never was destr
 And it may be that time again. Wildcard line, you're on the air with Graham Hancock. Hi.
 
 [01:33:27] Caller 8:  
-Hi, hi, Graham. Hi, Art, and I. Thank you so much for the show.
+Hi, hi, Graham.
+
+[01:33:29] Graham Hancock:  
+Hi.
+
+[01:33:29] Caller 8:  
+And Art, and I thank you so much for the show.
 
 [01:33:32] Art Bell:  
 Sure. Where are you?
@@ -2519,10 +2531,10 @@ Well, I appreciate the fact you've made it.
 Thank you. By the way, I'm talking on a VTech. It's amazing.
 
 [03:12:28] Art Bell:  
-It is. Well, I try. I keep trying to tell people.
+It is. Well, I try. I keep trying to tell people. It's, it's-
 
 [03:12:31] Caller 36 (Joe):  
-It's well, if they buy it, they've got a 30-day guarantee. They'll never send it back. It's amazing.
+Well, if they, if they buy it, they've got a 30-day guarantee. They'll never send it back. It's amazing.
 
 [03:12:37] Art Bell:  
 I know.

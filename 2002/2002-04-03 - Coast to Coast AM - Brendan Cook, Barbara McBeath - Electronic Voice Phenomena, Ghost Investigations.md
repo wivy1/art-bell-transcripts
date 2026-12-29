@@ -1331,7 +1331,13 @@ Well then, at that moment, this it was a decrepit old lady who was projected to 
 You can't.
 
 [01:42:35] Art Bell:  
-Although you struggle to do it. Absolutely. All right. Here we go, onward to number eight.
+Although you struggle to do it.
+
+[01:42:38] Barbara McBeath:  
+Mm-hmm.
+
+[01:42:38] Art Bell:  
+Absolutely str- All right. Here we go, on yet to number eight.
 
 [01:42:44] Barbara McBeath:  
 We were investigating a different residence, and you'll hear the lady say, "Walk in here blindly," and this EVP says, "Good night."
@@ -2332,17 +2338,23 @@ I don't think we saved any of them. I mean, they're just not worth it. They're-
 [02:42:31] Art Bell:  
 Okay.
 
-[02:42:32] Brendan Cook:  
-We'll try to get one though. I mean,
+[02:42:32] Barbara McBeath:  
+We'll try to get one though. I mean, we'll see-
 
 [02:42:34] Art Bell:  
-Yeah. If you do get one, just sort of include it in a CD. I'd like to hear it. Okay. Anyway, what it is that you are dismissing?
+Yeah, if you do, if you do get one, just sort of include it in, in a CD. I'd like to hear it.
 
-[02:42:41] Brendan Cook:  
-Okay. Okay.
+[02:42:39] Barbara McBeath:  
+Okay.
 
-[02:42:42] Art Bell:  
-All right. West of the Rockies, you're on the air with the GIS Group. Hi.
+[02:42:39] Art Bell:  
+Anyway, what it is that you are dismissing.
+
+[02:42:41] Barbara McBeath:  
+Okay.
+
+[02:42:41] Art Bell:  
+Okay. All right. West of the Rockies, you're on the air with the GIS Group. Hi.
 
 [02:42:45] Caller 9 (Matt):  
 How's everybody doing tonight?

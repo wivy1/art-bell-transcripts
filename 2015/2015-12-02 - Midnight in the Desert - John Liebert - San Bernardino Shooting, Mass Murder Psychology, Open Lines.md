@@ -173,7 +173,19 @@ Well, I don't know. I mean, if the guy trying to get you has an assault rifle, p
 Well, that's the thing, you know. I hear the Republicans like talking about you know. Well, if everybody had a gun, you know, this wouldn't happen. I don't know. You know, I just kind of wonder what kind of society do they want to build.
 
 [00:32:01] Art Bell:  
-Well, there aren't many people who carry guns in San Bernardino. I'll tell you that here in Pahrump, Nevada. You know, there's a joke going around. Somebody will walk into Walmart and some recent person who moved here from I don't know California, for example, will go into Walmart and they'll see some guy wearing a gun, and they call the sheriff. Oh my God! Oh my God! This guy wearing a gun. Well, is he shooting people? No.
+Well, there aren't many people who carry guns in San Bernardino. I'll tell you that here in Pahrump, Nevada. You know, there's a joke going around. Somebody will walk into Walmart and some recent person who moved here from I don't know California, for example, will go into Walmart and they'll see some guy wearing a gun, and they call the sheriff. Oh my God!
+
+[00:32:25] John Liebert:  
+Yeah.
+
+[00:32:25] Art Bell:  
+Oh my God! This guy wearing a gun. Well, is he shooting people?
+
+[00:32:30] John Liebert:  
+Yeah.
+
+[00:32:31] Art Bell:  
+No.
 
 [00:32:31] John Liebert:  
 Well, I know I moved here from Iowa, and it kind of upset me the first time I started looking around, seeing guns in restaurants and stores.
@@ -1253,7 +1265,13 @@ Art, good evening. How are you?
 I'm okay. How are you?
 
 [01:48:34] Caller 10:  
-I'm confused. I don't know what our zeitgeist is going to be this week, but I'm trying to put my wrap my head around the idea of putting things into three different columns: nine eleven, the Boston Marathon bombing, the Times Square SUV, the Fort Hood. That was Islamist jihad. Then we get down to Columbine, Virginia Tech, Aurora, Sandy Hook, Oregon Community College, University of Seattle, and on. Yeah. All right. Now, these were I presumably these were white young men, and let's take the presumption that they were a Christian family of some sort or Christian beliefs. Third column: you have Charleston, South Carolina; you have Ferguson; you have Chicago; you have Cleveland. This is a racial issue. It's still all of this, in a sense, is a community form of terrorism. Where San Bernardino falls into, I have no idea, because this could be merely a very emotional, upset Middle Eastern man who's had who's very down on his luck and goes, "Okay, I'm going out. I want to be famous. I've been nothing all my life." I knew a lot of Saudis and some guys from Abu Dhabi when I would when I went to college. Great guys, but tremendously emotional, generous to a fault, but also extremely volatile, and sometimes tip things the wrong way, and we're immediately ready to either draw blood or give you a bottle scotch. It was one way or the other. Then there's something else that was you were talking to this doctor. Do you remember way back when we had an issue in Northern Ireland with Sinn Fein?
+I'm confused. I don't know what our zeitgeist is going to be this week, but I'm trying to put my wrap my head around the idea of putting things into three different columns: nine eleven, the Boston Marathon bombing, the Times Square SUV, the Fort Hood. That was Islamist jihad. Then we get down to Columbine, Virginia Tech, Aurora, Sandy Hook, Oregon Community College, University of Seattle, and on and on and on.
+
+[01:49:06] Art Bell:  
+Yeah.
+
+[01:49:07] Caller 10:  
+All right. Now, these were I presumably these were white young men, and let's take the presumption that they were a Christian family of some sort or Christian beliefs. Third column: you have Charleston, South Carolina; you have Ferguson; you have Chicago; you have Cleveland. This is a racial issue. It's still all of this, in a sense, is a community form of terrorism. Where San Bernardino falls into, I have no idea, because this could be merely a very emotional, upset Middle Eastern man who's had who's very down on his luck and goes, "Okay, I'm going out. I want to be famous. I've been nothing all my life." I knew a lot of Saudis and some guys from Abu Dhabi when I would when I went to college. Great guys, but tremendously emotional, generous to a fault, but also extremely volatile, and sometimes tip things the wrong way, and we're immediately ready to either draw blood or give you a bottle scotch. It was one way or the other. Then there's something else that was you were talking to this doctor. Do you remember way back when we had an issue in Northern Ireland with Sinn Fein?
 
 [01:50:34] Art Bell:  
 Yes.

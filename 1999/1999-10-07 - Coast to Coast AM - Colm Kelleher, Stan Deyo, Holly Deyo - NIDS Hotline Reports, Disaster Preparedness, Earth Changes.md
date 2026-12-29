@@ -458,7 +458,13 @@ No, it used to be a moon of Neptune or something, didn't it?
 I don't know. They're talking of stripping it of its planetary status. Bad, bad. So, likewise, maybe Australia will get stripped. Now, you guys have a new book out. Actually, I've got several books here. What is your latest book, Holly? You telling? Your fault.
 
 [00:41:15] Holly Deyo:  
-All right, that's called Dare to Prepare, and it's a two-fold book. Part of the book, about one third, is dedicated to what we see happening with global weather changes, events with the sun, anything that affects our life. Sure. What the norm is.
+All right, that's called Dare to Prepare, and it's a two-fold book. Part of the book, about one third, is dedicated to what we see happening with global weather changes, events with the sun, anything that affects our life.
+
+[00:41:35] Art Bell:  
+Sure.
+
+[00:41:35] Holly Deyo:  
+What the norm is.
 
 [00:41:37] Art Bell:  
 Sure.

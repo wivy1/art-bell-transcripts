@@ -1411,7 +1411,13 @@ Okay, but put it another way. Would you say the future is malleable?
 A lot of it is. Yeah, we could change it. Sure. You can't change the earthquake necessarily, but you can change. But the question is going to be: Does the earthquake happen like, if it's a 7.5 deep in the middle of the Pacific and it does nothing more than create some you know seismographic action, then there's not a human reaction to it, and the psychics wouldn't pick up on it at all. My guess is that somebody probably picked up on that earthquake, but the problem is it doesn't do any good unless you know exactly where it is and when it's going to strike.
 
 [02:05:57] Art Bell:  
-Would you personally consult a psychic? Can you imagine some reason why you would? Oh, you have. Okay,
+Would you personally consult a psychic? Can you imagine some reason why you would?
+
+[02:06:02] Loyd Auerbach:  
+Well, I have.
+
+[02:06:03] Art Bell:  
+Oh, you have. Okay,
 
 [02:06:04] Loyd Auerbach:  
 I have. Yeah, I have.
