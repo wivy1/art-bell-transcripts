@@ -440,10 +440,16 @@ Missing. Should there be a limit on what people are able to put on the internet?
 Yeah, but this is you know this horse is out of the barn, the ship sailed, whatever other tired old expression I'm going to use. You know, here's the thing about all of this stuff to do with weapons of mass destruction. Any idea that this is science fiction, or that only three guys with giant brains somewhere in a lab know how to do this stuff, or that most terrorist groups aren't focused on this yet, all wrong. Every terrorist group on Earth that I am aware of has, for a long time, been very, very focused on acquiring weapons of mass destruction. You kick in, and they have manuals on all of this stuff, and they send it and they trade it over the they distribute it over the internet and have been doing that for a long time. So you kick in a random door to a safe house in Pakistan, Iraq, name a country, and grab their hard drive off their computer as you drag the boys away, and guaranteed, there will be manuals on that hard drive, along by the way with gigabytes of porn. There will be manuals, how to, for sarin gas, mustard gas, ricin, anthrax, all everything. Now, thank God, most of them can't, many of them still can't make it work, and thank God, many of the recipes they have are wrong, but they are this is ongoing and it happens. You can see that it, you know, a manual that one guy wrote one place in Lebanon, within a year is it has been recovered everywhere on the planet, you know, hundreds of times.
 
 [01:03:48] Art Bell:  
-Gee, for these radicalized Muslims, I'm shocked that that not only do you get all the formulas wrong as they may be, but a lot of porn. You said, "Gosh, that that
+Gee, for these radicalized Muslims, I'm shocked that that not only do you get all the formulas wrong as they may be, but a lot of porn, you said. Gosh.
 
 [01:04:03] Charles Faddis:  
-Is a shocker." But yeah, massive quantities, and only and only by the way, the most disgusting porn. So it really it's got to be the cruder and more offensive and more degrading the better. So how you square that with the purity of your religious principles? I'm not quite sure, but
+That, that is a shocker. But yeah, massive, massive quantities, and only and only by the way, the most disgusting porn. So it, you know-
+
+[01:04:13] Art Bell:  
+Really?
+
+[01:04:14] Charles Faddis:  
+It's got to be the cruder and more offensive and more degrading the better. So how you square that with the purity of your religious principles? I'm not quite sure, but
 
 [01:04:26] Art Bell:  
 That was my point. Yeah, so and that's almost universally true.
@@ -800,10 +806,10 @@ All right, I'm going to lighten it up again. Since you didn't much like Homeland
 So you know, I think the best movie that I ever saw about the actual world of espionage was I think it's the movie is Spy Games with Brad Pitt and Robert Redford.
 
 [02:10:05] Art Bell:  
-Right, writing
+Right. Writing it down.
 
 [02:10:06] Charles Faddis:  
-Down. Which you know, I mean, at the end when the Navy SEALs invade China and rescue Brad Pitt, okay, that might be a little a little past the line of believability, but because it goes a lot into the psychology of how the game works, you know, there's a scene in there where Redford is teaching Brad Pitt how to do the business, and Brad Pitt chats up some he's pretending you know he's in alias he's pretending to be somebody else and he chats up some woman and he thinks he's done a very good job of playing this part and then Redford walks over to sort of critique him and says, you know I think you just told six unnecessary lies that you now have to remember, you know like rein yourself in buddy you know this is a much more serious game. TV shows you know this will sound ridiculous the TV show that I always enjoyed was Burn Notice probably because it is completely unbelievable and nothing whatsoever I do I always found the narrative by Michael Weston where he was saying things like when being pursued by your adversary and you're trying to shoot at him. You know, if you try to fire at the windshield, the bullets often glance off. So, it's better to bounce the bullets off the pavement, up through the floorboards of the vehicle. And he says this all. I'm sure the actors laughing too when he has to narrate it, but it's like really because here would be my prescription: don't get pursued by people shooting at you. That would be how I would handle that situation.
+Which you know, I mean, at the end when the Navy SEALs invade China and rescue Brad Pitt, okay, that might be a little a little past the line of believability, but because it goes a lot into the psychology of how the game works, you know, there's a scene in there where Redford is teaching Brad Pitt how to do the business, and Brad Pitt chats up some he's pretending you know he's in alias he's pretending to be somebody else and he chats up some woman and he thinks he's done a very good job of playing this part and then Redford walks over to sort of critique him and says, you know I think you just told six unnecessary lies that you now have to remember, you know like rein yourself in buddy you know this is a much more serious game. TV shows you know this will sound ridiculous the TV show that I always enjoyed was Burn Notice probably because it is completely unbelievable and nothing whatsoever I do I always found the narrative by Michael Weston where he was saying things like when being pursued by your adversary and you're trying to shoot at him. You know, if you try to fire at the windshield, the bullets often glance off. So, it's better to bounce the bullets off the pavement, up through the floorboards of the vehicle. And he says this all. I'm sure the actors laughing too when he has to narrate it, but it's like really because here would be my prescription: don't get pursued by people shooting at you. That would be how I would handle that situation.
 
 [02:11:38] Art Bell:  
 Yes, indeed. Indeed.

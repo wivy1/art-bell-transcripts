@@ -73,7 +73,13 @@ Oh well, that's a very good question. In science, you know something is real whe
 I thought, Stan, in science, you know, you have something when it is repeatable. When
 
 [00:06:51] Stan Tenen:  
-Well, absolutely, but before it's even repeatable, it has to make sense. It has to work. Okay. In other words, for someone else to repeat your experiment, you have to have gotten the result.
+Well, absolutely, but before it's even repeatable, it has to make sense. It has to work.
+
+[00:06:55] Art Bell:  
+Okay.
+
+[00:06:55] Stan Tenen:  
+In other words, for someone else to repeat your experiment, you have to have gotten the result.
 
 [00:06:58] Art Bell:  
 Right.
@@ -420,7 +426,19 @@ Because they have different implications and they imply different things. For in
 Accidental. Well, I certainly I understand the concept of a checksum because something is intended to travel, in effect, through the ages, you would want to be sure it was not changed. That I understand.
 
 [00:48:07] Stan Tenen:  
-The first thing you want to do in examining something like this is go back and look and see if you can find if sages and scholars in past generations in related traditions have said anything about these patterns. Because in fact, here's the crux, and I think your audience will understand this. Okay. Let's say you find a rabbi's birthday and a rabbi's name correlated by these patterns in the text. Okay. If you assume that with the aid of modern computers, we're the first people to have ever discovered these patterns, then you have to assume that the rabbis couldn't have rigged this in any way, that there couldn't be any cheating, that this has got to be prophetic. But you make the assumption that sages in past ages, before the Inquisitions, before some of the bad things of history have happened, knew about these patterns, then of course you have to explain how they could have done it, and I can explain that very simply. If you assume they did know the patterns, then giving a rabbi a name based on his birthday that you already knew was correlated in the Torah would be a way of honoring the child and honoring the Torah, and that could easily have happened. There are many possible explanations for these correlations if you assume the patterns were previously known. Neither of the groups doing the research are making that assumption. Both the academic and the rabbinic scholars are rather, I would say, and I use this with all due respect, arrogantly assuming that only us modern folks are smart enough to have found these sophisticated patterns, now let me explain why that's not true. These patterns are utterly obvious to the naked eye if you understand how coding was done and how texts were produced in the ancient world and what science was used for in the ancient world.
+The first thing you want to do in examining something like this is go back and look and see if you can find if sages and scholars in past generations in related traditions have said anything about these patterns. Because in fact, here's the crux, and I think your audience will understand this.
+
+[00:48:23] Art Bell:  
+Okay.
+
+[00:48:24] Stan Tenen:  
+Let's say you find a rabbi's birthday and a rabbi's name correlated by these patterns in the text.
+
+[00:48:30] Art Bell:  
+Okay.
+
+[00:48:31] Stan Tenen:  
+If you assume that with the aid of modern computers, we're the first people to have ever discovered these patterns, then you have to assume that the rabbis couldn't have rigged this in any way, that there couldn't be any cheating, that this has got to be prophetic. But if you make the assumption that sages in past ages, before the Inquisitions, before some of the bad things of history have happened, knew about these patterns, then of course you have to explain how they could have done it, and I can explain that very simply. If you assume they did know the patterns, then giving a rabbi a name based on his birthday that you already knew was correlated in the Torah would be a way of honoring the child and honoring the Torah, and that could easily have happened. There are many possible explanations for these correlations if you assume the patterns were previously known. Neither of the groups doing the research are making that assumption. Both the academic and the rabbinic scholars are rather, I would say, and I use this with all due respect, arrogantly assuming that only us modern folks are smart enough to have found these sophisticated patterns, now let me explain why that's not true. These patterns are utterly obvious to the naked eye if you understand how coding was done and how texts were produced in the ancient world and what science was used for in the ancient world.
 
 We know that people were studying planetary cycles in the ancient world and the sky and the motion of the planets and the stars and the constellations. We know they were doing this not only because they wrote about it, but because they had accurate calendars. Right. Okay. So that's a technology that they were interested in, that was vital to their survival. They knew about. We also know that they had other technologies that are perennial in human history. We know that Egypt, for instance, was and always has been known for its textiles. We know that ancient peoples wove things and were very good at weaving things: weaving cloth, weaving baskets, even weaving maps. Polynesians and Micronesians still weave tidal and star maps and are able to navigate.
 
@@ -484,10 +502,16 @@ Exactly. And let me even put it in simpler terms. I'm going to age date myself h
 Yes, yes, of course. Then are we to then understand how creation? We're talking about Genesis here. Will this lead us to an understanding of how creation occurred?
 
 [00:56:42] Stan Tenen:  
-Yes, that's what's going on. This is not just a story of creation, which you can debate about creationism, you know, the years and dates. No, at a deeper level, this is an experience of the creative principle that we can have a taste of by using the letters as footprints in our minds.
+Yes, that's what's going on. This is not just a story of creation, which you can debate about creationism, you know, the years and dates. No, at a deeper level, this is an experience of the creative principle that we can have a taste of by using the letters as footprints in our minds. That- did that work?
 
-[00:57:02] Art Bell:  
-That did that work? That works. Okay. Now all of a sudden it dawned.
+[00:57:04] Art Bell:  
+That works.
+
+[00:57:05] Stan Tenen:  
+Okay.
+
+[00:57:06] Art Bell:  
+Now all of a sudden it dawned on-
 
 [00:57:07] Stan Tenen:  
 So the Bible is not just a story that contains prophecy and that we could debate at historical level. It's a means by which we can learn to do these exercises, to walk this hero's journey for ourselves, to have this be a route of personal discovery. And this is a route of personal discovery that's not often some New Age special place. This is one that was intended and is intrinsic to all of the Abrahamic traditions together. This is a common ground that all self-aware creatures can taste of.
@@ -625,7 +649,13 @@ Right now, the experience. There's more to it. The experience is called the Pard
 I'm sorry. P-A-R-D-
 
 [01:10:14] Stan Tenen:  
-E-S, Pardes experience, and it means paradise, and it refers to the four levels of the Torah, which is the verbal level and two intermediate levels, and then this letter level. So it's an acronym for the whole process. And what Rabbi Akiba reports is that he has this Pardes experience. He then comes back from the experience and appoints a general that was fighting the Romans, a guy named Ben Koziba as Bar Kokhba, which means Son of the Star, the Jewish Messiah. Bar Kokhba is killed by the Romans, and Rabbi Akiba ends up being skinned alive, which is terrible, gruesome thing when you think of it in the physical sense. Of course, but if you think of it metaphysically, spiritually, being skinned alive means having an ego death experience because your skin separates your inside from your outside, and that's in fact the crux of the whole story, because in the Talmudic tradition and in their parallels in all the Western faiths and everywhere else as well, a righteous person is said to be morally transparent. Their inside is like their outside. The Hebrew phrase is "tocho k'varo." I'm probably pronouncing it wrong. If one can make one's insides just like one's outside, one will have this enlightenment, ego death, out-of-body, near-death, transcendental experience, appropriate to your faith and context. If you do this gently, you will touch paradise. You'll touch paradise. I want to finish it here if we have time, because it gets very powerful very quickly.
+A-R-D-E-S, Pardes.
+
+[01:10:16] Art Bell:  
+Experience.
+
+[01:10:17] Stan Tenen:  
+And it means paradise, and it refers to the four levels of the Torah, which is the verbal level and two intermediate levels, and then this letter level. So it's an acronym for the whole process. And what Rabbi Akiba reports is that he has this Pardes experience. He then comes back from the experience and appoints a general that was fighting the Romans, a guy named Ben Koziba as Bar Kokhba, which means Son of the Star, the Jewish Messiah. Bar Kokhba is killed by the Romans, and Rabbi Akiba ends up being skinned alive, which is terrible, gruesome thing when you think of it in the physical sense. Of course, but if you think of it metaphysically, spiritually, being skinned alive means having an ego death experience because your skin separates your inside from your outside, and that's in fact the crux of the whole story, because in the Talmudic tradition and in their parallels in all the Western faiths and everywhere else as well, a righteous person is said to be morally transparent. Their inside is like their outside. The Hebrew phrase is "tocho k'varo." I'm probably pronouncing it wrong. If one can make one's insides just like one's outside, one will have this enlightenment, ego death, out-of-body, near-death, transcendental experience, appropriate to your faith and context. If you do this gently, you will touch paradise. You'll touch paradise. I want to finish it here if we have time, because it gets very powerful very quickly.
 
 How do you do this? Well, that's what's in the Torah. If the Torah includes woven into the text the cycles on the temples of the heavens, and if we can internalize them by chanting these texts, which is how they're read, they're chanted, and map the patterns on the temples of the heavens onto the temples of our mind by means of our hand, which connects the two, then our insides and our outsides are the same, and we have an ego death and rebirth experience, which is, with all due respect, and I, as a Jew, do not want to tell Christians what to believe. That would be very arrogant of me, but I do believe that's related to the experience that the Christian Gospels are discussing, born again. That's related. That's right to the experience of Rabbi Akiba, and there's somewhat of a confirmation of this. I guess it's approximately 1,000 years later, maybe a little later than that, in under King James the Second of Aragon in Spain, under the Inquisition, a disputation is ordered between Rabbi Nachmanides, the leader of the community, and Pablo Christiani, a convert to Christianity, and the issue is who's the Messiah, and it boils down to a statement. This comment, I believe, that the Messiah will be born when the Temple is destroyed, and so Pablo Christiani asks Rabbi Nachmanides, "Well, the Temple was destroyed a thousand years ago. How come you don't accept Jesus?" And Nachmanides says, "Just because someone is born doesn't mean that's when they act in the world." So Christiani, Pablo Christiani, asks Nachmanides, "All right, where's he been waiting all this time?" And Nachmanides replies, "The Messiah is in Gan Eden, in the Garden of Eden, in the Pardes meditation."
 
@@ -888,7 +918,19 @@ Right. Well, my first video. We actually have a short sampler that's only a half
 Okay. Well, we're going to get to that right now, as a matter of fact. So, Stan, this is a good time. You have a video, and apparently you have a website which we are linked to, and an email address.
 
 [01:35:02] Stan Tenen:  
-Let's give people the information. We I work full time for a nonprofit educational foundation. We're a 501(c)(3), right? So people can get tax deductions if they qualify. Right. Our full address for people to write and get a packet of information, introductory material, is Meru Foundation. That's M-E-R-U, Post Office Box 503, and that's in Sharon, S-H-A-R-O-N, Massachusetts, MA, 02067. We're actually about halfway between Boston and Providence.
+Let's give people the information. We I work full time for a nonprofit educational foundation. We're a 501(c)(3).
+
+[01:35:10] Art Bell:  
+Right.
+
+[01:35:10] Stan Tenen:  
+So people can get tax deductions if they qualify.
+
+[01:35:13] Art Bell:  
+Right.
+
+[01:35:13] Stan Tenen:  
+Our full address for people to write and get a packet of information, introductory material, is Meru Foundation. That's M-E-R-U, Post Office Box 503, and that's in Sharon, S-H-A-R-O-N, Massachusetts, MA, 02067. We're actually about halfway between Boston and Providence.
 
 [01:35:39] Art Bell:  
 Okay.

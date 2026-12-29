@@ -158,16 +158,43 @@ And and he said he told me in that interview that he never personally crinkled t
 Okay, for round two, one of the faxes that I received was from Mr. Edward Stork of Denver, Pennsylvania, who has studied on his own a lot about metallurgy, and he called me to say that a piece of 99% pure aluminum, exactly 6 millimeters by 6 millimeters by 1 millimeter, would have to weigh 97 milligrams, not the 160 milligrams that the university scientists found for each of the five little squares.
 
 [00:15:55] Art Bell:  
-No, they did photography. They did the electron scanning microscope and all the rest on the little piece on the outside of it, and found nothing. As you said, aluminum, aluminum, aluminum. Right. And so that should weigh a 97. And instead,
+Now, they, they did photography. They did the electron scanning microscope and all the rest on the little piece on the outside of it, and found nothing but-
+
+[00:16:05] Linda Moulton Howe:  
+Aluminum.
+
+[00:16:05] Art Bell:  
+As you said, aluminum, aluminum, aluminum.
+
+[00:16:07] Linda Moulton Howe:  
+Right.
+
+[00:16:08] Art Bell:  
+And so that should weigh a, uh, ninety-
+
+[00:16:11] Linda Moulton Howe:  
+Ninety-seven.
+
+[00:16:12] Art Bell:  
+And instead it-
+
+[00:16:13] Linda Moulton Howe:  
+Right.
 
 [00:16:14] Linda Moulton Howe:  
-Yeah, I went back to the scientist and I said, "Here's the situation." And he went back to the lab. He checked the calibration on his scale, and he re-measured each of the little squares, and the answers were the same. But he also did a calculation and said yes that it was true. If the little squares are 99% pure aluminum at 6 by 6 by 1 millimeters, they really should weigh 97 milligrams, not 150 milligrams. So now we have a weight discrepancy to solve. Another factor is that he had worked in an aluminum diecast plant and proposed that all the pieces are sample molds used to determine material content. He said that the grooves in the round piece that resembles a phonograph record are created by the metal lathe used to smooth the surface to be tested. This is a quote from his desk. The squares, oblong, and round fragments are punchouts that are material that is removed from the casting to make openings for mechanical connections, unquote, and therefore they are scrap material and thrown away. I spent a lot of time the past few days talking with metallurgists, including two who worked with aluminum almost exclusively at Sandia Labs in Albuquerque from the early 1950s until they retired a few years ago. Both suggested that if so far the scientific analysis of the electronic dispersive spectroscopy showed only aluminum atoms on the surface of the object, because remember, Art, at first you wanted to keep them all intact, so the first round of testing was really only on the surface of the object. When he punched through a little bit on one Sunday just before the program, that was not with the EDS testing. Well, the logical conclusion is, according to these men, that there is a coating of aluminum around another different metal on the inside. It can be a way to manufacture aluminum alloys with aluminum that is non-corrosive and might be used as a coating. Now, this is what a retired Sandia Laboratory metallurgist, Charlie Maak, had to say about why the EDS might have picked up only aluminum, and whether or not the pieces could be scrap punchouts.
+Yeah, I went back to the scientist and I said, "Here's the situation." And he went back to the lab. He checked the calibration on his scale, and he re-measured each of the little squares, and the answers were the same. But he also did a calculation and said yes that it was true. If the little squares are 99% pure aluminum at 6 by 6 by 1 millimeters, they really should weigh 97 milligrams, not 150 milligrams. So now we have a weight discrepancy to solve. Another factor is that he had worked in an aluminum diecast plant and proposed that all the pieces are sample molds used to determine material content. He said that the grooves in the round piece that resembles a phonograph record are created by the metal lathe used to smooth the surface to be tested. This is a quote from his fax. The squares, oblong, and round fragments are punchouts that are material that is removed from the casting to make openings for mechanical connections, unquote, and therefore they are scrap material and thrown away. I spent a lot of time the past few days talking with metallurgists, including two who worked with aluminum almost exclusively at Sandia Labs in Albuquerque from the early 1950s until they retired a few years ago. Both suggested that if so far the scientific analysis of the electronic dispersive spectroscopy showed only aluminum atoms on the surface of the object, because remember, Art, at first you wanted to keep them all intact, so the first round of testing was really only on the surface of the object. When he punched through a little bit on one Sunday just before the program, that was not with the EDS testing. Well, the logical conclusion is, according to these men, that there is a coating of aluminum around another different metal on the inside. It can be a way to manufacture aluminum alloys with aluminum that is non-corrosive and might be used as a coating. Now, this is what a retired Sandia Laboratory metallurgist, Charlie Maak, had to say about why the EDS might have picked up only aluminum, and whether or not the pieces could be scrap punchouts.
 
-[00:18:50] Linda Moulton Howe (recording):  
-Fairly thick, coated with aluminum on the outside, right?
+[00:18:41] Art Bell:  
+Mm-hmm.
 
-[00:18:58] Charlie Maak (recording):  
-It would, it would burn through that and hit the inside as well.
+[00:18:47] Charlie Maak (recording):  
+Unless the aluminum was fairly thick, the coating of aluminum on the outside-
+
+[00:18:56] Linda Moulton Howe (recording):  
+Right, I-
+
+[00:18:57] Charlie Maak (recording):  
+You would, you would burn through that and hit the inside as well.
 
 [00:19:02] Linda Moulton Howe (recording):  
 Right, like an M&M, like a coated M&M candy.
@@ -233,7 +260,7 @@ Fascinating.
 It is.
 
 [00:22:57] Art Bell:  
-And they cut it open. They cut one of the spars open. They found nothing but a shiny, apparent aluminum interior as well.
+And they cut it open. They cut one of the squares open. They found nothing but a shiny, apparent aluminum interior as well.
 
 [00:23:06] Linda Moulton Howe:  
 So far, but they haven't put it under the EDS, and that will happen in that last week of May.

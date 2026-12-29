@@ -221,10 +221,10 @@ Correct.
 The second anniversary of his disappearance was last Wednesday. We ran a piece then. It's a compelling story. Mysteries, anything that is of mystery or of the unknown. For instance, early in the second season of the show, we did a piece on the Museum of Jurassic Technology in a very obscure corner of Culver City, California. And essentially, what they've done there is gather what mainstream museums would not gather. I mean, he's got one exhibit that is the City of Angels on Wheels, and essentially it's a tribute to the history of the trailer park in Los Angeles.
 
 [00:23:22] Art Bell:  
-What?
+What? Really?
 
 [00:23:24] Jim Forbes:  
-Really? And collectibles. You know, there are certain people who have lived in these trailers who have essentially have incredible collections of china that they've assembled from around the world. There's one woman who had a collection of bottles. I think there's 3,000 of them. You're hard pressed to wonder how they fit in there.
+And collectibles. You know, there are certain people who have lived in these trailers who have essentially have incredible collections of china that they've assembled from around the world. There's one woman who had a collection of bottles. I think there's 3,000 of them. You're hard pressed to wonder how they fit in there.
 
 [00:23:43] Art Bell:  
 Do you generally do? Do you have people who come to you, send you letters, send you email, and do you go after stories that way? Is that much of a component? People suggesting stuff to you?
@@ -1146,13 +1146,13 @@ Now, is there more of this kind of thing going on in our world? Is there more ma
 My world is certainly becoming stranger. Again, I fall back on what I said earlier. I think I'm not so certain the world is becoming stranger. I think we're becoming more aware-
 
 [01:21:24] Art Bell:  
-More aware of it.
+More aware? More aware of it.
 
 [01:21:25] Jim Forbes:  
-You know, I referred to the Museum of-
+You know, I referred to the Museum of Jurassic Technology.
 
 [01:21:27] Art Bell:  
-Listen, we're- Listen, Jim, hold it. We're coming up to the top there. A lot of people want to talk to you. You want to do one more hour?
+Listen, we're- Listen, Jim, hold it. We're coming up to the top of the hour. A lot of people want to talk to you. You want to do one more hour?
 
 [01:21:32] Jim Forbes:  
 Sure.
@@ -1326,13 +1326,31 @@ Well, they were drilling in the Atlantic, and the reason being is these scientis
 Wasn't it Belize? Well, the country Belize.
 
 [01:32:48] Jim Forbes:  
-Not this in particular, as I understand it, was off the Florida coast. Yeah.
+Not this in particular, as I understand it, was off the Florida coast.
 
-[01:32:52] Art Bell:  
-Okay, but that's where they did the digging that found the layers that verified it. But I think the crater itself was-
+[01:32:52] Caller 10 (Mike):  
+Yeah.
+
+[01:32:53] Jim Forbes:  
+And-
+
+[01:32:53] Art Bell:  
+Okay, but that's where they did the digging that found the layers that verified it. But I think the-
+
+[01:32:57] Jim Forbes:  
+Right.
+
+[01:32:57] Art Bell:  
+The crater itself was-
 
 [01:32:58] Jim Forbes:  
-Exactly, exactly. I'm sorry. And the layers and the theory was that the impact was so great that it washed over, literally washed over the state of Florida.
+Exactly, exactly.
+
+[01:32:59] Caller 10 (Mike):  
+Okay.
+
+[01:32:59] Jim Forbes:  
+I'm sorry. And the layers and the theory was that the impact was so great that it washed over, literally washed over the state of Florida.
 
 [01:33:09] Art Bell:  
 Yeah.
@@ -2729,10 +2747,16 @@ Ah, Cusco, yeah.
 Yeah.
 
 [02:43:59] Art Bell:  
-That's right. It's real good stuff.
+That's right.
+
+[02:44:00] Caller 33 (Don):  
+It's real good stuff.
+
+[02:44:01] Art Bell:  
+It is, and-
 
 [02:44:01] Caller 33 (Don):  
-It is. And good morning to you. And drink 0.55 ounces per pound every day of water, and you shall flush your system out rapidly.
+I... program, and good morning to you. And drink 0.55 ounces per pound every day of water, and you shall flush your system out rapidly.
 
 [02:44:18] Art Bell:  
 I'll drown. I appreciate that. Thank you. Yeah, I know. Lots of liquids. Lots of liquids. You know why can't we do something about the cold and the flu? Huh? What's the matter with us? We've literally cured polio. We've conquered so many diseases. But we can't even take care of what we catch on an airplane. Pathetic. Absolutely pathetic. I'm so angry at the airlines. I feel like naming the airline that gave me this disease. I ought to. Serve them right. Trouble is, I can't prove it, so I'd get in trouble. But I know damn well where I caught it. I know exactly where I caught it, and I even remember the person hacking and coughing and sneezing. I remember, and I remember thinking at the time that crap is washing right over me. And it was. East of the Rockies, you're on the air. Hello.

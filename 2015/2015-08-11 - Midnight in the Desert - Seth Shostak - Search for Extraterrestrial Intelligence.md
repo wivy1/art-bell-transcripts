@@ -206,10 +206,10 @@ No, no, no. There was just like a you know ten, twelve, fifteen numbers that wen
 So, in other words, these were meaningful.
 
 [00:21:18] Seth Shostak:  
-They were just the intensity of the signal. That's all it was. It just went up and it came back down, and that's it. And if you listened to it, you wouldn't hear anything. You would just hear some static that went. That's it.
+They were just the intensity of the signal. That's all it was. It just went up and it came back down, and that's it. And if you listened to it, you wouldn't hear anything. You would just hear some static that went. That's it. That's it. Now-
 
-[00:21:29] Art Bell:  
-That's it. That's pretty cool.
+[00:21:30] Art Bell:  
+That's pretty cool, actually.
 
 [00:21:31] Seth Shostak:  
 Yeah, well, that's kind of neat. But you can't dance to it. The thing is that that telescope was programmed to automatically reobserve everything a minute later. They sort of you know check it out.
@@ -352,7 +352,13 @@ I would never be one of those saying that. That strikes me as entirely too impro
 So you've already thought of this, actually, right? And that tells me you've already thought of a better way.
 
 [00:33:41] Seth Shostak:  
-Well, I'm not sure I've thought of a better way. Ah, I can think of ways that you know sort of improvements or changes in what we're doing that might really change the odds.
+Well, I'm not sure I've thought of a better way.
+
+[00:33:44] Art Bell:  
+Ah.
+
+[00:33:45] Seth Shostak:  
+I can think of ways that you know sort of improvements or changes in what we're doing that might really change the odds.
 
 [00:33:54] Art Bell:  
 Like what?
@@ -559,7 +565,13 @@ Well, yes, and you would think if he made a statement of the kind of magnitude w
 Oh, well, not only that, but if we picked up a signal, it doesn't matter whether he recalled, you know, Steven Greer or not,
 
 [00:45:23] Art Bell:  
-Unless Frank like turned around after you asked him and thought, "Oh my God, how does he know?" You don't think so?
+Unless Frank like turned around after you asked him and thought, "Oh my God, how does he know?"
+
+[00:45:29] Seth Shostak:  
+Mm.
+
+[00:45:30] Art Bell:  
+You don't think so, huh?
 
 [00:45:31] Seth Shostak:  
 I don't think so. No, nope, really don't.
@@ -1606,8 +1618,8 @@ Yeah, I will flatly deny that. It's true. There's no law that says if SETI finds
 [01:44:11] Art Bell:  
 I don't know how you can deny this. I saw the movie.
 
-[01:44:14] Seth Shostak:  
-Okay, all right, you got me there. But you know, the facts are that this is research. I mean,
+[01:44:15] Seth Shostak:  
+Well, okay, all right, you got me there. But you know, the facts are that this is research. I mean,
 
 [01:44:22] Art Bell:  
 I know,

@@ -520,7 +520,13 @@ Yes.
 Okay.
 
 [00:55:54] Caller 3 (Woody):  
-And I was walking back from Sparks on a highway with all the four-legged and two-legged creatures. Right. And next thing I know, I was being slammed back down on. Sand and everything else with a whole lot of wind around me and lights everywhere. What I know there, when the lights disappeared, there was a big, there was a some type of vehicle or airship or whatever you want to call it UFO, that had taken off in a blink of an eye.
+And I was walking back from Sparks on a highway with all the four-legged and two-legged creatures.
+
+[00:56:05] Art Bell:  
+Right.
+
+[00:56:06] Caller 3 (Woody):  
+And next thing I know, I was being slammed back down on. Sand and everything else with a whole lot of wind around me and lights everywhere. What I know there, when the lights disappeared, there was a big, there was a some type of vehicle or airship or whatever you want to call it UFO, that had taken off in a blink of an eye.
 
 [00:56:42] Art Bell:  
 Mm-hmm.
@@ -646,7 +652,19 @@ Yes, it was not really a one-time. It was a one-time deal for me.
 All right. Tell us what happened.
 
 [00:59:58] Caller 4 (Wayne):  
-Well, I bought this house in Minneapolis, and we stayed there for a while. And I lived next to this power station. Right. And it. I looked up one day. I was doing the dishes. I looked up one day and I saw this big glowing light. Right. Above the power station.
+Well, I bought this house in Minneapolis, and we stayed there for a while. And I lived next to this power station.
+
+[01:00:12] Art Bell:  
+Right.
+
+[01:00:14] Caller 4 (Wayne):  
+And it. I looked up one day. I was doing the dishes. I looked up one day and I saw this big glowing light.
+
+[01:00:23] Art Bell:  
+Right.
+
+[01:00:23] Caller 4 (Wayne):  
+Above the power station.
 
 [01:00:24] Art Bell:  
 Right.
@@ -682,7 +700,13 @@ Yes.
 That's all right.
 
 [01:01:17] Caller 4 (Wayne):  
-It's it was kind of weird, but then after that, it started to happen to my children. My baby daughter was sleeping in the bed one time in her crib, and I was in there watching TV, and I was flipping through the channels and such. And I went back, and I just felt this urge to like just jump in bed. Right. And I jumped in bed, and I was laying there, and all of a sudden I just I fell asleep, and I woke up, and I couldn't move anything. I couldn't even move my head. All I could move was my eyes. I had my, I was on my stomach, and I had my head, like sort of slanted over, and I was looking with my eyes, and I heard all this whispering going on, whispering on the background, just kind of noises, you know.
+It's it was kind of weird, but then after that, it started to happen to my children. My baby daughter was sleeping in the bed one time in her crib, and I was in there watching TV, and I was flipping through the channels and such. And I went back, and I just felt this urge to like just jump in bed.
+
+[01:01:42] Art Bell:  
+Right.
+
+[01:01:42] Caller 4 (Wayne):  
+And I jumped in bed, and I was laying there, and all of a sudden I just I fell asleep, and I woke up, and I couldn't move anything. I couldn't even move my head. All I could move was my eyes. I had my, I was on my stomach, and I had my head, like sort of slanted over, and I was looking with my eyes, and I heard all this whispering going on, whispering on the background, just kind of noises, you know.
 
 [01:02:10] Art Bell:  
 Yeah.
@@ -1558,7 +1582,13 @@ So you are a dying alien.
 I've worked with your government, and tell you where I am.
 
 [02:02:35] Art Bell:  
-So you're actually, again, obviously you're out of the country. You're on the international. Yeah. You say you have worked with agents of the American government.
+So you're actually, again, obviously you're out of the country. You're on the international.
+
+[02:02:40] Caller 13 (Roy):  
+Yeah.
+
+[02:02:41] Art Bell:  
+You say you have worked with agents of the American government.
 
 [02:02:44] Caller 13 (Roy):  
 Yes. And Art, I tell you, what does it start for your planet? It's not. I'm sorry. Hissing my breath. You're in trouble. I'm telling you that. I cannot say very much because I'm being monitored all the time.
@@ -1951,7 +1981,13 @@ Yeah, that's what I understand them to be. Okay. But the second encounter was th
 Yes.
 
 [02:24:15] Caller 18:  
-And I was in the same bedroom in the same apartment. I had just barely closed my eyes. Then all of a sudden, it felt like I had been instantly gagged, like as if somebody had put a hand over your mouth. Right. Then I it felt like I'd been pinned to the bed, and a surgical instrument was inserted into my stomach.
+And I was in the same bedroom in the same apartment. I had just barely closed my eyes. Then all of a sudden, it felt like I had been instantly gagged, like as if somebody had put a hand over your mouth.
+
+[02:24:30] Art Bell:  
+Right.
+
+[02:24:33] Caller 18:  
+Then I it felt like I'd been pinned to the bed, and a surgical instrument was inserted into my stomach.
 
 [02:24:39] Art Bell:  
 Oh my God.
@@ -2095,7 +2131,13 @@ Well, I couldn't scream. I, what, I don't think I was trying to scream. I just w
 Okay.
 
 [02:30:32] Caller 20 (Francis):  
-So I do not know how long we were floating around. Wherever we were floating around, there was no spacecraft or flying saucers or anything. Right. And the next thing I know, we are walking on Like sand, the sky was overcast. Now, mind you, when I went to bed, it was dark. The sky is overcast; you could not see. It was grayish looking. In other words, the next thing we are walking. You couldn't see it from the outside. You couldn't see if we were inside. We were in this. All I can think of now is maybe like a biosphere, where you go into, and then the sun's nice and bright and shining, and the trees, blah blah blah.
+So I do not know how long we were floating around. Wherever we were floating around, there was no spacecraft or flying saucers or anything.
+
+[02:30:40] Art Bell:  
+Right.
+
+[02:30:41] Caller 20 (Francis):  
+And the next thing I know, we are walking on Like sand, the sky was overcast. Now, mind you, when I went to bed, it was dark. The sky is overcast; you could not see. It was grayish looking. In other words, the next thing we are walking. You couldn't see it from the outside. You couldn't see if we were inside. We were in this. All I can think of now is maybe like a biosphere, where you go into, and then the sun's nice and bright and shining, and the trees, blah blah blah.
 
 [02:31:16] Art Bell:  
 A biosphere, yes.

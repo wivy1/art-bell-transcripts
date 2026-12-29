@@ -321,7 +321,13 @@ Would it be your theory that we all arrived on the planet - in whatever manner -
 Yes, that is what the facts actually suggest. And how we got here - that's a subject we intend to go into quite deeply in our next book, which we call Human Devolution.
 
 [00:25:01] Art Bell:  
-Devolution. In what manner do you suggest we got here? If we all arrived at the same time, many - how long ago?
+Devolution.
+
+[00:25:03] Michael Cremo:  
+Mm-hmm.
+
+[00:25:05] Art Bell:  
+In what manner do you suggest we got here? If we all arrived at the same time, many - how long ago?
 
 [00:25:13] Michael Cremo:  
 Well, here's an interesting fact: the oldest artifact that we record in our book is 2.8 billion years old. Billion with a B.

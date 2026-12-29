@@ -971,10 +971,16 @@ We finally have it down within a date that we're comfortable with. That we're co
 More and more scientists now, Ed, are suggesting that the dinosaurs received their own very special kill shot. I have talked to a number of credentialed PhD types lately who have said that kill shots of the kind you describe, they believe, instead of the Big Bang theory, are responsible for the creation-destruction cycle that mainstream science is now beginning to embrace. So what you're suggesting is now believed by many.
 
 [01:08:59] Edward A. Dames:  
-Well, it's interesting to be alive. When we consider how short a generation of man is, it's interesting to be alive at this point in time to actually bear witness to these kinds of things that- there's the horror and all of the other attendant human emotions. But nevertheless, it happens to be a very unique synchronistic time to be alive.
+Well, it's interesting to be alive. When we consider how short a generation of man is,
 
-[01:09:30] Art Bell:  
-I think it is that.
+[01:09:10] Art Bell:  
+Mm.
+
+[01:09:11] Edward A. Dames:  
+It's interesting to be alive at this point in time to actually bear witness to these kinds of things that- there's the horror and all of the other attendant human emotions. But nevertheless, it happens to be a very unique synchronistic time to be alive, I think.
+
+[01:09:32] Art Bell:  
+It is that.
 
 [01:09:34] Edward A. Dames:  
 Whatever, what other euphemisms I can find, I'll use.
@@ -1265,7 +1271,7 @@ And that, so we did work then, and we, I think, we saw no amount of human- There
 I remember your specific prediction, of course, about the frogs dying. And that one came to pass, and they're still dying.
 
 [01:35:52] Edward A. Dames:  
-The ozone, anything in the neotenic stage, in the developmental stage, it- see, frogs' eggs are exposed to-
+The ozone, anything in the neotenic stage, in the developmental stage, it- see, frogs' eggs are exposed to sunlight.
 
 [01:36:01] Art Bell:  
 As a matter of fact, actually they've done follow-on research, Ed, to really prove it because they've had eggs that they intentionally screened from the sun, and eggs left in the sun.

@@ -23,13 +23,13 @@ disgusted with the idea this woman is fornicating with with with who is the devi
 But it's what she wants. It's what- it's what she wants.
 
 [00:00:19] Caller 1 (J. C.):  
-And I know this because of the perverted acts that is done not only to women but to men. And God has revealed to me in the New Revelation that now in the end times, the demons will descend upon our women and men, and and in the night and and do horrible things to them. And you are promoting this.
+And I, I know this because of the perverted acts that is done not only to women but to men. And God has revealed to me in the New Revelation that now in the end times, that demons will descend upon our women and men, and and in the night and and do horrible things to them. And you are promoting this.
 
 [00:00:35] Art Bell:  
 Only a little.
 
 [00:00:36] Caller 1 (J. C.):  
-How can you sit there and allow this to go on the airwaves of our nation? This is this is this is why I am totally against you. And you have gone too far tonight, and your programs have like have just gone over the edge. You are too far.
+How can you- How can you sit there and allow this to go on the airwaves of our nation? This is this is this is why I am totally against you. And you have gone too far tonight, and your programs have like have just gone over the edge. You are too far.
 
 [00:00:49] Art Bell:  
 I knew this would get to you. I knew it would get to you.
@@ -137,7 +137,13 @@ I am a messenger of the new revelations from the Lord. I am the one who receives
 Now you've really hurt me.
 
 [00:01:50] Caller 1 (J. C.):  
-Behold her in my sight. I would destroy her for what she is. She is a fornicator with demons. She is a perverter and a fornicator against the Lord. And you, your blasphemy has gone unchallenged and unchecked, and I am here to clamp down on you.
+Behold her in my sight. I would destroy her for what she is. She is a fornicator with demons.
+
+[00:01:55] Art Bell:  
+Ha!
+
+[00:01:55] Caller 1 (J. C.):  
+She is a perverter and a fornicator against the Lord. And you, your blasphemy has gone unchallenged and unchecked, and I am here to clamp down on you.
 
 [00:02:04] Art Bell:  
 Say goodnight. Say goodnight.

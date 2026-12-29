@@ -79,7 +79,13 @@ Yeah, it's a just think of a circle, and there's one, two, three, four, five, si
 Right.
 
 [00:13:55] Doug Ruby:  
-You put 16 magnets under that pan, run around there in a geometric pattern, and you energize these with a specific frequency, which would create a harmonic. At some specific harmonic, you would create that pattern, and that's what they're telling us. Now, what does that mean? Okay?
+You put 16 magnets under that pan, run around there in a geometric pattern, and you energize these with a specific frequency, which would create a harmonic.
+
+[00:14:08] Art Bell:  
+Mm-hmm.
+
+[00:14:08] Doug Ruby:  
+At some specific harmonic, you would create that pattern, and that's what they're telling us. Now, what does that mean? Okay?
 
 [00:14:17] Art Bell:  
 Well, I'm sitting here thinking of what you're saying, and are you suggesting that a specific magnetic arrangement beneath the surface of the Earth is? Well, I don't know. I'm just guessing.

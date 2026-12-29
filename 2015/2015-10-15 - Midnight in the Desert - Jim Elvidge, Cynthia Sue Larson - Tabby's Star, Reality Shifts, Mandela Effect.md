@@ -1117,13 +1117,19 @@ Hi, how are you, Art?
 I'm fine.
 
 [01:50:08] Caller 2 (Wolfman):  
-It's Wolfman here from Guelph. Just wondering about this. I'm thinking if we take if there's two particles that can, like Dr. Larson said, are- like the one is reacts with the other one. So you send it to say another planet. Well, you could possibly use the quantum connection to telecommunicate or communicate. I mean, between the two.
+It's Wolfman here from Guelph. Just wondering about this. I'm thinking if we take if there's two particles that can, like Dr. Larson said, are- like the one is reacts with the other one. So you send it to say another planet. Well, you could possibly use the quantum connection to telecommunicate or communicate, I mean, between the two points.
 
 [01:50:40] Art Bell:  
 You're absolutely right, sir. You're absolutely
 
 [01:50:42] Caller 2 (Wolfman):  
-Absolutely with no like it would be bang on like it just boom.
+Absolutely with no-
+
+[01:50:43] Art Bell:  
+Yeah.
+
+[01:50:44] Caller 2 (Wolfman):  
+Like it would be bang on, like it just, boom.
 
 [01:50:47] Art Bell:  
 No, you're absolutely right. Now, as far as we've come with quantum entanglement, not yet communication is not yet there. However, as I mentioned earlier, I'm reading about quantum twisting, and they think there are communication possibilities for it, so yeah, Doctor, have you read about this quantum twisting at all?
@@ -1324,7 +1330,13 @@ All right. Well, here is an aberration in distance. Jazmunda, welcome to the sho
 Hi, Art. Fascinating show and a great topic. What I want to know is, like, do you think it's possible that reality is shifting all the time, and we're not even aware of it? Like, for example, maybe I was homeless yesterday, I didn't have a family, and today I've got a wife and kids and all that. And do you think that these shifts are only happening on the individual level, or is the whole world shifting at the same time?
 
 [02:00:06] Cynthia Sue Larson:  
-Good questions. Yeah. Well, for to answer the first one about is reality shifting constantly? I would say it does appear to be so, but it's usually not on that level that you're talking about, where you might have been homeless the day before and now you've got a wife and children. Because as near as I can figure it, it has to do with our entanglement, with our connections, with our loved ones, with what we believe our reality to be. So, people that can get into a state of real detachment, where, as Art was joking, their brains might be falling out, and that could actually be true, because I know one woman, a friend of hers, had died, and she drank herself into a stupor for almost a year.
+Good questions.
+
+[02:00:08] Art Bell:  
+Yeah.
+
+[02:00:09] Cynthia Sue Larson:  
+Well, to answer the first one about is reality shifting constantly? I would say it does appear to be so, but it's usually not on that level that you're talking about, where you might have been homeless the day before and now you've got a wife and children. Because as near as I can figure it, it has to do with our entanglement, with our connections, with our loved ones, with what we believe our reality to be. So, people that can get into a state of real detachment, where, as Art was joking, their brains might be falling out, and that could actually be true, because I know one woman, a friend of hers, had died, and she drank herself into a stupor for almost a year.
 
 [02:00:51] Art Bell:  
 You know, I've been going to say for the last few minutes, I don't drink, but I feel like I need a stiff one. Jazz?

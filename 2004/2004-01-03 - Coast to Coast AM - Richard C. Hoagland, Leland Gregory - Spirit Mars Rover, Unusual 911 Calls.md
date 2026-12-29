@@ -1930,7 +1930,7 @@ So you've got 20 years of education.
 [01:15:56] Unknown Speaker 6 (recording):  
 Yeah. Together, I'm drunker than a skunk.
 
-[01:16:00] Art Bell:  
+[01:16:00] Leland Gregory:  
 I graduated tenth grade twice.
 
 [01:16:03] Art Bell:  
@@ -2645,10 +2645,10 @@ And it's true. It is funny. That one is on the video "Stupid Crooks Caught on Ta
 Now, some people actually may have seen this on television. I seem to recall having seen it.
 
 [01:38:43] Leland Gregory:  
-It might have been I used it a lot for promoting the book Hey Idiot and my book Stupid Crook Book. So it could easily you could have seen it there or before. The guy is bearded and kind of looks like Charles Manson. He's dancing around trying to relieve his agit.
+It might have been I used it a lot for promoting the book Hey Idiot and my book Stupid Crook Book. So it could easily you could have seen it there or before. The guy is bearded and kind of looks like Charles Manson. He's dancing around trying to relieve his agony.
 
 [01:38:58] Art Bell:  
-You know that that's so stupid. I mean, I've got to stop here for a second. It's so bad, Leland, that you would think the man in question apparently he has no rights at all to that video. In other words, that that video is community property in essence. Is that that what it boils down to? I mean-
+Well, you know that that's so stupid. I mean, I've got to stop here for a second. It's so bad, Leland, that you would think the man in question apparently he has no rights at all to that video. In other words, that that video is community property in essence. Is that that what it boils down to? I mean-
 
 [01:39:23] Leland Gregory:  
 Well, on videos like that, what happens is they get obtained by an archive company like in England or Canada, and then you have to buy the licensing's right to rebroadcast.

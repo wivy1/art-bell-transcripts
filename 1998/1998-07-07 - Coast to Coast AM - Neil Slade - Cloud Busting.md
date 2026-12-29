@@ -1526,7 +1526,7 @@ What percentage can you affect? Have you found?
 I have. I haven't done it that much, but I feel that if you can increase 20%, you really you're doing very well.
 
 [01:35:56] Art Bell:  
-Wouldn't the same principle apply to somebody working a craps table, craps table?
+Shouldn't the same principle apply to somebody working a crap table, craps table?
 
 [01:36:02] Neil Slade:  
 Yeah, but see, no, no, no, no. Now here we're getting into a different kind of thing, okay? And we talked about this a little bit, but I think it's worth review. Your reptile brain is the part of your brain that computes me, me, me types of behaviors.
@@ -3272,7 +3272,13 @@ But maybe we don't fully understand what they are just yet.
 Yeah.
 
 [03:19:44] Art Bell:  
-What those limitations are, and we have not tried large level experiments of the sort that we are trying this morning. And if that were to work, then it might be worth trying some other increasingly difficult things.
+What those limitations are.
+
+[03:19:46] Neil Slade:  
+Yeah.
+
+[03:19:46] Art Bell:  
+And we have not tried large level experiments of the sort that we are trying this morning. And if that were to work, then it might be worth trying some other increasingly difficult things.
 
 [03:20:02] Neil Slade:  
 Absolutely.

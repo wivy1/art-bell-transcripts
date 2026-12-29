@@ -592,7 +592,13 @@ Listening on KOMO.
 Yes, sir.
 
 [00:39:58] Caller 12 (Steve):  
-Long-time listener. I've written you a couple of times. I'm an amateur radio operator. Worked for a large, let's say aerospace company. Worked TARF and so forth. But you know, as far as amateur radio and the sun and so forth, what we were talking about. If you think about what's going on now, and the time is 2001. Right. And we have going on what's going on now. If you go back 11 years.
+Long-time listener. I've written you a couple of times. I'm an amateur radio operator. Worked for a large, let's say aerospace company. Worked TARF and so forth. But you know, as far as amateur radio and the sun and so forth, what we were talking about. If you think about what's going on now, and the time is 2001.
+
+[00:40:22] Art Bell:  
+Right.
+
+[00:40:23] Caller 12 (Steve):  
+And we have going on what's going on now. If you go back 11 years.
 
 [00:40:27] Art Bell:  
 It's more interesting to jump 11 years.
@@ -1520,7 +1526,13 @@ Good morning. I'm calling from St. Louis, Missouri.
 Yes, ma'am.
 
 [02:11:03] Caller 16:  
-Yes, I'd like to ask the doctor. Years ago, I saw a movie called The Manchurian Candidate. Right. And I was wondering, it sounded like appeared to be science fiction, but now I'd like to ask you: Is it possible to create a human killing machine?
+Yes, I'd like to ask the doctor. Years ago, I saw a movie called The Manchurian Candidate.
+
+[02:11:10] Nicholas J. Begich:  
+Right.
+
+[02:11:11] Caller 16:  
+And I was wondering, it sounded like appeared to be science fiction, but now I'd like to ask you: Is it possible to create a human killing machine?
 
 [02:11:20] Nicholas J. Begich:  
 You know, that's it's a good question, and I believe the answer is probably yes. In fact, the likelihood of the technology already being evolved to that point is pretty good, just given what we've already seen in the open literature and what's already acknowledged by military and academics. The idea that you can create sort of an override to the conscious mind, the part that filters out what is right and what is wrong, that's really pretty much universal in terms of people working in this field, knowing that that can be accomplished.

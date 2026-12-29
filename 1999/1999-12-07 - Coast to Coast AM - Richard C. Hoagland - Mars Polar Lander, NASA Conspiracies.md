@@ -362,10 +362,10 @@ Well, let me give you one data point on that.
 Sure.
 
 [00:27:30] Richard C. Hoagland:  
-My friend from Irish television. I say my friend. I've never met him. You know, I would like to shake his hand someday. He asked this key, critical question in a most mild, genteel, you know, fellow well met attitude. Right. Yes.
+My friend from Irish television. I say my friend. I've never met him. You know, I would like to shake his hand someday. He asked this key, critical question in a most mild, genteel, you know, fellow well met attitude, right?
 
 [00:27:44] Art Bell:  
-Yes.
+Yes, yes.
 
 [00:27:45] Richard C. Hoagland:  
 He never got to ask another question during the entire subsequent four days. They never called upon him again.
@@ -1062,10 +1062,10 @@ And it was chosen as the first rocket site because you could launch rockets into
 Right.
 
 [01:25:59] Richard C. Hoagland:  
-The cliche we see in the Indiana Jones movies is not a cliche. It's real. They actually sent on expeditions. I have film from the archives, eight-millimeter film of an SS expedition coming back with a mule train of 140 mules loaded with crates of documents, including several monks. No.
+The cliche we see in the Indiana Jones movies is not a cliche. It's real. They actually sent on expeditions. I have film from the archives, eight-millimeter film of an SS expedition coming back with a mule train of 140 mules loaded with crates of documents, including several monks.
 
 [01:26:19] Art Bell:  
-I really believe I've seen quite a bit on that. I think you're right. Yeah.
+No, I really believe I've seen quite a bit on that. I think you're right. Yeah.
 
 [01:26:22] Richard C. Hoagland:  
 So this is not a secret. What is astonishing, of course, given that we have found a pattern encompassing two key numbers in these ritual alignments: 19.5 degrees and 33, over and over and over again. What is absolutely astonishing is to discover that out in that damn desert, in the middle of nowhere, when von Braun set up his test site, they named and numbered their launch site for the V-2s launch site thirty three. It was the only one!
@@ -1227,7 +1227,13 @@ Now, if Pat were to add to his arsenal of weapons, taking back the Constitution 
 Right.
 
 [01:37:54] Richard C. Hoagland:  
-He would resonate with an awful lot of people, and you don't have to believe again. The art of politics is you don't believe everything somebody says, but you ally yourselves with those that have a chance of striking a blow for your freedom. So here's Pat Buchanan's number: 703-734-2705. Area code 703 there in Arlington, Virginia, 734-2705. Now somewhere around here I have the number for the Libertarian Party. Are you still a Libertarian? Art?
+He would resonate with an awful lot of people, and you don't have to believe again. The art of politics is you don't believe everything somebody says, but you ally yourselves with those that have a chance of striking a blow for your freedom. So here's Pat Buchanan's number: 703-734-2705. Area code 703 there in Arlington, Virginia, 734-2705. Now somewhere around here I have the number for the Libertarian Party.
+
+[01:38:25] Art Bell:  
+Mm-hmm.
+
+[01:38:26] Richard C. Hoagland:  
+Are you still a Libertarian, Art?
 
 [01:38:28] Art Bell:  
 I sure am.

@@ -782,8 +782,11 @@ Well, some of the things are very inexpensive, and they-you know-people can pick
 [01:16:05] Art Bell:  
 All right.
 
+[01:16:06] Terry Grossman:  
+For instance-
+
 [01:16:06] Art Bell:  
-For instance, let's say it's me. I want to be really aggressive.
+Let's say it's me. I want to be really aggressive. I've got the-
 
 [01:16:09] Terry Grossman:  
 You want to do everything possible.
@@ -1931,10 +1934,22 @@ But to be clear, they didn't tell you, right?
 Yeah.
 
 [02:41:11] Art Bell:  
-They didn't tell you what you were on, right?
+They didn't tell you which you were on, right?
 
 [02:41:13] Caller 11:  
-No, no, and they will not. And this is one of the bones that I have with the program.
+No-
+
+[02:41:13] Art Bell:  
+Okay, thank God.
+
+[02:41:13] Caller 11:  
+No, and they will not.
+
+[02:41:14] Art Bell:  
+Right, they shouldn't.
+
+[02:41:14] Caller 11:  
+And this is one of the bones that I have with the program, is because-
 
 [02:41:17] Art Bell:  
 Well, no, but hey, no. Listen, I can answer that one. It has to be. I understand from your point of view, it would be a severe bone. However, for the study to mean anything, they've got to have the placebo part of it, right, Doctor?

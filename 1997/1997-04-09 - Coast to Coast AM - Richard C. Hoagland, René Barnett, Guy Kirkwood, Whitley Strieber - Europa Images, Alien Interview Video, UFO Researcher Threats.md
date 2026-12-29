@@ -1125,8 +1125,8 @@ Their motives have to be hard to fathom right now. I mean, things like the descr
 [01:12:01] Art Bell:  
 I guess I'm tired tired of hearing people come on and saying absolutely these are gentle beings to help us. You know,
 
-[01:12:11] Whitley Strieber:  
-As you know, I haven't. I would never say that personally. I've had a very mixed bag of experiences, and it's true that that this thing, if it is, it could be something along the order of a very dangerous captured soldier. But still, if that's the case, then then it's a great disappointment to me that out of this enormous universe there would come something that all it can produce for us is something evil. That's really
+[01:12:10] Whitley Strieber:  
+Oh, I wouldn't think so. As you know, I haven't. I would never say that personally. I've had a very mixed bag of experiences, and it's true that that this thing, if it is, it could be something along the order of a very dangerous captured soldier. But still, if that's the case, then then it's a great disappointment to me that out of this enormous universe there would come something that all it can produce for us is something evil. That's really
 
 [01:12:43] Art Bell:  
 It's kind of it's also kind of interesting to think, if these creatures are malevolent, then you begin considering motives for these the continued deep, dark, dangerous secrecy that's maintained.

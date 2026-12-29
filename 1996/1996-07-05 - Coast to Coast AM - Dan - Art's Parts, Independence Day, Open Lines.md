@@ -2582,10 +2582,10 @@ This is quite possibly the best movie I've ever seen in my entire life. I want t
 You've got to remember that this subject material scares some people.
 
 [02:31:42] Caller 32 (Chris):  
-That's true.
+That's true. That's very true.
 
 [02:31:43] Art Bell:  
-That's true. And when people get scared, they react with criticism and derisive comments, and so forth and so on. And they just don't like it. And you've also got to remember that to Christians, this kind of thing is the devil's work.
+And when people get scared, they react with criticism and derisive comments, and so forth and so on. And they just don't like it. And you've also got to remember that to Christians, this kind of thing is the devil's work.
 
 [02:31:59] Caller 32 (Chris):  
 That's very true. That's very true. Well, you're going to have to stop procrastinating, get out this weekend, and see it.

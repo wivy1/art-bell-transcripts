@@ -419,7 +419,13 @@ And I even asked. I think I asked all of them that were on tape. I said, "Did yo
 There's some evidence that in states where concealed permits are being issued, crime rates, in fact, have gone down. Do you know much about that?
 
 [00:33:35] Alexander Jason:  
-I know. I know this. That I know when Florida passed this concealed carry permit law, it was about 8, 10 years ago now. That if we didn't hear anything about it in the subsequent years, then it was really working. Right. Because the anti gun establishment were rapidly watching that thing. If they could find the slightest variation in anything negative, they would be on the headlines, and the newspapers would be eager to report it. That's what most of the TV news media. So the fact that we haven't heard any doom and gloom reports in there shows that it has been working, and crime has gone down. And I think it's a good reason.
+I know. I know this. That I know when Florida passed this concealed carry permit law, it was about 8, 10 years ago now. That if we didn't hear anything about it in the subsequent years, then it was really working.
+
+[00:33:47] Art Bell:  
+Right.
+
+[00:33:47] Alexander Jason:  
+Because the anti-gun establishment were rabidly watching that thing. If they could find the slightest variation in anything negative, they would be on the headlines, and the newspapers would be eager to report it. That's what most of the TV news media. So the fact that we haven't heard any doom and gloom reports in there shows that it has been working, and crime has gone down. And I think it's a good reason.
 
 [00:34:11] Art Bell:  
 Well, I remember when it was being argued, it was suggested it'll be like the Old West: bodies lying in the streets, gunfights in the streets, that sort of thing. Didn't happen.
@@ -1202,7 +1208,13 @@ That's exactly right. But you know, on the subject of bullets, like like choice 
 True. We really have not talked about guns specifically. Alex, do you have any suggestions for the average homeowner?
 
 [01:36:16] Alexander Jason:  
-Yeah. Well, I can just say this. Look, all the stuff about bullets and this bullet and that bullet, and you get into all this ammunition. You read gun magazines. You're really going down the wrong path. The difference between bullets, basic bullet design, is very little. And whether black tail is going to do more than a silver tip, or so on, is a very little difference. What you want is a bullet that penetrates deeply, and that is a bullet that has a lot of mass to it and will stay together. And the black talent is a good bullet. I mean, I'm not selling any things or promoting any of them. Right. But don't get caught up in the stuff. You know, your brain doesn't know the difference between a black talent and a gray talent. Or
+Yeah. Well, I can just say this. Look, all the stuff about bullets and this bullet and that bullet, and you get into all this ammunition. You read gun magazines. You're really going down the wrong path. The difference between bullets, basic bullet design, is very little. And whether Black Talon is going to do more than a silver tip, or so on, is a very little difference. What you want is a bullet that penetrates deeply, and that is a bullet that has a lot of mass to it and will stay together. And the Black Talon is a good bullet. I mean, I don't- I'm not selling any of these things or promoting any of them.
+
+[01:36:48] Art Bell:  
+Right.
+
+[01:36:48] Alexander Jason:  
+But don't get caught up in the stuff. You know, your brain doesn't know the difference between a Black Talon and a gray talon. Or
 
 [01:36:56] Art Bell:  
 That's true.
@@ -1349,8 +1361,12 @@ Mm-hmm.
 And if I happen to be carrying my 357, I carry 125 grains in my jacketed hollow points by either Remington or Federal. And I'm sure you're familiar with both of these rounds.
 
 [01:47:47] Alexander Jason:  
-That's all hype. That's not true.
+That's all hype. That's-
 
+[01:47:48] Caller 7 (Kevin):  
+That's not true.
+
+[01:47:49] Alexander Jason:  
 Not true. This record of stops. Look, if you shoot somebody, let me give you an example. Here in San Francisco, some guy came out right at noon on Market Street with a gun and was waving it around and screaming, so the police were called and they surrounded him and told him to drop the weapon. And he didn't. And they fired one shot, and the guy just just flew backwards, gun went flying all over. So some fools in the gun business or the ammunition business would say, "Hey, what kind of gun was that? What kind of bullet was that? I want to get that kind of bullet." So you write down what that was, a super-duper bullet that- whatever did that. Well, the fact is the bullet just grazed the person's skin, didn't even penetrate. It just grazed and gave him a little scratch or like a little abrasion. He just reacted that way. And if I fired a blank at you, you'd probably jump over backwards. It just it's not the force of the bullet or the-
 
 [01:48:42] Caller 7 (Kevin):  
@@ -2295,7 +2311,13 @@ Yeah, oh, that is that that is a very good point.
 If if you let's say someone is armed, has a gun, and you shoot him, and now he's down on the ground, you have to consider him still a threat. You don't know if he's dead or if he just ducked down, if he's laying on the ground or he's actually shot. Not like in the movies where you see someone shot in the movies and the blood flies out in front where the entry wound is. It's not like that at all. Most wounds are not visible when you shoot somebody. The skin will heal and not heal. Excuse me, will contract around the wound, and it's much smaller than the diameter of the bullet, and if you have clothing on, especially dark clothing, you don't even know if you shot the guy. And they're not going to fall over backwards. That's all a myth. I mean, they might, but that's a reaction to the to being shot out of fear, but not. Now the bullet doesn't do that. So you generally don't know if you shot someone. If they fall down, look at what they're doing with their hands. If the gun is now disconnected and the gun's fallen away from the body, keep keep keep your gun on him. And if he starts to move towards the gun, you can shoot him again, probably.
 
 [02:40:58] Art Bell:  
-So when we in a movie in a movie when we see somebody shot and they literally fly across the room, that's right. That's generally baloney.
+So when we in a movie in a movie when we see somebody shot and they literally fly across the room-
+
+[02:41:04] Alexander Jason:  
+That's right.
+
+[02:41:05] Art Bell:  
+That's generally baloney?
 
 [02:41:06] Alexander Jason:  
 Well, it's not generally baloney. It's always baloney. And even with a 12 gauge shotgun, if you think about the very fundamental physics that the recoil cannot be greater than the impact of the bullet, or the impact of the bullet cannot be greater than the recoil. Which means they're opposite. If it would knock the bullet would knock a man down, it would knock down the man firing the gun.

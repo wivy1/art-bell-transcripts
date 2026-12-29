@@ -838,7 +838,7 @@ Sir Art.
 Sir Art.
 
 [01:24:51] Art Bell:  
-Sir Art. Sir Art. Michael, we had Michael- Gordon-Michael Scallion on.
+Sir Art. You know, Michael, we had Michael- Gordon-Michael Scallion on.
 
 [01:24:56] Michael Lindemann:  
 Yeah.

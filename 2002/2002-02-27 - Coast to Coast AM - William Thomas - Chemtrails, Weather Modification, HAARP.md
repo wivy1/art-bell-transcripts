@@ -2088,10 +2088,10 @@ Well, when you're talking about complex systems, our weather is the one of the m
 Absolutely.
 
 [02:17:44] Art Bell:  
-So when you begin applying specific technologies to attempting to control it or change it, you really are you're just you're rolling the dice for all this, right?
+So when you begin applying specific technologies to attempting to control it or change it, you really are you're just you're rolling the dice for all of us, right?
 
 [02:17:57] William Thomas:  
-Absolutely rolling the dice, and to the threshold of chaotic effects where things spin out of control, as the chaos people tell us, and you have unpredictable effects, a cascade of effects through the entire system.
+You are. Absolutely rolling the dice, and to the threshold of chaotic effects where things spin out of control, as the chaos people tell us, and you have unpredictable effects, a cascade of effects through the entire system.
 
 [02:18:12] Art Bell:  
 So I can only figure that for those who might be doing this, if it's all real and we're not all delusional, the bet on the table to cause these dice to be rolled must be monstrous.

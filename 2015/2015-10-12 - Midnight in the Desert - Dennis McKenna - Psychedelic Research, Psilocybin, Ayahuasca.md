@@ -756,7 +756,7 @@ If you find it boring, don't listen.
 Yeah.
 
 [01:21:43] Dennis McKenna:  
-That's right.
+That's my advice.
 
 [01:21:44] Art Bell:  
 That's right. That's right. Well, okay. Let us, if you don't mind, allow some of the people in the audience to ask questions. Would that be okay?

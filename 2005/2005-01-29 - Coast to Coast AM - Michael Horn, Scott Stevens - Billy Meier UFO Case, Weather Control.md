@@ -407,7 +407,13 @@ I have always, always been fascinated by weather. When I was in the Air Force, s
 That's a fair assessment. That's what I get up and the people watching want me to do. Yeah, it's a great job, Art.
 
 [00:47:55] Art Bell:  
-Being a TV weatherman. I here's something I've wondered about a lot, Scott. Do you mind? I've always been curious. How much homework, and how much prep time, a TV weather guy, has to put in?
+Being a TV weatherman. Here's something I've wondered about a lot, Scott.
+
+[00:48:00] Scott Stevens:  
+Mm-hmm.
+
+[00:48:01] Art Bell:  
+Do you mind? I've always been curious. How much homework, and how much prep time, a TV weather guy, has to put in?
 
 [00:48:11] Scott Stevens:  
 Ooh, that's a good question.
@@ -1193,7 +1199,13 @@ What I was looking at was the cold front working through southern Montana, and -
 Yeah, you can actually see it.
 
 [01:33:55] Scott Stevens:  
-You can actually see it, and towards the end of it, it comes to just a sharp endpoint, which is fine. It looks like a phonographic needle that we used the well those old archaic things called LPs or vinyls.
+You can actually see it.
+
+[01:33:56] Art Bell:  
+Right.
+
+[01:33:56] Scott Stevens:  
+And towards the end of it, it comes to just a sharp endpoint, which is fine. It looks like a phonographic needle that we used the well those old archaic things called LPs or vinyls.
 
 [01:34:06] Art Bell:  
 Right.

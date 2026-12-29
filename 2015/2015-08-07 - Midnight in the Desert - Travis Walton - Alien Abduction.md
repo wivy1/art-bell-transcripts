@@ -579,10 +579,16 @@ Makes sense to me.
 And so I pushed buttons and things, trying to open the door and unsuccessfully, and it did cause this star pattern projection to move at one point.
 
 [00:49:43] Art Bell:  
-What do you mean? What star pattern?
+What do you mean?
+
+[00:49:44] Travis Walton:  
+And-
+
+[00:49:44] Art Bell:  
+What star pattern?
 
 [00:49:45] Travis Walton:  
-There was a yeah. This room was darkened and had points of light. Now, whether it was a planetarium-like projection or some viewing method of where it was actually at in real time, I don't know. But you know, it was very disorienting to have this pattern move.
+There was the- Yeah, this room was darkened and had points of light. Now, whether it was a planetarium-like projection or some viewing method of where it was actually at in real time, I don't know. But you know, it was very disorienting to have this pattern move.
 
 [00:50:06] Art Bell:  
 Isn't that interesting? I don't recall hearing this before. A star-
@@ -837,7 +843,7 @@ Right.
 But he passed away Thanksgiving before last.
 
 [01:18:22] Art Bell:  
-Wow. Wow. So many are gone. Is the answer?
+Wow. Wow. So many are gone, is the answer, and-
 
 [01:18:29] Travis Walton:  
 Yeah. Two of them have gone. Mike's had some health problems of some strokes and whatnot, but he's fought back pretty good. He's back to actually you know doing tree work. He does residential tree service now. John Goulette is back in the area locally, and so is Ken. He moved back into this area.

@@ -777,7 +777,7 @@ It's a rough ride, and it's no picnic down here. And I guess since Adam got toss
 I think that we get sort of high-level jobs.
 
 [00:50:06] Art Bell:  
-High-level jobs get bumped upstairs.
+High-level jobs. You get bumped upstairs.
 
 [00:50:10] Laurie Jacobson:  
 And we help other people, other spirits, in those positions.
@@ -984,7 +984,7 @@ You could always see Lucy pulling out of her house or the kids, and so it was a 
 It was Lucy,
 
 [01:10:16] Laurie Jacobson:  
-And he said she looked very melancholy, sad, confused. What's happening to my home, Lucy? Lucy loved to be in control, and clearly she was not in control. It was a sad moment. Spirits do not like remodeling, so this was you know devastating. A home that she had loved.
+And he said she looked very melancholy, sad, confused. "What's happening to my home?" Lucy loved to be in control, and clearly she was not in control. It was a sad moment. Spirits do not like remodeling, so this was you know devastating. A home that she had loved.
 
 [01:10:46] Art Bell:  
 In other words, they don't spirits don't want to see things changed from when they left.
@@ -1296,7 +1296,13 @@ I don't know. A lot of people don't know that there was really a basis to there 
 Yes, he was the main investigator on the Entity case. He's investigated thousands of cases, and we had some fascinating experiences.
 
 [01:36:14] Art Bell:  
-Yeah, well, I was about to ask if you knew of any other cases where a person is literally attacked by a spirit. It's not exactly common, is it?
+Yeah, well, I was about to ask if you knew of any other cases where a person is literally attacked by a spirit.
+
+[01:36:26] Laurie Jacobson:  
+Um, I-
+
+[01:36:27] Art Bell:  
+It's not exactly common, is it?
 
 [01:36:28] Laurie Jacobson:  
 No, it really isn't. Not a violent attack. That is rare. It happens. Some people mistake things being well, like you were describing, wires being cut and tape being ripped off. I mean, that sounds violent, but it may be actions just done to frighten you away, where a spirit has no intention of hurting you.

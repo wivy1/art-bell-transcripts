@@ -824,10 +824,10 @@ Well, yes, I certainly could have. But I wanted to follow the Art Bell format. I
 Right.
 
 [00:54:32] John McKinnon:  
-You know, and I don't care. You know, if somebody believes in reincarnation, Zen Buddhism, if they're Muslims, if they're in other words,
+You know, and I don't care. You know, if somebody believes in reincarnation, Zen Buddhism, if they're Muslims, if they're-
 
 [00:54:46] Art Bell:  
-Whatever.
+In other words, whatever.
 
 [00:54:47] John McKinnon:  
 Yes, doesn't matter to me. That was not my business.
@@ -1007,7 +1007,19 @@ You mean that's all they run now?
 Pretty, they do an occasional some sort of video thing about how to make your own video thing, and church services, and that's it.
 
 [01:02:02] Art Bell:  
-Well, if I had to guess, I would guess, and I said this to you earlier today on the phone,
+Well, if I-
+
+[01:02:03] John McKinnon:  
+Church services.
+
+[01:02:03] Art Bell:  
+If I had to guess,
+
+[01:02:06] John McKinnon:  
+Yeah.
+
+[01:02:06] Art Bell:  
+I would guess, and I said this to you earlier today on the phone,
 
 [01:02:09] John McKinnon:  
 Right.

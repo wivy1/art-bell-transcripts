@@ -436,7 +436,7 @@ Yeah.
 They self-destruct.
 
 [00:34:06] Caller 5 (George):  
-Well, there's a-
+Well, there's an historical-
 
 [00:34:07] Art Bell:  
 But see, they're- but they're doing that now without mirrors.
@@ -546,7 +546,7 @@ Oh, absolutely. Feet first, all the way.
 All right. Well, I don't know. I guess I should ask the obvious. Whitley, you wrote a foreword to the book.
 
 [00:44:37] Whitley Strieber:  
-Yeah.
+Yeah, I-
 
 [00:44:37] Art Bell:  
 So maybe I- since that's first thing you run into here, maybe I'd ask you what you thought of the book.

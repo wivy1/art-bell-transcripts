@@ -178,7 +178,7 @@ Yes.
 And now Laura Lee is going to take over that part.
 
 [00:24:54] Laura Lee Mistycah:  
-About what we, and this is in our book called *Got Ghosts*. We have definition of terminology and what we people would call a possession, we call a shove-in, where a spirit will literally shove into a body and take the microphone and they're in charge. And we-
+About what we, and this is in our book called *Got Ghosts*. We have definition of terminology and what we people would call a possession, we call a shove-in, where a spirit will literally shove into a body and take the microphone and they're in charge. And we feel like-
 
 [00:25:18] Art Bell:  
 Oh no! You mean like a talk show host?
@@ -202,7 +202,13 @@ Right? There. I'll just tell you a few things about this. I've got to get more i
 Repeat the name, please.
 
 [00:26:44] Laura Lee Mistycah:  
-Crypto and they use encryptions to change and manipulate and control things. And this whole scenario had crypto written all over it, and if you look at what the outcomes of this bizarre incident were, it's total fear and disbelief, and it's like Ronnie and I were discussing earlier. Ronnie was detecting a portal there that was she described it really funny like it's a candy store for these really horrible nasty beings that are trying to cause mayhem here, and so what happens is through this portal all sorts of horrible things happen. All the people in the hotel, were scared. All the people around the hotel were scared. Everybody in the town was scared.
+Crypto.
+
+[00:26:46] Art Bell:  
+Crypto. Okay.
+
+[00:26:46] Laura Lee Mistycah:  
+And they use encryptions to change and manipulate and control things. And this whole scenario had crypto written all over it, and if you look at what the outcomes of this bizarre incident were, it's total fear and disbelief, and it's like Ronnie and I were discussing earlier. Ronnie was detecting a portal there that was she described it really funny like it's a candy store for these really horrible nasty beings that are trying to cause mayhem here, and so what happens is through this portal all sorts of horrible things happen. All the people in the hotel, were scared. All the people around the hotel were scared. Everybody in the town was scared.
 
 [00:27:50] Art Bell:  
 I'm scared, and I'm just watching the video.
@@ -1026,6 +1032,9 @@ Well, and it depends. You know, it's all circumstantial, and it depends on the h
 
 [01:28:22] Art Bell:  
 The Catholics do.
+
+[01:28:24] Ronnie Rennae Foster:  
+Yeah.
 
 [01:28:24] Laura Lee Mistycah:  
 There's certain circumstances where it's a very loving, compassionate thing for those that you're leaving behind to not have to watch you waste away and
@@ -2066,7 +2075,13 @@ With magic,
 Yes,
 
 [02:30:46] Laura Lee Mistycah:  
-Absolutely, absolutely, and it happens all the time. I wrote an article in one of Brad Steiger's books about black magic and how people literally get away with murder by doing dark sorcery and black magic, and never. It's like what court of law is going to say? Oh, so-and-so put a spell on my client, and now they're dead.
+Absolutely, absolutely, and it happens all the time. I wrote an article in one of Brad Steiger's books
+
+[02:30:56] Art Bell:  
+Mm-hmm.
+
+[02:30:56] Laura Lee Mistycah:  
+about black magic and how people literally get away with murder by doing dark sorcery and black magic, and never. It's like what court of law is going to say? Oh, so-and-so put a spell on my client, and now they're dead.
 
 [02:31:14] Art Bell:  
 Someday it may happen.

@@ -869,7 +869,7 @@ If it were as you say, and we were being pushed, you would expect it to be somew
 Actually, that is true. According to geophysical data, there are maps of the gravitational field of the Earth. I tell you, it looks like a rotten apple. It's really got a lot of bumps all over the place, presumably due to variations in the density of the Earth.
 
 [00:41:48] Art Bell:  
-Okay. You are actually working on some sort of- Would it be fair to call it anti gravity? Are you working on anti or what? What would you call it?
+Okay. You are actually working on some sort of- Would it be fair to call it antigravity? Are you working on antigravity or what? What would you call it?
 
 [00:42:02] James Cox:  
 Actually, Richard invented the term earlier this year. You had Richard and Gene Mallove on one night, and they mentioned the so-called Dean Drive, and Richard referred to it as quasi anti-gravity. This is a fantastic word, quasi anti-gravity. It's another word. It's not true control of gravity, but it.
@@ -1349,7 +1349,13 @@ They do 20 seconds, huh?
 Well, they've increased it to 50% performance to 30 seconds on a tank of hydrogen peroxide.
 
 [01:04:25] Art Bell:  
-Really? And 30 seconds. That's pretty interesting. But your device.
+Really?
+
+[01:04:26] James Cox:  
+And-
+
+[01:04:27] Art Bell:  
+30 seconds. That's pretty interesting. But your device-
 
 [01:04:31] James Cox:  
 Yeah, now I could because all the energy. Now this is an important lesson here. The reaction engine, a rocket engine, puts most of its energy in that exhaust stream, that high-velocity gas coming out of there.
@@ -2033,10 +2039,10 @@ Why not?
 They must use something, radar or something.
 
 [01:40:27] Art Bell:  
-We don't. We don't seem to have that.
+But we don't. We don't seem to have that.
 
 [01:40:30] James Cox:  
-Oh, we do. Oh, but we do have radar. Incidentally, NASA has a program.
+Oh, we do. Oh, but we do have radar. Incidentally, NASA had a program.
 
 [01:40:37] Art Bell:  
 Are you speaking of an internal radar like the bee?

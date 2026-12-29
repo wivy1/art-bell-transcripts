@@ -1399,7 +1399,13 @@ We got to Mars on June 19th with Viking. We did not land on Mars with Viking unt
 Right.
 
 [01:45:46] Richard C. Hoagland:  
-Because we went into orbit. Unlike Pathfinder, it wasn't a bullet straight in. Right. Went into orbit.
+Because we went into orbit. Unlike Pathfinder, it wasn't a bullet straight in.
+
+[01:45:50] Art Bell:  
+Right.
+
+[01:45:50] Richard C. Hoagland:  
+Went into orbit.
 
 [01:45:51] Art Bell:  
 Right.
@@ -2048,7 +2054,13 @@ So you're suggesting whatever it is, it would be a diversion.
 Absolutely.
 
 [02:26:03] Art Bell:  
-All right. Excellent. All right. Really, let's go to the lines. First-time caller, line. You're on the air with Richard C. Hoagland. Hello.
+All right.
+
+[02:26:03] Richard C. Hoagland:  
+Par excellence.
+
+[02:26:04] Art Bell:  
+All right. Really, let's go to the lines. First-time caller line. You're on the air with Richard Hoagland. Hello.
 
 [02:26:09] Caller 7 (Susan):  
 Yes.

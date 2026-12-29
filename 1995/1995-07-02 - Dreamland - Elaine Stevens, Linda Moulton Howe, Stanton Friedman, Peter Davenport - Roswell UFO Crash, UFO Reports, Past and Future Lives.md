@@ -545,6 +545,9 @@ Well, I think that we're far more flexible than we're given credit for, and thou
 [00:47:52] Art Bell:  
 Well, you know, Elaine, I listen to you, and you sound so sure of yourself, and you've talked to so many people, and I do shows like this all the time. And this gives people out there opportunities to take potshots at me, which they do all the time.
 
+[00:48:09] Elaine Stevens:  
+Mm-hmm.
+
 [00:48:09] Art Bell:  
 If I were a pincushion, I'd be full. That's okay. I don't mind. What do you run into? Are you criticized for working in these, even for a hypnotherapist, sort of different areas?
 
@@ -1787,10 +1790,10 @@ Tough one, tough one, pushing me to the wall.
 Yeah, that's right. I'm sure.
 
 [01:50:34] Elaine Stevens:  
-Okay, I think that consciousness can mean many things, and I have consciousness of a conscious memory of many, many past lives. I know,
+Okay, I think that consciousness can mean many things, and I have consciousness of a conscious memory of many, many past lives. I-
 
 [01:50:48] Art Bell:  
-I know, but you've dug them out
+I know, I know, but you've dug them out.
 
 [01:50:50] Elaine Stevens:  
 Exactly, and I've done so because it's helpful to me in the present.

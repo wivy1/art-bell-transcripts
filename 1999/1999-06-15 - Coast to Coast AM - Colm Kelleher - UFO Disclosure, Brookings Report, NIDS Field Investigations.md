@@ -911,7 +911,7 @@ What really intrigued us about this case was number one: we were fairly sure, in
 [01:26:10] Art Bell:  
 Phew.
 
-[01:26:11] Colm Kelleher:  
+[01:26:15] Colm Kelleher:  
 Now you spoke about dimensions earlier.
 
 [01:26:16] Art Bell:  

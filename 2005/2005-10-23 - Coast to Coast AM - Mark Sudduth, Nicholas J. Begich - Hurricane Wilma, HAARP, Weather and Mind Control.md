@@ -377,10 +377,10 @@ All right, buddy. Thank you.
 Thank you.
 
 [00:41:03] Art Bell:  
-You have a good night. We don't have a lot of time. East of the Rockies, you're on the air.
+You have a good night. We don't have a lot of time. East of the Rockies, you're on the air. Hi.
 
-[00:41:06] Caller 4 (Brad):  
-Hi. Yeah. How you doing, Art?
+[00:41:07] Caller 4 (Brad):  
+Yeah. How you doing, Art?
 
 [00:41:08] Art Bell:  
 I'm all right, sir. Where are you?
@@ -1596,10 +1596,16 @@ So you're saying, could have been?
 Yeah, absolutely. And you know, that's where this stuff gets really tough, because without international monitoring, which means a certain level of sophistication on the part of those that are making those observations, you got to know what to look for. You know, that's where it really needs to start. And you know, some of this technology, you know, when you think about it, the idea of transferring, the way technology works, is we're very, very dependent on almost every kind of technological thing that affects our lives in the West, and our vulnerability to systems that use that as a vehicle for weapons applications is pretty-
 
 [02:39:48] Art Bell:  
-Boy, you keep, weapons comes up a lot. Languishing east of the Rockies was that caller. I'm sorry, I left you on hold there too long. In Missouri, it was talking about the antennas in Missouri, right, caller? And Illinois,
+Boy, you keep, weapons comes up a lot. Languishing east of the Rockies was that caller. I'm sorry, I left you on hold there too long.
+
+[02:39:57] Caller 7 (Steve):  
+No problem.
+
+[02:39:57] Art Bell:  
+In Missouri, he was talking about the antennas in Missouri, right, caller? And Illinois?
 
 [02:40:01] Caller 7 (Steve):  
-Illinois, yeah.
+Yes. Illinois, yeah.
 
 [02:40:02] Art Bell:  
 Illinois, and so he's suggesting that there's more to HAARP than just Alaska.
@@ -1788,7 +1794,13 @@ Some world.
 The whole array here's the science of the day that could perhaps enhance human performance to unprecedented levels.
 
 [02:50:49] Art Bell:  
-Save the day or ruin it. Yeah. East of the Rockies, you're on the air with Dr. Begich. Not a lot of time. Hi.
+Save the day or ruin it.
+
+[02:50:51] Nicholas J. Begich:  
+Yeah.
+
+[02:50:51] Art Bell:  
+East of the Rockies, you're on the air with Dr. Begich. Not a lot of time. Hi.
 
 [02:50:54] Caller 13:  
 That's right, Dr. Begich. You use the domino effect analogy earlier in the program. I'd like you to apply that principle to fundraising, and let us know the next time you come on this program how we can start sending money to you in $30 contributions a month. How we can get wills made out for the benefit of a foundation that will advance what you're doing, and let's not beat around the bush anymore. Let's get down to business and get something done.
