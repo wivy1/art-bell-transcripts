@@ -1214,7 +1214,7 @@ Mm-hmm.
 You said that Russia still plans a war against the United States. What has always kept us from war is the fact that we would all kill each other mostly, and poison the planet, and commit suicide because of so many nuclear weapons. Now, if Russia still believes that it will have a war with the United States, how does it believe it will survive such a war?
 
 [01:33:10] Stanislav Lunev:  
-Art is very difficult to say that Russia itself, but let's say Russian people, ordinary They don't care about this future war. They just now they are thinking how they can survive in this very terrible situation in this country now.
+Art, is very difficult to say that Russia itself, but let's say Russian people, Russian people, ordinary Russians, they don't care about this future war. They just now they are thinking how they can survive in this very terrible situation in this country now.
 
 [01:33:36] Art Bell:  
 Oh yes.

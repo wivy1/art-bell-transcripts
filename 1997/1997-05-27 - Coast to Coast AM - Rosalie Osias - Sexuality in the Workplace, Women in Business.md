@@ -787,7 +787,7 @@ Well, the little bit that I've heard so far, I can only go on my own experience 
 Now there's a very, very interesting question, Rosalie, of the various career fields that are out there, from the private sector, business, banks, senators. Is there any difference to the kind of response you will get to the kind of overtures for career advancement that you propose?
 
 [01:19:31] Rosalie Osias:  
-You mean in terms of how men respond, or how a woman should respond?
+You mean in terms of how men respond, or how a woman should respond to-
 
 [01:19:35] Art Bell:  
 Well, no, in the different careers of men, how they respond. In other words, you've dealt with bankers; they're about the staunchiest group you could imagine.

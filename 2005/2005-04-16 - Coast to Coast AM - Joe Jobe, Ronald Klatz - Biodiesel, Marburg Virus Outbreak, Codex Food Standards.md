@@ -1233,10 +1233,10 @@ So those are valuable because they can sort of treat blank shotgun style any pro
 Almost any problem, yes. Whereas the adult stem cells are much further differentiated. So if you had if you you know if you had adult stem cells for brain tissue, you could use it for brain, but only for brain. You wouldn't be able to use it for
 
 [01:47:57] Art Bell:  
-And and a treatment of stem cells for the brain would do what, Doctor? You'd actually grow more
+And and a treatment of stem cells for the brain would do what, Doctor? You'd actually grow more tissue?
 
 [01:48:03] Ronald Klatz:  
-Tissue, nerve tissue.
+You grow new nerve tissue.
 
 [01:48:04] Art Bell:  
 You would?

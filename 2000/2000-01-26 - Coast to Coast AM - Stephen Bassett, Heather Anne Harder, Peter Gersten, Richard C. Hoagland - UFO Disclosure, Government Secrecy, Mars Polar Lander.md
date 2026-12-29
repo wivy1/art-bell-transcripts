@@ -2237,7 +2237,13 @@ Surprise, surprise.
 Ah. So then you could assume, you might assume a broken transmitter, an X band transmitter.
 
 [02:43:14] Richard C. Hoagland:  
-That would be one possibility. In which case, you would have a much lower bit rate for UHF, but you could easily conduct some of your missions for UHF. Again, regardless of where it is, what happened this afternoon? If this source that called me is It means that there's a spacecraft out there, alive and well, and the Stanford guys have found it. And Cook admits that they were doing it on their own time. He congratulates them on their persistence, meaning it wasn't an official persistence. It was because these folks really give a damn about the space program, so we're not willing to let it go.
+That would be one possibility. In which case, you would have a much lower bit rate for UHF.
+
+[02:43:20] Art Bell:  
+Hmm.
+
+[02:43:21] Richard C. Hoagland:  
+But you could easily conduct some of your mission through UHF. Again, regardless of where it is, what happened this afternoon? If this source that called me is correct, it means that there's a spacecraft out there, alive and well, and the Stanford guys have found it. And Cook admits that they were doing it on their own time. He congratulates them on their persistence, meaning it wasn't an official persistence. It was because these folks really give a damn about the space program, so we're not willing to let it go.
 
 [02:43:48] Art Bell:  
 All right, hold it, right.

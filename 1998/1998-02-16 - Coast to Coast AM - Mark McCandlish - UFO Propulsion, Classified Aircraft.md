@@ -479,7 +479,7 @@ Well, imagine that you have a frog sitting on a lily pad in a pond, and you want
 Right?
 
 [00:54:50] Mark McCandlish:  
-Then you go to another spot, two other spots in that pond, and you drop a very, very large rock in the water. And this may be 100 yards away, but you drop those two big rocks at different spots, and you do it simultaneously, and you do it in such a way that when those waves that are the ripples that spread outward in a circular ring, concentric rings that spread outward, where they meet, where that interference pattern meets, it'll lock the frog right off that lily pad, and that's essentially what a scalar weapon does: is it uses a nuclear power source like a nuclear reactor, and it pumps two the power from that source. That power is then broadcast, sometimes in the form of a beam and sometimes as a an omnidirectional signal. But the timing of the pulse is such that you pick your distant target, and the distant target is the point at which these waves, if you will, come into phase with one another and actually begin to reinforce one another.
+Then you go to another spot, two other spots in that pond, and you drop a very, very large rock in the water. And this may be 100 yards away, but you drop those two big rocks at different spots, and you do it simultaneously, and you do it in such a way that when those waves that are the ripples that spread outward in a circular ring, concentric rings that spread outward, where they meet, where that interference pattern meets, it'll lock the frog right off that lily pad, and that's essentially what a scalar weapon does: is it uses a nuclear power source like a nuclear reactor, and it pumps two transmitters with the power from that source. That power is then broadcast, sometimes in the form of a beam and sometimes as a an omnidirectional signal. But the timing of the pulse is such that you pick your distant target, and the distant target is the point at which these waves, if you will, come into phase with one another and actually begin to reinforce one another.
 
 [00:55:57] Art Bell:  
 Mark, does this have to be space based or can it be ground based?
@@ -1742,7 +1742,7 @@ Well, I have three quick statements and questions. Well, actually, maybe a littl
 Well, I can't keep you on the line, so you'll have to contact him. We gave his address. We'll give it again.
 
 [02:41:50] Caller 14:  
-Okay. Second of all, what the last fellow said, I generally agree with. Now back to what I have to say is air what two nights ago about the transcapacitor?
+Okay. Second of all, what the last fellow said, I generally agree with. Now back to what I had to say is, you had a person on the air, what, two nights ago about the transcapacitor?
 
 [02:42:07] Art Bell:  
 Yes, Jack Shulman.

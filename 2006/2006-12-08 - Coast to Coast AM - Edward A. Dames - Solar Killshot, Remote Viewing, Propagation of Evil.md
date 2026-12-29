@@ -452,7 +452,13 @@ Well, I agree completely with you. Unfortunately, what would be the point of ind
 All right, you heard a caller a little while ago that that mentioned capitalism. You know, as some some reason to perhaps be unhappy or might something that might explain some of this evil that's going on. And I mentioned a survey. Well, fortunately, here it is. I've got it in my hands. It comes from `nationmaster.com`. That's `nationmaster.com`. If you want to check it out for yourself, I'm going to read some of this to you, and it's just it's unbelievable to me. It's entitled Lifestyle Statistics Happiness Level, very happy by country. All right, it actually rates by countries ranked as the happiest country according to the people in the surveys. Number one is Venezuela. That's right, Venezuela. Number two, Nigeria. Number three, Ireland. Number four, Iceland. Number five, Netherlands. Six, the Philippines. Seven, Australia, and ranked down at number eight, the United States, followed by and I won't read the numbers: Turkey, Switzerland, the United Kingdom is number eleven. Belgium, Sweden, Denmark, Canada, Dominican Republic, Mexico, Austria, Chile, Norway, Argentina, Ghana, China, Japan, India, France. Way down the list is France at twenty-six. Brazil. My God, it goes on and on. So, if you want to see this for yourself, don't take my word for it. Go look it up. It's on `nationmaster.com`. `nationmaster.com`. So, again, here in the Philippines, I wouldn't kid you. There is abject poverty, and I mean abject poverty. And it is the sixth happiest nation in the world. So, this tells us something. I'm not sure what it's telling us. It's certainly telling us that money or things are not the key to happiness, right? I so I we'd have to think about this a little bit. Go get the list for yourself and look it over. What is it that creates happiness in a people? Clearly not. It's not. It's not money related. Clearly, kind of a mystery, really, in a lot of ways. Let's go to this line and say hello, Pablo in California. You are on the air.
 
 [01:03:38] Caller 4 (Pablo):  
-Hello, Art, and Merry Christmas to you and your family. God bless you all. It is so nice to be on the phone with you again.
+Hello, Art, and Merry Christmas to you and your family.
+
+[01:03:42] Art Bell:  
+Oh, thank you.
+
+[01:03:42] Caller 4 (Pablo):  
+God bless you all. It is so nice to be on the phone with you again.
 
 [01:03:46] Art Bell:  
 Happy to have you.

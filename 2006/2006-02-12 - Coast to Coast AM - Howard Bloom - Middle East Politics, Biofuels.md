@@ -519,7 +519,13 @@ But this is the one that's prevailed during my lifetime. And if the Big Bang the
 You really start with nothing. Now I've heard something smaller than a quark, maybe, but that's still something. You're saying nothing.
 
 [00:40:40] Howard Bloom:  
-Well, no, that's if you don't go back to before the beginning. If you go back to before the beginning, there is literally nothing. From that nothing,
+Well, no, that's if you don't go back to before the beginning. If you go back to before the beginning, there is literally nothing.
+
+[00:40:47] Art Bell:  
+All right.
+
+[00:40:47] Howard Bloom:  
+From that nothing,
 
 [00:40:48] Art Bell:  
 All right.

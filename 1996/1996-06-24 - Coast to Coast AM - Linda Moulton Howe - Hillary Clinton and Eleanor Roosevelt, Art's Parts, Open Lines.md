@@ -3474,16 +3474,16 @@ No.
 Not technically, no.
 
 [02:34:31] Caller 57:  
-But I would like to see the next 2,000 when they do come out. And Art didn't Newt or one of them say they're going to put him in contempt of Congress if he doesn't turn them over by Thursday?
+But I would like to see the next 2,000 when they do come out. And Art didn't Newt or one of them say they're going to put him in contempt of Congress if he doesn't turn them over by Thursday? They're gonna have a vote?
 
 [02:34:44] Art Bell:  
 That's correct. That is correct. Yes.
 
 [02:34:46] Caller 57:  
-Okay, Art. Thank you very much. Take care.
+Okay, Art. Thank you very much.
 
-[02:34:48] Art Bell:  
-Yeah, Thursday I believe is crunch day for it, and I think that they are not going to give them up. I think the White House is going to hold on to its claim of executive privilege with regard to these next 2,000 documents. But we'll see. It may be at the very last moment they'll turn them over, and it may be that the scandal we've got right now with this filegate business is but the tip of the iceberg.
+[02:34:47] Art Bell:  
+Take care. Yeah, Thursday I believe is crunch day for it, and I think that they are not going to give them up. I think the White House is going to hold on to its claim of executive privilege with regard to these next 2,000 documents. But we'll see. It may be at the very last moment they'll turn them over, and it may be that the scandal we've got right now with this filegate business is but the tip of the iceberg.
 
 East of the Rockies, you're on the air.
 

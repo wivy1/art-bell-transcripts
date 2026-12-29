@@ -1263,7 +1263,13 @@ The Bob Lazar story-it's quite expensive, and I'm kind of a skeptic on it. Can y
 All right. Have you seen it first of all?
 
 [01:44:28] Stanton Friedman:  
-Yes, I have seen it, and I was actually-I kind of enjoyed parts of it because Bob comes across well. He's not holier than thou. He's not an elitist. He doesn't talk down to people.
+Yes, I have seen it.
+
+[01:44:29] Art Bell:  
+Mm-hmm.
+
+[01:44:30] Stanton Friedman:  
+And I was actually-I kind of enjoyed parts of it because Bob comes across well. He's not holier than thou. He's not an elitist. He doesn't talk down to people.
 
 [01:44:43] Art Bell:  
 Actually, he's very retiring in a lot of ways. He's.

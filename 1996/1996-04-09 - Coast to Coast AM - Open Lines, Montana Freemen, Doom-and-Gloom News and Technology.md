@@ -1679,7 +1679,7 @@ Yeah. You know, and I think everybody's got the whole thing wrong. I think reall
 Well, my guess actually is that when we are judged one day, you know, I believe in a God and Leonard does too, but they're different gods apparently because I think when we're judged, we will be judged by how we treat all life.
 
 [01:39:27] Caller 24:  
-Well, I was thinking of something a little more quicker than that, actually.
+Well, I was thinking of something a little more quicker than that, actually. I was-
 
 [01:39:30] Art Bell:  
 I understand. You wanted real world. Let's hang him by his heels and let his own pit bull go to work on him, right?

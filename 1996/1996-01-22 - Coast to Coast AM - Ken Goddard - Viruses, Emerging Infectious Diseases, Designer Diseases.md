@@ -828,7 +828,7 @@ I'm not sure. They didn't tell us.
 Okay. And did you volunteer?
 
 [00:27:43] Caller 8 (Lynn):  
-Yes, I did. $40 total.
+Yes, I did. $40 sounded like a lot of money then.
 
 [00:27:46] Art Bell:  
 Boy, it must have been to you. And so, what? What do you believe the results of that to be?

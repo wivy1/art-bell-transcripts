@@ -326,7 +326,13 @@ It was a multi-faceted program to bring down the Iron Curtain, to liberate the o
 Well, I hate to break this to you, but the Iron Curtain has already come down.
 
 [00:28:15] Caller 5 (Greg):  
-Well, yes, I know. That's because of ideas in this plan that was initiated when Ford was president.
+Well, yes, I know. That's because of ideas in this plan that was initiated-
+
+[00:28:21] Art Bell:  
+I know, but what-
+
+[00:28:21] Caller 5 (Greg):  
+when Ford was president.
 
 [00:28:23] Art Bell:  
 All right, sir. Well, I appreciate the call, and it sounds like a great idea to me. But it's a little like submitting a plan to prevent the assassination of President Kennedy to President Clinton. East of the Rockies, you're on the air. Hello.
@@ -3545,7 +3551,13 @@ Well, the reason I brought that up was, you know, when you get some of these guy
 That's right. Listen, if only that could be, you have no idea how tired I am of spending time on 747s, 8 or 9 or 10 or 11 hours, or if it's South Africa, 18 hours in one direction and 24 hours on the other, that ruins your day. Yeah, I'm just waiting for a little folding. I'm all for it.
 
 [03:17:14] Caller 45 (Phil):  
-I think it makes you appreciate it too. I know that eight-hour flight for you to Paris must have made you really appreciate it when you got there.
+I think it makes you appreciate it too.
+
+[03:17:17] Art Bell:  
+It sure does.
+
+[03:17:17] Caller 45 (Phil):  
+You know, I know that eight-hour flight for you to Paris must have made you really appreciate it when you got there.
 
 [03:17:23] Art Bell:  
 Oh man, I smoked a cigarette. And listen, I'm smoking one now. Tell everybody good night.

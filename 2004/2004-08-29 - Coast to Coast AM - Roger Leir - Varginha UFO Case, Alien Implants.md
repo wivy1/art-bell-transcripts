@@ -1088,7 +1088,13 @@ Yeah, just different reasons for describing the same thing.
 Or, doctor, do you think we're being assimilated?
 
 [01:23:30] Roger Leir:  
-Well, I think we're being manipulated genetically. If you look at the abduction program, I mean, you got to admit that most of the stories are involving ova and sperm.
+Well, I think we're being manipulated genetically. If you look at the abduction program, I mean, you got to admit that -
+
+[01:23:40] Art Bell:  
+Aha.
+
+[01:23:40] Roger Leir:  
+Seems most of the stories are involving ova and sperm.
 
 [01:23:43] Art Bell:  
 So then, perhaps implants are the end part or the latter part of the larger genetic experimentation that's going on. After all, most of these abduction stories have significant sexual or reproductive content to them, don't they?

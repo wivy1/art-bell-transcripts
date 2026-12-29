@@ -1258,7 +1258,13 @@ I think that it's very possible they will use it because there's every evidence 
 As I asked, yeah. All right, we have a lot of questions from the audience. One of them by computer. A couple of good questions actually. Please ask if U.S. organized crime are big players in child trafficking. Now, I don't know much about the mob, Doctor Bannon, but I always heard there was kind of a loose code even within the mob in this country. You know, the organized crime that they didn't do this kind of thing. What's the truth?
 
 [02:14:44] David Race Bannon:  
-Organized crime certainly will invest in anything where there's a high return, and that's why terrorist cells are involved in the child sex trade because there's a high return. Having said that, experience, we found that most of the networks were not directly involved with what we would call the mafia in this country. There may have been peripheral involvement, but the primary producers tended to be working within their own network, outside of traditional organized crime organizations.
+Organized crime certainly will invest in anything where there's a high return, and that's why terrorist cells are involved in the child sex trade because there's a high return.
+
+[02:14:57] Art Bell:  
+Mm-hmm.
+
+[02:14:58] David Race Bannon:  
+Having said that, in our experience, we found that most of the networks were not directly involved with what we would call the mafia in this country. There may have been peripheral involvement, but the primary producers tended to be working within their own network, outside of traditional organized crime organizations.
 
 [02:15:23] Art Bell:  
 What is your take on September 11th? What occurred September 11th is, in other words, you've had plenty. We all have had plenty of time to think of it since then. And if you were in charge of things now, Doctor, what would you be doing with respect to Al Qaeda?

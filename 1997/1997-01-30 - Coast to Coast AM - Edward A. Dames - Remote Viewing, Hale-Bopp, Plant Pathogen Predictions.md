@@ -1543,7 +1543,7 @@ That was in his second book.
 I didn't read Bob's second book.
 
 [02:08:39] Caller 4 (Robin):  
-That that that that's what that's what we're here for, is that our souls, in a sense, are harvested for beings of some sort, and I guess my other question would pertain to a repetitive dream that I a huge comet appearing in the sky, and then I'm walking around on the surface of the Earth, and like everything is total destruction. Is that some kind of remote viewing?
+That that that that's what that's what we're here for, is that our souls, in a sense, are harvested for beings of some sort, and I guess my other question would pertain to a repetitive dream that I have of a huge comet appearing in the sky, and then I'm walking around on the surface of the Earth, and like everything is total destruction. Is that some kind of remote viewing?
 
 [02:09:13] Ed Dames:  
 I think it's a precognitive remote viewing, but it's more like a premonition. Remote, technically remote viewing, the way we do it is extremely precise. But we would take something like a precognitive event like that, or a dream like that, and I think you'll find that when as we approach large events, that more and more people will have dreams just like that. As I'm saying, it's the dribble down effect in the collective unconscious.
