@@ -195,7 +195,13 @@ Because they don't need eyes-
 Oh, sorry. Go ahead.
 
 [00:21:23] Art Bell:  
-No, that's right. They don't need eyes in a dark cave, right? So evolution has taken care of that and taken their eyes if they ever had them.
+No, that's right. They don't need eyes
+
+[00:21:26] Jill Heinerth:  
+Yep.
+
+[00:21:26] Art Bell:  
+In a dark cave, right? So evolution has taken care of that and taken their eyes if they ever had them.
 
 [00:21:32] Jill Heinerth:  
 Yeah, I mean they live in very food scarce environments and tough conditions. Some of them live completely chemosynthetically, have nothing to do with you know sunlight for survival and some of these animals that swim in caves today have actually remained unchanged, like they exist in the fossil record since before the extinction of the dinosaurs. So they're exactly the same creature alive today that was around before the extinction of the dinosaurs.
@@ -557,7 +563,13 @@ Oh my God.
 Yeah, yeah. So you might want to rethink making that investment in a trip.
 
 [00:41:55] Art Bell:  
-Well, I just wanted to say, you know, and that's why people do that. By the way, you know, people have got money who just want to say they stepped foot,
+Well, I just wanted to say, you know, and that's why people do that. By the way,
+
+[00:42:00] Jill Heinerth:  
+Yeah.
+
+[00:42:00] Art Bell:  
+You know, people have got money who just want to say they stepped foot,
 
 [00:42:03] Jill Heinerth:  
 Yeah.
@@ -2078,8 +2090,8 @@ I'd like to kind of get into it and see what kind of findings she found in that 
 [02:11:08] Art Bell:  
 I don't think she's actually confirming Atlantis, but you never know.
 
-[02:11:14] Caller 6:  
-Yeah.
+[02:11:12] Caller 6:  
+Well, yeah. Yeah.
 
 [02:11:15] Art Bell:  
 So,
@@ -2382,10 +2394,10 @@ Night.
 There you go. That's Jill. What a story. Unbelievable stuff! Only when you do talk radio do you run into things like this. Can you imagine being underneath what calved from the Ross Ice Shelf in the Antarctic? Can you imagine being under there? Can you imagine having that 100-foot wall of ice in front of you that you can't? Well, wait a minute. Those little fish. Maybe you can climb that way. I'm Art Bell. Well, wait a minute. Hey, in El Paso, Texas, do you want to tell everybody good night?
 
 [02:27:38] Caller 11:  
-El Paso, Texas.
+El Paso, Texas. Good night to you wherever you are.
 
-[02:27:39] Art Bell:  
-Good night to you wherever you are. Say good night, world.
+[02:27:42] Art Bell:  
+Say good night, world.
 
 [02:27:43] Caller 11:  
 Good night, world.

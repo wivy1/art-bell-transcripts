@@ -312,7 +312,13 @@ It is true.
 I'm really working hard on it,
 
 [00:39:27] Art Bell:  
-Sir. The Wall Street Journal estimated that hemp would generate $500 billion in the economy every year.
+Sir, the- sir, the Wall Street Journal estimated
+
+[00:39:30] Caller 4 (Daryl):  
+Mm-hmm.
+
+[00:39:30] Art Bell:  
+That hemp would generate $500 billion in the economy every year.
 
 [00:39:39] Caller 4 (Daryl):  
 And you know, you know, 400,000 people die from smoking cigarettes every year, and no one dies from smoking marijuana.
@@ -393,6 +399,9 @@ Yes.
 
 [00:49:54] Caller 5 (Sean):  
 The one who you said was hiding out behind the washer.
+
+[00:49:57] Art Bell:  
+Washer.
 
 [00:49:58] Caller 5 (Sean):  
 What you need to do is you need to get a can of tuna and open it up and place it in front of the refrigerator. And you have other cats, right?
@@ -703,7 +712,7 @@ Oh hi.
 Hi.
 
 [01:12:59] Caller 10:  
-Bell.
+Is this Art Bell?
 
 [01:13:00] Art Bell:  
 Yes, it is.
@@ -1378,7 +1387,13 @@ Ah, it's entirely possible.
 You know,
 
 [01:47:55] Art Bell:  
-as as but sir, as we have thought about using the Moon as a stepping stone to Mars, the exact opposite would certainly be true.
+as as but sir, as we have thought about using the Moon as a stepping stone
+
+[01:48:00] Caller 20 (Jeff):  
+Mm-hmm.
+
+[01:48:00] Art Bell:  
+To Mars, the exact opposite would certainly be true.
 
 [01:48:05] Caller 20 (Jeff):  
 Well, that's what I've been thinking, and with what Richard C. Hoagland has been presenting, you know, within the last couple of years, it seems to make tremendous sense. I mean, you know, I would love to see if C-SPAN gets ahead and does the.
@@ -1607,7 +1622,13 @@ At home.
 I know. I know, sir. I've done it many times. Nearly blown myself to smithereens doing various things. My youth. Charlie was complaining that the bomb registration idea got dropped. really going to take in like about ten, fifteen sticks of dynamite and lay it on the police, you know, counter there. I'd like to register my bomb. To get a little bomb card, you could carry around. Be registered bomb. Maybe you could get a concealed bomb permit. Oh boy! First-time caller line. You're on the air. Cheerio.
 
 [02:00:50] Caller 23:  
-Hi, Art. Hello. I'm a first-time caller, but I've got a thing about the quickening for you.
+Hi, Art.
+
+[02:00:51] Art Bell:  
+Hello.
+
+[02:00:52] Caller 23:  
+I'm a first-time caller, but I've got a thing about the quickening for you.
 
 [02:00:57] Art Bell:  
 All right.
@@ -1661,10 +1682,10 @@ At this level, we're our. It could be 1,000 times, or 10,000 times, or 100,000 t
 All right, sir, we've got to hold it there. I think such an event would be cruel indeed. Having written a book which made me go and revisit much of my life anyway, was cruel enough to take me through it again would be totally unfair. But I suppose it will occur. Maybe they'll have my book up there, you know. Wouldn't that be something if I got up to the pearly gates and they sat me down and there, sitting on the desk, was a copy of my book. Ah, boy. By the way, you can still get my book, folks. It's called *The Art of Talk*. And I'm going to even have to dig to get the number. I haven't even mentioned it in a few days since the signing. Boy, that book signing in Portland that was unbelievable. Thousands and thousands of people. But the book is and will continue to be available if I can find the number here. Oh, here's high flight. Somebody sent me high flight. “Oh, I have slipped the surly bonds of earth and danced the skies on laughter's silvered wings. Sunward I've climbed and joined the tumbling mirth of sun-split clouds and done a hundred things you have not dreamed of. Wielded and soared and swung high in the sunlit silence. Hovering there, I've chased the shouting wind along and flung my eager craft through footless halls of air. Up, up the long, delirious, burning blue, I've topped the wind-swept heights with easy grace. Where never lark or even eagle flew, and while with silent lifting mind I've trod the high, untroubled sanctity of space. Put my, put out my hand and touched the face of God.” Isn't that great? That's high flight. If you want a copy of my book, I can take off this page about the book signing. It's done. You can still get a copy of my book in hardback, which is the only way you're ever going to be able to get it, or the audio version is out, out as they say, and I think you'll really enjoy it. It's had very good reviews. The number to call is 1-800-864-7991. Now, here's the only promise I will make. I'm not going to do another book signing. That was my only one. However, should I meet you, a chance encounter somewhere, I would of course sign your book for you. I would never refuse that. So, if you want to get a copy of the book, the number to call is 1-800-864-7991. That's 1-800-864-7991.
 
 [02:06:17] Art Bell:  
-First-time caller line. You're on the air.
+First-time caller line. You're on the air. Hello.
 
 [02:06:19] Caller 24 (Mike):  
-Hello. Whoa, hello. Is this Art Bell?
+Whoa, hello. Is this Art Bell?
 
 [02:06:21] Art Bell:  
 It is.

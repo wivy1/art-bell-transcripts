@@ -278,7 +278,13 @@ No, I was not a weather tech.
 So, what would their attitude toward you be now?
 
 [00:14:32] Single Seven:  
-Well, they would be the ones who'd want to kill me. What about? Remember, this is a very patriotic war. This is humans against.
+Well, they would be the ones who'd want to kill me.
+
+[00:14:37] Art Bell:  
+What about-
+
+[00:14:37] Single Seven:  
+Remember, this is a very patriotic war. This is humans against aliens.
 
 [00:14:42] Art Bell:  
 I've got you. Well, so my next question is about the MIM, what we call the Greys. I take it they have a similar attitude toward you.
@@ -738,8 +744,14 @@ I would too, caller. I just got a fax from a physician whose name I will not giv
 [00:35:08] Caller 1 (Jack):  
 Yeah, maybe you should have David Oates reverse speech this guy.
 
-[00:35:15] Art Bell:  
-Ah, yeah. Reverse speech is a way of allegedly detecting the truth about anybody's, you know, using anybody's voice and running it in reverse and looking for certain specific.
+[00:35:14] Art Bell:  
+All right. You take care.
+
+[00:35:15] Single Seven:  
+Reverse speech.
+
+[00:35:17] Art Bell:  
+Ah, yeah. Reverse speech is a way of allegedly detecting the truth about anybody's, you know, using anybody's voice and running it in reverse and looking for certain specific phrases.
 
 [00:35:32] Single Seven:  
 That phrase is very interesting.
@@ -1150,10 +1162,22 @@ It was dealt kind of a blow because of that. I know that there was some ancient 
 Why? Why would the finding of the Ark, wherever it would be found, diminish Christianity?
 
 [00:54:33] Single Seven:  
-Well, it was found and it had inscriptions, literal inscriptions on it that weren't like a modern day Bible, a book. Oh, and what they could do then was trace them back to ancient myths, like the myth of Jesus was traced back to the myth of Hercules being part man, part god. Even his name, Jesus, was from the Zeus, part of his father's name.
+Well, it was found and it had inscriptions, literal inscriptions on it that weren't like a modern day Bible, a book.
+
+[00:54:45] Art Bell:  
+Oh.
+
+[00:54:46] Single Seven:  
+And what they could do then was trace them back to ancient myths, like the myth of Jesus was traced back to the myth of Hercules being part man, part god. Even his name, Jesus, was from the Zeus, part of his father's name.
 
 [00:55:12] Art Bell:  
-All right, east of the Rockies. Is that a very... That was a. That was an answer that will get me a lot of mail. That's all right, though.
+All right, east of the Rockies.
+
+[00:55:14] Single Seven:  
+Is that a very...
+
+[00:55:16] Art Bell:  
+That was a. That was an answer that will get me a lot of mail. That's all right, though.
 
 [00:55:21] Single Seven:  
 I do apologize.

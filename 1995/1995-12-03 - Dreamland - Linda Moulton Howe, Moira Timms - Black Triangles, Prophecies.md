@@ -353,7 +353,13 @@ All right, Moira.
 So you feel hopeless?
 
 [00:36:48] Art Bell:  
-You do, Moira. Moira, Moira, hold on a moment. We're at the top of the hour. Relax. We'll be back to you, all right? Moira Timms is my guest from an area near Dreamland. This is Dreamland.
+You do, Moira. Moira, Moira, hold on a moment. We're at the top of the hour. Relax.
+
+[00:36:52] Moira Timms:  
+Okay.
+
+[00:36:53] Art Bell:  
+We'll be back to you, all right? Moira Timms is my guest from an area near Dreamland. This is Dreamland.
 
 [00:37:28] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255. 1-800-618-8255. First-time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
@@ -722,7 +728,13 @@ Well, I don't. I didn't hear her say it wasn't true.
 No, but.
 
 [01:06:07] Art Bell:  
-All right, let's hold it a minute. Hold it a minute. Hold it a minute. Sure, slow down. Take a breath. What is it specifically that she said that you take issue with?
+All right, let's hold it a minute. Hold it a minute. Hold it a minute.
+
+[01:06:11] Caller 1:  
+Sure.
+
+[01:06:11] Art Bell:  
+Slow down. Take a breath. What is it specifically that she said that you take issue with?
 
 [01:06:18] Caller 1:  
 Well, I think what she's saying is, it's a mixture of what Jesus has said in the Bible, in the New Testament, but it's wrapped. You know, it's kind of like the movie said. It's wrapped in an enigma. I mean, it's what she's saying is nothing that anyone can get their hands on. Jesus foretold in the Bible that we would have earthquakes, we would have beginning of birth pangs, but that there would be hope at the end of all that.
@@ -749,7 +761,10 @@ Yes.
 I've felt a little bit of pressure because of the commercials, and we've had trouble with my phone, so I'm having to speak extra loud. You know, and sometimes things get said that need to be gone into in more depth, so the full picture doesn't really come out, but in my book I do devote an entire chapter to the Bible. I talk about the prophets. I quote the prophets. I quote Jesus, and I put it in a very positive light. So I think if you would browse through a copy in a bookstore, you would see that I do set the record straight for Jesus. Okay.
 
 [01:07:50] Caller 1:  
-Well, do you feel that Jesus was a prophet, or was he the Son of God, incarnate? Fair question.
+Well, do you feel that Jesus was a prophet, or was he the Son of God, incarnate?
+
+[01:07:57] Art Bell:  
+Fair question.
 
 [01:08:00] Moira Timms:  
 Definitely the Son of God. No question.
@@ -851,10 +866,10 @@ My view now of where this change is headed, or what this change is about, or whe
 Oh yes, it does.
 
 [01:16:20] Art Bell:  
-That's the way I feel, and
+That's the way I feel, and I'm-
 
 [01:16:22] Moira Timms:  
-I'm I think that's a good analogy,
+Mm-hmm. I think that's a good analogy.
 
 [01:16:23] Art Bell:  
 And I'm comfortable with that, centered with that, as you would say. I've got a fax for you here, and it says simply: "If God is so perfect, then why is His creation so imperfect?" You want to take a shot at that?
@@ -1280,10 +1295,10 @@ Hello, Art. Hi, Moira. Earlier, earlier, you mentioned the shaking of the heaven
 No, I said the word is Uranus.
 
 [01:38:57] Caller 7 (Mark):  
-Uranus. And so
+Uranus.
 
-[01:38:59] Moira Timms:  
-That is, you know, the root for words that have to do with that.
+[01:38:58] Moira Timms:  
+And so that is, you know, the root for words that have to do with that.
 
 [01:39:02] Caller 7 (Mark):  
 That sounds close. Have you ever considered the Sumerian translation of heaven as being the firmament, the hammered bracelet, or what we call today the asteroid belt, which lies between the orbits of Jupiter and Mars?

@@ -118,6 +118,9 @@ Yes. See, I'm already sitting here at this point, listening to your story. You k
 [00:06:10] Stephanie:  
 Yeah, I have the-
 
+[00:06:10] Art Bell:  
+But-
+
 [00:06:11] Stephanie:  
 I became a born-again Christian at 19.
 
@@ -1085,10 +1088,7 @@ Ah, you've seen the classic footage, of course, of the people who were caught un
 No, the pressure doesn't actually drop that much from what they know. There's people who have been, and that's a great example. People who have been very close to tornadoes, and there's even instrumentation relatively close to some of the larger tornadoes. The pressure wouldn't drop enough to hurt you, but they found recently that underpasses are one of the, probably one of the least likely places you want to be during a tornado because they actually channel the winds. So the old theory about going to an underpass has changed in recent years, and it's not the best place to be.
 
 [00:46:46] Art Bell:  
-Huh.
-
-[00:46:47] Art Bell:  
-Although better than I suppose out on the flat.
+Huh. Although better than I suppose out on the flat.
 
 [00:46:52] Warren Faidley:  
 Well, you know it depends. If you can find a small depression, you have to remember these winds, which can reach 318 miles per hour in an F5 tornado, are right above the surface. So theoretically, if you can find a very small ditch, those winds will go right over you. The problem you have is debris. Debris flying within in that zone of destruction can hit you, and there have been cases recently where people did the right thing. They did find a small ditch. They laid in the ditch, and debris ended up hitting them and killing them. So, the best advice is to be as far away from a tornado as you can be if you see one come.
@@ -2336,6 +2336,9 @@ And you've got to understand, people don't get this. They don't understand. A lo
 I understand. But I have a couple questions. One is I have a very frustrating situation that you don't have when you chase the tornadoes, and that is when I want to go to where I think a hurricane is going to make landfall, I'm not going to be able to get there because they're going to be evacuating. I'm not going to be able to get through. How do you get through?
 
 [02:04:36] Warren Faidley:  
+That's-
+
+[02:04:36] Caller 12:  
 How would you get through?
 
 [02:04:37] Warren Faidley:  

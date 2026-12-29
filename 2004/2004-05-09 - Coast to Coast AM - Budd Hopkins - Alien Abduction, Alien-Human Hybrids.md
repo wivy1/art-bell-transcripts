@@ -58,7 +58,7 @@ Also, Kobe earthquake was not a natural event either, and a number of other-
 All right, well, see, now that- all right, well, that will hold it there. I, you know, just start to move from well, maybe Tesla did was onto something about earthquakes. To the Kobe quake wasn't natural. This quake, that quake wasn't natural. We don't know that. We certainly don't know that. And my guess is is that it was natural. And my guess is also that we can no more create than and then we can stop earthquakes. Despite the rosy outcome of 10.5. Now I don't think we have any control at all over the move of moving plates, the large plates that are below us that we walk tenderly upon the surface of. Now I don't think we can control those at all. East of the Rockies, you're on the air. Good morning.
 
 [00:14:14] Caller 2 (Bruce):  
-All right, hi.
+Art, hi.
 
 [00:14:15] Art Bell:  
 Hi.
@@ -1087,7 +1087,13 @@ Isn't it interesting? There's a commonality then between that and those affected
 Hello.
 
 [01:50:39] Art Bell:  
-Yeah, Budd. You yes. You went invisible on me.
+Yeah, Budd. You, you-
+
+[01:50:40] Budd Hopkins:  
+Yes.
+
+[01:50:40] Art Bell:  
+You, you went invisible on me.
 
 [01:50:42] Budd Hopkins:  
 I'm afraid I did. I think it might be the phone here, and it's a wireless phone. So let me give you a cell phone number in case this happens.
@@ -1402,7 +1408,19 @@ One of the things, one of the cases, which is extremely interesting, involves a 
 Did you say tiny?
 
 [02:16:02] Budd Hopkins:  
-Tiny. Mm. As if she had shrunk somehow, her soul had shrunk or something. She felt obviously very intimidated. But this man proceeded as he drove her to this interview, quote unquote. He proceeded to tell her about her entire life, including what she had done the day before, which was actually the first time she had had sexual intercourse. He told her about events that occurred to her involving her parents, the death of a grandparent, etc. All kinds of things which she never told anyone, and the whole thing led into a an interview, so called, in an empty office where there was no furniture, there was nothing that suggested there was any kind of a business going on. Nothing was explained about what the job would be. The story gets more and more and more strange. But the next thing is that this woman, a 16-year-old at the time, feeling very much under this man's control, gets back in the car with him and is driven to- this happened in New Jersey- to a field where there is a landed UFO, and she is left in the car while the this man goes to the UFO, which she is seeing as a round glass house that's extremely strange. This is the way she remembered it consciously, and suddenly these small gray figures come out, and apparently an abduction took place at that point. There's far more to this story. I'm just giving a bare outline, but the wildest thing about this is that I have two other cases which I go into in the book, which involve a similar kind of quasi job interview, which is not that at all, but which seem to be a preliminary setup leading up to an abduction, as if the strange, semi-normal human being was a sort of contact person to facilitated this experience. Even though these strange beings looked very, very human, they were able to control their subjects and read their minds at every point.
+Tiny. Mm-hmm. As if she had shrunk somehow, her soul had shrunk or something.
+
+[02:16:07] Art Bell:  
+Huh.
+
+[02:16:07] Budd Hopkins:  
+She felt obviously very intimidated. But this man proceeded as he drove her to this interview, quote unquote. He proceeded to tell her about her entire life, including what she had done the day before, which was actually the first time she had had sexual intercourse.
+
+[02:16:27] Art Bell:  
+Mm-hmm.
+
+[02:16:28] Budd Hopkins:  
+He, he told her about events that occurred to, to her involving her parents, the death of a grandparent, etc. All kinds of things which she never told anyone, and the whole thing led into a an interview, so called, in an empty office where there was no furniture, there was nothing that suggested there was any kind of a business going on. Nothing was explained about what the job would be. The story gets more and more and more strange. But the next thing is that this woman, a 16-year-old at the time, feeling very much under this man's control, gets back in the car with him and is driven to- this happened in New Jersey- to a field where there is a landed UFO, and she is left in the car while the this man goes to the UFO, which she is seeing as a round glass house that's extremely strange. This is the way she remembered it consciously, and suddenly these small gray figures come out, and apparently an abduction took place at that point. There's far more to this story. I'm just giving a bare outline, but the wildest thing about this is that I have two other cases which I go into in the book, which involve a similar kind of quasi job interview, which is not that at all, but which seem to be a preliminary setup leading up to an abduction, as if the strange, semi-normal human being was a sort of contact person to facilitated this experience. Even though these strange beings looked very, very human, they were able to control their subjects and read their minds at every point.
 
 [02:18:24] Art Bell:  
 But if these transgenic beings exist now on Earth, shouldn't this be something that could perhaps be confirmed through genetic study, or would it be such a complex thing that even a good geneticist might not notice the minor little changes?

@@ -434,10 +434,10 @@ No, we absolutely not. And every time that somebody announces that they're losin
 Oh,
 
 [00:47:29] Charles Faddis:  
-Huge, huge car bomb attacks and other attacks, and it's no, they're not losing strength, and we're not driving them back, and we won't with this strategy. And by the way, no, there's nobody, no military, no body of military men who sat down with the president of the United States and said, "Hey, here's a strategy. We think this is the plan. Let's just bomb them, and that'll win the war." That's not true. That did not happen. You know, this is driven. This is driven the other way around. Political decisions are made about what we're willing to do, and then the military is told to implement
+Huge, huge car bomb attacks and other attacks, and it's no, they're not losing strength, and we're not driving them back, and we won't with this strategy. And by the way, no, there's nobody, no military, no body of military men who sat down with the president of the United States and said, "Hey, here's a strategy. We think this is the plan. Let's just bomb them, and that'll win the war." That's not true. That did not happen. You know, this is driven. This is driven the other way around. Political decisions are made about what we're willing to do, and then the military is told to implement it.
 
 [00:48:06] Art Bell:  
-It. Of course, the president was in a very tight spot. He said he was going to get us out of and keep us out of land wars in Iraq and that sort of thing, right?
+Of course, the president was in a very tight spot. He said he was going to get us out of and keep us out of land wars in Iraq and that sort of thing, right?
 
 [00:48:17] Charles Faddis:  
 Yeah, well, that's exactly right. He's, I mean, in effect, you've painted yourself into a corner, haven't you? He's staked his reputation on the fact that he pulled everybody out of there and that everything is fine. Now the place is going up in flames. Now he feels like he can't just watch it because then that'll be hung around his neck that he's the guy who allowed Iraq to burn to the ground.
@@ -464,10 +464,10 @@ Yeah, kind of like that, you know. I mean, I you mentioned that I took the first
 What?
 
 [00:50:19] Charles Faddis:  
-You know. What?
+You know, so-
 
 [00:50:20] Art Bell:  
-Wait a minute. Wait a minute. You didn't send those reports.
+What? Wait a minute. Wait a minute. You didn't send those reports.
 
 [00:50:24] Charles Faddis:  
 No, we never reported to Washington that we had found weapons of mass destruction. But you know that's I mean I know
@@ -1097,7 +1097,13 @@ Roswell's Art.
 Thank you.
 
 [02:00:54] Caller 9 (Andrew):  
-And good evening to you, Charles. Thank you. One question and a few thoughts I had going back to Saddam and Gaddafi, both of them wanted to change the oil trading currency. Obviously, with Saddam from the dollar to the euro, and Gaddafi from the dollar to the dinar, which I'm sure you know, gold based currency. I'm wondering how much of an effect that played; those two financial factors played in the toppling of those two dictators.
+And good evening to you, Charles.
+
+[02:00:57] Charles Faddis:  
+Thank you.
+
+[02:00:59] Caller 9 (Andrew):  
+One question and a few thoughts I had going back to Saddam and Gaddafi, both of them wanted to change the oil trading currency. Obviously, with Saddam from the dollar to the euro, and Gaddafi from the dollar to the dinar, which I'm sure you know, gold based currency. I'm wondering how much of an effect that played; those two financial factors played in the toppling of those two dictators.
 
 [02:01:30] Art Bell:  
 Okay. Good question.
@@ -1175,10 +1181,10 @@ Well, I mean, the broader point that the caller was making that. You know, that 
 So you say they don't interfere, but it does really seem as though, I mean, frankly, I think the American people are to some degree propagandized, as are people in the rest of the world. I mean,
 
 [02:09:11] Charles Faddis:  
-Well, I certainly-I tell you, I mean, this is a slightly different tangent, but I certainly find that trying to keep up on what's going on in the world or really understand what's happening in the world by watching major American networks is a losing proposition. Here,
+Well, I certainly-I tell you, I mean, this is a slightly different tangent, but I certainly find that trying to keep up on what's going on in the world or really understand what's happening in the world by watching major American networks is a losing proposition.
 
 [02:09:25] Art Bell:  
-Here.
+Hear, hear.
 
 [02:09:26] Charles Faddis:  
 I get up every morning and fire up my iPad, and I'm on a hundred different news sites, most of them small, local, regional news sites all around the world, and every morning I am finding hundreds of developments of great significance, like the Russians rolling into the Arctic. That's a big one. You could watch CNN all day every day and not ever hear a word about it.
@@ -1238,7 +1244,7 @@ Okay, that's a tough question. Were you aware of the remote viewing program that
 So I've not ever been involved with such a program, and I don't think that any such program existed during the time I was with the agency. I am aware that there was a program related to that that that I don't know what the exact dates, but preceded my involvement with CIA. And beyond that, I don't know really anything about it or the details or how it ended up.
 
 [02:13:17] Art Bell:  
-All right, thank you very much. Hold tight, we'll be back. This is Midnight in the Desert. I'm Art Bell. Did
+All right, thank you very much. Hold tight, we'll be back. This is Midnight in the Desert. I'm Art Bell.
 
 [02:13:51] Leo Ashcraft:  
 For Dark Matter News, I'm Leo Ashcraft. Fallen angels came to Earth and using their own DNA and that of apes fashioned man to enslave in order to mine gold. The fallen angels or aliens needed on their planet. Out of this breeding came giants of whom God attempted to rid the Earth, considering them an abomination through the Great Flood. So say several investigators, archaeologists and theorists using information not readily available to the public. Some of this information includes the discovery of gold mines and miles of terraces found in South Africa, which date back thousands of years. Anderson, Indiana, about 30 miles northeast of Indianapolis. Always proud of its Indian heritage, the town celebrates the Delaware Indian tribe who founded the city, first known as Andersontown. However, most inhabitants still have no idea that long before Chief Anderson brought his tribe westward from Pennsylvania and Ohio, ancient giants inhabited the area. When told about a late 1800s newspaper article telling of the discovery of six giant skeletons in the burial mounds, Micheline McWilliams, who has worked in the Mound State Park for six years, said she had never heard such a story. Were the skeletons the known mound builders who first settled the area, almost exactly where the Delaware would set up camp, or were they some other race of giants? To this day, none of the tourists to the mounds, its docents, or even the schoolchildren of Anderson, Indiana, were taught about the giant skeletons or that the Smithsonian took the bones away, never to be displayed. During the time of discovery, the Smithsonian was taking possession of nearly every giant skeleton found throughout the entire country, including the largest discovery of skeletons found in the Great Mound in Ohio. Romania is tapping into the Dracula legend, offering concert goers free tickets in exchange for their blood. The campaign is part of a push to increase blood donations in a country where only 1.7% of the people donate blood. Mobile blood collection units will be set up in 42 Romanian cities for 10 days this month. Donators in Bucharest will be eligible for free tickets to an electro dance music festival in the Transylvania city. Transylvania is the home of the fictional blood sucking Dracula featured in Bram Stoker's 1897 novel. This is Dark Matter News. Spontaneous human combustion. It is the term of reported cases of the burning of a living or recently deceased human body without an apparent external source of ignition. In addition to reported cases, examples of spontaneous human combustion appear in literature, and both types have been observed to share common characteristics regarding circumstances and remains of the victim. A war veteran has recalled the horrifying moment his body suddenly burst into flames while he was sitting on the sofa. Frank Baker, who served in the U.S. Army in Vietnam, is the only known survivor of the unexplained phenomenon known as spontaneous human combustion.
@@ -1421,10 +1427,10 @@ Well, if you're in the market right now, things are great.
 Yeah, well, I mean, you know, one of the things I do is I'm already wandering around, sort of in campaign mode, is I spend a lot of time affairs, festivals, public events, and one of the things I always ask people is what's their big concern in their lives, and then I shut up and listen for a while, and the number one answer is always the economy, and it's the same thing. It's the middle class, and it's not just necessarily just unemployment. It's you know you got a job, but it's not the job you used to have. It doesn't pay what you used to.
 
 [02:27:35] Art Bell:  
-I was going to say, Main Street, not so much, but the markets
+I was going to say, Main Street, not so much, but the markets are going nuts.
 
 [02:27:38] Charles Faddis:  
-Going on. Well, Main Street, you know, maybe some people on the stock exchange are making a lot of money, but the average people, average folks, are running as hard as they can to stay in the same place.
+Well, Main Street, Main Street, you know, maybe some people on the stock exchange are making a lot of money, but the average people, average folks, are running as hard as they can to stay in the same place.
 
 [02:27:47] Art Bell:  
 That's fact. All right, let's go to all the way to Kansas. Hi, Kansas. Midnight, you're on the air. Hello, Hiawatha, Kansas.

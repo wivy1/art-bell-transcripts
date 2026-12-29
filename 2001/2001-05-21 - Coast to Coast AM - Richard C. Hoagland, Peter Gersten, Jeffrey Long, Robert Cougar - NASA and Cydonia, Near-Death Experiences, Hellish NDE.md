@@ -2377,10 +2377,16 @@ Now, how'd you like to be loading your truck one day and load a tombstone with y
 Well, I always said that when I was unloading them, if we had an accident and it fell on me and killed me, that would be mine.
 
 [02:59:28] Art Bell:  
-That'd be your tombstone, right?
+That'd be your tombstone.
 
 [02:59:30] Caller 12 (Mike):  
-I'd have to put my name on that one. No, I wouldn't like to see my own name on it there.
+Right, right.
+
+[02:59:30] Art Bell:  
+I see.
+
+[02:59:30] Caller 12 (Mike):  
+They'd have to put my name on that one. No, I wouldn't like to see my own name on it there.
 
 [02:59:35] Art Bell:  
 Well, that's a heavy load.
@@ -2674,7 +2680,7 @@ Oh yes. Hey. Gosh. Boy, there's so many things. I enjoy your-
 Just pick one.
 
 [03:09:44] Caller 16 (Dana):  
-Okay, sure. I enjoy your website very much, and I want to say that I think it's great that you're incorporating the oh the you know the just how you handle the calls. You let people kind of go on with what they say. You I just want to say it's a great show. I enjoy listening to.
+Okay, sure. I enjoy your website very much, and I want to say that I think it's great that you're incorporating the oh the you know the just how you handle the calls. You let people kind of go on with what they say. You- I just want to say it's a great show. I enjoy listening to it.
 
 [03:10:04] Art Bell:  
 Thank you.
@@ -3112,13 +3118,19 @@ Better.
 Okay, great, great. Listen, I've known all manner of people, and some people that I've known have been pretty off the deep end, whether they call themselves Christians or not. But I, for one, I have to say that the face on Mars bears a striking resemblance of the face on the Shroud of Turin. I don't know if you've heard of that.
 
 [03:32:18] Art Bell:  
-I've heard of it.
+I've heard of it, yeah.
 
 [03:32:19] Caller 20 (Rick):  
-Yeah. Okay. Okay. And it just bears a remarkable resemblance. And I don't know if you've followed much of that, but some of the
+Okay. Okay. And it just bears a remarkable resemblance. And I don't know if you've followed much of that, but some of the
 
 [03:32:29] Art Bell:  
-Yes, I have. I've done quite a number of shows on the oh, great, on the Shroud of Turin, and certainly on the face.
+Yes, I have. I've done quite a number of shows on the-
+
+[03:32:33] Caller 20 (Rick):  
+Oh, great.
+
+[03:32:33] Art Bell:  
+On the Shroud of Turin, and certainly on the face.
 
 [03:32:35] Caller 20 (Rick):  
 Degrees and what them numbers represent. And I was also noticing. I was looking at your web page and noticed some times that were given, like one, I believe it was 1:26:21 when you were doing the something about the witch reversals.

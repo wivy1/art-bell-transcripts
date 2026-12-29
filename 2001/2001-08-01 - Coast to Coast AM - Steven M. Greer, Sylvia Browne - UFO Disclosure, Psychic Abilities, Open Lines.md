@@ -53,7 +53,13 @@ I think it will. At the minimum, it's resulting in the subject being looked at v
 Well, you know me, Doctor. I'm constantly suspicious, and if we get a treaty that says no weapons in space, it's my view that we'll have to bring back the ones we've got.
 
 [00:08:33] Steven M. Greer:  
-You got it. And by the way, the language, if you look at the language of what he's presenting, it mentions de-weaponizing space as well as keeping them out of there. There you go. Art, you're 100% correct. I have multiple, not just one or two, multiple corroborating top-secret witnesses from the Air Force, from the Navy, from agencies that have confirmed to me that in fact we do have weapons in space, that they have been used,
+You got it. And by the way, the language, if you look at the language of what he's presenting, it mentions de-weaponizing space as well as keeping them out of there.
+
+[00:08:42] Art Bell:  
+There you go.
+
+[00:08:43] Steven M. Greer:  
+And Art, you're 100% correct. I have multiple, not just one or two, multiple corroborating top-secret witnesses from the Air Force, from the Navy, from agencies that have confirmed to me that in fact we do have weapons in space, that they have been used,
 
 [00:08:57] Art Bell:  
 I knew it,

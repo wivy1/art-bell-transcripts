@@ -145,10 +145,16 @@ So
 My opinion.
 
 [00:23:45] Caller 4 (Mark):  
-And it's a pleasure speaking with you tonight.
+And it's a, it's a pleasure speaking with you tonight.
 
 [00:23:49] Art Bell:  
-Okay. Okay, your prediction, so that you might remember, is number four. All right.
+Okay.
+
+[00:23:49] Caller 4 (Mark):  
+And, uh-
+
+[00:23:50] Art Bell:  
+Okay, your, your prediction, so that you might remember, is number four. All right.
 
 [00:23:57] Caller 4 (Mark):  
 And I will be listening next year. I'll be looking forward to it.
@@ -505,13 +511,13 @@ Okay, these things-they come to you at random. You can kind of pick things and t
 All right. So in other words, we've got an almost guaranteed ding coming up here.
 
 [00:50:47] Caller 13 (Tim):  
-Okay, I've got an orca, some trainer. Now, I've only been successful-you know-10% of the time of the time and place. I always see the event, but at the time and place, I knew at the end of summer two two thousand one, it was going to happen, and my phone was ringing off the wall. And the captain of the Texas Rangers came and asked me. But anyway, my point is, there's going to be an orca, a killer whale, that's going to be killed. The trainer's going to try to get him to do a stunt, and he's already sick. By the way, the orca's already sick, and he announces to the audience, he's going to do a stunt that's never been done before. He's going to dive out of the water at a great height. He's going to do a back kind of go back. He's going to. It's kind of like you dive up and then you dive back down into the water. But he never made it. He broke his back, and he was
+Okay, I've got an orca, some trainer. Now, I've only been successful-you know-10% of the time of the time and place. I always see the event, but at the time and place, I knew at the end of summer two two thousand one, it was going to happen, and my phone was ringing off the wall. And the captain of the Texas Rangers came and asked me. But anyway, my point is, there's going to be an orca, a killer whale, that's going to be killed. The trainer's going to try to get him to do a stunt, and he's already sick. By the way, the orca's already sick, and he announces to the audience, he's going to do a stunt that's never been done before. He's going to dive out of the water at a great height. He's going to do a back kind of go back. He's going to. It's kind of like you dive up and then you dive back down into the water. But he never made it. He broke his back, and he was paralyzed.
 
 [00:51:38] Art Bell:  
-Killer killer whale orca killed by a
+All right. Killer, killer whale, orca, killed by, uh, uh-
 
 [00:51:43] Caller 13 (Tim):  
-Trainer
+A trainer.
 
 [00:51:43] Art Bell:  
 By trainer. Okay,
@@ -651,10 +657,7 @@ Well, you know, and listen, I say that not lightly. I'm a former performing arts
 Well, thank you. I I just I that gives me the GBs this legend thing.
 
 [00:57:23] Caller 16 (Carol):  
-Oh well, no, hey hey hey, because you're a living legend.
-
-[00:57:26] Art Bell:  
-Yeah, yeah.
+Oh well, no, hey hey hey, because you're a living legend. Yeah, yeah, yeah.
 
 [00:57:27] Art Bell:  
 Well, the living, just keep the living part in.
@@ -849,16 +852,19 @@ Oh yes.
 Going to be one of my predictions, but I changed it. You know what? It just when when I heard it that announcer say, "From the Kingdom of Nye again," I hadn't heard any other show before that. But when I heard him say that, I realized you were back in the United States, and you know what? I am so happy for you that you have found happiness after such tragedy, but it just wasn't the same. Listening.
 
 [01:09:07] Art Bell:  
-That's what everybody's saying. It wasn't the same, but you know what? Doing the show over there, it really was the same.
-
-[01:09:12] Caller 20 (Dave):  
-Yeah.
+That's what everybody's saying. It wasn't the same, but you know what? Doing the show over there, it really was the same. Uh, it, it-
 
 [01:09:13] Caller 20 (Dave):  
-Well,
+It- Well,
 
 [01:09:14] Art Bell:  
-Isn't it Rush who says it? It doesn't matter where I am as long as I'm here. Isn't Isn't it Rush who says that? Apparently, it's not true.
+Isn't it Rush who says it?
+
+[01:09:14] Caller 20 (Dave):  
+I bet it was. I bet it was for you.
+
+[01:09:16] Art Bell:  
+It doesn't matter where I am as long as I'm here. Isn't Isn't it Rush who says that? Apparently, it's not true.
 
 [01:09:24] Caller 20 (Dave):  
 Well, welcome back.
@@ -1109,7 +1115,7 @@ Right.
 But but but in this case, in my case, it's it does matter, and people are upset that I'm not. If I'm not in the high desert, they're upset.
 
 [01:28:14] Caller 26 (Cole):  
-Well, it's part of the mystique, I guess. That's been
+Well, it's part of the mystique, I guess. That's been created.
 
 [01:28:18] Art Bell:  
 I guess.
@@ -2009,7 +2015,13 @@ Any idea how they will have gathered this information?
 Well, I think they already have it, but that's they're going to make the, you know, a release next year, April, and then in July, and watch his face closely because you're going to see a lot of fear in his face, and you'll see that he's holding back a lot of truth because he's only allowed to release a small bit of information.
 
 [02:20:58] Art Bell:  
-Huh. Well, I was just wondering if, for example, the Mars rovers gave us this. Or, ah, all right, officially recorded. Thank you.
+Huh. Well, I was just wondering if, for example, the Mars rovers gave us this, or-
+
+[02:21:02] Caller 44 (Sherry):  
+I believe-
+
+[02:21:03] Art Bell:  
+Uh-huh. All right, officially recorded. Thank you.
 
 [02:21:07] Caller 44 (Sherry):  
 Okay, bye.
@@ -2065,13 +2077,13 @@ Thank you.
 And my prediction is is Walmart buys China.
 
 [02:24:10] Art Bell:  
-Walmart Walmart buys China?
+Wal- Walmart buy- buys China?
 
 [02:24:15] Caller 46 (Mike):  
-Yeah,
+Yeah. No, that's not really-
 
-[02:24:15] Art Bell:  
-No, that's good humor, but you know it's not going to happen.
+[02:24:16] Art Bell:  
+That's good humor, but you know it's not going to happen.
 
 [02:24:18] Caller 46 (Mike):  
 I had two predictions that I wanted to make, and I'm going to combine these. I'm going to say, as a result of the San Diego Chargers winning the Super Bowl, that there will 2007 will be the year of a lot of mega mergers, mega corporate mergers.

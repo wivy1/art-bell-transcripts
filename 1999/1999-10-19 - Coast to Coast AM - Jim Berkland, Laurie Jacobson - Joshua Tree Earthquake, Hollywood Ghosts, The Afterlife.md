@@ -1065,7 +1065,7 @@ And it sounds just fine, but stay good and close to your base for us.
 Okay.
 
 [01:14:24] Art Bell:  
-Because it's going whoosh whoosh.
+Because it's going whoosh whoosh a little bit.
 
 [01:14:26] Laurie Jacobson:  
 I'm sorry.
@@ -1116,7 +1116,7 @@ Yes.
 You do, huh?
 
 [01:16:22] Laurie Jacobson:  
-Huh.
+Uh-huh.
 
 [01:16:23] Art Bell:  
 So you've got an extra line. You get online.
@@ -1902,16 +1902,22 @@ Oh yes.
 And they built this sound stage, stage 28, especially for him to do the Phantom of the Opera. The Paris Opera House sets were so enormous they had to build a special sound stage for it, and to this day, those the opera house sets are still stored in there, and lights go on and off, doors open and close, things move, and people see a caped figure running along the catwalk.
 
 [02:21:04] Art Bell:  
-Did you say a caped figure?
+Did you say a taped figure?
 
 [02:21:05] Laurie Jacobson:  
 A caped figure, yes.
 
 [02:21:07] Art Bell:  
-Caped figure,
+Cape- oh, caped figure. Okay.
 
-[02:21:07] Laurie Jacobson:  
-Much like the Phantom, right? And most people believe it was it's Lon. Okay. That's that happens to be my favorite one. I'm trying to think. What is the movie where everyone sees the little boy looking through the window? Do you know what I'm talking about?
+[02:21:08] Laurie Jacobson:  
+Much like the Phantom.
+
+[02:21:10] Art Bell:  
+Right.
+
+[02:21:11] Laurie Jacobson:  
+And most people believe it was it's Lon. That's that happens to be my favorite one. I'm trying to think. What is the movie where everyone sees the little boy looking through the window? Do you know what I'm talking about?
 
 [02:21:29] Art Bell:  
 The little boy looking through the window.
@@ -2253,7 +2259,7 @@ I can barely.
 I know. I can barely hear her either.
 
 [02:42:11] Caller 8:  
-Some people.
+Some people see.
 
 [02:42:12] Art Bell:  
 Yell at us, hon.
@@ -2682,10 +2688,10 @@ Oh, we.
 And they ran out of casinos. They don't know how much worse it was here.
 
 [03:07:18] Caller 14 (Carolyn):  
-Uh huh.
+Uh huh. Definitely.
 
-[03:07:18] Art Bell:  
-Definitely. And I was really quite surprised. I almost called CNN myself, and I said, "You guys are talking about everywhere else. Why don't you try talking about Pahrump? Because we really caught hell here." Can you hold on?
+[03:07:19] Art Bell:  
+And I was really quite surprised. I almost called CNN myself, and I said, "You guys are talking about everywhere else. Why don't you try talking about Pahrump? Because we really caught hell here." Can you hold on?
 
 [03:07:29] Caller 14 (Carolyn):  
 Sure.

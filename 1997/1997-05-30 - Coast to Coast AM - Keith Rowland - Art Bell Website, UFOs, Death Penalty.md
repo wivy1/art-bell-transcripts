@@ -863,16 +863,10 @@ In other words, that letter is up there now for all to see.
 Yes, it is. Since they've officially sent it to me, I can certainly post that up on the website. It's an official use of their logo.
 
 [00:49:03] Art Bell:  
-That's true, isn't it?
-
-[00:49:04] Art Bell:  
-Now the real logo is up there.
+That's true, isn't it? Now the real logo's up there.
 
 [00:49:05] Keith Rowland:  
-Now the real logo is up there.
-
-[00:49:06] Art Bell:  
-That's right.
+Now the real logo's up there. That's right.
 
 [00:49:08] Keith Rowland:  
 By the way, I need to say hi to the people in the chat room here that I'm with. They don't believe it's me, so.
@@ -1304,25 +1298,40 @@ Yeah, very good.
 Boy, it's wonderful to get through. I can't hardly believe that. All right, I'm listening, and I hear about this WebTV. I'm concerned. I'm interested in the applications of this. What do you call the real talk? The
 
 [01:18:52] Art Bell:  
-WebTV, or at least the one I am marketing, gives you RealAudio. RealAudio.
+WebTV, or at least the one I am marketing, gives you RealAudio.
 
 [01:18:59] Caller 17:  
 RealAudio.
 
 [01:19:00] Art Bell:  
-In other words, you can receive my program.
+RealAudio. In other words, you can receive my program.
 
 [01:19:02] Caller 17:  
 Right now, can you do that on the WebTV?
 
 [01:19:04] Art Bell:  
-Yes. Yes, that's what I just said.
+Yes.
+
+[01:19:05] Keith Rowland:  
+That's what he's saying.
+
+[01:19:05] Art Bell:  
+Yeah, that's what I just said.
 
 [01:19:06] Caller 17:  
-Okay, now if you did that on WebTV, then you could take that down. You could download that, or just record onto a VCR. Then
+Okay, now if you did that on WebTV, then you could take that down. You could download that, or just record onto a VCR then.
 
-[01:19:12] Art Bell:  
-Sure, that's right. Record your programs. Absolutely.
+[01:19:13] Art Bell:  
+Sure.
+
+[01:19:13] Keith Rowland:  
+That's right.
+
+[01:19:13] Caller 17:  
+Record your programs.
+
+[01:19:14] Art Bell:  
+Absolutely.
 
 [01:19:15] Caller 17:  
 Oh boy, that's interesting. That's very.
@@ -2240,10 +2249,16 @@ Have you ever seen a weather balloon move faster than a military jet aircraft?
 No, I haven't.
 
 [01:57:33] Art Bell:  
-Then I would doubt it. Okay. Okay. Okay.
+Then I would doubt it.
+
+[01:57:34] Caller 37 (Tony):  
+Okay.
+
+[01:57:35] Art Bell:  
+Okay?
 
 [01:57:35] Caller 37 (Tony):  
-That's all I was wondering.
+Okay, that's all I was wondering.
 
 [01:57:36] Art Bell:  
 Right. Thank you very much. East of the Rockies, you're on the air. Good morning.
@@ -3707,7 +3722,13 @@ No, because it came you know high in the sky and then it fell you know of course
 Sorry, I missed it. Doggone it. What area of the sky? North, south, east, west.
 
 [03:10:10] Caller 70:  
-The north sky. North sky. And yeah, and I live in Spring Valley, so it was the north sky, and it was the most massive thing I massive comet or whatever.
+The north sky, and I-
+
+[03:10:11] Art Bell:  
+North sky.
+
+[03:10:12] Caller 70:  
+And yeah, and I live in Spring Valley, so it was the north sky, and it was the most massive thing I massive comet or whatever.
 
 [03:10:26] Art Bell:  
 I understand something the most massive something reentering that you have ever seen. Thank you. And if there's anybody else in Las Vegas who saw that, I would appreciate a report. Too bad we don't have a lot of time left. Wildcard line, you're on the air.

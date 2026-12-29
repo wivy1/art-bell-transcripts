@@ -436,7 +436,13 @@ Now, ask yourself, would this kind of guy used biologicals when he was pressed i
 Yeah.
 
 [00:39:07] Art Bell:  
-Sure, he would. Yeah. Sure, he would.
+Sure, he would.
+
+[00:39:08] Caller 6 (Derek):  
+Yeah.
+
+[00:39:09] Art Bell:  
+Sure, he would.
 
 [00:39:10] Caller 6 (Derek):  
 I have a feeling that we were backed into a corner. I think he released something, and the government knows about it. They said, "Look, you have like 20 years before you can cure this. If you don't get back off now, I'll release something that you'll have two days. You know, I'm proving to you that I'm crazy enough to do this. Leave me alone now." Do you understand what I'm saying?
@@ -955,7 +961,13 @@ Let's send him to Berkeley and pull him apart and see what makes him tick.
 Yeah, but I'm fully, I'm a full believer in intuition.
 
 [01:18:58] Art Bell:  
-Well, apparently scientists are too. Now there is this big article in the Washington Post that all of a sudden scientists are saying, well, maybe there is something to intu to intuition. Yeah. That's something for science to say because they generally will only declare something science when it is consistently repeatable.
+Well, apparently scientists are too. Now there is this big article in the Washington Post that all of a sudden scientists are saying, well, maybe there is something to intuition.
+
+[01:19:09] Caller 12:  
+Yeah.
+
+[01:19:09] Art Bell:  
+That's something for science to say because they generally will only declare something science when it is consistently repeatable.
 
 [01:19:17] Caller 12:  
 Yeah.

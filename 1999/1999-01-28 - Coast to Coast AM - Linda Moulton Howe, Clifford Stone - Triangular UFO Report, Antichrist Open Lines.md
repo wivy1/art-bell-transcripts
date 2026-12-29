@@ -13,13 +13,13 @@ All right, we'll kind of update the headlines in the next hour. Right now, Linda
 Hi, Art.
 
 [00:03:32] Art Bell:  
-And I forgot, Miss Iowa. No,
+And I forgot, Miss Iowa. No.
 
 [00:03:34] Linda Moulton Howe:  
-No, I don't.
+No, Idaho.
 
 [00:03:35] Art Bell:  
-Miss Idaho. Miss Idaho.
+No, Miss Idaho. Miss Idaho.
 
 [00:03:37] Linda Moulton Howe:  
 Well, it helped put me through my master's degree at Stanford University. That set me on this path of investigating science, medicine, and the environment.
@@ -856,7 +856,13 @@ I guess I'm going to ask you like the last call. You don't know Curtis Sliwa, do
 Pardon me.
 
 [01:13:12] Art Bell:  
-Never mind. Anyway, let's get back to what's important. Okay. When will things begin to really take off in terms of the unfolding of what lies directly ahead?
+Never mind. Anyway, let's get back to what's important.
+
+[01:13:16] Caller 4:  
+Okay.
+
+[01:13:17] Art Bell:  
+When will things begin to really take off in terms of the unfolding of what lies directly ahead?
 
 [01:13:25] Caller 4:  
 Here's what's going to happen. Okay.
@@ -2230,7 +2236,13 @@ Consider the source. Huh.
 These people are trying to put gold in their atmosphere to keep their planet from freezing.
 
 [01:56:54] Art Bell:  
-So Zecharia says, yes. Yeah.
+So Zecharia says, yes.
+
+[01:56:56] Caller 16:  
+Yeah.
+
+[01:56:56] Art Bell:  
+Yes.
 
 [01:56:57] Caller 16:  
 Well, hey, I haven't talked to you in a while. It's nice talking to you, Art. Have a good evening.
@@ -2617,7 +2629,13 @@ Well, first off, I would. I would eliminate all the scientists. I mean, I guess 
 Even so, you would take out the scientists before the lawyers, even.
 
 [02:06:42] Caller 19:  
-The scientists are at the top of the list for me. I mean, I'm sure they. Yeah, I'm not disputing the fact that they've given some good to mankind, but
+The scientists are at the top of the list for me.
+
+[02:06:46] Art Bell:  
+Huh.
+
+[02:06:46] Caller 19:  
+I mean, I'm sure they. Yeah, I'm not disputing the fact that they've given some good to mankind, but
 
 [02:06:51] Art Bell:  
 Do you realize?
@@ -3100,10 +3118,10 @@ Till a really kind minister in Salt Lake City pointed it out, and I fell in love
 And from this he derived that you were the Antichrist.
 
 [02:22:04] Caller 25:  
-Yes, yes, and you know I went and got my ham ticket, and in Salt Lake City. Now,
+Yes, yes, and you know I went and got my ham ticket, and in Salt Lake City.
 
 [02:22:11] Art Bell:  
-Now you've really blown it because I don't believe for one second. No, nobody gets a six call in Salt Lake City.
+Now, now you've really blown it because I don't believe for one second. No, nobody gets a six call in Salt Lake City, number one.
 
 [02:22:18] Caller 25:  
 I did. I got assigned a six call from Salt Lake City, Utah, and then when I moved to

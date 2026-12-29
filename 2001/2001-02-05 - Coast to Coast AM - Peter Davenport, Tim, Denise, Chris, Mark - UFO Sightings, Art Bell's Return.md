@@ -787,8 +787,11 @@ I would indeed, if they wouldn't mind spending a few more minutes with us.
 [01:23:39] Art Bell:  
 All right, can you do that, you two?
 
-[01:23:40] Denise:  
+[01:23:40] Tim:  
 Absolutely.
+
+[01:23:40] Denise:  
+No problem.
 
 [01:23:41] Art Bell:  
 All right, good. Stay right where you are, and we'll be right back. What would you have done in that situation? I'm Art Bell. This is Coast to Coast AM, and yes, this is Abba. Stay right where you are.

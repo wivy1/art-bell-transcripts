@@ -403,13 +403,13 @@ Hi.
 My name is Jeanette.
 
 [00:39:38] Art Bell:  
-Before, wait a minute, dear. Start by turning off your radio.
+Turn, turn, turn, before, wait, wait a minute, dear. Start by turning off your radio.
 
 [00:39:43] Caller 7 (Jeanette):  
-Okay,
+Okay, I'll-
 
 [00:39:44] Art Bell:  
-I'll. I'll wait while you do that.
+I'll wait while you do that.
 
 [00:39:45] Caller 7 (Jeanette):  
 Okay.
@@ -1069,7 +1069,13 @@ So it was really easy for her to pick the apple.
 Yes.
 
 [01:23:50] Art Bell:  
-Listen, hold hold on. We're we're here at the top of the hour, so right. Hold on, Doctor Baugh. Doctor Carl Edward Baugh is my guest. He's a creationist. How about you? Fascinating stuff. I'm Art Bell from the High Desert. This is Coast to Coast AM.
+Listen, hold hold on. We're we're here at the top of the hour, so-
+
+[01:23:54] Carl Edward Baugh:  
+All right.
+
+[01:23:55] Art Bell:  
+Hold on, Doctor Baugh. Doctor Carl Edward Baugh is my guest. He's a creationist. How about you? Fascinating stuff. I'm Art Bell from the High Desert. This is Coast to Coast AM.
 
 [01:26:48] Art Bell:  
 My guest is Dr. Carl Edward Baugh. He's a creationist, big time. Man popped here along with the Earth and everything else that is 6,000 years ago. Hardcore, huh? So obviously I'm going to want a lot of you on the other side, and I have feeling I wouldn't have a hard time getting that. We'll get phone lines open as soon as possible because I think it's going to be very interesting, very interesting.
@@ -2036,7 +2042,13 @@ Good morning.
 Where are you?
 
 [02:45:42] Caller 16:  
-I'm in Clear Lake, Florida. Okay. Dr. Baugh, good to meet you. You certainly have confused me and gave me an education. First of all, I think you just are addressing in a roundabout way, and I think that this is the problem with theology, physiology, mythology, science, and technology. We're all merging. People have got to sit down and just say, "Hey, you know what? Maybe we don't know because you know what? We could ask the question, 'What did God do before He did all this?' And we'd come up with a whole another set of answers." So I agree with what you're doing, but I think that your biosphere is hiding just behind circadian rhythms that explain why we are, who we are, what we do. The bees, the birds, the golden rabbit and Goldilocks zone are all circadian rhythms. That's a bamboo type of a just why we are, what we are. Secondly, I would like to say, and I'm not disputing, I just don't have a lot of time. You talked about finding an object that had art on it and a vase and lace type of drawings on it on a on an object, correct?
+I'm in Clear Lake, Florida.
+
+[02:45:44] Art Bell:  
+Okay.
+
+[02:45:45] Caller 16:  
+Dr. Baugh, it's good to meet you. You certainly have confused me and gave me an education. First of all, I think you just are addressing in a roundabout way, and I think that this is the problem with theology, physiology, mythology, science, and technology. We're all merging. People have got to sit down and just say, "Hey, you know what? Maybe we don't know because you know what? We could ask the question, 'What did God do before He did all this?' And we'd come up with a whole another set of answers." So I agree with what you're doing, but I think that your biosphere is hiding just behind circadian rhythms that explain why we are, who we are, what we do. The bees, the birds, the golden rabbit and Goldilocks zone are all circadian rhythms. That's a bamboo type of a just why we are, what we are. Secondly, I would like to say, and I'm not disputing, I just don't have a lot of time. You talked about finding an object that had art on it and a vase and lace type of drawings on it on a on an object, correct?
 
 [02:46:45] Carl Edward Baugh:  
 Yes, on a dinosaur. Yes, on a rock.

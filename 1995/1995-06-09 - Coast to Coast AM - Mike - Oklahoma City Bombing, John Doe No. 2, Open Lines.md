@@ -313,7 +313,7 @@ They said they would get back within probably 30 minutes of that conversation. T
 All right. Before we move on, let me ask you this: Why are you talking to me tonight? In other words, how is it you are allowed? Well, even better yet, let's go back a little further. Why is Jayna Davis not allowed, either not allowed to, or is refusing to do any interviews with anybody?
 
 [00:26:08] Mike:  
-I don't think it's a matter of refusing to or not being allowed to. I think it's a matter. Art is. We live here in this town. We want this to go. We want it to go right. The reason I'm calling you is I wanted to clear some things up. I had heard comments. I've- some comments made on your show last night, I believe. I have a list of the people that I'm aware of. You know, I guess there were some questions on why isn't it going public? Why isn't it going national? It is going public. It is going national. Just for instance, WNBC, the NBC.
+I don't think it's- I don't think it's a matter of refusing to or not being allowed to. I think it's a matter, Art, is we live here in this town. We want this to go. We want it to go right. The reason I'm calling you is I wanted to clear some things up. I had heard comments. I've- some comments made on your show last night, I believe. I have a list of the people that I'm aware of. You know, I guess there were some questions on why isn't it going public? Why isn't it going national? It is going public. It is going national. Just for instance, WNBC, the NBC.
 
 [00:26:43] Art Bell:  
 Okay, but Mike, before we go on again, you haven't really exactly answered my question. The question is kind of, why is Jayna not doing interviews now? Is it just her personal choice? She just doesn't want to do interviews. In other words, it's her story, and it's your story, I guess. And you would think that she would want to get it out and get it out accurately. And I'll accept that as your reason for being here. I'm just asking, why isn't Jayna?
@@ -841,7 +841,7 @@ KEX. I tell you, this guy mentioned earlier a lot of nerve, Mike. I think you're
 Well, sir, if you were listening to the last hour, were you?
 
 [01:00:32] Caller 1 (Bill):  
-I've been listening to the last 20 minutes.
+I've been listening to the last 20 minutes at least.
 
 [01:00:34] Art Bell:  
 The last 20 minutes - that's not enough. During the last hour, he described in some great detail the specific grounds he's built this on.
@@ -850,7 +850,13 @@ The last 20 minutes - that's not enough. During the last hour, he described in s
 Yeah,
 
 [01:00:43] Art Bell:  
-They've got a lot of witnesses, or several witnesses, who have made detailed, big lineup IDs of this individual. Huh. So this is not a story wavering on matchsticks.
+They've got a lot of witnesses, or several witnesses, who have made detailed, big lineup IDs of this individual.
+
+[01:00:53] Caller 1 (Bill):  
+Uh-huh.
+
+[01:00:54] Art Bell:  
+So this is not a story wavering on matchsticks.
 
 [01:00:57] Mike:  
 And if, Art, if I can kind of interject something here too, Bill, to let you know, we - the channel, the news channel, has had a lot of support from a lot of the families of the victims, and they want to know the truth. Period. Here in Oklahoma, everybody wants to know the truth.
@@ -1590,16 +1596,16 @@ Uh huh. There might be some. Have you already? Have you made the witnesses aware
 Yes, sir, we have.
 
 [01:55:48] Art Bell:  
-You have. That-
+You have. That might-
 
 [01:55:50] Mike:  
-Oh, I tell you what. I take that back. We made one witness-
+Oh, I tell you what. I take that back. We made one witness aware of that.
 
 [01:55:52] Art Bell:  
-One witness.
+One witness aware of that. All right.
 
 [01:55:53] Mike:  
-Aware. We've gotten real close with one witness and one of the primary witnesses that just put us on the road to this direction, and we've made that person aware that, look, you know, if this breaks, it's here. The other ones, they have no idea. And to be honest, I'd rather keep them out of that knowledge.
+We've gotten real close with one witness and one of the primary witnesses that just put us on the road to this direction, and we've made that person aware that, look, you know, if this breaks, it's here. The other ones, they have no idea. And to be honest, I'd rather keep them out of that knowledge.
 
 [01:56:08] Art Bell:  
 Well, you just you want to try to be sure, I suppose, that you don't have a monetary consideration for testimony.
@@ -2698,7 +2704,13 @@ So there you go.
 I was going to say I could go in and pick out, you know, the angriest-looking, full of hate man. And after seeing the profile of this man, yeah, I could pick him out. One thing that I'm real curious about: KOCO is a different station here. They are the only one to address this story. They say that the story is totally inaccurate. That they contacted the FBI, and the FBI states they have no one in Oklahoma under surveillance. Have you heard anything different? I mean, other than through this man.
 
 [02:49:52] Art Bell:  
-No no I can't say I can't say I can't imagine the FBI would make a Shermanesque statement like they have nobody in Oklahoma under investigation under surveillance normally under surveillance normally the FBI would absolutely simply not comment on who they've got under surveillance they would say we would neither confirm nor deny anything
+No no I can't say I can't say I can't imagine the FBI would make a Shermanesque statement like they have nobody in Oklahoma under investigation.
+
+[02:50:05] Caller 30:  
+Under surveillance.
+
+[02:50:06] Art Bell:  
+Normally- under surveillance. Normally the FBI would absolutely simply not comment on who they've got under surveillance they would say we would neither confirm nor deny anything
 
 [02:50:21] Caller 30:  
 right after this story broke see what they were saying was that the FBI said no one in Oklahoma was under surveillance they were still looking for John Doe number two but not necessarily in Oklahoma.
