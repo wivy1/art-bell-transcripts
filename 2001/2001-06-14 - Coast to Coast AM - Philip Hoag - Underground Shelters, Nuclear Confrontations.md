@@ -26,7 +26,13 @@ Fine.
 Ah, that's good. I was just wondering if you're going to have any of these NASA guys on to interview who say they want to move the Earth.
 
 [00:24:58] Art Bell:  
-Oh, hey, now there is a pretty cool idea. Really? I my guess would be. Now, just say it's just a guess, but I don't think they'd come on the air with me. I'd probably get Randi on first.
+Oh, hey, now there is a pretty cool idea.
+
+[00:25:02] Caller 1 (Laura):  
+See?
+
+[00:25:02] Art Bell:  
+I imagine, I- my guess would be- Now, just say it's just a guess, but I don't think they'd come on the air with me. I'd probably get Randi on first.
 
 [00:25:12] Caller 1 (Laura):  
 Oh, probably. Oh my gosh. Oh, and hey, could you tell me another thing? A couple of nights ago, you were playing that repeat of Randy and the Bug Zapper with the spirit trapped inside.
@@ -866,7 +872,19 @@ Well, it's like if you've got a guy running around your neighborhood with guns, 
 Yeah, yeah, that's right. That's stupid.
 
 [00:55:39] Philip Hoag:  
-Okay, but it gets deeper than that because see what happens when there's a launch. We've got surveillance satellites that can detect the infrared signature of the launch. That's right. All right. Not only that, it can tell which silos have launched.
+Okay, but it gets deeper than that because see what happens when there's a launch. We've got surveillance satellites that can detect the infrared signature of the launch.
+
+[00:55:48] Art Bell:  
+That's right.
+
+[00:55:49] Philip Hoag:  
+All right.
+
+[00:55:49] Art Bell:  
+That's correct, yes.
+
+[00:55:50] Philip Hoag:  
+Not only that, it can tell which silos have launched.
 
 [00:55:54] Art Bell:  
 Right.
@@ -1424,7 +1442,13 @@ No, we do not.
 Well, I'd say we were planning that, though.
 
 [01:35:56] Philip Hoag:  
-We were planning on it. Yeah. The beauty of the road mobile missile is that they're like cockroaches; they run all over the countryside. You can't target them. They're kind of like the submarine; they can hide under the ocean. So you never want to, you know, throw a punch at somebody if you know that he's got a pistol underneath every pillow in his house. Do you follow what I'm saying?
+We were planning on it.
+
+[01:35:58] Art Bell:  
+Yeah.
+
+[01:35:59] Philip Hoag:  
+The beauty of the road mobile missile is that they're like cockroaches; they run all over the countryside. You can't target them. They're kind of like the submarine; they can hide under the ocean. So you never want to, you know, throw a punch at somebody if you know that he's got a pistol underneath every pillow in his house. Do you follow what I'm saying?
 
 [01:36:22] Art Bell:  
 Clearly. And so I think that I see. I still think that MAD is operative now, and that's where I think we disagree, Philip. I think that we have sufficient numbers of ICBMs, submarine launched missiles, and God knows what else that we're not talking about. That war really is unthinkable. I really believe that war. I think is unthinkable. It would be the end.
@@ -1646,7 +1670,13 @@ I know.
 And but it's not.
 
 [01:56:43] Art Bell:  
-I'm not saying I shouldn't agree with you in the sense that I'm not saying that the African nations have in effect agreed to allow this to happen to them. I'm not agreeing with that. No, I'm not saying you agreed to it. That is effectively going on. There's no question about that. In other words, the population is going seriously backwards in Africa, and it's because of AIDS. Correct. Period. That's true.
+I'm not saying I shouldn't agree with you in the sense that I'm not saying that the African nations have in effect agreed to allow this to happen to them. I'm not agreeing with that. No, I'm not saying you agreed to it. That is effectively going on. There's no question about that. In other words, the population is going seriously backwards in Africa, and it's because of AIDS.
+
+[01:57:03] Philip Hoag:  
+Correct.
+
+[01:57:03] Art Bell:  
+Period. That's true.
 
 [01:57:05] Philip Hoag:  
 And there was a third event, you know, relating to AIDS. You know, we always wonder how this thing spontaneously appeared around the planet, and I'm sure you've heard the stories about the New York blood bank and the hepatitis vaccine trials they did there with gay males. And they replicated that program in different cities around the United States, and instantly we had the appearance of AIDS. And it was in people that were in the same selection category of those that were put in that program. I mean, there's just too many patterns of this replicating itself that you have to start thinking, you know, what's going on here?

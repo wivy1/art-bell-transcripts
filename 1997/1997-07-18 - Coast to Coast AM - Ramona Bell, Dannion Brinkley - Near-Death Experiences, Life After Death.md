@@ -8,7 +8,13 @@
 From the high desert and the great American Southwest, I bid you all good evening or good morning, as the case may be, across all these many prolific time zones, from the Hawaiian and Tahitian island chains in the west, east all the way to the Caribbean and the U.S. Virgin Islands, south into South America and north to the pole and worldwide on ye old internet. This is Coast to Coast AM. Good morning. I'm Art Bell. What do you suppose it would be like to die? What do you suppose it would be like to die? Only not quite go on as we all imagine might to one's final reward, whatever that might be. I suppose having earned it one way or the other while you were here. Now coming up is a man who has done that. Only he came back, actually twice, and the medical records all support that fact. His name is Dannion Brinkley. He's a good friend. He's back in the country and bouncing around as he always does, Dannion does a lot of geographic hopping, but we've got him pinned down at least for this night in Charleston, South Carolina. And so we'll talk with Dannion about many, many things: what it's like to die, combat, what it's like to have visions, what they mean. Egypt. We'll touch on Egypt and many other things. All of it coming up. Oh, by the way, coming Tuesday evening, Mr. Spock, Star Trek. Leonard Nimoy. It's funny. We were talking the other day about the fact that if you had to be stuck with a role, boy, Mr. Spock is a role to have. Anyway, we'll talk to him about that, and he's somebody I've admired watched since I was small.
 
 [00:04:32] Art Bell:  
-All right, about to get underway. One special visitation. My very own wife, Ramona, happens to be down in Southern California, visiting with her family, my in-laws, and I want to let her say hello from Southern California by cellular. At that, here she is. Hi, Hello there. Oh wait a minute. Have I pushed the button? No. Let me get it right now. Now you're on the air.
+All right, about to get underway. One special visitation. My very own wife, Ramona, happens to be down in Southern California, visiting with her family, my in-laws, and I want to let her say hello from Southern California by cellular. At that, here she is. Hi, hon. Hello there. Oh wait a minute. Have I pushed the button? No. Let me get it right. There.
+
+[00:04:55] Ramona Bell:  
+Hello.
+
+[00:04:55] Art Bell:  
+Now you're on the air.
 
 [00:04:56] Ramona Bell:  
 You know, you are never any better. You know, doing this with me than you are with anybody else.
@@ -23,7 +29,13 @@ I'm fine, baby. Mom's getting ready to get ready to count everything in my bathr
 I see.
 
 [00:05:13] Ramona Bell:  
-Trey, right now we have my brother Rodney, who is on leave right now from the service, who happens to be a fellow who spends his time in nuclear submarines. That's right. He's on the USS Wyoming. Hold on. Here you go. Say hi, Rodney. Hi, Rodney.
+Trey, right now we have my brother Rodney, who is on leave right now from the service.
+
+[00:05:19] Art Bell:  
+Who happens to be a fellow who spends his time in nuclear submarines.
+
+[00:05:23] Ramona Bell:  
+That's right. He's on the USS Wyoming. Hold on. Here you go. Say hi, Rodney. Hi, Rodney.
 
 [00:05:29] Art Bell:  
 Hi, Rodney.
@@ -437,7 +449,13 @@ Not knowing that the color fields is what symbolizes the spiritual body. I didn'
 Can you describe that? In other words, you said you saw an aura about them. Again, I'm trying to visualize what you actually saw. Did you see?
 
 [00:42:11] Dannion Brinkley:  
-Imagine multicolored. Imagine a person that, as you, as that you're standing in front of a Christmas tree. You know how a Christmas tree has those little wheel lights that you have a silver Christmas tree. It has this light that goes around and it has different colors that turns the color of the Christmas tree. Yeah. Imagine you standing in front of that, but with a beautiful kind of glow about you, and you standing in front of that, and these colors are pulsating around you and flowing around you, and you realize that they're flowing around you, dealing with the emotions more so than anything about the person. That they're emotionally reacting to the situation of one seeing her husband, the other seeing his friend. Of course. And then the interaction between the two of them was-I mean, it was beautiful, is what it was. It was beautiful colors and hues, and I almost say tones, but I didn't hear anything. But I could see that there was a rhythm to them, and it would emanate in their thoughts, emotions-some happy, some sad, some point, some thought-and it was really terrific.
+Imagine multicolored. Imagine a person that, as you, as that you're standing in front of a Christmas tree. You know how a Christmas tree has those little wheel lights that you have a silver Christmas tree. It has this light that goes around and it has different colors that turns the color of the Christmas tree. Yeah. Imagine you standing in front of that, but with a beautiful kind of glow about you, and you standing in front of that, and these colors are pulsating around you and flowing around you, and you realize that they're flowing around you, dealing with the emotions more so than anything about the person. That they're emotionally reacting to the situation of one seeing her husband, the other seeing his friend.
+
+[00:42:55] Art Bell:  
+Of course.
+
+[00:42:56] Dannion Brinkley:  
+And then the interaction between the two of them was-I mean, it was beautiful, is what it was. It was beautiful colors and hues, and I almost say tones, but I didn't hear anything. But I could see that there was a rhythm to them, and it would emanate in their thoughts, emotions-some happy, some sad, some point, some thought-and it was really terrific.
 
 [00:43:18] Art Bell:  
 So all of this was occurring in complete silence with understanding. In other words, you saw what was going on, you understood what was going on, you didn't need to hear words, and you didn't hear any words.
@@ -632,7 +650,13 @@ Well, I encountered a being of light. I think what I'm about to say is the singl
 How did that occur? I mean, how did it come to you?
 
 [01:12:48] Dannion Brinkley:  
-It was three-dimensional. It was like a hologram. I was living it. Every aspect of it, from the leaves on the tree outside the window to the conversations to the books that were in the room, anywhere that I would focus, I knew everything about that event. And as I did that, I watched it from a second person. All this happened at the same time, Art, and it's really hard. I've taken years to try to create a language that describes what really happened. Sure. It's just the best that I can do.
+It was three-dimensional. It was like a hologram. I was living it. Every aspect of it, from the leaves on the tree outside the window to the conversations to the books that were in the room, anywhere that I would focus, I knew everything about that event. And as I did that, I watched it from a second person. All this happened at the same time, Art, and it's really hard. I've taken years to try to create a language that describes what really happened.
+
+[01:13:15] Art Bell:  
+Sure.
+
+[01:13:15] Dannion Brinkley:  
+It's just the best that I can do.
 
 [01:13:17] Art Bell:  
 Sure. No, I understand.
@@ -866,7 +890,13 @@ I would think that it would have done that. I think that it would have passed. I
 All right. You're at a crystal city now. When did all of this begin to come to you? I'm trying to keep track here regarding.
 
 [01:45:08] Dannion Brinkley:  
-I went into the crystal city. Yeah. And all of a sudden, in front of me were like these enormously beautiful beings of light, more radiant, and you know, like in the language of honor and justice and fairness and righteousness. These kinds of words are the only thing that was to express what they felt like and appeared to me. Each of one, each of these twelve, were equal, and then there was a thirteenth being. To me, it was as though this being controlled what I was being told or shown.
+I went into the crystal city.
+
+[01:45:09] Art Bell:  
+Yeah.
+
+[01:45:10] Dannion Brinkley:  
+And all of a sudden, in front of me were like these enormously beautiful beings of light, more radiant, and you know, like in the language of honor and justice and fairness and righteousness. These kinds of words are the only thing that was to express what they felt like and appeared to me. Each of one, each of these twelve, were equal, and then there was a thirteenth being. To me, it was as though this being controlled what I was being told or shown.
 
 [01:45:38] Art Bell:  
 You like a jury foreman or something?
@@ -1781,7 +1811,13 @@ Really?
 How can I arrive at some sort of closure on this? Because this really racked me up for a long time. It was a sudden and violent death.
 
 [03:43:17] Dannion Brinkley:  
-Well, a lot of times, remember, we choose to come here, and we choose to come here. Do you think she chose to go? Well, I can't say specifically because I can't lock in on that particular. If I just have you by myself, I could lock in and tell you all the circumstances that were around it because it's like a record of that kind of stuff. But I know that people choose basically when they're going to go and how they intend to do it. But I can tell you this: trust this. She is safe. The moment that the accident happened, or the moment it occurred, she was out of that body. Nobody makes you suffer before all that happens. You're usually out of the body.
+Well, a lot of times, remember, we choose to come here, and we choose to come here.
+
+[03:43:21] Caller 4 (Benjamin):  
+Do you think she chose to go?
+
+[03:43:23] Dannion Brinkley:  
+Well, I can't say specifically because I can't lock in on that particular. If I just have you by myself, I could lock in and tell you all the circumstances that were around it because it's like a record of that kind of stuff. But I know that people choose basically when they're going to go and how they intend to do it. But I can tell you this: trust this. She is safe. The moment that the accident happened, or the moment it occurred, she was out of that body. Nobody makes you suffer before all that happens. You're usually out of the body.
 
 [03:43:59] Caller 4 (Benjamin):  
 Right.

@@ -636,12 +636,18 @@ I see, but it would still be a physical, a real physical union. In other words, 
 [00:46:35] Michio Kaku:  
 That's right. Then the then your wall screen would then set up a date where you two could then meet. Okay. So in other words, in the future we'll have magic mirrors, just like on a fairy tale, the Snow White and the Seven Dwarfs, whereby you'll talk to the wall and be able to meet people that you would never have met before, but that the computer could set up for you because your computer knows basically your tastes. 
 
-Now then the question is, what about real cyber sex that you know some scientists have speculated about? The
+Now then the question is, what about real cyber sex that you know some scientists have speculated about?
 
-[00:47:02] Art Bell:  
-Complete experience that I'm talking about.
+[00:47:01] Art Bell:  
+The complete experience that I was talking about.
 
 [00:47:03] Michio Kaku:  
+Right.
+
+[00:47:03] Art Bell:  
+Yeah.
+
+[00:47:04] Michio Kaku:  
 Then we're going to have some problems. If you've ever been to a virtual reality emporium, if you ever put on those clunky gloves and those clunky glasses, you'll realize that we have decades to go before we can begin to simulate real human interactions? These gloves are simply gigantic mittens with very low resolution. These glasses basically show cartoons to you.
 
 [00:47:30] Michio Kaku:  

@@ -281,13 +281,25 @@ I also can't imagine the pressure. But backing away from that for a moment, what
 Well, I think we need to find a way out of what we face, and that's terrorism. We're going to be kind of talking about that with my upcoming guest, you know Howard Bloom. Obviously, the biggest thing we face right now in America is the threat of terrorism. He's going to talk, you know. Now, here we go back to the scary stuff, right? About the possibility of, for example, Al Qaeda getting a nuclear submarine. I just read a really cool book about exactly this topic. It's one of the things he's going to talk about. The book I read is called Barracuda 945. Patrick Robinson, and baby, it's dead on, dead on. It's written mostly from the perspective of the terrorists themselves, not the U.S., but the terrorists, and in fact they are a group led by I don't want to say too much about it. Led by an American who defected, and they get hold of a nuclear submarine, and the results are awful, as you can imagine. Nuclear submarines have the ability not to be if they don't want to be found. You cannot find a nuclear submarine if you run a modern nuclear submarine below a certain speed. There's nothing on God's green earth that can locate you, including SOSUS and all the rest of it. And so one can't even imagine a terror as big as a submarine, perhaps purchased from the Russians, say through the Chinese, that would be possible, and then used to launch missiles against American interests. Howard Bloom's going to be talking about this a little bit, but if you want to read a dramatic and very good book about that possibility, which is kind of written from you know a perspective you wouldn't imagine that, from our point of view, the bad guys' perspective, I guess from anybody's rational point of view, killing civilians is not rational, right? East of the Rockies, you are on the air.
 
 [00:39:42] Caller 5 (Steve):  
-Hello, hello, hi, Art.
+Hello.
+
+[00:39:42] Art Bell:  
+Hello.
+
+[00:39:43] Caller 5 (Steve):  
+Hi, Art.
 
 [00:39:44] Art Bell:  
 Hello.
 
 [00:39:45] Caller 5 (Steve):  
-Hi. Yes. My name is Steve from Erie.
+Hi.
+
+[00:39:45] Art Bell:  
+Yes.
+
+[00:39:46] Caller 5 (Steve):  
+My name is Steve from Erie.
 
 [00:39:47] Art Bell:  
 Hey, Steve.
@@ -359,7 +371,13 @@ Yeah, I would do that. We do coroner runs and quite a few other interesting thin
 Yes.
 
 [00:41:38] Caller 5 (Steve):  
-I happened to look up and all those contrails, the way they shaped, and the way that window streak ran across. I swear it was a pentagram.
+I happened to look up and all those contrails, the way they shaped, and the way that window streak
+
+[00:41:46] Art Bell:  
+Yeah.
+
+[00:41:46] Caller 5 (Steve):  
+ran across. I swear it was a pentagram.
 
 [00:41:49] Art Bell:  
 Really? Well, I suppose that could. It's like when it's 66.6 degrees inside or outside, right? The even if they're not chemtrails, even if they're contrails, the traditional leavings of a jet, right, as it passes through and disturbs the air up there. There was a picture of the American Southeast that I had, you know, posted up on the website that was absolutely astounding. And even if you don't think there is any chem in the trail part of contrails, there's there can be no question but the contrails themselves contribute to the weird, changing weather that we're having. Don't you think that's true? I mean, where there was a cloudless sky, you now have clouds or spread contrails in about two thirds of the sky. There's no way, just no way, that could not affect temperatures and perhaps weather patterns and the rest of it. Ah, but we live in strange times.
@@ -1640,7 +1658,13 @@ Are you still there?
 Yes. Are you?
 
 [02:34:11] Caller 10:  
-Yes. Okay. Then I'm from Tampa, Florida, and really on 970 WFLA. And we have a sizable Chechen community here in Tampa, Florida. Is also CENTCOM, Central Command.
+Yes.
+
+[02:34:11] Art Bell:  
+Okay, then-
+
+[02:34:12] Caller 10:  
+I'm from- I'm from Tampa, Florida, and really on 970 WFLA. And we have a sizable Chechen community here in Tampa, Florida. Is also CENTCOM, Central Command.
 
 [02:34:25] Art Bell:  
 Yes. Did you say Chechen community?

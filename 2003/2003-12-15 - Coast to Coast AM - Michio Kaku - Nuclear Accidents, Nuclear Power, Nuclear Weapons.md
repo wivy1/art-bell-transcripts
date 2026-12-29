@@ -488,7 +488,19 @@ It is, and you're about to be presented with for your consideration one of the g
 Glad to be back, Art.
 
 [00:45:34] Art Bell:  
-Oh, it's so nice to have you here. It really is. It's always just a blast. Before we get into what we're going to talk about, I've got a couple of listener kind of questions that I'd like to try and pummel you with, and just see what your reaction is. We've talked about quantum this and quantum that on the show a lot of times, and so this listener asks, wants to know from you if a quantum bomb. Always thinking about stuff blowing up, right? But if a quantum bomb would be theoretically possible, and if it is, this listener suggests that it would be of such a magnitude that it would collapse all dimensions around us and create what he calls an infinite chain reaction. That's pretty scary. I mean, is such a thing even possible?
+Oh, it's so nice to have you here. It really is. It's always just a blast. Before we get into what we're going to talk about, I've got a couple of listener kind of questions that I'd like to try and pummel you with, and-
+
+[00:45:46] Michio Kaku:  
+Okay.
+
+[00:45:46] Art Bell:  
+Just see what your reaction is.
+
+[00:45:48] Michio Kaku:  
+Pummel away.
+
+[00:45:49] Art Bell:  
+We've talked about quantum this and quantum that on the show a lot of times, and so this listener asks, wants to know from you if a quantum bomb. Always thinking about stuff blowing up, right? But if a quantum bomb would be theoretically possible, and if it is, this listener suggests that it would be of such a magnitude that it would collapse all dimensions around us and create what he calls an infinite chain reaction. That's pretty scary. I mean, is such a thing even possible?
 
 [00:46:31] Michio Kaku:  
 Well, you know, quantum mechanics is basically the theory of the atom, otherwise known as atomic physics or nuclear physics, and we already use quantum mechanics to create the atomic bomb. The atomic bomb is a direct consequence, not only of E equals MC squared, but of the quantum theory devised in the 1920s and 1930s. So, in that sense, the atomic bomb and the hydrogen bomb are quantum bombs. However, this person is trying to hint that perhaps there's a bomb that could shatter space and time itself.

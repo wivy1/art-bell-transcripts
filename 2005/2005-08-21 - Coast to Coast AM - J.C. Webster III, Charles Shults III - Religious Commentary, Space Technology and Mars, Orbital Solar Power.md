@@ -492,10 +492,10 @@ I hate homosexuals. Is that clear?
 All right, yeah, that's clear. First-time caller line, you're on the air with J.C.
 
 [00:23:45] Caller 1 (Adam):  
-Hello, it's me.
+Hello, is this me?
 
 [00:23:46] Art Bell:  
-Yeah, that's only you know that for sure, but it really sounds like you. Yes.
+Yeah, that's- only you know that for sure, but it really sounds like you. Yes.
 
 [00:23:50] Caller 1 (Adam):  
 Good deal. I appreciate taking my call.

@@ -871,18 +871,16 @@ Came in from the cold.
 [01:16:28] Art Bell:  
 All right. Doctor and Richard, I want to talk for a second about. Actually, I want to cover Europa and Cydonia. Wait a wait a second, Richard. I want to tell my audience that your website and now also Doctor Van Flandern's website is available through my website. 
 
-So folks, when you go up there, you can link over to either one of these gentlemen's websites immediately. That's `www.artbell.com`, and we just got Doctor Van Flandern's website up. We just got the link up. Richard, that
+So folks, when you go up there, you can link over to either one of these gentlemen's websites immediately. That's `www.artbell.com`, and we just got Doctor Van Flandern's website up. We just got the link up. Richard.
 
 [01:17:00] Richard C. Hoagland:  
-Must be Scotty Rowland's work.
+That must be Scotty Rowland's work.
 
-Oh, of course, listen, listen. Don't say too
+[01:17:02] Art Bell:  
+Oh, of course, listen, listen.
 
-[01:17:05] Art Bell:  
-Much about Keith.
-
-[01:17:06] Richard C. Hoagland:  
-All right, I really should take a moment here and thank him profusely. You know, you have given me a tremendous because Keith Rowland is the backbone of the Enterprise Mission website, and last night while you're having fun interviewing our NASA friends, Keith is furiously working to put up our very detailed and elaborately illustrated response on our website to the letter that they sent to you.
+[01:17:04] Richard C. Hoagland:  
+Can't say too much about Keith, all right? I really should take a moment here and thank him profusely. You know, you have given me a tremendous because Keith Rowland is the backbone of the Enterprise Mission website, and last night while you're having fun interviewing our NASA friends, Keith is furiously working to put up our very detailed and elaborately illustrated response on our website to the letter that they sent to you.
 
 [01:17:29] Art Bell:  
 Yes.

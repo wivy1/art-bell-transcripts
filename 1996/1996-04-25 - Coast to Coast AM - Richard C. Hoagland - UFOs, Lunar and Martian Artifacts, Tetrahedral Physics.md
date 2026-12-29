@@ -29,10 +29,16 @@ Oh.
 Well, may you live in interesting times.
 
 [00:02:26] Art Bell:  
-Well, I don't know if that's a curse. I, you know, some days it is. Some days
+Well, I don't know if that's a curse. I, you know, some days it is. Some days it is.
 
 [00:02:31] Richard C. Hoagland:  
-That's how the Chinese termed it. Yeah. And I think it's because at a time when that, I don't know whether it was Confucius or somewhat later, but for most of human history, at least the human history that we have been given, the normal state of affairs was nothing changed. And if things changed, they usually changed for the worse. So the concept that if you lived in interesting changing times, it was a curse, was because most changes were of an ill variety,
+Well, that's how the Chinese termed it.
+
+[00:02:32] Art Bell:  
+Yes.
+
+[00:02:32] Richard C. Hoagland:  
+Yeah. And I think it's because at a time when that, I don't know whether it was Confucius or somewhat later, but for most of human history, at least the human history that we have been given, the normal state of affairs was nothing changed. And if things changed, they usually changed for the worse. So the concept that if you lived in interesting changing times, it was a curse, was because most changes were of an ill variety,
 
 [00:03:02] Art Bell:  
 Negative nature.
@@ -150,7 +156,19 @@ See, once you open the door to aliens in spaceships who have come here, you can 
 You bet.
 
 [00:11:53] Richard C. Hoagland:  
-And again. And again. Sure. So what I'm seeing, if this is a government program to get us used to the idea we're not alone, they have chosen for reasons that are extraordinarily inexplicable the most incendiary route as opposed to the most diffusing route, and this I find fascinating. And I have a couple of thoughts as to what might really be going on.
+And again.
+
+[00:11:54] Art Bell:  
+You bet.
+
+[00:11:54] Richard C. Hoagland:  
+And again.
+
+[00:11:54] Art Bell:  
+Sure.
+
+[00:11:55] Richard C. Hoagland:  
+So what I'm seeing, if this is a government program to get us used to the idea we're not alone, they have chosen for reasons that are extraordinarily inexplicable the most incendiary route as opposed to the most diffusing route, and this I find fascinating. And I have a couple of thoughts as to what might really be going on.
 
 [00:12:17] Art Bell:  
 Let's back up a little bit. You raised a very interesting point with me the other day on the phone. You said that there was a program, I believe, with Michael Jackson down on my affiliate KABC in Los Angeles.
@@ -731,7 +749,13 @@ Oh, they're stunning. Oh, they are. They're absolutely stunning, and we have the
 Sure.
 
 [00:56:52] Richard C. Hoagland:  
-Sure. So you can really see that this is distorted, and what's remarkable, and what I was able to show, is that Bob Fiertek, who is one of our architects, who is with us in Washington, was able to do a mathematical model. In other words, what he did was assume there is a dome over the edge of the moon where the moon is coming, where the Earth is coming up. Yes. Assume the dome is made of x number of layers of glass of a certain refractive index. Then, what would a round Earth look like distorted through this dome if the dome was shattered and smashed and degraded by meteor erosion and bombardment from the top down? And with some very basic assumptions, very simple assumptions in the mathematics, he was able to create a slide that I was able to show in Memphis that we will put on the web, showing a synthetic Earth side by side with the real Earth, and showing how he mathematically can model the distortion.
+Sure. So you can really see that this is distorted, and what's remarkable, and what I was able to show, is that Bob Fiertek, who is one of our architects, who is with us in Washington, was able to do a mathematical model. In other words, what he did was assume there is a dome over the edge of the moon where the moon is coming, where the Earth is coming up.
+
+[00:57:13] Art Bell:  
+Yes.
+
+[00:57:14] Richard C. Hoagland:  
+Assume the dome is made of x number of layers of glass of a certain refractive index. Then, what would a round Earth look like distorted through this dome if the dome was shattered and smashed and degraded by meteor erosion and bombardment from the top down? And with some very basic assumptions, very simple assumptions in the mathematics, he was able to create a slide that I was able to show in Memphis that we will put on the web, showing a synthetic Earth side by side with the real Earth, and showing how he mathematically can model the distortion.
 
 [00:57:52] Art Bell:  
 All right, hold it right there, Richard. We'll be right back to you, my guest, of course, Richard C. Hoagland, and he'll be right back, and so will I.
@@ -1108,7 +1132,13 @@ All it is is the mediating transfer medium. The ZPF, the zero-point function, th
 Yes, why do they?
 
 [01:14:34] Richard C. Hoagland:  
-Because of the mathematics of hyperdimensions mediated, transferred through the medium of the zero point energy vacuum. I mean, if you want to get technical. So really, Mitchell and I are saying the same thing. Now, what Mitchell will not tell you, unless you push him, is this is not new stuff. James Clerk Maxwell. Remember James Maxwell? I talk about him a lot. Of course. He 100 years ago was talking about hyperdimensional physics. What he said, Maxwell talking now, not Dick Hoagland. Maxwell said the physics of the universe that we see, electromagnetic radiation, light, radio waves, things that make stars shine, that make atoms decay, and all that, is really coming from an invisible set of forces in dimensions we can't see, coming through a medium called the ether. What Mitchell is calling the zero point medium or zero point energy is really ether by another name.
+Because of the mathematics of hyperdimensions mediated, transferred through the medium of the zero point energy vacuum. I mean, if you want to get technical. So really, Mitchell and I are saying the same thing. Now, what Mitchell will not tell you, unless you push him, is this is not new stuff. James Clerk Maxwell. Remember James Maxwell? I talk about him a lot.
+
+[01:15:02] Art Bell:  
+Of course.
+
+[01:15:02] Richard C. Hoagland:  
+He 100 years ago was talking about hyperdimensional physics. What he said, Maxwell talking now, not Dick Hoagland. Maxwell said the physics of the universe that we see, electromagnetic radiation, light, radio waves, things that make stars shine, that make atoms decay, and all that, is really coming from an invisible set of forces in dimensions we can't see, coming through a medium called the ether. What Mitchell is calling the zero point medium or zero point energy is really ether by another name.
 
 [01:15:42] Art Bell:  
 Does it have any relationship to Tesla's work?
@@ -1663,7 +1693,13 @@ And if the angle is too shallow when the spacecraft intersects the atmosphere,
 Burn up or miss.
 
 [01:45:55] Richard C. Hoagland:  
-It would be like skipping a stone off a pond. Sure. They would bounce off the air at 25,000 miles per hour, bounce out into space, and not have enough fuel to get back before they ran out of air and they died.
+It would be like skipping a stone off a pond.
+
+[01:45:58] Art Bell:  
+Sure.
+
+[01:45:58] Richard C. Hoagland:  
+They would bounce off the air at 25,000 miles per hour, bounce out into space, and not have enough fuel to get back before they ran out of air and they died.
 
 [01:46:08] Art Bell:  
 Right.
@@ -2666,8 +2702,12 @@ About 9 miles above the surface that we can see.
 All right, now, do you mean it's suspended above?
 
 [02:42:07] Richard C. Hoagland:  
-No, it is. It is. It is held in a grid. It is held in a matrix of this glass-like material, highly shattered from the surface.
+No, it is. It is. It is held in a grid. It is held in a matrix of this glass-like material, highly shattered.
 
+[02:42:16] Art Bell:  
+From the surface.
+
+[02:42:17] Richard C. Hoagland:  
 From the surface, yeah. I mean, it's like a fly in amber. It's not hanging.
 
 [02:42:20] Caller 8 (Paul):  
@@ -3196,7 +3236,19 @@ I just want to say what a great honor it is to talk to Mr. Hoagland. I bought hi
 Yes.
 
 [03:05:09] Caller 12 (Steve):  
-I was interested in knowing if I could contact. We downloaded some photographs some photographs from Art's web on the Clementine photos, and there's an address here for the Enterprise Mission. Yes, in Weehawken, New Jersey. That's right. Now I wrote them about a month ago, and I haven't received a response.
+I was interested in knowing if I could contact. We downloaded some photographs from Art's web on the Clementine photos, and there's an address here for the Enterprise Mission.
+
+[03:05:20] Richard C. Hoagland:  
+Yes?
+
+[03:05:21] Caller 12 (Steve):  
+In Weehawken, New Jersey.
+
+[03:05:22] Richard C. Hoagland:  
+That's right.
+
+[03:05:23] Caller 12 (Steve):  
+Now I wrote them about a month ago, and I haven't received a response.
 
 [03:05:27] Richard C. Hoagland:  
 That's probably because our staff was overstressed with the press conference and all the stuff that was hitting the fan afterwards. Okay. But we've had people, then literally volunteers, mailing and faxing and writing to their heart's content. So you will probably get a response this week.

@@ -724,7 +724,13 @@ I went to see if I could open the door. What I took to be doorways, and I didn't
 Where am I? Who the hell are you?
 
 [00:49:14] Travis Walton:  
-Yeah. Where? Yeah. Sure. What are these things in here? You know, get me out of here, kind of a basically, it was just babbling really, but he didn't respond to me. But I thought maybe because of the helmet he was wearing, he couldn't really hear me or maybe couldn't speak because of that. So when he wanted to take me with him and took me by the arm and led me out of there. I went with him, you know. I was only too eager. He took me on down the hallway in the direction I had been going, and to a small room or passage, which I you know take to be some kind of an airlock thing, to the left. And when we got outside of that, at this point, we were inside of a large room, a huge domed or curved ceiling room.
+Yeah.
+
+[00:49:15] Art Bell:  
+Where am- yeah, sure.
+
+[00:49:16] Travis Walton:  
+What are these things in here? You know, get me out of here, kind of a basically, it was just babbling really, but he didn't respond to me. But I thought maybe because of the helmet he was wearing, he couldn't really hear me or maybe couldn't speak because of that. So when he wanted to take me with him and took me by the arm and led me out of there. I went with him, you know. I was only too eager. He took me on down the hallway in the direction I had been going, and to a small room or passage, which I you know take to be some kind of an airlock thing, to the left. And when we got outside of that, at this point, we were inside of a large room, a huge domed or curved ceiling room.
 
 It was very much easier to breathe outside there. The air was much fresher and cooler, and the light was brighter, and it was a lot like sunlight in a way. Anyway, he took me down the ramp onto the floor below, and I tried to look around because there were the other craft, disc-shaped object, large ones inside of here that were sort of different than the one we came out of. But he just hurried me on out of this room, and you know, while we were moving quickly, I didn't-I keep trying to ask questions, but He he took me down this hallway, out out of this room, down a hallway to another room, and there were some people in there who looked, they were dressed like him,
 
@@ -977,13 +983,19 @@ Yes, he appeared on television saying that.
 All right, what were the key questions asked of each of you that would be important to know?
 
 [01:04:26] Travis Walton:  
-Well, Allen was asked, "Did you see this object? You know, did you see the UFO?
+Well, Allen was asked, "Did you see this object? You know, did you see the UFO?"
 
 [01:04:33] Art Bell:  
-Did you?
+Mm-hmm.
 
-[01:04:33] Travis Walton:  
-Let me let me find this. Yeah. Did you did you did you see the UFO? Did you conspire with anyone to perpetrate a hoax about this? huh. Did you during the time Travis was missing, did you have any contact in any form with him? And his last question was: In the past 17 years, has anything occurred to you to cause you now believe that the incident was a hoax? And answered no. Okay.
+[01:04:35] Travis Walton:  
+Did you- let me let me find this. Yeah. Did you did you did you see the UFO? Did you conspire with anyone to perpetrate a hoax about this?
+
+[01:04:49] Art Bell:  
+Uh-huh.
+
+[01:04:51] Travis Walton:  
+Did you- during the time Travis was missing, did you have any contact in any form with him? And his last question was: In the past 17 years, has anything occurred to you to cause you now believe that the incident was a hoax? And answered no. Okay.
 
 [01:05:08] Mike Rogers:  
 And my questions were a little different. They asked me the first couple. They asked me, for instance, after after seeing the bright flash of light that hit Travis, did I see Travis Walton propelled backwards through the air between November 5th and 10th of 1975? And Travis Walton was reported missing. Did you have any verbal or personal contact with him? And did you conspire with the Walton brothers or anyone else to perpetrate hoax about that UFO sighting in 1975?

@@ -92,6 +92,9 @@ It looked to me he did it. He tried to twist, flick, and he removed that membran
 [00:13:45] Art Bell:  
 Well, there's no way to know that this was the first, second, third, or fourth alien body they might have autopsied.
 
+[00:13:51] George Wingfield:  
+Well, that's true.
+
 [00:13:51] Linda Moulton Howe:  
 Exactly, exactly, Art. And one of the things that keeps coming to me is the information of a variety that suggests that there were many other crashes that our government has been dealing with prior to 1947. That for some reason someone somewhere seems to be trying to draw the line at 1947, even though there's an increasing amount of information that things were happening before July, at least. And in this film, George, isn't it true that the date for this particular autopsy seems to relate to a being that was taken somewhere in June, not July?
 

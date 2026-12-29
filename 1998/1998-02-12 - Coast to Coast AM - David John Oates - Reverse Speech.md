@@ -302,7 +302,13 @@ Yeah, exactly right. Yes, you're right.
 Yes, you're right.
 
 [00:23:25] David John Oates:  
-Yes, you're right. Yeah, there you are. Yeah, so there is some understanding, I think, but also too, a part of her doesn't like it as well. And this one here actually caused me. This one touched my heart when I heard it. She's asked about Bill Clinton made a statement in the '92 60 Minutes interview that he has caused pain to the marriage. Yes. And Hillary's being asked to comment on that again.
+Yes, you're right. Yeah, there you are. Yeah, so there is some understanding, I think, but also too, a part of her doesn't like it as well. And this one here actually caused me. This one touched my heart when I heard it. She's asked about Bill Clinton made a statement in the '92 60 Minutes interview that he has caused pain to the marriage.
+
+[00:23:48] Art Bell:  
+Yes.
+
+[00:23:48] David John Oates:  
+And Hillary's being asked to comment on that again.
 
 [00:23:51] Matt Lauer (recording):  
 If he were to be asked today, Mrs. Clinton, do you think he would admit that he again has caused pain in this marriage?
@@ -383,7 +389,13 @@ And that's when he says, "We will solve the mess, and they will get it." And not
 Well, wait a minute. We will solve the mess, and what?
 
 [00:26:35] David John Oates:  
-And they will get her. In other words, they're after Monica. Okay. Yep. Okay, so here we go. Notice the word "solve." He's really emphasizing this. We're thrilled with this, and now he's both getting. We're thrilled with this, and now he's both getting. We're thrilled with this, and now he's both getting. That says we'll solve, not we will solve. So, which brings up an interesting point. Someone actually rang the office today and asked me to say to talk about on the air reversal checkpoints. I actually have very strict research protocols that we follow through before I will quote any reversal. And one is the syllable count must be correct. In other words, that says we'll solve, which is one syllable, which as opposed to we will solve. I'm looking for spacings at the beginnings, the spacings between each word. Sure. Also, reversals tend to have a definite space out of the gibberish. I'm watching out for the beginnings of endings of words, the consonant vowel sounds, and I'm also looking for that continuous melodious tonal flow that is characteristic for all reversal. So that's just part of the research protocols we follow. There's several others, but I just wanted to get that one out.
+And they will get her. In other words, they're after Monica. Okay. Yep. Okay, so here we go. Notice the word "solve." He's really emphasizing this. We're thrilled with this, and now he's both getting. We're thrilled with this, and now he's both getting. We're thrilled with this, and now he's both getting. That says we'll solve, not we will solve. So, which brings up an interesting point. Someone actually rang the office today and asked me to say to talk about on the air reversal checkpoints. I actually have very strict research protocols that we follow through before I will quote any reversal. And one is the syllable count must be correct. In other words, that says we'll solve, which is one syllable, which as opposed to we will solve. I'm looking for spacings at the beginnings, the spacings between each word.
+
+[00:27:25] Art Bell:  
+Sure.
+
+[00:27:25] David John Oates:  
+Also, reversals tend to have a definite space out of the gibberish. I'm watching out for the beginnings of endings of words, the consonant vowel sounds, and I'm also looking for that continuous melodious tonal flow that is characteristic for all reversal. So that's just part of the research protocols we follow. There's several others, but I just wanted to get that one out.
 
 [00:27:50] Art Bell:  
 All right. The more of that you do, the better off you are, because a lot of people are trying to reach some kind of understanding about reverse speech, and this really explains it.
@@ -719,7 +731,19 @@ I mean, there's no doubt over that one.
 No, there's no doubt, and everybody here should note that reversals, an extremely high percentage of the time, are congruent. In other words, whatever is said in reverse, whether it reveals a lie or the truth, relates to the topic being discussed in forward language. Right.
 
 [00:43:03] David John Oates:  
-Yeah, I was just about to make exactly the same comment that you did. You've got to look at the contextual relationship here. I mean, you know, I mean, he didn't say let's shoot the assassin while he's denying the Monica Lewinsky charges. What do we get there? We get I had sex. You know, the mummer in the sheet. Yeah. And now we're looking at something different. Okay, let's. You know, I've still got a few more on Clinton to get through. All right. Some of them are quite concerning. Let's look at the State of the Union first of all. We'll start off with a fairly tame one. He begins. He says, interestingly enough, I found very few reversals on the State of the Union. You know, it was an hour speech, and one would expect-I mean, even in a public broadcast, even if they're only occurring one per minute, sure. And one would expect there'd be, you know, sixty reversals, but there was only about fifteen that I could find that I was confident with, which really surprised me. I was
+Yeah, I was just about to make exactly the same comment that you did. You've got to look at the contextual relationship here. I mean, you know, I mean, he didn't say let's shoot the assassin while he's denying the Monica Lewinsky charges. What do we get there? We get I had sex. You know, the mummer in the sheet.
+
+[00:43:21] Art Bell:  
+Yeah.
+
+[00:43:23] David John Oates:  
+And now we're looking at something different. Okay, let's. You know, I've still got a few more on Clinton to get through.
+
+[00:43:29] Art Bell:  
+All right.
+
+[00:43:29] David John Oates:  
+Some of them are quite concerning. Let's look at the State of the Union first of all. We'll start off with a fairly tame one. He begins. He says, interestingly enough, I found very few reversals on the State of the Union. You know, it was an hour speech, and one would expect-I mean, even in a public broadcast, even if they're only occurring one per minute, sure. And one would expect there'd be, you know, sixty reversals, but there was only about fifteen that I could find that I was confident with, which really surprised me. I was
 
 [00:44:03] Art Bell:  
 Not me, and the reason is that the State of the Union is actually pretty damn good, and so Clinton could really-you know-he could be very confident in what he was saying with regard to the State of the Union. It took him away from the Lewinsky thing for a little while, and he was being basically congruent.
@@ -890,7 +914,13 @@ That would be nice. I was flown out expecting to be on there for most of the sho
 It's not fair, and it gives everybody an opportunity to say what a total freak that is after they hear one reversal. Ha ha ha ha! A bunch of baloney.
 
 [00:51:32] David John Oates:  
-Yeah, well, you'll never convince anyone with one reversal. I mean, that could be purely coincidence. Let's look at one more reversal: the State of the Union. This is a bit of a controversial reversal. God, I'm God, I'm half. Well, I've already started now, so let's play it. Sure. I've some people that disagree with the interpretation on this and what it says. So, but anyway, let's do it. If you want to disagree with me, this is the one to do it on.
+Yeah, well, you'll never convince anyone with one reversal. I mean, that could be purely coincidence. Let's look at one more reversal: the State of the Union. This is a bit of a controversial reversal. God, I'm God, I'm half. Well, I've already started now, so let's play it.
+
+[00:51:48] Art Bell:  
+Sure.
+
+[00:51:50] David John Oates:  
+I've some people that disagree with the interpretation on this and what it says. So, but anyway, let's do it. If you want to disagree with me, this is the one to do it on.
 
 [00:51:59] Bill Clinton (recording):  
 An America that has continued to rise through every age against every challenge, a people of great works and greater possibilities, who have always, always found the wisdom and strength to come together as one nation.
@@ -1277,7 +1307,13 @@ Yeah.
 How it started all got that way.
 
 [01:11:34] David John Oates:  
-That was a very difficult broadcast for me to do. A very difficult reversal for me to find as well. Yes. And I made a strong statement back then. I make a strong statement here now. You know, I don't. I don't pretend to endorse this at all. I was just finding the reversals. Here's one. She had just after a Wiccan called in, I believe, and I can't even remember the clarity on these, so I'm just sort of going down the transcript here, picking out at random.
+That was a very difficult broadcast for me to do. A very difficult reversal for me to find as well.
+
+[01:11:40] Art Bell:  
+Yes.
+
+[01:11:42] David John Oates:  
+And I made a strong statement back then. I make a strong statement here now. You know, I don't. I don't pretend to endorse this at all. I was just finding the reversals. Here's one. She had just after a Wiccan called in, I believe, and I can't even remember the clarity on these, so I'm just sort of going down the transcript here, picking out at random.
 
 [01:12:04] Unknown Speaker 1 (recording):  
 Well, I'm not talking about a church. I'm a practicing Wiccan.
@@ -1607,7 +1643,13 @@ Oh my gosh!
 I don't.
 
 [01:27:18] Art Bell:  
-I mean, oh my gosh! There are a lot of people who wonder about the whole money thing with regard to Zahi and his position, his job, and many like him in the Egyptian hierarchy. Oh really? Yeah, hit it again.
+I mean, oh my gosh! There are a lot of people who wonder about the whole money thing with regard to Zahi and his position, his job, and many like him in the Egyptian hierarchy.
+
+[01:27:32] David John Oates:  
+Oh really?
+
+[01:27:33] Art Bell:  
+Yeah, hit it again.
 
 [01:27:34] David John Oates:  
 Okay, you know what? I actually, point of fact, I just pulled up the next one, but we can get back to that very quickly. I actually know absolutely nothing about this situation. I am in total ignorance of anything about this. So okay, here it is. Sending me money. Sending me money. Sending me money. Yeah, I think that one pretty much speaks for itself. Quite frankly. Yeah, so do I. I don't need to make any further comments on that. Clearly, there is some other stuff going on in the pyramid too that what he's not telling us. I've found a couple of reversals about this, so this is one of them.
@@ -1616,7 +1658,13 @@ Okay, you know what? I actually, point of fact, I just pulled up the next one, b
 Then what I did for the last three years is working, excavating, trying to reveal the secrets from the fans.
 
 [01:28:18] David John Oates:  
-Okay, he's working, trying to reveal the entrance, I guess. Yes. It's tough with his accent. Now this is one of those words. I've no idea what the word means, but it's clearly part of the reversal. There's actually a two-word reversal here. The first one says a word that sounds something like saladroffy, whatever that is. Listen carefully. I'm sure some people will fax you with what they think this means, saladroffy or whatever. They hold it. Saladroffy, I hold it. Saladroffy, I hold it.
+Okay, he's working, trying to reveal the entrance, I guess.
+
+[01:28:21] Art Bell:  
+Yes.
+
+[01:28:22] David John Oates:  
+It's tough with his accent. Now this is one of those words. I've no idea what the word means, but it's clearly part of the reversal. There's actually a two-word reversal here. The first one says a word that sounds something like saladroffy, whatever that is. Listen carefully. I'm sure some people will fax you with what they think this means, saladroffy or whatever. They hold it. Saladroffy, I hold it. Saladroffy, I hold it.
 
 [01:28:47] Art Bell:  
 Saladroffy, I hold it. That's a hard one.

@@ -1186,7 +1186,13 @@ Yes.
 How does Father Martin view the prophecy of the 111th pope, which would be the next pope?
 
 [01:14:55] Malachi Martin:  
-Frankly, Art, the older I get, the less I know about it. I have a feeling in my bones that the miseries of the Roman Catholic organization, as an organization, not simply as a spiritual church, but as an organization on the face of the earth, the miseries of that organization are just beginning, and that it is heading into a very difficult situation worldwide, and that there will be a lot of trouble in Rome itself. Now, as regards the health of the present Holy Father, it's very hard to know because he is a poor act, stubborn man.
+Frankly, Art, the older I get, the less I know about it. I have a feeling in my bones that the miseries of the Roman Catholic organization, as an organization, not simply as a spiritual church, but as an organization on the face of the earth, the miseries of that organization are just beginning, and that it is heading into a very difficult situation worldwide, and that there will be a lot of trouble in Rome itself. Now, as regards the health of the present Holy Father, it's very hard to know because he is a Polack.
+
+[01:15:40] Art Bell:  
+He is.
+
+[01:15:40] Malachi Martin:  
+Stubborn man.
 
 [01:15:41] Art Bell:  
 Oh, he is,
@@ -1396,10 +1402,10 @@ Good God!
 And they still have no idea whatsoever what that could be all about. Signs, strange signs from the sky.
 
 [01:26:16] Malachi Martin:  
-Strange signs, but there are strange things happening all over the place after the present.
+Strange signs, but there are strange things happening all over the place, Art, at the present moment. No wonder we all-
 
 [01:26:21] Art Bell:  
-Paducah, Kentucky. A 14-year-old walks in and kills three classmates, wounds six others, and gives only as an explanation those who know him that he was angry at us, at society.
+Paducah, Paducah, Kentucky. A 14-year-old walks in and kills three classmates, wounds six others, and gives only as an explanation those who know him that he was angry at us, at society.
 
 [01:26:40] Malachi Martin:  
 Oh boy. Oh boy.
@@ -1549,10 +1555,22 @@ Yes, good morning.
 Morning, where are you, please?
 
 [01:33:09] Caller 3:  
-Close to Vancouver. Yes, Vancouver. Again, we draw you for us.
+Close to Vancouver.
 
-[01:33:15] Malachi Martin:  
-Yes, you have. God bless you, Vancouver.
+[01:33:10] Art Bell:  
+Yes, Vancouver.
+
+[01:33:13] Caller 3:  
+Again.
+
+[01:33:14] Art Bell:  
+We draw you forth.
+
+[01:33:15] Caller 3:  
+Yes, you have.
+
+[01:33:16] Malachi Martin:  
+God bless you, Vancouver.
 
 [01:33:17] Caller 3:  
 Art, I appreciate your ability to sensitively talk to the variety of people that you talk to. It's amazing to me. And Father Malachi, you're a very special person. I have a question for you.
@@ -3088,7 +3106,7 @@ I don't think so. No, I'd be very condemnatory.
 Well, Father, we've done it again. We're flat out of time.
 
 [02:23:35] Malachi Martin:  
-I know. Time is the one thing we capitalists can't buy. Listen, I want to thank you for giving me the chance to talk to you and to your audience. And if I don't speak to you before Christmas, you and Ramona have my blessing.
+I know. Time is the one thing we capitalists can't buy, Art. Listen, I want to thank you for giving me the chance to talk to you and to your audience. And if I don't speak to you before Christmas, you and Ramona have my blessing.
 
 [02:23:52] Art Bell:  
 Father, thank you, and we will do this, of course, again. So it's not goodbye, just till we.

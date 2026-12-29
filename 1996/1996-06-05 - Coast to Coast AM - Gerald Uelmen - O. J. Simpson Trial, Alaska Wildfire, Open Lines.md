@@ -434,10 +434,10 @@ Sure.
 You got our snow.
 
 [01:14:38] Art Bell:  
-No, that's absolutely true. What happened is the jet stream shifted, and instead of sweeping it all over you, it swept it swept it. We had an
+No, that's absolutely true. What happened is the jet stream shifted, and instead of sweeping it all over you, it swept it, swept it down here.
 
-[01:14:48] Caller 3:  
-Umbrella over Alaska.
+[01:14:47] Caller 3:  
+We had an umbrella over Alaska.
 
 [01:14:49] Art Bell:  
 Yeah.

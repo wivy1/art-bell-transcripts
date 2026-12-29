@@ -264,7 +264,13 @@ It was Sunday night.
 Sunday night.
 
 [00:18:23] Brixon Price:  
-Father's Day. Yes.
+Father's Day.
+
+[00:18:24] Peter Davenport:  
+I see.
+
+[00:18:24] Brixon Price:  
+Yes.
 
 [00:18:25] Peter Davenport:  
 Okay.
@@ -2850,7 +2856,7 @@ Well, that. Oh, really?
 Yeah.
 
 [03:09:40] Art Bell:  
-I was going to say it sounds like sporadic E.
+I was going to say it sounds like sporadic E you're talking about, but-
 
 [03:09:42] Caller 11 (Eric):  
 Well, it wasn't quite like that because the sporadic E it's positioned right over one area, but I would be able to hear Oregon, Washington, B.C. all the way up into Northwest Territories, and I talked to a guy in Scotland, and then not three minutes after that, I was talking to somebody in Australia.

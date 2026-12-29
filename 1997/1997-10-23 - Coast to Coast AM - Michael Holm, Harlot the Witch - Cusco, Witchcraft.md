@@ -1658,7 +1658,13 @@ Listen to me. That is my mission. Is to confuse people.
 Yeah. I know.
 
 [02:29:26] Harlot the Witch:  
-That is my mission because the more people I confuse, and if they die confused, and all of a sudden they give up their ghost, and they die, and they do not ask for repentance, then my mission is successful. That's all I set out to do. You can do your little witchcraft. You can play your little games. You can use all your little toys. No. But the bottom line is that, hon, is that my mission is to keep you happy. Keep Satan keeps you happy.
+That is my mission because the more people I confuse, and if they die confused, and all of a sudden they give up their ghost, and they die, and they do not ask for repentance, then my mission is successful. That's all I set out to do. You can do your little witchcraft. You can play your little games. You can use all your little toys.
+
+[02:29:44] Caller 13 (Tara):  
+No.
+
+[02:29:44] Harlot the Witch:  
+But the bottom line is that, hon, is that my mission is to keep you happy. Keep Satan keeps you happy.
 
 [02:29:51] Caller 13 (Tara):  
 See, I know the power is not in the ritual. You can use as many crystals and stashes you want to. I don't use those. But no, a lot of those Wiccans do, and they think that's where their power comes from doing this and that. Just they do. Yes, they do. That's not where the power is at. And they're blinded by Satan,

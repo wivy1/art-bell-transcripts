@@ -2154,10 +2154,10 @@ Hi, Art. Hi, Ed. This is Joel in Marin County.
 Okay.
 
 [02:33:51] Caller 14 (Joel):  
-Hi. I have a question, but first I have a comment, which is totally unsolicited. I took the Remote Viewing One Hundred and One class with Ed last year, and I just want to say it was fabulous. Ed's a great teacher and a terrific human being, and anybody, I think anybody who's interested in learning more would really benefit from that class. But you-you
+Hi. I have a question, but first I have a comment, which is totally unsolicited. I took the Remote Viewing One Hundred and One class with Ed last year, and I just want to say it was fabulous. Ed's a great teacher and a terrific human being, and anybody, I think anybody who's interested in learning more would really benefit from that class. But my ques-
 
 [02:34:10] Art Bell:  
-Took the in-person class.
+So you-you took the in-person class?
 
 [02:34:11] Caller 14 (Joel):  
 Yeah, I did.

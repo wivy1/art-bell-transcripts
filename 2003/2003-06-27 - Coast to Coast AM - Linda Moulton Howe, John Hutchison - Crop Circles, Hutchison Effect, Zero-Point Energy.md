@@ -2718,13 +2718,13 @@ So he's suggesting that there are others progressing with this elsewhere in the 
 Oh, of course not. I like to see it get out there.
 
 [02:34:20] Art Bell:  
-Okay, so you're not you're not threatened. Oh, could happen.
+Okay, so you're not you're not threatened in any-
 
-[02:34:24] John Hutchison:  
-No,
+[02:34:23] John Hutchison:  
+Oh, good heavens, no. No.
 
 [02:34:24] Art Bell:  
-No. Have you applied for any patents on any aspect of your project?
+Uh-huh. Have you applied for any patents on any aspect of your project?
 
 [02:34:30] John Hutchison:  
 No, because mostly it's all military. So,

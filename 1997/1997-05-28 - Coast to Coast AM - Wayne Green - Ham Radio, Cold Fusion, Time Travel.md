@@ -3463,26 +3463,50 @@ You're not sealing it from the bottom; you're only sealing it from the top.
 [02:49:11] Caller 10:  
 That's true, but you know files. You've, Doctor Green, you've had a root canal.
 
-[02:49:14] Wayne Green:  
-I'm not a doctor.
+[02:49:14] Art Bell:  
+No, he's not a doctor.
 
-[02:49:15] Art Bell:  
+[02:49:15] Wayne Green:  
 I've had a bunch of them.
 
+[02:49:16] Art Bell:  
+Yeah, I have too.
+
 [02:49:17] Caller 10:  
-I've had a bunch of them, and you know those damn little files that go so deep.
+You've had a bunch of them, and you know those damn little files that go so deep.
 
 [02:49:21] Art Bell:  
 Oh yeah.
 
 [02:49:21] Caller 10:  
-And we've got the little probe now. You put the little sender at the bottom. It's just a grounding agent.
+And we've got the little probe now. You put the little sender at the bottom. It's just a grounding agent,
 
 [02:49:26] Art Bell:  
-I don't want to hear about it. Yeah, exactly. Like where you churn it, like a Roto-Rooter. Right.
+I don't even want to hear this.
+
+[02:49:27] Caller 10:  
+And it beeps when you hit the bottom.
+
+[02:49:28] Wayne Green:  
+Yeah, I don't want to hear about it.
+
+[02:49:29] Art Bell:  
+Yeah, me neither.
+
+[02:49:30] Caller 10:  
+Exactly.
+
+[02:49:30] Art Bell:  
+It's like where you churn it. It's like it's a Roto-
+
+[02:49:32] Caller 10:  
+Right. Oh yeah. Yeah.
+
+[02:49:33] Art Bell:  
+Roto-Rooter. Yeah.
 
 [02:49:34] Caller 10:  
-Sometimes you have to drill because the canals aren't totally straight. They've got a little bit of curvature, so the little file hooks up naturally.
+Right. Sometimes you have to drill because the canals aren't totally straight. They've got a little bit of curvature, so the little file hooks up naturally.
 
 [02:49:41] Art Bell:  
 Oh, please!

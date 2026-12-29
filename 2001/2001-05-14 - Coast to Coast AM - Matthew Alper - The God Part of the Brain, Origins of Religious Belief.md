@@ -260,7 +260,7 @@ Yes.
 Where does it leave us?
 
 [00:36:05] Art Bell:  
-Yes. Yes.
+Yes.
 
 [00:36:09] Matthew Alper:  
 And I had, when I wrote this, I had to weigh the pros and cons of even suggesting an idea like this. And the reason that I did was because that I hope that its benefits would outweigh its disadvantages, which I still do. And the reason for that is because, as dangerous as it might be for us to come to terms with what might be the reality of our circumstance here,
@@ -738,16 +738,25 @@ Okay, if the axis of the Earth, if the tilt of the Earth was any different, we c
 But if you look at the majority of planets by the trillions, the axis of their Earths are their orbits are off, or they are too far from the sun, or too close for the sun. They're different. If someone were living on Mars right now, he'd say, "What kind of God is this? We've got ten minutes to live, and we're all going to die."
 
 [01:22:48] Caller 1:  
-Well, my thing is,
+Well, what I'm saying is-
 
 [01:22:49] Matthew Alper:  
-We're just talking about probabilities here. Yeah, yeah, and that's not proof of a creator.
+We're just talking about probabilities here.
+
+[01:22:51] Art Bell:  
+Yeah, yeah, yeah.
+
+[01:22:54] Caller 1:  
+And I-
+
+[01:22:54] Matthew Alper:  
+And that's not proof of a creator.
 
 [01:22:55] Caller 1:  
-Well, I'm not. I'm not talking about proof of a creator, but what I'm trying to
+Well, I'm not. I'm not talking about proof of a creator, but what I'm trying to do is-
 
 [01:22:59] Matthew Alper:  
-Is for every planet like Earth that has organic matter that has given emergence to life. Again, there's trillions, and to the best of our knowledge, that we can't even point to one that we know for certain even has life.
+But for every planet like Earth that has organic matter that has given emergence to life. Again, there's trillions, and to the best of our knowledge, that we can't even point to one that we know for certain even has life.
 
 [01:23:10] Matthew Alper:  
 So we might be the only one.

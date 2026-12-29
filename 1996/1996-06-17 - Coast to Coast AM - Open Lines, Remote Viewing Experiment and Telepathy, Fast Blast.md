@@ -1839,7 +1839,13 @@ Yes.
 Well, yesterday now actually.
 
 [01:22:46] Caller 23:  
-Yes. And also you play my two favorite songs.
+Yes.
+
+[01:22:47] Art Bell:  
+Well, happy birthday to you.
+
+[01:22:47] Caller 23:  
+And also you play my two favorite songs.
 
 [01:22:50] Art Bell:  
 I do.
@@ -3986,7 +3992,13 @@ Art, this is the seeker from IRC.
 What's the wild card line? You're on the air.
 
 [02:36:27] Caller 121 (Matt):  
-Hi, this is Matt from Eugene. Yes. Yeah. If you meet up with La Chupacabra, chances are he will no habla.
+Hi, this is Matt from Eugene.
+
+[02:36:29] Art Bell:  
+Yes.
+
+[02:36:30] Caller 121 (Matt):  
+Yeah. If you meet up with La Chupacabra, chances are he will no habla.
 
 [02:36:36] Art Bell:  
 Yeah. Well, I won't. It's all end up with no blood. East of the Rockies, you're on the air.

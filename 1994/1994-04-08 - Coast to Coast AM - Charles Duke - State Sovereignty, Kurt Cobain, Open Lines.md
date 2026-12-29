@@ -1189,17 +1189,29 @@ Yeah, the business paragraph says that the state of Colorado hereby claims sover
 
 And I think if you know if there are some education proposals out there, that is within the province of the state to take care of that. And you may simply you have that power, and the only reason that the feds can have it is if you grant it to them. But if you choose not to do that, then you are. It is totally within the span of your control to do that.
 
-And you know, most legislatures are reasonably responsible within certain limits. They're not going to, you know, throw people out in the street and all that kind of stuff. I mean, the public outcry would be enormous if they were to do that. And so, I. But but the decision point now is that your state capital, rather than Washington, and that's the part that that I think this
+And you know, most legislatures are reasonably responsible within certain limits. They're not going to, you know, throw people out in the street and all that kind of stuff. I mean, the public outcry would be enormous if they were to do that. And so, I. But but the decision point now is that your state capital, rather than Washington, and that's the part that that I think this does offer.
 
 [01:34:31] Art Bell:  
-Where do you think, if there is one, to be in the future after this measure passes? Though the real crunch point would come
+Where do you think, if there is one, to be in the future after this measure passes? Though the real crunch point would come, if there is to be one?
 
 [01:34:38] Charles Duke:  
-If this measure. Oh yes, that. I'm sorry, I kind of lost that point there. It will take additional legislation beyond just the resolution. This is a statement of intent.
+Oh yes, that's- I'm sorry, I kind of lost that point there. It will take additional legislation beyond just the resolution. This is a statement of intent.
 
 There is additional legislation that is needed in your states to cause the redirection of the federal funds through your state legislature, and that doesn't give them any control because those funds are obligated to the federal government. But it does. You must pass the legislation to make that happen, and it is not enough for a state to simply do this and then sit on their hands, they have to be prepared to back it up with more self-sufficiency.
 
-You know, with sovereignty comes some responsibility. Responsibility. Sure. And you've got to be willing to take these problems on your own and do them yourself, rather than looking to the great god in the East.
+You know, with sovereignty comes some-
+
+[01:35:27] Art Bell:  
+Responsibility.
+
+[01:35:28] Charles Duke:  
+Responsibility.
+
+[01:35:29] Art Bell:  
+Sure.
+
+[01:35:30] Charles Duke:  
+And you've got to be willing to take these problems on your own and do them yourself, rather than looking to the great god in the East.
 
 [01:35:38] Art Bell:  
 Let us imagine the worst for a moment. Suppose Colorado, in effect, got into a big spitting contest with the federal government, and whatever the issue finally was, push came to shove, and the federal government was unwilling to push with military or something awful like that. But basically, Colorado became, in effect, isolated Economically isolated, how much could you all take there? Just a question.
@@ -2129,7 +2141,13 @@ Yeah.
 I'm very excited about Representative Duke's plan here.
 
 [02:24:39] Art Bell:  
-It is exciting, and I you know I think he's doing a very brave thing. Absolutely. Braver than perhaps he knows.
+It is exciting, and I you know I think he's doing a very brave thing.
+
+[02:24:43] Caller 28 (George):  
+Absolutely.
+
+[02:24:43] Art Bell:  
+Braver than perhaps he knows.
 
 [02:24:46] Caller 28 (George):  
 I agree 100%, and it's just so exciting to see somebody finally trying to take back our country.
@@ -3445,7 +3463,13 @@ Okay, you're on the air.
 I just wanted to tell the people out there that this radio station is kind of cool because this shows how great America really is. I mean, that somebody can call up and just voice their opinion on just anything, and people really take that for granted. I just think that people who complain about America's problems should just sit back and just appreciate what we can do compared to the other countries. I just wanted to make that.
 
 [03:23:10] Art Bell:  
-I'm glad you did, and at least that's kind of an up sound. Good for you. Thank you for the call. That's right. This is the greatest country. If you doubt that, if you doubt that, do a little traveling. I'm telling you, get out of the, you know, get out of the area, get out of the country, go visit some Caribbean islands, something cheap won't cost you that much. Go down to Mexico, go on down to Central or South America, go to parts of Asia, travel around the world and look at what it's like elsewhere. You'll reconsider losing what we have here. I think.
+I'm glad you did, and at least that's kind of an up sound. Good for you. Thank you for the call.
+
+[03:23:16] Caller 51 (Stephen):  
+Mm-hmm.
+
+[03:23:16] Art Bell:  
+That's right. This is the greatest country. If you doubt that, if you doubt that, do a little traveling. I'm telling you, get out of the, you know, get out of the area, get out of the country, go visit some Caribbean islands, something cheap won't cost you that much. Go down to Mexico, go on down to Central or South America, go to parts of Asia, travel around the world and look at what it's like elsewhere. You'll reconsider losing what we have here. I think.
 
 On the toll-free line, you're on the air. Good morning.
 

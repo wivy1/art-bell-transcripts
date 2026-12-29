@@ -1723,10 +1723,10 @@ That's right. All right, west of the Rockies, you're on the air with Russell Tar
 Hello.
 
 [02:45:37] Art Bell:  
-Hello. Hello.
+Hello.
 
-[02:45:40] Caller 14:  
-Yeah, I was listening to your show. I haven't caught. I haven't been listening for more than just a few months. I think it's very fascinating.
+[02:45:39] Caller 14:  
+Hello. Yeah, I was listening to your show. I haven't caught. I haven't been listening for more than just a few months. I think it's very fascinating.
 
 [02:45:48] Art Bell:  
 Thank you.

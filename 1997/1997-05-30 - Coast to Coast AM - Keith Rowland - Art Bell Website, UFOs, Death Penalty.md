@@ -1484,10 +1484,16 @@ And I don't have an email address anymore, and I realize that you guys are askin
 Yeah, I don't have a fast answer for that, and I understand the situation.
 
 [01:26:20] Caller 22 (Carrie):  
-Can't you make a page like say put in your address and phone number and all that, and you'll either snail mail us something
+Can't you make a page like say put in your address and phone number and all that, and you'll either snail mail us something, a password?
 
 [01:26:27] Keith Rowland:  
-Of password? That may be what I could do. The trick is getting the password back to you. Right. I suppose I don't know if you have a fax number or something like that. It's a very time-consuming.
+You know what? That may be what I could do. The trick is getting the password back to you.
+
+[01:26:33] Caller 22 (Carrie):  
+Right.
+
+[01:26:34] Keith Rowland:  
+I suppose I don't know if you have a fax number or something like that. It's a very time-consuming.
 
 [01:26:38] Caller 22 (Carrie):  
 Not unless I use my kid's school fax. It's time-consuming.
@@ -2993,10 +2999,10 @@ This is Alex from New Orleans.
 Okay, you're going to have to shout into your phone, Alex.
 
 [02:43:48] Caller 56 (Alex):  
-I'm sorry. This is Alex from New Orleans. Right.
+I'm sorry. This is Alex from New Orleans, like I was saying.
 
-[02:43:51] Art Bell:  
-Right.
+[02:43:50] Art Bell:  
+Right. Right.
 
 [02:43:51] Caller 56 (Alex):  
 I was just wondering what your opinion is on the fact that Titan, the moon, actually has an atmosphere like something like in California, actually.
@@ -3569,7 +3575,13 @@ Hi. I live in Vegas, and I just saw a massive comet at 3:21 a.m.
 You mean something entering the atmosphere?
 
 [03:08:44] Caller 70:  
-Yeah. It looked like a if you were to look at the moon. Yes. Up in the sky, far away.
+Yeah. It looked like a if you were to look at the moon.
+
+[03:08:50] Art Bell:  
+Yes.
+
+[03:08:52] Caller 70:  
+Up in the sky, far away.
 
 [03:08:53] Art Bell:  
 Yes. Yes.

@@ -425,7 +425,13 @@ Yeah, it was weird though, because I'd be in the living room on the couch, and i
 And you knew you weren't doing lines of crack or whatever.
 
 [00:26:46] Mark Schwab:  
-Yeah, you know, and I was yeah. I don't. Never touched a drug in my life, and I barely drink. So. All right, so it's gonna be four days of that, and then Sunday night, technically Monday morning, 3:04 a.m. An alarm clock goes off, and I thought it was mine at first because I had to get up at seven. Looked up, wasn't seven o'clock, and it wasn't my alarm. It was one in a bedroom down the hall, a room that I hadn't been in in three days, and a clock that I had never touched. So I run down the hall. I turned this thing off, and how did this get on? And I thought somebody maybe had broke into the place. So I looked over the place, and nobody was in. The doors were still locked. I said, "Okay." I went back to bed, and I'm laying in there. It's driving me nuts. How did that clock get on?
+Yeah, you know, and I was yeah. I don't. Never touched a drug in my life, and I barely drink. So.
+
+[00:26:52] Art Bell:  
+All right, so-
+
+[00:26:53] Mark Schwab:  
+All right, so it's gonna be four days of that, and then Sunday night, technically Monday morning, 3:04 a.m. An alarm clock goes off, and I thought it was mine at first because I had to get up at seven. Looked up, wasn't seven o'clock, and it wasn't my alarm. It was one in a bedroom down the hall, a room that I hadn't been in in three days, and a clock that I had never touched. So I run down the hall. I turned this thing off, and how did this get on? And I thought somebody maybe had broke into the place. So I looked over the place, and nobody was in. The doors were still locked. I said, "Okay." I went back to bed, and I'm laying in there. It's driving me nuts. How did that clock get on?
 
 [00:27:39] Art Bell:  
 Mm-hmm.
@@ -581,16 +587,16 @@ Ray Davis.
 Ray Davis. So you called Ray.
 
 [00:32:48] Mark Schwab:  
-I called Ray at home, and I'm like, Ray, You know me to be a pretty sane guy. He's like, yeah. So I told him everything, and he couldn't believe it. He kind of, I mean, he was laughing, but he believed me. Like you gotta understand, this stuff sounds kind of funny back in the barn. I'm like, yeah, I can imagine. So he knows this girl who was a paranormal expert who apparently has been on our station before and done stuff with our station before. Her name was Mary Ann. So he called Mary Ann, and he said, you know, she can find out just being on the phone with you whether or not they're in there or if you're just crazy. I'm like, all right, great. Hopefully she'll tell me I'm crazy and I can just go on with life. And so he arranges it that at 3:10 that afternoon on our afternoon drive show, I'll be on with Mike, who was our show host, and Mary Ann will be on the phone too. So 3:10 rolls around, I go back to the house, not knowing what to expect. Everything was cool. Nobody. I mean, you know, I walked in. I didn't have anything throwing stuff at me. I guess. Yeah. So I get on the phone. I recount my story to Mike and everyone who's listening. He thinks I'm half nuts, and then she starts to tell me what's up. She's like, "Well, I'll tell you this. Where's your- where's the room with the twin beds?" I'm like, "I never told you I had twin beds."
+I called Ray at home, and I'm like, Ray, You know me to be a pretty sane guy. He's like, yeah. So I told him everything, and he couldn't believe it. He kind of, I mean, he was laughing, but he believed me. Like you gotta understand, this stuff sounds kind of funny back in the barn. I'm like, yeah, I can imagine. So he knows this girl who was a paranormal expert who apparently has been on our station before and done stuff with our station before. Her name was Mary Ann. So he called Mary Ann, and he said, you know, she can find out just being on the phone with you whether or not they're in there or if you're just crazy. I'm like, all right, great. Hopefully she'll tell me I'm crazy and I can just go on with life. And so he arranges it that at 3:10 that afternoon on our afternoon drive show, I'll be on with Mike, who was our show host, and Mary Ann will be on the phone too. So 3:10 rolls around, I go back to the house, not knowing what to expect. Everything was cool. Nobody. I mean, you know, I walked in. I didn't have anything throwing stuff at me. I guess. Yeah. So I get on the phone. I recount my story to Mike and everyone who's listening. He thinks I'm half nuts, and then she starts to tell me what's up. She's like, "Well, I'll tell you this. Where's your- where's the room with the twin beds?" I'm like, "I never told you I had twin beds." So.
 
 [00:34:14] Art Bell:  
-So. Did you tell anybody?
+Did you tell anybody?
 
 [00:34:15] Mark Schwab:  
-No. No.
+No.
 
 [00:34:16] Art Bell:  
-Okay.
+No. Okay.
 
 [00:34:16] Mark Schwab:  
 No. So she's like, "Well, one is in there. It's a female. She's around 55." I'm like, "Oh, all right, great." No, that was a male. I'm sorry, that was 55. She said, "I see like some kind of a split dresser with a mirror or something." I'm like, that's in the master bedroom. She's like, well, that's the other. That's where the other one is. That's a female around the same age. I'm like, okay. And at this point, I'm a little. I'm like officially freaked out.
@@ -1593,7 +1599,13 @@ Thank you very much.
 That's the other thing that I think I wanted to really bring up tonight, and that is, lately we've been hearing stories, apparent hauntings, from people who are still alive. Now, what does that say? Does that say there that that that our spirits are one in life and in death, and that we're capable of having that spirit remain in a certain place, doing a certain thing, even though we still live, as when we die? I don't know. It's fascinating. Wildcard line, you're on the air. Hi. Hello. Hello.
 
 [01:48:29] Caller 8 (Dean):  
-Hello, sir. Yes. Yes. How you doing tonight?
+Hello, sir.
+
+[01:48:30] Art Bell:  
+Yes.
+
+[01:48:31] Caller 8 (Dean):  
+Yes. How you doing tonight?
 
 [01:48:32] Art Bell:  
 I'm fine. Where are you?

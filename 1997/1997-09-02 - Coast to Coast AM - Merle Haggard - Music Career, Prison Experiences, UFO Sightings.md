@@ -1115,7 +1115,7 @@ Yeah, they write themselves. They just kind of come together before your very ey
 Exactly, exactly. I wonder about that very same thing all the time. I wonder about it. Why?
 
 [01:45:37] Merle Haggard:  
-Yeah, it's real. You know, there is a you know to not get religious. Or anything, but there is somewhere in the Bible it says there has been some chosen out from the rest that that your names were spoken before the worlds were formed.
+Yeah, it's real. You know, there is a you know to not get religious or spiritual or anything, but there is somewhere in the Bible it says there has been some chosen out from the rest that that your names were spoken before the worlds were formed.
 
 [01:45:58] Art Bell:  
 I sure don't understand it.
@@ -2111,7 +2111,7 @@ A meteorite, or- what do they call them? One of those big rocks.
 One of those big rocks. Yeah, I agree with you. Maybe a big rock that could even potentially poison the waters. One never knows.
 
 [02:48:12] Merle Haggard:  
-Well, they're training. They're in the process, but for some reason the government has taken on the task of training several hundred cities in America over the next four years for the in the event of germ warfare or chemical warfare as to what to do. I guess you know the thing would be to invest in masks. You know.
+Well, they're training. They're in the process, but for some reason the government has taken on the task of training several hundred cities in America over a period of the next four years for the- in the event of germ warfare or chemical warfare as to what to do. I guess you know the thing would be to invest in masks. You know.
 
 [02:48:38] Art Bell:  
 Yeah, and there's a reason they're doing that. I mean, they're not doing that without cause. There is a reason. There's something to warrant that. Merle, hang tight. We're at the bottom of the hour. We've got 30 minutes to go, and we'll be back with that shortly. From the now finally clearing high desert, we had storms here like you wouldn't believe last night. I'm Art Bell, and this is Coast to Coast AM. Merle, back again. You know, I'm not a weather expert by any means, but I would have thought with what came through here last night, which was unbelievable. The temperature plunged to about 60 degrees right now, which is cool for believe me for our desert at this time of year. And there should not be enough energy out there to be producing what I see headed our way right now. It's really weird.
@@ -2354,10 +2354,22 @@ No, he's pretty much all American, Becky.
 Well, I've got a Willie question. Then, thank you, ma'am. Let me follow up very quickly. We're almost out of time, but Willie, I asked Willie. Somebody faxed and said that Willie Nelson smoked pot on the roof of the White House. Willie sort of answered that and said that if you were going to do that, that might be the place where you do it.
 
 [03:04:28] Merle Haggard:  
-I heard got that same story and I hope he did. I'm sure he did. I'll tell you what. I've got one White House story. We played for President Nixon and Pat Nixon's birthday, and they had guards at the bottom of the first floor going to the second floor where Lincoln's bedroom was. And Ron Ziegler was the press secretary at the time. I remember that. My press secretary was running around with a guy he was calling Housefly all evening during this cocktail party at the White House. When during the night they con these blue uniformed Marine officers go upstairs talking about my press secretary who was wanting to meet Ron Ziegler, but he didn't know he was anywhere around him. But he was with him, and he was calling him Housefly, and he's calling Ron Ziegler Housefly. He said, "Housefly, see if we can talk him into going up the stairs." They went upstairs and they laid down in Lincoln's bedroom, and this Lewis Talley friend of mine, dearie, said, "Well, he said I've done just about everything I think in life I want to do as I've laid in Lincoln's bedroom." He said, "Housefly, if I could just meet Ron Ziegler, my evening would be complete." And Ron Ziegler just raced over the bed, shook his hand, and he said, "Housefly,"
+I heard got that same story and I hope he did. I'm sure he did. I'll tell you what. I've got one White House story. We played for President Nixon and Pat Nixon's birthday, and they had guards at the bottom of the first floor going to the second floor where Lincoln's bedroom was. And Ron Ziegler was the press secretary at the time.
+
+[03:04:54] Art Bell:  
+I remember that.
+
+[03:04:55] Merle Haggard:  
+My press secretary was running around with a guy he was calling Horsefly all evening during this cocktail party at the White House. Well, during the night they conned these blue-uniformed Marine officers into letting them go upstairs talking about my press secretary who was wanting to meet Ron Ziegler, but he didn't know he was anywhere around him. But he was with him, and he was calling him Horsefly, and he's calling Ron Ziegler Horsefly. He said, "Horsefly, see if we can talk him into going up the stairs." They went upstairs and they laid down in Lincoln's bedroom, and this Lewis Talley friend of mine laid there. He said, "Well, he said I've done just about everything I think in life I want to do as I've laid in Lincoln's bedroom." He said, "Horsefly, if I could just meet Ron Ziegler, my evening would be complete." And Ron Ziegler just raced over the bed, shook his hand. He said, "Horsefly, Ron Ziegler."
 
 [03:06:01] Art Bell:  
-That's great, Merle. That's five hours. That's five hours. That's five hours. What a pleasure it's been.
+Well, that's great, Merle. That's five hours.
+
+[03:06:05] Merle Haggard:  
+That's five hours.
+
+[03:06:06] Art Bell:  
+That's five hours. What a pleasure it's been.
 
 [03:06:10] Merle Haggard:  
 It's been a great pleasure for me too, Art.

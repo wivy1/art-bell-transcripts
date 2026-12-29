@@ -1279,10 +1279,10 @@ In other words, that the nature of contrails has.
 Or altitude or.
 
 [01:15:56] Art Bell:  
-No, that would you agree that some contrails aren't just contrails?
+No, that would you agree that some contrails aren't, aren't just contrails?
 
 [01:16:04] Albert Taylor:  
-Yes. Yes.
+Yes. Yes. Yeah.
 
 [01:16:06] Art Bell:  
 You do you do agree?
@@ -2349,10 +2349,28 @@ But you made it you kind of made it sound that way because you said that it was 
 Is that the question? No, well, not from afar necessarily. More like they felt differently after the act, like as if someone else did it, even though they have the memories. Now, I'm not saying, and this is just the questions. It has nothing to do with my beliefs or what I share with them. These are just the questions that I've gotten. How they felt.
 
 [02:18:30] Art Bell:  
-All right, well, look, there's a million people who want to talk to you. Okay. I've got a line, you know, bank full of lines here, so I better do some of that. I could occupy your time all night long. First-time caller line. You're on the air with Albert Taylor. Hello.
+All right, well, look, there's a million people who want to talk to you.
+
+[02:18:33] Albert Taylor:  
+Okay.
+
+[02:18:33] Art Bell:  
+I've got a line, you know, bank full of lines here.
+
+[02:18:36] Albert Taylor:  
+Okay.
+
+[02:18:36] Art Bell:  
+So I better do some of that. I could occupy your time all night long. First-time caller line. You're on the air with Albert Taylor. Hello.
 
 [02:18:43] Caller 5:  
-Hello. I just had a question and a comment. Yep. Question: If you think that out-of-body experience is so great, and that you know existence on this earth on a physical body is negative, I answer
+Hello. I just had a question and a comment.
+
+[02:18:47] Art Bell:  
+Yep.
+
+[02:18:48] Caller 5:  
+Question: If you think that out-of-body experience is so great, and that you know existence on this earth on a physical body is negative, I answer
 
 [02:18:58] Albert Taylor:  
 That. But go on.
@@ -2670,10 +2688,19 @@ That I understand,
 Right?
 
 [02:36:36] Caller 7:  
-And I was so, I mean, you're very much aware of this, and, Art, I mean, you must have really felt quite an exhilarating physical sensation when you were up over Paris,
+And I was so, I mean, you're very much aware of this, and, Art, I mean, you must have really felt quite an exhilarating physical sensation when you were up over Paris, right?
 
 [02:36:47] Art Bell:  
-Right? Yes, yes. So absorbed into it that I really didn't pay attention to what was down below. I knew I was up there, right? Exactly. But it was far from the most important thing. I was just astounded.
+Yes, yes. So absorbed into it that I, I really didn't pay attention to what was down below. I knew I was up there.
+
+[02:36:55] Albert Taylor:  
+Right.
+
+[02:36:55] Caller 7:  
+Exactly.
+
+[02:36:55] Art Bell:  
+But it was, it was far from the most important thing. I was just astounded.
 
 [02:36:58] Albert Taylor:  
 Right. It's tough to be a scientist during the experience.
@@ -2805,10 +2832,10 @@ Hello.
 Yes, you're on the air.
 
 [02:41:48] Caller 9:  
-Hi, Art. Hello.
+Oh, hi, Art. Sorry about that.
 
-[02:41:50] Art Bell:  
-Where are you?
+[02:41:49] Art Bell:  
+Yes, hello. Where are you?
 
 [02:41:51] Caller 9:  
 I'm in Boston.

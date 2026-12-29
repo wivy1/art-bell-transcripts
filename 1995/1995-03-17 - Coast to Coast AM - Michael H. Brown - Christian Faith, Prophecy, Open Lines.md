@@ -2346,7 +2346,13 @@ So you all, as usual, with what I give you on the air, take it for what you will
 West of the Rockies, you're on the air.
 
 [03:03:40] Caller 30:  
-Hi, Art. Hello. From Everett.
+Hi, Art.
+
+[03:03:40] Art Bell:  
+Hello.
+
+[03:03:41] Caller 30:  
+From Everett.
 
 [03:03:42] Art Bell:  
 Yes, sir.
@@ -2407,8 +2413,10 @@ We'll have him on again. Thank you very much.
 
 Ah, don't start that. They're not ready to take catalog calls just yet. That'll be coming up soon. I will let you know about the catalog. Please, oh please, don't follow his advice right now.
 
+East of the Rockies, you're on the air. Hi.
+
 [03:05:17] Caller 31:  
-Hi. Yes, Art.
+Yes, Art.
 
 [03:05:19] Art Bell:  
 Yes, sir.

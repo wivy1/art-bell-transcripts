@@ -1401,7 +1401,19 @@ Well, those are words. Those are words. But the fact is-
 Maybe you think it's a fine line, but I don't. I- I think-
 
 [02:10:33] Art Bell:  
-Yes, sir, I do. I do. I do. I think that Pat should have put his actions where his words were. And say what? No, Larry, you can't just turn off and go straighten this out. You got to stay in here and be my co-chair. Yes, because to leave is to almost concede that there's a big problem, even if it's just with perception. It's concede there's a big problem, sir, and that's not good for Pat Buchanan. He should have been. He should have put his actions where his words were. I'm Art Bell. This is Coast to Coast AM.
+Yes, sir, I do. I do. I do. I think that Pat should have put his actions where his words were.
+
+[02:10:40] Caller 13 (Mark):  
+And say what? No, Larry, you can't-
+
+[02:10:42] Art Bell:  
+And then- no, and said-
+
+[02:10:42] Caller 13 (Mark):  
+take the time off and go straighten this out. You got to stay in here and be my co-chair and forget-
+
+[02:10:48] Art Bell:  
+Yes, because to leave is to almost concede that there's a big problem, even if it's just with perception. It's concede there's a big problem, sir, and that's not good for Pat Buchanan. He should have been. He should have put his actions where his words were. I'm Art Bell. This is Coast to Coast AM.
 
 [02:12:11] Art Bell:  
 Listen to this, Art. I'm surprised and disappointed at your reaction to the train wreck. You, of all people, should know by now that if the facts are not known, the news media will make some up. As far as I know, there's no evidence that proves the train wreck was sabotage. Only speculation. Well, no, it's not speculation. Actually, sir, it's my understanding the FBI has the train wreck location sealed off, and that the FBI is crawling all over it. So, I, you know, that's more than speculation. You seem to make be making a habit of conclusion jumping and flying off the handle. If that's what you want to do, try this. Maybe the Feds are using what is truly an accident to help justify the passing of another unneeded terrorist bill that'll further erode our constitutional protections. Oh God. As to the militia, don't paint with such a broad brush, or you'll damage your credibility. Not everyone who joins the militia or sympathizes with their fear of the federal government is a nutball or a right wing kook. When you make this mistake, you fall right in with what the left wing dominant media wants the American public to believe. 
@@ -1919,7 +1931,13 @@ It's not a tendency. It's just large population.
 I know. I know.
 
 [02:35:51] Caller 22 (Mike):  
-And there's a lot of stereotypes out there. I know. Believe that. Anyway, what does the word "consummate" mean to you just off the top of your head, in terms of an English meaning, not necessarily regarding marriage?
+And there's a lot of stereotypes out there.
+
+[02:35:53] Art Bell:  
+I know.
+
+[02:35:54] Caller 22 (Mike):  
+Believe that. Anyway, what does the word "consummate" mean to you just off the top of your head, in terms of an English meaning, not necessarily regarding marriage?
 
 [02:36:04] Art Bell:  
 To to seal to. That's the best I can come up with for the moment. To seal to to seal a bargain, to seal a relationship.

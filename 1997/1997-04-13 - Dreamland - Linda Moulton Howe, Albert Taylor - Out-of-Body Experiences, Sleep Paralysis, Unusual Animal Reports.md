@@ -985,10 +985,10 @@ Force in their body. But there's also no guarantee that simply because you've do
 Right. Right.
 
 [01:20:56] Art Bell:  
-Well,
+And-
 
 [01:20:56] Albert Taylor:  
-I don't. All I can say is, you know, I've heard that, but because I've done it hundreds of times, and I fear that I do not fear that at all. I don't even think about that. And I, you know, I was just in New York a week ago, and I had an out of body in New York in a hotel. Oh,
+Well, I don't. All I can say is, you know, I've heard that, but because I've done it hundreds of times, and I fear that I do not fear that at all. I don't even think about that. And I, you know, I was just in New York a week ago, and I had an out of body in New York in a hotel. Oh,
 
 [01:21:12] Art Bell:  
 You did?

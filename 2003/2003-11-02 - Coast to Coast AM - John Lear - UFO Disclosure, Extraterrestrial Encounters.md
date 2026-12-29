@@ -152,7 +152,13 @@ I believe Phil Klass is indeed alive. I think he is anyway. Listen, a lot of peo
 Yeah, I listened to it.
 
 [00:25:59] Art Bell:  
-Oh, you did. You heard it. Yeah. It might be really interesting to kind of get that period of time, you know, from you for all the new listeners. There are so many.
+Oh, you did. You heard it.
+
+[00:26:00] John Lear:  
+Yeah.
+
+[00:26:00] Art Bell:  
+It might be really interesting to kind of get that period of time, you know, from you for all the new listeners. There are so many.
 
 [00:26:12] John Lear:  
 I spent some time with Bob a month or so ago, I had an occasion to ferry an L-1011 from where it was painted in the south. The name of the airport escapes me, but we took it up to Roswell, and as you know, Roswell is a huge airport repository for old airplane, not old, well, yeah, old airplanes, old airliners. There must be 200 of them there, just every kind you can imagine: L-1011s, and 747s, and DC-10s, and DC-9s.

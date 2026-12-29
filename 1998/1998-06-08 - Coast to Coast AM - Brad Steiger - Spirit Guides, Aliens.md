@@ -1549,13 +1549,16 @@ Yeah, I'll bet you do. I'll bet you do.
 I'm like you know I'm 40 years.
 
 [02:13:20] Brad Steiger:  
-They don't go away. You know that you really make them go away.
+They don't go away, you know, unless you really make them go away.
 
 [02:13:23] Caller 9:  
 Right. You know I mean I'll be sitting and see I've been studying a lot in the Bible here lately or world politics. And I'll go to a lot of these Bible studies and everything, and be sitting there, and it's like, well, like for instance, this past Sunday at church, what I had been studying, what our pastor started talking about, everything, in our leaflet that was handed to us, as far as chapters and verses to be marked out to follow him, as far as what he was given, I had already been reading that, already had it marked out, and it was just like I was listening to the whole thing over again in my head.
 
 [02:14:00] Brad Steiger:  
-Well, as my minister wife would say, brother, you have a gift of the spirit. I hope so.
+Well, as my minister wife would say, brother, you have a gift of the spirit.
+
+[02:14:04] Caller 9:  
+I hope so.
 
 [02:14:06] Art Bell:  
 Thank you for the call.

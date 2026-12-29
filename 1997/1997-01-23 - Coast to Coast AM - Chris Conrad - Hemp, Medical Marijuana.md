@@ -1339,7 +1339,11 @@ Okay.
 [02:10:13] Caller 11:  
 And I have a question that centers on the on-site testing, and I was wondering if anybody's been developing anything similar to a breathalyzer for the law enforcement officials out there, because obviously, you know, if they do legalize marijuana, I think the first thing they need to do before they even do that is to come up with it with an on-site test because I personally don't want stoned people on the road with me.
 
-Right. Even though I agree that this should be legalized, I don't want them on the road with me. I don't want them working beside me. Another thing is too with the on-site testing, the company that I work for now, if I get hurt at work, the first thing I have to do is take a urine test.
+[02:10:34] Art Bell:  
+Right.
+
+[02:10:35] Caller 11:  
+Even though I, I agree that this should be legalized, I don't want them on the road with me. I don't want them working beside me. Another thing is too with the on-site testing, the company that I work for now, if I get hurt at work, the first thing I have to do is take a urine test.
 
 [02:10:52] Art Bell:  
 Mm-hmm.
@@ -1428,10 +1432,10 @@ I suppose then, if you have to spit out a seed, that's points off, huh?
 Right. Yeah.
 
 [02:21:22] Art Bell:  
-Wildcard line. You're on the air with Chris Conrad, huh?
+Wildcard line. You're on the air with Chris Conrad. Hi.
 
 [02:21:24] Caller 13:  
-Yeah, Chris, it's really nice hearing somebody telling more of the truth and honesty within the marijuana culture.
+Yeah, yeah, Chris, it's really nice hearing somebody telling more of the truth and honesty within the marijuana culture.
 
 [02:21:31] Chris Conrad:  
 Well, thank God for allowing me this opportunity.

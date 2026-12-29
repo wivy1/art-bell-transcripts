@@ -206,10 +206,16 @@ Do you think that animals worldwide are beginning to rebel, turn on their owners
 Absolutely. I told my girlfriend Kathy, who calls you frequently, that this year, starting this year, you would see that happening real frequently.
 
 [00:20:53] Art Bell:  
-Domestic pets, cats jumping on their owners' faces, dogs biting ankles and legs.
+Domestic pets, cats jumping on their owners' faces, dogs
 
-[00:21:00] Caller 4 (Tom):  
-Not only that, but farm animals, domesticated farm animals. I think you're going to see a lot of that.
+[00:20:56] Caller 4 (Tom):  
+Exactly.
+
+[00:20:56] Art Bell:  
+Biting ankles and legs.
+
+[00:20:58] Caller 4 (Tom):  
+Exactly. A lot of it. Not only that, but farm animals, domesticated farm animals. I think you're going to see a lot of that.
 
 [00:21:07] Art Bell:  
 There was a movie called The Day the Animals Attack.

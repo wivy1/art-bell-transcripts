@@ -218,7 +218,25 @@ Now listen to me. There's good news for you.
 Yeah.
 
 [00:34:37] Art Bell:  
-Recent medical discovery is, people who sleep too much die sooner. Sooner. That's right. And I want all my listeners to bear that in mind. Sleep too damn much, and you're going to die sooner. Listen to this show and live.
+Recent medical discovery is,
+
+[00:34:40] Caller 4 (Rita):  
+Oh yeah.
+
+[00:34:40] Art Bell:  
+people who sleep too much
+
+[00:34:42] Caller 4 (Rita):  
+Yeah.
+
+[00:34:42] Art Bell:  
+die sooner.
+
+[00:34:43] Caller 4 (Rita):  
+Sooner.
+
+[00:34:44] Art Bell:  
+That's right. And I want all my listeners to bear that in mind. Sleep too damn much, and you're going to die sooner. Listen to this show and live.
 
 [00:34:52] Caller 4 (Rita):  
 All right, then I'll live to be 150. The next thing is, I believe it was last night or maybe the night before, you were discussing that you had never seen any pictures. I guess you got one recently of the plane that hit the Pentagon.
@@ -418,7 +436,13 @@ Oh, it was at least 10 years ago.
 Thank you, Art.
 
 [00:51:28] Art Bell:  
-That's a long hiatus. Yes. So, 10 years ago, we're going to virtually begin at the beginning. You may have heard what I said, you know, at the top of the hour. I think it's the most important question for mankind, individual mankind, every man and woman on the face of the earth will want to know what's going to happen when their physical body expires, and it's not going to be very long. No matter how old or young you are, our stay here is very short indeed. And the options are, I don't know, eternal blackness, heaven, hell, and maybe a trip back. That's certainly one of the big possibilities, and that's what you're here to talk about, right?
+That's a long hiatus.
+
+[00:51:30] Brian L. Weiss:  
+Yes.
+
+[00:51:32] Art Bell:  
+So, 10 years ago, we're going to virtually begin at the beginning. You may have heard what I said, you know, at the top of the hour. I think it's the most important question for mankind, individual mankind, every man and woman on the face of the earth will want to know what's going to happen when their physical body expires, and it's not going to be very long. No matter how old or young you are, our stay here is very short indeed. And the options are, I don't know, eternal blackness, heaven, hell, and maybe a trip back. That's certainly one of the big possibilities, and that's what you're here to talk about, right?
 
 [00:52:08] Brian L. Weiss:  
 Exactly right. That's what I've been doing for the past 20 years, really, studying about people who have died and come back here, and accumulating evidence, accumulating data. But also, since I'm a psychiatrist, also working at the therapeutic level, watching them get rid of symptoms, feel better, remove obstacles and blocks to their inner peace, and get rid of anxiety, psychosomatic disorders, things like that. So two levels: one, the validation, but also at a healing level, it's very powerful.
@@ -1388,7 +1412,13 @@ There always is, and I do think though that we have. It's like in college where 
 All right, now let me try out a really sensitive one on you. It leads to this question inevitably. We have it is said it's argued, but probably about 10% of the population is homosexual. It's a natural question for you if perhaps we're not dealing with a male or a female that was the opposite sex in an immediate prior life or even some one further back, and simply, I mean, that's one of there are certain animal things deep within us. One of them is our sexuality, and it seems to me that's one of the things that would very easily, very likely, carry forward. Yes or no?
 
 [01:57:19] Brian L. Weiss:  
-Yes. Yes. Absolutely. Yes. Sometimes a recent lifetime has been an extremely powerful or pleasant one, in the opposite sex, and some of those characteristics are retained. Just the same way, a musical ability may be carried over in a young Mozart, right? He may be writing symphonies at age five.
+Yes. Yes.
+
+[01:57:20] Art Bell:  
+Yes?
+
+[01:57:20] Brian L. Weiss:  
+Absolutely. Yes. Sometimes a recent lifetime has been an extremely powerful or pleasant one, in the opposite sex, and some of those characteristics are retained. Just the same way, a musical ability may be carried over in a young Mozart, right? He may be writing symphonies at age five.
 
 [01:57:36] Art Bell:  
 Indeed.

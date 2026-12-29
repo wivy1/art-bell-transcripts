@@ -713,7 +713,13 @@ You don't. All right. It's over the hill from Area 51.
 Okay.
 
 [00:53:55] Art Bell:  
-It's an area they say doesn't exist. Of course. Now, up the street from me, not very far, we've got a VFW, and every morning at about four thirty or five, they got about five or six buses sitting there at the VFW, and plastered all over the side of each one of them is Area 51. Says it right there, Area 51, and all the people, you know, a lot of the people live here in Durham, yeah. Work at Area 51.
+It's an area they say doesn't exist. Of course. Now, up the street from me, not very far,
+
+[00:54:01] David Adair:  
+Okay.
+
+[00:54:01] Art Bell:  
+We've got a VFW, and every morning at about four thirty or five, they got about five or six buses sitting there at the VFW, and plastered all over the side of each one of them is Area 51. Says it right there, Area 51, and all the people, you know, a lot of the people live here in Durham, yeah. Work at Area 51.
 
 [00:54:24] David Adair:  
 Oh goodness!
@@ -752,7 +758,13 @@ Here we go. Remember, I was building all these rockets.
 Yes.
 
 [00:55:04] David Adair:  
-Okay. Well, the rockets were progressive. They kept getting bigger and bigger, faster and faster. Sure. So finally, the math and stuff I was using started changing one day with me, and I started designing a different type engine. I then really pushed all I could in the liquid fuel area. Solid propellant really wasn't was less practical than the liquid fuels in performance. So it's time to take a look at another engine. Well, there's a new there. At that time, there was several other alternative engines, but NASA would never even look at them. I don't know why. I guess because von Braun, he was such a good salesman, he sold the government on liquid fuel technology engines. But this engine I built for my rocket is an electromagnetic fusion containment engine. Whoa! What is that? Why is that? Best way to describe it is like a chunk of the sun inside a magnetic bottle. And at one end, you can punch a hole through it with a type of plasma beam that you can open up the orifice field. And when you do that, you have the power of the sun available at SI, which we call specific impulse.
+Okay. Well, the rockets were progressive. They kept getting bigger and bigger, faster and faster.
+
+[00:55:10] Art Bell:  
+Sure.
+
+[00:55:10] David Adair:  
+So finally, the math and stuff I was using started changing one day with me, and I started designing a different type engine. I then really pushed all I could in the liquid fuel area. Solid propellant really wasn't was less practical than the liquid fuels in performance. So it's time to take a look at another engine. Well, there's a new there. At that time, there was several other alternative engines, but NASA would never even look at them. I don't know why. I guess because von Braun, he was such a good salesman, he sold the government on liquid fuel technology engines. But this engine I built for my rocket is an electromagnetic fusion containment engine. Whoa! What is that? Why is that? Best way to describe it is like a chunk of the sun inside a magnetic bottle. And at one end, you can punch a hole through it with a type of plasma beam that you can open up the orifice field. And when you do that, you have the power of the sun available at SI, which we call specific impulse.
 
 [00:56:14] Art Bell:  
 You're getting ahead of me, David.
@@ -1268,7 +1280,13 @@ I don't care if it's sitting there broken; it's still an amazing thing to look a
 Yeah,
 
 [01:43:15] David Adair:  
-Now they look like a hurricane or tornado ripping through the alloy. Wow. And I'm going. It hit me right then. I went, "Oh God, it's not heat sensitive alloy. It's picking up something else. It is picking up mental waves. This engine is a symbiotic.
+Now they look like a hurricane or tornado ripping through the alloy.
+
+[01:43:20] Art Bell:  
+Wow.
+
+[01:43:21] David Adair:  
+And I'm going. It hit me right then. I went, "Oh God, it's not heat sensitive alloy. It's picking up something else. It is picking up mental waves. This engine is a symbiotic.
 
 [01:43:35] Art Bell:  
 It was responding to what you were thinking.
@@ -1865,7 +1883,13 @@ Well, I can't. I can't prove you right or wrong. That's for sure. But I don't kn
 I understand consumed.
 
 [02:28:29] David Adair:  
-And so it was like some kind of obsession, or I think a mental disorder myself. But it would not leave me alone. And even when I would want to do things like other things like everybody else, go play football or something like that, I just couldn't stop long enough to go do that. I'd be on the field, and I'd have to stop because I had to go back to the lab. It just would not leave me alone. And so the psychologist told me that that is not normal with sometimes you get gifted and early on in life, and it just consumes you like a fire. And you're so hot at that moment, it's like an athlete that trains; they're at their peak and they're capable of great things. And then when you're older and you go back to try to do it, you never quite reach that peak again at that moment in time. That's right. So I'm sitting there going, Oh God! You know, I thought, Oh, I hate to think I went through this and I can't do it again.
+And so it was like some kind of obsession, or I think a mental disorder myself. But it would not leave me alone. And even when I would want to do things like other things like everybody else, go play football or something like that, I just couldn't stop long enough to go do that. I'd be on the field, and I'd have to stop because I had to go back to the lab. It just would not leave me alone. And so the psychologist told me that that is not normal with sometimes you get gifted and early on in life, and it just consumes you like a fire. And you're so hot at that moment, it's like an athlete that trains; they're at their peak and they're capable of great things. And then when you're older and you go back to try to do it, you never quite reach that peak again at that moment in time.
+
+[02:29:22] Art Bell:  
+That's right.
+
+[02:29:23] David Adair:  
+So I'm sitting there going, Oh God! You know, I thought, Oh, I hate to think I went through this and I can't do it again.
 
 [02:29:28] Art Bell:  
 But obviously, you could go that far again.
@@ -2420,7 +2444,13 @@ All right, on Thursday, this coming Thursday, the twenty-first.
 Right.
 
 [03:00:11] David Adair:  
-I will be speaking to the Granada Forum, and there's a phone number you can call for information. It will be at 7:30 p.m. and the number is 818-385-4003. Got it. And they can call that. That's a information number that they can get.
+I will be speaking to the Granada Forum, and there's a phone number you can call for information. It will be at 7:30 p.m. and the number is 818-385-4003.
+
+[03:00:28] Art Bell:  
+Got it.
+
+[03:00:29] David Adair:  
+And they can call that. That's a information number that they can get.
 
 [03:00:34] Art Bell:  
 Are you going to be? Are you going to be essentially repeating the story you've been telling?

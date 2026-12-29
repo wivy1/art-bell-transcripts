@@ -2548,7 +2548,19 @@ Oh, they're delicious. Their Quarter Pounder is- nothing compares to it.
 But I, you know, I give her money to send in for me, and they send me this stuff. I say, oh, I have time to read it, but to advocate burning down McDonald's, that kind of thing.
 
 [02:28:33] Art Bell:  
-Yeah, I know that's terrible. That's absolutely terrible. I agree with you, sir. All right, so there's somebody who gives to your organization because he opposes cruelty. All right.
+Yeah, I know that's terrible. That's absolutely terrible. I agree with you, sir. All right, so there's somebody, see, who gives to your organization
+
+[02:28:40] Bruce Friedrich:  
+Mm-hmm.
+
+[02:28:41] Art Bell:  
+because he opposes cruelty.
+
+[02:28:44] Bruce Friedrich:  
+I think we-
+
+[02:28:44] Art Bell:  
+All right.
 
 [02:28:44] Bruce Friedrich:  
 I think we should look and see where the violence is really being done. If a McDonald's burns down and no one is hurt, who is harmed by that?

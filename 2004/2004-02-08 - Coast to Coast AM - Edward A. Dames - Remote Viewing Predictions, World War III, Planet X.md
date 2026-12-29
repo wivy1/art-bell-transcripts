@@ -1997,10 +1997,16 @@ Yeah. Oh, that's a superb, superb question, Ed. You said that the harvesting of 
 Right.
 
 [02:20:48] Art Bell:  
-Do animals have souls? Have you ever looked?
+Do animals have souls?
 
-[02:20:51] Edward A. Dames:  
-They don't. Yes. They don't. Except with a few exceptions, they have something like one. That- let's see, if you can think of, let's say,
+[02:20:50] Edward A. Dames:  
+No.
+
+[02:20:50] Art Bell:  
+Have you ever looked? They don't?
+
+[02:20:52] Edward A. Dames:  
+Yes. They don't. Except with a few exceptions, they have something like one. That- let's see, if you can think of, let's say,
 
 [02:21:00] Art Bell:  
 I don't know if I believe that.

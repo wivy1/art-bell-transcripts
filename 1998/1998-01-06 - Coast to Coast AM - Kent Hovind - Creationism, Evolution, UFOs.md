@@ -1034,10 +1034,10 @@ I'm in Akron, Ohio. This is Matthew.
 Matthew, hi.
 
 [01:16:28] Caller 1 (Matthew):  
-Hi. Well, actually, as far as inbreeding goes, you just tackled my first question. My second question is: He seems to say that the Bible is almost flawless; it's truth.
+Hi. Well, actually, as far as inbreeding goes, you just tackled my first question. My second question is: He seems to say that the Bible is almost flawless; it's truth. But what I'm saying is-
 
-[01:16:39] Kent Hovind:  
-I believe it's flawless, yes, sir.
+[01:16:40] Kent Hovind:  
+I believe the Bible is flawless, yes, sir.
 
 [01:16:42] Caller 1 (Matthew):  
 The Bible isn't God's word so much as it is God's ideas through man's words. Wouldn't that be inherently fallible?

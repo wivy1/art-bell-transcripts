@@ -110,7 +110,13 @@ And we're going to have him on again soon, anyway. All right?
 Hey, I got a question.
 
 [00:22:36] Art Bell:  
-Yes. Real quick. Yes.
+Yes.
+
+[00:22:36] Caller 1:  
+Real quick.
+
+[00:22:37] Art Bell:  
+Yes.
 
 [00:22:37] Caller 1:  
 Out of all the stem people, what percentage do you think are blonde?
@@ -326,7 +332,13 @@ All right.
 And I was wondering if you knew if on the lower bands on the HF bands, if there was any real disturbances from that big disturbance I guess a month ago.
 
 [00:39:41] Art Bell:  
-A month ago. Yeah, well, no, there was a flare that we had a few days ago that flat closed the bands.
+A month ago.
+
+[00:39:42] Caller 4:  
+Yeah, well, no-
+
+[00:39:42] Art Bell:  
+Well, there, there was a flare that we had a few days ago that flat closed the bands.
 
 [00:39:48] Caller 4:  
 Yeah.

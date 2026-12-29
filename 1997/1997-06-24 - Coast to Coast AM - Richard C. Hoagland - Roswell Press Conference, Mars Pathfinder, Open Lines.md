@@ -1037,7 +1037,7 @@ All right, Art.
 Thank you. See you later. As a matter of fact, here let me read you this. Hello, Art. Perhaps we saw the same object on Memorial Day that you did. My husband and I stopped in Mesquite on our way back from a camping trip. There was a hot rod show and we stopped there. A group of people were pointing skyward, so we looked. We saw two contrails, the same ones you described. Then we spotted the white glowing round orb. It seemed to be very high, higher even than the airliner. It was not an airliner, by the way. I could resolve it was a military jet. It remained stationary for the time we watched, two or three minutes. Then we continued on to Las Vegas. That was the night. I was startled to hear you describe what you and your wife had seen. The time we saw it was after lunch, about two p.m. perhaps. But I don't look at my watch much on holidays. Now it's a little scary to look up at the sky, half expecting to see it again, half in fear of it. But we will keep looking. Thanks for your show and all your varied guests, Fran. P.S. It appeared, she says, to be have been directly above us in Mesquite, so that sounds like she saw exactly what we saw. A first-time caller line, you're on the air. Hi.
 
 [01:25:05] Caller 13 (Phil):  
-Hey, Art. It's Phil from Auburn Hills, Michigan.
+Hey, Art. It's Phil from Auburn Hills, Michigan. How you doing?
 
 [01:25:08] Art Bell:  
 Yes, sir. I'm fine.
@@ -1172,7 +1172,25 @@ Well, what do you think?
 I believe that there's two conclusions you can come to. The government is not that dumb to make this big of a mistake. I don't believe they are because they've kept so many good secrets. And what doesn't make sense to me is we found out about the U-2 spy plane and the stealth fighter and the stealth bomber about approximately 20 years after they were developed, approximately correct.
 
 [01:36:09] Art Bell:  
-They keep secrets all the time. I don't know what that colonel was talking about. Right, right, right. From the development of the atom bomb to the feeding of plutonium to pregnant women and children, all the rest-they've kept all kinds of secrets. So I, you know, they're crazy.
+They keep secrets all the time. I don't know what that colonel was talking about.
+
+[01:36:13] Caller 15 (John):  
+Right, right, right.
+
+[01:36:14] Art Bell:  
+From the atom-
+
+[01:36:14] Caller 15 (John):  
+I believe-
+
+[01:36:15] Art Bell:  
+The development of the atom bomb
+
+[01:36:16] Caller 15 (John):  
+Right, right.
+
+[01:36:16] Art Bell:  
+To the feeding of plutonium to pregnant women and children, all the rest-they've kept all kinds of secrets. So I, you know, they're crazy.
 
 [01:36:24] Caller 15 (John):  
 I believe those planes were more relevant than a dummy and a hot air balloon or whatever a weather balloon, right? I believe they're more relevant. So I know something is not right about that. I believe that they are trying to cover up the truth. Which is, I believe the truth is it was a crashed UFO.
@@ -2532,7 +2550,19 @@ Byrd?
 Byrd. Harley Byrd claims to be a relative of Admiral Byrd. Kind of a strange cat. Then there was there were a couple of other people who did underground bases and tunnels. So I'm not exactly sure who you're talking about.
 
 [02:39:52] Caller 33:  
-Yeah, I don't know. It was a couple years ago. My friend wanted me to ask, but it was something else. But I forgot to do it, so I forgot what it was about. So. All right. Thanks a lot, man.
+Yeah, I don't know. It was a couple years ago. My friend wanted me to ask.
+
+[02:39:55] Art Bell:  
+Uh-huh.
+
+[02:39:55] Caller 33:  
+But there was something else, but I forgot to do it, so I forgot what it was about. So.
+
+[02:39:59] Art Bell:  
+All right.
+
+[02:39:59] Caller 33:  
+All right. Thanks a lot, man.
 
 [02:40:01] Art Bell:  
 Right. Thank you. See you later. And glad you got to see that news conference. First-time caller line. You're on the air. Hi.

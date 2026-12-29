@@ -199,7 +199,13 @@ It was very unlikely, and I was willing to take that risk.
 People won't understand what short spaced is, but basically, there would be an interference problem.
 
 [00:10:44] Rodger Skinner:  
-Correct. Yeah. Okay. I had no way of knowing that the FCC was going to award another channel for digital television to every single full power TV station in the nation, and these channels would be taken whether, regardless of whether there was a low power TV operating on there or not.
+Correct.
+
+[00:10:45] Art Bell:  
+Yeah.
+
+[00:10:46] Rodger Skinner:  
+Okay. I had no way of knowing that the FCC was going to award another channel for digital television to every single full power TV station in the nation, and these channels would be taken whether, regardless of whether there was a low power TV operating on there or not.
 
 [00:11:06] Art Bell:  
 Now you know what? I'm not even sure that's constitutional. I know they're doing it, and they're doing it, but I don't. I can't see how existing licensees are granted additional bandwidth without a public opportunity to have people compete. Now that'll get me in trouble,
@@ -1304,10 +1310,16 @@ Right. Well, I wanted to ask you real fast. Isn't 25 watts on AM the legal limit
 Hell no.
 
 [01:00:38] Caller 11 (Super Dave):  
-No. No.
+Hmm.
 
 [01:00:39] Art Bell:  
-It's 100 milliwatts.
+No.
+
+[01:00:39] Caller 11 (Super Dave):  
+You know-
+
+[01:00:39] Art Bell:  
+No, it's a hundred milliwatts.
 
 [01:00:41] Caller 11 (Super Dave):  
 I get a lot of those little catalogs out of the back of you know the Popular Communications and Popular Electronics magazines, you know, and you look at a lot of those little clandestine catalogs, and I get a bunch of them in the mail, and they were offering a 25 watt built ready to go
@@ -2370,7 +2382,13 @@ They've closed down field offices all over the country. I don't see how they cou
 Did you see a movie called Pump Up the Volume?
 
 [01:53:24] Pat Murphy:  
-Oh, sure. All right, every every broadcaster in America's seen it.
+Oh, sure.
+
+[01:53:25] Art Bell:  
+All right.
+
+[01:53:25] Pat Murphy:  
+Every every broadcaster in America's seen it.
 
 [01:53:28] Art Bell:  
 All right. Well, look, a lot of what went on with that movie and that pirate broadcasting there would make Howard Stern look like an angel.

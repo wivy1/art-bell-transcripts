@@ -812,7 +812,13 @@ I've got it. I've got it.
 Hockey puck.
 
 [01:02:59] Art Bell:  
-I've got it. Yeah.
+I've got it.
+
+[01:02:59] Cody Lundin:  
+Yeah.
+
+[01:03:00] Art Bell:  
+Yeah.
 
 [01:03:00] Cody Lundin:  
 And then they called a third time and asked me to lie to millions of people to cover their you know what.
