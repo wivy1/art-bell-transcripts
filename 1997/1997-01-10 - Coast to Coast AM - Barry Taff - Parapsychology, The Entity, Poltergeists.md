@@ -607,7 +607,7 @@ Correct.
 All right, she's sitting on her bed, and there are obviously a number of photographers in the room.
 
 [01:02:50] Barry Taff:  
-Right.
+Right. Mm-hmm.
 
 [01:02:54] Art Bell:  
 That is the real woman. That is the-
@@ -834,7 +834,13 @@ Gotcha.
 And we, you know, looked. What's that? He yelled and didn't know what that was. The first night, there was also some viscous liquid dripping out of her cupboard, oozing out of her cupboard, and it smelled very strange. It was like a yellowish, viscous liquid, yellowish orange. And we put it into a sample bag. We later had it analyzed. It turned out to be human blood plasma.
 
 [01:16:15] Art Bell:  
-Human blood plasma coming out of a-
+Human blood plasma.
+
+[01:16:17] Barry Taff:  
+Blood.
+
+[01:16:18] Art Bell:  
+Coming out of a-
 
 [01:16:19] Barry Taff:  
 Out of a cupboard.

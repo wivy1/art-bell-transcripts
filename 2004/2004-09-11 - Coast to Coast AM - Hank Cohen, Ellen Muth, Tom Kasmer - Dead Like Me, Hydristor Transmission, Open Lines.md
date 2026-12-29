@@ -47,13 +47,19 @@ Well, in this case, it certainly is.
 Yeah.
 
 [00:04:38] Art Bell:  
-No,
+Uh-
 
-[00:04:39] Hank Cohen:  
-I mean on the show.
+[00:04:38] Hank Cohen:  
+Well, no, I mean on the show.
 
 [00:04:40] Art Bell:  
-Sure. No, absolutely. Absolutely, Ellen. Describe your character. If I were to have to describe you, I'd say sort of a pouty, reluctantly rebellious reaper.
+Sure.
+
+[00:04:40] Hank Cohen:  
+Yeah.
+
+[00:04:40] Art Bell:  
+No, absolutely. Absolutely, Ellen. Describe your character. If I were to have to describe you, I'd say sort of a pouty, reluctantly rebellious reaper.
 
 [00:04:54] Ellen Muth:  
 I only have pouty lips. That's what I've been told. So it's interesting that question you just asked, Hank, because it really can't be described in one or two categories. You know, it's not a science fiction, but it's not a comedy, and it's not a drama. It's kind of everything combined, and my character starts out as being very, you know, depressed and has problems with authority. And this season, season two, she's changed a lot for the better and come to terms with, you know, her sexuality and who she is. And she's just she keeps on growing, which is odd for a grim reaper because most of the time, you know, they stop growing and they just stay where they were when they died. But George really is growing.
@@ -302,7 +308,13 @@ Only because people have asked me so much, and I was trying to figure out what's
 Do you think most families in America are dysfunctional?
 
 [00:17:49] Ellen Muth:  
-Dysfunctional? Oh, absolutely. I think I'm ashamed to say that, but it seems as though everyone I know has some kind of dysfunctional family, you know, obstacles that are, you know, basically things that you think you may be able to fix, but you really can't because once your parents get set, you know, they're set in their ways. And like my dad is 64 years old, there's no way I'm going to change him. And if we want to be dysfunctional, then that's the way it is. And I honestly believe, from all the people I've met with all my traveling and everything, everyone has a dysfunctional family.
+Dysfunctional? Oh, absolutely. I think-
+
+[00:17:50] Art Bell:  
+Yeah, so do I.
+
+[00:17:51] Ellen Muth:  
+I'm ashamed to say that, but it seems as though everyone I know has some kind of dysfunctional family, you know, obstacles that are, you know, basically things that you think you may be able to fix, but you really can't because once your parents get set, you know, they're set in their ways. And like my dad is 64 years old, there's no way I'm going to change him. And if we want to be dysfunctional, then that's the way it is. And I honestly believe, from all the people I've met with all my traveling and everything, everyone has a dysfunctional family.
 
 [00:18:32] Art Bell:  
 Your mom in the show is so dysfunctional. She is the most generally unhappy woman-
@@ -1561,7 +1573,13 @@ Now all of a sudden they find a signal coming from that frequency.
 Yep.
 
 [01:33:37] Caller 7 (Steve):  
-And they start somebody releases the information about it, and suddenly they're making excuses as to why this signal can't be extraterrestrial? I know,
+And they start somebody releases the information about it, and suddenly they're making excuses as to why this signal can't be extraterrestrial?
+
+[01:33:47] Art Bell:  
+I know.
+
+[01:33:48] Caller 7 (Steve):  
+Now-
 
 [01:33:48] Art Bell:  
 I know. I've been reading every word.

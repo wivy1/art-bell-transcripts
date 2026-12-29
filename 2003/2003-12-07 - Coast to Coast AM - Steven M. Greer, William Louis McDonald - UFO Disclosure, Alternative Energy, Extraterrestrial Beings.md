@@ -761,13 +761,19 @@ Absolutely, because, Art, you can only clone so many stem cells. You keep having
 Well, we're not all getting abducted. But even people who suggest that as many as say 10% of the population are being abducted are making an awfully big claim.
 
 [01:23:22] William Louis McDonald:  
-And that's people from every population, every city, every country in the world.
+And that's people from every population, every city,
 
-[01:23:28] Art Bell:  
+[01:23:26] Art Bell:  
 Right.
 
+[01:23:26] William Louis McDonald:  
+every country in the world.
+
+[01:23:28] Art Bell:  
+Right. Right.
+
 [01:23:29] William Louis McDonald:  
-Right. And that's what I mean by everybody. It's not just happening down in Mexico and Malaysia and Brazil, which is where I go if I wanted to abduct people. And I'll tell you why in a minute. They're taking them from everywhere, and there has to be a reason why. And one of the reasons why is because fresh materials taken from subjects that reproduce sexually are far more viable, far more adaptable, and are far stronger in whatever manufacturing uses that they're being used in.
+And that's what I mean by everybody. It's not just happening down in Mexico and Malaysia and Brazil, which is where I go if I wanted to abduct people. And I'll tell you why in a minute. They're taking them from everywhere, and there has to be a reason why. And one of the reasons why is because fresh materials taken from subjects that reproduce sexually are far more viable, far more adaptable, and are far stronger in whatever manufacturing uses that they're being used in.
 
 [01:23:56] Art Bell:  
 Bill, I will say this: of the abductees that I've talked to, and that would be many now over the years, when you really push them to the wall with regard to questions about sexual encounters or experimentation in that area being done on them, almost universally you get a yes. Almost universally you get a yes. A lot of people don't like talk about it or admit it, but generally when you dig in these interviews, you get a yes. So whatever is going on is definitely reproductively oriented.

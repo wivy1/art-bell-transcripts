@@ -51,7 +51,13 @@ Right.
 So a radio signal would take roughly 1,500 light years to get here.
 
 [00:10:17] Jim Elvidge:  
-Right. Yeah. Yeah. My guess is that they're not going to find something, but of course, they you know it's always possible there could be another Wow signal associated with this, and if there is, that's incredibly significant.
+Right.
+
+[00:10:18] Art Bell:  
+Yeah.
+
+[00:10:18] Jim Elvidge:  
+Yeah. My guess is that they're not going to find something, but of course, they you know it's always possible there could be another Wow signal associated with this, and if there is, that's incredibly significant.
 
 [00:10:30] Art Bell:  
 If there is, we'd be having a very different conversation. But even the one we're going to have, in my view, and you and I are going to differ on a few things, perhaps, is going to be an interesting one, no matter what. Now,

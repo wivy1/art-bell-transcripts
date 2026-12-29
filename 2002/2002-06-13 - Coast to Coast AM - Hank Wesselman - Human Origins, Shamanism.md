@@ -1214,7 +1214,11 @@ Yeah, nice mom!
 [01:09:26] Hank Wesselman:  
 Yeah.
 
-The Yoruba, you know, the Yoruba, Art, were very interesting because it's from those people that all the New World spiritist traditions like Voodoo, and Candomblé, and Macumba, and Umbanda, and Santeria-they they all come from Nigeria.
+[01:09:27] Art Bell:  
+You hear-
+
+[01:09:27] Hank Wesselman:  
+The Yorubas, you know, the Yorubas, Art, were very interesting because it's from those people that all the New World spiritist traditions like Voodoo, and Candomblé, and Macumba, and Umbanda, and Santeria-they they all come from Nigeria.
 
 [01:09:44] Art Bell:  
 Well, short of Santeria and Voodoo, you've lost me. I don't know about the others.

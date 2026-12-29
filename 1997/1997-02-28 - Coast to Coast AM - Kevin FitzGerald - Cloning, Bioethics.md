@@ -669,11 +669,17 @@ Yes.
 [01:17:41] Kevin FitzGerald:  
 Once they are born, they are no longer on the mother's system to sustain them, so that they are not allowed; they cannot continue to live for long. So, those are incredible tragedies.
 
-[01:17:57] Art Bell:  
-Yes. Yes, but if we could produce a tragedy of that sort, then we would, of course, have, a giant moral dilemma, but we would also have organs that could be taken when needed from-you don't want to say a soulless being, but I guess a. This is this gets very hard. Right,
+[01:17:55] Art Bell:  
+Yes. Yes, but if we could produce a tragedy of that sort-
 
-[01:18:22] Kevin FitzGerald:  
-Right.
+[01:18:01] Kevin FitzGerald:  
+Uh-huh.
+
+[01:18:02] Art Bell:  
+Um, then we would, of course, have, I, we'd have a giant moral dilemma, but we would also have organs that could be taken when needed from-you don't want to say a soulless being, but I guess a. This is this gets very hard.
+
+[01:18:21] Kevin FitzGerald:  
+Right, right.
 
 [01:18:23] Art Bell:  
 But I know that you know where I'm trying to go.

@@ -93,9 +93,11 @@ Correct.
 [00:25:02] Caller 1 (Pete):  
 Yeah.
 
+[00:25:03] Art Bell:  
 Yep.
 
-It's pretty neat.
+[00:25:03] Caller 1 (Pete):  
+So it's pretty neat.
 
 [00:25:04] Art Bell:  
 All right, thank you. HAARP though is not really over-the-horizon radar. HAARP is an actual attempt to influence the nature of the ionosphere, A, and B, to look for underground caverns and bases. Very, very interesting, and so HAARP and the Woodpecker are not exactly the same thing. They both, however, throw and will throw large amounts of RF at the ionosphere. West of the Rockies, you're on the air.
@@ -1063,12 +1065,14 @@ Good morning, hi. How are you doing?
 Okay.
 
 [01:10:51] Caller 16:  
-The air phone line- they're all busy. It's really hard to get through.
+Your phone lines, they're so busy. It's really hard to get through.
 
 [01:10:54] Art Bell:  
 Well, I'm glad you made it. What's on your mind?
 
-[01:10:56] Caller 16:  
+[01:10:55] Caller 16:  
+Yeah, me too.
+
 Your show is definitely the art of Bell.
 
 [01:10:59] Art Bell:  
@@ -1481,10 +1485,10 @@ Call from San Diego.
 Yes, sir.
 
 [01:24:08] Caller 21:  
-About this, David Kessler's latest statement on drugs.
+About this, David Kessler's latest statement.
 
 [01:24:11] Art Bell:  
-Yeah.
+On drugs, yeah.
 
 [01:24:12] Caller 21:  
 Yeah. It seems to me that that's a pretty broad statement or a pretty broad definition.
@@ -2493,10 +2497,10 @@ I mean,
 Do you know what I'm saying about when the hurricane's way out there? We're getting too careful about everything in this country. Can't play with dynamite anymore. Can't go out into water. Just-
 
 [02:11:32] Caller 34 (Patriot Mark):  
-Yeah. Well, in the old days, we didn't have much warning, so it just sort of hit. Yeah,
+Yeah. Well, in the old days, we didn't have much warning, so it just sort of hit.
 
 [02:11:36] Art Bell:  
-That's right.
+Yeah, that's right.
 
 [02:11:36] Caller 34 (Patriot Mark):  
 You run for the hills.
@@ -2505,7 +2509,13 @@ You run for the hills.
 Yep, yep.
 
 [02:11:39] Caller 34 (Patriot Mark):  
-On the point I wanted to bring up about how The Citadel and the different institutions we've seen come under attack in this country, it seems like they're all from our old, our Western civilization, that the Constitution, you know, you name it. And what you were saying earlier, how you felt that the international coming together, the global economy, which we've all seen come together, is inevitable. Yes.
+On the point I wanted to bring up about how The Citadel and the different institutions we've seen come under attack in this country, it seems like they're all from our old, our Western civilization, that the Constitution, you know, you name it. And what you were saying earlier, how you felt that the international coming together, the global economy, which we've all seen come together, is-
+
+[02:12:05] Art Bell:  
+Yes.
+
+[02:12:05] Caller 34 (Patriot Mark):  
+Is inevitable.
 
 [02:12:06] Art Bell:  
 Yes.

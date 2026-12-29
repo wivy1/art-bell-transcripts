@@ -2040,7 +2040,10 @@ Yeah. Oh, yes.
 And I listened to it until the radio, until his radio had cut out, and then I never heard anything more about that. And
 
 [02:40:56] Art Bell:  
-There's nothing more to hear. I mean, it's not like you can pick up a telephone and call Area 51. You see.
+There's nothing more to hear. I mean, it's not like you can pick up a telephone and call Area 51, you see.
+
+[02:41:00] Caller 22:  
+Yeah.
 
 [02:41:01] Caller 22:  
 Yeah, because it was just the concern in your voice when you were trying to get him to not do what he was doing, and then when the radio cut out.
@@ -2523,16 +2526,40 @@ No, but as a matter of fact, no.
 Actually, President Clinton is right about that. We are going to all have to ultimately get along.
 
 [02:53:16] Caller 30:  
-No, we don't.
+No, we don't. That's the problem.
 
 [02:53:17] Art Bell:  
 Yes, we do.
 
 [02:53:18] Caller 30:  
-The Germans don't. The British, the French don't. You see, they have race problems. They have big race problems in Germany. They having big race problems. Oh, there's race problems all over the world. That's right.
+The Germans don't. The British, the French don't. You see, they have race problems.
+
+[02:53:21] Art Bell:  
+What are you talking about?
+
+[02:53:22] Caller 30:  
+Well, they have big race problems in Germany. They having big race problems also in Britain.
+
+[02:53:26] Art Bell:  
+Oh, there's race problems all over the world!
+
+[02:53:27] Caller 30:  
+There- That's right. And-
 
 [02:53:28] Art Bell:  
-And ultimately, we're all going to have to get along. And when we finally get our consciousnesses raised enough, right? Maybe we will.
+And ultimately, we're all going to have to get along.
+
+[02:53:32] Caller 30:  
+Ultimately-
+
+[02:53:32] Art Bell:  
+And when we finally get our consciousnesses raised enough-
+
+[02:53:37] Caller 30:  
+Right.
+
+[02:53:38] Art Bell:  
+Maybe we will.
 
 [02:53:40] Caller 30:  
 Well, sir, let me just say this one thing. You know, I like your show and I listen to it a lot. You know, and you're married to a Puerto Rican Filipina, and I've seen her. She's a nice looking lady, and you know, you believe and everybody's going to go gray, and I don't.

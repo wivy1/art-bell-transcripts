@@ -104,7 +104,13 @@ Well, that is exactly how it happens. Then when I went into the Air Force specif
 Yes, it does.
 
 [00:11:30] Art Bell:  
-So anyway, security for seven years, and where'd you serve? Korea, you said, and
+So anyway, security for seven years-
+
+[00:11:33] Dan Sherman:  
+Mm-hmm.
+
+[00:11:34] Art Bell:  
+And where'd you serve? Korea, you said, and
 
 [00:11:37] Dan Sherman:  
 I was in Korea twice. I was in Montana, North Dakota, Nebraska. I was kind of in Holland, so I kind of went everywhere.
@@ -956,7 +962,7 @@ Did you publish part of that?
 No, I haven't published my DD two fourteen.
 
 [01:10:23] Art Bell:  
-Publish. All right.
+Didn't publish. All right.
 
 [01:10:26] Dan Sherman:  
 But it's but you're right. It is anybody can pick it up and also the reason why I got out, I mentioned the abduction scenario. Is that is what precipitated me trying to get out of the military. I tried to get out the through what I call my unclassified, so to speak, chain of command, and my career field, my electronic intelligence career field was very short manned, and of course I couldn't get out. They had a shortage or a critical.
@@ -1001,7 +1007,19 @@ Well, it's in my DD two fourteen, so -
 Did you make something up?
 
 [01:13:47] Dan Sherman:  
-That I can't discuss. All right. I'm sorry. I'm sorry if I'm being a little bit evasive, but yeah, and again, it's because of well, in this particular case, it has nothing to do with classification; it has to do with legal matters.
+That I can't discuss.
+
+[01:13:55] Art Bell:  
+All right.
+
+[01:13:56] Dan Sherman:  
+I'm sorry. I'm sorry if I'm being a little bit, uh, um-
+
+[01:14:00] Art Bell:  
+Evasive?
+
+[01:14:01] Dan Sherman:  
+Here, but yeah, and again, it's because of well, in this particular case, it has nothing to do with classification; it has to do with legal matters.
 
 [01:14:13] Art Bell:  
 Okay. So you got out. Prior your prior to your getting out. Other than abduction information, you mentioned something in here about Earth change information, that kind of thing. What did you? What was that about?
@@ -1532,7 +1550,7 @@ Or couldn't talk anymore.
 You know, I constantly, every single day, think of that. I really do, and my wife thinks about it even more. But I don't think that that should be something that stops me from coming out because, and this goes back to a little bit what I was saying earlier. I'm I think I'm the first person that has actually gotten out of the military and Preserve Destiny. So I'm probably the first opportunity that anybody has had to speak of it, you know, not being communicate or not being in the military anymore.
 
 [01:53:35] Art Bell:  
-How much of the story that you have told this morning? No, let me rephrase that. How much are you on? What percentage of the story are you unable to tell?
+How much of the story that you have told this morning? No, let me rephrase that. How much are you una- What percentage of the story are you unable to tell?
 
 [01:53:49] Dan Sherman:  
 Well, actually, the stuff that relates to the story or to the gray aspect of it, it's not much. I mean, because the black projects that I worked with had nothing to do with the gray projects, nothing, absolutely no correlation whatsoever. And in actuality, there were people working around me.

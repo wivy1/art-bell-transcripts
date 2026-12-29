@@ -302,13 +302,13 @@ Okay. Well I'm going to preface this with a reversal I found on Al Gore on Monda
 That is why I'm pleased to announce here today that President Clinton and I are proposing, as part of his initiative on race, the largest single increase in the enforcement of our civil rights laws in nearly two decades.
 
 [00:17:46] David John Oates:  
-And where he says all is about the proposal here, and President Clinton are making backwards, he says his awful pride. I don't deserve it. Enough for pride, and enough deserved it. And again, for pride, and enough what for? His awful pride. I don't deserve it. Yep.
+And where he says all is about the proposal here, and President Clinton are making backwards, he says his awful pride. I don't deserve it. Enough for pride, and enough deserved it. And again, for pride, and enough what for? There we go. I just-
 
-[00:18:03] Art Bell:  
-There is some anger there.
+[00:18:04] Art Bell:  
+His awful pride. I don't deserve it.
 
-[00:18:09] David John Oates:  
-There's obviously some deep resentments. I mean, it speaks for itself. And some of his reversals that I'm about to play leave a lot to be desired, quite frankly.
+[00:18:06] David John Oates:  
+Yep. There is some anger there. There's obviously some deep resentments. I mean, it speaks for itself. And some of his reversals that I'm about to play leave a lot to be desired, quite frankly.
 
 [00:18:22] Art Bell:  
 All right.

@@ -570,10 +570,10 @@ I know two colleagues who are-you've seen them on TV. They both use remote viewi
 And of course, the lotto-I suppose picking lotto numbers. Now, Ed Dames-you know that name?
 
 [01:04:23] Laurie Nadel:  
-Yes.
+Yes. Yes.
 
 [01:04:24] Art Bell:  
-Yes. He claims that he can pick lotto numbers, and he claims to have proof of that on his website. I don't know.
+He claims that he can pick lotto numbers, and he claims to have proof of that on his website. I don't know.
 
 [01:04:30] Laurie Nadel:  
 I don't know. I did have a class in New York a number of years ago, and it was a class in opening up your intuition as a natural mental ability, as one of the many different intelligences that we have available to us. And one of my students dreamt the lotto number after one of the classes, and it was only missing one final number, but he did win a few thousand dollars. So it is possible.

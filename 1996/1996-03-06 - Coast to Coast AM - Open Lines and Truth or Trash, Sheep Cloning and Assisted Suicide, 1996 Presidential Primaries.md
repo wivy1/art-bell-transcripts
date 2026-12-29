@@ -67,7 +67,7 @@ Yeah, it just seems like the entire Ring of Fire is living up to its name, Ring 
 It is. Sure, it is.
 
 [00:29:52] Caller 2:  
-Yeah, and I'm here in Marysville, California, and according to Gordon-Michael Scallion's map, that put us in the need of a boat.
+Yeah. Yeah, and I'm here in Marysville, California, and according to Gordon-Michael Scallion's map, that put us in the need of a boat.
 
 [00:30:00] Art Bell:  
 Well, you know, remember those concrete boats people used to build in their front lawns?
@@ -268,7 +268,13 @@ Neil Young?
 Yeah, he came out with an album in '69 called I think it was After the Gold Rush.
 
 [00:36:07] Art Bell:  
-Why would that qualify him to be? Well, because the song it was the same song After the Gold Rush on the album talks about silver spaceships. Yeah.
+Why would that qualify him to be-
+
+[00:36:09] Caller 5:  
+Well, because the song, it was the same song After the Gold Rush on the album, talks about silver spaceships.
+
+[00:36:19] Art Bell:  
+Yeah?
 
 [00:36:19] Caller 5:  
 All in a dream.

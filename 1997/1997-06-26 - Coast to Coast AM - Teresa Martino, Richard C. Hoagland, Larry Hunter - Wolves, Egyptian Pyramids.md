@@ -215,10 +215,16 @@ Yeah, I did about six years ago. This is an animal that came from a rescue cente
 Why not?
 
 [00:14:05] Teresa Martino:  
-Well, because I think that if unless you've been out in the wilderness a lot yourself, it would be very difficult for you to teach them. There, it isn't that they can just go back and instinctively learn to hunt. That's it's not like that. The set of circumstances behind this particular wolf's release. Her name was McKenzie, or is McKenzie, was very difficult. She was second generation removed from the wild, and so her grandparents on both sides were wild, and they were very, you know, she was very, very predatory and extremely shy, and that made a big difference for her going back. The thing that was interesting about her release, you know, we all know about synchronicity, but my books and living on the island and this wolf's release were very. There was a lot of things that happened that were synchronistic that made this come about. One is, I didn't have to work really during that time. I didn't have to pay rent. People on the island let me barter for my rent of the land that I live on with the wolves. Huh. That helps a lot. Sure.
+Well, because I think that if unless you've been out in the wilderness a lot yourself, it would be very difficult for you to teach them. There, it isn't that they can just go back and instinctively learn to hunt. That's it's not like that. The set of circumstances behind this particular wolf's release. Her name was McKenzie, or is McKenzie, was very difficult. She was second generation removed from the wild, and so her grandparents on both sides were wild, and they were very, you know, she was very, very predatory and extremely shy, and that made a big difference for her going back. The thing that was interesting about her release, you know, we all know about synchronicity, but my books and living on the island and this wolf's release were very. There was a lot of things that happened that were synchronistic that made this come about. One is, I didn't have to work really during that time. I didn't have to pay rent. People on the island let me barter for my rent of the land that I live on with the wolves.
 
-[00:15:17] Art Bell:  
-So you had free time.
+[00:15:14] Art Bell:  
+Uh-huh.
+
+[00:15:14] Teresa Martino:  
+And that helps a lot.
+
+[00:15:16] Art Bell:  
+Sure. So you had free time.
 
 [00:15:18] Teresa Martino:  
 I had free time, and so I was able to go up into the wilderness with her and hunt. And the book that the first book that I wrote was written really inspired by some of the ideas about her and about humanity's loss of connection to the wilderness and its common sense. Because the wilderness, the land, has a lot of common sense in it, and I think we've strayed from that. And I think that's what helps us live.

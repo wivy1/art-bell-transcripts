@@ -184,10 +184,16 @@ Were they the famous blue men?
 The famous blue men?
 
 [00:26:24] Art Bell:  
-Yeah, from the Vegas show. You remember the?
+Yeah.
 
-[00:26:27] Caller 6 (Rory):  
-Well, yes. Yeah, no, no, no, no, no. This is this happened in the early 1970s.
+[00:26:24] Caller 6 (Rory):  
+Oh, from the Vegas show?
+
+[00:26:26] Art Bell:  
+You remember the- well, yes.
+
+[00:26:28] Caller 6 (Rory):  
+Yeah, no, no, no, no, no. This is this happened in the early 1970s.
 
 [00:26:34] Art Bell:  
 Well, it's not. Yeah, but it sounds as though. Look, I've had fevers too. As a matter of fact, I've got one right now, and you tend to have obviously a lot of visions when you have a fever. So
@@ -406,7 +412,7 @@ Step It Up. Hello.
 Hello.
 
 [00:39:18] Art Bell:  
-Yes, go ahead. Step It Up.
+Yes, go ahead. Step It Up what?
 
 [00:39:20] Caller 13:  
 You know about Step It Up?
@@ -832,7 +838,7 @@ Yes, well, that was. This is the difference between making projections. Climate 
 Absolutely unbelievable.
 
 [02:08:19] Brenda Ekwurzel:  
-We didn't pay attention to it in the U.S. We are U.S. centric with looking at hurricanes.
+Absolutely devastating. We didn't pay attention to it in the U.S. We are U.S. centric with looking at hurricanes.
 
 [02:08:24] Art Bell:  
 You're absolutely right. All right, John in Palm Springs, California, you're on the air.
@@ -844,7 +850,7 @@ Boy, are you kind to take my call, and Doctor, I survived Katrina with it over m
 That was a city that is up in Alaska.
 
 [02:09:15] Caller 15 (John):  
-Thanks.
+Thank you.
 
 [02:09:15] Brenda Ekwurzel:  
 That is being pummeled by storms. That they normally in the wintertime they have sea ice protecting them from ocean storms that are stronger in the winter time, you know, the fall and the spring and stuff like that. Now with the ice move melting back further away from shore, those winter storms can kick up waves that would hit them. Unfortunately, you living in a lower latitude where your ocean would never freeze over. You're exposed to storms whenever they would be coming through.
@@ -856,7 +862,13 @@ Funny enough, yeah, good point. But at least you know, even if I was wrong think
 Okay. Well, congratulations. Sarah, in New York. You're on the air.
 
 [02:10:23] Caller 16 (Sarah):  
-Hi, Art. Hi, Doctor. You mentioned that scientists were not allowed to talk to the public, and I saw.
+Hi, Art.
+
+[02:10:24] Art Bell:  
+Hi.
+
+[02:10:24] Caller 16 (Sarah):  
+Hi, Doctor. You mentioned that scientists were not allowed to talk to the public, and I saw.
 
 [02:10:32] Art Bell:  
 She said that I, that's tempered a little bit. She said that some of what the scientists are saying, is being tempered.

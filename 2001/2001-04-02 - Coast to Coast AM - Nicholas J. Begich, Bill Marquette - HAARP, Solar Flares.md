@@ -602,7 +602,7 @@ You would create fear and hysteria, or any number of effects depending on the so
 Yeah, I was going to say, Doctor, can you induce heart failure with microwave?
 
 [01:32:37] Nick Begich:  
-At the right pulse rate, yes, you can.
+At the right pulse rate, yes, you can. In fact-
 
 [01:32:39] Art Bell:  
 Heart failure. Okay, if an autopsy was done on somebody who had been remotely killed with microwave heart failure, what would that autopsy likely show?

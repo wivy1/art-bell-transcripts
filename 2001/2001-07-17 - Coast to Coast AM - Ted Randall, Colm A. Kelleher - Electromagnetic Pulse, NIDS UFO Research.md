@@ -625,10 +625,10 @@ Well, over the last 12 months, we've had a few calls, mostly late-night calls, f
 Would you compare the two sightings though favorably? Would you say it was the same sort of thing with the sightings in Phoenix?
 
 [00:43:54] Colm A. Kelleher:  
-Yeah, probably not because the sightings in Phoenix were very, very spectacular. This is the March 13th, 1997, sightings that we're talking about here, and we're estimating that hundreds of people actually saw a large triangular object, beginning at about 8:50 p.m. on the 13th of March, 1997, beginning in Henderson, Nevada, and then moving down the valley over Phoenix and then ending up in Tucson. That's what we call a spectacular sighting. And you know that then there was the various video cameras that got probably from three different angles a whole bunch of lights down there over the South Mountain over Phoenix. Now we're not sure if they're the same phenomenon that happened, but we were fairly sure that several eyewitnesses actually saw an object, a large triangular shaped object. That's right.
+Yeah, probably not because the sightings in Phoenix were very, very spectacular. This is the March 13th, 1997, sightings that we're talking about here, and we're estimating that hundreds of people actually saw a large triangular object, beginning at about 8:50 p.m. on the 13th of March, 1997, beginning in Henderson, Nevada, and then moving down the valley over Phoenix and then ending up in Tucson. That's what we call a spectacular sighting. And you know that then there was the various video cameras that got probably from three different angles a whole bunch of lights down there over the South Mountain over Phoenix. Now we're not sure if they're the same phenomenon that happened, but we were fairly sure that several eyewitnesses actually saw an object, a large triangular shaped object.
 
 [00:44:58] Art Bell:  
-Well, it was awfully coincidental time-wise. If it wasn't the same,
+That's right. Well, it was awfully coincidental time-wise. If it wasn't the same,
 
 [00:45:01] Colm A. Kelleher:  
 Yeah.
@@ -1953,7 +1953,13 @@ Well, I don't know. Fear is a big controlling mechanism for human beings, and fe
 Well, it would be really interesting if you invite J.K. Rowling, the author of Harry Potter, who have written also a textbook on magical creatures and where to find them.
 
 [02:37:02] Art Bell:  
-Love to have him. And in fact, I'm thinking of doing a show on dragons.
+Love to have him.
+
+[02:37:04] Caller 8 (Maria):  
+And-
+
+[02:37:04] Art Bell:  
+In fact, I'm thinking of doing a show on dragons.
 
 [02:37:05] Caller 8 (Maria):  
 Uh huh.
@@ -1962,7 +1968,13 @@ Uh huh.
 Uh huh. Dragons are big now.
 
 [02:37:07] Caller 8 (Maria):  
-It would be very interesting. I've got the other thing I wanted to ask you is, have you considered also having Daniel Quinn, the author of The Story of B and Ishmael and My Ishmael, a very interesting author who writes a lot about in line of what's going on in the show, the Antichrist, and the show that you did on the Bible Code and what is all coming to? Where are we going as a planet?
+It would be very interesting.
+
+[02:37:10] Art Bell:  
+I've got-
+
+[02:37:10] Caller 8 (Maria):  
+The other thing I wanted to ask you is, have you considered also having Daniel Quinn, the author of The Story of B and Ishmael and My Ishmael, a very interesting author who writes a lot about in line of what's going on in the show, the Antichrist, and the show that you did on the Bible Code and what is all coming to? Where are we going as a planet?
 
 [02:37:36] Art Bell:  
 All right. Well, here's the deal. If you will send me some contact information for the authors, people ask me all the time to we have this person on or that person. If you will assist me in some way, email me. You can email me at `artbell@mindspring.com`. That's my email address: `artbell@mindspring.com` or `artbell@aol.com`. And do your best to provide some sort of contact information for the guests that you want. I will proceed from there and do what I can. I am open, as you well know, to anything under the sun or moon. Wildcard line, you're on the air. Good morning.
@@ -2127,7 +2139,7 @@ Well, I'm worried a lot about what science is doing. I think science is getting 
 Yes, sir. And cloning is one that I'm really up against mentally.
 
 [02:43:59] Art Bell:  
-Yeah, there is another one. Sure.
+There's another one. Yeah, there is another one. Sure.
 
 [02:44:00] Caller 10:  
 You know, and I don't know.

@@ -1390,13 +1390,19 @@ Well, a deep appreciation, and I can't explain it, but it's like an all knowing 
 No fear of death.
 
 [02:13:33] Caller 14 (Lisa):  
-No fear at all. No, and it's made me want to accomplish really something. You know, I think we all go through life wanting to make that big difference.
+No fear at all. No, and it's made me want to accomplish really something. You know, I think we all go through life wanting to
+
+[02:13:41] Art Bell:  
+Sure.
+
+[02:13:41] Caller 14 (Lisa):  
+make that big difference.
 
 [02:13:43] Art Bell:  
 Sure.
 
 [02:13:44] Caller 14 (Lisa):  
-Sure. It was just quite incredible. That's what's. I guess that's the difference of those callers I've heard is that I did not want to come back.
+It was just quite incredible. That's what's. I guess that's the difference of those callers I've heard is that I did not want to come back.
 
 [02:13:50] Art Bell:  
 I wonder how long it took you. Did they tell you from the time you went under until they found you?

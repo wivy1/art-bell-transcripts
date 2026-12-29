@@ -603,7 +603,13 @@ Sure.
 And you're going to now start to see then record bankruptcies, and they will be reported. So there will be confirmation on this.
 
 [00:55:07] Art Bell:  
-What? Okay. Do you have any clue as to what precipitates this?
+What?
+
+[00:55:07] Evelyn Paglini:  
+And-
+
+[00:55:08] Art Bell:  
+Okay. Do you have any clue as to what precipitates this?
 
 [00:55:14] Evelyn Paglini:  
 I feel, first of all, that there was going to be a rise in interest rates, and I think it's going to rise very fast in the next year to year and a half. And you're going to see inflation. Okay, really rear its ugly hell- head, and I think that's going to help to push the economy toward a deep recession,
