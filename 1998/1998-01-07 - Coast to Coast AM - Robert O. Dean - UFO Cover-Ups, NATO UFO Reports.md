@@ -2520,7 +2520,13 @@ I've heard that. Yes, I'm of course familiar with that possibility. That they're
 No, I think that's right too. That goes way back to earlier in the show. West of the Rockies, you're on the air with Robert O. Dean. Hello.
 
 [02:16:10] Caller 13 (Chris):  
-Hi. This is very exciting, and this is a privilege. My name is Chris. I'm calling from the Kingdom of Light. I'm calling from California. California. Okay. I have a two-part question. The first one is actually what gets me the most excited. So why don't I start with part two? Part two is how big is the black budget that is unaccounted for?
+Hi. This is very exciting, and this is a privilege. My name is Chris. I'm calling from the Kingdom of Light. I'm calling from California.
+
+[02:16:20] Art Bell:  
+California. Okay.
+
+[02:16:22] Caller 13 (Chris):  
+I have a two-part question. The first one is actually what gets me the most excited. So why don't I start with part two? Part two is how big is the black budget that is unaccounted for?
 
 [02:16:35] Art Bell:  
 Now we already talked about the number of $80 billion. It might be more, might be less. Who knows?
@@ -2778,7 +2784,19 @@ That's true. We have found that there are people who are terribly traumatized by
 Oh, I know.
 
 [02:26:22] Robert O. Dean:  
-They call me. Cecilia put together this program, and which I have a great deal of respect for, and it's a training program that she's put together on how to assist people. All right, it's area code 520. Yeah. 388-8591. That's the hotline number.
+They call me. Cecilia put together this program, and which I have a great deal of respect for, and it's a training program that she's put together on how to assist people.
+
+[02:26:34] Art Bell:  
+All right, it's area code 520.
+
+[02:26:37] Robert O. Dean:  
+Yeah.
+
+[02:26:38] Art Bell:  
+388-8591.
+
+[02:26:41] Robert O. Dean:  
+That's the hotline number.
 
 [02:26:42] Art Bell:  
 And that when is that available?

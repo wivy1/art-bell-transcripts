@@ -327,7 +327,13 @@ Of course, because the SETI now is not official. Ostensibly, there is no officia
 I believe you're correct. Yes.
 
 [00:22:00] Richard C. Hoagland:  
-People of like minds. Yeah. All this has done is make- it's almost like the Republicans and Democrats and the Clinton versus the Starr thing. You know, if you really don't like what's been said and what's gone on, then you'll redouble your efforts. So the stuff coming out of the officials is frankly balderdash.
+People of like minds.
+
+[00:22:01] Art Bell:  
+Mm-hmm.
+
+[00:22:01] Richard C. Hoagland:  
+Yeah. All this has done is make- it's almost like the Republicans and Democrats and the Clinton versus the Starr thing. You know, if you really don't like what's been said and what's gone on, then you'll redouble your efforts. So the stuff coming out of the officials is frankly balderdash.
 
 [00:22:20] Art Bell:  
 All right. So in our effort to get to the truth, what do you think we know tonight? Lay out as best you can what you think we know and what you think the three signals we do know about in England, in Japan, and now in Australia, what they mean and why you believe this is real, being covered by a hoax.
@@ -967,7 +973,19 @@ Okay.
 In a way that that makes sense.
 
 [00:54:52] Richard C. Hoagland:  
-It's back to, Art, If you build it, they will come. Let's assume the Dore thing was a red herring. The Paul Dore. His name was cribbed. His bio was stolen. Fine. The GeoCities site, which by the way is based at Cape Canaveral. What's at Cape Canaveral?
+It's back to, Art, If you build it, they will come. Let's assume the Dore thing was a red herring. The Paul Dore. His name was cribbed.
+
+[00:54:59] Art Bell:  
+Fine.
+
+[00:54:59] Richard C. Hoagland:  
+His bio was stolen.
+
+[00:55:00] Art Bell:  
+Fine.
+
+[00:55:01] Richard C. Hoagland:  
+The GeoCities site, which by the way is based at Cape Canaveral. What's at Cape Canaveral?
 
 [00:55:08] Art Bell:  
 The space center.

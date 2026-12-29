@@ -1284,7 +1284,7 @@ I just don't. I mean, I'm a former drill sergeant. I live within blocks of forme
 Okay.
 
 [02:09:25] Caller 2 (Ken):  
-Just I- and I- you know, I want to say this. You know, I think that- I think your program, and I'll be very honest. I have to be honest because I'm an honest sort of person. I think that your program is a lot of sensational radio.
+Just I- and, and I- you know, I want to, I want to say this. You know, I think that- I think your program, and I'll be very honest. I have to be honest because I'm an honest sort of person. I think that your program is a lot of sensational radio.
 
 [02:09:38] Art Bell:  
 Okay,
@@ -1641,7 +1641,13 @@ Things are a bit lighter, but the health warning, they're playing it safe. The h
 Well, what we're getting, I guess, is a shift of basic weather patterns that are taking the smoke elsewhere.
 
 [02:26:50] Caller 7 (Eric):  
-Uh huh. Yeah. It's I. The last I heard, and this may be a little dated, is that it seems like West Texas seems to be getting a little bit more of it.
+Uh huh.
+
+[02:26:51] Art Bell:  
+But-
+
+[02:26:51] Caller 7 (Eric):  
+Yeah, it- I- the last I heard, and this may be a little dated, is that it seems like West Texas seems to be getting a little bit more of it.
 
 [02:27:00] Art Bell:  
 Yeah. Did you hear the first hour that I did with Whitley Strieber?
@@ -1983,13 +1989,13 @@ Oh, I know.
 And to show just how far that goes, something I came across today. Actually, I was laughing at it. I hope you won't take it wrong. But this is a reflection of the mentality. Say the two editorial cartoons that Benson did. They've got their Benson's out there, so they're not worried.
 
 [02:42:00] Art Bell:  
-I know. Well, we're retaliating. Have you seen all the cute Benson cartoons?
+I know. Well, we're retaliating. Have you seen all the cute Benson cartoons we've been putting on the website?
 
 [02:42:04] Caller 11:  
-Oh, I haven't had a chance to, but I was so tickled when you decided to do that.
+Oh, I haven't had a chance to, but I was so tickled when you decided to do that. And-
 
-[02:42:09] Art Bell:  
-And we've got about thirty of them now. We've got some very talented people out there. Benson, better watch out.
+[02:42:11] Art Bell:  
+We've got about thirty of them now. We've got some very talented people out there. Benson, better watch out.
 
 [02:42:16] Caller 11:  
 Oh well, I hope they. I hope everybody. I hope all of that just kind of goes to show that Steve Benson isn't all as great as he thinks he is, and you know that he's not the only one capable of being Benson or of doing what he does.

@@ -1564,7 +1564,13 @@ I'm going. Well, this is really something because I worked with a with an engine
 Okay.
 
 [02:21:42] Caller 17:  
-And yeah, his house was the highest one in this development, and I designed a plumbing system for him and a heating system for him because he was building it all custom and it was a really unusual place. But anyway, because it was built on the side of a mountain.
+And yeah, his house was the highest one in this development.
+
+[02:21:46] Art Bell:  
+And?
+
+[02:21:46] Caller 17:  
+And I designed a plumbing system for him and a heating system for him because he was building it all custom and it was a really unusual place. But anyway, because it was built on the side of a mountain.
 
 [02:22:00] Art Bell:  
 Okay, real quick now, what happened?

@@ -677,7 +677,13 @@ Find out how this supernatural world works.
 Is it about your own future? In other words, you want to know where you're going, what your future is after the. After all, we're only here for a very short time.
 
 [00:49:42] Barbara McBeath:  
-Yes, we are here for a short time, but I have a very inquisitive mind, and I'm very curious about the supernatural world. I know that there are laws that govern it, but we don't understand those laws yet. And I just kind of hope that some of our research will help lead to understanding about it.
+Yes, we are here for a short time, but I have a very inquisitive mind, and I'm very curious about the supernatural world. I know that there are laws that govern it, but we don't understand those laws yet.
+
+[00:49:58] Art Bell:  
+Mm-hmm.
+
+[00:49:59] Barbara McBeath:  
+And I just kind of hope that some of our research will help lead to understanding about it.
 
 [00:50:10] Art Bell:  
 Well, I do too. All right, we're about to jump into the world of EVP, but just for the audience that is fairly new to it, EVP electronic voice phenomena has been actually going on since about when?
@@ -2549,8 +2555,11 @@ Well, we do as much as we can.
 [02:19:27] Art Bell:  
 Right, right. If somebody really had a problem and wanted to fly you two from here to wherever, do you do that kind of thing?
 
+[02:19:39] Brendan Cook:  
+Oh yeah. Yeah.
+
 [02:19:39] Barbara McBeath:  
-Oh yeah. Yes, we would, but it's never been offered yet. So.
+Yes, we would, but it's never been offered yet. So.
 
 [02:19:44] Art Bell:  
 Well, I guess it's as easy for the person to get out a recorder, listen to the program, learn how to do it, and do it themselves, right?

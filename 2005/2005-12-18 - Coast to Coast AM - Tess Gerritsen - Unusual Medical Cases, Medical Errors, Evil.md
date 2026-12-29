@@ -1525,16 +1525,16 @@ Well, you know there are cases of people who there is a Dutch family who apparen
 I mean, you know, you mentioned about the killing the women in that certain horrible way, and then burying the bodies, and grandfather, and father, and son. I mean, just that much alone. It would seem the odds against that. They could probably do that, work that up in a computer someplace, and find the odds. But they'd be so astronomical that you-
 
 [01:50:25] Tess Gerritsen:  
-They would be. That's right. But you know, was it childhood influence or was it genetics? That's hard to tease apart, except for that one Dutch family. And there's a, I mean, we just go back through the centuries. You can find families that they make their living off you know being predators. There's a whole Scottish family. It's called the Sawney Bean family. I think it was back in the 1500s. They would get people who were traveling. The family would just descend on these people, would drag them back to their cave in Scotland, it was like on the seashore. So at high tide, you could not see the mouth of the cave, and there were, I believe, like 70 members of this family living there. And they would rob these travelers, and then they would take them back and eat them.
+They would be. That's right. But you know, was it childhood influence or was it genetics? That's hard to tease apart, except for that one Dutch family. And there's a, I mean, we just go back through the centuries. You can find families that they make their living off you know being predators. There's a whole Scottish family. It's called the Sawney Bean family. I think it was back in the 1500s. They would get people who were traveling. The family would just descend on these people, would drag them back to their cave in Scotland, it was like on the seashore. So at high tide, you could not see the mouth of the cave, and there were, I believe, like 70 members of this family living there. And they would rob these travelers, and then they would take them back and eat them. So they were not-
 
 [01:51:12] Art Bell:  
-So they were
+And eat them.
 
 [01:51:13] Tess Gerritsen:  
-Not-they would eat them. And
+They would eat them. And-
 
 [01:51:14] Art Bell:  
-Oh my God!
+Eat them. Oh my God!
 
 [01:51:15] Tess Gerritsen:  
 This was-it was just the most feral kind of creatures you could imagine. And what ended up happening was they set upon one couple, and there were other people who were traveling the road and were able to fight them off. And they, the authorities sent soldiers out. They realized we have a real problem here. You know, there were people disappearing constantly in this part of Scotland.

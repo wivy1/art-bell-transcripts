@@ -1099,13 +1099,31 @@ Yes, sir. Frank from St. Louis.
 Hi, Frank.
 
 [01:07:58] Caller 13 (Frank):  
-Yes, sir. I'm a 36-year-old African American. So I want to let you know that you have everybody out here listening. Great. I've been taping and listening to people from Richard Holman on down, and Mr. Strieber made a comment that kind of went by earlier, saying that this may be a collective of individuals with one mind.
+Yes, sir. I'm a 36-year-old African American. So I want to let you know that you have everybody out here listening.
+
+[01:08:04] Whitley Strieber:  
+Great.
+
+[01:08:04] Caller 13 (Frank):  
+And I've been taping and listening to people from Richard Hoagland on down, and Mr. Strieber made a comment that kind of went by earlier, saying that this may be a collective of individuals with one mind.
 
 [01:08:21] Whitley Strieber:  
-Oh
+Oh yeah.
 
 [01:08:21] Caller 13 (Frank):  
-Yeah, and one moral ethic different from our own. Well, it sounds to me like you just described the Borg.
+And one moral ethic
+
+[01:08:23] Art Bell:  
+Mm-hmm.
+
+[01:08:23] Caller 13 (Frank):  
+different from our own.
+
+[01:08:24] Art Bell:  
+Mm-hmm.
+
+[01:08:25] Caller 13 (Frank):  
+Well, it sounds to me like you just described the Borg.
 
 [01:08:29] Whitley Strieber:  
 Well, that's interesting. I was actually talking about that with somebody today, and so the result was that for the first time in my life, the concept of the Borg came into my mind. And for the listeners who don't know what that is, it's something in Star Trek. The Borg is a is essentially a creature with many different bodies, and it seeks to assimilate other species into its system and to make them all part of it, so that everybody loses their individuality and it all becomes part of the Borg. However, in this particular case, what I think we're dealing with is something that is not aggressive in that particular way. Again, if it was aggressive in that way, we would be part of the Borg now. The way in which it's been aggressive has been in apparently going after the physical and genetic material that we possess. That's where it's been much more aggressive than going after us.

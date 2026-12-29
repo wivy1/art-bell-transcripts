@@ -3197,13 +3197,19 @@ And so he kind of skirted around the issue.
 Well, he tried.
 
 [01:53:23] Leland Gregory:  
-Yeah, he tried. But
+Yeah, he tried, and then they-
 
 [01:53:25] Art Bell:  
-Now the cops know to go pick up a burglar.
+But now the cops know to go pick up a burglar.
 
 [01:53:27] Leland Gregory:  
-Right. Yeah, a confessed burglar they have on tape who's stuck in a window.
+Right. Yeah, a confessed burglar
+
+[01:53:29] Art Bell:  
+Oh, well.
+
+[01:53:29] Leland Gregory:  
+who they have on tape who's stuck in a window.
 
 [01:53:32] Art Bell:  
 Well, you see, though, all of this is on the side of law enforcement because, in reality, the dumber criminals are, for the most part, the easier they are to catch.

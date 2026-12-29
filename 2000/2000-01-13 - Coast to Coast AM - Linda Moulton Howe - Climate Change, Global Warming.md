@@ -781,7 +781,13 @@ Or to- or to- it's a political death sentence.
 Yes, but as Doctor Wigley said, it matters because the Earth is its own large machine, and forces are at work. Climate change is upon us. It's going to continue to evolve, regardless of what we do. As you heard Dr. Baker say, it takes you're talking about a 300-year arc on carbon dioxide to go into the atmosphere and come out. 300-year arc.
 
 [01:33:27] Art Bell:  
-Well, when you get something as startling, Linda, as a letter from the top meteorologist in the U.S. and the top meteorologist in Great Britain together deciding they had to make this really radical statement about accelerating, rapidly accelerating change. Well, one of the does that make a difference? Not yet. I mean,
+Well, when you get something as startling, Linda, as a letter from the top meteorologist in the U.S. and the top meteorologist in Great Britain together deciding they had to make this really radical statement about accelerating, rapidly accelerating change.
+
+[01:33:44] Linda Moulton Howe:  
+Well, one of the things-
+
+[01:33:45] Art Bell:  
+Does that make a difference? Not yet. I mean,
 
 [01:33:48] Linda Moulton Howe:  
 It's like it's like the beginning, Art. It's like there's going to be more and more of this. And one of the features I'm going to start doing at `earthfiles.com`, probably at the top of the headline section, is I'm going to continue doing a global warming update because the amount of information that is now coming in to a variety of scientists from air, land, and water is increasing. There's definitely a great concern to try to get as accurate a handle as possible on all of these changes. And when that data came out on the Arctic ice melt, I remember talking with a scientist at one of the NASA facilities in New York, who is an atmospheric physicist, he personally he was surprised when he learned that the new data had measured a 40% melt loss in the Arctic ice.

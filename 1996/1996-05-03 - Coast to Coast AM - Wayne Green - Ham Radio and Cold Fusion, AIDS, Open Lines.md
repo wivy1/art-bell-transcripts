@@ -1055,7 +1055,13 @@ Yes, you can operate these at almost any temperature, depending upon the electro
 Okay, Wayne. Here's kind of a wrap. Thanks.
 
 [01:03:26] Wayne Green:  
-Oh, by the way, all right. Yes. This is you know this is a brand new field. It is mostly empirical. That means that people just test this, that, the other thing. So there's a ground floor opportunity for inventors or tinkerers to get in there and be the next Bill Gates, the next Steve Jobs, in this field, because there's almost nothing going on in the United States in this field other than Dr. Patterson. So there's just an enormous opportunity. It doesn't take long to learn the fundamentals of this. Indeed, I have a little booklet out that I mentioned last time on books. You're crazy if you haven't read, and several of these give you the fundamentals that go into cold fusion. For instance, there's one by Louis Curvran about transmutation, biological transmutation. Another one by Michio Kushi on the philosopher's stone that has to do with transmutation. And once you read these, you're pretty well in on the ground floor of how to go ahead and start developing your own experiments.
+Oh, by the way, all right.
+
+[01:03:28] Art Bell:  
+Yes.
+
+[01:03:28] Wayne Green:  
+This is you know this is a brand new field. It is mostly empirical. That means that people just test this, that, the other thing. So there's a ground floor opportunity for inventors or tinkerers to get in there and be the next Bill Gates, the next Steve Jobs, in this field, because there's almost nothing going on in the United States in this field other than Dr. Patterson. So there's just an enormous opportunity. It doesn't take long to learn the fundamentals of this. Indeed, I have a little booklet out that I mentioned last time on books. You're crazy if you haven't read, and several of these give you the fundamentals that go into cold fusion. For instance, there's one by Louis Curvran about transmutation, biological transmutation. Another one by Michio Kushi on the philosopher's stone that has to do with transmutation. And once you read these, you're pretty well in on the ground floor of how to go ahead and start developing your own experiments.
 
 [01:04:33] Art Bell:  
 All right, Wayne. Here comes here comes a bit of a wrap. "Art, thanks to Wayne Green's pushing computers over the years, a great number of young people who might have taken up ham radio as a hobby instead took up computers. The result is ham radio is becoming an old man's hobby." Signed, Charlie, also a ham, ARRL life member. So there, there you are. Answer, answer that one.
@@ -1499,7 +1505,13 @@ Oh yeah,
 It does. In other words, you can go to the passport people and the customs people, and you can say, "Look, it's against my religion." Sorry.
 
 [01:30:41] Wayne Green:  
-Exactly. No kidding. Well, we have the semi-freedom of religion in this country. Anyway, that's a that was one book that was fascinating, and he just goes into all kinds of things that we've always believed and scientists always believe, and says, "Oh, baloney! Don't believe everything that they tell you." And his other book was called *NASA Mooned America!*, and in there he claims that NASA never went to the moon.
+Exactly.
+
+[01:30:42] Art Bell:  
+No kidding.
+
+[01:30:43] Wayne Green:  
+Well, we have the semi-freedom of religion in this country. Anyway, that's a that was one book that was fascinating, and he just goes into all kinds of things that we've always believed and scientists always believe, and says, "Oh, baloney! Don't believe everything that they tell you." And his other book was called *NASA Mooned America!*, and in there he claims that NASA never went to the moon.
 
 [01:31:09] Art Bell:  
 Really?

@@ -908,7 +908,13 @@ Right?
 How did you lay out the chain of evidence that
 
 [00:55:28] Peter Gersten:  
-We brought in two experts. Basically, the evidence consists of different things, and I'm talking about legal evidence. I'm not talking about scientific evidence. And the problem I find with scientific evidence is that you know it's scientific as of the date. You know, you ask it. After that, you know, who knows? It changes constantly depending on new information.
+We brought in two experts. Basically, the evidence consists of different things, and I'm talking about legal evidence. I'm not talking about scientific evidence. And the problem I find with scientific evidence is that you know it's scientific as of the date. You know, you ask it. After that, you know, who knows? It changes constantly
+
+[00:55:42] Art Bell:  
+That's right.
+
+[00:55:42] Peter Gersten:  
+depending on new information.
 
 [00:55:43] Art Bell:  
 Sure.

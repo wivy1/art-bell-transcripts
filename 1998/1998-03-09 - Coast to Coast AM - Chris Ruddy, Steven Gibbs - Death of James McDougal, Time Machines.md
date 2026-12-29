@@ -8,13 +8,19 @@
 A prison official says that Whitewater figure James McDougal was in solitary confinement when he died Sunday of an apparent heart attack. McDougal, who had a history of medical problems, was placed in quote administrative detention unquote Saturday night because he had refused to give a urine sample as part of random drug testing. But the prison spokesman says solitary confinement was safe for McDougal because inmates there are checked on every 30 minutes. Here is investigative reporter Chris Ruddy, who works for it's a Pittsburgh Tribune-Review, isn't it?
 
 [00:00:50] Chris Ruddy:  
-It is the Pittsburgh Tribune-Review. Yeah.
+It is the Pittsburgh Tribune-Review.
 
 [00:00:53] Art Bell:  
-Okay. Also author of The Strange Death of Vincent Foster.
+Yeah. Okay.
 
-[00:00:58] Chris Ruddy:  
-Right. Available in bookstores everywhere. Maybe we'll have a sequel.
+[00:00:54] Chris Ruddy:  
+Also author of The Strange Death of Vincent Foster.
+
+[00:00:58] Art Bell:  
+Right. Available in bookstores everywhere.
+
+[00:01:01] Chris Ruddy:  
+Maybe we'll have a sequel.
 
 [00:01:02] Art Bell:  
 Well, look, I'm going to play the devil's advocate a little bit here. McDougal was a sick guy, right?

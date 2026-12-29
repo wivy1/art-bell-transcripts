@@ -398,7 +398,13 @@ We can look at those sections and extrapolate that into the future.
 Okay. Well, along came the internet. What follows the internet logically?
 
 [00:27:26] Ian Xel Lungold:  
-Telepathy. Telepathy. Yeah.
+Telepathy.
+
+[00:27:28] Art Bell:  
+Telepathy!
+
+[00:27:29] Ian Xel Lungold:  
+Yeah.
 
 [00:27:29] Art Bell:  
 Ooh, that's a good one.
@@ -1343,7 +1349,13 @@ But we see the pictures. Now, our task, first of all, is to see whether we can g
 Sure.
 
 [01:39:12] Gary E. Schwartz:  
-Right? Okay. Then part two, what we did is that each of us independently used the color and form information provided by Laurie during her mediumship sessions to see if we could guess which picture was drawn by which person.
+Right? Okay. Then part two, what we did is that each of us independently used the color and form information provided by Laurie during her mediumship sessions to see if we could guess which picture
+
+[01:39:28] Art Bell:  
+Mm-hmm.
+
+[01:39:28] Gary E. Schwartz:  
+was drawn by which person.
 
 [01:39:29] Art Bell:  
 Right.
@@ -1544,7 +1556,13 @@ Right.
 So what we say is that well, maybe there are actually three levels of marriage, and the third level of marriage, in the most extreme form, Linda calls them quote eternal relationships. That it is possible to meet people and love people, and potentially have relationships that would continue far beyond what we can ever even imagine. So you start thinking about relationships in a much deeper way than just the limited time frame on the earth, and it changes literally the whole idea of marriage. And that's just a trivial example, if you would.
 
 [02:02:13] Art Bell:  
-So that you could imagine being with your partner forever, or as we think of it, forever, eternally.
+So that you could imagine being with your partner forever, or as we think of it, forever,
+
+[02:02:21] Gary E. Schwartz:  
+Mm-hmm.
+
+[02:02:21] Art Bell:  
+eternally.
 
 [02:02:22] Gary E. Schwartz:  
 That's right.

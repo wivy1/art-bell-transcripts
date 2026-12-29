@@ -240,10 +240,10 @@ Should that occur, get your neck out a little further. We're about at the top of
 There wouldn't be one.
 
 [00:19:27] Art Bell:  
-There wouldn't be one. No.
+There wouldn't be one?
 
 [00:19:28] Whitley Strieber:  
-How could there be? There would be nothing to respond with. We would, there would, we wouldn't have. First of all, we wouldn't. It wouldn't be a dropped weapon. It would be something that had been reassembled on site. Absolutely, there would be no warning. There would be no way of telling where it had come from, and there would be absolutely nobody intact to investigate it.
+No. How could there be? There would be nothing to respond with. We would, there would, we wouldn't have. First of all, we wouldn't. It wouldn't be a dropped weapon. It would be something that had been reassembled on site. Absolutely, there would be no warning. There would be no way of telling where it had come from, and there would be absolutely nobody intact to investigate it.
 
 [00:19:51] Art Bell:  
 You know,
@@ -594,10 +594,19 @@ It would do that, at least in part, if not full.
 But I have only got one question. If that's true, then why did the alien look so totally different from everything everybody's been describing from the beginning?
 
 [00:50:05] Art Bell:  
-I know. Why not make it something look like one of the Grays?
+I know. Why not make it something-
 
-[00:50:08] Whitley Strieber:  
-I've seen them many times. They don't look like that at all.
+[00:50:07] Whitley Strieber:  
+Look like one of the Grays? I've seen them many times.
+
+[00:50:08] Art Bell:  
+Absolutely.
+
+[00:50:09] Whitley Strieber:  
+They don't look like that at all.
+
+[00:50:09] Art Bell:  
+Absolutely.
 
 [00:50:10] Art Bell:  
 That's right. No, I've wondered about the same thing, and the sort of uncomfortable similarity to a human being in so many ways, and yet enough subtle differences to give you the heebie-jeebies when you first saw it. So, yeah, very interesting. All right, look, you said in older books that the visitors showed you something-a box with a red button on it, maybe, or something like that. Yeah, you-you couldn't remember what they said it was for, but we're told that it was important that you would remember when the time comes. Is that true? And do you remember what the mission was or what?

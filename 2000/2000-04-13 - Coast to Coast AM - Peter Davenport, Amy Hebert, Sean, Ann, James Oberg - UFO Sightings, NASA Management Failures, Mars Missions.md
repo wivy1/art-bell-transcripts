@@ -260,7 +260,13 @@ I'm sorry, Windsor, but it's aired on Toronto. It's T O R O, whatever that is. I
 Oh, that's what? That's the Citytv. Citytv is out of Toronto.
 
 [00:13:58] Art Bell:  
-Out of Toronto, they were the one shooting the footage. I've got you. So Toronto did shoot it, but it occurred at Windsor. And what you can see is a portion of the city of Windsor, and you can see this fireball that's partially obscured by the clouds.
+Out of Toronto. Okay, that is Toronto.
+
+[00:13:59] Amy Hebert:  
+They were the ones shooting the footage.
+
+[00:14:01] Art Bell:  
+I've got you. So Toronto did shoot it, but it occurred at Windsor. And what you can see is a portion of the city of Windsor, and you can see this fireball that's partially obscured by the clouds.
 
 [00:14:13] Amy Hebert:  
 Right.

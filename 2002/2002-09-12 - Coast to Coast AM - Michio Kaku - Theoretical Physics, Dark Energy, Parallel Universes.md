@@ -1448,7 +1448,13 @@ Right.
 It's horrible. It's weather change, profound weather change. It would appear to be underway right now.
 
 [01:56:01] Michio Kaku:  
-Right. Look at the big picture. We have flooding in Germany and Czech Republic. Indeed. We have droughts and flooding both in China and in large parts of Asia, large parts of Africa have a huge drought, and as you mentioned, a lot of American farmers are their farms are going belly up.
+Right. Look at the big picture. We have flooding in Germany and Czech Republic.
+
+[01:56:06] Art Bell:  
+Indeed.
+
+[01:56:06] Michio Kaku:  
+We have droughts and flooding both in China and in large parts of Asia, large parts of Africa have a huge drought, and as you mentioned, a lot of American farmers are their farms are going belly up.
 
 [01:56:18] Art Bell:  
 Yeah, they know. They know what kind of drought.

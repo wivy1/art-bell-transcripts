@@ -70,10 +70,16 @@ Cool.
 Anyway, I don't know. Could humans do the pollinate? It's actually a pretty good question, and I don't know the answer.
 
 [00:17:41] Caller 1 (Epoch):  
-I see, and you know, I've been seeing some wild bees up here. I'm living on a mountain top, and I see these bees, and they're larger than the most the bees that you know I've seen in the past.
+I see, and you know, I've been seeing some wild bees up here. I'm living on a mountain top.
+
+[00:17:47] Art Bell:  
+Yes.
+
+[00:17:47] Caller 1 (Epoch):  
+And I see these bees, and they're larger than the most the bees that you know I've seen in the past. And they have-
 
 [00:17:53] Art Bell:  
-And also, was the one we had here really big? In fact, it was a little scary.
+Well, so was the one we had here. Really big. In fact, it was a little scary.
 
 [00:17:57] Caller 1 (Epoch):  
 Did it have red on it?
@@ -421,7 +427,7 @@ The person you called.
 Yeah. Well, I'm listening to you on the radio when you were talking to someone else.
 
 [00:33:28] Art Bell:  
-Well, now I'm talking to you.
+Mm-hmm. Well, now I'm talking to you.
 
 [00:33:30] Caller 8 (Arnold):  
 Okay. Good. Is this Art?

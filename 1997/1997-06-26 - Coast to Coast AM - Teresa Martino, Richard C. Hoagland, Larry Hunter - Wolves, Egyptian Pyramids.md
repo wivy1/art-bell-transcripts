@@ -341,7 +341,13 @@ Over here. Yeah, wolves do that too. Wolves, you know, when they howl are saying
 Is it? Can you actually begin to discern what they are saying?
 
 [00:22:57] Teresa Martino:  
-Yeah, I was really able to do that with McKenzie, but and with the different tapes, I went down on book tour down in California and I didn't bring my normal wolf tape I use because usually play a wolf tape before I speak. And the tape that I found at a little music shop had some wolves on it that were really sad, and the tape that I had had two wolves on it that were talking to each other across a valley, and so that really changed it for me to do the reading because these this one wolf that was howling on this tape that I got down California was really very very sad and lonely, wondering where his family was, and these wolves that are on my tape were quite kind of conversational almost, talking to each other across a valley.
+Yeah, I was really able to do that with McKenzie, but and with the different tapes, I went down on book tour down in California and I didn't bring my normal wolf tape I use because usually play a wolf tape before I speak. And the tape that I found at a little music shop had some wolves on it that were really sad, and the tape that I had had two wolves on it that were talking to each other across a valley, and so that really changed it for me to do the reading because these this one wolf that was howling on this tape that I got down California was really very very sad and lonely, wondering where his family was,
+
+[00:23:37] Art Bell:  
+Mm-hmm.
+
+[00:23:38] Teresa Martino:  
+And these wolves that are on my tape were quite kind of conversational almost, talking to each other across a valley.
 
 [00:23:44] Art Bell:  
 Why are wolves in trouble?
@@ -815,7 +821,13 @@ That's lucky.
 Yeah, she was. She and I, though, I trusted her a lot, and you know, most of it too with people is what their attitude is. You know, what your feelings are about what's happening. If you're afraid, working with horses for a long time, you can't work horses. You can't lie to horses. That's right. Lie to wolves either. You can't lie really to any animal. They just their perception of it is real
 
 [00:51:54] Art Bell:  
-High. Now this may seem pretty wild, but I'll try it out on you. I am convinced beyond any shadow of a doubt, and I'll take a lot of heat for this, and I don't care. But in my work with this wildcat of mine, over the last year, I have decided, Teresa, that humans can telepathically communicate with animals. Telepathically, I guess it's telepathic. I don't know what else to call it or what other word that people would understand. But I can put my head down near this cat and doing nothing else, holding it, which I can now finally do. It hears me. I don't say anything, but it hears me and it begins purring. Yeah. It knows. It there's some sort of communication that's occurring between the two of us, and it knows. Do you feel that kind of communication is possible?
+High. Now this may seem pretty wild, but I'll try it out on you. I am convinced beyond any shadow of a doubt, and I'll take a lot of heat for this, and I don't care. But in my work with this wildcat of mine, over the last year, I have decided, Teresa, that humans can telepathically communicate with animals.
+
+[00:52:20] Teresa Martino:  
+Mm-hmm.
+
+[00:52:21] Art Bell:  
+Telepathically, I guess it's telepathic. I don't know what else to call it or what other word that people would understand. But I can put my head down near this cat and doing nothing else, holding it, which I can now finally do. It hears me. I don't say anything, but it hears me and it begins purring. Yeah. It knows. It there's some sort of communication that's occurring between the two of us, and it knows. Do you feel that kind of communication is possible?
 
 [00:52:57] Teresa Martino:  
 Yeah, I do. And I again, I'm like you. I'm not sure if it's actually telepathy. In the horse work with horses that I've done, the old masters didn't talk about it as telepathy, but it's to me, it is something that comes not necessarily body language, but it comes from your body. I trust my body, trust my gut, so to speak.
@@ -1715,13 +1727,19 @@ Rudolf Gantenbrink, who was a German engineer operating under the German Archaeo
 Right.
 
 [01:50:29] Richard C. Hoagland:  
-In fact, it now turns out from extensive documentation that has been provided to me by, among other people, Robert Bauval, that what Gantenbrink all along was wanting to do, and apparently, you know, elicited the cooperation of Dr. Hawass in doing, was to send his little robot up the slatted shaft below the King's Chamber from the queen's chamber, the shaft that I've called the ISIS shaft, the Sirius shaft, and is mentioned prominently in Bauval's book, the Orion Mystery, at about is it 180 feet, Larry, up that shaft?
+In fact, it now turns out from extensive documentation that has been provided to me by, among other people, Robert Bauval, that what Gantenbrink all along was wanting to do, and apparently, you know, elicited the cooperation of Dr. Hawass in doing, was to send his little robot up the slatted shaft below the King's Chamber from the queen's chamber, the shaft that I've called the ISIS shaft, the Sirius shaft, and is mentioned prominently in Bauval's book, the Orion Mystery,
+
+[01:51:03] Art Bell:  
+Mm-hmm.
+
+[01:51:04] Richard C. Hoagland:  
+At about, is it 180 feet, Larry, up that shaft?
 
 [01:51:08] Larry Hunter:  
-A little further than that, maybe 188.
+A little further than that.
 
-[01:51:13] Richard C. Hoagland:  
-Gantenbrink brings little robot with a close circuit TV camera and a laser on it. Encountered an end of the passage, and this four I'm sorry, eight-inch-square passage where obviously no human being could ever get. And at the end of this passage, 188 feet up this slanted shaft, there was a door or a portcullis, which is the technical term, on which there were apparently affixed two copper handles, which were intensely corroded in the light of the robot and the color TV camera, and this was all shown on national television. Was shown on the BBC and it was shown on A and E here, and you know we have the tapes. No sooner had Gantenbrink found the door, but on the TV view on the lower right-hand portion, you could see there was a little crack, and the door was meant to be opened. In fact, the two little handles were a device designed to prevent the door from being raised fully.
+[01:51:10] Richard C. Hoagland:  
+Maybe 188. Gantenbrink’s little robot with a closed-circuit TV camera and a laser on it encountered an end of the passage, and this four I'm sorry, eight-inch-square passage where obviously no human being could ever get. And at the end of this passage, 188 feet up this slanted shaft, there was a door or a portcullis, which is the technical term, on which there were apparently affixed two copper handles, which were intensely corroded in the light of the robot and the color TV camera, and this was all shown on national television. Was shown on the BBC and it was shown on A and E here, and you know we have the tapes. No sooner had Gantenbrink found the door, but on the TV view on the lower right-hand portion, you could see there was a little crack, and the door was meant to be opened. In fact, the two little handles were a device designed to prevent the door from being raised fully.
 
 [01:52:11] Art Bell:  
 Exactly, that's what I was trying to say. There was a lock hinge.

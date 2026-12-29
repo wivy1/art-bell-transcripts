@@ -650,13 +650,25 @@ Ah, it's pretty cool, isn't it?
 Yeah, and I especially like the picture of you with the long hair. Ha ha ha! I thought that was really cool.
 
 [01:17:01] Art Bell:  
-Hey, listen, I've been around for a while. You know, I'm going to be 52 next month. No, this month. On the 17th of this month, and so yeah, there were days when I had long hair, and you saw me sitting there on a stack of hay or something.
+Hey, listen, I've been around for a while. You know, I'm going to be 52 next month. No, this month. On the 17th of this month, and so yeah, there were days when I had long hair,
+
+[01:17:10] Caller 6 (Steve):  
+Uh-huh.
+
+[01:17:10] Art Bell:  
+and you saw me sitting there on a stack of hay or something.
 
 [01:17:14] Caller 6 (Steve):  
 Right.
 
 [01:17:15] Art Bell:  
-Yeah. What was the that's when I had horses.
+Yeah. That's-
+
+[01:17:16] Caller 6 (Steve):  
+What was the-
+
+[01:17:16] Art Bell:  
+That's when I had horses.
 
 [01:17:18] Caller 6 (Steve):  
 What was the circa on that picture?
@@ -3042,7 +3054,13 @@ Oh no, no, that's not me. I'm.
 Well, what do you exactly do you mean by weather magic?
 
 [02:39:31] Caller 24 (Jaden):  
-Well, as far as my religious, my religion of ancient Greek, my patron is Zeus, and he's the storm god or air god.
+Well, as far as my religious, my religion of ancient Greek, my patron is Zeus,
+
+[02:39:39] Art Bell:  
+Yeah.
+
+[02:39:39] Caller 24 (Jaden):  
+and he's the storm god or air god.
 
 [02:39:44] Art Bell:  
 Yeah.
@@ -4001,7 +4019,13 @@ Yes, I would like to know if she, if the doctor has any information on clays bei
 Yes, yeah, made an effigy. Right now they're using. You're talking about evolvement. Now they use image candles. They're wax figures, done in male or female, or you can take cloth and you can design it into a male or a female. And if you can get something like an article of clothing and a picture, it is called imitative and sympathetic magic.
 
 [03:22:53] Caller 36 (Jason):  
-Oh jeez, well she put these feet inside of a little wooden wood stove, and sure enough, blisters all over her feet.
+Oh jeez, well she put these feet inside of a little wooden wood stove,
+
+[03:22:58] Evelyn Paglini:  
+Uh-huh.
+
+[03:22:59] Caller 36 (Jason):  
+and sure enough, blisters all over her feet.
 
 [03:23:01] Evelyn Paglini:  
 Oh yeah, very dangerous.

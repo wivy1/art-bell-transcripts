@@ -1111,15 +1111,27 @@ Give me an example of what you would consider to be a green gadget that might ap
 Oh, some really nifty solar thing, you know? Like I have one of those old radios that I bought from C. Crane that has a solar panel on it. What a terrific thing!
 
 [00:55:11] Art Bell:  
-Oh, it is. Yeah. Does it also have a crank?
+Oh, it is.
+
+[00:55:12] Caller 19:  
+Yeah.
+
+[00:55:12] Art Bell:  
+Does it also have a crank?
 
 [00:55:14] Caller 19:  
 Yes.
 
 [00:55:15] Art Bell:  
-Yeah. Yep. That's as green as.
+Yeah. Yeah.
 
-[00:55:18] Caller 19:  
+[00:55:16] Caller 19:  
+Yep.
+
+[00:55:17] Art Bell:  
+That's as green as-
+
+[00:55:17] Caller 19:  
 I don't have a plug for it.
 
 [00:55:19] Art Bell:  

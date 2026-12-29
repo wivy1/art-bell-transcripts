@@ -1112,7 +1112,13 @@ So were the aliens. They aliens. They were listed as Alien One and Alien Two in 
 Sure.
 
 [01:17:01] Stanton Friedman:  
-They probably learned, raised an eyebrow at the comments of the skeptic. Maybe that's good, you know. So you know, a baseball player is gets what 5 million a year if he hits gets a hit a third of the time. Third of the time, right? Okay, was this thing a hit? No, not even a third of the time.
+They probably learned, raised an eyebrow at the comments of the skeptic. Maybe that's good, you know. So you know, a baseball player is gets what 5 million a year if he hits gets a hit a third of the time. Third of the time.
+
+[01:17:18] Art Bell:  
+That's right.
+
+[01:17:19] Stanton Friedman:  
+Okay, was this thing a hit? No, not even a third of the time.
 
 [01:17:24] Art Bell:  
 Well, it was. I think it was widely seen. The night of its airing, I really was unable to talk about anything else. That's all people wanted to talk about.

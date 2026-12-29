@@ -1804,6 +1804,9 @@ Okay.
 [02:39:36] Caller 11 (Susan):  
 And my name is Susan. And William, I thought I'd mention that you know a lot of my friends, people out here, I mean people in general - is that I bump into have had recurring flu-like symptoms, like every two or three weeks.
 
+[02:39:51] Art Bell:  
+Mm-hmm.
+
 [02:39:51] William Thomas:  
 That's right. That matches. Yeah.
 

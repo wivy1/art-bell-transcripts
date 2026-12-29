@@ -515,7 +515,13 @@ Good morning, Art, Carl in Minneapolis.
 Hi, Carl.
 
 [00:27:46] Caller 3 (Carl):  
-I'd first like to thank you. You do a great service, and I'd just like to thank you. Thank you, sir. As far as the anomaly, do you think it could be like a rudder? I understand that. I know that the lady asked you that, but you know, it could be, or maybe riding along with the coattails of the thing, like as you said, with the ripple effect of the gravity going through space. It could be coming with the comet, and that's why it's coming.
+I'd first like to thank you. You do a great service, and I'd just like to thank you.
+
+[00:27:51] Art Bell:  
+You're welcome. Thank you.
+
+[00:27:52] Caller 3 (Carl):  
+Sir, as far as the anomaly, do you think it could be like a rudder? I understand that. I know that the lady asked you that, but you know, it could be, or maybe riding along with the coattails of the thing, like as you said, with the ripple effect of the gravity going through space. It could be coming with the comet, and that's why it's coming.
 
 [00:28:11] Lee Shargel:  
 No, this is definitely an object that has been built by an intelligence.

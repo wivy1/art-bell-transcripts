@@ -2844,7 +2844,13 @@ I got a few things to ask you about. Number one is I'm a mutual fan of the great
 Oh, I love that movie.
 
 [02:43:04] Caller 23:  
-The greatest movie I've ever seen. I love that movie. Just everything about it is just so wonderful. The music just goes perfect all the time. It's like, wow, man, you know.
+The greatest movie I've ever seen. I love that movie. Just everything about it is just so wonderful. The music just goes perfect all the time. It's like,
+
+[02:43:09] Art Bell:  
+Yep.
+
+[02:43:09] Caller 23:  
+Wow, man, you know.
 
 [02:43:10] Art Bell:  
 Yep.

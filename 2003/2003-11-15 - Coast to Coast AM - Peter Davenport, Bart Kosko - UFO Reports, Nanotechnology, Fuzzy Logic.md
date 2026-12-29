@@ -74,7 +74,13 @@ It's one of the most bizarre things I've ever encountered in my 55 years on this
 Anyway, that's why we have this program. I don't know what the rest of them are up to, but here we're on it, and as we're on, what we're about to do right now.
 
 [00:10:18] Peter Davenport:  
-Yeah, well, I'm really pleased to be on tonight, in general, but also because I think we have a case that we'll be discussing for the next hour or more that is no less dramatic than the many that you and I have done in the past, we have some excellent witnesses standing by. Before we bring the first one on from Brookline, Mass., near Boston, I would like to give just a very brief preface, so our audience understands what happened just a week ago tonight, November 8th. The whole thing occurred during the lunar eclipse. I suspect we had millions and millions of Americans standing outside, looking at the night sky, looking at that eclipsed moon when this event took place. But in short, based on what I would consider to be preliminary evidence at this point, we hope to get more reports, and that's one of the things I hope we get to do with this program. One of the things we achieve. But at the time of the lunar eclipse last Saturday night, a cluster of objects it appears streaked down across New England. It appears to have come down the coast of Maine. The cluster passed over Brookline, Massachusetts, out in the West End of Boston. That's going to be our first witness tonight. A gentleman who's standing by, I hope.
+Yeah, well, I'm really pleased to be on tonight, in general, but also because I think we have a case that we'll be discussing for the next hour or more that is no less dramatic than the many that you and I have done in the past, we have some excellent witnesses standing by. Before we bring the first one on from Brookline, Mass., near Boston, I would like to give just a very brief preface, so our audience understands what happened just a week ago tonight, November 8th. The whole thing occurred during the lunar eclipse. I suspect we had millions and millions of Americans standing outside, looking at the night sky, looking at that eclipsed moon
+
+[00:10:59] Art Bell:  
+You bet.
+
+[00:10:59] Peter Davenport:  
+when this event took place. But in short, based on what I would consider to be preliminary evidence at this point, we hope to get more reports, and that's one of the things I hope we get to do with this program. One of the things we achieve. But at the time of the lunar eclipse last Saturday night, a cluster of objects it appears streaked down across New England. It appears to have come down the coast of Maine. The cluster passed over Brookline, Massachusetts, out in the West End of Boston. That's going to be our first witness tonight. A gentleman who's standing by, I hope.
 
 [00:11:38] Art Bell:  
 No, he is. He is. I've got him right here.

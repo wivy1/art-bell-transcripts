@@ -382,10 +382,28 @@ Hi, Art. This is Kim from Pittsburgh.
 Yes, Kim.
 
 [00:30:06] Caller 9 (Kim):  
-Yeah, and well, two things. First of all, this threat by Al Qaeda about the nuclear something or other in this country-I think it's legit. I saw the guy on 60 Minutes tonight, and then later on, I was on.
+Yeah, and well, two things. First of all, this threat by Al Qaeda about the nuclear something or other in this country-I think it's legit. I saw the guy on 60 Minutes tonight.
+
+[00:30:16] Art Bell:  
+Yes.
+
+[00:30:16] Caller 9 (Kim):  
+And then later on, I was on-
 
 [00:30:20] Art Bell:  
-How did he strike you? That's what I want to know most. You know, apparently the government is trying to portray him as a-I don't know-like a loose cannon kind of. But on the other hand, he's retiring from the CIA, so.
+How did he strike you? That's what I want to know most. You know, apparently the government is trying to portray him as a-I don't know-
+
+[00:30:26] Caller 9 (Kim):  
+Wacko.
+
+[00:30:27] Art Bell:  
+Like a loose cannon kind of.
+
+[00:30:28] Caller 9 (Kim):  
+Mm-hmm.
+
+[00:30:29] Art Bell:  
+But on the other hand, he's retiring from the CIA, so.
 
 [00:30:35] Caller 9 (Kim):  
 Well, I think his truthfulness may be evaluated by how long he lasts. He may come to an unfortunate accident, I'm afraid.

@@ -348,7 +348,7 @@ Say again.
 So did the Hawaiian one.
 
 [00:34:07] Stan Deyo:  
-Yeah, yeah. Well, that's true. It did. We're kind of in new territory with some of this stuff at the moment because the signals I was getting for the thing that has affected Hawaii, the big one anyway, was west there about you know 60 to 100 miles was the easternmost tip of the area where we thought it was going to happen. So you know, I can say is that I will put a thing in English written on non-geeky when I think that there is a real threat to San Francisco.
+Yeah, yeah. Well, that's true. It did. We're kind of in new territory with some of this stuff at the moment because the signals I was getting for the thing that has affected Hawaii, the Big Island anyway, was west there about you know 60 to 100 miles was the easternmost tip of the area where we thought it was going to happen. So you know, all I can say is that I will, I will, I will put a thing in English written on non-geeky when I think that there is a real threat to San Francisco.
 
 [00:34:39] Art Bell:  
 All right, you also seem to know something about another terrorist attack. Let's get that in. What do you know about that?
@@ -681,7 +681,7 @@ Well, there was a professor, a colleague of mine at the University of Washington
 Well, I am told that those who circle our Earth in the International Space Station or any other low orbiting mechanism look down on the Earth and see these terrible, horrible fires, you know, in the world's forests, and they're just scared to death when they look down and see that. If we lose the rainforests or largely lose the rainforests, are we on the way to that ELE eventually you're talking about, or what?
 
 [01:07:42] Peter Ward:  
-If we remove all the forests and don't replace them with vegetation, yes. As you know now, so much of the rainforest is turned into grassland for hamburgers. Oh, I mean beef. This happens in Central America and in the Amazon. And if you're in the Philippines, I worked there too, and I got to see an awful lot of Philippine vegetation disappear and get replaced by some cropland. But you know as well as I, erosion removes an awful lot of that. And what's the estimate on Earth that we've lost 25% of the world's soil in the last 50 years or so?
+If we remove all the forests and don't replace them with vegetation, yes. As you know now, so much of the rainforest is turned into grassland for hamburgers. Oh, I mean beef. This happens in Central America and in the Amazon. And if you're in the Philippines, I worked there too, and I got to see an awful lot of Philippine vegetation disappear and get replaced by some cropland. But you know as well as I, erosion removes an awful lot of that. And what's the estimate, Art, that we've lost 25% of the world's soil in the last 50 years or so?
 
 [01:08:13] Art Bell:  
 I think that's right. Yes.

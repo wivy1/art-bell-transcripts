@@ -322,7 +322,13 @@ Very simple. He went into a fairly light trance quickly. He was testing himself 
 Sure.
 
 [00:22:00] Karla Turner:  
-And he mentally asked that question of himself, and immediately had a strong, startled physical reaction, and had apparently opened up a memory that he had never had any conscious thinking about at all. And he told me in exclamatory tones he saw a face. He described this very unusual face, and then in amazement he told me he saw this gigantic ship, and I didn't, you know, in the sky, a spacecraft. And he said it was huge. He said the size of a small town. It was this enormous craft, and there were a series of very strange things, including some non-human phone call that we received right when he said that. The phone rang, and I got this extraordinarily, almost metallic or insectoid-sounding chattering on the other end of the line at me, and then it just went dead, and I brought him out of the trance. I didn't know what had happened. We- this was just- was more than we could handle.
+And he mentally asked that question of himself, and immediately had a strong, startled physical reaction, and had apparently opened up a memory that he had never had any conscious thinking about at all. And he told me in exclamatory tones he saw a face. He described this very unusual face, and then in amazement he told me he saw this gigantic ship, and I didn't, you know, in the sky, a spacecraft. And he said it was huge. He said the size of a small town. It was this enormous craft.
+
+[00:22:26] Art Bell:  
+Wow.
+
+[00:22:26] Karla Turner:  
+And there were a series of very strange things, including some non-human phone call that we received right when he said that. The phone rang, and I got this extraordinarily, almost metallic or insectoid-sounding chattering on the other end of the line at me, and then it just went dead, and I brought him out of the trance. I didn't know what had happened. We- this was just- was more than we could handle.
 
 [00:22:55] Art Bell:  
 Yeah, I'm sure it was. That's- it's really odd.

@@ -677,8 +677,8 @@ Yes, I will allow that. What specifically should I write as your prediction?
 [00:47:43] Caller 14:  
 Okay, my prediction is an 8-plus epicenter off the- It's the northern plate and the Pacific plate where they meet in Cape Mendocino area, and this indicator of that methane coming up out of the San Andreas just sounds to me like it's about to peel away, so an 8-plus earthquake in Mendocino area, north of San Francisco. But I mean, I heard them last night. Everybody's feeling that this is about to happen here.
 
-[00:48:13] Art Bell:  
-Does a feeling like that for somebody like yourself get strong enough that you would move?
+[00:48:11] Art Bell:  
+Mm-hmm. Does a feeling like that for somebody like yourself get strong enough that you would move?
 
 [00:48:21] Caller 14:  
 Well, you know, it seems like there's so much happening all over the place. I mean, we've heard the predictions in Wyoming, and just about where are you going to go? Alaska had one in '64, and by the way, this feeling that I get, I had this feeling prior to the '89 earthquake that Jim Berkland predicted, the Big Bear Landers quakes in Southern California, and when I was a kid, the '71 earthquake in Newhall, Saugus, and it's just sort of a like a when you're going over whoopie dews or when a plane is descending to land, you get that feeling in your gut,
@@ -791,20 +791,20 @@ Sure.
 [00:55:56] Caller 16 (Joy):  
 I don't really. I only have a sense that in the revelation, it was that he had been dead for some time, and that the information came to light because of someone that was captured, or whatever records documents that they had, but that, or it may be that he was killed as a result of the battle. But I just think we finally figure out where he is, and that he will be deceased once we find out.
 
-[00:56:35] Art Bell:  
-All right, it's going to be prediction number 71, and I hope we get them too. But you know what, I've come to the conclusion, as I think many have, that whether we get Bin Laden or not, terrorism is going to continue.
+[00:56:34] Art Bell:  
+Mm-hmm. All right, it's going to be prediction number 71, and I hope we get them too. But you know what, I've come to the conclusion, as I think many have, that whether we get Bin Laden or not, terrorism is going to continue.
 
 [00:56:50] Caller 16 (Joy):  
 I agree 100% with that. I would like to see you know some of the people that are still hurting as a result of 9/11, at least feel some sense of justice, or not closure. There's never closure for something like that.
 
 [00:57:12] Art Bell:  
-No, there really isn't. Not even
+No, there really isn't. Not even if-
 
 [00:57:14] Caller 16 (Joy):  
-At least putting things to rest.
+At least putting, putting things to rest.
 
 [00:57:16] Art Bell:  
-Not even if we get Bin Laden and execute him. People think there'll be closure, but suddenly it's empty.
+Mm-hmm. Not even if we get Bin Laden and execute him. People think there'll be closure, but suddenly it's empty.
 
 [00:57:23] Caller 16 (Joy):  
 Yes, that's the way I think so.
@@ -848,7 +848,7 @@ Reviewing some more of the 2009 predictions. Let me go through a few more here. 
 Number 72 was a lady who interpreted her dream about spider webs and so forth to be the demise of the entire World Wide Web. That was number 72, and now on to number 73. This would be, let's see, east of the Rockies, I believe. You're on the air.
 
 [01:01:55] Caller 18 (Janice):  
-Oh, the second week of May, y'all. Good evening. This is Janice, and I am from Upstate New York, maybe 50 miles south of Syracuse.
+Oh, just a second, let me turn my radio off. Good evening. This is Janice, and I am from Upstate New York, maybe 50 miles south of Syracuse.
 
 [01:02:06] Art Bell:  
 Hi, Janice.

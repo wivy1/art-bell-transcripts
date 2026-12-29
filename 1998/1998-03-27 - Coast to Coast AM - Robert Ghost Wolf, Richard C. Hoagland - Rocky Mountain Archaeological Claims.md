@@ -355,7 +355,7 @@ Wow.
 And there was nothing but mountains everywhere. I mean, just everywhere.
 
 [00:41:07] Art Bell:  
-So even you were not willing to make this trek, this journey until you had seen some photographs?
+So even you then, even you were not willing to make this trek, this journey until you had seen some photographs?
 
 [00:41:18] Robert Ghost Wolf:  
 Yes. Because I hear a lot, and to make a journey like this, to invest time, to talk to elders, to ask them to come, and to ask them what they knew about this location, to ask them if they had any stories or they had any knowledge of these kinds of places, people get very skeptical. Skeptical, skeptical, skeptical.
@@ -385,7 +385,13 @@ storm after storm raging over that area. Very dangerous journey indeed. All righ
 Okay, we have these posted up at `www.wolflodge.org`. That's `www.wolflodge.org`, aren't she?
 
 [00:43:41] Art Bell:  
-Right. Or you may go to my site. And now we must consider the fact that the bulk of the people out there do not have computers. The bulk of the people don't have computers, so it is time to tell them, describe for them, those who are able to see the photographs, and most particularly those who are not able to see them right now. What you found?
+Right. Or you may go to my site. And now we must consider the fact that the bulk of the people out there do not have computers. The bulk of the people don't have computers, so it is time to tell them, describe for them, those who are able to see the photographs, and most particularly those who are not able to see them right now,
+
+[00:44:06] Robert Ghost Wolf:  
+Mm-hmm.
+
+[00:44:07] Art Bell:  
+what you found.
 
 [00:44:09] Robert Ghost Wolf:  
 Okay. What I found, I talk about in my books, Last Cry and Winds of Change. Last Cry is basically Volume 1, and Winds of Change is Volume 2. And I speak about ancient sites and ancient cities being discovered. There are eight such locations like this that I know of.
@@ -556,7 +562,13 @@ I am. No, I'm not.
 He does a lot of incredible work, and he's really be worth you having on the show one day. But we get into Dan a little later as we go down.
 
 [00:58:56] Art Bell:  
-Before we leave the Griffin, I still am not. That they are regarded as guardians, or they point. Do they point the way?
+Before we leave the Griffin, I still am not. That they are regarded as guardians,
+
+[00:59:02] Robert Ghost Wolf:  
+They're guardians, protectors.
+
+[00:59:02] Art Bell:  
+or they point. Do they point the way?
 
 [00:59:04] Robert Ghost Wolf:  
 They chase away evil spirits. They guard against the evil forces. They guard against the dark. In a Native American understanding, this would be like the winged beings. It would go back as we go back through various cultures. Sometimes they're considered dragons.

@@ -839,10 +839,22 @@ Well you know it's strange that you would mention all of this now I remember in 
 No, because I didn't know the significance of it. I just looked at it as a couple of old silver dimes.
 
 [00:34:01] Art Bell:  
-So now suddenly you relate it back to the hole in the property. Exactly, I see. Exactly.
+So now suddenly you relate it back to the hole in the property.
 
-[00:34:07] Mel Waters:  
-So I got this. You know. So that kind of explains why the buckle would be taken from me.
+[00:34:05] Mel Waters:  
+Exactly.
+
+[00:34:05] Art Bell:  
+I see.
+
+[00:34:06] Mel Waters:  
+Exactly. So I got this.
+
+[00:34:07] Art Bell:  
+I see.
+
+[00:34:08] Mel Waters:  
+You know. So that kind of explains why the buckle would be taken from me.
 
 [00:34:13] Art Bell:  
 I suppose so. It might be proof of something other than who knows what.

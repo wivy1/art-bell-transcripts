@@ -170,7 +170,13 @@ David, very end. Yeah.
 Well, I'm listening for the obvious words, you know.
 
 [00:16:10] Art Bell:  
-All right. The other one I love so much is the one where you've got the microphone. I know. Right in your child's face.
+All right. The other one I love so much is the one where you've got the microphone
+
+[00:16:15] David John Oates:  
+I know.
+
+[00:16:16] Art Bell:  
+right in your child's face.
 
 [00:16:18] David John Oates:  
 I've got that pulled up right now. I'm chasing around the room with the tape player. She suddenly sees this tape player and reaches out for it.
@@ -389,7 +395,19 @@ And that's when he says, "We will solve the mess, and they will get it." And not
 Well, wait a minute. We will solve the mess, and what?
 
 [00:26:35] David John Oates:  
-And they will get her. In other words, they're after Monica. Okay. Yep. Okay, so here we go. Notice the word "solve." He's really emphasizing this. We're thrilled with this, and now he's both getting. We're thrilled with this, and now he's both getting. We're thrilled with this, and now he's both getting. That says we'll solve, not we will solve. So, which brings up an interesting point. Someone actually rang the office today and asked me to say to talk about on the air reversal checkpoints. I actually have very strict research protocols that we follow through before I will quote any reversal. And one is the syllable count must be correct. In other words, that says we'll solve, which is one syllable, which as opposed to we will solve. I'm looking for spacings at the beginnings, the spacings between each word.
+And they will get her.
+
+[00:26:37] Art Bell:  
+And they will- Oh.
+
+[00:26:37] David John Oates:  
+In other words, they're after Monica. Okay?
+
+[00:26:40] Art Bell:  
+Yep.
+
+[00:26:41] David John Oates:  
+Okay, so here we go. Notice the word "solve." He's really emphasizing this. We're thrilled with this, and now he's both getting. We're thrilled with this, and now he's both getting. We're thrilled with this, and now he's both getting. That says we'll solve, not we will solve. So, which brings up an interesting point. Someone actually rang the office today and asked me to say to talk about on the air reversal checkpoints. I actually have very strict research protocols that we follow through before I will quote any reversal. And one is the syllable count must be correct. In other words, that says we'll solve, which is one syllable, which as opposed to we will solve. I'm looking for spacings at the beginnings, the spacings between each word.
 
 [00:27:25] Art Bell:  
 Sure.
@@ -410,7 +428,13 @@ Well, that's where I was going. I was, and I think I asked you this last time yo
 Yep,
 
 [00:28:27] Art Bell:  
-And I wanted to make the president look good, and I wanted to spin this thing in reverse, so he sounded great. Yep. Could I do it?
+And I wanted to make the president look good, and I wanted to spin this thing in reverse, so he sounded great.
+
+[00:28:33] David John Oates:  
+Yep.
+
+[00:28:34] Art Bell:  
+Could I do it?
 
 [00:28:35] David John Oates:  
 If you're following the research protocols, I really don't think you can. I mean, you're looking for what is there, and if you and I document what is there, I've gone into tapes with the one thought in I'm you know because I'm human, I have my own biases, you know, and I've gone into tapes with thinking one thing to find something completely different. That's happened to me on more than one occasion. Not so with the Clinton sex tapes. I must admit, I went in with one thought, and it was validated.
@@ -476,7 +500,13 @@ We understand.
 Yep. Okay. So here we go. Making sure I've got the edited version up. Yes, I do. Well, I messed up the other day. I actually played it on the air. Okay. So here we go. A woman in a sheep. A woman in a sheep. A woman in a sheep. Okay.
 
 [00:31:36] Art Bell:  
-Oh my, my, my! You know what? The bleep almost didn't quite cover. I mean, it covered enough of it legally, thank you. Yeah. But I heard it, David. I heard it.
+Oh my, my, my! You know what? The bleep almost didn't quite cover. I mean, it covered enough of it legally, thank you.
+
+[00:31:47] David John Oates:  
+Yeah.
+
+[00:31:47] Art Bell:  
+But I heard it, David. I heard it.
 
 [00:31:50] David John Oates:  
 Oh, very, very clear reversal. Here we have another one. This is a mystery. I always like to put a couple of mysteries out every now and then on your program. If anyone has the answer to this reversal, please fax me. Now, don't call my main hotline number. Fax me. My fax number is 760-732-0229. 760-732-0229.

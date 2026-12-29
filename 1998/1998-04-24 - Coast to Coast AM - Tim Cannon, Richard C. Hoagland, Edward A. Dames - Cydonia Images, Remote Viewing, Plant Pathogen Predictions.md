@@ -251,7 +251,13 @@ Well, no, no, no, half a million.
 Well, even half a million.
 
 [00:27:35] Richard C. Hoagland:  
-But half a million years of sandstorms will tend to do in architecture. Yeah. Look, the key thing is you're going to see extraordinary regular geometry and Carl Sagan said to us before he left us that intelligent life on Earth first manifests itself in the geometric regularity of its design. When you see this kind of repeating, regular room-sized geometry with right angles, and there are some windows and doors visible if you look carefully, okay. On the top of this one pyramid, and all I've had time to do is the one little section on the top of the pyramid. There is a larger view of the whole complex, but the real close-up which shows this amazing geometric regularity is only one little portion of a vast field of exploration. I mean, this is like armchair archaeology, interplanetary armchair archaeology at its finest. This really one heck of a birthday present.
+But half a million years of sandstorms will tend to do in architecture.
+
+[00:27:39] Art Bell:  
+Yeah.
+
+[00:27:40] Richard C. Hoagland:  
+Look, the key thing is you're going to see extraordinary regular geometry and Carl Sagan said to us before he left us that intelligent life on Earth first manifests itself in the geometric regularity of its design. When you see this kind of repeating, regular room-sized geometry with right angles, and there are some windows and doors visible if you look carefully, okay. On the top of this one pyramid, and all I've had time to do is the one little section on the top of the pyramid. There is a larger view of the whole complex, but the real close-up which shows this amazing geometric regularity is only one little portion of a vast field of exploration. I mean, this is like armchair archaeology, interplanetary armchair archaeology at its finest. This really one heck of a birthday present.
 
 [00:28:32] Art Bell:  
 Oh well, I'm so happy for you. I just again, I want to warn people because a lot of times they look at what you have, same thing you've looked at, and they don't see what you, or an archaeologist, or an astronomer, see clearly.
@@ -1412,7 +1418,13 @@ Is there? Do you do? You know, in the military, they do forecasts of. They used 
 Yes, we do.
 
 [02:11:45] Art Bell:  
-How many people would die in a nuclear war? And blah blah blah blah. Yes. Have you done that kind of forecasting with regard to what you see coming?
+How many people would die in a nuclear war? And blah blah blah blah.
+
+[02:11:49] Edward A. Dames:  
+Yes.
+
+[02:11:50] Art Bell:  
+Have you done that kind of forecasting with regard to what you see coming?
 
 [02:11:56] Edward A. Dames:  
 No.

@@ -638,7 +638,13 @@ Absolutely.
 But you see, on a telephone, you're limited to about three kilohertz, which makes it sound like a tin can. I mean, that's the way a phone works.
 
 [00:33:31] Caller 8 (Gary):  
-Okay. Well, if you'll allow me, I have a few comments and maybe a suggestion if I can. Yeah. One beam beam from Texas, and I'm a former Marine and a former police officer, and everything. On the death penalty, people need to put this thing into perspective. They go to the movies and they see the villain in the movies, and they see the guy do the bad things, and then finally the bad guy gets his just desserts at the end of the movie. Well, if you could go out to each and individual crime scene out here and somehow or another make a videotape of what went on exactly at this crime scene and present it to the public, I have a feeling that everybody would change their mind about capital punishment.
+Okay. Well, if you'll allow me, I have a few comments and maybe a suggestion if I can.
+
+[00:33:37] Art Bell:  
+Yes.
+
+[00:33:37] Caller 8 (Gary):  
+One, being, being from Texas, and I'm a former Marine and a former police officer, and everything. On the death penalty, people need to put this thing into perspective. They go to the movies and they see the villain in the movies, and they see the guy do the bad things, and then finally the bad guy gets his just desserts at the end of the movie. Well, if you could go out to each and individual crime scene out here and somehow or another make a videotape of what went on exactly at this crime scene and present it to the public, I have a feeling that everybody would change their mind about capital punishment.
 
 [00:34:18] Art Bell:  
 Well, I suspect you may be correct. I'm not sure. I'm not sure you're correct about the movies. As a matter of fact, I've noticed the exact opposite. There was a day in America when most movies that were made, as you pointed out, that the bad guy in the end got his just desserts. More and more frequently today, creative producers have it just the other way, and the bad guy gets away.
@@ -905,7 +911,13 @@ That's correct. Right? Yeah, we have a lot of different pages. We broke it up in
 All right, I want to ask your opinion on something because we're both hams, and hams over the years have somewhat looked askance at CBs, and in that same sense, when WebTV came along, I thought, boy, this is going to be like you know the CB compared to ham radio, but in fact, WebTV is quite incredible, isn't it?
 
 [00:52:57] Keith Rowland:  
-Yes, I was very impressed with it. I've looked at it at the local stores down here and went into the store and called up our Web page and it looked rather good, and I was real impressed. It was very, very easy to use and fairly fast. Yeah. And I really liked the way it looked.
+Yes, I was very impressed with it. I've looked at it at the local stores down here and went into the store and called up our Web page and it looked rather good, and I was real impressed. It was very, very easy to use and fairly fast.
+
+[00:53:11] Art Bell:  
+Yeah.
+
+[00:53:11] Keith Rowland:  
+And I really liked the way it looked.
 
 [00:53:13] Art Bell:  
 Yeah. I mean, before, of course, I advertised anything, they sent it to me, so I've got WebTV here, and gosh, it's using a 33.6 modem. It connects incredibly quickly. It allows me RealAudio, so you can listen to archive shows, that kind of thing, and it's really all there. Now, obviously, you do get more with a computer, with storage, but WebTV is extremely impressive.
@@ -1145,10 +1157,16 @@ All right.
 A lot of people I know that were in the old ParaChat rooms were sort of complaining about you putting a password system.
 
 [01:13:26] Art Bell:  
-Well, we just covered that. Yeah. I don't. I. I'm glad we have done it. This is Art saying that because we
+Well, we just covered that.
+
+[01:13:28] Caller 14:  
+Yeah.
+
+[01:13:28] Art Bell:  
+I don't. I. I'm glad we have done it. This is Art saying that because-
 
 [01:13:33] Keith Rowland:  
-We had intended all along when we first put the chat room on the page to have it be a registered system. It's just that the ParaChat software was very costly to do that, and we found an alternative one. But it was always intended to do that. I mean, the BBS system went on the website and it was a registered system. You know, if we had a lot of trouble in the ParaChat room, you may not have seen it, but I would say on a daily basis we had people coming in there and being vulgar and attacking people, and that's just something that we don't want in our chat room. And there's plenty of other chat rooms on the internet to go to that you can do that. This one's just not going to be one of them. Now, when you register for the chat room, only I know your name and your email address. You can still go into the chat room. You can you pick whatever alias name you want, whatever nickname you want, and nobody can figure out who you are. In fact, you can't even track down their IP address like you could in ParaChat. So our room is in fact more anonymous than the ParaChat system. Yet I have the ability to kick out any troublemakers, and that's what I want to do. You know, again, you mind your manners. You're welcome to come in there as often as you want. Well,
+Yeah, we, we had intended all along when we first put the chat room on the page to have it be a registered system. It's just that the ParaChat software was very costly to do that, and we found an alternative one. But it was always intended to do that. I mean, the BBS system went on the website and it was a registered system. You know, if we had a lot of trouble in the ParaChat room, you may not have seen it, but I would say on a daily basis we had people coming in there and being vulgar and attacking people, and that's just something that we don't want in our chat room. And there's plenty of other chat rooms on the internet to go to that you can do that. This one's just not going to be one of them. Now, when you register for the chat room, only I know your name and your email address. You can still go into the chat room. You can you pick whatever alias name you want, whatever nickname you want, and nobody can figure out who you are. In fact, you can't even track down their IP address like you could in ParaChat. So our room is in fact more anonymous than the ParaChat system. Yet I have the ability to kick out any troublemakers, and that's what I want to do. You know, again, you mind your manners. You're welcome to come in there as often as you want. Well,
 
 [01:14:41] Caller 14:  
 Unfortunately, while you are sort of separating the wheat from the chaff, as it were, a lot of the wheat went with the chaff, and some people have sort of accused of being a quote unquote fascist in those.
@@ -2012,7 +2030,19 @@ That's good.
 Oh, is this Art?
 
 [01:50:43] Art Bell:  
-Yes, of course. Oh, I'm the only one here. I mean, who else? Who else is going to be here? There you go. Great. So, a magical Sedona, and your question is: Have I heard anything else from the Vatican priest who wrote the letter? The answer is no.
+Yes, of course.
+
+[01:50:44] Caller 34 (Bill):  
+Oh. Oh, hi, Art.
+
+[01:50:44] Art Bell:  
+I'm the only one here. I mean, who else? Who else is going to be here?
+
+[01:50:47] Caller 34 (Bill):  
+There you go. Great.
+
+[01:50:49] Art Bell:  
+So, a magical Sedona, and your question is: Have I heard anything else from the Vatican priest who wrote the letter? The answer is no.
 
 [01:50:57] Caller 34 (Bill):  
 Well, how about?
@@ -2243,7 +2273,7 @@ Uh huh.
 And they're canceling the 800 number and doing a bunch of different stuff that will result, if it happens to me, in my having to cancel the account and go with a provider and change my email address. It's really going to be a pain in the neck.
 
 [02:02:49] Caller 39:  
-Oh, I see. So, so it's nothing that's affecting all of us, just-
+Oh, I see. So, so it's nothing that's affecting all of us, just, just-
 
 [02:02:52] Art Bell:  
 Ah, no, no, it won't affect everybody.
@@ -2594,10 +2624,10 @@ I know. Look, I would love to talk to Farrakhan. I think Farrakhan. I disagree w
 I'm Al Sharpton. I'm Jesse Jackson. You know, I love your show too, and I wish you came on cable too. I'm in Chicago and listen to you on WLS.
 
 [02:22:14] Art Bell:  
-Indeed, sir. Wish you came on along.
+Indeed, sir.
 
 [02:22:15] Caller 46:  
-God bless you. Assalamualaikum to you.
+I wish you, wish you came on longer. God bless you. Assalamualaikum to you.
 
 [02:22:19] Art Bell:  
 Thanks for the call. Oh yes, I have been so close to getting an interview with Louis Farrakhan. I consider him to be a very, very intriguing individual, more so than the Reverend Sharpton, Al Sharpton, Louis Farrakhan. For all the racist things that he has said, is undeniably brilliant, and would make a fantastic, an utterly fantastic interview. He's very high on my list of those I would like to interview, and a lot of what he says makes absolute sense. And I'll tell you, I watched him in an interview on Meet the Press. It was now probably a month or two ago, and they took their best shots at Farrakhan, and not only did he hold his ground, but he fed it back to them double. And it was one of the most brilliant interviews I've ever seen. So, would I like to interview Farrakhan? You bet I would. West of the Rockies, you're on the air.
@@ -2990,7 +3020,19 @@ Well, that's right. I happen to agree with you, and because something is scary o
 Right. You can't stick your head in the sand.
 
 [02:43:11] Art Bell:  
-Well, you can. You know, you can if you want. That's true. Thank you very much for the call. You can if you want. I just choose not to do that. I choose to face what's going on around me squarely. Sometimes that is scary. And so be it. Not afraid to take a look at anything, as most of you who have listened to this program for any period of time must know by now. East of the Rockies, you're on the air. Hi.
+Well, you can.
+
+[02:43:14] Caller 55 (Joe):  
+Well, you can.
+
+[02:43:14] Art Bell:  
+You know, you, you can if you want.
+
+[02:43:16] Caller 55 (Joe):  
+That's true.
+
+[02:43:17] Art Bell:  
+Thank you very much for the call. You can if you want. I just choose not to do that. I choose to face what's going on around me squarely. Sometimes that is scary. And so be it. Not afraid to take a look at anything, as most of you who have listened to this program for any period of time must know by now. East of the Rockies, you're on the air. Hi.
 
 [02:43:42] Caller 56 (Alex):  
 Hi, Mister Bell. Good morning.

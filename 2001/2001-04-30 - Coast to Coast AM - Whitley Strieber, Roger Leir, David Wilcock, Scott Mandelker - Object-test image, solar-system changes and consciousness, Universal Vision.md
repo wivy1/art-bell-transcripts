@@ -2260,8 +2260,11 @@ Yeah.
 [02:59:46] Art Bell:  
 All right. Clint in Soldotna, Alaska, asks the- or states, I guess, and it's a question: "The spiral comes to an end and thus a new beginning. Is that what David is saying?"
 
+[02:59:59] Scott Mandelker:  
+Yeah.
+
 [02:59:59] David Wilcock:  
-Yeah. Yeah. I mean, what's happening here? I know that my explanation probably sounded a little abstruse because it's hard to explain something. I've actually never had to answer a question like that on the air before. The timelines, the way that we need to understand this is really quite simple. The galaxy has- Art, you've seen a magnet and you've seen the flux lines around a magnet. You ever do that experiment when you're a kid where you put a magnet under a piece of paper and you see the iron filings make lines?
+Yeah. I mean, what's happening here? I know that my explanation probably sounded a little abstruse because it's hard to explain something. I've actually never had to answer a question like that on the air before. The timelines, the way that we need to understand this is really quite simple. The galaxy has- Art, you've seen a magnet and you've seen the flux lines around a magnet. You ever do that experiment when you're a kid where you put a magnet under a piece of paper and you see the iron filings make lines?
 
 [03:00:31] Art Bell:  
 Yes.

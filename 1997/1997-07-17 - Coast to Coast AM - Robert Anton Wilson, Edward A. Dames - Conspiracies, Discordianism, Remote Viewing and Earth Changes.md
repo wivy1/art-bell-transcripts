@@ -1208,10 +1208,19 @@ Yes, I mentioned him a while ago. I think Reich has never received a fair hearin
 I think that the Murder of Christ by Wilhelm Reich is one of the most profound books I've read.
 
 [01:19:11] Robert Anton Wilson:  
-Yeah, I would. I agree. That's one of his. He was not even smarter than
+Yeah, I would. I agree. That's one of his-
+
+[01:19:13] Caller 15:  
+And regarding that, martyrdom or smarterdom.
 
 [01:19:19] Art Bell:  
-Or smarter than. All right, that's about it. All right, that's it. Then east of the Rockies, without much time, you're on there with Robert Anton Wilson. Hi.
+All right.
+
+[01:19:19] Caller 15:  
+That's about it.
+
+[01:19:20] Art Bell:  
+All right. That's it, then. East of the Rockies, without much time, you're on the air with Robert Anton Wilson. Hi.
 
 [01:19:26] Caller 16:  
 Hi, I'm calling from Duluth.
@@ -1337,7 +1346,7 @@ All right. Thank you very much.
 Thank you.
 
 [01:29:02] Art Bell:  
-Take care. That's right. I, it'd be so boring, wouldn't talking about the same thing every night. I just couldn't do it, so I don't. You know, where is some rule written down in talk radio that you will discuss the following things for three to five hours every night? You will inject the latest political conspiracy to discuss. You will talk of Newt Gingrich's spine or how he just had a purge and got rid of somebody who might have been trying to get rid of him. And you know, that's okay to talk about, but not for five hours every night. There's more to life. East of the Rockies, you're on the air. Hi,
+Take care. That's right. I, it'd be so boring, wouldn't it, talking about the same thing every night? I just couldn't do it, so I don't. You know, where is some rule written down in talk radio that you will discuss the following things for three to five hours every night? You will inject the latest political conspiracy to discuss. You will talk of Newt Gingrich's spine or how he just had a purge and got rid of somebody who might have been trying to get rid of him. And you know, that's okay to talk about, but not for five hours every night. There's more to life. East of the Rockies, you're on the air. Hi,
 
 [01:29:42] Caller 18 (Tracy):  
 Mr. Bell. My name is Tracy. I'm calling from Shenandoah Valley, Virginia.
@@ -2907,7 +2916,19 @@ That's true. I've heard their ads.
 Yeah, me too.
 
 [03:10:29] Art Bell:  
-But she had a good point. I mean, maybe she wants to sell it herself and avoid the, you know, the whatever it is, 6%. 6% commission. Yeah. So, the internet's not a bad idea. I mean, ultimately, that's going to be a great place to go shopping.
+But she had a good point. I mean, maybe she wants to sell it herself and avoid the, you know, the whatever it is, 6%.
+
+[03:10:36] Caller 30 (Robert):  
+6% commission.
+
+[03:10:37] Art Bell:  
+Yeah.
+
+[03:10:37] Caller 30 (Robert):  
+Yeah.
+
+[03:10:37] Art Bell:  
+So, the internet's not a bad idea. I mean, ultimately, that's going to be a great place to go shopping.
 
 [03:10:43] Caller 30 (Robert):  
 The fellow they called the time traveler from 2012.

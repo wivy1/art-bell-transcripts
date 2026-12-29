@@ -364,13 +364,13 @@ No, that's quite all right.
 Okay, that's great. But anyways, yeah, I'm surprised to be talking to you because you're such a great, great person.
 
 [00:35:47] Art Bell:  
-No, no,
+No, no, I'm not.
 
 [00:35:47] Caller 6:  
-I've been looking for you for forever.
+I've been listening to you for forever.
 
 [00:35:49] Art Bell:  
-All I am is a talk show host, sir.
+I'm just- all I am is a talk show host, sir.
 
 [00:35:50] Caller 6:  
 Yes, yes, sir. I understand. It's that, and also, I'm in shock, but anyways,

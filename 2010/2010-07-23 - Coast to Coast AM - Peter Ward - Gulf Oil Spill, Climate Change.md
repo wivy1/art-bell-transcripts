@@ -1029,7 +1029,10 @@ It is, and you're on the air.
 Okay, very good. Art, one of the reasons I love you is that you know how to make radio by the art of the panic. When you panic, you don't panic, and you get great radio. With that being said, to Doctor Ward: Doctor Ward is a fellow Seattleite, and as you know, Seattleites are probably the smartest people in the country. In fact, we almost walk like gods among the people. The rest of the United States. I want to challenge you on your statement of voice of reason that you said by saying that Art is the voice of reason, you said that basically that George Noory is not. Now, as a Nooryite who is committed to Coastianity, the Coastianity, which is basically a religion, George Noory's voice and what he has in his head, he does so much to keep so many people calm that it's actually it's absolutely unbelievable. So, I mean,
 
 [02:23:50] Peter Ward:  
-I don't think I said that. Do you remember me saying anything about George Noory? I was on his show just two weeks ago.
+I don't think I said that. Art, do you remember me saying anything about George Noory? I was on his show just two weeks ago.
+
+[02:23:56] Art Bell:  
+No.
 
 [02:23:56] Caller 12:  
 You said voice of reason. You said a voice of reason. George Noory is the voice of reason. The kind of stuff that guy has gotten in his head and how he runs this program. I mean, he is the voice of reason.

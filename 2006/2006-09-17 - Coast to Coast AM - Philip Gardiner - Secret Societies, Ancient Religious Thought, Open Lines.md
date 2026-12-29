@@ -532,7 +532,7 @@ Oh.
 So you're actually rewarded, but for actually going that far, and you kiss the backside of the woman.
 
 [00:56:47] Art Bell:  
-Well, that certainly beats the goat that would.
+Well, that certainly beats the goat that would otherwise...
 
 [00:56:51] Philip Gardiner:  
 Oh yeah.

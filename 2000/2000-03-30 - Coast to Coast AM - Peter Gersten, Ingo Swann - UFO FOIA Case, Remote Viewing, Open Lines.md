@@ -983,10 +983,22 @@ Oh dear. Actually, when you think of the larger societal picture and the balance
 No.
 
 [01:12:29] Ingo Swann:  
-No, no. I was told behind the scenes as early as 1973 that even if we-I was told in secret or in confidentiality-that even if we did succeed at demonstrating something along these lines at Stanford, that eventually it would be obliterated because if something like that becomes good enough, then it's a threat potential against everybody's closely guarded secrets. And so, but at that time during the Cold War, you notice that the program was closed down almost immediately that the Cold War was over with. That's right.
+No, no. I was told behind the scenes as early as 1973 that even if we-I was told in secret or in confidentiality-that even if we did succeed at demonstrating something along these lines at Stanford, that eventually it would be obliterated because if something like that becomes good enough, then it's a threat potential against everybody's closely guarded secrets. And so, but at that time during the Cold War, you notice that the program was closed down almost immediately that the Cold War was over with.
+
+[01:13:05] Art Bell:  
+That's right.
+
+[01:13:05] Ingo Swann:  
+Right?
 
 [01:13:06] Art Bell:  
-Well, supposedly, yes.
+Well, well-
+
+[01:13:06] Ingo Swann:  
+Okay.
+
+[01:13:07] Art Bell:  
+Supposedly, yes.
 
 [01:13:08] Ingo Swann:  
 Yes. So this kind of development wasn't needed anymore because the American effort was a response to the Soviet effort, and when the Soviet effort collapsed and went away, then there was no need for it anymore in America. So now a public a publicity program had to get going, saying yes, we looked at it, but it didn't work, and hoping that the 20-year period wasn't noticed.
@@ -1217,10 +1229,10 @@ Posting go.
 So then, we should imagine it's certainly possible they have something going, and if they don't, then they're not paying proper, careful attention to national security.
 
 [01:28:49] Ingo Swann:  
-That's right.
+That's right. Absolutely.
 
 [01:28:51] Art Bell:  
-Absolutely. Now, now, why won't any of the other remote viewers say that? I mean, inevitably, almost to the one, they say, "Oh no, there's no program going on now. Politics killed it. It was an embarrassment. All the rest of it. It's dead. I guarantee you, there's nothing going on now." That's what they say. Do they lack imagination?
+Now, now, why won't any of the other remote viewers say that? I mean, inevitably, almost to the one, they say, "Oh no, there's no program going on now. Politics killed it. It was an embarrassment. All the rest of it. It's dead. I guarantee you, there's nothing going on now." That's what they say. Do they lack imagination?
 
 [01:29:14] Ingo Swann:  
 Well, as you know, I don't like to talk about other people.
@@ -1322,7 +1334,13 @@ Would I? Would I regard that location as a neighbor?
 No.
 
 [01:35:46] Art Bell:  
-No. No. Is the location you're talking about still a matter classified matter?
+No.
+
+[01:35:47] Ingo Swann:  
+No.
+
+[01:35:50] Art Bell:  
+Um, is the location you're talking about still a matter- a classified matter?
 
 [01:35:56] Ingo Swann:  
 It's been well. I mean, it never even got to the point where it needed to be classified. I mean, you can just wipe this away without even classifying it. That place is not there anymore. That I know.
@@ -1583,7 +1601,7 @@ Pheromones.
 Pheromones. Thank you.
 
 [01:54:24] Ingo Swann:  
-Well, I mean, for many years the conventional scientific establishment denied the existence of human pheromones.
+Well, I mean, for many years the conventional scientific establishment denied the existence of human pheromones. And-
 
 [01:54:32] Art Bell:  
 That's true.
@@ -2042,7 +2060,7 @@ Oh, yes.
 Right.
 
 [02:29:54] Ingo Swann:  
-Oh, that's Alice. What's her name's book?
+Oh, that's Alice what's-her-name's book, my dear friend.
 
 [02:29:57] Art Bell:  
 Yes, that's right. That's right.
@@ -2798,7 +2816,13 @@ Good morning to you.
 Yes, sir. Need to know something. This is Doug in Houston.
 
 [03:02:15] Art Bell:  
-Need to know? Well, do you have a security clearance high enough? Need to know basis, you know.
+Need to know?
+
+[03:02:17] Caller 6 (Doug):  
+Yes.
+
+[03:02:17] Art Bell:  
+Well, do you have a, a, a security clearance high enough? Need- need to know basis, you know.
 
 [03:02:24] Caller 6 (Doug):  
 Okay, well, listen, I need to ask you something.
@@ -2846,6 +2870,9 @@ By the way, I destroyed you guys by accident yesterday. I said Houston was hit w
 Fort Worth.
 
 [03:03:28] Art Bell:  
+Yeah.
+
+[03:03:28] Caller 6 (Doug):  
 I used to live up there pretty close.
 
 [03:03:29] Art Bell:  

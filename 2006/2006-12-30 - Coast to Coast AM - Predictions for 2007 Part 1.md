@@ -103,7 +103,13 @@ Well, you have to understand that there is that prophecy of the Mahdi rising, an
 All right, all right. You have made official prediction number three, and of course, the thing about making predictions on the air is there is no hocus pocus involved. Everybody gets to hear it. Everybody gets to record it. And baby, if you hit it, you really hit it. I'm Art Bell. Here I am. Here I am, indeed. By the way, we're still doing the show virtually the same way we did in Manila, and there are call screeners. And the reason for that, when I was in Manila, was because, well, of course, I couldn't get telephone lines to answer myself in Manila, and even if I could, you all would have been making very, very expensive long-distance calls. So obviously, that was a no-no. We're doing it now here because we did not have time to get phone lines, enough phone lines, you know, hooked up in the old way we did it. So that will probably eventually occur here. Just let you know it is predictions for 2007. And again, I'm asking, please reach into thy psychic center, think about it hard before you call, and come up with something that you think really is going to occur in 2007. Now, we always get the Antichrist will be back. We always get, well, we get a lot of things that are sort of just normal that are sort of, I don't know. I think in many cases they're more wishes than they are actually thought-out predictions, or predictions that come from your psychic center. So, back to the prediction lines in a moment. Back to business. East of the Rockies, you are on the air to make an official prediction for two zero zero seven.
 
 [00:22:04] Caller 4 (Mark):  
-It's a pleasure, Art, to speak with again. This is Mark from Kansas City. Hey. If I could jar your memory, the last time we spoke was just after September 11th, and I made a reference to a possible prophecy, reference to the event itself in Isaiah. If you can remember that, when the towers fell, and that was
+It's a pleasure, Art, to speak with again. This is Mark from Kansas City.
+
+[00:22:08] Art Bell:  
+Hey.
+
+[00:22:09] Caller 4 (Mark):  
+If I could jar your memory, the last time we spoke was just after September 11th, and I made a reference to a possible prophecy, reference to the event itself in Isaiah. If you can remember that, when the towers fell, and that was
 
 [00:22:25] Art Bell:  
 Vaguely, just vaguely. I've got to be honest with you.

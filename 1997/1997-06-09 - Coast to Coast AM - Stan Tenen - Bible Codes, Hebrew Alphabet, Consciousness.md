@@ -496,7 +496,7 @@ So the Bible is not just a story that contains prophecy and that we could debate
 Have you experienced this yourself?
 
 [00:57:45] Stan Tenen:  
-Answer is yes, but I don't want to build myself up. I've experienced some of it. I'm not a guru and I'm not a master. I'm researcher. I've done enough to tell you of my own experience.
+The short answer is yes, but I don't want to build myself up. I've experienced some of it. I'm not a guru and I'm not a master. I'm researcher. I've done enough to tell you of my own experience.
 
 [00:57:57] Art Bell:  
 We have, but according to your own words, you don't have to be all of that.

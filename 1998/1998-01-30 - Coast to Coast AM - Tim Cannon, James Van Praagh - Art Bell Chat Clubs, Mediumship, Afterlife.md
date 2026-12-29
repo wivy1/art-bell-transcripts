@@ -251,7 +251,7 @@ How good? NDEs, near-death experiences, are they one of the best proofs, do you 
 Definitely, definitely, most definitely, I would say so. More so in some ways than what I do, because, well, you know, each person has an experience; it's very real for them. But yes, I would say so, most definitely.
 
 [00:16:45] Art Bell:  
-When did you first find out that you were able to communicate across this dimensional barrier?
+Huh. When did you first find out that you were able to communicate across this dimensional barrier?
 
 [00:16:52] James Van Praagh:  
 Well, I was about let's see, 14 years ago. I went to a medium from England. A lady I was working with said to me, and I was just doing some work in an agent talent agency in a basement somewhere. She said, "Would you like to see a medium?" And I said, "What is that?" And she said, "He talks to the dead." And I didn't believe in it. I said, "Sure, let's go." It'd be a big laugh riot. And I walked in, and the first thing this man said to me was, "I see lights around you," and he said things about me which no one knew. He brought through an uncle that passed over, with a name, with details, and I was pretty blown away. And then he said to me, "You're going to start doing what I'm doing in two years." The spirit people were telling me this, and I said, "No way! I have enough trouble with the living. I want to talk to the dead." He said, "You're going to," and I thought this is fascinating. You know, I was very fascinated with this, and the research, the scientist in me, wanted to find out more. So I read up on the subject about psychic phenomena, mediumship, life after death, NDEs, and I started meditating and started just playing with the psychic stuff. And I must tell you that I was like talking to some lady once, and I said, "I feel like there's a grandmother around you," and I gave the name, and I said, "Somewhere Idaho," and she goes, "Yes, my grandmother lived in Idaho," and I said she's showing me a rose petal footstool, and she said well she did needlepoint and she made a footstool with roses, you know, and it was at her feet all the time.
@@ -815,7 +815,7 @@ Well, you know, every life should be treated with every life should be treated w
 Respect and all that, yes.
 
 [00:46:29] James Van Praagh:  
-You bet it should. First of all, we're unleashing an individual. Let's say they're upset that they're going to be dead, which mostly them they would.
+Respect. You bet it should. First of all, we're unleashing an individual. Let's say they're upset that they're going to be dead, which mostly them they would.
 
 [00:46:38] Art Bell:  
 Yeah.
@@ -1058,7 +1058,7 @@ Okay, then if animals have souls, they have spirit, they have life as we do, jus
 There you go.
 
 [01:03:32] Art Bell:  
-What do you mean there I go?
+What, what do you mean there I go?
 
 [01:03:34] James Van Praagh:  
 Well,
@@ -1292,7 +1292,7 @@ Wow.
 And for two days afterwards, the CNN bureaus all over country were still getting phone calls, so they asked me to come back.
 
 [01:16:25] Art Bell:  
-All right, I've seen this guy. He says on TV seems to be a very honest person. I'm very.
+All right, "I've seen this guy," he says, "on TV. Seems to be a very honest person. I'm very-"
 
 [01:16:30] James Van Praagh:  
 Oh, thank you.
@@ -1301,7 +1301,13 @@ Oh, thank you.
 He says I'm basically fifty-fifty on believing this stuff. But here's a question: I've heard James say it's hard to hear from people who have recently become deceased. Has James ever talked to Jesus, to God? Have you ever encountered directly, in your opinion, the God force?
 
 [01:16:56] James Van Praagh:  
-Well, Jesus being the best of the greatest medium of all time, the God force. Again, it's a hard thing to answer. Yes, God force every day. I live the living. I deal with the God force. Pure love. I mean, like I described, it's pure love. That to me is God's force, that pure healing love.
+Well, Jesus being the best- well, the greatest medium of all time, the God force. Again, it's a hard thing to answer.
+
+[01:17:04] Art Bell:  
+Mm-hmm.
+
+[01:17:06] James Van Praagh:  
+Yes, the God force every day. I live the living. I deal with the God force. Pure love. I mean, like I described, it's pure love. That to me is God's force, that pure healing love.
 
 [01:17:17] Art Bell:  
 But has there ever been a moment when you realized that you were suddenly encountering?

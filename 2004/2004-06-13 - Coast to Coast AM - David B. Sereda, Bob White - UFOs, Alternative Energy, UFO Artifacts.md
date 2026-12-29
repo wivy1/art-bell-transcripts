@@ -1010,7 +1010,13 @@ Yes, we are.
 We can't control our skies, being that given that that UFOs exist.
 
 [00:37:43] Art Bell:  
-Well, that that, Bob, that might be the exact reason why they don't say anything about it. Our military is all about control, and if they don't have control of even their own skies, can't then they're very unlikely to admit that to those.
+Well, that that, Bob, that might be the exact reason why they don't say anything about it. Our military is all about control, and if they don't have control of even their own skies-
+
+[00:37:54] Bob White:  
+We can't!
+
+[00:37:55] Art Bell:  
+Then they're very unlikely to admit that to those.
 
 [00:37:59] Bob White:  
 Panic, wouldn't it?
@@ -2453,7 +2459,13 @@ Well, I mean it's a three-hour documentary and film. I'm working on part two rig
 How much have astronauts really told you? I've had some of the oddest responses, David, when I've interviewed astronauts. Some, even some that have been to the moon, really odd responses. How about you?
 
 [02:34:20] David B. Sereda:  
-Well, the astronauts themselves, like even Edgar Mitchell, really couldn't. He couldn't conceive the idea of a zero mass spacecraft. He says, if there's no mass, there's nothing there, I look for zero mass signals. He, like many classical physicists, don't accept the UFO phenomena because they're looking for that huge energy signal tagged onto a massive spacecraft, and they don't see it.
+Well, the astronauts themselves, like even Edgar Mitchell, really couldn't. He couldn't conceive the idea of a zero mass spacecraft. He says, if there's no mass, there's nothing there.
+
+[02:34:30] Art Bell:  
+Mm-hmm.
+
+[02:34:31] David B. Sereda:  
+And I look for zero mass signals. He, like many classical physicists, don't accept the UFO phenomena because they're looking for that huge energy signal tagged onto a massive spacecraft, and they don't see it.
 
 [02:34:43] Art Bell:  
 Yes, but are there any astronauts who, in fact, reported seeing UFOs?

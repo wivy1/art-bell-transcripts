@@ -1763,13 +1763,13 @@ It's certainly possible. Yeah.
 Now,
 
 [01:56:40] Seth Shostak:  
-Mind you, it's not such a concern to me that signals that we're looking for here we assume are traveling at the speed of light, all right? Because you know, even even the farthest star in the Milky Way galaxy on the other side of the galaxy, right? The other side of town, as it were. The other side of town is a hundred thousand light years away, and you know that's a bit of a distance. That's a
+Mind you, it's not such a concern to me that signals that we're looking for here we assume are traveling at the speed of light, all right? Because you know, even even the farthest star in the Milky Way galaxy on the other side of the galaxy, right? The other side of town, as it were. The other side of town is a hundred thousand light years away, and you know that's a bit of a distance.
 
-[01:57:03] Art Bell:  
-100,000 years to get there at the speed. Yeah,
+[01:57:04] Art Bell:  
+That's a hundred thousand years to get there at the speed of light.
 
-[01:57:05] Seth Shostak:  
-It took 100,000 years to get here, so this is kind of old news. But for us, it's still new news. It'd be like reading Julius Caesar, and that's old news, but it's still interesting. But this is 100,000 years old, but that's okay because the galaxy, right, is 100 times that old. So you know, there's been plenty of time for that for those guys to have developed and sent that signal. I mean, you don't have to worry about that.
+[01:57:06] Seth Shostak:  
+Yeah, so it took 100,000 years to get here, so this is kind of old news. But for us, it's still new news. It'd be like reading Julius Caesar, and that's old news, but it's still interesting. But this is 100,000 years old, but that's okay because the galaxy, right, is 100 times that old. So you know, there's been plenty of time for that for those guys to have developed and sent that signal. I mean, you don't have to worry about that.
 
 [01:57:29] Art Bell:  
 Right.

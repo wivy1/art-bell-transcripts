@@ -326,7 +326,13 @@ Well, it sounds to me like you're telling the truth.
 Oh, I am.
 
 [00:39:15] Art Bell:  
-Sort of. Yeah, you are. I can tell from your voice. You're just telling me the truth. Now, do you think that you saw something from somewhere else?
+Sort of.
+
+[00:39:16] Caller 8:  
+Oh, I am.
+
+[00:39:16] Art Bell:  
+Yeah, you are. I can tell from your voice. You're just telling me the truth. Now, do you think that you saw something from somewhere else?
 
 [00:39:24] Caller 8:  
 I don't know. It's weird because this thing was. See me as my brother ran across the street to the neighbors, ready to ring the doorbell. I was standing right outside my driver's side door, outside of my car, and I was just standing there, waiting for it to do something. And as I'm doing that, my brother's screaming, get rid of it, get rid of it! You know, my brother was younger at the time.

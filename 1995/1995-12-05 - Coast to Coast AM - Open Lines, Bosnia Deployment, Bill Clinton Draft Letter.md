@@ -404,10 +404,10 @@ Mm-hmm.
 God's hand, or that's, as you suggest, a walk-in. I mean, who can know what that is? But it's really something.
 
 [00:39:07] Caller 5:  
-It is, and the question I had for you is, going back to, the chamber that was found by the Sphinx, connected
+It is, and the question I had for you is, going back to, the chamber that was found by the Sphinx, connected to the Sphinx.
 
 [00:39:15] Art Bell:  
-To the Sphinx. No, no, sir. It is below the Sphinx.
+No. No, no, sir. It is below the Sphinx.
 
 [00:39:19] Caller 5:  
 Okay. Do you happen to have you heard what was found inside of that chamber?

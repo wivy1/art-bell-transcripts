@@ -2376,7 +2376,13 @@ Oh, I'd love to, but that still wouldn't change my opinion.
 You know, it absolutely wouldn't, Doctor. Thank you, caller. You know, he's absolutely right. I mean, he would take a look at everything you would show him, and I guarantee you, his opinion would not change. He would say any any measurement that you're using, any process you're using, to date is wrong. And the reason he would say that is because he has faith. And there's that word, faith. You know, he has faith, which is a belief in something you cannot prove, which you wouldn't be able to shake. I don't care what you showed him.
 
 [02:16:26] Hank Wesselman:  
-Right, has to do with spiritual unfolding, really, doesn't it, you know. In the stages of spiritual unfolding, there are four basic levels. The very first level is belief, you know, believing in God, believing in spirits. You can have mythic beliefs, you can have magical beliefs, you can have scientific and rational beliefs, but usually beliefs fail to compel us in the end. And you know, a decade, two decades can go by believing, and not much changes in our lives. This is where faith steps in. That's the second level, you know. Faith soldiers on while beliefs fail to compel us anymore, and faith can take you in two different directions. It can either spiral you back into belief, which in my opinion is what fundamentalism is, or it can take into the other direction, and the other direction is the third level of spiritual unfolding, direct experience. Now you can believe in spirits, you can have faith in spirits, but when you've had direct experience of spirit, it takes you immediately to the fourth and final stage, which is personal transformation.
+Right, has to do with spiritual unfolding, really, doesn't it, you know. In the stages of spiritual unfolding, there are four basic levels. The very first level is belief, you know, believing in God, believing in spirits. You can have mythic beliefs, you can have magical beliefs, you can have scientific and rational beliefs, but usually beliefs fail to compel us in the end. And you know, a decade, two decades can go by believing, and not much changes in our lives. This is where faith steps in. That's the second level, you know. Faith soldiers on while beliefs fail to compel us anymore, and faith can take you in two different directions. It can either spiral you back into belief, which in my opinion is what fundamentalism is,
+
+[02:17:15] Art Bell:  
+Uh-huh.
+
+[02:17:16] Hank Wesselman:  
+Or it can take into the other direction, and the other direction is the third level of spiritual unfolding, direct experience. Now you can believe in spirits, you can have faith in spirits, but when you've had direct experience of spirit, it takes you immediately to the fourth and final stage, which is personal transformation.
 
 [02:17:35] Art Bell:  
 Well, that man would have said of the spirits that you speak of that they are not spirits; they are. They consume

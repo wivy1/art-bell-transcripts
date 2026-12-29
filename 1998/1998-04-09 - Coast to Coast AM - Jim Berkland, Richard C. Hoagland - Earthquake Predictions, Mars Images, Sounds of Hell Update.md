@@ -86,10 +86,10 @@ I see,
 And by wanting to hear him speak, I'd inadvertently shot down his talk. They were concerned about the talk he'd given in the Eastern headquarters and made a videotape of his talk, which I've seen. And you know, as the way he speaks. And by the way, I certainly support your caller earlier that said they had a appointment. Richard Hoagland is new head of NASA. He's facing scandal. Now, will that be able to accept the appointment?
 
 [00:10:16] Art Bell:  
-Well, he might. He might. You never. The whole concept is intriguing to me. I've got to play this one out a little bit. Richard Hoagland is head of NASA. Wow, that'd change that program. Well,
+Well, he might. He might. You never. The whole concept is intriguing to me. I've got to play this one out a little bit. Richard Hoagland is head of NASA. Wow, that'd change that program, huh?
 
-[00:10:30] Jim Berkland:  
-Somebody needs to make the rest of these NASA people toe the line.
+[00:10:29] Jim Berkland:  
+Well, somebody needs to make the rest of these NASA people toe the line.
 
 [00:10:34] Art Bell:  
 Well, now here we go. I would like to get obviously, as you well know, NASA has re-imaged the face.
@@ -1460,7 +1460,13 @@ Yes, yes. So, when the moon and the sun line up, you get the effect.
 Ah.
 
 [01:37:45] Jim Berkland:  
-This happens twice a month at the time of the new or full moon. But only once a month is the moon very close to the moon. Oh. I have my newsletter, *Syzygy*, and my website and everything.
+This happens twice a month at the time of the new or full moon. But only once a month is the moon very close to the moon.
+
+[01:37:51] Art Bell:  
+Oh.
+
+[01:37:52] Jim Berkland:  
+I have my newsletter, *Syzygy*, and my website and everything.
 
 [01:37:55] Art Bell:  
 All right. Well, hold on. We've got to take a break here. Clock says we do. We'll be right back with Jim Berkland.

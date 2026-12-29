@@ -388,8 +388,8 @@ On paper, they're excellent.
 [00:24:14] Art Bell:  
 On paper, they're excellent.
 
-[00:24:16] Mark Schwab:  
-They lost some guys. They brought some new guys in, and now you know it's whether or not the new faces blend with the old. The team chemistry clicks, and a few questions in the pitching staff get ironed out. But there's so many question marks that a few of the ifs are bound to pan out. So they should be all right this year.
+[00:24:15] Mark Schwab:  
+On paper, they're excellent. They lost some guys. They brought some new guys in, and now you know it's whether or not the new faces blend with the old. The team chemistry clicks, and a few questions in the pitching staff get ironed out. But there's so many question marks that a few of the ifs are bound to pan out. So they should be all right this year.
 
 [00:24:32] Art Bell:  
 All right. So how long then? You stay there a total of how long?

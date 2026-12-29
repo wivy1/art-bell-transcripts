@@ -1622,7 +1622,13 @@ And we have to admit, humans have a bunch of abilities. We sense the world in ce
 Well, that's an interesting concept that we could be responsible for our own evolutionary jump.
 
 [01:56:59] Kevin Warwick:  
-Yeah. Yeah. Self-determination by evolution. Yeah. Well, I would see it as a distinct possibility, but once again, from society as a whole, it raises enormous moral, ethical questions, and I guess religious questions when one looks at it.
+Yeah. Yeah. Yeah.
+
+[01:57:00] Art Bell:  
+Hmm.
+
+[01:57:01] Kevin Warwick:  
+Self-determination by evolution, yeah. Well, I would see it as a distinct possibility, but once again, from society as a whole, it raises enormous moral, ethical questions, and I guess religious questions when one looks at it.
 
 [01:57:19] Art Bell:  
 Would you, for example, one can easily imagine either through the kind of hookup you have, or a more complex one in the future, an actual interface to a computer and then to another human being, so that, for example, you could have downloaded into you the thoughts and experiences of another person on the other side of the world. In other words, you would be. It'd almost be like a Star Trek thing, where you were suddenly throw a switch and you're in a different world altogether.
@@ -1895,7 +1901,13 @@ But especially still with the September 11th, I think they've been a hell of a l
 Yeah. Have you been in the week since the operation? Have you been a fairly isolated, you know, recovering, or have you been making the rounds?
 
 [02:16:13] Kevin Warwick:  
-I think something in between. The first few days I stayed fairly isolated, really with respect to the surgeon that had carried it out. He really, before we said anything to anybody about what we'd done, he really wanted to make sure everything was okay. So I guess the first week it was very much trying to stay at home and not wander out too much at all. Or when I went out, but since then it's very much out and about, and hence the that's been one thing importantly for the implant that I've been doing very much normal things with my left arm. I'm using it as an excuse not to do the garden and cooking and things like that. But you know, I've got to have some benefits from it. There you are. Apart from that, it's very normal things.
+I think something in between. The first few days I stayed fairly isolated, really with respect to the surgeon that had carried it out. He really, before we said anything to anybody about what we'd done, he really wanted to make sure everything was okay. So I guess the first week it was very much trying to stay at home and not wander out too much at all. Or when I went out, but since then it's very much out and about, and hence the that's been one thing importantly for the implant that I've been doing very much normal things with my left arm. I'm using it as an excuse not to do the garden and cooking and things like that. But you know, I've got to have some benefits from it. But-
+
+[02:16:58] Art Bell:  
+There you are.
+
+[02:16:59] Kevin Warwick:  
+Apart from that, it's very normal things, yeah.
 
 [02:17:01] Art Bell:  
 Did the surgeon declare the surgery a success?

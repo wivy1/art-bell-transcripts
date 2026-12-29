@@ -1507,7 +1507,13 @@ The fruit, they changed their entire makeup. They no longer were pure love. They
 So Adam basically screwed it up for all of us.
 
 [01:39:01] Stewart Best:  
-Everybody. Yes. Exactly. And the Lord came down, Jesus Christ came down to effect what He termed rebirth, in which the people of the world who would come to Him could be- through this rebirth, have their spirits resurrected in the love that they originally had. And of course, the world rejects that message, basically.
+Everybody.
+
+[01:39:02] Art Bell:  
+Yeah.
+
+[01:39:02] Stewart Best:  
+Yes. Exactly. And the Lord came down, Jesus Christ came down to effect what He termed rebirth, in which the people of the world who would come to Him could be- through this rebirth, have their spirits resurrected in the love that they originally had. And of course, the world rejects that message, basically.
 
 [01:39:27] Art Bell:  
 Well, all right, let's look around at a few other things. Columbine, children killing children,
@@ -1939,7 +1945,7 @@ Yes.
 Now, these beings are created angels out of his hands, so they're called sons of God, but they went over to the other side. And the book of Enoch is very interesting in how it lays it all out. Because if that book is correct in its analysis, we would then, at the end of the age, which we are now getting into, if we're not well into it, which I think we probably are, there would be then a return of these fallen angels posing as extraterrestrials coming in many different forms. Why would they do that?
 
 [02:07:52] Art Bell:  
-Bingo. I see. I think your explanation is every bit as reasonable as the scientists, the theoretical physicists who come on my program frequently and talk about the Big Bang and how it all began and everything came from something small and a little bitty quark, which we're not even sure about right now. And I can't wrap my mind around that one. Haven't been able to yet. I tell them all, and then I ask them, “Well, what was before that?” And they say, “I don’t know.” That’s what they say: “I don’t know.”
+Bingo. I- you see, I think your explanation is every bit as reasonable as the scientists, the theoretical physicists who come on my program frequently and talk about the Big Bang and how it all began and everything came from something small and a little bitty quark, which we're not even sure about right now. And I can't wrap my mind around that one. Haven't been able to yet. I tell them all, and then I ask them, “Well, what was before that?” And they say, “I don’t know.” That’s what they say: “I don’t know.”
 
 [02:08:23] Stewart Best:  
 Yeah. Well, yeah. From a biblical perspective, God is outside of time and space. He actually created space and time and put the universe within it. At least that's what he says.

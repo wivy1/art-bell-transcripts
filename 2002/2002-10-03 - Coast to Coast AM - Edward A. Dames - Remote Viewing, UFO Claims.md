@@ -1846,10 +1846,10 @@ Already in this country. Well, we all
 In many countries.
 
 [02:16:05] Art Bell:  
-Yeah, but we thought it was Britain, right?
+Yeah, but we thought it was Britain, right? Generally, most-
 
 [02:16:07] Edward A. Dames:  
-Generally, the Brits ate the most of it. But you know, and they're going to get the lion's share of problems, as you might guess. But it's a ticking time bomb. Once that, for some reason, once the signal is sent, whatever signal that may be in terms of the species to turn on, they're going to wake up, start chomping away at cell tissue. So that's there. People already infected, but the most damaging thing to humans, and the thing that, what will be the common enemy, and will take us down very, very quickly, both developed countries and to a to much greater and sadder degree, the lesser developed countries.
+Well, the Brits ate the most of it. But you know, and they're going to get the lion's share of problems, as you might guess. But it's a ticking time bomb. Once that, for some reason, once the signal is sent, whatever signal that may be in terms of the species to turn on, they're going to wake up, start chomping away at cell tissue. So that's there. People already infected, but the most damaging thing to humans, and the thing that, what will be the common enemy, and will take us down very, very quickly, both developed countries and to a to much greater and sadder degree, the lesser developed countries.
 
 [02:16:51] Art Bell:  
 Of course,

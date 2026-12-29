@@ -53,7 +53,13 @@ Now that's quite a mouthful. Sixto Paz.
 I wouldn't have tried it. I'd have said down in Chile.
 
 [00:08:08] Whitley Strieber:  
-Well, no, it's. I just wanted to say exactly where it was. It was in the mountainous area of Chile.
+Well, no, it's. I just wanted to say exactly where it was.
+
+[00:08:12] Art Bell:  
+Okay.
+
+[00:08:12] Whitley Strieber:  
+It was in the mountainous area of Chile.
 
 [00:08:13] Art Bell:  
 Congratulations.
@@ -209,7 +215,13 @@ Yeah, there's been a lot of UFO. But let me go on about what was happening in Ch
 Yeah, absolutely. Whatever you know.
 
 [00:15:30] Whitley Strieber:  
-Well, the during the conference, 24 people disappeared physically in front of a large crowd.
+Well, during the conference, 24 people disappeared physically
+
+[00:15:39] Art Bell:  
+What?
+
+[00:15:39] Whitley Strieber:  
+in front of a large crowd.
 
 [00:15:41] Art Bell:  
 What?
@@ -317,7 +329,13 @@ Week before last.
 This is such an amazing story that okay, it appeared in the press. There, you would think, wouldn't you? As incredible as this is, that at least some tabloid or something here would pick that up.
 
 [00:18:32] Whitley Strieber:  
-Well, I know, but the thing is that you'll find that stories that appear in the non-English language press do not arrive in the United States very quickly.
+Well, I know, but the thing is that you'll find that stories that appear in the non-English language press
+
+[00:18:42] Art Bell:  
+Yeah.
+
+[00:18:42] Whitley Strieber:  
+do not arrive in the United States very quickly.
 
 [00:18:45] Art Bell:  
 That's a very good point.
@@ -3716,7 +3734,13 @@ Yeah, yeah, and I understand that. It's just that people do what people do, and 
 Well, we won't touch too heavily on the mathematics, but more on the implications of a physics that gives us the solar system and beyond, and can do something about your weather.
 
 [03:47:16] Art Bell:  
-It's that'd be nice. It's amazing to me that we really do apparently have this other technology, and we're not going to use it. I mean, we're going to use big giant chemical rockets to blast nuclear engines into space and do it that way. I mean, that's the old big dollar, gotta fight your way out of Earth's gravity way, and.
+It's that'd be nice. It's amazing to me that we really do apparently have this other technology, and we're not going to use it. I mean, we're going to use big giant chemical rockets to blast nuclear engines into space
+
+[03:47:37] Richard C. Hoagland:  
+Mm-hmm.
+
+[03:47:37] Art Bell:  
+and do it that way. I mean, that's the old big dollar, gotta fight your way out of Earth's gravity way, and... Oh well.
 
 [03:47:47] Richard C. Hoagland:  
 Well, that's the whole program in itself.

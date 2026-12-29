@@ -1132,7 +1132,13 @@ So I mean, they're not. I don't know if they're hostile. I don't know if they're
 You'll know, sir, soon, sir. You know, you're wondering if they're hostile. You're hearing knocks and you're hearing bangs. Yes, you'll know soon. It may be no more than pieces of you that will be able to tell whatever forensic story we can piece together. I shouldn't joke about this. It could be very serious.
 
 [00:54:28] Caller 8:  
-As of right now, like I said, I mean, they haven't done anything to me or any of my kids, but I mean, it's well the knocking and the lights turning on, you know.
+As of right now, like I said, I mean, they haven't done anything to me or any of my kids, but I mean, it's-
+
+[00:54:36] Art Bell:  
+Hmm. Um, well-
+
+[00:54:39] Caller 8:  
+The knocking and the lights turning on, you know.
 
 [00:54:42] Art Bell:  
 All right. Well, so this could be like a poltergeist.
@@ -2672,7 +2678,19 @@ And in fact, I think I used to work at a station in Monterey that you used to wo
 Okay.
 
 [02:04:35] Caller 23 (John):  
-But my question to you is: back when I was a kid, it was a thing that the family kind of sat around the tube and watched the evening news, right? And that doesn't seem to be really happening anymore. And my career is based on I'm a director of a television news, and
+But my question to you is: back when I was a kid, it was a thing that the family kind of sat around the tube and watched the evening news.
+
+[02:04:45] Art Bell:  
+Right.
+
+[02:04:45] Caller 23 (John):  
+And that doesn't seem to be really happening anymore.
+
+[02:04:49] Art Bell:  
+No.
+
+[02:04:49] Caller 23 (John):  
+And my career is based on I'm a director of a television news, and
 
 [02:04:55] Art Bell:  
 Are you? Is that you're currently a director, right?
@@ -2690,7 +2708,13 @@ Yeah, I direct the evening news at a station in San Francisco.
 Is that a? Excuse me for asking, but is it a frustrating job?
 
 [02:05:12] Caller 23 (John):  
-It's a very, very frustrating job, right? For multiple reasons, some of which are, you have people in my department who have worked for TV news for 20, 30, 40 years, combined with people who are writing the news who are 20 years old, right out of college.
+It's a very, very frustrating job.
+
+[02:05:14] Art Bell:  
+Right.
+
+[02:05:15] Caller 23 (John):  
+For multiple reasons, some of which are, you have people in my department who have worked for TV news for 20, 30, 40 years, combined with people who are writing the news who are 20 years old, right out of college.
 
 [02:05:31] Art Bell:  
 Right?

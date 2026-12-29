@@ -385,7 +385,13 @@ No, please don't. No, no, no, no, no.
 Aye.
 
 [00:28:35] Art Bell:  
-Don't read me, but do paraphrase it. Yeah.
+Don't read me, but do paraphrase it.
+
+[00:28:37] Caller 6:  
+And I'll just tell you what it is.
+
+[00:28:39] Art Bell:  
+Yeah.
 
 [00:28:40] Caller 6:  
 Okay.

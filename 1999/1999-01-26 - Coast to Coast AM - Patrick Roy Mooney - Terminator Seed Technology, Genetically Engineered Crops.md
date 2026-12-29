@@ -1173,10 +1173,16 @@ Yeah, yeah. Okay, not so dumb a question then.
 How mysterious. Also, Patrick, taking it to me, this would seem like more of a more subtle form of biological warfare. Couldn't an idiot like Saddam Hussein use this to wreak havoc on some of his weaker neighbors? There's somebody like him if he in case got a hold of this seed. And as you had said, there's a lot of countries in this world that couldn't afford. Farmers couldn't afford to purchase the seed each year.
 
 [01:39:23] Art Bell:  
-What he actually said was quite specific: that 1.4 billion people on the planet-that would be about one in four-rely on saved seed. Period.
+What he actually said was quite specific: that 1.4 billion people on the planet-that would be about one in four-
 
-[01:39:33] Patrick Roy Mooney:  
-But the ability to use this to cause deliberate havoc is there for sure. Because I mean, even look at the other way around. Look at it: if the United States has an enemy and it exports food aid shipments to Iraq, which are allowed, and the food aid shipments contain the Terminator seed. And farmers often will take food aid shipments, and because it's grain, a grain is seed, and if they're short of seed, they'll actually plant the food aid shipment in their fields.
+[01:39:29] Caller 8 (Greg):  
+Right.
+
+[01:39:29] Art Bell:  
+Rely on saved seed. Period.
+
+[01:39:32] Patrick Roy Mooney:  
+Yeah. But the ability to use this to cause deliberate havoc is there for sure. Because I mean, even look at the other way around. Look at it: if the United States has an enemy and it exports food aid shipments to Iraq, which are allowed, and the food aid shipments contain the Terminator seed. And farmers often will take food aid shipments, and because it's grain, a grain is seed, and if they're short of seed, they'll actually plant the food aid shipment in their fields.
 
 [01:40:02] Art Bell:  
 Really?
@@ -1545,7 +1551,13 @@ Is this caller correct?
 Well, yes, sure. I mean, the companies have to multiply the seed themselves before they can sell it to people, and so there has to be some seed that's being grown. And these days, a lot of that seed is grown, in fact, in quite remote parts of the world, in places like Chile or Tanzania or New Zealand or Mexico, sometimes you know, opposite sort of regions from the north, kind of where there's an alternative growing season compared to ours, and they ship that seed up here. If something happened to the crop down there, diseases affected there, then our food supply is even more threatened. The seed is the first link in the food chain. If you control the seed, you control the food chain.
 
 [01:59:58] Art Bell:  
-Canadians certainly understate things. I mean, it comes out so simply, but has such big meaning. Control the seed, you control the food chain, you control the world. That's the way I'd put it. All right, caller, anything else?
+Canadians certainly understate things. I mean, it comes out so simply, but has such big meaning. Control the seed, you control the food chain, you control the world.
+
+[02:00:08] Patrick Roy Mooney:  
+Yeah.
+
+[02:00:09] Art Bell:  
+That's the way I'd put it. All right, caller, anything else?
 
 [02:00:12] Caller 14 (Mark):  
 Yes. Well, I was just kind of like talking about the gentleman before. I really urge everybody to make some effort to you know speak out about this and you know kind of stop it in its tracks as much as possible. Because I mean, I can you know what happens if you know say this would happen a few years ago and Y2K hits and government collapses and

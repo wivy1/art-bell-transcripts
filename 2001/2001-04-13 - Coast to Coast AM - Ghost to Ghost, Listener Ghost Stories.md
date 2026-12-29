@@ -511,16 +511,28 @@ Well, I wonder. Yeah, but what does that say?
 I don't know. I don't know. That's really, you know, that's another thing that's I found really strange because, you know, after the house fire, we rebuild the house and then nothing happens again.
 
 [00:34:56] Art Bell:  
-So you burned the ghost out, or the ghost burned itself out? And what caused the fire? Do you know?
+So you burned the ghost out, or-
+
+[00:34:58] Caller 7 (Anita):  
+No!
+
+[00:34:59] Art Bell:  
+The ghost burned itself out? And what caused the fire? Do you know?
 
 [00:35:02] Caller 7 (Anita):  
-Well, they think it was an extension cord, but they're not sure.
+Well, they think it was an extension cord,
+
+[00:35:05] Art Bell:  
+Oh yeah, yeah.
+
+[00:35:05] Caller 7 (Anita):  
+But they're not sure.
 
 [00:35:06] Art Bell:  
-Yeah, that's almost as good as swamp gas or UFOs.
+Yeah, that's almost as good as swamp gas for UFOs.
 
-[00:35:10] Caller 7 (Anita):  
-This house was built in 1940, so you know, lots of things could have happened here,
+[00:35:09] Caller 7 (Anita):  
+Yeah, because this house was built in 1940, so you know, lots of things could have happened here,
 
 [00:35:18] Art Bell:  
 But see, that sort of seems to say that whatever it was was locked into that physical place, that physical building.

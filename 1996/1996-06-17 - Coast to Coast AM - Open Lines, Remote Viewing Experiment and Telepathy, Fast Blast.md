@@ -1705,7 +1705,13 @@ KCMO 810.
 Oh, that's a big signal.
 
 [01:17:59] Caller 19 (Wendy):  
-Yeah, well it usually is, and I have to pick you up through WOAI, which goes off at 4 o'clock here.
+Yeah, well it usually is, and I have to pick you up through WOAI.
+
+[01:18:04] Art Bell:  
+Yes.
+
+[01:18:04] Caller 19 (Wendy):  
+Which goes off at 4 o'clock here.
 
 [01:18:06] Art Bell:  
 That's right. Yes.
@@ -1884,7 +1890,13 @@ It is.
 Yeah. All right.
 
 [01:23:17] Art Bell:  
-All right. Thank you very much. Take care. Adios indeed. Yes. Remote viewing once again. Wildcard line, you're on the air.
+All right. Thank you very much.
+
+[01:23:18] Caller 23:  
+Adios.
+
+[01:23:19] Art Bell:  
+Take care. Adios indeed. Yes. Remote viewing once again. Wildcard line, you're on the air.
 
 [01:23:26] Caller 24 (Nathan):  
 Hi, Art, it's Nathan in Los Angeles.
@@ -3098,7 +3110,7 @@ Yeah, I heard that.
 So did he invent it? I don't know. He trains in it. So a sort of yes.
 
 [02:07:55] Caller 41 (Joe):  
-Yeah, because I was kind of getting interested, I thought, well, maybe in the years, though, if I had the money, I'd go and go down and give it a shot.
+Yeah, because I was kind of getting interested, I thought, well, maybe in the next year or so, if I had the money, I'd go and go down and give it a shot.
 
 [02:08:02] Art Bell:  
 Yeah, wouldn't that be something? Thank you very much for the call. What do you say that to go through the course is about 4,500 bucks or something? West of the Rockies, you're on the air.
@@ -5132,13 +5144,13 @@ Very good. Listen, when Major Dames sent you your note, did he call what you wer
 Telepathy.
 
 [03:03:31] Caller 194 (Clayton):  
-Very good, because that's correct. And the kid that who hit me the hit, what he described was remote viewing.
+Very good, because that's correct. And the kid that who hit- made the hit, what he described was remote viewing.
 
 [03:03:40] Art Bell:  
 I'd say you're probably right. Absolutely.
 
 [03:03:43] Caller 194 (Clayton):  
-And I listened to the rebroadcast of Major Dames, and there's a couple little quirks in his work there.
+And I listened to the rebroadcast of Major Dames, and there's a couple little quirks in his works there.
 
 [03:03:48] Art Bell:  
 What's that?

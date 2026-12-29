@@ -1334,8 +1334,20 @@ Well, they're very connected because it's often the act of sex that causes the s
 [01:40:03] Art Bell:  
 It's true. Even when you turn over and you go, I don't remember that face.
 
+[01:40:08] Matthew Alper:  
+Right.
+
+[01:40:08] Art Bell:  
+Sorry.
+
 [01:40:09] Matthew Alper:  
-But interestingly, because a woman's nipples are sensitive to the release of these chemicals, it also happens when a baby is breastfeeding.
+But interestingly, because a woman's nipples are sensitive to the release of these chemicals,
+
+[01:40:19] Art Bell:  
+Mm-hmm.
+
+[01:40:19] Matthew Alper:  
+it also happens when a baby is breastfeeding.
 
 [01:40:22] Art Bell:  
 Same. Oh, that's fascinating.
@@ -1344,7 +1356,13 @@ Same. Oh, that's fascinating.
 So it creates a bonding mechanism. Now it's
 
 [01:40:27] Art Bell:  
-Right. No, that makes sense. Absolute sense.
+Right.
+
+[01:40:28] Matthew Alper:  
+Mm-hmm.
+
+[01:40:29] Art Bell:  
+No, that makes sense. Absolute sense.
 
 [01:40:30] Matthew Alper:  
 Yeah. So it's like one of the first things when they when you deliver a baby, they hand it to the mother and it starts suckling.
@@ -1356,7 +1374,13 @@ Absolutely.
 It secretes. Now also in giving birth, when a woman's vagina dilates like that, it creates and during contraction, it also stimulates the release of these chemicals. She's flooded with oxytocin the moment of birth. The first thing they put the baby in front of the mother, which is a very important moment. If you took the baby away for a few hours, she'd be missing. The mother would be missing an important part of her maternalizing experience. So when you put the baby in the woman's lap, she's flooded with oxytocin. She lays eyes on this child who's otherwise really a stranger to her, I mean, hypothetically, you could even switch babies and play a practical joke on the mother, and it could be not even her own child. She will be ultimately bonded. She will defend that child with her life because of the chemical surging through her brain, and sometimes because the oxytocin causes contractions. Sometimes midwives, for instance, if a woman is having a hard time during labor, she will stimulate the woman's nipples to create the release of more oxytocin, which will induce labor.
 
 [01:41:53] Art Bell:  
-This oxytocin does it-
+This oxytocin,
+
+[01:41:54] Matthew Alper:  
+Mm-hmm.
+
+[01:41:55] Art Bell:  
+does it-
 
 [01:41:56] Matthew Alper:  
 Not to be confused with OxyContin.

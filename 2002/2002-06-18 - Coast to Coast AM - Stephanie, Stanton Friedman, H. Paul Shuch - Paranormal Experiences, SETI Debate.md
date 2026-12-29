@@ -490,7 +490,13 @@ Did you ever see the movie Always?
 No.
 
 [00:24:54] Caller 2 (Don):  
-Steven Spielberg, Always, with Holly Hunter, Richard Dreyfuss, was a really good movie about the pilots that flew the old air bombers to fight all these forest fires. Yeah. Well, if you remember in the Air Force, the C-130, this was an A-type, so it's probably back in the Vietnam era.
+Steven Spielberg, Always, with Holly Hunter, Richard Dreyfuss, was a really good movie about the pilots that flew the old air bombers to fight all these forest fires.
+
+[00:25:05] Art Bell:  
+Yeah.
+
+[00:25:05] Caller 2 (Don):  
+Well, if you remember in the Air Force, the C-130, this was an A-type, so it's probably back in the Vietnam era.
 
 [00:25:12] Art Bell:  
 Maybe so, but still.
@@ -1198,7 +1204,31 @@ If the technology I'm seeking is advanced enough, its signals will be so strong 
 Well, all right, you heard what I said, didn't you? Coming out of the break, I said I've said exactly that. Absolutely. Smaller dish, and I compared you, Doctor. I compared you to amateur astronomers. In other words, who finds most of these comets? It's the amateurs.
 
 [01:09:21] H. Paul Shuch:  
-It's a very apt analogy, Art, and I believe amateur radio astronomers have the opportunity to make tremendous serendipitous discoveries in the area of astrophysics and natural phenomenon, and maybe hit pay dirt. The holy grail of SETI, of course, is finding confirmed artificial signals. We're not there yet, but the chances are very good for the amateurs. Now, I can't look at Zeta Reticuli. I'm in the northern hemisphere. Right. the southern sky. But my counterparts in Australia and New Zealand and South Africa, with their backyard SETI dishes, when they're scanning the skies once a day, Zeta Reticuli swings through their beam. Right. So of course, it's something that should be looked at.
+It's a very apt analogy, Art, and I believe amateur radio astronomers have the opportunity to make tremendous serendipitous discoveries in the area of astrophysics and natural phenomenon, and maybe hit pay dirt. The holy grail of SETI, of course, is finding confirmed artificial signals. We're not there yet, but the chances are very good for the amateurs. Now, I can't look at Zeta Reticuli. I'm in the northern hemisphere.
+
+[01:09:45] Art Bell:  
+Right.
+
+[01:09:45] H. Paul Shuch:  
+It's in the southern sky.
+
+[01:09:46] Art Bell:  
+Right.
+
+[01:09:46] H. Paul Shuch:  
+But my counterparts in Australia and New Zealand and South Africa, with their backyard SETI dishes, when they're scanning the skies,
+
+[01:09:53] Art Bell:  
+They can-
+
+[01:09:53] H. Paul Shuch:  
+Once a day, Zeta Reticuli swings through their beam.
+
+[01:09:56] Art Bell:  
+Right.
+
+[01:09:57] H. Paul Shuch:  
+So of course, it's something that should be looked at.
 
 [01:10:00] Art Bell:  
 Well, Stan, you must have thoughts on why it really hasn't been looked at yet by the SETI Institute. I mean, you must have some strong thoughts about that.
@@ -2400,7 +2430,16 @@ We haven't looked for planets around them either, as far as I know.
 Oh, we have not. We're beginning, of course, now to find planets, and it's now thought that planets, even Earth-like size planets around Earth-like stars, are going to turn out to be rather common.
 
 [02:36:48] H. Paul Shuch:  
-They're going to be the rule rather than the exception. Yeah. Just as I can't very easily imagine a nucleus without orbiting electrons around certain classes of stars, I just can't imagine them without their retinue of planets. We've long suspected this. In the last seven years, we've gotten abundant evidence. About 7, 6 to 7% of the stars surveyed by the Marcy and Butler team, the leading planet hunters, about 6 to 7% of those stars, they've detected planets around, and they're just beginning to learn how to detect them.
+They're going to be the rule rather than the exception.
+
+[02:36:51] Art Bell:  
+Uh.
+
+[02:36:51] Stanton Friedman:  
+Yes.
+
+[02:36:51] H. Paul Shuch:  
+Just as I can't very easily imagine a nucleus without orbiting electrons around certain classes of stars, I just can't imagine them without their retinue of planets. We've long suspected this. In the last seven years, we've gotten abundant evidence. About 7, 6 to 7% of the stars surveyed by the Marcy and Butler team, the leading planet hunters, about 6 to 7% of those stars, they've detected planets around, and they're just beginning to learn how to detect them.
 
 [02:37:15] Stanton Friedman:  
 Those are big planets. Smaller ones they haven't been able to detect yet.

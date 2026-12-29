@@ -1328,7 +1328,7 @@ Yes.
 You know, if they wanted to point the Hubble where you told them to point it, or others have told them to point it, couldn't the Hubble find this rather easily?
 
 [01:44:56] Nancy Lieder:  
-Why do you think we don't get the direct feed off the Hubble? You remember the moon missions where, when one of the astronauts said, "We're not the first." After that, we never got direct feeds. It was a period of time. It got edited. We got little pieces.
+Why do you think we don't get the direct feed off the Hubble, Art? You remember the moon missions where, when one of the astronauts said, "We're not the first." After that, we never got direct feeds. It was a period of time. It got edited. We got little pieces.
 
 [01:45:10] Art Bell:  
 I recall, yes.

@@ -445,7 +445,7 @@ Yeah.
 Now,
 
 [00:35:58] Caller 6 (Bill):  
-Or
+Or under suspicion.
 
 [00:35:59] Art Bell:  
 I guess maybe you better qualify that. You say you're under suspicion. In other words, the government thinks you may have given or sold information of the U.S. to somebody else.

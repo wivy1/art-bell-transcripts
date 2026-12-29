@@ -113,10 +113,10 @@ Now, what we heard, I would say, was more of a high-pitched- You might say you m
 Hey, if you're able, can you rewind that thing a little bit?
 
 [00:12:42] Linda Moulton Howe:  
-Yeah.
+Yeah. Yeah, I can rewind it.
 
 [00:12:43] Art Bell:  
-Yeah. Rewind it.
+Re- re- rewind it and-
 
 [00:12:44] Linda Moulton Howe:  
 We can play it again.

@@ -420,7 +420,13 @@ By the way, just for fun, how likely is it? How good a scenario is it that there
 Well, I personally think that if there is concrete presence of extraterrestrial visitation, it will probably in the presence, probably be as an artifact left on the moon. If I was a passing Type Three civilization scanning thousands and thousands of planets, I'm not going to send Captain Kirk to visit each one. It would take him thousands of years to do that. I would send robotic probes, self-replicating von Neumann probes, like a virus. A virus lands on a cell and hijacks the cell and makes copies of itself. So the probe would land on the moon, build a factory, which would then send thousands of other probes to other moons. Moons are stable; they don't have erosion or wind or water, and so they're quite stable. And then these probes simply sit there, do nothing, and just wait for the presence of a Type Zero civilization to become Type One. Type Zero civilizations are probably dime a dozen, and they self-destruct rather frequently, so they're not really worth monitoring that much because they're not permanent. By the time you're type one, you become interesting. You're planetary. You have planetary music, planetary culture, planetary art, planetary mathematics. You become interesting, and so.
 
 [01:11:27] Art Bell:  
-But as things move along in evolution, wouldn't that moment when an atomic bomb detonates be a kind of marker?
+But as things move along in evolution, wouldn't that moment when an atomic bomb detonates -
+
+[01:11:33] Michio Kaku:  
+Mm-hmm.
+
+[01:11:34] Art Bell:  
+- be a kind of marker?
 
 [01:11:37] Michio Kaku:  
 That's right. I think the detonation of atomic bomb would signal the fact that a civilization is approaching type one status. And if a probe is sitting there for 1 million years waiting for an intelligent species to come out of the swamp and gradually rise up this sequence, then they would the first interesting signal would be a nuclear detonation, and every nuclear detonation releases a very characteristic flash called a double flash. We have a satellite up in space called the Vela satellite, which is specifically designed to look for these double flashes, which are the fingerprint of a nuclear detonation.
@@ -723,7 +729,13 @@ Oh, he says some pretty nasty things about string theory. But he doesn't know wh
 Oh, he doesn't know what he's talking about.
 
 [01:29:22] Michio Kaku:  
-No, he doesn't know what he's talking about. I mean, with all due respect, I have great respect for Larry Krauss's astronomy, but he knows nothing about string theory. He's illiterate in string theory.
+No, he doesn't know what he's talking about.
+
+[01:29:23] Art Bell:  
+Uh-huh.
+
+[01:29:24] Michio Kaku:  
+I mean, with all due respects, I have great respect for Larry Krauss's astronomy, but he knows nothing about string theory. He's illiterate in string theory.
 
 [01:29:32] Art Bell:  
 Uh huh. Well, Krauss says that string theory is a monstrous failure.
@@ -1530,7 +1542,7 @@ So I was - my British publisher were just elated that -
 I'm sure they were.
 
 [02:29:51] Michio Kaku:  
-It was a finalist for their Pulitzer Prize.
+This book was a finalist for their Pulitzer Prize.
 
 [02:29:53] Art Bell:  
 All right, Professor. Congratulations, and I read a little from the book so people could understand. It is so eminently digestible, not stuffed up at all. Professor, thank you for being here, and we'll do it again soon. Take care, my friend.

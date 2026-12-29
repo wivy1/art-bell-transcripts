@@ -1455,7 +1455,13 @@ We can't see the second sun because we don't know where it is.
 Well, but a sun, by its nature, even if it's a you know red dwarf or not particularly bright, is bright compared to other objects, right?
 
 [02:48:32] Jason Martell:  
-It is. It is, Art. It is. But when we flip on the telescope, there's like 2,000 suns and rogue planets floating around, and we don't know all of their trajectories. We choose and pick ones that are interesting to the scientific community and track it. But there's very large possibilities that we've already taken astronomical plates of the southern sky, and Planet X is in there, but we just don't know which one it is.
+It is.
+
+[02:48:32] Art Bell:  
+Planets.
+
+[02:48:33] Jason Martell:  
+It is, Art. It is. But when we flip on the telescope, there's like 2,000 suns and rogue planets floating around, and we don't know all of their trajectories. We choose and pick ones that are interesting to the scientific community and track it. But there's very large possibilities that we've already taken astronomical plates of the southern sky, and Planet X is in there, but we just don't know which one it is.
 
 [02:48:58] Art Bell:  
 Okay. All right. Let's go to California and Danny. Hi, Danny.

@@ -407,7 +407,19 @@ And you know, I've worked moonbounce, so I know what it sounds like.
 Well, are you going back to when they originally did it, or going back to coverage? You know, a video that you've seen since, because obviously they could have taken the delay out for presentation purposes later.
 
 [00:23:12] Wayne Green:  
-Mm-hmm. Right. Yeah, that's possible. One other factor, or a number of other factors. Sure. A ham friend of mine, who has written articles for me and I've known for many years, wrote and said, "Look, that I was the head of data processing for NASA back in the '70s, and that I was looking through one of the storerooms one day, looking for a tape that I could use, and I found one and I put it on to see what was on it."
+Mm-hmm.
+
+[00:23:14] Art Bell:  
+Right?
+
+[00:23:14] Wayne Green:  
+Yeah, that's possible. One other factor, or a number of other factors.
+
+[00:23:20] Art Bell:  
+Sure.
+
+[00:23:22] Wayne Green:  
+A ham friend of mine, who has written articles for me and I've known for many years, wrote and said, "Look, that I was the head of data processing for NASA back in the '70s, and that I was looking through one of the storerooms one day, looking for a tape that I could use, and I found one and I put it on to see what was on it."
 
 [00:23:47] Art Bell:  
 Yes.
@@ -3417,9 +3429,21 @@ Since then, have moved upstate, New York. You moved out of the city a long time 
 Yep, 38 years ago.
 
 [02:31:26] Caller 10 (John):  
-Yeah, Wayne. Thirty-six. One thing I want to call about the moon thing, really, but we need a magazine. I'm in the repair business, you know, VCRs, TVs, and computer monitors, etc. There is no magazine out there telling us anything about what's going on. The only one that's out there is well, you know who that's published by. I think. Yeah. And it's nothing. I mean, they're telling you what a resistor is. Right. It's unreal.
+Yeah, Wayne. Thirty-six. One thing I want to call about the moon thing, really, but we need a magazine. I'm in the repair business, you know, VCRs, TVs, and computer monitors, etc. There is no magazine out there telling us anything about what's going on. The only one that's out there is well, you know who that's published by, I think.
 
-[02:31:51] Art Bell:  
+[02:31:45] Wayne Green:  
+Yeah.
+
+[02:31:46] Caller 10 (John):  
+And it's nothing. I mean, they're telling you what a resistor is.
+
+[02:31:49] Wayne Green:  
+Right.
+
+[02:31:50] Caller 10 (John):  
+It's unreal.
+
+[02:31:51] Wayne Green:  
 Well, there may be some people with entrepreneurial spirit that are listening.
 
 [02:31:55] Caller 10 (John):  

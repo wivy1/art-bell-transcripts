@@ -2054,10 +2054,10 @@ No, I don't hunt. If it's dead already, there's nothing I can do about it. And t
 Well, it's interesting. I understand that. I mean, I really do understand that. I when I was 12 years old, my dad gave me a .22, and I had this big house, and from way up on the third floor of this house, I shot a squirrel, and
 
 [01:46:07] Gabriel:  
-That's Jeff,
+Messed you up, huh?
 
 [01:46:09] Art Bell:  
-Huh? Oh God, I went down, and the squirrel was on the ground, wasn't dead all the way, and I went ahead and killed it, and I in all my life, I've never gotten over that, and I would no more kill an animal, I would no more ever kill an animal. I have regretted that and felt guilty for that all my life, and so I understand that. You know, just an innocent animal, and I- what a stupid thing I did, and I'll always, for all my life, regret that. So
+Oh God, I went down, and the squirrel was on the ground, wasn't dead all the way, and I went ahead and killed it, and I in all my life, I've never gotten over that, and I would no more kill an animal, I would no more ever kill an animal. I have regretted that and felt guilty for that all my life, and so I understand that. You know, just an innocent animal, and I- what a stupid thing I did, and I'll always, for all my life, regret that. So
 
 [01:46:42] Gabriel:  
 There's a purity in animals and children that you can't. There's something that does not permit me to be able to humanly do that.
@@ -2537,13 +2537,25 @@ Yes, still, but there are details in any specific operation.
 Once you figure out the logistics and geographics of it, and then you get everything into play, you can then go on to sort of figure out exactly what sort of situation-specific intricacies that you need to train on. If there's a particular house that you're going into, what the map of prison might be like things like that.
 
 [02:09:03] Art Bell:  
-Have you got enough money to retire for your the rest of your life right now? If you want to, no. No.
+Have you got enough money to retire for your- the rest of your life right now if you want to?
+
+[02:09:07] Gabriel:  
+No.
+
+[02:09:09] Art Bell:  
+No?
 
 [02:09:10] Gabriel:  
 No.
 
 [02:09:12] Art Bell:  
-That's kind of surprising for the number of operations you've been on and the amount of money's involved. That's a lot to retire. Well, it takes a lot, but that's still an interesting answer. What have you done with your money?
+That's kind of surprising for the number of operations you've been on and the amount of money's involved. That's an inter-
+
+[02:09:18] Gabriel:  
+Takes a lot to retire these days.
+
+[02:09:20] Art Bell:  
+Well, it takes a lot, but that's still an interesting answer. What have you done with your money?
 
 [02:09:25] Gabriel:  
 I squander it religiously.

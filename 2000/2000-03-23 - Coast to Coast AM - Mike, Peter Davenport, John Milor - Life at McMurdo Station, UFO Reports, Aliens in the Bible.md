@@ -1859,10 +1859,16 @@ Hi. Where are you?
 Okay, I'm calling you from Palm Beach.
 
 [02:22:24] Art Bell:  
-All right, Palm Beach. Okay. Turn your radio off.
+All right, Palm Beach.
+
+[02:22:26] Caller 3:  
+Okay.
+
+[02:22:26] Art Bell:  
+Turn your radio off.
 
 [02:22:27] Caller 3:  
-Thank you. Yes, yes, sir. do you guess? Most Catholics have a theory of reincarnation. My doctrine does not teach reincarnation per se. We believe in astral projection no more than a cat can blink its eye. I love the Catholics, but we believe in reincarnation in a doctrinal sense. We shall be changed in a moment, in the twinkling of an eye. This is after death, and after the quickening rapture. This is after death, and I don't believe that we will live again here on earth in the sense of reincarnation. I think that's what you stated, but I do believe that one day we shall be changed from mortality to immortality.
+Thank you. Yes, yes, sir. To your guest, most Catholics have a theory of reincarnation. My doctrine does not teach reincarnation per se. We believe in astral projection no more than a cat can blink its eye. I love the Catholics, but we believe in reincarnation in a doctrinal sense. We shall be changed in a moment, in the twinkling of an eye. This is after death, and after the quickening rapture. This is after death, and I don't believe that we will live again here on earth in the sense of reincarnation. I think that's what you stated, but I do believe that one day we shall be changed from mortality to immortality.
 
 [02:23:14] John Milor:  
 Well, yeah. Well, you're talking about the rapture, and yes, hardly the same doctrine as reincarnation.
@@ -2336,10 +2342,10 @@ It's the news channel that has the radio on.
 I see. All right. So anyway, surely you had a reason for calling.
 
 [02:43:11] Caller 7:  
-This really is you. Pardon me. I sound like those people that call in. Come on.
+This really is you. Pardon me. I sound like those people that call in.
 
-[02:43:23] Art Bell:  
-You are one of those people that call in.
+[02:43:22] Art Bell:  
+Oh, God. You are one of those people that call in.
 
 [02:43:25] Caller 7:  
 Well, I tell you, you were going to be my solution to sleeplessness. I turned in on the news one night and I thought, "Well, this is real boring. This is great. All of this is commercials almost." And then
@@ -2369,7 +2375,13 @@ Yeah, actually, he used in his chili. You see, he used this cayenne pepper that 
 That was the first night.
 
 [02:44:19] Art Bell:  
-That was the first night you heard me. Yeah. And you stay and you stayed around.
+That was the first night you heard me.
+
+[02:44:21] Caller 7:  
+Yeah.
+
+[02:44:22] Art Bell:  
+And you stay- and you stayed around?
 
 [02:44:23] Caller 7:  
 Yeah, to see if you get any more explosive stories like that.
@@ -2765,7 +2777,13 @@ Not yet. I called Linda again today, and she wasn't there. I think Linda's on he
 Right, I don't know if I were her, I think I'd be worried.
 
 [02:58:08] Art Bell:  
-Well, look, she's a very experienced investigator in these things. True. Yeah, she really knows what she's doing, so I think she'll be all right. One thing's for sure: if she gets to the bottom of it, we're going to hear about it right here. You know that. All right.
+Well, look, she's a very experienced investigator in these things.
+
+[02:58:15] Caller 12:  
+True.
+
+[02:58:16] Art Bell:  
+Yeah, she really knows what she's doing, so I think she'll be all right. One thing's for sure: if she gets to the bottom of it, we're going to hear about it right here. You know that. All right.
 
 [02:58:26] Caller 12:  
 Mhm.
@@ -3041,9 +3059,27 @@ And?
 And get smushed.
 
 [03:12:16] Caller 16:  
-And? Die. Huh? Die. Yeah. Things die. Right. People die.
+And?
+
+[03:12:18] Art Bell:  
+Die.
+
+[03:12:19] Caller 16:  
+Huh?
+
+[03:12:20] Art Bell:  
+Die.
+
+[03:12:20] Caller 16:  
+Yeah. Things die.
 
 [03:12:22] Art Bell:  
+Right.
+
+[03:12:22] Caller 16:  
+People die.
+
+[03:12:23] Art Bell:  
 Right.
 
 [03:12:24] Caller 16:  
@@ -3254,7 +3290,13 @@ You can't throw me.
 It's never been mentioned on your show.
 
 [03:18:41] Art Bell:  
-I've had every pitch that has ever been thrown, sir. Yeah. But I do appreciate the toss. I listen. We're out of time. Program is over. So tell everybody out there all across the world good night.
+I've had every pitch that has ever been thrown, sir.
+
+[03:18:45] Caller 17 (Starwalker):  
+Yeah.
+
+[03:18:46] Art Bell:  
+But I do appreciate the toss. I- listen. We're out of time. Program is over. So tell everybody out there all across the world good night.
 
 [03:18:55] Caller 17 (Starwalker):  
 Have a fantastic millennium and sleep well. Take care.

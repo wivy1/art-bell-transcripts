@@ -998,7 +998,13 @@ Okay,
 I guess that's what I'm asking in a way. In other words, once out of the atmosphere, would the signal go on indefinitely without becoming weaker, or would there be forces that would slowly make it weaker and harder and harder to detect until finally, however many light years out, it would be essentially gone?
 
 [01:37:31] Michio Kaku:  
-Well, there's no friction in outer space. There's gas in outer space to absorb electromagnetic radiation, but the radiation would damp roughly as the inverse square law, similar to a light bulb. If you go away from the light bulb, the energy from the light bulb drops as the inverse square. Right. So if you double your distance, the amount of light hitting you went down by a factor of four. Okay. So it does damp. However, these radio telescopes are extremely sensitive. In principle, you could pick up an emission from a transistor radio, you know, billions of miles from the Earth. That's how sensitive these things are. And we're going to have 350 of them. That's an enormous amount of firepower. And we're not going to have to share the time with pure scientists. This is a dedicated system of 350 radio telescopes, exclusively for the search for extraterrestrial intelligence.
+Well, there's no friction in outer space. There's gas in outer space to absorb electromagnetic radiation, but the radiation would damp roughly as the inverse square law, similar to a light bulb. If you go away from the light bulb, the energy from the light bulb drops as the inverse square.
+
+[01:37:46] Art Bell:  
+Right.
+
+[01:37:46] Michio Kaku:  
+So if you double your distance, the amount of light hitting you went down by a factor of four. Okay. So it does damp. However, these radio telescopes are extremely sensitive. In principle, you could pick up an emission from a transistor radio, you know, billions of miles from the Earth. That's how sensitive these things are. And we're going to have 350 of them. That's an enormous amount of firepower. And we're not going to have to share the time with pure scientists. This is a dedicated system of 350 radio telescopes, exclusively for the search for extraterrestrial intelligence.
 
 [01:38:25] Art Bell:  
 Well, that certainly is encouraging.

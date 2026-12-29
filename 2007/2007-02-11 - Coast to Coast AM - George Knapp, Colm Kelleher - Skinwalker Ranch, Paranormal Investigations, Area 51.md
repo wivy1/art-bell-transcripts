@@ -747,7 +747,13 @@ Well, and plus the fact that he doesn't care whether people believe him or not.
 That's right.
 
 [01:34:06] George Knapp:  
-You know, he doesn't go out of his way to seek attention about this stuff. You don't want to believe him? Fine. He has -
+You know, he doesn't go out of his way to seek attention about this stuff.
+
+[01:34:07] Art Bell:  
+That's right.
+
+[01:34:10] George Knapp:  
+You don't want to believe him? Fine. He has nothing but -
 
 [01:34:11] Art Bell:  
 No. In fact, actually, quite the opposite. He's hard to get to come on the radio at all. It's kind of like you know, I've told my story. That's it. I don't. I'd rather not come on again. But you can sort of drag him on, and when you do, you get the same story. He's so consistent.

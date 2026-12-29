@@ -74,7 +74,13 @@ Well, I don't disagree with the premise. You know that you say that it's not a d
 Yes, sir. They also know that they were told they'd come home on a certain date.
 
 [00:17:04] Caller 2 (Jason):  
-Well, I can tell you, sir, that I would definitely not have a problem if in that situation, even though I was out on the water. That you know.
+Well, I can tell you, sir, that I would definitely not have a problem if in that situation, even though I was out on the water.
+
+[00:17:11] Art Bell:  
+Okay, well.
+
+[00:17:11] Caller 2 (Jason):  
+That you know.
 
 [00:17:13] Art Bell:  
 All right. Well, look, I didn't mean to shock you. You're really the exception. You're away from your family for, if it's say a year, and you know the date you're coming home, and they do a stop-loss trick on you, and you're there for another half year. I just, I can't even begin to tell you how much that sucks. And I would have other words for it, but it just, it's awful. I understand. I guess that they have to be doing what they're doing because the alternative to that is going to be a draft, and I guess nobody wants that. The quality of people you get with a draft is just not what we've got right now. So I'm not totally in disagreement with what they're doing at the moment, but the stop-loss part of it, yikes. Fred in Michigan, you're on the air. Hi,

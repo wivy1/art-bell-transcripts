@@ -2272,13 +2272,13 @@ Well, nothing that I would consider extraterrestrial, but certainly things that 
 Now we've had already two people who have called and talked about a door.
 
 [01:48:17] Caller 31 (John):  
-A door, yes, I've heard about that.
+A door, yes, I've heard about that. Yeah, the portal.
 
 [01:48:18] Art Bell:  
-Yes, the portal. A portal door. Yes.
+And as far- A portal door. Yes.
 
 [01:48:20] Caller 31 (John):  
-No, I'm sorry.
+No, I'm sorry, Art.
 
 [01:48:22] Art Bell:  
 You're not.

@@ -740,10 +740,13 @@ Yes, they went around the office taking names. They said that on that one, they 
 When was that?
 
 [01:14:47] Lyn Buchanan:  
-Oh, that was in. I'm horrible with dates. That was in ninety. I mean, eighty-six. Eighty. Oh, hold on,
+Oh, that was in. I'm horrible with dates. That was in ninety. I mean, eighty-six.
+
+[01:15:01] Art Bell:  
+Eighty-s-
 
 [01:15:01] Paul H. Smith:  
-Hold on a second.
+Oh, hold on, hold on a second.
 
 [01:15:03] Lyn Buchanan:  
 No, it wasn't.
@@ -1052,13 +1055,13 @@ I'd like to add something to that, Lyn. I I this is Joe. I agree with what Lyn a
 Have any of you, while remote viewing any target, ever sensed or felt or understood there was another remote viewer in the area, so to speak? In other words, met another remote viewer.
 
 [01:41:36] Lyn Buchanan:  
-Yes, I did on several occasions meet a now let me preface this by saying that there was never any proof, but in several sessions I did generally at random. I met a Chinese remote viewer. Oh.
+Yes, I did on several occasions meet a now let me preface this by saying that there was never any proof, but in several sessions I did generally at random. I met a Chinese remote viewer.
 
-[01:41:53] Art Bell:  
-Oh,
+[01:41:55] Art Bell:  
+Oh.
 
-[01:41:55] Lyn Buchanan:  
-And actually, over a period of time, of several meetings, sort of struck up a very good relationship there. However, there's no proof of that. I never got feedback on it because, of course, we never knew anything about the project or if there was a project or who the remote viewers were for China and so forth.
+[01:41:56] Lyn Buchanan:  
+Oh, and actually, over a period of time, of several meetings, sort of struck up a very good relationship there. However, there's no proof of that. I never got feedback on it because, of course, we never knew anything about the project or if there was a project or who the remote viewers were for China and so forth.
 
 [01:42:22] Art Bell:  
 Would it be your view they're-
@@ -1536,6 +1539,9 @@ That's right. Yes.
 
 [02:17:47] Art Bell:  
 Well, ma'am-
+
+[02:17:48] Caller 1:  
+Yes.
 
 [02:17:48] Lyn Buchanan:  
 I don't see it as doing much damage to anything. I think it will be a very localized thing. You know what I saw was a very localized thing, and not really a very drastic measure, except that here were terrorists who actually made it onto American soil and actually did some damage.
@@ -2189,16 +2195,16 @@ The Ganzfeld, Ganzfeld experiments?
 Yeah.
 
 [02:58:51] Lyn Buchanan:  
-We had read about them. They didn't directly apply to us since we weren't a research side, I think that the people out at SRI would probably know a whole lot more about it and more of the inside work. We were mainly tasked with the use of whatever worked to collect information. Now we tried some Ganzfeld work, and it worked about the same as the ERV extended remote viewing that we were doing. It required a lot more equipment, and so basically we just went back to the ERV. Okay,
+We had read about them. They didn't directly apply to us since we weren't a research side, I think that the people out at SRI would probably know a whole lot more about it and more of the inside work. We were mainly tasked with the use of whatever worked to collect information. Now we tried some Ganzfeld work, and it worked about the same as the ERV extended remote viewing that we were doing. It required a lot more equipment, and so basically we just went back to the ERV.
 
-[02:59:42] Caller 10 (Aaron):  
-Hyman. He was on the panel, the evaluation panel.
+[02:59:41] Caller 10 (Aaron):  
+Okay. Ray Hyman. He was on the panel, the evaluation panel.
 
-[02:59:46] Lyn Buchanan:  
-Right.
+[02:59:47] Lyn Buchanan:  
+Right. Uh huh.
 
-[02:59:46] Caller 10 (Aaron):  
-Uh huh. What are your thoughts on his conclusion?
+[02:59:49] Caller 10 (Aaron):  
+What are your thoughts on his conclusion?
 
 [02:59:51] Lyn Buchanan:  
 Well, his conclusion, the end conclusion, was that yes, this shows that there is something to remote viewing. Seemingly, however, we don't have all of the potentials for shooting it down, and so even though we can't shoot it down right now, we're just going to wait until the time comes when we can shoot it down before we make a decision. And this, to me, is not a valid conclusion. The conclusion he came to was basically that excuse me that he admitted that the statistics show that there is value to the remote viewing, that there is an actual phenomenon going on, but

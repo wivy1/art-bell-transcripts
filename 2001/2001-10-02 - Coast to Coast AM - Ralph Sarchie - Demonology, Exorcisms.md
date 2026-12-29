@@ -308,7 +308,13 @@ Tim from Buffalo, New York. This is you on WBEN 930 AM
 All right, Tim. How come you sent your quarterback to San Diego? That was a dumb thing to do.
 
 [00:24:38] Caller 6 (Tim):  
-No comment. Hey, Art, I was trying to get a hold of you for like last week. I just couldn't get through. I was listening to all the anti-war and all the pacifism that was coming over that you were picking up from the internet and the calls.
+No comment.
+
+[00:24:41] Art Bell:  
+All right.
+
+[00:24:41] Caller 6 (Tim):  
+Hey, Art, I was trying to get a hold of you for like last week. I just couldn't get through. I was listening to all the anti-war and all the pacifism that was coming over that you were picking up from the internet and the calls.
 
 [00:24:51] Art Bell:  
 Oh, it's getting rampant out there.

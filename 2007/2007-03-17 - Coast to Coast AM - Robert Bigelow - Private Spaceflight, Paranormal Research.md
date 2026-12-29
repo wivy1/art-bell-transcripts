@@ -310,7 +310,7 @@ Yeah, but as an adult, I guess for some years you've had reasonably the you know
 Well, yeah, that actually occurred in about 1997. I felt that I was financially ready and that I had waited long enough, and that's when I started casting about looking for what the hell to do.
 
 [00:38:53] Art Bell:  
-And then ultimately, to get anything into space, including the satellites that you're now launching, you had to go to Russia instead of the U.S. You had to go to Russia to get your stuff launched. You're still doing that, and that's got to be a big story. Why Russia? Why not the U.S.?
+Mm-hmm. And then ultimately, to get anything into space, including the satellites that you're now launching, you had to go to Russia instead of the U.S. You had to go to Russia to get your stuff launched. You're still doing that, and that's got to be a big story. Why Russia? Why not the U.S.?
 
 [00:39:13] Robert Bigelow:  
 Oh, it is a big story. Yeah, it's a good news bad news kind of story. And the good news was that Russia, fortunately for us, has been a fantastic asset actually for us because without them, we wouldn't have anything in space. And we had at the same time we had multiple lines in the water, of course, on everything that we do and we try to anyway. And so we had another agreement and contract with a an American company, but the American company just didn't come through, and so thank God we had the other line in the water with the Russians, and they did, and they've been tremendous to work with.
@@ -409,7 +409,13 @@ And by the way, our modules are fairly generic. You know, our intent, believe it
 Sure.
 
 [00:51:33] Robert Bigelow:  
-We're making a major, major presentation, as I said, in Colorado, and this is at the Space Foundation Symposium, which is going to be attended by about 7,000 people, and we're trying to launch our whole business kind of concept plan, at least major portions of it. And one of the major areas of markets that we think makes a lot of sense is providing what we call hang time for what we call sovereign clients. And what that means is there are out there in other countries, including America, about 225 active astronauts. Now, that's been the case for a long time, for decades. That's all. That's all there is. Now, why isn't there another zero on the end of that? You know, why after all these years and why are there only 225 and barely hanging on to that, and mainly it's because there haven't been places for them to go, and it's been it's an expensive activity. Can they afford that? Is the other question. So the waiting list is huge for them to get on board the ISS. In fact, I've heard it mentioned many times. If an astronaut has not flown and they're in their 40s, they have a good chance of never flying. Just because if you do the math, you know the ISS is going to expand in '08 its population to six people, but right now it's three, and they change shifts every six months. So it's, you know, six people a year at-
+We're making a major, major presentation, as I said, in Colorado, and this is at the Space Foundation Symposium, which is going to be attended by about 7,000 people, and we're trying to launch our whole business kind of concept plan, at least major portions of it. And one of the major areas of markets that we think makes a lot of sense is providing what we call hang time for what we call sovereign clients. And what that means is there are out there in other countries, including America, about 225 active astronauts. Now, that's been the case for a long time, for decades. That's all. That's all there is. Now, why isn't there another zero on the end of that? You know, why after all these years and why are there only 225 and barely hanging on to that, and mainly it's because there haven't been places for them to go, and it's been it's an expensive activity. "Can they afford that?" is the other question.
+
+[00:52:50] Art Bell:  
+Sure.
+
+[00:52:50] Robert Bigelow:  
+So the waiting list is huge for them to get on board the ISS. In fact, I've heard it mentioned many times. If an astronaut has not flown and they're in their 40s, they have a good chance of never flying. Just because if you do the math, you know the ISS is going to expand in '08 its population to six people, but right now it's three, and they change shifts every six months. So it's, you know, six people a year at-
 
 [00:53:17] Art Bell:  
 There was one more thing that I remember you said to me that really worried me during those years that the United States may not be flying at all. The Russians will be, so the Russians sort of.
@@ -982,10 +988,10 @@ The Washington office response would be to contact the Department of State, and 
 Commerce.
 
 [01:53:19] Robert Bigelow:  
-Yeah, actual commerce. You know, they kind of felt that hey, there's a connection between commerce and paychecks.
+Yeah, actual commerce. You know, they kind of felt that hey, there's a connection between commerce and paychecks, you know?
 
-[01:53:25] Art Bell:  
-You know, yes, indeed. All right, well, maybe some in the audience can certainly help out with that. Listen, a couple of few weeks ago now, I had George Knapp and Colm Kelleher on, and we did a show on the Skinwalker Ranch, which you own.
+[01:53:26] Art Bell:  
+Mm-hmm. Yes, indeed. All right, well, maybe some in the audience can certainly help out with that. Listen, a couple of few weeks ago now, I had George Knapp and Colm Kelleher on, and we did a show on the Skinwalker Ranch, which you own.
 
 [01:53:40] Robert Bigelow:  
 Yes.

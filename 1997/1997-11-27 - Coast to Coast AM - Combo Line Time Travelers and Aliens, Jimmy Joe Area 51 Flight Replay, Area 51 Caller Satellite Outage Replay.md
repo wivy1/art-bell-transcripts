@@ -499,10 +499,10 @@ Well, actually, it's not that much different than a than someone who's just into
 Now you're making me doubt counterculture. You know, sex, drugs, and rock and roll.
 
 [00:30:41] Caller 5:  
-Well, not
+Well, not necessarily. Not that-
 
 [00:30:41] Art Bell:  
-Necessarily. That's not. That's not. That's a long way. I mean, that's sure. It's a different philosophy, but it's not werewolf.
+That's not. That's not. That's a long way. I mean, that's- Sure, it's a different philosophy, but it's not werewolf.
 
 [00:30:49] Caller 5:  
 Yeah, but it's a it's very anti civilization.

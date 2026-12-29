@@ -451,7 +451,7 @@ All right.
 Excellent.
 
 [00:39:57] Art Bell:  
-All right, my friend.
+All right, my friend. Thank you.
 
 [00:39:58] Caller 6 (Larry):  
 Thanks, Art. We enjoy it.
@@ -2046,7 +2046,13 @@ Yeah. Yeah, the magnetic thing you go through, and the scanning, and the search 
 Yes, it would. But the thing is, you can take on, you know, carry on baggage, you know, and
 
 [01:59:15] Art Bell:  
-Yeah, but they they look they they either look through or X-ray and more your carry-on baggage. All of it. And if they did find something that was in his carry-on baggage after he got on the aircraft, then the authorities should have held him.
+Yeah, but they they look they they either look through or X-ray and more your carry-on baggage.
+
+[01:59:20] Caller 25:  
+All of it?
+
+[01:59:21] Art Bell:  
+And if they did find something that was in his carry-on baggage after he got on the aircraft, then the authorities should have held him.
 
 [01:59:28] Caller 25:  
 Okay. The other rumor I heard was that there were two men that that rented a boat and they brought it back later after the explosion.
@@ -2814,7 +2820,7 @@ I'd love to have it.
 Yeah, I know you would. Stay there. All right. Here is my offer. I want somebody now on the far right. Any line. All. Everybody else, hang up. Stop calling. Don't call. We're going to do a debate, and we're going to do it with the. I guess I better be careful. We're going to do it with this man from Missouri. Calls himself the. What is it? The something social. Kansas City Socialist. Is that what you are?
 
 [02:28:05] Caller 32 (Socialist from Kansas City):  
-I'm the Socialist from Kansas City.
+I'm the Socialist from Kansas City and proud of it.
 
 [02:28:07] Art Bell:  
 All right, Socialist from Kansas City. All right, yeah, right. So if you want to debate him, call now. Any of the other numbers, and if I find a good, active debater, in the interest of ideological nonsense, I will allow the two of you to go at it, and demonstrate for the entire audience how totally, without redeeming value, this whole race is presently, and we'll do that in a moment. So, if you're interested in that debate and want to take them on, now would be the time, right now. Well, okay, here we go. Now let's see what we've got here. On the right, from where are you in Idaho?

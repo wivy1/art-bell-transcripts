@@ -251,7 +251,13 @@ I can well imagine, sure. But you're not deterred. You're going to keep going.
 This is my life's dream. I've been planning this since 1952.
 
 [00:13:10] Art Bell:  
-Well, what is the end of this dream? I mean, you were a resident of Pahrump, technically at least, because when one looks, oh, by the way, your call letters W7KFI.
+Well, what is the end of this dream? I mean, you were a resident of Pahrump, technically at least,
+
+[00:13:17] Susan Meckley:  
+Right.
+
+[00:13:17] Art Bell:  
+because when one looks, oh, by the way, your call letters W7KFI.
 
 [00:13:22] Susan Meckley:  
 Right.
@@ -760,7 +766,13 @@ Getting ready for- for takeoff.
 Oh my God, Dale, what's it like to be? I don't even know where to begin. Just to be carrying nuclear weapons alone has got to be a kind of a strange, unsettling situation to be in. I mean, you're going to try and get to a target. For example, all right, here's a good question. Let's say that the real thing happened. What were your calculated chances of making it to your target, dropping your weapons, and then getting out alive?
 
 [00:45:43] Dale Brown:  
-Our chances actually were very, very good. The reason was that the B-52s would actually be part of the third wave that would go in. The of course, the intercontinental ballistic missiles were the first ones to go.
+Our chances actually were very, very good.
+
+[00:45:46] Art Bell:  
+Really?
+
+[00:45:46] Dale Brown:  
+The reason was that the B-52s would actually be part of the third wave that would go in. The of course, the intercontinental ballistic missiles were the first ones to go.
 
 [00:45:58] Art Bell:  
 Right.
@@ -1519,7 +1531,13 @@ Well, listen, Dale, I swear to God that what I'm going to tell you is true. On m
 No, I do know about airships. You know, very high-altitude airships that are you know they're in development. I'm talking about an airship that can fly at 100,000 feet and stay aloft for months at a time. I know we're developing things like that. I've done extensive research into not necessarily floating aircraft, but you know hypersonic aircraft and you know the Aurora space plane and things like that. I do believe that that aircraft like Aurora, the next generation of strategic bombers exists, and I believe that's one reason why. Why at one time we were going to build 120 stealth bombers, and the buy went down to 20.
 
 [01:46:45] Art Bell:  
-So then these people in Southern California who swear that they hear these thundering roars and bangs, which they have assumed to be the Aurora coming in from the Pacific toward Dreamland. You think that has substance?
+So then these people in Southern California who swear that they hear these thundering roars and bangs, which they have assumed to be the Aurora coming in from the Pacific toward Dreamland.
+
+[01:47:00] Dale Brown:  
+Mm-hmm.
+
+[01:47:01] Art Bell:  
+You think that has substance?
 
 [01:47:03] Dale Brown:  
 Absolutely, I believe Aurora has been flying since the first Persian Gulf War, and I believe it does exist. I believe there's as many as three aircraft that can routinely fly at Mach 5 to Mach 8.

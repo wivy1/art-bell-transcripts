@@ -79,13 +79,25 @@ I know it's kind of hard.
 One equation. I can't. I've got the concept of one equation.
 
 [00:26:38] Caller 1 (Frank):  
-Right, but you see, it comes in very two different varieties of different types.
+Right, but you see, it comes in very two different varieties of different types-
 
 [00:26:46] Art Bell:  
-No, don't try. No, stop. Don't try to do that again.
+No, don't, don't, don't try-
+
+[00:26:47] Caller 1 (Frank):  
+Numbers for the equation-
+
+[00:26:48] Art Bell:  
+No, stop. Don't try to do that again.
 
 [00:26:50] Caller 1 (Frank):  
-666. Oh, you see?
+Of 666.
+
+[00:26:51] Art Bell:  
+Don't- no- oh!
+
+[00:26:52] Caller 1 (Frank):  
+You see?
 
 [00:26:52] Art Bell:  
 No, now I do see. Yes.
@@ -961,7 +973,13 @@ Oh, I don't know.
 You don't care about that stuff.
 
 [00:55:36] Art Bell:  
-I think Brockovich is probably going to win. I thought it was an incredible, incredible movie.
+I think Brockovich is probably going to win.
+
+[00:55:39] Caller 7:  
+Uh-huh.
+
+[00:55:40] Art Bell:  
+I thought it was an incredible, incredible movie.
 
 [00:55:42] Caller 7:  
 Really?
@@ -2782,16 +2800,28 @@ Oh, be damned! That should have been the big hit. You just don't know how please
 He made it, and he's done a well deserved pat on the back for the government. The government has coincided with him. He's well known. He's the Edison of the world up here in fifty.
 
 [02:02:42] Art Bell:  
-The Edison of time travel.
+The Edison of time- time travel.
 
 [02:02:44] Caller 18:  
-He is the Edison. Yeah.
+He is the Edison.
+
+[02:02:44] Art Bell:  
+Madman.
+
+[02:02:45] Caller 18:  
+Yeah.
 
 [02:02:46] Art Bell:  
-I, you.
+I, I-
+
+[02:02:46] Caller 18:  
+He's-
+
+[02:02:47] Art Bell:  
+I- you, you made-
 
 [02:02:47] Caller 18:  
-He's a well-renowned scientist.
+He's a well-renowned scientist now.
 
 [02:02:49] Art Bell:  
 You have made my day,
@@ -3301,7 +3331,7 @@ Well, I wanted to ask you a question here. I wanted to ask, do you believe that 
 Yes, I do. I do. To answer your question, without even knowing about baseball, I do. If they put butts in the seat and people pay the price, then they deserve the scratch they're getting. Yes.
 
 [02:18:50] Caller 21 (Keith):  
-Yeah, because I was figuring too. I mean, you're looking at Travolta, Julia Roberts, Stallone. They're making what $21 million a movie. I mean, what's the difference?
+Yeah, because I was figuring too. I mean, you're looking at Travolta, Julia Roberts, Stallone. They're making what $21 million a movie. I mean, what's the difference? You know?
 
 [02:18:58] Art Bell:  
 None, none at all. Absolutely none at all. If they put butts in the seat, whether it's a movie theater or a stadium, the answer is there's no difference whatsoever. So that's your answer. West of the Rockies, you're on the air.
@@ -4186,13 +4216,31 @@ All right. Well,
 Sounds like you're having an interesting show here.
 
 [02:45:35] Art Bell:  
-Yes. Yes. Yes.
+Yes. Yes. Yes. Yes.
 
 [02:45:37] Caller 29:  
-Yeah. Oh, I got something for you here. I've been watching your show and-
+Oh, I got something for you here.
+
+[02:45:39] Art Bell:  
+Do you?
+
+[02:45:39] Caller 29:  
+I've been watching your show and-
 
 [02:45:41] Art Bell:  
-No, nobody watches my show. You might see my webcam, and no, you can't.
+No, you- nobody watches my show.
+
+[02:45:42] Caller 29:  
+Well, on the internet.
+
+[02:45:43] Art Bell:  
+You might see my webcam, and-
+
+[02:45:44] Caller 29:  
+Yeah.
+
+[02:45:44] Art Bell:  
+No, you can't.
 
 [02:45:45] Caller 29:  
 Right. Well, I watch it from the internet. I've got something that could answer Armageddon.

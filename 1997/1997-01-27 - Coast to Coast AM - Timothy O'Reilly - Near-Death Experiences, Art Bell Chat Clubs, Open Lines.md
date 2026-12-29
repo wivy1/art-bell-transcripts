@@ -1777,10 +1777,16 @@ Yeah, I was wondering how I would Father Malachi.
 You contact a priest. That's how you do it. If Father Malachi were here, he would tell you, "Contact a priest," and if you don't find one that's cooperative, contact another one until you find one that is.
 
 [02:22:46] Mark:  
-Yeah, because I'm under the understanding that you know the priest won't.
+Yeah, because I'm under the understanding that you know the priest won't-
 
 [02:22:52] Art Bell:  
-Some would. Some- well, it depends. They will investigate. Most will at least investigate, and you've got to go shopping, literally, and find a priest that will look into it.
+Some won't.
+
+[02:22:53] Mark:  
+Sanction exorcism.
+
+[02:22:53] Art Bell:  
+Some- some- well, it depends. They will investigate. Most will at least investigate, and you've got to go shopping, literally, and find a priest that will look into it.
 
 [02:23:06] Mark:  
 Okay, you were talking about Catholic priests?

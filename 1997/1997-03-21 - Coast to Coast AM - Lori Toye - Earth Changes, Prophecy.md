@@ -227,10 +227,7 @@ And I guess if we embrace the idea of reincarnation, it's a good day to live, li
 Yes, yes, I guess we do. But I so wonder in what form.
 
 [00:23:35] Lori Toye:  
-Yeah, I think we all do. How could we not?
-
-[00:23:39] Art Bell:  
-How could we not?
+Yeah, I think we all do. How could we not? How could we not?
 
 [00:23:40] Art Bell:  
 Okay, you're one who does know what's coming.

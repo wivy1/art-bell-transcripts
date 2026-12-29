@@ -468,10 +468,10 @@ Right, and that was first proposed by Eric Drexler as a concern with nanotechnol
 Even billions of little sugar makers, and all with instructions to duplicate themselves. Now, of course, I guess the slip would come if the duplication order wasn't quite clear to the little machine. And
 
 [00:57:52] Wil McCarthy:  
-When to stop?
+When to stop, right?
 
-[00:57:54] Art Bell:  
-Yeah, exactly. In other words, it could make sugar finally theoretically at the expense of everything.
+[00:57:52] Art Bell:  
+Yeah, yeah, exactly. In other words, it could make sugar finally theoretically at the expense of everything.
 
 [00:58:03] Wil McCarthy:  
 Sure, or make more copies of itself at the expense of everything. And this was what Drexler called the gray goo problem. It's also sometimes referred to as the Sorcerer's Apprentice problem from Fantasia, where Mickey Mouse is producing these endless streams of buckets and brooms that are trying to do his work for him, but they obviously there are more and more and more of them, and it stops being about doing what he wants and starts being about the overwhelming reproduction of these unwanted objects.

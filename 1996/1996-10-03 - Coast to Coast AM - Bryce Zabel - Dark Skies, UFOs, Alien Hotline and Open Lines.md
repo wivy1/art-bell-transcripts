@@ -281,7 +281,13 @@ You bet.
 So I think there's a lot of core truth to some of the things we'll talk about. But am I going to argue that the Ed Sullivan broadcast that the Beatles were on was actually messed with? Probably not. Even though I will in an episode in about three weeks.
 
 [00:26:58] Art Bell:  
-Oh, you will. Yes. Can you? You probably really don't want to tell us now. By the way, Bryce, you are you a baseball fan?
+Oh, you will?
+
+[00:26:59] Bryce Zabel:  
+Yes.
+
+[00:27:00] Art Bell:  
+Can you- You probably really don't want to tell us now. By the way, Bryce, you are you a baseball fan?
 
 [00:27:07] Bryce Zabel:  
 I'm not anymore because, as it turns out, we've just been preempted for two weeks by baseball playoffs.
@@ -509,10 +515,22 @@ I said it looked real to me.
 Well, Todd Masters does our special effects, the creature effects, and he's a pro, and he really delivered the goods on that thing.
 
 [00:40:24] Art Bell:  
-Well, it was more than metaphorical. Something coming out of this guy's head. Well, see,
+Well, it was more than metaphorical. Something coming out of this guy's head.
 
-[00:40:28] Bryce Zabel:  
-That's what I'm saying. I mean, what we've done in the series is is make it very real and very physical. There are other people who say, you know, really what's going on is some form of mind control or whatever. Ah. Now, my feeling to my answer to those people would be, well, then go ahead and enjoy Dark Skies and look at the ganglion as the metaphor for mind control if that's what you want to believe.
+[00:40:27] Bryce Zabel:  
+Well, see, that's what I'm saying.
+
+[00:40:29] Art Bell:  
+Sheesh.
+
+[00:40:29] Bryce Zabel:  
+I mean, what we've done in the series is is make it very real and very physical. There are other people who say, you know, really what's going on is some form of mind control or whatever.
+
+[00:40:38] Art Bell:  
+Ah.
+
+[00:40:39] Bryce Zabel:  
+Now, my feeling to my answer to those people would be, well, then go ahead and enjoy Dark Skies and look at the ganglion as the metaphor for mind control if that's what you want to believe.
 
 [00:40:49] Art Bell:  
 I see. All right. Hold on, Bryce. We're going to come back and let you face your viewers.
@@ -1241,13 +1259,25 @@ I think you can't do a series about another life form that is perceived as a hos
 Will you play with the concept that those aliens created us?
 
 [01:19:24] Bryce Zabel:  
-These, you know, we're verging into the one thing I probably because I want to make for a very fun ride for the fans who will take the ride with us. Yes, I can't reveal some of the ultimate.
+These, you know, we're verging into the one thing I probably because I want to make for a very fun ride for the fans who will take the ride with us.
+
+[01:19:34] Art Bell:  
+Yes.
+
+[01:19:35] Bryce Zabel:  
+I can't reveal some of the ultimate-
 
 [01:19:37] Art Bell:  
 That's fine.
 
 [01:19:37] Bryce Zabel:  
-Plans that we have. That's fine. But let's put it this way: the interaction that has been experienced has probably been going on a great deal longer than 1947, and it need not be confined to simply one species of alien. That's all I could say.
+Plans that we have.
+
+[01:19:38] Art Bell:  
+That's fine.
+
+[01:19:38] Bryce Zabel:  
+But let's put it this way: the interaction that has been experienced has probably been going on a great deal longer than 1947, and it need not be confined to simply one species of alien. That's all I could say.
 
 [01:19:53] Art Bell:  
 Well, that was going to be another question: Will there be other species? And you just really answered that: Yes, there will.
@@ -1529,7 +1559,19 @@ Yes.
 Crop circles are a real phenomenon, and we have to provide our Dark Skies explanation for it, and we will.
 
 [01:35:01] Art Bell:  
-Have you seen photographs of the recent ones, the big ones, Stonehenge? Shocking. Shocking is right. Not done by humans. No. And not done by humans in 10 to 15 minutes, and they've got a lot of evidence. That's the time frame that it occurred in.
+Have you seen photographs of the recent ones, the big ones, Stonehenge?
+
+[01:35:04] Bryce Zabel:  
+Shocking.
+
+[01:35:05] Art Bell:  
+Shocking is right. Not done by humans.
+
+[01:35:08] Bryce Zabel:  
+No.
+
+[01:35:08] Art Bell:  
+And not done by humans in 10 to 15 minutes, and they've got a lot of evidence. That's the time frame that it occurred in.
 
 [01:35:17] Bryce Zabel:  
 I find that amazing, and I will throw this out for you too, Art. In a way, one of the benefits of the Dark Skies Pilot is that I believe that we proved these things are not being faked or hoaxed. It took us three days with three people working full time with a helicopter to make our crop circle.

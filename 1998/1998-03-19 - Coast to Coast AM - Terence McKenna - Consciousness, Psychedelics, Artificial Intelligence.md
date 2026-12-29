@@ -1538,7 +1538,13 @@ Well, I caught the State of the Union address and I thought it was some variatio
 Yeah, I can't top that. First-time caller line, you're on the air, Terence McKenna. Hello.
 
 [04:07:10] Caller 10 (Jeff):  
-Hello. I'm out here in Los Angeles. It's Jeff. Yeah. I'm having a problem with a little bit of Terence's well, his trips with DMT. I'm near 50 right now, and I used to play around with DMT in crystallized form back when I was around 20 years old, he says that you. Now, I want to get this correct. Are you saying, Terence, that you keep having the same trip over and over? Because I didn't find that to be true at all.
+Hello. I'm out here in Los Angeles. It's Jeff.
+
+[04:07:13] Art Bell:  
+Yeah.
+
+[04:07:13] Caller 10 (Jeff):  
+I'm having a problem with a little bit of Terence's well, his trips with DMT. I'm near 50 right now, and I used to play around with DMT in crystallized form back when I was around 20 years old, he says that you. Now, I want to get this correct. Are you saying, Terence, that you keep having the same trip over and over? Because I didn't find that to be true at all.
 
 [04:07:40] Terence McKenna:  
 No, I think what I'm saying is that it takes me to the same place over and over. In other words, it's got a very unique character. It's not like anything else, and it keeps doing, it keeps being what it is each time I try it.

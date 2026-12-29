@@ -1982,7 +1982,13 @@ Well, yes, we're actually thinking of a name change to sound more like a utility
 Oh, that's very interesting.
 
 [01:47:20] Caller 7:  
-Running their own energy, but I found it curious that around early October last year, we started to get a lot of inquiries. I tend to chat with people. You know, they don't just call and order a solar system because people aren't familiar with them and they don't know how they work.
+Running their own energy, but I found it curious that around early October last year, we started to get a lot of inquiries. I tend to chat with people. You know, they don't just call and order a solar system because people aren't familiar with them and-
+
+[01:47:31] Art Bell:  
+These are big-
+
+[01:47:32] Caller 7:  
+They want to know how they work.
 
 [01:47:33] Art Bell:  
 These are big solar systems, right?
@@ -2654,7 +2660,7 @@ And he's told me they got over 200 people working on Y2K full time.
 Really?
 
 [02:21:24] Caller 16 (Barry):  
-They're lost. They're not going to get it done in time. He's bought a generator. He's got 30 days' supply of fuel. He's taking and liquidating a lot of his assets to where he has cash money. He doesn't trust the banks. My cousin's a person that's got both feet firmly on the ground and doesn't react to things like this. You know, that weren't serious. They are serious, and he's scared, and it's kind of disheartening and frightening, as you say.
+They're lost. They're not going to get it done in time. He's bought a generator. He's got 30 days' supply of fuel. He's taking and liquidating a lot of his assets to where he has cash money. He doesn't trust the banks. My cousin's a person that's got both feet firmly on the ground and doesn't react to things like this. You know, that weren't serious, unless they are serious. And he's scared, and it's kind of disheartening and frightening, as you say.
 
 [02:21:52] Art Bell:  
 Yeah, it really is. I'm hearing it again and again and again and again, and it's very disconcerting. So he's otherwise a really solid person, not given to.

@@ -431,13 +431,16 @@ Well, they have- Vicki, what are the dates of your conference?
 The conference is March 20th through the 22nd. It's right on Pensacola Beach,
 
 [00:31:46] Whitley Strieber:  
-And that's when I'm going back.
+And that's when I'm going back, yes.
 
 [00:31:48] Art Bell:  
-Yes, all right.
+All right. Well-
 
-[00:31:49] Whitley Strieber:  
-Well, Budd Hopkins and Dave Jacobs will be there.
+[00:31:50] Whitley Strieber:  
+Budd Hopkins and Dave Jacobs will be there.
+
+[00:31:52] Art Bell:  
+Uh-huh.
 
 [00:31:52] Vicki Lyons:  
 Linda Howe, Linda Moulton Howe is one of our major speakers, and Jaime Maussan. We have a whole group of real fine speakers.
@@ -569,7 +572,19 @@ Derrel, it sounds like you've got something running in the background-a fan or a
 That's the computer.
 
 [00:49:47] Art Bell:  
-It's a computer. All right. Well, it's actually a fairly loud compared to your voice. So there it is. Much, much, much better. Okay. So there you are in the CIA for two years. What ostensibly did you do for them?
+It's a computer. All right. Well, it's actually a fairly loud compared to your voice. So there it is.
+
+[00:49:54] Derrel Sims:  
+Better?
+
+[00:49:55] Art Bell:  
+Much, much, much better. Thank you.
+
+[00:49:57] Derrel Sims:  
+Okay.
+
+[00:49:59] Art Bell:  
+So there you are in the CIA for two years. What ostensibly did you do for them?
 
 [00:50:08] Derrel Sims:  
 Well, a lot of the stuff I did, of course, is still classified, and I can't discuss a lot of that. But I can tell you.
@@ -2231,7 +2246,13 @@ Oh, oh, all right.
 I was wondering what in the devil has happened because we haven't traveled up there.
 
 [02:50:40] Art Bell:  
-All right, he's referring to a NASA announcement that was made back on the ninth. A memo indicating that funding for all manned projects, manned spaceflight off planet, off low, beyond low Earth orbit, had been canceled. That's what he's referring to.
+All right, he's referring to a NASA announcement that was made back on the ninth. A memo indicating that funding for all manned projects, manned spaceflight off planet, off low, beyond low Earth orbit, had been canceled. That's-
+
+[02:51:01] Derrel Sims:  
+If we-
+
+[02:51:02] Art Bell:  
+That's what he's referring to.
 
 [02:51:03] Derrel Sims:  
 If we take this gentleman's position, it wouldn't be a wise thing to do because if we're not going to the moon anyway, we should be stealing the money somehow. I think that's the indication. So that doesn't make any sense to me.
@@ -2285,7 +2306,19 @@ Right?
 And if when if you get someone that really knows what they're doing hypnotically, and it doesn't have to be hypnosis. I mean, there are different ways to do this. You don't need hypnosis to do this sort of thing. You can recover a lot of good memory without hypnosis at all, if you know what you're doing. But basically, this is a program that the being will put his eye, large black eye, right next to your face, next to your eye, and in about a quarter of a second, he'll program that entire event, and that's what you'll be left with. The problem is you don't know what really happened.
 
 [02:55:19] Art Bell:  
-Yeah. You know. All right. Another screen. All right. Here's somebody who wants to go back a little bit in the program. Derrel, at age 17, was able to stop his abductions. It ended violently. What did he actually do to accomplish this? In other words, describe that last abduction experience.
+Yeah.
+
+[02:55:20] Derrel Sims:  
+You know.
+
+[02:55:20] Art Bell:  
+All right.
+
+[02:55:21] Derrel Sims:  
+Another screen.
+
+[02:55:21] Art Bell:  
+All right. Here's somebody who wants to go back a little bit in the program. Derrel, at age 17, was able to stop his abductions. It ended violently. What did he actually do to accomplish this? In other words, describe that last abduction experience.
 
 [02:55:39] Derrel Sims:  
 Well, the last abduction experience I've never told anybody. That's why the lady that I gave the post-hypnotic suggestion to, when she told me, described my last event. Why I stood there with my hair stood straight up, and the reason is because no one knows about that event, and my wife doesn't even know the details of it. And yet, this woman described every aspect of it. And I even asked her, "Is it you know because you think you're psychic or what?" And she said, "No. She said I just overheard what they were thinking." So in my event, in all of my events, from me personally, and as I keep saying this, if I could do resist to some degree. This at four years old, you can do it at 40.

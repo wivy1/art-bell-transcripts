@@ -230,10 +230,16 @@ It turned out a year later that as I'm sitting at my computer and CNN is coming 
 Did you know he was NSA then?
 
 [00:11:13] Richard C. Hoagland:  
-Yes. Oh yes, he was. He was quite open and upfront.
+Yes. Oh yes, he was. He was quite op-
+
+[00:11:15] Art Bell:  
+Okay.
+
+[00:11:15] Richard C. Hoagland:  
+Open and upfront.
 
 [00:11:16] Art Bell:  
-Okay,
+Okay.
 
 [00:11:16] Richard C. Hoagland:  
 In fact, he identified himself as part of this group, which you will, you know, I'll obviously ask him about. My next contact was quite surprising. Last year, as you know, we transitioned from New York out here to Placitas.
@@ -542,7 +548,19 @@ No, that's easy.
 And you can pop a balloon with your mind.
 
 [00:23:54] Vance Davis:  
-With the right concentration and the right focus, yes. In fact, I could give you analogies and physical people in the martial arts field that can do the same thing. Art. Okay, it's a common practice among certain cultures. It's not well known in the United States.
+With the right concentration and the right focus, yes. In fact, I could give you analogies and physical people in the martial arts field that can do the same thing, Art.
+
+[00:24:07] Art Bell:  
+Okay.
+
+[00:24:07] Vance Davis:  
+It's not- it's a common practice among certain cultures.
+
+[00:24:10] Art Bell:  
+All right.
+
+[00:24:10] Vance Davis:  
+It's not well known in the United States.
 
 [00:24:13] Art Bell:  
 Vance, your name rang a big bell with me because I think years ago I interviewed you.
@@ -1693,7 +1711,13 @@ That was stopped immediately by a colonel, and said, "You will not touch these s
 All right. And on that note, we're going to release you for the half hour, and we'll be back. You know, there are some pretty wild sides of this that I must say I have a bit of a difficult time with. However, the story of the Gulf Breeze Six is as strange as it gets, and that investigation was dropped like a gigantic hot potato. Somebody got a call from somebody. We'll be right back. All right. Once again, Richard C. Hoagland and Vance are here.
 
 [01:25:29] Vance Davis:  
-I have a statement I'd like to make real quick. A concern I have, and I think Richard has the same concern, if not. Go ahead, Richard.
+I have a statement I'd like to make real quick.
+
+[01:25:32] Art Bell:  
+Make it.
+
+[01:25:32] Vance Davis:  
+A concern I have, and I think Richard has the same concern, if not. Go ahead, Richard.
 
 [01:25:35] Art Bell:  
 Fire away.

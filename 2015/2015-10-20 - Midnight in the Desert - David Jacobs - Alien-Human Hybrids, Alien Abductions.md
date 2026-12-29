@@ -44,7 +44,7 @@ I think so. Yeah.
 All right. So when you're talking about an invasion of Earth, as I said earlier, it is not something that you say, "Oh yeah, get as much as you can in a couple of hours, and then go next and talk about whatever." It's just like, "Hey, let's go back to this invasion of Earth thing. This is serious. Very serious." And you should begin by telling everybody it is. In other words, what you're presenting here is indeed an invasion of Earth.
 
 [00:17:09] David Jacobs:  
-Yeah, I can't get away from it. It is true. That is what I'm saying, and it's. On one hand, I want to tell everybody. I want to scale up from the highest mountaintops. On the other hand, it's profoundly embarrassing, and I sound like an idiot.
+Yeah, I can't get away from it. It is true. That is what I'm saying, and it's. On one hand, I want to tell everybody. I want to scream it from the highest mountaintops. On the other hand, it's profoundly embarrassing, and I sound like an idiot.
 
 [00:17:29] Art Bell:  
 Huh? You know, see, that sounds like a rational person to me. You sound very rational when you say that. I understand. It makes you sound like an idiot. We're being invaded. It makes you think of movies, the pod people, whatever.
@@ -164,7 +164,13 @@ Well, the oddity of that is that people do not report elderly hybrids. They 70 o
 All right. Well, I think that you've sort of hit it. You don't hear about older ones. Now, I'm 70. I think I'm safe. But the question is when this program, you know, goes to when this program began. In other words, if they continue to grow and get older, you would think that whenever this program began, you could sort of estimate the age of the hybrid if they're growing in linear human years, which I would, I think, they are.
 
 [00:28:31] David Jacobs:  
-They indeed are. They appear to grow in linear human years, and therefore they have a lifespan. But we don't know how long that lifespan is, and if they're used for other purposes. In other words, the phenomenon of abductions goes back, you know, as I said, perhaps the last quarter of the 19th century, but certainly back to the teens and '20s and '30s and so forth. And so they've been doing this for a long time. You know, another couple of years, it'll be coming up to you know maybe even 100 years or something. Oh. That means that I don't know whether they've been producing hybrids this whole time. They might just have been producing abductees this whole time.
+They indeed are. They appear to grow in linear human years, and therefore they have a lifespan. But we don't know how long that lifespan is, and if they're used for other purposes. In other words, the phenomenon of abductions goes back, you know, as I said, perhaps the last quarter of the 19th century, but certainly back to the teens and '20s and '30s and so forth. And so they've been doing this for a long time. You know, another couple of years, it'll be coming up to you know maybe even 100 years or something.
+
+[00:29:06] Art Bell:  
+Oh.
+
+[00:29:06] David Jacobs:  
+That means that I don't know whether they've been producing hybrids this whole time. They might just have been producing abductees this whole time.
 
 [00:29:14] Art Bell:  
 Well, I think early on they were researching, and then they made changes, and then they started making hybrids. It would seem to me, the research came first.

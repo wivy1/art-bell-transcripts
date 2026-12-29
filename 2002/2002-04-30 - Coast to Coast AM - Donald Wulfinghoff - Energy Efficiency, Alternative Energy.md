@@ -866,7 +866,19 @@ The horizontal fields. That whole business of the ground source heat pump is a g
 Huh.
 
 [01:14:58] Donald Wulfinghoff:  
-If you go down 12 feet, you get 55 degrees. Right. But you can't cut a 12-foot trench, 3 inches wide, into the ground. It'll collapse. Right. There's no practical way to do that.
+If you go down 12 feet, you get 55 degrees.
+
+[01:15:02] Art Bell:  
+Right.
+
+[01:15:02] Donald Wulfinghoff:  
+But you can't cut a 12-foot trench, 3 inches wide, into the ground. It'll collapse.
+
+[01:15:08] Art Bell:  
+Right.
+
+[01:15:08] Donald Wulfinghoff:  
+There's no practical way to do that.
 
 [01:15:09] Art Bell:  
 Right.
@@ -1370,7 +1382,13 @@ Okay, so you're just you're a realist.
 I'm an engineer.
 
 [01:51:32] Art Bell:  
-Okay, that's being a realist, in my opinion. Yeah. In other words, you're looking at everything from an economic perspective and seeing what's economically viable and what's not.
+Okay, that's being a realist, in my opinion.
+
+[01:51:34] Donald Wulfinghoff:  
+Yes.
+
+[01:51:34] Art Bell:  
+In other words, you're looking at everything from an economic perspective and seeing what's economically viable and what's not.
 
 [01:51:41] Donald Wulfinghoff:  
 That's correct. It's got to work. If you build the bridge, the bridge is not allowed to fall down. If you build a building, the building is not allowed to burn, and it has to be economical. And so I'm looking at things through the standpoint of an engineer. Now, there's another strong prejudice I have, and your people who are sending you the messages are seeing my prejudice. My prejudice is that we're making a major societal mistake now by continually looking to the future. There's a thing in psychology called displacement behavior. Displacement behavior means that you go and do something that's less important as a way of avoiding something that's more important. What's important for our society right now is to immediately convert to efficiency and alternative energy sources, but instead of doing that, we use sort of a displacement behavior, and we are continually fascinated by stuff that is in the future.
@@ -1691,7 +1709,13 @@ I've flame tested it, and it doesn't burn or anything. And it seems like if it d
 I cannot speak to that trade name, but there are many people who manufacture that kind of product. You're a yacht builder.
 
 [02:09:43] Caller 10:  
-I used to build yachts and race yachts, yeah. Ah. For quite a few years, so I appreciate your experience with airplanes and light construction and so forth. It's fascinating, but yeah, plastics are plastics have a lot of downside too when it comes to actually working with the material. But I guess that was my question. I really appreciate it, and thanks for being here.
+I used to build yachts and race yachts, yeah.
+
+[02:09:45] Donald Wulfinghoff:  
+Ah.
+
+[02:09:46] Caller 10:  
+For quite a few years, so I appreciate your experience with airplanes and light construction and so forth. It's fascinating, but yeah, plastics are plastics have a lot of downside too when it comes to actually working with the material. But I guess that was my question. I really appreciate it, and thanks for being here.
 
 [02:10:02] Art Bell:  
 You bet. Thank you very much for the call, sir, and take care. I guess when you get right down to the engineering of building something, you begin to learn a lot, and that would certainly be true of light experimental aircraft, huh?
@@ -1922,7 +1946,13 @@ Well, all generators are magnetic to some extent.
 Well, they've got a magnetic generator right now that they're bringing out. I think the close of this, they gave. They had to have 1.6 million people to get this thing passed.
 
 [02:29:59] Art Bell:  
-Yeah. Oh, okay. Caller, hold on. I'm sure you've seen the ads, Don. Yeah. Haven't you?
+Yeah. Oh, okay. Caller, hold on. I'm sure you've seen the ads, Don.
+
+[02:30:04] Donald Wulfinghoff:  
+Yeah.
+
+[02:30:05] Art Bell:  
+Haven't you?
 
 [02:30:06] Donald Wulfinghoff:  
 No.

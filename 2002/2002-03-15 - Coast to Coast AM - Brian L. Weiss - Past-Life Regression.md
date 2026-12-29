@@ -1109,7 +1109,13 @@ Have you ever asked him that?
 No.
 
 [01:37:50] Art Bell:  
-No, I will. I will. No problem. So, okay then. If those possible distortions apply to the future, why shouldn't we believe they equally apply to the past?
+No, I will. I will. No problem.
+
+[01:37:52] Brian L. Weiss:  
+Good.
+
+[01:37:53] Art Bell:  
+So, okay then. If those possible distortions apply to the future, why shouldn't we believe they equally apply to the past?
 
 [01:38:04] Brian L. Weiss:  
 Well, it seems in this world again, this three-dimensional world, this physical world, this is the difficult place, by the way, where we have relationships, physical bodies, motion, pain. It seems that the past is more fixed. That as we come through it, it's almost like it solidifies, in a sense. And the future is not. That depends on our choices. It's kind of an interplay of free will and destiny, all coming together. But the past, since it's already happened in this three-dimensional world, seems much more fixed than the future. Another researcher who's not alive now, in terms of physical body, Helen Wambach, did this research of taking groups of people into the future, doing these progressions.

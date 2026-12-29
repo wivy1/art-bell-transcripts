@@ -650,7 +650,13 @@ Everyone. Everyone.
 Is this going 24 hours a day?
 
 [00:42:41] Seth Shostak:  
-No, I wish it were. It's not. It goes 24 hours a day when we're on the telescope, but you know they're in Green Bank. We can only afford to pay for about a quarter of the telescope time that's available on that antenna. So that means that every couple of months we get a couple of weeks' worth of observing time.
+No, I wish it were. It's not. It goes 24 hours a day when we're on the telescope, but you know they're in Green Bank. We can only afford to pay for about a quarter of the telescope time that's available on that antenna. So that means that
+
+[00:42:54] Art Bell:  
+Oh my!
+
+[00:42:54] Seth Shostak:  
+every couple of months we get a couple of weeks' worth of observing time.
 
 [00:42:59] Art Bell:  
 Oh my! Oh my! I say again, why, as a society, a civilized technological society, are we not looking full time with the best we have, Seth?
@@ -841,8 +847,14 @@ Did you do that with the SOHO thing?
 [00:55:18] Seth Shostak:  
 We were getting close. We'd actually made some phone calls. Yeah, but as it turned out, in the end, it wasn't necessary.
 
-[00:55:26] Art Bell:  
-Is there should you get a signal? Real one, ET. Is there a specific procedure that you would follow? Now I understand you've already given us some of it. You would eliminate as much as you could. You would contact another facility or two or three. Once you had all those confirmations, and you realized you had you're listening to the real thing, is there a procedure?
+[00:55:25] Art Bell:  
+Mm-hmm. Is there- should you get a signal, a real one, ET.
+
+[00:55:33] Seth Shostak:  
+Yes.
+
+[00:55:33] Art Bell:  
+Is there a specific procedure that you would follow? Now I understand you've already given us some of it. You would eliminate as much as you could. You would contact another facility or two or three. Once you had all those confirmations, and you realized you had you're listening to the real thing, is there a procedure?
 
 [00:55:54] Seth Shostak:  
 Yeah, there is. In fact, you know, this is another one of those documents that people think must be top secret, but in fact, I think it's on our website, SETI Institute.
@@ -2243,7 +2255,13 @@ Yeah.
 And it's hard to even imagine how the world's press and then the people who would read that press and hear it in broadcast medium would handle it. Okay, first-time caller line, you're on the air with Seth and Art. Good morning.
 
 [02:34:06] Caller 11 (Donna):  
-Hi. Good morning. Is this Art and Seth?
+Hi. Good morning.
+
+[02:34:07] Art Bell:  
+Good-
+
+[02:34:07] Caller 11 (Donna):  
+Is this Art and Seth?
 
 [02:34:08] Art Bell:  
 Yes, it is. Where are you?

@@ -1490,7 +1490,7 @@ Evidently, he killed it. But he, you know, I get emails, man. You know, two diff
 Yes.
 
 [01:31:05] Jose Escamilla:  
-And one of the guys said that one bumped into him and it fell, and he picked it up, put it in a jar, and then by the time they traveled an hour down the road to get to the hotel, by the time they pulled the jars back out, it had disintegrated into fine dust that looked like the kind of film you get off of a moth's wings. You know, he said that's what it looked like after.
+And one of the guys said that one bumped into him and it fell, and he picked it up, put it in a jar, and then by the time they traveled an hour down the road to get to the hotel, by the time they pulled the jars back out, it had disintegrated into fine dust that looked like the kind of film you get off of a moth's wings. You know, he said that's what it looked like after it disintegrated.
 
 [01:31:22] Art Bell:  
 Yeah, I've seen that. Oh my God! Though, wouldn't you love to have?
@@ -3158,7 +3158,13 @@ You know, we can definitely see them with the naked eye.
 Pardon?
 
 [02:47:50] Art Bell:  
-You can definitely see them with the naked eye. Yeah. And you can train yourself to see them straight on instead of just sort of peripherally.
+You can definitely see them with the naked eye.
+
+[02:47:52] James A. Peters:  
+Yeah.
+
+[02:47:53] Art Bell:  
+And you can train yourself to see them straight on instead of just sort of peripherally.
 
 [02:47:57] Caller 10 (Cindy):  
 Yeah.
@@ -3818,13 +3824,19 @@ I hope you enjoy my humor. That's why I can't escape.
 Yes, sir.
 
 [03:16:02] Caller 16 (Bob):  
-No, I have just recently read David Icke's work of The Biggest Secret. Are you familiar with it, Bill? Art. Art?
+No, I have just recently read David Icke's work of The Biggest Secret. Are you familiar with it, Bill? Art.
 
 [03:16:11] Art Bell:  
-You asked Art. Yes, I'm familiar with David Icke.
+Art? You asked Art. Yes, I'm familiar with David Icke.
 
 [03:16:13] Caller 16 (Bob):  
-David Icke. Yes. And it looks to me like this is a parallel situation in relationship to dating back in time.
+David Icke.
+
+[03:16:14] Art Bell:  
+Yes.
+
+[03:16:15] Caller 16 (Bob):  
+And it looks to me like this is a parallel situation in relationship to dating back in time.
 
 [03:16:22] Art Bell:  
 In what sense? In what sense?
@@ -3923,7 +3935,13 @@ Yes,
 And it's not a living thing. Well, it would be a gigantic discovery.
 
 [03:21:45] Caller 17 (Kim):  
-It still might be a living thing, but it you got to okay. Think of a human grows up out of a mother's body out of a single cell and turns into something bigger. It manifests itself. There's an energy that starts out and grows around that manifests. Oh, oh, oh! So just the energy still might be alive. All I'm saying is that the visual part that we happen to be seeing the manifestation maybe just particles collecting around the energy is a life form.
+It still might be a living thing, but it you got to okay. Think of a human grows up out of a mother's body out of a single cell and turns into something bigger. It manifests itself. There's an energy there that starts out and grows around that manifests.
+
+[03:21:56] Art Bell:  
+Oh, oh, oh, oh!
+
+[03:21:59] Caller 17 (Kim):  
+So just the energy still might be alive. All I'm saying is that the visual part that we happen to be seeing the manifestation maybe just particles collecting around the energy is a life form.
 
 [03:22:09] Art Bell:  
 All right, all right. I'm with that.

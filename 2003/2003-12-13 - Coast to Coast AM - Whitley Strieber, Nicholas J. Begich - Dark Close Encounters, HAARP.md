@@ -1025,7 +1025,13 @@ Absolutely, and HAARP is not the only example of it. There are several systems b
 Yeah, and the other thing is that science has had a habit, always actually, of sort of-it's not quite this bad, but gee, let's push this button and see what happens, you know. And so there is some of that because a lot of times they honestly and they will even tell you they don't know what's going to happen when they push that button. Not exactly. Certainly, we all know when they tested the A-bomb, there were there was a significant percentage of people who thought it would set off a chain reaction in the atmosphere and burn up the whole damn atmosphere, right?
 
 [01:51:00] Nick Begich:  
-In fact, you know the scientists. A part of the way our science is developed in the United States, we compartmentalize most of our military research, and what that means is we separate all of the various specialties in the sciences, and they each kind of work on their own little piece of the puzzle, and only a few people know how the puzzle goes together at the top. So one group of specialists doesn't really understand necessarily the implications of their science for other areas of science. So you know, often they'll say, "Yeah, you know, but I never heard about that." I mean, I hear that from sites all the time. Well, I never heard about that, as if they had heard everything that ever was uttered on the planet.
+In fact, you know the scientists. A part of the way our science is developed in the United States, we compartmentalize most of our military research, and what that means is we separate all of the various specialties in the sciences, and they each kind of work on their own little piece of the puzzle.
+
+[01:51:17] Art Bell:  
+Sure.
+
+[01:51:17] Nick Begich:  
+And only a few people know how the puzzle goes together at the top. So one group of specialists doesn't really understand necessarily the implications of their science for other areas of science. So you know, often they'll say, "Yeah, you know, but I never heard about that." I mean, I hear that from sites all the time. Well, I never heard about that, as if they had heard everything that ever was uttered on the planet.
 
 [01:51:38] Art Bell:  
 That's right. All right, now very quickly, with regard again to HAARP, HAARP is now owned by a company that has something to do with DARPA. What's DARPA?

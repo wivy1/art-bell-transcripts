@@ -236,7 +236,13 @@ Is what it should have registered. Right. What happened is that it suddenly drop
 All right.
 
 [00:29:06] William S. Donaldson:  
-Now you have to. I mean, if you were working for the NTSB, it's your duty to explain this data line. I mean, how could these are real instruments? This is not somebody's imagination. This is hardware and airplanes that are recording factual data. Understood. Okay. The way the altimeter works is that you have a what's called a static port on the side of the aircraft, and the altimeter is just like a barometer. It senses the pressure outside the airplane, converts it to a reading of altitude.
+Now you have to. I mean, if you were working for the NTSB, it's your duty to explain this data line. I mean, how could these are real instruments? This is not somebody's imagination. This is hardware and airplanes that are recording factual data.
+
+[00:29:25] Art Bell:  
+Understood.
+
+[00:29:26] William S. Donaldson:  
+Okay. The way the altimeter works is that you have a what's called a static port on the side of the aircraft, and the altimeter is just like a barometer. It senses the pressure outside the airplane, converts it to a reading of altitude.
 
 [00:29:45] Art Bell:  
 All right. Important point. So this sensor is looking out the side of the aircraft.

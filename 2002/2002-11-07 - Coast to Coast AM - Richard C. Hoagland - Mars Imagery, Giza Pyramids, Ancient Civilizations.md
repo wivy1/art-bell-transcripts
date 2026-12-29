@@ -1618,7 +1618,13 @@ This was in '87. And after all this went on, that's when I'm sitting, you know, 
 Richard. They think the actual drilling, jackhammering, went on in '87?
 
 [01:32:59] Richard C. Hoagland:  
-'87. Yeah. And this was the time when there was a bunch of Americans that went there and used some high technology to excavate the solar boat pit outside the pyramids. There are two solar boat pits, huge wooden boats that were literally buried. They were taken apart carefully and buried in pieces. And the standard Egyptological theory is that they were for the pharaoh, you know, his solar boat that would be symbolically reassembled in his afterlife, and he would use it to sail across the sky.
+In '87.
+
+[01:32:59] Art Bell:  
+Yeah.
+
+[01:33:00] Richard C. Hoagland:  
+And this was the time when there was a bunch of Americans that went there and used some high technology to excavate the solar boat pit outside the pyramids. There are two solar boat pits, huge wooden boats that were literally buried. They were taken apart carefully and buried in pieces. And the standard Egyptological theory is that they were for the pharaoh, you know, his solar boat that would be symbolically reassembled in his afterlife, and he would use it to sail across the sky.
 
 [01:33:30] Art Bell:  
 Have you ever met Zahi?
@@ -2914,7 +2920,13 @@ Okay, what is this telling us? Well, what it's telling me is that the big test t
 Radiation.
 
 [02:15:28] Richard C. Hoagland:  
-Or the capacity to store heat. Yeah. Remember, it's getting energy from the sun during the day.
+Or the capacity to store heat.
+
+[02:15:32] Art Bell:  
+Yeah.
+
+[02:15:32] Richard C. Hoagland:  
+Remember, it's getting energy from the sun during the day.
 
 [02:15:35] Art Bell:  
 Yeah.
@@ -3388,7 +3400,13 @@ He will become chairman of the Commerce Committee in the Senate, which controls 
 That's a good point.
 
 [02:40:10] Richard C. Hoagland:  
-And John McCain is a friend of everyone out there. He's the one who went to bat for us, you know, a couple years ago to get all those images out of Malin's secret archives. We need the resources, as in any political campaign, to go to Washington to brief Senator McCain or go to Arizona, whichever is closer. In other words, we've got to think of this now as a political. We're within sight of the goal. We've got to cross the goal line, and we need the real help of everybody to do it because we've got the goods. Indeed. We have the goods tonight.
+And John McCain is a friend of everyone out there. He's the one who went to bat for us, you know, a couple years ago to get all those images out of Malin's secret archives. We need the resources, as in any political campaign, to go to Washington to brief Senator McCain or go to Arizona, whichever is closer. In other words, we've got to think of this now as a political. We're within sight of the goal. We've got to cross the goal line, and we need the real help of everybody to do it because we've got the goods.
+
+[02:40:39] Caller 14 (Gary, Mars Revealer):  
+Indeed.
+
+[02:40:39] Richard C. Hoagland:  
+We have the goods tonight.
 
 [02:40:41] Caller 14 (Gary, Mars Revealer):  
 Indeed, and the Martian revelation, you know, here in Central East Florida, is you know here to help do that. And thank you, Richard, for your support. And, Art, it's certainly nice talking to you again.

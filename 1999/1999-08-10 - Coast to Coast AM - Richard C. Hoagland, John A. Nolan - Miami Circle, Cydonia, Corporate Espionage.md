@@ -1733,7 +1733,13 @@ That John's answer would be to do what you did. You did the right thing.
 Yes, most people don't pay attention to that, Yousef, as you have. Most people are not as situationally or generally aware of the ways in which people try and gather information.
 
 [02:15:30] Art Bell:  
-Whole point of the book, right? That's the whole point of your book.
+Whole point of the book, right?
+
+[02:15:30] John A. Nolan:  
+Obviously you're aware-
+
+[02:15:32] Art Bell:  
+That's the whole point of your book.
 
 [02:15:33] John A. Nolan:  
 Yes, obviously you're aware of the nature of identifying somebody who is in a position and assessing that person's vulnerabilities or willingness to provide information for one reason or another. You know, it may be Jonathan Pollard, who is, of course, now in the United States in jail for a very long time. Hopefully, he'll remain there, no matter what pressures are being brought to bear on Mr. Clinton to have him released. But there are many people who will be under an assessment microscope virtually every day to find out what it is that would cause them to violate company secrecy or national secrecy agreements about what it is that they have access to each day, and that's just the simple process of the intelligence world where you spot someone, you identify them, you assess what their motivation is, and then you feed that motivation to allow them the opportunity to make you a happier and smarter camper.

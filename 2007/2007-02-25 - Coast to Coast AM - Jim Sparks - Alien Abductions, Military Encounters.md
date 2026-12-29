@@ -582,7 +582,7 @@ Because the technology is such. So where they're from, relative to traveling tim
 Hats?
 
 [01:25:54] Jim Sparks:  
-Hats, hats from thousands and thousands of years ago. And that we wore hats in fashion, police hats, military hats, caps, hats with feathers, hats, hats, hats, and head covering. And so they focus on hats.
+Hats, hats from thousands and thousands of years ago. And that we wore hats in fashion, police hats, military hats, caps, hats with feathers, hats, hats, hats, and head covering. And so they focus on hats. And-
 
 [01:26:16] Art Bell:  
 Maybe they think it has something to do with our brains, natural extension from our heads, right?
@@ -791,7 +791,13 @@ Well, I thought over the years that when it came to the grays in that first six-
 Oh sure.
 
 [01:57:15] Jim Sparks:  
-Or they lose their background, or they get terminally ill and die and things of that nature. And what the big play is for this individual, which is myself, interacting with all of this and being able to just speak freely about it without any recourse, is beyond my understanding. With the exception of this, there's a the reptilians. Okay, you got the greys and so forth, and they want to see, and with along with the reptilians, they want to see a stop to the environmental woes of this planet. Then you've got the there's an idea that the-
+Or they lose their background, or they get terminally ill and die
+
+[01:57:41] Art Bell:  
+Mm-hmm.
+
+[01:57:41] Jim Sparks:  
+And things of that nature. And what the big play is for this individual, which is myself, interacting with all of this and being able to just speak freely about it without any recourse, is beyond my understanding. With the exception of this, there's a the reptilians. Okay, you got the greys and so forth, and they want to see, and with along with the reptilians, they want to see a stop to the environmental woes of this planet. Then you've got the there's an idea that the-
 
 [01:57:59] Art Bell:  
 You would describe that as their main motivation for contact?

@@ -283,7 +283,13 @@ And like I said, I grew up with this, and I think people are real resilient beca
 Right.
 
 [00:15:18] Caller 3 (John):  
-I'm sitting in the living room one night watching TV. My brother was in his room, which is on the other side of the living room wall. Yeah. And I saw my father walk through our house.
+I'm sitting in the living room one night watching TV. My brother was in his room, which is on the other side of the living room wall.
+
+[00:15:29] Art Bell:  
+Yes.
+
+[00:15:29] Caller 3 (John):  
+And I saw my father walk through our house.
 
 [00:15:34] Art Bell:  
 As a solid?

@@ -152,7 +152,13 @@ But what did you find out about that cult?
 Well, let me tell you the thing that I think we need to focus on as to the Heaven's Gate suicides is not so much that they believed in UFOs and believed that they may be going to leaving their containers to go join their space brothers. I mean, you know, who among us is capable of saying with any certainty that they didn't achieve what they set out to?
 
 [00:20:34] Art Bell:  
-Not me. That's right, not me.
+Not me.
+
+[00:20:35] Jim Marrs:  
+Who knows?
+
+[00:20:35] Art Bell:  
+That's right, not me.
 
 [00:20:36] Jim Marrs:  
 Who knows? But let me say this: the tragedy was not so much that these people believed in UFOs and space brothers, but that they put their unqualified and unlimited faith and confidence in one human being, who by all accounts probably didn't have all his oars in the water, you know, and that's the tragedy. And of course, it's nothing new. You go back and look at the Holocaust. That's what happens when everybody follows one guy, you know. And in that case, Adolf Hitler. So you know, we've got plenty of examples of what happens when people follow other people. And I think what we're getting to here, and this may have something to do with the alien agenda. I think they're trying to kind of kick us along the evolutionary scale, and I think they're trying to make us grow up. And it's time to get away from trying to search for some guru or search for some political leader or somebody who's going to tell you what to do. It's time for us to all start thinking for ourselves using our God-given computer up here and between our ears, and start figuring things out for ourselves. For too long, of course, we've all turned to the government. Oh, what's the government say? Let's have a panel. Let's form a committee. And it hasn't done a damn thing, has it?
@@ -1622,7 +1628,13 @@ But I would like to actually talk about an incident I saw about three years ago 
 Oh yes.
 
 [02:24:10] Caller 10 (Phil):  
-Towards Spring Mountain, and I my friend had an has an RX-7, and I was looking through his sunroof, and I glanced out his sunroof, and I just stared at this object. I just it just I didn't really think too much of it, and after about, I'd say about five seconds of staring at it, I freaked out and I said, "Dave, pull over the car. There's a UFO." And so he didn't believe me, and I kept stressing to pull over the car. I kept stressing. Anyway, we ended up pulling over the car, and this object was just phenomenal. I, if I had to estimate the size of it was, God, it was, boy, I would say the size of about two football fields. Where? The design of it was like an airplane, but it wasn't an airplane. It looked something like it was like a some type of new air force plane, but it just hovered. It sat in one place and hovered over the city. It was just phenomenal.
+Towards Spring Mountain, and I my friend had an has an RX-7, and I was looking through his sunroof, and I glanced out his sunroof, and I just stared at this object. I just it just I didn't really think too much of it, and after about, I'd say about five seconds of staring at it, I freaked out and I said, "Dave, pull over the car. There's a UFO." And so he didn't believe me, and I kept stressing to pull over the car. I kept stressing. Anyway, we ended up pulling over the car, and this object was just phenomenal. I, if I had to estimate the size of it was, God, it was, boy, I would say the size of about two football fields.
+
+[02:25:06] Jim Marrs:  
+Wow.
+
+[02:25:06] Caller 10 (Phil):  
+Um, the design of it was like an airplane, but it wasn't an airplane. It looked something like it was like a some type of new air force plane, but it just hovered. It sat in one place and hovered over the city. It was just phenomenal.
 
 [02:25:30] Art Bell:  
 I know of that sighting caller. Thank you, and he is correct. I've heard many reports of that sighting. Of course, you've got to bear in mind that in Las Vegas or here where I am, in Pahrump, we're in areas where secret technology is being tested, and so it's a lot fuzzier the distinction between what might be alien and what might be right our stuff or alien reconstructed back engineered craft, right?
@@ -1847,7 +1859,13 @@ Yes, Doug.
 I have experienced encounter. I have also experienced recently, May 26, 1997, at West Palm. I have seen the lights in the sky.
 
 [02:39:14] Art Bell:  
-Y'all, West Palm had a big, big light show going on. As a matter of fact, in conjunction with that, the West Palm Beach Sheriff's Office, their whole, the whole thing shut down because the within out within an hour or two of that their Halon system kicked on and they had to evacuate the whole place and Halon systems don't kick on that easily. No. So yeah, that's from West. Can your guest justify that? Explain that, or probably not. But we can ask. Had you heard about the West Palm stuff, Jim?
+Y'all, West Palm had a big, big light show going on. As a matter of fact, in conjunction with that, the West Palm Beach Sheriff's Office, their whole, the whole thing shut down because the within out within an hour or two of that their Halon system kicked on and they had to evacuate the whole place and Halon systems don't kick on that easily. No. So yeah, that's from West Palm.
+
+[02:39:45] Caller 12 (Doug):  
+Can your guest justify that? Explain that, or-
+
+[02:39:49] Art Bell:  
+Probably not. But we can ask. Had you heard about the West Palm stuff, Jim?
 
 [02:39:54] Jim Marrs:  
 No, there again. See, that sounds like one heck of a story, and yet it didn't make it to Texas. It's the same thing I saw earlier this year. There was some good videotape made here in the Dallas Fort Worth area and was actually aired on one of the news broadcasts.
@@ -2541,7 +2559,13 @@ Which could not have been more exactly right. There was no vain philosophy inter
 No, I tried not to do that.
 
 [03:17:34] Caller 20 (Kathy):  
-You did a very good job. I just want to make one quick remark on that, and that was on page 200 at the end of that chapter, where you quote scripture from the NIV. Yep. The only part you left out was why God was going to send a deluding influence on all the people.
+You did a very good job. I just want to make one quick remark on that, and that was on page 200 at the end of that chapter, where you quote scripture from the NIV.
+
+[03:17:45] Art Bell:  
+Yep.
+
+[03:17:46] Caller 20 (Kathy):  
+The only part you left out was why God was going to send a deluding influence on all the people.
 
 [03:17:52] Art Bell:  
 Mm-hmm.

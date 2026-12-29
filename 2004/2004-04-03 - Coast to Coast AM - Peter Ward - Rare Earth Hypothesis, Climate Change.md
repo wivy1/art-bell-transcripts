@@ -942,7 +942,7 @@ You keep- you want to maintain complex life.
 We have proposed two things. We call it the Rare Earth hypothesis, and it's even entered scientific lore as such. One, life should be almost everywhere. Everywhere we think life is easy to form. If you have liquid water, if you have temperature that isn't too high, too cold, you're probably going to get life. Mars had it, Venus had it, or it's sent from place to place. But you've got to have a nice nest for a long period of time if you want to get beyond a bacterium to a paramecium, which is pretty complex.
 
 [01:32:57] Art Bell:  
-What you're saying makes sense. I understand. Other words, you've got to have an appropriate, long-lasting environment, which we do appear to have. And you point out we're out here on the edge, where we're unlikely to be struck at least for a good period of time. And so we have this little garden, Earth. And you're just saying it's not very common.
+What you're saying makes sense. I understand. In other words, you've got to have an appropriate, long-lasting environment, which we do appear to have. And you point out we're out here on the edge, where we're unlikely to be struck at least for a good period of time. And so we have this little garden, Earth. And you're just saying it's not very common.
 
 [01:33:19] Peter Ward:  
 Well, there's something even more important than even being out on the edge. And this is where the geologists and geology, I think, the greatest contribution that we have made to this whole concept of how many life forms are out there, comes from the insight that not only do you have to have a planet in a safe part of the galaxy, you have to have a planet with plate tectonics or continental drift. And this was totally unforeseen. Turns out that the same process that caused our continents to slide around is the global thermostat.
@@ -1635,7 +1635,13 @@ You're welcome. Thank you.
 Well, I guess to answer that, I think you're correct. The U.S. certainly is the biggest energy glutton. I think it's up to every one of us as we go through our lives. I know this is going to sound really trite, but it is an individual effort. The most important, single important thing one can do is vote. I'm not going to say who to vote for, but voting is one aspect that certainly is going to affect the future of the planet.
 
 [02:27:12] Art Bell:  
-You know, I'm going to have on tomorrow night. Who? Richard Heinberg, and he's written a book called "The Party's Over: Oil, War, and the Fate of Industrial Societies." The Party's Over. Now, what do you think that might add up to?
+You know, I'm going to have on tomorrow night?
+
+[02:27:14] Peter Ward:  
+Who?
+
+[02:27:15] Art Bell:  
+Richard Heinberg, and he's written a book called "The Party's Over: Oil, War, and the Fate of Industrial Societies." The Party's Over. Now, what do you think that might add up to?
 
 [02:27:30] Peter Ward:  
 Well, it's certainly scary times. I must admit, scary times. My own sense of what to do is my wife and I are shopping for a hybrid car. I think that alone. We only have one car. We're trading in what we have for hybrid. It's not. That's not going to save the world, but if it's multiplied by lots and lots of people, it will certainly make an effect.
@@ -2046,10 +2052,16 @@ Yeah. No doubt.
 J. Allen Hynek's book, UFO Report. He was a leading astronomer on the Project Blue Book. Used to call UFO enthusiasts crackpots. He became convinced by the body of evidence, all you got to do is look. You say you got an open mind, Peter. Just look, check it out.
 
 [02:48:51] Peter Ward:  
-I got an open mind, but here I'll reply to that. Just it just strikes me, Paul Allen in Seattle has now given I think 24 million bucks to SETI. Now if we were being visited, SETI wouldn't have to do what SETI's doing. They could save all the money. I mean, it'd be over, wouldn't it?
+I got an open mind, but here I'll reply to that. Just it just strikes me, Paul Allen in Seattle has now given I think 24 million bucks to SETI. Now if we were being visited, SETI wouldn't have to do what SETI's doing. They could save all the money. I mean, it'd be over, wouldn't it? Why would you have to go look?
 
 [02:49:09] Art Bell:  
-Why would you have to go look? They of course say that themselves. Ah. And as a result of that hypothesis, they actually scoff at such suggestions. It's pretty much of a well, show us. And you know it's a fair position to take. I mean, they too will say, well, I've got an open mind, but I really don't see the evidence, and despite this last caller's claim about documents, and I'm certainly as well familiar with any of them as most of them as anybody. It's not irrefutable evidence, not yet. I don't think it's close. I've had sightings myself, Peter. So I'm, you know, I'm teetering in a strange place here, but it's still not, in my mind, irrefutable. But it's close. It's close for people like that caller.
+They of course say that themselves.
+
+[02:49:13] Peter Ward:  
+Ah.
+
+[02:49:14] Art Bell:  
+And as a result of that hypothesis, they actually scoff at such suggestions. It's pretty much of a well, show us. And you know it's a fair position to take. I mean, they too will say, well, I've got an open mind, but I really don't see the evidence, and despite this last caller's claim about documents, and I'm certainly as well familiar with any of them as most of them as anybody. It's not irrefutable evidence, not yet. I don't think it's close. I've had sightings myself, Peter. So I'm, you know, I'm teetering in a strange place here, but it's still not, in my mind, irrefutable. But it's close. It's close for people like that caller.
 
 [02:50:03] Peter Ward:  
 Well, there's room to hope.

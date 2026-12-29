@@ -740,7 +740,13 @@ That's future travel. Now, past travel is much more difficult, and that requires
 Oh, that's so fascinating! Not one science fiction movie has ever depicted it, as they should have. Then-
 
 [01:09:56] Michio Kaku:  
-That's right. You are from here to now, from here to the future. You're frozen, so you look like you are stationary, frozen in time, like suspended animation. So when you wake up, you essentially wake up far into the future.
+That's right. You are from here to now, from here to the future. You're frozen, so you look like you are stationary, frozen in time,
+
+[01:10:04] Art Bell:  
+Indeed.
+
+[01:10:04] Michio Kaku:  
+like suspended animation. So when you wake up, you essentially wake up far into the future.
 
 [01:10:10] Art Bell:  
 Question: Would that frozen figure, if observed over a period of time with a time lapse or something, actually in reality not be totally frozen?
@@ -1194,7 +1200,13 @@ However, the brain is a parallel. It works in parallel. Right, a parallel proces
 And that's why in the DARPA race, most of the vehicles pooped out pretty quick, huh?
 
 [02:07:09] Michio Kaku:  
-That's right. The smart truck, the smart soldier-they were all mentally retarded. They had the intelligence of a cockroach, a retarded cockroach. The military spent billions of dollars trying to create the smart truck, you know, the intelligent truck that can navigate all by itself, and it had the intelligence of a cockroach. And so we now realize the brain is much more sophisticated than we previously thought, and it will take decades-you know, a good chunk of a century-to begin to approximate the functions of what you know sits on our shoulder. What sits on our shoulder is the most complex object known to nature, out to four light years of the sun. We're talking about the most complex object known to science.
+That's right. The smart truck, the smart soldier-they were all mentally retarded. They had the intelligence of a cockroach,
+
+[02:07:16] Art Bell:  
+Yeah.
+
+[02:07:16] Michio Kaku:  
+a retarded cockroach. The military spent billions of dollars trying to create the smart truck, you know, the intelligent truck that can navigate all by itself, and it had the intelligence of a cockroach. And so we now realize the brain is much more sophisticated than we previously thought, and it will take decades-you know, a good chunk of a century-to begin to approximate the functions of what you know sits on our shoulder. What sits on our shoulder is the most complex object known to nature, out to four light years of the sun. We're talking about the most complex object known to science.
 
 [02:07:52] Art Bell:  
 All right, Professor, hold it right there. I wonder if we can create more Einsteins. What do you think? We're going to open the phone lines shortly and allow you to ask any question you want of Dr. Kaku in the middle of the night, which is exactly where we do our best work. This is Coast to Coast AM. I'm Art Bell.
