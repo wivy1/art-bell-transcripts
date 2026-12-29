@@ -253,7 +253,19 @@ That's correct. And the tracking devices are available to anybody. I use one cal
 You want to roll through a few of them, Linda?
 
 [00:30:53] Linda Moulton Howe:  
-Yes, and I think right in the center of your page it says Wright-Patterson Air Force Base Aeronautical Systems Center. Repeat visits daily, Art. The list includes everything from United States Senate offices, NASA Langley Research Center,
+Yes, and I think right in the center of your page it says Wright-Patterson Air Force Base Aeronautical Systems Center. Repeat visits daily, Art. The list includes everything from
+
+[00:31:10] Art Bell:  
+Yes.
+
+[00:31:10] Linda Moulton Howe:  
+United States Senate offices,
+
+[00:31:13] Art Bell:  
+Yes.
+
+[00:31:13] Linda Moulton Howe:  
+NASA Langley Research Center,
 
 [00:31:15] Art Bell:  
 NASA and Langley?
@@ -1066,7 +1078,13 @@ I know this: that if it was the military, I wouldn't be too happy about that.
 But they're always going to be part of any kind of an interface with that which is considered to be foreign technology or foreign anything.
 
 [01:30:21] Art Bell:  
-Well, I know, but if an alien advanced race had been watching us recently, all the goings on: India-Pakistan, probably bombs in Kashmir. Who knows? Anthrax, terrorism, the bombing of Yugoslavia. I mean, if they've really been watching down on this, and they decide to contact the military first, I'm going to be bummed out.
+Well, I know, but if an alien advanced race had been watching us recently, all the goings on: India-Pakistan, probably bombs in Kashmir. Who knows? Anthrax, terrorism, the bombing of Yugoslavia.
+
+[01:30:40] Linda Moulton Howe:  
+Kosovo.
+
+[01:30:41] Art Bell:  
+I mean, if they've really been watching down on this, and they decide to contact the military first, I'm going to be bummed out.
 
 [01:30:49] Linda Moulton Howe:  
 Well, then you come back to the mystery of the human abduction syndrome, and what some people have speculated is that this is a grassroots interface by an advanced intelligence or one or more advanced intelligences to specifically bypass government and political entities and go straight to the grassroots.

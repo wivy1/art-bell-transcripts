@@ -1735,10 +1735,16 @@ This is spelled out in great detail in a book called Defrauding America, written
 I know. I know about Mr. Stich. Yes.
 
 [02:25:58] Caller 10:  
-Would you have him on your show? Art?
+Would you have him on your show, Art?
 
 [02:26:00] Art Bell:  
-I think Mr. Stich, Mr. Stich, has as wild an idea or concept as any remote viewer I've heard of.
+I think Mr. Stich-
+
+[02:26:02] Caller 10:  
+He has firsthand experience.
+
+[02:26:03] Art Bell:  
+Mr. Stich, has as wild an idea or concept as any remote viewer I've heard of.
 
 [02:26:09] Caller 10:  
 What
@@ -1965,7 +1971,13 @@ Yeah,
 you will find this area, and there's about 56 chapters on it.
 
 [02:45:49] Art Bell:  
-So instead of being defeated as we all imagined, the Nazis were-they simply took off underground.
+So instead of being defeated as we all imagined, the Nazis were-
+
+[02:45:56] Caller 13 (Tim):  
+Right.
+
+[02:45:56] Art Bell:  
+They simply took off underground.
 
 [02:45:59] Caller 13 (Tim):  
 That's right.

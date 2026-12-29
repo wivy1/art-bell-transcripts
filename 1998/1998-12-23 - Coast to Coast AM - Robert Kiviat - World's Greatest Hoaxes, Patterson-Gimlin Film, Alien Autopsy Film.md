@@ -299,7 +299,13 @@ Yes.
 Wild man in China.
 
 [00:15:41] Art Bell:  
-Yes. In other words, the concept that time may have, in effect, left some sort of creature behind that it may have survived through wily ways or whatever, and it's some earlier link, and it could still be alive in the world in various densely forested areas.
+Yes. In other words, the concept that time may have, in effect, left some sort of creature behind that it may have survived through wily ways or whatever, and it's some-
+
+[00:15:55] Robert Kiviat:  
+Absolutely.
+
+[00:15:56] Art Bell:  
+Some earlier link, and it could still be alive in the world in various densely forested areas.
 
 [00:16:03] Robert Kiviat:  
 Absolutely.

@@ -1396,10 +1396,10 @@ Gone permanently.
 Gone permanently. With the earlier caller, Mr. Critic, who was on earlier, I am not a physicist, Al. I've got a little basic electronics, or maybe more than a little, and I've worked in microwave, and I know a little bit about magnetism, but I don't know the equations that govern magnetism.
 
 [02:11:04] Al Bielek:  
-Well,
+Well, he-
 
 [02:11:05] Art Bell:  
-He, but he said what were they? Any sophomore would know in physics, and I don't know. So how do you answer that?
+But he said, he said, what were they? Any sophomore would know in physics, and I don't know. So how do you answer that?
 
 [02:11:14] Al Bielek:  
 Question was rather ambiguous in the first place. Yes, you can quote Maxwell and Maxwell's equations, but the problem there is you have to go back to the original Maxwell equations as published well over 100 years ago, and not the truncated version taught in universities today, which was derived by Heaviside in 1875. And you also have to consider Dr. Hertz and his Hertzian waves and the theory which he expounded, and the current basic theory which is taught in the universities, which is partly correct and partly incorrect. One of the things they teach you, which you may remember yourself from all of your work, is that the electromagnetic wave, as a radio wave, the magnetic component is propagated at the same rate as the electric field. That is not true.
@@ -1795,7 +1795,7 @@ Just a quick question. That based on you know the knowledge that you now have, i
 All right, the Bible, real or just a good story, Mr. Bielek?
 
 [02:37:39] Al Bielek:  
-Well, I think historically, if you're the listener referring to the Book of Revelations or to the Old Testament,
+Well, I think historically, if you're the listener referring to the Book of Revelations or to the Older Testament, and-
 
 [02:37:49] Art Bell:  
 Well, why don't you deal with both?

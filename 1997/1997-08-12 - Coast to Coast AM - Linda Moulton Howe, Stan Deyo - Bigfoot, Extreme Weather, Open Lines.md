@@ -1118,7 +1118,13 @@ You just said widget. Right. Was that Freud?
 That was a Freudian slip. Here's the deal, Art. Somebody has a trademark on the name fidget, F I G I T, and it's not me. And I didn't call it a fidget first. The guy I handed it to called it a fidget.
 
 [01:22:35] Art Bell:  
-Well, no. Wait a minute. No. Wait a minute. No. If you invented the fidget, how could somebody else trademark the name?
+Well, no. Wait a minute. No. Wait a minute.
+
+[01:22:37] Caller 12 (Mr. Fidget):  
+Okay.
+
+[01:22:37] Art Bell:  
+No. If you invented the fidget, how could somebody else trademark the name?
 
 [01:22:41] Caller 12 (Mr. Fidget):  
 No, it's another different type of toy. It's a little color changing plastic disc. It's a different, you know, with the oil in there, and you press on it changes color.

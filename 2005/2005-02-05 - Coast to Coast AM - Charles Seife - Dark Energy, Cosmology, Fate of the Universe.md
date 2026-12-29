@@ -1200,7 +1200,13 @@ Yeah, you caught me.
 Most would say, "No. I am prepared for the other side. Let the Lord take me now, and I know what awaits me. And off we go. I don't want to live in no machine."
 
 [01:35:42] Charles Seife:  
-I wish I had that certainty, actually. There's a comfort knowing what's beyond death, and uncertainty is uncomfortable often. And atheism is often uncomfortable in that sense.
+I wish I had that certainty, actually. There's a comfort knowing what's beyond death, and uncertainty is uncomfortable often.
+
+[01:35:54] Art Bell:  
+Mm-hmm.
+
+[01:35:55] Charles Seife:  
+And atheism is often uncomfortable in that sense.
 
 [01:35:59] Art Bell:  
 Atheism is almost itself a religion. It has to be to believe that strongly in something. It's almost exactly like a religion in a lot of senses.
@@ -2034,7 +2040,13 @@ Not so much that as there might be points which we can't probe. For example, str
 That's right.
 
 [02:36:49] Charles Seife:  
-Could be, maybe that theory works, but it could be that we will never be able to tell. If we were to use a particle accelerator to look for strings, it would have to be as big as the solar system, and that obviously is not going to happen. At least any time in our lifetime.
+Could be, maybe that theory works, but it could be that we will never be able to tell. If we were to use a particle accelerator to look for strings, it would have to be as big as the solar system.
+
+[02:37:04] Art Bell:  
+Hmm.
+
+[02:37:04] Charles Seife:  
+And that obviously is not going to happen. At least any time in our lifetime.
 
 [02:37:08] Art Bell:  
 So LHC isn't going to do that trick.

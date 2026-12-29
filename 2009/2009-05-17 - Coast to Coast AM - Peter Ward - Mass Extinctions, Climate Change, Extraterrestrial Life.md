@@ -299,7 +299,13 @@ Absolutely.
 Wow, that's fascinating. But if you get out, what about the big tomato here? What about the possibility of, as we understand it, intelligent life somewhere?
 
 [00:49:13] Peter Ward:  
-Well, that's the big hope, isn't it? Except that how much has SETI spent? 50 years of SETI work for nothing. I mean, at what point do you say you know maybe not? Well, it's at least maybe not in our corner of the galaxy where at least they can pick up radio waves. But they will admit even Seth Shostak, whom I know quite well, will admit that you know it isn't the 1 million estimate that Carl Sagan made. He suggested there may be 1 million civilizations in our galaxy, which means that any time you go out and look into the night sky, you would see at least one, and we would be hearing them. That's not true.
+Well, that's the big hope, isn't it?
+
+[00:49:15] Art Bell:  
+Yeah.
+
+[00:49:15] Peter Ward:  
+Except that how much has SETI spent? 50 years of SETI work for nothing. I mean, at what point do you say you know maybe not? Well, it's at least maybe not in our corner of the galaxy where at least they can pick up radio waves. But they will admit even Seth Shostak, whom I know quite well, will admit that you know it isn't the 1 million estimate that Carl Sagan made. He suggested there may be 1 million civilizations in our galaxy, which means that any time you go out and look into the night sky, you would see at least one, and we would be hearing them. That's not true.
 
 [00:49:51] Art Bell:  
 Well, 50 years is long, but it's not that long. In other words, anything transmitted at the speed of light would only be 50 years out by now, or 50 light years out by now, and that's not that far.
@@ -583,7 +589,13 @@ Right. There are people who are saying that right now the Antarctic ice is actua
 Ah, interestingly, I just have come back from Antarctica, my first trip ever.
 
 [01:23:53] Art Bell:  
-Oh, lucky you! That's the one continent I have not been to. And how was it?
+Oh, lucky you!
+
+[01:23:55] Peter Ward:  
+Yeah.
+
+[01:23:55] Art Bell:  
+I- that's the one place I- the one continent I have not been to. And I- how was it?
 
 [01:24:01] Peter Ward:  
 Well, there were some moments when I was thinking I'm not very lucky at all. We had a storm on our third day. That we were two parties: one from the American Museum of Natural History, and our party, University of Washington and Caltech. And the big storm hit on the second, third day. The American Museum team was found in a cave, just barely alive after the storm blew all their tents down. So if you don't have a tent in a big storm when it's below zero, and you've got, we had 90 mile an hour winds, you die real fast. So they got evacuated by icebreaker. We survived that storm, but all the Antarctic hands kept saying they've never seen weather this severe. And the reason is you just warm it up a little bit. So to go back to your question, I had with me one of my colleagues is Eric Steig. He's a University of Washington professor like me, but he had the cover of Nature about four months ago, the most prestigious journal of all, showing that Antarctica is warming. I mean, this is the last hope for anti-global warming skeptics. Antarctica has been cooling, they say. No, now they can show that every continent is warming and warming rapidly. There is 240 feet of sea level rise in the ice on Antarctica. We cannot let that melt.

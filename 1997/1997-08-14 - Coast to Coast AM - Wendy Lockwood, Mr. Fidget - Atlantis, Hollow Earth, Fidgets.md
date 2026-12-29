@@ -1412,10 +1412,10 @@ I hear you. All right, thank you very much.
 That's all right. Small bites at a time.
 
 [01:18:47] Art Bell:  
-Small bites at a time, huh? Well, you've given us a big bite though. No, but God—
+Small bites at a time, huh? Well, you've given us a big bite though. You've given us a lot to think about.
 
 [01:18:54] Wendy Lockwood:  
-I've laid it all out there, and you just pick what you want out of it.
+I have, but I've laid it all out there, and you just pick what you want out of it.
 
 [01:19:02] Art Bell:  
 See, that's hard for me too. That's like somebody saying, "Here's Catholicism. Take what you want. You reject the rest." Most Catholics will say, "You can't do that. That's cherry picking. You can't do that either. You believe or you don't believe." But you're easier than that, huh?
@@ -4167,13 +4167,13 @@ Well, there's a lot of very unusual people in Santa Cruz.
 Mm-hmm.
 
 [03:08:11] Art Bell:  
-Of course, I don't know if you play in Peoria. But
+Of course, I don't know if you'd play in Peoria. But
 
 [03:08:14] Mr. Fidget:  
 Oh, Illinois.
 
 [03:08:15] Art Bell:  
-Yeah.
+Yeah. Mm-hmm. Illinois, yeah.
 
 [03:08:16] Mr. Fidget:  
 Yeah. Well, you know, I've been in Northbrook there. My grandfather lived there his whole life. He was a key designer for Bell and Howell, and my father grew up there, worked door to door selling Fuller brushes in downtown Chicago, and I've been there half a dozen times. Art, I think I could make the mustard, cut the grade, and so on and so forth.

@@ -392,10 +392,10 @@ Well, gee, that's going to give him a tough choice. Suppose they come up with so
 [00:29:10] Alan Keyes:  
 Well, but that's the point I'm making. If you take Clinton out, there would be the possibility, I think, that the Democrats would actually turn to somebody electable, who would give the Republicans a run. It would not necessarily decide the outcome, of course, because I think that, as shown in 1994, the American people, I think, are very deeply suspicious of the agenda that Democrats have to offer, and of the dominance in the Democratic Party of a liberal (read socialist) wing that really prefers government-dominated solutions and high taxes and high government spending. I think any Democrat is going to have to run with that wing of the party hanging around their neck, which I think is basically one that does not correspond to the values and preferences of the American people.
 
-So the Republicans would still have their best shot in a long time at controlling both the White House and the Congress, but it might be a little tougher than if you're running against a Republican.
+So the Republicans would still have their best shot in a long time at controlling both the White House and the Congress, but it might be a little tougher than if you're running against a weakened Bill Clinton.
 
-[00:30:07] Art Bell:  
-You've probably got better information than I do, and you can jump away from this one if you want. But is there anything in your opinion contained in what will come out in Whitewater or in the Waco hearings that would disable the president?
+[00:30:06] Art Bell:  
+Mm. You've probably got better information than I do, and you can jump away from this one if you want. But is there anything in your opinion contained in what will come out in Whitewater or in the Waco hearings that would disable the president?
 
 [00:30:28] Alan Keyes:  
 Well, I don't know that I have any better information than you do. I kind of doubt it, but I would say that my impression is that nothing that comes out in the Waco hearings is going to damage the president. I think what comes out in the Waco hearings ought to seriously damage Janet Reno, but then what has already come out should have resulted in her resignation. I think in terms of Whitewater, there - my guess is that the direct Whitewater things are not going to -

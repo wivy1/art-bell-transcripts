@@ -413,7 +413,13 @@ Do you know anything about witches, Dennis?
 I know the Wiccan movement and some of the things that went on from Hermes, supposedly the author of the Emerald Tablet, were carried in a secret tradition that became part of the "as above, so below" type rituals and things of witches and witchcraft. And the church did try to suppress this knowledge, these Hermetic writings, which came to be now known as Hermetic sciences. For instance, tarot cards and witchcraft and things like that.
 
 [00:33:04] Art Bell:  
-Okay, well, do you believe that witches, not necessarily just Wiccans, because there are witches, despite what Wiccans will tell you, that practice their "craft," in quotes, and don't declare themselves to be Wiccans, but who claim that magic, the casting of spells, is absolutely real? Do you believe it to be real?
+Okay, well, do you believe that witches, not necessarily just Wiccans, because there are witches, despite what Wiccans will tell you, that practice their "craft,"
+
+[00:33:19] Dennis William Hauck:  
+Yeah.
+
+[00:33:19] Art Bell:  
+In quotes, and don't declare themselves to be Wiccans, but who claim that magic, the casting of spells, is absolutely real? Do you believe it to be real?
 
 [00:33:32] Dennis William Hauck:  
 I think it can be. I mean, certainly, and we're talking the same thing again: human consciousness being applied where our thoughts and emotions have an effect on reality.

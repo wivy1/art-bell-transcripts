@@ -1404,7 +1404,13 @@ Hi, Art. How are you?
 I'm just fine.
 
 [02:30:12] Caller 18 (Eddie):  
-Good. I think some of the confusion about the new planet that it has water and it's all set up for life is when it was first reported. It's the report said that they could see heat waves coming off as if heat waves were coming off of water, and the temperatures were in the 70s, and so that could be some of the confusion about why some people think that it's already set up for life that maybe we could inhabit. My second part is for the doctor. Are you there?
+Good. I think some of the confusion about the new planet that it has water and it's all set up for life is when it was first reported. It's the report said that they could see heat waves coming off as if heat waves were coming off of water, and the temperatures were in the 70s, and so that could be some of the confusion about why some people think that it's already set up for life that maybe we could inhabit. My second part is for the doctor.
+
+[02:31:04] Sean Carroll:  
+Mm-hmm.
+
+[02:31:05] Caller 18 (Eddie):  
+Are you there?
 
 [02:31:06] Sean Carroll:  
 Yep.

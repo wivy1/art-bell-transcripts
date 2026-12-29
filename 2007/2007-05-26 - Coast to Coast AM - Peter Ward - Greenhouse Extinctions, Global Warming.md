@@ -250,8 +250,8 @@ That's, that's. Well, thank you very much, David. That's a problem, you know. Mo
 [00:26:21] Caller 7:  
 Hello, hello.
 
-[00:26:23] Art Bell:  
-Hi.
+[00:26:22] Art Bell:  
+Hello. Hi.
 
 [00:26:23] Caller 7:  
 I'm going to tell you something. I am an alien. The government's known about me for near 50 years.
@@ -260,13 +260,16 @@ I'm going to tell you something. I am an alien. The government's known about me 
 And still, you live.
 
 [00:26:33] Caller 7:  
-I'm going to tell you something. Most of the ships, the UFOs seen in the United States, are government. Well, we used to send them a lot of ships to take a shoot down and get the technology.
+I'm going to tell you something. Most of the ships, the UFOs seen in the United States, are government. Well, we used to send them a lot of ships that they could shoot down and get the technology.
 
 [00:26:45] Art Bell:  
 We?
 
+[00:26:46] Caller 7:  
+Um.
+
 [00:26:47] Art Bell:  
-Who are we? Where are? In other words, you're alien from where?
+Who, who are we? Where are? In other words, you're alien from where?
 
 [00:26:51] Caller 7:  
 Yeah, but we don't we don't send them around here anymore.
@@ -1201,6 +1204,9 @@ Okay, let's move to Costa Mesa, California, and Steve, you're on the air with Pr
 [01:43:18] Caller 18 (Steve):  
 Well, hi, Art. Hi, Peter.
 
+[01:43:19] Art Bell:  
+Hi.
+
 [01:43:19] Peter Ward:  
 Hey,
 
@@ -1700,7 +1706,13 @@ Good morning, Art.
 Hi.
 
 [02:27:17] Caller 28 (Sam):  
-I hear heard you talking earlier about dead zones in the ocean. I've heard it many times, caused by global warming. Warning.
+I hear heard you talking earlier about dead zones in the ocean. I've heard it many times,
+
+[02:27:20] Art Bell:  
+Yes.
+
+[02:27:20] Caller 28 (Sam):  
+caused by global warning, warming.
 
 [02:27:25] Art Bell:  
 Well, I'm not sure if that's accurate, but they're certainly there. I was inquiring about them.

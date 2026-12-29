@@ -708,7 +708,16 @@ Because you said that it was 8,000 feet.
 Yeah, commercial aircraft are regulated that the cabin interior pressure cannot go over 8,000 feet.
 
 [00:51:19] Art Bell:  
-And I would presume, caller, that when there were, for example, I flew military, but it was you know a chartered commercial aircraft. So I would imagine commercial standards would prevail on MAC aircraft. As she points out, you'd have to ask a MAC pilot. Right.
+And I would presume, caller, that when there were, for example, I flew military, but it was you know a chartered commercial aircraft.
+
+[00:51:30] Caller 1 (Chris):  
+Right.
+
+[00:51:31] Art Bell:  
+So I would imagine commercial standards would prevail on MAC aircraft. As she points out, you'd have to ask a MAC pilot.
+
+[00:51:37] Caller 1 (Chris):  
+Right. Well-
 
 [00:51:37] Diana Fairechild:  
 Yeah, I did a lot of MAC flying. Actually, at the end of the Vietnam War, we used to take
@@ -3332,10 +3341,10 @@ Now, oh man! Why don't we clone him and put him on trial? You would not have eve
 I know, sir.
 
 [03:06:05] Art Bell:  
-And that this is a hard call. I'll ask the audience about that. All right.
+And that this is a hard call. I'll ask the audience about that. All right?
 
 [03:06:09] Caller 31 (Robert):  
-Thank you.
+Thank you, sir.
 
 [03:06:09] Art Bell:  
 All right. I would think it would be an individual who goes in the same direction, probably. By the way, the Sunday cat, Tinnerly, turns out that the lady had recently repotted house plants with soil from a garden. A neighbor's cat apparently had used that soil as a restroom. So every Sunday, when she watered the plants, it brought that scent out, and her cat attacked Weird, huh? That's the case of the hissy fitting kitty. We'll be back. This—

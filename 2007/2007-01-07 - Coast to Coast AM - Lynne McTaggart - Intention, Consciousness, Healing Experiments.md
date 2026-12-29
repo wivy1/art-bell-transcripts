@@ -922,16 +922,22 @@ I think you're right. I mean, this is what really this is what I was looking at 
 Ah, this is all so incredible. So again, when you look at our news, whether it's the ABC, CBS, NBC nightly news, or me reading a world summary, if the conclusion at the end of that newscast is "Boy, the world is really going to hell in a handbasket," if that's what you believe to be true, and you spend some time thinking about that, aren't you helping helping it along?
 
 [01:44:15] Lynne McTaggart:  
-Yeah. I think you are. I think with everybody who thinks and notices, I think with every time the mind notices, it is sending an intention. With what we understand now about the science, about the fact that things things out there are affected by us at every moment, we're sending and receiving all the time. That what we are thinking, we're sending. What we're sending, we're contributing to. So, and we're also, as I say, we're taking this into our bodies. This is becoming something that's affecting that dynamism that is our organism that is changing all the time. And if your thoughts are, you know, if your thoughts are negative all the time. It becomes your life's intention.
+Yeah. I think you are. I think with everybody who thinks and notices, I think with every time the mind notices, it is sending an intention. With what we understand now about the science, about the fact that things things out there are affected by us at every moment, we're sending and receiving all the time. That what we are thinking, we're sending. What we're sending, we're contributing to. So, and we're also, as I say, we're taking this into our bodies. This is becoming something that's affecting that dynamism that is our organism that is changing all the time. And if your thoughts are, you know, if your thoughts are negative all the time.
+
+[01:45:00] Art Bell:  
+Mm-hmm.
+
+[01:45:00] Lynne McTaggart:  
+It becomes your life's intention.
 
 [01:45:03] Art Bell:  
 Okay.
 
 [01:45:03] Lynne McTaggart:  
-And
+And, you know-
 
 [01:45:04] Art Bell:  
-How can we experimentally, Lynne, determine whether one person's concentrated intention is as strong as a million concentrated intentions?
+How, how can we, how can we experimentally, Lynne, determine whether one person's concentrated intention is as strong as a million concentrated intentions?
 
 [01:45:19] Lynne McTaggart:  
 Well, as I say, that's the point of my our study with the intention experiment is just to really test this in a laboratory condition with our readers. And what I'm going to test it very carefully by I'm making sure that people have to go through certain procedures on our website. Incidentally, Art, I just wanted to mention it's we've got your link to my website is Living the Field, Our other website, we've also got one which is `theintentionexperiment.com`, which has the whole thing there. And we're going to have, as I say, webcam. We're going to let people send their intentions at certain points. We're going to give them certain tests, you know, little psychological tests, so we know who's doing it. And we're going to test what's stronger. Is it just 10,000 people? Is 10,000 people stronger than 5,000 people? What about when it's 100,000 people? Is that stronger still? There were some interesting. I mean, we carried out one intention experiment that I recount in my book, where we have we had 16 meditators in London, where I live, and we sent an intention to four targets in Germany. We sent it was two kinds of algae, you know. Scientists like things like algae, a jade plant, and a human being.

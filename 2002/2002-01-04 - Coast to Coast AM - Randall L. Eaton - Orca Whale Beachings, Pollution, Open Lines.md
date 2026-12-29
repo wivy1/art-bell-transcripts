@@ -2497,7 +2497,13 @@ Well, no, I mean, yeah, I'm asking what you would do if you were the devil.
 I have too many ideas. I would come, you know, up to the surface as this beautiful, shining goddess.
 
 [02:22:14] Art Bell:  
-Mm-hmm. And buxom blonde.
+Mm-hmm.
+
+[02:22:15] Caller 33 (Elena):  
+And, um-
+
+[02:22:16] Art Bell:  
+Buxom blonde.
 
 [02:22:17] Caller 33 (Elena):  
 Yeah. Oh, yeah. Like aura all around me, and everybody would worship me.
@@ -2505,8 +2511,8 @@ Yeah. Oh, yeah. Like aura all around me, and everybody would worship me.
 [02:22:22] Art Bell:  
 At least all the guys.
 
-[02:22:23] Caller 33 (Elena):  
-Well, yeah. See, what I would do is I'd sort of like farm men and clone men and have like a ranch, and-
+[02:22:22] Caller 33 (Elena):  
+And- Well, yeah. See, what I would do is I'd sort of like farm men and clone men and have like a ranch, and-
 
 [02:22:32] Art Bell:  
 A ranch of men?

@@ -275,10 +275,10 @@ Doctor Richard, hold on one second. This question: Suppose we wanted to produce 
 It's about a mile and a half across. It's a huge structure. It's close to not quite half a mile high at its peak. I suppose that if we put the resources of the planet to the task, we could accomplish it, but it would be a project that might compare with the building of those pyramids in Egypt. It would take an enormous labor force dedicated to this goal.
 
 [00:48:11] Art Bell:  
-What do you expect? I mean, the statement you have made is so strong that I would expect there would be a reaction from your colleagues, Doctor.
+What do you expect? I mean, the statement you have made is so strong that I would expect there would be a reaction from your colleagues, Doctor. What do you expect?
 
-[00:48:22] Tom Van Flandern:  
-What do you expect? Well, I hope that colleagues, in particular, would not go by words that they hear on the air, but go to the written statements, which are at the websites. Especially, go to the pictures and not just glance, but analyze them for themselves. There is a wealth of detail in those pictures, far more than we've had time to discuss here. The rest of the strip also contains some amazing things to see, and some of them look fairly unnatural too. I would hope they would go and take a look for themselves, get a little magnifier or use a zoom feature on their computer, look around in fine detail, and they're going to see all kinds of things that they've never seen before in lunar or planetary images.
+[00:48:23] Tom Van Flandern:  
+Well, I hope that colleagues, in particular, would not go by words that they hear on the air, but go to the written statements, which are at the websites. Especially, go to the pictures and not just glance, but analyze them for themselves. There is a wealth of detail in those pictures, far more than we've had time to discuss here. The rest of the strip also contains some amazing things to see, and some of them look fairly unnatural too. I would hope they would go and take a look for themselves, get a little magnifier or use a zoom feature on their computer, look around in fine detail, and they're going to see all kinds of things that they've never seen before in lunar or planetary images.
 
 [00:49:14] Art Bell:  
 Gentlemen, let me ask you both: Does what you have told us tonight, and what we have yet to be told about the new photographs that we have yet to discuss tonight, we're kind of dragging our feet as they come up with better resolution images? Does what we're seeing now, and what you have said, Doctor, justify a manned trip to the moon? I don't- the moon. I mean Mars. I'm sorry.

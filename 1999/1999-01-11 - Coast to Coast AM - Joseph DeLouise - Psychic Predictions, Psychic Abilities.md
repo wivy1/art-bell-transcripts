@@ -1348,10 +1348,10 @@ So you obviously believe in reincarnation.
 Well, I believe in reincarnation, but this has never happened to me. And he's going around the country doing healing with it. And I was wondering, what is it? What happened to me? In fact, I called a person who was a psychiatrist, and I told, he says, Joseph, you believe that? I says, well, you know, it's my reality, absolutely. I believe because it's happened to me. You know, when it happens to you, like out of body experience,
 
 [01:36:13] Art Bell:  
-That's right.
+That's right. That's right.
 
 [01:36:14] Joseph DeLouise:  
-That's right. Your reality.
+It's your reality.
 
 [01:36:15] Art Bell:  
 That's right.
@@ -3079,7 +3079,13 @@ Just like when you have an experience and you know it's real for you.
 Right, it's your reality.
 
 [02:52:16] Caller 20:  
-It's definitely reality. And I always wonder because I've heard different things about UFOs that they're actually not solid. They're not tangible objects. They're actually thought vibrations sent to this. They're actually thought vibrations
+It's definitely reality.
+
+[02:52:16] Art Bell:  
+That's right.
+
+[02:52:18] Caller 20:  
+And I always wonder because I've heard different things about UFOs that they're actually not solid. They're not tangible objects. They're actually thought vibrations sent to this. They're actually thought vibrations
 
 [02:52:29] Art Bell:  
 Well, what Joseph-

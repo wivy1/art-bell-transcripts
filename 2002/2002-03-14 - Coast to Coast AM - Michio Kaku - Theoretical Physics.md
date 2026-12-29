@@ -1306,10 +1306,10 @@ No. What has he done?
 Actually, he's claimed, along with a few others, that a properly modulated electromagnetic field produces a secondary field inside of itself that actually, when you adjust the frequencies, can affect the flow of time, either slow it down or speed it up. Only to a certain point, you know. Reversing, actually, they hit a wall in that area, but they've actually put candles and actually watched them melt faster. You know, old-fashioned clocks tick faster until it. I believe it's called a Doppler shift happens, and everything inside the secondary field goes black. And this is using you know a few thousand volts, I believe. But you know, this would sort of negate the usual physics, saying that you know the amount of energy, amount of a star of black hole, be needed for a small amount of time warping or.
 
 [01:20:58] Michio Kaku:  
-Yes, well, you're correct. The standard physical interpretation, using Einstein's theory, is that it takes the energy of a star to be able to warp time and slow it down to the point where candles burn slower. Now, we've measured Einstein's theory on the moon. It turns out that time beats faster on the moon than it does on Earth. So you have what is called gravitational redshift, and so we've been able to prove that time beats at different rates compared to different gravities. So the more gravity you have, like on the Earth, the slower time beats. So the time beats slower on the moon than it does in outer space, for example. Okay. Now, in order to slow down time where you can actually see it with the human eye, the standard interpretation is you would need the energy of a star to do this. Now, with the Hubble Space Telescope, we have now been able to confirm that Einstein's theory is correct to 99.7% accuracy. That's well within experimental errors. I repeat, some people think that Einstein's general theory of relativity is only good to maybe 10% or 20%. We've been able to verify it to 99.7% accuracy. That could actually be 100%. We've seen no deviation from Einstein's theory. So I haven't seen this result, but it does seem to contradict what is commonly known about gravity, which, like I said before, has now been confirmed by the Hubble Space Telescope. Gravity bends light. Gravity can act like a lens. All these effects predicted by Einstein have been confirmed to 99.7% accuracy.
+Yes, well, you're correct. The standard physical interpretation, using Einstein's theory, is that it takes the energy of a star to be able to warp time and slow it down to the point where candles burn slower. Now, we've measured Einstein's theory on the moon. It turns out that time beats faster on the moon than it does on Earth. So you have what is called gravitational redshift, and so we've been able to prove that time beats at different rates compared to different gravities. So the more gravity you have, like on the Earth, the slower time beats. So the time beats slower on the moon than it does in outer space, for example. Okay. Now, in order to slow down time where you can actually see it with the human eye, the standard interpretation is you would need the energy of a star to do this. Now, with the Hubble Space Telescope, we have now been able to confirm that Einstein's theory is correct to 99.7% accuracy. That's well within experimental errors. I repeat, some people think that Einstein's general theory of relativity is only good to maybe 10% or 20%. We've been able to verify it to 99.7% accuracy. That could actually be 100%. We've seen no deviation from Einstein's theory. So I haven't seen this result, but it does seem to contradict what is commonly known about gravity, which, like I said before, has now been confirmed by the Hubble Space Telescope. Gravity bends light. Gravity can act like a lens. All these effects predicted by Einstein have been confirmed to 99.7% accuracy now.
 
 [01:22:35] Art Bell:  
-Now, in gravity, we know to be a function of mass.
+And gravity we know to be a function of mass?
 
 [01:22:39] Michio Kaku:  
 A function of mass, and gravity is an illusion created by the bending of space. So gravity, in some sense, is an optical illusion. You know, Shakespeare said that life is a stage, and we are all actors on a stage. But if the stage were hilly, if the stage had bumps on it, and you were to reenact Romeo and Juliet on a stage that was curved, you would say that there's a force acting on you. You can't walk in a straight line. You cannot walk straight. There's a force acting on you. That force is equivalent to gravity. So gravity is a consequence of the folding and bending of the stage of space itself, which is invisible, of course. And this has been verified to, like I said, to enormous accuracy now with the Hubble Space Telescope.
@@ -1321,7 +1321,13 @@ Okay, let me ask you about perhaps a little problem in this area. We've got some
 Right?
 
 [01:23:31] Art Bell:  
-That are just really out there now. Way beyond Pluto. Oh, just really moving. Except for one little problem, they're slowing down.
+That are just really out there now, and—
+
+[01:23:35] Michio Kaku:  
+Way beyond Pluto.
+
+[01:23:36] Art Bell:  
+Oh, just really moving. Except for one little problem, they're slowing down.
 
 [01:23:42] Michio Kaku:  
 Mm-hmm.
@@ -1501,7 +1507,13 @@ Yeah, first thing, Mr. Bell, I got to tell you, you have the world's greatest bu
 Oh, thank you.
 
 [01:34:32] Caller 4:  
-I am on the left coast of the right coast, Florida. Al, listen to you on WFLA 970.
+I am on the left coast of the right coast.
+
+[01:34:37] Art Bell:  
+Okay.
+
+[01:34:38] Caller 4:  
+Florida. Al, listen to you on WFLA 970.
 
 [01:34:45] Art Bell:  
 Yes, sir.

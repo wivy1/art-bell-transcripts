@@ -615,9 +615,15 @@ I thought that only airmen or an officer. Airmen. I thought only airmen that you
 No, it's actually a wonderful place. There's a girl behind every tree.
 
 [00:51:23] Art Bell:  
-Yeah, there's a tree on the whole island. That's right.
+Yeah, there's no trees.
 
-[00:51:26] David Hagberg:  
+[00:51:24] David Hagberg:  
+'Course there isn't a tree on the whole- on the whole island.
+
+[00:51:26] Art Bell:  
+That's right.
+
+[00:51:27] David Hagberg:  
 You know, I found that a fascinating place. We're not going to digress and get off into that. That was called a ballistic missile early warning system. Is one of their sites that had these great big, huge radar antennas the size of football fields, turned on edge, looking toward Russia because the attack when it's going to come was going to come over the poles. Well, the first day they turned these things on. It was night time. They got this huge scatter return. Looked like the entire Russian air force was coming over the pole, and they were going to push the panic button. Some bright engineer went outside and looked up toward the toward that direction and saw the moon. They were bouncing these radar signals off the moon, and that was the scatter coming back. So, I mean, this was the backdrop under which I, which my education and the sort of a business began, and you know, was a cocky young kid and excited as hell. Those are, I want to say, great times or bad times. You know, Kennedy's assassination went. You know, that's a date that will live, just like some 9/11 will live in everybody's mind.
 
 [00:52:23] Art Bell:  

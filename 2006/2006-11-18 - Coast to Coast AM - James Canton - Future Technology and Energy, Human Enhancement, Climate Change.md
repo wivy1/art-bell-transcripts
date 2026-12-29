@@ -507,7 +507,13 @@ But let me pose another challenge, and that is as we begin to understand the inf
 Perhaps when we develop a quantum computer. Now, you mentioned Moore's law earlier. Is Moore's law holding up? In other words, are we continuing to double what is it every 18 months or something? Is that still holding, or is it beginning to fall apart, and will it be replaced by quantum computing at some point?
 
 [01:16:33] James Canton:  
-Well, you know, think about Moore's law as a metric. Let's just say every year, every technology, every fundamental technology, doubles in power. Okay, just every single one. The internet, computing, you know, DNA sequencing, just every single computer and in every single area, nanobio IT networks is doubling in power. At the same time, the cost of that power in general is decreasing by half. Very interesting. Right. So there's a cost driver here.
+Well, you know, think about Moore's law as a metric. Let's just say every year, every technology, every fundamental technology, doubles in power. Okay, just every single one. The internet, computing, you know, DNA sequencing, just every single computer and in every single area, nanobio IT networks is doubling in power. At the same time, the cost of that power in general is decreasing by half. Very interesting.
+
+[01:17:05] Art Bell:  
+Huh.
+
+[01:17:05] James Canton:  
+All right, so there's a cost driver here. Now-
 
 [01:17:07] Art Bell:  
 That's right.

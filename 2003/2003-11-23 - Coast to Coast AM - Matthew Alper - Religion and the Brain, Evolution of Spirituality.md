@@ -1309,7 +1309,13 @@ Have you? Have you? I always get a great deal of email after I've done a program
 I guess at the beginning it annoyed me, and then it was just like, oh, whatever. I'm not going to let this rile me. It's silly stuff. I mean, look, I know when I came out with this theory that the majority of people around me were going to disagree with it, and many of them be offended, and all I can do is try and convey an idea. One can embrace it or not, but certainly, perhaps one will garner some value or some intelligent thought from it, or something that will challenge their own beliefs in a way that maybe they can gain from or strengthen their own beliefs. And you know, for those who contend that they won't accept, you know, other belief systems, including mine, and they would therefore want to harm or insult me, you know, like all I can do is point to the Taliban and say, well, they've they're in good company, you know.
 
 [01:54:27] Art Bell:  
-Let me try this one. You've oh, I don't know. It's been eight years now, I guess, that you have come to believe what you're talking about tonight, and I do. I do. By the way, certainly acknowledge that I fully believe that you believe it. You're convinced. So for eight years, you've had this point of view. How has that, if you can get introspective, how's that affected your life?
+Let me try this one. You've oh, I don't know. It's been eight years now, I guess, that you have come to believe what you're talking about tonight, and I do. I do. By the way, certainly acknowledge that I fully believe that you believe it.
+
+[01:54:43] Matthew Alper:  
+Mm-hmm.
+
+[01:54:43] Art Bell:  
+You're convinced. So for eight years, you've had this point of view. How has that, if you can get introspective, how's that affected your life?
 
 [01:54:54] Matthew Alper:  
 Well, it doesn't help with dating. I can tell you that.
@@ -1342,7 +1348,13 @@ Not problematic.
 Yeah, you live. You continue to live, but in other ways though, your philosophy, your feelings about virtually, you know, earlier in your life before the eight years, did you have any religion?
 
 [01:55:38] Matthew Alper:  
-Well, you know, the difference between me after I conceived of this notion and before was I simply I went from being an agnostic to an atheist. You know, at that point I was like, you know what? I don't believe in any of these different contradicting religions that all claim they've got the finger on their finger on the pulse of truth, and they all contradict one another. None of them make sense. They're all full of inconsistencies and loopholes, et cetera. But as much as I would like not to believe in any of them, I have no grounds for an alternate theory. And once this alternate theory came into the picture, I said, "Ah, here it is. Here's a physical thing that I can touch that explains why we have these thoughts." And so I basically it just it reaffirmed my sense that there before there probably was no God.
+Well, you know, the difference between me after I conceived of this notion and before-
+
+[01:55:43] Art Bell:  
+Yes.
+
+[01:55:43] Matthew Alper:  
+-was I simply, I went from being an agnostic to an atheist. You know, at that point I was like, you know what? I don't believe in any of these different contradicting religions that all claim they've got the finger on their finger on the pulse of truth, and they all contradict one another. None of them make sense. They're all full of inconsistencies and loopholes, et cetera. But as much as I would like not to believe in any of them, I have no grounds for an alternate theory. And once this alternate theory came into the picture, I said, "Ah, here it is. Here's a physical thing that I can touch that explains why we have these thoughts." And so I basically it just it reaffirmed my sense that there before there probably was no God.
 
 [01:56:32] Art Bell:  
 Were you raised in a religious family?

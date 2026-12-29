@@ -770,10 +770,22 @@ Oh yeah. Well, he she was in Southern California, and well,
 There would be smog.
 
 [00:39:54] Caller 10 (Phil):  
-Yeah, I guess you're right. I'm sorry, but I had done some reading, and it was a Phoenix Rising. There was a woman in there. Her name was No Eyes, and she predicted towards the quickening, as you quote, that the sky would turn green. Yeah.
+Yeah, I guess you're right. I'm sorry, but I had done some reading, and it was a Phoenix Rising. There was a woman in there. Her name was No Eyes, and she predicted towards the quickening, as you quote, that the sky would turn green.
+
+[00:40:12] Art Bell:  
+Hmm.
+
+[00:40:13] Caller 10 (Phil):  
+Yeah.
 
 [00:40:14] Art Bell:  
-I've heard of No Eyes somewhere. I've got to run. I'm here at the top of the hour, and we're going to take a break, and then we're going to bring Keith Rowland on the air. Keith Rowland is a fellow who does the magic on my website. Should be a lot of fun. There's a story to be heard here. All stems from the 1st of April. I'm Art Bell, and this is CBC.
+I've heard of No Eyes somewhere. I've got to run. I'm here
+
+[00:40:17] Caller 10 (Phil):  
+Yeah.
+
+[00:40:17] Art Bell:  
+at the top of the hour, and we're going to take a break, and then we're going to bring Keith Rowland on the air. Keith Rowland is a fellow who does the magic on my website. Should be a lot of fun. There's a story to be heard here. All stems from the 1st of April. I'm Art Bell, and this is CBC.
 
 [00:41:08] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
@@ -1796,10 +1808,16 @@ Really?
 Yeah, and I want to get one, but you know, back in like 1982, they had the Betamax. It cost about $900, so I think I'll wait till about Christmas. It'll probably be half as much, you know.
 
 [01:41:29] Art Bell:  
-Might be. It's really hard to say. The price of computers in general has come down drastically over the last. Well, every time I pick up a magazine, it comes down every month. Really.
+Might be. It's really hard to say. The price of computers in general has come down drastically over the last. Well, every time I pick up a magazine, it comes down.
+
+[01:41:40] Caller 30 (Curtis):  
+Yeah.
+
+[01:41:40] Art Bell:  
+Every month, really.
 
 [01:41:42] Caller 30 (Curtis):  
-That sounds like a good deal. I mean, it's amazing that we're able to do that on our TV now.
+So that sounds like a good deal. I mean, it's amazing that we're able to do that on our TV now.
 
 [01:41:47] Art Bell:  
 It is.
@@ -1856,7 +1874,19 @@ Really,
 With the Giza on the helmet.
 
 [01:43:54] Art Bell:  
-Well, you know, it's funny. I did an interview with Mike Murphy, who's a good friend on KCMO, yesterday morning, and he asked me about Richard Hoagland, and he said, "What? What is your impression of Richard?" I said, "Every time I have him on, he says something, and you know, about halfway through the interview or the night, and I go, "Oh my God, Richard! Now you've really gone off the deep end." But then, two or three days, or a week, or two weeks later, lo and behold, what Richard said comes true, and it's happened again and again and again. So, it never ceases to amaze me, Eric. Yeah.
+Well, you know, it's funny. I did an interview with Mike Murphy, who's a good friend on KCMO, yesterday morning, and he asked me about Richard Hoagland, and he said, "What? What is your impression of Richard?" I said, "Every time I have him on, he says something, and you know, about halfway through the interview or the night, and I go, "Oh my God, Richard! Now you've really gone off the deep end." But then, two or three days, or a week, or two weeks later, lo and behold, what Richard said comes true.
+
+[01:44:34] Caller 31 (Eric):  
+Yeah.
+
+[01:44:34] Art Bell:  
+And it's happened again and again and again. So, I have-
+
+[01:44:38] Caller 31 (Eric):  
+Never ceases to amaze me, Art.
+
+[01:44:40] Art Bell:  
+Yeah.
 
 [01:44:40] Caller 31 (Eric):  
 You know, when he was on the program about 10 days ago, he talked about the Apollo 1 astronauts. He claimed that they have the evidence that they were murdered by NASA.

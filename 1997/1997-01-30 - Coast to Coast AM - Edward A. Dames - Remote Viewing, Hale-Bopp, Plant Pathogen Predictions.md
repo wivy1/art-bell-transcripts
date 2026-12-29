@@ -1054,13 +1054,19 @@ That's what happens when the rigor goes out of this discipline.
 All right, but still, both of you found have found anomalies with Hale-Bopp.
 
 [01:36:00] Ed Dames:  
-Absolutely. Of course, I'll give him credit for that. I trained him.
+Absolutely.
+
+[01:36:02] Art Bell:  
+Um.
+
+[01:36:02] Ed Dames:  
+Of course, I'll give him credit for that. I trained him.
 
 [01:36:06] Art Bell:  
 So do you? Do you? Will you go a little bit in saying that Courtney and his viewers did find something wrong? They just got it wrong. They
 
 [01:36:18] Ed Dames:  
-Better find it wrong. I trained them. I trained his professionals, and I trained him. They better darn well find something wrong. Just because they abandon the protocols doesn't mean that they abandon everything. They can, in the early stages of the game, detect something wrong. It's the later stages of the protocols where they throw the book out and try to fly by the seat of their pants, where they go wrong and they turn something like an anomaly into a spaceship because their preconceived notions and biases take over.
+Art, they better find it wrong. I trained them. I trained his professionals, and I trained him. They better darn well find something wrong. Just because they abandon the protocols doesn't mean that they abandon everything. They can, in the early stages of the game, detect something wrong. It's the later stages of the protocols where they throw the book out and try to fly by the seat of their pants, where they go wrong and they turn something like an anomaly into a spaceship because their preconceived notions and biases take over.
 
 [01:36:51] Art Bell:  
 Imagination.
@@ -1441,7 +1447,7 @@ It would appear to be.
 So, so there really must be that must be the soul. What they call in that article the soul substance.
 
 [02:01:18] Ed Dames:  
-I can't confirm the study article. I can just tell you that when you die, based upon what we know, it's your soul is escorted away, and the little blue flicker that you see, impure and dark in the room, when somebody dies, is is the escort service, so to speak, or it's what we see, and our- we're bandwidth-limited in terms of our vision. It's the part that we see that extends into our vision band.
+I can't confirm the study, Art. I can just tell you that when, when you die, based upon what we know, it's your soul is escorted away, and the little blue flicker that you see, impure and dark in the room, when somebody dies, is is the escort service, so to speak, or it's what we see, and our- we're bandwidth-limited in terms of our vision. It's the part that we see that extends into our vision band.
 
 [02:01:44] Art Bell:  
 An angel, another word. Yes, that's word we're using. An entity that is not nor has

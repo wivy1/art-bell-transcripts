@@ -2176,14 +2176,20 @@ Yep.
 [02:35:24] Caller 23 (Jeff):  
 And a lot of your ideas sound like Frank Tipler's ideas on final anthropic principle.
 
+[02:35:28] James Gardner:  
+Yep.
+
 [02:35:28] Art Bell:  
 Yep.
 
 [02:35:29] Caller 23 (Jeff):  
-Yep. And Edward Harrison and the old Russian cosmism philosophy.
+And Edward Harrison and the old Russian cosmism philosophy.
+
+[02:35:33] Art Bell:  
+Indeed.
 
 [02:35:33] James Gardner:  
-Indeed.
+Yep.
 
 [02:35:34] Caller 23 (Jeff):  
 But let me put my skeptic hat on you.
@@ -2438,10 +2444,10 @@ Okay, fresh start. Extremely nervous. Okay, try to relax. Take a deep breath and
 Well, not ask, just a bit of a experience of mine. This whole thing about it, every religion, I don't know. I think you're on track, although.
 
 [02:45:37] Art Bell:  
-All right. I'm going to let you go.
+All right.
 
-[02:45:39] Caller 27:  
-I'm sorry.
+[02:45:38] Caller 27:  
+I'm going to let you go. I'm sorry.
 
 [02:45:39] Art Bell:  
 Yeah. All right. No, that's quite all right. That happens. First-time caller line. You can make a stab at James Gardner here.

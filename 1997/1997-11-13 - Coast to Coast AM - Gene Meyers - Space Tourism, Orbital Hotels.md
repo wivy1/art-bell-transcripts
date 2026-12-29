@@ -2123,7 +2123,13 @@ Right. They would not be isolated at all. In fact, one of the commercial uses, a
 Matter of fact, actually, I envision a telephone, if not a video phone, in every cabin.
 
 [03:16:08] Gene Meyers:  
-Right. Yeah, that's no. That that's not a biggie at all. No, they all go through a sort of a central operator at the center of the station.
+Right. Yeah, that's-
+
+[03:16:09] Art Bell:  
+No, that's not a biggie at all.
+
+[03:16:12] Gene Meyers:  
+No, they all go through a sort of a central operator at the center of the station.
 
 [03:16:17] Art Bell:  
 Exactly. Yeah, east of the Rockies, you're on the air with Gene Meyers. Hi. Hello.

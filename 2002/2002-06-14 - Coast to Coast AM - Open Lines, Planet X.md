@@ -1166,13 +1166,25 @@ Oh, I don't know.
 What do you do?
 
 [01:11:48] Caller 14 (Chris):  
-What do I do?
+What do I do? Hmm. I don't know. I think I'd have to go with the-
 
-[01:11:50] Art Bell:  
-I don't know. I think you don't know what you do. I don't know what the whole idea. You don't. You don't know what you do.
+[01:11:51] Art Bell:  
+You don't know what you do?
+
+[01:11:53] Caller 14 (Chris):  
+I'd go with the whole idea.
+
+[01:11:54] Art Bell:  
+You don't know what you do? I mean-
 
 [01:11:56] Caller 14 (Chris):  
-What do I do right now? I work at Daimler Chrysler.
+Oh, what do I do right now?
+
+[01:11:57] Art Bell:  
+Yeah, I mean-
+
+[01:11:57] Caller 14 (Chris):  
+I work at Daimler Chrysler.
 
 [01:12:00] Art Bell:  
 Daimler Chrysler?

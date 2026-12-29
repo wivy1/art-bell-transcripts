@@ -101,7 +101,13 @@ No.
 Physically?
 
 [00:11:33] Art Bell:  
-No, not at all. Not at all. So, but here's what I was thinking. There might be one downside.
+No, not at all.
+
+[00:11:34] David Adair:  
+Well-
+
+[00:11:34] Art Bell:  
+Not at all. So, but here's what I was thinking. There might be one downside.
 
 [00:11:40] David Adair:  
 Okay.
@@ -692,7 +698,7 @@ Right?
 And you have no time to reflect on your life, no time to make peace with your maker and yourself, or you can have a little time left to reflect on your life, to know you had a good life or not, right, and to try and make peace and all the rest of that, and that is not such a bad thing.
 
 [00:43:06] David Adair:  
-Yeah, but I can't control a semi accident that comes out of happenstance and serendipity. Got you. This was totally preventable.
+Yeah, but Art, you can't control a semi accident that comes out of happenstance and serendipity. Got you. This was totally preventable.
 
 [00:43:15] Art Bell:  
 All right, we'll talk about that, David. We're at the top of the hour, so stand by. David Adair is my guest. This is Coast to Coast AM.
@@ -2207,7 +2213,13 @@ Staten Island, another New York. All right. It's a good question. I think the an
 It is no. It's the same process, but apples and oranges are both fruit, but they're totally different from each other.
 
 [02:15:03] Art Bell:  
-In other words, cold fusion is what it is. Cold. This is very hot.
+In other words-
+
+[02:15:05] David Adair:  
+Cold fusion is what it is. Cold. This is-
+
+[02:15:08] Art Bell:  
+Very hot.
 
 [02:15:09] David Adair:  
 Yeah, this is very hot on the
@@ -2882,7 +2894,13 @@ Oh, Senator, I've got a highway for you, Byrd.
 Yeah, that's him.
 
 [02:42:42] Art Bell:  
-Oh, I see. But at a Jesuit College.
+Yeah. Oh, I see.
+
+[02:42:44] David Adair:  
+It's-
+
+[02:42:44] Art Bell:  
+But at a Jesuit college?
 
 [02:42:45] David Adair:  
 Yeah, it's in the middle of its address. I'm looking at it right here at Jesuit College, in West Virginia, and you can call 1-800-

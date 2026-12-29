@@ -2696,7 +2696,13 @@ Larsen Ice Shelf. Okay.
 Yes.
 
 [02:16:05] Caller 29 (Fred):  
-Well, I've got a very. Comment was made, or I, you know, believe probably asked what's going to happen.
+Well-
+
+[02:16:05] Art Bell:  
+I've got a very-
+
+[02:16:06] Caller 29 (Fred):  
+Comment was made, or I, you know, believe probably asked what's going to happen.
 
 [02:16:14] Art Bell:  
 Yeah.
@@ -2780,13 +2786,13 @@ Oh, okay. That's fine. Well, I'm glad for that. Anyway, yes, I was curious on th
 The quickening.
 
 [02:20:08] Caller 30:  
-Yeah. You know, it seems to me that you know that you guys do have a definite point on that, and.
+Yeah. You know, it seems to me that you know that you guys do have a definite point on that, and-
 
 [02:20:15] Art Bell:  
-We have a point.
+I think we have a point, yes.
 
 [02:20:16] Caller 30:  
-Yes. Oh yeah, yeah. It's unfortunate. You know, with all the stuff going on, and as far as that one guy goes, I myself am in part of the government myself.
+Oh yeah, yeah. It's unfortunate. You know, with all the stuff going on, and as far as that one guy goes, I myself am in part of the government myself.
 
 [02:20:28] Art Bell:  
 You are.
@@ -2804,10 +2810,10 @@ Right now, I am. Yes.
 Phoning our talk show.
 
 [02:20:58] Caller 30:  
-Phoning your talk show. That's correct.
+Phoning your talk show. That's correct. Incriminating, isn't it?
 
-[02:21:00] Art Bell:  
-Incriminating, isn't it? On our dollars,
+[02:21:01] Art Bell:  
+On our dollars.
 
 [02:21:03] Caller 30:  
 Not on your dollars.
@@ -3566,7 +3572,7 @@ Yeah.
 I know that's a long ways back. You were fascinated by the fact that he was burning about, I think, 8 gallons of water for one gallon of gas or something like that.
 
 [02:54:18] Art Bell:  
-Yeah.
+Yeah. Mm-hmm.
 
 [02:54:19] Caller 40:  
 Yeah. Well, I was going to mention that. I think you know I'm not a physics expert, but a vehicle can actually generate as much as 15 gallons of water for every gallon of gas it burns.

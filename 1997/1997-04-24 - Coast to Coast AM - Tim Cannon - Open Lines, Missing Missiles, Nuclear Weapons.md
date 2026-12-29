@@ -2107,7 +2107,7 @@ Well, listen. You have a good night. And oh, oh, oh! One more thing.
 One more thing.
 
 [01:27:40] Caller 28:  
-Any way in the world I drive coast to coast? Is there any way in the world to get a station list? I have a hard time finding you.
+Is there any way in the world- I drive coast to coast. Is there any way in the world to get a station list? I have a hard time finding you sometimes.
 
 [01:27:46] Art Bell:  
 Yeah, it's on my website.
@@ -4146,7 +4146,19 @@ We haven't had a nuclear war,
 Right?
 
 [02:30:18] Caller 52 (Tootie):  
-Huh. Oh, I see. Okay, so you didn't. I'm sorry, I didn't understand you saying that because I heard you to say. That we haven't had war. I was thinking so. You know, the Vietnam War and the Gulf War and the Korean War must have been virtual delusions.
+Huh. Oh, I see. Okay, so you didn't. I'm sorry, I didn't understand you saying that because I heard you to say that we haven't had war.
+
+[02:30:25] Art Bell:  
+No, well, nuclear war, yeah.
+
+[02:30:25] Caller 52 (Tootie):  
+I was thinking, so, you know, the Vietnam War and the Gulf War and the Korean War-
+
+[02:30:30] Art Bell:  
+Oh, yeah.
+
+[02:30:30] Caller 52 (Tootie):  
+-must have been virtual delusions.
 
 [02:30:32] Art Bell:  
 No, they were real.

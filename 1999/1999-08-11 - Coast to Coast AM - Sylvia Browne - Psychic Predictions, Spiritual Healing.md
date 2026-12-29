@@ -134,13 +134,19 @@ Just whisper it in my ear.
 Well, because I feel so personally like you're my friend, but sometimes yes, and sometimes no. It's I don't want to sound like a martyr because I've loved my life, but it's also a great burden because I won't ever lie to anybody if somebody says is my son alive, and I know the son is not alive. I have to say because I made the contract with God years ago that I never want to hurt anybody, but I won't lie either. So I've always said, God, whatever comes through, I want to say the truth, but I don't want to harm. And that's one of the hardest things is when you have to tell a grieving mother or some other horrible thing that yes, their worst fears are, you know, realized.
 
 [00:12:41] Art Bell:  
-What about when you look at somebody? And I've had this misfortune of having-I swear, Sylvia-50% of the people that are close to me have had heart attacks or strokes in the last year, and maybe even a higher percentage. There was just another one tonight, and it must be true that occasionally you look at a person and you know that their time on earth is very short.
+What about when you look at somebody? And I've had this misfortune of having-I swear, Sylvia-50% of the people that are close to me have had heart attacks or strokes in the last year, and maybe even a higher percentage. There was just another one tonight, and it must be true that occasionally you look at a person and you know that their time on earth
+
+[00:13:09] Sylvia Browne:  
+Absolutely.
+
+[00:13:09] Art Bell:  
+is very short.
 
 [00:13:11] Sylvia Browne:  
 Absolutely.
 
 [00:13:12] Art Bell:  
-Absolutely. What do you do with that?
+What do you do with that?
 
 [00:13:14] Sylvia Browne:  
 Well, you know, the thing about it is, I've always been the kind-I mean, I can-I mean, I used to have a very frightening thing happen. I think we talked about this before when I was much younger, and I would be in a crowd or be with people, and if the person was going to die, I would actually see the face run very much like what was in the Raiders of the Lost Ark. You know when their faces melted.

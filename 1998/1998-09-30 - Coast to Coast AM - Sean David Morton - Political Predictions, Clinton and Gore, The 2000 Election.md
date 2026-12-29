@@ -1417,10 +1417,16 @@ Good morning. Sean David Morton is here, and I don't know. You run out of things
 We're now going to get down to serious business with Sean, who is now 40 years old. Happy birthday, Sean! 40 years old. You are now the old sage prophet.
 
 [02:11:40] Sean David Morton:  
-You're gonna have to speak up there, Sonny. I can't hear you. My hair's up. My teeth are falling out. How do you stand this?
+You're gonna have to speak up there, Sonny. I can't hear you. My hair's up. My teeth are falling out.
 
-[02:11:47] Art Bell:  
-39\. 39. It's gone forever.
+[02:11:45] Art Bell:  
+That's it.
+
+[02:11:46] Sean David Morton:  
+How do you stand this?
+
+[02:11:46] Art Bell:  
+That's right. 39. 39. It's gone forever.
 
 [02:11:48] Sean David Morton:  
 My hair's all gray. What? What's going on here? I feel like Pappy Smurf now.
@@ -2308,13 +2314,25 @@ I'm just saying that astrologically speaking, 5/5/2000 is going to be an alignme
 Well, all I can say is I hope Bill Clinton is not listening to this show.
 
 [04:25:33] Sean David Morton:  
-If he is, you know, I just want to let you know I'm not suicidal in any way.
+If he is-
+
+[04:25:34] Art Bell:  
+All right.
+
+[04:25:34] Sean David Morton:  
+You know, I just want to let you know I'm not suicidal in any way.
 
 [04:25:37] Caller 13:  
 Good night, boys.
 
 [04:25:39] Sean David Morton:  
-I feel like jumping out a window. I'm not going to kill myself with a baseball bat. I swear.
+I don't feel like jumping out a window.
+
+[04:25:40] Art Bell:  
+Yeah.
+
+[04:25:40] Sean David Morton:  
+I'm not going to kill myself with a baseball bat. I swear.
 
 [04:25:43] Art Bell:  
 Good night, ma'am.

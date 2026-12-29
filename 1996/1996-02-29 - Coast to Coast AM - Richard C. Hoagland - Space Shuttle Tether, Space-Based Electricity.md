@@ -78,7 +78,13 @@ He was trying to understand the universe. He was trying to figure out what makes
 Thank you, man.
 
 [00:02:52] Richard C. Hoagland:  
-And if we did, no one would be listening to us except you and me in a room somewhere. Maxwell is responsible for computers, for computers, for the internet, for electric lights, for television, for the computers on the shuttle. I mean, for the whole modern world. Without Maxwell, we'd be sitting in the dark, worried like our great ancestors about what those little points of light were in the sky.
+And if we did, no one would be listening to us except you and me in a room somewhere.
+
+[00:02:57] Art Bell:  
+Mm.
+
+[00:02:58] Richard C. Hoagland:  
+Um, Maxwell is responsible for computers, for the internet, for electric lights, for television, for the computers on the shuttle. I mean, for the whole modern world. Without Maxwell, we'd be sitting in the dark, worried like our great ancestors about what those little points of light were in the sky.
 
 Maxwell was trying to develop the world's first unified field theory, meaning a set of physical equations, mathematical equations, that would unite the physical forces that science of the time had identified in a very powerful unified view of how the universe works. And there are many of us now who think he did it. Einstein is claimed to have attempted it and failed. There are those of us who are becoming devotees of Maxwell's original 200-plus equations, written in a very special form called quaternions, which turn out to be geometric forms. And everyone who knows, you know me on the show, knows that geometry has become one of my passions in the last 13 years.
 
@@ -139,16 +145,22 @@ Yes.
 because it turns out that you can take the physics of the world we know, electromagnetism, gravity, nuclear forces, and all that, and put them into these original Maxwell equations and mix them liberally with a few other mathematicians like Coxeter and others, that Bucky Fuller turns out to have been a big fan of, which you'll find in the references to *Monuments of Mars*. And if you stir properly and look at them with the right kind of glasses, you wind up with a set of predictions that say that certain bizarre events that are inexplicable by current physics are very neatly and adequately explained and predicted by a hyperdimensional, multidimensional, Maxwellian classical physical view of the world. When I say the world, I mean reality, which is from here to Alpha Centauri, here to Andromeda, here to the farthest galaxy we know.
 
 [00:07:21] Art Bell:  
-All right, that will bring us then, because of time, to the satellite.
+All right.
 
-[00:07:25] Richard C. Hoagland:  
-Now, we're not tightly bounded by that hour, by the way, because I want to do this right.
+[00:07:21] Richard C. Hoagland:  
+Right?
+
+[00:07:22] Art Bell:  
+That will bring us then, because of time, to the satellite. Uh, now, do you-
+
+[00:07:28] Richard C. Hoagland:  
+We're not tightly bounded by that hour, by the way, because I want to do this right.
 
 [00:07:31] Art Bell:  
-I see.
+I see. All right.
 
 [00:07:31] Richard C. Hoagland:  
-This is important.
+This is, this is important. Okay?
 
 [00:07:33] Art Bell:  
 Uh huh. Well, then my right hand comes down by your word.
@@ -499,7 +511,13 @@ Exactly, and in fact, it's a politically loaded term because things in the socie
 Okay.
 
 [00:26:09] Richard C. Hoagland:  
-The point is that what Faraday found is that if you have a wire and you have a magnet and you rotate the magnet and the wire together, you still get a current.
+The point is that what Faraday found is that if you have a wire and you have a magnet and you rotate the magnet and the wire together,
+
+[00:26:18] Art Bell:  
+Uh-huh.
+
+[00:26:19] Richard C. Hoagland:  
+you still get a current.
 
 [00:26:22] Art Bell:  
 That that that I don't understand.
@@ -629,13 +647,19 @@ Published in NASA headquarters in 1982, called *Voyages to Saturn* by Dr. David 
 Did they reboot the unit?
 
 [00:34:16] Richard C. Hoagland:  
-No,
+No.
 
 [00:34:17] Art Bell:  
-They didn't. No, because obviously the satellite took a hit, a spike. That.
+They didn't.
+
+[00:34:17] Richard C. Hoagland:  
+No.
+
+[00:34:17] Art Bell:  
+Because obviously the satellite took a hit, a spike, a-
 
 [00:34:21] Richard C. Hoagland:  
-Now let me continue. "At 9 a.m., the critical playback from the onboard tape recorder began. But even after the tape recordings had been received, it was still not evident how the failure had occurred." Does this sound eerily familiar?
+That. Now let me continue. "At 9 a.m., the critical playback from the onboard tape recorder began. But even after the tape recordings had been received, it was still not evident how the failure had occurred." Does this sound eerily familiar?
 
 [00:34:34] Art Bell:  
 Sure.

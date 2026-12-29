@@ -1033,10 +1033,16 @@ Great.
 It well it cuts that way. On the other hand, you if you and I are having a quantum communication, if we're talking a quantum channel, because of the nature of entanglement, we'll be able to detect in many cases whether anybody eavesdrops on us through very strange. To think about the quantum effects is this action at a distance that seems impossible when things are entangled and so computationally, if there are mathematical type algorithms that we just don't have fast enough computers to solve, quantum computing has the promise to solve those. But it's been real tough delivering on that. On the other hand, there's comparatively simple nanotechnology, which, with the help of the carbon nanotube, is making great strides. There are many patents on using carbon nanotubes as different types of transistors. A lot of companies working on that. We're all waiting to see. We hear a lot of promises, and they've been used in different devices. But a nanotube looks like rolled-up chicken wire, with at the intersections of chicken wire carbon atoms there. So it's like diamond. It's a big molecule.
 
 [01:44:43] Art Bell:  
-All of this so far sounds great for the military. I mean, they'll crack codes, and maybe it's great for the terrorists. I don't know.
+All of this so far sounds great for the military. I mean, they'll crack codes, and maybe it's great for the terrorists. I don't know. But I- what about-
 
 [01:44:50] Bart Kosko:  
-But what about turn it around? We cannot crack terrorist codes now if they use publicly available encryption. In many cases, you could run all those underground computers at Fort Meade at the National Security Agency, and so I understand it. Still won't crack a lot of it.
+Well, we can't crack- turn it around. We cannot crack terrorist codes now if they use publicly available encryption in many cases.
+
+[01:44:56] Art Bell:  
+Right.
+
+[01:44:57] Bart Kosko:  
+You could run all those underground computers at Fort Meade at the National Security Agency, and so I understand it. Still won't crack a lot of it.
 
 [01:45:03] Art Bell:  
 Right, right. I guess that's great for the military, but I mean, for the people listening right now, what kind of products can they expect that will change their lives?

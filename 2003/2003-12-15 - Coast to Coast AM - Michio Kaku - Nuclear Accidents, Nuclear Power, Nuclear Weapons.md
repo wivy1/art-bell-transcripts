@@ -749,7 +749,13 @@ Because if you remove the control rod, which regulates the chain reaction, dampe
 That seems like an extremely serious warning.
 
 [01:06:56] Michio Kaku:  
-That's right. Yes, you would get supercriticality. The heating would occur. Water would boil, and the boiling water would then create a steam explosion, which would blow the whole thing apart.
+That's right.
+
+[01:06:57] Art Bell:  
+Yeah.
+
+[01:06:57] Michio Kaku:  
+You would get supercriticality. The heating would occur. Water would boil, and the boiling water would then create a steam explosion, which would blow the whole thing apart.
 
 [01:07:05] Art Bell:  
 Very bad. Yes.
@@ -2102,7 +2108,13 @@ Not nearly so depressing as the first I don't know a couple and a half hours of 
 Yeah, but I think the way to deal with all these depressing facts is action. You know, I mean, Einstein, many of the great giants of the age, Niels Bohr, others said we must translate our knowledge into action. So they circulated petitions.
 
 [02:36:50] Art Bell:  
-They're trying to do that on the other side too, you know. Translate their ideas into-
+They're trying to do that on the other side too, you know.
+
+[02:36:53] Michio Kaku:  
+That's right.
+
+[02:36:53] Art Bell:  
+Translate their ideas into-
 
 [02:36:56] Michio Kaku:  
 That's right. So again, you know, history belongs to those people who can seize the initiative, and I think it's a good thing that all the citizens of this country get activated to participate in the electoral process, to get energized, and you know, make your statement felt at the voting booth. And I think that you know we should have an agenda that does put forth a future where we have a future.

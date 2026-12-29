@@ -648,7 +648,13 @@ Oh, you are.
 Now, now there's another thing. Is like, how do you know? That's that. It's not just aerial vehicles that come out. How do you know that they don't have a type of a submarine? You know what we might call a submarine, like you say, diving in and out. That it can travel underwater as well.
 
 [01:09:23] Art Bell:  
-The fact is, we don't know. Nor do we know where it goes when it gets underwater. Yeah. There have been aircraft carriers, Jan, that have had sightings of craft just right into the ocean and or right out.
+The fact is, we don't know. Nor do we know where it goes when it gets underwater.
+
+[01:09:28] Jan Lamprecht:  
+Yeah.
+
+[01:09:29] Art Bell:  
+There have been- there have been aircraft carriers, Jan, that have had sightings of craft just right into the ocean and or right out.
 
 [01:09:37] Jan Lamprecht:  
 Now think about something else about UFO sighting. Have you noticed how many UFO sightings are totally mundane, like an alien land. He walks up to a guy, he exchanges a few words with him, he walks away. It's like he's totally nonchalant about the whole business. It's not like, "Hello, I come from 50 light years away. Who are you?" kind of thing, you know. He's totally casual about it, and also there's like a total lack of curiosity on their part in some ways. So one of the things that I wondered is, does it mean that you know we think they come from like 100 light years away, and therefore finding us is a great thing? When in fact they maybe lived here for the last 10 million years, they know us better than we know ourselves. They don't even need to talk to us because they know more about us than we know about ourselves.

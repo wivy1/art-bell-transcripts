@@ -52,7 +52,7 @@ Because we have been in a prophecy group for the last three years, receiving mes
 I see, but Nostradamus- If that was so-
 
 [00:06:41] Caller 2:  
-It's the Feast of the Holy Cross.
+And it's the Feast of the Holy Cross.
 
 [00:06:43] Art Bell:  
 Excuse me, sir. But if that was true, just out of curiosity, why would Nostradamus have not told us of this immense event since he was probably the greatest predictor of events in the world?
@@ -859,7 +859,13 @@ That's right.
 Yeah. Okay. A lot of stores have that.
 
 [00:34:46] Caller 14:  
-And I'm really disturbed about prices getting so far out of sight that people on Social Security, like me, for another six months. How in the world are we going to survive on a little - what little we get?
+And I'm really disturbed about prices getting so far out of sight that people on Social Security, like me-
+
+[00:34:55] Art Bell:  
+Mm-hmm.
+
+[00:34:56] Caller 14:  
+For another six months. How in the world are we going to survive on a little - what little we get?
 
 [00:35:02] Art Bell:  
 Well, again, I would say to you. Now it may well be that I'm out of the loop here, but I don't think so. Inflation rates right now are at all-time lows. Just about at all-time lows. I can remember when we had about a 21% inflation rate for a while. Now that was-
@@ -970,7 +976,13 @@ Oh well, let me put it this way: I had no evil intentions, but I must tell you, 
 Why?
 
 [00:47:59] James McMullen:  
-But that - well, I had one incident where this fellow wanted to be the person to kill the last panther, and he was an old hunter. This type of thing, you know.
+But that - well, I had one incident where this fellow wanted to be the person to kill the last panther, and he was an old hunter.
+
+[00:48:09] Art Bell:  
+Oh yeah.
+
+[00:48:11] James McMullen:  
+This type of thing, you know.
 
 [00:48:13] Art Bell:  
 Oh yeah.
@@ -1519,10 +1531,10 @@ And it sounded very close.
 I know, very close indeed. Those are the two Bigfoot sounds I have. I'm having people begging me to play the other one I played, and I'll try and get to it as the program moves forward.
 
 [01:43:14] James McMullen:  
-But out of curiosity, where do those sounds come from? I mean, what part of the, you know, what the world?
+But out of curiosity, where do those sounds come from? I mean, what part of the, part of the world?
 
-[01:43:20] Art Bell:  
-The first one I played? I'm sorry, I don't recall now. Linda Moulton Howe originally supplied it to me, and this one has been played for various animal experts who all seem to uniformly say they thought it was legit, the first one, not the second one.
+[01:43:19] Art Bell:  
+You know what? The first one I played? I'm sorry, I don't recall now. Linda Moulton Howe originally supplied it to me, and this one has been played for various animal experts who all seem to uniformly say they thought it was legit, the first one, not the second one.
 
 [01:43:38] James McMullen:  
 Oh, yeah.
@@ -1609,7 +1621,7 @@ Or he - yeah, or they might have picked up my scent, you know. And this place is
 Let me tell you how good technology is. We now have the photographs on the website. So if people go to my website and scroll down to the name James McMullen in the guest area, they will find two photographs. One that says "Photo Collage," and the other says "Bigfoot Cast." Now, photo collage shows, in fact, a couple of pictures of panthers. James, are these panthers that you found in Florida?
 
 [01:51:48] James McMullen:  
-Which ones are they? I'm trying to remember what I-
+Which ones are they? I'm trying to remember what I sent.
 
 [01:51:51] Art Bell:  
 Well, there's a picture of you in the center. There's a duck in the picture in the center. It looks like a duck.

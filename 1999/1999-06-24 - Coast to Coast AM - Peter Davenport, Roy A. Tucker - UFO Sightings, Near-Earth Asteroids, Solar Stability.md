@@ -1340,8 +1340,8 @@ Now, there's not a whole lot of support for human beings learning from history.
 [01:28:17] Roy A. Tucker:  
 Yeah, yeah, I guess that's quite true.
 
-[01:28:25] Art Bell:  
-You also, before I go on, I was kind to the name of your observatory. You-
+[01:28:22] Art Bell:  
+Mm. You also, before I go on, I was kind to the name of your observatory. You-
 
 [01:28:33] Roy A. Tucker:  
 Oh yeah.

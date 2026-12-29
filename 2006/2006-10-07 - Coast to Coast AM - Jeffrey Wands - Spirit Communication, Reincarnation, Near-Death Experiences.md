@@ -404,10 +404,10 @@ There you go. At least you have a new use for that maid's den now.
 Well, you've got a good point. Actually, it's Airyn's office that will be sacrificed and become a baby's room. But what might eventually happen if we remain here is that the maid's room will be filled with a maid.
 
 [00:39:57] Caller 8:  
-Ah, there you go.
+Aha, there you go. Now that'll give you a little free time...
 
 [00:39:59] Art Bell:  
-Now that'll give you some idea. Give you some idea of how inexpensive it is. A full-time live-in maid here is $30 or $40 American dollars a month.
+Give you some idea. Give you some idea of how inexpensive it is. A full-time live-in maid here is $30 or $40 American dollars a month.
 
 [00:40:08] Caller 8:  
 Oh God! Wow, that's makes. You know what? I think you've done so much on the radio. I think there's going to be a major exodus from this country to move to where you're at because the standard of living is so much better there.
@@ -1119,13 +1119,13 @@ I the experiences I've had where I've sat with people, they've come through righ
 No, no, no, no, I don't
 
 [01:46:37] Jeffrey Wands:  
-Commit suicide. So
+You know, encourage suicide. So
 
 [01:46:38] Art Bell:  
 No, of course not. I just, in other words, you're saying those people cross in much
 
 [01:46:43] Jeffrey Wands:  
-Absolutely. You know, they get across. They get settled. They understand cognitively in a way what they've done, why they've done it.
+They get across, absolutely. You know, they get across. They get settled. They understand cognitively in a way what they've done, why they've done it.
 
 [01:46:52] Art Bell:  
 Is there some sort of karmic price to pay for that?

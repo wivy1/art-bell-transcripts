@@ -108,7 +108,13 @@ Right.
 I kept- I went and got binoculars. Did a lot of visual scanning. Just, there was nothing.
 
 [00:05:24] Linda Moulton Howe (recording):  
-Well, is either of your children there that I could talk? Hello. What, what is your name?
+Well, is either of your children there that I could talk?
+
+[00:05:27] Unknown Speaker 1 (recording):  
+Yes.
+
+[00:05:30] Linda Moulton Howe (recording):  
+Hello? What, what is your name?
 
 [00:05:33] Daniel (recording):  
 Daniel.
@@ -155,8 +161,8 @@ Well, what, what were you thinking at that point, seeing two helicopters having 
 [00:06:24] Daniel (recording):  
 I was thinking that, "Yeesh, wonder if- what next, disappearing bicycles?"
 
-[00:06:34] Linda Moulton Howe (recording):  
-Did it scare you?
+[00:06:38] Linda Moulton Howe (recording):  
+So did it scare you?
 
 [00:06:40] Daniel (recording):  
 No. Surprised me though.
@@ -165,10 +171,10 @@ No. Surprised me though.
 Wow!
 
 [00:06:45] Linda Moulton Howe:  
-Interesting.
+What's interesting, Art, is-
 
-[00:06:45] Art Bell:  
-Artist. Wow, Linda, that really was something.
+[00:06:46] Art Bell:  
+Wow, Linda, that really was something.
 
 [00:06:48] Linda Moulton Howe:  
 I know because this is a family in Denver, right out in their yard, who all of them see two large black helicopters simply blink out right in front of them. And what I think also is interesting is that they all agreed that simultaneously the loud sound would pop out immediately. And I wonder? Question mark Is this U.S. military technology or is this some sort of alien device in disguise?
@@ -257,10 +263,10 @@ I am indeed. It is the most astonishing job I've ever had. We do two things esse
 
 One, we collect data. We essentially provide a place for people who have seen UFOs or potential UFOs. We give them a place to call because we know from experience, a long period of experience now, that when people try to call the FAA or when they try to call the FBI or any government agency, those agencies may pass them off to us, but they express no interest whatsoever in the phenomenon. People are completely in the dark, and it seems a shame.
 
-It makes me very suspicious. Why our federal government is not ostensibly not paying any attention to this phenomenon? Because if I can collect the mound of data with one telephone line in six months that I am looking at before me, tape-recorded calls, a thick stack of written reports from credible people, from police officers, from Air Force officers, from pilots, from the FAA, air traffic controllers. If I can do it with one telephone line, our government must know about this phenomenon.
+It makes me very suspicious. Why our federal government is not ostensibly not paying any attention to this phenomenon? Because if I can collect the mound of data with one telephone line in six months that I am looking at before me, tape-recorded calls, a thick stack of written reports from credible people, from police officers, from Air Force officers, from pilots, from the FAA, air traffic controllers. If I can do it with one telephone line, our government must know about this phenomenon. In fact-
 
 [00:17:14] Art Bell:  
-Well, that's a very good question, Dave. Do they come to you at all? In other words, since you are the reporting center and since they refer telephone calls to you, do they come to you at any point?
+Well, that's a very good question, Dave. Do they, um, do they come to you at all? In other words, since you are the reporting center and since they refer telephone calls to you, do they come to you at any point?
 
 [00:17:27] Peter Davenport:  
 They do. It's very interesting. I have to tip my hat, for example, to the real pros we have in the FAA. They've been a delight to work with. They have been very helpful. Almost invariably, when somebody calls them, if they know about us, and most FAA facilities, it turns out, do know about us, they will direct the party to us, and we will take the report. In that respect, they are very cooperative and they are very professional.
@@ -536,10 +542,22 @@ Let me play the 10-second excerpt of what we heard. Here it comes.
 All right.
 
 [00:35:41] Unknown Speaker 3 (recording):  
-What is it? It's just like looking. Did you hear that?
+What is it? It's just like looking-
 
-[00:35:46] Unknown Speaker 4 (recording):  
-Yeah, I did. I keep doing that, and I'm not doing that for my own.
+[00:35:45] Unknown Speaker 4 (recording):  
+See? Did you hear that?
+
+[00:35:46] Unknown Speaker 3 (recording):  
+Yeah, I did.
+
+[00:35:47] Unknown Speaker 4 (recording):  
+That keeps doing that.
+
+[00:35:49] Unknown Speaker 3 (recording):  
+Uh-huh.
+
+[00:35:50] Unknown Speaker 4 (recording):  
+And I'm not doing that from my phone.
 
 [00:35:54] Peter Davenport:  
 Again, the 22nd of December, Art. And you may not be aware of it, but those same beeps were heard over your radio station on the 8th of January when you had Stanton Friedman on as a guest. Are you aware of that?
@@ -1500,10 +1518,13 @@ I've always liked the Flying Saucer Review. I don't know if it's still published
 
 There are a lot of good publications, but what I prefer to read is the older books out of the '30s, '40s, and '50s, and some of the old newspaper articles. I've got about a half a dozen very interesting newspaper articles that go back 100 years, and those are the things that I find to be tremendously interesting. The UFO phenomenon has not changed in the 20th century from what it was or has been in the past, in my opinion.
 
-But there are a great many good publications. CUFOS. I forgot to mention them. An excellent organization. I just got a call from Mark Rodeghier, who's the head of it. He and I are going to be in touch here soon. They have an excellent publication, very factual. Their organization is excellent. MUFON has some good ones too. I recommend people look into becoming members of MUFON, which is based in Texas. There are a lot of good sources.
+But there are a great many good publications. CUFOS. I forgot to mention them. An excellent organization. I just got a call from Mark Rodeghier, who's the head of it. He and I are going to be in touch here soon. They have an excellent publication, very factual. Their organization is excellent. MUFON has some good ones too. I recommend people look into becoming members of MUFON, which is based in Texas.
 
 [01:37:50] Art Bell:  
 All right.
+
+[01:37:50] Peter Davenport:  
+There are a lot of good sources.
 
 [01:37:51] Art Bell:  
 All right, here's a good question for you. With all of these increasing numbers of sightings, with all of the media attention, is there some sort of critical mass point, do you suppose, where there'll be a general realization that all of this actually is going on? A critical mass.

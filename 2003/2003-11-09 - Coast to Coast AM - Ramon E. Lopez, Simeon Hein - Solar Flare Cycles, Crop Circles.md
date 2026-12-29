@@ -1677,10 +1677,10 @@ And some of them don't.
 All right.
 
 [02:05:10] Simeon Hein:  
-We don't know.
+Well, we don't know.
 
 [02:05:11] Art Bell:  
-We don't know.
+We don't know?
 
 [02:05:12] Simeon Hein:  
 No, we don't know. The one we made in Kansas, that I referred to before, was about 12 feet across. It took us about five minutes. All of the slides that we took of that had these weird light patterns going across them. None of the other slides in the camera were affected. It wasn't something that affected the whole roll of film. Only the pictures of the crop formation. Again, the pictures are on the Opening Minds website. People can take a look. It's an expensive F3 Nikon camera that does not leak light.

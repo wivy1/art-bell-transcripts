@@ -576,7 +576,7 @@ We can estimate that, by the way, because we know how many ultracentrifuges and 
 Well, the Russians have actually made a statement with regard to Y2K. They have so little money, their way of handling it - this really is official - is they have decided to, quote, "wait and see what happens," end quote.
 
 [00:56:06] Michio Kaku:  
-That's assuring.
+That, that's assuring, isn't it?
 
 [00:56:08] Art Bell:  
 Wait and see what happens.
@@ -773,11 +773,8 @@ And all of this is going to occur as people are probably celebrating, bringing i
 [01:10:04] Michio Kaku:  
 That's right. So hold your hats.
 
-[01:10:07] Art Bell:  
-And-
-
 [01:10:09] Michio Kaku:  
-Again, this is a totally self-inflicted problem. You know, it's just money. That's all. But people pass the buck. You know, they said it's not going to happen during my watch. Why should I worry about this? You know, when I was in high school programming computers at Stanford University, I knew about the problem. We talked about the problem.
+And, again, this is a totally self-inflicted problem. You know, it's just money. That's all. But people pass the buck. You know, they said it's not going to happen during my watch. Why should I worry about this? You know, when I was in high school programming computers at Stanford University, I knew about the problem. We talked about the problem.
 
 [01:10:26] Art Bell:  
 You did?
@@ -843,7 +840,7 @@ Yeah, but you see, by 2050, 2050, if Moore's Law were to hold, which it won't, b
 Probably then-
 
 [01:15:23] Michio Kaku:  
-Computes on molecules.
+Our brain computes on molecules.
 
 [01:15:24] Art Bell:  
 Some sort of biological creation.
@@ -1013,7 +1010,13 @@ At around 11 billion.
 11?
 
 [01:31:08] Michio Kaku:  
-Double the current population. And the reason for that is that the world's greatest contraceptive is prosperity. As soon as nations become prosperous, peasants no longer want to have 12 children, of which six die in childbirth.
+Double the current population.
+
+[01:31:10] Art Bell:  
+Mmm.
+
+[01:31:10] Michio Kaku:  
+And the reason for that is that the world's greatest contraceptive is prosperity. As soon as nations become prosperous, peasants no longer want to have 12 children, of which six die in childbirth.
 
 [01:31:23] Art Bell:  
 Yes.
@@ -1643,10 +1646,16 @@ The only problem - I interviewed Seth Shostak from SETI.
 That's right.
 
 [02:14:46] Art Bell:  
-And he admits that a spread spectrum signal would be far more efficient. Far superior. However, decoding that, if you meant for someone to decode it, would be nigh on to impossible, unless you had the key. Now that's-
+And he admits that a spread spectrum signal would be far more efficient. Far superior. However, decoding that, if you meant for someone to decode it, would be nigh on to impossible, unless you had the key.
 
 [02:15:03] Michio Kaku:  
-The whole point.
+Yeah.
+
+[02:15:03] Art Bell:  
+Now, now-
+
+[02:15:03] Michio Kaku:  
+That's the whole point.
 
 [02:15:04] Art Bell:  
 That might require a discrete signal of some sort to give you the key.
@@ -1681,10 +1690,10 @@ Yes, sir.
 I would just like to maybe recite a few lines of physics poetry, if possible. Zero-point energy, power infinity, vision beyond vision, cold fusion, no illusion. Mission control, we're entering the wormhole. My mind feeling swole, I'm losing control of my soul. Traveling at a blurred pace, penetrating curved space. Melt the polar caps of Mars, and the Wolf of U.N.O. Atmosphere forms. We travel in swarms, storms of antimatter-powered anti-gravity. Antimatter bursts different than Earth. From asteroids in the passing voids.
 
 [02:21:56] Art Bell:  
-All right, sir.
+All right, sir. Why-
 
-[02:21:56] Caller 1 (Brandon):  
-Why?
+[02:21:57] Caller 1 (Brandon):  
+Um-
 
 [02:21:57] Art Bell:  
 Why have you recited that?

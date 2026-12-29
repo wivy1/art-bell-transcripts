@@ -844,10 +844,10 @@ So, in other words, you're being you're being punished?
 Yes, I am.
 
 [00:59:20] Art Bell:  
-Well, I don't think I like the idea that some other planetary system in another dimension is throwing its foul criminals into our dimension. No offense, I hope. Well,
+Well, I don't think I like the idea that some other planetary system in another dimension is throwing its foul criminals into our dimension. No offense, I hope.
 
 [00:59:34] Caller 10:  
-You see, that's the thing. Like I said, I was framed.
+Well, you see, that's the thing. Like I said, I was framed, so-
 
 [00:59:37] Art Bell:  
 Framed.
@@ -1029,7 +1029,13 @@ That's disgusting.
 I was wondering maybe we could get some action figures going at the Republican National Convention that maybe had Bill Clinton able to drop his pants or something. I don't know.
 
 [01:08:01] Art Bell:  
-Where is it you're calling from? With these insights, I pardon me.
+Where is it you're calling from? With these-
+
+[01:08:03] Caller 14:  
+Scott City.
+
+[01:08:03] Art Bell:  
+-insights, I- pardon me?
 
 [01:08:05] Caller 14:  
 Scott City, Missouri.

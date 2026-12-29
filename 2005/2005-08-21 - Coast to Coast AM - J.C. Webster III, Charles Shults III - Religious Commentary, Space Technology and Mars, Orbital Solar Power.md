@@ -1709,7 +1709,13 @@ And so, as you start extending the cable, one length of cable would go downward 
 Ah.
 
 [01:00:17] Charles Shults III:  
-So between the two, the tensions would remain equal, and it would not move.
+So between the two, the tensions would remain equal,
+
+[01:00:22] Art Bell:  
+Uh-huh.
+
+[01:00:22] Charles Shults III:  
+And it would not move.
 
 [01:00:25] Art Bell:  
 Okay, a counterweight in space, but in space, things don't have weight as we understand it. So you're just talking mass.
@@ -2384,7 +2390,7 @@ Really?
 Yes, and you know it's interesting because the State Department has been looking at whether technology transfer would be involved in, let's say, the orbital power concepts. And different parts of the government are probably looking at some of this information and some of the other things that I'm doing, and it's all public knowledge. And I don't know exactly what they're putting together, but obviously everything they need they can find right there. I mean, the fossils are there, the information on what I'm working on is there, and I hope they find everything they want. And I hope even more clearly. And I'm telling them, call me. I'll tell you anything you want to know.
 
 [01:35:25] Art Bell:  
-A little chuckle in your voice.
+A little chuckle in your voice. All right.
 
 [01:35:30] Charles Shults III:  
 Oh, and the water issue. I didn't want to sidestep that.

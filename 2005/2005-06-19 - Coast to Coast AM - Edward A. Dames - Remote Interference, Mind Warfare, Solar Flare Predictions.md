@@ -61,7 +61,13 @@ Hybrids.
 Hybrids, human and other species, aliens.
 
 [00:16:22] Art Bell:  
-Oh, oh, that's bigger than the black helicopter. Yeah. How do you know they were hybrids as opposed to just you know odd humans?
+Oh, oh, that's bigger than the black helicopter.
+
+[00:16:25] Caller 1 (Matt):  
+Yeah.
+
+[00:16:27] Art Bell:  
+How do you know they were hybrids as opposed to just you know odd humans?
 
 [00:16:31] Caller 1 (Matt):  
 Well, I think it's on your website. They showed the pictures of the old skulls, where the back of the head, the occipital area, comes out like 4 or 5 inches beyond the neck, and it's almost conical as opposed to being rounded.
@@ -121,7 +127,13 @@ Yes, sir.
 The reason I'm calling you tonight was about the earthquakes and stuff. It's all been going on.
 
 [00:18:10] Art Bell:  
-You beginning to feel something? I mean, we're getting news of like two or three a day. Yeah. It starts to feel weird, like you know, oh man, something's coming.
+You beginning to feel something? I mean, we're getting news of like two or three a day.
+
+[00:18:15] Caller 2 (Wade):  
+Yeah.
+
+[00:18:15] Art Bell:  
+It starts to feel weird, like you know, oh man, something's coming.
 
 [00:18:19] Caller 2 (Wade):  
 Well, you know, yeah, I am. Probably all the times I've talked to you or George over 30 years, it's probably the first call that's actually gave me some trepidation because of what I believe is coming very, very soon, possibly in the next two to three days. Right? I believe we're on the verge of having multiple cataclysms, both natural and man-made, throughout the world.

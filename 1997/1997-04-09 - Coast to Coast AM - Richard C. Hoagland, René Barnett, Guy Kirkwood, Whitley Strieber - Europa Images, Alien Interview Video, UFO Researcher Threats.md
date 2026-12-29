@@ -532,10 +532,10 @@ Hands on,
 Hands on, extremely straightforward, and very smart. Actually, quite brilliant, even. An interesting man to talk to because he's constantly coming up with these surprising statements that are real synthesis type statements that sort of take you aback a little bit.
 
 [00:33:36] Art Bell:  
-Well, he struck me as a very straightforward kind of guy. Yeah,
+Well, he struck me as a very straightforward kind of guy.
 
 [00:33:39] Whitley Strieber:  
-Exactly.
+Yeah, yeah, exactly. Exactly.
 
 [00:33:40] Art Bell:  
 And I, by the way, I briefly discussed with him the Alien autopsy film, and he said, "You know, Art, I'm one of the few remaining true believers." He thinks the Alien Autopsy film, and he'd be glad to come on the show and talk about it, is absolutely genuine. Well,

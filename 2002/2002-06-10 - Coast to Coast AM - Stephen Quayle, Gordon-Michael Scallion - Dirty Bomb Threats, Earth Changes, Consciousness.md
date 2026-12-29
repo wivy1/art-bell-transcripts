@@ -89,7 +89,7 @@ Probably, you're looking at a million.
 Million dollars?
 
 [00:09:39] Stephen Quayle:  
-Yep, five million will buy you five to ten. Will buy you a fissionable weapon. So you're probably looking at about a million bucks.
+Yep, five million will buy you- five to ten will buy you a fissionable weapon. So you're probably looking at about a million bucks.
 
 [00:09:46] Art Bell:  
 Oh my God, five to ten million for one that will detonate as a nuke.
@@ -821,10 +821,10 @@ I'm back, and so I know it's now, you know, 11:30 or 11:35 or something like tha
 That's right.
 
 [01:11:19] Gordon-Michael Scallion:  
-And I look around and everything is back to normal. And I take a deep breath and I go, "Wow, what a trip this is!" You know, I've got to find out what's in these IV bottles. And so I started writing down everything that I could remember about the experience. You know, when it started, what I saw, and there was so much that it was I knew would be impossible. But I knew I just had a sense that in the morning, you know, after I went my tests, that there was someone who was going to walk in and they were going to say to me, "You've got to go see this doctor," and that doctor was going to be a shrink. You know, I just had that feeling that that's the way this was going to go, and that perhaps was the worst scenario for me, because if it had been something else, like you know an infected, you know, throat, the esophagus, something technical, we can do antibiotics, we can do something to fix it. But if it's in your brain,
+And I look around and everything is back to normal. And I take a deep breath and I go, "Wow, what a trip this is!" You know, I've got to find out what's in these IV bottles. And so I started writing down everything that I could remember about the experience. You know, when it started, what I saw, and there was so much that it was I knew would be impossible. But I knew I just had a sense that in the morning, you know, after I went my tests, that there was someone who was going to walk in and they were going to say to me, "You've got to go see this doctor," and that doctor was going to be a shrink. You know, I just had that feeling that that's the way this was going to go, and that perhaps was the worst scenario for me, because if it had been something else, like you know an infected, you know, throat, the esophagus, something technical, we can do antibiotics, we can do something to fix it. But if it's in your- in your brain, it's not an easy fix.
 
 [01:12:16] Art Bell:  
-Yeah. By now, after these visions, you're going to really probably be locked in on the brain thing.
+Yeah. By now, after these- after these visions, you're going to really probably be locked in on the brain thing.
 
 [01:12:23] Gordon-Michael Scallion:  
 And I'm stuck there, and next thing I know is I just kind of drift off, and the next thing I know is I hear the curtains being drawn in the room and the nurses in the room, and she comes over to me and she says good morning and she looks at my chart and she says good morning, Mr. Scallion, how are you feeling today? And then she looks down. She says, "Oh, I guess you can't tell me." And she says, "Are you all right?" And I answer her. I say, "Yeah, I feel a lot better." And she says, "Wow!" She says, "You can speak?" And I said, "Yeah." I just I said, "But let me ask you a question." You know, and I wasn't, you know, I wasn't like excited that I could speak. It was like it wasn't a big deal that I could speak again in my mind at the time. But what was a big deal was to ask her what was in the IVs.
@@ -1364,7 +1364,7 @@ All right, hold that thought. We'll be right back. I'm Art Bell, and this, of co
 Very rare appearance by Gordon-Michael Scallion. He's not here frequently, and he'll be right back.
 
 [02:31:04] Art Bell:  
-Once again, here is Gordon-Michael Scallion. Gordon, do you see this change occurring in children? Don't you that we have children that are beginning to be different?
+Once again, here is Gordon-Michael Scallion. Gordon, do you- do you see- you see this change occurring in children, don't you? That- that we have children that are beginning to be different?
 
 [02:31:18] Gordon-Michael Scallion:  
 I think you know. I talk to parents constantly. We have a very large audience at our institute, and so I get lot of feedback from parents, and you know back in the '80s I wrote a paper called Children of the Blue Ray, and then when I wrote my book I included that paper in the book as a chapter, and it basically described what I saw coming in the '90s in a larger way, that as new children were being born as children incarnated into the world, that there would be some very distinguishable differences from them, and it wouldn't be isolated to a particular country, but it would be a global thing, and it would occur in small numbers in the beginning, and then they would be larger numbers. And what these children were, were the forerunners of a new race of consciousness. If we were to, the difference I would say is that you know, it's like the difference from to Homo sapien from a previous species, not so much physically though there will be physical differences, but not that dramatic. But a whole new race of people, and it begins with the children, and they would have certain characteristics that we could identify them. One of the characteristics was that these children would almost become teachers of their parents, so they would not necessarily be born into a new age or a new awareness family, though it would be common that that would occur as well. But they would also be born into families that were having difficult times, and these children would actually be a form of a teacher. They would just intuitively know what to eat too. They would tend to eat more vegetables than meat, and it would be at an early age, so it wouldn't be because they had developed a consciousness, at least an aware consciousness of humanity towards animals. For example, it was just that they would be drawn to certain foods, be very specific, and certain colored foods. They would almost intuitively know things, and by the time that they were two or three years old, they would easily grasp languages, and they would have at least a partial, initially recall of. It started off as stories where they would tell their parents these stories of someone else, but it really was they were recalling their some of their previous incarnations, and they could accurately describe it and talk about it. Highly highly telepathic as well.
@@ -1490,7 +1490,13 @@ Okay.
 But that would be something that they could do.
 
 [02:44:41] Art Bell:  
-All right. Everybody's going to ask for that number again. Area code 603-256-6520. Bankers' hours times, East Coast. East of the Rockies, you're on the air with Gordon-Michael Scallion. Hello. Hello. Hello. East Coast, you're on the air.
+All right. Everybody's going to ask for that number again. Area code 603-256-6520. Bankers' hours times, East Coast. East of the Rockies, you're on the air with Gordon-Michael Scallion. Hello. Hello?
+
+[02:44:57] Caller 2:  
+Hello.
+
+[02:44:58] Art Bell:  
+East Coast, you're on the air.
 
 [02:44:59] Caller 2:  
 Yes. Can you hear me?

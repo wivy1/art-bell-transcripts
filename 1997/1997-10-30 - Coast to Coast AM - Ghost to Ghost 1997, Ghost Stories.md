@@ -662,7 +662,7 @@ Well, it's scary. And you know, I thought it was my imagination or an animal, bu
 What did you see?
 
 [01:21:05] Caller 7 (Terry):  
-It was like a-it's like a flash. I mean, it wasn't like it stood still for me to really see it. It's just you see an outline of a person. It's like in gray and white. I could tell it was.
+It was like a-it's like a flash. I mean, it wasn't like it stood still for me to really see it. It's just you see an outline of a person. It's like in gray and white. I could tell it was a man.
 
 [01:21:19] Art Bell:  
 Now, how can you? I really have to ask people this, and I suppose there's, you know, a practical side, but how can you stay in any place after you've seen something like this?
@@ -2610,13 +2610,13 @@ I know. All right.
 Yeah, I know.
 
 [04:47:56] Art Bell:  
-I know. I'll be waving at my relatives. Be with a cigarette in my hand. I'm here.
+I know. I'll be waving at my relatives. I'll be with a cigarette in my hand. I'm here. I'm here. I'm here. All right. Thank you.
 
-[04:48:01] Caller 30:  
-I'm here. I'm here.
+[04:48:04] Caller 30:  
+All right. Thank you.
 
-[04:48:03] Art Bell:  
-All right. Thank you. All right. Take care. That bothers me. That. And I've heard so many stories like that. People who don't seem to understand that they've died. It doesn't seem to have registered on them that they've died. Consider how frantic you would be. You're dead, but you don't know it. You're translucent and cannot be seen except perhaps by a few, emergency medical workers, doctors, nurses. And I wonder if you finally get to disappear when you realize you're dead. Wildcard line, you're on the air. Hello.
+[04:48:05] Art Bell:  
+Take care. That bothers me. That. And I've heard so many stories like that. People who don't seem to understand that they've died. It doesn't seem to have registered on them that they've died. Consider how frantic you would be. You're dead, but you don't know it. You're translucent and cannot be seen except perhaps by a few, emergency medical workers, doctors, nurses. And I wonder if you finally get to disappear when you realize you're dead. Wildcard line, you're on the air. Hello.
 
 [04:48:53] Caller 31 (Helen):  
 Hello, Art.

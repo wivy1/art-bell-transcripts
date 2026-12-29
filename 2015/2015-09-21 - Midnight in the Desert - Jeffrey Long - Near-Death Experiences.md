@@ -797,7 +797,7 @@ Okay, well I'll be glad to address that, Art. After studying over 4,000 near-dea
 Well, see if it doesn't haunt you. It does me.
 
 [01:51:16] Jeffrey Long:  
-Yeah, it's-
+Yeah, yeah, it's- uh-huh.
 
 [01:51:19] Art Bell:  
 Laneville, Texas. You're on the air. Hi.
@@ -808,8 +808,11 @@ Hey, Art and Doctor Long. You have posted. I'm one of your one of our. Well, act
 [01:51:54] Art Bell:  
 Did he have an NDE?
 
+[01:51:55] Caller 7:  
+I was wondering-
+
 [01:51:55] Jeffrey Long:  
-Appreciate you.
+Yeah, appreciate you.
 
 [01:51:57] Caller 7:  
 Yes, he did. He was out for quite a long time, and I gave him up as dead, and he I screamed, I laid him down the ground and just screamed with every bit of my soul, and he jolted and came back to life, and then six weeks later, he was only six years old. He told me that the whole story of when he was out and how I was giving him mouth to mouth, and the tractor that came by and the guy that stopped, and you know the whole story, and he was just six years old. He said, "Mama, I was up in up above you, looking down at you, giving me mouth to mouth."
@@ -1092,10 +1095,16 @@ Thank you, my friend, and your website again?
 Yeah, NDERF dot org.
 
 [02:16:47] Art Bell:  
-All right. Be safe, and thank you for the wonderful interview, Doctor. Good night.
+All right.
+
+[02:16:47] Jeffrey Long:  
+Thank you.
+
+[02:16:48] Art Bell:  
+Be safe, and thank you for the wonderful interview, Doctor. Good night.
 
 [02:16:53] Jeffrey Long:  
-Yeah, good night, Art. Magical journey.
+Yeah, good night, Art.
 
 [02:16:57] Art Bell:  
 A magical journey is right. Absolutely right. So, everybody, have a good night. We'll see you tomorrow evening, about same time, same channel, and all that. Until then, good night.

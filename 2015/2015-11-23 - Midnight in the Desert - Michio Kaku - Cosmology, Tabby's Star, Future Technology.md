@@ -74,7 +74,7 @@ Yes. When we physicists look out of space for intelligent life forms, we don't l
 Well,
 
 [00:13:01] Michio Kaku:  
-We're about a hundred years.
+But we're about a hundred years-
 
 [00:13:02] Art Bell:  
 I was going to ask, could we be possibly like a 0.5 or 0.6 or something?
@@ -433,7 +433,7 @@ And the ending, everyone's puzzling about the ending.
 Me too.
 
 [00:49:59] Michio Kaku:  
-Dante is hovering. That's string theory, basically. They end on what I do for a living. I work on string theory for a living. That's my day job. And he was like hovering. Remember that last scene where he's hovering, hovering over the past? That's like you hovering over a tea garden, a pond where you see the fish. The fish in a Japanese tea garden can swim in two dimensions. They are two-dimensional creatures. They can go forward, backward, left, and right. But the concept of up, up into hyperspace, up into the third dimension, makes no sense to a fish living in a pond. But you live in hyperspace. You live in the third dimension. You live in the world of up. Looking down on the fish, you see the fish in its entirety. That's what Matthew McConaughey was doing. He was floating in a higher dimension, and of course, Hollywood has to find some way of visually representing that. So they had him floating. They had him floating in that strange cubical structure.
+McConaughey is hovering. That's string theory, basically. They end on what I do for a living. I work on string theory for a living. That's my day job. And he was like hovering. Remember that last scene where he's hovering, hovering over the past? That's like you hovering over a tea garden, a pond where you see the fish. The fish in a Japanese tea garden can swim in two dimensions. They are two-dimensional creatures. They can go forward, backward, left, and right. But the concept of up, up into hyperspace, up into the third dimension, makes no sense to a fish living in a pond. But you live in hyperspace. You live in the third dimension. You live in the world of up. Looking down on the fish, you see the fish in its entirety. That's what Matthew McConaughey was doing. He was floating in a higher dimension, and of course, Hollywood has to find some way of visually representing that. So they had him floating. They had him floating in that strange cubical structure.
 
 [00:50:57] Art Bell:  
 Right.
@@ -900,7 +900,7 @@ Talk shows to do.
 Talk shows to do, right?
 
 [01:59:01] Art Bell:  
-All right, Chris on-
+That's right. All right, Chris on-
 
 [01:59:02] Michio Kaku:  
 Talk in the morning.
@@ -924,10 +924,16 @@ Right.
 One of the greatest recruitment factors for this group and many others is the almost hopeless political and economic situation that they find themselves in, and the traumas that many of these people have experienced. All of which has been blamed on the West. So, my question to you is: What changes do you think could be made to convince these people that the next 100 years will be significantly different and significantly better for them and for their families than the past 60 years have been?
 
 [01:59:46] Art Bell:  
-Pretty good. Thank you very much.
+Pretty good question.
+
+[01:59:46] Caller 5 (Chris):  
+Thank you very much.
+
+[01:59:47] Art Bell:  
+You're welcome.
 
 [01:59:47] Caller 5 (Chris):  
-You're welcome. My answer off the air and happy Thanksgiving.
+I'll take my answer off the air and happy Thanksgiving.
 
 [01:59:49] Art Bell:  
 Right. Thank you. Actually, it is a good question. I don't know the answer, Professor.

@@ -887,7 +887,7 @@ Well, I'm going to address that in my next book. I have a chapter on that. I hav
 All right.
 
 [01:27:34] Carol Bowman:  
-So you can do with what- that as you will.
+So you can do with what- that as you will, but-
 
 [01:27:37] Art Bell:  
 Sure. Sure. Sure. Maybe we have free will. Maybe we always have free will, or I don't know. Anyway.
@@ -1825,6 +1825,9 @@ Oh, okay. Well, I was talking about having a twin brother and dying, and then th
 [02:38:25] Carol Bowman:  
 Mm-hmm.
 
+[02:38:25] Caller 8 (Cece):  
+And-
+
 [02:38:25] Art Bell:  
 Oh, you were on earlier, weren't you?
 
@@ -1930,8 +1933,11 @@ Okay. Well, real quickly, Carol, have you- when you- through your research, have
 [02:44:24] Carol Bowman:  
 Well, I wouldn't hear about those cases because they would never get as far as me.
 
-[02:44:28] Caller 13:  
-Sure. Okay. Well, anyhow, my story, real quickly here. A friend of mine, about 10 years ago, her daughter was in the back seat of my car. We got stuck in some construction right outside of our town, and there's a cemetery over there that's like a turn of a century. There can't be more than maybe 100 graves in there. And she just nonchalantly looked out the window while she was playing with her dolls, and she says, "Johnny lives there now." And we just kind of looked at her kind of strangely, and we asked her what- you know, to repeat it, and she said, "Johnny lives there now." Well, her mom asked her, "Well, who's Johnny?" She said, "It's my daughter's father." And she got a little bewildered about it. She asked her. She says, "Well, what's your daughter's name?" And you know, we thought she was talking about her baby dolls. And she turns around. She says, "Well, her name's Kelly Bailey," and she goes back to playing with her baby dolls, and she's only five years old. Well, it was kind of weird, and then next day we went walking around the cemetery because I was kind of curious about the age of the headstones and stuff out there.
+[02:44:29] Art Bell:  
+Sure.
+
+[02:44:30] Caller 13:  
+Okay. Well, anyhow, my, my story, real quickly here. A friend of mine, about 10 years ago, her daughter was in the back seat of my car. We got stuck in some construction right outside of our town, and there's a cemetery over there that's like a turn of a century. There can't be more than maybe 100 graves in there. And she just nonchalantly looked out the window while she was playing with her dolls, and she says, "Johnny lives there now." And we just kind of looked at her kind of strangely, and we asked her what- you know, to repeat it, and she said, "Johnny lives there now." Well, her mom asked her, "Well, who's Johnny?" She said, "It's my daughter's father." And she got a little bewildered about it. She asked her. She says, "Well, what's your daughter's name?" And you know, we thought she was talking about her baby dolls. And she turns around. She says, "Well, her name's Kelly Bailey," and she goes back to playing with her baby dolls, and she's only five years old. Well, it was kind of weird, and then next day we went walking around the cemetery because I was kind of curious about the age of the headstones and stuff out there.
 
 [02:45:41] Art Bell:  
 Very quickly.

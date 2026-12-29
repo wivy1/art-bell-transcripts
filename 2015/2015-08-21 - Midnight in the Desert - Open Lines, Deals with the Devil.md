@@ -988,10 +988,16 @@ And I will tell you that there's been a lot of I've paid for the last 18 years. 
 Deals.
 
 [00:48:17] Caller 12:  
-Pacts.
+Pacts-
 
 [00:48:17] Art Bell:  
-Yeah. Yep. Well, you know, in that case, I mean, it really, even though you didn't specifically make the deal with God in that situation, I'd sort of give you the benefit of the doubt. So you're probably all right. But you did specify anybody, huh?
+Yeah.
+
+[00:48:17] Caller 12:  
+With-
+
+[00:48:18] Art Bell:  
+Yep. Well, you know, in that case, I mean, it really, even though you didn't specifically make the deal with God in that situation, I'd sort of give you the benefit of the doubt. So you're probably all right. But you did specify anybody, huh?
 
 [00:48:37] Caller 12:  
 Yeah, I didn't. I'm sure you've not been in that situation exactly. But
@@ -1669,10 +1675,10 @@ It's a- it's really good. Came out like maybe three years ago or so.
 Right. Don't. I really don't think I've seen it, and I thought I've seen every time travel movie that was ever out there. Apparently, not.
 
 [01:06:55] Caller 17 (Jason):  
-It's a. It's really good. It's not you know super sci-fi. It's more like a. It's romantic movie and tells a good story and everything too. So real, real, real good movie. Right.
+It's a. It's really good. It's not you know super sci-fi. It's more like a. It's romantic movie and tells a good story and everything too. So real, real, real good movie.
 
 [01:07:08] Art Bell:  
-Well, there was also another romantic one called Somewhere in Time. You know about that, right?
+Right. Well, there was also another romantic one called Somewhere in Time. You know about that, right?
 
 [01:07:12] Caller 17 (Jason):  
 Yes.
@@ -2291,7 +2297,13 @@ Boss wanted me to train her.
 Train her?
 
 [01:32:42] Caller 26:  
-She started asking, Well, on the equipment, on the computer, we worked in the semiconductors.
+She started asking, Well, on the equipment, on the computer-
+
+[01:32:47] Art Bell:  
+Oh, well-
+
+[01:32:47] Caller 26:  
+We worked in the semiconductors.
 
 [01:32:49] Art Bell:  
 I understand. Yes.

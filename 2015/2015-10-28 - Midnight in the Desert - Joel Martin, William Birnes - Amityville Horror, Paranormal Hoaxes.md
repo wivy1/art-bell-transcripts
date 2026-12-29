@@ -290,7 +290,7 @@ And so he was sentenced to six lifetimes, and he's still in prison. Yeah, and he
 Did DeFeo actually claim external influence in his deeds? I mean, it wouldn't be hard to imagine that even mental illness could bring that on.
 
 [00:30:58] Joel Martin:  
-That's it's a very good question, and the answer is no. You would think he would.
+That's good. It's a very good question, and the answer is no. You would think he would.
 
 [00:31:04] Art Bell:  
 You would think.
@@ -896,13 +896,19 @@ Yes, well, he had a rather regular platform with me, and he was very, very outsp
 That's right. I met him and I interviewed him, but nowhere near to the extent you did. I don't even pretend to.
 
 [01:06:40] Art Bell:  
-Okay, so do you honestly think that the CIA, for example, may have been concerned that he would begin opening up about some of what he had done with regard to everything you just talked about this device, whatever it was, and
+Okay, so do you honestly think that the CIA, for example, may have been concerned that he would begin opening up about some of what he had done with regard to everything you just talked about this device,
 
-[01:06:56] Joel Martin:  
-Yes,
+[01:06:55] Joel Martin:  
+Yes.
+
+[01:06:56] Art Bell:  
+Whatever it was, and
+
+[01:06:57] Joel Martin:  
+Yes.
 
 [01:06:58] Art Bell:  
-My God,
+His pl- My God,
 
 [01:06:59] Joel Martin:  
 I certainly do, and there's no question that government intelligence agencies will approach people who they think can help them with information of the kind that Malachi Martin would have had access to, just the kind of thing Bill told you about, the kind of scholarly research, the contacts that he would have had in the Vatican, in Rome, in his native Ireland, what he had in the United States. He was a world figure. He wasn't just he wasn't your local. I'm not putting anybody down, but he wasn't, you know, your local parish priest. And if they thought your local parish priest knew anything, frankly, they'd be there too. I mean, they had come to visit us after certain programs. Why wouldn't, if we were local, why wouldn't they do that with somebody like Malachi Martin? Sure.

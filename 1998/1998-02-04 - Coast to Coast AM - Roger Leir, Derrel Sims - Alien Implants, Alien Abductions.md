@@ -630,13 +630,13 @@ These elements, all beside the iron, comprise an outer layer. So the entire oute
 Magnetic.
 
 [00:49:32] Roger Leir:  
-Now let's go up to your higher picture, your first picture,
+Magnetic. Now let's go up to your higher picture, your first picture,
 
 [00:49:40] Art Bell:  
-The first one up on top. Okay, right,
+The first one up on top. Okay.
 
 [00:49:42] Roger Leir:  
-And again the long section of it, and you can see again it's been synthetically divided into three portions.
+Right, and again the long section of it, and you can see again it's been synthetically divided into three portions.
 
 [00:49:49] Art Bell:  
 Yes, sir.
@@ -1023,10 +1023,10 @@ I don't know.
 Well, I know what freedom means.
 
 [01:23:41] Roger Leir:  
-A newfound feeling of freedom.
+A newfound feeling of freedom. Both-
 
 [01:23:46] Art Bell:  
-Both obviously, they felt in some way controlled previously. Freedom means freedom from control.
+Obviously, they felt in some way controlled previously. Freedom means freedom from control.
 
 [01:23:55] Roger Leir:  
 I asked her. I said, "Is this merely the relief of apprehension?" Oh, I've been thinking about. I got to have a surgery done, and now it's over, so I can breathe freely. Everything's fine, and she says, "No, absolutely not." Now, Pat went on a few months later and stated that some of the psychic ability that he believed that he had prior to the surgery he had lost, but in following him up for a further period of time, it came back. It even came back, and somewhere recently down the line, here he thought that he might have something back in his body again.

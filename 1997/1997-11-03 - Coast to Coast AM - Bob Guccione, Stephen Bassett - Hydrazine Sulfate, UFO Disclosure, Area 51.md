@@ -22,7 +22,13 @@ Well, I'm managing. It's not easy, but things are a bit better than they were.
 It's unimaginable to me, Bob, to lose your mate. I, you know, everybody. I don't say everybody, but I guess half the people on the planet nearly experience that, and I'm sure it doesn't make it a bit easier. Everybody should know, Bob, the manner of your wife's passing, because of her advocacy of hydrazine sulfate, a lot of people said mentally when they heard she passed away, oh, it didn't help. I'm sure that's what they said in their mind. You know, her passing made the news, but they didn't say much more than that. I think I saw something that said complications in surgery, but you know, it didn't go beyond that.
 
 [00:04:54] Bob Guccione:  
-That's right. She had developed where she had once had a tumor, and the tumor was neutralized by hydrazine. It eventually became scar tissue, and it was very unfortunate that the scar mass was right in her duodenum. That is the where the stomach meets the intestine.
+That's right. She had developed where she had once had a tumor, and the tumor was neutralized by hydrazine. It eventually became scar tissue.
+
+[00:05:06] Art Bell:  
+Mm-hmm.
+
+[00:05:06] Bob Guccione:  
+And it was very unfortunate that the scar mass was right in her duodenum. That is the place where the stomach meets the intestine.
 
 [00:05:18] Art Bell:  
 Yes.
@@ -257,7 +263,13 @@ The NCI certainly would have them, and the individual doctors who were conductin
 But the master database though would be with NCI.
 
 [00:34:33] Bob Guccione:  
-Would be with the NCI, yes. And UCLA, and then UCLA can't do anything about it. They are not permitted to disclose any information.
+Would be with the NCI, yes.
+
+[00:34:37] Art Bell:  
+And what-
+
+[00:34:37] Bob Guccione:  
+Or UCLA, and then UCLA can't do anything about it. They are not permitted to disclose any information.
 
 [00:34:43] Art Bell:  
 Which would be the weakest link if you're going after trying to get hold of the list?
@@ -651,7 +663,13 @@ Being able to deal on some issues and step forward on political and ethical and 
 How many pro bono lobbyists are there, by the way?
 
 [01:15:48] Stephen Bassett:  
-Oh, pure pro bono all the way down. Not a whole lot. I think there's a lot of issues on social causes, which are very very little money. But so you're telling us is probably the lowest funded of all movements currently operating these days.
+Oh, pure pro bono all the way down. Not a whole lot. I think there's a lot of issues on social causes, which are very very little money. But-
+
+[01:16:03] Art Bell:  
+So you're telling us-
+
+[01:16:04] Stephen Bassett:  
+The UFO movement is probably the lowest funded of all movements currently operating these days.
 
 [01:16:07] Art Bell:  
 I'm sure it is. So you're telling us that there is a sort of advantage to being pro bono, and that might actually get your foot in the door when the $750,000 check wouldn't.
@@ -1101,7 +1119,13 @@ Now I would take the DNC chair. Would want to show up pretty shortly thereafter.
 I'd be glad to have him. But as of tonight, I can tell you tomorrow night the RNC chair will be here. Now he will be addressing you know some political issues back east and elections and stuff. But given the opportunity, Stephen, to ask the RNC chair one question, what would you ask? Because see, I can ask for you.
 
 [01:56:50] Stephen Bassett:  
-Boy, you know that you surprised me there, and I must admit that's a meeting I'd love to have. And what would I ask?
+Boy, you know that you surprised me there, and I must admit that's a meeting I'd love to have.
+
+[01:56:59] Art Bell:  
+I'm sure it is.
+
+[01:56:59] Stephen Bassett:  
+And what would I ask?
 
 [01:56:59] Art Bell:  
 That's right.

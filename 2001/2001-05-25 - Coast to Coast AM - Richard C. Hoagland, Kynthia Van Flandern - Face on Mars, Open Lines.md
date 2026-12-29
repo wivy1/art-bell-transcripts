@@ -809,13 +809,25 @@ And hitting refresh did the trick. When I hit refresh, it suddenly ran.
 Wonderful.
 
 [01:02:27] Art Bell:  
-Now, having seen it, I haven't changed my mind. In other words, it looks like magic to me. You go from broken mesa picture to sort of hominoid picture to lion, and then I'll watch it and then back again. Yes.
+Now, having seen it, I haven't changed my mind. In other words, it looks like magic to me. You go from broken mesa picture to sort of hominoid picture to lion.
+
+[01:02:49] Richard C. Hoagland:  
+And then back.
+
+[01:02:49] Art Bell:  
+And I'll watch it and then back again. Yes.
 
 [01:02:51] Richard C. Hoagland:  
 You have to look at it several times. What you want to do is to look for the correspondence of the individual features, the eyes.
 
 [01:02:58] Art Bell:  
-Oh, I see that. I see that.
+Oh, I see that.
+
+[01:02:58] Richard C. Hoagland:  
+Nose.
+
+[01:02:59] Art Bell:  
+I see that.
 
 [01:03:00] Kynthia:  
 I would suggest that there's a button there that you can hit where you can go frame by frame, and if you get it to hold on the frame where it's like transitioning from the terrain to the lion, where you can see both of them still clearly.
@@ -872,7 +884,7 @@ How many human beings do you know that come with tails curled around them neatly
 Right.
 
 [01:04:43] Richard C. Hoagland:  
-You were there. You walked around it.
+You were there. You walked around it, right?
 
 [01:04:45] Art Bell:  
 I sure was. Yes.
@@ -884,10 +896,22 @@ Zahi took you, and you could.
 Oh yes.
 
 [01:04:48] Richard C. Hoagland:  
-Kick the tires and stand in front of it and gaze up at it.
+You know, kick the tires and
+
+[01:04:49] Art Bell:  
+I did.
+
+[01:04:49] Richard C. Hoagland:  
+stand in front of it and
+
+[01:04:50] Art Bell:  
+I did.
+
+[01:04:50] Richard C. Hoagland:  
+gaze up at it.
 
 [01:04:51] Art Bell:  
-I did. I touched and climbed on parts of it that other people are not allowed to. So yes, Richard, I was there. Okay.
+I touched and climbed on parts of it that other people are not allowed to. So yes, Richard, I was there. Okay.
 
 [01:04:56] Richard C. Hoagland:  
 My reasoning was: you asked me what brought me to think that this might be true, is that on Earth we have this stunning, you know, fusion of these two images. What most people don't know is when we figured out the math of Cydonia, the matrix that I say locks it in that it's artificial, no doubt in my mind, none. All right, I would bet my life that it's artificial based on the mathematics, not what it looks like, but the mathematics.

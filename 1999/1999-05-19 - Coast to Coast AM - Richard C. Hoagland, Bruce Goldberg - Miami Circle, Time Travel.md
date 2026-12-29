@@ -2543,7 +2543,13 @@ What do you mean?
 It's like where your subconscious literally takes over your body once you go to sleep, and you seem normal to everyone, but you're actually asleep. Could this be a tie-in or a partial symptom of some of the things you're speaking of?
 
 [02:19:33] Bruce Goldberg:  
-Okay, let me explain something. When you sleep at night, when you go into your dream, your REM cycle, you're automatically out of the body. Now, you're using the word somnambulism, but to a scientist, that means a deep level of hypnosis. It's like a theta alpha combination, if you will. Okay. So it doesn't matter what you call it. They call it the Sandman, if you want. When you're sleeping, you're out of the body. You're recharging. Your cosmic radiation is recharging all your spiritual bodies. Your physical body is being recharged. Your astral, your causal, your mental, your etheric, your soul plane body. Therefore, you're in the space-time continuum, and time, as we know it, does not exist. It's all simultaneous. So you can do a lot of very weird, strange things, and it's going to be very disorienting if you're using it from the earth plane perspective that you're using it now.
+Okay, let me explain something. When you sleep at night, when you go into your dream, your REM cycle, you're automatically out of the body. Now, you're using the word somnambulism, but to a scientist, that means a deep level of hypnosis. It's like a theta alpha combination, if you will.
+
+[02:19:46] Caller 13 (Samantha):  
+Okay.
+
+[02:19:47] Bruce Goldberg:  
+So it doesn't matter what you call it. They call it the Sandman, if you want. When you're sleeping, you're out of the body. You're recharging. Your cosmic radiation is recharging all your spiritual bodies. Your physical body is being recharged. Your astral, your causal, your mental, your etheric, your soul plane body. Therefore, you're in the space-time continuum, and time, as we know it, does not exist. It's all simultaneous. So you can do a lot of very weird, strange things, and it's going to be very disorienting if you're using it from the earth plane perspective that you're using it now.
 
 [02:20:15] Caller 13 (Samantha):  
 So I'm actually doing something while I'm doing this?

@@ -1322,7 +1322,13 @@ It's working.
 [01:51:07] Barry Taff:  
 It could be that I mean, it could be something as some type of a, I mean, one of my friends who has a chupacabra site up, saying it's a hybridized alien, you know, Earth animal that's going around doing its thing, and again, probably to scare people, or it's some type of you know, cryptozoological creature that we're unfamiliar with, or it's mesomete terrestrial.
 
-But they did a, I think they did a. There was an article in the LA Times about this, and there was some articles on some, I think, some of the cable channels, and they said a lot of the experiences, in terms of people sighting it, were pretty much explained away when they really researched it. They invested. A lot of people broke down, and they didn't see what they claimed they saw. But there have been legitimate, sober people who did see things that they can't explain. So I think at the basis, the basis for all this, there may be some base truth in the essence of it. But I think it, like with everything else, it gets blown out of proportion and exaggerated, embellished over time. And people, you know, use this thing to explain things that they're doing.
+But they did a, I think they did a. There was an article in the LA Times about this, and there was some articles on some, I think, some of the cable channels, and they said a lot of the experiences, in terms of people sighting it, were pretty much explained away when they really researched it. They invested. A lot of people broke down, and they didn't see what they claimed they saw. But there have been legitimate, sober people who did see things
+
+[01:51:52] Art Bell:  
+That's right.
+
+[01:51:53] Barry Taff:  
+that they can't explain. So I think at the basis, the basis for all this, there may be some base truth in the essence of it. But I think it, like with everything else, it gets blown out of proportion and exaggerated, embellished over time. And people, you know, use this thing to explain things that they're doing.
 
 [01:52:10] Art Bell:  
 Is there a way, doctor, to measure whether there are more unexplained, parapsychological type things going on today than last year, or a decade ago, or two decades ago? Or does it- can you graph it into peaks and valleys of activity?

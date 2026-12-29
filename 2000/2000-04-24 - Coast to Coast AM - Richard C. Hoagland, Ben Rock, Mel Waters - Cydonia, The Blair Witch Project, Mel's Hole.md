@@ -1154,7 +1154,13 @@ Right.
 And so you know, we moved him down there and all of that, and we got him down here. And then I was going to basically we had to return the truck back to the Tacoma area. So we got him all settled here. I got up to Tacoma, returned the truck, and I was going to take the bus down to Olympia. Just take the transit. There's a bus that runs from Tacoma to Olympia. So I get on the bus and went down there. And I got on the bus, and there was an altercation on the bus. There was fighting. There was commotion going on. Anyway, we pulled into the, and some of you listeners might actually remember this, but we, if they were on the bus, or they might have heard of it. But we pulled into the 512 Park and Ride, and some apparent transit people got on the bus, and they wanted to ask questions about what happened on the bus. And you know, I got off the bus, and I said I'd talk to these guys here, but I have to get back. I have to get back to Olympia here because they're going to do all of this here, and so they said that's no problem. We're going to, you know, we'll, you know, we've got the transit bus here. We'll just take you back to Olympia. And I says, okay, and that's the last thing I remember.
 
 [00:45:02] Art Bell:  
-The last thing you remember? About what do you mean?
+The last thing you remember?
+
+[00:45:04] Mel Waters:  
+About-
+
+[00:45:09] Art Bell:  
+What do you mean?
 
 [00:45:09] Mel Waters:  
 Was it about 12 days later? I found myself in San Francisco.

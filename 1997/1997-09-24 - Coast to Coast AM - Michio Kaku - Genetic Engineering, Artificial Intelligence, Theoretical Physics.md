@@ -2411,10 +2411,10 @@ Well, I think we should all enjoy what type zero time we have left. I know sound
 Right. In fact, it was a nuclear scientist who invented the nomenclature of web addresses.
 
 [03:09:05] Art Bell:  
-Figures, and it figures,
+Figures. Absolutely figures.
 
-[03:09:07] Michio Kaku:  
-Right? It figures.
+[03:09:06] Michio Kaku:  
+And it figures, right? It figures.
 
 [03:09:07] Art Bell:  
 Uh huh. It has been a pleasure having you on the air, and I hope that we can again do it sometime.

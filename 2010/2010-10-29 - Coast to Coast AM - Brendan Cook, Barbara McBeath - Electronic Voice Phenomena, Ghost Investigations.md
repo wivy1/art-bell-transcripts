@@ -113,8 +113,8 @@ How did they react?
 [00:17:36] Barbara McBeath:  
 It kind of shook them up a little bit, but it also confirmed what they had been experiencing there. And they moved out of the house shortly after that. And that house has been for sale many times. In fact, I think it's up for sale again.
 
-[00:17:54] Brendan Cook:  
-Yeah, it is.
+[00:17:53] Brendan Cook:  
+It is. Yeah, it is.
 
 [00:17:55] Art Bell:  
 Really? Ah, I guess you two are, for the most part, pretty sure that these are the voices of people who once lived then, right?
@@ -1404,7 +1404,13 @@ Yeah.
 I thought I had asked you about that in the past, and you had. I think you had said you never recorded an animal before, but you have.
 
 [01:41:52] Barbara McBeath:  
-Oh yeah, we have, and we've recorded what sounded like. Well, we had an experience outside of a mausoleum, where we could hear dogs bark, like a dog barking, but we and we should have recorded that. It should have picked up because we were talking about it. You could hear us talking about it on the recorder, but we could not hear the animal at the time when it was recorded. You know, I mean, it wasn't recorded on the recorder.
+Oh yeah, we have, and we've recorded what sounded like. Well, we had an experience outside of a mausoleum, where we could hear dogs bark, like a dog barking, but we and we should have recorded that. It should have picked up because we were talking about it. You could hear us talking about it on the recorder, but we could not hear the animal at the time when it was recorded. You know, I mean, it wasn't
+
+[01:42:19] Art Bell:  
+Wow.
+
+[01:42:19] Barbara McBeath:  
+recorded on the recorder.
 
 [01:42:22] Art Bell:  
 Wow. Well, I'm sure I'll offend some people with this, but you know, for many years I have thought that if we have souls, well, I have cats. You know, I have cats. I'm a cat person, and I look at these cats, and you can see it in their eyes. They have emotions. They're jealous. They get upset. They even get angry. They have a full range of if you know how if you live with them - if it's an inside animal and you live with them, you know they have souls. If we have souls, they have souls. Yeah, I guess. Well, a lot of people don't. You know, I guess the Bible says that or suggests that only we have souls. I've been told, but I know better.

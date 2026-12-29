@@ -1001,7 +1001,13 @@ That's right. However, you know, as I've mentioned before, a Type Three civiliza
 So now there is great wisdom and peace, right?
 
 [01:34:11] Michio Kaku:  
-Yeah, I would expect that by the time we encounter a Type Three civilization in our galaxy, or by the time we become a Type Three civilization, any such civilization will have had millennia to work out planetary, stellar, galactic differences that they would not be so rapacious and so barbaric.
+Yeah, I would expect that by the time we encounter a Type Three civilization in our galaxy, or by the time we become a Type Three civilization, any such civilization will have had millennia to work out planetary, stellar, galactic differences that they would not be so rapacious and so, um-
+
+[01:34:32] Art Bell:  
+Mm-hmm.
+
+[01:34:32] Michio Kaku:  
+and so barbaric.
 
 [01:34:34] Art Bell:  
 So we wouldn't end up with a Star Trek Q.

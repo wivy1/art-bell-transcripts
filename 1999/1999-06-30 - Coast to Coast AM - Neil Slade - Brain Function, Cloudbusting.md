@@ -1111,7 +1111,7 @@ Also, I need to add this. This is very important. You don't need to have a partn
 Well, I was going to say-
 
 [01:06:02] Neil Slade:  
-You don't have a girlfriend or boyfriend?
+So if you're not married and you don't have a girlfriend or boyfriend-
 
 [01:06:04] Art Bell:  
 You mentioned chimps.

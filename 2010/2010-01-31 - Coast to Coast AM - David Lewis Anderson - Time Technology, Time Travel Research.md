@@ -371,7 +371,7 @@ It's too late. It's too late, Art, and I think this is what I want people to und
 We need to develop solutions with a much higher public involvement, whether through debate, through media, through public consultation, or the actions of grassroots pressure groups. Perhaps we need a Pandora. I heard you talking about that the other day on your show. But that's what we need to establish. The challenges are so great, and the dangers for the misuse of technology are so global. We need a collective moral compass transcending all these artificial lines we create as a single, not just a single human race inhabiting this planet. One thing we've learned from our science, Art, and from the work we've been doing, and what we've learned from everyone, no exceptions, every one of the other agencies we've touched with, regardless of how far they let us to see inside their work, is that what this shows is that we do live in a world, a dynamic web of information and energy, where everything is connected to everything, everyone, all the time, and we see this now, we know this now, but we need to advance our capacity for moral reasoning as a civilization inhabiting this planet, or the consequences could be very grave.
 
 [01:29:44] Art Bell:  
-Well, I hate to be pessimist, but if we need everything that you just described, we're doomed. Which I've always sort of thought anyway. I just don't-
+Well, I hate to be pessimist, but if we need everything that you just described, we're doomed. Which I've always sort of thought anyway. I just don't see-
 
 [01:29:56] David Lewis Anderson:  
 Oh, Art, Art, no, no.

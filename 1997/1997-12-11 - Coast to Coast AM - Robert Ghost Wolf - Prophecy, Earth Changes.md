@@ -239,10 +239,10 @@ But I've heard a lot of people say things, Art, and I've heard a lot of people s
 Oh, they do.
 
 [00:29:36] Robert Ghost Wolf:  
-I think that it's time that they need to know the truth because you know the truth and it shall set you free. I think if they understand what's coming and why it's coming, and what they can do about it, they'll be in a better position.
+I think that it's time that they need to know the truth because you know the truth and it shall set you free. I think if they understand what's coming and why it's coming, and what they can do about it, they'll be in a better position. So-
 
-[00:29:53] Art Bell:  
-So, oh, that's quite a preamble.
+[00:29:54] Art Bell:  
+Oh, that's quite a preamble.
 
 [00:29:57] Robert Ghost Wolf:  
 You know, that's like scary. I get a lot of what I get before it happens, I get it through ceremony. If I mean, I was just invited up to the Star Knowledge Conference and up in Denver, right? And there were Lakota and everybody up there. If people had come to the Ghost Dance, they would have seen us there. With you name it, they were there: Blackfoot, Apache, Arapaho, Lakotas.
@@ -272,10 +272,16 @@ That's what this program is. We are not about holding back here, Robert. Whateve
 A few minutes, they're going to run over and let me know that my website is hooked up, and then I'll go on to that when we know that it's both hooked up.
 
 [00:32:14] Art Bell:  
-Yeah, the second you know Keith is, believe me, there every second tonight. We'll get a link up immediately. Keep it.
+Yeah, the second you know Keith is, believe me, there every second tonight. We'll get a link up immediately.
 
-[00:32:22] Robert Ghost Wolf:  
-You know, we. It's hard to talk about these things, but I don't see a very good year coming. Ninety-eight, ninety-eight is not a good year.
+[00:32:21] Robert Ghost Wolf:  
+Okay, but, you know, we- It's hard to talk about these things, but I don't see a very good year coming.
+
+[00:32:30] Art Bell:  
+Ninety-eight?
+
+[00:32:31] Robert Ghost Wolf:  
+Ninety-eight's not a good year.
 
 [00:32:33] Art Bell:  
 Ninety-seven has not been what I'd call a banner year in a lot of ways, and I speak, in a lot of ways, ninety-seven for me has been the best and the worst, a mixture, and a lot of extremes. A lot of extremes, lots of extremes, and it's hard to imagine a year ahead with even more extremes. But I guess that's what you're telling us, huh?

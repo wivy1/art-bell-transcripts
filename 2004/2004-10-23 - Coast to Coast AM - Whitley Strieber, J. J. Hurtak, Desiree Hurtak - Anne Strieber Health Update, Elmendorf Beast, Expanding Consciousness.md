@@ -113,10 +113,10 @@ Yeah,
 1978\.
 
 [00:08:22] Art Bell:  
-Fairly complex question.
+Fairly complex question. So, on the-
 
 [00:08:23] Whitley Strieber:  
-So those complex questions. First, so the doctors are. It could be that it's a combination of the of exhaustion, edema, and what's called ICU psychosis, which is a syndrome. It's not a disease of being in an ICU and not being able to get enough rest because, unfortunately, in her situation, they have to evaluate her neurologically, and the only best way to do that is to talk to people.
+Those are complex questions for- So, the doctors are. It could be that it's a combination of the of exhaustion, edema, and what's called ICU psychosis, which is a syndrome. It's not a disease of being in an ICU and not being able to get enough rest because, unfortunately, in her situation, they have to evaluate her neurologically, and the only best way to do that is to talk to people.
 
 [00:08:57] Art Bell:  
 God. So every hour.
@@ -251,10 +251,16 @@ Oh yeah, we're at the hospital most of the time, and we're but we you know we're
 You know, is this one called the Elmendorf Beast?
 
 [00:20:46] Whitley Strieber:  
-Yeah, the Elmendorf Beast, and you know, a Texan rancher in Texas going to shoot first and then try to figure out what he did. I sympathize with everybody who's written me emails saying, oh, they should try not to shoot them and they should trap them. But I agree. But
+Yeah, the Elmendorf Beast, and you know, a Texan rancher in Texas going to shoot first and then try to figure out what he did. I sympathize with everybody who's written me emails saying, oh, they should try not to shoot them and they should trap them instead. I agree. But-
 
 [00:21:02] Art Bell:  
-Well, and that's in Texas, you know. I mean, yeah, right, Texas. All right, Whitley, hold tight. We're at the bottom of the hour, and we will come back and talk about this Elmendorf beast. Half the people call it that. Half call it a chupacabra. And I wonder if there's any. There were those canine teeth in the picture of this beast were gigantic, and you can see why it might have led to rumors about the chupacabra. I'm Art Bell.
+Well, and that's in Texas, you know. I mean-
+
+[00:21:04] Whitley Strieber:  
+Yeah, right.
+
+[00:21:05] Art Bell:  
+It's Texas. All right, all right, Whitley, hold tight. We're at the bottom of the hour, and we will come back and talk about this Elmendorf beast. Half the people call it that. Half call it a chupacabra. And I wonder if there's any. There were those canine teeth in the picture of this beast were gigantic, and you can see why it might have led to rumors about the chupacabra. I'm Art Bell.
 
 [00:22:50] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
@@ -540,13 +546,13 @@ Well, could you remind my audience you had something to do with finding the Osir
 Well, first of all, let me take the audience back to the experience I had in January of 1973, where at the moment of bringing together different techniques of meditation from the Eastern schools of thought, that is to say the Buddhist, the Tibetan, the Chinese, with the Western schools of thought, that is to say mystical Christianity, Judaism, and the other traditions, I came across a unique way of invoking energy and opening a morphological door where I momentarily stepped into a higher level of awareness and experience, and I realized through mental pictures I call scenario abstracts that the mind could make contact with objects not only on any point of our planet, but also in distant levels of the cosmos, and bringing into fruition some of the models I put together a world grid of previous levels of proto communication or earlier civilization. One of which was in Egypt, and going backwards in time, I visualized the area of the pyramids, the classical area we commonly refer to as the Great Pyramid of Giza, with structures underneath the Giza plateau. And carefully looking at the models, with the various layerings of what I filtered, I saw deep beneath the earth, I saw a series of intersecting passageways and tombs. Now, the rational mind obviously rejected this in 1973 when I had the initial experience, but I did not logically consider that other things would come into play, so that by the mid-'90s I would be working with geologists, archaeologists, who would have, in addition to remote viewing, the ability to use actual tools of remote sensing. This is say, tools that could penetrate beneath the sands of Egypt and validate artifacts that could be found.
 
 [00:54:57] Art Bell:  
-So they use earth penetrating radar,
+So they use earth penetrating-
 
-[00:55:01] J. J. Hurtak:  
-Or ground penetrating
+[00:55:00] J. J. Hurtak:  
+Radar. Or ground penetrating radar, GPR, as it's called.
 
 [00:55:02] Art Bell:  
-Radar, GPR, as it's called. And when they were using that, they confirmed what you had seen. How had you recorded what you had seen? In what way, at the time you saw all this, had you documented it?
+Ground pe-, yeah. Uh-huh. And when they were using that, they confirmed what you had seen. How had you recorded what you had seen? In what way, at the time you saw all this, had you documented it?
 
 [00:55:17] J. J. Hurtak:  
 I made basic schematics or line drawings, and then I shared this with colleagues and having the opportunity to work some 30 to 33 meters down beneath the sands of Giza, I was able to physically take pictures in the initial phase of uncovering this particular object called the lid of the Osiris tomb.
@@ -555,7 +561,7 @@ I made basic schematics or line drawings, and then I shared this with colleagues
 Doctor, as the physical reality began to sink in when you were in Egypt, I mean, you realized there must have been that instant when you realized, "Oh my God, I really saw it because here it is." I mean, there must have been that instant.
 
 [00:56:02] J. J. Hurtak:  
-Yes, there was a great enthusiasm that 24 years after the initial higher visual model, there was the physical confirmation that I could reach out in touch, you might call this the epiphany experience, where you suddenly see things falling into place.
+Yes, there was a great enthusiasm that 24 years after the initial higher visual model, there was the physical confirmation that I could reach out and touch, you might call this the epiphany experience, where you suddenly see things falling into place.
 
 [00:56:20] Art Bell:  
 I'm sure it was. I'm sure it was. So, as it went on, you must have just-I mean, yeah-there must have been that physical instant when you went, "Wow!" Did you ever, until the physical discovery, doctor? Did you ever doubt what would be found, or doubt that you had seen anything that was other than something generated by your synapses in your imagination?

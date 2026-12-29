@@ -1658,10 +1658,16 @@ And then you've got to... They were supportive when you told SoloTrek about it?
 SoloTrek's actually-they just came out on the market. They're looking for investors. They're looking for publicity. They're looking for anything they can for their new company.
 
 [01:16:22] Art Bell:  
-Well, you'll be publicity, right?
+Well, you'll be publicity, all right.
 
 [01:16:24] Dallas Thompson:  
-Yeah, yeah, definitely. Exactly.
+Yeah.
+
+[01:16:24] Art Bell:  
+Yeah, definitely.
+
+[01:16:25] Dallas Thompson:  
+Exactly.
 
 [01:16:26] Art Bell:  
 So they've made you a pretty good deal, I take.
@@ -3788,7 +3794,13 @@ What is it?
 Cosmic Manuscript. It's in Amazon, Walmart, Barnes and Noble, all over the world.
 
 [02:17:45] Art Bell:  
-Dallas, yes, really.
+Dallas!
+
+[02:17:45] Dallas Thompson:  
+Yeah.
+
+[02:17:45] Art Bell:  
+Did you really?
 
 [02:17:46] Dallas Thompson:  
 Yeah, it's amazing.
@@ -4238,10 +4250,22 @@ Yeah, letters of Admiral Byrd. Yes.
 Yeah, I wondered how and where he got a hold of that.
 
 [02:31:18] Dallas Thompson:  
-You could type in Admiral Byrd secret diaries in Google. And I'm sure you can find a handful. Or I can personally email you some documentation.
+You could type in Admiral Byrd secret-
+
+[02:31:22] Art Bell:  
+Diaries.
+
+[02:31:23] Dallas Thompson:  
+Diaries in Google.
+
+[02:31:24] Art Bell:  
+In Google?
+
+[02:31:24] Dallas Thompson:  
+And I'm sure you can find a handful. Or I can personally email you some documentation.
 
 [02:31:28] Art Bell:  
-No, he's asking where you got them. So you got them on the screen.
+No, he's asking where you got them. So did you- you got them on the internet?
 
 [02:31:31] Dallas Thompson:  
 I got them from some inside sources. That's basically what I'll say.
@@ -4250,7 +4274,16 @@ I got them from some inside sources. That's basically what I'll say.
 Not just something off the internet.
 
 [02:31:36] Dallas Thompson:  
-Exactly. I got a lot of- I have satellite photos that'll blow your mind. Okay. They literally-they show the hole, by the way.
+Exactly. I got a lot of- I have satellite photos that'll blow your mind.
+
+[02:31:39] Caller 16 (Chris):  
+Okay.
+
+[02:31:39] Dallas Thompson:  
+They literally-they show the hole, by the way.
+
+[02:31:41] Caller 16 (Chris):  
+Okay.
 
 [02:31:41] Art Bell:  
 They show the hole?

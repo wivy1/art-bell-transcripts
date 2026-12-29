@@ -182,7 +182,13 @@ Well, are you familiar with the book called The Cosmic Conspiracy by Stan Deyo?
 Oh, Stan is a very good friend.
 
 [00:21:13] Kent Hovind:  
-Okay, my understanding of that, and it's been quite a while since I read it, but my understanding was that basically there are two kinds of UFOs: there are top-secret government craft, and there are satanically owned and operated.
+Okay, my understanding of that, and it's been quite a while since I read it, but my understanding was that basically there are two kinds of UFOs: there are top-secret government craft-
+
+[00:21:25] Art Bell:  
+Mm-hmm.
+
+[00:21:26] Kent Hovind:  
+And there are satanically owned and operated.
 
 [00:21:29] Art Bell:  
 Satanically, in other words, there are no UFOs from elsewhere. They are either from our government or some government on Earth, or they are satanic.
@@ -236,13 +242,16 @@ Which means, if he was programmed to use 100% of his brain, which would seem to 
 Right.
 
 [00:24:26] Kent Hovind:  
-I had students when I taught
-
-[00:24:29] Art Bell:  
-That used much less than that.
+I had students when I taught that used much less than that.
 
 [00:24:30] Kent Hovind:  
-If Adam used 100% of his brain, and came fully programmed from the hand of God, and lived 900 years,
+If Adam used 100% of his brain-
+
+[00:24:33] Art Bell:  
+Yes.
+
+[00:24:34] Kent Hovind:  
+And came fully programmed from the hand of God, and lived 900 years,
 
 [00:24:37] Art Bell:  
 Right?
@@ -644,7 +653,13 @@ So here you have the appearance of age, and God is not limited by things like th
 Okay, and then I suppose created the animals and so on and so on. Remember the facts are here. Who asked about why then don't we find goats, cats, horses, that sort of thing, right alongside the dinosaurs?
 
 [00:55:27] Kent Hovind:  
-Well, I would argue that his premise is that we don't. Who gets to decide how old this fossil is if it's found? Dinosaur bones have been found all over, but I often ask people: we find limestone containing many zillions of fossils. I have a huge fossil collection here.
+Well, I would argue that his premise is that we don't. Who gets to decide how old this fossil is if it's found? Dinosaur bones have been found all over, but I often ask people: we find limestone containing many zillions of fossils.
+
+[00:55:45] Art Bell:  
+Right.
+
+[00:55:45] Kent Hovind:  
+I have a huge fossil collection here.
 
 [00:55:48] Art Bell:  
 Oh yes.

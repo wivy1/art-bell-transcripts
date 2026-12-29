@@ -530,7 +530,13 @@ How long have you been with ABC?
 Ah, let's see. I've been here about two two years now.
 
 [00:49:39] Art Bell:  
-Two years. Yeah. And do they give you do you get assignments like this all the time, or is this one of the more interesting?
+Two years.
+
+[00:49:40] David Ruppe:  
+Yeah.
+
+[00:49:40] Art Bell:  
+And do they give you do you get assignments like this all the time, or is this one of the more interesting?
 
 [00:49:46] David Ruppe:  
 Ah. Yeah. I found this one particularly interesting, but I have the ability, like quite a number of the other people, other reporters at `ABCNews.com`, to go out and you know find our own stories, and so I do a lot of you know investigative.
@@ -572,7 +578,7 @@ Good night.
 Good night.
 
 [00:50:39] Art Bell:  
-So there you have it, Echelon. For those of you that thought it was some sort of urban myth, it's not. You might do the same sort of well, privacy over here, national security over here. But what is national security? And do we really have privacy? Privacy. It's written. It's an amendment. But do we really have it? I don't know. Digest the last hour and you tell me what you think. I'm Art Bell. This is Coast to Coast AM.
+So there you have it, Echelon. For those of you that thought it was some sort of urban myth, it's not. You might do the same sort of well, privacy over here, national security over here. But what is national security? And do we really have privacy? It's written. It's in amendments. But do we really have it? I don't know. Digest the last hour and you tell me what you think. I'm Art Bell. This is Coast to Coast AM.
 
 [00:53:37] Jim Chenevey:  
 CBS News. I'm Jim Chenevey. President Bush soon to be wheels up from Spain, headed for Brussels and a second stop on his week long whistle stop tour of Europe, pushing a missile plan. Correspondent Mark Knoller reports.
@@ -809,7 +815,22 @@ Right. So the important part is would be letters that would be missing in the te
 Or added,
 
 [01:20:26] Michael Heiser:  
-Or missing or added, and not just different letters. Right. And how many of those do you think would matter in those 15 verses? You know, we're not statisticians, but just
+Or missing or added, and not just different letters.
+
+[01:20:29] Grant Jeffrey:  
+Right.
+
+[01:20:29] Michael Heiser:  
+Okay. And how many of those do you think would matter in those 15 verses?
+
+[01:20:35] Michael Heiser:  
+You know, I know-
+
+[01:20:35] Grant Jeffrey:  
+I'm not sure.
+
+[01:20:36] Michael Heiser:  
+We're not statisticians, but just
 
 [01:20:37] Grant Jeffrey:  
 No. I have seen statements on the internet that tell us that there's oh, about 17 different letter variations and one actual word that the Dead Sea Scrolls, the word "light" that is added to verse 11. I haven't been able to access because my Acrobat is not working on my computer to access your full site to see what you were claiming, but the fact of the matter is, it seems that most of the problem, well, at least certainly a part of the problem you have with the phenomena, is that when you look at some of the Dead Sea Scrolls, you find considerable textual variation from the Masoretic text. The Masoretic text, for our listeners, is the text that Orthodox Jews have been using for the last 1,000 years or so, and they believe it has been faithfully copied out and handed down. Enormous care was taken by the Jewish scholars down through the centuries to literally count the number of letters in the Book of Genesis, count the middle letter, count the middle sentence. Count up every one of the letters so that they had a control long before computers as to accuracy, and it is astonishing.
@@ -872,7 +893,13 @@ Out of 304,805 letters, according to Dr. Jeffrey Satinover, there's only 169 let
 At any rate, you're saying that there are enough correct consecutive letters to properly be looking for a code that there would be.
 
 [01:34:18] Grant Jeffrey:  
-I believe so, and to the extent there was a mistake, a deletion or addition, and you might miss that particular code word or maybe several of them. Right. But you wouldn't destroy the phenomenon. Dr. Jeffrey Satinover is a mathematician. He has stated this, and he said, I'll just quote: "In sum, the presence of a limited number of transmission errors will not erase the Bible code if it's really there. It'll simply sort of cause it to hobble a little bit."
+I believe so, and to the extent there was a mistake, a deletion or addition, and you might miss that particular code word or maybe several of them.
+
+[01:34:26] Art Bell:  
+Right.
+
+[01:34:27] Grant Jeffrey:  
+But you wouldn't destroy the phenomenon. Dr. Jeffrey Satinover is a mathematician. He has stated this, and he said, I'll just quote: "In sum, the presence of a limited number of transmission errors will not erase the Bible code if it's really there. It'll simply sort of cause it to hobble a little bit."
 
 [01:34:43] Art Bell:  
 Mike, what about that?

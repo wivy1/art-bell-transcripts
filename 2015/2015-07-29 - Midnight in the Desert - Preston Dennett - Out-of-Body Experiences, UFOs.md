@@ -615,11 +615,14 @@ That- Well, see. That's what I mean.
 [00:42:46] Preston Dennett:  
 But you know, that's as bad as it gets. And then pop, you're out, and boy, is it worth it? And there's just so many things you can do. You can learn about your past lives, for instance. You can visit deceased loved ones.
 
-[00:43:00] Preston Dennett:  
-And so, by the way-
+[00:42:58] Art Bell:  
+So-
 
-[00:43:01] Art Bell:  
-Slow up, slow up. Past lives, past lives. My goodness, Preston. So you believe in reincarnation?
+[00:43:00] Preston Dennett:  
+And by the way, Art-
+
+[00:43:00] Art Bell:  
+So, slow up, slow up. Past lives, past lives. My goodness, Preston. So you believe in reincarnation?
 
 [00:43:10] Preston Dennett:  
 Well, you know, I think I'm leaning towards it for sure because I have some weird memories flowing through my head, which I can't pinpoint to this life.
@@ -880,7 +883,13 @@ Yeah, well, somehow I was able to convince her, and the poor thing, she took my 
 Yes.
 
 [00:55:04] Preston Dennett:  
-Cute little girl. Yeah. And I'm like, "Let's go see your mommy," and I flew off to you know what I would call the heavenly realms, and boom, you know, no sooner what I was I kind of right through that barrier, and into this pastoral place where she was gone.
+Cute little girl.
+
+[00:55:05] Art Bell:  
+Yeah.
+
+[00:55:06] Preston Dennett:  
+And I'm like, "Let's go see your mommy," and I flew off to you know what I would call the heavenly realms, and boom, you know, no sooner was I kind of right through that barrier, and into this pastoral place where she was gone.
 
 [00:55:29] Art Bell:  
 Ah, see, you had me during the first hour. You had me cold. I was ready to try it again, and now you've lost me. I'm scared again. What do you think? We'll come back to OBEs in a second. What do you think causes people to become stuck here? Ghosts?
@@ -2189,7 +2198,13 @@ Okay, it sounds like Bennett, but it's not. It's Dennett. D E N N I T T. Is that
 E T T. It's
 
 [02:12:41] Art Bell:  
-E T T. See, I didn't have it right. E T T, got it. D E N N E T T.
+E T T. See, I-
+
+[02:12:43] Preston Dennett:  
+Right.
+
+[02:12:43] Art Bell:  
+I didn't have it right. E T T, got it. D E N N E T T.
 
 [02:12:49] Preston Dennett:  
 Right, I got all my books there, excerpts, and you can contact me through my website if you have any questions or stories you'd like to share. I'm always interested in, you know, hearing from people about this subject and UFOs as well.
@@ -2258,13 +2273,13 @@ No, you can't. I mean, to kick them out of their own body or another person's bo
 Well, you mentioned you can't move things, that your hand just goes right through it or that you can walk through walls. So presumably you could walk into a person.
 
 [02:15:55] Preston Dennett:  
-Right. Well, you can walk. Yeah, I've had people walk through me standing in front of them and it's very disconcerting.
+Right. Well, you can walk. Yeah, I've had people walk through me standing in front of them and it's very disconcerting. You're like, "Whoa!"
 
 [02:16:02] Art Bell:  
-Right. Right. Disconcerting, put mildly.
+Right. Right. Disconcerting puts it mildly.
 
-[02:16:06] Preston Dennett:  
-You can't stick inside them. You can't.
+[02:16:05] Preston Dennett:  
+But, you know, you can't stick inside them. You can't.
 
 [02:16:09] Art Bell:  
 Okay.

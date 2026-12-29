@@ -2371,10 +2371,10 @@ Art. We know that from the Bible that angels are immortal beings, and as Chuck s
 Not entirely mortal, though, or a human.
 
 [02:54:27] Mark Eastman:  
-They were. They were.
+Not human-
 
-[02:54:28] Art Bell:  
-They were a combination.
+[02:54:27] Art Bell:  
+They were. They were. They were a combination.
 
 [02:54:29] Mark Eastman:  
 Yes.

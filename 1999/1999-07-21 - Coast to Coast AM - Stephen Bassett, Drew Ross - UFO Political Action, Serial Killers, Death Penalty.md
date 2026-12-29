@@ -950,10 +950,16 @@ So, by what measure is that not insane?
 This is an age-old question. I mean, people, many people who I've talked to about my job have said, "Isn't anybody who kills somebody-
 
 [01:42:41] Art Bell:  
-What I just said.
+What I just said, yeah.
 
 [01:42:42] Drew Ross:  
-Insane?" I mean, isn't that an act of-
+Insane?"
+
+[01:42:42] Art Bell:  
+Yeah.
+
+[01:42:43] Drew Ross:  
+I mean, isn't that an act of-
 
 [01:42:45] Art Bell:  
 Well, well, well. Yeah, let me qualify it a little bit. In other words, I know that if a husband comes home, finds his wife in bed with somebody else, you don't necessarily call that or put that in the same sort of category as you do the person who, as an afterthought, puts a bullet through a clerk's head on the way out after a robbery.
@@ -1565,7 +1571,7 @@ Hello, Dr. Ross.
 Hi.
 
 [02:46:20] Caller 5:  
-I have a couple of comments and a couple of questions. One, I'm very concerned with what you perceive social impact on violence. For example, I'm in Indianapolis, Indiana, and we have declared ourselves to be the quote amateur sports capital of the world, or the sports capital of the world. And since that time, we've seen a dramatic increase in crime. And I guess I'm very concerned with the violence level of the contact sports, and what impact this is having on young people, because it would seem as you review the number of sports figures involved in at least aggressive crimes against females, and very often just aggressive behaviors. Does this contribute in any way to communities' increase in violence? I think people want to emulate what they perceive to be stardom, and I noticed that you said early on that so many of the people who you diagnose come from lower economic backgrounds and have received minimal medical care in their past. And so many of the professional sports personnel are coming from. I mean, this is a realm of achievement for them, but most of them were not necessarily high achievers academically prior to their involvement in the professional sports industry.
+I have a couple of comments and a couple of questions. One, I'm very concerned with what you perceive to be the social impact on violence. For example, I'm in Indianapolis, Indiana, and we have declared ourselves to be the quote amateur sports capital of the world, or the sports capital of the world. And since that time, we've seen a dramatic increase in crime. And I guess I'm very concerned with the violence level of the contact sports, and what impact this is having on young people, because it would seem as you review the number of sports figures involved in at least aggressive crimes against females, and very often just aggressive behaviors. Does this contribute in any way to communities' increase in violence? I think people want to emulate what they perceive to be stardom, and I noticed that you said early on that so many of the people who you diagnose come from lower economic backgrounds and have received minimal medical care in their past. And so many of the professional sports personnel are coming from. I mean, this is a realm of achievement for them, but most of them were not necessarily high achievers academically prior to their involvement in the professional sports industry.
 
 [02:48:05] Drew Ross:  
 Well, I think that I do worry at times that we have different styles of coaching, and different styles of parental involvement with sports, and I do worry about those situations in which the coaches and/or the parents, I guess we should call it sportspersonship. You know the idea of playing a fair game, the idea of going out there and doing your best but giving the other person a fair shake, the idea of congratulating other person, enjoying yourself out there and enjoying the game whether you win or lose, and I think that you know there's different values that can be taught in sports, and I do worry about the level of aggression that is sometimes taught, and the level of aggression that is promoted in terms of some of the professional sports. Some of the language, if you listen to the language of some of the sports announcers, it's awfully violent language, war type of language, killer instinct, et cetera, et cetera. And you know, it's remarkable to me. I remember when O.J. Simpson was first charged, and what was surprising to me was that so many people were surprised that he could be charged with such a thing because his image was generally kind of the good guy image. Reminds me of the, in the '70s, the way the wrestlers, the World Wide Wrestling or whatever it's called, where there'd be a very prototypical bad guy and then a good guy, and the good guy would come up and talk with the announcer and, "Well, I hope it's a good match," and then they both go and bash each other's heads for a half an hour. And so that good guy image can sometimes be a veneer and yet we you know a lot of these sports are very focused on aggression.
