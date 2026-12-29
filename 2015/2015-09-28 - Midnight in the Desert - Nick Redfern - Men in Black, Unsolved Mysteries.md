@@ -34,7 +34,7 @@ Actually, you know what? I hear your British accent is fading a bit.
 Is it really?
 
 [00:13:39] Art Bell:  
-Yes, it is.
+Frankly, yes, it is.
 
 [00:13:40] Nick Redfern:  
 Well-
@@ -494,8 +494,8 @@ Yeah. As far as I know, I personally don't have any cases where they've been phy
 [01:31:53] Art Bell:  
 Well, if they can control us with their minds, then the biggest linebacker is stopped cold. I mean they don't need physical force.
 
-[01:32:01] Nick Redfern:  
-No.
+[01:31:59] Nick Redfern:  
+Exactly. No.
 
 [01:32:03] Art Bell:  
 Okay, caller.
@@ -650,13 +650,19 @@ All right, Nick. Here's another computer message through the wormhole. Ralph ask
 Well, funnily enough, believe it or not, early next year I've got a new book coming out called Women in Black, and it's actually like a full length study of the women in black. That the book's sort of pretty much all finished now. I've got about another 10,000 words to do, and that's it. But I've actually got an incredible amount of reports of women in black, and they're actually not as exciting as they sound like they should be, in the sense that they actually come across just like the men in black. They're very pale, typically wear like a woman's black business suit, very emotionless. Again, they have this really tight skin. You know, looks like as if they've just again overdone it with Botox. But they also, you know, they turn up in UFO incidents, and what's interesting is that whereas the men in black, you know, just present themselves as they are, very often the women in black present themselves as, for example, census takers, or you know they're doing a survey in the area and can they come in and ask a few questions? So in other words, the women in black one of the big differences they often have a cover story, and but they're very much like the men in black where their voices sometimes sound stilted. There've been a lot of reports of women in black where they look quite like you know the aliens that you know the greys, and they've been seen wearing like long you know long wigs like a woman's wig you know sort of down to her shoulders and beyond, and again sunglasses and sometimes a beret or something like that on their head. So again, they're clearly trying to camouflage themselves. But yeah, the women in black mystery is sort of a really underappreciated one, and that's why I wanted to do this book because there are so many fascinating stories that fall into that category.
 
 [01:49:03] Art Bell:  
-All right, let's go to the phone. Hi, you're on the air.
+All right, let's go to the phone. Hi, you're on the air. Hello.
 
 [01:49:09] Caller 7 (Ken):  
-Hello, it's me?
+It's me?
 
 [01:49:10] Art Bell:  
-It's you. Yes, indeed.
+It's you.
+
+[01:49:10] Caller 7 (Ken):  
+Yes.
+
+[01:49:10] Art Bell:  
+Yes, indeed.
 
 [01:49:12] Caller 7 (Ken):  
 Yeah, that's Ken from New Hampshire.
@@ -667,17 +673,17 @@ Yes, sir.
 [01:49:14] Caller 7 (Ken):  
 My question is for Nick.
 
-[01:49:16] Nick Redfern:  
+[01:49:17] Nick Redfern:  
 Hey, Ken.
 
-[01:49:16] Caller 7 (Ken):  
-What?
+[01:49:17] Caller 7 (Ken):  
+What's the most com- What?
 
-[01:49:17] Art Bell:  
+[01:49:20] Art Bell:  
 He just said hi.
 
-[01:49:21] Caller 7 (Ken):  
-Yeah. What is the most common thing that will draw the men in black to a person? Is it more of something they saw, or a specific sensitive topic they don't like you talking about to multiple people? Is there one thing that sticks out more than anything else?
+[01:49:22] Caller 7 (Ken):  
+Yeah, hi. What is the most common thing that will draw the men in black to a person? Is it more of something they saw, or a specific sensitive topic they don't like you talking about to multiple people? Is there one thing that sticks out more than anything else?
 
 [01:49:41] Nick Redfern:  
 Well, for the most part, when it comes to these weirder men in black, it's when they've had an encounter, you know, like an abduction or a contact case, or they've been in the wrong place at the wrong time and they've seen a UFO land. Those are the ones who seem to get visited more, you know, by the weirder men in black. But I do have more than a few reports where guys in black suits, which I think are actually sort of government people, have visited the homes of people when perhaps they've, you know, they've been hiking in the desert or something like that, and they've come across you know a fence that says keep out that sort of thing, and or they you know they may have seen something like a classified aircraft being test flown, and they've been visited, but it's clearly by a different sort of you know category of MIB. As I said, most of them are the weirder types, and they the people who typically get those visits are when they've had a UFO encounter that's a fairly significant one. But there are some reports which I think are more down to earth, not as many, you know, and it's just somebody from an agency coming along and saying, hey, you know, about that thing you saw in the sky, don't talk about it. But there are also kind of crossovers between some of these stories as well.
@@ -1040,11 +1046,11 @@ Howard Hughes. I had heard years ago that Howard Hughes became a recluse because
 [02:21:20] Nick Redfern:  
 I haven't actually heard that one, but what I can tell you is that Howard Hughes was good friends with one of the early famous contactees of the 1950s, a man named George Van Tassel, and he built something called the Integratron out at Landers, California, which is-
 
-[02:21:37] Nick Redfern:  
-Yeah.
+[02:21:36] Art Bell:  
+Oh, yes.
 
-[02:21:38] Nick Redfern:  
-Well, actually, Van Tassel and Howard Hughes were good friends, and so he clearly was fully aware of the UFO phenomenon, but I hadn't personally heard that. You know that thing of that made him become reclusive, though.
+[02:21:37] Nick Redfern:  
+Yeah. Well, actually, Van Tassel and Howard Hughes were good friends, and so he clearly was fully aware of the UFO phenomenon, but I hadn't personally heard that. You know that thing of that made him become reclusive, though.
 
 [02:21:53] Caller 17:  
 Oh, thank you so much.

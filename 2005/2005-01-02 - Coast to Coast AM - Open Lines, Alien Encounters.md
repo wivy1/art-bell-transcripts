@@ -341,7 +341,13 @@ My first name is Sharon. I'm in Winnipeg, Manitoba, Canada.
 All right.
 
 [00:31:52] Caller 3 (Sharon):  
-Yeah, home in the BSE, right? Anyway.
+Yeah, home in the BSE, right?
+
+[00:31:53] Art Bell:  
+Mm-hmm.
+
+[00:31:54] Caller 3 (Sharon):  
+Anyway.
 
 [00:31:54] Art Bell:  
 Yeah, the second one. How's Canada taking that news?
@@ -647,10 +653,16 @@ Absolutely, absolutely. Well, the first time I saw them, I was totally conscious
 A lot of-
 
 [00:41:57] Caller 5 (Victor):  
-Unnaturally calm. Unnaturally calm.
+Unnaturally calm.
+
+[00:41:58] Art Bell:  
+Yes.
+
+[00:41:58] Caller 5 (Victor):  
+Unnaturally calm.
 
 [00:41:59] Art Bell:  
-Many, many abductees have reported that it's almost like they've had a tranquilizer or something.
+Many, many, many abductees have reported that it's almost like they've had a tranquilizer or something.
 
 [00:42:05] Caller 5 (Victor):  
 Yeah, exactly. Anyway, I was unnaturally calm, and I was floating down the hallway. But I knew I had an idea of what was going on. I floated down the dark hallway into the kitchen and through and physically I floated through the garage door. And at that point, I figured that's where I was going to see them. And I closed my eyes completely for at that point. And when I got into the garage, I started feeling hands and pulling and pushing sensations on my body.
@@ -1175,7 +1187,7 @@ How early in your life?
 That's quite a story.
 
 [01:14:53] Caller 10 (Roy):  
-It's very.
+It's very true.
 
 [01:14:54] Art Bell:  
 I mean, you know, a lot of people, Roy, would be in doubt of a story like this.

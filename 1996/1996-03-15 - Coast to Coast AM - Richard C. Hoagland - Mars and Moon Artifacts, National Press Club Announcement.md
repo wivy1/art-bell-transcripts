@@ -1821,7 +1821,16 @@ Yes,
 The people you care about, the values you hold dear, all of that would go down the white porcelain receptacle. They have now been given a lawful order through a chain of command, so they're off the hook.
 
 [02:10:35] Art Bell:  
-So you might do the only thing you could do, and that is make statements like the ones that Neil Armstrong has made in the White House elsewhere, saying there are things out there that there are places to go and things to see beyond belief.
+So you might do the only thing you could do, and that is make statements like the ones that Neil Armstrong has made-
+
+[02:10:43] Richard C. Hoagland:  
+Well, decades later.
+
+[02:10:43] Art Bell:  
+In the White House, elsewhere, saying there are things out there, that you're-
+
+[02:10:47] Richard C. Hoagland:  
+There are places to go and things to see beyond belief.
 
 [02:10:51] Art Bell:  
 That's right.
@@ -1890,10 +1899,13 @@ By the way, I should say hello to all my newfound friends in Alaska who worked w
 Matter of fact, I know Nick Begich, and I've talked with him personally a few times, and it's quite interesting. I sure did like the theory that you put forth with the satellite and HAARP. I firmly believe in what you said.
 
 [02:12:51] Richard C. Hoagland:  
-Okay.
+Okay, let me thank-
+
+[02:12:52] Caller 4:  
+Anyways, um-
 
 [02:12:52] Richard C. Hoagland:  
-Anyway, let me thank Jan Eller who sent me a fax this evening, and yes, I want to. I want her to keep sending us stuff because we need to know what's going on with HAARP.
+Let me, let me thank Jan Eller who sent me a fax this evening, and yes, I want to. I want her to keep sending us stuff because we need to know what's going on with HAARP.
 
 [02:13:00] Caller 4:  
 Yeah. The question regarding what you have mentioned before with the Mars missions and things that have been observed on Mars, it's conceivable, I would say, that maybe our past civilizations have gone further and beyond and have come back. And was there any correlation or things that were similar, and with what you found in Mars photographs, and what has been reported to have been found on the Moon?
@@ -1926,10 +1938,13 @@ The number
 201-271-1703.
 
 [02:14:39] Art Bell:  
+That's, that's good.
+
+[02:14:39] Richard C. Hoagland:  
 That's the Mars Mission fax number.
 
 [02:14:40] Art Bell:  
-All right, and give it again.
+All right, and, and give it again.
 
 [02:14:42] Richard C. Hoagland:  
 201-271-1703.
@@ -1992,7 +2007,13 @@ Vallejo, California.
 All right.
 
 [02:18:30] Caller 5:  
-I'm calling to ask Richard. Years ago, in my when I was in the Navy, one of my roommates told me that NASA had a black. What would you call it? A black project. Yes. The title of which, oh goodness! It escapes me. I've been wanting to ask this question so long.
+I'm calling to ask Richard. Years ago, in my when I was in the Navy, one of my roommates told me that NASA had a black. What would you call it? A black project?
+
+[02:18:44] Richard C. Hoagland:  
+Yes?
+
+[02:18:45] Caller 5:  
+The title of which, oh goodness! It escapes me. I've been wanting to ask this question so long.
 
 [02:18:53] Art Bell:  
 Now you've lost.
@@ -2085,10 +2106,10 @@ This is a developing model that we're now, you know, working on. That's why Grah
 Yes,
 
 [02:21:16] Richard C. Hoagland:  
-Could it be for lack of ethics, respect for natural law, science too concerned with profit, et cetera, et cetera, et cetera? In other words, the establishment wouldn't want you to know that we're not the best and the brightest because if they're doing dumb things now, and the previous guys were doing dumb things that led them to collapse and to you know us to lose their memory, maybe the current crowd wouldn't want you to know that
+Could it be for lack of ethics, respect for natural law, science too concerned with profit, et cetera, et cetera, et cetera? In other words, the establishment wouldn't want you to know that we're not the best and the brightest because if they're doing dumb things now, and the previous guys were doing dumb things that led them to collapse and to you know us to lose their memory, maybe the current crowd wouldn't want you to know that.
 
-[02:21:38] Richard C. Hoagland:  
-They want to keep doing their dumb things without
+[02:21:38] Art Bell:  
+They want to keep doing their dumb things without-
 
 [02:21:40] Richard C. Hoagland:  
 For short term gain and long term. You know, it's like if it's not on my watch, if it's after I'm gone, who cares? I'll get mine while the getting is good. Now that may sound a bit arrogant. Oh my gosh, does that sound arrogant? It also sounds like history, doesn't it?

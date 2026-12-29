@@ -1061,10 +1061,10 @@ Any working title?
 A couple of working titles. One is a distant fire.
 
 [01:58:57] Art Bell:  
-A distant fire, not so distant.
+A distant fire, not so distant by-
 
 [01:58:59] Edward A. Dames:  
-Remote viewing casebook.
+A remote viewing casebook.
 
 [01:59:00] Art Bell:  
 According to what you've been saying tonight, all right. Let's go to Wade somewhere east of the Rockies. You're on the air with Major Ed Dames, Wade.

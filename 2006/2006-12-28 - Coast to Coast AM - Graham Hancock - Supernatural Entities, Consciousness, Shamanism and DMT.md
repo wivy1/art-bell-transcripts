@@ -257,7 +257,13 @@ Very warm. 60 degrees today, I think.
 What are you doing with 60 degrees at this time of the year in New Jersey?
 
 [00:33:54] Caller 7 (Bruce):  
-What are you saying? Warm, you know. God. I wanted to ask you. Do you think George is testing out Fred Bell's holograph machine?
+What are you saying? Global warming, you know?
+
+[00:33:57] Art Bell:  
+God.
+
+[00:33:57] Caller 7 (Bruce):  
+I wanted to ask you. Do you think George is testing out Fred Bell's holograph machine?
 
 [00:34:04] Art Bell:  
 I don't. Is now? Did he say he was going to do that? Is that what he was going to do with it?

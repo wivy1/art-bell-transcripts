@@ -500,7 +500,13 @@ Yes. In fact, he kept a journal of how he learned to do it a few years before, w
 Oh, yeah. I've been going about it all the wrong way, sitting there going.
 
 [00:43:54] Loyd Auerbach:  
-Yeah, that's right. Yeah, it's exactly the opposite. It's- Think of it as a blank stare. You become a Vulcan. You become Mister Spock, and it basically turns because of your intention, not because of any strong, strong emotion you've got.
+Yeah, that's right.
+
+[00:43:55] Art Bell:  
+Yeah.
+
+[00:43:56] Loyd Auerbach:  
+It's, it's exactly the opposite. It's- Think of it as a blank stare. You become a Vulcan. You become Mister Spock, and it basically turns because of your intention, not because of any strong, strong emotion you've got.
 
 [00:44:09] Art Bell:  
 Wow.

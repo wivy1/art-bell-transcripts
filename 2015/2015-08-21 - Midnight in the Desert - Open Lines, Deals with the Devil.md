@@ -691,7 +691,13 @@ And the door-like I had my eyes closed, but the door to my-it seemed like the do
 Sure, sure.
 
 [00:36:25] Caller 7 (Tom):  
-Yeah, I got that sensation, and I looked over at the door and I saw a shadowy figure of a man who I thought was my dad. Yeah. I didn't really see features of him, and it approached my bed, and here I was waiting for my dad to lean over and you know say something to me, and it was just like he-it was never there to begin with.
+Yeah, I got that sensation, and I looked over at the door and I saw a shadowy figure of a man who I thought was my dad.
+
+[00:36:33] Art Bell:  
+Yeah.
+
+[00:36:33] Caller 7 (Tom):  
+I didn't really see features of him, and it approached my bed, and here I was waiting for my dad to lean over and you know say something to me, and it was just like he-it was never there to begin with.
 
 [00:36:45] Art Bell:  
 Shadow person. Shadow person.
@@ -1805,10 +1811,16 @@ Exactly. Thanks, Art.
 Thank you very much, and take care. Bern, Switzerland. I can't be ignoring the rest of the world, and I tend to sort of do that. Sorry about that. If you're outside North America, and you want to call us, it's so easy. Just go to your smartphone, put in Skype, and then make like you're going to add, you know, a contact and add us MITD55. Outside the U.S. and Canada, MITD55, and then it'll be in your contact list. You can just hit it, and you can call us like Raymond has just done from somewhere or another. Hi, Raymond.
 
 [01:14:40] Caller 19 (Raymond):  
-Hi there. What is? I just wanted to ask, what's your favorite subject?
+Hi there. What it is, is I wanted to ask, what's your favorite subject?
 
 [01:14:45] Art Bell:  
-My favorite subject? You know, I have so many. It's really hard to say, but this devil thing does get me going. Maybe there is something there. Where are you calling from?
+My favorite subject?
+
+[01:14:47] Caller 19 (Raymond):  
+Yeah.
+
+[01:14:47] Art Bell:  
+You know, I have so many. It's really hard to say, but this devil thing does get me going. Maybe there is something there. Where are you calling from?
 
 [01:14:55] Caller 19 (Raymond):  
 I'm actually calling from Edinburgh.
@@ -3345,14 +3357,17 @@ There, I don't know what it was. It was patting my bed all night, and I would tr
 [02:11:27] Art Bell:  
 It was patting your bed?
 
+[02:11:28] Caller 36:  
+And-
+
 [02:11:28] Art Bell:  
 I mean, like
 
 [02:11:30] Caller 36:  
-Yeah,
+Yeah, like patting it.
 
 [02:11:30] Art Bell:  
-Patting, patting it.
+Petting? Patting?
 
 [02:11:31] Caller 36:  
 You like patting it, like yeah, like patting the bottom of my bed, like trying to wake me up.

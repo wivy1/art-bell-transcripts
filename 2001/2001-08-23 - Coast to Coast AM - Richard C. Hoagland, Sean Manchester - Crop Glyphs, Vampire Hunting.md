@@ -128,7 +128,19 @@ Let us scroll down from where we have Hoagland images on your site.
 Okay, we've got to redirect people a little bit. In other words, go to my website, `artbell.com`, then go to Program Tonight's Guest Info, then down to Richard C. Hoagland's name right there at the top, actually, and then simply click on New Crop Formation Images. That's what Richard has put up tonight for us to look at.
 
 [00:09:07] Richard C. Hoagland:  
-Yeah, we've got seven images arrayed one through seven, top to bottom. Right. And the one we've been discussing is the first image. So you're now going to want to, when you get to that link, go down to image number 2, and this is where things for me about midday got really exciting, because what you see there is a wide angle aerial shot taken in the last few days. This, by the way, image appeared on August 19th, as near as we can find out.
+Yeah, we've got seven images arrayed
+
+[00:09:09] Art Bell:  
+Seven.
+
+[00:09:10] Richard C. Hoagland:  
+One through seven, top to bottom.
+
+[00:09:11] Art Bell:  
+Right.
+
+[00:09:11] Richard C. Hoagland:  
+And the, and the one we've been discussing is the first image. So you're now going to want to, when you get to that link, go down to image number 2, and this is where things for me about midday got really exciting, because what you see there is a wide angle aerial shot taken in the last few days. This, by the way, image appeared on August 19th, as near as we can find out.
 
 [00:09:32] Art Bell:  
 Right. All right. You're referring to the face, right?

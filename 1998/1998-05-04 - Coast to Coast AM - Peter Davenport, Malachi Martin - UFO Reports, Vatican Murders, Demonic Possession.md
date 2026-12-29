@@ -2030,7 +2030,13 @@ Yeah, in the way that you know you would exorcise an evil spirit from a person, 
 That makes sense. Yes, it makes sense in the sense that I know of cases where somebody who whom everybody would have said lived with a good spirit, with was with the angels, was with the heavenly, was successfully turned around. Yes.
 
 [02:07:42] Art Bell:  
-Why, you know, so many things seem possible that a casual observer and thinker of our Lord just wouldn't imagine to be possible. Little children condemned to hell by their parents who know how to do it, and what you just mentioned. Father, hold on, we're at the bottom of the hour. It does move quickly, doesn't it? From the high desert, I'm Art Bell, and this is Coast to Coast AM.
+Boy.
+
+[02:07:42] Malachi Martin:  
+I mean-
+
+[02:07:44] Art Bell:  
+You know, so many things seem possible that a casual observer and thinker of our Lord just wouldn't imagine to be possible. Little children condemned to hell by their parents who know how to do it, and what you just mentioned. Father, hold on, we're at the bottom of the hour. It does move quickly, doesn't it? From the high desert, I'm Art Bell, and this is Coast to Coast AM.
 
 [02:08:22] Unknown Speaker 1 (recording):  
 Broadcasting to 20 states and-
@@ -2537,10 +2543,10 @@ And can't that be used right now by the powers that be to make people give up? A
 That's right.
 
 [02:25:51] Caller 14:  
-Could you comment on that? And I wanted to ask you.
+Could you comment on that? And I wanted to ask one more-
 
 [02:25:53] Malachi Martin:  
-Well, by merely repeating those words, sir, my mind, you've said it all. If we really to sum it, there's no doubt about it. That, but when Art and I talk, we're talking about the fact that today there is something else taking place, which is apocalyptic in that sense. It's part of the end times. It's the emergence of a world you and I don't know. Because I guess from your voice that we belong to the same generation, more or less, same cultural generation, same political generation, really.
+Well, by merely repeating those words, sir, to my mind, you've said it all. If we really to sum it, there's no doubt about it. That, but when Art and I talk, we're talking about the fact that today there is something else taking place, which is apocalyptic in that sense. It's part of the end times. It's the emergence of a world you and I don't know. Because I guess from your voice that we belong to the same generation, more or less, same cultural generation, same political generation, really.
 
 [02:26:33] Art Bell:  
 Well, it is not only end times, Father, but it's end times for my program. We're, I'm so sorry, we are flat out of time. We are flat out of time. Flat out of time. At least for this round. But one thing is for sure, and that is, God willing, you'll be back, and I'll have you back. Lovely. Father, thank you so very much.

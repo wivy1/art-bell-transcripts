@@ -2726,6 +2726,9 @@ Did you get any photographs?
 [01:54:57] Caller 39 (Gina):  
 So slow. Unfortunately, no. I wish I had.
 
+[01:54:59] Art Bell:  
+Huh.
+
 [01:54:59] Caller 39 (Gina):  
 But that thing was just absolutely awesome, and it was so silent going over, and then when it you know it went several miles out and of course you know turned around to come back, and when it came back it was just it was like thunder, and my mom up in Altadena could see it, going past the Rose Bowl, and she's by miles from the Rose Bowl, and she could hear it from where she was. The thing was absolutely awesome, and it gave me the idea of what the mothership would look like, you know.
 
@@ -3560,11 +3563,17 @@ That's a really horrible word.
 [02:23:38] Caller 53 (Kate):  
 Exactly.
 
+[02:23:40] Art Bell:  
+Harvest.
+
 [02:23:40] Caller 53 (Kate):  
-Horrible. I agree.
+I agree.
+
+[02:23:41] Art Bell:  
+Uh-huh.
 
 [02:23:41] Caller 53 (Kate):  
-Huh. But I don't think that anyone could actually- could logically do something like that. I mean, that just wouldn't make a lot of sense. Maybe if you're a child, if you had a child that was born that needed an organ or something like that, someone might consider that. I wouldn't personally.
+But I don't think that anyone could actually- could logically do something like that. I mean, that just wouldn't make a lot of sense. Maybe if you're a child, if you had a child that was born that needed an organ or something like that, someone might consider that. I wouldn't personally.
 
 [02:23:58] Art Bell:  
 In other words, you would not take from your clone.
@@ -4607,8 +4616,8 @@ Well, what are you hearing? I mean, what are people in Denver hearing?
 [02:56:44] Caller 68 (Bill):  
 It's like a generator constantly going.
 
-[02:56:50] Art Bell:  
-Well, I don't know what to say about that. That is intriguing. I will try and follow up. Was there anything written in the local newspaper about it?
+[02:56:48] Art Bell:  
+Mm-hmm. Well, I don't know what to say about that. That is intriguing. I will try and follow up. Was there anything written in the local newspaper about it?
 
 [02:57:01] Caller 68 (Bill):  
 Not in the *Rocky Mountain News*. I don't read the *Denver Post*, but not in the news. But I'm listening to it right now. It's just a hum. Just mmm mmm. But it's like a-
@@ -5265,7 +5274,16 @@ I mean, undisclosed locations.
 Yeah, that's good. Enjoy it.
 
 [03:22:27] Art Bell:  
-All right, thank you. Take care.
+All right, thank you.
+
+[03:22:28] Caller 78:  
+Que te vaya bien.
+
+[03:22:30] Art Bell:  
+Take care.
+
+[03:22:30] Caller 78:  
+Buen tiempo.
 
 [03:22:31] Art Bell:  
 Take care. I don't know what you said. I don't speak Spanish, but I appreciate the sentiment. I think. West of the Rockies, you're on the air. Hello.

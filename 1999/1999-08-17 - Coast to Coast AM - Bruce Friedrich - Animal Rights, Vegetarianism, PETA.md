@@ -282,10 +282,10 @@ You did?
 Yes, I did.
 
 [00:28:17] Art Bell:  
-How did you manage to hold? I mean, these concerts. There's a lot of people at these things, and yeah, that
+How did you manage to hold? I mean, these concerts. There's a lot of people at these things, and-
 
 [00:28:22] Caller 3 (Lynne):  
-Yeah, it was packed. It was a sold-out concert. I just got a lot of nerve and went down to the front row and held it up.
+Yeah, that- yeah, it was packed. It was a sold-out concert. I just got a lot of nerve and went down to the front row and held it up.
 
 [00:28:29] Art Bell:  
 Really? Did he say anything?
@@ -936,10 +936,10 @@ Is this for vegetarians who are ready to fall off the wagon and have a burger? I
 I need the pack.
 
 [00:58:42] Art Bell:  
-That's right.
+That's right. Help, help!
 
 [00:58:42] Bruce Friedrich:  
-FedEx same day. FedEx same day.
+FedEx same day. FedEx same day. No.
 
 [00:58:44] Art Bell:  
 And so do you save them or what?
@@ -1267,7 +1267,7 @@ You wouldn't be.
 That's right. See, I really, really enjoy meat, and if it takes five years off my life, well, then-
 
 [01:20:36] Bruce Friedrich:  
-It's also going to make those times
+It's also going to make those five years
 
 [01:20:38] Art Bell:  
 It's a trade-off that I'm-
@@ -2656,16 +2656,16 @@ He wasn't burning them down.
 But he was breaking the law. You're the one who's saying the law is the law. Civil disobedience has a long and well-respected history in this country. And, you know, dumping the tea-
 
 [02:31:21] Art Bell:  
-There's a whole lot of difference between-
+Yeah, but there's a hell of a lot of difference between-
 
-[02:31:23] Bruce Friedrich:  
-The founding of this country, but-
+[02:31:22] Bruce Friedrich:  
+Into the ocean was basically the founding of this country, but-
 
 [02:31:24] Art Bell:  
 Fine, yeah, but-
 
 [02:31:25] Bruce Friedrich:  
-It goes back to the law is the law.
+It goes back to the law is the law, Art.
 
 [02:31:26] Art Bell:  
 Today, the- do you know what would happen if you dumped a bunch of tea today? The EPA would arrest your butt.

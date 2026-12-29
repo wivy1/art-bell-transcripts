@@ -3497,7 +3497,13 @@ Is his last name Manson?
 Ah, yeah. Yeah.
 
 [03:01:58] Caller 47:  
-Anyway, let me let you let me let somebody else get a turn in here. All right. Really cool. Really enjoy it.
+Anyway, let me let you- let me let somebody else get a turn in here. This is-
+
+[03:02:01] Art Bell:  
+All right.
+
+[03:02:01] Caller 47:  
+Really cool. Really enjoy it.
 
 [03:02:02] Art Bell:  
 Thanks for the call. Yeah. Okay. Well, maybe we'll do that. You know, I'm not against that. Let Charlie host it for an hour. Maybe Elizabeth, so she could drive a stake through the heart of the quickening. West of the Rockies, you're on the air.
@@ -3578,10 +3584,16 @@ Yeah, I know. So do I.
 Yeah.
 
 [03:03:39] Art Bell:  
-So do I. And let me tell you, Hoagland is sending the photographs to Doctor Mitchell, so we're all going to be on the same page, and Hoagland can say, "Now take a look at that. What's that? You know." Yeah. So.
+So do I. And let me tell you, Hoagland is sending the photographs to Doctor Mitchell, so we're all going to be on the same page, and Hoagland can say, "Now take a look at that. What's that?" You know?
+
+[03:03:51] Caller 48 (Sampson):  
+Yeah.
+
+[03:03:52] Art Bell:  
+So we'll-
 
 [03:03:52] Caller 48 (Sampson):  
-Yeah, that's. Believe me, I'll be listening. What day is that going to be on, anyway?
+Yeah, that's- Believe me, I'll be- I'll be listening. What day is that going to be on, anyway?
 
 [03:03:55] Art Bell:  
 Wednesday at 1 a.m.

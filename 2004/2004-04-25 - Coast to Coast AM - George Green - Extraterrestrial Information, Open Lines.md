@@ -2873,7 +2873,7 @@ Do you understand the answer I'm giving you?
 Absolutely. Absolutely. I mean, I used to deal with it all the time, and people that like their categories won't go into other categories.
 
 [02:35:58] Art Bell:  
-That's a fact. That's right.
+That's a fact. That's a fact.
 
 [02:36:00] Caller 32 (Joe):  
 Thank you very much.

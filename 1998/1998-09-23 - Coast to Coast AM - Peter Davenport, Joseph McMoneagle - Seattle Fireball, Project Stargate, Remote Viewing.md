@@ -688,7 +688,19 @@ All right, we are about to, in a moment, open the lines. So if you have any ques
 Well, actually, as I said earlier, and I probably wasn't clear enough about it, it unfortunately was not under control condition because I was allowed access to this glass tube without someone in the room with me. So that negates any kind of controls. You know, I could have switched glass tubes or something, but in reality, it was like a test tube, glass test tube that had been melted shut on both ends, and contained within it was a round, probably 2-centimeter-thick, surgical piece of steel, about 7 inches long, and over a period of about eight months, I was able to put about I don't know about a 3.5-centimeter bend in the center of it. One of the difficulties when you start dealing with metals in PK is it's very - unless you're absolutely sure about the metal that's being targeted, it's difficult to say whether or not it would not have done that on its own in any event.
 
 [01:04:56] Art Bell:  
-On its own? On its own? In a sealed glass jar?
+On its own?
+
+[01:04:56] Joseph McMoneagle:  
+So-
+
+[01:04:57] Art Bell:  
+On its own?
+
+[01:04:58] Joseph McMoneagle:  
+Yes.
+
+[01:04:58] Art Bell:  
+In a sealed glass jar?
 
 [01:05:00] Joseph McMoneagle:  
 Yes, that's very possible. There could be some metallurgical defect within the metal itself when it's subjected to certain changes in temperature. As an example, it could have a reaction where it seeks to change shape or go back to an original shape, particularly with metals that have been stamped or die created and machined. That's why spoons are so controversial.
@@ -712,7 +724,13 @@ It shattered.
 And we tried to unwind it by force. I would add. So obviously, if it was going to shatter, it would have shattered if I had rolled it by force. But in this case, it just rolled up like a sheet of paper. It was very easy to do.
 
 [01:06:25] Art Bell:  
-How do people who observe this kind of thing happen keep full touch with reality after they've seen it happen? I mean, I'd be hey, I'm out of here. Well, Joe, you're a scary guy.
+How do people who observe this kind of thing happen keep full touch with reality after they've seen it happen? I mean, I'd be hey, I'm out of here.
+
+[01:06:36] Joseph McMoneagle:  
+Well-
+
+[01:06:36] Art Bell:  
+Joe, you're a scary guy.
 
 [01:06:37] Joseph McMoneagle:  
 The usual reaction is people go into sort of a stunned silence.
@@ -1492,7 +1510,13 @@ Yes, hello. This is Joe from Philadelphia.
 Hello, Joe.
 
 [02:10:55] Caller 11 (Joe):  
-Okay, Art and Joe. Good morning to you all. Right now I'm looking at a poster that my wife has given to me, and it sits above my desk at work, and it says, "Have no fear of what the future holds, for God holds the future." Relating to, you know, your events that you conduct, you know, with yourself and seeing into the future. Do you feel as though we are reaching into areas that are godlike in this? Can we be certain that we are not encroaching on the higher beings' event calendar?
+Okay, Art and Joe. Good morning to you all.
+
+[02:10:58] Joseph McMoneagle:  
+Morning.
+
+[02:10:58] Caller 11 (Joe):  
+Right now I'm looking at a poster that my wife has given to me, and it sits above my desk at work, and it says, "Have no fear of what the future holds, for God holds the future." Relating to, you know, your events that you conduct, you know, with yourself and seeing into the future. Do you feel as though we are reaching into areas that are godlike in this? Can we be certain that we are not encroaching on the higher beings' event calendar?
 
 [02:11:39] Art Bell:  
 Well, interesting way to put it.

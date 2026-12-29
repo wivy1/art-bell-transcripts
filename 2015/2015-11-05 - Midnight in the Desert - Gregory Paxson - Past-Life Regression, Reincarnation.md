@@ -492,13 +492,13 @@ You will absolutely love it. Anyway, and that goes for the audience too. Everybo
 Well, Art, I don't do posthypnotic suggestions at all.
 
 [00:38:05] Art Bell:  
-Everybody says that. Okay.
+Everybody says that. Okay. Well-
 
 [00:38:07] Gregory Paxson:  
-Well, let me give you an example.
+Let me give you an example.
 
 [00:38:09] Art Bell:  
-What do you call it?
+What do you call it? If I-
 
 [00:38:10] Gregory Paxson:  
 I declined to- I you know I don't work with people on smoking issues because I smoke and I'm very fond of it. However, a rather interesting woman of about seventy-two, still working, a real firecracker of a woman, mentioned to me when she came for regressions that her dentist insisted she stop smoking because it was affecting her gums.
@@ -552,7 +552,13 @@ Yeah, I get it.
 Okay. At any rate, 40% of the people who come to see me will honestly say they don't really know why they came to see me. They just had a strong feeling they should do it. So, in terms of percentages, that's the biggest group.
 
 [00:42:03] Art Bell:  
-Is this because you the word on you out there on you is that you do past life regressions? Is that why you think 40% of the? I mean, you know, they knock on the door for some reason, right?
+Is this because-
+
+[00:42:04] Gregory Paxson:  
+After that, there-
+
+[00:42:04] Art Bell:  
+Is this because you- the word on you out there on you is that you do past life regressions? Is that why you think 40% of the? I mean, you know, they knock on the door for some reason, right?
 
 [00:42:20] Gregory Paxson:  
 You know what shows up, Al, is for example- Art. Forgive me.
@@ -1747,10 +1753,16 @@ I picked Art because I'm talking to you.
 Okay.
 
 [01:43:11] Gregory Paxson:  
-Okay. I use the name of the person of the client.
+Okay. I use the name of the person,
+
+[01:43:13] Art Bell:  
+I see.
+
+[01:43:14] Gregory Paxson:  
+Of the client.
 
 [01:43:14] Art Bell:  
-I get it right.
+I- I get it. Right.
 
 [01:43:16] Gregory Paxson:  
 And then they'll describe looking, usually looking down, and I'll ask them, you know, where are you looking at them from? A person. Very often, a child. Very often, very young, one or two or three years old, but it could be an adult. And then I'll ask them if there's a time when they get closer, and they will say yes. And then I'll also ask, is there something about them that attracted your attention? Yes or no. And there's usually a yes, and some reason is given. In one case, I remember vividly, the answer was as he looked down at this little one and a half or two year old girl, he said, "Happy." He was attracted to her happiness and got into her body and had been riding around with her for you know all those years until she was 40 when I did the session with her. But when that shows up, then the past life the person has described belongs to the entity that's been riding around with them, and not to the person I'm working with.

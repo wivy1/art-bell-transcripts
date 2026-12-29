@@ -862,7 +862,13 @@ Bummer. Listen, I've got to go.
 Well, I'm going to be sending you a letter soon.
 
 [01:00:58] Art Bell:  
-I'll definitely look forward to that. All right. All right. All right. Take care. Probably a hairy butt, huh? All night radio. We'll be right back.
+I'll definitely look forward to that. All right?
+
+[01:01:00] Caller 10 (Maja):  
+All right.
+
+[01:01:01] Art Bell:  
+All right. Take care. Probably a hairy butt, huh? All night radio. We'll be right back.
 
 [01:02:50] Art Bell:  
 Good morning, everybody. It's great to be here this morning.
@@ -1251,7 +1257,13 @@ But see, she's the thing is, she says she doesn't know anything about the Clinto
 She because she can take it the gut. She could go down.
 
 [01:15:28] Art Bell:  
-Why Why would she go down for the Clintons? Well, would you do Would you look Would you do Well, would you do 18 months for the Clintons?
+Why, why would she go down for the Clintons?
+
+[01:15:31] Caller 15 (Antonio):  
+Well, she's-
+
+[01:15:32] Art Bell:  
+Would you do- Would you- Look, would you do- Well, would you do 18 months for the Clintons?
 
 [01:15:37] Caller 15 (Antonio):  
 I did five years.
@@ -1278,7 +1290,13 @@ I think it's already in the offering.
 Oh yeah, right. I'm sure. No, I. You know, the way I think about it, she says she doesn't know anything. Starr says the accusations that he's putting pressure on her to get information about the Clintons are a bunch of baloney. I'm not sure that I buy the whole thing because I think she'd sing, because I would.
 
 [01:16:14] Caller 15 (Antonio):  
-Would you? Hell yes. They tried to get me to sing when I was a political prisoner, and I said no. And I went through and I did my time, like she's doing.
+Would you?
+
+[01:16:15] Art Bell:  
+Hell yes.
+
+[01:16:16] Caller 15 (Antonio):  
+They tried to get me to sing when I was a political prisoner, and I said no. And I went through and I did my time, like she's doing.
 
 [01:16:21] Art Bell:  
 No, no, no. Now what do you mean you were a political prisoner?
@@ -2034,7 +2052,19 @@ So do I. That makes two of us. So just bear with it. Do the best you can.
 Okay. Anyway, you hear rumors. You know, after a tragedy like that, and I heard two rumors that that I thought would have probably been followed up by some additional information. One rumor was that there was a man that was on the plane before it took off, and he was told to get off the plane, and he was of Middle East descent, I believe they said. And they said he might have left something behind. And also, there were two men that supposedly rented a boat, you know, off of the, you know, and
 
 [01:58:33] Art Bell:  
-Okay. Well, let me let's take one at a time, all right? Okay. If there was somebody on the plane told to get off, then somebody is utterly not doing their job, because number one, all the security occurs before you get on the aircraft, right?
+Okay. Well, let me let's take one at a time, all right?
+
+[01:58:36] Caller 25:  
+Okay.
+
+[01:58:37] Art Bell:  
+If there was somebody on the plane told to get off,
+
+[01:58:41] Caller 25:  
+Mm-hmm.
+
+[01:58:42] Art Bell:  
+then somebody is utterly not doing their job, because number one, all the security occurs before you get on the aircraft, right?
 
 [01:58:49] Caller 25:  
 I think so.
@@ -2211,16 +2241,19 @@ Huh, uh huh. So if I told you you're my favorite alien lately,
 I beg pardon.
 
 [02:03:06] Caller 26 (Jenny):  
-I said, if I told you that you're my favorite alien lately,
-
-[02:03:09] Art Bell:  
-Because
+I said, have I told you that you're my favorite alien lately?
 
 [02:03:10] Caller 26 (Jenny):  
-You are.
+Because you are.
 
 [02:03:11] Art Bell:  
-Well, you're sweet. Thank you, dear. Good night. All right, good night. That is our ten. We call her a 10 for a good reason. Boy, that just sets your mind buzzing. An anti-gravity bed. Just imagine the applications. Many of which I wouldn't even discuss on this radio show for an anti-gravity bed. Nothing that would, of course, completely remove gravity, but anything that would take, say, 75% of the gravity away. The applications for that are totally mind boggling. An anti-gravity bed. Oh man. The next billionaire. That's who you'd have. Billion dollars, you'd make a billion easy. We'll be right back.
+Well, you're sweet. Thank you, dear.
+
+[02:03:12] Caller 26 (Jenny):  
+Good night.
+
+[02:03:13] Art Bell:  
+All right, good night. That is our ten. We call her a 10 for a good reason. Boy, that just sets your mind buzzing. An anti-gravity bed. Just imagine the applications. Many of which I wouldn't even discuss on this radio show for an anti-gravity bed. Nothing that would, of course, completely remove gravity, but anything that would take, say, 75% of the gravity away. The applications for that are totally mind boggling. An anti-gravity bed. Oh man. The next billionaire. That's who you'd have. Billion dollars, you'd make a billion easy. We'll be right back.
 
 [02:05:09] Art Bell:  
 Figure you need a little adrenaline. Just about this time of the morning, they do it. Pointer Sisters. You know how I like them. Good morning, everybody, and welcome back to Coast to Coast AM. I'm Art Bell, and I've got a word here about aliens in Vermont. It's a follow-up fax to that phone call of just a little while ago about the whole sky there.
@@ -2430,13 +2463,19 @@ Yeah, I'll tell you where you can still get it.
 Where is that at?
 
 [02:14:39] Art Bell:  
-We have a bulletin board here in Pahrump, Nevada. Right. And I thought that it was still available on my web page, but if you can't get it there,
+We have a bulletin board here in Pahrump, Nevada.
+
+[02:14:42] Caller 29 (Steve):  
+Right.
+
+[02:14:43] Art Bell:  
+And I thought that it was still available on my web page, but if you can't get it there,
 
 [02:14:47] Caller 29 (Steve):  
-No, call my call.
+No-
 
-[02:14:49] Art Bell:  
-Listen to me. Call my bulletin board.
+[02:14:48] Art Bell:  
+Call my- Call- Listen to me. Call my bulletin board.
 
 [02:14:51] Caller 29 (Steve):  
 Oh, okay.

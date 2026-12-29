@@ -29,12 +29,16 @@ I'm doing all right. Where are you?
 I am in Salt Lake City.
 
 [00:26:34] Art Bell:  
-Salt Lake City.
+Salt Lake City. Okay.
 
 [00:26:36] Caller 1 (Michelle):  
-Okay. Yeah.
+Yeah. This is Michelle. The other night you had mentioned something about the Pentagon and the airplane and everything.
 
-This is Michelle. The other night you had mentioned something about the Pentagon and the airplane and everything. And the other night I saw a blurb about it on the news. I think it was with Dan Rather, one of the evening shows.
+[00:26:42] Art Bell:  
+Uh-huh.
+
+[00:26:42] Caller 1 (Michelle):  
+And the other night I saw a blurb about it on the news. I think it was with Dan Rather, one of the evening shows.
 
 [00:26:47] Art Bell:  
 Yes.
@@ -766,13 +770,19 @@ It varies a great deal. Some of the first ones that were found, and they were fo
 Jocelyn Bell.
 
 [01:03:30] Seth Shostak:  
-She happened to notice that in one particular direction they were looking at, they got these radio signals that came in not as a steady hiss, but as a series of pulses, about once a second.
+She happened to notice that in one particular direction they were looking at, they got these radio signals that came in not as a steady hiss, but as a series of pulses.
+
+[01:03:43] Art Bell:  
+Uh-huh.
+
+[01:03:43] Seth Shostak:  
+About once a second.
 
 [01:03:44] Art Bell:  
-Right. Okay. and
+Right. Okay.
 
 [01:03:45] Seth Shostak:  
-For a while they called them LGMs, little green men, because
+Right. And for a while they called them LGMs, little green men, because
 
 [01:03:50] Art Bell:  
 Because they didn't know what they were.
@@ -1429,10 +1439,10 @@ Yes, suppose it did.
 What would happen? Well, you know, the telescope would sort through all the signals that it found in the last five minutes of observing, and you know, our equipment would check it all out and would come up with a handful of signals that look like there might be it. It does that every five minutes. Nothing special there, right? And it would, you know, then decide that well, all of these signals but one look like they're interference, and this one that looks good looks good enough that I ought to move the telescope off.
 
 [01:54:17] Art Bell:  
-So
+Mm-hmm.
 
-[01:54:17] Seth Shostak:  
-It would beep at you, but you know, it does that every couple of hours, right? And it would move off, and then maybe it wouldn't find the signal, so it would beep again, and then it would go back to the star. All of this happens all the time, so it would be, you know, a couple of hours. You only get a couple hours on each star.
+[01:54:18] Seth Shostak:  
+So it would beep at you, but you know, it does that every couple of hours, right? And it would move off, and then maybe it wouldn't find the signal, so it would beep again, and then it would go back to the star. All of this happens all the time, so it would be, you know, a couple of hours. You only get a couple hours on each star.
 
 [01:54:36] Art Bell:  
 I know, but if it just kept beeping and beeping and beeping,

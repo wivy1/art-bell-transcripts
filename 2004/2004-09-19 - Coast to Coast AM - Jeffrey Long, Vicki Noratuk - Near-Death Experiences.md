@@ -953,7 +953,13 @@ Yes, for me, there are people that have differences in that, but for me, and for
 That was question number two, sitting right on my screen. I've always wanted to know, says Kim in Edmonton, Alberta, if blind people dream.
 
 [01:09:36] Vicki Noratuk:  
-Those who have lost their sight later in life, or you know, after they have been able to see for a little bit of time, at least, even like two or three years or something like that. They have visual impressions in their dreams, but those of us who are blind from birth do not, and we also do not have rapid eye movement sleep.
+Those who have lost their sight later in life, or you know, after they have been able to see for a little bit of time, at least, even like two or three years or something like that. They have visual impressions in their dreams, but those of us who are blind from birth do not, and-
+
+[01:09:52] Art Bell:  
+Oh.
+
+[01:09:53] Vicki Noratuk:  
+We also do not have rapid eye movement sleep.
 
 [01:09:56] Art Bell:  
 Really? So, doctor, help me here. That rapid eye movement-you would think it would happen to everybody, but she's saying not her.

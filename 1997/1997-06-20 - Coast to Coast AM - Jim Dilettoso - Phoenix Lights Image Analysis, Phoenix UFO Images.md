@@ -190,8 +190,14 @@ That was the eight o'clock stuff.
 [00:17:35] Art Bell:  
 The V formation was the eight o'clock stuff.
 
-[00:17:39] Jim Dilettoso:  
-Right. Huh. And by the time it had come, well, basically all the time it was V formation, except when people were seeing pairs of isolated lights, large orbs. What was seen by truck driver Bill Greiner over Luke Air Force Base was a pair of orbs.
+[00:17:37] Jim Dilettoso:  
+Right.
+
+[00:17:39] Art Bell:  
+Huh.
+
+[00:17:40] Jim Dilettoso:  
+And by the time it had come, well, basically all the time it was V formation, except when people were seeing pairs of isolated lights, large orbs. What was seen by truck driver Bill Greiner over Luke Air Force Base was a pair of orbs.
 
 [00:17:58] Art Bell:  
 Right. The Talkback Live, which tried to do a whole segment on it earlier on CNN,
@@ -371,7 +377,19 @@ Well, I guess that begs many questions. Why it was not a gigantic story back on 
 Yes,
 
 [00:34:37] Art Bell:  
-There are a lot of people here who smell agenda. Yes, and I'm sort of one of them. I'm not certainly denying that it occurred. I mean, up on my website, thank you very much for sending photographs. We've got three separate pictures. Yes, picture one, two, and three. Would you like to describe for the audience? Can you describe?
+There are a lot of people here who smell agenda.
+
+[00:34:41] Jim Dilettoso:  
+Yes.
+
+[00:34:42] Art Bell:  
+And I'm sort of one of them. I'm not certainly denying that it occurred. I mean, up on my website, thank you very much for sending photographs. We've got, we've got three separate pictures.
+
+[00:34:55] Jim Dilettoso:  
+Yes.
+
+[00:34:56] Art Bell:  
+Picture one, two, and three. Would you like to describe for the audience? Can you describe?
 
 [00:35:00] Jim Dilettoso:  
 Yes.
@@ -821,7 +839,25 @@ Sure.
 Inevitably, the topographical map from U.S. Geological Survey in 3D was the key to be able to get exacting lines of sight, match up the videos and match up the daytime shots, and the whole idea about it being always ran into the background here of if someone shot up flares, where did they shoot them from to get them up there? Why did they shoot them up? What was their motivation and their purpose? And when coordinating all of this, we're saying, well, gee, what a coincidence with this major thing going on for the previous hour and a half. Wouldn't everyone from the sheriff's and police departments to the air traffic controllers be on radio? And anyone like the DEA would know this is not the time to shoot up flares.
 
 [01:02:52] Caller 1 (Richard Motzer):  
-Okay, let me respond to that. There was flares done Monday night, Tuesday night, Wednesday night by whom? We don't know, but even your witnesses took pictures of it. We have Steve's video and the triangle formation. There's no agreement that those are of flares. He shot video, but I'm saying who said that they are flares? We have had this going on, and the big difference between all the other nights was that the altitude was extremely high for these. I want, I don't want to miss one point here. I want to get to the real agenda why Jim needs the ten o'clock footage to be UFOs, and that is because there is a possible movie deal with Dr. L, and they have to make that footage that they have.
+Okay, let me respond to that. There was flares done Monday night, Tuesday night, Wednesday night.
+
+[01:02:58] Jim Dilettoso:  
+By whom?
+
+[01:02:59] Caller 1 (Richard Motzer):  
+We don't know, but even your witnesses took pictures of it. We have Steve's video and the triangle formation-
+
+[01:03:04] Jim Dilettoso:  
+There's no agreement that those are of flares. He shot video, but-
+
+[01:03:07] Caller 1 (Richard Motzer):  
+I'm saying-
+
+[01:03:08] Jim Dilettoso:  
+Who said that they are flares?
+
+[01:03:09] Caller 1 (Richard Motzer):  
+For three months, we have had this going on, and the big difference between all the other nights was that the altitude was extremely high for these. I want, I don't want to miss one point here. I want to get to the real agenda why Jim needs the ten o'clock footage to be UFOs, and that is because there is a possible movie deal with Dr. L, and they have to make that footage that they have.
 
 [01:03:32] Jim Dilettoso:  
 There is no movie deal.
@@ -929,7 +965,13 @@ Jim, you know that there's only 230 lines of resolution compared to four thousan
 I'm not. I'm being very serious about what I'm doing, and I can't believe that a discussion about an event of this importance has deteriorated into this.
 
 [01:08:04] Caller 1 (Richard Motzer):  
-It hasn't deteriorated at all. Okay. You've been you with your other people have presented a one line or one biased view of this, and we're trying to present. We're not saying that everything is. We're calling the ten o'clock event what it is, but we know you need that footage to go with the other.
+It hasn't deteriorated at all.
+
+[01:08:08] Jim Dilettoso:  
+Okay.
+
+[01:08:09] Caller 1 (Richard Motzer):  
+You've been, you've been, you with your other people have presented a one line or one biased view of this, and we're trying to present. We're not saying that everything is. We're calling the ten o'clock event what it is, but we know you need that footage to go with the other.
 
 [01:08:22] Art Bell:  
 Richard, Richard, you yeah. Let's center on the ten o'clock event. All right, Richard, you're saying it's flares.
@@ -944,7 +986,19 @@ But you have not offered proof.
 In my opinion, you will be getting stuff in the mail as I talked to you this afternoon about.
 
 [01:08:36] Art Bell:  
-Yeah, but what we need is somebody from the National Guard, if that's what you're claiming, right? Who says, right? I fired flares, and it really is a fair.
+Yeah, but what we need is somebody from the National Guard, if that's what you're claiming-
+
+[01:08:43] Caller 1 (Richard Motzer):  
+Right.
+
+[01:08:44] Art Bell:  
+Who says-
+
+[01:08:45] Caller 1 (Richard Motzer):  
+Right.
+
+[01:08:45] Art Bell:  
+I fired flares, and it really is a fair.
 
 [01:08:50] Caller 1 (Richard Motzer):  
 Oh, I have no question about it.

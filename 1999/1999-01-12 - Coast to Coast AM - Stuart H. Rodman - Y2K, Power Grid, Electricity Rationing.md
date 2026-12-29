@@ -411,7 +411,7 @@ No. No, no. Unfortunately, not. That would be quite amusing. But no, they don't.
 Even when angry?
 
 [00:26:15] Caller 3 (Charles):  
-Again?
+Say again?
 
 [00:26:15] Art Bell:  
 I said even when angry.
@@ -623,16 +623,16 @@ So you know now, a lot of people are going to be asking you about this.
 Let them ask.
 
 [00:33:25] Caller 4 (Errol):  
-Okay. Well, anyway, it's great to talk to you, and I don't want to mean to make you mad or anything. I'm just trying to figure out what you're. No, you're not.
+Okay. Well, anyway, it's great to talk to you, and I don't want to mean to make you mad or anything. I'm just trying to figure out what this is, and-
 
-[00:33:31] Art Bell:  
-No, you're not. I'm sorry you missed it.
+[00:33:30] Art Bell:  
+Oh, you're not. No, you're not. I'm sorry you missed it. Now-
 
 [00:33:33] Caller 4 (Errol):  
-Now, was it worth it? Was it worth the hype or whatever? I'm. I'm getting letting it up to me,
+Was it worth it? Was it worth the hype or whatever? I'm. I'm getting letting it up to be, or-
 
 [00:33:38] Art Bell:  
-Or is the understanding of life itself worth it?
+Is the understanding of life itself worth it?
 
 [00:33:43] Caller 4 (Errol):  
 Wow. Well, anyway, I got to go.
@@ -1625,7 +1625,7 @@ All right, let's start with this. Since we're talking about the media, why is th
 Yeah, that's a tremendous puzzle to me. Now, I have seen references to it, and I don't know if it's appropriate to mention some of the commercial media outlets by name, but I have.
 
 [01:20:59] Art Bell:  
-No, care.
+No, I don't care.
 
 [01:21:00] Stuart H. Rodman:  
 Okay, MSNBC certainly, at least on their website, has provided some coverage to the Senate hearings last summer, and they identified in their story, NERC.
@@ -1874,10 +1874,10 @@ And because of the fact that the excess capacity around the nation was already a
 You couldn't get
 
 [01:41:33] Stuart H. Rodman:  
-Nothing left.
+Nothing left for us.
 
 [01:41:33] Art Bell:  
-I got you.
+I got you. Mm-hmm.
 
 [01:41:35] Stuart H. Rodman:  
 So on Christmas Eve, we were told on maybe 15 minutes' notice that our power was going to be turned off, and it would be turned off deliberately for everybody, and it would be turned off for about two hours.
@@ -2996,7 +2996,7 @@ Yeah, me too.
 And short, you know, short of the answers, my only advice is to do at least minimal preparation.
 
 [02:40:26] Caller 20 (Troy):  
-Right. Do you think it's a? You gathering around. I have friends that I've hunted in the area with. I grew up on a ranch out in the Palomino Valley area, and I've got I have friends that now we're getting together and actually, you know, we're mobilizing. I guess we don't really bring weapons because we all know that we have weapons and we're not weirdos. You know, so those are like the last case, worst case scenario. If we had to pull our weapons out, we're more mobilizing to start to go back to our roots where we used to, for fun, have these field trainings. I guess you could call them. I guess the Cub Scouts do it too. We did it as kids because there were no Cub Scouts out in the sticks. But as far as snaring animals, you know, tracking, just different. You know, survival techniques, and so we're there's about 11 of us now. And I'm just curious if you've had anybody else call that just that said that they might be, you know, making. I hate to call it a unit because the word militia nowadays is a bad buzzword because you got to be some weirdo to be in a militia now, and I'm not in a militia, but I guess you could call it.
+Right. Do you think it's a- You know, I started gathering around. I have friends that I've hunted in the area with. I grew up on a ranch out in the Palomino Valley area, and I've got I have friends that now we're getting together and actually, you know, we're mobilizing. I guess we don't really bring weapons because we all know that we have weapons and we're not weirdos. You know, so those are like the last case, worst case scenario. If we had to pull our weapons out, we're more mobilizing to start to go back to our roots where we used to, for fun, have these field trainings. I guess you could call them. I guess the Cub Scouts do it too. We did it as kids because there were no Cub Scouts out in the sticks. But as far as snaring animals, you know, tracking, just different. You know, survival techniques, and so we're there's about 11 of us now. And I'm just curious if you've had anybody else call that just that said that they might be, you know, making. I hate to call it a unit because the word militia nowadays is a bad buzzword because you got to be some weirdo to be in a militia now, and I'm not in a militia, but I guess you could call it.
 
 [02:41:41] Art Bell:  
 Okay, let me tell you what I think. All right, I have plenty of protection in terms of weapons. You know, we still have the Second Amendment in this country, and you're allowed to have guns, and I have guns. They're the last thing that you would ever want to have to use. I mean, I think the best thing that everybody can do locally, if you're aware that there's going to be a problem, one way to keep from having to use the last line of defense is to go and begin making people in your community aware that there may be a problem and that they people shouldn't panic, but they should quietly prepare for a period of disruption, and that's your best defense. In other words, if your neighbors, left, right, forward, rear, and around you are prepared, you're less likely to have to deal with the neighbor who wants what you have. Does that make sense? I hope so. West of the Rockies, you're on the air. Hi.
@@ -3221,13 +3221,13 @@ I know.
 Much less a bank, an electric utility, or telecommunications.
 
 [02:49:26] Art Bell:  
-I know. We really don't understand.
+I know.
 
-[02:49:29] Caller 22:  
-I've written a couple magazine articles for it up here,
+[02:49:27] Caller 22:  
+We really don't understand. I've written a couple magazine articles for it up here, and-
 
 [02:49:31] Art Bell:  
-And I'm very concerned about my own job. Actually,
+I'm very concerned about my own job, actually.
 
 [02:49:34] Caller 22:  
 No, you will be there because people will string mile long antennas to get you.

@@ -224,10 +224,10 @@ The roses in general.
 And so, what happened?
 
 [00:28:03] Caller 4:  
-Well, we got home, and then we had a call that our very close cousin of hers had passed away.
+Well, we got home, and then we had a call that a very close cousin of hers had passed away.
 
 [00:28:10] Art Bell:  
-I'm not okay. Well, I appreciate your call. I'm not sure that's a talent that I would want, nor that. Well, I suppose people would call you. Hey, smell any roses? Do I smell like roses? I don't know. These kinds of things exist all around us. Human talents that I suppose we have a sort of a, you know, I don't know, sixth sense, whatever you want to call it. There's been a million different phrases: feminine intuition, truck driver rose smellin', whatever. East of the Rockies, you're on the air. Hi. Hello? Going once.
+I'm not- Okay. Well, I appreciate your call. I'm not sure that's a talent that I would want, nor that. Well, I suppose people would call you. Hey, smell any roses? Do I smell like roses? I don't know. These kinds of things exist all around us. Human talents that I suppose we have a sort of a, you know, I don't know, sixth sense, whatever you want to call it. There's been a million different phrases: feminine intuition, truck driver rose smellin', whatever. East of the Rockies, you're on the air. Hi. Hello? Going once.
 
 [00:28:51] Caller 5:  
 Hello?
@@ -800,7 +800,7 @@ Well, the my read on it is the United States security does not want the Japanese
 Why not?
 
 [00:59:59] James McCanney:  
-My read on it is that they have, in fact, discovered the remnants of ancient civilizations there.
+My read on it is that they have, in fact, discovered the remnants of ancient civilizations there. And-
 
 [01:00:10] Art Bell:  
 We agree.
@@ -1262,7 +1262,13 @@ Well, there's a lot of confluence of energy sources, let's say, but it's the maj
 We do indeed,
 
 [01:34:29] James McCanney:  
-And we know this energy is flowing down there. It's just that standard meteorological science has not caught up with that fact yet. But a simple energy calculation, something that every freshman physics student is taught to do, has not been done by our meteorological international community.
+And we know this energy is flowing down there. It's just that standard meteorological science has not caught up with that fact
+
+[01:34:36] Art Bell:  
+Mm-hmm.
+
+[01:34:37] James McCanney:  
+yet. But a simple energy calculation, something that every freshman physics student is taught to do, has not been done by our meteorological international community.
 
 [01:34:49] Art Bell:  
 Wouldn't you think that if Tesla had successfully tapped the energy from the ionosphere, that he would have done measurements which would be included in his research papers?
@@ -2174,16 +2180,22 @@ Been a listener with the whole family. We love you.
 Happy to have you here.
 
 [02:37:40] Caller 16:  
-Yeah, Professor, you're killing me. Some of the details seem like they're really missing on the theory of the people from Atlantis going up to space and Mars. And I understand, you know, the concept that they seem to have been technologically advanced, but you never really gave any. Where did you get the archaeological facts? Or
+Yeah, Professor, you're killing me. Some of the details seem like they're really missing on the theory of the people from Atlantis going up to space and Mars. And I understand, you know, the concept that they seem to have been technologically advanced, but you never really gave any. Where did you get the archaeological facts or- or the findings?
 
 [02:38:01] Art Bell:  
-Yeah, I kind of. I'm with you, caller. I have the same problem, Professor. Let's try it again. Okay. That was a very hard unanswered question. You're an archaeologist. Where is any evidence of a civilization on Atlantis or anywhere else that ever became civilized to the spacefaring point? Where is any evidence of that?
+Yeah, I kind of. I'm with you, caller. I have the same problem, Professor. Let's try it again.
+
+[02:38:09] James McCanney:  
+Okay.
+
+[02:38:10] Art Bell:  
+That was a very hard unanswered question. You're an archaeologist. Where is any evidence of a civilization on Atlantis or anywhere else that ever became civilized to the spacefaring point? Where is any evidence of that?
 
 [02:38:29] James McCanney:  
 Okay, let's look at the. In fact, my book *Atlantis to Tesla: The Kolbrin Connection* goes into this entire discussion.
 
 [02:38:39] Art Bell:  
-Just give us enough of it.
+Just give us enough of it to answer the question.
 
 [02:38:40] James McCanney:  
 And it's a logical discussion.
@@ -2285,7 +2297,7 @@ My second question-
 And that's what I mean about archaeology. Anything that comes out of archaeology that deals with ancient technology is slam dunked. And that's why when the one caller asked, "Do I have positive archaeological evidence of Atlantis?" No, but I believe that the higher levels of you know people in the world have been finding these things and basically hiding them one by one as they find them.
 
 [02:43:30] Art Bell:  
-Yeah, I stood with Zahi Hawass, the director at that time at Giza, and he said they were going to do that, put the capstone back on. Then I remember the sudden news article saying, "Oh no, that got scotched."
+Yeah, I stood with Zahi Hawass, the director at that time at Giza, and he said they were going to do that, put the capstone back on. Then I remember the sudden news article saying, "Oh no, that got scotched." So-
 
 [02:43:42] James McCanney:  
 So somebody was crossing a line.
@@ -2354,7 +2366,13 @@ Well, they weren't busy, and then you're suddenly you know you're in a van size 
 All right, but I mean, what are you suggesting should have occurred?
 
 [02:48:17] Caller 19:  
-I think a profound change, a sea change in those men's hearts. A kind of philosophical bent would have occurred. They would have talked about that experience. They would have talked about it to us. They would have told us what it was like. Something would have happened when the door of the spacecraft closed and the LM went down. The command pilot module, pilot thing up there would have changed. All right, he would have changed.
+I think a profound change, a sea change in those men's hearts. A kind of philosophical bent would have occurred. They would have talked about that experience. They would have talked about it to us. They would have told us what it was like. Something would have happened when the door of the spacecraft closed and the LM went down. The command pilot module, pilot staying up there would have changed.
+
+[02:48:43] Art Bell:  
+All right.
+
+[02:48:44] Caller 19:  
+He would have changed.
 
 [02:48:45] James McCanney:  
 I think many of these things that we're talking about would be, you know, become more topics of conversation if we knew for a fact they didn't go.

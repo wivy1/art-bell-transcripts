@@ -492,10 +492,10 @@ J. C., don't get carried away. I can't let you use phrases like that either. Fir
 Yeah.
 
 [00:13:33] J. C.:  
-Well, no matter. Wait a minute. Wait a minute.
+Well, no matter. Wait a minute. Wait a minute. Before this.
 
 [00:13:35] Art Bell:  
-Before this. No, no, no. Now don't go backtracking, or I'll have to hit the same again. That's all right. Go ahead, caller.
+No, no, no. Now don't go backtracking, or I'll have to hit the thing again. That's all right. Go ahead, caller.
 
 [00:13:40] Caller 4 (Bishop Adam):  
 Yes, sir. This is Bishop Adam. I am the bishop of a very large Christian congregation.

@@ -946,8 +946,17 @@ Good morning. We only have a short time with Benjamin Creme. He's got an obligat
 [01:21:19] Benjamin Creme:  
 It's a talk at the in New York at the Hotel Pennsylvania, the Skytop Ballroom, which is on Seventh Avenue, opposite the Madison Square Garden. Seventh Avenue and 33rd Street, New York City.
 
-[01:21:36] Benjamin Creme:  
-And it will be a lecture on the emergence of Maitreya, the World Teacher.
+[01:21:36] Art Bell:  
+And it will be—
+
+[01:21:37] Benjamin Creme:  
+A lecture on the emergence of Maitreya,
+
+[01:21:40] Art Bell:  
+Uh-huh.
+
+[01:21:40] Benjamin Creme:  
+The World Teacher.
 
 [01:21:41] Art Bell:  
 And so, if people want to know more, they can find out more later today.
@@ -1973,7 +1982,13 @@ Hi, this is Casey calling from Colorado Springs. KVOR Hot Talk 1300.
 That's way to do it. You're going to have to yell. You're not too loud.
 
 [02:14:49] Caller 20 (Casey):  
-Okay. Better. Maybe it's just me, Art, but I think maybe I've just gone too cynical in my old age or something. But I've just never heard of a Messiah always hitting his favorite disciple up for bucks every time he sees him. I mean, is that strange? Is it just me, or you know? I mean.
+Okay.
+
+[02:14:50] Art Bell:  
+Better.
+
+[02:14:50] Caller 20 (Casey):  
+Maybe it's just me, Art, but I think maybe I've just gone too cynical in my old age or something. But I've just never heard of a Messiah always hitting his favorite disciple up for bucks every time he sees him. I mean, is that strange? Is it just me, or you know? I mean.
 
 [02:15:09] Art Bell:  
 Well, it might be just you.

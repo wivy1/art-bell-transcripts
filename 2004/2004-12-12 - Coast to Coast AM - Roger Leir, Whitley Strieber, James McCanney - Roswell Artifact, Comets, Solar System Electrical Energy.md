@@ -308,7 +308,13 @@ Knew a lot of secrets.
 Did he give you any idea of what this gentle pressure consisted of?
 
 [00:19:47] Whitley Strieber:  
-Yeah, I had the impression that it came from the military. It came from friends of his in the military. I don't know exactly who they were, but it was pressure that he was not interested in. And basically, he just ignored it. But he wanted me to know that it was there.
+Yeah, I had the impression that it came from the military. It came from friends of his in the military.
+
+[00:19:54] Art Bell:  
+Huh.
+
+[00:19:54] Whitley Strieber:  
+I don't know exactly who they were, but it was pressure that he was not interested in. And basically, he just ignored it. But he wanted me to know that it was there.
 
 [00:20:05] Art Bell:  
 Well, tied in with everything else we've already heard about this, that begins to be meaningful. Now you might disregard that otherwise, but already there's quite a history of-
@@ -922,7 +928,13 @@ And what did in what way has it been classed? What is it?
 Well,
 
 [01:12:49] Art Bell:  
-If it's the size of Pluto, now I know Pluto has it's been suggested its planetary status ought to be yanked. It shouldn't be called a planet. Some astronomers went through that. So if Sedna's as big as Pluto, then what is it?
+If it's the size of Pluto, now I know Pluto has it's been suggested its planetary status ought to be yanked. It shouldn't be called a planet.
+
+[01:12:59] James McCanney:  
+Right.
+
+[01:12:59] Art Bell:  
+Some astronomers went through that. So if Sedna's as big as Pluto, then what is it?
 
 [01:13:04] James McCanney:  
 Well, it's a red object. It has a surface composition apparently something like Mars, but it's highly reflective, which implies it has a coating, a sheen coating of ice on it, like water ice. So it's like a mirrored surface. So they don't really know yet. It's very interesting. One of the items that I just added to our list here is that Quaoar, which is another object just like Sedna, newly discovered Kuiper object, 783 miles in diameter, so fairly big round object, has volcanism on it. So all of a sudden,
@@ -1051,10 +1063,10 @@ Yeah, absolutely. If they are up there, they will be able to see them, and they'
 Good.
 
 [01:22:52] James McCanney:  
-Within- And-
+Within- and I also-
 
 [01:22:53] Art Bell:  
-That said, it's not impossible for something like that to occur. But I mean, people want to be very clear. There's a lot floating around on the internet, and-
+Good. And that said, it's not impossible for something like that to occur. But I mean, people want to be very clear. There's a lot floating around on the internet, and-
 
 [01:23:01] James McCanney:  
 Right.

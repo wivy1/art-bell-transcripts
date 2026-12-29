@@ -245,10 +245,10 @@ In Sumter?
 Yeah.
 
 [00:38:30] Art Bell:  
-Okay.
+Okay. Good.
 
 [00:38:32] Caller 6 (Jeff):  
-Good. And I've got two things. You know, you're talking about the flying car and all.
+And I've got two things. You know, you're talking about the flying car and all.
 
 [00:38:36] Art Bell:  
 Yes. The oh yes.
@@ -1481,7 +1481,13 @@ Well, I think that, like any new system, it's going to have to prove itself. It'
 Ah, bet, and maybe worse. Of course, now again though, in a car, you know, if you're even halfway cool, you have a standard transmission, not an automatic, stupid, dummy transmission, and you enjoy switching gears and feeling the power when you tromp it to the floor and all of that stuff. Now that's pretty much gone with the Skycar.
 
 [02:21:27] Paul Moller:  
-Well, I know if you know you can fly this vehicle just like you fly an airplane. You can do loops and rolls and any of those things. Oh, just don't do them within the controlled airspace, so to speak.
+Well, I know if you know you can fly this vehicle just like you fly an airplane. You can do loops and rolls and any of those things.
+
+[02:21:35] Art Bell:  
+Oh!
+
+[02:21:35] Paul Moller:  
+Just don't do them within the controlled airspace, so to speak.
 
 [02:21:38] Art Bell:  
 Oh,
@@ -1529,7 +1535,13 @@ But directly answer the question: the license that would be involved, you envisi
 It would be simpler than a driver's license.
 
 [02:24:12] Art Bell:  
-Oh, really? Really?
+Oh!
+
+[02:24:12] Paul Moller:  
+Put it that way.
+
+[02:24:12] Art Bell:  
+Really? Really?
 
 [02:24:13] Paul Moller:  
 Yes, it's definitely.
@@ -1832,7 +1844,7 @@ And I had a question for you. Well, a couple actually. First of all, are you get
 Well, right-
 
 [02:42:42] Caller 15:  
-That billany eight.
+That delineate?
 
 [02:42:43] Paul Moller:  
 Well, right now there is no highway in the sky in the way that we would envision it, but that is being worked on. I mean, if you study some of the what they call the various controls networks that they're proposing to put in place, that is going to come about. And again, as I said, it's going to be like highways. Every vehicle is going to be going down this highway at the same speed, following each other in a controlled manner. I don't. Sorry.

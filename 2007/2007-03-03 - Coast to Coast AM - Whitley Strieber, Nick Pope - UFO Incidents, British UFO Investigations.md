@@ -566,7 +566,13 @@ A few years ago, I met some people from the Italian Air Force, and they were qui
 Is there somebody who filled your slot in Britain when you left?
 
 [01:19:14] Nick Pope:  
-Yes, indeed. Huh. The problem was that as I left, people began to take another look at this, and at about the same time, we began to realize that we would get a Freedom of Information Act. And I had years ago made a prediction because I think it will amaze a lot of people that Britain didn't actually have a Freedom of Information Act until very recently. We like to call ourselves the mother of all democracies, but in fact, it only came in into force in the year 2000. But I predicted many years ago UFOs would be the big subject under FOI, and it was.
+Yes, indeed.
+
+[01:19:16] Art Bell:  
+Uh-huh.
+
+[01:19:18] Nick Pope:  
+The problem was that as I left, people began to take another look at this, and at about the same time, we began to realize that we would get a Freedom of Information Act. And I had years ago made a prediction because I think it will amaze a lot of people that Britain didn't actually have a Freedom of Information Act until very recently. We like to call ourselves the mother of all democracies, but in fact, it only came in into force in the year 2000. But I predicted many years ago UFOs would be the big subject under FOI, and it was.
 
 [01:20:05] Art Bell:  
 Well, it certainly has been here, and I guess as you mentioned, your Freedom of Information Act is young compared to ours. So maybe there's a lot more to come. All right, Nick Pope is my guest. When we return, we'll talk about some very specific incidents that were investigated by Nick Pope and the Ministry of Defence. He ran the whole show in Great Britain. From the high desert, I'm Art Bell. I am a creature of the night. There's no doubt about it.
@@ -979,19 +985,40 @@ He sure is. Tim in Wisconsin, you are on with Nick Pope. Hi.
 Hi, Art. Thanks for taking my call. I wonder if you remember about 18 months ago, or approximately, you had mentioned on the show, and I think Nick, Nick, by the way, I really appreciate you coming on here and expressing some of the information that you know. I think you guys both might remember what I'm talking about. About 18 months to 2 years ago, Art, you had put on across the airwaves to go download this film of a UFO, very bright light that was entered British airspace with both film and audio of helicopters and possibly some-I believe they call it-RAF planes chasing a UFO through British airspace. It was going in a northeasterly direction, and after downloading it and watching it myself, it was very, very interesting. Do you remember what I'm talking about, Art?
 
 [02:13:57] Art Bell:  
-No. Okay, sorry, Nick.
+No.
+
+[02:13:58] Caller 4 (Tim):  
+Okay, well-
+
+[02:13:58] Nick Pope:  
+I, I-
+
+[02:13:59] Art Bell:  
+Sorry, I- Nick?
 
 [02:14:00] Nick Pope:  
-Yes, I believe I know which case this is. Yes, and I-
+Yes, I believe I know which case this is. This-
+
+[02:14:05] Caller 4 (Tim):  
+Yes, and, and, and-
+
+[02:14:05] Nick Pope:  
+And I-
 
 [02:14:07] Art Bell:  
-Hold on a sec, caller. Hold on a sec, Nick.
+Hold on a sec, caller. Hold on one sec, Nick?
 
 [02:14:09] Nick Pope:  
 I believe this involved the police helicopter at Brighton.
 
 [02:14:13] Caller 4 (Tim):  
-Absolutely, yes, and my question is tonight is that although the film was taken and I mean it was very, very apparent that the security personnel involved that were following this thing they were extremely agitated and excited. It was as if they really had found something that was really out of you know their normal realm of experience. And to my knowledge, it left British airspace, and that's about all I know. Do you know whatever happened with that? And that, like I said, that. Pardon me. After seeing the film and reading on the website, Art, what it was about, nothing ever else was said about it.
+Absolutely, yes.
+
+[02:14:15] Nick Pope:  
+And-
+
+[02:14:15] Caller 4 (Tim):  
+And my question is tonight is that although the film was taken and I mean it was very, very apparent that the security personnel involved that were following this thing they were extremely agitated and excited. It was as if they really had found something that was really out of you know their normal realm of experience. And to my knowledge, it left British airspace, and that's about all I know. Do you know whatever happened with that? And that, like I said, that. Pardon me. After seeing the film and reading on the website, Art, what it was about, nothing ever else was said about it.
 
 [02:15:12] Art Bell:  
 All right. Well, Tim, he's obviously familiar with the story. Nick.

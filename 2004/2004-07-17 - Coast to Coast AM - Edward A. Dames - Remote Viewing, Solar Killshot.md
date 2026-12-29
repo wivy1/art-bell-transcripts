@@ -1484,7 +1484,7 @@ We are honestly coordinating with the police. We don't do anything stupid on the
 Well, I don't think it's out of line for me to suggest that as a real danger. I mean, you are dealing with a known, cold-blooded killer, and if the killer were to read in the newspaper that you were monitoring his every move, and he believed that-that's all that would need to be-that he would believe it. He would come after you, or your team, or whatever.
 
 [02:02:26] Edward A. Dames:  
-That's easier said than done. Anyway, it's totally easier said than we're doing the same thing with terrorists. All you know, it's just it's part of the job. Any police officer, the police officers go public and say we're after you, so that's a threat there. But this time it's different. We're a real combat multiplier. We are going to be able to get the goods just like we did on this little girl's murder. So, you know, what's he going to do? How's he going to do it? No, no, it's that we don't see any problem there.
+That's easier said than done. Anyway, it's totally easier said than done. We run the same thing with terrorists all- you know, it's just, it's part of the job. Any police officer, the police officers go public and say we're after you, so that's a threat there. But this time it's different. We're a real combat multiplier. We are going to be able to get the goods just like we did on this little girl's murder. So, you know, what's he going to do? How's he going to do it? No, no, it's that we don't see any problem there.
 
 [02:02:57] Art Bell:  
 Back to the gold bars for a second. If you guys uncover a bunch of gold bars,
@@ -2207,10 +2207,10 @@ Yeah, it's a national case, and the police are totally stumped. She was picked u
 But is she presently listed on the National Center for Missing and Exploited Children site? She's dead.
 
 [02:46:22] Caller 17 (William):  
-I'm without it being adult.
+I would doubt it being adult, yeah.
 
 [02:46:24] Edward A. Dames:  
-Yeah. Yeah. See, I'm really sorry about that.
+Yeah. See, I'm really sorry about that, but I-
 
 [02:46:27] Caller 17 (William):  
 I understand.

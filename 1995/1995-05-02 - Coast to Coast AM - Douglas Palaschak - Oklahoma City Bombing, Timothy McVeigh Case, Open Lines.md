@@ -463,10 +463,10 @@ Yes, go ahead.
 Yeah, I'm just- I just want to say that I believe that the young man has a right to be defended like anyone else, and I also believe that the American people can all share the fault of those, the those children and those women because we allow our government to get by with way too much, and by what our government does, it triggers these people out here to do the things that they do.
 
 [00:29:49] Art Bell:  
-I'm astounded. God, I'm- It triggers?
+I'm astounded. God, I'm astounded.
 
-[00:29:52] Caller 5:  
-It triggers people out here.
+[00:29:51] Caller 5:  
+It triggers, it triggers people out here.
 
 [00:29:54] Art Bell:  
 I, I do agree. The man
@@ -894,10 +894,10 @@ I don't think it's partisan based. I think it's all across. Like you said, Repub
 I agree with you.
 
 [00:51:35] Caller 11 (Brad):  
-Once they get inside the Beltway, they just don't even listen to us anymore. Once
+Once they get inside the Beltway, they just don't even listen to us anymore.
 
 [00:51:37] Douglas Palaschak:  
-They get inside your pants pocket and your billfold, they don't listen to you anymore.
+Once they get inside your pants pocket and your billfold, they don't listen to you anymore.
 
 [00:51:41] Art Bell:  
 All right, you know, thank you, caller. Douglas, you sound a lot like I would expect Timothy McVeigh to sound, and I would bet you two would echo many of the same thoughts.
@@ -937,7 +937,7 @@ Hi, I'm calling from Ogden.
 Yes, sir.
 
 [00:53:41] Caller 12:  
-I just want to defend the ATF and the DEA for a moment. It seems that their job is to protect us by investigating laws that are broken. And my question is for Douglas: is that he's a lawyer? How does he feel about Phil, about that? I mean,
+I just want to defend the ATF and the DEA for a moment. It seems that their job is to protect us by investigating laws that are broken. And my question is for Douglas: is that he's a lawyer? How does he feel about- feel about that? I mean,
 
 [00:54:01] Douglas Palaschak:  
 I'll tell you how I feel about that. When was the last time you heard of somebody being killed by- because they had- there was an automatic weapon in the United States? There are more people killed with conventional weapons, more people killed in car accidents, more people struck by lightning.
@@ -1357,13 +1357,13 @@ I'm talking about the most recent.
 Okay, well let's talk the the-
 
 [01:15:10] Art Bell:  
-All right, gentlemen, hold it, hold it, hold it. He asked a specific question, Douglas. What specific points of law or legal history would you use to establish what you claim? The
+All right, gentlemen, hold it, hold it, hold it. He asked a specific question, Douglas. What specific points of law or legal history would you use to establish what you claim? The prisoner of war.
 
 [01:15:23] Douglas Palaschak:  
-Prisoner. I think we all know prisoners of war are released after the war unless they committed war crimes. Then there's war crimes trials.
+I think we all know prisoners of war are released after the war unless they committed war crimes. Then there's war crimes trials.
 
 [01:15:29] Caller 21:  
-But you have an est. How are you going to establish that Mr. McVeigh is a prisoner of war, counselor? When you get into a court in front of a judge,
+But you haven't esta- How are you going to establish that Mr. McVeigh is a prisoner of war, counselor? When you get into a court in front of a judge,
 
 [01:15:38] Art Bell:  
 Yes,
@@ -1832,10 +1832,13 @@ How can you justify one killing for another?
 Oh, I'm not at all. In fact, my reason for trying to do something here is I want to stop the killing, further killing. I wasn't in favor of either killing incident.
 
 [01:36:57] Caller 28:  
-The impression I got from what you were saying earlier was that because of what happened in Waco, that he was forced to do what he did in Oklahoma, and that he should be acquitted for that. Yeah,
+The impression I got from what you were saying earlier was that because of what happened in Waco, that he was forced to do what he did in Oklahoma, and that he should be acquitted for that.
+
+[01:37:07] Douglas Palaschak:  
+I'm saying-
 
 [01:37:07] Art Bell:  
-I'm sorry. I read it the exact same way as this man in North Carolina. That you were in effect justifying his acquittal or his release, if you will, as a prisoner of war because of a tit-for-tat situation. You did say that, Douglas.
+Yeah, I'm sorry. I read it the exact same way as this man in North Carolina. That you were in effect justifying his acquittal or his release, if you will, as a prisoner of war because of a tit-for-tat situation. You did say that, Douglas.
 
 [01:37:25] Douglas Palaschak:  
 Okay. Well, yes, it does have to do with Waco, absolutely. But, yeah, yeah. Okay. Well, yes.
@@ -3319,7 +3322,13 @@ I mean, you know, which part of infringement do you not understand? In this atmo
 
 Even the ACLU. They've done a lot of things that are just fine. They protect people's Fourth Amendment right when they see violations made. They protect people's First Amendment right when they see violations made. Sometimes we see an agenda in those they decide to protect, but nevertheless they are looking after those rights.
 
-West of the Rockies, you're on the air. Hello. Hello. Yes, sir.
+West of the Rockies, you're on the air. Hello.
+
+[03:14:22] Caller 55:  
+Hello.
+
+[03:14:23] Art Bell:  
+Yes, sir.
 
 [03:14:24] Caller 55:  
 Art?

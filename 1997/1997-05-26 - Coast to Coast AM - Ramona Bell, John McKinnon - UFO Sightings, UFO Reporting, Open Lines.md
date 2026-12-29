@@ -92,7 +92,25 @@ Four to six minutes, somewhere in there. Long time.
 Mm-hmm.
 
 [00:11:55] Art Bell:  
-And finally, it left its sitting position, and like a bat out of hell, started going south, and gaining altitude. And at that point, I began to lose track of it. My wife, who has better eyes, no doubt than I do, she was able to hold on to it as it went up in altitude. We did not lose it at the horizon. No. We lost it at altitude. It turned into what, like a just a pinpoint, and then finally gone. Gone. And so there it is, folks. Our second sighting. Now, we both were. What's the right word?
+And finally, it left its sitting position, and like a bat out of hell, started going south, and gaining altitude. And at that point, I began to lose track of it. My wife, who has better eyes, no doubt than I do, she was able to hold on to it as it went up in altitude. We did not lose it at the horizon.
+
+[00:12:19] Ramona Bell:  
+No.
+
+[00:12:19] Art Bell:  
+We lost it at altitude. It turned into what, like a- just a pinpoint,
+
+[00:12:25] Ramona Bell:  
+Yeah.
+
+[00:12:25] Art Bell:  
+And then finally gone.
+
+[00:12:28] Ramona Bell:  
+Gone.
+
+[00:12:29] Art Bell:  
+And so there it is, folks. Our second sighting. Now, we both were. What's the right word?
 
 [00:12:39] Ramona Bell:  
 Awake.
@@ -1124,7 +1142,19 @@ And they don't want anything tarnishing that. I have family up there that own bu
 Yeah, but how- how does it happen?
 
 [01:09:50] Caller 11 (Eric):  
-Well, there's more to it than that. All right. There's more to it. You can spend an entire week on stories from Door County alone. I mean, it's just phenomenal what happens up there. I've lived in Door County, Texas, Colorado. I now reside outside of Chicago. Nowhere except Door County have all of my neighbors witnessed UFO activity. Now, you know, could be the Air Force base across the bay. This is true. Only nights in the winter time. It could be anything. It is true.
+Well, there's more to it than that. All right. There's more to it. You can spend an entire week on stories from Door County alone. I mean, it's just phenomenal what happens up there. I've lived in Door County, Texas, Colorado. I now reside outside of Chicago. Nowhere except Door County have all of my neighbors witnessed UFO activity. Now, you know, could be the Air Force base across the bay.
+
+[01:10:13] John McKinnon:  
+This is true.
+
+[01:10:13] Caller 11 (Eric):  
+Only nights in the winter time. It could be anything.
+
+[01:10:15] Art Bell:  
+It is true, huh?
+
+[01:10:15] Caller 11 (Eric):  
+Well, I-
 
 [01:10:15] John McKinnon:  
 This is actually true. I've heard from very credible people, not just Billy D, high school teachers, you know, but just regular old folk who've said they've seen a lot of activity here in northeastern Wisconsin.

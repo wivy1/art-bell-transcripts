@@ -261,6 +261,9 @@ Really?
 [00:37:22] Caller 3 (Debbie):  
 Yep. And the other one was an out-of-body experience that I had back on May 20th.
 
+[00:37:25] Art Bell:  
+No, let-
+
 [00:37:27] Art Bell:  
 No, let-
 
@@ -508,10 +511,10 @@ Yeah. Take care. No, that didn't do it. I mean, the shadow person is terrifying 
 Oh hi, Art. It's Rob from Ottawa.
 
 [00:48:56] Art Bell:  
-Hey, Roswells to-
+Hey there.
 
-[00:48:58] Caller 5 (Rob):  
-Roswells to you.
+[00:48:57] Caller 5 (Rob):  
+Roswells to- Roswells to you.
 
 [00:48:59] Art Bell:  
 Thank you.
@@ -1391,10 +1394,16 @@ Oh, that'll do it.
 Let me turn my radio off. Doggone it! I'm sorry. I came up fast.
 
 [01:36:05] Art Bell:  
-Oh well. How are you? How are you doing?
+Oh well, that's how it happens.
 
-[01:36:07] Caller 17 (Kurt):  
-Doing well. Thank you. I wanted to tell you about. I wasn't a. Well, I want to tell you about a little time travel story that happened to me.
+[01:36:06] Caller 17 (Kurt):  
+How are you- how are you doing?
+
+[01:36:07] Art Bell:  
+Doing well. Thank you.
+
+[01:36:09] Caller 17 (Kurt):  
+I wanted to tell you about. I wasn't a. Well, I want to tell you about a little time travel story that happened to me.
 
 [01:36:14] Art Bell:  
 Okay.
@@ -1553,7 +1562,13 @@ That's why I want people to describe these things to me, because I know exactly.
 All right, it's so good to have you back. I'm a long-time listener, and I've got one comment I'd like to make about how you're pioneering a new way of delivery. I mean, I know a lot of people have done online streaming, but the way you're doing it, I think, is kind of pioneering. And the one drawback that I see in this plan is that people got to pay a lot for bandwidth, and that's not your fault. That's the way bandwidth costs in the United States, and should.
 
 [01:42:37] Art Bell:  
-Yeah, but you know what? You know what?
+Yeah, but you know what?
+
+[01:42:38] Caller 19 (Plasmon Polariton):  
+There's a-
+
+[01:42:38] Art Bell:  
+You know what?
 
 [01:42:39] Caller 19 (Plasmon Polariton):  
 There's a patch around this.
@@ -1643,7 +1658,13 @@ All right. From what year do you originate?
 Well, I'll tell you how I did it, Art. I went backwards in time from the year 2010. I went back to 1915. This is just one time.
 
 [01:48:24] Art Bell:  
-That was 1919. What? 50?
+That was nineteen-
+
+[01:48:25] Caller 20:  
+And the-
+
+[01:48:25] Art Bell:  
+Nineteen what? Fifty?
 
 [01:48:27] Caller 20:  
 No, 1915.
@@ -1837,14 +1858,14 @@ No, he can't. He's scared, and why wouldn't he be? You're Art Bell, and he's not
 [01:54:53] Art Bell:  
 Yeah. Well, I hear that he's crowdfunded his way to the star system Tumerik, where he'll probably attempt a landing on the planet.
 
-[01:55:03] Art Bell:  
+[01:55:03] Caller 21 (Michael):  
 At 11:11, I'm sure.
 
 [01:55:04] Art Bell:  
 Ridulai.
 
 [01:55:06] Caller 21 (Michael):  
-Anyway, you wouldn't suspect that tonight's scheduled guest was, I don't know, advised by the other show to abandon his appearance.
+Anyway, you wouldn't suspect that tonight's scheduled guest was, I don't know, advised by the other show to abandon his appearance, would you?
 
 [01:55:16] Art Bell:  
 Oh, who knows? Who knows? I doubt that. I.

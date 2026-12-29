@@ -95,7 +95,13 @@ We're going to burn approximately 12 million tires at Tonopah a year.
 A year?
 
 [00:12:30] Stan Abrams:  
-A year. Okay. And that 12 million tires, when we burn them and we burn them through our process, we will break down the gas streams and we will strip off certain things. We go in with a tire that is shredded. We take the wire off. We recycle the wire. The wire that we'll receive off those 12 million tires is going to be several thousand tons that will be recycled. It's high grade wire, and will be put back into. It's going to be actually 18,000 tons and be put back into the market as high grade steel.
+A year.
+
+[00:12:30] Art Bell:  
+Okay.
+
+[00:12:31] Stan Abrams:  
+And that 12 million tires, when we burn them and we burn them through our process, we will break down the gas streams and we will strip off certain things. We go in with a tire that is shredded. We take the wire off. We recycle the wire. The wire that we'll receive off those 12 million tires is going to be several thousand tons that will be recycled. It's high grade wire, and will be put back into. It's going to be actually 18,000 tons and be put back into the market as high grade steel.
 
 [00:13:08] Art Bell:  
 So, so there's really that much steel in there. Holy mackerel! No, and of course you have what belted tires. You've got a wire. It's kind of a wire mesh or something, isn't it?
@@ -476,7 +482,19 @@ Although we do pretty well in that regard here in Nevada, let me tell you right 
 Yeah, I know. I know. You're right, but you know they're not there all the time, and we do have waste streams all the time. And one of the things is when we burn a waste stream, it goes away. You know, we are destroying something that nobody else wants, and it helps clean the environment.
 
 [00:34:49] Art Bell:  
-All right, let me circle back again because you gave me a very good answer. But again, you know your process, and I don't. Okay. Somewhere there's got to be a hole in this. Well, there's got to be a hole, and you can direct me to it if you would.
+All right, let me circle back again because you gave me a very good answer. But again, you know your process, and I don't.
+
+[00:34:57] Stan Abrams:  
+Okay.
+
+[00:34:58] Art Bell:  
+Somewhere there's got to be a hole in this.
+
+[00:35:01] Stan Abrams:  
+Well-
+
+[00:35:01] Art Bell:  
+There's got to be a hole, and you can direct me to it if you would.
 
 [00:35:06] Stan Abrams:  
 Sure. We're dealing with waste streams, and we're dealing with solid waste, and we have to bring that to the site, and we have to go reach out.
@@ -503,7 +521,13 @@ Well, because people don't want to have a lot of old tires around. They want to 
 Oh hell, Stan! They're about to drag tons of radioactive waste that we've got to maintain for hundreds of thousands of years into a mountain up here in Nevada. What do we care about tires?
 
 [00:35:56] Stan Abrams:  
-Well, they do care about it. Why? And we get permits for that, and we do regulations. Ours is a heavily regulated thing, but we do know how to go through the regulations, do it properly, and get it done safely. There really isn't a lot of negatives, other than the education of the public, so that they understand we're not going to destroy their environment. We're going to help clean up the environment, and we're going to make sure that our we have continuous monitoring on our stack, so that we never if we go out of sort, if you will, for less than 15 minutes, it shuts our plant down. So you know we're going to be very careful with what we do, and we're regulated, and we get fined for things like that.
+Well, they do care about it.
+
+[00:35:58] Art Bell:  
+Why?
+
+[00:35:59] Stan Abrams:  
+And we get permits for that, and we do regulations. Ours is a heavily regulated thing, but we do know how to go through the regulations, do it properly, and get it done safely. There really isn't a lot of negatives, other than the education of the public, so that they understand we're not going to destroy their environment. We're going to help clean up the environment, and we're going to make sure that our we have continuous monitoring on our stack, so that we never if we go out of sort, if you will, for less than 15 minutes, it shuts our plant down. So you know we're going to be very careful with what we do, and we're regulated, and we get fined for things like that.
 
 [00:36:36] Art Bell:  
 I would assume, and again, bad word to use, but I would think that the biggest expense that you would have would be the scrubbers that you no doubt have to have in order to have a clean output, right?
@@ -650,10 +674,22 @@ Thank you very much.
 Great to have you. Where are you, by the way?
 
 [00:48:27] Paul Mayewski:  
-I live in Maine, on the coast.
+I live in Maine.
+
+[00:48:29] Art Bell:  
+In Maine.
+
+[00:48:29] Paul Mayewski:  
+On the coast.
 
 [00:48:30] Art Bell:  
-Oh, on the coast of Maine. All right. Yes. Excellent. How are you at staying up late?
+Oh, on the coast of Maine. All right.
+
+[00:48:31] Paul Mayewski:  
+Yes.
+
+[00:48:32] Art Bell:  
+Excellent. How are you at staying up late?
 
 [00:48:34] Paul Mayewski:  
 I guess we'll find out.
@@ -1049,7 +1085,13 @@ May I ask you a question? And this is right down that alley. Do you remember a m
 Yes, I do.
 
 [01:32:28] Art Bell:  
-Oh, you do? Okay, great. Well, nuclear war in the northern hemisphere between Russia and America, and everything up here was gone, desolate. Man was dead. There was nothing. But then, that movie suggested that there would be a transference of the deadly levels of radiation from the northern to the southern hemisphere. And of course, the movie was based on the survivors in Australia, who would be the last to live. That the deadly radiation would close in on them, and it showed the last few months of life in Australia as the world ended after a nuclear war. Was that a realistic projection of what could happen in such an event?
+Oh, you do? Okay, great. Well, nuclear war in the northern hemisphere between Russia and America,
+
+[01:32:33] Paul Mayewski:  
+Mm-hmm.
+
+[01:32:33] Art Bell:  
+And everything up here was gone, desolate. Man was dead. There was nothing. But then, that movie suggested that there would be a transference of the deadly levels of radiation from the northern to the southern hemisphere. And of course, the movie was based on the survivors in Australia, who would be the last to live. That the deadly radiation would close in on them, and it showed the last few months of life in Australia as the world ended after a nuclear war. Was that a realistic projection of what could happen in such an event?
 
 [01:33:14] Paul Mayewski:  
 Well, obviously, depending upon the levels, in terms of the way the atmosphere works, yes. If there were big a big event like Chernobyl or terrible nuclear disaster in the northern hemisphere, it would eventually envelop the whole planet. And one of the examples we have for that back in the record is the Toba volcanic eruption, which occurred about 70,000 years ago. And there was so much sulfuric acid that was put into the atmosphere that it actually cooled the climate for several decades, because once that sulfur from the volcano gets into the atmosphere, mixes with water, it can actually reflect incoming radiation and cool the climate. And in a way, from the ice core record, that's almost the best analog we have for what might be called a nuclear winter or a terrible disaster related to nuclear activity.
@@ -1073,7 +1115,13 @@ Than Pinatubo?
 Than Chernobyl, and by comparison with Pinatubo, I don't really know, but the effects of Pinatubo were that single eruption were felt for a couple of years, and I would be very surprised if the sort of nuclear exchange that you're talking about were not felt for many, many years over the entire globe.
 
 [01:35:31] Art Bell:  
-If there was anybody to feel it, left, right? Of course, major factor. So, so you can see, at any rate, you can see what happened at Chernobyl. Does it register as a loud bell and a big spike in the ice, or do you have to look really hard for it?
+If there was anybody to feel it left.
+
+[01:35:35] Paul Mayewski:  
+Right.
+
+[01:35:35] Art Bell:  
+Of course, major factor. So, so you can see, at any rate, you can see what happened at Chernobyl. Does it register as a loud bell and a big spike in the ice, or do you have to look really hard for it?
 
 [01:35:50] Paul Mayewski:  
 You have to look fairly hard for it. It's it is there. It's a radioactive level. You could drink the water that came from that and be okay, but it comes out of a very, very radioactively quiet portion of the record, so it's very clear when you see it. It jumps right out.
@@ -1178,7 +1226,13 @@ Yes, in most places where you see smaller ice masses, there has been a shrink-a 
 Listen, I saw a story that the Navy is so sure of what's happening. For example, at the North Pole, they're finding water up there where there shouldn't be water. There ought to be ice, and they're saying that they're so sure of what's going to happen. They're beginning to plan for a sea where the North Pole is. You know, a new sea and how they would navigate that sea and how they would, you know, the military is always thinking about these kinds of things. And that instead of having submarines under the ice, they're going to have craft above, you know, floating on the water because it's going to be water, not ice. Some amazing. So, could that really happen?
 
 [01:47:42] Paul Mayewski:  
-Well, there's certainly a lot of discussion about the Northwest Passage being open for marine travel on a year-round basis.
+Well, there's certainly a lot of discussion about the Northwest Passage being open
+
+[01:47:47] Art Bell:  
+Yeah.
+
+[01:47:47] Paul Mayewski:  
+For marine travel on a year-round basis.
 
 [01:47:49] Art Bell:  
 Exactly.
@@ -1670,7 +1724,13 @@ Take care. Let's just keep moving. Wildcard line, you're on the air with Doctor 
 Hello. Is this me? I forgot which line I called on.
 
 [02:46:14] Art Bell:  
-Well, only you would know that for certain, but it sounds like you, yes.
+Well, only you would know that for certain,
+
+[02:46:16] Caller 6:  
+Okay.
+
+[02:46:16] Art Bell:  
+But it sounds like you, yes.
 
 [02:46:17] Caller 6:  
 Thank you. I was curious. Have you guys looked out with that strong? You live in the desert, Art.
@@ -1744,14 +1804,26 @@ Hello.
 [02:51:12] Art Bell:  
 Yes, hello.
 
-[02:51:13] Caller 8:  
-Yes, yes.
+[02:51:12] Caller 8:  
+Art?
 
 [02:51:13] Art Bell:  
-I've been calling you. Where were you?
+Yes, yes.
 
-[02:51:16] Caller 8:  
-I forgot which line I called in. I have a question for your guest.
+[02:51:13] Caller 8:  
+Hey.
+
+[02:51:13] Art Bell:  
+I've been calling for you.
+
+[02:51:14] Caller 8:  
+Yeah.
+
+[02:51:14] Art Bell:  
+Where, where, where were you?
+
+[02:51:15] Caller 8:  
+I'm sorry. I forgot which line I called in on. I have a question for your guest.
 
 [02:51:18] Art Bell:  
 Yes.

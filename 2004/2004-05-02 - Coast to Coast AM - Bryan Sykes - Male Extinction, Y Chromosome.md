@@ -144,7 +144,13 @@ If I can remember the context correctly, Art-
 They're all God's creatures.
 
 [00:31:29] Caller 3 (Pat):  
-Yes, and that they might be human, and some might not. But in any event, he believes that they exist. With and he spoke it as an absolute, not as a theory.
+Yes, and that they might be human, and some might not.
+
+[00:31:32] Art Bell:  
+Mm-hmm.
+
+[00:31:33] Caller 3 (Pat):  
+But in any event, he believes that they exist. With and he spoke it as an absolute, not as a theory.
 
 [00:31:40] Art Bell:  
 Fascinating. I would love to read a, you know, a transcript of what the Reverend Graham said. I really would. I'd love to read that. Somebody out there inevitably will have it. And by the way, if you want to get something to me, it's not that hard. I am reachable, and I will give you a little hint. Because anybody who gets as many emails, and my emails number in the thousands, many days into the thousands, try and put something in the header that will suggest to me what it's about and how urgent it really is, because I do a kind of, you know, when you get thousands of emails, it's kind of a system of triage, and without a header that would attract, then I'm liable to skip over it and regard it as, you know, another little blue pill advertisement. So try and put something in there. You can reach me `artbell@mindspring.com`. That's A-R-T-B-E-L-L at `mindspring.com`, or `artbell@aol.com`. Either one of those will get me. First-time caller line, you're on the air. Hello.
@@ -285,7 +291,13 @@ Ah, yes.
 Yeah, so anyway, did you see the latest headlines about the robots that they're- they want to build for- to send to the moon and to fix the space shuttle or the space-
 
 [00:37:26] Art Bell:  
-The telescope. Yeah, Hubble. Yes, oh yes, I did see that.
+The telescope?
+
+[00:37:27] Caller 6 (Experiment 626):  
+Yeah.
+
+[00:37:27] Art Bell:  
+The Hubble? Yes, oh yes, I did see that.
 
 [00:37:30] Caller 6 (Experiment 626):  
 You know, they used that. They used the IT, the Ginger, the, you know, Segway.
@@ -1045,13 +1057,13 @@ Ah, yeah, indeed, or very close.
 So that's an impressive figure. Adam, from where was he from?
 
 [01:52:48] Art Bell:  
-You might- Milwaukee.
+You might- Milwaukee. You know, you-
 
 [01:52:50] Bryan Sykes:  
-You know, Milwaukee. Okay.
+Milwaukee. Okay. Well-
 
 [01:52:51] Art Bell:  
-Well, you might have another book here.
+You might have another book here.
 
 [01:52:53] Bryan Sykes:  
 So, but 209 against 132 is pretty skewed, isn't it?
@@ -1261,7 +1273,13 @@ Okay. What I mean by that is, in America now, why things have changed. Black peo
 Well, if you, supposing just you know to paint a completely fanciful scenario. Supposing you sealed the borders now, and within America that everyone that sort of husbands and wives marriages were totally random. That is to say, you wouldn't necessarily marry into someone in your ethnic group, which of course happened a lot. Eventually, you'd find that there would be a great sharing of characteristics, genetic characteristics, and more uniformity. Yes, you would.
 
 [02:13:27] Art Bell:  
-Yes, you would. Yes, yes, exactly, and that process is perhaps in its beginnings from an evolutionary point of view. But gee, I wonder how many generations of mixture you'd have to look at before you finally got to a pretty much of a constant, or what appeared to be a constant anyway. It would ultimately occur, would it not?
+Yes.
+
+[02:13:28] Bryan Sykes:  
+You would.
+
+[02:13:28] Art Bell:  
+Yes, yes, yes, exactly, and that process is perhaps in its beginnings from an evolutionary point of view. But gee, I wonder how many generations of mixture you'd have to look at before you finally got to a pretty much of a constant, or what appeared to be a constant anyway. It would ultimately occur, would it not?
 
 [02:13:52] Bryan Sykes:  
 The thing is, though, Art, that if you look back at the history of the world, and you can sort of glimpse this through genetic spectacles or telescope, if you like, you soon realize that actually this kind of mixing that you're talking about happening in America has actually been always been happening. It's been happening ever since we started to evolve. There's never been any such thing as a pure race or a pure ethnic group.
@@ -1752,17 +1770,32 @@ You know, it just hit me like a brick. I mean, we're talking about grays, and yo
 [02:45:25] Caller 15:  
 That's how I think about. Maybe it's another sex altogether, as in parthenogenesis, or completely androgynous. But I had two questions. One about chromosomes and embryos, and the other one about Darwinian theory. So I just wanted to ask your guest Bryan. I wanted to get some clarification on this. If the female chromosome is XX, and the male chromosome is XY. Wouldn't, in your opinion, make X the standard chromosome and Y the different or the deviant one?
 
-[02:45:54] Bryan Sykes:  
+[02:45:54] Art Bell:  
 Yep.
 
+[02:45:55] Bryan Sykes:  
+It does.
+
 [02:45:55] Caller 15:  
-Does that-
+And-
+
+[02:45:55] Bryan Sykes:  
+All right.
 
 [02:45:55] Art Bell:  
 That was a yes.
 
+[02:45:57] Caller 15:  
+Okay.
+
 [02:45:57] Bryan Sykes:  
-Yeah, that was definitely yes. And also, the Y is a decayed X, no doubt about that.
+Yeah, that was definitely a yes.
+
+[02:45:58] Caller 15:  
+And also-
+
+[02:45:59] Bryan Sykes:  
+The Y is a decayed X, no doubt about that.
 
 [02:46:04] Caller 15:  
 But so also, the male embryo you were saying originates as female and then turns into male somewhere down the line. And I guess wouldn't proof of that be in why males have nipples?

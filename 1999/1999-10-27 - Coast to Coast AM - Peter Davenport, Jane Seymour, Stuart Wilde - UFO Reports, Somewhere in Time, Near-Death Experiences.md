@@ -65,13 +65,31 @@ Yes. Since 1981, I was a fighter pilot with the Air Force.
 Uh-huh.
 
 [00:10:52] Unknown Speaker 2 (recording):  
-And since '95, I've been flying. Never seen anything like this before, and I've been up in areas where there's a possibility of seeing something strange, especially in the military. But yeah, I've never ever seen anything like this.
+And since '95, I've been flying. Never seen anything like this before, and I've been up in areas where there's a possibility of seeing something strange, especially in the military. But-
+
+[00:11:02] Peter Davenport (recording):  
+Yeah.
+
+[00:11:03] Unknown Speaker 2 (recording):  
+I've never ever seen anything like this.
 
 [00:11:04] Peter Davenport (recording):  
 Yeah. What's your piece?
 
 [00:11:05] Unknown Speaker 2 (recording):  
-I flew F-16s because we're going .8, so we're doing .8 Mach, and over the ground we're probably doing 555 ground speed, and for it to move from our 10 to 11:30 at the short time, had to be either a fighter moving at that speed or something else. The thing that got me was the size of it. The lights were so bright and the size of whatever it was so large.
+I flew F-16s. Because we're going .8, so we're doing .8 Mach.
+
+[00:11:10] Peter Davenport (recording):  
+Mm-hmm.
+
+[00:11:11] Unknown Speaker 2 (recording):  
+And over the ground we're probably doing 555, 540 ground speed.
+
+[00:11:17] Peter Davenport (recording):  
+Mm-hmm.
+
+[00:11:18] Unknown Speaker 2 (recording):  
+And for it to move from our 10 to 11:30 at the short time, had to be either a fighter moving at that speed or something else. The thing that got me was the size of it. The lights were so bright and the size of whatever it was so large.
 
 [00:11:37] Peter Davenport (recording):  
 Think it was as big as your clenched fist at arm's length.
@@ -125,7 +143,19 @@ So I just stood there and watched, and it looked to be about 1,500 feet northbou
 Okay.
 
 [00:15:56] Unknown Speaker 3 (recording):  
-And it was only brief, and then it continued on its northerly course. It had, it was triangular shaped in a sense. I couldn't tell the total outline, but the marking system of this, whatever it was it had nothing but white lights on it.
+And it was only brief, and then it continued on its northerly course. It had, it was triangular shaped in a sense. I couldn't tell the total outline.
+
+[00:16:09] Peter Davenport (recording):  
+Mm-hmm.
+
+[00:16:10] Unknown Speaker 3 (recording):  
+But the marking system of this, whatever it was-
+
+[00:16:13] Peter Davenport (recording):  
+Mm-hmm.
+
+[00:16:14] Unknown Speaker 3 (recording):  
+It was, uh, it had nothing but white lights on it.
 
 [00:16:17] Peter Davenport (recording):  
 Okay.
@@ -172,8 +202,14 @@ Good night. All right. Well, folks, you think about it. What you just heard was 
 [00:23:13] Art Bell:  
 Welcome everybody. In a moment, an interview coming up with none other than Jane Seymour, co-star of the Somewhere in Time movie that I'm going to go pay tribute to in Mackinac Island tomorrow morning. Tomorrow, actually. So Jane Seymour, just around. Oh, by the way, if you'll check my website right now and my webcam, you'll see the picture of Jane Seymour that in that movie made Christopher Reeves and nearly anybody else who looks at it fall very much in love with her. That's on my webcam right now. We'll be right back.
 
-[00:26:22] Art Bell (recording):  
-Jane Seymour, hi. Hi, you don't know me, but I love you. I'm going back now to a line in the movie that I'm calling to talk to you about Somewhere in Time.
+[00:26:35] Art Bell (recording):  
+Jane Seymour. You-
+
+[00:26:36] Jane Seymour (recording):  
+Hi.
+
+[00:26:37] Art Bell (recording):  
+Hi, you don't, you don't, you don't know me, but I love you. I'm going back now to a line in the movie that I'm calling to talk to you about Somewhere in Time.
 
 [00:26:46] Jane Seymour (recording):  
 Right.
@@ -1001,10 +1037,10 @@ Well, that's very possible. But then, if you wound up in the arms of God, you wo
 I never thought of it that way, but I suppose you know.
 
 [01:36:52] Stuart Wilde:  
-I mean, who knows? Yeah, it's possible, but I don't think you can kill yourself by going into a trance. You know, because it's a natural brain state, except it happens at night, so you're not aware of it.
+I mean, who knows? Yeah, it's possible, but I don't think you can kill yourself by going into a trance. You know, because it's a natural brain state, except it happens at night, so you're not aware of it, you know?
 
-[01:37:02] Art Bell:  
-You know, and so you can get that close. You eventually can actually make it to the opening to the light.
+[01:37:04] Art Bell:  
+And, and so you can get that close. You, you, you eventually can actually make it to the opening to the light?
 
 [01:37:11] Stuart Wilde:  
 Yes. Well, this there's a tube, and then what happened to me was that when I finally got past the singularity, which is this area of extreme gravity at the bottom of the tube, I started trying to look up it, and one of the problems with that is that those other dimensions are facing us, so they're like mirrored, they're opposite us, and as I tried to push my feelings or the force of my will up the tube, nothing happened, and I went through the most frustrating nine months of my life. Then one day I got the idea to try to suck what was at the other end of the tube towards them.

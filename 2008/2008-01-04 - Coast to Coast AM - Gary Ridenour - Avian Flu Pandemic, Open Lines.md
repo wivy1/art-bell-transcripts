@@ -134,19 +134,19 @@ Yeah, this is Phil from Florida.
 Hi, Phil.
 
 [00:15:47] Caller 3 (Phil):  
-Hey, Art. First of all, buddy, you are the best man. We miss you. Ron Paul, he's too liberal for Fox. He's anti-war, so they don't want to give him any airtime. Yeah,
+Hey, Art. First of all, buddy, you are the best man. We miss you. Ron Paul, he's too liberal for Fox. He's anti-war, so they don't want to give him any-
 
 [00:15:59] Art Bell:  
-But it's not
+Yeah, but it's not-
 
 [00:16:00] Caller 3 (Phil):  
-Give him any airtime.
+They don't want to give him any airtime.
 
 [00:16:01] Art Bell:  
 Yeah, but it's not the point.
 
 [00:16:03] Caller 3 (Phil):  
-Oh, I know. It's not right, but I think that's the main reason. You know, they're very conservative there. The other thing is, I have it on good authority that Edna is working in a strip bar in Vegas, doing favors in the back. And also, you talk about the environment, weather change here. Just another thing, real quick. 29 degrees the other morning here in Florida, I work overnight. I'm part of your-
+Oh, I know. I know. It's not right, but I think that's the main reason. You know, they're very conservative there. The other thing is, I have it on good authority that Edna is working in a strip bar in Vegas, doing favors in the back. And also, you talk about the environment, weather change here. Just another thing, real quick. 29 degrees the other morning here in Florida, I work overnight. I'm part of your-
 
 [00:16:33] Art Bell:  
 Yeah, I heard there was a frost, but it didn't really damage any crops. Apparently,
@@ -164,7 +164,13 @@ Hey, Art, Tim from L.A.
 Hey, Tim.
 
 [00:17:13] Caller 4 (Tim):  
-Hey, I got a question. Actually, two questions. If it's okay, sure. Okay, my first question is: Are you calling for a boycott against Fox until they straighten this out?
+Hey, I got a question. Actually, two questions, if it's okay?
+
+[00:17:17] Art Bell:  
+Sure.
+
+[00:17:18] Caller 4 (Tim):  
+Okay, my first question is: Are you calling for a boycott against Fox until they straighten this out?
 
 [00:17:24] Art Bell:  
 No, I don't think I did that. But if people want to boycott. You know, they want to boycott. I don't care what people do. I mean, if they're angry, you know, whatever.
@@ -242,7 +248,7 @@ Hey, Art.
 Hey.
 
 [00:22:20] Caller 6 (Cornelius):  
-Let me cut my radio then.
+Let me cut my radio down.
 
 [00:22:21] Art Bell:  
 Oh yes, right away, please.
@@ -1433,7 +1439,13 @@ So the chances this year of it going human to human are roughly one in three, an
 It is, and while we're waiting for someone to come up with a virus, but or a vaccine, then the vaccine will require 12 times the amount of vaccine that we currently can produce, and will have to be available in two shots, and we'll only have to order 6 billion doses.
 
 [01:57:16] Art Bell:  
-6 billion doses. Yeah. Yeah, that's about the population of the world right now.
+6 billion doses.
+
+[01:57:18] Gary C. Ridenour:  
+Yeah.
+
+[01:57:19] Art Bell:  
+Yeah, that's about the population of the world right now.
 
 [01:57:21] Gary C. Ridenour:  
 It sure is.
@@ -1544,10 +1556,16 @@ And basically, that's about it.
 You know, doctor, I take quite a number of international flights between Southeast Asia and the U.S. Between Europe and the U.S. And I've sort of come to the conclusion that it's impossible to take these flights without coming down with something fairly serious. What would you do on an? I've actually thought about wearing a mask on the plane, but then of course everybody's going to be looking at you with a sort of a an eye, like what does he have? So you tend not to do that. I mean, what would you do?
 
 [02:04:05] Gary C. Ridenour:  
-Well, you know, it's going to get. I believe it's going to get the point where people are going to start wearing like the N95 masks on these flights. The when people used to smoke on flights, the plane circulated the air, you know, quickly because they wanted to get the smoke out of the plane and through the filters and things. When they stopped people from smoking on the flights, they save money because they didn't have to run their air circulators as much. So you're kind of saying, "My goodness, yeah, that was a cost saving adventure."
+Well, you know, it's going to get. I believe it's going to get the point where people are going to start wearing like the N95 masks on these flights. The when people used to smoke on flights, the plane circulated the air, you know, quickly because they wanted to get the smoke out of the plane and through the filters and things. When they stopped people from smoking on the flights, they save money because they didn't have to run their air circulators as much. So you're kind of saying-
+
+[02:04:33] Art Bell:  
+My goodness.
+
+[02:04:34] Gary C. Ridenour:  
+Yeah, that was a cost-saving adventure by-
 
 [02:04:39] Art Bell:  
-By you're saying the air was better when they smoked?
+You're saying the air was better when they smoked?
 
 [02:04:43] Gary C. Ridenour:  
 No, but they circulated it faster, and it cost more money to circulate the air. So by taking the smokers off the plane, they could cut down on circulating air.
@@ -1556,7 +1574,25 @@ No, but they circulated it faster, and it cost more money to circulate the air. 
 Right. All right. First-time caller line. You're on the air with Doctor Ridenour. You're Gary, I guess, in Fresno.
 
 [02:04:59] Caller 18 (Gary):  
-Another Gary. Yeah. Yeah. Good evening, Art, Doctor. How are you, fellow Perumpian? Oh, in the past, I lived on Deerskin.
+Another Gary. Yeah.
+
+[02:05:00] Art Bell:  
+Yes.
+
+[02:05:01] Caller 18 (Gary):  
+Yeah. Good evening, Art, Doctor.
+
+[02:05:03] Gary C. Ridenour:  
+How are you?
+
+[02:05:04] Caller 18 (Gary):  
+Fellow Pahrumpian.
+
+[02:05:06] Art Bell:  
+Oh!
+
+[02:05:06] Caller 18 (Gary):  
+In the past, I lived on Deerskin.
 
 [02:05:09] Art Bell:  
 Okay.

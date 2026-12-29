@@ -567,7 +567,7 @@ No, I think thank you that affirmative action had its time and its reason and it
 My position for a long time, I was another thing. Lady took me to task for in a letter. She said that I'm against illegal immigration, which I am, and she took me to task for being for legal immigration. She wants to shut it all off. She said, "America's going to become all brown and black, Art Bell, and it's going to be your fault." Well, immigration has always strengthened us, and I am not for shutting off legal immigration. I am for shutting the doors to illegal immigration, and we have every right to control our border. This has been my position forever, for as long as I've been on the air and longer, and it still is. We should enforce our borders. Period. Period. And then we have. I don't say we should stop allowing people in, we should control the numbers and control what comes in on their backs and in their bodies. We should not allow diseased people in. There's lots of diseases out there that could get us. So people should be disease-free when they come to America. We've got enough to handle right now. Thank you very much. And we should we should qualify people that come to America. There's nothing wrong with that. Other countries do it without being called Nazis. So I'm all for that. And if you control illegal immigration, you control the largest numbers that are coming into this country. Couldn't resist. Here they are.
 
 [00:59:55] Art Bell:  
-Live talk radio in the nighttime because it's better. example, this just in, latest off the Associated Press: two leaders of an anti-government group have been arrested in Montana while negotiations continue with other members of the group holed up for more than a year at a remote farm. The U.S. attorney for the region declines to elaborate on the reported negotiations with members of the fugitive group known as the Freemen. The group is heavily armed. Authorities have held off for months on any arrest attempt to avoid a violent confrontation. Officials say two leaders of the group, 57-year-old Leroy Schweitzer, Schwitzer, I guess it is, and 53-year-old Daniel Peterson, were arrested without incident. They've they're charged now in a federal grand jury indictment along with 10 others in schemes involving issuance of fraudulent checks and money orders. Officials say both also face state charges involving the advocacy of violence for political aims. And that's as much as we know. Sounds like the official release, but it does confirm what I said earlier. There is a standoff going on right now. We'll see what happens.
+Live talk radio in the nighttime because it's better. For example, this just in, latest off the Associated Press: two leaders of an anti-government group have been arrested in Montana while negotiations continue with other members of the group holed up for more than a year at a remote farm. The U.S. attorney for the region declines to elaborate on the reported negotiations with members of the fugitive group known as the Freemen. The group is heavily armed. Authorities have held off for months on any arrest attempt to avoid a violent confrontation. Officials say two leaders of the group, 57-year-old Leroy Schweitzer, Schwitzer, I guess it is, and 53-year-old Daniel Peterson, were arrested without incident. They've they're charged now in a federal grand jury indictment along with 10 others in schemes involving issuance of fraudulent checks and money orders. Officials say both also face state charges involving the advocacy of violence for political aims. And that's as much as we know. Sounds like the official release, but it does confirm what I said earlier. There is a standoff going on right now. We'll see what happens.
 
 On same-sex marriage, I agree with the faxer on polygamy and polyandry. No reason to prohibit these if we allow gays to marry. Regarding rights for gay couples, especially adoption, does a six-month-old child have a choice whether to be adopted by a gay couple? The kids have a right to a standard in parents, Mike. I don't know. We may do a debate on this very subject. A big ceremony in San Francisco earlier today by Willie Brown. A court challenge in Hawaii that may bring same-sex marriage to all of America, unless the state of Hawaii can figure out why it should not be so. West of the Rockies, you're on the air. Hello.
 
@@ -677,7 +677,13 @@ Hello, Jim Owensboro, Kentucky. Go ahead, Jim.
 Yes, this Richard C. Hoagland stuff is rather intriguing.
 
 [01:11:59] Art Bell:  
-Yes, it is. Jim, are you having a problem listening to your radio? What? Are you having a problem listening to your radio, there, Jim?
+Yes, it is. Jim, are you having a problem listening to your radio?
+
+[01:12:05] Caller 12 (Jim):  
+Do what?
+
+[01:12:06] Art Bell:  
+Are you having a problem listening to your radio, there, Jim?
 
 [01:12:08] Caller 12 (Jim):  
 Oh no, no, no problem. It's turned down. I can't hear it.
@@ -1360,13 +1366,13 @@ Oh yeah! All right. Well, you're both holding. Ansyn and Alice, two A's, going a
 Once again, here we are, and I have Ansyn and Alice. Subject: Homosexual Marriage, and they're both back on the air again. It's all yours, folks. Go ahead.
 
 [01:36:22] Caller 17 (Ansyn):  
-Go ahead, Alice.
+Go ahead, Alice. I was-
 
-[01:36:24] Caller 18 (Alice):  
-I was okay.
+[01:36:25] Caller 18 (Alice):  
+Okay.
 
 [01:36:25] Caller 17 (Ansyn):  
-Go ahead.
+I'm- Go ahead.
 
 [01:36:27] Caller 18 (Alice):  
 Well, I kind of forgot what you last said.
@@ -1531,7 +1537,7 @@ Okay. Is there a gay church on the street?
 No, no, no.
 
 [01:41:53] Caller 17 (Ansyn):  
-If there was, would you not want to be?
+If there was, would you not want there to be?
 
 [01:41:54] Caller 18 (Alice):  
 There isn't any in my town. Okay.
@@ -1546,7 +1552,13 @@ No.
 Would you want to?
 
 [01:42:00] Caller 18 (Alice):  
-I guess because we're just a small town. Oh, small towns don't have gay people. I don't know why. There might be in St. Louis, which ain't too far from us, you know.
+I guess because we're just a small town.
+
+[01:42:02] Caller 17 (Ansyn):  
+Oh, small towns don't have gay people?
+
+[01:42:02] Caller 18 (Alice):  
+But there is none here. I don't know why. There might be in St. Louis, which ain't too far from us, you know.
 
 [01:42:10] Caller 17 (Ansyn):  
 Right, but you wouldn't want you wouldn't if somebody said, "Okay, we're going to vote to see if it's okay for these people to get married." You'd say, "No, it's against God's law," and I'm going to vote for no.

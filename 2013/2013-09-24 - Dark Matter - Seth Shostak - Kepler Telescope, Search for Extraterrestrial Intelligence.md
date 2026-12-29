@@ -1008,7 +1008,25 @@ But how do you get a space program quickly?
 Well, we know how to build rockets. We haven't built any big ones recently, but hey, look. How are you going to do it anyhow? I mean, first you have to decide. Just having the rockets might not be enough. The question is, what are you going to do when you get a rocket up there? So what? You got a rocket up there. I mean, you could send Bruce Willis up and have him land on the thing, but you know, what's he going to do? There.
 
 [01:54:53] Art Bell:  
-Well, I guess what he did, you know. In other words, so your answer is you've got to have a fast space program, and you think we could do that if we had to? Okay, fine. Because all right, let's say we could do it.
+Well, I guess what he did, you know. In other words, so your answer is you've got to have a fast space program, and you think we could do that if we
+
+[01:55:04] Seth Shostak:  
+Yeah.
+
+[01:55:04] Art Bell:  
+Had to? Okay.
+
+[01:55:05] Seth Shostak:  
+Yeah.
+
+[01:55:05] Art Bell:  
+Fine.
+
+[01:55:05] Seth Shostak:  
+Because, because you
+
+[01:55:06] Art Bell:  
+All right, let's say we could do it.
 
 [01:55:08] Seth Shostak:  
 Yeah, because
@@ -1155,7 +1173,13 @@ Yeah, well, aggression pays. At least a certain amount of aggression pays. Alway
 Well, okay, let's go to the phones. Guess what? You're on the air on Dark Matter with Seth Shostak.
 
 [02:12:03] Caller 1:  
-Hello, hello.
+Hello.
+
+[02:12:05] Art Bell:  
+Hello.
+
+[02:12:05] Caller 1:  
+Hello.
 
 [02:12:06] Art Bell:  
 Yes.
@@ -1968,13 +1992,25 @@ But you know what? I bet if you did, I bet if you did, you'd keep your mouth shu
 No.
 
 [03:12:45] Art Bell:  
-That's what I think. No, really, really?
+That's what I think.
+
+[03:12:46] Seth Shostak:  
+No, come on.
+
+[03:12:46] Art Bell:  
+Really? Really?
 
 [03:12:48] Seth Shostak:  
 No, no, I could get on your show in the next two weeks.
 
 [03:12:52] Art Bell:  
-You could, you could, but I don't think you would.
+You could!
+
+[03:12:53] Seth Shostak:  
+Yeah.
+
+[03:12:53] Art Bell:  
+You could, but I don't think you would.
 
 [03:12:58] Art Bell:  
 Dark Matter. You're on the air with Seth Shostak. Hello,

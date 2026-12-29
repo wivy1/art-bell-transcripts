@@ -89,7 +89,19 @@ I think I have those, sir.
 Okay, I just wanted to make sure you got them.
 
 [00:16:06] Art Bell:  
-Yep. Thank you very much. I do. Take care. It really is getting to that point. If you saw how much mail I get, it's brought in giant bins. And effectively, it's almost. I'm telling you, it's almost to the point where I can't handle it. And where even with my wife's help, there's just no way. So I don't know. I'm doing the best I can. Same with email. It's absolutely astounding. I mean, the volume of email. If I, I don't know how many my box holds 300 or something, but if I empty them, two hours later it's full again. Can you imagine that? And so it's almost like now there are not enough hours in the day, and I'm not exactly certain, folks, what I'm going to do about that. There are only so many hours in any given day, and the information overload is really beginning to sneak up on me. But I'm going to keep plugging away at it for as long as I can because you have to read your own mail, otherwise you lose touch. We'll be right back. This is Coast to Coast AM, the deal.
+Yep. Thank you very much.
+
+[00:16:07] Caller 2:  
+Have a good day.
+
+[00:16:07] Art Bell:  
+I do.
+
+[00:16:08] Caller 2:  
+Bye-bye.
+
+[00:16:08] Art Bell:  
+Take care. It really is getting to that point. If you saw how much mail I get, it's brought in giant bins. And effectively, it's almost. I'm telling you, it's almost to the point where I can't handle it. And where even with my wife's help, there's just no way. So I don't know. I'm doing the best I can. Same with email. It's absolutely astounding. I mean, the volume of email. If I, I don't know how many my box holds 300 or something, but if I empty them, two hours later it's full again. Can you imagine that? And so it's almost like now there are not enough hours in the day, and I'm not exactly certain, folks, what I'm going to do about that. There are only so many hours in any given day, and the information overload is really beginning to sneak up on me. But I'm going to keep plugging away at it for as long as I can because you have to read your own mail, otherwise you lose touch. We'll be right back. This is Coast to Coast AM, the deal.
 
 [00:19:41] Art Bell:  
 This, of course, is Loreena McKennitt. Saw a conference in Vancouver, just like she is right here. Every bit is good. It was awesome. Anyway, hello everybody again. We're kind of wondering. I'm kind of wondering why the Japanese are spending all the money to send a rocket, albeit a small one, to Mars. Somebody faxes right away: "Art, you know how they are with cameras. Maybe they'll show us what we want to see on Mars." George from Ohio. Seriously, though, if you think about this seriously, it is odd. It really is odd. All they could possibly do is duplicate what we have done. So, if you're interested in conjecture, and you know me, I'm interested in conjecture. I do it all the time. You've got to imagine that. And we're mapping every part of the planet. So you've got to imagine that the Japanese. What? Don't believe us? I don't know. It's odd. All right. In an open letter, here it is, urging that President Clinton fire Kenneth Starr. Monica Lewinsky's attorneys charge that the Whitewater prosecutor, at most, quote, "may have succeeded in unmasking a sexual relationship between two consenting adults." End quote. Ah, there is a pretty good point here, I suppose, isn't there? In unmasking a sexual relationship among two consenting adults, it better be more than that, or Starr has got a problem. I mean, there's got to be a law, perjury, something somewhere here, or Starr is in trouble. West of the Rockies, you're on the air. Hello.
@@ -2606,7 +2618,13 @@ My area is up around Raton and Cimarron, and I'm wondering if that area, if you'
 Good question. I'll second that. How about that area?
 
 [03:07:03] Robert Ghost Wolf:  
-You know, if you're up into Sandias, you have a lot of good water. Thanks. If you're up north of Taos, you have a lot of good water. The problem with a lot of New Mexico, because I lived there for close to 15 years outside of Santa Fe, and the problem with a lot of New Mexico is you have hundreds, if not thousands, of miles of underground tunnels that the government installed, and they put a lot of pollutants and whatnot that they buried in there. The trains would come in all the time at 3 o'clock in the morning, and they would dump their refuse right on the side of the road by the reservations. Or they would take it, and then trucks would come and bury it in these tunnels. And the thing is that you have a lot of radioactivity going on in the water. So you, I would say, check out your water. Have your water tested and see what it's like in the area. And also turn around and take a look at the wildlife. See if it's healthy and abundant. And what are the trees like? You know, like New Mexico's got its own unique kind of forest. You know, first time I ever saw a New Mexico forest and looked at three-foot-tall trees, I wondered how big the cows were. You know, but because they must be real little. But it's like check the water and check the way things are growing. If there's an abundance of wildlife, if there's an abundance of birds singing, you're probably in a safe area.
+You know, if you're up into Sandias, you have a lot of good water.
+
+[03:07:08] Art Bell:  
+That's true.
+
+[03:07:08] Robert Ghost Wolf:  
+If you're up north of Taos, you have a lot of good water. The problem with a lot of New Mexico, because I lived there for close to 15 years outside of Santa Fe, and the problem with a lot of New Mexico is you have hundreds, if not thousands, of miles of underground tunnels that the government installed, and they put a lot of pollutants and whatnot that they buried in there. The trains would come in all the time at 3 o'clock in the morning, and they would dump their refuse right on the side of the road by the reservations. Or they would take it, and then trucks would come and bury it in these tunnels. And the thing is that you have a lot of radioactivity going on in the water. So you, I would say, check out your water. Have your water tested and see what it's like in the area. And also turn around and take a look at the wildlife. See if it's healthy and abundant. And what are the trees like? You know, like New Mexico's got its own unique kind of forest. You know, first time I ever saw a New Mexico forest and looked at three-foot-tall trees, I wondered how big the cows were. You know, but because they must be real little. But it's like check the water and check the way things are growing. If there's an abundance of wildlife, if there's an abundance of birds singing, you're probably in a safe area.
 
 [03:08:23] Art Bell:  
 All right. Well, that's a really good test to bear in mind. West of the Rockies, you're on the air with Robert Ghost Wolf. Hi. Hello there. Going-
@@ -2768,13 +2786,19 @@ Yeah, I heard there's supposed to be like the lake is supposed to flood over, an
 They're going to flood over into each other and create one big lake.
 
 [03:14:10] Caller 23 (Ron):  
-Oh.
+Oh. One big lake.
 
 [03:14:12] Art Bell:  
 So I'd avoid shorefront property.
 
 [03:14:13] Caller 23 (Ron):  
-Maybe I should be living across on the other side of the lake, up on top of the hill in Duluth. That would be good. They're up on top of the hill. I figure they're safe there.
+Maybe I should be living across on the other side of the lake, up on top of the hill in Duluth.
+
+[03:14:21] Robert Ghost Wolf:  
+That would be good.
+
+[03:14:22] Caller 23 (Ron):  
+You know, they're up on top of the hill. I figure they're safe there.
 
 [03:14:24] Art Bell:  
 So high ground is good.

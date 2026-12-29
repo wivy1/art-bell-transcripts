@@ -743,13 +743,19 @@ Yes.
 Well, four of our people died that way.
 
 [00:39:39] Art Bell:  
-My God. General, is there a ton of analogies between the two cases?
+My God. General, is it tr-
 
-[00:39:46] Chris:  
-Yes,
+[00:39:43] Chris:  
+There is-
 
-[00:39:47] Art Bell:  
-General. Is it true that you're in fear of your life for your life now?
+[00:39:43] Art Bell:  
+Is it-
+
+[00:39:43] Chris:  
+There is similarities between the two cases.
+
+[00:39:46] Art Bell:  
+Yes, General, Is it true that you're in fear of your life for your life now?
 
 [00:39:50] Chris:  
 Yes, I am.
@@ -758,7 +764,7 @@ Yes, I am.
 Why and from whom?
 
 [00:39:53] Chris:  
-I'm from the SA government.
+From the SA government.
 
 [00:39:55] Art Bell:  
 The South African government.
@@ -1454,7 +1460,13 @@ And they need to stay where they're at and not follow us.
 But this
 
 [01:20:03] Barbara McBeath:  
-We have had occasions where we believe that they have, and I think a lot of it's out of curiosity.
+We have had occasions where we believe that they have.
+
+[01:20:07] Art Bell:  
+And th-
+
+[01:20:07] Barbara McBeath:  
+And I think a lot of it's out of curiosity.
 
 [01:20:10] Art Bell:  
 And this was one of them.
@@ -1937,7 +1949,13 @@ Okay, might I suggest, Brendan, that you move into the digital world with this i
 It could, and that would certainly be something that we would love to do. The only problem, as I'm sure you've mentioned before, and we've mentioned before, is we are we fund ourselves. So to be able to actually purchase some of this equipment takes quite a bit of time for us.
 
 [01:42:51] Art Bell:  
-Gotcha. I gotcha. So you're in such a position because you know you really could be making a lot of money with this. I mean, you could write books. Oh, without a doubt. You could publish CDs. You could probably do a lot of things. One thing you can do is, for example, go on television. Have you done TV after doing this radio program? Have you been contacted by?
+Gotcha. I gotcha. So you're in such a position because you know you really could be making a lot of money with this. I mean, you could write books,
+
+[01:43:00] Brendan Cook:  
+Oh, without a doubt.
+
+[01:43:00] Art Bell:  
+Obviously. You could publish CDs. You could probably do a lot of things. One thing you can do is, for example, go on television. Have you done TV after doing this radio program? Have you been contacted by?
 
 [01:43:15] Brendan Cook:  
 We have been contacted by a few people. It's nothing that has been worked out or finalized on anything.

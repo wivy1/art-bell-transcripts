@@ -2024,22 +2024,28 @@ Hi, Nancy.
 Morning, Nancy.
 
 [02:39:57] Caller 2 (Nancy):  
-Hi. I wanted to tell you were talking about the people using the energy to heal the bladder cancer.
+Hi. I wanted to tell you, you were talking about the people using the energy to heal the bladder cancer?
 
 [02:40:04] Gregg Braden:  
-Yeah.
+Yes.
 
 [02:40:04] Caller 2 (Nancy):  
-I saw that in a film with an exercise that they do in China called Chi-Lel.
+I saw that in a film with an exercise that you do in China called Chi-Lel.
 
 [02:40:09] Gregg Braden:  
 That's precisely what it is.
 
 [02:40:10] Caller 2 (Nancy):  
-Yeah, a friend of mine here in Phoenix, I mean in the Hawaii, healed herself a fourth degree breast cancer with that.
+Yeah, a friend of mine here in Phoenix, I mean in Hawaii, healed herself of fourth degree breast cancer with that.
 
 [02:40:15] Gregg Braden:  
-It is. It's a form of Qigong called Chi-Lel, and the reason I use it, I'm not advocating yoga or Qigong, but I'm using it to demonstrate that non physical forces have a physical effect inside of our bodies that we can see and measure.
+It is. It's a form of Qigong called Chi-Lel,
+
+[02:40:19] Caller 2 (Nancy):  
+Yeah.
+
+[02:40:19] Gregg Braden:  
+And the reason I use it, I'm not advocating yoga or Qigong, but I'm using it to demonstrate that non physical forces have a physical effect inside of our bodies that we can see and measure.
 
 [02:40:30] Caller 2 (Nancy):  
 Art, just a couple things for you. I would, you know, I know you've been having a lot of trouble with your back, and if you would read a book called Healing Back Pain by Dr. John Sarno, it might help, and yoga might help. And I worked in surgery for 30 years, and they have a new technique where they can put like a wire around the disc and they apply put heat to it, and it shrinks the disc. So you might check into that. But what I really wanted to talk about is two things. One is my philosophy life. I had a brain tumor for 12 years before the doctors found it. They all kept telling me it was emotional, was in my head. So when I found out about it, I knew I had to heal my whole body. So I started going to some Buddhists, and they explained to me that we choose our parents and choose our lessons, and that all the people we think have done all this terrible stuff to us, actually, when they're in spirit on the other side, they're the ones that love us the most, and they're here to teach us our lessons. So I'm telling you, this way of thinking has really changed my life. I've been able to forgive my ex-husband who I went through sexual abuse and all kinds of things. So I just wanted to put that maybe help other people to be able to forgive. And what I wanted to ask Gregg about is, I really feel in my heart that we have more power in each one of us than any atomic bomb that ever went off. We just haven't been taught that. And, Art, I really feel in my heart that you have the power to change things on this planet because with us all visualizing or praying at the same time.
@@ -2072,10 +2078,10 @@ And you also talk about faith and how that equals, or you talk about belief. Lik
 Sure. And we're redefining. We're redefining the faith right now. It's not blind faith. Faith being now defined as feeling the feeling as if the prayer has already been answered. That then becomes the faith.
 
 [02:43:28] Caller 3:  
-Do you-
+Do you believe-
 
 [02:43:28] Gregg Braden:  
-Believe quantum science says that that feeling is the language that speaks to this matrix of energy that's always there. It's always present, and it links everything together. So whether we call that God or not, what I think many of the crop glyphs are saying, and many of the ancient texts are saying, is that we and God are perhaps not as separate as we would have thought in our Western traditions. And we're finding that we are actually a part of all that is. We're a part of that force.
+And quantum science says that that feeling is the language that speaks to this matrix of energy that's always there. It's always present, and it links everything together. So whether we call that God or not, what I think many of the crop glyphs are saying, and many of the ancient texts are saying, is that we and God are perhaps not as separate as we would have thought in our Western traditions. And we're finding that we are actually a part of all that is. We're a part of that force.
 
 [02:44:04] Caller 3:  
 Do you believe that the ether itself is conscious? And if so, what kind of evidence are there for that?

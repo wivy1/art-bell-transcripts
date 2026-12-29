@@ -14,7 +14,19 @@ Hey, Art, how you doing?
 I'm well, doing all right.
 
 [00:20:20] Caller 1 (Stephen):  
-Hey, I just wanted to mention you know a couple of the analysts on CNN said that this Fareed Saeed Farouk was at the banquet, and something happened at the banquet, and he was disgruntled and left and came back.
+Hey, I just wanted to mention you know a couple of the analysts on CNN said that this Fareed Saeed Farouk was at the banquet, and something happened at the banquet,
+
+[00:20:32] Art Bell:  
+Yep.
+
+[00:20:32] Caller 1 (Stephen):  
+and he was disgruntled
+
+[00:20:33] Art Bell:  
+I know.
+
+[00:20:33] Caller 1 (Stephen):  
+and left and came back.
 
 [00:20:34] Art Bell:  
 I know.
@@ -274,11 +286,11 @@ Pretty much,
 [00:38:48] Caller 3 (Paul):  
 I do want to say that Admiral Yamamoto discouraged the Japanese in World War II from invading the West Coast by simply staying as he was educated here. It is a fight we can never win. They will fight from every hill, from every tree, from every street, from every window, because he well knew that we were an armed society.
 
-[00:39:17] Art Bell:  
-And
+[00:39:16] Art Bell:  
+Mm-hmm.
 
-[00:39:18] Caller 3 (Paul):  
-I also, because of your time in Asia, would and it's redundant to even say this to you. It's embarrassing, but I'm saying it to everyone out there. The most polite society known to history was the samurai-driven society because sword fights don't involve prolonged television type exchanges. Nor do knife fights. Generally, three moves, someone's down. Four moves at the most. This also has to do with hand-to-hand combat. And
+[00:39:17] Caller 3 (Paul):  
+And I also, because of your time in Asia, would and it's redundant to even say this to you. It's embarrassing, but I'm saying it to everyone out there. The most polite society known to history was the samurai-driven society because sword fights don't involve prolonged television type exchanges. Nor do knife fights. Generally, three moves, someone's down. Four moves at the most. This also has to do with hand-to-hand combat. And
 
 [00:39:57] Art Bell:  
 So, you apply this to this situation. How?
@@ -536,10 +548,10 @@ No, no, they don't shoot lawyers. At least I don't think so. But you could. They
 It was pretty much pure communism, actually, right?
 
 [00:53:24] Caller 5 (Joe):  
-Well,
+Well, no, communism is their government, but they-
 
-[00:53:24] Art Bell:  
-No, or modified government. It's modified communism.
+[00:53:25] Art Bell:  
+Or modified. It's modified communism.
 
 [00:53:28] Caller 5 (Joe):  
 Yes, capitalism in a in exhilarated. If you came here, you would see all our buildings here.
@@ -950,10 +962,10 @@ All right. Well, so we have. I'd love your comments. I mean, I think this may be
 Well, the first thing I would do is I would have to get the people of this country used to very heavy increases in security, which again the tolerance level in this country in general. I mean it's a free country. Nobody likes military style tactics. Nobody likes having to go through metal detectors all the time. But if you start looking at the type of attacks that are going to be happening, I've been saying it since 9/11, and the FBI task force I worked with at the time said it's going to happen again. It's going to happen here. It's just a matter of time and when it's going to happen. And this was back then. And again, you know, New York City NYPD is very good at breaking stuff up before it happens, but it's still eventually going to happen. So me, I would start implementing where you have you're going to have security, armed security, at loads of places. You're going to have armed security at schools, any place where there's large gatherings of people. You're going to need metal detectors. The other thing is, I mean, what do you do with the subway system? Well, you could have metal detectors at the subway entrances because all you need to do is hit a couple of subways, a couple of bridges, and a couple of locations at the same time, like they did in Paris and California type of thing. It'll bring the city to a standstill. As it is with the traffic jams in these big cities, they have enough trouble getting around. Picture an attack like that, eliminating a tunnel or a bridge or something. That's all you need. So they'd have to increase heavy security in that sense, metal detectors, to stop and frisk laws that the mayor of this city just stopped, which I don't agree with, that you have to start increasing it because since he stopped it, the crime rate in the city has gone through the roof.
 
 [01:21:11] Art Bell:  
-And
+Mm-hmm.
 
 [01:21:11] Caller 9 (John):  
-If you have a suspicion that somebody may be carrying something, there are many mornings because I get up at 5 a.m., so I'm out early with the crowds. There are many mornings where I'll go to work and I'll see something because I take buses and trains to get to work in Lower Manhattan. If I'm not doing field work, so I'll see something on the subway. I mean, one one one day I had I saw boxes of metal stuff underneath the benches they have in the subway system. Other people just walk by it like nothing's going on. I'll stop. I'll call it in. I'll let the motorman know. I'll say, look, get PD down here. I'll call 911 myself. Have them come down and shut the station down and let the bomb squad come in. This is stuff where people are not used to doing. I mean, they're not aware of their surroundings. They don't pay close enough attention to it. That's part of the problem you have, and people don't like to live like that. And I understand it. It's a factor of life that I mean, it's changed a lot since when I was a kid growing up in the '60s and 70s. You know, 70s pretty much. You know, I was a kid growing up. Things were different back then. You know, you had your little things going on, but not to this extent.
+And if you have a suspicion that somebody may be carrying something, there are many mornings because I get up at 5 a.m., so I'm out early with the crowds. There are many mornings where I'll go to work and I'll see something because I take buses and trains to get to work in Lower Manhattan. If I'm not doing field work, so I'll see something on the subway. I mean, one one one day I had I saw boxes of metal stuff underneath the benches they have in the subway system. Other people just walk by it like nothing's going on. I'll stop. I'll call it in. I'll let the motorman know. I'll say, look, get PD down here. I'll call 911 myself. Have them come down and shut the station down and let the bomb squad come in. This is stuff where people are not used to doing. I mean, they're not aware of their surroundings. They don't pay close enough attention to it. That's part of the problem you have, and people don't like to live like that. And I understand it. It's a factor of life that I mean, it's changed a lot since when I was a kid growing up in the '60s and 70s. You know, 70s pretty much. You know, I was a kid growing up. Things were different back then. You know, you had your little things going on, but not to this extent.
 
 [01:22:20] Art Bell:  
 No.
@@ -1145,7 +1157,13 @@ They could. They if they had gone up two hundred and fifteen, they could have. I
 Okay, I have a big-
 
 [01:35:03] John Liebert:  
-They hit right. They hit at a. At a. I thought they selected their target based on logistics. That does not appear to be correct,
+They hit right. They hit at a. At a. I thought they selected their target based on logistics.
+
+[01:35:12] Art Bell:  
+Mm-hmm.
+
+[01:35:12] John Liebert:  
+That does not appear to be correct,
 
 [01:35:14] Art Bell:  
 Doctor, you're an expert at this sort of thing, and the United States has a very large number of what you know what I call headshakers, mass murders, where generally the person committing is going to they know they're going to end up dead, and usually by their own hand. It's almost unique to America. It's mostly involving males, not so many females involved, so it is unusual from that point of view. Here's my question for you. I also, as an adult, have lived many years in the Philippines, where conditions are much worse economically than here, and when I say much worse, I mean people survive like on $2 a day, but they don't have mass murders other than military action once in a while. They don't have mass murderers, and there's some cultural difference between here and there that I would love to see examined.
@@ -1541,19 +1559,19 @@ Because they like the smart moves that he's playing, but they understand that if
 Well, it would only take one insane moment. I'm not convinced that Putin is completely sane. Are you really?
 
 [02:01:52] Caller 13:  
-I think he's actually quite sane. He might be one of the sanest of the Western leaders right now. I mean, you don't get to survive 25 plus years in the KGB and then the FSB. The way
+I think he's actually quite sane. He might be one of the sanest of the Western leaders right now. I mean, you don't get to survive 25 plus years in the KGB and then the FSB
 
 [02:02:02] Art Bell:  
-You survive in the KGB, and as
+The way you survive in the KGB-
 
-[02:02:04] Caller 13:  
-Putin said,
+[02:02:02] Caller 13:  
+by being psychotic, right? And as Putin said,
 
 [02:02:05] Art Bell:  
-Once you're
+And sure.
 
 [02:02:05] Caller 13:  
-KGB, you're always KGB.
+once you're KGB, you're always KGB.
 
 [02:02:07] Art Bell:  
 Oh yeah, yeah, yeah. I believe you. And the way you survive is taking out those who disagree with you.

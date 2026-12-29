@@ -665,7 +665,25 @@ Hey, I'm all right.
 If I got Art,
 
 [00:37:01] Art Bell:  
-What you've got is a radio on. Turn that off immediately. Hello. Hello. Hello. Hello. Hello. Hello.
+What you've got is a radio on.
+
+[00:37:03] Caller 10:  
+Hello.
+
+[00:37:03] Art Bell:  
+Turn that off immediately. Hello?
+
+[00:37:07] Caller 10:  
+Hello.
+
+[00:37:08] Art Bell:  
+Hello. Hello. Hello.
+
+[00:37:17] Caller 10:  
+Hello.
+
+[00:37:17] Art Bell:  
+Hello.
 
 [00:37:19] Caller 10:  
 Art.
@@ -1745,7 +1763,7 @@ Quite a bit, depending on the practitioner, depending on the person you're going
 But it's something that I mean. Would it to go after somebody to make them ill or even kill them? Would you have to work at this all day long, every day? Is this a full-time job, Evelyn, or is it something a ritual you do and then walk away from, and it just happens? Or give me-I don't need.
 
 [01:49:46] Evelyn Paglini:  
-Are you talking about me? I may do a ritual two to three times, depending on what it is I'm going after. In other words, one time may not get it. And so there's an-I've said this to my students a lot of times. If I want you, you're mine, because I won't get off of you. I won't get done until I finish and get accomplished what I want. Now there are other people that will just do one little ritual because they're doing something that is not that big. In other words, they're going to try to gain some success, attract a lover or a mate, okay, or remove a person that is standing in your way of a job or getting that mate. So that that can be done usually in one ritual, sometimes two. Again, what am I facing, and is that person's mind very strong, and am I doing the ritual at the right time? Most people try to do a ritual, you know, when they have a good energy. But what they must also understand that the person that is trying to receive this energy, the best time to reach them is after midnight and before 5 a.m. in the morning, because that person's in repose. You're getting into their psyche a lot quicker than if you were doing a ritual during the day.
+All right, if you're talking about me, I may do a ritual two to three times, depending on what it is I'm going after. In other words, one time may not get it. And so there's an-I've said this to my students a lot of times. If I want you, you're mine, because I won't get off of you. I won't get done until I finish and get accomplished what I want. Now there are other people that will just do one little ritual because they're doing something that is not that big. In other words, they're going to try to gain some success, attract a lover or a mate, okay, or remove a person that is standing in your way of a job or getting that mate. So that that can be done usually in one ritual, sometimes two. Again, what am I facing, and is that person's mind very strong, and am I doing the ritual at the right time? Most people try to do a ritual, you know, when they have a good energy. But what they must also understand that the person that is trying to receive this energy, the best time to reach them is after midnight and before 5 a.m. in the morning, because that person's in repose. You're getting into their psyche a lot quicker than if you were doing a ritual during the day.
 
 [01:51:15] Art Bell:  
 Oh, that absolutely figures. Somehow it figures.
@@ -2072,10 +2090,16 @@ You probably should have many, but go ahead.
 Definitely, but well, like I said, you know, the Watchers really haven't been giving, you know, haven't really been watching much. I mean, I've shown friends around where I'm at. Like when I drive my truck back to the area, I've taken one of my other friends who's Wiccan along in the woods with me to see what he can sense. And I also have a friend that has bloodlines back to the Aztec Empire, and I take him back to see what he can sense. Now, I generally need somebody in the vehicle to keep it running, and you know, they've told me that they've seen the watchers watching them.
 
 [02:11:15] Art Bell:  
-What is your ultimate question? Well, is it should you be doing this, or should you be staying far away? What's your question?
+What is your ultimate question? Should-
+
+[02:11:19] Caller 13:  
+Well-
+
+[02:11:20] Art Bell:  
+Is it should you be doing this, or should you be staying far away? What's your question?
 
 [02:11:23] Caller 13:  
-I have that is the one question there, and I was also kind of wondering as well. In the last several days, as I've been getting extremely heavy into the research, and I visited a couple of very intense sites two days ago, I have not had dreams for years. I pretty much have a fear of nothing. I fear nothing, but yet it's almost as if like tonight one is walking to my doorstep. I felt like I was being watched, and I've been having extremely intense dreams the last several nights.
+Well, I have- that is the one question there, and I was also kind of wondering as well. In the last several days, as I've been getting extremely heavy into the research, and I visited a couple of very intense sites two days ago, I have not had dreams for years. I pretty much have a fear of nothing. I fear nothing, but yet it's almost as if like tonight one is walking to my doorstep. I felt like I was being watched, and I've been having extremely intense dreams the last several nights.
 
 [02:11:55] Evelyn Paglini:  
 Well, what they're doing is they are reaching you on your psyche level, on the astral plane. So just because you are being watched here with eyes of the physical doesn't mean that they are not keeping track of you on the astral.
@@ -2834,13 +2858,19 @@ You're welcome.
 Wow. All right. Well, there you go. What I've done is, for the audience out there right now, I've closed all of the phone lines for anything except those who have been involved in ritualistic magic or breeding farms or blood sacrifice, and that's all I'm taking right now. Other than I think I still have one person holding with something else. Otherwise, please only call if you know about these things. West of the Rockies, you're on the air with Dr. Paglini. Hello.
 
 [02:52:51] Caller 23 (Jean):  
-Hello, Art. Hello, Evelyn. Hello. This is Jean, listening to KOMO in Western Washington.
+Hello, Art. Hello, Evelyn.
+
+[02:52:53] Evelyn Paglini:  
+Hello.
+
+[02:52:54] Caller 23 (Jean):  
+This is Jean, listening to KOMO in Western Washington.
 
 [02:52:57] Art Bell:  
 Right.
 
 [02:52:57] Caller 23 (Jean):  
-Evelyn, I've been told by several people that take on our partner's sexual or our partner's karma through sexual intimacy, and I wonder if you know anything about that. I have another question too.
+Evelyn, I've been told by several people that we take on our partner's sexual or our partner's karma through sexual intimacy, and I wonder if you know anything about that. I have another question too.
 
 [02:53:19] Evelyn Paglini:  
 No, you do not.
@@ -2894,7 +2924,7 @@ Because I know. I mean, literally, the cat. But you know, you wake up in the mor
 Well, yeah, but they do that, so it doesn't. The answer is it's not true. Your next question.
 
 [02:54:45] Caller 24:  
-Okay, my next question is, you have. I understand the repertoire. It's Wiccan and whatever. I've done candle magic and done other things. I understand there is something to that, and I understand that as well. But my question is, what about the people that like Sylvia Browne that's out there that are that? Of course, just like you, you're legit. What about her? Do you have any comment on, like, if you were going to try to perform, you know, magic on her or do whatever? I mean, is this somebody? You know, do you know who Sylvia Browne is?
+Okay, my next question is, you have. I understand the ritual arts, Wiccan and whatever. I've done candle magic and done other things. I understand there is something to that, and I understand that as well. But my question is, what about the people that like Sylvia Browne that's out there that are that? Of course, just like you, you're legit. What about her? Do you have any comment on, like, if you were going to try to perform, you know, magic on her or do whatever? I mean, is this somebody? You know, do you know who Sylvia Browne is?
 
 [02:55:19] Evelyn Paglini:  
 Yes, I do.
@@ -3151,8 +3181,14 @@ Okay. Well, difference. Okay. Well, the idea that some would have hold the idea 
 [03:05:41] Art Bell:  
 It brings power. That's what you said.
 
+[03:05:42] Caller 26 (Wizard):  
+Right. Yeah.
+
+[03:05:43] Art Bell:  
+I heard it.
+
 [03:05:43] Caller 26 (Wizard):  
-Yeah. Right. Right. Exactly. And that idea is only made through man's, which is a big. It's a big God argument, really. The God, the blood sacrifice thing, and it's done through man's inability to face elements of truth through our fears as ego, and I could give you a quick example of a sacrifice, but I don't. At the same time, I don't want to offend you, and that's part of the problem. It's real world situations like I'll give you a real-world example, and by all means, don't mean to offend anybody. And it's certainly nothing that, nothing like the fear that's already been presented. But an example would be, let's say in Iraq, 1 million, over 1 million people are denied medical treatment, and they die, and their children. And it's through our fears to face our mistakes as mere mortals, as man, as men who make mistakes, like particularly politically, because as a god, you recognize the ignorance that we all suffer from at one level or another. But as I say, it's through our fears to recognize that maybe we made a mistake denying medical treatment to people we claim are being repressed. Like if they're being repressed, why would you attack them, right? Or make them suffer any more hardships than they already go through? So it's being able to reason those and using reason and being of God or being of one of the universe has them as us. Like you say, us. Well, you're really including them. There's not really a them and us. It's everyone's included. So so those are the things and those are the ego. That's when the ego gets away because you think, well, am I telling Madeleine Albright she's not a nice person? Well, you know she is. She's a nice person.
+Right. Right. Exactly. And that idea is only made through man's, which is a big. It's a big God argument, really. The God, the blood sacrifice thing, and it's done through man's inability to face elements of truth through our fears as ego, and I could give you a quick example of a sacrifice, but I don't. At the same time, I don't want to offend you, and that's part of the problem. It's real world situations like I'll give you a real-world example, and by all means, don't mean to offend anybody. And it's certainly nothing that, nothing like the fear that's already been presented. But an example would be, let's say in Iraq, 1 million, over 1 million people are denied medical treatment, and they die, and their children. And it's through our fears to face our mistakes as mere mortals, as man, as men who make mistakes, like particularly politically, because as a god, you recognize the ignorance that we all suffer from at one level or another. But as I say, it's through our fears to recognize that maybe we made a mistake denying medical treatment to people we claim are being repressed. Like if they're being repressed, why would you attack them, right? Or make them suffer any more hardships than they already go through? So it's being able to reason those and using reason and being of God or being of one of the universe has them as us. Like you say, us. Well, you're really including them. There's not really a them and us. It's everyone's included. So so those are the things and those are the ego. That's when the ego gets away because you think, well, am I telling Madeleine Albright she's not a nice person? Well, you know she is. She's a nice person.
 
 [03:07:27] Art Bell:  
 All right, sir. Hold it there. I'm not exactly sure where you were running. It got from the personal to the political to the world situation. Evelyn, I suppose to some degree there is that. I mean, there have been evil blood sacrifices made on national levels, haven't there?

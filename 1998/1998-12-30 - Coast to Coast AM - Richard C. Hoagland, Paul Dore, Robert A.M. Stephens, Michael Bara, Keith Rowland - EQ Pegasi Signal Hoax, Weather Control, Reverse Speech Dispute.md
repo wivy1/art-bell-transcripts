@@ -719,10 +719,7 @@ As a reporter, may I go back? May I-
 I'd love to stay uninvolved. This is on your website.
 
 [00:31:27] Art Bell:  
-Okay.
-
-[00:31:28] Art Bell:  
-Okay.
+Okay. Okay.
 
 [00:31:29] Richard C. Hoagland:  
 As a reporter, the metaphor, the analogy, the comparison between someone in this country who's very famous and claims he didn't do something, and yet we don't see any visible evidence he's trying to find out who did, and the Paul Dore, who's making the same claims and pointing fingers at everybody else, is pretty apt.
@@ -1223,7 +1220,7 @@ Well, the GeoCities
 Is that what you like?
 
 [00:49:50] Art Bell:  
-Are you referring to Paul? Are you referring to the GeoCities website or Richard Hoagland's?
+Are you referring - Paul, are you referring to the GeoCities website or Richard Hoagland's?
 
 [00:49:55] Paul Dore:  
 Well, certain people. I'm not saying anyone in particular. I'd like to ask why Richard C. Hoagland asked David Oates to reverse speech me on a radio show that I was on that he refused to turn up on, and then the subsequent results of that was this bloody famous hoax. I said, no, he didn't print that, of course, because that not be very good, would it?
@@ -1241,7 +1238,13 @@ Richard C. Hoagland. I was on the radio station, and he asked David Oates to rev
 Now wait, wait, wait, wait, wait! I have not spoken to David John Oates since mid October, early October.
 
 [00:50:45] Art Bell:  
-That is true. That is true.
+That is true.
+
+[00:50:47] Richard C. Hoagland:  
+Literally.
+
+[00:50:47] Art Bell:  
+That is true.
 
 [00:50:50] Paul Dore:  
 Well, he reverse speech me, and
@@ -1520,10 +1523,16 @@ Who benefited? The only people that I can think of that benefited from this hoax
 Ah, ah, you're getting into dangerous territory again.
 
 [01:02:54] Paul Dore:  
-Well, no, you asked the question. Who benefited? I haven't benefited. Who has benefited?
+Well, no, you asked the question. Who benefited? I haven't benefited, for sure.
+
+[01:02:57] Richard C. Hoagland:  
+Who has benefited?
+
+[01:02:59] Paul Dore:  
+It's cost me money. It's cost me -
 
 [01:02:59] Richard C. Hoagland:  
-It's cost me if we're talking fame, you know I worked with Walter Cronkite. I have an Angstrom. I've been on Art Bell show more often than almost any other guest. I really need this like a third whatever.
+Mr. Dore, I - if we're talking fame, you know I worked with Walter Cronkite. I have an Angstrom. I've been on Art Bell show more often than almost any other guest. I really need this like a third whatever.
 
 [01:03:11] Paul Dore:  
 Well,
@@ -2535,10 +2544,16 @@ Well, that's kind of
 Richard. I’ve never worked for civil service.
 
 [01:51:00] Richard C. Hoagland:  
-Is kind of fine. You are supposed to be a shuttle documentarian contractor to NASA, right?
+Is kind of fine. You are supposed to be a shuttle documentarian,
+
+[01:51:05] Robert A.M. Stephens:  
+Uh-huh.
+
+[01:51:05] Richard C. Hoagland:  
+contractor to NASA, right?
 
 [01:51:07] Robert A.M. Stephens:  
-Huh.
+Uh-huh.
 
 [01:51:07] Richard C. Hoagland:  
 That means NASA pays you.

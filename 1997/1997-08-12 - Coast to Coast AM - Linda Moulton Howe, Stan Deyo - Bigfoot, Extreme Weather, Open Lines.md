@@ -449,10 +449,10 @@ Oh, spinning them's just the thing.
 Yes, yes, indeed. Where are you?
 
 [00:52:02] Caller 5 (Laura):  
-In Arcada,
+In Arcata, California.
 
-[00:52:03] Art Bell:  
-California. That's right, Arcada, way, way up there. Have you devised a mechanism to spin them?
+[00:52:04] Art Bell:  
+Arca- That's right, Arcata, way, way up there. Have you devised a mechanism to spin them?
 
 [00:52:09] Caller 5 (Laura):  
 Oh, yes, I have. I've got this.
@@ -617,7 +617,13 @@ I was watching. I was looking up and watching, and I was watching a few satellit
 Oh yeah, in other words, if something is, for example, slowly tumbling in space, it will suddenly catch the sun. About what time was this?
 
 [00:58:27] Caller 6 (Nick):  
-It was around little after ten o'clock Saturday at night. Yeah,
+It was around a little after ten o'clock Saturday.
+
+[00:58:33] Art Bell:  
+At night?
+
+[00:58:34] Caller 6 (Nick):  
+Yeah.
 
 [00:58:34] Art Bell:  
 You shouldn't really see satellites at that time.
@@ -2075,10 +2081,10 @@ Yeah, they put 20 gallons of fuel into one the other day down at Lake Hood befor
 I remember.
 
 [02:21:18] Caller 19 (Ice Man):  
-Anyway, I faxed you about that Guccione interview, and I really think that. Yeah,
+Anyway, I faxed you about that Guccione interview, and I really think that-
 
 [02:21:24] Art Bell:  
-they should have called me. I'm supposed to have Kathy Guccione on this week, and I'm looking forward to that. So, those who heard the Guccione interview and want more information, stand by.
+Yeah, they should have called me. I'm supposed to have Kathy Guccione on this week, and I'm looking forward to that. So, those who heard the Guccione interview and want more information, stand by.
 
 [02:21:35] Caller 19 (Ice Man):  
 Oh, great! Keep up the good work.

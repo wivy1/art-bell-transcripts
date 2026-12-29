@@ -1241,7 +1241,13 @@ Yes, but and we'll get to that. At any rate, so you think streaming is here to s
 Really reliable, clear. Yes.
 
 [01:13:17] Art Bell:  
-Well, when that happens, I don't know where that one's leading. I mean, you could send television. In fact, you can do that now with a good broadband connection, virtual TV.
+Well, when that happens, I don't know where that one's leading. I mean, you could send television.
+
+[01:13:22] Harold Ort:  
+Mm-hmm.
+
+[01:13:22] Art Bell:  
+In fact, you can do that now with a good broadband connection, virtual TV.
 
 [01:13:27] Harold Ort:  
 Right.
@@ -2849,7 +2855,13 @@ An inch an hour.
 That's right.
 
 [02:37:23] Art Bell:  
-Okay. All right. Thanks for the call, partner.
+Okay.
+
+[02:37:23] Caller 7:  
+All righty.
+
+[02:37:23] Art Bell:  
+Thanks for the call, partner.
 
 [02:37:24] Caller 7:  
 Thanks a lot.

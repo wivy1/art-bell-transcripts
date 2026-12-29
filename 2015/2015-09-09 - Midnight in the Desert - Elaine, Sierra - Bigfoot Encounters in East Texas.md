@@ -200,16 +200,19 @@ Yeah, I'm sixty-nine. Well, do I have to tell the real age?
 No.
 
 [00:18:39] Elaine:  
-Well, I'm up there, but I'm. What was that?
+Well, I'm up there, but I'm still young.
 
 [00:18:41] Art Bell:  
-Twenty-nine.
+What was that, twenty-nine?
 
-[00:18:42] Art Bell:  
-No,
+[00:18:44] Elaine:  
+No, I'm up there.
 
-[00:18:42] Elaine:  
-I'm there. I had my son when I was 35, so I'm up there. But I'm young at heart.
+[00:18:45] Art Bell:  
+No?
+
+[00:18:46] Elaine:  
+I had my son when I was 35, so I'm up there. But I'm young at heart.
 
 [00:18:52] Art Bell:  
 I understand. Now you.
@@ -269,7 +272,7 @@ Yeah, he was watching through the windows.
 Wonderful.
 
 [00:22:16] Elaine:  
-He should. Yeah.
+He still- Yeah, he still-
 
 [00:22:18] Art Bell:  
 Are you, Elaine? Are you isolated where you are? How close is the next residence?
@@ -2201,8 +2204,20 @@ Yeah, I do the tree. They used to answer back, but I don't do that anymore. But 
 [02:25:34] Caller 22:  
 And you talk, you talk about whistles and stuff. Do they mimic things? That's what I think about the quacks and so forth. So do you hear them mimicking other things?
 
-[02:25:44] Elaine:  
-Yeah. You do all kinds. They do the coyote thing down here a lot.
+[02:25:42] Elaine:  
+Yeah.
+
+[02:25:45] Caller 22:  
+You do?
+
+[02:25:45] Elaine:  
+All kinds.
+
+[02:25:46] Caller 22:  
+And-
+
+[02:25:46] Elaine:  
+They do the coyote thing down here a lot.
 
 [02:25:50] Caller 22:  
 Well, it's interesting because when I record and stuff, I use a David Ellis taught me how to do all this. In fact, I send everything through him too. But there's visualized. We can visualize do it visually. Where you not only are hearing it, but it's to visualize. I forget what it's called. I'm a little nervous, but you put it through, and you can actually tell if it's really a coyote or if it's something else.

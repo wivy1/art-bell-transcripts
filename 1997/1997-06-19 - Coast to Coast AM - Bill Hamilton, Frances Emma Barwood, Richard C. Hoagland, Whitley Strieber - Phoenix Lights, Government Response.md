@@ -155,7 +155,7 @@ Well, in a, we have a report that there are an unusual number of FBI personnel a
 I also have, and I hesitate to repeat them. I don't like repeating them, but they make some sort of sense now. I have reports, and I've been getting continuing reports over the internet and elsewhere that there are large army convoys headed for Phoenix. Here's one, for example, that says at dawn on Wednesday, May 28, a U.S. Army military convoy of more than 100 trucks and other vehicles departed for Phoenix from Fort Huachuca. Is it near Sierra Vista? Huachuca. Thank you. Near Sierra Vista, Arizona, 70 miles south east of Tucson. The media were told that quote the people have nothing to worry about end quote and this high tech convoy is going to Phoenix for routine communications operations. Were you aware of this report?
 
 [00:18:32] Bill Hamilton:  
-Yes, I've gotten the same report myself on the internet, and I'm also checking into that to see. I don't know whether somebody was sending some bogus report, or whether this has some authenticity to it. I
+Yes, I've gotten the same report myself on the internet, and I'm also checking into that to see. I don't know whether somebody was sending some bogus report, or whether this has some authenticity to it. I... you know.
 
 [00:18:53] Art Bell:  
 Well, all right. It goes on. It is believed that this convoy is a blatant ploy. That this convoy is confirmation of a pre-planned attempt at placing Phoenix and most probably all of Arizona along the Southwest border under martial law sometime in July of 1997. And it cites a notice to Governor Symington and General Van Dyke of the Arizona National Guard.
@@ -869,10 +869,10 @@ In fact, they're dead quiet about it right now,
 Which is interesting. What disturbs me most is the first death, which occurred in November, a month before Pathfinder launch, when the program, or the yeah, the program manager of the of this program suddenly dies under unusual circumstances in a hospital of an embolism. Now, when you look at the NASA family, which is 21,000 people and falling, and you look at the much tinier Pathfinder family within that NASA community of tops, maybe a couple hundred people, having three people die within a few months under strange circumstances.
 
 [01:20:29] Art Bell:  
-Key,
+Key people.
 
 [01:20:29] Richard C. Hoagland:  
-All associated key people with responsibilities and managerial and expert positions who could know something if there was something to know. I think borders on incredible and needs an investigation, given what the numbers say, what the pattern says, and what's going on currently around Phoenix.
+All associated, key people, people with responsibilities and managerial and expert positions who could know something if there was something to know. I think borders on incredible and needs an investigation, given what the numbers say, what the pattern says, and what's going on currently around Phoenix.
 
 [01:20:50] Art Bell:  
 Not to mention, and we discussed in some detail this morning. You and I were both absolutely astounded and amazed that an event occurring March 13th would suddenly be reported by all these mass media here in the middle or latter part of June. It seems unreasonable beyond all expectations, and yet it occurred.
@@ -911,7 +911,7 @@ All right. The USA Today newspaper is a good newspaper, but it is not of the cal
 I worked with Cronkite. I can tell you how much effort it goes into preparing the caliber of stories we saw on Brokaw and Jennings that night. You don't do it in a couple hours.
 
 [01:22:36] Art Bell:  
-And continue to run, by the way, to this very hour on CNN, hour after hour after hour. So, it is reasonable to conclude that somebody said, "Now, is it reasonable, Richard?"
+And continue to run, by the way, to this very hour on CNN, hour after hour after hour. So, it is reasonable to conclude that somebody said, "Now." Is it reasonable, Richard?
 
 [01:22:55] Richard C. Hoagland:  
 It's very reasonable. Again, the most disturbing part of this is the body count is climbing, and I have a very simple recommendation, which I hope America is going to listen very carefully to, and please follow. Frances Barwood said last night she affirmed that Ted Koppel is seriously considering an investigation of the Phoenix Lights.
@@ -1459,8 +1459,8 @@ The National Weather Service is beginning to issue some really alarming bulletin
 [02:29:16] Whitley Strieber:  
 Well, we've had weather down here in Texas that you would not believe in the past few months.
 
-[02:29:21] Art Bell:  
-I know
+[02:29:19] Art Bell:  
+I know it. I know.
 
 [02:29:22] Whitley Strieber:  
 San Antonio has had weather unlike anything I've ever known here. I mean, it's really been strange. We've even had, for the first time, tornadoes in this area, and of course, north of San Antonio, there was a terrible tornado that hit in Jarrell, in north of Austin.
@@ -1523,7 +1523,13 @@ Revelations, the Open Doors, is a story in Revelations. It's a book of stories b
 Okay, and people should know you can get Whitley's books in any bookstore. Any bookstore, or if they don't happen to have it there, their computer will quickly find it and get it on its way. All right, Whitley, here we go. Let's see what's out there. First-time caller line, you're on the air with Art Bell and Whitley Strieber. Hi.
 
 [02:37:10] Caller 1 (Wayne):  
-Hi. This is Wayne. I'm calling from Phoenix, Arizona. Ha ha. Thank you for taking my call.
+Hi. This is Wayne. I'm calling from Phoenix, Arizona.
+
+[02:37:13] Art Bell:  
+Ha ha.
+
+[02:37:14] Caller 1 (Wayne):  
+Thank you for taking my call.
 
 [02:37:16] Art Bell:  
 Ground Zero, Wayne.
@@ -1547,10 +1553,10 @@ I think at first I was disturbed by that, in the sense of what took place and wh
 Well, you know, it's funny, but I thought the same thing, and I asked Frances Barwood earlier about that. I said, "Was this a particular watershed day in his continuing fight with the federal government over these and whatever it is he's involved in?" And she said, "No, this has been ongoing and ongoing and ongoing, so there wouldn't be any particular reason to try and divert attention from it on that on this day." Anyway, sir, do you have a question?
 
 [02:39:04] Caller 1 (Wayne):  
-I certainly do, Mr. Strieber. I had an encounter. I think I believe I did, and the book that I read, the first book that I read that you authored was Communion. Was intrigued by it, and there was a lot of similarities in that book that also occurred with myself. I guess the question I had for you is: Does hypnotic regression work for certain individuals, or is you know is it limited?
+I certainly do, Mr. Strieber. I had an encounter. I think I believe I did, and the book that I read, the first book that I read that you authored was Communion. Was intrigued by it, and there was a lot of similarities in that book that also occurred with myself. I guess the question I had for you is: Does hypnotic regression work for certain individuals, or is, you know, is it limited?
 
-[02:39:41] Whitley Strieber:  
-Well, first of all, hypnosis hypnotizability is a it varies from person to person and it can be tested. There's a test called the eye roll test, which a qualified practitioner can use to tell how whether or not you'll be hypnotizable and how hypnotizable you'll be. Now, as to what it does, well, the hypnosis is not a call for the truth. It focuses the attention, relaxes the person, and focuses the attention on the desires of the person doing the hypnosis rather than the individual being hypnotized. Now, this is a two-edged sword. One, it enables you to concentrate quite wonderfully. It's an amazing experience in that sense. Two, the bad side of it is that you have a tendency to provide the hypnotist with a narrative that they want to hear. You, in other words, you want to please the hypnotist. That's that happens under hypnosis. I work presently with a psychologist I've been working with for about a year who puts me under hypnosis and is completely silent after she puts me under hypnosis. She says nothing whatsoever. She doesn't ask any questions. She just basically sits there and waits. And we generally set up a plan of it beforehand, and I find that I'm very well able to carry out the whole process without any input from anyone at all. And I think probably it's a good way of going if you're going to try hypnosis. I've had success with it. I had success with it with Dr. Donald Klein, and I'm having success with it now. When you get into trouble with it, is when the hypnotist is asking leading questions and you construct a narrative, and then you're in trouble because you don't know for sure whether it's your imagination or a real memory from then on. So I'd be real careful about that.
+[02:39:40] Whitley Strieber:  
+Yeah. Well, first of all, hypnosis, hypnotizability is a it varies from person to person and it can be tested. There's a test called the eye roll test, which a qualified practitioner can use to tell how whether or not you'll be hypnotizable and how hypnotizable you'll be. Now, as to what it does, well, the hypnosis is not a call for the truth. It focuses the attention, relaxes the person, and focuses the attention on the desires of the person doing the hypnosis rather than the individual being hypnotized. Now, this is a two-edged sword. One, it enables you to concentrate quite wonderfully. It's an amazing experience in that sense. Two, the bad side of it is that you have a tendency to provide the hypnotist with a narrative that they want to hear. You, in other words, you want to please the hypnotist. That's that happens under hypnosis. I work presently with a psychologist I've been working with for about a year who puts me under hypnosis and is completely silent after she puts me under hypnosis. She says nothing whatsoever. She doesn't ask any questions. She just basically sits there and waits. And we generally set up a plan of it beforehand, and I find that I'm very well able to carry out the whole process without any input from anyone at all. And I think probably it's a good way of going if you're going to try hypnosis. I've had success with it. I had success with it with Dr. Donald Klein, and I'm having success with it now. When you get into trouble with it, is when the hypnotist is asking leading questions and you construct a narrative, and then you're in trouble because you don't know for sure whether it's your imagination or a real memory from then on. So I'd be real careful about that.
 
 [02:41:50] Caller 1 (Wayne):  
 Could you possibly make any recommendations or know of any people in the Phoenix area?

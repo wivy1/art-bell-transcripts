@@ -437,10 +437,10 @@ It's the Kodak.
 So you're pretty much of an optimist then about all of this, really, aren't you?
 
 [00:38:37] Marshall Masters:  
-Yes, I feel that altogether we're going through an evolutionary event. I think we're moving forward. Not that evolution is not a particularly a messy thing from time to time. It is. Birth is a lot of yelling, a lot of screaming, and it gets messy. Yeah,
+Yes, I feel that altogether we're going through an evolutionary event. I think we're moving forward. Not that evolution is not a particularly a messy thing from time to time. It is. Birth is a lot of yelling, a lot of screaming, and it gets messy. But then new life comes out of it.
 
 [00:38:57] Art Bell:  
-Well, but that that word covers a lot of territory. I mean, a lot of, awful lot of people I've talked to, like yourself, feel that there's an evolutionary event coming. Well, most evolution is propelled by disaster, by catastrophe, by things and rocks falling from the sky, and dinosaurs disappearing, and humans arriving. You know, most evolutionary leaps are propelled by some gigantic event.
+Yeah, well, but that, that word covers a lot of territory. I mean, a lot of, awful lot of people I've talked to, like yourself, feel that there's an evolutionary event coming. Well, most evolution is propelled by disaster, by catastrophe, by things and rocks falling from the sky, and dinosaurs disappearing, and humans arriving. You know, most evolutionary leaps are propelled by some gigantic event.
 
 [00:39:26] Marshall Masters:  
 Yes, and

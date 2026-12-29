@@ -767,16 +767,22 @@ Yeah.
 Now, since you have identified the third Antichrist, his birthdate, his location, and you know so much about him,
 
 [01:05:04] Dolores Cannon:  
-Yeah. Well, I know the question. I people ask me it all the time.
+Yeah.
+
+[01:05:05] Art Bell:  
+What-
+
+[01:05:05] Dolores Cannon:  
+Well, I know the question. People ask me it all the time.
 
 [01:05:08] Art Bell:  
-Well, okay, there it is. So I won't even ask all the way.
+Well, okay, there it is. So I won't even ask it all the way.
 
-[01:05:11] Dolores Cannon:  
-Why can't they always say why can't we go and kill him?
+[01:05:10] Dolores Cannon:  
+Always say, "Why can't-" They always say, "Why can't we go and kill him?"
 
 [01:05:12] Art Bell:  
-Right, right. Oh, what do you say?
+Right, right-o. What do you say?
 
 [01:05:14] Dolores Cannon:  
 Oh, I think it would be impossible. He is very protected. Even though we know where he was born, where he went to college, at the present time he is living on different estates that belong to these very rich people. He moves around. He has no home of his own. In one of the sessions, we were showing him in Egypt at a big estate on the banks of the Nile. Another time, he was in Syria, and right during the Gulf War, he was in Oman, which is to the south of Saudi Arabia.
@@ -1237,8 +1243,8 @@ Oh, good luck.
 [01:26:12] Dolores Cannon:  
 That's what I was thinking. The other one. Well, you know, both of these are in people's homes. We will try to answer them if you want. You know, through the night.
 
-[01:26:22] Art Bell:  
-Oh, George, you are going to be busy.
+[01:26:21] Art Bell:  
+Oh, Dolores, you are going to be busy.
 
 [01:26:24] Dolores Cannon:  
 Someone told me that I was not prepared that it was going to be an avalanche.
@@ -1514,13 +1520,22 @@ It was signed on for on December the.
 Okay. Well, I'm sure she has it. Do you have a question, sir?
 
 [01:40:44] Caller 7 (John):  
-Yes. In Nostradamus's prophecies, most of the star information, the planet information, is about specific people with those birth signs and not the literal stars themselves. It depends on which prophecy that we're talking about. I am written of in those prophecies because I am the Messiah. I am the fourth and last Antichrist. Fourth.
+Yes. In Nostradamus's prophecies, most of the star information, the planet information, is about specific people with those birth signs and not the literal stars themselves. It depends on which prophecy that we're talking about. I am written of in those prophecies because I am the Messiah. I am the fourth and last Antichrist.
+
+[01:41:14] Art Bell:  
+You are-
 
 [01:41:14] Dolores Cannon:  
-There, or there was only four, three.
+Fourth? There was only supposed to be three.
 
 [01:41:17] Caller 7 (John):  
-No, there are four. Okay. The third Antichrist is behind the one world order and the three factions that are behind the one world takeover that they're trying to do.
+No, there are four.
+
+[01:41:18] Dolores Cannon:  
+Okay.
+
+[01:41:20] Caller 7 (John):  
+The third Antichrist is behind the one world order and the three factions that are behind the one world takeover that they're trying to do.
 
 [01:41:31] Art Bell:  
 Okay. How do you know you are the Messiah? An obvious question.

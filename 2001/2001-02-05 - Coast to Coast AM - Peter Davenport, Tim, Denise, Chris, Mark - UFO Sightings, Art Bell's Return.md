@@ -542,7 +542,13 @@ So that's how we have both of you on the line right now.
 I'm sorry.
 
 [01:09:46] Art Bell:  
-That's how we have both of you on the line. We exchanged numbers.
+That's how we have both of you on the line.
+
+[01:09:48] Tim:  
+Yeah.
+
+[01:09:48] Art Bell:  
+You exchanged numbers.
 
 [01:09:49] Tim:  
 Yes, we did. We thought it would be wise to exchange numbers, but not exchange stories until we got this reported.
@@ -1081,7 +1087,13 @@ Yeah, you know I think that's a thing a primal kind of thing that we share with 
 I was glad I had it.
 
 [01:50:48] Art Bell:  
-No, I mean that kind of feeling that you're being watched. Right, something's close to you. It's a primal feeling.
+No, I mean that kind of feeling that you're being watched,
+
+[01:50:50] Chris:  
+Right.
+
+[01:50:50] Art Bell:  
+That something's close to you. It's a primal feeling.
 
 [01:50:53] Chris:  
 Right, and somehow some way I knew it wasn't. I knew that it was above me. It wasn't something on the ground or something on the hillside looking, you know, like an animal or a bear. I've been in the woods a lot. You kind of get a feeling when something's like this, but this was pretty strong. And I just had the intense feeling. I knew to look straight up above me, and I so I looked. I looked up and was stepping down off the tire, the side of my pickup, at the same time. And as I did that, I had it's one of the Mini Mag AA flashlights, not a big one, and that was in my hand. And it kind of just the motion of me stepping down off the pickup and looking up, and my flashlight swept across the bottom of a big, dark object that was straight above us, about 200 feet right above me, and it just when my flashlight went across a corner of it, it just totally floored me, blew all comprehension.
@@ -1872,13 +1884,25 @@ That's right.
 Things round shaped. Then, about in the late 1980s, particularly over Belgium and Europe, we started hearing about these gigantic triangles, and they seem to dominate. Seem to dominate the data that is coming to us at this period in our history. I have no explanation for it. One's imagination could run wild with this information, but the difficulty is in trying to reach a conclusion. Is that we are still, we ufologists, and there are now many of us, hundreds of us, perhaps thousands, even in the United States, are not coordinating data. In fact, we're. I think we're not getting enough data that is collected in a consistent fashion to be able to answer the question with any kind of statistical certainty. But I agree with you; these things appear to run in waves, and I don't know whether it's a psychological mechanism at work or whether, in fact, the planet Earth is visited by, for example, different types of craft, different civilizations at different times. I was just communicating just a couple days ago with an astronomer to whom we feed data gratis on fireballs, a subject you and I have talked about many, many times. In fact, I'll talk about one of those cases that took place just two days after you started your sabbatical last April, but I apprised this. Actually, this astronomer wrote me about a case that he had just heard about. It was a case that took place over Toronto and New England, and in point of fact, it continued down over the Atlantic to as far south as the South Atlantic. It was on February 9th, 1913. Long before there was even any notion of having satellites orbit the country, it's called the Cyrillid meteor shower. Cyrillid because it occurred on what's known as Saint Cyril's Day, and there is no explanation. What happened is this: for three or four minutes, clusters of fireballs in precise formation, very precise, unwavering formation, passed in the vicinity of Ontario, over Ontario, Canada, moving to the southeast. And astronomers stood out in awe, watching these fireballs pass overhead or pass along the horizon, parallel to the horizon. Some of these fireballs were seen for up to a minute or a minute and a half. Wow! Which rules out any kind of meteoritic phenomenon, as far as we know. And astronomers are just awakening to this case, but they were globular clusters or circular clusters, and that seemed to dominate until the 1950s. At least that's my understanding.
 
 [03:00:50] Art Bell:  
-Isn't that interesting? How it goes in waves. Yeah, and we are in the middle of it's triangles, triangles, triangles everywhere now.
+Isn't that interesting? How it goes in waves.
+
+[03:00:54] Peter Davenport:  
+Yeah.
+
+[03:00:54] Art Bell:  
+And we are in the middle of it's triangles, triangles, triangles everywhere now.
 
 [03:00:58] Peter Davenport:  
 Yeah,
 
 [03:00:58] Art Bell:  
-And it was, as you pointed out, saucers, and before that, it was something else. Yeah,
+And it was, as you pointed out, saucers, and before that, it was something else.
+
+[03:01:03] Peter Davenport:  
+Yeah.
+
+[03:01:04] Art Bell:  
+Huh.
 
 [03:01:04] Peter Davenport:  
 And what it leads me to wonder about, and let me say, Art, that despite all of the talking I do, and I know I do a lot of it on this subject, people have trouble.
@@ -2118,7 +2142,13 @@ You know, if it's a fight that you talk about, if it's the secrecy and the lies 
 Yeah, I wonder why nobody is meddling with us. I presume. I think there's a very good chance that our hotline is monitored.
 
 [03:21:29] Art Bell:  
-Oh, I never said people don't meddle. Yeah, I've been meddled with, and I know that you have too.
+Oh, I never said people don't meddle.
+
+[03:21:31] Peter Davenport:  
+Yeah.
+
+[03:21:32] Art Bell:  
+I've been meddled with, and I know that you have too.
 
 [03:21:35] Peter Davenport:  
 Yep.

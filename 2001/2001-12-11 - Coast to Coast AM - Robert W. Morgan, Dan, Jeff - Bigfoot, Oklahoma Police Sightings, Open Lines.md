@@ -193,8 +193,8 @@ Absolutely.
 [00:31:35] Caller 3 (Bob):  
 Now you move forward about 49,990,000 years,
 
-[00:31:41] Caller 3 (Bob):  
-And here we are.
+[00:31:41] Art Bell:  
+And here we are, huh?
 
 [00:31:42] Caller 3 (Bob):  
 And all of a sudden, you have people there, and it had subsided. The water came in, or there was just land there. And we had another cataclysmic event happen, and that particular area sank.
@@ -1519,7 +1519,7 @@ All right. We'll be right back.
 [02:12:57] Art Bell:  
 Good morning, everybody. Robert Morgan is here, and we're talking about Bigfoot. Lines are loaded. We're about to go to the lines. If you have any questions, hopefully we'll have some answers. So, stay right where you are.
 
-[02:15:22] Art Bell:  
+[02:15:35] Art Bell:  
 Once again, here is Robert Morgan. Robert, hold on just one second. I need to pose for a picture here.
 
 [02:15:41] Robert W. Morgan:  
@@ -1685,7 +1685,7 @@ Oh well, I think there probably is. As we mentioned earlier, you know, most of t
 Yes, and I think it's our own limitations that are the problem.
 
 [02:28:17] Art Bell:  
-Well, how are they bright enough? Well, of course they are seen.
+Well, how are they bright enough? Well, of course they are seen. But-
 
 [02:28:20] Robert W. Morgan:  
 They've been watching us for centuries. You know, so they know what we're going to react to. There, there, there. I'll tell you how I can tell you that they, for sure, how they hand down things for probably hundreds, if not thousands, of years. I recorded an owl call in the state of Washington in the presence of George Harrison, managing. He was he's the former managing editor for National Wildlife Magazine. We couldn't, for the life of us, figure out what this was. I knew, and we all sensed it was something other than an owl because there were two of them, and under the circumstances, they were acting strangely. And we had those same feelings. Something was around. We finally identified it. It was the hoots of the Arctic owl, the snowy owl from the Arctic. The only time they hoot is when they're breeding, and they only breed in the Arctic Circle. Now, how did the Bigfoot learn that? Was it possible that it

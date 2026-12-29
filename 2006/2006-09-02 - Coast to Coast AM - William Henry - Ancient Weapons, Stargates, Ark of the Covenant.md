@@ -742,7 +742,7 @@ Hello, Mr. Bell. This is Casey calling from Tennessee. And hello, William.
 Hi.
 
 [01:46:04] Caller 7 (Casey):  
-Uh, I just wanted to call because it just so happened that the show came on tonight. As I was going to finally take that next step across country journey that I feel like has been calling me for quite some time. And William, you're speaking of the Spear of Destiny in Nashville near our capital is quite enlightening. I wonder if after the show, maybe if you had enough energy, maybe you'd like to meet me at the Spear of Destiny and join me on my journey across country and become my highway companion on a way to enlightenment. Of I don't know what I really am going to do or have to do, but I know that I have to do something. This has been going on for a long time. I won't go into it, but let's just say that my mind is completely made up that I have something that I have to do. And I just wondered, you know, I'm by myself here. I wonder if you'd like to come along with me on my journey and find out if this is the time for the truth.
+Uh, I just wanted to call because it just so happened that the show came on tonight. As I was going to finally take that next step across country journey that I feel like has been calling me for quite some time. And William, you're speaking of the Spear of Destiny in Nashville near our capital is quite enlightening. I wonder if after the show, maybe if you had enough energy, maybe you'd like to meet me at the Spear of Destiny and join me on my journey across country and become my highway companion on a way to enlightenment. Of I don't know what I really am going to do or have to do, but I know that, I know that I have to do something. This has been going on for a long time. I won't go into it, but let's just say that my mind is completely made up that I have something that I have to do. And I just wondered, you know, I'm by myself here. I wonder if you'd like to come along with me on my journey and find out if this is the time for the truth.
 
 [01:47:19] William Henry:  
 Well, I appreciate the invitation very much. I'm on my own parallel path, and so perhaps we can run side by side there. I wish I can't say that I can join you, but I certainly wish you, as they say, Godspeed on your journey.
@@ -1009,7 +1009,7 @@ Yeah, this whole cloaking business is really intriguing to me. I, when I started
 And you think that wormholes maybe perhaps can be programmed to certain designations by the operator?
 
 [02:15:56] William Henry:  
-Right. And that's the whole idea. The big question is: Well, okay, so we open a wormhole. Now, where do we go? Sirius, the Pleiades, the center of the galaxy?
+Well, y- Right. And that's the whole idea. The big question is: Well, okay, so we open a wormhole. Now, where do we go? Sirius, the Pleiades, the center of the galaxy?
 
 [02:16:05] Caller 13 (Denise):  
 Medford, Oregon.

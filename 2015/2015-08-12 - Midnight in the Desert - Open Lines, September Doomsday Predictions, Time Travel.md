@@ -2792,16 +2792,22 @@ Right.
 Right. You agree with that?
 
 [02:09:23] Caller 23 (John):  
-It's infotainment.
+It's infotainment. It's-
 
 [02:09:24] Art Bell:  
-It's infotainment.
+Infotainment.
 
 [02:09:25] Caller 23 (John):  
 What the Kardashians are doing,
 
-[02:09:27] Art Bell:  
-And it's what more important than people starving to death in Greece and whatever.
+[02:09:26] Art Bell:  
+Yeah.
+
+[02:09:27] Caller 23 (John):  
+And it's what-
+
+[02:09:29] Art Bell:  
+More important than people starving to death in Greece and whatever.
 
 [02:09:34] Caller 23 (John):  
 Yeah, when I listen to you, I listen to you in my in the newsroom, and people come and walk by me, and they think that I'm a kook.
@@ -2987,7 +2993,13 @@ I hear you, but we've got so little time. Where are you calling from?
 I'm calling from Romania.
 
 [02:16:21] Art Bell:  
-Romania. You are my first Romanian call.
+Romania. You are-
+
+[02:16:23] Caller 26:  
+Yes.
+
+[02:16:23] Art Bell:  
+My first Romanian call.
 
 [02:16:25] Caller 26:  
 Yeah, I figured I was.
@@ -3002,13 +3014,7 @@ Thank you very much for taking my call.
 I wish we had more time.
 
 [02:16:33] Caller 26:  
-I listened to your advice and I took some notes. So here are some of my thoughts.
-
-[02:16:39] Art Bell:  
-Quick.
-
-[02:16:40] Caller 26:  
-Are we going to hear Michio Kaku again soon?
+I listened to your advice and I took some notes. So here are some of my thoughts, quick. Are we going to hear Michio Kaku again soon?
 
 [02:16:43] Art Bell:  
 Oh yes, of course, of course, of course.

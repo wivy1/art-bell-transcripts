@@ -962,7 +962,10 @@ Because I was in my car and I was headed somewhere else, I did not have a chance
 Peter Davenport probably
 
 [01:06:55] Caller 4 (Kurt):  
-Exactly,
+Exactly.
+
+[01:06:56] Art Bell:  
+Mm-hmm.
 
 [01:06:56] Caller 4 (Kurt):  
 And I did not know that there had been coverage on TV or anything of that sort. And what I actually saw was just a stationary five lights, and they were equal. You know what I'm saying? The equal distance. I mean, they were not moving. They were not like hovering helicopters that might tend to move sideways, up and down, or whatever.
@@ -2514,7 +2517,13 @@ It's been a while, hasn't it?
 It is. It's a lot of fun. I love your show, Art.
 
 [02:36:08] Art Bell:  
-Thank you. Thanks. Take care. Yeah, sure. We're going to do that again soon too. I do that every now and then. I open up lines. Oh, oh, oh, oh, oh! That reminds me. You know what? Somebody sent me a fax a little while ago who said and said that Sacramento Television ran a piece about me. Now, indeed, two very nice gentlemen from Sacramento Television were here about a week ago, and were in studio, and they interviewed me. They took a lot of video of me doing the program, and they interviewed my wife, and I have no idea, no idea what my wife said. And I got a fax earlier tonight saying, you know, I saw you and your wife on Sacramento TV tonight, Art, and really enjoyed it. But I had no warning the piece was going to run when it did, and I don't know what it was. So would you please for a moment cooperate with me and try and let me get a call from Sacramento on one of two lines? I want to talk to somebody who saw the piece and can tell me about it. Would anybody in Sacramento be willing to do that? Let me open two separate lines. No, make it three for Sacramento, and everybody else, hold off for a minute. I would like to know exactly what they had on the air. I would really like to know. You know, it's funny. You do these things, and then you hear they run, and you don't know what they did. Would everybody else hold off for just a couple of minutes till I get a call from Sacramento and somebody can tell me exactly what it is they ran? If you happen to catch it in Sacramento, again toll free 1-800-618-8255. West of the Rockies. Oops, you would have been on the air. I see you dumped out when you realized you weren't in Sacramento. Wild card line, you're on the air. Hi.
+Thank you.
+
+[02:36:08] Caller 23 (Kathy):  
+Okay, thanks. Bye-bye.
+
+[02:36:09] Art Bell:  
+Take care. Yeah, sure. We're going to do that again soon too. I do that every now and then. I open up lines. Oh, oh, oh, oh, oh! That reminds me. You know what? Somebody sent me a fax a little while ago who said and said that Sacramento Television ran a piece about me. Now, indeed, two very nice gentlemen from Sacramento Television were here about a week ago, and were in studio, and they interviewed me. They took a lot of video of me doing the program, and they interviewed my wife, and I have no idea, no idea what my wife said. And I got a fax earlier tonight saying, you know, I saw you and your wife on Sacramento TV tonight, Art, and really enjoyed it. But I had no warning the piece was going to run when it did, and I don't know what it was. So would you please for a moment cooperate with me and try and let me get a call from Sacramento on one of two lines? I want to talk to somebody who saw the piece and can tell me about it. Would anybody in Sacramento be willing to do that? Let me open two separate lines. No, make it three for Sacramento, and everybody else, hold off for a minute. I would like to know exactly what they had on the air. I would really like to know. You know, it's funny. You do these things, and then you hear they run, and you don't know what they did. Would everybody else hold off for just a couple of minutes till I get a call from Sacramento and somebody can tell me exactly what it is they ran? If you happen to catch it in Sacramento, again toll free 1-800-618-8255. West of the Rockies. Oops, you would have been on the air. I see you dumped out when you realized you weren't in Sacramento. Wild card line, you're on the air. Hi.
 
 [02:38:36] Caller 24:  
 Hi. The only thing I know about the Sacramento thing is my sister took a teddy bear, she threw the thing at me, hit me in the head, and said, "You listen to this guy," and I said, "Yes, I've been telling you about him for over a year," and that's what she did, and I don't understand it. What's wrong with that? So I'm interested to know what ran myself.
@@ -2646,7 +2655,7 @@ They are. I know.
 Our government is a beautiful thing, and people like you and Tim McVeigh who want to tear down our government should just should just you should not be on the airways.
 
 [02:43:13] Art Bell:  
-Now you're putting me in the same class as Timothy McVeigh. J C. I'm curious. If I were to tell you to walk off a pier, would you do it?
+Now you're putting me in the same class as Timothy McVeigh.
 
 [02:43:17] Caller 25 (J.C.):  
 You have murdered before 39 people out chasing a comet. I'd say that's a pretty high body count.
@@ -2670,7 +2679,7 @@ Oh, really?
 Well, as far as I'm concerned, you might as well have been there and pulled the trigger on each one of them.
 
 [02:43:35] Art Bell:  
-Is that so, J.C.?
+Is that so? J.C., I'm curious. If I were to tell you to walk off a pier, would you do it?
 
 [02:43:41] Caller 25 (J.C.):  
 I would not because I do not take commands from Satan.
@@ -3107,13 +3116,22 @@ Super Dave. All right, I like that name, Super Dave.
 All right. I just wanted to let you know that well, JC was hilarious. I was rolling.
 
 [03:02:13] Art Bell:  
-That was. I don't know. I you know I don't even know what to make of that guy. I vacillate between thinking, you know, that he is just a put-on, but you know what? I really I really don't think he is because I put him on the air one night for an hour. I said, JC, I'm going to have you. You remember that, do you?
+That was. I don't know. I you know I don't even know what to make of that guy. I vacillate between thinking, you know, that he is just a put-on, but you know what? I really I really don't think he is because I put him on the air one night for an hour. I said, JC, I'm going to have you-
+
+[03:02:32] Caller 29 (Super Dave):  
+Yeah, I heard that.
+
+[03:02:33] Art Bell:  
+Oh, you remember that, do you?
 
 [03:02:33] Caller 29 (Super Dave):  
 Oh yeah, I was listening to it totally.
 
+[03:02:35] Art Bell:  
+So-
+
 [03:02:35] Caller 29 (Super Dave):  
-So he points the finger just a little too much.
+You know, he points the finger just a little too much.
 
 [03:02:38] Art Bell:  
 Yeah, and you know, like he was really coming after me tonight. He knows how I feel about cats, and so that was really a low blow. I thought.
@@ -3269,10 +3287,10 @@ The military play head games.
 Yep.
 
 [03:11:19] Caller 30 (Morris):  
-Oh,
+Oh, pshaw.
 
 [03:11:24] Art Bell:  
-Pshaw. Goodbye, sir.
+Goodbye, sir.
 
 [03:11:24] Caller 30 (Morris):  
 All right.

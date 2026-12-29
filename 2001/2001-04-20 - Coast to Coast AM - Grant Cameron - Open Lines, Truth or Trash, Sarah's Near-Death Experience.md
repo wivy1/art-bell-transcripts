@@ -758,7 +758,13 @@ Yeah, and I was having my NDE at that point, as far as I can tell.
 Well, all right. Is there any here? Okay, I'd like to understand from that moment that you got hit. Obviously, you were not. You didn't have any warning that you were about to be hit, did you?
 
 [00:49:32] Caller 6 (Sarah) (recording):  
-No, not at all. In fact, I've never even seen the face of the woman that hit me.
+No, none at all.
+
+[00:49:32] Art Bell (recording):  
+Really? None at all.
+
+[00:49:33] Caller 6 (Sarah) (recording):  
+In fact, I've never even seen the face of the woman that hit me.
 
 [00:49:37] Art Bell (recording):  
 Wow. So just bang.
@@ -1376,7 +1382,7 @@ And I moved toward- back. I said, "All right, I'm leaving," and I went back towa
 Well-
 
 [01:20:37] Caller 6 (Sarah) (recording):  
-You could see the tunnel, you know, the cloud of tunnel, and in there it seemed very calm, especially considering with the tumult that's all around.
+And you could see the tunnel, you know, the cloud of tunnel, and in there it seemed very calm, especially considering with the tumult that's all around.
 
 [01:20:45] Art Bell (recording):  
 Well, an obvious question is, though, those who were in that hell couldn't get to that door while you could.
@@ -2459,7 +2465,7 @@ Well-
 In other words, normal terrestrial design aircraft.
 
 [02:14:59] Caller 17:  
-Yes.
+Yes, sir.
 
 [02:15:00] Art Bell:  
 Uh-huh. To be in the kind of position that you are in, you certainly would have to have a background, I would think, as a test pilot or some sort of background like that.
@@ -3374,7 +3380,13 @@ We weren't even playing cards. We weren't doing nothing. This was incredible. I 
 Now do you know how it was discerned that this crash even occurred? I mean, was this seen on radar, or do you not know that aspect of it?
 
 [02:50:23] Caller 33 (Deek Richards):  
-Boom, boom. A great big huge boom.
+Boom!
+
+[02:50:25] Art Bell:  
+Boom.
+
+[02:50:25] Caller 33 (Deek Richards):  
+A great big huge boom.
 
 [02:50:29] Art Bell:  
 So-

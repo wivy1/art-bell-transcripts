@@ -1129,7 +1129,7 @@ Anger. And people are angry about everything. And a lot of people have anger stu
 Well, I hear that. Now I have anger, but I externalize it. I don't internalize it. If I have anger, I let it out. But I have anger.
 
 [01:34:26] Lorraine Day:  
-Well, I had I let my anger out too. That doesn't necessarily
+Well, I had I let my anger out too. So that doesn't necessarily
 
 [01:34:32] Art Bell:  
 Help
@@ -1345,7 +1345,7 @@ As well, let me tell you a little juicer story. I went on a cruise, and when you
 It was had beet juice in it. That's why it had beets in it.
 
 [01:50:43] Art Bell:  
-God, I thought this was the end of the line. Nothing ever scared me so badly in my whole life.
+Oh my God, I thought this was the end of the line. Nothing ever scared me so badly in my whole life.
 
 [01:50:49] Lorraine Day:  
 Well, the thing is, when you start on juice, you don't want to mix a whole lot of things together. I can guarantee you, if I gave you a glass of fresh carrot and apple juice, you would like it.

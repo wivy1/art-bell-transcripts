@@ -1699,7 +1699,13 @@ Right.
 It's going to be a good mixture of good and bad, or even in the middle, just like a good representation of the living.
 
 [01:39:23] Art Bell:  
-Sure enough, well, that's exactly what you get. So I'm very interested that you followed that investigative trail. How did you do it?
+Sure enough, well, that's exactly what you get. So I'm very interested that you followed that investigative trail.
+
+[01:39:29] Albert Taylor:  
+Mm-hmm.
+
+[01:39:29] Art Bell:  
+How did you do it?
 
 [01:39:31] Albert Taylor:  
 Well, you want to know why I started doing it first.
@@ -1708,7 +1714,13 @@ Well, you want to know why I started doing it first.
 Well, sure.
 
 [01:39:35] Albert Taylor:  
-Well, I - you know, it's really nice that people believe what I have to say about what I've encountered and what I've experienced. But as a scientist myself, to me that's not good enough for me. I want evidence. I want data. And so that's when I began. I thought about this for five years before I even created the group, Paranormal Research Investigations (PRI). I wanted to actually collect data that would start showing maybe the capability of the human consciousness to leave the body, and then of course the disembodied or deceased soul. So that's what was the motivator: is proof and data to support everything that I had already experienced, and I didn't want people to have to believe me. So that's what motivated me. But now, since we've done that, I had no idea that my team was going to grow from three people, you know, as a hobby type of thing. Actually, maybe, you know, I think I have 40 or 50 people on my roster that we do and you know that are investigators. Had no idea. And I had no idea that we would actually be actually collecting data. I thought this was going to be an exercise in futility, but we actually have not only -
+Well, I - you know, it's really nice that people believe what I have to say about what I've encountered and what I've experienced. But as a scientist myself, to me that's not good enough for me. I want evidence. I want data. And so that's when I began. I thought about this for five years before I even created the group, Paranormal Research Investigations (PRI). I wanted to actually collect data that would start showing maybe the capability of the human consciousness to leave the body, and then of course the disembodied or deceased soul. So -
+
+[01:40:08] Art Bell:  
+Right.
+
+[01:40:08] Albert Taylor:  
+That's what was the motivator: is proof and data to support everything that I had already experienced, and I didn't want people to have to believe me. So that's what motivated me. But now, since we've done that, I had no idea that my team was going to grow from three people, you know, as a hobby type of thing. Actually, maybe, you know, I think I have 40 or 50 people on my roster that we do and you know that are investigators. Had no idea. And I had no idea that we would actually be actually collecting data. I thought this was going to be an exercise in futility, but we actually have not only -
 
 [01:40:45] Art Bell:  
 Oh no, it works.
@@ -2269,7 +2281,13 @@ Good morning.
 Hi.
 
 [02:03:00] Caller 4:  
-I had always had that paralysis, and I thought it was a dream. But in mine, it's not fun at all.
+I had always had that paralysis, and I thought it was a dream.
+
+[02:03:04] Albert Taylor:  
+Mm-hmm.
+
+[02:03:06] Caller 4:  
+But in mine, it's not fun at all.
 
 [02:03:09] Albert Taylor:  
 No, it isn't.
@@ -2295,14 +2313,23 @@ Absolutely. And I never went from there into the you know out-of-body experience
 [02:03:31] Art Bell:  
 All flying dreams are my favorites.
 
+[02:03:34] Albert Taylor:  
+Yeah, mine too.
+
 [02:03:34] Caller 4:  
-Yeah, I love those. But in the flying dreams, my fear of heights comes in, and I can't go very high.
+I love those. But in the flying dreams, my fear of heights comes in, and I can't go very high.
 
 [02:03:41] Albert Taylor:  
 Right, and that's exactly what will happen. Even if any fear you have will limit you. And one of the things I learned is to focus on the positive rather than the negative. I would fly over like a ravine, and then I'd look down, and then the thought would come into my head, "Oh God, I hope I don't fall." And then immediately I would start plummeting down.
 
 [02:04:01] Caller 4:  
-Well, my question was, the paralysis dreams. There would be a presence there, but it was never a good presence. I sense great evil.
+Well, my question was, the paralysis dreams. There would be a presence there, but it was never a good presence.
+
+[02:04:09] Albert Taylor:  
+And because - because -
+
+[02:04:09] Caller 4:  
+I sense great evil.
 
 [02:04:11] Art Bell:  
 Well, yeah, but see, that might be subjective.
@@ -2311,7 +2338,13 @@ Well, yeah, but see, that might be subjective.
 I mean, can you bring - if you allow yourself to go? Can you bring back something bad?
 
 [02:04:18] Albert Taylor:  
-Not that, to my knowledge. You know, like, but let me explain to you the feeling you had of something negative.
+Not that, to my knowledge.
+
+[02:04:20] Caller 4:  
+You know, like -
+
+[02:04:21] Albert Taylor:  
+But let me explain to you the feeling you had of something negative.
 
 [02:04:24] Caller 4:  
 Okay.

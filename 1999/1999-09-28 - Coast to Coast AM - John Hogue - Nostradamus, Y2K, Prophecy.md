@@ -958,7 +958,7 @@ Wow.
 Yeah. So, 65 million years ago, cool. But-
 
 [01:17:57] John Hogue:  
-But you know, yeah, I mean, I agree with you. At any time, life is so tenuous. But the, but I would tell those young people that there's something just around the corner that's that is going to affect their lives, and that's like the fossil fuel super system collapse in 2010, the potable water collapse by the 2020s, the rain belts collapse.
+But you know, yeah, I mean, I agree with you. It could happen any time. Life is so tenuous. But the, but I would tell those young people that there's something just around the corner that's that is going to affect their lives, and that's like the fossil fuel super system collapse in 2010, the potable water collapse by the 2020s, the rain belts collapse.
 
 [01:18:21] Art Bell:  
 Did he see anything about people fighting over water?

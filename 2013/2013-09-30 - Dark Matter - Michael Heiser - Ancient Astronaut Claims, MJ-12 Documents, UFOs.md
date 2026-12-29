@@ -272,10 +272,10 @@ Well, there's going to be in the results that are produced. You're going to have
 Okay, Mike, Mike, Mike, what I I'm sorry to interrupt. I know you're having a hard time hearing me when I start to talk, but this is really important to me to understand what her record is. In other words, what her in past judgments of the same sort is she right? 80% of the time, 70% of the time, 50% of the time, 99.9%. What kind of you know hit record does she have? I'm trying to learn.
 
 [00:54:31] Michael Heiser:  
-Oh, she.
+Oh, she- Yeah.
 
 [00:54:31] Art Bell:  
-Yeah. What kind of science we've got here?
+You know, this, what kind of science we've got here.
 
 [00:54:34] Michael Heiser:  
 Yeah, she's going to be well into the nineties because her work is regularly tested in court, like under oath and things like that. So anyone who's interested in her, you know, again, again, could go to her website. She describes different court cases that she's been part of, and you know what she did, what she was.

@@ -316,7 +316,13 @@ Hey, Joe, what's your opinion of French dressing?
 French dressing.
 
 [00:28:12] Art Bell:  
-French dressing. Ranch. Ranch dressing.
+French dressing.
+
+[00:28:14] Joe Rogan:  
+It's okay.
+
+[00:28:14] Art Bell:  
+Ranch. Ranch dressing.
 
 [00:28:16] Joe Rogan:  
 Oh, ranch dressing.
@@ -1362,7 +1368,7 @@ That's because there they didn't have enough separation in the frequencies. So i
 [01:41:53] Art Bell:  
 And if they relate to the size and mass, then yes, of course they're different. They would have to.
 
-[01:41:57] Art Bell:  
+[01:41:57] David B. Sereda:  
 They're all different.
 
 [01:41:58] Art Bell:  
@@ -1821,13 +1827,19 @@ And that was without DMT, right?
 Yes, that's true, Art. One other thing, I did use your jewelry once, and I still have this weird effect.
 
 [02:15:37] Art Bell:  
+My-
+
+[02:15:38] Caller 11:  
+I think-
+
+[02:15:39] Art Bell:  
 My jewelry?
 
 [02:15:39] Caller 11:  
-Not your jewelry, David's jewelry, David.
+Not your jewelry, David's jewelry.
 
 [02:15:42] Art Bell:  
-Okay.
+David. Okay.
 
 [02:15:45] Caller 11:  
 It was taken away, it was mysteriously taken away from me. But the effects is I project energy out of my eyes. In other words, your picture on Art's website there, you got that weird look. You know, it's kind of intense. Sometimes I have that look in my eyes, and people are almost sometimes either react good to it or they freak out at it. And I could I project energy that actually zaps them. And I don't know what to think of it or what to make of it anymore. You know, it I almost feel like Sasquatch. Like I'm Sasquatch, and people are looking at me and spotted something crazy, and then they could be hundreds of feet away from me. Sometimes I can lock them up with my energy, and I don't know what's going on.

@@ -304,7 +304,19 @@ And I worked there in management. I was responsible for helping to bring the new
 And.
 
 [00:37:54] Caller 4 (Bob):  
-And then training, helping to train Saudis in order to operate the airport. Okay. How does that? The only thing I'm trying to say here, to make a long story short, is the Saudis are very, very intent on not wanting to be controlled by outside forces.
+And then training, helping to train Saudis in order to operate the airport.
+
+[00:37:56] Art Bell:  
+Okay. How - how does - how does that - how does -
+
+[00:37:58] Caller 4 (Bob):  
+The only thing I'm trying to say here, to make a long story short,
+
+[00:38:00] Art Bell:  
+Thank you.
+
+[00:38:01] Caller 4 (Bob):  
+is the Saudis are very, very intent on not wanting to be controlled by outside forces.
 
 [00:38:11] Art Bell:  
 Oh, I agree with you there. As a matter of fact, that's one of the main motives thought for the bombing-that we are contaminating their social structure. There, you know, the women are beginning to get uppity and wanting to drive cars and do things like that, all since we arrived. So that is true, but it does not bear on Secretary Perry's evasive by-omission lie with regard to the request for increased security and a denial of that request by the Saudis. Man, I've never seen such political tap dance in my whole life. That's our Secretary of Defense, and I expect him to some degree to be separated by politics from politics, though I know it's too much to hope for, and tell us the truth when it has to do with the death of American GIs. Is that too much to ask? On the a wild card line, you're on the air, Coast to Coast AM with Art Bell. Hi.
@@ -381,10 +393,10 @@ Not at all. When you feel criticism is deserved, you criticize. When compliment,
 Thank you,
 
 [00:45:10] Caller 6:  
-Clinton. A couple things, and then I just want to briefly touch on the militia. Okay.
+Clinton. A couple things, and then I just want to briefly touch on the militia.
 
 [00:45:17] Art Bell:  
-By the way, where are you?
+Okay. By the way, by the way, where are you?
 
 [00:45:18] Caller 6:  
 I'm in Arkansas.
@@ -873,9 +885,19 @@ Actually, the Macon, as the Macon Telegraph reported in the on their May 7th iss
 It was probably a sting operation.
 
 [01:11:13] Caller 14 (Chris):  
-Well, he had bomb making classes. Actually, it's my understanding, but he did not have any materials with him. He only covered information.
+Well, he had bomb making classes. Actually, it's my understanding,
 
-And Jimmy McCranie is another one who I know less about. The Macon Telegraph doesn't cover much about. And also, I just felt I should call in also about bills that are introduced, and one that is a very overthread is one that was introduced on April 24th, Senate Bill seventeen hundred. It outlaws the use of body armor in the commission of a federal crime. And this is from Section nine. It says it shall be unlawful.
+[01:11:18] Art Bell:  
+Right.
+
+[01:11:19] Caller 14 (Chris):  
+but he did not have any materials with him. He only covered information.
+
+[01:11:23] Art Bell:  
+Mm-hmm.
+
+[01:11:24] Caller 14 (Chris):  
+And Jimmy McCranie is another one who I know less about. The Macon Telegraph doesn't cover much about. And also, I just felt I should call in also about bills that are introduced, and one that is a very overt threat is one that was introduced on April 24th, Senate Bill seventeen hundred. It outlaws the use of body armor in the commission of a federal crime. And this is from Section nine. It says it shall be unlawful.
 
 [01:11:51] Art Bell:  
 Wait a minute now! It outlaws the use of body armor in commission of a federal crime. Is that what I heard you say?
@@ -1289,11 +1311,11 @@ Well, I guess you know, growing up with watching horror movies and stuff like th
 [01:25:56] Art Bell:  
 Do you know whether the chupacabra has yet consumed a young lady in a low-cut blouse?
 
-[01:26:00] Caller 18 (Dan):  
-Last thing I've heard, something close to that. It's a creature from the Black Lagoon, or my mother or
+[01:26:02] Caller 18 (Dan):  
+Last thing I've heard, something close to that. It's a creature from the Black Lagoon, or my mother-in-law.
 
-[01:26:07] Art Bell:  
-Not. I'll look forward to that photograph. See what you can do.
+[01:26:10] Art Bell:  
+I'll look forward to that photograph. See what you can do.
 
 [01:27:54] Art Bell:  
 Yeah, I've got a very special friend in Hollywood. Somebody I protect because he sends me cool stuff. Like he sent me the script from Seven, the script from ID4, and I just got a fax from him. He said, "Art, so in less than 24 hours, your mind will be reeling from the special effects that we in the industry love to share. I can't wait for your. I can't wait for your show tomorrow night. Your reactions, your insights." Well, you won't get them because I'm not going to see it. I know that it is to debut tomorrow. I'll get the audience reactions to Independence Day. That's for sure. He says, "The rest of your- the rest of the week, rather. Your show is going to be filled with the wonders that your listeners must share with the rest of the world. The feelings they'll attempt to describe." Then he goes on. "In a week or so, my dear friend, I will reveal to you before anybody else the powers, the mysticism, the frightening yet endearing magical truths to be shared worldwide. In an up and coming definitive answer to your quickening, a film project that we will awaken with which we will awaken the sleepers, centralize the guardians, and gather the magicians."
@@ -2986,11 +3008,15 @@ I guess so.
 [02:35:19] Caller 48:  
 That's right.
 
-So anyway, that that's you like that information. Don't come to California if you're a smoker.
+So anyway, thought - thought you'd like that information. Don't come to California if you're a smoker.
 
 [02:35:25] Art Bell:  
 Yeah. All right. Thank you.
 
+[02:35:27] Caller 48:  
+Okay, thanks.
+
+[02:35:27] Art Bell:  
 All right. Or this, "Hi Art. I think this smoking ban in Mesa will make a good test for the U.S. Supreme Court." Yeah, me too. Dave in La Mesa, California.
 
 Me too. I mean, this is basic freedom. When you're talking about sidewalk outside, then you're talking about basic freedom. As far as I'm concerned, you know, this shouldn't be anybody's business. Mesa, you screwed up. I can understand inside public buildings, okay. Even restaurants, if you want to get crazy, okay. But outside on the sidewalk, in the city.
@@ -3043,14 +3069,17 @@ Yes, sir.
 [02:37:20] Caller 49 (Brad):  
 C. Crane radios. I bought one of the TV band radio.
 
-[02:37:24] Art Bell:  
-Oh yes, small one.
+[02:37:25] Art Bell:  
+Oh yes.
+
+[02:37:25] Caller 49 (Brad):  
+Small one.
 
 [02:37:26] Art Bell:  
-Yeah, the TV radio they call it. Excellent
+Yeah, the TV radio they call it.
 
 [02:37:28] Caller 49 (Brad):  
-Reception.
+Excellent reception.
 
 [02:37:29] Art Bell:  
 Of course.

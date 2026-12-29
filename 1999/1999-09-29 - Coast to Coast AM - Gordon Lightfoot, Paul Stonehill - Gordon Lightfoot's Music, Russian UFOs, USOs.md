@@ -1806,10 +1806,10 @@ Why? And some of these bastards, I know. You know, then they grow up and you kno
 I'm sure they were because you were telling them you were telling them a truth that they didn't did not want to hear.
 
 [02:27:25] Paul Stonehill:  
-Yeah, that Marxism sucks. No, they don't like to hear.
+Yeah, that Marxism sucks. No, they don't like to hear it.
 
 [02:27:27] Art Bell:  
-They don't want to hear that. I know.
+They don't want to hear that. I know. I know.
 
 [02:27:29] Paul Stonehill:  
 And now we may find out that they did something, you know, they did actual things to help along, Marxist state, of the USSR. That's why this is the value of the Mitrokhin files, not the aliens. I don't think that the KGB was primarily interested in UFOs. As I said, they had to write down information, register information sent to them. You couldn't find, you couldn't hide facts like gigantic, you know, spaceships-like objects flying over the tundra or the Arctic. You know, you can't hide it. So they had to take reports like that.
@@ -1968,7 +1968,7 @@ Yeah, all right. That woman is hilarious.
 Well, you know, it's not hilarious. It's really kind of sad. I understand she's driven to do that, but I'm not going to have it night after night after night.
 
 [02:44:31] Caller 11:  
-Yeah, I know.
+Yeah, I know what you mean.
 
 [02:44:31] Art Bell:  
 That's all there is to it. That's all.
@@ -2130,13 +2130,19 @@ I was absolutely dumbfounded with what I heard that night. I was wondering if yo
 The guest you refer to is David Oates.
 
 [02:50:01] Caller 13 (Lance):  
-David Oates. Okay, that was one. And I've heard you make references to Mel's Hole many times.
+David Oates. Okay, that was one. And I've heard you make references to Mel's Hole-
+
+[02:50:06] Art Bell:  
+Yes.
+
+[02:50:06] Caller 13 (Lance):  
+Many times.
 
 [02:50:07] Art Bell:  
 Yes.
 
 [02:50:08] Caller 13 (Lance):  
-Yes. And if you could just briefly, I may maybe if I hang up and just listen, if you could run down what that was all about.
+And if you could just briefly, I may maybe if I hang up and just listen, if you could run down what that was all about.
 
 [02:50:16] Art Bell:  
 All right, I'll see what I can do. With reference to your first question, not very likely. With reference to your second question, Mel's Hole. You know what? I'll tell you what. I'll tell you what I'm going to do. To sit here and try and explain the saga of Mel's Hole to you would be impossible. But it just occurred to me that this is a program that we could probably cobble together. We did a couple on Mel's Hole, and maybe one night as a repeat program, we'll put Mel's Hole on, and we'll let you decide for yourself. It really took several hours for the story to unwind, and it was absolutely riveting and intriguing about a very, very deep hole in the ground in Eastern Washington, potentially an endless hole. And I think we could probably cobble together a couple of shows, and get a full five hours on Mel's Hole that would absolutely astound you. I will make that request of the network and see what we can do. So that's it in brief. But the minutia of that story is astounding, and so we'll I'll see if we can get it on the air again. West of the Rockies, you're on the air. Hi.

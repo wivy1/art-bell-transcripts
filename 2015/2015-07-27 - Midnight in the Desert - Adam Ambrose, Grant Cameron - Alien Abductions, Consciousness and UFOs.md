@@ -263,13 +263,13 @@ There was a janitorial closet which jutted out into the hallway. It's kind of ha
 Well, yeah.
 
 [00:23:28] Adam Ambrose:  
-And he's just standing there, stunned.
+And he's just standing there, stunned, right?
 
 [00:23:31] Art Bell:  
-Well, yeah.
+Well, yeah. Of course.
 
 [00:23:31] Adam Ambrose:  
-Of course. And we, me and the being, the be-I saw the being turn into a ball of light. I turned into a ball of light, and we teleported through the wall. And we-this is not the part that the janitor witnessed necessarily, because I think he was switched off at that point. But just to say real quick, we went down around the hallway into a classroom. A student was taken out of a classroom, and then we teleported through a lower window, up into a craft which was hovering over the school. I don't remember being on the craft again. I do, however, have a lot of memories where I do remember being on a craft, and this particular incident I don't. But I remember coming back, and this is the part that you wanted to hear about. When we came back, we did not turn into a ball of light. We approached this brick wall, which I said this hallway was in this L shape.
+And then we, me and the being, the be-I saw the being turn into a ball of light. I turned into a ball of light, and we teleported through the wall. And we-this is not the part that the janitor witnessed necessarily, because I think he was switched off at that point. But just to say real quick, we went down around the hallway into a classroom. A student was taken out of a classroom, and then we teleported through a lower window, up into a craft which was hovering over the school. I don't remember being on the craft again. I do, however, have a lot of memories where I do remember being on a craft, and this particular incident I don't. But I remember coming back, and this is the part that you wanted to hear about. When we came back, we did not turn into a ball of light. We approached this brick wall, which I said this hallway was in this L shape.
 
 [00:24:26] Art Bell:  
 Right.
@@ -1382,7 +1382,7 @@ Well, you know, anybody who's working on, from my, you know, the way I feel, on 
 Sure.
 
 [01:58:15] Caller 6:  
-There was a late. I watched some videos on YouTube of a lady in the '90s who came out saying that a lot of what she was finding about the gray alien UFO, you know, the abduction phenomenon, is a false memory implant. And that soon after that, she came up with a very mysterious form of cancer and died very quickly. And I've seen over the years that all the conspiracy theories, the government goes right after those people that they really don't want that information to get out. They don't want you looking in that direction, and they killed them. Happened with the 9/11 towers, happened with Roswell, happened with the Kennedy assassination, and who knows what countless things.
+There was a la- I've watched some videos on YouTube of a lady in the '90s who came out saying that a lot of what she was finding about the gray alien UFO, you know, the abduction phenomenon, is a false memory implant. And that soon after that, she came up with a very mysterious form of cancer and died very quickly. And I've seen over the years that all the conspiracy theories, the government goes right after those people that they really don't want that information to get out. They don't want you looking in that direction, and they killed them. Happened with the 9/11 towers, happened with Roswell, happened with the Kennedy assassination, and who knows what countless things.
 
 So my question is, could this, if it is, and I don't know because I haven't made a decision, if this is a false memory scenario where they're putting implants in people just like they've been doing in animals for years, and it appears to be the same kind of implant, could it be hiding the fact that we're either like James Gates, the science advisor for Obama, says living in a computer code simulated reality, and that the barrier might be the Arctic Circle or the Antarctic that we can't get beyond because there are stories of like Admiral Byrd and people going can get past that barrier and that the whole sky above us with the sun and the moon and the stars is really a hologram. I think these ships can move the way they do because like a laser pointer, I get my dog to run after a laser pointer all day long because she's just looking at this light that's making no sound. It appears, it disappears, it goes on and off, it flickers in and out, and it can move at astonishing speeds. So that's my question. Do you think this is a false implant or part of it is a false implant theory hiding the fact that we're either enclosed in a barrier on top of maybe a larger object and really unable to get in space, or that we're in a computer simulation?
 
@@ -1519,10 +1519,10 @@ Okay. Well, pause for a minute. You want to respond to any of that, Grant?
 Well, I don't disagree with any of it. I mean, sure, it's possible. I mean, in fact, that's the whole thing behind the hybrid thing is where are all the hybrids going, and they may be seeding another planet. I mean, I don't disagree that we were seeded and that there's an experiment going on. I believe that evolution, the universe is evolving and it's learning and it's growing, and they're part of this growing and seeding, and we're part of doing it on this planet. We're trying to learn more and grow, and so I don't disagree with anything he's saying.
 
 [02:10:15] Caller 9:  
-Well,
+Well, yeah, and-
 
 [02:10:15] Art Bell:  
-Yeah, can't beat that caller.
+Can't, can't beat that, caller.
 
 [02:10:18] Caller 9:  
 Hello.
@@ -1714,10 +1714,16 @@ Okay.
 Thank you.
 
 [02:23:00] Caller 12 (Christoph):  
-Nice talking to you. Absolutely wonderful show, and you have a fan over here.
+Anyway, nice talking to you. Absolutely wonderful show, and you have a fan over here.
 
 [02:23:05] Art Bell:  
-Okay. Thank you. Imagine that, all the way from Thailand. Sounds like he's right in the room. It's just absolutely astounding. Scott on Skype, you're on the air. Hello, Scott. Hello. Maybe not easy enough to go to. Let's see, Gaisanji. Is that correct?
+Okay. Thank you.
+
+[02:23:05] Caller 12 (Christoph):  
+Take care.
+
+[02:23:06] Art Bell:  
+Imagine that, all the way from Thailand. Sounds like he's right in the room. It's just absolutely astounding. Scott on Skype, you're on the air. Hello, Scott. Hello. Maybe not easy enough to go to. Let's see, Gaisanji. Is that correct?
 
 [02:23:28] Caller 13 (Guy):  
 Yeah.

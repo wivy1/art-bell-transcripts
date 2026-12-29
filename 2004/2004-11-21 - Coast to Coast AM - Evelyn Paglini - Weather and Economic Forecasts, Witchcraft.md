@@ -1401,7 +1401,7 @@ And magic is the manipulation of nature.
 Magic is the manipulation of energy and forces, and you are calling upon the elements. Okay, in order to.
 
 [01:43:25] Art Bell:  
-Well, that's nature, right? The elements.
+That'd be nature. Well, that's nature, right? The elements.
 
 [01:43:28] Evelyn Paglini:  
 Yes.
@@ -1425,7 +1425,7 @@ What is it about the moon?
 Well, you know, I'll tell you, babe. The moon exerts an awful lot of influence over us, and the reason why, if you can picture the moon as a great receiver of all of the energies and vibrations of the other planets, and then as a transmitter, it transmits those energies and emotions and vibrations to the planet, and because it can affect all of us on many different levels, it can change our perception at times, especially during the full moon, because it works on the mind. It works on our feelings, on our behaviors. It works on our emotions.
 
 [01:44:28] Art Bell:  
-It's true, Evelyn. It's true. I'm a talk show host. I'm in but one career where, trust me, we know when there's a full moon. Any talk show host knows when there's a full moon.
+It's true, Evelyn. It's true. I'm a talk show host. I'm in but one career where, trust me, we know when there's a full moon. Any talk show host knows when there's a full moon. Trust me on this.
 
 [01:44:42] Evelyn Paglini:  
 Well, you know, there's an increase in crime. All you have to do is talk

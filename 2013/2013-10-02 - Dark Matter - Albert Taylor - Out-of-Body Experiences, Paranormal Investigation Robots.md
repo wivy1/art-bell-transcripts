@@ -434,10 +434,13 @@ I can imagine. How long have you been doing this for? I mean, actively investiga
 Well, because this is, I remember you asked me about this one time about moving into the paranormal and leaving the out-of-body experience arena, which is really I haven't because the out-of-body experiences that I've been having are paranormal in itself, and I started having encounters with deceased relatives and things like that. And to me, that branched into me trying to bridge the two together that they were related. So I would say that I've been investigating the paranormal probably since 1997 at least.
 
 [01:25:14] Art Bell:  
-All right, investigating with robots.
+All right.
 
-[01:25:16] Art Bell:  
-Straight on question, please. Do you believe ghosts are real?
+[01:25:14] Albert Taylor:  
+Uh, investigating with robots.
+
+[01:25:14] Art Bell:  
+Straight on question. Straight on question, please. Do you believe ghosts are real?
 
 [01:25:22] Albert Taylor:  
 I don't like to use the word ghost. Usually, I use anomaly, but there is an anomaly that is intelligent that is capable of speaking languages, including English, that is capable of interacting with the physical world by touching and bruising us, scratching us. I've had, I've been witnessing scratches.
@@ -1436,9 +1439,9 @@ Well, actually, I think the opposite. Stress could, well, would probably prevent
 Well, there are some cases. It depends on the situation. Stress can, like abuse, physical abuse, has been reported to launch people into out-of-body experiences. But stress can also prevent it from happening.
 
 [03:09:15] Art Bell:  
-Yeah, I can see that. In other words, you'd want to escape. You'd want to be away, and that would be the will that would carry you. Calling
+Yeah, I can see that. In other words, you'd want to escape. You'd want to be away, and that would be the will that would carry you. Uh, caller?
 
-[03:09:23] Caller 14:  
+[03:09:23] Albert Taylor:  
 Right.
 
 [03:09:23] Caller 14:  

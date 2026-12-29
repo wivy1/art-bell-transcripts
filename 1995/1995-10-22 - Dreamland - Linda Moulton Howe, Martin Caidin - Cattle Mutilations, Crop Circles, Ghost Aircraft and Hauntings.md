@@ -1441,7 +1441,7 @@ So lacking a complaint and tracking it, they wouldn't get fined. All right. How 
 Negative. Negative. I believe she was lost because of very poor navigational procedures. Fred Noonan was not a good navigator, and he was a good drinker, and that was one of the main problems of that Lockheed 12, the small Electra, and that's a tiny airplane for an incredibly big ocean.
 
 [02:04:39] Art Bell:  
-Okay, this one, aren't interesting stuff. Would you please ask your guest if he's noticed a higher percentage of strange occurrences during times of intense military conflict, rather than peaceful periods?
+Okay, this one: "Art, interesting stuff." Would you please ask your guest if he's noticed a higher percentage of strange occurrences during times of intense military conflict, rather than peaceful periods?
 
 [02:04:53] Martin Caidin:  
 Absolutely.

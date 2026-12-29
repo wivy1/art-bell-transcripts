@@ -1099,7 +1099,13 @@ Right.
 And that happened again. I went back since '72. Well, it happened before the Landers quake. It happened before the Northridge quake, and several others.
 
 [01:16:36] Art Bell:  
-Now, of course, it's not just my area. When you say my area, I assume you're referring to, for example, Southern California.
+Now, of course, it's not just my area. When you say my area, I assume you're referring to, for example,
+
+[01:16:41] Jim Berkland:  
+Southern California.
+
+[01:16:42] Art Bell:  
+Southern California.
 
 [01:16:43] Jim Berkland:  
 Yeah.
@@ -1135,13 +1141,19 @@ What happened?
 Well, I brought with me several of my predictions of the quake in Japan the previous September, and the San Simeon quake, which occurred just hours before the highest possible tides in California. I mean, I'd been warning about December of 2003 all year long, and so then my window opened on the 21st, and the San Simeon quake cut on the 22nd, and on the 26th was the Bam, Iran quake with some 40,000 people killed, and that was the time of the maximum possible tides and the highest tides we'd experienced since 1986. So, such the tides are certainly predictable, and if we find the earthquakes are occurring around the same time, then earthquakes are predictable.
 
 [01:19:27] Art Bell:  
-Well, how predictable? I mean, to the point where.
+Well, how predictable? I mean, to the point where-
 
 [01:19:30] Jim Berkland:  
-Well, that was a good idea.
+Well, that was- I said-
 
 [01:19:31] Art Bell:  
-Look, whether you're working with animals, and that seems a valid way to work to me, Jim. Are you working with the tides and the moon, and all the rest of it? I mean, can you call? How closely can you call an earthquake? And when is it? How far are we from the point where a county or a state is going to issue some sort of a really official step out on a limb as a result of some of this research and make a prediction?
+Look, whether you're wor- if- whether you're working with animals, and that seems a valid way to work
+
+[01:19:35] Jim Berkland:  
+Yeah.
+
+[01:19:36] Art Bell:  
+to me, Jim. Are you working with the tides and the moon, and all the rest of it? I mean, can you call? How closely can you call an earthquake? And when is it? How far are we from the point where a county or a state is going to issue some sort of a really official step out on a limb as a result of some of this research and make a prediction?
 
 [01:20:01] Jim Berkland:  
 20 years ago, we thought they were 10 years away.

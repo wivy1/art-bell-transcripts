@@ -809,11 +809,17 @@ That's exactly so. That's exactly so.
 [01:57:47] Art Bell:  
 Have you had any interest? Well, of course, it's early because the book's not out, and here you are on national radio.
 
-[01:57:56] Ronald Mallett:  
-Yeah, the book is out. I mean, it's just
+[01:57:55] Ronald Mallett:  
+Oh yeah, the book- yeah, the book is out. I mean, it's out, actually.
 
 [01:57:58] Art Bell:  
-Just coming out. But my ultimate point was: Have you had any interest, for example, from DARPA, from any government agencies? And if you haven't, I bet you will.
+Well, or just coming out.
+
+[01:58:00] Ronald Mallett:  
+Right, just coming out.
+
+[01:58:00] Art Bell:  
+But my ultimate point was: Have you had any interest, for example, from DARPA, from any government agencies? And if you haven't, I bet you will.
 
 [01:58:10] Ronald Mallett:  
 I have already.
@@ -1139,14 +1145,14 @@ Fine.
 [02:34:23] Caller 19 (Darren):  
 I'm very excited to be talking to you guys.
 
-[02:34:27] Ronald Mallett:  
+[02:34:27] Art Bell:  
 Thank you.
 
 [02:34:27] Caller 19 (Darren):  
 Are you there?
 
 [02:34:28] Ronald Mallett:  
-Yeah.
+Yeah, thank you.
 
 [02:34:29] Art Bell:  
 Yeah. Absolutely. Go ahead.

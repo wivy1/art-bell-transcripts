@@ -1588,7 +1588,13 @@ Yeah, you should have been out cold for sure, and maybe you were. Who knows?
 Well, yeah, I landed right on a rock on my spine, basically.
 
 [01:33:29] Art Bell:  
-Aye, aye, aye. Okay, so maybe you went to the clinic.
+Aye, aye, aye.
+
+[01:33:32] Caller 4:  
+Yeah.
+
+[01:33:32] Art Bell:  
+Okay, so maybe you went to the clinic.
 
 [01:33:37] Caller 4:  
 I didn't go anywhere.
@@ -1927,7 +1933,13 @@ That makes sense, Preston.
 Right. Well, most people who look into this agree that they're connected. There's no doubt. I think personally that a lucid dream is when you know you're projecting the reality around you. But the problem is, you can be out of body in one of the higher dimensions and be doing this. So the definitions blur. It's hard to say where the line is between the two. But you can project out of a lucid dream into the physical world.
 
 [01:50:36] Caller 8 (Nick):  
-Well, because but I've gone. I have felt the whole out-of-body experience thing. I you know one time I was asleep on a couch and I was in a strange place and all of a sudden I was half awake half asleep and I felt like there was a someone sitting on my chest. A scary voice kind of came into my head and I sort of saw myself in the room, but that only happened one time. But I've had lucid dreamings happen. I've had lucid dreams a lot more than that. And I felt like there was a distinct difference between those two things. Do you don't think there's a distinct you know difference between the two?
+Well, because--
+
+[01:50:36] Preston Dennett:  
+And so you know.
+
+[01:50:38] Caller 8 (Nick):  
+I've gone. I have felt the whole out-of-body experience thing. I you know one time I was asleep on a couch and I was in a strange place and all of a sudden I was half awake half asleep and I felt like there was a someone sitting on my chest. A scary voice kind of came into my head and I sort of saw myself in the room, but that only happened one time. But I've had lucid dreamings happen. I've had lucid dreams a lot more than that. And I felt like there was a distinct difference between those two things. Do you don't think there's a distinct you know difference between the two?
 
 [01:51:18] Preston Dennett:  
 Well, there's sort of gradations. I would say you know it's very hard to divide them apart because some people feel that the lucid dream is superior to the normal out-of-body experience. I think they're separate. You know, there are certain levels to dreaming. In the very beginning, you have dreams which are just the things you did throughout the day, the movies you saw. Then you move up to a psychological level of dreaming where you're dealing with your fears and desires. Then you bring in lucid dreaming, and you can deal with those in a conscious way. But at some point, you don't dream like a normal person. You're awake all night and never actually fall asleep, and you understand the difference between a mental projection in front of you, depending on where you are. I mean, if you're on the physical world, or on the other side where you're manipulating things, or you're in a consensus reality like you know the heavenly realms where everyone agrees this is you know the way it is.

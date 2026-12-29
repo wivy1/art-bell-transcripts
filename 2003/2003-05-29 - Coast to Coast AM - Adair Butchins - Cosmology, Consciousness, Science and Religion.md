@@ -474,8 +474,14 @@ You mean, so we're here as a matter of mediocrity, just simply occurring?
 [00:50:37] Adair Butchins:  
 Yes, we're absolutely typical. We're not special.
 
+[00:50:43] Art Bell:  
+Uh-huh.
+
 [00:50:43] Adair Butchins:  
-Huh. That is the Copernican principle.
+That is the Copernican principle.
+
+[00:50:46] Art Bell:  
+Mm-hmm.
 
 [00:50:46] Adair Butchins:  
 Now.
@@ -1473,6 +1479,9 @@ Ah, good. I take it that you heard the slight disruption that we had there.
 [02:17:51] Caller 5 (Eric):  
 90-second dropout overlaid by a Noory interview. Came in vocally and came on very well.
 
+[02:17:57] Art Bell:  
+Ah.
+
 [02:17:57] Caller 5 (Eric):  
 Happened twice during the interview.
 
@@ -1492,7 +1501,13 @@ It's worse than skip distance.
 Yeah.
 
 [02:18:07] Caller 5 (Eric):  
-I have a question for Doctor Butchins. Well, I don't think it's. Yes, go ahead. I'm sorry. Regarding the concept of increasing entropy or decreasing order.
+I have a question for Doctor Butchins.
+
+[02:18:10] Art Bell:  
+Well, I don't think it's- Well, yes, go ahead.
+
+[02:18:12] Caller 5 (Eric):  
+I'm sorry. Regarding the concept of increasing entropy or decreasing order.
 
 [02:18:19] Adair Butchins:  
 Yes.
@@ -1807,10 +1822,19 @@ By saying God, you said God doesn't intervene in man's affairs.
 That's what he said.
 
 [02:32:40] Caller 8:  
-How do you know he doesn't intervene? I mean. All right. Just because there is bad in the world, how do you know that? That he's not doing it as well as it
+How do you know he doesn't intervene? I mean-
 
-[02:32:52] Caller 8:  
-Did because because if you don't believe, maybe he's not doing it, so you can comprehend it.
+[02:32:44] Art Bell:  
+All right.
+
+[02:32:44] Caller 8:  
+Just because there is bad in the world, how do you know that-
+
+[02:32:49] Art Bell:  
+That he's not doing it as well as the good?
+
+[02:32:51] Caller 8:  
+Yeah, because if you don't believe, maybe he's not doing it, so you can comprehend it.
 
 [02:32:58] Art Bell:  
 All right, a crutch, Adair. Is it a crutch?
@@ -1840,10 +1864,10 @@ Oh, oh, great show, Art. I really appreciate it. Three quick questions for your 
 Ah, Planet X! I see it. It's coming. It's coming.
 
 [02:34:35] Art Bell:  
-Maybe we'll see. Okay,
+Maybe we'll see.
 
-[02:34:39] Caller 9:  
-Three quick questions. If the Virgo supercluster, our supercluster, is 180 million light years across, and you shrink that down to the size of your thumbnail, now does that mean the universe is, say, the size of your average suburban house lot? And a second question: If you have these superclusters, and you were talking about observing their magnitude and distance, can you observe for the amount of matter in the universe? Can you observe through the superclusters and get an accurate count? Third question: If it's 15 billion years old,
+[02:34:37] Caller 9:  
+Okay, three quick questions. If the Virgo supercluster, our supercluster, is 180 million light years across, and you shrink that down to the size of your thumbnail, now does that mean the universe is, say, the size of your average suburban house lot? And a second question: If you have these superclusters, and you were talking about observing their magnitude and distance, can you observe for the amount of matter in the universe? Can you observe through the superclusters and get an accurate count? Third question: If it's 15 billion years old,
 
 [02:35:28] Art Bell:  
 You know what, you better pause and take some of the answers here.

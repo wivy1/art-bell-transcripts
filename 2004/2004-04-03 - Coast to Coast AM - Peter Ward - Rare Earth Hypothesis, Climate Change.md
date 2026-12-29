@@ -124,16 +124,22 @@ Oh yes, sir. It's on.
 No, off, Joel.
 
 [00:30:13] Caller 3 (Joel):  
-Oh, off.
+Oh, off. All right.
 
 [00:30:14] Art Bell:  
-All right. Yeah, it's off.
+Yes, off.
 
 [00:30:15] Caller 3 (Joel):  
 Okay, let me.
 
 [00:30:17] Art Bell:  
-We'll wait. All right, it's off. Very good. Now proceed.
+We'll wait.
+
+[00:30:17] Caller 3 (Joel):  
+All right, it's off.
+
+[00:30:18] Art Bell:  
+Very good. Now proceed.
 
 [00:30:19] Caller 3 (Joel):  
 Okay. Yeah, I was wanting to tell you about an experience I'd had with what I believe to be a Sasquatch, and I was just going to ask you which what if you'd heard of any other sightings or whatnot in this region.
@@ -446,7 +452,10 @@ What kind of window, as a matter of interest?
 [00:51:15] Peter Ward:  
 Well, again, we're geologists, and we think in millions of years, but we think that 1 billion years is a very long time for a planet to be able to have liquid water on its surface.
 
-[00:51:24] Peter Ward:  
+[00:51:25] Art Bell:  
+Uh-huh.
+
+[00:51:25] Peter Ward:  
 We know our planet's already 4.6 billion years in age.
 
 [00:51:28] Art Bell:  
@@ -1539,7 +1548,7 @@ What? No, when I say intelligence, I mean at our, at or beyond our level.
 I just the numbers are so huge. You'd be very foolish to think that we're unique, and that's not a word I ever use.
 
 [02:21:15] Art Bell:  
-See, now he's sounding a little like Shostak. If you just like that sense.
+See, now he's sounding a little like Shostak. If you just take that sentence.
 
 [02:21:19] Peter Ward:  
 No, I think there's a big difference here. It's just unique means one, and I just personally don't believe that we're it.
@@ -1923,7 +1932,7 @@ Rock absorbs the heat that ice had reflected out, and we just get warmer.
 Yes. So we begin getting the opposite effect, which accelerates itself, which is what this article's all worried about. West of the Rockies, you're on the air with Peter Ward. Hello. Hello.
 
 [02:44:50] Caller 16 (Tim):  
-Pendle-
+Hello.
 
 [02:44:50] Art Bell:  
 Yes, hello.
@@ -2052,10 +2061,16 @@ West of the Rockies. Call toll free 1-800-618-8255.
 From the government, we're being visited.
 
 [02:48:32] Art Bell:  
-Yeah. No doubt.
+Yeah.
 
 [02:48:33] Caller 18 (John):  
-J. Allen Hynek's book, UFO Report. He was a leading astronomer on the Project Blue Book. Used to call UFO enthusiasts crackpots. He became convinced by the body of evidence, all you got to do is look. You say you got an open mind, Peter. Just look, check it out.
+No doubt.
+
+[02:48:33] Art Bell:  
+Well, uh-
+
+[02:48:34] Caller 18 (John):  
+Uh, J. Allen Hynek's book, the UFO Report. He was a leading astronomer on the Project Blue Book. Used to call UFO enthusiasts crackpots. He became convinced by the body of evidence, all you got to do is look. You say you got an open mind, Peter. Just look, check it out.
 
 [02:48:51] Peter Ward:  
 I got an open mind, but here I'll reply to that. Just it just strikes me, Paul Allen in Seattle has now given I think 24 million bucks to SETI. Now if we were being visited, SETI wouldn't have to do what SETI's doing. They could save all the money. I mean, it'd be over, wouldn't it? Why would you have to go look?

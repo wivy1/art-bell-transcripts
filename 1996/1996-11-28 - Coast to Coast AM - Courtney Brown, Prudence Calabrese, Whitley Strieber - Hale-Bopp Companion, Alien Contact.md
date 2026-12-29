@@ -212,7 +212,13 @@ And, and, and they are in fact not going to be able. This story will have to bre
 Again, this is not one source. We've got the pictures from this gigantic telescope. I've got them. You've got them. Whitley's got them. We've all got them. We're the only reason we're not putting it again. We have been bound to our word, not to release this man's name nor the name of the university until he's prepared to do it. He's talking with his family because he knows that all hell is going to break loose, and so I don't blame him. I'd be talking with my family before I did this too, and by the way, I did talk to my family before I did this show. How about you?
 
 [00:26:18] Courtney Brown:  
-Yeah, actually, I have been in this business for so long. I've been telling my family what I've been doing for the longest time because everything that we're doing here at the Farsight Institute is busting down paradigms that they've got out there, and I have been taking the heat constantly. But you know, I had to face the same decision with regard to the information that I published in Cosmic Voyage, with regard to the use of remote viewing as an accurate new technique for gathering data. I'm sure you did. The science side, and I have taken the heat constantly. But you know, every once in a while, a scientist has to face the fundamental decision of his or her life, which is
+Yeah, actually, I have been in this business for so long. I've been telling my family what I've been doing for the longest time because everything that we're doing here at the Farsight Institute is busting down paradigms that they've got out there, and I have been taking the heat constantly. But you know, I had to face the same decision with regard to the information that I published in Cosmic Voyage, with regard to the use of remote viewing as an accurate new technique for gathering data
+
+[00:26:45] Art Bell:  
+I'm sure you did.
+
+[00:26:45] Courtney Brown:  
+And the science side, and I have taken the heat constantly. But you know, every once in a while, a scientist has to face the fundamental decision of his or her life, which is
 
 [00:26:56] Art Bell:  
 Yes,
@@ -1088,7 +1094,13 @@ All right. And Jeff, one thing that I'd like to bring up is that there have been
 Yeah, well, if this information is all correct, I think it's a wonderful thing. I really do. I have no fear, and I think people need to be relieved of their fear.
 
 [01:31:04] Art Bell:  
-I hope it's a wonderful thing. Yeah. Well, well, I guess we'll find out. Thank you, my friend. Yes, I guess we will. And the bottom line is that once you understand what's going on here, that this is an artificial object, that we do have radio telescope signals that have been received that don't seem ambiguous in terms of whether they are natural or not natural. Then I guess you're going to conclude. I mean, this thing is larger than Earth. Pretty much, it's going to do what it wants to do.
+I hope it's a wonderful thing. I-
+
+[01:31:06] Caller 1 (Jeff):  
+Yeah. Well, well, I guess we'll find out.
+
+[01:31:10] Art Bell:  
+Thank you, my friend. Yes, I guess we will. And the bottom line is that once you understand what's going on here, that this is an artificial object, that we do have radio telescope signals that have been received that don't seem ambiguous in terms of whether they are natural or not natural. Then I guess you're going to conclude. I mean, this thing is larger than Earth. Pretty much, it's going to do what it wants to do.
 
 [01:31:36] Prudence Calabrese:  
 Exactly. We really don't have a say in the matter, considering the size of this object and obviously the technology involved is far beyond what our capabilities or even understanding is at this point.

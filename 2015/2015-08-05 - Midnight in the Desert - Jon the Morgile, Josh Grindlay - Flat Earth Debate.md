@@ -408,11 +408,11 @@ It is. You're right because see, I've been I grew up on planet Earth and I am fu
 [00:25:45] Josh Grindlay:  
 Well, okay, Jon. If we don't want to talk about relative motion, because I think we're not getting very far in that, because you haven't understood what I've been saying, let's talk about your model for the sun.
 
-[00:25:56] Jon the Morgile:  
-Exactly.
+[00:25:54] Jon the Morgile:  
+No, you haven't understood what I've been saying. I know exactly. I've heard the argument that you've made.
 
-[00:25:57] Jon the Morgile:  
-I've heard an argument that you've made.
+[00:25:57] Art Bell:  
+All right, hold on. Hold on, hold on, Jon.
 
 [00:25:59] Josh Grindlay:  
 No, I'd love to hear more about your model for the sun. That's very interesting. So what? So the sun is this magical thing that is circling around the Earth. What powers this thing? It's not obviously something that we normally think of as the sun and a star.
@@ -511,8 +511,8 @@ Yeah, it's a good question, and the reason is, see, you're still thinking of the
 [00:37:13] Josh Grindlay:  
 No, no, no. I'm letting it be flat now, so that makes it even worse when it's flat.
 
-[00:37:17] Jon the Morgile:  
-No, no. Well, then you're but you're misunderstanding though. You got to understand the North Pole is in the center of the dartboard, okay? And then the next ring out on the dartboard is the Northern Hemisphere, and then the next ring out on the dartboard is the Southern Hemisphere. Now, first of all, and this is admitted, all of the maps that we have are all wrong. You can fit Canada twice in the length of Russia, so all of the relative sizes are wrong on the maps, anyways. So it's really
+[00:37:16] Jon the Morgile:  
+Okay, well, let's- Yeah. No, no. Well, then you're- but you're misunderstanding though. You got to understand the North Pole is in the center of the dartboard, okay? And then the next ring out on the dartboard is the Northern Hemisphere, and then the next ring out on the dartboard is the Southern Hemisphere. Now, first of all, and this is admitted, all of the maps that we have are all wrong. You can fit Canada twice in the length of Russia, so all of the relative sizes are wrong on the maps, anyways. So it's really
 
 [00:37:44] Josh Grindlay:  
 That means if I were walking from A to B, all those maps being wrong, I could get there much faster or much longer than my map would have told me. Is that what you're saying?
@@ -842,13 +842,13 @@ So you were around back then.
 We know exactly where Polaris was 5,000 years ago.
 
 [00:49:53] Jon the Morgile:  
-You do?
+You do? Okay.
 
 [00:49:54] Josh Grindlay:  
 Yes, we do.
 
 [00:49:55] Jon the Morgile:  
-Just like you just like we know the earth is a globe. Okay.
+Just like you- just like you know the Earth is a globe. Okay.
 
 [00:49:58] Josh Grindlay:  
 No, no, nope, Jon. The difference is I can measure it. I can measure where Polaris was 5,000 years ago.
@@ -1166,13 +1166,13 @@ I know, I know. But I, but and it's really tragic, Jon, because you're missing o
 So, Doctor Grindlay,
 
 [01:04:55] Josh Grindlay:  
-Anybody could have possibly photoshopped. That's the amazing part of it. What's real.
+Anybody could have possibly photoshopped. That's the amazing part of it. What's real
 
 [01:05:03] Jon the Morgile:  
-Do you agree
+Do you agree that if-
 
-[01:05:03] Josh Grindlay:  
-That NASA is doing is fantastically better than anything
+[01:05:04] Josh Grindlay:  
+in the stuff NASA's doing is fantastically better than anything
 
 [01:05:08] Jon the Morgile:  
 NASA has been lying to everyone. But anyway, do you agree that? Do you agree that even if I was to show you all kinds of irrefutable proof that the Earth was not a spinning globe, that you would agree, that you would never change your mind that it was indeed always going to be a spinning globe, no matter what?
@@ -1309,14 +1309,14 @@ So Polaris must be traveling millions of miles through space, back and forth, to
 [01:09:49] Josh Grindlay:  
 No, no, no, no, Jon. No, it's millions and hundreds of millions of miles away. First,
 
-[01:09:59] Jon the Morgile:  
-Huh.
+[01:09:58] Jon the Morgile:  
+Uh-huh. Uh-huh.
 
-[01:09:59] Josh Grindlay:  
-Uh huh. It's so
+[01:10:00] Josh Grindlay:  
+It's not nearby.
 
 [01:10:00] Jon the Morgile:  
-That's pretty. That's a pretty perfect alignment, isn't it?
+So that's pretty. That's a pretty perfect alignment, isn't it?
 
 [01:10:02] Josh Grindlay:  
 No, it's not perfect alignment. I already told you that 5,000 years ago, it wasn't aligned over the North Pole at all. The Earth's spin axis is wobbling in space.
@@ -2206,7 +2206,13 @@ But even up against absolute yeah, but even up against absolute scientific fact.
 Oh yeah, oh yeah.
 
 [02:08:05] Art Bell:  
-Well, Michelle, I'm saying.
+Well, Michelle,
+
+[02:08:06] Caller 10 (Michelle):  
+I know.
+
+[02:08:07] Art Bell:  
+I'm saying.
 
 [02:08:08] Caller 10 (Michelle):  
 Welcome to humanity, right?

@@ -758,13 +758,16 @@ Yes.
 But the other possibility was that it wasn't just a coincidence.
 
 [01:17:21] Art Bell:  
-That the pump. Doctor, yeah, I know, I got it. A doctor, hold on, we'll be right back. From the high desert, I'm Art Bell, and this is Coast to Coast AM.
+That the pump-
+
+[01:17:25] Gary E. Schwartz:  
+You got it.
+
+[01:17:25] Art Bell:  
+Doctor, uh, yeah, I know, I got it. Uh, doctor, hold on, we'll be right back. From the high desert, I'm Art Bell, and this is Coast to Coast AM.
 
 [01:19:08] Art Bell:  
 Very interesting. The words to this song, "I'll never be set free as long as I'm a ghost, you can see, you can't see." Doesn't matter either way you read it. I heard it one way, others heard it another way. It may relate precisely to what we're talking about tonight. Somebody remaining here, or something of someone remaining here. We're talking with a real heavyweight. Dr. Gary Schwartz, PhD from Harvard, became a professor of psychology at Yale University, director of Yale University Psychophysiology Center, and co-director of Yale Behavioral Medicine Clinic from 1976 through '88. Now, is doing research into life after death, and I think if you listen carefully, you'll find this makes a whole lot of sense. Is absolutely intriguing, very controversial, and very much worth listening to.
-
-[01:20:11] Gary E. Schwartz:  
-Thank you.
 
 [01:20:18] Art Bell:  
 By the way, just one quick note for anybody who thinks this Sprint report is a hoax, you're wrong. At least if it is a hoax, it's a hoax on a U.S. government website. And again, we've got the link up there now. And if you want to go up there, the corrected link, and go to the government website, it's a PDF file, and convert the file yourself. It's at `fcc.gov`, a website, a U.S. government website, official website. Go up there and look yourself. And I suggest you do it tonight, because I was just talking to Keith, and he said, "Well, what I said, the government doesn't move too quickly, so they probably won't take it down right away." But he said tomorrow you'll probably find a redacted version up there that doesn't include Area 51. Boy, did they slip up! So while it's up there, go confirm for yourself on this U.S. government site what I'm telling you, what I have told you tonight. Go to my website; the link is there. Go look for yourself. Now you've got to be able to convert a PDF file. Not everybody can do that, but enough of you can to confirm it. Now, with that said, going back to Dr. Schwartz, we were talking about the odd reaction of a fish pump-you know, a pump in a aquarium-and it was making this bird-like sound. Well, again, interesting, eerie, scary, freaky, but not necessarily proof.
@@ -1391,7 +1394,19 @@ Exactly, who are what dealt with electricity? I find that an interesting coincid
 Well, it makes me want to push back from the equipment a little bit.
 
 [02:08:33] Gary E. Schwartz:  
-Yeah, I think that's why. By the way, you want to hear something else amusing? Well, we ran our second mediumship experiment this summer, yes, four of the five video cameras stopped working.
+Yeah, I think that's why. By the way, you want to hear something else amusing? Well, we ran our second mediumship experiment
+
+[02:08:41] Art Bell:  
+Yes.
+
+[02:08:41] Gary E. Schwartz:  
+This summer,
+
+[02:08:42] Art Bell:  
+Yes.
+
+[02:08:42] Gary E. Schwartz:  
+Four of the five video cameras stopped working.
 
 [02:08:46] Art Bell:  
 Oh, brother!
@@ -2216,7 +2231,7 @@ Can I answer one question of the caller, please?
 No, he hung up.
 
 [03:07:05] Gary E. Schwartz:  
-We hung up.
+Oh, he hung up.
 
 [03:07:06] Art Bell:  
 Yep.
@@ -2225,7 +2240,19 @@ Yep.
 I'm not sure that I know what the Taniyama-Shimura conjecture is. Do you know?
 
 [03:07:10] Art Bell:  
-No. Like I don't have a clue. Not a clue. So we'll just have to move on. Yes. First-time caller line. You're on the air with Doctor Schwartz. Hi.
+No.
+
+[03:07:11] Gary E. Schwartz:  
+Then I can't help you.
+
+[03:07:12] Art Bell:  
+I don't have a clue. Not a clue. So we'll just have to move on.
+
+[03:07:17] Gary E. Schwartz:  
+Yes.
+
+[03:07:17] Art Bell:  
+First-time caller line. You're on the air with Doctor Schwartz. Hi.
 
 [03:07:19] Caller 8 (Gary):  
 Hi. Good evening, gentlemen. This is Gary in West Virginia.
@@ -2279,7 +2306,13 @@ All right, caller.
 All right. Well, thank you, and thank you for your work. You're helping to bridge the two worlds.
 
 [03:11:35] Art Bell:  
-Thank you very much for your call. You take care. Wildcard line, you're on the air with Doctor Schwartz. Hi. Hello. Going once. Yes, sir. Are you there?
+Thank you very much for your call. You take care. Wildcard line, you're on the air with Doctor Schwartz. Hi. Hello. Going once.
+
+[03:11:43] Caller 9 (Franz):  
+Hello?
+
+[03:11:43] Art Bell:  
+Yes, sir. Are you there?
 
 [03:11:45] Caller 9 (Franz):  
 Hello.
@@ -2309,10 +2342,10 @@ Well, it is.
 Yes, the answer here's what we propose. We propose that 100 years ago, there were no airplanes. Most people could not even imagine the possibility that there would be these huge machines that would be taking off virtually every minute on the on a planet that they'd be flying all over the world, so on and so forth. And today, 100 years later, we take all of this for granted. What we propose is that the same thing exists for survival of consciousness. That right now most of us do not envision this as a possibility, but if the work condition continues in the future, what we call the connection between here and there will be as accepted as airplanes are today.
 
 [03:12:45] Art Bell:  
-Oh, I don't know. You know, I still I've flown all over the world, but when I'm waiting to get on an airplane and I look at a 747 that I'm about to take to South Africa, which is a 24-hour flight, I look at that thing and I say to myself, “I'm going to die. There is no way that that thing is going to fly. It's not going to get off the ground. It's too damn big and heavy.”
+Oh, I don't know. You know, I still I've flown all over the world, but when I'm waiting to get on an airplane and I look at a 747 that I'm about to take to South Africa, which is a 24-hour flight, I look at that thing and I say to myself, “I'm going to die. There is no way that that thing is going to fly. It's not going to get off the ground. It's too damn big and heavy. It’s just not-”
 
 [03:13:05] Gary E. Schwartz:  
-I have the same feeling, by the way. By the way, having reverence and a sense of wonder for all of this is hopefully something that we will always have. That we'll never take it for granted.
+Yeah, I have the same feeling, by the way. By the way, having reverence and a sense of wonder for all of this is hopefully something that we will always have. That we'll never take it for granted.
 
 [03:13:16] Art Bell:  
 I think that's true. I've been in radio a long time, and I still don't take it for granted. It's a wonder to me. East of the Rockies, you're on the air with Dr. Schwartz. Hello. Going once. Going twice. Gone. West of the Rockies, you're on the air with Dr. Schwartz. Hello.

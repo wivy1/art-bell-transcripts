@@ -384,13 +384,13 @@ I appreciate that.
 All right, take care. Sure, why not? West of the Rockies, you are on the air. Hi.
 
 [00:28:52] Caller 6:  
-Hi, Art. I just looked at my calendar to see whether we still had a, you know, whether the full moon was now, but it was actually a week. It was.
+Hi, Art. I just looked at my calendar to see whether we still had a, you know, whether the full moon was now, but it was actually a week. It was last week.
 
 [00:29:00] Art Bell:  
-That's right.
+That's right. That's right.
 
 [00:29:01] Caller 6:  
-That's right. Earlier, but this is one of those zingy nights, it seems. Anyway, well, I called about to say something about the Star Children, but also to say that Al Sharpton's remark was really unfair because there are essentially no blacks or Hispanics in Vermont, and that was.
+Earlier, but this is one of those zingy nights, it seems. Anyway, well, I called about to say something about the Star Children, but also to say that Al Sharpton's remark was really unfair because there are essentially no blacks or Hispanics in Vermont, and that was.
 
 [00:29:22] Art Bell:  
 Well, that's a little hard to believe.

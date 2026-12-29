@@ -338,7 +338,7 @@ Wow. I am so used.
 Okay.
 
 [00:24:25] Art Bell:  
-Boy, you sure can.
+I am so- Boy, you sure can.
 
 [00:24:27] David John Oates:  
 Yeah. Do you want here? Let's run that one one more time. I am so used.
@@ -371,7 +371,19 @@ Yeah. Yeah.
 I mean, she's such an innocent. Here she is at college. Man, it must be rough every day at school.
 
 [00:25:06] David John Oates:  
-Yeah. You know, I actually found a reversal, Bill, that I don't have to play tonight about Chelsea and something about gee whiz. I think the reversal was that Chelsea's pain was, but it wasn't clear enough to play on the air, so I didn't. So I didn't. So I didn't dump it. But all right. So there you go. There you have Hillary. Let's move on to well, first of all, let's move on to the- I want to play two reversals on the White House Press Secretary, Mike McCurry, this is him commenting on the whole affair right when the whole thing broke. This is three weeks ago. Now a press conference he gave. He's trying to avoid the issue. He says, "You've all got the statement that speaks for itself."
+Yeah. You know, I actually found a reversal on Bill that I don't have to play tonight about Chelsea and something about gee whiz. I think the reversal was that Chelsea's pain was, but it wasn't clear enough to play on the air, so I didn't.
+
+[00:25:17] Art Bell:  
+Okay.
+
+[00:25:18] David John Oates:  
+So I didn't. So I didn't dump it. But-
+
+[00:25:20] Art Bell:  
+All right.
+
+[00:25:21] David John Oates:  
+So there you go. There you have Hillary. Let's move on to well, first of all, let's move on to the- I want to play two reversals on the White House Press Secretary, Mike McCurry, this is him commenting on the whole affair right when the whole thing broke. This is three weeks ago. Now a press conference he gave. He's trying to avoid the issue. He says, "You've all got the statement that speaks for itself."
 
 [00:25:42] Mike McCurry (recording):  
 I'm not going to parse the statement. You all got the statement I made earlier, and it speaks for itself.
@@ -1256,13 +1268,16 @@ Oh, some of her reversals were really quite devastating.
 So let's take the best of Harlot.
 
 [01:08:56] David John Oates:  
-Well, this is the well. There's one that I play right at the very end that really sent the chills down your spine, and she's talking about her son, and she performed a ritual over her son when he was born to ensure the devil.
+Well, this is the well. There's one that I play right at the very end that really sent the chills down your spine, and she's talking about her son, and she performed a ritual over her son when he was born.
+
+[01:09:10] Art Bell:  
+To ensure the devil-
 
 [01:09:11] Harlot (recording):  
 My mind. He has gone.
 
 [01:09:13] David John Oates:  
-I'm sorry.
+I'm sorry, Art.
 
 [01:09:13] Art Bell:  
 No, no, no, that's all right. She was simply ensuring that he would be with her with the devil in hell.
@@ -1598,7 +1613,7 @@ Now, okay. Now, now, we had Zahi Hawass, the distinguished director of antiquiti
 Right.
 
 [01:22:40] Art Bell:  
-I don't. I don't know if you happen to catch any reversals from me during that program, but I had like 102 and a half temperature. I had the flu. It was really incredibly difficult, but I did a two-hour interview. I was Zahi, and I imagine you concentrated on Zahi. I was just sort of curious what somebody with a fever like that would sound like in reverse.
+I don't. I don't know if you happen to catch any reversals from me during that program, but I had like 102 and a half temperature. I had the flu. It was really incredibly difficult, but I did a two-hour interview with Zahi Hawass, and I imagine you concentrated on Zahi. I was just sort of curious what somebody with a fever like that would sound like in reverse.
 
 [01:23:00] David John Oates:  
 You know what? I didn't. And this is one of the few interviews I didn't look at you. I was under such a time restraint. I had all the Clinton stuff going. I had my own practice going, and I really all I did was Zahi. I've got to tell you, this was probably one of the most difficult tapes I have ever done.

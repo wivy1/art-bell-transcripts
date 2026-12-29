@@ -345,13 +345,19 @@ Yeah, it's tough because I don't know.
 I'm not sure. In other words, nothing is until it is observed, and yet we know the Big Bang occurred.
 
 [01:06:07] Robert Lanza:  
-Well, we-
+Well, we don't know-
 
 [01:06:08] Art Bell:  
 Though we didn't observe it. Your theory suggests that it was observed, and-
 
 [01:06:14] Robert Lanza:  
-No, not at all. No, I'm not saying no. As a matter of fact, what even John Wheeler was saying is that there's light reaching the Earth today from distant parts of the universe that didn't even exist, and when you see them, only then did the path of that light and the existence of that light actually happen. So there and there are probably many physicists who would also agree, possibly even Stephen Hawking, that the point is this whole part of the history of our universe that until they're observed, they don't exist, and this uncertainty-that's again one of the foundations of quantum theory in physics-is is that there's uncertainty in virtually any possible event, and until you observe it, that uncertainty doesn't go away. So anything in the past, as in that science experiment, what you do right now, again in that experiment, they actually sent particles into it, and it was what you did now in the present actually could change what happened in the past. So there's uncertainty, and again, this is the now Stephen Hawking's new top-down cosmology that you have to have the present before you can have the history, and so again, this is the problem with the Big Bang is that we're used to thinking of the universe in reverse-that was this Big Bang, and there were all these little molecules bouncing around, and here we are. And in fact, that's wrong. The problem is, is that you need to- It actually goes in the other direction. It's the observer creates the properties of the particles and the causality that's associated with that then has collapsed. The probability waves for the whole universe for the our whole history at that point take on a real form. If that makes any sense.
+No, no, not at all. No, I'm not saying-
+
+[01:06:15] Art Bell:  
+No?
+
+[01:06:16] Robert Lanza:  
+As a matter of fact, what even John Wheeler was saying is that there's light reaching the Earth today from distant parts of the universe that didn't even exist, and when you see them, only then did the path of that light and the existence of that light actually happen. So there and there are probably many physicists who would also agree, possibly even Stephen Hawking, that the point is this whole part of the history of our universe that until they're observed, they don't exist, and this uncertainty-that's again one of the foundations of quantum theory in physics-is is that there's uncertainty in virtually any possible event, and until you observe it, that uncertainty doesn't go away. So anything in the past, as in that science experiment, what you do right now, again in that experiment, they actually sent particles into it, and it was what you did now in the present actually could change what happened in the past. So there's uncertainty, and again, this is the now Stephen Hawking's new top-down cosmology that you have to have the present before you can have the history, and so again, this is the problem with the Big Bang is that we're used to thinking of the universe in reverse-that was this Big Bang, and there were all these little molecules bouncing around, and here we are. And in fact, that's wrong. The problem is, is that you need to- It actually goes in the other direction. It's the observer creates the properties of the particles and the causality that's associated with that then has collapsed. The probability waves for the whole universe for the our whole history at that point take on a real form. If that makes any sense.
 
 [01:08:03] Art Bell:  
 Well, then it would suggest there is a power or property in consciousness that we don't understand at all just yet.

@@ -1198,10 +1198,10 @@ Sure.
 Yeah, we're paying the nickel. What the heck, you can.
 
 [01:52:56] Caller 13:  
-You guys.
+You got it.
 
 [01:52:56] Art Bell:  
-Stay there, and we'll bring you back after the news.
+Stay there, and we'll bring you back after the news. I'm Art Bell.
 
 [01:53:44] Art Bell (recording):  
 After Dark newsletter has been reporting subjects that we talk about right here on the show, and just like the show, After Dark has been evolving and changing and keeping folks guessing. You never know what you're going to get next, but it's always a lot of fun. Give yourself a treat and subscribe. Just log onto my website `artbell.com`. Go to the library link on the left. You'll find the After Dark link in the menu there. Click and you can subscribe on the secure server. Or call any time of the day or night, toll free 1-888-727-5505. That's 1-888-727-5505 for only $39.95. You'll receive this four-color magazine every month for a year. Subscribe right now and you'll get two free issues, 14 for the price of 12. Subscribe online at `artbell.com` or call right now 1-888-727-5505. That's 1-888-727-5505.
@@ -1363,10 +1363,16 @@ I'm trying to understand an underground waterfall. What do you?
 Well, it was an underground tunnel of water. These were just gorgeous pools in Northern California near the Buttes, it's like a mini Grand Canyon. It's gorgeous. Anyway, I was sucked in feet first into an underground tunnel, and as it turns out, it was about 60 feet long down the river, the rushing river.
 
 [02:12:13] Art Bell:  
-Right.
+Right. Yikes!
 
-[02:12:14] Caller 14 (Lisa):  
-Yikes! And as I was scraping down, it was the most. And after I realized this is it, sure. I don't know. It was the most incredible, beautiful, warming light. Now I knew nothing about this at the time of these experiences. I'd never heard of them before, and I remember as I popped up, I popped out on top of a rock, and my leg was caught on a log, and I popped out over the waterfall, over this other little mini jacuzzi-like waterfall.
+[02:12:15] Caller 14 (Lisa):  
+And as I was scraping down, it was the most. And after I realized this is it.
+
+[02:12:20] Art Bell:  
+Sure.
+
+[02:12:21] Caller 14 (Lisa):  
+I don't know. It was the most incredible, beautiful, warming light. Now I knew nothing about this at the time of these experiences. I'd never heard of them before, and I remember as I popped up, I popped out on top of a rock, and my leg was caught on a log, and I popped out over the waterfall, over this other little mini jacuzzi-like waterfall.
 
 [02:12:44] Art Bell:  
 Right.
@@ -1429,13 +1435,13 @@ Okay.
 So, because I was scraping down, and I guess where I was going with that, it was I was very thin at the time, and if I had I weighed five more pounds, I would have gotten stuck in the tunnel, and learned later that three people had died because they weighed over
 
 [02:15:00] Art Bell:  
-In that.
+In that tunnel.
 
 [02:15:01] Caller 14 (Lisa):  
-And they got stuck and had to be dredged out.
+And they got stuck and had to be dredged out. Yeah.
 
 [02:15:04] Art Bell:  
-Yeah. Yeah, that's incredible.
+Yeah, that's incredible.
 
 [02:15:06] Caller 14 (Lisa):  
 Yeah, it was just an amazing experience, but did not want to come back.
@@ -2038,7 +2044,7 @@ Do you know what it was?
 No, I just I found it in school in a bag, and I just you know I just wanted to try. You know, I was 18, I was very young, and so they just gave me a warning. They said, you know,
 
 [02:51:59] Art Bell:  
-Maybe 16-year-olds shouldn't drive, even 18-year-olds. I don't know. I mean, you find this bag with a cigar. Who's taking it? Smoke it, huh?
+See, that's what I was saying, you know, maybe 16-year-olds shouldn't drive, even 18-year-olds. I don't know. I mean, you find this bag with a cigar. Who's taking it? Smoke it, huh?
 
 [02:52:07] Caller 20:  
 Yeah, you know, they told me next time you try something like this, you might not make it. So we suggest that you don't try any more drugs at all.
@@ -2148,7 +2154,7 @@ I went to Vegas, yeah. And I was only 14. I didn't even know poker, or I didn't 
 You realize that suggests there could be gambling on the other side.
 
 [03:10:28] Caller 21 (Caroline):  
-I don't know. There could-
+I don't know. There could be.
 
 [03:10:29] Art Bell:  
 Or maybe a roll or two of the craps dice was to determine which direction you were headed.
@@ -2364,7 +2370,13 @@ And to hear her talk about it, when she spoke about you know her drowning experi
 Well, I would imagine there would be support groups for people who have had experiences of these sort, but you know, they're sort, but they're so rare. So rare that that I really don't know. So I'll see what I can find out.
 
 [03:21:05] Caller 23 (Dale):  
-Well, I would appreciate it. All right, and I'll listen to you.
+Well, I would appreciate it.
+
+[03:21:06] Art Bell:  
+All right.
+
+[03:21:06] Caller 23 (Dale):  
+And I'll listen to you.
 
 [03:21:07] Art Bell:  
 Thanks for sharing that.
@@ -2622,7 +2634,13 @@ Well, I know, but this life-it's so short compared to what awaits. I mean, reall
 So. Well, I'm your age now, and all I can say is that I-there might be something. There's a great possibility that there will be something, but.
 
 [03:41:09] Art Bell:  
-Okay. Well, how about this? It's bound to get better, because according to what you've been telling me, it can't get much worse. That's true. So it's bound to get better, right?
+Okay. Well, how about this? It's bound to get better, because according to what you've been telling me, it can't get much worse.
+
+[03:41:16] Caller 25 (Barbara):  
+That's true.
+
+[03:41:17] Art Bell:  
+So it's bound to get better, right?
 
 [03:41:18] Caller 25 (Barbara):  
 Yeah, I mean, you know, I came to with no teeth. My teeth were chipped because they had fallen on that.

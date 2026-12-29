@@ -315,10 +315,10 @@ They sure did. In fact, the Prices I thought were priceless, if you'll excuse th
 Yeah.
 
 [00:21:40] Art Bell:  
-That was-
+That was really some-
 
 [00:21:41] Peter Davenport:  
-Right. Not only does it seem precise, but what they describe is very similar to what I think we'll hear our next eyewitness, Owen Mitchell, describe. And I'm going to leave it to him to discuss some of his background, some of his credentials in the military and aviation, and allow him to share with our listeners tonight what it was that he experienced and what he saw near Lava Hot Springs, Idaho, on Sunday night.
+Not only- Right. Not only does it seem precise, but what they describe is very similar to what I think we'll hear our next eyewitness, Owen Mitchell, describe. And I'm going to leave it to him to discuss some of his background, some of his credentials in the military and aviation, and allow him to share with our listeners tonight what it was that he experienced and what he saw near Lava Hot Springs, Idaho, on Sunday night.
 
 [00:22:10] Art Bell:  
 Are you there, Owen? Owen?
@@ -2151,7 +2151,7 @@ Were you having to move the telescope to keep up with it or something?
 I don't think so.
 
 [02:22:52] Roy A. Tucker:  
-Okay, so-
+Okay, so it wasn't moving very rapidly.
 
 [02:22:53] Caller 4:  
 It was. I was holding it by hand. So if I was, that would have been natural anyway.

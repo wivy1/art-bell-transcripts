@@ -822,7 +822,7 @@ And tried to get some measurements like that. There have been some things that s
 Maybe there are. First-time caller line, you're on the air with John Kierein. Hi.
 
 [01:23:37] Caller 13:  
-Hotel.
+Art Bell?
 
 [01:23:38] Art Bell:  
 Yes.
@@ -840,7 +840,13 @@ I want to ask the gentleman the question.
 All right.
 
 [01:23:46] Caller 13:  
-I appreciate the fact that he said that the intensity of the light from the stars diminishes as it comes toward Earth because he said it was absorbed by electrons or whatever. Instead of the galaxy expanding. Yes. You know to
+I appreciate the fact that he said that the intensity of the light from the stars diminishes as it comes toward Earth because he said it was absorbed by electrons or whatever instead of the galaxy expanding.
+
+[01:23:58] Art Bell:  
+Yes.
+
+[01:23:58] Caller 13:  
+You know, to, um-
 
 [01:23:59] Art Bell:  
 Yes.
@@ -2198,10 +2204,10 @@ Uh huh.
 Paul Hill. Paul Hill.
 
 [02:35:42] Caller 32:  
-Linda Moulton Howe mentioned him a couple of weeks ago on your Dreamland
+Linda Moulton Howe mentioned him a couple of weeks ago on your Dreamland show.
 
 [02:35:45] Art Bell:  
-Show. That's where I heard it. Yes.
+That's where I heard it. Yes.
 
 [02:35:47] Caller 32:  
 And it's a scientific analysis of UFOs.
@@ -2947,10 +2953,13 @@ I do. I got a slew of them. I've been stockpiling.
 Save them up or something. All right. Well, I thank you for the call, next time I have a bad day, I'll blame it on peanut butter. West of the Rockies, you're on the air. No, east of the Rockies, you're on the air. Good morning.
 
 [03:16:44] Caller 45 (Mark):  
-Yes, Art Bomp.
+Yes, Art in Pahrump.
+
+[03:16:46] Art Bell:  
+That's true.
 
 [03:16:46] Caller 45 (Mark):  
-This is Mark in Manory.
+This is Mark in Metairie.
 
 [03:16:47] Art Bell:  
 Hello, Mark.
@@ -3181,10 +3190,10 @@ I was listening to you talking about how boring politics is. I heard someone say
 Do you think politics is exciting right now?
 
 [03:22:07] Caller 47:  
-No, I don't. But I wanted to hear more about the Mister Lamm would be running on a reform ticket. Spiro Agnew. Spiro Agnew. Spiro
+No, I don't. But I wanted to hear more about the Mister Lamm would be running on a reform ticket. Spiro Agnew would- Spiro Agnew, where'd that come from?
 
 [03:22:19] Art Bell:  
-Agnew.
+Spiro Agnew?
 
 [03:22:20] Caller 47:  
 No, that was wrong. Excuse me. I'm 80 years old. You have to remember.

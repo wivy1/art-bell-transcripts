@@ -5,10 +5,10 @@
 **Topics:** Third Secret of Fatima, Catholic Church, Exorcisms  
 
 [00:00:08] Ross Mitchell:  
-If you have a fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499, 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell.
+If you have a fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499, 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now here again is Art.
 
-[00:01:00] Art Bell:  
-Now here again is Art. Once again, here I am. Good morning. I would like to call your attention to two items on the website, and then comes Malachi Martin. Item one on the website is a new UFO photograph that seems startlingly clear. And I repeat, startlingly clear. As usual, people will pick it apart in various ways, and it may not be an authentic photograph, but it sure does look like it to me. That's on the website as of a little while ago. Also on the website is the Rogue Market. Once again, after about a year, we open the Rogue Market to my listeners. You join this thing. It's like the real stock market, only it's not real. Except that if you rack up enough money trading in the Rogue Market, you win prizes. They give away prizes, t-shirts, that kind of stuff, mods. So, if you would like to buy stock in me, so we have waited until the stock plunged to the point where people could afford to buy it again. Who just joined the rogue market? Well, you go right ahead. I think you'll really get a kick out of it, and that's up on the site tonight as well. So, coming up in just a very few moments, the exorcist, Father Malachi Martin. There are many things we are going to talk of this night. All right, now, Malachi Martin, eminent theologian, expert on the Roman Catholic Church, former Jesuit, professor at the Vatican's Pontifical Biblical Institute, is the author of such widely acclaimed national bestsellers as The Final Conclave, Vatican, the Jesuits, the Keys of This Blood. The most recent of his books, actually, that's not quite true. Long acknowledged as the premier authority on the subject of possession and exorcism, Malachi Martin is justly celebrated as a quote writer of fiery brilliance. End quote. That was the Detroit News, whose quote work catches the light like rare Waterford crystal. Baltimore Evening Sun. Malachi Martin is a familiar figure to millions of you, who welcome and speak with him often during his frequent and outspoken radio and television appearances. That's putting it mildly. I'm holding in my hand his book, Hostage to the Devil. It documents the possession and exorcism of five Americans. I believe his latest book is actually "Windswept House," or maybe not. But I know it is just now coming out in paperback. Father Martin, welcome to the program.
+[00:01:01] Art Bell:  
+Once again, here I am. Good morning. I would like to call your attention to two items on the website, and then comes Malachi Martin. Item one on the website is a new UFO photograph that seems startlingly clear. And I repeat, startlingly clear. As usual, people will pick it apart in various ways, and it may not be an authentic photograph, but it sure does look like it to me. That's on the website as of a little while ago. Also on the website is the Rogue Market. Once again, after about a year, we open the Rogue Market to my listeners. You join this thing. It's like the real stock market, only it's not real. Except that if you rack up enough money trading in the Rogue Market, you win prizes. They give away prizes, t-shirts, that kind of stuff, mods. So, if you would like to buy stock in me, so we have waited until the stock plunged to the point where people could afford to buy it again. Who just joined the rogue market? Well, you go right ahead. I think you'll really get a kick out of it, and that's up on the site tonight as well. So, coming up in just a very few moments, the exorcist, Father Malachi Martin. There are many things we are going to talk of this night. All right, now, Malachi Martin, eminent theologian, expert on the Roman Catholic Church, former Jesuit, professor at the Vatican's Pontifical Biblical Institute, is the author of such widely acclaimed national bestsellers as The Final Conclave, Vatican, the Jesuits, the Keys of This Blood. The most recent of his books, actually, that's not quite true. Long acknowledged as the premier authority on the subject of possession and exorcism, Malachi Martin is justly celebrated as a quote writer of fiery brilliance. End quote. That was the Detroit News, whose quote work catches the light like rare Waterford crystal. Baltimore Evening Sun. Malachi Martin is a familiar figure to millions of you, who welcome and speak with him often during his frequent and outspoken radio and television appearances. That's putting it mildly. I'm holding in my hand his book, Hostage to the Devil. It documents the possession and exorcism of five Americans. I believe his latest book is actually "Windswept House," or maybe not. But I know it is just now coming out in paperback. Father Martin, welcome to the program.
 
 [00:04:01] Malachi Martin:  
 Good morning, Art, and thank you very much for having me. It's a real pleasure.
@@ -974,11 +974,17 @@ Other people they don't. It all depends on the angel, and depends on one oneself
 [01:40:06] Art Bell:  
 Sir, we've got to hold it there. I'm afraid.
 
-[01:40:08] Malachi Martin:  
-Okay.
+[01:40:08] Caller 2:  
+Okay. Thank you, Father.
 
 [01:40:08] Art Bell:  
-I very much appreciate your call, Father Martin. I'll hold on just a moment, and we will be right back. This is Coast to Coast AM. Don't touch that dial.
+I very much appreciate your call. Father Martin, hold on just a moment.
+
+[01:40:12] Malachi Martin:  
+Sure.
+
+[01:40:12] Art Bell:  
+And we will be right back. This is Coast to Coast AM. Don't touch that dial.
 
 [01:41:28] Ross Mitchell:  
 Coast to Coast AM with Art Bell. First-time callers may reach Art at area code 702-727-1222, 702-727-1222. Now here again is Art.
@@ -1548,7 +1554,13 @@ Now, this talk of making Mary a co-redemptrix.
 Yes, would that enough? They're not talking of making her that. A lot of people say we should acknowledge that she is, but there are difficulties in the way.
 
 [02:10:30] Caller 7 (John):  
-Now, is that something like I once heard from one of the sisters? I went to Catholic schools in Massachusetts. Yes, it's saying the rosary might help make God's path become reality. Are there? I know you're reluctant to share what's in the that letter, and I guess the die is cast when John the Twenty Third decided not to publish it at that time.
+Now, is that something like I once heard from one of the sisters? I went to Catholic schools in Massachusetts.
+
+[02:10:35] Malachi Martin:  
+Yes.
+
+[02:10:37] Caller 7 (John):  
+Saying the rosary might help make God's path become reality. Are there? I know you're reluctant to share what's in the that letter, and I guess the die is cast when John the Twenty Third decided not to publish it at that time.
 
 [02:10:54] Malachi Martin:  
 There's nothing about the rosary in the secret.
@@ -1578,10 +1590,16 @@ And I appreciate the opportunity to ask you these questions, but
 Thank God, Bill.
 
 [02:11:48] Caller 7 (John):  
-Yeah,
+I-
 
-[02:11:49] Malachi Martin:  
-Is there? He's our Creator.
+[02:11:50] Malachi Martin:  
+He is, he is the-
+
+[02:11:50] Caller 7 (John):  
+Is there-
+
+[02:11:52] Malachi Martin:  
+He's our Creator.
 
 [02:11:54] Caller 7 (John):  
 The there's a movement. I didn't see much of it in Massachusetts, but here in Florida, there's a church. Actually, it's not a Catholic church. It's a shrine, and they do the old Roman rite, the Roman Mass.
@@ -1887,7 +1905,13 @@ And I have nothing to share on that at all, except say that John Paul I was prob
 And you and I asked you this earlier. You don't really rule out that kind of violence in the coming days, do you?
 
 [02:27:16] Malachi Martin:  
-No, I do not. No, I do not.
+No, I do not.
+
+[02:27:17] Art Bell:  
+Mm-hmm.
+
+[02:27:17] Malachi Martin:  
+No, I do not.
 
 [02:27:18] Art Bell:  
 Wildcard line, you're on the air with Father Malachi Martin. Where are you calling from, please? Hello.
@@ -1899,7 +1923,7 @@ Hello.
 Yes, that's you.
 
 [02:27:25] Caller 11:  
-I'm calling from Red Bluff, California.
+Oh, sorry. I'm calling from Red Bluff, California.
 
 [02:27:28] Art Bell:  
 Okay.
@@ -1998,7 +2022,13 @@ My question, and maybe I have a comment afterwards, is that can you see the Pope
 No, no, no.
 
 [02:29:35] Caller 12:  
-Okay. My comment is, Art, is that if what I've been hearing on the rest of your programs, with the Major and Dan Scanlon and the rest of them, if that's leading up to the third secret, and the third secret, what you read, according to Father Martin, is sort of a mild version of what it says. I really don't think I want to hear what the third secret is.
+Okay. My comment is, Art, is that if what I've been hearing on the rest of your programs,
+
+[02:29:45] Malachi Martin:  
+Yes.
+
+[02:29:45] Caller 12:  
+with the Major and Dan Scanlon and the rest of them, if that's leading up to the third secret, and the third secret, what you read, according to Father Martin, is sort of a mild version of what it says. I really don't think I want to hear what the third secret is.
 
 [02:30:13] Malachi Martin:  
 Well, that's very understandable, sir. Very understandable. It has not added to the sum of my happiness to have read it.
@@ -2148,7 +2178,13 @@ That's all we can do.
 Wildcard line, you're on the air with Father Malachi Martin. Hello.
 
 [02:34:23] Caller 15:  
-Good morning, Father Malachi. Morning. And Art.
+Good morning, Father Malachi.
+
+[02:34:24] Malachi Martin:  
+Morning.
+
+[02:34:25] Caller 15:  
+And Art.
 
 [02:34:26] Art Bell:  
 Yes, sir.

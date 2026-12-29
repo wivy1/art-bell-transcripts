@@ -20,7 +20,13 @@ Great to have you. How's the weather in New York?
 The weather is fine. In fact, you know, I've been actually gone from New York for the last three weeks. I've been on a book tour around the country, and I want to say that every time I did a book signing in Milwaukee or Madison or Berkeley or Los Angeles, people would come up to me and say that I heard you on the Art Bell show. So whatever city I was in, there were always people that were fans of yours that wanted to be there at the book signing because they heard me on your show.
 
 [00:06:13] Art Bell:  
-That's a good thing, I think. Wonderful. All right. I've got several places I would like to go right away. First of all, there was I've got from Florida today. Today, the article is entitled "First Observation of Space-Time Distortion by Black Holes." A release by NASA. "Astronomers using NASA's Rossi X-Ray Timing Explorer or RXTE spacecraft said today they have observed a black hole that is literally dragging space and time around itself as it rotates. This bizarre effect called frame dragging is the first evidence which apparently supports a prediction made in 1918 using Einstein's theory of relativity."
+That's a good thing, I think.
+
+[00:06:16] Michio Kaku:  
+Mm-hmm.
+
+[00:06:16] Art Bell:  
+Wonderful. All right. I've got several places I would like to go right away. First of all, there was I've got from Florida today. Today, the article is entitled "First Observation of Space-Time Distortion by Black Holes." A release by NASA. "Astronomers using NASA's Rossi X-Ray Timing Explorer or RXTE spacecraft said today they have observed a black hole that is literally dragging space and time around itself as it rotates. This bizarre effect called frame dragging is the first evidence which apparently supports a prediction made in 1918 using Einstein's theory of relativity."
 
 [00:07:06] Michio Kaku:  
 That's right.
@@ -1799,7 +1805,13 @@ If it continues, yeah. Then, then we have to take it seriously, okay? Because th
 Yes, but eventually, doctor, scientists will be leaping off tall buildings.
 
 [03:08:11] Michio Kaku:  
-Yeah, well, unless they can reproduce this on demand. We're going to be pulling out our hair and be wondering why we can't do this. Oh, by the way, the last caller who called asked about the disintegration of matter and what's going to happen if all hell breaks loose. That's right. And if I ever discovered such a thing, well, we physicists do discuss this question. What is the ultimate catastrophe that could befall us if atoms are not stable? And what happens is as follows. Professor Sidney Coleman at Harvard has conjectured that the vacuum of space and time, maybe it's not stable. In which case, a bubble would form with a false vacuum in it. The bubble would expand at the speed of light, and anything inside that bubble may have unstable atoms. Atoms, they literally dissolve. The laws of physics actually change inside the bubble. Now, if you were to look at this bubble approaching you at the speed of light,
+Yeah, well, unless they can reproduce this on demand. We're going to be pulling out our hair and be wondering why we can't do this. Oh, by the way, the last caller who called asked about the disintegration of matter and what's going to happen if all hell breaks loose.
+
+[03:08:28] Art Bell:  
+That's right.
+
+[03:08:28] Michio Kaku:  
+And you asked the question if I ever discovered such a thing, well, we physicists do discuss this question. What is the ultimate catastrophe that could befall us if atoms are not stable? And what happens is as follows. Professor Sidney Coleman at Harvard has conjectured that the vacuum of space and time, maybe it's not stable. In which case, a bubble would form with a false vacuum in it. The bubble would expand at the speed of light, and anything inside that bubble may have unstable atoms. Atoms, they literally dissolve. The laws of physics actually change inside the bubble. Now, if you were to look at this bubble approaching you at the speed of light,
 
 [03:09:08] Art Bell:  
 A very disappointing sight for a Type Zero civilization.
@@ -1955,7 +1967,7 @@ There could be remnants. That can't be ruled out. We haven't seen any, but howev
 So actually, from the days that we were dragging women by their hair into caves until this very moment, we've been zero.
 
 [03:18:09] Michio Kaku:  
-That's right, and there could be an object waiting for us to make the transition to type one when we become very interesting, because we become a mature civilization capable of controlling the primitive savagery from which we respond. Right. So, so I think that that's one reason why we don't see delegations of aliens waiting to shake our hands and congratulations. Right. I think is because we are very close to type one status. So we could miss it, of course, and there's a very good chance that we will. But I think that if we do attain type one status, and if they're out there, that's the point at which they're really going to start to say, "Okay, you've now matured enough to join the Federation of Planets."
+That's right, and there could be an object waiting for us to make the transition to type one when we become very interesting, because we become a mature civilization capable of controlling the primitive savagery from which we respond. Right. So, so I think that that's one reason why we don't see delegations of aliens waiting to shake our hands saying congratulations. Right. I think is because we are very close to type one status. So we could miss it, of course, and there's a very good chance that we will. But I think that if we do attain type one status, and if they're out there, that's the point at which they're really going to start to say, "Okay, you've now matured enough to join the Federation of Planets."
 
 [03:18:52] Art Bell:  
 Give me a sense of a definitive benchmark that you would use to say we are now Type One.

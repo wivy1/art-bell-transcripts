@@ -131,10 +131,10 @@ Right.
 And the engineer standing at the blackboard, turned and looked at me. He says, "Well, that's the Great Galactic Ghoul." Even then, Art, they had a name for this curse.
 
 [00:12:54] Art Bell:  
-The Great
+The Great Galactic Ghoul?
 
 [00:12:55] Richard C. Hoagland:  
-Galactic Ghoul. The Great Galactic Ghoul. And what they described to me was that they had noticed that a lot of the spacecraft that we and the Russians at that time, the Soviet Union, had tried to send to Mars, even as early as 1969, never made it. And they, this some wag, some you know clown, had basically put down the idea that there was this big you know galactic monster out there eating spacecraft headed for Mars. Well, it was tongue in cheek, of course. But over the years, as more and more missions have gone from more and more countries, the Japanese are the latest to fall prey a couple three weeks ago. You know, it's not much of a joke.
+The Great Galactic Ghoul. And what they described to me was that they had noticed that a lot of the spacecraft that we and the Russians at that time, the Soviet Union, had tried to send to Mars, even as early as 1969, never made it. And they, this some wag, some you know clown, had basically put down the idea that there was this big you know galactic monster out there eating spacecraft headed for Mars. Well, it was tongue in cheek, of course. But over the years, as more and more missions have gone from more and more countries, the Japanese are the latest to fall prey a couple three weeks ago. You know, it's not much of a joke.
 
 [00:13:39] Art Bell:  
 No.
@@ -545,10 +545,16 @@ It might not matter. I mean, if there's microbial life on Mars, then probably it
 Well, that's the theory, and that's a very good good idea. In other words, once you start, once you find life there, presuming it's not contamination and brought it with you know, then everything is wide open because-
 
 [00:33:20] Art Bell:  
-But by your own words, there you have it, Richard. If there's microbial life confirmed on Mars, then Pandora's box begins. The lid starts to come open. Yeah.
+But by your own words, there you have it, Richard. If there's microbial life confirmed on Mars, then Pandora's box begin-
+
+[00:33:27] Richard C. Hoagland:  
+Pandora's box.
+
+[00:33:28] Art Bell:  
+The lid starts to come open. Yeah.
 
 [00:33:30] Richard C. Hoagland:  
-So why am I voting against conspiracy and sabotage for Beagle 2?
+Okay, so why am I voting against conspiracy and sabotage for Beagle 2?
 
 [00:33:34] Art Bell:  
 I don't know because it's so unlike you.
@@ -755,16 +761,22 @@ Yeah.
 And put on one of lesser caliber that can give them some data, but not the incriminating data.
 
 [00:40:05] Art Bell:  
-Right.
+Right. Right.
 
 [00:40:06] Richard C. Hoagland:  
-Right. All you're doing is delaying the inevitable.
+All you're doing is delaying the inevitable.
 
 [00:40:08] Art Bell:  
-Right, but you might as well say it's the proverbial screwdriver. I mean, not apples and oranges.
+Right, but you might as well say it's the proverbial screwdriver. I mean-
+
+[00:40:13] Richard C. Hoagland:  
+It's not.
+
+[00:40:13] Art Bell:  
+Well, it is.
 
 [00:40:14] Richard C. Hoagland:  
-Come on. It's policy.
+It's apples and oranges. Come on. It's policy.
 
 [00:40:16] Art Bell:  
 But yes, Richard. But same end effect.
@@ -782,7 +794,7 @@ Affect the decision making to carefully steer everybody away from the prize unti
 Okay.
 
 [00:40:44] Richard C. Hoagland:  
-We're not going to call the sack here. What I'm simply saying is, now in 2003, 2004, the Europeans have got a real radar on that spacecraft, which is functioning perfectly in orbit tonight, and which will, if I can call up a very important email I got here, give us some pretty astonishing data. Okay.
+We're not in a cul-de-sac here. What I'm simply saying is, now in 2003, 2004, the Europeans have got a real radar on that spacecraft, which is functioning perfectly in orbit tonight, and which will, if I can call up a very important email I got here, give us some pretty astonishing data. Okay.
 
 [00:41:11] Art Bell:  
 Now, well, if we suddenly get pictures of Martian cities just under the surface, don't you think that's going to shake everything up a little?
@@ -908,13 +920,13 @@ It comes and goes, doesn't it?
 Yes, it does. And so I'm wondering, is
 
 [00:52:29] Richard C. Hoagland:  
-No, the water on Mars is not only holding up, but there's new news. I mean, this is like drip, drip, drip, okay,
+No, the water on Mars is not only holding up, but there's new news. I mean, this is like drip, drip, drip.
 
 [00:52:35] Art Bell:  
-Okay,
+Okay, okay.
 
 [00:52:35] Richard C. Hoagland:  
-Unintended.
+Pun intended.
 
 [00:52:36] Art Bell:  
 Well, drip some on me.
@@ -1829,13 +1841,19 @@ No, he actually started laughing and smiling a lot more.
 Well, all right, laughing, smiling.
 
 [01:42:39] Richard C. Hoagland:  
-You got to see. You got to see. I guess why television is so important.
+You got to see. You got to see.
+
+[01:42:40] Art Bell:  
+I guess I do.
+
+[01:42:41] Richard C. Hoagland:  
+That's why television is so important.
 
 [01:42:42] Art Bell:  
 But
 
 [01:42:43] Richard C. Hoagland:  
-See this body language.
+You can see this body language.
 
 [01:42:44] Art Bell:  
 I would bet you a very great deal of money, Richard, that if I were to have him on the program right now and ask him if that conference changed his core beliefs, his hard fundamental core beliefs, it'd be a great big no way.
@@ -2354,7 +2372,7 @@ Go ahead. Go ahead.
 No, that's. I was just saying that's very persistent of you.
 
 [02:15:35] Richard C. Hoagland:  
-Christmas.
+Christmas luck.
 
 [02:15:35] Caller 2:  
 Okay. Well, okay. You know, you talk about the power of prayer and those kind of things. Well, my girlfriend's riding with me, and she prayed, and boom, got on.
@@ -2854,8 +2872,11 @@ Well, we well we don't buy into it. We have data that confirms it's the tidal mo
 [02:40:05] Art Bell:  
 That's where people actually lived, and then they built this monument on Mars.
 
+[02:40:10] Richard C. Hoagland:  
+No, no, no, no. They lived on Mars.
+
 [02:40:10] Art Bell:  
-No, no, no, that's what Tom said. That's what Tom thought.
+That's what Tom said. That's what Tom thought.
 
 [02:40:13] Richard C. Hoagland:  
 No, no, no, no, no, no, no. Don't confuse Tom's ideas with mine. Tom thinks they lived on this other planet. I don't.

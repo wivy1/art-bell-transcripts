@@ -212,7 +212,13 @@ Well, it keeps going up. I'm talking. I'm giving you a potential, a gradient. A 
 But how big would you have to get before you would have a usable amount of energy that's coming virtually out of the air?
 
 [00:35:04] Caller 4 (Ed):  
-You starve the wire too fast. You get tremendous volt. I said 300 to 400 volts by the time you go up to the ionosphere. But you're only going to draw microamps of current. So what's your net power? Your net power is very, very small.
+You starve the wire too fast. You get tremendous volt. I said 300 to 400 volts
+
+[00:35:12] Art Bell:  
+I heard you.
+
+[00:35:12] Caller 4 (Ed):  
+by the time you go up to the ionosphere. But you're only going to draw microamps of current. So what's your net power? Your net power is very, very small.
 
 [00:35:21] Art Bell:  
 I agree.
@@ -581,13 +587,7 @@ That's right.
 Now, so we've proven the first part, and we don't know about the life raft part. That's
 
 [01:00:41] Michio Kaku:  
-That's right. That's speculation.
-
-[01:00:42] Art Bell:  
-Right.
-
-[01:00:43] Michio Kaku:  
-However, you know, we have the laws of physics, and we do have an understanding of how things will eventually end. For example, the Earth. The Earth will die in fire rather than ice. The Earth will die when the Sun expands and eats up the Earth. Okay, the Sun will basically make the sky go on fire.
+That's right. That's speculation. Right. However, you know, we have the laws of physics, and we do have an understanding of how things will eventually end. For example, the Earth. The Earth will die in fire rather than ice. The Earth will die when the Sun expands and eats up the Earth. Okay, the Sun will basically make the sky go on fire.
 
 [01:01:01] Art Bell:  
 That's our local ending.
@@ -1658,10 +1658,16 @@ Well, the City University of New York is one of the largest systems in the count
 Right.
 
 [02:17:46] Michio Kaku:  
-And I teach at the flagship university, the City College of New York, but the City University of New York has Brooklyn College and Queens College, and a whole bunch of college senior colleges and junior colleges. It's a huge educational system, and it produces you know lots of scholars at both the PhD level and the undergraduate level. But unfortunately, I have to say that I would actually like it if there was some kind of raging debate with controversies and people yelling and screaming at each other about these questions.
+And I teach at the flagship university, the City College of New York, but the City University of New York has Brooklyn College and Queens College, and a whole bunch of college senior colleges and junior colleges. It's a huge educational system, and it produces you know lots of scholars at both the PhD level and the undergraduate level. But unfortunately, I have to say that I would actually like it if there was some kind of raging debate with controversies and people yelling and screaming at each other
+
+[02:18:17] Art Bell:  
+Not.
+
+[02:18:17] Michio Kaku:  
+About these questions.
 
 [02:18:18] Art Bell:  
-Not,
+Not.
 
 [02:18:19] Michio Kaku:  
 But as you know, on most universities, people debate you know Sex in the City and people debate Eminem. And you know, look, I can't force them. The kids would rather debate rap music and the finer points of disco than debate the meaning of life and the whole question of string theory and hyperspace and parallel universes.
@@ -1703,10 +1709,10 @@ No. That's what Congress did. I can't. Wildcard line, you're on the air with Dr.
 Hi. What I wanted to ask you is my concern is the huge secrecy about everything that's happening with this administration and you know words like collateral damage and sort of mincing over sort of things that are happening. I think perhaps the malaise in your students is they're cynical and they're giving up because it's like well they don't tell us anything so what's the point? Because we've got you know we've got the you know BSEs around here we've got which is you know as you know a bio weapon we've got West Nile which is a bio weapon and why would it start in Queens? Because it leaked from the island and I think the rush to Iraq is to cover up the scandals of the corporation and the fixed election and blah blah blah. I mean we're talking about human lives that will be lost ours and others. We have to stop saying collateral damage. We have to stop saying, "Oh well, a few mistakes in the lab." Show us those mistakes, and because I think you know, our population, the population of the world, are grown ups, and we've elected you to represent us, and we need information to make informed choices. And I think people are afraid in government and possibly in science to say, "Ooh, if we show them this, you know, it'll really freak them out." Well, maybe it will, and maybe for good reason, because maybe we are moving too fast. We've got 10 years on this planet. We've got 10 years. Don't you think perhaps science should be focusing on another way of giving us energy that isn't going to be destroying our future for our children?
 
 [02:23:09] Art Bell:  
-All right, well, we'll end it there. That's a good. Oh, yeah,
+All right, well, we'll end it there. That's a good-
 
-[02:23:13] Michio Kaku:  
-You have a lot of interesting things, right?
+[02:23:11] Michio Kaku:  
+Oh, yeah, you have a lot of interesting things, right?
 
 [02:23:14] Art Bell:  
 Yeah.

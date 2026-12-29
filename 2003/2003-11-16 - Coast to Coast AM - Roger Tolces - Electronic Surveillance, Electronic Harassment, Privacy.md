@@ -365,13 +365,25 @@ But the point is, terrorists like birds of a feather, and I guarantee you there 
 Yes,
 
 [00:34:59] Caller 6:  
-And terrorists actually
+And terrorists pouring in-
 
 [00:35:00] Art Bell:  
-They're their hiding places, right? And they're pouring in from both sides and they're shooting our soldiers. That's what's happening. All right,
+Actually, they're their hiding places, is what they are.
+
+[00:35:02] Caller 6:  
+Right, and they're pouring in from both sides.
+
+[00:35:04] Art Bell:  
+And conduits.
+
+[00:35:05] Caller 6:  
+And they're shooting our soldiers.
+
+[00:35:06] Art Bell:  
+That's what's happening, all right.
 
 [00:35:07] Caller 6:  
-We have to topple those two forces. Well, we got to.
+And we have to topple those two. First of all, we got to-
 
 [00:35:09] Art Bell:  
 So then okay wait stop. So your plan would be to widen the war, then, to both Syria and Iran,
@@ -1584,10 +1596,16 @@ Oh.
 And I just recently got in the past week, got a chance to look at it and photograph it with my digital camera.
 
 [01:56:53] Art Bell:  
-Embroidered
+Um-
 
 [01:56:54] Roger Tolces:  
-Embroidered on the back, it says, "We deny we exist." And on the front is a man's profile, a cartoon human being with the top half of his head flipped open, with like a Yagi sticking out.
+Embroidered, embroidered on the back, it says, "We deny we exist."
+
+[01:56:58] Art Bell:  
+Oh.
+
+[01:56:59] Roger Tolces:  
+And on the front is a man's profile, a cartoon human being with the top half of his head flipped open, with like a Yagi sticking out.
 
 [01:57:09] Art Bell:  
 Well, of course, I mean, such thing could be a joke, but I suppose when you connect it with somebody who's actually being harassed, then it's not such a joke.
@@ -2631,7 +2649,7 @@ Okay.
 But however, I may not be back by. I had some portable computers, but right now I'm so overloaded. You better give me at least a week to try to get back to you.
 
 [02:49:54] Art Bell:  
-Well, I think people understand you're going to be overloaded, and I can imagine people rapidly listening. You're just going to get an awful lot to sift through. I want to thank you for being a guest tonight. You've been wonderful.
+Well, I think people understand you're going to be overloaded, and I can imagine people raptly listening. You're just going to get an awful lot to sift through. I want to thank you for being a guest tonight. You've been wonderful.
 
 [02:50:05] Roger Tolces:  
 It's great, Art,

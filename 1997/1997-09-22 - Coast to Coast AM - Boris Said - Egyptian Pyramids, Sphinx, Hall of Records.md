@@ -557,7 +557,25 @@ All right.
 The rest of the pictures are absolutely accurate and depict what's going on. But I thought maybe at this juncture I should tell you why I'm suddenly talking about all this after two years of silence and why the need for secrecy in the first place.
 
 [01:02:42] Art Bell:  
-Well, let's proceed. We'll get to that in a minute. Okay. Let's proceed with your story. I mean, here you were going down this rickety metal ladder into a well.
+Well, let's proceed. We'll get to that in a minute.
+
+[01:02:45] Boris Said:  
+Okay.
+
+[01:02:45] Art Bell:  
+Let's proceed with your story.
+
+[01:02:47] Boris Said:  
+Right.
+
+[01:02:47] Art Bell:  
+I mean, here you were going down this rickety metal ladder into a-
+
+[01:02:49] Boris Said:  
+Right.
+
+[01:02:50] Art Bell:  
+Into a well.
 
 [01:02:51] Boris Said:  
 Yeah. And when we got to the bottom, now this is 1992, in the dark, I had brought a rubber flashlight and a mask with me, and I brushed away some of the muck and slime that was on top of the water, and lo and behold, it was as clear as Perrier under there. And much, I think, to the to my guide's horror, I went in the water.
@@ -962,7 +980,13 @@ Under your auspices.
 Under my under actually under their own auspices at the moment because my situation with Doctor Schor until a week ago was quite muddy, and I wasn't quite sure where we were going to be. But I didn't want this information to die. And while it was summertime in the doldrums in Egypt, these guys, being Egyptian, prowled around over there. They have been up over the king's chamber and have filmed that passageway that was the subject of Dick Hoagland's conversation with you.
 
 [01:34:05] Art Bell:  
-All right. He, by the way, submits the following question, Boris. Dick Hoagland does. Okay. He says, "Describe the video you shot of Hawass's secret tunneling above the king's chamber in the pyramid in November of '96."
+All right. He, by the way, submits the following question, Boris. Dick Hoagland does.
+
+[01:34:10] Boris Said:  
+Okay.
+
+[01:34:10] Art Bell:  
+He says, "Describe the video you shot of Hawass's secret tunneling above the king's chamber in the pyramid in November of '96."
 
 [01:34:21] Boris Said:  
 Okay. I want to qualify this. Richard and I are good friends, and I have never believed that that I've always believed that if that was in fact a secret tunnel, why in the world would they give me permission to drag a film crew up there? As I say, when I asked for permission to go up and film those rooms, nobody said no. It's too dangerous, or no, you can't go, or no, it's off limits. They said, sure. You know, you pay your $700 or whatever it is, and up you go. We, in taking our crew up there, and I have since this has been reshot on Hi8, which is what we're coming to here. But on the first level above the king's chamber, there are four sort of flat chambers. When I say flat, they're about four feet high. They're somewhat larger in area than the king's chamber, and they look more like spaces and baffles in a speaker than they do like chambers, and then the fifth chamber, Lady Campbell's chamber, I believe it's called, is domed, is peaked. It has a peaked roof, and that's where the famous red cartouche is ascribed to, which ascribes the pyramid to Khufu, the famous sort of fake cartouche. In any event, we went up there, and on the first level, running from east to west, let me get this right, a little bit running a little bit south of west, was a new tunnel which was being cut parallel to that chamber. I couldn't imagine for the life of me why they were going parallel to the chamber? Why they didn't just go down the end of the chamber and start there? But in any event, and that tunnel in the three trips I made to those rooms got progressively longer. The stuff they were carving out, the stones and stuff. When we were there in originally in the spring of 1996, they were bagging the refuse, the stone and stuff, and they were storing it in the second chamber. In other words, they were hauling it up a level and storing it in the second chamber, which I thought was bizarre. But anyway, and then apparently recently they've been removing it over the last year. They've progressed to where there is now a 220 wire going up the wall from the king's chamber, from the entrance to the king's chamber, up into this area where they're digging the tunnel.
@@ -1349,7 +1373,22 @@ Good morning, Art. Hello, Mr. Said. This is Kathy in Reno. Sir, your efforts are
 Thank you.
 
 [02:07:00] Caller 3 (Kathy):  
-Alrighty, I have two question comments. Here we go. In understanding the nature of your experience in the pyramid on that rainy night, yes. In essence, you physically bilocated. Okay. Possibly, their access to eternal life was this bilocation process, holding the life energy or soul in the secondary position long enough for the physical body in the pyramid to cease its life function and die. The soul now physically bilocated would no longer be subject to the aging process, theoretically. I think. Okay. My last thing, and thank you, Art, for the time. The process of the pyramids' construction, specifically the method used to transport that many stones of such enormous size, has got to be a method unknown to us because we can't duplicate it.
+Alrighty, I have two question comments. Here we go. In understanding the nature of your experience in the pyramid on that rainy night,
+
+[02:07:10] Boris Said:  
+Yes.
+
+[02:07:10] Caller 3 (Kathy):  
+In essence, you physically bilocated. Okay. Possibly, their access to eternal life was this bilocation process, holding the life energy or soul in the secondary position long enough for the physical body in the pyramid to cease its life function and die. The soul now physically bilocated would no longer be subject to the aging process, theoretically. I think.
+
+[02:07:39] Boris Said:  
+Okay.
+
+[02:07:40] Caller 3 (Kathy):  
+And my last thing, and thank you, Art, for the time. The process of the pyramids' construction, specifically the method used to transport that many stones of such enormous size, has got to be a method unknown to us because-
+
+[02:07:58] Art Bell:  
+Because we can't duplicate it.
 
 [02:08:00] Caller 3 (Kathy):  
 Well, well. Also, during their transport, they would have made. Had they been transported across land, they would have made grooves and roads that would still be visible to us to this day. I would think.
@@ -1745,10 +1784,22 @@ Good morning, sir. I'm fine.
 I got two questions. One referring to the recently discovered Japanese pyramids, recently discovered, and one. Well, I'll just start with the first question, Boris. Do you think when we finally get to Mars and reach the area, the face of Cydonia, we might just discover a city of petrified, semi-extraterrestrial technology and machinery that may be tied directly or indirectly to our pyramids here?
 
 [02:25:18] Boris Said:  
-Well, that's- I certainly wouldn't say no to that. My friend Richard Hoagland believes very strongly in this, and he's put forward some extraordinary material. If you're asking me for a personal belief, yeah, I believe that's going to happen. Okay, doesn't come from some educational background, but my gut instinct is that there's something to what Richard says.
+Well, that's- I certainly wouldn't say no to that. My friend Richard Hoagland believes very strongly in this, and he's put forward some extraordinary material. If you're asking me for a personal belief, yeah, I believe that's going to happen.
+
+[02:25:33] Caller 9:  
+Okay.
+
+[02:25:34] Boris Said:  
+It doesn't come from some educational background, but my gut instinct is that there's something to what Richard says.
 
 [02:25:39] Caller 9:  
-Okay, interesting. And one more: What's with the low-key information distribution on the pyramids just recently discovered off the coast of Japan? Oh yes, if you have any information on that, I'd appreciate it.
+Okay, interesting. And one more: What's with the low-key information distribution on the pyramids just recently discovered off the coast of Japan?
+
+[02:25:49] Art Bell:  
+Oh yes, all right.
+
+[02:25:49] Caller 9:  
+If you have any information on that, I'd appreciate it.
 
 [02:25:51] Art Bell:  
 All right, indeed, off the coast of Japan, actually near Okinawa, the Ryukyu Islands, they have discovered underground pyramids.
@@ -2812,17 +2863,29 @@ Okay, okay, okay. Are you aware of the displacement factor in the Great Pyramid?
 [03:08:47] Art Bell:  
 Displacement.
 
-[03:08:48] Caller 24:  
-I don't know what that means. Okay. Well, when it was first broken into was about 720 A.D. by a Muslim, and he was just so many pyramid inches away from the doorway. And had he been, I think it's 286 pyramid inches to the right of where he broke in, he would have pushed on the right stone and found the door. Now that 286 point some pyramid inches also pertains to the height of the pyramid, the number of days of gestation of a human embryo, and several other things. Okay, and then if you take that, you can go out to Mount Sinai with it. Certain number of that number of miles, and that number of miles in another direction takes you to the Jordan, right where it was crossed by the Israelites. Then you can take the Egyptian current and go right to the Yucatan, basically. There's so much stuff. The boats buried in the pits next to the Great Pyramid actually sailed to this country. The rock that the sarcophagus and the original capstone, which was found in a socket, and is now in a museum in the Museum of Egypt in Cairo in a vault. Were all made of each made of the same of a type of stone that we've done a spectrographic analysis of, that can only be found quarried, and in that spectrographic specific type, in Racine, Wisconsin. All right. This is just a smattering.
+[03:08:48] Boris Said:  
+I don't know what that means.
+
+[03:08:49] Caller 24:  
+Okay. Well, when it was first broken into was about 720 A.D. by a Muslim, and he was just so many pyramid inches away from the doorway. And had he been, I think it's 286 pyramid inches to the right of where he broke in, he would have pushed on the right stone and found the door. Now that 286 point some pyramid inches also pertains to the height of the pyramid, the number of days of gestation of a human embryo, and several other things. Okay, and then if you take that, you can go out to Mount Sinai with it. Certain number of that number of miles, and that number of miles in another direction takes you to the Jordan, right where it was crossed by the Israelites. Then you can take the Egyptian current and go right to the Yucatan, basically. There's so much stuff. The boats buried in the pits next to the Great Pyramid actually sailed to this country. The rock that the sarcophagus and the original capstone, which was found in a socket, and is now in a museum in the Museum of Egypt in Cairo in a vault. Were all made of each made of the same of a type of stone that we've done a spectrographic analysis of, that can only be found quarried, and in that spectrographic specific type, in Racine, Wisconsin.
+
+[03:10:30] Art Bell:  
+All right.
+
+[03:10:30] Caller 24:  
+This is just a smattering.
 
 [03:10:32] Art Bell:  
 You're quite right. This is obviously very complicated.
 
-[03:10:36] Caller 24:  
+[03:10:35] Boris Said:  
 Really?
 
+[03:10:36] Caller 24:  
+Right.
+
 [03:10:36] Art Bell:  
-Right. And so what I would recommend is that you contact Boris Said privately. Boris, again, let's take the opportunity to give your address.
+And so what I would recommend is that you contact Boris Said privately. Boris, again, let's take the opportunity to give your address.
 
 [03:10:46] Boris Said:  
 Okay. And my address is, it's Boris Said, S-A-I-D, and it's 1906 Smugglers Hill, as in two smugglers. And the name of the town is Friday Harbor, F-R-I-D-A-Y, Friday Harbor, Washington, 98250.

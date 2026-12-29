@@ -245,7 +245,7 @@ Yeah, it's you know I've never been one to back down on anything, so you know it
 Well, what the hell? It's only one life, right? One life to live. Might as well live it up. All right. If Steve Bassett is there, Frances,
 
 [00:27:25] Frances Emma Barwood:  
-I'm getting him. He picked up the extension.
+I'm getting him. He picked up the extension. I don't know-
 
 [00:27:27] Stephen Bassett:  
 Yeah, I picked up. Yeah.
@@ -371,7 +371,13 @@ And it's a PO box. It's 86189. That's PO box 86189, Phoenix, Arizona, of course,
 Really?
 
 [00:39:29] Stephen Bassett:  
-Yeah, that's the law, and I think it has to do with being able to make to avoid campaign abuses. I mean, funding abuses. Hopefully, that's not too prying for some people, but that is necessary. Without those four things: name, address, employer, it? Any donations would be returned.
+Yeah, that's the law, and I think it has to do with being able to make to avoid campaign abuses. I mean, funding abuses. Hopefully, that's not too prying for some people, but that is necessary. Without those four things: name, address, employer and occupation,
+
+[00:39:45] Art Bell:  
+Is it-
+
+[00:39:45] Stephen Bassett:  
+Any donations would be returned.
 
 [00:39:46] Art Bell:  
 Yeah, is it legitimate, Stephen, for somebody in the state of Illinois or Mississippi or wherever to support an Arizona candidate?
@@ -970,6 +976,9 @@ All right.
 [01:43:26] Caller 4:  
 Floating around the East Coast.
 
+[01:43:27] Art Bell:  
+Okay.
+
 [01:43:28] Caller 4:  
 Just quickly on year 2000 problem. Clearly, it is mainly mainframes, but those underlie many of their legacy systems that underlie much of the other layers of technology that are in most of the different governmental agencies and large corporations. So it is a very, very serious problem if we make it that far. Getting back to the most important topic that Mr. Celente brings out. Also, a quick comment. Terrific website, Mr. Celente.
 
@@ -1303,8 +1312,20 @@ I know.
 [02:12:19] Caller 8 (Jackie):  
 And they went. There was a huge boom from the northeast end of the city, which is Black Forest, all the way south, in a matter of minutes.
 
-[02:12:30] Art Bell:  
-Huh. I. No. No. I've got a million messages from people in Colorado about these. Yeah.
+[02:12:33] Art Bell:  
+Huh. I-
+
+[02:12:33] Caller 8 (Jackie):  
+There's no, you know-
+
+[02:12:35] Art Bell:  
+I've got a million messages from people in Colorado.
+
+[02:12:39] Caller 8 (Jackie):  
+About these?
+
+[02:12:39] Art Bell:  
+Yeah.
 
 [02:12:40] Caller 8 (Jackie):  
 Yeah. And this is what really ticked me off on it, and I kind of went. Wait a minute. In the local news media, someone from NORAD was quoted as saying they don't track this type of thing. They have no information on it.

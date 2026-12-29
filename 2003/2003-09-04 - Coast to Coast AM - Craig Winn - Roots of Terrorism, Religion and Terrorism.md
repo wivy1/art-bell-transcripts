@@ -503,7 +503,13 @@ All of that I could understand. In other words, that would be for somebody with 
 Okay, 10 days of meeting with all of these politicos. I had a singular agenda. I wanted to ask the terrorists themselves why they were killing us. And after 10 days of meeting with these people, they finally acquiesced to arranging a series of meetings, and the
 
 [00:57:02] Art Bell:  
-And well now how is it somebody for example from the Knesset or would it be the Palestinian Authority more likely? Palestinian Authority. Oh, okay.
+And well now how is it somebody for example from the Knesset or would it be the Palestinian Authority more likely?
+
+[00:57:06] Craig Winn:  
+Palestinian Authority.
+
+[00:57:08] Art Bell:  
+Oh, okay. So-
 
 [00:57:09] Craig Winn:  
 Palestinian Authority, and but it had to be done in conjunction with the Israeli Mossad knowing about it, or there was no way to arrange the meetings. So

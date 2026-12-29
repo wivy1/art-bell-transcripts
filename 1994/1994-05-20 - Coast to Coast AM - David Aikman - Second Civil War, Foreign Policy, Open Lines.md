@@ -113,7 +113,13 @@ So that's hanging, and then of course there's Haiti. I believe at midnight tonig
 Right,
 
 [00:08:39] Art Bell:  
-Will descend on Haiti, allowing only food, medicine, and that's it. Right. In.
+Will descend on Haiti, allowing only food, medicine, and that's it.
+
+[00:08:42] David Aikman:  
+Right.
+
+[00:08:42] Art Bell:  
+In.
 
 [00:08:43] David Aikman:  
 Yes.
@@ -1057,7 +1063,16 @@ So you tend to want Big Brother to come and keep the streets clean, and you don'
 I guess when we get enough of those and a government willing to listen, and we have one right now, there is this inevitable clash that's coming, David. And I hate to say that your fictional book will come true, but a lot of us feel it's getting closer and closer and closer. And I it saddens me because maybe we had to talk a little bit about civil war, David. If you look around the world at all the civil wars that have occurred, it's a real crapshoot, and the odds aren't very good that you will come out on the other side with anything that you recognize as what you once loved,
 
 [01:15:46] David Aikman:  
-Right? Well, that's true. I mean, I think the United States has been the most successful experiment ever, historically, of bringing people together from a huge variety of different cultural and ethnic backgrounds, and persuading them that certain principles of coexistence work better for them and for everybody else, and should be adhered to. But what is often forgotten is that there was a cultural and spiritual underpinning to that consensus that that underlay the Declaration of Independence and the Constitution, which some people don't like to use the terms, but it's Judeo-Christian.
+Right.
+
+[01:15:47] David Aikman:  
+Well, that's true.
+
+[01:15:47] Art Bell:  
+So-
+
+[01:15:48] David Aikman:  
+I mean, I think the United States has been the most successful experiment ever, historically, of bringing people together from a huge variety of different cultural and ethnic backgrounds, and persuading them that certain principles of coexistence work better for them and for everybody else, and should be adhered to. But what is often forgotten is that there was a cultural and spiritual underpinning to that consensus that that underlay the Declaration of Independence and the Constitution, which some people don't like to use the terms, but it's Judeo-Christian.
 
 [01:16:28] Art Bell:  
 That's right,
@@ -1128,7 +1143,13 @@ A lot of people, like myself, have made some preparations in case something was 
 And I have a friend tomorrow. As a matter of fact, we're going to go out and buy a couple AR-15s. So it doesn't matter if it's really going to happen or not. If the general or if the population perceives it as going to happen, then it might as well. And people around here are scared. And I don't believe that the federal government has any clue as to how scared and how proactive a lot of these people are going to be.
 
 [01:19:06] Art Bell:  
-All right, thank you. There you have it from back east Kentucky. Even in Kentucky, David. Right. You know, how would you advise people? I mean, are you thinking something might come down? Would you say people ought to get ready, stock up on food, begin to get independent, or what do you think?
+All right, thank you. There you have it from back east Kentucky. Even in Kentucky, David.
+
+[01:19:11] David Aikman:  
+Right.
+
+[01:19:13] Art Bell:  
+You know, how would you advise people? I mean, are you thinking something might come down? Would you say people ought to get ready, stock up on food, begin to get independent, or what do you think?
 
 [01:19:23] David Aikman:  
 Well, I don't think we are on the brink of any violent activity. I mean, a real breakdown. I mean, that could happen as my novel predicts under certain circumstances. I think there's nothing wrong with getting ready as long as, in so doing, you don't cause a state of panic and alarm, which leads to the very situation you're preparing against.
@@ -1307,9 +1328,15 @@ Yes. You talk a lot about the third world order. What we really fail to realize 
 Do you mean the new world order?
 
 [01:29:19] Caller 17:  
-Yeah, yeah. I'm sorry. Okay. Nervous first time. A new world order. Who really profits from this? From the new world order, isn't it the large corporations and the multinationals?
+Yeah, yeah. I'm sorry.
 
-[01:29:26] David Aikman:  
+[01:29:20] Art Bell:  
+Okay.
+
+[01:29:20] Caller 17:  
+A little nervous, first time. A new world order. Who really profits from this? From the new world order, isn't it the large corporations and the multinationals?
+
+[01:29:29] David Aikman:  
 Well, it depends what kind of new world order it is. Yes, if it were a new world order in which you had a sort of tightly controlled multinational economic system with some major corporations, transnationals, basically with a monopoly, they would indeed gain by it. I was never much of a fan of the original concept, which I think wasn't really thought through at all. And of course, we all saw it collapse very quickly after the Soviet Union passed away.
 
 [01:30:05] Art Bell:  
@@ -1443,10 +1470,22 @@ As for what was the second question, the oh, the Babylon.
 Yes, the rebuilding of Babylon.
 
 [01:36:35] David Aikman:  
-Right. Yes, that's certainly true. Saddam Hussein has pictured himself literally as a sort of Nebuchadnezzar as not quite a reincarnation, but somebody as a linear descendant of the great Babylonian kings who, as you remember, fought against the ancient Egyptians and indeed the Israelites. So he has a historical sense that, which I think we'd better describe as a megalomania that has extended to rebuilding Babylon, not on a separate site like a Disney World, but actually on the original site, which of course archaeologists are not very happy with.
+Right. Yes, that's certainly true. Saddam Hussein has pictured himself literally as a sort of Nebuchadnezzar as not quite a reincarnation, but somebody as a linear descendant of the great Babylonian kings who, as you remember, fought against the ancient Egyptians and indeed the Israelites. So he has a historical sense that, which I think we'd better describe as a megalomania that has extended to rebuilding Babylon, not on a separate site like a Disney World, but actually on the original site,
+
+[01:37:15] Art Bell:  
+Incredible.
+
+[01:37:15] David Aikman:  
+which of course archaeologists are not very happy with.
 
 [01:37:18] Art Bell:  
-Absolutely incredible. Yeah. All right. On the toll-free line, you're on the air with David Aikman. Good morning.
+Absolutely incredible.
+
+[01:37:20] David Aikman:  
+Yep.
+
+[01:37:20] Art Bell:  
+All right. On the toll-free line, you're on the air with David Aikman. Good morning.
 
 [01:37:24] Caller 20:  
 Good morning.
@@ -1992,7 +2031,19 @@ Right.
 Well, I sense it, and I you know I think I would probably feel the same thing too. First of all, I don't think the legislatures are always deaf, and I know a number of cases where particular members of Congress have been very specifically swayed in their votes on important issues by the volume of mail and telephone calls. So you know, don't get frustrated. Keep it up. It does work. It doesn't work exactly as you want on all issues, but that's just the imperfection of democracy. I think.
 
 [02:04:51] Art Bell:  
-Well, an example would be the pay raise. The talk stations across the country talked it up. Right. They retreated quickly.
+Well, an example would be the pay raise.
+
+[02:04:54] David Aikman:  
+Right.
+
+[02:04:55] Art Bell:  
+The talk stations across the country talked it up.
+
+[02:04:59] David Aikman:  
+Right.
+
+[02:05:00] Art Bell:  
+They retreated quickly.
 
 [02:05:01] David Aikman:  
 Yeah.
@@ -2527,10 +2578,16 @@ Well, that's one thing about TV. But the gentleman was talking about Hollywood, 
 Well, all of the media, Hollywood, and what's produced, you know, for the silver screen, and eventually gets on television anyway.
 
 [02:38:56] Caller 35 (Devon):  
-But how would you go about do you know censoring movies? I mean, it. I don't know. It seems a little
+But how would you go about do you know censoring movies? I mean, it. I don't know. It seems a little weird to me, because-
 
 [02:39:01] Art Bell:  
-No, no, no, no, no. No, I wouldn't censor movies. Okay. I would simply remove it during certain time periods.
+No, no, no, no, no. No, I wouldn't censor movies.
+
+[02:39:03] Caller 35 (Devon):  
+Okay.
+
+[02:39:04] Art Bell:  
+I would simply remove it during certain time periods.
 
 [02:39:08] Caller 35 (Devon):  
 So you wouldn't filter out what's seen in the theaters.
@@ -2559,10 +2616,16 @@ Yeah. No. Just the boob tube.
 [02:39:20] Caller 35 (Devon):  
 Oh, good. Because I, you know, I'm always hearing you say, you know, when you're talking about gun control and whatnot, saying, you know, they're trying to get rid of the Second Amendment, and you know, what's next? Are they going to get rid of the First Amendment? And I was really concerned that that you know that's what you were you know kind of indirectly you know going for there, because you know I think a lot of times people are really I hear a lot of people call your show and saying you know we need to filter out the bad stuff in movies, and you know, I think a lot of these people are condemning what they don't understand. You know, there's a lot of you know sometimes when violence is used in films, it's used in an ironic manner.
 
-You know, like Martin Scorsese has come under fire for this. You know, lots of times. I mean, yeah, his movies are kind of violent, but he uses it in an ironic manner. I mean, you always in his films see you know the effect that this violence wreaks.
+You know, like Martin Scorsese has come under fire for this. You know, lots of times. I mean, yeah, his movies are kind of violent, but he uses it in an ironic manner. I mean, you always in his films see you know the effect that this violence wreaks on-
 
 [02:40:08] Art Bell:  
-All right, put another way. Okay. I think adults and children are different cases. All right.
+All right, put another way.
+
+[02:40:10] Caller 35 (Devon):  
+Okay.
+
+[02:40:10] Art Bell:  
+I think adults and children are different cases. All right.
 
 [02:40:15] Caller 35 (Devon):  
 This is true.

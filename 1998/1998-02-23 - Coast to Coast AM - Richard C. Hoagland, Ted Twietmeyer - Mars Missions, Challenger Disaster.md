@@ -893,10 +893,16 @@ Yes,
 There is a very, very popular TV evangelist who, not many years ago, suggested publicly on television that believers
 
 [00:56:31] Richard C. Hoagland:  
-Should be stoned.
+That people who believe in this should be stoned. Yep, I know.
 
 [00:56:32] Art Bell:  
-Believers in UFOs should be stoned. You know who we're talking? Stoned to death. Now,
+Believers in UFOs should be stoned.
+
+[00:56:34] Richard C. Hoagland:  
+I know who we're talking about.
+
+[00:56:35] Art Bell:  
+Stoned to death. Now,
 
 [00:56:36] Richard C. Hoagland:  
 I was on his show.

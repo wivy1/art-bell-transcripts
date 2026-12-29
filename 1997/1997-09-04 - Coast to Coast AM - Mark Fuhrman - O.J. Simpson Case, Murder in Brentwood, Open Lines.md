@@ -653,7 +653,13 @@ If you had a partner, and I'm, I think I'm pulling this out of an old. You're ge
 No winner here, I can tell.
 
 [01:17:30] Art Bell:  
-Well, no, out of an old Hill Street Blues piece. Okay. If you had a partner and your partner ran down a kind of a dark alley after a suspect turned around, your partner thought he had a gun, thought he saw a gun, pulled and fired and killed the suspect.
+Well, no, out of an old Hill Street Blues piece.
+
+[01:17:33] Mark Fuhrman:  
+Okay.
+
+[01:17:34] Art Bell:  
+If you had a partner and your partner ran down a kind of a dark alley after a suspect. Suspect turned around, your partner thought he had a gun, thought he saw a gun, pulled and fired and killed the suspect.
 
 [01:17:50] Mark Fuhrman:  
 Mm-hmm.
@@ -1370,7 +1376,13 @@ My information is that there are law enforcement officers that are members of th
 That was White Anglo-Saxon Protestant, sir.
 
 [02:29:09] Caller 6 (Michael):  
-Well, no, that's the normal acronym, White Anglo-Saxon Protestant. Yes. Yes. But this organization is also called WASP. Okay, and so Anglo-Saxon police.
+Well, no, that's the normal acronym, White Anglo-Saxon Protestant.
+
+[02:29:11] Art Bell:  
+Yes. Yes.
+
+[02:29:13] Caller 6 (Michael):  
+But this organization is also called WASP. Okay, and so Anglo-Saxon police.
 
 [02:29:18] Art Bell:  
 And your question was, did he comment what?
@@ -2150,10 +2162,10 @@ Well, we've done it, yeah. I know we've got a big audience, so I have learned th
 Monroe, Louisiana.
 
 [03:39:25] Art Bell:  
-Monroe,
+Monroe.
 
 [03:39:25] Caller 13:  
-Forty talk radio. Depend on it.
+Fourteen forty talk radio. Depend on it.
 
 [03:39:27] Art Bell:  
 I once lived in Monroe.
@@ -2165,16 +2177,28 @@ Oh, you did.
 Oh yeah. I worked for KNOE.
 
 [03:39:34] Caller 13:  
-Okay. Okay. I don't
+Okay. Okay.
 
 [03:39:34] Art Bell:  
-I don't know if there's still KNOE down there.
+I don't know if there's still KNOE down there or not.
 
 [03:39:36] Caller 13:  
-Well, they have a big TV station, and they also have a little country station on the AM dial. And they have a well.
+Well, they have a big TV station, and they also have a little country station on the AM dial. And they have a-
 
 [03:39:44] Art Bell:  
-It used to be okay. It used to be a rock and roll station. Okay, so that's on the FM side. Well, no, well, no, it was AM then. Okay. This is a long time ago, my friend.
+Well, it used to be, okay, it used to be a rock and roll station, KNOE.
+
+[03:39:46] Caller 13:  
+Okay, well, that's on the FM side.
+
+[03:39:48] Art Bell:  
+Well, no, well, no, it was AM then.
+
+[03:39:50] Caller 13:  
+Okay.
+
+[03:39:50] Art Bell:  
+This was a long time ago, my friend.
 
 [03:39:52] Caller 13:  
 Okay.

@@ -128,10 +128,7 @@ Well, yeah, that's where I was going. Why there is this sudden dramatic increase
 Mm-hmm.
 
 [00:11:27] Art Bell:  
-Never forget Pamela. And we've covered a lot of the same things. Just really no limits. Anything bizarre and interesting and strange.
-
-[00:11:36] Art Bell:  
-But the public has suddenly, I don't know, they have a giant hunger for all of this. Why do you think? What's going on?
+Never forget Pamela. And we've covered a lot of the same things. Just really no limits. Anything bizarre and interesting and strange. But the public has suddenly, I don't know, they have a giant hunger for all of this. Why do you think? What's going on?
 
 [00:11:44] Jim Forbes:  
 I think we're breaking the mold of what is. I mean, a lot of what is on television and radio right now has become white noise. Yeah, it's people recycling, recirculating the same old stuff, trying to tell it in a somewhat different style. What your show and ours are doing is touching into the imagination, and everyone's got one. And the more you touch into it and touch base with it, you know, everybody takes from it what they will. And I think that's pretty exciting stuff. You know, I think one of the most exciting stories right now. I think so much of this, as you were starting to say, is is it's not just paranormal. Paranormal is an element of it.
@@ -385,10 +382,7 @@ It's exactly what I do. And I think it's right, and I think the reason that it i
 I just keep falling back on imagination. What we are trying to do is spark the imagination, think of the possibilities, and consider them. And if you recall, when we spoke in the story we did on you, I said, "Art, what you love to do is stir the pot."
 
 [00:35:37] Art Bell:  
-Yep.
-
-[00:35:38] Art Bell:  
-I said, "That's right. I should have a great big stick."
+Yep. I said, "That's right. I should have a great big stick."
 
 [00:35:40] Jim Forbes:  
 That's it, and that's the point. I mean, there's a responsible way to do it, and an irresponsible way to do it. And what you're doing is a tremendous service in giving a forum to for people who are otherwise unheard to speak their mind. Now, the day that we were there doing the story, you had Scott Mandelker on.
@@ -1199,8 +1193,11 @@ No, it's funny you should say that because had I dis-I was in the throes of tryi
 [01:25:32] Jim Forbes:  
 Well, and also, you know, based on our history, I'd be extremely disappointed if I hadn't gotten the exclusive.
 
-[01:25:41] Jim Forbes:  
-Well, it's a cold business, Art.
+[01:25:41] Art Bell:  
+Well, first-
+
+[01:25:42] Jim Forbes:  
+It's a cold business, Art.
 
 [01:25:43] Art Bell:  
 It is a cold business, Jim. You're right. First-time caller line. You're on the air with Jim Forbes.
@@ -2015,10 +2012,7 @@ You know, I was so angry at the end. I was rooting for the kid to lose his grip 
 Well, how you just how far away were they from Ground Zero for him to walk there in, what, half an hour?
 
 [02:08:06] Art Bell:  
-I know it.
-
-[02:08:07] Art Bell:  
-I the I
+I know it. I, I, the- I-
 
 [02:08:09] Caller 19:  
 Uh huh uh huh.
@@ -2258,7 +2252,19 @@ Okay.
 How you feeling? Feeling better?
 
 [02:15:56] Art Bell:  
-Lousy, Mitch. Still? Now that you ask, yes, I'm sick as hell. I'm. What's on your mind?
+Lousy, Mitch.
+
+[02:15:57] Caller 23 (Mitch):  
+Still?
+
+[02:15:57] Art Bell:  
+Now that you ask, yes, I'm sick as hell.
+
+[02:15:59] Caller 23 (Mitch):  
+I'm sorry.
+
+[02:15:59] Art Bell:  
+What's on your mind?
 
 [02:16:00] Caller 23 (Mitch):  
 Sorry to hear that. Well, I was. It was a good, good rerun show you had with Al Bielek.
@@ -2633,10 +2639,7 @@ Carson, California, Art. How you doing?
 I'm sick.
 
 [02:34:49] Caller 30:  
-Yeah, I understand that.
-
-[02:34:51] Caller 30:  
-Well,
+Yeah, I understand that. Well,
 
 [02:34:51] Art Bell:  
 That's the answer. Everybody's going to ask me this morning, "How am I doing?" That's the answer they're going to get. I'm sick.
@@ -2645,10 +2648,10 @@ That's the answer. Everybody's going to ask me this morning, "How am I doing?" T
 Well, look at this, Art. There's one good thing about it.
 
 [02:34:58] Art Bell:  
-Watch.
+What?
 
 [02:34:58] Caller 30:  
-You always want to be close to alien life forms. So for the past several days, you've probably had trillions and trillions of small little strands of nucleic acid wriggling and swimming throughout your body, burrowing into every cell of your body and multiplying rapidly.
+You've always wanted to be close to alien life forms. So for the past several days, you've probably had trillions and trillions of small little strands of nucleic acid wriggling and swimming throughout your body, burrowing into every cell of your body and multiplying rapidly.
 
 [02:35:13] Art Bell:  
 Stick it in your ear. So what's on your mind?
@@ -3011,7 +3014,10 @@ No, a comet passed through the asteroid belt and perturbed the orbits of some as
 No, I thought I saw it hit one.
 
 [02:54:06] Art Bell:  
-No, that was before.
+No.
+
+[02:54:06] Caller 37:  
+Or maybe that was before.
 
 [02:54:08] Art Bell:  
 No, no, it didn't hit one. But a comet would have a gravitational field, and it- And so it would perturb the orbit, change the orbit just a little bit.

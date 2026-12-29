@@ -696,7 +696,13 @@ So there is nothing that we know of that would rule out the possibility of micro
 I think that's technically correct. I think that you know you can make an argument for microbial life even still being there, although we don't have any evidence for it underground today. Large life forms it's a harder, much harder argument to make because it all we have is our own experience here on the Earth, where it took so long as 60 to 80% of the history of our planet for life to get macroscopic like that, to get big and start to swim and walk around. And you know, we there's not good evidence, Art, that Mars was Earth-like for that long. So, if life followed the same track as the Earth, and it's very hard to argue for big, macroscopic, swimming, walking life forms on Mars. Now, if it followed its own completely different Martian track for some long or short period of time, and it could have led to that, then you know, so be it. But that's speculation that we don't have any data for, and we are, you know, all of us who think about life elsewhere in the solar system, elsewhere in the universe, are working from one data point: the planet we live on. You know, how typical is that? It's a big unknown.
 
 [01:19:24] Art Bell:  
-Boy, it sure is. What is your best guess, Professor? When you look into the sky, as we all do from time to time, and contemplate the number of stars we see. And now, of course, we're learning that there are planets around many, if not perhaps the majority, of those stars. Certainly, many of them. The likelihood of life out there somewhere, even large life, mathematically, has to be pretty high, doesn't it?
+Boy, it sure is.
+
+[01:19:25] Jim Bell:  
+Mm-hmm.
+
+[01:19:26] Art Bell:  
+What is your best guess, Professor? When you look into the sky, as we all do from time to time, and contemplate the number of stars we see. And now, of course, we're learning that there are planets around many, if not perhaps the majority, of those stars. Certainly, many of them. The likelihood of life out there somewhere, even large life, mathematically, has to be pretty high, doesn't it?
 
 [01:19:50] Jim Bell:  
 I would agree with that. I'm sort of, I guess you could call it the, you know, the Carl Sagan school of life in the cosmos. Just you win by the numbers alone. The many billions and billions just add up in your favor. I think the big debate, the big argument that we're having now is is it simple bacterial life forms or is it large complex life?
@@ -1442,7 +1448,19 @@ Well, that's because these things really are there. These, you know, millions of
 Well, what I'd really like, you know, somebody should get Steve a video camera here because he's seen four of these things. He should just carry a camera around with him and take a movie of the thing. You know, what it comes down to is just taking people at their word. And I, you know, I, you seem like a trustworthy guy, Art. You've got a great radio show. You talk to great people all the time. You're a reasonable person, and I want to believe you. But I also want to see a picture or a movie or some piece of evidence that's not just I saw this and you have to believe me. You see, that's where the line is for me, for a skeptical person like me.
 
 [02:38:28] Art Bell:  
-I'm even a skeptical person. There's no question about what I saw, Professor. None whatsoever. None. But what that was, of course, I'm skeptical about that. It could have been one of ours, although I sincerely doubt it. Well, listen, it has been an absolute pleasure having you here. I didn't know that you had a book out, Postcards from Mars, and you say it contains how many photographs?
+I'm even a skeptical person. There's no question about what I saw, Professor. None whatsoever.
+
+[02:38:33] Jim Bell:  
+Yeah.
+
+[02:38:33] Art Bell:  
+None. But what that was, of course, I'm, I'm skeptical about that.
+
+[02:38:39] Jim Bell:  
+Sure.
+
+[02:38:39] Art Bell:  
+It could have been one of ours, although I sincerely doubt it. Well, listen, it has been an absolute pleasure having you here. I didn't know that you had a book out, Postcards from Mars, and you say it contains how many photographs?
 
 [02:38:52] Jim Bell:  
 It contains about 150 photos, including some large four-foot-wide pullouts, panoramas and a whole bunch of stories about the rover missions, what they've done, some of the people involved. Just hundreds and hundreds of people from around the world have brought these images to us and keep the rovers going every day. So you can actually just if you Google Postcards from Mars, if you go and do an internet search on Mars rovers or Pancam, you'll find a huge number of sites on the internet where you can get at the pictures and follow along the mission yourself.

@@ -109,10 +109,10 @@ Daytona Beach. And which of my four categories would you like to address?
 I have a really weird addiction.
 
 [00:16:05] Art Bell:  
-Okay.
+Okay. How-
 
 [00:16:07] Caller 2 (Joey):  
-How? In the past, I've had a problem with drugs and alcohol, but I gave all of that up. And it really kind of occurred to me that I have a very strange addiction to anything that has to do with post-apocalypse.
+All right. In the past, I've had a problem with drugs and alcohol, but I gave all of that up. And it really kind of occurred to me that I have a very strange addiction to anything that has to do with post-apocalypse.
 
 [00:16:23] Art Bell:  
 Well, then you must be a movie fanatic because man, they sure make a lot of movies about it, don't they?
@@ -1195,7 +1195,13 @@ Right. Unless, well, when it's printed, you know,
 Generally
 
 [01:01:08] Caller 11 (Michelle):  
-Old-fashioned vertically way. Yeah. If it's printed in the sort of the Western way, it won't be. But.
+Old-fashioned vertically way.
+
+[01:01:10] Art Bell:  
+Yeah.
+
+[01:01:11] Caller 11 (Michelle):  
+If it's printed in the sort of the Western way, it won't be. But.
 
 [01:01:15] Art Bell:  
 Well, you mean if it's in kanji?
@@ -1279,10 +1285,13 @@ It's a pleasure to talk to you, first-time caller, and it's an honor to talk wit
 Thank you so very much, and take care. Yes, ham radio is even in this modern day and age of iPhones. I've got one; wouldn't be without it. But it's not the same as ham radio. I mean, you can sit down after you get your license. Yes, you have to study a little bit, but you can sit down at a table with a radio and with an antenna outside, and you can talk to people all around the world who have an interest now similar to yours. It is a very, very exciting hobby. So, I can't stress strongly enough: look into it. Really, look into it. Let's go to, I guess, Virginia. Hello.
 
 [01:05:28] Caller 13 (Plasmon Polariton):  
-Hi, Art. This is Plasmon. I'd like to give a shout out to Debbie, the Wise Owl, and the rest of the gang at Midnight Fans Group.
+Hi, Art. This is Plasmon. I'd like to give a shout out to Debbie, the Wise Owl, and the rest of the gang at Midnight Fans
 
 [01:05:34] Art Bell:  
 Way to go.
+
+[01:05:35] Caller 13 (Plasmon Polariton):  
+Group.
 
 [01:05:36] Art Bell:  
 Way to go.
@@ -2490,10 +2499,10 @@ All right. Let me stop you since you have said we have proof. What proof? What i
 How many documents from NASA has been redacted? A guy that NASA tried to pay to write a book, proving they went to the moon, actually gave the advance back because NASA wouldn't give him the evidence to prove that we went to the moon or what they showed us we went to the moon.
 
 [01:56:44] Art Bell:  
-But again,
+Yeah, but again,
 
 [01:56:45] Caller 27 (Bill):  
-Good proof.
+That's good proof.
 
 [01:56:47] Art Bell:  
 Pardon?
@@ -3044,7 +3053,7 @@ Oh my God, it's you! It's you, isn't it?
 No, it is not I.
 
 [02:17:25] Art Bell:  
-Hello, you're on the air. Okay, that's not going to work. Hello, you're on the air.
+All right. Hello, you're on the air. Okay, that's not going to work. Hello, you're on the air.
 
 [02:17:38] Caller 46:  
 The X-Files, I still want to believe.

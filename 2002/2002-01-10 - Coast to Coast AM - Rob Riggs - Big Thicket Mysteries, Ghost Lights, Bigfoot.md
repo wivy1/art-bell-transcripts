@@ -2063,7 +2063,16 @@ Right.
 Oh, that's-
 
 [01:44:19] Caller 5:  
-And I have I haven't heard of any other sightings of creatures or anything like that. But this light has been known to move, and when I thought it seemed pretty stationary, right. It was changing colors and stuff.
+And I have I haven't heard of any other sightings of creatures or anything like that. But this light has been known to move, and when I thought it seemed pretty stationary.
+
+[01:44:31] Rob Riggs:  
+Right.
+
+[01:44:31] Caller 5:  
+But, um, it was changing colors and stuff.
+
+[01:44:34] Rob Riggs:  
+Mm-hmm.
 
 [01:44:34] Art Bell:  
 Oh, that's. But the fact that it occurred on something straight like a railroad track, that's absolutely fascinating.
@@ -2259,14 +2268,32 @@ Yeah,
 [01:53:35] Rob Riggs:  
 I've never heard of Bigfoot doing that.
 
+[01:53:37] Art Bell:  
+Huh.
+
+[01:53:38] Rob Riggs:  
+Yeah.
+
 [01:53:39] Art Bell:  
+Um-
+
+[01:53:39] Rob Riggs:  
 Of course, there are not any stones down in Big Thicket.
 
+[01:53:42] Art Bell:  
+I, I n-
+
 [01:53:42] Rob Riggs:  
-I know. It's all swamp.
+All swamp.
 
 [01:53:43] Art Bell:  
-Yeah, that's true. Yeah. There are where I'm talking about, and I wish I could say more, but it's under investigation. Wildcard line, you're on the air with Rob Riggs. Hi.
+Yeah, that's true. Um-
+
+[01:53:44] Rob Riggs:  
+Yeah.
+
+[01:53:45] Art Bell:  
+There are where I'm talking about, and I wish I could say more, but it's under investigation. Wildcard line, you're on the air with Rob Riggs. Hi.
 
 [01:53:54] Caller 8:  
 Hi.

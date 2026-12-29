@@ -232,7 +232,19 @@ It's a whopper. It's a whopper, doctor, because my understanding, and it's a ver
 Right.
 
 [00:48:28] Art Bell:  
-And there have just been a there's been a series of quakes going on in the Pacific that's unbelievable. Right. And now and now and isn't that tied, Doctor, possibly, to volcanic activity or the predictions of volcanic activity and all this swarming of earthquakes that's going on in the Mammoth area? Couldn't all that be tied geologically in some way together?
+And there have just been a there's been a series of quakes going on in the Pacific that's unbelievable.
+
+[00:48:36] Nicholas J. Begich:  
+Right.
+
+[00:48:36] Art Bell:  
+And, and now-
+
+[00:48:37] Nicholas J. Begich:  
+And this is, you know-
+
+[00:48:37] Art Bell:  
+And now, and, and isn't that tied, Doctor, possibly, to volcanic activity or the predictions of volcanic activity and all this swarming of earthquakes that's going on in the Mammoth area? Couldn't all that be tied geologically in some way together?
 
 [00:48:52] Nicholas J. Begich:  
 Sure, because of the plate tectonics and the whole idea of plate movement, you know, can create you know one one thing happening on one end of the planet is you know sort of triggers a chain of events on the other. In fact, if you look at the way these things happen, you know, you generally you see it happen. And one place releases energy, and then that releases strains and other energies and other parts of the same plate or joining plates. And you see this sort of rim around the Pacific that just sort of goes through these sporadic jolts all the way around. So you know it makes perfect sense in terms of plate tectonics. And this is you know again it's energy being released. And here we are in Alaska about to pump in unprecedented amounts of energy into an already perturbed or disturbed system. And that's certainly a concern of ours. Another interesting point that came out in the HAARP research is that during the Great Alaskan earthquake of 1964, they actually recorded an ionospheric disturbance created by that Earth movement.
@@ -863,11 +875,17 @@ So, Doctor, if I could, let me return to an earlier point with regard to the Gul
 [02:16:21] Nicholas J. Begich:  
 Not that I'm aware of. And this, you know, I think the biological issues are like half the story because one of the other ways that you could utilize a radiofrequency weapon, as an example, would be to deliberately put into an environment either by delivery through or through the ordinance that you're dropping, or perhaps even the heavy metals or trace elements that the ordinance itself has in it, and any of that that would be taken into the system, the biological system, the human beings in the battlefield, and then to bombard the battlefield with radiofrequency weapons to enhance the effects of those elements would be another way to deliver it. Or if you looked at a chemical agent delivered in such minute amounts that it was very, very difficult to detect, like what we heard about in the Gulf War, where it was detected just in these real strange sporadic areas. But if you can get just some of that into each of those people and then hit them with the right resonating frequency, then you might create an amplification effect that indeed would manifest itself as a serious illness or disorder or disease that would be unexplainable. Which is exactly the kind of circumstances we have. So whether or not they were purely just biological or chemical agents, or whether or not they were enhanced in their effect by radio frequency. I think is most likely the case because just the whole nature of how all of that is unfolding, and I think time will tell you know whether we're right in that assertion or not. But it would be interesting to see the military brought to task as to what kind of new weapons technologies were tried because they did announce going into Somalia, Bosnia, and I believe in Desert Storm as well that they were going to take in a number of non-lethal weapons. And I know in the case of Somalia and Bosnia, they haven't fully disclosed what all those might be. And whenever the military is pinned down on radio frequency and microwave weapons, the general response is sorry, can't talk about as classified,
 
-[02:18:17] Caller 5:  
+[02:18:17] Art Bell:  
 Yes.
 
 [02:18:17] Nicholas J. Begich:  
-Except on this last Sunday 60 Minutes segment where those very weapon systems came up. Yes, they did. And the one and there were two people talking, and the one person and the military says to the other one, "You are going to get in trouble for saying that."
+Except on this last Sunday 60 Minutes segment where those very weapon systems came up.
+
+[02:18:23] Art Bell:  
+Yes, they did.
+
+[02:18:23] Nicholas J. Begich:  
+And the one- and there were two people talking, and the one person and the military says to the other one, "You are going to get in trouble for saying that."
 
 [02:18:31] Art Bell:  
 "You are going to get in trouble for saying that." Yep, yep, yep, yep.
@@ -966,7 +984,13 @@ I was wondering, you mentioned Nikola Tesla's idea of free energy transmission.
 Yes.
 
 [02:24:37] Caller 8:  
-Over an open air medium. Yes. My question is, this technology seems more useful as an electromagnetic propulsion system. If these large amounts of energy can be built up by a domino effect of magnetic resonance buildup, I was wondering if this could be a possible application, this technology.
+Over an open air medium.
+
+[02:24:39] Art Bell:  
+Yes.
+
+[02:24:39] Caller 8:  
+My question is, this technology seems more useful as an electromagnetic propulsion system. If these large amounts of energy can be built up by a domino effect of magnetic resonance buildup, I was wondering if this could be a possible application, this technology.
 
 [02:24:52] Art Bell:  
 All right,
@@ -1062,10 +1086,10 @@ I wouldn't surprise me.
 He lives in New England. Is that correct?
 
 [02:31:42] Art Bell:  
-That is correct. Yes. Yes.
+That is correct. Yes. And-
 
 [02:31:43] Nicholas J. Begich:  
-In fact, I know I met him.
+Yes, I, I- in fact, I know I met him.
 
 [02:31:45] Art Bell:  
 He has a device that he says passes current, and he recommends it be done through the ankles or at the ankles. Maybe you're familiar with this. In alternating polarities, through the ankle and through the major arteries that pass through the ankle and through the blood, which he claims can neutralize viruses, perhaps even the AIDS virus, and that would be one application of the kind of thing that you were talking about earlier when you were talking about the positive effects. I would think could such a thing, doctor, be possible?
@@ -1224,10 +1248,22 @@ Well, it's getting late, yeah.
 So, for the answer to my question, could you hold me on the line so I could hear?
 
 [02:42:05] Art Bell:  
-Yes, go ahead. Ask it.
+Yes, go ahead.
+
+[02:42:06] Caller 14 (Elijah):  
+Thank you.
+
+[02:42:06] Art Bell:  
+Ask it.
 
 [02:42:08] Caller 14 (Elijah):  
-Nick. Yeah. I'm not very familiar with this, but I have heard of studies regarding birds thought to have an extended perception of the electromagnetic spectrum when compared to our own, and speculating that they use the Earth's magnetic field to allow navigation of their seasonal migrations.
+Nick.
+
+[02:42:09] Nicholas J. Begich:  
+Yeah.
+
+[02:42:09] Caller 14 (Elijah):  
+I'm not very familiar with this, but I have heard of studies regarding birds thought to have an extended perception of the electromagnetic spectrum when compared to our own, and speculating that they use the Earth's magnetic field to allow navigation of their seasonal migrations.
 
 [02:42:25] Nicholas J. Begich:  
 Right.
@@ -1254,7 +1290,13 @@ Yeah. Hello from Nevada.
 Yes, sir.
 
 [02:44:57] Caller 15:  
-I just want to make a comment, sort of a question. All right. If we've got this technology, isn't it unrealistic to think that the other world powers would not have it?
+I just want to make a comment, sort of a question.
+
+[02:45:01] Art Bell:  
+All right.
+
+[02:45:01] Caller 15:  
+If we've got this technology, isn't it unrealistic to think that the other world powers would not have it?
 
 And assuming that we got into a world war, would Would the electromagnetic fields be able to be reflected or somehow taken out of commission?
 

@@ -104,9 +104,15 @@ Oh well, that's a hope, not a prediction.
 That's a prayer.
 
 [00:30:00] Art Bell:  
-Okay, it's prayer.
+Okay, it's a prayer.
 
-[00:30:02] Caller 2:  
+[00:30:01] Caller 2:  
+Okay.
+
+[00:30:02] Art Bell:  
+Uh-huh.
+
+[00:30:03] Caller 2:  
 Look here.
 
 [00:30:04] Caller 2:  
@@ -588,10 +594,10 @@ Well, from that standpoint, you're correct, but it's de-evolution because they'r
 Hey, Bill, you mentioned earlier the trouble with Y chromosome, right?
 
 [01:32:27] William Louis McDonald:  
-Exactly. It's
+Exactly. It's all connecting.
 
 [01:32:28] Art Bell:  
-All okay. Well, I read a story in the first hour. More and more animals, more and more creatures. For example, the Komodo lizard are becoming suddenly able to have what we regard as virgin births.
+Okay. Well, I read a story in the first hour. More and more animals, more and more creatures. For example, the Komodo lizard are becoming suddenly able to have what we regard as virgin births.
 
 [01:32:43] William Louis McDonald:  
 Yeah. Now, Art, that's been known in fish and frogs forever. Most lizard herpetologists, those diapsid animals, which are your birds and your lizards, many of the herpetologists will tell you that that is not unknown in lizard.
@@ -746,7 +752,13 @@ Oh yes,
 Guys like
 
 [01:56:30] Art Bell:  
-Yes, yes. I'm just saying. You just gave us some pretty good examples of Mother Nature saying there's too many of you here, and so we're going to keep coming up with variants of things that kill. I understand that
+Yes, yes. I'm just saying. You just gave us some pretty good examples of Mother Nature saying there's too many of you here, and so we're going to keep
+
+[01:56:39] William Louis McDonald:  
+But autism's not a virus.
+
+[01:56:39] Art Bell:  
+Coming up with variants of things that kill. I understand that.
 
 [01:56:42] William Louis McDonald:  
 It's a mutation.
@@ -785,16 +797,19 @@ Right right now. You are probably going to get a ton of emails that are going to
 Yeah.
 
 [01:59:51] William Louis McDonald:  
-And they have no clue what we have to go through. This kid won't wear clothes.
+And they have no clue what we have to go through. This kid
+
+[01:59:53] Art Bell:  
+I know.
+
+[01:59:53] William Louis McDonald:  
+Won't wear clothes.
 
 [01:59:55] Art Bell:  
 I know.
 
-[01:59:57] Art Bell:  
-So
-
 [01:59:57] William Louis McDonald:  
-You know
+So, you know.
 
 [01:59:58] Art Bell:  
 This is all incredibly alarming, and too much of this is making sense to me. It's going to be very interesting, Bill, to see what the audience has to say about this. We've covered a lot of the potential ground for what this could be. So that's exactly what we're going to do. If it's okay with you, Bill, when we come back as we normally do,

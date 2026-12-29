@@ -422,7 +422,13 @@ Exactly, massive.
 Yeah.
 
 [00:24:52] Richard C. Hoagland:  
-Very, very massive. Right. Which means with a ship this of this design, you could carry one hell of a lot of shielding. So in fact, the calculation said that you get less exposure, radiation-wise, riding at the front of this thing than you would riding in an airplane over Denver.
+Very, very massive.
+
+[00:24:53] Art Bell:  
+Right.
+
+[00:24:54] Richard C. Hoagland:  
+Which means with a ship this- of this design, you could carry one hell of a lot of shielding. So in fact, the calculation said that you get less exposure, radiation-wise, riding at the front of this thing than you would riding in an airplane over Denver.
 
 [00:25:08] Art Bell:  
 Okay. All right. Well, that was the question.
@@ -892,10 +898,22 @@ You write in your book that safety programs frequently promote new kinds of acci
 Yes, it's a feature of safety technology that people will change their behavior as a result of having it. In one case, early in the century, a case that was reported by Franz Kafka no less, when he was an insurance inspector, there was a series of accidents in the mills, sawmills of Bohemia and present-day Czech Republic. And the reason was that the sawmill owners had installed guards in the sawmills that is physical.
 
 [00:50:13] Art Bell:  
-We have a very bad connection. I'm sorry. I'm starting to lose you here now. Yes, a little better. Okay.
+We have a very bad connection.
+
+[00:50:15] Edward Tenner:  
+Oh, I'm sorry.
+
+[00:50:15] Art Bell:  
+I'm starting to lose you here.
+
+[00:50:16] Edward Tenner:  
+Can you hear me better now?
+
+[00:50:17] Art Bell:  
+Yes, a little better. Mm-hmm.
 
 [00:50:18] Edward Tenner:  
-I'm sorry. Well, that's another case. Just when we are trying to have this interview, the telephone system has decided to illustrate the very point we're talking about.
+Oh, okay. I am sorry. Well, that's another case. Just when we are trying to have this interview, the telephone system has decided to illustrate the very point we're talking about.
 
 [00:50:33] Art Bell:  
 Yeah, we've tried to make several connections here without a great deal of luck. All right. Anyway, so a sawmill. I can imagine there would be a place where you would make lots of safety regulations, lest your employees cut off limbs.
@@ -1415,7 +1433,19 @@ Christine.
 Mike, this is Mike.
 
 [01:28:55] Art Bell:  
-No, no, no. The car, Christine. Car, Christine. Right. Yeah.
+No, no, no. The car, Christine.
+
+[01:28:56] Caller 6 (Mike):  
+Car.
+
+[01:28:56] Art Bell:  
+Mm-hmm.
+
+[01:28:57] Caller 6 (Mike):  
+Christine, right.
+
+[01:28:57] Art Bell:  
+Yeah, yeah.
 
 [01:28:58] Caller 6 (Mike):  
 Well, this car was a Nissan, an '88 Nissan.

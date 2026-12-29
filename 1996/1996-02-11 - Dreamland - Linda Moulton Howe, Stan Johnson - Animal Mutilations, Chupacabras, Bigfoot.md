@@ -46,16 +46,40 @@ This appearance that I saw him, my wife also saw him the same day around two o'c
 Paraba al frente mía,
 
 [00:03:10] Unknown Speaker 1 (recording):  
-Just in such as for a space of almost a minute. This creature was standing in front of me for a space of a minute. I could observe it quite well. And I could observe it very well. How far from her sitting here now? How far here? Más o menos qué distancia estaba la criatura de tu persona?
+Just in such as for a space of almost a minute. This creature was standing in front of me for a space of a minute. I could observe it quite well. And I could observe it very well.
+
+[00:03:21] Linda Moulton Howe (recording):  
+How far from her sitting here now to- how far here?
+
+[00:03:26] Unknown Speaker 1 (recording):  
+Más o menos a qué distancia estaba la criatura de tu persona?
 
 [00:03:29] Madelyne Tolentino Maldonado (recording):  
-Más o menos como de cuatro a cinco pies donde está mi esposa.
+Más o menos como de cuatro a cinco pies donde está mi esposo.
 
 [00:03:34] Unknown Speaker 1 (recording):  
-4 to 5 feet. How far? And the thing that really impressed me was the eyes of this creature. And I get scared. We don't have to talk about this. What? Because I have I have the experience eye to eye. Okay.
+4 to 5 feet.
+
+[00:03:35] Linda Moulton Howe (recording):  
+Okay.
+
+[00:03:36] Unknown Speaker 1 (recording):  
+Apart.
+
+[00:03:36] Linda Moulton Howe (recording):  
+All right.
+
+[00:03:37] Unknown Speaker 1 (recording):  
+And the thing that really impressed me was the eyes of this creature. And I get scared every time I have to talk about this.
+
+[00:03:44] Linda Moulton Howe (recording):  
+Okay. What-
+
+[00:03:45] Unknown Speaker 1 (recording):  
+Because I have, I have the experience eye to eye.
 
 [00:03:48] Linda Moulton Howe (recording):  
-What is there anything she can compare the eyes that she was looking at to anything?
+Okay. What, is there anything she can compare the eyes that she was looking at to anything?
 
 [00:03:55] Unknown Speaker 1 (recording):  
 Hay algo que tú puedas comparar los ojos de este animal con algo que tú hayas visto en la vida.
@@ -73,34 +97,76 @@ What happened at the feet?
 Y cómo eran los pies?
 
 [00:04:30] Unknown Speaker 1 (recording):  
-Just like a human feet, but the only different that I saw is three, three toes. There was a lot of mud on the foot, but it looked like a human foot.
+Just like a human feet, but the only different that I saw is three, three toes. There was a lot of mud on the foot.
 
-[00:04:46] Madelyne Tolentino Maldonado (recording):  
-Buto se veía como se veía, se veía claro,
+[00:04:46] Linda Moulton Howe (recording):  
+But it looked like a human foot.
+
+[00:04:47] Unknown Speaker 1 (recording):  
+Pero se veía como un pie humano.
+
+[00:04:48] Madelyne Tolentino Maldonado (recording):  
+Se veía así.
+
+[00:04:49] Unknown Speaker 1 (recording):  
+Yes.
+
+[00:04:49] Madelyne Tolentino Maldonado (recording):  
+Se veía claro.
+
+[00:04:50] Linda Moulton Howe (recording):  
+Now,
 
 [00:04:50] Unknown Speaker 1 (recording):  
-Very clear. Did it look like fingers? Did I touch? Se veían como
+Very clear.
 
-[00:04:55] Madelyne Tolentino Maldonado (recording):  
-Dedos. Sí, se veían como dedos.
+[00:04:51] Linda Moulton Howe (recording):  
+Did it look like fingers that had claws?
+
+[00:04:54] Unknown Speaker 1 (recording):  
+¿Se veían como dedos?
+
+[00:04:56] Madelyne Tolentino Maldonado (recording):  
+Sí, se veían como dedos.
 
 [00:04:57] Unknown Speaker 1 (recording):  
-Just like fingers, just like fingers.
+Just like fingers.
+
+[00:04:58] Linda Moulton Howe (recording):  
+Just like fingers.
 
 [00:04:59] Madelyne Tolentino Maldonado (recording):  
 Pero con estas uñas, pero lo hacía ver como más que sé yo, más pesado.
 
 [00:05:03] Unknown Speaker 1 (recording):  
-But the nails give you the impression of a fiercely, fiercely impression. Okay, so it would be like a hand like En las manos como las mías. How long was my nail? Como qué largo serían los dedos, las uñas.
+But the nails give you the impression of a fiercely, fiercely impression.
+
+[00:05:11] Linda Moulton Howe (recording):  
+Okay, so it would be like a hand like mine.
+
+[00:05:15] Unknown Speaker 1 (recording):  
+En las manos como las mías.
+
+[00:05:17] Linda Moulton Howe (recording):  
+How long would my nails have-
+
+[00:05:19] Unknown Speaker 1 (recording):  
+¿Como qué largo serían los dedos, las uñas?
 
 [00:05:24] Madelyne Tolentino Maldonado (recording):  
 Como cinco.
 
-[00:05:24] Unknown Speaker 1 (recording):  
-Okay, that's about two-inch nails. Como de dos pulgadas de largo. Two-inch nails.
+[00:05:24] Linda Moulton Howe (recording):  
+Okay, that's about at least two-inch nails.
+
+[00:05:26] Unknown Speaker 1 (recording):  
+Como de dos pulgadas de largo.
+
+[00:05:27] Linda Moulton Howe (recording):  
+Two-inch nails.
 
 [00:05:28] Madelyne Tolentino Maldonado (recording):  
-Y eran con curva.
+Sí. Y eran con curva.
 
 [00:05:29] Unknown Speaker 1 (recording):  
 Yeah. And they were kind of curved. Yeah. The color, the color of it. Y el color de esas uñas, como.
@@ -581,10 +647,10 @@ All vegetarians are.
 And when I came out, came back home, I started telling my wife about the color of the pathway, the big cobblestone pathway, and the big castle that was there. She said, "Wait, wait. Let me tell you something." She told me exactly the color of it, exactly the pathway, what it looked like. Just as said, she had never been there. Because she had dreamed it, but she hadn't dreamed that she had been there in her astral form.
 
 [00:26:10] Art Bell:  
-Huh. So there's a door, and you've taken people to this door. Have
+Huh. So there's a door, and you've taken people to this door. Have you taken-
 
 [00:26:13] Stan Johnson:  
-You taken them to them? But I can't take them in.
+I took them to them, but I can't take them in it.
 
 [00:26:16] Art Bell:  
 You can't take them in. Why not?
