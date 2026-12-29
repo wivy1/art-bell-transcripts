@@ -1458,10 +1458,10 @@ Well, I wasn't really saying it as if like you know there's any meaning behind i
 Wouldn't there arguably be more people who would say, why should I work? Why should I care about anything society says I should care about? Why shouldn't I rob a bank or do something else that I get away with?
 
 [01:56:11] Matthew Alper:  
-Because you'll be shot in the head. Because you'll be
+Because you'll get shot in the head. Because you'll be shot in the head and they'll be showing
 
 [01:56:13] Art Bell:  
-Shot in the head, and they'll be showing
+Well, yeah, yeah, yeah, yeah.
 
 [01:56:13] Matthew Alper:  
 Your bloody body on television on Fox News, an hour later. That's why.

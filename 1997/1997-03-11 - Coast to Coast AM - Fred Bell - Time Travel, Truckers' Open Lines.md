@@ -2144,11 +2144,11 @@ USA Today. Also, I heard on another local talk show here in Dallas, Texas, there
 [01:53:24] Art Bell:  
 Well, then if that's true, then there ought to be a lot of it going on here a long time ago because they leave sodas in the sun.
 
-[01:53:32] Caller 11:  
-Yeah, right.
+[01:53:30] Caller 11:  
+Yeah.
 
-[01:53:33] Art Bell:  
-So I'm not sure I buy that.
+[01:53:31] Art Bell:  
+Right. So I'm not sure I buy that.
 
 [01:53:35] Caller 11:  
 Yeah, they sit out at the gas stations.

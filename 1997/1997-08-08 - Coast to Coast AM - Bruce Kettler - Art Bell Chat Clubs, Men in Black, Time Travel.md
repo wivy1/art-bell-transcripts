@@ -4166,7 +4166,7 @@ That I'm a self-aware automaton.
 There's no way you can prove that you have free will.
 
 [03:08:16] Caller 32 (Bill):  
-Well, I can prove that if I go back in time, I can manipulate other people's free will.
+Well, I can prove that if I go back in time, I can manipulate other people's free will. Or if I go forward in time.
 
 [03:08:20] Art Bell:  
 You're on the- you are on the air with me right now. How do you know that was not absolutely destined? How do you know you of free will made the choice to call me?

@@ -208,10 +208,16 @@ Yeah, well, I get some great information for your viewers and yourself, and
 I have listeners. TV people have viewers.
 
 [00:27:15] Caller 2 (Richard):  
-Oh, listeners, yeah,
+Oh, listeners, yeah.
 
 [00:27:17] Art Bell:  
-Very.
+Yes.
+
+[00:27:17] Caller 2 (Richard):  
+Sorry.
+
+[00:27:18] Art Bell:  
+All right.
 
 [00:27:18] Caller 2 (Richard):  
 About the chemtrails.

@@ -307,8 +307,17 @@ How's that for a non-committal answer?
 [00:21:38] Art Bell:  
 It's fine. What about this latest footage of an ET supposedly being interviewed at Area 51, I'm sure you've seen that, or seconds of it, or portions of a second.
 
+[00:21:51] René Barnett:  
+Oh.
+
 [00:21:51] Kevin Randle:  
-Oh, that that aired on Strange Universe. Correct. And I think, again, I'm dubious of that sort of thing because once again, the provenance of it hasn't been effectively established. I think we need to take we we need to take a look at all aspects of the UFO phenomena. I think with a very skeptical eye that we're not going to allow our personal beliefs, in fact, how we view these cases, and let the evidence carry us to where it goes. And I don't think on the interrogation of the alien, all the evidence is in yet. We have to. We have to wait until we can get some more information and some more evidence before we can make a positive call on that.
+Well, I- that that aired on Strange Universe.
+
+[00:21:54] Art Bell:  
+Correct.
+
+[00:21:55] Kevin Randle:  
+And I think, again, I'm dubious of that sort of thing because once again, the provenance of it hasn't been effectively established. I think we need to take we we need to take a look at all aspects of the UFO phenomena. I think with a very skeptical eye that we're not going to allow our personal beliefs, in fact, how we view these cases, and let the evidence carry us to where it goes. And I don't think on the interrogation of the alien, all the evidence is in yet. We have to. We have to wait until we can get some more information and some more evidence before we can make a positive call on that.
 
 [00:22:38] Art Bell:  
 All right.
@@ -778,7 +787,13 @@ Is. Yes.
 Are we still operating on the basis of report, the Brookings report, for those who don't know, suggested that there would be a severe social disruption if we became aware that there were others. That boils it down too simply, of course, but that's the basic premise.
 
 [01:06:14] Kevin Randle:  
-Well, I think they also suggested that when a technologically inferior civilization comes in contact with a technologically superior civilization, the technologically inferior civilization ceases to exist. Yes. Meaning the mere introduction of that technology radically alters the society.
+Well, I think they also suggested that when a technologically inferior civilization comes in contact with a technologically superior civilization, the technologically inferior civilization ceases to exist.
+
+[01:06:26] Art Bell:  
+Yes.
+
+[01:06:27] Kevin Randle:  
+Meaning the mere introduction of that technology radically alters the society.
 
 [01:06:32] Art Bell:  
 We didn't need E.T.s to prove that. We proved that again and again here on Earth.

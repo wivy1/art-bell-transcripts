@@ -756,7 +756,13 @@ You got it. You put your finger on it. I put it in these words. I put it like th
 I mean, you could have gone down and at least got yourself a brand new 100 megahertz Pentium or something like that.
 
 [01:08:30] Patrick Combs:  
-I would love a brand new color PowerBook, you know, or a brand new Mustang. Exactly. Yeah. I have a million things I would love to do with that money. It does take responsibility to just sit it in a safety deposit box and even one in their own bank. It just takes. I did not want to lose money that might not be mine, and I am clear as a bell that the money that I have an absolute legal claim to the money. But I'm clearer on the fact that if I allow my life to be ruled by fear and intimidation, whether it's my fears or somebody else trying to intimidate me. My life will get boring. My life will get unadventurous, and I will feel worse about myself. And that's where this kicked in, you know, on the day where oh, you're not going to deal with this. I'm referring to the bank deciding not to deal with this in a legal, upright fashion where we talk human being to human being, but to try and cover for their mistake by intimidating me and by putting the fear of Bejesus into me.
+I would love a brand new color PowerBook, you know, or a brand new Mustang. Exactly.
+
+[01:08:36] Art Bell:  
+Yeah, sure.
+
+[01:08:36] Patrick Combs:  
+I have a million things I would love to do with that money. It does take responsibility to just sit it in a safety deposit box and even one in their own bank. It just takes. I did not want to lose money that might not be mine, and I am clear as a bell that the money that I have an absolute legal claim to the money. But I'm clearer on the fact that if I allow my life to be ruled by fear and intimidation, whether it's my fears or somebody else trying to intimidate me. My life will get boring. My life will get unadventurous, and I will feel worse about myself. And that's where this kicked in, you know, on the day where oh, you're not going to deal with this. I'm referring to the bank deciding not to deal with this in a legal, upright fashion where we talk human being to human being, but to try and cover for their mistake by intimidating me and by putting the fear of Bejesus into me.
 
 [01:09:32] Art Bell:  
 Yeah, you don't happen to know who the teller was, do you? I don't want to name, but I mean, have you had any discussions with the bank about the fate of the teller?
@@ -1056,7 +1062,13 @@ That's pretty easy for 95,000.
 That's right. So what did they say? They said okay.
 
 [01:22:36] Patrick Combs:  
-He said that he would get me a letter, and he said that he would try to get me ATM cards. And granted, that wasn't in his control; that was another department's control. I've never heard from them again. I did. I got a letter from you know that was July the 6th, and then on July the 25th, I got a letter from my bank, and I opened it. Yeah. You know, anxious, nervous, wondering if it was going to be the one that put me in court. It said, "Dear Patrick, we appreciate you being a longtime customer in the bank. You know, we we respect your business. We're glad. We hope you're happy. We're happy with having you, and we want to offer you as a thank you $1,000 worth of accidental dismemberment and death insurance.
+He said that he would get me a letter, and he said that he would try to get me ATM cards. And granted, that wasn't in his control; that was another department's control. I've never heard from them again. I did. I got a letter from you know that was July the 6th, and then on July the 25th, I got a letter from my bank, and I opened it.
+
+[01:22:53] Art Bell:  
+Yeah.
+
+[01:22:54] Patrick Combs:  
+You know, anxious, nervous, wondering if it was going to be the one that put me in court. It said, "Dear Patrick, we appreciate you being a longtime customer in the bank. You know, we we respect your business. We're glad. We hope you're happy. We're happy with having you, and we want to offer you as a thank you $1,000 worth of accidental dismemberment and death insurance.
 
 [01:23:14] Art Bell:  
 I

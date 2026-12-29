@@ -680,7 +680,13 @@ Yeah,
 And so your communications back there are gone.
 
 [00:49:54] Seth Shostak:  
-That's right. We're isolated. This place is pretty isolated, anyhow.
+Well, that's right. We're isolated.
+
+[00:49:56] Art Bell:  
+Oh, God.
+
+[00:49:57] Seth Shostak:  
+But this place is pretty isolated, anyhow.
 
 [00:50:00] Art Bell:  
 How? Yeah, the movie, of course, depicted it virtually in the middle of a jungle, or with a jungle very close by. Is that accurate?
@@ -710,10 +716,10 @@ We are. We're in a part of the country that sort of, it's sort of a pockmarked t
 Covering covering the bowl with chicken wire. is that in fact because when you look at the Arecibo dish, it looks like more than chicken wire. It looks like it has. It looks solid.
 
 [00:51:54] Seth Shostak:  
-It is.
+It is. It is.
 
 [00:51:54] Art Bell:  
-It is. It is.
+It- it is?
 
 [00:51:55] Seth Shostak:  
 Yeah. It it the original incarnation of this thing, the first telescope they built was made in a fairly simple way with fairly crude mesh, you know, something like chicken wire. wasn't wasn't chicken wire, but it was you know a better grade of chicken wire.
@@ -908,16 +914,10 @@ Based on what?
 Well, if you know what they did was they sort of made a laundry list of things that are special about Earth. For example, I'll give you a couple of examples. They point out that Earth has a big moon, something you've no doubt noticed.
 
 [01:05:49] Art Bell:  
-I've seen it. Yes.
+I'm- I've seen it. Yes.
 
 [01:05:50] Seth Shostak:  
-Yeah.
-
-[01:05:50] Art Bell:  
-All right.
-
-[01:05:52] Seth Shostak:  
-Well, and that's a little unusual for an inner planet. I mean, Mercury doesn't have any moons. Venus, no moons there. Mars has a couple of moons, but they're so small you could walk around them in an afternoon.
+Yeah. Right. Well, and that's a little unusual for an inner planet. I mean, Mercury doesn't have any moons. Venus, no moons there. Mars has a couple of moons, but they're so small you could walk around them in an afternoon.
 
 [01:06:03] Art Bell:  
 No.
@@ -2575,7 +2575,13 @@ But then you spend the time, you spend the bucks, and you build the big antenna,
 Right.
 
 [02:52:47] Seth Shostak:  
-And presumably there is, you know, some sort of modulation there. That you're getting these bits coming in. Right.
+And presumably there is, you know, some sort of modulation there, that you're getting these bits
+
+[02:52:51] Art Bell:  
+Right.
+
+[02:52:51] Seth Shostak:  
+coming in.
 
 [02:52:52] Art Bell:  
 Yes.
@@ -2881,7 +2887,13 @@ Are you having a power problem there?
 Oh no.
 
 [03:15:58] Art Bell:  
-What do you mean? Oh no. Oh no. Oh no. What?
+What do you mean, "Oh no"? Oh no.
+
+[03:16:00] Seth Shostak:  
+Oh, oh.
+
+[03:16:01] Art Bell:  
+Oh no what?
 
 [03:16:03] Seth Shostak:  
 Okay, it's okay, Art. The operator tells me it's just people coming into another building there, and it just gives them a warning.

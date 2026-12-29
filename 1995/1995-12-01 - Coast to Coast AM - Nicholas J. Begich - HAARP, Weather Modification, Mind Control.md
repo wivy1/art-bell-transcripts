@@ -531,7 +531,19 @@ That's the that's what they desire. What they have right now designed is for 1 b
 Yes,
 
 [00:56:23] Nicholas J. Begich:  
-Probably don't see the big picture because the way the military works, just like in the Manhattan Project that you were referring to earlier, all compartmentalized. Sure. Do do they know for sure what will happen? No, but the people running this program, you know, are people that are in the business of making the best killing system. So they're going to develop the best system they can. And when you look back on atomic research, they knew the effects of those blasts in Nevada. They knew what was going to happen all the way back 50 years ago. They just didn't bother to tell the American people about it.
+Probably don't see the big picture because the way the military works, just like in the Manhattan Project that you were referring to earlier,
+
+[00:56:30] Art Bell:  
+All compartmentalized.
+
+[00:56:30] Nicholas J. Begich:  
+Everything's compartmentalized.
+
+[00:56:32] Art Bell:  
+Sure.
+
+[00:56:32] Nicholas J. Begich:  
+You bet. Do they know for sure what will happen? No, but the people running this program, you know, are people that are in the business of making the best killing system. So they're going to develop the best system they can. And when you look back on atomic research, they knew the effects of those blasts in Nevada. They knew what was going to happen all the way back 50 years ago. They just didn't bother to tell the American people about it.
 
 [00:56:57] Art Bell:  
 All right, on that note, let's hold it right there. Dr. Nick Begich is my guest. He co-authored Angels Don't Play This HAARP, and I would have to second that. Boy, is this ever fascinating! Hope you're tracking with us more in a moment.
@@ -659,7 +671,19 @@ Well, you know, these ionospheric heaters have been operating. I mean, they have
 Really.
 
 [01:12:26] Nicholas J. Begich:  
-And then you look at the five transmitters in the former Soviet Union. You look at there's antenna arrays scattered throughout the world, and the and in fact in the research it shows clearly that they can create what amounts to an artificial magnetic storm. I mean that's exactly what they can create. Wow. The difference is it's controllable, so they can again for for knocking out communications deliberately only by being able to pump huge amounts of energy and being able to manipulate that energy in such a way that in fact they could shut down everyone's communication.
+And then you look at the five transmitters in the former Soviet Union. You look at there's antenna arrays scattered throughout the world, and the and in fact in the research it shows clearly that they can create what amounts to an artificial
+
+[01:12:45] Art Bell:  
+Magnetic storm.
+
+[01:12:45] Nicholas J. Begich:  
+Magnetic storm. I mean that's exactly what they can create.
+
+[01:12:48] Art Bell:  
+Wow.
+
+[01:12:48] Nicholas J. Begich:  
+And I mean, the difference is it's controllable, so they can again for for knocking out communications deliberately only by being able to pump huge amounts of energy and being able to manipulate that energy in such a way that in fact they could shut down everyone's communication.
 
 [01:13:04] Art Bell:  
 All right, so they can do that at the power levels they're playing with presently, but you're saying that when it gets to the higher power levels they can create an EMP, an electromagnetic pulse similar to that produced by the detonation of a nuclear device, without the detonation of a nuclear device, and that could literally destroy computers everywhere in the targeted area.
@@ -1059,7 +1083,19 @@ And let's talk about that. In 1960, early 1960s, Edward Teller, who was like the
 Absolutely.
 
 [01:53:12] Nicholas J. Begich:  
-And yet here they were. And the only people that stopped that project in the early '60s was the biological team that happened to be assigned to that project, who was able to raise enough of an international complaint, if you will, that they actually shut it down and didn't do it. Instead, they made the experiments actually, unfortunately, Art in your neighborhood in Nevada. Yeah. But but they didn't do it here, and it was stopped by biological scientists. And Edward Teller came to Alaska just at the beginning of the HAARP project, announcing this wonderful new weapons system that they could operate on the North Slope of Alaska.
+And yet here they were. And the only people that stopped that project in the early '60s was the biological team that happened to be assigned to that project, who was able to raise enough of an international complaint, if you will, that they actually shut it down and didn't do it. Instead,
+
+[01:53:32] Art Bell:  
+Hmm.
+
+[01:53:32] Nicholas J. Begich:  
+They made the experiments actually, unfortunately, Art, in your neighborhood in Nevada.
+
+[01:53:37] Art Bell:  
+Yes.
+
+[01:53:37] Nicholas J. Begich:  
+But they didn't do it here, and it was stopped by biological scientists. And Edward Teller came to Alaska just at the beginning of the HAARP project, announcing this wonderful new weapons system that they could operate on the North Slope of Alaska.
 
 [01:53:52] Art Bell:  
 Yeah.
@@ -1748,7 +1784,13 @@ Oh, yeah.
 Yeah, that's right.
 
 [02:38:24] Caller 20:  
-Also, really quick on Bosnia, I just I just I'm I want people to like I'm I know this is inevitable. I don't want people mad at the local population because I've been watching the Bosnian foreign minister and the poor mayor of Tuzla doesn't know what to do. I mean, he's going off to Germany because you know to kind of try and prepare for these troops because it's a small industrial town. Yes. He's at his wits' end. The Bosnian foreign minister is real pale. I would have given my eye teeth to be an interpreter at these talks because they've had stuff rammed down their throat. Okay, so we're doing something that has nothing to do with helping anybody.
+Also, really quick on Bosnia, I just I just I'm I want people to like I'm I know this is inevitable. I don't want people mad at the local population because I've been watching the Bosnian foreign minister and the poor mayor of Tuzla doesn't know what to do. I mean, he's going off to Germany because you know to kind of try and prepare for these troops because it's a small industrial town.
+
+[02:38:44] Art Bell:  
+Yes.
+
+[02:38:44] Caller 20:  
+He's at his wits' end. The Bosnian foreign minister is real pale. I would have given my eye teeth to be an interpreter at these talks because they've had stuff rammed down their throat. Okay, so we're doing something that has nothing to do with helping anybody.
 
 [02:38:57] Art Bell:  
 Well, I'll tell you this: Richard Hoagland sent me a fax earlier in the day

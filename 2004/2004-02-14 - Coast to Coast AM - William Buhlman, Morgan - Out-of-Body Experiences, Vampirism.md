@@ -66,10 +66,10 @@ Well, there's a playful side to vampirism.
 Oh,
 
 [00:05:30] Morgan:  
-That is, if you're into going to cemeteries with other people and playing the role and sharing blood, it's very playful.
+That is, if you're into going to cemeteries with other people and playing the role and sharing blood, it's very playful. We-
 
 [00:05:40] Art Bell:  
-We-that's the playful side.
+That's the playful side.
 
 [00:05:41] Morgan:  
 That can be part of it.
@@ -77,11 +77,17 @@ That can be part of it.
 [00:05:42] Art Bell:  
 Going to cemeteries, socializing, and drinking blood-that's the playful side.
 
+[00:05:46] Morgan:  
+Yes.
+
+[00:05:47] Art Bell:  
+Well, hmm.
+
 [00:05:47] Morgan:  
-Well, it's a great liberation.
+It's a great liberation.
 
 [00:05:49] Art Bell:  
-I'm extremely concerned about the deadly side here. Let's see. Let's see. Let me pamper you with a few questions. First of all, all the myths that we've grown up with about vampires, you know, that are perpetrated by all the movies about vampires, are they, are they, basically mostly true, or you know?
+I'm extremely concerned about the deadly side here. Let's see. Let's see. Let me pepper you with a few questions. First of all, all the myths that we've grown up with about vampires, you know, that are perpetrated by all the movies about vampires, are they, are they, basically mostly true, or you know?
 
 [00:06:14] Morgan:  
 Well, we adopt probably 70% of what you see in the movies into our lifestyle.
@@ -591,7 +597,25 @@ Three days and three nights, Morgan.
 Nothing more than an oxygen tube.
 
 [00:19:08] Art Bell:  
-Oh, really? I see. I mean, they're going to actually dig a hole, throw the dirt on top of your casket, with nothing more than a little tube.
+Oh, really?
+
+[00:19:09] Morgan:  
+I will be -
+
+[00:19:09] Art Bell:  
+I mean, they're going to actually dig a hole,
+
+[00:19:11] Morgan:  
+Yes.
+
+[00:19:11] Art Bell:  
+throw the dirt on top of your casket,
+
+[00:19:13] Morgan:  
+Yes.
+
+[00:19:13] Art Bell:  
+with nothing more than a little tube?
 
 [00:19:16] Morgan:  
 Mm-hmm. Three days and three nights.
@@ -1258,8 +1282,17 @@ Yeah, your accent sounds somewhat similar, actually. So you really know him? Wha
 [00:34:40] Caller 6 (Jason):  
 Jason. I'm friends with Nathan and Adam, your sons.
 
-[00:34:45] Art Bell:  
-Hello. Okay. One thing is, turn your radio off. Turn that radio off, Kevin. Turn Kevin. Yes. So you know Morgan, huh?
+[00:34:45] Morgan:  
+Hmm. Hello.
+
+[00:34:46] Art Bell:  
+Okay, turn - one thing is, turn your radio off. That's -
+
+[00:34:49] Caller 6 (Jason):  
+Turn that radio off, Kevin.
+
+[00:34:50] Art Bell:  
+Yes. Turn - Kevin, yes. So you know Morgan, huh?
 
 [00:34:55] Caller 6 (Jason):  
 Yes, I'm. I know both of his sons, and I can verify he is a vampire. I have seen the coffins, I have seen the fangs, and all that stuff.
@@ -1828,6 +1861,9 @@ Every now and then, and I'm sure this is true of everybody. As you approach slee
 
 [00:58:03] William Buhlman:  
 Right. You know, no no one knows what sleep is.
+
+[00:58:07] Art Bell:  
+Isn't that -
 
 [00:58:07] William Buhlman:  
 Think about it. Science does not know what a dream is, and we really don't know what sleep. What happens when we sleep for a third of our lives? No one really truly knows.
@@ -2845,7 +2881,13 @@ Oh, absolutely. And you know what I found really interesting is that there seems
 Yes.
 
 [02:13:58] William Buhlman:  
-Now, just think-it was only 10 years ago that psychic phenomena was really widely discussed, and now suddenly it's just exploding. Not only psychic phenomena to the point, but now the subject of OBEs. Absolutely. You know, many people feel this is part of our evolutionary process because we are heading towards being a non-physical species.
+Now, just think-it was only 10 years ago that psychic phenomena was really widely discussed, and now suddenly it's just exploding. Not only psychic phenomena to the point, but now the subject of OBEs.
+
+[02:14:12] Art Bell:  
+Absolutely.
+
+[02:14:13] William Buhlman:  
+You know, many people feel this is part of our evolutionary process because we are heading towards being a non-physical species.
 
 [02:14:22] Art Bell:  
 You think that will be some future moment of evolution when we actually simply discard the physical?
@@ -3094,10 +3136,10 @@ It does.
 It's and it's and it and it directly correlates with all modern physics theories.
 
 [02:25:03] Art Bell:  
-It does, including
+It does.
 
 [02:25:05] William Buhlman:  
-The superstring theory that you I'm sure you know all about. You know this stuff is not just theoretical. I mean, this is some there are some of the greatest minds in the world today would would be the would come on your show right now and tell you yes the multi the universe is multi-dimensional
+Including the superstring theory that you I'm sure you know all about. You know this stuff is not just theoretical. I mean, this is some there are some of the greatest minds in the world today would would be the would come on your show right now and tell you yes the multi the universe is multi-dimensional
 
 [02:25:22] Art Bell:  
 Absolutely.

@@ -1622,10 +1622,34 @@ Yeah,
 I paid back school loans and the whole nine yards.
 
 [01:53:56] David Bowden:  
-Did you? I'm afraid so. Yeah, every penny. You know, a lot of people aren't that fortunate to even be able to get a loan. I mean, they have to, you know, have to do manual labor
+Did you?
+
+[01:53:56] Caller 15:  
+I'm afraid so.
+
+[01:53:57] David Bowden:  
+Yeah.
+
+[01:53:58] Caller 15:  
+Every penny.
+
+[01:53:58] David Bowden:  
+You know, a lot of people aren't that fortunate to even be able to get a loan. I mean, they have to, you know, have to do manual labor and-
 
 [01:54:05] Caller 15:  
-And you have to be persistent. You get out anywhere you can. Depends on how bad you want it, sir. Excuse me. Depends on how bad you want it. If you just want to sit back and let someone take care of you, fine. Don't tell them how to run the business. If you have ambition and you want to get out there, it can be done.
+You have to be persistent.
+
+[01:54:06] David Bowden:  
+Eke- eke it out any way they can.
+
+[01:54:06] Caller 15:  
+Depends on how bad you want it, sir.
+
+[01:54:09] David Bowden:  
+Excuse me?
+
+[01:54:09] Caller 15:  
+Depends on how bad you want it. If you just want to sit back and let someone take care of you, fine. Don't tell them how to run the business. If you have ambition and you want to get out there, it can be done.
 
 [01:54:18] David Bowden:  
 Well, you know, I just have no ambition.

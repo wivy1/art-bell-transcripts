@@ -1954,11 +1954,26 @@ Correct. Correct. And it seems that there's a very quick, if you will, burning o
 [02:00:56] Art Bell:  
 So there you go, caller. I guess the word is burn, baby, burn.
 
-[02:01:00] James Van Praagh:  
-Right, and go back to the earth. Return back to Mother Earth. Yep.
+[02:01:00] Caller 12:  
+Right, so-
 
-[02:01:03] Art Bell:  
-Yep. All right. Okay. Thank you. Thank you. That was actually a very interesting question. Very interesting response. And I too lean toward cremation. I don't necessarily want to be lowered into the ground.
+[02:01:00] James Van Praagh:  
+And go back to the earth. Return back to Mother Earth, you know?
+
+[02:01:02] Art Bell:  
+Yep. Yep. All right.
+
+[02:01:04] Caller 12:  
+Okay. Thank you.
+
+[02:01:04] Art Bell:  
+Thank you. That was actually a very interesting question. Very interesting-
+
+[02:01:08] James Van Praagh:  
+Good question.
+
+[02:01:09] Art Bell:  
+-response. And I too lean toward cremation. I don't necessarily want to be lowered into the ground.
 
 [02:01:15] James Van Praagh:  
 And just think of how much money is wasted on funerals and on all that. Such a waste of money. And I can't tell you how many spirits have come back and said, "Why did you blow the fortune on my funeral? It does me no good. Funerals are for the living, not the dead."
@@ -2456,7 +2471,7 @@ What network or channel?
 That will be in syndication, so they're selling it.
 
 [02:31:46] Art Bell:  
-Oh, syndication? No kidding.
+Oh, in syndication. No kidding.
 
 [02:31:48] James Van Praagh:  
 Yeah, it's called "Beyond," and that'll be on next September.

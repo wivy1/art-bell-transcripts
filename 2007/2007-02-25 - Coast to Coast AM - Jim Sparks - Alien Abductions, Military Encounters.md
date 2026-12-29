@@ -516,7 +516,13 @@ So low humidity in the desert.
 Uh huh.
 
 [01:17:41] Jim Sparks:  
-Nonetheless, that there was a moment where two of them stopped on their tracks that I can remember vividly in the last 19 years. It had captured their attention, and I could see that they were for the first time looking within themselves, as if, "Am I something?" And do I exist? I do. I exist. And what then? What happened afterwards? Told me I was getting somewhere because a true alien or a gray came into the room because he could somehow sense that they weren't doing what they were supposed to be doing because I had them stopped in their feet. Yeah, and he said, and his words were maybe not proper English. Don't say that to them. Don't say that to them. And then you know, the sensation of guilt came over me as if, okay, so I'm making something aware that it's aware and not sure I should be doing this.
+Nonetheless, that there was a moment where two of them stopped on their tracks that I can remember vividly in the last 19 years. It had captured their attention, and I could see that they were for the first time looking within themselves, as if, "Am I something?" And then -
+
+[01:18:02] Art Bell:  
+Do I exist? Yeah.
+
+[01:18:03] Jim Sparks:  
+I - do I exist? And what - then what happened afterwards told me I was getting somewhere because a true alien or a gray came into the room because he could somehow sense that they weren't doing what they were supposed to be doing because I had them stopped in their feet. Yeah, and he said, and his words were maybe not proper English. Don't say that to them. Don't say that to them. And then you know, the sensation of guilt came over me as if, okay, so I'm making something aware that it's aware and not sure I should be doing this.
 
 [01:18:39] Art Bell:  
 Like you had mistreated a dog or something.
@@ -731,7 +737,19 @@ Sorry.
 Have you been contacted at all by anybody who didn't pull you out of your room to contact you? And by that I mean any knock on the door, any telephone calls, any warnings?
 
 [01:53:11] Jim Sparks:  
-I worked with a guy. This well, now you know, telling you yourself, and the many people with your show, and I won't mention names, and I won't mention what company, and I won't mention any of that. That I'll be - still - because I promised not to share this. But I worked with for six months a rather large defense contractor regarding these experiences and these guys. Oh, yeah, these guys were not related to any of the interactions that I've had with human beings that I've seen or any of the military people that I've seen. And so for half a year, I worked with a particular company, which you know I wasn't. I'm sorry.
+I worked with a guy. This well, now you know, telling you yourself, and the many people with your show, and I won't mention names, and I won't mention what company, and I won't mention any of that. That I'll be - still - because I promised not to share this. But I worked with for six months a rather large defense contractor regarding these experiences and these guys -
+
+[01:53:39] Art Bell:  
+Oh.
+
+[01:53:40] Jim Sparks:  
+Yeah.
+
+[01:53:40] Art Bell:  
+Oh.
+
+[01:53:40] Jim Sparks:  
+These guys were not related to any of the interactions that I've had with human beings that I've seen or any of the military people that I've seen. And so for half a year, I worked with a particular company, which you know I wasn't. I'm sorry.
 
 [01:54:01] Art Bell:  
 They came to you?

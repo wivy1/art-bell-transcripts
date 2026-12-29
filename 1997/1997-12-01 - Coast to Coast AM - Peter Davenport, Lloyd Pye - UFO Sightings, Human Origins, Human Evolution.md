@@ -95,7 +95,13 @@ Yep. That's a good point. You know, the best thing that ever happened to UFO obs
 Sure. So you've got to ask yourself: Is it going on all the time? And the only difference is that people go out and see it.
 
 [00:17:32] Peter Davenport:  
-Yeah. I believe it is. Yeah. But people are frequently asking us, "Well, are you getting more calls or fewer calls? Are there more UFOs here or fewer UFOs?" That is a very, very difficult question for us to answer. It's like casting a lure in a lake and catching one fish. Does that mean there are a lot of fish there? If you catch the first one on your first cast, well, you never know. It is a terribly difficult question to answer honestly and accurately. But we are getting some very, very bizarre reports, bizarre even by our measure, and that that is really bizarre, of course.
+Yeah. I believe it is.
+
+[00:17:34] Art Bell:  
+Yeah.
+
+[00:17:35] Peter Davenport:  
+But people are frequently asking us, "Well, are you getting more calls or fewer calls? Are there more UFOs here or fewer UFOs?" That is a very, very difficult question for us to answer. It's like casting a lure in a lake and catching one fish. Does that mean there are a lot of fish there? If you catch the first one on your first cast, well, you never know. It is a terribly difficult question to answer honestly and accurately. But we are getting some very, very bizarre reports, bizarre even by our measure, and that that is really bizarre, of course.
 
 [00:18:09] Art Bell:  
 Are you referring now to these two earlier reports?
@@ -125,7 +131,13 @@ Yeah.
 What have you got?
 
 [00:19:30] Peter Davenport:  
-Almost hesitate to even talk about it. Let me get my disclaimers in first of all. Sure. First of all, I'm a pilot, former flight instructor. The one thing you teach a student pilot is if all your instruments fail, you can always trust your magnetic compass. Also, I was born in Missouri, so these things I have to see with my own eyes. I'm hesitant to talk about magnetic anomalies, but we've had two now in two weeks up in the northwest. We got a call this evening from the Spokane area. Just one source. A gentleman says he has a mounted compass out in the Spokane area, and it deviated just recently. He claims by about 25. I think he said 25 degrees.
+Almost hesitate to even talk about it. Let me get my disclaimers in first of all, Art.
+
+[00:19:35] Art Bell:  
+Sure.
+
+[00:19:36] Peter Davenport:  
+First of all, I'm a pilot, former flight instructor. The one thing you teach a student pilot is if all your instruments fail, you can always trust your magnetic compass. Also, I was born in Missouri, so these things I have to see with my own eyes. I'm hesitant to talk about magnetic anomalies, but we've had two now in two weeks up in the northwest. We got a call this evening from the Spokane area. Just one source. A gentleman says he has a mounted compass out in the Spokane area, and it deviated just recently. He claims by about 25. I think he said 25 degrees.
 
 [00:20:12] Art Bell:  
 Oh boy!
@@ -716,7 +728,7 @@ Yeah, and ironically, the 6,000-year anniversary was this past October. So that 
 You'd get you know you'd get lots of argument about it, but for the sake of this one, let's say okay, fine, okay, let's move to Darwinism now. Darwinism is pretty much supported by hard science. The process of evolution.
 
 [00:58:55] Lloyd Pye:  
-Well, you know they tell us that, and it's very easy to just listen to the din and the drum of it, and just come to throw your shoulders and say, oh yeah, well I guess they're right because there's so many of them saying it.
+Well, you know they tell us that, and it's very easy to just listen to the din and the drum of it, and just come to shrug your shoulders and say, oh yeah, well I guess they're right because there's so many of them saying it.
 
 [00:59:06] Art Bell:  
 Well, where are the holes?
@@ -863,7 +875,13 @@ Well, I didn't say by whom.
 Yeah, well, there you go.
 
 [01:20:15] Lloyd Pye:  
-And that moves into the latter parts of the book. But that's right. By whom? If the cosmic dump trucks are real, and if you read the fossil record fairly and objectively, that's about all you can conclude. Because what the scientists try to say is that there's something called punctuated equilibrium. This is how they try to attach an addendum to Darwinism. Darwinism, understand, is the gradual increase of everything from simplicity toward ever higher complexity. Correct. Well, it's obvious to anybody that reads the fossil record that that didn't happen. That that does not happen. What actually happens is these bursts, these absolute explosions of life forms, fully formed life forms on Earth when required. So what they try to say is that there is an like an alternate theory or an addendum called punctuated equilibrium.
+And that moves into the latter parts of the book. But that's right. By whom? If the cosmic dump trucks are real, and if you read the fossil record fairly and objectively, that's about all you can conclude. Because what the scientists try to say is that there's something called punctuated equilibrium. This is how they try to attach an addendum to Darwinism. Darwinism, understand, is the gradual increase of everything from simplicity toward ever higher complexity.
+
+[01:20:43] Art Bell:  
+Correct.
+
+[01:20:43] Lloyd Pye:  
+Well, it's obvious to anybody that reads the fossil record that that didn't happen. That that does not happen. What actually happens is these bursts, these absolute explosions of life forms, fully formed life forms on Earth when required. So what they try to say is that there is an like an alternate theory or an addendum called punctuated equilibrium.
 
 [01:21:06] Art Bell:  
 It's like all the fish in the aquarium die, and suddenly somebody goes out and buys a whole bunch and puts them back in the aquarium.
@@ -1301,7 +1319,13 @@ No, no. Based on the writings of the Sumerians, which is all I really like to go
 So to sum up, you are suggesting that indeed you believe as they believe that there is a God, Big G, that there is a life and a spirit that extends beyond the physical.
 
 [02:23:44] Lloyd Pye:  
-Well, no matter how long the physical life was. What did they say? And that's what they said. Now, as far as my personal beliefs on it, I'm still working on that. I have some reservations. I have some leanings in that direction, but I'm that that part of my belief, my personal belief system is still in process, and I'm still working on that.
+Well-
+
+[02:23:44] Art Bell:  
+No matter how long the physical life was.
+
+[02:23:45] Lloyd Pye:  
+The question was, what did they say? And that's what they said. Now, as far as my personal beliefs on it, I'm still working on that. I have some reservations. I have some leanings in that direction, but I'm that that part of my belief, my personal belief system is still in process, and I'm still working on that.
 
 [02:24:03] Art Bell:  
 Okay, that's fair. Wildcard line, you're on the air with Lloyd Pye. Hi.
@@ -1553,7 +1577,25 @@ I don't think that will lead to divinity in the sense that the Anunnaki themselv
 All right. Part two. Does Lloyd feel that the ancients, this is really interesting, left out certain texts or myths that could, in effect, inform us of when we were getting close to the meeting with our creators, I.e., the Book of Revelations, holy prophecies, and so forth are, and
 
 [02:43:30] Lloyd Pye:  
-I think we could add to that the Bible Code. It's quite possible. It's quite possible. I think if you read the Bible Code, the book that was, you know, everybody's been talking about for the last half of this year. Yes. If you read that and you understand the concept, that excuse me, that the mathematician was trying to express, that it may well be a hologram of sorts containing all the knowledge that there is to know about the future, and that all of our lives are written in the hologram. I mean, it's mind-boggling to me as just a normal, ordinary person, and yet when you realize the kind of minds that we were up against, and that we are dealing with when we're talking about the Anunnaki, then it's certainly not impossible, and it makes sense that if fact, a God did hand those the Pentateuch, those first five books of the Old Testament, to Moses the way the old legend that was discounted as a myth states, then it's quite possible that they designed that, and they are leaving messages in other texts as well, and in other ways, in other forms that we're maybe not yet quite intelligent enough to understand. But it could be that they're trying to help us along, but at our own pace, given how badly they crippled us in the beginning. Who knows? I don't know.
+I think we could add to that the Bible Code.
+
+[02:43:35] Art Bell:  
+Uh-huh.
+
+[02:43:36] Lloyd Pye:  
+It's quite possible. It's quite possible. I think if you read the Bible Code, the book that was, you know, everybody's been talking about
+
+[02:43:43] Art Bell:  
+Yes.
+
+[02:43:43] Lloyd Pye:  
+for the last half of this year.
+
+[02:43:44] Art Bell:  
+Yes.
+
+[02:43:44] Lloyd Pye:  
+If you read that and you understand the concept, that excuse me, that the mathematician was trying to express, that it may well be a hologram of sorts containing all the knowledge that there is to know about the future, and that all of our lives are written in the hologram. I mean, it's mind-boggling to me as just a normal, ordinary person, and yet when you realize the kind of minds that we were up against, and that we are dealing with when we're talking about the Anunnaki, then it's certainly not impossible, and it makes sense that if fact, a God did hand those the Pentateuch, those first five books of the Old Testament, to Moses the way the old legend that was discounted as a myth states, then it's quite possible that they designed that, and they are leaving messages in other texts as well, and in other ways, in other forms that we're maybe not yet quite intelligent enough to understand. But it could be that they're trying to help us along, but at our own pace, given how badly they crippled us in the beginning. Who knows? I don't know.
 
 [02:44:45] Art Bell:  
 All right, east of the Rockies, you're on the air with Lloyd Pye. Hello.
@@ -2171,7 +2213,13 @@ I am 80 miles east of DFW.
 Dallas, Fort Worth.
 
 [03:24:11] Caller 24:  
-That's correct. Okay. I, Mr. Pye, I want to congratulate you and say that I really have enjoyed your program. And it's the first time I've heard what you're saying since 1955. Oh, really? My world history teacher, Louise, who's passed away about 10 years, told me the same thing that you're telling me tonight in 1955.
+That's correct. Okay. I, Mr. Pye, I want to congratulate you and say that I really have enjoyed your program. And it's the first time I've heard what you're saying since 1955.
+
+[03:24:23] Lloyd Pye:  
+Oh, really?
+
+[03:24:24] Caller 24:  
+My world history teacher, Louise, who's passed away about 10 years, told me the same thing that you're telling me tonight in 1955.
 
 [03:24:35] Lloyd Pye:  
 Well, I'm impressed,

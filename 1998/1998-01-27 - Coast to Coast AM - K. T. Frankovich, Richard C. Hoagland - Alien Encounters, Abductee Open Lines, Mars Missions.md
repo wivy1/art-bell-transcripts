@@ -26,7 +26,19 @@ No.
 Well, that was one definite medical effect, and during that time, could you see? For example, well, I've got to have some reference in a lighted room with a 100-watt light bulb. Could you go outside where it's dark, and would you see things as well as if it were lit, say, with a 100-watt bulb where you walked?
 
 [00:00:59] Caller 1:  
-Well, it felt different than that. I mean, there was definitely a feeling of things being dark. It's not like everything lit up, but well, let's say this: in a light with, in a room with no light except stray light coming into perhaps even an adjacent room from a street light. Oh yes, something outside. Yes, I could read a book.
+Well, it felt different than that. I mean, there was definitely a feeling of things being dark. It's not like everything lit up, but well, let's say this: in a light with, in a room with no light except stray light coming into perhaps even an adjacent room from a street light.
+
+[00:01:18] Art Bell:  
+Oh yes.
+
+[00:01:18] Caller 1:  
+Something outside.
+
+[00:01:19] Art Bell:  
+Yes.
+
+[00:01:19] Caller 1:  
+I could read a book.
 
 [00:01:20] Art Bell:  
 You could read a book.
@@ -356,7 +368,19 @@ That must be
 People visiting them. Medical experiments performed on them, children running around that are the result of sexual experiments.
 
 [00:12:10] Caller 4 (Jason):  
-Yep. The other, the last point I'll say is, I know you're on the internet a lot. I was on this website called the Mars Earth Connection. Yes. It's talking about you know the re-imaging of Cydonia. Oh yes. And they say that the imaging opportunity is going to be, and I'm only quoting Mark Carlotto's paper from his website saying that the Mars Global Surveyor should have an imaging opportunity in early March.
+Yep. The other, the last point I'll say is, I know you're on the internet a lot. I was on this website called the Mars Earth Connection.
+
+[00:12:18] Art Bell:  
+Yes.
+
+[00:12:18] Caller 4 (Jason):  
+It's talking about you know the re-imaging of Cydonia.
+
+[00:12:22] Art Bell:  
+Oh yes.
+
+[00:12:22] Caller 4 (Jason):  
+And they say that the imaging opportunity is going to be, and I'm only quoting Mark Carlotto's paper from his website saying that the Mars Global Surveyor should have an imaging opportunity in early March.
 
 [00:12:35] Art Bell:  
 I believe, yeah, I believe that's correct. Now Van Flandern, who is in charge of all of this, there you go, is running around saying that as far as he is concerned, the odds are tremendous that what is at Cydonia is in fact not natural. And here we have NASA eliminating, saying we're not going off planet with men anymore. We're not going to the moon. We're not going back to Mars. They have absolutely stopped all funding. Does this make sense to you?
@@ -494,7 +518,13 @@ Yeah, it was something like that, I guess. I don't remember any of that because 
 Okay, oh.
 
 [00:18:18] Caller 5 (Pete):  
-Okay, and I've got, and I've still got to this day. This is the first time, Art, I've ever told anybody the story. I told my wife a little bit about it because I really believe that you know things are going to happen here. Yes. With you know these sightings that they've been having over right now,
+Okay, and I've got, and I've still got to this day. This is the first time, Art, I've ever told anybody the story. I told my wife a little bit about it because I really believe that you know things are going to happen here.
+
+[00:18:30] Art Bell:  
+Yes.
+
+[00:18:30] Caller 5 (Pete):  
+With you know these sightings that they've been having over right now,
 
 [00:18:33] Art Bell:  
 We don't have a lot of time here. You had a pain in your chest.
@@ -862,7 +892,13 @@ Understood.
 [00:40:30] K. T. Frankovich:  
 At that time, when he did that, something caught my eye, my peripheral vision eyes. I caught the glimpse of something moving, and I looked to the tree next to him. Right. In that tree, there was the strangest creature I have ever seen in all my life. Now, the creature's head was not turned towards me. The creature's head was away from me in the opposite direction, so I could not see it. I could only see the body. Right.
 
-My first thought, and this is when I really became aware of thinking thoughts. My first thought was, "That's a possum," and then I stood there staring at it, and I said, "No, this is not a possum. This fur is too long. This fur is too fine, and this fur is way too thick. And the body is all wrong for a possum. It was a very full body. It moved slowly, as you would think of a sloth moving, a very slow movement. Yes. Hanging in the tree. My second thought was, 'Oh, then this must be a raccoon.' And that was followed with my thinking it out. No, this is not a raccoon. This is the wrong color of a raccoon. This is the wrong fur of a raccoon, and this is the wrong body shape. Besides, raccoons don't move like this.
+My first thought, and this is when I really became aware of thinking thoughts. My first thought was, "That's a possum," and then I stood there staring at it, and I said, "No, this is not a possum. This fur is too long. This fur is too fine, and this fur is way too thick. And the body is all wrong for a possum. It was a very full body. It moved slowly, as you would think of a sloth moving, a very slow movement.
+
+[00:41:41] Art Bell:  
+Yes.
+
+[00:41:41] K. T. Frankovich:  
+Hanging in the tree. My second thought was, 'Oh, then this must be a raccoon.' And that was followed with my thinking it out. No, this is not a raccoon. This is the wrong color of a raccoon. This is the wrong fur of a raccoon, and this is the wrong body shape. Besides, raccoons don't move like this.
 
 [00:42:06] Art Bell:  
 About the same size, though, as one?
@@ -978,7 +1014,13 @@ No camera. The rope, the tie to this bag, was at one point came over his shoulde
 Certainly.
 
 [00:49:11] K. T. Frankovich:  
-Yeah. He could have easily outrun me, Art. Easily. But he stayed parallel to me. We ran neck to neck, and I would say for a distance of a good, well, if you figure six city blocks, I mean, we ran neck to neck. At one point, there was an area I would say of about 50 yards, 25 to 50 yards, where the lime trees, these dying lime trees, had fallen over on the ground. Yes. So there was absolutely nothing obstructing my view of him. And we ran that distance neck to neck. My eyes glued to him the whole time. At the end of this clearing, the lime trees began again. And in Florida, we have these vines that grow in the wild, and they will quickly cover a tree, an entire tree, and then reach over and start covering other trees and plants. There was an area of these vines growing, and they had grown so thick that it actually formed like a tunnel between two rows of these dying trees.
+Yeah. He could have easily outrun me, Art. Easily. But he stayed parallel to me. We ran neck to neck, and I would say for a distance of a good, well, if you figure six city blocks, I mean, we ran neck to neck. At one point, there was an area I would say of about 50 yards, 25 to 50 yards, where the lime trees, these dying lime trees, had fallen over on the ground.
+
+[00:49:43] Art Bell:  
+Yes.
+
+[00:49:44] K. T. Frankovich:  
+So there was absolutely nothing obstructing my view of him. And we ran that distance neck to neck. My eyes glued to him the whole time. At the end of this clearing, the lime trees began again. And in Florida, we have these vines that grow in the wild, and they will quickly cover a tree, an entire tree, and then reach over and start covering other trees and plants. There was an area of these vines growing, and they had grown so thick that it actually formed like a tunnel between two rows of these dying trees.
 
 [00:50:30] Art Bell:  
 Right
@@ -1100,7 +1142,19 @@ Absolutely.
 Presented you with a card with the White House.
 
 [01:03:52] K. T. Frankovich:  
-Absolutely. Yeah, it was a regular. Let me just finish this second encounter very quickly. Sure. There going to the to government agents because there's something here that I has always fascinated me about this. While we had our hands up in the air, I perceived through telepathy very strong over and over again the words "protector of life." And it was in English, "protector of life."
+Absolutely. Yeah, it was a regular. Let me just finish this second encounter very quickly.
+
+[01:03:59] Art Bell:  
+Sure.
+
+[01:03:59] K. T. Frankovich:  
+Then I'll go into the government agents.
+
+[01:04:01] Art Bell:  
+Please.
+
+[01:04:01] K. T. Frankovich:  
+Because there's something here that I has always fascinated me about this. While we had our hands up in the air, I perceived through telepathy very strong over and over again the words "protector of life." And it was in English, "protector of life."
 
 [01:04:22] Art Bell:  
 Protector of life.
@@ -1420,7 +1474,13 @@ Aerobraking very nicely, and then something went wrong, and they had to slow dow
 They actually said something about the Mars atmosphere having expanded
 
 [01:29:30] Richard C. Hoagland:  
-In one orbit, a one forty-five hour orbit. It had doubled in density and doubled. This is kind of mysterious, and you can you know get into all kinds of reasons, but that's kind of technical, so we don't need to go there tonight. The point is that instead of arriving in the mapping orbit in March of this year, March of 1998, NASA announced a few months ago that it would take another year to get into the right orbit, March of 1999. Right. So one of the surprises, one of the shocking surprises of this secret meeting, and it was secret because it was very closely held by all the participants, including NASA. Was that they would be in a position to begin to do mapping in this still very elliptical orbit as the spacecraft dips down to about 150 miles above Mars at the low point. The orbital dynamics will bring that orbit into position to photograph Cydonia beginning in early March of this year. Wow! Now, obviously, hearing all of this from my sources, and I've had you know, as Cronkite used to tell us, you know, three sources. Well, we have three independent sources, so we know the meeting took place. We know the promises were made, and of course, I'm very skeptical of the promises because this agency has not got a sterling track record of being, you know, on the level with the American people. So I'm very skeptical until I hear a crucial point that comes out of this meeting. Vince DiPietro is in the meeting. Remember, Vince DiPietro is the partnership with Greg Molenaar,
+In one orbit, a one forty-five hour orbit. It had doubled in density and doubled. This is kind of mysterious, and you can you know get into all kinds of reasons, but that's kind of technical, so we don't need to go there tonight. The point is that instead of arriving in the mapping orbit in March of this year, March of 1998, NASA announced a few months ago that it would take another year to get into the right orbit, March of 1999. Right. So one of the surprises, one of the shocking surprises of this secret meeting, and it was secret because it was very closely held by all the participants, including NASA. Was that they would be in a position to begin to do mapping in this still very elliptical orbit as the spacecraft dips down to about 150 miles above Mars at the low point. The orbital dynamics will bring that orbit into position to photograph Cydonia beginning in early March of this year.
+
+[01:30:28] Art Bell:  
+Wow!
+
+[01:30:29] Richard C. Hoagland:  
+Now, obviously, hearing all of this from my sources, and I've had you know, as Cronkite used to tell us, you know, three sources. Well, we have three independent sources, so we know the meeting took place. We know the promises were made, and of course, I'm very skeptical of the promises because this agency has not got a sterling track record of being, you know, on the level with the American people. So I'm very skeptical until I hear a crucial point that comes out of this meeting. Vince DiPietro is in the meeting. Remember, Vince DiPietro is the partnership with Greg Molenaar,
 
 [01:31:01] Art Bell:  
 Correct?

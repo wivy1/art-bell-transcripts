@@ -206,13 +206,13 @@ Has a sea on it, and you might remember three years ago.
 I think they're even talking atmosphere, aren't they?
 
 [00:15:57] Edward A. Dames:  
-Well, it was the only other body, heavenly body in our solar system, that had an atmosphere has an atmosphere similar to Earth. This is the fourth moon out from Saturn.
+Well, it was the only other body, heavenly body in our solar system, that had an atmosphere has an atmosphere similar to Earth. This is the fourth moon out from Saturn proper.
 
 [00:16:08] Art Bell:  
 Right. That's right.
 
-[00:16:08] Edward A. Dames:  
-The largest of its moons, and three years ago on your program, I mentioned to you that PSI TECH, in conjunction with our former enemy, the KGB Extra Sensor, the KGB Psychic Team, had joined together to do a joint project, and we were going to do a remote viewing survey of Titan.
+[00:16:09] Edward A. Dames:  
+It's the largest of its moons, and three years ago on your program, I mentioned to you that PSI TECH, in conjunction with our former enemy, the KGB Extra Sensor, the KGB Psychic Team, had joined together to do a joint project, and we were going to do a remote viewing survey of Titan.
 
 [00:16:30] Art Bell:  
 Of Titan. Hold it right there, Major Ed Dames. PSI TECH's Major Ed Dames is my guest. And by the way, you can remote view. There actually are videotapes out now. It used to cost thousands of dollars to take a course, but if you'll get a pencil and paper, we'll tell you how to get the tapes here shortly. This is Coast to Coast AM.
@@ -722,10 +722,16 @@ We look at current states of affairs worldwide on the globe, and we see how clos
 Right.
 
 [00:59:55] Edward A. Dames:  
-So we didn't have a standard for our timeline. It's very difficult to do that. Now you can see that the situation in Korea is becoming very hairy, very fast.
+So we didn't have a standard for our timeline. It's very difficult to do that. Now you can see that the situation in Korea is becoming very hairy,
+
+[01:00:05] Art Bell:  
+Oh, sure.
+
+[01:00:05] Edward A. Dames:  
+very fast.
 
 [01:00:06] Art Bell:  
-Sure. Sure.
+Sure.
 
 [01:00:06] Edward A. Dames:  
 And it's a fait accompli that something is going to give in Korea, very fast. So now we get a better idea of when this event might occur. That's why we're watching the situation so closely, and we're getting more details because we're closer on the horizon to the finally to the actual event. So when we build remote viewing itself, we have there. There are other things, caveats here that we have to be careful of. In technical remote viewing, you're sitting at a table, your pen and paper in hand, in a very attentive state, going through a set of rigorous attention management techniques, and you're building up on your canvas on these pieces of paper. You're moving into the target. Actually, you're bringing it into your own conscious awareness, in a very gross way, from the gross to the general to the specific to the detailed description and sketches of the target. This takes at least 45 minutes in a series of remote viewing sessions. So it's like building up the target like pieces of a jigsaw puzzle. We know we knew in the laboratory when we made these mistakes. People are still making these mistakes of getting caught up in the drama of the target. If there's a murder going on that you're looking at, it could be in the past, it could be present time. If there's a battle going on, if you cross a 50% line, where 50% of your awareness is now at the remote target, instead of in the room where you are jotting down all this information and following these rigorous taught protocols, if you cross that line, the flow of information will stop. Remote viewing is not an experience; it's an information collection tool. So, for instance, what good would it do? Let's say your mother had a breast tumor.
@@ -1727,7 +1733,13 @@ Yeah, we believe that the first, the next volcanic eruption in North America, an
 Really? Where?
 
 [01:58:27] Edward A. Dames:  
-Two and a half years would be around the Mono Lake area, and the size of that we did not determine, so it could be small. So
+Two and a half years would be around the Mono Lake area, and the size of that
+
+[01:58:33] Caller 13 (Jan):  
+Mono Lake, where's that?
+
+[01:58:34] Edward A. Dames:  
+we did not determine, so it could be small. So
 
 [01:58:37] Caller 13 (Jan):  
 I don't know where Mono Lake is.
@@ -2519,10 +2531,22 @@ Now if we would've started out without any secrets. It would have been one thing
 I can't imagine a world without secrets.
 
 [02:33:27] Edward A. Dames:  
-You could if you really put a lot of work into it, but then ethics would change. Everything would be much more difficult to lie.
+You could if you really put a lot of work into it, but then ethics would change.
+
+[02:33:33] Art Bell:  
+Every-
+
+[02:33:33] Edward A. Dames:  
+It would be much more difficult to lie.
 
 [02:33:35] Art Bell:  
-Everything? Oh, it would.
+Everything-
+
+[02:33:35] Edward A. Dames:  
+Or to hide.
+
+[02:33:36] Art Bell:  
+Oh, it would.
 
 [02:33:37] Edward A. Dames:  
 To hide plutonium shipments in South Africa or Israel.

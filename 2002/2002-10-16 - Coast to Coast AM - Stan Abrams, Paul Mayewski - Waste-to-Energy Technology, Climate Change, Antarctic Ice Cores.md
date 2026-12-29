@@ -1754,10 +1754,10 @@ Now we're supposed to be the good guys in the U.S., but we're also at the cuttin
 I think there's always that danger. I don't think that the research is certainly a smart thing to do because you can learn a lot about how the system works by either trying to do what we do, which is look back in time, or trying to figure out ways to manipulate it, and that sort of research has potentially great value. But just because you can you think you can make something turn in one direction doesn't necessarily mean it's going to turn in that direction everywhere, or it's going to stay turned in that direction. There could be big climate surprises ahead because of that.
 
 [02:54:02] Art Bell:  
-Indeed, so. And the name of your book, one more time, is
+Indeed, so. And the name of your book, one more time?
 
 [02:54:07] Paul Mayewski:  
-The Ice Chronicles.
+Is The Ice Chronicles.
 
 [02:54:09] Art Bell:  
 And I guess you can get The Ice Chronicles on eBay, that sort of place, bookstores?

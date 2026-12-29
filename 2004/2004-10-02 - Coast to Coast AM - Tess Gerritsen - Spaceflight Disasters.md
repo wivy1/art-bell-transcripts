@@ -1676,10 +1676,10 @@ Well, they can't protect themselves. You know, pain is our it's our early warnin
 Yes.
 
 [02:00:36] Tess Gerritsen:  
-And if you don't have pain, you can burn yourself, you can cut yourself, in third world countries, and here's kind of one of these gruesome details. The real reason that children who have Hansen's disease, which is the official name for leprosy, the real reason they lose their fingers is that the rats get them. When they're sleeping at night time, rodents climb into their cribs or their beds and
+And if you don't have pain, you can burn yourself, you can cut yourself, in third world countries, and here's kind of one of these gruesome details. The real reason that children who have Hansen's disease, which is the official name for leprosy, the real reason they lose their fingers is that the rats get them. When they're sleeping at night time, rodents climb into their cribs or their beds and chew off the fingers.
 
 [02:00:57] Art Bell:  
-Chew off the feet. They don't even know it, and they don't even know it.
+They don't even know it, and they don't even know it.
 
 [02:00:58] Tess Gerritsen:  
 And they don't even know it.

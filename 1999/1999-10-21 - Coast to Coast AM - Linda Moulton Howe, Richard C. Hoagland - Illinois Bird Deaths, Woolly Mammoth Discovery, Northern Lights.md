@@ -428,7 +428,13 @@ There was, however, a beginning of a bizarre twist to this story in Chicago a fe
 Oh,
 
 [00:24:40] Richard C. Hoagland:  
-Because instead of- well, he showed up at this- I believe it was AFL-CIO meeting in Chicago in the middle of the summer, and everyone was primed that he would be giving a speech strongly in support of his vice president and his successor, carry on the work of the administration, Al Gore. Yes. Instead, he regaled the audience with a discussion of what it would be like if he could run for a third term.
+Because instead of- well, he showed up at this- I believe it was AFL-CIO meeting in Chicago in the middle of the summer, and everyone was primed that he would be giving a speech strongly in support of his vice president and his successor, carry on the work of the administration, Al Gore.
+
+[00:24:57] Art Bell:  
+Yes.
+
+[00:24:58] Richard C. Hoagland:  
+Instead, he regaled the audience with a discussion of what it would be like if he could run for a third term.
 
 [00:25:06] Art Bell:  
 I heard that.
@@ -482,7 +488,13 @@ This is the Drudge Report
 With reporters.
 
 [00:26:46] Richard C. Hoagland:  
-Drudge Reporters, get this, all right? Sure. Drudge Report for October 17 at 23:07 ET. Clinton golfs alone in rain and dark. President Clinton played a full 18 holes of golf on Sunday evening, all by himself in the rain, Clinton completed a full round in pitch dark at a deserted Army Navy Country Club in Arlington, Virginia. In a development one Clinton insider called odd. Quote: "It was odd. It was strange." The Clinton insider, who was known the president for more than 20 years, told the Drudge Report on Sunday evening. Quote: "I'm worried. It sounds completely out of character. Maybe he is working off stress, or he's using golf as a form of therapy or prevention. He's promised Hillary no more cheating," said the Clinton insider. "Maybe he felt urges and went out to the golf course rather than give in to the urges." Secret Service agents and news media were given only minutes' notice before Clinton departed for the club. Quote: "He was playing in the pitch dark. He was swinging and wildly hitting balls everywhere," one pool reporter told an associate in the White House press room after the trip.
+With reporters. Get this, all right?
+
+[00:26:48] Art Bell:  
+Sure.
+
+[00:26:48] Richard C. Hoagland:  
+Drudge Report for October 17 at 23:07 ET. Clinton golfs alone in rain and dark. President Clinton played a full 18 holes of golf on Sunday evening, all by himself in the rain, Clinton completed a full round in pitch dark at a deserted Army Navy Country Club in Arlington, Virginia. In a development one Clinton insider called odd. Quote: "It was odd. It was strange." The Clinton insider, who was known the president for more than 20 years, told the Drudge Report on Sunday evening. Quote: "I'm worried. It sounds completely out of character. Maybe he is working off stress, or he's using golf as a form of therapy or prevention. He's promised Hillary no more cheating," said the Clinton insider. "Maybe he felt urges and went out to the golf course rather than give in to the urges." Secret Service agents and news media were given only minutes' notice before Clinton departed for the club. Quote: "He was playing in the pitch dark. He was swinging and wildly hitting balls everywhere," one pool reporter told an associate in the White House press room after the trip.
 
 [00:27:55] Art Bell:  
 Maybe there's some metaphoric content in whacking balls that way, Richard.
@@ -560,7 +572,13 @@ It made no sense in terms of Hillary.
 Really upset about that.
 
 [00:32:01] Richard C. Hoagland:  
-I know. Well, because if you look at the polls, and Clinton has been driven by polls. Less than 1% of the Puerto Ricans give a damn about independence. They want to be part of the United States of America. Right. So there was no political hay to be gained on the part of the Puerto Rican community, and you know the Clinton is not out of touch in terms of polls and pollsters, polling. He has spent an incredible amount of money on polls to find out which way the wind is blowing. That's right. My theory, and again, it's merely part of this shadowy thing we're trying to put together, is that maybe this president is trying to tell us that he is really not running the system.
+I know. Well, because if you look at the polls, and Clinton has been driven by polls. Less than 1% of the Puerto Ricans give a damn about independence. They want to be part of the United States of America. Right. So there was no political hay to be gained on the part of the Puerto Rican community, and you know the Clinton is not out of touch in terms of polls and pollsters, polling. He has spent an incredible amount of money on polls to find out which way the wind is blowing.
+
+[00:32:24] Art Bell:  
+That's right.
+
+[00:32:25] Richard C. Hoagland:  
+My theory, and again, it's merely part of this shadowy thing we're trying to put together, is that maybe this president is trying to tell us that he is really not running the system.
 
 [00:32:38] Art Bell:  
 You know, lame ducks. Lame ducks don't care as much about polls, or for that matter, what they say, as much. But talk of a third term. Now that's a little disturbing.
@@ -623,7 +641,13 @@ Yeah, but Richard, the one piece that doesn't fit is if there's going to be an e
 Art, has he said so because that's the one scenario he doesn't want? In other words, if this president is a prisoner of a system and forces beyond our control. Remember, Ed Mitchell, there are two governments. Remember the first question this president asked when he came into office.
 
 [00:36:56] Art Bell:  
-Just what really happened to JFK? I know. And UFOs. Richard, for the record, how's your heart?
+Just for the-
+
+[00:36:57] Richard C. Hoagland:  
+What really happened to JFK?
+
+[00:36:57] Art Bell:  
+Yeah. I know. And UFOs. Richard, for the record, how's your heart?
 
 [00:37:02] Richard C. Hoagland:  
 My heart is great.

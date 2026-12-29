@@ -275,7 +275,7 @@ Demand. Demand. Demand an X-ray.
 Oh yeah, right. With the Canadian health system, you don't have the right to demand. You do what you're told.
 
 [00:29:54] Art Bell:  
-Oh, that's right. You live in Canada. Well, hell, drive down here to where you pay for things, and they'll do it.
+Oh, that's right. You live in Canada. Well, hell, drive down, drive down here to where you pay for things, and they'll do it.
 
 [00:30:00] Caller 2 (Jessie):  
 14 hours to get across the border? I don't think so, Art.

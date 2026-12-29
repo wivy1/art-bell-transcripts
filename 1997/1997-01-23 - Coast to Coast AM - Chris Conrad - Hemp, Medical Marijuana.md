@@ -261,13 +261,19 @@ We have laws right now that cover things that have never been invented yet. They
 Automatically illegal. Yeah. So in other words, the idea is they want no artificial euphoric states. Period.
 
 [00:34:41] Chris Conrad:  
-Well, yeah, but in another sense, we have this scheduling process where drugs are scheduled according to their relative dangers. Right. The only problem is is that the federal government never has to prove any of the dangers. So, like Schedule One drugs, where marijuana is listed, which prevents doctors from prescribing it federally.
+Well, yeah, but in another sense, we have this scheduling process where drugs are scheduled according to their relative dangers.
+
+[00:34:51] Art Bell:  
+Right.
+
+[00:34:51] Chris Conrad:  
+The only problem is is that the federal government never has to prove any of the dangers. So, like Schedule One drugs, where marijuana is listed, which prevents doctors from prescribing it federally.
 
 [00:35:02] Art Bell:  
-Yes.
+Yes. Yes.
 
-[00:35:02] Chris Conrad:  
-Yes. Is there's supposed to be three tests for that? It's supposed to be subject to abuse. It's supposed to be have known known medical utility and not be accepted by the medical community. In the case of cannabis, what does abuse mean? I mean, they haven't really demonstrated there's any major abuse issue there, except that they say if it's illegal then you use it - that's abuse. Well, you know that catch-22 definition.
+[00:35:03] Chris Conrad:  
+Is- there's supposed to be three tests for that. It's supposed to be subject to abuse. It's supposed to be have known known medical utility and not be accepted by the medical community. In the case of cannabis, what does abuse mean? I mean, they haven't really demonstrated there's any major abuse issue there, except that they say if it's illegal then you use it - that's abuse. Well, you know that catch-22 definition.
 
 [00:35:27] Art Bell:  
 All right, let's actually talk about the up and down side of marijuana. If you were, if I were to ask you to list the up and downsides of the use of marijuana, forget the medicinal value, just the use of it. What are the up and downsides?
@@ -1176,10 +1182,10 @@ Right.
 I guess I'd have to say I honestly don't know on that particular point.
 
 [01:56:13] Chris Conrad:  
-Okay, well, the Department of Transportation says that marijuana is much safer for drivers, and again, this is not my advocating that people drive, but I just think that you know the dangers of alcohol, which is legal, and it's illegal for teenagers, and the relative dangers of marijuana in society they don't even really begin to compare. And so, back to your first set of questions here, having to do with the, how important is hemp now compared to what it used to be? I think this is an example where the private sector has more of a right, I think, to make that determination than groups of government bureaucrats. And I'm sure you're a good police officer, and I'm not criticizing anyone's intentions on this, but have we stopped cutting down trees because we don't need wood and building supplies and paper anymore? No,
+Okay, well, the Department of Transportation says that marijuana is much safer for drivers, and again, this is not my advocating that people drive, but I just think that you know the dangers of alcohol, which is legal, and it's illegal for teenagers, and the relative dangers of marijuana in society they don't even really begin to compare. And so, back to your first set of questions here, having to do with the, how important is hemp now compared to what it used to be? I think this is an example where the private sector has more of a right, I think, to make that determination than groups of government bureaucrats. And I'm sure you're a good police officer, and I'm not criticizing anyone's intentions on this, but have we stopped cutting down trees because we don't need wood and building supplies and paper anymore?
 
 [01:57:05] Caller 9 (Monty):  
-We haven't.
+No, we haven't.
 
 [01:57:05] Chris Conrad:  
 Have we stopped growing cotton? It uses 17 pesticides.

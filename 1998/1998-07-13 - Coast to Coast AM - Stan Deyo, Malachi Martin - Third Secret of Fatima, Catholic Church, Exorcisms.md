@@ -26,7 +26,13 @@ Okay.
 And it is my most recent. Yes.
 
 [00:04:22] Art Bell:  
-All right. Windswept House. I have not had an opportunity to read yet. But it's my understanding that it's kind of a... How would you describe it as a as sort of a expose of the Vatican?
+All right. Windswept House. I have not had an opportunity to read yet.
+
+[00:04:26] Malachi Martin:  
+Mm-hmm.
+
+[00:04:26] Art Bell:  
+But it's my understanding that it's kind of a... How would you describe it as a as sort of a expose of the Vatican?
 
 [00:04:37] Malachi Martin:  
 Yes, of the condition of the prelacy, the governors, the cardinals and bishops that govern this vast 1 billion plus member church, the Roman Catholic and Apostolic Church. It is a study of the condition of that organization as a world organization for spreading its gospel, its faith.
@@ -1167,7 +1173,19 @@ Timothy. Yes, Timothy. Two questions, and that's a very relevant question you as
 Right.
 
 [01:56:14] Malachi Martin:  
-We properly speaking, don't want to join with anybody. We think everybody should join us. Number one. Number two, the rush to ecumenism is tied to the concept that my Pope John Paul II, and he is my Pope, has, because his ideal. And remember as well, because you can interpret his words and his actions and his life. His ideal is to form a dynamic, a new dynamic, as he calls it, Catholics joined with Protestants and joined with Jews and joined by Muslims and Hindus and all believers, creating an irresistible force within the nations of the earth, that's his idea. That's what he labors for. That's what he talks about the year 2000 for. That's why he wants to go to Mount Sinai, and why he wants to go to Ur of the Chaldees, where Abraham came from, and he wants to end up his celebrations in Jerusalem. That's this Pope's concept. Okay. Yeah. For me, there's no rush at all. It's a question of God's grace.
+We properly speaking, don't want to join with anybody. We think everybody should join us. Number one. Number two, the rush to ecumenism is tied to the concept that my Pope John Paul II, and he is my Pope, has, because his ideal. And remember as well, because you can interpret his words and his actions and his life. His ideal is to form a dynamic, a new dynamic, as he calls it, Catholics joined with Protestants and joined with Jews and joined by Muslims and Hindus and all believers, creating an irresistible force within the nations of the earth, that's his idea. That's what he labors for. That's what he talks about the year 2000 for. That's why he wants to go to Mount Sinai, and why he wants to go to Ur of the Chaldees, where Abraham came from, and he wants to end up his celebrations in Jerusalem.
+
+[01:57:16] Caller 5 (Timothy):  
+Hmm.
+
+[01:57:17] Malachi Martin:  
+That's this Pope's concept.
+
+[01:57:20] Caller 5 (Timothy):  
+Okay. Yeah.
+
+[01:57:21] Malachi Martin:  
+But for me, there's no rush at all. It's a question of God's grace.
 
 [01:57:25] Caller 5 (Timothy):  
 Right. Yeah. I was just interested in that because I know that there's a long connection with the Orthodox churches, where you know the history of the church, where you could see a significant difference of the Roman Catholic Church today when you go back in history, even when dealing with the Eastern churches, it's very

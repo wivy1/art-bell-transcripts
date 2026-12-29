@@ -419,7 +419,13 @@ Glad to get through. This is Laura in Arcata.
 Yes, sir.
 
 [00:51:16] Caller 5 (Laura):  
-I've got a couple of cool secrets you might want to hear about. Secrets? Yes, indeed. One is the crop circle that they want you to believe is a fake. Five twenty-nine.
+I've got a couple of cool secrets you might want to hear about.
+
+[00:51:19] Art Bell:  
+Secrets?
+
+[00:51:20] Caller 5 (Laura):  
+Yes, indeed. One is the crop circle that they want you to believe is a fake. Five twenty-nine.
 
 [00:51:25] Art Bell:  
 Ah, yes.
@@ -1385,7 +1391,13 @@ I don't worship the Earth either, but I say there are people that do, and
 No, I'm not one of them. I don't worship the earth, but I'm respectful of it, and it's going to kick our butts if we keep treating it this way.
 
 [01:40:50] Caller 14 (Fred):  
-Well, okay. Another thing, little off the line on that. Talking about Linda Moulton Howe, I'm anxiously waiting to hear her Bigfoot thing. Yes. Did she happen to mention to you about a guy in Pennsylvania that woke up one morning and called her because he had a triangle with a line underneath of his the triangle with a line underneath of it burnt into his thumbs?
+Well, okay. Another thing, little off the line on that. Talking about Linda Howe, I'm anxiously waiting to hear her Bigfoot thing.
+
+[01:40:59] Art Bell:  
+Yes.
+
+[01:41:00] Caller 14 (Fred):  
+Did she happen to mention to you about a guy in Pennsylvania that woke up one morning and called her because he had a triangle with a line underneath of his the triangle with a line underneath of it burnt into his thumbs?
 
 [01:41:15] Art Bell:  
 No, no, no. But I can ask.
@@ -1475,7 +1487,19 @@ Really?
 Yeah. But you know, you're fairly unusual.
 
 [01:44:45] Caller 15:  
-Well, when you were talking earlier about the EPA and making its comment about they're going to make a ruling on how much water we're going to be able to drink, and no, no, no, no, no, how much weed killer is fit for human consumption? Right. Too bad they don't have that that same little analogy on how much it's going to take for the fish to survive. Of course, you know that Louisiana's probably one of the areas in the world where we have some of the largest fish kills. I know. A little over a couple of thousand square miles of dead zones, and it's phenomenal that the number of fish and the oxygen being depleted from the water down there. It's you know it's just getting larger and larger, larger and larger every year.
+Well, when you were talking earlier about the EPA and making its comment about they're going to make a ruling on how much water we're going to be able to drink, and-
+
+[01:44:53] Art Bell:  
+No, no, no, how-
+
+[01:44:53] Caller 15:  
+People in the Midwest.
+
+[01:44:54] Art Bell:  
+No, no, how much weed killer is fit for human consumption?
+
+[01:44:58] Caller 15:  
+Right. Too bad they don't have that that same little analogy on how much it's going to take for the fish to survive. Of course, you know that Louisiana's probably one of the areas in the world where we have some of the largest fish kills. I know. A little over a couple of thousand square miles of dead zones, and it's phenomenal that the number of fish and the oxygen being depleted from the water down there. It's you know it's just getting larger and larger, larger and larger every year.
 
 [01:45:26] Art Bell:  
 Well, you better than anybody else could tell people if it's really going on or it's a bunch of balms.

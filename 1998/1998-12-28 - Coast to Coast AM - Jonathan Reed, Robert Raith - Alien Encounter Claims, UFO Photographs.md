@@ -2584,10 +2584,13 @@ Number two, the obelisk. I thought of it as being a teleportation device from an
 Exactly.
 
 [02:00:42] Caller 20 (Mary):  
-Really?
+Really? Okay, great.
 
 [02:00:42] Robert Raith:  
 I think you're closer to it than.
+
+[02:00:45] Caller 20 (Mary):  
+Great. Okay.
 
 [02:00:46] Art Bell:  
 A lot of people early on thought it was a ship, and I think we don't think it's a ship.

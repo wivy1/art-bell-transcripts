@@ -1814,10 +1814,10 @@ I am familiar with some retreats that are done in Japan, in which people fast an
 Yes,
 
 [01:52:19] Neil Slade:  
-In the subjective feedback we got when people had it
+In the subjective feedback we got when people had
 
 [01:52:24] Art Bell:  
-Is a very interesting twilight zone.
+It is a very interesting twilight zone.
 
 [01:52:26] Neil Slade:  
 It's a twilight

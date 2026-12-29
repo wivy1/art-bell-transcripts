@@ -1336,13 +1336,25 @@ That's great. Roswells.
 Thank you.
 
 [01:27:48] Caller 3 (Trina):  
-I just wanted to call in and make a comment. I got a little bit spooked a few minutes ago. Your guest was talking about something reaching out and grabbing his leg.
+I just wanted to call in and make a comment. I got a little bit spooked a few minutes ago. Your guest was talking about-
 
-[01:28:00] Art Bell:  
-I knew it. I knew it. See, I knew that. Yeah.
+[01:27:59] Art Bell:  
+Did you not-
+
+[01:27:59] Caller 3 (Trina):  
+Something reaching out and grabbing his leg.
+
+[01:28:01] Art Bell:  
+Grabbing your- I knew it. I knew it. See, I knew that.
+
+[01:28:04] Caller 3 (Trina):  
+Yeah.
+
+[01:28:05] Art Bell:  
+Yeah.
 
 [01:28:06] Caller 3 (Trina):  
-Yeah. I'm beginning to wonder if your guest was there in my experience because I experienced that exact same thing.
+I'm beginning to wonder if your guest was there in my experience because I experienced that exact same thing.
 
 [01:28:14] Art Bell:  
 Oh, Preston, did you grab her ankle?
@@ -1603,19 +1615,19 @@ Well, I'm lucky. Yeah, I can walk.
 Right. Like I said, change the picture.
 
 [01:34:52] Caller 4:  
-Yes, I will. I'll call you again soon.
+Yes, I will. I'll call you again soon and-
 
 [01:34:55] Art Bell:  
 Please do. Yes.
 
 [01:34:56] Caller 4:  
-Different one. Yeah.
+I'll have a different one. Yeah.
 
 [01:34:57] Art Bell:  
 Yes.
 
 [01:34:57] Caller 4:  
-Nice one.
+I'll have a nice one.
 
 [01:34:57] Art Bell:  
 Something nice. Yes, that'd be nice. Most people, believe me, would not have answered that in a million years. Let's go to the phone. So many people. Spokane, Washington. You're on the air. Good evening. Preston is listening.
@@ -2044,9 +2056,9 @@ Right.
 Some people never see it at all. Some people see it symbolically.
 
 [02:00:27] Art Bell:  
-I'd want to see it, and I'd actually want to test its tensile strength.
+I'd want to see it, and I'd actually want to test its tensile strength. Sorry.
 
-[02:00:32] Preston Dennett:  
+[02:00:33] Preston Dennett:  
 Exactly. Yeah, you can do that.
 
 [02:00:35] Art Bell:  

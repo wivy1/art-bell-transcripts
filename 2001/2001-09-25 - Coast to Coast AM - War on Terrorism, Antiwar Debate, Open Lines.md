@@ -2786,10 +2786,16 @@ You have to be one or two of them.
 That's why you have to stop them.
 
 [02:01:08] Caller 24 (Tim):  
-Not part of the question.
+And wiping them out is not part of the question.
 
 [02:01:09] Caller 25 (Brad):  
-You have to stop them. They only got 8,000 people in the World Trade Center. What happens when they get a stadium of 50,000 or 60,000 football fans?
+You have to stop them.
+
+[02:01:11] Caller 24 (Tim):  
+You can't stop them.
+
+[02:01:11] Caller 25 (Brad):  
+They only got 8,000 people in the World Trade Center. What happens when they get a stadium of 50,000 or 60,000 football fans?
 
 [02:01:18] Caller 24 (Tim):  
 Exactly. What happens then, huh?

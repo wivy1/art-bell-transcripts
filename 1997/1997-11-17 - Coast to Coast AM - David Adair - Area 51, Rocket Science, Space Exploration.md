@@ -614,7 +614,13 @@ See, when the thing exploded, the external tank when it ruptured with the SRB go
 Wow!
 
 [00:40:34] David Adair:  
-So, the long-range Air Force cameras took this picture. So anyhow, the thing went tumbling away from there, and so it's on free fall. Now it's gone free fall quite a while, good eight, twelve minutes. They were quite a ways up, and in free fall, what are astronauts used to working in? Weightless environment. Correct. They're in free fall. They're in a weightless environment. These are trained professionals, except for the schoolteacher. Everybody was a veteran astronaut there with hours in space, and what we found was OBAs were not torn off the wall. Those are oxygen breathing apparatuses. The OBAs were removed from their racks, and they had put their OBAs on so they could breathe, 'cause they have lost internal oxygen pressurization. And the next thing that we found is that the medical kits were not torn from the back of the seats; they had been removed. They were fixing each other up, 'cause the shrapnel coming through there must have been like being in a closet with a chainsaw. So these people are wounded and injured, but they're professionals, and that and even if you have a leg or arm blown off in a weightless environment, you can move around a lot easier.
+So, the long-range Air Force cameras took this picture. So anyhow, the thing went tumbling away from there, and so it's on free fall. Now it's gone free fall quite a while, good eight, twelve minutes. They were quite a ways up, and in free fall, what are astronauts used to working in? Weightless environment.
+
+[00:40:59] Art Bell:  
+Correct.
+
+[00:40:59] David Adair:  
+They're in free fall. They're in a weightless environment. These are trained professionals, except for the schoolteacher. Everybody was a veteran astronaut there with hours in space, and what we found was OBAs were not torn off the wall. Those are oxygen breathing apparatuses. The OBAs were removed from their racks, and they had put their OBAs on so they could breathe, 'cause they have lost internal oxygen pressurization. And the next thing that we found is that the medical kits were not torn from the back of the seats; they had been removed. They were fixing each other up, 'cause the shrapnel coming through there must have been like being in a closet with a chainsaw. So these people are wounded and injured, but they're professionals, and that and even if you have a leg or arm blown off in a weightless environment, you can move around a lot easier.
 
 [00:41:48] Art Bell:  
 Yep.
@@ -1532,7 +1538,13 @@ And I'm going. It was still smoking, and I'm going, "Oh God, it made it. You kno
 So the whole floor is dropping.
 
 [01:36:53] David Adair:  
-The whole floor is dropping. We go down about probably about 200 feet. Wow. About 20 stories. And interesting thing. I was wondering what device would you use to drop such a load of concrete like this floor plus whatever you have on top of it.
+The whole floor is dropping. We go down about probably about 200 feet.
+
+[01:36:59] Art Bell:  
+Wow.
+
+[01:37:00] David Adair:  
+About 20 stories. And interesting thing. I was wondering what device would you use to drop such a load of concrete like this floor plus whatever you have on top of it.
 
 [01:37:10] Art Bell:  
 Right.
@@ -1790,7 +1802,13 @@ Yeah. Now, what did I just tell you about the room. There's no shadows in that r
 Oh, that's right. That the lighting was totally even.
 
 [01:51:04] David Adair:  
-Right. How could there be a full silhouette of me on the engine? So I backed off and went. It dissipates. And I got closer and it becomes really crisp. And then I moved down alongside it and guess what? The shadow's about a half second behind you. And I'm going. Wow. I went. Oh God. Heat sensitive recognition alloy. I didn't even know we had such a thing. So I told him I need to crawl up on top of it. And he said, Fine.
+Right. How could there be a full silhouette of me on the engine? So I backed off and went. It dissipates. And I got closer and it becomes really crisp. And then I moved down alongside it and guess what? The shadow's about a half second behind you. And I'm going-
+
+[01:51:20] Art Bell:  
+Wow.
+
+[01:51:21] David Adair:  
+I went, oh God. Heat sensitive recognition alloy. I didn't even know we had such a thing. So I told him I need to crawl up on top of it. And he said, Fine.
 
 [01:51:31] Art Bell:  
 Wait a minute. Wait a minute. Wait a minute. Heat sensitive recognition alloy. What you're telling me is that as your shadow.
@@ -2402,7 +2420,19 @@ That's right. You've got it.
 And saw 10 or 12 objects.
 
 [02:27:14] Art Bell:  
-Thousands. Thousands of people, sir. That's right. All right. Thank you very much for the call. David.
+Thousands.
+
+[02:27:14] Caller 7 (Sal):  
+Ten to fifteen.
+
+[02:27:15] Art Bell:  
+Thousands of people, sir.
+
+[02:27:16] Caller 7 (Sal):  
+That's right.
+
+[02:27:17] Art Bell:  
+All right. Thank you very much for the call. David.
 
 [02:27:20] David Adair:  
 Yes.
@@ -3080,7 +3110,13 @@ All right. So the answer, caller, is with that kind of propulsion system, you wo
 Okay. The if you would go that fast, would the outside temperature of your craft reach a certain temperature where it would blow up?
 
 [02:55:25] David Adair:  
-No, not if you're in deep space. Only if you're in an environmental area where that you would run into a temperature problem, like passing through a sun. But the interesting thing about that, though, that still keep in mind, this is all still theoretical because we've never been able to get anything to do this yet. But in theory, that the craft should reach almost the speed of light, which it would be so much of a small difference you wouldn't be able to perceive it. But what would happen on the outside? The craft itself would become basically an energy particle, and if that happens, all right, you could have a spacecraft the size of an aircraft carrier pass right through you, through your house, out the planet, and keep getting it and not disturb you. And yet inside the spacecraft, it would be relative to the occupants, and they wouldn't know any difference. Wow, that's it's very possible for a vehicle to be traveling at fast pass right through a planet. That's why when you're decelerating, your navigation is extremely important that you don't start rematerializing inside a sun or a planet.
+No, not if you're in deep space. Only if you're in an environmental area where that you would run into a temperature problem, like passing through a sun. But the interesting thing about that, though, that still keep in mind, this is all still theoretical because we've never been able to get anything to do this yet. But in theory, that the craft should reach almost the speed of light, which it would be so much of a small difference you wouldn't be able to perceive it. But what would happen on the outside? The craft itself would become basically an energy particle, and if that happens, all right, you could have a spacecraft the size of an aircraft carrier pass right through you, through your house, out the planet, and keep getting it and not disturb you. And yet inside the spacecraft, it would be relative to the occupants, and they wouldn't know any difference.
+
+[02:56:15] Art Bell:  
+Wow.
+
+[02:56:16] David Adair:  
+That's- it's very possible for a vehicle to be traveling that fast, pass right through a planet. That's why when you're decelerating, your navigation is extremely important that you don't start rematerializing inside a sun or a planet.
 
 [02:56:28] Art Bell:  
 No, no, very, very uncomfortable indeed. You would just go.
@@ -3716,7 +3752,13 @@ Along those lines, yes.
 Right, that I understand. But for this thing to have done what it, the way it looks, yeah. Once again, it goes back to where it looks like alloys that grew. That's the only way I can describe it.
 
 [03:20:33] Art Bell:  
-That grew. We'll see that. That would make sense. And of course, in our real world, the one we know for sure about, we are beginning to experiment now with nanotechnology, and maybe we're just starting down that road, or maybe we've been sent down that road.
+That grew.
+
+[03:20:34] David Adair:  
+That grew.
+
+[03:20:34] Art Bell:  
+Well, see, that- that would make sense. And of course, in our real world, the one we know for sure about, we are beginning to experiment now with nanotechnology, and maybe we're just starting down that road, or maybe we've been sent down that road.
 
 [03:20:52] David Adair:  
 I was going to say, wonder where they got the ideas, Art.

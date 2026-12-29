@@ -521,10 +521,10 @@ Well, I think that that's a piece of it. I think that there are so many pieces t
 That's a good point.
 
 [00:36:01] Michelle LaVigne:  
-And so a lot of us are getting different pieces of this puzzle, and some people are so covenant of their own piece that they don't want to look at anyone else's piece. So they're ignoring the other information that they're getting. It was, as a matter of fact, this was an issue for me recently when I took over as editor of Contact Forum magazine. The contact in Contact Forum was an issue for me. What is contact? What denotes contact? Being a physical abductee, being a person who has had physical interactions with non-human intelligence, not just Greys, but with other other or seemingly other races. I can qualify that one too. Having these contacts, it's easy for me to say contact is walking on a spaceship, touching an alien, talking to an alien. This is contact.
+And so a lot of us are getting different pieces of this puzzle, and some people are so covenant of their own piece that they don't want to look at anyone else's piece. So they're ignoring the other information that they're getting. It was, as a matter of fact, this was an issue for me recently when I took over as editor of Contact Forum magazine. The contact in Contact Forum was an issue for me. What is contact? What denotes contact? Being a physical abductee, being a person who has had physical interactions with non-human intelligence, not just Greys, but with other other or seemingly other races. I can qualify that one too. Having these contacts, it's easy for me to say contact is walking on a spaceship, touching an alien, talking to an alien. This is contact, okay?
 
-[00:36:50] Art Bell:  
-Okay. Oh yes.
+[00:36:49] Art Bell:  
+That's con- Oh yes.
 
 [00:36:51] Michelle LaVigne:  
 But there are other pieces to this puzzle. Pieces that I have no concept of understanding, and that I could not explain to you. Pieces that I haven't even heard of yet. I mean, there are phenomenons. Look at Linda with her with the cattle mutilations. There's a piece of the puzzle nobody likes to look at.

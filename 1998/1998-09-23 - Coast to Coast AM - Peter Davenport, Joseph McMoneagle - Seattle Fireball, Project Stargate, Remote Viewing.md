@@ -1329,8 +1329,8 @@ All of the above, yes.
 [01:57:00] Joseph McMoneagle:  
 The day's activities, or all of the above.
 
-[01:57:01] Art Bell:  
-Yes.
+[01:57:00] Art Bell:  
+Oh, yes. Yes.
 
 [01:57:01] Joseph McMoneagle:  
 Right. You were probably not in as much control as you are normally. I imagine doing the radio show, you're very structured about your time.

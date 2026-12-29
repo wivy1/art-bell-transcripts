@@ -1418,7 +1418,13 @@ Yes, and I tend to agree with Doctor Richards on that last appraisal that he was
 Okay.
 
 [02:38:26] Caller 4 (Steve):  
-Ah, oh, and I should say to you, Mr. Bell, I really appreciate your show. You bring out the best in everybody.
+Ah, oh, and I should say to you, Mr. Bell, I really appreciate your show.
+
+[02:38:32] Art Bell:  
+Thank you.
+
+[02:38:32] Caller 4 (Steve):  
+You bring out the best in everybody.
 
 [02:38:34] Art Bell:  
 Kind of.

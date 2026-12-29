@@ -34,7 +34,13 @@ That's very true. It's provocative. It's fun to listen to. It's fun. It's just f
 Good.
 
 [00:24:56] Caller 1 (Steve):  
-But you had mentioned it a little while ago. The scientist searching for the moment of creation. Yes. I think it's personally. I think it's a critical thing for science to do. I think if they were to find that moment of creation, as I told your screener, it would also validate scripture in the second letter of Peter that explains the end result of the Big Bang. In the second Peter, it talks about all the elements will be dissolved with a loud noise and fire,
+But you had mentioned it a little while ago. The scientist searching for the moment of creation. And -
+
+[00:25:05] Art Bell:  
+Yes.
+
+[00:25:06] Caller 1 (Steve):  
+I think it's - personally, I think it's a critical thing for science to do. I think if they were to find that moment of creation, as I told your screener, it would also validate scripture in the second letter of Peter that explains the end result of the Big Bang. In the second Peter, it talks about all the elements will be dissolved with a loud noise and fire,
 
 [00:25:32] Art Bell:  
 But Steve, let me stop you and just ask you one quick question: If instead of validating what you believe and have faith is true, it were to prove that there was some reason in physics to explain what happened other than God, how would you handle that?
@@ -285,7 +291,19 @@ Right.
 Are nothing more than, as you point out, random number generators. Are they really random, Dean? That would seem. It sounds like an easy job, but it isn't all that easy, is it, to actually make it random?
 
 [00:45:13] Dean Radin:  
-To make a truly random device is more difficult than it may seem. It's true because if you have some kind of circuit that is not shielded, for example, then if somebody brings a magnet or some other source of electromagnetism near it, it could influence the generation of the bits. Exactly. These circuits are designed so that they're in metal cages. Metal cages are grounded to the PC. They operate on the battery output, or they're a controlled power supply from the PC and lots of other things to ensure that it is as random as we know how to make.
+To make a truly random device is more difficult than it may seem.
+
+[00:45:18] Art Bell:  
+Uh-huh.
+
+[00:45:19] Dean Radin:  
+It's true because if you have some kind of circuit that is not shielded, for example, then if somebody brings a magnet or some other source of electromagnetism near it, it could influence the generation of the bits.
+
+[00:45:32] Art Bell:  
+Exactly.
+
+[00:45:32] Dean Radin:  
+So these circuits are designed so that they're in metal cages. Metal cages are grounded to the PC. They operate on the battery output, or they're a controlled power supply from the PC and lots of other things to ensure that it is as random as we know how to make.
 
 [00:45:51] Art Bell:  
 Okay, and these eggs are located in how many parts of the world? How many altogether?
@@ -809,7 +827,13 @@ Dean, why not? Let me give it a try.
 No, I wouldn't say no. I would say I'm agnostic.
 
 [01:42:55] Dean Radin:  
-One of the things that, in a sense, is required if you're going to call yourself a scientist is skepticism. And skepticism in its true sense simply means doubt that you are open minded, but you doubt until you have some reason to change the doubt into a belief. For me, the belief is based on data. I believe that some psychic effects are real because I see them often enough in the laboratory, and I know the conditions under which I've seen them. But at the same token, you don't want to be so open-minded that your brains fall out. That's right. So the scientists that I'm talking about who don't like this topic are there are of course professional skeptical societies, but I don't really regard them as true skeptics. People who specialize in debunking -
+One of the things that, in a sense, is required if you're going to call yourself a scientist is skepticism. And skepticism in its true sense simply means doubt that you are open minded, but you doubt until you have some reason to change the doubt into a belief. For me, the belief is based on data. I believe that some psychic effects are real because I see them often enough in the laboratory, and I know the conditions under which I've seen them. But at the same token, you don't want to be so open-minded that your brains fall out.
+
+[01:43:34] Art Bell:  
+That's right.
+
+[01:43:35] Dean Radin:  
+So the scientists that I'm talking about who don't like this topic are there are of course professional skeptical societies, but I don't really regard them as true skeptics. People who specialize in debunking -
 
 [01:43:53] Art Bell:  
 And now they're professional. They're professional skeptics, Dean.

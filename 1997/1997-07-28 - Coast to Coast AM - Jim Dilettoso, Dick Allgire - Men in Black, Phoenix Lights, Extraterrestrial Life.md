@@ -389,7 +389,19 @@ All of them start doing. I just taught it to Casper once, and then he got the ot
 Wow. All right, let's hear it.
 
 [00:36:47] Caller 6 (Karen):  
-Okay, let me Hope I don't have it too loud. Let me know. I'll just listen in. All right, go ahead. Give it a try. Here we go. Sure. Let's turn it up a little bit.
+Okay, let me Hope I don't have it too loud. Let me know. I'll just listen in.
+
+[00:36:52] Art Bell:  
+All right, go ahead. Give it a try.
+
+[00:36:53] Caller 6 (Karen):  
+Here we go.
+
+[00:36:54] Art Bell:  
+Sure.
+
+[00:36:58] Caller 6 (Karen):  
+Let me turn it up a little bit.
 
 [00:36:59] Art Bell:  
 Yup.
@@ -563,7 +575,13 @@ Oh, absolutely! Yeah,
 But nevertheless, if these animals have after lives and have some sort of substance that survives their physical death, then we need to rethink a lot of things about animals.
 
 [00:41:55] Caller 8 (Lisa):  
-Oh, I believe so, and I also think it depends very much on the sensitivity of the owner of the animal to the animal. There are people all the time who lose their animals and don't necessarily say they feel their presence afterwards. Sure. I think each of us has a certain sensitivity to our animals, and you said several times on the air that you are very much a cat lover. And we were very attached to our dog, and I think that just the that attachment somehow. Well, I'll give you an example. I would go to the grocery store several times, and if I had nothing for the dog, he wouldn't be on the deck waiting for me at the door. But that dog instinctively would know when I would come home from the grocery store, and I had bones or treats for him. He would be standing at my glass door waiting for me.
+Oh, I believe so, and I also think it depends very much on the sensitivity of the owner of the animal to the animal. There are people all the time who lose their animals and don't necessarily say they feel their presence afterwards.
+
+[00:42:11] Art Bell:  
+Sure.
+
+[00:42:12] Caller 8 (Lisa):  
+I think each of us has a certain sensitivity to our animals, and you said several times on the air that you are very much a cat lover. And we were very attached to our dog, and I think that just the that attachment somehow. Well, I'll give you an example. I would go to the grocery store several times, and if I had nothing for the dog, he wouldn't be on the deck waiting for me at the door. But that dog instinctively would know when I would come home from the grocery store, and I had bones or treats for him. He would be standing at my glass door waiting for me.
 
 [00:42:44] Art Bell:  
 That's because he read your mind, dear. I've got to go. I'm at the top of the hour. Thank you so very much, and take care. Dogs know when you're coming home, and maybe they know when you've got a little treat for them and they're extra ready. That would make sense, wouldn't it?
@@ -2081,7 +2099,13 @@ Yes. And he said, "You'll be contacted." And I said, "Well, you've got to be jok
 So you think you're dealing with the government?
 
 [02:00:02] Jim Dilettoso:  
-I think about that a lot. I deal with the government every day. I deal with DARPA. I deal with the Army. I deal with contractors of the government, such as TRW. Yep. And there are so many stratas and layers of the government, and when we would diagram those out, we would come to the conclusion that the octopus and the arm and the Council on Foreign Relations and the Trilateral Commission are themselves changing. At the same time, that all agencies of the government now have people who grew up in the '60s Who are in positions of authority?
+I think about that a lot. I deal with the government every day. I deal with DARPA. I deal with the Army. I deal with contractors of the government, such as TRW.
+
+[02:00:15] Art Bell:  
+Yep.
+
+[02:00:16] Jim Dilettoso:  
+And there are so many stratas and layers of the government, and when we would diagram those out, we would come to the conclusion that the octopus and the arm and the Council on Foreign Relations and the Trilateral Commission are themselves changing. At the same time, that all agencies of the government now have people who grew up in the '60s Who are in positions of authority?
 
 [02:00:48] Art Bell:  
 So you were dealing with somebody of a this group was representing some sort of official organization of some kind.

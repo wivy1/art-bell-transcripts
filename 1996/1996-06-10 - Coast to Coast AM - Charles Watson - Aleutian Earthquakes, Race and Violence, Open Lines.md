@@ -405,10 +405,10 @@ All right, let's give it a try. West of the Rockies, you're on the air. Where ar
 Kodiak Island, Alaska, Art. How are you doing tonight?
 
 [00:26:24] Art Bell:  
-Fine. Kodiak Island, huh? What? Yeah,
+Fine. Kodiak Island, huh? Uh, what can-
 
 [00:26:27] Caller 1:  
-We're at the beginning.
+Yep, we're at the beginning.
 
 [00:26:28] Art Bell:  
 You're at the beginning of the Aleutians.
@@ -537,7 +537,13 @@ Well, we we very much appreciate, and and you say you did, you you felt it go.
 I woke up, and nothing wakes me up except your show.
 
 [00:31:39] Art Bell:  
-All right. Well, we deeply appreciate the call, and keep your feet on the ground.
+All right. Well, we deeply appreciate the call, and-
+
+[00:31:44] Caller 2:  
+Okay.
+
+[00:31:44] Art Bell:  
+Keep your feet on the ground.
 
 [00:31:45] Caller 2:  
 Yeah.
@@ -1522,7 +1528,7 @@ I don't like the other races here. Period.
 You don't.
 
 [01:26:52] Caller 12 (Jeff):  
-Yeah, and the race war, it's coming. But my point of the call was-
+Yeah, and the race war, it's coming. But my point of the call was, Art-
 
 [01:26:55] Art Bell:  
 But if they were gone, then who would you hate?

@@ -3039,7 +3039,13 @@ And they fooled everyone. And I'm still not actually convinced that they did it.
 Absolutely. Well, I don't know about aerial. We've got ground photos, and obviously, Doug and Dave would have been hard pressed to get to Nebraska. You know,
 
 [02:42:02] Caller 43:  
-Doug and Dave. Yeah. Well, they are retired, aren't they?
+Doug and Dave.
+
+[02:42:03] Art Bell:  
+Yeah.
+
+[02:42:04] Caller 43:  
+Well, they are retired, aren't they?
 
 [02:42:05] Art Bell:  
 They're the two pub guys. Yeah.

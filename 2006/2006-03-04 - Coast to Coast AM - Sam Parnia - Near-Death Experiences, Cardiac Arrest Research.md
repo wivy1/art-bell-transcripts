@@ -1505,7 +1505,13 @@ Oh yes.
 We simply don't have a tool or a machine that can show us thoughts and consciousness yet. It doesn't mean that we won't have it, but we don't have it yet. So, how that relates to consciousness in terms of energy, of course, we simply don't know because we don't know what consciousness is yet.
 
 [02:07:43] Art Bell:  
-Well, no, but it makes the fact that energy does not die. I guess you know gives people hope. It it it, and it's true. Energy does not die. That's right. I suppose the most you could say is, well, it might disperse randomly and just sort of become something else, but it doesn't die. So, I don't know. This is all. This is all really something to even contemplate, even to think about, and certainly very difficult to get funding for. Where would you first think you would look for funding? Not to the government, I presume, but to some wealthy individual who wants answers.
+Well, no, but it makes the fact that energy does not die. I guess you know gives people hope. It it it, and it's true. Energy does not die.
+
+[02:07:53] Sam Parnia:  
+That's right.
+
+[02:07:54] Art Bell:  
+I suppose the most you could say is, well, it might disperse randomly and just sort of become something else, but it doesn't die. So, I don't know. This is all. This is all really something to even contemplate, even to think about, and certainly very difficult to get funding for. Where would you first think you would look for funding? Not to the government, I presume, but to some wealthy individual who wants answers.
 
 [02:08:29] Sam Parnia:  
 I think I mean either a philanthropist who is interested in supporting scientific research, or ultimately medical charities that deal with understanding what happens during cardiac arrest, because essentially we are studying the human mind and consciousness during that time. And as I pointed out, there are reports that consciousness may continue during that time. Another way of obviously getting funding maybe potentially to try to, as I said, devise new therapies for people who have depressive illnesses, based upon identifying which areas of the brain become active after a near-death experience,

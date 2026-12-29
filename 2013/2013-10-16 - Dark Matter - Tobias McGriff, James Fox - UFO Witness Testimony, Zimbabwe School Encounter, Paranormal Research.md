@@ -983,7 +983,7 @@ Well, you've said it yourself. As we hear this description, yet another one, the
 I think they-
 
 [02:28:27] James Fox:  
-Go.
+Tobias, you go.
 
 [02:28:28] Tobias McGriff:  
 Well, I do think they are connected. I mean, because we're using the same terms. I mean, we're talking about working, oftentimes with you know light and energy and dimensions and you know things that are impossible for us, very you know easy for them. And I and that's why one of the reasons I've kind of made the transition into looking you know at all things strange, if you will, because I think if we if I get pigeonholed into trying to explain all these events away as being just strictly paranormal or strictly metal craft, you know off planet metal craft, I think I'm going to miss the big picture. And so I'm trying to take a body of evidence from all these different perspectives, hearing what everybody has to say, and then trying to come up with a theory, and it's an early work for me, so I don't have many conclusions. But I do have that hunch that was enough to get me involved in multiple genres to try to dig a little deeper. And because the explanations that are being given, I mean, just going back to Varginha, you know, for a moment, they eventually tried to pawn off that creature as being a homeless person that had lived in Varginha. I mean-

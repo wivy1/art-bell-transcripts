@@ -2984,10 +2984,16 @@ Well, they might have, but they didn't have another set of prints to run them ag
 Oh, I see. So if he had never
 
 [02:30:30] Edmund Pankau:  
-Got to have a base to run them against,
+You got to have a base to run them against.
 
-[02:30:32] Art Bell:  
-I see. So if you can come up with something with his fingerprints on it, caller, there's a great idea for you.
+[02:30:31] Art Bell:  
+Ah, I see.
+
+[02:30:32] Edmund Pankau:  
+Okay?
+
+[02:30:33] Art Bell:  
+So if you can come up with something with his fingerprints on it, caller, there's a great idea for you.
 
 [02:30:38] Edmund Pankau:  
 Or if he was in the military, just tell them, you know, he did have his prints, etc.
@@ -3349,10 +3355,10 @@ Well, I okay, I'm from Wichita Falls, but anyway, it's nice to have hear you guy
 Well, it's not that kind of world. I guess I wish it was that way too, but it really isn't. Information is free-flowing, and the dollar really does buy whatever you want. Ed mentioned that he thought we were headed for a depression. Somebody in Charleston, South Carolina, Steve wants you to elaborate. Why do you think we're headed for a depression?
 
 [02:46:14] Edmund Pankau:  
-Well, I think that we're that a lot of the stock market stuff that's all going now is artificial hype. That we are approaching the same frenzy that we had in 1929. It's
+Well, I think that we're that a lot of the stock market stuff that's all going now is artificial hype. That we are approaching the same frenzy that we had in 1929.
 
 [02:46:26] Art Bell:  
-Another way of saying irrational exuberance.
+It's another way of saying irrational exuberance.
 
 [02:46:29] Edmund Pankau:  
 Well, that's number one. Number two, we can look at the public record and see there's more bankruptcies now than ever in history, meaning more people have less money. Number three, the credit card debt is higher now than any time in history. So the average Joe is spending more than he's making. Companies are downsizing. There's a lot of signs that the bubble is filling with air, and like any other bubble, it reaches a certain point and then pop. And you know, it may not be tomorrow, but that day is certainly on the tracks and it's headed this way.

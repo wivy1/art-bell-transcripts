@@ -1487,7 +1487,13 @@ There's a documentary movie. I see it every now and then on the late show called
 Yep.
 
 [02:51:13] Caller 2 (Mark):  
-He was the one guy who could identify this spearhead, being the romantic warrior that he was. What do you think of that? Is that - any truth to that? Do you think?
+He was the one guy who could identify this spearhead, being the romantic warrior that he was. What do you think of that? Is that - any truth to that?
+
+[02:51:21] Glenn Kimball:  
+You're right.
+
+[02:51:21] Caller 2 (Mark):  
+Do you think?
 
 [02:51:22] Glenn Kimball:  
 I've been telling Art all night that so many of the artifacts from the time of Jesus have been sought and been found, and that's a subject for an entire new show.

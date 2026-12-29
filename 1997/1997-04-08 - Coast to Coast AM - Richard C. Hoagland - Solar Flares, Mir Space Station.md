@@ -23,7 +23,19 @@ And it's headed our way, huh?
 Yes. The bad news is maybe several billion dollars' worth of satellites could be damaged or made into useless junk. The good news is there's no danger to human beings or animals or pets or whatever, and there could be a rather spectacular light show in the northern skies when this stuff hits the magnetosphere of the Earth and creates the aurora borealis.
 
 [00:00:40] Art Bell:  
-Richard, I react more to the bad news. You see, I have about three satellite hops that are required to get me from here to there, wherever there is. Yes. And if it takes out one of my satellites, it takes out me.
+Richard, I react more to the bad news. You see, I have about three satellite hops that are required to get me from here to there,
+
+[00:00:50] Richard C. Hoagland:  
+Yes.
+
+[00:00:50] Art Bell:  
+wherever there is.
+
+[00:00:51] Richard C. Hoagland:  
+Yes.
+
+[00:00:52] Art Bell:  
+And if it takes out one of my satellites, it takes out me.
 
 [00:00:56] Richard C. Hoagland:  
 We'll be listening to a lot of dead air.

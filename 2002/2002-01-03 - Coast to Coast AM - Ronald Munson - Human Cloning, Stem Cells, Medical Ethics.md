@@ -1642,8 +1642,8 @@ Indeed, I have.
 [02:15:20] Art Bell:  
 Ah, so we really are
 
-[02:15:22] Ronald Munson:  
-At the institute in Edinburgh.
+[02:15:21] Ronald Munson:  
+Ian Wilmut at the institute in Edinburgh.
 
 [02:15:24] Art Bell:  
 So we're moving right along here.

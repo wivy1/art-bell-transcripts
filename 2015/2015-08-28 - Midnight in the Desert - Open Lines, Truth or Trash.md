@@ -473,14 +473,20 @@ Right.
 [00:22:22] Caller 14 (Shane):  
 So they come and they talk to me. And after about 30 minutes of discussion, they determined that I didn't mean any harm. I had to pay a $650 fine, plus I had to sign a contract which clearly states that I cannot get within 30 miles of that site. Or the contract said things will not go well.
 
-[00:22:49] Art Bell:  
-Yeah, how do you drive on the highway?
+[00:22:47] Art Bell:  
+Oh my God. Well, how do you even- Yeah, how do you drive on the highway?
 
 [00:22:53] Caller 14 (Shane):  
 Well, what do you mean?
 
 [00:22:53] Art Bell:  
-I mean, how far? Well, let me ask you this: How far in were you when they got you?
+I mean, how far? Well, let me ask you this: How far in were you when they-
+
+[00:22:58] Caller 14 (Shane):  
+Well-
+
+[00:22:59] Art Bell:  
+When they got you?
 
 [00:23:00] Caller 14 (Shane):  
 I think it was time. I don't know how far I was in. I think it was, but I know it was about two minutes.

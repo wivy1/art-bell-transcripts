@@ -1190,7 +1190,7 @@ So you stand by that.
 We stand by that. Yes.
 
 [01:27:59] Art Bell:  
-Here's another one. Major Dames has prophesized on social implications of the defective AIDS vaccine, especially those refusing it. Please don't let them get away without describing the biological complications of said vaccine. What medical problems does the mark of the beast cause in people? Is it just an ulcerated skin mark? What complications arise, justifying becoming a societal outcast by refusing to receive it? Gary in Berkeley.
+Mm-hmm. Here's another one. Major Dames has prophesized on social implications of the defective AIDS vaccine, especially those refusing it. Please don't let them get away without describing the biological complications of said vaccine. What medical problems does the mark of the beast cause in people? Is it just an ulcerated skin mark? What complications arise, justifying becoming a societal outcast by refusing to receive it? Gary in Berkeley.
 
 [01:28:34] Edward A. Dames:  
 Well, first of all, it wasn't prophecy. The prophets that we- the only prophets that we know were essentially Old Testament prophets. Generally, some New Testament prophets, people who were shanghaied by some system out there. Might call it God or whatever you choose, whatever word. They were shanghaied and they were forced. Information was forced on them. Their noses were held right in it. Those are the prophets. I don't prophesy. Now, we interpret in terms of contemporary meanings what the Old Testament and New Testament prophets were saying. That was this project over the last two months. Specifically, what is wrong with this AIDS vaccine? I don't know. We can find out. In fact, I probably should do more work and find out what exactly is wrong with the vaccine. But that notwithstanding, it still is the information that we came up with, and that if one believes the Bible, the mark of the beast, which turns out to be this AIDS vaccine, is going to cause the things that were described in the Bible, and that is a noisome and grievous plague, some type of a mark that we'll deal with, and the death of infants. Now, perhaps it reinfects or infects the population, but I'm just guessing. We'll do more work and find out. But right now, it's a moot point. My specific goal was to get the word on the street. I'm not trying to convince anyone.
@@ -1460,7 +1460,7 @@ The downside is two. One is now that you have knowledge you could- you would nev
 That's right.
 
 [01:50:22] Edward A. Dames:  
-It can be- it can carry knowledge. It can carry some heavy, heavy cost.
+It can be- it can carry- knowledge can carry some heavy, heavy cost.
 
 [01:50:27] Caller 3:  
 How receptive do you find people to be to you giving them this information?
@@ -1871,7 +1871,7 @@ Surely missed, and you're in our prayers. I just want to make sure I have this r
 Oh, quite clear. Yes.
 
 [02:13:52] Caller 9:  
-Okay. Then I have a comment. I think, Art-
+Okay. Then I have a comment. I think, Art, I think-
 
 [02:13:53] Art Bell:  
 An AIDS- an inoculation for an AIDS vaccine.

@@ -1916,10 +1916,10 @@ I am not a baseball, football, any sports fan, maybe you know Cal Ripken, maybe 
 And I'll just bet nobody's given you a 20-minute standing ovation.
 
 [02:40:54] Caller 24:  
-No, I mean my kids have once in a while clapped once. I mean, I
+No, I mean my kids have once in a while clapped once.
 
-[02:40:58] Art Bell:  
-Look. I I don't want to thank you. First of all, thank you for the commercial. I've got to run. Thank you for the commercial. It's better than I could have said it. Look, I don't begrudge Cal Ripken. I'm just not a baseball fan. That's all. And his attendance is laudable, and the worship he got from his fans is fine. I, you know, it's okay. It's just not something that flips my switch. I guess so. I in no way denigrate Cal Ripken. Congratulations, Cal Ripken. Now maybe that guy will be happy. I doubt it, though. Wild card line, you're on the air.
+[02:40:57] Art Bell:  
+I mean, I, I, I, look, I, I don't want to- Thank you. First of all, thank you for the commercial. I've got to run. Thank you for the commercial. It's better than I could have said it. Look, I don't begrudge Cal Ripken. I'm just not a baseball fan. That's all. And his attendance is laudable, and the worship he got from his fans is fine. I, you know, it's okay. It's just not something that flips my switch. I guess so. I in no way denigrate Cal Ripken. Congratulations, Cal Ripken. Now maybe that guy will be happy. I doubt it, though. Wild card line, you're on the air.
 
 [02:41:37] Caller 25:  
 Good morning, Art. I'm calling from Houston.

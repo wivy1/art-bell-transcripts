@@ -995,7 +995,13 @@ Is that really correct?
 Oh yeah, yeah. A lot of it was a pretty well. It was just- it was an accepted doctrine in the early church. Pretty much got the nix put to it in 325 A.D. at the Council of Nicaea, and then it was really tacked down at the Second Council of Constantinople under Justinian.
 
 [01:06:56] Art Bell:  
-What do you think those debates were like? Pardon me. At the Council of Nicaea. Council of Nicaea. What do you think those debates were like?
+What do you think those debates were like?
+
+[01:06:58] Bryan Jameison:  
+Pardon me?
+
+[01:06:59] Art Bell:  
+At the Council of Nicaea. Council of Nicaea. What do you think those debates were like?
 
 [01:07:03] Bryan Jameison:  
 I don't know. I mean, you have a bunch of grown men deciding how many angels you can put on the head of a pin. You know, I don't think that's particularly enlightening. But they argued about everything, including the status of the Virgin Mary.
@@ -1145,7 +1151,13 @@ That's interesting, isn't it?
 But invariably, if some misfortune befalls you, one of the gestures is to clutch your breast and say, "Oh my God, what did I ever do to deserve this?" Now, why would we all say that? Because we all do. And I would say you did something, because I don't. There's nothing out there trying to get you, you know.
 
 [01:13:20] Art Bell:  
-Well. Yeah, there's karma. Sure. Yeah, there's this thing from a previous life, but it seems you know, it does to somebody in the conscious state who's not reading their subconscious in their past lives. It seems just like, what the hell did I do to deserve this?
+Well. Yeah, there's karma.
+
+[01:13:24] Bryan Jameison:  
+Sure.
+
+[01:13:25] Art Bell:  
+Yeah, there's this thing from a previous life, but it seems you know, it does to somebody in the conscious state who's not reading their subconscious in their past lives. It seems just like, what the hell did I do to deserve this?
 
 [01:13:40] Bryan Jameison:  
 Yeah, exactly right.
@@ -1208,7 +1220,13 @@ Yeah.
 So I just wanted to hit you with that question. So you have also done some of the same sort of investigation. I mean, there must be times where curiosity gets better of you, and you get some detail of a recent past life that is checkable.
 
 [01:17:47] Bryan Jameison:  
-Sure, sure. I've had people that died in the death camps, and they looked down and they read the tattoo, the number on their arm, and they checked out the because the Jewish people have all the names of all the people that died. Oh yes, they've gone and they've checked out, and sure enough, there's Amy Rosen who died in the death camp, and the number was the same.
+Sure, sure. I've had people that died in the death camps, and they looked down and they read the tattoo, the number on their arm, and they checked out the because the Jewish people have all the names of all the people that died.
+
+[01:18:01] Art Bell:  
+Oh yes.
+
+[01:18:01] Bryan Jameison:  
+They've gone and they've checked out, and sure enough, there's Amy Rosen who died in the death camp, and the number was the same.
 
 [01:18:09] Art Bell:  
 Oh, the Nazis were fastidious record keepers.
@@ -1856,10 +1874,16 @@ Now the villains always think they're doing the right thing.
 Yeah, and they usually do it in the name of their god too.
 
 [01:54:51] Bryan Jameison:  
-Yeah, that happens too. Yeah. So rich one time, poor another time. Male one time, female another time. What's interesting? God-fearing
+Yeah, that happens too. Yeah. So rich one time, poor another time. Male one time, female another time. What's interesting-
 
-[01:55:02] Art Bell:  
-Person one time, atheist the next time.
+[01:55:01] Art Bell:  
+God-fearing person one time, athei-
+
+[01:55:03] Bryan Jameison:  
+Pardon me?
+
+[01:55:04] Art Bell:  
+Atheist the next time?
 
 [01:55:06] Bryan Jameison:  
 Well, I bumped into atheists in past lives. Yeah, I bumped into atheists. All religious.

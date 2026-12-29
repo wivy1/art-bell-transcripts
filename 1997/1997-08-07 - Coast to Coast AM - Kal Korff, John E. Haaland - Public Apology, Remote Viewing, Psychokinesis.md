@@ -1733,7 +1733,13 @@ from a young teenage boy.
 Right.
 
 [02:18:54] Art Bell:  
-She immediately woke up. This is all well documented. Yeah. Had all the cravings of a young teenage boy. She wanted beer and pizza. Ah. She then later, with absolutely no knowledge, because transplant recipients don't get that knowledge, she dreamed the name of her donor. Now, is that in the avenue of what you were just discussing?
+She immediately woke up. This is all well documented.
+
+[02:18:58] John E. Haaland:  
+Yeah.
+
+[02:18:59] Art Bell:  
+And had all the cravings of a young teenage boy. She wanted beer and pizza. Ah. She then later, with absolutely no knowledge, because transplant recipients don't get that knowledge, she dreamed the name of her donor. Now, is that in the avenue of what you were just discussing?
 
 [02:19:22] John E. Haaland:  
 It's really fascinating you ask that because I've had several people write to me just about that and send me that case, and I, it gets back into. I will speculate here. I'm not saying I know the answer, but my guess would be, is that memory is distributed in more places than neurons. That is memory. Memory, longer term memory is associated usually with a protein molecule.

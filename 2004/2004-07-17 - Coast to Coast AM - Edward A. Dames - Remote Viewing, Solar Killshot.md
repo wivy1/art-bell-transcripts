@@ -170,10 +170,10 @@ You know, I mean, he did a lot of good research on the JFK assassination. I mean
 You are somebody. You are obviously somebody who believes it was an inside job. Yes.
 
 [00:30:20] Caller 3:  
-Well, you know, I think that our history goes back to that. If you take a look at like 1898-
+Well, you know, I think that our history goes back to that. If you take a look at like 1898 and, uh, uh-
 
 [00:30:24] Art Bell:  
-And is that a yes?
+Is that, is that, is that a yes?
 
 [00:30:26] Caller 3:  
 Yes, I do.

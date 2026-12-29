@@ -3123,10 +3123,10 @@ Several cups of tea,
 And back of these days used to smoke the best marijuana. Yes, the smoke will get her warm. Ha! And again. Yes, the smoke will get her warm. From the similar to reverse on Clinton tonight. They pay for dope, whatever that means, referring to the FDA. Okay, and here's your favorite reversal. I haven't played it for a while now. This is my daughter reaching. I'm chasing her around the room with the tape player.
 
 [02:28:04] Art Bell:  
-This is my favorite. Yes, and he's actually got a tape player in her face. This is before she could talk, folks. This is
+This is my favorite. Yes, and he's actually got a tape player in her face. This is before she could talk, folks.
 
 [02:28:09] David John Oates:  
-Before she could talk, and she reaches out for it. And backwards, what's that? And again, an exceptionally clear reversal. That?
+This is before she could talk, and she reaches out for it. And backwards, what's that? And again, an exceptionally clear reversal. That?
 
 [02:28:32] Art Bell:  
 Oh, so clear.

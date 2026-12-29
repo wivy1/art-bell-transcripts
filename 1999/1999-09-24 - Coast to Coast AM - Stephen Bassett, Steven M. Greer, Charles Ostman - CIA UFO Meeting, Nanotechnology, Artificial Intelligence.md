@@ -535,7 +535,19 @@ So they have.
 In today's complex military scenarios, where you have mixed services, often with mixed cultures, and now of course with mixed genders.
 
 [01:04:53] Art Bell:  
-Yeah, but do they? Yeah, come on now, though. Do they really have a conscious conscience about this, or wait a minute, or are they simply calculating odds and losses and that sort of thing in a very cold fashion?
+Yeah, but do they? Yeah, come on now, though. Do they really have a conscious conscience about this, or-
+
+[01:04:59] Charles Ostman:  
+Well, I, you know, there's, there's-
+
+[01:04:59] Art Bell:  
+Or, or, or, or, wait a minute.
+
+[01:05:01] Charles Ostman:  
+Okay.
+
+[01:05:01] Art Bell:  
+Or are they simply calculating odds and losses and that sort of thing in a very cold fashion?
 
 [01:05:10] Charles Ostman:  
 That this is just in the world of autonomous agents in a synthetic environment for the purpose of assuming what kinds of emergent behaviors would occur under duress. But what I would, what I want to go into next, of course, are independent sentient engines which are designed really to adapt and evolve their knowledge base according to input stimuli, and this is where it gets a little closer to the-

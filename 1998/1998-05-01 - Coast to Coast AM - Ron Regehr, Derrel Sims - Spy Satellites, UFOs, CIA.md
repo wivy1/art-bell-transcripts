@@ -1296,7 +1296,7 @@ Dead on my end.
 Dead on your end.
 
 [01:03:18] Ron Regehr:  
-That's when I sent you the fax. There's something going on here.
+That's when I sent you the fax. I thought, there's something going on here.
 
 [01:03:23] Art Bell:  
 And Derrel, what about yours?

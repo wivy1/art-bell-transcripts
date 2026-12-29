@@ -413,16 +413,16 @@ And we're getting the same thing up here. You are getting a heck of a lot of win
 Well, listen, we're almost out of time. But what I was going to suggest is, if it would be, you could say, good for us, more rain, and/or good for Russia if they were involved, then it would have to be bad for some people in third-world nations who would be expecting either rain or dry, depending on what was "quote" normal for them.
 
 [00:42:25] Caller 5 (John):  
-Well, you know the one thing you said before about the scientists. You know, like you know, you don't have the trust in them. I don't know if they know what they're doing when they're playing. Do you? Do you trust them?
+Well, you know the one thing you said before about the scientists. You know, like you know, you don't have the trust in them. I don't know if they know what they're doing when they're playing with the weather.
 
-[00:42:35] Art Bell:  
-I don't. Right.
+[00:42:34] Art Bell:  
+Do you? Do you trust them?
 
-[00:42:37] Caller 5 (John):  
-All right.
+[00:42:35] Caller 5 (John):  
+I don't.
 
-[00:42:37] Art Bell:  
-Have a good night, sir. We certainly agree. Coming next, mass extinctions. They've happened before. Will they happen again? What do you think?
+[00:42:36] Art Bell:  
+Right. All right. Have a good night, sir. We certainly agree. Coming next, mass extinctions. They've happened before. Will they happen again? What do you think?
 
 [00:44:59] Art Bell:  
 Top of the morning, or whatever time of day it is to you. I am Art Bell. Coming up in a moment, Professor Peter D. Ward, who wrote a book with the elegant title *Rivers in Time*. Oh, I really like that title, *Rivers in Time: The Search for Clues to Earth's Mass Extinctions*. It fits quite well, I think you'll find, into a lot of what we've talked about on this program. The professor has traveled the earth in search of clues to what's happened before we got here and may occur, if you want to think about it this way, after we're gone. So that's what's coming up if you'll just stay exactly where you are. This is Coast to Coast AM.
@@ -445,13 +445,19 @@ Astrobiologists?
 [00:48:13] Peter D. Ward:  
 Yes, this is NASA's new big thing. It's called the NASA Astrobiology Institute.
 
-[00:48:21] Art Bell:  
-Uh-huh. So we're good friends here with NASA.
+[00:48:20] Art Bell:  
+Uh-huh.
+
+[00:48:21] Peter D. Ward:  
+So, they're-
+
+[00:48:22] Art Bell:  
+Yes, I'm- we're good friends here with NASA.
 
 [00:48:24] Peter D. Ward:  
 Yep. Well, I'm getting to be.
 
-[00:48:24] Art Bell:  
+[00:48:28] Art Bell:  
 You take the position- I really like your book title, "Rivers in Time." That's really good.
 
 [00:48:32] Peter D. Ward:  
@@ -2159,10 +2165,10 @@ Professor, you know so much about what may well happen, what's happened in the p
 Well, Art, how about this? I'll come down to your trailer. We'll spend a month together. How about co-authoring it? I'd love to spend some time with you.
 
 [02:57:58] Art Bell:  
-I would- I would love- I'd absolutely love to do that.
+I would- I would love- I'd absolutely love to do that, and-
 
 [02:58:02] Peter D. Ward:  
-And well, get me on the show again. You know where I am, and I'm happy. Anytime you want me, I'll be here.
+Well, get me on the show again. You know where I am, and I'm happy. Anytime you want me, I'll be here.
 
 [02:58:07] Art Bell:  
 I'll actually consider that. I've tried. I've been swearing off writing another book. I've got four under my belt, three more than anybody's supposed to have, and-
