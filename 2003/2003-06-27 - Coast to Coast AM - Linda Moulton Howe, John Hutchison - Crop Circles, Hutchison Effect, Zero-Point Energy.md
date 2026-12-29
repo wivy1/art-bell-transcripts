@@ -1060,13 +1060,22 @@ Little shot to give it memory.
 A little shot. If your idea hadn't worked, John, it would blown up in your face.
 
 [01:21:26] John Hutchison:  
-I've worked around 10 million volts with Tesla coils. Sorry.
+I've worked around 10 million volts with Tesla coils, Art.
 
 [01:21:29] Art Bell:  
-I can imagine you have. I've burned my hair off yet, but you know.
+Well, I can imagine you have.
+
+[01:21:32] John Hutchison:  
+I haven't burned my hair off yet, but you know.
 
 [01:21:34] Art Bell:  
-Still 20,000 volts is pretty substantial.
+Still 20,000 volts is
+
+[01:21:36] John Hutchison:  
+Pretty, pretty-
+
+[01:21:37] Art Bell:  
+substantial.
 
 [01:21:37] John Hutchison:  
 Give you quite a jump, that's for sure.

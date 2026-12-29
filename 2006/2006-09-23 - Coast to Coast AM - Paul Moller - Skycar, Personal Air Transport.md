@@ -215,13 +215,19 @@ My favorite.
 Yeah, and have you ever heard Seventh Sojourn?
 
 [00:33:38] Art Bell:  
-Oh, sure. Seventh Sojourn. Of course.
+Oh, sure.
+
+[00:33:38] Caller 5 (Fred):  
+The album Seventh Sojourn.
+
+[00:33:40] Art Bell:  
+Of course.
 
 [00:33:41] Caller 5 (Fred):  
-Okay. Well, there's a couple cuts on there you might want to consider for some bumper music, okay.
+Okay. Well, there's a couple cuts on there you might want to consider for some bumper music. "You and Me" is-
 
 [00:33:46] Art Bell:  
-I'll look into it.
+Okay, I'll- I'll look into it.
 
 [00:33:48] Caller 5 (Fred):  
 Pardon?
@@ -1294,10 +1300,16 @@ Hey, I got two questions for you. I was just wondering if you're still doing tha
 I have. Okay. The answer is I have all my ham gear here, and I'm in the process of getting the reciprocal licensing taken care of, and then I've got to approach the people here in the condominium building and see if I can get an antenna on the roof.
 
 [02:24:03] Caller 28:  
-Oh, okay. And I was also going to wonder if I had to send you my email address, so you could send me that tequila.
+Oh, okay. And I was also going to wonder if I had to send you my email address, so you could send me that tequila thing. That was- that was good.
 
-[02:24:09] Art Bell:  
-That thing was a riot, wasn't it? Absolutely a riot. Yeah, I'll see what I can do. Send me your email address, okay?
+[02:24:11] Art Bell:  
+That thing was a riot, wasn't it?
+
+[02:24:13] Caller 28:  
+That was good.
+
+[02:24:13] Art Bell:  
+Absolutely a riot. Yeah, I'll see what I can do. Send me your email address, okay?
 
 [02:24:19] Caller 28:  
 Okay, and best wishes to you and your wife.

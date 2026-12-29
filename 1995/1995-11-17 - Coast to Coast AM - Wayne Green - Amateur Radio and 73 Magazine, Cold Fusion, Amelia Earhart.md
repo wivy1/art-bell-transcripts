@@ -338,7 +338,13 @@ Fiddlesticks. Yeah, and I'm being polite.
 All right. Thank you.
 
 [00:16:35] Wayne Green:  
-When you go to any one of the ham flea markets, you see wonderful equipment for very inexpensive. As a matter of fact, you can get your first ham rig for you know under $200. That is. And have a little handie-talkie and start getting on the repeaters and talking. And a used, an old used transceiver and one that was built 20, 30 years ago is just as good as those today, as far as the signals are concerned and the way they operate. So, they don't cost much at all for a used transmitter or receiver.
+When you go to any one of the ham flea markets, you see wonderful equipment for very inexpensive. As a matter of fact, you can get your first ham rig for you know under $200.
+
+[00:16:49] Art Bell:  
+That is-
+
+[00:16:49] Wayne Green:  
+And have a little handie-talkie and start getting on the repeaters and talking. And a used, an old used transceiver and one that was built 20, 30 years ago is just as good as those today, as far as the signals are concerned and the way they operate. So, they don't cost much at all for a used transmitter or receiver.
 
 [00:17:10] Art Bell:  
 All right. Another question people will say is, all right, no-code license. All right. So how much study, how much work do I have to put into getting a license to get on the air so I can talk?
@@ -1108,7 +1114,13 @@ Right, I understand. All right, I have one quick technical question, and I don't
 Yep, I can explain that.
 
 [01:13:06] Art Bell:  
-Can you? How in the hell can that be? Where is that? And not at a weak, not a very weak return either, but a strong return. All right. How can that be?
+Can you? How in the hell can that be? Where is that? And not at a weak, not a very weak return either, but a strong return.
+
+[01:13:15] Wayne Green:  
+All right.
+
+[01:13:16] Art Bell:  
+How can that be?
 
 [01:13:16] Wayne Green:  
 Let me tell you. I was on a trip around the world a few years ago, and I stopped off to visit a fellow in Australia who was experimenting with moon bounce on two meters, and he had a humongous antenna system there.

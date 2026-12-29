@@ -475,7 +475,13 @@ Is there a way to actually, as you just put it, run it all backwards and know th
 Right. In a sense, we're imagining the universe like a balloon with all the matter of the universe on that balloon, and it's the balloon that's stretching. So it's not like the Big Bang is not an explosion in space and time where, let's say, a star can blow up in space time and it ejects material, and it's very clear where the origin of the explosion was. It was at the center of where the star used to exist, and you see all this material running away from that center. The Big Bang is a very, very different picture. You're imagining instead that the entire space-time itself is expanding, so that it's as though space itself and time itself was created in the Big Bang. So it's really a deep concept.
 
 [00:50:35] Art Bell:  
-So, in your opinion, then? I'm sorry, no space, no time prior to that instant.
+So, in your opinion, then-
+
+[00:50:35] Janna Levin:  
+And the explosion- Sorry?
+
+[00:50:37] Art Bell:  
+I'm sorry, no space, no time prior to that instant.
 
 [00:50:40] Janna Levin:  
 Right, no space, no time prior to that instant. Although that's the part that's foggy. So you know, I can come back and talk about what happened exactly at that instant. But we know pretty well that a fraction of a second after what we're calling that instant, space was expanding very rapidly, and material was flying around in that space. So it's like a balloon blowing up, as when the universe explodes, and all of the hot energy and matter in the cosmos is whirling around in that balloon. And we can that was even predicted before it was observed, and as a consequence of Einstein's theory of curved spacetime. It's interesting also that Einstein didn't really want to believe it himself. He was so shocked by this conjecture that the universe was expanding and that it had a beginning that he really resisted the idea. And it's really been borne out by observations. And Einstein absolutely capitulated. He realized that in fact the universe was expanding and it did have a beginning. Now exactly how that goes that's a whole interesting story. Was it the first time the universe kind of banged, so to speak, or were there cycles? Are there other sort of plumes of bubbles out there that are expanding also? And all of this is stuff that we still think about.

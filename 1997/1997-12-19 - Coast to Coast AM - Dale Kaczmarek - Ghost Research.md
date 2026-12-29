@@ -386,7 +386,13 @@ Absolutely, I know a person who does it.
 That's pretty much the same thing as having a ghost basically attached itself to a personal heirloom, an antique, or even, for instance, a whole house.
 
 [00:56:15] Art Bell:  
-Do you know Dannion Brinkley? Or know of him?
+Do you know, do you know Dannion Brinkley?
+
+[00:56:17] Dale Kaczmarek:  
+No.
+
+[00:56:17] Art Bell:  
+Or- or know of him?
 
 [00:56:19] Dale Kaczmarek:  
 No, I don't.

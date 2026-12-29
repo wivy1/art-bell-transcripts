@@ -620,7 +620,19 @@ When I first had you on, you told me you had a time travel catalog, and I though
 Oh God, I can't even number it. Oh geez, it must have been over 3,000.
 
 [00:41:08] Art Bell:  
-3,000. You offer this time travel catalog for what? Dollars still. $1. It is still $1. So inflation has not hit time. No. All right. I took in this time travel catalog. You of course go into a great explanation about what it is, blah blah blah. But you also have a drawing. I would call it a drawing. It's not exactly a schematic. It's more of a drawing of this. Like a typewriter.
+3,000. You offer this time travel catalog for what?
+
+[00:41:14] Steven Gibbs:  
+A dollar still.
+
+[00:41:15] Art Bell:  
+$1. It is still $1. So inflation has not hit time.
+
+[00:41:18] Steven Gibbs:  
+No.
+
+[00:41:20] Art Bell:  
+All right. I took in this time travel catalog. You of course go into a great explanation about what it is, blah blah blah. But you also have a drawing. I would call it a drawing. It's not exactly a schematic. It's more of a drawing of this. Like a typewriter.
 
 [00:41:40] Steven Gibbs:  
 Yeah, yeah. I would have had a photocopy done of the machine, but that was simpler.
@@ -983,7 +995,13 @@ All right, but I mean, why would a scientist say that it would send you to hell?
 Yeah, well, these were I think connected with the fallen angels spoke of in scriptures, but that's another story.
 
 [01:00:34] Art Bell:  
-Okay. All right. So that so now you've got the north field radiating electromagnetic energy into your belly button. Yeah. Like crazy, you've got the time coil around your head. You've determined where you want to go, and I assume at the moment that you turn the switch on.
+Okay. All right. So that so now you've got the north field radiating electromagnetic energy into your belly button.
+
+[01:00:43] Steven Gibbs:  
+Yeah.
+
+[01:00:44] Art Bell:  
+Like crazy, you've got the time coil around your head. You've determined where you want to go, and I assume at the moment that you turn the switch on.
 
 [01:00:52] Steven Gibbs:  
 Yeah, yeah. After everything's positioned, you then activate the switch for the space of three minutes. And if you're positioned over a grid point and the grid point is activated, you'll go physically. There'll be a flak. What'll happen is there'll be a flash of white light.
@@ -1037,13 +1055,25 @@ It could not nearly have been as effective as what you've got here.
 No, it. Since there was a lot of impurities in it, I got really a whiplash effect when it teleported.
 
 [01:02:48] Art Bell:  
-Yes. All right. So that's a long. You've been doing this a long time. That's well over a decade. Yeah. Now, now a lot of people are sitting out there right now saying, "Bologna, bologna." This thing isn't sending anybody anywhere. I'm not believing this for a second. Now, you have some evidence, don't you, of quite a number of people who have used your machine?
+Yes. All right. So that's a long. You've been doing this a long time. That's well over a decade.
+
+[01:02:56] Steven Gibbs:  
+Yeah.
+
+[01:02:57] Art Bell:  
+Now, now a lot of people are sitting out there right now saying, "Bologna, bologna." This thing isn't sending anybody anywhere. I'm not believing this for a second. Now, you have some evidence, don't you, of quite a number of people who have used your machine?
 
 [01:03:17] Steven Gibbs:  
 Yeah.
 
 [01:03:17] Art Bell:  
-And the best thing we can do now, I know that you could talk about other types of travel, but the best thing we can do is talk about incidents of actual physical time travel. Yeah. Give me an example.
+And the best thing we can do now, I know that you could talk about other types of travel, but the best thing we can do is talk about incidents of actual physical time travel.
+
+[01:03:28] Steven Gibbs:  
+Yeah.
+
+[01:03:29] Art Bell:  
+Give me an example.
 
 [01:03:31] Steven Gibbs:  
 Well, I sold the unit to a man down in Australia.

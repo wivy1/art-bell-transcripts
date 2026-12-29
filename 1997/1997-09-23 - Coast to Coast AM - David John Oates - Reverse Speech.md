@@ -2823,7 +2823,13 @@ Well, let me just do one more example on the test, okay?
 Sure.
 
 [02:05:00] David John Oates:  
-Then we're done. And the purpose of this test is very simply to discount the idea of suggestion or projection. You know, yes, of course. Reverse speech is real and it does exist, and I think we can disprove projection fairly, fairly easily. One of the reasons why I'm doing this is a major university in Australia has just come out with a report on reverse speech, and it's the first negative report to be issued yet. And which most and most of the reports and independent studies have all been very positive to reverse speech. But they're claiming that it is through suggestion only that people hearing the phrases. So we intend to combat that and do our official test of our own. We've got two universities in San Diego who have agreed to run it, and this is the first of it. So we have one last example left. And this is a musical piece. And does this say, "Wolf in white van, you're a quiet man," or that's vets still in Nam. And again. And forwards.
+Then we're done. And the purpose of this test is very simply to discount the idea of suggestion or projection. You know,
+
+[02:05:07] Art Bell:  
+Yes, of course.
+
+[02:05:08] David John Oates:  
+Reverse speech is real and it does exist, and I think we can disprove projection fairly, fairly easily. One of the reasons why I'm doing this is a major university in Australia has just come out with a report on reverse speech, and it's the first negative report to be issued yet. And which most and most of the reports and independent studies have all been very positive to reverse speech. But they're claiming that it is through suggestion only that people hearing the phrases. So we intend to combat that and do our official test of our own. We've got two universities in San Diego who have agreed to run it, and this is the first of it. So we have one last example left. And this is a musical piece. And does this say, "Wolf in white van, you're a quiet man," or that's vets still in Nam. And again. And forwards.
 
 [02:06:24] Art Bell:  
 Okay. Well, good luck to them because I couldn't get that one.
@@ -2907,7 +2913,25 @@ On the L, I want to play this again, and I was absolutely stunned, totally stunn
 Then set even greater land distance rover records on Mars by going a full six meters in autonomous fashion, as will be described later, over to this region behind these two rocks named Calvin and Hobbes.
 
 [02:14:16] David John Oates:  
-The forwards and the reversal is well. Actually, there's two reversals. The first one says, "Reveal the dark city." Reveal the dark city. Reveal the dark city. And the second one says, "And the white man's skull, we see it now hidden." The white man's skull, we see it now hidden. Oh yes. The white man's skull, we see it now hidden. And do that once more. The white man's skull, we see it now hidden. And you can go to Richard's website at `www.enterprisemission.com`, and you can actually see the plaque on the side of the lander that has what I think is a very clear picture of a white man's skull. Very chilling, and it was that actual image that Richard showed, and I think I played the reversal at the same time that sent this guy into a severe panic. He was really quite panicked and quite scared. Well, not scared, but very concerned.
+The forwards and the reversal is well. Actually, there's two reversals. The first one says, "Reveal the dark city." Reveal the dark city. Reveal the dark city. And the second one says, "And the white man's skull, we see it now hidden."
+
+[02:14:31] Matthew Golombek (recording):  
+The white man's skull, we see it now hidden.
+
+[02:14:33] Art Bell:  
+Oh yes.
+
+[02:14:34] Matthew Golombek (recording):  
+The white man's skull, we see it now hidden.
+
+[02:14:36] David John Oates:  
+And we'll do it once more.
+
+[02:14:38] Matthew Golombek (recording):  
+The white man's skull, we see it now hidden.
+
+[02:14:41] David John Oates:  
+And you can go to Richard's website at `www.enterprisemission.com`, and you can actually see the plaque on the side of the lander that has what I think is a very clear picture of a white man's skull. Very chilling, and it was that actual image that Richard showed, and I think I played the reversal at the same time that sent this guy into a severe panic. He was really quite panicked and quite scared. Well, not scared, but very concerned.
 
 [02:15:15] Art Bell:  
 All right.

@@ -218,7 +218,13 @@ No, no. And of course, I mean, for journalists, for people who've been in Hong K
 Yes.
 
 [00:28:26] Emily Lau Wai-hing:  
-And so it is. It's true that people just feel so, you know. They just feel that it is useless to take to the streets. They don't think we can change China, and also, of course, they feel quite comfortable right now. I mean, in Hong Kong, it's not as if we are all terribly intimidated yet, and the economy is not doing too badly. So the people feel they're okay. But if the- if and when the crackdown comes, I guess people will want to rush out and show, you know, how they feel.
+And so it is. It's true that people just feel so, you know. They just feel that it is useless to take to the streets. They don't think we can change China, and also, of course, they feel quite comfortable right now. I mean, in Hong Kong, it's not as if we are all terribly intimidated yet, and the economy is not doing too badly.
+
+[00:28:48] Art Bell:  
+Oh, no.
+
+[00:28:48] Emily Lau Wai-hing:  
+So the people feel they're okay. But if the- if and when the crackdown comes, I guess people will want to rush out and show, you know, how they feel.
 
 [00:29:00] Art Bell:  
 Would you lead them if it comes to that?
@@ -1079,7 +1085,13 @@ Well, for example, on a scanner, when you listen to a digital signal, you hear n
 Yeah.
 
 [01:58:11] Art Bell:  
-Meaningless. That just means that there's a digital signal that's changing your frequency every now and then, jumping to a clear frequency, and there is no more real protection for you than a regular. What you want is a total digital, true digital phone, not digital security codes. That's meaningless. Then you've got an analog signal. I can sit and listen to you all day on that.
+Meaningless. That just means that there's a digital signal that's changing your frequency every now and then, jumping to a clear frequency, and there is no more real protection for you than a regular. What you want is a total digital, true digital phone.
+
+[01:58:31] Caller 11:  
+Oh, okay.
+
+[01:58:32] Art Bell:  
+Not digital security codes. That's meaningless. Then you've got an analog signal. I can sit and listen to you all day on that.
 
 [01:58:37] Caller 11:  
 Okay, and the other thing I want and I appreciate that. The other thing I wanted to ask you about was with Mel.

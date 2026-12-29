@@ -14,16 +14,28 @@ Good morning, everybody. Enjoy the morning.
 Well, in some portions of my listening audience, actually, the bulk is morning. So I just choose that. Welcome to the program, and Kal Korff, are you there?
 
 [00:06:04] Kal Korff:  
-Yes, Art, I'm here.
+Yes, Art, I'm here. Thank you.
 
 [00:06:05] Art Bell:  
-Thank you. And Kal is in California, someplace or another, at the moment. Yes. All right, gentlemen, welcome to the program. What I suggest we do, I guess, Kal has said of the Meier case, which is one of the most famous UFO cases of all time. Is it an assessment, Kal?
+And Kal is in California, someplace or another, at the moment.
+
+[00:06:09] Kal Korff:  
+Yes.
+
+[00:06:10] Art Bell:  
+All right, gentlemen, welcome to the program. What I suggest we do, I guess, Kal has said of the Meier case, which is one of the most famous UFO cases of all time. Is it an assessment, Kal?
 
 [00:06:23] Kal Korff:  
 Yes, it is, and I base that conclusion after having gone over to Switzerland undercover to study all of the evidence and try to include. And I do include a lot of illustrations to try to take the reader along the investigation with me, so they don't have to take my word for it. That's why I include in the book over 500 footnotes so that they can check the data themselves.
 
+[00:06:46] Art Bell:  
+All right. Jim?
+
+[00:06:48] Jim Dilettoso:  
+Yes.
+
 [00:06:48] Art Bell:  
-Jim, what is your view of the Meier case?
+What is your view of the Meier case?
 
 [00:06:51] Jim Dilettoso:  
 Well, first of all, I don't believe very much in Kal Korff's book is true. Although he does make some very good points, and at times he has demonstrated some good intentions. Let me go to the very beginning of the Meier case. All right. Back in 1978, May 23rd to be exact. I really didn't have any background or interest in UFOs at all, and it was not actually about the Meier case. It was about developing a testing procedure for a UFO group called APRO, the Aerial Phenomena Research Organization, and I met these people through a connection at the Jet Propulsion Laboratory, we had been in the concert touring business for some time. Hate touring in the winter. Look for other things to do. We were a high tech touring company. We knew a lot about all the aspects of the most complex levels of touring. So when we found winter work, it would frequently be in. We found ourselves in a project as an outside consultant contractor at Jet Propulsion Laboratory, and Coral Lorenzen and Wendell Stevens, and they were interested as to whether or not we would be interested in investigating techniques for testing pictures.
@@ -233,7 +245,13 @@ Yes.
 And so then I'm asking on the other side, since you have declared them to be a hoax, how are you able to do that without the negatives?
 
 [00:26:55] Kal Korff:  
-Because when you take a camera and set it for infinity, right objects have to be a certain distance away to be in focus. So imagine that your camera's stuck at that setting and it's that's it. It's stuck because according to Meier's people, he dropped it and it broke at that setting. If the UFO is in perfect focus, but yet the objects behind it, like the trees and the trucks, are blurred, it can't possibly be a large object far away from the camera because the camera doesn't put something in focus and then the stuff behind it out of focus. If everything over 50 feet away is supposed to be in focus,
+Because when you take a camera and set it for infinity,
+
+[00:26:59] Art Bell:  
+Right.
+
+[00:27:00] Kal Korff:  
+objects have to be a certain distance away to be in focus. So imagine that your camera's stuck at that setting and it's that's it. It's stuck because according to Meier's people, he dropped it and it broke at that setting. If the UFO is in perfect focus, but yet the objects behind it, like the trees and the trucks, are blurred, it can't possibly be a large object far away from the camera because the camera doesn't put something in focus and then the stuff behind it out of focus. If everything over 50 feet away is supposed to be in focus,
 
 [00:27:29] Jim Dilettoso:  
 Have you held Billy Meier's camera?
@@ -2981,10 +2999,22 @@ Fine. It was tough. Mister Korff makes it very tough to listen, but the man that
 Yes.
 
 [03:10:30] Caller 8 (Cal):  
-And he immediately comes back right after you said that and says, "Oh, I'm sorry, I didn't get the invitation." Excuse me, this man's thought processes, I think, were very revealing tonight.
+And he immediately comes back right after you said that and says, "Oh, I'm sorry, I didn't get the invitation."
+
+[03:10:37] Art Bell:  
+Mm-hmm.
+
+[03:10:38] Caller 8 (Cal):  
+Excuse me, this man's thought processes, I think, were very revealing tonight.
 
 [03:10:43] Art Bell:  
-I thought the whole thing was revealing. Very. I mean, I as I listened and as the debate continued, I found myself swinging back and forth and back and forth. And then it's like toward the end, the last couple of hours, I thought Korff, despite the problems that you mentioned, and I agree with you on that, came up with a knockout punch.
+I thought the whole thing was revealing.
+
+[03:10:45] Caller 8 (Cal):  
+Very revealing.
+
+[03:10:46] Art Bell:  
+I mean, I as I listened and as the debate continued, I found myself swinging back and forth and back and forth. And then it's like toward the end, the last couple of hours, I thought Korff, despite the problems that you mentioned, and I agree with you on that, came up with a knockout punch.
 
 [03:11:06] Caller 8 (Cal):  
 Yes, he did. But do we just go? I was a little shocked at everyone voting emotionally, swinging to that side simply because we have evidence on the one side. Because boy, Mister Korff does not defend or represent his beliefs in any way to us. He gives us no evidence. So apparently, he can win a debate by beating us all over the head.

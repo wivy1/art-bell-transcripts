@@ -1060,7 +1060,7 @@ Well, I understand. Nevertheless, what do you think you saw?
 Ah, well, I'm sure it was a ghost. I mean, there's no doubt in my mind about that. I wasn't dreaming. I wasn't asleep. I'd been at work. You know.
 
 [00:50:44] Art Bell:  
-I've got you. All right. Thank you so much for the story. Take care, Deputy Sheriff. And of course, seeing is believing. Once you have seen, as that man saw, you will believe. You will never doubt again. You will always know that there is something over on the other side. Whether that's to be your destination or not, you cannot know until your time has come. But there is certainly something there, something that can come through. East of the Rockies, you're on the air. Hello.
+I've got you. All right. Thank you so much for the story. Take care. A deputy sheriff. And of course, seeing is believing. Once you have seen, as that man saw, you will believe. You will never doubt again. You will always know that there is something over on the other side. Whether that's to be your destination or not, you cannot know until your time has come. But there is certainly something there, something that can come through. East of the Rockies, you're on the air. Hello.
 
 [00:51:17] Caller 11 (Dave):  
 Hello.
@@ -2965,7 +2965,13 @@ How old were you at the time?
 I was 22.
 
 [02:19:31] Art Bell:  
-Somewhat fetching, I presume. You see, I've always wondered what life would be like as a ghost, and surely what occurred to you would be one considered diversion.
+Somewhat fetching, I presume.
+
+[02:19:34] Caller 30 (Arlene):  
+Of course.
+
+[02:19:34] Art Bell:  
+You see, I've always wondered what life would be like as a ghost, and surely what occurred to you would be one considered diversion.
 
 [02:19:45] Caller 30 (Arlene):  
 I don't know. It was just really weird. There was like a loft going up the stairs, and every night I hear someone or something stomping up the stairs and going into these little loft rooms.

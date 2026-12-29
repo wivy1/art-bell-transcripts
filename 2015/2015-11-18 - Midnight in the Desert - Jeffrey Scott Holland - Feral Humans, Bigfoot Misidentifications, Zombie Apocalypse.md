@@ -2023,7 +2023,13 @@ There is that, but they need public to agree upon that that is going on, so they
 Well, if we keep talking about the zombie apocalypse, I'm doubling my ownership.
 
 [01:58:41] Caller 16:  
-Well, you should look into this guy called Doctor John Hall and have him on the show because he goes in depth about what's going on in this country, and this country is a big experiment.
+Well, you should look into this guy called Doctor John Hall and have him on the show.
+
+[01:58:46] Art Bell:  
+All right.
+
+[01:58:46] Caller 16:  
+Because he goes in depth about what's going on in this country, and this country is a big experiment.
 
 [01:58:53] Art Bell:  
 All right. Well, I know that my listen to me, sir. Listen to me. I know my producer is listening right now. So slowly give this man's name again, please.
@@ -2505,10 +2511,13 @@ I've got you. So the big KXL.
 Yes, sir.
 
 [02:21:37] Art Bell:  
-I appreciate the call. Thank you. You have a good one.
+I appreciate the call. Thank you. Take care.
 
-[02:21:40] Caller 24:  
-Thank you.
+[02:21:39] Caller 24:  
+You have a good one. Thank you.
+
+[02:21:40] Art Bell:  
+All right.
 
 [02:21:43] Art Bell:  
 Yeah. Speaking of zombies, hello there. You're on the air. Hello, on the phone. You're on the air, Robert. Hello, going once, going twice, gone like the wind.

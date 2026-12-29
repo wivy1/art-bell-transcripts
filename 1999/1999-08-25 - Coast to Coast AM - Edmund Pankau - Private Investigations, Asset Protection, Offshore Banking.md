@@ -100,10 +100,16 @@ Maybe it's a pretty good chance the rest are too.
 Well, maybe.
 
 [00:22:35] Art Bell:  
-I mean, we wouldn't. Can you imagine how much it would cost? Say, if you kick tomorrow, to bury you in a gold casket or case. Right.
+I mean, we wouldn't. Can you imagine how much it would cost? Say, if you kick tomorrow, to bury you in a gold
 
-[00:22:45] Caller 1 (Chris):  
-Right. Even gold foil. Come on.
+[00:22:42] Caller 1 (Chris):  
+Right.
+
+[00:22:43] Art Bell:  
+casket or case?
+
+[00:22:44] Caller 1 (Chris):  
+Right. Right. Even gold foil. Hey, come on.
 
 [00:22:48] Art Bell:  
 Oh, they'd be digging up bodies left and right. All right, I appreciate your call, sir.

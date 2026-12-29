@@ -944,13 +944,25 @@ Oh yeah. So, needless to say, they got their man.
 That is that. That's that.
 
 [00:45:57] Leland Gregory:  
-That's pretty stupid, yeah. Yeah.
+That's pretty stupid, yeah.
 
-[00:45:59] Art Bell:  
-Yeah. That's the woman I robbed.
+[00:45:58] Art Bell:  
+Yeah. Yeah. That's the woman I robbed.
 
 [00:46:01] Leland Gregory:  
-Yep, that's her. You thought it was her? That's the woman I robbed. Okay. I had one guy who was arrested on suspicion of robbing vending machines.
+Yep, that's her.
+
+[00:46:02] Art Bell:  
+You thought it was her?
+
+[00:46:03] Leland Gregory:  
+That's the woman I robbed.
+
+[00:46:05] Art Bell:  
+Okay.
+
+[00:46:06] Leland Gregory:  
+I had one guy who was arrested on suspicion of robbing vending machines.
 
 [00:46:13] Art Bell:  
 Huh.

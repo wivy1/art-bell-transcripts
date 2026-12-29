@@ -1474,10 +1474,16 @@ Good morning.
 Good morning.
 
 [02:27:07] Caller 15 (Jennifer):  
-Yes, I am visually impaired, and I have had several pets and been acquainted with several other animals. And it has been my experience that within the, I'd say up to the maybe third or fourth time, I've seen that animal, a particular animal, they will realize that I have a disability and will tend to either look out for me or learn or realize that they need to stay out of my way, otherwise they may get stepped on. And that just to me shows extreme intelligence because there are people who can see, there are humans who can see who don't realize that.
+Yes, I am visually impaired, and I have had several pets and been acquainted with several other animals. And it has been my experience that within the, I'd say up to the maybe third or fourth time, I've seen that animal, a particular animal, they will realize that I have a disability and will tend to either look out for me or learn or realize that they need to stay out of my way, otherwise they may get stepped on. And that just to me shows extreme intelligence because there are people who can see, there are humans who can see
+
+[02:27:48] Amelia Kinkade:  
+Yeah.
+
+[02:27:48] Caller 15 (Jennifer):  
+who don't realize that.
 
 [02:27:50] Amelia Kinkade:  
-Yeah,
+Yeah.
 
 [02:27:51] Art Bell:  
 Interesting.

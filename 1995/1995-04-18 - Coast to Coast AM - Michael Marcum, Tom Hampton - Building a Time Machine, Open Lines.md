@@ -67,7 +67,13 @@ Sorry, a lot of people don't know what a Jacob's ladder is. Tell them what it is
 Simply in a nutshell, like two metal rods with a spark going up in between it, and once it reaches the top, it starts back to the bottom again.
 
 [00:06:07] Art Bell:  
-So, that kind of deal, right?
+So-
+
+[00:06:09] Michael Marcum:  
+Yeah.
+
+[00:06:09] Art Bell:  
+That kind of deal, right?
 
 [00:06:10] Michael Marcum:  
 Yeah.
@@ -457,7 +463,7 @@ And 10,000 or 20,000 volts really arcs?
 Yeah. Well, it's what, what- it should make a, make an arc. A welder will arc when it's only like 10 volts because there's so much amperage behind it. But-
 
 [00:18:13] Art Bell:  
-That's right.
+That's right. Mm-hmm.
 
 [00:18:14] Michael Marcum:  
 The, the- but it- but you have to like get it real close. It's like at 2,000 volts, it has to be within like half- the bottom, the space point- the space between the rods at the bottom has to be like half a millimeter apart for an arc.
@@ -995,7 +1001,7 @@ Yeah, pretty much.
 A little on the wild side, but sane. Anyway, so what are you going to do now? You're going to- how are you going to rebuild it? In other words-
 
 [00:35:22] Michael Marcum:  
-Right now- well, right now I'm just basically saving my money and well, do what originally you set out to do: buy them.
+Right now- well, right now I'm just basically saving my money and well, do what I originally set out to do: buy them.
 
 [00:35:31] Art Bell:  
 You're going to buy the transformers.
@@ -4297,7 +4303,13 @@ Take care. West of the Rockies, you're on the air. Hello.
 Hello.
 
 [03:03:39] Art Bell:  
-Yes. Hey. Hey,
+Yes.
+
+[03:03:39] Caller 38:  
+Hey!
+
+[03:03:40] Art Bell:  
+Hey!
 
 [03:03:40] Caller 38:  
 Art.

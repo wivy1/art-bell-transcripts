@@ -596,7 +596,7 @@ Oh yeah, it's. If listeners go to my journal on my website, what you do is you g
 All right. Well, for those who aren't going to be able to do that, this is radio. Just tell me what happened.
 
 [00:50:11] Whitley Strieber:  
-Ah, okay. I'll try, Art. All right.
+Ah, okay. I'll try, Art.
 
 [00:50:15] Art Bell:  
 Sure.

@@ -2701,8 +2701,14 @@ No, we don't want to report one of those things.
 [02:31:17] Peter Davenport:  
 Exactly.
 
+[02:31:18] Art Bell:  
+Uh-huh.
+
+[02:31:19] Peter Davenport:  
+But-
+
 [02:31:19] Art Bell:  
-Huh. Wow.
+Wow.
 
 [02:31:20] Peter Davenport:  
 There, we are in the process of assembling all of our data from the month of April. We're going to post it soon. Also, we're going to have our monthly meeting up here in the state of Washington this coming Saturday, the 9th of May, and I'm going to be presenting a lot of these data and a lot more than we can cover in an hour on this program. That will give people a better understanding of what was going on all across the country during last month. It was truly dramatic.

@@ -470,7 +470,13 @@ And a half. And then I went back and looked at it more thoroughly on October the
 All right.
 
 [00:41:12] William H. Doleman:  
-I can't promise it. Well, I didn't video camera there for those days.
+But I can't promise it.
+
+[00:41:13] Art Bell:  
+Well-
+
+[00:41:14] William H. Doleman:  
+I didn't have a video camera there for those days.
 
 [00:41:16] Art Bell:  
 Doctor, hold on. We'll be right back after the break. Take a break and a good break, and we'll be right back. Did anybody mess with it? No, he says.
@@ -1316,7 +1322,13 @@ Oh, absolutely! The lung cancer had been killing him for a long time, and lung c
 So I'm reminded frequently. Yes.
 
 [01:41:01] William McDonald:  
-In fact, all of these guys get cancer, and that is scary. John Andrews died of cancer. Actually, Rich died of cancer.
+In fact, all of these guys get cancer, and that is scary. John Andrews died of cancer.
+
+[01:41:06] Art Bell:  
+Actually-
+
+[01:41:06] William McDonald:  
+Ben Rich died of cancer.
 
 [01:41:08] Art Bell:  
 Actually, there is another story there that a lot of researchers I know have been afraid to explore publicly, and I really don't want to explore it myself right now. Without-
@@ -1907,7 +1919,7 @@ They actually went into launch sequence in Russia is what I was told.
 Yes, sir. And they had to go in there and literally pull the cables from them to get them to shut down.
 
 [02:23:24] Art Bell:  
-Well, if you wanted to send a message to somebody with weapons of this magnitude, and you wanted to send the message in the two places where all the missiles were, that would be Russian. That would be here.
+Well, if you wanted to send a message to somebody with weapons of this magnitude, and you wanted to send the message in the two places where all the missiles were, that would be Russia, and that would be here.
 
 [02:23:34] William McDonald:  
 Yes, sir. Absolutely.

@@ -3878,10 +3878,16 @@ Yes.
 Okay.
 
 [03:08:03] Art Bell:  
-Everybody, I got 10,000 emails on that. But she is just... I mean, she is. Yeah. Incredibly cute.
+Everybody, I got 10,000 emails on that. But she is just... I mean, she is-
 
-[03:08:13] Caller 78 (Nick):  
-I can't even watch that movie anymore. It hurts.
+[03:08:11] Caller 78 (Nick):  
+Yeah.
+
+[03:08:11] Art Bell:  
+Incredibly cute.
+
+[03:08:12] Caller 78 (Nick):  
+I know. I can't even watch that movie anymore. It hurts too bad.
 
 [03:08:15] Art Bell:  
 Yeah, I do understand.

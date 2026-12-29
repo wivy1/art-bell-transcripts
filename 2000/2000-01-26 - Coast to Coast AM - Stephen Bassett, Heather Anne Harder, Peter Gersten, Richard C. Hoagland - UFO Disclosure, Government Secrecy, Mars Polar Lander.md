@@ -1269,7 +1269,31 @@ To the east of the big highway there, it's 150-foot antenna. It's an azimuthal a
 Well, it turns out that this facility has been part of the Mars Orbiter Mars Polar Lander project from the beginning. Part of the effort would be to pick up signals from the spacecraft and relay them in a secondary mode via UHF frequencies all the way back to Earth to the Stanford antenna located near San Francisco.
 
 [01:59:54] Art Bell:  
-Okay. Well, the UHF signal would be far less directional. Yep. By design, and it also be far weaker. Yep. Because of the physics involved. You got it. So it would be a very weak signal, indeed. Is that the signal?
+Okay. Well, the UHF signal would be far less directional.
+
+[01:59:58] Richard C. Hoagland:  
+Yep.
+
+[01:59:58] Art Bell:  
+By design,
+
+[01:59:59] Richard C. Hoagland:  
+Yep.
+
+[02:00:00] Art Bell:  
+And it would also be far weaker.
+
+[02:00:02] Richard C. Hoagland:  
+Yep.
+
+[02:00:03] Art Bell:  
+Because of the physics involved.
+
+[02:00:05] Richard C. Hoagland:  
+You got it.
+
+[02:00:06] Art Bell:  
+So it would be a very weak signal, indeed. Is that the signal?
 
 [02:00:10] Richard C. Hoagland:  
 That's the signal that they think they had picked up on December 18th and January 4th. Now what they had to do, and apparently the project itself didn't commission this. This was done by the enthusiasts at Stanford, because the radio telescope is actually run by my old friends at SRI International.

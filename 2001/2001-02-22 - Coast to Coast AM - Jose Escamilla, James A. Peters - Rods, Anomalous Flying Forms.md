@@ -350,7 +350,13 @@ Thank you. I'm just listening. The girl that just called in about the rod guy.
 Yes. I think that was a guy.
 
 [00:34:21] Caller 3:  
-A guy? Okay. I have to apologize.
+A guy? Okay.
+
+[00:34:22] Art Bell:  
+Are you talking about-
+
+[00:34:22] Caller 3:  
+Then I have to apologize.
 
 [00:34:23] Art Bell:  
 Are you talking about the fellow who was talking about smoking a joint?
@@ -2237,7 +2243,7 @@ On the on what's on the website with the closeup of the rod, the one that looks 
 Which one should I be going to?
 
 [02:17:22] Jose Escamilla:  
-That's the one that's the extreme closeup, that the cave jumper is jumping straight down. He's out of focus.
+That's the one that's the extreme closeup, that the cave jumper is jumping straight down. He's out of focus. One rod comes into focus.
 
 [02:17:28] Art Bell:  
 Is that close-up image of cave rod?
@@ -3356,7 +3362,7 @@ one of the best buys.
 I know. Thank you. That's true.
 
 [02:57:10] Caller 12 (Tim):  
-We get from here in Springfield. We can get your show in Cleveland, San Antonio, and Chicago. I mean, just as clear as a bell.
+We get- from here in Springfield, we can get your show in Cleveland, San Antonio, and Chicago. I mean, just as clear as a bell.
 
 [02:57:18] Art Bell:  
 I rest my case.

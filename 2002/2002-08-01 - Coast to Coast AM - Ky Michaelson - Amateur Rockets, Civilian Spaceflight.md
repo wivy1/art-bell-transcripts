@@ -1507,8 +1507,14 @@ There was a very bad wind shear, and it made the rocket bobble, and it put it un
 [01:38:56] Art Bell:  
 So you've got to know if that shear is up there before you launch.
 
-[01:38:58] Ky Michaelson:  
-Yeah, I see. Yeah, we didn't know was there, you know.
+[01:38:57] Ky Michaelson:  
+Oh yeah. Yeah.
+
+[01:38:59] Art Bell:  
+I see.
+
+[01:38:59] Ky Michaelson:  
+Yeah, we didn't know was there, you know.
 
 [01:39:02] Art Bell:  
 This is the kind of thing NASA pays a lot of attention to, of course, before they launch.
@@ -3194,7 +3200,13 @@ Yeah. Me and my fiance would just like to say if there is any Indian land that h
 Yeah, we need thou we need 1,000 acres. I mean, 1,000 acres. We need at least we need at least 26 miles. So there's a problem there.
 
 [02:52:59] Art Bell:  
-26 miles. Yep. So that means probably you end up talking to the Bureau of Land Management because they're the kind of people out here in Nevada who's got that kind of land.
+26 miles.
+
+[02:53:00] Ky Michaelson:  
+Yep.
+
+[02:53:01] Art Bell:  
+So that means probably you end up talking to the Bureau of Land Management because they're the kind of people out here in Nevada who's got that kind of land.
 
 [02:53:08] Ky Michaelson:  
 Yeah, you know, as a matter of fact, the people we've been working with have been very cooperative. you know, that's that I will tell you that, and you know that's been the easiest part of this whole thing is working with those people.

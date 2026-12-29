@@ -1614,10 +1614,10 @@ Yeah.
 Hmm. You sure wouldn't think it by seeing the population explosion, but okay.
 
 [01:05:28] Art Bell:  
-Ah yes, for now. Okay. Yeah,
+Ah yes, for now. Okay.
 
 [01:05:30] Ken Goddard:  
-Sure.
+Yeah, sure.
 
 [01:05:30] Art Bell:  
 But I mean that would certainly do the trick, and it wouldn't take very long.

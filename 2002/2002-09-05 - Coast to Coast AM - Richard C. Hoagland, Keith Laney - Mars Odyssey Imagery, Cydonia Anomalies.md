@@ -350,13 +350,25 @@ Oh, I have no problem whatsoever believing that. I mean, when I told you I have 
 This is probably 100 to 1,000 times worse.
 
 [00:17:38] Art Bell:  
-That's here on Earth. Yep. Okay, I can understand how that could occur.
+That's here on Earth.
+
+[00:17:39] Richard C. Hoagland:  
+Yep.
+
+[00:17:40] Art Bell:  
+Okay, I can understand how that could occur.
 
 [00:17:42] Richard C. Hoagland:  
 And it's because Mars hasn't had any water for so long.
 
 [00:17:45] Art Bell:  
-Understood. Right. With the exception of that which we've discovered underneath Mars in Mars.
+Understood.
+
+[00:17:46] Richard C. Hoagland:  
+Right.
+
+[00:17:46] Art Bell:  
+With the exception of that which we've discovered underneath Mars in Mars.
 
 [00:17:49] Richard C. Hoagland:  
 That is frozen.
@@ -3725,7 +3737,7 @@ I'm calling representing the Art Bell chat room on DALnet. My screen name's Alie
 Yep.
 
 [02:37:14] Caller 2 (Steve):  
-How do you, Rich? I mean, is this going to damage your credibility? That's my question. Thanks a lot.
+How, how do you- Rich, I mean, is this going to damage your credibility? That's my question. Thanks a lot.
 
 [02:37:20] Richard C. Hoagland:  
 Who cares? I want the truth.

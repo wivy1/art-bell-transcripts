@@ -400,7 +400,7 @@ Kind of. Yeah.
 [00:18:15] Art Bell:  
 Is your wife on the line?
 
-[00:18:16] Caller 7:  
+[00:18:16] Caller 7's wife:  
 Hi.
 
 [00:18:17] Art Bell:  
@@ -1521,7 +1521,13 @@ Yeah.
 Well, I firmly believe that, and I really think the only thing separating the successful from the unsuccessful is learning to quiet the mind and really understand something coming at you versus something that you just pull out of your belly button.
 
 [01:05:03] Caller 25 (Elizabeth):  
-Exactly. Yeah, I've had four incidents like that in my life, and I'm 65, so they don't come frequently.
+Exactly.
+
+[01:05:04] Art Bell:  
+Yeah.
+
+[01:05:04] Caller 25 (Elizabeth):  
+I've had four incidents like that in my life, and I'm 65, so they don't come frequently.
 
 [01:05:09] Art Bell:  
 Got it.
@@ -3322,16 +3328,16 @@ That'd be a big issue, all right.
 Of America, they will cover it as like a big epidemic, and it will sort of overtake the media fascination for the next year.
 
 [02:16:54] Art Bell:  
-If something on a gigantic scale like that occurred, then you might see the UN step in. You never know, but it's hard to imagine that. I mean, that is so not an American value, so not an American value that it's very hard for me to imagine that it could even occur, and I guess I don't believe it. West of the Rockies, you're on the air.
+If something on a gigantic scale like that occurred, then you might see the UN step in. You never know, but it's hard to imagine that. I mean, that is so not an American value, so not an American value that it's very hard for me to imagine that it could even occur, and I guess I don't believe it. West of the Rockies, you're on the air. Hi.
 
 [02:17:17] Caller 62 (Steve):  
-Hi, Art.
+Art.
 
 [02:17:19] Art Bell:  
 Yes.
 
 [02:17:19] Caller 62 (Steve):  
-Yes. This is Steve. You are intuitive from San Diego.
+Yes. This is Steve, your intuitive from San Diego.
 
 [02:17:23] Art Bell:  
 Hey.

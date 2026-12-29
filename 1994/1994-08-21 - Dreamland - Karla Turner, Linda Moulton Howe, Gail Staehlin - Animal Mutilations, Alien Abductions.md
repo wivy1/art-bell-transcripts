@@ -1550,8 +1550,12 @@ Dr. Turner, you talked about it just briefly. I wanted to know what you found ou
 [01:43:19] Karla Turner:  
 If they do exist, if the reports are of a reality rather than of a staged or illusory scenario of some sort, and that's always a possibility without further external confirmation, either way, all right, I take that as a given. But the reports themselves, whatever their nature, talk about various kinds of activities in apparently underground facilities. Often they have both human personnel, either scientific or military or both, and then non-human creatures of various kinds in conjunction there with them.
 
-Sometimes these seem to be more or less military type stations or bases. Some are reported to be research type facilities, and others are reported to be what the people sort of refer to as processing plants, in which very horrific scenarios are reported, involving mutilations of humans. Then this is something that goes into the more lurid side of the material. It's true.
+Sometimes these seem to be more or less military type stations or bases. Some are reported to be research type facilities, and others are reported to be what the people sort of refer to as processing plants, in which very horrific scenarios are reported, involving mutilations of humans. Then this is something that goes into the more lurid side of the material.
 
+[01:44:18] Art Bell:  
+It's true.
+
+[01:44:18] Karla Turner:  
 But nonetheless, it comes from a number of different cases and reports, not just the few that people may know about. And it often comes has come from people who are what I call UFO virgins, who really have had little or no exposure to this material, and certainly wouldn't know who John Lear was.
 
 [01:44:39] Art Bell:  

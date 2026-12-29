@@ -100,8 +100,20 @@ That's right.
 [00:18:54] Caller 3 (William):  
 And I was wondering what you thought about computers being able to somehow decode the consciousness.
 
+[00:19:03] Art Bell:  
+Um.
+
+[00:19:04] Caller 3 (William):  
+Or, or-
+
 [00:19:04] Art Bell:  
-Maybe when we get to a quantum computer. I don't think we're in that range right now. I think that even computers now, if what PEAR was doing was right, and I use it in the past tense because PEAR is closing down, I understand. Anyway, if what PEAR has been doing is correct, then apparently computers in some quantum way can sense mass consciousness or something about to happen, even prior to the time when it's going to happen, it's really interesting, right?
+Maybe when we get to a quantum computer. I don't think we're in that range right now.
+
+[00:19:13] Caller 3 (William):  
+Mm-hmm.
+
+[00:19:13] Art Bell:  
+I think that even computers now, if what PEAR was doing was right, and I use it in the past tense because PEAR is closing down, I understand. Anyway, if what PEAR has been doing is correct, then apparently computers in some quantum way can sense mass consciousness or something about to happen, even prior to the time when it's going to happen, it's really interesting, right?
 
 [00:19:35] Caller 3 (William):  
 Absolutely, it's fascinating.
@@ -643,7 +655,13 @@ I spent a day on Friday with Robert Bigelow. He's Bigelow Aerospace. He's alread
 Oh,
 
 [00:52:30] Art Bell:  
-And one of the points he was making, I actually traveled to Bigelow Aerospace in Las Vegas. He said, "We're going to have to eventually figure a way to get off this planet because one way or the other, it's going to die, or we're going to die, and it's going to keep going. One of the two, we're going to need to be able to colonize Mars and other planets, or else."
+And one of the points he was making, I actually traveled to Bigelow Aerospace in Las Vegas. He said, "We're going to have to eventually figure a way to get off this planet because one way or the other, it's going to die,
+
+[00:52:43] Jennifer Ouellette:  
+Mm-hmm.
+
+[00:52:43] Art Bell:  
+Or we're going to die, and it's going to keep going. One of the two, we're going to need to be able to colonize Mars and other planets, or else."
 
 [00:52:53] Jennifer Ouellette:  
 He's got a point. In fact, I would. There's a physicist at Columbia named Michio Kaku who would take it one step further, who thinks that we need to actually find a different universe.
@@ -763,7 +781,13 @@ Oh. Well, you may be referring to something from another nation, or do you think
 Oh, I'm sure that what I meant was that accidents like that would happen. Certainly, sorry.
 
 [00:57:53] Art Bell:  
-Okay, there are a lot of things here on Earth that are inexplicable, and certainly science can't take a bite out of them, even though they seem to be really going on. Things like telepathy, things like well, you know, there are all these experiments that have been going on at Princeton, for example.
+Okay, there are a lot of things here on Earth that are inexplicable, and certainly science can't take a bite out of them, even though they seem to be really going on. Things like telepathy,
+
+[00:58:06] Jennifer Ouellette:  
+Mm-hmm.
+
+[00:58:06] Art Bell:  
+Things like well, you know, there are all these experiments that have been going on at Princeton, for example.
 
 [00:58:14] Jennifer Ouellette:  
 Yes, and they just closed the ESP lab there.
@@ -919,7 +943,13 @@ When we go,
 We can't emulate it in the lab. Or you know, our best artificial intelligence doesn't even come close.
 
 [01:10:29] Art Bell:  
-You're right, and when we go to an island somewhere or the deepest reaches of some continent where nobody's ever been before, we always find the natives worship something. So there must be something in our brains that demands that we worship something.
+You're right, and when we go to an island somewhere or the deepest reaches of some continent where nobody's ever been before, we always find the natives worship something.
+
+[01:10:41] Jennifer Ouellette:  
+Yeah.
+
+[01:10:41] Art Bell:  
+So there must be something in our brains that demands that we worship something.
 
 [01:10:46] Jennifer Ouellette:  
 I've often wondered about that. There are certainly, I think that we need to understand, and we need an explanation for things. And there is something in human nature that just seems to just want something bigger to take care of it. Yeah, you know that created everything. Certainly, if you look at mythologies from the world over, and this is my English major background talking, you see a lot of the same motifs and themes. You actually do see Christ-like figures pop up over and over again, traveling to the underworld and coming back and things like that-you have the whole voyage of the hero that Joseph Campbell talked about-and you see it in every single culture. So there clearly does seem to be, you know, some very broad, universal human themes. But again, that's a very, very nebulous area of science. It's really tough to get hard data on that.

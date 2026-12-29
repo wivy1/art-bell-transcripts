@@ -32,10 +32,10 @@ Indianapolis, okay. Good to have you.
 I just wanted to comment on the lady with the grenade on the plane. The news reports I've heard today have said that she didn't inadvertently pick the bag up; that she actually stole it. She saw a sweater or a jacket in the bag that she liked, so she took it. And on the plane, she went to get it out of the bag and didn't realize that with the grenade rolled out.
 
 [00:25:25] Art Bell:  
-Well, however it happened, as I said, I've. I picture myself, you know, sitting in a plane, and a little nervous anyway. Most people I don't think most people are a little nervous.
+Well, however it happened, as I said, I've. I picture myself, you know, sitting in a plane, and a little nervous anyway. Most people, I- don't you think most people are a little nervous?
 
 [00:25:41] Caller 1:  
-Yeah.
+Yes.
 
 [00:25:41] Art Bell:  
 Yeah. Yeah. And then of course the September 11th fresh in everybody's mind, and a grenade rolls by you, you know that's got to be a bad moment.
@@ -167,16 +167,16 @@ Yes. And now, granted, it's an it's inside two minutes, so it's a call from upst
 Yeah, that's right. Anything under two minutes has to be reviewed up in the booth. Yes.
 
 [00:28:47] Caller 2 (Brandy):  
-Right. And when they looked at it, and the initial shot looked like a catch, and they showed it from a different angle while the referees were looking at it, and they were right. It was not. He didn't have possession when he came down.
+Right. And, and when they looked at it, and the, the initial shot looked like a catch. Then they showed it from a different angle while the referees were looking at it, and they were right. It was not. He didn't have possession when he came down.
 
 [00:28:59] Art Bell:  
-Oh.
+Okay.
 
 [00:29:00] Caller 2 (Brandy):  
-Sure. But that's not the point.
+But that's not the point.
 
 [00:29:03] Art Bell:  
-What is the point?
+What, what is the point?
 
 [00:29:05] Caller 2 (Brandy):  
 The point is, they knew the rule and they broke it right there in front of God and everybody. So then they give the ball back to Jacksonville.
@@ -830,13 +830,13 @@ Professor, the only people I know capable of that would be the military, yours, 
 Perhaps yes. Obviously, the military have been considered many times by many. However, I wonder why would they? First of all, why would they make these funny diagrams all the time? And secondly, why would they do it in areas where it's full of people? Why wouldn't they just do it somewhere in Siberia or somewhere in Alaska, somewhere where there's no people? Because it doesn't seem to be without danger. I mean, I don't think the crop circle phenomenon is really dangerous to you. But, however, we sometimes find many burn marks, including dead animals, dehydrated animals, that sort of stuff. So it looks like the heat and the forces that are involved actually can be hazardous to your health. So then I would wonder why they would take the risk and doing this in crowded areas full of people. I would imagine that they would prefer to do the work silently without anybody noticing.
 
 [01:17:42] Art Bell:  
-Well, I agree. It's just like animal mutilations. I always was unable to figure out what our government would need was some farmer's cow. Same, same. Exactly.
+Well, I agree. It's just like animal mutilations. I always was unable to figure out what our government would need with some farmer's cow. Same, same idea.
 
 [01:17:53] Eltjo Haselhoff:  
-Yes. I mean, yes, sure. You would just buy one in that case.
+Exactly. Yes. I mean, yes, sure. You would just buy one in that case.
 
 [01:17:57] Art Bell:  
-Yeah, plenty of cows available.
+Yeah, plenty of- plenty of cows available.
 
 [01:17:58] Eltjo Haselhoff:  
 For your experiments rather than doing it this way, and the same applies to these crop circles. So, the military, I know, military are interested. Obviously, I mean.
@@ -1493,7 +1493,7 @@ These things tend to swell. They are longer inside crop circles, and they're muc
 Okay, so that's almost like forensic. That's almost like forensic evidence, then.
 
 [02:46:25] Eltjo Haselhoff:  
-Absolutely. Oh, absolutely. In a case in a court of law, you would have you know success. I mean, this is very straightforward. It's very simple. Very real.
+Absolutely. Oh, absolutely. In a case in a court of law, you would have, you know, a hundred percent success. I mean, this is very straightforward. It's very simple. Very real.
 
 [02:46:33] Art Bell:  
 Boy, that's weird. All right, east of the Rockies, you're on the air with Professor Haselhoff in the Netherlands. Hello.

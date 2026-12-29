@@ -58,7 +58,13 @@ I don't know that there is one. I think we're both strongly committed to keeping
 And others like Phil Gramm and others are now beginning to recognize that the grassroots people of the Republican Party are insisting that the real moral crisis of this country be put front and center, and that we have to address it, or we're not going to be able to deal with most of the other problems that we're facing.
 
 [00:05:50] Art Bell:  
-All right, here's one way to address it. The other day I heard, and I can't recall who it was, somebody calling for congressional hearings on when life begins. Is that a good idea?
+All right, here's one way to address it. The other day I heard, and I can't recall who it was, somebody calling for congressional hearings on when life begins.
+
+[00:06:01] Alan Keyes:  
+Mm-hmm.
+
+[00:06:02] Art Bell:  
+Is that a good idea?
 
 [00:06:04] Alan Keyes:  
 Well, I actually think it's not a relevant question. I think that whole debate is based on a misunderstanding of the issue. It is not for us to make that decision. And it really, if you think seriously about the principles that are involved, the Declaration of Independence says that it is an issue of creation. We are created equal, not born equal.
@@ -75,7 +81,13 @@ At the moment of creation, and of course that moment precedes any human activity
 How do you assess? What is your own assessment of the race? When you get very pragmatic and you look at it, Alan Keyes, even Pat Buchanan, nearly everybody else but Bob Dole right now seems a long shot. Is that pragmatic?
 
 [00:07:32] Alan Keyes:  
-Not at all. I think this race is wide open, and I don't understand why people are being taken in by early numbers that basically are based on name recognition and pretty much nothing else. I mean, and if I were Bob Dole right now, I'd be seriously worried because his position in the last several months has done nothing but erode. He started out as a front-runner in the mid-fifties. He's now a front-runner tending toward the mid-forties.
+Not at all. I think this race is wide open, and I don't understand why people are being taken in by early numbers that basically are based on name recognition
+
+[00:07:41] Art Bell:  
+Yes.
+
+[00:07:41] Alan Keyes:  
+and pretty much nothing else. I mean, and if I were Bob Dole right now, I'd be seriously worried because his position in the last several months has done nothing but erode. He started out as a front-runner in the mid-fifties. He's now a front-runner tending toward the mid-forties.
 
 [00:07:56] Art Bell:  
 Being, being an early-
@@ -572,10 +584,10 @@ Aha.
 How are you doing?
 
 [01:06:07] Art Bell:  
-I'm doing well.
+I'm doing.
 
 [01:06:08] Caller 1 (the Economist):  
-I heard about your little affirmative action problem there, and I've got a solution for you.
+Well, I heard about your little affirmative action problem there, and I've got a solution for you.
 
 [01:06:13] Art Bell:  
 My problem?
@@ -2433,8 +2445,11 @@ No, not this embodiment.
 [02:44:22] Art Bell:  
 Well, I have.
 
+[02:44:23] Caller 26:  
+Uh-huh.
+
 [02:44:24] Art Bell:  
-Huh. And I think most people have.
+And I think most people have.
 
 [02:44:26] Caller 26:  
 You mean where you would actually?
@@ -2612,7 +2627,13 @@ It was the standard middle-class guy raising a family, trying to get his kids to
 Sure.
 
 [02:49:24] Caller 28 (George):  
-And a lot of it happened because there was a Cold War with Russia and the federal government put up a lot of money to subsidize these people, so that we could sell wheat to Russia to have them dependent upon this country for their food supply.
+And a lot of it happened because there was a Cold War with Russia and the federal government put up a lot of money to subsidize these people, so that we could sell wheat to Russia to have them dependent upon this country
+
+[02:49:36] Art Bell:  
+Yep.
+
+[02:49:36] Caller 28 (George):  
+for their food supply.
 
 And the consequence was that some of these people overspent, which is a normal human characteristic when you have good times. Wheat went to $5 a bushel, and no one ever thought it ever go that high. And so, when the subsidies were taken off, the heavy loans and mortgages against the farm tried to be foreclosed, and the sheriff would come out to try to collect the property. And all the farmers-
 
@@ -3342,10 +3363,16 @@ Yeah. What do you know about that?
 Well, it's somewhere between myth and truth. Maybe there's a germ of truth in it. The Associated Press did run the story.
 
 [03:17:53] Caller 40 (Kathy):  
-Uh-huh, and
+Uh-huh.
 
 [03:17:53] Art Bell:  
-Because I was doing talk radio the night it ran on AP, so I heard it. They claim they lowered this microphone down ground, the deepest hole ever drilled, and they heard all this screaming and yelping and human agony and misery and thousands of voices in agony, and that's what I know.
+And, uh, because I was doing talk radio the night it ran on AP.
+
+[03:17:57] Caller 40 (Kathy):  
+Oh, okay.
+
+[03:17:57] Art Bell:  
+So I heard it. They claim they lowered this microphone down ground, the deepest hole ever drilled, and they heard all this screaming and yelping and human agony and misery and thousands of voices in agony, and that's what I know.
 
 [03:18:11] Caller 40 (Kathy):  
 Wow. Well, you don't know where the hole was, where the place was?

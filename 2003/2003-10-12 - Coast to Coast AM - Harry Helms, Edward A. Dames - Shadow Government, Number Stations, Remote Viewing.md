@@ -670,7 +670,7 @@ Now there was legislation passed that makes it illegal to listen to cell phone c
 That's correct. But that legislation did not cover these shortwave broadcasts, particularly those from stations that are unlicensed, illegal, or otherwise fail to properly identify themselves.
 
 [00:37:51] Art Bell:  
-But if you listen during an emergency, I don't know, like nine one one, say, and you hear something, I don't know, earth shaking that would be newsworthy, for example, and you turn around and turn over that tape of the broadcast to the commercial media, somebody like me. Have you committed a crime?
+Uh-huh. But if you listen during an emergency, I don't know, like nine one one, say, and you hear something, I don't know, earth shaking that would be newsworthy, for example, and you turn around and turn over that tape of the broadcast to the commercial media, somebody like me. Have you committed a crime?
 
 [00:38:15] Harry Helms:  
 Technically, yes, but there is an exemption in these various laws that say that if you are passing on information relating to a legitimate emergency, there is a good faith exemption there. And to be honest, I don't know of any successful prosecution that has been made for eavesdropping or intercepting communications under these various laws. There have been some civil suits, but I'm unaware of any criminal prosecution that has been successfully launched.
@@ -1672,7 +1672,7 @@ And that response may be what elicits the second event, which is to use one in a
 Yes, indeed.
 
 [01:56:28] Edward A. Dames:  
-So that doesn't the test doesn't qualify for that, but the next one after does.
+So that doesn't the test doesn't qualify for that, but the next one after does. Yeah.
 
 [01:56:34] Art Bell:  
 And any update on the timeline since it was not during or immediately following our invasion of Iraq? Then

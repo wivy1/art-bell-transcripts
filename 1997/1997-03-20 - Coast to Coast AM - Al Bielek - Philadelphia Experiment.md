@@ -202,13 +202,22 @@ Some other details, yes. They had coils on the deck for the magnetic field. They
 Okay, so they were using RF in 1940.
 
 [00:16:12] Al Bielek:  
-Oh yes.
+Oh yes. Oh yes.
 
 [00:16:13] Art Bell:  
-Okay. Even then.
+Okay.
+
+[00:16:14] Al Bielek:  
+They were even then.
 
 [00:16:15] Art Bell:  
-That's radio frequency, folks. Like ham transmit, and like the radio station you're listening to right now.
+That's radio frequency, folks. Like ham
+
+[00:16:17] Al Bielek:  
+Correct.
+
+[00:16:17] Art Bell:  
+transmit, and like the radio station you're listening to right now.
 
 [00:16:20] Al Bielek:  
 Right. That is correct. And if you interlock the RF field with the magnetic field and rotating counterclockwise, the two different rates of rotation, for the correct mathematical kind of a relationship, you will interact with the gravity field, and with that you will also lock into the time field.
@@ -1039,7 +1048,13 @@ We were not at that point afraid of the consequences. We figured it was an engin
 All right. Well, as you were approaching this second, this final test, what changes were made from the first test?
 
 [01:09:11] Al Bielek:  
-The only real change was made from the first test was that the Navy said we don't need optical invisibility. In fact, we don't even want it because in those days there were no computers, there was no LORAN, no SHORAN, there were no satellites, and if the ship was optically invisible, it was possible at night for one ship to ram another if you couldn't see where it was. Right. They were only concerned about blocking out the enemy radar.
+The only real change was made from the first test was that the Navy said we don't need optical invisibility. In fact, we don't even want it because in those days there were no computers, there was no LORAN, no SHORAN, there were no satellites, and if the ship was optically invisible, it was possible at night for one ship to ram another if you couldn't see where it was.
+
+[01:09:31] Art Bell:  
+Right.
+
+[01:09:31] Al Bielek:  
+They were only concerned about blocking out the enemy radar.
 
 [01:09:35] Art Bell:  
 Right.

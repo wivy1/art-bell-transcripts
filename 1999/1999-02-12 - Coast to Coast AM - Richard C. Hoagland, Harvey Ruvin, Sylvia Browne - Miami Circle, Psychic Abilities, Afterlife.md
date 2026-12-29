@@ -1263,7 +1263,13 @@ Somebody who hasn't made the transition and doesn't know they're dead.
 Does not know they're dead?
 
 [02:05:53] Sylvia Browne:  
-No. But a spirit is usually someone who's made the transition and can come back and speak to a loved one and say I really made it and whatever. But they're not the ghostly phantasm that you know that you have to go to somebody's house and say please would you just please go because go towards the light because you're dead. They're the ones that are just really confused. It can come from here we go again with a suicide or it can be somebody who had a trauma death or any number of reasons or can be very let's say mentally deranged when they go and that carries over with them and they really just don't know that they're gone. Eventually, some angel guide relative will come and get them, but they really can create a lot of havoc. I mean they don't throw you down the stairs.
+No. But a spirit is usually someone who's made the transition and can come back and speak to a loved one and say I really made it and whatever. But they're not the ghostly phantasm that you know that you have to go to somebody's house and say please would you just please go because go towards the light because you're dead.
+
+[02:06:12] Art Bell:  
+Mm.
+
+[02:06:13] Sylvia Browne:  
+They're the ones that are just really confused. It can come from here we go again with a suicide or it can be somebody who had a trauma death or any number of reasons or can be very let's say mentally deranged when they go and that carries over with them and they really just don't know that they're gone. Eventually, some angel guide relative will come and get them, but they really can create a lot of havoc. I mean they don't throw you down the stairs.
 
 [02:06:45] Art Bell:  
 That's kind of what I was hoping it wasn't. There's two. There seem to be two flavors of ghost. One is what appears to be some, if it's true, poor tortured soul who's every night or almost every night or maybe all the time repeating some tape loop kind of an activity, a final activity or some activity related to their death or some unfinished business.
@@ -1524,7 +1530,19 @@ Yes, he writes a lot about the Vatican, but he also writes a lot about exorcism 
 Oh, and I've done exorcisms.
 
 [02:18:17] Art Bell:  
-He's the fellow. He really does that. He's been in battles for his life doing exorcisms. And-
+He's the fellow. He really does that.
+
+[02:18:19] Sylvia Browne:  
+Mm-hmm.
+
+[02:18:20] Art Bell:  
+He's been in battles for his life doing exorcisms.
+
+[02:18:22] Sylvia Browne:  
+Mm-hmm.
+
+[02:18:23] Art Bell:  
+And-
 
 [02:18:24] Sylvia Browne:  
 You know the part that I love the most that he said. He said, "I think why I've battled it so hard is because I probably have never developed the emotional side of myself," which I thought was quite amazing that he said that.

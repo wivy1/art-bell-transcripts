@@ -155,10 +155,10 @@ Yeah, they have a 24-hour number. I think I might have left that at the office. 
 Oh, Dick, absolutely, absolutely, absolutely. So let's see. You know my email address, don't you?
 
 [00:16:27] Dick Allgire:  
-Yes. If I send it to AOL, do JPEGs get turned?
+Yes. If I send it to AOL, do JPEGs get turn- Do you get those?
 
 [00:16:30] Art Bell:  
-Do you? Yeah, if you're not on AOL, are you on AOL?
+Yeah, if you're not, if you're not on AOL, are you on AOL?
 
 [00:16:34] Dick Allgire:  
 No, I'm not.

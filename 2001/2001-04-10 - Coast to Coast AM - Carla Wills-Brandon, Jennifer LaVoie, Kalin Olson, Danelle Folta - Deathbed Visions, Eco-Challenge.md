@@ -2213,16 +2213,31 @@ Hello. This has been weighing rather heavily on my mind because it just happened
 Gotcha.
 
 [02:39:53] Caller 6:  
-And it was very unnerving, not I mean, to actually see something that was so blatantly obvious. Doctor, had he had a history of passing out?
+And it was very unnerving, not I mean, to actually see something that was so blatantly obvious.
+
+[02:40:02] Art Bell:  
+Doc-
+
+[02:40:02] Caller 6:  
+Had he had a history of passing out?
 
 [02:40:04] Art Bell:  
 Gotcha.
 
 [02:40:04] Caller 6:  
-And so that's been kind of weighing on my mind, implications of that entire event, and perhaps the relationship between him passing out and the person dying at that very moment. Doctor,
+And so that's been kind of weighing on my mind, implications of that entire event, and perhaps the relationship between him passing out and the person dying at that very moment.
+
+[02:40:17] Art Bell:  
+Doctor?
 
 [02:40:18] Carla Wills-Brandon:  
-See the strong intuitive sense that is being discussed here. It's like an immediate intuitive sense, intuitively knowing what is happening, and that's very, very common for some people when in the presence of death, that the coincidences that are taking place make absolute, crystal clear sense.
+See the strong intuitive sense that is being discussed here. It's like an immediate intuitive sense.
+
+[02:40:24] Art Bell:  
+Oh, yes.
+
+[02:40:25] Carla Wills-Brandon:  
+Intuitively knowing what is happening, and that's very, very common for some people when in the presence of death, that the coincidences that are taking place make absolute, crystal clear sense.
 
 [02:40:41] Art Bell:  
 You don't think that our minds just find it, do you?

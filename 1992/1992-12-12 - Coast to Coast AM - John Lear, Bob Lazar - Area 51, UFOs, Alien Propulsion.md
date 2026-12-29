@@ -772,7 +772,13 @@ Well, is there Satan?
 Well, is there Jesus Christ? You know, you look on both aspects in the way the Bible reads. I think is that Satan is supposed to be running this world until Jesus Christ returns, and maybe this is the big ploy that Satan is playing.
 
 [01:13:01] John Lear:  
-Well, that could be. Yeah. As Art knows, I try to stay out of the religious aspect of this because I just I stick to nuts and bolts. You know, if you want to talk about gravity amplifiers and antimatter reactors-that's what I like to talk about. But I kind of steer clear of the religious aspects.
+Well, that could be.
+
+[01:13:02] Caller 4:  
+Yeah.
+
+[01:13:02] John Lear:  
+Yes, but as Art knows, I try to stay out of the religious aspect of this because I just I stick to nuts and bolts. You know, if you want to talk about gravity amplifiers and antimatter reactors-that's what I like to talk about. But I kind of steer clear of the religious aspects.
 
 [01:13:20] Caller 4:  
 Well, I'm open-minded myself. I believe in Jesus Christ, but I still am open-minded to these UFOs and what have you. But I'll stand by here and listen a little bit more of this program, or watch it on television-is what I'm doing through satellite. So-
@@ -2271,12 +2277,22 @@ Wait a minute. Have you been fined, Bob?
 No, I've never heard of this before. What are you reading this from, John?
 
 [03:10:47] John Lear:  
-From the Code of Federal Regulations, 14 CFR 1211. It's has to do with touching UFOs. And it says what if you have touched a UFO? Yeah.
+From the Code of Federal Regulations, 14 CFR 1211. It's- has to do with touching UFOs.
 
-Anybody who sees or approaches a UFO or touches the object may be liable for a $5,000 fine and or a year in prison if he or she does not submit to detention.
+[03:10:55] Bob Lazar:  
+And it says what if you have touched a UFO?
+
+[03:10:58] John Lear:  
+Yeah. Anybody who sees or approaches a UFO or touches the object may be liable for a $5,000 fine and or a year in prison if he or she does not submit to detention.
 
 [03:11:08] Art Bell:  
-See Bob, just like submit it to detention. I was going to say just one more insult.
+See, Bob, just-
+
+[03:11:09] Bob Lazar:  
+I submitted to detention.
+
+[03:11:11] Art Bell:  
+Well, I was going to say just one more insult.
 
 [03:11:14] Caller 20:  
 I have a couple of questions for Mr. Lazar.

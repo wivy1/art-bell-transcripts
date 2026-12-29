@@ -218,7 +218,13 @@ Well, well, when we were talking about radio, you know, when they tried to take 
 Oh, that can still be done, you know.
 
 [00:19:29] Kevin Mitnick:  
-That can still. So I remember the frequency was 154.6 megahertz, and I forgot the PL, the sub audible tone. But you know what you could do is when somebody would drive up to make an order, I'd be using like a 5-watt handheld, which would overpower their small little transceivers they'd wear on their head. Yeah. And when customers would drive up, I'd get to take their order. And you know, Kevin taking their order is a lot more entertaining than Donald taking the order.
+That can still. So I remember the frequency was 154.6 megahertz, and I forgot the PL, the sub audible tone. But you know what you could do is when somebody would drive up to make an order, I'd be using like a 5-watt handheld, which would overpower their small little transceivers they'd wear on their head.
+
+[00:19:46] Art Bell:  
+Yeah.
+
+[00:19:46] Kevin Mitnick:  
+And when customers would drive up, I'd get to take their order. And you know, Kevin taking their order is a lot more entertaining than Donald taking the order.
 
 [00:19:54] Art Bell:  
 You know what I'm going to tell you? What I wanted to do, I didn't do it, Kevin. But you'll appreciate it.
@@ -227,7 +233,13 @@ You know what I'm going to tell you? What I wanted to do, I didn't do it, Kevin.
 Yeah.
 
 [00:20:01] Art Bell:  
-You know, in Walmart they all have headphones and little radios. Yes. In Walmart, and so I was thinking, how fun would it be to drive into the Walmart parking lot, announce yourself as the president of Walmart International, visiting, and the first-oh, I don't know-35 employees to make it out the front door into the parking lot get $1,000 each, and then just watch.
+You know, in Walmart they all have headphones and little radios.
+
+[00:20:05] Kevin Mitnick:  
+Yes.
+
+[00:20:06] Art Bell:  
+In Walmart, and so I was thinking, how fun would it be to drive into the Walmart parking lot, announce yourself as the president of Walmart International, visiting, and the first-oh, I don't know-35 employees to make it out the front door into the parking lot get $1,000 each, and then just watch.
 
 [00:20:31] Kevin Mitnick:  
 Oh yeah, that that would definitely be entertaining.
@@ -644,7 +656,13 @@ Yeah, they had tennis courts,
 You know, for a jail.
 
 [00:44:04] Kevin Mitnick:  
-Swimming pool. Got to meet some federal judges that were in there. Was kind of cool. Some senators. Yeah. Kind of like the creme de la creme of criminals.
+Swimming pool. Got to meet some federal judges that were in there. Was kind of cool. Some senators.
+
+[00:44:07] Art Bell:  
+Yeah. Yeah, no doubt.
+
+[00:44:08] Kevin Mitnick:  
+You know, kind of like the creme de la creme of criminals.
 
 [00:44:12] Art Bell:  
 Yes, of course.
@@ -1787,7 +1805,13 @@ That's quite interesting. Well, you know, I prefer I like the area of security t
 I have a pretty wide background in the field of security, and I actually was just interested in areas of emerging software or companies that you feel have the biggest area for potential growth.
 
 [01:53:52] Kevin Mitnick:  
-Well, I, you know, again, with potential growth, I always look at you know companies that have you know recently IPO'd. I'm trying to. I don't really want to mention the names of companies to be honest with you on the air. But one area that you might want to you know consider you know researching or focusing on that, and it's a problem that hasn't been solved, is the problem of malware. Pretty much, it's not hard for any reasonable skilled attacker to bypass any of the antivirus products that are out on the market, and some of the other products that have spun up you know by other companies could be bypassed as well. So there's not there hasn't been a solve yet to solve the issue of malware. So that might be some area that you might be interested in focusing on. That's you know still emerging. Yeah. Well, at least companies are trying to figure out ways to solve the problem.
+Well, I, you know, again, with potential growth, I always look at you know companies that have you know recently IPO'd. I'm trying to. I don't really want to mention the names of companies to be honest with you on the air. But one area that you might want to you know consider you know researching or focusing on that, and it's a problem that hasn't been solved, is the problem of malware. Pretty much, it's not hard for any reasonable skilled attacker to bypass any of the antivirus products that are out on the market, and some of the other products that have spun up you know by other companies could be bypassed as well. So there's not there hasn't been a solve yet to solve the issue of malware. So that might be some area that you might be interested in focusing on. That's you know still emerging.
+
+[01:54:43] Art Bell:  
+I'm-
+
+[01:54:43] Kevin Mitnick:  
+And, you know, well, at least companies are trying to figure out ways to solve the problem.
 
 [01:54:47] Art Bell:  
 I'm all for that.
@@ -1937,7 +1961,13 @@ Right. And in your case, I guess again, it's luck. I hear myself echoing back.
 Well, I didn't do anything different.
 
 [02:07:39] Kevin Mitnick:  
-Okay, that's weird. I hear myself talking in the background. Anyway, what I what I think about like financial, you know, like financial security, people that want to protect their bank accounts from getting hacked. I think the I think a very simple solution. You know, people will spend 100 bucks a year for their antivirus software. Yeah. Right. Imagine if you just double it, you just go buy a Google Chromebook, and you use the Google Chromebook. Use the browser in what they call guest mode, so it doesn't save anything on the Chromebook, and you only use that to log on to your credit card company, log on to your bank account, log on to your brokerage account at Morgan Stanley or Schwab, and you never keep any passwords. Of course, on you know the computer you use for everyday use, that's going to really make it really difficult for somebody to compromise you.
+Okay, that's weird. I hear myself talking in the background. Anyway, what I what I think about like financial, you know, like financial security, people that want to protect their bank accounts from getting hacked. I think the I think a very simple solution. You know, people will spend 100 bucks a year for their antivirus software.
+
+[02:08:02] Art Bell:  
+Mm.
+
+[02:08:02] Kevin Mitnick:  
+You know, right? Imagine if you just double it, you just go buy a Google Chromebook, and you use the Google Chromebook. Use the browser in what they call guest mode, so it doesn't save anything on the Chromebook, and you only use that to log on to your credit card company, log on to your bank account, log on to your brokerage account at Morgan Stanley or Schwab, and you never keep any passwords. Of course, on you know the computer you use for everyday use, that's going to really make it really difficult for somebody to compromise you.
 
 [02:08:32] Art Bell:  
 Okay, I assume you probably went back to your headset and your problem went away.
@@ -2252,10 +2282,16 @@ Yes. So the renegade repeater. Yeah, I remember the good old days, you know, bac
 Is it still raging, caller?
 
 [02:21:56] Caller 12:  
-Yes, it is. It's in Southern California, obviously. You know that, and we always have fun on the air. But Kevin, you should tell people about people used to dare you to shut their home phones off. Oh yeah, Richard Burton would shut off. Yeah.
+Yes, it is. It's in Southern California, obviously. You know that, and we always have fun on the air. But Kevin, you should tell people about people used to dare you to shut their home phones off.
 
-[02:22:12] Kevin Mitnick:  
-Have you ever heard of Richard Burton, Art?
+[02:22:08] Kevin Mitnick:  
+Oh yeah, Richard Burton.
+
+[02:22:08] Caller 12:  
+Mysteriously their phones would shut off. Yeah.
+
+[02:22:11] Kevin Mitnick:  
+Yeah. Have you ever heard of Richard Burton, Art?
 
 [02:22:14] Art Bell:  
 Oh yeah.

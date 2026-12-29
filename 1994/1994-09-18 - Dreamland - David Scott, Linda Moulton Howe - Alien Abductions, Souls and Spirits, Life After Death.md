@@ -370,7 +370,16 @@ Well, I would think, then, that somebody sitting down and playing about with a O
 I would think so too. Yeah.
 
 [00:36:46] Art Bell:  
-Yeah. To come in and cause trouble. So you would say to anybody considering playing in such areas, don't do it.
+Yeah. To come in and cause trouble.
+
+[00:36:49] David Scott:  
+Mm-hmm.
+
+[00:36:49] Art Bell:  
+So you would say to anybody considering playing in such areas, don't do it.
+
+[00:36:53] David Scott:  
+Don't do it.
 
 [00:36:54] David Scott:  
 Yeah, don't do it. You see, the thing is, you got to remember that if a spirit is tied to this Earth, his vibrational rate is just a little bit higher than yours, and which means it's easier to bridge the gap.

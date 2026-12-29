@@ -466,7 +466,19 @@ I mean, and there's Israel, but Israel has 300 nuclear weapons. Believe me, they
 Right. All right. So it's oil. I do agree with that, and I do agree that there would be so much interest in keeping oil and the money from oil to ourselves. Not that we do. We ship a lot of it to our enemies, but there's so much serious interest in oil revenue continuing as it has been that I'm sure that people's lives wouldn't be much. I mean, if they got in the way, then there's a bullet with your name on it.
 
 [01:32:20] Steven Greer:  
-Well, you know, and this is the whole thing that they discovered with you know Gore Vidal wrote the foreword to this book years ago called Into the Buzzsaw, where they studied various journalists who started to drill down on some really sensitive things, and they would either be fired or they would disappear or they died mysteriously. It's a fantastic book. It's actually a mainstream book. And what you find when you look into this is that this is an issue that's much bigger than INSCOM or any of the things that led to those sort of events happening that Gore Vidal was talking about. And I think that now we're talking about it isn't just money and oil. It's the macroeconomic system, and that would change. For imagine if every village, or home, or business had its own so-called zero point or quantum vacuum generator that would pull energy out of. Okay, and suddenly you have all of India and China and the developing world, what used to be called the third world, being able to be lifted up out of poverty. But what would happen is that there would be a relative diminution, a reduction in the centralized power of the current world system. And so this is really what it's about. I remember years ago the admiral in charge of CONUS Continental United States Security told our military team and the people who worked with me for years, trying to walk me through this system, that his job was really maintaining the status quo of the world energy supply.
+Well, you know, and this is the whole thing that they discovered with you know Gore Vidal wrote the foreword to this book years ago called Into the Buzzsaw, where they studied various journalists who started to drill down on some really sensitive things, and they would either be fired or they would disappear or they died mysteriously. It's a fantastic book. It's actually a mainstream book. And what you find when you look into this is that this is an issue that's much bigger than INSCOM or any of the things that led to those sort of events happening that Gore Vidal was talking about. And I think that now we're talking about it isn't just money and oil. It's the macroeconomic system, and that would change. For imagine if every village, or home, or business had its own so-called zero point or quantum vacuum generator
+
+[01:33:13] Art Bell:  
+Oh, I know.
+
+[01:33:13] Steven Greer:  
+That would pull energy out of the- Okay.
+
+[01:33:14] Art Bell:  
+I know.
+
+[01:33:14] Steven Greer:  
+And suddenly you have all of India and China and the developing world, what used to be called the third world, being able to be lifted up out of poverty. But what would happen is that there would be a relative diminution, a reduction in the centralized power of the current world system. And so this is really what it's about. I remember years ago the admiral in charge of CONUS Continental United States Security told our military team and the people who worked with me for years, trying to walk me through this system, that his job was really maintaining the status quo of the world energy supply.
 
 [01:33:56] Art Bell:  
 Okay, let me play devil's advocate for just a second and say, all right, Doctor, let's imagine for a second that this switch did occur. What if I were to suggest to you that the economic disruption from suddenly cutting the oil spigot, no longer needing oil, would be so great that the economic collapse we just went through would be child's play? I'm just playing devil's advocate, but I'm sure there are people who believe that, right?

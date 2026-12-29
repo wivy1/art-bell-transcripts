@@ -163,10 +163,16 @@ It was a registered letter in my PO box. Went up there very nervously and got it
 [00:29:07] Art Bell:  
 I'm sure.
 
-Who wants to get a registered letter from the IRS? Yeah.
+Who wants to get a registered letter from the IRS? Yuck.
 
 [00:29:11] Caller 3:  
-Exactly. There's a. I'm not going to say the name of my company, but we intend to levy. Respond now. The amount you owe us is 87¢.
+Exactly. There's a. I'm not going to say the name of my company, but-
+
+[00:29:16] Art Bell:  
+That's fine.
+
+[00:29:16] Caller 3:  
+We intend to levy. Respond now. The amount you owe us is 87¢.
 
 [00:29:24] Art Bell:  
 You owe them. Wait a minute! Wait a minute! You owe them 87¢.
@@ -798,7 +804,7 @@ All right.
 I was driving home. I guess two, three months ago, late, and I was listening to your show. You had a man on who was talking about remote viewing.
 
 [00:59:43] Art Bell:  
-Yes. Oh, yeah.
+Yes. Oh, yes.
 
 [00:59:44] Caller 13:  
 Ed Dames.
@@ -807,7 +813,13 @@ Ed Dames.
 That's right. Major.
 
 [00:59:46] Caller 13:  
-Right, Major Ed Dames. And it had reminded me about a book that I had read a few years back called The Mind Race, and that had detailed some of the research up at Stanford Research Institute. And so it got me interested again, and I started doing some research,
+Right, Major Ed Dames.
+
+[00:59:47] Art Bell:  
+Uh-huh.
+
+[00:59:48] Caller 13:  
+And it had reminded me about a book that I had read a few years back called The Mind Race, and that had detailed some of the research up at Stanford Research Institute. And so it got me interested again, and I started doing some research,
 
 [01:00:04] Art Bell:  
 Right.
@@ -2542,7 +2554,7 @@ I was wondering if you personally believed in UFOs because I've heard you talk a
 Oh, I believe in UFOs. Yes.
 
 [02:31:57] Caller 43 (Stacy):  
-I do too. I was just curious.
+I do too. I was just curious about that.
 
 [02:32:00] Art Bell:  
 There's absolutely no doubt about it. I saw one myself. I believe in unidentified flying objects, but do I believe they are extraterrestrial craft with little guys in it flying around? I don't know. That I don't know.

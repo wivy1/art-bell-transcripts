@@ -191,7 +191,13 @@ We get back into his car.
 Yes.
 
 [00:09:12] Caller 1 (Paulette):  
-And we start to proceed. As we do so, when I missed like the mailbox turns and all that, I don't remember. And we did stop at the A'Le'Inn on the way in. But anyway, we get up there, and as we go to leave down the mountain to go further, he says, "You want to go further?" I said, "Yes." They stopped us with these like light green or yellow blazers. Uh huh. And security came up to the car, and I was hiding in the back under something, and he knew who he was, so he let us proceed.
+And we start to proceed. As we do so, when I missed like the mailbox turns and all that, I don't remember. And we did stop at the A'Le'Inn on the way in. But anyway, we get up there, and as we go to leave down the mountain to go further, he says, "You want to go further?" I said, "Yes." They stopped us with these like light green or yellow blazers.
+
+[00:09:32] Art Bell:  
+Uh-huh.
+
+[00:09:33] Caller 1 (Paulette):  
+And security came up to Robert- the car, and I was hiding in the back under something, and he knew who he was, so he let us proceed.
 
 [00:09:42] Art Bell:  
 Bob Lazar was recognized and allowed to proceed.
@@ -410,7 +416,13 @@ Do you swear all of this is true?
 I swear to God. The only thing I'm not sure because of my other times I was taken. I'm not positive of the bodies, but I'm I know of everything else.
 
 [00:15:58] Art Bell:  
-All right, that's fair. I mean you're clear on that. All right. Here's what I want you to do, Paulette. I want you to contact me privately. I have email at `artbell@mindspring.com`. Art Bell. `artbell@mindspring.com`.
+All right, that's fair. I mean you're clear on that. All right. Here's what I want you to do, Paulette. I want you to contact me privately. I have email at `artbell@mindspring.com`. Art Bell.
+
+[00:16:08] Caller 1 (Paulette):  
+Okay.
+
+[00:16:08] Art Bell:  
+`artbell@mindspring.com`.
 
 [00:16:10] Caller 1 (Paulette):  
 Okay.
@@ -1691,7 +1703,13 @@ Yeah.
 How did you do with that?
 
 [01:32:29] Chuck Barris:  
-Well, that's not easy. I mean, it can put you through moods. Yeah. I, you know, the good parts, that's great. You get a big kick out of doing that. The bad parts, it's tough. It's tough. And sometimes, you know, it's a masochistic thing. I think writing in general is masochistic. I think that anybody wants to go live that kind of life is should you know you should let them go because don't try talking to him because it's a ridiculous thing. You're alone. Life is going by outside your window while you're sitting there writing these books, and these books seldom get read. I mean, you know, you're dealing in television, you're dealing with 20 million people in the audience. You're dealing in books. You're dealing with 30,000 books. It's like it's almost ridiculous after two years. And sometimes you don't even get them published. But the point is that you're reliving, you're creating a life that's not yours, and you're living it vicariously through your book, and that's kind of odd.
+Well, that's not easy. I mean, it can put you through moods.
+
+[01:32:34] Art Bell:  
+Yeah.
+
+[01:32:35] Chuck Barris:  
+I, you know, the good parts, that's great. You get a big kick out of doing that. The bad parts, it's tough. It's tough. And sometimes, you know, it's a masochistic thing. I think writing in general is masochistic. I think that anybody wants to go live that kind of life is should you know you should let them go because don't try talking to him because it's a ridiculous thing. You're alone. Life is going by outside your window while you're sitting there writing these books, and these books seldom get read. I mean, you know, you're dealing in television, you're dealing with 20 million people in the audience. You're dealing in books. You're dealing with 30,000 books. It's like it's almost ridiculous after two years. And sometimes you don't even get them published. But the point is that you're reliving, you're creating a life that's not yours, and you're living it vicariously through your book, and that's kind of odd.
 
 [01:33:32] Art Bell:  
 Now, again, do you think that if that which you will not talk about tonight had truth in it that writing a book and getting it published would put you in a safer place once it got published, once it was out there, once it was public, once it was all laid out, sort of that it would be safer for you?
@@ -1814,7 +1832,13 @@ Yeah.
 And I knew as a as an entrepreneur, as CEO of my company or whatever, that I had to be perfectly clean because I saw what happened to people that weren't, and I didn't want to lose my shows or lose you know my start in the industry. So I was perfectly clean. And a Dating Game, they never not one thing was rehearsed. The Hollywood game, not one thing was rehearsed. And I remember once NBC had two FBI guys checking out game show producers.
 
 [01:38:53] Art Bell:  
-Really? Hold it right there. Hold it right there. We're at the top of the hour. Listen, I know it's four o'clock almost. Yeah. Where you're in New York, and so I always give my guests an opportunity to either bail or stick out the final hour. Can you stay the final hour?
+Really? Hold it right there. Hold it right there. We're at the top of the hour. Listen, I know it's four o'clock almost-
+
+[01:38:59] Chuck Barris:  
+Yeah, it is.
+
+[01:38:59] Art Bell:  
+Where you are in New York, and so I always give my guests an opportunity to either bail or stick out the final hour. Can you stay the final hour?
 
 [01:39:06] Chuck Barris:  
 Oh, geez. I hope I don't fall asleep on you.
@@ -1979,7 +2003,13 @@ You know.
 Yeah, yeah, no, that's incredible. I- and was it- was it like that? Was the politics? I mean, I watched Quiz Show, fascinated with the politics of the network. Was that depicted reasonably? Do you think?
 
 [01:51:36] Chuck Barris:  
-Oh, oh, it's always been that way. It's just that it's the same thing with me back in the '60s where I couldn't say toilet seat or making love. Yeah. The politics of language and of objectivity. What are you trying to accomplish? How are you going to get the biggest number of ratings? The $64,000 Question got enormous ratings, and so they cheated to get to keep those ratings going. This is this old shoe for network television.
+Oh, oh, it's always been that way. It's just that it's the same thing with me back in the '60s where I couldn't say toilet seat or making love.
+
+[01:51:45] Art Bell:  
+Yeah.
+
+[01:51:45] Chuck Barris:  
+The politics of language and of objectivity. What are you trying to accomplish? How are you going to get the biggest number of ratings? The $64,000 Question got enormous ratings, and so they cheated to get to keep those ratings going. This is this old shoe for network television.
 
 [01:52:11] Art Bell:  
 Anything for ratings? Eventually.
@@ -2510,7 +2540,13 @@ All right, first, I just got to quickly say, Chuck, you're a genius.
 Thank you.
 
 [02:18:45] Caller 12:  
-And I think one of the shows-I don't know if you've mentioned it-that you've definitely influenced is the David Letterman show. Yeah. I would say with you getting, you did have crew members, various crew members perform on your show, correct?
+And I think one of the shows-I don't know if you've mentioned it-that you've definitely influenced is the David Letterman show.
+
+[02:18:51] Chuck Barris:  
+Yeah.
+
+[02:18:52] Caller 12:  
+I would say with you getting, you did have crew members, various crew members perform on your show, correct?
 
 [02:18:58] Chuck Barris:  
 That's right.
@@ -2528,10 +2564,16 @@ How about that?
 And you know, NBC was kind of pushing him on various NBC programs, so he worked as a one of our judges. And I think, yeah, I think he learned a lot on that show.
 
 [02:19:24] Art Bell:  
-All right, listen, you're not going to believe this. Wait, we're out of time. Oh. Yeah, we're-that's it, man. We're done.
+All right, listen, you're not going to believe this. Wait, we're out of time.
 
-[02:19:30] Chuck Barris:  
-Let me shoot in quickly. It was a pleasure.
+[02:19:27] Chuck Barris:  
+Oh.
+
+[02:19:28] Art Bell:  
+Yeah, we're-that's it, man. We're done.
+
+[02:19:29] Chuck Barris:  
+Oh, well, Art, let me shoot in quickly. It was a pleasure.
 
 [02:19:33] Art Bell:  
 It's really been a pleasure. Confessions of a Dangerous Mind, the book, the movie. It's all right there. Everybody, go check it out. Chuck, thank you so much.

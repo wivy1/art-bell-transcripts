@@ -137,7 +137,13 @@ I think, and this is again backed up by scores of scientists who've looked at th
 Right,
 
 [00:13:32] Michio Kaku:  
-We'll be able to grow new ones. And again, this statement comes from a Nobel Prize winner. We can already grow unlimited amounts of skin. You just take a little bit of skin. We can grow about a football field's worth of skin from a few skin cells. Okay, a heart cells cannot be grown. However, within 20 years, we'll be able to grow artificial livers and kidneys. Now, okay, organs that are not so complicated, like the liver, not so complicated, we'll be able to grow them, and kidneys even. And within about 40 years, even the hand and the leg could be grown. And in fact, in Scientific American, there was even a blueprint published as to how to build an artificial, I mean, a real living hand, by building a plastic scaffolding, injecting cells that then grow into this plastic scaffolding like children taken to a jungle gym, and then creating an artificial limb. Seriously now, not the stuff of science fiction, but getting prototypes of this stuff right. And that means that even as we get older and our limbs begin to break down,
+We'll be able to grow new ones. And again, this statement comes from a Nobel Prize winner. We can already grow unlimited amounts of skin. You just take a little bit of skin. We can grow about a football field's worth of skin from a few skin cells. Okay, a heart cells cannot be grown. However, within 20 years, we'll be able to grow artificial livers and kidneys. Now, okay, organs that are not so complicated, like the liver, not so complicated, we'll be able to grow them, and kidneys even. And within about 40 years, even the hand and the leg could be grown. And in fact, in Scientific American, there was even a blueprint published as to how to build an artificial, I mean, a real living hand, by building a plastic scaffolding, injecting cells that then grow into this plastic scaffolding like children taken to a jungle gym,
+
+[00:14:23] Art Bell:  
+Wow.
+
+[00:14:23] Michio Kaku:  
+and then creating an artificial limb. Seriously now, not the stuff of science fiction, but getting prototypes of this stuff right. And that means that even as we get older and our limbs begin to break down,
 
 [00:14:37] Art Bell:  
 They could be replaced.
@@ -353,7 +359,13 @@ All right, let us talk for a second about the possibilities of contact.
 Mm-hmm.
 
 [00:36:17] Art Bell:  
-People like yourself, Professor Kaku and others, would be, of course, in the forefront of that kind of contact. But if this ship, I guarantee you, Professor, came down in the wrong place, and there are plenty of wrong places, whatever walked down the little ramp would be so full of lead that it would never make it to the bottom of the ramp because there are still so many in our society who would consider these to be devils, manifestations of the devil and evil, and all the rest of it? And they'd fill them full of lead. I guarantee it, Doctor.
+People like yourself, Professor Kaku and others, would be, of course, in the forefront of that kind of contact. But if this ship, I guarantee you, Professor, came down in the wrong place, and there are plenty of wrong places, whatever walked down the little ramp would be so full of lead
+
+[00:36:39] Michio Kaku:  
+Mm-hmm.
+
+[00:36:40] Art Bell:  
+that it would never make it to the bottom of the ramp because there are still so many in our society who would consider these to be devils, manifestations of the devil and evil, and all the rest of it? And they'd fill them full of lead. I guarantee it, Doctor.
 
 [00:36:56] Michio Kaku:  
 Right. Well, of course, these civilizations in space, if they are advanced enough, probably know that that's going to happen. If we were to journey into some uncharted area, we may find spears hurled at us, right, by people who think of us as emissaries of the devil.
@@ -419,7 +431,13 @@ A Type One civilization is a planetary civilization. It gets energy from the ent
 There is a, ah, ah, but one moment, please, and that is I'm recalling our previous conversation, and you said I think I asked you what, being absolutely, frankly, honest, are the odds of our achieving Type One? Ah, one might imagine that there are many, many Type Zeros that get blown away before they get anywhere near Type One, or maybe when they get near Type One, and I asked you what are the chances we'll make it to Type One? You said not very good.
 
 [00:44:04] Michio Kaku:  
-Not very good, right? The reason being as follows: Type Zero civilizations in our galaxy is probably dime a dozen. There are probably thousands of Type Zero civilizations that rise from the swamp. The problem is, eventually they discover chemicals and they discover element 1, element 2, element 3. They just go up the chart. It's inevitable until they hit element 92, which is uranium. And with uranium comes the ability to blow themselves apart. And with a hydrocarbon chemistry and plastics, as Dustin Hoffman discovered in the movie The Graduate, with plastics you get pollution. And either they can pollute themselves to death, or they can blow themselves apart by settling old racial, sectarian, nationalist, fundamentalist scores with nuclear weapons.
+Not very good, right? The reason being as follows: Type Zero civilizations in our galaxy is probably dime a dozen. There are probably thousands of Type Zero civilizations that rise from the swamp.
+
+[00:44:16] Art Bell:  
+Right.
+
+[00:44:16] Michio Kaku:  
+The problem is, eventually they discover chemicals and they discover element 1, element 2, element 3. They just go up the chart. It's inevitable until they hit element 92, which is uranium. And with uranium comes the ability to blow themselves apart. And with a hydrocarbon chemistry and plastics, as Dustin Hoffman discovered in the movie The Graduate, with plastics you get pollution. And either they can pollute themselves to death, or they can blow themselves apart by settling old racial, sectarian, nationalist, fundamentalist scores with nuclear weapons.
 
 [00:44:52] Art Bell:  
 Yes.
@@ -1094,7 +1112,13 @@ And so, by looking at the fact that cosmic rays came in at different angles at d
 Yes,
 
 [01:49:20] Michio Kaku:  
-But unfortunately, he just found the known chambers this way. Okay, now about time travel. Okay, we physicists historically would laugh at the idea of time travel, but I'll be very frank. Einstein's equations allow for time travel. Now, if you don't believe me, read Einstein's memoirs. He states flatly in his memoirs, "I am disturbed," he said, "that there are solutions found by Gödel, Kurt Gödel, the greatest mathematical logician in the last 1,000 years. Gödel found the first time travel solution of Einstein's equations, so it bothered him. But he died thinking that they weren't practical. He couldn't do anything with them, so why bother? Since then, we found hundreds of other solutions which allow for time travel. And again, we're talking about a type two civilization. No one's talking about an inventor announcing a time machine tomorrow in his basement. We're talking about our maybe our descendants, many many generations from now, wanting to visit old Grandpa, many times removed, Art Bell, to find out what it was like to live in the end of the 20th century, right? Or maybe aliens in outer space, specifically Type II and Type III, with the capability of opening up holes in space and time. So this is no longer conjectural. Well, it is conjectural, but we now have blueprints. We now have equations. We now have proposals.
+But unfortunately, he just found the known chambers this way. Okay, now about time travel. Okay, we physicists historically would laugh at the idea of time travel,
+
+[01:49:30] Art Bell:  
+That's right.
+
+[01:49:31] Michio Kaku:  
+but I'll be very frank. Einstein's equations allow for time travel. Now, if you don't believe me, read Einstein's memoirs. He states flatly in his memoirs, "I am disturbed," he said, "that there are solutions found by Gödel, Kurt Gödel, the greatest mathematical logician in the last 1,000 years. Gödel found the first time travel solution of Einstein's equations, so it bothered him. But he died thinking that they weren't practical. He couldn't do anything with them, so why bother? Since then, we found hundreds of other solutions which allow for time travel. And again, we're talking about a type two civilization. No one's talking about an inventor announcing a time machine tomorrow in his basement. We're talking about our maybe our descendants, many many generations from now, wanting to visit old Grandpa, many times removed, Art Bell, to find out what it was like to live in the end of the 20th century, right? Or maybe aliens in outer space, specifically Type II and Type III, with the capability of opening up holes in space and time. So this is no longer conjectural. Well, it is conjectural, but we now have blueprints. We now have equations. We now have proposals.
 
 [01:50:42] Art Bell:  
 But we don't have as a power.

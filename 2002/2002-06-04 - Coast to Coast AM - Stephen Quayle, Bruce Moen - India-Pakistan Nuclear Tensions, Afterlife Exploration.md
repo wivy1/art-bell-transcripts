@@ -410,13 +410,25 @@ Yeah.
 All right. Well, we're really here to discuss the afterlife, and you apparently have become convinced-or stop me if I'm wrong-through what you've done that there is an afterlife. Is that accurate or not?
 
 [00:37:56] Bruce Moen:  
-That's accurate. I. That is accurate. I have absolutely no doubt at this point in my life.
+That's accurate. I am-
+
+[00:37:58] Art Bell:  
+That is accurate.
+
+[00:37:58] Bruce Moen:  
+I have absolutely no doubt at this point in my life.
 
 [00:38:00] Art Bell:  
 No doubt. Are you a big time religious person?
 
 [00:38:04] Bruce Moen:  
-No. No. No, I'm not. At least not in any organized religion way. I was raised in a church, although I didn't see the inside of one until I was about 13.
+No.
+
+[00:38:05] Art Bell:  
+No?
+
+[00:38:06] Bruce Moen:  
+No, I'm not. At least not in any organized religion way. I was raised in a church, although I didn't see the inside of one until I was about 13.
 
 [00:38:15] Art Bell:  
 What kind?
@@ -518,7 +530,13 @@ Yes, the answer is yes. And so, but it's easier to communicate with somebody who
 I wouldn't say it's easier. I would just say that it's that this process called retrieval that deals with people who are stuck was sort of the training wheels on the bicycle I used to ride around this afterlife and explore.
 
 [00:42:41] Art Bell:  
-Why? In other words, why? When you say stuck, it conjures up in my mind visions of what we call a ghost, a spirit who's still earthbound for some reason or another, is attached to some material thing or was killed this quickly they didn't know that they're dead or something like that.
+Why? In other words, why? When you say stuck, it conjures up in my mind visions of what we call a ghost,
+
+[00:42:49] Bruce Moen:  
+Sure.
+
+[00:42:49] Art Bell:  
+A spirit who's still earthbound for some reason or another, is attached to some material thing or was killed this quickly they didn't know that they're dead or something like that.
 
 [00:43:03] Bruce Moen:  
 Precisely. In fact, in fact, I would say that those are a couple of classic reasons why people get stuck. Let me talk a little bit about what it means to be stuck, just for a moment.
@@ -1883,10 +1901,10 @@ Got you.
 That's it.
 
 [02:18:17] Art Bell:  
-All right. Well, that that would imply, Bruce, that in some cases we are indeed stuck in places of great import during our lives. We're stuck. I mean, there she was, or at least the smell of perfume.
+All right. Well, that that would imply, Bruce, that in some cases we are indeed stuck in places of great import during our lives. We're stuck. I mean, there she was.
 
-[02:18:36] Bruce Moen:  
-And yes, some people some people who are stuck do get stuck in places that they are familiar with and comfortable with, have some strong connection with their physical life.
+[02:18:34] Bruce Moen:  
+Or at least the smell of perfume. And yes, some people some people who are stuck do get stuck in places that they are familiar with and comfortable with, have some strong connection with their physical life.
 
 [02:18:50] Art Bell:  
 When you do your seminars, I suppose you get a disproportionate number of people who do want to talk to the dead, who do want to communicate with the dead, or they wouldn't come to your seminar. But yes, in the general population and the people listening to you tonight, which would number in the millions, what percentage do you think would say no, thank you?

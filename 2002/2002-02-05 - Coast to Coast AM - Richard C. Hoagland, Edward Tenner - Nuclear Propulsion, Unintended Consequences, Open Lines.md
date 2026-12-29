@@ -23,16 +23,22 @@ Yes, and we're really.
 Oh, are we cursed? You know, I wouldn't want to be alive at any other moment than right now, because it's like the pit and the pendulum. We've got this incredible set of opportunities, and we also have this really nasty set of problems. And it's like a huge decision. Which way are we going to go, up or down? And tonight I'm going to talk about the up part because-
 
 [00:08:22] Art Bell:  
-All right, I'm hearing something a little weird on your phone, Richard. Yeah. A very high pitched weirdness.
+All right, I'm hearing something a little weird on your phone, Richard.
+
+[00:08:25] Richard C. Hoagland:  
+Yeah?
+
+[00:08:25] Art Bell:  
+A very high pitched weirdness.
 
 [00:08:27] Richard C. Hoagland:  
 Huh? I don't hear a thing.
 
-[00:08:28] Art Bell:  
-Excuse me.
+[00:08:29] Art Bell:  
+Uh.
 
-[00:08:30] Richard C. Hoagland:  
-Where is the bell?
+[00:08:29] Richard C. Hoagland:  
+Excuse me. Clear as a bell.
 
 [00:08:31] Art Bell:  
 Is it a cordless?
@@ -1132,10 +1138,16 @@ I don't think it is to disallow it or dismantle it, but I think the only thing t
 So helmets should not be mandated.
 
 [01:15:28] Caller 3 (Mike):  
-I- no.
+I- no, I don't believe so.
 
 [01:15:29] Art Bell:  
-For example, for people on motorcycles, they argue, and they, of course, they hate it, they absolutely hate it, but you would think that it would save a lot of cracked-open heads. Heads are nothing more than- they're probably easier to crack open than a coconut.
+For example, for people on motorcycles, they-
+
+[01:15:33] Caller 3 (Mike):  
+No.
+
+[01:15:33] Art Bell:  
+They argue, and they, of course, they hate it, they absolutely hate it, but you would think that it would save a lot of cracked-open heads. Heads are nothing more than- they're probably easier to crack open than a coconut.
 
 [01:15:47] Caller 3 (Mike):  
 I've broken my head, Art, and I've rode a lot of motorcycles, and I know that it's not. I've gotten a lot more wrecks wearing my helmet than I have not. Well, because I'm invincible, you know.
@@ -2146,7 +2158,13 @@ Well, I'm not exactly following you.
 Okay, that's not too surprising. Pretty much electricity, if it did bite us in the ass in the end, and we did end up you know being flawed by our own greatest technologies.
 
 [02:00:36] Art Bell:  
-Oh yes. All that stuff. Yes.
+Oh yes.
+
+[02:00:37] Caller 15:  
+All that stuff.
+
+[02:00:37] Art Bell:  
+Yes.
 
 [02:00:38] Caller 15:  
 Just the entire energy thing, dealing with ancestors and a lot of that. Several tribes, like the Little Miami is the main one I'm thinking of right now, but a lot of them predicted, you know, that exact thing, and it was an epiphany to me at the time in my kitchen looking at my electricity, just the blatantness of, you know, that is the past, that is the energy that we are, that is who we are, that you know, ancestors, that sense, payback, all that thing. So yeah, that struck me as odd and somewhat obvious, of course, but it was a revelation at the time.

@@ -1175,7 +1175,19 @@ Yeah, back when I got out of the military in '75, I went to work for a company. 
 Oh, yes, we know them well here.
 
 [02:15:14] Caller 9:  
-Yeah, okay. Well, my friend, he went to work for them, and he used to get on a plane every Monday and go up north towards Area 51 and back every Friday, right? And he couldn't tell me anything, and I knew the guy all my life. And he finally, after about three or four years, told me what they do. It's the same thing as they're doing over there in China. They just take the equipment apart, look at it, see what they can- how it works and operates, and then when they figure it out, then they do whatever they do with it.
+Yeah, okay. Well, my friend, he went to work for them, and he used to get on a plane every Monday and go up north towards Area 51
+
+[02:15:24] Art Bell:  
+That's right.
+
+[02:15:24] Caller 9:  
+and back every Friday, and-
+
+[02:15:27] Art Bell:  
+Right.
+
+[02:15:27] Caller 9:  
+And he couldn't tell me anything, and I knew the guy all my life. And he finally, after about three or four years, told me what they do. It's the same thing as they're doing over there in China. They just take the equipment apart, look at it, see what they can- how it works and operates, and then when they figure it out, then they do whatever they do with it.
 
 [02:15:51] Art Bell:  
 Well, if in fact we have such equipment as you put it, or a crash retrieval, or wherever we obtained it, that is exactly where they would do it, at Area 51. And of course, that's the area that does not exist, right? Only here in Pahrump, Nevada, we are a bedroom community for those who work at Area 51. And humorously, I must tell you that at just up the street from me at the VFW, every morning at about 5:30, at least I haven't seen it lately, but I haven't looked lately. Every day I would see it, you know, get off the show, go have a breakfast with my wife, and go past the VFW. And there would be buses, several buses, in the VFW parking lot. It's a small VFW here in Pahrump, and on the side of the buses, it said "Area 51." "Area 51." That's exactly what it said. "Area 51." And you know, people would pile on the buses and go to Area 51, the place that doesn't exist. East of the Rockies, you're on the air.

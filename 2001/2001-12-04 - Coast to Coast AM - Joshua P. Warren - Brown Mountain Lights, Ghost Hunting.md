@@ -473,7 +473,7 @@ I mean, is there anything you can show us in photographs?
 I might can borrow a Polaroid and try that. I just wanted to let you know I've been listening since '94.
 
 [00:34:13] Art Bell:  
-I mean, this is some. Thank you. You. This is something you know. You should document. You really should document. If you have bruises in the shape of hands, I would really like to see them.
+I mean, this is some- Thank you. You sh- This is something, you know, you should document. You really should document. If you have bruises in the shape of hands, I would really like to see them.
 
 [00:34:23] Caller 4 (Diane):  
 Well, this is the second time that this that something like this has happened.

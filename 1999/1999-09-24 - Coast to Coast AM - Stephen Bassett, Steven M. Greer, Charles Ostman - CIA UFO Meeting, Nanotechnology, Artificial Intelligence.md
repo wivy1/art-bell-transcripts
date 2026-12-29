@@ -607,7 +607,7 @@ Let's for a second. Let's talk about weapons, all right?
 Okay, sure.
 
 [01:07:23] Art Bell:  
-The United States talks a lot and brags a lot about smart weapons. Now, to them, that means a weapon that is guided so precisely that it's going right down somebody's chimney, or into their bunker or whatever. What would a really smart weapon?
+The United States talks a lot and brags a lot about smart weapons. Now, to them, that means a weapon that is guided so precisely that it's going right down somebody's chimney, or into their bunker or whatever. What would a really smart weapon do?
 
 [01:07:41] Charles Ostman:  
 A smart weapon would seek a target of opportunity autonomously, decide on its own that this particular target had more value than some other collection of targets, and then strategize on its own how to dispense with that target. That is the very nature of what's being currently researched.
@@ -1582,7 +1582,7 @@ Yep.
 Well, obviously, the next step up from that is to put something at higher altitude, with a very high persistence dispersant of some sort, some kind of oily-like substance that could contain the microbes in question over X amount of temperature, wind, and so on, to cover a certain area. Okay, so if it were the case, and having seen what I have seen in terms of defensive systems, detectors, and things I won't go into, would it be at least possible that we would try, in some hopefully neutral way, to use a aerosol dispersant test to see what the response would be? That is in the one narrow area that I might understand how contrails would be used, and I personally twice, once in Los Angeles, saw these circles in the air, and I used to fly myself, and I go to the air races, and I have friends who fly, and so on. So I've seen a lot of airplanes. I know what they look like. I'm very familiar with all this stuff. These were not your garden variety contrails. These were very different. These were perfect circles, like somebody had drawn them in the sky with a pen, and they were staying in the air for a long time. I was really quite surprised.
 
 [02:30:38] Art Bell:  
-Oh, I know.
+Oh, I know. Oh, I know.
 
 [02:30:38] Charles Ostman:  
 And then later, this was just a few months ago. I was driving through the Central Valley. Sure enough, there were these cross patterns in the sky, and my friend who was an ex-pilot looked up and said, "Charles, what the hell is that stuff up there?" And I said, "Beats me," but nothing I've ever seen looked like this. And we both actually pulled over and just got out of the car and looked for a while. So I would suspect, just as an opinion, that as a accelerated defensive testing scenario, just could be what that is.

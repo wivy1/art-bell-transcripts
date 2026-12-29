@@ -95,10 +95,10 @@ Yeah, it can't be ruled out. We've never seen negative matter, but that is anoth
 Well, you know, all I know is that great powers can always inevitably be used for- I mean, we can cure cancer, or we can destroy the world.
 
 [00:08:10] Michio Kaku:  
-Right.
+Mm-hmm.
 
 [00:08:12] Art Bell:  
-So, a greater power, it seems to me, would probably have the same opposite possibilities.
+Right? So, a greater power, it seems to me, would probably have the same opposite possibilities.
 
 [00:08:22] Michio Kaku:  
 Yeah, well, you know, we're just children, you know, children on a scale of civilizations, and we're so arrogant to believe that we know it all. When in fact, when you marry the quantum theory with relativity, all sorts of bizarre possibilities open up. You know, to be a master of space and time, no, to be the Q, right? That's the power of the unified field theory. Unimaginable power.

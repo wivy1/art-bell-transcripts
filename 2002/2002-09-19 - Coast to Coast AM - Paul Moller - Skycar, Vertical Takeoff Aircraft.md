@@ -1307,10 +1307,16 @@ Ah, and then early next year, I hear you're going to have a demonstration of the
 Well, the model we'll demonstrate will be a civilian model, certainly at that stage.
 
 [02:07:44] Art Bell:  
-Well, I mean, you're going to do a full-scale demo, right?
+Well, I mean, you're going to do a full-scale demo?
 
 [02:07:47] Paul Moller:  
-We're going to wow. What we, right now, I'm reluctant to fly the vehicle because I, you know, really push it because I only have one of them, and if something were to go wrong, it would be very difficult for our test program.
+Right, we're gonna-
+
+[02:07:48] Art Bell:  
+Wow.
+
+[02:07:48] Paul Moller:  
+What, what we- the- right now, I'm reluctant to fly the vehicle because I, you know, really push it because I only have one of them, and if something were to go wrong, it would be very difficult for our test program.
 
 [02:08:01] Art Bell:  
 How confident, as a matter of curiosity, are you that if you decided to risk it and fly the vehicle, it would fly well?

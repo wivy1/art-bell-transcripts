@@ -248,7 +248,13 @@ It was both underwater and in the air.
 Okay, I actually have heard of an incident like this from a few callers. Believe it or not, it came up out of the water.
 
 [00:28:54] Caller 4 (Red):  
-Right in the Antilles area, they had a encounter with it that caused the ship's engines to go offline.
+Right in the Antilles area,
+
+[00:28:57] Art Bell:  
+Mm-hmm.
+
+[00:28:58] Caller 4 (Red):  
+they had a encounter with it that caused the ship's engines to go offline.
 
 [00:29:05] Art Bell:  
 Yep, I've heard of this, and I would actually like to read that book, and I'd love to interview the author.
@@ -1190,7 +1196,13 @@ And actually, in general, Russian people they do not have some kind of hostile f
 That's right.
 
 [01:33:54] Stanislav Lunev:  
-And if you will return back for several years before, you will find that we had approximately the same social situation, not political, but America. America is our planet in miniature, and in this country we do have dozens of different nations, nationalities, color of skin, races, and all these people are living and working together. Sometimes with big problems, with small problems. But what family can exist without problem? I don't know the family.
+And if you will return back for several years before, you will find that we had approximately the same social situation,
+
+[01:34:09] Art Bell:  
+Yes.
+
+[01:34:09] Stanislav Lunev:  
+not political, but America. America is our planet in miniature, and in this country we do have dozens of different nations, nationalities, color of skin, races, and all these people are living and working together. Sometimes with big problems, with small problems. But what family can exist without problem? I don't know the family.
 
 [01:34:42] Art Bell:  
 All right, I do understand about the Russian people.
@@ -1376,7 +1388,13 @@ And freedom fighters,
 Of course.
 
 [01:56:16] Stanislav Lunev:  
-And for me and for my associates, it wasn't very good idea to take part in training of these dangerous persons because we knew exactly what is their real nature. And I was really pleased when in 1990 I heard about special request made by former Soviet Sierstenblaz, Soviet President Mikhail Gorbachev, who requested my agency to stop training of international terrorists, and we very welcome his decision. But unfortunately, in 1991, '92, '93, and later, I get news that this training still in place. But if in time of former Soviet Union existence this training was done by political reason to establish Soviet influence in areas of this terrorist activity, just now is going for money because everything is for sale in Russia. Yes, for money because last news I heard about this once. It was about Aum Shinrikyo cult members. This Japanese cult, which used nerve gas in Tokyo subway several years ago, and these members of this cult, they received training in one of the GRU training centers in Siberia and pay for this training.
+And for me and for my associates, it wasn't very good idea to take part in training of these dangerous persons because we knew exactly what is their real nature. And I was really pleased when in 1990 I heard about special request made by former Soviet Sierstenblaz, Soviet President Mikhail Gorbachev, who requested my agency to stop training of international terrorists, and we very welcome his decision. But unfortunately, in 1991, '92, '93, and later, I get news that this training still in place. But if in time of former Soviet Union existence this training was done by political reason to establish Soviet influence in areas of this terrorist activity, just now is going for money because everything is for sale in Russia. Yes, for money because last news I heard about this once. It was about Aum Shinrikyo cult members. This Japanese cult, which used nerve gas in Tokyo subway
+
+[01:57:47] Art Bell:  
+Yes.
+
+[01:57:47] Stanislav Lunev:  
+several years ago, and these members of this cult, they received training in one of the GRU training centers in Siberia and pay for this training.
 
 [01:57:59] Art Bell:  
 Oh my! That was the sarin gas attack in Tokyo.

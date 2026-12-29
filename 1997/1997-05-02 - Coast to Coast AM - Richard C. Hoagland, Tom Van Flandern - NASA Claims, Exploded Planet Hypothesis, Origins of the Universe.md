@@ -1607,13 +1607,25 @@ Right, but you're getting ahead.
 Photographed,
 
 [02:03:15] Art Bell:  
-Richard. Now you're getting ahead of us. Stop. I want to ask Tom. Tom, you've looked very carefully, as carefully as a person can look at the images we already have of Cydonia. Yes. You know what Richard believes with regard to the geometry of the various objects at Cydonia.
+Richard. Now you're getting ahead of us. Stop. I want to ask Tom. Tom, you've looked very carefully, as carefully as a person can look at the images we already have of Cydonia.
+
+[02:03:25] Tom Van Flandern:  
+Yes.
+
+[02:03:26] Art Bell:  
+You know what Richard believes with regard to the geometry of the various objects at Cydonia.
 
 [02:03:32] Richard C. Hoagland:  
 Well, that's not where I was going.
 
 [02:03:33] Art Bell:  
-Well, I know it isn't. What I was going to say is, but this is where I'm going. I want to ask Tom, Richard. Hold on a second. I want to ask Tom if he agrees that there is enough scientific validity to the geometry that you have explained, Richard, to make a compelling argument for high-resolution imaging or any other project to go there, do you agree with that, Tom?
+Well, I know it isn't.
+
+[02:03:34] Richard C. Hoagland:  
+What I was going to say is, look...
+
+[02:03:35] Art Bell:  
+But this is where I'm going. I want to ask Tom, Richard. Hold on a second. I want to ask Tom if he agrees that there is enough scientific validity to the geometry that you have explained, Richard, to make a compelling argument for high-resolution imaging or any other project to go there, do you agree with that, Tom?
 
 [02:03:57] Tom Van Flandern:  
 Yes, I do. I think that the case was available almost from the first time the face was noticed that we should take a look at that region in high resolution at the very next opportunity. But interestingly, although my opinion was the truth of the matter could go either way, artificial or natural, up through very recent months, your show and my last appearance as a guest of yours has influenced this matter considerably. We talked then about comet Hale-Bopp and the exploded planet hypothesis as the origin of comets. Right. And I mentioned that Mars was probably a satellite or moon of the planet that exploded 65 million years ago. And one of the evidences that that was the case, there are quite a few, was the evidence that the pole of Mars has undergone a rather extreme and sudden shift in the geological past, and that would have happened if a planet had exploded in its face,
@@ -2106,10 +2118,10 @@ Hypothesis. All right. Well, I think to that they might indeed be responsive, an
 There is a precedent on your show.
 
 [02:29:46] Art Bell:  
-Yes, oh yes, yes there is. Richard, I think we're going to hold on to you for the last hour, Doctor Van Flandern. I think we're going to let you go to bed because I know you're starting to fade on us. But would you like to have any final final words? He's all considering
+Yes, oh yes, yes there is. Richard, I think we're going to hold on to you for the last hour, Doctor Van Flandern. I think we're going to let you go to bed because I know you're starting to fade on us. But would you like to have any final final words?
 
 [02:30:01] Richard C. Hoagland:  
-That other point. So tell us what you found out from that other point, Tom. America wants to know.
+He's off considering that other point. So tell us what you found out from that other point, Tom. America wants to know.
 
 [02:30:11] Tom Van Flandern:  
 No, I was thinking about the well, that that would open a new issue. Just very briefly, that the face on Mars, the scenario I just painted with it being on the equator, it also points to a possible purpose for building such a face because it would be visible from the parent planet as a as an object on the moon above in the sky. If we had that technology today, we'd probably build something like that on our moon too.
@@ -2516,7 +2528,25 @@ Hello, Richard.
 Hi there, Mike.
 
 [02:48:58] Caller 6 (Mike):  
-Yeah, I just felt absolutely compelled to call today. You know, I've been thinking about all this for a long time, and it's just become completely obvious to me that one of the biggest problems we've got is these lies that that are being told by the government and by agencies. It's made everybody so suspicious. Nobody trusts anything anybody has to say anymore. Yes, true. We don't believe anything that people say anymore. Cynicism has descended. Cynicism is rampant. Yep. If NASA is truly the people they say they are, they need to confront this head on, answer any questions that anybody has with the people that have the answers, and let us know what's going on, so that we can trust them.
+Yeah, I just felt absolutely compelled to call today. You know, I've been thinking about all this for a long time, and it's just become completely obvious to me that one of the biggest problems we've got is these lies that that are being told by the government and by agencies. It's made everybody so suspicious. Nobody trusts anything anybody has to say anymore.
+
+[02:49:18] Art Bell:  
+Yes, true.
+
+[02:49:19] Caller 6 (Mike):  
+We don't believe anything that people say anymore.
+
+[02:49:21] Art Bell:  
+Cynicism has descended.
+
+[02:49:23] Caller 6 (Mike):  
+Cynicism is rampant.
+
+[02:49:24] Art Bell:  
+Yep.
+
+[02:49:25] Caller 6 (Mike):  
+If NASA is truly the people they say they are, they need to confront this head on, answer any questions that anybody has with the people that have the answers, and let us know what's going on, so that we can trust them.
 
 [02:49:39] Art Bell:  
 We have the beginning of that kind of dialogue possible right now. We really, really do. For the first time, I mean, NASA has moved. They contacted us. They came on the air. Now we're inviting them to a reasoned debate on scientific questions, and so there is a chance for us all to move back together again. All NASA has to do is grab it and say, "Okay, we'll try it."
@@ -2540,7 +2570,7 @@ The Talk Station, AM 1500 KSTP.
 Call Art Bell toll free west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [02:53:05] Art Bell:  
-Ah, it is. Good morning, everybody. From my desert to your location, wherever that is, brother. I'm here. I am advertising something that's going to on NBC while Dreamland is on Smart, huh? Well, I'll have my VCR running. You can be sure of that. All right, we're going back to Richard C. Hoagland and your questions. But I felt that you should hear this. Art Jack Horkheimer's PBS Star Hustler show of the Miami Space Museum informed viewers tonight that next Thursday night, May eighth, just after dark in the western sky, not only will Hale-Bopp and its million mile tail be visible as it travels away from the sun, but the sliver of the new moon will also appear right below. It should be quite a sight. Jack said this has not been seen by human eyes since over 4,000 years ago. Think of it, the Pharaohs were likely the last to marvel at this phenomena. Interesting piece of data, Richard.
+Ah, it is. Good morning, everybody. From my desert to your location, wherever that is. Brother, I'm... Here I am advertising something that's going to run on NBC while Dreamland is on. Smart, huh? Well, I'll have my VCR running. You can be sure of that. All right, we're going back to Richard C. Hoagland and your questions. But I felt that you should hear this. Art Jack Horkheimer's PBS Star Hustler show of the Miami Space Museum informed viewers tonight that next Thursday night, May eighth, just after dark in the western sky, not only will Hale-Bopp and its million mile tail be visible as it travels away from the sun, but the sliver of the new moon will also appear right below. It should be quite a sight. Jack said this has not been seen by human eyes since over 4,000 years ago. Think of it, the Pharaohs were likely the last to marvel at this phenomena. Interesting piece of data, Richard.
 
 [02:54:04] Richard C. Hoagland:  
 Yes, very, very. Well, see, for people who live in cities,
@@ -2581,10 +2611,19 @@ This is a line of pixels.
 Oh,
 
 [02:55:37] Richard C. Hoagland:  
-It's a line of detectors, and the cross motion, the other axis of the image, is created by the orbit motion of the spacecraft. Okay, that's right. So it's what's called a push broom camera in the trade.
+It's a line of detectors, and the cross motion, the other axis of the image, is created by the orbit motion of the spacecraft.
+
+[02:55:48] Art Bell:  
+Okay, that's right.
+
+[02:55:49] Richard C. Hoagland:  
+So it's what's called a push broom camera in the trade.
 
 [02:55:53] Art Bell:  
-All right, and that's why you can get 25 mile long pictures.
+All right.
+
+[02:55:53] Richard C. Hoagland:  
+And that's why you can get 25 mile long pictures.
 
 [02:55:56] Art Bell:  
 All right. First-time caller line, you're on the air with Richard C. Hoagland. Hi.
@@ -2923,7 +2962,13 @@ There have been some remarkable, remarkable photographs. One of the best I've ev
 Well, look at the close-ups from François Colas at Pic du Midi on the JPL Hale-Bopp site. Okay, stunning close-ups of the nucleus and what's around it.
 
 [03:12:59] Art Bell:  
-Well, listen, we apparently. Is that music again? Is that telling us something? It's telling us we've done it again. It was really a flyby night, no question about it. Yep. All right, look, we've got to get together again one night and devote a night to just you know what we just did for the last hour because it's a lot of fun and you get a lot of information out that way too.
+Well, listen, we apparently. Is that music again? Is that telling us something? It's telling us we've done it again. It was really a flyby night, no question about it.
+
+[03:13:09] Richard C. Hoagland:  
+Yep.
+
+[03:13:10] Art Bell:  
+All right, look, we've got to get together again one night and devote a night to just you know what we just did for the last hour because it's a lot of fun and you get a lot of information out that way too.
 
 [03:13:21] Richard C. Hoagland:  
 Absolutely.

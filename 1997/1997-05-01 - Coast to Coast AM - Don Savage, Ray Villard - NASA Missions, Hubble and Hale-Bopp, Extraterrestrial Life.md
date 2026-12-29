@@ -1241,10 +1241,16 @@ Yeah.
 But my answer is: look, if they discovered something unambiguously incredible, life, you know, absolute life, no question about it, or a saucer, would we hear about that? No. My answer is no.
 
 [02:28:12] Caller 9 (James):  
-Well, I would agree with you because of the the not only religious ramifications, but just the fanatics out there that would just cause so much chaos. Well,
+Well, I would agree with you because of the the not only religious ramifications, but just the fanatics out there that would just cause so much chaos.
 
 [02:28:22] Art Bell:  
-You want to hear something interesting? Yes, there would be religious problems, but you know the group that they suggest would be most affected. Interesting. The scientists. I agree. In other words, they would be least able to accept the reality of intelligent life, and they would be most disturbed by that news. The scientific community. Isn't that interesting?
+Well, you want to hear something interesting? Yes, there would be religious problems, but you know the group that they suggest would be most affected? Interesting. The scientists.
+
+[02:28:35] Caller 9 (James):  
+I agree.
+
+[02:28:36] Art Bell:  
+In other words, they would be least able to accept the reality of intelligent life, and they would be most disturbed by that news. The scientific community. Isn't that interesting?
 
 [02:28:49] Caller 9 (James):  
 That's very interesting.

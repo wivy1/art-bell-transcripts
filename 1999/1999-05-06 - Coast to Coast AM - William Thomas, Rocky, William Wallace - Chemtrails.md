@@ -1238,7 +1238,13 @@ All right, let's move through some more calls here and see what we've got. First
 I'm here.
 
 [01:58:01] Art Bell:  
-Then turn your radio off. That's something to do right away. Good. Where are you?
+Then turn your radio off. That's something to do right away.
+
+[01:58:05] Caller 5 (Jeff):  
+It's off.
+
+[01:58:06] Art Bell:  
+Good. Where are you?
 
 [01:58:07] Caller 5 (Jeff):  
 I'm in Knoxville, Tennessee.

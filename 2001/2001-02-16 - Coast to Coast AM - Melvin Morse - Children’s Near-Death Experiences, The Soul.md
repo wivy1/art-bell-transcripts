@@ -2261,7 +2261,13 @@ Hi, doctor. My name is Michael. I'm calling from Norfolk, Virginia. I will talk 
 Yes, I'd like to. Yeah,
 
 [02:25:05] Caller 6 (Michael):  
-Which I compare to a kind of worldwide web. Yeah. Before I do that, I'd like to discuss the problems of consciousness after death and the impossibility of proving it to a person like yourself, who believes in a kind of worldwide web that records everything and who also believes in demons and angels. The reason it would be impossible is because it's virtually impossible to prove a negative, and what you have to do when you're dealing with a medium is prove that they are not either contacting some extraterrestrial being to get their information or using this worldwide web that you talk about.
+Which I compare to a kind of worldwide web.
+
+[02:25:07] Melvin Morse:  
+Yeah.
+
+[02:25:07] Caller 6 (Michael):  
+But before I do that, I'd like to discuss the problems of consciousness after death and the impossibility of proving it to a person like yourself, who believes in a kind of worldwide web that records everything and who also believes in demons and angels. The reason it would be impossible is because it's virtually impossible to prove a negative, and what you have to do when you're dealing with a medium is prove that they are not either contacting some extraterrestrial being to get their information or using this worldwide web that you talk about.
 
 [02:25:45] Melvin Morse:  
 Correct. I think that's. I don't know about the extraterrestrial being part, but right. I think that's the whole problem. Right. You've summed it up. You put your finger on it. But let's hear. Let's hear. You know. Let's hear more now. You put your finger on the problem.

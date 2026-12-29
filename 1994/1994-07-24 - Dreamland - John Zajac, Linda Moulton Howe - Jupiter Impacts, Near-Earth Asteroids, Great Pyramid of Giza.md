@@ -266,7 +266,13 @@ Well, the evidence doesn't support that. You'd think that if man was on planet E
 All right, there are those who believe that it's very deeply buried within Earth, but that's probably a pretty long shot. So, what is your view of how all this occurred?
 
 [00:21:23] John Zajac:  
-Well, we're talking about a delicate balance here, and there's one underlying theme that I keep trying to present to folks is that just because something didn't happen yesterday, last week, or last year, or maybe even for the last 1,000 years, there's no reason to assume it couldn't happen tomorrow morning or next week. The fact that we have gone through a very, very mild period in our climate and a fairly stable period in geological effects and earthquakes and so forth doesn't mean that we can automatically anticipate that trend to continue. In fact, in many cases we can look at history and say there's no reason for it to continue. History has never been this, this consistent and this temperate for a long period.
+Well, we're talking about a delicate balance here,
+
+[00:21:27] Art Bell:  
+Right.
+
+[00:21:27] John Zajac:  
+and there's one underlying theme that I keep trying to present to folks is that just because something didn't happen yesterday, last week, or last year, or maybe even for the last 1,000 years, there's no reason to assume it couldn't happen tomorrow morning or next week. The fact that we have gone through a very, very mild period in our climate and a fairly stable period in geological effects and earthquakes and so forth doesn't mean that we can automatically anticipate that trend to continue. In fact, in many cases we can look at history and say there's no reason for it to continue. History has never been this, this consistent and this temperate for a long period.
 
 And with relation to that, we were talking about the Oort Belt and the fact that there are 100 billion - that's with the B - pieces of space junk sitting out there in a very delicate balance. We'll use that term a few times through this discussion, I think - where these pieces are as far out at the very edge of our solar system as possible, held in place by the extremely weak forces of the pull of gravity of the rest of the galaxies and the pull of gravity of our Sun. That is, you know, being out there 1,000 times out further than Pluto, you've got to know that those forces are extremely weak. Therefore, small forces could indeed cause a disruption in that balance and cause some of that space junk to fall in towards the Sun. And of course, the Earth is in the path of some of that debris heading in towards the Sun.
 
@@ -908,7 +914,13 @@ We're going to have to measure those numbers, and there is a small difference fr
 No, I didn't know that.
 
 [01:14:50] John Zajac:  
-Yeah, the U.S. Bureau of Standards will list the British inch as 25.399978 millimeters, and the American inch is equal to 25.400508 inches. I'm sorry, millimeters. It's not a lot, and it's accurate for the first three or four decimal- three or four significant digits. But in fact, only to the third, it changes. It's only accurate till the third. In fact, it's only accurate for the first two digits. The third digit's already off, but it's not off by a lot.
+Yeah, the U.S. Bureau of Standards will list the British inch as 25.399978 millimeters, and the American inch is equal to 25.400508 inches. I'm sorry, millimeters.
+
+[01:15:03] Art Bell:  
+Millimeters.
+
+[01:15:03] John Zajac:  
+It's not a lot, and it's accurate for the first three or four decimal- three or four significant digits. But in fact, only to the third, it changes. It's only accurate till the third. In fact, it's only accurate for the first two digits. The third digit's already off, but it's not off by a lot.
 
 The point being is, is that even when you try to copy things precisely, as America did trying to copy the British inch, and we set up a standard for it, the platinum bar held in temperature and humidity and so forth, there are slight errors to it.
 

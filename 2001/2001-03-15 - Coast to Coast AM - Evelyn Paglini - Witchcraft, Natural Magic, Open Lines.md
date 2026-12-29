@@ -2746,8 +2746,8 @@ Thank you. And yes, there is a difference between Wicca and witchcraft. So thank
 [02:52:16] Evelyn Paglini:  
 You're welcome.
 
-[02:52:16] Art Bell:  
-Wow. Right. Well, there you go. What I've done is, for the audience out there right now, I've closed all of the phone lines for anything except those who have been involved in ritualistic magic or breeding farms or blood sacrifice, and that's all I'm taking right now. Other than I think I still have one person holding with something else. Otherwise, please only call if you know about these things. West of the Rockies, you're on the air with Dr. Paglini. Hello.
+[02:52:19] Art Bell:  
+Wow. All right. Well, there you go. What I've done is, for the audience out there right now, I've closed all of the phone lines for anything except those who have been involved in ritualistic magic or breeding farms or blood sacrifice, and that's all I'm taking right now. Other than I think I still have one person holding with something else. Otherwise, please only call if you know about these things. West of the Rockies, you're on the air with Dr. Paglini. Hello.
 
 [02:52:51] Caller 23 (Jean):  
 Hello, Art. Hello, Evelyn. Hello. This is Jean, listening to KOMO in Western Washington.
@@ -2912,7 +2912,13 @@ That's right.
 And well, I've been practicing witchcraft since then, but it's been quiet. You know, of a more-I don't know-I've just felt so bad about all of this.
 
 [02:59:30] Evelyn Paglini:  
-Did you witness yourself any other people being sacrificed? You did.
+Did you witness yourself any other people being sacrificed?
+
+[02:59:33] Caller 25 (Elaine):  
+Yes! Yes!
+
+[02:59:35] Art Bell:  
+You did?
 
 [02:59:36] Caller 25 (Elaine):  
 Yes.
@@ -2924,13 +2930,16 @@ And were they children or adults?
 No, they were babies.
 
 [02:59:40] Art Bell:  
-Babies that were sacrificed.
+Babies?
+
+[02:59:41] Caller 25 (Elaine):  
+That were sacrificed.
 
 [02:59:42] Evelyn Paglini:  
-And were the was the blood drunk?
+And were the- was the blood drunk?
 
-[02:59:44] Caller 25 (Elaine):  
-Newborns. They were like three or four days old. Never any older than that.
+[02:59:43] Caller 25 (Elaine):  
+And they were like newborns. They were like three or four days old. Never any older than that.
 
 [02:59:47] Evelyn Paglini:  
 And did they drink the blood?

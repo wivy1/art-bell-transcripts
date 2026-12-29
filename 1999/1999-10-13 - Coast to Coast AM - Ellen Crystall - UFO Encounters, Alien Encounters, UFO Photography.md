@@ -2499,10 +2499,28 @@ He's dying to ask me that.
 That's right.
 
 [03:02:32] Ellen Crystall:  
-Well, what I didn't put in the book, I've written a second book, but the publishers aren't buying UFO books these days. So.
+Well, what I-
+
+[03:02:37] Art Bell:  
+The mo-
+
+[03:02:37] Ellen Crystall:  
+What I didn't put in the book, I, I, uh, I'm- I've written a second book,
+
+[03:02:43] Art Bell:  
+Mm.
+
+[03:02:43] Ellen Crystall:  
+But the publishers aren't buying UFO books these days.
+
+[03:02:45] Art Bell:  
+Mm-hmm.
+
+[03:02:46] Ellen Crystall:  
+So-
 
 [03:02:46] Art Bell:  
-Then you can reveal it safely here, then.
+So then, then you can reveal it safely here, then.
 
 [03:02:49] Ellen Crystall:  
 Well, I'm not going to do that.

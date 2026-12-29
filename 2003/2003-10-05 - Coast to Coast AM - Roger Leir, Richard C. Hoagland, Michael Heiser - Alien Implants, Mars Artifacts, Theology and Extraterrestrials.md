@@ -38,7 +38,13 @@ Correct.
 What you're saying. All right.
 
 [00:05:42] Roger Leir:  
-That's correct. Involved him and the whole family. Now to shorten the story, so we can get basically to the point. One of the things that Gary was doing was trying to collect footprints, and he did this in a very simple manner. He took a towel which was the same color as the rug on the floor, and he laminated a piece of heavy tinfoil on the backside of the towel, and then placed that down on the floor in front of the wall area where he saw these whatever come through, and he successfully got some footprints which he casted. So he got one set of prints. Why not get more?
+That's correct. Involved him and the whole family. Now to shorten the story, so we can get
+
+[00:05:48] Art Bell:  
+Yes.
+
+[00:05:48] Roger Leir:  
+basically to the point. One of the things that Gary was doing was trying to collect footprints, and he did this in a very simple manner. He took a towel which was the same color as the rug on the floor, and he laminated a piece of heavy tinfoil on the backside of the towel, and then placed that down on the floor in front of the wall area where he saw these whatever come through, and he successfully got some footprints which he casted. So he got one set of prints. Why not get more?
 
 [00:06:28] Art Bell:  
 That's right.
@@ -92,10 +98,10 @@ Yep. Now we could have started tooting horns at any time, including right at tha
 Right. Of course.
 
 [00:11:14] Roger Leir:  
-So, specimens were very carefully taken in the manner which they should be taken, which wasn't done in the O.J. case, and we sent these sterile specimens to a very let's say world famous genetic researcher who I can't mention his name.
+So, specimens were very carefully taken in the manner which they should be taken, which wasn't done in the O.J. case, and we sent these sterile specimens to a very let's say world famous genetic researcher who I can't mention his name because he's so famous.
 
 [00:11:39] Art Bell:  
-That's right. Yeah, that's right.
+That's all right. Yeah, that's fine.
 
 [00:11:41] Roger Leir:  
 And he started doing the DNA studies, and he was funding it himself at the beginning. As we got onto it, the reports that we started getting back were absolutely earth shocking.
@@ -2428,7 +2434,13 @@ We are taping it, and if you go to Mike's site, you'll see a videotape discount.
 Yeah, a lot of people are going to want to do that.
 
 [02:11:51] Richard C. Hoagland:  
-Exactly. Yeah. So that number for the God, Man, and ET video-actually, it's seven videos, 9 hours total-is 1-800-350-4639. That's 1-800-350-4639. There are people not there right now. There's a tape machine. If you leave your phone number, they will call you back. Everybody who calls will get a call back, and you just put your name on the list for the pre-order discount, and that's good up until the day of the conference.
+Exactly.
+
+[02:11:52] Art Bell:  
+Yeah.
+
+[02:11:52] Richard C. Hoagland:  
+So that number for the God, Man, and ET video-actually, it's seven videos, 9 hours total-is 1-800-350-4639. That's 1-800-350-4639. There are people not there right now. There's a tape machine. If you leave your phone number, they will call you back. Everybody who calls will get a call back, and you just put your name on the list for the pre-order discount, and that's good up until the day of the conference.
 
 [02:12:29] Art Bell:  
 All right, Richard, you mentioned Buddhists.

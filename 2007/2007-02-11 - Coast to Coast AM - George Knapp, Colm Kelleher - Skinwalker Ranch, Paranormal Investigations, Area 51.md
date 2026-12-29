@@ -179,7 +179,13 @@ And we, I had heard that this man and wife come up there. They have lions, so th
 Was he looking at you like meat?
 
 [00:26:22] Caller 6:  
-Sort of, yeah, I would say. But the whole thing was when the man came, the guard, he came over and he said, "You all have to leave right now." He said, "He doesn't know he's out of the cage, and when he realizes it, something could happen." Then I, my husband, was still leaning on the rail because he didn't hear what the guy had to say. I had to go grab him, and we were heading over to where this oh, this water was. It was really yucky looking water, and one of the guards came on the walkie-talkie, and I heard him say, "If you have to jump in the water." Well, we just kept on walking, and it was so exciting. And nobody knew an hour later how that lion had gotten out.
+Sort of, yeah, I would say.
+
+[00:26:25] Art Bell:  
+Yeah.
+
+[00:26:25] Caller 6:  
+But the whole thing was when the man came, the guard, he came over and he said, "You all have to leave right now." He said, "He doesn't know he's out of the cage, and when he realizes it, something could happen." Then I, my husband, was still leaning on the rail because he didn't hear what the guy had to say. I had to go grab him, and we were heading over to where this oh, this water was. It was really yucky looking water, and one of the guards came on the walkie-talkie, and I heard him say, "If you have to jump in the water." Well, we just kept on walking, and it was so exciting. And nobody knew an hour later how that lion had gotten out.
 
 [00:27:16] Art Bell:  
 Well, these things happen, and generally, I think good advice is don't run. Now, cats-little cats and big cats-react to, well, I guess, automatically to something running, you know, prey. So, I think the usual advice is stay very still, and if you're going to move, move very, very slowly. I remember we made a trip to Africa. Ramona and I went to Africa, and we were in a jeep, and we were not more than 5 or 6 feet away. The real good time to be by lions is the middle of the day. You know when they're out sunning themselves, they're very unlikely to be active and jumping on you. But that you know, the tour guide that we were with said that he had been attacked many times. And as you hear that recited, and you're looking right into a lion's, you know they're big, they're really big cats. And if you have cats, and you know what they do, and you can sort of project that behavior onto a big cat, and imagine what it would be like, just move very slowly. Hi there, west of the Rockies. You are on the air.

@@ -1906,7 +1906,13 @@ Yeah.
 So, what theoretically would be beyond that?
 
 [02:23:02] Brian Greene:  
-Good. Well, it depends on what your image for the shape of space actually is. The one that the experiments seem now, the observation, the experiments seem to be pointing toward, is what we call a flat shape for space, which means that it's not curved. It's kind of like the three-dimensional analog of a flat tabletop, but it's a flat tabletop that goes on perhaps forever. That there is no edge. There is no place where you hit a wall and then have to ask yourself what's beyond this wall, because in this picture space would go on to infinity. There'd be no edge.
+Good. Well, it depends on what your image for the shape of space actually is.
+
+[02:23:08] Art Bell:  
+Mm-hmm.
+
+[02:23:09] Brian Greene:  
+The one that the experiments seem now, the observation, the experiments seem to be pointing toward, is what we call a flat shape for space, which means that it's not curved. It's kind of like the three-dimensional analog of a flat tabletop, but it's a flat tabletop that goes on perhaps forever. That there is no edge. There is no place where you hit a wall and then have to ask yourself what's beyond this wall, because in this picture space would go on to infinity. There'd be no edge.
 
 [02:23:40] Art Bell:  
 There'd be no edge. Well, then I still don't know what then might be at the end of that last item that was the first product of the Big Bang.

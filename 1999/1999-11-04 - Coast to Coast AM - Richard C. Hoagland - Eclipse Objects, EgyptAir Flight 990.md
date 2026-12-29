@@ -134,7 +134,19 @@ Showing B-1s and a whole flotilla of aircraft from six other nations. There are 
 Bright
 
 [00:14:39] Richard C. Hoagland:  
-Star. Anyway, I'm sitting here looking at this Milwaukee Journal Sentinel article, which says that while Waukesha County is staging a mock bioterrorist attack beginning November 6, it's called Operation Wake Up Call, and federal and local officials will embark on the first of its kind in the nation disaster drill, built around a mock anthrax attack, which of course mirrors exactly what Nightline did several weeks ago for five solid nights. Right. So as we're looking at this November 7th event, and remember, everybody, we got this November 7th event from an anonymous caller that called in the day after you and I had discussed what was on this eclipse video, and that was the only solid source of that date.
+Star. Anyway, I'm sitting here looking at this Milwaukee Journal Sentinel article, which says that while Waukesha County is staging a mock bioterrorist attack beginning November 6, it's called Operation Wake Up Call, and federal and local officials will embark on the first of its kind in the nation disaster drill, built around a mock anthrax attack, which of course mirrors exactly what Nightline did several weeks ago
+
+[00:15:09] Art Bell:  
+That's right.
+
+[00:15:09] Richard C. Hoagland:  
+for five solid nights.
+
+[00:15:10] Art Bell:  
+Right.
+
+[00:15:12] Richard C. Hoagland:  
+So as we're looking at this November 7th event, and remember, everybody, we got this November 7th event from an anonymous caller that called in the day after you and I had discussed what was on this eclipse video, and that was the only solid source of that date.
 
 [00:15:29] Art Bell:  
 And that's reason for immediate suspicion. The rest of it was all internet rumor.

@@ -374,7 +374,13 @@ When did you receive the samples, Doctor?
 These samples were given to me about June 1999.
 
 [00:55:11] Art Bell:  
-In June of '99. Yeah. And you received exactly what tissue and blood?
+In June of '99.
+
+[00:55:13] Harold Chacon:  
+In June. Yeah.
+
+[00:55:14] Art Bell:  
+And you received exactly what? Tissue and blood?
 
 [00:55:18] Harold Chacon:  
 Okay, there was actually three samples, tissue samples in vials, and there was one fluid that at the beginning cannot say exactly what it was at that moment, but after studying, yeah, we realized that yeah, we were working with blood.
@@ -1516,7 +1522,7 @@ And good night. All right, now I want to move on, and I want to read about Dr. J
 Fine.
 
 [01:57:42] Art Bell:  
-All right, hold on here. Let me. I'm doing a lot of pretty interesting work here, so let me try this and then this. No. You see, that's how it works. I just lost one of them. Figures, huh? Let me see if I can get Dr. Reed back because I want him to hear this as I'm reading it. So we're sure that we have it right. So you're sure that you have it right. We'll hope to get him back. Okay, let's see. I think that I've done it. Sorry, this is technical glitch stuff. Dr. Reed, are you there?
+All right, hold on here. Let me. I'm doing a lot of pretty interesting work here, so let me try this and then this. And uh-oh. You see, that's how it works. I just lost one of them. Figures, huh? Let me see if I can get Dr. Reed back because I want him to hear this as I'm reading it. So we're sure that we have it right. So you're sure that you have it right. We'll hope to get him back. Okay, let's see. I think that I've done it. Sorry, this is technical glitch stuff. Dr. Reed, are you there?
 
 [01:58:29] Jonathan Reed:  
 Yes.
@@ -3001,7 +3007,19 @@ Mm-hmm.
 Found that he wasn't. He was not dead.
 
 [03:14:17] Jonathan Reed:  
-But he is one step away from it. He will never ever be the same. He is a broken man beyond any type of. How? He just he was beaten and abducted. Absolutely horrendous shape.
+But he is one step away from it. He will never ever be the same. He is a broken man beyond any type of-
+
+[03:14:29] Art Bell:  
+How-
+
+[03:14:29] Jonathan Reed:  
+He just, he was beaten and abducted
+
+[03:14:32] Robert Raith:  
+Absolutely horrendous shape.
+
+[03:14:33] Jonathan Reed:  
+for four days.
 
 [03:14:34] Art Bell:  
 How did you keep your own sanity, doctor?

@@ -1327,16 +1327,16 @@ New. It's a new idea.
 Brand new. It is a 200 year old, you know, almost born as a baby idea, in a 6,000-year turbulent history of people killing each other and oppressing each other and torturing each other and holding each other in slavery and in bondage to a tiny oligarchical few. Right.
 
 [01:27:19] Art Bell:  
-Yes.
+Yes, yes.
 
 [01:27:20] Richard C. Hoagland:  
-Yes. And we've made progress. The trend curve is for more freedom, not less. The chains of tyranny have been broken again and again and again. And you and I are sitting here on the radio discussing absolutely heretical ideas, both politically and religiously, and in many other ways, to a lot of people who would prefer that we shut up and never be heard from again. Right.
+And we've made progress. The trend curve is for more freedom, not less. The chains of tyranny have been broken again and again and again. And you and I are sitting here on the radio discussing absolutely heretical ideas, both politically and religiously, and in many other ways, to a lot of people who would prefer that we shut up and never be heard from again. Right.
 
 [01:27:43] Art Bell:  
 Absolutely correct.
 
 [01:27:44] Richard C. Hoagland:  
-And here we are. And we stood in Washington, and in the full withering fire of the Washington Post. All right, we basically said, okay, guys, this is what's out there. And within days, Carl Sagan is saying on ABC that Hoagland might be right about Mars. And Ed Mitchell is saying the government's been hiding UFOs for 50 years.
+And yet here we are. And we stood in Washington, and in the full withering fire of the Washington Post. All right, we basically said, okay, guys, this is what's out there. And within days, Carl Sagan is saying on ABC that Hoagland might be right about Mars. And Ed Mitchell is saying the government's been hiding UFOs for 50 years.
 
 [01:28:04] Art Bell:  
 I know.
@@ -2946,10 +2946,16 @@ No, everybody didn't take a look at it.
 Well, a lot of people took a look at it.
 
 [02:50:51] Richard C. Hoagland:  
-There was an intense political hatchet job carried out on these two gentlemen, who are now very nicely funded by the Japanese in France, by your leave.
+There was an intense political hatchet job carried out on these two gentlemen, who are now very nicely funded by the Japanese in France,
 
 [02:50:59] Art Bell:  
-Exactly what I heard. Yes.
+That's what I heard.
+
+[02:51:00] Richard C. Hoagland:  
+By your leave.
+
+[02:51:01] Art Bell:  
+That's exactly what I heard. Yes.
 
 [02:51:02] Richard C. Hoagland:  
 Okay. And are are going to make money for somebody else, but not for us here in the United States. No, Gene Mallove, who has impeccable credentials and more important, and impeccable curiosity, would be a very valued guest for you to have. And this is why, because Gene will cite you chapter and verse of all kinds of stunningly credible institutions, ranging from Los Alamos to North American Rockwell, the folks that built the Apollo Command Service Module.
@@ -3089,11 +3095,20 @@ They're saying they are primordial. Yeah.
 [02:59:05] Caller 10 (Todd):  
 Yeah. How how did they how would they get their velocity from just evolving in a cloud?
 
-[02:59:11] Art Bell:  
-Well, same way we all got our velocity, I guess.
+[02:59:11] Richard C. Hoagland:  
+Well, what they're looking at is-
 
-[02:59:15] Richard C. Hoagland:  
-They're looking at what is called differential ejection. All right, think of the solar system as a vast circular freeway with multiple lanes, like a racetrack, and the inner planets go around faster than the outer planets. Right, so the tidal forces on objects orbiting between the planets, little bits of flotsam and jetsam, will vary over time.
+[02:59:11] Art Bell:  
+Same way we all got our velocity, I guess.
+
+[02:59:14] Richard C. Hoagland:  
+Well, they're- they're looking at what is called differential ejection.
+
+[02:59:19] Art Bell:  
+Mm-hmm.
+
+[02:59:20] Richard C. Hoagland:  
+All right, think of the solar system as a vast circular freeway with multiple lanes, like a racetrack, and the inner planets go around faster than the outer planets. Right, so the tidal forces on objects orbiting between the planets, little bits of flotsam and jetsam, will vary over time.
 
 [02:59:40] Art Bell:  
 Makes sense.

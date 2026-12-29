@@ -155,7 +155,7 @@ Yes.
 But I guess unless it came to you very specifically, that there wouldn't be any way to. This was pretty specific. I mean, you didn't know it was Virginia Tech, but to call something that would be bigger and more horrific than Columbine.
 
 [00:29:58] Evelyn Paglini:  
-But was there enough information for me to be able to stop it, or for me to be able to let anybody know of it? I just know that this evil is on the rise, and it's going to continue. It's going to escalate. We're going to see more carnage and more horror.
+That wasn't enough information for me to be able to stop it, or for me to be able to let anybody know of it. I just know that this evil is on the rise, and it's going to continue. It's going to escalate. We're going to see more carnage and more horror.
 
 [00:30:15] Art Bell:  
 Do you believe, Evelyn, that evil is manifested only in the mind of man, or no, or by man, or do you believe there is an external evil force, a non-human influence at work here?

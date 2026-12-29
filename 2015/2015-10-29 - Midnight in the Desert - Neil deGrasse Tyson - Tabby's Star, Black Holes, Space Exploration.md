@@ -923,7 +923,13 @@ Is imagining a cube in four dimensions, in five dimensions, in you know how many
 Perhaps another dimension. Do you think it might be detectable by gravity?
 
 [01:45:41] Neil deGrasse Tyson:  
-Well, so the gravity is a fascinating force because, in fact, it can. It has. I don't want to call it the power, but it has the properties of where it can emanate from our manifold, from our universe, and be felt by adjacent universes to us. So, if there's a multiverse, the different universes can, in principle, feel each other's gravity. It's significantly weaker.
+Well, so the gravity is a fascinating force
+
+[01:45:46] Art Bell:  
+Yes.
+
+[01:45:46] Neil deGrasse Tyson:  
+because, in fact, it can. It has. I don't want to call it the power, but it has the properties of where it can emanate from our manifold, from our universe, and be felt by adjacent universes to us. So, if there's a multiverse, the different universes can, in principle, feel each other's gravity. It's significantly weaker.
 
 [01:46:10] Art Bell:  
 Right.
@@ -1415,7 +1421,13 @@ But don't satellites just like orbit with the Earth? Wouldn't they just move alo
 Steadily along? Changing directions?
 
 [02:19:44] Neil deGrasse Tyson:  
-No, Art is right. A satellite is a ballistic trajectory in orbit around the Earth. Under no, the satellites have no rocket control or anything. They just orbit. An orbit is a stable thing that requires no fuel to maintain, unless you're very low and the atmosphere is eating up your energy and you have to boost yourself back up. Right. But otherwise, no. If it's changing direction, it's definitely not a satellite, it's something else, and who knows what it is? And by the way, I'm perfectly content looking up and saying, "Gee, I don't know what that is," and then you know try to figure out a way to figure it out. And that's a healthy posture. It's very different to say, "I don't know what that is, therefore it's intelligent aliens visiting us from another planet." You know, if you don't know what it is, there is no therefore that follows that sentence.
+No, Art is right. A satellite is a ballistic trajectory in orbit around the Earth. Under no, the satellites have no rocket control or anything. They just orbit. An orbit is a stable thing that requires no fuel to maintain, unless you're very low and the atmosphere is eating up your energy and you have to boost yourself back up.
+
+[02:20:06] Art Bell:  
+Right.
+
+[02:20:07] Neil deGrasse Tyson:  
+But otherwise, no. If it's changing direction, it's definitely not a satellite, it's something else, and who knows what it is? And by the way, I'm perfectly content looking up and saying, "Gee, I don't know what that is," and then you know try to figure out a way to figure it out. And that's a healthy posture. It's very different to say, "I don't know what that is, therefore it's intelligent aliens visiting us from another planet." You know, if you don't know what it is, there is no therefore that follows that sentence.
 
 [02:20:36] Art Bell:  
 Well, Doctor, exactly. Right. Do you have another question, caller?

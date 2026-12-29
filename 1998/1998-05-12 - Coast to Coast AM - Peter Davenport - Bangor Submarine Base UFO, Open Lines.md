@@ -2777,7 +2777,13 @@ Doctor Strange Groove from the WABC listening area.
 77 WABC.
 
 [02:40:20] Caller 29 (Doctor Strange Groove):  
-Yo. Yes. You gave the sign, I think, for the end of time tonight. Can you name what it is?
+Yo.
+
+[02:40:22] Art Bell:  
+Yes.
+
+[02:40:24] Caller 29 (Doctor Strange Groove):  
+Um, you gave the sign, I think, for the end of time tonight. Can you name what it is?
 
 [02:40:30] Art Bell:  
 No.

@@ -1353,7 +1353,7 @@ And then I suppose they would later track the health of the residents to see wha
 This isn't a test. This is a program.
 
 [02:29:56] Art Bell:  
-A pro? Yeah, obviously. And it's at least we know it's in North America. Do we know it's beyond?
+A pro- Yeah, obviously. And it's at least we know it's in North America. Do we know it's beyond?
 
 [02:30:03] William Thomas:  
 We know that it's in some 14 allied nations, and that's a very compelling statement. Allied countr-

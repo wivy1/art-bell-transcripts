@@ -1291,8 +1291,11 @@ Okay, Alan in Memphis, Tennessee, you're on the air.
 [02:29:16] Caller 15 (Alan):  
 How are y'all doing tonight?
 
+[02:29:17] Butch Witkowski:  
+Good.
+
 [02:29:17] Art Bell:  
-Good, it's fine, thank you.
+Just fine, thank you.
 
 [02:29:19] Caller 15 (Alan):  
 What comment question? I'm not sure, but when I was younger and even still today, I suffer from sleep paralysis where I'll be in that zone where I'm not quite awake and not asleep, but I can open my eyes and see around me, and but I can't move, and it feels like there's something in the room with me. Sometimes I can even see shadows or something out of the corner of my eye. I don't have any memories or anything like that of being abducted or anything like that, but I was just wondering if y'all had any comments or thoughts about that.

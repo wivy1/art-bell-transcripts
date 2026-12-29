@@ -935,10 +935,10 @@ Yeah.
 Detroit cars.
 
 [00:30:30] Caller 5:  
-Right.
+Right. The main differences being-
 
 [00:30:32] Art Bell:  
-The main differences. Ozone depletion, ocean warming, all the problems we've got.
+Ozone depletion, ocean warming, all the problems we've got.
 
 [00:30:35] Caller 5:  
 Basically, yeah.
@@ -2435,7 +2435,13 @@ Yes.
 Could you explain that to me?
 
 [02:13:53] Art Bell:  
-Well, if he could, he would have answered the question when I asked him. Oh, the answer is I think that he cannot adequately explain that, and I don't really know anybody who can.
+Well, if he could, he would have answered the question when I asked him.
+
+[02:13:56] Caller 10:  
+Oh.
+
+[02:13:56] Art Bell:  
+The answer is I think that he cannot adequately explain that, and I don't really know anybody who can.
 
 [02:14:02] Caller 10:  
 Yeah. Right. It's fascinating because I mean, it goes on. The day goes. The day goes. You know, and so time must be happening as far as the sun rises and it goes down in the west.

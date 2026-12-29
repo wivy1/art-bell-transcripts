@@ -1300,10 +1300,16 @@ I well, why would you say that some in the scientific community consider it appa
 Look, in 30 seconds or about one paragraph, I can ruin another scientist's career. And there are people who are science tends. It's not a very fair area. There are people who jealousy or people who think higher themselves.
 
 [02:20:49] Art Bell:  
-Oh, I've heard those things myself.
+Oh, I've heard those things myself. Yes.
 
-[02:20:50] Ted Bryant:  
-Yes, you can very easily just destroy. Write a book review and just shatter it. Some journals now request if you review a book that you don't say anything negative about the book. You write a positive review, and so I've got. I think I met up with a few people like that who were unwilling to accept the fact that I wasn't in the tsunami circle, science people, so therefore I shouldn't be writing a book on tsunami. And some people who didn't like the implications. By the way, by the implications, the evidence. By the way, we brought the person who was the American who just wrote up and discovered the channels on Mars that were catastrophic flood features, and we brought him down our coast in March. He asked to come here, and we showed him the sites, and we never went past the first site before he. You could see he believed, and at the end of it, he was talking about yeah catastrophic, large scale tsunami having an effect on coastline.
+[02:20:51] Ted Bryant:  
+You can very easily just destroy. Write a book review and just shatter it.
+
+[02:20:58] Art Bell:  
+Yeah.
+
+[02:20:59] Ted Bryant:  
+Some journals now request if you review a book that you don't say anything negative about the book. You write a positive review, and so I've got. I think I met up with a few people like that who were unwilling to accept the fact that I wasn't in the tsunami circle, science people, so therefore I shouldn't be writing a book on tsunami. And some people who didn't like the implications. By the way, by the implications, the evidence. By the way, we brought the person who was the American who just wrote up and discovered the channels on Mars that were catastrophic flood features, and we brought him down our coast in March. He asked to come here, and we showed him the sites, and we never went past the first site before he. You could see he believed, and at the end of it, he was talking about yeah catastrophic, large scale tsunami having an effect on coastline.
 
 [02:21:51] Art Bell:  
 You know, we have the same thing here with regard to scientists. They're you know like blockheads, a lot of them, and they just they have their pet theories that they've written papers on, and frankly, their careers depend on their being right. And if some comes along and threatens to suggest that everything they've been preaching is wrong, then you know they just they're very stubborn people with big egos, and they're just actually a scientists are one of the most sensitive, hard to get along with group of people that are on the planet.

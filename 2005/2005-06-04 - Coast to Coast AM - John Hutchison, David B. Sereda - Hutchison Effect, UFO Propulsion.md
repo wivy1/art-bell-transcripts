@@ -1661,7 +1661,13 @@ I can visualize the atomics.
 Yeah, I understand, John. You're a - I don't know, you're a tinkerer, an experimenter, a man hands-on, real machine kind of guy, and not a theoretical physicist. David, do you agree with this?
 
 [02:13:22] David B. Sereda:  
-Yeah, the way I look at John is he's like an intuitive genius. I mean, he intuited this stuff, and that's why you know I've worked for major physicists my whole life and been a fly on the wall and have read everything under this - everything I can get my hands on, and I believe Dirac's equation in the sea of negative energy is probably the most profound quantum physics paper of our time.
+Yeah, the way I look at John is he's like an intuitive genius.
+
+[02:13:26] Art Bell:  
+Yes.
+
+[02:13:26] David B. Sereda:  
+I mean, he intuited this stuff, and that's why you know I've worked for major physicists my whole life and been a fly on the wall and have read everything under this - everything I can get my hands on, and I believe Dirac's equation in the sea of negative energy is probably the most profound quantum physics paper of our time.
 
 [02:13:44] Art Bell:  
 And was Tesla the same kind of man?

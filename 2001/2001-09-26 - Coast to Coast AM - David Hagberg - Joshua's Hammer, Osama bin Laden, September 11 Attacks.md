@@ -505,7 +505,13 @@ But anyway, and you had said last night that fear had brought this out. Okay.
 Well, and certainly in some cases, because they were wringing their hands. Oh my God! You know, it could lead to World War Three. It could lead to this. It could lead to that. It could lead to more attacks. If we go hit them, they're going to hit us even harder. That's what I heard last night.
 
 [00:39:24] Caller 5:  
-Absolutely. Yeah. And but you know, I've been looking at this for the last two weeks, pretty hard. And you know, we faced this before in Iraq, and you know, those troops, his Republican Guard, were supposed to be ready to be martyred to go to Allah. And you know what? They were out of there in what, three, four weeks after we started?
+Absolutely.
+
+[00:39:25] Art Bell:  
+Yeah.
+
+[00:39:25] Caller 5:  
+And but you know, I've been looking at this for the last two weeks, pretty hard. And you know, we faced this before in Iraq, and you know, those troops, his Republican Guard, were supposed to be ready to be martyred to go to Allah. And you know what? They were out of there in what, three, four weeks after we started?
 
 [00:39:48] Art Bell:  
 Mm-hmm.
@@ -822,7 +828,7 @@ It was. Thank you, and that nobody knows. I nobody really knows. Could be even t
 Oh, really?
 
 [01:14:58] David Hagberg:  
-Yeah. In fact, he had a brother up in I want to say somewhere in Maryland, Baltimore, something like that. Anybody understand the bin Laden family. The dad has like about 50 or 60 kids. Bin Laden himself has three wives and maybe several dozen children. And what a way to treat wives and family! They're living in caves in the mountains of Afghanistan.
+Yeah. In fact, he had a brother up in I want to say somewhere in Maryland, Baltimore, something like that. Anybody understand the bin Laden family. The dad has like about 50 or 60 kids. Bin Laden himself has three wives and maybe several dozen children. And what a way to treat wives and family! They're living in caves! In caves in the mountains of Afghanistan.
 
 [01:15:20] Art Bell:  
 Are we going- Are we going to be able to find them?

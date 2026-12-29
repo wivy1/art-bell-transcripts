@@ -449,7 +449,13 @@ That is when we have to start taking responsibility for our thoughts, our words,
 Is there hell? Is there a hell?
 
 [00:30:56] James Van Praagh:  
-Yes, there is hell. Oh, there is. Let me just also say, this is so interesting. Many people will come back, and they talk about a first level they go to, what's called the astral level, which is a very real physical level where they will experience things like they had on the earth. They have houses there, they have trees, they have lakes.
+Yes, there is hell. There's heaven.
+
+[00:30:57] Art Bell:  
+Oh, there is.
+
+[00:30:58] James Van Praagh:  
+Let me just also say, this is so interesting. Many people will come back, and they talk about a first level they go to, what's called the astral level, which is a very real physical level where they will experience things like they had on the earth. They have houses there, they have trees, they have lakes.
 
 [00:31:14] Art Bell:  
 Oh, right. I was hoping for that beer, football, sex.

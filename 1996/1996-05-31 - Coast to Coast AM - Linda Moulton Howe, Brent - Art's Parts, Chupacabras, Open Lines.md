@@ -185,10 +185,10 @@ Okay, that's better than the way I'm hearing it. One and a half times, what it o
 1.6 times more dense.
 
 [00:16:48] Art Bell:  
-All right. Well, that's crazy. Yeah.
+All right. Well, that's, that's, that's crazy.
 
-[00:16:51] Linda Moulton Howe:  
-Yeah. What could account for such a huge density difference? And from scientist's point of view, I've been talking with a lot of people, including one of Alcoa Aluminum's most respected and retired aluminum specialists. He started working with Alcoa Aluminum in 1954 and retired recently. And he said, if you had an unusual amount of something or other that causes this huge density increase from 2.7 to 4.4 grams per cubic centimeter, which that in itself astonished him, he said it could well be that you'd get a very distorted crystallographic structure that could give you a clue as to what's going on. And so he is suggesting something that the scientists and I have talked about that we need to do, which is if we can look at the crystal structure and see how the atoms relate to each other in the crystals of aluminum.
+[00:16:50] Linda Moulton Howe:  
+Now- yeah. What could account for such a huge density difference? And from scientist's point of view, I've been talking with a lot of people, including one of Alcoa Aluminum's most respected and retired aluminum specialists. He started working with Alcoa Aluminum in 1954 and retired recently. And he said, if you had an unusual amount of something or other that causes this huge density increase from 2.7 to 4.4 grams per cubic centimeter, which that in itself astonished him, he said it could well be that you'd get a very distorted crystallographic structure that could give you a clue as to what's going on. And so he is suggesting something that the scientists and I have talked about that we need to do, which is if we can look at the crystal structure and see how the atoms relate to each other in the crystals of aluminum.
 
 [00:17:49] Art Bell:  
 Well, we're jumping ahead here.
@@ -702,7 +702,7 @@ But what might be different is exactly what we have found different. That is the
 Well, the density issue is something that I, if I understand from just the broad brush of the periodic table, at least in the physics of this Earth and going out as far as we see spectral lines of other elements, and Brent, step in here. I'm trying to get across the idea that the element is the same element whether it is at the Earth or whether it is a light year from here. Correct.
 
 [01:15:13] Brent:  
-That's correct. That's correct.
+That's correct. That's correct. What you-
 
 [01:15:15] Linda Moulton Howe:  
 And so, for the density of aluminum to change between the Earth and, say, another solar system, would it make sense that the density would change just because it was in a different part of the universe?
@@ -1553,7 +1553,13 @@ This is 15 years ago.
 Pat Travis and Joe Travis.
 
 [02:13:58] Art Bell:  
-Oh, of course. At the Little A’Le’Inn.
+Oh, of course.
+
+[02:13:59] Caller 18:  
+Yeah.
+
+[02:13:59] Art Bell:  
+At the- at the Little A’Le’Inn.
 
 [02:14:01] Caller 18:  
 That's right.
@@ -1823,10 +1829,16 @@ Hello there.
 Don, I wanted to ask that lady a question. That really upset me. I wanted to know about the potential. See, she was talking about what a spacecraft would be made out of,
 
 [02:28:52] Art Bell:  
-Or what it might be made out of. Yeah.
+Or what it might be made out of.
 
 [02:28:54] Caller 23 (Charlie Liberal):  
-What would be even more interesting is what they would use for fuel. I forget. In order to fly between the stars, you'd have to travel at least the speed of light. That's 186,000 miles.
+Yeah.
+
+[02:28:54] Art Bell:  
+Yeah.
+
+[02:28:54] Caller 23 (Charlie Liberal):  
+Mm-hmm. What would be even more interesting is what they would use for fuel. I forget. In order to fly between the stars, you'd have to travel at least the speed of light. That's 186,000 miles.
 
 [02:29:07] Art Bell:  
 Actually, you'd probably need to exceed it reasonably if you look at where there might be life.
@@ -1972,7 +1984,7 @@ Hi, Paul. I'm glad I got through. I know Art used to drive a truck, and I spoke 
 This is Art, sir.
 
 [02:37:09] Caller 25:  
-Oh, it's Art now.
+Oh, it's Art now. Okay. Hi.
 
 [02:37:11] Art Bell:  
 Yes, where? Yes, where are you?
@@ -2207,8 +2219,8 @@ I want to call in for a chupacabra encounter.
 [02:49:43] Art Bell:  
 Yeah. Oh. Yes.
 
-[02:49:45] Caller 31 (Mike):  
-Had down in Puerto Rico. I was currently and previously in the Navy, and we're stationed down there for reasons I don't need to get into. And there was a time when there was a lot of rain and there was a flood in Ponce, and we were walking down the road and all of a sudden the chupacabra jumped out of the ground, and it jumped into the front of us, and we proceeded to circle the chupacabra, and it spun around in circles and started hissing at us and this and that and everything else. We didn't quite know what it was, and there were some Puerto Rican nationals around there that saw us encounter this thing and ran over and told us to get away from it because it's a blood sucker,
+[02:49:44] Caller 31 (Mike):  
+That I had down in Puerto Rico. I was currently and previously in the Navy, and we're stationed down there for reasons I don't need to get into. And there was a time when there was a lot of rain and there was a flood in Ponce, and we were walking down the road and all of a sudden the chupacabra jumped out of the ground, and it jumped into the front of us, and we proceeded to circle the chupacabra, and it spun around in circles and started hissing at us and this and that and everything else. We didn't quite know what it was, and there were some Puerto Rican nationals around there that saw us encounter this thing and ran over and told us to get away from it because it's a blood sucker,
 
 [02:50:25] Art Bell:  
 Right?

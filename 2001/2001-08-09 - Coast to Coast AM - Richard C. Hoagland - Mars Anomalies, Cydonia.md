@@ -593,7 +593,13 @@ That will go right along hand in hand with the change in weather.
 Yes, it would.
 
 [00:26:33] Art Bell:  
-Mm-hmm. Yeah. I hear you have an advisor in the background.
+Mm-hmm.
+
+[00:26:34] Caller 7:  
+Yeah.
+
+[00:26:34] Art Bell:  
+I hear you have an advisor in the background.
 
 [00:26:36] Caller 7:  
 That's my wife.
@@ -602,7 +608,7 @@ That's my wife.
 I see.
 
 [00:26:37] Caller 7:  
-He's always advising me on things.
+She's always advising me on things.
 
 [00:26:40] Art Bell:  
 All right. Well, thank you both very much. Don't ask me how I knew, but I knew years ago the weather was about to dramatically and profoundly change. I simply knew it. It's one of those knowing things. I knew it was going to change. We are now in the middle of that change. East of the Rockies, you're on the air. Hi.
@@ -1502,10 +1508,28 @@ Well, as I said on the Pax show, my bet is that if there's any weird forces, it'
 Well, you know, going to Mars or any other planet is a chancy thing to do, and there are going to be failures. But there does seem to be a very disproportionately large number with regard to Mars.
 
 [01:17:24] Richard C. Hoagland:  
-Compared to other places we have gone, which are a lot more hostile, like when you go toward Venus, you know, toward the sun, it gets hot.
+Compared to other places we have gone, which are a lot more hostile.
+
+[01:17:26] Art Bell:  
+Mm.
+
+[01:17:26] Richard C. Hoagland:  
+Like when you go toward Venus, you know,
+
+[01:17:28] Art Bell:  
+Yes.
+
+[01:17:28] Richard C. Hoagland:  
+Toward the sun,
+
+[01:17:29] Art Bell:  
+Yes.
+
+[01:17:29] Richard C. Hoagland:  
+It gets hot.
 
 [01:17:30] Art Bell:  
-Yes. Yes. Oh yes.
+Yes. Oh yes.
 
 [01:17:31] Richard C. Hoagland:  
 Electronics don't like hot. Okay.
@@ -2791,14 +2815,14 @@ Right.
 [02:03:18] Richard C. Hoagland:  
 Tomorrow, next day, sometime, we will have an HTML version on the web, web-friendly for all the WebTV.
 
-[02:03:24] Art Bell:  
-So they can just read it directly.
+[02:03:23] Art Bell:  
+Okay. So they can just read it directly.
 
 [02:03:25] Richard C. Hoagland:  
-So they can read it direct. Sure.
+So they can read it direct. Yeah.
 
-[02:03:27] Art Bell:  
-Okay.
+[02:03:26] Art Bell:  
+Sure. Okay.
 
 [02:03:27] Richard C. Hoagland:  
 The reason this is such a powerful model and so amazing, and I want everybody in the planetary community out there, all the anomalous, all the people following the Cydonia, you know, up and down, back and forth, to basically think about this because if we are right, this is not only the keys to the kingdom of putting man on... and women on Mars now, cheap, cheap, cheap, cheap. George, are you listening? But it's the key to solving what happened to Mars in the past and whether there was anybody home, and that's the thing that I'm so excited about because this now allows me in Heritage to lay out to preview tonight, but to lay out in detail the past history of Mars and what happened there that paralleled what happened here.

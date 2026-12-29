@@ -152,7 +152,13 @@ You're - you know, you're giving me headline news here. Are you really sure of a
 No, I'm certain. One word has more emphasis than the other. I would look very silly. I'm doing a 13-city tour. 12 cities. They just added another city. Talking to audiences all over the country about this, and I just did one a while ago, and there were scientific minds there. There were people that really knew their stuff.
 
 [00:13:59] Art Bell:  
-Back away from. It was exciting. Yeah. Back away from the phone just a little bit. Now you're telling me again, the Chandler wobble has stopped.
+Back away from - back away -
+
+[00:14:00] Lloyd Stewart Carpenter:  
+And it was exciting.
+
+[00:14:01] Art Bell:  
+Yeah. Back away from the phone just a little bit. Now you're telling me again, the Chandler wobble has stopped.
 
 [00:14:08] Lloyd Stewart Carpenter:  
 Yep. You can Google it.
@@ -272,10 +278,10 @@ All right. Somebody wrote that the Chandler wobble is supposed to stop every now
 Well, it does stop every now and then, but every now and then can mean like every several years, and it's been stopped for days now, and they keep saying it still hasn't moved. And why hasn't it moved? And in Texas, by the way, today, yeah, a place there that had an entire lake is completely dry. There is the biggest drought that's ever hit Texas and Oklahoma right now. There are weather anomalies happening on this planet that are just amazing.
 
 [00:24:35] Art Bell:  
-I can't argue that. It certainly is occurring. And is it a precursor to what's coming? Is it part of what's coming, or is it a separate thing?
+I can't argue that. It certainly is occurring. And is it a precursor to what's coming? Is it part of what's coming, or is it a separate cycle?
 
 [00:24:45] Lloyd Stewart Carpenter:  
-It really is. I do. I believe that. I think that enough things have happened. There's something else called J2. When you and I went to school, Art, we were taught that the Earth's not perfectly round. It's like a little bit like an egg, you know, because the north and the south is a little bit more than the equator. What's happened is the equator has reached a point where it is actually more in circumference, its great circle, than the poles by 27 miles. Two scientists have measured this, and they have made announcements concerning it.
+I think it really is. I do. I believe that. I think that enough things have happened. There's something else called J2. When you and I went to school, Art, we were taught that the Earth's not perfectly round. It's like a little bit like an egg, you know, because the north and the south is a little bit more than the equator. What's happened is the equator has reached a point where it is actually more in circumference, its great circle, than the poles by 27 miles. Two scientists have measured this, and they have made announcements concerning it.
 
 [00:25:13] Art Bell:  
 Well, that's not too far off round.
@@ -566,7 +572,13 @@ Yeah,
 It's always prone to error. And unfortunately, is back in the day when you know Windows XP Pro was coded under Windows, you know, Windows 2000, and these, and even the legacy systems, they were developed by engineers and developers that weren't taught secure coding practices. So what has happened is these operating systems have been released, and there's a lot of bugs, a lot of flaws that security researchers could identify and exploit. And then once they're exploited, they release the information to the public over the internet, then anybody could exploit it.
 
 [00:45:26] Art Bell:  
-All right, but look, there's going to be another operating system just over the horizon. In fact, I think there's a name for it, Longhorn. Longhorn. There you go. So now that they know about all of these security holes, when Longhorn comes out, it should be absolutely flawless, right?
+All right, but look, there's going to be another operating system just over the horizon. In fact, I think there's a name for it.
+
+[00:45:35] Kevin Mitnick:  
+Longhorn.
+
+[00:45:36] Art Bell:  
+Longhorn. There you go. So now that they know about all of these security holes, when Longhorn comes out, it should be absolutely flawless, right?
 
 [00:45:47] Kevin Mitnick:  
 No, no. There's always going to be security vulnerabilities. Humans develop computer programs, and there's always going to be problems. The thing that we need to do is, you know, be aware that these systems aren't 100% perfect, and then develop a defense-in-depth model. So you have to presume that any computer that's connected to the internet could be compromised. But then, knowing this in the back of your mind, what can you do to limit the damage? And that's really how you have to think. Now, think about all these companies that are out there with these firewalls and like over the internet, like for e-commerce, for example,

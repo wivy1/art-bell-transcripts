@@ -215,7 +215,13 @@ Well, if we begin talking about alcohol and marijuana, alcohol is going to lose 
 Well, about 9% of people who use it can become addicted to it. Again, that's lower than any other drug. There can be a toxic buildup. So, if you are a long time smoker and a heavy smoker, it can build up in your system, and you can get ill. You know, you can lose your memory, right? So, if you smoke and have a normal, you know, day, you may not remember what you did that day. You can be paranoid depending on your strain or how you react to the-
 
 [00:15:08] Art Bell:  
-That's one I was going to ask you about the paranoid part. There are those people who become seem to become paranoid usually about the first or second time they've tried marijuana, very early on, and they get paranoid. And now, what I would say is, I've seen these people, and they also exhibit some of the same paranoia, but not as apparent when they don't smoke.
+That's one I was going to ask you about the paranoid part. There are those people who become seem to become paranoid usually about the first or second time they've tried marijuana, very early on,
+
+[00:15:21] Sally Vander Veer:  
+Right.
+
+[00:15:21] Art Bell:  
+and they get paranoid. And now, what I would say is, I've seen these people, and they also exhibit some of the same paranoia, but not as apparent when they don't smoke.
 
 [00:15:35] Sally Vander Veer:  
 Right. A lot of times, depending on the strain you ingest, it may exacerbate some of your normal behaviors, right? So, yeah, and paranoia would probably be the most prevalent of that.
@@ -362,7 +368,13 @@ Well, what I will say also is that the black market and the drug dealers have lo
 Oh, these poor, poor guys. Yeah, it's a very good question. Actually, how have they greeted this, from their point of view, horrible change?
 
 [00:29:21] Sally Vander Veer:  
-I don't know, since I don't know any drug dealers or anyone on the black market, and they have not, you know, ever threatened any, you know, me, my family, or anyone that I know. But a lot of their business is going in the legal direction. I mean, I'm not naive, and I know that there will always be a black market, but certainly having access to legal marijuana, when given the choice to buy it legally or on a street corner, most rational people will purchase it, regardless of what the taxes are.
+I don't know, since I don't know any drug dealers or anyone on the black market, and they have not, you know, ever threatened any, you know, me, my family, or anyone that I know. But a lot of their business is going in the legal direction. I mean, I'm not naive, and I know that there will always be a black market, but certainly having access to legal marijuana, when given the choice to buy it legally or on a street corner, most rational people will purchase it,
+
+[00:29:51] Art Bell:  
+All right.
+
+[00:29:51] Sally Vander Veer:  
+regardless of what the taxes are.
 
 [00:29:53] Art Bell:  
 Well, here's a good competitive question for you. Then you said there still is a small black market there.
@@ -380,7 +392,13 @@ Well, they're higher than the black market.
 Oh, really? Okay.
 
 [00:30:11] Sally Vander Veer:  
-Really, yeah. And there's a heavy tax burden associated with purchasing recreational marijuana in Colorado. At my store, it's 21.15% tax on anything you purchase. But that money goes to good use, and that's another thing that's helping Colorado. That money is going toward schools, toward infrastructure. 40 million, the first $40 million a year collected in excise tax goes toward that. The remainder of the money goes to enforcement and education, drug education. So that's fantastic. The black market is selling to People they shouldn't be selling it to. They're selling to children, right? They're selling it to people who don't want to pay the extra 20%. My prices are higher, but my marijuana is grown organically, without pesticides, without anything else. You can spray a lot of stuff on homegrown marijuana to make it grow faster and bigger.
+Really, yeah. And there's a heavy tax burden associated with purchasing recreational marijuana in Colorado. At my store, it's 21.15% tax on anything you purchase. But that money goes to good use, and that's another thing that's helping Colorado. That money is going toward schools, toward infrastructure. 40 million, the first $40 million a year collected in excise tax goes toward that.
+
+[00:30:37] Art Bell:  
+Wow.
+
+[00:30:37] Sally Vander Veer:  
+The remainder of the money goes to enforcement and education, drug education. So that's fantastic. The black market is selling to People they shouldn't be selling it to. They're selling to children, right? They're selling it to people who don't want to pay the extra 20%. My prices are higher, but my marijuana is grown organically, without pesticides, without anything else. You can spray a lot of stuff on homegrown marijuana to make it grow faster and bigger.
 
 [00:31:05] Art Bell:  
 Yes, I'm sure.
@@ -878,7 +896,13 @@ Yeah.
 And they dropped me because my check came from a marijuana company. And that's not only happening to me; it's happening to my employees. It's happening to people who are working hard, you know, making a living wage, and now they don't have a bank account because their money that they've paid taxes on comes from a marijuana company. So that's when I get really upset about that.
 
 [01:01:03] Art Bell:  
-Right, and you know, without being able to deposit it, you know, robbers just love all-cash businesses. We know that, so you've got to have all kinds of security, right?
+Right, and you know, without being able to deposit it, you know, robbers just love all-cash businesses. We know that.
+
+[01:01:12] Sally Vander Veer:  
+Right.
+
+[01:01:12] Art Bell:  
+So you've got to take- you've got to have all kinds of security, right?
 
 [01:01:18] Sally Vander Veer:  
 We do. A lot of it's mandated by the state, which I completely agree with. We have a camera in every nook and cranny. You can see every probably every square inch of my facility, 40,000-square-foot facility, at any time with cameras with redundancy backup of videotape. We have a third-party company that does armed security for us.
@@ -1019,7 +1043,13 @@ Oh no! Remember the cameras? No, no bedroom.
 Yeah, I've got you. Oh my. Okay. I think that my listeners are going to have a lot of questions to ask, and I would like them to be able to do so. I would only ask folks that they would be not rude. If you have a dissenting opinion, feel free to give it. And I, you know, so we're about to get to that, and I'm going to give out the numbers for that in a moment. How many things do you think marijuana, medically, that is to say, Sally, actually helps? Truthfully.
 
 [01:09:04] Sally Vander Veer:  
-Truthfully, a lot. I mean, I have a list in front of me of common uses, and there's probably 40 indications on this. And I really think we're we haven't even discovered how much more cannabis can help people.
+Truthfully,
+
+[01:09:05] Art Bell:  
+Yep.
+
+[01:09:05] Sally Vander Veer:  
+A lot. I mean, I have a list in front of me of common uses, and there's probably 40 indications on this. And I really think we're we haven't even discovered how much more cannabis can help people.
 
 [01:09:26] Art Bell:  
 How much of it? How much of it, Sally, is anecdotal, and how much of it is scientific?
@@ -1127,13 +1157,19 @@ Absolutely, it's one of our best-selling products. There's THC. There's other th
 Wow. Okay. Okay, caller, that's a new one for me. So
 
 [01:21:57] Caller 1 (Fran):  
-Internally, I'm sorry.
+Internally, for
 
 [01:21:59] Art Bell:  
 I'm sorry.
 
 [01:21:59] Caller 1 (Fran):  
-Chronic anxiety, depression, insomnia, and severe pain. I've lived my life in pain. Wouldn't take opiates. I hate them.
+chronic anxiety, depression,
+
+[01:22:01] Art Bell:  
+Okay.
+
+[01:22:02] Caller 1 (Fran):  
+insomnia, and severe pain. I've lived my life in pain. Wouldn't take opiates. I hate them.
 
 [01:22:08] Art Bell:  
 Okay. You, the big word, the big D word that you mentioned, depression. That's worthy of a big question for Sally. So, Sally, does marijuana help depression?

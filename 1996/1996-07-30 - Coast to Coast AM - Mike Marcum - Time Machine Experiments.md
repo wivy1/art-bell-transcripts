@@ -290,10 +290,10 @@ Oh, well, then see, they should have gotten off.
 Well,
 
 [00:11:58] Art Bell:  
-Seems like, huh? Yeah,
+Seems like, huh?
 
 [00:11:59] Mike Marcum:  
-Yeah, it seems that way. But
+Yeah, seems that way. But
 
 [00:12:01] Art Bell:  
 All right. So anyway,
@@ -953,7 +953,13 @@ Uh huh.
 So I was thinking maybe the heat from the laser and the cold air like act like made some sort like tornado.
 
 [00:31:51] Art Bell:  
-Right. Yeah. And and so the elect how how tall how big is the machine physically going to be? The new one.
+Right.
+
+[00:31:51] Mike Marcum:  
+Yeah.
+
+[00:31:52] Art Bell:  
+And and so the elect- how- how tall- how big is the machine physically going to be? The new one.
 
 [00:31:57] Mike Marcum:  
 Oh, this one.
@@ -1105,7 +1111,7 @@ I've heard the name somewhere. Yes.
 Yeah. He's in London, England, and this so happens he's made like some sort of special generator. It just basically runs on free energy.
 
 [00:35:13] Art Bell:  
-I'm familiar with these people? Yes.
+Well, I'm familiar with these people, yes.
 
 [00:35:15] Mike Marcum:  
 Yeah, and that's what that could definitely come in handy for me, because ultimately what I'd like to do is like build like a really giant one.

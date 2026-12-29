@@ -1421,7 +1421,7 @@ Yes, sir. And last year we had a problem with some cooling rods, I believe.
 That's right.
 
 [01:44:06] Caller 15:  
-Real quick, I'll mention a few questions. I'll let you get on with the show. Did do you know of anything about the cooling rods, is there how they contain that? And then the system on the wild card line, real quick. Art, I last year I lived in Sedona for a year. Not to mention anything about the aliens, but I do have a question: if you have anything, any knowledge on the underground base north of Sedona?
+Real quick, I'll mention my two questions. I'll let you get on with the show. Did do you know of anything about the cooling rods, is there, have they contained that? And then since I'm on the wild card line, real quick. Art, I last year I lived in Sedona for a year. Not to mention anything about the aliens, but I do have a question: if you have anything, any knowledge on the underground base north of Sedona?
 
 [01:44:35] Art Bell:  
 No, not not not personally, and it doesn't relate to what we're talking about right now. Scott, what do you know about the reactor near him?

@@ -77,7 +77,13 @@ All right. What's up?
 I was gonna talk to you about this guy I worked with, and just to tell people about the power of speech and how when you say things in your life, it can affect your life.
 
 [00:19:43] Art Bell:  
-Well, I'm sure. Yes.
+Well, I'm, I'm sure.
+
+[00:19:44] Caller 2:  
+Just for instance.
+
+[00:19:45] Art Bell:  
+Yes.
 
 [00:19:45] Caller 2:  
 I was talking to a guy I worked with, and he had a job working downtown. And I told him he needed to quit his second job because it was a dangerous place to work.
@@ -920,7 +926,7 @@ And much of which the recent discoveries in Iraq, for example, relate back to el
 So, do you believe that he gleaned that concept from some archaeological digs?
 
 [01:13:05] James McCanney:  
-Some archaeological information.
+From some archaeological information.
 
 [01:13:08] Art Bell:  
 You do.
@@ -1166,7 +1172,13 @@ Well, the vertical electric field is about 3 volts per meter. So figure out the 
 So, so we don't have records that show us what he actually measured.
 
 [01:25:15] James McCanney:  
-No, we do not have any written record of Tesla's own work. But it's big, and there's two aspects to any electrical circuit: one is voltage, the other is current.
+No, we do not have any
+
+[01:25:17] Art Bell:  
+No.
+
+[01:25:18] James McCanney:  
+written record of Tesla's own work. But it's, it's big, and there's two aspects to any electrical circuit: one is voltage, the other is current.
 
 [01:25:29] Art Bell:  
 That's right. Yes,
@@ -1574,7 +1586,7 @@ No.
 What?
 
 [01:59:17] James McCanney:  
-It's a little secret I'm keeping to myself.
+It's a little secret I'm keeping to myself. I'll tell you-
 
 [01:59:22] Art Bell:  
 Oh, really? Really?

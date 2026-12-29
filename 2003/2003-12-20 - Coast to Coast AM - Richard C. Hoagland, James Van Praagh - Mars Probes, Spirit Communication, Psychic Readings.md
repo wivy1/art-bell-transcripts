@@ -599,7 +599,19 @@ Do you want two-meter resolution? I mean, that's well. I guess you do.
 Two meter is 10 times better than the twenty meter of Odyssey.
 
 [00:27:52] Art Bell:  
-Yeah, true enough. So we could determine a number of the artifacts we've seen in the past. Yep. Are really in the gray box because you just can't find. We don't have enough resolution.
+Yeah, true enough. So we could determine a number of the artifacts we've seen in the past.
+
+[00:27:56] Richard C. Hoagland:  
+Yep.
+
+[00:27:57] Art Bell:  
+Are really in the gray box because you just can't find-
+
+[00:28:00] Richard C. Hoagland:  
+We don't have enough resolution.
+
+[00:28:01] Art Bell:  
+Yeah.
 
 [00:28:02] Richard C. Hoagland:  
 And more important, they haven't been taken. The images have not been taken at the right time of day.
@@ -1520,7 +1532,13 @@ My other book is Meditations. It's just called Meditations by James Van Praagh, 
 All right. Well, here is Leah in Vancouver, BC, who says, "Look, there's nothing wrong with making money selling psychic services, as long as one's real and doesn't charge outrageous prices. Everyone needs to make a living. These services are in demand. There's only so much one can do for charity." And you know that's true. I mean, if you are being a psychic full time, you've got to make a living like everybody else in the world. And so I guess selling books and then what, James? I mean, do you have a schedule of personal readings that you do charge for, or how do you, you know, scratch out a living beyond your books, which sometimes are not that great a living?
 
 [01:31:13] James Van Praagh:  
-That's right. Well, I you know but you know what they're not really. Yeah. If you have a bestseller, then great, but otherwise, forget it. I really you know I give a private readings many many years ago, and I've been offered I swear to you I've been offered anywhere from $100 to $1,000,000 from people for private readings, and people say you're stupid. You didn't take it, but I haven't, and I couldn't because it wouldn't be fair to other people. I just stopped doing private readings many years ago, in order to reach more people, and the spirit world came through to me and said you need to reach more people through television, through books, through appearances, and spread the word that way. Because I did 20, well, whatever, 15 years of private readings, and sure, I could make a great living doing private readings, but you know,
+That's right. Well, I you know but you know, Art, they're not really.
+
+[01:31:16] Art Bell:  
+Yeah.
+
+[01:31:16] James Van Praagh:  
+I mean, if you have a bestseller, then great, but otherwise, forget it. I really you know I give a private readings many many years ago, and I've been offered I swear to you I've been offered anywhere from $100 to $1,000,000 from people for private readings, and people say you're stupid. You didn't take it, but I haven't, and I couldn't because it wouldn't be fair to other people. I just stopped doing private readings many years ago, in order to reach more people, and the spirit world came through to me and said you need to reach more people through television, through books, through appearances, and spread the word that way. Because I did 20, well, whatever, 15 years of private readings, and sure, I could make a great living doing private readings, but you know,
 
 [01:31:52] Art Bell:  
 Actually, have stopped.
@@ -2621,7 +2639,13 @@ I got taken away from what I was doing to listen, Art Bell. I've listened to you
 Okay.
 
 [02:27:36] Caller 7:  
-After he passed, I was doing housework. My entire life passed before my eyes. Yeah. I did not. I was not on the floor. I am not sick. I've asked people this. I'm taking class with Echo Bodine. She cannot answer it. Have you heard of this before?
+After he passed, I was doing housework. My entire life passed before my eyes.
+
+[02:27:42] James Van Praagh:  
+Yeah.
+
+[02:27:43] Caller 7:  
+I did not. I was not on the floor. I am not sick. I've asked people this. I'm taking class with Echo Bodine. She cannot answer it. Have you heard of this before?
 
 [02:27:52] James Van Praagh:  
 You know, I barely got most of that in there.

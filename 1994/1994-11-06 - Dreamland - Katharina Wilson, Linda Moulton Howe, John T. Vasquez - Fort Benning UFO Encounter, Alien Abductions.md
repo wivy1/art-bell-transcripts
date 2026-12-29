@@ -978,7 +978,7 @@ Well, the you know when we talk about the existence of a soul, God, you know, ca
 I mean, who's to say that I'm not an alien soul? You know, who's to say that I don't really belong here because of where my soul originated? You know, nobody can really, you know, that's not fair.
 
 [01:17:25] Art Bell:  
-That kind of walks us into the second question about your apparent lack of horror at what's going on. Now, you do seem fairly comfortable about this, even at times almost joking about it. How come?
+All right, well, that, that, that kind of walks us into the second question about your apparent lack of horror at what's going on. Now, you do seem fairly comfortable about this, even at times almost joking about it. How come?
 
 [01:17:36] Katharina Wilson:  
 Well, my rule is it's okay to laugh at myself, laugh with myself. I never laugh at other abductees. I don't do that. So I have to be able to laugh at myself because it is very difficult. It is very painful sometimes. Not physical, just, you know, physically.

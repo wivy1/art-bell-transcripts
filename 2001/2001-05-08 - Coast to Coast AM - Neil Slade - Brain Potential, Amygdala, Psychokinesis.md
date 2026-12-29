@@ -338,13 +338,19 @@ I should tell you a little bit about Neil Slade, shouldn't I, now that we have h
 Here's Neil Slade, and now, Neil, you were telling me something about your dog did this, right? Your dog?
 
 [00:49:16] Neil Slade:  
-Dogs ate my homework.
+My dogs ate my homework.
 
 [00:49:17] Art Bell:  
-Your dog ate your homework.
+Your dog ate your homework. What-
 
 [00:49:20] Neil Slade:  
-What? No, you know what it was. What was it? My computer, unbeknown to me, had dialed out.
+No, you know what it was?
+
+[00:49:21] Art Bell:  
+What- what was it?
+
+[00:49:21] Neil Slade:  
+I have- my computer, unbeknown to me, had dialed out.
 
 [00:49:27] Art Bell:  
 Yes.
@@ -1115,7 +1121,13 @@ When they
 Absolutely
 
 [01:30:48] Neil Slade:  
-When animals evolved into doing something more than eating, then they evolved the better known brain in the skull. Okay. Now they know by studying growing fetuses in the womb that both brains actually originate from a structure called the neural crest, and it appears and divides during fetal development, and then it forms these both separate thinking parts of the brain. They know that the enteric brain, which they've begun studying, and the expert in this field is a fellow by the name of Michael Gershon, who has actually written a book called "The Second Brain." The difference between this bundle of nerves and the rest of the nerves, such as the nerves that we have that control motor movement that go to our arms and legs, is that this bundle of nerves in our belly is independent. It is capable of independent action. Now, for example, if we were to cut a connection from our from the base of our brain, we would no longer be able to move the tips of our fingers. Right. We would lose that motor, and we'd lose the sensory information.
+When animals evolved into doing something more than eating, then they evolved the better known brain in the skull. Okay. Now they know by studying growing fetuses in the womb that both brains actually originate from a structure called the neural crest, and it appears and divides during fetal development, and then it forms these both separate thinking parts of the brain. They know that the enteric brain, which they've begun studying, and the expert in this field is a fellow by the name of Michael Gershon, who has actually written a book called "The Second Brain." The difference between this bundle of nerves and the rest of the nerves, such as the nerves that we have that control motor movement that go to our arms and legs, is that this bundle of nerves in our belly is independent. It is capable of independent action. Now, for example, if we were to cut a connection from our from the base of our brain, we would no longer be able to move the tips of our fingers.
+
+[01:32:08] Art Bell:  
+Right.
+
+[01:32:09] Neil Slade:  
+We would lose that motor, and we'd lose the sensory information.
 
 [01:32:13] Art Bell:  
 Absolutely correct. Yeah.
