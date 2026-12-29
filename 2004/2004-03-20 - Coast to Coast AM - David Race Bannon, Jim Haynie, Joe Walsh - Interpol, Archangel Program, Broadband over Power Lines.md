@@ -143,7 +143,13 @@ Well, if it's not economically viable, then I wonder if it's going to be with BP
 Even though BPL will wipe out ham radio, will wipe out CB radio and aeronautical stuff, and the list goes on and on and on and on. Even though it's going to wipe out my hobby, I think you all should be aware of the fact that it's also going to wipe out emergency communications. In many cases, it's going to put Big Brother right in your house, in every single electrical socket in your home. You need to write to your congressman. You need to write to your senator and say stop BPL, or at least, at the very least, stop and take a good long, hard look before you decide to do something that many other countries wisely have tossed out the window. Listen to just a little bit of what FEMA said. They're very, very important. FEMA is very important to us. Federal Emergency Management Agency. They said in summary, with what they filed to the FCC, they said, "The HF spectrum is a unique resource for survivable, long-distance fixed and transportable communications that are independent of fragile infrastructure. Other communications media cannot meet FEMA's requirements for disaster response and other mission-critical communications. Other users of the HF spectrum are similarly affected by the proposal, and only HF radio can meet their needs as well. Implementation of BPL under the present or relaxed emission restrictions would make HF radio unusable." Did you hear that? That's from FEMA. "Would make HF radio unusable, depriving our nation of an invaluable and irreplaceable public safety resource. The purported benefits of BPL in terms of expanded service in certain communication sectors do not appear to outweigh the benefit to the overall public of HF radio capability as presently used by the government, broadcasting, and public safety users." That's FEMA. Once again, the president of the organization that represents my hobby nationally, Jim Haynie, president of the Amateur Radio Relay League, along with Joe Walsh, who's the lead guitarist for the Eagles and happens to also be an amateur radio operator, welcome back you two. Is it possible, do you think, either one of you, that the engineers and there are still good engineers in the FCC are simply not managing to have their voice heard over that from the other side, or is it possible that simply they're not listening to their own people in this case?
 
 [00:26:16] Jim Haynie:  
-I think that it's they're not listening to their own people. I mean, I've talked to a number of engineers at the commission to shake their head, but they're being overwhelmed by upper level management and other sources, I think, coming from- You mentioned in your lead a while ago about the FEMA summary statement, and I think a little bit more could be added to that. And that is after 9/11, everybody in the emergency response teams, such as police and fire and aviation and whatnot, discovered that we have a very fragile and very complicated infrastructure for telecommunications. That's right. Sitting here like a little cell phone, it's smaller than a pack of cigarettes, but it's very complicated to make it work.
+I think that it's they're not listening to their own people. I mean, I've talked to a number of engineers at the commission to shake their head, but they're being overwhelmed by upper level management and other sources, I think, coming from- You mentioned in your lead a while ago about the FEMA summary statement, and I think a little bit more could be added to that. And that is after 9/11, everybody in the emergency response teams, such as police and fire and aviation and whatnot, discovered that we have a very fragile and very complicated infrastructure for telecommunications.
+
+[00:26:50] Art Bell:  
+That's right.
+
+[00:26:51] Jim Haynie:  
+Sitting here like a little cell phone, it's smaller than a pack of cigarettes, but it's very complicated to make it work.
 
 [00:26:56] Art Bell:  
 And the cell phones, for the most part, in the 9/11 area, were totally useless, weren't they?
@@ -1267,7 +1273,25 @@ Yes, for example, yes.
 Well, I frequently found myself wondering this. I've even spoken to some of my colleagues about this simple question: If we're looking to police the world, we can look at the grotesque traffic in children in Thailand and put a stop to that. We can look at the nuclear arms in North Korea and put a stop to that. Why did we choose Iraq? Is actually beyond my comprehension. No doubt there are people with the inside information who can answer that. But
 
 [02:20:00] Art Bell:  
-It's beyond mine too. What's that? It's beyond mine too. Yeah. I really did. I mean, after all, we suspected they had weapons of mass destruction. And yes, well, maybe they spirited what they had into Syria, or maybe they never had them. Who knows? But with respect to North Korea, we know they've got weapons of mass destruction, and crazy enough, as you pointed out quite well a little while ago, to use them. Right. So, gee, looks like we attacked the wrong country.
+It's beyond mine too.
+
+[02:20:02] David Race Bannon:  
+What's that?
+
+[02:20:02] Art Bell:  
+It's beyond mine too.
+
+[02:20:04] David Race Bannon:  
+Yeah.
+
+[02:20:05] Art Bell:  
+I really did. I mean, after all, we suspected they had weapons of mass destruction. And yes, well, maybe they spirited what they had into Syria, or maybe they never had them. Who knows? But with respect to North Korea, we know they've got weapons of mass destruction, and crazy enough, as you pointed out quite well a little while ago, to use them.
+
+[02:20:28] David Race Bannon:  
+Right.
+
+[02:20:29] Art Bell:  
+So, gee, looks like we attacked the wrong country.
 
 [02:20:35] David Race Bannon:  
 I think that argument can legitimately be made.

@@ -434,7 +434,13 @@ It's gotten progressively worse, and the interrelationship between the accountan
 Now is this a view that you held prior to your Vapor billion, or did this come to you after the slide?
 
 [00:51:50] Craig Winn:  
-I. It is a view that I held prior. Really. And in fact, one of the reasons that I'm in a position to do what I'm doing now on this link between Islam and terror that you hinted at earlier in your introduction is that having been in a position where I was an outspoken person on behalf of what I thought was the corruption within the business world, the business world did not take kindly to that. I have been raped publicly, if you will. Truth is not a popular thing.
+I. It is a view that I held prior.
+
+[00:51:53] Art Bell:  
+Really?
+
+[00:51:54] Craig Winn:  
+And in fact, one of the reasons that I'm in a position to do what I'm doing now on this link between Islam and terror that you hinted at earlier in your introduction is that having been in a position where I was an outspoken person on behalf of what I thought was the corruption within the business world, the business world did not take kindly to that. I have been raped publicly, if you will. Truth is not a popular thing.
 
 [00:52:27] Art Bell:  
 No,
@@ -875,7 +881,13 @@ Interestingly enough, if you're a Christian or a Jew listening to this, neither 
 Nevertheless, with that line, you still managed to offend everybody across the board.
 
 [01:22:54] Craig Winn:  
-I'm certain that's true. Yeah. But understand the definition of religion. Religion is not even in the Old Testament. The Old Testament is a covenant, which is a relationship. The New Testament, the Gospels, is a personal relationship with the Creator of the universe. It is neither is a religion. In fact, Christ Himself was anti-religious. Now, Islam was founded as a religion. The Quran uses religion throughout, and Muhammad says that he has that Allah chose the religion named submission for man. So in Islam, there is no choice. The only choice that exists is the choice that Allah makes. In fact, all Muslims, all people on the planet, according to the Hadith and the Quran, are born predestined to heaven and hell, and they say that 999 out of every 1,000 people are predestined born to be the faggots for hell's fires.
+I'm certain that's true.
+
+[01:22:55] Art Bell:  
+Yeah.
+
+[01:22:56] Craig Winn:  
+But understand the definition of religion. Religion is not even in the Old Testament. The Old Testament is a covenant, which is a relationship. The New Testament, the Gospels, is a personal relationship with the Creator of the universe. It is neither is a religion. In fact, Christ Himself was anti-religious. Now, Islam was founded as a religion. The Quran uses religion throughout, and Muhammad says that he has that Allah chose the religion named submission for man. So in Islam, there is no choice. The only choice that exists is the choice that Allah makes. In fact, all Muslims, all people on the planet, according to the Hadith and the Quran, are born predestined to heaven and hell, and they say that 999 out of every 1,000 people are predestined born to be the faggots for hell's fires.
 
 [01:23:45] Art Bell:  
 Listen, we're coming up in a break very quickly. With what you know about Islam, is a war between Islam and Christianity, or Islam and the West, inevitable?
@@ -1019,10 +1031,28 @@ So they're fighting. Okay, so that's
 What they primarily did.
 
 [01:36:49] Art Bell:  
-Yeah, they're fighting on all fronts. Okay, I've got that. Yes. But I, I still, I want to come. I'm going to keep coming back. This. if you were president, with all of this understanding, I want to know what you would do. So,
+Yeah, they're fighting on all fronts. Okay, I've got that.
+
+[01:36:51] Craig Winn:  
+Yes.
+
+[01:36:51] Art Bell:  
+But I, I still, I want to come- I'm going to keep coming back to this.
+
+[01:36:54] Craig Winn:  
+Okay.
+
+[01:36:54] Art Bell:  
+If you were president,
+
+[01:36:56] Craig Winn:  
+Okay.
+
+[01:36:56] Art Bell:  
+With all of this understanding, I want to know what you would do.
 
 [01:36:58] Craig Winn:  
-So I was talking about the oil money. The reason I'm talking about the oil money is Islam has always run on money.
+So, so I was talking about the oil money. The reason I'm talking about the oil money is Islam has always run on money.
 
 [01:37:03] Art Bell:  
 Yeah, sure. Always.
@@ -1148,7 +1178,13 @@ No. And by the way, all intelligence reports confirm that. Tenet, in his open ad
 And even when we did, he didn't.
 
 [01:44:24] Craig Winn:  
-Yes, and you know what was really the more important question than than does he have them was the fact that it was a lose lose scenario, and you never enter lose lose scenarios. If he had them and was willing to use them, he would have used them on our troops as we were in his backyard. Absolutely. And if we and if he did that, we would have lost tens of thousands of our best young men and women. And Saddam Hussein's head is not worth that many men and women. And if he did not use them, then it proved absolutely that there was no chance he was going to use them on American soil, and so he was not a clear and present danger. That was untrue. And even if he was, we should not have gone there because the price for his head would have been too high.
+Yes, and you know what was really the more important question than than does he have them was the fact that it was a lose lose scenario, and you never enter lose lose scenarios. If he had them and was willing to use them, he would have used them on our troops as we were in his backyard.
+
+[01:44:43] Art Bell:  
+Absolutely.
+
+[01:44:43] Craig Winn:  
+And if we and if he did that, we would have lost tens of thousands of our best young men and women. And Saddam Hussein's head is not worth that many men and women. And if he did not use them, then it proved absolutely that there was no chance he was going to use them on American soil, and so he was not a clear and present danger. That was untrue. And even if he was, we should not have gone there because the price for his head would have been too high.
 
 [01:45:14] Art Bell:  
 Well, all right, let's stop there. He was not a clear and present danger. Iraq was not a clear and present danger. I, I'm absolutely buy into that. Now we're still looking for the weapons of mass destruction. I don't think they've turned up yet. Actually, not one. I'm Art Bell from the High Desert, where we hope it'll be drier soon. You're listening to Coast to Coast AM. In for the great George Noory. Stay right where you are.
@@ -1979,7 +2015,13 @@ Yes.
 Yeah. But what I'm concerned about is I think the press is very controlled. I know we're not getting the news correctly.
 
 [02:37:12] Craig Winn:  
-Yeah, it's not actually controlled, but the press all belongs to. They share a common sense that's part of this religion of political incorrectness, if you will. Right. Exactly. And because if you step an inch outside of the circle that of political correctness, You are publicly ostracized, kicked, raped by all these tolerant practitioners of political correctness. You become yesterday's news if you are in the mainstream media and you step outside of their circle. And so it's not so much a conspiracy or an organ. It's just they. If you want to prevail in the mainstream media, you got to play by their rules.
+Yeah, it's not actually controlled, but the press all belongs to. They share a common sense that's part of this religion of political incorrectness, if you will.
+
+[02:37:24] Caller 12:  
+Right. Exactly.
+
+[02:37:24] Craig Winn:  
+And because if you step an inch outside of the circle that of political correctness, You are publicly ostracized, kicked, raped by all these tolerant practitioners of political correctness. You become yesterday's news if you are in the mainstream media and you step outside of their circle. And so it's not so much a conspiracy or an organ. It's just they. If you want to prevail in the mainstream media, you got to play by their rules.
 
 [02:37:54] Art Bell:  
 Okay. Well, you haven't just stepped out of it. You've taken a giant leap.

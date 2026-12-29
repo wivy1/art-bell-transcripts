@@ -143,7 +143,13 @@ Yes, certainly. In the case of Eco-Challenge, there's at least a, I'd say, 30% o
 Yeah.
 
 [00:15:52] Mark Burnett:  
-I mean, here remember, Eco-Challenge is far more of a true event than is a TV show. I mean, the Eco-Challenge race would occur with or without TV. We happen to make a TV show about certain people's experience in the Eco-Challenge race. It's like the Iditarod, for example. Oh yeah. That's a genuine race.
+I mean, here remember, Eco-Challenge is far more of a true event than is a TV show. I mean, the Eco-Challenge race would occur with or without TV. We happen to make a TV show about certain people's experience in the Eco-Challenge race. It's like the Iditarod, for example.
+
+[00:16:11] Art Bell:  
+Oh yeah.
+
+[00:16:12] Mark Burnett:  
+That's a genuine race.
 
 [00:16:12] Art Bell:  
 Yes, I've covered that.

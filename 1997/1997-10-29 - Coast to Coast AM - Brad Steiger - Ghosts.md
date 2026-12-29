@@ -311,7 +311,7 @@ Contamination.
 Exactly. So we stayed in this one we chose. It wasn't particularly eerie, and but yet I didn't really feel anything, and I don't think Sherry did either. She's very sensitive, but in the middle of the night, poor Sherry was the one who.
 
 [00:26:46] Art Bell:  
-I got to ask about that now. Who is the real devotee? Would that be you or Sherry, or are you both equally involved? Okay, there's this little bed and breakfast up in the northwest where there's this haunting, and we want to go. I want. I'd kind of like to go spend the night there.
+I got to ask about that now. Who is the real devotee? Would that be you or Sherry, or are you both equally involved? You say, Sherry, listen, there's this little bed and breakfast up in the northwest where there's this haunting, and we want to go. I want. I'd kind of like to go spend the night there.
 
 [00:27:08] Brad Steiger:  
 It's very interesting because Sherry has. Well, we each have our own abilities, and we complement each other that way.
@@ -476,7 +476,7 @@ The small town in which I lived, all my friends, everyone had been told. I suppo
 What everybody's going to want to know? What had happened to you? You've got to recall, and I think I recall this story before on many many many new affiliates. Right, many people will not have heard this, so.
 
 [00:45:45] Brad Steiger:  
-Well, I'll tell it quickly because I, you know, I, as you say, I have told it before, and I don't want to be repetitive here. But I'm an Iowa farm boy. I'm a country boy, and so we were rushing to get our chores and our tasks finished so that we could do something very rare in those days: eat out to celebrate my parents' anniversary. And I did a very careless thing to hurry. Haste makes waste. To haste can also kill you with some farm machinery, and I actually fell into the scalp and head practically torn off, and I found out then that it doesn't hurt to die. So nothing at all.
+Well, I'll tell it quickly because I, you know, I, as you say, I have told it before, and I don't want to be repetitive here. But I'm an Iowa farm boy. I'm a country boy, and so we were rushing to get our chores and our tasks finished so that we could do something very rare in those days: eat out to celebrate my parents' anniversary. And I did a very careless thing to hurry. Haste makes waste. To haste can also kill you with some farm machinery, and I actually fell into the- scalped and head practically torn off, and I found out then that it doesn't hurt to die. So nothing at all.
 
 [00:46:35] Art Bell:  
 That's what everybody says who has this experience. It doesn't hurt.
@@ -908,13 +908,19 @@ Yeah, and that's true. That's what the Bible says. Statements that you know you 
 Now you aren't taking any of that on faith, are you?
 
 [01:40:56] Caller 1 (John):  
-I'm taking it all on the fact that the Bible is written, and of course I take it all in faith because and the Bible is the fact.
+I'm taking it all on the fact that the Bible is written, and of course I take it all in faith because-
 
-[01:41:01] Brad Steiger:  
-Well, yeah, it is. It's after all, is you know, all another point of view.
+[01:40:59] Brad Steiger:  
+And the Bible is the fact.
+
+[01:41:01] Caller 1 (John):  
+Well, yeah, it is. It's after all, you know, all reli-
+
+[01:41:04] Brad Steiger:  
+Another point of view then, could they?
 
 [01:41:06] Caller 1 (John):  
-Then could they? You can have another point of view. It doesn't make it right.
+You can have another point of view. It doesn't make it right.
 
 [01:41:09] Brad Steiger:  
 But no, that's right. It wouldn't be a correct point of view in your eyes.
@@ -1310,7 +1316,7 @@ So when they got me to the hospital, they didn't even take me to cardiac. They t
 Be a vegetable.
 
 [02:09:22] Caller 4 (Jan):  
-I'm a vegetable. Right. Now, interestingly enough, because I was single, it's still up to my parents to make that decision. So they were kind of on the phone with my poor parents at that point. When I came out of the coma, I the neurologist came in. They started asking me questions like "What's your name?" I told them my name. They just couldn't believe that. You know, count. You know, forwards, count backwards. Do math. You know, they had me doing math. I could do everything. And the neurologist just threw up their hands and said, "It's a miracle, right?" I mean, there was no way medical science could call it anything but. But what was interesting is, as I was coming in and out that first day out of the coma, I was telling them different things that had happened to me. Either it was during I was dead, and then probably also during the time I was in the coma. And one of the things I told Diana was, she said, "Well, you know, what we, you know, can you remember anything about what you were doing when you were in the coma?" And I said, "I was listening to Art Bell."
+I'm a vegetable. Right. Now, interestingly enough, because I was single, it's still up to my parents to make that decision. So they were kind of on the phone with my poor parents at that point. When I came out of the coma, I the neurologist came in. They started asking me questions like "What's your name?" I told them my name. They just couldn't believe that. You know, count. You know, forwards, count backwards. Do math. You know, they had me doing math. I could do everything. And the neurologist just threw up their hands and said, "It's a miracle, right?" I mean, there was no way medical science could call it anything but. But what was interesting is, as I was coming in and out that first day out of the coma, I was telling them different things that had happened to me. Either it was during that time I was dead, and then probably also during the time I was in the coma. And one of the things I told Diana was, she said, "Well, you know, what we, you know, can you remember anything about what you were doing when you were in the coma?" And I said, "I was listening to Art Bell."
 
 [02:10:53] Art Bell:  
 You're kidding!

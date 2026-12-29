@@ -74,7 +74,13 @@ Somebody said that on my program.
 Yeah, I don't think the Earth is necessarily sentient. So much so is that you know, like you get those little domed aquariums, you know, where you put, you know, you close it off, right, and you begin to water it. Well, if you don't give it the right amount of water, the right amount of atmosphere, guess what happens? You know, the close, even the dome effect, you're going to kill the plant inside, and that's almost like what we're doing.
 
 [00:08:51] Art Bell:  
-Sylvia, describe if you can your psychic abilities. In other words, are you able to, in effect, see into our collective future as well as into- I know you do a lot of individual readings and that kind of thing, but are you able to also look into the collective future?
+Sylvia, describe if you can your psychic abilities. In other words, are you able to, in effect, see into our collective future as well as into- I know you do a lot of individual readings
+
+[00:09:07] Sylvia Browne:  
+Right.
+
+[00:09:07] Art Bell:  
+and that kind of thing, but are you able to also look into the collective future?
 
 [00:09:11] Sylvia Browne:  
 Mm-hmm. Oh yeah. And in many ways, some of it can be a little bit frightening. I mean, the fact that we're going to have some skirmishes and you know upsurges, but I have never ever, and I've really let's say plumbed the depths. I've never seen a big you know like a third world war or the ending of mankind as we know it. I the only thing that when I was writing my book is that and it was funny because Montel asked me a very interesting question. He said, "Okay," and we went through the whole 100 years. And he said, "Okay, now what do you see at 2100?"
@@ -365,7 +371,19 @@ Yes.
 But I think that, like I said before, whenever darkness rises, light does rise to try to meet it. So, with all of this horrifying things we have going on, I mean, people shooting up schools, and
 
 [00:37:21] Art Bell:  
-I really want to ask you about that. Kids shooting up schools, people shooting up places where certain religious groups gather, and on-I mean, today the latest-the fellow was right here in Las Vegas, arrested, who did the shooting in L.A. And it's like almost every day now, lately, something. What's going on? I have no understanding, Sylvia. You know, I look at these killings, these random killings, these mass killings, and I cannot get my head around why anybody would do that. Say they were contemplating suicide. These days, people are taking their family out, then going down to work, killing everybody there, and then blowing-
+I really want to ask you about that. Kids shooting up schools, people shooting up places where certain religious groups gather,
+
+[00:37:32] Sylvia Browne:  
+Mm-hmm.
+
+[00:37:33] Art Bell:  
+and on-I mean, today the latest-the fellow was right here in Las Vegas, arrested,
+
+[00:37:38] Sylvia Browne:  
+Right.
+
+[00:37:38] Art Bell:  
+who did the shooting in L.A. And it's like almost every day now, lately, something. What's going on? I have no understanding, Sylvia. You know, I look at these killings, these random killings, these mass killings, and I cannot get my head around why anybody would do that. Say they were contemplating suicide. These days, people are taking their family out, then going down to work, killing everybody there, and then blowing-
 
 [00:38:05] Sylvia Browne:  
 Taking everybody else out, and then going out.
@@ -1715,7 +1733,7 @@ Oh, he's really great.
 He is terrific. You did talk about spirit guides and you know how to meditate and you know you don't believe in the imagination and everything. I didn't hear the earlier segment. Could you repeat all that again? Well, part of it again.
 
 [02:04:22] Sylvia Browne:  
-Well, what I was telling Art, I said, you know, I think the worst word that was ever coined in the English language was imagination because there's so many things we sense and feel, and have let's call it gut level feelings about. We say, oh, it's just my imagination. And I think that what that does is negate the fact. I think that even with small children, they'll see spirits. They see, you know, even you know, like we've in my group, we teach a lot of children, you know, and we talk to them about the Holy Spirit, and they say, or the white light around them. Oh yes, we see it. The children are so close to God that they're not. It's not drummed out of them yet. So I think if we just go with our, let's say that gut level feeling that we can get in touch with our spirit guides and not use that awful word. Oh, I just imagine it because the minute you do that, you put a negative in.
+Well, what I was telling Art, I said, you know, I think the worst word that was ever coined in the English language was imagination because there's so many things we sense and feel, and have let's call it gut level feelings about. We say, oh, it's just my imagination. And I think that what that does is negate the fact. I think that even with small children, they'll see spirits. They see, you know, even you know, like we've in my group, we teach a lot of children, you know, and we talk to them about the Holy Spirit, and they say, or the white light around them. "Oh yes, we see it." See, children are so close to God that they're not. It's not drummed out of them yet. So I think if we just go with our, let's say that gut level feeling that we can get in touch with our spirit guides and not use that awful word. Oh, I just imagine it because the minute you do that, you put a negative in.
 
 [02:05:19] Caller 14 (Debbie):  
 Mm-hmm. So while you're meditating, and if you do see something or feel something, believe it.

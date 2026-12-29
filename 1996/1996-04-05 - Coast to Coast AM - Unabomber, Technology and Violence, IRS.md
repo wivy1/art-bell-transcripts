@@ -3507,11 +3507,11 @@ Yeah. I more carefully considered what was worth fighting about. Let's put it th
 [03:13:04] Art Bell:  
 So it was just the vegetable in you.
 
-[03:13:06] Caller 55 (Marilyn):  
-All right. Listen. Thank. Thank.
+[03:13:07] Caller 55 (Marilyn):  
+That could be.
 
 [03:13:10] Art Bell:  
-Listen. Thank you very much for the call. Yes, I think we've all had our wisdom teeth yanked. Right. That was the big mistake. With it went the wisdom of caution and calm. Now we're all vicious. West of the Rockies, you're on the air. Hello.
+All right, listen, thank- thank you very much for the call. Yes, I think we've all had our wisdom teeth yanked. Right. That was the big mistake. With it went the wisdom of caution and calm. Now we're all vicious. West of the Rockies, you're on the air. Hello.
 
 [03:13:29] Caller 56 (Diana):  
 Good morning, Art. How are you today?

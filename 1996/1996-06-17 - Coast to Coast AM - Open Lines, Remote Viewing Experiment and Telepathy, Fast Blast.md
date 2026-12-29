@@ -1391,7 +1391,13 @@ The kind of monster that would chase you when you were very little and in bed, a
 Yeah, but we had even when we were little, we had references with regard to monsters.
 
 [01:02:59] Caller 15:  
-A lot of it is emotions. A lot more of what you see is emotions than you think. I can give you like a little test to give you the concept. If you turn your head all the way to the right and look at what you're looking at, and then turn your head all the way to the left, looking at everything. Yes. If you count the amount of things you see, it's just a tremendous amount.
+A lot of it is emotions. A lot more of what you see is emotions than you think. I can give you like a little test to give you the concept. If you turn your head all the way to the right and look at what you're looking at, and then turn your head all the way to the left, looking at everything.
+
+[01:03:15] Art Bell:  
+Yes.
+
+[01:03:15] Caller 15:  
+If you count the amount of things you see, it's just a tremendous amount.
 
 [01:03:19] Art Bell:  
 Oh yes.
@@ -1424,7 +1430,13 @@ To finish where we were, the concepts of monsters and things are emotional conce
 All right, I think I've got it, and we'll get-I'm sure-additional confirmation of that. But I really want to thank you.
 
 [01:06:56] Caller 15:  
-Okay, one other thing. Sure. The spookiest part about all this braille business-I was fine whenever I could go to the, you know, bank and do my banking all on my own. That was a great independent thing.
+Okay, one other thing.
+
+[01:06:57] Art Bell:  
+Sure.
+
+[01:06:58] Caller 15:  
+The spookiest part about all this braille business-I was fine whenever I could go to the, you know, bank and do my banking all on my own. That was a great independent thing.
 
 [01:07:06] Art Bell:  
 Sure.
@@ -2055,10 +2067,64 @@ Well, we have it. We have had our field days always in city parks or somewhere l
 Oh, that's great!
 
 [01:35:59] Caller 27 (Bill):  
-This year we're going to have it on a. We're going to be in a caboose on a steam railroad
+This year we're going to have it on a. We're going to be in a caboose on a steam railroad line.
 
-[01:36:05] Art Bell:  
-Line. Really? They've invited us to throw logs in the steam engine. Really? To keep it going. No kidding. And we expect to have a real good time. So in other words, between contacts, you guys got to go throw logs on the fire. That's it. That's great. Hey, you know, my network just got me a new Yaesu 1000. Neat. For my birthday. Those are super. Yeah, I know. I'm happy. I'm going on the air at 4 a.m. Pacific. I just heard that. So. Thank you very much. All right, my friend. Thank you. Take care. Ham radio. Yeah, what a blast. First-time caller line. You're on the air.
+[01:36:07] Art Bell:  
+Really?
+
+[01:36:07] Caller 27 (Bill):  
+They've invited us to throw logs in the steam engine.
+
+[01:36:10] Art Bell:  
+Really?
+
+[01:36:11] Caller 27 (Bill):  
+To keep it going.
+
+[01:36:12] Art Bell:  
+No kidding.
+
+[01:36:12] Caller 27 (Bill):  
+And we expect to have a real good time.
+
+[01:36:15] Art Bell:  
+So in other words, between contacts, you guys got to go throw logs on the fire.
+
+[01:36:19] Caller 27 (Bill):  
+That's it.
+
+[01:36:21] Art Bell:  
+That's great. Hey, you know, my network just got me a new Yaesu 1000.
+
+[01:36:25] Caller 27 (Bill):  
+Neat.
+
+[01:36:26] Art Bell:  
+For my birthday.
+
+[01:36:27] Caller 27 (Bill):  
+Those are super.
+
+[01:36:28] Art Bell:  
+Yeah, I know. I'm happy. I'm going on the air at 4 a.m. Pacific.
+
+[01:36:32] Caller 27 (Bill):  
+I just heard that.
+
+[01:36:33] Art Bell:  
+So.
+
+[01:36:34] Caller 27 (Bill):  
+Thank you very much.
+
+[01:36:34] Art Bell:  
+All right, my friend.
+
+[01:36:35] Caller 27 (Bill):  
+Bye-bye.
+
+[01:36:35] Art Bell:  
+Thank you. Take care. Ham radio. Yeah, what a blast. First-time caller line. You're on the air.
 
 [01:36:41] Caller 28 (Mike):  
 Mr. Bell, this is Mike from Wilsonville, Oregon.
@@ -2154,7 +2220,13 @@ All right.
 I'm going by symbols here, objects, and all. I'm seeing something yellow, oblong, and having to do with a feather.
 
 [01:40:06] Art Bell:  
-All I can tell you is you didn't get it. I see. There were aspects. I see. I've got to be very careful here. If somebody nails it, I'll tell them.
+All I can tell you is you didn't get it.
+
+[01:40:09] Caller 30:  
+I see.
+
+[01:40:09] Art Bell:  
+There were aspects. See, I've got to be very careful here. If somebody nails it, I'll tell them.
 
 [01:40:15] Caller 30:  
 See, because the thing is, when you did it last time, I called you off the air one day. When you did it last time, I was seeing something wire and a photo, and then when your wife said what it was, she said it was a photo with a wire frame. That's exactly
@@ -2214,22 +2286,40 @@ Well, it disturbs mine too.
 It was the only problem is if we fall asleep in class, we get detention.
 
 [01:42:00] Art Bell:  
-I understand. I do, and I appreciate what hours you can spend with me. Don't get in trouble. All right,
+I understand. I do, and I appreciate what hours you can spend with me. Don't get in trouble.
 
-[01:42:06] Caller 31:  
-I've got a little joke for you.
+[01:42:07] Caller 31:  
+All right, I've got a little joke for you.
 
-[01:42:08] Art Bell:  
-All right,
+[01:42:09] Art Bell:  
+All right.
 
-[01:42:09] Caller 31:  
-About IBM's and Macs, Macintoshes. What?
+[01:42:10] Caller 31:  
+About IBM's and Macs, Macintoshes.
 
-[01:42:10] Art Bell:  
-What's Macintosh?
+[01:42:13] Art Bell:  
+What-what's Macintosh?
 
-[01:42:12] Caller 31:  
-Okay. What? Macintosh is a computer. It is. Yep. Macintosh. Really? Apple Macintosh.
+[01:42:14] Caller 31:  
+Okay.
+
+[01:42:15] Art Bell:  
+What? What?
+
+[01:42:15] Caller 31:  
+Macintosh is a computer.
+
+[01:42:16] Art Bell:  
+It is?
+
+[01:42:17] Caller 31:  
+Yep. Macintosh.
+
+[01:42:18] Art Bell:  
+Really?
+
+[01:42:19] Caller 31:  
+Apple Macintosh.
 
 [01:42:19] Art Bell:  
 No kidding.
@@ -3791,10 +3881,16 @@ All right, we'll take a look. East of the Rockies, you're on the air.
 Yeah, Art, can you tell me how to get you? And
 
 [02:34:30] Art Bell:  
-I can't really hear you. Oh,
+I can't really hear you.
 
-[02:34:34] Caller 112 (Lee):  
-Sorry. This is Lee in San Antonio. Yes. I want to ask you, how do I get you after WOAI goes off in San Antonio?
+[02:34:33] Caller 112 (Lee):  
+Oh, sorry. This is Lee in San Antonio.
+
+[02:34:36] Art Bell:  
+Yes.
+
+[02:34:36] Caller 112 (Lee):  
+I want to ask you, how do I get you after WOAI goes off in San Antonio?
 
 [02:34:40] Art Bell:  
 Well, on the internet, pretty much that's your only shot down there, as far as I know. I know we go off at 2 a.m. Pacific, so the internet has RealAudio if you've got a computer. West of the Rockies, you're on the air.
@@ -4784,7 +4880,13 @@ I appreciate it, Art. And would you be interested in getting a fax about when sc
 How long is it?
 
 [02:59:54] Caller 189 (Gene):  
-It's about two pages. Sure. Okay, great. I'll send it to you.
+It's about two pages.
+
+[02:59:55] Art Bell:  
+Sure.
+
+[02:59:56] Caller 189 (Gene):  
+Okay, great. I'll send it to you.
 
 [02:59:58] Art Bell:  
 All right, thanks. I've got a three-page limit. Anybody sending in excess of three pages, it does not print out. So don't send me any more than three pages. My fax number, one more time for the record: area code 702-727-8499, 702-727-8499. First-time caller line, you're on the air.

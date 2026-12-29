@@ -389,13 +389,19 @@ And a little bit of bumper music. Let me know if you enjoy it or not.
 All right, Linda was a stone fox back then.
 
 [00:37:29] Caller 5:  
-You'll enjoy it. It was about 1978 for the photo, and that'd
+You'll enjoy it. It was about 1978 for the photo, and-
 
-[00:37:33] Art Bell:  
-Be just about right.
+[00:37:32] Art Bell:  
+That'd be just about right.
 
 [00:37:33] Caller 5:  
-I was doing security, so I was right on stage. I hear you. All right. Anyhow, when you get a chance, pop that photo up there. I, you know, the contrail. I'd be interested since you're kind of talking to William Thomas.
+I was doing security, so I was right on stage.
+
+[00:37:36] Art Bell:  
+I hear you. All right.
+
+[00:37:38] Caller 5:  
+Anyhow, when you get a chance, pop that photo up there. I, you know, the contrail. I'd be interested since you're kind of talking to William Thomas.
 
 [00:37:45] Art Bell:  
 All right, you got it. Thank you. I hope I'm talking to William Thomas. He was supposed to include his phone number, so I re emailed him and said, "Hey, I remember you were supposed to send me your phone number." And he didn't do that. So if he does, we may have William Thomas on tomorrow night. I know he's got a lot of very shocking new information, which is embargoed until we do that show. West of the Rockies, you're on the air. Hi.

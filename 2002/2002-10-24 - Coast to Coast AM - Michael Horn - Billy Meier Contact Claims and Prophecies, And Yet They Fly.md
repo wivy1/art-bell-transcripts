@@ -542,7 +542,13 @@ Well, don't jump around too much.
 No, I'm trying to just. I want to do this in an order that that makes sense, but I won't mind going a little bit into the book.
 
 [00:50:10] George Noory:  
-Well, let me ask you this. Yeah. Does he believe that prophecy can be altered?
+Well, let me ask you this.
+
+[00:50:12] Michael Horn:  
+Yeah.
+
+[00:50:13] George Noory:  
+Does he believe that prophecy can be altered?
 
 [00:50:17] Michael Horn:  
 Exactly. Well, that's the main point of it.
@@ -710,7 +716,19 @@ How many? 30 million?
 30 million people, and then ultimately, China is going to move into India. And now, you may remember that maybe six months ago, something was happening between India and Pakistan. Now, here is something that I picked this up before it was even going on. It was already published. It said, under certain circumstances, Pakistan will allow itself to be misled into war against India, which will be particularly dangerous in view of the fact that both nations are developing the atom bomb. Well, they've already developed it now, and indeed, just months ago, weren't they at the brink of war with each other?
 
 [01:18:09] George Noory:  
-Yes, they were testing their weapons. They're fighting over Kashmir. Exactly. It's still a mess there, to tell you. And I, quite honestly, had 9/11 not happened, as tragic as that is, there could have been some serious problems between India and Pakistan.
+Yes, they were testing their weapons.
+
+[01:18:11] Michael Horn:  
+They-
+
+[01:18:12] George Noory:  
+They're fighting over Kashmir.
+
+[01:18:14] Michael Horn:  
+Exactly.
+
+[01:18:15] George Noory:  
+It's still a mess there, to tell you. And I, quite honestly, had 9/11 not happened, as tragic as that is, there could have been some serious problems between India and Pakistan.
 
 [01:18:26] Michael Horn:  
 Well, and you just said the magic word. Now, here is a passage again. This was from '87, so make of it what you will. They're talking about the difficulties for America, and they say America is generating enormous hatred against itself in many countries. As a result, enormous catastrophes will be visited upon America that will reach heretofore barely imaginable proportions. The destruction by terrorists of the World Trade Center. The World Trade Center will only be the beginning. Yet all the apocalyptic events will be brought about not only through atomic, biological, chemical, laser, and other unbelievably deadly and destructive weapons, through cloned murdering machines, but in addition, as consequence of the irresponsible humans on Earth, as nature at the greatest depths of this maltreated world will rise up and wreak havoc, as well as bring death and hazard over the Earth. Now here's something we'd bring for Art: enormous firestorms and gigantic hurricanes will sweep over the USA and bring devastation. But this also, they then they start sweeping across other parts of the world. They have.

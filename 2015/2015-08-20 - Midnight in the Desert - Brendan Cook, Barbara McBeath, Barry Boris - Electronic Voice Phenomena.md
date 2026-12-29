@@ -350,7 +350,19 @@ All right. If somebody at home,
 It's all in your perception, though.
 
 [00:20:33] Art Bell:  
-Well, I guess. But when they say things like "drag me to hell," you know, I mean, it's hard to take that. No, that was a name of some stupid movie, but the point is, when they say something that really sounds evil, and you got to admit you've had a few of those, right?
+Well, I guess. But when they say things like "drag me to hell," you know, I mean -
+
+[00:20:40] Brendan Cook:  
+Wait, did we ever get that one?
+
+[00:20:40] Art Bell:  
+Hard to take that. No, that was a name of some stupid movie, but -
+
+[00:20:46] Brendan Cook:  
+You're right.
+
+[00:20:46] Art Bell:  
+But the point is, when they say something that really sounds evil, and you got to admit you've had a few of those, right?
 
 [00:20:53] Brendan Cook:  
 Yeah,
@@ -1447,7 +1459,13 @@ Yeah, I doubt it. I I've never I haven't ever been hurt.
 Says the woman who had a bolt thrown at her.
 
 [01:09:38] Barbara McBeath:  
-What? That was well, it was just to get my attention.
+I think -
+
+[01:09:38] Art Bell:  
+What?
+
+[01:09:39] Barbara McBeath:  
+That was - well, it was just to get my attention.
 
 [01:09:42] Art Bell:  
 A bolt of what?

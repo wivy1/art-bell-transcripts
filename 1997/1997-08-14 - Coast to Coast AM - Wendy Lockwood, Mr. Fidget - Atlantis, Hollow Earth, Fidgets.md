@@ -1055,7 +1055,7 @@ Yes, indeed, you would. Those highways are vast. Those were places.
 Well, indeed, nobody knows where a lot of cars have gone. I would say, well, see,
 
 [01:06:54] Caller 5 (Russ):  
-Artie answered my question. Thanks a lot.
+Okay, Art, she answered my question. Thanks a lot.
 
 [01:06:56] Art Bell:  
 All right, thank you. All right, Wildcard Line, you're on the air with Doctor Lockwood. Hello.
@@ -1067,16 +1067,31 @@ How are you doing, Art?
 I'm fine,
 
 [01:07:04] Caller 6:  
-Doctor Lockwood. Hello. I have a brief comment and brief question. Sure. First of all, I'm a remote sensor, and it's my personal belief that beneath the earth, we're renting out, or not we are, but another alien form is renting out a very gigantic warehouse, but a very small percentage of it to a lower life form, biological robot, and that these are the ones that do most of the work and run around, and we see their UFOs most of the time. And do you agree with that? And what order of?
+Doctor Lockwood.
+
+[01:07:05] Wendy Lockwood:  
+Hello.
+
+[01:07:05] Caller 6:  
+I have a brief comment and a brief question.
+
+[01:07:09] Wendy Lockwood:  
+Sure.
+
+[01:07:09] Caller 6:  
+First of all, I'm a remote sensor, and it's my personal belief that beneath the earth, we're renting out, or not we are, but another alien form is renting out a very gigantic warehouse, but a very small percentage of it to a lower life form, biological robot, and that these are the ones that do most of the work and run around, and we see their UFOs most of the time. And do you agree with that? And what order of?
 
 [01:07:35] Art Bell:  
-One question at a time, sir. Okay.
+One question at a time, sir.
 
-[01:07:36] Caller 6:  
-Well, that was a comment.
+[01:07:37] Caller 6:  
+Okay. Well, that was a comment.
 
 [01:07:38] Art Bell:  
 That was quite a serving.
+
+[01:07:38] Wendy Lockwood:  
+Yes, I agree with that.
 
 [01:07:39] Caller 6:  
 That was a comment.
@@ -3189,13 +3204,16 @@ Okay. Good night.
 Uh-huh. Good night. East of the Rockies, you're on the air with Mr. Fidget.
 
 [02:35:57] Caller 20:  
-Hi. Yeah. I think that this whole Fidget thing sounds really interesting, but the one thing I'm sorry about is that the confusion over whether or not Fidgets make time travel happen. Well.
+Hi. Yeah. I think that this whole Fidget thing sounds really interesting, but the one thing I'm sorry about is that the confusion over whether or not Fidgets make time travel happen.
 
-[02:36:10] Mr. Fidget:  
-Well, let me take that one. Right. All right.
+[02:36:10] Art Bell:  
+Well...
 
-[02:36:13] Caller 20:  
-Serious.
+[02:36:11] Mr. Fidget:  
+Well, let me, let me take that one, Art, if you don't mind.
+
+[02:36:12] Art Bell:  
+All right. It's yours.
 
 [02:36:14] Mr. Fidget:  
 Now, actual time travel, I don't have a clue.

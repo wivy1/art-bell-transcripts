@@ -1480,7 +1480,13 @@ So you never did that though.
 Never, never. I always did it for free or nothing, you know. But that's where they got the idea. I was on WGN, WLS. I would be doing shows. The lines would be filled. People would call up. They'd give me their birthday. I'd give them a little reading. They would come in for a bigger reading, and it was a lot of fun.
 
 [01:42:52] Art Bell:  
-I'll tell you, Joseph. I've always had a theory that runs counter to what. See, most talk show hosts will have somebody on like yourself who gives readings, and of course that lights up the phones like crazy. Oh, everybody wants a reading.
+I'll tell you, Joseph. I've always had a theory that runs counter to what. See, most talk show hosts will have somebody on like yourself who gives readings, and of course that lights up the phones like crazy.
+
+[01:43:04] Joseph DeLouise:  
+Oh.
+
+[01:43:04] Art Bell:  
+Everybody wants a reading.
 
 [01:43:06] Joseph DeLouise:  
 Tens of thousands.

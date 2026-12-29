@@ -2404,16 +2404,16 @@ That's right. The day of the rope, it was called. Yes,
 And Christ would never align with any kind of thinking like that. And it's an insult to the people who are Christians that this guy comes on and calls himself a true Christian. I think it's just really, really scariest thing out there.
 
 [02:10:56] Art Bell:  
-Everybody says they're a true Christian.
-
-[02:10:58] Caller 34 (Mike):  
-I
-
-[02:10:59] Art Bell:  
-Mean, how many people come on the air and say, "Well, you know, I'm a Christian, but I'm not a real one."
+Everybody says they're a true Christian. I mean, how many people come on the air and say, "Well, you know, I'm a Christian, but I'm not a real one."
 
 [02:11:04] Caller 34 (Mike):  
-Yeah, that's right. You're right. Yeah. And and
+Yeah, that's right. You're right.
+
+[02:11:07] Art Bell:  
+Yeah.
+
+[02:11:07] Caller 34 (Mike):  
+And and-
 
 [02:11:08] Art Bell:  
 Everybody's a constitutionalist.

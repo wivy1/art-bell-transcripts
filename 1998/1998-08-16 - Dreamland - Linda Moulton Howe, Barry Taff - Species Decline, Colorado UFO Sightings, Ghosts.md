@@ -920,7 +920,7 @@ Well, that's an excellent question, and there is a multi-faceted answer. One is 
 Oh, that's right. Almost never. Right. Very occasionally, maybe at an air show where everybody's got a camcorder focused on the- And that's about it. Otherwise, no.
 
 [01:39:59] Barry Taff:  
-And today, with more people having camcorders, you know, video cameras, you're getting more UFO activity, whatever. But also, it should be understood that this phenomena, the lights and the images displayed by this, the apparitions, for lack of a better term,
+And today, with more people having camcorders, you know, video cameras, you're getting more UFO activity, whatever. But also, it should be understood that this phenomena, the lights and the images displayed by this, the apparitions, for lack of a better term, are very-
 
 [01:40:13] Caller 1 (Eric):  
 Doctor.

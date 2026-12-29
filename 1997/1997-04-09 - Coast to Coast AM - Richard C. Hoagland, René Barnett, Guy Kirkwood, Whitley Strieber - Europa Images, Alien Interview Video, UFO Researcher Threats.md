@@ -274,7 +274,13 @@ Yes.
 Dr. Leir was apparently also invited to come and view the film along with the rest of the group.
 
 [00:17:25] René Barnett:  
-Actually, no. He just accompanied Alice Leavy. We were not expecting Dr. Leir. Oh. To be with the group.
+Actually, no. He just accompanied Alice Leavy. We were not expecting Dr. Leir
+
+[00:17:33] Art Bell:  
+Oh.
+
+[00:17:33] René Barnett:  
+to be with the group.
 
 [00:17:35] Art Bell:  
 I see.

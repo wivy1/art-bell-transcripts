@@ -327,7 +327,19 @@ Yes, obviously, they need updating. They become so rickety and archaic, their fi
 So occasionally, a man in black just like poops out and falls over, or what?
 
 [00:27:59] Caller 3 (the auditor):  
-Well, look at the description of them. As you said, you gave the physical description. They look like they were just minted out of hatched out of an egg or something. Yes. They wear old, archaic clothes. Right. They speak in stilted, archaic language. They drive old cars and so forth. They're out of date.
+Well, look at the description of them. As you said, you gave the physical description. They look like they were just minted out of hatched out of an egg or something.
+
+[00:28:08] Art Bell:  
+Yes.
+
+[00:28:09] Caller 3 (the auditor):  
+They wear old, archaic clothes.
+
+[00:28:10] Art Bell:  
+Right.
+
+[00:28:10] Caller 3 (the auditor):  
+They speak in stilted, archaic language. They drive old cars and so forth. They're out of date.
 
 [00:28:18] Art Bell:  
 So they're kind of like Commodore computers, the old Commodore 64.
@@ -1212,7 +1224,13 @@ Crop circles.
 Yes.
 
 [01:04:05] Caller 5:  
-They are intended for the time being. All they want you to do is just copy them all down. Whatever you do, make sure you get a record of these things in their entirety. Get them in the correct order that they appeared in. Yes. And store them somewhere to where you can get to them later.
+They are intended for the time being. All they want you to do is just copy them all down. Whatever you do, make sure you get a record of these things in their entirety. Get them in the correct order that they appeared in.
+
+[01:04:21] Art Bell:  
+Yes.
+
+[01:04:22] Caller 5:  
+And store them somewhere to where you can get to them later.
 
 [01:04:25] Art Bell:  
 So what you're saying is, later at some point when we have enough of them stored in sequence, they'll all make sense.
@@ -1506,7 +1524,25 @@ It may involve electric type energies, but our understanding of energy is kind o
 In other words, your time machine is a mental adjunct.
 
 [01:13:32] Caller 9:  
-It's a physical object. It is a handheld thing with moving parts interlocked into a combination that creates a frame of reference that is in excess of what we currently understand. I'm going to pop a phrase here that I've never heard anybody except me discuss, and here it is: it's CPT, cyclical process technologies. They are going to change the way people look at time because when you're standing in line, or you're in traffic, or you're on the bus, or you're downloading from your computer, circumstances are beyond your control. Yes. All people want in the world,
+It's a physical object. It is a handheld thing with moving parts interlocked into a combination that creates a frame of reference that is in excess of what we currently understand. I'm going to pop a phrase here that I've never heard anybody except me discuss, and here it is: it's CPT, cyclical process technologies. They are going to change the way people look at time because when you're standing in line, or you're in traffic, or you're on the bus,
+
+[01:14:03] Art Bell:  
+Yeah.
+
+[01:14:03] Caller 9:  
+Or you're downloading from your computer,
+
+[01:14:05] Art Bell:  
+Right.
+
+[01:14:06] Caller 9:  
+Circumstances are beyond your control.
+
+[01:14:07] Art Bell:  
+Yes.
+
+[01:14:08] Caller 9:  
+And all people want in the world is-
 
 [01:14:08] Art Bell:  
 Especially in traffic, when you're behind somebody doing about 40 in a 45 zone, you know.
@@ -2225,7 +2261,13 @@ Yes.
 And I know a bunch of truck drivers that specifically listen to like Planet Radio.
 
 [01:48:45] Art Bell:  
-All right. All right. Well, of course. All right. Do me a favor. Give me a big toot on your horn.
+All right. All right.
+
+[01:48:45] Caller 17:  
+105.
+
+[01:48:46] Art Bell:  
+Well, of course. All right. Do me a favor. Give me a big toot on your horn.
 
 [01:48:51] Caller 17:  
 All right. Here comes.
@@ -2840,7 +2882,19 @@ Well, I'm familiar with paradoxes, but I thought that under the circumstances, u
 Well, sure, of course that's true, but I mean, isn't there the possibility you could have run into yourself? That would not be good.
 
 [02:09:09] Caller 20 (Christopher):  
-Well, in 1986, that was highly unlikely. But anyway, I grabbed the paper. I grabbed a beer. I went back to my apartment. I sat down. I concentrated. I focused on trying to get back to my basics. Sure. Get back to home. Getting back to what was real.
+Well, in 1986, that was highly unlikely. But anyway, I grabbed the paper. I grabbed a beer. I went back to my apartment. I sat down. I concentrated. I focused on trying to get back to my basics.
+
+[02:09:26] Art Bell:  
+Sure.
+
+[02:09:26] Caller 20 (Christopher):  
+Get back to home.
+
+[02:09:27] Art Bell:  
+Sure.
+
+[02:09:27] Caller 20 (Christopher):  
+Getting back to what was real.
 
 [02:09:28] Art Bell:  
 You bet.

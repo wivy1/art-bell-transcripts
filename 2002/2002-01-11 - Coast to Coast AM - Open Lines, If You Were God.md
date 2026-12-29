@@ -2225,8 +2225,14 @@ Self-fertilization.
 [01:53:41] Art Bell:  
 Exactly.
 
-[01:53:42] Caller 37 (Jim):  
-Well, today a shark. The earthworm, and they have both sexes in one body. You know how much that would calm down a household? Not to have him and her fighting over stuff, and to take it one step further, I think I'd make everybody the same color. And I have no idea what color that could be-green, blue-I don't care.
+[01:53:43] Caller 37 (Jim):  
+Well,
+
+[01:53:44] Art Bell:  
+Today a shark.
+
+[01:53:44] Caller 37 (Jim):  
+You look at the earthworm, and they have both sexes in one body. You know how much that would calm down a household? Not to have him and her fighting over stuff, and to take it one step further, I think I'd make everybody the same color. And I have no idea what color that could be-green, blue-I don't care.
 
 [01:54:06] Art Bell:  
 But my wife came in. My wife came in a little while ago and said polka dots. There you go. But then you know we'd find people with differently placed polka dots, and God help somebody who would be born with dashes, right? So you know, I'm sure we'd get around to it if we still want it. But anyway, I appreciate your call.
@@ -2721,7 +2727,7 @@ Well, I like how they try and talk to you when you can't say anything when your 
 Now, now listen, I'm curious: could a person, if they were really careful, take us a mirror or something, and would it be on the outside or would it be on the inside? In other words, could they check and see if they've been so marked?
 
 [02:13:18] Caller 45:  
-Oh, it would be on the occlusal surface. If they could see through a mirror.
+Oh, it would be on the occlusal surface. If they could see through a mirror, they could -
 
 [02:13:22] Art Bell:  
 Speak English.

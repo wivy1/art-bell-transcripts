@@ -494,10 +494,10 @@ Oh, the pyramids.
 Yes. I'm going to see if you've ever seen the astronauts when they play with water in space, the way it forms into a circle.
 
 [00:52:39] Art Bell:  
-Yes. Yes.
+Yes.
 
 [00:52:41] Caller 5 (Laura):  
-If you have them play with a pyramid in space. You will find that rather than if you like hang a pin from a string and then aim it towards the water mass, it'll aim towards the center. On a pyramid, it'll aim right towards the tip, right where the eye would be on the dollar bill. And if you take one of those little gyroscopes that they have that float on magnets in midair,
+Yes. If you have them play with a pyramid in space. You will find that rather than if you like hang a pin from a string and then aim it towards the water mass, it'll aim towards the center. On a pyramid, it'll aim right towards the tip, right where the eye would be on the dollar bill. And if you take one of those little gyroscopes that they have that float on magnets in midair,
 
 [00:53:04] Art Bell:  
 Right,
@@ -839,7 +839,13 @@ Art.
 Yes.
 
 [01:13:56] Caller 10:  
-Hi. Hi. I'm calling from Catalina, Arizona.
+Hi.
+
+[01:13:57] Art Bell:  
+Hi.
+
+[01:13:57] Caller 10:  
+I'm calling from Catalina, Arizona.
 
 [01:13:59] Art Bell:  
 Catalina, Arizona.
@@ -1211,10 +1217,22 @@ I didn't send you most expensive, but I sent you rare and fine ones.
 You didn't send me the best fidget.
 
 [01:26:33] Caller 12 (Mr. Fidget):  
-Well, now it's a matter of opinion until you see them. Well, I mean,
+Well, now it's a matter of opinion.
+
+[01:26:36] Art Bell:  
+Now,
+
+[01:26:36] Caller 12 (Mr. Fidget):  
+Wait till you see them.
 
 [01:26:37] Art Bell:  
-I'm going to take the fanciest model that you sent, and I'm going to try to go some time. In other words, I'm going to try to move in time.
+Well,
+
+[01:26:37] Caller 12 (Mr. Fidget):  
+I mean, one guy's best fidget,
+
+[01:26:38] Art Bell:  
+All right, I'm going to take the fanciest model that you sent, and I'm going to try to go some time. In other words, I'm going to try to move in time.
 
 [01:26:47] Caller 12 (Mr. Fidget):  
 Okay.
@@ -1868,10 +1886,10 @@ Yes.
 He had a very interesting man on there. He interviewed. You're familiar with Judicial Watch?
 
 [02:17:22] Art Bell:  
-I've heard of it. Yes.
+I've heard of it. Yes. Uh-huh.
 
 [02:17:23] Caller 18 (Rick):  
-Huh. Yeah. Well, he had Larry Klayman on there.
+Yeah. Well, he had Larry Klayman on there.
 
 [02:17:25] Art Bell:  
 And what did Larry Klayman say?
@@ -1943,10 +1961,10 @@ Oh.
 I believe August 30th. I'll be in Anchorage.
 
 [02:19:40] Caller 19 (Ice Man):  
-All right. Yeah.
+All right. Yeah. Hey,
 
 [02:19:42] Art Bell:  
-Hey. And I'm not going to say where I'm staying, but I am going to do an interview on KENI in Anchorage while I'm there.
+And I'm not going to say where I'm staying, but I am going to do an interview on KENI in Anchorage while I'm there.
 
 [02:19:48] Caller 19 (Ice Man):  
 You're kidding.
@@ -3233,10 +3251,16 @@ Oh, okay. Let's see. The Quickening that my kid was looking for that at Barnes a
 Yeah, it's really gone nuts.
 
 [03:00:30] Caller 27 (John):  
-And they still didn't have it, so I finally said, "All right, I'll loan you my autographed copy, but I better get that back."
+And they still didn't have it, so I finally said, "All right, I'll loan you my autographed copy, but I better get that back." You know.
 
-[03:00:35] Art Bell:  
-You know. Well, I may, you know, hold on to that. Be safe with that because that's a valuable commodity. I may autograph a few more, like I did last year at Christmas, and that'll be it.
+[03:00:37] Art Bell:  
+Well,
+
+[03:00:37] Caller 27 (John):  
+So,
+
+[03:00:38] Art Bell:  
+I may, you know, hold on to that. Be safe with that because that's a valuable commodity. I may autograph a few more, like I did last year at Christmas, and that'll be it.
 
 [03:00:46] Caller 27 (John):  
 Yeah. Well, if you see me on the ship, I'm going to ask you whether you'd say sign this book. It means my kid lost my original.

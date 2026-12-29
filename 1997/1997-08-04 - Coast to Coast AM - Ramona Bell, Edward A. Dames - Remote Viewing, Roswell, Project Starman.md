@@ -2420,7 +2420,13 @@ Right.
 Think of them as a resettlement colony, coming back to an ancestral homeland. Either coming back from the past or back in the future. It doesn't matter at this juncture.
 
 [03:04:04] Caller 16 (Kathy):  
-Okay, and they are upset with the way we are treating their home. That's correct. If they are that advanced, why don't they step in and help us?
+Okay, and they are upset with the way we are treating their home.
+
+[03:04:08] Ed Dames:  
+That's correct.
+
+[03:04:09] Caller 16 (Kathy):  
+If they are that advanced, why don't they step in and help us?
 
 [03:04:14] Ed Dames:  
 Because we share a common destiny, and we're participating. We have to participate on our own in a destiny, and also there's some other operational factors. One is there are not that many of them, perhaps 20,000.

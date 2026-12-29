@@ -1009,10 +1009,16 @@ Yes, I do believe that. Of course, I can't prove a negative. I can't prove that 
 Garrett in Tennessee on the Wildcard Line. You're on with Nick Pope.
 
 [02:21:42] Caller 6 (Garrett):  
-Yes, sir. First of all, Nick, let me say that I admire your loyalty to your organization. Honestly, I think it's fantastic. I got a question for you about any knowledge you may have in regards to your work with space agencies and what's going on in our solar system currently. Not to elaborate too much. I think we all kind of know the recent findings and it continues to unfold daily. Any light you can shed on that?
+Yes, sir. First of all, Nick, let me say that I admire your loyalty to your organization. Honestly, I think it's fantastic. I got a question for you about any knowledge you may have in regards to your work with space agencies and what's going on in our solar system currently. Not to elaborate too much. I think we all kind of know the recent findings and it continues to unfold daily. Any light you can shed on that by any chance?
 
 [02:22:06] Art Bell:  
-With respect, background. Caller, with respect to what specifically?
+With respect, caller-
+
+[02:22:07] Caller 6 (Garrett):  
+I apologize for the train in the background.
+
+[02:22:08] Art Bell:  
+Caller, with respect to what specifically?
 
 [02:22:12] Caller 6 (Garrett):  
 Well, with respect to this Planet X issue, with respect to the solar system experiencing global warming as a whole, in respect to, you know-

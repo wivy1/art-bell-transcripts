@@ -303,7 +303,13 @@ You have?
 Yes, I have. Yes, I have. I've lived in Bloomfield, Indiana, all my life.
 
 [00:26:03] Art Bell:  
-Aw, be darned! I didn't think people in Indiana had accents like yours. You sound more like you're from, like Tennessee, perhaps, or you know, somewhere in the South.
+Well, I'll be darned!
+
+[00:26:05] Caller 5:  
+Yep.
+
+[00:26:05] Art Bell:  
+I didn't think people in Indiana had accents like yours. You sound more like you're from, like Tennessee, perhaps, or you know, somewhere in the South.
 
 [00:26:15] Caller 5:  
 No, I go to the south a lot, but.

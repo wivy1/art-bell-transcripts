@@ -1223,7 +1223,13 @@ Well, first of all, it does sort of leave out in the cold all the Jewish abducte
 Well, they could say omens has be gone or something, but it just doesn't seem to work. Is it your experience?
 
 [01:58:48] David M. Jacobs:  
-It is my experience that it has never worked enough without trying. You know, I've worked with several people who are ministers. I'm working right now with a woman who is a member of a nuns order, and that's all they do is pray. I mean, they're heavily into praying. Oh yes, and obviously, and they are just abducted as many times as anybody else. Now, the problem here is this: most people don't know when experiences have happened to them, and what happens is is they might remember something. They'll see beings in the room, and they'll get up and they'll yell something out, which might be religious in nature or some sort of incantation that they decided they were going to say if they saw these beings. And sure enough, the beings leave, and they've stopped the abduction. But what they don't realize is that the abduction has already occurred, and they're waking up or remembering just the last few seconds.
+It is my experience that it has never worked enough without trying. You know, I've worked with several people who are ministers. I'm working right now with a woman who is a member of a nuns order, and that's all they do is pray. I mean, they're heavily into praying.
+
+[01:59:04] Art Bell:  
+Oh yes.
+
+[01:59:04] David M. Jacobs:  
+And obviously, and they are just abducted as many times as anybody else. Now, the problem here is this: most people don't know when experiences have happened to them, and what happens is is they might remember something. They'll see beings in the room, and they'll get up and they'll yell something out, which might be religious in nature or some sort of incantation that they decided they were going to say if they saw these beings. And sure enough, the beings leave, and they've stopped the abduction. But what they don't realize is that the abduction has already occurred, and they're waking up or remembering just the last few seconds.
 
 [01:59:38] Art Bell:  
 Oh my! So it's already over.

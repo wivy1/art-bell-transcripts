@@ -854,10 +854,16 @@ I had a question for Ralph. I was listening to a couple of his, I guess, his the
 Well, it's I didn't say the protector of the earth. If you remember during the crucifixion when Jesus was just about to command his spirit into the hands of his father, the only two that were left was his mother and Saint John, who was the youngest apostle, but one of Jesus' favorites, and Jesus looked down and he said to his mother, "Mother, behold your son." And he said, "Son, behold your mother." I don't believe that Jesus was saying, "You know, hey, listen, you guys, I want you to look after my mother." I think they would have automatically done that. I think what Jesus basically was giving us is that he was giving his mother to us, and he was giving us to his mother because he loves us, and he knew that he was leaving. And at that point, when he rose from the dead, he was now going to judge us. So, in God's mercy, instead of leaving us out here hanging in the breeze, He appoints Jesus as our judge, but at the same time, he gives us his mother as the mother of mercy, so Jesus can work through her to give us the graces that we deserve when we do good, kind acts for one another. I hope that helps you.
 
 [01:31:48] Caller 4 (Tmac):  
-Okay, yeah, because I was just I asked this more of a from like an educational point of view, since I'm not too familiar with like Catholic you know what I look at this.
+Okay, yeah, because I was just I asked this more of a from like an educational point of view, since I'm not too familiar with like Catholic, you know, theology and stuff.
 
-[01:32:00] Ralph Sarchie:  
-I'm sorry, I look at it this way. Do you love your mother? Do you love your mother?
+[01:31:57] Ralph Sarchie:  
+You know what? I look, I look at it this- I'm sorry, I look at it this way. Do you love your mother?
+
+[01:32:04] Caller 4 (Tmac):  
+Mm-hmm.
+
+[01:32:05] Ralph Sarchie:  
+Do you love your mother?
 
 [01:32:07] Caller 4 (Tmac):  
 Yes, I do.

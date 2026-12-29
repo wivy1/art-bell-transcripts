@@ -1268,7 +1268,13 @@ Do you? What would you think the number one reason would be? I'll tell you what.
 Okay. All right. Yeah. You give it to me.
 
 [01:21:44] Art Bell:  
-You not going to give it to you. I want the answer from you. We're going to hold it here at the top of the hour, and I'm going to let you think about it. All right. All right. Good. You'll come up with an answer. Why don't people? The number one reason people don't like psychics.
+No, I'm not going to give it to you. I want the answer from you. We're going to hold it here at the top of the hour, and I'm going to let you think about it. All right?
+
+[01:21:51] Sean David Morton:  
+All right.
+
+[01:21:52] Art Bell:  
+All right. Good. You'll come up with an answer. Why don't people? The number one reason people don't like psychics.
 
 [01:22:43] Art Bell:  
 Once again, Sean David Morton. Sean, welcome back.

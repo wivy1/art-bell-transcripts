@@ -317,10 +317,10 @@ Little round lead pellets. There's no doubt about it. However, I am not a biblic
 You've run for high office a couple times, Peter, so you can imagine a choice where you might be told things that you didn't or couldn't or wouldn't believe are true, but are so terrible that you know truth was late. When we come back, I want to give you the John Lear test about whether or not you'd release the information. So hold tight, Peter. We're at the top of the hour, and when we come back, we'll give that a shot. All right?
 
 [00:42:13] Peter Davenport:  
-All right. I look forward to it. Yeah.
+All right. I look forward to it.
 
-[00:42:15] Art Bell:  
-Oh, good. He did not originally hear this, so this will be coming to him out of the cold, and it's my little surprise for Peter. But I thought that the test, the questions, the information John Lear had to give-it's only about 10 minutes long-are so profound that Peter should put himself in the position of an elected leader. That's it, Peter. You've been elected, votes been cast, you're in office, and you're about to be told the truth, and it'll be your decision about whether to tell the American people or not.
+[00:42:14] Art Bell:  
+Yeah. Oh, good. He did not originally hear this, so this will be coming to him out of the cold, and it's my little surprise for Peter. But I thought that the test, the questions, the information John Lear had to give-it's only about 10 minutes long-are so profound that Peter should put himself in the position of an elected leader. That's it, Peter. You've been elected, votes been cast, you're in office, and you're about to be told the truth, and it'll be your decision about whether to tell the American people or not.
 
 [00:43:33] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell,

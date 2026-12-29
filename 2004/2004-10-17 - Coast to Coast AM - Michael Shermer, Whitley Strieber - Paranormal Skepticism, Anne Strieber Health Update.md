@@ -2662,13 +2662,13 @@ And then exposure to a lot of fraud and nonsense that I personally experienced. 
 Was there any moment when you had an epiphany and you just said suddenly, my God, I'm a skeptic?
 
 [02:47:19] Michael Shermer:  
-Really, more, my God, I'm a scientist, or I'm, I want to take a scientific perspective. And it wasn't a moment; it was a lot of moments. Really, in graduate school, I was taking a course on evolutionary theory that met Tuesday nights from seven to ten, and then the class adjourned after that and went to the local bar, where we sat and had adult beverages and talked about you know the Big Bang and God and religion and so
+Really, more, my God, I'm a scientist, or I'm, I want to take a scientific perspective. And it wasn't a moment; it was a lot of moments. Really, in graduate school, I was taking a course on evolutionary theory that met Tuesday nights from seven to ten, and then the class adjourned after that and went to the local bar, where we sat and had adult beverages and talked about you know the Big Bang and God and religion and evolution and the meaning of life.
 
 [02:47:47] Art Bell:  
-That's where you figured it out.
+So that's where you figured it out. Okay.
 
 [02:47:49] Michael Shermer:  
-Okay, that's where it happens. Only over a six-month period.
+That's where it happens, only over a six-month period, I would say.
 
 [02:47:52] Caller 21:  
 And also, I'd like to ask another question concerning intuition. You keep talking about psychics and mediums and that type of thing.

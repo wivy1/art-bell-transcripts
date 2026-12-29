@@ -11,7 +11,13 @@ He's intriguing. He's captivating, and he can stay up really late. It's Coast to
 From the high desert and the great American Southwest, I bid you all good evening or good morning wherever you may be across this great land. From the Tahitian and Hawaiian island chains out west, eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north all the way to the pole. By the way, while we're on the subject of north to the pole, I had a communication from somebody at NASA Ames who would like to come on the show and talk about an expedition that's going to the pole to look for a meteorite. A late communication today, and that's something we probably will do next week if we can fit it in. Worldwide on the internet, this is Coast to Coast AM. I'm Art Bell, and this shall be an interesting evening, and I'll tell you why. Number one, in the next hour, let me just read you the facts I received that generated the appearance of Mark Macy, who's going to be on next hour. Says: Mr. Bell, I've noticed you haven't had many programs about life after death lately. I don't know about that. He says, and I recall you mentioning several months back when speaking with your Denver chat club coordinator that you might be interested in having Mark Macy of INIT, the International Network for Instrumental Transcommunication, on your program. He publishes a newsletter called Contact three times a year about the interactions he and his international group have with souls on the other side. That's contact with souls on the other side, working to establish a solid link between this world and that. They believe that this is part of the coming age we will be experiencing in the new millennium. They currently archive contact via, get this, folks, phone, fax, television, radio, as well as computer files that mysteriously appear on computer disks. These contacts may include typed words, images, or even spoken conversation, and are quite sophisticated. Please note that Mark did not in any way put me up to this. He's a busy person, but I do subscribe to his newsletter, and I would hope his cause and your program could benefit from him from having him on your program. Thank you. Blah blah blah. And is somebody named Kara sent this? And so I called Mark Macy, and sure enough, it's interesting. He really does get communication from the other side, and you'll hear some of that communication tonight. So that should be rather interesting. Coming up next hour, breaking news with Peter Davenport coming up shortly. There has once again been something that has appeared in our sky. All right, now from the UFO Reporting Center in Seattle, Washington, we've got a rather spectacular report, and I got a call, I think, about four minutes before airtime from Peter Davenport. And here is Peter Davenport. Peter, hi. What's going on?
 
 [00:03:27] Peter Davenport:  
-Good evening, Art, and thanks for having me on tonight. Sure. We have a rather interesting report, and I would like to emphasize that it's unconfirmed at this point. And I think part of the reason I'm so anxious to share this with your listeners tonight is we would like more information on this one. If there's anyone within earshot of us tonight who may have seen this event. It happened just about 45 minutes ago, out east of Los Angeles, and I think our rapid response to this one, Art, may have us ahead of the black helicopters and the men in black in this instance.
+Good evening, Art, and thanks for having me on tonight.
+
+[00:03:30] Art Bell:  
+Sure.
+
+[00:03:31] Peter Davenport:  
+We have a rather interesting report, and I would like to emphasize that it's unconfirmed at this point. And I think part of the reason I'm so anxious to share this with your listeners tonight is we would like more information on this one. If there's anyone within earshot of us tonight who may have seen this event. It happened just about 45 minutes ago, out east of Los Angeles, and I think our rapid response to this one, Art, may have us ahead of the black helicopters and the men in black in this instance.
 
 [00:04:01] Art Bell:  
 But I tell you, let me tell you before you say it. Let me tell you a really interesting story. Earlier today, I had Newsweek magazine here. You know, they're here to do a story, and you know where I live here in Burbank. Yep. About three quarters of the way through the interview, all of a sudden I hear whop, whop, whop, whop, whop, whop, whop outside. I said, "Quick!" And we ran outside. Then the Newsweek fellow, actually the LA Editor chief in L.A. ran outside with me on my front lawn, what I call my front desert, I guess. And here's this gigantic black helicopter, probably no more than about 200 feet in the air, screaming toward Area 51 right across me. He said, "You know, I never would have believed it unless I'd seen it."
@@ -602,7 +608,13 @@ Yes, sir. We set a record last week at 97 on last Wednesday.
 97 degrees with roughly what percentage of humidity?
 
 [00:43:18] Caller 9 (Bob):  
-Roughly, it feels like 150%. So much water around us, but it's upper eighties, the low nineties. Wow! Unbearable sweltering heat.
+Roughly, it feels like 150%. So much water around us, but it's upper eighties, the low nineties.
+
+[00:43:27] Art Bell:  
+Wow!
+
+[00:43:28] Caller 9 (Bob):  
+Unbearable sweltering heat.
 
 [00:43:30] Art Bell:  
 That's what I've been hearing. So I guess you depend on air conditioning, and if the power down there were to fail, it would be some rough days.
@@ -815,7 +827,13 @@ It contained three pieces of very personal information that George Meek, only he
 Mm-hmm.
 
 [01:02:23] Mark Macy:  
-So this is sort of evidence we're getting that really verifies the legitimacy of our work. It we're getting, for example, I get telephone calls from spirits, and phone calls being across a public line are subject to question. You know, so occasionally we'll get confirmation in Europe shortly after a phone call is received here. People will receive files in their computer which is hooked up to nothing except the power outlet in the wall. They'll get these files in the computer saying I we here wish to confirm our contact to colleague Macy in the States. European? No, no, that's the kind of confirmation we're getting nowadays.
+So this is sort of evidence we're getting that really verifies the legitimacy of our work. It we're getting, for example, I get telephone calls from spirits, and phone calls being across a public line are subject to question. You know, so occasionally we'll get confirmation in Europe shortly after a phone call is received here. People will receive files in their computer which is hooked up to nothing except the power outlet in the wall. They'll get these files in the computer saying I- we herewith confirm our contact to colleague Macy in the States.
+
+[01:03:00] Art Bell:  
+You're kidding.
+
+[01:03:00] Mark Macy:  
+So- no, no, that's the kind of confirmation we're getting nowadays.
 
 [01:03:05] Art Bell:  
 And this comes in Europe.
@@ -1142,7 +1160,13 @@ Boy, you know, I sounded like he was talking about 500 kilohertz. That's what I 
 Yeah, let me after next break. Can I do that? I'll have to go downstairs.
 
 [01:31:49] Art Bell:  
-Yeah, no, absolutely. Got that? Absolutely. Can you now though repeat the substance of this?
+Yeah, no, absolutely.
+
+[01:31:50] Mark Macy:  
+Grab that.
+
+[01:31:50] Art Bell:  
+Absolutely. Can you now though repeat the substance of it?
 
 [01:31:55] Mark Macy:  
 Yes, he said basically for me to purchase a VLF converter, a very low frequency converter. It's a little box that I found that you attach. He said you attach the VLF converter to an appropriate antenna. You have to find out what kind of antenna that is.
@@ -1484,10 +1508,16 @@ Okay, here it goes.
 I'll get it good and close.
 
 [02:02:36] Mark Macy:  
-Yeah. All the details. Yeah. Oh. So that was in German. Oh. To speak German is pretty hard to understand. Oh.
+Yeah. All the details. Yeah. Oh. So that was in German.
+
+[02:02:41] Art Bell:  
+Oh!
+
+[02:02:42] Mark Macy:  
+Unless you speak German, it's pretty hard to understand.
 
 [02:02:43] Art Bell:  
-Yeah. But it was pretty weird.
+Oh, yeah. But it was pretty weird.
 
 [02:02:45] Mark Macy:  
 Yeah. This Keyserling, he's got a spirit group developing around Fritz Malkhoff's work, and they have not quite mastered to the point where the voices come through really clearly yet. Oh.
@@ -2240,7 +2270,22 @@ This is Alan calling from Las Vegas.
 Yes, sir.
 
 [03:19:18] Caller 15 (Alan):  
-And Mark, I had a question. I'm very interested in your topic, and I'm wondering, do your contacts from the other side come in a controlled setting or in a prescribed time, or is it random calls? Good point. Good question. And I was wondering if is it possible? Did you ever do any shows where some of our audience, like myself and others, could come and hear a live demonstration or session? I don't know what you call it, so that we could see and hear a presentation. Presentation, possibly, whether it's paid or free, whatever an attendance somewhere. I don't know. Have you ever done that, Mark?
+And Mark, I had a question. I'm very interested in your topic, and I'm wondering, do your contacts from the other side come in a controlled setting or in a prescribed time, or is it random calls?
+
+[03:19:33] Art Bell:  
+Good point. Good question.
+
+[03:19:34] Caller 15 (Alan):  
+And I was wondering if is it possible? Did you ever do any shows where some of our audience, like myself and others, could come and hear a live demonstration or session? I don't know what you call it, so that we could see and hear-
+
+[03:19:46] Art Bell:  
+A presentation, in other words.
+
+[03:19:47] Caller 15 (Alan):  
+Presentation, possibly, whether it's paid or free, whatever an attendance somewhere?
+
+[03:19:53] Art Bell:  
+I don't know. Have you ever done that, Mark?
 
 [03:19:56] Art Bell:  
 Hello, Mark. Oh, you know, now this is the third night in a row for this. I've obviously lost Mark, so I'm going to put that call on hold. I can't believe I just have no idea what's going on with these phone systems. I'm telling you right now. You listen to me very carefully when I tell you that I have a system that locks callers in. And how many times now have I? In three nights in a row, I have lost my guest. That really, really ticks me off. Something is going on, and it's nothing wrong with this equipment. Nothing at all. All right, we'll get Mark back and resume in a moment. Okay, I've got Mark back, and I'm look. I want to explain to my audience a little something. I have what's called, and the board operators out there listening to my program will know what I'm talking about. Many of them. I have what's called a Gentner phone system, made by a company called Gentner. And you get a guest on one line, and you lock them in by hitting a VIP button. And no matter what you do, no matter what you do, unless you take that VIP off, there is that line is locked, and there is no way on God's green earth that you can lose that line. However, over the last three nights, I have lost my guest at least once per night. Each night, something is going on. Mark, welcome back.
@@ -2369,7 +2414,7 @@ All right, Wildcard Line, you're on the air with Mark Macy. Hi.
 Art and Mark, I was going to ask you, Mark, how do you screen for your when you get your calls? How do you determine if they're deceivers or not? And I'll wait for the response.
 
 [03:28:12] Art Bell:  
-All right, good question. How? Yeah, it really is a good question.
+All right, good question. How- yeah, it really is a good question. How-
 
 [03:28:15] Mark Macy:  
 That is an excellent question. First of all, over time you develop a certain mental rapport with these people, and you can kind of tell that it's them. But that's really not enough. I mean, it takes some sort of verification to be certain. You, it's good to have a have collab, have colleagues in other countries or in other receiving stations who can get independent verification that your call was legitimate. For example, after they call me, they often contact the folks in Luxembourg through computer, and they say, basically, we here with confirm the telephone contact made with Macy yesterday, something like that.
@@ -2675,7 +2720,13 @@ Yeah, listening to you on the powerhouse KOMO 1000.
 It is one, isn't it?
 
 [03:57:04] Caller 22 (Jeff):  
-Oh, it is. I'm in Central Saskatchewan right now. I'm picking them up clear as a bell. Wow, they can definitely carry on. Just wanted to mention a couple things there. You had the caller there earlier about the Saskatchewan dinosaur findings.
+Oh, it is. I'm in Central Saskatchewan right now. I'm picking them up clear as a bell.
+
+[03:57:10] Art Bell:  
+Wow!
+
+[03:57:10] Caller 22 (Jeff):  
+They can definitely carry on. Just wanted to mention a couple things there. You had the caller there earlier about the Saskatchewan dinosaur findings.
 
 [03:57:18] Art Bell:  
 Oh yes.
@@ -3515,13 +3566,31 @@ Whoa! That's pretty cool, actually. Well, I know about that. Are you familiar wi
 Well, what a HARM missile does is, if you let it loose, it seeks out and destroys the source of the threat. Wouldn't be good. We'd have to get you off the psychic phone. We'd have to get you for it. We'd get Mark Macy on here, and you'd hear Art Bell warbling through at some very slow baud rate.
 
 [04:34:12] Caller 34 (Rob):  
-You know, Art, you always have such serious stuff on. Yeah. I tell you something funny. I heard that reminded me of you.
+You know, Art, you always have such serious stuff on.
+
+[04:34:14] Art Bell:  
+Yeah.
+
+[04:34:15] Caller 34 (Rob):  
+Can I tell you something funny I heard that reminded me of you?
 
 [04:34:17] Art Bell:  
 Sure.
 
 [04:34:18] Caller 34 (Rob):  
-I was watching Jeopardy, and there was this one contestant named Mel. Mel. Mel. Okay. And Mel was not doing real well. And they got to the end of the first round. Mel started doing a little better. And they got to the end of the first round, and Alex is saying, "Well, Bob has two hundred, and Bill has three hundred, and Mel's out of the hole."
+I was watching Jeopardy, and there was this one contestant named Mel.
+
+[04:34:22] Art Bell:  
+Mel?
+
+[04:34:23] Caller 34 (Rob):  
+Mel.
+
+[04:34:23] Art Bell:  
+Okay.
+
+[04:34:24] Caller 34 (Rob):  
+And Mel was not doing real well. And they got to the end of the first round. Mel started doing a little better. And they got to the end of the first round, and Alex is saying, "Well, Bob has two hundred, and Bill has three hundred, and Mel's out of the hole."
 
 [04:34:37] Art Bell:  
 You're kidding!

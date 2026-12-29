@@ -386,7 +386,19 @@ Yes.
 Now let's say everything went south and we got ourselves into another conflict and we got past the point of lobbing these cruise missiles in, which is what we do when we want to punish him lately, and we had to actually have troops on the field and we had troops on our side, half a million troops on the other side, a half a million. You've got a battlefield situation. Tension is building. Would HAARP conceivably? Could it be conceivably used to direct a very, very high energy reflection from the ionosphere to a rather specific point on Earth? And what I'm asking is whether a battlefield force could be disabled or confused or made ineffective at a great distance.
 
 [00:53:08] Nicholas J. Begich:  
-You know, it's interesting. Is one of the things that we found in the patent cluster surrounding this project in terms of focusing the energy, which is really important, because for that to work, you really have to focus and maintain the integrity of that focus. Correct, of course, through huge distances. Yes. And what they had is three patents surrounding the idea of transferring. Look, first of all, converting electrical energy to radio frequency, running it through this array, bouncing it off of a large reflector in space, and then coming back to Earth so that it could be reconfigured back into electrical energy and introduced to the power grid.
+You know, it's interesting. Is one of the things that we found in the patent cluster surrounding this project in terms of focusing the energy, which is really important, because for that to work, you really have to focus and maintain the integrity of that focus.
+
+[00:53:20] Art Bell:  
+Correct, of course.
+
+[00:53:21] Nicholas J. Begich:  
+Through huge distances.
+
+[00:53:22] Art Bell:  
+Yes.
+
+[00:53:23] Nicholas J. Begich:  
+And what they had is three patents surrounding the idea of transferring. Look, first of all, converting electrical energy to radio frequency, running it through this array, bouncing it off of a large reflector in space, and then coming back to Earth so that it could be reconfigured back into electrical energy and introduced to the power grid.
 
 [00:53:45] Art Bell:  
 Right.
@@ -888,7 +900,13 @@ Yeah, I have two couple of questions for Doctor Begich, but Doctor Begich. And I
 Good question.
 
 [01:49:58] Caller 4 (John):  
-Number two, in the beginning of the program, I heard you mention briefly the ability to cause earthquakes and start volcanoes. I'd like for you to speak on that for a minute, if you could. Sure. Number three, when HAARP powers up and they aim their RF waves at the ionosphere. Now, when they punch a hole in the ionosphere, it would be like punching a hole in a bubble. Could the bubble burst? I'll hang up and listen to your answer off the air.
+Number two, in the beginning of the program, I heard you mention briefly the ability to cause earthquakes and start volcanoes. I'd like for you to speak on that for a minute, if you could.
+
+[01:50:11] Nicholas J. Begich:  
+Sure.
+
+[01:50:11] Caller 4 (John):  
+And number three, when HAARP powers up and they aim their RF waves at the ionosphere. Now, when they punch a hole in the ionosphere, it would be like punching a hole in a bubble. Could the bubble burst? I'll hang up and listen to your answer off the air.
 
 [01:50:34] Art Bell:  
 All right, thank you very much. All right, let's take them in order. When will HAARP be fully operational?
@@ -981,7 +999,13 @@ Well, there's you have HIPAS, which is operated just outside of Fairbanks, and I
 Oh, wonderful!
 
 [01:56:31] Nicholas J. Begich:  
-So it is operating. It has been there actually before HAARP. In fact, HIPAS used to operate in Colorado, and it created too much interference and problems there, so they moved it to our neighborhood. Yes. Well, here we have it.
+So it is operating. It has been there actually before HAARP. In fact, HIPAS used to operate in Colorado, and it created too much interference and problems there, so they moved it to our neighborhood.
+
+[01:56:44] Caller 6:  
+Yes. Well,
+
+[01:56:45] Nicholas J. Begich:  
+And here we have it.
 
 [01:56:47] Art Bell:  
 So the next time your ice fog up there starts glowing blue, give us a call. All right, thank you very much. First-time caller line, top of the morning. You're on the air with Art Bell and Doctor Nick Begich. Now, Bert from Evansville, Indiana. Hi, Bert.

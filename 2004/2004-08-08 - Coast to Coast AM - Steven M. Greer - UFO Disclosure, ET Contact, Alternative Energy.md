@@ -581,13 +581,31 @@ Yeah.
 And once it's happened to you, you know, we were talking about that. Once you've seen something like this, your life it really can never be the same, can it?
 
 [00:28:18] Caller 6:  
-Yeah, yeah. It's it. You those who haven't experienced don't understand it, and I've tried to tell people, and they kind of wonder. But they never.
+Yeah, yeah. It's it. You those who haven't experienced don't understand it, and I've tried to tell people, and they kind of wonder. But, you know...
 
-[00:28:29] Art Bell:  
-They can't fully understand it. No, they'll never understand it. No. But then once you've seen it, it's all over. Your life has changed, and that's what I tried to impart. And I didn't do it nearly so well as you're doing it for me.
+[00:28:28] Art Bell:  
+They never, they can't fully understand it.
+
+[00:28:31] Caller 6:  
+No.
+
+[00:28:31] Art Bell:  
+They'll never understand it.
+
+[00:28:32] Caller 6:  
+No.
+
+[00:28:33] Art Bell:  
+But then once you've seen it, it's all over. Your life has changed.
+
+[00:28:37] Caller 6:  
+Yeah.
+
+[00:28:37] Art Bell:  
+And that's what I tried to impart. And I didn't do it nearly so well as you're doing it for me. Thank you.
 
 [00:28:42] Caller 6:  
-Thank you. It's a different matter, but I can continue for just a bit here. But they flew to the north, and they it was like they up and just took off, and it took about five seconds for them to go to the horizon, and they were about the size of if you fully extend your arm up into the sky, they would have been about the size of your hand.
+It's a different matter, but I can continue for just a bit here. But they flew to the north, and they it was like they up and just took off, and it took about five seconds for them to go to the horizon, and they were about the size of if you fully extend your arm up into the sky, they would have been about the size of your hand.
 
 [00:29:11] Art Bell:  
 That's pretty big.
@@ -743,7 +761,7 @@ Definitely. Especially the guest you're going to have on later, the recording he
 Yes, sir.
 
 [00:34:14] Caller 8 (Matt):  
-That just gives him ammo. Really. The government isn't thinking of that. Maybe it's giving him ammo now. Fancy.
+That just gives him ammo. Really. The government isn't thinking of that. Maybe it's giving him ammo now, saying, "See?"
 
 [00:34:21] Art Bell:  
 Maybe. We'll find out how he reacts to it shortly. All right. Thanks.
@@ -1322,7 +1340,13 @@ Well, perhaps, but except I'm he was doing this in a very clandestine way. I am 
 True enough.
 
 [01:11:12] Steven M. Greer:  
-And the other thing to remember is that we're much more sophisticated now than we were back in the mid '90s when this happened, and we have enormous support within some of the groups that are running these covert projects who want to see this happen. And I don't lose any sleep; I don't lose one minute of sleep over this. And none of the military witnesses working with me should. Now, it's not to say it's risk-free. You know, one of the things I say to people is that my God, you know, when I leave here to go back to my hotel here at Mount Shasta, I could be hit by a Mack truck go out of control coming down the mountain and be killed. There are risks with everything we do, but you also have to look at the benefits. You know, if we're being visited by intelligent life out there, and if there are covert programs that are sitting on technologies that could give us an entirely sustainable, long-term civilization without the need for damaging the environment, without the need for 80% of the world's population living in abject poverty, is it not worth some risk? Well, it is. Now, I mean, you know, I know I hate to sound clinical about this, like a doctor talking about the risk-benefit ratios, but in reality, that's what it really comes down to, isn't it? And if we're not willing to step up the plate on something on this important, then we're really not worth breathing the free air of Earth.
+And the other thing to remember is that we're much more sophisticated now than we were back in the mid '90s when this happened, and we have enormous support within some of the groups that are running these covert projects who want to see this happen. And I don't lose any sleep; I don't lose one minute of sleep over this. And none of the military witnesses working with me should. Now, it's not to say it's risk-free. You know, one of the things I say to people is that my God, you know, when I leave here to go back to my hotel here at Mount Shasta, I could be hit by a Mack truck go out of control coming down the mountain and be killed. There are risks with everything we do, but you also have to look at the benefits. You know, if we're being visited by intelligent life out there, and if there are covert programs that are sitting on technologies that could give us an entirely sustainable, long-term civilization without the need for damaging the environment, without the need for 80% of the world's population living in abject poverty, is it not worth some risk? Well, it is.
+
+[01:12:13] Art Bell:  
+Yeah.
+
+[01:12:13] Steven M. Greer:  
+Now, I mean, you know, I know I hate to sound clinical about this, like a doctor talking about the risk-benefit ratios, but in reality, that's what it really comes down to, isn't it? And if we're not willing to step up the plate on something on this important, then we're really not worth breathing the free air of Earth.
 
 [01:12:31] Art Bell:  
 I'm with you. I'm certainly with you.

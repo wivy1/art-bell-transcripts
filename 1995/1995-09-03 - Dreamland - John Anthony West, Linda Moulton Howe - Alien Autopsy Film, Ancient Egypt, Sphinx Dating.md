@@ -479,10 +479,22 @@ No, wait, hold on. One, if it's the first or the second Caesar, we're talking ab
 No, maybe it was the pharaoh then.
 
 [00:55:29] John Anthony West:  
-Yeah, but they're not. It's an interesting point, actually, because the pharaoh after death, his soul goes, the exact language is: his soul becomes a star and travels across the sky in the company of Ra, who's basically the sun in his boat of millions of years. Now, if you take this literally that he went up there in a spaceship, you can do it that way. But you see that the hieroglyphs themselves translation is rather difficult. Now, do they mean that symbolically? That, in other words, that his spiritual body went up there, or do they mean it literally that it went up there as we say?
+Yeah, but they're not. It's an interesting point, actually, because the pharaoh after death, his soul goes, the exact language is: his soul becomes a star and travels across the sky in the company of Ra, who's basically the sun in his boat of millions of years. Now, if you take this literally that he went up there in a spaceship, you can do it that way. But you see that the hieroglyphs themselves translation is rather difficult. Now, do they mean that symbolically? That, in other words, that his spiritual body went up there, or do they mean it literally that it went up there in a spaceship?
 
-[00:56:06] Art Bell:  
-Yes, as we imagine our spiritual selves to travel.
+[00:56:07] Art Bell:  
+As we-
+
+[00:56:08] John Anthony West:  
+Hard to say.
+
+[00:56:08] Art Bell:  
+Yes, as we imagine our spiritual selves
+
+[00:56:10] John Anthony West:  
+Yeah.
+
+[00:56:10] Art Bell:  
+To travel forth.
 
 [00:56:11] John Anthony West:  
 Hard to say. And look, the more I mean, if you asked me that question 10 years ago, I'd have said, "Well, I just don't buy the actual the physical side of things." They're not talking about spaceships; they're talking about spiritual bodies. I still actually believe that, but the evidence for you know for extraterrestrial life, as far as I'm concerned, gets better and better. So that the same words that I would have said 10 years ago are definitely spiritual. I would now say, "Well, gee, not so sure anymore."

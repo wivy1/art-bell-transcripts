@@ -709,13 +709,13 @@ Well, if you had it in a satellite, then you wouldn't have to launch anything. I
 Sure, and then the flechettes would fly out when the thing came down. There are other ways to do it. One of the best, and I think this is a technique that Saddam Hussein would know about, is to leave a suitcase with a little sprayer in it in the Washington subway. And you would have massive casualties. And depending on what the virus was and how it's released, you can just imagine the scenario. One of the worst is actually smallpox virus. People think of smallpox as being something like chickenpox, and it's not. In extreme cases of smallpox, what happens is that the mouth, the lining of the mouth, turns black, and the blistering effect, which people think is kind of like smallpox, actually occurs on the inside of the body, and the stomach and the intestines fill up with blood blisters, and then the lower part of the intestine actually turns inside out and protrudes completely from the body. This type of smallpox is invariably fatal, and it's the type of smallpox that I think we can assume that military biologists are working with.
 
 [01:16:02] Art Bell:  
-This is madness, absolute madness. And I suppose, even though the Cold War, haha, is over, they're working on it. The Russians, I'm sure. You said so already.
+This is madness, absolute madness. And I suppose, even though the Cold War, haha, is over, they're working on it. The Russians, I'm sure. You said so already. The...
 
 [01:16:16] Richard Preston:  
-Not just the Russians.
+Not just the Russians, by the way.
 
 [01:16:17] Art Bell:  
-The Chinese. I'm sure India, Pakistan.
+Chinese. Let's see, the Chinese. I'm sure India, Pakistan.
 
 [01:16:23] Richard Preston:  
 The so-called Club Mad countries of the Middle East are heavily into this. That would be Syria, Iran, Iraq, Libya, and possibly Israel.

@@ -491,7 +491,13 @@ Yeah, woman, I mean that comes every year or so, or about every eight months. I 
 When was that?
 
 [01:21:44] Dannion Brinkley:  
-That was Thursday. Thursday. But you know what, Art? I'm not afraid of dying.
+That was Thursday.
+
+[01:21:45] Art Bell:  
+Thursday.
+
+[01:21:46] Dannion Brinkley:  
+But you know what, Art? I'm not afraid of dying.
 
 [01:21:49] Art Bell:  
 I know that.
@@ -647,7 +653,13 @@ Oh, Art, don't you understand? Thanks to, like, and I'm proud of my part. I'm re
 One last movie, an older one, Flatliners. Do you know, offhand, Dannion, whether there is actually, or whether there have been actually, any experiments, in effect, duplicating what you went through and others have gone through?
 
 [01:45:31] Dannion Brinkley:  
-Well, attempts to do that scientifically. Oh yeah. I mean, you hear about that stuff all the time.
+Well, attempts to do that?
+
+[01:45:33] Art Bell:  
+Scientifically.
+
+[01:45:34] Dannion Brinkley:  
+Oh yeah. I mean, you hear about that stuff all the time.
 
 [01:45:37] Art Bell:  
 Well, you wouldn't hear about it very publicly.

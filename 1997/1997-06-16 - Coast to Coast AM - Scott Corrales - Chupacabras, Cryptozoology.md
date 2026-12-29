@@ -398,7 +398,13 @@ Right.
 Through a single orifice.
 
 [00:33:25] Art Bell:  
-Exactly. In other words, here we've got our government saying UFOs are swamp gas or they're flares or one thing or another, and we can argue about it till the cows come home, pun intended. You do. Exactly. Or not. That's fine. Flares over Phoenix, whatever. But here we've got animals with wounds, and autopsies performed showing things that are absolutely impossible with any terrestrial explanation.
+Exactly. In other words, here we've got our government saying UFOs are swamp gas or they're flares or one thing or another, and we can argue about it till the cows come home, pun intended.
+
+[00:33:38] Scott Corrales:  
+If they do.
+
+[00:33:38] Art Bell:  
+Or- Exactly. Or not. That's fine. Flares over Phoenix, whatever. But here we've got animals with wounds, and autopsies performed showing things that are absolutely impossible with any terrestrial explanation.
 
 [00:34:00] Scott Corrales:  
 However, I think there's also the concern: will this information cause a panic? And in Puerto Rico, I think that the information was terrifying to the farmers, but to city dwellers who never go to the countryside except on you know on a holiday, it was simply yet another story to make fun of. And this is where the sociological phenomenon kicked off of Chupacabras T-shirts and Chupacabras songs, like the one you just played, and became simply a term of abuse, and an also term of endearment on television shows. So, city dwellers who'd never had direct experience or watched beloved pets or you know, needed animals die a horrible death could make light of it, and I think that's the case with all city dwellers.
@@ -1565,10 +1571,16 @@ Okay, what were the tracks?
 And the tracks they were strange. As a matter of fact, we wanted to take a sample of them, and he told us not to because MUFON had contacted him and told him to you know leave everything as it was until they showed up. So we didn't bother it, but the tracks-this might sound strange-but they it looked like have you ever seen a chicken's track? Except this had webs between the toes, bigger webs than a chicken would have. But it definitely was an imprint, and it was organic. I'm a also a physician, and I'm using an alias for obvious reasons. And so, having that interest in this, we went out there. I guess this was my first official UFO investigation that turned out to be a little stranger. Because in fact, when we went back a month later, MUFON had interviewed his two sons, and the little boy, the smaller boy, had told the people that he had saw this creature up in a tree. And again, I had not made the connection with the small animals, but we were more interested in the UFO sighting and some of the strange phenomena that centered around it. So when we heard MUFON had told the little boy that that was a chupacabra, the way he described it, and this person was obviously in a situation he didn't want any more media on this because his first initial, the local radio stations were making fun of him, and so we were genuine with him, and you know to this date I could go back out there and visit with them, but it's very interesting, and I thought maybe I'd shed that light on.
 
 [02:08:20] Art Bell:  
-Well, why don't you do two things? One, why don't you put him in touch with me? Sure, we don't laugh at people here, right?
+Well, why don't you do two things? One, why don't you put him in touch with me?
+
+[02:08:25] Caller 14 (Chuck):  
+Sure.
+
+[02:08:25] Art Bell:  
+'Cause we don't laugh at people here.
 
 [02:08:27] Caller 14 (Chuck):  
-I understand that.
+Right. I understand that.
 
 [02:08:28] Art Bell:  
 All right,
@@ -1656,7 +1668,19 @@ Probably one of your favorite movies, right?
 Dawn of the Dead.
 
 [02:19:48] Art Bell:  
-Dawn of the Dead. I hope not. I mean, but you never know. There might be some little something down there lying dormant, waiting for just the right pollutant to come along and marry it, and it would reanimate-a better term-the dead, and we would have once again zombies. Wow. Would you, if there were zombies? I take it from what you've just told me, you would be a fan.
+Dawn of the Dead. I hope not. I mean, but you never know. There might be some little something down there lying dormant, waiting for just the right pollutant to come along and marry it, and it would reanimate-a better term-
+
+[02:20:04] Caller 16:  
+Mm.
+
+[02:20:04] Art Bell:  
+the dead, and we would have once again zombies.
+
+[02:20:08] Caller 16:  
+Wow.
+
+[02:20:09] Art Bell:  
+Would you, if there were zombies? I take it from what you've just told me, you would be a fan.
 
 [02:20:15] Caller 16:  
 I suppose it would probably. I mean, I had always.

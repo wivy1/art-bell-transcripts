@@ -791,10 +791,10 @@ Yeah, that's for sure. We have a little thing called Darwin Awards. Those people
 Well, I'd have to really step up to the plate to live up to all of that. Well, but I don't remember ever saying we should go out and kill anybody.
 
 [01:00:28] Art Bell:  
-On the other hand, people are killing each other at nearly an unprecedented rate, because of their religious belief. Now, I often would
+On the other hand, people are killing each other at nearly an unprecedented rate, because of their religious belief. Now, I often wanted to ask some-
 
-[01:00:36] Hal Lindsey:  
-Answer, "Most volatile force in the world."
+[01:00:37] Hal Lindsey:  
+Oh, that's the most volatile force in the world.
 
 [01:00:38] Art Bell:  
 Yeah, it is, and so many people are killed over it. Now, God can't be real happy about that.
@@ -953,13 +953,13 @@ And he will be embraced, won't he, in that manner as savior of the world?
 He will be embraced as the one who has brought the world back to real sanity. He will have great powers of clairvoyance. He will be a tremendous speaker. Several times the prophets say that he will speak with mighty words and a great voice, and you know it talks about him mesmerizing people
 
 [01:11:37] Art Bell:  
-As they- Hitler.
+As they talked- as they talked of Hitler.
 
-[01:11:39] Hal Lindsey:  
-Yep, yep, yep, yep. Hitler.
+[01:11:38] Hal Lindsey:  
+So Hitler was sort of a precursor.
 
-[01:11:43] Art Bell:  
-He also, it will be a gigantic, total deception, won't it?
+[01:11:40] Art Bell:  
+Yep, yep, yep, yep. Hitler. He also, it will be a gigantic, total deception, won't it?
 
 [01:11:49] Hal Lindsey:  
 Yes.
@@ -2705,7 +2705,7 @@ Really?
 Oh yes, yes I did. They were actually in their own way quite entertaining. But then there were the gold fixtures and all the troubles. Well, I think that turned a lot of people. I mean, it really turned a lot of people away.
 
 [02:44:12] Hal Lindsey:  
-Right. It did. No question about it. But you know, if you focus on them, they're going to disappoint you.
+Right. It did. No question about it. But you know, if you focus on men, they're going to disappoint you.
 
 [02:44:20] Art Bell:  
 Every time.

@@ -3069,7 +3069,7 @@ Oh, hi, Art. Hey, did you have a chance to see the CNN video screen capture of t
 No.
 
 [02:32:29] Caller 21:  
-I sent twice I emailed to you, and I sent two faxes to you. You got to check it out because this is so perfect for your show tonight.
+I sent it twice on email to you, and I sent two faxes to you. You got to check it out because this is so perfect for your show tonight.
 
 [02:32:36] Art Bell:  
 You're telling me,

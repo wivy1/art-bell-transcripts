@@ -385,10 +385,16 @@ And from our own visual perspective now, we can see why they would maybe refer t
 Or it would be their easy reference. Yes.
 
 [00:35:02] John Rhodes:  
-Exactly. Sure.
+Exactly.
+
+[00:35:02] Art Bell:  
+Sure.
+
+[00:35:03] John Rhodes:  
+And, um-
 
 [00:35:03] Art Bell:  
-And you're right about the features. When you consider an ant, those similarities are quite striking. John, hold on just a second. We'll be right back to you.
+You're right about the features. When you consider an ant, those similarities are quite striking. John, hold on just a second. We'll be right back to you.
 
 My guest is John Rhodes, and now I'm beginning to make a bit of the connection myself. How about you? I couldn't quite understand the human reptilian connection, but I'm beginning to get there, I think. More in a moment.
 

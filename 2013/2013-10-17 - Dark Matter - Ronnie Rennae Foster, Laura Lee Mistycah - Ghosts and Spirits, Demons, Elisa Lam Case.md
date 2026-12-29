@@ -1615,20 +1615,20 @@ Yes, sir. I'm proud of it, too.
 [02:08:59] Caller 3 (Greg):  
 Yes, sir. I have a question. I got a 14-year-old daughter, and from the time she was able to interact with anybody and start talking, she's had an imaginary friend she calls Isa. Now my daughter is 14 years old now. A straight A student has never had a grade less than an A in school, and when she's doing homework, even to this day, she turns like she's talking to someone if she don't know the answer, and then gets the answer. What, who is she seeing that I don't? We don't hear. Me and her mother don't see.
 
-[02:09:36] Art Bell:  
-Wow.
+[02:09:35] Art Bell:  
+Mm-hmm. Wow.
 
 [02:09:38] Laura Lee Mistycah:  
 I have a question.
 
-[02:09:41] Art Bell:  
-Yes, go ahead.
+[02:09:39] Art Bell:  
+Ladies? Yes, go ahead.
 
 [02:09:41] Laura Lee Mistycah:  
 What does this? I'm getting that it's one of her spirit guides. What does she say this person or this thing looks like? Is it an animal or is it a humanoid or what?
 
 [02:09:51] Caller 3 (Greg):  
-Girl, it's a girl.
+It's a girl. It's a girl.
 
 [02:09:56] Laura Lee Mistycah:  
 It's a dog.

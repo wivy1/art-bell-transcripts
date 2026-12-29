@@ -343,7 +343,13 @@ In other words, I could have the real thing.
 You could have. You could have what this man describes in the letter, and unfortunately, we don't have a name. We don't have a physical source of which crash, and that makes this, I think, sadly lacking in the kinds of details that we really need for a real case story. But I also understand that the source is stressed in all three letters that he is concerned about his family, his livelihood, his own career, and feels that it could be jeopardized. And I think that that is probably one of the saddest comments on everything that we're looking into. That we are still living in a paradigm that is saying that much of this must remain off limits. And I wish that this would change so that all of us in the human family could be involved in these investigations of what is this apparent other intelligence that's interacting with our planet now? Whether these pieces are in fact from spacecraft from somewhere else in the universe, we may never know the definitive answer to that question. All we've got are the three letters from an anonymous source, and that right now we sit not being able to dismiss these easily on any normal analysis, saying that this is clearly punchouts, this is scrap, that this is current day aluminum manufacturing. No one has been able to say that either.
 
 [00:36:00] Art Bell:  
-That gives me the heebie-jeebies, sort of. Yeah, it really it really does.
+That gives me the heebie-jeebies, sort of.
+
+[00:36:03] Linda Moulton Howe:  
+Yeah, but we-
+
+[00:36:03] Art Bell:  
+It really it really does.
 
 [00:36:04] Linda Moulton Howe:  
 We could be handling something that was made maybe somewhere else.
@@ -430,7 +436,13 @@ Well, I know that, and I understand and sympathize with this man. I have talked 
 All right, Linda. Linda, maybe he'll do that. Let me ask this: Do you think you could say to him, with any degree of certainty, that if he were to provide that kind of information, in view of what we may have on our hands here, that that his career would not be in jeopardy?
 
 [00:47:54] Linda Moulton Howe:  
-I can't guarantee that. None of us can. It's one of the dilemmas of this age. It doesn't make sense. We should all, it seems to me, we should all know what the truth is here. But there is some kind of implied threat, and we've seen it in many cases in debriefings with military people who have come face to face with either a disc or some kind of non-human-looking creature, and they are they really literally come out of these briefings feeling like that their entire life will be threatened if they discuss anything. And I so I understand and sympathize with this man. On the other hand, if we have something that continues to be this anomalous, and we don't have more of a hard, firm, historic data to go around it. We don't even know. This would be helpful if he knows what specific, even latitude and longitude. If he knew those sort of details, or how many miles from what small town or larger town, or something that would place a specific knowledge of where this alleged crash was supposed to have happened. Because, as you and I so well know now, there are stories of many different types. It appears of crashes in different time periods. That whatever happened on the Corona Ranch in 1947 July may be one of only half a dozen or more types of crashes in and around '46 to maybe '53. Sure. Now, so we have that is a problem too.
+I can't guarantee that. None of us can. It's one of the dilemmas of this age. It doesn't make sense. We should all, it seems to me, we should all know what the truth is here. But there is some kind of implied threat, and we've seen it in many cases in debriefings with military people who have come face to face with either a disc or some kind of non-human-looking creature, and they are they really literally come out of these briefings feeling like that their entire life will be threatened if they discuss anything. And I so I understand and sympathize with this man. On the other hand, if we have something that continues to be this anomalous, and we don't have more of a hard, firm, historic data to go around it. We don't even know. This would be helpful if he knows what specific, even latitude and longitude. If he knew those sort of details, or how many miles from what small town or larger town, or something that would place a specific knowledge of where this alleged crash was supposed to have happened. Because, as you and I so well know now, there are stories of many different types. It appears of crashes in different time periods. That whatever happened on the Corona Ranch in 1947 July may be one of only half a dozen or more types of crashes in and around '46 to maybe '53.
+
+[00:49:36] Art Bell:  
+Sure.
+
+[00:49:37] Linda Moulton Howe:  
+Now, so we have that is a problem too.
 
 [00:49:40] Art Bell:  
 These pieces, Linda, are of a size, aren't they? That somebody on a crash retrieval team might just be able to fit, you know, slip into their pocket, right?
@@ -1574,13 +1586,19 @@ Good idea.
 Turn them around. We need to practice love and compassion, and try to live as Christ lived. And-
 
 [02:16:13] Art Bell:  
-All right, sir, I appreciate the call. Thank you. And yes, of course, I would say in view of recent statements by so many of my guests, whether at scientific levels, psychic levels, Native American testimony-all of them pointing to very much the same thing. Prayer-that's that's not such bad idea. First-time caller line, you're on the air. Hello. Hello. Hello. Turn your radio off, please.
+All right, sir, I appreciate the call. Thank you. And yes, of course, I would say in view of recent statements by so many of my guests, whether at scientific levels, psychic levels, Native American testimony-all of them pointing to very much the same thing. Prayer-that's that's not such bad idea. First-time caller line, you're on the air. Hello.
+
+[02:16:48] Caller 19:  
+Hello?
+
+[02:16:49] Art Bell:  
+Hello! Turn your radio off, please.
 
 [02:16:52] Caller 19:  
-Okay,
+Okay, I'm sorry.
 
 [02:16:53] Art Bell:  
-I'm sorry. That's all right.
+That's all right.
 
 [02:16:54] Caller 19:  
 Okay.
@@ -1589,13 +1607,25 @@ Okay.
 Where are you?
 
 [02:16:56] Caller 19:  
-I'm calling from Qu'Appelle,
+I'm calling from Quesnel, B.C.
 
 [02:16:58] Art Bell:  
-B.C. Okay. Yes, Canada.
+Okay.
+
+[02:16:58] Caller 19:  
+Canada?
+
+[02:16:59] Art Bell:  
+Yes, Canada. Mm-hmm.
 
 [02:17:00] Caller 19:  
-Okay. I'm calling about that chupacabra. Yes. I had a incident last year. We were camping down by a river on our property, and my family were all sitting around the fire. And all of a sudden, I got this really weird feeling. The hair went up on my back and of my neck, and. Good.
+Okay. I'm calling about that chupa-
+
+[02:17:05] Art Bell:  
+Chupacabra.
+
+[02:17:05] Caller 19:  
+Yeah. I had a incident last year. We were camping down by a river on our property, and my family were all sitting around the fire. And all of a sudden, I got this really weird feeling. The hair went up on my back and of my neck, and. Good.
 
 [02:17:34] Art Bell:  
 I didn't want to think of you with hair on your back.
@@ -1658,7 +1688,13 @@ Sure.
 First off, hypothetically speaking, if there was a let's just say a race came down from the stars and landed here, how would they be perceived, in your opinion?
 
 [02:19:48] Art Bell:  
-In very different ways by different groups. Religious, cut up. Religious. Oh yeah. They wouldn't live very long. Not if we were able to kill them. A lot of religious people, sir, would view them as of the devil and to be destroyed, and would do their damnedest to destroy them.
+In very different ways by different groups. Religious-
+
+[02:19:52] Caller 21:  
+Would they be cut up?
+
+[02:19:53] Art Bell:  
+Religious- Oh yeah. Mm-hmm. They wouldn't live very long. Not if we were able to kill them. A lot of religious people, sir, would view them as of the devil and to be destroyed, and would do their damnedest to destroy them.
 
 [02:20:08] Caller 21:  
 Okay.
@@ -2757,7 +2793,13 @@ Hello, Wolverine-like reptile. It's a bird chaser.
 All right, thank you. It's horrible phone. I can't even understand you. West of the Rockies, you're on the air. Hello.
 
 [03:18:16] Caller 46 (Steve):  
-Hey Rittmeister, I want to say hello to him. The mummies have blonde hair. That's a new one on me. Art, this is your friend Steve. Yes. In Phoenix, listen. You know, when I wrote that email thing to you, I was under a lot of pressure. I want to get this clear. I was being a little sarcastic, and I think about that. I'm one of your biggest admirers, and I hope you still realize that. I'm a sensitive guy. After I do, I was under a lot of pressure because I didn't know how to do it. You know, I'm not computer literate.
+Hey Rittmeister, I want to say hello to him. The mummies have blonde hair. That's a new one on me. Art, this is your friend Steve.
+
+[03:18:23] Art Bell:  
+Yes.
+
+[03:18:23] Caller 46 (Steve):  
+In Phoenix, listen. You know, when I wrote that email thing to you, I was under a lot of pressure. I want to get this clear. I was being a little sarcastic, and I think about that. I'm one of your biggest admirers, and I hope you still realize that. I'm a sensitive guy. After I do, I was under a lot of pressure because I didn't know how to do it. You know, I'm not computer literate.
 
 [03:18:44] Art Bell:  
 I see. Well, we're all under pressure.

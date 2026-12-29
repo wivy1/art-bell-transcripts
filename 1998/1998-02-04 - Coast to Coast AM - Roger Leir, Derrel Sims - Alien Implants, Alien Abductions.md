@@ -1377,7 +1377,7 @@ Yes. Good afternoon, or good evening, I should say. Right.
 Morning here.
 
 [01:51:01] Caller 4 (Victor):  
-Good morning, Bernard. My name is Victor. I'm calling you from San Diego, and I've enjoyed your show since you started here in San Diego.
+Good morning then, Art. My name is Victor. I'm calling you from San Diego, and I've enjoyed your show since you started here in San Diego.
 
 [01:51:08] Art Bell:  
 Thank you.
@@ -1395,13 +1395,16 @@ Almost every day, just amazing. But I wanted to ask your guest a question. He me
 That's correct.
 
 [01:51:48] Caller 4 (Victor):  
-Okay. Now Gauss meter measures magnetism.
+Okay. Now Gauss meter measures magnetism. Is that correct?
+
+[01:51:53] Art Bell:  
+That's right.
 
 [01:51:53] Roger Leir:  
-Correct.
+That's correct.
 
-[01:51:53] Caller 4 (Victor):  
-That's correct. Okay. Now why is it? Where was this located? In his hand or his foot or
+[01:51:54] Caller 4 (Victor):  
+Okay. Now why is it? Where was this located? In his hand or his foot or
 
 [01:51:59] Roger Leir:  
 Back of the hand.

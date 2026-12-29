@@ -149,7 +149,19 @@ And do you not feel that America could be slipping into maybe a police state or 
 Yeah, that's the danger, of course. I mean it's a danger, but it's not like there's any choice right now.
 
 [00:36:49] Caller 2:  
-I'd like to just say Thomas Jefferson did say that people who sacrifice their freedom for liberty, I mean for security, will end up with neither security nor their liberty, freedom.
+I'd like to just say Thomas Jefferson did say that people who sacrifice their
+
+[00:36:56] Art Bell:  
+Freedom?
+
+[00:36:56] Caller 2:  
+Freedom for liberty, I mean for security,
+
+[00:36:59] Art Bell:  
+Safety. Uh-huh.
+
+[00:37:00] Caller 2:  
+Will end up with neither security nor their liberty, freedom.
 
 [00:37:05] Art Bell:  
 Yep.
@@ -1484,8 +1496,8 @@ I mean it is an extraordinarily uplifting, positive, proactive thing we all can 
 [02:19:50] Art Bell:  
 Oh, I know. I've had a whole lot of very informed guests on the subject of nanotechnology, but the difference here is this isn't future shock. This isn't science fiction. This is here and ready to go to work and kill this crap now. It'll work now. It is working now. It's already done. It's accomplished. All they would have to do is finish testing and distribute it, and it would end a lot of our present troubles.
 
-[02:20:15] Richard C. Hoagland:  
-It is amenable to a political solution.
+[02:20:13] Richard C. Hoagland:  
+It is a political problem. It is amenable to a political solution.
 
 [02:20:17] Art Bell:  
 Sure.
@@ -1668,7 +1680,25 @@ Exactly, but here's an interesting thing. There are fifty zillion aerospace pund
 Because they know you're a radical.
 
 [02:36:29] Richard C. Hoagland:  
-Because they knew I would say things about Cydonia. I would show the pictures of the face and all that. They knew. In other words, they wanted that on the air. So here was the spin before the election. My compatriots, looking at that data, said if George Senior wanted to do that and was cut off at the knees and not allowed to, maybe George Junior is going to try to pick up where Dad left off and will complete the mission. And to do that, you have to give Dan Goldin the heave-ho because under the Clinton folks, he was the keeper of the secrets and sitting on the crown for 10 years. He was the one who was in the White in the in NASA, which basically helped cut off.
+Because they knew I would say things about Cydonia.
+
+[02:36:33] Art Bell:  
+That's right.
+
+[02:36:33] Richard C. Hoagland:  
+I would show the pictures of
+
+[02:36:34] Art Bell:  
+Of course.
+
+[02:36:34] Richard C. Hoagland:  
+The face and all that.
+
+[02:36:35] Art Bell:  
+Oh, that's right. They knew that.
+
+[02:36:36] Richard C. Hoagland:  
+In other words, they wanted that on the air. So here was the spin before the election. My compatriots, looking at that data, said if George Senior wanted to do that and was cut off at the knees and not allowed to, maybe George Junior is going to try to pick up where Dad left off and will complete the mission. And to do that, you have to give Dan Goldin the heave-ho because under the Clinton folks, he was the keeper of the secrets and sitting on the crown for 10 years. He was the one who was in the White in the in NASA, which basically helped cut off.
 
 [02:37:09] Art Bell:  
 All right, Richard, when do you expect? When do you expect to see the three puffs of smoke from Houston? You know, which is the

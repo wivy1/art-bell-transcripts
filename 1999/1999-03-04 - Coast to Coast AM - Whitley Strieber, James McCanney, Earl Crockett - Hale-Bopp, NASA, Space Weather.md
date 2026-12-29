@@ -1030,8 +1030,11 @@ So what is his name?
 [00:50:27] Earl Crockett:  
 Neff. Neff had a website,
 
-[00:50:29] Art Bell:  
-But you know what his name is? Yes, please. Who is Neff, please? Is it Bob Neff or Bill Neff?
+[00:50:29] Whitley Strieber:  
+Do you know what his name is? His first name?
+
+[00:50:31] Art Bell:  
+Yes, please. Who is Neff, please? Is it Bob Neff or Bill Neff?
 
 [00:50:36] Earl Crockett:  
 Of Enigma, and he posted.

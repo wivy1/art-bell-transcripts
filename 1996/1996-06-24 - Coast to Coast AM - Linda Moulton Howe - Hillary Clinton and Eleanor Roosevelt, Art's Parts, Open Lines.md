@@ -274,7 +274,13 @@ Remember, during his show, he was talking about the Sphinx.
 Yes.
 
 [00:31:42] Caller 4 (Steve):  
-And and he was mentioning about the duot. Yes. The two constellations of Leo and Orion. Well, that's the lion man, and that's what the Sphinx is. And Mr. Hoagland, in his video, the terrestrial connection mentions the feline hominid for the Sphinx.
+And and he was mentioning about the duot.
+
+[00:31:45] Art Bell:  
+Yes.
+
+[00:31:46] Caller 4 (Steve):  
+The two constellations of Leo and Orion. Well, that's the lion man, and that's what the Sphinx is. And Mr. Hoagland, in his video, the terrestrial connection mentions the feline hominid for the Sphinx.
 
 Sort of interesting, you know. You know, sort of like an interesting, you know, little comparison there. I thought they'd be fun to have on together, wouldn't they?
 
@@ -2363,7 +2369,7 @@ Okay. It's got an FBI thing on there for people who haven't seen it. It's got Bi
 Yes.
 
 [02:02:48] Caller 40 (Angel Eyes):  
-Okay. And number two, Art, did you know that guy that the other night that called you about? Oh, I don't know. He was talking about something about something about some weird language or something that was sent to you.
+Okay. And number two, Art, did you know that guy that the other night that called you about? Oh, I don't know. He was talking about something about some weird language or something that was sent to you?
 
 [02:03:04] Art Bell:  
 Yes.
@@ -3160,7 +3166,13 @@ I'm calling in regards to your being upset about Filegate.
 Yes.
 
 [02:27:06] Caller 54 (Brian):  
-And I think I know why people don't really care much about it, and that's because mostly everyone's worried about everything else. I mean, missing Republican files aren't as big a deal as Hillary Clinton doing what she's doing with Watergate. Or Watergate? Yeah.
+And I think I know why people don't really care much about it, and that's because mostly everyone's worried about everything else. I mean, missing Republican files aren't as big a deal as Hillary Clinton doing what she's doing with Watergate. Or...
+
+[02:27:22] Art Bell:  
+Watergate?
+
+[02:27:23] Caller 54 (Brian):  
+Yeah.
 
 [02:27:24] Art Bell:  
 You mean Whitewater?

@@ -1865,7 +1865,13 @@ I'm glad that you're able to do that. My feeling would be that if there were qui
 Well, there's a difference between demonstrating an ability for purposes of science, where the person is not identified, and something quite different, where someone wants to now go on the Tonight Show and make a big splash.
 
 [02:04:30] Art Bell:  
-So that's the appeal you would make to them - that this is science - and you would indeed keep their confidentiality very carefully.
+So that's the appeal you would make to them?
+
+[02:04:33] Dean Radin:  
+Yes.
+
+[02:04:33] Art Bell:  
+That this is science - and you would indeed keep their confidentiality very carefully.
 
 [02:04:41] Dean Radin:  
 I would insist on it. Yeah, it would be a condition of the test, because I mean, it's - I'm not in the business, nor do I have any interest in promoting somebody's performance career. So that would be part of the test.

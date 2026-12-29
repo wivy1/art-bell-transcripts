@@ -278,7 +278,13 @@ Oh yes, I do. Of course.
 Yes. I'm going to get those pictures to you. We'd had a guy was checking them out, and apparently they're not so much like ghosts, but demons.
 
 [00:38:44] Art Bell:  
-Well, ghosts, sir, that's just a word, you know. Right, right. Yeah, it's just a word. We really don't know what these things are.
+Well, ghosts, sir, that's just a word, you know.
+
+[00:38:47] Caller 5 (Ken):  
+Right, right, yeah.
+
+[00:38:49] Art Bell:  
+It's just a word. We, we really don't know what these things are.
 
 [00:38:52] Caller 5 (Ken):  
 But anyhow.
@@ -1832,7 +1838,13 @@ I saw some in Maxim magazine last year.
 There you are. Okay.
 
 [02:07:18] Caller 6 (Mike):  
-From his backyard. Okay. And you know balls the size I can't describe. You know made out of you know brass.
+From his backyard.
+
+[02:07:19] Art Bell:  
+Okay.
+
+[02:07:20] Caller 6 (Mike):  
+And, and, and you know, balls the size I can't describe. You know made out of you know brass.
 
 [02:07:27] Art Bell:  
 Oh well.

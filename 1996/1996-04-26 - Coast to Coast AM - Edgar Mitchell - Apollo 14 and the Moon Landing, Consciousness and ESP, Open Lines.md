@@ -2313,7 +2313,19 @@ Energy, and those amounts need to be studied carefully before you do it.
 Very good. On the first-time caller line, you're on the air with Dr. Edgar Mitchell. Good evening, morning, actually.
 
 [03:05:01] Caller 29:  
-Hello. Hi. To both of you, it's a great honor to speak to you, Dr. Mitchell. And I had a question. What was the most unexpected event that occurred during the Apollo 14 mission?
+Hello.
+
+[03:05:02] Art Bell:  
+Hi.
+
+[03:05:02] Caller 29:  
+To both of you, it's a great honor to speak to you, Dr. Mitchell.
+
+[03:05:08] Edgar Mitchell:  
+Thank you.
+
+[03:05:08] Caller 29:  
+And I had a question. What was the most unexpected event that occurred during the Apollo 14 mission?
 
 [03:05:17] Edgar Mitchell:  
 Well, two two things on the lunar surface. It was the difficulty of our navigation on a presumably relatively flat surface, finding out it wasn't so flat after all, and in general, it was this perception of Earth from space which was overwhelming to many of us of seeing this awesome planet we call Earth and getting this new perspective that we're talking about the epiphany, the insight, the wow, the aha. That that to me was the unexpected overwhelming.

@@ -2770,7 +2770,16 @@ Experiences. Yes, yes, sir. Based on experiences that I personally have had, wit
 Wait a minute. Okay, so you're saying you believe in God based on the drugs you've done, or the experience? To be fair, the experience you had while on drugs.
 
 [01:56:53] Caller 29:  
-Mushrooms. Strictly mushrooms.
+Mushrooms. And-
+
+[01:56:54] Art Bell:  
+Shrooms. Okay.
+
+[01:56:54] Caller 29:  
+Strictly mushrooms.
+
+[01:56:55] Art Bell:  
+All right.
 
 [01:56:56] Caller 29:  
 I came to an understanding that we are the universe manifested into these beings for this experience. And it is a godly experience. It's a I don't know if you've ever heard of Ken Wilber, but I've done a lot of research when it comes to Ken Wilber, Alan Watts, Ram Dass, a lot of Eastern mythology and Eastern religion. And to me, within the experiences that I've had, I've come to the realization that we are basically the universe woken up to itself and having these conscious experiences.

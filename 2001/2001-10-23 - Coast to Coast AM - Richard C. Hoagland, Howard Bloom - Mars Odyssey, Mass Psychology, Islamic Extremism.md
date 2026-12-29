@@ -1902,16 +1902,28 @@ He said that it would be his view that it would be best to capture Bin Laden, pu
 But, Art, I think we're facing anger in America that you can't quell. It's you're not gonna.
 
 [02:38:49] Art Bell:  
-Well, I said that. I said bloodlust.
+Oh, I said that. I said bloodlust.
 
 [02:38:50] Caller 2:  
-You know, there's a lot. It is a bloodlust because it's really no different than lining up 6,000 New Yorkers and shooting him in the middle.
+Yeah.
+
+[02:38:51] Art Bell:  
+You know, there's a lot of bloodlust.
+
+[02:38:52] Caller 2:  
+It is a bloodlust because-
+
+[02:38:53] Art Bell:  
+I know.
+
+[02:38:54] Caller 2:  
+It's really no different than lining up 6,000 New Yorkers and shooting them in the middle.
 
 [02:38:58] Art Bell:  
-Yes, ma'am. Yes, ma'am. I'm with you. There's an anger there. I'm with you all the way, ma'am. Yeah. I'm with you all the way, but I know what you're saying. Actually, if we consider what'll happen if we make this man into a martyr, you know, Howard's got a point. You've got to think about. They are in common.
+Yes, ma'am. Yes, ma'am. I'm with you. There's an anger there. I'm with you all the way, ma'am. Yeah. I'm with you all the way, but I know what you're saying. Actually, if we consider what'll happen if we make this man into a martyr, you know, Howard's got a point. You've got to think about, in a calmer moment.
 
-[02:39:16] Caller 2:  
-If he's a martyr, he's dead. He can't give orders to kick, to kill 6,000 people.
+[02:39:14] Caller 2:  
+But Art, if he's a martyr, if he's a martyr, he's dead. He can't give orders to kick, to kill 6,000 people.
 
 [02:39:21] Art Bell:  
 Howard, no, I don't think we care. We all right, fine. Let's ask Howard. What about that? If he's dead, he can't give out any more orders. He can't run a war from jail. Whatever.
@@ -1929,16 +1941,16 @@ Right. But what would you recommend we do?
 I would recommend that we do exactly what Bush is doing. I think we. I think we're all glad that he's in charge. We have to not be afraid. We beat Germany. We beat down that all of that faction. We talked. We're getting to be friends with Russia. I hope we're uniting. But that small area of the world, if they're still that primitive, and they still do that to their women, you're not going to change them. You're not going to change them. We don't have to be afraid of them, and we're not. As Americans, we're just too darn angry. We're not going to settle for anything less than getting rid of them.
 
 [02:40:48] Howard Bloom:  
-We need the mix of the emotional cocktail of the anger and the calm.
+I think we need the mix of the emotional cocktail of both the anger and the calmness that you're talking about.
 
-[02:40:52] Caller 2:  
-No, no, give them some luxury cars. Forget the virgins. Give them some cars to drive around. For one thing about America, we've got so many toys. We don't. We don't go around looking for importance about who's the most righteous or who's got the most beautiful wife to cover them all up.
+[02:40:51] Caller 2:  
+Well, no, no, give them, give them some luxury cars. Forget the virgins. Give them some cars to drive around. For one thing about America, we've got so many toys. We don't. We don't go around looking for importance about who's the most righteous or who's got the most beautiful wife to cover them all up.
 
 [02:41:08] Howard Bloom:  
 What we need, I think, we need to realize something extremely important. And I think you need to realize it too. That's a horrible thing to say. That you need to realize it too. But there is a spiritual component.
 
 [02:41:21] Caller 2:  
-Okay.
+True.
 
 [02:41:21] Howard Bloom:  
 You're talking to an atheist, but there is a spiritual component to things like automobiles and cell phones that we continually overlook. And it's the process of personal empowerment. I have a friend who comes over here periodically. He visits me in Brooklyn from California. It's Richard Brodie, who is the author of Virus of the Mind and created Microsoft Word.

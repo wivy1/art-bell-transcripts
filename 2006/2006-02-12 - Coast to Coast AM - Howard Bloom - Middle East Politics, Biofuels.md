@@ -2113,7 +2113,16 @@ Yes.
 Do you know what they were debating in Congress in the Senate?
 
 [02:10:53] Art Bell:  
-ANWR. Okay. Man, here's something to think about. Kyle in Calgary, Alberta, writes, and I have no idea whether he's right, but Howard, he writes, "Hey, Art, with current technology, a solar farm 100 miles by 100 miles would be enough to displace the entire fossil fuel consumption of the U.S."
+ANWR?
+
+[02:10:53] Howard Bloom:  
+ANWR.
+
+[02:10:56] Art Bell:  
+Okay.
+
+[02:11:09] Art Bell:  
+Man, here's something to think about. Kyle in Calgary, Alberta, writes, and I have no idea whether he's right, but Howard, he writes, "Hey, Art, with current technology, a solar farm 100 miles by 100 miles would be enough to displace the entire fossil fuel consumption of the U.S."
 
 [02:11:28] Howard Bloom:  
 You know, I've read figures that are very similar to that.

@@ -1157,13 +1157,25 @@ Right,
 Or Sufi dancing.
 
 [01:17:46] Art Bell:  
-And you said prayer is real, right? It works. Absolutely, prayer works. But here's the $64 million statement.
+And you said prayer is real, right? It works.
+
+[01:17:48] Stephan A. Schwartz:  
+Absolutely.
+
+[01:17:49] Art Bell:  
+Prayer works. But here's the $64 million statement.
 
 [01:17:53] Stephan A. Schwartz:  
 Okay.
 
 [01:17:53] Art Bell:  
-Prayer, sincere intent directed works whether God's name is used or not. That's right. Okay, well that's satanic.
+Prayer, sincere intent directed works whether God's name is used or not.
+
+[01:18:01] Stephan A. Schwartz:  
+That's correct.
+
+[01:18:01] Art Bell:  
+Right. Okay, well that's satanic.
 
 [01:18:04] Stephan A. Schwartz:  
 No, well I mean satanic if you're a fundamentalist, I suppose in a way.
@@ -2269,8 +2281,14 @@ Yeah, of course.
 [02:27:13] Art Bell:  
 But millions of people, if it's suggested by hundreds of emails on a program like this, also thought Nelson Mandela died. It's like they had one memory fixed in their head about some weird alternate reality that either happened or almost happened, or that we were taken away from in another bubble in another universe, or something where some other time.
 
+[02:27:37] Stephan A. Schwartz:  
+That's very weird.
+
+[02:27:38] Art Bell:  
+Yes, uh-huh.
+
 [02:27:38] Stephan A. Schwartz:  
-Yes. You mean you just started getting emails saying Nelson Mandela is dead?
+You mean you just started getting emails saying Nelson Mandela is dead?
 
 [02:27:42] Art Bell:  
 Well, we had some caller who said Nelson Mandela is dead, right? And at the time, maybe I said, "Oh yeah, I think I heard that too or something." And you know, somehow it began, and a lot of people had the same thought. And one possibility being considered about this mass, whatever it is, misthought, is that in some other reality, it did work out that way, and Nelson Mandela died, and a lot of people sort of vaguely remember that in some weird way in another timeline. If you're following me.
@@ -2339,7 +2357,13 @@ All right, back to the present. West of the Rockies, you're on the air with Step
 Yes, hello. This is Keith in Hamilton, Ontario.
 
 [02:33:24] Art Bell:  
-Hey there. Hi. Hey, Keith, I like Hamilton and I like Ontario.
+Hey there.
+
+[02:33:25] Caller 18 (Keith):  
+Oh, hi.
+
+[02:33:25] Stephan A. Schwartz:  
+Hey, Keith, I like Ha- I like Hamilton and I like Ontario.
 
 [02:33:28] Caller 18 (Keith):  
 Oh, great! Thanks. Yeah, I have a really weird question for you.
@@ -2513,13 +2537,43 @@ Hi. Turn your radio off, please. All the way. Okay. Now proceed.
 I had more of a statement than a question. My statement was: You had made the comment about the CIA using that would work, provided the general public never found out about this concept.
 
 [02:44:01] Art Bell:  
-Right. Happened. Right.
+Right.
+
+[02:44:02] Stephan A. Schwartz:  
+Happened.
+
+[02:44:02] Art Bell:  
+Right.
 
 [02:44:03] Caller 20:  
-Because the if you remember when the Patriot Act came out, the amount of protest. Yes. You'd have little granny down the street complaining that somebody's watching her. Yeah.
+Because the if you remember when the Patriot Act came out,
+
+[02:44:07] Art Bell:  
+Yes.
+
+[02:44:07] Caller 20:  
+The amount of protest.
+
+[02:44:09] Art Bell:  
+Yes.
+
+[02:44:09] Caller 20:  
+You'd have little granny down the street complaining that somebody's watching her.
+
+[02:44:12] Stephan A. Schwartz:  
+Yeah.
 
 [02:44:13] Art Bell:  
-Oh, absolutely. Yeah, that's a good comment. Yes, it is because I think that you know, number one, it would. Two, really, it would be irresistible for the CIA not to use this, but they blew it wide open and said, "Well, we did, but we're not anymore." I don't know about that. I don't know if they are not.
+Oh, absolutely.
+
+[02:44:14] Caller 20:  
+And-
+
+[02:44:14] Stephan A. Schwartz:  
+Yeah, that's a good comment.
+
+[02:44:15] Art Bell:  
+Yes, it is because I think that you know, number one, it would. Two, really, it would be irresistible for the CIA not to use this, but they blew it wide open and said, "Well, we did, but we're not anymore." I don't know about that. I don't know if they are not.
 
 [02:44:31] Stephan A. Schwartz:  
 Everybody asks me this question: Is there some part of the government that's doing? All I can tell you is that if they are doing it on such deep background that none of us in the remote viewing community know about it. Because I talk, I know everybody in the community, and well,

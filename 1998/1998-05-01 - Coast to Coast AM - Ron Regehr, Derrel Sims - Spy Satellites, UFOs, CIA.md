@@ -727,7 +727,13 @@ I wanted to get your reaction to it.
 Okay.
 
 [00:34:22] Caller 8 (Tina):  
-They were talking about some people that were living in, like, housing projects. Yes. And some of them had dogs that they were, you know, dog fighting with them.
+They were talking about some people that were living in, like, housing projects.
+
+[00:34:26] Art Bell:  
+Yes.
+
+[00:34:26] Caller 8 (Tina):  
+And some of them had dogs that they were, you know, dog fighting with them.
 
 [00:34:31] Art Bell:  
 Yeah.
@@ -2484,7 +2490,13 @@ So that possibly would infer that there were maybe more than one type of species
 Yes.
 
 [02:31:46] Caller 16:  
-We're possibly visiting. Correct. Well, I had called you before about little wrinkly men.
+We're possibly visiting.
+
+[02:31:48] Art Bell:  
+Correct.
+
+[02:31:49] Caller 16:  
+Well, I had called you before about little wrinkly men.
 
 [02:31:54] Art Bell:  
 About what?
@@ -3195,7 +3207,13 @@ And this happened at night. We were on our way back into St. Augustine, and we j
 Right.
 
 [03:11:57] Caller 23 (Terry):  
-And kept falling, kept falling. Well, I'm from Eglin Air Force Base. I'm used to seeing things fall out of the sky. So they continued to fall. At the point where we finally pulled over, this was you know about 45 seconds worth to a minute, where you're finally going. Wait a minute, this is something strange, getting brighter and brighter. Three cars ahead, our car, one car behind us, all pulled off the road, looking up at this object, these three objects. Right as they got on the horizon, I mean they couldn't have been more than 500 feet above the water. Three separate directions, just as if within a blink of an eye, one went north, one went south, one went west. Wow! Out of sight. I mean, we're talking. We watched them fall for close to one minute, then totally out of sight in three different directions. A little odd gravity pull for meteors, I thought. But as my father would say, he's not allowed to divulge anything he says can or will be held against him. So I'm kind of wanting to know what Ron and Derrel, if they'd heard many sightings down by the Cape area. I know over in the Panhandle. I'm from really from Destin, so I'm real familiar with a area. This was just on the news again, the good old flare situation.
+And kept falling, kept falling. Well, I'm from Eglin Air Force Base. I'm used to seeing things fall out of the sky. So they continued to fall. At the point where we finally pulled over, this was you know about 45 seconds worth to a minute, where you're finally going. Wait a minute, this is something strange, getting brighter and brighter. Three cars ahead, our car, one car behind us, all pulled off the road, looking up at this object, these three objects. Right as they got on the horizon, I mean they couldn't have been more than 500 feet above the water. Three separate directions, just as if within a blink of an eye, one went north, one went south, one went west.
+
+[03:12:38] Art Bell:  
+Wow!
+
+[03:12:39] Caller 23 (Terry):  
+Out of sight. I mean, we're talking. We watched them fall for close to one minute, then totally out of sight in three different directions. A little odd gravity pull for meteors, I thought. But as my father would say, he's not allowed to divulge anything he says can or will be held against him. So I'm kind of wanting to know what Ron and Derrel, if they'd heard many sightings down by the Cape area. I know over in the Panhandle. I'm from really from Destin, so I'm real familiar with a area. This was just on the news again, the good old flare situation.
 
 [03:13:18] Art Bell:  
 Sure, I would imagine. Thank you. That anything that would be near the Cape would be very carefully observed, wouldn't it, folks? Of course.

@@ -1019,7 +1019,7 @@ They didn't admit it. They didn't admit it at the time.
 No kidding.
 
 [01:00:14] Monica Watson:  
-They had kind of acted like we were crazy.
+They had act- they kind of acted like we were crazy, to be honest.
 
 [01:00:17] Art Bell:  
 Really? Now, now isn't that interesting?

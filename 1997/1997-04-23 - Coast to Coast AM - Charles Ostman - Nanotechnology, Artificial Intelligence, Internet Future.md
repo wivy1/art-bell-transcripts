@@ -161,7 +161,13 @@ Well, this is just the problem I'm currently working on, and
 Fun
 
 [00:20:45] Charles Ostman:  
-You should bring this up. And but I want to back away just a little bit because I want to make sure that we don't skip a crucial step. There really is a specific, like a logic tree structure. Sure. I want to make sure all the branches actually do hook together.
+You should bring this up. And but I want to back away just a little bit because I want to make sure that we don't skip a crucial step. There really is a specific, like a logic tree structure.
+
+[00:20:53] Art Bell:  
+Sure.
+
+[00:20:53] Charles Ostman:  
+I want to make sure all the branches actually do hook together.
 
 [00:20:56] Art Bell:  
 Sure.
@@ -478,7 +484,13 @@ That is an intermediary step, and it's already being done now. And this is where
 All right, you said the telco companies are panicking. Why? A why?
 
 [00:51:25] Charles Ostman:  
-Because they have to invest tens of billions of dollars to drastically increase the smarts, if you will, the routing and switching capacity. The hubs are already running at maximum throughput now. They brown out and that quite often. I know. I won't say this publicly, but believe me, that's what they're facing.
+Because they have to invest tens of billions of dollars to drastically increase the smarts, if you will, the routing and switching capacity. The hubs are already running at maximum throughput now. They brown out, in fact, quite often.
+
+[00:51:39] Art Bell:  
+I know.
+
+[00:51:39] Charles Ostman:  
+They won't tell you this publicly, but believe me, that's what they're facing.
 
 [00:51:44] Art Bell:  
 All right, look, I just tried for 20 minutes to get on my own website.
@@ -733,13 +745,25 @@ Then the Finches engine, which is vastly smarter than we are right now, sort of 
 But how far from that to these sentient beings you're talking about deciding on their own to create?
 
 [01:09:54] Charles Ostman:  
-Well, this is where it gets fuzzy. I know what you're getting at. I understand completely. And my friend Dr. Davis always said we can just pull out the plug. Well, eventually there will be no no plug to pull out, and I know this. Absolutely. I saw The Forbin Project when I was quite young, and it was actually filmed right here at Berkeley at the Lawrence Hall of Science. I have a personal connection to the whole thing. The point I'm trying to get at is these are different types of implementations coming from the same common strata. They don't have to go that way, but yes, there is that potential.
+Well, this is where it gets fuzzy. I know what you're getting at. I understand completely. And my friend Dr. Davis always said we can just pull out the plug. Well, eventually there will be no single plug to pull out, and I know this.
+
+[01:10:05] Art Bell:  
+That's correct.
+
+[01:10:06] Charles Ostman:  
+I saw The Forbin Project when I was quite young, and it was actually filmed right here at Berkeley at the Lawrence Hall of Science. I have a personal connection to the whole thing. The point I'm trying to get at is these are different types of implementations coming from the same common strata. They don't have to go that way, but yes, there is that potential.
 
 [01:10:22] Art Bell:  
 Well, I think we're actually already past the plug pulling point with the internet. We're way past.
 
 [01:10:26] Charles Ostman:  
-Oh yeah, no, I completely understand what you're saying. What I'm trying to get across here, though, is as follows: the reason I was so bent on socioeconomic questions and the economies of the near future and the revaluation away from hard assets to virtual assets and all that stuff is because when you have this kind of a functionality being brought online and accessible to the general audience, or supposedly so, how do you establish the valuation of commodities and goods? In a sense, the software is the thing that has the value. The stuff that it creates is valueless. A very kind of clunky analogy would be: if all the diamonds that exist in the world were suddenly dumped into the marketplace, the diamonds would have the value of beach sand. That's right. Okay, so you apply the sort of nano domain to that same logic form. Well, gee whiz, folks! Guess what? So, in this short-term interim sort of this chaos manifold that we're about to be thrust through, something's going to have to be sorted out. Where a new, a whole new paradigm of valuation systems has to be established to determine what has value, and by what new methodologies of measure can different kinds of business entities and socioeconomic systems can be established. We don't know that yet. This is where I see the failure point. If not so much will the thinking machine run amok, or will we? You want to hear something else far out? I mean, I've only given you a couple of examples.
+Oh yeah, no, I completely understand what you're saying. What I'm trying to get across here, though, is as follows: the reason I was so bent on socioeconomic questions and the economies of the near future and the revaluation away from hard assets to virtual assets and all that stuff is because when you have this kind of a functionality being brought online and accessible to the general audience, or supposedly so, how do you establish the valuation of commodities and goods? In a sense, the software is the thing that has the value. The stuff that it creates is valueless. A very kind of clunky analogy would be: if all the diamonds that exist in the world were suddenly dumped into the marketplace, the diamonds would have the value of beach sand. I mean, this is common knowledge.
+
+[01:11:10] Art Bell:  
+That's right.
+
+[01:11:11] Charles Ostman:  
+Okay, so you apply the sort of nano domain to that same logic form. Well, gee whiz, folks! Guess what? So, in this short-term interim sort of this chaos manifold that we're about to be thrust through, something's going to have to be sorted out. Where a new, a whole new paradigm of valuation systems has to be established to determine what has value, and by what new methodologies of measure can different kinds of business entities and socioeconomic systems can be established. We don't know that yet. This is where I see the failure point. If not so much will the thinking machine run amok, or will we? You want to hear something else far out? I mean, I've only given you a couple of examples.
 
 [01:11:51] Art Bell:  
 Go ahead.
@@ -1081,7 +1105,13 @@ Correct.
 What would? What is that?
 
 [01:32:46] Charles Ostman:  
-Well, you simply-I mean-all cells are nothing more than a bunch of proteins and peptides and some other what I call organic glue logic that really represents the software of what that cell consists of. Fine. We are all nothing more than software?
+Well, you simply-I mean-all cells are nothing more than a bunch of proteins and peptides and some other what I call organic glue logic that really represents the software of what that cell consists of.
+
+[01:32:56] Art Bell:  
+Uh-huh.
+
+[01:32:57] Charles Ostman:  
+Fine. We are all nothing more than software.
 
 [01:33:00] Art Bell:  
 All right. Well, then, so that my mind can grasp this, does that mean you could take a pile of dirt and throw it in a machine, and it would convert the molecules in the dirt
@@ -1696,7 +1726,7 @@ Well, a major portion of the current biomolecular nano project that I'm currentl
 And my question has to do: Is there any way of implying or putting into play some organic sort of feeling into it?
 
 [01:55:41] Charles Ostman:  
-Well, I I know I know what you're getting at. I wrote a paper once which had to do with I wanted to come up with a theoretical logical lexicon that described layers of complexity. Imagine this, and I think I can answer the question the following way: There is a whole paradigm of what are called foglets and also Legos, and they're going to go. No, what? No, please. I'm not kidding. Dr. Paul Stoddard, who's a professor of chemistry from Oxford, who I met actually, a great privilege, and also another fellow by the name of Dr. Storrs Hall, who's the guy that invented the term foglet. These are folks that have come up with ideas about these ubiquitous nanites, these like species of, a multitude of species types, that the lowest possible, most highly granular level can cross connect and sort of form little clumps. Then those clumps, as they become more specialized, the cross compatibility goes down as specialization goes up. Those clumps become macroclumps, which eventually become organelles. The organelles have very specific functionality and very limited cross species compatibility. Those organelles then become suborgan types, if you will, and you keep going up this ladder of complexity. So at some point you reach a quasi-sentient threshold, if you will, because you've really constructed a whole organism.
+Well, I I know I know what you're getting at. I wrote a paper once which had to do with I wanted to come up with a theoretical logical lexicon that described layers of complexity. Imagine this, and I think I can answer the question the following way: There is a whole paradigm of what are called foglets and also Legos, and they're going to go, "Well, now what? No, please." But I'm not kidding. Dr. Paul Stoddard, who's a professor of chemistry from Oxford, who I met actually, a great privilege, and also another fellow by the name of Dr. Storrs Hall, who's the guy that invented the term foglet. These are folks that have come up with ideas about these ubiquitous nanites, these like species of, a multitude of species types, that the lowest possible, most highly granular level can cross connect and sort of form little clumps. Then those clumps, as they become more specialized, the cross compatibility goes down as specialization goes up. Those clumps become macroclumps, which eventually become organelles. The organelles have very specific functionality and very limited cross species compatibility. Those organelles then become suborgan types, if you will, and you keep going up this ladder of complexity. So at some point you reach a quasi-sentient threshold, if you will, because you've really constructed a whole organism.
 
 [01:56:55] Art Bell:  
 Yeah, but
@@ -1711,7 +1741,13 @@ At some point this thing begins to tell you what to do.
 Well, I mean, yes, this is a theoretical model, and in fact, after having written up this paper and sort of specified could a language, could a computer language actually be devised, and I actually specify what some of the characters have to be, I got a phone call from a guy in nanotech, of all places, and I said, "I've got this thing called nano something, some nanoscript or something," and he actually sent me some samples of code, and that's what he was doing. He was actually writing this code to sort of make that possible. Now, it turns out the reason I got involved with synthetic functions as an integral process is because of my interest in self-assembly layers of complexity. But
 
 [01:57:34] Art Bell:  
-See where this goes, Charles. Sorry to interrupt. That's right. Where it goes is it's the end of farmers, it's the end of animals for food, it's the end of. I guess I could construct a whole list, and we would have a society. So at some point in the future, where people didn't multiply, people didn't die, people had everything they needed at their fingertips, and is that a good place that we will reach, or is it a horror?
+See where this goes, Charles. Sorry to interrupt.
+
+[01:57:37] Charles Ostman:  
+That's all right.
+
+[01:57:37] Art Bell:  
+But where it goes is it's the end of farmers, it's the end of animals for food, it's the end of. I guess I could construct a whole list, and we would have a society. So at some point in the future, where people didn't multiply, people didn't die, people had everything they needed at their fingertips, and is that a good place that we will reach, or is it a horror?
 
 [01:58:04] Charles Ostman:  
 And that's the one fifty quintillion dollar question, and I know precisely. Believe me, this is the stuff that keeps me awake at night. So I want to toss out kind of a parallel thought. Back in 1956 or seven or somewhere, I saw one of the great movies of all time, Forbidden Planet.
@@ -2074,7 +2110,7 @@ And I'm suggesting to you that in the very near future, the reward for participa
 Do you ever worry about getting burned at the stake?
 
 [02:20:42] Charles Ostman:  
-I-I'm not suggesting. Well, if we want to hear the really sort of sleazy bottom feeder end of this whole thing, there are people out there that whose whole enterprise is how can we make a virtual shopping mall where agent slash avatar entity, you know, uses very very clever sort of Roschard chart sort of psychographic measurement processes, kind of steer you through the store, get you to buy all this stuff, especially if you've got an online interactive real time credit card transactional exchange with what they have in mind. And you know, people are addicted to credit cards now. Just out there in the physical world, this could be that. This is like heroin or something. This is like you know, pumping the needle right into the vein. And do I like what I'm seeing coming along these lines? No, I mean I I agree that there. How does one craft some kind of content regulatory set of rules? You know, I cringe when I think about First Right Amendment being violated and so on, and yet I do understand all too well, you know, what the flip side of this point could look like. So I don't have an exact answer, but I think over time this is one of the tests that we are being collectively forced to endure.
+I-I'm not suggesting. Well, if we want to hear the really sort of sleazy bottom feeder end of this whole thing, there are people out there that whose whole enterprise is how can we make a virtual shopping mall where agent slash avatar entity, you know, uses very very clever sort of Roschard chart sort of psychographic measurement processes, kind of steer you through the store, get you to buy all this stuff, especially if you've got an online interactive real time credit card transactional exchange with what they have in mind. And you know, people are addicted to credit cards now. Just out there in the physical world, this could be that. This is like heroin or something. This is like you know, pumping the needle right into the vein. And do I like what I'm seeing coming along these lines? No, I mean I I agree that there. How does one craft some kind of content regulatory set of rules? You know, I cringe when I think about First Right Amendment being violated and so on, and yet I do understand all too well, you know, what the flip side of this coin could look like. So I don't have an exact answer, but I think over time this is one of the tests that we are being collectively forced to endure.
 
 [02:22:01] Art Bell:  
 All right, Wildcard Line, you're on the air with Charles Ostman. Hi.
@@ -2458,10 +2494,10 @@ Well, that's a very obtuse question, but I appreciate what the person is going a
 Right.
 
 [02:40:43] Charles Ostman:  
-And the whole idea of being able to contrive gravity well events, etc. Well, I think in general, although again this is not the area physics I'm most familiar with, the theory being that once you've crossed into this other domain where you can sort of bend gravity, then time slips into. Yeah, at that point, time and gravity are sort of interchangeable. I wouldn't rule it out, but I'm not all the way.
+And the whole idea of being able to contrive gravity well events, etc. Well, I think in general, although again this is not the area physics I'm most familiar with, the theory being that once you've crossed into this other domain where you can sort of bend gravity and bend time-space continuum. Yeah, at that point, time and gravity are sort of interchangeable. I wouldn't rule it out, but I'm not qualified to give a good answer.
 
 [02:41:06] Art Bell:  
-I think mainstream science has determined that at the event horizon of a black hole, for example, time travel would indeed be possible.
+I think ma- That's right. I think mainstream science has determined that at the event horizon of a black hole, for example, time travel would indeed be possible.
 
 [02:41:17] Charles Ostman:  
 I think. I think the interpretation that I'm willing to accept, and I've heard a whole handful of them, is that a black hole is sort of like a perforation into another dimension
@@ -3118,10 +3154,16 @@ My hat's off to you. I've listened to your show for years and made a difference 
 Yes, it has been a very diverse collection of folks. I must say,
 
 [03:14:00] Caller 27 (Jamie):  
-It is very. I'm sort of a guy, just technology-based guy. I was reading, started reading Scientific American when I was 10 years old. You know, back in '66, and it blows my mind to this day that I mean, a Scientific American used to be relevant for a good two or three years, so anybody who bought them saved them forever. And now I look at the Scientific Americans that I get in the mail, and after a few months, they're sort of like, "Why bother?" It's obsolete information. I look at.
+It is very. I'm sort of a guy, just technology-based guy. I was reading, started reading Scientific American when I was 10 years old. You know, back in '66, and it blows my mind to this day that I mean, a Scientific American used to be relevant for a good two or three years, so anybody who bought them saved them forever. And now I look at the Scientific Americans that I get in the mail, and after a few months, they're sort of like, "Why bother?" It's obsolete information.
 
 [03:14:25] Charles Ostman:  
-I call it knowledge velocity. Exactly. This is part of the quickening.
+I look at- I call it knowledge velocity.
+
+[03:14:27] Caller 27 (Jamie):  
+Exactly.
+
+[03:14:27] Charles Ostman:  
+And in fact, this is part of the quickening.
 
 [03:14:29] Caller 27 (Jamie):  
 I have a question to pose to you. It sounds a couple times you've made a sort of tangential reference to being somewhat ostracized in your own scientific community for taking a stand, other than the majority.

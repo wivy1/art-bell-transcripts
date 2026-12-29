@@ -1208,7 +1208,19 @@ Gray goo that is self-replicating molecules that simply reproduce themselves lik
 But isn't the basic job of nanotechnological machines replication? So that's a sort of a basic thing it does is replication. It's
 
 [01:50:22] Michio Kaku:  
-No, but you see that has not been done yet. Yeah. And at the present time, we know that DNA can do it, but molecules at the present time are very primitive when we try to manipulate them. Yeah. We have never built a mechanical gear yet. We've never built a mechanical ball bearing. We've never built a mechanical lever. So far, we've built an atomic abacus. We've built atomic letters of the alphabet. But no one has ever built a mechanical- I mean, atomic ball bearing, lever, pulley, let alone something as complicated as a PC at the molecular level. And so I think we're literally decades, perhaps maybe a century, away from even coming close to creating an atomic machine that could replicate itself. When we can't even make a PC replicate itself.
+No, but you see that has not been done yet.
+
+[01:50:25] Art Bell:  
+Yeah.
+
+[01:50:25] Michio Kaku:  
+And at the present time, we know that DNA can do it, but molecules at the present time are very primitive when we try to manipulate them.
+
+[01:50:34] Art Bell:  
+Yeah.
+
+[01:50:34] Michio Kaku:  
+We have never built a mechanical gear yet. We've never built a mechanical ball bearing. We've never built a mechanical lever. So far, we've built an atomic abacus. We've built atomic letters of the alphabet. But no one has ever built a mechanical- I mean, atomic ball bearing, lever, pulley, let alone something as complicated as a PC at the molecular level. And so I think we're literally decades, perhaps maybe a century, away from even coming close to creating an atomic machine that could replicate itself. When we can't even make a PC replicate itself.
 
 [01:51:12] Art Bell:  
 But I mean, where's the hole in the gray goo idea? Because once you can cause that kind of replication, that's going to be the basis of, I would think, most of the practical application. And one little oops, and well, why not gray goo?
@@ -1286,7 +1298,19 @@ And it doesn't take that much. Right. Doesn't take that much to disturb it as a 
 Yes.
 
 [01:53:52] Michio Kaku:  
-And when we disturb the ionosphere, we have all sorts of consequences. Take a look at the Aurora Borealis, the Northern Lights. Yes. That's created by you know sunspot cycles every 11 years, they hit the North Pole.
+And when we disturb the ionosphere, we have all sorts of consequences. Take a look at the Aurora Borealis, the Northern Lights.
+
+[01:53:58] Art Bell:  
+Yeah.
+
+[01:53:59] Michio Kaku:  
+That's created by, you know, sunspot cycles every 11 years.
+
+[01:54:01] Art Bell:  
+Right.
+
+[01:54:02] Michio Kaku:  
+They hit the North Pole.
 
 [01:54:03] Art Bell:  
 Right.

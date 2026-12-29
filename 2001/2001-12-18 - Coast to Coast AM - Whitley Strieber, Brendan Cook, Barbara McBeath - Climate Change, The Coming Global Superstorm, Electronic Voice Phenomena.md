@@ -126,13 +126,19 @@ Yeah.
 Now, if that stops, what happens? What the fossil record suggests happens is there is one whale of a storm, and the reason is that warm air has been being pumped up from the Arctic, and has filled. I mean, from the equator and from the tropics, and has filled the Arctic. The Gulf Stream therefore collapses, and when it does, there's suddenly nothing pushing that warm air up there anymore, and the cold air that has been pushed all the way into the upper atmosphere, the cold comes pouring down.
 
 [00:13:10] Art Bell:  
-That's right,
+Comes back. That's right.
 
 [00:13:10] Whitley Strieber:  
-And you have a blizzard that basically covers the whole northern half of the Northern Hemisphere. We've never seen a storm like that. We don't really know what it would be like. We don't know, for example, if the Earth could sustain an organized single storm that big, but one thing we do know is
+And you have a blizzard that basically covers the whole northern half of the Northern Hemisphere. We've never seen a storm like that.
 
-[00:13:33] Art Bell:  
-That it would sustain it. It would stand it. You mean whether it could actually whether there would be sufficient energy to form it?
+[00:13:20] Art Bell:  
+Right.
+
+[00:13:20] Whitley Strieber:  
+We don't really know what it would be like. We don't know, for example, if the Earth could sustain an organized single storm that big, but one thing we do know is that-
+
+[00:13:32] Art Bell:  
+Well, it would sustain it. It would stand it. You mean whether it could actually whether there would be sufficient energy to form it?
 
 [00:13:40] Whitley Strieber:  
 Well, whether or not whether atmospheric structures that big can exist on the Earth. But what we do know is if it's not one big storm, then it's certainly a series of smaller ones. Right. By smaller, I mean four or five of them, each blizzards each the size of a large hurricane.

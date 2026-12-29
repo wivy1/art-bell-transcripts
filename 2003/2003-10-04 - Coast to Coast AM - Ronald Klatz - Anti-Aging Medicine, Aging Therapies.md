@@ -1163,7 +1163,25 @@ If you were to take a you know your upper body. Yes. At the nipple line. Yes. Yo
 Do you believe that will occur in his lifetime? I know he.
 
 [01:35:17] Ronald Klatz:  
-I am really. I'd bet money on it in his lifetime. Absolutely. I mean, unless something horrible happens to him. When I'm talking about his lifetime, I'm saying the next 10 years, 15 years, and they'll get there. We should have viable methods for repairing spinal cord injury.
+I am really. I'd bet money on it in his lifetime. Absolutely. I mean, unless something horrible happens to him. When I'm talking about his lifetime,
+
+[01:35:24] Art Bell:  
+Should he-
+
+[01:35:24] Ronald Klatz:  
+I'm saying the next 10 years,
+
+[01:35:25] Art Bell:  
+Right.
+
+[01:35:25] Ronald Klatz:  
+15 years.
+
+[01:35:26] Art Bell:  
+And they'll get there?
+
+[01:35:28] Ronald Klatz:  
+We should have viable methods for repairing spinal cord injury.
 
 [01:35:34] Art Bell:  
 Wow.

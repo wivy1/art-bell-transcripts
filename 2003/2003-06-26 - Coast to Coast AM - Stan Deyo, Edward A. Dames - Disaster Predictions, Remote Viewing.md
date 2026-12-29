@@ -1234,10 +1234,10 @@ All right, no problem.
 Speaking of looking, inspecting that workshop I have coming up this weekend, I have one of the world's leading orthopedic surgeons in there. You might want to swing by and have him inspect your back.
 
 [01:54:09] Art Bell:  
-Oh, my back! Yeah, it's giving me fits at the moment. Actually,
+Oh, my back! Yeah, it's giving me fits at the moment, actually, Ed.
 
 [01:54:14] Edward A. Dames:  
-Ed, I need to give the listeners and the enrollment a phone number for these workshops.
+I need to give the listeners an enrollment phone number for these workshops.
 
 [01:54:18] Art Bell:  
 Absolutely, I always let you promo something. It seems like you're hot on workshops tonight. So, a chance

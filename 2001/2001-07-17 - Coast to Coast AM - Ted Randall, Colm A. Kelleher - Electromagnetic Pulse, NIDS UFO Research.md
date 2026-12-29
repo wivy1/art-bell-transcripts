@@ -1728,7 +1728,7 @@ And the moon comes right up and fits right inside the triangle, and if anybody c
 Damn Masons!
 
 [02:30:07] Caller 6 (Richard):  
-Well, I don't know that it means anything, but in words, I went ahead and you know brought the camera and the video, and now I we're stucked in with cloud cover here. So-
+Well, I don't know that it means anything, but in words, I went ahead and you know brought the camera and the video, and now I- we're socked in with cloud cover here. So-
 
 [02:30:17] Art Bell:  
 Huh. Oh well, I don't know. It just may be.
@@ -2565,14 +2565,20 @@ Into that, you'll have a family of them down on him.
 [03:00:43] Art Bell:  
 Yeah, that's right. All right, sir. Good talking to you. Good talking to you. Take care. East of the Rockies, you're on the air. Good morning.
 
-[03:00:49] Caller 15:  
-Yeah. Hi. All right.
+[03:00:50] Caller 15:  
+Yeah. Hi, Art.
 
-[03:00:50] Art Bell:  
-Hi, extinguish your radio. Turn on.
+[03:00:51] Art Bell:  
+Hi, extinguish your radio.
 
-[03:00:52] Caller 15:  
-I'm so glad I'm listening on a little Sangean DT-200.
+[03:00:51] Caller 15:  
+Oh, I'm so glad.
+
+[03:00:53] Art Bell:  
+Turn off-
+
+[03:00:53] Caller 15:  
+Yeah, I'm so glad I'm listening on a little Sangean DT-200.
 
 [03:00:57] Art Bell:  
 Oh, DT-200. Boy, that's some radio, isn't it?

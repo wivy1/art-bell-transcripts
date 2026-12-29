@@ -428,7 +428,7 @@ In other words, you begin to satiate yourself.
 Yes. You know, you start to calm down. There's an expenditure of energy and anger, and you're it's gone. You're spent. Is not to say his issues are resolved. The reason that he's killing in the first place has not gone away, and he's proven that by the shootings Friday afternoon, Monday morning, the 13-year-old boy, and then last night. But he has slowed down. This is not to say he might not pick up over the weekend. The Unabomber maimed and killed for nine years, and then went dormant for five. Now he went dormant because he was seen placing a bomb, and that's when the composite came out. So there was a reason why he went underground.
 
 [00:31:26] Art Bell:  
-But we knew more. We knew more about him than we know about this killer. We knew that the Unabomber was killing technological types.
+But we knew more. We knew more about him than we know about this killer. We knew that the Unabomber was killing technological types, right?
 
 [00:31:36] Candice DeLong:  
 We knew later. We knew later in the Unabomber's career, and the reason we knew was he was communicating with the press.
@@ -509,7 +509,7 @@ Yes. Well, Dave reported his brother.
 Yes, exactly.
 
 [00:35:32] Candice DeLong:  
-But Dave is a different kind of guy.
+Dave had concerns, but Dave is a different kind of guy.
 
 [00:35:33] Art Bell:  
 Yeah, but right now this is so incredibly high profile, top of every newscast that the FBI must be getting flooded with. You know, I had a brother was in the military, and boy, he's got a bad temper, and I haven't seen him in years, and I got a feeling.

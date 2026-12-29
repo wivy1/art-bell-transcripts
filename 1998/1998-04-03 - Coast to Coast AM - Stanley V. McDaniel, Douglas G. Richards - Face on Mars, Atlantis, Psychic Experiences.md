@@ -959,7 +959,13 @@ Pretty exciting. What we did is we did what's called a side scan sonar survey, a
 Right.
 
 [02:00:05] Douglas G. Richards:  
-So it's very good for searching in deep water. And on the most recent trip that I went on, we towed this thing along the edge of the cliffs back and forth, and found a number of things that we call anomalies, meaning we don't know what the heck they are. Some of which don't look like anything, but they don't look natural. Some of them look like building foundations, but we have no proof. One of them, and one of the dangers, of course, is to jump ahead and say, Oh yeah, you know, we found a building foundation. One of the things was very interesting. It was what appeared to be a long, thin thing, about 45 feet long, very, very unnatural in appearance, with a big square thing about 15 feet square on one end.
+So it's very good for searching in deep water. And on the most recent trip that I went on, we towed this thing along the edge of the cliffs back and forth, and found a number of things that we call anomalies, meaning we don't know what the heck they are. Some of which don't look like anything, but they don't look natural. Some of them look like building foundations, but we have no proof. One of them-
+
+[02:00:26] Art Bell:  
+Oh boy.
+
+[02:00:28] Douglas G. Richards:  
+And one of the dangers, of course, is to jump ahead and say, Oh yeah, you know, we found a building foundation. One of the things was very interesting. It was what appeared to be a long, thin thing, about 45 feet long, very, very unnatural in appearance, with a big square thing about 15 feet square on one end.
 
 [02:00:44] Art Bell:  
 My God, what a terrible place to have to break! But it's the top of the hour. Fascinating, Doctor. Fascinating. Hold on, we'll be right back to you. This is Coast to Coast AM.
@@ -1649,7 +1655,13 @@ Look for the light.
 Yeah, I will.
 
 [02:58:32] Art Bell:  
-All right, Rhonda. Thank you. Take care. But you know, on the other hand, what do I know? I haven't been there, and back. Though I sure do have some close friends that have. In the case of Dannion Brinkley, I mean, he was a plain out bastard when he before he had. The thing with lightning. I mean, he was really a bad dude. I saw the movie about Dannion the other day. I you know until the other day I didn't even know there was a movie about Dannion, and I saw the movie. And it was he suggested a fairly accurate depiction of him as when he was younger. And let me tell you something. That dude was bad, and he was made to relive all of the experiences from the point of view of the person that he affected, can you imagine that? No. From the high desert, this is Coast to Coast AM.
+All right, Rhonda. Thank you.
+
+[02:58:33] Caller 6 (Rhonda):  
+Thank you.
+
+[02:58:34] Art Bell:  
+Take care. But you know, on the other hand, what do I know? I haven't been there, and back. Though I sure do have some close friends that have. In the case of Dannion Brinkley, I mean, he was a plain out bastard when he before he had. The thing with lightning. I mean, he was really a bad dude. I saw the movie about Dannion the other day. I you know until the other day I didn't even know there was a movie about Dannion, and I saw the movie. And it was he suggested a fairly accurate depiction of him as when he was younger. And let me tell you something. That dude was bad, and he was made to relive all of the experiences from the point of view of the person that he affected, can you imagine that? No. From the high desert, this is Coast to Coast AM.
 
 [03:00:53] Ross Mitchell (recording):  
 With Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard Line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A., then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.

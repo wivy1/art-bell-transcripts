@@ -206,7 +206,7 @@ Cool.
 What the winner saw.
 
 [00:27:11] Caller 1 (Mark):  
-Well, first it was the black screen.
+This is amazing. Well, first it was the black screen.
 
 [00:27:13] Art Bell:  
 Yeah, I understand.
@@ -1286,7 +1286,7 @@ That's true. However, now say she was older when she passed away.
 Yeah.
 
 [01:41:12] Brendan Cook:  
-Now when she goes on to the other side, that's how she's going to remember herself. I mean, it's possible that she may remember herself being younger, but it's going to more than likely be easier to remember herself as being the way she was when she.
+Now when she goes on to the other side, that's how she's going to remember herself. I mean, it's possible that she may remember herself being younger, but it's going to more than likely be easier to remember herself as being the way she was when she passed on.
 
 [01:41:26] Art Bell:  
 Yeah, but if her voice sounds like that on the other side, then why shouldn't we imagine that other aspects of her are the same on the other side as well?

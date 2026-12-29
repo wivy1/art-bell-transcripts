@@ -1595,10 +1595,10 @@ Right.
 It's not one. You know, it's got to be one or the other.
 
 [02:18:38] Robert Felix:  
-The stories that you see in the newspaper talk about what the computer models say would happen if the ocean levels rose?
+The stories that you see in the newspaper talk about what the computer models say would happen if the ocean levels rose. But they don't tell about-
 
 [02:18:47] Art Bell:  
-And you're saying in reality the opposite is occurring, though.
+And you're saying that in reality the opposite is occurring, though.
 
 [02:18:50] Robert Felix:  
 In reality, the opposite has been occurring.

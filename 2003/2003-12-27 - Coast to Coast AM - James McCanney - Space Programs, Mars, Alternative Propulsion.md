@@ -716,7 +716,13 @@ Oh, absolutely. They learned how to live in space, and what the Russians did is 
 God, that's a lot of missions. You're absolutely right. Take a look at this schedule, folks. Holy mackerel! All right. So, where do you think our space program's going, James? We've got a president who's about to make a speech, apparently now postponed until the State of the Union, that will probably lay out some goal for the U.S. Like, I don't know, going back to the moon, or more probably, I would think to Mars. If it's going to be something everybody's going to jump up and down about, it's probably going to have to be Mars. I don't know how excited people get about going back to the moon. Well, that's another topic you and I have to cover. Going back to the moon.
 
 [00:56:22] James McCanney:  
-But to answer your immediate question, yes, a presidential directive is not going to cause anything major to happen in the U.S. space program.
+But to answer your immediate question-
+
+[00:56:24] Art Bell:  
+Yes.
+
+[00:56:25] James McCanney:  
+A presidential directive is not going to cause anything major to happen in the U.S. space program.
 
 [00:56:32] Art Bell:  
 No,
@@ -1100,10 +1106,16 @@ Towards the ionosphere, and once you hit the ionosphere,
 Yes,
 
 [01:22:43] James McCanney:  
-You have literally unlimited electrical power because it's all going to drain down that one tube. Now you can turn off your Tesla generator, and you start collecting the current that's coming down. But you need and
+You have literally unlimited electrical power because it's all going to drain down that one tube. Now you can turn off your Tesla generator, and you start collecting the current that's coming down. But you need control of that.
 
 [01:22:56] Art Bell:  
-That that path that you have established is then maintained on its own. In other words, the energy coming from the ionosphere keeps that path open. Is that correct?
+And that path, that path that you have established is then maintained on its own.
+
+[01:23:02] James McCanney:  
+That's right.
+
+[01:23:03] Art Bell:  
+In other words, the energy coming from the ionosphere keeps that path open. Is that correct?
 
 [01:23:08] James McCanney:  
 Correct. And this would work with any

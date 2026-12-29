@@ -151,7 +151,7 @@ That's what he said. Yeah.
 You know, it figures if we really had antigravity, we'd probably take it to Australia.
 
 [00:17:53] Caller 1 (Robert):  
-Yeah, we were upside down. We were down under. So anyway, he told me that the technology came from crashed UFOs, which is he basically told me the Roswell story, but in his case the they crashed somewhere between Russia and China.
+Yeah, well, we're upside down, aren't we? We're down under. So anyway, he told me that the technology came from crashed UFOs, which is he basically told me the Roswell story, but in his case the they crashed somewhere between Russia and China.
 
 [00:18:15] Art Bell:  
 Ah.
@@ -351,19 +351,19 @@ Okay, so that's what I was doing. I went out, started my car, the headlights cam
 Right.
 
 [00:26:48] Caller 3:  
-And I watched it for a second, thinking, you know, it was just nothing, but a woman came out from behind these pine trees, and she looked distraught. I remember she had long brown hair, and she was wearing like a nightgown or a robe of some kind. Very thin, obviously not dressed for the weather. And as she was walking towards me, I noticed she was barefoot.
+And I watched it for a second, thinking, you know, it was just nothing, but a woman came out from behind these pine trees, and she looked distraught. I remember she had long brown hair, and she was wearing like a nightgown or a robe of some kind. Very thin, obviously not dressed for the weather.
+
+[00:27:13] Art Bell:  
+Mm-hmm.
+
+[00:27:13] Caller 3:  
+And as she was walking towards me, I noticed she was barefoot.
 
 [00:27:17] Art Bell:  
-Yes. In the snow and the ice.
+Yes. In the snow and the ice and the cold and-
 
 [00:27:20] Caller 3:  
-In the snow. Cold.
-
-[00:27:21] Art Bell:  
-Yeah.
-
-[00:27:22] Caller 3:  
-It was very very cold.
+In the snow. In the snow, yeah. It was very very cold.
 
 [00:27:23] Art Bell:  
 Okay, listen.
@@ -510,7 +510,7 @@ Seasons have changed. Same woman. Same dress. You know, same like nightgown or w
 Now we're talking ghost.
 
 [00:37:07] Caller 3:  
-Long hair. Yeah, that's so. That's what I figured. And she looked directly at my car, and her head followed my car as I drove by her. That's the first time that I realized. And as I got home, I realized that's the first time she's ever looked at me.
+Same long hair. Yeah, that's- so that's what I figured. And she looked directly at my car, and her head followed my car as I drove by her. That's the first time that I realized. And as I got home, I realized that's the first time she's ever looked at me.
 
 [00:37:23] Art Bell:  
 That's pretty freaky too.
@@ -593,8 +593,14 @@ I must admit that I've not listened to your show very often, but I went and visi
 [00:40:08] Art Bell:  
 Oh, yes. Well, I would surely, you know, I'd love to hear from Mel again.
 
+[00:40:09] Caller 4 (YLP):  
+I'd love to hear more about that.
+
+[00:40:13] Art Bell:  
+I wonder, I wonder-
+
 [00:40:13] Caller 4 (YLP):  
-Indeed. So would I.
+Indeed, indeed. So would I.
 
 [00:40:15] Art Bell:  
 Well, you know, actually, Mel is supposed to be in Australia actually.
@@ -1043,7 +1049,13 @@ Here is the funny part. We get a call one night. Now you remember, you had secur
 Oh, yes.
 
 [01:00:01] Caller 11 (James):  
-This place was PWR, Prepositioned War Reserve, and that meant guns and different things in this building.
+This place was PWR, Prepositioned War Reserve.
+
+[01:00:05] Art Bell:  
+Mm-hmm.
+
+[01:00:06] Caller 11 (James):  
+And that meant guns and different things in this building.
 
 [01:00:09] Art Bell:  
 Right.

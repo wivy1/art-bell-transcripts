@@ -268,7 +268,13 @@ Yeah, they said they would prefer that it did it naturally.
 Uh huh. So sometime in the next 30 days, they expect him to expel a boulder. Well, sorry to laugh, Stan. Listen, over here, we have been experiencing godforsaken weather. It is almost biblical in proportions. We had F5 tornadoes raging across Oklahoma, Kansas, most recently Nashville, other parts of the U.S. It's been horrible.
 
 [00:25:02] Stan Deyo:  
-We've seen it. Oh yeah, because of what was happening, I ran a new study on my odys thermal maps back for the last four years, looking at a different way to analyze where the pressures would be in the ocean.
+We've seen it.
+
+[00:25:04] Holly Deyo:  
+Tell him about that chart.
+
+[00:25:05] Stan Deyo:  
+Oh yeah, because of what was happening, I ran a new study on my odys thermal maps back for the last four years, looking at a different way to analyze where the pressures would be in the ocean.
 
 [00:25:20] Art Bell:  
 Yes, sir.
@@ -995,13 +1001,19 @@ Well, my wife had a blood test the fifth time, and she has Epstein-Barr, fibromy
 Mr. Wallace, a quick question for you: Who came to visit you?
 
 [01:33:39] William Wallace:  
-Okay. What happened was, we had a turboprop plane fly over, and they fly a lot lower than these other planes than these jets.
+Okay. What happened was, we had a turboprop plane fly over, and they fly a lot lower than these other planes.
 
 [01:33:51] Art Bell:  
 Right.
 
 [01:33:51] William Wallace:  
-Right. And it sprayed just at the edge of our property, and we were outside when it happened. My wife and I just happened to be out front, and it sprayed all the way across our property. We have 24 acres, and it shut it off. It started it. We saw right where it began and right where it stopped. And before we could get in the house, we - I mean, we could start getting sick. That's happened three different times.
+Than these jets.
+
+[01:33:52] Art Bell:  
+Right.
+
+[01:33:52] William Wallace:  
+And it sprayed just at the edge of our property, and we were outside when it happened. My wife and I just happened to be out front, and it sprayed all the way across our property. We have 24 acres, and it shut it off. It started it. We saw right where it began and right where it stopped. And before we could get in the house, we - I mean, we could start getting sick. That's happened three different times.
 
 [01:34:13] Art Bell:  
 Is that what you meant by a visit?

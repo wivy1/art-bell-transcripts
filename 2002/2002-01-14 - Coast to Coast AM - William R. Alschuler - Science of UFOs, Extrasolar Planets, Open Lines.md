@@ -1004,7 +1004,13 @@ I suppose some. It depends what your target of interest is.
 Well, I mean, to calibrate with.
 
 [01:03:18] William R. Alschuler:  
-Sure. I mean, presumably you could look at city lights, for example, to calibrate that and use those. Sure. Lighting outside of that, I'm not sure, but I suppose you could find some streetlights somewhere else.
+Sure. I mean, presumably you could look at city lights, for example, to calibrate that and use those.
+
+[01:03:21] Art Bell:  
+Sure. Sure.
+
+[01:03:24] William R. Alschuler:  
+Lighting outside of that, I'm not sure, but I suppose you could find some streetlights somewhere else.
 
 [01:03:29] Art Bell:  
 Well, that probably accounts for some of its classification. I would imagine.
@@ -1493,10 +1499,10 @@ Yes,
 And there are certain things about this one can speculate on, but some of this it bears with it certain problems. But what might drive them? Well, there's a whole slew of possibilities. Probably something that has to do either with space warps or wormhole technology of one sort or another would be worth thinking about. And in either of those cases, you're basically playing with the shape of space, you're figuring out a way to warp space or curve space.
 
 [01:38:19] Art Bell:  
-You're doing this with a device on a craft in your immediate areas. Would you presumably?
+You're doing this with a device on a craft in your immediate area, is what you're suggesting?
 
 [01:38:25] William R. Alschuler:  
-That's right. And with that device, you have some way of either creating a hole in effect in front of you or a wormhole in front of you, which you can jump into or travel into, or which can drag you along.
+Presumably, that's right. And with that device, you have some way of either creating a hole in effect in front of you or a wormhole in front of you, which you can jump into or travel into, or which can drag you along.
 
 [01:38:39] Art Bell:  
 Right.
@@ -1567,7 +1573,7 @@ Not even a whisper.
 I would have thought that something would have stirred. I mean, among other things, gravity drives, which work on the basis of some sort of space distortion, should create really major effects in their local vicinity. You shouldn't have been left standing there if the thing passed 30 feet over you, and it was a gravity drive.
 
 [01:46:00] Art Bell:  
-Maybe 150 feet.
+Maybe 150 feet, I'd say, yeah.
 
 [01:46:02] William R. Alschuler:  
 Whatever. I mean, what you're talking about is something which, to support itself, assuming that it was, you know, tenanted or it had significant instrumentation, and you didn't tell me exactly how big it was, but I'm assuming it was something like 30 or 40 feet long.

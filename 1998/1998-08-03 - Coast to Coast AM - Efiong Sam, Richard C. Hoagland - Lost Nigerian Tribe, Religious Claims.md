@@ -3242,7 +3242,13 @@ I think we have a kind of a really subtle but misunderstood interpretation of th
 Well, well, inherent in believing is faith, sir. Faith means believing in something for which you have not tangible proof.
 
 [03:16:19] Caller 31:  
-Right, but if I had been on a flying saucer, which would mean that I know I have it. Right, I don't need. I don't believe it anymore. I know it. Correct. But to tell you about it, I can only ask you to believe.
+Right, but if I had been on a flying saucer, which would mean that I know I have it. Right, I don't need. I don't believe it anymore. I know it.
+
+[03:16:27] Art Bell:  
+Correct.
+
+[03:16:27] Caller 31:  
+But to tell you about it, I can only ask you to believe.
 
 [03:16:31] Art Bell:  
 That's correct.

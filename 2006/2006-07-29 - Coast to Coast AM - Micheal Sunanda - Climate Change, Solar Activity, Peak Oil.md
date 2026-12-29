@@ -226,7 +226,19 @@ Oh, good. This is Inventor X.
 Inventor X.
 
 [00:34:39] Caller 5 (Inventor X):  
-Yes. Yeah. I just want to know. I mean, I just want to tell you. You had - no, it was George who had a guest on the ancient civilizations. Yes. Call that night. I couldn't get through. But -
+Yes. Yeah. I just want to know. I mean, I just want to tell you. You had - no, it was George who had a guest on here, ancient civilizations?
+
+[00:34:50] Art Bell:  
+Yes.
+
+[00:34:50] Caller 5 (Inventor X):  
+Yeah, I tried to call that night.
+
+[00:34:52] Art Bell:  
+Uh-huh.
+
+[00:34:52] Caller 5 (Inventor X):  
+I couldn't get through. But -
 
 [00:34:54] Art Bell:  
 Well, you're through now. So what is it you wanted to say?

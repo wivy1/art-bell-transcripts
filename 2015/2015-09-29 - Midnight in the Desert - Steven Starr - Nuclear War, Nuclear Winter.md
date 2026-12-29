@@ -332,7 +332,13 @@ Yeah, and the summer that followed that eruption was called well, it was called 
 So, wait a minute. I'm in Ohio. How am I doing?
 
 [00:44:33] Steven Starr:  
-Well, you're going to have a really severe winter. As far as food, well, you know who knows. The United States. A lot of things have changed here in the last 10 or 20 or 30 years, and we're really dependent on so many different types of imports that would have been sort of a joke if we thought about it, you know, in the 1970s and '60s. Right. I don't know. You know, our whole infrastructure is very fragile in terms of there's a couple days' worth of food maybe a week's worth at the most in our grocery stores. That's true. So if something breaks down under those circumstances, then we're going to be in trouble. I don't know. I don't think it's going to be below freezing every day here. You know that's it's not going to be that cold. It's not going to be literally like colder than ice age weather. But it's going to be damn cold, and I suspect food's going to be scarce. And you know, but when you get into a situation with nuclear war and global famine, I think that just totally destabilizes the international relations, and you know, who knows what that would lead to. So when you try to make predictions on that, that-it's-it's kind of
+Well, you're going to have a really severe winter. As far as food, well, you know who knows. The United States. A lot of things have changed here in the last 10 or 20 or 30 years, and we're really dependent on so many different types of imports that would have been sort of a joke if we thought about it, you know, in the 1970s and '60s. Right. I don't know. You know, our whole infrastructure is very fragile in terms of there's a couple days' worth of food maybe a week's worth at the most in our grocery stores.
+
+[00:45:07] Art Bell:  
+That's true.
+
+[00:45:07] Steven Starr:  
+So if something breaks down under those circumstances, then we're going to be in trouble. I don't know. I don't think it's going to be below freezing every day here. You know that's it's not going to be that cold. It's not going to be literally like colder than ice age weather. But it's going to be damn cold, and I suspect food's going to be scarce. And you know, but when you get into a situation with nuclear war and global famine, I think that just totally destabilizes the international relations, and you know, who knows what that would lead to. So when you try to make predictions on that, that-it's-it's kind of
 
 [00:45:45] Art Bell:  
 That's another conversation. But I mean, if I'm in Ohio and I'm a prepper, I probably would survive the effects of that, or yeah,
@@ -656,7 +662,13 @@ The multiple lights appear to rotate with the object maintaining a triangular fo
 My guest is Professor Steven Starr, and a lot of people are asking why would I do this show, and my answer is because nobody else will. I'm telling you, we have forgotten what little we knew about the effects of nuclear war, or perhaps never knew at all. So, Professor, welcome back. I was going to sort of jump ahead to if we do have a full exchange with Russia, something I consider really possible. Unfortunately, either getting started by accident or on purpose, and we haven't even discussed the accident part of it. I want to get to that. But if we did have the full exchange, not that I guess we would be around to observe the effects, but what do the models say would happen to you know, to our atmosphere and the magnetic field that protects us, anyway.
 
 [01:20:22] Steven Starr:  
-Well, there's the models that I've been referring to primarily focus on what would happen from the as a result of the nuclear firestorms that producing tens of billions of tons of smoke that rise above cloud level into the stratosphere, blocks sunlight and you know it blocks 70% of the sunlight in the northern hemisphere for you know 10 years. So if you were standing in a field in Ohio, you were talking about Ohio earlier, and you were it was midday. It would be if it was a little bit of a cloudy day. It would be about like standing outside at midnight on a full moon. That's how dark it would be. Wow! So that's why it would be below freezing every day for one to three years. You know, I thought you were going to ask about electromagnetic pulse.
+Well, there's the models that I've been referring to primarily focus on what would happen from the as a result of the nuclear firestorms that producing tens of billions of tons of smoke that rise above cloud level into the stratosphere, blocks sunlight and you know it blocks 70% of the sunlight in the northern hemisphere for you know 10 years. So if you were standing in a field in Ohio, you were talking about Ohio earlier, and you were it was midday. It would be if it was a little bit of a cloudy day. It would be about like standing outside at midnight on a full moon. That's how dark it would be.
+
+[01:21:06] Art Bell:  
+Wow!
+
+[01:21:06] Steven Starr:  
+So that's why it would be below freezing every day for one to three years. You know, I thought you were going to ask about electromagnetic pulse.
 
 [01:21:15] Art Bell:  
 I'll get to it.
@@ -1235,7 +1247,13 @@ The mouse it roared indeed. But I actually is a great way to get foreign aid.
 Yeah.
 
 [02:06:10] Art Bell:  
-Would we really be looking at North Korea the way we do and providing food and other things for them? Good point. If they didn't have nuclear weapons, I think the answer to that is a very, very, very clear: no way. So yeah, that's a reason to try and get them. Hold on, Professor. We're at the bottom of the hour. Take a deep breath. In fact, everybody, take a deep breath.
+Would we really be looking at North Korea the way we do and providing food and other things for them?
+
+[02:06:17] Steven Starr:  
+Right. That's a good point, I think.
+
+[02:06:19] Art Bell:  
+If they didn't have nuclear weapons, I think the answer to that is a very, very, very clear: no way. So yeah, that's a reason to try and get them. Hold on, Professor. We're at the bottom of the hour. Take a deep breath. In fact, everybody, take a deep breath.
 
 [02:06:38] Leo Ashcraft:  
 Dark Matter News. I'm Leo Ashcraft. Edward Snowden, the fugitive who exposed the mass surveillance practices at the National Security Agency is now on Twitter, and he already has more followers on the social network than the NSA. His account, which has been verified by Twitter as authentic, isn't hard to find. It's at sign Snowden. His attorney, Ben Wisner of the American Civil Liberties Union, confirmed to the Los Angeles Times that Snowden himself controls the account. Snowden gained almost 300,000 followers in less than two hours after he tweeted his first message Tuesday morning, a cheeky swipe at his former employer, the NSA, whose account only has 76,000 followers. A new examination of King Tut's tomb has provided evidence of two hidden rooms. They say that scratching and markings on both the northern and western walls are similar to those found by Howard Carter on the entrance gate of King Tut's tomb. Carter discovered the treasure-packed burial in 1922. This indicates that the western and northern walls of Tutankhamun's tomb could hide two burial chambers. The investigation follows a similar claim by Nicholas Reeves, a British Egyptologist at the University of Arizona. Last month, he published a paper arguing that the high-resolution images of the tomb's walls show distinct linear traces pointing to the presence of two still unexplored chambers. He speculates that one such chamber contains the remains and possibly the intact grave goods from Queen Nefertiti. The results of the radar scans will be announced on November 4th. The same day, Tutankhamun's tomb was discovered. YouTube user Michael Thomas brings us a video containing what appears to be mysterious lights in a triangular formation in the parking lot of a Best Buy and a Target in Concord, New Hampshire. The Eyewitness Report says the video was taken at 7:07 p.m. on September 25, 2015.
@@ -1337,7 +1355,13 @@ Okay, well I understand that in Fukushima, what really was their undoing was the
 Well, that and there's another thing too. You know, you can scram a nuclear power plant and shut down the fission. Yes, but there's still an enormous amount of heat that's still there. That's gonna. You have to keep cooling the core, and when they lost all the offsite power too, and their cooling systems that were you know flooded, they lost the ability to cool the reactor core, and so they melted. They and honestly, the Japanese knew damn well that all of those reactors had melted down within the first couple of days of the accident. They actually watched cloud of radioactivity travel over Japan. It even went over Tokyo, and they didn't warn anybody. I mean, it reminded me of when they had the nuclear weapons tests in the United States and didn't warn people you know not to drink the milk and all that. So, yeah, sorry, I would get on a little bit of rant there, but it still makes me mad whenever I see those sorts of things happening.
 
 [02:18:48] Art Bell:  
-I remember back in the '80s, I worked for a large station in Las Vegas, KDWN, and I would have to go on the air every now and then and say, "People in precarious positions, and you know, window washers and all those kinds of people, please be aware that in 10 minutes or 15 minutes, whatever it was, there's going to be a detonation at the test site." And sure enough, there would be a detonation. And when there was, we would rocks back and forth. The building would go back and forth. Oh yes, yes, yes. I was around for that.
+I remember back in the '80s, I worked for a large station in Las Vegas, KDWN, and I would have to go on the air every now and then and say, "People in precarious positions, and you know, window washers and all those kinds of people, please be aware that in 10 minutes or 15 minutes, whatever it was, there's going to be a detonation at the test site." And sure enough, there would be a detonation. And when there was, we would rocks back and forth. The building would go back and forth.
+
+[02:19:19] Steven Starr:  
+Really?
+
+[02:19:20] Art Bell:  
+Oh yes, yes, yes. I was around for that.
 
 [02:19:24] Steven Starr:  
 A lot of those underground tests actually vented, and released huge amounts of radioactivity. The cancer rates there in Utah were just astronomical.

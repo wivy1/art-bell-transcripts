@@ -1574,13 +1574,13 @@ I would say, well, let me say 70%, 75%. I mean, I would not be surprised.
 Wow.
 
 [01:40:51] James Van Praagh:  
-Art, if it was that level, I really also would not be surprised. Because you know, many years past, they put mediums in these types of places thinking they were totally schizophrenic, yet they were just really sensitive people who were intuitives,
+Art, if it was that level, I really also would not be surprised. Because you know, many years past, they put mediums in these types of places thinking they were totally schizophrenic, yet they were just really sensitive people who were intuitives.
 
 [01:41:05] Art Bell:  
-Right?
+Right. Right.
 
-[01:41:05] James Van Praagh:  
-Right. And they were just talking to a spirit.
+[01:41:06] James Van Praagh:  
+And they were just talking to a spirit.
 
 [01:41:09] Art Bell:  
 Is a sensitive person who has not developed their talent more vulnerable to darker forces than the average person walking around oblivious to you know to these sorts of things?
@@ -2105,7 +2105,13 @@ Many times people say, "Well, I can't." If you do what you do, psychic phenomena
 Well, isn't there a plan for every baby born, and that plan was predestined by the mating of the sperm and the egg?
 
 [02:17:51] James Van Praagh:  
-Correct. Correct. So, you know, who's to say? Who's to say that there won't be those souls who come back to be part of this, be a part of this. I think that you know you can duplicate the physical body, but I don't think you can duplicate the spirit. So I think there is another spirit that would become into that body, knowing the ramifications, knowing that perhaps that the health of that clone might not be as strong as it would be with a regular reproduction. I mean, you know what I mean. Well, I guess that's what they found with Dolly the sheep, also.
+Correct. Correct. So, you know, who's to say? Who's to say that there won't be those souls who come back to be part of this, be a part of this. I think that you know you can duplicate the physical body, but I don't think you can duplicate the spirit. So I think there is another spirit that would become into that body, knowing the ramifications, knowing that perhaps that the health of that clone might not be as strong as it would be with a regular reproduction. I mean, you know what I mean.
+
+[02:18:20] Art Bell:  
+Well, I guess-
+
+[02:18:20] James Van Praagh:  
+That's what they found with Dolly the sheep, also.
 
 [02:18:22] Art Bell:  
 Yeah, I guess we're going to find out, and apparently pretty soon. First-time caller line, you're on the air with James Van Praagh. Hello.
@@ -2327,7 +2333,16 @@ You know what I would say, not any more than you had when they were alive.
 Exactly. Yeah, except you might not see it coming, as you did when they were alive. West of the Rockies, you're on the air with James Van Praagh. Hi.
 
 [02:28:55] Caller 18 (Darlene):  
-Hi. Oh, Art. You and James are my two favorite men. You're the greatest light workers. I'm so excited. Well, thank you. I'm Darlene from Seattle.
+Hi. Oh, Art. You and James are my two favorite men. You're the greatest light workers. I'm so excited.
+
+[02:29:03] James Van Praagh:  
+Well, thank you.
+
+[02:29:04] Art Bell:  
+Oh, thank you.
+
+[02:29:04] Caller 18 (Darlene):  
+I'm Darlene from Seattle.
 
 [02:29:07] Art Bell:  
 Okay.

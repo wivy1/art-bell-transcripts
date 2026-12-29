@@ -1520,13 +1520,31 @@ Of getting worse.
 Well, and at the present given rates of change, right? The question now continues. At present, rates of change, Richard. At what point would we reach, in your opinion, a cutoff where human life, fairly fragile in this environment, is no longer sustainable?
 
 [01:38:48] Richard C. Hoagland:  
-Well, looking at the past, looking at the long record of life on Earth, we find all kinds of interesting stuff that's happened. We find extinctions.
+Well, looking at the past, looking at the long record of life on Earth, we find all kinds of interesting stuff that's happened.
+
+[01:38:56] Art Bell:  
+You bet.
+
+[01:38:56] Richard C. Hoagland:  
+We find extinctions. They're mysterious.
 
 [01:38:57] Art Bell:  
 Yeah, that's what I'm talking about.
 
 [01:38:58] Richard C. Hoagland:  
-We find migrations. Yep. All right. Yep. Life is not totally predictable, and models that claim that what's going on now is going to go on forever are frankly not science. They're wishful thinking. My intuition is of you know it has two components. The bad news is things are definitely changing, not changing for the better. The good news is if we figure this out, we understand it, we can intervene. In other words, the bottom line here, Art, is that we have got to go from type zero to type one
+We find migrations.
+
+[01:39:00] Art Bell:  
+Yep.
+
+[01:39:00] Richard C. Hoagland:  
+All right?
+
+[01:39:01] Art Bell:  
+Yep.
+
+[01:39:03] Richard C. Hoagland:  
+Life is not totally predictable, and models that claim that what's going on now is going to go on forever are frankly not science. They're wishful thinking. My intuition is of you know it has two components. The bad news is things are definitely changing, not changing for the better. The good news is if we figure this out, we understand it, we can intervene. In other words, the bottom line here, Art, is that we have got to go from type zero to type one
 
 [01:39:35] Art Bell:  
 And damn quickly.

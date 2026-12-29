@@ -71,7 +71,13 @@ All right.
 All right. Take care. I'm losing my mind line. I couldn't resist. Area code 575-208-7787. And boy, that line is filling up awfully fast. Nevertheless, I'm going to go over here to Matthew. I think. Hello, Matthew. You're on the air.
 
 [00:11:19] Caller 2 (Matthew):  
-Well, well, Mister Bell. Yes, indeed. How are you? I hope I'm sounding okay here.
+Well, well, Mister Bell.
+
+[00:11:21] Art Bell:  
+Yes, indeed.
+
+[00:11:22] Caller 2 (Matthew):  
+How are you? I hope I'm sounding okay here.
 
 [00:11:25] Art Bell:  
 You're sounding fine, and I don't rule out the fact that people calling on Skype may also be losing their minds. So, if that's the case, you know.
@@ -863,7 +869,13 @@ I would too.
 I didn't see it.
 
 [00:53:09] Art Bell:  
-All right. Well, listen. Thank you very, very much for the call. I would have run too. No doubt about that. Anything that puts giant dents in the back of the car, good lord. Well, we do shows on Bigfoot a lot, as you know. It's one of the things we follow, and there you have it. Sounded like a real story to me. And let's go to our "I'm losing my mind" line. Hello. Hello. Hello. Yes, hello.
+All right. Well, listen. Thank you very, very much for the call. I would have run too. No doubt about that. Anything that puts giant dents in the back of the car, good lord. Well, we do shows on Bigfoot a lot, as you know. It's one of the things we follow, and there you have it. Sounded like a real story to me. And let's go to our "I'm losing my mind" line. Hello.
+
+[00:53:41] Caller 10 (Russell):  
+Hello? Hello?
+
+[00:53:42] Art Bell:  
+Hello. Yes, hello.
 
 [00:53:44] Caller 10 (Russell):  
 Oh, okay. It's me then. Okay. My name is Russell. By the way,
@@ -899,7 +911,13 @@ Okay, all right. Listen, Russell. Number one, number one, turn off your device. 
 I will leave the room.
 
 [00:54:24] Art Bell:  
-All right, leave the room. Yes.
+All right, leave the room.
+
+[00:54:25] Caller 10 (Russell):  
+Better?
+
+[00:54:25] Art Bell:  
+Yes.
 
 [00:54:26] Caller 10 (Russell):  
 Is that better?
@@ -1181,10 +1199,10 @@ Yes.
 Yes. This is the losing my mind line, right?
 
 [01:04:43] Art Bell:  
-Yes. Yes.
+Yes.
 
 [01:04:44] Caller 14:  
-Well, I'm definitely feel like I'm losing my mind.
+Yes, well, I'm definitely feel like I'm losing my mind.
 
 [01:04:48] Art Bell:  
 Are you going quickly or a little bit at a time every day?

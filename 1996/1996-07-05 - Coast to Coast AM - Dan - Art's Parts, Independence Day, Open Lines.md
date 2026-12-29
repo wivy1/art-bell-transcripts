@@ -1185,7 +1185,7 @@ I'm not generating any profits,
 And how are you paying for it?
 
 [01:29:05] Art Bell:  
-What testing has been done and will be done comes out of my pocket and that of Linda Moulton Howe.
+What testing has been done and will be done comes out of my pocket and that of Linda Howe.
 
 [01:29:13] Caller 10:  
 Oh wow.
@@ -1196,8 +1196,8 @@ Oh wow, is right. Yeah.
 [01:29:15] Caller 10:  
 Have you asked for any contributions that people might?
 
-[01:29:19] Art Bell:  
-No.
+[01:29:18] Art Bell:  
+No. No.
 
 [01:29:22] Caller 10:  
 Have you thought about that?
@@ -2588,7 +2588,7 @@ Yes.
 Don't get an extra size large Coke or something, you know, or you'll be part of the SRO crowd. West of the Rockies, you're on the air. Hi.
 
 [02:32:46] Caller 33 (Hitman):  
-Hey, Art. This is Hitman from Tucson.
+Hey, Art. This is Hitman from Tucson. How you doing tonight?
 
 [02:32:48] Art Bell:  
 Yes, sir. I'm fine.
@@ -2815,7 +2815,11 @@ With the knowledge that there's other things in this universe and other things t
 [02:40:10] Art Bell:  
 That's right.
 
-Yeah. Thank you, my friend.
+[02:40:10] Caller 35 (Mike):  
+Yeah.
+
+[02:40:11] Art Bell:  
+Thank you, my friend.
 
 [02:40:11] Caller 35 (Mike):  
 Uh huh.

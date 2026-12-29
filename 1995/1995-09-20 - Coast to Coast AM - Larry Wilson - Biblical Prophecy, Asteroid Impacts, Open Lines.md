@@ -1447,10 +1447,16 @@ Seems seems like we you know, we put ourselves into, you know, worrying so much 
 Well, then, then go ahead, sir. And say something else.
 
 [01:55:00] Caller 12:  
-Well, that's what I meant. Is that in the, you know, it's the. Yes, the quickening, you know. The
+Well, that's what I meant. Is that in the, you know, it's the-
+
+[01:55:07] Art Bell:  
+Yes?
+
+[01:55:07] Caller 12:  
+The quickening, you know.
 
 [01:55:08] Art Bell:  
-Well, now now here you go.
+The quick- Well, now now here you go.
 
 [01:55:10] Caller 12:  
 Yeah, you know it's like.
@@ -1498,7 +1504,13 @@ Well, I really just really needed this. This comes from Diane, listening to KMPC
 It sure is, and this is going to rock you. It's rocking me. I'm already in a very-I don't know what the right word for my mood is this morning. Sort of melancholy, thoughtful, introspective, and this just really rips it. So I'm going to now read Diane, Diane's fax to me from Los Angeles, and I've already had about 10 calls confirming it. So here we go. Brace yourself, Art. Regarding last night's story about the Hollywood Hills mortuary, they first reported two Latinos. Now they say that one is named Gonzalez. The other looks dark, but his name is Brandon Christopher. On KMPC just now, on the half-hour news, it was reported that he is Warren Christopher's grandnephew. These are people who are alleged charged with having sex with the dead. Also, the one woman in a casket was 45 years old. The other, in the preparation room, on the table, was 75 years old. They will get a maximum of three years. That's the story as I have it. In Los Angeles, you're on the air. Hello.
 
 [02:01:44] Caller 13 (John):  
-Hello, Art. This is John. Greetings from the IRC Art Bell Channel. How are you doing? And I just want to confirm that report. I heard that on KMPC 710 here in Los Angeles, and they did confirm that it was Warren Christopher's grandnephew. I don't know the fellow's first name, but the last name was Christopher.
+Hello, Art. This is John. Greetings from the IRC Art Bell Channel.
+
+[02:01:49] Art Bell:  
+How are you doing?
+
+[02:01:50] Caller 13 (John):  
+And I just want to confirm that report. I heard that on KMPC 710 here in Los Angeles, and they did confirm that it was Warren Christopher's grandnephew. I don't know the fellow's first name, but the last name was Christopher.
 
 [02:02:02] Art Bell:  
 Brandon Christopher, I have here. Yeah. My God. You know, I actually don't know what else to say about it. My God.

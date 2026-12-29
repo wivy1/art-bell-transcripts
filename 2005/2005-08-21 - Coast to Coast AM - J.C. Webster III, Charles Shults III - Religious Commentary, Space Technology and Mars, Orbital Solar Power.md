@@ -684,7 +684,13 @@ His what?
 Why didn't you just come on, buddy? Come on down to the compound. Come on down.
 
 [00:27:08] Art Bell:  
-All right, all right. Go on down and see J.C.
+All right, all right.
+
+[00:27:10] J.C. Webster III:  
+We'll be waiting for you.
+
+[00:27:10] Art Bell:  
+Go on down and see J.C.
 
 [00:27:12] J.C. Webster III:  
 Come on down.
@@ -1119,7 +1125,7 @@ The caller, the caller, hold on, caller. He makes a good point. Jesus would be g
 Not when he comes back. Not when he comes back. He's going to be riding with the point of the sword of Jesus for the justice of Jesus.
 
 [00:34:28] Caller 7:  
-You know what? I think that you know in the revelation it talks about that in the last day there'll be doctrines of devils, and you're one of them. And you know what? You're so full of crap, and you should not be yelling.
+You know what? I think that you know in the revelation it talks about that in the last day there'll be doctrines of devils, and you're one of them. And you know what? You're so full of crap, and you should not be yelling up on me.
 
 [00:34:42] J.C. Webster III:  
 You have a foul mouth.
@@ -1445,7 +1451,13 @@ I believe the first setup could be done in orbit and flying for roughly $3 billi
 $3 billion. That would be a demonstrator craft.
 
 [00:50:57] Charles Shults III:  
-That's correct. But understand that once it's up there, it provides the economic impetus to complete the system to build more of them. And once you've got money coming in, people are going to sign on. Anybody who sees an opportunity like this will invest in it. Oh well, perhaps we could replace 85% of our fuel consumption if we went to orbital solar power.
+That's correct. But understand that once it's up there, it provides the economic impetus to complete the system to build more of them. And once you've got money coming in, people are going to sign on. Anybody who sees an opportunity like this will invest in it.
+
+[00:51:12] Art Bell:  
+Oh, well, perhaps.
+
+[00:51:12] Charles Shults III:  
+I estimate we could replace 85% of our fuel consumption if we went to orbital solar power.
 
 [00:51:18] Art Bell:  
 Do we have the? Do we have collectors that are efficient enough now and would withstand the environment of space for a long period of time?

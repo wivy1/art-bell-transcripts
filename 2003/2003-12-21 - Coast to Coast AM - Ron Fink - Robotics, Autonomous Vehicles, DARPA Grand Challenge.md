@@ -3534,7 +3534,7 @@ We may be getting to the root of why DARPA really dropped you.
 It may be you know who knows.
 
 [02:41:49] Art Bell:  
-It's your attitude. Wild card line. You're on the air with Ron "Wildman" Fink, actually. Yeah.
+It's your attitude. Wild card line. You're on the air with Ron "Wildman" Fink, actually. Yes, hello.
 
 [02:41:56] Caller 12:  
 Hey, Art.

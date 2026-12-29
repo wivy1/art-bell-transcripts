@@ -703,10 +703,10 @@ Yeah, he's just a weird guy. That's all.
 So all these people would appear abnormally normal, if you can put it that way.
 
 [01:22:35] David Jacobs:  
-So to speak. Yeah.
+So to speak.
 
-[01:22:37] Art Bell:  
-All right. I get questions, professor, as we go on with the program. Chris in Madison, Wisconsin, asks a pretty interesting question: Can hubrids read our minds?
+[01:22:36] Art Bell:  
+Yeah. All right. I get questions, professor, as we go on with the program. Chris in Madison, Wisconsin, asks a pretty interesting question: Can hubrids read our minds?
 
 [01:22:51] David Jacobs:  
 Yes, they can. They can tell what you're thinking. They have to stare at you. They can and they can tell what you're thinking. Now, having said that, it's not as clear cut as you might think. It is possible for abductees to hide things in their mind. How they do this, I don't know, and have other thoughts come to the forefront, which they will be glad to have the person know. But in general, yes, they can read. I'm going into the fine points here, but in general, they can read people's minds. They talk telepathically, which automatically gives them entree, and they can do other. I won't even go into it. They can do other things. They can stare at people from a distance of an inch or so, right into their eyes, just like gray aliens do routinely for humans that we've known about since I wrote my book Secret Life back in '92, and they can do that also. And they can dig deeper, and they can see what a person was doing, and they can do most of the things neurologically that gray aliens can do.

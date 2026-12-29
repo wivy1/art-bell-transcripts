@@ -2354,9 +2354,15 @@ All right. Well, we did earlier, but we will again, John.
 [02:17:30] John Lear:  
 MJ-12 was the government secret review body that was put together by President Truman in 1947 to review and decide what to do about the alien threat, if any.
 
-It was given teeth by President Eisenhower when he got in, and regretted by President Eisenhower when he got out. He said, "Beware the military industrial complex," which
+It was given teeth by President Eisenhower when he got in, and regretted by President Eisenhower when he got out. He said, "Beware the military industrial complex,"
 
-MJ-12 for the people who don't believe that MJ-12 exists. My source for the existence of MJ-12 was Jimmy Doolittle, and since he's passed away now, I don't mind saying that that was my source. He confirmed to me that it did exist.
+[02:17:57] Art Bell:  
+He sure did.
+
+[02:17:57] John Lear:  
+which MJ-12 essentially run.
+
+For the people who don't believe that MJ-12 exists, my source for the existence of MJ-12 was Jimmy Doolittle, and since he's passed away now, I don't mind saying that that was my source. He confirmed to me that it did exist.
 
 [02:18:15] Art Bell:  
 All right, on the wild card line, you're on the air with John Lear.

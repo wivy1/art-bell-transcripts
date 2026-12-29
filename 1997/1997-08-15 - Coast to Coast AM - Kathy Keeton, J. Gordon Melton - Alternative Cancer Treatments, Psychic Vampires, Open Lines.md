@@ -716,10 +716,16 @@ She's right here.
 Hi.
 
 [00:30:27] Kathy Keeton:  
-I don't know anything about that. I'm sorry. Have you ever heard of that?
+I don't know anything about that. I'm sorry.
 
-[00:30:31] Caller 5:  
-No. Okay, I don't know the chemical compound of ethers, but it must cure cancer.
+[00:30:29] Caller 5:  
+Have you ever heard of that?
+
+[00:30:31] Kathy Keeton:  
+No.
+
+[00:30:32] Caller 5:  
+Okay, I don't know the chemical compound of ether, but it must cure cancer.
 
 [00:30:38] Kathy Keeton:  
 Well, I really don't. I've never heard about that.
@@ -731,7 +737,7 @@ You've never heard of that?
 No.
 
 [00:30:43] Caller 5:  
-Oh wow. Maybe I can get the information to your art and mail it out to you.
+Oh wow. Maybe I can get the information to you, Art, and mail it out to you.
 
 [00:30:48] Art Bell:  
 All right. Be happy to receive it. Thank you. West of the Rockies, you're on the air with Kathy Keeton and Art Bell. Hello.
@@ -1384,16 +1390,34 @@ Yeah. I heard last night when you were talking to the fidget guy, you had that f
 Ed Dames.
 
 [01:07:52] Caller 14 (Ryan):  
-That's it. Yeah. Yes, waiting patiently to find that. When is he going to be on?
+That's it.
+
+[01:07:53] Art Bell:  
+Yeah.
+
+[01:07:53] Caller 14 (Ryan):  
+Yes, waiting patiently to find that out. When is he going to be on?
 
 [01:07:55] Art Bell:  
-Next week. We'll do it next week for sure.
+Next week. We'll do it next-
+
+[01:07:56] Caller 14 (Ryan):  
+Next week?
+
+[01:07:57] Art Bell:  
+Sure.
 
 [01:07:58] Caller 14 (Ryan):  
 Also,
 
 [01:07:59] Art Bell:  
-It might comfort you to know that I don't know what he's going to say. Ed never tells me ahead of time what he's going to say, so I don't know either.
+It might comfort you to know
+
+[01:08:01] Caller 14 (Ryan):  
+Yeah.
+
+[01:08:01] Art Bell:  
+That I don't know what he's going to say. Ed never tells me ahead of time what he's going to say, so I don't know either.
 
 [01:08:06] Caller 14 (Ryan):  
 Oh, I'm waiting with bated breath.
@@ -2473,7 +2497,19 @@ If you're not careful.
 You're not a cannibal, Claude.
 
 [02:08:01] Caller 23 (Claude):  
-Well, or are you? Ah, boy! What you would define?
+Well, uh-
+
+[02:08:04] Art Bell:  
+Or are you?
+
+[02:08:06] Caller 23 (Claude):  
+Uh-
+
+[02:08:08] Art Bell:  
+Oh, boy.
+
+[02:08:08] Caller 23 (Claude):  
+Depends on what you would dis- uh, define.
 
 [02:08:10] Art Bell:  
 Well, I guess in the very strictest sense, one who takes the blood from others, animals or humans, could be considered to be a cannibal.
@@ -4432,10 +4468,16 @@ And I was thinking from the description of him, he almost sounds more like a lou
 You live. There's no swamps in Vancouver.
 
 [03:10:12] Caller 38 (Darren):  
-No, just the fact that he lived in a swamp.
+No, no, no.
 
-[03:10:14] Art Bell:  
-I see. Yeah. That he lived in the swamp sounded pretty real, didn't he?
+[03:10:12] Art Bell:  
+Oh, just the fact that he lived in a swamp. I see.
+
+[03:10:14] Caller 38 (Darren):  
+Yeah. That he lived in the swamp.
+
+[03:10:16] Art Bell:  
+Sounded pretty real, didn't he?
 
 [03:10:18] Caller 38 (Darren):  
 Yeah, he did actually. I was listening to some of the other people, and they didn't sound quite so real. But
@@ -4564,7 +4606,13 @@ Yeah, you lose credibility whenever you
 Yeah. Okay, well, you're dissatisfied with your life.
 
 [03:14:29] Caller 39:  
-Yeah, it's not a bed of roses. No, and some things haven't come up tonight that really alarm me. From just an understanding, I you know I don't want to get too carried away, but let me just say this: they haven't talked about why the age living in were able to live longer, and it all relates to filtering of blood. I mean, people out there are criticizing the taking of blood, but if you think about it, people get up in the morning and they fry the fetuses of yellow fetuses that look like clots. They cook meat until it smells like it's been freshly killed, so it's got that it emits that aroma. I mean, that's more disgusting than blood ever is. And the blood that is preferred is another vampire, simply because it's been filtered twice. It's so.
+Yeah, it's, um-
+
+[03:14:29] Art Bell:  
+So it's not a bed of roses.
+
+[03:14:32] Caller 39:  
+No, and some things haven't come up tonight that really alarm me. From just an understanding, I you know I don't want to get too carried away, but let me just say this: they haven't talked about why the age living in were able to live longer, and it all relates to filtering of blood. I mean, people out there are criticizing the taking of blood, but if you think about it, people get up in the morning and they fry the fetuses of yellow fetuses that look like clots. They cook meat until it smells like it's been freshly killed, so it's got that it emits that aroma. I mean, that's more disgusting than blood ever is. And the blood that is preferred is another vampire, simply because it's been filtered twice. It's so.
 
 [03:15:24] Art Bell:  
 In other words, a really good way to feed is on another vampire.

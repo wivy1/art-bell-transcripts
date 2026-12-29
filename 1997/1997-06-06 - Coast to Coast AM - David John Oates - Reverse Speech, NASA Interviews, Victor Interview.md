@@ -230,7 +230,37 @@ This marriage will not work, which brings up a whole bunch of questions about wh
 We feel like there are at least two people on the face of this earth that know who did this, and that is the killer, and someone that that person may have confided in.
 
 [00:26:39] David John Oates:  
-Okay, she yeah, she says there's at least two people who know the killer and someone who that that person may have confided in. And backwards, we hear her say, I am that person. I'm the person. Oh my. I'm the person. And once more, and then I'm the person. And then there's one more reversal. She says, "Seen that rape." Seen that rape. Seen that rape. There, and she's clearly said, "Seen that rape." Correct. Yeah, the implications of that one are fairly obvious. I don't need to elaborate on it. And actually, let me just do one one more on Patsy Ramsey, and then we'll move off of this onto a different topic. And this is right at the very beginning of her press conference where she introduces herself. And see, this is the app. This is the implications of reverse speech. Once every 10 or 15 seconds, as clear as these ones I'm playing you now, the unconscious mind is putting out very clear and precise phrases that are what we are thinking and feeling at the time of speaking. Yes. And I planned the note.
+Okay, she yeah, she says there's at least two people who know the killer and someone who that that person may have confided in. And backwards, we hear her say, I am that person.
+
+[00:26:52] Patsy Ramsey (recording):  
+I'm the person.
+
+[00:26:54] Art Bell:  
+Oh my.
+
+[00:26:55] Patsy Ramsey (recording):  
+I'm the person.
+
+[00:26:56] David John Oates:  
+And once more, and then-
+
+[00:26:58] Patsy Ramsey (recording):  
+I'm the person.
+
+[00:26:59] David John Oates:  
+And then there's one more reversal. She says, "Seen that rape."
+
+[00:27:03] Patsy Ramsey (recording):  
+Seen that rape. Seen that rape.
+
+[00:27:07] David John Oates:  
+There, and-
+
+[00:27:08] Art Bell:  
+She's clearly said, "Seen that rape."
+
+[00:27:10] David John Oates:  
+Correct. Yeah, the implications of that one are fairly obvious. I don't need to elaborate on it. And actually, let me just do one one more on Patsy Ramsey, and then we'll move off of this onto a different topic. And this is right at the very beginning of her press conference where she introduces herself. And see, this is the app. This is the implications of reverse speech. Once every 10 or 15 seconds, as clear as these ones I'm playing you now, the unconscious mind is putting out very clear and precise phrases that are what we are thinking and feeling at the time of speaking. Yes. And I planned the note.
 
 [00:27:53] Art Bell:  
 A little bit faster. Now you know I don't like the slower versions. Now that's just because I guess I've heard so much of it, but I really more clearly hear the regular speed version.
@@ -782,7 +812,13 @@ Oh yeah, I love kids. You know, and people are finding these just on the simple 
 To learn what your child is thinking, even before it says so forward, and you know, I wonder if in all cases that would be good.
 
 [01:05:10] David John Oates:  
-Well, obviously because obviously my whole approach is we must find and understand the truth and become congruent because we have been shutting ourselves off from what's going on, both with our kids and our friends and our society for too long. We must change. We must change. Yes. That's my message. If I had a message, that's the message. At the time, the truth is here. We cannot grow and advance as a society. Our kids cannot grow to become healthy individual beings unless we can see what's happening as they begin to grow up. Yes. Certainly, that's what I've done with my kids. I've you know been analysing them since they were born. Okay.
+Well, obviously because obviously my whole approach is we must find and understand the truth and become congruent because we have been shutting ourselves off from what's going on, both with our kids and our friends and our society for too long. We must change. We must change. Yes. That's my message. If I had a message, that's the message. At the time, the truth is here. We cannot grow and advance as a society. Our kids cannot grow to become healthy individual beings unless we can see what's happening as they begin to grow up.
+
+[01:05:45] Art Bell:  
+Yes.
+
+[01:05:45] David John Oates:  
+You know. Certainly, that's what I've done with my kids. I've you know been analysing them since they were born. Okay.
 
 [01:05:54] Art Bell:  
 Are you ready?
@@ -1025,7 +1061,13 @@ And backwards he says I'm afraid of that. Afraid it's the one. Afraid of that? A
 Oh no, it's not. The one. I'm sorry, David. David. David. I'm sorry, I messed up your. No, that's fine. I'll do it again. I'm sure. I'm going to learn to keep my shut. I sit here mind blown at what I'm hearing, and so I tend to obscure the second one. You were on. Do it again.
 
 [01:20:21] David John Oates:  
-Right. Afraid of that. Afraid of that. I'm. Afraid of that. Afraid of that. I'm. Yeah. Yeah. He's afraid. He's afraid that what's the one? Is this an antimatter cloud or is this what? You know. And so you've got to realize with reversals, you're actually getting footnotes from the unconscious. It's probably a far better term than the total truth. You get little snippets of thoughts here and there. Yes. You know. And you've really got to you've really got to put the whole picture together.
+Right. Afraid of that. Afraid of that. I'm. Afraid of that. Afraid of that. I'm. Yeah. Yeah. He's afraid. He's afraid that what's the one? Is this an antimatter cloud or is this what? You know. And so you've got to realize with reversals, you're actually getting footnotes from the unconscious. It's probably a far better term than the total truth. You get little snippets of thoughts here and there.
+
+[01:20:45] Art Bell:  
+Yes.
+
+[01:20:45] David John Oates:  
+You know. And you've really got to you've really got to put the whole picture together.
 
 [01:20:50] Art Bell:  
 In other words, for example, he was commenting on this cloud or whatever it was. This burst of energy. Right. And, re in reverse, wasn't really necessarily certain what it was, but you could hear how concerned about it he was.
@@ -1235,22 +1277,22 @@ Okay. So now we're moving right along, and they're talking about mapping.
 Shortly after it got there, when the mapping began that year, Viking Orbiter One sent back the picture, and somebody noticed it on there. And it's kind of a neat thing.
 
 [01:36:09] David John Oates:  
-Jim, he's trying to downplay the face on Mars, is what he's doing. And back with there's two reversals. First one says they scanned it. They scanned it.
+Jim, he's trying to downplay the face on Mars, is what he's doing. And backward, there's two reversals. First one says they scanned it.
+
+[01:36:17] Don Savage (recording):  
+They scanned it. They scanned it.
+
+[01:36:20] David John Oates:  
+Did you hear that one okay?
 
 [01:36:21] Art Bell:  
-They scanned it.
+They scanned it. Yes.
 
-[01:36:21] David John Oates:  
-Did you hear that one? Okay.
-
-[01:36:22] Art Bell:  
-They scanned it. Yes. Scanned it.
-
-[01:36:23] David John Oates:  
-And then, very clear reversal.
+[01:36:22] David John Oates:  
+Scanned it. And then, very clear reversal. We're involved-
 
 [01:36:27] Art Bell:  
-We're involved. Wait a minute! Wait a minute! Wait a minute! Was it scanned or scammed?
+Wait a minute! Wait a minute! Wait a minute! Was it scanned or scammed?
 
 [01:36:31] David John Oates:  
 You know, someone brought that up in class, and that's a very good question. And I went over this one. We went over this one probably a dozen times.
@@ -2246,7 +2288,13 @@ Okay, here's the forwards. I suppose I felt sorrow. I felt. And then I felt lost
 You know, the reverse was almost better than the forward.
 
 [02:31:00] David John Oates:  
-Yeah. Oh yeah. Really. Oh wow. Really, really, really, really much though. Okay. What are we going to move on to next? I'm. Yeah. I'm not playing all of these. You can go to my website at `www.reversespeech.com` to hear the entire transcript. Here's an interesting one. He's. It's a little bit out of context. But you've just asked him about them moving from S five from Area 51 to S five, and this is after he says that, or I think it's just before.
+Yeah. Oh yeah. Really.
+
+[02:31:01] Art Bell:  
+Oh wow.
+
+[02:31:02] David John Oates:  
+Really, really, really, really much so. Okay. What are we going to move on to next? I'm. Yeah. I'm not playing all of these. You can go to my website at `www.reversespeech.com` to hear the entire transcript. Here's an interesting one. He's. It's a little bit out of context. But you've just asked him about them moving from S five from Area 51 to S five, and this is after he says that, or I think it's just before.
 
 [02:31:36] Victor (recording):  
 On your own show, the with Whitley Strieber, there was something he said that that struck me so so singularly that I wrote it down. As a matter of fact, I have it here on a scrap of paper. He said, "This is the face that mankind is turning to this other world." And I suppose, to some extent, that was my motive for attempting to place this before the public.
@@ -2339,10 +2387,22 @@ Wow.
 Yeah.
 
 [02:38:16] Art Bell:  
-Well, I mean that's just flat, as clear as it is forward. Oh, better
+Well, I mean that's just flat, as clear as it is forward.
+
+[02:38:21] David John Oates:  
+Oh.
+
+[02:38:21] Art Bell:  
+Maybe even better.
 
 [02:38:22] David John Oates:  
-It. Yeah. Oh yeah. Yeah. I was just done with these reverses. I've been. You can see why I've been itching at the bit to get and play them.
+Yeah.
+
+[02:38:23] Art Bell:  
+Wow.
+
+[02:38:23] David John Oates:  
+Oh yeah. Yeah. I was just stunned with these reversals. I've been. You can see why I've been itching at the bit to get and play them.
 
 [02:38:30] Art Bell:  
 That's chomping at the bit.
@@ -2375,7 +2435,13 @@ And then we'll move on and we'll do a few famous ones and take some calls in the
 Yeah, I'd love to take some calls on this one.
 
 [02:40:01] Art Bell:  
-You'll get some calls, all right? I'm sure. All right, David, hang tough, and we'll be back. And I mean hang tough because this has been some pretty rough stuff. If you want a copy of this program and you ought to want one, you can get it at 1-800-917-4278. It will be a total of a five-hour show. That's 1-800-917-4278. I'm Art Bell and this is CBC.
+You'll get some calls, all right.
+
+[02:40:03] David John Oates:  
+I'm sure.
+
+[02:40:04] Art Bell:  
+All right, David, hang tough, and we'll be back. And I mean hang tough because this has been some pretty rough stuff. If you want a copy of this program and you ought to want one, you can get it at 1-800-917-4278. It will be a total of a five-hour show. That's 1-800-917-4278. I'm Art Bell and this is CBC.
 
 [02:40:29] Unknown Speaker 6 (recording):  
 The talk station, AM 1500, KSTP. You know the man.
@@ -2708,7 +2774,13 @@ Right.
 I'm just wondering if this thing's already on the way, and they're watching it.
 
 [02:54:16] David John Oates:  
-Well, I think they're definitely searching for it. The reversal "They're all saying it's out there," you know, certainly speaks for that, and they're looking- they're looking for what- for some asteroid that could threaten the Earth. So, sure. And I'm very familiar with biblical prophecy. So being raised as a preacher's kid, oh yes, I know all about it. And actually, the one prophecy I like to quote is that Jesus said in the last days every secret hidden in the heart of man will be shouted from the highest mountain tops and I think that's part of the mission of reverse speech just to get my little religious plug in there.
+Well, I think they're definitely searching for it. The reversal "They're all saying it's out there," you know, certainly speaks for that, and they're looking- they're looking for what- for some asteroid that could threaten the Earth. So, sure. And I'm very familiar with biblical prophecy. So being raised as a preacher's kid-
+
+[02:54:39] Art Bell:  
+Oh yes.
+
+[02:54:40] David John Oates:  
+I know all about it. And actually, the one prophecy I like to quote is that Jesus said in the last days every secret hidden in the heart of man will be shouted from the highest mountain tops and I think that's part of the mission of reverse speech just to get my little religious plug in there.
 
 [02:54:56] Caller 5 (Dan):  
 Uh-huh. Well, you're doing a great job and I'm-
@@ -3008,7 +3080,19 @@ Well, yeah, you can't listen to all of this without feeling that way. There's no
 And also, I've always been a little bit cynical about the government, but I'm a lot more cynical right now. And I think with programs like this, I think that this just takes a lot of the trust and the belief in the government and what's going on and I just hope there's some way that all the Americans that are listening right now can affect NASA in some way from putting pressure on the legislators to really put some pressure on NASA. But right now, Art, my mind is so blown. I swear that I don't know how many cigarettes I've smoked just trying to calm myself down. But I'm thoroughly amazed and I just want to say God bless you and God bless David there. Oh wow, you guys are just amazing and I'm so I'm just so blown away that's really all I can say and I just got to get going. All right, thank you.
 
 [03:08:56] David John Oates:  
-I understand how he feels. I tell you what, since my house burned down two months ago, my whole life has been turned upside down. I've seen things that I used to read about in conspiracy books, and here I am living it. Living it. I am not. It's just. I'm shocked. I really am.
+I understand how he feels. I tell you what, since my house burned down two months ago, my whole life has been turned upside down. I've seen things that I used to read about in conspiracy books, and here I am living it.
+
+[03:09:10] Art Bell:  
+Living it.
+
+[03:09:10] David John Oates:  
+Living it.
+
+[03:09:11] Art Bell:  
+I know that.
+
+[03:09:11] David John Oates:  
+Man, it's just. I'm shocked. I really am.
 
 [03:09:15] Art Bell:  
 East of the Rockies, you're on the air with David Oates. Hi.
