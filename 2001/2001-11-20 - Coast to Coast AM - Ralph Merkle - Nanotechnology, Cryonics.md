@@ -192,11 +192,11 @@ The pornographicization of the media.
 [00:21:21] Art Bell:  
 Wait, wait, wait, wait. Let's have an adult discussion about this. Now, now look. If science,
 
-[00:21:29] Caller 3 (J.C.):  
-No,
+[00:21:28] Caller 3 (J.C.):  
+Here you go insulting me again!
 
-[00:21:30] Art Bell:  
-I'm not insulting. I'm trying to have a dialogue with you.
+[00:21:29] Art Bell:  
+No, I'm not insulting. I'm trying to have a dialogue with you.
 
 [00:21:32] Caller 3 (J.C.):  
 Every time I talk to you, it's insultation from you.
@@ -220,7 +220,13 @@ Pornographers.
 This is.
 
 [00:22:06] Art Bell:  
-Pornographers did not create Star Trek. Why? Star Trek is one of my favorite programs.
+Pornographers did not create Star Trek. Why would you-
+
+[00:22:09] Caller 3 (J.C.):  
+Haven't you ever seen that show?
+
+[00:22:09] Art Bell:  
+Star Trek is one of my favorite programs.
 
 [00:22:11] Caller 3 (J.C.):  
 It's a pornographic. It's pornographic. Star Trek. Yes.
@@ -1282,10 +1288,10 @@ Wow.
 And that's rather a remarkable thing. Now, that's just one of the things that nanomedicine promises. That's one of the capabilities that's likely to occur again. It's a few decades away, but for all of you folks out there who expect to be around for a few more decades, this is something that you could benefit from.
 
 [01:26:56] Art Bell:  
-What about cancer? Cancer is the out of control growth of cellular material, right? In other words, yeah,
+What about cancer? Cancer is the out of control growth of cellular material, right? In other words-
 
 [01:27:03] Ralph Merkle:  
-It's your own cells gone wild.
+Yeah, it's your own cells gone wild.
 
 [01:27:06] Art Bell:  
 It's like gray. It's like gray goo in your body.
@@ -1378,10 +1384,10 @@ Cryonics.
 Yeah.
 
 [01:33:50] Art Bell:  
-What do you know about cryonics? Now, I've interviewed a few people who are actually involved in cryonics. Now, they have in their business frozen heads and frozen. At Alcor.
+What do you know about cryonics? Now, I've interviewed a few people who are actually involved in cryonics. Now, they have in their business frozen heads and frozen-
 
-[01:34:03] Ralph Merkle:  
-Well, I'm signed up with Alcor.
+[01:34:02] Ralph Merkle:  
+That's Alcor. Well, I'm signed up with Alcor.
 
 [01:34:05] Art Bell:  
 Oh, you are?
@@ -1705,13 +1711,19 @@ I think you know I'm not religious, so I really can't speak authoritatively on t
 I sense that,
 
 [01:46:47] Ralph Merkle:  
-But it's certainly the case that people who are religious are signed up, and in essence, they have a feeling that they are put here to do God's work. And if they can live for a longer period of time, if they can stay here longer than they have a duty,
+But it's certainly the case that people who are religious are signed up, and in essence, they have a feeling that they are put here to do God's work. And if they can live for a longer period of time, if they can stay here longer, then they have a duty
 
 [01:47:06] Art Bell:  
-They can do more work
+They can do more work.
 
 [01:47:07] Ralph Merkle:  
-Because you can do better. And if you look at the various religions of the world, you usually find that suicide is viewed as a bad idea, and staying alive and continuing to do the work that you were put on this earth for is a good thing. So I think, by and large, there is a lot of support in sort of the theological structure for this. And certainly, if you talk with people who are involved in cryonics and who are religious, they find it to be a very good idea to live longer and continue to do the work.
+to do so because you can do better.
+
+[01:47:09] Art Bell:  
+Mm-hmm.
+
+[01:47:09] Ralph Merkle:  
+And if you look at the various religions of the world, you usually find that suicide is viewed as a bad idea, and staying alive and continuing to do the work that you were put on this earth for is a good thing. So I think, by and large, there is a lot of support in sort of the theological structure for this. And certainly, if you talk with people who are involved in cryonics and who are religious, they find it to be a very good idea to live longer and continue to do the work.
 
 [01:47:49] Art Bell:  
 Do you personally doubt that we have immortal souls? Do you personally doubt that we have immortal souls?
@@ -2209,13 +2221,22 @@ Well, now that's I can't really answer that question directly, but I can point o
 I'm sorry to interrupt, Doctor. I think I gave even a better analogy. That lady who was gone for 45 minutes, temperature lowered, all vitals gone, brain activity ceasing, the heart not pumping, the blood gone. Where was she? She came back.
 
 [02:22:07] Caller 14:  
-Yeah, yeah. That definitely poses an interesting question about where the consciousness goes or where it is. Yes.
+Yeah, yeah. That definitely poses an interesting question about where the consciousness goes or where it is.
+
+[02:22:13] Art Bell:  
+Yes.
 
 [02:22:13] Ralph Merkle:  
 Or even where does the soul go when you're asleep? So you know.
 
 [02:22:17] Caller 14:  
-True. True. Another conundrum. Suspended animation as well. You got to wonder. You put someone to sleep for a few years. You know, say in space travel, like they do in the movies. You know, where is their consciousness then? Are they dreaming or again anyway?
+True. True.
+
+[02:22:18] Ralph Merkle:  
+Another conundrum.
+
+[02:22:18] Caller 14:  
+In suspended animation as well. You got to wonder. You put someone to sleep for a few years. You know, say in space travel, like they do in the movies. You know, where is their consciousness then? Are they dreaming or again anyway?
 
 [02:22:28] Art Bell:  
 Right.

@@ -1564,7 +1564,13 @@ Well, it's hard to stop the tide of science. I agree with you entirely, but peop
 Yes.
 
 [02:00:43] Ronald Klatz:  
-What are they doing? Well, are they just sitting back and waiting for someone else to make that decision? And again, you know, I'm not going to sit. You know, I don't want to sit here and malign anyone or you know cast aspersions on anyone. I'm just
+What are they doing?
+
+[02:00:45] Art Bell:  
+Well, hmm.
+
+[02:00:46] Ronald Klatz:  
+Are they just sitting back and waiting for someone else to make that decision? And again, you know, I'm not going to sit. You know, I don't want to sit here and malign anyone or you know cast aspersions on anyone. I'm just
 
 [02:01:00] Art Bell:  
 No, but entire-
@@ -1855,10 +1861,10 @@ Yes.
 Nobody in our country has a problem with adult stem cell research.
 
 [02:16:20] Art Bell:  
-That's right.
+That's right. Yeah. That's right.
 
 [02:16:21] Caller 1 (Jan):  
-That's right. I mean, that is clearly everybody is in agreement with that.
+I mean, that is clearly everybody is in agreement with that.
 
 [02:16:25] Art Bell:  
 That's right.

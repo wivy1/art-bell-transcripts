@@ -2425,7 +2425,7 @@ Well, I myself have had. Now, a lot of people talk about how they see things in 
 Yes.
 
 [02:07:49] Caller 18 (Darren):  
-I have seen things in time, but it's always in the past. I have these. I don't know. I they're not really premonitions. They're postmonitions, I guess. Where?
+I have seen things in time, but it's always in the past. I have these. I don't know. I they're not really premonitions. They're postmonitions, I guess. Where you -
 
 [02:08:00] Art Bell:  
 What do you mean? You see things after they've occurred?

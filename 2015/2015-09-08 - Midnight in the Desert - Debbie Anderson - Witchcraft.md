@@ -71,10 +71,10 @@ Okay. All right. Now I notice. Of course, your bio reveals you are an attorney.
 Yes.
 
 [00:09:59] Art Bell:  
-When I looked at your picture, I thought either witch or judge. I mean, it almost looked like looks like you're in a black robe. Yeah.
+When I looked at your picture, I thought either witch or judge. I mean, it almost looked like looks like you're in a black robe there.
 
-[00:10:10] Debbie Anderson:  
-I am absolutely a traditional witch, and that I absolutely adore black, and almost all of my clothes are black. Fortunately, in the courtroom, a black suit is quite appropriate.
+[00:10:09] Debbie Anderson:  
+Yeah. I am absolutely a traditional witch in that I absolutely adore black, and almost all of my clothes are black. Fortunately, in the courtroom, a black suit is quite appropriate.
 
 [00:10:22] Art Bell:  
 That's true. And who knows? Someday you could be picked to be a judge. So it could happen.
@@ -2034,8 +2034,8 @@ Boy, that's got to be a tight, tight rope to walk at times.
 [01:50:34] Debbie Anderson:  
 At times, it is very tight. Yes.
 
-[01:50:37] Art Bell:  
-Somebody calling themselves Sushi Dog. Hello.
+[01:50:36] Art Bell:  
+Mm-hmm. Somebody calling themselves Sushi Dog. Hello.
 
 [01:50:41] Caller 13 (Sushi Dog):  
 Well, good evening, Art.

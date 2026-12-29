@@ -158,16 +158,16 @@ Yeah.
 And is this in anywhere the general direction of where you had the heifer mutilated?
 
 [00:12:46] Tim Howard (recording):  
-No, it was no.
-
-[00:12:46] Linda Moulton Howe (recording):  
-Uh huh.
-
-[00:12:46] Tim Howard (recording):  
-It, well, just they were in a distance. The lights were in quite a distance.
+No, it was-no, uh-uh. It-well, just-they were in a distance. The lights were in quite a distance.
 
 [00:12:50] Linda Moulton Howe (recording):  
-Mm hmm. And. And the heifer was how far from your house?
+Mm hmm.
+
+[00:12:52] Tim Howard (recording):  
+And-
+
+[00:12:53] Linda Moulton Howe (recording):  
+And the heifer was how far from your house?
 
 [00:12:56] Tim Howard (recording):  
 Oh, probably a mile here.
@@ -407,7 +407,7 @@ That's correct.
 Both with six fingers, six toes, and you say ancient. I'm sure you're familiar with the very secular phrase "hide in hiding in plain sight." Are you trying to tell us that these people, the star people, if you will, are with us now?
 
 [00:46:28] Robert Morning Sky:  
-Yes, sir. I am one of the most important aspects of what I have been trying to suggest all year on the tour, and we'll finish with is I am trying to provide documentation, ancient sources, contemporary sources, and suggest to the world that the gods and devils of mankind have those that we spoke of in ancient legends and all the ancient civilizations spoke of that not only did they exist, and certainly Zecharia Sitchin and there is a new book out, *Fingerprints of the Gods*. My apologies to the author; I do not recall his name. I was just gifted with a copy. There are numerous authors who are writing about the ancient ones in the sky, star beings who have either interfered with or guided man. Let the listener choose the word. And should, for example, all of these authors, should the stories and the research and the material that they're providing be true, then the question that has to be asked is where are they? And I simply suggest to everyone that not only are the stories true and they were here, but they are still here now. And if they are hiding, they are hiding in plain sight. They are not little green men. They are not these enormous headed, big eyed creatures with green scaly skin. If the ancient stories are true, if Zecharia Sitchin and his material is accurate, and if what I am trying to portray is accurate, we are the descendants of these star beings, and so all I can say is we don't see them because they look like us.
+Yes, sir, I am. One of the most important aspects of what I have been trying to suggest all year on the tour, and we'll finish with is I am trying to provide documentation, ancient sources, contemporary sources, and suggest to the world that the gods and devils of mankind have those that we spoke of in ancient legends and all the ancient civilizations spoke of that not only did they exist, and certainly Zecharia Sitchin and there is a new book out, *Fingerprints of the Gods*. My apologies to the author; I do not recall his name. I was just gifted with a copy. There are numerous authors who are writing about the ancient ones in the sky, star beings who have either interfered with or guided man. Let the listener choose the word. And should, for example, all of these authors, should the stories and the research and the material that they're providing be true, then the question that has to be asked is where are they? And I simply suggest to everyone that not only are the stories true and they were here, but they are still here now. And if they are hiding, they are hiding in plain sight. They are not little green men. They are not these enormous headed, big eyed creatures with green scaly skin. If the ancient stories are true, if Zecharia Sitchin and his material is accurate, and if what I am trying to portray is accurate, we are the descendants of these star beings, and so all I can say is we don't see them because they look like us.
 
 [00:48:10] Art Bell:  
 Yeah, that's hiding in plain sight, all right.
@@ -458,10 +458,7 @@ In other words, Robert, hold on. We're at the bottom of the hour. We'll be right
 Once again, Robert Morning Sky, are you there?
 
 [00:54:33] Robert Morning Sky:  
-Yes, sir.
-
-[00:54:33] Art Bell:  
-Thank you.
+Yes, sir. Thank you.
 
 [00:54:34] Art Bell:  
 All right. How about a few phone calls?
@@ -641,10 +638,10 @@ Yeah,
 Good.
 
 [01:06:11] Caller 4 (Jim):  
-Anyway, I'd like to say hello to Robert Morning Sky.
+Anyway, I'd like to say hello to Robert Morning Star? Morning Sky?
 
-[01:06:15] Art Bell:  
-Morning Sky, Sky, right? He's right here.
+[01:06:16] Art Bell:  
+Sky, right. He's right here.
 
 [01:06:17] Robert Morning Sky:  
 Good evening, sir.
@@ -725,13 +722,13 @@ Got a break-
 That that's what's going to happen in the next cycle.
 
 [01:12:34] Art Bell:  
-All right. Well said. We'll be right
+All right. Well said. We'll be right back.
 
 [01:15:44] Ross Mitchell (recording):  
 Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255. 1-800-618-TALK. First-time callers, area code 702-727-1222. 702-727-1222. Or the Wildcard line at area code 702-727-1295, 727-1295 in the seven zero two area code. Now again, here's Art Bell.
 
 [01:16:39] Art Bell:  
-Once again. Here I am, Robert Morning Sky, Native American, native to the Hopi and Apache Indian nations. Back with us in a moment. A quick number fest for you. If you would like to order a copy of my book while they are still available, the number to call to order *The Art of Talk* is 1-800-864-7991, 1-800-864-7991. We will be giving each of you who register for our big trip coming up to- up to Russia and to Scandinavia, a 12-day excursion on Holland America's Pride and Joy, great big ship, beautiful vacation. Coming August 3rd, call and get the brochure. I don't have time to tell you any more about all of it, but call and get the brochure. If you're in the Eastern time zones, you call 1-800-848-7120. That's 1-800-848-7120. They'll send you a whole brochure on this. Central Mountain times: call 1-800-633-2732, and Pacific time zones: call 1-800-624-7779. All of them at 8 a.m. Pacific time. That's once again in the Pacific time zone. 1-800-624-7779. And the brochure is absolutely free. Show you where we're going. It's going to be an awful lot of fun. Another important number is if you would like to order a copy of this program or our newsletter, please make note of this number. Good 24 hours a day. The number is 1-800-917-4278. That's 1-800-917-4278. All right, that was the number fest. Now let me give my guests an opportunity quickly to plug. What would you like to plug if you could plug something? You've got *The Terra Papers*. What would you like to plug, Robert?
+Once again, here I am. Robert Morning Sky, Native American, native to the Hopi and Apache Indian nations, back with us in a moment. A quick number fest for you. If you would like to order a copy of my book while they are still available, the number to call to order *The Art of Talk* is 1-800-864-7991, 1-800-864-7991. We will be giving each of you who register for our big trip coming up to- up to Russia and to Scandinavia, a 12-day excursion on Holland America's Pride and Joy, great big ship, beautiful vacation. Coming August 3rd, call and get the brochure. I don't have time to tell you any more about all of it, but call and get the brochure. If you're in the Eastern time zones, you call 1-800-848-7120. That's 1-800-848-7120. They'll send you a whole brochure on this. Central Mountain times: call 1-800-633-2732, and Pacific time zones: call 1-800-624-7779. All of them at 8 a.m. Pacific time. That's once again in the Pacific time zone. 1-800-624-7779. And the brochure is absolutely free. Show you where we're going. It's going to be an awful lot of fun. Another important number is if you would like to order a copy of this program or our newsletter, please make note of this number. Good 24 hours a day. The number is 1-800-917-4278. That's 1-800-917-4278. All right, that was the number fest. Now let me give my guests an opportunity quickly to plug. What would you like to plug if you could plug something? You've got *The Terra Papers*. What would you like to plug, Robert?
 
 [01:18:56] Robert Morning Sky:  
 Well, thank you very much, sir, for the opportunity. One, let me plug Art Bell and say that I'm very pleased to say that there are a few warriors on the quest for the truth, and I'm very, very happy to be able to know that Art Bell is going to continue with his quest. So that's the first plug.
@@ -1194,10 +1191,7 @@ Ah, Mr. Morning Sky, are you familiar with the Mr. José Argüelles?
 I only know the name, sir. I do not know the work.
 
 [01:47:02] Caller 16 (Curtis):  
-Oh, okay.
-
-[01:47:03] Caller 16 (Curtis):  
-Well, I was just wondering if you knew how Art can get in touch with him if he gives interviews of any sort. But I think that would be a good good person to get in touch with.
+Oh, okay. Well, I was just wondering if you knew how Art can get in touch with him if he gives interviews of any sort. But I think that would be a good good person to get in touch with.
 
 [01:47:14] Art Bell:  
 Well, sir, if you can help me out, he worked.

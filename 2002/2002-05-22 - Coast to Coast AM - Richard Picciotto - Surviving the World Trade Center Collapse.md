@@ -800,10 +800,16 @@ That was, in fact, the collapse coming.
 That was the well, it was the collapse of the South Tower.
 
 [01:08:21] Art Bell:  
-Yeah, of the South. Oh, of the South Tower.
+Yeah, of the South. Oh, of the South Tower. That's right.
 
 [01:08:23] Richard Picciotto:  
-Nothing was happening in the North Tower other than just the rumble from the building next to it collapsing.
+Nothing was happening in the North Tower.
+
+[01:08:25] Art Bell:  
+Yeah.
+
+[01:08:25] Richard Picciotto:  
+Other than just the rumble from the building next to it collapsing.
 
 [01:08:28] Art Bell:  
 Okay, so you felt that like it was your own building, right?
@@ -1088,16 +1094,28 @@ So you did you know this building was coming down on top?
 At that point, yeah, I definitely knew what was happening. I knew.
 
 [01:25:33] Art Bell:  
-You told me it took about 10 seconds for the other tower to go. Right. How many? You think about the same?
+You told me it took about 10 seconds for the other tower to go.
+
+[01:25:37] Richard Picciotto:  
+Right.
+
+[01:25:38] Art Bell:  
+How many? You think about the same?
 
 [01:25:41] Richard Picciotto:  
-It took eight seconds. I mean, they you know I have videotapes, so the
+It took eight seconds. I mean, they you know I have
+
+[01:25:43] Art Bell:  
+Eight seconds.
+
+[01:25:43] Richard Picciotto:  
+videotapes, so the
 
 [01:25:45] Art Bell:  
 Eight seconds.
 
 [01:25:46] Richard Picciotto:  
-Eight seconds. Eight seconds. The South, the North Tower, the tower that I was in was 29 minutes later. 29 minutes after the South Tower collapsed, the North Tower collapsed.
+Eight seconds. The South, the North Tower, the tower that I was in was 29 minutes later. 29 minutes after the South Tower collapsed, the North Tower collapsed.
 
 [01:25:55] Art Bell:  
 Eight seconds. Chief, hold on. We're at the top of the hour. Well, we'll be right back. Eight seconds for that building to collapse on top of them. Now I saw, like you all did, I saw the zillion tons of wreckage, and I would not imagine how anybody, anybody, on the seventh floor or whatever, could come out alive. We're going to find out how.
@@ -1316,7 +1334,13 @@ Either way.
 Yeah, either way. You know, we had to be that one spot where we were because that's just the small group of us that were in there survived.
 
 [01:42:54] Art Bell:  
-Well, yeah, but the story's not done because here you are, the 14 of you. Ultimate, you found out in this entombed, entombed, and so so. How in God's name did you get out of there?
+Well, yeah, but the story's not done because here you are, the 14 of you. Ultimate, you found out in this entombed, entombed.
+
+[01:43:04] Richard Picciotto:  
+Right.
+
+[01:43:04] Art Bell:  
+And so so. How in God's name did you get out of there?
 
 [01:43:09] Richard Picciotto:  
 Was calling for help on our radios. Like I said, I told everyone else to turn them off, except one. Let's just leave one radio on because our radios are notorious. Like when the batteries go low, it's like a cell phone. They don't just slowly die out. They just quickly go.
@@ -1448,7 +1472,19 @@ Yeah, but you were you know you were dealing with mostly other firemen, right? A
 Right, and we were all there wasn't a lot of small talk, and not where I was anyway. A little bit above me, there was another whole company, Six Truck with a good friend of mine, Jay Jonas, was the captain of that. And he's a friend of mine, and we didn't even see each other face to face for you know for a long time because you know we didn't want to take the risk of climbing up or down. And his company was taking care of the woman, Josephine. So you know there wasn't a lot of small talk. We were and I was focused mainly on the communications out.
 
 [01:53:51] Art Bell:  
-Yeah, but they had to know probably the same thing you knew. Yeah, that you know if the siren isn't getting heard, that is so. You know, imagining these all these floors on top of you, that sort of says to you
+Yeah, but they had to know
+
+[01:53:53] Richard Picciotto:  
+Yeah.
+
+[01:53:53] Art Bell:  
+probably the same thing you knew.
+
+[01:53:55] Richard Picciotto:  
+Yeah.
+
+[01:53:56] Art Bell:  
+That you know if the siren isn't getting heard, that is so. You know, imagining these all these floors on top of you, that sort of says to you
 
 [01:54:07] Richard Picciotto:  
 Yeah, it's just you know, it wasn't pleasant. It was one of the things I talk about in the book. Again, I prayed for a quick death, and now, you know,
@@ -1847,7 +1883,13 @@ Protection. I mean, you know, you don't have to get on. You know, if you don't w
 Yeah, I don't disagree.
 
 [02:21:01] Richard Picciotto:  
-Don't get on a plane and say, "Well, this is my satchel, and you don't have the right to look at it." You know that's ridiculous.
+Don't get on a plane and say, "Well, this is my satchel, and you don't have the right to look at it."
+
+[02:21:05] Art Bell:  
+Mm-hmm.
+
+[02:21:06] Richard Picciotto:  
+You know that's ridiculous.
 
 [02:21:08] Art Bell:  
 Of course, it's ridiculous. Yeah, but you know, yes, and there are going to be reasonable measures, but it will erode what we are. And I, you know, I'm telling you, if we're attacked again in some way, I think that our response should be really harsh. And that's and we've got the weapons. We've got the weapons, and we're attacked. And these are people who want us dead. You know, they don't want to much talk to us. They just want us dead. And so I think we have to regard them the same way.
@@ -2096,7 +2138,13 @@ Yeah, I actually know who Steve is. I recognize his voice.
 Oh, so these would indeed be the photographs.
 
 [02:36:07] Caller 12 (Steve):  
-These came from the chief, and he just forgot to send them to you. If he told me you he was going to be on, I would have sent them earlier. But I have a question for him.
+These came from the chief, and he just forgot to send them to you. If he told me you he was going to be on, I would have sent them earlier.
+
+[02:36:12] Art Bell:  
+All right.
+
+[02:36:13] Caller 12 (Steve):  
+But I have a question for him.
 
 [02:36:14] Art Bell:  
 All right, Keith. So you sent them to webmaster.

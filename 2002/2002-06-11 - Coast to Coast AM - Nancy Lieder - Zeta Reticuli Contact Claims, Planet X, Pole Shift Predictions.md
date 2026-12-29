@@ -446,10 +446,10 @@ They're going to have a new ocean there. They're not going to be able to hide un
 Yes, this is the type of thing that has people uneasy. Not the fact that it's happening, but the fact that everyone seems so nonchalant about it, we're hearing about everything else in the news, and that's actually a symptom of something real. For instance, back in was it March of '97, there was a mass sighting of a mothership in Arizona, and both USA Today and I think it was Fox News or CNN, a couple of different news media chains, reported it three months later and sort of almost on the same date. Three months later.
 
 [00:43:57] Art Bell:  
-Oh, you're talking about the Phoenix Lights. Yes,
+Oh, you're talking about the Phoenix Lights.
 
 [00:43:59] Nancy Lieder:  
-Exactly.
+Yes, exactly.
 
 [00:44:00] Art Bell:  
 Exactly correct. I had it on the night it happened. We had nothing going, but that's all we talked about for days. Then three months went by, and then boom! It was like someone threw a switch, and there was a big report. Yeah, yeah.
@@ -653,7 +653,7 @@ Yeah.
 You do. How?
 
 [00:53:26] Nancy Lieder:  
-Well, their breath, particularly. It's very acrid. It's such that you would sniff it and you jerk your head back almost like you'd, I don't know, sniff sulfuric acid or something. I don't know how to equate it to acrid.
+Yeah. Well, their breath, particularly. It's very acrid. It's such that you would sniff it and you jerk your head back almost like you'd, I don't know, sniff sulfuric acid or something. I don't know how to equate it to acrid.
 
 [00:53:39] Art Bell:  
 Okay. Anything else special about them? I mean, you physically describe them very well, very well. What is their temperament like? What are? How would you describe them? Are they gentle, nice beings, or are they like us, a little good, a little bad, or what?
@@ -704,10 +704,10 @@ It's kind of like the Peace Corps, you know. People say, well, they've come to e
 You mean once they've adjusted to our environment, they can't go back?
 
 [00:56:33] Nancy Lieder:  
-That's right.
+That's right. Yeah.
 
 [00:56:34] Art Bell:  
-Yeah. I see. Nancy, hold on. We're at the bottom of the hour. Nancy Lieder is my guest. She's talking about people. No, not people. Aliens.
+I see. Nancy, hold on. We're at the bottom of the hour. Nancy Lieder is my guest. She's talking about people. No, not people. Aliens.
 
 [00:57:00] Art Bell:  
 This, of course, is Coast. We'll be right back.
@@ -1370,7 +1370,13 @@ Yeah, here's the interesting thing. Here comes France taking an infrared shot on
 Yes, yes.
 
 [01:47:00] Nancy Lieder:  
-Before we went forward with this announcement, a young astrophysics student was allowed to use the infrared equipment in Haute-Provence Observatory, and they weren't watching him. They thought, "What? He's just a kid. He's just a student." And he took this terrific recording, and our French translator, Veronique, is a space mechanic and understands this. And is anyway, NASA took away their NEAT, the NEAT program is looking for asteroids. It's the near Earth asteroid and the dark objects in our solar system. Yes, track over a thousand of them.
+Before we went forward with this announcement, a young astrophysics student was allowed to use the infrared equipment in Haute-Provence Observatory, and they weren't watching him. They thought, "What? He's just a kid. He's just a student." And he took this terrific recording, and our French translator, Veronique, is a space mechanic and understands this. And is anyway, NASA took away their NEAT, the NEAT program is looking for asteroids. It's the near Earth asteroid and the dark objects in our solar system.
+
+[01:47:34] Art Bell:  
+Yes.
+
+[01:47:34] Nancy Lieder:  
+They track over a thousand of them.
 
 [01:47:35] Art Bell:  
 That's correct. Yes,
@@ -1889,10 +1895,10 @@ Yes. East of the Rockies, you're on the air now or never.
 Hello.
 
 [02:23:59] Art Bell:  
-Yes. Hello.
+Yes.
 
-[02:24:00] Caller 7:  
-Yes. East of the Rockies, me?
+[02:23:59] Caller 7:  
+Hello. Yes. East of the Rockies, me?
 
 [02:24:02] Art Bell:  
 Yes.

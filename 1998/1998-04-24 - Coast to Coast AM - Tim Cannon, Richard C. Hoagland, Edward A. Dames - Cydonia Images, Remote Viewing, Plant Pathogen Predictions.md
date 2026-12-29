@@ -404,7 +404,7 @@ All right. Look, we've got to back up. Usual, I know it's tough, but tell people
 Okay. About 1982, there was a breakthrough discovery in a laboratory on the U.S. West Coast. That breakthrough discovery was a means by which anyone using innate faculties and the powers that we're born with could use certain rigorous protocols that became top secret to be able to discern how the unconscious mind accurately transmits information to conscious awareness. This act was called remote viewing, and a team of military individuals. Now we were not psychics. We were officers right off the streets. A prototype team employed this breakthrough technique to discern how far we could push this technique to use to gather information against very intractable strategic intelligence targets. When we began to use, utilize this in to investigate the tool, we found that our work, the results of our work, surpassed even the best the work of the best natural psychics who had ever lived. Wow! So that was indeed a breakthrough. Prior breakthrough, the military was using a team of psychics. These were gifted individuals in an attempt to gain some additional information against very intractable intelligence problems. That was a hit and miss type of a project. It was to a certain degree workable, but nothing like what we have today in terms of technical remote viewing and psychic. All right. I stepped down from a very celestial level of intelligence at the Office of Secretary of Defense, where I was a targeting officer. I chose what intelligence targets this nation would go up against. What kind of missiles foreign countries had?
 
 [00:40:27] Art Bell:  
-Ed, did you actually make the choices did that come? I would think a lot of that would have come from on high.
+Ed, did you actually make the choices yourself, or did that come fr- I would think a lot of that would have come from on high.
 
 [00:40:37] Edward A. Dames:  
 No, I got to make the choices myself. There's a hand. There are a handful of intelligence officers in two of this country's services who are allowed to do that. They have we. Some of us have carte blanche in our choice of jobs. We were water walkers, and I chose to step down and become the operations and training officer of this particular unit. This was one of the many sources of intelligence that I used to fulfill my missions and to orchestrate new collection intelligence collection missions. This was just one aspect of intelligence, but it was so interesting to me.
@@ -959,7 +959,13 @@ What hours is that operative?
 Even now, anywhere, so Canada, excellent! 1-888-878-0333. It's an easy number. And how else they can go to the website?
 
 [01:33:09] Edward A. Dames:  
-They can go to the website, or they can write us at PO Box 3762 in good old Beverly Hills, California. Right. 90212.
+They can go to the website, or they can write us at PO Box 3762 in good old Beverly Hills, California.
+
+[01:33:19] Art Bell:  
+Right.
+
+[01:33:20] Edward A. Dames:  
+90212.
 
 [01:33:24] Art Bell:  
 Gee, that's pretty close to 90210.
@@ -1681,37 +1687,37 @@ Well, the source of them is from my own mind.
 [02:30:32] Art Bell:  
 I see. All right. Well, then you are, sir, a legend in the spot you just indicated. But we can't prove it beyond that. East of the Rockies, you're on the air with Major Ed Dames.
 
-[02:30:42] Caller 5:  
-Hi there. Thank you very much, sir. I have a couple things a comment, a question.
+[02:30:42] Caller 5 (Chris):  
+Hi there. Thank you very much, Art. I have a couple things to ask. First, a comment and a question.
 
 [02:30:47] Art Bell:  
 Okay, where are you?
 
-[02:30:51] Caller 5:  
-I'm in Seminole, Florida.
+[02:30:49] Caller 5 (Chris):  
+This is Chris in Seminole, Florida.
 
 [02:30:51] Art Bell:  
 All right.
 
-[02:30:51] Caller 5:  
+[02:30:51] Caller 5 (Chris):  
 I spoke to Ed on a past call, a past show that he was on, and I asked him basically if there was any way in which remote viewing could be blocked. And he said that angels were able to accomplish this, and that's something that, even though, Art, you gave me the opportunity, I didn't take it to comment further. If you asked to find any further questions for him, and really that is the case that angels do seem to have the ability to put up a block. That I mean, I'm just saying from personal experience that is basically a for your own good block. In certain cases, like you know, if someone can't emotionally take something, but about angels, you know, their actions, I think they should be studied a little further. But their actions and their thoughts are synonymous. Their ability to perform, you know, what seems to be the miraculous is just something that you know we can learn a lot from if we were to a remote view them perhaps further. And the second thing was that.
 
 [02:32:06] Art Bell:  
 All right. Well, is there anything specifically there you want the major to comment on?
 
-[02:32:10] Caller 5:  
+[02:32:10] Caller 5 (Chris):  
 If he has done any remote viewing on how angels work and how they perform what they do, why they do.
 
 [02:32:20] Art Bell:  
 All right.
 
-[02:32:21] Caller 5:  
+[02:32:21] Caller 5 (Chris):  
 And also, I wanted to-
 
 [02:32:21] Art Bell:  
 Well, one thing. Hold, slow up.
 
-[02:32:23] Caller 5:  
+[02:32:23] Caller 5 (Chris):  
 Okay, go ahead.
 
 [02:32:24] Art Bell:  
@@ -1729,7 +1735,7 @@ Using remote viewing on a personal level.
 [02:32:44] Art Bell:  
 All right, your next question.
 
-[02:32:46] Caller 5:  
+[02:32:46] Caller 5 (Chris):  
 Yeah, that's good to hear. Also, you ask people to have a track record, and really, I'm more interested in teaching people, you know, just how to go about, you know, spiritually accomplishing what you accomplish.
 
 [02:33:05] Edward A. Dames:  
@@ -1738,19 +1744,19 @@ Well-
 [02:33:06] Art Bell:  
 Look, I don't ask people to have a track record, but if they call me up like the caller did a few minutes ago and they say, "Look, what the major does is nothing. I can predict things down to the minute," and I ask them where the track record is, and they say in their own mind that's where the conversation has got to stop.
 
-[02:33:22] Caller 5:  
+[02:33:22] Caller 5 (Chris):  
 Mm-hmm.
 
 [02:33:23] Art Bell:  
 Indeed.
 
-[02:33:25] Caller 5:  
+[02:33:25] Caller 5 (Chris):  
 And I'd also like to know, since he said in my last call that you've been blocked by angels for whatever reason, I'd like to know what type of input you got. Was it clairvoyant? Was it clairaudience, or just what was it that led you to believe? And maybe was it audio? Was it verbal-
 
 [02:33:48] Edward A. Dames:  
 No.
 
-[02:33:49] Caller 5:  
+[02:33:49] Caller 5 (Chris):  
 Information?
 
 [02:33:49] Edward A. Dames:  

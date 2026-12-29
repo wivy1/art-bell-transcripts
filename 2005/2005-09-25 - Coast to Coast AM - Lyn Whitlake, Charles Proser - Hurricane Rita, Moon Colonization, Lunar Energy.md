@@ -158,10 +158,10 @@ All right. Do us all a favor, and whoever is doing the show, when you find out w
 Absolutely. I can actually even get you guys a website with a little bit more detailed information if you want, I can be put on hold and send that out for you.
 
 [00:21:48] Art Bell:  
-Well, you can't be put on hold because there's no one here to pick it up. But go ahead and send it to Art Bell at `mindspring.com`, or well, that'd be the one, Art Bell at `mindspring.com`. Okay. Okay.
+Well, you can't be put on hold because there's no one here to pick it up. But go ahead and send it to Art Bell at `mindspring.com`, or well, that'd be the one, Art Bell at `mindspring.com`. Okay?
 
 [00:22:00] Caller 1:  
-You got it.
+Okay. You got it.
 
 [00:22:00] Art Bell:  
 Okay, buddy. Take care, and thank you very much for the call. So apparently, something is going on in Toronto. Whenever you hear of small animals dying in mass like that, you want to know why, and usually there is a reason. It's kind of the state of the world right now, though, where something like that has to be examined very quickly. You want to get it examined very quickly and make sure there is a logical reason that doesn't have bad news, contain bad news for us. By the way, on the website, I wanna point out a picture Denise sent this to me during the week. I thought it was quite good. Two reasons really to go to the website. One, my webcam. It says Art's webcam. At least it, yeah, there it is, Art's webcam. If you look at that, those are our two latest additions to the house. In the foreground would be Abydos, and behind Abbey is Dusty. Beautiful kittens, both of them. We're having a blast with them. Our large cat Yeti isn't too wild about them, but nevertheless, I share that photo with you, and Denise shares a photo on the front page of the website. That I think is pretty compelling. I think it's very compelling. It's a photo of her departed cat, or that's what she believes it is. And certainly, the photograph itself would seem to show a cat ghost, if you will. I mean, clearly that's a cat. I don't think anybody would argue that. Moreover, I see a little crinkle through it, so it looks like instead of some Photoshop creation or something, that this is an actual photograph that was scanned, making it all the more impressive. But that certainly does look like. Would anybody argue that's her cat? I would not argue that, and I thought it was good enough. You know, I pass up a lot of these in the course of doing this show, but every now and then, one hits me, and I go, You know, that's pretty good, and you just never know about this sort of thing. But this is definitely under the category of that's pretty good, right there on the front page. Oh, and oh, one other thing to promote. Don't forget, take a stroll by a place called `s-meter.net`. On the nights when I'm not here, many times I can be heard on what we call the Pahrump receiver in the evenings. So if you want to peek into the world of shortwave, and you want to hear me chatting with some of my friends? Then that can be done through a site called `smeter.net`. That's S-M-E-T-E-R dot net. Matter of fact, it's if you didn't get it right, just look at the picture of my two little kittens, and you'll see `www.smeter.net` right above it. First-time caller line, you are on the air. Hi.
@@ -617,7 +617,19 @@ You're quite right. It means everything.
 So when you know we cannot stop people from wanting to have our lifestyle. We don't want to give up our lifestyle. So, if you look at the Earth as a closed system, it seems logical that you have to go outside that system to find energy.
 
 [00:54:15] Art Bell:  
-Right. It is a closed system presently. If anything, we have retreated from manned spaceflight and exploration. Right. Let me step back just for a moment and ask you what Gaia Selene means. Now, Gaia, of course, I guess means Earth.
+Right. It is a closed system presently. If anything, we have retreated from manned spaceflight and exploration.
+
+[00:54:23] Charles Proser:  
+Right.
+
+[00:54:24] Art Bell:  
+Let me step back just for a moment
+
+[00:54:26] Charles Proser:  
+Sure.
+
+[00:54:26] Art Bell:  
+and ask you what Gaia Selene means. Now, Gaia, of course, I guess means Earth.
 
 [00:54:32] Charles Proser:  
 Gaia is the ancient name for the Earth goddess, sort of the mother nature in Greek mythology.
@@ -1667,10 +1679,7 @@ That almost implies a consciousness, and I don't mean to say that. I just mean t
 Right. Well, it's, if you look at the Earth as Gaia, as an organism, you might consider us to be an infection, and it's not the infection that kills; it's the toxins the infection throws off that finally kills the host. We are now throwing off toxins at an alarming rate, especially those of us in the most developed countries, where we are using more energy than people in undeveloped countries. I just want to get to the other point: as is, as we have energy, you know, the problem with energy is not that it heats up things. The problem is the atmosphere traps the heat. In fact, if we had a clean atmosphere, there's many ways to radiate the heat back out into space, so that we do have a balance. And in fact, that's what the ice caps are doing for us. So we could have clean energy, electric energy, not polluting the atmosphere, not making a cap in the atmosphere that traps everything in, and we could find easy ways to radiate the excess back into space.
 
 [02:03:43] Art Bell:  
-Bottom line: as you make people rich, in quotes, with inexpensive, plentiful energy, they tend to reduce their own numbers, and you come up with zero population growth.
-
-[02:03:58] Art Bell:  
-Do you think the 6 billion we now have, all moving into the modern age, is sustainable? Chip?
+Bottom line: as you make people rich, in quotes, with inexpensive, plentiful energy, they tend to reduce their own numbers, and you come up with zero population growth. Do you think the 6 billion we now have, all moving into the modern age, is sustainable? Chip?
 
 [02:04:06] Charles Proser:  
 That's a good question, and I don't really know. We know that the population that since World War II, it's been this tremendous spike, and that matches the spike in pollution, matches the spike in the damage to the environment. So I suspect that it is too many, but we certainly don't need People in developed nations with massive families because the kids are going to die because they figure you have ten kids three will live till you're an old man and take care of you.
@@ -2009,7 +2018,7 @@ Okay. From what I've read, there's a guy named Colin Campbell who used to work f
 Yes.
 
 [02:22:23] Charles Proser:  
-They have found, you know, they oil companies have been very aggressive in searching out new fields and stuff, but in the last few decades they have cut back. In fact, they aren't spending the money right now.
+They have found, you know, the oil companies have been very aggressive in searching out new fields and stuff, but in the last few decades they have cut back. In fact, they aren't spending the money right now.
 
 [02:22:39] Art Bell:  
 Well, it's true that we haven't had a lot of stories saying magnificent, incredible new discovery of more oil than man could use in the next whatever. We haven't heard that really since Saudi Arabia.

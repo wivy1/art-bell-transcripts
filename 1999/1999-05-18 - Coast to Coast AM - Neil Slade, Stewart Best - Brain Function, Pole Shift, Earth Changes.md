@@ -420,8 +420,11 @@ Yeah, I swear. Now, you know, when you called me this evening, I didn't recogniz
 [00:26:45] Art Bell:  
 No, Neil. The truth should come out, and what I'm doing is I'm flying to a secret location where they're administering this new experimental youth serum.
 
-[00:26:58] Neil Slade:  
-Well, you're serious?
+[00:26:58] Art Bell:  
+Well, I-
+
+[00:26:59] Neil Slade:  
+You're serious?
 
 [00:27:00] Art Bell:  
 Yeah, yeah, yeah. I'm a good 10 years. I'm 10 years easily.
@@ -433,7 +436,7 @@ I swear to God.
 I really can't talk about it. But it's-
 
 [00:27:09] Neil Slade:  
-I thought, "Who is-"
+I thought, "Who is this?"
 
 [00:27:11] Art Bell:  
 Yeah, yeah, I know. And people on the street have been telling me that. "My God, you look younger!" And I've just been sort of smiling at them. Yeah, I know. You know, I take a little shot of this stuff, and well, it's expensive. Anyway, so, it- going back to the paranoid, getting to the paranormal. Really, it is possible through a mental process to click forward this imaginary switch.
@@ -454,10 +457,10 @@ Oh, I know.
 It's been in Time.
 
 [00:28:24] Art Bell:  
-I know. I've seen the West-
+I know.
 
 [00:28:25] Neil Slade:  
-The New York Times had a big article on the amygdala, and it's been a- it's becoming a hot topic in brain science.
+I've seen the West- the New York Times had a big article on the amygdala, and it's been a- it's becoming a hot topic in brain science.
 
 [00:28:35] Art Bell:  
 For good reason, because here is an experiment, folks. You can try, and honest to God, it works. Now I've had a million surprised, shocked people who have sent me faxes and emails that, "Oh my God, Art, I tried it and it worked." We'll go through the process of telling you how to click this forward, and then you can go into a sort of state of intense, very intense thought, and you can actually blow away a cloud or blow a hole in a cloud. You can do that with your brain, and that's the truth. Because I've had so many people tell me it's true. Tell these people how they would try this.
@@ -2092,16 +2095,16 @@ Okay,
 wouldn't be an instantaneous death, but it wouldn't have time; it wouldn't be able to digest whatever it had.
 
 [02:13:01] Art Bell:  
-All right, but now the woolly mammoth is in thousands of feet of ice,
+All right, but now the woolly mammoth is in thousands of feet of ice.
 
 [02:13:04] Caller 3:  
-right?
+Right.
 
 [02:13:05] Art Bell:  
-Where there was vegetation, now that indicates it was a fairly dramatic change,
+Where there was vegetation, now that indicates it was a fairly dramatic change.
 
 [02:13:09] Caller 3:  
-right? Well, dramatic, yes. Instant, probably not.
+Right. Well, dramatic, yes. Instant, probably not.
 
 [02:13:15] Art Bell:  
 All right. Well, look, I appreciate the call. I most of the people, Stewart, like yourself, that I've talked to, with regard to how fast a polar shift occurs, have said anything from hours to a day to maybe days at the most.

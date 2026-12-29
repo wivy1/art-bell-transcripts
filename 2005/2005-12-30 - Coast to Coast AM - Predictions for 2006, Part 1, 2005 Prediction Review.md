@@ -124,10 +124,16 @@ Bono. Bono is the Antichrist. His coronation has already begun. The process of i
 All right, but this will be known in 2006.
 
 [00:15:51] Caller 2 (Rick):  
-I believe to those of us who are perceptive of it, yes. Ah. Maybe not to the mass majority, but to the but yes, Bono. If you look at the pedigree, the maneuvering that is being bestowed upon that man, he is the Antichrist. Okay.
+I believe to those of us who are perceptive of it, yes.
+
+[00:15:55] Art Bell:  
+Ah.
+
+[00:15:56] Caller 2 (Rick):  
+Maybe not to the mass majority, but to the but yes, Bono. If you look at the pedigree, the maneuvering that is being bestowed upon that man, he is the Antichrist.
 
 [00:16:07] Art Bell:  
-Well, all right. Your opinion, of course, but there we have it. Now again, this is for the year 2006. Now you could always call me up, I suppose, and say, "Well, those of us in the know certainly became aware of that in 2006." It's got to be something that nationally there's a sort of a national awareness that something occurred to get a ding. West of the Rockies, you are on the air. Good evening or morning or something.
+Okay. Well, all right. Your opinion, of course, but there we have it. Now again, this is for the year 2006. Now you could always call me up, I suppose, and say, "Well, those of us in the know certainly became aware of that in 2006." It's got to be something that nationally there's a sort of a national awareness that something occurred to get a ding. West of the Rockies, you are on the air. Good evening or morning or something.
 
 [00:16:35] Caller 3 (David):  
 Hello.
@@ -1297,10 +1303,16 @@ Sliced and diced?
 I quit deer hunting years ago just because of I didn't like to kill animals anymore. But well,
 
 [01:04:27] Art Bell:  
-Then all right, let's give you the ultimate test. Let's say you're out in the forest with a gun. Unlikely, since you've quit, but you're there, and there's a Bigfoot. Oh my God! It's Bigfoot.
+Then all right, let's give you the ultimate test. Let's say you're out in the forest with a gun. Unlikely, since you've quit, but you're there,
+
+[01:04:34] Caller 24 (Dan):  
+Uh-huh.
+
+[01:04:34] Art Bell:  
+and there's a Bigfoot. Oh my God! It's Bigfoot.
 
 [01:04:38] Caller 24 (Dan):  
-I wouldn't.
+I wouldn't shoot.
 
 [01:04:39] Art Bell:  
 You've got him in. Oh, you wouldn't do it.
@@ -2293,7 +2305,13 @@ Good morning.
 My prediction is that it relates to the Pope. Now, I don't know specifics, but let me tell you what I'm feeling. I've always felt a sort of temporary nature to the current pope; that he is merely temporary, or his position will be very short lived. And I do not sense him being in his position by the year 2007. In other words, he will either be dead, or we will have a new pope. I don't know if a pope can step down, or I don't really know that much about the Catholic religion. But I do not feel that Benedict will be pope by the end of 2006.
 
 [01:39:38] Art Bell:  
-Got it, one way or the other. The pope is short lived. Yeah. All right. Got it. Thank you very, very much for the call. So he doesn't necessarily die, but might. So one way or the other, the current pope is relatively short lived. East of the Rockies, you're on the air.
+Got it, one way or the other. The pope is short lived.
+
+[01:39:43] Caller 41:  
+Yeah.
+
+[01:39:43] Art Bell:  
+All right. Got it. Thank you very, very much for the call. So he doesn't necessarily die, but might. So one way or the other, the current pope is relatively short lived. East of the Rockies, you're on the air.
 
 [01:39:59] Caller 42 (Tom):  
 Good morning, Art.

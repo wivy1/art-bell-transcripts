@@ -283,10 +283,10 @@ I'm not really sure. I'm. What makes you think it'll drop? If they kill the subs
 Well, if they kill the subsidies for the ethanol.
 
 [00:31:22] Art Bell:  
-Oh, I see. Then they'll be growing more.
+Oh, I see. And then they'll be growing more.
 
-[00:31:24] Caller 6 (Nick):  
-Dropping down.
+[00:31:22] Caller 6 (Nick):  
+And the ethanol starts dropping down.
 
 [00:31:25] Art Bell:  
 I see.
@@ -679,7 +679,19 @@ Literally. Yes.
 Well, the well-dressed man of the future may not be dressed at all.
 
 [00:54:08] Art Bell:  
-Well, that's right. So the movies always had it a little backwards. Fascinating. Now, how far out on the horizon, if nanotechnology comes along, well, and it seems to be doing that, how far out on the horizon might some of this really begin to manifest itself? Invisibility, for example?
+Well, that's right. So the movies always had it a little backwards.
+
+[00:54:12] Michio Kaku:  
+Mm-hmm.
+
+[00:54:13] Art Bell:  
+Fascinating.
+
+[00:54:14] Michio Kaku:  
+Mm-hmm.
+
+[00:54:14] Art Bell:  
+God, I- Now, how far out on the horizon, if nanotechnology comes along, well, and it seems to be doing that, how far out on the horizon might some of this really begin to manifest itself? Invisibility, for example?
 
 [00:54:32] Michio Kaku:  
 Okay. Well, the key to creating flexible materials, different shapes that can change, different colors would be nanotechnology. Another application of nanotechnology is teleportation. Aha! And now we're getting into the big leagues.

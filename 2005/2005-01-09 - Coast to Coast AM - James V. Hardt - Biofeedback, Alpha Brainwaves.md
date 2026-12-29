@@ -1105,7 +1105,7 @@ And they could end up below average in anxiety.
 [00:56:14] Art Bell:  
 My goodness!
 
-[00:56:15] Art Bell:  
+[00:56:15] James V. Hardt:  
 This was thought to be-
 
 [00:56:16] Art Bell:  
@@ -1130,7 +1130,13 @@ Well, the technology has continuously improved.
 But then, is it the way you did it by?
 
 [00:56:32] James V. Hardt:  
-Oh yeah, yes, by teaching people to increase their alpha brainwaves. Now, to do this really quickly, we embed the feedback in another process which involves depth interviews. People interact with a computerized mood scale program, which asks them to describe both before and after their feedback training how they feel in relationship to hundreds of adjectives. They're wired up while they're doing this.
+Oh yeah, yes, by teaching people to increase their alpha brainwaves. Now, to do this really quickly, we embed the feedback in another process which involves depth interviews. People interact with a computerized mood scale program, which asks them to describe both before and after their feedback training-
+
+[00:56:53] Art Bell:  
+Okay.
+
+[00:56:53] James V. Hardt:  
+How they feel in relationship to hundreds of adjectives. They're wired up while they're doing this.
 
 [00:56:58] Art Bell:  
 Right?
@@ -1970,7 +1976,7 @@ We know what the brainwave pattern is that produces that.
 Slow down.
 
 [01:43:02] James V. Hardt:  
-Trainable.
+It's trainable.
 
 [01:43:03] Art Bell:  
 Hold on. Wait a minute. Wait a minute. Halos are a sort of mythical thing.
@@ -1979,7 +1985,13 @@ Hold on. Wait a minute. Wait a minute. Halos are a sort of mythical thing.
 Yeah.
 
 [01:43:11] Art Bell:  
-Or are you telling me halos are real? That some people have. I mean, I only thought halos were in cartoons, doctor.
+Or are you telling me halos are real?
+
+[01:43:15] James V. Hardt:  
+Well-
+
+[01:43:15] Art Bell:  
+That some people have- I mean, I only thought halos were in cartoons, doctor.
 
 [01:43:18] James V. Hardt:  
 Yeah, I understand. But they exist in Christian culture. They exist in Hindu culture. They exist in Buddhist culture. It's a sort of a universal symbol of goodness and purity, and it turns out that there is a complex brainwave pattern that we first saw in a Zen master, and one of his advanced students. Which, if you talk to any electrical engineer, we're talking like a real hard-nosed, maybe atheist. If you, if I were to show an electrical engineer atheist this brainwave pattern, he would say, "Oh, well, in phase space over the head there would be a torus." You know what a torus is? It's like a donut.
@@ -2669,10 +2681,28 @@ Three of the 24 Green Berets that we trained decided that they had a higher call
 I was going to say something like that could cost you funding if the percentage became too high.
 
 [02:19:27] James V. Hardt:  
-Well, you see, these were very interesting Green Berets. They were being trained for the Trojan Warrior project, which was they were to go behind enemy lines in a case of hostilities and develop rapport with the local population. So we were training them in skills which increased their rapport, their likability, their ability to blend in,
+Well, you see, these were very interesting Green Berets. They were being trained for the Trojan Warrior project, which was they were to go behind enemy lines-
 
-[02:19:50] Art Bell:  
-Humanizing. All right, east of the Rockies, you're on the air with Dr. James Hardt. Hello.
+[02:19:37] Art Bell:  
+Yes.
+
+[02:19:38] James V. Hardt:  
+In a case of hostilities-
+
+[02:19:39] Art Bell:  
+Yes.
+
+[02:19:39] James V. Hardt:  
+And develop rapport with the local population.
+
+[02:19:42] Art Bell:  
+Uh-huh.
+
+[02:19:42] James V. Hardt:  
+So we were training them in skills which increased their rapport, their likability, their ability to blend in, humanizing.
+
+[02:19:52] Art Bell:  
+All right, east of the Rockies, you're on the air with Dr. James Hardt. Hello.
 
 [02:19:55] Caller 19:  
 Ah, hi. How are you doing, Art?

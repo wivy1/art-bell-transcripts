@@ -233,7 +233,7 @@ I mean, just beating you up, punching you, kicking you, what?
 Just kicking at me, grabbing my legs. I'm trying to. I'm always trying to run away. One time I woke up and I had what looked like fingerprints on my leg, and I thought maybe you know I for a long time I thought I was just doing this to myself or something in my sleep, but I tried to space my fingers out to make it fit and it didn't fit the handprint. And I don't know. I guess I've always just thought I was like, I've never heard of anything like this.
 
 [00:31:24] Art Bell:  
-And, Shirley, what about your situation at home? I don't know whether you're married or.
+And surely if... What about your situation at home? I don't know whether you're married or.
 
 [00:31:32] Caller 4 (Jennifer):  
 No, I live by myself.
@@ -410,13 +410,19 @@ Yeah, exactly.
 One sentence, or at least one extremely short paragraph, and no more. Usually one sentence, and it is very, very, very interesting. Yeah, we'll do it one night.
 
 [00:36:12] Caller 5 (Wayne):  
-It is great. We'll do it.
+It is great.
 
-[00:36:14] Art Bell:  
+[00:36:13] Art Bell:  
+We'll do it.
+
+[00:36:14] Caller 5 (Wayne):  
 Perfect.
 
+[00:36:14] Art Bell:  
+All right?
+
 [00:36:15] Caller 5 (Wayne):  
-All right. Thanks, sir.
+Thanks, sir.
 
 [00:36:15] Art Bell:  
 Right. Thank you. Wildcard line, you're on the air. Good morning.
@@ -905,7 +911,7 @@ What happens to the academic world then?
 It stood on its ear because the academic world has been demanding for the last 100 years that anybody who believes in Atlantis is, how many believes in fantasy? They don't know what they're talking about. It's very unscientific. Beyond that, they say that of course civilization began just 5,000 years ago, very slowly in Mesopotamia between the Tigris and the Euphrates. Well, all that's going to be thrown out. We have to. We're going to be looking at something completely different now, and we have, in other words, all of the textbooks, our entire concept of where we came from is going to have to be changed. But
 
 [01:25:35] Linda Moulton Howe:  
-Yeah, ours.
+Yeah, Art.
 
 [01:25:39] Art Bell:  
 Linda, God, doesn't this verify so much of what some archaeologists have talked to us about with regard to the forbidden archaeology we've all heard about?
@@ -1178,10 +1184,16 @@ All right, Wildcard Line, you're on the air with Linda Moulton Howe and Art Bell
 Good morning. This is Frank from Cleveland.
 
 [01:58:29] Art Bell:  
-Yes, Frank.
+Yes, Frank. Hi.
 
 [01:58:29] Caller 8 (Frank):  
-Hi, Mr. Bell, Miss Howe. Hello. I would like to know if you're familiar with the book called the Blue Book. Okay, with UFO and everything.
+Mr. Bell, Miss Howe.
+
+[01:58:32] Linda Moulton Howe:  
+Hello.
+
+[01:58:32] Caller 8 (Frank):  
+I would like to know if you're familiar with the book called the Blue Book. Okay, with UFO and everything.
 
 [01:58:40] Art Bell:  
 Yes, of course, sir.
@@ -1301,7 +1313,7 @@ Still, though, with what Zecharia says about mining operations, Linda, we're com
 The Atlanteans.
 
 [02:09:44] Art Bell:  
-This colored medal, Linda. Hold on, we're going to take a break here at the bottom of the hour, and we'll be back with more big news morning from Coast to Coast AM. I'm Art Bell from the High Deserts in Pahrump, Nevada, to the world.
+This gold-colored metal, Linda. Hold on, we're going to take a break here at the bottom of the hour, and we'll be back with more big news morning from Coast to Coast AM. I'm Art Bell from the High Deserts in Pahrump, Nevada, to the world.
 
 [02:10:22] Art Bell:  
 Once again from Philadelphia, here's Linda Moulton Howe. Where it's getting late, coming up on 5 a.m. in Philly, I guess. Now, Linda.

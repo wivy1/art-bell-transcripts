@@ -478,9 +478,9 @@ But then we are going to get into a predictive portion of the show, and when tha
 Okay. Once again, the guy that I would call the real thing, Gordon-Michael Scallion, is with us. And Gordon, so let's take it from the stage. You had the power to heal. You don't have that now, do you?
 
 [00:41:46] Gordon-Michael Scallion:  
-I'm not sure I ever had the power to heal, but I did have the power to
+I'm not sure I ever had the power to heal, but I did have the power to diagnose.
 
-[00:41:51] Art Bell:  
+[00:41:52] Art Bell:  
 Diagnose.
 
 [00:41:53] Gordon-Michael Scallion:  

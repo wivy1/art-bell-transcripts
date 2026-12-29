@@ -280,7 +280,7 @@ But how does that mean it morphs from one kind of metal to another?
 Oh, it morphs. You said?
 
 [00:18:28] Art Bell:  
-Well, I mean, you said you got two reports of it being. Listen, hold on. We're at a break point. I've really got to get this straightened out in my own mind. How are you this morning, James Hughes? Is here? He wants 9 million bucks. You absolutely know God is smiling on you, and He brings you people like James Hughes, who put an ad in Florida Today for anybody who wants to save America's greatness for $9 million, because he's got a piece. He's got the secret. It may be the secret of anti-gravity, and that that would easily, easily be worth $9 million, probably $9 billion actually. So on the one hand, sounds like a lot of money. Definitely nothing you could do this payday, right? But the other hand, if it really was or is anti-gravity, $9 million would be a great bargain. More in a moment. Oh, the Internal Revenue Service-they'll be interested in James if he gets his 9 million. James, welcome back. You're back on the air again. Hi. Hi. Okay. So, by the way, somebody writes to me. Mark in Phoenix sends me on the computer. Art, pure antimony is very rare on Earth. It must be extracted from an ore. So, antimony would be very rare, huh?
+Well, I mean, you said you got two reports of it being. Listen, hold on. We're at a break point. I've really got to get this straightened out in my own mind. How are you this morning? James Hughes is here. He wants 9 million bucks. You absolutely know God is smiling on you, and He brings you people like James Hughes, who put an ad in Florida Today for anybody who wants to save America's greatness for $9 million, because he's got a piece. He's got the secret. It may be the secret of anti-gravity, and that that would easily, easily be worth $9 million, probably $9 billion actually. So on the one hand, sounds like a lot of money. Definitely nothing you could do this payday, right? But the other hand, if it really was or is anti-gravity, $9 million would be a great bargain. More in a moment. Oh, the Internal Revenue Service-they'll be interested in James if he gets his 9 million. James, welcome back. You're back on the air again. Hi. Hi. Okay. So, by the way, somebody writes to me. Mark in Phoenix sends me on the computer. Art, pure antimony is very rare on Earth. It must be extracted from an ore. So, antimony would be very rare, huh?
 
 [00:19:52] James Hughes:  
 Well, I really don't know how rare it is. We were studying it, studying some of its properties, but the commonality of it, the percentage of it, I'm not, I don't know.
@@ -514,7 +514,7 @@ Yeah, Paul. Paul. We need Paul. I want a picture of this.
 Wait, wait a minute.
 
 [00:26:29] Art Bell:  
-Paul's the obvious. I need a picture.
+Paul's the obvious avenue to a picture.
 
 [00:26:32] James Hughes:  
 Oh yeah. Here, Paul, can you talk to myself for a second?
@@ -1455,7 +1455,7 @@ Are we within thinking distance of uplifting an animal to the like a dolphin, fo
 Well, it's fascinating. We are building. We can't do it now. We can't even design the process.
 
 [01:18:36] Art Bell:  
-Why no? But is it? It's thinkable.
+Well, I know, but is it- it's thinkable.
 
 [01:18:39] David Brin:  
 It is definitely thinkable. And some of my friends who are engaged in dolphin research, they say something very interesting.
@@ -1899,10 +1899,10 @@ Yeah, it seems like a good place for a message from people who would be like us,
 And who don't consider radio to be like Tom Tom.
 
 [01:48:08] Art Bell:  
-Mm-hmm. SETI I notice now is moving in a new direction toward some sort of light, isn't that right? Well, there.
+Mm-hmm. SETI I notice now is moving in a new direction toward some sort of light, isn't that right? Something-
 
-[01:48:20] David Brin:  
-What's happening is the technologies are becoming so inexpensive that the natural American Western tendency to want to be special at something is affecting all the people who are interested in SETI. So while the older groups are staying at the hydrogen line, people who are new in the field, who want to make a name for themselves, who want to strike out and do something.
+[01:48:19] David Brin:  
+Well, there- what's happening is the technologies are becoming so inexpensive that the natural American Western tendency to want to be special at something is affecting all the people who are interested in SETI. So while the older groups are staying at the hydrogen line, people who are new in the field, who want to make a name for themselves, who want to strike out and do something.
 
 [01:48:45] Art Bell:  
 Maybe we're looking in the wrong place.
@@ -2195,8 +2195,8 @@ Well, well, you sort of said, but they can all be just explained away.
 [02:05:03] David Brin:  
 No, I never said that. I never said that. What I said was that I'm willing to concede that a certain fraction of these might be little silver guys in spaceships. But isn't it funny how they're always at the edge of vision and their behavior is always what we would call deeply despicable.
 
-[02:05:21] David Brin:  
-Well,
+[02:05:21] Art Bell:  
+Well-
 
 [02:05:23] David Brin:  
 No, no, maybe they don't think of it that way. I'm perfectly willing to admit that one of the great advances of our culture has been to accept the possibility of cultural differences. That's why Star Trek has been preaching the politically correct stuff that it's been preaching. Unlike all the previous science fiction, we're working our way towards trying to figure out a more empathic, a more listening to the points of view of others way of looking at things. That's part of what I'm talking about in my nonfiction book, The Transparent Society, and it's also why I do thought experiments like like in my new novel, Kiln People. The point is, though, that I have yet to see anybody come up with a reasonable reason why UFOs should be forgiven if they are behaving that way, because they behave like jerks.
@@ -2589,10 +2589,10 @@ You got it.
 Okay, I'm having a time lag. The show that I'm listening to is you with David Hoagland.
 
 [02:33:34] Art Bell:  
-Richard C. Hoagland.
+Richard Hoagland, and-
 
 [02:33:34] Caller 6:  
-Richard C. Hoagland. Yes, I'm sorry.
+Richard Hoagland. Yes, I'm sorry.
 
 [02:33:37] Art Bell:  
 Yes, it's time travel.

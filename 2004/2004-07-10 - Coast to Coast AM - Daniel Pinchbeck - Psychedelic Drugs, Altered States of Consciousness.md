@@ -1715,10 +1715,22 @@ Hey, Art, BD in Las Vegas.
 Yes, sir.
 
 [02:22:34] Caller 8 (BD):  
-So a couple things I'd like to offer my overall anecdotal view of DMT. I've done it several times. I've done the combination orally, smoked it. The greys, they're there, man. You know what? I know what it feels like to be a lab rat. You know, to have that gloved hand reaching down in the little glass aquarium, examining you. Not pretty. I don't have a good view of those guys anymore. It used to be kind of a funny thing, but the point I'd like to make is the government knows all about this stuff. Freedom of Information Act has disclosed back in the '50s. Albert Hofmann, the man who is credited with bringing LSD to the planet Earth, awakening millions was a victim, or well, he's almost victimized, but he was smart enough to find it off. But the CIA sent over a pseudo scientist after the rediscovery of the mushrooms by Gordon Wasson through Harvard, and they were looking for the active ingredient of mushrooms. And they finally isolated it. It was 4-fluoroxi dimethyltryptamine. And you know, eventually, it was just a moot subject because a few years later, dimethyltryptamine in the double N form was synthesized by, I believe, a guy named Souza. And the CIA's had their hands on it since the '50s. I mean, you know, that's when this whole alien thing really got rolling. You know, that's an interesting observation. You live for the Dreamland. What Dreamland is the CIA? That's a dream, man. Matrix.
+So a couple things I'd like to offer my overall anecdotal view of DMT. I've done it several times. I've done the combination orally, smoked it. The greys, they're there, man. You know what? I know what it feels like to be a lab rat. You know, to have that gloved hand reaching down in the little glass aquarium, examining you. Not pretty. I don't have a good view of those guys anymore. It used to be kind of a funny thing, but the point I'd like to make is the government knows all about this stuff. Freedom of Information Act has disclosed back in the '50s. Albert Hofmann, the man who is credited with bringing LSD to the planet Earth, awakening millions was a victim, or well, he's almost victimized, but he was smart enough to find it off. But the CIA sent over a pseudo scientist after the rediscovery of the mushrooms by Gordon Wasson through Harvard, and they were looking for the active ingredient of mushrooms. And they finally isolated it. It was 4-fluoroxi dimethyltryptamine. And you know, eventually, it was just a moot subject because a few years later, dimethyltryptamine in the double N form was synthesized by, I believe, a guy named Souza. And the CIA's had their hands on it since the '50s. I mean, you know, that's when this whole alien thing really got rolling. You know?
+
+[02:23:54] Art Bell:  
+That's an interesting observation.
+
+[02:23:54] Caller 8 (BD):  
+You live close to Dreamland. What Dreamland is the CIA? That's a dream, man.
+
+[02:23:58] Art Bell:  
+Uh-huh.
+
+[02:23:59] Caller 8 (BD):  
+Matrix. Can you say Matrix?
 
 [02:24:00] Art Bell:  
-Can you say so that you think that's how the word Dreamland, the name Dreamland, came to be? That's an interesting observation. Daniel, what do you think? What do you think our government may be doing? We know what they did years and years ago. They gave LSD to soldiers and did some other stuff. I you know it all stopped or did it all stop?
+So that you think that's how the word Dreamland, the name Dreamland, came to be? That's an interesting observation. Daniel, what do you think? What do you think our government may be doing? We know what they did years and years ago. They gave LSD to soldiers and did some other stuff. I you know it all stopped or did it all stop?
 
 [02:24:24] Daniel Pinchbeck:  
 Well, it seems to me the government is now interested in other kinds of behavior control substances, such as military smart drugs. I mean, I actually tried a substance called Provigil, which is a kind of wakefulness smart drug substance, and had a really negative reaction to it. Made me sort of feel very aggressive for a long time, and apparently it's being given to a lot of kids in Iraq and Afghanistan, and you know maybe that accounts for some of the kind of erratic behavior stories that we're getting out of there.
@@ -1745,7 +1757,7 @@ It's also being used by students for you know exam grinding or whatever.
 Uh huh. Okay, well I don't know anything about it.
 
 [02:25:31] Daniel Pinchbeck:  
-Yeah, well-
+Yeah, well, I mean, I'm sure there's a whole bunch of them.
 
 [02:25:31] Art Bell:  
 I don't mean I'm sorry. I mean,
@@ -1784,10 +1796,10 @@ Hold on, ketamine, the near death drug they call it, Daniel.
 Well, I mean, ketamine has become very, very popular, and as psychedelics go, I mean, it's an animal tranquilizer originally, an anesthetic. And it's a very interesting visionary substance, but it unfortunately seems to be can become psychologically addictive, and it seems to have a kind of a group of kind of entities attached to it who really like to get humans kind of into their reality and give them the sense, kind of inflated sense of enormous kind of power and potential. At the same time, it may be that these entities are not really beneficial for us, and it's more kind of like a parasitic situation. That would be some of my main thoughts about ketamine. I consider it's a substance that seems to leave people vulnerable and kind of spiritually weak, and in that way, I see it as kind of the opposite to ayahuasca, which, when it's used properly, I think helps people to really go deeper into themselves and become spiritually stronger.
 
 [02:27:53] Art Bell:  
-How did you discover ayahuasca? You talk a lot about it now, so obviously it's really
+How did you discover ayahuasca? You talk a lot about it now, so obviously-
 
 [02:27:58] Daniel Pinchbeck:  
-My it's probably my favorite of all the substances.
+It's really my- it's probably my favorite of all the substances.
 
 [02:28:00] Art Bell:  
 I sense that.
@@ -1994,7 +2006,13 @@ Hi, Art.
 Yes.
 
 [02:42:06] Caller 12:  
-Okay, Daniel. Hi. Yeah, how are you? I kind of down here in a Dana Point area, good old Timothy Leary days, and I had a exact same experience as you did, and you know, like you said, it was the most terrifying thing in my life. And I think at that time I took some MDA or LSD. I don't remember, but it was definitely a present, shaking doors and the whole thing, and it manifested itself, and it basically took over me for a while, and it was a very, very, very shaky thing. Thank God I didn't have to get that exorcism. I was going to wonder what you thought about like a belladonna. That's more of an Indian with the seeds.
+Okay, Daniel?
+
+[02:42:07] Daniel Pinchbeck:  
+Hi.
+
+[02:42:08] Caller 12:  
+Yeah, how are you? I kind of down here in a Dana Point area, good old Timothy Leary days, and I had a exact same experience as you did, and you know, like you said, it was the most terrifying thing in my life. And I think at that time I took some MDA or LSD. I don't remember, but it was definitely a present, shaking doors and the whole thing, and it manifested itself, and it basically took over me for a while, and it was a very, very, very shaky thing. Thank God I didn't have to get that exorcism. I was going to wonder what you thought about like a belladonna. That's more of an Indian with the seeds.
 
 [02:42:59] Daniel Pinchbeck:  
 Huh. Yeah, I mean, there's the whole family of. Well, I mean, there's Datura. Belladonna was used in European witchcraft a lot. The problem is that I mean, I've never tried them. They sound they're kind of dissociative. I mean, they send people into trips that last like three days where they really don't even know who they are for most of the time, and they have all these intense you know crazy visions. It's kind of like really like being in a psychotic state. So I would be very cautious about exploring those substances.

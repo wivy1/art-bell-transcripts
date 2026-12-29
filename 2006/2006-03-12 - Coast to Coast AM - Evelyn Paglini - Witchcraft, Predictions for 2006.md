@@ -2126,7 +2126,13 @@ Well, I said a lot of clergy feel that the process of meditation itself is evil 
 I can't see why clergy would think that. Most of the time, when you go to church, what you're doing is praying, and that is a form of meditation.
 
 [01:55:03] Art Bell:  
-Absolutely. Absolutely.
+Absolutely.
+
+[01:55:05] Evelyn Paglini:  
+And when you are -
+
+[01:55:05] Art Bell:  
+Absolutely.
 
 [01:55:06] Evelyn Paglini:  
 And when you're asking whether it is Jesus or the Virgin Mary or the saints to assist you, that's what you're doing. You're meditating and visualizing and asking the assistance.
@@ -2582,7 +2588,13 @@ Well, maybe he's been happy five times.
 Well, well, it's funny. Is the last psychic counselor I went to gave me a spell, saying that I was powerful enough to break this spell. And my dad has been married now four years to the same woman. I've been with my wife for going on three years.
 
 [02:13:52] Art Bell:  
-Way to go! And so you're saying you broke the spell against your family?
+Way to go!
+
+[02:13:53] Caller 22 (Robert):  
+And I -
+
+[02:13:53] Art Bell:  
+And so you're saying you broke the spell against your family?
 
 [02:13:57] Caller 22 (Robert):  
 Yes, and, and -

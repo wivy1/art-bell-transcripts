@@ -818,7 +818,13 @@ And that he was trained since he was a child for 18 years to develop this skill 
 Right.
 
 [01:10:39] Neil Slade:  
-And he says the yin comes up here and the yang comes down here and they meet here in my stomach. They meet here in my stomach, and he points to his stomach. Right. So he pulls up his shirt and he says, "Put your hand here," and the this very skeptical microphone holder person puts her hands on his stomach and she howls. She goes, "Whoa!"
+And he says the yin comes up here and the yang comes down here and they meet here in my stomach. They meet here in my stomach, and he points to his stomach.
+
+[01:10:51] Art Bell:  
+Right.
+
+[01:10:51] Neil Slade:  
+So he pulls up his shirt and he says, "Put your hand here," and the this very skeptical microphone holder person puts her hands on his stomach and she howls. She goes, "Whoa!"
 
 [01:11:04] Art Bell:  
 Yeah,
@@ -1481,7 +1487,13 @@ Right, and you kind of make it loose, and it covers a very wide area. Now, most 
 Focus.
 
 [01:59:14] Neil Slade:  
-This is a focus, and by focusing, you get power. Okay. Yep. Now, if you look, if you watch the video, I believe Dynamo Jack says, "Eighteen years of meditation, focusing the mind, and if you focus, that's where the power comes from."
+This is a focus, and by focusing, you get power. Okay.
+
+[01:59:22] Art Bell:  
+Yep.
+
+[01:59:22] Neil Slade:  
+Now, if you look, if you watch the video, I believe Dynamo Jack says, "Eighteen years of meditation, focusing the mind, and if you focus, that's where the power comes from."
 
 [01:59:37] Art Bell:  
 All right. What is brain feng shui? I, you know, feng shui as it applies, for example, to a building. My wife has told me that the area between our house and our garage that we built, which is a large hole, we have built large holes between buildings, and she says, "Good feng shui." It's good feng shui. But I don't know what brain feng shui is.

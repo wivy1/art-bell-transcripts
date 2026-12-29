@@ -588,10 +588,16 @@ Well, we had Nixon's aide, G. Gordon Liddy, who.
 Yes, is some story.
 
 [00:57:58] Jack Anderson:  
-He was in Magruder's office. We're attending a staff meeting.
+He was in Magruder's office. We're attending a staff meeting, which—
 
 [00:58:05] Art Bell:  
-Jack, Jack, Jack, hold this story. It's too good. We're at the bottom of the hour. Let me take the break, and we'll be right back. It's a really good story. You're going to like this. Good morning, everybody.
+Jack, Jack, Jack, hold this story. It's too good. We're at the bottom of the hour. Let me take the break, and—
+
+[00:58:09] Jack Anderson:  
+Okay.
+
+[00:58:10] Art Bell:  
+We'll be right back. It's a really good story. You're going to like this. Good morning, everybody.
 
 [01:00:18] Art Bell:  
 Yes, indeed. My guest is Jack Anderson, the columnist, Jack Anderson, the troublemaker, Jack Anderson. It's a real honor to have him here. He'll be right back. This is part of the song that I like. Isn't that nice? Anyhow, we'll be right back. I cannot resist this, and therefore I'm going to read it. It's in the prologue to Jack's book, which is called, by the way, Peace, War, and Politics: An Eyewitness Account. I got to read a little of this. I just have to. I looked up from my desk one day in December of '71. Was confronted by the ashen face of Jeb Stuart Magruder, special assistant to President Nixon. It was not often that any of this president's men darkened my doorway. This is Jack speaking. Magruder fidgeted a moment, and then, in measured words, explained his mission. He'd come about a possible misunderstanding at the White House. Gordon Liddy, now a talk show host, one of the notorious White House plumbers might be under the mistaken impression that Richard Nixon wanted me, Jack Anderson, dead. Magruder explained that he had complained at a staff meeting about some columns that I had written that were somewhat embarrassing to the president. Unappreciative White House reviews were common enough in those days, but following this particular review session, Magruder had added, "Quote: Listen to this now. The president sure would like to get rid of that guy." End quote. Liddy, at that point, had abruptly stood up and walked out of the meeting. Now Magruder thought nothing of the characteristic Liddy exit-no explanations, no goodbyes. That's Liddy, all right. But moments later, his assistant Bob Reisner rushed breathlessly into the office with a look of humor on his face and said, "Did you tell Liddy to kill Jack Anderson?" Reisner blurted out, "Liddy just walked by my desk and said you told him to rub out Jack Anderson, rub out Jack Anderson." My God, Magruder gasped. Get him back in here. So they stopped Liddy before he got out of the building, and Magruder told him that "quote get rid of" had simply been a figure of speech. Liddy sniffed with contempt. "Where I come from," he said, "that means a rub out." With Liddy, it was best to be specific. Is that that for real, huh?
@@ -1029,7 +1035,7 @@ And or if they can't, if the litigants can't afford it, make the lawyers pay.
 The losing lawyers.
 
 [01:27:49] Jack Anderson:  
-Oh, you're gonna, you, a, I'm glad you agree with me, but you're going to be hearing from lawyers now.
+Oh, you're gonna, you, a, I'm glad you agree with me, but you're going to be hearing from lawyers now. Be careful.
 
 [01:27:56] Art Bell:  
 Oh, I hear from lawyers all the time. I've been involved in plenty of litigation myself. Thank you, so I know exactly what you're talking about.
@@ -2690,8 +2696,8 @@ Peace, War, and Politics. Name of the book. It's a great book. And if you want a
 [03:23:21] Jack Anderson:  
 Just call my office during the Eastern office hours. It's 703.
 
-[03:23:25] Art Bell:  
-I'm sure cherishing my copy, I appreciate the personal note you wrote, Jack. 703.
+[03:23:29] Art Bell:  
+703.
 
 [03:23:30] Jack Anderson:  
 821.
@@ -2703,13 +2709,13 @@ I'm sure cherishing my copy, I appreciate the personal note you wrote, Jack. 703
 3434.
 
 [03:23:35] Art Bell:  
-3434. That's easy. 703-821-3434.
+3434. That's easy. 703-821-34—
 
 [03:23:37] Jack Anderson:  
 If you don’t mind, I get rid of some of these books.
 
 [03:23:40] Art Bell:  
-343— Oh, I don’t mind.
+343— Oh, I don’t mind. I'm sure cherishing my copy, and I appreciate the personal note you wrote, Jack.
 
 [03:23:51] Jack Anderson:  
 Well, I appreciate spending this time with you.

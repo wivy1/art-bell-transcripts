@@ -227,7 +227,7 @@ No, No, no. I'm going. Well, this is really kind of strange. I'm seeing these 66
 The end is near. 666, come with me to the millennium. Yeah. Well, all right. I appreciate the call of synchronicity.
 
 [00:27:22] Caller 2 (Terry):  
-All right. Well, good hearing.
+All right. Well, good hearing from you.
 
 [00:27:25] Art Bell:  
 Thank you very much. Yeah. 666. It's all over the place, but it's like I'll tell you what it's like. It's like when you buy a car. All of a sudden, you begin noticing all the other cars. For example, if you get a brand new Geo Metro, I like Geos, so I use that comparison. Then you're riding around town. All of a sudden, you see Geo Metros everywhere. It's like Geo Metro City, and I think that's what's going with six six six. I mean, after all, that is a reoccurring number, all over the place, right? I mean, at one point, consider my website would have had 6,666,666. So, and for some people, that's too much. I mean, they're ready to faint.
@@ -905,7 +905,13 @@ And imagination is always going to be a tough one to keep out, and that's why wh
 All right, Dale, who developed, came up with the protocols? Who came up with it?
 
 [01:01:32] Dale Graff:  
-Well, the initial there's several degrees of protocol here, or several versions of it. I would say the initial protocol is fairly standard for how you do any parapsychological experiment. You know, there's the need to make sure the if you're doing experiments, you have to have some kind of target pool, something you can draw from that's homogeneous, that can't be second-guessed, randomized, nobody knows about it, so it's blind, a double-blind kind of situation. Right. So then there's a that's part of the procedure. Then the strategies that people use can vary, and this is, I think, what people are quibbling over right now. People that have been formerly on the project have certain approaches, right? Call them strategies, but there's a protocol there too. Now, the early protocol was fairly simple, the one used by the researchers at Stanford University. The strategies were left pretty much to the individual's discretion, but the scientific protocols were the same, and those are the ones that should be the same no matter who is doing this. But the strategies vary, and I think this is where we're running into some differences in viewpoint from the former remote viewers.
+Well, the initial there's several degrees of protocol here, or several versions of it. I would say the initial protocol is fairly standard for how you do any parapsychological experiment. You know, there's the need to make sure the if you're doing experiments, you have to have some kind of target pool, something you can draw from that's homogeneous, that can't be second-guessed, randomized, nobody knows about it, so it's blind, a double-blind kind of situation.
+
+[01:02:01] Art Bell:  
+Right.
+
+[01:02:02] Dale Graff:  
+So then there's a that's part of the procedure. Then the strategies that people use can vary, and this is, I think, what people are quibbling over right now. People that have been formerly on the project have certain approaches, right? Call them strategies, but there's a protocol there too. Now, the early protocol was fairly simple, the one used by the researchers at Stanford University. The strategies were left pretty much to the individual's discretion, but the scientific protocols were the same, and those are the ones that should be the same no matter who is doing this. But the strategies vary, and I think this is where we're running into some differences in viewpoint from the former remote viewers.
 
 [01:02:47] Art Bell:  
 Let me read you a fax that I just got.
@@ -3191,7 +3197,13 @@ That's right, and we will keep the link up on the website. By all means, he's go
 I have to thank Diana for that.
 
 [03:34:05] Art Bell:  
-A great web mistress. Sure is. Thank you, my friend.
+A great web mistress.
+
+[03:34:07] Dale Graff:  
+Sure is.
+
+[03:34:09] Art Bell:  
+Thank you, my friend.
 
 [03:34:10] Dale Graff:  
 Hey, I enjoyed it, Art.

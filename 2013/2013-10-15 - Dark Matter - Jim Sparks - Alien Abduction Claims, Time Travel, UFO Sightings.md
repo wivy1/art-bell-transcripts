@@ -744,10 +744,10 @@ Okay, well, I can certainly see that a media person probably wouldn't come forwa
 Well, I mean, you know, I have to honor his wishes, and so I have to stay there, and I have to. So I keep my word.
 
 [02:19:07] Art Bell:  
-I understand. I understand.
+I understand. I do understand, believe me.
 
-[02:19:09] Jim Sparks:  
-I know you. I know you do. And well, you know, there was the different events were taking place for another demonstration of even more powerful and more and more. Well, anyway, there is an example, another example I'd like to tell you that then led to this, led to something. But I again, now I was walking down the beach, and people are just-they're funny about seeing things, and they're afraid anyway. I was walking down the beach, and I could hear a person jumping up and down, going Yahoo, Yahoo, Yahoo, screaming. He was about maybe ankle deep in the near the surf. It was a calm surf over there on the beach, and then there was a girl standing there too, and he's jumping up and down, Yahoo, Yahoo, and I'm looking at him, and then this telepathic voice says, "Look," and I looked over and right, my head automatically turned where they wanted me to look, which was about 70, 80 degrees into the sky over the ocean, and there was this streak of a light that was a bright, bright white with a hue of blue that had no beginning and no end. Now, do you see light beams like that every day?
+[02:19:08] Jim Sparks:  
+I know. I know you. I know you do. And well, you know, there was the different events were taking place for another demonstration of even more powerful and more and more. Well, anyway, there is an example, another example I'd like to tell you that then led to this, led to something. But I again, now I was walking down the beach, and people are just-they're funny about seeing things, and they're afraid anyway. I was walking down the beach, and I could hear a person jumping up and down, going Yahoo, Yahoo, Yahoo, screaming. He was about maybe ankle deep in the near the surf. It was a calm surf over there on the beach, and then there was a girl standing there too, and he's jumping up and down, Yahoo, Yahoo, and I'm looking at him, and then this telepathic voice says, "Look," and I looked over and right, my head automatically turned where they wanted me to look, which was about 70, 80 degrees into the sky over the ocean, and there was this streak of a light that was a bright, bright white with a hue of blue that had no beginning and no end. Now, do you see light beams like that every day?
 
 [02:20:30] Art Bell:  
 No.
@@ -818,7 +818,7 @@ I'm sorry, I don't mean to interrupt you, but you said this is how I see it, and
 Jim is me.
 
 [02:36:12] Art Bell:  
-Oh, I'm sorry. Okay, you're referring to somebody else. Okay.
+Oh, I'm sorry. Okay. I thought you were referring to somebody else. Okay.
 
 [02:36:17] Jim Sparks:  
 Yeah, the other Jim. Yeah, no, it's me. So I see it as how Jim sees it. All these years, and I surmise it to be so, but it's sensible because you have this government that we deal with every day at face value, and that's the normal government that people deal with, and I would say that 99% of them are clueless to this. You may have 1% that knows something, but most of them don't know. And then you got what I call your second form of government, which isn't quite at the black op level, these are the ones that collect the relics, collect the downed craft, back engineer things, and from you know the crashes and so forth, they may even have you know cadavers. Who knows if they even have an alien? And they think they're on top of this phenomena, and they think that they're the top secret of the top secret. But as it goes on, you have this other group, which is the blackest op of the blackest of the blackest, and they are the ones that know everything. They're the ones who have hands on, and those are the ones that are still in still communicating with extraterrestrials. In my particular case, the ones that I'm talking about, and you know, so there's an interaction going, and I and there's a well. Anyway, here's the message that as it went, that when they came to people, as I said, these things later on form. They came to the leaders, and they exchanged the technology for us to do these things, and we didn't do a single thing. And unfortunately, these were their words. That it just makes me it makes you somber, but it that people have been discredited, maimed, and killed in order to keep this secret, and then they were clear to say our hands had nothing to do with this. And they turned around to say that when they gave the technologies, what we did with it, instead of taking the technologies and removing the bombs and removing the weapons and everything, is that we made more weapons and we made money.
@@ -1109,7 +1109,13 @@ Well, to the best of my knowledge, I can't say, but I can say from what I believ
 All right. How about language?
 
 [03:08:42] Jim Sparks:  
-Well, this is language, and what? Well, if I let me finish the statement. What I know about them. What I know about them is that their minds can think 10 to 100 times faster, and they have to store a lot of knowledge, and they just see things change, and they see species move and everything like that. And they got so much information. And so, again, if we can go on living, we can learn from a lot of mistakes. And as far as language, I couldn't. It kind of broke up on that last part of the language question.
+Well, this is language, and what? Well, if I- let me finish the statement. What I know about them.
+
+[03:08:48] Art Bell:  
+Yeah, go ahead.
+
+[03:08:49] Jim Sparks:  
+What I know about them is that their minds can think 10 to 100 times faster, and they have to store a lot of knowledge, and they just see things change, and they see species move and everything like that. And they got so much information. And so, again, if we can go on living, we can learn from a lot of mistakes. And as far as language, I couldn't. It kind of broke up on that last part of the language question.
 
 [03:09:14] Art Bell:  
 Well, do they use any other languages? I would imagine with telepathy, it doesn't matter.
@@ -1163,7 +1169,7 @@ Hey, what's going on, Art?
 Well, at the moment, you are.
 
 [03:11:27] Caller 10 (Lauren):  
-All right, that's it. Ross, that's you, pal. And hello, Jim.
+All right, that's it. Roswells to you, pal. And hello, Jim.
 
 [03:11:32] Art Bell:  
 Okay, he's not going to be real responsive. Just go ahead and ask your question.
@@ -1178,7 +1184,13 @@ That's two questions. Something about headache and pain.
 Oh no, I was talking about. Did they ever make him do any tests where he was moving any objects with his mind?
 
 [03:12:05] Art Bell:  
-Okay, yeah, I got that. I got all right. I got that. And anything. Hold on a moment, please. Telekinesis, Jim. Did you observe anything moved with the power of the mind? There is a question.
+Okay, yeah, I got that. I got- all right, I got that. So-
+
+[03:12:07] Caller 10 (Lauren):  
+And, and if there was any-
+
+[03:12:09] Art Bell:  
+Hold on a moment, please. Telekinesis, Jim. Did you observe anything moved with the power of the mind? There is a question.
 
 [03:12:15] Jim Sparks:  
 Yes, yes. I can say yes to that because there was a time that they used the technology where I could use my mind to move objects, and to be specific, without going into a lot of detail because it'll take too much time. On a table, and it had led to this. It was working with their technology through their minds into my minds to actually do things, and it was fun. These are the kind of experiments they worked with, and these are the things they showed me. Anyway, it crescendo to this. There was something the size of bigger than a marble, something an object the size of a little bit bigger than a marble, like a ball, a small ball, a cube, about the same size, four sides to a cube, square and you know regular square. Anyway, and a pyramid-shaped object, the same size. And so when I was learning, what they wanted me to do was move the objects on the table through their the ways of doing things. And I found it easier to roll the ball. It was phenomenal. So I just think the ball rolling, and I look at it, and the ball would roll back and forth. What was interesting was when it got to the square or the cube, it had it took more mental focus on my part, and I don't know if they were doing that to whatever reason. And it was the same thing with the pyramid, because that had to go end over end if you can imagine that. So

@@ -386,10 +386,10 @@ Got a couple questions for you. Number one, you asked. You said that you want to
 Yes, I want to end the federal government's war on drugs.
 
 [00:53:30] Caller 1 (Brett):  
-Okay. Now I have a question for you. Say, my children get addicted on drugs. Now, are is the United States government ready to pay for the rehabilitation? Is it
+Okay. Now I have a question for you. Say, my children get addicted on drugs. Now, are is the United States government ready to pay for the rehabilitation?
 
 [00:53:43] Harry Browne:  
-Now? Is it now with the war on drugs?
+Is it now? Is it now with the war on drugs?
 
 [00:53:46] Caller 1 (Brett):  
 Well, through the welfare system at points.
@@ -560,10 +560,16 @@ Oh yes, the antitrust laws were created in the first place by large companies wh
 Are you, Harry? Are you? I think that information ultimately is going to be the big power in this country. Now, are you satisfied there will be sufficient diversity that somebody, Mr. Gates or whoever else, wouldn't get enough control of the flow of information to literally, without a government that you would eliminate, be the kingmaker.
 
 [01:14:17] Harry Browne:  
-Well, you know it's funny. Everybody was afraid that Microsoft was going to control the access to networks because they added the one feature to Windows 95.
+Well, you know it's funny. Everybody was afraid that Microsoft was going to control the access to networks because they added
 
-[01:14:27] Art Bell:  
-That's right. Microsoft Network. Yep.
+[01:14:26] Art Bell:  
+That's right.
+
+[01:14:27] Harry Browne:  
+the one feature to Windows 95.
+
+[01:14:28] Art Bell:  
+Microsoft Network. Yep.
 
 [01:14:29] Harry Browne:  
 And at the very time that everybody's writing these articles about this, everybody at the same time is getting flooded with all these discs from America Online. You get them in magazines, you get them unsolicited in the mail, and all of these opportunities to sign on through a competitor to Microsoft. We have never had a situation in this country where one company has tied everything up and been able to control the market, and yet we hear about it over and over and over again. Gee, if it weren't for the government, we'd have this terrible situation. Standard Oil was lowering the price of oil day by day by day at the turn of the century until the Federal Trade Commission moved in and stopped Standard Oil from lowering their prices and broke up Standard Oil. And then the oil prices stabilized instead of continuing to go down. Everything that government does turns out to be the opposite of what well-intentioned people want.
@@ -1771,13 +1777,13 @@ What little Irish boy?
 I think there was a little Irish boy that gave him a letter over in Belfast, talking about that he didn't believe in, or maybe he was an older boy, maybe even his teens or something. But that he didn't believe that anything crashed in New Mexico.
 
 [02:47:29] Art Bell:  
-Well, what would he know? Well,
+Well, what would he know?
 
 [02:47:30] Caller 19:  
-I believe.
+Well, I, I believe-
 
 [02:47:31] Art Bell:  
-How would he know if he's a little Irish boy and has lived in Ireland all his life? What does he know?
+How would he, how would he know if he's a little Irish boy and has lived in Ireland all his life? What does he know?
 
 [02:47:37] Caller 19:  
 Yeah, plus he was born way later.
@@ -1789,13 +1795,13 @@ What does, what does, what does he know about Roswell or Socorro or anything els
 Yeah, I kind of wondered why it came on the news. I'm 52, so I would have been three at the time.
 
 [02:47:47] Art Bell:  
-Well,
+Well, I'm, I'm fifty-
 
 [02:47:47] Caller 19:  
-I'm a young kid. Yeah.
+And this is a young kid.
 
 [02:47:49] Art Bell:  
-So what, what does that mean?
+Yeah. So what, what does that mean?
 
 [02:47:51] Caller 19:  
 So, well, I thought it was kind of funny because it said on the news that Clinton said, “Yeah, I agreed with him too,” but he was out of place and out of time and out of everything, you know. So I don't know why they put it on the news.
@@ -2209,7 +2215,7 @@ Same folks.
 Yeah.
 
 [03:03:20] Art Bell:  
-Mm-hmm. The mess. And on the bypass, sir?
+Mm-hmm. It's a mess. And on the bypass, sir?
 
 [03:03:26] Caller 24:  
 Well, at second second go round.

@@ -1045,7 +1045,13 @@ Now Marty should have talked to you before he took off, huh?
 Well, I have heard a rumor that they found a copy of my book in his house.
 
 [01:06:43] Art Bell:  
-Really? Well, then why the hell didn't he read the whole thing?
+Really?
+
+[01:06:45] Edmund Pankau:  
+True story.
+
+[01:06:45] Art Bell:  
+Well, then why the hell didn't he read the whole thing?
 
 [01:06:48] Edmund Pankau:  
 He's emotionally a basket case. I mean, you take a man that has stolen this much money.

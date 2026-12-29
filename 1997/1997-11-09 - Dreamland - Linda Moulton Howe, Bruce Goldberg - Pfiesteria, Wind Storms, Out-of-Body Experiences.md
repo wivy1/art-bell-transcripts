@@ -4,8 +4,11 @@
 **Guests:** Linda Moulton Howe, Bruce Goldberg  
 **Topics:** Pfiesteria, Wind Storms, Out-of-Body Experiences  
 
-[00:00:01] Art Bell:  
-This is Dreamland. If it's another Sunday, it's another Dreamland. Followed that from somewhere. Yes, Meet the Press is celebrating its 50th anniversary. Congratulations, guys. I'm Art Bell, and of course, this is Dreamland. Tonight, a bit of a twist. We're going to have Linda Moulton Howe because of the amount of information she has for us for one hour, one full hour with Linda Moulton Howe in Philadelphia. Then comes Dr. Bruce Goldberg, who's got a brand new book called Peaceful Transition, and along with other things, he's going to talk about dimensional travel and how you can do it, not just the next dimension, but through five, if not more. Should be very, very interesting. And now, Emmy award-winning documentary producer, investigator into crop circles and animal mutilations, general science reporter. She carries quite some number of titles, as well as once Miss Idaho and Miss America beauty pageant. I should add that every now and then, shouldn't I? Here from Philadelphia, Pennsylvania, is Linda Moulton Howe. Linda, welcome to the program.
+[00:00:01] Unknown Speaker 1 (recording):  
+This is Dreamland.
+
+[00:00:03] Art Bell:  
+If it's another Sunday, it's another Dreamland. Borrowed that from somewhere. Yes, Meet the Press is celebrating its 50th anniversary. Congratulations, guys. I'm Art Bell, and of course, this is Dreamland. Tonight, a bit of a twist. We're going to have Linda Moulton Howe because of the amount of information she has for us for one hour, one full hour with Linda Moulton Howe in Philadelphia. Then comes Dr. Bruce Goldberg, who's got a brand new book called Peaceful Transition, and along with other things, he's going to talk about dimensional travel and how you can do it, not just the next dimension, but through five, if not more. Should be very, very interesting. And now, Emmy award-winning documentary producer, investigator into crop circles and animal mutilations, general science reporter. She carries quite some number of titles, as well as once Miss Idaho and Miss America beauty pageant. I should add that every now and then, shouldn't I? Here from Philadelphia, Pennsylvania, is Linda Moulton Howe. Linda, welcome to the program.
 
 [00:01:23] Linda Moulton Howe:  
 Hi, Art.
@@ -908,7 +911,13 @@ What happens because people aren't used to that because they're used to eating e
 Right. I believe I had kind of a oneness of spirit after five days, and I almost felt very euphoric-not out of body, but a very peaceful and happy state of mind.
 
 [01:43:39] Bruce Goldberg:  
-Right. Now, that's an altered state. You don't have to physically see yourself floating around with a silver cord attached, if you will. We didn't discuss the silver cord, but that's relevant too. But you have to turn around the seeds because it's attached to the back of the astral head. But what you're doing is the idea of this peace. This is the whole point of out-of-body experiences: to be one with the universe at onement, atonement, if you will, when you merge with that higher self, because the higher self is really overseeing that out-of-body experience or altered state. That's you're in that level where you now are, as Art might describe as cheating death. But in reality, what you're doing is spiritually cleansing your awareness and actually growing spiritually and eliminating the those little lessons that keep us reincarnating.
+Right. Now, that's an altered state. You don't have to physically see yourself floating around with a silver cord attached, if you will. We didn't discuss the silver cord, but that's relevant too.
+
+[01:43:46] Caller 2 (John):  
+Right.
+
+[01:43:48] Bruce Goldberg:  
+But you have to turn around to see it because it's attached to the back of the astral head. But what you're doing is the idea of this peace. This is the whole point of out-of-body experiences: to be one with the universe at onement, atonement, if you will, when you merge with that higher self, because the higher self is really overseeing that out-of-body experience or altered state. That's you're in that level where you now are, as Art might describe as cheating death. But in reality, what you're doing is spiritually cleansing your awareness and actually growing spiritually and eliminating the those little lessons that keep us reincarnating.
 
 [01:44:18] Caller 2 (John):  
 Right. I just had one request for Art. I really love your show, and like I said, I'm new to it. I just discovered the AM dial, but I'm a big fan of Betty Eadie. I was wondering if you did interview her, and if you did, is there a way I can obtain an audio tape?
@@ -1028,16 +1037,16 @@ Good evening, Art. This is Al from Joshua Tree.
 Yes, Al.
 
 [01:51:34] Caller 6 (Al):  
-And I have a small request for Dr. Goldberg, which is
+And I have a small request for Dr. Goldberg.
 
 [01:51:40] Art Bell:  
-What?
+Which is what?
 
 [01:51:40] Caller 6 (Al):  
 By the way, may the blessings be, Dr. Goldberg.
 
 [01:51:44] Bruce Goldberg:  
-Yes, same to you,
+Yes, same to you, Al.
 
 [01:51:46] Caller 6 (Al):  
 Would you talk about the fourth?
@@ -1061,13 +1070,7 @@ I was trying to get the numerical equivalent of that phone number that you've be
 Oh, okay. The doctor's, you mean?
 
 [01:52:48] Caller 7:  
-Yeah.
-
-[01:52:49] Art Bell:  
-One eight hundred
-
-[01:52:49] Bruce Goldberg:  
-Karma for you.
+Yeah, the one eight hundred Karma for you?
 
 [01:52:50] Art Bell:  
 No problem, Doctor.
@@ -1124,7 +1127,7 @@ Right.
 But what about the phenomenon called walk-ins? I had a question about that.
 
 [01:53:44] Bruce Goldberg:  
-Walk-ins is something that I really don't have documentation to. Ruth Montgomery, with all due respect to her. Even if there were walk-ins, walk-ins would never violate the code of no one's going to take over your body. If you believe in demons and knowing how superior they are to us because they've been around for 15 billion years, why isn't everybody walking on the earth today a demonic? I mean, you know, they would it would be like a professional football team playing a high school team. See who's win the scrimmage here. The reason we don't allow walk-ins is because we have free will. We have our higher self, which is the white light that you hear about in near-death experiences and other out-of-body experiences. The white light is the higher self is perfect. Nobody can miss. Nobody can knock a chip off the shoulder, so to speak. So you're always protected. If you allow a walk-in, if that paradigm exists, and I don't agree with it, then it would be something that you gave up the body and said, okay, I've had it. There's nothing I can do. According to Montgomery, Abraham Lincoln was a walk-in, and so was Teddy Roosevelt. And if you read their histories, all the masters have histories of very dysfunctional backgrounds, and all of a sudden they became masters. So maybe there is something to it, but either way, the previous entity, the previous soul occupying that body, would have to sign on the dotted line with a three-day rider revision.
+Walk-ins is something that I really don't have documentation to. Ruth Montgomery, with all due respect to her. Even if there were walk-ins, walk-ins would never violate the code of no one's going to take over your body. If you believe in demons and knowing how superior they are to us because they've been around for 15 billion years, why isn't everybody walking on the earth today a demonic? I mean, you know, they would it would be like a professional football team playing a high school team. See who's win the scrimmage here. The reason we don't allow walk-ins is because we have free will. We have our higher self, which is the white light that you hear about in near-death experiences and other out-of-body experiences. The white light is the higher self is perfect. Nobody can miss. Nobody can knock a chip off the shoulder, so to speak. So you're always protected. If you allow a walk-in, if that paradigm exists, and I don't agree with it, then it would be something that you gave up the body and said, okay, I've had it. There's nothing I can do. According to Montgomery, Abraham Lincoln was a walk-in, and so was Teddy Roosevelt. And if you read their histories, all the masters have histories of very dysfunctional backgrounds, and all of a sudden they became masters. So maybe there is something to it, but either way, the previous entity, the previous soul occupying that body, would have to sign on the dotted line with a three-day right of rescission.
 
 [01:54:53] Caller 8:  
 And I have one more question. Is there such a thing as an old soul, or are we all created?
@@ -1147,14 +1150,14 @@ No, there are no virgin souls. I haven't worked with a virgin soul ever in my li
 [01:55:54] Art Bell:  
 All right.
 
-[01:55:55] Bruce Goldberg:  
+[01:55:55] Caller 8:  
 Okay. Thank you very much.
 
 [01:55:56] Art Bell:  
 All right. Thank you very much.
 
 [01:55:57] Bruce Goldberg:  
-Question up there in Bangor, Maine.
+Good question up there in Bangor, Maine.
 
 [01:55:58] Art Bell:  
 Yeah, it was a good question. All right. Well, we are just about out of time, Doctor. So I suppose, very quickly, if you would, phone number and address. One more time.

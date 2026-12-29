@@ -70,19 +70,25 @@ I have three.
 Close, close your eyes and try and imagine what it's like to have five cats. Every one of them a darling, but they all well. There is something about a closed door that causes alarms go to go off in a little cat brain inside that little furry head. Alarm bells go off, and doors must not be closed. And whatever's going on on the other side of that closed door is obviously more interesting than where they are. So even though they have the entire house to roam and trouble to get in, it is that one room they must get in. In that case, my studio. Wild card line, you're on the air. Hello.
 
 [00:13:26] Caller 2:  
-Hey, Art. Hey. I want to know. There's a lot of things I'd love to do both, but I want to know if you were to talk to somebody from the future, let's just say that's me. What would be the one science question you would absolutely want to know first and foremost?
+Hey, Art.
+
+[00:13:26] Art Bell:  
+Hey.
+
+[00:13:27] Caller 2:  
+Um, I want to know. There's a lot of things I'd love to do both, but I want to know if you were to talk to somebody from the future, let's just say that's me. What would be the one science question you would absolutely want to know first and foremost?
 
 [00:13:40] Art Bell:  
 By what date the planet becomes uninhabitable for man?
 
 [00:13:48] Caller 2:  
-That's a science question. Oh,
+That's a science question?
 
-[00:13:51] Art Bell:  
-It certainly is. Yes.
+[00:13:50] Art Bell:  
+Oh, it certainly is. Yes.
 
 [00:13:52] Caller 2:  
-Oh, I thought you were a time travel guy. I was hoping you'd go that way, but the date itself is one that is not absolute. You're looking for something that's absolute, and that's never going to be the case because that would be a good idea.
+Oh, I thought you were a time travel guy. I was hoping you'd go that way, but the date itself is one that is not absolute. You're looking for something that's absolute, and that's never going to be the case because that would take away the-
 
 [00:14:06] Art Bell:  
 Well, unless you're a time traveler, and then you can look ahead and you can see bodies all over the place, people not being able to breathe, gasping for breath. You know, the climate changing. You can see if you're a time traveler all these things, and tell me roughly by what day or what year it becomes uninhabitable.
@@ -409,7 +415,19 @@ Now, if you're talking about, see, we're talking of several different things. Th
 Right.
 
 [00:26:00] Art Bell:  
-Definitely. What do you think? I'm just scared. You've seen a lot of pictures of the world, right? And there's always all that ice cap up there,
+Definitely. What, what do you, what do you think?
+
+[00:26:05] Caller 5 (Tim):  
+I'm just scared.
+
+[00:26:06] Art Bell:  
+You've seen a lot of pictures of the world, right?
+
+[00:26:08] Caller 5 (Tim):  
+Right.
+
+[00:26:08] Art Bell:  
+And there's always all that ice cap up there,
 
 [00:26:11] Caller 5 (Tim):  
 Right?
@@ -469,7 +487,13 @@ Well -
 They don't have claws.
 
 [00:28:25] Art Bell:  
-But well, yeah, but they do have teeth. Hell yeah, that's true. Trust me, they would touch. They torture that tortoise. So,
+But well, yeah, but they do have teeth. And-
+
+[00:28:27] Caller 6 (Brad):  
+Hell yeah, that's true.
+
+[00:28:27] Art Bell:  
+And trust me, they would touch- they'd torture that tortoise. So,
 
 [00:28:33] Caller 6 (Brad):  
 Just want to say, Art. I want to thank you for staying on this subject here the last few weeks. I think it's a very important subject.
@@ -2150,7 +2174,7 @@ And
 What have you seen that would turn civilization upside down?
 
 [02:00:52] Caller 10 (Bob):  
-The general population, the military, they have a lot of good thinkers, and the general population couldn't have the beginning ability to investigate the phenomena, what's going on. What the surveillance we're under with these, you call me teas or whatever, what have you? What's going on is is beyond our comprehension. A lot of scientific areas, how they're getting here, how they're moving about.
+The general population, the military, they have a lot of good thinkers, and the general population couldn't have the beginning ability to investigate the phenomena, what's going on. What the surveillance we're under with these, you call 'em ETs or whatever, what have you? What's going on is is beyond our comprehension. A lot of scientific areas, how they're getting here, how they're moving about.
 
 [02:01:16] Art Bell:  
 Just do the best you can with words and try and answer that question, sir. What is it you have seen that would turn civilization upside down?
@@ -2594,7 +2618,13 @@ Okay, we're very short on time. So, your point is or a question?
 That was just a comment. That that's what you might be saying. My actual question is: is it's not? Are these people Hallucinating, but it is what is the psychological aspect to this entire subject of seeing UFOs? Because certainly there's got to be a
 
 [02:27:58] Art Bell:  
-All right. I think portion of it. I think we've got it all right. So how much of it is I don't know? Can be attributed to some sort of psychological maladjustment on the part of the people claiming these stories.
+All right. I, I think-
+
+[02:27:59] Caller 16:  
+Portion of it.
+
+[02:27:59] Art Bell:  
+Yeah, I think we've got it. All right. So how much of it is I don't know? Can be attributed to some sort of psychological maladjustment on the part of the people claiming these stories.
 
 [02:28:13] Nick Pope:  
 I think a very small percentage, but it would be irresponsible to pretend that it wasn't there. And I think one could say the same of the abduction reports. That certainly there may well be psychological explanations to some, but not all of those points. Picking up on your caller's first point, there's some very interesting potential research to be done. I guess between linkages in crop circle patterns, symbols seen by people on the side of UFOs, and some of the symbols reported by the abductees, and again, there's a whole symbology, as it were, a science of symbology, and some of the ancient patterns drawn.

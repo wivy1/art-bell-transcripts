@@ -131,10 +131,10 @@ I mean, I could wake up tomorrow and find out I'm Art Bell.
 I didn't say nightmare. I. All right, so you believe in essentially nothing. That's fair to say. Nothing, nothing spiritual. Nothing that. So then, when you wake up in the morning, what gets you going?
 
 [00:21:58] Matthew Alper:  
-Well, that's an easy answer: coffee. Next question. Okay.
+Well, that's an easy answer: coffee. Next question.
 
-[00:22:07] Art Bell:  
-Gee, where to go from there? You just blew everybody away. All right, you're the reason you're here. I mean, we're going to break tonight into two parts, I guess, because you wrote another book. Am I correct?
+[00:22:02] Art Bell:  
+Okay. Gee, where to go from there? You just blew everybody away. All right, you're the reason you're here. I mean, we're going to break tonight into two parts, I guess, because you wrote another book. Am I correct?
 
 [00:22:19] Matthew Alper:  
 Yes. Though you know we can sort of sum that one up more easily. You know, there's so much to cover. It took like eight of eight shows together, three to four hours each, to get through The God Part of the Brain, so I'm all revved up and ready to tackle that one. But I'd be glad to discuss *Icarus of Brooklyn: A Spiritual Quest Gone Wrong*. The basically the prequel to God Part, how I came to writing this book, my own sort of spiritual journey gone awry.
@@ -1759,7 +1759,7 @@ Well, let me. Haven't you heard many instances of people saying like, "Well, whe
 [02:32:52] Caller 4:  
 All right. Well, thank you. I was just thinking, you know -
 
-[02:32:54] Art Bell:  
+[02:32:54] Matthew Alper:  
 Okay, it was a good try.
 
 [02:32:55] Caller 4:  
@@ -1772,7 +1772,7 @@ Okay, good try.
 It was a good try.
 
 [02:32:59] Matthew Alper:  
-Tried a new angle, the wiggle in there, but-
+Tried a new angle to wiggle in there, but-
 
 [02:33:01] Art Bell:  
 You know it's it was a good try. And Matthew, really, you are so closed-minded that you've been. I mean, some of the examples you've been given really would turn anybody's head. I mean, and change anybody. But-
@@ -2652,10 +2652,10 @@ Well, I mean that that life is the totality of the answer. Life itself.
 Well, I don't even think there's a question, so I don't even know if I believe there's an answer.
 
 [03:25:56] Caller 16 (James):  
-Well, like I said, like-
+Well, like I said-
 
 [03:25:58] Matthew Alper:  
-Who's asking it?
+Like who's asking it?
 
 [03:26:00] Caller 16 (James):  
 Right. Well, what I'm suggesting to you, and my question is, do you perceive this? That the part about the soul, the soul is just another word for what people call God. What I'm calling the infinite. What this whole conversation is about is about what you believe and what other people don't believe, and what I'm trying to point out to you and everyone in the program, including Art, is that life isn't about what you believe and what you don't believe. All that is based on what you think. All that is based in thought, and life is an expression of the infinite. Just like I'm using words, we're all using words in this exchange. In this-

@@ -936,7 +936,7 @@ Okay. Let me explain a couple of things about that.
 They're going to close his business up for 87¢.
 
 [01:06:58] Caller 14 (Dan the Man):  
-Right. Yeah, something something like that. I mean, for that you just pay the 87¢ and let it go. But for other people that have a little bit more of a problem, okay, this is the way it goes. First off, any levies that you get from the IRS have to be registered with the Secretary of State. Okay, and if you check, most of them will will not be. Right. As a matter of fact, none of them will be registered with the Secretary of State.
+Right. Yeah, something silly like that. I mean, for that you just pay the 87¢ and let it go. But for other people that have a little bit more of a problem, okay, this is the way it goes. First off, any levies that you get from the IRS have to be registered with the Secretary of State. Okay, and if you check, most of them will will not be. Right. As a matter of fact, none of them will be registered with the Secretary of State.
 
 [01:07:23] Art Bell:  
 Well, the IRS, to a large degree, operates on tactics of intimidation, and fear, frankly, fear. I mean, and they do a lot of things just based on bluff. And sure, all all of that is absolutely true. I mean, it's the only way they can operate. There are too many people in this country for them to do anything else.
@@ -1175,13 +1175,19 @@ Oh, it is, yes.
 And Comet’s coming around, blessy little heart. Well, this is Ann from Eugene.
 
 [01:17:30] Art Bell:  
-Yes, Ann. Yes.
+Yes, Ann.
 
 [01:17:31] Caller 19 (Ann):  
-Two Anns in one night. How you doing that?
+Yes. Two Anns in one night. How you doing that?
 
 [01:17:34] Art Bell:  
-Well, anything can happen, Ann. I mean, that's for sure. I can hear from one little town in Missouri three or four times in a night. It happens.
+Well, anything can happen, Ann. I mean, I-
+
+[01:17:36] Caller 19 (Ann):  
+That's for sure.
+
+[01:17:37] Art Bell:  
+I can hear from one little town in Missouri three or four times in a night. It happens.
 
 [01:17:41] Caller 19 (Ann):  
 Wonderful. Anyway, I wanted to ask you, what do you know about Common Cause?

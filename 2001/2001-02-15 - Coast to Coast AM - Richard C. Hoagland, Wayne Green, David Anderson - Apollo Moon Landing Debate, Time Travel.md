@@ -503,7 +503,7 @@ All right, gentlemen, hold on. We're at the bottom of the hour. We'll come back 
 Hello everybody, from the desert of the sea, this is Maggie. Do you want to take a ride?
 
 [00:22:15] Art Bell:  
-But I'd use Maggie to keep it short because we don't really want calls right now. I'm going to get back into this as quickly as I can. Richard C. Hoagland and Wayne Green are here. We'll be right back. Ooh, that wasn't the thunderbolt. That's the garbage cans. Oh well, here we go.
+Thought I'd use Maggie to keep it short because we don't really want calls right now. I'm going to get back into this as quickly as I can. Richard C. Hoagland and Wayne Green are here. We'll be right back. Ooh, that wasn't the thunderbolt. That's the garbage cans. Oh well, here we go.
 
 [00:22:33] Richard C. Hoagland:  
 Well, it's very appropriate because this is garbage.
@@ -1334,7 +1334,7 @@ Not really very well. But as soon as, but when it was discovered that there was 
 You're exactly right.
 
 [01:18:57] David Anderson:  
-That coupling is soon. It before when there was just magnetism and electric fields, it was infeasible within the laws of physics. It would be possible, but it was not practical. That's all we've done is discovered a coupling, just like between electricity and magnetism, between time and different forms of energy, that allow this to happen at a much lower power level.
+That coupling, as soon as- it, it- before when there was just magnetism and electric fields, it was infeasible within the laws of physics. It would be possible, but it was not practical. That's all we've done is discovered a coupling, just like between electricity and magnetism, between time and different forms of energy, that allow this to happen at a much lower power level.
 
 [01:19:18] Art Bell:  
 All right, I understand the analogy. It's a really good one. You're absolutely right about that, but I don't understand the specific thing that you have done that has allowed this.
@@ -2080,10 +2080,10 @@ They're just ionizing a gas field.
 Ah, yeah, to create the initial power required to open the field. Yes, you could say that. Simply is that we're using that to ionize it. If you want to say that, the region is used mainly to generate the amount of energy we need to open the field.
 
 [02:08:41] Caller 1 (Anne):  
-And but it's not
+And you don't want to-
 
 [02:08:42] David Anderson:  
-It's not your classical plasma generator where you're going to have a big the large iron core cylindrical core with the heavy electromagnets. It's not the same type. The general approach is the same.
+But it's not, it's not, it's not your classical plasma generator where you're going to have a big the large iron core cylindrical core with the heavy electromagnets. It's not the same type. The general approach is the same.
 
 [02:08:56] Caller 1 (Anne):  
 Your control system. It seems to me it must be a very interesting control. I was kind of wondering if you're employing a SQUID interface with any of this.
@@ -2530,13 +2530,19 @@ I agree. Yes.
 Well, actually, it's you know it's a good question. But remember, we're talking about and you mentioned gravity, and when I talk about general a general relativistic effect, this is a whole theory about how gravity can affect and dilate time. When if when you have a field like this, or let's take the simple example of the high-speed rocket ship, where you have somebody traveling out in the space, coming back 10 years and the earth has passed 1,000 years. Right. That individual and his biochemical structure and his perception of time and his life and his body and his living organism have not experienced anything different. His atoms have not been altered. His electrons, his subatomic structure is still the same. His evolution of himself as a living organism has not changed any differently than if he was on the earth for 10 years, assuming that all the you know the gravitational issues and all that that are the same. So the answer is no. I don't. We don't expect, nor do we see or expect any changes in structure, cellular structure, atomic structure. In the boundary layers, it's a totally different story. All bets are off there.
 
 [02:36:12] Caller 7:  
-Yeah, Art. Yeah. Can I throw in a philosophical comment here?
+Yeah, Art?
+
+[02:36:13] Art Bell:  
+Yes.
+
+[02:36:13] Caller 7:  
+Can I, can I throw in a philosophical comment here?
 
 [02:36:16] Art Bell:  
-Yeah, I think it's appropriate.
+Yes.
 
-[02:36:17] Caller 7:  
-In thinking about the idea of parallel universes and time travel and a lot of the other stuff you've seen on your show, it makes me wonder if we and all of the created universe is nothing but a complicated and intricate computer program slash hologram that exists inside the mind of God.
+[02:36:16] Caller 7:  
+I think it's appropriate. In thinking about the idea of parallel universes and time travel and a lot of the other stuff you've seen on your show, it makes me wonder if we and all of the created universe is nothing but a complicated and intricate computer program slash hologram that exists inside the mind of God.
 
 [02:36:32] Art Bell:  
 Oh, let's just use the word matrix in there.

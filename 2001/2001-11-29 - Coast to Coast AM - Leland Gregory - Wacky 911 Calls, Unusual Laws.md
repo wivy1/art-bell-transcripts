@@ -179,10 +179,10 @@ Okay. All right. Proceed.
 That's my bias.
 
 [00:17:09] Art Bell:  
-Yeah, I understand.
+Yeah, I understand. Proceed.
 
 [00:17:10] Caller 3:  
-Proceed. So my question is, what's the difference between Van Praagh and the authors of the Bible? How can he claim not to give credence to the Bible, but then claim credence for himself? Both the Bible and his books are inspired by spirits in the extra dimension, but the Bible claims to be inspired by the Spirit of God Himself. Now, a while back, you had a guest on named Chuck Missler, who said that there's a warfare going on inside that spiritual realm for the souls of mankind.
+So my question is, what's the difference between Van Praagh and the authors of the Bible? How can he claim not to give credence to the Bible, but then claim credence for himself? Both the Bible and his books are inspired by spirits in the extra dimension, but the Bible claims to be inspired by the Spirit of God Himself. Now, a while back, you had a guest on named Chuck Missler, who said that there's a warfare going on inside that spiritual realm for the souls of mankind.
 
 [00:17:37] Art Bell:  
 You see, my answer to you, sir, would be that I think you could have legitimate doubts about both.
@@ -812,7 +812,19 @@ But wait a minute. Levitation would mean feet both come up off the floor and hov
 It's definitely television magic. That is not what happened, if you look at it in slow motion. It's the same with the card tricks. He's a magician. Anyhow, it's very deceptive, and I have to say that.
 
 [00:39:50] Art Bell:  
-Well, but that's the whole idea of magic, right? No magic. No, there's real magic, and then there's being a magician. But and being a magician, you try to be so good that the person believes it's magic.
+Well, but that's the whole idea of magic, right?
+
+[00:39:54] Caller 11 (Tawasi):  
+No. Magic, on the other-
+
+[00:39:56] Art Bell:  
+No, there's real magic, and then there's being a magician.
+
+[00:40:00] Caller 11 (Tawasi):  
+But-
+
+[00:40:00] Art Bell:  
+And being a magician, you try to be so good that the person believes it's magic.
 
 [00:40:04] Caller 11 (Tawasi):  
 You trick people into believing that they're seeing one thing when they're getting something else.
@@ -1988,10 +2000,10 @@ Well, have you ever tried? Have you ever tried to gag yourself and then you know
 No,
 
 [01:18:27] Art Bell:  
-That's the way it comes out. I think the poor fellow was really honestly gagged.
+That's the way it comes out. I think the poor fellow was really honestly gagged, and-
 
 [01:18:31] Leland Gregory:  
-Didn't have you?
+Have you?
 
 [01:18:33] Art Bell:  
 Well, yeah, when we were kids, when we were
@@ -3439,6 +3451,9 @@ Sometimes I do, and sometimes I don't. Like with the Poughkeepsie call, I was ab
 [01:52:25] Art Bell:  
 The first dub.
 
+[01:52:26] Leland Gregory:  
+Right.
+
 [01:52:26] Art Bell:  
 Yes, I would imagine a lot of dispatchers, after they've had calls like this, go back themselves and get copies for their personal little library.
 
@@ -4683,7 +4698,7 @@ Can I say something terrible? Maybe she should have been put down.
 Well.
 
 [02:33:30] Caller 17 (Cynthia):  
-Take care of the cat, mystery.
+Take her out of the cat's misery.
 
 [02:33:32] Art Bell:  
 Well, if I were the cat, I'd have considered running away.

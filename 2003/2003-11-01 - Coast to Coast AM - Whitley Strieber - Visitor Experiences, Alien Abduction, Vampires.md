@@ -692,10 +692,16 @@ Yeah.
 And it, however, did not flip completely.
 
 [00:49:59] Art Bell:  
-When he says flip, he means it changes polarization. Polarization, right?
+When he says flip, he means it changes polarization.
 
-[00:50:03] Whitley Strieber:  
-Polarization.
+[00:50:01] Whitley Strieber:  
+Polarity.
+
+[00:50:02] Art Bell:  
+Right, polarity.
+
+[00:50:02] Whitley Strieber:  
+Yeah, changes polarization.
 
 [00:50:03] Art Bell:  
 That's right. That's a normal process.
@@ -2390,10 +2396,16 @@ Yeah,
 Just as I am telling my story.
 
 [02:38:29] Art Bell:  
-A number of lie detector tests, by the way, for a whole group of people, not just Travis. Right.
+A number of lie detector tests,
 
-[02:38:35] Whitley Strieber:  
-It's an established-
+[02:38:30] Whitley Strieber:  
+Right.
+
+[02:38:31] Art Bell:  
+By the way, for a whole group of people, not just Travis. They-
+
+[02:38:34] Whitley Strieber:  
+Right. It's an established-
 
 [02:38:37] Art Bell:  
 Sure.

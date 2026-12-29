@@ -1257,10 +1257,10 @@ You are. Guardian is legitimate?
 Oh, I don't know.
 
 [01:34:39] Caller 13:  
-Okay, you're familiar with Benner.
+Okay, you're familiar with Guardian.
 
-[01:34:41] John Lear:  
-I know that he's a good researcher. You know, I'm sure he's not faking all this. But you know, other than that, yes, I am familiar with the case.
+[01:34:39] John Lear:  
+I know Bob Oechsler. I know that he's a good researcher. You know, I'm sure he's not faking all this. But you know, other than that, yes, I am familiar with the case.
 
 [01:34:52] Caller 13:  
 Okay. Second of all, well, I've been trying to get through all night. I'm kind of nervous now.

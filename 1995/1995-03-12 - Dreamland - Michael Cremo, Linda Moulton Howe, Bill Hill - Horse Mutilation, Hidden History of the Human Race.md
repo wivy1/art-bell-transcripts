@@ -592,7 +592,13 @@ So, so to have this evidence at 250,000 years in Mexico was shocking.
 
 Now the anthropologists, they were shocked because it would ruin their careers. They were expecting, "Oh, well, we'll get a date."
 
-So, Virginia Steen-McIntyre, she decided she was going to stick with her dates. She- now here's what happened to her. She couldn't get them published. She couldn't get the reports published. She was labeled a maverick and a publicity seeker in her profession. She lost the teaching position that she held at an American university, and finally, she was forced out of her job, and she couldn't work as an archaeologist, I mean, a geologist, again.
+So, Virginia Steen-McIntyre, she decided she was going to stick with her dates. She- now here's what happened to her. She couldn't get them published. She couldn't get the reports published. She was labeled a maverick and a publicity seeker
+
+[00:52:38] Art Bell:  
+Uh-huh.
+
+[00:52:38] Michael Cremo:  
+In her profession. She lost the teaching position that she held at an American university, and finally, she was forced out of her job, and she couldn't work as an archaeologist, I mean, a geologist, again.
 
 [00:52:53] Art Bell:  
 So what did she do? Change it all?
@@ -618,12 +624,24 @@ In another field, this Dr. John Mack, who's a psychiatrist at Harvard University
 He's been a guest on the program.
 
 [00:53:27] Michael Cremo:  
-Right. Now, here's what's happened to him recently. We've received some communication from his attorneys, who have told us that he is- of course, you know what he does. He has investigated reports of alien abductions of people under hypnosis,
+Right. Now, here's what's happened to him recently. We've received some communication from his attorneys, who have told us that he is- of course, you know what he does. He has investigated
 
-[00:53:45] Art Bell:  
-And
+[00:53:41] Art Bell:  
+Yes.
 
-[00:53:45] Michael Cremo:  
+[00:53:41] Michael Cremo:  
+Reports of alien abductions
+
+[00:53:43] Art Bell:  
+Correct.
+
+[00:53:44] Michael Cremo:  
+Of people under hypnosis.
+
+[00:53:46] Art Bell:  
+And?
+
+[00:53:47] Michael Cremo:  
 And Harvard University has convened a secret academic committee, and the report that this committee is delivering has said that he is acting irresponsibly as a scholar,
 
 [00:54:01] Art Bell:  

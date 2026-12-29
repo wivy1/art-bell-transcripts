@@ -143,7 +143,7 @@ The marsh, the swamplands.
 Okay.
 
 [00:37:07] Caller 3 (Jason):  
-Yeah. Well, I just found out about this.
+Yeah. Well, I just found out about this today.
 
 [00:37:08] Art Bell:  
 Oh, marsh, marsh.
@@ -1439,10 +1439,22 @@ But the so the first thing you have to rule out is mind reading or remote viewin
 Hear, hear.
 
 [02:09:59] Gary E. Schwartz:  
-The second thing you have to rule out is that this information is not just sort of dead information picked up in the vacuum, if you would, the so-called the Akashic record or collective consciousness, whatever.
+The second thing you have to rule out is that this information is not just sort of dead information picked up in the vacuum, if you would, the so-called Akashic record, or you just -
+
+[02:10:09] Art Bell:  
+Collective consciousness, whatever.
+
+[02:10:10] Gary E. Schwartz:  
+The collective consciousness.
 
 [02:10:10] Art Bell:  
-Yeah. Exactly. Yeah.
+Yeah.
+
+[02:10:11] Gary E. Schwartz:  
+Exactly.
+
+[02:10:11] Art Bell:  
+Yeah.
 
 [02:10:12] Gary E. Schwartz:  
 The third thing you have to rule out, and this of course is really wild, but this is what the mediums claim, is that this information is not just coming from their quote guides.

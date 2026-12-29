@@ -618,7 +618,13 @@ First rule of anti-aging medicine is do no harm.
 Yes.
 
 [01:02:51] Ronald Klatz:  
-Second rule of anti-aging medicine is really do no harm. Okay. Yeah. I mean, in anti-aging medicine, you are you know you're dealing with healthy people and you're trying to make them more healthy,
+Second rule of anti-aging medicine is really do no harm. Okay?
+
+[01:02:54] Art Bell:  
+Yes.
+
+[01:02:54] Ronald Klatz:  
+I mean, in anti-aging medicine, you are you know you're dealing with healthy people and you're trying to make them more healthy,
 
 [01:03:01] Art Bell:  
 Right? But when you've got this magic elixir, and excuse me for being dramatic, but I mean, if there's a new magic elixir that nobody, or potential magic elixir that nobody really knows about yet, and you have an opportunity to, let us say, inject it to yourself, you know, into yourself.

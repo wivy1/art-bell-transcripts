@@ -1021,13 +1021,19 @@ No, it's not a matter of a don't tell policy. I just you know don't think men wa
 I'll send him a tape, a copy. Back to Honolulu. Here's our Honolulu stripper again. Are you there?
 
 [01:31:40] Caller 7 (Holly):  
-Yes.
+Yes. Hello. Aloha.
 
 [01:31:41] Art Bell:  
-Hello. Aloha. Yeah. Aloha. Thanks for your patience. Anything else?
+Thank- yeah. Aloha. Thanks for your patience. Anything else?
 
 [01:31:45] Caller 7 (Holly):  
-I just wanted to say she's very right. Hello, Rosalie. Again, aloha. You're very right about when you say you're coming from a position of power, because this is just my opinion, but I believe that women are always going to be sexual objects. Whether it doesn't matter if we have a million years of so-called feminist movement, men are always going to be attracted by women, and women who learn how to use that to their advantage are coming from a position of power. And I've always felt that way. I bought my first home when I was 20 years old. Like I said, I've been dancing. Now, you know, I'm 34 now. I've been dancing since my teens.
+I just wanted to say she's very right. Hello, Rosalie. Again, aloha.
+
+[01:31:49] Rosalie Osias:  
+Hi.
+
+[01:31:50] Caller 7 (Holly):  
+You're very right about when you say you're coming from a position of power, because this is just my opinion, but I believe that women are always going to be sexual objects. Whether it doesn't matter if we have a million years of so-called feminist movement, men are always going to be attracted by women, and women who learn how to use that to their advantage are coming from a position of power. And I've always felt that way. I bought my first home when I was 20 years old. Like I said, I've been dancing. Now, you know, I'm 34 now. I've been dancing since my teens.
 
 [01:32:35] Rosalie Osias:  
 Well, how many women can say they bought their first home at 20? Not many.
@@ -1714,7 +1720,7 @@ I get called back all the time wearing sometimes my little business suits, and I
 All right, but look, go back to the beginning of the program. This woman works for 40 banks. They wouldn't even talk to her. That was a man's world. Then she began to go make personal appearances and put a- get a thigh in the door, and now she represents 40 banks.
 
 [02:06:36] Caller 12 (Catherine):  
-Well, so I know people that I represent 50 clients. What I don't understand the 40 banks, big deal. I mean-
+Well, so I know people that- I represent 50 clients. What- I don't understand the 40 banks. Big deal. I mean-
 
 [02:06:43] Art Bell:  
 Well, it is a big deal if you understand how she was unable to even get-
@@ -2377,7 +2383,7 @@ I think that you ought to be ashamed of yourself the way you think, and I think 
 Are you referring to me or Rosalie?
 
 [02:38:00] Caller 17:  
-To Rosalie. I think people like you, Rosalie, are a germ or cancer in this country, and I wonder. You know what? My mother, my grandmother. If she heard you talking to that, if she- if they listen to this radio show, my grandmother, she's 82 years old. She take you up in a woodshed and kick your butt. Who the hell do you think you are talking the way you are? I bet she don't even go to church, bitch. Why?
+To Rosalie. I think people like you, Rosalie, are a germ or cancer in this country, and I wonder. You know what? My mother, my grandmother. If she heard you talking to that, if she- if they listen to this radio show, my grandmother, she's 82 years old. She take you up in a woodshed and kick your butt. Who the hell do you think you are talking the way you are? I bet she don't even go to church, bitch. Bye.
 
 [02:38:23] Rosalie Osias:  
 You're right. I don't go to church. I'm Jewish. I go to temple.
@@ -2509,7 +2515,10 @@ Good morning, Art, it's Mike in Nashville.
 Hi, Mike.
 
 [02:43:49] Caller 20 (Mike):  
-Hi, Rosanna. Hi.
+Hi, Rosanna.
+
+[02:43:50] Rosalie Osias:  
+Hi.
 
 [02:43:50] Art Bell:  
 Rosalie.

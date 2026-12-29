@@ -26,7 +26,13 @@ Well, we're just out here doing the best we can. I got a question for you. You k
 That's right.
 
 [00:11:33] Caller 1:  
-Obviously, the scumbag deserves to die. But if we kill him, does that make him a martyr? But what if the Northern Alliance gets him? Well, what do you think? Would the result be the same? Would he still be considered a martyr if they trounced around the hills of Afghanistan with his head on a stick?
+Obviously, the scumbag deserves to die. But if we kill him, does that make him a martyr? But what if the Northern Alliance gets him? What do you think?
+
+[00:11:44] Art Bell:  
+Well.
+
+[00:11:44] Caller 1:  
+What do you think? Would the result be the same? Would he still be considered a martyr if they trounced around the hills of Afghanistan with his head on a stick?
 
 [00:11:54] Art Bell:  
 You raise a very interesting point, and maybe that's exactly the way we're going to handle it. Maybe we're you're going to kind of you know wink and turn around and say Northern Alliance, here you go.
@@ -50,7 +56,13 @@ All righty.
 Good. You're on the air. Well, where are you?
 
 [00:13:01] Caller 2 (Mike):  
-Hi, Art. Yeah, I'm on the West Coast, SFO country. Okay. My name's Michael.
+Hi, Art. Yeah, I'm on the West Coast, SFO country.
+
+[00:13:05] Art Bell:  
+Okay.
+
+[00:13:05] Caller 2 (Mike):  
+My name's Michael.
 
 [00:13:06] Art Bell:  
 Bay Area. Okay, Mike.
@@ -359,7 +371,19 @@ No, Atl, A-T-L.
 Oh, okay.
 
 [00:27:28] Caller 6 (Brandi):  
-Atl, all right. Okay. And another thing that really led him over to South America was the reference to orichalcum, which is a particular alloy, a natural alloy of gold, tin, and copper. I think.
+Not atoll.
+
+[00:27:29] Art Bell:  
+All right.
+
+[00:27:29] Caller 6 (Brandi):  
+Atl.
+
+[00:27:29] Art Bell:  
+Okay.
+
+[00:27:30] Caller 6 (Brandi):  
+And another thing that really led him over to South America was the reference to orichalcum, which is a particular alloy, a natural alloy of gold, tin, and copper. I think.
 
 [00:27:42] Art Bell:  
 Right.
@@ -440,10 +464,10 @@ If yeah, if you can tell me where she was.
 No, I was going to tell you a question. Answer of yours.
 
 [00:31:46] Art Bell:  
-Yeah. Okay. Okay.
+Yeah. Okay.
 
 [00:31:47] Caller 7 (Dan):  
-You talked one day about the premonition you had when somebody hit your car.
+Okay. You talked one day about the premonition you had when somebody hit your car.
 
 [00:31:52] Art Bell:  
 That's right.
@@ -476,7 +500,7 @@ That's my attitude. No, I'm saying that's my attitude about money. It's really n
 Organizing it, organizing it, running it through your head. You know, do we have this, that, and what it is? Is they're just organized people as far as not that they give a damn about it, like having lots of it. But I'm talking about just you know keeping it straight and everything.
 
 [00:32:53] Art Bell:  
-I'm well. Okay, thank you. I'm not even good at that really. You know, my wife is the financial gatekeeper, and for me, it's like, "Hey, do we have enough? Oh, cool, okay." That's how much I care about money. Like, do we have enough? We're not concerned, are we? Things are okay. We have enough. Okay, and I don't want to know more than that. Not really. That's always been as long as there's enough. I've always wondered about people who go after money as the goal. I mean, their goal is to collect money, to get money. Seems so damn boring. I mean, you die, and what do you have? You have just money left. I mean, I suppose to go to relatives or whatever, but you just have lots of money left. You didn't spend it helping people, or enjoying life, or pursuing some higher goal or something. Otherwise, just to collect money for the sake of collecting money is just ludicrous to me. But there are many, many people I understand who do that, and it's their thing, I guess. West of the Rockies, you are on the air. Good morning.
+I'm- well, you- okay, thank you. I'm not even good at that really. You know, my wife is the financial gatekeeper, and for me, it's like, "Hey, do we have enough? Oh, cool, okay." That's how much I care about money. Like, do we have enough? We're not concerned, are we? Things are okay. We have enough. Okay, and I don't want to know more than that. Not really. That's always been as long as there's enough. I've always wondered about people who go after money as the goal. I mean, their goal is to collect money, to get money. Seems so damn boring. I mean, you die, and what do you have? You have just money left. I mean, I suppose to go to relatives or whatever, but you just have lots of money left. You didn't spend it helping people, or enjoying life, or pursuing some higher goal or something. Otherwise, just to collect money for the sake of collecting money is just ludicrous to me. But there are many, many people I understand who do that, and it's their thing, I guess. West of the Rockies, you are on the air. Good morning.
 
 [00:34:04] Caller 8 (Eric):  
 Hi, Art. How you doing?
@@ -2552,7 +2576,7 @@ Then, no hallucinations, no imaginations, no dreams, no anything should be occur
 Exactly, and we're talking about an hour in that state, Art.
 
 [01:53:07] Art Bell:  
-Oh, I meant to ask.
+Oh, I meant to ask you.
 
 [01:53:08] Pamela Reynolds:  
 We're not talking about just a few minutes.

@@ -41,10 +41,22 @@ Hey, Ray.
 How are you this evening?
 
 [00:24:20] Art Bell:  
-I'm just fine, other than the cold and the flu and the assault of Southeast Asia. Yes.
+I'm just fine.
+
+[00:24:21] Caller 1 (Ray):  
+Other than the cold and the flu and the assault of Southeast Asia. Southwest Asia.
+
+[00:24:25] Art Bell:  
+Yes.
 
 [00:24:25] Caller 1 (Ray):  
-Yeah, I've been there. Anyway, I wanted to talk a little bit about that black hole that things seem to fall into, like the Kennedy assassination autopsy and these tapes from the moon. I was listening to that gentleman who you were speaking to.
+Yeah, I've been there.
+
+[00:24:26] Art Bell:  
+Yes.
+
+[00:24:27] Caller 1 (Ray):  
+Anyway, I wanted to talk a little bit about that black hole that things seem to fall into, like the Kennedy assassination autopsy and these tapes from the moon. I was listening to that gentleman who you were speaking to.
 
 [00:24:39] Art Bell:  
 Oh, and let's hey, let's not forget all the records of Roswell. They mysteriously disappeared. It was a darnedest thing.
@@ -74,7 +86,7 @@ Anything. I mean, they have major programs just to make sure we don't find out. 
 Well, apparently so. Yes.
 
 [00:25:49] Caller 1 (Ray):  
-You know, I mean, they're so afraid of leaks. They have people that do nothing all day long but handle leaks. They're where the plumbers. You know, that brought down an entire presidency.
+You know, I mean, they're so afraid of leaks. They have people that do nothing all day long but handle leaks. There were the plumbers, you know, that brought down an entire presidency.
 
 [00:25:57] Art Bell:  
 That's right.
@@ -1098,10 +1110,16 @@ Big money.
 It's big money. But the issue here is boils down to who is getting charged. So, for example, in your case, the Streamlink case,
 
 [02:17:53] Art Bell:  
-Sure.
+Sure. Sure.
 
 [02:17:53] Lauren Weinstein:  
-You are - you have an end-user subscriber who is subscribing to a service, and he's paying for it directly. There's really nothing wrong with that model.
+You are - you have an end-user subscriber who is subscribing to a service, and he's paying for it directly.
+
+[02:18:01] Art Bell:  
+Mm-hmm. Mm-hmm.
+
+[02:18:02] Lauren Weinstein:  
+There's really nothing wrong with that model. The-
 
 [02:18:07] Art Bell:  
 No, no, no. But see, they thought, "you know, I pay my internet provider, and so why in the hell should I have to pay for Streamlink?"

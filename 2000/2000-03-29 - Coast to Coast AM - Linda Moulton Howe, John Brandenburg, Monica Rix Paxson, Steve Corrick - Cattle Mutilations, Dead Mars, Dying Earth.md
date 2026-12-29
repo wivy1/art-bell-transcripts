@@ -437,13 +437,10 @@ So you would expect that if life was hanging on Mars from this warm, wetter peri
 Oh yes, and I certainly agree with that, Doctor. But for example, Mr. Malin, who is in charge of taking photographs, is almost has internal combustion when he's asked to take a photograph of the Cydonia region. It just doesn't add up.
 
 [00:47:58] Monica Rix Paxson:  
-Well,
+Well, it is. It is ironic.
 
-[00:47:58] Art Bell:  
-It is. It is. I
-
-[00:48:00] John Brandenburg:  
-Pictures of the happy face crater.
+[00:47:58] John Brandenburg:  
+I know, he would rather take pictures of the happy face crater.
 
 [00:48:02] Art Bell:  
 Yeah, I thought that was kind of just a silly slam.
@@ -779,10 +776,10 @@ Oh, fabulous!
 Great.
 
 [01:06:00] John Brandenburg:  
-I thought he did a really good job. I like Gary Sinise
+I thought he did a really good job. I like Gary Sinise and-
 
-[01:06:03] Monica Rix Paxson:  
-And a fine Chicagoan.
+[01:06:04] Monica Rix Paxson:  
+A fine Chicagoan.
 
 [01:06:05] Art Bell:  
 You know what do you think?
@@ -1049,10 +1046,16 @@ Okay, Dead Mars. I guess we've covered that. Dying Earth. Did you hear what I ju
 I do believe that when we look up at Mars, we are seeing the scene of a great tragedy. We are seeing our nearest. It's like you know, coming home and seeing the house next door completely burned out, a frozen wasteland, all the people gone. We need to know what happened there, and it does tell us something about how vulnerable our own circumstances are. We absolutely need to know what happened there because we're having problems here.
 
 [01:25:36] Art Bell:  
-But for the grace of God goes Earth, right? Yes, right.
+But for the grace of God goes Earth, right?
 
-[01:25:39] John Brandenburg:  
-Planets are fragile. I think that's what Mars shows us. That the worst possible things you could imagine can happen in the universe, and there's no safety net.
+[01:25:38] Monica Rix Paxson:  
+Yes.
+
+[01:25:38] Art Bell:  
+Yeah.
+
+[01:25:38] John Brandenburg:  
+Right. Planets are fragile. I think that's what Mars shows us. That the worst possible things you could imagine can happen in the universe, and there's no safety net.
 
 [01:25:50] Monica Rix Paxson:  
 And we can't take life for granted. I mean, we live on a very exotic planet. It's extraordinary. It's a very life alive planet. We have water. We have an atmosphere. We have a very thriving and abundant biosphere. But we are also beginning to show some of the symptoms of distress in our biosphere, and we, if you draw, you know, trend lines, if you trend out, and if we continue with business as usual, we're really courting disaster.
@@ -1862,7 +1865,7 @@ Yes.
 All right.
 
 [02:11:13] Monica Rix Paxson:  
-800-788-3123. Two three.
+800-788-3123.
 
 [02:11:15] Art Bell:  
 Wait a minute. 788-3123.
@@ -1979,13 +1982,19 @@ Yeah, sure. They didn't spend all that money for nothing. It worked.
 It did.
 
 [02:14:23] John Brandenburg:  
-It's the story of Jonah in the Bible, going to Nineveh and preaching that the city was going to be destroyed unless they repented, and then they repented. Yeah, but Jonah was unhappy.
+It's the story of Jonah in the Bible, going to Nineveh and preaching that the city was going to be destroyed unless they repented, and then they repented. And-
+
+[02:14:31] Art Bell:  
+Yeah, but-
+
+[02:14:32] John Brandenburg:  
+Jonah was- Jonah was unhappy.
 
 [02:14:34] Art Bell:  
-But he wanted
+But in that-
 
 [02:14:34] John Brandenburg:  
-The city to be destroyed.
+He wanted the city to be destroyed.
 
 [02:14:36] Art Bell:  
 But in that case, you see, we had a drop dead date.
@@ -2552,7 +2561,13 @@ Hello, sir. Where are you?
 Oh, yeah. My name is Troy. I'm from St. Louis.
 
 [02:54:43] Art Bell:  
-Okay. Hi, Troy.
+Okay.
+
+[02:54:43] Monica Rix Paxson:  
+Hi, Troy.
+
+[02:54:43] Steve Corrick:  
+Hi, Troy.
 
 [02:54:44] Caller 2 (Troy):  
 Hi. You guys were mentioning, you know, Dead Mars, Dying Earth. I was just wondering. You guys had talked about hot fusion as one alternative method of providing energy, cleaner energy, and more efficient energy. Getting off the fossil fuels is one way of helping to alleviate the problem. I'm under the opinion that we may not be able to completely stop some of the things happening in the future. I believe a lot in the prophecies of the Bible, but I do believe that we do we can play a role in the effect of how great they are, the intensity of them. I was just wondering if either of you or Art, if you had ever heard of a man named John Searl and his work in creating alternative energy.
@@ -2702,10 +2717,10 @@ Yeah, they're doing that now. In other words, there is a coating you can put on 
 Yes, that's right.
 
 [03:04:26] Art Bell:  
-It's just that people are not aware of it.
+It's just that people are not-
 
-[03:04:29] Monica Rix Paxson:  
-Is one of them. They're not aware.
+[03:04:28] Monica Rix Paxson:  
+Aware of it? Is one of them. They're not aware.
 
 [03:04:31] Art Bell:  
 That's right.
@@ -2926,7 +2941,13 @@ This is Tim in Phoenix.
 [03:11:51] Art Bell:  
 Hi, Tim.
 
-[03:11:51] Monica Rix Paxson:  
+[03:11:51] Steve Corrick:  
+Hi, Tim.
+
+[03:11:51] Caller 6 (Tim):  
+And, um-
+
+[03:11:52] Monica Rix Paxson:  
 Hi, Tim.
 
 [03:11:53] Caller 6 (Tim):  

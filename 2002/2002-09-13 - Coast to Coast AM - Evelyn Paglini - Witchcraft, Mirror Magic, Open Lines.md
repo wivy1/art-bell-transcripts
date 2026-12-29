@@ -83,7 +83,13 @@ And the United States is in fact one of the largest emitters of greenhouse.
 Indeed. Yes.
 
 [00:26:28] Caller 2 (Bruce):  
-Greenhouse gases. And you have we have you have a president who has refused to says he has no intention of signing the Kyoto Accord.
+Greenhouse gases. And-
+
+[00:26:29] Art Bell:  
+Yes.
+
+[00:26:29] Caller 2 (Bruce):  
+You have, we have a pre-, you have a president who has refused to says he has no intention of signing the Kyoto Accord.
 
 [00:26:38] Art Bell:  
 That's right.
@@ -884,10 +890,22 @@ I hear you. I asked Dr. Kaku last night how much coincidence he believes in, and
 Infinite.
 
 [01:09:57] Art Bell:  
-Is that more likely a demonstration of mass consciousness?
+Is that-
+
+[01:09:57] Evelyn Paglini:  
+Against it.
+
+[01:09:58] Art Bell:  
+Is that more likely a demonstration of mass-
 
 [01:10:02] Evelyn Paglini:  
-Of course. Absolutely.
+Consciousness.
+
+[01:10:03] Art Bell:  
+Of course.
+
+[01:10:03] Evelyn Paglini:  
+Absolutely.
 
 [01:10:04] Art Bell:  
 Than it is coincidence. Yeah, I'd say so. I definitely say so. Of millions of minds affecting a machine, a machine designed to be random otherwise.

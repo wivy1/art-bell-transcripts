@@ -474,10 +474,10 @@ Serious, oh that was the word serious. Right, all right. AIDS. What does it real
 The effects of cannabis should be broken into three categories. The first is the physical effects, and then there's the neurological effects, and then there's the effects of smoking. Now the negative effects that we talked about on the lungs, that's strictly from smoking. If you eat it, you don't get any of those. So looking at the way the cannabis itself functions, you've got the physical and the neurological. On the physical point of view, it does it dries and drains the system. It flushes the human anatomy for one is one example. What that means is, in addition to what we talked about, drying out your sinuses, drying out your mouth, it also reduces the. It dries out your eyes. Glaucoma is a leading cause of blindness that is caused by a buildup of too much liquid in your eyes, too much pressure. Really. And so, what happens? They have medicines to try to. There's little ducts that are supposed to be draining your eye, and they're not functioning properly in glaucoma. So, we use medicines to try to open those ducts. We use surgery to try to open those ducts. Some of them work, some of them don't work. There's all sorts of side effects. You can go blind from the surgery. Marijuana does something completely different. It reduces the moisture in your eye, and so that's how it lowers the pressure. That's one example of a physical effect. Now, on the other hand, you've got neurological effects, and that's for people who have. I would have to put the appetite stimulation in the neurological category now because we haven't found a physical trigger yet.
 
 [00:52:35] Art Bell:  
-Is that the actual benefit for AIDS patients who are thinning away? That
+Is that the actual benefit for AIDS patients who are thinning away?
 
-[00:52:41] Chris Conrad:  
-And the other thing is it's very good for pain control and for depression. And when you're diagnosed with a terminal illness, people tend to get depressed, so it's good for that. But as far as the overall physical thing, you're right. When people contract AIDS or cancer, and particularly when they start undergoing chemotherapy or radiation therapy, they lose their appetite. They become nauseous. As a result, they lose weight, and then their body doesn't have the physical resources to combat the illness anymore. And so what cannabis does is it stimulates the appetite, it controls the vomiting, controls the nausea, allows people to eat again, and even to enjoy eating again, which is quite an important thing to a lot of people with this condition, and that allows them to put on the weight that they then can use for their body to combat the illness.
+[00:52:40] Chris Conrad:  
+That and the other thing is it's very good for pain control and for depression. And when you're diagnosed with a terminal illness, people tend to get depressed, so it's good for that. But as far as the overall physical thing, you're right. When people contract AIDS or cancer, and particularly when they start undergoing chemotherapy or radiation therapy, they lose their appetite. They become nauseous. As a result, they lose weight, and then their body doesn't have the physical resources to combat the illness anymore. And so what cannabis does is it stimulates the appetite, it controls the vomiting, controls the nausea, allows people to eat again, and even to enjoy eating again, which is quite an important thing to a lot of people with this condition, and that allows them to put on the weight that they then can use for their body to combat the illness.
 
 [00:53:33] Art Bell:  
 All right, a lot of doctors will say, baloney, this is all baloney. That you can take, you can take pills. Synthesized marijuana does exactly the same thing. True or false?
@@ -744,10 +744,10 @@ She was trying to achieve, I guess, a you know, peace of mind before she really 
 Mm-hmm.
 
 [01:14:00] Caller 1:  
-And so what I'm trying to say is, I mean, it's kind of like a placebo, isn't it? Whether or not it's a pill or even smoking the pot, that's not correcting the problem. It's not even. It's not even going to ease it the symptoms?
+And so what I'm trying to say is, I mean, it's kind of like a placebo, isn't it? Whether or not it's a pill or even smoking the pot, that's not correcting the problem. It's not even. It's not even going to ease the symptoms, is it?
 
-[01:14:16] Art Bell:  
-Is it all right? That that's fair question. The placebo effect. How much good medical documentation is there for the benefits, or is it a gray area, Chris?
+[01:14:17] Art Bell:  
+All right. That's a fair question. The placebo effect. How much good medical documentation is there for the benefits, or is it a gray area, Chris?
 
 [01:14:29] Chris Conrad:  
 Well, there's a couple things I need to preface this with. One is that it's not a cure; it's a treatment for symptoms. Normally, it doesn't even glaucoma; it doesn't cure it. It just gives a temporary relief from the symptoms of it. And the same is true for cancer and for everything. It's a temporary thing. Now, the other thing is that not all medicines work for everybody, no matter what.
@@ -792,7 +792,13 @@ Yeah, I my personal view is that we should have about an 18-year age of consent 
 May I ask this, Chris? What about this? You know, people who smoke marijuana say, "All right, music is better, food is better, sex is better, and on and on and on." In other words, experiences are enhanced. Is there any actual evidence, documentable evidence, to prove that really is true, or is it a, is it all a mirage?
 
 [01:19:48] Chris Conrad:  
-Well, now we're into the question about the psychological effects of cannabis. Yeah. What I would say is that there have not been any clinical studies that I know that have dealt with the mechanisms. However, we have medical literature going back to the Vedas of Hinduism. There are some of those that talk about the wonders of cannabis for increasing men's virility and women's sexuality and so forth. So it's been known for a long time that it has these effects. But as far as actual clinical studies that really show any of how that works or to demonstrate it, I haven't seen those yet. Now there was a study where they found that young men who had smoked marijuana had a temporary reduction in their sperm count, and that was played up to a big extent, almost to the extent of making it sound like people might go become sterile from smoking marijuana, which was not at all close to being true. But one of the things that that same study showed with the decline was that people who continued to smoke marijuana or who did not, within 60 days, this sperm count was back to normal, and that their ability to be sexually stimulated was the same whether they were high or not. One of the things that falls into that category has to do with the enhanced blood flow that comes from smoking your cannabis, and a lot of our sexual stimulation is actually caused by that blood flow. So that there is a physiologically demonstrable reason as to why people might become more sexually excited. However, when they've done the studies with animals, they find that they have the same physiological response, but yet the sexuality does not increase. So there's obviously some kind of a psychological, sensual, intercommunicative aspect of cannabis that seems to be inherent to people and doesn't apply across the board to other animals.
+Well, now we're into the question about the psychological effects of cannabis.
+
+[01:19:53] Art Bell:  
+Yeah.
+
+[01:19:53] Chris Conrad:  
+What I would say is that there have not been any clinical studies that I know that have dealt with the mechanisms. However, we have medical literature going back to the Vedas of Hinduism. There are some of those that talk about the wonders of cannabis for increasing men's virility and women's sexuality and so forth. So it's been known for a long time that it has these effects. But as far as actual clinical studies that really show any of how that works or to demonstrate it, I haven't seen those yet. Now there was a study where they found that young men who had smoked marijuana had a temporary reduction in their sperm count, and that was played up to a big extent, almost to the extent of making it sound like people might go become sterile from smoking marijuana, which was not at all close to being true. But one of the things that that same study showed with the decline was that people who continued to smoke marijuana or who did not, within 60 days, this sperm count was back to normal, and that their ability to be sexually stimulated was the same whether they were high or not. One of the things that falls into that category has to do with the enhanced blood flow that comes from smoking your cannabis, and a lot of our sexual stimulation is actually caused by that blood flow. So that there is a physiologically demonstrable reason as to why people might become more sexually excited. However, when they've done the studies with animals, they find that they have the same physiological response, but yet the sexuality does not increase. So there's obviously some kind of a psychological, sensual, intercommunicative aspect of cannabis that seems to be inherent to people and doesn't apply across the board to other animals.
 
 [01:21:44] Art Bell:  
 Wildcard line, you're on the air with Chris Conrad. Hi, where are you, please?
@@ -1011,7 +1017,13 @@ No, it's the same amount. It cannabis acts as a diuretic; it causes people to ur
 Is that what motivates you?
 
 [01:42:45] Chris Conrad:  
-Nothing to do with it. There's no doubt. In fact, you were talking about my involvement with the Proposition 215 campaign here in California. Well, as I said, I got involved with this movement primarily out of an environmental interest and economic interest in restoring industrial hemp. During the course of this, of course, I learned a lot of things that I hadn't known before about the medical utility and about the social aspects and even the religious uses of cannabis, which is a whole other show in itself, practically. But nonetheless, you know, to be in that situation of having my father there, you know, dying, wanting to try the marijuana, his doctor wouldn't even acknowledge it at all. He was afraid to do it because he didn't want to get in trouble and didn't want, you know, he thought if they caught him smoking marijuana at the hospital, where they take away his insurance. So watching him have to deal with that is very hard on me.
+Nothing to do with it. There's no doubt. In fact, you were talking about my involvement with the Proposition 215 campaign here in California.
+
+[01:42:52] Art Bell:  
+Yes. Yes. Yes.
+
+[01:42:54] Chris Conrad:  
+Well, as I said, I got involved with this movement primarily out of an environmental interest and economic interest in restoring industrial hemp. During the course of this, of course, I learned a lot of things that I hadn't known before about the medical utility and about the social aspects and even the religious uses of cannabis, which is a whole other show in itself, practically. But nonetheless, you know, to be in that situation of having my father there, you know, dying, wanting to try the marijuana, his doctor wouldn't even acknowledge it at all. He was afraid to do it because he didn't want to get in trouble and didn't want, you know, he thought if they caught him smoking marijuana at the hospital, where they take away his insurance. So watching him have to deal with that is very hard on me.
 
 [01:43:36] Art Bell:  
 All right, look, I know the DEA is a kind of a terrorist organization for doctors in the sense that they monitor even the normal drugs. I saw the story of a doctor not very long ago who was prescribing drugs for people who are dying, and basically he was doing what we were talking about earlier. If they wanted something, he gave it to him. Big deal. The people are dying; they know what their level of tolerance is and what they need to prevent pain. So he gave it to him. DEA came in. Goodbye, license. Not not an unusual story. Is this that doctor?
@@ -1447,10 +1459,28 @@ Sure.
 You got some good facts. You got some good figures. It sounds like you know what you're talking about. But I want to ask you this: How long you been smoking this stuff?
 
 [02:16:40] Chris Conrad:  
-Well, let me see. Okay. For quite a while, I've been of judging contests over in Holland, for example, for the past five years. So.
+Well, let me see.
 
-[02:16:51] Caller 12 (CJ):  
-Really. Okay. Then you know. Then you know that, like back in the '60s, when I was smoking this stuff, that when you was paying 10 bucks for an ounce of it, which now you can pay as high as four hundred, the difference is the THC, the tetrahydrocannabinol. Now the thing is, when this when this is if you if this goes on the market for medicinal purposes After listening and listening, listening over the years here, I think it's something that would be good. This would be used properly. But as far as your biblical verse, there that is true. But it's not talking about the abuse that I'm trying to get you to understand. That what's going to happen here is you're going to have all these people out there that are going to be stoned because that's basically what you do when you're on marijuana. You get stoned. And when you got this guy going out there, man, where was this brake, man? I know it was in this car when I got in. You know, I mean, the thing is, that's what's going to happen out there. I hear you where you're coming from, but we're talking. What I'm talking about is the abuse. All right, all right, all right. It's just like you got. It's just like you got the guys in the bars selling the alcohol, the cops are out there ready to pick you up. Have another bar across the street or the same place that's selling that marijuana. Everybody comes out of that thing stoned. I got news for you: you want to get out of the way of those stoned people because that's what happens. It makes you hungry, horny, and stupid.
+[02:16:44] Caller 12 (CJ):  
+Okay.
+
+[02:16:44] Chris Conrad:  
+For quite a while, I've been
+
+[02:16:45] Caller 12 (CJ):  
+Okay.
+
+[02:16:46] Chris Conrad:  
+of judging contests over in Holland, for example, for the past five years. So.
+
+[02:16:52] Caller 12 (CJ):  
+Really?
+
+[02:16:52] Chris Conrad:  
+Yeah.
+
+[02:16:53] Caller 12 (CJ):  
+Okay. Then you know. Then you know that, like back in the '60s, when I was smoking this stuff, that when you was paying 10 bucks for an ounce of it, which now you can pay as high as four hundred, the difference is the THC, the tetrahydrocannabinol. Now the thing is, when this when this is if you if this goes on the market for medicinal purposes After listening and listening, listening over the years here, I think it's something that would be good. This would be used properly. But as far as your biblical verse, there that is true. But it's not talking about the abuse that I'm trying to get you to understand. That what's going to happen here is you're going to have all these people out there that are going to be stoned because that's basically what you do when you're on marijuana. You get stoned. And when you got this guy going out there, man, where was this brake, man? I know it was in this car when I got in. You know, I mean, the thing is, that's what's going to happen out there. I hear you where you're coming from, but we're talking. What I'm talking about is the abuse. All right, all right, all right. It's just like you got. It's just like you got the guys in the bars selling the alcohol, the cops are out there ready to pick you up. Have another bar across the street or the same place that's selling that marijuana. Everybody comes out of that thing stoned. I got news for you: you want to get out of the way of those stoned people because that's what happens. It makes you hungry, horny, and stupid.
 
 [02:18:16] Art Bell:  
 Not hungry, horny, and stupid. Chris, he's one point worth discussing is legalize it. You'll have a nation full of stoned people.

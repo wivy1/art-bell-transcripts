@@ -1574,7 +1574,7 @@ I don't think so. I mean, I think there's a different there's several segments, 
 So the more vocal are likely to be the more-
 
 [02:04:46] Anthony Rizzi:  
-More-
+The more-
 
 [02:04:47] Art Bell:  
 Progressive, I guess.
@@ -1747,6 +1747,9 @@ Right.
 [02:20:44] Anthony Rizzi:  
 And you want to know what happens to the mass and what happens to the time.
 
+[02:20:47] Caller 12 (Mark):  
+Yeah.
+
 [02:20:48] Caller 12 (Mark):  
 Right.
 
@@ -1832,7 +1835,10 @@ Okay, good questions. The yes, as far as we know, and this is Einstein's predict
 Yes, sir. I thank you kindly.
 
 [02:26:47] Art Bell:  
-All right. Thank you, caller. How- I- we were sort of puzzling about that recently, professor, measuring the speed of gravity, since all that is exists already, and gravity is the companion of mass, and the mass is already there. I just-it's unimaginable to me to wrap my mind around the concept of measuring gravity because the object is already there, and the speed of its being already there.
+All right. Thank you, caller. How- I- we were sort of puzzling about that recently, professor, measuring the speed of gravity, since all that is exists already, and gravity is the companion of mass, and the mass is already there. I just-it's unimaginable to me to wrap my mind around the concept of measuring gravity because the object is already there, and the speed of its-
+
+[02:27:17] Anthony Rizzi:  
+Being already there.
 
 [02:27:18] Art Bell:  
 Its wave is already there.

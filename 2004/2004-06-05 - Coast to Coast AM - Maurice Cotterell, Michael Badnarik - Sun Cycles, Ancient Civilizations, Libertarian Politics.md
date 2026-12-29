@@ -683,8 +683,8 @@ So then, could our own sun be an old soul?
 [01:39:24] Maurice Cotterell:  
 It would appear so in such a model. Yes.
 
-[01:39:30] Art Bell:  
-Fascinating to even imagine it this way, and yet somehow it is making sense to me. It is making sense to me. So then, do we imagine all the stars to be living matter, souls, part of the God body itself?
+[01:39:28] Art Bell:  
+Wow. Fascinating to even imagine it this way, and yet somehow it is making sense to me. It is making sense to me. So then, do we imagine all the stars to be living matter, souls, part of the God body itself?
 
 [01:39:52] Maurice Cotterell:  
 When I wrote The Tutankhamun Prophecies in 1999, I originally entitled it "Galaxies of Kings," and yes, I saw each of the stars as living souls, and that was the fascinating thing for me. That once we can throw off this body like an old raincoat, we can move on. But we can only move on when we're ready to move on. When the voltage is high enough, when we start to radiate light, radiate a halo. When our voltage is very, very pure and high, then we're ready for the next stage of our journey. But we're told in all the ancient texts that in order to make the voltage higher, we have to control the senses. And in the Bhagavad Gita, the Indian book, the holy book, which is part of the epic poem the Mahabharata, it tells us that it compares the body to a team of horses which pull a chariot. And the horses refer to the five senses of sight, sound, touch, taste, and smell. And the body can lead the horses to run wild. And it's up to the soul, the passenger, the charioteer, to control the horses with the reins. And the reins are represented by the intellect. So if the soul wishes to have a peaceful journey, it must control the body using the reins; otherwise, the horses will drag it to destruction.

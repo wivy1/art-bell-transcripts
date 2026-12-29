@@ -732,8 +732,11 @@ Well,
 [01:15:33] Art Bell:  
 In other words, what I guess I'm going to ask again: you would be transported into the past 10 years. You would be-
 
+[01:15:42] Fred Alan Wolf:  
+You, you would tra-
+
 [01:15:42] Art Bell:  
-You would be 10 years younger.
+10 years younger.
 
 [01:15:44] Fred Alan Wolf:  
 You sit in the thing, and you transport. You would go. You would get younger.
@@ -769,10 +772,22 @@ Wait, wait, wait! I do have to grasp this. You go back 10 years.
 Yeah.
 
 [01:16:26] Art Bell:  
-So you're 10 years younger, and but when you walk out, you're walking into the current timeline, or you
+So you're 10 years younger, and when-
+
+[01:16:28] Fred Alan Wolf:  
+Yeah.
+
+[01:16:28] Art Bell:  
+But when you walk out,
+
+[01:16:30] Fred Alan Wolf:  
+You're ten-
+
+[01:16:30] Art Bell:  
+You're walking into the current timeline, or you walk-
 
 [01:16:32] Fred Alan Wolf:  
-No, current timeline. Nothing happens outside the machine.
+Cur- no, current timeline. Nothing happens outside the machine.
 
 [01:16:35] Art Bell:  
 So you're-
@@ -1450,7 +1465,13 @@ That's where we get into trouble. You see, when we start looking at many of them
 Yes,
 
 [02:05:42] Fred Alan Wolf:  
-We come into certain kinds of conflicts, which result as which come about because of the disagreements which result from these things. Of course, there are disagreements. I'm not. Don't get me wrong, but there's no basis for any kind of agreement at all. In fact, there is conflicts about what is really an observation or a non-observation when you have multiple realities? This was pointed out, by the way, in a series of papers by Schrödinger, the guy who originally founded quantum theory and the basic mathematics for it, and one of his students, Ludvik Bass, and he showed in a very, very interesting logical argument that there couldn't be more than one mind. There had to be just one mind because if there was more than one mind, certain kinds of paradoxes would result that are unresolvable by logic. They're just logically impossible. So I'm not going to take time to go through it.
+We come into certain kinds of conflicts, which result as which come about because of the disagreements which result from these things. Of course, there are disagreements. I'm not. Don't get me wrong, but there's no basis for any kind of agreement at all. In fact, there is conflicts about what is really an observation or a non-observation when you have multiple realities? This was pointed out, by the way, in a series of papers by Schrödinger, the guy who originally founded quantum theory and the basic mathematics for it, and one of his students, Ludvik Bass, and he showed in a very, very interesting logical argument that there couldn't be more than one mind. There had to be just one mind because if there was more than one mind, certain kinds of paradoxes would result that are unresolvable by logic. They're just logically impossible.
+
+[02:06:37] Art Bell:  
+So-
+
+[02:06:37] Fred Alan Wolf:  
+And I'm not going to take time to go through it on radio.
 
 [02:06:39] Art Bell:  
 So, professor, does that make God possible and Lucifer not?
@@ -1963,10 +1984,10 @@ And that's something you have to spend some time with to really see what the hec
 Exactly. Wildcard line, you're on the air with Professor Wolf. Hi.
 
 [02:46:12] Caller 18 (Gloria):  
-Hello.
+Hello. This is-
 
 [02:46:13] Art Bell:  
-Hi.
+Hel- hi.
 
 [02:46:14] Caller 18 (Gloria):  
 This is Gloria calling from Salt Lake City.

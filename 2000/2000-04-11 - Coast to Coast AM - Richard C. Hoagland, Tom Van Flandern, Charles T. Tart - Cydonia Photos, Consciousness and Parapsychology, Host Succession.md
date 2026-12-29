@@ -512,7 +512,13 @@ Oh, there's lots of flat areas.
 Could you get one of their little buggies down there?
 
 [00:29:39] Richard C. Hoagland:  
-There's tons of flat areas. In fact, as you know, we were really, really hoping that the Pathfinder had been targeted secretly to land, you know, somewhere at Cydonia. Yeah. Let me make one one important point. First of all, you guys have all crashed Enterprise. We can't get in. That's a success tonight. And you're going to have to look over the next several days to see these things and to linger over them and to download them and to look at them yourselves. You're going to have to read the analyses that we're posting because that's important. And you're going to have to look at the new stuff we're going to upload in the next several days. And then in about two weeks, in the first major weekend in May, in conjunction with CAUS and Peter Gersten, Enterprise is going to Phoenix, Arizona, actually to Scottsdale, to do a major two-day series of seminars, workshops on all the new data and the political implications of the real mission to Mars, and we will have photographs, and you can look at them at your leisure. We'll spend hours and hours with you. There's going to be two sets of presentations on Sunday. There's a contact number if you want more information. Just call 602-850-3254. That's 602-850-3254, and they will give you all the information you need. We're going to repeat this between now and the time that Art unfortunately is leaving us. But this is a way to get up close and personal because I frankly think, and I think Tom does agree with me, that we're at some kind of watershed. I mean, for two years we wanted new pictures, wanted new pictures, wanted new pictures. We then have an administrator, who has a huge set of problems with JPL.
+There's tons of flat areas. In fact, as you know, we were really, really hoping that the Pathfinder had been targeted secretly to land, you know, somewhere at Cydonia.
+
+[00:29:48] Art Bell:  
+Yeah.
+
+[00:29:48] Richard C. Hoagland:  
+Let me make one one important point. First of all, you guys have all crashed Enterprise. We can't get in. That's a success tonight. And you're going to have to look over the next several days to see these things and to linger over them and to download them and to look at them yourselves. You're going to have to read the analyses that we're posting because that's important. And you're going to have to look at the new stuff we're going to upload in the next several days. And then in about two weeks, in the first major weekend in May, in conjunction with CAUS and Peter Gersten, Enterprise is going to Phoenix, Arizona, actually to Scottsdale, to do a major two-day series of seminars, workshops on all the new data and the political implications of the real mission to Mars, and we will have photographs, and you can look at them at your leisure. We'll spend hours and hours with you. There's going to be two sets of presentations on Sunday. There's a contact number if you want more information. Just call 602-850-3254. That's 602-850-3254, and they will give you all the information you need. We're going to repeat this between now and the time that Art unfortunately is leaving us. But this is a way to get up close and personal because I frankly think, and I think Tom does agree with me, that we're at some kind of watershed. I mean, for two years we wanted new pictures, wanted new pictures, wanted new pictures. We then have an administrator, who has a huge set of problems with JPL.
 
 [00:31:19] Art Bell:  
 Richard, there is some news that we didn't get a chance to get to last time. Speaking of the administrator, there is talk now of a mission, a manned mission to Mars. How soon?
@@ -530,7 +536,13 @@ You will see this on our website. We will compare the photographs and show you w
 Yeah.
 
 [00:31:52] Richard C. Hoagland:  
-It looks like he's saying, "I got it, I got it." Now the article inside says that the first opportunity to go is 2007, and what's this is you know 7 years from now.
+It looks like he's saying, "I got it, I got it." Now the article inside says that the first opportunity to go is 2007.
+
+[00:32:02] Art Bell:  
+And?
+
+[00:32:02] Richard C. Hoagland:  
+What's- This is, you know, 7 years from now.
 
 [00:32:06] Art Bell:  
 Well, I know. But is Dan saying he's going? We're going.
@@ -890,7 +902,13 @@ That's my consciousness speaking. Yes.
 Ah. Then, do we define consciousness as having enough sense not to jump off a high building, whereas in your dream you might? Is that the only way we can define it, or how else might we define it?
 
 [01:22:09] Charles T. Tart:  
-That's one of the ways we can define it, and that's a good way to define it for certain purposes. Okay. It might be easier if we talked about states of consciousness. So, for instance, suppose you had to, somebody was coming out to visit you, and somebody told you ahead of time they're drunk. Well, you'd know you don't know exactly what their mind is like, but you know something about what being drunk is like, and you treat them in a certain way.
+That's one of the ways we can define it, and that's a good way to define it for certain purposes.
+
+[01:22:14] Art Bell:  
+Okay.
+
+[01:22:14] Charles T. Tart:  
+It might be easier if we talked about states of consciousness. So, for instance, suppose you had to, somebody was coming out to visit you, and somebody told you ahead of time they're drunk. Well, you'd know you don't know exactly what their mind is like, but you know something about what being drunk is like, and you treat them in a certain way.
 
 [01:22:31] Art Bell:  
 You know, I'd lock my gate and wouldn't let them in.
@@ -2039,10 +2057,16 @@ Well, there's your hell.
 Your ordinary life can be so constricted that even after you die, you keep running through those same old habits over and over.
 
 [03:02:00] Art Bell:  
-Well, there's your hell.
+Well, there's your hell. There's your hell.
 
 [03:02:00] Charles T. Tart:  
-There's your hell. Yeah. I guess. Being bored for all eternity.
+Yeah.
+
+[03:02:02] Art Bell:  
+I guess.
+
+[03:02:03] Charles T. Tart:  
+Being bored for all eternity?
 
 [03:02:06] Art Bell:  
 Doing the same thing again and again and again.
@@ -2108,7 +2132,13 @@ Yes, it is. But you can call me Nada.
 And you're an attorney.
 
 [03:15:43] Caller 1 (Barbara):  
-Yes, I am. Since 1982. Okay. I'm presently on a long-term sabbatical, but I wanted to tell both of you, gentlemen, Charlie and you, Art. There's no need to be defensive. You are both warriors and courageous to step out and prepare the world for these changing times. And I herald you both. And you have. I've. This is like the third time I've heard your show, and I'm very, very impressed by the both of you and the courage that you have in stepping out. And as far as I'm concerned, this is an excellent time to pack a bowl and have a deep and honest communion with both of your souls. And I lend my services in any way to the promotion of any type of freedom for individuals to choose their life.
+Yes, I am. Since 1982.
+
+[03:15:48] Art Bell:  
+Okay.
+
+[03:15:49] Caller 1 (Barbara):  
+I'm presently on a long-term sabbatical, but I wanted to tell both of you, gentlemen, Charlie and you, Art. There's no need to be defensive. You are both warriors and courageous to step out and prepare the world for these changing times. And I herald you both. And you have. I've. This is like the third time I've heard your show, and I'm very, very impressed by the both of you and the courage that you have in stepping out. And as far as I'm concerned, this is an excellent time to pack a bowl and have a deep and honest communion with both of your souls. And I lend my services in any way to the promotion of any type of freedom for individuals to choose their life.
 
 [03:16:41] Art Bell:  
 All right. Well, that is another important aspect or issue of all this. It's more of a political issue than it is anything else. But I happen to subscribe to that personal freedoms. Now, when they get in front of somebody else's nose, they're no longer personal freedoms. But you know, she's basically saying that what you do in the privacy of your own home is none of anybody else's damn business, and I guess I subscribe to that, doctor.
@@ -2351,7 +2381,19 @@ Okay. That's the second one back. That takes this stuff into a very practical or
 That's true. Available bookstores nationwide.
 
 [03:30:42] Charles T. Tart:  
-Well, you know, authors have learned to say available in better bookstores everywhere. `amazon.com`. Yeah, `amazon.com` has it. Yeah, discounts. Right. You know, if people want a signed copy, they can mail order it through my website.
+Well, you know, authors have learned to say available in better bookstores everywhere.
+
+[03:30:48] Art Bell:  
+Amazon, `amazon.com`, which gives
+
+[03:30:49] Charles T. Tart:  
+Yeah, `amazon.com` has it, yeah.
+
+[03:30:50] Art Bell:  
+steep discounts.
+
+[03:30:51] Charles T. Tart:  
+Right. You know, if people want a signed copy, they can mail order it through my website.
 
 [03:30:56] Art Bell:  
 You saw the movie Altered States, right?

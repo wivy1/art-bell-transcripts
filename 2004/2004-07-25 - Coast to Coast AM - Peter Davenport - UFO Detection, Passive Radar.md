@@ -302,7 +302,7 @@ Okay. All right. Appreciate it. Take care.
 Okay. Take care. East of the Rockies, you are on the air. Hello.
 
 [00:37:53] Caller 7:  
-Oh. Well.
+Oh. Hello?
 
 [00:37:54] Art Bell:  
 Yes. Turn your radio off, please.
@@ -809,7 +809,7 @@ How so?
 I called them up. I identified myself, told them who I was, which I always do. I don't. I don't act in a stealth mode, if you will. Called them up and talked to the switchboard, and the very nice young woman said, "This is the U.S. Navy facility in Virginia that controls the fence." Told them what I wanted to do. Told them I wanted to talk to one of their technical sorts, an engineer, preferably. I got a young woman on the line. She was, I believe, a lieutenant commander. I explained who I was, what I was seeking, and I wanted confirmation as to what they were detecting with the fence. And you can imagine her reaction. Here it is, a top-secret facility. A half-baked UFO investigator is calling from Seattle for all intents and purposes, inquiring whether they are picking up UFOs with their facility.
 
 [01:39:00] Art Bell:  
-Not? I mean, you just never know. Why not pick up the phone and give it a shot?
+Why not? I mean, you just never know. Why not pick up the phone and give it a shot?
 
 [01:39:03] Peter Davenport:  
 Absolutely.
@@ -869,10 +869,10 @@ That we would see things that we're not supposed to see, and of course the next 
 Yes, yes. Well, it was a problem for me before tonight, before this broadcast. This, for all intents and purposes, this program is my dead man's switch, because now the word is out. I presume we have a few listeners on the line tonight who are following this. In fact, I would be surprised, Art, if there were not some senior military officers who have already picked up the telephone to talk to one another and try to figure out what kind of damage control the government might be able to perform on this, because this proposal that I've come forth with, that I presented at the MUFON symposium last weekend, is a threat to the government in several respects. I agree with you 100%. There are almost certainly, objects that the U.S. military and intelligence communities have up in our atmosphere that they do not want us mere citizens to know about.
 
 [01:43:20] Art Bell:  
-I'd lay money on it. Drones,
+I'd lay money on it. So-
 
-[01:43:22] Peter Davenport:  
-For example.
+[01:43:21] Peter Davenport:  
+Drones, for example?
 
 [01:43:23] Art Bell:  
 Drones, a lot of drones. Let me ask again, Peter. What kind of resolution, with a fairly sophisticated system, could we expect?
@@ -902,10 +902,10 @@ All of those criteria have a bearing on what kind of target you can detect. We w
 Using oh, using the active portion of their fence.
 
 [01:45:40] Peter Davenport:  
-Using their fence, we build trans or we build receivers.
+Using their fence, we build trans- or we build receivers.
 
-[01:45:45] Art Bell:  
-Yeah.
+[01:45:44] Art Bell:  
+Receivers. Yeah.
 
 [01:45:46] Peter Davenport:  
 And when I say build, that is almost an overstatement. All you have to do is connect a receiver with a cable to an antenna and point it upwards and listen for the reflected signal.
@@ -1139,13 +1139,19 @@ Now, isn't that interesting, Peter?
 That day is arriving, and I have thought along the very same lines that our caller has proposed. Yes, indeed, this day is coming. I suspect that there will be a competition between governments once the cat is out of the bag, and everybody knows that everybody else is using passive radar as opposed to active radar, the question becomes: Who is going to be the first one to step forward and say the king is wearing no clothing? That is a very interesting point. It could even be our group. One of the complicating factors in what our caller proposes is that many countries do not want to even reveal that they are using passive radar in an air defense capacity.
 
 [02:19:13] Art Bell:  
-Right. I can see that clearly. To make any charge, particularly over an issue like this, would reveal their capabilities. So that's something in intelligence you don't do.
+Right. I can see that clearly. To make any charge, particularly over an issue like this, would reveal their capabilities.
+
+[02:19:21] Peter Davenport:  
+Yeah.
+
+[02:19:21] Art Bell:  
+So that's something in intelligence you don't do.
 
 [02:19:23] Peter Davenport:  
 Yep. Exactly.
 
-[02:19:25] Art Bell:  
-Okay, West of the Rockies, you're on the air with Peter Davenport. Hello.
+[02:19:24] Art Bell:  
+Uh-huh. Okay, West of the Rockies, you're on the air with Peter Davenport. Hello.
 
 [02:19:28] Caller 13 (Steve):  
 Good morning.
@@ -1343,7 +1349,13 @@ That gives us an idea.
 It sure does. West of the Rockies, you're on the air with Peter Davenport. Hello.
 
 [02:37:55] Caller 14:  
-Yes. Good morning, Art. Good morning, Peter.
+Yes. Good morning, Art.
+
+[02:37:57] Art Bell:  
+Good morning.
+
+[02:37:58] Caller 14:  
+Peter.
 
 [02:37:58] Peter Davenport:  
 Good morning.

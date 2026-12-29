@@ -776,7 +776,7 @@ Reno. Okay.
 Right. My question has to do. He mentioned that the predators left the animals alone that had been mutilated. My question has to do with what about insects? Do they come in and cover the animal?
 
 [01:15:05] Art Bell:  
-Not to be actually yes, doctor. Thank you. Yes, what about that?
+That's a good question, actually. Yes, doctor. Thank you. Yes, what about that?
 
 [01:15:11] John Altshuler:  
 This is both specific about that. Nobody, no matter. I was born now. And I just want to say that there was not any specific investigation for any airline case until people started to respect us. Even after looking at a perfect newspaper, you know, like before. That is that the majority of the medical publications regarding by insects, not a large animal. There's a certain possibility of large animal predators, and just from the point of view, by the way, about the model I can't understand. So, I can't explain the latter. I've had a few attempts, and recently somebody suggested, and debating whether to really talk about mutilations of simple animals. I'm not really sure. I haven't come up with a pattern yet.

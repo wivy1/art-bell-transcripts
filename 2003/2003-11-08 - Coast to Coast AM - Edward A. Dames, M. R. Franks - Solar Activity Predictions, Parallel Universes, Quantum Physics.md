@@ -971,10 +971,16 @@ Yes.
 Can be the box.
 
 [01:23:02] Art Bell:  
-Okay. Let's good. Good. Exactly right. Let's. Okay. Let's think of it that way.
+Okay. Let's- Good. Good. Exactly right. Let's-
+
+[01:23:04] M. R. Franks:  
+Okay.
+
+[01:23:05] Art Bell:  
+Let's think of it that way.
 
 [01:23:05] M. R. Franks:  
-One edition of the Earth will always survive. In which the overwhelming majority of people go on living, and it is to that universe that our consciousnesses will go. In other words, this is the strong anthropic principle. There's a weak anthropic principle and a strong anthropic principle. The weak anthropic principle says that of all possible universes, only in a very few are the laws of physics so arranged as to be capable of supporting intelligent life. So we ought not marvel that we live in one of the few places capable of supporting life. But the strong that's the weak anthropic principle. The strong anthropic principle, less firmly established than the weak one, postulates that events must unfold so as to preserve the observer. Really, that seems a logical conclusion of Schrödinger's cat. Or each of us is immortal in our own frame of reference.
+So one edition of the Earth will always survive. In which the overwhelming majority of people go on living, and it is to that universe that our consciousnesses will go. In other words, this is the strong anthropic principle. There's a weak anthropic principle and a strong anthropic principle. The weak anthropic principle says that of all possible universes, only in a very few are the laws of physics so arranged as to be capable of supporting intelligent life. So we ought not marvel that we live in one of the few places capable of supporting life. But the strong that's the weak anthropic principle. The strong anthropic principle, less firmly established than the weak one, postulates that events must unfold so as to preserve the observer. Really, that seems a logical conclusion of Schrödinger's cat. Or each of us is immortal in our own frame of reference.
 
 [01:24:14] Art Bell:  
 Well, then, what happened to those people who, at least to our eyes and to our senses and to our knowledge, died in 9/11?
@@ -1808,16 +1814,10 @@ Absolutely. So time is not absolute. It's not what Einstein postulated a fourth 
 That's so interesting because you explain it exactly the way a remote viewer suggests they see it. I mean, exactly. So interesting. West of the Rockies, you're on the air with Professor Franks. Hello.
 
 [02:23:18] Caller 4 (Jason):  
-Hi, Art. This is Jason listening in Portland on 1190
+Hi, Art. This is Jason listening in Portland on 1190 KEX.
 
 [02:23:21] Art Bell:  
-KEX.
-
-[02:23:21] Caller 4 (Jason):  
-Yes,
-
-[02:23:22] Art Bell:  
-Yes, sir.
+Yes. Yes, sir.
 
 [02:23:23] Caller 4 (Jason):  
 Hey, I was wondering if you're you were talking earlier about like the universe is static. Now, have you ever considered that the universe might be a holograph? Because, like you know, like you look at a hologram and it captures a three-dimensional image on a two-dimensional surface, and that image is static, but yet our consciousness perceives that image as three dimensional or motion. Now, what I'm thinking is that I've also come up with this theory earlier about that our consciousness moves through these parallel universes at a certain speed, but that the speed is sort of like you know extraction of the past events are based on future events which flow through our consciousness and that since we occupy space, I hope I'm not sounding too crazy.
@@ -2000,16 +2000,22 @@ Sure. Sure. In fact, the theory. And this is one problem that conventional paral
 Okay, try this one out for size. There are sometimes, Professor, mass memories of things that apparently didn't happen. Now this is confusing, but I'm going to give you an example. There are many people, for example, who, en masse, believed that Nelson Mandela died in prison. It's almost like a large group of people in this country, or for all I know in the world, remembered a time when Nelson Mandela died in prison. They remembered that instead of the fact that he didn't die, and he went on to become the president of South Africa. So I wonder what this might mean. I wonder if there might be mass slips between these parallel universes or realities that we've been discussing, static or not, that there might be a time splits in which people, for some reason, seem to have collected a memory of something that maybe it did happen somewhere else, like that.
 
 [02:39:34] M. R. Franks:  
-Yeah, I think you've hit it right on the head, Art. There has to have been a parallel universe because we're required to accept that by the multiple realities theory that every universe that conceivably could exist exists, there has to have been a series of parallel universes. Remember, each is like a frame in motion picture footage. There has to be a string or a series of them in which Mr. Mandela died. How else do you explain also the fact that an article appeared in a newspaper in Australia before President Kennedy was murdered, telling of his assassination? And we're not talking about a date difference because of the international date line. We're talking absolutely appeared in the paper before he died.
+Yeah, I think you've hit it right on the head, Art. There has to have been a parallel universe because we're required to accept that by the multiple realities theory that every universe that conceivably could exist exists, there has to have been a series of parallel universes. Remember, each is like a frame in motion picture footage. There has to be a string or a series of them in which Mr. Mandela died. How else do you explain also the fact that an article appeared in a newspaper in Australia before President Kennedy was murdered, telling of his assassination? And we're not talking about a date difference because of the international date line. We're talking absolutely appeared in the paper
+
+[02:40:24] Art Bell:  
+You're sure of that?
+
+[02:40:24] M. R. Franks:  
+before he died.
 
 [02:40:25] Art Bell:  
 You're really sure of that?
 
 [02:40:27] M. R. Franks:  
-I'm sure enough for well, first of all, for an and
+I'm sure enough, uh, for- well, first of all, for an in- uh-
 
 [02:40:32] Art Bell:  
-It did what it described the manner of his death. In fact, the way it occurred.
+And it did what? It described the manner of his death, in- in fact, the way it occurred?
 
 [02:40:36] M. R. Franks:  
 Apparently so. Now, this comes out of the movie JFK. But I've got to tell you right now that Oliver Stone. I was present at the trial of Clay Shaw for conspiracy to assassinate President Kennedy. I was in the courtroom at that trial. I'm 61 years old, and I was I had just graduated from law school. I was down in New Orleans. They had only a few seats open for the public. I applied for one of them and I got it. And I can tell you that Oliver Stone's movie on that subject is so accurate it is uncanny. Okay, and because of those accuracies, I tend to believe the representation of the newspaper article. It's based on Garrison's book, and I worked for Garrison.
@@ -2174,7 +2180,16 @@ Okay, now multiple realities are a hot topic.
 They are indeed.
 
 [02:50:14] M. R. Franks:  
-I updated the manuscript. I copyrighted it many years ago as an unpublished manuscript. I updated it, sent it off to a major occult publisher up in Minnesota, who expressed immediate interest in it. But then they wanted me to rewrite it entirely to their liking, and I was unwilling to make the changes they wanted. I found a great publisher, iUniverse. They're wonderful to work with. They published it. It's brand new. This is the first interview I've done on the book. You got the first copy of the book that came off the presses, Art.
+I updated the manuscript. I copyrighted it many years ago as an unpublished manuscript. I updated it, sent it off to a major occult publisher up in Minnesota, who expressed immediate interest in it. But then they wanted me to rewrite it entirely to their liking, and I was unwilling to make the changes they wanted. I found a great publisher, iUniverse. They're wonderful to work with. They published it. It's brand new. This is the first interview I've done on the book.
+
+[02:50:48] Art Bell:  
+All right.
+
+[02:50:48] M. R. Franks:  
+You got the first copy of the book that came off the presses, Art.
+
+[02:50:51] Art Bell:  
+And I appreciate-
 
 [02:50:52] M. R. Franks:  
 And this is the first interview I've done.

@@ -1121,10 +1121,10 @@ And within the next 50 years, at current population growth, we're looking at ove
 That's right.
 
 [01:41:12] Ronald Klatz:  
-Okay, and that's actually probably conservative estimate.
+Okay, and that's actually probably conservative estimate, wouldn't you say?
 
 [01:41:14] Art Bell:  
-Say so. Yes.
+I would say so. Yes.
 
 [01:41:16] Ronald Klatz:  
 Do you realize that in the United States, as the latest reports from the U.S. Census Bureau is that births, live births of American citizens is at the lowest point in history. It's now 1.3 per couple. That is well below replacement level. Replacement level being about 2.1, 2.2 per couple.
@@ -1892,10 +1892,10 @@ So we're going to have 20 or 30 years, Doctor, where insurance companies are goi
 Oh, don't they already?
 
 [02:40:07] Art Bell:  
-No.
+No. Not-
 
-[02:40:07] Ronald Klatz:  
-Not pretty close.
+[02:40:08] Ronald Klatz:  
+Pretty close.
 
 [02:40:09] Art Bell:  
 Not to this degree.
@@ -2165,10 +2165,10 @@ Yep.
 I wonder when the first machine is going to say, "Good morning. How are you?"
 
 [02:58:44] Ronald Klatz:  
-I don't know, but
+I don't know, but I-
 
 [02:58:45] Art Bell:  
-I am. I'm fine.
+I'm fine.
 
 [02:58:47] Ronald Klatz:  
 I'm hoping that that will occur in my own lifetime because if that's the case, then truly, immortality of the conscious of our consciousness, immortality of our persona, will be achievable when we're able to download our personalities onto a chip. And wouldn't that create a rather interesting reality to perhaps early scriptures of heaven on earth, when we will in fact be able to be omniscient. You know, when we can have that digital cerebral interface, we will be omniscient. We will be, we will live truly forever, and we will be all knowing, and we will be able to merge our consciousness with those of many others, perhaps of millions of others.
@@ -2483,13 +2483,10 @@ This is Stu from El Paso, Texas, the home of the El Pinko Times, the only Americ
 Nobody likes their newspapers. What's on your mind, sir?
 
 [03:16:42] Caller 10 (Stu):  
-Doctor Klatz, I'd like to add some arrows to your quiver with which to fend off those who think it prudent to place control of any technology in the hands of any government.
+Doctor Klatz, I'd like to add some arrows to your quiver with which to fend off those who think it prudent to place control of any technology in the hands of any government. Man-
 
-[03:16:53] Art Bell:  
-Man, right ahead, sir.
-
-[03:16:54] Ronald Klatz:  
-I can use all the arrows I can muster.
+[03:16:53] Ronald Klatz:  
+Go right ahead, sir. I can use all the arrows I can muster.
 
 [03:16:57] Caller 10 (Stu):  
 All right. Sometimes it is said that man cannot be trusted with the government of himself. Can he then be trusted with the government of others? Or have we found angels in the forms of kings to govern him?
@@ -2723,10 +2720,16 @@ Hi, I'm Elf in Oklahoma.
 Okay. Oh, your radio's on, isn't it?
 
 [03:29:28] Caller 15 (Elf):  
-Yeah.
+Yeah. One moment.
 
-[03:29:28] Art Bell:  
-One moment. First-time callers, area 702-727-1222. Programs still have all the time in the world. Yeah, that's right. All right. If you have a quick question, proceed.
+[03:29:29] Ross Mitchell (recording):  
+First-time callers, area 702-727-1222.
+
+[03:29:35] Ronald Klatz:  
+Program so you'll have all the time in the world.
+
+[03:29:38] Art Bell:  
+Yeah, that's right. All right. If you have a quick question, proceed.
 
 [03:29:42] Caller 15 (Elf):  
 Yes, I was wanting to ask the doctor because he was mentioning guinea pigs earlier.

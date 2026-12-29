@@ -193,7 +193,19 @@ And so, all right, fine. We'll go with what you believe your category to be.
 But that doesn't mean- but I also believe that it-
 
 [00:20:47] Art Bell:  
-I'm not going to argue it with you. You believe it. I'm- I have no- you know, fine. Believe it. Just tell me. Have you had an encounter with an evil, demonic spirit?
+I'm not going to argue it with you. You believe it. I'm- I have no-
+
+[00:20:50] Caller 4:  
+Right.
+
+[00:20:50] Art Bell:  
+You know, fine.
+
+[00:20:51] Caller 4:  
+Correct.
+
+[00:20:51] Art Bell:  
+Believe it. Just tell me. Have you had an encounter with an evil, demonic spirit?
 
 [00:20:56] Caller 4:  
 Absolutely. But let me just say that I believe that they could be interdimensional beings too. That doesn't- because that's separate entities.
@@ -1243,10 +1255,10 @@ And he didn't want to buy a new one for it because it's just an old work truck, 
 Really?
 
 [01:17:09] Caller 15:  
-And yeah, that's really-
+And yeah, that's-
 
 [01:17:10] Art Bell:  
-Oh, that's, you know, in the world of "Is it a sign or isn't it a sign?" that is 100% sign.
+Really. Oh, that's, you know, in the world of "Is it a sign or isn't it a sign?" that is 100% sign.
 
 [01:17:20] Caller 15:  
 Well, it gets better. The light flickering thing- it started becoming more and more persistent and really consistent in my life and my family's life. I moved into an apartment about a month later. The light across the street on the streetlight was flickering for about a week. Then it moved to the light on my side.
@@ -2071,7 +2083,7 @@ Well, I woke up screaming and yelling. My wife thought somebody was in the house
 Well, this is usually called a nightmare.
 
 [02:00:31] Caller 26:  
-I know. This is supposed to be a ghost story. Guess what? Look at the clock.
+I know. This is supposed to be a ghost story. Guess what? I look at the clock.
 
 [02:00:36] Art Bell:  
 3:15.

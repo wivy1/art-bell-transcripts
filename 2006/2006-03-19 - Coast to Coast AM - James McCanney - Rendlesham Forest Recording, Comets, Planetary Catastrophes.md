@@ -602,10 +602,10 @@ And then the Principia Meteorologia, the physics of sun, earth, weather. That's 
 Well, before we switch contexts, did you happen to catch 60 Minutes tonight?
 
 [00:41:27] James McCanney:  
-No, I. Oh,
+No, I-
 
 [00:41:29] Art Bell:  
-What a shame!
+Oh, what a shame!
 
 [00:41:30] James McCanney:  
 I missed it.
@@ -896,10 +896,16 @@ Well, the term I use is the plasma discharge comet model, and what that means is
 Wait,
 
 [00:58:09] James McCanney:  
-Discharge.
+Discharge the-
 
 [00:58:10] Art Bell:  
-No, stop. Oops, stop. I want to understand that discharging the solar capacitor. Comets are doing that. Planets are doing that. Discharging the solar capacitor. Do you mean our sun?
+No, stop.
+
+[00:58:11] James McCanney:  
+Oop.
+
+[00:58:11] Art Bell:  
+Um, stop. I want to understand that discharging the solar capacitor. Comets are doing that. Planets are doing that. Discharging the solar capacitor. Do you mean our sun?
 
 [00:58:23] James McCanney:  
 Well, the sun, it turns out, puts out an excess of positive current primarily in the way of protons and ions, pushing out in the solar wind, and it forms a capacitor that is far beyond Pluto, with the positive side being out there, and the negative, the relative negative, sun, in the center.
@@ -923,7 +929,13 @@ Okay, and so in our case, we're thinking of the bug as the comet, right?
 As any object in that path, and so when an object comes in or is in an elliptical orbit, orbit, it's cutting down through the potential gradient of that electric field.
 
 [00:59:34] Art Bell:  
-Okay, James, and discharges it. Is there any validity then, in your opinion, you know, to the fact that comets are regarded as sort of prophets of doom and of change and of you know, it's a very very old. I mean, people would look and see comets and they'd go, Oh my God, something big is going to happen. Is there a practical reason for that that old? Well, I don't want to say myth.
+Okay, James.
+
+[00:59:35] James McCanney:  
+And discharges it.
+
+[00:59:36] Art Bell:  
+Is there any validity then, in your opinion, you know, to the fact that comets are regarded as sort of prophets of doom and of change and of you know, it's a very very old. I mean, people would look and see comets and they'd go, Oh my God, something big is going to happen. Is there a practical reason for that that old? Well, I don't want to say myth.
 
 [01:00:01] James McCanney:  
 Well, in fact, it is a myth, and it comes a lot of our mythology of the ancient Greeks comes down from the fact that the planets were fighting, and that's what Velikovsky is all about. That he wrote about what the ancients saw.
@@ -2006,10 +2018,10 @@ But if we cause it to break sooner, there would be less water to make it.
 Plus, everybody would be angry with USGS or whoever did it,
 
 [02:01:09] James McCanney:  
-Or Jim
+Or Jim McCanney.
 
 [02:01:10] Caller 10 (Ken):  
-McCanney. I was thinking I would hate to be you and make that decision of pumping the lake out and have it blow.
+Yeah. I was thinking I would hate to be you and make that decision of pumping the lake out and have it blow.
 
 [02:01:17] James McCanney:  
 I'm glad you have that input because whenever you mess with nature, as we were saying before,

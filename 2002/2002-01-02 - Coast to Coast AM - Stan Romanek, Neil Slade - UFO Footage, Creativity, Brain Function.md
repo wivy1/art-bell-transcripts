@@ -1181,10 +1181,10 @@ He can't manifest the energy. One of the very common, you know, we'll get into t
 Really?
 
 [00:58:41] Neil Slade:  
-And the first,
+And the first- Oh, boy.
 
-[00:58:41] Art Bell:  
-Oh, how much time did you wait?
+[00:58:42] Art Bell:  
+How much time did you waste?
 
 [00:58:43] Neil Slade:  
 Quite, I spent quite a bit, and we could, we can, we'll go into this because it was a very interesting experience, and I also had direct contact with the amazing James Randi himself.
@@ -1409,7 +1409,13 @@ That's the core brain still there, but we're talking about you know 90% of the b
 Yes,
 
 [01:13:57] Neil Slade:  
-Imaginative behavior, creative behavior, right, intuition and logic,
+Imaginative behavior, creative behavior,
+
+[01:14:00] Art Bell:  
+Right.
+
+[01:14:01] Neil Slade:  
+Intuition and logic,
 
 [01:14:02] Art Bell:  
 Right.
@@ -1625,13 +1631,43 @@ Oh, you can just go into any medical library,
 Yes,
 
 [01:28:59] Neil Slade:  
-And you will find evidence in terms of you know what parts of the brain does what, what kind of effects are happen person does biofeedback or meditation, yes, or imagery,
+And you will find evidence in terms of you know what parts of the brain does what, what kind of effects
+
+[01:29:08] Art Bell:  
+Yes, yes.
+
+[01:29:08] Neil Slade:  
+Are- happen when a person does biofeedback or meditation,
+
+[01:29:19] Art Bell:  
+Yes.
+
+[01:29:20] Neil Slade:  
+Or imagery,
 
 [01:29:21] Art Bell:  
 Yes.
 
 [01:29:22] Neil Slade:  
-So there's a lot of yes, all data that points to what I'm talking about.
+So there's a lot of
+
+[01:29:23] Art Bell:  
+Yes, all of that.
+
+[01:29:24] Neil Slade:  
+Data
+
+[01:29:25] Art Bell:  
+Uh-huh.
+
+[01:29:25] Neil Slade:  
+That
+
+[01:29:26] Art Bell:  
+But-
+
+[01:29:26] Neil Slade:  
+Points to what I'm talking about.
 
 [01:29:27] Art Bell:  
 Yes, but what about amygdala clicking and actual proof of a frontal lobe increased activity?
@@ -1910,7 +1946,7 @@ I don't have a percentage for you.
 Reached that state. That's what I was asking.
 
 [01:54:56] Neil Slade:  
-Oh, you mean how many of the people trying to reach the state, the beta state, were able to do it?
+Oh, you mean how many of the people trying to reach the state, the theta state, were able to do it?
 
 [01:55:01] Art Bell:  
 No, how many who reached the state reported such an instance?

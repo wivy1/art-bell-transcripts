@@ -467,10 +467,16 @@ Well, you mean hours went by and you couldn't find a tourist?
 No, after a while we.
 
 [00:37:44] Art Bell:  
-Usually, you can get an entire Japanese family coming by. No,
+Usually, you can get an entire Japanese family coming by with cameras.
+
+[00:37:46] Caller 8 (Paul):  
+No.
+
+[00:37:47] Art Bell:  
+No, huh?
 
 [00:37:48] Caller 8 (Paul):  
-Huh? Didn't have the fortune.
+Didn't have the fortune.
 
 [00:37:49] Art Bell:  
 I see.
@@ -620,10 +626,10 @@ And they kept telling me, "No, no, no, no, it can't happen." And I said, "You kn
 And you ran smack into the politics of AIDS, that great wall.
 
 [00:50:10] Lorraine Day:  
-Right.
+Right. Right.
 
 [00:50:11] Art Bell:  
-Right. All right. Since then, a lot of water has gone under the bridge. A lot of people have died.
+All right. Since then, a lot of water has gone under the bridge. A lot of people have died.
 
 [00:50:17] Lorraine Day:  
 Yes.
@@ -1632,11 +1638,17 @@ Oh boy.
 [02:11:42] Caller 15 (Tom):  
 After three days of coffee enemas, she was off the morphine with no pain. By doing the eight juices a day, she was up and on her way on a tour through Canada in six months.
 
-[02:12:00] Art Bell:  
-Okay.
+[02:11:59] Art Bell:  
+Wow.
 
 [02:12:00] Caller 15 (Tom):  
-That's right. And I've got all the medical records. True story.
+Okay?
+
+[02:12:00] Lorraine Day:  
+That's right.
+
+[02:12:00] Caller 15 (Tom):  
+And I've got all the medical records. True story.
 
 [02:12:03] Lorraine Day:  
 I believe it.

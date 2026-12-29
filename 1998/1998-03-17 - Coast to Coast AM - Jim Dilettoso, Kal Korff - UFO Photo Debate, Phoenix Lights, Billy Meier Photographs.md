@@ -653,10 +653,10 @@ I'm sorry. What was the question?
 Have you, have you ever analyzed any photo?
 
 [00:50:02] Kal Korff:  
-Yes, and the book is 439 pages, Jim, of that analysis and then some, including the photos of the dinosaurs. Yes.
+Yes, and the book is 439 pages, Jim, of that analysis and then some, including the photos of the dinosaurs, planet Venus and so on.
 
 [00:50:11] Jim Dilettoso:  
-Don't you wish you had a camera back then? Wouldn't it be great if back then we would have had a Snappy? What is the resolution of the Snappy?
+Yes. Don't you wish we had a Snappy back then? Wouldn't it be great if back then we would have had a Snappy? Art, what is the resolution of the Snappy?
 
 [00:50:20] Art Bell:  
 Oh, it can go 1024 by something or not.
@@ -926,7 +926,13 @@ All right, so you're saying it was sent anonymously?
 No, it wasn't sent anonymously. It included a letter by two people, one of whom didn't even give their last name, and I looked at it.
 
 [01:22:44] Art Bell:  
-That's anonymous, huh? That's virtually anonymous.
+That's, that's anonymous.
+
+[01:22:45] Kal Korff:  
+Huh?
+
+[01:22:46] Art Bell:  
+That's virtually anonymous.
 
 [01:22:47] Kal Korff:  
 Well,
@@ -2240,10 +2246,16 @@ The first question from the host when he asked me.
 Kal, Kal, in response to your call on that program, he's or he has now admitted that he misrepresented.
 
 [02:24:28] Kal Korff:  
-Okay, but I still don't know why he did it. He's okay.
+Okay, but I still don't know why he did it. He's, he's explained-
 
 [02:24:31] Jim Dilettoso:  
-All right, fine. Let us say it's a complex set of affairs in the late '70s.
+Well, it's a complex-
+
+[02:24:32] Art Bell:  
+Okay, all right, all right, fine. Let us get-
+
+[02:24:34] Jim Dilettoso:  
+Say it's a complex set of affairs in the late '70s.
 
 [02:24:37] Art Bell:  
 But why? All right, I understand Kal's question, Jim. Let me put it to you.
@@ -3058,11 +3070,11 @@ Well, do you trust him?
 [03:08:29] Art Bell:  
 No, don't ask me. You're the one who came on the air and made the statement. I think you said the only thing I learned from tonight is that I can't trust either one of them. Did you say that?
 
-[03:08:40] Caller 7:  
-Yeah.
+[03:08:38] Caller 7:  
+Yeah, yes, I did.
 
 [03:08:40] Art Bell:  
-Yes. Yes. You certainly did. So, what is it that you don't trust about Kal?
+Yes, you, you certainly did. So, what is it that you don't trust about Kal?
 
 [03:08:46] Caller 7:  
 Oh, just like Jim, he makes statements that are not necessarily followed up with research that are untrue.

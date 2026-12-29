@@ -1739,7 +1739,13 @@ That'll be a terrific trip. But again, the area around Warnemünde is beautiful 
 Well, I have a friend, a very good friend, Michael Home from Cusco, who I want to meet and have lunch or dinner with in Berlin. So I'll be doing that one. Anyway, so there we are in Germany.
 
 [01:45:43] Paul Niskanen:  
-From Germany, we go to a place in Denmark. It's called Aarhus. Aarhus is again a little bit off the beaten path, charming old city, beautiful forests, and it's famous because not far away is Legoland, and in Legoland they have these beautiful replicas of the White House and Mount Rushmore and many famous world monuments, all constructed of Lego blocks.
+From Germany, we go to a place in Denmark. It's called Aarhus. Aarhus is again a little bit off the beaten path, charming old city, beautiful forests, and it's famous because not far away is Legoland, and in Legoland they have these beautiful replicas of the White House and Mount Rushmore and many famous world monuments,
+
+[01:46:06] Art Bell:  
+Really?
+
+[01:46:08] Paul Niskanen:  
+All constructed of Lego blocks.
 
 [01:46:10] Art Bell:  
 No kidding.
@@ -2054,7 +2060,13 @@ What do you find similar, and what do you find different?
 Well, I find that there's some things that you know a lot more about than I do, and some things I know a lot more about than you do.
 
 [02:00:18] Art Bell:  
-I always I knew that, Leonard. Yes.
+I always-
+
+[02:00:18] Caller 14 (Leonard):  
+I'll give you an example.
+
+[02:00:19] Art Bell:  
+I knew that, Leonard. Yes.
 
 [02:00:20] Caller 14 (Leonard):  
 I'll give you an example. You're trying to tell us about this magnetic water softener.
@@ -2564,13 +2576,13 @@ So, you don't plan on going east? I take it.
 Well, I am from the north, sir, the far north.
 
 [02:23:43] Art Bell:  
-I would say stay right there. Thank you very much. There we have it, ladies and gentlemen, an immortal east of the Rockies. You are on the air. Good morning.
+I would say stay right there. Thank you very much. There we have it, ladies and gentlemen, an immortal. East of the Rockies, you are on the air. Good morning.
 
 [02:23:51] Caller 20:  
-Hello, Arthur. Yes,
+Hello, Arthur.
 
 [02:23:52] Art Bell:  
-Hi.
+Yes, hi.
 
 [02:23:52] Caller 20:  
 How are you doing?

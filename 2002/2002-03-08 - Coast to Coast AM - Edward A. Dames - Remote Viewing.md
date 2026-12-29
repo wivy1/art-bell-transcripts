@@ -53,10 +53,16 @@ Dave?
 Exactly. So, what if all this time the beacon, the obelisk, the whatever you want to call it, emitting these X-rays, really is just right there on Jupiter? I mean, what a hell of a question for Seth Shostak.
 
 [00:26:16] Caller 1 (Dean):  
-Well, you know, be ironic because we actually go there and discover what it is, and it turns out to be a television antenna that was somebody. We're just, you know, actually sending our signal to some other planet, you know, far off, and we're just winding up to be an idiot on another network.
+Well, you know, be ironic because we actually go there and discover what it is, and it turns out to be a television antenna that was somebody. We're just, you know, actually sending our signal to some other planet, you know, far off, and we're just winding up to be an idiot on another network. We're probably-
 
 [00:26:28] Art Bell:  
-We're probably, wow, another channel. Yeah, either way, either way, sir. A fact of the matter is that if that was a reception antenna, then we've got the same enormous story, don't we? If that's a receiving antenna, ludicrous as that sounds, it's not because it is transmitting. But even if it were a receiving antenna, that would mean there would be something out there to receive. Same big story. East of the Rockies, you're on the air. Hello.
+Well-
+
+[00:26:28] Caller 1 (Dean):  
+We're probably just another channel.
+
+[00:26:29] Art Bell:  
+Yeah, either way, either way, sir. A fact of the matter is that if that was a reception antenna, then we've got the same enormous story, don't we? If that's a receiving antenna, ludicrous as that sounds, it's not because it is transmitting. But even if it were a receiving antenna, that would mean there would be something out there to receive. Same big story. East of the Rockies, you're on the air. Hello.
 
 [00:26:56] Caller 2 (Bob):  
 Hi, Art. Bob, Gainesville, Florida, 97.3 The Sky.
@@ -964,7 +970,13 @@ Dig out and reboot.
 That dig out and reboot, yeah. And but you know, then there was this `abcnews.com` story that we had up on the website, suddenly signed to saying, "Well, by God, we may have found either a tenth planet or a burned-out sun. We're not sure which, and we're not ready to name it yet. But it's way, way out there, beyond the the orbit of Pluto." And I read that story. I went, "Oh my God! Maybe the myth is not a myth. It would really be useful for many of us to know if this, whatever it is, really is out there, and is on some long period rotation that brings it by our sun and our Earth, and wreaks havoc every 4,000 years, 3,600 years, whatever." Think you could look into that?
 
 [01:14:49] Edward A. Dames:  
-We have already, Art, and I stand by. I stand by our earlier work. Here's that Sitchin is correct. He was a voice in the wilderness. But we see in our lifetime. and I can go into the background if you want. But long the long story made short is this: this body right now we're looking at the something 2001 KX76. That's international International Astronomical Union's label on something that may be a candidate for Nibiru or Marduk or this passing space body, this tenth planet, 2001 KX76, heading our way, and it is indeed going to cause Earth to tip, then to topple, and the biblical and the the the biblical one third of the fishes of this in the sea, one third of the plants on land, one third of the people on Earth will die. This is what causes it. This guy coming by and gets two swipes at us, right? One in the inbound, and one as it swings around the sun and comes back. Right. Which way it's going to get us or bulb? It's going to pass by Earth so closely the gravitational field, and this has not been the first time it happened. It sometimes it passes far enough away where it doesn't do that much historically.
+We have already, Art, and I stand by. I stand by our earlier work. Here's that Sitchin is correct. He was a voice in the wilderness. But we see in our lifetime. and I can go into the background if you want. But long the long story made short is this: this body right now we're looking at the something 2001 KX76. That's international International Astronomical Union's label on something that may be a candidate for Nibiru or Marduk or this passing space body, this tenth planet, 2001 KX76, heading our way, and it is indeed going to cause Earth to tip, then to topple, and the biblical and the the the biblical one third of the fishes of this in the sea, one third of the plants on land, one third of the people on Earth will die. This is what causes it. This guy coming by and gets two swipes at us, right? One in the inbound, and one as it swings around the sun and comes back.
+
+[01:15:52] Art Bell:  
+Right.
+
+[01:15:52] Edward A. Dames:  
+Which way it's going to get us, or both? It's going to pass by Earth so closely the gravitational field, and this has not been the first time it happened. It sometimes it passes far enough away where it doesn't do that much historically.
 
 [01:16:06] Art Bell:  
 Yes.

@@ -500,10 +500,10 @@ But then I missed the last I know hour or so, and I wanted to know if any of the
 Not that I know of, and I thought about the same thing, and I don't see any contradictions. All of them can still work together. As a matter of fact, really, it verifies a lot of what he said back at the very beginning.
 
 [00:41:48] Caller 6 (John):  
-Yeah. But what about you know he kept saying that it was about the something being dropped off, you know a pathogen.
+Yeah. But what about you know he kept saying that it was about the something being dropped off, you know a pathogen. That's what it was.
 
 [00:42:01] Art Bell:  
-That's what it was. Plant pathogen.
+Plant pathogen.
 
 [00:42:01] Caller 6 (John):  
 Yeah.
@@ -607,7 +607,7 @@ Fabulous. Can you tell me the date and can I get a copy of that that show?
 [00:43:49] Art Bell:  
 Ah, let's see. No, offhand, I can't tell you the date. We're dealing with years and years here.
 
-[00:43:55] Lloyd Pye:  
+[00:43:55] Caller 7 (Robert):  
 Okay.
 
 [00:43:56] Art Bell:  
@@ -883,8 +883,11 @@ Well, well, not necessarily. It could be that we're being managed. That we're, y
 [01:20:11] Art Bell:  
 Well, I didn't say by whom.
 
-[01:20:14] Art Bell:  
+[01:20:14] Lloyd Pye:  
 Yeah, well, there you go.
+
+[01:20:14] Art Bell:  
+I just said creationism.
 
 [01:20:15] Lloyd Pye:  
 And that moves into the latter parts of the book. But that's right. By whom? If the cosmic dump trucks are real, and if you read the fossil record fairly and objectively, that's about all you can conclude. Because what the scientists try to say is that there's something called punctuated equilibrium. This is how they try to attach an addendum to Darwinism. Darwinism, understand, is the gradual increase of everything from simplicity toward ever higher complexity.
@@ -2150,7 +2153,7 @@ Oh, it's a pleasure.
 Hi, where are you, sir?
 
 [03:17:10] Caller 22 (Larry):  
-I'm in Navarro. This is Larry.
+I'm Jean, Nevada. This is Larry.
 
 [03:17:13] Art Bell:  
 Okay.

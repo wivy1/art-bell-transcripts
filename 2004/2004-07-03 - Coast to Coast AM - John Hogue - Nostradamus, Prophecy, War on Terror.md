@@ -539,7 +539,7 @@ Now, the problem with documentation is that the termite of time obviously eats u
 The termite of time never gets to my lists. I do. I write them all down. You know, I keep track of them, and I've had some-
 
 [00:48:50] John Hogue:  
-Many termites out there in the desert?
+Not many termites out there in the desert.
 
 [00:48:53] Art Bell:  
 Remarkable hits. Really, I have. I mean, so there are talented people, and I'm going to ask a bunch of questions. It might apply to Nostradamus. It might apply to all the people that we're talking about right now. But the one thing I really want to know-probably you're not going to be able to answer, John-or maybe you can go ahead and take a shot at it. But I want to know through what medium, through what mechanism, what power? How is this done by people like Nostradamus and other seers? I had one little giant experience. One, you can believe that little because it's only one, but precognitive thing of something that virtually happened right away, so I could believe that people's brains could see things that would be far off or even near term. I could, I can buy that.

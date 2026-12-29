@@ -14,7 +14,7 @@ Good morning.
 Good morning. Great to have you back on the program.
 
 [00:03:37] Robert Ghost Wolf:  
-Be back, Lord.
+Good to be back, Art.
 
 [00:03:38] Art Bell:  
 And Dannion Brinkley.
@@ -92,10 +92,10 @@ Well, I've got photographs in front of me that are on the website. I guess mine 
 Oh yeah.
 
 [00:06:30] Art Bell:  
-And what I'm seeing in front of me, that
+And what I'm seeing in front of me-
 
 [00:06:35] Dannion Brinkley:  
-One Egyptian picture is what got me, Art. You know, I hear that stuff all the time. I mean, this can't be. And I saw that Egyptian because of what I know about Egypt, and I know which dynasty it came from. It's Greek. It's when the Greek occupation's in the, when it was the Ptolemites' occupation. So I took a look at it, and I took the copy to Zahi.
+That one Egyptian picture is what got me, Art. You know, I hear that stuff all the time. I mean, this can't be. And I saw that Egyptian because of what I know about Egypt, and I know which dynasty it came from. It's Greek. It's when the Greek occupation's in the, when it was the Ptolemites' occupation. So I took a look at it, and I took the copy to Zahi.
 
 [00:06:57] Art Bell:  
 Zahi Hawass.
@@ -404,10 +404,10 @@ If Egypt is what we were talking about, then I would say okay, that would be int
 And if I can prove, then it had to be before 1492. And if it's right, you know, as I begin to truly look at it, knowing the Egyptian parts, knowing it, and at the same time, in the end of the year, and the capstone's not going on, then the point that is revealed in this storage place or this sacred place was to tell us, to show it to us that that capstone must be on, and they know something. And I look at Cayce and all the predictions, and then I can prove because of my nature and knowledge of Egypt, first that point, and there's a bunch of objects, that can prove that point, and how geologically old this place is. Then look when it begins to steady go through each of those things.
 
 [00:19:46] Art Bell:  
-These are impossible. Even some of the ones, even some of the other photographs. That I'm only a layman, but some of the other photographs, number 21. I'm looking at, for example, no way. The you know some people might say, all right, well this is Native American. Obviously, it's not. I trusty and I mean
+These are impossible. Even some of the ones, even some of the other photographs. That I'm only a layman, but some of the other photographs, number 21. I'm looking at, for example, no way. The you know some people might say, all right, well this is Native American. Obviously, it's not.
 
 [00:20:04] Dannion Brinkley:  
-I know a bunch of what those pictures are and their time periods because I love to study that kind of stuff. But what's really fun is I watch this discovery, look at all that stuff. Watch Robert change, and all of a sudden, when you look all your life for something, and maybe in a little cynical way, you all of a sudden begin to find there is a basic truth to the native traditions and what they believed and knew over here. What I love about it, the most part, is this discovery is in the United States. All these things are here. Yeah, they can be tested at the universities, controlled and looked at, done step by step, not sensationalized, verified and reported step by step to you.
+Etruscan. I mean, I know a bunch of what those pictures are and their time periods because I love to study that kind of stuff. But what's really fun is I watch this discovery, look at all that stuff. Watch Robert change, and all of a sudden, when you look all your life for something, and maybe in a little cynical way, you all of a sudden begin to find there is a basic truth to the native traditions and what they believed and knew over here. What I love about it, the most part, is this discovery is in the United States. All these things are here. Yeah, they can be tested at the universities, controlled and looked at, done step by step, not sensationalized, verified and reported step by step to you.
 
 [00:20:49] Art Bell:  
 All right, Bill, this is the report on it. When may I ask, Robert? When you began this to dig for this, actually physically putting a shovel in the ground and beginning to dig, finding these artifacts? When?
@@ -905,19 +905,19 @@ So you are in the midst of uncovering not just this ancient site, but looking fo
 Well, if I can verify what I, Dannion Brinkley, know, like in Egypt, and then this Equestrian, and then this Irish piece, and the ways that I can in my own self know exactly this, then I know there's one. And if I can't get the capstone on, and I know from looking at the things that I saw, if we don't bring this awareness and keep it alive. We're in trouble. And I'd rather people.
 
 [00:43:38] Art Bell:  
-Well, if all of this is true, we may be in trouble socially because I'm not sure that many people are going to be ready to accept this. I mean, they're going to look at this and they're going to go, "This, you know, everything I know and everything I believe, my faith tells me this must be a hoax." Because if it's not a hoax, then what I thought was true isn't true. What about everybody else, right? What about everybody else
+Well, if all of this is true, we may be in trouble socially because I'm not sure that many people are going to be ready to accept this. I mean, they're going to look at this and they're going to go, "This, you know, everything I know and everything I believe, my faith tells me this must be a hoax." Because if it's not a hoax, then what I thought was true isn't true.
 
-[00:44:08] Robert Ghost Wolf:  
-Who, when they look at this, will go, "I knew it."
+[00:44:04] Robert Ghost Wolf:  
+What about everybody else, Art? What about everybody else who, when they look at this, will go, "I knew it"?
 
 [00:44:11] Art Bell:  
 Oh,
 
 [00:44:11] Robert Ghost Wolf:  
-They'll be sure. Sure. Sure. See, whole new
+They'll be sure. Sure. Sure. See, it's, it's a-
 
 [00:44:15] Dannion Brinkley:  
-Beautiful world that dawned the millennium. Anything is possible. Institutions, religions, and governments are liars. To control us, I mean, I watch that stuff. But all of a sudden, here's this event. Yeah, and here's an opportunity to be able to look at it, and for all of us. I mean, I want there's things I want to know about art. It's like just to explore it, and for all of us, maybe, just maybe, just maybe, we don't know everything. God, isn't that terrible?
+It's a whole new beautiful world that dawns the millennium. Anything is possible. Institutions, religions, and governments are liars. To control us, I mean, I watch that stuff. But all of a sudden, here's this event. Yeah, and here's an opportunity to be able to look at it, and for all of us. I mean, I want there's things I want to know about art. It's like just to explore it, and for all of us, maybe, just maybe, just maybe, we don't know everything. God, isn't that terrible?
 
 [00:44:53] Art Bell:  
 Ah, there's going to be a lot of people very upset about this. Though, nevertheless, I know there, as you point out, there are going to be a lot of people who will say, "I knew it." It doesn't surprise me. I always believe this was true. Sure, there will be those people, but there's going to be a lot of other people who are going to be really, really, really upset.
@@ -967,10 +967,10 @@ We're not what we were told we were, and we don't necessarily come from where we
 Same here.
 
 [00:49:53] Robert Ghost Wolf:  
-I was like, this is you know, this is
+I was like, this is, you know, this is, this is absolutely-
 
 [00:49:57] Art Bell:  
-This is absolutely. That's why I said, how do you know this is not some kind of terrible hoax?
+That's why I said, how do you know this is not some kind of terrible hoax?
 
 [00:50:01] Dannion Brinkley:  
 I'm going to find out. Well, I know you. I'm going to go step by step, each piece. Right, question them, look at it. But to start, the Celtic stuff and the Middle Eastern stuff, specifically the Egyptian pieces, which are like 20 or 30, with those, I can step by step go and create the authenticity of it, and know the people who are telling us that he and his researchers and their studies from the people on the plateau, if they tell us of these pieces and much, you know, what you know and what I know in the pyramids and all that stuff, aren't we have begun to open up everyone's mind and everyone's consciousness.
@@ -1312,10 +1312,7 @@ But as you go through what we have here, just on the site, yes, it talks about e
 What number is that? Can you tell me offhand?
 
 [01:12:50] Robert Ghost Wolf:  
-I have to go down and see.
-
-[01:12:51] Robert Ghost Wolf:  
-Just give me a.
+I have to go down and see. Just give me a-
 
 [01:12:56] Art Bell:  
 I can make my guess, but I'd rather have you tell me. I've got laser copies of the photographs that are up on the web. We're going to post twenty-three.
@@ -1507,10 +1504,16 @@ Oh yes, yes.
 Okay. Well, I was kind of blown away with what you've been on what's been on tonight because about four or five years ago, she wrote a book called The Seventh Mesa, and the premise of the book is what you have discovered, and it just it really just kind of floored me when I was. I've been listening to you know, I'm comparatively new listener. I've only been listening to you, Art, for about oh maybe two weeks.
 
 [01:27:52] Art Bell:  
-Well, are new.
+Well, you are new.
 
 [01:27:53] Robert Ghost Wolf:  
-I think one of the other things that she focused on in her books from her teacher No Eyes, yeah, was the Rising of the Phoenix.
+I think one of the other things that she focused on in her books from her teacher No Eyes-
+
+[01:27:59] Caller 2:  
+Yeah.
+
+[01:28:00] Robert Ghost Wolf:  
+-was the Rising of the Phoenix.
 
 [01:28:02] Caller 2:  
 Yes, yes.

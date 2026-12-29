@@ -139,7 +139,13 @@ Oh, yeah.
 Oh, could you ask him that if those Navy submarine experiments could fall in line with hyperdimensional earth physics? Because there was an earthquake, you know, in Antarctica just a few days after that.
 
 [00:24:00] Art Bell:  
-You know what? That was a big earthquake. Yeah, and you know it was 7.9 is what I got.
+You know what? That was a big earthquake.
+
+[00:24:03] Caller 4 (Wayne):  
+Yeah, it was 7.7.
+
+[00:24:04] Art Bell:  
+And you know, it was, it was 7.9 is what I got.
 
 [00:24:07] Caller 4 (Wayne):  
 Oh,
@@ -148,13 +154,13 @@ Oh,
 And what I heard is almost nothing. I mean, did you hear about it on the evening news?
 
 [00:24:13] Caller 4 (Wayne):  
-Yeah, nobody. No, it was just a brief mention.
+Yeah, nobody. No, it was just a brief mention, yeah.
 
-[00:24:16] Art Bell:  
-Yeah.
+[00:24:17] Art Bell:  
+Uh-huh.
 
-[00:24:16] Caller 4 (Wayne):  
-Huh. And then they said it went up from the Antarctic, and then other reports were from New Zealand. But then I got this Earth Grid book, and then it has a map, and then it shows like Hawaii lining up with-
+[00:24:17] Caller 4 (Wayne):  
+And then they said it went up from the Antarctic, and then other reports were from New Zealand. But then I got this Earth Grid book, and then it has a map, and then it shows like Hawaii lining up with-
 
 [00:24:33] Art Bell:  
 Well, all right. Listen to me. Here's what we're going to do tonight. Richard is going to only be making a brief appearance, reacting to what Robert Ghost Wolf has found. But next week we will do an entire show on Tuesday with Richard. So it might be more appropriate to hold it for then. But believe me, we'll get to it.
@@ -766,7 +772,7 @@ Okay, you have to understand that I'm standing on the side of a mountain, or if 
 100 feet high.
 
 [01:18:44] Robert Ghost Wolf:  
-It is 60 feet wide.
+It is probably a good 60 feet wide.
 
 [01:18:53] Art Bell:  
 God, that's got to be. I don't know what the dimensions of the Sphinx in Egypt are, but it's close.
@@ -1006,13 +1012,19 @@ You couldn't get any of your people up there. You went with a party of elders.
 Oh no, we were up there. We were on the head of the Sphinx.
 
 [01:39:15] Richard C. Hoagland:  
-Oh, but I mean, I the normal we didn't get. We couldn't get all the camera gear up there in the frame for a reference.
+Oh, but I mean, I, I, the normal-
+
+[01:39:16] Robert Ghost Wolf:  
+We couldn't get, we couldn't get all the camera gear up there.
+
+[01:39:19] Richard C. Hoagland:  
+In the frame for a reference.
 
 [01:39:20] Art Bell:  
-What they couldn't get was all the camera gear up there, Richard. They climbed. What do you say? About two thousand five two thousand
+What they couldn't get was all the camera gear up there, Richard. They climbed, what'd you say, about 2,500?
 
-[01:39:26] Robert Ghost Wolf:  
-Feet, and there was a lot of snow. It snowed the day after I took this picture.
+[01:39:25] Robert Ghost Wolf:  
+About 2,000 feet, and there was a lot of snow. It snowed the day after I took this picture.
 
 [01:39:31] Art Bell:  
 Every day they made about 2,000 feet.
@@ -1792,10 +1804,10 @@ The seventh thunder. Oh, we! I really meant to cover these seven thunders tonigh
 Hi, this is Ian in San Luis Obispo, home of the Chumash Indians.
 
 [02:37:08] Art Bell:  
-Yes, sir.
+Yes, sir. Hi.
 
-[02:37:08] Caller 16 (Ian):  
-Hi. Hi, great show, Art, and good to talk to you, Robert.
+[02:37:09] Caller 16 (Ian):  
+Hi, great show, Art, and good to talk to you, Robert.
 
 [02:37:14] Robert Ghost Wolf:  
 Good to talk to you.

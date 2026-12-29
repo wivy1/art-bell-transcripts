@@ -264,7 +264,7 @@ Yes.
 That was last week. That was my guest last week, and you stole that.
 
 [00:30:50] Caller 3:  
-You know why? I've known it since 1991.
+You know why? I've known it since 1991. I-
 
 [00:30:53] Art Bell:  
 No, you stole. You stole the phrase.
@@ -273,7 +273,7 @@ No, you stole. You stole the phrase.
 Do you know why? I read the Bible.
 
 [00:30:58] Art Bell:  
-Well, you okay? And is there anywhere-
+Well, you- okay. And is there anywhere-
 
 [00:31:00] Caller 3:  
 And you want to know? You were interested, Art. You were very, very-
@@ -504,10 +504,10 @@ Yeah.
 Do you really want that? Do you know how it disturbs people when I play that?
 
 [00:39:25] Caller 6:  
-You know what? It freaked me out. I could only listen to half of it, and I that was enough for me. But I thought you got to hear this, honey.
+You know what? It freaked me out. I could only listen to half of it, and I- that was enough for me. But I thought you got to hear this, honey.
 
 [00:39:32] Art Bell:  
-Okay. Well, this was, of course, a real wire service story, a Reuters news story.
+Mm-hmm. Okay. Well, this was, of course, a real wire service story, a Reuters news story.
 
 [00:39:38] Caller 6:  
 Right.
@@ -986,11 +986,20 @@ Let me try and see if I'm grasping this. Prior to the Big Bang, there was nothin
 [01:15:51] Charles Seife:  
 Prior to the Big Bang, well, physics doesn't really reach that far. Although there are some theories, you can actually get down to the first few microseconds after the Big Bang. Physicists know pretty well how physics works up to the just very, very millionths of a second after the Big Bang. But go beyond that, and physics breaks down, and the laws don't really give you much traction. So you go to the point of the Big Bang, and everything breaks down. You have to just guess, and there are a number of good guesses. One guess is that there was nothing at all.
 
-[01:16:21] Art Bell:  
-All of a sudden, it just-
+[01:16:26] Art Bell:  
+Um, well-
+
+[01:16:26] Charles Seife:  
+And all of a sudden, it just-
 
 [01:16:29] Art Bell:  
-Nobody can grasp that. There cannot be nothing.
+Nobody can grasp that.
+
+[01:16:30] Charles Seife:  
+Yeah.
+
+[01:16:30] Art Bell:  
+There cannot be nothing.
 
 [01:16:33] Charles Seife:  
 Well -
@@ -1296,7 +1305,13 @@ Yes, and I remember some of the early reports. I remember reading a very funny a
 Yeah, well -
 
 [01:40:56] Charles Seife:  
-It was. I tend not to believe that, but it's just whenever you have a shroud of secrecy around a project, you always get a lot more worries than are necessary, even though there might be some worries to them. Like the there was a project, I think, in the Midwest somewhere to signal submarines, and they would have a low-frequency signal that submarines could hear out in the ocean. Again, I'm only dimly remembering this, but some people thought that this was responsible for the Taos Hum and had other much more sinister purposes than they actually were for.
+It was. I tend not to believe that, but it's just whenever you have a shroud of secrecy around a project, you always get a lot more worries than are necessary, even though there might be some worries to them.
+
+[01:41:11] Art Bell:  
+Hmm.
+
+[01:41:12] Charles Seife:  
+Like the- there was a project, I think, in the Midwest somewhere to signal submarines, and they would have a low-frequency signal that submarines could hear out in the ocean. Again, I'm only dimly remembering this, but some people thought that this was responsible for the Taos Hum and had other much more sinister purposes than they actually were for.
 
 [01:41:39] Art Bell:  
 Now, with regard to the Taos Hum, I really like the idea of deep burrowing government machines myself.

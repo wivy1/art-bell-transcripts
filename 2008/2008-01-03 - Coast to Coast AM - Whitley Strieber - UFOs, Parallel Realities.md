@@ -365,13 +365,7 @@ You will no longer accept JC's calls.
 Oh no! No, in open lines. I mean, you can make the prediction, but I will continue to. If he can get through, he can go on the air.
 
 [00:30:38] Caller 4:  
-Okay. Great talking to you, Art.
-
-[00:30:41] Art Bell:  
-Take care.
-
-[00:30:41] Caller 4:  
-Bye.
+Okay. Great talking to you, Art. Take care. Bye.
 
 [00:30:41] Art Bell:  
 Take care. Yes, I've got. Well, we're solar powered here, and I've got a bank of batteries, and I've got inverters, and all of that. So, actually, if the power goes off in this neighborhood, the only place that it doesn't is here. And I put those in a number of years ago when it was not nearly so cost efficient or close to cost efficient as it is now. So, yes, I'm a big believer, and I spent a lot of money I probably should not have, but I just wanted to do it. I just wanted to do it. I wanted wind and solar power to power this house, and that is the way it works. West of the Rockies, you're on the air.
@@ -1353,10 +1347,10 @@ Absolutely, absolutely. In fact, I can tell you about. There's an entire town in
 So nothing does the sound ring a bell because it was such a high pitch. One, there were two sounds. It was like a high pitch and an extremely bass pitch. And when they when it got amped up, I convulsed, and it was so. I mean, I was completely aware that I had no control over my body, and at the same time, it was the experience of these quote unquote beings. It was almost like they were. I couldn't reach them. You know, I work with animals, and when I look at an animal, when I see an animal, you can you get feedback immediately in the presence of an animal or a person, even plants. You can sort of you can feel a vibration there. It these things seem so ah not oh you know not there in a way, but they were. I mean, they were definitely beings, but they didn't have any care in them.
 
 [02:07:18] Whitley Strieber:  
-There was no sense of affect, of emotional-
+There was no sense of affect, of emotional affect.
 
 [02:07:22] Caller 8:  
-Action or compassion, or you know,
+Of compassion, or you know,
 
 [02:07:24] Whitley Strieber:  
 Right.
@@ -1445,7 +1439,10 @@ Very quickly, John in New York, you're on with Whitley Strieber. Hi.
 [02:15:32] Caller 10 (John):  
 Hello, Art. Hello, Whitley. Happy New Year.
 
-[02:15:35] Whitley Strieber:  
+[02:15:34] Whitley Strieber:  
+Hi.
+
+[02:15:35] Art Bell:  
 Hi. Thank you.
 
 [02:15:36] Caller 10 (John):  
@@ -1604,6 +1601,9 @@ All right, all right. Thank you very, very much for the call. That is fascinatin
 Hi, I'm. How's it going?
 
 [02:31:44] Art Bell:  
+Just fine.
+
+[02:31:44] Whitley Strieber:  
 Fine.
 
 [02:31:46] Caller 15 (David):  

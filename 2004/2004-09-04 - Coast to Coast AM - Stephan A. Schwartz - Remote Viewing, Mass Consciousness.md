@@ -81,7 +81,13 @@ Yeah.
 You know.
 
 [00:09:47] Art Bell:  
-Yeah, I've seen some of the, you know, the video from the mobile home parks even earlier today before the sun went down in Florida, they were getting ripped up.
+Yeah, I've seen some of the, you know, the video from the
+
+[00:09:51] Caller 1:  
+Oh yeah.
+
+[00:09:51] Art Bell:  
+the mobile home parks even earlier today before the sun went down in Florida, they were getting ripped up.
 
 [00:09:55] Caller 1:  
 Right. Yeah. Just we last the last one, Charley. We were like, if that if Charley was 20 miles to the west, we would have been destroyed. You know. I mean, you see the devastation from what it did with all the trailer parks and stuff.
@@ -2093,7 +2099,13 @@ That is correct. The evidence is very compelling. That distance makes no differe
 Would that mean to you that all of this is occurring in what we refer to, or you know, people like Dr. Kaku refer to as another dimension?
 
 [02:12:34] Stephan A. Schwartz:  
-One explanation is that there are multiple. One explanation for remote viewing is that there are multiple dimensions in Minkowski space.
+One explanation is that there are multiple. One explanation for remote viewing is that there are multiple dimensions
+
+[02:12:42] Art Bell:  
+Mm-hmm.
+
+[02:12:43] Stephan A. Schwartz:  
+Minkowskian space.
 
 [02:12:45] Art Bell:  
 Do you lean toward that? Not necessarily, huh?

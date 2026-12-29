@@ -244,7 +244,13 @@ And I just still thought it was a dog. So I'm expecting to hear a little critter
 Yes.
 
 [00:15:34] Caller 3 (Glenn):  
-And I hear two footsteps. Oh, I hear a something with two footsteps,
+And I hear two footsteps.
+
+[00:15:36] Art Bell:  
+Huh.
+
+[00:15:36] Caller 3 (Glenn):  
+I hear a something with two footsteps,
 
 [00:15:39] Art Bell:  
 As in thump thump.
@@ -1432,7 +1438,19 @@ Right.
 And she was gone,
 
 [01:18:51] Art Bell:  
-And she was gone. All right, here's what I want to ask you, and I'm sure you've asked yourself this many times. We hear so many stories like the one you just told, although usually not an appearance, and rarely does the person talk like this. But is there any possibility that your mind could have concocted this, you know, in some sort of as some sort of psychological calming for your for yourself, or did no chance of that? This was real, huh?
+And she was gone. All right, here's what I want to ask you, and I'm sure you've asked yourself this many times. We hear so many stories like the one you just told, although usually not an appearance, and rarely does the person talk like this. But is there any possibility that your mind could have concocted this, you know, in some sort of as some sort of psychological calming for your for yourself, or -
+
+[01:19:23] Caller 15 (Barbara):  
+No.
+
+[01:19:24] Art Bell:  
+Did -
+
+[01:19:24] Caller 15 (Barbara):  
+No.
+
+[01:19:24] Art Bell:  
+No chance of that? This was real, huh?
 
 [01:19:26] Caller 15 (Barbara):  
 Yeah, because I was just so shocked, and afterwards I was shaking because I thought, my goodness, it was just so bizarre. And I didn't tell I never told my dad because I just felt he wouldn't believe me. But you know, because of this whole thing with alcoholism, my mom and I didn't have a very good relationship anyway.
@@ -1863,6 +1881,9 @@ On my own time. Okay.
 [01:40:05] Caller 19 (Juan):  
 It's kind of spooky.
 
+[01:40:06] Art Bell:  
+Uh-huh.
+
 [01:40:06] Caller 19 (Juan):  
 Also, you're a cat lover, right?
 
@@ -1945,10 +1966,10 @@ Pardon?
 You still didn't get back to sleep, though.
 
 [01:43:30] Caller 20 (Michael):  
-Oh, that's for sure. I was up the rest of that night. Yeah, the windows opened up. You know.
+Oh, that's for sure. I was up the rest of that night. Yeah, the windows opened up. You know, they just opened -
 
 [01:43:36] Art Bell:  
-They just all by themselves.
+All by themselves.
 
 [01:43:37] Caller 20 (Michael):  
 All by themselves. I watched the latch turn. I saw the windows opening, and I afterwards, I did talk to one of the. There were two gentlemen living there before me, and I said, "You know, you had you have a ghost, or you had a ghost, or I had a ghost anyway." And they said, "Oh yes." And I said, "Well, why didn't you tell me?" They said, "Because we thought, you know, that would really scare you, and we just figured it would probably be okay one way or the other."

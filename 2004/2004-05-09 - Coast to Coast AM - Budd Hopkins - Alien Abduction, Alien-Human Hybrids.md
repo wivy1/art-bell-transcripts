@@ -826,10 +826,10 @@ Well, down to cases, Budd, without naming names, can you give me an example of a
 Okay. Well, one of the cases I go into occurred in 1948, and of course, as we know, the abduction phenomenon did not really become a public issue or known really anywhere around the world in any great depth until the Betty and Barney Hill case came to light in 1966. Right, it occurred in '61, but we're talking now '48. This is one year after Roswell, and in that particular case, the woman I was dealing with was a very young child at the time, and she and her brother were put down for naps in their bedroom in the middle of the afternoon in Cincinnati, Ohio, by their mother, who I've had been able to interview upon several occasions too. And what the mother and everyone recalled consciously. And I should point out, incidentally, that the central figure in this case, the woman, who I have given a pseudonym to, has had many, many abduction experiences the rest of her life. All kinds of issues. This is one that she didn't bring up to me at first because she didn't know what to make of it, and she couldn't remember the content of the abduction consciously. But what she did remember consciously, and her mother well remembered, is that the mother put them to bed in their little bedroom on the second floor of a building, really in the suburbs of Cincinnati. The next thing the mother knew was that somebody came tearing up the stairs, saying that the children were outside, on the grounds at the basement of the cellar steps. Her children, both of them, and that they must have fallen out the window. The mother went panic went tearing downstairs, and the this central figure remembered that she sort of woke up and she couldn't move. She was lying on top of her brother at the foot of these basement steps, which incidentally were not underneath any of the windows from the bedroom.
 
 [01:14:07] Art Bell:  
-Right.
+Right. Right.
 
 [01:14:08] Budd Hopkins:  
-Right. They had no memory of falling. They were both paralyzed and unable to speak. They were rushed to the hospital by a totally panicked mother, and examined. And though they had fallen, in effect, because of the basement steps where they were found on cement, they had fallen three stories. There was not a mark on either one of them, nothing, nothing that had done any kind of damage. And yet they both remembered consciously going, floating out the window, and some kind of huge shadow over the house. And they couldn't remember exactly what happened consciously, but the point is that the doctor and everyone else, of course, involved, said there's no possible way these children could have fallen three stories onto cement, which would have meant they would have had to fallen at a diagonal instead of straight down.
+They had no memory of falling. They were both paralyzed and unable to speak. They were rushed to the hospital by a totally panicked mother, and examined. And though they had fallen, in effect, because of the basement steps where they were found on cement, they had fallen three stories. There was not a mark on either one of them, nothing, nothing that had done any kind of damage. And yet they both remembered consciously going, floating out the window, and some kind of huge shadow over the house. And they couldn't remember exactly what happened consciously, but the point is that the doctor and everyone else, of course, involved, said there's no possible way these children could have fallen three stories onto cement, which would have meant they would have had to fallen at a diagonal instead of straight down.
 
 [01:14:58] Art Bell:  
 Yes.
@@ -901,10 +901,16 @@ I would certainly be interested, you know, in any accounts out there of apparent
 Glad to be back.
 
 [01:29:20] Art Bell:  
-And in fact, is that true? In other words, somebody might sort of, I don't know, stumble into this seemingly, you know, this strange invisibility thing, and sort of dismiss it and not even think about the missing time and understand that they have been abducted.
+And in fact, is that true? In other words, somebody might sort of, I don't know, stumble into this seemingly-
+
+[01:29:30] Budd Hopkins:  
+Well-
+
+[01:29:31] Art Bell:  
+You know, this strange invisibility thing, and sort of dismiss it and not even think about the missing time and understand that they have been abducted.
 
 [01:29:40] Budd Hopkins:  
-Well, aren't my actual feelings are that the cases that we have heard about that get reported? Of course, you got a huge number of reports as you described having to do with the sexual issue, but the reports that we get over the years, I think is are really just a tiny tip of the iceberg. What actually goes on, people have an incredible ability to somehow explain away absolutely bizarre experiences that they've had. They may not remember fully the details of the event. They may remember perhaps the beginning of something or the end of it, but they don't remember what happened. And therefore, I think that what we hear about is only a tiny percentage. I want to give you one example too of this invisibility issue.
+Well, Art, my actual feelings are that the cases that we have heard about that get reported? Of course, you got a huge number of reports as you described having to do with the sexual issue, but the reports that we get over the years, I think is are really just a tiny tip of the iceberg. What actually goes on, people have an incredible ability to somehow explain away absolutely bizarre experiences that they've had. They may not remember fully the details of the event. They may remember perhaps the beginning of something or the end of it, but they don't remember what happened. And therefore, I think that what we hear about is only a tiny percentage. I want to give you one example too of this invisibility issue.
 
 [01:30:35] Art Bell:  
 Please.

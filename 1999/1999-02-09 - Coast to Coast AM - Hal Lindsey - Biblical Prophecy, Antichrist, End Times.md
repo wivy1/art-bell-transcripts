@@ -1343,7 +1343,7 @@ It's my understanding that, and I'm no, my field is not economics.
 Nor mine,
 
 [01:33:01] Hal Lindsey:  
-Cliff Ford feels that. But we, in our studies, we saw that generally speaking, when a bank takes a deposit of $100, there's immediately an electronic message sent to the central banks, which then wires back the authority for them to loan $500 because for every $100 on deposit, they can loan 500.
+Cliff Ford's field is that. But we, in our studies, we saw that generally speaking, when a bank takes a deposit of $100, there's immediately an electronic message sent to the central banks, which then wires back the authority for them to loan $500 because for every $100 on deposit, they can loan 500.
 
 [01:33:29] Art Bell:  
 Right.
@@ -2929,8 +2929,8 @@ I don't know about that.
 [02:49:45] Caller 17 (Karen):  
 In preparation for Christ to be born and for John the Baptist to be born, there were certain things that were prepared, and I believe the Essenes were the ones who did this. Who's going to prepare the way for what's coming now? Do you have any idea?
 
-[02:50:04] Art Bell:  
-No?
+[02:50:02] Art Bell:  
+Hal?
 
 [02:50:04] Hal Lindsey:  
 I don't believe it was the Essenes personally. I believe the prophets prepared the way for him, but who's going to prepare the way for who now? For the Antichrist to come, or what?
@@ -3259,8 +3259,23 @@ Oh no, they sure have that. Yes. All right, East of the Rockies, you're on the a
 [03:09:45] Caller 21:  
 Good morning, Art. Good morning, Hal.
 
-[03:09:47] Art Bell:  
-Morning. My pleasure. Okay, you're a little hard to hear again, so yell at us.
+[03:09:48] Art Bell:  
+Hi.
+
+[03:09:48] Hal Lindsey:  
+Morning.
+
+[03:09:48] Caller 21:  
+My pleasure.
+
+[03:09:49] Art Bell:  
+Okay, you're a little hard to hear again, so-
+
+[03:09:50] Hal Lindsey:  
+Mm.
+
+[03:09:51] Art Bell:  
+Yell at us.
 
 [03:09:51] Caller 21:  
 Okay, is this better?

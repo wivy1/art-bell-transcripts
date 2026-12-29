@@ -605,7 +605,13 @@ For instance, a missile may be homing in on a plane or radar tracking it.
 Sure.
 
 [00:51:09] Charles Shults III:  
-And recently, the chaff has been made as fibers of carbon, for instance, or strings of metal tinsel. The carbon filaments that they have tried have turned out to have a secondary effect that became very useful, and that is that they will short out power wires and bring generators down.
+And recently, the chaff has been made as fibers of carbon, for instance, or strings of metal tinsel. The carbon filaments that they have tried have turned out to have a secondary effect that became very useful.
+
+[00:51:21] Art Bell:  
+Oh.
+
+[00:51:21] Charles Shults III:  
+And that is that they will short out power wires and bring generators down.
 
 [00:51:25] Art Bell:  
 Oh, that's right. And we did some of that in Iraq one, didn't we?

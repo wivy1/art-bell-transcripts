@@ -176,10 +176,10 @@ No,
 Apparently it will also go up steps.
 
 [00:40:08] Robert Steensen:  
-I believe it could probably do this.
+I believe it could probably do this, yes.
 
-[00:40:09] Art Bell:  
-Yes, it looks like the way it's arranged, the way Dean Kamen was speaking about how just walking is a controlled fall, and if you look at the design of the chair, it almost looks like it would go up steps.
+[00:40:10] Art Bell:  
+It looks like the way it's arranged, the way Dean Kamen was speaking about how just walking is a controlled fall, and if you look at the design of the chair, it almost looks like it would go up steps.
 
 [00:40:24] Robert Steensen:  
 That is true. The platform from the picture on the website, you notice that his feet are elevated about probably almost 2 feet off the ground.
@@ -506,10 +506,16 @@ I videotaped the convention.
 How did you get in? You probably can't tell me that either, huh?
 
 [00:58:07] Robert Steensen:  
-No, no. You. People wonder how I get into a secret convention, secret place.
+No, no.
 
-[00:58:14] Art Bell:  
-You're in there with a camera, which probably you weren't supposed to be.
+[00:58:08] Art Bell:  
+You- All right. A secret-
+
+[00:58:11] Robert Steensen:  
+People wonder how I get into places.
+
+[00:58:12] Art Bell:  
+A secret convention, secret place. You're in there with a camera, which probably you weren't supposed to be.
 
 [00:58:17] Robert Steensen:  
 No one will see the camera on me. I could stand in front of someone holding a camera, they'll never see me.
@@ -953,19 +959,19 @@ And so alien was about as far from my mind as could be.
 So then, how did your brain register?
 
 [01:30:43] Jonathan Reed:  
-My brain saw this shape, and when I came over the rise and stood within about 15 feet from this thing, I saw what looked like a vibrating body, approximately four to four and a half feet tall. It had a head, it had arms and legs. It was dark in color, the body, and it was vibrating, massively vibrating, like a paint shaker would vibrate a can of paint.
+My brain saw this shape, and when I came over the rise and stood within about 15 feet from this thing, I saw what looked like a vibrating body, approximately four to four and a half feet tall. It had a head, it had arms and legs. It was dark in color, the body, and it was vibrating, massively vibrating, like a paint shaker would vibrate a can of paint. So all I could see-
 
 [01:31:12] Art Bell:  
-So almost to a blur.
+Almost, almost to a blur then.
 
 [01:31:14] Jonathan Reed:  
-Then all I could see was this blur of this outline,
+All I could see was this blur of this outline,
 
 [01:31:17] Art Bell:  
-Yep,
+Yep, yep.
 
-[01:31:17] Jonathan Reed:  
-Yep, and the blur of my dog holding what looks like its left arm. But when I took a moment, and this all happened with 15 to 20 seconds in total time.
+[01:31:18] Jonathan Reed:  
+And the blur of my dog holding what looks like its left arm. But when I took a moment, and this all happened with 15 to 20 seconds in total time.
 
 [01:31:31] Art Bell:  
 I hear you.
@@ -2504,7 +2510,13 @@ Absolutely. I'd do it tomorrow.
 You would.
 
 [03:17:59] Daniel McEvoy:  
-For today. Today already almost dead.
+For today.
+
+[03:18:01] Art Bell:  
+Today.
+
+[03:18:01] Daniel McEvoy:  
+Already almost dead.
 
 [03:18:02] Art Bell:  
 I think that would be a good idea. I mean, there are in a case like this where everything is so dangerous and every everybody's so on edge. I think a signed notarized statement from you would help in the whole trail of evidence. Even though you can't name these people, you can tell your story on paper, sign it, notarize it, get it to somebody who'll put it up on a website.
@@ -2657,7 +2669,13 @@ All right. Take care. Thanks so much. All right. Hopefully we're doing the right
 I am.
 
 [03:25:18] Art Bell:  
-All right, good. And Jonathan, you still there? Hello, Doctor Reed.
+All right, good. And Jonathan, you still there?
+
+[03:25:21] Jonathan Reed:  
+Hello.
+
+[03:25:21] Art Bell:  
+Doctor Reed.
 
 [03:25:22] Jonathan Reed:  
 I got it.

@@ -248,13 +248,19 @@ Much better, yes.
 Okay, sorry about that. If you think about the ionosphere, it has basically one very primary function, and it serves as a filter. You're familiar with the radio spectrum. There's some very high energy just above what we see is or perceive as ultraviolet light, and when that gets through the ionosphere, that's for example what causes sunburns, and it can you know incinerate things that gets through at higher frequencies, and nastier stuff above that. The ionosphere exists primarily because of two things. Number one, that again we're bombarded by radiation from the sun, and secondarily we have this gigantic molten mass of iron spinning here that is our core of our planet, and it has poles that we refer to as the magnetic field. And the good folks at NOAA have been taking pictures of this molten mass with satellites for the last couple decades or so, and there has been a shift in the currents, and there are huge spots that are out of phase now, and the change is exponential. It was slow at first, and it's been increasing and becoming more rapid. And the prevailing theory is that our Earth's magnetic field is going to go through a flip flop, and that there's evidence that's happened before. There's core samples that have been taken in the eastern part of the state here of Oregon, where I live, and there's places, for example, our mass transit rail line.
 
 [00:33:58] Art Bell:  
-No, we know it's flipped
+No, we know it's flipped before.
 
 [00:33:59] Caller 6 (Patrick):  
-Through a tunnel. They have core samples from the tunnel that. Yeah,
+Cuts through a tunnel. They have core samples from the tunnel that -
 
-[00:34:03] Art Bell:  
-Yeah, we know it's flipped before, and right, will again.
+[00:34:02] Art Bell:  
+Yeah. Yeah, we know it's flipped before, and -
+
+[00:34:05] Caller 6 (Patrick):  
+Right.
+
+[00:34:05] Art Bell:  
+Will again.
 
 [00:34:06] Caller 6 (Patrick):  
 And there's a failsafe to the ionosphere when the magnetic field collapses and reaches its zero point, and the ionosphere fails to function, and that failsafe is the atmosphere. And what happens is the oceans heat up, and release large volumes of water vapor, which goes up into the atmosphere. Being heated, it rises as high as it can to its maximum specific gravity, and the Earth's surface cools.
@@ -353,10 +359,10 @@ However, I do feel he kind of glossed over the detrimental environmental effects
 Think so?
 
 [00:38:16] David Kagan:  
-Yes, I. And also,
+Yes, I - and also regarding -
 
 [00:38:21] Art Bell:  
-There was that magic moment where we lost phone contact, and his primary and his backup number both didn't work. I thought he sounded a little chagrined when he came back from that and said, "Well, lots and lots of safeguards, Art? That's what we need."
+You know, there was that magic moment where we lost phone contact, and his primary and his backup number both didn't work. I thought he sounded a little chagrined when he came back from that and said, "Well, lots and lots of safeguards, Art? That's what we need."
 
 [00:38:33] David Kagan:  
 Exactly, and the I was pretty flabbergasted that he did leave the air for that period of time. And well, you never know. Maybe someday we'll find out the rest of that story.
@@ -571,7 +577,7 @@ All right.
 That's sort of how I got involved with Guy a couple of years ago,
 
 [00:52:32] Art Bell:  
-Sort of how his website, you mean, or what?
+Sort of how? His websites, you mean, or what?
 
 [00:52:36] Joseph A. Resnick:  
 Actually, yeah, it was recommended that I take a look at Guy's website and that I have a conversation with Guy, and that led to realization of synergies and interests from people with whom I'm associated. So Guy and I have become friends in the interim, and we enjoy a personal and professional working relationship and knowledge of the sciences in which we're concerned, and we're having some fun along the way. This is part of the fun, by the way.
@@ -1437,8 +1443,11 @@ Huh? I bet one in a hundred got that.
 [01:38:38] Joseph A. Resnick:  
 Guy, I think that's on our website.
 
-[01:38:41] Guy Cramer:  
-It is linked. I think that's on our website.
+[01:38:41] Art Bell:  
+It is linked?
+
+[01:38:42] Guy Cramer:  
+I think that's on our website.
 
 [01:38:43] Joseph A. Resnick:  
 That's on the website. Viewzone dot com HAARP exec dot html. That gives you all the frequency ranges. And anybody that knows about physiology, you can make your own determinations with regard to impact.
@@ -1557,8 +1566,8 @@ Ah, what about commercial airliners? Are they flying at an altitude where commer
 [01:45:06] Guy Cramer:  
 No, no, no. We're talking about altitudes of 150 kilometers.
 
-[01:45:16] Art Bell:  
-Did HAARP come into use after 9/11?
+[01:45:12] Art Bell:  
+Mm-hmm. Did HAARP come into use after 9/11?
 
 [01:45:22] Guy Cramer:  
 Ah, there looks to be possible evidence that it may have been used a week after 9/11. Now, everyone in the shortwave community knows that HAARP was actually activated immediately after 9/11. Now, this would have been probably a defense, DEFCON type situation where they didn't know who was attacking the states. It may have been that missile defense side that they would have started up to be prepared.
@@ -2308,7 +2317,7 @@ Observation tool.
 Yeah, huh.
 
 [02:21:55] Joseph A. Resnick:  
-Let's qualify that.
+Let's qualify that. Thank you.
 
 [02:21:56] Art Bell:  
 East of the Rockies, you're on the air with Guy Cramer and Dr. Joseph Resnick. Hello,
@@ -2590,7 +2599,7 @@ All right, maybe the answer will help you out, gentlemen.
 Guy,
 
 [02:31:41] Guy Cramer:  
-Fractal camouflage feedback.
+Fractal camouflage. Feedback loop.
 
 [02:31:44] Art Bell:  
 Fractal camouflage feedback.
@@ -2809,7 +2818,13 @@ There's an no-fly zone.
 Yes, and if a plane we're speculating, if a plane did go through it, what the actual physical effect upon the airplane would be? And I thought the term "fry" under these conditions might not be all that far from what would happen. You have a disagreement, you two, on this. You don't like the word "fry," Doctor.
 
 [02:45:29] Guy Cramer:  
-Well, I wouldn't even if I agreed with Doctor Resnick, I wouldn't attempt it myself.
+Well, I wouldn't - even if I -
+
+[02:45:31] Joseph A. Resnick:  
+"Fry" is a little bit extreme, Art.
+
+[02:45:32] Guy Cramer:  
+Agreed with Doctor Resnick, I wouldn't attempt it myself.
 
 [02:45:35] Art Bell:  
 So you think "fry" is? Well, sounds harsh.
@@ -2896,7 +2911,7 @@ The same analogy could be drawn with regard to medicine in terms of
 Oh yes.
 
 [02:49:13] Joseph A. Resnick:  
-Splicing, etc.
+Gene splicing, etc.
 
 [02:49:14] Art Bell:  
 You betcha. You betcha.

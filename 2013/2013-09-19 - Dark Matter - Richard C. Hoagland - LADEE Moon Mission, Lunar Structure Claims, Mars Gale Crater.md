@@ -405,7 +405,13 @@ Yes, I even see a scratch on there, like it was some sort of-
 This- well, that's probably a hair in the enlarger when NASA did this picture. This was scanned from a NASA print. I got an early generation print. I got from the National Space Science Data Center at Goddard Space Flight Center outside Washington D.C. years and years and years ago. In fact, I probably got it before you and I even first met.
 
 [00:24:05] Art Bell:  
-All right, but here is the thing, Richard. Please don't explain the definition of a dome to me again. I understand that. I guess what I am really asking is, come on, dome. If it's a dome, and I acknowledge it looks like one with a hole in it, but if it's a dome, that means a we put it there, or the Russians put it there, or the extraterrestrials put it there. Or what? It's got. Or what?
+All right, but here is the thing, Richard. Please don't explain the definition of a dome to me again. I understand that. I guess what I am really asking is, come on, dome. If it's a dome, and I acknowledge it looks like one with a hole in it, but if it's a dome, that means a we put it there, or the Russians put it there, or the extraterrestrials put it there.
+
+[00:24:30] Richard C. Hoagland:  
+Or-
+
+[00:24:30] Art Bell:  
+Or what? It's got- Or what?
 
 [00:24:32] Richard C. Hoagland:  
 We put it there a long, long, long, long time ago.
@@ -999,7 +1005,13 @@ Okay. I really don't see that, Richard. I'm sorry.
 Oh, you don't see the comparison? That's interesting.
 
 [00:52:14] Art Bell:  
-No, I don't. I in look in shot three. I clearly see a wood fence in some disrepair, but a wood fence.
+No, I don't. I in look in shot three.
+
+[00:52:19] Richard C. Hoagland:  
+Mm-hmm.
+
+[00:52:19] Art Bell:  
+I clearly see a wood fence in some disrepair, but a wood fence.
 
 [00:52:23] Richard C. Hoagland:  
 Okay. Now the source material for number three, the black and white shot, is a frame from a movie that NASA put out called "Pinpoint for Science." Back in those days, remember this is the day when I was with Cronkite and we were all over NASA, like you know, rug on the floor.
@@ -3128,6 +3140,9 @@ Okay, so why didn't they give it artificial gravity as well?
 [02:53:59] Richard C. Hoagland:  
 Because maybe on a scale like that you can't. Maybe you can do it in pockets, in local regions, and that's where the domes are. In other words, there's so much about this that we don't know because we don't have the physics. Because the physics we're currently using, and I got a whole bunch of graphs on our site tonight about the physics that we're not going to obviously get to. So I guess we'll have to do that the next time. But I've been able to prove using actual field measurements with our torsion field technology that the kinds of physics that would be used to terraform and modify the solar system is actually measurable with current techniques, and I've been using them for 10 years since the Venus transit back in 2004. That's what those other three diagrams are on the bottom of our image page here, so yeah, they could have maybe terraformed the moon, but we don't know whether there are limitations to where it's easier and more efficient and has a much longer life to do it in a way that it will last thousands or maybe even millions of years. In which case, you build yourself artificial environments. I mean, what? What's the biggest thing about the moon that makes it a cool, cool place to hang out?
 
+[02:55:18] Art Bell:  
+Who are you asking?
+
 [02:55:19] Richard C. Hoagland:  
 A view of the Earth. And if you want a view of the Earth, you need lots and lots and lots of windows, I.e., a glass dome. Can you imagine living in Sinus Medii and looking up every night and seeing the clouds swirling and the planet twirling around and it's four times the size of a full moon and it goes through phases and you get eclipses and rainbows and stunning visual drama?
 
@@ -3218,7 +3233,7 @@ I have to agree that you know I don't know whether the minds were affected in so
 No, for that caller, if he wants to do the Google is your friend. Google Ed Mitchell's seminal work on this problem called the Way of the Explorer. The Way of the Explorer. I don't remember which page, but he actually describes in print, Art, in his own words in his own copywritten book the problem of finding out why he couldn't remember the emotions and connect with them, and how it first hit him, and how disturbing it was, and how he got bothered more and more and more, and what he tried to do about it and solve it and figure it out. So it's not just you and me anecdotally telling a tale. He's put it in print himself because he's probably the most heroic and courageous of the guys to admit up front something the others have gone through and they haven't wanted to admit it in public.
 
 [03:05:35] Art Bell:  
-There are very few things that stop me cold, and that was one of them. To hear that, I it's like I had no idea what to say.
+There are very few things that stop me cold, and that was one of them. To hear that, I it's like I had no idea what to say next.
 
 [03:05:44] Richard C. Hoagland:  
 It's incontrovertible that something weird's going on. The question is, what? It ain't
