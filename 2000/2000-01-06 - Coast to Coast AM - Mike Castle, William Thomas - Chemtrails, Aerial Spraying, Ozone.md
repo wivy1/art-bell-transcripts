@@ -29,7 +29,7 @@ Well, I think it's something of a different flavor. Yeah, it's two plus two, Art
 Uh-huh.
 
 [00:06:20] Mike Castle:  
-But he uses some of the expertise that from the very beginning, and listening to William Thomas and what he was saying about some of the compounds that he found on the retrieved samples, that's what piqued my interest. And all those two the bacterial side of it, and he did in fact make some. He did release some information when I would listen to him about the type of bacterial strain it was, and then secondly, iron compounds. That's what really struck my interest because that's a very odd combination.
+But he uses some of the expertise that from the very beginning, and listening to William Thomas and what he was saying about some of the components that he found on the retrieved samples, that's what piqued my interest. And all those two the bacterial side of it, and he did in fact make some. He did release some information when I would listen to him about the type of bacterial strain it was, and then secondly, iron compounds. That's what really struck my interest because that's a very odd combination.
 
 [00:06:58] Art Bell:  
 Well, what do you think of as we before we move into the great details of this? Do you agree that contrails are not what they once were, or at least many of them are different than they ever have been?
@@ -434,7 +434,7 @@ It kills everything.
 You know, putting hydrogen peroxide on a cut. Well, that's something we used to do a long time ago, and it would bubble up and kill all the bacteria. That's right. But there's some interaction when it passes through the ultraviolet light. There's a very bright ultraviolet light in there, and then it has some action on the water molecule itself. It's all Greek to me, Mike. I'm not a chemist, but it's a cleansing process, and I guess that's kind of what we're talking about. What might be occurring above our heads, or what they might be trying to do, but you sound suspicious of the viability of doing it the way they're doing it with apparently what they're doing it with. And so again, I want to appeal to the audience. What we really need, I think, is a jet. We need somebody to volunteer a Learjet to go up and get actual samples of this stuff, whatever it is, clean samples. Bring it down and analyze it. I'm not sure what we do after that, but at least it's a step in the right direction. It would make a big difference, wouldn't it, Mike?
 
 [00:45:44] Mike Castle:  
-Absolutely, and we can make a an intelligent determination once we found out exactly all the components of what's there. Maybe the things that we had been thrown up on the wall and postulated, deceiving about this. Maybe that's just a piece of it. But I think that if we could do that, and, Art, if I can say, I'll comment. I've listened to you for a couple of years now, and I think, and my hat's off to you, your guest last night, Wayne Green. I really loved that. That was really cool.
+Absolutely, and we can make a an intelligent determination once we found out exactly all the components of what's there. Maybe the things that we had been thrown up on the wall and postulated this evening about this. Maybe that's just a piece of it. But I think that if we could do that, and, Art, if I can say, I'll comment. I've listened to you for a couple of years now, and I think, and my hat's off to you, your guest last night, Wayne Green. I really loved that. That was really cool.
 
 [00:46:19] Art Bell:  
 He's great. Wayne's great.

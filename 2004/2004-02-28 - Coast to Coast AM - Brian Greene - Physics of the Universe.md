@@ -51,10 +51,10 @@ Aliens?
 Uh-huh.
 
 [00:25:49] Art Bell:  
-I'll bear that in mind should I run into one that they like strawberry ice cream. It's funny. Actually, this whole thing with Edgar is is. I had a chance, you know, with hours of talk radio, this open forum kind of thing that we have. We have not just soundbite opportunities, but you can take somebody like Edgar who's been to the moon, and you can really talk. And one of the strangest things that he said in the hours of interviewing and actually debating that he was in. And one of the most interesting things was that he had a funny, funny kind of psychological place that he was in when he was on the moon. And he remembers so little of his emotional thinking and whether he thought about what he was seeing and doing. It was kind of a strange moment for him on the moon. Well, of course, it'd be strange on the moon, but he didn't remember too much of the intense emotions that you would expect. It was really odd. Wildcard line, you're on the air.
+I'll bear that in mind should I run into one that they like strawberry ice cream. It's funny. Actually, this whole thing with Edgar is is. I had a chance, you know, with hours of talk radio, this open forum kind of thing that we have. We have not just soundbite opportunities, but you can take somebody like Edgar who's been to the moon, and you can really talk. And one of the strangest things that he said in the hours of interviewing and actually debating that he was in. And one of the most interesting things was that he had a funny, funny kind of psychological place that he was in when he was on the moon. And he remembers so little of his emotional thinking and whether he thought about what he was seeing and doing. It was kind of a strange moment for him on the moon. Well, of course, it'd be strange on the moon, but he didn't remember too much of the intense emotions that you would expect. It was really odd. Wildcard line, you're on the air. Hi. Hello.
 
-[00:26:48] Caller 2 (Larry):  
-Hi. Hello. Hello.
+[00:26:49] Caller 2 (Larry):  
+Hello.
 
 [00:26:50] Art Bell:  
 Yes, sir.

@@ -56,7 +56,7 @@ Yes, sir. This is John. I'm calling from Cape Coral, Florida.
 Ah, welcome.
 
 [00:25:04] Caller 2 (John):  
-I just want to say, you know, yourself, Art Bell, and George Noory, you guys do an outstanding job. I'm going to tell you, but getting back to the weapon issue in Louisiana, there where the ferries were going in and taking weapons from people's homes and this and that.
+I just want to say, you know, yourself, Art Bell, and George Noory, you guys do an outstanding job. I'm going to tell you, but getting back to the weapon issue in Louisiana, there where the authorities were going in and taking weapons from people's homes and this and that.
 
 [00:25:20] Art Bell:  
 Yes.

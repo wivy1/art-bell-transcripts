@@ -237,7 +237,7 @@ Hello, is that me?
 That's you.
 
 [00:26:07] Caller 4:  
-Yes, hello. It is again, surreal to talk to you. I wanted to talk about ball lightning and whether or not you know if anybody is doing any research in terms of a DNA connection to ball lightning.
+Yes, hello. It is again a thrill to talk to you. I wanted to talk about ball lightning and whether or not you know if anybody is doing any research in terms of a DNA connection to ball lightning.
 
 [00:26:20] Art Bell:  
 What do you mean DNA?

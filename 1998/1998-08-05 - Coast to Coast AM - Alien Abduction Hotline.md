@@ -766,13 +766,25 @@ Hi. This is Beatron.
 Hello. Well, whoever it was, you hung yourself up. Sorry about that. East of the Rockies, you're on the air.
 
 [01:07:25] Caller 7:  
-Yeah. Hi. Hi. I'm a 16-year-old abductee. I'm from Shadow Lake, Ontario, Canada. I was on last night, and I've got a story to tell.
+Yeah. Hi.
+
+[01:07:26] Art Bell:  
+Hi.
+
+[01:07:27] Caller 7:  
+I'm a 16-year-old abductee. I'm from Shadow Lake, Ontario, Canada. I was on last night, and I've got a story to tell.
 
 [01:07:39] Art Bell:  
 Tell it.
 
 [01:07:39] Caller 7:  
-Basically, I was abducted. I'd say probably eight or nine months ago, and I've been kind of afraid to talk about it because I took a survey on the internet because I had these really weird images in my head. So I took it, and they said there's a good probability that I've been abducted, and I don't know. Just I've seen things in my room. Basically, there was one night I was up late working, and I see these balls of light out outside my room and I live in a two-story house, right?
+Basically, I was abducted. I'd say probably eight or nine months ago,
+
+[01:07:46] Art Bell:  
+Yes.
+
+[01:07:46] Caller 7:  
+And I've been kind of afraid to talk about it because I took a survey on the internet because I had these really weird images in my head. So I took it, and they said there's a good probability that I've been abducted, and I don't know. Just I've seen things in my room. Basically, there was one night I was up late working, and I see these balls of light out outside my room and I live in a two-story house, right?
 
 [01:08:18] Art Bell:  
 No drugs, right?
@@ -955,7 +967,19 @@ And that's simply it.
 That's somewhat subjective. In other words, after the intervention, or can you tell us what form the intervention will take and how that will change us?
 
 [01:28:23] Caller 8 (David):  
-Well, I am intervening at this very moment. I don't possess vocal capabilities. So I am using this person, David, in Stockton, California, at this moment. And David has no idea what's going on. He will not remember any of this. David's eyes are closed. He is lying on the couch in his living room. Last thing he knows is he was watching the news on television. And when I leave him, he may sleep. He may wake up. He may do whatever his body tells him. Right now, but he's not going to remember it. I'll have no recollection whatsoever. And I know that even if he were to be hypnotized at some point in his future,
+Well, I am intervening at this very moment. I don't possess vocal capabilities. So I am using this person, David, in Stockton, California, at this moment.
+
+[01:28:39] Art Bell:  
+And David has no idea what's going on. He will not remember any of this.
+
+[01:28:44] Caller 8 (David):  
+David's eyes are closed. He is lying on the couch in his living room. Last thing he knows is he was watching the news on television. And when I leave him, he may sleep. He may wake up. He may do whatever his body tells him. Right now I am in control.
+
+[01:29:04] Art Bell:  
+But he's not going to remember it.
+
+[01:29:06] Caller 8 (David):  
+He'll have no recollection whatsoever. And I know that even if he were to be hypnotized at some point in his future,
 
 [01:29:18] Art Bell:  
 Yes,

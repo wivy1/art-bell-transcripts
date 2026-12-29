@@ -128,7 +128,13 @@ Yeah, I guess that's the point I'm trying to make. Is they collect large amounts
 Wow.
 
 [00:20:37] David Ruppe:  
-And then you know their computers pick out the documents that they want based upon these you know code words that they or keywords that they punch in, and then you know after that they decide okay do we want to use this? Okay, you know should we remove this guy's name or not? That sort of thing.
+And then you know their computers pick out the documents that they want based upon these you know code words that they or keywords that they punch in, and then you know after that they decide okay do we want to use this? Okay, you know should we remove this guy's name or not?
+
+[00:20:55] Art Bell:  
+Mm-hmm.
+
+[00:20:55] David Ruppe:  
+That sort of thing.
 
 [00:20:56] Art Bell:  
 All right. Well, what about keyword Airbus?
@@ -892,19 +898,43 @@ The King James translators, for example, were using the Masoretic text, and
 They were using a Masoretic text,
 
 [01:45:56] Grant Jeffrey:  
-Right? It was medieval, and they believed that this was the inspired word of God, and they translated it to the best of their ability into King James, and they
+Right? It was medieval, and they believed that this was the inspired word of God, and they translated it to the best of their ability into King James.
 
-[01:46:04] Michael Heiser:  
-Were right. They were right because meaning is preserved. They were not looking for a code. Of course, they weren't looking for code. All right. Well, see, but you're dichotomizing the two.
+[01:46:03] Michael Heiser:  
+And they were right. They were right because meaning is preserved. They were not looking for a code.
+
+[01:46:09] Grant Jeffrey:  
+Of course they weren't looking for a code.
+
+[01:46:10] Michael Heiser:  
+All right. Well, see, but you're dichotomizing the two.
 
 [01:46:14] Grant Jeffrey:  
-Well, I'm just saying that of course they believe. Let's say the Dead Sea Scrolls had never been found, Michael. Then we would have the Bible we have.
+Well, I'm just saying that-
 
-[01:46:22] Michael Heiser:  
+[01:46:14] Michael Heiser:  
+Of course they believed it was the word of God.
+
+[01:46:15] Grant Jeffrey:  
+Let's say the Dead Sea Scrolls had never been found, Michael.
+
+[01:46:20] Michael Heiser:  
+Then we would have the Bible we have.
+
+[01:46:22] Grant Jeffrey:  
 Right. We have the Bible we have.
 
-[01:46:24] Grant Jeffrey:  
-Okay, and we would have a Bible, but your argument the Dead Sea Scrolls code. Your argument Dead Sea Scrolls, wherever they vary from the Masoretic text, is in fact, you know, correct and the accurate, and then the Masoretic text is wrong.
+[01:46:24] Michael Heiser:  
+Okay, and we would have a Bible.
+
+[01:46:25] Grant Jeffrey:  
+But your argument is the Dead Sea Scrolls-
+
+[01:46:26] Michael Heiser:  
+We'd have a Bible with a medieval rabbinic code.
+
+[01:46:29] Grant Jeffrey:  
+Your argument is the Dead Sea Scrolls, wherever they vary from the Masoretic text, is in fact, you know, correct and the accurate, and then the Masoretic text is wrong.
 
 [01:46:41] Michael Heiser:  
 No, no. Both texts are Masoretic. Okay, this is why when you read in books, and this is true, people aren't hoodwinking us when they say the Great Isaiah Scroll agreed 98% of the time with the medieval Masoretic text.
@@ -3256,7 +3286,13 @@ Right. Even to our current time, right?
 Mm-hmm. That's oh, even more to figure out to think about.
 
 [04:49:16] Art Bell:  
-Yeah, there would already be time travelers. Mm-hmm. So we only now have to decide what are the rules for the time travelers. Can they mess around with events, or are they just forced by the nature of time travel to observe events, essentially being invisible in any time other than their own?
+Yeah, there would already be time travelers.
+
+[04:49:18] Caller 25:  
+Mm-hmm.
+
+[04:49:19] Art Bell:  
+So we only now have to decide what are the rules for the time travelers. Can they mess around with events, or are they just forced by the nature of time travel to observe events, essentially being invisible in any time other than their own?
 
 [04:49:36] Caller 25:  
 Yeah, because if they were happen to do something in a past time, would they eliminate themselves in the future?

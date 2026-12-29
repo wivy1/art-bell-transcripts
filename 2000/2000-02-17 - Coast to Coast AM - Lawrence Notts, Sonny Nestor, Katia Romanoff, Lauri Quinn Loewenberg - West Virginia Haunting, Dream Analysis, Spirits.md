@@ -284,10 +284,10 @@ So I left the house, and a couple days later I went. What the heck did I do with
 You do what you believe.
 
 [00:12:04] Sonny Nestor:  
-Yeah, you can't. I
+Yeah, you can't.
 
 [00:12:05] Art Bell:  
-Have no problem with that. So you you got you armed yourself.
+I have no problem with that. So you you got you armed yourself.
 
 [00:12:08] Sonny Nestor:  
 I armed myself. I went back, got my hat. That was the first experience that that I figured out later that that had to do something because they can play mind games, and I found that out.
@@ -509,10 +509,16 @@ The last one. So then, even before that, you said was it your fiance?
 Yeah, it messed with her.
 
 [00:25:20] Art Bell:  
-This gal was living with in the house with you as your
+This gal was living with in the house with you as your-
 
 [00:25:24] Lawrence Notts:  
-House. She was she was living here beside me, and she was over here a lot of the time, but that thing messed with her. She moved out.
+Well, she was she was living here beside me, and she was over here a lot of the time, but-
+
+[00:25:30] Art Bell:  
+Right.
+
+[00:25:30] Lawrence Notts:  
+That thing messed with her. She moved out.
 
 [00:25:35] Art Bell:  
 What did she say to you? I mean, with her, was it the same thing? I mean, was it rocking her bed? What?
@@ -1190,10 +1196,10 @@ Did you hear last night's show?
 Yes, I heard parts of it.
 
 [01:08:18] Art Bell:  
-Oh, okay. All right. The
+Oh, oh, okay. All right.
 
 [01:08:20] Katia Romanoff:  
-Word "dead spirit" are are almost an oxymoron because spirit is immortal.
+The word "dead spirit" are are almost an oxymoron because spirit is immortal.
 
 [01:08:26] Art Bell:  
 To my guest last night, these things would have been, demons.
@@ -1691,13 +1697,25 @@ How comfortable could she have been doing that, personally? In other words, cert
 Right. Perhaps she felt she had an ego complex that she felt she really was forming this rising star religion. And she thought, well, maybe, maybe if I help form these doctrines, that's the way it's really going to be. In her fear of her own ego,
 
 [01:45:59] Art Bell:  
-As as it is written, so it shall be done. Yeah, that's a
+As as it is written, so it shall be done.
+
+[01:46:02] Katia Romanoff:  
+Yeah.
+
+[01:46:03] Art Bell:  
+That kind of thing, huh?
 
 [01:46:03] Katia Romanoff:  
-Complex.
+Goddess complex.
 
 [01:46:05] Art Bell:  
-I see. I see. I see. Yeah, that could be. So what you're really, but the all important point is you're saying reincarnation was once viewed as real as any part of the Bible.
+I see.
+
+[01:46:05] Katia Romanoff:  
+Right.
+
+[01:46:06] Art Bell:  
+I see. I see. Yeah, that could be. So what you're really, but the all important point is you're saying reincarnation was once viewed as real as any part of the Bible.
 
 [01:46:18] Katia Romanoff:  
 Oh, yes, all great religions, the major religions on the planet, believe in reincarnation or transmigration of souls. Transmigration. The Hasidic Jews, the Kabbalah and Jewish mysticism teaches reincarnation, as well as early Christianity, and of course Hinduism and Buddhism. Very strong tenets there.
@@ -3278,10 +3296,10 @@ Okay. Okay. That's why, because I was at nine o'clock Pacific time. I was on the
 Yeah, it's not on that. Although it may be, I don't know. I can only read you what in fact is reported in Space Science News for February 18th.
 
 [03:16:47] Caller 11:  
-Right, because that obviously, when that thing occurred, that X-ray flux, which is obviously the first, you know, thing the
+Right, because that obviously, when that thing occurred, that X-ray flux, which is obviously the first, you know, thing to hit-
 
 [03:16:54] Art Bell:  
-First blast, yeah,
+The first blast, yeah.
 
 [03:16:55] Caller 11:  
 Yeah, that thing must have just jumped. You know, you do you remember when the you had that article you were discussing about in May when the solar wind went to minus like 98%? It dropped.

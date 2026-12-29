@@ -1681,7 +1681,7 @@ Well, he has some advantages. Clearly, first off, I think that in fact the timef
 Right.
 
 [01:53:46] Ralph Merkle:  
-Someone went to the trouble of reversing the injuries of restoring you to good health. Again, presumably Alcor, because that's Alcor's stated purpose. So when you wake up, you are automatically restricting the kind of world into which you are waking up, into a world where someone preserved you, someone carried you off to restore you to good health. So there's some boundaries on this process that provide at least some grounds for believing that you'll wake up under pretty good circumstances. And of course, that's something that one says. Well, you know, that's sort of the downside. The upside is you wake up. It is in fact, you know, some number of decades, perhaps a century, and society exists, people exist, things are rolling along, things are doing pretty good,
+Someone went to the trouble of reversing the injuries of restoring you to good health. Again, presumably Alcor, because that's Alcor's stated purpose. So when you wake up, you are automatically restricting the kind of world into which you are waking up, into a world where someone preserved you, someone cared enough to restore you to good health. So there's some boundaries on this process that provide at least some grounds for believing that you'll wake up under pretty good circumstances. And of course, that's something that one says. Well, you know, that's sort of the downside. The upside is you wake up. It is in fact, you know, some number of decades, perhaps a century, and society exists, people exist, things are rolling along, things are doing pretty good,
 
 [01:54:45] Art Bell:  
 And you're back in the game,

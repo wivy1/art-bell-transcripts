@@ -2455,7 +2455,19 @@ Since the early '90s. Art, there are many Roswells.
 Thank you.
 
 [03:07:55] Caller 18 (Dan):  
-I gotta tell you, you were talking about stories, but I if I could just tell you this real quick. I don't know. I know I'll try to be quick, but I was staying with this girl, and her ex boyfriend was hopping trains out west, and he got killed, and we had went swimming, and came home that night and went to bed about I don't know about 9 o'clock, and I was laying in bed and my girlfriend was laying with her back to me, and all of a sudden I just got frozen. I could not move. I got scared. I got, I was just panicky, and I looked at her and I was yelling her name, and she didn't hear me, and then it kind of stopped for a second, and then I thought okay what's going on, and then all of a sudden I got frozen again, and I just fought it. I fought it, and I jumped out of bed, and I went into like a karate stance, you know, because I was just panicky. And I looked right at the bedroom door. Was an apparition of a young man, in white, completely white. And he was just staring at me, and I could tell he didn't like me. And
+I gotta tell you, you were talking about stories, but I if I could just tell you this real quick. I don't know. I know I'll try to be quick, but I was staying with this girl, and her ex boyfriend was hopping trains out west, and he got killed, and we had went swimming, and came home that night and went to bed about I don't know about 9 o'clock, and I was laying in bed and my girlfriend was laying with her back to me, and all of a sudden I just got frozen. I could not move. I got scared. I got, I was just panicky, and I looked at her and I was yelling her name, and she didn't hear me, and then it kind of stopped for a second, and then I thought okay what's going on, and then all of a sudden I got frozen again, and I just fought it. I fought it, and I jumped out of bed, and I went into like a karate stance, you know, because I was-
+
+[03:09:03] Art Bell:  
+Hmm.
+
+[03:09:03] Caller 18 (Dan):  
+Just panicky. And I looked right at the bedroom door. Was an apparition of a young man, in white, completely white. And he was just staring at me, and I could tell he didn't like me.
+
+[03:09:23] Art Bell:  
+Hmm.
+
+[03:09:23] Caller 18 (Dan):  
+And-
 
 [03:09:24] Art Bell:  
 Well, I mean, this was your girlfriend's ex boyfriend, right?

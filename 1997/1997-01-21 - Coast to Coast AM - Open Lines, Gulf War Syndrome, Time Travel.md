@@ -2126,10 +2126,10 @@ You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rocki
 Art Bell is taking calls on the wildcard line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [01:21:17] Art Bell:  
-Good morning, everybody. Great to be here. If you would like to join us, you know the numbers. If you're outside the U.S. of A., get hold of the AT&T USA Direct operator, and have her dial 800-893-0903. We're open lines tonight. Tomorrow night, 73 Magazine, Wayne Green, and he is an absolutely fascinating guy, ham radio operator, but so much more. He looks into cold fusion. He looks into things that, as a matter of fact, even UFOs. Tomorrow night, Wayne Green. All right, back to it we go. Open lines. Anything you guys want to talk about? First-time caller line. You're on the air.
+Good morning, everybody. Great to be here. If you would like to join us, you know the numbers. If you're outside the U.S. of A., get hold of the AT&T USA Direct operator, and have her dial 800-893-0903. We're open lines tonight. Tomorrow night, 73 Magazine, Wayne Green, and he is an absolutely fascinating guy, ham radio operator, but so much more. He looks into cold fusion. He looks into things that, as a matter of fact, even UFOs. Tomorrow night, Wayne Green. All right, back to it we go. Open lines. Anything you guys want to talk about? First-time caller line. You're on the air. Hi.
 
 [01:22:04] Caller 29:  
-Hi. Hi. I had a question about the other photos of Hale-Bopp.
+Hi. I had a question about the other photos of Hale-Bopp.
 
 [01:22:09] Art Bell:  
 All right. Would you turn your radio off, please?
@@ -2222,10 +2222,10 @@ I thought Christopher Walken was the best evil angel I've ever seen.
 Yeah, it was. I thought it was pretty good myself. But yeah, finally he's gonna make his movie debut on Prophecy Part Two, and I thought if you could get him on there, I thought that'd be a pretty interesting show.
 
 [01:24:58] Art Bell:  
-All right, thank you very much. I have seen a few very good movies lately that I will tell you about. A couple that I want you to see. First-time caller line, you're on the air.
+All right, thank you very much. I have seen a few very good movies lately that I will tell you about. A couple that I want you to see. First-time caller line, you're on the air. Hi.
 
-[01:25:09] Caller 31 (Doug):  
-Hi. Hey, how you doing this morning?
+[01:25:10] Caller 31 (Doug):  
+Hey, how you doing this morning?
 
 [01:25:12] Art Bell:  
 Hey, I'm all right.

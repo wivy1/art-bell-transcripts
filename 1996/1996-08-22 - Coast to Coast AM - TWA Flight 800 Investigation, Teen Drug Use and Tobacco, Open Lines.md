@@ -1285,22 +1285,16 @@ I've watched some of these missiles going through the air. I've got some pretty 
 Well, yeah, we fire missiles,
 
 [01:46:19] Caller 18:  
-And I was just wondering if maybe accidentally this plane didn't get in the way of one of them
+And I was just wondering if maybe accidentally this plane didn't get in the way of one of them missiles.
 
 [01:46:26] Art Bell:  
-Missiles. I don't think so.
-
-[01:46:28] Caller 18:  
-I don't think there
-
-[01:46:28] Art Bell:  
-Was anything accidental about it?
+I don't think so. I don't think there was anything accidental about it.
 
 [01:46:30] Caller 18:  
-That's what I was going to say. You know,
+That's what I was going to say. You know, Japan-
 
 [01:46:31] Art Bell:  
-Japan. Because we'd know about that by now, sir. Thank you very much for the call, but sorry, that one's not washing with me. Not washing with me. We'd already know about that. The military takes rather careful control of its missiles, where they're fired, when they're fired. It has a rather a tight inventory control of those missiles. I don't rule it out as a possibility entirely, but I just about rule it out. No, I don't think it was our own military. We'd know about that by now, and you've got to know they investigated that heavily and quickly. And I just, I, I don't, I don't believe that. I think this is an act of intentional terrorism. That somebody intentionally brought down that aircraft, one way or the other. Wildcard line, you're on the air. Hello.
+Because we'd know about that by now, sir. Thank you very much for the call, but sorry, that one's not washing with me. Not washing with me. We'd already know about that. The military takes rather careful control of its missiles, where they're fired, when they're fired. It has a rather a tight inventory control of those missiles. I don't rule it out as a possibility entirely, but I just about rule it out. No, I don't think it was our own military. We'd know about that by now, and you've got to know they investigated that heavily and quickly. And I just, I, I don't, I don't believe that. I think this is an act of intentional terrorism. That somebody intentionally brought down that aircraft, one way or the other. Wildcard line, you're on the air. Hello.
 
 [01:47:31] Caller 19 (Charlie):  
 Charlie, liberal in California.

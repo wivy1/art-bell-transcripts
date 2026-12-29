@@ -2017,7 +2017,7 @@ Coating. Okay, that's fine. Okay, we these bases are on the moon and on Mars. If
 Sir. Sir, my website is absolutely full of the same kind of footage. The question, bottom line question, is Ed, these UFOs. Why is it not, he said, feasible to imagine or to know they are not ours, or they are ours.
 
 [02:19:32] Edward A. Dames:  
-Many auroras are ours. I mean, the Aurora program itself. You got something moving that fast, let's say, you know, Mach 15, Mach 20, diamond coated surfaces cover on them so it doesn't burn up. You can't communicate with it normally because it has a plasma around it. So that's out. So the point is, you can't put a man in there either because they can't take the G's. So it's a robot, pre-programmed and all of that. You have to get around. You have to go up further out into the future to have a technology where you can put people in a vehicle and not have them die from G forces.
+Many UFOs are ours. I mean, the Aurora program itself. You got something moving that fast, let's say, you know, Mach 15, Mach 20, diamond coated surfaces cover on them so it doesn't burn up. You can't communicate with it normally because it has a plasma around it. So that's out. So the point is, you can't put a man in there either because they can't take the G's. So it's a robot, pre-programmed and all of that. You have to get around. You have to go up further out into the future to have a technology where you can put people in a vehicle and not have them die from G forces.
 
 [02:20:06] Art Bell:  
 Turn to jelly.

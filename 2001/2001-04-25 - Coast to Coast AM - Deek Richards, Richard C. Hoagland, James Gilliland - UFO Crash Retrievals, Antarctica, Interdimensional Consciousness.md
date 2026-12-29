@@ -1025,10 +1025,16 @@ No.
 No fire.
 
 [00:38:51] Deek Richards:  
-There was no burn marks on it whatsoever. I mean, there was- there wasn't a scratch on this thing, except for the gash that was on the side where the tubes were coming out, and that's where some of the metal- okay.
+There was no burn marks on it whatsoever. I mean, there was- there wasn't a scratch on this thing, except for the gash that was on the side where the tubes were coming out.
+
+[00:39:00] Art Bell:  
+Mm-hmm.
+
+[00:39:01] Deek Richards:  
+And that's where some of the metal-
 
 [00:39:03] Art Bell:  
-So there must have been some debris then.
+Okay, so there must have been some debris then.
 
 [00:39:04] Deek Richards:  
 Yes, there was. Yes, yes, there was. About the last 80 to 50 yards or so, there was debris from the first or second tree. That's why I'm assuming that the gash happened because of the trees. Because if you know anything about fir trees, they're going to stand there.

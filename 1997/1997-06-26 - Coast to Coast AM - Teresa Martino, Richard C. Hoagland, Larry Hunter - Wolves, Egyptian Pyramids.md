@@ -2522,7 +2522,7 @@ Enough that they got caught, and they were told by their Egyptian equivalent of 
 Well, what I mean is, can you tell me anything? Have you received any descriptions of these items?
 
 [02:54:43] Larry Hunter:  
-No, other than I always ask the question: If it's forensic art, what would JPL be interested in it?
+No, other than I always ask the question: If it's pharaonic art, what would JPL be interested in it?
 
 [02:54:51] Art Bell:  
 Well, I'm sure that causes a twitch in Richard's eye when he hears it,

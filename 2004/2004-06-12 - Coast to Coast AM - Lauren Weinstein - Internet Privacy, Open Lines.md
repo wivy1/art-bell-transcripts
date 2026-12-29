@@ -97,7 +97,7 @@ First off, great bumper music. It answers the age-old question of what did Howar
 And I do. I take it with a great deal of salt, grains and grams. In fact, piles and piles of salt.
 
 [00:27:34] Caller 2 (Mathis):  
-Little salt lick.
+Big old salt lick.
 
 [00:27:35] Art Bell:  
 Yeah, it could be a whole salt lick.
@@ -815,7 +815,7 @@ Yeah. Interestingly enough, the most likely way for it to come crashing down is 
 Oh.
 
 [01:15:42] Lauren Weinstein:  
-In terms of the what's essentially a war that's starting to occur between these different large corporations and some government entities that are involved in all of this. The ISPs, for example, the Internet service providers, more and more are trying to control what their users do. And because of all these conflicts that are starting to occur, the probability is that the kind of meltdown we would see first would be fragmentation of the Internet, where it became harder and harder to do communications that weren't approved in one way or another, or to contact people outside your particular what they call walled gardens. Now there are technical issues too that are occurring. Some of these are being triggered by companies, for example, dot right?
+In terms of the what's essentially a war that's starting to occur between these different large corporations and some government entities that are involved in all of this. The ISPs, for example, the Internet service providers, more and more are trying to control what their users do. And because of all these conflicts that are starting to occur, the probability is that the kind of meltdown we would see first would be fragmentation of the Internet, where it became harder and harder to do communications that weren't approved in one way or another, or to contact people outside your particular what they call walled gardens. Now there are technical issues too that are occurring. Some of these are being triggered by companies, for example, .com, right?
 
 [01:16:31] Art Bell:  
 Right.

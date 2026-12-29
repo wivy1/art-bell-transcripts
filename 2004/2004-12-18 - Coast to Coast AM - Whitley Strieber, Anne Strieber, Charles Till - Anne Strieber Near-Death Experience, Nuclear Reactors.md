@@ -1427,7 +1427,7 @@ And my question is about the use of nuclear power with military vehicles, in par
 Yeah, interesting question.
 
 [02:07:56] Charles Till:  
-It is an interesting question, and again, my short answer is no. That's not anything that I've ever looked at, and I want to be tried to be a little bit careful about what I know and saying what I know and what I don't know.
+It is an interesting question, and again, my short answer is no. That's not anything that I've ever looked at, and I want to be - try to be a little bit careful about what I know and saying what I know and what I don't know.
 
 [02:08:11] Caller 3 (Greg):  
 Okay.

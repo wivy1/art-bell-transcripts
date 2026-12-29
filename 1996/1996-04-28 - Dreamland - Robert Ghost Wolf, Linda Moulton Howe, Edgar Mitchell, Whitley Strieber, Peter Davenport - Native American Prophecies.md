@@ -654,7 +654,13 @@ Well, it is and it's not. The Hopi referred to the emergence of the fifth world,
 Where in Illinois?
 
 [01:11:02] Robert Ghost Wolf:  
-In the mounds in Illinois. I would prefer to just put it that way before he gets inundated with people. There are also statues there that he found of these winged beings, you see, which are basically bringing us all to one understanding, and yes, we are being uplifted. And if this gentleman would like to get a hold of me, I would love to take him to New Mexico and show him the writings.
+In the mounds in Illinois. I would prefer to just put it that way.
+
+[01:11:05] Art Bell:  
+All right.
+
+[01:11:06] Robert Ghost Wolf:  
+Before he gets inundated with people. There are also statues there that he found of these winged beings, you see, which are basically bringing us all to one understanding, and yes, we are being uplifted. And if this gentleman would like to get a hold of me, I would love to take him to New Mexico and show him the writings.
 
 [01:11:26] Art Bell:  
 All right,

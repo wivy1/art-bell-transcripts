@@ -816,7 +816,7 @@ Right.
 Tell the story as best you know it.
 
 [00:47:46] Tish Owen:  
-There are so many different directions that that comes from, but basically, the legend is there was a woman whose name was Kate Batts, who was a neighbor of John Bell. John Bell being very wealthy and had you know a bazillion acres that he got in a land grant, I think. And there was either a they had a bad land deal between them, although there's no record of it. B they had an affair and he jilted her again. There's no record of it, or something else. And that she was a witch and she put a curse on him, and cursed not only John Bell, but members of his family forever and ever ad infinitum, ad nauseam. And John Bell did become sick, but you know you have to look at everything that there. I mean, cholera. If you stuck
+There are so many different directions that that comes from, but basically, the legend is there was a woman whose name was Kate Batts, who was a neighbor of John Bell. John Bell being very wealthy and had you know a bazillion acres that he got in a land grant, I think. And there was either a they had a bad land deal between them, although there's no record of it. B they had an affair and he jilted her again. There's no record of it, or something else. And that she was a witch and she put a curse on him, and cursed not only John Bell, but members of his family forever and ever ad infinitum, ad nauseam. And John Bell did become sick, but you know you have to look at everything that there. I mean, cholera. If you stuck yourself on a pin, you're gonna die.
 
 [00:48:36] Art Bell:  
 Now you're scaring me. I'm going to have to go. I'm going to have to go to the Greenleaf place and see if there's a relationship. I hope not.
@@ -873,10 +873,22 @@ Okay, so here's a question for you. That would indicate it was a very strong, wh
 Right.
 
 [00:53:19] Art Bell:  
-So I'm going to ask you. You've been a witch a long, long time. Are there? There are many, many, many witches with less potential power than you have. There must be others with, perhaps a lot more power. Would you think that would be true or not? Sure. Not.
+So I'm going to ask you. You've been a witch a long, long time. Are there? There are many, many, many witches with less potential power than you have. There must be others with, perhaps a lot more power. Would you think that would be true or not?
+
+[00:53:41] Tish Owen:  
+Sure.
+
+[00:53:41] Art Bell:  
+Not.
 
 [00:53:42] Tish Owen:  
-Absolutely. Absolutely. Absolutely. But I also think that whatever happened with the John Bell thing, there's been a lot of energy put into it, and it's an ongoing.
+Abso- absolutely.
+
+[00:53:43] Art Bell:  
+Yes?
+
+[00:53:44] Tish Owen:  
+Absolutely. But I also think that whatever happened with the John Bell thing, there's been a lot of energy put into it, and it's an ongoing.
 
 [00:53:53] Art Bell:  
 Oh yes.
@@ -2745,7 +2757,13 @@ Yeah. All right. Well, listen. It's been really my pleasure, Tish, having you on
 It's my pleasure too.
 
 [02:21:58] Art Bell:  
-What a wild night! Thank you very much, and we will do it again sometime.
+What a wild night! Thank you very much,
+
+[02:21:59] Tish Owen:  
+Had a- had a great time.
+
+[02:22:00] Art Bell:  
+and we will do it again sometime.
 
 [02:22:02] Tish Owen:  
 I want to say happy birthday to Susie Wright.

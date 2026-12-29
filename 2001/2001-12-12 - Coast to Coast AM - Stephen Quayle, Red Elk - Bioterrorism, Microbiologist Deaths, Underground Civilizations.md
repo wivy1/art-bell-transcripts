@@ -11,7 +11,7 @@ From the high desert in the Great American Southwest, I bid you all good evening
 Ah, good evening, Art.
 
 [00:03:16] Art Bell:  
-Good evening. All right. So, even I've been commenting on it. I see the stories. I'm sent the stories of these scientists who mysteriously, you know, overnight disappear or are found deader than doorknobs, and they're involved in exactly the stuff we're all worried about right now. What do you know? What do you think is going on? What has happened? Outline it.
+Good evening. All right. So, even I've been commenting on it. I see the stories. I'm sent the stories of these scientists who mysteriously, you know, overnight disappear or are found deader than doornails, and they're involved in exactly the stuff we're all worried about right now. What do you know? What do you think is going on? What has happened? Outline it.
 
 [00:03:42] Stephen Quayle:  
 Well, let me give you an outline. The last time you and I were talking on your show about five weeks ago. We were talking about the outbreak of Ebola in a certain part of Afghanistan, actually in Baluchistan, a province of Pakistan.

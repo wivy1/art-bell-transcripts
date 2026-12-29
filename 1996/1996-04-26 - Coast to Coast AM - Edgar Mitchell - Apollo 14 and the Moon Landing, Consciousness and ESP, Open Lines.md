@@ -2758,7 +2758,7 @@ We didn't have any of those encounters, as far as I know, including Buzz. But. b
 Did Buzz Aldrin did Buzz Aldrin tell you he saw UFOs?
 
 [03:36:20] Caller 34:  
-Yes, he did. He said there were most of the astronauts had had some experiences with disks, lights.
+Yes, he did. He said there were most of the astronauts had had some experiences with disks, lights, those kinds of experiences.
 
 [03:36:27] Edgar Mitchell:  
 I'm sorry, that is simply not true. That's just not true. I don't know where you're getting your information, but I'm sorry.

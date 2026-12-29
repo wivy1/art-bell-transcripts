@@ -41,10 +41,16 @@ Yeah,
 But it's not the animals suddenly turning against their owners. Cats are not going to be leaping on old ladies' faces or anything.
 
 [00:08:50] Loren Coleman:  
-No, I think people forget. I mean, I remember during the mid-'70s where there was quite a few different people looking at different animal attacks and relating them to actually the phases of the moon, and we have a big solar eclipse tomorrow, and you know, new moon. So maybe we'll have more animal attacks if you believe in that theory. But you know, these kinds of things have been happening for years and years and years. It's just that when they come in waves, and they do seem to clump, yes. And people think, well, my God, this is all new, and maybe that's not quite exactly what's going on. Mm-hmm.
+No, I think people forget. I mean, I remember during the mid-'70s where there was quite a few different people looking at different animal attacks and relating them to actually the phases of the moon, and we have a big solar eclipse tomorrow, and you know, new moon. So maybe we'll have more animal attacks if you believe in that theory. But you know, these kinds of things have been happening for years and years and years. It's just that when they come in waves, and they do seem to clump.
 
-[00:09:25] Art Bell:  
-You have researched for years and years and years, Bigfoot.
+[00:09:18] Art Bell:  
+Yes.
+
+[00:09:18] Loren Coleman:  
+And people think, well, my God, this is all new, and maybe that's not quite exactly what's going on.
+
+[00:09:24] Art Bell:  
+Mm-hmm. You have researched for years and years and years, Bigfoot.
 
 [00:09:30] Loren Coleman:  
 Yep.
@@ -203,13 +209,19 @@ Yep there have been, and unfortunately, last October on the 30th anniversary, th
 That's right.
 
 [00:19:36] Loren Coleman:  
-John Landis knew all about that. Well, a woman named Bobby Short, a great investigator in Southern California, went out and did an interview with John Chambers, and John Chambers, who had won an Academy Award for doing the makeup for Planet of the Apes, told her that he let that story go on for years because it was actually wonderful publicity within the Hollywood community for him to act like he was responsible.
+John Landis knew all about that. Well, a woman named Bobby Short, a great investigator in Southern California, went out and did an interview with John Chambers, and John Chambers, who had won an Academy Award for doing the makeup for Planet of the Apes, told her that he let that story go on for years because it was actually wonderful publicity within the Hollywood community for him to act
+
+[00:20:01] Art Bell:  
+Yeah.
+
+[00:20:01] Loren Coleman:  
+Like he was responsible for it.
 
 [00:20:02] Art Bell:  
-No kidding! No kidding.
+Oh, no kidding! No kidding.
 
 [00:20:04] Loren Coleman:  
-So, and that's now been published. I published it in England, and she's published it in the newsletter of the North American Science Institute.
+Yeah. So, and that's now been published. I published it in England, and she's published it in the newsletter of the North American Science Institute.
 
 [00:20:14] Art Bell:  
 I take it then that you feel the Patterson tape is legit.
@@ -915,10 +927,10 @@ During these tests, they would have their canine teeth removed because they had 
 I bet it doesn't.
 
 [01:04:54] Caller 3:  
-And you should have
+And-
 
 [01:04:57] Loren Coleman:  
-A very strong cage.
+You should have a very strong cage.
 
 [01:04:59] Caller 3:  
 Yeah, I can't imagine trying to handle a six to nine foot, four to six hundred pound-

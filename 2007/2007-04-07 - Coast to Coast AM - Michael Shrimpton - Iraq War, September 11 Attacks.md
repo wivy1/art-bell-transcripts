@@ -152,7 +152,7 @@ I just disagree with you. I think that it would be it would do better as most th
 Well, unfortunately, interested people don't have access to the kind of information that would be required from the companies involved. That's a regulatory matter, and it's it can only really be handled by government. That's what governments are there for-to regulate the health and welfare of well, people, citizens, and even their family members, which for many of us, sir, include our pets.
 
 [00:34:30] Caller 5:  
-Well, again, I think government's a little bit too intrusive as it is, and I don't really want another regulatory agency telling me anything having to do with my dogs. I just
+Well, again, I think government's a little bit too intrusive as it is, and I don't really want another regulatory agency telling me anything having to do with my dogs. I just disagree with that.
 
 [00:34:42] Art Bell:  
 Well, remember, sir, you don't have to listen.

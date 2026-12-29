@@ -1769,10 +1769,10 @@ All right. It's a good and fair question, and the answer is, I don't know. Steve
 But seven a month?
 
 [01:43:44] Art Bell:  
-I've seven machines. You mean?
+I've- Seven machines, you mean?
 
 [01:43:47] Caller 1 (Britt):  
-Didn't he say he builds seven a month?
+Didn't he say he built seven a month?
 
 [01:43:49] Art Bell:  
 Yeah, that's right. That's correct.

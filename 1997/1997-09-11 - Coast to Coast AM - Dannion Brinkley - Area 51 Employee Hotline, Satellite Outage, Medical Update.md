@@ -3650,10 +3650,10 @@ So, so then a quarter of the channels were lost because it lost its look at Eart
 Well, well, you know yourself that with all the weather changes going on, things are just terribly weird around here.
 
 [02:41:03] Art Bell:  
-So, if
+Oh, weird is the word for it.
 
 [02:41:04] Tony Howell:  
-You know, if for some reason it was supposed to be looking and getting its power solarly from the sun and looking at it in a specific spot and not finding it there, it could have lost its sync.
+So, if, you know, if for some reason it was supposed to be looking and getting its power solarly from the sun and looking at it in a specific spot and not finding it there, it could have lost its sync.
 
 [02:41:17] Art Bell:  
 Oh, so maybe just one of the panels supplying, say, a quarter of the spacecraft lost it.
@@ -3754,11 +3754,11 @@ Yep.
 [02:47:03] Caller 31:  
 We're often green lighted to go ahead and maintain, make sure that people's money is safe and all the transactions okay. You know, are in good hands.
 
-[02:47:15] Art Bell:  
-If there's a national emergency, the one thing we have to preserve is our financial structure, huh?
+[02:47:14] Art Bell:  
+God knows if- if there's a national emergency, the one thing we have to preserve is our financial structure, huh?
 
 [02:47:20] Caller 31:  
-Yeah. Well, you know, money makes a little go round.
+Yeah. Well, you know, money makes the world go round.
 
 [02:47:22] Art Bell:  
 Yes, it does.
@@ -3992,7 +3992,13 @@ I don't know.
 I called the 1-702 number.
 
 [02:55:25] Art Bell:  
-Oh, you did, huh? All right. Well, anyway, why are you using an alias? There must be a reason for that.
+Oh, you did, huh?
+
+[02:55:26] Caller 34 (Bill):  
+Mm-hmm.
+
+[02:55:27] Art Bell:  
+All right. Well, anyway, why are you using an alias? There must be a reason for that.
 
 [02:55:30] Caller 34 (Bill):  
 I used to work for Hughes Aircraft as maintenance mechanic, maintenance engineering.

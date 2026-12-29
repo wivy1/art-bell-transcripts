@@ -590,7 +590,7 @@ Strom Thurmond. You're right. Yes.
 Thank you.
 
 [00:44:44] John A. Nolan:  
-Yeah, and you know that's not really altogether that remarkable. I can imagine somebody sitting down, doing his knob-twisting routine with his headphones on, and suddenly he comes across something that he recognizes as being reasonably interesting. It doesn't mean that he was looking for Strom Thurmond. It's just that he got Strom Thurmond, and it doesn't mean that he was spying on Strom Thurmond to see what kind of sexual appetite he has at the age of 96 or anything like that, marrying a much younger woman. But rather, it was simply a matter of hey, listen to this. Guess who this is? A pretty prominent guy at that time and still at this time. So that would be the kind of thing that would pique a young operator's interest as he's sitting at a console. And I can very easily see where he would wave to someone as your guest unloaded that as she walked by. He said, Hey, listen to this. Guess who I'm talking or guess who I'm listening and I mean when you're picking up literally millions of conversations a week or a month, and as you scan through them, because of whichever keywords the dictionary has caused to come up in the conversation, tag it to be listened to.
+Yeah, and you know that's not really altogether that remarkable. I can imagine somebody sitting down, doing his knob-twisting routine with his headphones on, and suddenly he comes across something that he recognizes as being reasonably interesting. It doesn't mean that he was looking for Strom Thurmond. It's just that he got Strom Thurmond, and it doesn't mean that he was spying on Strom Thurmond to see what kind of sexual appetite he has at the age of 96 or anything like that, marrying a much younger woman. But rather, it was simply a matter of hey, listen to this. Guess who this is? A pretty prominent guy at that time and still at this time. So that would be the kind of thing that would pique a young operator's interest as he's sitting at a console. And I can very easily see where he would wave to someone as your guest alluded, that as she walked by. He said, Hey, listen to this. Guess who I'm talking or guess who I'm listening and I mean when you're picking up literally millions of conversations a week or a month, and as you scan through them, because of whichever keywords the dictionary has caused to come up in the conversation, tag it to be listened to.
 
 [00:46:02] Art Bell:  
 There is a list of those words floating around. By the way,
@@ -2143,10 +2143,10 @@ That's the objective, absolutely. And the issue is that there are many dollars b
 Even that said, there were two shots fired toward Kwajalein. Right,
 
 [01:54:19] John A. Nolan:  
-That's exactly right. And
+That's exactly right.
 
 [01:54:20] Art Bell:  
-One of them, a knockdown, the missile.
+And one of them knocked down the missile.
 
 [01:54:22] John A. Nolan:  
 They did exactly right, and that's THAAD, the theater high altitude air defense system.

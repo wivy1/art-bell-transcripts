@@ -800,7 +800,25 @@ If you would.
 But since really knowing what Muhammad was like and what he said, and understanding what Allah ordered and what he is like, would cause all rational people to flee Islam. So I don't think that knowing these scriptures would cause most Muslims to become terrorists. I think it would do exactly the opposite. It would cause most Muslims not to be Muslims anymore. And that is my principal goal: is I want to expose what the scriptures actually say, so that thinking men and women that have choice,
 
 [01:19:55] Art Bell:  
-They would be so. You're suggesting they would be so morally offended by a proper interpretation that they simply wouldn't move in that direction.
+They would be so-
+
+[01:19:55] Craig Winn:  
+can make the right choice.
+
+[01:19:56] Art Bell:  
+You're suggesting they would be so-
+
+[01:19:58] Craig Winn:  
+Horrified.
+
+[01:19:58] Art Bell:  
+morally offended by a-
+
+[01:20:00] Craig Winn:  
+Yes.
+
+[01:20:00] Art Bell:  
+proper interpretation that they simply wouldn't move in that direction.
 
 [01:20:03] Craig Winn:  
 Yes, and I wouldn't even use the word interpretation. You don't need to interpret these things.
@@ -932,10 +950,16 @@ But my question, though, is a strategic one, Craig. In other words, given your u
 Yeah. Well, the first thing is to correctly identify the enemy. That is huge. The second thing that I would do is to recognize that the largest wealth transfer in the history of the world is going from the United States and other Western nations to the specific kingdoms that are manufacturing terrorists, we send a billion dollars and oil.
 
 [01:33:04] Craig Winn:  
-I mean, a billion dollars a day of black gold. That black gold is being spent to build mosques and schools and media outlets that literally teach what I have read. Because you can't teach a different form of Islam, because that's the only one that's in the Koran. That's the only one that's in the Hadith. That's what they're teaching. In fact, I'll read out of the Koran the definition of jihad, so that your audience is very clear. They hear the word jihad a lot.
+I mean, a billion dollars a day of black gold. That black gold is being spent to build mosques and schools and media outlets that literally teach what I have read. Because you can't teach a different form of Islam, because that's the only one that's in the Koran. That's the only one that's in the Hadith. That's what they're teaching. In fact, I'll read out of the Koran the definition of jihad, so that your audience is very clear.
+
+[01:33:28] Art Bell:  
+They hear the word jihad a lot.
+
+[01:33:31] Craig Winn:  
+Yes.
 
 [01:33:31] Art Bell:  
-It is. So go ahead.
+So go ahead.
 
 [01:33:33] Craig Winn:  
 Okay, let me read the definition right out of the Koran. It's 80% of the mosques in America, in fact, in the free world, are built by the Fahd family in Saudi Arabia. So this definition that I'm going to read is out of the Quran that the Fahd family not only translated but is in all of the mosques in the Western world.
@@ -1703,10 +1727,10 @@ Yes. Now, also one of the things that's interesting is the Quran orders Muslims 
 So the religious summit idea is a non-starter.
 
 [02:22:21] Craig Winn:  
-It's a non-starter. Gotcha. The only people that would participate in such a discussion would be what the Quran defines as the hypocrites, the peaceful Muslims, and they don't represent the drive, the control mechanism of the religion. It's kind of like a bad Nazi. And in fact,
+It's a non-starter. Gotcha. The only people that would participate in such a discussion would be what the Quran defines as the hypocrites, the peaceful Muslims, and they don't represent the drive, the control mechanism of the religion. It's kind of like a bad Nazi in World War II.
 
-[02:22:37] Art Bell:  
-Actually, the participants probably would have a jihad declared against them.
+[02:22:36] Art Bell:  
+In fact, actually, the participants probably would have a jihad declared against them.
 
 [02:22:41] Craig Winn:  
 That is correct. They'd be killed.
@@ -1751,10 +1775,16 @@ Well,
 They're right.
 
 [02:24:24] Craig Winn:  
-Well, it is, but it's all about oil for only one reason, not for the reasons they think. It's all about oil only to keep the money, only to keep the oil money from manufacturing terrorists. Listen, we're yeah, it's
+Well, it is, but it's all about oil for only one reason, not for the reasons they think. It's all about oil only to keep the-
 
-[02:24:34] Caller 10:  
-Too far. You know, Saddam Hussein supported terrorists in Palestine. You said they're all part of the same group. Okay, I think they got problems. Obviously, they're not getting enough because they need to get it after they die. I mean, they can be re-educated somehow. Your solution, I appreciate. It's not going to work, unfortunately, but I appreciate what you're doing. Thank you.
+[02:24:29] Art Bell:  
+Because of the money.
+
+[02:24:30] Craig Winn:  
+Only to keep the oil money from manufacturing terrorists. Listen, we're-
+
+[02:24:33] Caller 10:  
+Yeah, but that's too far. You know, Saddam Hussein supported terrorists in Palestine. You said they're all part of the same group. Okay, I think they got problems. Obviously, they're not getting enough because they need to get it after they die. I mean, they can be re-educated somehow. Your solution, I appreciate. It's not going to work, unfortunately, but I appreciate what you're doing. Thank you.
 
 [02:24:52] Craig Winn:  
 Yeah. By the way, I agree. It's not what I'm suggesting. America doesn't have the courage to do. But understand that what we put ourselves in is a situation that if we continue to send $1 billion over there a day, we are only paying for our own funeral, and so we have some very hard choices to make. And if we don't at least stop that billion dollars a day, then the future, the likelihood of America losing a major city is in the 99 percentile. And so I think that consequences...
@@ -1850,10 +1880,10 @@ I think all of this tonight boils down to the most important thing he told us to
 Sure, am. You know, the after I wrote *Tea with Terrorists*, which almost everything that I predicted would happen has happened. So many of the readers of *Tea with Terrorists* wrote me and say, you know, great explanation of what's going wrong here in America and this war on terrorism. But those five books that you talk about-they're hard to buy. They're hard to understand. Could you write something that takes the scriptures from those five books, puts them together in a way that we might understand what this doctrine actually says about itself?
 
 [02:33:36] Art Bell:  
-Makes sense. Yeah. And so I
+Makes sense. Yeah.
 
 [02:33:37] Craig Winn:  
-Wrote a book called *Prophet of Doom* that I'll release here in probably another four or five weeks. It's in its final editing stage right now. That takes these four books of Sunnah, these collections of hadith, and puts them together with the Quran, reorders the Quran so it's in chronological order, infuses it with the context that it otherwise lacks, and explains it, just like the first translators of *Mein Kampf* said, "Here's what Hitler has to say." But every time he said something that was untrue, it held Hitler accountable. So I've actually taken all of these scriptures and put them together in one book.
+And so I wrote a book called *Prophet of Doom* that I'll release here in probably another four or five weeks. It's in its final editing stage right now. That takes these four books of Sunnah, these collections of hadith, and puts them together with the Quran, reorders the Quran so it's in chronological order, infuses it with the context that it otherwise lacks, and explains it, just like the first translators of *Mein Kampf* said, "Here's what Hitler has to say." But every time he said something that was untrue, it held Hitler accountable. So I've actually taken all of these scriptures and put them together in one book.
 
 [02:34:10] Art Bell:  
 There was another guy who did something just like this, you know, and he got put on a list, a hit list, actually. Aren't you all concerned about that?
@@ -2138,7 +2168,7 @@ Yeah. Yes. The fourth reason that any country goes to war is because it serves t
 All right. I want to give you a chance because we're at the end of the program to go ahead and you know if somebody were to start out with Craig Winn, fascinated by what they heard tonight, wanting to know the truth, willing to read one of your books, which one ought to be first?
 
 [02:46:45] Craig Winn:  
-Well, I would I would read *Tea with Terrorists* because the most pressing issue is this threat that we face as a nation and as a world. And they can buy *Tea with Terrorists* at `Amazon.com`. It'd probably be the best place to go. And if they wish to contact me, they can contact me at `www.teawithterrorists.com`. And there's a lot on the book there. I think *In the Company of Good and Evil* would be an interesting read if people want to understand what's going wrong with corporate America. And *Prophet of Doom* won't be out for another probably six weeks, but when it is, that's for people who are very serious, who are willing to sit down and say, "I'm not going to trivialize this thing. I want to know everything. I want to know everything their scriptures say from creation all the way through terror. I want it put in order. I want all five books brought together. I really want to understand what this doctrine itself teaches, and that'll be profitable when it's out here in about six weeks.
+Well, I would I would read *Tea with Terrorists* because the most pressing issue is this threat that we face as a nation and as a world. And they can buy *Tea with Terrorists* at `Amazon.com`. It'd probably be the best place to go. And if they wish to contact me, they can contact me at `www.teawithterrorists.com`. And there's a lot on the book there. I think *In the Company of Good and Evil* would be an interesting read if people want to understand what's going wrong with corporate America. And *Prophet of Doom* won't be out for another probably six weeks, but when it is, that's for people who are very serious, who are willing to sit down and say, "I'm not going to trivialize this thing. I want to know everything. I want to know everything their scriptures say from creation all the way through terror. I want it put in order. I want all five books brought together. I really want to understand what this doctrine itself teaches, and that'll be *Prophet of Doom* when it's out here in about six weeks.
 
 [02:47:41] Art Bell:  
 And that's what that book will do for people. It's easily it's reasonable without studying all of those texts.

@@ -91,7 +91,7 @@ All right. Well, you're like another source. Then you have talked to a number of
 Yes, I have had at least a half a dozen phone and letter reports from abductees who don't know each other. They're in different parts of the country, and periodically I will get phone calls and letters and what's on their mind. And right now, what is on their mind is upcoming earthquakes and volcanoes.
 
 [00:13:16] Art Bell:  
-My, my, my. All right. Very good. I appreciate that, Linda. And I assume next week. I shouldn't assume. Will you be in? Where are you going to be?
+My, my, my. All right. Very good. I appreciate that, Linda. And I assume next week. I shouldn't assume. Will you be in Phil- Where are you going to be?
 
 [00:13:25] Linda Moulton Howe:  
 I will be in Philadelphia, as far as I know. And I look forward to continuing correspondence from our Dreamland audience. This letter and this interview, I think, gives you an idea of how strong the content can be.
@@ -292,10 +292,10 @@ Do people want to know?
 Well, you know, it's interesting. A lot of them don't, of course, but inquiring minds want to know. I guess, is a way of doing it. One thing really I'm more interested in is not so much the exact date, because you can't. Certain things you can't prevent. You could prevent getting hit by a car if you didn't leave your house that day. Yes, but you can't prevent necessarily dying of old age or dying in your sleep at 3 o'clock in the morning in the year 2020.
 
 [00:32:34] Art Bell:  
-So then they want to know the manner. They-
+So then they want to know the manner of the-
 
 [00:32:36] Bruce Goldberg:  
-Want to know the manner. They also want to know is this this ideal frequency? I mean, did they accomplish what they wanted to? Even though they may, we're all going to die. That's a given for the biological body. But the question is, if they had a better frequency and a more fulfilled life, and they left their mark to their children and to the universe on a much more positive note, wouldn't it be better to die even younger or maybe even more traumatically, if you will, than to live out a longer life and just be sort of like taking up the oxygen.
+They want to know the manner. They also want to know is this this ideal frequency? I mean, did they accomplish what they wanted to? Even though they may, we're all going to die. That's a given for the biological body. But the question is, if they had a better frequency and a more fulfilled life, and they left their mark to their children and to the universe on a much more positive note, wouldn't it be better to die even younger or maybe even more traumatically, if you will, than to live out a longer life and just be sort of like taking up the oxygen.
 
 [00:33:02] Art Bell:  
 Oh, that's a fascinating concept. Have you been able to document the death of anybody?
@@ -387,10 +387,10 @@ It's incredible.
 [00:39:51] Bruce Goldberg:  
 Make something, sure. This is before she got her briefs, but the point here about dreams, what dreams are physiologically, the idea was idea was like real hard science, and what dreams are. When you have a dream, it doesn't matter what the theme is. The dream that you're having is actually a remnant of anywhere between 30 and 50 fragments of dreams. They really do mean nothing.
 
-Now, when they do actually come true, like a precognitive dream, or when you re-dream about a past experience that actually documents and lays out as a past life regression, that's fine. You're getting a nice scenario coming in. But most dreams are just absolute nothing. But you might say the mind doodling at night. They really don't mean- They're not necessarily the heart's want. I mean, I-
+Now, when they do actually come true, like a precognitive dream, or when you re-dream about a past experience that actually documents and lays out as a past life regression, that's fine. You're getting a nice scenario coming in. But most dreams are just absolute nothing. But you might say the mind doodling at night. They really don't mean- They're not necessarily the heart's want. I mean, that's-
 
 [00:40:36] Art Bell:  
-Have said that the random firing of synapses.
+I have said that the random firing of synapses.
 
 [00:40:39] Bruce Goldberg:  
 Well, I mean, do you think people all want to take a swan dive into some fjord? I mean, a lot of these dreams, which are really nothing but out-of-body experiences, are when people are floating in the air and they feel like they're they're they go into the splat on the ground, but they never quite splat. You know, they just sort of like fall, but they keep on falling. And these beautiful dreams. Some.
@@ -698,7 +698,13 @@ I'm calling from Kenosha, Wisconsin. My name is Rensel.
 Yes, sir.
 
 [01:03:46] Caller 3 (Rensel):  
-I was wondering. Well, I have these dreams, but I wake up. I feel like I slept. I sleepwalked. Mhm. That's how vivid it is,
+I was wondering. Well, I have these dreams, but I wake up. I feel like I slept. I sleepwalked.
+
+[01:03:56] Bruce Goldberg:  
+Mm-hmm.
+
+[01:03:57] Caller 3 (Rensel):  
+That's how vivid it is.
 
 [01:03:58] Bruce Goldberg:  
 Right? Do you find yourself actually in different physical positions, like in a different room, when you come out of these dreams?
@@ -968,7 +974,19 @@ And that is apparently one of the theories that I put forth in Past Lives, Futur
 And this is an example of light people regressions occur in between 3 to 5% of the regressions. If anybody does this a lot, they're going to have these come up, and this is the one of the explanations as as the extraterrestrial origin of all of us. So technically, none of us are purebred. We're all extraterrestrial in our energy, in our origin.
 
 [01:20:26] Art Bell:  
-Oh, all right. When somebody is possessed, remember Linda Blair. Certainly, The Exorcist is a placebo. That's right. But there are real possessions or what seem to be real possessions. Right. What's happening? What what is that?
+Oh, all right. When somebody is possessed, you remember Linda Blair?
+
+[01:20:30] Bruce Goldberg:  
+Mm-hmm. Certainly, The Exorcist and split pea soup, yeah.
+
+[01:20:32] Art Bell:  
+Yeah, that's right. But there, there are real possessions or what seem to be real possessions.
+
+[01:20:38] Bruce Goldberg:  
+Right.
+
+[01:20:40] Art Bell:  
+What's happening? What what is that?
 
 [01:20:42] Bruce Goldberg:  
 Well, what that is again, as I mentioned before, it's what it is. Is a - let's assume that you are an entity. You you die. You clinically die, and instead of reincarnating, you're maybe you die traumatically, physical illness, or a car accident, or something like that. So what you're doing is now you're a troubled spirit. You don't want to enter into that white light because, like some people have said before, you know some people say, oh the white light is evil. That's dangerous. Satan's behind it. You know, it's almost like the Saturday Night Live Church Lady routine here. You know, well what happens here is that so people don't enter the white light. Now they hang around as a poltergeist or a troubled spirit, and then they say, you know I don't really want to be this way. Well there's a body over there. Maybe it's a loved one. Maybe it's someone they knew. Maybe just isn't. Maybe you just in the way, and they simply kind of attach themselves to you just like a parasite would be hooked up into your intestinal tract, and they stay with you until they're exorcised away.

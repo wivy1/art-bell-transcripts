@@ -197,16 +197,16 @@ Really? Sometimes it's inevitable.
 It sure is. Personally, I've got a few years left to go, and I just rather not think about my demise, if you know what I mean.
 
 [00:32:04] Art Bell:  
-Well, I was listening, as I said, to William Shatner, and he thinks he's deathly afraid of death.
+Well, I was listening, as I said, to William Shatner, and he thinks he's deathly afraid of death. And it's because he thinks there's-
 
 [00:32:12] Caller 4 (Stephen):  
-You know, he would be probably a good interview, and Art. I think all you'd have to do is pick up the phone and get him on any night that you want it.
+You know, he would be probably a good interview, and Art, I think all you'd have to do is pick up the phone and get him on any night that you want it.
 
 [00:32:20] Art Bell:  
 It could be.
 
 [00:32:21] Caller 4 (Stephen):  
-I look here. Congratulations, I do to you, sir. Haven't spoken to you in quite a while. Congratulations on the birth of your new baby coming up.
+I look here. Congratulations are due to you, sir. Haven't spoken to you in quite a while. Congratulations on the birth of your new baby coming up.
 
 [00:32:28] Art Bell:  
 Well, you know it's going to be interesting because we know the exact date of conception. It was while we were in Hong Kong. It was September 15th.
@@ -1193,10 +1193,10 @@ Would- if the- anything were to happen to the moon's Revolution around the Earth
 Yeah, no, Steve. That's a really good good analogy, and in fact, it is the case that the having the Moon spinning around the Earth, roughly aligned with the Earth's equator, not exactly, but roughly, does help keep the Earth's orbital tilt stable. In other words, when there are forces from other planets passing close to the Earth or whatever that would act to slowly make the Earth wobble like your bicycle tire, the fact that the Earth is going around the Moon is going around the Earth helps to prevent that wobble from being extreme, so without the moon, the effects of the other planets or passing stars in the distant future or whatever could be much more dramatic on the Earth. You're absolutely right.
 
 [02:24:56] Art Bell:  
-All right. On the fourth wild card line, that would be Tim in Grand Rapids. You're on the air with Professor Bell.
+All right. On the fourth wild card line, that would be Tim in Grand Rapids. You're on the air with Professor Bell. Hi.
 
-[02:25:04] Caller 12 (Tim):  
-Hi. Hey, how you doing? First-time caller. Glad to get through.
+[02:25:05] Caller 12 (Tim):  
+Hey, how you doing? First-time caller. Glad to get through.
 
 [02:25:08] Art Bell:  
 Yes, sir.

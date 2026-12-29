@@ -23,7 +23,13 @@ Uh huh. Good place to be right now, I guess.
 Yes.
 
 [00:05:31] Art Bell:  
-West coast. For 20 years, you were with the FBI. You were a field profiler. Mm-hmm. That's exactly, of course, what the FBI is doing right now. The late news is this latest victim indeed is a victim of this serial. He is a serial killer, technically, right?
+West coast. For 20 years, you were with the FBI. You were a field profiler.
+
+[00:05:38] Candice DeLong:  
+Mm-hmm.
+
+[00:05:39] Art Bell:  
+Um, that's exactly, of course, what the FBI is doing right now. The late news is this latest victim indeed is a victim of this serial. He is a serial killer, technically, right?
 
 [00:05:50] Candice DeLong:  
 Technically, yeah.
@@ -1435,7 +1441,13 @@ Legal liability is not going to be there. And so there could be some in the priv
 How many years, Ray, before this technology is, if it were pursued right now at a very fast pace, before this technology could make anything invisible, hold that answer until after we do our break. Coming up here at the bottom of the hour. How many years of development? Wonder does Ray think there would have to be before anything could be rendered invisible? That'd be quite a different world out there, wouldn't it, everybody? If you couldn't depend on what you were seeing with your own eyes anymore at all.
 
 [01:45:13] Art Bell:  
-Why I can just see the future, advertising. You know. Do you want to become invisible? Are you tired of people seeing you? Are you running from your ex-wife? Are you fed up with law coming after you? Order Invisibility 2000, and your troubles end. Ray, uh huh. Let me ask you this. Let's say just for the sake of conversation that the military has already done what you are doing, and let's say that somebody like myself comes to you in a suit, couple guys probably, and they say, "Ray, frankly, we are not really interested in your invention because we know all about it, and we're using some form of it right now. But what we are interested in is defeating the technology. In other words, we know that our enemies, probably on a development line very much like ours, also have this technology. And frankly, what we need is to be able to see, not to be able to cloak. You have been in the business of inventing this cloaking device, what we really need is a way to decloak it, to detect it, so that we can fight it." Which will be an equally important technological application very quickly, I would think.
+Why I can just see the future, advertising. You know. Do you want to become invisible? Are you tired of people seeing you? Are you running from your ex-wife? Are you fed up with law coming after you? Order Invisibility 2000, and your troubles end. Ray?
+
+[01:45:34] Ray Alden:  
+Uh-huh.
+
+[01:45:35] Art Bell:  
+Let me, uh, let me ask you this. Let's say just for the sake of conversation that the military has already done what you are doing, and let's say that somebody like myself comes to you in a suit, couple guys probably, and they say, "Ray, frankly, we are not really interested in your invention because we know all about it, and we're using some form of it right now. But what we are interested in is defeating the technology. In other words, we know that our enemies, probably on a development line very much like ours, also have this technology. And frankly, what we need is to be able to see, not to be able to cloak. You have been in the business of inventing this cloaking device, what we really need is a way to decloak it, to detect it, so that we can fight it." Which will be an equally important technological application very quickly, I would think.
 
 [01:46:44] Ray Alden:  
 Yes, and when a technology, any kind of technology emerges, it's always trying to defeat it as an important aspect, and then they do a cost analysis. If it costs less to defeat it than it does to build it, then they don't build it. So, because, well, it depends on. That's not exactly probably the equation they use, but.

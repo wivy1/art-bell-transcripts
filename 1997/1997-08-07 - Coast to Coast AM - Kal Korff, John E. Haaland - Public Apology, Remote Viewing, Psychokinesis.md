@@ -914,7 +914,13 @@ All right, here's let me try and structure this question. In all of your studies
 I would guess about 15%. I mean, it's not 15 to 30%, but it is not. You know, you're going to get a hit one time, and the next time be off. Now, there are ways. I'm thinking with the newer protocols that people are claiming higher, but the Princeton data is is still. It is a very. It shifts the odds in the direction of a correlation that is significant and is significant in one part out of a billion. But it is not the kind of thing where you can say you could you can't do with 100 certainty and say well let's do away with cell phones.
 
 [01:00:58] Art Bell:  
-I would think anything when you're talking about perceiving a total unknown, the odds of hitting that even once have to be absolutely astronomical. The Eiffel Tower or anything else for that matter. Doctor, can you hold tight for a moment? All right, we'll try and dig a little further into this and try and understand it as best we can in a moment. Well, that was nice. My music all went away. I've got to bring my music back for this break. We will be right back.
+I would think anything when you're talking about perceiving a total unknown, the odds of hitting that even once have to be absolutely astronomical. The Eiffel Tower or anything else for that matter. Doctor, can you hold tight for a moment?
+
+[01:01:16] John E. Haaland:  
+Sure.
+
+[01:01:17] Art Bell:  
+All right, we'll try and dig a little further into this and try and understand it as best we can in a moment. Well, that was nice. My music all went away. I've got to bring my music back for this break. We will be right back.
 
 [01:02:09] Art Bell:  
 Good morning from the High Desert. I am Art Bell. My guest is Dr. John E. Haaland. And I suggest you stay right where you are because what you're going to hear this morning is going to be absolutely fascinating, riveting, or is going to scare you, depending on how you absorb. Back now to Dr. Haaland, and we're talking about remote sensing, otherwise known as remote viewing. He prefers to call it remote sensing. Doctor, let me try again to understand the difference between, or I don't even know how to phrase it properly scientifically. I'm sure that a computer can work it out, but above random chance, what are the odds that somebody could sit and draw something that would equal the Eiffel Tower or what it was that you drew successfully?

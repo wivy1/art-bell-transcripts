@@ -1121,7 +1121,7 @@ Yeah, it's. I have a couple pictures. I wish I, you know, I was here to show you
 Oh yes.
 
 [01:33:18] Richard Picciotto:  
-In the interior of one of the piles of debris, the stairway was, you know, remained. It was like a void. It was just like air pockets. We weren't all together. We couldn't see each other, but it was, you know, we could yell to each other, and we knew we were all there.
+In the interior of one of the piles of debris, the stairwell was, you know, remained. It was like a void. It was just like air pockets. We weren't all together. We couldn't see each other, but it was, you know, we could yell to each other, and we knew we were all there.
 
 [01:33:35] Art Bell:  
 And how much was on top of you?
@@ -1637,7 +1637,7 @@ There was just there was nothing recognizable. It was just all metal and very li
 That's absolutely incredible. I guess the concrete pulverized as well, right? So all that would survive would be the twisted metal and just fields of that, and enough to climb over for an hour to get out of there. How were you physically? By the time you finally got out, how were you physically?
 
 [02:06:27] Richard Picciotto:  
-I was exhausted. I was exhausted. I my eyes were burnt. You know, at the time, my eyes was my biggest concern because they were all scrub. My corneas were scratched, and a lot of that smoke was very acrid.
+I was exhausted. I was exhausted. I my eyes were burnt. You know, at the time, my eyes was my biggest concern because they were all scra- My corneas were scratched, and a lot of that smoke was very acrid.
 
 [02:06:43] Art Bell:  
 So then, what kind of vision did you have?

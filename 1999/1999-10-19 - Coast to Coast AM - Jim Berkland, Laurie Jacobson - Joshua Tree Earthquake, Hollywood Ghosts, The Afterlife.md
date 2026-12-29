@@ -2823,10 +2823,10 @@ Anyway, thanks. Thank you. Take care, Paul.
 You too.
 
 [03:24:08] Art Bell:  
-Bye. East of the Rockies. You're on the air.
+Bye. East of the Rockies. You're on the air. Hi.
 
 [03:24:10] Caller 20 (Niagara Mist):  
-Hi. Hi. If you were if you and another caller were talking about me a few weeks ago, then you got me confused with someone else because I'm not a sightless person. I have good eyesight, so I'm using the nickname Niagara Mist when I call from now on. So I will no longer be confused with someone else. I have two suggestions. How about you and I be the ones to coin the name Awakening Decade for the coming decade?
+Hi. If you were if you and another caller were talking about me a few weeks ago, then you got me confused with someone else because I'm not a sightless person. I have good eyesight, so I'm using the nickname Niagara Mist when I call from now on. So I will no longer be confused with someone else. I have two suggestions. How about you and I be the ones to coin the name Awakening Decade for the coming decade?
 
 [03:24:43] Art Bell:  
 Awakening Decade for the coming decade. Well, that's optimistic. That's more optimistic than I might be.

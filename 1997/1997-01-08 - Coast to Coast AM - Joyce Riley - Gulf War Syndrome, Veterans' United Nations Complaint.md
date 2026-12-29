@@ -1263,7 +1263,13 @@ Okay.
 In Pahrump, P-A-H-R-U-M-P, Pahrump, Nevada. ZIP code 89041-4755.
 
 [01:55:45] Caller 16:  
-Five. Mhm. P-Pahrump. That's spelled really different.
+Five.
+
+[01:55:46] Art Bell:  
+Mhm.
+
+[01:55:46] Caller 16:  
+P-Pahrump. That's spelled really different.
 
 [01:55:49] Art Bell:  
 P-A-H-R-U-M-P.
@@ -2212,7 +2218,7 @@ Yeah, but whatever happened to that story?
 What has happened to it is, and they documented in this Extra magazine, is the leading media, many of them with connections to the CIA themselves, and this is documented by people like Carl Bernstein and others who wrote back in Rolling Stone in the '70s that the New York Times, for instance, the Washington Post had very close ties over the last 50 years with the CIA. They have provided cover to the CIA, they spike spike stories for the CIA, covered up other stories, trying to discredit other stories, and it points out that in this latest case, they really made a fierce counterattack to try to discredit this story of the CIA Contra cocaine connection, which has been very well documented, going all the way back to the Kerry Commission, which documented this, even the investigation by the Costa Rican government and their commission, in which they found that Oliver North, the U.S. ambassador, Poindexter, Secord, Roll, and the CIA station chief were all implicated in this drug-running ring to finance the Contra attack against Nicaragua. Well, this was even back then.
 
 [02:46:32] Art Bell:  
-Okay, see, sir, sir, sir. See, I don't buy all of that. I'm glad you're welcome to air it if you so desire. But I don't buy all of that. Ollie North knowingly importing cocaine. Uh huh. Pilots who flew down there, bringing back cocaine on their own. Sure, I buy that. Poindexter involved in bringing in cocaine. No, I don't buy that. So the highest levels, I don't buy that it was a policy. Did it happen? Yes, it may have. Were pilots involved bringing otherwise empty planes back with drugs? Sure, I bet they were. But was it a policy of the U.S. government to do it? No, I do not believe that. West of the Rockies, you're on the air. Hello.
+Okay, see, sir, sir, sir. See, I don't buy all of that. I'm glad you're welcome to air it if you so desire. But I don't buy all of that. Ollie North knowingly importing cocaine? Uh-uh. Pilots who flew down there, bringing back cocaine on their own. Sure, I buy that. Poindexter involved in bringing in cocaine. No, I don't buy that. So the highest levels, I don't buy that it was a policy. Did it happen? Yes, it may have. Were pilots involved bringing otherwise empty planes back with drugs? Sure, I bet they were. But was it a policy of the U.S. government to do it? No, I do not believe that. West of the Rockies, you're on the air. Hello.
 
 [02:47:20] Caller 35:  
 Ah, yeah, Art Bell.

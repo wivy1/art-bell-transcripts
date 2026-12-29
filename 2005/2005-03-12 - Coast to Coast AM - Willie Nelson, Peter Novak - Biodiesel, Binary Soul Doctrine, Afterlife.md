@@ -1165,7 +1165,7 @@ The two minds, yes.
 Now we know that original Christianity believed in resurrection. They believed that at the end of time, the dead would be reawoken. They would rise from the dead.
 
 [01:38:15] Art Bell:  
-A lot of very modern Christians believe that.
+A lot of very modern Christians believe that, of course.
 
 [01:38:16] Peter Novak:  
 A lot of- Yeah, that is the fundamental element of the Christian belief, and we know that that goes back to the earliest years. However, we have also discovered, I mean, relatively recently, we've discovered proof. We suggested we suspected for a long time that this was true, but with the discovery of some ancient scriptures, we've found it to be true that the original Christians believed in reincarnation.
@@ -1933,7 +1933,13 @@ Yeah, kind of. And last year I went back to Taiwan to have a surgery to correct 
 Yes.
 
 [02:31:33] Caller 15 (Chu):  
-It's a very simple surgery. But however, the doctor he removed all my turbinate, and right now I have many many problem breathing, and many many they call it atrophic rhinitis. And I call one guy, and he lives in Texas. He's Caucasian, he's American, and he's a Christian too. So he has some kind of psychic ability or something, and he told me many things bad about my past and my future. He didn't tell anything about my previous life.
+It's a very simple surgery. But however, the doctor he removed all my turbinate, and right now I have many many problem breathing, and many many they call it atrophic rhinitis. And I call one guy, and he lives in Texas. He's Caucasian, he's American, and he's a Christian too. So he has some kind of psychic ability or something, and he told me many things bad about my past and my future.
+
+[02:32:04] Art Bell:  
+At any rate-
+
+[02:32:04] Caller 15 (Chu):  
+He didn't tell anything about my previous life.
 
 [02:32:07] Art Bell:  
 All right, so you said this man thinks that what happened to him was, you know, punishment probably is the wrong word to use, but consequence is that a better word? Consequence, Peter?

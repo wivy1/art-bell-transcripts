@@ -1401,10 +1401,7 @@ Well, I know, but there is no other answer according to what you just explained 
 Well, again, I really have not looked at the evidence. Perhaps if I have, if I can extend my life. Predicted by working in the biosphere. I'll have time to look at the data. I'd rather give you an honest, forthright answer based on observation, and I don't have that information, so I'll just have to leave that question.
 
 [02:00:24] Art Bell:  
-All right, all right. I want to let a few people in here because I promised. First-time caller line, you're on the air with Dr. Baugh.
-
-[02:00:30] Art Bell:  
-Hello.
+All right, all right. I want to let a few people in here because I promised. First-time caller line, you're on the air with Dr. Baugh. Hello.
 
 [02:00:31] Caller 9:  
 Hello?

@@ -2147,16 +2147,22 @@ Oh, it probably was.
 Because I can tell you right now. Normally, I listen to you either out of Cleveland, Omaha,
 
 [02:46:29] Art Bell:  
-Yes,
+Yes.
 
 [02:46:30] Caller 26:  
-Chicago. Yes, and one other place, Minneapolis.
+Chicago.
+
+[02:46:31] Art Bell:  
+Yes.
+
+[02:46:31] Caller 26:  
+And one other place, Minneapolis.
 
 [02:46:34] Art Bell:  
-I couldn't
+Yes.
 
 [02:46:34] Caller 26:  
-Pick you up on any stations early this morning during that.
+I couldn't pick you up on any stations early this morning during that.
 
 [02:46:37] Art Bell:  
 Ah, we're talking magnetic storm.

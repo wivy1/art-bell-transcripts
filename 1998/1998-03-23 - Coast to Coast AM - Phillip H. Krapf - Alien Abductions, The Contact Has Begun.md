@@ -1139,7 +1139,13 @@ Phillip, what would have happened had we not passed muster?
 They do not believe in they don't deal in pain or cruelty or death. They simply isolate. And there were cases I was told where warlike species had developed the intelligence had evolved to the point where they could actually get into space, and they simply use their intelligence to simply isolate that species until it evolves to the point where it is ready to get along with its neighbors.
 
 [01:19:45] Art Bell:  
-You know, there was really a strange story not long ago out of NASA, a memo which said that all manned missions going off planet to the moon, Mars, or anywhere else had been canceled. I mean, that was an actual memo from NASA, and a great hue and cry went up. And the next day, Daniel Goldin, the director of NASA, changed that. But for that day, you know, I was sitting here thinking, have we been told by somebody to stay home? I mean, it really kind of sounded like that, and it brings to mind what you just said.
+You know, there was really a strange story not long ago out of NASA, a memo which said that all manned missions going off planet to the moon, Mars, or anywhere else had been canceled. I mean, that was an actual memo from NASA.
+
+[01:19:59] Phillip H. Krapf:  
+Mm.
+
+[01:20:00] Art Bell:  
+And a great hue and cry went up. And the next day, Daniel Goldin, the director of NASA, changed that. But for that day, you know, I was sitting here thinking, have we been told by somebody to stay home? I mean, it really kind of sounded like that, and it brings to mind what you just said.
 
 [01:20:18] Phillip H. Krapf:  
 Yeah, I don't know. All I know is that they are capable of isolating. Well, how do you isolate a species? You know, especially they're warlike, and they can do it easily. All of a sudden, their satellites stop, start falling from the skies,

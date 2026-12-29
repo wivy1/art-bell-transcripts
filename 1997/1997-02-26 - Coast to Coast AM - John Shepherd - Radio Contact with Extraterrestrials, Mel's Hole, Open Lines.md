@@ -827,10 +827,10 @@ Hello, Martin.
 And I got two questions about the UFO phenomenon for John. But first off, his life sort of reminds me a lot of my own, and I noticed he mentioned he was into what sounds like a prog rock, yet progressive rock and alternative music. Can you tell me, elaborate on some of the stuff that influenced him in his music?
 
 [01:12:46] John Shepherd:  
-Yeah, as a matter of fact, I can. Starting out early, a lot of the music was things like. You mentioned
+Yeah, as a matter of fact, I can. Starting out early, a lot of the music was things like-
 
-[01:12:55] Caller 4 (Martin):  
-Soft Machine.
+[01:12:54] Caller 4 (Martin):  
+You mentioned Soft Machine.
 
 [01:12:56] John Shepherd:  
 Soft Machine, Steamhammer.
@@ -839,7 +839,13 @@ Soft Machine, Steamhammer.
 Mm-hmm.
 
 [01:13:00] John Shepherd:  
-Tangerine Dream, the German Dream School kind of group. Mm-hmm. Faust.
+Tangerine Dream, the German Dream School kind of group.
+
+[01:13:03] Caller 4 (Martin):  
+Mm-hmm.
+
+[01:13:05] John Shepherd:  
+Faust.
 
 [01:13:06] Caller 4 (Martin):  
 Oh yeah.
@@ -2203,7 +2209,13 @@ No, it seems credible. Bob Lazar, my answer is I don't know. I don't know. I wou
 Yeah, I got that model for Christmas.
 
 [02:53:38] Art Bell:  
-Yep. Have you seen that? I've got one sitting 5 feet away from me.
+Yep.
+
+[02:53:39] Caller 30 (Mike):  
+Have you seen that?
+
+[02:53:40] Art Bell:  
+I've got one sitting 5 feet away from me.
 
 [02:53:42] Caller 30 (Mike):  
 Are you ever going to be coming to Minneapolis? Are you going to be on a book tour for The Quickening?
@@ -2488,7 +2500,7 @@ Right?
 Static in receiving is another thing. Right? One has nothing to do with the other.
 
 [03:03:14] Caller 34:  
-I know. The difference is with this though is that it sounds because of the properties of what it does. I used to have trouble where the radio would bleed into the computers, and the computers would bleed into the radio. I hook this thing up, they don't touch each other.
+I know. The difference is with this though is that I found, because of the properties of what it does, I used to have trouble where the radio would bleed into the computers, and the computers would bleed into the radio. I hook this thing up, they don't touch each other.
 
 [03:03:28] Art Bell:  
 That's called shielding.

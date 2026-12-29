@@ -687,10 +687,22 @@ Oh yeah. Oh yeah. In my hand, I couldn't hold them all. I had about a-
 But you just pointed out yourself, Jack. It's not legal.
 
 [01:11:46] Jack Anderson:  
-It's not legal. I had a 2-foot stack of surveillance reports from the FBI. One of them was they were following me when I had lunch with the CIA director, Richard Helms, had lunch with him at the at a hotel in Washington, and there's big discussion in the CIA papers about what are we going to do? Can we spy on our own boss? And they resolved it by not eavesdropping on our conversation, but taking a table about three or four tables down so they could watch us. They watched us, but they turned off the eavesdropping machines while I was sitting with the director of the CIA.
+It's not legal. I had a 2-foot stack of surveillance reports from the FBI. One of them was they were following me when I had lunch with the CIA director, Richard Helms, had lunch with him at the at a hotel in Washington, and there's big discussion in the CIA papers about what are we going to do? Can we spy on our own boss? And they resolved it by not eavesdropping on our conversation, but taking a table about three or four tables down so they could watch us. They watched us, but they turned off the eavesdropping machines while I was sitting with...
+
+[01:12:39] Art Bell:  
+The director.
+
+[01:12:39] Jack Anderson:  
+The head of the CIA.
 
 [01:12:41] Art Bell:  
-That's that implies there's movement within the CIA, not directed by the director.
+That implies there's movement within the CIA...
+
+[01:12:47] Jack Anderson:  
+Yeah.
+
+[01:12:47] Art Bell:  
+Not directed by the director.
 
 [01:12:51] Jack Anderson:  
 Well, the director obviously didn't know about it because they're arguing, they're debating in an exchange of memos whether they should go ahead with the surveillance because they had just discovered that my lunch and date that day was going to be the head of the CIA. This is unbelievable. What I went through was well when I grew up, I was brought up to believe in the American system, and I'm going to tell you something. I still do. I still believe that, in spite of all that they did to me, in spite of the scandals that I've uncovered, in spite of the way they've resisted them, I don't see myself as an alienated critic. I see myself as part of the process because I've been in other countries and I've seen how other governments work.

@@ -877,10 +877,10 @@ No.
 No, because the very nature of the mob psychology is unenlightened. It tends to look at how masses of people behave. Do you see an army of Jesuses, an army of Buddhas, an army of Mohammeds? You might see an army behind Mohammed, but Mohammed's all alone. Buddha came alone. Jesus came alone. The great teachers have always been on their own, alone. They may gather a multitude of followers and even be the cause of religions being created, but the very phenomenon of enlightenment is alone. It is here now and only with you and nobody else. Now,
 
 [02:17:58] Art Bell:  
-Okay. So, if
+Okay. So answer this. You don't see-
 
 [02:17:59] John Hogue:  
-You don't see if the strange paradox, cosmic joke of this is, if enough people take on the responsibility of their own self-awareness, and there's prophecies that look at this, you will see as a symptom of more and more people working on themselves a change in consciousness. But if it's sought, if people work on themselves to change the collective, that's another subtle form of missionaryism, and it's not-it doesn't work that way. Buddha didn't go out into the forest to find his enlightenment so he could help the world. He wanted to find out how he ticked, and then ended up later being a bodhisattva, a person who helped others. But he did not go out there so that he could aggrandize himself as some Mother Teresa or something.
+If, if, if... The strange paradox, cosmic joke of this is, if enough people take on the responsibility of their own self-awareness, and there's prophecies that look at this, you will see as a symptom of more and more people working on themselves a change in consciousness. But if it's sought, if people work on themselves to change the collective, that's another subtle form of missionaryism, and it's not-it doesn't work that way. Buddha didn't go out into the forest to find his enlightenment so he could help the world. He wanted to find out how he ticked, and then ended up later being a bodhisattva, a person who helped others. But he did not go out there so that he could aggrandize himself as some Mother Teresa or something.
 
 [02:18:48] Art Bell:  
 All right, Dark Matter, you're on the air with John Hogue. Hello. Hello. Yes, hi. You're on the air.

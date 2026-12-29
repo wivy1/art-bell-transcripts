@@ -1084,7 +1084,7 @@ Thank you, Art.
 This is really good because these really are questions that I had not come up with, and they're good ones too. Here's one by email: If you had it to do all over again, doctor, what would you do differently?
 
 [01:02:46] Jonathan Reed:  
-If I had it to do all over again, I would have driven directly to the university facility, a medical facility, and given them everything I
+If I had it to do all over again, I would have driven directly to the university facility, a medical facility, and given them everything I had.
 
 [01:03:00] Art Bell:  
 Would you have still? Do you think doing it all over again hit the alien over the head with a stick?
@@ -1357,7 +1357,13 @@ All right. My first question is I'm just wondering what the book is going to be 
 Well, the official name at this time of the book is Link: An Extraterrestrial Odyssey.
 
 [01:14:12] Caller 6:  
-Okay, and my second - was the last show that you did? Has anybody been trying to say stalk you or trying to find out more information about this?
+Okay, and my second question is, um, since the last show that you did-
+
+[01:14:18] Jonathan Reed:  
+Mm-hmm.
+
+[01:14:19] Caller 6:  
+Um, has anybody been trying to, say, stalk you or trying to find out more information about this?
 
 [01:14:23] Jonathan Reed:  
 Well, from one source or another, we have gotten some people that are non-believers, but that's to be expected. In fact, if I didn't get that, I would be surprised. But as far as people directly running me off the road like they had been in previous months, no. Now, Robert, experience?

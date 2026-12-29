@@ -1211,7 +1211,7 @@ So this is pretty interesting news, and we'll have to see. You know, we'll have 
 What is the argument, Richard? Do some argue yes, somehow something could make it up there?
 
 [00:56:59] Richard C. Hoagland:  
-Yeah, that's the idea that he's just not recognizing that there are unusual vents. For instance, when volcanoes, big ones.
+Yeah, that's the idea that he's just not recognizing that there are unusual events. For instance, when volcanoes, big ones.
 
 [00:57:05] Art Bell:  
 But Richard, if that were so, they would be recognizable bacterium, wouldn't they?

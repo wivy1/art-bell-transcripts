@@ -1909,7 +1909,7 @@ Hi, Art. Hi, Peter.
 Good evening.
 
 [02:41:41] Caller 8:  
-In regards, well, I'm still thinking about it. To the very first caller you had tonight that was asking about how does you know religion and ufology go together. The History Channel just ran it this week. This past week, they've got three hours of stuff relating UFOs and probably visitors from other worlds or other dimensions, and it relates it all to the Bible. The Bible is one of the best UFO documentaries that there ever was. If you look into, to especially the Book of Ezekiel.
+In regards, well, I'm still thinking about it. To the very first caller you had tonight that was asking about how does you know religion and ufology go together. The History Channel just run it this week. This past week, they've got three hours of stuff relating UFOs and probably visitors from other worlds or other dimensions, and it relates it all to the Bible. The Bible is one of the best UFO documentaries that there ever was. If you look into, to especially the Book of Ezekiel.
 
 [02:42:14] Peter Davenport:  
 Yeah.

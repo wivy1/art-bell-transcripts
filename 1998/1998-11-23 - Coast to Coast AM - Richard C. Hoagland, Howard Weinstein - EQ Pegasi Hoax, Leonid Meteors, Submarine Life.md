@@ -14,7 +14,7 @@ Good evening, Art.
 Good evening.
 
 [00:02:12] Richard C. Hoagland:  
-Same time zone.
+We're in the same time zone.
 
 [00:02:13] Art Bell:  
 That's right. We are for a change, huh? By the way, my Snuffed Candle Award arrived. A beautiful, beautiful plaque signed by Steve Allen, and it's up on the wall. And I scanned it and put it up on the web, so it's there now.

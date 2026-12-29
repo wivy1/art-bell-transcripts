@@ -555,7 +555,7 @@ No lights. So I went and got a light bulb and went up to put it on. There was no
 Okay.
 
 [00:35:25] Caller 6 (Tony):  
-Very. You know, I thought somebody was playing a trick on me. So I finally found the light bulb, and there was nobody home. It was jammed behind a radiator in amongst the paneling that covers a radiator, and there was. I checked it out, and there was no way it could have rolled under the space beneath the radiator was not big enough for a light bulb to roll under. It was physically impossible.
+Very. You know, I thought somebody was playing a trick on me. So I finally found the light bulb, and there was nobody home. It was jammed behind a radiator in amongst the paneling that covers a radiator, and there was. I checked it out, and there was no way it could have rolled under. The space underneath the radiator was not big enough for a light bulb to roll under. It was physically impossible.
 
 [00:35:48] Art Bell:  
 I've got you. All right. Well, maybe it was some sort of force that lingered from that branch of the lightning that you talked about. It's hard to say. It's really hard to say. West of the Rockies, you're on the air. Hello.
@@ -2290,7 +2290,7 @@ Essex Junction, Vermont. All right. Welcome to the program.
 [01:58:57] Caller 25:  
 My story was really creepy because I never believed in it. My best friend and I got to be real close when we were growing up, and this happened in Connecticut. And his father was killed, and after that, it was probably two or three months after that. He told me one day that he thought that somebody was watching him. That he would see a man like across the street, or if he was in a store, he could see a man outside on the street across the street watching him. And I, you know, I said, "Well, you're you're out of your mind," or "Have you ever told anybody? You know, call the cops or anything?" And he said, "No." He was a pretty conservative kid. We were about 17 at the time, and one day, and this this kept happening more frequently. It wouldn't happen just once a month. Sometimes it was happening two, three times a month, and sometimes it was happening once a week.
 
-And one day, I went over to his house, and he was. I walked through the door, and went into the kitchen, and he was sitting at the kitchen table, talking to a guy, and I just saw this guy for an instant, and my friend looked at me, and when we both walked to where this guy was sitting, he wasn't sitting there anymore.
+And one day, I went over to his house, and he was. I walked through the door, and went into the kitchen, and he was sitting at the kitchen table, talking to a guy, and I just saw this guy for an instant, and my friend looked at me, and when we both looked to where this guy was sitting, he wasn't sitting there anymore.
 
 [02:00:37] Art Bell:  
 Just gone.

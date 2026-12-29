@@ -359,10 +359,10 @@ Oh, many, many, sir, over the years.
 Do you believe that it was the CIA?
 
 [00:39:21] Art Bell:  
-Oh hell, I don't know. Does anybody really know? I've heard it's like everything else. It could have been, I suppose, the CIA. It could have been an inside job. It could have been one of many things. It could have been one man all by himself, like the Warren Commission said. I generally, you know, Occam's razor, I mean, what seems most likely? It's not always going to be the answer, but it's the most likely. First-time caller line, you're on the air.
+Oh hell, I don't know. Does anybody really know? I've heard it's like everything else. It could have been, I suppose, the CIA. It could have been an inside job. It could have been one of many things. It could have been one man all by himself, like the Warren Commission said. I generally, you know, Occam's razor, I mean, what seems most likely? It's not always going to be the answer, but it's the most likely. First-time caller line, you're on the air. Hi.
 
 [00:39:54] Caller 7:  
-Hi. Hi, I'm on the air.
+Hi, I'm on the air?
 
 [00:39:55] Art Bell:  
 Yes, you are.

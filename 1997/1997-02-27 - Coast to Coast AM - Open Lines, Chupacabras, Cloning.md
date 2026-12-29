@@ -715,7 +715,7 @@ Yes, Barbara.
 I'm thrilled to get through to you. I'm... I've listened to your show for a long time. My dilemma is probably not the normal thing.
 
 [01:03:23] Art Bell:  
-Well, this is the home of the abnormal, so...
+Well, this is the home of the Abby Normal, so...
 
 [01:03:26] Caller 10 (Barbara):  
 Well, I have just gone through one year of court battles with my husband being falsely accused of sexually molesting a young girl next door, and we have both passed polygraph tests. We have paid. In fact, it was just it came right down to the court date, which was last Thursday, and they dismissed it from court just hours before it went to trial because they knew that there was no court case. But it was if they were financially trying to.

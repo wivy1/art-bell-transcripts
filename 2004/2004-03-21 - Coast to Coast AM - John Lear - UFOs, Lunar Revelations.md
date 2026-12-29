@@ -452,7 +452,13 @@ A pretty good reason, other than don't you can't talk about that. You got to do 
 Maybe you're right. Maybe you're right. Maybe that's what they did. I talked with this.
 
 [00:42:29] Art Bell:  
-We're at a break point. Can you hold on? All right, good. We've got plenty of time. John Lear. Yes, but if you'd really done all that, if you'd really seen all that, touch the moon, wouldn't you remember?
+We're at a break point. Can you hold on?
+
+[00:42:30] John Lear:  
+Yeah.
+
+[00:42:31] Art Bell:  
+All right, good. We've got plenty of time. John Lear. Yes, but if you'd really done all that, if you'd really seen all that, touch the moon, wouldn't you remember?
 
 [00:44:20] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
@@ -1052,7 +1058,19 @@ And you think that organization is alive, well, and still pulling the strings to
 That organization, or something very, very similar to it,
 
 [01:38:47] Art Bell:  
-Very much like it. And of course, you gave the Lear test, which describes why there won't be disclosure. But perhaps within the plan somewhere, John, if the petri dish isn't emptied, maybe it's at some point there is a plan for disclosure. Do you think that's possible? Absolutely, not by and I mean not by us.
+Very much like it. And of course, you gave the Lear test, which describes why there won't be disclosure. But perhaps within the plan somewhere, John, if the petri dish isn't emptied, maybe it's at some point there is a plan for disclosure. Do you think that's possible?
+
+[01:39:09] John Lear:  
+Absolutely.
+
+[01:39:10] Art Bell:  
+Not, not by-
+
+[01:39:10] John Lear:  
+Sure.
+
+[01:39:11] Art Bell:  
+And I mean not by us.
 
 [01:39:14] John Lear:  
 Yeah, it's possible. How would I know? You know, but my feeling is no. For the experiment to be valid, we can't know this is going on.
@@ -1874,10 +1892,10 @@ Yeah, but even if just part of this is true, John, about the ability, for exampl
 Right, but I don't think we're going to run out of energy. We're not about to run out of energy, and I don't think that type of advanced type of power would ever trickle down to the public.
 
 [02:29:14] Art Bell:  
-You don't think so? No.
+You don't think so?
 
-[02:29:17] John Lear:  
-So if that's what they're counting on, you know, it ain't going to happen.
+[02:29:15] John Lear:  
+No. So if that's what they're counting on, you know, it ain't going to happen.
 
 [02:29:20] Art Bell:  
 Perhaps we're not going to run out of energy in the immediate, but there is sort of an end to this fossil fuel thing, at least at a price that we can all afford. So, there's going to have to be something that comes around the bend, or, you know, predictably there are going to be wars, terrible wars over energy and food and all the things that we'll run out of.

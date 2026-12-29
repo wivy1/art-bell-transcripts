@@ -2003,10 +2003,7 @@ Hello.
 Hi.
 
 [02:17:52] Caller 5 (Tammy):  
-Hi.
-
-[02:17:53] Caller 5 (Tammy):  
-My name's Tammy, and I'm calling from California.
+Hi. My name's Tammy, and I'm calling from California.
 
 [02:17:55] Art Bell:  
 Tammy, okay.
@@ -2176,10 +2173,16 @@ That is correct, and always will be.
 That's really important for people to understand that this is all really one thing, one available thing, not necessarily one powersource, but it is a one power and it can be used either positively or negatively, with positive or negative consequences. Wildcard line, hi, good morning. You're on the air with Dr. Evelyn Paglini.
 
 [02:25:00] Caller 7:  
-Yes, hi. Hi. I was wondering since Evelyn was talking about secret societies before,
+Yes, hi.
+
+[02:25:01] Art Bell:  
+Hi.
+
+[02:25:02] Caller 7:  
+I was wondering since Evelyn was talking about secret societies before,
 
 [02:25:08] Art Bell:  
-Yes,
+Yes. Yes.
 
 [02:25:08] Caller 7:  
 If she knew anything about Yale's Skull and Bones Club.

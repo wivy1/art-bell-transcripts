@@ -269,7 +269,19 @@ And I do pray for your back.
 Thank you.
 
 [00:31:28] Caller 6 (Paul):  
-Because I know what that's like. I played hockey for 17 years in Boston, and anybody who's ever had this happen knows what I describe. Anyway, to get to the point, what I'm calling about is you might disagree with me on this one, but I don't think bullets and airplanes belong in the same room.
+Because I know what that's like. I played hockey for 17 years in Boston, and-
+
+[00:31:32] Art Bell:  
+Anybody who's ever had this happen knows what, what-
+
+[00:31:34] Caller 6 (Paul):  
+Yes.
+
+[00:31:35] Art Bell:  
+What I describe. Anyway, what's up?
+
+[00:31:37] Caller 6 (Paul):  
+Anyway, to get to the point, what I'm calling about is you might disagree with me on this one, but I don't think bullets and airplanes belong in the same room.
 
 [00:31:50] Art Bell:  
 Well, they don't, of course, but airplanes don't belong on 110-story skyscrapers or on our Pentagon either. You're right. You know, to keep the airplanes, if it takes that to keep them off, or it takes passengers rushing the hijackers, right? Then so be it.
