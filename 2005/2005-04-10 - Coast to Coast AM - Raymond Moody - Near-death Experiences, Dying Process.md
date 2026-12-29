@@ -599,7 +599,13 @@ All right, I didn't want to take you away from your story, the Australian story 
 Yes, talking about this man who came to see me from Australia, and what had happened to him was that his wife, they had been married many, many years, had a terrible illness, and she was just withering away. And one day, he was going to go out to the store for a few minutes, and so he just went into sat beside his wife who was in bed, and he said that she was transformed. He she seemed healthier than he had ever seen her before, and so of course at this point he concluded, Oh my God, she's getting better. She's going to live through this, and they had a very heartfelt conversation.
 
 [01:15:03] Art Bell:  
-Was it fey? Was it fey?
+Was it fey?
+
+[01:15:04] Raymond Moody:  
+And he-
+
+[01:15:05] Art Bell:  
+Was it fey?
 
 [01:15:06] Raymond Moody:  
 Yeah, absolutely. That she was right there on the verge of death, and so he went out of the house expecting that you know that his wife was going to recover.
@@ -994,10 +1000,10 @@ In other words, their serial killers are a blank to you.
 Yeah, yeah. I mean, you can get certain kinds of things, obviously, about them. I mean, obviously, they get a sexual thrill from the killing. You know, the they often have an orgasm at the point they kill the person, and that sort of thing. And so, to them, the act of killing is sexualized. But there's no real honesty to them. I mean, as I say, they just try to read you and then to manipulate you to feed back to you what they sense that you want to hear, so that you don't have a sense of a real person. It's interesting that in all those years, I never really met in that environment. I mean, serial killers-you just don't know what to make of them. But of the paranoid schizophrenic killers and that sort of thing, and the mass murderers, I never met up with anybody in that circumstance that I felt was evil per se. I mean, most of these things we all understand. For example, what resentment is, and you know, a lot of these guys, the mass murderers, it was just that resentments had built up to such a degree that one day they just sort of exploded. And yeah, I guess we've all exploded, and we've all had resentment. So we can all kind of imagine what that would be like. Evil is not something I even encountered in a in in forensic psychiatry situation. Although,
 
 [02:02:32] Art Bell:  
-Certainly.
+Fascinating.
 
 [02:02:33] Raymond Moody:  
-In other aspects of life, you see it going on.
+Certainly in other aspects of life, you see it going on.
 
 [02:02:37] Art Bell:  
 But in the cell blocks where mass murderers are locked up, serial killers, those kinds of people, you find them very hard to read. You, in other words, they're just trying to tell you what you want to hear, but not really explain what they feel.
@@ -1012,10 +1018,10 @@ Well, I guess that's why a program like mine does so well dealing in the paranor
 I haven't. No, I haven't.
 
 [02:04:00] Art Bell:  
-Nobody's seen it.
+Nobody's seen- Everybody has-
 
 [02:04:01] Raymond Moody:  
-Everybody has.
+I haven't. I really haven't.
 
 [02:04:02] Art Bell:  
 All right, well, it's one you've got to catch. It's called Medium, and it's extremely well done. What is your view of mediums in general?

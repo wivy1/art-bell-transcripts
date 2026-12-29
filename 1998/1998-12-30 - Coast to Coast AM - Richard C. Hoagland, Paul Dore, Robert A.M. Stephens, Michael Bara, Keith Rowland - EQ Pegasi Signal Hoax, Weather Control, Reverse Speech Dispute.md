@@ -1144,8 +1144,8 @@ On your show and on our website, I have said over and over again since last June
 [00:47:46] Paul Dore:  
 Based on the signal,
 
-[00:47:48] Richard C. Hoagland:  
-Paul. Please
+[00:47:47] Richard C. Hoagland:  
+I put these- Paul, please.
 
 [00:47:48] Paul Dore:  
 How do you calculate based on the signal?
@@ -2346,10 +2346,10 @@ And you're saying he's a serious, honest researcher. And you said that five minu
 I will qualify that very shortly. Do you want me to qualify it now?
 
 [01:46:08] Art Bell:  
-I think you want to. Yeah.
+I think you ought to. Yeah.
 
 [01:46:10] Robert A.M. Stephens:  
-May I? Do you want me to qualify it now?
+May I qua- Do you want me to qualify it now?
 
 [01:46:12] Art Bell:  
 Yes, sir.

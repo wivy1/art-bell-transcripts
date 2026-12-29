@@ -796,7 +796,10 @@ That's correct, Art.
 See, that's that'll really shake them up.
 
 [00:34:11] Robert O. Dean:  
-Let me tell you a little bit about how I got to this position.
+Let me tell you a little bit about how I got to this position, frankly.
+
+[00:34:11] Art Bell:  
+That, that'll really shake them up.
 
 [00:34:14] Art Bell:  
 Please do. Yes.
@@ -2393,13 +2396,19 @@ This is Ron in Bremerton, Washington. Okay, has to do with everything that Rober
 Okay, we don't have a lot of time, so go.
 
 [02:08:02] Caller 10 (Ron):  
-Okay, I'd spoken with you before about sitting in the front room of my house, and then all of a sudden finding myself at my father's house. Yeah.
+Okay, I'd spoken with you before about sitting in the front room of my house, and then all of a sudden finding myself at my father's house.
+
+[02:08:10] Art Bell:  
+Yeah. Oh yes.
+
+[02:08:11] Caller 10 (Ron):  
+California.
 
 [02:08:11] Art Bell:  
-Oh yes, I recall.
+I recall. Yes.
 
 [02:08:12] Caller 10 (Ron):  
-Yes, you had sort of cut me off a little early.
+You had sort of cut me off a little early.
 
 [02:08:14] Art Bell:  
 Well, it's going to happen again if you don't. So get it out.

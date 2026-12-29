@@ -434,13 +434,19 @@ Right. We just need to start looking at this, and of course, cloud seeding, thos
 Well, I've been over the past some number of years experimenting with a sort of a technology of my own regarding the power of the mind, or many minds, millions of minds, actually. And in a way, I regard weather control about the same way. In other words, you might get an effect, but you also might get utterly incalculable unintended consequences for doing this. You might produce rain somewhere, even as simple as cloud seeding, but you take the rain away from someplace else, don't you?
 
 [00:51:38] Jim Larranaga:  
-Exactly. I think that's the heart of the controversy, or even part of the conspiracy of this, if one does try to control the weather, it's like squeezing a balloon. You just that pressure has to go somewhere. Somebody's going to be downwind from a bad storm, or-
+Exactly. I think that's the heart of the controversy, or even part of the conspiracy of this, if one does try to control the weather, it's like squeezing a balloon. You just that pressure has to go somewhere. Somebody's going to be downwind from-
 
-[00:51:57] Art Bell:  
-Absolutely. Now, do so. Apparently, then we began. Are you suggesting a strong effort to control the weather in the Eisenhower administration? Is it yes?
+[00:51:55] Art Bell:  
+Yeah.
+
+[00:51:55] Jim Larranaga:  
+A bad storm, or-
+
+[00:51:56] Art Bell:  
+Yeah. Absolutely. Now, do- So apparently, then, we began, are you suggesting, a strong effort to control the weather in the Eisenhower administration? Is it-
 
 [00:52:09] Jim Larranaga:  
-No, late 1950s, close to 1957 in that area. Then by mid 1960s, during the Vietnam War, the Navy had a program called Project Popeye.
+Yes. No, late 1950s, close to 1957 in that area. Then by mid 1960s, during the Vietnam War, the Navy had a program called Project Popeye.
 
 [00:52:21] Art Bell:  
 Popeye.
@@ -1192,13 +1198,16 @@ Melts all my snow, and then I'll get 50 flights in a four-hour period above me, 
 Yes, I do.
 
 [01:46:23] Caller 8:  
-And next thing you know, they're predicting 2 to 5 centimeters of snow and possible freezing rain pellets consistently all winter long, and within a few days it warms up again. The blue skies want to come back, and next thing you know, they're out there spraying again. I've come to the conclusion now the winter is almost over that this whole winter has been manufactured. Now you got to imagine I'm in a ski area here. I have three ski hills within a 5-minute drive of me. There is no snow here, or an inch or two on the ground, which is basically nothing, and it's what they've manufactured. And I have fully come to the conclusion that the global warming is so bad this winter that they have had to manufacture this winter in order to fool the public into believing that everything is normal and everything
+And next thing you know, they're predicting 2 to 5 centimeters of snow and possible freezing rain pellets consistently all winter long, and within a few days it warms up again. The blue skies want to come back, and next thing you know, they're out there spraying again. I've come to the conclusion now the winter is almost over that this whole winter has been manufactured. Now you got to imagine I'm in a ski area here. I have three ski hills within a 5-minute drive of me. There is no snow here, or an inch or two on the ground, which is basically nothing, and it's what they've manufactured. And I have fully come to the conclusion that the global warming is so bad this winter that they have had to manufacture this winter in order to fool the public into believing that everything is normal and everything is rosy.
 
 [01:47:15] Art Bell:  
 Huh? That's really interesting.
 
-[01:47:17] Caller 8:  
-It is. I've taken hundreds and hundreds of photographs of this, and we'll give you an idea. The Winter Olympics started last Saturday, for example. And watching newspapers and listening to radio and stuff, I see they had a bit of a warm spell there, positive two, positive three degrees, leading into the Olympics on Thursday.
+[01:47:17] Jim Larranaga:  
+That is.
+
+[01:47:19] Caller 8:  
+I've taken hundreds and hundreds of photographs of this, and we'll give you an idea. The Winter Olympics started last Saturday, for example. And watching newspapers and listening to radio and stuff, I see they had a bit of a warm spell there, positive two, positive three degrees, leading into the Olympics on Thursday.
 
 [01:47:36] Art Bell:  
 Well, you know what, sir? I can tell you something else that's going on with regard to the Olympics. And I can't tell you exactly where I got this news. Well, yes, I can too. It's-
@@ -1444,10 +1453,16 @@ Okay. I distinctly remember during the winters that my all the grass would die i
 Congratulations, sir.
 
 [02:04:23] Caller 12 (Art):  
-I was wondering. I live right outside Chicago.
+I was wondering-
 
-[02:04:26] Art Bell:  
-Yeah. Yeah. So, if you look at what's going on in Chicago, and then you look north to you, Jim, and then north to the Canadians that have been going on talking this morning, and you look at again the story I read in Britain, same deal right now. Great Britain, we've got to understand this is not just here. They're mowing grass, as you just pointed out, sir, and things are growing that ought not be growing at this time of year. I mean, you're absolutely right. You live in a sort of a temperate area where, in the winter, everything gets brown and dies, or it used to anyway.
+[02:04:23] Jim Larranaga:  
+Where do you live?
+
+[02:04:24] Caller 12 (Art):  
+I live right outside Chicago. Yeah.
+
+[02:04:27] Art Bell:  
+Yeah. So, if you look at what's going on in Chicago, and then you look north to you, Jim, and then north to the Canadians that have been going on talking this morning, and you look at again the story I read in Britain, same deal right now. Great Britain, we've got to understand this is not just here. They're mowing grass, as you just pointed out, sir, and things are growing that ought not be growing at this time of year. I mean, you're absolutely right. You live in a sort of a temperate area where, in the winter, everything gets brown and dies, or it used to anyway.
 
 [02:05:00] Jim Larranaga:  
 Exactly. And what I've noticed too is, at least where I live, people will joke and say, "Well, hey, global warming's pretty great. You know, I don't have to shovel my driveway." And what they kind of miss the bigger picture here, and is as you mentioned, Art. It's a critical point where, when you warm up enough, that the planet almost the ecosystem snaps, and all of a sudden you can get a violent pattern of storms. It becomes very cold, and very cold quickly. In places like Minneapolis and Toronto, are gonna they could be ice age quickly. That this is the kind of thing that you have to begin cooling it now, that because otherwise the Earth will do its own cycle and it will cool itself.

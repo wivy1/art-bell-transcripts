@@ -2237,7 +2237,13 @@ And that should be separated from those who, you know, take the coca plant, for 
 And my also why are all of these things classified as narcotics when a narcotic is a certain thing?
 
 [03:18:20] Art Bell:  
-Well, they classify them as controlled substances. Yeah. Not all are narcotics. Just controlled substances. Got a law? Can't have them.
+Well, they classify them as controlled substances.
+
+[03:18:24] Caller 14:  
+Yeah.
+
+[03:18:24] Art Bell:  
+Not all are narcotics. Just controlled substances. Got a law? Can't have them.
 
 [03:18:31] Caller 14:  
 Right, right. But why would you classify something such as let's say cannabis as a narcotic when it's not an opium derivative?

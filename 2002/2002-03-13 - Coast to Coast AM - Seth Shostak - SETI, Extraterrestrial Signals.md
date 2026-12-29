@@ -217,16 +217,16 @@ And that's that was the problem with doing that in the first place because we pa
 Well, what bothers me about listening to the president is that his words, it's not such a subtle shift in policy, you know. It's kind of blatant. It's like saying, "Well, we're not going to get him, but here's how we're going to declare a victory, even though we don't have him."
 
 [00:32:25] Caller 3:  
-Well, yeah. I mean, he's showing us the recipe to the doublespeak, but you know, the very fact that we've got to hear it is what bothers me. Yeah,
+Well, yeah. I mean, he's showing us the recipe to the doublespeak, but you know, the very fact that we've got to hear it is what bothers me.
 
-[00:32:32] Art Bell:  
-I'm with you.
+[00:32:31] Art Bell:  
+Yeah, I'm with you.
 
 [00:32:32] Caller 3:  
-Hey, I got one other quick thing for you, man.
+But hey, I got one other quick thing for you, man.
 
 [00:32:35] Art Bell:  
-Sure, sure.
+Sure, sure, sure.
 
 [00:32:37] Caller 3:  
 Bumper music. You got to go with a David Bowie song called "Five Years," which is a song about the end of the world is coming in five years and how the world reacts to it.
@@ -253,13 +253,19 @@ It's off of his landmark "Rise and Fall of Ziggy Stardust and the Spiders from M
 I promise, I will listen. All right.
 
 [00:32:59] Caller 3:  
-And I also wanted to ask you why did you bring up the 12th planet to Ed Dames the other night? You know that whole thing's been
+And I also wanted to ask you why did you bring up the 12th planet to Ed Dames the other night? You know that whole thing's been-
 
-[00:33:07] Art Bell:  
-Nibiru. Yeah, Nibiru. Yeah.
+[00:33:05] Art Bell:  
+Tenth planet. Tenth planet.
+
+[00:33:07] Caller 3:  
+Nibiru.
+
+[00:33:08] Art Bell:  
+Yeah, Nibiru. Yeah.
 
 [00:33:09] Caller 3:  
-Yeah, it it's the whole thing's been freaking me out for a couple weeks.
+Yeah, it's the whole thing's been freaking me out for a couple weeks.
 
 [00:33:14] Art Bell:  
 Well, you know, people say, "God, what trash, what baloney, what tabloid stuff." But you know what? abcnews.com has a big story about it. There is something apparently out there.

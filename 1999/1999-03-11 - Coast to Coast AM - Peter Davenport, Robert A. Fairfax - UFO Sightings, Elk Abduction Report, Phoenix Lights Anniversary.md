@@ -2049,10 +2049,10 @@ Okay. For one thing, the reason that we have physical life is to grow our spirit
 Well, you know what? I'm fed up with the whole thing, and I think that we should work on being able to take some of it with us when we go.
 
 [02:17:30] Caller 10 (Tim):  
-Ah, well, take our spirit with us.
+Ah, well, take our spirit with us. Absolutely.
 
 [02:17:32] Art Bell:  
-Absolutely. No, no, no, no, no. I'm talking about CDs, investments of various sorts, money.
+No, no, no, no, no. I'm talking about CDs, investments of various sorts, money.
 
 [02:17:42] Caller 10 (Tim):  
 Yeah. Memories.
@@ -2849,10 +2849,10 @@ Yeah. Will the internet cause interference? If I'm listening.
 Yes.
 
 [02:54:16] Caller 22:  
-Oh well. Okay.
+Oh, it will. Okay.
 
 [02:54:17] Art Bell:  
-Oh yes. Anything? Particularly the internet. Hell, that's running a minute behind, probably.
+Oh yes. Anything, particularly the internet. Hell, that's running a minute behind, probably.
 
 [02:54:22] Caller 22:  
 Okay. Sorry about that.
@@ -3218,7 +3218,13 @@ Oh, now what was that in the background that I just heard?
 When now?
 
 [03:08:07] Art Bell:  
-Yeah, that was like your wife or your-
+Yeah.
+
+[03:08:08] Caller 24 (Greg):  
+Now.
+
+[03:08:08] Art Bell:  
+That was like your wife or your-
 
 [03:08:09] Caller 24 (Greg):  
 Oh, that's my wife. Yeah.
@@ -3233,7 +3239,7 @@ She says, "What did you say?" It was a loud rumbling sound.
 A loud low rumbling sound.
 
 [03:08:19] Caller 24 (Greg):  
-No, okay. Now all your reports were these V-shaped objects.
+Rumbling sound, okay. Now all your reports were these V-shaped objects?
 
 [03:08:23] Art Bell:  
 Yeah, all yes.

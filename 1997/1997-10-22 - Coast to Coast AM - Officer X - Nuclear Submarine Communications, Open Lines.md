@@ -1172,10 +1172,10 @@ Yes, obviously. Well, I shouldn't say obviously, but in my opinion, somebody got
 Yeah. Well, there's another researcher, an author, Alex Constantine, who's the author of Psychic Dictatorship in the USA, as well as Barbara Honegger, who wrote The October Surprise and was in the Reagan Justice Department from '80 to '83.
 
 [01:49:18] Art Bell:  
-Right.
+Right. Right.
 
 [01:49:19] Caller 6 (Patrick):  
-Right. Have spoken about this, and they both feel, if I'm not mistaken, that the money that was supposedly going into Star Wars research was actually going into mind control technology and non-lethal weaponry and areas in that regard. All right, well, kind of the black budget. All right, I have numbers for them if you'd like those off the air that I could.
+Have spoken about this, and they both feel, if I'm not mistaken, that the money that was supposedly going into Star Wars research was actually going into mind control technology and non-lethal weaponry and areas in that regard. All right, well, kind of the black budget. All right, I have numbers for them if you'd like those off the air that I could.
 
 [01:49:45] Art Bell:  
 Yes, you will have to get them to me though by email or snail mail or what

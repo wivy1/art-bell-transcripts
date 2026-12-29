@@ -1275,10 +1275,16 @@ Hello, Brian.
 Hi, Miss Riley. I'm a 20-year veteran United States Air Force. I was enlisted in 1975. I was at Keesler Air Force Base in Biloxi, Mississippi, and I noticed earlier you mentioned there were 1,200 cases. I had gotten a shot. I think that's the year they had the Legionnaires' disease, and I remember that they made everybody go to three different locations. They had mandatory shots. I went to a club annex and a student triangle. Received my shots, and that night I was ill, sicker than I had ever been. I had every blanket in the house on, and the neighbor even came by and gave my wife the blankets, more blankets for me. The next day I went to the sick call, and I went through triage. I remember the female airman was nice. She asked me where I had gotten my shot, what were my problems, and next thing you know, another fella came over to me, and he just basically yelled at me. Told me I was okay, take some aspirins, get back to work. Later on, I had found out that there were different shots, and someone told me that they were testing us. They were testing the medicine that they were going to release to the public.
 
 [02:21:08] Joyce Riley:  
-Well, I can't say what the specific experiment was at that time, but I will tell you that in the 1970s, late 1960s, they were doing experiments for the same mycoplasma that the Gulf War veterans now have. It was a shot that was given, I believe, sub Q as a flu shot, possibly, and I'm not sure on that, but I believe that to be true. I'm sorry?
+Well, I can't say what the specific experiment was at that time, but I will tell you that in the 1970s, late 1960s, they were doing experiments for the same mycoplasma that the Gulf War veterans now have. It was a shot that was given, I believe, sub Q as a flu shot, possibly, and I'm not sure on that, but I believe that to be true.
+
+[02:21:28] Caller 8 (Brian):  
+Are there, are-
+
+[02:21:28] Joyce Riley:  
+And it was- I'm sorry?
 
 [02:21:30] Caller 8 (Brian):  
-Excuse me. Is there a listing of questionable shots? I have all my shot records that I was ever issued. Once they filled up, I retained them and got new shot records. Is there a possibility that these can be checked to see?
+Excuse me, excuse me. Are there, are there, is there a listing of questionable shots? I have all my shot records that I was ever issued. Once they filled up, I retained them and got new shot records. Is there a possibility that these can be checked to see?
 
 [02:21:44] Joyce Riley:  
 Well, there's really no way because a lot of the times they were labeled something that they were not because if you're receiving an experimental vaccine, they're certainly not going to put it in your record. So we've had physicians tell us that they were labeled differently than what they really got. Many times you were told you were getting a flu shot and it was not. But at Keesler, I have received a letter from the lieutenant colonel that did tell me, in fact, that that was an experimental vaccine for the or experimental shot for the mycoplasma. A lot of times they used basic training to give these shots because they didn't want to waste the military people that were already trained should something happen. A lot of times people came down with meningitis and got very ill after these vaccines. But what we saw was the testing for proprietary pharmaceutical companies to be able to go out and market them in a larger scale by utilizing the military as a test group. And during the Gulf War, we know that an anti-AIDS vaccine was used on us against our will, without our knowledge. And this is what we're asking to be stopped. We want a moratorium for us being their guinea pigs.

@@ -1060,7 +1060,19 @@ Where are you, David?
 I'm in Waco.
 
 [00:43:56] Art Bell:  
-Waco, Waco, Texas. All right. Yes. One of the insanities. Yeah. What do you think?
+Waco, Waco, Texas. All right.
+
+[00:43:59] Caller 16 (David):  
+Yes.
+
+[00:44:00] Art Bell:  
+All right.
+
+[00:44:00] Caller 16 (David):  
+One of the insanities.
+
+[00:44:02] Art Bell:  
+Yeah. What do you think?
 
 [00:44:05] Caller 16 (David):  
 I have come up with that there will be a great spilling of foreign oil, not unlike the Exxon Valdez accident.
@@ -3556,7 +3568,13 @@ Well, I've been getting emails from JC. I should-
 Oh boy.
 
 [02:34:22] Art Bell:  
-I should reveal. Actually, JC and Edna both. I'm not convinced that Edna is any real relation of JC's, but certainly in some way related. It may even be JC for all I know. A lot of people thought JC was Phil Hendrie. It just isn't true. Or if it is, then it's Phil Hendrie getting through as Phil Hendrie, because it's. I guarantee you, none of this is planted. JC, wherever he is out there, is a real human being, despite audio evidence that would seem to lead to the contrary. Yeah. All right.
+I should reveal. Actually, JC and Edna both. I'm not convinced that Edna is any real relation of JC's, but certainly in some way related. It may even be JC for all I know. A lot of people thought JC was Phil Hendrie. It just isn't true. Or if it is, then it's Phil Hendrie getting through as Phil Hendrie, because it's. I guarantee you, none of this is planted. JC, wherever he is out there, is a real human being, despite audio evidence that would seem to lead to the contrary.
+
+[02:35:00] Caller 58 (Bob and Linda):  
+Yeah.
+
+[02:35:01] Art Bell:  
+All right.
 
 [02:35:01] Caller 58 (Bob and Linda):  
 I can agree with you.

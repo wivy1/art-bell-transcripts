@@ -328,7 +328,13 @@ That's all correct. How did you and why did you decide to try and sell this for 
 Well, first of all, it's worth if it is if it represents the science of the future, then essentially its value is infinite.
 
 [00:21:35] Art Bell:  
-That's certainly true. Yes. I mean, if it's anti-gravity, I mean, there's no question about it. 9 million is a pittance, absolute pittance.
+That's certainly true. Yes.
+
+[00:21:37] James Hughes:  
+Yeah.
+
+[00:21:37] Art Bell:  
+I mean, if it's anti-gravity, I mean, there's no question about it. 9 million is a pittance, absolute pittance.
 
 [00:21:41] James Hughes:  
 Yeah, sure.

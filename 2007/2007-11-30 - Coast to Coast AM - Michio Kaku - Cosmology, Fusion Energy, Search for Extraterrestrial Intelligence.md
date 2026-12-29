@@ -149,13 +149,13 @@ All right, one second.
 It's very important because we get you on here live without a screener, so we can't have the echo.
 
 [00:28:39] Caller 3 (Eric):  
-Oh, I can't believe I'm on here.
+Oh, I can't believe I'm on the air, sir.
 
 [00:28:41] Art Bell:  
-You are.
+You are. Yes.
 
 [00:28:42] Caller 3 (Eric):  
-Yeah. Oh, hello, Art. It's great to talk to you. Today I saw a triangular-shaped aircraft in the air about eight o'clock today.
+Oh, hello, Art. It's great to talk to you. Today I saw a triangular-shaped aircraft in the air about eight o'clock today.
 
 [00:28:50] Art Bell:  
 They're out there, all right.

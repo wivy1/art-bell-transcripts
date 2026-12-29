@@ -1088,10 +1088,10 @@ I would consider it to be highly unlikely, but certainly there's no one in the s
 Actually, Doctor, NASA, NASA had a proposal, pretty wild stuff, to move the Earth. Now, I don't know whether you heard about that or not.
 
 [01:20:39] Ramon E. Lopez:  
-No, I didn't hear about that one. I would love to see where they're going to put the lever. Well,
+No, I didn't hear about that one. I would love to see where they're going to put the lever.
 
 [01:20:43] Art Bell:  
-Here's what they said. They said that what you would do is get a big rock that is not headed toward Earth, but in our general direction, and find a way to redirect it in our general direction, and not have it hit Earth, but have it instead make a very close you know, brazing the atmosphere. Something so massive that it would literally throw us out of orbit and take us a little further away from the sun. They said until things had cooled off a bit, so to speak, and then you would do the reverse process and bring us back. Now, I didn't think a whole lot of the proposal when I read it, but it was a real proposal in front of NASA or in NASA.
+What- well, here's what they said. They said that what you would do is get a big rock that is not headed toward Earth, but in our general direction, and find a way to redirect it in our general direction, and not have it hit Earth, but have it instead make a very close you know, brazing the atmosphere. Something so massive that it would literally throw us out of orbit and take us a little further away from the sun. They said until things had cooled off a bit, so to speak, and then you would do the reverse process and bring us back. Now, I didn't think a whole lot of the proposal when I read it, but it was a real proposal in front of NASA or in NASA.
 
 [01:21:27] Ramon E. Lopez:  
 I can believe that some people might, you know, throw out a crazy idea like that. I doubt that it would get much of an audience. We do have a very large rock near us, of course. It's called the moon.
@@ -1454,7 +1454,19 @@ Akhenaten in Egypt.
 Is it reasonable to speculate? And I know you probably hate that word in your business, but isn't it possible that the sun actually affects human activity, human attitudes, human behavior?
 
 [01:51:54] Ramon E. Lopez:  
-I suspect that that's true, but it's probably very much psychological and conditioned through our cultures. I mean, we know, for example, that light affects people's moods. People become much more depressed during winter time. And boy, you go up to the northern countries. One feature of northern European countries is a lot of strong drink. They all have some kind of clear liquor, you know, be it aquavit or vodka or whatever.
+I suspect that that's true, but it's probably very much psychological and conditioned through our cultures. I mean, we know, for example, that light affects people's moods.
+
+[01:52:04] Art Bell:  
+Oh, yeah.
+
+[01:52:04] Ramon E. Lopez:  
+People become much more depressed during winter time.
+
+[01:52:08] Art Bell:  
+That's right.
+
+[01:52:09] Ramon E. Lopez:  
+And boy, you go up to the northern countries. One feature of northern European countries is a lot of strong drink. They all have some kind of clear liquor, you know, be it aquavit or vodka or whatever.
 
 [01:52:21] Art Bell:  
 Hey, listen, I lived in Anchorage, Alaska, for three years, and trust me when I tell you, Alaska parties all winter long. I mean, the booze flows. There's nothing but parties all winter long.
@@ -1535,13 +1547,13 @@ I do not know of any clear statistical evidence that that is the case. I would n
 Well, then, then with respect to what the police would tell you, the cop on the beat would tell you, you say there probably is something to that.
 
 [01:58:16] Ramon E. Lopez:  
-I don't know. I don't know. I've heard you know I've heard a lot of these anecdotes, and many people have said yes. In my experience, but as one researcher, actually an education researcher, said that statistics is not the plural of anecdote.
+I don't know. I don't know. I've heard you know I've heard a lot of these anecdotes, and many people have said yes. In my experience, but as one researcher, actually an education researcher, said that statistics is not the plural of anecdote. So-
 
 [01:58:38] Art Bell:  
-Statistics are sort of anecdotal.
+Statistics are sort of anecdotal. Well,
 
 [01:58:39] Ramon E. Lopez:  
-Well, you know, I don't know whether there whether anyone has done a serious study to really establish what are correlations here, and then if you get a correlation, have you got some kind of mechanism?
+You know, I don't know whether there whether anyone has done a serious study to really establish what are correlations here, and then if you get a correlation, have you got some kind of mechanism?
 
 [01:58:51] Art Bell:  
 Well, how much anecdotal evidence do you need to create a statistic?
@@ -1853,10 +1865,16 @@ I had read some stuff about the Antarctic ozone hole, but I really don't know ab
 I see. Well, yes, there has been a depletion, I know, across North America, but I'll ask around about that one. And again, going back to we were discussing. Remember, Gravity and magnetic field. There's no relationship, as far as you know, between gravity and the magnetic field of a given planet.
 
 [02:23:24] Ramon E. Lopez:  
-That's correct. Now, now, how? Well, although the outer planets have got bigger magnetic fields...
+That's correct.
 
-[02:23:30] Art Bell:  
-The reason I ask this, Doctor, is because we don't seem to understand everything about what gravity is. Is that fair to say?
+[02:23:26] Art Bell:  
+Now, now, how-
+
+[02:23:27] Ramon E. Lopez:  
+Well, although the big outer planets have got bigger magnetic fields...
+
+[02:23:28] Art Bell:  
+The reason I ask this- The reason I ask this, Doctor, is because we don't seem to understand everything about what gravity is. Is that fair to say?
 
 [02:23:40] Ramon E. Lopez:  
 That's definitely fair to say.

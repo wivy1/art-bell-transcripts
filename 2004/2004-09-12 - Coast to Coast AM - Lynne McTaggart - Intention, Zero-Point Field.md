@@ -289,10 +289,10 @@ It certainly looks that way right now, doesn't it?
 Oh yes, sir. Remember last Sunday evening we were waiting on it and on Labor Day our power went out you know early in the evening didn't come back on for about 28 hours
 
 [00:24:37] Art Bell:  
-28 hours. Oh yeah.
+28 hours.
 
-[00:24:39] Caller 5:  
-And that was 500,000 Georgians
+[00:24:38] Caller 5:  
+Oh yeah, and that was 500,000 Georgians without power.
 
 [00:24:41] Art Bell:  
 Yeah, when your power goes out for 28 hours you realize how much power means to you.

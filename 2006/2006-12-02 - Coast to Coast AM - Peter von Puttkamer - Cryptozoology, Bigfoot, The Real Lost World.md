@@ -58,10 +58,10 @@ Completely silent.
 In fact, would you describe it as floating and/or defying gravity, but not flying, not having speed to aerodynamically navigate the sky?
 
 [00:27:39] Caller 1 (Spencer):  
-No. Well, this thing seemed pretty intent on where it was going. No.
+No. Well, this thing seemed pretty intent on where it was going.
 
 [00:27:44] Art Bell:  
-What I mean is was it going so slowly that it wasn't flying? I mean, traditionally planes have to go fast enough to have lift.
+No, what I mean is, what I mean is, was it going so slowly that it wasn't flying? I mean, traditionally planes have to go fast enough to have lift.
 
 [00:27:52] Caller 1 (Spencer):  
 Oh yes, yes. No, this thing was cruising rather slow, rather slow, and it wasn't a blimp either. It was just so low, and the moonlight at that night. It was in October. Was was really well, and again, this is off from the highway in the hills, going into like the San Ramon area of California, and you know, there's a lot of canyons out there. But this thing was flying real low. It crosses over from my right to my left over these trees, and after it crosses over this road, there's just some, you know, some cattle farms right out there, just a bunch of grazing land and some small foothills. But this thing comes over and it's just just kissing over these foothills, Art, and it looks like it's doing like a platter effect. It doesn't like it's not rising vertically at once, but like almost like kind of fishtailing over these little hills. And I tried to keep up with it, but it was going a little faster than say 70 miles an hour.

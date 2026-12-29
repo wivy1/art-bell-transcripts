@@ -540,7 +540,13 @@ And that's been the politically acceptable point of view of the media and so man
 Yeah, but what it does is it makes them angry. Not only that, but you say past the political discussion stage. Listen to the presidential debates. When have they brought up this subject so far? Not-
 
 [01:02:32] Linda Moulton Howe:  
-Yes. What- yes, exactly, and that is true. I do not understand why Al Gore, for example, who has championed global warming as a fact long before his other political counterparts, has not really talked about it at all. What I meant by past political rhetoric is that where it has been only a subject that was considered to be controversial and something that people questioned whether it was real. This is what I mean. It's past that stage.
+Yes. What- yes, exactly, and that is true. I do not understand why Al Gore, for example, who has championed global warming as a fact-
+
+[01:02:42] Art Bell:  
+Yeah.
+
+[01:02:42] Linda Moulton Howe:  
+Long before his other political counterparts, has not really talked about it at all. What I meant by past political rhetoric is that where it has been only a subject that was considered to be controversial and something that people questioned whether it was real. This is what I mean. It's past that stage.
 
 [01:03:05] Art Bell:  
 In other words, science is no longer questioned.

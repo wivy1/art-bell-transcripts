@@ -2795,7 +2795,13 @@ This was recently done for Lotus Notes. Part of the European, a few countries ov
 All right, are there? Are they related to the government?
 
 [02:44:23] Pete Shipley:  
-Okay, are we all familiar with the Enigma system, the one that we broke in World War II by the Germans?
+Okay, are we all familiar with the Enigma system, the one that we broke in World War II-
+
+[02:44:27] Art Bell:  
+No.
+
+[02:44:27] Pete Shipley:  
+-by the Germans?
 
 [02:44:28] Art Bell:  
 Well, yes, I think I heard of it. Yes.

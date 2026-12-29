@@ -1037,7 +1037,7 @@ Yes, I was wondering if your guest- I've started a course in alternative medicin
 All right. Thank you.
 
 [01:28:24] Lindsey Williams:  
-There are many, many alternative medicines that work, and many, many such as you've just mentioned, that are being proposed by the colleges around the country. I suggest anyone that you feel that works for you is what you should do.
+There are many, many alternative medicines that work, and many, many different ideas such as you've just mentioned, that are being proposed by the colleges around the country. I suggest anyone that you feel that works for you is what you should do.
 
 [01:28:43] Art Bell:  
 Lindsey, there's a there are a lot of doctors out there, and you as you point out, they've got a license, but not all doctors are money grubbing golf course playing business people. There are doctors out there pledged to and faithful to the oath they took, and they want to cure. And I'm convinced of it. And so, where are all these doctors? If this alternative stuff is so good, then it seems to me at least a percentage of the doctors, the good ones, would be out there screaming at the top of their lungs about what would really cure somebody. Where are these doctors?

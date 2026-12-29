@@ -197,13 +197,13 @@ Very good. Hold tight. We're at the bottom of the hour. We'll be right back. Thi
 Call Art Bell, toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [00:20:52] Art Bell:  
-It certainly is. Good morning, everybody. I'm Art Bell. My guest is Robert Anton Wilson, a true Discordian, and if I got my Flynts and Guccione's mixed up, of course it was Flynt for Hustler and Guccione for Penthouse, and Mr. Guccione's magazine would like to interview me, and I said, "Fine, let me interview him. We'll trade interviews. Be interesting. People out on the edge-they're always interesting. Robert Anton Wilson is definitely one of those. We'll get back to him in a moment. Back now to Robert Anton Wilson. Robert, hi there.
+It certainly is. Good morning, everybody. I'm Art Bell. My guest is Robert Anton Wilson, a true Discordian, and if I got my Flynts and Guccione's mixed up, of course it was Flynt for Hustler and Guccione for Penthouse, and Mr. Guccione's magazine would like to interview me, and I said, "Fine, let me interview him. We'll trade interviews. Be interesting. People out on the edge-they're always interesting. Robert Anton Wilson is definitely one of those. We'll get back to him in a moment. Back now to Robert Anton Wilson. Robert?
 
 [00:21:32] Robert Anton Wilson:  
-Hi.
+Hi there.
 
 [00:21:33] Art Bell:  
-What is Discordia, Robert?
+Hi. What is Discordia, Robert?
 
 [00:21:38] Robert Anton Wilson:  
 Well, Discordia is the Roman name for the Greek goddess Eris, who's the goddess of chaos, discord, confusion, bureaucracy, and international relations.
@@ -1289,10 +1289,22 @@ Yes, sometimes.
 Sometimes. All right, let's do it again sometime, my friend.
 
 [01:20:52] Robert Anton Wilson:  
-Okay, but thanks. Thanks a lot.
+Okay, let's.
+
+[01:20:53] Art Bell:  
+Thanks.
+
+[01:20:53] Robert Anton Wilson:  
+Thanks a lot. I enjoyed this.
 
 [01:20:54] Art Bell:  
-See you later. Yeah, take care. Bye. Robert Anton Wilson, and there's a lot we didn't get to, so we will have him back. Obviously, a lot of you wanted him on. You asked for it, you got it. Another person, I should tell you tomorrow night. By the way, Dannion Brinkley. Assuming he gets me his phone number, Dannion, you're supposed to be getting me that phone number. If you're out there, Dannion Brinkley will be here, and he's really something. And let me tell you, somebody I'm working on actually who wrote me a letter, and his name is Leonard Nimoy. So Leonard wrote me a letter that was interesting too, and he said, "Well, here's some stuff I've done, and I'd love to be on the show, love to talk to you." And then he forgot to give me a phone number, so I finally tracked that phone number down, and we're going to be lining up Leonard Nimoy for you shortly. That should be very interesting as well. So, there's a full moon out there tonight. You know, have you seen it? There are always nights, good nights, to do open line talk radio. Robert Anton Wilson has set us up well. That's next from the High Desert.
+See you later. Yeah, take care.
+
+[01:20:56] Robert Anton Wilson:  
+Bye.
+
+[01:20:56] Art Bell:  
+Robert Anton Wilson, and there's a lot we didn't get to, so we will have him back. Obviously, a lot of you wanted him on. You asked for it, you got it. Another person, I should tell you tomorrow night. By the way, Dannion Brinkley. Assuming he gets me his phone number, Dannion, you're supposed to be getting me that phone number. If you're out there, Dannion Brinkley will be here, and he's really something. And let me tell you, somebody I'm working on actually who wrote me a letter, and his name is Leonard Nimoy. So Leonard wrote me a letter that was interesting too, and he said, "Well, here's some stuff I've done, and I'd love to be on the show, love to talk to you." And then he forgot to give me a phone number, so I finally tracked that phone number down, and we're going to be lining up Leonard Nimoy for you shortly. That should be very interesting as well. So, there's a full moon out there tonight. You know, have you seen it? There are always nights, good nights, to do open line talk radio. Robert Anton Wilson has set us up well. That's next from the High Desert.
 
 [01:22:39] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.

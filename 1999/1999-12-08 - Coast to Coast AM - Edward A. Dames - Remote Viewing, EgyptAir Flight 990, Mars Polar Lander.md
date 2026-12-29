@@ -992,7 +992,13 @@ We're going to pinpoint it. We're going to put an X right on the location, and w
 And when you do,
 
 [01:11:44] Edward A. Dames:  
-Well, we're going to do it incrementally. First, we'll narrow it down. So what we'll do on it, we'll set aside a separate section on our website for this project. And as we work it, we'll show you what we've got. So, for instance, we already know in Chai Tech that the Ark is extant, that it exists. The reason we know this is because I employed my military team. I was training an operations officer for this country's psychic warfare team, not warfare, but psychic intelligence collection team. Right. And I used the team to to as an advanced training project, so to speak, to locate the ark, to take a look at it, see if it was real, and it was.
+Well, we're going to do it incrementally. First, we'll narrow it down. So what we'll do on it, we'll set aside a separate section on our website for this project. And as we work it, we'll show you what we've got. So, for instance, we already know in Chai Tech that the Ark is extant, that it exists. The reason we know this is because I employed my military team. I was training an operations officer for this country's psychic warfare team, not warfare, but psychic intelligence collection team.
+
+[01:12:12] Art Bell:  
+Right.
+
+[01:12:13] Edward A. Dames:  
+And I used the team to to as an advanced training project, so to speak, to locate the ark, to take a look at it, see if it was real, and it was.
 
 [01:12:24] Edward A. Dames:  
 The ark is real. The ark of the covenant is real. So we want to know now: is it intact? Are its contents in separate places? If so, where are they? Could it be opened, Ed? Should it be opened? Ah, that's not for me to decide. It's not. If it should be, it will be. But we're going to go for this one. I remember when I ran the spy team. I thought, why mess around with all these closed secret institutes in China and the Soviet Union and potential threat countries? Let's go for the juggler. Let's let's go after the sanctum sanctorum of Soviet decision makers, the Soviet Defense Council. Let's remote view their meetings and see what not only the intent of the Russians were in terms of military operations, but what their secrets were. So I did that. It's a great it's a great step. And now I think in terms of a symbol of a renewed connection between man and God. That pinpointing the Ark of the Covenant would be a good project. Let us say
@@ -1352,7 +1358,13 @@ All right, all right, Ed. That is an interesting question. Will the nature of hu
 At first, it'll be barbarism, and then after the real changes, it'll be a better age.
 
 [01:33:44] Art Bell:  
-Better times coming, but it's going to get worse before it gets better. Yeah. Another fact. Please ask Ed when the ice, the Arctic and/or Antarctic melts. Will we find evidence? Do you suppose of a lost civilization there, Atlantis, whatever else might have been before? Will it suddenly appear?
+Better times coming, but it's going to get worse before it gets better.
+
+[01:33:48] Edward A. Dames:  
+Yeah.
+
+[01:33:49] Art Bell:  
+Mm-hmm. Another fax. Please ask Ed when the ice, the Arctic and/or Antarctic melts. Will we find evidence? Do you suppose of a lost civilization there, Atlantis, whatever else might have been before? Will it suddenly appear?
 
 [01:34:10] Edward A. Dames:  
 I have not remote viewed, nor have any of my students or graduates that I know of remote viewed that art. So I don't.

@@ -623,7 +623,13 @@ One: Does reverse speech exist in foreign languages?
 Yes, it does. I am currently training a student from Germany right now. What we are finding is that the reversals are occurring in the language that you are thinking in at the time. So if you are speaking in English but thinking in German and translating, the reversals will be in German.
 
 [00:34:53] Art Bell:  
-Wow! Now that's really impressive. Yeah. That's really impressive. Now it must be tough for you because you can't be conversant in all these languages.
+Wow! Now that's really impressive.
+
+[00:34:56] David John Oates:  
+Yeah.
+
+[00:34:56] Art Bell:  
+That's really impressive. Now it must be tough for you because you can't be conversant in all these languages.
 
 [00:35:04] David John Oates:  
 We actually have quite a problem now because my German student is currently lecturing in Germany this week, and we're getting a fair bit of interest from there. And so I have a problem on my hands because I have to go there next year to teach a training class.
@@ -3152,7 +3158,19 @@ All right.
 Did he say that his stutter led him into that line of work, like to study speech?
 
 [02:50:30] Art Bell:  
-That's correct. Yes. Obviously, he would be very, very interested in speech patterns, and so that's what led him there. Sure.
+That's correct. Yes.
+
+[02:50:31] Caller 19 (Jane):  
+Uh-huh. I thought maybe so.
+
+[02:50:31] Art Bell:  
+Obviously, he would be very, very interested in speech patterns, and
+
+[02:50:35] Caller 19 (Jane):  
+Yeah.
+
+[02:50:35] Art Bell:  
+so that's what led him there. Sure.
 
 [02:50:37] Caller 19 (Jane):  
 Yeah. Okay. And did you? And then another caller said something about rock music and backward masking. Did y'all talk about that?

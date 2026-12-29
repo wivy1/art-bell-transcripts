@@ -473,22 +473,22 @@ Yes, turn your radio off. Ah, yes, turn those things. See, fouls you all up, fol
 This is John in Atlanta.
 
 [00:39:01] Art Bell:  
-Oh, Atlanta.
+Oh, Atlanta. Yes, sir.
 
 [00:39:03] Caller 5 (John):  
-Yes, sir. Yes, it's quite a long way away. Anyway, I noticed that you put a symbol of mine up on your homepage.
+Yes, it's quite a long way away. Anyway, I noticed that you put a symbol of mine up on your homepage.
 
 [00:39:10] Art Bell:  
 Oh, are you the one who did the symbol?
 
 [00:39:14] Caller 5 (John):  
-I did one of them.
+Well, I did one of them, yes.
 
 [00:39:15] Art Bell:  
-Yes, one of them. Okay, one of them.
+One of them. Okay.
 
-[00:39:18] Caller 5 (John):  
-The blue one, geometric symbol that you had in there. I was like, oh, thanks to your webmaster. Sure, putting that up there for me. Have you had anybody else calling about that?
+[00:39:16] Caller 5 (John):  
+One of them, the blue one, geometric symbol that you had in there. I was like, oh, thanks to your webmaster. Sure, putting that up there for me. Have you had anybody else calling about that?
 
 [00:39:27] Art Bell:  
 Ah, oh, we've had a great many, not so many call-ins, but lots of email and communication about the geometric symbols.

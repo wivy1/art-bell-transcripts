@@ -1497,10 +1497,10 @@ Huh. For east of the Rockies, actually, you're on the air with Captain Bill Mill
 Hi, Tim from La Crosse.
 
 [01:25:22] Art Bell:  
-La Crosse, Wisconsin.
+La Crosse, Wisconsin. Yes, sir.
 
 [01:25:24] Caller 15 (Tim):  
-Yes, sir. Yep. Let me get this radio.
+Yep. Let me get this radio off.
 
 [01:25:25] Art Bell:  
 All right. We don't have a lot of time here, so

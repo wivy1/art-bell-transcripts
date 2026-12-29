@@ -572,7 +572,13 @@ Yeah. Right. So, what kind of dreams do you think they have?
 Well, I would bet they have dreams of God and the people who they love who have died before them. You know how people have had near-death experiences. Their loved ones, a lot of times, will come to them and beckon them forward into the light. And I would bet that's what their dream is. It's very similar to a near-death experience, and then becomes one.
 
 [01:03:03] Art Bell:  
-And then becomes one. Yeah.
+And then becomes one.
+
+[01:03:04] Lauri Quinn Loewenberg:  
+Yeah.
+
+[01:03:04] Art Bell:  
+Yeah.
 
 [01:03:05] Katia Romanoff:  
 Now there have been studies done about dreams that point to impending death, and there are cases. There's one case I remember.
@@ -611,10 +617,10 @@ Yeah, see, it's very symbolic.
 Oh, that's really interesting.
 
 [01:03:52] Katia Romanoff:  
-Yeah, so there are studies where people will report their dreams every day, and then of course they perish later in the day. So then they remember those. They record the dreams that the person had, but as they are dying, I don't know what they might be dreaming because it depends on the physiological condition. Yeah,
+Yeah, so there are studies where people will report their dreams every day, and then of course they perish later in the day. So then they remember those. They record the dreams that the person had, but as they are dying, I don't know what they might be dreaming because it depends on the physiological conditions going on in that brain.
 
 [01:04:12] Art Bell:  
-Of course. Obviously, as you point out, we can't ask. Right, hold on, ladies. We'll be right back. I sleep twice every day, which makes me a day tripper. Sorry, I couldn't resist.
+Yeah, and of course, obviously, as you point out, we can't ask. All right, hold on, ladies. We'll be right back. I sleep twice every day, which makes me a day tripper. Sorry, I couldn't resist.
 
 [01:06:30] Art Bell:  
 This is my Monday, everybody. Good morning. But it's kind of not like a Monday, as in the song, because I love being here.

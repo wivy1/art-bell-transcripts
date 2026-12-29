@@ -516,10 +516,22 @@ Well, I waited 45 years to break a bone.
 I don't know. I broke mine. Where'd you break it?
 
 [00:33:03] Albert Taylor:  
-Right at the elbow. I broke. Matter of fact, I have pins right now in my elbow.
+Right at the elbow.
+
+[00:33:05] Art Bell:  
+I broke-
+
+[00:33:05] Albert Taylor:  
+Matter of fact, I have pins right now in my elbow.
 
 [00:33:07] Art Bell:  
-Really? I broke mine 2 inches above the elbow.
+Really?
+
+[00:33:08] Albert Taylor:  
+Mm-hmm.
+
+[00:33:08] Art Bell:  
+I broke mine 2 inches above the elbow.
 
 [00:33:11] Albert Taylor:  
 Ah.
@@ -1296,7 +1308,13 @@ No, no, I'm not saying that. Well, well, I guess we all aren't fully evolved, ot
 But you really are saying that, though. You're saying that the experience itself, even though it can be that and has been documented to be that, is really not that, or that's just some sort of beginning part of the experience that actually-
 
 [01:13:28] Albert Taylor:  
-It is a- it is something, it is a desire. It's like being hungry and maybe drinking water when you should be eating food.
+It is a-
+
+[01:13:29] Art Bell:  
+Is more spiritual.
+
+[01:13:29] Albert Taylor:  
+It is something, it is a desire. It's like being hungry and maybe drinking water when you should be eating food.
 
 [01:13:36] Art Bell:  
 Well, I'm just a beginner, so.
@@ -2040,9 +2058,15 @@ Actually, he did stumble into something there. In other words, yes, I'm sure in 
 Right, and even in Haiti, and even in Native American peoples, there are more awareness of this type of thing.
 
 [01:47:29] Art Bell:  
-So maybe there was logic to what he was saying after all. Not, you know, maybe from the caveman to the modern American to the spiritual joiner who would then meet up with other spiritual beings in the world, like the Chinese. Wow.
+So maybe there was logic to what he was saying after all. Not, you know, maybe from the caveman to the modern American to the spiritual joiner who would then meet up with other spiritual beings in the world, like the Chinese.
 
 [01:47:45] Albert Taylor:  
+Well-
+
+[01:47:45] Art Bell:  
+You, you-
+
+[01:47:46] Albert Taylor:  
 Yeah, I kind of understand. I can. I think I can wrap it up with this. Maybe I believe the more technologically advanced we are, the harder it is to embrace and be able to achieve these kind of spiritual experiences.
 
 [01:48:01] Art Bell:  
@@ -2423,13 +2447,31 @@ Novices, I think he said, tend to opt to try to have those kinds of experiences.
 [02:04:20] Caller 13 (Kelly):  
 Oh, okay.
 
+[02:04:21] Albert Taylor:  
+Yeah.
+
 [02:04:21] Art Bell:  
-Yeah. Well, but go ahead. I didn't want to.
+But-
+
+[02:04:21] Caller 13 (Kelly):  
+Okay.
+
+[02:04:22] Art Bell:  
+But go ahead. I didn't want to-
 
 [02:04:22] Albert Taylor:  
-I mean, it's something that anyone can do, no matter what stage you are. But it generally happens in the beginning.
+I mean, it's something that anyone can do, no matter what stage you are. But-
 
-[02:04:27] Art Bell:  
+[02:04:27] Caller 13 (Kelly):  
+Right.
+
+[02:04:28] Art Bell:  
+Ma'am, ma'am.
+
+[02:04:28] Albert Taylor:  
+Generally happens in the beginning.
+
+[02:04:29] Art Bell:  
 Albert, hold on. Ma'am. Were you hoping to have one of those experiences, or hoping to avoid that?
 
 [02:04:34] Caller 13 (Kelly):  
@@ -2936,7 +2978,13 @@ Mm-hmm.
 And there was one in Terrill Willson's book as to when he did go out of his body and he ended up in some room of what he thought was the astral plane and he was talking with some individuals who asked him if he was alive or dead. He thought that was kind of strange and he told them alive and they commended him for his ability to have a physical body on the physical plane but be where people who had deceased had already gone.
 
 [02:32:46] Art Bell:  
-Oh, that's wild. That is a much higher plane, right, Albert?
+Oh, that's wild.
+
+[02:32:46] Albert Taylor:  
+Right, right.
+
+[02:32:47] Art Bell:  
+That is a much higher plane, right, Albert?
 
 [02:32:50] Albert Taylor:  
 Right. Yeah, and Robert Monroe also achieved that level where he was challenged and they said, "What are you doing here?" You know, at a level where normally we only go after the body has failed and died. So, yes, that we can. I think we're only limited by our own ability to evolve and our own.
@@ -3104,7 +3152,13 @@ Well, according to Greek mythology, that's the realm of the Lord Hades. So I don
 I had contact with her, so I'm kind of wondering if that's who my cat sees when I'm sitting there having a few highballs at night, and I look up and she's looking at something. It kind of spooks you out.
 
 [02:39:32] Art Bell:  
-It does, doesn't it? All right, caller, thank you very much. Albert, we're woefully short on time now, so let's see. Soul Traveler available now. It's really the 101 on astral travel, out-of-body travel. It's- you can get it by calling 877-728-2736. In fact, you can get an autographed copy. You can get videotapes and you can get audiotapes.
+It does, doesn't it?
+
+[02:39:33] Caller 21:  
+Yeah.
+
+[02:39:33] Art Bell:  
+All right, caller, thank you very much. Albert, we're woefully short on time now, so let's see. Soul Traveler available now. It's really the 101 on astral travel, out-of-body travel. It's- you can get it by calling 877-728-2736. In fact, you can get an autographed copy. You can get videotapes and you can get audiotapes.
 
 [02:39:56] Albert Taylor:  
 Yeah.

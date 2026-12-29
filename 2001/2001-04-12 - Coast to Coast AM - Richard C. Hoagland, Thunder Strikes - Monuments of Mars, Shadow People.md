@@ -1463,7 +1463,13 @@ Very little. In fact,
 So you're saying before that there were no shadow people?
 
 [01:44:11] Thunder Strikes:  
-There were no entities created out of our own energy field, that began to take on their own consciousness or perceptual consciousness of reality. All right, now they are consciously present. We created evil ourselves. Interesting.
+There were no entities created out of our own energy field, that began to take on their own consciousness or perceptual consciousness of reality.
+
+[01:44:21] Art Bell:  
+All right.
+
+[01:44:21] Thunder Strikes:  
+But now they are consciously present. We created evil ourselves. Interesting.
 
 [01:44:27] Art Bell:  
 We created evil ourselves. So they are a creation, but not of-
@@ -2015,10 +2021,13 @@ And by the way, if you notice, your description matches the second photograph.
 Which one?
 
 [02:05:07] Thunder Strikes:  
-It looks very much like a Zorro photograph. The second-
+Which is very much like a Zorro photograph, if you-
 
-[02:05:10] Art Bell:  
-The second photograph on the website.
+[02:05:09] Art Bell:  
+The second- the second photograph on the website.
+
+[02:05:11] Thunder Strikes:  
+Yeah.
 
 [02:05:11] Caller 4:  
 All right, I'm not online, so I can't see it. But really,

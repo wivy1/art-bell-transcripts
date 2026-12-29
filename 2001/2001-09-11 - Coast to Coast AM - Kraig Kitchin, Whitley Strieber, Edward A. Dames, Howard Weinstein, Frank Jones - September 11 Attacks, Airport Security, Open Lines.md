@@ -672,19 +672,19 @@ The, I don't know. You know, why didn't the radio controllers? Is what I was won
 Well, okay. I'm told the following that the transponders on the aircraft involved did not transmit the secret code, the four-digit code, meaning there was hijacking underway. Now that would indicate to me that the takeover was very fast and very complete, and the hijackers had people capable of piloting those planes to their doom, and so there never was a chance for anybody to do anything. That's what you would have to presume because they can send out a four-digit transponder code that says, "Hey, hijacking underway," even if they don't say anything. So it had to be that fast.
 
 [00:54:33] Caller 9 (Ray):  
-That's terrible.
+That's terrible. Terrible.
 
 [00:54:36] Art Bell:  
 The whole thing is terrible, sir.
 
 [00:54:38] Caller 9 (Ray):  
-Yeah.
+Yep.
 
 [00:54:39] Art Bell:  
 I appreciate the call.
 
 [00:54:40] Caller 9 (Ray):  
-Yeah. Thank you.
+Yep. Thank you.
 
 [00:54:40] Art Bell:  
 Thank you. On my international line, you're on the air. Where are you calling from, please?

@@ -1040,7 +1040,13 @@ Then you're talking about real atoms, real atoms going backwards in time, bumpin
 Okay.
 
 [01:16:12] Michio Kaku:  
-And there are two ways to resolve the paradoxes of time travel, like when Michael J. Fox meets his teenage mother before he's born, and his teenage mother falls in love with Michael J. Fox.
+And there are two ways to resolve the paradoxes of time travel, like when Michael J. Fox meets his teenage mother before he's born,
+
+[01:16:19] Art Bell:  
+Right.
+
+[01:16:19] Michio Kaku:  
+And his teenage mother falls in love with Michael J. Fox.
 
 [01:16:22] Art Bell:  
 Right.

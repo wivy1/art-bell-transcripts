@@ -383,10 +383,16 @@ Oh boy, why would we? God is pure love. God is pure love. It's unfortunate that 
 Reincarnation again. Do just humans reincarnate?
 
 [00:26:41] James Van Praagh:  
-I believe that animals reincarnate as well, and I do believe that animals will reincarnate through the animal kingdom. I don't believe many people believe that they cross a species, they cross kingdoms. I personally believe, from my experience, that they stay within their own kingdom, and what a wonderful way to teach human beings unconditional love.
+I believe that animals reincarnate as well.
 
-[00:27:04] Art Bell:  
-Yeah, I've got a cat that's about one notch from human.
+[00:26:45] Art Bell:  
+Oh.
+
+[00:26:45] James Van Praagh:  
+And I do believe that animals will reincarnate through the animal kingdom. I don't believe many people believe that they cross a species, they cross kingdoms. I personally believe, from my experience, that they stay within their own kingdom, and what a wonderful way to teach human beings unconditional love. Yeah.
+
+[00:27:05] Art Bell:  
+I've got a cat that's about one notch from human.
 
 [00:27:08] James Van Praagh:  
 Ha! You bet.

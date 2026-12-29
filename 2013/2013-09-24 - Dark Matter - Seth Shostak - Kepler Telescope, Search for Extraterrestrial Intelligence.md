@@ -1827,13 +1827,19 @@ Well, yeah, I think it's unlikely to begin with. You know, asteroids have all so
 All it takes is a little bug.
 
 [03:04:19] Seth Shostak:  
-Yeah. Well, yeah, but it has to be a little bug that knows enough about your biology to do something to it. Remember, all the things that attack you we've co-evolved with all the illnesses that we get here, right, all the infections and so on, we've been sharing this planet for three and a half, four billion years with all these life forms. So when you get a cold, it's bad for you, but it's good for the virus that produces the cold because it makes more of itself, and that's its day job, right? So, you know, so we have this mutual evolution in which we've coevolved with all these things. Whereas something coming from another world, it doesn't know anything about our biology, so it's not entirely clear that it's likely that it would become a pathogen. You know, it might be a poison, but a pathogen, something that can actually attack your I don't know your body somehow. It needs to know something about your body, otherwise, it's not likely to be you know able to do that.
+Yeah. Well, yeah, but it has to be a little bug that knows enough about your biology to do something to it. Remember, all the things that attack you we've co-evolved with all the illnesses that we get here, right, all the infections and so on, we've been sharing this planet for three and a half, four billion years with all these life forms. So when you get a cold, it's bad for you, but it's good for the virus that produces the cold because it makes more of itself, and that's its day job, right? So, you know, so we have this mutual evolution in which we've coevolved with all these things. Whereas something coming from another world, it doesn't know anything about our biology, so it's not entirely clear that it's likely that it would become a pathogen. You know, it might be a poison, but a pathogen, something that can actually attack your I don't know your body somehow. It needs to know something about your body, otherwise, it's not likely to be you know able to do that. Nevertheless-
 
 [03:05:13] Art Bell:  
-Well, aren't there a lot of viruses that adapt almost immediately? What are they, chimeras? Chimeras, yeah.
+Well, aren't there a lot of viruses that adapt almost immediately? What are they, chimeras?
 
-[03:05:21] Seth Shostak:  
-Yes. Sure, these things. Some of them can change very quickly. That's not necessarily a very good strategy for life, by the way, because if you get a good design, you don't want to change too quickly. Most changes are for the worst, not for the better. But you know, it's not impossible. It strikes me as very unlikely, but it's not impossible. And NASA does worry about this, not in terms of alien spacecraft coming along and you know releasing bugs into our atmosphere by accident or whatever.
+[03:05:22] Seth Shostak:  
+Chimeras, yeah.
+
+[03:05:23] Art Bell:  
+Yes, yeah.
+
+[03:05:24] Seth Shostak:  
+Sure, these things. Some of them can change very quickly. That's not necessarily a very good strategy for life, by the way, because if you get a good design, you don't want to change too quickly. Most changes are for the worst, not for the better. But you know, it's not impossible. It strikes me as very unlikely, but it's not impossible. And NASA does worry about this, not in terms of alien spacecraft coming along and you know releasing bugs into our atmosphere by accident or whatever.
 
 [03:05:51] Art Bell:  
 Right.

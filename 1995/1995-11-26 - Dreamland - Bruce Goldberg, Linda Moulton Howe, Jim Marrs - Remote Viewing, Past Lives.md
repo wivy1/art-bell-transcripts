@@ -407,7 +407,13 @@ All right, the 800 toll-free number for information about my work is 800-707-999
 All right. Well, Linda, get us privately some contact information for Jim, and maybe we'll have him on as a guest.
 
 [00:37:36] Linda Moulton Howe:  
-All right. All right. I will. And happy Thanksgiving to you and to everyone, and to all of our new radio stations.
+All right.
+
+[00:37:37] Art Bell:  
+All right.
+
+[00:37:37] Linda Moulton Howe:  
+I will. And happy Thanksgiving to you and to everyone, and to all of our new radio stations.
 
 [00:37:43] Art Bell:  
 Indeed. And to you, Jim. Thank you very much. And both of you, take care. That's Linda Moulton Howe, and it's certainly good to have her on the program. Running very short on time for about, oh well, I don't know, several months now. Anyway, we've been telling you about the new currency that is on the way, North American. From

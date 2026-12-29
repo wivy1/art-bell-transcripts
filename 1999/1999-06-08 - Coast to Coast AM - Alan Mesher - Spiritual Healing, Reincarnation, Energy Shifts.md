@@ -427,7 +427,7 @@ Yeah, were dummies, right.
 Dummies from-
 
 [00:41:47] Art Bell:  
-That's right.
+Yeah. That's right.
 
 [00:41:47] Caller 5 (Mike):  
 My other question is, somebody told me that the government has officially admitted that Area 51 existed. Is that true?

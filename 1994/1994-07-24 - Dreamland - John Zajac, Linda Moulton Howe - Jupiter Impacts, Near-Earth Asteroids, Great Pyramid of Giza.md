@@ -424,10 +424,10 @@ Well, if it was half the distance, it would be 25,000 miles.
 Uh-huh.
 
 [00:38:30] John Zajac:  
-So, so closer again, which leads us to believe that perhaps, and perhaps likely, we are meteor shower. Of what duration, we do not know.
+So, so closer again, which leads us to believe that perhaps, and perhaps likely, we are meteor shower. Of what duration, we do not know. Will it intensify?
 
 [00:38:42] Art Bell:  
-Will it intensify? Oh, that that would mean that the likelihood would be numerically much greater. John, hold on, just a moment. We'll be right back to you.
+Oh, that that would mean that the likelihood would be numerically much greater. John, hold on, just a moment. We'll be right back to you.
 
 It seems to me it would be numerically much higher if that is true. You're saying that we may be in a period of increased frequency of these objects making close passes.
 
@@ -1413,11 +1413,14 @@ Oh, yeah. Oh, you're familiar with that?
 [01:49:25] John Zajac:  
 Well, of course.
 
+[01:49:26] Caller 10:  
+Oh, well, uh-
+
 [01:49:27] John Zajac:  
 There's so much that we couldn't get into in this short period.
 
-[01:49:32] Caller 10:  
-What's your interpretation of it? Do you think that that's speaking of the pyramid?
+[01:49:30] Caller 10:  
+Uh-huh. What's your interpretation of it? Do you think that that's speaking of the pyramid?
 
 [01:49:35] John Zajac:  
 It sure sounds exactly like the pyramid. For everyone else's edification, that passage, I could look it up and quote it to you, but basically it says that an altar to the Lord will be built in center of Egypt at its border, which in the first place sounds like a prediction because how could be at the center and at the border? But there were always two Egypts: the Upper Egypt and Lower Egypt. The different pharaohs wearing different-colored hats, and it said the, the border line between Egypts goes right through the pyramid. What an... what a coincidence! What a coincidence! And of course, Giza pyramid, the, the Great Pyramid is called the Pyramid of Giza, which also means the border, the border of the river, I suspect.

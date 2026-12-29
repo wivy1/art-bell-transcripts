@@ -2617,7 +2617,7 @@ You know.
 Anything else, sir?
 
 [02:36:45] Caller 10:  
-Well, one last question. I need a favor, a piece of information, if you've got it. Vacuum tubes. Anybody sell them? You know, underground.
+Well, one last question. I need a favor, a piece of information, if you've got it. Vacuum tubes. Anybody sell them, you know of? Underground, above ground?
 
 [02:36:54] Art Bell:  
 Oh yeah. Oh no. You don't have to go underground. They have- there are antique radio catalogs. You can buy vacuum tubes.

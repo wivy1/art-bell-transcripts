@@ -176,13 +176,19 @@ Yeah. Sure. Why not?
 You never know.
 
 [00:29:25] Art Bell:  
-You never know.
+You never know. That's right.
 
-[00:29:26] Art Bell:  
-Maybe that's what we're talking about.
+[00:29:26] Caller 1:  
+Maybe that's what we're focused on.
 
 [00:29:28] Art Bell:  
-All right. Listen, I really now must leave the line. But thank you for your description and take care. Women. By the way, we had an interesting experience today. Every now and then, Ramona will go into town on some other mission, but on the way back, she will pick up our favorite McDonald's, and they have a new burger. Ramona, come tell me what it is again, please. I forget the name of it, but I should tell you so that you'll understand the rest of the story. McDonald's has a new burger that they make, and at any rate, she went in and ordered three of them, brought them home. Yes, a double deluxe.
+All right. Listen, I really now must leave the line. But thank-
+
+[00:29:31] Caller 1:  
+Okay.
+
+[00:29:32] Art Bell:  
+Thank you for your description and take care. Women. By the way, we had an interesting experience today. Every now and then, Ramona will go into town on some other mission, but on the way back, she will pick up our favorite McDonald's, and they have a new burger. Ramona, come tell me what it is again, please. I forget the name of it, but I should tell you so that you'll understand the rest of the story. McDonald's has a new burger that they make, and at any rate, she went in and ordered three of them, brought them home. Yes, a double deluxe.
 
 [00:30:19] Ramona Bell:  
 I would never let you.
@@ -1919,10 +1925,16 @@ Oh, that's quite right. That they expected this great complexity that they appea
 Exactly, but that's only because we dream and fantasise that we're much more complicated than we are. Exactly, because that's our experience of ourselves. I'm sure the worm would be surprised to know that we have more complex genes than they do, because they probably seem much more advanced to themselves than we do, if assuming they have a consciousness. And of course, we decided long ago that something needs to have some sort of brain in order to have consciousness. I don't know that that's true. Perhaps that there are other aspects of beings and even plants that that don't have brains, but clearly they do have central nervous systems. I mean, that's how they're able. How a Venus flytrap is able to.
 
 [02:41:24] Art Bell:  
-Oh, I'm sure you've heard about the Secret Life of Plants.
+Oh, I'm sure you've heard about the-
+
+[02:41:26] Morgan Spence:  
+Secret Life of Plants.
+
+[02:41:27] Art Bell:  
+Yeah.
 
 [02:41:27] Morgan Spence:  
-Yeah. Yes, I actually have the book, and it's all true. I mean, it's just that we sort of get caught up in our delusions of what things are, and it's our experience that that causes us to be misled by ourselves rather than the other way around.
+Yes, I actually have the book, and it's all true. I mean, it's just that we sort of get caught up in our delusions of what things are, and it's our experience that that causes us to be misled by ourselves rather than the other way around.
 
 [02:41:44] Art Bell:  
 So perhaps we think a little much of ourselves.

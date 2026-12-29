@@ -1129,10 +1129,28 @@ Yes.
 And she is number unobtainable, absolutely impossible to find. And again, that may be a misreading of things, but it is certainly very curious, and some would say suspicious, that this lady, who is financed or was being financed by the U.S. Army to come up with transformational weaponry potentially, has suddenly disappeared off the face of the globe at a time when her experimentation was tipped to be yielding some very interesting results. So these curiosities they surface, they've surfaced in the past in the world of atomic physics. They may be surfacing and disappearing now in the realm of zero point energy.
 
 [01:44:18] Art Bell:  
-Gosh, Nick, have you stumbled across the story of the disappearing biologists? You aware of that? There's a-
+Gosh, Nick, have you stumbled across the story of the disappearing biologists? You aware of that?
+
+[01:44:25] Nick Cook:  
+Not really, no.
+
+[01:44:26] Art Bell:  
+There's a-
+
+[01:44:26] Nick Cook:  
+No, not- not really.
+
+[01:44:28] Art Bell:  
+Yes.
 
 [01:44:28] Nick Cook:  
-Not really not a story I've followed. What is the story?
+It's not a story I've followed. What's the-
+
+[01:44:31] Art Bell:  
+Ah.
+
+[01:44:31] Nick Cook:  
+What is the story?
 
 [01:44:32] Art Bell:  
 Well, there are various people keeping track of the number of scientists working in you know some perhaps areas of interest to the U.S. government in biology that have just suddenly mysteriously died in various ways, and there are quite a number of people keeping track of the numbers, which seem unsettling. Of course, you don't know what the normal attrition rate would be, but the numbers do seem unsettling, and I wonder if a little of this might be going on here.

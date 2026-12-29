@@ -1761,10 +1761,16 @@ Uh huh.
 Hey, obviously He must. Half of what goes on down here is pretty hilarious, really.
 
 [01:43:59] Art Bell:  
-Well, well, yeah. If He's orchestrating all this, He definitely has a sense of humor. No question. And as well as some other senses.
+Well, well, yeah. If He's orchestrating all this, He definitely has a sense of humor.
+
+[01:44:05] Benjamin Baruch:  
+No question.
+
+[01:44:06] Art Bell:  
+And as well as some other senses.
 
 [01:44:08] Benjamin Baruch:  
-Mm
+Mm-hmm.
 
 [01:44:09] Art Bell:  
 In fact, actually, to be honest with you, if you imagine that what goes on down here it really is orchestrated by God? Then it just makes you wonder about God altogether.
@@ -2555,7 +2561,13 @@ Yeah, we killed it.
 Yeah, we've got a mirror site up.
 
 [02:29:27] Art Bell:  
-Uh huh. Well, at least you've got something up there that people can get to. That's good. Yeah. Well, let's see if we can fit one more in here, and I think we can. East of the Rockies, you're on the air with Benjamin Baruch. Hello.
+Uh huh. Well, at least you've got something up there that people can get to. That's good.
+
+[02:29:32] Benjamin Baruch:  
+Yeah.
+
+[02:29:34] Art Bell:  
+Well, let's see if we can fit one more in here, and I think we can. East of the Rockies, you're on the air with Benjamin Baruch. Hello.
 
 [02:29:41] Caller 18:  
 Hello, Mr. Bell.

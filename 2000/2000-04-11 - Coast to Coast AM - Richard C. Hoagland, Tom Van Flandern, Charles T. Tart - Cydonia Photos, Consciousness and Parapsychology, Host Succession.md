@@ -2003,7 +2003,7 @@ But I remember it. They pretend to pay us. We pretend to work.
 Yeah, that's it.
 
 [02:58:46] Art Bell:  
-That's right. No, you're right. Even the communists would have made illegal, illicit anything that would have harmed productivity because they had more of a problem with it than we did.
+Yeah, that's right. No, you're right. Even the communists would have made illegal, illicit anything that would have harmed productivity because they had more of a problem with it than we did.
 
 [02:58:59] Charles T. Tart:  
 And this is also a symptom of the craziness of our society. All right, you know we're rich. We don't have to work that hard. We could have a more leisurely style of life that would still be quite adequate for material comforts.
@@ -2786,7 +2786,13 @@ Of course.
 Yeah, that was actually a very good case in that not only did he get this woman to regress to a previous life, but she came up with factual material that checked out. See, you get some regression, you can't check the factual material. So who knows whether it's real or whether it's fantasy? But he had a very good case there. In general, I think there's some good evidence for reincarnation.
 
 [04:19:06] Art Bell:  
-Is that well? That's what I was going to ask. Is that where some of the $50 million might go?
+Is that- Well, that's what I was going to ask.
+
+[04:19:08] Charles T. Tart:  
+Ian Stevenson's work, for example.
+
+[04:19:09] Art Bell:  
+Is that where some of the $50 million might go?
 
 [04:19:12] Charles T. Tart:  
 Yes, definitely. But hypnosis is actually a tricky tool in that because, of course, hypnosis gets people to imagine things that they experience is totally real. So you can induce fantasies of reincarnation as well as maybe get at genuine stuff. You got to be real careful to separate them out.

@@ -269,7 +269,13 @@ That's a pretty big third.
 Yeah, 90-some percent of the music.
 
 [00:17:43] Art Bell:  
-Yeah. Exactly. I mean, that's heavy duty. So I don't see how they could take such cavalier attitude.
+Yeah.
+
+[00:17:43] Mark Farner:  
+And-
+
+[00:17:44] Art Bell:  
+Exactly. I mean, that's heavy duty. So I don't see how they could take such cavalier attitude.
 
 [00:17:51] Mark Farner:  
 Well, the deceit works in this world, and it seems like you know it's just it's okay. So what you lie to get elected? You could become president just lie your butt off, man. You know.
@@ -341,7 +347,13 @@ It is again, isn't it?
 Yes, and I wrote it during the Vietnam era, of course, and it was big then, but it gets a good reception today. And-
 
 [00:22:02] Art Bell:  
-Yeah, I can see why. Yeah, but I - so you've got plenty to pull from that's new, and you've actually - you've got plenty to pull from that's old, really.
+Yeah, I can see why.
+
+[00:22:03] Mark Farner:  
+Yeah.
+
+[00:22:05] Art Bell:  
+But I - so you've got plenty to pull from that's new, and you've actually - you've got plenty to pull from that's old, really.
 
 [00:22:12] Mark Farner:  
 Yeah.
@@ -1587,6 +1599,9 @@ Remember that?
 
 [01:30:38] Art Bell:  
 Vividly. Yes.
+
+[01:30:39] Robert O. Dean:  
+That was-
 
 [01:30:40] Robert O. Dean:  
 Would you believe it? I'll tell you frankly, and this is no bull. That was real.

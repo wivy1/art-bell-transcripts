@@ -198,7 +198,13 @@ They forgot to use the circles. That's correct.
 [00:27:15] Linda Moulton Howe:  
 But they were using the X's.
 
-[00:27:16] Art Bell:  
+[00:27:17] Art Bell:  
+Unless an air-
+
+[00:27:17] Charles Warren:  
+They were.
+
+[00:27:18] Art Bell:  
 Unless an aircraft were to suddenly descend below the point where the contrail was being created. An aircraft in level flight would not suddenly just, boom, stop producing a contrail. No way.
 
 [00:27:30] Charles Warren:  
@@ -378,8 +384,11 @@ No, that's - this is a different one.
 [00:39:30] Linda Moulton Howe:  
 Oh, okay.
 
-[00:39:31] Charles Warren:  
-This is - I guess just occurred. Yeah, I received this hit this morning. I believe it was.
+[00:39:31] Art Bell:  
+This is - I guess just occurred.
+
+[00:39:33] Charles Warren:  
+Yeah, I received this hit this morning. I believe it was.
 
 [00:39:36] Linda Moulton Howe:  
 Well, it's on your list from Monday. Also, Air Force Combat Climatology Center.
@@ -781,10 +790,10 @@ Yes, Sean.
 I got two comments for you, Art. One is in regards to the happenings at the beginning of your show with the lights in the sky here in town.
 
 [01:05:52] Art Bell:  
-Yes.
+Yes. Oh, yes.
 
-[01:05:52] Caller 5 (Sean):  
-Oh, yes. I didn't see the red lights that the other callers were describing, but I did see a bright white light, and I'm out near the base at work, and you know I can tell the difference between the aircraft coming in, which I had F-15s, F-16s, A-10s coming in.
+[01:05:53] Caller 5 (Sean):  
+I didn't see the red lights that the other callers were describing, but I did see a bright white light, and I'm out near the base at work, and you know I can tell the difference between the aircraft coming in, which I had F-15s, F-16s, A-10s coming in.
 
 [01:06:07] Art Bell:  
 Sure.

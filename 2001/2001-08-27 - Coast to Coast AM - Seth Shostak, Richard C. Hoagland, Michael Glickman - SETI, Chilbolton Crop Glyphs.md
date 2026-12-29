@@ -493,16 +493,25 @@ Yes, but the phenomenon.
 The phenomenon. I mean, I have a little experience with signals because if you go up to the top of our page there, you'll notice that we have a little representation of the Pioneer plaque. Eric Burgess and I were the guys who suggested to Carl that we start, you know, sending messages into the galaxy, and we started with a set of glyphs. We started with an actual picture of who we were and how big we were compared to the spacecraft and what planet we came from and where it was in the galaxy and all that good stuff. This is the first message in '71 that the human race actually sent into the galaxy.
 
 [00:24:57] Art Bell:  
-That is kind of a neat message, and it really is kind of a glyph, isn't it? It is a glyph.
+That is kind of a neat message, and it really is kind of a glyph, isn't it?
 
-[00:25:01] Richard C. Hoagland:  
-It's not a kind of glyph. It is a glyph, and there is a binary code, you know, based on the hyperfine transition of hydrogen and all that. But it basically is a kind of a picture that you're supposed to use the binary to decode. And we only followed up in '74 with the Arecibo message. Now, let me stop you for a second, Seth, on the whole philosophical thing because I get, I find it slightly tedious when everybody keeps coming up with theories why aliens do this or why they do that or why they don't do this. As a point of fact, we don't know what an alien would think. We don't know what an alien would think would be economical, or political, or democratic. We have no basis for presuming anything. We got to start with what we got. All right. Well, that's good. And at the moment, what we have is a rather remarkable glyph, which, by the way, is still in the wheat field, guys. I got an email from England this morning, and it's still there. It has not been cut down.
+[00:25:00] Richard C. Hoagland:  
+It is a glyph. It's not a kind of glyph. It is a glyph, and there is a binary code, you know, based on the hyperfine transition of hydrogen and all that. But it basically is a kind of a picture that you're supposed to use the binary to decode. And we only followed up in '74 with the Arecibo message. Now, let me stop you for a second, Seth, on the whole philosophical thing because I get, I find it slightly tedious when everybody keeps coming up with theories why aliens do this or why they do that or why they don't do this. As a point of fact, we don't know what an alien would think. We don't know what an alien would think would be economical, or political, or democratic. We have no basis for presuming anything. We got to start with what we got.
 
-[00:25:56] Art Bell:  
-Oh, okay. Anyway, he's right. That is certainly a glyph at the top. The first one we sent is glyph-like.
+[00:25:43] Art Bell:  
+Mm-hmm.
+
+[00:25:43] Seth Shostak:  
+All right. Well, let's-
+
+[00:25:44] Richard C. Hoagland:  
+And at the moment, what we have is a rather remarkable glyph, which, by the way, is still in the wheat field, guys. I got an email from England this morning, and it's still there. It has not been cut down.
+
+[00:25:55] Art Bell:  
+Still there. Oh, okay. Anyway, he's right. That is certainly a glyph at the top. The first one we sent is glyph-like.
 
 [00:26:01] Richard C. Hoagland:  
-Right. So if you go down, you know, the thing I find most intriguing with this little mystery is whoever did this, and I'm right in the middle. I can argue that it's a hoax, or I can argue that it's real, Seth. All right. That may surprise you, but I can make both cases. The thing I'm intrigued with to start with is the differences between what's there in that field and the original Arecibo message, because there is really interesting information. And even with a little bit of digging, I mean, the web we have is such an extraordinary tool that I was able to find some pretty interesting information regarding some details of the differences. If you go to the second line of the message, all right, in the crop list,
+Right. So if you go down, you know, the thing I find most intriguing with this little mystery is whoever did this, and I'm right in the middle. I can argue that it's a hoax, or I can argue that it's real, Seth. All right. That may surprise you, but I can make both cases. The thing I'm intrigued with to start with is the differences between what's there in that field and the original Arecibo message, because there is really interesting information. And even with a little bit of digging, I mean, the web we have is such an extraordinary tool that I was able to find some pretty interesting information regarding some details of the differences. If you go to the second line of the message, all right, in the crop glyph,
 
 [00:26:47] Art Bell:  
 Yes.
@@ -610,7 +619,19 @@ Really?
 He interviewed Linda.
 
 [00:32:59] Art Bell:  
-Oh, looks very good. By the way, good for him and good for Linda.
+Oh, okay.
+
+[00:33:00] Richard C. Hoagland:  
+She looks very good, by the way.
+
+[00:33:01] Art Bell:  
+Good for him.
+
+[00:33:02] Richard C. Hoagland:  
+And he-
+
+[00:33:02] Art Bell:  
+And good for Linda.
 
 [00:33:03] Richard C. Hoagland:  
 Yeah, and he's intrigued. So this is beginning to make its way into the popular television global nervous system that we have created.
@@ -625,13 +646,19 @@ Well, it certainly seems to be a social experiment, indeed.
 Let me point out something else. I mean, you kind of cavalierly dismissed the idea that the information contained in this is relevant. I would like to point out that Dr. Volcani's work was not even apparently known to Frank and to Carl when they composed the original signal that silicon is important as a biochemistry of current life systems here on Earth.
 
 [00:33:47] Seth Shostak:  
-Well, but there are a lot of other. You've got aluminum in your body. You've got lots of elements in your body that are not the C, N, O, H, and P that are represented here. They're all in trace amounts, unless you're a diet.
+Well, but there are a lot of other. You've got aluminum in your body. You've got lots of elements in your body that are not the C, N, O, H, and P that are represented here. They're all in trace amounts, unless you're a diatom.
 
 [00:33:59] Richard C. Hoagland:  
-But silicon is not down at that trace level. It turns out it's a very important element, and it was not apparently appreciated.
+But silicon is not down at that trace level. It turns out it's a very important element, and it was not apparently appreciated when the signal was composed.
 
 [00:34:06] Seth Shostak:  
-So it's a correction. It's a correction to our biochemistry. But that's right. But I suspect that the intention there was to show that they know that silicon is the only other candidate in the world of chemistry that can hook up to make complex molecules that are necessary for life. Carbon does that a heck of a lot better. If you look around, there's more silicon in the crust of the Earth than there is carbon. But after 4 billion years, all it's made is some quartz and sand. Carbon has done a lot better.
+So it's a correct- It's a correction to our biochemistry. But I-
+
+[00:34:09] Richard C. Hoagland:  
+That's right.
+
+[00:34:10] Seth Shostak:  
+But I suspect that the intention there was to show that they know that silicon is the only other candidate in the world of chemistry that can hook up to make complex molecules that are necessary for life. Carbon does that a heck of a lot better. If you look around, there's more silicon in the crust of the Earth than there is carbon. But after 4 billion years, all it's made is some quartz and sand. Carbon has done a lot better.
 
 [00:34:32] Art Bell:  
 But surely, gentlemen, you can both agree this was not done by a couple of beer-drinking, good old boys with boards and chains in Great Britain, because they just wouldn't think this up, would they?
@@ -681,7 +708,16 @@ That is why they put it there, though.
 It may be. It saves the city perhaps some paint jobs, but, you know, if you found the Arecibo message sprayed on the side of a subway car in New York, you probably wouldn't leap to the conclusion that this was a message from extraterrestrials. And but I find that this grain graphics are very similar because to begin with you can only do it six months, if not even that, six months of the year, which who would want a communication mode where you had to wait until it was crop season? They always do it at night. And by the way, kind of an interesting thought. I'd be interested to hear what Richard has to say to this. The crop circles were a little bit late in showing up in Britain this year, the crop circle season, as they call it there, got started very late, and that's maybe not coincidental because the government, being afraid of foot and mouth disease, had levied large fines on anybody who was caught walking into a field because they would spread the contagion. So you know that sounds like something that the aliens were keyed into too. They didn't walk on the field.
 
 [00:38:42] Richard C. Hoagland:  
-Let me pick up on that. Seth has made a very interesting point, Art. In fact, Linda discussed this with O'Reilly on Fox tonight because he asked the same question.
+Let me pick up on that. Seth has made a very interesting point, Art. In fact, Linda discussed this with O'Reilly on Fox tonight-
+
+[00:38:50] Art Bell:  
+Okay.
+
+[00:38:51] Richard C. Hoagland:  
+Because he asked the same question.
+
+[00:38:52] Art Bell:  
+And?
 
 [00:38:53] Richard C. Hoagland:  
 Well, here's an interesting idea. I have actually seen the graphs which compare the whole year with last year and the year before.

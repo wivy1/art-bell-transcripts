@@ -169,29 +169,53 @@ Well, good morning. Whitley Strieber is here this morning, and we're talking abo
 [00:24:04] Whitley Strieber:  
 Hi, Art.
 
-[00:24:05] Art Bell:  
-I don't know if that's a very good segue, but it's a segue. Good man, it works. Here, the possibilities are endless. Yes, indeed. All right. I spoke last night with Doctor Michio Kaku, and we talked a great deal about the changing weather.
+[00:24:07] Art Bell:  
+I don't know if that's a very good segue, but-
+
+[00:24:10] Whitley Strieber:  
+It's a segue. Good, bad, it works. We're here.
+
+[00:24:15] Art Bell:  
+Well, the possibilities are endless.
+
+[00:24:17] Whitley Strieber:  
+Yes, indeed.
+
+[00:24:18] Art Bell:  
+All right. I spoke last night with Doctor Michio Kaku, and we talked a great deal about the changing weather.
 
 [00:24:25] Whitley Strieber:  
-I heard the show. Great show. I know, and I warned you ahead of time about the NBC piece I was doing, the Today Show piece.
+I heard the show. Great show.
 
-[00:24:34] Art Bell:  
+[00:24:29] Art Bell:  
+I know, and I warned you ahead of time about the NBC piece I was doing, the Today Show piece.
+
+[00:24:34] Whitley Strieber:  
 Right.
 
-[00:24:35] Whitley Strieber:  
+[00:24:35] Art Bell:  
 You and I co-authored The Coming Global Superstorm.
 
-[00:24:38] Art Bell:  
+[00:24:38] Whitley Strieber:  
 Yes.
 
-[00:24:39] Whitley Strieber:  
-You knew ahead of time that I was going to try to get in this big zinger at the end. Matt Lauer had given you and I a pretty hard way to go, as I said on the air a year ago on our Today Show, and so I stumbled upon this U.S. News and World Report, mainstream, very mainstream, of course, with the front cover. It says "Scary Weather: Scientists Issue Startling Forecast of Global Climate Change," and I said I was going to try to hold it up, and we had planned for that to occur with a question, but somehow the interview was ending, and they hadn't asked the question. Whitley and she said, "Well, the final question is: You've dealt with this topic, this startling, this stuff." I said, "Yes, that's true," and I've dealt with the weather. And by the way, a year ago we appeared, and you and Louise were given a pretty hard way to go. I wanted to show you this U.S. News and World Report. I held it up to the camera, and I got that in just in the final seconds of the interview. Somebody in the studio was in New York was apparently humored by that. You could hear a big laugh.
+[00:24:39] Art Bell:  
+You knew ahead of time that I was going to try to get in this big zinger at the end. Matt Lauer had given you and I a pretty hard way to go, as I said on the air a year ago-
 
-[00:25:44] Art Bell:  
+[00:24:48] Whitley Strieber:  
+Right.
+
+[00:24:48] Art Bell:  
+On our Today Show, and so I stumbled upon this U.S. News and World Report, mainstream, very mainstream, of course, with the front cover. It says "Scary Weather: Scientists Issue Startling Forecast of Global Climate Change," and I said I was going to try to hold it up, and we had planned for that to occur with a question, but somehow the interview was ending, and they hadn't asked the question. Whitley and she said, "Well, the final question is: You've dealt with this topic, this startling, this stuff." I said, "Yes, that's true," and I've dealt with the weather. And by the way, a year ago we appeared, and you and Louise were given a pretty hard way to go. I wanted to show you this U.S. News and World Report. I held it up to the camera, and I got that in just in the final seconds of the interview. Somebody in the studio was in New York was apparently humored by that. You could hear a big laugh in the-
+
+[00:25:45] Whitley Strieber:  
 Yeah, I heard that too.
 
-[00:25:46] Whitley Strieber:  
-Did you? Yeah, they. You know, people are threatened by it, and some of them are. I don't know. There's almost a hostility, like when we were with Matt Lauer, and when I remember when I was pre-interviewing with Matt Lauer's producer, nothing I said would get through. I know. And remember, this was after those terrible storms that had occurred in Europe. It just was like talking to a wall. You know, I have on my website this thing called, which I devised, called a Superstorm Watch. It's a and it's updated weekly. And basically, what I did was I took four key points, data points, which you can, which the information from which, when added together, would tell us whether or not the climate was destabilizing. And the problem basically is this: the more polar ice melts on both poles, and the warmer the temperature gets close to the poles, the more likely it is the sudden climate change is going to occur. Because they had that UN report that Michio Kaku talked about, Linda referred to.
+[00:25:47] Art Bell:  
+Did you?
+
+[00:25:48] Whitley Strieber:  
+Yeah, they. You know, people are threatened by it, and some of them are. I don't know. There's almost a hostility, like when we were with Matt Lauer, and when I remember when I was pre-interviewing with Matt Lauer's producer, nothing I said would get through. I know. And remember, this was after those terrible storms that had occurred in Europe. It just was like talking to a wall. You know, I have on my website this thing called, which I devised, called a Superstorm Watch. It's a and it's updated weekly. And basically, what I did was I took four key points, data points, which you can, which the information from which, when added together, would tell us whether or not the climate was destabilizing. And the problem basically is this: the more polar ice melts on both poles, and the warmer the temperature gets close to the poles, the more likely it is the sudden climate change is going to occur. Because they had that UN report that Michio Kaku talked about, Linda referred to.
 
 [00:27:04] Art Bell:  
 Sure.
@@ -830,7 +854,7 @@ I think that one of the things that is sort of implied very strongly in this con
 Yeah, but a lot of what's said in this book is very contrary to scripture. Really, let's get. I mean, for example, that we the veil between the living and the dead may disappear. That's not scriptural at all.
 
 [01:27:48] Whitley Strieber:  
-No, I don't think that's contrary to scripture.
+No, I don't think that's contrary to scripture, though.
 
 [01:27:50] Art Bell:  
 Well, it really is. I mean, dead is dead in terms of the separation from the living and the dead. I think. Isn't that right?

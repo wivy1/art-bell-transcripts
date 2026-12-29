@@ -1184,7 +1184,13 @@ I just wanted to maybe let you know about something that was in our news about a
 Okay.
 
 [01:35:57] Caller 16 (Bob):  
-A story about the golden spruce, that a tree that was growing up in the Queen Charlotte Islands, which I think you're probably familiar with. You probably went up there by them on your cruise Alaska,
+A story about the golden spruce, that a tree that was growing up in the Queen Charlotte Islands, which I think you're probably familiar with. You probably went up there by them
+
+[01:36:09] Art Bell:  
+Yes.
+
+[01:36:09] Caller 16 (Bob):  
+on your cruise to Alaska.
 
 [01:36:11] Art Bell:  
 You bet I did. Yes.

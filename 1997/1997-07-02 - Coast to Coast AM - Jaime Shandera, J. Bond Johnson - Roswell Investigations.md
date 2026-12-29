@@ -41,10 +41,10 @@ Well, actually, the of the 30 years, the first 15 were my training ground. I spe
 Disinformation.
 
 [00:14:11] Jaime Shandera:  
-Well, that's
+Well, that's, that's what we-
 
 [00:14:12] Art Bell:  
-That's what we. Intentional, intentional disinformation.
+Intentional, intentional disinformation.
 
 [00:14:15] Jaime Shandera:  
 What ultimately I decided I had to do, and all my years in documentaries and news was a terrific training ground for me, because if you do a documentary about a different culture, about a different thing, you have to really reach the mindset of the people that you're shooting.
@@ -470,7 +470,13 @@ And so here was this, and it reminded me a lot of aluminum foil. However, it was
 A dull finish.
 
 [00:59:09] J. Bond Johnson:  
-Yes. That's exactly what asked me about that. Was it shiny? That was some of the. If it was a radar reflector, I'm told that it would be shiny. Well, this was dull gray material, not shiny.
+Yes. Not shiny.
+
+[00:59:11] Jaime Shandera:  
+That's exactly what-
+
+[00:59:11] J. Bond Johnson:  
+People have asked me about that. Was it shiny? That was some of the. If it was a radar reflector, I'm told that it would be shiny. Well, this was dull gray material, not shiny.
 
 [00:59:25] Jaime Shandera:  
 If I can jump in a second, that's exactly what General DuBose said. He said this was not reflective material. This was a dull gray.
@@ -1271,10 +1277,22 @@ Yes.
 He was alone at the weather station when he got a call from General Ramey himself, ordering him to abandon his post, come over to the office, and tell the people there how weather balloons function.
 
 [02:05:39] Art Bell:  
-I see. Now, where is this man now? Is he alive?
+I see.
+
+[02:05:40] Jaime Shandera:  
+Now-
+
+[02:05:41] Art Bell:  
+Where is this man now? Is he alive?
 
 [02:05:45] Jaime Shandera:  
-Yes. Yes. He's. I think he's in Texas. Texas. Now, the problem with this man, unfortunately, and I'm sure he's really a very nice man, but he is like the majority of people. He's not a good witness. What do I mean by that? His story changes. His story changes as he hears things. He, you know, it kind of fits into the picture, and his story expands and it changes. Only one aspect of his story remained the same. He was originally interviewed in 1979, I believe it was, by Bill Moore in the preparation for the book The Roswell Incident.
+Yes. Yes. He's. I think he's in Texas.
+
+[02:05:47] Art Bell:  
+Texas.
+
+[02:05:48] Jaime Shandera:  
+Now, now, the problem with this man, unfortunately, and I'm sure he's really a very nice man, but he is like the majority of people. He's not a good witness. What do I mean by that? His story changes. His story changes as he hears things. He, you know, it kind of fits into the picture, and his story expands and it changes. Only one aspect of his story remained the same. He was originally interviewed in 1979, I believe it was, by Bill Moore in the preparation for the book The Roswell Incident.
 
 [02:06:16] Art Bell:  
 Right.
@@ -1322,10 +1340,10 @@ I have a problem with you, you know. Unfortunately, Irving Newton is named. He h
 All right, then we'll leave that alone at this point, and we'll move to what you know about the day after, or the day after Roswell.
 
 [02:08:49] Jaime Shandera:  
-All right. Well, so right at that point, at roughly 6 o'clock, bodies and that whole thing are noted duly and with great.
+All right. Well, so right at that point, at roughly 6 o'clock, bodies and that whole thing are noted duly and with great-
 
-[02:08:59] Art Bell:  
-A very different kind of area. In other words, at a different point, how far from the debris site are we talking about now? The original debris site.
+[02:09:00] Art Bell:  
+All right, we're getting into a very different kind of area. In other words, at a different point, how far from the debris site are we talking about now? The original debris site.
 
 [02:09:11] Jaime Shandera:  
 Here's the interesting thing. Now, I had received the MJ12 documents in 1984, in December of 1984, and Bill Moore and I researched those things. We did not go public with them. We didn't know what we had a hoax on our hands. We didn't know if somebody was setting us up. We didn't know -

@@ -863,7 +863,7 @@ But in fact, we're dealing with people, and let me pick my words carefully here.
 Yes.
 
 [01:04:20] Richard C. Hoagland:  
-Who literally believe they are operating on a higher calling, that this pattern, the their actions are mandated by no less than God herself, or Himself.
+Who literally believe they are operating on a higher calling, that this pattern, their actions are mandated by no less than God herself, or Himself.
 
 [01:04:35] Art Bell:  
 I should tell my audience, by the way, that this is not just Richard C. Hoagland telling me these things. I have talked to some of these individuals myself, so I know what he is saying to be true. And you know, I can't back it further than that. But I have had conversations that verify what you're saying right now, or alluding to, is true.
@@ -1279,7 +1279,7 @@ When the thing goes from thous- hundred thousand feet up down to the surface, do
 Right.
 
 [01:42:23] Richard C. Hoagland:  
-It bounces on these bags, these air bags that are surrounding it, and bounces, and they're claiming that it will take probably five or six minutes to stop bouncing. All right.
+It bounces on these bags, these air bags that are surrounding it, and bounces and bounces and bounces, and they're claiming that it will take probably five or six minutes to stop bouncing. All right.
 
 [01:42:41] Art Bell:  
 All right.
@@ -1979,7 +1979,7 @@ That will break human consciousness open.
 Yes.
 
 [02:22:05] Richard C. Hoagland:  
-The other guys, the other side, are going to try to screw it up. Now, how do you screw things up on planet Earth? You make people afraid, and you divert them.
+The other guys, the other side, are going to try to screw it up. Now, how do you screw things up on planet Earth? You make people afraid, and you divert them. So-
 
 [02:22:20] Art Bell:  
 You're suggesting there's going to be some sort of terrible act.

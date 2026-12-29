@@ -680,13 +680,13 @@ Right.
 Some of them would. It was like their insides were burned or something. Their urine turned black,
 
 [01:06:51] Art Bell:  
-As though they were cooked,
+As though they were cooked.
 
 [01:06:53] John A. Keel:  
-Cooked,
+Cooked, right.
 
 [01:06:54] Art Bell:  
-Right? Maybe even microwaved, huh?
+Maybe even microwaved, huh?
 
 [01:06:56] John A. Keel:  
 That would be microwaved, yes. And animals were very afraid of these things. Most dogs and cows and horses and things would act as terrified by them.
@@ -1259,7 +1259,13 @@ I could not discuss these things, and I was aware that these things were always 
 That's right. Wouldn't it, being West Virginia, kind of in the Bible Belt, there, wouldn't a lot of the people who saw these things probably regard them as evil entities of some sort?
 
 [01:51:23] John A. Keel:  
-Yes, there was a lot of that. We had a rash of men in black cases, which seemed evil. These men would arrive in black Cadillacs, and they looked, well, they had angular features, and a very dusky skin, sort of like when I would carry pictures around with me of different racial groups, and they would always pick out Laplanders.
+Yes, there was a lot of that. We had a rash of men in black cases.
+
+[01:51:28] Art Bell:  
+Oh.
+
+[01:51:29] John A. Keel:  
+Which seemed evil. These men would arrive in black Cadillacs, and they looked, well, they had angular features, and a very dusky skin, sort of like when I would carry pictures around with me of different racial groups, and they would always pick out Laplanders.
 
 [01:51:54] Art Bell:  
 Laplanders.

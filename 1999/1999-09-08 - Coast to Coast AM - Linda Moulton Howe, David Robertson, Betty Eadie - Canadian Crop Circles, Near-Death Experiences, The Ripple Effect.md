@@ -1418,7 +1418,13 @@ But here's the problem, Betty. If you remember earlier, I said to you, well, wha
 Yeah.
 
 [02:17:51] Art Bell:  
-And we said, well, that was that child's
+And we said, well,
+
+[02:17:52] Betty Eadie:  
+Mhm.
+
+[02:17:52] Art Bell:  
+That was that child's
 
 [02:17:54] Betty Eadie:  
 Mission.
@@ -1430,7 +1436,7 @@ Yeah.
 Mhm.
 
 [02:17:56] Art Bell:  
-So then-
+So then, if-
 
 [02:17:57] Betty Eadie:  
 That child would know because, see, God know- we are all given a time here on this earth a certain time to live, and that time was agreed upon, and sometimes that time is lengthened according to our desires.
@@ -1877,16 +1883,10 @@ But again, you know, it circles back to our argument about - not exactly an argu
 Yes, there is evil.
 
 [02:55:16] Art Bell:  
-So, while you may return to the source, it may
+So, while you may return to the source, we-
 
 [02:55:22] Betty Eadie:  
-Take a while.
-
-[02:55:24] Art Bell:  
-It may-
-
-[02:55:26] Betty Eadie:  
-Take a while for you to have that dark veil removed from your own mind, your own eyes.
+It may take a while. It may take a while for you to have that dark veil removed from your own mind, your own eyes.
 
 [02:55:33] Art Bell:  
 Betty, we're at the last juncture, the last hour of the program this morning, and I always ask my guests because I'm never sure. You're welcome to the last hour if you would like it, or if you're ready to hit bed, we can handle that too. It's up to you.
@@ -1950,11 +1950,11 @@ As opposed to some poor soul actually trapped on Earth, that's always the big qu
 [03:07:27] Betty Eadie:  
 Yes, it can actually be both. Because that energy is there. There are some people who are trapped here, only in that they are so locked to the earth that their energy of their earthly self draws them and keeps them here. It kind of goes. You might even say like people that are dying, and they have a room full of loved ones, and the loved ones because of their love for the person dying, they literally hold them to their mortal self. As soon as the loved ones decide to take a break and go out for dinner or coffee break or whatever they're doing, that loved one dies, and then those coming back have this horrendous guilt, because they left the room, and they wonder why that loved one left while they were gone. It's because they were drawn to stay, and this happens. But this other energy is what could - is - you could attach Satan to, because these can take on - this negative energy can take on life form.
 
-[03:08:43] Art Bell:  
-All right, it's very-
+[03:08:46] Art Bell:  
+All right.
 
 [03:08:47] Betty Eadie:  
-Deep.
+It's very deep.
 
 [03:08:48] Art Bell:  
 Ah, yeah, I've never heard that story before.
@@ -2211,8 +2211,17 @@ Yes.
 [03:16:26] Betty Eadie:  
 Yes.
 
+[03:16:27] Art Bell:  
+Okay.
+
 [03:16:27] Caller 8 (Walter):  
-Oh, my wife has one comment for you about your book. She liked Betty's book. On your book, Art, The Art of Talk.
+Oh, my wife has one comment for you about your book.
+
+[03:16:30] Betty Eadie:  
+Mhm.
+
+[03:16:32] Caller 8 (Walter):  
+She liked Betty's book. On your book, Art, The Art of Talk.
 
 [03:16:37] Art Bell:  
 Yes.
@@ -2305,16 +2314,10 @@ First-time caller line. You're on the air with Betty Eadie. Good morning.
 Morning. This is Ben in El Paso.
 
 [03:19:57] Art Bell:  
-El Paso, Texas?
+El Paso, Texas. Yes, sir.
 
-[03:19:58] Caller 10 (Ben):  
-Yes, sir.
-
-[03:19:59] Art Bell:  
-Right.
-
-[03:20:00] Caller 10 (Ben):  
-Interesting show, Miss Eadie. Do you? This is a question. I don't know how to phrase it. I've been thinking about it all night, trying to get in. I feel the same way you do as far as spirituality. Do you think that there are people here that have not experienced near-death experiences, who are still capable to be in touch with a supreme being?
+[03:19:59] Caller 10 (Ben):  
+Right. Interesting show, Miss Eadie. Do you? This is a question. I don't know how to phrase it. I've been thinking about it all night, trying to get in. I feel the same way you do as far as spirituality. Do you think that there are people here that have not experienced near-death experiences, who are still capable to be in touch with a supreme being?
 
 [03:20:23] Betty Eadie:  
 Oh, absolutely. You don't have to have a near-death experience to experience God. I mean, you can simply have a spiritual experience. Or, I don't know how many people know this, but at nighttime when we sleep, this is when our spirit is in contact with God. And during the night hours, when we have dreams, and it's always good to keep a dream book because our connections are there. And often we are shown things, given premonitions. Sometimes we are just shown things symbolically so that we can get in touch with what's happening to our life. You don't have to study this in order to progress in life, though, because your subconscious mind holds this, and it also your spirit using that redirects your path.
@@ -2401,7 +2404,7 @@ Well, I'm not saying-
 Ronald Reagan made some very interesting comments about that.
 
 [03:28:00] Caller 11:  
-Yeah.
+Yeah. Well, I'm not necessarily-
 
 [03:28:00] Art Bell:  
 How it would be unifying. Why, if they came down, it would be unifying, and we'd have to have a common defense.

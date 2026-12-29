@@ -152,15 +152,21 @@ Well, it's kind of laughable anyway. I mean, if you had a certificate that said 
 It means you're a hack, is what it means. It means you've got the certification from a hack. It means you're a hack. You're a hack.
 
 [00:30:04] Art Bell:  
-Okay. Yeah, I'm kind of with you there. So that part's important. You're not going to get rich at a paranormal conference here or there. And in fact, probably most of the money to go and buy equipment and go to locations and investigate, I would imagine, comes out of your own pocket.
+Okay. Yeah, I'm kind of with you there. So that part's important. You're not going to get rich at a paranormal conference here or there. And in fact, probably most of the money to go and buy equipment and go to locations and investigate, I would imagine, comes out of your own pockets.
 
 [00:30:23] Jimmy Chunga:  
-Absolutely, absolutely.
+Oh, absolutely. Absolutely, yeah.
 
-[00:30:24] Brendan Cook:  
-Yeah. Yeah. I mean, there has been, and I'm serious, thousands of dollars that we have spent. I mean, all of us. All.
+[00:30:25] Brendan Cook:  
+Yeah. I mean, there has been, and I'm serious, thousands of dollars that we have spent. I mean-
 
-[00:30:35] Art Bell:  
+[00:30:34] Art Bell:  
+I believe it.
+
+[00:30:35] Brendan Cook:  
+All of us. All, all-
+
+[00:30:36] Art Bell:  
 I totally believe you.
 
 [00:30:37] Brendan Cook:  
@@ -254,13 +260,19 @@ You said it emanates electromagnetic energy.
 Yes.
 
 [00:34:40] Art Bell:  
-Now, are you saying the scanner transmits?
+Now, are you saying the scanner transmits EM?
 
 [00:34:44] Jimmy Chunga:  
 The unit itself? It pumps out electromagnetic energy. Yeah.
 
 [00:34:48] Brendan Cook:  
-This is kind of along the same lines of the Spiricom that we played.
+This is kind of-
+
+[00:34:49] Art Bell:  
+Oh.
+
+[00:34:49] Brendan Cook:  
+Along the same lines of the Spiricom that we played.
 
 [00:34:53] Art Bell:  
 Oh yeah, I'm. We'll get to that. We'll get to that. And by the way, EVP itself goes back to. Well, how far?
@@ -1400,7 +1412,7 @@ Yeah, I'm hearing a little breakup on your phones. That may be coming from who k
 That's probably me moving around. Sorry.
 
 [01:35:06] Art Bell:  
-Really? Please stay close to the base units if you're on a portable.
+Really? Please stay close to the base units if you're on a portable. Please.
 
 [01:35:11] Jimmy Chunga:  
 Absolutely, I apologize.

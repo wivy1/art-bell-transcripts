@@ -3705,7 +3705,13 @@ Well, when you believe it, when you when you embrace it, when you believe it, th
 Yes, and you know, having having seen my father involved, both as you know, he was a good American as far as most things went, very active politically. But then I also saw him involved. I mean, I met Joe Clark in Denver, you know, the sheriff that stopped the civil rights march, and Barry Goldwater and all kinds of people. But those things all blended together in those days. But there were still a lot of people that didn't, you know, a lot of old people that could not accept things. Now I think it's a different problem because I think that most of the population should be a lot more educated about.
 
 [03:12:29] Art Bell:  
-I know this is. You're absolutely right about that. This is a different problem. Yeah. It's the same old thing, but it's something new.
+I know this is. You're absolutely right about that. This is a different problem.
+
+[03:12:36] Caller 43 (Edward):  
+Yes.
+
+[03:12:36] Art Bell:  
+It's the same old thing, but it's something new.
 
 [03:12:37] Caller 43 (Edward):  
 Yes, and you know what's bothered me greatly of late is the fact that I can't see any innate source. I cannot find the source of the agitation. Right. But there is. There's a lot of it happening. I can't blame it on the media, but it almost. You know, I'm not a conspiratorialist at all. Somebody is agitating it beyond what you know. These militia types are generally disorganized. I mean.

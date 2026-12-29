@@ -325,7 +325,13 @@ Sure.
 It's Paul. I oh, I wanted to say something. I'm a little bit confused. I saw a picture like I don't have the internet, of you on the internet, and you remind me of my uncle Charlie. You look kind of jovial, and you've got kind of you know long hair. And I saw a picture of you in the book, which suddenly escaped my brain. Your new book.
 
 [00:30:32] Art Bell:  
-*The Coming Global Superstorm*. Yes.
+*The Coming Global Superstorm*.
+
+[00:30:34] Caller 4 (Paul):  
+Right.
+
+[00:30:35] Art Bell:  
+Yes.
 
 [00:30:35] Caller 4 (Paul):  
 Right, and it's very accurate stuff. Incredibly interesting. But the picture of you in your book, compared to the one I saw on the internet, is it's like two different people.
@@ -975,7 +981,7 @@ As they do with us, by
 Absolutely. And the fact is, when you look at competing entities, I mean, do foreign governments want to see that technology used against their citizens? The answer to that is no. You know, when it comes to the other guy, the answer is absolutely not. But that's what's going to create the discussion for what is, and then that's going to decide on what policy guidelines those things.
 
 [01:51:52] Art Bell:  
-So, what are we going to end up with? Some sort of mutual assured Mad Max scenario?
+So are you- what are we going to end up with? Some sort of mutual assured Mad Max scenario?
 
 [01:51:57] Nicholas J. Begich:  
 Well, I think we're. You know, I think the technology is going to evolve. There's no question about it. They're going to be developed, and the concerns that are being expressed by the Department of Defense, the United States, is is that as the understanding of the mechanisms by which these things work, there's nothing so sophisticated here. It's things that can be constructed off the shelf, and that's a big concern. I mean, the concern of, for instance, a small portable EMP weapon driving down Wall Street, knocking out computer databases, would be highly disruptive to the entire global economy.

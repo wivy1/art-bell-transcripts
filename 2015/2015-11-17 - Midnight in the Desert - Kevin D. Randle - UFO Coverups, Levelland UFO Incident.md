@@ -1382,7 +1382,13 @@ It appears the French justice minister is now saying the raid is coming to an en
 Not a problem. And I would think that even if they've killed all the terrorists, there'd be documents and hard drives and things they can recover some information from.
 
 [02:09:11] Art Bell:  
-Could be, hopefully. Yes. Okay, let's go to Akron, Ohio, on the phone. You're on the air with Kevin.
+Could be, hopefully.
+
+[02:09:13] Kevin D. Randle:  
+Yes.
+
+[02:09:13] Art Bell:  
+Okay, let's go to Akron, Ohio, on the phone. You're on the air with Kevin.
 
 [02:09:18] Caller 11:  
 Oh, hello, Kevin. I read a book a long time ago. I think her name was Twylah Nitsch. It was There Were Many Council Fires Held Before Now. Anyway, this is to suggest another possibility. She was a Native American, and in her book, she said that just before this age, the age of Kali, you know, it started about ten, twelve thousand years ago. That part of the people knew that the people on the surface of the earth would be going kind of nuts for a while, and so they kind of went underground and took their technology with them. So with this, it wouldn't necessarily be aliens or time travelers, but part of us that you know went underground to avoid going kind of nuts. What do you think of that sort of idea?

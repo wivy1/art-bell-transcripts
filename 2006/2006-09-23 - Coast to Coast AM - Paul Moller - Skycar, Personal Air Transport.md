@@ -287,7 +287,13 @@ That was from - now, Siberia.
 Oh, Siberia. Okay.
 
 [00:37:43] Art Bell:  
-Yes. Yes. That originally ran on Reuters. It was a Reuters news story, and then I obtained the audio. It's drilling. You know, they drilled a hole. They lowered a microphone. Deepest hole in the world. Scientists got this horrid noise back, like millions of people screaming in hell.
+Yes. Uh-huh. Yes.
+
+[00:37:44] Caller 7:  
+Yeah, I like-
+
+[00:37:44] Art Bell:  
+That originally ran on Reuters. It was a Reuters news story, and then I obtained the audio. It's drilling. You know, they drilled a hole. They lowered a microphone. Deepest hole in the world. Scientists got this horrid noise back, like millions of people screaming in hell.
 
 [00:37:59] Caller 7:  
 Yeah.
@@ -1254,8 +1260,8 @@ Could well have been. Yes.
 [02:21:15] Caller 27:  
 Yeah, I have to get up early on Monday, and Sundays are kind of out for me.
 
-[02:21:22] Art Bell:  
-I interviewed her about a creature called the aswang. You can hear that. I think probably on the, you know, in the archives if you have the archives available to you. But I would love to one day getting her to talk on the radio is not easy. She really doesn't want to, and that's most people, frankly. You know, you have to sort of drag them in here. So I did interview her briefly, and you can hear that in the archives. It would have been a Sunday or two Sundays ago, I think.
+[02:21:21] Art Bell:  
+Mm-hmm. I interviewed her about a creature called the aswang. You can hear that. I think probably on the, you know, in the archives if you have the archives available to you. But I would love to one day getting her to talk on the radio is not easy. She really doesn't want to, and that's most people, frankly. You know, you have to sort of drag them in here. So I did interview her briefly, and you can hear that in the archives. It would have been a Sunday or two Sundays ago, I think.
 
 [02:21:52] Caller 27:  
 No, you know what? I did hear that, but what I was talking about her life, you know, growing up, and you know, up to the time of and including marrying you.

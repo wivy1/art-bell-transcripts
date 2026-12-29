@@ -457,7 +457,7 @@ Right? You know, and as far as the extraordinary events that used to happen up o
 Well, some very dramatic events did occur early on, but they're saying
 
 [00:37:59] Whitley Strieber:  
-True. Right early on, they did. That's right.
+Well, that's true. Right early on, they did. That's right.
 
 [00:38:01] Art Bell:  
 But remember now, NIDS not only investigates very closely that ranch since they purchased it, but you know had a nationwide effort, and they're virtually not entirely closing down, but saying not enough has happened. We're not going to keep these personnel on staff, and I just I thought that was very strange, and still do. Anyway, that's the latest on NIDS. I wasn't sure with what's going on whether you'd heard about it. Obviously, you have.

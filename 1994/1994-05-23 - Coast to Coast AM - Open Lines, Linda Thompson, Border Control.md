@@ -242,7 +242,13 @@ Yeah.
 I don't know. It's kind of a conundrum, isn't it?
 
 [00:11:12] Art Bell:  
-It is. Yeah. Not kind of. I think that I would support some kind of idea. I'm not afraid of that.
+It is.
+
+[00:11:13] Caller 4:  
+Yeah.
+
+[00:11:13] Art Bell:  
+Not kind of. I think that I would support some kind of idea. I'm not afraid of that.
 
 [00:11:18] Caller 4:  
 Well, yeah, I would like to hear more about it because if something has to be done about the border,

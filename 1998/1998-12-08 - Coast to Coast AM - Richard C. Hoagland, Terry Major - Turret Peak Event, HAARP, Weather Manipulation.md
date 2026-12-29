@@ -159,14 +159,14 @@ It's correlated science. That's what this is. We're following the breadcrumb.
 [00:14:16] Art Bell:  
 No, I'm with you.
 
-[00:14:18] Richard C. Hoagland:  
-To go, Dorothy, the Yellow Brick Road.
+[00:14:17] Richard C. Hoagland:  
+Following, to go, Dorothy, the Yellow Brick Road.
 
 [00:14:20] Art Bell:  
 With you all the way. All right. So first, everybody, take a look at the weather radar. Look for the ring that forms around the perfectly circular ring in the center shot as it goes by. Find that's directly over Turret Mountain. Impossibly coincidental. Then, if you wish, look at the related HAARP information, the graphs that he's got there. You understand what we're saying to you, don't you? That we believe that HAARP did what happened over Turret Mountain. That's what this is. Where we're coming.
 
-[00:14:49] Richard C. Hoagland:  
-Remember a few weeks ago that Tom Bearden and I did the show.
+[00:14:48] Richard C. Hoagland:  
+Now remember, remember a few weeks ago that Tom Bearden and I did the show.
 
 [00:14:53] Art Bell:  
 Yep.
@@ -196,7 +196,13 @@ What we seem to be seeing in this data is evidence of weather control, courtesy 
 Well, it worked because I remember the night several days previous. You mentioned, look, it's near Route 17. Well, not only did they have a blinding snowstorm that somehow or another was driving horizontally without wind. That's true, folks. The snow they say was driving horizontally without apparent wind. Now, how does that happen?
 
 [00:15:57] Richard C. Hoagland:  
-That's explained in the physics of this pulse, which we'll get to. Anyway, you put it all together, and it says that somebody didn't want a lot of people near that site, and they arranged for to quote Secretary Cohen, "evil weather."
+That's explained in the physics of this pulse, which we'll get to.
+
+[00:16:00] Art Bell:  
+All right.
+
+[00:16:00] Richard C. Hoagland:  
+Anyway, you put it all together, and it says that somebody didn't want a lot of people near that site, and they arranged for to quote Secretary Cohen, "evil weather."
 
 [00:16:10] Art Bell:  
 Well, they closed Route 17. It was closed.
@@ -499,10 +505,10 @@ Yes, absolutely.
 But I think that the storm, which was HAARP-manufactured, is separate from the pulse and the ring, which was an artifact of the events of the of whatever's under there in those tunnels. They turned it on, were testing it, getting ready for the big event. The big event occurred, and you can see that on our website. Just go and explore around on the updates of the landing.
 
 [00:34:21] Art Bell:  
-You can't get in right now, folks.
+You can't get in right now, folks. It's swamped. Just wait.
 
-[00:34:24] Richard C. Hoagland:  
-It's just wait. Anyway, it's there, and it's a beautiful pulse at 2:37 Greenwich time. I've had Michael now look at our correlations. Remember, we're monitoring a ceremony, a redshift ceremony of stellar alignments of these key constellations all over the solar system at various quote temples that NASA has set up.
+[00:34:23] Richard C. Hoagland:  
+Well, you will. Anyway, it's there, and it's a beautiful pulse at 2:37 Greenwich time. I've had Michael now look at our correlations. Remember, we're monitoring a ceremony, a redshift ceremony of stellar alignments of these key constellations all over the solar system at various quote temples that NASA has set up.
 
 [00:34:45] Art Bell:  
 Well, here's where you and I - I'm not exactly sure about all of this, Richard. But what I am sure of

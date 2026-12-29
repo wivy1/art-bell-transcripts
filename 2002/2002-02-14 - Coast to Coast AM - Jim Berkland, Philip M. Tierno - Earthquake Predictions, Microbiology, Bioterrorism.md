@@ -32,10 +32,16 @@ Right.
 And then there would be a small shake in the San Jose area, and after about the third time he put it together, that there must be something coming out of the ground that causes electronic interference.
 
 [00:04:55] Art Bell:  
-Wouldn't surprise me for one second. Of course there is. Yeah.
+Wouldn't surprise me
 
-[00:04:59] Jim Berkland:  
-And so he began then to pin down even the direction. The first time I ever heard of him, somebody said, "You know, there's some fella is kind of trying to take over your job and predicting earthquakes around here, and he has a little notice in the paper." So I said, "Well, I'll straighten this guy out." Hello, this is Jim Berkland. Oh, Mr. Berkland, you know I've been following you for some years, and really it was coincidentally says just as the phone rang, I got a final confirmatory signal that we're going to have this about a 4.2 quake around here within a few days. And I said, "Well, can you pin it down better than that?" You know, trying to egg him on a little bit. Well, it looks like tomorrow. I said, "Oh, well, what about what time?" And he said, "Well, that's a little hard to say, but about 9:30." And I said, "Well, what direction from San Jose?" He said, "Well, when they're this close, it's pretty hard to separate, but I just know it's within about 30, 40 miles of San Jose." The next day at 9:40, we had a 4.0, and I said, "Huh," and I called him up to congratulate him, and he pointed out a couple more quakes that happened. And he said, you know, at church on Sunday before the Tuesday World Series earthquake or Loma Prieta quake, he had warned his congregation of this upcoming big quake because he had some of the biggest signals he'd ever seen.
+[00:04:56] Jim Berkland:  
+Mm-hmm.
+
+[00:04:56] Art Bell:  
+for one second. Of course there is.
+
+[00:04:58] Jim Berkland:  
+Yep. And so he began then to pin down even the direction. The first time I ever heard of him, somebody said, "You know, there's some fella is kind of trying to take over your job and predicting earthquakes around here, and he has a little notice in the paper." So I said, "Well, I'll straighten this guy out." Hello, this is Jim Berkland. Oh, Mr. Berkland, you know I've been following you for some years, and really it was coincidentally says just as the phone rang, I got a final confirmatory signal that we're going to have this about a 4.2 quake around here within a few days. And I said, "Well, can you pin it down better than that?" You know, trying to egg him on a little bit. Well, it looks like tomorrow. I said, "Oh, well, what about what time?" And he said, "Well, that's a little hard to say, but about 9:30." And I said, "Well, what direction from San Jose?" He said, "Well, when they're this close, it's pretty hard to separate, but I just know it's within about 30, 40 miles of San Jose." The next day at 9:40, we had a 4.0, and I said, "Huh," and I called him up to congratulate him, and he pointed out a couple more quakes that happened. And he said, you know, at church on Sunday before the Tuesday World Series earthquake or Loma Prieta quake, he had warned his congregation of this upcoming big quake because he had some of the biggest signals he'd ever seen.
 
 [00:06:22] Art Bell:  
 Yes.
@@ -661,10 +667,22 @@ If you were to discover a particularly horrible new germ, some complex at the be
 Well, I don't know, but I would describe it as beautiful.
 
 [00:49:07] Art Bell:  
-Well, certainly. Yes.
+Well, in other words-
+
+[00:49:07] Philip M. Tierno:  
+Certainly.
+
+[00:49:08] Art Bell:  
+Yes.
 
 [00:49:08] Philip M. Tierno:  
-I would say that this is another example of a germ probably jumping species. Right. Most of the new germs that we've seen, like the Ebola virus, the Marburg virus, and even the West Nile organism, either jump species, in that their original species that they infect was an animal of some sort, or they tend to move in geographic areas, as is the case of the West Nile.
+I would say that this is another example of a germ probably jumping species.
+
+[00:49:17] Art Bell:  
+Right.
+
+[00:49:17] Philip M. Tierno:  
+Most of the new germs that we've seen, like the Ebola virus, the Marburg virus, and even the West Nile organism, either jump species, in that their original species that they infect was an animal of some sort, or they tend to move in geographic areas, as is the case of the West Nile.
 
 [00:49:42] Art Bell:  
 But the very inability to explain what it is at the time and see what it does is sort of a it's a beautiful process to watch. I mean they are very complex and I would imagine represent an immediate and great challenge for you. So beautiful in that sense.

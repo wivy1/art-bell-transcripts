@@ -523,10 +523,22 @@ I agree. I agree. I agree. I agree. But it's a lot of this very, very violent, I
 It's the internet age, though, people are desensitized by the internet, and also when you're viewing something across the internet, it's not quite the same as in real life. You have a separation. You also there's a certain amount of bravado. I remember the internet first came out, and like these gore sites were there. Like that's what lads used to go on, and the gorier the better because it's like showing that you've got cojones. I can stand this and stuff like that. So there's a certain amount of machismo and proving oneself that goes into all these things. Again, it's tried and tested psychological methods of mind control, make you feel inferior, and then bomb you with positive emotions to sort of bond you to a group. Once you bonded to a group, you feel indebted to that group. So you will do all sorts of things to prove your allegiance and to and so that you don't risk getting kicked out of that group because you've put so much psychological investment. This is me. This is part of my psyche. This is what defines me as a person.
 
 [00:52:20] Art Bell:  
-All right. Well, Neil, even though I fully I don't fully understand how they can do what they can do with what they've got, I acknowledge it's working. So let me ask you this: how do you fight that?
+All right. Well, Neil, even though I fully I don't fully understand how they can do what they can do with what they've got, I acknowledge it's working. So let me ask you this.
+
+[00:52:32] Neil Sanders:  
+Yeah.
+
+[00:52:32] Art Bell:  
+How do you fight that?
 
 [00:52:35] Neil Sanders:  
-How do you fight an ideology? You can't fight an ideology. This is the point. You could only fight through education, I suppose. But again, this is the problem. It's not as simple as that. It's not as straightforward as that. It is a multifaceted thing. You're going to get some people who are hardcore members of ISIS. You're going to get some people who are sort of wannabes that basically, again, take that on board as some sort of bolstering of their psyche. And then you're going to get all sorts of different disparate sort of groups. There's not just ISIS. There's Al Nusra. There's the Free Syrian Army that's there. There's Al Qaeda still. There's a lot of groups. And the other thing is, Art, that you've got to appreciate a lot of these are driven by mercenaries. Like provably, there's a lot of mercenaries who just get paid to kill, and a lot of people are profiting from the continuation of a combat situation. Like you've got to keep buying those bullets from somewhere.
+How do you fight an ideology?
+
+[00:52:37] Art Bell:  
+Yes.
+
+[00:52:37] Neil Sanders:  
+You can't fight an ideology. This is the point. You could only fight through education, I suppose. But again, this is the problem. It's not as simple as that. It's not as straightforward as that. It is a multifaceted thing. You're going to get some people who are hardcore members of ISIS. You're going to get some people who are sort of wannabes that basically, again, take that on board as some sort of bolstering of their psyche. And then you're going to get all sorts of different disparate sort of groups. There's not just ISIS. There's Al Nusra. There's the Free Syrian Army that's there. There's Al Qaeda still. There's a lot of groups. And the other thing is, Art, that you've got to appreciate a lot of these are driven by mercenaries. Like provably, there's a lot of mercenaries who just get paid to kill, and a lot of people are profiting from the continuation of a combat situation. Like you've got to keep buying those bullets from somewhere.
 
 [00:53:29] Art Bell:  
 Oh yeah. I believe that Britain has been named as the next target of ISIS. Right.
@@ -1294,7 +1306,13 @@ Yeah,
 I'm concerned. Somebody's making money off of it. You know,
 
 [02:03:36] Art Bell:  
-Well the NFL's making a lot. Yeah.
+Well the NFL's making a lot.
+
+[02:03:37] Caller 3 (Mark):  
+Anyway.
+
+[02:03:38] Art Bell:  
+Yeah.
 
 [02:03:39] Caller 3 (Mark):  
 Well, I think that there are you know the media makes money, and I think that. Well, you know, I could sound like a conspiracy theorist, but I really think that tribal division creates a fertile ground for misadventures through the world because of division. We're all in it together, and that's what I think about the concept of unity sports. So,

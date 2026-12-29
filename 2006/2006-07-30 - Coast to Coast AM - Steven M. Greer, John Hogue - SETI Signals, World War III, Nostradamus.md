@@ -510,10 +510,10 @@ Yeah, and both sides see it that way, and both sides cannot seem to see the othe
 Yes.
 
 [01:32:11] John Hogue:  
-And then you look at what happened. June 4th, Mars enters that that conjunction with Saturn in Leo. It enters Leo by the 7th of June, few days after that happened, when about first degree of Mars's transit into this sign, Abu Musab al-Zarqawi is killed, the head of Al Qaeda in Iraq by American bombs. Very significant event. Then, as it's passing through Hamas, with probably orders from Iran, because their leaders in Syria and a frequent flyer to Tehran, getting instructions, just at the time when Iran is about to face UN sanctions or meeting about that about its nuclear program. A soldier is abducted in southern Gaza Strip, and that triggers a low-grade war. And then, then that's around the 26th, 27th of June. On July fourth, another long comet, about seven long comets near your neck of the Earth, up north in North Korea, are launched, causing quite a big crisis for Japan and others. That's on the July fourth, and Mars is still running closer and closer to Saturn. As it gets closer, things get worse. On the 12th of July, eight Israeli soldiers are killed in an ambush; two are captured on the border with Lebanon. Within 48 hours, you have a full-scale war between Hezbollah. And away
+And then you look at what happened. June 4th, Mars enters that that conjunction with Saturn in Leo. It enters Leo by the 7th of June, few days after that happened, when about first degree of Mars's transit into this sign, Abu Musab al-Zarqawi is killed, the head of Al Qaeda in Iraq by American bombs. Very significant event. Then, as it's passing through Hamas, with probably orders from Iran, because their leaders in Syria and a frequent flyer to Tehran, getting instructions, just at the time when Iran is about to face UN sanctions or meeting about that about its nuclear program. A soldier is abducted in southern Gaza Strip, and that triggers a low-grade war. And then, then that's around the 26th, 27th of June. On July fourth, another long comet, about seven long comets near your neck of the Earth, up north in North Korea, are launched, causing quite a big crisis for Japan and others. That's on the July fourth, and Mars is still running closer and closer to Saturn. As it gets closer, things get worse. On the 12th of July, eight Israeli soldiers are killed in an ambush; two are captured on the border with Lebanon. Within 48 hours, you have a full-scale war between Hezbollah-
 
-[01:33:46] Art Bell:  
-We go. Yeah,
+[01:33:45] Art Bell:  
+And away we go. Yeah.
 
 [01:33:46] John Hogue:  
 And and and and on it goes to the conjunction that was right around the time of the conjunction of when Mars and Saturn were equally fiery. That was the point in cosmic time where things started coming coming up into fire of war.
@@ -635,7 +635,13 @@ John, look, I'm sure you're going to get a lot of questions about all of this at
 Well, if there's no voting fraud, the Democrats will probably win, not because they deserve to win, but will probably win the House and the Senate back. But I'm not so sure that it's going to not look very similar to the way it was before. And if it does, and that is, then there's a lot of voter fraud going on. I do think, though, that time is against the current people in power to fix this. There's a tremendous frustration in the country because it seems like neither side is really engaged in the public's needs. If the Democrats were to win those seats, I think that there would probably be impeachment proceedings in the following year against President Bush. And I think that the Democrats would make the wrong assumption that the American people are behind them, and they're not. It's sort of like what happened with Le Pen and Chirac in France in the last five-year cycle of presidency. They have a two-step system of electing people in France, and there are a whole bunch of people run, and then it's the two people with the largest number of votes that run the final phase of the election. And Chirac had only one man running against him, and that was the extreme right-wing Le Pen. And everybody in France, except poor Mister Le Pen, seemed to get it that it wasn't a mandate towards Le Pen's neo-fascist ideas, but a statement of anger from frustrated French voters to Chirac. Now Chirac, the day after that secondary election, preliminary election, got up in front of the French people and said, "I've heard you. I understand what you're saying, and I will change what I'm doing." And he won. Le Pen then didn't get scarcely a vote. I'm seeing a similar thing building up in an American version of that. People are going to vote with their anger because that's what Leo and Saturn in Leo does. If people are unconscious of these forces, they tend to be reactive and angry rather than use that energy to initiate new and better ideas. It's a time for being up in arms, but you can be up in arms and smell the coffee about your own part in this, or you can throw it all on everybody else, and that's the habit. And I think what's going to happen is, if the Democrats regain the power of the two houses, they're going to get it as an anger vote, not as a support. And the sad thing is that many moderate Republicans will be thrown out if that happens. Very sad because then only the most radical neocon type people will be left on the Republican side to deal with this. Basically, it's going to be a repeat of 1994, only the tables are turned. And yes, if you remember, that was when the Democrats lost the House and Senate during the Clinton administration because they were so frustrated with Clinton back then, and in that process, a lot of moderate Democrats, centrist Democrats, were thrown out of office. Same thing now going to happen to the Republicans in 2006. Hello,
 
 [02:00:16] Art Bell:  
-I'm sorry about that. We had a for some reason we had a disconnect, a great misunderstanding of some sort. No idea what occurred. Anyway, as you were saying, and I don't know how far you got with the midterm elections, you thought the Democrats. I think you said if there's no voter fraud, and I guess I could explore that remark.
+I'm sorry about that. We had a for some reason we had a disconnect,
+
+[02:00:21] John Hogue:  
+Oh.
+
+[02:00:22] Art Bell:  
+A great misunderstanding of some sort. No idea what occurred. Anyway, as you were saying, and I don't know how far you got with the midterm elections, you thought the Democrats. I think you said if there's no voter fraud, and I guess I could explore that remark.
 
 [02:00:41] John Hogue:  
 Yes.
@@ -701,10 +707,10 @@ It's a good question. I had a number of emails just now. One from Tangen Wan and
 A listener from Kent, Washington, says the following: Amazing show, Art, one of your best in a while. I think everyone can feel everything that John is talking about. The mood in America is dark and not good. I wonder how much more Americans can take war, gas, our economy, maybe even a draft. How much more?
 
 [02:09:33] John Hogue:  
-Well, the good side about, in an astrological sense, the good side about this energy is that it's a time for being up in arms. It really is a time for people to kind of look up, look around, and and do like the '60s song said, "Hey, what's that sound? Everybody, look what's going down." And and we're in that again. 40-year cycles repeating that what that song was describing, and sure
+Well, the good side about, in an astrological sense, the good side about this energy is that it's a time for being up in arms. It really is a time for people to kind of look up, look around, and and do like the '60s song said, "Hey, what's that sound? Everybody, look what's going down." And and we're in that again. 40-year cycles repeating that what that song was describing. And so-
 
 [02:09:59] Art Bell:  
-Does feel that way.
+Sure does feel that way.
 
 [02:10:00] John Hogue:  
 Yeah, and it'll have some things that are similar, but it'll but it's also a different time. So, in a way, that time was almost a time of that created polarization. The potential for this time is that because it's so dire and dangerous for our country for our future, people will have to seek common ground because of the emergency. Not because they want to seek common ground, but they have to. And that's where I think a third-party movement in 2008 will definitely get kick into gear.
@@ -806,10 +812,19 @@ Yeah.
 Ben Rose, California.
 
 [02:13:49] Art Bell:  
-Anyway, your question is? Yeah.
+Anyway, your question is?
+
+[02:13:50] John Hogue:  
+Yeah.
 
 [02:13:51] Caller 4 (Irish):  
-The question is, why do you, people like you and Scallion and Michael Gordon, Gordon-Michael Scallion, ignore Hawaii and Alaska like we're redheaded stepchildren? You never fit us into the prophecies. I'm financially trapped here since my husband's death, and I can't move back to the mainland where I can move with the flow. And I'm terrified now. My husband and I both used to work for the government. He worked for the government up until he had his heart attack, and I don't know the new codes because he changed them on the computer of how to access his stuff because he was tracking terrorism here in Hawaii.
+The question is, why do you, people like you and Scallion and Michael Gordon-
+
+[02:13:58] John Hogue:  
+Gordon-Michael Scallion.
+
+[02:13:58] Caller 4 (Irish):  
+Ignore Hawaii and Alaska like we're redheaded stepchildren? You never fit us into the prophecies. I'm financially trapped here since my husband's death, and I can't move back to the mainland where I can move with the flow. And I'm terrified now. My husband and I both used to work for the government. He worked for the government up until he had his heart attack, and I don't know the new codes because he changed them on the computer of how to access his stuff because he was tracking terrorism here in Hawaii.
 
 [02:14:33] Art Bell:  
 All right, well, listen, hon. With some of the prophecy that's been going on for all the rest of us, I wouldn't be too anxious to be included. But John, why not? I suppose Alaska and Hawaii are forgotten in so much of what we talk about. Is there anything she should be watching out for in Hawaii?

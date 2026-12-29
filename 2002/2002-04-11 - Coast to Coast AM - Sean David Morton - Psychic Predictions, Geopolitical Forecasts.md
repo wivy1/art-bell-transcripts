@@ -803,7 +803,13 @@ Okay.
 This is by the way going through a couple of lieutenant colonels that we were sort of laughing and joking with, going, "Ah, all you guys are a bunch of spooks." And yeah,
 
 [01:16:51] Art Bell:  
-You know, I ought to tell you, Sean, I had a very famous remote viewer on the other night, and he, I asked him directly whether the government in the current circumstance has been in touch with remote viewers, and the answer basically was a yes.
+You know, I ought to tell you, Sean, I had a very famous remote viewer on the other night, and he, I asked him directly whether the government in the current circumstance-
+
+[01:17:01] Sean David Morton:  
+Right.
+
+[01:17:01] Art Bell:  
+Has been in touch with remote viewers, and the answer basically was a yes.
 
 [01:17:07] Sean David Morton:  
 Absolutely. Well, I'm telling you because it's happened over the last two weeks.
@@ -2158,17 +2164,23 @@ Okay, hold it there. What is your specific question, man?
 [02:46:20] Caller 11 (Lee):  
 Well, what I wanted to ask him is like I started doing this meditation, and it this medicine from Peru came into my life called ayahuasca, and I took two teaspoons, and I'm 90% healed. Now, what I want to know is, Art has been doing some research on his program with doing meditating at the same time.
 
+[02:46:42] Sean David Morton:  
+Mm-hmm.
+
+[02:46:42] Caller 11 (Lee):  
+And I-
+
 [02:46:43] Art Bell:  
 Great, great mind experiments. Yes.
 
 [02:46:45] Caller 11 (Lee):  
-Yeah, and I really feel that if Art doesn't want to do this, give me a radio program, and I'll do it. I feel that if the government's not going to do anything about the-
+Yeah, and I really feel that if Art doesn't want to do this, give me a radio program, and I'll do it. I feel that if the government's not going to do anything about the weather-
 
 [02:46:52] Art Bell:  
-Dear lady, if you get a radio program, you can do it.
+Well, dear lady, if you get a radio program, you can do it.
 
-[02:46:55] Caller 11 (Lee):  
-Well, well, I, you know, I know this is supposed to be done. I know this is a way that the people can help do all this. You know, help save the planet and bring out
+[02:46:53] Caller 11 (Lee):  
+All this stuff. Well, well, I, you know, I know this is supposed to be done. I know this is a way that the people can help do all this. You know, help save the planet and bring out
 
 [02:47:06] Art Bell:  
 What do you do?
@@ -2239,11 +2251,14 @@ I was wondering if you might be interested in people like me. I've dowsed 300 we
 [02:50:55] Sean David Morton:  
 Okay.
 
-[02:50:56] Caller 12:  
+[02:50:56] Art Bell:  
 Sounds a hell of a record.
 
+[02:50:57] Caller 12:  
+Yeah.
+
 [02:50:57] Sean David Morton:  
-Yeah. Absolutely. I tell you what. On my website you can email me
+Absolutely. I tell you what. On my website you can email me
 
 [02:51:01] Art Bell:  
 Okay.
@@ -2303,13 +2318,13 @@ I think the focus of it will be where it'll get the highest. Will probably will 
 I'll tell you, with the military taking over Venezuela, you watch the per barrel price later today. Ha ha ha ha!
 
 [02:52:33] Sean David Morton:  
-It should drop pretty substantially.
+It should drop pretty substantially, yes.
 
 [02:52:35] Art Bell:  
 No, no, no, no.
 
 [02:52:36] Sean David Morton:  
-Think you? Oh, you don't think it'll drop? You don't think the military will unleash it?
+You think you- Oh, you don't think it'll drop? You don't think the military will unleash it?
 
 [02:52:39] Art Bell:  
 No, I don't think so. I think with that kind of instability, you're going to get a rise right away.

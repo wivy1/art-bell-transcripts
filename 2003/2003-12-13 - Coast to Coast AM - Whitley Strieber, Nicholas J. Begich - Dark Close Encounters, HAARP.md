@@ -1610,13 +1610,19 @@ Surprise, surprise. Yeah.
 And again, now they're surprised, not calculated in any of the calculations to make the global model, and yet here we are running around with experiments that are exploiting instabilities that are creating instabilities without full knowledge of what we're doing. And I think this is where this has to be broader. It has to involve the international community. It cannot be done under the cloak of darkness for military applications. Too much is at stake. There are too many risks involved, and we can't allow one country, even if it is our own, to run in this direction without some oversight. I just think we're entering into a realm that we've been in for some time now that is headed down a path that we may not easily recapture.
 
 [02:40:25] Art Bell:  
-But the moment you begin to spotlight the subject in terms of having international controls, then you immediately advertise the fact that baby, you're doing it, or you can do it, or you know you've done it, or something.
+But the moment you begin to spotlight the subject in terms of having international controls, then you immediately advertise the fact that baby, you're doing it, or you can do it, or you know-
 
-[02:40:37] Nick Begich:  
+[02:40:36] Nick Begich:  
 That's right.
 
+[02:40:36] Art Bell:  
+-you've done it, or something.
+
+[02:40:37] Nick Begich:  
+That's right. That's right.
+
 [02:40:38] Art Bell:  
-That's right. So I don't know how you do one without you know bringing the other to the surface. East of the Rockies, you're on the air with Dr. Nick Begich. Hello.
+So, so I don't know how you do one without you know bringing the other to the surface. East of the Rockies, you're on the air with Dr. Nick Begich. Hello.
 
 [02:40:47] Caller 7 (Steve):  
 Good morning, gentlemen. This is Steve from Arkansas.

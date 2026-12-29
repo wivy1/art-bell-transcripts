@@ -1442,7 +1442,7 @@ I think people are going to be able to figure out who it is based on that kind o
 And that individual, he's out there. He's kept secret successfully for more than 30 years.
 
 [02:03:38] Art Bell:  
-You want to force him out? That's what this.
+You want to force him out? That's what this is all about.
 
 [02:03:40] Caller 7:  
 I want him out.
@@ -1451,7 +1451,7 @@ I want him out.
 I understand.
 
 [02:03:41] Caller 7:  
-Out. I want him to talk about what he knows.
+I want him out, and I want him to talk about what he knows.
 
 [02:03:44] Art Bell:  
 All right. All right. Do you remember? You should be just barely old enough, or if not, you probably saw the movie. Do you remember the Nixon administration? Remember the scandal?

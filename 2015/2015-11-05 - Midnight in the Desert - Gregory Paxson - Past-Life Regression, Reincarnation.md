@@ -117,8 +117,8 @@ Oh, was for to come.
 [00:16:12] Gregory Paxson:  
 Elias is the Greek for Elijah.
 
-[00:16:16] Art Bell:  
-Okay. This many- Are you a licensed- Do you get a license as a hypnotist?
+[00:16:14] Art Bell:  
+Mm-hmm. Okay. This many- Are you a licensed- Do you get a license as a hypnotist?
 
 [00:16:26] Gregory Paxson:  
 There is no such thing. There are professional organizations that certify hypnotists.
@@ -1457,13 +1457,13 @@ Or that it's fake.
 No, I don't think it's fake. I think that's look, suburban Chicago is not a place where people are going to parade that around.
 
 [01:27:34] Art Bell:  
-That's the point.
+That's the point, yes.
 
-[01:27:36] Gregory Paxson:  
-Yes. But I think you know, it's a shared grief, a shared problem, and I guess they just didn't believe me.
+[01:27:37] Gregory Paxson:  
+But I think you know, it's a shared grief, a shared problem, and I guess they just didn't believe me.
 
 [01:27:49] Art Bell:  
-Well, nothing
+Well, nothing like the-
 
 [01:27:50] Gregory Paxson:  
 But the idea that this-I mean, this becomes part of people's identities of who I am. All of our-you know-we all have a personal story of who we are and all we've been through, and it's a whole autobiography that comprises our sense of self. And it probably is the most, you know, dramatic and interesting thing that ever happened to them. Even though painful, also interesting, and they just weren't interested in stepping aside from that and being free of it.
@@ -1840,10 +1840,10 @@ Okay. No, I get it. All right. Rick has two questions. Have you ever reverted so
 Yes.
 
 [01:48:44] Art Bell:  
-Wow.
+Wow. Okay.
 
-[01:48:45] Gregory Paxson:  
-Okay. The last one I remember was hilarious because it went on for some time, and while in trance, she walked around my flat, which was pretty large, and was marveling. Looked out the window and said, "Those are cars. That's what you call cars." I said, "Yeah, really." And walked into my office area, and she was recalling a lifetime in the future of a young man who was, I think, a biochemist, who remarked, "You must be rich." And I said, "How come?" "You have a lot of paper?" I mean, this was just you know strange and wonderful stuff.
+[01:48:47] Gregory Paxson:  
+The last one I remember was hilarious because it went on for some time, and while in trance, she walked around my flat, which was pretty large, and was marveling. Looked out the window and said, "Those are cars. That's what you call cars." I said, "Yeah, really." And walked into my office area, and she was recalling a lifetime in the future of a young man who was, I think, a biochemist, who remarked, "You must be rich." And I said, "How come?" "You have a lot of paper?" I mean, this was just you know strange and wonderful stuff.
 
 [01:49:23] Art Bell:  
 No, I can easily imagine a future in which paper is rare and just not used and not needed.
@@ -1861,7 +1861,7 @@ Yes.
 Huh? Can you describe anything about-
 
 [01:49:53] Gregory Paxson:  
-I point that out to some extent in every regression, But in some situations, the major part of the regression is after the person died, and they're describing what they're doing in another dimension.
+I explore that to some extent in every regression, But in some situations, the major part of the regression is after the person died, and they're describing what they're doing in another dimension.
 
 [01:50:04] Art Bell:  
 And that would go be those dimensions you talked about that build toward another life?

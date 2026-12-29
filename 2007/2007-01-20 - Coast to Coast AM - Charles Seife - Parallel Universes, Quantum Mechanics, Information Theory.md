@@ -433,13 +433,10 @@ I agree, and it- not only has it- have no computers shown self-awareness, no com
 Yeah, and you've got to wonder what the world is going to be like when somebody wins.
 
 [01:18:43] Charles Seife:  
-Absolutely, it's...
+Absolutely. It's- it'll- it'll be scary.
 
-[01:18:44] Art Bell:  
-It'll be scary.
-
-[01:18:47] Art Bell:  
-Stay right where you are, Charles, and all the rest of you as well. Charles Seife is my guest. From the high desert in the middle of the night, where we do our best work, this is Coast to Coast AM. I think what we're talking about tonight is at the very core of what propels this program. All of these things that we discuss, whether it's ghosts or whether it's remote viewers or psychics, mediums, whatever you want to call them, people who are able to tap into an apparent line of information the rest of us are unable to get or get only sporadically and not predictably. I think that what we're discussing tonight, with regard to information, Charles Seife, goes directly to the core of everything that is discussed on Coast to Coast AM. We'll be right back.
+[01:18:46] Art Bell:  
+All right. Stay right where you are, Charles, and all the rest of you as well. Charles Seife is my guest. From the high desert in the middle of the night, where we do our best work, this is Coast to Coast AM. I think what we're talking about tonight is at the very core of what propels this program. All of these things that we discuss, whether it's ghosts or whether it's remote viewers or psychics, mediums, whatever you want to call them, people who are able to tap into an apparent line of information the rest of us are unable to get or get only sporadically and not predictably. I think that what we're discussing tonight, with regard to information, Charles Seife, goes directly to the core of everything that is discussed on Coast to Coast AM. We'll be right back.
 
 If Einstein threw up his hands and just said, "Look, this is spooky action at a distance. I don't want to think about it," that was Einstein. Well, certainly, then we're not going to have a lot of luck at wrapping our minds around it. But a quantum theory-if quantum theory is real-then does that make sense of parallel universes, or the other way around? Parallel universes does that make sense of quantum theory?
 

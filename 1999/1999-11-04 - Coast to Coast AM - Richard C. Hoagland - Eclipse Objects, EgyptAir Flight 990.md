@@ -17,7 +17,7 @@ Good morning. I want just wanted to bring you on, Richard, to give people an upd
 Very.
 
 [00:08:04] Art Bell:  
-And so, any changes, updates, or
+And so, any changes, updates, or what?
 
 [00:08:08] Richard C. Hoagland:  
 Well, you know, this has been the most difficult thing that I think we have ever undertaken because unlike science, where the universe doesn't try to hide the furniture under the bed, you're dealing in a world here of spooks, disinformation, lies, half truths, egos. In other words,

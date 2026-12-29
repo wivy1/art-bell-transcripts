@@ -989,10 +989,10 @@ Or discharged. Yes.
 Yeah, or discharged. Right.
 
 [01:11:19] Edward A. Dames:  
-Yes, and but even with a vaccine like that, even with a vaccine like that, if you are if the titers if the toxicological insult if you are hit with a lot of spores of pulmonary anthrax, that vaccine is not going to help you. And the vaccine must be you must have booster shots over a six month to one year period before you could even hope to survive a pulmonary anthrax attack.
+Yes, and but even with a vaccine like that, even with a vaccine like that, if you are if the titers if the toxicological insult if you are hit with a lot of spores of pulmonary anthrax, that vaccine is not going to help you. And the vaccine must be you must have booster shots over a six month to one year period before you could even hope to survive a pulmonary anthrax attack. So-
 
-[01:11:49] Art Bell:  
-So that would mean spores in the air.
+[01:11:48] Art Bell:  
+That would mean spores in the air.
 
 [01:11:51] Edward A. Dames:  
 That's right.

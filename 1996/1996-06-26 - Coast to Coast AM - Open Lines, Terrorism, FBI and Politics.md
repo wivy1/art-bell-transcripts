@@ -1705,13 +1705,19 @@ You know.
 In fact, I just gave an example. Answer honestly. If you went to the supermarket and instead of a $5 bill in change, somebody gave you a ten by mistake, would you take it?
 
 [01:50:29] Caller 24 (Mike):  
-Probably. Yeah.
+Probably.
 
-[01:50:32] Art Bell:  
-I appreciate that.
+[01:50:30] Art Bell:  
+Yeah. I appreciate that.
 
 [01:50:33] Caller 24 (Mike):  
-You know, I mean, that's. I do know. Things happen like that.
+You know, I mean, that's-
+
+[01:50:35] Art Bell:  
+I do know.
+
+[01:50:36] Caller 24 (Mike):  
+Things happen like that.
 
 [01:50:38] Art Bell:  
 And you know how most people would rationalize that. Tell me if I'm wrong. You would figure, well, it all evens out. In other words, I'll bet you, I've been cheated out of that kind of money before, and so this is just a way of my getting even.
@@ -2385,7 +2391,7 @@ Yes. You know what? There's a common orchid from the tropics, and he grows these
 Yeah, it smells like dead meat.
 
 [02:31:04] Caller 34 (Rafael):  
-Yeah.
+Yeah. So-
 
 [02:31:05] Art Bell:  
 I know. I'm keeping them in a very dry, cool place.

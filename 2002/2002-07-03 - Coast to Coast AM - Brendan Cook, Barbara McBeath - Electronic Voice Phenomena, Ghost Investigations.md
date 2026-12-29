@@ -1631,7 +1631,16 @@ All right, here it comes.
 Room for you guys to make claim.
 
 [01:36:41] Art Bell:  
-That sounds like a kid's voice. Yeah. Okay. One more time. Listen. Doesn't it sound like a kid's voice?
+That sounds like a kid's voice.
+
+[01:36:43] Barbara McBeath:  
+Yeah.
+
+[01:36:43] Brendan Cook:  
+It does.
+
+[01:36:45] Art Bell:  
+Okay. One more time. Listen. Doesn't it sound like a kid's voice?
 
 [01:36:56] Art Bell:  
 You know, these absolutely are voices. I don't know what else to say. They can't be anything else. It can't be random tape noise. It can't be random anything. These are. They're definitely voices.

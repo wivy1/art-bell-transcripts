@@ -89,7 +89,7 @@ That's true. Yeah, the information. So, like when you're talking about creating 
 Oh yeah.
 
 [00:25:58] Caller 1:  
-Oh yeah. So you got to figure out intelligent life on wouldn't be stupid enough to risk their life watching us to send down a biological robot to pilot, or they just have remote craft.
+Oh yeah. So you got to figure out intelligent life on wouldn't be stupid enough to risk their life watching us. They would send down a biological robot to pilot, or they just have remote craft.
 
 [00:26:05] Art Bell:  
 That's right.
@@ -707,7 +707,13 @@ Sort of balloon. Well, that's how they would appear.
 They appear that way, yes.
 
 [00:55:43] Marcus Allen:  
-Yeah, if they weren't made of basically fiberglass, if you can imagine a fiberglass shell fitting over you, that's what the spacesuit is. So it's not very flexible. Oh no, you can make joints that move. Yes.
+Yeah, if they weren't made of basically fiberglass, if you can imagine a fiberglass shell fitting over you, that's what the spacesuit is. So it's not very flexible.
+
+[00:55:56] Art Bell:  
+Although-
+
+[00:55:56] Marcus Allen:  
+You can make- you can make joints that- that move. Yes.
 
 [00:56:00] Art Bell:  
 So that's why they have such a hard time with construction up there.
@@ -1741,10 +1747,10 @@ It's kind of strange. You didn't ever hear much about that.
 Well, no, we didn't. There's an interesting story behind that, actually. Well, first of all, yes, 840 pounds of moon rocks. That is what we are told has been returned from the moon.
 
 [01:43:22] Art Bell:  
-Yeah. Where is it?
+Yeah.
 
-[01:43:22] Marcus Allen:  
-Where are these moon rocks?
+[01:43:23] Marcus Allen:  
+Where is it? Where are these moon rocks?
 
 [01:43:26] Art Bell:  
 That's a lot of rocks.
@@ -1798,10 +1804,16 @@ It wasn't. It was a few grams.
 Grams.
 
 [01:45:13] Marcus Allen:  
-Crushed rock. Yes.
+Crushed rock. Yes. A few grams.
 
-[01:45:14] Art Bell:  
-Grams of crushed rock. Now wait a minute. I remember seeing the astronauts picking up objects and putting them in little carriers. You remember that in the video?
+[01:45:15] Art Bell:  
+Grams of crushed rock.
+
+[01:45:17] Marcus Allen:  
+Literally.
+
+[01:45:17] Art Bell:  
+Now wait a minute. I remember seeing the astronauts picking up objects and putting them in little carriers. You remember that in the video?
 
 [01:45:26] Marcus Allen:  
 Absolutely. Absolutely. Yes, I remember that. And there was one rock that was supposed to be. I think it was Apollo 17. It was called the Genesis Rock. This is what we came for. As Schmitt picks up this rock off the ground,
@@ -2620,7 +2632,7 @@ That is a very, very interesting point. Very good point. If you look at the envi
 They are very unpleasant. Yes.
 
 [02:34:29] Marcus Allen:  
-Now, we are if we are designed, and one can get into a very interesting discussion on the origins of the human race, I tend to go along. I think with your views on the subject. I've read your book, The Source. I find it very interesting. You're putting some very interesting points out there. Maybe we are designed. Maybe we are created. We are property, as Charles Fort so aptly put it. We are the creation of somebody. We don't know. We call him God on occasions. We refer to him as the creator. But if it is a little bit more down to earth than that, that we are being manipulated. It's only very recently that we can do genetic manipulation on a small level, but on a high level, yeah, just a human cell in a petri dish is a start.
+Now, if we are- if we are designed, and one can get into a very interesting discussion on the origins of the human race, I tend to go along. I think with your views on the subject. I've read your book, The Source. I find it very interesting. You're putting some very interesting points out there. Maybe we are designed. Maybe we are created. We are property, as Charles Fort so aptly put it. We are the creation of somebody. We don't know. We call him God on occasions. We refer to him as the creator. But if it is a little bit more down to earth than that, that we are being manipulated. It's only very recently that we can do genetic manipulation on a small level, but on a high level, yeah, just a human cell in a petri dish is a start.
 
 [02:35:26] Art Bell:  
 Well, now who would that little cell call God?

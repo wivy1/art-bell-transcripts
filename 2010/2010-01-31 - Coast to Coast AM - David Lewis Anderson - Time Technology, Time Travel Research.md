@@ -208,7 +208,7 @@ Absolutely, and I think those that are in control of time control technologies a
 Not true?
 
 [00:48:03] David Lewis Anderson:  
-Probably not true.
+Probably not true. Probably not true.
 
 [00:48:04] Art Bell:  
 All right, Dr. Kaku, for example, has suggested the idea of well, if you were to go back and do a paradox, kill your father, your grandfather, whatever. Instead of blinking out at that instant, another universe would fork off, and there would simply be a different unfolding reality, so that there would not be a paradox causing to use the movie term a time quake and God knows what in the future. And you're saying, and again, that's only a theory on the part of Dr. Kaku, you're saying that's not true-that a paradox done in the past is going to definitely have an effect, and possibly a bad one, or possibly a good one. I suppose on the future, there's not going to be any forking off. Is that correct?
@@ -553,6 +553,9 @@ Okay, all right, let's keep moving. Cezanne, I believe it is on the first-time c
 
 [02:13:12] Caller 4 (Cezanne):  
 Hi, Art Bell. Pleasure talking to you, Dr. Anderson. I have a question. I've always, of course, you know, the whole concept of space, time, going back into time, and all that. But my question is, what I've always believed was that possible because you know, with the time that light takes to reach, and if we were able to go back in time, for example, we could only, like Art was saying earlier, be viewers, not participators, because it's just the light that we're seeing. What makes it? And because I want to learn, I love learning. What makes it that we can actually interact rather than just participate? Because it's the light from the past.
+
+[02:13:50] Art Bell:  
+Mm-hmm.
 
 [02:13:51] David Lewis Anderson:  
 Great question. I would say that the view that you're expressing it's a common one because a lot of people haven't had the opportunity to be exposed to some works. But if you want to learn, a couple names: Kurt Gödel, German mathematician; Frank Tipler, American physicist. They introduced essentially the concepts of closed timelike curves, and with regards to Einstein's theory of special relativity, it suggests that you must move faster than the speed of light to go backwards in time. You really truly can't loop. You can't do that, so you really can't loop time back on itself. But what Kurt Gödel proposed in the '40s, and Tipler refined, and now has been proposed across many different ways-cosmic strings, time warp field, and other areas-you actually can loop time back on itself at sublight speeds to emerge in the past at the same point earlier in time, and that does not violate the laws of math and physics. So, if you want to learn, I'd recommend reading a little bit about Kurt Gödel and Frank Tipler, and actually, you'll find a free presentation actually on different time control technologies on our website. Just go to the educational tab, and there's a wonderful presentation. And feel free to contact me via the institute website or on Facebook. And I'd be pleased to have any discussions with you.

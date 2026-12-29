@@ -1286,10 +1286,10 @@ Yes, it can. It can certainly handle quite a bit of traffic, and I think it is r
 Yep. Okay. Again, with the environment for a second, I could go through this great litany, but I'll spare you most of it. Coral reefs dying at this incredible rate. Recent news of that. The problems in the Antarctic. The frog problems. Frogs dying all over the world. Really, all over the world, disappearing. Let's see. The ozone layer, which is probably in the same camp with the global warming, or maybe not. I don't know. Things like Pfiesteria, that appear to be activated by toxins, which we appear to be sloshing off the coast, for example, in North Carolina. That kind of thing. A really severe canary type dead problems. What do you make of all that hysteria?
 
 [01:37:35] Michael Theroux:  
-No, it's true. There's no question about that. As a matter of fact, I remember you talking about the story. What were they carrier or homing pigeons? I believe that.
+No, it's true. There's no question about that. As a matter of fact, I remember you talking about the story. What were they carrier or homing pigeons? I believe.
 
-[01:37:48] Art Bell:  
-Oh, absolutely. I mean, just thousands of homing pigeons that all of a sudden didn't come home.
+[01:37:47] Art Bell:  
+That- Oh, absolutely. I mean, just thousands of homing pigeons that all of a sudden didn't come home.
 
 [01:37:57] Michael Theroux:  
 Yes, I received a report from someone that lives just south of here. We're in Northern California.
@@ -1972,10 +1972,10 @@ This is for all the CES people coming into Las Vegas, just over the hill from me
 That's us. Anyway, to all the CES people coming in to concentrate on nothing but electronics. All I can say is, good luck. You know, it, uh, it really, it really is true. You can use the Truster in your social life, but there are, there really are certain cautions that most of you should be aware of before you do that. I bet that's in their manual. It's a very powerful instrument, and I'm not saying you cannot or should not apply it to your social life, but it's kind of like going to Las Vegas. All right, Michael, welcome back. Let's see. Let's just start right in and devote as much of the hour as we can. Oh, there is one. I want to read you this one fax. Art and Mike, would you believe this? Would you believe this? This last weekend, I saw a robin in my backyard. I live in Michigan, and I thought it was a little strange. Brushed it off as just a freak incident till the next night on the evening news. Then the weatherman on the eleven o'clock news said he had seen a robin in his yard. He took a picture of it and showed it during the broadcast. Robins have always been a sign of the beginning of spring. Now, this in Michigan, you know how cold it is up there right now.
 
 [02:35:27] Michael Theroux:  
-Yeah, as a matter of fact, I grew up in North Dakota, and as a kid, you know you didn't see robins in the winter.
+Yeah, as a matter of fact, I grew up in North Dakota, and as a kid, you know you didn't see robins in the winter. And-
 
-[02:35:38] Art Bell:  
-And this is January.
+[02:35:41] Art Bell:  
+This is January.
 
 [02:35:42] Michael Theroux:  
 Yeah, you just didn't see them. But you know, as I got older, then you know, things like that started happening. I have seen robins in the middle of the winter, appearing more frequently when I did live back there. Don't know.

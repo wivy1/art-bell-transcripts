@@ -437,13 +437,19 @@ Okay, I'm sorry. I mean, I missed you mentioning that.
 Oh no, you didn't. I haven't mentioned it until just now, so you didn't miss it.
 
 [00:36:58] Caller 7:  
-Oh wow. Well, yeah, it was amazing. I mean, caller after caller after caller, seeing large triangular objects hovering, and many different UFOs.
+Oh wow. Well, yeah, it was amazing. I mean, caller after caller after caller, seeing large triangular objects hovering, and-
+
+[00:37:07] Art Bell:  
+That's right.
+
+[00:37:07] Caller 7:  
+Many different UFOs.
 
 [00:37:08] Art Bell:  
 That's right.
 
 [00:37:09] Caller 7:  
-That's right. It was really interesting.
+It was really interesting.
 
 [00:37:10] Art Bell:  
 No, you're absolutely right. I appreciate the call, sir, and I'm sure we'll get a formal report on all of that. But it was a big flap, big flap the other night in that area. Many, many people. Wonder why we call them flaps. I wonder where that term originated. West of the Rockies. You're on the air. Hello.
@@ -1214,7 +1220,7 @@ Yes.
 And a continual falling sensation.
 
 [01:52:26] Art Bell:  
-Yeah. Oh yes.
+Yeah. Oh yes. Yes.
 
 [01:52:28] Robert Bruce:  
 And this is all unknown territory. If you don't know what's happening, it is terrifying. But knowledge replaces fear. If you understand the mechanics of the process, which I focus on in my book, Astral Dynamics, it explains the process and takes a lot of the fear out of it. If you understand what's happening, and then you can go and do it and experience out-of-body experiences.

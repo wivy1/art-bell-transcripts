@@ -503,7 +503,7 @@ And it when you begin to get mental information in a trained remote viewing sess
 Well, and when you began to report these sorts of,
 
 [01:06:18] Ingo Swann:  
-Yeah.
+Yes.
 
 [01:06:20] Art Bell:  
 These this kind of input, then I take it the reception to that was not good.
@@ -1073,10 +1073,10 @@ Yeah. No, it was more lucid. It was more liquid. You know, it was sort of a liqu
 Well, in some of these telepathic channels that you had opened during this program, or that you've opened during your life, have you encountered? I, you know, that's another good old loaded question. But have you encountered apparent consciousness disembodied from any physicality?
 
 [02:00:04] Ingo Swann:  
-You mean ghosts?
+You mean ghosts? For example?
 
 [02:00:05] Art Bell:  
-For example, let's use any name you want. You can call them ghosts. You can call them aliens. You can call them, I suppose, devils or angels or any manner of consciousness that you were aware was not attached to a physical body.
+Let's use any name you want. You can call them ghosts. You can call them aliens. You can call them, I suppose, devils or angels or any manner of consciousness that you were aware was not attached to a physical body.
 
 [02:00:21] Ingo Swann:  
 A disembodied consciousness.

@@ -206,10 +206,10 @@ Yeah. So I've been trying to remember whether it first came out in the late '60s
 How widespread is its use?
 
 [00:12:44] T. Stuart Meloy:  
-Well, therapy is employed worldwide, and to be honest with you, I couldn't tell you offhand how many you know currently deployed systems there are. But we, in my practice, which is a fairly busy one, we probably implant two to three people a month, if not more.
+Well, it's a- The therapy is employed worldwide, and to be honest with you, I couldn't tell you offhand how many you know currently deployed systems there are. But we, in my practice, which is a fairly busy one, we probably implant two to three people a month, if not more.
 
-[00:13:08] Art Bell:  
-Well, then a natural question I guess would be, if it's been used for decades, how is it that you suddenly stumbled into something that somebody probably should have found 10 years ago?
+[00:13:06] Art Bell:  
+Mm-hmm. Well, then a natural question I guess would be, if it's been used for decades, how is it that you suddenly stumbled into something that somebody probably should have found 10 years ago?
 
 [00:13:23] T. Stuart Meloy:  
 Well, the effect, the stimulation effect, have noted and commented on, although no one's done any serious work about it before. I think if I made a unique, well, I did make a unique contribution. That was to realize that it could be a therapy for an entirely different class of disease, that of orgasmic dysfunction. I mean, my patients have a lot of problems to be sure, but that's not high on the list of things they tell me about.
@@ -1661,10 +1661,10 @@ Yeah, as a matter of fact, there is one way. There's one way. The crop circle no
 How relative a term is getting closer?
 
 [02:08:58] Ed Dames:  
-It's just a guess. I'm just. Only be a guess on my part.
+It's just a guess, Art. I'm just- It would only be a guess on my part, and-
 
 [02:09:02] Art Bell:  
-And can you?
+Can you, can you-
 
 [02:09:03] Ed Dames:  
 Yes, yes. Well, I know it's. I know it's within these people's lifetime. Otherwise, the collective unconscious would not be telling them to duck and cover.

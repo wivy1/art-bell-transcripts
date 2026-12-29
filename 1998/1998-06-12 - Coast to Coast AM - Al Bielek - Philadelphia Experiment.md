@@ -2291,10 +2291,16 @@ Well, actually, I'm going to be interviewed, so I can make that.
 Oh, you're going to be interviewed.
 
 [02:03:34] Art Bell:  
-Oh yeah, they're going to interview me. Oh, New York Times wants to interview me. Okay.
+Oh yeah, they're going to interview me.
 
-[02:03:39] Caller 22 (Jim):  
-Where do the pictures stand? The latest. I know that the overnight picture.
+[02:03:36] Caller 22 (Jim):  
+Oh.
+
+[02:03:36] Art Bell:  
+New York Times wants to interview me. Mm-hmm.
+
+[02:03:38] Caller 22 (Jim):  
+Okay. Where do the pictures stand? The latest. I know that the overnight picture.
 
 [02:04:03] Art Bell:  
 Davenport and an incredible unfolding story of something that flew. Let us go now to Seattle, Washington, where finally at home again, he's been about a month on the East Coast. Peter Davenport has quite a number of reports for us on things that have been going on recently, and so to Peter Davenport at the UFO Reporting Center in Seattle. Hi.
@@ -2321,10 +2327,10 @@ That's better. Okay. There, I want to alert everybody. There has been a very ser
 Yeah.
 
 [02:05:22] Art Bell:  
-What's going on? Very interesting.
+What's going on?
 
-[02:05:24] Peter Davenport:  
-Well, I we had so many fascinating reports during the month of April, Art. I almost don't know where to begin. I've been sitting here for the last couple of hours trying to make heads or tails out of a month's worth of data, and every time I stumble upon a new case that came in during the month, I say, "Oh, that's the case I should include as well." But the case that I would like to focus on, I think it's the most interesting. It's the most well documented from my standpoint. It's the most it's the closest to home, and perhaps the most interesting case that occurred on the 22nd of April, Wednesday night, that I alluded to and described briefly on Dreamland just about eight days ago. But we have more data now. I'm back in Seattle. We have the written reports. We've talked to the witnesses to this alleged object that went from north to south over the state of Washington. We don't know what the elapsed time was, but my suspicion is it was probably less than a minute, maybe two minutes at the most. And the reason that it is so interesting to me is that we now have solid evidence, Art, and this is the most interesting thing I think to our audience. We now have solid evidence that the object slowed down and almost came to a stop over the very high security nuclear weapons storage facility at Bangor Submarine Base, just about 20 miles west of Seattle.
+[02:05:23] Peter Davenport:  
+Very interesting. Well, I we had so many fascinating reports during the month of April, Art. I almost don't know where to begin. I've been sitting here for the last couple of hours trying to make heads or tails out of a month's worth of data, and every time I stumble upon a new case that came in during the month, I say, "Oh, that's the case I should include as well." But the case that I would like to focus on, I think it's the most interesting. It's the most well documented from my standpoint. It's the most it's the closest to home, and perhaps the most interesting case that occurred on the 22nd of April, Wednesday night, that I alluded to and described briefly on Dreamland just about eight days ago. But we have more data now. I'm back in Seattle. We have the written reports. We've talked to the witnesses to this alleged object that went from north to south over the state of Washington. We don't know what the elapsed time was, but my suspicion is it was probably less than a minute, maybe two minutes at the most. And the reason that it is so interesting to me is that we now have solid evidence, Art, and this is the most interesting thing I think to our audience. We now have solid evidence that the object slowed down and almost came to a stop over the very high security nuclear weapons storage facility at Bangor Submarine Base, just about 20 miles west of Seattle.
 
 [02:07:01] Art Bell:  
 Oh my!

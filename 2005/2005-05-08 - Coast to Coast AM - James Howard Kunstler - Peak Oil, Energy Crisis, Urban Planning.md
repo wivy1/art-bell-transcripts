@@ -309,16 +309,22 @@ This is going.
 So, you mean little spy planes?
 
 [00:32:23] Caller 5:  
-Uh huh. And the police departments are on it too.
+Uh huh. And the police department's in on it too.
 
 [00:32:26] Art Bell:  
-Why do you think they would want to look in your house, though?
+Why do you think they would want to look in your house, though? I mean, that's gotta be boring.
 
 [00:32:28] Caller 5:  
 I think they're getting scared. I think that the people, well, I guess you call the New World Order. They're getting scared because they know that people are fighting them, and that may be part of it.
 
 [00:32:41] Art Bell:  
-And so, if you see a little airplane hovering or buzzing by your window, it's your government at work looking right in.
+And so, if you see a little airplane hovering or buzzing by your window, it's your government at work.
+
+[00:32:48] Caller 5:  
+Mm-hmm.
+
+[00:32:49] Art Bell:  
+Mm. Looking right in.
 
 [00:32:50] Caller 5:  
 And the thing is, this goes against our constitution, and I think that we need to get the people together in this country to start fighting because they said when you do anything that goes against the country's constitution, it's treason.
@@ -867,10 +873,10 @@ Yes.
 On the whole, in the macro sense, that oil production and oil drilling is an industry in decline.
 
 [01:20:36] Art Bell:  
-That's a very good.
+That's a very good point.
 
 [01:20:37] James Howard Kunstler:  
-They're not making any new investments in trying to find new oil, and the reason that they're not trying to do it is that we have good reason to believe that most of the great discoveries have been made, and that very little remains to be discovered in places where it is economically recoverable. We know that the United States has been searched, you know, up and down. It may be counterintuitive, but the fact is that the Soviet- former Soviet Union, now Russia, and even China have been relentlessly and remorselessly searched by their respective state oil companies because they didn't have to justify it economically. You know, they could drill wherever they wanted. They didn't have to report back to stockholders.
+So they're not making any new investments in trying to find new oil, and the reason that they're not trying to do it is that we have good reason to believe that most of the great discoveries have been made, and that very little remains to be discovered in places where it is economically recoverable. We know that the United States has been searched, you know, up and down. It may be counterintuitive, but the fact is that the Soviet- former Soviet Union, now Russia, and even China have been relentlessly and remorselessly searched by their respective state oil companies because they didn't have to justify it economically. You know, they could drill wherever they wanted. They didn't have to report back to stockholders.
 
 [01:21:26] Art Bell:  
 Quite true.

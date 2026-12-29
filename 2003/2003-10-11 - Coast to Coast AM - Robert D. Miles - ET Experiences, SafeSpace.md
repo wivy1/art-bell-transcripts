@@ -277,10 +277,10 @@ Oh, with regard to the third secret of Fatima, as you know, I did many interview
 He watches over you.
 
 [00:37:38] Art Bell:  
-I believe he does, sir.
+I believe he does, sir. And I-
 
 [00:37:40] Caller 4 (Joe):  
-And I see him. I see him. Yeah.
+I see- I see him. Yeah.
 
 [00:37:42] Art Bell:  
 And I can tell you without any qualification, we have not heard the real third secret of Fatima. We have not heard the full third secret at all.
@@ -1347,10 +1347,10 @@ Okay.
 And the whole vista.
 
 [01:32:45] Art Bell:  
-Yeah. Okay. Now,
+Yeah. Okay. Now does-
 
 [01:32:45] Robert D. Miles:  
-Most incredible sky.
+The most incredible sky.
 
 [01:32:48] Art Bell:  
 Okay. Exactly. What were you seeing? Was there a city in front of you? Were you at an obvious airport or landing place or what?
@@ -2241,7 +2241,7 @@ And I don't think that there's easy answers or you know easy solutions, but I th
 You almost sound like Arnold Schwarzenegger.
 
 [02:32:51] Robert D. Miles:  
-Oh, really? Well, thank you.
+Oh, really? Well, thank you for the compliment.
 
 [02:32:52] Art Bell:  
 I mean, in a way, I mean, it's well. Look, let's go to the phones. Wildcard line, you're on the air with Robert. Hello.

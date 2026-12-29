@@ -2063,7 +2063,13 @@ Okay, I'm really interested in that.
 Have you ever, Bob, subjected yourself to regressive hypnosis in hopes of recalling details? Because obviously, even in this program, they're still coming back.
 
 [03:16:02] Bob Lazar:  
-Yeah, I did. In fact, that was one of the first things we did, and it was not, you know, again, so many offbeat stories get started on this information. Sure. You know, people said I, you know, was either drugged or hypnotized there at work and couldn't remember anything, or you know, however the stories go. But there are plenty of them, and they're more than a fair share on the internet. But I initially went to a hypnotist here in town by the name of Layne Keck, specifically one that had heard nothing about flying saucers, alien abductions, or any of the other silly things associated with this, and went specifically to remember intimate details of what I was working with, specifically layouts, schematics, so on and so forth, so I could sit there and you know, to the absolute best of my ability, draw and record everything that I had seen and done, and that did help out quite a bit. It seemed to you know.
+Yeah, I did. In fact, that was one of the first things we did, and it was not, you know, again, so many offbeat stories get started on this information.
+
+[03:16:13] Art Bell:  
+Sure.
+
+[03:16:13] Bob Lazar:  
+You know, people said I, you know, was either drugged or hypnotized there at work and couldn't remember anything, or you know, however the stories go. But there are plenty of them, and they're more than a fair share on the internet. But I initially went to a hypnotist here in town by the name of Layne Keck, specifically one that had heard nothing about flying saucers, alien abductions, or any of the other silly things associated with this, and went specifically to remember intimate details of what I was working with, specifically layouts, schematics, so on and so forth, so I could sit there and you know, to the absolute best of my ability, draw and record everything that I had seen and done, and that did help out quite a bit. It seemed to you know.
 
 [03:17:08] Art Bell:  
 All right.

@@ -1031,8 +1031,8 @@ Well, that's quite a change, all right. And that would certainly eclipse in term
 [01:40:37] Peter Ward:  
 Well, that's my sense of it. The next book I want to write is called "The Defense of Civilization," simply asking, "What is civilization? What are its threats, and what are the actual mechanisms by which it can be destroyed?"
 
-[01:40:54] Art Bell:  
-So you have now come to believe that this is the most likely and that it's imminent. I mean, are you that far down the road?
+[01:40:52] Art Bell:  
+Mm-hmm. So you have now come to believe that this is the most likely and that it's imminent. I mean, are you that far down the road?
 
 [01:41:05] Peter Ward:  
 Well, it's the only way it's not imminent is if we can really begin controlling climate in a fashion that we don't do yet. And one of the really scary aspects about climate change is that we can't control climate.

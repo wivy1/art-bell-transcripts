@@ -2211,7 +2211,19 @@ Olof Jonsson.
 Yes. Well. Olof is indeed the one that knew about it. He was involved. That's quite true, and he also let the press know, and that got it all out in the public. That's right.
 
 [02:44:39] Caller 26 (Mary):  
-Oh, there you are, man. He was listening to you this morning when you came on, and he was hoping that he could talk to you.
+Oh.
+
+[02:44:40] Art Bell:  
+There you are, ma'am.
+
+[02:44:40] Caller 26 (Mary):  
+Well, say, he was listening to you this morning when you came on.
+
+[02:44:44] Edgar Mitchell:  
+Mm-hmm.
+
+[02:44:44] Caller 26 (Mary):  
+And he was hoping that he could talk to you.
 
 [02:44:48] Art Bell:  
 Well, if he can get through, he can talk to Doctor Mitchell. Would you have words for him? Have you had words for him regarding his letting the press know about it?
