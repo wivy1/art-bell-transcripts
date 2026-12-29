@@ -725,7 +725,13 @@ To the last, the second to the last image. All right.
 Right.
 
 [00:32:51] Richard C. Hoagland:  
-You got it. Got it. Long skinny one. Black background on the right. It says transmitted by Arecibo. On the left, it says received glyph.
+You got it?
+
+[00:32:52] Art Bell:  
+Got it.
+
+[00:32:52] Richard C. Hoagland:  
+Long skinny one. Black background on the right. It says transmitted by Arecibo. On the left, it says received glyph.
 
 [00:32:58] Art Bell:  
 Right.
@@ -1220,7 +1226,13 @@ Gregg, everybody asks, and maybe you have an answer you'd like to or you'd like 
 Why England? Well, the truth is that the crop circles have now been registered on every in every nation on every continent.
 
 [01:13:30] Art Bell:  
-Absolutely true. But the most complex of them certainly have been in Great Britain.
+Absolutely true.
+
+[01:13:31] Gregg Braden:  
+And the-
+
+[01:13:32] Art Bell:  
+But the most complex of them certainly have been in Great Britain.
 
 [01:13:35] Gregg Braden:  
 Precisely. I don't have the answer to that. I don't know why they are focused there, but they are obviously showing up in many different forms and from different media throughout the world. I don't know why so many are showing up in England, per se. And what I know is that there are many that show up and are actually mowed under before the public ever has the opportunity to see them.

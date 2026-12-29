@@ -1979,7 +1979,19 @@ Mine was vastly different, and I've explained it to my audience to the point of 
 Right.
 
 [02:54:14] Art Bell:  
-And that was my one experience, and there was no precursor to it. There was none of this being paralyzed or feeling the vibration or the noise that some people hear prior to something like that. It just boom. It just happened. Now I was out of my routine utterly, you know. To be on the air, I have a very, very strict regimen of when I sleep and what I do and when I'm awake, and it's very strict life to be on the air. Five hours a night, and so I was out of that completely, and that's what I believe brought it on. I'm so when I'm on the air like this, I'm concentrating so much on what I'm doing that I don't have time for that. Right. And when I was sudden—suddenly released from all of that, boom, it happened.
+And that was my one experience, and there was no precursor to it. There was none of this being paralyzed or feeling the vibration or the noise that some people hear prior to something like that. It just boom. It just happened. Now I was out of my routine utterly, you know. To be on the air, I have a very, very strict regimen of when I sleep and what I do and when I'm awake, and it's very strict life to be on the air. Five hours a night, and so I was out of that completely, and that's what I believe brought it on. I'm so when I'm on the air like this, I'm concentrating so much on what I'm doing
+
+[02:54:59] Gary E. Schwartz:  
+Mm-hmm.
+
+[02:55:00] Art Bell:  
+That I don't have time for that.
+
+[02:55:02] Gary E. Schwartz:  
+Right.
+
+[02:55:02] Art Bell:  
+And when I was sudden—suddenly released from all of that, boom, it happened.
 
 [02:55:08] Gary E. Schwartz:  
 Interesting. How old were you?

@@ -110,7 +110,7 @@ Now answer me this question: As soon as I ask you, what's the first thing you do
 A stop.
 
 [00:17:02] Caller 1:  
-You didn't. Yeah, but you didn't answer it. By the way, but stop.
+You didn't. Yeah, but you didn't answer right away, but stop.
 
 [00:17:05] Art Bell:  
 Well, yeah, I'm way out of it.

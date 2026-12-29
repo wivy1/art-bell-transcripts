@@ -1753,7 +1753,7 @@ It's obvious and intent. I see it as manipulation. You know, you will believe wh
 And I heard the press laughing in the background during the forward part.
 
 [01:58:30] David John Oates:  
-Interesting. Yeah. Do you want to run that forward again?
+Interesting. Interesting. Yeah. Do you want to run that forwards again? Let me-
 
 [01:58:34] Art Bell:  
 Sure.
@@ -1834,10 +1834,28 @@ Well, now wait a minute. I might know what that means. Sad when they fell.
 Uh huh.
 
 [02:01:39] Art Bell:  
-I think I know what that might mean, David. I would. There are a lot of witnesses to the Roswell incident who indicate that the alien creatures that crashed in the desert there were pathetic. They were dying, and it was a very sad event. And oh oh yes indeed. I've talked to a lot of people about exactly that. Sad when they fell. That makes a lot of sense to me. Oh okay. Well then, let me hear that again, please.
+I think I know what that might mean, David. I would. There are a lot of witnesses to the Roswell incident who indicate that the alien creatures that crashed in the desert there were pathetic. They were dying, and it was a very sad event. And-
+
+[02:02:03] David John Oates:  
+Oh.
+
+[02:02:03] Art Bell:  
+Oh yes indeed. I've talked to a lot of people about exactly that. Sad when they fell. That makes a lot of sense to me.
+
+[02:02:11] David John Oates:  
+Oh, okay. Well then that-
+
+[02:02:13] Art Bell:  
+Let me hear that again, please.
 
 [02:02:14] David John Oates:  
-Sure. Here we go. Yeah, and we'll do it one more time. And you've got that that agonising tone too. You hear his little. It's almost like his throat's catching on the word sad.
+Sure. Here we go.
+
+[02:02:18] Art Bell:  
+Yeah.
+
+[02:02:19] David John Oates:  
+And we'll do it one more time. And you've got that that agonising tone too. You hear his little. It's almost like his throat's catching on the word sad.
 
 [02:02:28] Art Bell:  
 I have no problem with that one whatsoever. I understand. Yep, I understand that perfectly.
@@ -2604,13 +2622,19 @@ Yes, sir.
 This is Freeway, Central San Joaquin Valley.
 
 [02:54:07] Art Bell:  
-Welcome to the program.
+Welcome to the program, which is rapidly ending.
 
 [02:54:08] Caller 12 (Freeway):  
-Off the road of peace from KFRE, the Blowtorch.
+Off the road a piece from KFRE, the Blowtorch.
 
 [02:54:12] Art Bell:  
-Oh, I'll tell you, it's a big one. 940, KFRE 940. Yes, sir.
+Oh, I'll tell you, it's a big one. 940, KFRE Fresno.
+
+[02:54:14] Caller 12 (Freeway):  
+940.
+
+[02:54:15] Art Bell:  
+Yes, sir.
 
 [02:54:16] Caller 12 (Freeway):  
 Apparently, I got you at the tail end. If you got my mail, I sent you a tape. Take a look for it. I can't seem to get The Quickening because, however hard I tried, they never sent it.

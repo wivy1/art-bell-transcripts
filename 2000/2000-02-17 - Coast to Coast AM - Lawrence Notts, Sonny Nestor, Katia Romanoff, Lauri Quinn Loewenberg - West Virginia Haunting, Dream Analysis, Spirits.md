@@ -173,7 +173,7 @@ Something like that.
 It didn't speak at that time. It didn't make no noises at that time. But I got up, went through the house, and checked everything, and everything was peaceful and quiet, as it should have been. I went back to bed, decided, well, I'll throw the other arm out on the other side of the bed and see what happened.
 
 [00:06:46] Art Bell:  
-Oh, did you now? See, now I wouldn't have done that. I'd have been scared, you know what? This, and so I wouldn't have done that. But you did that. You put the other arm out.
+Oh, did you now? See, now I wouldn't have done that. I'd have been scared you-know-what-less, and so I wouldn't have done that. But you did that. You put the other arm out.
 
 [00:06:58] Lawrence Notts:  
 Yeah.

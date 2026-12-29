@@ -518,10 +518,10 @@ In the following way. There's about, nominally, I'd say, 400 things to learn in 
 So, in some ways, as easy as baking a cake?
 
 [00:47:55] Ed Dames:  
-Yes. In some ways, yes. Way to know.
+Yes. In some ways, yes. In other ways, no.
 
 [00:48:00] Art Bell:  
-All right, what in fact it is? Remote viewing. We'll spend about a minute on here or two minutes because by now I have a pretty educated audience, but there's always new people there. So remote viewing is what, in a nutshell?
+All right. What in fact it is, though, remote viewing, we'll spend about a minute on here or two minutes because by now I have a pretty educated audience, but there's always new people there. So remote viewing is what, in a nutshell?
 
 [00:48:17] Ed Dames:  
 In a nutshell, it's a way of turning the unconscious part of our individual minds in toward the collective unconscious, and again toward a specific pattern of information, something we call a target, a person, a place, a thing, or event, and locking on to that target, which happens to be very easy, but and describing the target in great detail in a very rigorous fashion. The rigor comes in because we have to hold our imagination at bay and keep our ego out of the way. Keep the ego from analyzing the data and hold on to the target for 45 minutes of time, and then describe in great detail specific person, place, thing, or event.

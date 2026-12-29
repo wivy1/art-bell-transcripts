@@ -1078,7 +1078,13 @@ Well, who is to say that we aren't co-creators in this universe? Who's to say th
 Boy, what a pleasure it has been to interview you. I know you're a day person, but we've got to find a time in the future when we can do this again and spend time.
 
 [01:39:41] Fred Alan Wolf:  
-Oh sure, I would love to do it. The summer might be good, and maybe July or August or September. My new book, as I said, will be coming out then, and we could talk about some more spiritual things if you want to get into that or quantum physics and the vacuum and spiritual reality and the hidden secrets of Kabbalah and all that sort of stuff.
+Oh sure, I would love to do it. The summer might be good, and maybe July or August or September. My new book, as I said, will be coming out then, and we could talk about some more spiritual things if you want to get into that, or
+
+[01:39:55] Art Bell:  
+I would like to, yes.
+
+[01:39:56] Fred Alan Wolf:  
+quantum physics and the vacuum and spiritual reality and the hidden secrets of Kabbalah and all that sort of stuff.
 
 [01:40:02] Art Bell:  
 A million universes to go down.

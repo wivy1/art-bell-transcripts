@@ -1895,10 +1895,16 @@ Oh,
 Okay. And you can go and buy a amoxicillin, which is intended for fish. And so I think he's asking if that amoxicillin would be safe for a human to take.
 
 [02:29:42] Gary C. Ridenour:  
-I would, you know, the first off, you got to get the dosage right. You know, amoxicillin for an adult would be about 500 milligrams three times a day. I have patients here that shoot their kids up with you know with cow penicillin and things. Also, I would tend to say that you know the quality and the care put into it is not going to be as good as something that's been passed you know and approved by the FDA. So it'd be a little shaky. You may not know what you're getting in
+I would, you know, the first off, you got to get the dosage right. You know, amoxicillin for an adult would be about 500 milligrams three times a day. I have patients here that shoot their kids up with you know with cow penicillin and things. Also, I would tend to say that you know the quality and the care put into it is not going to be as good as something that's been passed you know and approved by the FDA. So it'd be a little shaky. You may not know what you're getting in there.
 
 [02:30:13] Art Bell:  
-There. They sell it in 250 500 milligram capsules. I was
+Mm-hmm. They sell, they sell it in 250, 500 milligram capsules.
+
+[02:30:19] Caller 29 (Keith):  
+I was-
+
+[02:30:20] Art Bell:  
+It's intended-
 
 [02:30:20] Caller 29 (Keith):  
 Hello? Am I still on?

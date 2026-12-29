@@ -32,10 +32,10 @@ First of all, before I get to what I actually called for, I wanted to throw in t
 Yes.
 
 [00:20:53] Caller 1 (Brandy):  
-And he wanted to know why none of the execs had the coconuts to lie under oath.
+And he wanted to know why none of the execs had the coconuts to lie under oath. They're all taking the Fifth.
 
-[00:20:58] Art Bell:  
-They're all taking had lots of practice watching previous scandals take place, and so they all know how it's done now.
+[00:21:01] Art Bell:  
+Well, well, everybody's had lots of practice watching previous scandals take place, and so they all know how it's done now.
 
 [00:21:11] Caller 1 (Brandy):  
 Right.

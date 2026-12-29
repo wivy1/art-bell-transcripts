@@ -1127,6 +1127,9 @@ Hi.
 [01:19:13] Art Bell:  
 Hello.
 
+[01:19:14] Caller 13:  
+Um.
+
 [01:19:14] Art Bell:  
 Turn turn your radio off, please.
 

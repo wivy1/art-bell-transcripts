@@ -839,7 +839,13 @@ Which has to be the probably the position that is most at home with being able t
 Yes.
 
 [01:00:51] Richard Tarnas:  
-But in addition, those both the Sun and Mercury are in a conjunction, a triple conjunction in your chart with the planet Uranus. It's a few degrees over to the side, but the three of them are all together in Gemini. Now, one of the most powerful set of correlations in all our evidence in these years that we've been studying this, it shows that the planet Uranus seems to be correlated with a principle of freedom, of rebelliousness, restlessness, a certain, almost, sometimes even a kind of brilliance of innovation, a desire to break out of orthodoxies of any kind, and when
+But in addition, those both the Sun and Mercury are in a conjunction, a triple conjunction in your chart with the planet Uranus. It's a few degrees over to the side, but the three of them are all together in Gemini.
+
+[01:01:07] Art Bell:  
+Mm-hmm.
+
+[01:01:08] Richard Tarnas:  
+Now, one of the most powerful set of correlations in all our evidence in these years that we've been studying this, it shows that the planet Uranus seems to be correlated with a principle of freedom, of rebelliousness, restlessness, a certain, almost, sometimes even a kind of brilliance of innovation, a desire to break out of orthodoxies of any kind, and when
 
 [01:01:45] Art Bell:  
 Yeah, that's me.
@@ -1451,7 +1457,19 @@ I think I'm getting.
 Yeah. Okay. All right. Then take off with it because he wasn't going to quite get it out.
 
 [01:55:15] Richard Tarnas:  
-I think what you're asking about is, is the zeitgeist something that we as individuals are so connected with that in some ways it overcomes the sense of our separateness as individuals, and I think that's true. I think and there's certain moments that it becomes vividly true, such as you know on 9/11 when everybody is taking in this extraordinarily, extraordinarily traumatic experience, and it's and the world is as one as it were, or for a more sustained period to take the 1960s when just clearly something was in the air and we all were participating in it, no matter you know where we were, no matter what side of the battle lines we were on, we were experiencing something that was could only be described I think as the zeitgeist.
+I think what you're asking about is, is the zeitgeist something that we as individuals are so connected with that in some ways it overcomes the -
+
+[01:55:26] Art Bell:  
+Yes.
+
+[01:55:26] Richard Tarnas:  
+Sense of our separativeness as individuals.
+
+[01:55:31] Art Bell:  
+Yes.
+
+[01:55:31] Richard Tarnas:  
+And I think that's true. I think and there's certain moments that it becomes vividly true, such as you know on 9/11 when everybody is taking in this extraordinarily, extraordinarily traumatic experience, and it's and the world is as one as it were, or for a more sustained period to take the 1960s when just clearly something was in the air and we all were participating in it, no matter you know where we were, no matter what side of the battle lines we were on, we were experiencing something that was could only be described I think as the zeitgeist.
 
 [01:56:12] Art Bell:  
 Well, if you go to Princeton and you look at the graphs of 9/11, and then the graphs of many other world-class impacting events, and you realize that they started to go off the chart in many cases 30 minutes or more before the events occurred. I guarantee, before you're through looking at the evidence, in my opinion, you'll have a chill going right down your spine, or you'll be saying, "I knew it." Probably you'd be saying, "Well, I knew it."
@@ -1919,10 +1937,10 @@ Yeah, it sounds like you're in a dungeon. But go ahead.
 I was just wondering that, Richard, you mentioned that the moon has a power over the human being. I was just wondering what kind of effect has that had in human history?
 
 [02:22:37] Richard Tarnas:  
-What's the question?
+Was the question about the moon?
 
 [02:22:39] Art Bell:  
-You was talking about yes, the moon and how much effect it's had. Looking more at all of human history, that's a pretty interesting question.
+Oh, he was talking about, yes, the moon and how much effect it's had. Looking more at all of human history, that's a pretty interesting question.
 
 [02:22:49] Richard Tarnas:  
 Well, the major historical epochs have coincided with large the outer planetary alignments because those last for several years at a time. While the moon is something that it goes around the Earth every month, and every alignment of the moon lasts only a few hours. So in terms of the major historical epochs, the moon is a minor factor compared with the outer planets.

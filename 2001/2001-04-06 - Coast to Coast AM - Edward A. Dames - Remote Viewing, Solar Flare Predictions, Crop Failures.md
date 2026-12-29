@@ -647,7 +647,13 @@ Cool. I'll try and be brief here. I'm just talking to you by candlelight here be
 All right, you're drifting a little here. The '87 UFO.
 
 [00:38:33] Caller 7 (Scott):  
-Yeah, yeah. It was a large metallic disc, kind of goldish around, kind of a gold goldish tint to it. Oh. And it just was huge, and there was somebody else with me when I saw it, and so I knew I wasn't just seeing something. So we I he didn't see it at first, and I say, man, you know, look north from here. Keep looking north because I just saw something out of the corner of my eye, and it just went jamming. And we looked down there, and it just did a. It didn't need to do this. It kind of like winked or waved at us. It just kind of did a kind of a-
+Yeah, yeah. It was a large metallic disc, kind of goldish around, kind of a gold goldish tint to it.
+
+[00:38:45] Art Bell:  
+Oh.
+
+[00:38:46] Caller 7 (Scott):  
+And it just was huge, and there was somebody else with me when I saw it, and so I knew I wasn't just seeing something. So we I he didn't see it at first, and I say, man, you know, look north from here. Keep looking north because I just saw something out of the corner of my eye, and it just went jamming. And we looked down there, and it just did a. It didn't need to do this. It kind of like winked or waved at us. It just kind of did a kind of a-
 
 [00:39:13] Art Bell:  
 Kind of like when a plane wiggles its wings-
@@ -1139,7 +1145,13 @@ The oceans are going to die, Art. The oceans are going to die. At least, at leas
 Yes.
 
 [01:20:15] Edward A. Dames:  
-Once it starts, it's very fast. It will be very fast. Yes. We were two years ago in terms of disease. I said, watch out for disease. It's next. I said we were at this dog leg in this natural logarithmic curve, and we're ready to go almost straight vertical. We're going vertical now. We're no longer at that dog leg.
+Once it starts, it's very fast.
+
+[01:20:17] Art Bell:  
+It's gonna be very fast, yes.
+
+[01:20:18] Edward A. Dames:  
+We were two years ago in terms of disease. I said, watch out for disease. It's next. I said we were at this dog leg in this natural logarithmic curve, and we're ready to go almost straight vertical. We're going vertical now. We're no longer at that dog leg.
 
 [01:20:32] Art Bell:  
 Yeah, these things happen. Yeah, I've got to really say this, Ed, and everybody in the listening audience. There are a lot of people who hate your guts. They hate you because you have predicted these kinds of things, and years ago you predicted them. And I hate to say it, but you hit it on the head with the sun. You hit it on the head with disease and the kind of disease affecting cows. You hit all that really right on the head. And any reasonable person, I think, has to admit that right now. And if that's the beginning of the curve, and the curve is straight up, then I think you've got to be listened to. Based on what's already what you have said will would happen and has already begun to happen, people have got to listen to you. Let them get angry if they want to, but they've got to listen.

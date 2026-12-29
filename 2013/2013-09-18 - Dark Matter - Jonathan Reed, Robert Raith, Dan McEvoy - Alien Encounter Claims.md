@@ -670,7 +670,13 @@ And so when I was putting all this, you know, taking the cameras out of my bag a
 It really works.
 
 [01:01:57] Jonathan Reed:  
-Oh, they really work, and they're very, very lightweight. I mean, it's nothing more than a very thick plastic wrap actually, but it's strong. It's got some strength to it. Well, I had pulled this out, and it was all in a little package, you know, all folded up in a little package, and I, it's kind of a silvery gold color, and I'm sitting there with my cameras and putting kind of stuff back in the pack, and I'm thinking, what am I going to do? Now what am I going to do? It's an hour and a half back to my Jeep, from walking comfortably when I arrived. Now I'm crawling on the ground. What am I going to do? So I thought, well, I gotta take this body, and I'm in my mind. I'm thinking I gotta take this body and put it somewhere where the animals won't get to it.
+Oh, they really work, and they're very, very lightweight. I mean, it's nothing more than a very thick plastic wrap actually, but it's strong. It's got some strength to it.
+
+[01:02:09] Art Bell:  
+Mm-hmm.
+
+[01:02:09] Jonathan Reed:  
+Well, I had pulled this out, and it was all in a little package, you know, all folded up in a little package, and I, it's kind of a silvery gold color, and I'm sitting there with my cameras and putting kind of stuff back in the pack, and I'm thinking, what am I going to do? Now what am I going to do? It's an hour and a half back to my Jeep, from walking comfortably when I arrived. Now I'm crawling on the ground. What am I going to do? So I thought, well, I gotta take this body, and I'm in my mind. I'm thinking I gotta take this body and put it somewhere where the animals won't get to it.
 
 [01:02:57] Art Bell:  
 You know, I think I would have been afraid to touch it.
@@ -706,10 +712,10 @@ Well, when I pushed the thermal blanket underneath the edge of it, I moved the b
 Oh, oh, that's pretty big.
 
 [01:05:24] Jonathan Reed:  
-Yes, it was about 53 to 56 inches in total height, but it weighed probably 50 pounds. So it just didn't make any sense. Of course, nothing made any sense. So why should that be anything different?
+Yes, it was about 53 to 56 inches in total height, but it weighed probably 50 pounds. So it just didn't make any sense. Of course, nothing made any sense. So why should that be anything different? And at that point-
 
 [01:05:43] Art Bell:  
-And at that point, didn't you tell me you were an hour, hour and a half from your car?
+Now, didn't you tell me you were an hour, hour and a half from your car?
 
 [01:05:48] Jonathan Reed:  
 Yes. Yes.
@@ -718,7 +724,13 @@ Yes. Yes.
 Okay. Okay.
 
 [01:05:51] Jonathan Reed:  
-So I wrapped it up. I folded the ends around it. I took the straps of my pack and put around it to lift it up like a sling, and I was going to drag that over to the edge of this hill and cover, put branches on it if I could find them. Well, when I picked it up, I realized you know this is amazingly light. That's and it's just incredible. So I took it over to the edge of this hill as best I could, stopping to throw up. And I really couldn't find any branches right there. So I decided, well, I'm going to walk up, put my pack in one hand and this thing in the other. It created a balance, and I'm going to find a place to put this, and then I'm going to get out of here. I'm going to go to my Jeep because at that time it was getting later in the day. At that point, it was, you know, past probably 3:30, and late in October it starts to get dark.
+So I wrapped it up.
+
+[01:05:51] Art Bell:  
+Go ahead.
+
+[01:05:52] Jonathan Reed:  
+I folded the ends around it. I took the straps of my pack and put around it to lift it up like a sling, and I was going to drag that over to the edge of this hill and cover, put branches on it if I could find them. Well, when I picked it up, I realized you know this is amazingly light. That's and it's just incredible. So I took it over to the edge of this hill as best I could, stopping to throw up. And I really couldn't find any branches right there. So I decided, well, I'm going to walk up, put my pack in one hand and this thing in the other. It created a balance, and I'm going to find a place to put this, and then I'm going to get out of here. I'm going to go to my Jeep because at that time it was getting later in the day. At that point, it was, you know, past probably 3:30, and late in October it starts to get dark.
 
 [01:07:01] Art Bell:  
 Right.

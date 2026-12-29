@@ -879,13 +879,25 @@ So you go back to what has changed in the environment that the corporate bees ca
 Right.
 
 [01:07:59] Richard C. Hoagland:  
-And that's where the incredible aha, the light bulb went on, and it has to come back to the physics, because I got deeper into this. I started realizing that it was. Remember that line when Clinton was running: "It's the economy, stupid." It's the geometry, stupid. Look at a beehive. Look at a honeycomb. What do you see? A honeycomb is composed of very regular cells that are hexagonal, right?
+And that's where the incredible aha, the light bulb went on, and it has to come back to the physics, because I got deeper into this. I started realizing that it was. Remember that line when Clinton was running: "It's the economy, stupid."
+
+[01:08:14] Art Bell:  
+Mm-hmm.
+
+[01:08:15] Richard C. Hoagland:  
+It's the geometry, stupid. Look at a beehive. Look at a honeycomb. What do you see? A honeycomb is composed of very regular cells that are hexagonal, right?
 
 [01:08:31] Art Bell:  
 Correct.
 
 [01:08:32] Richard C. Hoagland:  
-And what is a hexagon? It's in two dimensions. It's two interlocked tetrahedrons.
+And what is a hexagon? It's in two dimensions.
+
+[01:08:36] Art Bell:  
+Hmm.
+
+[01:08:36] Richard C. Hoagland:  
+It's two interlocked tetrahedrons.
 
 [01:08:39] Art Bell:  
 Right.
@@ -942,7 +954,13 @@ Or in terms of the pollination side, where the bees are basically trucked around
 Right.
 
 [01:11:27] Richard C. Hoagland:  
-They would be able to pollinate more fields faster per day than the smaller bees. That kind of thing. So you could charge more for bigger bees. It turns out that that's the source of the problem, Art.
+They would be able to pollinate more fields faster per day than the smaller bees. That kind of thing. So you could charge more for bigger bees.
+
+[01:11:36] Art Bell:  
+Hmm.
+
+[01:11:36] Richard C. Hoagland:  
+It turns out that that's the source of the problem, Art.
 
 [01:11:41] Art Bell:  
 Because?

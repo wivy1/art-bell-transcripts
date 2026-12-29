@@ -1154,7 +1154,13 @@ You could, if you were a resident, you could leave the premises, but you were no
 And you really can't depend on authorities because they will, if necessary, impose martial law. There are plans well in place for all of that, and whether or not they will then see to it that your needs are cared for, I think is highly suspect. But they will indeed, as was just pointed out, keep you in your home. So if you're not prepared, then you're not prepared.
 
 [01:43:30] Stan Deyo:  
-Right. The I think they don't want to scare people, but they need to start preparing. It's a function of personal responsibility.
+Right. I think-
+
+[01:43:36] Art Bell:  
+There's-
+
+[01:43:36] Stan Deyo:  
+-they don't want to scare people, but they need to start preparing. It's a function of personal responsibility.
 
 [01:43:46] Art Bell:  
 Well, there was one more thing, Stan.

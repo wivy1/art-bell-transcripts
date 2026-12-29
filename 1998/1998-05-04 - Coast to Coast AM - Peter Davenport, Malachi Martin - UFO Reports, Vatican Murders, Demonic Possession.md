@@ -710,7 +710,13 @@ Is it your dream?
 No, no.
 
 [01:01:28] Art Bell:  
-What do you think? What's going to happen? Will come to pass if he lives long enough and tries this.
+What do you think-
+
+[01:01:30] Malachi Martin:  
+What's going to happen?
+
+[01:01:31] Art Bell:  
+-will come to pass if he lives long enough and tries this?
 
 [01:01:39] Malachi Martin:  
 What will happen will be that the institutional organization of the church, as distinct from the people who live the life of the church, the supernatural of the church, that organization will cease to be the house of Christ.

@@ -112,7 +112,13 @@ Right.
 And then they come back five years later. That didn't happen. That's what everybody thought, though. And Bender was so petrified by these repeated encounters, and he said he saw the man in black sometimes following him in the streets late at night. If he'd be coming home from the cinema, and they'd had these sort of long black trench coats on and black fedoras and these piercing eyes, and it was sort of very menacing and almost, in some respects, his story's not so much man in black. It's almost like X-Files meets H.P. Lovecraft. It's sort of like a gothic horror story mixed in with UFO conspiracies.
 
 [00:21:31] Art Bell:  
-Well, you realize that his behavior, as you described it, could be described as a classic psychological symptom as well. Paranoia, paranoia.
+Well, you realize that his behavior, as you described it, could be described as a classic psychological symptom as well. Paranoia.
+
+[00:21:45] Nick Redfern:  
+Well, yeah-
+
+[00:21:46] Art Bell:  
+Paranoia.
 
 [00:21:47] Nick Redfern:  
 Yeah, I mean, there's no doubt that Bender was paranoid. I guess the thing is, you know, was it a psychological paranoia, or was he driven to paranoia, or was it possibly both? And what's interesting that in terms of Bender's story, it's a fascinating one because he was a very sort of fascinating character with a lot of you know facets to his character. In terms of he was deeply involved in the occult, for example. I mean, heavily in sort of seriously dark occult things. He actually created, for example, what he described as an altar in his attic to travel places to try and summon up supernatural entities.

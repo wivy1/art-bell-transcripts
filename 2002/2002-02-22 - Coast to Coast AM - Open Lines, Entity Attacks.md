@@ -874,10 +874,10 @@ The part that has not been defined as vocal. Does it come from the middle of you
 What? A booming voice.
 
 [01:06:31] Art Bell:  
-A booming
+A booming voice.
 
 [01:06:32] Caller 11 (J.C.):  
-Voice. I see him upon his golden throne, with his white beard flowing in his robes, and he says,
+And I see him upon his golden throne, with his white beard flowing in his robes, and he says,
 
 [01:06:38] Art Bell:  
 "Oh, I sure hope you can identify the Lord better than you can identify Lee Hazlewood."
@@ -889,7 +889,19 @@ Who?
 Never mind, J.C.
 
 [01:06:44] Caller 11 (J.C.):  
-Never Mr. Bell. You listen to me. I am going to make a point. Now you listen.
+Who's Lee Hazlewood?
+
+[01:06:45] Art Bell:  
+Never mind.
+
+[01:06:45] Caller 11 (J.C.):  
+I don't know who Lee Hazlewood is.
+
+[01:06:47] Art Bell:  
+Obviously you don't.
+
+[01:06:48] Caller 11 (J.C.):  
+Mr. Bell. You listen to me. I am going to make a point. Now you listen.
 
 [01:06:51] Art Bell:  
 That'll be new.
@@ -973,13 +985,13 @@ So then, why do you allow people to call up your program and say, "Oh, there wer
 Because there may have been, J.C. What about this replenishment thing? You heard the caller earlier. What about explain it? You're the man with the
 
 [01:08:58] Caller 11 (J.C.):  
-Listen. I don't want to talk about the products.
+Listen. I don't want to talk about the products you're hawking.
 
 [01:09:00] Art Bell:  
-Let's talk about replenishment. Replenishment. Why did the Lord say?
+Let's talk about replenishment. Replenishment. Why did the Lord say- Why-
 
-[01:09:05] Caller 11 (J.C.):  
-Why?
+[01:09:04] Caller 11 (J.C.):  
+I'm not talking about that.
 
 [01:09:05] Art Bell:  
 Why did the Lord tell Adam and Eve to replenish unless there had been replenishment prior? You.

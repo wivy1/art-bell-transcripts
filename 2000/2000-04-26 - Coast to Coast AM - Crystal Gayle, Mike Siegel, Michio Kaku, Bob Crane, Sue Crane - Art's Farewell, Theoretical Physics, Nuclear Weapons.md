@@ -156,7 +156,7 @@ Art, it's absolutely an honor to be here with you on your final program, and I, 
 [00:12:09] Art Bell:  
 Maybe there's something I should tell you, and I don't know if this is the right time or place, but I've decided to change my mind and stay.
 
-[00:12:17] Art Bell:  
+[00:12:19] Mike Siegel:  
 I'll be your first caller tomorrow night.
 
 [00:12:21] Art Bell:  
@@ -1042,10 +1042,28 @@ Which possibility would surprise you more?
 I think what would surprise me more if we're the only one. If we are the only one, that would really surprise me. As Arthur C. Clarke said, either we are alone or we are not alone. Either proposition is frightening.
 
 [01:50:31] Art Bell:  
-Yes, it is. Would it change, Professor, your views about creation and the possibility of the God of the Bible? Would it change any of that for you if we did make a determination that hey, we're it?
+Yes, it is. Would it-
+
+[01:50:33] Michio Kaku:  
+Because if-
+
+[01:50:34] Art Bell:  
+Would it change, Professor, your views about creation and the possibility of the God of the Bible? Would it change any of that for you if we did make a determination that hey, we're it?
 
 [01:50:52] Michio Kaku:  
-If we were the only ones in the universe, that would be quite scary. It'd be frightening, in fact, because we are ripping apart our planet, polluting it, degrading the oceans, degrading the atmosphere, and if we're the only ones, and we are the cradle of intelligent life for the Milky Way galaxy, and here we are, you know, flushing it down the toilet. That's very depressing. So I would like to believe that there are other star systems out there that could have Type 1 civilizations that are mature, that that have solved the greenhouse effect, that have solved nuclear weapons. They've attained planetary status. They are Type 1. I would love to believe that there are stable, mature Type 1 civilizations out there that have negotiated all these barriers. Because if we're the only one, it's pretty scary. You know, it's pretty scary to be the only one, and to have the cradle of intelligent life, and then to mess it up.
+If we were the only ones-
+
+[01:50:54] Art Bell:  
+Yes.
+
+[01:50:54] Michio Kaku:  
+In the universe, that would be quite scary. It'd be frightening, in fact, because we are ripping apart our planet, polluting it, degrading the oceans,
+
+[01:51:04] Art Bell:  
+Yes, I know.
+
+[01:51:05] Michio Kaku:  
+Degrading the atmosphere, and if we're the only ones, and we are the cradle of intelligent life for the Milky Way galaxy, and here we are, you know, flushing it down the toilet. That's very depressing. So I would like to believe that there are other star systems out there that could have Type 1 civilizations that are mature, that that have solved the greenhouse effect, that have solved nuclear weapons. They've attained planetary status. They are Type 1. I would love to believe that there are stable, mature Type 1 civilizations out there that have negotiated all these barriers. Because if we're the only one, it's pretty scary. You know, it's pretty scary to be the only one, and to have the cradle of intelligent life, and then to mess it up.
 
 [01:51:51] Art Bell:  
 Well, let's stick with the depressing thought for a moment that we might be the only one. And looking at what we're doing, I have, I think most of the audience understands what you mean by a Type 0, Type 1, a Type 2, a Type 3, a Type 4. Maybe they don't, and maybe we should give them the 101 on that. But you know, as you look around, with 40% of the Arctic ice gone, with the global warming or the greenhouse effect or whatever it is that's going on, our weather certainly is in the midst of a big change. That's obvious. A lot of things are happening. Some of them not so good for Earth. You can calculate odds for just about everything else. Seems to me, you can calculate the odds of us becoming Type 1 and us remaining Type 0 and virtually eliminating ourselves. I'm sure they're depressing numbers. Do you have any idea what they're like?

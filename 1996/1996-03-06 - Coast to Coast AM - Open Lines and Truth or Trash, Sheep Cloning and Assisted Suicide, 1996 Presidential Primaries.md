@@ -700,22 +700,22 @@ German.
 Look, sir,
 
 [00:56:48] Caller 11 (Steve):  
-They've done
+Yeah.
 
-[00:56:49] Art Bell:  
-It.
+[00:56:48] Art Bell:  
+They've done it. It's real.
 
-[00:56:49] Caller 11 (Steve):  
-It's real. It really is.
+[00:56:50] Caller 11 (Steve):  
+It really is.
 
 [00:56:51] Art Bell:  
 Yeah.
 
 [00:56:51] Caller 11 (Steve):  
-What about the population thing? It was on CNN last night.
+What about the population thing? Is that-
 
 [00:56:53] Art Bell:  
-Well, I don't know. That's somebody who sent me a fax.
+It was on CNN last night. Well, I don't know. That's somebody who sent me a fax.
 
 [00:56:56] Caller 11 (Steve):  
 Okay. One last thing for the evening, Art. I wasn't going to tell anybody, but Bill Clinton.
@@ -1363,10 +1363,10 @@ Okay.
 So I took it out, you know, took it home, and started to read it that night. I opened the book. It was impossible to read one letter in the words, even. It was like some terrible force between me and it, and I tried and tried. I couldn't read one word. So finally, I put it away. The next day, I saw my teacher in the library, and I said, "Well, I guess you're going to have to plunk me." She said, "Well, what's wrong?" I said, "Well, I can't read it." Oh well, she said, "That's all right. Read some other book." So I took a big sigh and, thank goodness, read another book. Over the years, I recalled this one day when I was in a library and passed the bees and saw Balzac looking at me. So I
 
 [01:34:15] Art Bell:  
-Naturally, you pulled the book and took off
+Naturally, you pulled the book and took a look.
 
 [01:34:17] Caller 25 (Velma):  
-The book and took it home and sat down that night to read it. Thought, boy, now that was kind of a funny thing way back then.
+Took off the book and took it home and sat down that night to read it. Thought, boy, now that was kind of a funny thing way back then.
 
 [01:34:26] Art Bell:  
 I'll get it done now.
@@ -3172,10 +3172,10 @@ And first mate, he wouldn't let him. He turned to me. He said, "This is a job fo
 Yeah.
 
 [02:34:54] Caller 75 (Doug):  
-So I met this cameraman. He escorted me up to the bridge. He was telling me what the job was. Basically, pretty easy. You were going to get to watch
+So I met this cameraman. He escorted me up to the bridge. He was telling me what the job was. Basically, pretty easy.
 
-[02:35:05] Art Bell:  
-The Harpoon take off, right?
+[02:35:04] Art Bell:  
+You were going to get to watch the Harpoon take off, right?
 
 [02:35:06] Caller 75 (Doug):  
 Yeah, I was supposed to be outside.
@@ -3184,7 +3184,13 @@ Yeah, I was supposed to be outside.
 All right,
 
 [02:35:08] Caller 75 (Doug):  
-On the starboard bridge. I've got it. Okay, we've got to hurry along here. Basically, all it is: you start out at T-minus twenty, you do a countdown, and at T-minus ten, they ask you a yes or no question: Is the deck secure?
+On the starboard bridge wing.
+
+[02:35:09] Art Bell:  
+I've got it. Okay, we've got to hurry along here.
+
+[02:35:14] Caller 75 (Doug):  
+Basically, all it is: you start out at T-minus twenty, you do a countdown, and at T-minus ten, they ask you a yes or no question: Is the deck secure?
 
 [02:35:23] Art Bell:  
 Right.

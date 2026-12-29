@@ -797,10 +797,10 @@ I, you know what? I think you're right, and I'm trying to remember. I'm going to
 Right?
 
 [01:00:24] Art Bell:  
-And yet was not Cusco. Could this? That's
+And yet was not Cusco. Could this-
 
 [01:00:29] Caller 11 (Greg):  
-Them.
+That's them.
 
 [01:00:31] Art Bell:  
 Isn't that something? So then there you are. I've already looked into this group.
@@ -1034,10 +1034,16 @@ Well, no, no, I don't know about that. I mean, we're, what, a couple hundred yea
 Right? We've done well. That's what I'm getting at. Yeah,
 
 [01:09:58] Art Bell:  
-Well, we've done okay, but that's still the blink of God's eye. There's civilizations, sir, that lasted far, far longer. You know, we could roll through them from the Romans. That's
+Well, we've done okay, but that's still the blink of God's eye. There's civilizations, sir, that lasted far, far longer. You know, we could roll through them from the
+
+[01:10:08] Caller 13 (JV):  
+That's true.
+
+[01:10:09] Art Bell:  
+Romans to-
 
 [01:10:09] Caller 13 (JV):  
-True. But in modern times, I mean, I think haven't we lasted longer than the average? This 200-year experiment has just been fabulous. But is there a natural progression behind trends, and maybe it's all tied into this quickening thing? I don't know. It may be accelerating the life expectancy. Are we? I begin to feel like we're approaching the brink of a radical changes in the way the government in this country relates to its citizens.
+That's true. But in modern times, I mean, I think haven't we lasted longer than the average? This 200-year experiment has just been fabulous. But is there a natural progression behind trends, and maybe it's all tied into this quickening thing? I don't know. It may be accelerating the life expectancy. Are we? I begin to feel like we're approaching the brink of a radical changes in the way the government in this country relates to its citizens.
 
 [01:10:33] Art Bell:  
 Well, that yes, all right. That may be so, and that may be underway right now. That was a good call. I enjoyed that. There is a change, undeniably. There is a change presently underway. All right. Well, now here's a little something. Now some of you know that I have a thing for Maria Muldaur. She is a gal who sings a song that is close to my heart because of the desert. You know how I love the desert. And a lot of times, particularly on a Friday night, Saturday morning, I will play Maria Muldaur and Midnight at the Oasis. And this is just to remind you of what it is. This is Maria Muldaur.
@@ -1106,13 +1112,19 @@ And I'm wondering.
 I've not yet heard the lyrics, so.
 
 [01:14:52] Caller 14 (Bob):  
-Well, yeah, they are. This is supposed to be art. I thought crucifix and urine is art. That's not offensive, apparently, but this is a talk show host in San Francisco calling Republicans fascists, vilifying Christians. Ah, people
+Well, yeah, they are. This is supposed to be art. I thought crucifix and urine is art. That's not offensive, apparently, but this is a talk show host in San Francisco calling Republicans fascists, vilifying Christians and-
 
-[01:15:11] Art Bell:  
-Call me fascist all the time. I don't even, you know, like one of those stuffs. I know, but hate
+[01:15:10] Art Bell:  
+Ah, people call me fascist all the time. I don't even, it's, you know, like water off a duck's back.
+
+[01:15:13] Caller 14 (Bob):  
+Well, I know, but that's hate-
+
+[01:15:15] Art Bell:  
+I know, but-
 
 [01:15:16] Caller 14 (Bob):  
-Speech.
+Hate speech.
 
 [01:15:17] Art Bell:  
 I know, but you know, they look. It's what liberals do.
@@ -3342,10 +3354,10 @@ Oh, warheads. Oh, they don't have whole missiles, just warheads.
 Well, yeah, but the warhead is a bad part of the missile.
 
 [02:52:47] Caller 47:  
-Well, yeah, I realize
+Well, yeah, I realize that's-
 
 [02:52:48] Art Bell:  
-The business end. You know.
+It's the business end. You know.
 
 [02:52:50] Caller 47:  
 Oh, I got you. Well, you know, I mean, I've worked with a lot of people in the ranch and stuff, and they like 80% of the pornography that comes in America comes out of San Francisco, and I figure if there's any place that deserves a nuclear warhead, I mean, it's San Francisco. I mean, I like the northwest and everything. I like the trees and all.
@@ -3363,7 +3375,7 @@ I mean, I really am. I'm on the air in San Francisco, and you're talking about t
 Well, no, no, it's all the people.
 
 [02:53:21] Art Bell:  
-with a nuclear device. Yeah, the people.
+up with a nuclear device. Yeah, the people.
 
 [02:53:24] Caller 47:  
 Well-

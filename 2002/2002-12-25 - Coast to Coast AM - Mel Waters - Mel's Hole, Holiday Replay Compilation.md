@@ -2534,7 +2534,7 @@ So this thing is lying on the ground, and we're all looking at this thing here, 
 In other words, intelligently.
 
 [01:38:57] Mel Waters:  
-Yes. Yes. We must have been there just absolutely transfixed by this. I'll call it a creature now, for like two hours, just-
+Yes. Yes. We must have been there just absolutely transfixed by this. I'll call it a creature now, for like two hours, just- we were-
 
 [01:39:09] Art Bell:  
 And what was it doing during those two hours? I mean,
@@ -2600,10 +2600,22 @@ And so we were all just moved, just drained. I'm drained telling you this, Art, 
 You realize it? It sounds like an unbelievable tale from Alien or something. I mean, it sounds-
 
 [01:44:19] Mel Waters:  
-Well, I don't know what it sounds like. You know, my. All I can do now is to relay it, and then try to stand back from it.
+Well, I don't know what it sounds like. You know, my- All I can do now is to-
+
+[01:44:29] Art Bell:  
+Tell it.
+
+[01:44:30] Mel Waters:  
+To relay it.
+
+[01:44:31] Art Bell:  
+Yep.
+
+[01:44:31] Mel Waters:  
+And then try to stand back from it.
 
 [01:44:33] Art Bell:  
-Right question for you, Mel. Does anybody have any photographs of this hole?
+Right. Question for you, Mel. Does anybody have any photographs of this hole?
 
 [01:44:38] Mel Waters:  
 We I went up there from the natives to the hole. I basically camped at that property.

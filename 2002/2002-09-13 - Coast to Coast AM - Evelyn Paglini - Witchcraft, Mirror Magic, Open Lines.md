@@ -62,7 +62,13 @@ Hell yes.
 Okay. Well, here's the scenario: the United States being the largest emitter of greenhouse gases, which seems to be responsible for a large part of what's happening with climate change.
 
 [00:25:37] Art Bell:  
-Well, no, now wait a minute. Hold on. I did say that I believe firmly the climate is changing, that it poses a national security threat, but I don't absolutely agree that what man is doing is necessarily what's causing the change. It could be. I would give equal possibility to that and just a natural process of change. I mean, we know, you know, little flowers in the mouths of woolly mammoths and all that stuff. That's right. I mean, it's happened before. Rapid climate change. So, I don't know what to ascribe it to. I'm giving equal weight to both possibilities.
+Well, no, now wait a minute. Hold on. I did say that I believe firmly the climate is changing, that it poses a national security threat, but I don't absolutely agree that what man is doing is necessarily what's causing the change. It could be. I would give equal possibility to that and just a natural process of change. I mean, we know, you know, little flowers in the mouths of woolly mammoths and all that stuff. That's right. I mean, it's happened before. Rapid climate change. So,
+
+[00:26:07] Caller 2 (Bruce):  
+Yeah.
+
+[00:26:07] Art Bell:  
+I don't know what to ascribe it to. I'm giving equal weight to both possibilities.
 
 [00:26:13] Caller 2 (Bruce):  
 But you would concede that it's entirely possible that the man-made component is significant.
@@ -470,13 +476,25 @@ You mean you had somebody give you drugs?
 No, no, no, no. It was more like, okay, I've been working this lifetime on spiritual attainment or progression.
 
 [00:40:29] Art Bell:  
-We're about out of time. Okay. So what kind of regression was it?
+Listen, we're- we're about out of time.
+
+[00:40:30] Caller 7 (Darlene):  
+Okay.
+
+[00:40:31] Art Bell:  
+So what kind of regression was it? That's what I wanna-
 
 [00:40:33] Caller 7 (Darlene):  
-Well, it was more like hypnosis.
+Well, it was- it was more like hypnosis.
 
 [00:40:36] Art Bell:  
-Okay. Well, that's yes. You can be regressed hypnotically. Listen, I'm sorry. We've got to go. Evelyn Paglini, when we're back, and that'll be very shortly. Stay right there.
+Okay. Well, that's yes. You can be regressed
+
+[00:40:38] Caller 7 (Darlene):  
+Okay.
+
+[00:40:38] Art Bell:  
+Hypnotically. Listen, I'm sorry. We've got to go. Evelyn Paglini, when we're back, and that'll be very shortly. Stay right there.
 
 [00:42:44] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.

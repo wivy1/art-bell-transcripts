@@ -1170,7 +1170,7 @@ That'd be great.
 Well, that's how you do it.
 
 [01:15:37] Caller 18:  
-Wow! Thanks a lot,
+Wow! Thanks a lot, Art.
 
 [01:15:38] Art Bell:  
 Time time to learn about computers, sir. Learn a little about computers. They are incredible. East of the Rockies. Whoops, you would have been on the line. West of the Rockies, you are on the air. Hi.

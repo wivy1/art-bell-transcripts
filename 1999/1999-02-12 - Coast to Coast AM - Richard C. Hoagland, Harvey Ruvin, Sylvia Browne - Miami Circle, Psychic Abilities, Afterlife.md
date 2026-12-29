@@ -68,7 +68,13 @@ Well, let's hope he is. Harvey, are you there?
 Am I still awake? Yes, I am. I hope you are.
 
 [00:11:51] Art Bell:  
-Excellent, and welcome to the program. So you sat in a commissioner's seat at one time. Is that correct?
+Excellent, and welcome to the program.
+
+[00:11:54] Harvey Ruvin:  
+Thank you very much.
+
+[00:11:54] Art Bell:  
+So you sat in a commissioner's seat at one time. Is that correct?
 
 [00:11:58] Harvey Ruvin:  
 20 years.

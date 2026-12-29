@@ -248,13 +248,19 @@ I don't want to mention the country, but there was another country who was spons
 Sounds like us.
 
 [00:13:30] Chris:  
-No, no, no, no, no.
+No, no, no, it was-
+
+[00:13:33] Art Bell:  
+No?
+
+[00:13:34] Chris:  
+No.
 
 [00:13:35] Art Bell:  
-Okay, well, only
+Okay, well-
 
 [00:13:36] Chris:  
-What happens with South African? I don't know if the world knows that South Africa is normally is the third worst weapons manufacturer in the world. It's the third biggest in the world.
+Only what happens with the South African- I don't know if the world knows that South Africa is normally is the third wor- weapons manufacturer in the world. It's the third biggest in the world.
 
 [00:13:52] Art Bell:  
 Yeah, it's right up there, no question about it. Yeah. So he dove his plane and used a laser against this. Did he describe the form of this thing? Could he see? He did.
@@ -1979,7 +1985,13 @@ Well, I would
 That exact thing.
 
 [01:51:14] Art Bell:  
-Yes, I would. Well, yeah, actually, yeah, you probably would. I get the emails, and that's what people have to understand that they're not listening to a sideshow, a freak show here. This is something you can do and prove to yourself.
+Yes, I would.
+
+[01:51:15] Brendan Cook:  
+Well, yeah, actually, yeah, you probably would.
+
+[01:51:15] Art Bell:  
+Because I, I get the emails, and that's what people have to understand that they're not listening to a sideshow, a freak show here. This is something you can do and prove to yourself.
 
 [01:51:26] Barbara McBeath:  
 And you don't have to do it at nighttime by yourself. You some of our best EVPs have been picked up in broad daylight. So people that are leery about doing it in the dark, you know, by themselves out in a cemetery, they can take a stroll through a cemetery at noon.

@@ -80,7 +80,13 @@ So one could perhaps guess or just speculate that there is a massive change unde
 No, you're right. When we get into what this guy told us, you'll hear a lot of that. You know, he turned out to be a rather interesting individual. He'd retired from Army Intelligence.
 
 [00:19:05] Art Bell:  
-Well, we'll get to all that in a moment after the break. You know, this message that you sent me from the Director of FEMA. That's right, isn't it? Yeah. FEMA's director was asked a question about what do you see as the biggest challenge facing FEMA in 2000 and beyond, and he laid it out: the weather, severe storms, droughts, all over the next 10 years, extreme weather, and he wonders if FEMA can keep up with it, and hopes that they just keep doing what they're doing and do it better. That they're going to be able to keep up with it. But I mean, inherent in his answer was a gigantic warning, if you read it.
+Well, we'll get to all that in a moment after the break. You know, this message that you sent me from the Director of FEMA. That's right, isn't it?
+
+[00:19:13] Stan Deyo:  
+Yeah.
+
+[00:19:13] Art Bell:  
+FEMA's director was asked a question about what do you see as the biggest challenge facing FEMA in 2000 and beyond, and he laid it out: the weather, severe storms, droughts, all over the next 10 years, extreme weather, and he wonders if FEMA can keep up with it, and hopes that they just keep doing what they're doing and do it better. That they're going to be able to keep up with it. But I mean, inherent in his answer was a gigantic warning, if you read it.
 
 [00:19:43] Stan Deyo:  
 Yep. Oh, most certainly. I'll tell you, that book that you guys put together, the Global Superstorm.
@@ -619,7 +625,13 @@ Well, time isn't quite that way, or I mean, we have we're dealing with two times
 Yes.
 
 [01:08:54] Edward A. Dames:  
-So the time that these events these these events are it's better to take the event and look at them in terms of not geological times per se. There really isn't a good benchmark when you get outside of our galaxy, when you get outside of our solar system. So down here, we what we're looking at is a newspaper-worthy, front-page-worthy event, that kind of thing. Yes. When we see that, let's say Madonna breaking her back, and you know, and something like that, hypothetically, that we recognize that a major singer has had an accident. When we see that, then we're very close to this other thing happening. This is a significant preceding event that we can recognize analytically.
+So the time that these events these these events are it's better to take the event and look at them in terms of not geological times per se. There really isn't a good benchmark when you get outside of our galaxy, when you get outside of our solar system. So down here, we what we're looking at is a newspaper-worthy, front-page-worthy event, that kind of thing.
+
+[01:09:25] Art Bell:  
+Yes.
+
+[01:09:25] Edward A. Dames:  
+When we see that, let's say Madonna breaking her back, and you know, and something like that, hypothetically, that we recognize that a major singer has had an accident. When we see that, then we're very close to this other thing happening. This is a significant preceding event that we can recognize analytically.
 
 [01:09:47] Art Bell:  
 I just can't understand how you can measure one against the other. What benchmark is there to understand? We're talking about Madonna breaking her back theoretically, and then this other event, and somehow you have to have something to measure to say we will be very close. Other than that's the next event. How do we know that's not 100 years after the first? There's some you've got to have some ruler, some measurement, some way of understanding the time span.

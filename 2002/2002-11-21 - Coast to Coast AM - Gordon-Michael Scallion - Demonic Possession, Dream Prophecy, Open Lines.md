@@ -272,10 +272,16 @@ It sure is. I've recently done. I work at a medical laboratory, and I've recentl
 Yeah.
 
 [00:33:42] Caller 4:  
-All bacteria strains, all antibiotics. It's really scary, and I think something that may be going on that would explain a number of these phenomena. That we're experiencing what you've called a quickening. Absolutely, no doubt about it. And I think what's happening is that the universe is trying to tell us we got to wake up. We got to use the abilities, spiritual, psychological, psychic, whatever that have remained latent in the human race for so long. We've got to use them. We've got to wake up and start using them. And if it's a crisis that mandates that we use them, that may be what gets us to finally wake up, or will become extinct.
+All bacteria strains, all antibiotics. It's really scary, and I think something that may be going on that would explain a number of these phenomena. That we're experiencing what you've called a quickening. Absolutely, no doubt about it. And I think what's happening is that the universe is trying to tell us we got to wake up. We got to use the abilities, spiritual, psychological, psychic, whatever that have remained latent in the human race for so long. We've got to use them. We've got to wake up and start using them. And if it's a crisis that mandates that we use them, that may be what gets us to finally wake up, or we'll become extinct.
 
 [00:34:30] Art Bell:  
-It's an absolute possibility. Our becoming extinct, that is. Oh yeah. We're so used, you know. You know, the American people are so used to science saving their butts that they can't even grasp the concept that science is losing this one right now. They're actually losing this one, and that just doesn't register because we don't lose like that. We always win.
+It's an absolute possibility. Our becoming extinct, that is.
+
+[00:34:37] Caller 4:  
+Oh yeah.
+
+[00:34:38] Art Bell:  
+We're so used, you know. You know, the American people are so used to science saving their butts that they can't even grasp the concept that science is losing this one right now. They're actually losing this one, and that just doesn't register because we don't lose like that. We always win.
 
 [00:34:55] Caller 4:  
 You're absolutely right. That these things make quantum leaps every time we just barely start to catch up with them. They make quantum leaps ahead of us. You know, we're just getting a grip on cancers and leukemia, heart disease, and I think we may very well come, as Ed Dames says, close to being wiped out by these things. If we don't get a handle on them, well,
@@ -536,7 +542,13 @@ Major events, yeah.
 You know, one has to wonder why that has not really already occurred. The sniper thing, of course, but
 
 [00:58:26] Gordon-Michael Scallion:  
-Well, I think a lot of it has to do with profiling, whether we agree with it or not, you know, if you're in the Middle East, you cannot tell, for the most part, you know, by language, ethnicity, you just can't tell. You don't know who the good guys and the bad guys are. Yeah. So here in the country, of course, whether we want to admit it or not, there is a definite profiling going on, and so, we, you know, that can be targeted and watched.
+Well, I think a lot of it has to do with profiling, whether we agree with it or not, you know, if you're in the Middle East, you cannot tell, for the most part, you know, by language, ethnicity, you just can't tell. You don't know who the good guys and the bad guys are.
+
+[00:58:45] Art Bell:  
+Yeah.
+
+[00:58:46] Gordon-Michael Scallion:  
+So here in the country, of course, whether we want to admit it or not, there is a definite profiling going on, and so, we, you know, that can be targeted and watched.
 
 [00:58:57] Art Bell:  
 Oh, by the way, it's probably off the beaten course here, but we just passed some legislation that's pretty invasive stuff. I mean, yeah, the threat is big, and I just wonder if I could get your take on it. A lot of people are saying privacy out the window here. I mean, they're going to be looking at everything. You know, all the emails, all the everything. They're going to start keeping track of everything.
@@ -590,7 +602,19 @@ To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-61
 It is indeed Gordon-Michael Scallion as my guest. Today we are shortly going to be talking about possession, but a repeat of 1929, the Great Depression, around the corner. You think people are ready for that one? Once again, here is Gordon-Michael Scallion. Well, a repeat of 1929 is really serious stuff. Most Americans today, of course, have absolutely no idea how serious. Do they, Gordon?
 
 [01:05:47] Gordon-Michael Scallion:  
-I think there's a the group that is aware of this is increasing daily, especially those who are employed. I mean, it's hard not to watch news in my type of work, I'm forced to. A lot of times, I would just not like to at all. But you know, when we see you know major layoffs in companies, you know, just bellying up, we're and we're also seeing a you know a cost of living increase that's been going on. These are tough times. Housing is a major problem right now, as I see it, and it's going to become worse. Wages is another serious problem. We're going to start seeing more and more unions taking action. In the past, they've made major concessions just to keep companies going. You know, Delta right now is going through a change where they're asking their employees and their pilots to take, you know, pay cuts. So the average person, I think, is becoming more aware of it. How severe? I don't think that anybody really sees that yet.
+I think there's a the group that is aware of this is increasing daily, especially those who are employed. I mean, it's hard not to watch news in my type of work, I'm forced to. A lot of times, I would just not like to at all. But you know, when we see you know major layoffs in companies, you know, just bellying up, we're and we're also seeing a you know a cost of living increase that's been going on. These are tough times. Housing is a major problem right now, as I see it, and it's going to become worse. Wages is another serious problem. We're going to start seeing more and more unions taking action. In the past, they've made major concessions just to keep companies going. You know, Delta right now is going through a change where they're asking their employees and their pilots to take-
+
+[01:06:47] Art Bell:  
+Yeah.
+
+[01:06:47] Gordon-Michael Scallion:  
+You know, pay cuts. So the average person, I think, is becoming more aware of it.
+
+[01:06:52] Art Bell:  
+What would you-
+
+[01:06:52] Gordon-Michael Scallion:  
+How severe? I don't think that anybody really sees that yet.
 
 [01:06:53] Art Bell:  
 Yeah. What would you recommend to people, knowing what's coming? What would you say to them? What should they be doing?

@@ -554,7 +554,13 @@ I certainly do.
 Well, yeah, I think you're right. The pace of bizarre happenings is picking up. It is also the case that more of them get reported.
 
 [00:46:57] Art Bell:  
-It's true. How do you feel? You'll recall the Unabomber and his manifesto, which call which decry technology and the march of technology and the fact that we're not keeping up with technology and it will eventually ruin civilization. How do you feel about that?
+It's true. How do you feel? You'll recall the Unabomber and his manifesto, which call which decry technology and the march of technology and the fact that we're not keeping up with technology and it will eventually ruin civilization.
+
+[00:47:13] Jerry Pournelle:  
+Yeah.
+
+[00:47:14] Art Bell:  
+How do you feel about that?
 
 [00:47:15] Jerry Pournelle:  
 Well, I think that you have no choice.

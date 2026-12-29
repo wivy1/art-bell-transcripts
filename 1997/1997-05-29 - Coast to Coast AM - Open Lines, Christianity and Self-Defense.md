@@ -337,7 +337,13 @@ Yes, sir.
 I just wanted to kind of talk about the weather. You know, we had these bad tornadoes and everything, and we found out today that the National Weather Service upgraded the Jarrell tornado to an F5.
 
 [00:28:22] Art Bell:  
-That was an F5. Oh my God! Yes, sir. That is the very top of the category of tornado that can be.
+That was an F5. Oh my God!
+
+[00:28:24] Caller 5 (Paul):  
+Yes, sir, which is-
+
+[00:28:24] Art Bell:  
+That is the very top of the category of tornado that can be.
 
 [00:28:30] Caller 5 (Paul):  
 Yes, sir. That's correct. They characterize it as being incredible. Well, an F4 is like 200 mile per hour winds to 260.
@@ -391,7 +397,13 @@ All right.
 You talked about broadcasting by you know, out the general public. I guess for lack of a better term, maybe we call it amateur broadcasting-
 
 [00:31:10] Art Bell:  
-Pirate radio. I mean, until it is declared to be legal, it is pirate radio.
+Pirate radio.
+
+[00:31:11] Caller 6 (Matt):  
+Right.
+
+[00:31:11] Art Bell:  
+I mean, until, until it is declared to be legal, it is pirate radio.
 
 [00:31:15] Caller 6 (Matt):  
 Right. Right. Yeah. Exactly.
@@ -2050,7 +2062,13 @@ Yes, there are. There are.
 That's why I want to call because your listeners.
 
 [01:57:57] Art Bell:  
-Okay. Well, I can tell you right now. I mean, listen to me now. Yes. They go out a lot of times because they're in a power saving mode. That's what some of my listeners say. Others say that lights of photoelectric sensors will sense an oncoming car or something, and you'll be walking toward it. It'll go out because of that, or because of a reflection, or because you're a very magnetic person.
+Okay. Well, I can tell you right now. I mean, listen to me now.
+
+[01:58:00] Caller 26 (Mark):  
+Yes.
+
+[01:58:00] Art Bell:  
+They go out a lot of times because they're in a power saving mode. That's what some of my listeners say. Others say that lights of photoelectric sensors will sense an oncoming car or something, and you'll be walking toward it. It'll go out because of that, or because of a reflection, or because you're a very magnetic person.
 
 [01:58:25] Caller 26 (Mark):  
 It's amazing. There will be a hundred lights on the street, but just when I'm going right by, boom! It goes out. Right when I'm beside it. Now my wife and I together were a powerhouse. Lights are just going out all the time, and I said to her the other day. She says, "Are you going to call Art Bell?" And I said, "Before I do, I want you to try and think of an event that maybe happened before this went out or start happening to us." And we both thought that it was the night that we saw this meteor. And the funny thing about it is, we're looking at the sky, and she went to look away, and I said, "Don't take your eyes off the sky because you may see a fallen star." And at the exact second when I said "fallen star," one was coming down, and she says to me, we're both quiet, and I said, "This is great. My powers are getting stronger," and I do magic, but very amateur magic. And so she says to me, "Was that a trick?"
@@ -3700,10 +3718,16 @@ Where are you located?
 I'm in Humboldt County.
 
 [03:12:45] Art Bell:  
-Humboldt County. All right. Yeah. Well, listen.
+Humboldt County. All right.
+
+[03:12:46] Caller 47:  
+Yeah.
+
+[03:12:47] Art Bell:  
+Well, listen.
 
 [03:12:47] Caller 47:  
-Wait, wait. Just want to-
+Well, no, wait, wait. I just want to tell you-
 
 [03:12:48] Art Bell:  
 Listen to me. Listen to me. The show's over. There's no more time. You get the honors. Tell everybody good night.

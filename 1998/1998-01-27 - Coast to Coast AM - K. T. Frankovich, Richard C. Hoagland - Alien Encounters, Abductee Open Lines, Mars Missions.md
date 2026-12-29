@@ -788,7 +788,13 @@ But not cloth. It seemed to be a metallic metal substance. I don't know how to d
 Almost part of the body, like a wetsuit.
 
 [00:36:07] K. T. Frankovich:  
-Yes, yes. The top shirt, like I said, it was a t-shirt kind of thing, no buttons, no zippers, nothing. That was a white silvery look. The bottom, if you think of spandex, men's spandex, Bermuda shorts, sure, just cling,
+Yes, yes. The top shirt, like I said, it was a t-shirt kind of thing, no buttons, no zippers, nothing. That was a white silvery look. The bottom, if you think of spandex, men's spandex, Bermuda shorts-
+
+[00:36:29] Art Bell:  
+Sure.
+
+[00:36:29] K. T. Frankovich:  
+Where they just cling.
 
 [00:36:30] Art Bell:  
 Sure. And there was nothing in the shape of the body. Obviously, identifying this as a male.

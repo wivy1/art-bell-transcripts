@@ -1099,7 +1099,13 @@ And so we have to build a whole bunch more new ones. Trouble is, nobody wants to
 You would then put the hydrogen production plants, no doubt, right next to the electrical producing plant, whatever it is, whatever kind of energy is coming.
 
 [01:11:11] Harry Braun:  
-That's right. Your industrial scale electrolyzers, which is what they're called, a device that you run electricity through and add water. That's an electrolyzer, and yeah, you can put those wherever you want to along the grid or the system. You can put them on the seacoast. You can put them anywhere.
+That's right. Your industrial scale electrolyzers, which is what they're called, a device that you run electricity through and add water. That's an electrolyzer, and yeah, you can put those wherever you want to along the grid or the system.
+
+[01:11:26] Art Bell:  
+All right.
+
+[01:11:26] Harry Braun:  
+You can put them on the seacoast. You can put them anywhere.
 
 [01:11:28] Art Bell:  
 I can envision that. Is hydrogen safe?

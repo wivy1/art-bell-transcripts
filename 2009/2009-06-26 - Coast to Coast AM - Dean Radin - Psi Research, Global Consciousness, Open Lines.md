@@ -109,10 +109,10 @@ Good morning.
 Hello.
 
 [00:31:45] Caller 3 (K. Calcoli):  
-Yes,
+Yes, hello.
 
 [00:31:47] Art Bell:  
-Hello. Hello, you're on the air, sir.
+Hello, you're on the air, sir.
 
 [00:31:48] Caller 3 (K. Calcoli):  
 Oh, how you doing, Mister Bell? I've been meaning to get in touch with George Noory. He's a hard person to get in contact with.
@@ -163,7 +163,7 @@ Yes, I'll send it by FedEx. Where are you?
 No, send it to George.
 
 [00:33:08] Caller 3 (K. Calcoli):  
-He don't want it. I try.
+He don't want it. I tried to get one.
 
 [00:33:10] Art Bell:  
 Oh no, no, no, George! Listen, you've got that wrong. You said you were unable to talk to him, so you can't really say that with conviction. No, by all means, send it to George in care of the network. And I would think if you've really got it, that it, you know, by this time identified. Gee, I just can't imagine why George wouldn't have answered the phone.

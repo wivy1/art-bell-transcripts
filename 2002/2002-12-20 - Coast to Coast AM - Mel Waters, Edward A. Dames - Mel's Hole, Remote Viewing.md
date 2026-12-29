@@ -803,7 +803,19 @@ Yeah, well, you have a point, Mel. But I mean, the seal or whatever in God's nam
 Through the radio on the boom box. That is, I don't know how it does it. I have no I don't have any idea of how radio works. Okay. Well, you know, you're the radio guy.
 
 [00:34:34] Art Bell:  
-It receives radio frequencies. That's right. So the implication would be this creature is capable of radiating some sort of modulated radio frequency, and that's how it would happen.
+It receives radio frequencies.
+
+[00:34:36] Mel Waters:  
+That's right.
+
+[00:34:36] Art Bell:  
+So the implication would be this creature is capable of -
+
+[00:34:40] Mel Waters:  
+Of, uh, either -
+
+[00:34:40] Art Bell:  
+Radiating some sort of modulated radio frequency, and that's how it would happen.
 
 [00:34:46] Mel Waters:  
 I mean, I always heard these tales of like people hearing like radio in their tooth filling.
@@ -890,7 +902,13 @@ And what I was told is that you know that these creatures inhabit the earth and 
 Well, I already like these little guys. If they use radio, they're my-
 
 [00:37:08] Mel Waters:  
-Are they your kind of people? There. Gotcha. Okay. Now now the Basques were warned about the ice that we sent down.
+Are they your kind of people there?
+
+[00:37:10] Art Bell:  
+You betcha.
+
+[00:37:11] Mel Waters:  
+Okay. Now the Basques were warned about the ice that we sent down.
 
 [00:37:18] Art Bell:  
 What kind of warning?
@@ -1576,7 +1594,13 @@ I'd ask for help. I just call it help. I mean, that's all I would say is you kno
 That's also interesting because last night Sylvia said something about exactly that. That there would not be direct intervention, but at some point after something happened, then we might be able to get some assistance. That's really interesting.
 
 [01:30:08] Edward A. Dames:  
-I think we have to display a higher degree of wisdom. Otherwise, that's my over the years, the last 20 years of looking at this phenomenon with both the military team and my higher level civilian team, which we have our capabilities now are much, much more refined than they were 20 years ago. The idea is that these this system out there, this control system, is not going to deal with inferior types. They're going to deal only with a higher level of wisdom. Think of the parables that Christ talked about. The idea of why did Christ speak allegedly in parables? Why couldn't he just lay it on the line? And some people were there saying, "I don't know what he said." You don't understand? No, I don't understand. I was just here for the fish, or whatever. But others, you know, there'd be a few folks who would just lie in bed and awake, trying to figure out what he meant, knowing that it was important. I think that's the conundrum that the UFO problem presents. It presents itself as nonsense, total nonsense. I mean, you and I could go back in the in ufology and point out some of the most nonsensical things. Of course. The wizard of Oz, pulling you know whistles and bells. Behind that is a control system that wants us to figure it out. Otherwise, it would hide. Not. It's projecting illusions and nonsense. So this thing, this consciousness tool, that is my stock and trade now. Thanks to the taxpayers of the United States, who paid to have remote viewing turn into a skill.
+I think we have to display a higher degree of wisdom. Otherwise, that's my over the years, the last 20 years of looking at this phenomenon with both the military team and my higher level civilian team, which we have our capabilities now are much, much more refined than they were 20 years ago. The idea is that these this system out there, this control system, is not going to deal with inferior types. They're going to deal only with a higher level of wisdom. Think of the parables that Christ talked about. The idea of why did Christ speak allegedly in parables? Why couldn't he just lay it on the line? And some people were there saying, "I don't know what he said." You don't understand? No, I don't understand. I was just here for the fish, or whatever. But others, you know, there'd be a few folks who would just lie in bed and awake, trying to figure out what he meant, knowing that it was important. I think that's the conundrum that the UFO problem presents. It presents itself as nonsense, total nonsense. I mean, you and I could go back in the in ufology and point out some of the most nonsensical things.
+
+[01:31:19] Art Bell:  
+Of course.
+
+[01:31:19] Edward A. Dames:  
+But it's just the Wizard of Oz, pulling, you know, whistles and bells. Behind that is a control system that wants us to figure it out. Otherwise, it would hide. Not. It's projecting illusions and nonsense. So this thing, this consciousness tool, that is my stock and trade now. Thanks to the taxpayers of the United States, who paid to have remote viewing turn into a skill.
 
 [01:31:43] Art Bell:  
 Yes, we did.
@@ -2326,7 +2350,13 @@ Well, well, it's like, well, anyway, we see a lot of UFOs up here. And about you
 Of course, of course, of course. For 20 years, we've been chasing things like that. That's why we, you know, and we take things on a case by case basis. We track them back. Many of them lead to Mars. Now, it was one exception, with one exception and a big exception, and that is things of a transcendental nature. It appears that what we call angels, Elohim, are not connected with this UFO phenomenon directly. They overwatch it, but they're not connected.
 
 [02:21:57] Art Bell:  
-They are aware of it, then. Yes. And then what we know as angels, Ed, how do you perceive them?
+They are aware of it, then.
+
+[02:22:00] Edward A. Dames:  
+Yes. Mm-hmm.
+
+[02:22:01] Art Bell:  
+And then what we know as angels, Ed, how do you perceive them?
 
 [02:22:08] Edward A. Dames:  
 Well,

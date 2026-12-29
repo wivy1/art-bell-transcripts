@@ -152,7 +152,13 @@ It's the number one show that everybody, including myself, watched very carefull
 And I will say this: the entire program seemed to be a frame for that few moments of John Glenn, rather than the other way around. Rather than John Glenn doing a, you know, just a sort of a quick, quick appearance, it wasn't that at all. It was the other way around.
 
 [00:14:05] Richard C. Hoagland:  
-And for those who didn't see the show, what was remarkable is that while Glenn is doing his from the heart, this is the way it really was. Yeah. Roz and Frasier are in the control room having a fight over Frasier's ego, and they missed the biggest story of their lives.
+And for those who didn't see the show, what was remarkable is that while Glenn is doing his from the heart, this is the way it really was.
+
+[00:14:16] Art Bell:  
+Yeah.
+
+[00:14:17] Richard C. Hoagland:  
+Roz and Frasier are in the control room having a fight over Frasier's ego, and they missed the biggest story of their lives.
 
 [00:14:26] Art Bell:  
 That's right.
@@ -1673,10 +1679,19 @@ Good. Glad to hear it.
 Yes, Dennis. I was one of those people who had very many good thoughts about your brother, and I think he was a tremendously courageous and brilliant person, and I wished he was still with us.
 
 [02:42:23] Dennis McKenna:  
-Well, we all do.
+Well, we all do. We all do. Thank you.
 
-[02:42:25] Caller 9 (Gary):  
-We all do. Thank you. Yes, we do. We need more like him. Art, you said a couple profound things I just heard recently. One of the things you said was that you know I'm one of the people that feel that our society was on the right track during the '60s, and I think we've taken huge psychic damage since then. Yes. It might have been a bit premature. It could be some of us were not able to put it in context at that time yet. But certainly, I think we've gone in the wrong direction since then. You know, one thing the caller before this, or one two before this, he had some great things to say, and I came along at an age group right behind him, in the mid-'70s, and I was fortunate to go to college and find a group of friends. And after some research, we decided that these substances had been around for thousands of years, even long before Christianity and its teachings. And that's why we embarked upon taking many of these psychoactive drugs. And you know, we had nothing but positive experiences. I would say to your audience, for instance, they have nothing to fear from these substances. They take you inward and they take you upward, and they lead you to nothing but more profound thinking.
+[02:42:27] Caller 9 (Gary):  
+Yes, we do. We need more like him. Art, you said a couple profound things I just heard recently. One of the things you said was that you know I'm one of the people that feel that our society was on the right track during the '60s, and I think we've taken huge psychic damage since then.
+
+[02:42:43] Dennis McKenna:  
+Mm-hmm.
+
+[02:42:43] Art Bell:  
+Yes.
+
+[02:42:44] Caller 9 (Gary):  
+It might have been a bit premature. It could be some of us were not able to put it in context at that time yet. But certainly, I think we've gone in the wrong direction since then. You know, one thing the caller before this, or one two before this, he had some great things to say, and I came along at an age group right behind him, in the mid-'70s, and I was fortunate to go to college and find a group of friends. And after some research, we decided that these substances had been around for thousands of years, even long before Christianity and its teachings. And that's why we embarked upon taking many of these psychoactive drugs. And you know, we had nothing but positive experiences. I would say to your audience, for instance, they have nothing to fear from these substances. They take you inward and they take you upward, and they lead you to nothing but more profound thinking.
 
 [02:43:31] Dennis McKenna:  
 Well, I don't think fear is really the model, but I do think they should be respected. That's the thing. An earlier caller said, for example, that you know they're just fun. You should remember. I mean, something that's not being said is they're just a lot of fun. Well, they can be a lot of fun.
@@ -1850,7 +1865,13 @@ You see a rash of them.
 Right.
 
 [02:58:12] Caller 11:  
-The main drugs that really should be taken off the market are the prescription drugs, the Prozac line, the SSRI group, and maybe we would find they would that these shootings would disappear without people going after the guns and so forth and so on. But here's my main point that I would like to ask you, Dennis, and that is the drug, the plants that were in the Amazon besides the psychedelics. They sounded like that there were wonderful ones that Nicole Maxwell. She wrote a book called Witch Doctor's Apprentice, which I think is now out of print. Yes. She was a native. Do you know about her?
+The main drugs that really should be taken off the market are the prescription drugs, the Prozac line, the SSRI group, and maybe we would find they would that these shootings would disappear without people going after the guns and so forth and so on. But here's my main point that I would like to ask you, Dennis, and that is the drug, the plants that were in the Amazon besides the psychedelics. They sounded like that there were wonderful ones that Nicole Maxwell. She wrote a book called Witch Doctor's Apprentice, which I think is now out of print.
+
+[02:58:48] Dennis McKenna:  
+Yep.
+
+[02:58:49] Caller 11:  
+She was a native. Do you know about her?
 
 [02:58:51] Dennis McKenna:  
 I knew her very well. She's she was a very good friend, and actually, I met her when I went to the Amazon as a graduate student in 1981. And she was very kind to me and my associate who was with me at the time. She was, yeah. Nicole is who passed on about three years ago, I believe. She's a great person.

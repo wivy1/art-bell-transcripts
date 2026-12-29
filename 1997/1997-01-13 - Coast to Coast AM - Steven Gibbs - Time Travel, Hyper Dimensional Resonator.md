@@ -674,7 +674,13 @@ Has that ever been an issue?
 No, not with- no, he was just-
 
 [00:32:54] Art Bell:  
-Or I mean, do even family members call you up? Something like, "Hi, Steven, I'm so-and-so. My son bought a time machine from you, and he seems to be gone."
+Or I mean, do even family members call you up?
+
+[00:32:57] Steven Gibbs:  
+No.
+
+[00:32:57] Art Bell:  
+Something like, "Hi, Steven, I'm so-and-so. My son bought a time machine from you, and he seems to be gone."
 
 [00:33:07] Steven Gibbs:  
 It's- well, yeah, I can understand what you're getting at. Generally, the people that buy these from me are either- well, you see that the person by the name of Kalil Lutfi, who bought the machine from me, he was an orphan to begin with, and he was staying with a- he was staying at a halfway place that was run by a bunch of nuns over in Chicago, and so when he disappeared, there was no family concern on his behalf.
@@ -2146,7 +2152,13 @@ I mean, just give me a rough guess.
 Oh, roughly it would be about 6 inches. The unit, not the electromagnet. The unit is roughly about, I would say, anywhere from 5 to 6 inches wide, by 7 or 8 inches long, and then something like about 2.5 inches high.
 
 [01:41:53] Art Bell:  
-So no problem. It ships UPS. Of course. Then there's the electromagnet part that comes with it, right?
+So no-
+
+[01:41:53] Steven Gibbs:  
+Or thick.
+
+[01:41:54] Art Bell:  
+No problem. It ships UPS. Of course. Then there's the electromagnet part that comes with it, right?
 
 [01:42:00] Steven Gibbs:  
 Yeah, yeah.
@@ -2441,7 +2453,13 @@ I'm in Duluth, Minnesota.
 Duluth. Oh, it's cold up there, huh?
 
 [02:09:11] Caller 12:  
-Oh, it is. But there's strange things that happen, and I just kind of wondered if. And I heard about this HAARP project that the government has. Yeah. And some years ago, there were two tugboats here in Duluth that went down in the water, and nobody knew how that happened. And I started to think about electromagnetic force. I was wondering if our government has some kind of electromagnetic force where they can tip things over, and then there was a rash of accidents, like ferry boats tipping over,
+Oh, it is. But there's strange things that happen, and I just kind of wondered if. And I heard about this HAARP, HAARP project that the government has.
+
+[02:09:21] Art Bell:  
+Yeah.
+
+[02:09:22] Caller 12:  
+And some years ago, there were two tugboats here in Duluth that went down in the water, and nobody knew how that happened. And I started to think about electromagnetic force. I was wondering if our government has some kind of electromagnetic force where they can tip things over, and then there was a rash of accidents, like ferry boats tipping over,
 
 [02:09:49] Art Bell:  
 Yeah.
@@ -2899,7 +2917,19 @@ Well, you know, they're just one step ahead of IBM anyway. On a different note, 
 Yes.
 
 [02:33:09] Caller 20:  
-That he's been studying to be- he studied actually and became a human doctor, if you will. Yeah. And he's got some interesting things to say about how the medical profession tries to hold back the nutrition game instead of- so that we can take expensive treatments. Yeah. Instead of just having nutrition.
+That he's been studying to be- he studied actually and became a human doctor, if you will.
+
+[02:33:17] Art Bell:  
+Yeah.
+
+[02:33:18] Caller 20:  
+And he's got some interesting things to say about how the medical profession tries to hold back the nutrition game instead of- so that we can take expensive treatments.
+
+[02:33:33] Art Bell:  
+Yes.
+
+[02:33:33] Caller 20:  
+Instead of just having nutrition.
 
 [02:33:35] Art Bell:  
 Yes. Heaven forbid, nutrition should keep people healthy. In doctors' offices, what would they do?
@@ -3739,7 +3769,19 @@ The aliens should have kicked our butts, and we should have lost. Then it would 
 No, not at all.
 
 [02:56:48] Art Bell:  
-They didn't want any of our stuff. No. They didn't want to use us or eat us. They just wanted us to die. Die. That's right. That part of it was great. It was after that when things started falling apart. When you know, when the president went to Area 51, all the rest of that baloney. I could have done without that. I think the human race could have put up a valiant fight, done the best we could, but we got obliterated. Maybe a few of us might have made it to Mars or something.
+They didn't want any of our stuff.
+
+[02:56:50] Caller 31 (Fred):  
+No.
+
+[02:56:51] Art Bell:  
+They didn't want to use us or eat us.
+
+[02:56:53] Caller 31 (Fred):  
+No.
+
+[02:56:54] Art Bell:  
+They just wanted us to die. Die. That's right. That part of it was great. It was after that when things started falling apart. When you know, when the president went to Area 51, all the rest of that baloney. I could have done without that. I think the human race could have put up a valiant fight, done the best we could, but we got obliterated. Maybe a few of us might have made it to Mars or something.
 
 [02:57:17] Caller 31 (Fred):  
 Yeah.

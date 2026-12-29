@@ -2150,7 +2150,7 @@ Hi, my name is Rich. I'm from Flagstaff.
 Yes, sir.
 
 [01:44:45] Caller 12 (Rich):  
-Hey, congratulations on your bestseller thing.
+Hey, congratulations on your bookseller thing.
 
 [01:44:49] Art Bell:  
 Oh, I'm kind of proud of that.
@@ -2630,7 +2630,7 @@ Automatic weapons.
 Right.
 
 [02:01:52] Art Bell:  
-Yep. Well, that's well done. All right, sir. Thank you very much for the call. Dare I answer the line on my Area 51 line? You're on the air. Hello.
+Yep. Well, that's the way it's done. All right, sir. Thank you very much for the call. Dare I answer the line on my Area 51 line? You're on the air. Hello.
 
 [02:02:06] Caller 17:  
 Hello.

@@ -803,7 +803,13 @@ Is there any specific company involved in what you've been talking about tonight
 Well, I you know I don't want you know I don't want to tout any particular company.
 
 [00:59:44] Art Bell:  
-Why not? Well, I don't have a problem. I mean, if there's a company that's actually, you know, making money on saving energy, I want to know about it, and so does everybody else.
+Why not?
+
+[00:59:47] Jim Bell:  
+Well, I-
+
+[00:59:47] Art Bell:  
+I don't- I don't have a problem. I mean, if there's a company that's actually, you know, making money on saving energy, I want to know about it, and so does everybody else.
 
 [00:59:55] Jim Bell:  
 I mean, this is such common knowledge in the field that I'm, you know, I'm surprised there's even questions about it. Just like, you know,

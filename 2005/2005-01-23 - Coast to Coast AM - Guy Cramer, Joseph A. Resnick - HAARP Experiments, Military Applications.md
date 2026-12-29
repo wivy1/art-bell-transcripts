@@ -2706,8 +2706,14 @@ In the shortwave radio, you can turn to that frequency, and that's the noise tha
 [02:41:56] Art Bell:  
 That's right. There are several frequencies in use. Early on, they enlisted hams in monitoring their signal. That was very early, a very early test, just sort of the beginning of the antenna system. But they're well beyond all that now. East of the Rockies, you're on the air with Guy Cramer and Dr. Joseph Resnick - Resnick, hello.
 
+[02:42:13] Caller 12 (John):  
+Yes.
+
+[02:42:14] Art Bell:  
+Yes.
+
 [02:42:14] Caller 12 (John):  
-Yes. Yes. Good evening. This is John in New Orleans.
+Yes. Good evening. This is John in New Orleans.
 
 [02:42:17] Art Bell:  
 Hi, John.

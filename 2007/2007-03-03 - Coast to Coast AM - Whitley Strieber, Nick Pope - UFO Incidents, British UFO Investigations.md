@@ -727,7 +727,19 @@ Are there a lot of these things that we talked about earlier, Nick, that you're 
 I think the Ministry of Defence has started this process of gradually disclosing its documents. There is a long way to go. There are some big problems. One of the obvious problems is often overlooked by people, but it's to do with personal privacy. Obviously, if you made a report of your UFO sighting to the government, and then somebody asks for information about triangular-shaped craft seen in the valley in this particular date, the government can't release your name and personal details back to this third party because of privacy. In the UK, this is set down in what's called the Data Protection Act. I'm not sure what it's called in the states or elsewhere. So all the UFO files, even before you can consider them for release, you have to go through page by page, sentence by sentence, line by line, word by word, to make sure that you don't, when releasing these under FOI, inadvertently release somebody's name because, of course, then you violate their privacy and government would be in breach of the law.
 
 [01:49:56] Art Bell:  
-I see. That's all right. Yeah, I understand. So it makes it very difficult.
+I see.
+
+[01:49:56] Nick Pope:  
+Pardon me.
+
+[01:49:57] Art Bell:  
+That's quite all right.
+
+[01:49:58] Nick Pope:  
+So, so yeah.
+
+[01:49:58] Art Bell:  
+Yeah, I understand. So it makes it very difficult.
 
 [01:50:02] Nick Pope:  
 It's a big job. But to answer your question, yes, there is a rolling program of disclosure underway, and every time another nation announces that it's going to do something, and you'll have seen recently, of course, the announcement that the French are going to declassify their archive. And surprise, surprise, they've run into exactly this same problem that I've just set out. They didn't realise, I think, when they made this announcement, just how big a job it was to make sure that they keep people's details private. But okay, there are other reasons, of course, why information is withheld. Some of the information, for example, might relate to the frequency and capability of radar systems. There are other factors too, but I like to think that we've made a very strong start here in Britain on releasing the documents, but I mean, you know, we've had a UFO project since 1950, and indeed there have been some earlier sightings too. The Ministry of Defence has over 10,000 reports that have been made to it over the years. So, and some individual case files, of course, with the big incidents, can run to hundreds of pages of documentation. It's a massive job, and that's just the sighting files. There are all sorts of other files dealing with policy, media, public, Parliament, etc., etc. I mean, just to give you an example, recently a researcher here in the UK made an application under FOI for what information the MOD had on crop circles because I'd opened a file on that, and he emailed me back to say they say that they can't find a file and they're not sure there even was one. So I emailed my old section and I said, look, I can even remember I think that the file reference, and I gave them the number, and now they had to look again and they apparently I think have now tracked this down. But if you have that sort of problem finding one file, it's a massive job. But the program has started, but there is a lot more to come.
@@ -1114,10 +1126,10 @@ Hi there. Hey, I was wondering if your guest could speak more about the officer 
 You're talking about Rendlesham.
 
 [02:31:28] Caller 10 (Joe):  
-Yes. Yes.
+Yes.
 
-[02:31:29] Nick Pope:  
-This is Jim Penniston. So, if you search for him on the internet, you'll probably find quite a lot. You can also, at my own website, which is `nickpope.net`. If you go to the selected documents, you can read his witness statement on that website. You can see the sketch that he did of the craft. You can see the symbols that he sketched.
+[02:31:28] Nick Pope:  
+Yes. This is Jim Penniston. So, if you search for him on the internet, you'll probably find quite a lot. You can also, at my own website, which is `nickpope.net`. If you go to the selected documents, you can read his witness statement on that website. You can see the sketch that he did of the craft. You can see the symbols that he sketched.
 
 [02:31:59] Art Bell:  
 Once again, that's `nickpope.net`, right?

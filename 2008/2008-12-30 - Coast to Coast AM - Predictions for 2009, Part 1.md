@@ -837,7 +837,7 @@ Oh yeah, yeah, you're going to have a fabulous year. You're going to have a fabu
 I'm not saying that I'm the man. You're saying it. That's not self proclaimed. You're proclaiming it. I appreciate the you know the thought and everything, but I don't know if I want to write that down.
 
 [00:57:23] Caller 16 (Sonny):  
-Well, I
+Well, I would, I mean-
 
 [00:57:24] Art Bell:  
 Come on. Make a prediction. Make a prediction about the larger world for me.

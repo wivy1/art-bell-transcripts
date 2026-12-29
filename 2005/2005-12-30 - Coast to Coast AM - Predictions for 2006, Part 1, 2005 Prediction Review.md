@@ -1228,7 +1228,13 @@ And I have that feeling. Something told me that that's something that's going to
 Well, if that's the case, good health to Castro. All right, buddy. Thank you. Castro dies, and Cuba becomes Las Vegas. I don't know. We've got a good deal out here right now. You know, we have no state tax, and that that comes from all the gambling and everything. So stay healthy, Castro. Anyway, recorded, duly recorded as number 23. East of the Rockies, you're on the air. Hello.
 
 [01:03:01] Caller 24 (Dan):  
-Hi, Art. Hi. This is Dan in Indiana.
+Hi, Art.
+
+[01:03:02] Art Bell:  
+Hi.
+
+[01:03:02] Caller 24 (Dan):  
+This is Dan in Indiana.
 
 [01:03:04] Art Bell:  
 Yeah.
@@ -3202,10 +3208,16 @@ No. No.
 Oh, I don't know. I can hear it.
 
 [02:15:33] Caller 59 (Bruce):  
-When you are told that you have terminal cancer, you might not die that day, but you know it's going to happen.
+When you are told that you have terminal cancer, you might not die that day,
+
+[02:15:36] Art Bell:  
+Yeah.
+
+[02:15:36] Caller 59 (Bruce):  
+But you know it's going to happen.
 
 [02:15:38] Art Bell:  
-No.
+Yeah.
 
 [02:15:39] Caller 59 (Bruce):  
 Okay, and it will happen. This is going to be the year. It pretty much has been happening this year, really in full force. But truly, we will see the collapse of the Democrat Party.

@@ -468,7 +468,13 @@ Okay.
 Around the outside of the pyramid structure, we have what would be equivalent of a Wimshurst machine, a Wimshurst machine or an electrostatic generator. So we would be able to have one disc spinning around the outside in one direction, creating a positive charge, and another disc around the outside spinning in other direction, creating a negative charge.
 
 [00:27:23] Art Bell:  
-All right. I'm not familiar with this, so yeah. Describe this to me. What is spinning?
+All right. I'm not familiar with this, so-
+
+[00:27:26] Fred Bell:  
+Yeah.
+
+[00:27:26] Art Bell:  
+Describe this to me. What is spinning?
 
 [00:27:29] Fred Bell:  
 Okay. What is spinning is around the outside of this device, this octahedron that we've created, is a circle. Have you ever heard? You ever see those old Van de Graaff generators?

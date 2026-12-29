@@ -857,10 +857,13 @@ Well, there we go.
 Well, no, wait a minute. Here's my evidence. I walk into JPL and they're giving the red carpet treatment to the guy handing out leaflets, claiming it was the most bizarre thing you could imagine. It made no sense, and I had no context back then. I was so stupidly naive. We all were, but I couldn't imagine that there would be a multi-level conspiracy so that down the road, when it came out of the closet that NASA had suppressed evidence of artifacts, they could claim, "Oh, we didn't do any suppression, any conspiracy. Look at this stupid nonsense that's been around for years that we never went. See how we destroyed that one?"
 
 [00:40:36] Art Bell:  
-Well, you know, I think it's interesting. There is one thing you both agree on: NASA lied. I mean, if I were to ask individually, Wayne, NASA lied,
+Well, you know, I think it's interesting. There is one thing you both agree on: NASA lied. I mean, if I were to ask individually, Wayne, NASA lied, yes?
 
-[00:40:46] Wayne Green:  
-Yes. I believe so. And still lying.
+[00:40:47] Wayne Green:  
+I believe so.
+
+[00:40:49] Richard C. Hoagland:  
+And still lying.
 
 [00:40:49] Art Bell:  
 And Richard, NASA lied.

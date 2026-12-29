@@ -154,8 +154,14 @@ We normally get around the world sixteen major quakes per year. This year so far
 [00:12:06] Art Bell:  
 Wow, that's some record. So, so, so, in other words, we're looking at your window, the biggest probably opportunity of the year from your point of view, and we're looking at Jack Coles'. May I understand more about what exactly is Jack Coles' monitoring? You said television interference of some kind.
 
-[00:12:26] Jim Berkland:  
-Yes, you remember the work of Stanford professor Tony Fraser-Smith, Doctor Smith was doing some work for the military on communication with the naval submarines, nuclear submarines.
+[00:12:25] Jim Berkland:  
+Well, yes, you remember the work of Stanford professor Tony Fraser-Smith, Doctor Smith was doing some work for the military on communication with the naval submarines.
+
+[00:12:41] Art Bell:  
+Right.
+
+[00:12:41] Jim Berkland:  
+Nuclear submarines.
 
 [00:12:42] Art Bell:  
 Yes.

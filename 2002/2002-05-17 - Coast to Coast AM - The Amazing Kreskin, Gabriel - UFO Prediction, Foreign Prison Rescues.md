@@ -971,7 +971,7 @@ Professional soldier, mercenary.
 But at the base level, at the lowest common denominator, I am an expediter.
 
 [01:03:11] Art Bell:  
-Yeah, an expediter. All right. Well, let's think about this.
+Yeah, an expediter. All right. Well, let's think about this a little bit.
 
 [01:03:17] Gabriel:  
 I organize. I implement.
@@ -1193,7 +1193,13 @@ Yeah, well, no, I've never killed. I've never killed.
 And you weren't.
 
 [01:12:53] Art Bell:  
-I'm like everybody else. In- I was a medic in the Air Force. So I was in the business of patching people back up. Nearly got killed. Anyway, the point is, I've never killed, and so I cannot imagine what it would be like. And I guess only you could. Can you tell us what is it like? Is it? I mean, you've got to reflect on what you just did, especially the first time.
+I'm like everybody else. In- I was a medic in the Air Force.
+
+[01:12:59] Gabriel:  
+And that's a great profession.
+
+[01:12:59] Art Bell:  
+So I was in the business of patching people back up. Nearly got killed. Anyway, the point is, I've never killed, and so I cannot imagine what it would be like. And I guess only you could. Can you tell us what is it like? Is it? I mean, you've got to reflect on what you just did, especially the first time.
 
 [01:13:23] Gabriel:  
 Well, I know of some people, soldiers, that tend to like to walk up on the bodies of the people that they've just taken their lives and see the look on their faces.
@@ -2735,10 +2741,22 @@ In Tokyo, but there's also a actual slave sex trade, isn't there?
 Yes, they keep them in extremely close conditions, awful, like dungeon sort of conditions, and they let them out to service their potential clients wherever they might be.
 
 [02:23:00] Art Bell:  
-Yeah, yeah, I really am aware of that, and you have been involved in operation in that.
+Yeah, yeah, I really am aware of that, and you have been involved in-
 
-[02:23:05] Gabriel:  
-Oh, absolutely, and that's one of those things that I take pride in doing.
+[02:23:04] Gabriel:  
+Yeah.
+
+[02:23:04] Art Bell:  
+Operation in that. Oh.
+
+[02:23:07] Gabriel:  
+Absolutely, and that's-
+
+[02:23:09] Art Bell:  
+How-
+
+[02:23:09] Gabriel:  
+One of those things I take pride in doing.
 
 [02:23:15] Art Bell:  
 You know that's tough stuff because again in Japan, you'd stick out like a sore thumb. Any American in Japan sticks out like a sore thumb, and you start approaching areas where women are kept in slavery like that, and you're in immediate, absolute, life-threatening danger.

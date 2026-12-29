@@ -537,10 +537,10 @@ Yes, right.
 And you're sure that the object you were looking at was going from the east to the west, is that correct?
 
 [00:31:31] Owen Mitchell:  
-That's correct.
+That's correct. Very sure.
 
-[00:31:31] Peter Davenport:  
-Very. Your right to your left.
+[00:31:32] Peter Davenport:  
+Your right to your left.
 
 [00:31:33] Owen Mitchell:  
 Yes.

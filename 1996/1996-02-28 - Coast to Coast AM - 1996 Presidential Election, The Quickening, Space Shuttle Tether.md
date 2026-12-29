@@ -405,7 +405,13 @@ Yeah. Hey, Mr. Bell. This is Todd from Portland. Talked to you before. I love yo
 Thank you.
 
 [00:47:12] Caller 8 (Todd):  
-You wanted to get off the subject of politics a bit, which I can't blame you.
+You wanted to get off the subject of politics a bit,
+
+[00:47:15] Art Bell:  
+Suits me.
+
+[00:47:15] Caller 8 (Todd):  
+which I can't blame you.
 
 [00:47:16] Art Bell:  
 Yeah.
@@ -1054,7 +1060,13 @@ Yeah.
 I appreciate your call. Thank you. Now there may be something obvious that I'm missing here, but I don't get any of it. I mean, I get that they could string a satellite out on a very long tether, and they would almost, in order to bring it taut, seems to me they'd almost have to move away from it, or set the satellite when they released it in a slightly lower orbit, so that eventually there would be tension. There would be a delta, a difference between the two orbits, and that would, on naturally, taken out. So what? What in the world? And then too, if it was strong enough that it would actually snap that tether, and I saw it was a pretty thick tether. Wouldn't that have jerked the shuttle, a capsule, literally out of orbit, or sent it tumbling? Wouldn't that kind of force have affected them in some a very major way. It is quite a mystery, actually. West of the Rockies, you're on the air. Hello.
 
 [01:13:48] Caller 15:  
-Hello, Art. I'm calling from Washington State. Yes. And you know, lots of us don't even have Touch-Tone phones, but much less those computers, so that we can see you and your cats. And I wondered if you'd tell me what you look like.
+Hello, Art. I'm calling from Washington State.
+
+[01:13:52] Art Bell:  
+Yes.
+
+[01:13:53] Caller 15:  
+And you know, lots of us don't even have Touch-Tone phones, but much less those computers, so that we can see you and your cats. And I wondered if you'd tell me what you look like.
 
 [01:14:03] Art Bell:  
 What do you think that I look like? Since you have not seen me, right?
@@ -2371,7 +2383,13 @@ Yeah, that's true, but someday the Lord will come back and
 Well, then then he'll rule. Until then, ninety-ninth degree Masons, look out.
 
 [02:16:32] Caller 30 (R. J.):  
-This is true. Mm-hmm. How long have you been in the Masons?
+This is true.
+
+[02:16:33] Art Bell:  
+Mm-hmm.
+
+[02:16:37] Caller 30 (R. J.):  
+How long have you been in the Masons?
 
 [02:16:39] Art Bell:  
 I was born in the Masons, sir.
@@ -3508,7 +3526,13 @@ Yeah, it's pretty neat. But you know, I wanted to talk about you know this race 
 And
 
 [03:05:41] Caller 48 (Central Scrutinizer):  
-You know, if you want to get into quickening and stuff like that, I you know we're talking about the guy who's going to lead us into Nostradamus times. Oh yes. People look at all these type of you know things like the Bible and all these predictions. And if you look at what he predicted, we're coming close to that.
+You know, if you want to get into quickening and stuff like that, I you know we're talking about the guy who's going to lead us into Nostradamus times.
+
+[03:05:48] Art Bell:  
+Oh yes.
+
+[03:05:48] Caller 48 (Central Scrutinizer):  
+You know, a lot of people look at all these type of you know things like the Bible and all these predictions. And if you look at what he predicted, we're coming close to that.
 
 [03:05:56] Art Bell:  
 We are certainly. And if you consider that we really are moving into the area of Nostradamus' predictions for the final brouhaha, then you know who might really be perfect to lead us there.

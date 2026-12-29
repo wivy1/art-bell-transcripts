@@ -2243,7 +2243,13 @@ You bet.
 I suspect what we're going to see is a supervisory system in three to five years, and after that, depending on how well they perform and how well they're accepted legally, it may very well be that trucks will automatically drive their routes and just have a human standing by just in case.
 
 [02:17:37] Art Bell:  
-Riding along. That's right, shotgun. Wow. Well, already they track trucks. A lot of trucks have GPS info that's constantly transmitted back to the home office, and so you're saying the next -
+Riding along.
+
+[02:17:39] Charles Shults III:  
+That's right, shotgun.
+
+[02:17:40] Art Bell:  
+Wow. Well, already they track trucks. A lot of trucks have GPS info that's constantly transmitted back to the home office, and so you're saying the next -
 
 [02:17:54] Charles Shults III:  
 Basis of the system is there.

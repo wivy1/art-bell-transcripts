@@ -1132,13 +1132,25 @@ Well, often enough, viruses don't do that. They make an accommodation with their
 It propagates, and the point of all life is to make more copies of itself. All right. Here is a. I'm near Las Vegas, not far from Las Vegas, so this is a touchy question by fax for me, but here it is anyway. Question for Richard: A quarantine may be effective in most towns. What, though, would be the effect of a biological event on a place like Las Vegas, where you'd have potentially thousands, tens of thousands of visitors who have already been exposed, and then promptly carry this biological event to thousands of different places all over the U.S. and the world before being discovered?
 
 [02:05:52] Richard Preston:  
-Well, this is a pretty bad scenario here. The problem nowadays is that people travel a lot, and they travel on airlines.
+Well, this is a pretty bad scenario here. The problem nowadays is that people travel a lot.
 
-[02:06:04] Art Bell:  
-They can spread something very rapidly through airborne routes. I mean airline routes, so that a clever terrorist or an insidious terrorist would probably get a bigger effect if he did the release in an airport, not necessarily in a city like Las Vegas, but in an airport patient hub.
+[02:06:01] Art Bell:  
+Mm.
+
+[02:06:02] Richard Preston:  
+And they travel on airlines. They can spread something very rapidly through airborne routes. I mean airline routes, so that a clever terrorist or an insidious terrorist would probably get a bigger effect if he did the release in an airport, not necessarily in a city like Las Vegas, but-
+
+[02:06:25] Art Bell:  
+In an airport.
 
 [02:06:26] Richard Preston:  
-Sure, sure. Yeah, and I deal with that issue in the Cobra.
+Transportation hub.
+
+[02:06:27] Art Bell:  
+Sure, sure. Now-
+
+[02:06:28] Richard Preston:  
+And that was the- Yeah, and I deal with that issue in The Cobra Event.
 
 [02:06:32] Art Bell:  
 Oh, you do. That was also the scenario in Twelve Monkeys. What did you think of that movie?
@@ -1147,7 +1159,13 @@ Oh, you do. That was also the scenario in Twelve Monkeys. What did you think of 
 You know, I didn't see it, but I heard great things about it. I heard it was excellent.
 
 [02:06:44] Art Bell:  
-I do a lot of it. Oh yes, yes, and it was excellent. And you definitely should go out and rent it and see it.
+I do a lot of-
+
+[02:06:45] Richard Preston:  
+Did you see it?
+
+[02:06:45] Art Bell:  
+Oh yes, yes, and it was excellent. And you definitely should go out and rent it and see it.
 
 [02:06:50] Richard Preston:  
 I will.
@@ -1351,10 +1369,16 @@ Good morning, my guest is Richard Preston, and we're going into the stretch run.
 Yeah.
 
 [02:24:19] Art Bell:  
-You know, I've been signing books for zillions of books for people, and I rarely ask, but I would give my some sort of write appendage to have an autographed copy of The Cobra Event.
+You know, I've been signing books for zillions of books for people, and I rarely ask, but I would give my some sort of right appendage to have an autographed copy of The Cobra Event.
 
 [02:24:33] Richard Preston:  
-You've got one, Art. Really? Tell you what you can do is you can send me email. Anybody can send me email.
+You've got one, Art.
+
+[02:24:34] Art Bell:  
+Really?
+
+[02:24:35] Richard Preston:  
+Tell you what you can do is you can send me email. Anybody can send me email.
 
 [02:24:38] Art Bell:  
 Yeah. Right. What is your email address?
@@ -1486,13 +1510,13 @@ Tampa, Florida.
 Okay.
 
 [02:30:29] Caller 10:  
-But I have to listen to you through the blowtorch there out of
+But I have to listen to you through the blowtorch there out of Charlotte.
 
 [02:30:33] Art Bell:  
-Charlotte. Charlotte. All right. Yeah.
+Charlotte. All right.
 
 [02:30:34] Caller 10:  
-They blow in here. Yeah. You know, several years ago, Art. You know, you've probably seen the movie Bloodsport. The subject of that movie was a fellow by the name of Frank Dux, and he's a real walking, talking, living being. He was William Casey's right-hand man, and in his book, The Secret Man, which was supposed to be true to life, he talks about you know his exploits of kind of tracing the Russian mafia, going through the Soviet Union looking for a super secret strain of anthrax.
+Yeah. They blow in here. Yeah. You know, several years ago, Art. You know, you've probably seen the movie Bloodsport. The subject of that movie was a fellow by the name of Frank Dux, and he's a real walking, talking, living being. He was William Casey's right-hand man, and in his book, The Secret Man, which was supposed to be true to life, he talks about you know his exploits of kind of tracing the Russian mafia, going through the Soviet Union looking for a super secret strain of anthrax.
 
 [02:31:11] Richard Preston:  
 Ah,

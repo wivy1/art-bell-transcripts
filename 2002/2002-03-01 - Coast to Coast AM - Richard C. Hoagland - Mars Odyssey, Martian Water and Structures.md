@@ -2084,7 +2084,7 @@ Yeah, but I mean, what do they do? Go home and watch Men in Black and then decid
 No, they listen to you.
 
 [02:15:01] Art Bell:  
-Or listen to me. Yeah, that's right. West of the Rockies, you're on the air with Richard C. Hoagland and Art Bell. Hello.
+Or listen to me. Yeah, that's right. Ah, God. West of the Rockies, you're on the air with Richard C. Hoagland and Art Bell. Hello.
 
 [02:15:09] Caller 4 (Ian):  
 Hi, it's me.
@@ -3065,10 +3065,16 @@ So it was just a gigantic flash of light, like
 It was. It was. It was. It was like a camera flash. It seemed like it was just a pulse.
 
 [03:18:46] Art Bell:  
-Well, Canada right now is in the middle of-
+Well, Canada right now is in the middle of something big.
 
 [03:18:49] Caller 20 (Joe):  
-I'm very aware of that. Yeah. Yeah. But this, I we both can't figure it out. We don't know what it is. It might not have anything to do with that. We thought maybe somebody across the street has something, but it's not like a flashlight. It was like a pulse, and it was about, I'd say about 6 or 7 feet outside the window.
+I'm very aware of that. Yeah.
+
+[03:18:50] Art Bell:  
+Yeah. Yeah.
+
+[03:18:51] Caller 20 (Joe):  
+But this, I we both can't figure it out. We don't know what it is. It might not have anything to do with that. We thought maybe somebody across the street has something, but it's not like a flashlight. It was like a pulse, and it was about, I'd say about 6 or 7 feet outside the window.
 
 [03:19:09] Art Bell:  
 So what? You would like to know if others have seen this?
@@ -3136,11 +3142,17 @@ Yes.
 [03:20:54] Caller 21:  
 Conversations with God.
 
-[03:20:55] Art Bell:  
-Yes. Yes.
+[03:20:54] Art Bell:  
+With God. Yes.
+
+[03:20:55] Caller 21:  
+Yes.
+
+[03:20:56] Art Bell:  
+Yes.
 
 [03:20:56] Caller 21:  
-Yes. You ever thought of having him on your show?
+You ever thought of having him on your show?
 
 [03:20:58] Art Bell:  
 I've had him on.
@@ -3431,7 +3443,13 @@ Like a snake shedding his skin. That's pretty incredible, sir.
 Yeah, it is, but it worked.
 
 [03:42:00] Art Bell:  
-Well, I appreciate the hint. Thank you. Uh huh. Take care. Consult your doctors before anything like that. Feet turned gray, huh? But the rash had been all fell off, and there underneath was all the new baby pink skin. This rash is weird. Really, really weird. First-time caller line. You're on the air. Hello.
+Well, I appreciate the hint.
+
+[03:42:03] Caller 25:  
+Thank you.
+
+[03:42:03] Art Bell:  
+Uh huh. Take care. Consult your doctors before doing anything like that. Feet turned gray, huh? But the rash had been all fell off, and there underneath was all the new baby pink skin. This rash is weird. Really, really weird. First-time caller line. You're on the air. Hello.
 
 [03:42:25] Caller 26:  
 Hello.

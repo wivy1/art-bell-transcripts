@@ -2987,7 +2987,7 @@ But it would be the communication would be so far out of our frame of reference 
 That's right. But what would happen if what we're actually witnessing is the rephysicalization of previously quote deceased individuals? So they're not quote traveling across in spaceships.
 
 [03:29:04] Art Bell:  
-Oh my!
+Oh my! All right.
 
 [03:29:06] Gary E. Schwartz:  
 You know.

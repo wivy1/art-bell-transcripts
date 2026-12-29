@@ -1556,7 +1556,7 @@ Well, yeah. Remote viewing, of course, is-
 Is it real?
 
 [01:15:03] Bruce Goldberg:  
-Remote viewing is an out of body experience, and that
+Remote viewing is an out of body experience, and that is real.
 
 [01:15:04] Art Bell:  
 Is an out of body, and it is real.

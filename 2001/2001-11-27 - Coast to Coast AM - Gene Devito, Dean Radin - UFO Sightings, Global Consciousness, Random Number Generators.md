@@ -647,7 +647,13 @@ Because he's a proponent and a very much believer of Zecharia Sitchin's works th
 And so then his position on cloning would be what in favor of it?
 
 [00:35:45] Caller 6:  
-I would, yeah, because he believes it. He believes everything that Zecharia Sitchin wrote, and because he is a Catholic priest, a Roman Catholic priest, you've had him on before. Yes. I think it would be great to hear what his opinion would be on this, anyway.
+I would, yeah, because he believes it. He believes everything that Zecharia Sitchin wrote, and because he is a Catholic priest, a Roman Catholic priest, you've had him on before.
+
+[00:35:55] Art Bell:  
+Yes.
+
+[00:35:56] Caller 6:  
+I think it would be great to hear what his opinion would be on this, anyway.
 
 [00:35:59] Art Bell:  
 Well, you would imagine that a Roman Catholic priest would be against the idea.
@@ -1175,7 +1181,19 @@ So it is a random walk. Right. And in fact, if you look at in any detail, I've j
 Yes.
 
 [01:18:00] Dean Radin:  
-And they are behaving exactly the way that you would expect them to. And you only begin to see that September 11th turned out to be a strange day, when you start focusing in on that day as compared to all the others. But taken as a whole, across the year, you find that these eggs are behaving very nicely, which must be the case, otherwise they'd be useless as detectors. So, the thing which is interesting about September 11th, and the reason why I mentioned this metaphor of buoys in an ocean, is because if it is true that you imagine, for example, there was a gigantic event which is like an underground or underwater earthquake, and one of the effects that occurs is that the seafloor drops and it creates a tsunami wave, a single wave which could be thousands of feet high and zips across the ocean. Well, if we were watching our eggs and we suddenly noticed that all of them behaved more or less the same, like they went kerchunk at one time, and we were we didn't know that there was a tsunami. We would say, Wow, that's a strange anomaly. I don't know what happened, but something happened in the network. So at one level, that's what we see in these in the global consciousness eggs. Something went kerchunk and it did go kerchunk
+And they are behaving exactly the way that you would expect them to. And you only begin to see that September 11th turned out to be a strange day, when you start focusing in on that day as compared to all the others. But taken as a whole, across the year, you find that these eggs are behaving very nicely, which must be the case, otherwise they'd be useless as detectors. So, the thing which is interesting about September 11th, and the reason why I mentioned this metaphor of buoys in an ocean, is because if it is true that you imagine, for example, there was a gigantic event which is like an underground or underwater earthquake, and one of the effects that occurs is that the seafloor drops and it creates a tsunami wave, a single wave which could be thousands of feet high and zips across the ocean. Well, if we were watching our eggs and we suddenly noticed that all of them behaved more or less the same, like they went kerchunk
+
+[01:18:57] Art Bell:  
+Right.
+
+[01:18:57] Dean Radin:  
+At one time.
+
+[01:18:58] Art Bell:  
+Right.
+
+[01:18:59] Dean Radin:  
+And we didn't know that there was a tsunami. We would say, Wow, that's a strange anomaly. I don't know what happened, but something happened in the network. So at one level, that's what we see in these in the global consciousness eggs. Something went kerchunk and it did go kerchunk
 
 [01:19:16] Art Bell:  
 Simultaneously?
@@ -1709,7 +1727,13 @@ Yes.
 And what could the, for example, the Soviets back then? What could the Soviets do to prevent remote viewing from being successful with regard to their military assets, if they knew it was being done, what could they do?
 
 [02:01:36] Dean Radin:  
-Oh well, there are a number of ways of disguising and camouflaging targets of interest. But the point here is, what is the effect of millions of people, some of whom may not like the idea, some of whom will be deeply interested in it? What is the effect of all of that attention on the instrument itself? What's called remote viewing as intelligence instrument. Yes. The effect is, you take a stick of butter and you put it all over your telescope, because see, we're dealing here even with remote viewing, we're dealing with something which is metaphorically like the eye looking at itself in the mirror. We're dealing with something which is mind and matter connected in some way, which has a recursive element, looking at itself, and so the more churn that you put into that, the more attention into that system, the less affected it becomes, or at least noisier, the system becomes. We think.
+Oh well, there are a number of ways of disguising and camouflaging targets of interest. But the point here is, what is the effect of millions of people, some of whom may not like the idea, some of whom will be deeply interested in it? What is the effect of all of that attention on the instrument itself? Let's call remote viewing an intelligence instrument.
+
+[02:01:59] Art Bell:  
+Yes.
+
+[02:02:00] Dean Radin:  
+The effect is, you take a stick of butter and you put it all over your telescope, because see, we're dealing here even with remote viewing, we're dealing with something which is metaphorically like the eye looking at itself in the mirror. We're dealing with something which is mind and matter connected in some way, which has a recursive element, looking at itself, and so the more churn that you put into that, the more attention into that system, the less affected it becomes, or at least noisier, the system becomes. We think.
 
 [02:02:32] Art Bell:  
 All right. This is speculation. All right, doctor, you good for one more hour?

@@ -1415,7 +1415,7 @@ Boston could be Boston. I don't know what it was, but I know of no B mint mark o
 Okay.
 
 [01:15:07] Mel Waters:  
-He looks at this thing. He's just flabbergasted.
+He looks at this thing. He's just flabbergasted. He says-
 
 [01:15:10] Art Bell:  
 But what I don't understand is how all this relates.

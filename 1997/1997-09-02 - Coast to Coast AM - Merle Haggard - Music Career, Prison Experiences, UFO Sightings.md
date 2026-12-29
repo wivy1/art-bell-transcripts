@@ -665,10 +665,10 @@ These are non-deniable conditions that have been recorded that we seem to just k
 Well, I again, if you had to guess, do you guess which it might be?
 
 [01:03:47] Merle Haggard:  
-I think, as just a wild guess, I think they're from our solar system. I think that could be one of those Europa.
+I think, as just a wild guess, I think they're from our solar system. I think that could be one of those- that Europa?
 
 [01:04:05] Art Bell:  
-Europa, yon. They say there could be life on Europa.
+Europa, the- yeah. They say there could be life on Europa.
 
 [01:04:08] Merle Haggard:  
 Or else there's some sort of a way to pass through time, and they're from another time zone, and or else they're are they're spiritual creatures. They're something to do with the their watchers.
@@ -1403,10 +1403,16 @@ Well, have her get you the correct laxative to go along with this recipe. And it
 So then, it's not like speed. It's not like coffee or speed or something like that.
 
 [02:04:38] Merle Haggard:  
-Oh, no. No, it's- In fact, it's in some ways the very opposite of that. It's strength and composure and control of meditation,
+Oh, no. No, it's- In fact, it's in some ways the very opposite of that. It's strength and composure and control of meditation.
 
 [02:04:53] Art Bell:  
-Clarity. Yeah, and that's really intriguing.
+Clarity.
+
+[02:04:54] Merle Haggard:  
+Yeah. And-
+
+[02:04:56] Art Bell:  
+That's really intriguing.
 
 [02:04:58] Merle Haggard:  
 It's really true. I think next time you talk to Will and talk to him about it, he's very good at describing the effects for him, and it's very good for you. I mean, it has all kinds of repercussions that are in favor of it.
@@ -1604,10 +1610,10 @@ Yeah, it was when the century is all done and it's all boxed up, and we look bac
 It may be.
 
 [02:20:31] Merle Haggard:  
-It's just I've never seen such an outpouring of sameness in the area of for one human being. There's no negativity at all,
+It's just I've never seen such an outpouring of sameness in the area of for one human being. There's no negativity at all. And-
 
 [02:20:48] Art Bell:  
-And it's an interesting phenomenon. Maybe it's a good thing.
+It's an interesting phenomenon. Maybe it's a good thing.
 
 [02:20:52] Merle Haggard:  
 Yeah, it's the best thing I've seen out of the people we call ourselves in a long time. I'm glad to see that we can we still have emotion as a society.

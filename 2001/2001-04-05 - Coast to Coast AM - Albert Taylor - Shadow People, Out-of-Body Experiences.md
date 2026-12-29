@@ -870,7 +870,13 @@ Don't try to relax.
 Don't fight it.
 
 [00:57:49] Albert Taylor:  
-Right. Try to relax. Try to just breathe normally. And the more and more you relax, the more and more you feel as if you're slipping away. That's right. Well, that's a good thing.
+Right. Try to relax. Try to just breathe normally. And the more and more you relax, the more and more you feel as if you're slipping away.
+
+[00:57:58] Art Bell:  
+That's right.
+
+[00:57:58] Albert Taylor:  
+Well, that's a good thing.
 
 [00:58:00] Art Bell:  
 That's right.
@@ -1734,7 +1740,7 @@ And do you have encounters?
 I know the beings that you're talking about. I've never heard them called the shadow people before.
 
 [01:41:01] Albert Taylor:  
-And see, that's just you know that's maybe another terminology for the same thing. I know this is when I've come out a lot. There are the same kind of there's maybe one being there or maybe a few, but it's always the same beings or same type of beings, and sometimes that may be a deceased person that I may not know. But if you look at it, then I would think if there's shadow people with something different from these, then I should be able to. Since I'm at a heightened sense of awareness, way beyond the five senses, I can pick up what the five senses can and more. I should be able to see maybe this other group of individuals, standalone individuals, who we label shadow people. But I don't. I see these other beings all the time. So I'm thinking maybe because we, I really believe that we as the human species are evolving, and maybe some of these talents of the soul are slowly waking up, and some of those are allowing us to see these shadow images. And who knows? After a period of time, over the next few years, a hundred years, maybe we will be able to actually see ghosts or deceased persons walking around. We will be at that level of awareness. I don't know, but I believe.
+And see, that's just you know that's maybe another terminology for the same thing. I know this is when I've come out a lot. There are the same kind of there's maybe one being there or maybe a few, but it's always the same beings or same type of beings, and sometimes that may be a deceased person that I may not know. But if you look at it, then I would think if there's shadow people with something different from these, then I should be able to. Since I'm at a heightened sense of awareness, way beyond the five senses, I can pick up what the five senses can and more. I should be able to see maybe this other group of individuals, standalone individuals, who we label shadow people. But I don't. I see these other beings all the time. So I'm thinking maybe because we, I really believe that we as the human species are evolving, and maybe some of these talents of the soul are slowly waking up, and some of those are allowing us to see these shadow images. And who knows? After a period of time, over the next few years, a hundred years, maybe we will be able to actually see ghosts or deceased persons walking around. We will be at that level of awareness. I don't know, but I believe so.
 
 [01:42:09] Caller 7 (Pamela):  
 I agree. I agree. I see those things. I see. I see people who have passed all the time, or are passing, or about to pass.
@@ -2262,7 +2268,13 @@ Oh no, no, no! Actually, I had-I've been doing the astral travel thing for like 
 Mmm.
 
 [02:05:07] Caller 13 (Kelly):  
-And so since this time, we naturally have gotten a lot closer. Needless to say, but the thing that I'm finding interesting is that I'm seeing like that there are like a lot of parallels with the astro stuff and like the daily stuff, even the things that you maybe don't tell people or that you want to acknowledge. Sure. And so, you know, I just kind of wanted to like mention that and find out if you know if the doctor thinks that that's kind of like a normal experience, like if he's heard of that happening with other people, you know, in relationships or in new relationships, or if that's kind of like an off-the-wall thing or what he thinks of that.
+And so since this time, we naturally have gotten a lot closer. Needless to say, but the thing that I'm finding interesting is that I'm seeing like that there are like a lot of parallels with the astro stuff and like the daily stuff, even the things that you maybe don't tell people or that you want to acknowledge.
+
+[02:05:25] Art Bell:  
+Sure.
+
+[02:05:26] Caller 13 (Kelly):  
+And so, you know, I just kind of wanted to like mention that and find out if you know if the doctor thinks that that's kind of like a normal experience, like if he's heard of that happening with other people, you know, in relationships or in new relationships, or if that's kind of like an off-the-wall thing or what he thinks of that.
 
 [02:05:44] Albert Taylor:  
 Well, I- the bonding, the desire to bond with the- another person's energy and something like that. I think that is a very natural thing. It just what I was saying is that the basic astral sex thing where it's a stranger or a pile of people like in Robert Monroe's book is a novice thing, but there's always going to be that drive to bond with another person. Now the thing that I'm really saying here is that in the physical it's for procreation. Now in the non-physical, what is going on there? I think is very deeply spiritual, and I think it's just a prelude to wanting to bond with something even greater than just another person who is a soul. I think there's a thirst going on there that moves us through these different stages.
@@ -2367,7 +2379,13 @@ I've got something to report to you, Art, that's of great concern.
 Yes.
 
 [02:09:53] Caller 14 (Christopher):  
-Okay. The other night, a couple nights ago, you had the guests on talking about the air traffic controller and the, you know, talking about the trails. Yes. Okay. Well, in the middle of this show, the local radio station here, somebody pulled the plug. They didn't just pull the plug. They couldn't actually pull the plug on your show. What they did was they ran commercials on top of key segments of the show. And if it happened once, you'd say, "Oh, it was an accident. Programmer hit the wrong switch or something." But these are repeated several times throughout the show, right at peak points, and for prolonged periods, I recorded it actually, and I'm going to send you a copy for your own reference.
+Okay. The other night, a couple nights ago, you had the guests on talking about the air traffic controller and the, you know, talking about the trails.
+
+[02:10:05] Art Bell:  
+Trails, yes, right.
+
+[02:10:05] Caller 14 (Christopher):  
+Okay. Well, in the middle of this show, the local radio station here, somebody pulled the plug. They didn't just pull the plug. They couldn't actually pull the plug on your show. What they did was they ran commercials on top of key segments of the show. And if it happened once, you'd say, "Oh, it was an accident. Programmer hit the wrong switch or something." But these are repeated several times throughout the show, right at peak points, and for prolonged periods, I recorded it actually, and I'm going to send you a copy for your own reference.
 
 [02:10:36] Art Bell:  
 Obviously, a chemtrail executive,
@@ -2666,7 +2684,13 @@ Hi. I have two real quick questions. The first one is, you know, we see people i
 Well, I can say this: if I did have an encounter with someone who had a body that was failing or suffering from Alzheimer's or something like that, the physical abnormalities wouldn't transcend to their astral body, so they wouldn't be they wouldn't suffer from Alzheimer's or be handicapped in that sense. So I may and may have, I may have and may not have. Okay, but you wouldn't be able to tell by the astral form.
 
 [02:27:55] Caller 18:  
-I thought maybe they were working some sort of thing out up there or something because it's just very confusing to us here below. You see them and you just you wonder what the purpose of that is. Absolutely. Yeah.
+I thought maybe they were working some sort of thing out up there or something because it's just very confusing to us here below. You see them and you just-
+
+[02:28:02] Albert Taylor:  
+You wonder what the purpose of that is?
+
+[02:28:04] Caller 18:  
+Yeah, absolutely. Yeah.
 
 [02:28:05] Albert Taylor:  
 Now, well, sometimes now think about this, and I'm not saying this is absolute, but just think about the impact that that person is having on you. Sometimes a person, a soul, can sacrifice their own well-being if you look at it that way to help influence the spiritual evolution of another, and that's an admirable thing to do.
@@ -2903,7 +2927,31 @@ Well, according to Greek mythology, that's the realm of the Lord Hades. So I don
 I had contact with her, so I'm kind of wondering if that's who my cat sees when I'm sitting there having a few highballs at night, and I look up and she's looking at something. It kind of spooks you out.
 
 [02:39:32] Art Bell:  
-It does, doesn't it? All right, caller, thank you very much. Albert, we're woefully short on time now, so let's see. Soul Traveler available now. It's really the 101 on astral travel, out-of-body travel. It's- you can get it by calling 877-728-2736. In fact, you can get an autographed copy. You can get videotapes and you can get audiotapes. Yeah. All at that number. Yes. Or obviously, you can go to your website and order through there. You can go to Hum. Probably get it there. We've got a link, I think, to Amazon from our website. Yes. So, just go to my website, tonight's guest info, and Albert Taylor, and then over you go and you get it. And before you know it, you'll be flying. Albert, as always, what a blast!
+It does, doesn't it? All right, caller, thank you very much. Albert, we're woefully short on time now, so let's see. Soul Traveler available now. It's really the 101 on astral travel, out-of-body travel. It's- you can get it by calling 877-728-2736. In fact, you can get an autographed copy. You can get videotapes and you can get audiotapes.
+
+[02:39:56] Albert Taylor:  
+Yeah.
+
+[02:39:56] Art Bell:  
+All at that number.
+
+[02:39:57] Albert Taylor:  
+Yes.
+
+[02:39:58] Art Bell:  
+Or obviously, you can go to your website
+
+[02:40:00] Albert Taylor:  
+Mm-hmm.
+
+[02:40:01] Art Bell:  
+And order through there. You can go to Hum. Probably get it there. We've got a link, I think, to Amazon from our website.
+
+[02:40:06] Albert Taylor:  
+Yes, you do.
+
+[02:40:07] Art Bell:  
+Yes. So, just go to my website, tonight's guest info, and Albert Taylor, and then over you go and you get it. And before you know it, you'll be flying. Albert, as always, what a blast!
 
 [02:40:16] Albert Taylor:  
 It's been great, Art.

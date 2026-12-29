@@ -222,7 +222,25 @@ By then the peak interest had waned. There's so many things wrong with our count
 Absolutely, I couldn't agree with you more, and that's when I, you know, I started to get out of my box when I was on the faculty. It was interesting, your introduction. You said facilities at Cornell, Princeton. I was actually in the faculty. I was a professor in each of those universities. But when I was at Princeton in 1979, I myself had a remote viewing experience. Oh, you heard the interview with Ingo Swann. It was most interesting, and it
 
 [00:18:01] Dr. Brian O'Leary:  
-Just totally violated my paradigm at that time. Well, let's look. Where I was in the physics department of Princeton being a proper mainstream materialistic physicist.
+Just totally violated my paradigm at that time.
+
+[00:18:03] Art Bell:  
+Well, let's look-
+
+[00:18:04] Dr. Brian O'Leary:  
+Here I was in the physics department of Princeton
+
+[00:18:06] Art Bell:  
+Yes.
+
+[00:18:06] Dr. Brian O'Leary:  
+Being a proper mainstream materialistic
+
+[00:18:08] Art Bell:  
+Yes.
+
+[00:18:09] Dr. Brian O'Leary:  
+Physicist.
 
 [00:18:09] Art Bell:  
 Yes. Well, why don't you tell us about it? Are you willing to tell us about that, Doctor?
@@ -834,7 +852,13 @@ Yes, good evening, Art. This is Rick from Springfield, Illinois, and I have to a
 Thank you.
 
 [01:17:17] Caller 6 (Rick):  
-You've been talking about a paradigm shift, and I think that Richard C. Hoagland is working on an incredible paradigm shift. He's trying to get a privately planned mission to go to the moon, unmanned mission to the moon. Right. And if his theories are about the objects on the moon were to be, you know, in people's living rooms on pay-per-view, that would create a paradigm shift. And I was just wondering what your thoughts are on that.
+You've been talking about a paradigm shift, and I think that Richard C. Hoagland is working on an incredible paradigm shift. He's trying to get a privately planned mission to go to the moon, unmanned mission to the moon.
+
+[01:17:29] Art Bell:  
+Right.
+
+[01:17:30] Caller 6 (Rick):  
+And if his theories are about the objects on the moon were to be, you know, in people's living rooms on pay-per-view, that would create a paradigm shift. And I was just wondering what your thoughts are on that.
 
 [01:17:44] Art Bell:  
 All right, Doctor?

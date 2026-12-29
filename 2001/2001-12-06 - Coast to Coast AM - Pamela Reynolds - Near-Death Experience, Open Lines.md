@@ -170,10 +170,10 @@ Yeah.
 Definitely bad.
 
 [00:17:43] Caller 4 (Edson):  
-Definitely bad, and I haven't.
+Definitely bad, and I haven't, you know, I -
 
 [00:17:47] Art Bell:  
-You know, I mean, did the black stuff fall to ground?
+I mean, did the black stuff fall to ground?
 
 [00:17:51] Caller 4 (Edson):  
 Sure, looked like it. Yeah, on the mountain top.
@@ -1748,7 +1748,13 @@ Yeah, dead.
 Yes.
 
 [01:18:07] Art Bell:  
-I mean, you knew you were dead. You were conscious of your situation. Now we talk a lot about
+I mean, you knew you were dead.
+
+[01:18:09] Pamela Reynolds:  
+Yes, I did.
+
+[01:18:09] Art Bell:  
+You were conscious of your situation. Now we talk a lot about
 
 [01:18:12] Pamela Reynolds:  
 Absolutely, and could have cared less.

@@ -1194,7 +1194,7 @@ Yeah.
 And she's wondering.
 
 [02:08:09] Stan Deyo:  
-No, but. Go on.
+I didn't hear that, no, but go on.
 
 [02:08:10] Art Bell:  
 She's wondering whether it's related to some sort of biological warfare program, or possibly the Gulf War syndrome, or something like that.

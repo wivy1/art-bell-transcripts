@@ -1121,19 +1121,19 @@ Have they -
 The risk for going to Hubble is much less.
 
 [01:22:50] Art Bell:  
-Robert, have they actually said that, that the reason they don't want to fix Hubble is because they're afraid?
+Robert, have they actually said that, that the reason they don't want to-
+
+[01:22:54] Robert Zimmerman:  
+No.
+
+[01:22:54] Art Bell:  
+Fix Hubble is because they're afraid?
 
 [01:22:56] Robert Zimmerman:  
-Yes. No, they say it's safety, though.
+Yes. No, they say it's safety, though. They say it's safe-
 
 [01:22:58] Art Bell:  
-Is it yes or no?
-
-[01:22:58] Robert Zimmerman:  
-Yes.
-
-[01:22:59] Art Bell:  
-It's a yes?
+Is it yes or no? Yes. It's a yes?
 
 [01:23:01] Robert Zimmerman:  
 Yes, they have said it is safety. Yes, that they don't want to go. It's not safe.
@@ -2174,10 +2174,13 @@ WNTJ, and a fellow ham operator at that.
 All right.
 
 [02:43:57] Caller 23 (Walt):  
-Awesome show.
+Awesome show. Awesome show.
 
-[02:43:57] Art Bell:  
-Me as well. Yes, sir.
+[02:43:57] Robert Zimmerman:  
+That would include me as well.
+
+[02:43:58] Art Bell:  
+Yes, sir.
 
 [02:43:59] Caller 23 (Walt):  
 Yeah. All right, Mr. Zimmerman. Question for you: What do you think of the significance of a rover mission like we sent to Mars to send one to Titan? What do you think we'd find? You think it'd be worth it?

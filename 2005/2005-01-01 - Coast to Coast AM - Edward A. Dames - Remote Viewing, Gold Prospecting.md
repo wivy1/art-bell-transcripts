@@ -2101,7 +2101,7 @@ Right. Concurrently with the event. Yeah.
 And when your people have sketched people in that situation, they actually also sketch these lights?
 
 [02:23:02] Edward A. Dames:  
-Oh, yep, many times.
+Oh, yep, many times, many times.
 
 [02:23:06] Art Bell:  
 West of the Rockies, you're on the air with Major Ed Dames. Hello. Hello. Apparently not. First-time caller line, you're on the air with Major Ed Dames. Good morning. Turn your radio off, please, dear.

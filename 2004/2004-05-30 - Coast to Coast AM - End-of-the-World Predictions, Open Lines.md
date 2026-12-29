@@ -1867,7 +1867,7 @@ Not exact. Well, not exactly. Well, sort of. Somebody hurt.
 Yes, it is. Yes, it is the same thing. You are laughing at their hurt, and you can't help yourself.
 
 [01:34:03] Caller 25 (Mark):  
-Well, it's not. Well, not quite like that. But there's a sort of a thing. You know, it's like, for instance, give you an example. You see, you hear these trials and like these celebrities that are being on trial. You know, there's a certain sense-
+Well, it's not. Well, not quite like that. But there's a sort of a thing. You know, it's like, for instance, give you an example. You see, you hear these trials and like these celebrities that are being on trial. You know, there's a certain satisfaction-
 
 [01:34:14] Art Bell:  
 Same thing.

@@ -163,7 +163,13 @@ Just you know, that's why I immediately recognized even with the rapid delivery 
 All right. I know I'm getting way ahead of myself, but the next question for you is, if you recognize it as a language, can you then give meaning to what we're going to hear?
 
 [00:20:34] Scott Nelson:  
-No, not yet. Not in a translation. It's that we're way, way ahead of ourselves.
+No. Not-
+
+[00:20:36] Art Bell:  
+Not yet.
+
+[00:20:38] Scott Nelson:  
+Not in a translation. It's that we're way, way ahead of ourselves.
 
 [00:20:45] Art Bell:  
 I would imagine. Okay. Given, Scott, more examples, or even many, many, many examples of sounds.

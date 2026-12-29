@@ -569,7 +569,19 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. 
 That would be us, pretty baby. How you doing? All right, coming up in a moment. A very good old friend of mine, Whitley and I, man, we've come a long way. We really have. Whitley Strieber is the best-selling author of The Wolfen and The Hunger, both of which were made into successful films. His later books, the New York Times bestsellers, Communion: True Story, Transformation: The Breakthrough, and Breakthrough: The Next Step, details his personal encounters with his extraterrestrial intelligence type friends. He's going to talk a lot about the early years tonight because of something he's found. He also examined the famous Roswell incident in his science fiction novel *Majestic*. Now he co-authored one of my favorite books of all times. It's not even mentioned here. Called *Warday*. I don't know if you've never read *Warday*. That's one you're going to want to put on your list. God, that was a well, such a well-done book. Whitley and I have been through much together. In a moment, once again, Whitley Strieber, right here.
 
 [00:45:36] Art Bell:  
-You know, I thought about it, and there really is Whitley. We have been through so much together, so many years. The good times, the really bad times. There've been some of those. Some you don't know about. Hale-Bopp. Oh gosh, we've been through a lot together. We sure have. Yeah. When you actually think back over the years, Whit, it's been a lot, hasn't it?
+You know, I thought about it, and there really is Whitley. We have been through so much together, so many years. The good times, the really bad times. There've been some of those. Some you don't know about. Hale-Bopp. Oh gosh, we've been through a lot together.
+
+[00:45:50] Whitley Strieber:  
+We sure have, Art.
+
+[00:45:51] Art Bell:  
+Yeah. When you actually think back over the years, Whit, it's been-
+
+[00:45:54] Whitley Strieber:  
+Yeah.
+
+[00:45:54] Art Bell:  
+It's been a lot, hasn't it?
 
 [00:45:56] Whitley Strieber:  
 It's been amazing. We have been doing this together for a while.
@@ -1088,7 +1100,13 @@ In July.
 In July.
 
 [01:14:55] Whitley Strieber:  
-Late July. Yeah. Late July. And it is Yeah, I think. I'm trying to think if I'm going to look on my site and see if the interview with her is still available.
+In late July, yeah.
+
+[01:14:56] Art Bell:  
+Late July.
+
+[01:14:57] Whitley Strieber:  
+And it is a- Yeah, I think. I'm trying to think if I'm going to look on my site and see if the interview with her is still available.
 
 [01:15:10] Art Bell:  
 Well-

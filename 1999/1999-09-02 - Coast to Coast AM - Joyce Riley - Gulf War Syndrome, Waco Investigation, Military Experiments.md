@@ -1479,7 +1479,13 @@ Yes, I am.
 Leishmaniasis, I understand, will turn your skin black.
 
 [02:30:29] Joyce Riley:  
-Yes. And it's endemic in the Persian Gulf, and the U.S. government Department of Defense says there are no living Gulf War veterans with it.
+Yes.
+
+[02:30:30] Caller 12:  
+Is it po-
+
+[02:30:30] Joyce Riley:  
+And it's endemic in the Persian Gulf, and the U.S. government Department of Defense says there are no living Gulf War veterans with it.
 
 [02:30:37] Caller 12:  
 They don't have any of those because they have drugs.

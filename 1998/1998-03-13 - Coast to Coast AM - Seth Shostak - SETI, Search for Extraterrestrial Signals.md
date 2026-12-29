@@ -1127,7 +1127,13 @@ Yeah, so you know, leaping 100,000 years into the future might be a good thing f
 I think that how have you ever been to Japan, Doctor?
 
 [01:23:17] Seth Shostak:  
-I have, yeah. Recently, last October, I think.
+I have, yeah.
+
+[01:23:18] Art Bell:  
+Recently?
+
+[01:23:19] Seth Shostak:  
+Last October, I think.
 
 [01:23:22] Art Bell:  
 There you are. All right, I was there about two years ago, and strange things are beginning to occur in the Japanese culture. I can tell you, looking around Tokyo is like looking around New York City or any other major world capital. I mean, it's as modern can be. In fact, per capita, they probably have more people walking and talking on cell phones than we do.

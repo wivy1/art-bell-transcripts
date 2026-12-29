@@ -89,10 +89,16 @@ All right. So if you know that you've got a group like that's going to say to yo
 Well, that's that. That certainly is a perhaps a speculative dream, but I don't think that that would ever be possible? It's you know this is a system of beliefs, and it has recruited successfully recruited thousands of young people who perhaps did had had no other future in store for themselves, and they see themselves as brave heroic warriors, and it gives meaning to them. And I just this is the sort of thing that terrorism does. It just it provides a reason for being for a lot of young and energetic people.
 
 [00:14:07] Art Bell:  
-I get that. Yeah, and
+I get that.
 
-[00:14:09] Richard S. Hahn:  
-Unfortunately, this is the sort of thing that you just can't stop. Not certainly not by wiping them off the face of the earth, because they'll go into hiding, and they'll reemerge somewhere else.
+[00:14:07] Richard S. Hahn:  
+And-
+
+[00:14:08] Art Bell:  
+Mm-hmm.
+
+[00:14:08] Richard S. Hahn:  
+Yeah, and unfortunately, this is the sort of thing that you just can't stop. Not certainly not by wiping them off the face of the earth, because they'll go into hiding, and they'll reemerge somewhere else.
 
 [00:14:22] Art Bell:  
 Well, if their sole drive in life is to kill and or bring upon Armageddon, I think we had to deliver it to them as best we can. And I don't know what other path would you see us follow?

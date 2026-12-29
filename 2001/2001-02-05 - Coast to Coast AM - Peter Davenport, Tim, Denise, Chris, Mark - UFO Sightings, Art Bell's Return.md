@@ -80,13 +80,10 @@ Yes.
 Extinguish thy radio for me, please.
 
 [00:36:25] Caller 2:  
-Okay.
+Okey-dokey.
 
-[00:36:26] Art Bell:  
-All righty.
-
-[00:36:28] Caller 2:  
-Done.
+[00:36:27] Caller 2:  
+All righty. Done.
 
 [00:36:29] Art Bell:  
 And where are you?

@@ -616,10 +616,10 @@ Why send?
 Why send people home? Were there really two guys programming stuff to one of the Mars spacecraft who had nothing to do with NASA?
 
 [00:51:40] Richard C. Hoagland:  
-See, what I would like is for the honest folks who are listening, and we know, Art, that the honest people in NASA who would not be caught dead appearing with me anywhere, do listen. I know
+See, what I would like is for the honest folks who are listening, and we know, Art, that the honest people in NASA who would not be caught dead appearing with me anywhere, do listen. I-
 
-[00:51:50] Art Bell:  
-They do. Yeah.
+[00:51:49] Art Bell:  
+I know they do. Yeah.
 
 [00:51:50] Richard C. Hoagland:  
 All right. What I need now is for the honest people to make a very important decision tonight. I love what NASA stands for-the real NASA, the NASA that you go to work every single morning and would pay them to let you work there and do what you do as the last best hope of mankind. What I need is for a few brave people to send Art, or send me, or send Mike Bara either email or fax information that will allow us to catch the guilty here to finally get enough evidence together for critical mass to take to a congressional investigation or take to some of the presidential candidates who right now.
@@ -1567,8 +1567,11 @@ Good morning, Art. Good morning, Richard. Hi, my name is Bill. I'm calling from 
 [01:57:11] Art Bell:  
 Hi, Bill.
 
-[01:57:11] Richard C. Hoagland:  
-Hi, hi, old stomping grounds.
+[01:57:11] Caller 3 (Bill):  
+Hi. Hi, Richard.
+
+[01:57:12] Richard C. Hoagland:  
+My old stomping grounds.
 
 [01:57:13] Caller 3 (Bill):  
 Yes, yes. I'm trying to get a job. I'm an amateur astronomer. I'm trying to get a job if I can where you used to work, by the way, at the Gengras Planetarium.

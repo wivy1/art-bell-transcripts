@@ -1996,7 +1996,13 @@ Okay, don't do that.
 Okay. The question I want to ask you: Is there a radio station in my area of Winnipeg, Manitoba, that carries the whole program instead of like St. Paul goes to 5:30 in the morning, and that's all. They don't go to six o'clock.
 
 [01:33:58] Art Bell:  
-You know, I really can't answer that offhand. Winnipeg, Manitoba. I just- I can't answer that right now. Okay. I think there may be something up there, but I'm not sure what.
+You know, I really can't answer that offhand. Winnipeg, Manitoba. I just- I can't answer that right now.
+
+[01:34:08] Caller 30 (Val):  
+Okay.
+
+[01:34:08] Art Bell:  
+I think there may be something up there, but I'm not sure what.
 
 [01:34:16] Caller 30 (Val):  
 Okay, because like I'd just like to hear the whole program. Like I hear it on Friday night, Saturday morning, the whole program. But I'm wondering now. I could make a prediction, but I know we have passed the prediction date, but I hope and predict that in March, between March and June, you'll have a shortwave station that I can hear the whole program on. Anyways,
@@ -2008,7 +2014,13 @@ I wouldn't. I wouldn't bet on that.
 No?
 
 [01:34:43] Art Bell:  
-And there are a number of reasons for that. We were moving toward the idea of going on shortwave, but frankly, technology has moved on, sir. And to get coverage in foreign lands, there are better ways to go about it. Okay. And we're moving toward that direction.
+And there are a number of reasons for that. We were moving toward the idea of going on shortwave, but frankly, technology has moved on, sir. And to get coverage in foreign lands, there are better ways to go about it.
+
+[01:34:57] Caller 30 (Val):  
+Okay.
+
+[01:34:57] Art Bell:  
+And we're moving toward that direction.
 
 [01:35:00] Caller 30 (Val):  
 Yes.
@@ -2878,7 +2890,7 @@ No, no.
 All right. We really do have county officials that. In fact, there was a picture in the newspaper. West of the Rockies, you're on the air. Hello.
 
 [01:55:02] Caller 39 (Tim):  
-We're having fun now, aren't we?
+We're having fun now, huh, Art?
 
 [01:55:04] Art Bell:  
 I guess we are. Yeah.

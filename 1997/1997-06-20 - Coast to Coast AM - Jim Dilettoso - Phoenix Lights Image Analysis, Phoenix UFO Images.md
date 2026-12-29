@@ -773,10 +773,10 @@ All right, so you say you've already done.
 I've already done that
 
 [01:01:02] Art Bell:  
-With the same camera, and you can't see it. You claim on that one location.
+With the same camera, and you can't see it. You claim.
 
 [01:01:07] Caller 1 (Richard Motzer):  
-Now on the others, of course, you can. Mr. Christian's patio looks directly southwest, and that's how he shot it. And I shot also 35 millimeter as well as 30 camcorder footage again, so we can make that reference. That had to be done.
+On that one location. Now on the others, of course, you can. Mr. Christian's patio looks directly southwest, and that's how he shot it. And I shot also 35 millimeter as well as 30 camcorder footage again, so we can make that reference. That had to be done.
 
 [01:01:23] Art Bell:  
 All right, Jim, have you done the same thing?

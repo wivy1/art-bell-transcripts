@@ -952,7 +952,19 @@ So there is going to be a recording of this. So if they can, you might be able t
 All right. Well, if we get any more, we'll let you know also.
 
 [00:53:50] Jack Bushong (recording):  
-Okay. Yeah. Please do. Okay. Thank you.
+Okay, let me, uh, yeah, please do.
+
+[00:53:52] Jim (recording):  
+Okay.
+
+[00:53:52] Jack Bushong (recording):  
+Thanks a lot.
+
+[00:53:52] Jim (recording):  
+Thank you.
+
+[00:53:53] Jack Bushong (recording):  
+Uh-huh, bye-bye.
 
 [00:53:53] Jim (recording):  
 Bye.

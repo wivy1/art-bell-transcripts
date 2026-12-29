@@ -2537,10 +2537,10 @@ Good evening.
 This is Brian from Phoenix. The first thing I'd like to do is to tell you, Art, and all your listeners, that movie, Somewhere in Time.
 
 [02:36:22] Art Bell:  
-Oh yes. Sure.
+Oh yes.
 
-[02:36:23] Caller 19 (Brian):  
-Make sure you rent it and buy the soundtrack.
+[02:36:22] Caller 19 (Brian):  
+Make sure, make sure you rent it and buy the soundtrack.
 
 [02:36:27] Art Bell:  
 Good for you.
