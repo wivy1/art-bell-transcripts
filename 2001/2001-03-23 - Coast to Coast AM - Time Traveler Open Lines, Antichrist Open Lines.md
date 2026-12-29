@@ -3541,19 +3541,37 @@ Well, that is a bit overboard. I wouldn't suggest that. That's kind of.
 What do you mean you wouldn't suggest it?
 
 [02:33:34] Caller 25:  
-I would suggest these kids learn how to make money and go out and just.
+I would suggest these kids learn how to make money and go out and just have fun.
 
 [02:33:43] Art Bell:  
 Greed is good. Greed is good, right?
 
 [02:33:46] Caller 25:  
-Greed is good. Greed is good. Real good.
+Greed is good. Greed is-
+
+[02:33:47] Art Bell:  
+Greed is good.
+
+[02:33:47] Caller 25:  
+Real good.
 
 [02:33:48] Art Bell:  
-You're calling right from the center of it all, right, New York, near Wall Street.
+You're calling-
+
+[02:33:48] Caller 25:  
+Power is good.
+
+[02:33:49] Art Bell:  
+Calling right from the center of it all, right, New York, near Wall Street.
 
 [02:33:54] Caller 25:  
-Well, outside New York. Well, I can't pick up your show in between those alleyways, you know, because the buildings always block the signal. But-
+Well, outside New York.
+
+[02:33:55] Art Bell:  
+Well, hey, you're-
+
+[02:33:55] Caller 25:  
+I can't pick up your show in between those alleyways, you know, because the buildings always block the signal. But-
 
 [02:34:01] Art Bell:  
 They can block WABC. Nothing can block WABC signal.
@@ -5335,16 +5353,16 @@ To be on this line, that is.
 Oh, absolutely, sir. So when he is influencing so many nations, and I have to say, another member of his family who has lost his mind in a way is the real Antichrist, but we have to stick up for our pal, who has had a severe lobotomy and castration.
 
 [03:27:56] Art Bell:  
-He's been lobotomized and castrated.
+He's been lobotomized and castrated?
 
 [03:27:58] Caller 40:  
-Yes, because they found out.
+Yes, because they found out who he was.
 
 [03:28:00] Art Bell:  
-Talk about getting it on both ends.
+Talk about getting it on both ends. Jeez.
 
 [03:28:02] Caller 40:  
-Yeah, he is in sad shape, but he has recovered.
+Yes, he is in sad shape, but he has recovered.
 
 [03:28:05] Art Bell:  
 Oh well, that'd be some recovery. You'd be ambulatory for my God. I don't know how long.

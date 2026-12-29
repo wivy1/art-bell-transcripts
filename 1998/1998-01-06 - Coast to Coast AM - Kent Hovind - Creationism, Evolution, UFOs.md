@@ -1052,13 +1052,31 @@ Hi. Yes, gentlemen. Good morning. How are you?
 You've got some hum on your phone. Where are you calling from, sir?
 
 [01:17:32] Caller 2:  
-I'm in Baton Rouge, Louisiana. All right. I'd like to address the issue of theistic evolution.
+I'm in Baton Rouge, Louisiana.
+
+[01:17:33] Art Bell:  
+All right.
+
+[01:17:34] Caller 2:  
+I'd like to address the issue of theistic evolution.
 
 [01:17:38] Kent Hovind:  
-Okay,
+Okay.
 
 [01:17:39] Caller 2:  
-Doctor. Yeah. My first encounter with an evolutionary theorist was my freshman days in college. He insisted that all higher vertebrates are reptiles, and it occurred to me that I was a vertebrate. So I took issue with him, and he insisted that this was true, and went on to say that he was a Christian, and I told him that he was the first born again lizard I'd ever met. If that were true, but my question to you is, how do theistic evolutionists account for the shedding of blood on the face of the earth before the fall of man?
+Doctor.
+
+[01:17:39] Kent Hovind:  
+Sure.
+
+[01:17:39] Caller 2:  
+Yeah. My first encounter with an evolutionary theorist was my freshman days in college.
+
+[01:17:47] Kent Hovind:  
+Mm-hmm.
+
+[01:17:48] Caller 2:  
+He insisted that all higher vertebrates are reptiles, and it occurred to me that I was a vertebrate. So I took issue with him, and he insisted that this was true, and went on to say that he was a Christian, and I told him that he was the first born again lizard I'd ever met. If that were true, but my question to you is, how do theistic evolutionists account for the shedding of blood on the face of the earth before the fall of man?
 
 [01:18:24] Kent Hovind:  
 That's an excellent question. I think a theistic evolutionist, and let me define that position as I understand it, a person who says God used the evolution process to bring the world into being. Generally, there's several varieties of those, but that's they all kind of fit under that umbrella. Right. I would say they're in a very precarious position. They're certainly beyond; they're outside of the Scripture. They can't claim to believe the Bible. There's no question there, because that's not the scriptural position.

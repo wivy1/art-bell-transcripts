@@ -1667,6 +1667,12 @@ Yeah, I just don't like them. I just I try to run away, but they got a shock col
 [01:25:32] Art Bell:  
 Oh. Yeah, I mean, what's that like? Getting brought up short with a collar? Oh, that must be awful. On a chain, probably.
 
+[01:25:38] Caller 16:  
+Yeah.
+
+[01:25:39] Art Bell:  
+Mm-hmm.
+
 [01:25:40] Caller 16:  
 I've been trying to research how to take it off, but doesn't work.
 
@@ -1974,10 +1980,10 @@ Well, okay, think about this. Think about how horrible it would be if we did get
 I know, or some other country. You know, I mean, and I'm not American centric that it should be us. I mean, I think there's a huge chance that aliens come here and they look at America with, you know, a military force that's the greatest size of all the first 10 countries combined, and be like, whoa.
 
 [01:41:59] Art Bell:  
-Well, I mean, they might want to just speak to the Swiss. You could understand that,
+Well, I mean, they might want to just speak to the Swiss. You could understand that.
 
-[01:42:05] Caller 21:  
-Or the Belgians, or something.
+[01:42:04] Caller 21:  
+Yeah. Or the Belgians, or something.
 
 [01:42:06] Art Bell:  
 Right. Right.
@@ -1986,6 +1992,12 @@ Right. Right.
 Yeah, I'm-
 
 [01:42:13] Art Bell:  
+Still-
+
+[01:42:13] Caller 21:  
+Hello?
+
+[01:42:14] Art Bell:  
 Still there?
 
 [01:42:14] Caller 21:  

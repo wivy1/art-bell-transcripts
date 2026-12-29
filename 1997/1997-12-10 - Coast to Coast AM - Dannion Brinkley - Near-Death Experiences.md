@@ -991,7 +991,7 @@ It covers what I'm describing.
 All right. There's a lot of news going on right now. We've got. I could run. I could tick it off. You know, we've got right now in Hong Kong a species jump of a new deadly flu from birds to human beings, and now transmissible apparently from humans to humans. We've got. They had a big argument about frogs. Wow, I'll probably get that for sure. Yeah, we had had frogs, Dannion, with legs more than they ought to have, eyes in their throats, horrible things, deformities. People said, "Oh, it's not UV radiation." Well, wrong. Yes, it is. New studies show it is. We've got dolphins now coming down with deadly cancers. We've got simple cell organisms in the Antarctic beginning to show actual DNA change, which is really scary. We've got the breakup of ice caps down there, ice floes that are in entire ice floes that are breaking off. We have a lot of environmental things going on. We are moving toward an event. We are moving toward something.
 
 [01:34:33] Dannion Brinkley:  
-It's exciting.
+Oh, isn't it exciting?
 
 [01:34:35] Art Bell:  
 I don't know, Dannion.

@@ -1618,7 +1618,19 @@ Right. Well, another problem is, you know, those 19 men that were on those plane
 Yes.
 
 [01:12:59] Caller 13 (John):  
-Are not the only ones that are in this country. And you know, listening to your show last night about biological warfare and about anthrax now being released, that I mean, I couldn't sleep at all last night because it just got in my mind that what's next? What's going to happen next? And these people don't-they don't fight fair.
+Are not the only ones that are in this country. And you know, listening to your show -
+
+[01:13:03] Art Bell:  
+Right.
+
+[01:13:03] Caller 13 (John):  
+Last night about biological warfare and about anthrax -
+
+[01:13:07] Art Bell:  
+Right.
+
+[01:13:07] Caller 13 (John):  
+And how it can be released, that, I mean, I couldn't sleep at all last night because it just got in my mind that what's next? What's going to happen next? And these people don't-they don't fight fair.
 
 [01:13:20] Art Bell:  
 No.
@@ -2173,8 +2185,14 @@ So what about the babies and the fathers?
 [01:40:41] Caller 21 (Lauren):  
 The fact of the matter is, the fact of the matter is, sir, that we the United States on September 11th was attacked by people who were sponsored, probably by foreign governments. We were the United States had an act of war perpetrated upon itself. Now, what are we supposed to do about that? Sit there and cry about abortions? Sit there and cry about everything else that's wrong? While another attack is perpetrated against us?
 
-[01:41:08] Caller 20 (Dirk):  
-Not exactly. Well, you know, people are missing the point to a point here.
+[01:41:05] Caller 20 (Dirk):  
+No, not exactly. Not exactly, but I mean -
+
+[01:41:09] Caller 21 (Lauren):  
+Well, what would you -
+
+[01:41:10] Caller 20 (Dirk):  
+You know, people are missing the point to a point here.
 
 [01:41:12] Caller 21 (Lauren):  
 You know, you're crying about 5,000 people, Dirk. I'm crying about the fact that there was an act of war perpetrated on the United States, and that if one of these people who want us dead-and that's all they want-gets a hold of a nuclear weapon and drop and figures out a way to deliver it upon the United States city, that's going to make the World Trade Center look like nothing. And there's going to be all these
@@ -2192,7 +2210,7 @@ No, I think you guys really missed the point on all of this. I think you really 
 Answer my question, Dirk. You're not answering my question. I'd like an answer to that question. When you're in your second day of radiation sickness and you're going to die because the terrorists have dropped a nuclear bomb because we didn't do anything about it, are you still going to be worried about abortion? Are you still going to be worried about all the wrongs of the United States government and all this stuff? Or are you going to be wishing that we had done something when we had the opportunity to do it?
 
 [01:42:32] Caller 20 (Dirk):  
-Well, here again, who exactly?
+Well, here again, who exactly are you going to declare war on?
 
 [01:42:36] Caller 21 (Lauren):  
 You're getting weaker, Dirk. You're vomiting. Your diarrhea is getting worse. Now your hair is falling out. Are you still worried about all this?
@@ -2741,10 +2759,16 @@ Exactly. What happens then, huh?
 Well, but you got to stop them before.
 
 [02:01:22] Caller 24 (Tim):  
-How? How do you stop that one guy from going into the stadium and setting off?
+How? Tell me how. How do you stop that one guy from going into the stadium and setting off?
 
 [02:01:25] Caller 25 (Brad):  
-You monitor you everything that the president is proposing. You tell them you cut off their funding. You try to catch them before they do it. How did the FBI stop the Italian Mafia? They put a severe crimp in them by cracking down on them, by monitoring phone calls, by following them, by checking them out, and they pretty much shut them down.
+You monitor, you -
+
+[02:01:27] Caller 24 (Tim):  
+Can't, can you?
+
+[02:01:27] Caller 25 (Brad):  
+Everything that the president is proposing. You tell them you cut off their funding. You try to catch them before they do it. How did the FBI stop the Italian Mafia? They put a severe crimp in them by cracking down on them, by monitoring phone calls, by following them, by checking them out, and they pretty much shut them down.
 
 [02:01:48] Caller 24 (Tim):  
 This is a little bit different than organized crime here. This is a religion that is based on thousands of years. Okay, we have followers going back thousands of years, and they're not going to just stop because of a little bit of pressure. Or the smallest terrorist, and they attack us anyway.

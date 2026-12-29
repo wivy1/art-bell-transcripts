@@ -140,7 +140,13 @@ Okay, so in other words, you're going to turn out this whole line of products as
 Okay.
 
 [00:15:19] Art Bell:  
-That which does go up the stack, is going to be what?
+That which does go up the stack-
+
+[00:15:22] Stan Abrams:  
+Right.
+
+[00:15:22] Art Bell:  
+-is going to be what?
 
 [00:15:26] Stan Abrams:  
 Well, what goes up the stack is gases that are broken down, and we scrub those gases. We scrub them on the backside with oh very good engineering. We take out, like I say, the sulfur, which becomes SO3, which is the stuff we're going to use for the drywall, and we take out the carbon black, and we take out we strip out CO2, which is used for coke, you know, soft drinks, food grade coke. I mean, this is stuff that we use in any kind of food product that you'd have a need for carbon dioxide.
@@ -674,7 +680,13 @@ It's a consequence, probably, of the fact that there's a great deal of fresh wat
 All right. In the beginning of the show, I said, in a way, you're into time travel. That's not really that far off, is it? When you we're going to talk about ice cores here in a second, or right now, and when you look at an ice core, you really are looking back through time, aren't you?
 
 [00:51:28] Paul Mayewski:  
-Absolutely. It's there are several opportunities that one has to do that. You can look at rocks and study rocks, and would be able to go back millions and millions of years. You can look at tree rings, which allow you to go back several hundred years, perhaps a few thousand years, and the great value of ice cores is the fact that we can go back year by year, tens of thousands of years, in some cases more than 100,000 years, on year by year, almost tree ring like levels. Most importantly, though, within each one of those years is captured all of the gas content, the dissolved chemistry in the atmosphere, dust particles, particles from volcanoes, and they can tell us amazing stories about how the Earth has changed.
+Absolutely. It's there are several opportunities that one has to do that. You can look at rocks and study rocks, and would be able to go back millions and millions of years. You can look at tree rings, which allow you to go back several hundred years, perhaps a few thousand years,
+
+[00:51:46] Art Bell:  
+Right.
+
+[00:51:47] Paul Mayewski:  
+and the great value of ice cores is the fact that we can go back year by year, tens of thousands of years, in some cases more than 100,000 years, on year by year, almost tree ring like levels. Most importantly, though, within each one of those years is captured all of the gas content, the dissolved chemistry in the atmosphere, dust particles, particles from volcanoes, and they can tell us amazing stories about how the Earth has changed.
 
 [00:52:16] Art Bell:  
 How accurate, as a matter of curiosity, is something that happened 50,000 years ago? I mean, if you look at an ice core and I don't know what it is you find, but you find something that would indicate that, you know, like a I don't know hell something crashed in from space or some major event occurred. You can really read that fact in the ice core?
@@ -728,7 +740,13 @@ Ah, there's a lot of risk in crossing the street in a city too. Well, like anyth
 I'm sure you do. What then? What do we learn from ice cores? I mean, we're having this giant argument in the modern world right now about the state of our climate and our atmosphere, and whether we're undergoing or about to undergo some sort of a more permanent change in the weather that will that could conceivably change the Earth's weather, perhaps even in our lifetimes, some say. And whether we have a hand, whether man has a hand in it, or whether it's just a natural cyclical event, or one that's enhanced by the hand of man, do you have any thoughts on that process, that controversy?
 
 [00:56:31] Paul Mayewski:  
-Well, this is exactly what our research is directed toward. We're trying to understand how the climate system works, what controls the climate system, and once we do understand that better, we would be able to make better predictions. Up until probably 100 or 200 years ago, if one were to study the climate system, you wouldn't necessarily have to take into account human activities, the emissions of human activities into the atmosphere, changes in greenhouse gases and a variety of other things would have been significantly smaller up until 100 or so years ago.
+Well, this is exactly what our research is directed toward. We're trying to understand how the climate system works, what controls the climate system, and once we do understand that better, we would be able to make better predictions. Up until probably 100 or 200 years ago, if one were to study the climate system, you wouldn't necessarily have to take into account human activities.
+
+[00:56:54] Art Bell:  
+Right.
+
+[00:56:54] Paul Mayewski:  
+The emissions of hum- of human activities into the atmosphere, changes in greenhouse gases and a variety of other things would have been significantly smaller up until 100 or so years ago.
 
 [00:57:06] Art Bell:  
 Right.
@@ -956,7 +974,13 @@ At Lake Vostok, there's a very famous core that provides us not at Lake Vostok, 
 Wow!
 
 [01:25:21] Paul Mayewski:  
-And as they drill down into that record, they realize from remote sensing, looking basically through the ice that there was a lake beneath that, so they stopped 100 or 200 feet above that lake with the ice coring program, the climate interpretation program, and are now trying to figure out ways to penetrate into that lake. It's a lake that's several hundred feet thick. It's several tens of kilometers or miles long, and they'd like to find out if something is living in that lake. It's certainly an environment that's never been explored before.
+And as they drill down into that record, they realize from remote sensing, looking basically through the ice that there was a lake beneath that, so they stopped 100 or 200 feet above that lake with the ice coring program, the climate interpretation program, and are now trying to figure out ways to penetrate into that lake. It's a lake that's several hundred feet thick. It's several tens of kilometers or miles long,
+
+[01:25:51] Art Bell:  
+Wow.
+
+[01:25:51] Paul Mayewski:  
+and they'd like to find out if something is living in that lake. It's certainly an environment that's never been explored before.
 
 [01:25:59] Art Bell:  
 So there is some feeling there could be something living down there?

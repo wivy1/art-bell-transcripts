@@ -76,10 +76,10 @@ Bunkers.
 Yeah, you know all the low-frequency hum everybody's been talking about in places like Indiana and such.
 
 [00:20:23] Art Bell:  
-Oh yes. Okay.
+Oh yes.
 
 [00:20:24] Caller 2:  
-And there's a lot of claim that they're digging massive underground bunkers.
+Okay, and there's a lot of claim that they're digging massive underground bunkers.
 
 [00:20:29] Art Bell:  
 Ah, well, I've heard that. Yes, they could have digging machines humming away, grinding at the earth, digging tunnels.
@@ -370,7 +370,13 @@ What is your local time there?
 Oh, my local time is 1:49 a.m.
 
 [00:35:29] Art Bell:  
-1:49 in the morning. Yes. All right. Well, listen. Bless your heart for calling. Thank you. And in a way, the sky is on fire. In a way, the sun certainly can. There's no way to say that it has not been in just a complete, a sort of a tantrum. I mean, to go from absolute zero, which produced conditions that were incredible, within the space of just a few days, to erupting at X magnitude flares and coronal mass ejections streaming toward Earth. All of this is pretty interesting stuff if you are a sun watcher. West of the Rockies, you're on the air. Hi.
+1:49 in the morning.
+
+[00:35:31] Caller 6:  
+Yes.
+
+[00:35:31] Art Bell:  
+All right. Well, listen. Bless your heart for calling. Thank you. And in a way, the sky is on fire. In a way, the sun certainly can. There's no way to say that it has not been in just a complete, a sort of a tantrum. I mean, to go from absolute zero, which produced conditions that were incredible, within the space of just a few days, to erupting at X magnitude flares and coronal mass ejections streaming toward Earth. All of this is pretty interesting stuff if you are a sun watcher. West of the Rockies, you're on the air. Hi.
 
 [00:36:12] Caller 7:  
 Hello.

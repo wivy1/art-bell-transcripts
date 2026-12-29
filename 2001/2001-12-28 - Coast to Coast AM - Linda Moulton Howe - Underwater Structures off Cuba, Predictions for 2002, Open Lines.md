@@ -1060,7 +1060,13 @@ I got a prediction for you.
 A prediction.
 
 [01:21:51] Caller 9:  
-I believe that somewhere in northern Canada, a grizzly bear is going to wind up killing a Bigfoot, and the Game and Fish Department up there, in whatever province it's going to be, is going to find this out, and they're going to take the Bigfoot, capture it, the dead Bigfoot, and they're going to do some experiments on it, and they're going to come clean with the rest of the world and let us know that there is a such thing as a Sasquatch or a Bigfoot, and the rest of the world will know that there is such a species.
+I believe that somewhere in northern Canada, a grizzly bear is going to wind up killing a Bigfoot, and the Game and Fish Department up there, in whatever province it's going to be, is going to find this out, and they're going to take the Bigfoot, capture it, the dead Bigfoot,
+
+[01:22:11] Art Bell:  
+Uh-huh.
+
+[01:22:12] Caller 9:  
+And they're going to do some experiments on it, and they're going to come clean with the rest of the world and let us know that there is a such thing as a Sasquatch or a Bigfoot, and the rest of the world will know that there is such a species.
 
 [01:22:27] Art Bell:  
 But they're going to somehow get it alive after a bear either what almost kills it or it kills it completely.

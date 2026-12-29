@@ -550,13 +550,13 @@ When it comes to something like peace, you know, like if everyone prayed for pea
 Oh no, very well said, Ed. It may well be, for example, Dean, that peace to a Palestinian might be the eradication of Israel.
 
 [01:16:18] Dean Radin:  
-Exactly. So, do we mean creating a sense of peace within each individual, or something larger than that? It would just have to be thought out very carefully before an effort was made. Now I know that there are dozens, maybe hundreds of groups around the world that are praying for peace. But my guess is that if you imagine that we're all in this giant ocean of consciousness, that hundreds of groups are doing the equivalent of throwing boulders in the ocean, and they will create ripples, but the ripples will tend to all wash each other out because cancel
+Exactly. So, do we mean creating a sense of peace within each individual, or something larger than that? It would just have to be thought out very carefully before an effort was made. Now I know that there are dozens, maybe hundreds of groups around the world that are praying for peace. But my guess is that if you imagine that we're all in this giant ocean of consciousness, that hundreds of groups are doing the equivalent of throwing boulders in the ocean, and they will create ripples, but the ripples will tend to all wash each other out because they're -
 
 [01:16:56] Art Bell:  
-Each other out.
+Cancel each other out, yeah.
 
 [01:16:56] Dean Radin:  
-Yeah, yeah, they're not being done at the same time, and they're not in the same wavelength, and all the rest.
+Yeah, they're not being done at the same time, and they're not in the same wavelength, and all the rest.
 
 [01:17:01] Art Bell:  
 All right, how much do we know, Dean, about the effect of one mind versus 100 versus 1,000 versus 5 million? I mean, you know, I've got the ability to perhaps - I don't want to use the word manipulate, but get the cooperation of perhaps millions of minds toward one single effort. So, how much do we know about the difference?

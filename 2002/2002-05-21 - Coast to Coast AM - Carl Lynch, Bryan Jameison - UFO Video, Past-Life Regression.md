@@ -308,7 +308,13 @@ Hi, Art.
 Hello there.
 
 [00:35:43] Caller 2 (Maureen):  
-Hi, it's Maureen from San Diego. Yes. Hi, nice to talk to you again.
+Hi, it's Maureen from San Diego.
+
+[00:35:44] Art Bell:  
+Yes.
+
+[00:35:45] Caller 2 (Maureen):  
+Hi, nice to talk to you again.
 
 [00:35:46] Art Bell:  
 I'm glad you're here. What's up?
@@ -554,7 +560,13 @@ More so. More so. Yeah. Well, because they're in total control.
 So the answer is you do know.
 
 [00:46:02] Bryan Jameison:  
-Well, that non-hypnotic techniques can do it. Yeah, but you know, some people can do things under hypnosis, like suspend themselves between two boards and have people jumping up and down on them. Well, I don't know.
+Well, that non-hypnotic techniques can do it. Yeah, but you know, some people can do things under hypnosis, like suspend themselves between two boards and have people jumping up and down on them.
+
+[00:46:13] Art Bell:  
+Well.
+
+[00:46:14] Bryan Jameison:  
+I don't know.
 
 [00:46:15] Art Bell:  
 Yeah, I've seen that.
@@ -2285,10 +2297,22 @@ That's amazing.
 See to me, at soul level, it's all suicide. I mean, a coronary, whatever it is, you're creating cancer, whatever it is at soul level, it's going to take to write you out of the script. When the time comes, that's what you're going to create. So it's not consciously committing suicide, but at another level, the soul has decided to terminate this existence.
 
 [02:22:32] Art Bell:  
-All right, wildcard line. You're on the air with Bryan Jameison. Good morning. Good morning.
+All right, wildcard line. You're on the air with Bryan Jameison. Good morning.
+
+[02:22:36] Caller 9 (Richard):  
+Good morning.
+
+[02:22:37] Bryan Jameison:  
+Morning.
 
 [02:22:37] Caller 9 (Richard):  
-Good morning, Art. Good morning, Bryan. Fascinating show.
+Good morning, Art.
+
+[02:22:37] Art Bell:  
+Hi there.
+
+[02:22:38] Caller 9 (Richard):  
+Good morning, Bryan. Fascinating show.
 
 [02:22:41] Art Bell:  
 Thank you. Where are you?

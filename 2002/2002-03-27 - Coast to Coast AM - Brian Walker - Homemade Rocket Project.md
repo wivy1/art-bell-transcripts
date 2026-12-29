@@ -1934,7 +1934,7 @@ Well, of course. Do you have life insurance?
 Well, no.
 
 [02:13:15] Art Bell:  
-No,
+No, you don't have life insurance?
 
 [02:13:15] Brian Walker:  
 I've never really needed it because not having a family, it's like.

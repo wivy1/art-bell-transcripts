@@ -601,7 +601,13 @@ I predict that there's going to be a big push for vaccines for a lot of these im
 Right.
 
 [00:35:51] Caller 9:  
-And I believe that the vaccines that they will give out will be tainted. Gray. And the reason I believe that is for population control and for the coming world government.
+And I believe that the vaccines that they will give out will be tainted.
+
+[00:35:58] Art Bell:  
+Grea-
+
+[00:35:58] Caller 9:  
+And the reason I believe that is for population control and for the coming world government.
 
 [00:36:07] Art Bell:  
 Really?

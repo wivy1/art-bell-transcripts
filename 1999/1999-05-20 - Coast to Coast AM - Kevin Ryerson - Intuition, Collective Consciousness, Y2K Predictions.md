@@ -671,10 +671,16 @@ And my question is to Kevin.
 Uh-huh.
 
 [01:09:50] Caller 3 (Paul):  
-Kevin, do you believe that we are all entities that are in this, let's say, material realm, and we've been here a long time?
+Kevin, do you believe that we are all entities that are in this, let's say, material realm,
 
-[01:10:03] Kevin Ryerson:  
-Huh. Well, let's see. You're from Columbus, Ohio, right?
+[01:09:58] Kevin Ryerson:  
+Mm-hmm.
+
+[01:10:00] Caller 3 (Paul):  
+And we've been here a long time?
+
+[01:10:01] Kevin Ryerson:  
+Mm-hmm. Well, let's see. You're from Columbus, Ohio, right?
 
 [01:10:05] Caller 3 (Paul):  
 Yeah.
@@ -1220,7 +1226,19 @@ Outside evil forces.
 Yeah, exactly, exactly. Occasionally, I think that the deity harasses me through my website every now and then.
 
 [01:47:55] Art Bell:  
-I'm not sure, Kevin, who it was who said this to me, but I thought it elegant at the time, and I've been contemplating it ever since. You know, the theoretical physicists of our time talk of something smaller than a quark that went kaboom and became everything that is the Big Bang. And somebody else said to me, "Well, you know, I think the Creator was at once the only thing that was. There was not time. There was not space. There was not anything. There was the Creator, and this deity was lonely, and he literally blew himself up, creating all that is, and he is indeed within all of us." And I thought that rather elegant.
+I'm not sure, Kevin, who it was who said this to me, but I thought it elegant at the time, and I've been contemplating it ever since. You know, the theoretical physicists of our time talk of something smaller than a quark that went kaboom and became everything that is the Big Bang.
+
+[01:48:12] Kevin Ryerson:  
+Mm-hmm.
+
+[01:48:14] Art Bell:  
+And somebody else said to me, "Well, you know, I think the Creator
+
+[01:48:19] Kevin Ryerson:  
+Mm-hmm.
+
+[01:48:21] Art Bell:  
+Was at once the only thing that was. There was not time. There was not space. There was not anything. There was the Creator, and this deity was lonely, and he literally blew himself up, creating all that is, and he is indeed within all of us." And I thought that rather elegant.
 
 [01:48:41] Kevin Ryerson:  
 I don't think that I am too far off from being centered on exactly the idea. My belief is, that let's face it, if we reduce ourselves to the fundamental particles, we're all energy, and that's a remarkable description of whether it's biblical or eastern of what we call spirit or consciousness.
@@ -1829,7 +1847,13 @@ Okay. First of all, I want to ask you, Mr. Bell, what is the name of that Egypti
 Well, there are several pieces. They are by Loreena McKennitt, who is Canadian, and there is no music like it in the world. I'm in love with it.
 
 [02:22:03] Caller 15 (Lori):  
-Okay, okay, Mr. Ryerson. A couple of people have beat me to this, asking about life purpose. But now I've known for a very long time, I might say, over half my life, what my passion was and what I've always wanted to do, which is in entertainment. I haven't had any real success in doing that, but yet that feeling that this is what I'm supposed to be doing does not leave me for one moment. Could it be that I'm blocking myself in some way, or is there some, or am I just-
+Okay, okay, Mr. Ryerson. A couple of people have beat me to this, asking about life purpose. But now I've known for a very long time, I might say, over half my life, what my passion was and what I've always wanted to do, which is in entertainment. I haven't had any real success in doing that, but yet that feeling that this is what I'm supposed to be doing does not leave me for one moment.
+
+[02:22:32] Kevin Ryerson:  
+Mm-hmm.
+
+[02:22:33] Caller 15 (Lori):  
+Could it be that I'm blocking myself in some way, or is there some, or am I just-
 
 [02:22:41] Art Bell:  
 No, no, that's a very interesting question. In other words, very interesting, Kevin. In my case, I was extremely lucky, or fortunate, or karma was right, or you know, who knows what's aligned out there. But I am doing exactly what I want to be doing. For other people like this lady, her life is driving her in one direction, but it is not working.

@@ -2482,8 +2482,11 @@ Hi, this is Todd from far West Utah.
 [02:48:28] Art Bell:  
 Yes, sir.
 
+[02:48:29] Dorian Weisel:  
+Hello.
+
 [02:48:29] Caller 23 (Todd):  
-Well, got some predictions that is going on around here, but also a question for Dorian.
+Well, I got some predictions that is going on around here, but also a question for Dorian.
 
 [02:48:37] Art Bell:  
 All right.

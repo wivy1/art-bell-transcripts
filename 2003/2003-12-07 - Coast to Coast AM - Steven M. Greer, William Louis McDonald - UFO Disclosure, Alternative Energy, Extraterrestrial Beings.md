@@ -317,10 +317,22 @@ You know the messenger would be shot. You know that.
 Yes, I of course I do.
 
 [00:49:56] William Louis McDonald:  
-However, if every living president were standing on a podium with you and I together, and that disclosure was made, and all hell did break loose.
+However, if every living president were standing on a podium with you and I together,
+
+[00:50:03] Art Bell:  
+Yes.
+
+[00:50:03] William Louis McDonald:  
+and that disclosure was made,
+
+[00:50:05] Art Bell:  
+Yes.
+
+[00:50:06] William Louis McDonald:  
+and all hell did break loose.
 
 [00:50:08] Art Bell:  
-Yeah,
+Yes.
 
 [00:50:08] William Louis McDonald:  
 The way I would look at it is, what a good mix-up for the species.
@@ -329,7 +341,13 @@ The way I would look at it is, what a good mix-up for the species.
 Uh-huh.
 
 [00:50:14] William Louis McDonald:  
-In other words, something like that might be as catastrophic as having a volcano the size of Krakatoa and something the size of Yellowstone pop. In situations like that, the species becomes stronger, even as whole populations suffer. It might actually, in the long run, propel the evolution of the species forward.
+In other words, something like that might be as catastrophic as having a volcano the size of Krakatoa and something the size of Yellowstone pop.
+
+[00:50:26] Art Bell:  
+Uh-huh.
+
+[00:50:27] William Louis McDonald:  
+In situations like that, the species becomes stronger, even as whole populations suffer. It might actually, in the long run, propel the evolution of the species forward.
 
 [00:50:40] Art Bell:  
 It might. It might. That's how evolutionary jumps are taken, I suppose. You know, great rocks fall from the sky, and one species disappears and another appears. So it would be perhaps near that magnitude. That's an awful-
@@ -407,7 +425,13 @@ When somebody is coming across as truthful as a Travis Walton or a Bill English,
 Yeah.
 
 [00:53:39] William Louis McDonald:  
-In other words, somebody with the credentials of a Hal Puthoff, and you know, put those two things together, you have no choice. You utterly have no choice. And then when you run into other individuals telling different parts of the same story, it becomes a very, very complex puzzle, and as the pieces fall into place, my specialty, Art, above and beyond everything else, is I am a person who composites information. I listen carefully, and I find common factors in testimony, common factors in other people's research that they share on a quid pro quo basis.
+In other words, somebody with the credentials of a Hal Puthoff, and you know, put those two things together, you have no choice. You utterly have no choice. And then when you run into other individuals telling different parts of the same story, it becomes a very, very complex puzzle, and as the pieces fall into place, my specialty, Art, above and beyond everything else, is I am a person who composites information.
+
+[00:54:07] Art Bell:  
+Mm-hmm.
+
+[00:54:08] William Louis McDonald:  
+I listen carefully, and I find common factors in testimony, common factors in other people's research that they share on a quid pro quo basis.
 
 [00:54:18] Art Bell:  
 How did you digest and render the Philip Corso information before he passed on? I of course had the honor of interviewing him a number of times.
@@ -449,7 +473,19 @@ According to some scientists that I've talked to, exploding nuclear devices send
 I can imagine that might be so. Yes, that some energy might be dispersed from such an explosion at wavelengths we don't even yet measure nor know about. So sure, yeah. And plus I think they would be watching. So it makes sense the crash might occur and lots of activity would occur around Roswell, where the first bomber came from, and where the whole thing went up. So, so you know, yeah, that's made sense to me. But that's sort of just, you know, it makes sense. That's still well short of any kind of proof, isn't it?
 
 [01:01:04] William Louis McDonald:  
-It's well short of any kind of proof. But the Roswell case remains the only case in the history of UFO research whereby a preponderance of the evidence I could grab up, Stanton Friedman, Kevin Randle, and everybody else I trust, and make a presentation to a jury in a federal court and win a civil case by a preponderance of the evidence.
+It's well short of any kind of proof. But the Roswell case remains the only case in the history of UFO research whereby a preponderance of the evidence I could grab up, Stanton Friedman, Kevin Randle, and
+
+[01:01:17] Art Bell:  
+Sure.
+
+[01:01:17] William Louis McDonald:  
+everybody else I trust,
+
+[01:01:19] Art Bell:  
+Sure.
+
+[01:01:19] William Louis McDonald:  
+and make a presentation to a jury in a federal court and win a civil case by a preponderance of the evidence.
 
 [01:01:28] Art Bell:  
 That's pretty strong.

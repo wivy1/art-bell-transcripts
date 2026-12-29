@@ -269,7 +269,13 @@ Oh, I know.
 Lots and lots of them. Okay.
 
 [00:15:54] Bruce Rux:  
-The only place that these things were being seen was in New Mexico, and they happened to be always around atomic plants or defense sites. And there was a major, major project that was being undertaken by the Atomic Energy Commission. The FBI was called in on it, probably for sabotage implications. I'm almost certain of that. Just about every government bureau or agency was called into this thing to investigate it, and they admitted that they had a lot of unidentifieds that they were definitely objects that were controlled, but they couldn't specify exactly what they were. And this study of them terminated right with the beginning of the Korean War. They lost their funding, though I'm sure they'd already come to their conclusions.
+The only place that these things were being seen was in New Mexico, and they happened to be always around atomic plants or defense sites.
+
+[00:16:01] Art Bell:  
+Ah.
+
+[00:16:01] Bruce Rux:  
+And there was a major, major project that was being undertaken by the Atomic Energy Commission. The FBI was called in on it, probably for sabotage implications. I'm almost certain of that. Just about every government bureau or agency was called into this thing to investigate it, and they admitted that they had a lot of unidentifieds that they were definitely objects that were controlled, but they couldn't specify exactly what they were. And this study of them terminated right with the beginning of the Korean War. They lost their funding, though I'm sure they'd already come to their conclusions.
 
 [00:16:31] Art Bell:  
 Probably, probably. And that was Project Twinkle.
@@ -426,7 +432,13 @@ No,
 That was Tracy Tormé. Tracy Tormé has actually sat in on some of Budd Hopkins' regression sessions. Okay, and he was also a one of the producers of that movie.
 
 [00:26:27] Art Bell:  
-Nevertheless, the abduction was absolutely real. You mean as Travis reported it? As Travis reported it on my program. As Travis reported it to the numerous lie detector investigators that he has dealt with. Have you read his book?
+Nevertheless, the abduction was absolutely real.
+
+[00:26:33] Bruce Rux:  
+You mean as Travis reported it?
+
+[00:26:36] Art Bell:  
+As Travis reported it on my program. As Travis reported it to the numerous lie detector investigators that he has dealt with. Have you read his book?
 
 [00:26:49] Bruce Rux:  
 Yes, the recent edition, as a matter of fact.
@@ -1051,10 +1063,28 @@ Well, I'm pretty sure that something of the sort was going on, at least as early
 No, I had never heard that.
 
 [01:07:49] Bruce Rux:  
-Well, you are now, and the doctor, the first. Pulled it out from the surgery immediately when he saw it. He said this was a CIA job.
+Well, you are now, and the doctor that first pulled it out from the surgery-
+
+[01:07:52] Art Bell:  
+Yes.
+
+[01:07:52] Bruce Rux:  
+Immediately when he saw it, he said this was a CIA job.
 
 [01:07:55] Art Bell:  
-Oh, oh, my, my, my! Wait, wait, wait, wait, wait, wait! Where did you get that?
+Oh, oh, my, my, my, my!
+
+[01:07:56] Bruce Rux:  
+The Hinckleys, the Hinckleys were friends of the Bushes.
+
+[01:07:58] Art Bell:  
+Wait, wait, wait, wait, wait, wait!
+
+[01:07:59] Bruce Rux:  
+Oh, okay.
+
+[01:08:00] Art Bell:  
+Where did you get that?
 
 [01:08:01] Bruce Rux:  
 I got that from Jonathan Vankin. He's an award-winning journalist.
@@ -1105,7 +1135,13 @@ Absolutely. It's one of a very small handful I haven't seen yet.
 All right. All right. Stay right where you are, and we'll be back to you after the top of the hour. Bruce Rux is my guest. Rux, Bruce. We're going to try and concentrate now on the phones because I have a lot of people who would like to speak with you.
 
 [01:09:33] Bruce Rux:  
-Sure. All right. One quick thing is a confirmation on that exploding bullet. It came from Dr. Benjamin Aaron, who was the head of the cardiothoracic surgery at George Washington University Medical Center, and was reported in The Mortal Presidency by Robert E. Gilbert.
+Sure.
+
+[01:09:34] Art Bell:  
+All right.
+
+[01:09:34] Bruce Rux:  
+One quick thing is a confirmation on that exploding bullet. It came from Dr. Benjamin Aaron, who was the head of the cardiothoracic surgery at George Washington University Medical Center, and was reported in The Mortal Presidency by Robert E. Gilbert.
 
 [01:09:45] Art Bell:  
 Okay, I appreciate that. I, you know, if we had our little instant thing, I'm sure your credibility rating would have just gone up two or three ticks immediately. All right, lots of people want to talk, so here we go. First-time caller line, you're on the air with Bruce Rux.
@@ -1176,8 +1212,17 @@ So what happened after that was a sequence of other things, which are really too
 [01:13:03] Art Bell:  
 Well, all right. Listen, time says I've got to go, but I, you're right. And of course, Ronald Reagan made how many references to the possibility that Earth might have to get together to fight aliens or an invading armada from space? He especially in the second term, yeah, yeah, both times he did say something. There's no question about that. All right, I've got a special call for you here. I believe Here is a Hollywood makeup, special effects type person, and I bet he's got a word or two for you, Bruce. Are you there, Colin?
 
+[01:13:39] Bruce Rux:  
+Sure.
+
 [01:13:39] Caller 3 (Colin):  
-I am, and I do indeed. Good morning. Good morning. I don't mean to burst anybody's bubble.
+I am, and I do indeed. Good morning.
+
+[01:13:43] Art Bell:  
+Good morning.
+
+[01:13:44] Caller 3 (Colin):  
+I don't mean to burst anybody's bubble.
 
 [01:13:47] Art Bell:  
 Well, before you do that, let's qualify you a little bit. What do you do? You're special effects?
@@ -1209,11 +1254,8 @@ All right.
 [01:14:15] Caller 3 (Colin):  
 Point, from what I can tell, after about 12 years in the industry, I've never been approached by anybody that seems suspicious regarding any connection of what Hollywood produces and what is perceived to be some type of conspiracy theory of the government influencing Hollywood. Hollywood is influenced by one thing, and that's money. Money. And saying now that aliens make money, regardless of what some special effects artists have said about the alien autopsy film, you know, most everybody else in the industry has said, you know, anybody could do that. It wasn't that good of a plot.
 
-[01:14:54] Art Bell:  
-I agree with you.
-
-[01:14:55] Bruce Rux:  
-I think it was shoddy.
+[01:14:54] Bruce Rux:  
+I agree with you. I think it was shoddy.
 
 [01:14:57] Art Bell:  
 Really? Really?
@@ -1261,7 +1303,7 @@ Well, I've known a lot of the original special makeup effects people who started
 What does that mean, above the line?
 
 [01:17:33] Caller 3 (Colin):  
-Above the line are those people that usually handle the money and are that would be the producers, the directors of photography. Below the line would be the rest of the crew that shows up and the contract work and everything.
+Above the line are those people that usually handle the money and are that would be the producers, the directors, the directors of photography. Below the line would be the rest of the crew that shows up and the contract work and everything else.
 
 [01:17:47] Art Bell:  
 All right, Bruce.
@@ -1336,7 +1378,13 @@ I'm sure some of them are, or at least are some experiments. I'm sure Area 51 is
 I've got you all right. West of the Rockies, you're on the air with Bruce Rux. Hello.
 
 [01:21:43] Caller 5:  
-Yeah, Mr. Bell. Yes, sir. Yeah, there's a few of us that are sitting inside a chat room right now. We've been kind of listening to your show. We do this for every night. We've been listening wholeheartedly, and I have to tell you that we're a little disappointed.
+Yeah, Mr. Bell?
+
+[01:21:44] Art Bell:  
+Yes, sir.
+
+[01:21:45] Caller 5:  
+Yeah, there's a few of us that are sitting inside a chat room right now. We've been kind of listening to your show. We do this for every night. We've been listening wholeheartedly, and I have to tell you that we're a little disappointed.
 
 [01:21:57] Art Bell:  
 Okay.
@@ -1804,12 +1852,12 @@ We were there was a show on the internet called The Spot that was very popular, 
 I am. Yes.
 
 [01:37:22] Caller 10 (Scott Nourse):  
-Yes. Anyway, he was the writer of Alien Nation, and we got him on board to write Eon-4, which, interestingly enough, we've come to find out in the long run the story of Eon-4 was very similar to the story of Contact. But anyway, I mean, my reason for calling was during the creative process of trying to get this show launched. It became very clear to us early on that we were going to have to make the aliens look like the Grays if we were going to get anyone to believe it. Aha! And it was very successful in getting people to believe it. In fact, I would say the show was on for all of about three days when we started getting a ton of traffic coming in, and we finally figured out where the traffic was coming from. It was coming from your show.
+Yes. Anyway, he was the writer of Alien Nation, and we got him on board to write Eon-4, which, interestingly enough, we've come to find out in the long run the story of Eon-4 was very similar to the story of Contact. But anyway, I mean, my reason for calling was during the creative process of trying to get this show launched. It became very clear to us early on that we were going to have to make the aliens look like the Grays if we were going to get anyone to believe it. Aha! And it was very successful in getting people to believe it. In fact, I would say the show was on for all of about three days when we started getting a ton of traffic coming in, and we finally figured out where the traffic was coming from. It was coming from your show. Most of the people-
 
 [01:38:16] Art Bell:  
-See a big circle here, don't you?
+Oh, I see a big circle here, don't you?
 
-[01:38:18] Caller 10 (Scott Nourse):  
+[01:38:21] Caller 10 (Scott Nourse):  
 For the first week, most of the people that were writing in, we had a huge bulletin board there, and the people that were writing in, there was pretty much split down the middle on people that believed it and people that didn't believe it.
 
 [01:38:33] Art Bell:  
@@ -2043,8 +2091,8 @@ Well, so Dean Devlin is actually kind of hooked up. I don't know exactly with wh
 [01:50:12] Caller 12 (Dusty Garza):  
 You know, I find that hard to believe. Let me tell you, Dean, when I knew him and when we hung out together, was a struggling actor, and became a screenwriter.
 
-[01:50:22] Bruce Rux:  
-Stargate.
+[01:50:20] Bruce Rux:  
+Dean Devlin, Roland Emmerich, Stargate?
 
 [01:50:23] Caller 12 (Dusty Garza):  
 I'm sorry. Yeah, became a screenwriter and ended up doing Universal Soldier and Stargate, along with a couple of the smaller independent projects himself.
@@ -2618,8 +2666,11 @@ Which is exactly what that Parallax Corporation was supposed to represent. They 
 [02:16:30] Art Bell:  
 All right, and to the caller, I'm sorry. I don't allow people to give out World Wide Web addresses because I, too many times, have sent gazillions of people to porn sites by mistake by letting somebody give out an address that did not turn out to be what it was supposed to be. So until I confirm them, I don't do that. East of the Rockies, you're on the air with Bruce Rux. Hi.
 
-[02:16:52] Caller 22:  
-Hello. Hi. I just had one question. During one of the breaks, I heard my local station do an ABC report on the Democrats and Republicans presently going through a pre-adolescent debate on, you know, did not, did too, did not, did too with the-
+[02:16:52] Bruce Rux:  
+Hello.
+
+[02:16:53] Caller 22:  
+Hi. I just had one question. During one of the breaks, I heard my local station do an ABC report on the Democrats and Republicans presently going through a pre-adolescent debate on, you know, did not, did too, did not, did too with the-
 
 [02:17:11] Art Bell:  
 Well, that's all it is.

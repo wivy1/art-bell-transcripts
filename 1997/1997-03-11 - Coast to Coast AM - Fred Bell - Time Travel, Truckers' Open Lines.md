@@ -2490,7 +2490,13 @@ Okay. Well, I enjoy your program, and there's nothing else like it, that's for s
 No, there. Thank you very much. Bye. Take care. Well, there's nothing else quite like it, is there? A first-time caller line. You're on the air. Good morning.
 
 [02:08:02] Caller 16:  
-Good morning. Hi. Art, I have a. First of all, you're doing a good show, and I've sort of been trapped into it by being a an insomnia.
+Good morning.
+
+[02:08:03] Art Bell:  
+Hi.
+
+[02:08:04] Caller 16:  
+Art, I have a- First of all, you're, you're doing a good show, and I've sort of been trapped into it by being a, an insomniac.
 
 [02:08:15] Art Bell:  
 I'm sorry. I never know quite what to say about that.
@@ -2538,10 +2544,10 @@ Right.
 And eventually, we will be there. I mean, we're beginning to sort of the show is beginning to snowball and catch fire on its own, and we have radio stations now calling us. As a matter of fact, we're getting into kind of a weird thing now where we've got so many affiliates that we have some markets that are fighting about us.
 
 [02:09:30] Caller 16:  
-Oh,
+Oh, really?
 
 [02:09:30] Art Bell:  
-Really? Yeah, it's hard. You know, you get two radio stations in the same town, and they both want it, and you get into this war. It's pretty ugly.
+Yeah, it's hard. You know, you get two radio stations in the same town, and they both want it, and you get into this war. It's pretty ugly.
 
 [02:09:40] Caller 16:  
 Well, stop me if I'm treading on dangerous ground here, but the big broadcaster here in Cincinnati, Jacor,
@@ -4320,7 +4326,13 @@ Later.
 See you later. Oh, that was a beaut, wasn't it? On our international line, you're on the air. Hello.
 
 [03:13:37] Caller 56 (Rob):  
-Hi, Art. Yes. Rob from Edmonton, Alberta, Canada, calling.
+Hi, Art.
+
+[03:13:38] Art Bell:  
+Yes.
+
+[03:13:38] Caller 56 (Rob):  
+Ro- Rob from Edmonton, Alberta, Canada, calling.
 
 [03:13:40] Art Bell:  
 Yes. Hi.

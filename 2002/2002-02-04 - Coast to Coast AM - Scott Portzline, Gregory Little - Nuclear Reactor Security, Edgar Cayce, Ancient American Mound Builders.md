@@ -640,10 +640,16 @@ Yes,
 Near Portsmouth, seems to- Portsmouth. Yeah, seems to have been used as a portal, you said to heaven and hell.
 
 [00:45:08] Gregory Little:  
-Yes,
+Yes, heaven and hell.
 
 [00:45:08] Art Bell:  
-That's pretty wild stuff. Now, no kidding. Now, what did they know about heaven and hell, BC?
+That's pretty wild stuff. Now-
+
+[00:45:10] Gregory Little:  
+No kidding.
+
+[00:45:11] Art Bell:  
+Now, what did they know about heaven and hell, BC?
 
 [00:45:15] Gregory Little:  
 Oh well, they had their idea. We know they had their idea about that. The modern Native Americans carry some of the exact same legends that go back to antiquity. We also know by the way that they've constructed these earthworks and mounds. Although what I'm calling mounds are not always mounds. Sometimes they are huge geometrical earthen shapes that the magnitude of which the walls can be up to 33 feet tall in these things. But anyway, we do know that they funneled people, they channeled the movement of people through these parallel walls, and they'd take them through points. My wife likes to call the one that I think leads to hell the eyedropper, because it gets narrower and narrower to where one only one person can move between these two little points.
@@ -916,7 +922,7 @@ Well, I don't. I don't believe. I think fundamentalists are off track. They are 
 Well, maybe so, but the two of you, you and
 
 [01:02:48] Gregory Little:  
-That's why I get along with them. I mean, I do.
+That's why I get along with them. I mean, I do get along with them.
 
 [01:02:52] Art Bell:  
 I mean, I can see why you do because you virtually are agreeing with them right up until some rather specific points.

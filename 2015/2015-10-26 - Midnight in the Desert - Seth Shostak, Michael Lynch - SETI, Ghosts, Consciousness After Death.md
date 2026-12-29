@@ -496,7 +496,7 @@ What?
 We're investigating them. Yes. Yeah.
 
 [00:48:16] Art Bell:  
-Unni.
+Excuse me?
 
 [00:48:18] Michael Lynch:  
 Yeah. They're dead.

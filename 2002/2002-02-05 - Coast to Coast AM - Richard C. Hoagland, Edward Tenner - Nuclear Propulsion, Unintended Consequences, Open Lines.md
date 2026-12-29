@@ -389,7 +389,7 @@ Well, it wouldn't be a full A-bomb going off back there, right?
 Well, they were tiny tactical nukes, but still, you know, the concept of blowing up an atomic bomb on your rear end-
 
 [00:25:35] Art Bell:  
-Are we talking about- Yeah, I know. Are we talking about a kiloton?
+Are we talking about a- Are we talking about- Yeah, I know. Are we talking about a kiloton?
 
 [00:25:40] Richard C. Hoagland:  
 I'm trying to remember what the numbers were. They were small. They were definitely tactical, lower than a kiloton, and you'd have to fire a lot of them. I mean, this was like one every second, and the ships carried a lot of them to do that.
@@ -2311,10 +2311,10 @@ Perhaps. Do we now? Do you know if we as human beings put off an RF wave?
 Now there's an interesting question. As human beings, we know we are electrical. That electrical impulses go to the brain and our brain, or from the brain, and to the brain, and so it would make sense that yeah, there might be some sort of RF radiation from a biological being. God, that's an interesting question. Thank you.
 
 [02:10:32] Caller 18 (Darren):  
-Oh, you're welcome.
+Oh, you're welcome. Thank you.
 
 [02:10:34] Art Bell:  
-Thank you. Right, thank you. I'm going to have to think about that. God, that is really interesting. Actually, you would think there would be some RF radiation from a biological being of any sort, since electrical impulses are used, even if it's nothing more than a general white noise of some sort. What an interesting question. West of the Rockies, you're on the air. Hello.
+Right, thank you. I'm going to have to think about that. God, that is really interesting. Actually, you would think there would be some RF radiation from a biological being of any sort, since electrical impulses are used, even if it's nothing more than a general white noise of some sort. What an interesting question. West of the Rockies, you're on the air. Hello.
 
 [02:11:01] Caller 19 (Olin):  
 Yes, this is Olin in Culver City, California.
@@ -2529,7 +2529,13 @@ Oh darn it.
 And then aerodynamic objects.
 
 [02:26:50] Caller 23:  
-Unaerodynamic objects flying through the air. Yeah. Grumman avionics proved that with the F-14.
+Unaerodynamic objects flying through the air.
+
+[02:26:52] Art Bell:  
+Yeah.
+
+[02:26:52] Caller 23:  
+Grumman avionics proved that with the F-14.
 
 [02:26:56] Art Bell:  
 Try.

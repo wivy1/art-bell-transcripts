@@ -219,7 +219,13 @@ It is especially at dinner, you know, with several people.
 Yeah, it just gives you that little nervous thing. Does anybody know what just happened to me? And but really, it seems to be the flashbacks that a lot of people have. They have when they're dreaming. Many people who have done it, I've only had like I said like a peek through the door, but many people who have done DMT have had dreams where they smoke it and then fully immersed into the DMT realm again.
 
 [00:15:11] Art Bell:  
-Wow, wow. You said you felt like you were in touch with a higher power. The higher power? I mean, do you think that? I don't know. God is a word we throw around, but you know, is that what you're talking about?
+Wow, wow.
+
+[00:15:12] Joe Rogan:  
+Yeah.
+
+[00:15:14] Art Bell:  
+You said you felt like you were in touch with a higher power. The higher power? I mean, do you think that? I don't know. God is a word we throw around, but you know, is that what you're talking about?
 
 [00:15:28] Joe Rogan:  
 Well, it would be pretty arrogant if I assumed it was the higher power because I think being a lower thing like humans, I mean, obviously the highest that we know of, but we can conceive of something eventually being more evolved, more grand, bigger than us. And I think whatever this is, it's that. If it's the, is it the higher? It's very possible that this experience is merely the tip of the iceberg, and there's something below that that's even more mind-boggling, even more profound. It doesn't. While you're doing it, it feels so titanically alien that nothing could be any crazier. But I think that could very well just be a perception issue, a reference issue. The fact that we don't really have a lot of experiences to compare it to that are that crazy, but it could just be the beginning.
@@ -1406,7 +1412,13 @@ See the speed of light, the electromagnetic part of it is not what's doing it. W
 I know they're talking about it. I am aware of that.
 
 [01:49:54] David B. Sereda:  
-Okay, so like here's one of the you know this is one of the ways I could explain it, and it's there were studies done in Florida by his name is David Cole, computer scientist who connects human brainwaves to EEGs and dolphins, and when the dolphins get near the humans,
+Okay, so like here's one of the you know this is one of the ways I could explain it, and it's there were studies done in Florida by his name is David Cole, computer scientist who connects human brainwaves to EEGs and dolphins,
+
+[01:50:11] Art Bell:  
+Okay.
+
+[01:50:11] David B. Sereda:  
+and when the dolphins get near the humans,
 
 [01:50:14] Art Bell:  
 Yes.

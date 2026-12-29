@@ -69,10 +69,10 @@ Ah, yes. Now, be careful what you tell me here because I have it on hard drive. 
 Oh well, what I have to say won't ruin anything for you. Okay. Who is it that he's been a regular guest? The geologist from California who has learned to predict quakes and it was actually even suspended.
 
 [00:27:48] Art Bell:  
-Oh, he was the county geologist, right? For up in the Bay Area. It'll hit me. Anyway, I know who you're talking about. Yes. Yeah.
+Oh, he was the county geologist, right? For up in the Bay Area. It'll hit me. Anyway, I know who you're talking about. Yes.
 
-[00:27:58] Caller 2 (Dennis):  
-Anyway, the movie kind of has to do with some kind of visionary or farsighted geologist there in California who they pretty much get treated the same way. They must have been whoever wrote that must have been paying attention to your program or him because those with the foresight pretty much get treated the same way, same reaction.
+[00:27:57] Caller 2 (Dennis):  
+Yeah. Anyway, the movie kind of has to do with some kind of visionary or farsighted geologist there in California who they pretty much get treated the same way. They must have been whoever wrote that must have been paying attention to your program or him because those with the foresight pretty much get treated the same way, same reaction.
 
 [00:28:21] Art Bell:  
 Yes. And yes. Well, messengers are always shot.

@@ -743,10 +743,10 @@ As a technician slash physicist, I don't really think that the labels matter so 
 
 Every government agency that I have contacted, and there have been several over the years, have denied having any records on Bob. In fact, one person that Stan has contacted himself in regard to Bob's bankruptcies, either Stan or some of the people who are working with Stan, confirmed for Stan that Bob was in fact working on classified projects.
 
-Now, some people showed up in Los Alamos with people that asking questions of people that Lazar knew. The questions began with this: "We're looking for dirt on Bob Lazar." That's sort of a pejorative running for an investigation.
+Now, some people showed up in Los Alamos with people that asking questions of people that Lazar knew. The questions began with this: "We're looking for dirt on Bob Lazar." That's sort of a pejorative beginning for an investigation.
 
 [01:16:34] Stanton Friedman:  
-I don't know why that connected with me. As a matter of fact, I got some feedback that indicated somebody was blaming that on me, and it had nothing to do with me.
+That wasn't from me, George. I don't know why that connected with me. As a matter of fact, I got some feedback that indicated somebody was blaming that on me, and it had nothing to do with me.
 
 [01:16:43] George Knapp:  
 Well, let me put it this way, Stan: is that in the communications that you and I have had, especially concerning the bankruptcy, which I think you know, sometimes you go too far. Not not necessarily you, but investigators, in the sense of how much you can invade a person's privacy, as Art was alluding to earlier, because a person has had a bankruptcy doesn't necessarily mean he's a bad person.
@@ -929,8 +929,11 @@ So it's easy to be a debunker. There are three basic rules: don't bother me with
 [01:32:25] Caller 5:  
 Well, how do you explain that the dates used on the 1952 Eisenhower briefing document are written in this strange, mistaken style that William Moore used in his own correspondence?
 
-[01:32:36] Art Bell:  
-Stop over there. Thank you. Go ahead and respond to that.
+[01:32:37] Stanton Friedman:  
+Well, the notion-
+
+[01:32:38] Art Bell:  
+All right, we'll have to hold it there. Thank you. Go ahead and respond to that.
 
 [01:32:40] Stanton Friedman:  
 Yeah, you know the date format in the briefing is indeed a little unusual. 18 November, comma 1952. It's the comma that bothers some people. I have found that identical format used by two directors of the CIA, and they're members of MJ-12, and around the same time frame, it's not that unusual a date format.
@@ -1023,7 +1026,13 @@ But other parts of that, you know, forget the alien invaders routine.
 Yeah, you're following up on this, aren't you? You sent it to the Vatican.
 
 [01:36:00] Stanton Friedman:  
-I've got a guy who was going to the Vatican, a scientist, an outstanding scientist, as a matter of fact, and was interested in UFOs, and so I'm hoping that he will get a chance to check it out. There is a name given in it. I forget, Giuseppe DiAngelo, something like that. And we're going to check on that as the first place to start.
+I've got a guy who was going to the Vatican, a scientist, an outstanding scientist, as a matter of fact, and was interested in UFOs, and so I'm hoping that he will get a chance to check it out. There is a name given in it. I forget, Giuseppe DiAngelo, something like that.
+
+[01:36:18] Art Bell:  
+Something like that.
+
+[01:36:19] Stanton Friedman:  
+And we're going to check on that as the first place to start.
 
 [01:36:23] Art Bell:  
 All right, good. Well, we'll look for a follow-up to that. And I forgot. I've now forgotten the second part of his question.

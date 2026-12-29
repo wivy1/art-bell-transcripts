@@ -842,10 +842,10 @@ One of the more difficult things in what you do and what remote viewers do appea
 It's true. You can see events that are in the close timeline. Let's say events that are going to be in a three-month time period. They're much, much easier. Earth sensitives, of which there are now thousands of them in the world, that write to me on a regular basis. And there's multiple networks of them. And as a quake is going to occur, they physically react to a quake or a volcano-
 
 [01:16:02] Art Bell:  
-In some way.
+In some way. Yes.
 
 [01:16:03] Gordon-Michael Scallion:  
-Yes. And they can kind of tune in and say, you know, within, you know, a few days or a week, we're going to have this event. So, you know, they're just like a little barometer, and that's a close-in time frame. When you look at a long time frame, unless you have a particular vision that shows you a current newspaper, for example, when I predicted Northridge and Kobe and Andrew, I actually saw newspapers, and so for me, it was- that was like, you know, a little blessing.
+And they can, they can kind of tune in and say, you know, within, you know, a few days or a week, we're going to have this event. So, you know, they're just like a little barometer, and that's a close-in time frame. When you look at a long time frame, unless you have a particular vision that shows you a current newspaper, for example, when I predicted Northridge and Kobe and Andrew, I actually saw newspapers, and so for me, it was- that was like, you know, a little blessing.
 
 [01:16:37] Art Bell:  
 And a gift.

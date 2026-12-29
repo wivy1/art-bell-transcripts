@@ -2114,7 +2114,13 @@ But, ma'am, this is new. I mean, mostly before this, the reasoned action would b
 Yeah, to me, it seems better if you're going to go, though, take the sucker with you.
 
 [02:19:19] Art Bell:  
-Yes, ma'am. Well, that's what they did on Flight 93. You see, they knew they were going to go one way or the other, and they decided they'd go the other. And if that's not worth a Medal of Honor, the civilian equivalent, at least, of the Medal of Honor. I would urge all of you to begin writing to your Congresspeople, your senators, and it should begin immediately. The men of Flight 93, the women too, the passengers, who decided, at the expense of their own lives, at the expense of their own families, some of those people, those men had two-year-olds, two-month-olds with them. They knew what was going to happen, and they decided it isn't going to happen. By God, this plane is going down, but it's not going down on the White House. It's not going down on Washington, D.C., and they deserve medals and a lot of recognition now. East of the Rockies, you're on the-
+Yes, ma'am. Well, that's what they did on Flight 93. You see, they knew they were going to go one way or the other, and they decided they'd go the other. And if that's not worth a Medal of Honor, the civilian equivalent, at least, of the Medal of Honor. I would urge all of you to begin writing to your Congresspeople, your senators, and it should begin immediately. The men of Flight 93, the women too, the passengers, who decided, at the expense of their own lives, at the expense of their own families, some of those people, those men had two-year-olds, two-month-olds with them. They knew what was going to happen, and they decided it isn't going to happen. By God, this plane is going down, but it's not going down on the White House. It's not going down on Washington, D.C., and they deserve medals and a lot of recognition now. East of the Rockies, you're on the air.
+
+[02:20:14] Caller 36:  
+Hello.
+
+[02:20:15] Art Bell:  
+Hello.
 
 [02:20:16] Caller 36:  
 How are you doing?

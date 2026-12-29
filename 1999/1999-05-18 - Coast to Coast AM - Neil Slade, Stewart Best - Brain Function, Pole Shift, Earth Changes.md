@@ -336,8 +336,20 @@ Nothing happens.
 [00:23:52] Art Bell:  
 All right. So these are the basic functions: breathing, heartbeat, all the other basic-
 
-[00:24:00] Neil Slade:  
-Body temperature, fight or flight response. Now, on this innermost part of the brain, the brainstem or the reptile brain.
+[00:24:01] Neil Slade:  
+Body temperature,
+
+[00:24:02] Art Bell:  
+Yeah.
+
+[00:24:03] Neil Slade:  
+fight or flight response.
+
+[00:24:04] Art Bell:  
+Yeah.
+
+[00:24:05] Neil Slade:  
+That's all on this innermost part of the brain, the brainstem or the reptile brain.
 
 [00:24:09] Art Bell:  
 All right, then let's take a second and talk about the rest of the brain, which is the bigger part of it, and that's where you come in, really.
@@ -874,7 +886,13 @@ Oh, I would think probably at least that, probably even more.
 And so, if I just heard you correctly, you're saying the Earth's surface would move, but the atmosphere wouldn't. The net effect, though, would be atmosphere moving by us, or us actually- It wouldn't make any difference. The net effect would be stupendous winds.
 
 [00:51:26] Stewart Best:  
-Yes, yes. In fact, it would. The atmosphere would actually begin to roll back as the surface of the Earth accelerates in the shift, because the atmosphere cannot keep up with it. It begins to roll back, and it creates a huge vacuum area.
+Yes, yes. In fact, it would. The atmosphere would actually begin to roll back as the surface of the Earth accelerates in the shift,
+
+[00:51:37] Art Bell:  
+My.
+
+[00:51:37] Stewart Best:  
+because the atmosphere cannot keep up with it. It begins to roll back, and it creates a huge vacuum area.
 
 [00:51:44] Art Bell:  
 For the first time, I understand this.
@@ -3030,7 +3048,13 @@ Okay.
 Gives it a little more veracity, I think.
 
 [03:10:38] Caller 13:  
-All right, and you also said earlier that in the Bible, that it specifically targeted the United States for being destroyed. Can you tell me where you got that?
+All right, and you also said earlier that in the Bible, that it specifically targeted the United States for being destroyed?
+
+[03:10:50] Stewart Best:  
+Yes.
+
+[03:10:51] Caller 13:  
+Can you tell me where you got that?
 
 [03:10:52] Stewart Best:  
 Well, you'll find that in Isaiah chapter 47, Jeremiah chapter 50, 51, Revelation chapter 17, and Revelation 18. The code word is Babylon.

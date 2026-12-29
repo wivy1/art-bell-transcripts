@@ -830,7 +830,13 @@ I'm sure that he and we will be communicating again after this project.
 It's possible.
 
 [00:59:27] Edward A. Dames:  
-Let's see. Let me start in on this. Essentially, the revelation at Fatima in 19- beginning in 1917 was three parts. Two parts of which the Catholic Church made public eventually. The third part, also called the third secret of Fatima, they did not, even though the apparition, which was judged to be a miracle by the Catholic Church and sanctified miracle. Even though the apparition that generated the original information requested through one of the girls who - and I can't remember the names - requested that this third part be made public no later than 1960. And it was not by the Catholic Church.
+Let's see. Let me start in on this. Essentially, the revelation at Fatima in 19- beginning in 1917 was three parts. Two parts of which the Catholic Church made public eventually.
+
+[00:59:49] Art Bell:  
+Mm-hmm.
+
+[00:59:50] Edward A. Dames:  
+The third part, also called the third secret of Fatima, they did not, even though the apparition, which was judged to be a miracle by the Catholic Church and sanctified miracle. Even though the apparition that generated the original information requested through one of the girls who - and I can't remember the names - requested that this third part be made public no later than 1960. And it was not by the Catholic Church.
 
 [01:00:23] Art Bell:  
 According to Father Martin, the popes who have been in place have read it and individually have decided not to release it, going against the advice from the apparition itself for whatever reason. I presume you know why.
@@ -1197,13 +1203,7 @@ Stan said that?
 Yeah, yeah, and I think the Bible suggests that will be so, and that that will - that person will be some sort of false prophet. You know, I'm no biblical scholar. I just listen to people on both sides of all this. And so, if you were to actually name, you would do that. You would if you determined who it was, you would name the Antichrist?
 
 [01:37:49] Edward A. Dames:  
-Yes. No, I- No, wait. Now, the Antichrist we've already researched. When we target that as a - in the collective unconscious, which is the arena we call it the Matrix, is our technical term in TRV. That's the arena in which we work. The idea of the Antichrist is a field effect, and it is found in all mankind. It is found in the hearts of all men.
-
-[01:38:14] Art Bell:  
-Okay.
-
-[01:38:15] Edward A. Dames:  
-The idea of the beast is something else that we have not researched. We have looked at the idea of 666 as an idea. That we do know, and we're confident of, equates to money, physical money. Now some people have said that's the mark of the beast. It is not. 666 equates purely to money.
+Yes. No, I- No, wait. Now, the Antichrist we've already researched. When we target that as a - in the collective unconscious, which is the arena we call it the Matrix, is our technical term in TRV. That's the arena in which we work. The idea of the Antichrist is a field effect, and it is found in all mankind. It is found in the hearts of all men. It's a field, okay? The idea of the beast is something else that we have not researched. We have looked at the idea of 666 as an idea. That we do know, and we're confident of, equates to money, physical money. Now some people have said that's the mark of the beast. It is not. 666 equates purely to money.
 
 [01:38:41] Art Bell:  
 To money.

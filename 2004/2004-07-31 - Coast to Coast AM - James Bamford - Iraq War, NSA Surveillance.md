@@ -455,7 +455,13 @@ Well, originally, like I'm quite spiritual, and I'm kind of nervous talking on t
 So then what this light was, this light then was the horrid cast off of whatever you cleansed with the energy. That's what it is.
 
 [00:33:27] Caller 6:  
-Yes. Yeah. Yeah. I mean, I know it sounds strange, but now I have the ability to basically, I can create basically like stars.
+Yes.
+
+[00:33:28] Art Bell:  
+Aha!
+
+[00:33:29] Caller 6:  
+Yeah. Yeah. I mean, I know it sounds strange, but now I have the ability to basically, I can create basically like stars.
 
 [00:33:36] Art Bell:  
 Huh.

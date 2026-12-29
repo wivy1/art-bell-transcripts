@@ -821,10 +821,16 @@ And that is due to the levels of radiation which result from a nuclear explosion
 The electromagnetic pulse.
 
 [01:03:00] Marcus Allen:  
-Pulse. It's part of the electromagnetic spectrum, of which we use visible light as part of it. Okay, but yes.
+Pulse. It's part of the electromagnetic spectrum, of which we use visible light as part of it-
+
+[01:03:08] Art Bell:  
+Okay, but-
+
+[01:03:08] Marcus Allen:  
+To see our way around.
 
 [01:03:09] Art Bell:  
-Okay, but a satellite, of course, in geosynchronous orbit in the Clarke belt has got to stay in the Van Allen belt, virtually, as you just mentioned, all the time.
+Yes, okay, but a satellite, of course, in geosynchronous orbit in the Clarke belt has got to stay in the Van Allen belt, virtually, as you just mentioned, all the time.
 
 [01:03:19] Marcus Allen:  
 That's correct.
@@ -1795,10 +1801,16 @@ He had died in early 1967. It was an operation that went wrong. He died. As a re
 It did.
 
 [01:50:57] Marcus Allen:  
-Yes, there were various factions who were trying, who were competing for ascendancy within the Russian space program. Nobody had actually got there. It was in a degree of confusion. The Russian system of government, as we all know, was very different from the democracies of the West. The question I would always say at that point is: Yes, the Russians could have blown the whistle, and they would have gained great political capital if they had been correct. But the point is, who would have had a the technical knowledge that what they were watching from the Apollo landings was incorrect?
+Yes, there were various factions who were trying, who were competing for ascendancy within the Russian space program. Nobody had actually got there. It was in a degree of confusion. The Russian system of government, as we all know, was very different from the democracies of the West. The question I would always say at that point is: Yes, the Russians could have blown the whistle, and they would have gained great political capital if they had been correct. But the point is, who would have had a the technical knowledge that what they were watching from the Apollo landings-
 
-[01:51:32] Art Bell:  
-They were fooled too.
+[01:51:33] Art Bell:  
+Are you saying they were-
+
+[01:51:34] Marcus Allen:  
+Was incorrect?
+
+[01:51:35] Art Bell:  
+They were fooled too?
 
 [01:51:36] Marcus Allen:  
 I'm saying they were fooled too because there was nobody who had a the knowledge and b the political clout to be able to approach the Russian Politburo, either head of the Communist Party, and convince them that they should go public with this. That there was nobody who could do it. We all watched it. I watched it live. I'm sure you watched it live. Millions of people, 600 million people, were told watched it live. Indeed. A better question would be, why didn't anybody in the West blow the whistle? Why didn't any of the photographers who watched the films and the photographs? Well, now. Well, why didn't any of the scientists blow the whistle?
@@ -2230,7 +2242,13 @@ Yeah.
 What did you think about that?
 
 [02:18:24] Marcus Allen:  
-My immediate reaction was the headline, but the fist has landed. I'm thinking, okay, guys. Yes, if you go poking somebody with a Bible, which is a holy book, either you're going to respect it, and you're going to, you know, if somebody says, "Would you swear on the Bible?" That's what we have to do when we go to court. We swear we will tell the whole truth, etc., etc. And we swear on the Bible because it is believed that we will tell the truth if we do so. Maybe the astronaut in question, Buzz Aldrin, objected to this. Maybe. Decided that.
+My immediate reaction was the headline, but the fist has landed. I'm thinking, okay, guys. Yes, if you go poking somebody with a Bible, which is a holy book, either you're going to respect it, and you're going to, you know, if somebody says, "Would you swear on the Bible?" That's what we have to do when we go to court. We swear we will tell the whole truth, etc., etc.
+
+[02:18:49] Art Bell:  
+That's right. That's right.
+
+[02:18:50] Marcus Allen:  
+And we swear on the Bible because it is believed that we will tell the truth if we do so. Maybe the astronaut in question, Buzz Aldrin, objected to this. Maybe. Decided that.
 
 [02:19:03] Art Bell:  
 Maybe. Maybe a lot of other things too. You know, a lot of the astronauts who've come back have had real serious problems-problems with their marriages, problems with drinking, problems with-I mean, real problems in life. Yeah. You know, everybody else problems, but they've had a disproportionate number of these problems, and a lot of people think that it's because they've had to live the lie.

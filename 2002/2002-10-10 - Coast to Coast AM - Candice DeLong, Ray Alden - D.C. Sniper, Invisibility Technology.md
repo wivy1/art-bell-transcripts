@@ -789,8 +789,8 @@ Well, you know, there's a lot of that running around right now. I mean, I've had
 [01:01:53] Ray Alden:  
 I can't I don't know firsthand of any information like that. I would say certainly on a two-dimensional level, I would agree that there's lots of stuff in the public domain about two-dimensional things where you can change color and the chameleon type of approach.
 
-[01:02:07] Art Bell:  
-Yes. All right. Hold on, Ray. While we're at the bottom of the hour, we'll be right back from the High Desert. This is Coast to Coast AM. I'm Art Bell.
+[01:02:06] Art Bell:  
+Chameleon. Yes. All right. Hold on, Ray. Well, we're at the bottom of the hour, we'll be right back from the High Desert. This is Coast to Coast AM. I'm Art Bell.
 
 [01:03:44] Ross Mitchell:  
 Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
@@ -1876,7 +1876,13 @@ Well, it's not really my specialty, but I believe that politically at this point
 I would tend to agree with you. West of the Rockies, you're on the air with Ray Alden. Hello. Oh, I'm sorry, I didn't hit the button. Now you're on the air, West of the Rockies.
 
 [02:18:33] Caller 4:  
-Yeah, hi, Art. I've got a comment before I ask my question. Ray, Ray, are you in the U.S.?
+Yeah, hi, Art. I've got a comment before I ask my question.
+
+[02:18:36] Art Bell:  
+Okay.
+
+[02:18:36] Caller 4:  
+Ray, Ray, are you in the U.S.?
 
 [02:18:38] Ray Alden:  
 I am.
@@ -2362,7 +2368,13 @@ Very good. Very, very, very good, Ray. Not much time. How would you answer that?
 Yeah, these are all different areas of signature management that are being addressed by other people.
 
 [02:46:21] Art Bell:  
-Oh, really? Really? Yeah, there are people working on this.
+Oh, really? Really?
+
+[02:46:23] Ray Alden:  
+Yeah.
+
+[02:46:23] Art Bell:  
+There, there are people working on this.
 
 [02:46:26] Ray Alden:  
 Sure. There's wake minimization, sound minimization. There's all kinds of signature control aspect and aspects of signature control.

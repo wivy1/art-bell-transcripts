@@ -1979,7 +1979,19 @@ Well, hi. This is Tom in San Diego.
 Yo, Tom.
 
 [02:29:15] Caller 15 (Tom):  
-Hi. I had two questions. One, Art, you had a guest a month ago or longer that talked about orbital solar transmission to Earth. That's my second question. My first question though was my solar panels. Half of the expense was the installation because of the brackets needed to remove the heat from the roof. You needed an air space there so you didn't cook your roof. And the quantum dot theory is there something about the heat retention or transmission through it that it would be a direct application? Might have to be looked out for.
+Hi. I had two questions. One, Art, you had a guest a month ago or longer that talked about orbital solar transmission to Earth. That's my second question. My first question though was my solar panels. Half of the expense was the installation because of the brackets needed to remove the heat from the roof. You needed an air space there so you didn't cook your roof.
+
+[02:29:37] Art Bell:  
+Right.
+
+[02:29:37] Caller 15 (Tom):  
+And the quantum dot theory is there something about the heat retention or transmission through it that it would-
+
+[02:29:44] Douglas Mulhall:  
+Ah, excellent question.
+
+[02:29:44] Caller 15 (Tom):  
+would be a direct application? Might have to be looked out for.
 
 [02:29:48] Art Bell:  
 All right. Take number two first, Douglas.
@@ -1988,7 +2000,25 @@ All right. Take number two first, Douglas.
 Well, the beauty of these three dimensional quantum dots is that they can move this stuff without this tremendous heat generation, and so that problem goes away very quickly. And also remember, we're not talking about thermal solar here; we're talking about photovoltaics. So you don't necessarily have to put things off of your roof to have this avoid this heat transfer. That's more with thermal solar rather than photovoltaics. But even photovoltaics do have that issue currently, but that issue is about to go away.
 
 [02:30:28] Art Bell:  
-Okay. And now the first question. Certainly, there have been many lately that have told us about the possibility of orbiting solar collection stations and then microwaving that power to ground stations.
+Okay. And now the first question. Certainly, there have been many lately that have told us about the possibility of orbiting solar collection stations
+
+[02:30:39] Douglas Mulhall:  
+Right.
+
+[02:30:39] Art Bell:  
+and then microwaving
+
+[02:30:40] Douglas Mulhall:  
+Yeah.
+
+[02:30:40] Art Bell:  
+that power to the-
+
+[02:30:42] Douglas Mulhall:  
+Yeah.
+
+[02:30:42] Art Bell:  
+to ground stations.
 
 [02:30:42] Douglas Mulhall:  
 Absolutely. And the answer is why bother?

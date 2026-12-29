@@ -446,7 +446,13 @@ Okay. Last human laid off. Dow rockets to 90,000.
 Yeah. By then, I guess the machines will have taken over, huh? Entirely.
 
 [00:32:38] Caller 7 (Dave):  
-Probably so. If corporate America has its way. Say, I'd love to hear you talk, discuss your impressions of South Africa some night.
+Probably so.
+
+[00:32:39] Art Bell:  
+Yeah.
+
+[00:32:39] Caller 7 (Dave):  
+If corporate America has its way. Say, I'd love to hear you talk, discuss your impressions of South Africa some night.
 
 [00:32:49] Art Bell:  
 I can give you one word.
@@ -1676,7 +1682,13 @@ And we find those many times when people have been in comas or nursing home situ
 Let me tell you something. Maybe this will resonate with you, and maybe not. But there's a great deal of current research to indicate it's not talked about a lot, but to indicate after somebody has undergone a very invasive procedure, for example, a heart bypass operation, that on the other side, once they've recovered and the blood is circulating around just fine. They're not the same. That their personality has materially altered. Are you familiar with that?
 
 [01:38:24] Diana Burney:  
-I'm not familiar with the research, but frequently people that undergo anesthetic or invasive procedures do have entities come in because they are their auric field, that area that protects us around electromagnetically around us. They're vulnerable.
+I'm not familiar with the research, but frequently people that undergo anesthetic or invasive procedures
+
+[01:38:32] Art Bell:  
+Yes.
+
+[01:38:33] Diana Burney:  
+Do have entities come in because they are their auric field, that area that protects us around electromagnetically around us. They're vulnerable.
 
 [01:38:44] Art Bell:  
 They're vulnerable. And-
@@ -1838,7 +1850,13 @@ We didn't think very much.
 Somebody didn't like the work you were doing.
 
 [01:47:48] Ginny Porter:  
-Yeah, a lot of somebodies. Seriously, though, of the entities, these very, very high level energies that we're working with were actually creating problems for us.
+Yeah, a lot of somebodies. Seriously, though,
+
+[01:47:52] Art Bell:  
+Really?
+
+[01:47:52] Ginny Porter:  
+Of the entities, these very, very high level energies that we're working with were actually creating problems for us.
 
 [01:48:03] Art Bell:  
 So your work can be dangerous.
@@ -1994,7 +2012,19 @@ Yes, we have a lot of people calling us because their homes don't sell, aren't s
 Divorce energy.
 
 [01:52:56] Diana Burney:  
-And if people are in a home that had bickering and divorce, even a divorce situation, but constant violence or you know negativity, then that's imprinted in the energy of the home, and the next people that move into it have are just living in the same energy.
+And if people are in a home that had bickering and divorce, even a divorce situation,
+
+[01:53:04] Art Bell:  
+Yes.
+
+[01:53:04] Diana Burney:  
+But constant violence or you know negativity,
+
+[01:53:08] Art Bell:  
+Yes.
+
+[01:53:08] Diana Burney:  
+Then that's imprinted in the energy of the home, and the next people that move into it have are just living in the same energy.
 
 [01:53:17] Art Bell:  
 Yes. That makes sense. That absolutely makes sense.

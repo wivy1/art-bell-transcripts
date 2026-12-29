@@ -212,7 +212,13 @@ Yes. The one thing that does bother me is after that, after I've finished myself
 All right, well, not necessarily me. Actually, sir, it doesn't sound like you have any dilemma at all. It sounds to me as though you're squarely in favor of cloning, for personal organs and for those of others as well. Yeah, cloning. There's another one. There's a lot of news going on right now. So many big stories that it's really not possible to properly and appropriately follow them all. I mean, these are all big stories that, on their own, deserve almost full-time attention. Our war. What's going on in the Middle East? What's going on with the environment? What's going on with cloning? There are so many things that deserve almost full-time individual attention, and yet they're all happening at once. Surprised? East of the Rockies, you are on the air. Good morning.
 
 [00:23:20] Caller 6 (Eric):  
-Good morning, Art. Hi. This is Eric out in Florida.
+Good morning, Art.
+
+[00:23:21] Art Bell:  
+Hi.
+
+[00:23:21] Caller 6 (Eric):  
+This is Eric out in Florida.
 
 [00:23:22] Art Bell:  
 Hello, Eric.
@@ -1634,10 +1640,10 @@ Well, I think what we're going to get once the money is appropriated is differen
 Well, I'm not so sure how we get this kind of thing into the public arena. I suppose programs like this would be about the only way to force it, literally force it in. All right, we're short on time. Earth Rising is available pretty much nationwide. Certainly `Amazon.com`, where you can get a great buy on it. You've got another publication, sort of a follow-up to that, coming out shortly. When will that be out?
 
 [02:28:00] Nicholas J. Begich:  
-That's going to come out hopefully by April, maybe a little sooner than that. The way things are shaping up right now. Okay.
+That's going to come out hopefully by April, maybe a little sooner than that. The way things are shaping up right now.
 
-[02:28:05] Art Bell:  
-Is there any way for people to get in touch with you if they have questions?
+[02:28:04] Art Bell:  
+Okay. Is there any way for people to get in touch with you if they have questions?
 
 [02:28:10] Nicholas J. Begich:  
 Absolutely. My toll-free number is 888-690-1277, and my website is `www.earthpulse.com`, which is also linked to yours this evening.

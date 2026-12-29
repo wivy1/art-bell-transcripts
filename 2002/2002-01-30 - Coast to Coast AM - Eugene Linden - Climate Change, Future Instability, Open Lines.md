@@ -1873,10 +1873,10 @@ I mean, that's the that's I mean the disenfranchisement, feeling of alienation, 
 Yes, but it might not take a great deal of the instability you've been talking about tonight to start.
 
 [02:35:14] Eugene Linden:  
-That just increases the population to draw from, and that's the problem. Yeah. Okay.
+That just increases the population to draw from, and that's the problem.
 
-[02:35:20] Art Bell:  
-Wildcard line, you're on the air with Eugene Linden. Hello. Hello. Hello, sir.
+[02:35:17] Art Bell:  
+Yeah. Yeah. Yeah. Okay. Wildcard line, you're on the air with Eugene Linden. Hello. Hello. Hello, sir.
 
 [02:35:25] Caller 14 (Matt):  
 Yes, how are you doing?

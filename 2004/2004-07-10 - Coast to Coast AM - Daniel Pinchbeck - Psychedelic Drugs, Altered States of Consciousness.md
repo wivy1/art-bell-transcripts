@@ -311,7 +311,13 @@ Yes.
 Yes. Hi, this is James in Port Arthur, Texas.
 
 [00:40:03] Art Bell:  
-James, you're going to have to yell at me. You're not too loud. Okay. Oh, that's much better.
+James, you're going to have to yell at me. You're not too loud.
+
+[00:40:05] Caller 6 (James):  
+Okay.
+
+[00:40:06] Art Bell:  
+Oh, that's much better.
 
 [00:40:06] Caller 6 (James):  
 I wanted to say maybe the reason we haven't heard from any of these other civilizations is maybe you've heard of the chaos theory.
@@ -1544,13 +1550,19 @@ Oh, hi, Art. This is Jeremy calling from Baton Rouge, listening at 1150 AM I hav
 Absolutely.
 
 [02:19:27] Caller 7 (Jeremy):  
-It's been fantastic, and I had a comment that experience that your guest was talking about synchronicity and psychic events after experiences with hallucinogenics. I have had those exact experiences a few times. I found that to be really amazing. First of all, go ahead.
+It's been fantastic, and I had a comment that experience that your guest was talking about synchronicity and psychic events after experiences with hallucinogenics. I have had those exact experiences a few times. I found that to be really amazing. First of all-
+
+[02:19:46] Daniel Pinchbeck:  
+Yeah, I mean-
+
+[02:19:47] Caller 7 (Jeremy):  
+Go ahead.
 
 [02:19:48] Daniel Pinchbeck:  
-Go ahead. Yeah.
+Go ahead.
 
 [02:19:50] Caller 7 (Jeremy):  
-Go ahead.
+Yeah, go ahead.
 
 [02:19:51] Daniel Pinchbeck:  
 Oh no, I mean, for me, that's just become very commonplace. I mean, many, many people I've spoken to. People talk about the one phrase I heard, which I really liked, was the synchronicity drop. You know that for a while it's like your kind of psychic, you know, voltage meter is amped up, and these things are kind of you know things start flowing, synchronicities happen, and then you know you get a little too self confident or ego involved in the whole thing, and the whole thing kind of collapses on you.

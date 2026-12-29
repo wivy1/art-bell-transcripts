@@ -236,7 +236,13 @@ I saw an infomercial tonight, and I'm not going to name a company, but I thought
 Okay.
 
 [00:30:06] Caller 4 (Bill):  
-They were talking about people who live very, very old and without wrinkles, and they mentioned certain areas of Japan, and they specifically mentioned Okinawa, and I remember that you'd lived there for a long time,
+They were talking about people who live very, very old and without wrinkles, and they mentioned certain areas of Japan, and they specifically mentioned Okinawa, and I remember-
+
+[00:30:17] Art Bell:  
+That's right.
+
+[00:30:18] Caller 4 (Bill):  
+-that you'd lived there for a long time,
 
 [00:30:19] Art Bell:  
 A decade, sir.
@@ -1208,10 +1214,10 @@ I'm referring, of course, to the study done in the early 1900s about a loss of w
 Well, I'm not sure that I don't see why it couldn't be done if somebody wanted to do it. But you know what I find fascinating about this is that I think that this is medicine's or science's attempt, you know, to it's an old study to answer an age-old question, and that is what left.
 
 [02:01:30] Art Bell:  
-Left?
+What left? Yeah.
 
-[02:01:30] Janis Amatuzio:  
-What left? What left? And you know, I don't know that we are ever going to be any better at measuring. But as you and I have been talking the last hour or two, I think we're beginning to understand. We're understanding, and that understanding is really coming through what is for us an unlikely source, and that is stories. I know in other cultures, sometimes Native American cultures, stories play a very important role in helping us find meaning.
+[02:01:31] Janis Amatuzio:  
+What left? And you know, I don't know that we are ever going to be any better at measuring. But as you and I have been talking the last hour or two, I think we're beginning to understand. We're understanding, and that understanding is really coming through what is for us an unlikely source, and that is stories. I know in other cultures, sometimes Native American cultures, stories play a very important role in helping us find meaning.
 
 [02:02:06] Art Bell:  
 Indeed.

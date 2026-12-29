@@ -1429,7 +1429,19 @@ Well, that'll take things right down to the ground. If you had a 300 mile an hou
 I live on the islands. I mean, I live in the Hawaiian Islands, and when even 130 mile, 120 mile an hour wind is still in the island of Hawaii, has left. It's still never recovered from a storm fifteen twenty years ago.
 
 [02:06:48] Art Bell:  
-Yes, and further out in the Pacific, where typhoons have a longer time to build, I've seen them dealing Ed with 200 plus mile per hour winds. You know, once a typhoon is that right? Oh yeah, once it's built all the way across the Pacific, you can get hit on Wake Island or you know the Philippines or any of the coastal areas in Southeast Asia or even Asia can get slammed with just monster typhoons.
+Yes, and further out in the Pacific, where typhoons have a longer time to build, I've seen them dealing Ed with 200 plus mile per hour winds. You know, once a typhoon-
+
+[02:07:02] Edward A. Dames:  
+Is that right?
+
+[02:07:02] Art Bell:  
+Oh yeah.
+
+[02:07:03] Edward A. Dames:  
+I didn't know that.
+
+[02:07:03] Art Bell:  
+Once it's built all the way across the Pacific, you can get hit on Wake Island or you know the Philippines or any of the coastal areas in Southeast Asia or even Asia can get slammed with just monster typhoons.
 
 [02:07:18] Edward A. Dames:  
 Well, we're not talking planet wide now because we don't know the zones of inundation. We don't know the zones, but we can remote view sanctuaries. We can do that for ourselves and for others. So we know, for instance, and I've said this many times, one of the places, the places that you need to be are high, or very far inland. There's got to be a lot of fresh water. There's got to be protection. You can get on the ground, and you need to be around people that aren't going to rape, plunder, and pillage when the lights go out.

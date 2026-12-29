@@ -1498,22 +1498,25 @@ And I think we're now getting back toward that which you really can't fully talk
 Yeah, that's right.
 
 [01:31:14] Art Bell:  
-I catch on quickly. All right, Father. A lot of people on the phone lines, and I've really got to get to them. East of the Rockies, you're on the air with Father Malachi Martin. Hello, where are you, please?
+I catch on quickly. All right, Father. A lot of people on the phone lines, and I've really got to get to them. East of the Rockies, you're on the air with Father Malachi Martin. Hello, where are you, please? Hello there.
 
-[01:31:26] Caller 2 (Bruce):  
-Hello there.
+[01:31:27] Caller 2 (Bruce):  
+Hello.
 
 [01:31:27] Art Bell:  
-Hello. Yes, you're on the air.
+Yes, you're on the air.
 
 [01:31:28] Caller 2 (Bruce):  
 Yes, this is Bruce from Chicago.
 
 [01:31:30] Art Bell:  
-Hi, Bruce. Bruce, good morning.
+Hi, Bruce.
 
-[01:31:32] Caller 2 (Bruce):  
-It's an honor to talk to Father Martin. He's my favorite guest.
+[01:31:31] Malachi Martin:  
+Bruce.
+
+[01:31:31] Caller 2 (Bruce):  
+Good morning. It's an honor to talk to Father Martin. He's my favorite guest.
 
 [01:31:35] Malachi Martin:  
 Hi, Bruce.
@@ -1852,13 +1855,19 @@ But don't get it
 Because there's just too much to be done.
 
 [01:43:27] Art Bell:  
-I understand. First-time caller line. You're on the air with Father Malachi Martin in Manhattan. Hello. Yes. I can barely hear you.
+I understand. First-time caller line. You're on the air with Father Malachi Martin in Manhattan. Hello.
+
+[01:43:33] Caller 5 (Keith):  
+Yes.
+
+[01:43:34] Art Bell:  
+I can barely hear you.
 
 [01:43:36] Caller 5 (Keith):  
 Yes, my name is Keith.
 
 [01:43:37] Malachi Martin:  
-I can barely hear from two.
+I can barely hear him too.
 
 [01:43:38] Art Bell:  
 Yeah, you're going to have to yell at us, sir.

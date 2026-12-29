@@ -650,10 +650,22 @@ Yeah, in Colombia. In Colombia, there are roving bands of vampires right now tha
 Wow.
 
 [00:36:27] Art Bell:  
-Yeah. Wow.
+Yeah.
 
 [00:36:28] Caller 8:  
-Yeah. Wow. This is also. It's also real. Unbelievable. Unbelievable, but believable.
+That's amazing.
+
+[00:36:28] Art Bell:  
+Wow.
+
+[00:36:29] Caller 8:  
+Yeah. Wow. That's all I can say to that, you know.
+
+[00:36:29] Art Bell:  
+It's also, it's also real.
+
+[00:36:31] Caller 8:  
+Unbelievable. Unbelievable, but believable.
 
 [00:36:34] Art Bell:  
 It's an unusual world, sir.
@@ -2429,10 +2441,16 @@ Right.
 All we can do is pray. We're doing the right thing.
 
 [02:38:37] Art Bell:  
-Wildcard line, you're on the air with Eric Burdon. Good morning. Hello.
+Wildcard line, you're on the air with Eric Burdon. Good morning.
 
-[02:38:42] Caller 19 (Mike):  
-Hello. Yeah, you got me here, Petaluma.
+[02:38:41] Caller 19 (Mike):  
+Hello.
+
+[02:38:42] Art Bell:  
+Hello.
+
+[02:38:43] Caller 19 (Mike):  
+Yeah, you got me here, Petaluma.
 
 [02:38:44] Art Bell:  
 I do.

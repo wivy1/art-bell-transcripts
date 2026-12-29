@@ -1283,7 +1283,7 @@ I can't tell you who I am.
 That's fine.
 
 [01:27:23] Caller 4:  
-KPE out of Chico, California.
+KPAY out of Chico, California.
 
 [01:27:27] Art Bell:  
 Okay.

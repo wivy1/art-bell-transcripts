@@ -719,7 +719,13 @@ Good morning, everybody. Major Ed Dames, PSI TECH's Ed Dames, is our guest. We'v
 Art, I think you're going to see the price of gold go up to $2,000 an ounce before too long.
 
 [01:19:15] Art Bell:  
-Wow. Yeah. $2,000 an ounce,
+Wow.
+
+[01:19:15] Edward A. Dames:  
+Yeah.
+
+[01:19:16] Art Bell:  
+$2,000 an ounce,
 
 [01:19:18] Edward A. Dames:  
 Or even higher.
@@ -1438,19 +1444,25 @@ Well, it's the start of something wonderful.
 [02:21:03] Art Bell:  
 Ah, it certainly is. I mean, these are just astounding photographs, and I think a lot of the people who, like me, have average eyes, not archaeological eyes, are going to this time go, "Oh my!" Now I see. Anyway, here we go. East of the Rockies, you are on the air with Major Ed Dames. Hi.
 
-[02:21:26] Caller 1 (Cliff):  
-Hello. Hello. Am I on?
+[02:21:26] Caller 1 (Chris):  
+Hello.
+
+[02:21:26] Art Bell:  
+Hello.
+
+[02:21:27] Caller 1 (Chris):  
+Am I on?
 
 [02:21:27] Art Bell:  
 You're on.
 
-[02:21:28] Caller 1 (Cliff):  
-Oh. Hi. This is Cliff in Chicago.
+[02:21:28] Caller 1 (Chris):  
+Oh. Hi. This is Chris in Chicago.
 
 [02:21:31] Art Bell:  
 Yes. Hi, Cliff.
 
-[02:21:34] Caller 1 (Cliff):  
+[02:21:34] Caller 1 (Chris):  
 So I've been sort of a spontaneous remote viewer. I wasn't trained or anything, you know, for some time. And while some years ago, I was made aware of a large object in the orbit of Mars. This is not one of the moons. This is something else, something artificial. And this thing, whatever it is, sees everything that comes and goes in the area in the vicinity of the planet. And it was through that that I was made aware of some of the of our space shots. You know when they were by when they were sent was it to Mars? I predicted you know the exact date that they would show there. And it was through this thing. I don't know how whatever it is. Circling
 
 [02:22:27] Art Bell:  
@@ -1703,7 +1715,13 @@ Well, morning actually.
 Oh, okay. I can fully understand Ed Dames when he says he kind of wants to maybe take a break on all of this doom and dreary prediction.
 
 [02:44:49] Art Bell:  
-Yes. Yeah. But where are you, sir?
+Yes.
+
+[02:44:52] Caller 6:  
+Yeah, but-
+
+[02:44:53] Art Bell:  
+Where are you, sir?
 
 [02:44:54] Caller 6:  
 Upstate New York.
@@ -1928,7 +1946,13 @@ All right, Stephen.
 Earlier, you wanted me to list my accomplishments.
 
 [02:55:24] Art Bell:  
-No, Stephen. One call per show. East of the Rockies, you're on the air. Yes, sir. Where are you?
+No, Stephen. One call per show. East of the Rockies, you're on the air.
+
+[02:55:29] Caller 9 (Dave):  
+Yes, Art?
+
+[02:55:30] Art Bell:  
+Yes, sir. Where are you?
 
 [02:55:31] Caller 9 (Dave):  
 It's Dave calling from Northeast Kansas again.

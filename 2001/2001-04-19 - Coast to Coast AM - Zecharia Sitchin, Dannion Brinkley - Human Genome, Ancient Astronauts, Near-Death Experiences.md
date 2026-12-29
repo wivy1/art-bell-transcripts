@@ -3092,7 +3092,13 @@ And that's- I don't know if that's the same thing that you saw, but that's what 
 It was my auric energy field being enhanced for the things that I needed or the things that I had earned.
 
 [03:00:55] Caller 7 (Eric):  
-Yeah, that's what I was seeing because you mentioned the whites and the reds. I saw the white on top, the reds, the violets-
+Yeah, that's what I was seeing because you mentioned the whites and the reds. I saw the white on top, the red surrounding it.
+
+[03:01:02] Dannion Brinkley:  
+And the violet. Violet.
+
+[03:01:03] Caller 7 (Eric):  
+Yes.
 
 [03:01:03] Dannion Brinkley:  
 The violet, and that crimson, and then there was a white, and then a gold, like a little bluish, and then gold.

@@ -2717,7 +2717,7 @@ Yeah, I mean, you shouldn't be. I mean, even though society does, you shouldn't 
 All right. Well, what about the suicide of Kurt Cobain, any comments on that?
 
 [02:51:03] Caller 36 (Damian):  
-Well, my only comment on that would probably be: I mean, that's pretty much a personal thing. I mean, he did it because he had his reasons. I wouldn't associate it with the grunge look. I mean, I've heard that he's had a drug and alcohol problems and stuff like that. I mean, a heroin addiction. I mean,
+Well, my only comment on that would probably be: I mean, that's pretty much a personal thing. I mean, he did it because he had his reasons. I wouldn't associate it with the grunge look. I mean, I've heard that he's had a drug and alcohol problems and stuff like that. I mean, a heroin addiction. I mean, there's a lot to that.
 
 [02:51:19] Art Bell:  
 Even so, even so, at 27 years of age, with all the money in the world and all the future in the world, something awful had to be at work to cause him to want to leave the world like that.

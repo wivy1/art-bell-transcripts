@@ -1375,8 +1375,8 @@ Now I know that is true. I we're a cat household. We have four cats, and you can
 [02:13:18] Robert Bruce:  
 Yes, definitely. Most cats give up. I've got two cats myself. I love them. Most cats and dogs give up trying to communicate with humans, but if you listen and feel, you find you can get some pretty good communication going.
 
-[02:13:32] Art Bell:  
-Absolutely. All right. First-time caller line. You're on the air with Robert Bruce. Good morning.
+[02:13:31] Art Bell:  
+Mm-hmm. Absolutely. All right. First-time caller line. You're on the air with Robert Bruce. Good morning.
 
 [02:13:38] Caller 11 (Zuffo):  
 Good morning, sirs. This is Zuffo calling from Vancouver.

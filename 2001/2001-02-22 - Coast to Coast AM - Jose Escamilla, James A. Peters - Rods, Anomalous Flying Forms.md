@@ -86,10 +86,10 @@ I have seen them in the past.
 Yeah, but-
 
 [00:28:14] Caller 1:  
-I mean, before your recent reincarnation. Yeah,
+I mean, before your, your recent reincarnation, you know.
 
-[00:28:18] Art Bell:  
-But this is new stuff, dear.
+[00:28:16] Art Bell:  
+Yeah, but this, this is- Yeah, but this is new stuff, dear.
 
 [00:28:19] Caller 1:  
 Right. Oh, okay. No, I have not seen those.

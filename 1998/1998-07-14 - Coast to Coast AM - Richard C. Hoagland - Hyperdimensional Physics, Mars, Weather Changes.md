@@ -1418,7 +1418,13 @@ Seven seven one
 Zero eight two zero.
 
 [01:31:59] Art Bell:  
-All right. That at least gives somebody one way of responding to you. Yep. Okay.
+All right. That at least gives somebody one way of responding to you.
+
+[01:32:04] Richard C. Hoagland:  
+Yep.
+
+[01:32:05] Art Bell:  
+Okay.
 
 [01:32:06] Richard C. Hoagland:  
 Now they can send you know email to. Well, we're actually going to change this very shortly because it has gotten to where we want technical input and people do rely on email. But I have not been able to handle the logistical problem of thousands of emails per week. I mean, we're not keeping up with what we're trying to do now because we do not have paid staff. I mean, this is a very small research political effort to try to change a very big problem, and we do not have the bucks to do that.
@@ -1831,7 +1837,13 @@ They're huge. Yep. No paleontologist now worth his salt has thought of the obvio
 Right. All right, Wildcard Line, you're on the air with Richard C. Hoagland. Hi.
 
 [01:50:14] Caller 4:  
-Hi, hi, Richard. Hi there. Yeah, hi, Art.
+Hi, Art. Hi, Richard.
+
+[01:50:16] Richard C. Hoagland:  
+Hi there.
+
+[01:50:17] Caller 4:  
+Yeah, hi, Art.
 
 [01:50:18] Art Bell:  
 Yes, sir.

@@ -1611,7 +1611,13 @@ Absolutely.
 The next thing he said was that we are about to leave this consciousness. That we are about to extend human consciousness outside of space and time altogether. And he said, "You will leave the footprints you now see in the past." That it would be not just a spiritual thing, but a physical thing. And I said, "What footprints?" And he referred me to a book called Forbidden Archeology, with which I am quite familiar.
 
 [01:36:08] Art Bell:  
-Oh my God! This also. I you know I'm I guess I'm. I don't know. I'm a believer in synchronicity, but Doctor Goldberg also talked about Forbidden Archeology.
+Oh my God!
+
+[01:36:10] Whitley Strieber:  
+And-
+
+[01:36:10] Art Bell:  
+This also- Jeez. I you know I'm I guess I'm. I don't know. I'm a believer in synchronicity, but Doctor Goldberg also talked about Forbidden Archeology.
 
 [01:36:23] Whitley Strieber:  
 You're kidding?

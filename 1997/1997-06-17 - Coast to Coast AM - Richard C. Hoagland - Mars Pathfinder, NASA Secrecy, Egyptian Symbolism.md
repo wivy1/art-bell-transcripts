@@ -1889,7 +1889,19 @@ Yep.
 I give it no weight.
 
 [02:21:34] Richard C. Hoagland:  
-Well, let me tell you why I give it some weight, and I'll tell you what kind of weight I give it. If you're looking at this in a metaphysical perspective, and let me define what I mean by that: hyperdimensional physics is metaphysics. God, it's a physics that encompasses everything from technology to consciousness, from how stars function to who we really are. Right?
+Well, let me tell you why I give it some weight, and I'll tell you what kind of weight I give it. If you're looking at this in a metaphysical perspective, and let me define what I mean by that: hyperdimensional physics is metaphysics.
+
+[02:21:46] Art Bell:  
+Oh my God.
+
+[02:21:46] Richard C. Hoagland:  
+It's a physics that-
+
+[02:21:48] Art Bell:  
+All right.
+
+[02:21:48] Richard C. Hoagland:  
+Encompasses everything from technology to consciousness, from how stars function to who we really are. Right?
 
 [02:21:56] Art Bell:  
 Yes.

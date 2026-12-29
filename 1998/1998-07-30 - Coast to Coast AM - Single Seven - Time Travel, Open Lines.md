@@ -209,7 +209,13 @@ Correct. They're ancients. Would be like saying I have to go back to ancient Egy
 Yeah. How did you decide that the morality of that was wrong?
 
 [00:11:46] Single Seven:  
-Well, as an ag tech, I've been left by myself. I was up near Mount St. Helens because after the first blow of Mount St. Helens, many of the plants that grew there are tolerant to heat. And I've being by myself. I've interacted with the populace of this time, and I've got to know them. And I see them as human beings now, not just some ancient history lesson.
+Well, as an ag tech, I've been left by myself. I was up near Mount St. Helens because after the first blow of Mount St. Helens, many of the plants that grew there are tolerant to heat.
+
+[00:12:01] Art Bell:  
+Uh-huh.
+
+[00:12:01] Single Seven:  
+And I've- being by myself, I've interacted with the populace of this time, and I've got to know them. And I see them as human beings now, not just some ancient history lesson.
 
 [00:12:13] Art Bell:  
 Not as a bunch of technically dead people, so-

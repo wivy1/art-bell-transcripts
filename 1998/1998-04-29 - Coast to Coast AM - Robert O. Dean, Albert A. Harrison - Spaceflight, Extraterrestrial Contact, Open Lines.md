@@ -611,7 +611,13 @@ One of the things that happens, Art, when you have a group that's isolated like 
 That's true. A fight up there would not be good at all. But I suppose that could occur. Now, you are a member of SETI, the Committee of the International Academy of Astronautics. I interviewed a gentleman that we are both familiar with from the SETI organization, and we have yet to approach what we're really going to talk about, which is contact afterward. But I would like to get your take, your view, on the ongoing SETI program, which is listening like crazy for any signal from anywhere out there. What's your view? A lot of people criticize SETI.
 
 [00:53:54] Albert A. Harrison:  
-Actually, I'm a SETI buff. I think there are UFO buffs, and I don't mean that in an unkindly way. And I'm a SETI buff, but I think it's one of the greatest darn things. It's the people at the SETI Institute, people like Dr. Seth Shostak. I believe you're referring to.
+Actually, I'm a SETI buff. I think there are UFO buffs, and I don't mean that in an unkindly way. And I'm a SETI buff.
+
+[00:54:03] Art Bell:  
+That's quite all right.
+
+[00:54:04] Albert A. Harrison:  
+But I think it's one of the greatest darn things. It's the people at the SETI Institute, people like Dr. Seth Shostak. I believe you're referring to.
 
 [00:54:11] Art Bell:  
 That's right. I interviewed him.

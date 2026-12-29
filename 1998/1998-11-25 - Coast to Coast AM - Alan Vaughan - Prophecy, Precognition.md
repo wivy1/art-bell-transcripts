@@ -2086,7 +2086,13 @@ Ah, okay. And also, I have one other real quick question. Do you have any theori
 Yeah, I've read the book. Yeah, in fact, he well, in his workbook, he quotes my book. I think I gave him some ideas there.
 
 [02:42:00] Caller 10 (Catherine):  
-What is your idea on that, or do you think people are going to start doing that more frequently in the future?
+What is your idea on that, or do you think that -
+
+[02:42:03] Alan Vaughan:  
+On life after death?
+
+[02:42:04] Caller 10 (Catherine):  
+People are gonna start doing that more frequently in the future?
 
 [02:42:07] Alan Vaughan:  
 Well, my feeling is that what's going to be happening here in the future is that more and more people are going to be attaining a higher consciousness, and that they will thereby come into contact with other entities in other dimensions, and realize also, you know, that they themselves are already in another dimension in part. And so, the more we become aware of this extra-dimensional aspect of our being, our higher being, I think the more we can attune ourselves to our life's path.

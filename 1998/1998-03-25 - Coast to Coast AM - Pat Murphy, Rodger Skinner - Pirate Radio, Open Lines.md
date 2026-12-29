@@ -1425,10 +1425,10 @@ No.
 I simply want to get in the context of when people allow it to happen.
 
 [01:05:56] Art Bell:  
-Well, look, sir, you go right ahead. I don't share the same belief that you do, so
+Well, look, sir, you go right ahead. I don't share the same belief that you do. So that's what America's all about.
 
-[01:06:02] Caller 12 (Ken):  
-That's what I got. A national government, are not a federal government.
+[01:06:03] Caller 12 (Ken):  
+You've got a national government, Art, not a federal government.
 
 [01:06:06] Art Bell:  
 Okay, I appreciate your call. It's like people call up and say Sixteenth was never ratified. You know, so whole income tax thing is not illegal.

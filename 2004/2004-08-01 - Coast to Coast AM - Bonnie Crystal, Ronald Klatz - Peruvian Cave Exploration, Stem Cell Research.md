@@ -790,13 +790,13 @@ Yes, it's the original. Okay, let's start with the ovum. Okay, let's start with 
 Okay.
 
 [01:11:07] Ronald Klatz:  
-Okay. Well, egg the egg is the master cell of reproduction. Right. Okay. Along comes a sperm, okay, which is essentially a delivery vehicle, you know, a guided missile, if you will.
+Okay. Well, egg the egg is the master cell of reproduction. Right. Okay. Along comes a sperm, okay, which is essentially a delivery vehicle, you know, a guided missile, if you will. You know, sperms find their way.
 
-[01:11:21] Art Bell:  
-You know, sperm finds their way.
+[01:11:22] Art Bell:  
+Yes.
 
 [01:11:22] Ronald Klatz:  
-Yes. Right.
+Right?
 
 [01:11:23] Art Bell:  
 I like that analogy. To guided missiles. That sounds good.

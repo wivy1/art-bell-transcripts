@@ -1091,13 +1091,19 @@ Yes.
 And as you know, she woke up with the wants of an 18-year-old boy, and actually ended up dreaming the donor's name, which was a secret. And this came right after she received the heart and lungs of this 18-year-old. It's an amazing story, and it's absolutely true.
 
 [01:33:06] Neil Slade:  
-I'm familiar with the story, and I remember she had a craving for it was either beer or Kentucky Fried Chicken or yeah, all the things that he liked that she couldn't explain that she didn't like.
+I'm familiar with the story, and I remember she had a craving for it was either beer or Kentucky Fried Chicken or something like that.
 
-[01:33:17] Art Bell:  
-Yeah, that's absolutely correct.
+[01:33:13] Art Bell:  
+Yeah, all the things that he liked.
+
+[01:33:15] Neil Slade:  
+That she couldn't explain because-
+
+[01:33:16] Art Bell:  
+That she didn't like. Yeah, that's absolutely correct.
 
 [01:33:18] Neil Slade:  
-She had never had that.
+Because she'd never had that.
 
 [01:33:19] Art Bell:  
 Then yes, then she actually dreamed his name, which is impossible. So anyway, that would seem to suggest that there is some sort of cellular memory in our body parts, and particularly those you know our heart, our lungs, which are in the center of our body. Here.

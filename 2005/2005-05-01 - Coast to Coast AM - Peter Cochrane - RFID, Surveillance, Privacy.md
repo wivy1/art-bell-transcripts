@@ -1026,7 +1026,13 @@ Yes, no, you're absolutely right. I mean, they will grow up understanding that c
 Correct.
 
 [01:39:33] Art Bell:  
-The PDA now the PDA in America is becoming well, it's everywhere. I mean, it's your personal little connection to the world, and where are we going with that? Are we eventually going to have PDAs that virtually work everywhere?
+The PDA now the PDA in America is becoming well, it's everywhere. I mean, it's your personal little connection to the world,
+
+[01:39:46] Peter Cochrane:  
+Yep.
+
+[01:39:46] Art Bell:  
+and where are we going with that? Are we eventually going to have PDAs that virtually work everywhere?
 
 [01:39:54] Peter Cochrane:  
 Oh, without doubt. I think at this point I should point out that there are now two worlds. There is North America, and there is the rest of the world. North America, 4% of the population of the planet, 4%. North America is besotted by two technologies: the personal computer, email, and the PDA, the you know the BlackBerry kind of device that allows you to do your email on the move and has your diary with you and all of that kind of thing.
@@ -1628,7 +1634,13 @@ Hi.
 Hi.
 
 [02:47:30] Caller 17:  
-It's a pleasure to speak with you, Mr. Bell, and Peter. I've been holding and listening to you. What I wanted to share with you is I'm a retired consultant, technology consultant, and I wanted to just tell you that the easiest form of communication, to compromise and tape, the information that goes through the air.
+It's a pleasure to speak with you, Mr. Bell,
+
+[02:47:32] Art Bell:  
+Thank you.
+
+[02:47:32] Caller 17:  
+and Peter. I've been holding and listening to you. What I wanted to share with you is I'm a retired consultant, technology consultant, and I wanted to just tell you that the easiest form of communication, to compromise and tape, the information that goes through the air.
 
 [02:47:59] Art Bell:  
 Well, sure.

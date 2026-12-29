@@ -656,7 +656,13 @@ It knocked it out. I don't know if it survived. All I wanted, and then I panicke
 Yes.
 
 [00:37:10] Chris:  
-And he was a student doctor, and he said, "I read about UFOs, and I want one of these damn things. We got in our culture, you know." And then I said, "What the hell is a UFO? It's unexplainable, you know." They try to explain to me what's going on, and I just want to sound like I'm dumb. Just don't get that kind of thing where I'm from.
+And he was a student doctor, and he said, "I read about UFOs, and I want one of these damn things. We got in our culture, you know." And then I said, "What the hell is a UFO? It's unexplainable, you know." They try to explain to me what's going on.
+
+[00:37:24] Art Bell:  
+Yes.
+
+[00:37:24] Chris:  
+And I just want to sound like I'm dumb. Just don't get that kind of thing where I'm from.
 
 [00:37:30] Art Bell:  
 Ah, no, I'm with you all the way. And actually, your reaction to it up until the point where you saw the bodies makes sense. Did this being stay apparently unconscious through the remainder of the trip?
@@ -1570,8 +1576,14 @@ From another investigation that we did there.
 [01:31:19] Art Bell:  
 This is a mortician who agreed to allow you in.
 
-[01:31:24] Brendan Cook:  
-He invited us there. He did. He and his new wife had been seeing a small boy in their home. They did have a child who was a small boy, but they would see a child in their home when their son was gone, and they seemed to notice that the this ghost child would stay around their young boy's room. So, needless to say, it kind of bothered them a little bit.
+[01:31:24] Barbara McBeath:  
+He invited us there.
+
+[01:31:25] Art Bell:  
+He invited-
+
+[01:31:25] Brendan Cook:  
+He did. He, uh, he- him and his new, newly, or his new wife had been seeing a small boy in their home. They did have a child who was a small boy, but they would see a child in their home when their son was gone, and they seemed to notice that the this ghost child would stay around their young boy's room. So, needless to say, it kind of bothered them a little bit.
 
 [01:31:54] Art Bell:  
 Yeah, would bother me. Time for a new occupation. Anyway, number six.

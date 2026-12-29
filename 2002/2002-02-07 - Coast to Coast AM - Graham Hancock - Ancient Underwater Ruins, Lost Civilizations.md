@@ -1143,7 +1143,7 @@ Likely to be the case. Likely to be a generation.
 So they'll have to keep listening to this program and others like it, I guess, if they want to know what's really going on. That's sad. I understand you've also done something off the coast of Malta.
 
 [01:57:53] Graham Hancock:  
-Yeah. One area amongst several. I've got a new book coming out. This is not a plug because it won't be published in the U.S.
+Yeah. One area amongst several. I've got a new book coming out. This is not a plug because it won't be published in the U.S. for another six months.
 
 [01:58:01] Art Bell:  
 Oh, you can have a plug. Go right ahead.

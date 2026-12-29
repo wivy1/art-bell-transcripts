@@ -1200,7 +1200,13 @@ Hello.
 Hey, this is Tony. I just wanted to tell you pretty much what's going on with this thing that they're talking about?
 
 [02:04:34] Art Bell:  
-This thing, huh? Yeah. Yes.
+This thing, huh?
+
+[02:04:36] Caller 16 (Tony):  
+Yeah.
+
+[02:04:36] Art Bell:  
+Yes.
 
 [02:04:38] Caller 16 (Tony):  
 First of all, have you ever heard of anything called the cylindrical nature of time?

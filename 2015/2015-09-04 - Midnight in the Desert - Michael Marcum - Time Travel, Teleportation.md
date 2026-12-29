@@ -443,7 +443,13 @@ Believe it or not, that is not exactly what caught the. Basically, I mean, they 
 Yeah. But you didn't do jail time for that.
 
 [00:26:31] Michael Marcum:  
-No. Okay. Well, it was. Yeah. I mean, it was for the theft. It wasn't because I was basically making the power grid go nuts.
+No.
+
+[00:26:32] Art Bell:  
+Okay.
+
+[00:26:33] Michael Marcum:  
+Well, it was. Yeah. I mean, it was for the theft. It wasn't because I was basically making the power grid go nuts. So.
 
 [00:26:39] Art Bell:  
 Okay. Well, tell me when you is and. Let's see where to go. Slow down, Art. You obviously had to feed all that voltage and current to a new Jacob's ladder that you had put together, right?
@@ -746,10 +752,10 @@ Basically, it's well, in simple terms, this thing looks like a basically a plasm
 How do you form a plasma tornado? Well,
 
 [00:46:36] Michael Marcum:  
-Basically, this thing looks like. Well, I think on your second, your when I told you about this during the second interview, like back in late '96, early '97, I can't remember when it was. Basically, it looks like you called it a Stargate. It's not really well. It doesn't exactly look like Stargate SG-1, but because for one, it's vertical instead of horizontal.
+Basically, this thing looks like. Well, I think on your second, your when I told you about this during the second interview, like back in late '96, early '97, I can't remember when it was. Basically, it looks like you called it a Stargate. It's not really well. It doesn't exactly look like Stargate SG-1, but because for one, it's vertical instead of horizontal. So.
 
-[00:47:00] Art Bell:  
-So. Okay, but again, what formed it?
+[00:47:01] Art Bell:  
+Okay, but again, what formed it?
 
 [00:47:04] Michael Marcum:  
 Well, is what I ended up using was a bunch of cascaded transformers.
@@ -986,10 +992,10 @@ Well, basically, instead of just a like a like like basically like the original 
 East or west of the point of disappearance, but not north or south.
 
 [00:54:29] Michael Marcum:  
-Nope. And basically, as far as why, I'm thinking has something to do with the Earth's magnetic field. That's the only thing I can think of.
+Nope. And basically, as far as why, I'm thinking has something to do with the Earth's magnetic field. That's the only thing I can think of. So.
 
-[00:54:39] Art Bell:  
-So. Well, that's interesting. And they were they would show up how far away from the test point?
+[00:54:40] Art Bell:  
+Well, that's interesting. And they were they would show up how far away from the test point?
 
 [00:54:47] Michael Marcum:  
 Ah, between 50 and 150 yards.

@@ -1402,7 +1402,7 @@ Wow.
 You see what I mean?
 
 [01:39:41] Art Bell:  
-Wow. Yes.
+Wow. Yes. So-
 
 [01:39:43] Lorraine Day:  
 And so that's why they're saying we're living longer. We are not living longer. In fact, the incidence of cancer is going up dramatically, and heart disease is going up dramatically. And so, it's impossible for us to be living longer.
@@ -1615,13 +1615,22 @@ Oh my God.
 And so what you're really going to have to do is find a different way to feed your cat. And some cats will eat vegetables.
 
 [01:54:26] Art Bell:  
-No. Yeah. I have three cats and none of them will touch a veggie.
+No.
+
+[01:54:27] Lorraine Day:  
+Yeah.
+
+[01:54:28] Art Bell:  
+I have three cats and none of them will touch a veggie.
 
 [01:54:31] Lorraine Day:  
 That's because they learned it from you.
 
-[01:54:34] Caller 7 (Marcy):  
-No. My second question is also: Will this affect fish as a food source? Ah.
+[01:54:34] Art Bell:  
+No! Goodness.
+
+[01:54:37] Caller 7 (Marcy):  
+My second question is also: Will this affect fish as a food source? Ah.
 
 [01:54:43] Lorraine Day:  
 Okay. Well, fish have their own problems. Most fish is caught within 200 miles offshore, where they are contaminated with the sewage that is dumped into the water, and they are found to be heavily contaminated, particularly with heavy metals, which are very dangerous for humans to eat, mercury and things like that. And as they go up higher in the food chain, in other words, the tiny fish eat the algae which are contaminated, and then the bigger fish eat the small fish. So you can, when you eat the fish, somewhat larger fish, you can get a fish that is 1,000 or 1 million times more contaminated than the water because of their ability to concentrate the heavy metals as well.
@@ -2478,7 +2487,13 @@ Well, it is. It is a dim future because, again, you see these things have been g
 Okay, west of the Rockies, you're on the air with Dr. Lorraine Day. Hello.
 
 [02:41:31] Caller 17 (Jen):  
-Hi. Hi. This is Jen in San Diego.
+Hi.
+
+[02:41:32] Art Bell:  
+Hi.
+
+[02:41:32] Caller 17 (Jen):  
+This is Jen in San Diego.
 
 [02:41:34] Art Bell:  
 Hi, Jen.

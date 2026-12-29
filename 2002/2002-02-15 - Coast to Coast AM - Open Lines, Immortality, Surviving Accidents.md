@@ -1891,10 +1891,10 @@ $100 bills raining down on Afghanistan with pictures of our president. This is n
 I'm really going to have to think more about this. In recent weeks, U.S. aircraft have dropped leaflets over the same area depicting Ammar Omar as a dog held on a leash by Bin Laden, and a crude cartoon we dropped also showed Taliban leaders as pawns in the hands of Bin Laden, playing on a checkered chessboard map of Afghanistan, so we drop that kind of stuff. Who are the guys anyway who sit and decide exactly what we're going to drop on the in quotes enemy, and just who exactly decided to drop the $100 bills? I mean, literally, probably hundreds or thousands of $100 bills in envelopes with pictures of our president. That's taxpayer money we're dropping, southern Afghanistan. There, I you know I watch the news. I've watched it for years, and I guess I'm to the point now where nothing, absolutely, well, almost nothing, will amaze me. West of the Rockies, you're on the air. Good morning.
 
 [01:52:30] Caller 23:  
-Good morning. Yes.
+Good morning. Hi, Art.
 
 [01:52:31] Art Bell:  
-Hi.
+Yes. Hi.
 
 [01:52:33] Caller 23:  
 This is.
@@ -2473,10 +2473,16 @@ Anyway, I remember a long time ago hearing some statistics. They were talking ab
 Well, I suppose, yeah. If you were essentially unbreakable, if you were immortal, save like as he just explained, a tree falling on you or something catastrophic like that, then everybody would be getting extra careful. I mean, if you really cherished your immortality and you could be immortal, save something really awful like that or a plane crashing into the ground, then the population would tend to get really extra careful, wouldn't they? Probably to the point of being totally ridiculous about it all. Do you think there would still be people out there who would always push the limit? You know, the people who would do the 150 miles an hour on the motorcycle just for the thrill of it-that kind of thing-probably would go away. East of the Rockies, you're on the air. Hello.
 
 [02:25:35] Caller 31 (John):  
-Yes, this is John from St. Louis on Big 550 AM, KTRS.
+Yes, this is John from St. Louis on Big 550 AM.
 
-[02:25:41] Art Bell:  
-KTRS. Yes, sir.
+[02:25:40] Art Bell:  
+KTRS.
+
+[02:25:41] Caller 31 (John):  
+KTRS.
+
+[02:25:42] Art Bell:  
+Yes, sir.
 
 [02:25:43] Caller 31 (John):  
 You had that Mark Hazlewood. It was a very interesting show, and I was wondering if you had any more information. He was saying about this. Yeah. They plan to go to Canada, but they didn't say where at in Canada would be a safe place in Canada because it's such a large country.

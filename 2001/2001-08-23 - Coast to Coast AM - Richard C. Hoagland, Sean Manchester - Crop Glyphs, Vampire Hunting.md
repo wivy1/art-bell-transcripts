@@ -419,10 +419,10 @@ Which is about right across the fence.
 I know.
 
 [00:21:01] Richard C. Hoagland:  
-I'd love to talk to these guys and say, did you guys see anything?
+I'd love to talk to these guys and say, did you guys see anything? Hear anything?
 
 [00:21:05] Art Bell:  
-Where do people see these pictures?
+Where do people see these pictures, Richard?
 
 [00:21:07] Richard C. Hoagland:  
 Were you out there at night doing something?

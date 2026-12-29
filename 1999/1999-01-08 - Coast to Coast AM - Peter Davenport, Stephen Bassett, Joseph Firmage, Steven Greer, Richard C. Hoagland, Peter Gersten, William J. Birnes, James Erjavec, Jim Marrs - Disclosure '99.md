@@ -915,7 +915,7 @@ Well, Peter, what I know of Mr. Firmage, and obviously things don't happen witho
 I agree with you, but he's a star. I'm not saying it's only him, but he's a star. He's an individual. Steven Greer, Dr. Greer says, and I heard last January he had 150 witnesses. Now he has 200. So far, none have come forward. Now these are witnesses that he wants to video. Video for what? What's the purpose of a video if the person's going to pass away? We have an affidavit from Corso in a lawsuit. If you want to take a video, it has to be under in the arena of a court. You have to perpetuate testimony. You have to have both sides being able to question him. A video in and of itself is not going to be. What are you going to show the video to Congress?
 
 [01:57:37] Stephen Bassett:  
-Peter, I think he, I did. I think he does plan to have affidavits in conjunction with the video interviews as well.
+Peter, I think he, I did. I think he does plan to have affidavits in conjunction with the video interviews as well. I think that would be part of it.
 
 [01:57:41] Peter Gersten:  
 Yeah, but you have 200 witnesses. I just need one or two of those witnesses to go into court with, and I can get judicial immunity and governmental immunity. Why are we waiting with these witnesses?

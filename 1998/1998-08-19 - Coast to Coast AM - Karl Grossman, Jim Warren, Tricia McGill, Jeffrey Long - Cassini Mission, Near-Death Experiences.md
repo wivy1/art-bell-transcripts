@@ -92,7 +92,7 @@ That it is possible using the linear non-threshold dose hypothesis to postulate 
 If this flyby doesn't work.
 
 [00:11:56] Karl Grossman:  
-If the flyby doesn't work, it's not the five agencies that sign off on this, and again, it's to the White House, this is the Department of Defense, Lieutenant Colonel, Department of Energy, EPA, the U.S. Nuclear Regulatory Commission. At the same time, this agency is talking about the possibility of tens of thousands of deaths, and NASA was saying only 2,300 or maybe even less. This particular report, which contradicts NASA's official line at that point, was signed off in addition to the other agencies by John W. Leiter, National Aeronautics and Space Administration. So NASA was participating in this report.
+If the flyby doesn't work, it's not the five agencies that sign off on this, and again, it's to the White House, this is the Department of Defense, Lieutenant Colonel, Department of Energy, EPA, the U.S. Nuclear Regulatory Commission. And here, this is the same time this agency is talking about the possibility of tens of thousands of deaths, and NASA was saying only 2,300 or maybe even less. This particular report, which contradicts NASA's official line at that point, was signed off in addition to the other agencies by John W. Leiter, National Aeronautics and Space Administration. So NASA was participating in this report.
 
 [00:12:36] Art Bell:  
 This is serious damn stuff. In other words, tens of thousands could die. Now, aren't we fortunate that our probes, our space probes, like the ones that have gone to Mars and elsewhere, have never screwed up, and that spacecraft which are launched never blow up. Aren't we lucky? Because otherwise, think what we'd be risking-tens of thousands dead.
@@ -149,10 +149,22 @@ What?
 Yeah.
 
 [00:15:29] Art Bell:  
-Now, wait a minute. Wait a minute. That's a long way from it's completely encased and nothing would get loose. It would come down intact. You're reading from the environmental impact statement that admits, asserts,
+Now, wait a minute. Wait a minute. That's a long way from it's completely encased and nothing would get loose. It would come down intact. You're reading from the environmental impact statement-
+
+[00:15:38] Karl Grossman:  
+Yeah, I mean, if-
+
+[00:15:39] Art Bell:  
+That admits a third?
 
 [00:15:40] Karl Grossman:  
-And then even more important that the stuff stayed together as marble-sized pellets that people couldn't breathe in? Okay, that wouldn't be a serious problem. It would be a problem, but not a kind of problem. And here, as this goes on, the fraction of fuel particles released during reentry estimated to be reduced to vapor or respirable particles less than 10 microns, ranges from 66% for shallow reentries to about 20% for steep 90-degree reentries. So what they're saying is of the 72 pounds of plutonium-238 on Cassini, they're estimating that about 30 pounds would be released, and up to 30 pounds, anywhere between 20 and 66%, would be released as dust. In fact, slowly rain down. I speak of it raining down over months and years, and people will breathe in this stuff. I've meanwhile run this page through independent scientists, and they say, no, it isn't going to be 32 to 34% and 20 to 66% as dust. If this then hits the atmosphere on October 18th, 1999, coming in at 42,000 miles an hour, thicker than the speed of a bullet, no heat shield, it's going to be 100% release. I must say has isn't that a plutonium is not going to get out. You get into the documentation, you see that it will get out. The only defense NASA has, and this actually is the issue, brings us back to the issue we were talking about this evening primarily, but it covers this issue as well, is the likelihood, the probability. When I was on your show earlier before the launch, NASA was not only claiming falsely that the plutonium wouldn't be released, but was also claiming that every step of this Cassini mission was so carefully planned that, for example, a launch pad accident. As you know,
+And then even more important, I mean, if the stuff stayed together as marble-sized pellets that people couldn't breathe in? Okay, that wouldn't be a serious problem. It would be a problem, but not a kind of problem. And here, as this goes on, the fraction of fuel particles released during reentry estimated to be reduced to vapor or respirable particles less than 10 microns, ranges from 66% for shallow reentries to about 20% for steep 90-degree reentries. So what they're saying is of the 72 pounds of plutonium-238 on Cassini, they're estimating that about 30 pounds would be released, and up to 30 pounds, anywhere between 20 and 66%, would be released as dust. In fact, slowly rain down. I speak of it raining down over months and years, and people will breathe in this stuff. I've meanwhile run this page through independent scientists, and they say, no, it isn't going to be 32 to 34% and 20 to 66% as dust. If this then hits the atmosphere on October 18th, 1999, coming in at 42,000 miles an hour, thicker than the speed of a bullet, no heat shield.
+
+[00:17:02] Art Bell:  
+Mm-hmm.
+
+[00:17:03] Karl Grossman:  
+It's going to be 100% release. I must say that the only thing- the only defense NASA has isn't that the plutonium is not going to get out. You get into the documentation, you see that it will get out. The only defense NASA has, and this actually is the issue, brings us back to the issue we were talking about this evening primarily, but it covers this issue as well, is the likelihood, the probability. When I was on your show earlier before the launch, NASA was not only claiming falsely that the plutonium wouldn't be released, but was also claiming that every step of this Cassini mission was so carefully planned that, for example, a launch pad accident. As you know,
 
 [00:17:50] Art Bell:  
 We're coming to the bottom of the hour here. Dr. Michio Kaku agrees with you completely on these dangers, gentlemen. Hold on. We'll be right back. You haven't even heard the scary part yet. This is Coast to Coast AM.
@@ -530,10 +542,10 @@ I've talked to a lot of people who have been actually concerned about this very 
 Of course.
 
 [00:49:03] Tricia McGill:  
-And I tell them, you know, that I'm biased based on my observations, my interviews with people, all the books that I've read, everything I can get my hands on. For the last umpteen years, I have been preparing to try to make a conclusion based on everything that I've gathered, and I have to say, I'm biased.
+And I tell them, you know, that I'm biased based on my observations, my interviews with people, all the books that I've read, everything I can get my hands on. For the last umpteen years, I have been preparing to try to make a conclusion based on everything that I've gathered, and I have to say, I'm biased. I'm not-
 
 [00:49:25] Art Bell:  
-You said that. No, how do you?
+You are. You said that. Now, how do you-
 
 [00:49:27] Tricia McGill:  
 You know, I'm not. I'm not totally being, you know.
@@ -3059,13 +3071,13 @@ Or one other possibility: communication from the other side that was somehow ver
 Well, didn't you have a gentleman by the name of James Van Praagh on?
 
 [03:08:14] Art Bell:  
-Oh, been on several times, and I'm due to have him on again.
+Oh, abs- James has been on several times, and I'm due to have him on again, yes.
 
 [03:08:18] Tricia McGill:  
-Yes. Good. I'm sorry I missed those, but yes,
+Good. I'm sorry I missed those, but-
 
 [03:08:21] Art Bell:  
-He says he talks to the dead.
+Yes, he says he talks to the dead.
 
 [03:08:24] Tricia McGill:  
 Medium. He's a medium that talks to the dead.

@@ -1487,7 +1487,13 @@ So there's a situation with a guy coming in, highly skeptical, highly not into i
 Yes.
 
 [01:38:31] Alan Mesher:  
-That fella was category two. Okay. Okay. Category three is they're open consciously. They think, you know, this will work for them. They want to do it. They believe in it, but they're not quite ready internally. The soul, the unconscious, the energies inside have not been sufficiently mobilized. These people are hard work. It means I've got to do several sessions with them to start mobilizing, softening, loosening up all that blocked energy before anything will happen. And sometimes they will stop the process and think, "Ah, this is baloney. It isn't working. I'm not getting anywhere. I can't afford the money." But if they stay the course and they do enough sessions, then that stuff is going to be mobile and they'll become a category one. Then there's category four, who I rarely ever see, and they are people that don't believe it consciously, nor do they believe it unconsciously. It isn't going to work for them. They're the ones I generally never ever encounter. So that's how I would answer that question. You know, you don't have to believe it for it to work.
+That fella was category two. Okay. Okay. Category three is they're open consciously. They think, you know, this will work for them. They want to do it. They believe in it, but they're not quite ready internally. The soul, the unconscious, the energies inside have not been sufficiently mobilized. These people are hard work. It means I've got to do several sessions with them to start mobilizing, softening, loosening up all that blocked energy before anything will happen. And sometimes they will stop the process and think, "Ah, this is baloney. It isn't working. I'm not getting anywhere."
+
+[01:39:02] Art Bell:  
+Right.
+
+[01:39:02] Alan Mesher:  
+"I can't afford the money. Bye." But if they stay the course and they do enough sessions, then that stuff is going to be mobile and they'll become a category one. Then there's category four, who I rarely ever see, and they are people that don't believe it consciously, nor do they believe it unconsciously. It isn't going to work for them. They're the ones I generally never ever encounter. So that's how I would answer that question. You know, you don't have to believe it for it to work.
 
 [01:39:30] Art Bell:  
 Think Charlie Manson would be a category four?
@@ -2159,6 +2165,12 @@ Oh sure. So it's not-
 What that is, it's isolated pockets where it's the students and it's the students during springtime.
 
 [02:12:49] Art Bell:  
+I know.
+
+[02:12:49] Caller 1:  
+You know?
+
+[02:12:50] Art Bell:  
 I know, but I mean, why not just open the gates and let them run through? I mean, they're trying to crash the gates anyway.
 
 [02:12:55] Caller 1:  

@@ -2620,7 +2620,13 @@ She's very childlike. She never like she thinks like a kid.
 In what way was it treated? Did you have the equivalent of witch doctors?
 
 [03:45:29] Caller 25 (Cynthia):  
-No, they just I guess they just do a lot of prayers and things like that. Well, I think all it's all over the world. I have friends from like Ecuador and stuff talk about these things.
+No, they just I guess they just do a lot of prayers and things like that.
+
+[03:45:36] Art Bell:  
+Well-
+
+[03:45:36] Caller 25 (Cynthia):  
+But I think all- it's all over the world. I have friends from like Ecuador and stuff talk about these things.
 
 [03:45:44] Art Bell:  
 Yes. Well, I look. I just can't tell you how I appreciate the call, and I've learned a lot tonight. Believe me.

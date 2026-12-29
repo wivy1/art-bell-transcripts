@@ -17,7 +17,13 @@ Oh, good, you're here.
 Okay, we did.
 
 [00:05:58] Art Bell:  
-Shh. Good evening. Good evening. You have known for about what would you say, Kathy? About a week, a week ago, or a little more? I called you and gave you the brief information that Ed Dames faxed to me.
+Sheesh.
+
+[00:05:59] Kathy Kramer:  
+Good evening.
+
+[00:06:00] Art Bell:  
+Good evening. You have known for about what would you say, Kathy? About a week, a week ago, or a little more? I called you and gave you the brief information that Ed Dames faxed to me.
 
 [00:06:13] Kathy Kramer:  
 Yes.
@@ -1222,7 +1228,13 @@ All right. I'll stand by, Ed, and we'll get back to you. We'll be right back.
 And somehow, when Ed is here, this one always seems right on the money, if you know what I mean. Just kind of works, huh? Back now to Major Ed Dames. Major Dames, still here. Still there. Good. Here they come. First-time caller line, you're on the air with Major Ed Dames. Good morning.
 
 [02:03:00] Caller 1:  
-Good morning, Mr. Dames. I have a couple of questions for you. Sure. First of all, I was wondering, are you familiar with Duncan Cameron of the Montauk Experience? Experiment?
+Good morning, Mr. Dames. I have a couple of questions for you.
+
+[02:03:04] Edward A. Dames:  
+Shoot.
+
+[02:03:05] Caller 1:  
+First of all, I was wondering, are you familiar with Duncan Cameron of the Montauk Experience? Experiment?
 
 [02:03:10] Edward A. Dames:  
 I'm familiar with rumors and and conspiracies surrounding the word Montauk and the base.
@@ -1606,10 +1618,16 @@ Okay. I went to a week long workshop to basically learn how to deal with this co
 I'm only familiar with the individual indirectly, and I'm not familiar with his message, so I can't speak about it.
 
 [02:23:25] Art Bell:  
-All right, fair enough. Wildcard line, you're on the air with Ed Dames. Hi. Hello there. Going once, going twice. See, they're sitting there listening to the radio. Too bad they missed it. East of the Rockies, you're on the air with Major Ed Dames. Hello. Hi. Hi. I'm.
+All right, fair enough. Wildcard line, you're on the air with Ed Dames. Hi. Hello there. Going once, going twice. See, they're sitting there listening to the radio. Too bad they missed it. East of the Rockies, you're on the air with Major Ed Dames. Hello.
 
-[02:23:42] Caller 10:  
-I have three items.
+[02:23:40] Caller 10:  
+Hi.
+
+[02:23:41] Art Bell:  
+Hi.
+
+[02:23:41] Caller 10:  
+I'm- I have three items.
 
 [02:23:44] Art Bell:  
 All right. Where are you, sir?

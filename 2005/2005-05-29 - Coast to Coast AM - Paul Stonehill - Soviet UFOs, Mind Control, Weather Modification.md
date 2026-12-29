@@ -1352,7 +1352,16 @@ Go.
 Okay, I'm just real interested since Russia has done the experimenting with the weather. If you or other Russian people that you know of have been experiencing what we are experiencing here and in Brazil and in Mexico and countries that I've been in, Canada as well, with all the lines in the sky and all of that. When they were doing their experiments, did they have that in their sky like we're having in ours?
 
 [02:31:38] Paul Stonehill:  
-Chemtrails and stuff. Yes. Yes. I think so. I believe so. What? There is not enough information to make a you know precise conclusion because those are one of the most secret experiments. Sometimes they affected areas around and coincided with UFO reports. So we kind of think we think that UFOs came to the area of the testing to study what's going on. It's very dangerous. We're messing with the atmosphere. One wrong step and that's it.
+Chemtrails and stuff?
+
+[02:31:39] Caller 14 (Celinda):  
+Yes.
+
+[02:31:40] Art Bell:  
+Yes.
+
+[02:31:40] Paul Stonehill:  
+I think so. I believe so. What? There is not enough information to make a you know precise conclusion because those are one of the most secret experiments. Sometimes they affected areas around and coincided with UFO reports. So we kind of think we think that UFOs came to the area of the testing to study what's going on. It's very dangerous. We're messing with the atmosphere. One wrong step and that's it.
 
 [02:32:10] Art Bell:  
 Yes, very dangerous indeed. Hold it right there, Paul. We'll be right back. I'm Art Bell, and this, of course, is Coast to Coast AM. Good morning.

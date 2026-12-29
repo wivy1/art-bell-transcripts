@@ -1685,7 +1685,13 @@ You see, the real Howard Hughes story is so extraordinary that you could not pos
 It didn't go far enough.
 
 [02:26:15] Michael Drosnin:  
-It won Best Picture. Leonardo DiCaprio won the award. But I am telling you that that's like a horror movie without the monster. This is not the real story of Howard Hughes, not at all.
+It won Best Picture. Leonardo DiCaprio won the award.
+
+[02:26:18] Art Bell:  
+Yeah, yeah.
+
+[02:26:19] Michael Drosnin:  
+But I am telling you that that's like a horror movie without the monster. This is not the real story of Howard Hughes, not at all.
 
 [02:26:31] Art Bell:  
 Could you-
@@ -1955,7 +1961,13 @@ As it turned out, as usual, Howard had made very good business deals. Those prop
 Oh yes, I wonder how were there any notations on? Did he deal with the mob like he dealt with presidents? I mean,
 
 [02:43:20] Michael Drosnin:  
-Well, it helped that his negotiator was the man who had been the go-between for the CIA and the Mafia in the Castro assassination plot, and that the specific person in the mob who was involved was a man named Johnny Roselli, who was the mob's ambassador to Las Vegas. He had more control over Las Vegas than any single figure in the mob, and Maheu and he were, well, as they say in the mob, amico nostra. That's how Johnny Roselli put it to the people Howard wanted to buy from. He's saying Bob here, Bob Maheu, is one of us. So it helped tremendously.
+Well, it helped that his negotiator
+
+[02:43:24] Art Bell:  
+Yes.
+
+[02:43:24] Michael Drosnin:  
+Was the man who had been the go-between for the CIA and the Mafia in the Castro assassination plot, and that the specific person in the mob who was involved was a man named Johnny Roselli, who was the mob's ambassador to Las Vegas. He had more control over Las Vegas than any single figure in the mob, and Maheu and he were, well, as they say in the mob, amico nostra. That's how Johnny Roselli put it to the people Howard wanted to buy from. He's saying Bob here, Bob Maheu, is one of us. So it helped tremendously.
 
 [02:44:07] Art Bell:  
 This is -

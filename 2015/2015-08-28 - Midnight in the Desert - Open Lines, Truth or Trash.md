@@ -3740,7 +3740,7 @@ All right, turn your radio device, whatever, down, off.
 I'm going to turn the amp off, Art.
 
 [02:09:32] Art Bell:  
-Yes.
+Yes, do that.
 
 [02:09:32] Caller 48 (Richard):  
 The amp's off.

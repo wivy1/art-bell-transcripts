@@ -702,13 +702,7 @@ All right, I want to know about that. When you go to them and you've got some ve
 They say, "Thank you very much. I'll consider it." That's just what I've been told by all the major news networks and the programming, the major tabloid programs. Also, is that we'll consider it. I was told by one of the major programs on TV, we don't think that's a big enough story for us. I mean, my God, give me a break.
 
 [01:21:32] Art Bell:  
-Excuse me. Yes, I mean, yeah. Well, maybe breaking a classified document will get you some attention. Whatever it takes. East of the Rockies, you're on the air with Joyce Riley.
-
-[01:21:42] Caller 5 (Matt):  
-Hello.
-
-[01:21:44] Art Bell:  
-Hello there.
+Excuse me. Yes, I mean, yeah. Well, maybe breaking a classified document will get you some attention. Whatever it takes. East of the Rockies, you're on the air with Joyce Riley. Hello. Hello there.
 
 [01:21:45] Caller 5 (Matt):  
 Hello. Yes, Art Bell.
@@ -1176,7 +1170,7 @@ Ah yes. Yeah. One thing I would like to say to Joyce, I am familiar with the inc
 Yes.
 
 [01:58:50] Caller 14 (Mike):  
-Yeah, I do believe that has been unclassified, but I am not sure about that. But yeah, I just have a few questions for you. Yeah, I was with a unit, four seven infantry, which was the advance guard for first armor.
+Yeah, I do believe that has been unclassified, but I am not sure about that. But yeah, I did have a few questions for you. Yeah, I was with a unit, four seven infantry, which was the advance guard for first armor.
 
 [01:59:05] Joyce Riley:  
 Which one? I'm sorry.

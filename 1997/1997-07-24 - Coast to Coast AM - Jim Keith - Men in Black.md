@@ -494,7 +494,13 @@ Yes.
 No, I'm not.
 
 [00:54:40] Art Bell:  
-You're not. But you say, "Hey," just like a Canadian does. East of the Rockies, you're on the air with Jim Keith. Hi.
+You're not. But you say, "Eh," just like a Canadian does.
+
+[00:54:44] Jim Keith:  
+Okay.
+
+[00:54:47] Art Bell:  
+East of the Rockies, you're on the air with Jim Keith. Hi.
 
 [00:54:50] Caller 1 (Tim):  
 Hello, Art. Is my radio causing interference?
@@ -731,13 +737,25 @@ Oh, I'm in Montgomery, Alabama.
 Okay.
 
 [01:03:09] Caller 6:  
-About 1987, something like that. On a 60 Minutes program, maybe even 20/20, they were conducting an interview with a man who the story was about him having cancer because he worked at a government plant or contracted plant somewhere in the mid north, and I don't remember where.
+About 1987, something like that. On a 60 Minutes program, maybe even 20/20, they were conducting an interview with a man who- the story was about him having cancer
+
+[01:03:22] Art Bell:  
+Yeah.
+
+[01:03:23] Caller 6:  
+because he worked at a government plant or contracted plant somewhere in the mid north, and I don't remember where.
 
 [01:03:31] Art Bell:  
 Right.
 
 [01:03:31] Caller 6:  
-And the he was complaining that he had not been told that anything he was working with could create you know a safety hazard, and he mentioned something along the lines of EMI or energy transmission device, something like that. While he's talking, there's a picture in a picture, top left-hand corner. It's on for one or two seconds. It's a photograph taken from a telephoto lens, showing it's a boomerang shape. It is not as wide as a boomerang, okay? But it's a boomerang shape, a little narrower.
+And the he was complaining that he had not been told that anything he was working with could create, you know, a safety hazard,
+
+[01:03:40] Art Bell:  
+Right.
+
+[01:03:40] Caller 6:  
+and he mentioned something along the lines of EMI or energy transmission device, something like that. While he's talking, there's a picture in a picture, top left-hand corner. It's on for one or two seconds. It's a photograph taken from a telephoto lens, showing it's a boomerang shape. It is not as wide as a boomerang, okay? But it's a boomerang shape, a little narrower.
 
 [01:04:06] Art Bell:  
 Yes.
@@ -803,7 +821,7 @@ Yeah. Now, usually when we hear media representations of cattle mutilations, the
 That is true.
 
 [01:09:07] Jim Keith:  
-Yeah. Now, I'm not saying there's not a paranormal element, but there are clues to another thing here, which is government involvement. It's been found that many mutilated cattle have nicotine in their bloodstream.
+Yeah. Now, I'm not saying there's not a paranormal element, but there are clues to another thing here, which is government involvement. It's been found that many mutilated cattle have nicotine in their bloodstreams.
 
 [01:09:20] Art Bell:  
 Excuse me,
