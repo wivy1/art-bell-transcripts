@@ -1148,7 +1148,16 @@ So it would be doable. It's feasible.
 Yes.
 
 [01:22:55] Art Bell:  
-And it seems to me Alcatraz would be a prime opportunity because it was such a high security, totally weird place where many, many, many died, and it's so separate, it's so isolated, it's so perfect for the kind of experiment that you do. Yes. It really is. Yes. So somebody did call in the first hour and suggested Alcatraz, and I thought I would bring that up to you.
+And it seems to me Alcatraz would be a prime opportunity because it was such a high security, totally weird place where many, many, many died, and it's so separate, it's so isolated, it's so perfect for the kind of experiment that you do.
+
+[01:23:13] Barbara McBeath:  
+Yes.
+
+[01:23:13] Brendan Cook:  
+It really is. Yes.
+
+[01:23:15] Art Bell:  
+So somebody did call in the first hour and suggested Alcatraz, and I thought I would bring that up to you.
 
 [01:23:19] Barbara McBeath:  
 Yes, we would like to do Alcatraz if we ever have the opportunity to get there, and it's feasible for us to do it, and we can get permission to do it.

@@ -167,7 +167,13 @@ I was in a panel discussion, a NBC TV program in 1966, and Dr. Jim McDonald and 
 Did you have any private conversations that would confirm that for you with him?
 
 [00:22:10] R. Leo Sprinkle:  
-No, we talked briefly as we were in makeup before the show, but it was more about the program and about things that were going on. But I know from people who knew him personally. I worked with one woman who was a UFO contactee who later worked with him as a graduate student, and the impression I had, although I can't confirm it, was that he knew more than he was talking about in terms of ET presence.
+No, we talked briefly as we were in makeup before the show, but it was more about the program and about things that were going on.
+
+[00:22:20] Art Bell:  
+Sure.
+
+[00:22:20] R. Leo Sprinkle:  
+But I know from people who knew him personally. I worked with one woman who was a UFO contactee who later worked with him as a graduate student, and the impression I had, although I can't confirm it, was that he knew more than he was talking about in terms of ET presence.
 
 [00:22:39] Art Bell:  
 Well, you know, in the last few years, he went through a kind of an interesting metamorphosis. He began to change his publicly stated views, and if you read between the lines, or even not so between the lines in The Demon-Haunted World, he was obviously beginning to change as he as he became.

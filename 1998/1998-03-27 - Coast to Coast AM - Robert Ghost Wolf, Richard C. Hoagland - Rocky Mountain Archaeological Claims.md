@@ -1018,10 +1018,16 @@ Yes, we do.
 Talk to you Monday night, Tuesday. Make that Tuesday night, Wednesday morning, Richard.
 
 [01:42:55] Richard C. Hoagland:  
-Thank you, Art. Take care.
+Thank you, Art.
 
-[01:42:56] Art Bell:  
-That's Richard. See you, Hoagland. All right. Now, the petroglyphs. There are. Let's go to the angel. All right, the angel. I mean, that's quite remarkable in itself.
+[01:42:55] Art Bell:  
+Take care. That's Richard-
+
+[01:42:56] Robert Ghost Wolf:  
+Thank you, Richard.
+
+[01:42:57] Art Bell:  
+C. Hoagland. All right. Now, the petroglyphs. There are. Let's go to the angel. All right, the angel. I mean, that's quite remarkable in itself.
 
 [01:43:14] Robert Ghost Wolf:  
 And I'm calling it Gabriel.

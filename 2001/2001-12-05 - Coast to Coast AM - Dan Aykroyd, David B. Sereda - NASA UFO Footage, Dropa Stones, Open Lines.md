@@ -1299,10 +1299,16 @@ Well, maybe they're not ready for us to tap into it just yet.
 Maybe not. Maybe that could be part of it. But also, there seems to be a benevolent intervention here, David. And in your book, you go on to postulate a theory as to why these crafts are visiting our outer atmospheres, our ionosphere, stratosphere, and that would be why? Why is this particular species with this particular craft? What are they doing with these huge? Are they just observing or are they acting on a benevolent impulse here?
 
 [01:43:04] David B. Sereda:  
-Well, well, the first thing I'd have to backtrack a bit to answer the question. My original investigation at NASA started with Dr. Nuth, the head of Astrochemistry at NASA, talking about a discovery NASA had made in space of something they couldn't explain: giant 40-ton balls of water doing 35,000 miles an hour were entering our atmosphere at a rate of 10 to 20 million impacts a year, and
+Well, well, the first thing I'd have to backtrack a bit to answer the question. My original investigation at NASA started with Dr. Nuth, the head of Astrochemistry at NASA, talking about a discovery NASA had made in space of something they couldn't explain: giant 40-ton balls of water doing 35,000 miles an hour were entering our atmosphere at a rate of 10 to 20 million impacts a year, and they were
 
 [01:43:30] Art Bell:  
-David, David, you're going to have to hold it right there. That really is an interesting point to hold it too. Dan Aykroyd, David Sereda are my guests, and this footage exists as a matter of fact. He's got tapes that you can get your hands on through my website, and when we come back, we'll try and explain to you how you can do that. You really should see it for yourself. Seeing is believing. I'm Art Bell from the High Desert. This is Coast to Coast AM.
+David, David, you're going to have to hold it right there.
+
+[01:43:32] David B. Sereda:  
+Okay.
+
+[01:43:32] Art Bell:  
+That really is an interesting point to hold it too. Dan Aykroyd, David Sereda are my guests, and this footage exists as a matter of fact. He's got tapes that you can get your hands on through my website, and when we come back, we'll try and explain to you how you can do that. You really should see it for yourself. Seeing is believing. I'm Art Bell from the High Desert. This is Coast to Coast AM.
 
 [01:44:15] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.

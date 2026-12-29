@@ -496,7 +496,13 @@ Yes. And there was obviously there was it was swollen in the three different are
 Yes.
 
 [00:34:54] Caller 5:  
-And there was, you know, obviously a small amount of blood came out, just like when you get some type of shot at the doctor. Right. I took a picture. Now before I took the picture of my arm, I just wanted to make sure I had my camera focus correctly, and I took a couple pictures of the room, you know, a couple plants and so forth, just to make sure everything was correct. So
+And there was, you know, obviously a small amount of blood came out, just like when you get some type of shot at the doctor.
+
+[00:34:59] Art Bell:  
+Right.
+
+[00:35:01] Caller 5:  
+I took a picture. Now before I took the picture of my arm, I just wanted to make sure I had my camera focus correctly, and I took a couple pictures of the room, you know, a couple plants and so forth, just to make sure everything was correct. So
 
 [00:35:13] Art Bell:  
 Testing the camera.
@@ -1741,7 +1747,7 @@ Seattle Seahawks.
 You played for the Seahawks.
 
 [01:31:02] Caller 16 (Paul):  
-Yes. And then, after I got waived, I wife's from Hawaii, so I went to Hawaii and I got hired over there on a very prominent bank over there. I stayed there for the last wow 18, 19 years. Just get back recently. Again, the heart started act up again. That's why I had to get out of that banking environment. I was a left as senior vice president of Bank.
+Yes. And then, after I got waived, I-my wife's from Hawaii, so I went to Hawaii and I got hired over there on a very prominent bank over there. I stayed there for the last wow 18, 19 years. Just get back recently. Again, the heart started act up again. That's why I had to get out of that banking environment. I was a left as senior vice president of Bank.
 
 [01:31:31] Art Bell:  
 Banking's probably as bad as professional football for the heart.
@@ -1867,7 +1873,13 @@ Yes, this is very true. In California, Missouri, it rained rocks on us for three
 Yep, I know. Someone else gave us that a little while ago. I find that you know I have a hard time with that one. Three days of rocks should have had lots of pictures, huh? East of the Rockies, you're on the air. Hello.
 
 [01:38:10] Caller 18 (Mary):  
-Hello. Hello. Okay, I wasn't sure if it was me.
+Hello.
+
+[01:38:10] Art Bell:  
+Hello.
+
+[01:38:11] Caller 18 (Mary):  
+Okay, I wasn't sure if it was me.
 
 [01:38:13] Art Bell:  
 Yes, it is. Where are you?
@@ -2317,10 +2329,16 @@ Wow!
 From the Atlantic Ocean, in between Florida and Cuba.
 
 [01:56:45] Art Bell:  
-And Cuba-that would be the area. Right.
+And Cuba.
 
-[01:56:49] Caller 21 (Tina):  
-Yeah, and it's been-I guess in 1990 it was looked at by a group of gemologists. I guess what it's called. Right? And they said that this particular crystal ball was by no means man-made. They'd never seen anything like it, and it was bathed in-I can't remember the-it's a green lake. I can't; it escapes me the name of it. But anyway, they put it in this green lake, and it absorbed the color of green afterwards.
+[01:56:46] Caller 21 (Tina):  
+Right.
+
+[01:56:46] Art Bell:  
+That would be the area.
+
+[01:56:48] Caller 21 (Tina):  
+Right. Yeah, and it's been-I guess in 1990 it was looked at by a group of gemologists. I guess what it's called. Right? And they said that this particular crystal ball was by no means man-made. They'd never seen anything like it, and it was bathed in-I can't remember the-it's a green lake. I can't; it escapes me the name of it. But anyway, they put it in this green lake, and it absorbed the color of green afterwards.
 
 [01:57:20] Art Bell:  
 Oh.

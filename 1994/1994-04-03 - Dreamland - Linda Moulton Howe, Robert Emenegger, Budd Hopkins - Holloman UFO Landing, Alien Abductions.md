@@ -156,7 +156,13 @@ Because he feels that he can.
 Because he feels that people are ready for it. Do you think, or because something else has changed? In other words, you say he feels he can. He feels people will accept it, or that it's time, or what?
 
 [00:12:20] Linda Moulton Howe:  
-Well, he does not apparently, because he said he had checked with some of his still contacts in Washington about speaking at the conference and making these descriptions, and no one said that he could not. So this is, in a way, it is a step forward beyond the documentary 20 years ago. It's gone from hypothetical to the description of a reality.
+Well, he does not apparently, because he said he had checked with some of his still contacts in Washington about speaking at the conference and making these descriptions, and no one said that he could not. So this is, in a way, it is a step forward beyond the documentary 20 years ago.
+
+[00:12:40] Art Bell:  
+Mm-hmm.
+
+[00:12:41] Linda Moulton Howe:  
+It's gone from hypothetical to the description of a reality.
 
 [00:12:46] Art Bell:  
 All right. Well, there is yet another reality. And while we're on the subject, Linda, I know your book is out. Why don't you tell everybody how to contact you or get a copy of the book?
@@ -582,7 +588,13 @@ Well, I had a recent experience, and I was just wondering how familiar this is. 
 Mm-hmm.
 
 [00:50:57] Caller 1:  
-And I opened my eyes or tried to open my eyes, and my vision started to just kind of blur, and then my hearing went out, and I was completely paralyzed. And all I really do remember seeing is something kind of dark, and not too huge, but kind of large. And then I remember trying to yell or scream for my fiance, and all I remember being able to do is kind of mumble and groan a little bit. And then not too long after that, he was shaking me, trying to as if he was trying to wake me up. And then after that had happened, I still couldn't move or hear or anything. And then there was like this loud wind in my ears, and then I was able to get up and scream and tell them to turn the lights, and that's basically all I remember. Except for that, the next morning I woke up and had a bruise across my shoulder that hadn't been there before.
+And I opened my eyes or tried to open my eyes, and my vision started to just kind of blur, and then my hearing went out, and I was completely paralyzed. And all I really do remember seeing is something kind of dark, and not too huge, but kind of large. And then I remember trying to yell or scream for my fiance, and all I remember being able to do is kind of mumble and groan a little bit. And then not too long after that, he was shaking me, trying to as if he was trying to wake me up.
+
+[00:51:34] Budd Hopkins:  
+Mm-hmm.
+
+[00:51:35] Caller 1:  
+And then after that had happened, I still couldn't move or hear or anything. And then there was like this loud wind in my ears, and then I was able to get up and scream and tell them to turn the lights, and that's basically all I remember. Except for that, the next morning I woke up and had a bruise across my shoulder that hadn't been there before.
 
 [00:51:59] Budd Hopkins:  
 Well, this is something that should definitely be looked into, and we have some people in Portland. You're very fortunate to be in the city where there's a very sensitive investigator, whose name I don't want to give over the air here.

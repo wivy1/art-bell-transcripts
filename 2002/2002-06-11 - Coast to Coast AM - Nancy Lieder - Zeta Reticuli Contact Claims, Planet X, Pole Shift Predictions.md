@@ -320,7 +320,7 @@ This is Chuck in Dolores, Colorado, Southwest Colorado, Four Corners area.
 How you doing?
 
 [00:35:08] Caller 4 (Chuck):  
-Mighty fine, thank you. We're the driest part of the state. Knock on wood. We're burning yet. There's a fire over in Durango, though, near Durango. We had the Mesa Verde fires a few years back. One thing I've noticed, though, a definite lack of chemtrails since the fire started.
+Mighty fine, thank you. We're the driest part of the state. Knock on wood. We're- it's not burning yet. There's a fire over in Durango, though, near Durango. We had the Mesa Verde fires a few years back. One thing I've noticed, though, a definite lack of chemtrails since the fire started.
 
 [00:35:37] Art Bell:  
 No, isn't that interesting?

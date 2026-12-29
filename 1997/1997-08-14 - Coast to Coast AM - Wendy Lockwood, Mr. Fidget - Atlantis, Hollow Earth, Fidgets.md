@@ -1019,7 +1019,7 @@ They're intelligent, but they're diabolically intelligent. They're not evolved s
 Archie also mentioned that there were highways down there, so evidently they are using vehicles of some sort, and they need supplies and so on.
 
 [01:06:37] Wendy Lockwood:  
-American Ford Taurus down there. If you looked,
+You can find, you can find American Ford Taurus down there if you looked.
 
 [01:06:41] Art Bell:  
 You could find an American Ford Taurus.

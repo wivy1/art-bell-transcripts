@@ -2579,10 +2579,10 @@ On the `aliendestiny.com` website.
 All right. That's Dan Iaria's.
 
 [03:24:33] Daniel McEvoy:  
-Yes. Okay.
+Yes.
 
 [03:24:33] Art Bell:  
-All right. So you obviously have become friends with Dan Iaria.
+Okay. All right. So you obviously have become friends with Dan Iaria.
 
 [03:24:38] Daniel McEvoy:  
 Yes, we work closely because of trying to compile a casebook on this. We his responsibility of photographic review of the evidence and some of his expertise as an engineer has come in quite handy in terms of the investigation.

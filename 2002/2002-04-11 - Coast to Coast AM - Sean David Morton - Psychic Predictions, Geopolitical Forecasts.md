@@ -680,7 +680,7 @@ That then you would then see the electromagnetic poles would then begin to slowl
 Well, they now have an anomaly going on in Africa where there's been in one area a complete reversal. Damn this thing!
 
 [01:09:11] Sean David Morton:  
-Well, I heard that in the first hour. Yeah, yeah, yeah. Freaking out. I was saying, oh my goodness, this is exactly what they were saying in this, and that then the poles themselves would then shift, and that what this would do, you know, they had a series of theories about this, and you know, the military was saying, well, you know, we need to keep a big lid on this. This is going to freak everybody out because in 60% of the experiments they ran out of, I'm not exactly sure how many times they actually did it, but in 60% of the experiments, the planet itself actually flipped over with the magnetic poles. With the-
+Well, I heard that in the first hour. Yeah, yeah, yeah. Freaking out. I was saying, oh my goodness, this is exactly what they were saying in this, and that then the poles themselves would then shift, and that what this would do, you know, they had a series of theories about this, and you know, the military was saying, well, you know, we need to keep a big lid on this. This is going to freak everybody out because in 60% of the experiments they ran out of, I'm not exactly sure how many times they actually did it, but in 60% of the experiments, the planet itself actually flipped over with the magnetic poles. With the entire planet flipping.
 
 [01:09:41] Art Bell:  
 You mean physically tipped on its axis?

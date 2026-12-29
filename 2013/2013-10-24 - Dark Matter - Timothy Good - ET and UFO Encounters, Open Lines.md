@@ -1231,10 +1231,10 @@ Let's go here to Iowa. And Tom, you're on the air.
 Hi.
 
 [02:10:16] Art Bell:  
-Hello. Well, maybe I didn't punch the button. Let me try again. There we go. Tom, I think you're on the air now.
+Hello. Well, maybe I didn't punch the button. Let me try again. There we go. Tom, I think you're on the air now. Hello.
 
 [02:10:27] Caller 13 (Tom):  
-Hello. Hi. How are you doing?
+Art, how are you doing?
 
 [02:10:29] Art Bell:  
 Just fine, sir.

@@ -1259,10 +1259,16 @@ Well, when I came, basically, when I came through the other side, so to speak, I
 Sure it would. I believe, like other mammals, we have magnetite, don't we, in our brains?
 
 [01:11:19] Michael Marcum:  
-Well, I mean, yeah, I mean, it's basically your brain's electrochemical. So basically, yeah, magnets will mess with electric fields. So. Right.
+Well, I mean, yeah, I mean, it's basically your brain's electrochemical.
 
-[01:11:29] Art Bell:  
-So how could you possibly have gone 200 miles, and it was east, you say?
+[01:11:24] Art Bell:  
+That's right.
+
+[01:11:24] Michael Marcum:  
+So basically, yeah, magnets will mess with electric fields. So.
+
+[01:11:28] Art Bell:  
+Right. So how could you possibly have gone 200 miles, and- and it was east, you say?
 
 [01:11:36] Michael Marcum:  
 Yeah. Well, yeah, this was in Overland Park, Kansas, and I ended up. Well, the nearest town I landed near was like Fairfield, Ohio. You can Google Map that. That's basically eight, more roughly 800 miles east. So.
@@ -2112,10 +2118,16 @@ Where did that get you know?
 Well, actually, at the time the house I had at the time was in St. Joseph, Missouri. That yeah, that was all long gone too. That basically other people were living there now. So,
 
 [02:09:10] Caller 8:  
-So your family or anybody like keep any of your stuff? I mean, do you have any personal belongings or anything? Because I feel like that
+So your family or anybody like keep any of your stuff? I mean, do you have any personal belongings or anything? Because I feel like that would be like a big loss.
 
 [02:09:15] Michael Marcum:  
-Would be like I basically had to start over. So I'm sure basically I don't know well what happens to stuff when somebody disappears for two years.
+I basically had to start over. So
+
+[02:09:18] Caller 8:  
+Wow.
+
+[02:09:18] Michael Marcum:  
+I'm sure basically I don't know well what happens to stuff when somebody disappears for two years.
 
 [02:09:24] Art Bell:  
 You will hear when you listen to the rest of the show about his ID being gone.
@@ -2409,10 +2421,22 @@ I should say.
 Yeah, 2000.
 
 [02:28:26] Art Bell:  
-So. I'm so I'm sorry, caller. You'll have to find a way to hear the show. That's all I can say. All right, let's see if we can quickly do one before a masked man on Skype. Hello. Hello. Going once. Yes.
+So. I'm so I'm sorry, caller. You'll have to find a way to hear the show. That's all I can say. All right, let's see if we can quickly do one before a masked man on Skype. Hello. Hello. Going once.
+
+[02:28:39] Caller 14:  
+Hello.
+
+[02:28:39] Art Bell:  
+Yes.
 
 [02:28:40] Caller 14:  
-Art. Yes. Yeah, I got a question. I'm wondering if he knows whether he is in the same dimension he left in. You know what I mean?
+Art?
+
+[02:28:40] Art Bell:  
+Yes.
+
+[02:28:41] Caller 14:  
+Yeah, I- I got a question. I'm wondering if he knows whether he is in the same dimension he left in. You know what I mean?
 
 [02:28:48] Art Bell:  
 Yes, I do.

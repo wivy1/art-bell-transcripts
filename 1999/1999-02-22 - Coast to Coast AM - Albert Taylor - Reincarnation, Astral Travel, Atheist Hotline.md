@@ -2158,10 +2158,16 @@ I know it. I'm really in a skeptical mood tonight for some reason. Now, here's s
 Yeah, you know, I if I can understand his skepticism, like because the experience is the to me that's all that's going to do it for me. It doesn't matter what you say, Art. How many books I read or any of that. I would always have that doubt in the back of my mind if I hadn't had the experiences. The thing about it is that I, you know, I get a lot of letters where people are saying I haven't had the experience. I'm trying this. I'm trying to get the vibration going, and it drops off. Well, the big thing that I'm telling all these that I'd like to tell all these people is release that that wanting to control and just try to let it happen naturally and let it go. For this individual that's talking, he I'm sure Bill gave him a wonderful foundation to work on. The key here now is relaxation and clearing the mind.
 
 [01:52:35] Art Bell:  
-All right. First-time caller line, you're on the air with Al Taylor and Art Bell. Top of the morning. Hello.
+All right. First-time caller line, you're on the air with Al Taylor and Art Bell. Top of the morning.
+
+[01:52:41] Caller 8:  
+Hello.
+
+[01:52:42] Art Bell:  
+Hello.
 
 [01:52:42] Caller 8:  
-Hello. Hi, Art. How are you?
+Hi, Art. How are you?
 
 [01:52:43] Art Bell:  
 Fine. Now you're going to have to yell at us a little. You're not too loud.

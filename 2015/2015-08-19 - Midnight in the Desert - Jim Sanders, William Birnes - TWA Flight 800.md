@@ -1409,7 +1409,13 @@ Hey, good morning, Jim. How you doing?
 Doing fine.
 
 [01:38:31] Caller 9 (Lee):  
-I'm glad to take thanks for taking my call. Sure. I have a question about the two minutes that are missing from video.
+I'm glad to take-thanks for taking my call.
+
+[01:38:34] Art Bell:  
+Sure.
+
+[01:38:34] Caller 9 (Lee):  
+I have a question about the two minutes that are missing from video.
 
 [01:38:38] Art Bell:  
 Two minutes that are missing from the video.

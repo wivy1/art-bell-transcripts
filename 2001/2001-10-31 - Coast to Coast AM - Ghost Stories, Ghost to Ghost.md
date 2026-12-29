@@ -1129,7 +1129,13 @@ Yes.
 Anyway, proceed.
 
 [00:53:04] Caller 11 (Dave):  
-I coaxed her and another couple. You know, let's go down there. It's Halloween night. Let's see if anything happens. So we take a walk. This house sat right on a creek, pretty large creek, and right across it, right, you know, it was on. There was a bridge there, a wood bridge, and I don't know what it was, but nobody was, nobody had the guts to get too close to the house. We just wouldn't do it. It seemed ominous. It was Halloween.
+I coaxed her and another couple. You know, let's go down there. It's Halloween night. Let's see if anything happens. So we take a walk. This house sat right on a creek, pretty large creek, and right across it, right, you know, it was on. There was a bridge there, a wood bridge.
+
+[00:53:27] Art Bell:  
+Uh-huh.
+
+[00:53:27] Caller 11 (Dave):  
+And I don't know what it was, but nobody was, nobody had the guts to get too close to the house. We just wouldn't do it. It seemed ominous. It was Halloween.
 
 [00:53:38] Art Bell:  
 Right.
@@ -2050,7 +2056,13 @@ Yeah. Yeah. Yeah, it was bad. It was really bad. It was so bad it I urinated in 
 So yeah, it would be about all you could do.
 
 [01:40:47] Caller 21 (Mark):  
-Well, you know, I was scared, but you know it. So, make a long story short, the weird thing about the whole piece of property was, you know, we were renting at the time. Let's see, I got kicked out of this place because my mom, her boyfriend, and stuff, and I left in '91 when I was 16, and it took about 2 years for the house to be sold by the landlord, and the guy who moved in demolished the 110-, 115-year-old house. He built a new one. And the weird thing is, is that he got married or was already married, had a kid, a baby, who coincidentally lived in right around the same area upstairs. And during that time, when he moved in, he tore down about he ripped out about 150 to 100 trees that were pretty much kind of considered sacred. These were old trees, 100, 150 years old, and it's almost as if you know there were rumors, just all kinds of scary, scary rumors going around through the town. And the baby died of cancer. His wife died of cancer. And the last thing I heard was the guy just picked up and left.
+Well, you know, I was scared, but you know it. So, make a long story short, the weird thing about the whole piece of property was, you know, we were renting at the time. Let's see, I got kicked out of this place because my mom, her boyfriend, and stuff, and I left in '91 when I was 16, and it took about 2 years for the house to be sold by the landlord, and the guy who moved in demolished the 110-, 115-year-old house. He built a new one. And the weird thing is, is that he got married or was already married, had a kid, a baby, who coincidentally lived in right around the same area upstairs. And during that time, when he moved in, he tore down about he ripped out about 150 to 100 trees that were pretty much kind of considered sacred. These were old trees, 100, 150 years old, and-
+
+[01:41:45] Art Bell:  
+Right.
+
+[01:41:45] Caller 21 (Mark):  
+It's almost as if you know there were rumors, just all kinds of scary, scary rumors going around through the town. And the baby died of cancer. His wife died of cancer. And the last thing I heard was the guy just picked up and left.
 
 [01:42:01] Art Bell:  
 Wow!
@@ -2344,7 +2356,13 @@ And I hear you from an Omaha station.
 That's right.
 
 [01:54:39] Caller 25:  
-Yeah. My dad and I drove tractor trailer for 15 years together, he drove it many years before that and a few after that. But then I started getting involved, having babies and everything, so I quit. Well, it was during the mid-'70s, and we were hauling produce from Homestead, Florida. We picked up avocados and limes, and we'd take it to the West Coast. Well, sometimes when we had to reload, we'd have to go all the way down the coast, picking up partial loads to go back to Florida or other places. But anyway, my dad, this one day I hadn't been feeling very well, so he took the whole day reloading the, you know, going down from Northern California down towards Indio there to finish off the load. Well, I got up and it was my turn to drive. And he got us about oh, not too far from the Arizona border. And it was beautiful night, clear. Everything was just clear, but there wasn't a lot of traffic. And so I was feeling great. I mean, I'd been driving for quite a few years, four or five years, about three, maybe three to four or five years then. And I always liked driving nights, and it was a beautiful night. There wasn't that much traffic. And I don't know if you know, but there's four lanes with a large median between it.
+Yeah. My dad and I drove tractor trailer for 15 years together, he drove it many years before that and a few after that. But then I started getting involved, having babies and everything, so I quit. Well, it was during the mid-'70s, and we were hauling produce from Homestead, Florida. We picked up avocados and limes, and we'd take it to the West Coast.
+
+[01:55:08] Art Bell:  
+Right.
+
+[01:55:08] Caller 25:  
+Well, sometimes when we had to reload, we'd have to go all the way down the coast, picking up partial loads to go back to Florida or other places. But anyway, my dad, this one day I hadn't been feeling very well, so he took the whole day reloading the, you know, going down from Northern California down towards Indio there to finish off the load. Well, I got up and it was my turn to drive. And he got us about oh, not too far from the Arizona border. And it was beautiful night, clear. Everything was just clear, but there wasn't a lot of traffic. And so I was feeling great. I mean, I'd been driving for quite a few years, four or five years, about three, maybe three to four or five years then. And I always liked driving nights, and it was a beautiful night. There wasn't that much traffic. And I don't know if you know, but there's four lanes with a large median between it.
 
 [01:56:05] Art Bell:  
 Right.
@@ -2917,7 +2935,13 @@ I understand.
 As soon as that was up, I was gone.
 
 [02:20:27] Art Bell:  
-Yeah, that's real life. I mean, people have financial obligations, and I always forget about that part. And they have to do what they have to do. Really strange. Thank you. Take care. Hands on you in the shower. In a way, if it's you know what we think it is, then it gives some hope about the other side. Now that might not be the thing that you would do should you become a ghost, or if you're out there and a guy and understand it might be something to think about. First-time caller line, you're on the air. Hi.
+Yeah, that's real life. I mean, people have financial obligations, and I always forget about that part. And they have to do what they have to do. Really strange. Thank you.
+
+[02:20:38] Caller 30 (Arlene):  
+Mm-hmm.
+
+[02:20:39] Art Bell:  
+Take care. Hands on you in the shower. In a way, if it's you know what we think it is, then it gives some hope about the other side. Now that might not be the thing that you would do should you become a ghost, or if you're out there and a guy and understand it might be something to think about. First-time caller line, you're on the air. Hi.
 
 [02:21:12] Caller 31 (Mary):  
 Hi, this is Mary calling from Salem, Oregon.
@@ -3202,7 +3226,13 @@ Right. Well, she has a bath every couple days or so, and every time you know she
 Yes.
 
 [02:35:17] Caller 34 (Jeremy):  
-And this was like four days went on, and a really bad smell started to come from the other side. And smell got worse and worse. So she called the caretaker, and the police got into the suite. Unfortunately, the girl had killed herself. She had slit her wrists and in the bathtub.
+And this was like four days went on, and a really bad smell started to come from the other side. And smell got worse and worse, so-
+
+[02:35:27] Art Bell:  
+Oh boy.
+
+[02:35:27] Caller 34 (Jeremy):  
+She called the caretaker, and the police got into the suite. Unfortunately, the girl had killed herself. She had slit her wrists and in the bathtub.
 
 [02:35:39] Art Bell:  
 Right.

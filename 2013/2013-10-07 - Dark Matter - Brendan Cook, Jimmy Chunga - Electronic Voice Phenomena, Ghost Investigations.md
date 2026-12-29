@@ -1016,13 +1016,25 @@ Oh no, I understand. I understand.
 I just don't know what answers we're getting, and I don't know if I like them.
 
 [01:18:05] Art Bell:  
-Yeah. First of all, by number, I don't think that many children die compared to adults to justify the percentage of child EVPs you get. What do you think?
+Yeah. First of all, by number, I don't think that many children die compared to adults to justify the percentage of child EVPs you get.
+
+[01:18:18] Brendan Cook:  
+Right.
+
+[01:18:18] Art Bell:  
+What do you think?
 
 [01:18:19] Brendan Cook:  
 And that's the thing.
 
 [01:18:20] Jimmy Chunga:  
-Well, you know, you think about child mortality through history in America, child mortality is not what it used to be. But you know, back in the you know 16, 17, 1800s here on this continent, child mortality was considerably higher. Just because we're hearing a child's voice doesn't mean it's you know of a recently deceased child. It could be you know that child could be, you know, could have died hundreds of years ago.
+Well, you know,
+
+[01:18:21] Brendan Cook:  
+Describe what your thoughts-
+
+[01:18:22] Jimmy Chunga:  
+You think about child mortality through history in America, child mortality is not what it used to be. But you know, back in the you know 16, 17, 1800s here on this continent, child mortality was considerably higher. Just because we're hearing a child's voice doesn't mean it's you know of a recently deceased child. It could be you know that child could be, you know, could have died hundreds of years ago.
 
 [01:18:49] Art Bell:  
 It's true. The ghost phenomena, gentlemen, is it local? I ask this because what we're hearing, obviously, is English. One would imagine that you know children and adults are dying all over the world. You don't have to imagine that. You know that. So we're not hearing French, German, Spanish, Chinese.
@@ -1052,7 +1064,13 @@ Yeah, and we looked it up, and that was it. I mean, that was what happened. I me
 All right, I want here's something else that I want to get out to the audience, and that is that although you are experts at doing this because you've been doing it for so long, there's nothing in the world that says whoever's listening right now, if they don't believe this, is welcome to go get a recorder, go to a site like this if you have the cojones for it, and do some hours of questioning and talking, and see if you get a response yourself. Well, you know what? I've said this in years past. People have said, "Okay, I take the challenge. I'm going out," and they come back with EVPs that they send to me.
 
 [01:22:04] Brendan Cook:  
-Yeah, exactly. And you're right. There is nothing. You know, we're not selling anything again. We're not. We've considered this as show and tell. That's what we do. We
+Yeah, exactly. And you're right. There is nothing. You know, we're not selling anything again.
+
+[01:22:13] Art Bell:  
+Right.
+
+[01:22:13] Brendan Cook:  
+We're not. We've considered this as show and tell. That's what we do. We
 
 [01:22:20] Art Bell:  
 Show and scare maybe
@@ -2474,7 +2492,13 @@ Right. No, no, no, no, no, no. Number nineteen.
 Yeah. Okay.
 
 [02:42:25] Brendan Cook:  
-Okay. So number nineteen. This is in the same building, and you hear me drop my recorder, and it's it was actually for the time. This was 2005. It was an expensive digital recorder, and you hear me say, "Oh, well, that can't be good." And then all of a sudden, this woman just says, "He broke my neck," which we later found out that happened in that building.
+Okay. So number nineteen. This is in the same building, and you hear me drop my recorder, and it's it was actually for the time. This was 2005.
+
+[02:42:39] Art Bell:  
+Right.
+
+[02:42:39] Brendan Cook:  
+It was an expensive digital recorder, and you hear me say, "Oh, well, that can't be good." And then all of a sudden, this woman just says, "He broke my neck," which we later found out that happened in that building.
 
 [02:42:55] Art Bell:  
 Really?
@@ -2765,7 +2789,13 @@ I forgot the voice. Hello.
 Yes.
 
 [03:01:14] Caller 3 (Ernesto):  
-Hello. I'm so sorry about the switch from Bluetooth. Okay. And. Sorry. And so what happened was I had said some remark, and that was very strange because also it was in a way responding to my remark, it was something like we had just moved into that new house, and I had said, "Oh, maybe things will be okay now." And at that moment, I was looking out a window, and a voice, very large whisper that was demonic a bit, said, "What makes you think you're okay?" Like that. And at the beginning, part of that sentence happened. I thought it was my sister, so I was turning back toward her, but I thought it was so odd. And as I looked at her, I noticed she was turning toward me in the same way, with the same look on her face. Like, what is that? And it was between us. So we even tested it after that, and she kept replaying the same song 5 seconds, 10 seconds before, but it never had a voice. It was really strange.
+Hello. I'm so sorry about the switch from Bluetooth. Okay. And. Sorry. And so what happened was I had said some remark, and that was very strange because also it was in a way responding to my remark, it was something like we had just moved into that new house, and I had said, "Oh, maybe things will be okay now." And at that moment, I was looking out a window, and a voice, very large whisper that was demonic a bit, said, "What makes you think you're okay?" Like that. And at the beginning, part of that sentence happened. I thought it was my sister, so I was turning back toward her, but I thought it was so odd. And as I looked at her, I noticed she was turning toward me in the same way, with the same look on her face. Like, what is that?
+
+[03:02:07] Art Bell:  
+Wow.
+
+[03:02:07] Caller 3 (Ernesto):  
+And it was between us. So we even tested it after that, and she kept replaying the same song 5 seconds, 10 seconds before, but it never had a voice. It was really strange.
 
 [03:02:20] Art Bell:  
 Boy, do I appreciate that story. That's pretty wild.

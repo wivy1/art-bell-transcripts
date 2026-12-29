@@ -3092,10 +3092,19 @@ You mean like the swastika?
 No, a stick grenade. Like it's a wooden handle with a knob at the top. It's a stick grenade. Not like ours. Ours are handheld.
 
 [02:29:02] James Gilliland:  
-Oh, okay. Oh, stick grenade. Okay. Yes. Okay.
+Oh, okay. Oh, stick grenade. Okay.
+
+[02:29:04] Art Bell:  
+Yes, okay.
 
 [02:29:04] Caller 3 (Tim):  
-Stick grenade. But they're smaller, and at the top there's two rings, and they're magnetic, and they're placed on highways or roads, and they attach themselves to vehicles that are tagged or not or random, and they're used for tracking by the people you're talking about by aliens. In other words, they're set up on roads to.
+Stick grenade.
+
+[02:29:05] James Gilliland:  
+Yeah.
+
+[02:29:06] Caller 3 (Tim):  
+But they're smaller, and at the top there's two rings, and they're magnetic, and they're placed on highways or roads, and they attach themselves to vehicles that are tagged or not or random, and they're used for tracking by the people you're talking about by aliens. In other words, they're set up on roads to.
 
 [02:29:32] Art Bell:  
 Well, I have never heard of such a thing, James. Have you?

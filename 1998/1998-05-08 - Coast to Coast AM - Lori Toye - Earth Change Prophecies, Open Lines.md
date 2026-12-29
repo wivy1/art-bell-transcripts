@@ -311,7 +311,13 @@ Okay.
 If you can give us a general idea of the changes, if this comes to pass, what will our country look like after the changes?
 
 [00:29:53] Lori Toye:  
-Well, the biggest change, of course, is that California, Nevada, and Utah are all underwater, and Arizona is the new coastline. It runs all the way up to Denver, and then parts of Idaho, southern Idaho, are the new boundary for the Pacific Ocean. There's a peninsula of land that comes out. That's where Mount Shasta is. Seattle and Tacoma, and Portland are all under water, and the new coastline in the Pacific Northwest is Spokane, Washington.
+Well, the biggest change, of course, is that California, Nevada, and Utah are all underwater.
+
+[00:30:01] Art Bell:  
+Yeah.
+
+[00:30:01] Lori Toye:  
+And Arizona is the new coastline. It runs all the way up to Denver, and then parts of Idaho, southern Idaho, are the new boundary for the Pacific Ocean. There's a peninsula of land that comes out. That's where Mount Shasta is. Seattle and Tacoma, and Portland are all under water, and the new coastline in the Pacific Northwest is Spokane, Washington.
 
 [00:30:25] Art Bell:  
 Spokane, that far east.
@@ -329,7 +335,13 @@ Yes, the East Coast is very broken up, and New York is underwater. Washington D.
 What about Miami? Say, how much of the tip of Florida?
 
 [00:31:18] Lori Toye:  
-Well, it runs from Lake Okeechobee. Okeechobee, I hope I'm pronouncing that right, and it's sort of at an angle. And I found out later on that that was a fault line, that that actually was a fault line, and so kind of something sort of matched up. That was the interesting part about working on the I Am America map, is that later on we would find that there would be fault lines that would correlate with this information. Like in Texas, for instance, that that the new coastline correlates with a fault line, something that we didn't know at the time.
+Well, it runs from Lake Okeechobee. Okeechobee, I hope I'm pronouncing that right, and it's sort of at an angle.
+
+[00:31:26] Art Bell:  
+Uh-huh.
+
+[00:31:28] Lori Toye:  
+And I found out later on that that was a fault line, that that actually was a fault line, and so kind of something sort of matched up. That was the interesting part about working on the I Am America map, is that later on we would find that there would be fault lines that would correlate with this information. Like in Texas, for instance, that that the new coastline correlates with a fault line, something that we didn't know at the time.
 
 [00:31:53] Art Bell:  
 No, but it sure does make eerie sense later on, doesn't it?
@@ -404,7 +416,13 @@ And what has it been like?
 Well, so far, so good. Very interesting. I try to, you know, catalog as many different reports from different people who do end up moving to a golden city vortex because they do claim that there's a higher and a finer energy, and I would say that yes, there is. Is there safety in these areas? I don't know. I mean, because we haven't had any, you know, real catastrophic changes, so I wouldn't be able to say are they or are they not. But according to the prophecies, they are, and a lot of people also report having a lot of psychic and a more pronounced feeling of ESP when they're in these vortex areas.
 
 [00:38:58] Art Bell:  
-Now, my area, Southern Nevada. In fact, generally Nevada altogether, according to about every prophet I have ever talked to, is completely dead meat. I mean, we are absolutely white, and I believe that many think there will be a strike from a meteor or a large astronomical body of some sort that will strike in Southern Nevada. Is that so?
+Now, my area, Southern Nevada.
+
+[00:39:03] Lori Toye:  
+Yes.
+
+[00:39:03] Art Bell:  
+In fact, generally Nevada altogether, according to about every prophet I have ever talked to, is completely dead meat. I mean, we are absolutely white, and I believe that many think there will be a strike from a meteor or a large astronomical body of some sort that will strike in Southern Nevada. Is that so?
 
 [00:39:33] Lori Toye:  
 Yes, that was part of the prophecies of the I Am America map. It's interesting because it is an asteroid meteor that does hit the planet that sort of escalates the worst part of these changes, and I think as we talked before in our last interview, you're at ground zero.
@@ -1136,7 +1154,13 @@ Well, it's. I've always been aware, and there have been times to look for knowle
 I think that's the most important thing that you're tuned into your own inner guidance. I feel that is the most important thing, and it's interesting because I think it's map number four of the six map scenario in the updated global warming map. They talk about Salt Lake City and that area, and there's a whole series of fractures that exist underneath in there, and that might be what you are indeed picking up.
 
 [01:42:13] Caller 5 (Bill):  
-Oh yeah, we're sitting on soft ground. From the geotechnics, it's there's no granite base here in the valley at all. It's all soft ground, and I've been watching the last four years. I've watched the weather pattern and water levels change dramatically, and I've always thought, okay, it's time to move. But I'm looking forward to seeing your maps and continue the work. And Art Bell, I appreciate your energy and your activity.
+Oh yeah, we're sitting on soft ground. From the geotechnics, it's there's no granite base here in the valley at all. It's all soft ground, and I've been watching the last four years. I've watched the weather pattern and water levels change dramatically.
+
+[01:42:30] Lori Toye:  
+Wow.
+
+[01:42:30] Caller 5 (Bill):  
+And I've always thought, okay, it's time to move. But I'm looking forward to seeing your maps and continue the work. And Art Bell, I appreciate your energy and your activity.
 
 [01:42:43] Art Bell:  
 Thank you, my friend, and let me confirm for my audience, and I have a very wide, wide computer literate audience, Lori. I am sitting here right now looking at the I Am America, America map on your website, and you were exactly right. It is in your catalog area. Now it does say that you should not reproduce without permission, but big deal.

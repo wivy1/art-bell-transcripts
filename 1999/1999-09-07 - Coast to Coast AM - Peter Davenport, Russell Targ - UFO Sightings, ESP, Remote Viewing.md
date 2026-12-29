@@ -1465,7 +1465,13 @@ Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-825
 And you're on a ride, all right. So, Carl Sagan could never quiet down enough to understand and feel God. That's really interesting. My guest is Russell Targ, and he's a really interesting person. There's no question about that. A couple of questions that are going to probably bounce like $10,000 rubber checks here in a moment, but we'll try. You hear me talking regularly on the show about MindSpring, and by the way, that's where you can reach me at `artbell@mindspring.com`.                Okay, back to Russell Targ and your calls. We're going to lay heavily into lines here, but two quick faxed questions. One from Art in Lakeland, Florida, listening to WFLA, who asks if you, Russell, or any remote viewer, can predict the market, then why are you not as rich as Bill Gates? Or says Art, are you?
 
 [02:47:36] Russell Targ:  
-I'm certainly- Bill Gates is in a class by himself, the richest man on the planet. But what remote viewers tend to find, see that there's a lore that says God won't let you use your psychic abilities to enrich yourself.
+I'm certainly- Bill Gates is in a class by himself, the richest man on the planet.
+
+[02:47:42] Art Bell:  
+Yes.
+
+[02:47:42] Russell Targ:  
+But what remote viewers tend to find, see that there's a lore that says God won't let you use your psychic abilities to enrich yourself.
 
 [02:47:52] Art Bell:  
 I've heard that.
@@ -1570,7 +1576,13 @@ Huh. What I'm wondering is that is it linked possibly to psychic abilities? You 
 Precisely.
 
 [02:52:37] Russell Targ:  
-Well, one of the interesting things is that the worst punishment that a jailer can do is put you into solitary confinement, because your mind is clamoring for stimulation. On the other hand, in Northern California, people will pay thousands of dollars to be in a unstimulated environment. They call it a silent retreat, and it depends what you're expecting and what you're prepared to deal with. If you're a meditator and you're thrown into solitary confinement, that's an opportunity for spiritual growth to deal with something beyond yourself, because you have some tools to deal with your chattering mind.
+Well, one of the interesting things is that the worst punishment that a jailer can do is put you into solitary confinement, because your mind is clamoring for stimulation.
+
+[02:52:49] Art Bell:  
+Mm-hmm.
+
+[02:52:50] Russell Targ:  
+On the other hand, in Northern California, people will pay thousands of dollars to be in a unstimulated environment. They call it a silent retreat, and it depends what you're expecting and what you're prepared to deal with. If you're a meditator and you're thrown into solitary confinement, that's an opportunity for spiritual growth to deal with something beyond yourself, because you have some tools to deal with your chattering mind.
 
 [02:53:19] Art Bell:  
 So then, a meditator would likely remain sane, while the possibility of somebody else in that environment for too protracted a period of time would be to lose touch with reality. That would be my guess. Wow. Wildcard line, you're on the air with Russell Targ. Hi.
@@ -1858,7 +1870,25 @@ Because healing is a kind of balancing activity that the healer does. If you're 
 Okay, okay. You know that's so unfair in a way. But the gift of healing, I have that as well, and I absolutely agree with you. And as far as the lottery or anything like that, I try not to even suggest to other people, you know, pick this number, pick that number, pick that number, or even myself because-
 
 [03:16:56] Russell Targ:  
-Lottery would be a very, very difficult thing to do psychically because it's an analytical task. Guessing numbers and alphabets is very much harder than describing geography and illnesses.
+Lottery would be a very, very difficult thing to do psychically because it's an analytical task.
+
+[03:17:02] Caller 6:  
+Right.
+
+[03:17:03] Russell Targ:  
+Guessing numbers and alphabets
+
+[03:17:05] Art Bell:  
+All right.
+
+[03:17:05] Russell Targ:  
+Is
+
+[03:17:05] Caller 6:  
+Right.
+
+[03:17:06] Russell Targ:  
+Very much harder than describing geography and illnesses.
 
 [03:17:11] Art Bell:  
 All right. Well, so in other words, the phrase "remote viewer, heal thyself" doesn't get bounced around a lot.

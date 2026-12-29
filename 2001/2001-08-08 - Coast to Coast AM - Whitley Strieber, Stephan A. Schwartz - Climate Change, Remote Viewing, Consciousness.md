@@ -370,7 +370,13 @@ Well, here's one question for you. A lot of people right now, Whitley, think tha
 It is possible. I mean, there's a company in Florida which recently developed a powder, which is capable of completely eliminating a thunderstorm if it's dropped on it. Now, you have to believe that, and of course, this is extremely dangerous because
 
 [00:34:54] Art Bell:  
-I saw the story. It virtually absorbs somehow the moisture and takes all the power out of it. Right.
+I saw the story. It virtually absorbs somehow the moisture and takes-
+
+[00:35:00] Whitley Strieber:  
+Yes.
+
+[00:35:00] Art Bell:  
+All the power out of it. Right?
 
 [00:35:02] Whitley Strieber:  
 Right. But it's because this is the main one of the main ways that the Earth has of handling heat. And if you start going around destroying those storms, you're really going to turn this thing into a heat sink.

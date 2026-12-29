@@ -340,7 +340,7 @@ Well, it depends on their intent. I mean, if they're really a peaceful race, the
 Do you think that you could explain this rationally enough to an American general? You know, a typical military cigar chomping, you know, Pentagon kind of general.
 
 [00:33:00] Caller 3 (Mark):  
-I guess it depends on his clearance. Really,
+I guess it depends on his clearance. Really, in tru-
 
 [00:33:04] Art Bell:  
 No. I'm just talking about the entire concept that you've been presenting me with. That they'd be so far advanced that there would be no point in even trying to defend ourselves because they would squish us.
@@ -502,16 +502,16 @@ From the asteroid belt.
 I recall.
 
 [00:37:30] Caller 4 (Jeff):  
-They don't even have an impact.
+They don't even have to use spaceships.
 
 [00:37:32] Art Bell:  
-In fact, actually, it wouldn't take thousands. If you watch Discovery Channel, you'll discover that just one good-sized one would do in the Earth and all life.
+And in fact, in fact, actually, it wouldn't take thousands. If you watch Discovery Channel, you'll discover that just one good-sized one would do in the Earth and all life other than-
 
 [00:37:43] Caller 4 (Jeff):  
 Well, we took out the one, and then the three, and then they just sent thousands.
 
-[00:37:47] Art Bell:  
-Yeah, yeah, I know, but we - it wouldn't take thousands to do it. It would just take one big rock.
+[00:37:46] Art Bell:  
+Yeah, yeah, yeah, I know, but we - it wouldn't take thousands to do it. It would just take one big rock.
 
 [00:37:52] Caller 4 (Jeff):  
 Oh yeah.

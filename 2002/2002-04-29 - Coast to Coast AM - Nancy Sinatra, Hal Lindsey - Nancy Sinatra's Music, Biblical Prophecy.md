@@ -854,7 +854,13 @@ Yes, it will. There will be a time. There's a time coming when a great leader wi
 Who will this individual be?
 
 [01:22:36] Hal Lindsey:  
-Well, he's a man that we don't. I believe he's alive somewhere in the world right now. I don't know who he is. The Antichrist. The Bible calls him the Antichrist. Yes.
+Well, he's a man that we don't. I believe he's alive somewhere in the world right now. I don't know who he is.
+
+[01:22:42] Art Bell:  
+The Antichrist.
+
+[01:22:43] Hal Lindsey:  
+The Bible calls him the Antichrist. Yes.
 
 [01:22:45] Art Bell:  
 Many now believe he is alive in the world, and the time is ticking away. Time, time, time. Hal, hold on for a second. We're at the bottom of the hour. I'm Art Bell. Now to reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get 14 issues for the price of 12. That's 2 free, free. The number again 1-888-727-5505 or subscribe online at `artbell.com`. Just hit the yellow library link on the left menu, the secure server where you can order the one and only After Dark newsletter. Call right now, toll free 1-888-727-5505.
@@ -1193,7 +1199,13 @@ That's right. It's all warming up. You can see it.
 Yeah. So one of the prophecies that is unrelated to Armageddon, but is in some conflict shortly before that, is that Damascus. It's in Isaiah chapter 17, verse 1. It says, "Damascus shall become a ruinous heap, and no one will dwell in it again." And Damascus is the longest inhabited city in the world. It has been continuously inhabited for over 3,500 years, and yet it talks about in the last days, that something's going to happen that will so obliterate it that there'll be nothing left, and it will be left in a condition where not even an animal will dwell in it. Well, that sounds like it gets hit with a nuclear weapon.
 
 [02:18:59] Art Bell:  
-Sure, it sounds like that, doesn't it? Yeah. We're in an interesting situation now where Muslim fundamentalists they don't want to make a deal with us. They don't exactly really want us to change policies. They really want us actually dead.
+Sure, it sounds like that, doesn't it?
+
+[02:19:00] Hal Lindsey:  
+Yeah.
+
+[02:19:01] Art Bell:  
+We're in an interesting situation now where Muslim fundamentalists they don't want to make a deal with us. They don't exactly really want us to change policies. They really want us actually dead.
 
 [02:19:19] Hal Lindsey:  
 Oh yeah.
@@ -1988,7 +2000,13 @@ Yeah, my name's Gary from Osseo.
 Hello, Gary. Yes.
 
 [03:42:43] Caller 7 (Gary):  
-Hi, Hal. Hi.
+Hi, Hal.
+
+[03:42:44] Hal Lindsey:  
+Hi.
+
+[03:42:44] Caller 7 (Gary):  
+Art.
 
 [03:42:44] Art Bell:  
 Hi.

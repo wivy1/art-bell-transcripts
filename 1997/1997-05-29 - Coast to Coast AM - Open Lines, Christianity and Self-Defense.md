@@ -37,10 +37,10 @@ Hello, Ryan.
 I called on the night you had Rosalie on.
 
 [00:13:04] Art Bell:  
-Uh huh.
+Uh huh. Yes.
 
 [00:13:05] Caller 1 (Ryan):  
-Yes. And I had one comment I didn't get put on the air.
+And, and I had one comment I didn't get put on the air.
 
 [00:13:10] Art Bell:  
 All right.
@@ -103,7 +103,13 @@ All right, well, you said it well. Thank you. No, it can't. You're right. Can't 
 Hello.
 
 [00:15:08] Art Bell:  
-Hello. Turn your radio off, please. Yeah. Yeah.
+Hello. Turn your radio off, please.
+
+[00:15:11] Caller 2:  
+Yeah.
+
+[00:15:12] Art Bell:  
+Yeah.
 
 [00:15:13] Caller 2:  
 It's Art Bell?
@@ -2551,7 +2557,13 @@ That's right.
 Yeah, I ordered it on the fifth, and I still haven't gotten it.
 
 [02:15:39] Art Bell:  
-You're kidding. No. Well, let me tell. Let me give you and everybody else some information. That did happen with a few of the first orders. I'm going to give you two things. I'm going to give you a fax number to my publisher.
+You're kidding.
+
+[02:15:40] Caller 31:  
+No.
+
+[02:15:41] Art Bell:  
+Well, let me tell- Let me give you and everybody else some information. That did happen with a few of the first orders. I'm going to give you two things. I'm going to give you a fax number to my publisher.
 
 [02:15:51] Caller 31:  
 Okay.
@@ -2905,7 +2917,13 @@ Yeah, I. You're you're right about that. I don't really like driving agendas, yo
 Yeah, no issues. Personal.
 
 [02:32:33] Art Bell:  
-There are there are issues, all right. They're personal, important, relevant issues and things that we all think about, and that's what I try to talk about. Agendas, eh? You know what I'm? That's it, sir. I got to run. Okay, thank you. Right. Take care. We shall return. I think. You never know.
+There are there are issues, all right. They're personal, important, relevant issues and things that we all think about, and that's what I try to talk about. Agendas, eh? You know what I'm? That's it, sir. I got to run.
+
+[02:32:48] Caller 34 (Mike):  
+Okay, thank you.
+
+[02:32:49] Art Bell:  
+Right. Take care. We shall return. I think. You never know.
 
 [02:34:04] Art Bell:  
 You know what you're listening to right now, don't you? This is Cusco, and do you know what they're coming out with? The third, a point of the triangle. They're coming out with a new album called "Return to Native America," and I've heard it. It's killing me. It's absolutely killing me. You'll hear it oh in July, or maybe a little before if I can talk them into it. But it is unbelievably good.

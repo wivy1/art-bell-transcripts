@@ -682,7 +682,19 @@ It may not be impossible, but nobody knows how to do it yet. The earliest, the m
 Did they kill any frogs?
 
 [01:21:08] Ed Dames:  
-It was never quite clear. I talked to after the Cold War was over. I talked to my counterpart, AGV, and they did have some success, but it was sporadic. It was not consistent. In their military operations, you better don't want to be consistent. Let me give you an example. I mean by consistency. Everybody talks about chemical weapons, but if you're a combat commander, you would much rather use hot steel on the target than a chemical weapon. Not because you don't admire the effectiveness of a chemical weapon to neutralize and kill, but because to the vicissitudes of wind and weather and heat and deterioration by ultraviolet radiation, that kind of thing. Sure. Since you haven't dealt with it so much in training, you're loath to use it on an enemy in combat. So that's what I mean about consistency, training to fight over and over again. You want something that you can depend on, and the Soviets could not depend on their power to stop somebody's heart or influence somebody remotely.
+It was never quite clear. I talked to after the Cold War was over. I talked to my counterpart, AGV, and they did have some success, but it was sporadic. It was not consistent. In their military operations, you better don't want to be consistent. Let me give you an example. I mean by consistency. Everybody talks about chemical weapons, but if you're a combat commander, you would much rather use hot steel on the target than a chemical weapon. Not because you don't admire the effectiveness of a chemical weapon to neutralize and kill.
+
+[01:21:43] Art Bell:  
+Yes.
+
+[01:21:43] Ed Dames:  
+But because it's subject to the vicissitudes of wind and weather and heat and deterioration by ultraviolet radiation, that kind of thing.
+
+[01:21:51] Art Bell:  
+Sure.
+
+[01:21:51] Ed Dames:  
+Since you haven't dealt with it so much in training, you're loath to use it on an enemy in combat. So that's what I mean about consistency, training to fight over and over again. You want something that you can depend on, and the Soviets could not depend on their power to stop somebody's heart or influence somebody remotely.
 
 [01:22:14] Art Bell:  
 Do you think it's possible, though, that if anybody can do it or has done it, that maybe Ingo, because of his answer, can do it?

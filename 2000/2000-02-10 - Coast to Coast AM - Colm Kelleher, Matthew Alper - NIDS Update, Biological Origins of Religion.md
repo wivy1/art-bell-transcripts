@@ -414,7 +414,13 @@ It's called "At Play in the Fields of the Lord."
 I heard of it as a stage play. I didn't even know there was a film, so I'm not familiar.
 
 [00:55:20] Art Bell:  
-Oh my God, it's a wonderful film. Anybody out there should watch it. "At Play in the Fields of the Lord," and it was filmed entirely in Amazonia, and it revolved around without giving away the plot. It involved around a contact with a never before contacted a group of Indians deep in the Amazon, and the consequences of that contact and their belief systems, what they believed, and of course why the story involves some, I think, a Catholic missionary and a couple of other missionary zealots who went down there and decided they were going to convert these savages into good Christians,
+Oh my God, it's a wonderful film. Anybody out there should watch it. "At Play in the Fields of the Lord," and it was filmed entirely in Amazonia,
+
+[00:55:31] Matthew Alper:  
+Mm-hmm.
+
+[00:55:32] Art Bell:  
+and it revolved around without giving away the plot. It involved around a contact with a never before contacted a group of Indians deep in the Amazon, and the consequences of that contact and their belief systems, what they believed, and of course why the story involves some, I think, a Catholic missionary and a couple of other missionary zealots who went down there and decided they were going to convert these savages into good Christians,
 
 [00:56:13] Matthew Alper:  
 Rice-eating
@@ -438,13 +444,19 @@ Oh, really?
 And in `BarnesandNoble.com`.
 
 [00:56:43] Art Bell:  
-Oh, really? So it began as a self-published little book,
+Oh, really?
 
-[00:56:48] Matthew Alper:  
-And
+[00:56:44] Matthew Alper:  
+Mm-hmm.
+
+[00:56:45] Art Bell:  
+So it began as a self-published little book,
+
+[00:56:49] Matthew Alper:  
+Mm-hmm.
 
 [00:56:49] Art Bell:  
-Now you're in
+And now you're in
 
 [00:56:50] Matthew Alper:  
 Still a self-published little book. It's just available in more stores.
@@ -1023,7 +1035,13 @@ You, the human animal, has given a name to the way we perceive the way that that
 Yes.
 
 [01:23:30] Matthew Alper:  
-What we see as red is relative because my version of red might be different from yours, and it's certainly different from all the other species. So, for instance, when
+What we see as red
+
+[01:23:32] Art Bell:  
+Yes.
+
+[01:23:32] Matthew Alper:  
+is relative because my version of red might be different from yours, and it's certainly different from all the other species. So, for instance, when
 
 [01:23:40] Art Bell:  
 Well, Matthew,
@@ -1053,7 +1071,13 @@ Okay.
 All right. Do you believe in middle C, the musical tone?
 
 [01:23:56] Art Bell:  
-All right. He goes on. These can both be elicited by electrical stimulation of the brain in the absence of the actual color or sound. That doesn't mean they don't exist. Neurological activity in a part of the brain that maybe can perceive or fabricate the existence of other realities neither proves nor disproves the existence of those realities.
+All right. He goes on. These can both be elicited by electrical stimulation of the brain in the absence of the actual color or sound.
+
+[01:24:04] Matthew Alper:  
+Mm-hmm.
+
+[01:24:05] Art Bell:  
+That doesn't mean they don't exist. Neurological activity in a part of the brain that maybe can perceive or fabricate the existence of other realities neither proves nor disproves the existence of those realities.
 
 [01:24:21] Matthew Alper:  
 Okay, okay. Now this is the thing. When we're talking about sensory information, we're talking about the way we receive data from the external world. But what I'm suggesting is aren't concepts of a god like when we say I feel like the spirit of the deceased in the room. You know, let's say someone passes away and everybody's you know at the funeral parlor, and we say we feel his spirit. It's not that we're actually feeling like a sensation on our skin. All of our perception, it's not the way we're translating information, which is called transduction, the way the brain interprets informations that falls on our sensory receptors, but rather the way when we say we feel like the sense of God, we feel the spirit of the dead. It's not. It's not touch. It's not hotter. It's not cold. It's actually coming from within. So it's not based on an external perceptor.

@@ -932,14 +932,29 @@ Hello.
 [01:49:51] Art Bell:  
 Hi.
 
+[01:49:51] Sean David Morton:  
+Hi.
+
 [01:49:52] Caller 3:  
-Hello. Hi. This is I'm calling from suburban Milwaukee, Wisconsin. Oh boy. WTMJ.
+Hello.
+
+[01:49:53] Sean David Morton:  
+Hi.
+
+[01:49:53] Caller 3:  
+This is I'm calling from suburban Milwaukee, Wisconsin. Oh boy. WTMJ.
 
 [01:50:01] Art Bell:  
 Right.
 
 [01:50:02] Caller 3:  
-And I have a message for you, Art Bell. Oh. We think your program is so far above any other type of program, and I immediately got some very, very strange and troubling vibrations. And I am quite psychic. I get this through music. And I wondered if your guest got any such feelings when he heard of your brand new associates.
+And I have a message for you, Art Bell.
+
+[01:50:06] Art Bell:  
+Oh.
+
+[01:50:06] Caller 3:  
+We think your program is so far above any other type of program, and I immediately got some very, very strange and troubling vibrations. And I am quite psychic. I get this through music. And I wondered if your guest got any such feelings when he heard of your brand new associates.
 
 [01:50:36] Sean David Morton:  
 Ah, our new associates. No, I just wanted Art to loan me some money.

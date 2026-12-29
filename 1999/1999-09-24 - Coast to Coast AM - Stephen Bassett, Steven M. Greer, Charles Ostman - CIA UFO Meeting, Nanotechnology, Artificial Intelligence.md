@@ -1286,7 +1286,13 @@ It depends on whose version of a replicator you want to believe.
 The one he was-explain the one he was talking about.
 
 [02:11:29] Charles Ostman:  
-Let me explain this further. In that context, you then have the extreme, ultimate inception of a virtual commodity asset-based economic system. What I mean by that is, even today, even though it's all debt leverage and the currency is totally floating on these theoretical values and so on, there's still the mimic of something connected to a physical commodity system that says we have tangible goods. The goods are manufactured by standard manufacturing techniques. Right. There is a material pipeline. Right. We can trace out value. In this nano world, you have a system where the material goods have essentially no value, and the process of inception has essentially all the value. Now, could the world an impossible world. Well, this is what I'm trying to get up to. In other words, it's one thing to have an isolated example of an ability to create things at the molecular scale and say, ah ha.
+Let me explain this further. In that context, you then have the extreme, ultimate inception of a virtual commodity asset-based economic system. What I mean by that is, even today, even though it's all debt leverage and the currency is totally floating on these theoretical values and so on, there's still the mimic of something connected to a physical commodity system that says we have tangible goods. The goods are manufactured by standard manufacturing techniques. Right. There is a material pipeline. Right. We can trace out value. In this nano world, you have a system where the material goods have essentially no value, and the process of inception has essentially all the value. Now, could the world economy...
+
+[02:12:15] Art Bell:  
+This is, I mean, that's an impossible world.
+
+[02:12:17] Charles Ostman:  
+Well, this is what I'm trying to get up to. In other words, it's one thing to have an isolated example of an ability to create things at the molecular scale and say, ah ha.
 
 [02:12:26] Art Bell:  
 In other words, if I can take something like a microwave oven, Charles, and say, all right, I'm entering the following code, doo doo doo doo doo doo doo doo doo, like you do in a microwave, and then punch start and open it up and have a Sony Walkman, then I'm not going down to Circuit City to buy one.

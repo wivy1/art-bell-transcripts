@@ -335,7 +335,13 @@ No, not as of this particular juncture in time. And it's my understanding becaus
 Yeah, lots of funding problems. Right. All right. Let me ask you about the physiological effects that you are concerned about. Obviously, without studies, we don't know anything for certain. But what concerns do you have?
 
 [01:09:50] Linda Honor:  
-Well, the concerns that I have actually been tested with rats and mice. And in my letter of concern that appeared in Hospital Practice, I documented. Well, I submitted with my letter of concern over 40 references of scientists who had investigated the effects of electromagnetic energies, induced electromagnetic fields on physiological systems. And the three things that they repeatedly reported were, as you had alluded to earlier in the letter that I had faxed to you, first one being chemical compromise, that there seems to be a misshaping of the molecules, so that the molecules don't fit appropriately into the receptors. Now, it would seem that because molecules are charged entities, that this these electromagnetic fields are I'm sorry, these magnetic fields would induce a stretching of the molecule, and then those molecules would not necessarily fit into the receptors. But then at the same time, the receptors are also molecules, and in many instances, the molecules may be peptides, which are little proteins, and the receptors are also peptides, which are little proteins, and so these don't seem to mesh anymore. There isn't that lock and key fit, which is very simplistic, but it gives an idea.
+Well, the concerns that I have actually been tested with rats and mice. And in my letter of concern that appeared in Hospital Practice, I documented. Well, I submitted with my letter of concern over 40 references of scientists who had investigated the effects of electromagnetic energies, induced electromagnetic fields on physiological systems. And the three things that they repeatedly reported were, as you had alluded to earlier in the letter that I had faxed to you, first one being chemical compromise, that there seems to be a misshaping of the molecules, so that the molecules don't fit appropriately into the receptors. Now, it would seem that because molecules are charged entities, that this these electromagnetic fields are I'm sorry, these magnetic fields would induce a stretching of the molecule,
+
+[01:10:57] Art Bell:  
+Mm-hmm.
+
+[01:10:58] Linda Honor:  
+and then those molecules would not necessarily fit into the receptors. But then at the same time, the receptors are also molecules, and in many instances, the molecules may be peptides, which are little proteins, and the receptors are also peptides, which are little proteins, and so these don't seem to mesh anymore. There isn't that lock and key fit, which is very simplistic, but it gives an idea.
 
 [01:11:25] Art Bell:  
 Mm-hmm. And then you're suggesting that the effects, whatever they might be, might not show up until a generation later.
@@ -743,10 +749,16 @@ In Bloomington, when you saw the buffalo, did you see the Bloomington buildings 
 I was in a neighborhood. There were houses. Yeah, I could see them.
 
 [01:41:09] Art Bell:  
-So you could see the houses, modern houses,
+So you could see the houses, modern houses?
 
 [01:41:11] Caller 3 (Sparrow):  
-But it was like you could see buffalo. They were brown. They had color, and they were running. I could see muscles and heads popping up and down, and it was very brief, but at the time, it seemed very real. And I started wondering if I was losing sanity, quite frankly.
+See the houses, but, but it was like you could see buffalo. They were brown. They had color,
+
+[01:41:18] Art Bell:  
+Right.
+
+[01:41:18] Caller 3 (Sparrow):  
+and they were running. I could see muscles and heads popping up and down, and it was very brief, but at the time, it seemed very real. And I started wondering if I was losing sanity, quite frankly.
 
 [01:41:37] Art Bell:  
 I understand. All right, Sparrow. Listen, I've got to run, but I really, really appreciate your call. Thank you.

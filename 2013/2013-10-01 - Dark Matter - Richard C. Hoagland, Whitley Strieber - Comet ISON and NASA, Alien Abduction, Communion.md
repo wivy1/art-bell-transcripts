@@ -1071,10 +1071,40 @@ I don't know how often does any of what you've been talking about happen?
 All the time.
 
 [01:52:21] Art Bell:  
-And I think so. And then not be told. I you know I'd be so hesitant to say anything, Whitley. I'd really be hesitant. I mean, I debated with myself until the cows came home. After I saw that big triangle UFO, I came so close to not telling it because you know I was on the air. I was talking about this kind of stuff. They eat you alive. Foolish, yeah.
+And I think so. And then not be told. I you know I'd be so hesitant to say anything, Whitley. I'd really be hesitant. I mean, I debated with myself until the cows came home. After I saw that big triangle UFO.
 
-[01:52:45] Whitley Strieber:  
-They eat you alive. There's some part of us deep inside us that wants to keep this thing undercover. We believe we have been programmed somehow to keep this secret, and people will hate you. They'll eat you alive. They'll do anything, anything to keep this under wraps. Especially when it comes close to them, when they hear the tone of truth in someone's voice, they don't want to hear that. It makes them mad.
+[01:52:39] Whitley Strieber:  
+Yeah.
+
+[01:52:39] Art Bell:  
+I came so close to not telling it because you know I was on the air.
+
+[01:52:42] Whitley Strieber:  
+Oh, listen.
+
+[01:52:42] Art Bell:  
+I was talking about this kind of stuff.
+
+[01:52:44] Whitley Strieber:  
+They eat you alive.
+
+[01:52:44] Art Bell:  
+It would've sounded foolish, yeah.
+
+[01:52:46] Whitley Strieber:  
+They eat you alive.
+
+[01:52:46] Art Bell:  
+Exactly.
+
+[01:52:47] Whitley Strieber:  
+There's some part
+
+[01:52:47] Art Bell:  
+I know.
+
+[01:52:48] Whitley Strieber:  
+of us deep inside us that wants to keep this thing undercover. We believe we have been programmed somehow to keep this secret, and people will hate you. They'll eat you alive. They'll do anything, anything to keep this under wraps. Especially when it comes close to them, when they hear the tone of truth in someone's voice, they don't want to hear that. It makes them mad.
 
 [01:53:15] Art Bell:  
 Whitley,

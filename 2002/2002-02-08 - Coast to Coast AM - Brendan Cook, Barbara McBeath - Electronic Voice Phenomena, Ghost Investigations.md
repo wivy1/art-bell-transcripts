@@ -277,7 +277,13 @@ Sure.
 Do you think you'll ever have an astronaut on?
 
 [00:33:57] Art Bell:  
-Well, I've already had several astronauts on. Yes.
+Well, I've already had several-
+
+[00:33:59] Caller 4:  
+Have you?
+
+[00:33:59] Art Bell:  
+Astronauts on. Yes.
 
 [00:34:00] Caller 4:  
 Okay.
@@ -2002,16 +2008,10 @@ Well, hopefully he's moved on to where he should be.
 All right, meaning that when you heard him, he wasn't where he was supposed to be. You hope. You hope, right?
 
 [02:22:49] Barbara McBeath:  
-I believe that the voices that we record are spirits that are either bound here for some reason, have chosen to stay. They have not progressed on to where they're supposed to go.
+I believe that the voices that we record are spirits that are either bound here for some reason, have chosen to stay. They have not progressed on to where they should go.
 
-[02:23:06] Art Bell:  
-Yeah. All right. West of the Rockies, you're on the air with the GIS Group.
-
-[02:23:09] Caller 10 (Rosita):  
-Hi.
-
-[02:23:10] Art Bell:  
-Hello.
+[02:23:05] Art Bell:  
+They're supposed to go. Yeah. All right. West of the Rockies, you're on the air with the GIS Group. Hi. Hello.
 
 [02:23:11] Caller 10 (Rosita):  
 Hello.

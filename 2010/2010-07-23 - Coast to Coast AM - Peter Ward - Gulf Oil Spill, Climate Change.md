@@ -831,10 +831,10 @@ Yeah, they can't. Here's why they can't: because if you go back, I'll take any o
 Right. But trust me, that wouldn't stop them from coming at you with the same argument. They really would.
 
 [02:10:40] Peter Ward:  
-Facts? You mean we're-
+You mean- You mean facts? You mean we're gonna-
 
 [02:10:42] Art Bell:  
-No? I'm talking about previous heating on the planet. Certainly, there has been.
+No, I'm talking about- I'm talking about previous heating on the planet. Certainly, there has been.
 
 [02:10:47] Peter Ward:  
 Oh, sure. There's been plenty of heating. There's been lots of heating, but over long periods of time, the Earth's radioactivity in the center of the Earth has been diminishing slowly. That clock, that furnace, is burning out over time, and that we are just caused. We should see long-term global cooling taking place, and instead, over the last 200 years, we've got this great big run-up, and there's just one way you can explain it, and that's carbon dioxide in the atmosphere.

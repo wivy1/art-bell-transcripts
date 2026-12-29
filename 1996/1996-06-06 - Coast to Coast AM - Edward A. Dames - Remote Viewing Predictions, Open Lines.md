@@ -986,7 +986,13 @@ Well, I'm not sure being scared about his life. I would say scared about his imm
 Well, he's scared if he goes to jail in Arkansas, he won't see the light of day.
 
 [01:16:16] Art Bell:  
-I see another bullet in the back of the head, huh? Well, I would imagine it has more to do with legal position than it does life-threatening position. In other words, if he goes and tells all, and he has no immunity, he will be nailed for it. Self-incrimination, it's called. And without immunity, why he does not have to go up there and self-incriminate himself, and apparently doesn't plan to. But yes, thank you, Democrats, for that. First-time caller line, you're on the air. Hello. Hello. Yes.
+I see another bullet in the back of the head, huh? Well, I would imagine it has more to do with legal position than it does life-threatening position. In other words, if he goes and tells all, and he has no immunity, he will be nailed for it. Self-incrimination, it's called. And without immunity, why he does not have to go up there and self-incriminate himself, and apparently doesn't plan to. But yes, thank you, Democrats, for that. First-time caller line, you're on the air. Hello.
+
+[01:16:57] Caller 12 (Chris):  
+Hello.
+
+[01:16:58] Art Bell:  
+Yes.
 
 [01:16:59] Caller 12 (Chris):  
 Yes, is this Art Bell?
@@ -1541,16 +1547,16 @@ Oh, really?
 So I sympathize. Yeah.
 
 [01:38:37] Art Bell:  
-Oh no, I enjoyed my time there. Did you?
+Oh no, I enjoyed my time there.
 
 [01:38:38] Caller 20 (Sid):  
-I did. I was there in the Blizzard of '57.
+Did you? I did. I was there in the Blizzard of '57.
 
 [01:38:41] Art Bell:  
-Well, you got to learn to enjoy what you get, you know. Yeah.
+Well, you got to learn to enjoy what you get, you know.
 
-[01:38:44] Caller 20 (Sid):  
-And also, my I've got a chronic asthmatic wife, so I can definitely empathize on that other.
+[01:38:43] Caller 20 (Sid):  
+Yeah. And also, my I've got a chronic asthmatic wife, so I can definitely empathize on that other.
 
 [01:38:52] Art Bell:  
 Yeah, that was close. Yeah. That was a close one.

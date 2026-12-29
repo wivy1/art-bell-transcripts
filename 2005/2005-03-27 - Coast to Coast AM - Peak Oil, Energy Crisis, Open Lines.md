@@ -737,7 +737,19 @@ Absolutely, sir. Yes, sir. Absolutely.
 What about what about the whole U.S. would would a war be justified if we need to go get oil because we're
 
 [01:00:24] Caller 9 (Scott):  
-No? The United States will never do that. Oh, really? Try to understand. What have we look at the common trend of the United States? We're the world's police. We are the world's keeper. We are the you know we're all virgins in United States. Are we? You know, indeed. And and so for us to go out and we would have to be the martyr. We would have to be the. We want oil. We're going to take your land. We should have taken Mexico a long time ago. Everyone says that we should have taken Iraq a long time ago. Okay, we leveled Japan, as you well Hiroshima and Nagasaki, and then again, you know, we're giving a bunch of money to build. Now they're a threat to us in the marketplace. So we should have done a lot of things for years. The United States has done nothing but the world police, nothing but a world's passing. You know that we were supposed to be in God and land, and then boy, you know, like this. So I cannot imagine a United States going to war over oil. I mean, it'll set us back years and years for what we try to do. know, mean how how great we are.
+No. The United States will never do that.
+
+[01:00:27] Art Bell:  
+Oh! Oh!
+
+[01:00:28] Caller 9 (Scott):  
+Yeah.
+
+[01:00:28] Art Bell:  
+Really?
+
+[01:00:29] Caller 9 (Scott):  
+Try to understand. What have we look at the common trend of the United States? We're the world's police. We are the world's keeper. We are the you know we're all virgins in United States. Are we? You know, indeed. And and so for us to go out and we would have to be the martyr. We would have to be the. We want oil. We're going to take your land. We should have taken Mexico a long time ago. Everyone says that we should have taken Iraq a long time ago. Okay, we leveled Japan, as you well Hiroshima and Nagasaki, and then again, you know, we're giving a bunch of money to build. Now they're a threat to us in the marketplace. So we should have done a lot of things for years. The United States has done nothing but the world police, nothing but a world's passing. You know that we were supposed to be in God and land, and then boy, you know, like this. So I cannot imagine a United States going to war over oil. I mean, it'll set us back years and years for what we try to do. know, mean how how great we are.
 
 [01:01:31] Art Bell:  
 I almost didn't get past where you said we're all virgins. All right, well, we wouldn't, huh? We wouldn't do anything like that. Not the U.S. We're too good. We're the world's caretakers. We would never, ever do such thing. But the guy down the street, he's got six apples. I need boom. International line, you're on the air. Good morning.
@@ -2888,7 +2900,10 @@ Thank you.
 Take care. First-time caller line, you're on the air. Hello.
 
 [02:52:09] Caller 36 (Brian):  
-Yes, Art. Yes.
+Yes, Art?
+
+[02:52:09] Art Bell:  
+Yes.
 
 [02:52:10] Caller 36 (Brian):  
 My name is Brian. I'm in Glasford, Illinois, which is near Peoria.

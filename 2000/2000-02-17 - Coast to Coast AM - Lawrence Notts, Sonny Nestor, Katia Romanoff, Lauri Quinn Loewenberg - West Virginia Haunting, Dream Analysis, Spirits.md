@@ -1727,10 +1727,10 @@ Okay.
 It's good old reincarnation, but it's so hard to believe. But perhaps that's because we're wearing these veils of ignorance to keep us sane.
 
 [01:46:51] Art Bell:  
-It's not hard for me to believe. It's hard for me to embrace as absolute fact. Right, right.
+It's not hard for me to believe. It's hard for me to embrace as absolute fact.
 
-[01:46:58] Katia Romanoff:  
-I see what you're saying.
+[01:46:59] Katia Romanoff:  
+Right, right. I see what you're saying.
 
 [01:47:00] Art Bell:  
 Can't come and tell you, boy. I know it's true. I'm so comfortable. I know I'm coming back, or I've been back.
@@ -1991,7 +1991,13 @@ Because so much is going on during your sleeping time,
 And
 
 [01:57:35] Katia Romanoff:  
-It needs to. That's what recharges your batteries, and I don't mean your physical batteries. Obviously, sleep does that, but your brain needs to recycle your mind. Your consciousness needs to go through that REM sleep, and it does need those nice dreamless sleep phases also. And usually laughter and sleep talking. Yes. Talking in the sleep.
+It needs to. That's what recharges your batteries, and I don't mean your physical batteries. Obviously, sleep does that.
+
+[01:57:43] Art Bell:  
+Uh-huh.
+
+[01:57:43] Katia Romanoff:  
+But your brain needs to recycle your mind. Your consciousness needs to go through that REM sleep, and it does need those nice dreamless sleep phases also. And usually laughter and sleep talking. Yes. Talking in the sleep.
 
 [01:57:59] Art Bell:  
 Yes.

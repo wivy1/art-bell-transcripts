@@ -1150,7 +1150,13 @@ Well, my argument was near-death experiences.
 It's a good one.
 
 [01:36:25] Caller 9 (Chelsea):  
-So you have Dr. Raymond Moody wrote "Life After Life," and he did extensive studies interviewing dozens-I don't know how many people-but quite a number of people that died and came back, and they all had very similar stories about seeing a being of light, of loving white light, and some of them called it Jesus. Some of it, some of them called it God. Some of them didn't say it was God, but there was definitely a presence there, and the thing that was really, really convinced me was that after they had very vivid experiences, even though their brains were shut off and their hearts weren't beating, they described it as more real than this existence.
+So you have Dr. Raymond Moody wrote "Life After Life," and he did extensive studies interviewing dozens-I don't know how many people-but quite a number of people that died and came back,
+
+[01:36:42] Art Bell:  
+Mm-hmm.
+
+[01:36:42] Caller 9 (Chelsea):  
+And they all had very similar stories about seeing a being of light, of loving white light, and some of them called it Jesus. Some of it, some of them called it God. Some of them didn't say it was God, but there was definitely a presence there, and the thing that was really, really convinced me was that after they had very vivid experiences, even though their brains were shut off and their hearts weren't beating, they described it as more real than this existence.
 
 [01:37:25] Art Bell:  
 Chelsea, did you watch a recent program called Proof?

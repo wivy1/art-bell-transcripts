@@ -413,7 +413,31 @@ To find out, I know. I want-
 Open question.
 
 [00:31:30] Richard C. Hoagland:  
-60 Minutes or Nightline or MSNBC or my friends over at CNN or somebody in the mainstream media to basically start asking the question: Why does an American citizen have to go to Moscow to get to space?
+60 Minutes or Nightline or MSNBC
+
+[00:31:34] Art Bell:  
+Oh, please.
+
+[00:31:34] Richard C. Hoagland:  
+Or my friends over at CNN or somebody in the mainstream media
+
+[00:31:37] Art Bell:  
+Yeah.
+
+[00:31:38] Richard C. Hoagland:  
+To basically start asking the question:
+
+[00:31:40] Art Bell:  
+Fat chance.
+
+[00:31:40] Richard C. Hoagland:  
+Why does an American citizen have to go to Moscow
+
+[00:31:43] Art Bell:  
+Fat chance.
+
+[00:31:43] Richard C. Hoagland:  
+To get to space?
 
 [00:31:43] Art Bell:  
 They're not going to do that. You know why they're not going to do that? Because they want to be invited to NASA press conferences, and if they ask the wrong question, you and I both know the invite doesn't go out. They get left out. I mean, that's the kind of pressure that is brought to bear on the press. People don't understand how that works.

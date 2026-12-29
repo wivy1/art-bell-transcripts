@@ -2377,7 +2377,13 @@ Ah.
 Release them
 
 [01:53:24] Art Bell:  
-Surgically implanting them. Yes, yes.
+Surgically implanting them.
+
+[01:53:25] Caller 32 (Doug):  
+Yes.
+
+[01:53:25] Art Bell:  
+Yes.
 
 [01:53:26] Caller 32 (Doug):  
 Preferably in their head. Release them. Let them go back underground into their rat hole, and explode them later.
@@ -2722,13 +2728,25 @@ From the planes, drop off all over Afghanistan.
 Boy, I'll tell you. All right, sir. I thank you. Yes, we had that one, of course. Pork bellies. Pork bellies are a very volatile thing to jump into, right? A lot of people have lost or made a lot of money in pork bellies. And if the Defense Department decided to go with the pork belly offensive, boys and people could make some money in the market if they knew about that one. West of the Rockies, you're on the air. Hello.
 
 [02:05:51] Caller 38:  
-Hi. Hi. I have an idea about the post office.
+Hi.
+
+[02:05:52] Art Bell:  
+Hi.
+
+[02:05:53] Caller 38:  
+I have an idea about the post office.
 
 [02:05:56] Art Bell:  
 Our post office.
 
 [02:05:57] Caller 38:  
-Our post office. Yes. Not our post office, our postal system.
+Our post office.
+
+[02:05:58] Art Bell:  
+Yes.
+
+[02:05:59] Caller 38:  
+Not our post office, our postal system.
 
 [02:06:01] Art Bell:  
 Yes.

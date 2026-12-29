@@ -1448,7 +1448,19 @@ But if you design a system that in fact was designed to take those tanks up ther
 Yes.
 
 [01:53:49] James McCanney:  
-My read on it is that you don't leave the launch vehicle up there. You have a reusable launch vehicle that goes from runway to low Earth orbit, and basically opens up, and out comes the tank that you're going to leave up there. So you don't mix the launch vehicle with the thing you're going to leave in space. For example, you could take a standard 727 airframe, which there are lots of. You know which one that is with the two.
+My read on it is that you don't leave the launch vehicle up there. You have a reusable launch vehicle that goes from runway to low Earth orbit, and basically opens up, and out comes the tank that you're going to leave up there.
+
+[01:54:05] Art Bell:  
+Mm-hmm.
+
+[01:54:05] James McCanney:  
+So you don't mix the launch vehicle with the thing you're going to leave in space.
+
+[01:54:09] Art Bell:  
+Mm-hmm.
+
+[01:54:10] James McCanney:  
+For example, you could take a standard 727 airframe, which there are lots of. You know which one that is with the two engines
 
 [01:54:21] Art Bell:  
 Actually, the tanks that I was describing are compared favorably to about an aircraft of that size.

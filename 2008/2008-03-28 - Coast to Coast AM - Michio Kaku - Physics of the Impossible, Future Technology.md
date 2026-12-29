@@ -208,7 +208,7 @@ Yeah, I agree. He's very, as they say, in the Senate, they say he's very clean. 
 Well, I think this country could use a little uniting right now.
 
 [00:28:36] Caller 4 (Bob):  
-Definitely, yeah, and a lot of these countries that they take it personally that when we attack a Muslim country, for instance, you know they always want eye for an eye, thinking it's a racial thing. When we you know attack their country, it's a religious thing or right religious or whatever. But if we have a president that has some background that has some ancestry that's Islamic, you know, a Muslim, then you know a lot of these other.
+Definitely, yeah, and a lot of these countries that they take it personally that when we attack a Muslim country, for instance, you know they always want eye for an eye, thinking it's a racial thing. When we you know attack their country, it's a religious thing or right religious or whatever. But if we have a president that has some background that has some ancestry that's Islamic, you know, a Muslim, then you know a lot of these other countries are-
 
 [00:28:57] Art Bell:  
 So then we can go to war, and it won't seem racial. That's cool. We're very much a warrior-like people, you know, and I don't know that the color or the background of the president we have will make very much difference to those attacked. Of course, we might have a slightly different policy. Who knows? First-time caller line, you're on the air. Good morning.

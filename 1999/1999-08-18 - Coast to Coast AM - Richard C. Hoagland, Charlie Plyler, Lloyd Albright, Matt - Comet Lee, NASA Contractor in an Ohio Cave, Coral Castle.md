@@ -1303,7 +1303,7 @@ Yes. Another thing: the distances are relative. Now, this is the wavelength of t
 Uh huh.
 
 [01:17:53] Charlie Plyler:  
-August 12th, 13th, 14th. This wavelength is getting shorter with a correspondingly increase
+August 12th, 13th, 14th. This wavelength is getting shorter with a correspondingly increase in frequency.
 
 [01:18:00] Art Bell:  
 Charlie, are you hearing the signal when the sun is down, other side of the Earth?

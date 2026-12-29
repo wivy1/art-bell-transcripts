@@ -418,10 +418,16 @@ Are are you there?
 Yeah. Sorry, we just had a glitch on the line.
 
 [00:54:06] Art Bell:  
-All right. All right. So you consider it possible there are others here, and yet at the same time you're telling us straight out that we have this technology, we have these craft, we've had them for some time, and if not all, then a good bunch of the ones that people see fly, and I'm pretty well believing that people see these things because I've seen one myself. Yes, I'm sorry to say I have. I was almost afraid to admit it publicly, Stan, but I have seen it. I saw a triangular craft that floated just above my head, and there's no mistaking. It was close. It sure
+All right. All right. So you consider it possible there are others here, and yet at the same time you're telling us straight out that we have this technology, we have these craft, we've had them for some time, and if not all, then a good bunch of the ones that people see fly, and I'm pretty well believing that people see these things because I've seen one myself.
+
+[00:54:33] Stan Deyo:  
+Have you?
+
+[00:54:34] Art Bell:  
+Yes, I'm sorry to say I have. I was almost afraid to admit it publicly, Stan, but I have seen it. I saw a triangular craft that floated just above my head, and there's no mistaking. It was close. It was-
 
 [00:54:48] Stan Deyo:  
-Wasn't Venus or the Moon or Swamp Gas.
+You sure it wasn't Venus or the Moon or swamp gas?
 
 [00:54:52] Art Bell:  
 No, Stan.

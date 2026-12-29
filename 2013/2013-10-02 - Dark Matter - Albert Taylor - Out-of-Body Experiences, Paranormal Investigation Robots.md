@@ -764,7 +764,13 @@ But there are some rare occasions where you have you collect an EVP that is not 
 I agree. The people who do EVPs all the time say it's very rare. A contemporary response, and then and perhaps even a conversation is extremely rare, but it does happen. All right, back to the phones. You're on the air with Doctor Taylor. Hi.
 
 [02:15:37] Caller 2 (Bill):  
-Hello, Art. Hello. Can you hear me?
+Hello, Art.
+
+[02:15:38] Art Bell:  
+Hello.
+
+[02:15:38] Caller 2 (Bill):  
+Can you hear me?
 
 [02:15:39] Art Bell:  
 Oh, just fine.
@@ -806,7 +812,13 @@ Hello,
 Hello. Yes, hello.
 
 [02:19:11] Caller 3:  
-Yeah, Art, mega Roswells. You've been a companion in my truck for a really long time, and it's good to hear you again.
+Yeah, Art, mega Roswells.
+
+[02:19:14] Art Bell:  
+Thank you.
+
+[02:19:14] Caller 3:  
+You've been a companion in my truck for a really long time, and it's good to hear you again.
 
 [02:19:19] Art Bell:  
 Hey, I'm curious, how did you find us here on XM? Sirius XM.
@@ -860,7 +872,13 @@ Hello.
 Yes.
 
 [02:22:36] Caller 4 (George):  
-Hello. Yes. Can you hear me now?
+Hello.
+
+[02:22:38] Art Bell:  
+Yes.
+
+[02:22:38] Caller 4 (George):  
+Can you hear me now?
 
 [02:22:40] Art Bell:  
 We hear you.

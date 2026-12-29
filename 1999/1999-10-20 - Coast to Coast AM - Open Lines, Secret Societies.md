@@ -2936,10 +2936,10 @@ Text.
 Text. You know, it's like words coming out.
 
 [02:07:36] Art Bell:  
-Yes.
+Yeah. Yes. Oh, yes.
 
 [02:07:37] Caller 21:  
-Yes. And I started talking out loud.
+And I started talking out loud.
 
 [02:07:38] Art Bell:  
 Oh.
@@ -2984,10 +2984,28 @@ Absolutely. And if you would include your phone number with that.
 Okay. And your fax number is.
 
 [02:08:58] Art Bell:  
-Area code 775-727-8499.
+Area code 775.
 
-[02:09:06] Caller 21:  
-All right. Yeah, and in my travels, I've met a lot of interesting people, like Patrick Flanagan.
+[02:09:00] Caller 21:  
+Oh, 775.
+
+[02:09:01] Art Bell:  
+727.
+
+[02:09:03] Caller 21:  
+727.
+
+[02:09:04] Art Bell:  
+8499.
+
+[02:09:05] Caller 21:  
+8499.
+
+[02:09:07] Art Bell:  
+All right?
+
+[02:09:07] Caller 21:  
+Yeah, and in my travels, I've met a lot of interesting people, like Patrick Flanagan.
 
 [02:09:13] Art Bell:  
 Uh huh.
@@ -3422,7 +3440,13 @@ Yep. Listen, sir, I'm going to have to go. We I've devoted a lot of time. You're
 Yeah, final word. I would like to try to bring out a dragon, and here's how I'm going to I want to bring him out. If you are a dragon, anyone who's listening, I would like to say this: that there will be an explosion. Explosion will be on a planet in our solar system. It will be caused by the people of Earth who are in control, and it will be utilized by the little space maneuvering ability of Galileo. When that happens, that's when you want to go out and start looking for your guns, start storing food and water, because Y2K is nothing but a shock test. That's all I got to say.
 
 [02:27:43] Art Bell:  
-All right, I appreciate it. Thank you. And yeah, I'd like to talk to a dragon too, but I kind of doubt a dragon will call. Oh, you never know. East of the Rockies, you're on the air. Good morning. Hi. Hi.
+All right, I appreciate it. Thank you. And yeah, I'd like to talk to a dragon too, but I kind of doubt a dragon will call. Oh, you never know. East of the Rockies, you're on the air. Good morning.
+
+[02:27:57] Caller 23:  
+Hi.
+
+[02:27:57] Art Bell:  
+Hi.
 
 [02:27:58] Caller 23:  
 Oh, finally. Okay. That was a really, really hard call to follow, but.

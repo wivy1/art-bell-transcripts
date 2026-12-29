@@ -110,10 +110,16 @@ Peter, let me interrupt and just say the Air Force and NORAD both reported that 
 Correct. That's my understanding, Art.
 
 [00:11:44] Art Bell:  
-Now, what you have documented and compiled flies right in the face of that.
+Now, what you have documented and compiled flies right in the face of that, doesn't it?
 
 [00:11:51] Peter Davenport:  
-Absolutely. Now, moreover, they reported that the debris was going from east to west. Yes. Point of fact, it was going precisely the opposite direction. Now, just yesterday, I talked to a senior officer in the Public Information Office at NORAD. Very nice guy. Right. He was willing to help to the greatest degree he was able, and he is now working on a few of the questions I put to him. Of course, the Air Force said the booster was an SL-12 Russian booster. I think that's otherwise known as a Proton booster.
+Absolutely. Now, moreover, they reported that the debris was going from east to west.
+
+[00:11:58] Art Bell:  
+Yes.
+
+[00:11:59] Peter Davenport:  
+In point of fact, it was going precisely the opposite direction. Now, just yesterday, I talked to a senior officer in the Public Information Office at NORAD. Very nice guy. Right. He was willing to help to the greatest degree he was able, and he is now working on a few of the questions I put to him. Of course, the Air Force said the booster was an SL-12 Russian booster. I think that's otherwise known as a Proton booster.
 
 [00:12:27] Art Bell:  
 Right.
@@ -724,11 +730,17 @@ It's interesting. Well, it's actually it is remarkable, but it is also something
 [01:18:16] Art Bell:  
 Let me interject here. If you read the chronicles of what has occurred in the Bermuda Triangle, in nearly every instance of compasses beginning to swirl, time disappearing, people appearing to go into other dimensions, that sort of thing, always those stories are connected with a strange kind of fog that descends first.
 
-[01:18:43] Whitley Strieber:  
-That's right.
+[01:18:42] Jamie Eagers:  
+Hmm.
 
-[01:18:43] Art Bell:  
-That's very- no, that is very true. We also have Marla Hendricks on the line, and I guess she's in Glenrock as well. Is that correct, Marla?
+[01:18:43] Whitley Strieber:  
+That's right. That's very true.
+
+[01:18:44] Jamie Eagers:  
+That's interesting.
+
+[01:18:45] Art Bell:  
+Yeah, no, that is very true. We also have Marla Hendricks on the line, and I guess she's in Glenrock as well. Is that correct, Marla?
 
 [01:18:53] Marla Hendricks:  
 Yes, I am.

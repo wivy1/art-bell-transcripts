@@ -129,21 +129,21 @@ I'm weird.
 Like I said, I was totally shocked. I wasn't craving at all.
 
 [00:31:53] Art Bell:  
-I'm told that the nicotine habit is three or four times more potent than the heroin habit, which must make it one of the most addicting substances in the entire world. Remember that day when all the cigarette presidents, company presidents, sat there, CEOs, and said, one by one, no, it's not addictive. Not addictive. Our cigarettes are not addictive. Bull stuff. Yeah. I appreciate the call, sir. I no. When I had the flu, I still wanted to smoke. Now, I did during the flu and during colds recognize the damage that cigarettes were doing, because of course, when you have the flu or a cold, you have additional lung problems, and so it exacerbates the problem anyway. So I'm well on my way. I'm doing pretty well, but I guess what I'm doing is trading the addiction of cigarette smoking for the addiction of chewing nicotine gum, and I'm getting concerned. They don't seem to sell nicotine gum here. I've tried, and I will continue trying to locate it, but I haven't found it yet. Wildcard line two, you're on the air.
+I'm told that the nicotine habit is three or four times more potent than the heroin habit, which must make it one of the most addicting substances in the entire world. Remember that day when all the cigarette presidents, company presidents, sat there, CEOs, and said, one by one, no, it's not addictive. Not addictive. Our cigarettes are not addictive. Bull stuff. Yeah. I appreciate the call, sir. I no. When I had the flu, I still wanted to smoke. Now, I did during the flu and during colds recognize the damage that cigarettes were doing, because of course, when you have the flu or a cold, you have additional lung problems, and so it exacerbates the problem anyway. So I'm well on my way. I'm doing pretty well, but I guess what I'm doing is trading the addiction of cigarette smoking for the addiction of chewing nicotine gum, and I'm getting concerned. They don't seem to sell nicotine gum here. I've tried, and I will continue trying to locate it, but I haven't found it yet. Wildcard line two, you're on the air. Hi.
 
-[00:33:12] Caller 3 (Scott):  
-Hi. Art?
+[00:33:16] Caller 3 (Scott):  
+Art?
 
-[00:33:14] Art Bell:  
-Yes, Scott.
-
-[00:33:15] Caller 3 (Scott):  
-Hey, this Scott calling from Merrill, Michigan.
-
-[00:33:18] Art Bell:  
-Yes, sir.
+[00:33:17] Art Bell:  
+Yes, Scott in Michigan.
 
 [00:33:18] Caller 3 (Scott):  
+Hey, this is Scott calling from Merrill, Michigan.
+
+[00:33:21] Art Bell:  
+Yes, sir.
+
+[00:33:22] Caller 3 (Scott):  
 In our local newspaper on Sunday, here we had an article in here about an emergency signal from that actually came out of Denver, Colorado, from a secretive Air Force facility in Colorado Springs. That when they tested it out, it actually jammed over 5 million garage doors.
 
 [00:33:41] Art Bell:  

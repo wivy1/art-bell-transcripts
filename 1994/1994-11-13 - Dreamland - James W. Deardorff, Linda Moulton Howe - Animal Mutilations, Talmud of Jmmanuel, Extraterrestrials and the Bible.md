@@ -534,6 +534,10 @@ Well, I told you this was going to be a bit controversial. This should be an int
 [00:40:35] James W. Deardorff:  
 It was listed in the Gospel of Matthew that Jesus had, and then they traveled around quite a lot. Jmmanuel gradually teaching more and more. The farther I guess they got away from the Palestinian area, the more confident he could be that his identity wouldn't be found out.
 
+[00:40:59] Art Bell:  
+Mm-hmm.
+
+[00:40:59] James W. Deardorff:  
 Traveling through Anatolia, which is the area of Turkey nowadays, and then back eventually towards India, Kashmir. So going across on the Silk Road, they call it, during those days takes about two years just to go one way from there to India. So then he lived out a very long life there in India.
 
 [00:41:26] Art Bell:  

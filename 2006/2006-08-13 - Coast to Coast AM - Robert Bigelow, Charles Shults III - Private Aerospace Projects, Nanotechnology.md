@@ -534,7 +534,13 @@ I don't have any personal knowledge of research being done in the field, but it 
 And something probably we would use.
 
 [01:11:50] Charles Shults III:  
-It's hard to imagine a scenario where they wouldn't. If something happens, I can think of some terrible things that people have done.
+It's hard to imagine a scenario where they wouldn't. If something got bad enough.
+
+[01:11:53] Art Bell:  
+Yeah, I know.
+
+[01:11:54] Charles Shults III:  
+I can think of some terrible things that people have done.
 
 [01:11:58] Art Bell:  
 Is all of this technology, Sir Charles, racing ahead too quickly? I mean, our social development is not moving nearly as quickly. Obviously, looking at recent world events, as is this kind of technology. Would you agree?

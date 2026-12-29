@@ -1781,12 +1781,12 @@ Right.
 There's a way to test if it's happened, and if the honest folks want to really solve this mystery, listen when Cydonia is in view. Yep. In fact, the longitude between Cydonia and the Mars Polar Lander site is less than 180 degrees, Art. I just figured this out. All right. It's about 10 degrees less. So if you have the,
 
 [02:29:04] Art Bell:  
-So it's not quite opposite,
+So it's not quite opposite, but close.
 
 [02:29:05] Richard C. Hoagland:  
-But not quite opposite. So look at the geometry. If the Mars Polar Lander is on the sunset horizon, going away on the edge of the planet, Cydonia would be on the sunrise horizon on the other hemisphere, in the northern hemisphere, coming around the planet.
+It's not quite opposite. So look at the geometry. If the Mars Polar Lander is on the sunset horizon, going away on the edge of the planet, Cydonia would be on the sunrise horizon on the other hemisphere, in the northern hemisphere, coming around the planet.
 
-Which means if they're timing it for Bostinman reception from the South Polar site, they actually might have by accident picked up the faint signal coming around the bend from where it really is.
+Which means if they're timing it for optimum reception from the South Polar site, they actually might have by accident picked up the faint signal coming around the bend from where it really is.
 
 [02:29:31] Art Bell:  
 Well, it's a possibility. I know those telescopes are hard to get time on, so they would probably only listen at a specific time. And you're saying they ought to vary that a little bit. All right, I've got it. First-time caller line. You're on the air with Richard C. Hoagland.
@@ -1902,7 +1902,7 @@ When they lost pressure in Apollo thirteen, it got really cold inside, and they 
 I don't. You don't do that in a field test. You do that in a simulator.
 
 [02:35:00] Caller 2 (Missing Learjet Tim):  
-Oh yeah, that's true too. But this is a real thing. But a question that basically Richard is is that you know it's such a huge organization, and when it comes to egg on the face, would they take this type of hit? I mean, this NPL thing may find them all in the
+Oh yeah, that's true too. But this is a real thing. But a question that basically Richard is is that you know it's such a huge organization, and when it comes to egg on the face, would they take this type of hit? I mean, this MPL thing may find them all in the unemployment line.
 
 [02:35:14] Richard C. Hoagland:  
 Yeah, but remember we're not talking about the official big agency. We're talking tiny rogue elements within it that are twisting and manipulating and pulling strings. And the guy right next to these people doesn't even know they're playing on another team.

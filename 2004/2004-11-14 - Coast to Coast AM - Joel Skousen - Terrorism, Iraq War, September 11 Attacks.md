@@ -757,9 +757,9 @@ Well, I never bought the Roosevelt thing either. So I suppose I'm consistent at 
 Sure.
 
 [01:01:32] Art Bell:  
-So you think then Al Qaeda is what? I mean, After all, the way I've seen it covered in the Islamic world, it seems like Osama bin Laden is a hero. You don't see that?
+So you think then Al Qaeda is what? I mean, After all, the way I've seen it covered in the Islamic world, it seems like Osama bin Laden is a hero. You don't see that coverage?
 
-[01:01:50] Joel Skousen:  
+[01:01:47] Joel Skousen:  
 Well that can be whether or not he's real or alive or dead. He can be a hero. This is a man that's living on legends right now, and unfortunately, there's a history of disinformation in this field. It's just like in the battle going on in Iraq against the insurgents, the constant charge that Zarqawi, a lieutenant of Osama bin Laden, apparently is running the war there. And yet, whether it's in Fallujah or in Najaf, insiders have indicated they never have seen Zarqawi. The recordings of supposed tape recordings of his voice don't have a Jordanian accent. It can't be Zarqawi. So somebody's imitating this guy, and the U.S. is the one who's been promulgating most of those charges. So it gives me pause and suspicion that we've got disinformation floating around for political purposes.
 
 [01:02:53] Art Bell:  
@@ -1765,13 +1765,13 @@ Good morning. Turn the radio off, please.
 Yes, sir. I'd like to ask Joel a question again about this Pentagon paradox. If the 757 that the government claims crashed into the Pentagon indeed did not, what became of it and the passengers? And I'm going to go ahead and hang up and listen to the answer.
 
 [02:20:06] Art Bell:  
-All right. In other words, if it didn't crash at the Pentagon, where did it go?
+All right. In other words, if it didn't crash at the Pentagon, where did it go or crash?
 
 [02:20:10] Joel Skousen:  
 I have absolutely no answer for that, other than the fact that I think.
 
 [02:20:14] Art Bell:  
-But it's such an important question.
+But it's such an important question, Joel.
 
 [02:20:15] Joel Skousen:  
 If it didn't crash, it flew through the smoke so that people could have seen the aircraft make a pass and then not actually crash simultaneously.

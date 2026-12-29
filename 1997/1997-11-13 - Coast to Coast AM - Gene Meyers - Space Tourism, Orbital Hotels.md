@@ -983,7 +983,7 @@ And by the way, it would have about 10 times the inte- about 8 times the interio
 And as everybody listens to the figures here, remember the International Space Station is now said to cost about $80 billion. $80 billion, and we're talking about fractions. I mean fractions of that amount of money to get 300 people up there at a time,
 
 [01:50:35] Gene Meyers:  
-And it's private money. It's you know I think the taxpayers should support NASA as far as the deep space probes that they're doing and developing initial vehicles like the space shuttles, but then private industry should step in and take it over and run with it, and that's what's been lacking. There's no space line company the way there are airline companies. You know the aerospace companies build the airlines for Delta, and Delta is the one that figures out what the passengers want or the cargo people want, and you know takes the craft from the airline from the aerospace companies and markets it to the public. There's nothing like that in the space industry, right?
+And it's private money. It's you know I think the taxpayers should support NASA as far as the deep space probes that they're doing and developing initial vehicles like the space shuttles, but then private industry should step in and take it over and run with it, and that's what's been lacking. There isn't, there's no space line company the way there are airline companies. You know the aerospace companies build the airlines for Delta, and Delta is the one that figures out what the passengers want or the cargo people want, and you know takes the craft from the airline from the aerospace companies and markets it to the public. There's nothing like that in the space industry, right?
 
 [01:51:15] Art Bell:  
 Just like 2001, you'd be able to sit in a little booth and talk home, wouldn't you?
@@ -2150,13 +2150,16 @@ Where are you?
 I'm in British Columbia.
 
 [03:21:34] Art Bell:  
-Okay. I can barely hear you. Okay.
+Okay. I can barely hear you.
 
 [03:21:37] Caller 21:  
 Fine.
 
+[03:21:38] Art Bell:  
+Okay.
+
 [03:21:38] Caller 21:  
-Any better?
+Is this any better?
 
 [03:21:38] Art Bell:  
 Oh, it's much better. Yes, thank you.

@@ -218,7 +218,13 @@ Oh, you'd come back in a regular, you know, even Apollo or shuttle type thing. Y
 Okay.
 
 [00:17:06] Richard C. Hoagland:  
-So that the nuclear parts would always, forever after, stay in space. But if you were to, you know, use a cheap fuel, let's say hydrogen, for a nuclear rocket from this end carried up, you know, as water.
+So that the nuclear parts would always, forever after, stay in space.
+
+[00:17:11] Art Bell:  
+Mm-hmm.
+
+[00:17:12] Richard C. Hoagland:  
+But if you were to, you know, use a cheap fuel, let's say hydrogen, for a nuclear rocket from this end carried up, you know, as water.
 
 [00:17:23] Art Bell:  
 Yes.
@@ -1619,7 +1625,13 @@ Uh-huh.
 I think Bigfoot probably is there too. I mean, maybe not where you are specifically, but we've had too many incredibly detailed reports. So yeah, Bigfoot probably is there.
 
 [01:38:55] Caller 9:  
-Yeah, I got another question for you. Do you believe in the Mothman Prophecies?
+Yeah, I got another question for you.
+
+[01:38:57] Art Bell:  
+Hmm?
+
+[01:38:57] Caller 9:  
+Do you believe in the Mothman Prophecies?
 
 [01:39:01] Art Bell:  
 Ah, I believe I do. Yes. Okay, I. Yes, I mean if you hear the real story as we had it here on the air, and you listened very, very carefully, I don't see how you could help but believe that some information was trying to be sent. Stuff certainly happened. This is for my friends over the hill. From Aaron in San Francisco. Hey Art, I was just watching DW German Television. They warned that a volcano in Colima, Mexico, was just hours away from erupting. They said 2,000 people had already been evacuated from the area. Then, of course, there's the Congo. Wasn't it Sean Morton who said this would be the year of the volcanoes? Chalk another one up for Sean David Morton. A couple of interesting Fast Blasts here from Tom in Detroit, who says, "Oh God! In a two-week span just before Christmas, I had a broken sewer pipe in the basement, a cracked water heater, and a conked out furnace. The house seemed to rebel all at once." And then Rosalie in, believe it's, Gettysburg, Illinois, says, "Have you ever heard the theory that when people are really stressed, their machines choose that time to break down?" That's a very interesting theory. That your stress somehow transfers to the mechanical aspects or the electronic aspects of any machine you are near. Could easily be true. And then there's this. The headline is: Antarctica becomes too hot for the penguins. Warning to world. This is the Independent in London. Penguins are starting to desert parts of Antarctica because the icy wastes are getting too hot. The numbers of Adelie penguins on the Antarctic Peninsula, the most northerly part of the frozen continent, are falling as global warming takes hold. And experts predict, as the climate change continues, they may abandon much of the 900-mile-long promontory altogether. Our typical tuxedoed species, you've seen them, like the cold even more than other types of penguins, and the peninsula has been warming up faster than almost anywhere else on Earth, get this, with temperatures increasing at least five times faster than the world average, scientists believe this is disrupting their food supplies. Global warming is also causing them grief in another of their strongholds, the Ross Sea. Two giant icebergs have broken off the Antarctic ice sheet and are blocking the way from their breeding colonies to their feeding areas. As a result, listen to this, they have to walk 30 miles further to get food, no small matter when they can manage only one mile per hour. Now on the other side of the continent, thousands of emperor penguin chicks drowned near Britain's Halley Base after the ice broke up early, before they had learned to swim, so the consequences are building quickly at the bottom of the world. And I tell you, folks, we are the frogs boiling in the slowly warming pan. First-time caller line, you're on the air. Hello.
@@ -2571,7 +2583,13 @@ Hello, Mr. Bell.
 Yes,
 
 [02:27:52] Caller 24:  
-I read about a man who worked as a computer engineer, and there was this one lady that worked in this office. That every couple of days she would fry the motherboard on a computer just by touching the keyboard. The whole thing would, you know, she discharged electricity all the time.
+I read about a man who worked as a computer engineer, and there was this one lady that worked in this office. That every couple of days she would fry the motherboard on a computer just by touching the keyboard. The
+
+[02:28:12] Art Bell:  
+Yes.
+
+[02:28:12] Caller 24:  
+whole thing would, you know, she discharged electricity all the time.
 
 [02:28:15] Art Bell:  
 Here we are again. Yes.

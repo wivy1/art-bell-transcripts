@@ -2145,7 +2145,13 @@ Thank you, Art.
 Do you have any comments while we're at it on the whole ufology business and all these things, like that man talked about, that are being seen in our skies?
 
 [02:21:50] Patrick Quirk:  
-Oh, Art, they've been seen from time beginning. As a matter of fact, our seed was brought to this planet from the last one, and toward the ending of the fourth world, they all come back. They all come back, and we remember them, and they remember us. You'll be seeing more and more traces of this happening, but it's not to frighten you. They don't come for that reason. They come as observers to see how we'll fare.
+Oh, Art, they've been seen from time beginning. As a matter of fact, our seed was brought to this planet from the last one, and toward the ending of the fourth world, they all come back. They all come back, and we remember them, and they remember us.
+
+[02:22:12] Art Bell:  
+Huh.
+
+[02:22:13] Patrick Quirk:  
+You'll be seeing more and more traces of this happening, but it's not to frighten you. They don't come for that reason. They come as observers to see how we'll fare.
 
 [02:22:25] Art Bell:  
 Well-

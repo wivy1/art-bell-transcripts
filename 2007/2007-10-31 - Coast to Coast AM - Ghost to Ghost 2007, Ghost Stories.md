@@ -106,10 +106,7 @@ Are we on?
 Yeah, yeah, we're right on the air. Yes. Mm-hmm.
 
 [00:12:03] Caller 3:  
-Okay.
-
-[00:12:04] Caller 3:  
-This is why I believe in ghosts. For 10 years, I was stationed at F. E. Warren Air Force Base, Cheyenne, Wyoming.
+Okay. This is why I believe in ghosts. For 10 years, I was stationed at F. E. Warren Air Force Base, Cheyenne, Wyoming.
 
 [00:12:12] Art Bell:  
 Yes, sir.
@@ -1225,12 +1222,12 @@ I have no idea, but I do know that Victoria, where I'm from in Canada, in the wh
 I hear you. All right, thanks for the story. I really appreciate it. I you know if something like that happened to me, if an obviously dead person was in front of me, floating in front of me with gray skin, eyes that just didn't look-I don't know-human, alive, human-I'd scream. I'd run. I'm sure I would. East of the Rockies, you're on the air. Good morning.
 
 [01:45:02] Caller 24:  
-Hi, good special from Houston,
+Hi, Art, good special from Houston, Texas.
 
 [01:45:06] Art Bell:  
-Texas. Yes, sir. In a truck, I bet. Right.
+Yes, sir. In a truck, I bet, right?
 
-[01:45:07] Caller 24:  
+[01:45:08] Caller 24:  
 I'm a trucker. It's best I can do, but I've got a good story.
 
 [01:45:11] Art Bell:  

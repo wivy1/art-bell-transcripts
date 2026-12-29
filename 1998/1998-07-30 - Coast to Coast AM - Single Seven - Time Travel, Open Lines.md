@@ -865,10 +865,10 @@ Right. Well, I'm on with this. Well, this is a long story here. I'm gonna try to
 All right. Well, this is somebody who claims to be tracking you down, Jonathan.
 
 [00:42:20] Single Seven:  
-Excuse me.
+Excuse me. Hello?
 
-[00:42:22] Caller 5 (Todd):  
-Hello. Yes. Yes. We're calling from right now, the future. Okay. We managed to communicate with Earth, and with the current date as is now 1998, this fellow here, Single Seven, okay, is not given an accurate perform an accurate description of what's going on. I'm actually working for a detective agency for the United Nations, as he calls it, the Sovereign Nations, and it's not quite as.
+[00:42:21] Caller 5 (Todd):  
+Yes. Yes. We're calling from right now, the future. Okay. We managed to communicate with Earth, and with the current date as is now 1998, this fellow here, Single Seven, okay, is not given an accurate perform an accurate description of what's going on. I'm actually working for a detective agency for the United Nations, as he calls it, the Sovereign Nations, and it's not quite as.
 
 [00:42:58] Art Bell:  
 What is not accurate about what he has said?
@@ -1249,7 +1249,13 @@ All right, but we've got to ask this. Let's say that we did that. Let's say that
 No, that'll just force the people in the future to go to more conservative type of weapons that we do have to fight the MIM. And we can fight them through time, but there's no need to kill millions of people in the past to do it.
 
 [01:01:57] Art Bell:  
-All right, west of the Rockies, you're on the air with Jonathan. Hello. Hello. Hi there. I have a feeling he's not going to be able to hear you very well.
+All right, west of the Rockies, you're on the air with Jonathan. Hello.
+
+[01:02:01] Caller 10:  
+Hello.
+
+[01:02:02] Art Bell:  
+Hi there. I have a feeling he's not going to be able to hear you very well.
 
 [01:02:05] Caller 10:  
 No, I'm sorry. I don't know if it's my line or

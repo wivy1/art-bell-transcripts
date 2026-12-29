@@ -1711,7 +1711,13 @@ No, no, I was beyond that. Beyond that.
 A super secretary.
 
 [01:29:34] Caller 22 (Sasha):  
-No. Well, I mean, but I got involved with politics on the forefront.
+No.
+
+[01:29:35] Art Bell:  
+Well, I mean, but you did paperwork.
+
+[01:29:36] Caller 22 (Sasha):  
+I got involved with politics on the forefront.
 
 [01:29:39] Art Bell:  
 All right. Well, listen, I've got to scoot. I appreciate the call. I can't. You know, if you did paperwork well in administration, I guess, huh? But it seems to me that your age would have to be. Well, let's put it this way, Sasha. You sounded pretty good. A wild card line. You're on the air. Hello.

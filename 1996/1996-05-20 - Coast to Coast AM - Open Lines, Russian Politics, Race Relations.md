@@ -1720,7 +1720,7 @@ Well, let me start out by saying First of all, I have to say that I believe in G
 Uh huh.
 
 [01:42:10] Caller 25 (Jim):  
-And what I'm talking about here is I would like to see a society where everyone has the most, the best chance at you know good healthcare, prosperity, housing, that kind of thing. And the way I believe that we get there is an exact opposite direction of where our country has been headed. I would like to go back to the days of literacy tests. I would like to see, basically, it would come down a well. What we had in this country when this country was started was only white male Christian property owners could vote, and I dare say that if we had that today, that blacks in this country would be a hundred times better off.
+And what I'm talking about here is I would like to see a society where everyone has the most, the best chance at you know good healthcare, prosperity, housing, that kind of thing. And the way I believe that we get there is an exact opposite direction of where our country has been headed. I would like to go back to the days of literacy tests. I would like to see, basically, it would come down to almost a... Well, what we had in this country when this country was started was only white male Christian property owners could vote, and I dare say that if we had that today, that blacks in this country would be a hundred times better off.
 
 [01:43:01] Caller 26 (Paul):  
 Okay, can I interrupt you and ask you something?

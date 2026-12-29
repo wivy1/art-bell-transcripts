@@ -576,7 +576,13 @@ You mean beyond the angstrom?
 Yes, because he has discovered the secret of everything. The secret is the 19.5. History is repeating itself every 19.5 century.
 
 [00:38:59] Art Bell:  
-Well, how could the men in black allow Richard? Allow Richard? Huh. To get this information out, I mean, wouldn't they normally walk in and grab him by his whiskers and?
+Well, how could the men in black allow Richard? Allow Richard?
+
+[00:39:04] Caller 5:  
+Uh-huh.
+
+[00:39:05] Art Bell:  
+To get this information out, I mean, wouldn't they normally walk in and grab him by his whiskers and dra-
 
 [00:39:10] Caller 5:  
 You bet they would. But there is something that has happened that changes everything.
@@ -3980,10 +3986,22 @@ I know, but if I tell you, he'll hear Well, I can tell you. I could tell you on 
 Yeah, but if you're not on the line and we ask that question and he gives an answer, we've got to accept it.
 
 [03:05:45] Caller 31 (Tony):  
-You're going to ask him afterwards when you know when you and him are talking privately. You told him to.
+You're going to ask him afterwards when you know when you and him are talking privately. You told him to call you after the show.
 
 [03:05:50] Art Bell:  
-Yeah, but still, how am I going to know? If he's telling me the truth, he could tell me any cock and bull story, and you're not going to be here to verify where the portal is. So I'm dead.
+Yeah, but still, how am I going to know?
+
+[03:05:52] Caller 31 (Tony):  
+Um.
+
+[03:05:53] Art Bell:  
+If he's telling me the truth, he could tell me any cock and bull story, and
+
+[03:05:56] Caller 31 (Tony):  
+Right.
+
+[03:05:57] Art Bell:  
+You're not going to be here to verify where the portal is. So I'm dead.
 
 [03:06:00] Caller 31 (Tony):  
 Well, no, you're not dead.

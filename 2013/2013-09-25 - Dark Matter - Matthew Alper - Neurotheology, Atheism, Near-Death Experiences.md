@@ -1095,10 +1095,16 @@ Okay.
 There have been study after study after study showing, interestingly, that when a group of people pray for somebody, it has a measurable actual effect. Now these are double-blind studies, and I wonder how that information gets digested by Matthew Alper.
 
 [01:52:32] Matthew Alper:  
-I would put it into the category of charlatanism. Anybody who suggests that there's a study that if everyone prays there are consequences would not explain the fact that every one of us continues to die. And you tell me one person who prays that isn't praying that we live longer. Oh please, don't take my father. Please don't let this-
+I would put it into the category of charlatanism. Anybody who suggests that there's a study that if everyone prays there are consequences would not explain the fact that every one of us continues to die. And you tell me one person who prays that isn't praying that we live longer. Oh please, don't take my father. Please don't let this one die.
 
 [01:52:55] Art Bell:  
-Oh, of course, yes, I know, I know, I know, I know. But I'm talking about real scientific studies when people have no idea they're being prayed for by these groups. There really are these studies, Matthew.
+Oh, of course, yes, I know, I know, I know, I know.
+
+[01:52:56] Matthew Alper:  
+So ultimately-
+
+[01:52:57] Art Bell:  
+But I'm talking about real scientific studies when people have no idea they're being prayed for by these groups. There really are these studies, Matthew.
 
 [01:53:07] Matthew Alper:  
 Again, I would not believe in any of them. And any guest that would come on to your show and suggest that there are, I would just say, is a charlatan selling snake oil, because you know what? For every case where like little Jimmy who was diagnosed with cancer and the doctor said has three months to live and the community prayed and he lived and well, what was it? Of course, it was a miracle. There's no other explanation. For every little Jimmy, there's 50,000 Jimmys who are dead because everyone in the community still prayed for him. They didn't pray any less hard, but life has a way of killing people.

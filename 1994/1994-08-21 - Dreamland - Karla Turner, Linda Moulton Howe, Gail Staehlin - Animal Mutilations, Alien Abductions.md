@@ -821,10 +821,10 @@ As very different things.
 Going back to what we were talking about even earlier, if these interloping farmers had begun genetic manipulations with the species that they found here to bring it up to a more useful level for them, one of the things that they might have tried to do or might have done was to increase the level of intelligence in the species, so that it could, in fact, pretty much tend its own farm. If you get my understanding.
 
 [01:01:36] Art Bell:  
-I'm afraid I do. All right,
+I'm afraid I do.
 
-[01:01:38] Karla Turner:  
-And then this being what they propose to do, the purpose of this, it inevitably having its own reactions thereafter in the species. What might have led up to the transition that we're maybe making to a new level of intelligence, an additional perceptive intelligence.
+[01:01:37] Karla Turner:  
+All right. And then this being what they propose to do, the purpose of this, it inevitably having its own reactions thereafter in the species. What might have led up to the transition that we're maybe making to a new level of intelligence, an additional perceptive intelligence.
 
 And if that were the case, and you knew that your cows were waking up in this manner, wouldn't it be one of the things you would want them to very much believe? Something you would want to instill in them very deeply to de-emphasize the value of their physical nature and physical existence. Wouldn't, if this is a product you are using in some way, wouldn't you want it to not have placing, be placing a great emphasis on its physical nature?
 

@@ -430,7 +430,13 @@ And I was wondering what his name was because I haven't been able. I looked on y
 I'm afraid I'm not going to be able to help you. I've interviewed many, many, many Native American elders, Native Americans, and so I'm sorry, and I can't help you without knowing more than that. Just a Native American who was on your show from somewhere in the West isn't close enough. East of the Rockies, you're on the air. Hello.
 
 [00:40:30] Caller 8 (Mike):  
-Yes, hello, Art. Hello. This is Mike in the Music City.
+Yes, hello, Art.
+
+[00:40:31] Art Bell:  
+Hello.
+
+[00:40:32] Caller 8 (Mike):  
+This is Mike in the Music City.
 
 [00:40:33] Art Bell:  
 Nashville.

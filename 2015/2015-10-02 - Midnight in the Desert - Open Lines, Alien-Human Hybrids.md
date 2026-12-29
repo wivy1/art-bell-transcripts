@@ -506,14 +506,26 @@ Canada.
 [00:35:46] Art Bell:  
 Where?
 
-[00:35:46] Caller 8 (Cody):  
-Canada.
+[00:35:47] Caller 8 (Cody):  
+Canada. Toronto.
 
 [00:35:48] Art Bell:  
-Oh, Canada. Oh, okay. Well, maybe in oh. So in Canada, in Canada,
+Oh, Canada.
 
-[00:35:53] Caller 8 (Cody):  
-Illegal activity or not, but
+[00:35:49] Caller 8 (Cody):  
+Yeah.
+
+[00:35:49] Art Bell:  
+Oh, okay. Well, maybe in-
+
+[00:35:50] Caller 8 (Cody):  
+Yeah.
+
+[00:35:51] Art Bell:  
+Oh. So in Canada, in Canada, you-
+
+[00:35:52] Caller 8 (Cody):  
+Yeah, I don't know if he did any more illegal activity or not, but
 
 [00:35:55] Art Bell:  
 Wow.
@@ -1845,7 +1857,10 @@ He definitely has a more an open. He's definitely much more open to the prospect
 Well, when she tries it on you, does it work?
 
 [01:26:08] Caller 21 (Stan):  
-Yes. Yes.
+Yes.
+
+[01:26:08] Caller 21 (Krista):  
+Yes.
 
 [01:26:09] Art Bell:  
 See, there you have it. All right. Yet another happy couple, human and hybrid. You two have a wonderful night, and thank you for the call.
@@ -2598,7 +2613,13 @@ Right, right. Yeah, let's not stretch it.
 Yes, I'll be there soon enough,
 
 [01:58:20] Caller 31 (Tom):  
-Or not. So back in '99, I'm standing in front of the library, waiting for it to open, and my mother pops in, sort of in your mind's eye, in your imagination, and starts talking to me. Well, I thought, you know, I'm just imagining this. And she's saying, you know, I just left the body, and they won't let me pass over because I've got too many unresolved conflicts.
+Or not. So back in '99, I'm standing in front of the library, waiting for it to open, and my mother pops in, sort of in your mind's eye, in your imagination,
+
+[01:58:33] Art Bell:  
+Sure.
+
+[01:58:33] Caller 31 (Tom):  
+And starts talking to me. Well, I thought, you know, I'm just imagining this. And she's saying, you know, I just left the body, and they won't let me pass over because I've got too many unresolved conflicts.
 
 [01:58:48] Art Bell:  
 Really?

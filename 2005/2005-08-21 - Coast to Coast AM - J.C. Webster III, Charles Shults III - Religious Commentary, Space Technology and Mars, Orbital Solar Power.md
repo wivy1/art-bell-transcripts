@@ -1664,7 +1664,7 @@ And atmospheric troubles like hurricanes and things like that would. I mean, I'm
 Well, consider that this cable, like a guitar string, would have a resonant frequency, but its resonant frequency would be about 7.2 hours. So no matter how hard,
 
 [01:01:52] Art Bell:  
-Say it again. 7.2 what?
+Seven- I'm sorry, say that, say it again. 7.2 what?
 
 [01:01:55] Charles Shults III:  
 Hours.

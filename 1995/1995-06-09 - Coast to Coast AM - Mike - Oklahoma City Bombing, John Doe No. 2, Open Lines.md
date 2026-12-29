@@ -575,7 +575,13 @@ He was the only vehicle. This vehicle that he was observed driving, or she, she 
 Wow.
 
 [00:43:03] Mike:  
-And was going at a high rate of speed, and according to her testimony, which was the whole interview, everything was taped from start to finish, so there's no question on what was spoken between whatever you know was what hit her. Is why are you so angry, and where are you going so fast? And there's a problem here. There's an obvious problem, and that's what her own words, her own, you know, information she volunteered to us on her feelings.
+And was going at a high rate of speed, and according to her testimony, which was the whole interview, everything was taped from start to finish, so there's no question on what was spoken between whatever you know was what hit her. Is why are you so angry, and where are you going so fast? And there's a problem here. There's an obvious problem.
+
+[00:43:25] Art Bell:  
+Mm-hmm.
+
+[00:43:25] Mike:  
+And that's what her own words, her own, you know, information she volunteered to us on her feelings.
 
 [00:43:35] Art Bell:  
 Wow! All right. Well, here's where we're going to have to leave it for the top of the hour, Mike. Relax. You've got probably about seven or eight minutes, and if you want to do any communicating in that time with Jayna, I know you did tell us Jayna is listening to this right now, isn't she?

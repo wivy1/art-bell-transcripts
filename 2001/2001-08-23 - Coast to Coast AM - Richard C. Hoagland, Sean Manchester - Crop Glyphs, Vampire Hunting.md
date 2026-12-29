@@ -284,7 +284,25 @@ The very thing at the bottom, that curved line with the little M.
 Yes.
 
 [00:14:56] Richard C. Hoagland:  
-Is the Arecibo telescope, and the M is the way the signal bounces from the feed and is sent out into space. It's a schematic drawing of how signals go from radio telescopes. Yes. At the bottom of the glyph on the left.
+Is the Arecibo telescope, and the M is the way the signal bounces from the feed and is sent out into space. It's a
+
+[00:15:03] Art Bell:  
+Gotcha.
+
+[00:15:03] Richard C. Hoagland:  
+schematic drawing
+
+[00:15:05] Art Bell:  
+Gotcha.
+
+[00:15:05] Richard C. Hoagland:  
+of how signals go from radio telescopes.
+
+[00:15:07] Art Bell:  
+Yes.
+
+[00:15:08] Richard C. Hoagland:  
+At the bottom of the glyph on the left.
 
 [00:15:11] Art Bell:  
 But it's inverted. Why is it inverted? Or is that the top of the picture?
@@ -680,7 +698,13 @@ Who would not get that, right?
 But if this all hangs together, if we can mathematically link through Munck and Morton's work this field with Cydonia, we've got to look at their work to see that that really is there. And then the Arecibo message with the changed DNA on the left and the Persian carpet and the replicated message.
 
 [00:31:55] Art Bell:  
-I can't believe this. The Arecibo message hits me even harder than the face, Richard. And it should. The face hit me so hard because we've always dealt with beautiful, beautiful circles and all of these intricate beautiful spirals and they're nice enough, but you always got to wonder what the hell are they? And here comes a face. No doubt about a face. So of course I get excited, and now, now, you're proving to me, I'm afraid, that we've been answered, that our radio signal has been answered.
+I can't believe this. The Arecibo message hits me even harder than the face, Richard. And it should. The face hit me so hard because we've always dealt with beautiful, beautiful circles and all of these intricate beautiful spirals and they're nice enough, but you always got to wonder what the hell are they?
+
+[00:32:13] Richard C. Hoagland:  
+Yep.
+
+[00:32:14] Art Bell:  
+And here comes a face. No doubt about a face. So of course I get excited, and now, now, you're proving to me, I'm afraid, that we've been answered, that our radio signal has been answered.
 
 [00:32:29] Richard C. Hoagland:  
 Well, I think they finally figured out we're too damn dumb to decode the good stuff, and they have to stoop to our level, our primitive level, and they're almost giving us our own very basic code back with subtle changes, which there are feverish guys out there tonight working on.
@@ -890,7 +914,7 @@ Not just diabolists and people engaged in malefic cultism, but people who embrac
 Oh, isn't that so interesting, Richard? Because here we have the Wiccans, and I have toyed around with asking for those devoted to the dark occasionally to call in and explain themselves, and I've had some success in that regard. But most of the calls I get are from Wiccans who say, "Not only are we not devoted to the dark side, but there really is no dark side."
 
 [00:49:33] Sean Manchester:  
-They would, wouldn't they? That is the standard practice of all clandestine and secret societies to deny the existence of the very thing to which they might possibly belong. Of course, those in the lower orders or the neophytes and newly initiated might quite genuinely not be aware of the truly dark and sinister aspects of that. But it wouldn't take long for them to make that discovery because the secrets of such cults, as they reveal themselves, are the darkness. The early all light and natural, and embracing nature, and very environmentally sound. It's when they progress beyond those early initiations and learn what everyone talks about as the secrets of their particular group or coven or circle. And those secrets, as they become more and more enmeshed and involved, evince themselves as the very things we all fear they were in the beginning, which is and the engagement. I mean, my book From Satan to Christ does reveal that very story that somebody initiated having left university into what seemed like a benign coven of witches who merely wanted to embrace the old ways, the pagan ways, and worship nature. Within a very short space of time, she was engaging in animal sac- well, she personally wasn't, but she was witnessing animal sacrifices, death curses, and even she participated even in one or more black masses.
+They would, wouldn't they? That is the standard practice of all clandestine and secret societies to deny the existence of the very thing to which they might possibly belong. Of course, those in the lower orders or the neophytes and newly initiated might quite genuinely not be aware of the truly dark and sinister aspects of that. But it wouldn't take long for them to make that discovery because the secrets of such cults, as they reveal themselves, are the darkness. The early progress is all light and natural, and embracing nature, and very environmentally sound. It's when they progress beyond those early initiations and learn what everyone talks about as the secrets of their particular group or coven or circle. And those secrets, as they become more and more enmeshed and involved, evince themselves as the very things we all fear they were in the beginning, which is and the engagement. I mean, my book From Satan to Christ does reveal that very story that somebody initiated having left university into what seemed like a benign coven of witches who merely wanted to embrace the old ways, the pagan ways, and worship nature. Within a very short space of time, she was engaging in animal sac- well, she personally wasn't, but she was witnessing animal sacrifices, death curses, and even she participated even in one or more black masses.
 
 [00:51:28] Art Bell:  
 Richard, I'm very curious. How does one cross that line from worshiping the forces of nature, which could and by some are attached to God? How do you cross that line to the dark and evil side? It apparently is quite easy.

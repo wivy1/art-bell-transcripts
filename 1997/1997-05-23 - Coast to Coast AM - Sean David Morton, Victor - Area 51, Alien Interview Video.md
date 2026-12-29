@@ -2046,7 +2046,13 @@ I mean, he sounds like he'd be a good guest. You give me a way to get hold of hi
 Ah, yeah. This is Lakota Bear in Anchorage.
 
 [03:14:16] Art Bell:  
-Yes, sir. Yes, sir.
+Yes, sir.
+
+[03:14:17] Caller 8 (Lakota Bear):  
+Alaska.
+
+[03:14:17] Art Bell:  
+Yes, sir.
 
 [03:14:18] Caller 8 (Lakota Bear):  
 Yeah, I've been noticing that Sean was saying that the 1939 was the when the Christ comes back. I think you're more close to the truth, Mr. Bell.

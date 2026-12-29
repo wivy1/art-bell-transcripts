@@ -695,7 +695,13 @@ But not everyone who commits murder serves a life sentence.
 That's right. They don't.
 
 [01:20:21] Drew Ross:  
-A lot of them get out, and how do they get out? What are they like? What have we done to them during the time that they've been in prison? I mean, I have to say that one of the things that prison, as it is, does what it does now when it's a long sentence is it involves time. It involves the person grows older, and we know statistically that as these are usually men that as these men age, they are less likely to commit a violent crime. But in terms of what they've been exposed to in prison, in terms of what the feel of that place is what they've been trained to do. The way that they've been trained to survive. What have we done in that regard? And spend some time in a prison or jail, and it's a chilling place in terms of those issues.
+A lot of them get out,
+
+[01:20:22] Art Bell:  
+That's true.
+
+[01:20:22] Drew Ross:  
+and how do they get out? What are they like? What have we done to them during the time that they've been in prison? I mean, I have to say that one of the things that prison, as it is, does what it does now when it's a long sentence is it involves time. It involves the person grows older, and we know statistically that as these are usually men that as these men age, they are less likely to commit a violent crime. But in terms of what they've been exposed to in prison, in terms of what the feel of that place is what they've been trained to do. The way that they've been trained to survive. What have we done in that regard? And spend some time in a prison or jail, and it's a chilling place in terms of those issues.
 
 [01:21:11] Art Bell:  
 Okay. What, for example, is Charlie Manson going to learn in jail that we should be worried about?

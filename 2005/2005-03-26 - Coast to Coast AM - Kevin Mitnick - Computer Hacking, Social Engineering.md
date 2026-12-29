@@ -287,7 +287,7 @@ Wait a minute. How's the weather there? I heard there was like tornado warnings 
 Yes, sir. It's pretty bad down there right now. So I'm headed that way. I drive a truck. I'm over here on 47 South in Illinois.
 
 [00:40:15] Art Bell:  
-Oh, okay. You're not near home then.
+Oh, okay. You're not near home then, are you?
 
 [00:40:18] Caller 5 (Terry):  
 No, but my family tells me that it's pretty bad down there right now.

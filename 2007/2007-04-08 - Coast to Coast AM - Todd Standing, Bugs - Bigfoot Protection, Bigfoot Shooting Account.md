@@ -970,7 +970,13 @@ Because I don't want the media to profit by it. I want the species to profit by 
 Well, all right, but conceivably, if it's that good, you could offer it to oh gosh, I don't know, some kind of program. Surely would be willing to pay you a great deal of money for it, and you could take that money, and I suppose put it into some sort of Bigfoot foundation, right?
 
 [01:21:06] Todd Standing:  
-Yeah, and I've considered that. I just believe that what I'm doing at the present time is the best course of action. So I've been I've already had the offers and the money, but usually, unfortunately, it's journalists without sort of any integral reputation that are offering me money, and you put me on one of those kind of shows, and I'm going to be one of those kind of guys, you know. And I just don't want to do that. I'm trying.
+Yeah, and I've considered that. I just believe that what I'm doing at the present time is the best course of action. So I've been I've already had the offers and the money, but usually, unfortunately, it's journalists without sort of any integral reputation that are offering me money, and you put me on one of those kind of shows, and I'm going to be one of those kind of guys, you know.
+
+[01:21:28] Art Bell:  
+Yeah.
+
+[01:21:28] Todd Standing:  
+And I just don't want to do that. I'm trying.
 
 [01:21:31] Art Bell:  
 Well, I mean, you're right about being kind of you know the video of the moment, the headline of the day, or whatever, with a little chuckle at the end, and then it'd be gone. Just one more Bigfoot video, but on the other hand, though, you do say that you've got people willing to testify that you know what they're seeing is a real thing that a man could not a man in a suit couldn't do what you've got on video.
@@ -1350,7 +1356,13 @@ Hey, Art. Hey, Todd.
 Hi.
 
 [01:56:45] Caller 16 (Gary):  
-Hey, I've got a question about the Roger Patterson film. If I'm looking at that right, when it turns back to look back, does it not have a mammary gland there? Is that a female?
+Hey, I've got a question about the Roger Patterson film.
+
+[01:56:50] Todd Standing:  
+Mm-hmm.
+
+[01:56:51] Caller 16 (Gary):  
+If I'm looking at that right, when it turns back to look back, does it not have a mammary gland there? Is that a female?
 
 [01:56:58] Todd Standing:  
 Oh yeah, there's definitely breasts there. Absolutely, yeah, very, very clear.

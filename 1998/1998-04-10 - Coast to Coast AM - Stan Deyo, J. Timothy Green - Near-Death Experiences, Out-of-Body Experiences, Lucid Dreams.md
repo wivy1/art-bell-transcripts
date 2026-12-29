@@ -998,7 +998,13 @@ I interview a priest whose name is Father Malachi Martin. He is the exorcist. He
 Yes, I believe it is.
 
 [01:42:02] Art Bell:  
-You believe it is? Is possession possible when you are out of your body?
+You believe it is?
+
+[01:42:03] J. Timothy Green:  
+Uh-huh.
+
+[01:42:04] Art Bell:  
+Is possession possible when you are out of your body?
 
 [01:42:11] J. Timothy Green:  
 That's a good question, and I don't believe it is unless you somehow are leaving yourself open. So certainly you could if you were afraid of that, you could do some type of prayer or ritual to keep your body safe while you were out of it. But the people who do have out-of-body experiences repeatedly, for instance, Robert Monroe, who I just spoke about,
@@ -1205,7 +1211,19 @@ Correct.
 And he was able to diagnose medical difficulties and then remedies for people, and it worked
 
 [02:01:28] J. Timothy Green:  
-With incredible accuracy. And over an extended period of time, he was able to. Let me point something else out too. If you define somebody a shaman as somebody who helps people, helps to heal people through spiritual means, then Christ would obviously have been a very powerful shaman. And for instance, there's a man, a professor of religious studies named Morton Smith at Harvard, who has written just that: that Christ was from the shamanic perspective, a very powerful shaman, and of course Muhammad in Islam, some of the Jewish prophets. Shamanism has probably influenced the esoteric and the mystical side of almost all of religions.
+With incredible accuracy.
+
+[02:01:29] Art Bell:  
+That's right.
+
+[02:01:30] J. Timothy Green:  
+And over an extended-
+
+[02:01:31] Art Bell:  
+That's right.
+
+[02:01:31] J. Timothy Green:  
+Period of time, he was able to. Let me point something else out too. If you define somebody a shaman as somebody who helps people, helps to heal people through spiritual means, then Christ would obviously have been a very powerful shaman. And for instance, there's a man, a professor of religious studies named Morton Smith at Harvard, who has written just that: that Christ was from the shamanic perspective, a very powerful shaman, and of course Muhammad in Islam, some of the Jewish prophets. Shamanism has probably influenced the esoteric and the mystical side of almost all of religions.
 
 [02:02:23] Art Bell:  
 I couldn't agree more. However, I have talked of these things many times before with other guests to my audience, and a certain portion of the audience, I promise you, would say, “Oh boy, are you being fooled? And the realm you're moving and investigating is indeed the devil's realm.” That's what they would say.

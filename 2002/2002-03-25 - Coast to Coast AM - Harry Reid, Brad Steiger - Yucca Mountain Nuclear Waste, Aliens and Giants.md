@@ -1970,13 +1970,13 @@ Yeah, and what's weird about it is, remember the Canadian guest that you had?
 Ah, yes.
 
 [02:27:56] Caller 5 (John):  
-That made that magnetic wheel.
+That made that magnetic wheel that he talked about?
 
 [02:27:57] Art Bell:  
 Yes, from Vancouver, I believe. Yes.
 
 [02:28:00] Caller 5 (John):  
-The setup, the numbers combinations of magnets were divided in half on this, on his wheel, on the Coral Castle wheel.
+Yeah. The setup, the numbers combinations of magnets were divided in half on this, on his wheel, on the Coral Castle wheel.
 
 [02:28:09] Art Bell:  
 That's interesting.

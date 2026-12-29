@@ -804,8 +804,8 @@ Huh.
 [01:17:06] Stanley Alpert:  
 Yeah, and then once they had me in the back seat, like I said, I'm looking down. The leader actually was a very well spoken guy who starts explaining to me that I need to give him his my wallet and he wants my PIN number and that you know I better cooperate or his henchmen will murder me and that they're going to take me to the bank and take out some money.
 
-[01:17:32] Art Bell:  
-This seems like an awfully well-equipped mugging to me. I mean, they didn't really know who you were, did they?
+[01:17:36] Art Bell:  
+Huh. Um, this seems like an awfully well-equipped mugging to me. I mean, they didn't really know who you were, did they?
 
 [01:17:42] Stanley Alpert:  
 No, they didn't. And it was only about 15 minutes into it before they asked me what I did for a living because you know they took me to the bank, they drove me over there, got my PIN number out. The leader of the gang goes in to get the money, and you know there's a $1,000 daily limit, and so they're trying to figure out, well, how can I get more money? And they're asking me how much money I have in my savings account. Well, I had to fess up that you know my life savings that I you know it sweated over you know working at a law firm before I went in the government was sitting there, and you know, and they're like, whoa, what do you do for a living? And I couldn't lie about it because my business card was in my wallet.

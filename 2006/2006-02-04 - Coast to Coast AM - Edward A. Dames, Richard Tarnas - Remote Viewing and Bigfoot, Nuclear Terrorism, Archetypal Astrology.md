@@ -1675,8 +1675,11 @@ In part.
 [02:11:42] Art Bell:  
 Well, that wasn't...
 
-[02:11:42] Richard Tarnas:  
-I know that's not yes or no, but.
+[02:11:42] Caller 4 (Brody):  
+Okay.
+
+[02:11:43] Richard Tarnas:  
+I know that's not yes or no, but that's life.
 
 [02:11:45] Art Bell:  
 In part, okay.

@@ -2075,7 +2075,13 @@ Hi. This is Mary in North Pole.
 North Pole, Alaska.
 
 [02:17:57] Caller 5 (Mary):  
-Yes. Okay. For a long time, I've been puzzled by you know why unpious people can work miracles, and I started studying this a long time ago.
+Yes.
+
+[02:17:58] Art Bell:  
+Okay.
+
+[02:17:58] Caller 5 (Mary):  
+Yes. For a long time, I've been puzzled by you know why unpious people can work miracles, and I started studying this a long time ago.
 
 [02:18:09] Melvin Morse:  
 Yeah, yeah, and you know I'm laughing because I know an unpious person that worked a miracle. Like go on.

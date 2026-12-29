@@ -198,7 +198,13 @@ One other source at a separate crash site. Remember?
 That's right.
 
 [00:29:51] Art Bell:  
-And that's when I came on the air and told the audience we had some very, very incredibly exciting news that we couldn't talk about yet, And that's what it was. That there was a biz mag at a separate location, and they were talking about isotope ratios that were not of Earth at that time. And
+And that's when I came on the air and told the audience we had some very, very incredibly exciting news that we couldn't talk about yet, And that's what it was.
+
+[00:30:01] Linda Moulton Howe:  
+That's right.
+
+[00:30:01] Art Bell:  
+That there was a biz mag at a separate location, and they were talking about isotope ratios that were not of Earth at that time. And
 
 [00:30:12] Linda Moulton Howe:  
 Tonight at the party, when I asked Chris, "Are you talking about exactly the parameters of what we've got-one to four microns, pure bismuth, layered with 97.6% magnesium, 2.4% zinc, and going for at least 25 layers as we have already photographed and measured?" He said, "Basically, I can't confirm that it is exactly that." So I would say that whatever it is that they are analyzing, that all of the Dreamland and Coast-to-Coast audience listening should at least say that there may be something that will have some hard physical data. It may or may not have anything to do with the bismuth magnesium layered material that we received with letters from a man who claimed that his grandfather left them in a box with a journal in 1974 and was part of a security team in 1947 at a wedge-shaped, delta-shaped vehicle, not round, but triangular-shaped, between the northwest corner of White Sands and Socorro. This has nothing to do with the Foster Ranch between Corona and Roswell.
@@ -1241,7 +1247,13 @@ Associated Press, but
 Gremlins in the sense that much has gone wrong with everything, with much of what we have sent to Mars and the Russians have sent to Mars, including a gigantic object that was photographed just before one of the Mars probes the Russians sent suddenly disappeared.
 
 [02:01:43] Caller 11:  
-Right. Well, let me just continue. I think there's a theme here, and in a way, they are preparing us. If indeed it doesn't make it, they'll say, "Oh, gremlins! It missed its mark." But you know, perhaps on the 20th it can hit again. I'm still expecting that to happen because there's this Associated Press article by Jane E. Allen. Mars isn't an easy destination, and she starts. The path is fraught with peril. Talks about all the missions that never made it, including one called Phobos One that received an inadvertent suicide command from Earth, and one that disappeared August 21st, 1993.
+Right. Well, let me just continue. I think there's a theme here,
+
+[02:01:47] Art Bell:  
+Okay.
+
+[02:01:47] Caller 11:  
+and in a way, they are preparing us. If indeed it doesn't make it, they'll say, "Oh, gremlins! It missed its mark." But you know, perhaps on the 20th it can hit again. I'm still expecting that to happen because there's this Associated Press article by Jane E. Allen. Mars isn't an easy destination, and she starts. The path is fraught with peril. Talks about all the missions that never made it, including one called Phobos One that received an inadvertent suicide command from Earth, and one that disappeared August 21st, 1993.
 
 [02:02:18] Art Bell:  
 Oh yes.

@@ -1157,7 +1157,19 @@ Professor. I got a couple geometry questions for you. This is really interesting
 Okay, we'll answer all of your questions in one. Number one, it is a coherent light source. It's lasers. In other words, it when I say light, it has to be specifically laser light. Okay. The other is that it's actually you create you can create a cylinder of light that actually is light going like along the surface of a cylinder. So that's what you're doing. Okay, so it's coherent laser light and it's in a cylinder pattern.
 
 [02:08:50] Caller 9 (Dale):  
-Okay, so you're spinning it. Okay, but interesting. So many tie-ins with a lot of the other machines we've been hearing about lately. The other question was, you know, with the with E = mc², you get a whole lot of energy out of matter, and I'm wondering if this machine, if this idea, is deforming the fabric of space time in the same way that matter does, it would take a lot of light to do that. So how much light do you need?
+Okay, so you're spinning it. Okay, but-
+
+[02:08:53] Ronald L. Mallett:  
+Well, you're not spinning-
+
+[02:08:54] Caller 9 (Dale):  
+Interesting.
+
+[02:08:54] Ronald L. Mallett:  
+Light is-
+
+[02:08:55] Caller 9 (Dale):  
+So many tie-ins with a lot of the other machines we've been hearing about lately. The other question was, you know, with the with E = mc², you get a whole lot of energy out of matter, and I'm wondering if this machine, if this idea, is deforming the fabric of space time in the same way that matter does, it would take a lot of light to do that. So how much light do you need?
 
 [02:09:27] Ronald L. Mallett:  
 Yeah, no, that's absolutely right. With as far as twisting space is concerned, it's not that much, but when it comes to twisting time, it could be gigantic. That's what we're why we have to try to understand first how much we need, and we do actually know how much we need to twist space, but what we're hoping to learn from that is novel ways of overcoming how much we would need to twist time. It's very much the analogy that I was mentioning earlier with E = mc². That sounds like a simple equation, but the question is, is how do you get that energy out of that mass? And it wasn't even clear at all until the '30s that that was even possible, even though theoretically it was so. It wasn't until we discovered the notion of chain reaction that we actually was able to see how we could get the energy out of the nucleus. Okay, to create that enormous amount of energy that we have, which results in the atomic bomb, but also in nuclear reactors. So, what we're hoping is that with these feasibility studies and when we do the experiments with the twisting of space, that this will allow us to understand how we can overcome the energy barrier to cause the twisting of time. But once again, we haven't gotten to that stage yet.

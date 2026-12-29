@@ -1255,10 +1255,22 @@ That's why I walked away from them. I said no, I don't want to. I don't want. I 
 Okay, so then what? They then the only thing they can do then is try and perhaps discredit you in some manner.
 
 [01:32:57] John Hutchison:  
-Oh, they could do that. I mean, they don't. They appear with me on TV shows. They do. Yeah.
+Oh, they could do that. I mean, they don't. They appear with me on TV shows.
 
 [01:33:03] Art Bell:  
-And oh really? Yeah. What kind of person appeared with you?
+They do?
+
+[01:33:04] John Hutchison:  
+Yeah.
+
+[01:33:05] Art Bell:  
+And, and oh really?
+
+[01:33:06] John Hutchison:  
+Yeah.
+
+[01:33:07] Art Bell:  
+What, what kind of person appeared with you?
 
 [01:33:07] John Hutchison:  
 Colonel Alexander did.

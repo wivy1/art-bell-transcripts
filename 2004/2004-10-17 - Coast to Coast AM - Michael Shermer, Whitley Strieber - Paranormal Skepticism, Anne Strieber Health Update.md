@@ -2176,10 +2176,22 @@ I think it's fascinating as all get out that people are having these experiences
 Well, you know, I've interviewed people like Travis Walton. You probably know that case. Yeah. Remarkable. And I interviewed Travis's boss, and there were others who, you know, they all saw this happen. They've taken lie detector tests. The story is pretty detailed, very specific, and backed up by everybody who was there. Do you look into that?
 
 [02:25:29] Michael Shermer:  
-I don't know that much about the Walton case. I mean, I saw the movie and I've read a few bits and pieces about it. You know, I'm skeptical the lie detector test. Also, people can-it's really easy to beat the lie detector test. And if you really believe your story, then you're gonna-of course you're gonna pass.
+I don't know that much about the Walton case. I mean, I saw the movie and I've read a few bits and pieces about it. You know, I'm skeptical of the lie detector test also. People can-it's really easy to beat the lie detector test.
+
+[02:25:43] Art Bell:  
+Is it?
+
+[02:25:43] Michael Shermer:  
+And if you really believe your story, then you're gonna-of course you're gonna pass the lie detector test.
 
 [02:25:47] Art Bell:  
-Well, those people would yes, but to cheat, I've had experts on lie detection on the show too, and they say no, no, no, it's not easy to beat it unless you actually believe your lie.
+Well, those people would, yes.
+
+[02:25:48] Michael Shermer:  
+Yeah.
+
+[02:25:49] Art Bell:  
+But to cheat, I've had experts on lie detection on the show too, and they say no, no, no, it's not easy to beat it unless you actually believe your lie.
 
 [02:25:59] Michael Shermer:  
 No, it's actually easy to beat it with a system. I did a show on how to beat the lie detector test once. We brought in this ex cop who makes his living giving courses for mainly for defense attorneys and their clients on how to beat it. It's really easy to beat.
@@ -2260,10 +2272,10 @@ There is the “what's the harm?” question, though, again.
 Yeah, well, I mean what's the harm of lying to people? Well, if somebody is committing fraud, what's the harm of bank scams? Well, because it's a scam, it's wrong, it's immoral, it cheats people out of their money and their well-being and so on. It's wrong.
 
 [02:30:38] Art Bell:  
-Even if it's
+Even if it's totally comforting?
 
 [02:30:40] Michael Shermer:  
-Yeah, lying and fraudulently deceiving people out of their money is wrong. I don't care what the good benefits of it might be.
+Yeah, lying and deceiving and fraudulently deceiving people out of their money is wrong. I don't care what the good benefits of it might be.
 
 [02:30:49] Art Bell:  
 Technically and legally, you're correct. I'm not sure that you're morally correct. I'm not sure you're morally correct. I mean, if you are the other two, I'm not sure you're morally straight on there at all. To comfort somebody who has lost a loved one may be a life continuing act. Maybe. I'm Art Bell. Good morning. You're listening to Coast to Coast AM.

@@ -1570,7 +1570,13 @@ All right. I am going to make you go to the kitchen in about 10 minutes.
 Okay.
 
 [01:45:00] Art Bell:  
-All right. So, think pretzels. There in Lincoln, Nebraska. You want pretzels. You want a glass of milk. You want pretzels, and you want them now. And if you can't find pretzels, then you want potato chips with a glass of milk. I'm telling you, you want it. East of the Rockies, you're on the air. Hi. Hey. Hey.
+All right. So, think pretzels. There in Lincoln, Nebraska. You want pretzels. You want a glass of milk. You want pretzels, and you want them now. And if you can't find pretzels, then you want potato chips with a glass of milk. I'm telling you, you want it. East of the Rockies, you're on the air. Hi.
+
+[01:45:23] Caller 19:  
+Hey.
+
+[01:45:24] Art Bell:  
+Hey.
 
 [01:45:25] Caller 19:  
 I got through.
@@ -2162,7 +2168,13 @@ All right,
 Thank you very much for the call. Why don't we have a spacecraft as large as the Earth? I think he said. Or one as small as something that would fly in your ear and tell you what to do. Well, I don't know about the first, but maybe we already do have the second. East of the Rockies, you're on the air. Hello.
 
 [02:10:22] Caller 28:  
-Hello. Art Bell.
+Hello.
+
+[02:10:22] Art Bell:  
+Hello.
+
+[02:10:23] Caller 28:  
+Art Bell?
 
 [02:10:23] Art Bell:  
 That's me.
@@ -3083,13 +3095,13 @@ Hey, take take care.
 Take care. East of the Rockies, you're on the air. Good morning.
 
 [02:47:26] Caller 39 (Kenny):  
-Hey, Art. Kenny in Metairie.
+Hey, Art. Kenny in Metairie. How you doing?
 
 [02:47:28] Art Bell:  
-How you doing? Metairie, Louisiana. Yes, sir.
+Metairie, Louisiana. Yes, sir.
 
-[02:47:30] Caller 39 (Kenny):  
-Got it. You got it. Look, I was listening to the lady logging truck driver.
+[02:47:29] Caller 39 (Kenny):  
+You got it. You got it. Look, I was listening to the lady logging truck driver.
 
 [02:47:34] Art Bell:  
 Yes.

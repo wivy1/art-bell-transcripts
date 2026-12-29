@@ -259,10 +259,10 @@ Yes, yes, I do. CDL-A, yes, sir. I just had to tell you this.
 Well, I'm appreciative. Thank you. Thank you very much.
 
 [00:32:54] Caller 4 (Frank):  
-And it was an honor talking to you.
+Thank you, Art, and it was an honor talking to you.
 
 [00:32:56] Art Bell:  
-Take care. All right. Well, there Something moving at 60 miles an hour, no tail, appearing human with a giant muscle structure. What would that sound like to you? You think werewolves are real? More and more people do, and they think, and a lot of people think these, whatever they are, is obviously slip in from some other dimension, which is certainly absolutely plausible that these things would come from another dimension, whatever they are, and then occasionally just slip out again. What was it? They were called the other night, elementals. Elementals, the very lowest form in another dimension. Elementals, kind of like that name. East of the Rockies, you are on the air. Good morning. Hello. Hello. Yes, turn your radio off, please. Turn the radio off. Always number one. Turn your radio off, and then tell me from once you call.
+Take care. All right. Well, there you are. Something moving at 60 miles an hour, no tail, appearing human with a giant muscle structure. What would that sound like to you? You think werewolves are real? More and more people do, and they think, and a lot of people think these, whatever they are, is obviously slip in from some other dimension, which is certainly absolutely plausible that these things would come from another dimension, whatever they are, and then occasionally just slip out again. What was it? They were called the other night, elementals. Elementals, the very lowest form in another dimension. Elementals, kind of like that name. East of the Rockies, you are on the air. Good morning. Hello. Hello. Yes, turn your radio off, please. Turn the radio off. Always number one. Turn your radio off, and then tell me from once you call.
 
 [00:34:05] Caller 5 (Dustin):  
 Yes, sir.
@@ -613,7 +613,13 @@ Yeah, I guess.
 Maybe that doctor didn't really like you much, and he projected his evil twin to go into the room to get you up on your legs to burst those suckers wide open.
 
 [00:56:15] Caller 9:  
-No, this was a plastic surgeon. He took very high pride in his work.
+No, this was a pla-
+
+[00:56:16] Art Bell:  
+Bleed out.
+
+[00:56:17] Caller 9:  
+This was a plastic surgeon. He took very high pride in his work.
 
 [00:56:20] Art Bell:  
 No, no, that was the good plastic surgeon. But you see, maybe he had like an evil twin in his own mind that he projected into your room. You following me?

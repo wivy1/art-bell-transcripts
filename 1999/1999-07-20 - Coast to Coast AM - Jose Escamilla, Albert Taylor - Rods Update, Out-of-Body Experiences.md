@@ -1233,8 +1233,8 @@ Yes. Yeah. Something so that way it doesn't disturb you.
 [01:39:40] Art Bell:  
 I've got you.
 
-[01:39:41] Albert Taylor:  
-And but you know.
+[01:39:40] Albert Taylor:  
+Yeah, a loop, yeah. And but you know.
 
 [01:39:42] Art Bell:  
 You remember the end of Somewhere in Time when he pulled out the penny?
@@ -1675,7 +1675,13 @@ Now, that's a really good question. No, I don't think it's useless. And I think 
 First-time caller line, you're on the air with Al Taylor. Hi.
 
 [02:07:40] Caller 4:  
-Hello. Hello. I'm listening to you on 1510 KGA out of Spokane.
+Hello.
+
+[02:07:41] Art Bell:  
+Hello.
+
+[02:07:42] Caller 4:  
+I'm listening to you on 1510 KGA out of Spokane.
 
 [02:07:47] Art Bell:  
 Yes, ma'am. They can hear that radio station up at the North Pole.

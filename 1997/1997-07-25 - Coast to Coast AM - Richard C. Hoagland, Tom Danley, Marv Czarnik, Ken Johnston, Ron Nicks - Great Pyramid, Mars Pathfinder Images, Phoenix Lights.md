@@ -1313,7 +1313,13 @@ And will be able to back us up on this. In other words, we are not dealing here 
 All right, let me play for you, Doctor Smith. As he described this critical photo, okay?
 
 [01:50:37] Art Bell:  
-All right, go right ahead. Okay. Richard, we're not hearing that.
+All right, go right ahead.
+
+[01:50:38] Richard C. Hoagland:  
+Okay.
+
+[01:50:43] Art Bell:  
+Richard, we're not hearing that.
 
 [01:50:47] Peter Smith (recording):  
 This is a close-up of the hill, the northern hill of the Twin Peaks, and you can see in this view an enhanced super resolution taken with something like 25 frames that have been shifted slightly one to the next, so that we can actually get sub-pixel resolution. Now this has been done by a very competent team from the Ames Research Center, headed by Dr. Carol Stoker, who is one of our participating scientists, and several members of her team have been very industrious in applying algorithms to help us get a little better resolution where we really want it. And in this picture, you can see that the hill has almost a prow like a ship. There's a bright rock here. I assume it's a rock. It looks like it'd be a rock to be in that position, and one back here at the back end of the hill. I say the back end because the water would have flown past us from left to right. And here's some of the layering that we could just barely make out in the previous pictures. And unfortunately, the rest of the layers are just below the frame. We may have to go back and take another picture of this and use this wonderful technique to for the detail.
@@ -1958,7 +1964,13 @@ Yes, sir.
 There is a remarkable folded angular thing there that looks nothing like any rock I or Ron have ever seen.
 
 [02:21:07] Ron Nicks:  
-I agree with you. There are rocks that look like they have baseball caps on. You know, it looks like they have visors or something. Yes. Well, excuse me. How do you get such angular rocks? Well, one very obvious way is you get them with rapid deposition and not movement very far from their source. That's how that happens because the edges get bumped off if they move along very far.
+I agree with you. There are rocks that look like they have baseball caps on. You know, it looks like they have visors or something.
+
+[02:21:13] Art Bell:  
+Yes.
+
+[02:21:14] Ron Nicks:  
+Well, excuse me. How do you get such angular rocks? Well, one very obvious way is you get them with rapid deposition and not movement very far from their source. That's how that happens because the edges get bumped off if they move along very far.
 
 [02:21:30] Art Bell:  
 Which means what?

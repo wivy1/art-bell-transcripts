@@ -1322,7 +1322,7 @@ All right, prior to raising the weather mast, they suggested the outside tempera
 Right.
 
 [02:18:47] Art Bell:  
-How? How? What change has there been since they have put up?
+How? How? What change has there been since they have put up the mast?
 
 [02:18:52] Richard C. Hoagland:  
 Well, when they raised it, of course, they're farther from the landers, so they actually said at the time they took that last stream of data, it was about zero degrees Fahrenheit.

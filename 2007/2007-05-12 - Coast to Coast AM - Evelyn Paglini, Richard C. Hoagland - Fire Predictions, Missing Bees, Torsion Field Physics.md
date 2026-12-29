@@ -1002,13 +1002,25 @@ Well, no, no, no. That's all right. You don't even have two minutes. All right. 
 Here I am. All right. So Richard appears to be saying that there is a new physics, an energy which he says has been detected and measured, which we're going to talk definitely about in a moment. Which is affecting the bees now. Why this energy is suddenly present, and why this year it's beginning to affect bees that have been basically doing the same dance for a couple of hundred years, we're going to find out. Stay right there. Well, all right, Richard. I can measure energy. I can measure audio energy. I can measure it down so far that I can hear the grumblings of the earth if I so desire. I can measure radio frequency energy above that, right on up into the microwave range, and then above that, of course, into light. Now, where does the energy that you're talking about fit in?
 
 [01:20:23] Richard C. Hoagland:  
-Well, it's measurable energy like any other energy, and the way that Kozyrev and the other Russian scientists who've been working with this, as I said, for at least 50 years, if not longer, have been measuring it, is in physical effects, primarily with what are called torsion pendulums, which is one of the reasons why it's called torsion field physics. What happens is what Kozyrev discovered in the '30s and '40s was that if you have a rotating system or a vibrating system, like a gyroscope in a laboratory, and it's rotating, spinning on its axis very fast, and then you shake it at another angle. Like, for instance, remember those little childhood gyros we used to get, where you'd spin them up with a string, and they would sit on your finger and tilt at a strange angle, and they appeared to defy gravity.
+Well, it's measurable energy like any other energy, and the way that Kozyrev and the other Russian scientists who've been working with this, as I said, for at least 50 years, if not longer, have been measuring it, is in physical effects, primarily with what are called torsion pendulums, which is one of the reasons why it's called torsion field physics. What happens is what Kozyrev discovered in the '30s and '40s was that if you have a rotating system or a vibrating system, like a gyroscope in a laboratory, and it's rotating, spinning on its axis very fast, and then you shake it at another angle. Like, for instance, remember those little childhood gyros we used to get, where you'd spin them up with a string,
+
+[01:21:12] Art Bell:  
+Sure.
+
+[01:21:13] Richard C. Hoagland:  
+And they would sit on your finger and tilt at a strange angle, and they appeared to defy gravity.
 
 [01:21:18] Art Bell:  
 Yes.
 
 [01:21:18] Richard C. Hoagland:  
-Well, he found that if he took one of those and produced two simultaneous motions, one was the spin of the gyro, and the other was to vibrate it to make it move through space at some other angle, back and forth. And he had a torsion pendulum, which is a very finely balanced rod sitting on a you know very, very precise knife edge, so that it will swing at the slightest movement of force. Like if you were to blow on it, it would really whirl around.
+Well, he found that if he took one of those and produced two simultaneous motions, one was the spin of the gyro, and the other was to vibrate it
+
+[01:21:29] Art Bell:  
+Mm-hmm.
+
+[01:21:29] Richard C. Hoagland:  
+To make it move through space at some other angle, back and forth. And he had a torsion pendulum, which is a very finely balanced rod sitting on a you know very, very precise knife edge, so that it will swing at the slightest movement of force. Like if you were to blow on it, it would really whirl around.
 
 [01:21:53] Art Bell:  
 Right, right. I've got it.
@@ -1086,7 +1098,13 @@ Okay. Well, one of the things that I've been doing since you and I have been apa
 Yes.
 
 [01:30:33] Richard C. Hoagland:  
-Had the little tuning fork, and I married up the Accutron with a computer program that lets me actually count the cycle, the frequency of the tuning fork, which is like a torsion pendulum; it vibrates back and forth. And remember, a vibration is a partial rotation. So my idea was, could the tuning fork in the Accutron be used as a detector of this torsion radiation?
+Had the little tuning fork?
+
+[01:30:35] Art Bell:  
+Mm-hmm.
+
+[01:30:36] Richard C. Hoagland:  
+And I married up the Accutron with a computer program that lets me actually count the cycle, the frequency of the tuning fork, which is like a torsion pendulum; it vibrates back and forth. And remember, a vibration is a partial rotation. So my idea was, could the tuning fork in the Accutron be used as a detector of this torsion radiation?
 
 [01:30:59] Art Bell:  
 Perhaps so.

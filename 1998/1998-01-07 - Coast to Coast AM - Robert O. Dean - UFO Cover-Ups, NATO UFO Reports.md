@@ -1392,7 +1392,13 @@ Go for this, go for that, take care of this, do that, and they don't understand 
 Oh, sure.
 
 [01:09:42] Robert O. Dean:  
-Where Betty and Barney were both terribly traumatized by that experience, and during the process of it, one of the taller guys, one of the human like greys, put his hand on Betty's forehead, and somehow the pain went away.
+Where Betty and Barney were both terribly traumatized by that experience,
+
+[01:09:47] Art Bell:  
+Of course.
+
+[01:09:47] Robert O. Dean:  
+and during the process of it, one of the taller guys, one of the human like greys, put his hand on Betty's forehead, and somehow the pain went away.
 
 [01:10:00] Art Bell:  
 Well, and I've interviewed Travis Walton. People who've taken lie detector tests were absolutely abducted.
@@ -1946,7 +1952,13 @@ Yeah.
 Yeah.
 
 [01:50:42] Caller 5 (Dick):  
-My credentials are: I'm a reporter. I could send you a video image of the awards I've won. I won the Distinguished Medical Reporting Award given by the Hawaii Medical Association in 1983, '94, and '95. So I'm a mainstream ABC affiliate reporter. And I am a. I have some trepidation about telling you this because I have not verified this. I have not called the CDC, but I did see some papers with my own eyes. I was at a party with Ed Dames, and I was talking about remote viewing, and I wanted to become a student of remote viewing.
+My credentials are: I'm a reporter. I could send you a video image of the awards I've won. I won the Distinguished Medical Reporting Award given by the Hawaii Medical Association in 1983, '94, and '95.
+
+[01:51:01] Art Bell:  
+Okay.
+
+[01:51:01] Caller 5 (Dick):  
+So I'm a mainstream ABC affiliate reporter. And I am a. I have some trepidation about telling you this because I have not verified this. I have not called the CDC, but I did see some papers with my own eyes. I was at a party with Ed Dames, and I was talking about remote viewing, and I wanted to become a student of remote viewing.
 
 [01:51:25] Art Bell:  
 Okay, I don't think we want to say where.
@@ -2171,7 +2183,13 @@ That's right.
 How about the Washington Post, New York Times, L.A. Times?
 
 [02:03:40] Robert O. Dean:  
-I don't know that I trust the Post that much. I've been interviewed by the Washington Post a couple of times, and I'm not a little pleased with their treatment of this subject.
+I don't know that I trust the Post that much.
+
+[02:03:42] Art Bell:  
+Me.
+
+[02:03:43] Robert O. Dean:  
+I've been interviewed by the Washington Post a couple of times, and I'm not a little pleased with their treatment of this subject.
 
 [02:03:50] Art Bell:  
 Yeah, they're coming out to interview me on February 3rd.

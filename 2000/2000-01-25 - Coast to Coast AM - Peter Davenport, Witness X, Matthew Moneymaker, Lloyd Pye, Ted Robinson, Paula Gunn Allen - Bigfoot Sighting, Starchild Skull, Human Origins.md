@@ -1784,7 +1784,7 @@ All right, I asked you if there was any.
 Native people see them all the time, by the way.
 
 [02:06:50] Art Bell:  
-Yes, is there? With regard to motive, what motive is there in myth or in whatever that that you could tell us about their interaction with us? Why are they interacting with us? What?
+Yes, is there? With regard to motive, what motive is there in myth or in whatever that that you could tell us about their interaction with us? Why are they interacting with us? What, what do we know?
 
 [02:07:06] Paula Gunn Allen:  
 Largely, they don't unless we ask them to. And largely, we're very careful about asking them to. See, Art, what your question implies is a very Western idea. As a Western, especially as an American, you think there's got to be a reason. But the reason would better be: what are we doing on their planet? Because they were here before us. And then the next question is, why are we interfering with them? And why don't we let them be? They mostly let us be. Well, they don't really, which is one of the reasons why we've got a problem. Better question is, why do they abduct people? That's a good. Well,

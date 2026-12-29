@@ -985,7 +985,13 @@ Well, you know, the terrorists did a good thing for themselves. They sent it to 
 Right.
 
 [01:24:03] Art Bell:  
-But the net effect is that the terrorists, in a way, get their way because a small event numerically has happened. But look at what it has caused. Holy mackerel!
+But the net effect is that the terrorists, in a way, get their way because a small event numerically has happened. But look at what it has caused.
+
+[01:24:15] Caller 11 (Mike):  
+Right.
+
+[01:24:15] Art Bell:  
+Holy mackerel!
 
 [01:24:16] Caller 11 (Mike):  
 All the damage. Tom Brokaw couldn't say the words he wanted to say on the air because
@@ -2236,7 +2242,13 @@ And they're looking for any change, collective change in that randomness, and th
 Uh-huh.
 
 [02:37:15] Art Bell:  
-And so we tried last night this grand experiment, and we had Princeton actually monitoring. In fact, they've been monitoring this whole thing for a long time without our knowledge. I just found out a couple of weeks ago that they were even doing this, but we knew that Princeton was monitoring, and so we tried it at the exact time that you see that giant spike happening. Okay. Millions of us, all at the same time.
+And so we tried last night this grand experiment, and we had Princeton actually monitoring. In fact, they've been monitoring this whole thing for a long time without our knowledge. I just found out a couple of weeks ago that they were even doing this.
+
+[02:37:30] Caller 32 (Becky):  
+Uh-huh.
+
+[02:37:30] Art Bell:  
+But we knew that Princeton was monitoring, and so we tried it at the exact time that you see that giant spike happening. Okay. Millions of us, all at the same time.
 
 [02:37:43] Caller 32 (Becky):  
 But how do the computers?

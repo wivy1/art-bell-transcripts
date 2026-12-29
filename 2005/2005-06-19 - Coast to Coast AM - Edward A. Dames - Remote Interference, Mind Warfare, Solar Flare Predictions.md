@@ -472,7 +472,7 @@ Yes, sir. I was questioning, calling about the article on Mars you had earlier i
 Yeah, I don't believe it either.
 
 [00:31:57] Caller 8:  
-And didn't we have, like you said, a year ago or so?
+And didn't we have, like you said, a year ago or so, wasn't it?
 
 [00:32:01] Art Bell:  
 I could swear. Yeah. There was an article just like it. I think it was Mars going to be as close as it would ever be in our lifetimes. How can that happen twice?
@@ -2041,7 +2041,7 @@ His. His laptop. Yeah. Would you mind killing his laptop?
 I wouldn't mind at all, but I would rather take something where we make sure that we have an observable effect.
 
 [02:00:16] Art Bell:  
-Oh, this caller is going to be honest as the day is long, right, caller?
+Oh, this caller, this caller's going to be honest as the day is long, right, caller?
 
 [02:00:22] Caller 12:  
 Yes.

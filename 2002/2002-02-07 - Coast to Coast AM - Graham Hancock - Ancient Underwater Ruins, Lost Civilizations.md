@@ -852,7 +852,7 @@ Well, for me, first and foremost, what it means is that the vast heritage of myt
 Yes.
 
 [01:28:54] Graham Hancock:  
-Because we're looking at a phenomenon. I the work that I've been doing for the last five years has been following up every possible lead in this area of underwater structures, and I'm a diver, and I've been diving on structures all around the world. And there is evidence for massively ancient underwater structures in almost all parts of the world. So this looks like the global traces of a cataclysmic event or a series of cataclysmic events.
+Because we're looking at a phenomenon. I the work that I've been doing for the last five years has been following up every possible lead in this area of underwater structures, and I'm a diver, and I've been diving on structures all around the world. And there is evidence for massively ancient underwater structures in almost all parts of the world. So this looks like the global traces of a cataclysmic event or a series of cataclysmic events. And I think that
 
 [01:29:22] Art Bell:  
 Well, there's still Okinawa that they're trying to figure out, and now of course Cuba, and I know that you've seen the reports on Cuba, and in the case of Cuba, Graham, it's 2,200 feet.

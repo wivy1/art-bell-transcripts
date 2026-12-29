@@ -788,7 +788,7 @@ And on your show, I said what we found. In fact, this was in response to a calle
 I remember that. Yes.
 
 [01:05:50] Edward A. Dames:  
-And NASA only two weeks ago confirmed that Titan had seas. So in terms of exobiology, exogeology, and exploration in general of the solar system. This is a wonderful tool. It can help point spacecrafts, cameras, and even landers in the right direction to for more bang for the buck. It saves a lot of money in terms of engineering and science and technology development.
+Mm-hmm. And NASA only two weeks ago confirmed that Titan had seas. So in terms of exobiology, exogeology, and exploration in general of the solar system. This is a wonderful tool. It can help point spacecrafts, cameras, and even landers in the right direction to for more bang for the buck. It saves a lot of money in terms of engineering and science and technology development.
 
 [01:06:18] Art Bell:  
 Well, look, I've been interviewing you as we just pointed out for years, and I too could sit here and point to many things that you've hit right on the mark. You've had some misses.

@@ -574,8 +574,8 @@ I'm concerned about this here triangle, which is what I kept saying: the trade, 
 [01:12:17] Art Bell:  
 I believe me, I understand.
 
-[01:12:19] Evelyn Paglini:  
-Using all three,
+[01:12:18] Evelyn Paglini:  
+But it's a triangle. They're using all three.
 
 [01:12:23] Art Bell:  
 So you think they're working together intentionally, or just?
