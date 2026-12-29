@@ -219,7 +219,7 @@ Or even we could have been wrong, and the science is now here.
 God forbid we were wrong. I mean, Lyndon Johnson couldn't do that, and George. Maybe it's something in the culture of Texas that makes it hard for people to do that.
 
 [00:30:11] Art Bell:  
-No, I think it's in a lot of human beings. Once you take a very firm position, it's very hard to say, "Oops, I was wrong." But I mean, the science, the amount of science coming out lately, some pretty dire stuff.
+No, I think it's in a lot of human beings. Once you take a very firm position, it's very hard to say, "Oops, I was wrong." But I mean, the science, the amount of science coming out lately, some pretty dire stuff, I might add,
 
 [00:30:26] Whitley Strieber:  
 It's overwhelming.
@@ -1528,7 +1528,13 @@ Not, not, not at this time. No, no book. The website, which I think we're having
 Yes, I know. I'm sorry. We apologize.
 
 [02:49:51] Colm Kelleher:  
-Is `nidsci.org`, but the NIDS email address. I would definitely encourage people like the gentleman who we just talked with. `nids@anv.net`.
+Is `nidsci.org`, but the NIDS email address. I would definitely encourage people like the gentleman who we just talked with.
+
+[02:49:58] Art Bell:  
+Yes.
+
+[02:49:58] Colm Kelleher:  
+`nids@anv.net`.
 
 [02:50:02] Art Bell:  
 Okay, and I apologize for probably taking your website down. Anything that gets posted up there is visited by many hundreds of thousands of people at one time, and you know the result is usually inevitable. It'll go down for a period of time, but it will live again. So keep checking the website, folks.

@@ -747,7 +747,13 @@ Yeah, shapeshifters very, very scary in terms of you know different interpretati
 Yes.
 
 [01:40:16] Ken Gerhard:  
-Essentially shapeshifting type beings. Now, in South America, I have a contact who has been sending me accounts and sightings of something known as the lobizón, and the lobizón is essentially a South American werewolf, a shapeshifter, and there are accounts of these creatures actually transforming-you know-from the shape of a human into a kind of a monstrous wolf-like type of creature. So, you know, again, just like with the gnomes, you have all of these global disparate legends or myths of these shapeshifting creatures. And as you said at the top, Art, myths don't come from nothing. There is some grain or shred of truth behind all of these myths and legends.
+Essentially shapeshifting type beings. Now, in South America, I have a contact who has been sending me accounts and sightings of something known as the lobizón, and the lobizón is essentially a South American werewolf, a shapeshifter, and there are accounts of these creatures actually transforming-you know-from the shape of a human into a kind of a monstrous wolf-like type of creature. So, you know, again, just like with the gnomes, you have all of these global disparate legends or myths of these shapeshifting creatures.
+
+[01:40:54] Art Bell:  
+Mm-hmm.
+
+[01:40:55] Ken Gerhard:  
+And as you said at the top, Art, myths don't come from nothing. There is some grain or shred of truth behind all of these myths and legends.
 
 [01:41:04] Art Bell:  
 Somebody asked me to repeat the name of the one in the Philippines. It's Aswang. A S W A N G. And I would recommend you go to Google. You want an experience? Go to Google. Put in A S W A N G, go to pictures or images, and there are literally hundreds. It's pretty frightening stuff, and that is unique, as far as I know, to the Philippines. And boy, does my wife believe in that. I mean, you could get in a big fight trying to say they don't exist. Jason, you're on the air with Ken. Hi.

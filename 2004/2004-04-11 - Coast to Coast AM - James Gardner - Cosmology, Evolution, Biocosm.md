@@ -1250,10 +1250,16 @@ I think that in terms of the moral principles that are enshrined in those Ten Co
 Can't beat them, huh?
 
 [01:37:14] James Gardner:  
-They're pretty well optimized, yeah. And you know, it's
+They're pretty well optimized, yeah.
+
+[01:37:16] Art Bell:  
+Hmm. Hmm.
+
+[01:37:17] James Gardner:  
+And, um, you know, it's, uh-
 
 [01:37:19] Art Bell:  
-You accept so much of what comes from Christianity, but then sort of there comes this point where you shear off, and I'm trying to figure out where that is.
+You accept, accept so much of what comes from Christianity, but then sort of there comes this point where you shear off, and I'm trying to figure out where that is.
 
 [01:37:30] James Gardner:  
 Well, it's that I'm again. It's not that I'm antagonistic to it. It's just that I'm pursuing an agenda that is different. It's different. It's trying to push the sort of the speculative envelope of science as hard as it can be pushed.
@@ -1934,10 +1940,10 @@ Yeah, I think I agree. I think that's almost like we were as we were talking abo
 Oh, but what makes you think it's going to be safe?
 
 [02:27:03] James Gardner:  
-Well, safe in the sense
+Well, safe in the sense that you get-
 
 [02:27:05] Art Bell:  
-That in terms of when that first button gets pushed.
+In, in terms of when that first button gets pushed.
 
 [02:27:08] James Gardner:  
 Well, safe in the limited sense that you can reliably, for instance, edit out the gene that might predispose you to Alzheimer's, or edit in the gene that might you know tend to give your progeny greater intellectual capability. I don't think that's safe at all, necessarily in a long-term sense, in a more basic sense. But I mean, safe simply in the limited sense of having a predictable outcome in terms of the kid.

@@ -518,16 +518,22 @@ Well, you're the closest person to NASA that I have ever, ever heard admit that.
 Well, I, you know, it was as stunning to us as to me as it was to Steve Corrick was also there and heard this, and it was just astonishing. And it was. I went then later in the day to a meeting where a fellow was talking about landings to prepare for a man landing, and this was being done by JPL's cooperative program. And he spoke glowingly of the man mission, and everyone else on his team looked like they were having terrible migraine headaches. They one of his deputy actually covered his face with his hands during the little preliminary speech about this landing. So there is a great deal of conflict, I believe, between people who feel that Mars ought to be preserved for the unmanned robotic exploration, and those who
 
 [00:52:09] Art Bell:  
-At the expense of the
+At the expense of
 
 [00:52:10] John Brandenburg:  
-Astronaut program.
+The astronaut program.
 
 [00:52:12] Art Bell:  
-But at the expense of discovering information that would rock mankind potentially.
+But at the expense of discovering information that would
 
-[00:52:20] John Brandenburg:  
-It's sometimes people get. Let's just say that institutionally, some people could look on major discoveries that would lead to a manned mission as actually not good for them institutionally, and I'm just citing this as a pos. This is a statement made to us by a JPL staff member.
+[00:52:15] John Brandenburg:  
+Well, it's
+
+[00:52:16] Art Bell:  
+Rock, rock, rock mankind? Potentially?
+
+[00:52:19] John Brandenburg:  
+Well, it's sometimes people get. Let's just say that institutionally, some people could look on major discoveries that would lead to a manned mission as actually not good for them institutionally, and I'm just citing this as a pos. This is a statement made to us by a JPL staff member.
 
 [00:52:44] Art Bell:  
 Do either one of you have any comments on the recent releases? As you know, we've not had a lot of luck with recent Mars missions. Things blowing up, twisting and twirling into space, crashing into the atmosphere, rockets failing to burn at the right time, things crashing.
@@ -571,8 +577,8 @@ Oh, there are people who would suggest that.
 [00:53:47] John Brandenburg:  
 Well, I think that the whole architecture of this last mission was peculiar, and that they were going to the South Pole of Mars to look for water, and one of my friends said, "Well, they went. They it's as if they found the one spot on Mars where they would be least likely to find water, and this is
 
-[00:54:06] Art Bell:  
-The discovery of any water would be one major step toward a manned mission, wouldn't it?
+[00:54:05] Art Bell:  
+But the discovery of any water would be one major step toward a manned mission, wouldn't it?
 
 [00:54:13] John Brandenburg:  
 Yes, it would. So the north polar cap of Mars is known to be water ice. If you wanted to go look for water, that's where you would land. Instead, they went to the south pole, which is dry ice, and this is indicative to me of someone who doesn't really want to find water. So they're going as far away from the north pole as possible.

@@ -591,25 +591,31 @@ Do you think that you know all the secrets that a 33rd degree would know?
 No, absolutely not.
 
 [00:45:10] Art Bell:  
-See there, folks. See there, folks. I knew it. And would you buy his story that well? There are no more secrets. They're all known.
+See there, folks. See there, folks. I knew it. And would you buy his story that, "Well, there are no more secrets. They're all known"? And he asked, "Well, how do you know?" He said, "Well, I asked some 33rd degree Masons."
 
-[00:45:18] Caller 3:  
-And he asked, "Well, how do you know?" He said, "Well, I asked some 33rd degree Masons. Not, and they said, 'No, no, there's no more secrets. Not for a minute. No, absolutely not.' Now, I'll tell you what. Yes, we do have secrets, and we do protect them. We have very few secrets, but we do have them.
+[00:45:23] Caller 3:  
+Not-
+
+[00:45:23] Art Bell:  
+And they said, "No, no, there's no more secrets."
+
+[00:45:25] Caller 3:  
+Not for a minute. No, absolutely not. Now, I'll tell you what. Yes, we do have secrets, and we do protect them. We have very few secrets, but we do have them.
 
 [00:45:37] Art Bell:  
-Well, I knew that.
+Well, I knew that. Another thing he said was that Masonic temples do not talk to, or lodges don't talk to one another.
 
-[00:45:38] Caller 3:  
-Another thing he said was that Masonic temples do not talk to other lodges. Don't talk to one another. That that couldn't be further from the truth.
+[00:45:47] Caller 3:  
+That couldn't be further from the truth. No.
 
 [00:45:49] Art Bell:  
-No, no, no,
+I knew it.
 
-[00:45:50] Caller 3:  
-Absolutely not.
+[00:45:49] Caller 3:  
+No, no, absolutely not.
 
 [00:45:51] Art Bell:  
-Those are probably out there playing baseball games against each other.
+You guys are probably out there playing baseball games against each other.
 
 [00:45:54] Caller 3:  
 Well, I don't know about that, but you know.
@@ -1505,10 +1511,16 @@ No, I don't.
 Okay, you heard of the G7.
 
 [01:16:12] Art Bell:  
-The G7 economic. The G7, the
+The G7 economic, uh-
+
+[01:16:14] Caller 8:  
+The G7-
+
+[01:16:15] Art Bell:  
+All right.
 
 [01:16:15] Caller 8:  
-Heads of the G7 nations.
+The heads of the G7 nations.
 
 [01:16:17] Art Bell:  
 Yes.
@@ -2195,7 +2207,7 @@ I'm a different guy.
 Yeah, sure you are. Same story, though. Wildcard line, you're on the air. Hello. Goodbye. East of the Rockies, you're on the air. Hi.
 
 [01:35:13] Caller 16 (Bill):  
-Good morning, Art.
+Good morning, Art. How you doing this morning?
 
 [01:35:14] Art Bell:  
 Good morning. Well, I'm all right.
@@ -3455,7 +3467,7 @@ Well, Zecharia talks about it.
 I know. Well, no, I do believe it. I do believe it. Iraq is simply absolutely full of that kind of thing.
 
 [02:25:15] Caller 22:  
-Oh well, it's completely off limits because that's where Babylonian Sumerian was originally, where they were originally started up. And but I do want to talk to the listeners just for a second about the society because it's most important to them. You watch The X-Files. I mean, everybody watches The X-Files. It was
+Oh well, it's completely off limits because that's where Babylonian Sumerian was originally, where they were originally started up. And but I do want to talk to the listeners just for a second about the society because it's most important to them. You watch The X-Files. I mean, everybody watches The X-Files that listens-
 
 [02:25:34] Art Bell:  
 As a matter of fact, I'm probably going to have Chris Carter on next week.

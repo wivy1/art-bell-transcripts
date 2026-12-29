@@ -821,10 +821,10 @@ First time in his 73 years since he was in the military.
 That's correct. Yes, I was aware of that.
 
 [01:41:57] Caller 3 (Robert):  
-And she also added that maybe he would land on Art Bell, giving Mr. Bell another program. Anyway, they got to kill that. I'd like to hear
+And she also added that maybe he would land on Art Bell, giving Mr. Bell another program. Anyway, they got to kill that. I thought you'd like to hear that.
 
-[01:42:08] Art Bell:  
-That. Did she really say that?
+[01:42:10] Art Bell:  
+Did she really say that?
 
 [01:42:12] Caller 3 (Robert):  
 Yes, sir. She did at the top of the off.
@@ -1055,10 +1055,10 @@ Yes.
 And I was, you know, I had heard something about the comet on your on our show before about, you know, the prophecy, but I've never heard it related like from the Hopi, the way Morning Sky has presented it. And it was really, really weird because right after we went up into this high little valley and there's this one gentleman that was 10 acres and it's just all natural and it's completely secluded and I felt like it was like a I got a really spiritual experience from it, but the main thing was, is this little raven, like you know, circled and just I was kind of feeling just that great energy. And this little raven came on the rock right next to me, and he just like looked at me, and then he flew like right up. And I had just observed the comet that you know all weekend long. I've seen it like three, four times, but I swear he flew right up at the sky, and then I kind of caught like a shadow of the comet again, and I got a sense of peace. And then I flashed on the Ixtlan the Carlos Castaneda about birds being able to see like a bird would see without being learned without having everything that had been taught to you
 
 [01:57:36] Art Bell:  
-Seeing
+Yes.
 
 [01:57:36] Caller 7:  
-It from the eyes of outside, you know.
+Seeing it from the eyes of outside, you know.
 
 [01:57:38] Art Bell:  
 I think I understand. Yes, here in the desert, I get some email and faxes from people in the cities, Robert, and they can't see this comet. Or if they can, they barely perceive it, and they can't begin to understand the way it looks here, or perhaps where you are. I don't know, but here, where the skies are dead clear and the Milky Way extends from one horizon to the other, the comet is so spectacular that I can't find words to properly express it.
@@ -1418,10 +1418,7 @@ Yes, I do. In other words, she's asking, how can we slowly begin to change when 
 Right. You know that's a difficult question because obviously I grew up in the culture, I grew up with the traditions, and so it's difficult for me. As a matter of fact, I oftentimes ask my family, you know, is this making sense, or have them explain to me why certain things occur. I mean, there is a cultural problem I have. I have tried with some elders I've spoken with and other individuals, even the Aborigines, and at best, what I can say is that our perspective, and again, I'm not trying to speak for them. This is just a generalization, but our perspective seems to be more oriented to the simple, to Mother Earth. To to, and if I can sum it up in one word, it's probably the word respect. And I find that sadly lacking in the civilized world. But I think respect, and link that with the word female, and that's probably the best advice I can give. One needs to start looking at the world through a woman's eyes and through the eyes of a star being. How I can, you know, suggest someone would do that. I don't know. Simplicity, truth is actually simple. It is not complex. It's very simple.
 
 [02:24:53] Art Bell:  
-That's
-
-[02:24:53] Caller 15:  
-Right.
+That's right.
 
 [02:24:54] Robert Morning Sky:  
 And love, for example, which is something that poets and writers have tried for thousands of years to write about and describe. I don't think love is meant to be described. I don't think it's meant to be defined. I think it's meant to be experienced. This entire thing we call life, we are visiting a land of living things, and the point is not to explain or define as much as it is to experience.
@@ -2635,10 +2632,10 @@ Well, let's say you were at 99.99% of the speed of light.
 That is what we're saying.
 
 [03:13:17] Caller 34 (Mike):  
-So you turn
+Yeah.
 
 [03:13:17] Art Bell:  
-On your headlights, they wouldn't go very far.
+So you turn on your headlights, they wouldn't go very far.
 
 [03:13:20] Caller 34 (Mike):  
 Well,

@@ -453,10 +453,16 @@ Okay. Are you aware that you've had some really serious-minded guests on, like S
 I've had people of all disciplines, you know, mainstream, whacked out, weird.
 
 [00:25:36] Caller 6 (Michael):  
-Well, I've been keeping up, and you've had about six Christians, and most of them make more sense than anybody. And let me explain. You had. Well, wait a minute, that
+Well, I've been keeping up, and you've had about six Christians, and most of them make more sense than anybody. And let me explain. You had Stan Deyo, Norio Hayakawa,
 
-[00:25:45] Art Bell:  
-Craig Roberts. Wait a minute. That translates to, I agree with them, so they're better guests.
+[00:25:43] Art Bell:  
+Well, what? That, wait a minute. That-
+
+[00:25:45] Caller 6 (Michael):  
+Craig Roberts.
+
+[00:25:46] Art Bell:  
+Wait a minute. That translates to, I agree with them, so they're better guests.
 
 [00:25:52] Caller 6 (Michael):  
 Excuse me?

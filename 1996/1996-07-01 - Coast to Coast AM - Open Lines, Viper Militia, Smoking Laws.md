@@ -193,10 +193,16 @@ Thank you.
 I had some comments about the Republican issue. I sent you an email. I don't know if you got it about the American distrust of the Republican Party, which I think is the big issue that that you're kind of avoiding when you talk about you know what's wrong with the American.
 
 [00:33:18] Art Bell:  
-No, I'm not avoiding it. I I think that I I think
+No, I'm not avoiding it.
 
-[00:33:21] Caller 3:  
-You're dealing with it tonight, whereas last week you didn't.
+[00:33:19] Caller 3:  
+Well-
+
+[00:33:19] Art Bell:  
+I think that I hit it square on the head.
+
+[00:33:20] Caller 3:  
+Well, I think you're dealing with it tonight, whereas last week you didn't.
 
 [00:33:23] Art Bell:  
 Oh yes, I did. Well, last week I was in the middle of trying to figure out why the American people felt that the Clinton administration had done this thing were wrong, and yet still supported Bob or Bill Clinton by 17 percentage points. That has dropped to 15, but it's still incredible.
@@ -2054,10 +2060,10 @@ Well, according to United States Code, I believe Section Ten, anyone between the
 Would they not be included?
 
 [02:07:39] Caller 35 (Mike):  
-Well, yeah, they would fall into that. But I
+Well, yeah, they would fall into that. But-
 
 [02:07:43] Art Bell:  
-Rest my case.
+I rest my case.
 
 [02:07:44] Caller 35 (Mike):  
 Yeah, but that would mean every the media who's saying all these horrible things about the militia, they're the militia too.
@@ -2230,11 +2236,11 @@ Oh, we do them every year because his dad, when he was a little boy, did them al
 [02:14:12] Art Bell:  
 Now you got to be very careful.
 
-[02:14:13] Caller 36 (Ethan):  
-Yep, that's
+[02:14:14] Caller 36 (Ethan):  
+Yep. And, um-
 
 [02:14:15] Art Bell:  
-Fun.
+But it's fun.
 
 [02:14:16] Caller 36 (Ethan):  
 I've been meaning to call, but I haven't tried till now because I heard that guy talk about Dr. Laura Schlessinger.
@@ -2500,7 +2506,13 @@ Cool. Yeah, it's true that you can't smoke in public places.
 Does that mean the sidewalk?
 
 [02:22:24] Caller 41:  
-Oh, yes. It does. I believe so. I mean, actually, I heard like 60 to 70 feet from any type of building, that you can't smoke. What? Downstairs. I only know what the fines are if you're caught smoking, but.
+Oh, yes. It does. I believe so. I mean, actually, I heard like 60 to 70 feet from any type of building, that you can't smoke.
+
+[02:22:34] Art Bell:  
+What? What?
+
+[02:22:36] Caller 41:  
+Yeah, I'm serious. I don't even know what the fines are if you're caught smoking, but.
 
 [02:22:40] Art Bell:  
 What do they do to you?
@@ -2794,10 +2806,10 @@ Hey, about them guys out there in Arizona. I'm just- I'm glad they caught them b
 Well, or worse yet, until a bunch of innocent people were killed.
 
 [02:29:08] Caller 47 (Clint):  
-Really. Another thing you guys are talking about-weird, dumb laws. The city of Madison, Wisconsin, last week, I guess it was, passed a law that said no intoxicated people can be in bars. Absolutely true. I swear to
+Really. Another thing you guys are talking about-weird, dumb laws. The city of Madison, Wisconsin, last week, I guess it was, passed a law that said no intoxicated people can be in bars. Absolutely true. I swear to God.
 
-[02:29:24] Art Bell:  
-God. So in other words, it does not matter whether you've got a designated driver or not, you can't get drunk in a bar.
+[02:29:25] Art Bell:  
+So in other words, it does not matter whether you've got a designated driver or not, you can't get drunk in a bar.
 
 [02:29:31] Caller 47 (Clint):  
 That's right. They can't even. The bartenders are all told not to serve intoxicated people in the bars.
@@ -3027,10 +3039,10 @@ How can you not smoke in a pool hall? Everybody knows that the pool bone and the
 Okay. Well, what it states here is that every full service bar or establishment with a class six license is allowed to have smokers. Okay.
 
 [02:40:23] Art Bell:  
-A class six license. A
+It's a class six license.
 
 [02:40:25] Caller 50:  
-Class six liquor license.
+A class six liquor license.
 
 [02:40:28] Art Bell:  
 Oh.

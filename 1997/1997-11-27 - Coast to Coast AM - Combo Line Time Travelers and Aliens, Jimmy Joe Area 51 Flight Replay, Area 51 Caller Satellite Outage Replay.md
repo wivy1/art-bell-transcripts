@@ -958,7 +958,13 @@ Yeah, I'm a twelfth generation alien.
 Twelfth generation alien.
 
 [01:02:31] Caller 9:  
-Yes, my family came here twelve generations ago. Wow. From we are from what's known from here as the Andromeda Galaxy.
+Yes, my family came here twelve generations ago.
+
+[01:02:36] Art Bell:  
+Wow. From?
+
+[01:02:38] Caller 9:  
+We are from what's known from here as the Andromeda Galaxy.
 
 [01:02:42] Art Bell:  
 Andromeda. That would make sense.
@@ -1156,7 +1162,13 @@ Yeah, the way I look at things, you know, as you know, big subject of you know o
 When did you realize you were a vampire?
 
 [01:08:31] Caller 11:  
-It took it. It was a kind of evolved, you know, slowly, you know, because my vision constantly changes, you know. You know, from colors being bright. Yes. You know, duller. You know, throughout. You know, throughout. You know, day in and day out.
+It took it. It was a kind of evolved, you know, slowly, you know, because my vision constantly changes, you know. You know, from colors being bright.
+
+[01:08:48] Art Bell:  
+Yes.
+
+[01:08:48] Caller 11:  
+You know, duller. You know, throughout. You know, throughout. You know, day in and day out.
 
 [01:08:54] Art Bell:  
 Do you shrivel at sunlight?
@@ -1288,10 +1300,16 @@ He said no, because the Defense Department wouldn't use the taxpayers' dollars t
 Well, I mean, look at what our Defense Department is doing now. We just launched a satellite to try and check out the weather for a mere $260 million. All right.
 
 [01:13:34] Caller 12 (Steve):  
-But if we could use anything to combat this flare from the sun, wouldn't it be worth? Well, of course. Taxpayers' money, or
+But if we could use anything to combat this flare from the sun, wouldn't it be worth-
+
+[01:13:39] Art Bell:  
+Well, of course.
+
+[01:13:39] Caller 12 (Steve):  
+Taxpayers' money or anybody's money?
 
 [01:13:40] Art Bell:  
-Anybody's. Of course, of course it would. But you're missing my point. I mean, $260 million now for a low-flying, 200-mile-up satellite that's going to try and figure out how to improve weather forecasting. Okay.
+Of course, of course it would. But you're missing my point. I mean, $260 million now for a low-flying, 200-mile-up satellite that's going to try and figure out how to improve weather forecasting. Okay.
 
 [01:13:52] Caller 12 (Steve):  
 Mm-hmm.
@@ -2263,7 +2281,7 @@ Yeah.
 You're never really out, are you?
 
 [01:45:40] Caller 20:  
-Well, it's something like that. Yeah. You can't. Trying to get out right now, and I'm finding my there's a lot of barriers, a lot of obstacles right now.
+Well, it's something like that. Yeah. You can't. I'm trying to get out right now, and I'm finding my there's a lot of barriers, a lot of obstacles right now.
 
 [01:45:50] Art Bell:  
 Are you what we would commonly think of as a man in black?
@@ -2608,7 +2626,13 @@ I am calling from Atoka, Oklahoma.
 Okay.
 
 [02:03:11] Caller 22 (Yhoen):  
-I was born with six fingers on each hand. Wow. I am a hybrid, alien, and human. I am the Messiah. I am.
+I was born with six fingers on each hand.
+
+[02:03:14] Art Bell:  
+Wow.
+
+[02:03:16] Caller 22 (Yhoen):  
+I am a hybrid, alien, and human. I am the Messiah. I am.
 
 [02:03:25] Art Bell:  
 You are the Messiah.
@@ -4492,7 +4516,13 @@ And I've really enjoyed your show for a couple years now, listening on WLS latel
 Chicago.
 
 [03:02:24] Caller 38 (Matt):  
-Used to be WAIV on FM, and my local area was a little better reception, but so be it. So be it. Yes. I have a question.
+Used to be WAIV on FM, and my local area was a little better reception, but so be it.
+
+[03:02:30] Art Bell:  
+So be it.
+
+[03:02:31] Caller 38 (Matt):  
+Yes. I have a question.
 
 [03:02:33] Art Bell:  
 So it is written, so it has been done.
@@ -4630,7 +4660,13 @@ No, you gotta, you gotta hear it.
 Would it fit in?
 
 [03:07:05] Caller 41 (Martha):  
-Yeah, in the afterlife. Really? It's really really catchy.
+Yeah, in the afterlife.
+
+[03:07:09] Art Bell:  
+Really?
+
+[03:07:09] Caller 41 (Martha):  
+It's really really catchy.
 
 [03:07:11] Art Bell:  
 All right.

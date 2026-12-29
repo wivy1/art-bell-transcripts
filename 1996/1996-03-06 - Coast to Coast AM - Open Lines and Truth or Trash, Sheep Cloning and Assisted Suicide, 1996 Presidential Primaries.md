@@ -1579,13 +1579,25 @@ And my best friend, his family, used to go out to this ranch, the Spahn Ranch, a
 Yes.
 
 [01:41:51] Caller 32 (Cy):  
-And I was really enticed by this family, but I had a strong family myself, and I kind of lost track of this family. But I saw them in the newspaper about two years later, when they were found at the Roman Polanski estate with Sharon Tate, with Charles Manson and Tex Watson, whom I knew real well.
+And I was really enticed by this family, but I had a strong family myself, and I kind of lost track of this family. But I saw them in the newspaper about two years later, when they were found at the Roman Polanski estate with Sharon Tate.
+
+[01:42:09] Art Bell:  
+Oh my God, it was-
+
+[01:42:09] Caller 32 (Cy):  
+This was Charles Manson and Tex Watson, whom-whom I knew real well.
 
 [01:42:12] Art Bell:  
 So you almost got adopted by the Manson family.
 
 [01:42:15] Caller 32 (Cy):  
-In fact, my best friend-I had it took. Wow! I almost had to deprogram him. He really wanted to join the family. He was really enticed to the money and the sex and the drugs and rock and roll.
+Yeah. In fact, my best friend-I had-it took-
+
+[01:42:18] Art Bell:  
+Wow!
+
+[01:42:19] Caller 32 (Cy):  
+I almost had to deprogram him. He really wanted to join the family. He was really enticed to the money and the sex and the drugs and rock and roll.
 
 [01:42:24] Art Bell:  
 Oh man, what a story, Cy!
@@ -2863,7 +2875,13 @@ You see, I lived on Okinawa for 10 years, Milo. I know exactly what the case was
 I'm so proud.
 
 [02:24:14] Art Bell:  
-Take care, my friend. Later. Bye bye. I knew that Milo had you on that one. That is how they bury the dead on Okinawa, and it is a-it is with great reverence that I was allowed once to participate in that ceremony, and you clean the bones of your dead relatives. It's absolutely true. Absolutely true. On my truth or trash line, you're on the air. Hello.
+Take care, my friend.
+
+[02:24:16] Caller 64 (Milo):  
+See you later.
+
+[02:24:17] Art Bell:  
+Bye bye. I knew that Milo had you on that one. That is how they bury the dead on Okinawa, and it is a-it is with great reverence that I was allowed once to participate in that ceremony, and you clean the bones of your dead relatives. It's absolutely true. Absolutely true. On my truth or trash line, you're on the air. Hello.
 
 [02:24:43] Caller 70 (Dave):  
 Hi, this is Dave in Honolulu.

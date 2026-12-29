@@ -74,7 +74,13 @@ You mean she regained her health?
 Right. She regained her health completely. She could see. She could hear. She could eat. She had trouble eating. She wasn't eating. Her kidneys were failing. That's probably caused her to get close to death. Anyway. Yeah, and she was completely healed.
 
 [00:13:18] Art Bell:  
-All right. When you say NDE, near-death experience, how do you qualify it? Does it mean that no heartbeat, no breathing?
+All right. When you say NDE, near-death
+
+[00:13:21] Timothy O'Reilly:  
+Yeah.
+
+[00:13:21] Art Bell:  
+experience, how do you qualify it? Does it mean that no heartbeat, no breathing?
 
 [00:13:30] Timothy O'Reilly:  
 Yeah, I would say yeah. I would say clinical death, and that's what it seems to be happening. When their heart stops, they stop breathing, and they're- they usually have an out-of-body experience, where their soul goes up above everyone in the room. Or, I believe, if with Catherine, she just entered right into the light. Some people go right into the light.
@@ -299,7 +305,13 @@ Classic.
 Yeah. And then when, as now, I am an adult, and when I talk about it to other people, people seem to shy away from it. So I don't understand why. I understand why I could see their reasons, but why wouldn't you want to not believe in something like that? Why would it not make sense that we don't have spirits, that we don't have souls?
 
 [00:34:28] Art Bell:  
-It makes more sense to me, absolutely, that we do. Now I don't know about the classic Saint Peter and all that stuff.
+It makes more sense to me, absolutely, that
+
+[00:34:31] Timothy O'Reilly:  
+Yeah.
+
+[00:34:31] Art Bell:  
+that we do. Now I don't know about the classic Saint Peter and all that stuff.
 
 [00:34:35] Timothy O'Reilly:  
 Right. Oh yes, sure.
@@ -746,10 +758,10 @@ Brown's report? What is that? You mean his statement?
 No, not the statement. The report that I downloaded that basic information that he had on that initial program that you had.
 
 [01:19:59] Art Bell:  
-Oh yes, all right. Yes.
+Oh yes, all right. Yes. Uh-huh.
 
 [01:20:01] Caller 5 (John):  
-Huh. And the light was coming through my door, and I was looking at the picture. And if you haven't done this, this is really neat to do. Look at the picture, the HST picture that you have, which is, I believe, eleven ten, number 19.
+And the light was coming through my door, and I was looking at the picture. And if you haven't done this, this is really neat to do. Look at the picture, the HST picture that you have, which is, I believe, eleven ten, number 19.
 
 [01:20:18] Art Bell:  
 Yes.

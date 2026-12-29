@@ -146,7 +146,13 @@ Okay,
 Out in the middle of nowhere.
 
 [00:12:57] Art Bell:  
-All right. It's a pretty big jump now from normal electronic intelligence work to the kind of stuff you said you were doing. How did that? Yeah. How did that occur?
+All right. It's a pretty big jump now from normal electronic intelligence work to the kind of stuff you said you were doing. How did that-
+
+[00:13:05] Dan Sherman:  
+Yeah.
+
+[00:13:06] Art Bell:  
+How did that occur?
 
 [00:13:07] Dan Sherman:  
 Well, I was going to attend a school in Maryland at the NSA headquarters at Fort Meade, and this was a continuation course in my electronic intelligence career field. And I was called by a captain when I got to the hotel there, and identified himself as, I think, a training commander or something like that, and he said that I need to see you. Well, I said sure. I was asking him actually if he wanted anybody else to come with me, you know, because there was another person there from my base. And he said no, I just need to see you. And I thought that was kind of odd because it that typically doesn't happen, you know, a captain calling an enlisted person when he first gets to a base, and you know, you don't even know who he is, and he wants a private meeting with you.
@@ -491,7 +497,13 @@ Oh no, I graduated on to other things.
 Okay. All right. So you got. We're up to the point where you have pretty well completed or mastered the computer portion of it. Then what?
 
 [00:34:48] Dan Sherman:  
-Well, the actual tones went away after a while, and I was told to. First, we went into text. I had a little box in the- well, no, actually, we first went to numbers. We went to numbers, and I would be told a number in my earphones, and then there would be a certain combination lines being flattened, and I could sense these lines being flattened too. The intuitive part of it, and my mind could just how it could relate to what was going on, and it memorized what was going on. I mean, instant instantly, it wasn't like it was it wasn't like a normal memorization process where it was over and over and over and over. You know how we learn basically by rote. Sure. It wasn't like that. And then once we got to about I think it was up to a hundred, I actually knew what the combinations were. Just like English, you know, if you know how to count to a hundred, basically you can count anything.
+Well, the actual tones went away after a while, and I was told to. First, we went into text. I had a little box in the- well, no, actually, we first went to numbers. We went to numbers, and I would be told a number in my earphones, and then there would be a certain combination lines being flattened, and I could sense these lines being flattened too. The intuitive part of it, and my mind could just how it could relate to what was going on, and it memorized what was going on. I mean, instant instantly, it wasn't like it was it wasn't like a normal memorization process where it was over and over and over and over. You know how we learn basically by rote.
+
+[00:35:42] Art Bell:  
+Sure.
+
+[00:35:43] Dan Sherman:  
+It wasn't like that. And then once we got to about I think it was up to a hundred, I actually knew what the combinations were. Just like English, you know, if you know how to count to a hundred, basically you can count anything.
 
 [00:35:55] Art Bell:  
 Right.
@@ -1172,7 +1184,13 @@ But I really don't have any memory of being abducted. I think the only time I've
 All right, and for the audience that tuned in late, Dan left the military because he began to get very morally conflicted with the information he was receiving, which a great deal of which apparently had to do with abductions, specifics about abductions, the chances of the person recalling they had been abducted. The pain levels they had endured-that sort of thing-and I guess you began to get conflicted with that morally.
 
 [01:30:53] Dan Sherman:  
-I would like to clarify on that. That is what led me to start the process of trying to get out, you know, via methods of regular, you know, early out or whatever. Sure. But what I think I would probably still be in today if I hadn't received that message saying you're not going to get out. Period. That is what really I think it started the revengeful or the vengeful side of me that said, "Okay, I am going to get out, and you're not going to stop me." That type of thing. So to clarify on that, I probably would still be in today if I hadn't got mad about that particular event.
+I would like to clarify on that. That is what led me to start the process of trying to get out, you know, via methods of regular, you know, early out or whatever.
+
+[01:31:05] Art Bell:  
+Sure.
+
+[01:31:07] Dan Sherman:  
+But what I think I would probably still be in today if I hadn't received that message saying you're not going to get out. Period. That is what really I think it started the revengeful or the vengeful side of me that said, "Okay, I am going to get out, and you're not going to stop me." That type of thing. So to clarify on that, I probably would still be in today if I hadn't got mad about that particular event.
 
 [01:31:36] Art Bell:  
 East of the Rockies, you are on the air with Dan Sherman. Where are you, please?
@@ -1274,7 +1292,13 @@ Well, that's not that wasn't my immediate thought. My immediate thoughts were, "
 Yeah, that's fair.
 
 [01:36:45] Dan Sherman:  
-I believe. But over time, you're right. I did think about all that stuff, and but also, you probably don't know the whole story, obviously. But I was actually an only child, and my mother was told that she would never have children. Period, because of an accident that happened when she was very small. Oh. So I firmly believe that it was probably because of their manipulation and their doctoring, so to speak, or whatever, that I actually was carried to term. So maybe I could attribute my life to them. I don't know. You know, that's something that is you can't prove, obviously, and you can't you don't know for sure. But you know, the doctors said that I was basically a miracle baby. There was just no way she was going to carry anything to term. Interesting, caller. And indeed, she did have several miscarriages.
+I believe. But over time, you're right. I did think about all that stuff, and but also, you probably don't know the whole story, obviously. But I was actually an only child, and my mother was told that she would never have children. Period, because of an accident that happened when she was very small.
+
+[01:37:06] Art Bell:  
+Oh.
+
+[01:37:07] Dan Sherman:  
+So I firmly believe that it was probably because of their manipulation and their doctoring, so to speak, or whatever, that I actually was carried to term. So maybe I could attribute my life to them. I don't know. You know, that's something that is you can't prove, obviously, and you can't you don't know for sure. But you know, the doctors said that I was basically a miracle baby. There was just no way she was going to carry anything to term. Interesting, caller. And indeed, she did have several miscarriages.
 
 [01:37:36] Caller 4 (Scott):  
 Yeah, actually, I just have one more question here. Now, you say that the government contact with aliens using alien technology to control people to be able to contact throughout the world isn't classified, but there's certain other aspects of your story that are classified. No, it seemed like it'd be a lot less of a revelation than that our government is working directly with aliens.
@@ -1361,7 +1385,13 @@ I don't know. I don't think it went to my PPD commander. I thought it went proba
 Okay. Did you keep any independent records?
 
 [01:47:09] Dan Sherman:  
-No, I didn't. You know, when you're in some sort of environment like that. Well, first off, I was-they would have known if I was bringing stuff in and out, you know, written down or otherwise. But you know, it never occurred to me that I would ever, ever come forward with this type of experience or my experience. It never occurred to me, so I had no incentive to do that. And even if I did write it down, it's still uncorroborated evidence. That's right. It's-I could-I could have done that right now. I could have just went to my typewriter and typed it all out and said, "Oh yeah, I wrote this down at that time." Okay. It means nothing.
+No, I didn't. You know, when you're in some sort of environment like that. Well, first off, I was-they would have known if I was bringing stuff in and out, you know, written down or otherwise. But you know, it never occurred to me that I would ever, ever come forward with this type of experience or my experience. It never occurred to me, so I had no incentive to do that. And even if I did write it down, it's still uncorroborated evidence.
+
+[01:47:40] Art Bell:  
+That's right.
+
+[01:47:40] Dan Sherman:  
+It's-I could-I could have done that right now. I could have just went to my typewriter and typed it all out and said, "Oh yeah, I wrote this down at that time." Okay. It means nothing.
 
 [01:47:50] Art Bell:  
 All right. All right. Fine.
@@ -1442,7 +1472,19 @@ How much of the story that you have told this morning? No, let me rephrase that.
 Well, actually, the stuff that relates to the story or to the gray aspect of it, it's not much. I mean, because the black projects that I worked with had nothing to do with the gray projects, nothing, absolutely no correlation whatsoever. And in actuality, there were people working around me.
 
 [01:54:14] Art Bell:  
-All right, when you say so, the audience will understand that you worked in a black project. That would be, let's pick one out of the air. All right, you worked, let's say, on the stealth fighter project. I'm just picking one out of the air here. Sure. In other words, a real military black project. Yeah. The stealth would have been in that category. So you worked in some kind of black project like that, totally unrelated to the gray area project which we're talking about tonight,
+All right, when you say so, the audience will understand that you worked in a black project. That would be, let's pick one out of the air. All right, you worked, let's say, on the stealth fighter project. I'm just picking one out of the air here.
+
+[01:54:30] Dan Sherman:  
+Sure.
+
+[01:54:30] Art Bell:  
+In other words, a real military black project.
+
+[01:54:35] Dan Sherman:  
+Yeah.
+
+[01:54:35] Art Bell:  
+The stealth would have been in that category. So you worked in some kind of black project like that, totally unrelated to the gray area project which we're talking about tonight,
 
 [01:54:45] Dan Sherman:  
 Exactly. And there were people around me who were working on the black project with me that had absolutely no idea what their destiny was. I'm sure. Now there might have been people around me who did know about it, but we didn't know each other because it was so compartmentalized. So I don't know. But there were many, many people that worked around me in the black project that had absolutely no idea what the project's destiny was.
@@ -1706,7 +1748,13 @@ Hi, Art Bell. This is Nick from Jenmoses, Illinois.
 Hi, hi, Nick.
 
 [02:19:49] Caller 8 (Nick):  
-First of all, I just want to thank you for the incredibly interesting and fascinating guests that you've had on over the last few months. Sure. Richard Hoagland, Sean David Morton, Gregg Braden, Al Bielek, Malachi Martin.
+First of all, I just want to thank you for the incredibly interesting and fascinating guests that you've had on over the last few months.
+
+[02:19:55] Art Bell:  
+Sure.
+
+[02:19:56] Caller 8 (Nick):  
+Richard Hoagland, Sean David Morton, Gregg Braden, Al Bielek, Malachi Martin.
 
 [02:20:00] Art Bell:  
 Many, many.
@@ -2318,7 +2366,13 @@ Mhm. You know, people have brought up the HAARP issue, and I actually I wasn't e
 All right. What made you follow that van?
 
 [02:54:48] Dan Sherman:  
-Oh, extreme curiosity. I mean, wouldn't you? I actually, I was exiting off of the highway there, going to the hotel, and I came up to the light, and I there was two lanes there, and I was turning right, and over on the left lane there was a van, and it was a white van, and I kind of it just right out of the corner of my eye, kind of I just noticed it, and I thought, and I looked at it again, I thought, you know, that looks an awful lot like, but no, it can't be. There's just no way. But I my eyes, you know, were looking at it, and I kind of went down to the, well, I found the bumper, and I saw the dent there. Oh yes, yes, yes. And I just completely freaked. I was like, "Wow, okay, I got to go follow this. I got to go follow it." And but then I start thinking, "Well, wait a minute. What if it's the captain's van?" And because there were no external markings or anything like that, it was just a white van. And I can't even remember what the license plates were. I think I was too excited about it. But so I kind of questioned. You know, we were sitting there at the stoplight and we weren't going, so I was kind of questioning. Well, should I follow it? Should I not? Should I follow? So I said, "Yeah, of course I'm going to follow it. I can't pass this up." So I followed it and I followed it to the company that I was telling you about earlier.
+Oh, extreme curiosity. I mean, wouldn't you? I actually, I was exiting off of the highway there, going to the hotel, and I came up to the light, and I there was two lanes there, and I was turning right, and over on the left lane there was a van, and it was a white van, and I kind of it just right out of the corner of my eye, kind of I just noticed it, and I thought, and I looked at it again, I thought, you know, that looks an awful lot like, but no, it can't be. There's just no way. But I my eyes, you know, were looking at it, and I kind of went down to the, well, I found the bumper, and I saw the dent there.
+
+[02:55:26] Art Bell:  
+Oh yes. Oh yes, yes, yes.
+
+[02:55:28] Dan Sherman:  
+And I just completely freaked. I was like, "Wow, okay, I got to go follow this. I got to go follow it." And but then I start thinking, "Well, wait a minute. What if it's the captain's van?" And because there were no external markings or anything like that, it was just a white van. And I can't even remember what the license plates were. I think I was too excited about it. But so I kind of questioned. You know, we were sitting there at the stoplight and we weren't going, so I was kind of questioning. Well, should I follow it? Should I not? Should I follow? So I said, "Yeah, of course I'm going to follow it. I can't pass this up." So I followed it and I followed it to the company that I was telling you about earlier.
 
 [02:56:06] Art Bell:  
 Remarkable. All right, east of the Rockies. You're on the air with Dan Sherman. Good morning.

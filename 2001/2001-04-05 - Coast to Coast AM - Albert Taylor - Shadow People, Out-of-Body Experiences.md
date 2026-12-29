@@ -327,7 +327,7 @@ Yes, she really said that. I-
 Bad grandmother.
 
 [00:20:55] Albert Taylor:  
-So with that kind of thing hanging over your head, you're going to be fighting it. You're not going to want to see what's beyond the paralysis.
+So with that kind of thing hanging over your head, you're not- you're going to be fighting it. You're not going to want to see what's beyond the paralysis.
 
 [00:21:03] Art Bell:  
 That's for sure. Oh man, coming to steal your soul. Oh, and so you thought that for how long?
@@ -1332,7 +1332,7 @@ I mean, I don't want anybody coming in astrally and pinching.
 No, no, no, no. I understand that, but my question is, how do you manage to move from the astral enough to the physical to be able to do that?
 
 [01:24:36] Albert Taylor:  
-Practice, Robert, and it depends on this too. There's one thing that matters that we have very little control over in this lifetime, and that one thing is the particular evolutionary state of our soul. Our souls are different levels of evolution. They've evolved to a certain point. The more evolved a particular soul is, the more talents it has, the more capabilities it has, and it could branch into everything from being able to move physical objects in the astral to healing and a bunch of other things. So not everyone who has an out-of-body experience is going to be able to do the same thing. Some people will barely be able to move around the room. Some people will be able to move around a lot. I was just at this conference where an individual was telling me he, she, no, if she was telling me that she was able to move the blinds in her bedroom. I haven't seen anybody do that yet, but she was explaining to me that she had gotten to that point. So it just depends on the evolutionary state of the person, and in the physical, it depends on the amount of practice and where they're really focused on how much they think they can do consciously.
+Practice, Robert, and it depends on this too. There's one thing that matters that is not- that we have very little control over in this lifetime, and that one thing is the particular evolutionary state of our soul. Our souls are different levels of evolution. They've evolved to a certain point. The more evolved a particular soul is, the more talents it has, the more capabilities it has, and it could branch into everything from being able to move physical objects in the astral to healing and a bunch of other things. So not everyone who has an out-of-body experience is going to be able to do the same thing. Some people will barely be able to move around the room. Some people will be able to move around a lot. I was just at this conference where an individual was telling me he, she, no, if she was telling me that she was able to move the blinds in her bedroom. I haven't seen anybody do that yet, but she was explaining to me that she had gotten to that point. So it just depends on the evolutionary state of the person, and in the physical, it depends on the amount of practice and where they're really focused on how much they think they can do consciously.
 
 [01:25:48] Art Bell:  
 All right, your first book still available on `amazon.com`?
@@ -2169,7 +2169,13 @@ I say, the second question is: if somebody like suffered for illness for a long 
 Well, you answer. I can't. I can't quite understand.
 
 [01:59:50] Art Bell:  
-Okay. Do you mean while astrally traveling? Well, let's see if. In other words, if somebody's had an accident or they've been in some way really hurt and they're confined, when they're astrally traveling, are they free?
+Okay. Do you mean- do you mean while astrally traveling?
+
+[01:59:56] Caller 12:  
+Well, not- see, if-
+
+[01:59:59] Art Bell:  
+In other words, if somebody's had an accident or they've been in some way really hurt and they're confined, when they're astrally traveling, are they free?
 
 [02:00:07] Caller 12:  
 No, no. If they pass away in that kind of form,

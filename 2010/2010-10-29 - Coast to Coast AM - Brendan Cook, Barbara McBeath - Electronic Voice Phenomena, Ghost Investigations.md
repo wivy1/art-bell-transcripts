@@ -804,10 +804,13 @@ We will check on our...
 Are you on portable phones?
 
 [00:58:36] Barbara McBeath:  
+No.
+
+[00:58:36] Brendan Cook:  
 No. No.
 
 [00:58:37] Art Bell:  
-No. No. Okay. All right. That's pretty much of a no-no. But so who knows? When we come back, we're going to be listening to voices from where? From Wilshire?
+No. Okay. All right. That's pretty much of a no-no. But so who knows? When we come back, we're going to be listening to voices from where? From Wilshire?
 
 [00:58:47] Brendan Cook:  
 Yeah, it's an old movie theater that was closed down. It was probably 60, 70 years old.
@@ -2010,10 +2013,10 @@ I'm okay.
 Good. Nice to talk to you. A couple of things. I think that you know you have to ask yourself what else can it be. And I, and the earlier caller mentioned something about well, there's no vocal cords or anything like that. But people without vocal cords still are able to communicate through another medium, and it's all a matter of moving air and the fact that you have the electric microphones there. You know, indicates to me that it has something to do with some way they're manipulating the air in order to get their voices heard.
 
 [02:24:53] Brendan Cook:  
-Correct, and that's actually probably as I mentioned the most popular theory right now. Just actually testing it to find out that's if that's the case, and that's I think where everybody's kind of getting stuck on how to do that. Yeah.
+Correct, and that's actually probably as I mentioned the most popular theory right now. Just actually testing it to find out that's if that's the case, and that's I think where everybody's kind of getting stuck on how to do that.
 
-[02:25:06] Caller 9 (Ross):  
-One quick thing too on the one recording where you ask where the man with the felt hat is, it sounds to me as if he says, "I'm hidden in back."
+[02:25:05] Caller 9 (Ross):  
+Yeah. One quick thing too on the one recording where you ask where the man with the felt hat is, it sounds to me as if he says, "I'm hidden in back."
 
 [02:25:17] Brendan Cook:  
 Oh, hey!

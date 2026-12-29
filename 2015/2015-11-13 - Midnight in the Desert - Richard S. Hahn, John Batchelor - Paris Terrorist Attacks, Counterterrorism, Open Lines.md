@@ -776,7 +776,25 @@ Hi.
 Hi.
 
 [01:19:30] Caller 6 (Stephen):  
-I want to say a couple things. Yes. Three things. Okay. Firstly, I like so that your guest tonight, your little mini guest, whatever you want to call him, was absolutely correct about a player basically emerging, like an unknown player. I think is absolutely going to emerge from basically once we really hit bottom, which we haven't hit. It's been with like quantitative easing and any other sort of inflations or rather whatever you want to call them.
+I want to say a couple things.
+
+[01:19:33] Art Bell:  
+Yes.
+
+[01:19:34] Caller 6 (Stephen):  
+Three things.
+
+[01:19:34] Art Bell:  
+Okay.
+
+[01:19:35] Caller 6 (Stephen):  
+Firstly, I like so that your guest tonight, your little mini guest, whatever you want to call him,
+
+[01:19:38] Art Bell:  
+Mini guest.
+
+[01:19:39] Caller 6 (Stephen):  
+Was absolutely correct about a player basically emerging, like an unknown player. I think is absolutely going to emerge from basically once we really hit bottom, which we haven't hit. It's been with like quantitative easing and any other sort of inflations or rather whatever you want to call them.
 
 [01:20:03] Art Bell:  
 I know. I kind of like what you already came up with in the political spectrum. It's like quantitative easing. That's very good. Next,
@@ -884,7 +902,19 @@ No, sir.
 Welcome.
 
 [01:27:44] Caller 8 (Jay):  
-No, sir. Thank you very much. I'm so happy you're back on the air. We love you. Thank you. I've got one question I want to ask you. It's been puzzling me for some time now. Sure. Why do you say every night covering all 25 time zones?
+No, sir. Thank you very much. I'm so happy you're back on the air. We love you.
+
+[01:27:49] Art Bell:  
+Thank you.
+
+[01:27:50] Caller 8 (Jay):  
+I've got one question I want to ask you. It's been puzzling me for some time now.
+
+[01:27:55] Art Bell:  
+Sure.
+
+[01:27:56] Caller 8 (Jay):  
+Why do you say every night covering all 25 time zones?
 
 [01:28:02] Art Bell:  
 Because that's how many there are.

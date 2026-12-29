@@ -1316,7 +1316,13 @@ She started getting into watching a lot of television ministry shows that were s
 Right.
 
 [01:54:22] Caller 8 (Jeff Scepter):  
-And I'm just wondering, you know, do you have any pointers or anything like that that would stand out as far as you know? It's you know, I mean, you see the movies like Exorcist and stuff like that, and you see all these crazy movie drama things, but when someone's really possessed, what do you see on that?
+And I'm just wondering, you know, do you have any pointers or anything like that that would stand out as far as you know? It's you know, I mean, you see the movies like Exorcist and stuff like that, and you see all these crazy movie drama things, but when someone's truly possessed-
+
+[01:54:39] Art Bell:  
+In real, in real life. Yeah.
+
+[01:54:40] Caller 8 (Jeff Scepter):  
+What do you see on that?
 
 [01:54:43] Jack Ashcraft:  
 Well, you know, it varies from person to person. There are some typical signs we look for.

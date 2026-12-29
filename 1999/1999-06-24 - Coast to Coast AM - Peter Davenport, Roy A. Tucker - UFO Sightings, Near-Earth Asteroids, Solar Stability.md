@@ -1848,7 +1848,7 @@ It was pretty remarkable. I mean, it opened up a lot of doors.
 Well, you know, a lot of scientists here, thank you, are studying Mr. Hoagland's findings with some fair degree of interest, and I think the reason for that might be that we are not really exactly sure how these bodies affect each other and what the sun is necessarily all about. And there may be more energy, for example, within the earth that would be justified otherwise that we just can't quite figure out. In other words, there may be more to orbital mechanics than we understand. Is that possible, Roy?
 
 [02:10:14] Roy A. Tucker:  
-Oh goodness, I'm afraid this is- I'm not acquainted with the gentleman's writings that you were talking about, Mr. Hoagland. So I'm afraid I can't knowledgeably comment
+Oh goodness, I'm afraid this is- I'm not acquainted with the gentleman's writings that you were talking about, Mr. Hoagland. So I'm afraid I can't knowledgeably comment on that.
 
 [02:10:23] Art Bell:  
 On- specifically on those. But to say that we don't understand everything about the sun's workings, or for that matter, the orbital mechanics relationships, what occurs, is that fair to say?

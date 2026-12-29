@@ -1097,9 +1097,15 @@ I'm not digging mud on the wall?
 Did you do that? Did you do that, Paul? Did you link to his site calling it Hoaxland?
 
 [00:46:12] Paul Dore:  
-Yes, I did because it's plastered with stuff on the hoax and it's got my name plastered all over it. So I feel I've got the right to defend myself. And it's too bad if he doesn't like the name Hoaxland because all the data on his site is a hoax. It's bogus. It's not science. He can't answer how he calculated the landing date, changing.
+Yes, I did because it's plastered with stuff on the hoax and it's got my name plastered all over it. So I feel I've got the right to defend myself. And it's too bad if he doesn't like the name Hoaxland because all the data on his site is a hoax. It's bogus. It's not science. He can't answer how he calculated the landing date.
 
-[00:46:30] Richard C. Hoagland:  
+[00:46:31] Richard C. Hoagland:  
+Changing the subject again.
+
+[00:46:31] Paul Dore:  
+And he still refuses to.
+
+[00:46:35] Richard C. Hoagland:  
 On the fourteenth, I have an email from Andromeda.
 
 [00:46:39] Paul Dore:  
@@ -1367,7 +1373,7 @@ And I think that's what I've always wanted to know: is why it's been hoaxed.
 Well, I think that's what Richard took off on Paul. I think that Richard saw something larger behind this. Now, it's you know, Paul. It's really hard to separate a name from something. It's like after all this terrible stuff was written under my name, it gets passed around and passed around and passed around, and your name gets attached to it, no matter what you do.
 
 [00:59:01] Paul Dore:  
-Yeah, you can do investigation though when you go and decode the message that's allegedly come from me, and it's got my wife's name, and it conveniently forgets to put my wife the fact that my wife's name is called Helen, and then come up with some cock and bull Trojan horse.
+Yeah, you can do investigation though when you go and decode the message that's allegedly come from me, and it's got my wife's name, and it conveniently forgets to put my wife the fact that my wife's name is called Helen, and then come up with some cock and bull story about Trojan horse of-
 
 [00:59:17] Richard C. Hoagland:  
 Mr. Dore, if you're not the quote hoaxer, all right, and we will assume for the sake of argument that you're not, and
@@ -2364,10 +2370,10 @@ Do you want me to send you the emails? I have them right here. From a doctor, Ri
 I know of Richard Sauder. He has worked on underground bases.
 
 [01:48:42] Art Bell:  
-Right. I have.
+Right. I've had him on the show.
 
 [01:48:43] Richard C. Hoagland:  
-I have employed him as an archivist, he spent a lot of time, months and months, in the National Archives doing a lot of very background research on a number of projects for us, which was supposed to be private under a confidentiality agreement. What is this individual doing? Sending you email? And again, how do we know it's the real Mister Sauder?
+I have, I have employed him as an archivist, he spent a lot of time, months and months, in the National Archives doing a lot of very background research on a number of projects for us, which was supposed to be private under a confidentiality agreement. What is this individual doing? Sending you email? And again, how do we know it's the real Mister Sauder?
 
 [01:49:07] Robert A.M. Stephens:  
 Because he called me up and told me that I sounded like a drunk-
@@ -2427,10 +2433,10 @@ No, you're not.
 The seriousness that the Washington D.C. is going to get bombed by its own government.
 
 [01:50:00] Art Bell:  
-Well, I don't know about that. I certainly never read anything.
+Well, I don't know about that. I've certainly never read anything of it.
 
 [01:50:04] Robert A.M. Stephens:  
-You're the moderator. Then you play devil's advocate.
+Art, you're the moderator. Then you play devil's advocate.
 
 [01:50:08] Art Bell:  
 I'm playing that, and I've never heard anything of that of the sort from Richard.

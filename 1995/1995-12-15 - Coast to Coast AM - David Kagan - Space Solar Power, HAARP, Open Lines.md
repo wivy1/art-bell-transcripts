@@ -311,13 +311,19 @@ Yes, Mr. Barrow. Okay, so yes, we're talking about heating up the ionosphere, an
 You mean like ham radio operators and broadcasters, and how dare they do this?
 
 [00:21:56] David Kagan:  
-Exactly, that's exactly what it is, and it's very, very distressing to people when they find this out, which is being kept under wraps. It is something, of course, that the government does not want to publicize. Yeah, I
+Exactly, that's exactly what it is, and it's very, very distressing to people when they find this out, which is being kept under wraps. It is something, of course, that the government does not want to publicize.
 
 [00:22:11] Art Bell:  
-Can well imagine. It's distressing the hell out of me right now. I'm the sunspot cycle right now is miserable enough for ham operators. Yes. and to heat the ionosphere and foul it up, on they better not. No, I'm
+Yeah, I can well imagine. It's distressing the hell out of me right now. I'm the sunspot cycle right now is miserable enough for ham operators.
+
+[00:22:19] David Kagan:  
+Yes.
+
+[00:22:20] Art Bell:  
+And to heat the ionosphere and foul it up, on they better not. That's all I've got to say.
 
 [00:22:26] David Kagan:  
-In total agreement with you there. The it may, however, be something we'll have to live with. But let's follow this highly intense microwave beam as it travels through the other regions of our atmosphere. We already see that the effects on the ionosphere will be severe. Now, what will happen when the microwave beam reaches the troposphere, which is where our weather originates?
+I'm in total agreement with you there. The it may, however, be something we'll have to live with. But let's follow this highly intense microwave beam as it travels through the other regions of our atmosphere. We already see that the effects on the ionosphere will be severe. Now, what will happen when the microwave beam reaches the troposphere, which is where our weather originates?
 
 [00:22:56] Art Bell:  
 Right.
@@ -1964,13 +1970,13 @@ Yes.
 And yeah, he did. He did say very specifically that there could be viral genetic mutation.
 
 [02:26:51] Art Bell:  
-Yeah.
+Yeah. Yeah.
 
-[02:26:51] Caller 11 (Dave):  
-Yeah. And that was his main concern.
+[02:26:53] Caller 11 (Dave):  
+And that was his main concern.
 
 [02:26:55] Art Bell:  
-Oh, mind you, after I heard it, and I would just like to be asked about this sort of thing, and I have a feeling that between last night's program and this morning's program, David Kagan, that they are doing all kinds of things in the medical and scientific community that are beginning to border on earth-changing or mankind-changing, slate-wiping kind of events or possibilities, without asking us whether or not we think it's a good idea.
+Oh, mine too, after I heard it, and I would just like to be asked about this sort of thing, and I have a feeling that between last night's program and this morning's program, David Kagan, that they are doing all kinds of things in the medical and scientific community that are beginning to border on earth-changing or mankind-changing, slate-wiping kind of events or possibilities, without asking us whether or not we think it's a good idea.
 
 [02:27:28] Caller 11 (Dave):  
 Tonight was another good example of that. yeah. But you know, for six months we debated this. Once a month we have what we call a medical ethics and the nursing school, the school of medicine. Everyone's available to come and ask questions. We have guest speaker, and we debated this for six months. The FDA approved this six months ago.
@@ -3111,7 +3117,7 @@ Well, it was near the front page. I am recalling, first couple pages, but-
 Was it? Out here, the Daily Oklahoman. It that's probably the biggest circulation here. It was buried on the tenth page.
 
 [03:13:16] Art Bell:  
-Tenth page. All I know is that. All right. Thank you, sir. During the night, they talked about the possible threat to mankind. I mean, there's absolutely no question about it. ABC ran it hour after hour after hour. But by the time the sun came up, that aspect of the story gone like the wind, yet another case of the disappearing story. And these stories have a habit of doing that for a multitude of reasons. Some of them innocent, some of them not so innocent, I suspect, and some of them rather dark reasons. I suspect. First-time caller line, you're on the air. Hello. Going once, going twice. Are you there? Speak now, or forever hold your peace. Wildcard line, you're on the air. Hello.
+Tenth page. All I know is that. All right. Thank you, sir. During the night, they talked about the possible threat to mankind. I mean, there's absolutely no question about it. ABC ran it hour after hour after hour. But by the time the sun came up, that aspect of the story gone like the wind, yet another case of the disappearing story. And these stories have a habit of doing that for a multitude of reasons. Some of them innocent, some of them not so innocent, I suspect, and some of them rather dark reasons. I suspect. First-time caller line, you're on the air. Hello. Going once, going twice. Are you there? Speak now, or forever hold your peace. That's it, I guess. Wildcard line, you're on the air. Hello.
 
 [03:14:18] Caller 25:  
 Hello?

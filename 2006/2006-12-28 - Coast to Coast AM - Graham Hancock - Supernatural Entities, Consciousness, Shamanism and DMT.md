@@ -537,10 +537,10 @@ You see, this country, my country, the United States, for example, is capitalist
 No,
 
 [01:15:34] Art Bell:  
-Ever. However, I believe that our government, this government, that is to say, I'm sorry, you have your own, but it's
+Ever. However, I believe that our government, this government, that is to say, I'm sorry, you have your own, but it's very similar.
 
 [01:15:43] Graham Hancock:  
-Very and our own is largely a poodle of yours, so
+And our own is largely a poodle of yours, so
 
 [01:15:45] Art Bell:  
 That's right. That's right. So what I think is that the government really does know what some of these drugs, like DMT, do, and what they do is they hurt productivity because people who have visions about things that are beyond materialism tend to go down those roads, and our government doesn't want them to go down those roads. They want productivity.

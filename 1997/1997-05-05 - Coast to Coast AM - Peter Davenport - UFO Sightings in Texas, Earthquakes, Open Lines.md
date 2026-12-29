@@ -307,10 +307,10 @@ They did see something.
 This is not dissimilar to what happened over North and South Carolina last night. Art, we got a call from the National Weather Service, and shortly after that, we took a call from three young people who were sitting in a pickup truck and saw an object go streaking across the sky. That sighting is complicated by the fact that the 5th of May is the peak of a certain meteor shower, the name of which I've forgotten. So we don't know what happened there, but the people who saw it reported that it was strobing, apparently at a regular pace. There was a similar sighting up over the San Juan Islands here in the state of Washington in the Straits of Juan de Fuca just about a week ago, and it was a dramatic one. Young couple sitting out on the edge of an island, and they saw a huge object with a stripe of purple light that was shooting out the back of it, almost covered the entire sky. The fellow who saw it is a craftsman. He's now building a model of the object and is going to send us a drawing and a perhaps a photograph of his model.
 
 [00:19:25] Art Bell:  
-That's good for talented people. One more quickly, east of the Rockies, you're on the air with Peter Davenport at the National UFO Reporting Center in Seattle. Where are you, please? Hello. They
+That's good for talented people. One more quickly, east of the Rockies, you're on the air with Peter Davenport at the National UFO Reporting Center in Seattle. Where are you, please? Hello.
 
 [00:19:36] Peter Davenport:  
-Must have gotten him.
+They must have gotten him.
 
 [00:19:37] Art Bell:  
 Yep. He was. Are you there, sir?
@@ -1578,11 +1578,11 @@ You know wait Are you talking about the nanotechnology program?
 [01:22:53] Caller 28:  
 Yeah,
 
-[01:22:53] Art Bell:  
-And
+[01:22:54] Art Bell:  
+Uh-huh.
 
 [01:22:55] Caller 28:  
-He
+And he
 
 [01:22:55] Art Bell:  
 Charles Ostman,
@@ -2434,10 +2434,10 @@ Yes.
 Well,
 
 [02:08:49] Caller 40 (She Eagle Light):  
-That's as 25 years ago. Thank
+That's as 25 years ago. Thank God.
 
 [02:08:51] Art Bell:  
-God. This little CNN factoid did not specify whether these were married men, husbands, or single men, or anything else. It simply said, at one time or another in their life, 58% of all men admit that they made love to a woman they actively disliked.
+This little CNN factoid did not specify whether these were married men, husbands, or single men, or anything else. It simply said, at one time or another in their life, 58% of all men admit that they made love to a woman they actively disliked.
 
 [02:09:07] Caller 40 (She Eagle Light):  
 Well, anyway, the other thing I have to tell you: after I listen to you till 4 in the morning, go to sleep for a while, then I go out in the world, I feel like a stranger in a strange land. Nobody knows what the hell I am talking about. But I've gotten several people listen to you.
@@ -4269,10 +4269,10 @@ How you doing today?
 I'm fine.
 
 [03:14:23] Caller 65 (Tony):  
-Two things, real quick. Are
+Two things, real quick.
 
 [03:14:25] Art Bell:  
-You on a speakerphone?
+Are you on a speakerphone?
 
 [03:14:27] Caller 65 (Tony):  
 No, I'm not. I'm sort of standing in my hallway by the bathroom here.

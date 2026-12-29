@@ -313,7 +313,13 @@ Well, it's you know, I've had a lot of success with the book. It is now number f
 What's that?
 
 [00:36:54] Art Bell:  
-I wrote a first book, which was called "The Art of Talk," and that was about me and about talk radio and blah blah blah, with a lot of photographs, and it was basically an autobiography. Okay. Mm-hmm. This book, The Quickening, I it's not one of those things like I decided to just sit down and write it. You know, I'm going to write a book, and here's my idea. This one just poured out of me.
+I wrote a first book, which was called "The Art of Talk," and that was about me and about talk radio and blah blah blah, with a lot of photographs, and it was basically an autobiography. Okay?
+
+[00:37:06] Caller 4 (Ryan):  
+Mm-hmm.
+
+[00:37:08] Art Bell:  
+This book, The Quickening, I it's not one of those things like I decided to just sit down and write it. You know, I'm going to write a book, and here's my idea. This one just poured out of me.
 
 [00:37:22] Caller 4 (Ryan):  
 I mean, it just. Well, I keep seeing footnotes everywhere in here, and I'm like, this guy put a lot of work in it.
@@ -322,7 +328,13 @@ I mean, it just. Well, I keep seeing footnotes everywhere in here, and I'm like,
 Yeah, see, that's exactly right. And what I did with this book, and here's why I did that. For a couple of years now, two or three years, I've been talking about the quickening, and people would come back to me when I talk about it. They'd say, "You're full of it. The only there's nothing real to what you're saying. Yes, it feels that way, but you know, it's just because there's a lot of mass communication today, and we're hearing about these things more and more." And I would tell people, no, it's absolutely real. And so when I sat down to write the book, I felt an obligation to lay out the proof so it would be absolutely undeniable. That's why you see all those footnotes.
 
 [00:38:16] Caller 4 (Ryan):  
-Okay, I wanted to make one point, and pretty much, you know, leave the air open for someone else. Go ahead. I read a book by Stephen King when I was a teenager, and it just gave me goosebumps. And this was a work of fiction.
+Okay, I wanted to make one point, and pretty much, you know, leave the air open for someone else.
+
+[00:38:23] Art Bell:  
+Go ahead.
+
+[00:38:24] Caller 4 (Ryan):  
+I read a book by Stephen King when I was a teenager, and it just gave me goosebumps. And this was a work of fiction.
 
 [00:38:33] Art Bell:  
 Which one?
@@ -655,10 +667,10 @@ Thank you. I appreciate that. And may I just say so that you're not inundated, a
 Yeah, sure. I've got to give you that. Sure. What city are you in?
 
 [00:50:58] Caller 5:  
-The name of the company is Abco Research.
+The name of the company is Abco Research. A-B-C-O.
 
 [00:51:00] Art Bell:  
-Absolutely. Abco. Yeah.
+Abco. Yeah.
 
 [00:51:02] Caller 5:  
 And we're in Monticello, Illinois.
@@ -940,13 +952,13 @@ Have they tried it?
 That I don't know, but I do know that the human genome has been completely mapped back in the 1950s, and I have the name of a doctor and some phone numbers that actually cloned a human in the early 1970s.
 
 [01:03:41] Art Bell:  
-Well, you know what? I don't doubt that. We were talking about that yesterday extensively, and but I've never heard of an Rh equal person. Now, is
+Well, you know what? I don't doubt that. We were talking about that yesterday extensively, and but I've never heard of an Rh equal person. Now, is there-
 
 [01:03:50] Caller 9:  
-I never have either.
+I never have either. I've never run across anybody else that has either.
 
 [01:03:51] Art Bell:  
-Is there anything across anybody else that has? Yeah. Is there anything otherwise different about you? Do you have any strange powers? Can you see through walls?
+Is there anything- Yeah. Is there anything otherwise different about you? Do you have any strange powers? Can you see through walls?
 
 [01:04:01] Caller 9:  
 Well, I have been known on occasion to walk, be passing, you know, people on the sidewalk, and they would look toward me, and I would answer their question, and they kind of looked at me, kind of dumbfounded.
@@ -1630,7 +1642,13 @@ Yeah. Yeah. There you go. He was on the other night.
 Yep.
 
 [01:33:33] Caller 15 (Dakota):  
-Anyway, and another fellow, probably about a year back, was talking about this Aurora project. Yes. Area 51.
+Anyway, and another fellow, probably about a year back, was talking about this Aurora project.
+
+[01:33:38] Art Bell:  
+Yes.
+
+[01:33:38] Caller 15 (Dakota):  
+Of Area 51.
 
 [01:33:39] Art Bell:  
 Right.
@@ -2857,13 +2875,25 @@ No, it's good though.
 Well, yeah, but it's well anyway. So you ate glue?
 
 [02:15:31] Caller 22:  
-Yeah, absolutely paste. It's not exactly glue. It's it. Well, it is glue, but I don't mean like in the rubber cement kind of way.
+Yeah, absolutely paste. It's not exactly glue. It's it.
+
+[02:15:35] Art Bell:  
+Paste.
+
+[02:15:35] Caller 22:  
+Well, it is glue, but I don't mean like in the rubber cement kind of way.
 
 [02:15:39] Art Bell:  
 Yeah.
 
 [02:15:39] Caller 22:  
-Not the kind that you get on the brush, but I mean the paste that comes. It's a specific kind. Elmer's makes it, and when you open it up, it has a paddle inside, like a little thin kind of plastic. Sure. You know what I mean?
+Not the kind that you get on the brush, but I mean the paste that comes. It's a specific kind. Elmer's makes it, and when you open it up, it has a paddle inside, like a little thin kind of plastic.
+
+[02:15:51] Art Bell:  
+Sure.
+
+[02:15:52] Caller 22:  
+You know what I mean?
 
 [02:15:53] Art Bell:  
 Sure, of course I remember it.

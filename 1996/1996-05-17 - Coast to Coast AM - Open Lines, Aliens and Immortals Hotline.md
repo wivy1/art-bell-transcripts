@@ -3192,7 +3192,7 @@ I wouldn't tattle on him.
 Goodbye. Bye. Oh look, if people aren't taking shots at you, you're not doing anything. Whether it's Jim or Tom or Michael or any of them, look, I I really I don't go after others. I don't need to. They feel a need to come after me. That's fine. I don't care. I'm not doing what they're doing. I don't want to do what they're doing. They have a certain kind of talk radio they're doing, and I have a certain kind I'm doing. There are going to be people who don't like what I'm doing, and people who don't like what they're doing. I try to do different things. I'm just absolutely convinced that talk radio, if it continues along the same old, well-worn, tired path of doing nothing but bashing and mashing the government and being as anti-government as it can be, not that that's not sometimes a proper thing to do, because it is. But just day after day after day, the drumbeat goes on of nothing but politics and anti-government. To me, after a while, that gets boring, and I could not do it for five hours a night. There are other things in life to talk about. Sometimes just to have fun. Sometimes to talk to aliens or immortals. Sometimes to do truth or trash. Sometimes to have people on with weird theories. Sometimes to have guests on that push the envelope. Sometimes just to have fun. In other words, talk radio to me. Ultimately, if it is going to survive, is going to have to become more of a reflection of life in general. And I've said this over the air many times, and I'll say it once more. In your life, how many hours a day at the office or at home do you spend with your wife or husband, or coworkers, talking about politics, bashing the Clinton administration? I'm no friend of this Bill Clinton, but he is. And to sit around and spend all my time bashing him or his administration is not my idea of a good time. To spend all my time bashing government in general and blaming everything on government is not my idea of truthfulness. Oh, it's easy, and it's a populist kind of thing to do. But the fact of the matter is, in my view, we are the government. We are. And what's going on in America right now is more of a reflection of us than it is of those people elected to office. I know that goes down a little hard, huh? So in a lot of ways, the enemy is us. Go take a good look in the mirror. So I don't-I just don't want to travel down the same road that everybody else travels down. I'm not going to do it, and if that causes them to come after me, who cares? Who cares? I'm too old to care. I guess. On my alien immortal line, you're on the air.
 
 [02:47:06] Caller 45:  
-Hello, Mister Arkell. This is your alien friend.
+Hello, Mister Art Bell. This is your alien friend.
 
 [02:47:10] Art Bell:  
 Oh, now I like this voice.
@@ -3201,7 +3201,7 @@ Oh, now I like this voice.
 I like this voice.
 
 [02:47:13] Caller 45:  
-I sent you many Do you remember me with my big eyes that I draw, and my brows that hang far and long like antennas?
+I sent you many a faxes. Do you remember me with my big eyes that I draw, and my brows that hang far and long like antennas?
 
 [02:47:22] Art Bell:  
 Yes.

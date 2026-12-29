@@ -2297,7 +2297,7 @@ Well, have me back in November, and I'll give you a show that I think will just 
 Depend on it, then. All right, first-time caller line, you're on the air with Peter Ward. Good morning.
 
 [02:36:54] Caller 15:  
-Good morning. Hi, hi, Peter.
+Good morning. Hi, Art. Hi, Peter.
 
 [02:36:55] Art Bell:  
 Hi. You're going to have to yell at us a little. You're not too loud.

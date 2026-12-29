@@ -413,7 +413,13 @@ Absolutely. What's always surprised me, and it is true, Mars is full of a lot of
 Which gives credence to the suspicion that maybe there's a hidden agenda. Maybe there are people in NASA who know that this is not kooky and crazy, but in fact is real, and for reasons that we can of course speculate about freely, they don't want the American people or the rest of the world to know that there were ruins on Mars because- And you may fill in the blanks.
 
 [00:27:35] Art Bell:  
-Well, I'd rather have you do that. Oh. Give me your best shot.
+Well, I'd rather have you do that.
+
+[00:27:37] Richard C. Hoagland:  
+Oh.
+
+[00:27:38] Art Bell:  
+Give me your best shot. In other words-
 
 [00:27:40] Richard C. Hoagland:  
 Well, we don't have to speculate because, Art, we found a document. You know, I'm this boring guy that demands evidence. When Stan McDaniel, who was a latecomer to this investigation, who wrote a brilliant report called The McDaniel Report, which is also available to that 800 number.
@@ -538,13 +544,25 @@ It was the day, wasn't it? The Day the Earth Stood Still.
 [00:35:17] Richard C. Hoagland:  
 No, no, that's with Michael Rennie. This is Gene Barry. It's set in Los Angeles, and there's this great scene where City Hall is destroyed by one of the invaders' spacecraft.
 
-If you were targeting that City Hall from orbit, all right, in a spacecraft that couldn't look sideways, could only look straight down, which is what Mars Observer was.
+If you were targeting that City Hall from orbit, all right, in a spacecraft that couldn't look sideways,
+
+[00:35:32] Art Bell:  
+Yes.
+
+[00:35:32] Richard C. Hoagland:  
+Could only look straight down,
+
+[00:35:33] Art Bell:  
+Right.
+
+[00:35:33] Richard C. Hoagland:  
+Which is what Mars Observer was.
 
 [00:35:34] Art Bell:  
 Right.
 
 [00:35:35] Richard C. Hoagland:  
-Right. You know, yeah, it would be difficult in order to guarantee photographing City Hall. But like Los Angeles, you know, City Hall in L.A. is surrounded by L.A.
+You know, yeah, it would be difficult in order to guarantee photographing City Hall. But like Los Angeles, you know, City Hall in L.A. is surrounded by L.A.
 
 [00:35:45] Art Bell:  
 Right.
@@ -839,7 +857,13 @@ Keep your eye on the computer programmers. They are taking over the world. What 
 All went down.
 
 [00:49:20] Richard C. Hoagland:  
-Was a pile of junk. That's right. Imagine five guys in a basement somewhere with a radio link to the spacecraft. Imagine they have one of their members on the flight controller list at JPL the night the last commands were being uploaded to the spacecraft, because on Friday night, remember they lost it on a Saturday. They told the world on a Sunday, right after I got off the air with Bevan French, on Friday night, two nights before, they sent up the last computer commands for what the spacecraft should do on its own to put itself safely into orbit around Mars.
+Was a pile of junk.
+
+[00:49:21] Art Bell:  
+That's right.
+
+[00:49:22] Richard C. Hoagland:  
+Imagine five guys in a basement somewhere with a radio link to the spacecraft. Imagine they have one of their members on the flight controller list at JPL the night the last commands were being uploaded to the spacecraft, because on Friday night, remember they lost it on a Saturday. They told the world on a Sunday, right after I got off the air with Bevan French, on Friday night, two nights before, they sent up the last computer commands for what the spacecraft should do on its own to put itself safely into orbit around Mars.
 
 [00:49:53] Art Bell:  
 Right.
@@ -1433,7 +1457,19 @@ All right, we had pegged all our hopes, we meaning the country, on the shuttle, 
 Right.
 
 [01:26:11] Richard C. Hoagland:  
-All right. And the famed mission where we found the funny things flying around at the end of the UN briefing tape-that's right-is called STS-48. Correct. And so on. Okay. Well, when the shuttle had this incredible problem, that the Challenger blew up and everything was grounded, a lot of payloads kind of got stacked up in the queue.
+All right. And the famed mission where we found the funny things flying around at the end of the UN briefing tape-
+
+[01:26:17] Art Bell:  
+That's right.
+
+[01:26:17] Richard C. Hoagland:  
+Is called STS-48.
+
+[01:26:19] Art Bell:  
+Correct.
+
+[01:26:19] Richard C. Hoagland:  
+And so on. Okay. Well, when the shuttle had this incredible problem, that the Challenger blew up and everything was grounded, a lot of payloads kind of got stacked up in the queue.
 
 [01:26:29] Art Bell:  
 Sure.
@@ -1447,7 +1483,7 @@ So for two and a half years till the flight of Discovery, nobody was launching a
 Very curious thing happened in the fall of 1988 when Mr. Shultz, our then secretary of state, was in Moscow, signing a, an agreement with the Soviets in the Reagan administration to basically collaborate and cooperate on space data. The very afternoon in '88 that that document was signed, NASA headquarters turned around and told JPL then to postpone trying to launch Mars Observer by 2 years, from 1990 to 1992.
 
 [01:27:23] Art Bell:  
-I
+Hmm.
 
 [01:27:24] Richard C. Hoagland:  
 Now, remember I'm going to do this now without diagrams. So you got to keep this stuff in mind, guys. All right.
@@ -1937,7 +1973,7 @@ Do you expect the same reaction?
 If they lose it again, I'm hoping that people will get more than a tad suspicious. But my feeling is that events are going to come at a very fast pace, and the politics that will happen when this thing finally gets to orbit will be very different.
 
 [01:47:53] Art Bell:  
-Well, what I mean is, as you obviously try to pressure them to go back and look at Cydonia, do you expect the same? No, thank you.
+Well, what I mean is, as you obviously try to pressure them to go back and look at Cydonia, do you expect the same "No, thank you"?
 
 [01:48:01] Richard C. Hoagland:  
 Oh yeah, of course. I don't see any change unless we can get political intervention from the Hill, either Newt Gingrich or the President. And frankly, I'm not going to hold my breath, as my grandmother used to say, 'When that pancake stands on end, I'll believe it.'
@@ -3296,7 +3332,7 @@ Not anymore. No.
 No.
 
 [02:54:15] Richard C. Hoagland:  
-I can answer that unequivocally. When I take this data to a scientist who has never seen it, someone in NASA, like happened in Seattle,
+No, I can answer that unequivocally. When I take this data to a scientist who has never seen it, someone in NASA, like happened in Seattle,
 
 [02:54:23] Art Bell:  
 Sure.

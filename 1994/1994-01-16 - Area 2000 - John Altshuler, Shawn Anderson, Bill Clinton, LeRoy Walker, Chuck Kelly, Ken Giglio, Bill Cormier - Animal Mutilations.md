@@ -1012,7 +1012,13 @@ I wouldn't tell you that.
 I know you wouldn't.
 
 [01:28:58] Art Bell:  
-Where are you calling? You would. Where are you calling from?
+Where are you calling?
+
+[01:28:59] Caller 10:  
+You would.
+
+[01:29:00] Art Bell:  
+Where are you calling from?
 
 [01:29:01] Caller 10:  
 California.

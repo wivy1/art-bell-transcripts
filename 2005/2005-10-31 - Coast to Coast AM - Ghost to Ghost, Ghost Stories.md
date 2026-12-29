@@ -2179,13 +2179,25 @@ Yes, this is Deborah. I'm up in the Gold Country in Northern California.
 Hi, Deborah.
 
 [02:00:05] Caller 24 (Deborah):  
-Hi. In 1988, I had been married about eight years to a man. We lived in Hawaii, and he was just very charismatic. You know, he just had a lot of confidence, and I just trusted and believed in him 100%. Anyway, this affair came out, and I was very upset, and I broke up with him
+Hi. In 1988, I had been married about eight years to a man. We lived in Hawaii, and he was just very charismatic. You know, he just had a lot of confidence, and I just trusted and believed in him 100%. Anyway, this affair came out, and I was very upset.
+
+[02:00:28] Art Bell:  
+On his-
+
+[02:00:28] Caller 24 (Deborah):  
+And I broke up with him. Huh?
 
 [02:00:29] Art Bell:  
 On his part.
 
 [02:00:30] Caller 24 (Deborah):  
-Yeah, on his part, with like one of my best friends, and I was really upset. And I had gone to these like psychic fortune teller people, and while I was there, they said, "You know, your husband-he's going to try to kill himself." And I got really panicked, and I just ran back to the house as quick as I could. And it was just a little, you know, tiny house with the screen door. And when I came in the screen door, he was sitting in his chair, and I sat down on the couch and I was talking to him. I said, "Are you going to try to kill yourself?" And he said, "Well, I just about did, but then you know, his friend had come over and taken the gun from him, and you know, he'd written a suicide note and stuff." But he was so completely different. I mean,
+Yeah, on his part, with-
+
+[02:00:32] Art Bell:  
+Okay.
+
+[02:00:32] Caller 24 (Deborah):  
+Like one of my best friends, and I was really upset. And I had gone to these like psychic fortune teller people, and while I was there, they said, "You know, your husband-he's going to try to kill himself." And I got really panicked, and I just ran back to the house as quick as I could. And it was just a little, you know, tiny house with the screen door. And when I came in the screen door, he was sitting in his chair, and I sat down on the couch and I was talking to him. I said, "Are you going to try to kill yourself?" And he said, "Well, I just about did, but then you know, his friend had come over and taken the gun from him, and you know, he'd written a suicide note and stuff." But he was so completely different. I mean,
 
 [02:01:18] Art Bell:  
 Now was this after you had separated?

@@ -998,16 +998,16 @@ All right, sir. Thank you very much. Somehow I read all that a little differentl
 How you doing, Art? This is Raymond in San Antonio.
 
 [01:10:27] Art Bell:  
-Hi, Raymond. How San Antonio this morning?
+Hi, Raymond. How's San Antone this morning?
 
 [01:10:29] Caller 16 (Raymond):  
 So, how are you doing this morning?
 
 [01:10:32] Art Bell:  
-Is there an echo here? I'm doing. I'm fine. Well,
+Is there an echo here? I'm doing. I'm fine.
 
 [01:10:35] Caller 16 (Raymond):  
-We're happy we got ourselves a new governor.
+Well, we're happy we got ourselves a new governor.
 
 [01:10:38] Art Bell:  
 Well, you sure do, and he looks just like the ex president. Man, oh man, does he look like George Bush?
@@ -1946,7 +1946,7 @@ Really? Have you seen the new bills? I've never been able to talk to anybody who
 No, he mentions them in his report that he's seen them. He's gone to the Federal Reserve Bank and got some copies, and they've run them through the reading machines like the they do for bank checks or magnetic readers.
 
 [01:56:22] Art Bell:  
-Yes. Huh.
+Yes. Uh-huh.
 
 [01:56:23] Caller 32 (Richard):  
 And
@@ -1968,10 +1968,10 @@ The new money is going to be in two forms, the way I understand it. One bill tha
 Good morning, Art. Dennis from Raleigh, WEEB.
 
 [01:57:57] Art Bell:  
-Raleigh, North Carolina. Hi, Dennis. Yes, sir.
+Raleigh, North Carolina. Hi, Dennis.
 
 [01:57:58] Caller 33 (Dennis):  
-I think even though the president may wield his veto pen, I think there are probably enough frightened Democratic congressmen who saw the massacre that occurred the other night. They're going to think twice before they hit the campaign trail again and saying and vote for me because I oppose these stupid Republicans.
+Yes, sir. I think even though the president may wield his veto pen, I think there are probably enough frightened Democratic congressmen who saw the massacre that occurred the other night. They're going to think twice before they hit the campaign trail again and saying and vote for me because I oppose these stupid Republicans.
 
 [01:58:22] Art Bell:  
 Yeah, well,
@@ -3847,7 +3847,7 @@ Ah, yes. Uh-huh.
 We had polling data that was, you know, almost a week old, and we were told down here that it was closing fast.
 
 [03:15:21] Art Bell:  
-That's what the media said.
+That's what the media said. Mm-hmm.
 
 [03:15:22] Caller 60:  
 Right. And they wouldn't furnish any fresh information. Here ends up winning 60 to 40.

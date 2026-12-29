@@ -617,7 +617,7 @@ And it was so profuse that a couple of people that came with us, assistants to h
 Of course.
 
 [01:01:02] Barry Taff:  
-But we get this at you know basically at room temperature, at sea level in these environments, and sometimes it's so severe that people go to grab their ears and hold their nose and blow to equalize the pressure in these stations.
+But we get this at you know basically at room temperature, at sea level in these environments, and sometimes it's so severe that people go to grab their ears and hold their nose and blow to equalize the pressure in the Eustachian tubes.
 
 [01:01:16] Art Bell:  
 Again, this I assume cannot be measured with the barometric pressure.
@@ -1334,16 +1334,16 @@ Yeah, I've seen you know novice researchers run into things. There was a case in
 Right,
 
 [02:11:45] Barry Taff:  
-And it's just it's luck.
+And it's just, it's luck, or-
 
 [02:11:46] Art Bell:  
-Right,
+Right. That's to me-
 
 [02:11:47] Barry Taff:  
-That's to me normal human behavior. Just to have the you know what scared out of you.
+that we got to experience it.
 
-[02:11:52] Art Bell:  
-All right, doctor, can you stick around one more hour or so? We'll open the lines. Is that a yes?
+[02:11:48] Art Bell:  
+normal human behavior, just to have the you know what scared out of you. All right, doctor, can you stick around one more hour or so? We'll open the lines. Is that a yes?
 
 [02:11:58] Barry Taff:  
 Yes.

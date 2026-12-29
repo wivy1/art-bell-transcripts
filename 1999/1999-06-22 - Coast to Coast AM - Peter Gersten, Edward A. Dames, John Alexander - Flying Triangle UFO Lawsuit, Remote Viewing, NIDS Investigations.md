@@ -2795,7 +2795,13 @@ Hi. Yeah. My name's Claudia, and I'm calling from South Lake Tahoe.
 Hello, Claudia. You're going to have to yell a little bit. You're not used to that.
 
 [03:07:27] Caller 10 (Claudia):  
-Alrighty. I have a couple questions for Ed Dames. I believe that we have an etheric spirit body, an actual body that lives in the unconscious, and he's the one flying around looking for you when you name the target to show you the information that you seek, that you go look. I mean, that you seek. What's your opinion on that? Do you think that that's close? That is actually an etheric spirit body?
+Alrighty. I have a couple questions for Ed Dames. I believe that we have an etheric spirit body, an actual body that lives in the unconscious, and he's the one flying around looking for you when you name the target to show you the information that you seek, that you go look. I mean, that you seek. What's your opinion on that? Do you think that that's close?
+
+[03:07:52] Edward A. Dames:  
+I disagree.
+
+[03:07:52] Caller 10 (Claudia):  
+That it's actually an etheric spirit body?
 
 [03:07:55] Edward A. Dames:  
 No, I disagree. I think I disagree in terms of remote viewing. In the old days, and in the military unit prior to the development of this tool, this focused high attention management technique that we use, we did use altered states, and in those days, where you lay down in a darkened room, you go into an altered state in a very controlled way. Then it was something like what you're suggesting.

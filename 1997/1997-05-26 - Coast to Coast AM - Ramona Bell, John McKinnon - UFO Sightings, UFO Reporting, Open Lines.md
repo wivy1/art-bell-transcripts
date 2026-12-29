@@ -473,7 +473,13 @@ Art, my name is Ron, and I've got a little bit of a shocker for you. We saw abou
 When?
 
 [00:34:34] Caller 6 (Ron):  
-Tonight. I went with four guys to go camping in two different vehicles. We went up to Zion, and we were coming back tonight. And just probably about 20 miles away from what is Glendale. Yes. We noticed the green flash, like what happened about three or four weeks ago. And the car in front of me, which was my friend's, I didn't know if they saw it or not. And I thought, well, if I pull over and tell them, they'll think I'm crazy. But long story short, we pulled over to the side, and it has to have been like North Nellis Range or something because we saw these objects that were like just floating. I don't know, maybe it looked like a couple hundred feet above the ground. And there was two of them. Well, actually, there was three at first, and then one of them kind of disappeared. And as it was leaving, it had a red flashing light. And I looked at it and I said, that's not an airplane. That's not a helicopter. There's no noise.
+Tonight. I went with four guys to go camping in two different vehicles. We went up to Zion, and we were coming back tonight. And just probably about 20 miles away from what is Glendale.
+
+[00:34:46] Art Bell:  
+Yes.
+
+[00:34:47] Caller 6 (Ron):  
+We noticed the green flash, like what happened about three or four weeks ago. And the car in front of me, which was my friend's, I didn't know if they saw it or not. And I thought, well, if I pull over and tell them, they'll think I'm crazy. But long story short, we pulled over to the side, and it has to have been like North Nellis Range or something because we saw these objects that were like just floating. I don't know, maybe it looked like a couple hundred feet above the ground. And there was two of them. Well, actually, there was three at first, and then one of them kind of disappeared. And as it was leaving, it had a red flashing light. And I looked at it and I said, that's not an airplane. That's not a helicopter. There's no noise.
 
 [00:35:22] Art Bell:  
 All right, sir. Well, I appreciate the report. It's not the same object, but maybe there is now an indication of a wider, sudden group of sightings that are going on. And you know, so I don't discount what he said. It obviously, you know, it's not the same object, obviously. First-time caller line, you're on the air. Hi.
@@ -1809,7 +1815,13 @@ No, I'm a victim. He tried to kill me.
 Oh, he really?
 
 [01:49:43] Caller 26 (Dave):  
-Yeah. Bill Bonin, he was-he killed 21 kids. Anyways, I wrote a book after the execution. Yes. And I gave it to a ghost author, and she never did anything with it.
+Yeah. Bill Bonin, he was-he killed 21 kids. Anyways, I wrote a book after the execution.
+
+[01:49:50] Art Bell:  
+Yes.
+
+[01:49:51] Caller 26 (Dave):  
+And I gave it to a ghost author, and she never did anything with it.
 
 [01:49:54] Art Bell:  
 Well, why would you give a book to a ghost author? A ghost, a ghost, a writer would would write a book for you.
@@ -2147,7 +2159,13 @@ No, I'm
 absolutely not.
 
 [01:57:37] Caller 28:  
-And I just wanted to know. I wanted to know that that wasn't my purpose, though. I was just. Yes. I wanted to ask you a question about. you one time said that you haven't read the Bible, and I was just wondering.
+And I just wanted to know. I wanted to know that that wasn't my purpose, though. I was just-
+
+[01:57:41] Art Bell:  
+I see.
+
+[01:57:41] Caller 28:  
+I wanted to ask you a question about- you one time said that you haven't read the Bible, and I was just wondering if there was any-
 
 [01:57:45] Art Bell:  
 No, I didn't. I never said that. I've read it several times. I see. I don't know where you're getting this stuff.
@@ -3467,7 +3485,13 @@ Got an idea for a new book? In case you're thinking of want to be writing after 
 I am not thinking of that. But go ahead.
 
 [02:57:05] Caller 47 (Jeff):  
-I've often wondered if there has ever been, of course, you know, being a military man, that there used to be a ship recognition manuals of all types of vessels during wartime. Sure. Has anyone ever compiled a nice coffee table book on a about a UFO recognition manual?
+I've often wondered if there has ever been, of course, you know, being a military man, that there used to be a ship recognition manuals of all types of vessels during wartime.
+
+[02:57:16] Art Bell:  
+Sure.
+
+[02:57:16] Caller 47 (Jeff):  
+Has anyone ever compiled a nice coffee table book on a about a UFO recognition manual?
 
 [02:57:23] Art Bell:  
 You mean kind of like a Jane's?

@@ -1648,7 +1648,13 @@ Well, that's what I'm responding to a smear fest.
 I understand. It happened. Everybody thinks that they're being smeared or misquoted or lied about or whatever. Everybody feels that way, and they've got their own version of the facts.
 
 [02:11:12] Caller 7:  
-And what is still being talked about over and over and over, and if you provide those facts online or you like you said you're a writer a publisher you could have done that.
+And what stinks is it's still being talked about-
+
+[02:11:13] Peter Robbins:  
+No, I- oh, anyway.
+
+[02:11:15] Caller 7:  
+over and over and over, and if you provide those facts online or you like you said you're a writer a publisher you could have done that.
 
 [02:11:22] Peter Robbins:  
 I came on to tell you that there will be a book out on this in about a week and a half.

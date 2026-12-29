@@ -830,10 +830,10 @@ Wow.
 NGC 4258. And if they spin that rapidly, they don't really collapse to a dot. That's the old picture. They collapse to a ring. And if this ring is rotating rapidly enough, centrifugal force will keep it from collapsing totally.
 
 [00:55:31] Art Bell:  
-So it's not quite zero,
+So it's not quite zero, actually.
 
 [00:55:33] Michio Kaku:  
-Actually. It's not zero. That's right. That's the important point. This was proven in 1963 by the mathematician Roy Kerr of New Zealand. It's not going to be division by zero exactly, which means you can fall through the center of the ring. And if you fall through the center of the ring, you might wind up on a parallel universe. This is the Einstein-Rosen bridge, the famous Einstein-Rosen bridge that gives you a wormhole connecting one part of the universe with another part of the universe. Now, of course, it would be very dangerous to go through a black hole.
+It's not zero. That's right. That's the important point. This was proven in 1963 by the mathematician Roy Kerr of New Zealand. It's not going to be division by zero exactly, which means you can fall through the center of the ring. And if you fall through the center of the ring, you might wind up on a parallel universe. This is the Einstein-Rosen bridge, the famous Einstein-Rosen bridge that gives you a wormhole connecting one part of the universe with another part of the universe. Now, of course, it would be very dangerous to go through a black hole.
 
 [00:56:04] Art Bell:  
 I was going to ask, could a human under any conditions you can now imagine survive that journey?
@@ -1125,7 +1125,19 @@ That's right. And even even without having sea level rise engulf Wall Street. Yo
 I hear you. There have been examples recently of monster storms. One, for example, actually no two, that hit France and knocked down a third of the trees in France.
 
 [01:17:53] Michio Kaku:  
-That's right. And the Palace of Versailles lost a few thousand trees. That's right. Notre Dame, which has been there for what 700 years, Yes, its spires. Some of its spires toppled over. You know, these things have been standing there for 700 years, and all of a sudden, these things are beginning to topple over because of monster storms. And the Earth heats up. Storms get more powerful. Yes, that's where the energy of hurricanes come from.
+That's right. And the Palace of Versailles lost a few thousand trees.
+
+[01:17:56] Art Bell:  
+That's right.
+
+[01:17:57] Michio Kaku:  
+And Notre Dame, which has been there for, what, 700 years?
+
+[01:18:00] Art Bell:  
+Yes.
+
+[01:18:00] Michio Kaku:  
+Its spires. Some of its spires toppled over. You know, these things have been standing there for 700 years, and all of a sudden, these things are beginning to topple over because of monster storms. And the Earth heats up. Storms get more powerful. Yes, that's where the energy of hurricanes come from.
 
 [01:18:14] Art Bell:  
 Thank you.
@@ -1420,7 +1432,13 @@ Oh, we have computer simulations of this. We have supercomputers now that can sh
 Really?
 
 [01:39:54] Michio Kaku:  
-And yeah, in the computer program, we have this tremendous burst of energy, and they coalesce into a larger super black hole. Wow! One black hole basically eats up the other black hole.
+And yeah, in the computer program, we have this tremendous burst of energy, and they coalesce into a larger super black hole.
+
+[01:40:03] Art Bell:  
+Wow!
+
+[01:40:03] Michio Kaku:  
+One black hole basically eats up the other black hole.
 
 [01:40:06] Art Bell:  
 Like two low-pressure systems joining.
@@ -1594,7 +1612,19 @@ That's right. And with the weather, again, we can probably tweak thunderstorms, 
 That's right.
 
 [01:51:26] Michio Kaku:  
-Determine wars on the basis of storms. You bet. But global warming is such a humongous thing, you know, heating up the entire planet. We're no longer talking about one thunderstorm in Normandy on D-Day. We're talking about the entire Earth, and that would require that we change our habits. That would require that we wean ourselves off gasoline, go to the electric car, develop fuel cells, and solar technology. And as you know, electric cars are gradually hitting the market now.
+You can determine wars on the basis of
+
+[01:51:27] Art Bell:  
+You betcha.
+
+[01:51:28] Michio Kaku:  
+Of storms, right?
+
+[01:51:29] Art Bell:  
+You bet.
+
+[01:51:30] Michio Kaku:  
+But global warming is such a humongous thing, you know, heating up the entire planet. We're no longer talking about one thunderstorm in Normandy on D-Day. We're talking about the entire Earth, and that would require that we change our habits. That would require that we wean ourselves off gasoline, go to the electric car, develop fuel cells, and solar technology. And as you know, electric cars are gradually hitting the market now.
 
 [01:51:58] Art Bell:  
 Ah, well, very gradually.

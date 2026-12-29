@@ -98,19 +98,13 @@ Right.
 SETI has gone through some evolution with government funding and then no government funding. What I'm wondering, Doctor, is if there is life out there and there are feeble signals coming from some place or another, how good are the odds that SETI, as it is presently configured, might find something.
 
 [00:17:45] Richard Berendzen:  
-Terribly hard to know. The first question is where to look, which means what candidate stars might you look at? Next, do those stars have planetary systems? And we're beginning to give pretty good answers to those questions. The next question is: Is radio the rational mode of communication? It certainly seems to be to us, because after all, it's part of the electromagnetic spectrum. It is light itself. It travels at the maximum possible speed of nature. It's easy to generate. It's easy to transmit. It's easy to receive. It is not blocked by most of the things out in the universe. It seems like a uniquely rational mode of transportation. On the other hand, maybe we are temporally chauvinistic. Maybe this reflects the fact that we live in this century. Maybe people 1,000 years from now would say, "Oh heavens, no one would use radio. What we use are gamma rays." But if for a moment we don't jump to that and we stick with radio because we know it works, we know that nature itself emits radio waves, 21-centimeter lines, for example, of hydrogen. Where then do we look, and how do we look? Next comes our biggest challenge of all, the tough one, and this is the one that is almost never mentioned in books or articles, and that is when to look. And by when I don't mean whether it's 10 o'clock tonight or 11:30 tomorrow morning. I mean should we look in 1996, or should we have looked in the year 1700, or in the year 3000? Because the universe is so old, so big, and the distances are so great. We have to realize the time spans become enormous. It could be that the Earth was bathed in loud, clear, unmistakable signals from intelligent beings, even on planets around a star that was just studied, that the one that you mentioned, back
+Terribly hard to know. The first question is where to look, which means what candidate stars might you look at? Next, do those stars have planetary systems? And we're beginning to give pretty good answers to those questions. The next question is: Is radio the rational mode of communication? It certainly seems to be to us, because after all, it's part of the electromagnetic spectrum. It is light itself. It travels at the maximum possible speed of nature. It's easy to generate. It's easy to transmit. It's easy to receive. It is not blocked by most of the things out in the universe. It seems like a uniquely rational mode of transportation. On the other hand, maybe we are temporally chauvinistic. Maybe this reflects the fact that we live in this century. Maybe people 1,000 years from now would say, "Oh heavens, no one would use radio. What we use are gamma rays." But if for a moment we don't jump to that and we stick with radio because we know it works, we know that nature itself emits radio waves, 21-centimeter lines, for example, of hydrogen. Where then do we look, and how do we look? Next comes our biggest challenge of all, the tough one, and this is the one that is almost never mentioned in books or articles, and that is when to look. And by when I don't mean whether it's 10 o'clock tonight or 11:30 tomorrow morning. I mean should we look in 1996, or should we have looked in the year 1700, or in the year 3000? Because the universe is so old, so big, and the distances are so great. We have to realize the time spans become enormous. It could be that the Earth was bathed in loud, clear, unmistakable signals from intelligent beings, even on planets around a star that was just studied, that the one that you mentioned-
 
 [00:19:31] Art Bell:  
-In the seventeen hundreds, say
+Back in the seventeen hundreds, say.
 
 [00:19:32] Richard Berendzen:  
-Exactly.
-
-[00:19:33] Art Bell:  
-And there was
-
-[00:19:34] Richard Berendzen:  
-Intelligence all over Earth, but they didn't have radio telescopes.
+Exactly. And there was intelligence all over Earth, but they didn't have radio telescopes.
 
 [00:19:39] Art Bell:  
 Obviously, most of the important work in this area then is going to go on with radio telescopes as opposed to the optical, even the Hubble. Oh
@@ -1360,10 +1354,10 @@ Right.
 Eighth Air Force was part of the Strategic Air Command. A nice clear chain here. Du Bose was the chief of staff to General Roger Ramey, head of the Eighth Air Force, under which was the 509. Now Du Bose, not only a West Point grad, 18,000 hours as a pilot.
 
 [02:08:40] Art Bell:  
-He
+Mm.
 
 [02:08:40] Stanton Friedman:  
-Set up the Air Force's search and rescue team. I spent time with him at his home before he died. When he tells you that he got a call from the acting head of the Strategic Air Command, telling him on July 8th, 1947, to cover up this story, to send some of that wreckage up here when it gets there with one of your Colonel Couriers, and never to talk about it again. That's an order. Do I need to put it in writing? And Debose says, No, sir.
+He set up the Air Force's search and rescue team. I spent time with him at his home before he died. When he tells you that he got a call from the acting head of the Strategic Air Command, telling him on July 8th, 1947, to cover up this story, to send some of that wreckage up here when it gets there with one of your Colonel Couriers, and never to talk about it again. That's an order. Do I need to put it in writing? And Debose says, No, sir.
 
 [02:09:14] Art Bell:  
 Well,

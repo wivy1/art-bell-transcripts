@@ -1454,7 +1454,13 @@ Hello. Okay. Does nobody's radio work?
 Oh my!
 
 [01:53:08] Art Bell:  
-Yikes! Boy, again, that's not a happy attitude at all. No, I don't like you. That it just bothers me. The whole thing of you know the tone. It's mostly the tone of these EVPs that's so concerning to me. Right. Have you ever had any luck in identifying the actual voices that you're hearing? I don't know if that would even be possible. I don't know if you could talk to people who had relatives who passed, or but have you actually ever identified the voice that you've heard?
+Yikes! Boy, again, that's not a happy attitude at all. No, I don't like you. That it just bothers me. The whole thing of you know the tone. It's mostly the tone of these EVPs that's so concerning to me.
+
+[01:53:31] Brendan Cook:  
+Right.
+
+[01:53:33] Art Bell:  
+Have you ever had any luck in identifying the actual voices that you're hearing? I don't know if that would even be possible. I don't know if you could talk to people who had relatives who passed, or but have you actually ever identified the voice that you've heard?
 
 [01:53:59] Brendan Cook:  
 No, the closest we get to that is recording names. There was a case where we recorded a name and actually found a headstone in the cemetery where we recorded that name with the corresponding name. That I think is probably the closest we've got to that.

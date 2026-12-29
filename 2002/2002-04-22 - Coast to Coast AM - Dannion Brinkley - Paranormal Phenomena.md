@@ -304,10 +304,10 @@ Called the paramedics. Paramedics. How long did it take them from the time they 
 When you add it all up, from the time I was struck by lightning,
 
 [00:19:15] Art Bell:  
-Which is
+Yeah.
 
 [00:19:15] Dannion Brinkley:  
-At seven o' five,
+Which is at seven o' five,
 
 [00:19:16] Art Bell:  
 Right,

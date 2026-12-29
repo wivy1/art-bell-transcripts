@@ -783,10 +783,16 @@ Let's go to I guess it would be east of the Rockies or west of the Rockies. I'm 
 Hello.
 
 [02:25:35] Art Bell:  
-Yes, sir. It is you. Yes.
+Yes, sir.
+
+[02:25:35] Caller 8:  
+Me?
+
+[02:25:36] Art Bell:  
+It is you. Yes.
 
 [02:25:37] Caller 8:  
-I'm sorry. Good morning, gentlemen. I guess I got two statements to make, and I'd like to sort of hear your comment on it. My first one: if every home, new home built today in America, was a self-sufficient home as far as generating its own power, and if they generate too much power, putting it back in the grid, I know you need transformers of that nature, but and it would be more of an expensive process on the house. I'd say $30,000 to $40,000 more for a home, but I feel that that technology then, if that was mandated, technology would grow enough that that technology could be adapted into homes that are presently built. That's my first comment.
+Okay, I'm sorry. Good morning, gentlemen. I guess I got two statements to make, and I'd like to sort of hear your comment on it. My first one: if every home, new home built today in America, was a self-sufficient home as far as generating its own power, and if they generate too much power, putting it back in the grid, I know you need transformers of that nature, but and it would be more of an expensive process on the house. I'd say $30,000 to $40,000 more for a home, but I feel that that technology then, if that was mandated, technology would grow enough that that technology could be adapted into homes that are presently built. That's my first comment.
 
 My second comment now, wasn't Congress established to voice the people's what? Well, not Congress was established to speak for the people, if I'm correct, right?
 

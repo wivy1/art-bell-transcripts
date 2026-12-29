@@ -1290,7 +1290,13 @@ Yeah, there's a whole lot of stuff about life that just flat isn't fair.
 Yeah, that's true.
 
 [01:09:05] Art Bell:  
-That's the way life is. I appreciate your call. Thank you. All right, take care. East of the Rockies, you are on the air. Hello.
+That's the way life is. I appreciate your call.
+
+[01:09:07] Caller 21:  
+I thank you.
+
+[01:09:08] Art Bell:  
+All right, take care. East of the Rockies, you are on the air. Hello.
 
 [01:09:11] Caller 22 (Jim):  
 Hi, Art.
@@ -2238,7 +2244,13 @@ On WOAI is who we're listening to in San Antonio.
 The monster at 1200 on the dial.
 
 [01:52:28] Caller 37 (Jim):  
-You bet. Right. Well, the God question.
+You bet.
+
+[01:52:29] Art Bell:  
+Right.
+
+[01:52:30] Caller 37 (Jim):  
+Well, the God question.
 
 [01:52:33] Art Bell:  
 Yeah.
@@ -2556,7 +2568,13 @@ Listening to WLS AM radio.
 Of course.
 
 [02:03:52] Caller 43:  
-Yes. And the one thing I would do, I wouldn't change anything, but I would add one thing. In each incarnation, we would have total recall of each previous incarnation.
+Yes. And the one thing I would do, I wouldn't change anything, but I would add one thing.
+
+[02:03:58] Art Bell:  
+Okay.
+
+[02:04:00] Caller 43:  
+In each incarnation, we would have total recall of each previous incarnation.
 
 [02:04:07] Art Bell:  
 Huh. And all the pride or the guilt that would go with it.

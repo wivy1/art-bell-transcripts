@@ -2837,10 +2837,10 @@ Yeah.
 Okay. Yeah. Oh no, I got that. Causes them pain. Now, now they got that if they're using. I mean, they got any idea of that? They got from scripture. Okay, from Christians.
 
 [02:41:00] Art Bell:  
-Okay.
+Okay. All right. All right. Well, I-listen.
 
 [02:41:01] Caller 34:  
-All right. All right. Well, hopefully, people listening will pick up on that. It's just Jesus Christ, God the Son.
+And so hopefully, hopefully people listening will pick up on that. It's just Jesus Christ, God the Son.
 
 [02:41:07] Art Bell:  
 I already got it.

@@ -1298,10 +1298,22 @@ But your oh, that's right. But yours is the wildest of them all.
 Well, you know what? But I'm not the only one. I'm just the only one that will talk about it. I got letters from the Bible Belt from women who said I can't thank you enough for coming forward.
 
 [01:35:21] Art Bell:  
-I know. I remember the last program. We had women crying on the air.
+I know. I remember on the last program-
+
+[01:35:22] Pamela Stonebrooke:  
+You made me feel so good.
+
+[01:35:23] Art Bell:  
+We had women crying on the air.
 
 [01:35:25] Pamela Stonebrooke:  
-I know. They say they're down there in the Bible Belt in a Christian community, and if they told their husband about their experience, they would be afraid that they would be divorced and exiled from the community.
+I know.
+
+[01:35:26] Art Bell:  
+Thank God you came forward.
+
+[01:35:27] Pamela Stonebrooke:  
+They say they're down there in the Bible Belt in a Christian community, and if they told their husband about their experience, they would be afraid that they would be divorced and exiled from the community.
 
 [01:35:39] Art Bell:  
 Of course.
@@ -2015,16 +2027,34 @@ So, so before you really speak up, sir, you would have to see him and then trans
 Well, well, I was in my mind, and then the image itself, I think is not important because I agree with. I don't think that's the point. That's I think most men are missing the point that they have this completely sexual, tactile, visual image.
 
 [01:57:06] Pamela Stonebrooke:  
-Thank you.
+Thank you. You give me hope.
 
 [01:57:07] Caller 4 (Bart):  
-And then they're really locked in a very very yeah, that's me. Dominant perspective of sex and relationship. I admit it. That that it's based on completely like physical pleasure. So in other words,
+And then they're really locked in a very, very male-
 
-[01:57:19] Art Bell:  
-You understand all of this. But see,
+[01:57:10] Art Bell:  
+Yeah, that's me.
+
+[01:57:11] Caller 4 (Bart):  
+-dominant perspective of sex and relationship.
+
+[01:57:12] Art Bell:  
+That's me. That's me. I admit it.
+
+[01:57:15] Caller 4 (Bart):  
+That it's based on completely like physical pleasure, and I don't think that's the point at all.
+
+[01:57:18] Art Bell:  
+So in other words, you understand all of this. But see,
 
 [01:57:22] Pamela Stonebrooke:  
-There are some evolved men out there that have actually done some work on themselves, and I'm thrilled.
+Well, see, there are some evolved men out there that have actually done some work on themselves, and I'm thrilled.
+
+[01:57:25] Art Bell:  
+Evolved.
+
+[01:57:25] Caller 4 (Bart):  
+Oh, thank you.
 
 [01:57:27] Caller 4 (Bart):  
 Well, and actually, another point I was going to say, I'm also very good close friends with a woman. Well, I okay, that that I won't move on that.
@@ -2252,10 +2282,10 @@ Well, you, I think you're underestimating man because if there are these shapesh
 Oh, I see. In other words, that these are actually military guys posing as reptilian creatures.
 
 [02:05:00] Pamela Stonebrooke:  
-Well, that's very possible. And like I say, I think it's all of the above. I think that.
+Well, that's very possible. And like I say, I think it's all of the above. I think that, you know, the military-
 
 [02:05:05] Art Bell:  
-I mean, maybe with some macho marine.
+I mean, maybe it was some macho, macho Marine.
 
 [02:05:08] Pamela Stonebrooke:  
 I think the military may have cloned individuals. I mean, I can only imagine the genetic experimentation that we are doing right now.

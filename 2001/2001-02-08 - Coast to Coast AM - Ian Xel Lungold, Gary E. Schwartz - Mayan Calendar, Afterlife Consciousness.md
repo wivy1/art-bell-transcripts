@@ -113,10 +113,16 @@ So somehow you're able to look at these faster and faster slots of time as we go
 Well, let's do a little bit of background first.
 
 [00:09:35] Art Bell:  
-Sure. Oh, sure.
+Sure, go ahead. Oh, sure, go ahead.
 
 [00:09:37] Ian Xel Lungold:  
-Because the future is predicated on what has already passed. We can predict the future in general by looking at the patterns of the past, this is actually what the Mayan civilization had going for it for its 5,000 years of existence, and now we're coming up on a time when we can once again view this information and apply it to our future as predictions. So let's take a look at the different cycles and what those cycles have produced.
+Because the future is predicated on what has already passed.
+
+[00:09:42] Art Bell:  
+Mm-hmm.
+
+[00:09:43] Ian Xel Lungold:  
+We can predict the future in general by looking at the patterns of the past, this is actually what the Mayan civilization had going for it for its 5,000 years of existence, and now we're coming up on a time when we can once again view this information and apply it to our future as predictions. So let's take a look at the different cycles and what those cycles have produced.
 
 [00:10:10] Art Bell:  
 Now you did this by correlating two calendars, right? The Mayan and the Gregorian.
@@ -902,7 +908,13 @@ All right, and I want to talk about that. Stay right there. We're at the bottom 
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:03:52] Art Bell:  
-You know, I always thought this song had some profound meaning, but I've been told by some who claim to know that it was nothing more than a breakfast. The author of this song was eating chicken and eggs, and he was just about to mix the chicken with the eggs. Mother and child reunion. Wonder how those guys can talk so quickly without feeding back. Doctor, welcome back. Hi. Hi. All right. Well, I think I certainly understand the concept of feedback, and as you have demonstrated it here. Where are we going with this in terms of?
+You know, I always thought this song had some profound meaning, but I've been told by some who claim to know that it was nothing more than a breakfast. The author of this song was eating chicken and eggs, and he was just about to mix the chicken with the eggs. Mother and child reunion. Wonder how those guys can talk so quickly without feeding back. Doctor, welcome back.
+
+[01:04:23] Gary E. Schwartz:  
+Hi.
+
+[01:04:24] Art Bell:  
+Hi. All right. Well, I think I certainly understand the concept of feedback, and as you have demonstrated it here. Where are we going with this in terms of?
 
 [01:04:33] Gary E. Schwartz:  
 Okay, this is how we can summarize it, and then we can have fun because once you've gone through the basic logic, it leads us to virtually every anomaly that's been reported in parapsychology and paraphysics, which is one of the most implications of the interesting implications of the theory.

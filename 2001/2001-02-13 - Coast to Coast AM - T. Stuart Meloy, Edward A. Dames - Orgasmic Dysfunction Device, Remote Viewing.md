@@ -2233,8 +2233,11 @@ No, I didn't say turn.
 [03:02:43] Caller 1:  
 Oh, I thought- Oh, okay.
 
+[03:02:44] Ed Dames:  
+Uh-uh. No.
+
 [03:02:45] Art Bell:  
-Uh huh. No, no, but you did say he that that Satan became aware of your presence.
+No, but you did say he that that Satan became aware of your presence.
 
 [03:02:52] Ed Dames:  
 Yes.
@@ -2567,10 +2570,16 @@ The state of mind where one is focused and able to sense the truth.
 Absolutely not.
 
 [03:20:13] Caller 5 (Yusuf):  
-Outside of
+Outside of rote memory?
 
-[03:20:14] Ed Dames:  
-No, memory has nothing to do with it. Right. It happens to be an innate ability that we all have, except it is not being fostered and inculcated. And this kit hones it. That's what I'm saying.
+[03:20:16] Ed Dames:  
+No, memory has nothing to do with it.
+
+[03:20:17] Caller 5 (Yusuf):  
+Right.
+
+[03:20:18] Ed Dames:  
+It happens to be an innate ability that we all have, except it is not being fostered and inculcated. And this kit hones it. That's what I'm saying.
 
 [03:20:30] Caller 5 (Yusuf):  
 Okay. And but you but you're saying you do not have the one and only method to be doing this.
@@ -2780,7 +2789,13 @@ I don't- the tapes, the tapes that I made with another company were very effecti
 Okay.
 
 [03:29:22] Ed Dames:  
-But after years of talking to people who had the tapes, I would say, well, where are you? How are you doing? Well, they're still sitting on my shelf, something like that. And that is why I developed Mindfire.
+But after years of talking to people who had the tapes, I would say, well, where are you? How are you doing? Well, they're still sitting on my shelf, something like that. And that
+
+[03:29:30] Caller 9 (Joe):  
+Okay.
+
+[03:29:31] Ed Dames:  
+is why I developed Mindfire.
 
 [03:29:33] Caller 9 (Joe):  
 But I don't have a computer, and I just wonder: is there any way we can get in touch with you by mail, and then you can call us back? Because some of us who are visually impaired don't have the money for these computers, and they're very expensive.

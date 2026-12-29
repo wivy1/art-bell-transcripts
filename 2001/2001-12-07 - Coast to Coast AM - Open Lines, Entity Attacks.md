@@ -484,7 +484,7 @@ Yes, I seen one entity.
 What did what?
 
 [00:34:20] Caller 5:  
-It was a human form at arms, legs, but it was how do I describe it? Was dark? It was black. Black. You couldn't see facial features. You couldn't see the color of his hair. You couldn't see the color of his skin. It was like a black void, but it had a human shape to it.
+It was a human form. Had arms, legs, but it was, it was, how do I describe it? It was dark. It was black. Black. You couldn't see facial features. You couldn't see the color of his hair. You couldn't see the color of his skin. It was like a black void, but it had a human shape to it.
 
 [00:34:41] Art Bell:  
 So it's like you were given some kind of shot.
@@ -1306,7 +1306,13 @@ And I was completely awake. I'd only been there for maybe 20 minutes,
 Yes.
 
 [01:10:50] Caller 12:  
-And from the corner of my room, inside of the vent that the heater comes from, I saw a black, like a black ball. Oh. And all of a sudden, over the next few seconds, this ball turned into a larger ball, and came through the vent.
+And from the corner of my room, inside of the vent that the heater comes from, I saw a black, like a black ball.
+
+[01:11:02] Art Bell:  
+Oh.
+
+[01:11:03] Caller 12:  
+And all of a sudden, over the next few seconds, this ball turned into a larger ball, and came through the vent.
 
 [01:11:11] Art Bell:  
 Yeah, yeah. You know, both open closet doors and vents which lead into cavernous areas connected to each other have got to be breeding grounds for crap like this. But anyway, so it came out the vent.
@@ -1492,7 +1498,19 @@ Well, no. You mean let it give in to it?
 Well, or not? Just not struggle. Perhaps somebody else might have imagined they couldn't struggle against something like this, and they would have just submitted.
 
 [01:19:41] Caller 14 (Richard):  
-I don't know. I know it was heavier than I am. I weigh 200. Oh. So by the way, can I mention one more thing?
+I don't know. I know it was heavier than I am. I weigh, I weigh 200.
+
+[01:19:46] Art Bell:  
+Oh, ho, ho, ho. So-
+
+[01:19:47] Caller 14 (Richard):  
+Oh, by the way,
+
+[01:19:48] Art Bell:  
+Yes?
+
+[01:19:48] Caller 14 (Richard):  
+Can I mention one more thing?
 
 [01:19:49] Art Bell:  
 Yes.
@@ -1789,10 +1807,10 @@ Yeah, it could have, it could have been about five years ago to help assist him 
 Well, I hope in the future any future crisis you have brings something a little brighter, you know, to light your way, my friend. Thank you so much for the call.
 
 [01:33:21] Caller 16 (Paul):  
-Oh,
+Oh, you're welcome, sir.
 
-[01:33:21] Art Bell:  
-You're welcome. You take care. Wow. You just you know you never know. I mean, when you open up these kinds of lines, you never know what you're going to get. And we're definitely getting our money's worth tonight. I had no idea that there really were so many. There are so many of you out there that have been attacked in such a violent way. It's astounding. Wildcard line, you're on the air. Hello.
+[01:33:22] Art Bell:  
+You take care. Wow. You just you know you never know. I mean, when you open up these kinds of lines, you never know what you're going to get. And we're definitely getting our money's worth tonight. I had no idea that there really were so many. There are so many of you out there that have been attacked in such a violent way. It's astounding. Wildcard line, you're on the air. Hello.
 
 [01:33:55] Caller 17:  
 Yes.
@@ -2710,7 +2728,13 @@ It was worth the call. Thank you.
 Okay, and oh, one other thing. He would never tell me what he saw. I don't know what he told the police. I guess he was trying to keep me from being overly frightened again. But from that point on, we always had lights on at night.
 
 [02:11:52] Art Bell:  
-I hear you. Thank you. Thank you. Thank you very much. Wow. Well, I have always felt that there is intrinsic safety value in covers. I know it really sounds stupid, right? But when you're a kid, you pull the covers over you, and I think you still do that, by the way, when you're an adult. And that's because I think we all sort of half believe that there is some intrinsic value in the covers being over you. On the other hand, that may be totally in error and nothing but a myth, and you could be made a bloody pulp, covers or not. Wildcard line, you're on the air. Hello.
+I hear you. Thank you.
+
+[02:11:53] Caller 24 (David):  
+Okay. Thank you.
+
+[02:11:54] Art Bell:  
+Thank you. Thank you very much. Wow. Well, I have always felt that there is intrinsic safety value in covers. I know it really sounds stupid, right? But when you're a kid, you pull the covers over you, and I think you still do that, by the way, when you're an adult. And that's because I think we all sort of half believe that there is some intrinsic value in the covers being over you. On the other hand, that may be totally in error and nothing but a myth, and you could be made a bloody pulp, covers or not. Wildcard line, you're on the air. Hello.
 
 [02:12:36] Caller 25:  
 Hello.
@@ -3280,7 +3304,19 @@ It wakes you up.
 Yeah, no doubt.
 
 [02:36:11] Caller 30 (Shelly):  
-So he this went on for about six months, and on and off he would appear, disappear, not hurt anybody though. So one night I'm home alone. I make myself a sandwich, leave the knife and the food on the stove, go take my bath. I'm watching a horror movie in the middle of the night. Of course. All the lights go off. Both front door and back door blow open.
+So he this went on for about six months, and on and off he would appear, disappear, not hurt anybody though. So one night I'm home alone. I make myself a sandwich, leave the knife and the food on the stove, go take my bath.
+
+[02:36:27] Art Bell:  
+Uh-huh.
+
+[02:36:27] Caller 30 (Shelly):  
+I'm watching a horror movie in the middle of the night.
+
+[02:36:30] Art Bell:  
+Of course.
+
+[02:36:30] Caller 30 (Shelly):  
+All the lights go off. Both front door and back door blow open.
 
 [02:36:34] Art Bell:  
 Blow open.

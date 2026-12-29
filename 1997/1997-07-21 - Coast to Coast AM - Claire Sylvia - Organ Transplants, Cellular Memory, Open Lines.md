@@ -2911,10 +2911,22 @@ Okay.
 In the meantime, everybody should get your book, A Change of Heart, available everywhere.
 
 [02:44:49] Claire Sylvia:  
-Uh huh. Oh, thank you. It's been a wonderful time talking with you these two hours.
+Uh huh.
+
+[02:44:50] Art Bell:  
+So, Claire, thank you.
+
+[02:44:52] Claire Sylvia:  
+Oh, thank you. It's been a wonderful time talking with you these two hours.
 
 [02:44:56] Art Bell:  
-I wanted to find out if everything that I had heard about you is true, and it obviously is. You are a remarkable story, Claire. Thank you.
+I wanted to find out if everything that I had heard about you is true, and it obviously is.
+
+[02:45:00] Claire Sylvia:  
+Uh-huh.
+
+[02:45:00] Art Bell:  
+You are a remarkable story, Claire. Thank you.
 
 [02:45:03] Claire Sylvia:  
 Thank you.

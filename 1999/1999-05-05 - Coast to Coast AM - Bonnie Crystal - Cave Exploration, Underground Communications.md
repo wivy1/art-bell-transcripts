@@ -1414,7 +1414,13 @@ So then, what I suggested is not impossible. We've not found all the caves. We'v
 We haven't found them all. In fact, the group that I cave with, we find an average of three or four caves a year.
 
 [01:46:11] Art Bell:  
-That have never before- brand new things that people have never seen.
+That have never before-
+
+[01:46:12] Bonnie Crystal:  
+Or new passages.
+
+[01:46:13] Art Bell:  
+Brand new things that people have never seen.
 
 [01:46:15] Bonnie Crystal:  
 Right, and there's a sort of an umbrella organization that a lot of the cavers are a member of, and that's you know the NSS, National Speleological Society, and it was formed for- to conserve these caves.

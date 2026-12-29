@@ -481,14 +481,14 @@ And touting as if that is some sort of gigantic achievement.
 [00:57:17] Art Bell:  
 Well, I guess we assume that that
 
-[00:57:19] Charles R. Smith:  
-Don't do that.
+[00:57:17] Charles R. Smith:  
+Meanwhile we're telling Taiwan, "Don't do that."
 
 [00:57:20] Art Bell:  
-Yeah, I guess we assume that if they declared independence, that would light the fuse. That would cause China to act.
+Yeah, I guess we assume that if they declared independence, that would light the fuse. That would cause China to act, yes?
 
 [00:57:26] Charles R. Smith:  
-Yes, possible. It would be a face thing. Keep in mind, the Straits of Taiwan are not necessarily an easy transit. As one submariner once said to me very recently, you know they may have a million man army, but how long can you tread water? The reality of the situation is is that a blockade with by the Chinese Navy would be a futile effort. There, the Navy that they have is minuscule. It would be devastating to their naval forces. Remember, China is the People's Liberation Army controls all of the military. It is known as the People's Liberation Army Navy. That's the exact acronym, the PLAN. The reality of the situation is they'd probably start flinging ballistic missiles. What would Americans do if innocent people are dying simply because somebody sitting on the other side of a very short sheet of water hurling missiles at them in, a la Scud style, except it much more accurate and much more deadly?
+Possible. It would be a face thing. Keep in mind, the Straits of Taiwan are not necessarily an easy transit. As one submariner once said to me very recently, you know they may have a million man army, but how long can you tread water? The reality of the situation is is that a blockade with by the Chinese Navy would be a futile effort. There, the Navy that they have is minuscule. It would be devastating to their naval forces. Remember, China is the People's Liberation Army controls all of the military. It is known as the People's Liberation Army Navy. That's the exact acronym, the PLAN. The reality of the situation is they'd probably start flinging ballistic missiles. What would Americans do if innocent people are dying simply because somebody sitting on the other side of a very short sheet of water hurling missiles at them in, a la Scud style, except it much more accurate and much more deadly?
 
 [00:58:43] Art Bell:  
 Do you think we would go to war with China over Taiwan?

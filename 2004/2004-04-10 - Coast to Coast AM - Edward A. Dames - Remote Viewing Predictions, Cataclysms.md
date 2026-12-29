@@ -1007,10 +1007,10 @@ Three months.
 Yeah, that would be my guess. Three months.
 
 [01:32:25] Art Bell:  
-That would also be a very
+That would also be a very-
 
-[01:32:26] Edward A. Dames:  
-Sharp, tight trajectory, and it's moving past.
+[01:32:25] Edward A. Dames:  
+It's got a real sharp, tight trajectory, and it's moving past.
 
 [01:32:29] Art Bell:  
 That's going to be a very interesting three months in human history, isn't it?

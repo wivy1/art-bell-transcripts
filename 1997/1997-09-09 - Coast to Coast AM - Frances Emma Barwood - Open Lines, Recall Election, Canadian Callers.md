@@ -1583,10 +1583,10 @@ I think everybody lives on their own island in Canada. It's what you call a mosa
 Of course.
 
 [01:51:24] Caller 21:  
-When you look, it's a bunch of little colors, and there's all these pockets of people, whether they're in Nova Scotia or in or out west, or. So he was just a
+When you look, it's a bunch of little colors, and there's all these pockets of people, whether they're in Nova Scotia or in or out west, or, or wherever.
 
-[01:51:38] Art Bell:  
-He was a pocket person.
+[01:51:37] Art Bell:  
+So he was just a- he was a pocket person.
 
 [01:51:40] Caller 21:  
 Yeah. Well, I've been listening to your and there's lots of news about this UFO stuff. I myself personally don't believe it myself. I don't believe it whatsoever. We've got enough problems on Earth.

@@ -2241,10 +2241,16 @@ Okay. I was at home with my husband, and we had kind of an argument. And it was 
 Yeah.
 
 [02:08:48] Caller 27 (Cindy):  
-That people could send money in and get their name inscribed in them. Cool. And they inlaid them into the walkway around the fountain.
+That people could send money in and get their name inscribed in them.
+
+[02:08:53] Art Bell:  
+Cool.
+
+[02:08:54] Caller 27 (Cindy):  
+And then they inlaid them into the walkway around the fountain.
 
 [02:08:58] Art Bell:  
-Kind of like the Hollywood Sidewalk deal, right?
+Kind of like the Hollywood Sidewalk deal, right? Except on bricks.
 
 [02:09:00] Caller 27 (Cindy):  
 Oh yeah, similar to that.

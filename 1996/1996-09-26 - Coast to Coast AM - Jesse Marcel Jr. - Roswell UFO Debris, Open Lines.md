@@ -671,10 +671,10 @@ Have you gone to any of them?
 Yeah, I go to an occasional one and just kind of just regurgitate what I've already done today. You know, just this evening, just kind of go over details, and I like to fold into my little talk or presentation the fact is that there's life elsewhere. I like to talk about the planetary systems that they're now describing and finding, and how the stuff of life is built is all over out there. So we're obviously not by ourselves.
 
 [00:37:39] Art Bell:  
-Every new thing we find, every new discovery, leads clearly in the direction of life. Mars, Europa, new planets. Yeah, and that's
+Every new thing we find, every new discovery, leads clearly in the direction of life. Mars, Europa, new, new planets.
 
-[00:37:49] Jesse Marcel Jr.:  
-That little Martian meteorite may drive the nail the final nail in the coffin of those who say there's no life elsewhere.
+[00:37:47] Jesse Marcel Jr.:  
+Yeah, and that's, uh, that little Martian meteorite may drive the, the nail, the final nail in the coffin of those who say there's no life elsewhere.
 
 [00:37:55] Art Bell:  
 Were you surprised the other day when you heard the Clinton administration has scratched plans for a manned trip to Mars? They're talking now about sending robots.
@@ -1141,10 +1141,10 @@ Yes, sir, in Denver.
 Yeah, and I was wondering. I've been reading this book lately. It's called the Illuminatus Trilogy. And I was wondering if you had knew anything about the Illuminatus.
 
 [01:12:09] Art Bell:  
-Not allowed to say anything about
+Not allowed to say anything about it.
 
 [01:12:11] Caller 6 (Rick):  
-It. You're not allowed.
+You're not allowed?
 
 [01:12:11] Art Bell:  
 No, as a 99th degree Mason, they won't let me talk about the Illuminati.
@@ -1486,13 +1486,13 @@ I didn't know. They had something about a man, some other show, and I guess it c
 That's where he described the beings that he watched. He watched cut up on the table.
 
 [01:24:00] Caller 11:  
-You
+Oh, okay.
 
 [01:24:00] Art Bell:  
-Miss all that. All right,
+So you missed all that.
 
 [01:24:01] Caller 11:  
-So we didn't really miss nothing important in the first.
+All right, so we didn't really miss nothing important in the first.
 
 [01:24:07] Art Bell:  
 No, no, you really didn't.
@@ -3111,13 +3111,13 @@ As soon as we leave,
 As soon as we leave, it's an all-out massacre. You know,
 
 [02:35:59] Art Bell:  
-Or
+Yep.
 
 [02:36:00] Caller 30 (Russell):  
-Just
+Or just-
 
 [02:36:00] Art Bell:  
-I know, and probably President Clinton is going to get a Nobel Peace Prize for what he has done. And my question at this point would be, when all hell breaks loose, can they take it back?
+I know, and, uh, and probably President Clinton is going to get a Nobel Peace Prize for what he has done. And my question at this point would be, when all hell breaks loose, can they take it back?
 
 [02:36:13] Caller 30 (Russell):  
 Yeah, exactly. And same, let's look at Haiti and Northern Ireland. I mean, this is all. It's this Clinton is just an amazing thing. It's just imagery, you know. It's all. It seems like that's all this guy's interested in is delaying the inevitable

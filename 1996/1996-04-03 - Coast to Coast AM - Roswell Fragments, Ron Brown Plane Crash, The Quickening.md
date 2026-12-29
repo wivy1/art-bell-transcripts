@@ -110,7 +110,13 @@ All right, sir. Thank you very much. There is a vote for going ahead and doing s
 "Dear Art, I have several points to discuss. The police in Riverside, obviously, in my opinion, police brutality. Police have no business doing this to anyone. However, the illegal aliens put themselves in a bad situation by breaking the law. Latin Americans are trying to make this a race anti-immigrant issue. That's what I say. This is the equivalent of vultures picking over a dead corpse. These groups don't care about these individuals. They're only looking for an excuse to raise their lame banners and fly them." Well, I absolutely agree with you, and they can try to turn it into anything they want to, but it was a serious breach of the law, probably involving several felonies. It's not a race issue; it's a law issue. First-time caller line, you're on the air. Hi.
 
 [00:12:17] Caller 3:  
-Well, hi, Art. Hi. I'm calling from Elko.
+Well, hi, Art.
+
+[00:12:18] Art Bell:  
+Hi.
+
+[00:12:19] Caller 3:  
+I'm calling from Elko.
 
 [00:12:20] Art Bell:  
 Elko, Nevada. Yes, sir.
@@ -1192,7 +1198,13 @@ Yes, that's me.
 Let me turn my radio down.
 
 [01:32:58] Art Bell:  
-Off, actually. All the way off. Yes.
+Off, actually.
+
+[01:32:59] Caller 19 (Charles):  
+Off.
+
+[01:32:59] Art Bell:  
+All the way off. Yes.
 
 [01:33:01] Caller 19 (Charles):  
 Hi, this is Charles calling from Omaha, KFAB.
@@ -1824,7 +1836,13 @@ Well, you know, first off, I just caught some of the comments you were saying ab
 Sure,
 
 [02:11:50] Caller 23 (Mike):  
-I understand it completely. I could not do this job. You know, as a musician, I sell guitars during the day. It's the only job I could find myself doing. I couldn't dig ditches all day because I'd probably just fall into it, and that'd be it, you know. But beyond all that, you know, I just wanted to register one little thing about the two cops down here that did what they did and all that. Yes. They did go way too far. A lot of people are really uptight about down here about all that, and it's I think that you know like you were saying before, at some point, let's wait until the whole thing weighs in and see what the whole thing's about before anybody goes pointing fingers at those you know the two policemen, and it's you know it's just it's a very, very touchy subject here. I don't know. It's like, but everyone's like taken to an extreme now. It's like,
+I understand it completely. I could not do this job. You know, as a musician, I sell guitars during the day. It's the only job I could find myself doing. I couldn't dig ditches all day because I'd probably just fall into it, and that'd be it, you know. But beyond all that, you know, I just wanted to register one little thing about the two cops down here that did what they did and all that.
+
+[02:12:17] Art Bell:  
+Yes.
+
+[02:12:18] Caller 23 (Mike):  
+They did go way too far. A lot of people are really uptight about down here about all that, and it's I think that you know like you were saying before, at some point, let's wait until the whole thing weighs in and see what the whole thing's about before anybody goes pointing fingers at those you know the two policemen, and it's you know it's just it's a very, very touchy subject here. I don't know. It's like, but everyone's like taken to an extreme now. It's like,
 
 [02:12:50] Art Bell:  
 Well, it's a lot of things, but I don't think it's racial.

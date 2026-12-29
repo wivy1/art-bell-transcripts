@@ -935,7 +935,7 @@ So the overall point is that democracy has got a pretty good foothold in the wor
 Oh yes, we're still scanning people for microchip implants, and we are still finding some. Although I tend to think at this point that there's been a change in direction on the black ops development relating to microchips, if they're implanted on a mind control or tracking basis, because we're seeing less of them than we did a few years ago. And I tend to think that what's happening is that these kind of control elements are now being more easily handled by directed energy coming off cell systems and aircraft and satellites.
 
 [01:43:30] Art Bell:  
-Really? Well, I don't know where to start here. Do you really think that we can actually control somebody's mind with an implanted chip?
+Really? Really? Well, I don't know where to start here. Do you really think that we can actually control somebody's mind with an implanted chip?
 
 [01:43:38] Roger Tolces:  
 Well, I think that there's a lot of research. If you look at the electronic harassment section of my website at `bugsweeps.com`,

@@ -497,10 +497,10 @@ Exactly, and I mean there are a few cases where we do get things responding to u
 Do you find that ghost voices have emotion the way humans do? In other words, do you hear at times sadness, joy? Do you ever hear joy? That'd be a good one. Do you hear? I have anger.
 
 [00:38:09] Brendan Cook:  
-You know, all the voices we get are so so different. I mean. They do. Each one has its own separate personality, and I think they maintain that same personality that they had in life because that's technically what a ghost is, is the essence of somebody who's lived and died, and they're going to keep that same personality and mentality that they had in life.
+You know, all the voices we get are so so different. I mean. They do. Each one has its own separate personality, and I think they maintain that same personality that they had in life because that's technically what a ghost is, is the essence of somebody who's lived and died, and they're going to keep that same personality and mentality that they had in life. So if they were-
 
 [00:38:33] Art Bell:  
-Yes, but- yes, but that implies a consciousness.
+Yes, but that- yes, but that implies a consciousness.
 
 [00:38:35] Brendan Cook:  
 Exactly.
@@ -586,11 +586,11 @@ Uh huh.
 [00:42:13] Art Bell:  
 All right, let's see if we can.
 
-[00:42:16] Unknown Speaker 2 (recording):  
-No. No.
+[00:42:14] Unknown Speaker 2 (recording):  
+No. No. No.
 
 [00:42:21] Art Bell:  
-No. Boy, I don't know if I can hear that or not. How do you make it "It shouldn't be that old"?
+Boy, I don't know if I can hear that or not. How do you make it "It shouldn't be that old"?
 
 [00:42:26] Brendan Cook:  
 You know, it's really almost a matter of listening to the syllables.

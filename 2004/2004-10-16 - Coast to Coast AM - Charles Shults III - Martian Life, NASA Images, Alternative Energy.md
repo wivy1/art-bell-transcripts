@@ -1255,10 +1255,10 @@ Yes. Because remember, your collector area weighs almost nothing. It's very, ver
 Well, let me ask you a question. Suppose somebody like Burt Rutan, or somebody who was able to get to space, and we know Burt can do that now, took on launching a scale down version of what we're talking about right now, or they had that on paper to endeavor to do that. That's a lot. And what do you think our government? How would how do you think they would react if that was the proposal?
 
 [02:03:28] Charles Shults III:  
-Well, that would depend completely on whether they felt that this new source of transportation and energy would be a positive or negative thing for their means of operating.
+Well, that would depend completely on whether they felt that this new source of transportation and energy would be a positive or negative thing for their means of operating. I would-
 
-[02:03:40] Art Bell:  
-I would. Their means of operating?
+[02:03:42] Art Bell:  
+Their means of operating?
 
 [02:03:42] Charles Shults III:  
 You see where I'm going?
@@ -1477,13 +1477,13 @@ Huh?
 And there's a huge amount of power available there, and in areas where we have destructive waves hitting the shore, it would actually be an easy way to deflect some of that power and use it.
 
 [02:19:32] Art Bell:  
-That's remarkable. There's so much apparent power, and a capability around us, and I just marvel that we're not really exploring it. We're just not. West of the Rockies. You're on the air with Sir Charles. Hi.
+That's remarkable. There's so much apparent power, and a capability around us, and I just marvel that we're not really exploring it. We're just not. East of the Rockies. You're on the air with Sir Charles. Hi.
 
 [02:19:49] Caller 11:  
 How you doing this evening?
 
 [02:19:51] Art Bell:  
-Evening. Just fine, sir. What's up?
+Just fine, sir. What's up?
 
 [02:19:53] Caller 11:  
 I would really like him to give me an answer on the direction Tesla took, if he could. I love his space program, but the direction Tesla took with the tower, and your antenna in the backyard, it collects energy somehow, naturally in our atmosphere.

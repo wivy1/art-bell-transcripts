@@ -1134,10 +1134,10 @@ Absolutely, and it depends upon our rapid response, our decisive response agains
 Right away. All right. While we're sending incredible amounts of force overseas right now, stationing them around Afghanistan, no doubt as best we can, got the planes, you know, all the best we have, and we're calling up the reserves and we're getting this massive, massive force ready for something. And the American people are probably going to expect something rather spectacular. Is that going to be in the picture? Are we going to turn those camps to dust?
 
 [01:42:48] David Hagberg:  
-Well, it's not going to be quite as easy as I always want to be able to give you these real neat, tidy answers like I have in my books. First of all, the Brits, the British government, fought in Afghanistan from about 1820 to maybe 1920, somewhere in that era, and there were massacres and stuff, and they left with the tail between their legs. The Russians, these are tough, battle-hardened soldiers who had no mercy. These guys were tough. They went in for 10 years and a modern army and got chewed up by a little ragtag band. Yeah, lost about
+Well, it's not going to be quite as easy as I always want to be able to give you these real neat, tidy answers like I have in my books. First of all, the Brits, the British government, fought in Afghanistan from about 1820 to maybe 1920, somewhere in that era, and there were massacres and stuff, and they left with the tail between their legs. The Russians, these are tough, battle-hardened soldiers who had no mercy. These guys were tough. They went in for 10 years and a modern army and got chewed up by a little ragtag band. If we go-
 
 [01:43:24] Art Bell:  
-A hundred thousand, I guess.
+Yeah, lost about a hundred thousand, I guess.
 
 [01:43:25] David Hagberg:  
 Yes, if we go into a ground war in Afghanistan, we will get chewed up. One Afghani farmer, when they had that air raid, the Northern Alliance popped a couple of bombs into the airport at Kabul. He looked, and somebody said, "Well, is the Americans attacking?" And he said, "Well, it won't make any difference. We have nothing to lose. We have nothing. So if they bomb, and one of the somebody in Defense Department says we're going to bomb Afghanistan up to the Stone Age,

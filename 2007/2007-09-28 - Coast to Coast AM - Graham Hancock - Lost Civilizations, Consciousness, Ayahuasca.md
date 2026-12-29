@@ -147,8 +147,11 @@ I said he.
 [00:27:24] Art Bell:  
 Second time you said he.
 
+[00:27:25] Caller 3 (J.C.):  
+I would never say a she.
+
 [00:27:27] Art Bell:  
-We've got to.
+We've got that taped.
 
 [00:27:27] Caller 3 (J.C.):  
 When he's a he, we all know that the Lord is a he.
@@ -790,10 +793,10 @@ Well, surely you can understand, as I can, Graham, that there are certain substa
 Yeah, but you see, the problem is that the legislation actually doesn't work. If we wish to prevent people from taking harmful substances, then making those substances criminal and illegal and ruining people's lives and putting them in prison for up to 30 years for taking them-that's not the way to go. Look, we have a very clear example of this, which is the issue of smoking tobacco. Smoking tobacco is not illegal in our societies, but there has been a very effective and efficient information campaign which has persuaded adults that it is not in their interest to smoke tobacco, and as a result, we can look at the statistics over the last 25 years. There's been a vast reduction in the smoking of tobacco. This has happened without any criminal sanctions whatsoever. On the other hand, if you take substances like heroin and cocaine, against which there are massive punitive criminal sanctions, do we see a reduction in the use of those substances in our society? No, we don't.
 
 [02:12:23] Art Bell:  
-What about alcohol? Why do you?
+What about alcohol? Why do you think-
 
 [02:12:25] Graham Hancock:  
-Let me finish on that. We don't see any reduction, and this suggests to me that our governments, as in so many other areas, are not being honest with us. They are lying to us about the reasons why all of these substances are illegal. It is really about control of the state over individuals that's going on here. A precedent is being set where the state, we ourselves, acquiesce and stand back and allow the state to intervene in this most intimate area of our lives-what we choose to do as adults. And once we allow that, then we are prepared to allow the state all other kinds of transgression of our liberties as well.
+Well, let me just finish on that. We don't see any reduction, and this suggests to me that our governments, as in so many other areas, are not being honest with us. They are lying to us about the reasons why all of these substances are illegal. It is really about control of the state over individuals that's going on here. A precedent is being set where the state, we ourselves, acquiesce and stand back and allow the state to intervene in this most intimate area of our lives-what we choose to do as adults. And once we allow that, then we are prepared to allow the state all other kinds of transgression of our liberties as well.
 
 [02:13:07] Art Bell:  
 Alcohol.

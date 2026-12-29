@@ -867,7 +867,13 @@ Well, on the rim of the crater, we can look at the brightness of the rim in vari
 Right,
 
 [00:50:53] Richard C. Hoagland:  
-And you have the clock at let's say midnight with the hands directly up. Right. Three o'clock would be with the hands at right angles. Six o'clock would be the hands opposite, and so on and so forth. Think of a clock face. All right.
+And you have the clock at let's say midnight with the hands directly up.
+
+[00:50:58] Art Bell:  
+Right.
+
+[00:50:58] Richard C. Hoagland:  
+Three o'clock would be with the hands at right angles. Six o'clock would be the hands opposite, and so on and so forth. Think of a clock face. All right.
 
 [00:51:04] Art Bell:  
 Okay.
@@ -1795,7 +1801,13 @@ And you, you know, the shock waves go out, and then you can listen to the reflec
 You can literally map with it.
 
 [01:34:41] Richard C. Hoagland:  
-You can map the underground formation. Yeah. So the same technique was applied to the moon, except the astronauts did not bring dynamite. Although, in fact, they did bring some shaped charges that they set off by remote control after Apollo 17, when the astronauts were safely en route home.
+You can map the underground formation.
+
+[01:34:42] Art Bell:  
+Yeah.
+
+[01:34:43] Richard C. Hoagland:  
+So the same technique was applied to the moon, except the astronauts did not bring dynamite. Although, in fact, they did bring some shaped charges that they set off by remote control after Apollo 17, when the astronauts were safely en route home.
 
 What they did was they would direct the third stages, the S-IVB stage, the upper stage of the Apollo stack, as it was called. As remember, you leave the Earth at 25,000 miles per hour.
 
@@ -3550,7 +3562,13 @@ Oh yes.
 And we have not been able to say anything because I have had to build the airtight case. There are no loopholes.
 
 [02:53:13] Art Bell:  
-Well, I certainly, I absolutely agree, Richard. That if you had come out and you weren't ready, it would have been disastrous, even to a future look into this. Yep. And so,
+Well, I certainly, I absolutely agree, Richard. That if you had come out and you weren't ready, it would have been disastrous, even to a future look into this.
+
+[02:53:23] Richard C. Hoagland:  
+Yep.
+
+[02:53:23] Art Bell:  
+And so,
 
 [02:53:23] Richard C. Hoagland:  
 Well, see, this, by the way, is why all those kooky idiotic books by Cooper and others about the insanity going on the moon have all been disinformation. We have been subjected to a absolutely brilliant disinformation campaign from the day that Armstrong stepped foot on the moon, which basically had the effect of marginalizing and segregating various parts of the population. There's a whole cadre of books that basically the bottom line is we never went there. It was all done in a hangar in Phoenix.
@@ -4343,7 +4361,13 @@ I'm Robert, and I'm in Everett.
 Okay, Robert, go ahead.
 
 [03:19:01] Caller 18 (Robert):  
-Okay, Richard, I'm in Laura Lee country. I know. Guess what?
+Okay, Richard, I'm in Laura Lee country.
+
+[03:19:04] Richard C. Hoagland:  
+I know.
+
+[03:19:05] Caller 18 (Robert):  
+Guess what?
 
 [03:19:06] Richard C. Hoagland:  
 What?

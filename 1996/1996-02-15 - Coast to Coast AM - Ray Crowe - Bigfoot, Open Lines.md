@@ -372,13 +372,25 @@ I can imagine.
 But the point is, is if you look at it real close, it almost seems like it's baggy in the legs. The feet are white. Our impression is that it's wearing tennis shoes. No, we don't think too much of that film. It might very well be real, but I don't think so. As a matter of fact, to tell the truth, the news media isn't really very discriminating. They're pretty sensationalistic, actually. So, if something is reported on the newspaper or the TV or something like that to your listeners, you know, I'd take very seriously the possibility of being
 
 [00:35:54] Art Bell:  
-Hoaxed. All right, let me extend that now. There is a fellow named Cliff Crook. Yes.
+Hoaxed. All right, let me extend that now. There is a fellow named Cliff Crook.
 
-[00:36:00] Ray Crowe:  
-Huh. There's another one. The shadows go all different ways.
+[00:35:59] Ray Crowe:  
+Yes, uh-huh. There's another one. The shadows go all different ways.
 
 [00:36:04] Art Bell:  
-Well, let me set it up for the viewer. I've got a photograph. All right. It is Cliff Crook's photograph. I guess he says he bought it from somebody.
+Well, let me set it up for the people.
+
+[00:36:05] Ray Crowe:  
+Okay, go ahead.
+
+[00:36:06] Art Bell:  
+I've got a photograph.
+
+[00:36:07] Ray Crowe:  
+All right.
+
+[00:36:07] Art Bell:  
+It is Cliff Crook's photograph. I guess he says he bought it from somebody.
 
 [00:36:13] Ray Crowe:  
 Yes.

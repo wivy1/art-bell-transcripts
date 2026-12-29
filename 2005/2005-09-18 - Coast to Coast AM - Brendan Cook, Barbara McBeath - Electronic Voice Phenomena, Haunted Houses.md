@@ -557,7 +557,7 @@ They were terrified. All right. Well, I can hear a lot of Christians going, "Yep
 And it was surprising to me that they really didn't realize what they were involved in.
 
 [01:01:26] Art Bell:  
-All right. Let's see if we can discern what they were involved in. The first ones is one.
+All right. Let's see if we can discern what they were involved in. The first ones, is what?
 
 [01:01:31] Barbara McBeath:  
 Yeah, you're going to hear the lady of the house speak, and she's saying, "This is what she's saying." And whenever it is down there, she's talking about the basement, and whatever it is down there is not happy with me. He doesn't like me at all. He hurt me twice last night and once this morning. And then I say, "And what's taken place?" And then she says, "I've got that there." You will hear Roger say, "I see that," and I say, "And this occurred from last night."

@@ -3016,10 +3016,22 @@ All right, in a general sense, then let's try and answer that question for peopl
 It's well, in his case, I'll answer that in a minute. But in your case, the sad thing about it, and it can be from any number of things, whether we believe it or not. It can be a past life thing. It can be a thing from this life. It's always a reward of self. But your case is quite unique because you see, I can't believe in this day and age that somebody hasn't picked up that yours is a real organic problem. Yours is a low blood sugar problem, and why you go to liquor and why nobody has been able to pinpoint it is because what you're trying to do is stabilize yourself. So I bet without you even answering me, when you drink, it's not so much just for the pleasure of drinking. It's when you feel like you're normal.
 
 [04:06:38] Art Bell:  
-So that's the case in some cases, but in other cases, it's simply
+All right, so
+
+[04:06:39] Sylvia Browne:  
+Yeah.
+
+[04:06:39] Art Bell:  
+That's the case in some cases, but in other cases, it's
+
+[04:06:45] Sylvia Browne:  
+It's just simply
+
+[04:06:45] Art Bell:  
+Psychological, not physio-
 
 [04:06:46] Sylvia Browne:  
-An addiction because it's a reward of self because of some kind of rejection or any number of things that it could have happened prior to this.
+No, it's just simply an addiction because it's a reward of self because of some kind of rejection or any number of things that it could have happened prior to this.
 
 [04:06:54] Art Bell:  
 One could suggest that it's not exactly a simple little world that we live in right now, and

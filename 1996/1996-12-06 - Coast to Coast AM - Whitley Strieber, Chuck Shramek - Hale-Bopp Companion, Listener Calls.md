@@ -859,13 +859,22 @@ Hello.
 Yes, I've got a question for Whitley.
 
 [00:51:10] Art Bell:  
-All right. Yeah.
+All right.
+
+[00:51:10] Whitley Strieber:  
+Yeah.
 
 [00:51:10] Caller 9:  
 Whitley, first of all, my first question is: Are you familiar with Arthur C. Clarke's novel, like the series about Rama?
 
 [00:51:19] Whitley Strieber:  
-Yeah, I think I may have read one of the books. Okay, well, first of all, Arthur
+Yeah, I think I may have read one of the books.
+
+[00:51:23] Caller 9:  
+Okay, well, first of all, Arthur -
+
+[00:51:23] Whitley Strieber:  
+Rendezvous with Rama.
 
 [00:51:24] Caller 9:  
 Arthur's first book was like I think in like the late '60s, and then he collaborated with Gentry Lee, and I think they're on their fourth book right now. And the whole significance of it was like a visitor, kind of like an emissary, that like a huge cylindrical object that came through like in a cometary path that came around the Earth. It was set in the future, and it kept visiting over and over again like a comet.
@@ -1042,7 +1051,13 @@ But you know, we're living in very different times right now, so I don't think a
 History is replete with scientific jumps with discoveries. Yeah, that have been made indeed, but it's also replete with crucifixions.
 
 [01:06:28] Whitley Strieber:  
-Yes. Yeah. You're right. That's correct. It's a very mixed bag, and it appears that the communities is right now a lot of different areas of the scientific community are up against data that fundamentally challenge their paradigms as Einstein's data, to a degree, did challenge some very fundamental paradigms at that time, but not as completely as some of this some of the natural observations that appear to be being made now. So it's a slightly different picture right now than it was then.
+Yes.
+
+[01:06:29] Caller 12:  
+Yeah.
+
+[01:06:29] Whitley Strieber:  
+You're right. That's correct. It's a very mixed bag, and it appears that the communities is right now a lot of different areas of the scientific community are up against data that fundamentally challenge their paradigms as Einstein's data, to a degree, did challenge some very fundamental paradigms at that time, but not as completely as some of this some of the natural observations that appear to be being made now. So it's a slightly different picture right now than it was then.
 
 [01:07:04] Caller 12:  
 All right, caller. I I am. I also I think like this information is like very important for just like you know the regular people out there to at least be exposed to. Pretty much, I mean, we should know what's going on. I really hate to hear all these things about scientists like kind of keeping it down low and you know you're not. Well, it's not ready to be released to the public.

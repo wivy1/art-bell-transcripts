@@ -2433,9 +2433,9 @@ Right.
 If he's not going to allow the physical evidence to be released and examined, doesn't matter, does it?
 
 [03:24:11] Caller 28 (John):  
-Well, it's just that if if you maybe had an astronomer on, I'm sure even Richard could.
+Well, it's just that if if you maybe had an astronomer on, I'm sure even Richard could- Hoagland-
 
-[03:24:16] Art Bell:  
+[03:24:17] Art Bell:  
 I don't need an astronomer on, sir, to know that most modern telescopes use CCD imaging.
 
 [03:24:22] Caller 28 (John):  
