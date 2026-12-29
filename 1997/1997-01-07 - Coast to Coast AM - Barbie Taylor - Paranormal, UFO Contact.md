@@ -2156,7 +2156,10 @@ Well, I would like to have begun with the Moon. Where's where the hell's the Moo
 Well, it's a new Moon, so it's out of sight. It's actually ideal for the telescope because when the Moon's out, you really can't take advantage of everything else that's up there.
 
 [02:31:05] Art Bell:  
-Well, I'm told, and even with binoculars, I've noticed a sliver or a quarter Moon is just about perfect. You know when it's an exaggeration of features that way, so it looks a little bit nicer than trying to look at it head on.
+Well, I'm told, and even with binoculars, I've noticed a sliver or a quarter Moon is just about perfect. You know when it's an-
+
+[02:31:15] Caller 26:  
+Exaggeration of features that way, so it looks a little bit nicer than trying to look at it head on.
 
 [02:31:18] Art Bell:  
 Yeah.

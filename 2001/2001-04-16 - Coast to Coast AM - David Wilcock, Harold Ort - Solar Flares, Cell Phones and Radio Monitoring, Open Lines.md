@@ -2582,7 +2582,13 @@ I'm with you on that.
 I was lucky. I got to take a ride to Paris in the Concorde, and go twice the speed of sound. Can you imagine getting up high enough so that you're virtually on the edge of space, and that's where that thing's going. And the speeds, 5,000 miles an hour. Can you imagine that?
 
 [02:34:38] Caller 6:  
-No, I can't. I'd love to experience it, though. But do you have any idea when they're anticipating this actually being commercially viable, or the first experiment? First flight with a human being on board.
+No, I can't. I'd love to experience it, though. But do you have any idea when they're anticipating this actually being-
+
+[02:34:46] Art Bell:  
+Commercially viable, or the first experiment?
+
+[02:34:49] Caller 6:  
+First flight with a human being on board.
 
 [02:34:51] Art Bell:  
 Oh, I think very soon. I think that's what it's going to be. There's going to be a test pilot on board. Now, I think the more important question is when will it be commercially available?

@@ -2685,7 +2685,10 @@ Well, that is not what I would call affection and love.
 I agree. I was kind of disappointed when I read that today.
 
 [02:16:08] Art Bell:  
-Hey, if you're an animal, what kind of animal would you be and why?
+Hey, if you're an animal,
+
+[02:16:09] Caller 17 (Kate):  
+What kind of animal would you be and why?
 
 [02:16:12] Art Bell:  
 If I was an animal,
