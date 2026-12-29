@@ -2341,7 +2341,13 @@ All right. Well, I appreciate the prediction. It is recorded as number 41.
 Sounds good.
 
 [02:00:43] Art Bell:  
-Take care. Right. Sorry about that. First-time caller line. You're on the air. Hello. Hello.
+Take care. Right. Sorry about that. First-time caller line. You're on the air.
+
+[02:00:48] Caller 44 (Nick):  
+Hello?
+
+[02:00:49] Art Bell:  
+Hello.
 
 [02:00:50] Caller 44 (Nick):  
 Yes. Calling for Art Bell.

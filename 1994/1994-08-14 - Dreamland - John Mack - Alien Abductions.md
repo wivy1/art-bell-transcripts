@@ -663,14 +663,11 @@ Seattle, yes, ma'am.
 [01:00:47] Caller 11:  
 Hi, Art. Hi, Doctor Mack.
 
-[01:00:49] Unknown Speaker 1:  
+[01:00:49] John Mack:  
 Hi.
 
-[01:00:49] Unknown Speaker 2:  
-Hi.
-
-[01:00:50] Caller 11:  
-Hey, this whole thing is totally weird, right? But I was just wondering. I want to ask Doctor Mack, what is, if you can pinpoint, the single most weird thing that stands out in your mind about this whole abduction phenomenon?
+[01:00:49] Caller 11:  
+Hi. Hey, this whole thing is totally weird, right? But I was just wondering. I want to ask Doctor Mack, what is, if you can pinpoint, the single most weird thing that stands out in your mind about this whole abduction phenomenon?
 
 [01:01:07] Art Bell:  
 All right. The single most weird. The weirdest, the weirdest aspect or strangest aspect of it, I suppose. It seems the whole thing is strange, but is there anything that stands out?

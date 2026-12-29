@@ -194,13 +194,13 @@ Yeah, well, we did.
 And you're telling me it's only a bunch of numbers, huh?
 
 [00:20:35] Seth Shostak:  
-I don't want to disillusion you. You know, you're too young for me to disillusion you, but you know, it was a movie.
+I don't want to disillusion you. You know, Art, you're too young for me to disillusion you, but you know, it was a movie.
 
 [00:20:42] Art Bell:  
 Not young.
 
-[00:20:44] Seth Shostak:  
-No, no, no. There was just like a you know ten, twelve, fifteen numbers that went from you know something like zero, and then one, three, five, eight, twelve, and then they had some hexadecimal numbers because they you know when they got beyond nine, they needed some other way to represent the number. But it's just a string of you know maybe a dozen numbers, but these numbers are a combination of actual, you know, numbers like zero, one, two, three, ordinal numbers, then plus A, B, C, D, E, F. Now, if you program computers, you know that's hexadecimal, but it's just a way of representing numbers up to sixteen.
+[00:20:42] Seth Shostak:  
+Okay, so- No, no, no. There was just like a you know ten, twelve, fifteen numbers that went from you know something like zero, and then one, three, five, eight, twelve, and then they had some hexadecimal numbers because they you know when they got beyond nine, they needed some other way to represent the number. But it's just a string of you know maybe a dozen numbers, but these numbers are a combination of actual, you know, numbers like zero, one, two, three, ordinal numbers, then plus A, B, C, D, E, F. Now, if you program computers, you know that's hexadecimal, but it's just a way of representing numbers up to sixteen.
 
 [00:21:15] Art Bell:  
 So, in other words, these were meaningful.

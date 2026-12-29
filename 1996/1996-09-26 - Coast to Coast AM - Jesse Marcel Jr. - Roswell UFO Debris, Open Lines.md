@@ -3512,13 +3512,19 @@ But she tried to call you. I called her and woke her up. She's not usually up th
 I bet she appreciated that.
 
 [02:52:01] Caller 34:  
-Oh, yes, she did. She did. She did really. She really enjoyed the show.
+Oh, yes, she did, 'cause-
+
+[02:52:01] Art Bell:  
+She did?
+
+[02:52:01] Caller 34:  
+Really- she really enjoyed the show, but-
 
 [02:52:03] Art Bell:  
-Airplane
+Airplane-
 
 [02:52:04] Caller 34:  
-I didn't get through.
+She couldn't get through.
 
 [02:52:05] Art Bell:  
 Airplane pilots.

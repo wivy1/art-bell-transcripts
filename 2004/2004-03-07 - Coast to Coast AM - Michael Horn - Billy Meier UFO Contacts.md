@@ -747,10 +747,10 @@ Well, okay, let me. I'll have to bring up my PowerPoint while I do that.
 No, I don't care. All right, so November of 1988.
 
 [01:02:00] Michael Horn:  
-You'll have to bear with me on this because I have to find that. I'm sorry.
+You'll have to bear with me on this because I have to find that. I'm- I was-
 
 [01:02:04] Art Bell:  
-And the article…
+And, and, and the article, I'm sorry-
 
 [01:02:06] Michael Horn:  
 Yeah.

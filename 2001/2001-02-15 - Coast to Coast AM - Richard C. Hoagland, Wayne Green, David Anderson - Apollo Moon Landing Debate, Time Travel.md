@@ -2182,7 +2182,13 @@ Hi. This is the Zen Man calling from Anchorage, Alaska.
 Okay.
 
 [02:14:08] Caller 2 (Zen Man):  
-I had a comment about the definition of time or what time is. For years now, I've been meditating, and I've noticed repeatedly this phenomenon for about the past 20 years. I'll call it frozen time. It's when a clock, if you keep a clock just outside of the your vision, doesn't matter what kind of clock, mechanical or digital. I've noticed repeatedly that the second hand will freeze. Now the moment, the very moment that you become aware of this, of course it starts moving again. Now I've noticed doing this meditative practice called Qigong, which is a control of the heart rate, which might be considered the basic organic measurement of time.
+I had a comment about the definition of time-
+
+[02:14:11] Art Bell:  
+Okay.
+
+[02:14:11] Caller 2 (Zen Man):  
+Or what time is. For years now, I've been meditating, and I've noticed repeatedly this phenomenon for about the past 20 years. I'll call it frozen time. It's when a clock, if you keep a clock just outside of the your vision, doesn't matter what kind of clock, mechanical or digital. I've noticed repeatedly that the second hand will freeze. Now the moment, the very moment that you become aware of this, of course it starts moving again. Now I've noticed doing this meditative practice called Qigong, which is a control of the heart rate, which might be considered the basic organic measurement of time.
 
 [02:14:53] Art Bell:  
 Yogis do that, yes.

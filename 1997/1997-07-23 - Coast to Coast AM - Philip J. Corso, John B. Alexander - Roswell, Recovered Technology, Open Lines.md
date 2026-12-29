@@ -2326,13 +2326,19 @@ Well, you gave me a definition of what war was, and I gave you two wars that wer
 Hello, Art Bell.
 
 [02:38:04] Art Bell:  
-Turn your radio off.
+Turn your radio off, please.
 
 [02:38:05] Caller 10:  
-Yeah, I am.
+Yeah, I am. Okay.
 
 [02:38:06] Art Bell:  
-Okay. Turn it off, please. I'm going to have I'm going to have to leave the line if you don't turn it off.
+Good. Turn it off, please. I'm going to have to-
+
+[02:38:11] Caller 10:  
+Yeah, hello?
+
+[02:38:12] Art Bell:  
+I'm going to have to leave the line if you don't turn it off.
 
 [02:38:14] Caller 10:  
 I'm, uh, blind.
@@ -2977,10 +2983,16 @@ All right. Appreciate the call. East of the Rockies, you're on the air.
 Hello. I've noticed you were talking, or he was talking about that they were going to put military bases on the moon back in the ’50s.
 
 [03:18:38] Art Bell:  
-Got the plan on paper. They've got that. Yes.
+Uh, there is actually, uh, they've got the plan on paper. They've got that.
 
 [03:18:42] Caller 22:  
-So I was wondering if he thought and the other man thought that in ’69 we actually went to the moon because there was a debate about whether we went to the moon.
+Yeah, so-
+
+[03:18:42] Art Bell:  
+Doctor, d-
+
+[03:18:42] Caller 22:  
+I was wondering if he thought and the other man thought that in ’69 we actually went to the moon because there was a debate about whether we went to the moon.
 
 [03:18:52] Art Bell:  
 Yeah, NASA Moon, Moon America, that sort of thing. I don't know. He did not say that plan was executed. He said that there was a plan on paper to put a base on the moon. And in fact, John Dr. Alexander confirms that they've got that. That's not up for dispute. First-time caller line, you're on the air. Hi. Hello there. Wildcard line, you're on the air. Good morning.

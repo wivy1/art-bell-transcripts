@@ -3291,7 +3291,19 @@ Yeah.
 And they were as strong as any station in Mazatlan.
 
 [02:22:50] Caller 9 (Debbie):  
-Yeah. Well, last year we could, but this year for some reason we just couldn't. My question for Mr. Green was, Mr. Green, were you the person who sent Art the fax with that you have a voodoo doll with pin stuck in it? Was that you?
+Yeah. Well, last year we could, but this year for some reason-
+
+[02:22:52] Art Bell:  
+I see.
+
+[02:22:53] Caller 9 (Debbie):  
+We just couldn't.
+
+[02:22:54] Art Bell:  
+Conditions.
+
+[02:22:54] Caller 9 (Debbie):  
+My ques- my question for Mr. Green was, Mr. Green, were you the person who sent Art the fax with that you have a voodoo doll with pin stuck in it? Was that you?
 
 [02:23:08] Wayne Green:  
 Yep.

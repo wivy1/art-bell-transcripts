@@ -314,10 +314,16 @@ Yeah, I get that. I get that. You really need. I think you need to be in touch w
 Yeah, I'd be willing to even put a camera in here. Sometimes they have those things where you could, you know, the cameras see things that you can't see.
 
 [00:13:11] Art Bell:  
-You'd be willing to have cameras,
+You'd be willing to have cameras in the-
 
 [00:13:13] Stephanie:  
-Like you know, to see if there's something in this house, because there's a lot of stuff, and then I hear we hear singing sometimes, like little children in the by the attic.
+Like in, you know, to see if there's something in this house, because-
+
+[00:13:17] Art Bell:  
+Really?
+
+[00:13:17] Stephanie:  
+There's a lot of stuff, and then I hear we hear singing sometimes, like little children in the by the attic.
 
 [00:13:22] Art Bell:  
 How frequent is all this going on? How frequently? An investigator would ask.

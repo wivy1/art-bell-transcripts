@@ -1238,7 +1238,13 @@ And we aren't told about them.
 All black budget, of course.
 
 [01:02:06] Vance Davis:  
-Yes, people say, oh, they ended technical remote viewing. What? You believe that?
+Yes.
+
+[01:02:07] Richard C. Hoagland:  
+See, one of the things that-
+
+[01:02:07] Vance Davis:  
+People say, oh, they ended technical remote viewing. What? You believe that?
 
 [01:02:13] Art Bell:  
 Not particularly, actually,

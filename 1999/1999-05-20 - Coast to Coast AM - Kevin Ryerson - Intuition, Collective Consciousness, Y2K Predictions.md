@@ -1085,7 +1085,13 @@ Well, Kevin?
 Well, I think for a Christian gentleman, you sound remarkably Buddhist, and I admire-
 
 [01:33:18] Caller 6 (Bill):  
-Oh, I'm not. I'm not a Christian. I'm a student of Jesus and practitioner of Buddhism.
+Oh, I'm not. I'm not a Christian. I'm a student of Jesus and-
+
+[01:33:21] Kevin Ryerson:  
+I see.
+
+[01:33:22] Caller 6 (Bill):  
+Practitioner of Buddhist practices.
 
 [01:33:23] Kevin Ryerson:  
 Excellent. Okay. Well, for someone who's studying Christ-oriented teachings, then, you know, it's intriguing. You know, the issue of the creator deity or the non-creator deity. Stephen Hawking talks about, for instance, that the universe is self-creating, and there's absolutely no need for God to really to do anything is what it boils down to. However, I don't think we can eliminate the mystery or, quite frankly, the reality of our own consciousness and the way the consciousness interfaces with collective effects in nature, for instance. Now, it's my belief from you know similar studies in Buddhism, et cetera, et cetera, that we can reclaim you know our Buddha nature. In Zen, they present you with a koan where they say if you do something, you lose your Buddha nature, and if you do nothing, you lose your Buddha nature. And the term mind control, for instance, to some of the suggestions about collective acts of consciousness, I would not use exactly that term myself. I would say that if we form collective consensus that arises out of what we might refer to as our inner Christ, our inner Buddha nature, and then trying to reflect on that, we will find that we have a natural harmonic or a natural harmony with the forces around us. But then we still then observe those particular results. Saint Paul himself said, "Have no concern, because all things conspire to a common good."

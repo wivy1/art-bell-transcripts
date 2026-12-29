@@ -3354,8 +3354,8 @@ Did you hear about the bees, the honey bees?
 [02:44:34] Art Bell:  
 Ah, 95% gone, sir.
 
-[02:44:39] Caller 44 (Dave):  
-That's ah, they said it's going to damage fruit, make the crops bitter.
+[02:44:36] Caller 44 (Dave):  
+Right. That's ah, they said it's going to damage fruit, make the crops bitter.
 
 [02:44:44] Art Bell:  
 Are you surprised?

@@ -262,10 +262,16 @@ Hi. I have a fascinating theory about UFOs that combines Dr. David Jacobs' theor
 I'm not sure what to think of that. I appreciate the thought. Thank you for the call, but I have no idea. I will give it some thought. That's all I can promise. Let's try a wild card line. You're on the air, Coast to Coast AM with Art Bell. Hi. Hello, wild card line. Not hearing a wild card line. Hello, wild card line. Okay, let's try the next one. You're on the air. Hello.
 
 [00:38:16] Caller 7:  
-Hello, Art. Hello, yes, hello.
+Hello, Art.
 
-[00:38:19] Art Bell:  
+[00:38:16] Art Bell:  
 Hello.
+
+[00:38:17] Caller 7:  
+Hello, Art.
+
+[00:38:17] Art Bell:  
+Yes, hello. Hello.
 
 [00:38:20] Caller 7:  
 Hello, Art.
