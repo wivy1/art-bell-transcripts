@@ -1335,7 +1335,7 @@ South of Omaha, 50, 60 miles.
 Oh, absolutely.
 
 [01:24:12] Caller 22:  
-Okay, well, that's where I live. I just wanted to call you, Tony. I think you have an excellent show. Some of your guests are, well, like you say, a little weird or don't quite fit in the box. But some of the scientific endeavors that you get into really excite me to listen to them. I enjoy them a whole lot.
+Okay, well, that's where I live. I just wanted to call you and tell you I think you have an excellent show. Some of your guests are, well, like you say, a little weird or don't quite fit in the box. But some of the scientific endeavors that you get into really excite me to listen to them. I enjoy them a whole lot.
 
 [01:24:29] Art Bell:  
 Good.

@@ -707,10 +707,16 @@ Well, you know, the military solution to that is basically would only be one thi
 But how? How would we know where it came from?
 
 [01:14:13] Stephen Quayle:  
-Let me share something with you when you're dealing with genetically modified organisms, or specific smallpox culture strains, or bubonic plague.
+Let me share something with you when you're dealing with genetically modified organisms, or specific smallpox culture strains,
+
+[01:14:20] Art Bell:  
+Yes.
+
+[01:14:20] Stephen Quayle:  
+Or bubonic plague, they all have genetic markers.
 
 [01:14:21] Art Bell:  
-Going to have to come from a nation state of some sort. They would know. In other words.
+Going to have to come from a nation state of some sort. They would know, in other words.
 
 [01:14:25] Stephen Quayle:  
 They would know. Let me say this. They know this stuff. I mean, you know, you've got, and I say this. Hopefully, some intelligence left in the intelligence communities, but they do know. They monitor this stuff. And for the record, a Soviet strain would be different than a Chinese strain because even the chemicals they use, whether they're using it to nurture or to grow the specific cultures, those things are unique to the specific forms of this stuff. So they know. They absolutely know.

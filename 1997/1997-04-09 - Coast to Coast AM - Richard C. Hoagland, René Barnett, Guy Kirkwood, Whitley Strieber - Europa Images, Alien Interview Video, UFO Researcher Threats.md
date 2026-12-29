@@ -1027,10 +1027,10 @@ And then you had an opportunity to talk with the others. Yeah. So the hoax or va
 I can't speak for the others. I don't think the others had as strong an emotional reaction. At least they didn't give any evidence, in my eyes, to it. I think that they tended to be very cautious about the video, simply because I think everybody in this community is aware of the fact that there is a very high level of hoaxing going on. Lots and lots of fakes are around.
 
 [01:06:48] Art Bell:  
-Oh, don't we
+Oh, don't we know it?
 
 [01:06:49] Whitley Strieber:  
-Know it? Don't we all know it? And very convincing fakes. And I, however, I do think that that this is a that there's some things about this. I think in on the whole, I was probably more convinced than the others were by this. I wouldn't say that I was convinced it was real, but I was convinced that it deserves a serious look.
+And don't we all know it? And very convincing fakes. And I, however, I do think that that this is a that there's some things about this. I think in on the whole, I was probably more convinced than the others were by this. I wouldn't say that I was convinced it was real, but I was convinced that it deserves a serious look.
 
 [01:07:12] Art Bell:  
 All right, there is a designation at the bottom of the still photograph I've got. It says DNI forward slash twenty seven zero four forward slash colon zero one colon zero five colon twenty one. DNI. Any idea what that means?

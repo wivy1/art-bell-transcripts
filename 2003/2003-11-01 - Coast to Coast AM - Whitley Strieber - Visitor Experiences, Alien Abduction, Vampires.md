@@ -818,7 +818,7 @@ By the way, you're in Los Angeles-
 Yeah.
 
 [00:59:03] Art Bell:  
-Helping out or doing something for the Science Fiction Channel.
+Helping out or doing something for the Science Fiction Channel, aren't you?
 
 [00:59:06] Whitley Strieber:  
 Yes, I am. I am working on a six-hour miniseries based on my two most recent vampire novels, *Last Vampire* and *Lilith's Dream*, and I am presently writing this.

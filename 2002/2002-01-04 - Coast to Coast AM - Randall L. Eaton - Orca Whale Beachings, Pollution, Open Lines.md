@@ -973,13 +973,19 @@ Along comes the friendly garden snake who enlightens her.
 Mm-hmm.
 
 [01:29:50] Caller 10 (Deborah):  
-And when the omnipotent God of Adam asks who gave him the fruit of the tree of knowledge, Adam did not hesitate to rat Eve out, and there began the true schism between men and women.
+And when the omnipotent God of Adam asks who gave him the fruit of the tree of knowledge-
+
+[01:29:54] Art Bell:  
+Right.
+
+[01:29:54] Caller 10 (Deborah):  
+Adam did not hesitate to rat Eve out, and there began the true schism between men and women.
 
 [01:30:01] Art Bell:  
-He ratted her out.
+He ratted her out?
 
 [01:30:03] Caller 10 (Deborah):  
-Of course, he ratted her out.
+Well, of course, he ratted her out.
 
 [01:30:03] Art Bell:  
 But at that time, there was no other choice. I mean, she was the only one there. What did he have to rat out?

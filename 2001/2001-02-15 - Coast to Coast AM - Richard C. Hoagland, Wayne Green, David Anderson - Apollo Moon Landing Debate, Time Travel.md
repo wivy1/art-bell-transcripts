@@ -2113,7 +2113,7 @@ Hey, how y'all doing, Steven?
 Hi, I can barely hear you.
 
 [02:16:41] Caller 3 (David):  
-Yes, how are you doing, Steven?
+Yes, how you doing this evening?
 
 [02:16:43] Art Bell:  
 Your name is Steven?

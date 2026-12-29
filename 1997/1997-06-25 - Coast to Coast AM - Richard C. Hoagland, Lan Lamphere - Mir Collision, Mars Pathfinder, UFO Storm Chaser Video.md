@@ -1943,7 +1943,16 @@ Oh, I would guess you'd probably have to be outside.
 I was afraid of that because I can get some of the repeaters running with stronger ones, but as far as you know, something that far away, I didn't know if you needed special.
 
 [02:41:33] Art Bell:  
-Oh, are you referring? No, wait a minute. Now, are you referring to one forty three? Yeah, six two five.
+Oh, are you referring? No, wait a minute. Now, are you referring to one forty three?
+
+[02:41:37] Caller 19:  
+Yeah.
+
+[02:41:38] Art Bell:  
+Six two five?
+
+[02:41:38] Caller 19:  
+Six two five.
 
 [02:41:39] Caller 19:  
 Yeah.

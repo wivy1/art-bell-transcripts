@@ -1763,10 +1763,22 @@ Well, we were just. I appreciate your call, sir. Doctor Barry Taff is not necess
 Well, from what I've read in you know numerous publications, it sounds like it's sort of like it. It sounds like it's a secondary Big Bang. Yeah. Or like a winking effect. But again, they said there, everyone's at a loss to even you know come up with any theories as to what could you know comprehensively explain this. I don't know. The fact that it's so long ago, it's like it's really hard to deal with. And you know, we might see more of these over time. I mean, who knows? With all the instrumentation we have now, you know, orbiting the Earth outside the atmosphere gives us a much better opportunity to
 
 [02:51:16] Art Bell:  
-Whatever mechanism of creation there is may be ongoing. I don't know what else you say about it. Right. First-time caller line, you're on the air with Doctor Barry Taff.
+Whatever mechanism of creation there is may be ongoing.
+
+[02:51:20] Barry Taff:  
+Mm-hmm.
+
+[02:51:21] Art Bell:  
+I don't know what else you say about it.
+
+[02:51:22] Barry Taff:  
+Right.
+
+[02:51:23] Art Bell:  
+First-time caller line, you're on the air with Doctor Barry Taff. Hi.
 
 [02:51:26] Caller 16:  
-Hi. Good. Good morning, Mister Bell.
+Good. Good morning, Mister Bell.
 
 [02:51:28] Art Bell:  
 Good morning. Turn your radio off, please, and tell us.

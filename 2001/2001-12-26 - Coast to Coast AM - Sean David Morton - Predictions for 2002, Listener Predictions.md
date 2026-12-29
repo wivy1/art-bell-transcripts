@@ -287,10 +287,10 @@ WFNC. All right, very good. Welcome to the program, and have you some predictive
 Yes. Unfortunately, that guy got on before I did, but I have a different view of what they call wormwood out of the Bible that hits, but not many people around the world know it. And then suddenly people will start.
 
 [00:26:22] Art Bell:  
-Wormwood would poison a high percentage of the world's oceans, and would really be a big. It'd be a
+Wormwood would poison a high percentage of the world's oceans, and would really be a big, uh, kaboom.
 
 [00:26:29] Caller 4:  
-Big mess, but I think it's going to sneak in, and only a handful of people, not the panic people.
+It'd be a big mess, but I think it's going to sneak in, and only a handful of people, not the panic people.
 
 [00:26:35] Art Bell:  
 Well, if wormwood got here, everybody would know. It would affect the whole planet.

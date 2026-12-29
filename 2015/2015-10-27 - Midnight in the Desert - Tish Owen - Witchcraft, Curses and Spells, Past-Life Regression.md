@@ -206,19 +206,13 @@ You know, now if somebody is coming after me to hurt me now in this immediate mo
 Good for you.
 
 [00:19:06] Tish Owen:  
-I'm not going to throw a fireball at them. So because
+I'm not going to throw a fireball at them. So because I can't throw a fireball.
 
 [00:19:11] Art Bell:  
-Be cool if you can throw a fireball though.
+Be cool if you could throw a fireball though. I'd-
 
 [00:19:13] Tish Owen:  
-Sadly, it could. It would be so awesome.
-
-[00:19:15] Art Bell:  
-But
-
-[00:19:16] Tish Owen:  
-I, sadly, sadly, I cannot.
+Sadly, it could. It would be so awesome. But I, sadly, sadly, I cannot.
 
 [00:19:18] Art Bell:  
 Okay, so I understand you can't throw fireballs, and if you said you could, then we'd have a problem program going on here. But if you can sort of throw a fireball of intent, and I think that's what we're really talking about here, Trish.

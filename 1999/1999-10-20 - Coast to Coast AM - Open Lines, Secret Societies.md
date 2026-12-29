@@ -2297,10 +2297,10 @@ Well, there's certainly stuff that's secret. I wouldn't say it's dark. To be a m
 Yeah.
 
 [01:42:22] Caller 17:  
-And in each country, they use same
+And in each country, they use-
 
-[01:42:25] Art Bell:  
-Requirements, though, for like the Catholic Church.
+[01:42:24] Art Bell:  
+Same requirements, though, for like the Catholic Church.
 
 [01:42:27] Caller 17:  
 Sure. In the U.S., they would use primarily; it would be the Bible, would be the book they would use in their ritual.

@@ -1085,10 +1085,10 @@ Sometimes, but let's go back a second. Let's just say an animal. Let's put it li
 Yes.
 
 [01:00:43] James Van Praagh:  
-And so does the other ice cube, the animal. It's all the same element, isn't it? Right. Sure.
+And so does the other ice cube, the animal. It's all the same element, isn't it?
 
-[01:00:48] Art Bell:  
-Sure.
+[01:00:47] Art Bell:  
+Right. Sure. Sure.
 
 [01:00:48] James Van Praagh:  
 If we look at it that way, and we see it as one big force of living force, and we just take on these traits of animal or human when we come back on the physical level, but when we leave the physical level in the spiritual dimensions, fourth, fifth, six dimensions, perhaps we're all that same thing, the same element. So why wouldn't I be able to communicate with what I am? Because it's part of who I am. I'm part of that. That it is.

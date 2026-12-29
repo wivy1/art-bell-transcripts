@@ -643,13 +643,25 @@ It would be me. Yes.
 Okay.
 
 [00:56:36] Art Bell:  
-Turn your radio off, please. Okay. And what is your first name?
+Turn your radio off, please.
+
+[00:56:39] Caller 11 (Al):  
+Okay.
+
+[00:56:40] Art Bell:  
+And what is your first name?
 
 [00:56:43] Caller 11 (Al):  
 I'm sorry.
 
 [00:56:45] Art Bell:  
-You're obviously off turning off the radio. What? What? What is your first name?
+You're obviously off turning off the radio.
+
+[00:56:47] Caller 11 (Al):  
+Yes.
+
+[00:56:47] Art Bell:  
+What? What? What is your first name?
 
 [00:56:49] Caller 11 (Al):  
 Oh, Al.

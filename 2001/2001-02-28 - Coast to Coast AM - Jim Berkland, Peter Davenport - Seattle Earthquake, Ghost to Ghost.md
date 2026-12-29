@@ -1989,7 +1989,13 @@ When I was 17, my mother died very unexpectedly. In fact, she was out of the cou
 Yes.
 
 [02:16:22] Caller 14 (Barbara):  
-And I jumped up to run and embrace her, and she said, "I'm sorry, but this is taking so much of my energy to appear to you that you just you can't put your arms around me, but you can talk to me." So I was telling her how much I missed her, and she said she was aware of that and that I needed to stop grieving. And she was in a much better place. And then she asked me, would I like to come with her?
+And I jumped up to run and embrace her, and she said, "I'm sorry, but this is taking so much of my energy to appear to you that you just you can't put your arms around me, but you can talk to me." So I-
+
+[02:16:40] Art Bell:  
+Wow.
+
+[02:16:40] Caller 14 (Barbara):  
+Was telling her how much I missed her, and she said she was aware of that and that I needed to stop grieving. And she was in a much better place. And then she asked me, would I like to come with her?
 
 [02:16:57] Art Bell:  
 To that place?

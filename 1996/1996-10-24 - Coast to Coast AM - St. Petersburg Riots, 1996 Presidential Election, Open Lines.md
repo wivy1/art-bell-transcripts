@@ -1549,7 +1549,13 @@ Well, no, it was on the radio, and it didn't sound far fetched at all. It just s
 Oh, but what if NASA? Well, yeah, but sir, what if... What, sir? What if NASA actually knows they're coming down this weekend in Montana? What better cover story could you have?
 
 [01:24:11] Caller 23:  
-I didn't say extraterrestrial. I did experimental aircraft.
+I didn't say extraterrestrial.
+
+[01:24:14] Art Bell:  
+I did.
+
+[01:24:14] Caller 23:  
+I said experimental aircraft by NASA.
 
 [01:24:16] Art Bell:  
 I said that, sir. Why could it not be a cover story?

@@ -464,7 +464,13 @@ Yeah, there are so many ethical and moral problems with this.
 Mm-hmm.
 
 [00:27:29] Art Bell:  
-It just swims in them, hon. I have real problems with it.
+It just swims in them, hon.
+
+[00:27:31] Caller 6:  
+Yes.
+
+[00:27:31] Art Bell:  
+I have real problems with it.
 
 [00:27:34] Caller 6:  
 Yes. Well, that was just the one thing that I did want to bring up in case anyone wasn't informed to that fact because I hadn't been either.

@@ -1746,7 +1746,13 @@ Well, look, the technologies I'm talking about are the same technologies you wer
 If Genesis was no longer true in the minds of those who looked at the evidence, there'd be big trouble, Richard. Big trouble.
 
 [01:52:15] Richard C. Hoagland:  
-In other words, that is a philosophical perspective, and we have a right to disagree. See, this is how Brookings use this as a club to basically threaten everybody in this report.
+I don't agree.
+
+[01:52:15] Art Bell:  
+In other words, um, I-
+
+[01:52:17] Richard C. Hoagland:  
+That is a philosophical perspective, and we have a right to disagree. See, this is how Brookings use this as a club to basically threaten everybody in this report.
 
 [01:52:29] Art Bell:  
 Well, okay, okay. Let's talk about clubs for a second. How big a club would that be? That would mean to a lot of people. Okay, Genesis wrong. New information right. No afterlife. No heaven. No hell. No punishment for the evil.

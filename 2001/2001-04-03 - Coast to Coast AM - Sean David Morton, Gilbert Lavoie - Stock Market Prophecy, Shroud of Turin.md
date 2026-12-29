@@ -1742,7 +1742,13 @@ Yes.
 "is prosthesis or if it's actual skin tissue."
 
 [03:22:22] Art Bell:  
-All right. All right. Look, this sounds so interesting. I- yes. I presume you've got not just videotape but probably stills, don't you?
+All right. All right. Look, this sounds so interesting. I-
+
+[03:22:25] Caller 8 (Jeff):  
+Yes.
+
+[03:22:25] Art Bell:  
+I presume you've got not just videotape but probably stills, don't you?
 
 [03:22:30] Caller 8 (Jeff):  
 Yes.

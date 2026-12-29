@@ -1225,8 +1225,11 @@ Well, so they were able to patent their description of the theory and this drawi
 [02:14:47] Art Bell:  
 Which answers why you saw only a picture in dust, Linda.
 
+[02:14:50] Jack Shulman:  
+Yeah, well, they don't want you to see-
+
 [02:14:50] Linda Moulton Howe:  
-Yeah. Well, somebody took it someplace, and I'd be curious to know if it's back. It probably is, but why was it taken out of that case? And Jack, if you actually have that lab notebook, or the consultant does, is there any reason why you can't actually photograph it and show the world actual photographs from this lab notebook?
+Well, somebody took it someplace, and I'd be curious to know if it's back. It probably is, but why was it taken out of that case? And Jack, if you actually have that lab notebook, or the consultant does, is there any reason why you can't actually photograph it and show the world actual photographs from this lab notebook?
 
 [02:15:11] Jack Shulman:  
 Oh, we intend to,

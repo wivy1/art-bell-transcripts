@@ -1002,7 +1002,13 @@ Yeah, negative matter. Right, yeah. Dark matter we think is ordinary matter, som
 No, negative matter. Negative matter would allow this portal near its presence to go forward or reverse in time?
 
 [01:42:06] Michio Kaku:  
-That's right. The group at Caltech were experimenting in their minds, of course, with theory, saying that if I had a little bit of negative energy,
+That's right. The group
+
+[01:42:07] Art Bell:  
+Wow!
+
+[01:42:07] Michio Kaku:  
+At Caltech were experimenting in their minds, of course, with theory, saying that if I had a little bit of negative energy,
 
 [01:42:17] Art Bell:  
 Yes,

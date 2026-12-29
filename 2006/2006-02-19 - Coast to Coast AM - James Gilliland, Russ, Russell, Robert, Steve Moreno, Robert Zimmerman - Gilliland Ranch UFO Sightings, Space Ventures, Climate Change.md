@@ -1579,13 +1579,19 @@ Yes.
 I - we just got to start discussing New Orleans and how government plans how to solve these things. And most of the solutions most Americans today turn to instantly as well. Oh, we have to get the government to plan our future if global warming is happening. And I personally think if global warming is happening, American citizens and world citizens are going to very quickly start to adapt where they grow their crops because the weather will change and it'll be a better place to grow here instead of there. Property values will determine great deal how we will adapt to that situation. People will adjust as it happens over a long period of time. I don't see. I think it'll be an enormous waste of money to ask the world's governments to try to unify and plan this. That won't work.
 
 [02:03:32] Art Bell:  
-Well, there are some things that might well occur. It was a scenario in the movie from the book, and that is that, for example, an ocean current that we depend on for European relative warmth, would just suddenly quit on us. There are signs.
+Well, there are some things that might well occur. It was a scenario in the movie from the book, and that is that, for example, an ocean current that we depend on for European relative warmth,
 
-[02:03:50] Robert Zimmerman:  
-That's it. That's right.
+[02:03:47] Robert Zimmerman:  
+Yeah.
 
-[02:03:51] Art Bell:  
-And there are signs; it's beginning to splinter and stall. Very, very worrisome signs, and that would be a rather immediate effect on almost all of Europe.
+[02:03:47] Art Bell:  
+would just suddenly quit on us. There are signs.
+
+[02:03:49] Robert Zimmerman:  
+The Gulf Stream you're talking about.
+
+[02:03:50] Art Bell:  
+That's it. That's right. And there are signs; it's beginning to splinter and stall. Very, very worrisome signs, and that would be a rather immediate effect on almost all of Europe.
 
 [02:04:04] Robert Zimmerman:  
 The thing that has to be understood in all of this is this doesn't happen overnight. None of this will happen overnight. It will happen over a period of one to two to three generations, and for a human species, that's a long period of time to change and adapt. Remember, the United States was practically built in a period of maybe three generations. The whole country. We forget that at the start of the previous century, 1903, they flew the first plane. Cars were just appearing. By the end of that century. Once again, we have a space station, permanent occupation in space, and you have roads all across the world, not just in the United States. People can adapt very fast in these situations, compared to the speed in which such changes will happen. To try to overplan it from the government, to quote George Will, the government is a to paraphrase him, the government is a blunt instrument, and it doesn't give you the flexibility. In fact, it restricts your flexibility.

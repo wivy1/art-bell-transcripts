@@ -2110,7 +2110,7 @@ And those people were so desperate to get anti-Art Bell callers on the air, it w
 Yes.
 
 [02:39:53] Caller 22 (John):  
-I taped the ABC network coverage, and they might have deleted the NBC logo.
+I taped the ABC network coverage, and they might have deleted the NBC logo. I'd have to go back to my video and check that.
 
 [02:39:59] Art Bell:  
 No, no, no, no, no. Wait a minute. Wait a minute. Hold it. It was CBS that did it.

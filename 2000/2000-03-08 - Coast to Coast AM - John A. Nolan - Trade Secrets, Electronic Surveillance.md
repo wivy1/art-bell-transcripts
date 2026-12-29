@@ -1525,10 +1525,10 @@ Naive. Right.
 A lot of other people, though, think that this is, in fact, the sign of the beast. Would you disabuse them of that thinking?
 
 [01:28:28] John A. Nolan:  
-Well, I guess that now you're getting into my theology a little bit. A
+Well, I guess that now you're getting into my theology a little bit.
 
 [01:28:33] Art Bell:  
-Little. I mean, would you disabuse that notion?
+A little. I mean, would you disabuse that notion?
 
 [01:28:36] John A. Nolan:  
 No, I would not.

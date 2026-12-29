@@ -94,10 +94,16 @@ Yeah, you're doing a lot of throwing a lot of money after bad money in Iraq, and
 Are you?
 
 [00:14:41] Caller 2 (Bruce):  
-Yeah, because now everybody can see that the United States is just as much of a badass as any other country out there in the world. You're just a bunch of-
+Yeah, because now everybody can see that the United States is just as much of a badass as any other country out there in the world. You're just a bunch of gangsters.
 
 [00:14:50] Art Bell:  
-No, no, no, no. We're not as much of a badass. Okay, you're the Corleone. You know what? You know what? No, no, no. Wait a minute. Wait a minute. Where you are, we're a badass. I agree with you. And to think that we don't do things that other nations do in war is wrong because we do do them, sir. But are we as much of a badass? No, we're not as bad. We're as big a badass as Saddam was, not by a long shot.
+No, no, no, no. We're not as much of a badass.
+
+[00:14:53] Caller 2 (Bruce):  
+Okay, you're the Corleones as opposed to the Barzinis.
+
+[00:14:54] Art Bell:  
+You know what? You know- No, no, no. Wait a minute. Wait a minute. Where you are, we're a badass. I agree with you. And to think that we don't do things that other nations do in war is wrong because we do do them, sir. But are we as much of a badass? No, we're not as bad. We're as big a badass as Saddam was, not by a long shot.
 
 [00:15:14] Caller 2 (Bruce):  
 Yeah, we have a lot more power than Saddam ever.

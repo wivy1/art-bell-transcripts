@@ -434,10 +434,16 @@ Hi. This is Santos.
 Santos, where are you, Santos?
 
 [00:41:57] Caller 7 (Santos):  
-I'm calling from New York. New York. You on the 50,000 powerful watts? WABC.
+I'm calling from New York.
 
-[00:42:03] Art Bell:  
-Really? I actually, I don't think we come on live there for about another 12 minutes or so.
+[00:41:59] Art Bell:  
+New York.
+
+[00:41:59] Caller 7 (Santos):  
+You on the 50,000 powerful watts, WABC.
+
+[00:42:02] Art Bell:  
+W-A-B- Really? I actually, I don't think we come on live there for about another 12 minutes or so.
 
 [00:42:08] Caller 7 (Santos):  
 Oh well, I'm listening to you on something here.

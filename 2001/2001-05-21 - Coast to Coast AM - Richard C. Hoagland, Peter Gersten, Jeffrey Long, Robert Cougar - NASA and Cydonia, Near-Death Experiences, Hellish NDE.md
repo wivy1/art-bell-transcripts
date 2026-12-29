@@ -2785,13 +2785,19 @@ As real as anything you've ever experienced.
 Absolutely.
 
 [03:23:01] Caller 17 (Patricia McGill):  
-I think that's what may have happened to him. I think that's the situation. I think that.
+I think that's what may have happened to him. I think that's the situation. I think that was a hallucination.
 
 [03:23:08] Art Bell:  
-But you see what I'm saying is, how do we not apply that to all NDEs? Why should we not necessarily? All we have is our near-death experiences. Even when we have so-called clinical death, all we have is something that almost happened. We don't yet have anybody who's actually come back from dead, dead.
+But you see what I'm saying is, how do we not apply that to all NDEs? Why should we not necessarily? All we have is our near-death experiences. Even when we have so-called clinical death,
+
+[03:23:21] Caller 17 (Patricia McGill):  
+Mm-hmm.
+
+[03:23:22] Art Bell:  
+All we have is something that almost happened. We don't yet have anybody who's actually come back from dead, dead.
 
 [03:23:30] Caller 17 (Patricia McGill):  
-Oh shoot! I'm trying to turn.
+Oh shoot! I'm trying to turn that off.
 
 [03:23:33] Art Bell:  
 Yeah, leave it off, please.

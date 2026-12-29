@@ -916,13 +916,19 @@ Weapons that might even target ethnic groups, specific ethnic groups.
 Yes, this is correct.
 
 [01:32:26] Art Bell:  
-I mean, what
+I mean, what -
 
 [01:32:27] Charles Ostman:  
-Ethnic cleansing?
+This is the dark side.
 
-[01:32:29] Art Bell:  
-This has been the thing that has driven the horrors of the world forever. Ethnic get rid of a whole group. Well, now you might not have to even take out the machetes to eliminate them. Just release a little bit of this, and goodbye, Charlie Brown.
+[01:32:28] Art Bell:  
+Ethnic cleansing. This has been the thing that has driven the horrors of the world forever. Ethnic get rid of a whole group. Well, now you might not have to even take out the machetes to eliminate them.
+
+[01:32:41] Charles Ostman:  
+Well, and let me see if I -
+
+[01:32:42] Art Bell:  
+Just release a little bit of this, and goodbye, Charlie Brown.
 
 [01:32:45] Charles Ostman:  
 I understand this, and let me see if I can articulate in a more precise fashion where this is really at.
