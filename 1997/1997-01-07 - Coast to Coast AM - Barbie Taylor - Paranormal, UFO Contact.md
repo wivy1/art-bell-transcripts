@@ -1051,8 +1051,20 @@ Well, that's an interesting way to be thinking about it. I'm sure that that is t
 [01:33:01] Art Bell:  
 Exactly. East of the Rockies, you're on the air with Dr. Barbie Taylor. Hello.
 
-[01:33:10] Caller 7:  
-Yes. Watch out. Yes. With your program, you don't need sleep. Just keep rolling and rolling. Good thing. My son was recently put into a psychiatric hospital, and they gave him a drug to make him relax and sleep a lot. And since he's been on his drug, he seems to be hearing voices such as aliens and from his grandfather and stuff. And Dr. Taylor had mentioned something earlier that when persons became more receptive in a certain frame of mind, and I was wondering if you maybe could go into it a little bit.
+[01:33:05] Caller 7:  
+Yes. Watch out.
+
+[01:33:11] Art Bell:  
+Yes?
+
+[01:33:11] Caller 7:  
+With your program, you don't need sleep. Just keep, keep rolling and rolling. Good, good thing.
+
+[01:33:17] Art Bell:  
+Good.
+
+[01:33:17] Caller 7:  
+My son was recently put into a psychiatric hospital, and they gave him a drug to make him relax and sleep a lot. And since he's been on his drug, he seems to be hearing voices such as aliens and from his grandfather and stuff. And Dr. Taylor had mentioned something earlier that when persons became more receptive in a certain frame of mind, and I was wondering if you maybe could go into it a little bit.
 
 [01:33:50] Art Bell:  
 All right, he brings up a good point. The pharmacology aspect of things, people, doctor, are very hesitant to talk about this aspect because of the government attitude with regard to drugs. But whether it's a prescription mind-altering drug or an illicit mind-altering drug, would it be your opinion that that would be a path to an altered consciousness that may cause the brain to open itself to other things?

@@ -1334,10 +1334,22 @@ Okay.
 And Jeff just wouldn't do that. I mean, it's just it's not the kind of integrity thing that Jeff would be involved in as far as it being Whitley. Because if it's Whitley, then it means this whole thing is a gigantic scam.
 
 [02:05:56] Art Bell:  
-Right, and I don't believe that for a second. I know Whitley Strieber personally, we're friends, and he is one of the most honorable, straightforward people I've ever known in my life. Whitley is a real person, and he wouldn't he would no more do that than the man in the moon. But I had to make reference to the fact that I did get all of these faxes, and that I also noticed the similarity. There were similarities in voice patterns, in the words,
+Right, and I don't believe that for a second. I know Whitley Strieber personally, we're friends, and he is one of the most honorable, straightforward people I've ever known in my life. Whitley is a real person, and he wouldn't he would no more do that than the man in the moon.
+
+[02:06:12] Sean David Morton:  
+Right.
+
+[02:06:12] Art Bell:  
+But I had to make reference to the fact that I did get all of these faxes,
+
+[02:06:16] Sean David Morton:  
+Mm-hmm.
+
+[02:06:17] Art Bell:  
+And that I also noticed the similarity. There were similarities in voice patterns.
 
 [02:06:22] Sean David Morton:  
-Yeah, in the words that they used. You're right. I don't think Whitley knows that much about Area 51. Is the second thing.
+In the words, yeah, in the words that they used. You're right. I don't think Whitley knows that much about Area 51. Is the second thing.
 
 [02:06:27] Art Bell:  
 Right.
@@ -1906,6 +1918,9 @@ So specifically, the two biggest events that I see happening,
 
 [03:10:08] Caller 5:  
 But there will be an island in Japan submerging.
+
+[03:10:11] Art Bell:  
+Yes.
 
 [03:10:11] Sean David Morton:  
 That submerges.

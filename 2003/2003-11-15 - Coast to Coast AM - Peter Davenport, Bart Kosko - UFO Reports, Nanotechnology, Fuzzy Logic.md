@@ -749,7 +749,7 @@ There's a lot of them. The classic is soot. A Japanese researcher found some soo
 How economically feasible is the process to create the end result?
 
 [01:40:44] Bart Kosko:  
-You know, right now it's not real feasible, but it's a lot better than it was a year ago. And so, you know, in terms of looking 5, 10 years, unless something turns out that they're just too difficult to control and program, and they may be, but that doesn't seem to be the issue. Like you said, that one problem, aren't we? It's easy to make these things, but it's hard to often unmake them. An example is something called a nanotube tweezer. You can take two nanotubes,
+You know, right now it's not real feasible, but it's a lot better than it was a year ago. And so, you know, in terms of looking 5, 10 years, unless something turns out that they're just too difficult to control and program, and they may be, but that doesn't seem to be the issue. Like you said, that one problem, Art, is we- it's easy to make these things, but it's hard to often unmake them. An example is something called a nanotube tweezer. You can take two nanotubes,
 
 [01:41:06] Art Bell:  
 Yes,
@@ -983,7 +983,7 @@ I think the only way you could morally do this, Art, would be as a defensive mea
 Well, if I were yeah, but if I were in the government, professor, I would come to you and I'd say, Professor Kosko, we have a goo gap. So and so is developing goo, and oh my God, we need a defense or we're history. Because anybody who'll crash an airplane into buildings in New York will surely release this in two seconds flat if they've got it. So I would convince you, and you would go to work on it at that point.
 
 [01:56:14] Bart Kosko:  
-This is a horrible theorem from game theory, but you're right. It's a consequence of what's called the prisoner's dilemma. It's a terrible thing, and it leads to an arms race or a goo gap race. Here, yeah. So, what you don't want to do, or if you possibly can, is start that process. Will it happen? Unfortunately, probably not. Again, because it's a lot easier to cut down a tree than it is to grow one, and it's a lot easier to just not worry about how you disassemble particles or molecules than to try to put them in very careful Lego-like shapes.
+This is a horrible theorem from game theory, but you're right. It's a consequence of what's called the prisoner's dilemma. It's a terrible thing, and it leads to an arms race or a goo gap race. Here, yeah. So, what you don't want to do, Art, if you possibly can, is start that process. Will it happen? Unfortunately, probably will. Again, because it's a lot easier to cut down a tree than it is to grow one, and it's a lot easier to just not worry about how you disassemble particles or molecules than to try to put them in very careful Lego-like shapes.
 
 [01:56:42] Art Bell:  
 Well, we got the atomic bomb before we got reactors capable of producing electricity, right?

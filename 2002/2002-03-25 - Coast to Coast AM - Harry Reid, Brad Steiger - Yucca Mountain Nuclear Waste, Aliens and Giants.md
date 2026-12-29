@@ -65,10 +65,16 @@ Aye aye aye.
 And you know they're trying to ship one of the proposals to ship from some of the reactors in the northern part of New York, shipping them down the river, Hudson River. These things are just they do not have a plan for transportation. So you're absolutely right on target. It is it would be so so dangerous to ship it, and this is a problem that would affect 43 states. It'll go through 43 different states.
 
 [00:10:21] Art Bell:  
-Holy mackerel, 43 states. Yep. And
+Holy mackerel, 43 states.
+
+[00:10:24] Harry Reid:  
+Yep.
+
+[00:10:24] Art Bell:  
+Um.
 
 [00:10:25] Harry Reid:  
-And there will be about 75 million people within a stone's throw of this. This will travel by the schoolyards, people's businesses, and of course their homes.
+And, and there will be about 75 million people within a stone's throw of this. This will travel by the schoolyards, people's businesses, and of course their homes.
 
 [00:10:40] Art Bell:  
 How much additional facility is there for storage left to cover the next 100 years? Is it sufficient
@@ -1496,7 +1502,19 @@ Yes.
 Did you speak with him about it?
 
 [02:02:24] Brad Steiger:  
-Oh yeah, yeah. I mean, this was. What had his? This was during World War II, so when he went into the navy, yeah, surgical removal.
+Oh yeah, yeah. I mean, this was-
+
+[02:02:28] Art Bell:  
+What had his-
+
+[02:02:28] Brad Steiger:  
+This was during WW II, so when he went into the Navy, he had-
+
+[02:02:32] Art Bell:  
+Yes.
+
+[02:02:32] Brad Steiger:  
+It surgically removed.
 
 [02:02:34] Art Bell:  
 I see. So what had his doctors told him about it? Do you recall?
@@ -2294,7 +2312,13 @@ Under, already under What's New, the first item is magnetic wheel at Coral Castl
 I'm not sure, but I will check it as soon as I can. There.
 
 [02:36:52] Art Bell:  
-Okay. Please, we're not going to have another break, unfortunately. Oh. So you can't reach over to a computer, can you?
+Okay. Please, we're not going to have another break, unfortunately.
+
+[02:36:56] Brad Steiger:  
+Oh.
+
+[02:36:57] Art Bell:  
+So you can't reach over to a computer, can you?
 
 [02:36:59] Brad Steiger:  
 No, I can't.

@@ -59,10 +59,10 @@ Yeah, we measure the we measure this effect in the laboratory all the time. That
 Okay, but nobody understands. What it comes down to is this, really, folks. If you think of two particles and you get them together and they're flipping and flopping, well, once they've come together, their flips and flops are going to be exactly the same. It doesn't matter if one's in New York and one's in Moscow. Is that correct, Doctor?
 
 [00:27:53] Michio Kaku:  
-That's right. If you take two electrons and bring them together so they vibrate in unison, and then you separate them, an invisible umbilical cord connects them. No matter how far they are separated, you can separate them to the ends of the galaxy, and you vibrate one, and in some sense, the other one is aware of the fact that it's attached to an object on the other side of the galaxy. Amazing. That's
+That's right. If you take two electrons and bring them together so they vibrate in unison, and then you separate them, an invisible umbilical cord connects them. No matter how far they are separated, you can separate them to the ends of the galaxy, and you vibrate one, and in some sense, the other one is aware of the fact that it's attached to an object on the other side of the galaxy. Amazing.
 
-[00:28:18] Art Bell:  
-Well, more than amazing. I think Einstein said, "Spooky, something at a distance."
+[00:28:17] Art Bell:  
+That's impo- Well, more than amazing. I think Einstein said, "Spooky, something at a distance."
 
 [00:28:24] Michio Kaku:  
 Yeah, spooky action at a distance, said Einstein.
@@ -143,13 +143,19 @@ Right, and this works for electrons, and it works for transistors, and that's wh
 Wow. Okay. All right. Let's change gears. I'm sorry. I just had to ask about that. And there's one other thing. Remember, we've got a big new audience here. We're on Sirius XM. So if you would run through the various types of civilizations that I know you measure or it's a way of measuring, I guess. And again, we are before we even begin, we remain. I take it a type zero.
 
 [00:36:57] Michio Kaku:  
-That's right. We physicists like to measure everything in terms of energy. That's how we quantify things, including civilizations in outer space. So if you look at outer space, there must be three types of civilizations: type one, type two, type three, depending on energy output. Eventually, a civilization becomes planetary. They control the oceans. They mine the- they can mine the earth. They can mine the oceans. They control the weather, so they control all planetary energy, like volcanoes and earthquakes. That's type one. Type two is they've exhausted the power of a planet, and they start to mobilize the power of a star. They play with stars, like Star Trek. The Federation of planets would be a very typical type two civilization, where they've colonized just a few star systems. Then eventually you exhaust the power of a star, and you go to the galaxy. That's type three, where you roam the galactic space lanes, like the Empire of Empire Strikes Back. So we have planets, stars, and galaxies. But recently I was speaking in London, and a little kid comes up to me, and he says, "Professor, you're wrong. There's got to be type four." And I said, "Well, you're crazy. There's no such thing as type four. They're only planets, stars, and galaxies." And he said, "No, there's type four, the power of the continuum." And then I realized, yeah, there is something beyond galactic power, and that's dark energy, and that's the continuum. That's the power of the Q. And I realized, oh my God, there really is an extragalactic source of energy out there-dark energy-which actually makes up about 73% of the universe's energy.
+That's right. We physicists like to measure everything in terms of energy. That's how we quantify things, including civilizations in outer space. So if you look at outer space, there must be three types of civilizations: type one, type two, type three, depending on energy output. Eventually, a civilization becomes planetary. They control the oceans. They mine the- they can mine the earth. They can mine the oceans. They control the weather, so they control all planetary energy, like volcanoes and earthquakes. That's type one. Type two is they've exhausted the power of a planet, and they start to mobilize the power of a star. They play with stars, like Star Trek. The Federation of planets would be a very typical type two civilization, where they've colonized just a few star systems. Then eventually you exhaust the power of a star, and you go to the galaxy. That's type three, where you roam the galactic space lanes, like the Empire of Empire Strikes Back. So we have planets, stars, and galaxies. But recently I was speaking in London, and a little kid comes up to me, and he says, "Professor, you're wrong. There's got to be type four." And I said, "Well, you're crazy. There's no such thing as type four. They're only planets, stars, and galaxies." And he said, "No, there's type four, the power of the continuum." And then I realized, yeah, there is something beyond galactic power, and that's dark energy, and that's the continuum. That's the power of the Q. And I realized, oh my God, there really is an extragalactic source of energy out there-dark energy-which actually makes up about 73% of the universe's energy. So on this-
 
 [00:38:45] Art Bell:  
-So, dark matter.
+And dark matter?
 
 [00:38:46] Michio Kaku:  
-Yeah, well, dark matter's in there. And now, on this scale, what are we on this scale? We are type zero. We get our energy from dead plants, oil, and coal, right?
+Yeah, well, dark matter's in there.
+
+[00:38:46] Art Bell:  
+How much? How much?
+
+[00:38:48] Michio Kaku:  
+And now, on this scale, what are we on this scale? We are type zero. We get our energy from dead plants, oil, and coal, right?
 
 [00:38:56] Art Bell:  
 But we do deserve to call ourselves a civilization, Yes.
@@ -763,8 +769,8 @@ So this might have already occurred.
 [01:33:01] Michio Kaku:  
 That's right. Some people think that maybe it's already occurred because we're too stupid to know it.
 
-[01:33:07] Art Bell:  
-Right. Oh, I get it. I get it. And you know what? I wasn't worried when we started this program tonight. Now I'm worried. Professor, stay right where you are, and we will be right back. Now I'm actually worried. How about you?
+[01:33:05] Art Bell:  
+Right. Right. Oh, I get it. I get it. And you know what? I wasn't worried when we started this program tonight. Now I'm worried. Professor, stay right where you are, and we will be right back. Now I'm actually worried. How about you?
 
 [01:35:07] Ross Mitchell (recording):  
 Coming to you from geosynchronous orbit at the speed of light. This is Dark Matter with Art Bell. Do call Art, please light up the lines at 1-855-REAL-UFO. That's 1-855-732-5836.
@@ -1523,7 +1529,13 @@ That must have been some adventure. That's all I can say.
 It was, but he slammed it, his lung collapsed, and then he it was almost a week before he could get medical attention, and even though they had a doctor there, it was a harrowing experience. So safety was a big problem. And then I'll say one other thing is that it's very isolating being-even though it's a-it's an active station. When you're there, you really know that you're very, very remote from civilization. But they do have a ham station there, NPX.
 
 [02:46:45] Art Bell:  
-Oh, they do? I know. I've spoken to them. I have talked to them. All right, thank you very much for the call. Usually on TV, anyway, when a lung collapses somebody whips out a ballpoint pen unscrews the end and goes into the guy and you hear and he's been saved. Somehow I have a feeling there may be a little more to it than that. Good evening. I never know what to say. It depends on what part of the country you're in, but you're on the air on Dark Matter. I'm Art Bell.
+Oh, they do? I know.
+
+[02:46:46] Caller 6:  
+They do.
+
+[02:46:46] Art Bell:  
+I've spoken to them. I have talked to them. All right, thank you very much for the call. Usually on TV, anyway, when a lung collapses somebody whips out a ballpoint pen unscrews the end and goes into the guy and you hear and he's been saved. Somehow I have a feeling there may be a little more to it than that. Good evening. I never know what to say. It depends on what part of the country you're in, but you're on the air on Dark Matter. I'm Art Bell.
 
 [02:47:17] Caller 7 (Rafael):  
 How you doing, Art? This is Rafael from Colorado Springs.
@@ -2168,7 +2180,13 @@ All right, now I-it's offhand. I can't remember the damn thing.
 Oh,
 
 [03:25:22] Caller 20 (John):  
-But okay, well then, don't plug it. But please do a show on the sun. That would be great. I'm sure a lot of listeners would love to hear more about that.
+But, uh-
+
+[03:25:23] Art Bell:  
+Okay, well then, don't plug it.
+
+[03:25:24] Caller 20 (John):  
+But, uh, please do a show on the sun. That would be great. I'm sure a lot of listeners would love to hear more about that.
 
 [03:25:30] Art Bell:  
 Well, do you follow it? And you've got to admit that what we've got going on right now is just crazy. And that and they're talking about the next cycle being even less than this one, which would be sort of nothing.

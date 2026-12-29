@@ -1439,11 +1439,20 @@ Right.
 [01:46:48] Art Bell:  
 I think there's no question about that. Now we go to the next photograph, and this is an amazing photograph. It's a still of what was moving, and it's a very, it's a rather thick branch, and the bark is the damnedest thing I ever saw. The bark just falls away from the branch.
 
+[01:47:09] Whitley Strieber:  
+Yes.
+
 [01:47:10] Whitley Strieber:  
 This is because of the shock of the liquids leaving as steam, literally pushed the bark right off the wood of the plant.
 
 [01:47:27] Art Bell:  
-It's an amazing photograph, and the wood inside seems almost untouched. I mean, you can see the outside. Yeah, it's just remarkable.
+It's an amazing photograph, and the wood inside seems almost untouched. I mean, you can see the outside.
+
+[01:47:38] Whitley Strieber:  
+Right.
+
+[01:47:38] Art Bell:  
+Yeah, it's just remarkable.
 
 [01:47:39] Whitley Strieber:  
 It probably is almost untouched, such as the surface of the leaves of the upper surface of these leaves is pyrolyzed, and that's a biogenic ash on it. That's alumina and silica. It is literally the upper surface of the leaf, but immediately below that surface, this flash of heat and energy was so intense, but so brief, that it didn't even burn the leaf through. It just burned just the upper surface.
@@ -2718,10 +2727,10 @@ All right, thank you. I'll tell you, I do have one concern, Whitley and Dr. Leir
 I think I can probably comment on that because I've known him for a long time. He moves in some very interesting business circles,
 
 [03:16:26] Art Bell:  
-Sure.
+I'm sure.
 
 [03:16:27] Roger Leir:  
-And I think that one of his reservations is he doesn't want to antagonize people in some business relationship that he's- a deal that he's metering or putting together. I don't think that it all has to do with what somebody else wants to tell.
+And I think that one of his reservations is he doesn't want to antagonize people in some business relationship that he's- a deal that he's metering or putting together. I don't think that it at all has to do with what somebody else wants to tell.
 
 [03:16:50] Art Bell:  
 Well, I follow you there, but you know people really do want this information straight out, sort of not metered out to them in little doses. But I guess we have to take what we can get. All right. Well, listen, we- anyway, we're just about out of time. Anybody have any final words?

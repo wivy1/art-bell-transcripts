@@ -560,13 +560,19 @@ No.
 You didn't.
 
 [00:50:55] Art Bell:  
-No.
+No. Uh-uh.
 
-[00:50:55] Caller 8:  
-Uh huh. That's the problem. If you get out, of course you pay the tax and you pay, you know, the commission to the brokers and all that. That's I've got a few bucks in there.
+[00:50:56] Caller 8:  
+That's the problem. If you get out, and of course you pay the tax and you pay, you know, the commission to the brokers and all that. That's- I've got a few bucks in there, okay?
 
 [00:51:05] Art Bell:  
-If you get out, you risk penalties, particularly if you're in money funds and that sort of thing.
+If you get out, you risk penalties,
+
+[00:51:08] Caller 8:  
+Right.
+
+[00:51:08] Art Bell:  
+particularly if you're in money funds and that sort of thing.
 
 [00:51:10] Caller 8:  
 Right.
@@ -1910,10 +1916,10 @@ I'm somewhat like yourself. I'm in the middle ground. I'm not going to say yes t
 Yes.
 
 [02:37:06] Caller 29 (Chris):  
-However, I listened to that program that night in the dark, which I do. You know, I'm in bed, late hours, laying in bed, listening to your program in the dark, and it scared the heck out of me. I know.
+However, I listened to that program that night in the dark, which I do. You know, I'm in bed, late hours, laying in bed, listening to your program in the dark, and it scared the heck out of me.
 
-[02:37:18] Art Bell:  
-I had the same reaction.
+[02:37:17] Art Bell:  
+I know. I had the same reaction.
 
 [02:37:20] Caller 29 (Chris):  
 And I recommend listening to any of your programs in the dark. It intensifies what you have to say. It just does.

@@ -1924,7 +1924,7 @@ All right. All right.
 Thank you.
 
 [02:28:34] Caller 18 (Gwen):  
-Thank you.
+Thank you, Art.
 
 [02:28:34] Art Bell:  
 Yeah. What you know, I mean, having sex with the dead is so perverse, so sick, so awful that it's almost-it's beyond-it's-it's beyond discussion almost. It's almost hard to comment on. Truly. Truly. It actually gives it gives me the heebie-jeebies. This whole thing that I call the quickening gives me the heebie-jeebies. And maybe you would like to call up and say, "Hey, Art, you know, you're really out to lunch. I mean, you're picking on this and that little item, and you're drawing these things together into some sort of cataclysmic conclusion that is is not is not right." Do you feel that? Is there anybody else out there? Is there anybody out there that really feels that? Or do you have the same sort of psychic hairs standing up on the back of your neck, saying it's really going south quickly? I put it that way.

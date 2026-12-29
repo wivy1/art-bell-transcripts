@@ -504,7 +504,16 @@ Yes, in fact, it's the it is the special cyber fully illustrated version. I crea
 All right.
 
 [00:56:52] John Hogue:  
-And the book you mentioned earlier, Nostradamus: The Complete Prophecies, is not going to be out until April. April, April. I just finished it two days ago.
+And the book you mentioned earlier, Nostradamus: The Complete Prophecies, is not going to be out until April.
+
+[00:56:59] Art Bell:  
+April.
+
+[00:57:00] John Hogue:  
+I just finished it two days ago.
+
+[00:57:00] Art Bell:  
+All right.
 
 [00:57:02] Art Bell:  
 Two days ago. All right.

@@ -906,10 +906,22 @@ I know.
 This is for - this is for a grand vision on both sides, be it the light or the dark, and one person is not important enough to even be viewed as a problem. That's the saving grace here. The people we're dealing with are so incredibly insulated from the democratic ideal, from the idea that individual people, the common man, can affect change and the future and their own destiny, that they are beyond thinking that we matter. And that is the exquisite insurance that we possess because they don't think this will matter and count at all. And it's up to the Americans listening to my voice to show them that that's not quite true.
 
 [01:10:23] Art Bell:  
-All right. Give us a schedule of Pathfinder. In other words, I recall when it was launched. When is it due to arrive? Let me start. And what is it supposed to do when it gets there?
+All right. Give us a schedule of Pathfinder. In other words, I recall when it was launched. When is it due to arrive?
+
+[01:10:32] Richard C. Hoagland:  
+Let me start-
+
+[01:10:33] Art Bell:  
+And what is it supposed to do when it gets there?
 
 [01:10:36] Richard C. Hoagland:  
-Okay, let me start with the launch, and then I'm going to do this back and forth tonight so we lay the proper foundation. Fine. Again, as any good legal case,
+Okay, let me start with the launch, and then I'm going to do this back and forth tonight so we lay the proper foundation.
+
+[01:10:41] Art Bell:  
+Fine.
+
+[01:10:41] Richard C. Hoagland:  
+Again, as any good legal case,
 
 [01:10:43] Art Bell:  
 Sure,

@@ -347,7 +347,13 @@ My ears start popping at the bottom of the deep end.
 Yeah.
 
 [00:33:12] Art Bell:  
-I can't imagine 450. Oh my goodness! When somebody dives, these are just basic things I'm asking now. But if you go down 400 or 450 feet, what's the deal on coming back up?
+I can't imagine 450.
+
+[00:33:13] Jill Heinerth:  
+Yeah.
+
+[00:33:14] Art Bell:  
+Oh my goodness! When somebody dives, these are just basic things I'm asking now. But if you go down 400 or 450 feet, what's the deal on coming back up?
 
 [00:33:27] Jill Heinerth:  
 Well, you have a really long time that you have to take to carefully come up in stages. We call that decompression time,

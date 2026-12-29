@@ -1667,7 +1667,13 @@ Okay.
 I've also gone back to the 1950s on salvia divinorum, and it's pretty common.
 
 [01:49:09] Art Bell:  
-All right. Pretty common. I want to ask you a couple of questions, please. One is, by what method, if you can tell us, do you travel in time?
+All right. All right.
+
+[01:49:10] Caller 20:  
+Pretty common.
+
+[01:49:10] Art Bell:  
+I want to ask you a couple of questions, please. One is, by what method, if you can tell us, do you travel in time?
 
 [01:49:20] Caller 20:  
 By smoking salvia divinorum.
@@ -2138,7 +2144,13 @@ But I mean, if you if he's tall and you really thought he was Bigfoot, you know,
 Yeah, it's a good point, and I really appreciate it. Anything else?
 
 [02:09:17] Caller 25 (Cam):  
-Well, my shadow cat story. I bought my house some years ago, and it's an older house. And I had my friend with me, and we were taking out a temporary wall, and we pulled back the ugly paneling, and we both saw this what we thought was a cat jump out from behind the paneling in the wall and run out the front. But when we both acknowledged it to each other, we realized first of all it had no solid form. It was black. It was kind of fuzzy, and it dissipated once it got out of the room.
+Well, my shadow cat story.
+
+[02:09:18] Art Bell:  
+Yes.
+
+[02:09:18] Caller 25 (Cam):  
+I bought my house some years ago, and it's an older house. And I had my friend with me, and we were taking out a temporary wall, and we pulled back the ugly paneling, and we both saw this what we thought was a cat jump out from behind the paneling in the wall and run out the front. But when we both acknowledged it to each other, we realized first of all it had no solid form. It was black. It was kind of fuzzy, and it dissipated once it got out of the room.
 
 [02:09:48] Art Bell:  
 Ooh, that's weird.

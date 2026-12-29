@@ -203,7 +203,13 @@ I know, and there was dynamite planted at the-
 Oh yeah.
 
 [00:30:17] Art Bell:  
-Explosive planted at the base of the building and all the rest of it. I know.
+Explosive planted
+
+[00:30:18] Caller 4 (Ken):  
+Yeah.
+
+[00:30:18] Art Bell:  
+At the base of the building and all the rest of it. I know.
 
 [00:30:20] Caller 4 (Ken):  
 I mean, I don't know. You know, I'm a disabled vet. I'm fully disabled. I was Air Force myself, and I had a vet. I had a vet, another disabled vet, one day over at the VA, just looked me right in the face and say, and right in front of you know, we're sitting there waiting to get our meds and stuff, and he's telling me that you know the government did this stuff, and I'm like, you're in the wrong hospital. You need to be over at the one that the psychiatric one, you know, because I mean, it's so obvious. And like I said, they're using them for weapons now. It's proven.
@@ -1053,7 +1059,13 @@ I'm Art. George is on during the week.
 Oh, I'm sorry, Art. I was calling because I wanted to find out your opinion on the Grays.
 
 [01:37:47] Art Bell:  
-My opinion on the Grays? Well, all right. I don't really have an opinion on the Grays, other than apparently they're real. Now tomorrow night you'll have an opportunity to tap into the mind of somebody who's just written what is getting rave reviews, I might add, and is called The Grays. That's Whitley Strieber. I think he was just recently on with George, but Whitley is a very, very good friend of mine, and I'm here to tell you right now that if anybody you or I know has had an experience, a real experience with the Grays. It's Whitley Strieber. He'll be here tomorrow night. So rather than taking my limited opinion on the Grays, hang in there for Whitley Strieber at least on the first hour tomorrow night, along with open lines, which we're doing this night from Manila in the Philippines. I'm Art Bell, and this is Coast to Coast AM. Arabell in Albuquerque, New Mexico, says drugs that rip away the illusions of, in quotes, the Matrix, have to be illegal. Otherwise, we would see the reality of our surroundings as they truly are. That said, I wonder if reality, and I'll put that in quotes, is the same to all of us. By the way, you can send a fast blast to me by going to the `coasttocoastam.com` website and just typing it in. Steve in Las Vegas has done so and says, "In high school, I smoked a joint laced with PCP. Before this, I was in a state of cognitive dissonance. This is to avoid the anxiety of reality. A bad trip can be when you must confront all the negative things you purposely push out of your head." On the first no, on the wildcard line, you're on the air.
+My opinion on the Grays?
+
+[01:37:48] Caller 17 (Jason):  
+Yeah.
+
+[01:37:48] Art Bell:  
+Well, all right. I don't really have an opinion on the Grays, other than apparently they're real. Now tomorrow night you'll have an opportunity to tap into the mind of somebody who's just written what is getting rave reviews, I might add, and is called The Grays. That's Whitley Strieber. I think he was just recently on with George, but Whitley is a very, very good friend of mine, and I'm here to tell you right now that if anybody you or I know has had an experience, a real experience with the Grays. It's Whitley Strieber. He'll be here tomorrow night. So rather than taking my limited opinion on the Grays, hang in there for Whitley Strieber at least on the first hour tomorrow night, along with open lines, which we're doing this night from Manila in the Philippines. I'm Art Bell, and this is Coast to Coast AM. Arabell in Albuquerque, New Mexico, says drugs that rip away the illusions of, in quotes, the Matrix, have to be illegal. Otherwise, we would see the reality of our surroundings as they truly are. That said, I wonder if reality, and I'll put that in quotes, is the same to all of us. By the way, you can send a fast blast to me by going to the `coasttocoastam.com` website and just typing it in. Steve in Las Vegas has done so and says, "In high school, I smoked a joint laced with PCP. Before this, I was in a state of cognitive dissonance. This is to avoid the anxiety of reality. A bad trip can be when you must confront all the negative things you purposely push out of your head." On the first no, on the wildcard line, you're on the air.
 
 [01:39:52] Caller 18 (Roger):  
 Yeah, hi, Art. This is Roger from San Diego.

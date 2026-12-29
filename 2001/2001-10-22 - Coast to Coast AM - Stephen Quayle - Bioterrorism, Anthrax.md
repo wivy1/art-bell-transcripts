@@ -1058,7 +1058,7 @@ Cipro is stronger, and it's a whole different family of drugs. By the way, accor
 Why do the Russians, out of curiosity, officially say they want their diplomats out?
 
 [01:49:31] Stephen Quayle:  
-Art. I got to tell you something. I think that it goes back to what their lady who is so accurate predicted. She knows there's going to be additional attacks on those countries.
+Well, Art, I got to tell you something. I think that it goes back to what their lady who is so accurate predicted. She knows there's going to be additional attacks on those countries.
 
 [01:49:40] Art Bell:  
 No, no, no, no. I'm asking, what are they saying officially? I mean, such an action is obviously going to be considered to be provocative. I consider it quite provocative. So, what are they covering with? Why are they saying they're doing this?

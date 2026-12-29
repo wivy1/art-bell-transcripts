@@ -66,10 +66,16 @@ The way you ultimately had to
 Exactly, and since then we found out some other stuff too.
 
 [00:14:33] Art Bell:  
-Okay, but let's not jump ahead. Go to the beginning. You moved into the house, lucky to get in. Sherry didn't much like it,
+Okay, but let's not jump ahead. Go to the beginning. You moved into the house,
+
+[00:14:37] Ken:  
+Yeah.
+
+[00:14:38] Art Bell:  
+Lucky to get in. Sherry didn't much like it, but
 
 [00:14:41] Ken:  
-But you know, a little work and fix it up some, you know, it might you know come around. You know, feel a little better.
+You know, a little work and fix it up some, you know, it might you know come around. You know, feel a little better.
 
 [00:14:47] Art Bell:  
 Right.
@@ -378,10 +384,22 @@ It was. I was just up in the bedroom, and it was just ow, you know.
 You mean just you were standing, laying down in bed?
 
 [00:29:05] Sherry:  
-I was standing in the bedroom, and it was just a, and you know, just pain in my back, and so I went downstairs and had Ken lift my shirt up to look at my back, and there, there it was.
+I was standing in the bedroom, and it was just a, and you know, just pain in my back, and so I went downstairs and had Ken lift my shirt up to look at my back, and
+
+[00:29:16] Art Bell:  
+Right.
+
+[00:29:17] Sherry:  
+There, there it was.
 
 [00:29:18] Art Bell:  
-And there's a bite mark that takes six weeks to heal.
+And there's a bite mark
+
+[00:29:19] Sherry:  
+Mm-hmm.
+
+[00:29:20] Art Bell:  
+That takes six weeks to heal?
 
 [00:29:21] Sherry:  
 It took six weeks, and he kept putting peroxide, and it, you know, it was quite something.
@@ -1313,7 +1331,13 @@ And my I'm on my knees on the bed, and I'm about a foot and a half away from thi
 Right,
 
 [01:12:31] Caller 1 (Doug):  
-Going up the center of his body. And he was wearing like a white cassock, I think it's called. I wore one when I was an altar boy. I go up. It gets to his chest, and my eye my eyes start going down to his right side because his arms were held out. So my eyes are going down his left arm, and right before I would have got to see his hand, it let me go, or I-I don't know what happened, but I ran. I end up jumping out of bed and running.
+Going up the center of his body. And he was wearing like a white cassock, I think it's called. I wore one when I was an altar boy.
+
+[01:12:39] Art Bell:  
+Mm-hmm.
+
+[01:12:40] Caller 1 (Doug):  
+I go up. It gets to his chest, and my eye my eyes start going down to his right side because his arms were held out. So my eyes are going down his left arm, and right before I would have got to see his hand, it let me go, or I-I don't know what happened, but I ran. I end up jumping out of bed and running.
 
 [01:13:01] Art Bell:  
 Logical reaction.
@@ -2973,7 +2997,13 @@ Back now into the night. Here's an interesting fast blast from Daniel in Reedley
 Oh, that sounds that sounds exactly right.
 
 [02:34:52] Art Bell:  
-So you are absolutely certain these people were lifted up vertically?
+So you are absolutely certain
+
+[02:34:56] Caller 14:  
+Oh yeah.
+
+[02:34:56] Art Bell:  
+These people were lifted up vertically?
 
 [02:34:59] Caller 14:  
 Well, how easily could you jump straight up with somebody else beside you, both of you in one motion, jump straight up, and then go backwards without any visible effort? Could you do that?

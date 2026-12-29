@@ -2046,7 +2046,7 @@ Yes.
 One would have time to reflect. One would have time, in particular, I think, to reflect on the patterns of one's or the patterns of one's own life. And so I don't see in this an inherent threat to religiosity or spirituality. I do see a threat, piecemeal, as it were, vis-à-vis certain doctrines and cherished beliefs, particularly in the realm of what we would commonly call metaphysics, you know, where you think you can properly draw a line between what is proper and right and natural, and what is improper and wrong and unnatural. And those are fierce distinctions in the minds of some people, and they tend to run in the face of scientific procedure because they're not scientific concepts. And whenever religion and science get into conflict, except in the political way, it's religion that loses. I think the literal interpretation of religious doctrine is a misinterpretation of what religion really is all about. But I won't go into that.
 
 [02:49:02] Art Bell:  
-All right. Well, let's come back to the wallet for a second. Here's a fact, straightforward, from Louise. Thank you, Louise. It just says, "Kids can't wait now till their parents kick the bucket to get their money." Curious. That's probably true, isn't it?
+All right. Well, let's come back to the wallet for a second. Here's a fax, straightforward, from Louise. Thank you, Louise. It just says, "Kids can't wait now till their parents kick the bucket to get their money." Period. That's probably true, isn't it?
 
 [02:49:21] Vernon A. Howard:  
 Well, there is that wonderful book out there. I forget who wrote it called "Die Broke," which advocates a different approach to personal finance.

@@ -1943,7 +1943,13 @@ Well, you know, the whole field of what's called psychoneuroimmunology now sort 
 Uh-huh.
 
 [02:34:24] John E. Haaland:  
-But about one third of everything going on in your body is influenced by how you think about it, by your mind. And if everybody truly managed that one third, you know, it would be an enormous impact on the healthcare system. It certainly would. And the surgeons and doctors who are using these tactics have enormously greater success.
+But about one third of everything going on in your body is influenced by how you think about it, by your mind. And if everybody truly managed that one third, you know, it would be an enormous impact on the healthcare system.
+
+[02:34:40] Art Bell:  
+It certainly would.
+
+[02:34:41] John E. Haaland:  
+And the- and the surgeons and doctors who are using these tactics have enormously greater success.
 
 [02:34:46] Art Bell:  
 But they have a vested interest in thoroughly ignoring that possibility, don't they?

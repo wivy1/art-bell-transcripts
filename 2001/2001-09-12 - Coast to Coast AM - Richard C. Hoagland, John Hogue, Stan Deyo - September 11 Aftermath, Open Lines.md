@@ -48,6 +48,12 @@ Welcome to the program. How's all of this going down there?
 [00:23:51] Caller 1 (Max):  
 Oh, it's amazing. I mean, everybody's apoplectic here as well. It's filling the newspapers. We're on heightened security. Our airports and federal the federal building has been on heightened security as well, so we're probably reacting to it about like everywhere else in the country.
 
+[00:24:06] Art Bell:  
+Mm-hmm.
+
+[00:24:07] Caller 1 (Max):  
+But-
+
 [00:24:08] Art Bell:  
 Except that the Virgin Islands, kind of like my situation here, depends a great deal on air freight. Both we depend on truck freight, but there on the Virgin Islands, I would think that you all depend extraordinarily on air freight coming in, don't you?
 
@@ -1432,10 +1438,10 @@ And you know I have a 12 year or 12 month old son, and I look at him and I think
 All right. Well, listen, I've got to go. Good luck with your cold.
 
 [02:00:17] Caller 17 (Jean):  
-I'll take care.
+Thank you.
 
-[02:00:19] Art Bell:  
-That sounds like you're really coming down with something. In the case of they're hiding behind innocent individuals, then you have collateral damage, because it is an act of war, and it does not stop us. The fact that they would hide behind innocence does not and should not stop us, in my opinion. We do what we have to do. We respond. We take a calculated action. But part of the mix for us, for our country, just absolutely has got to be the intent not to try and kill civilians. That's not us. I don't want it to be us. I don't think most of you really, when you think about it, want it to be us. Do you really? I see some primitive heads out there shaking. Yes. I understand the emotion, but I think once you've thought it over a little bit, you'll understand that there are ways to accomplish what we need to do without doing that. I hope so. Anyway. I'm Art Bell from the High Desert. This is Coast to Coast AM, raging through the night.
+[02:00:18] Art Bell:  
+Yeah, take care. That sounds like you're really coming down with something. In the case of they're hiding behind innocent individuals, then you have collateral damage, because it is an act of war, and it does not stop us. The fact that they would hide behind innocence does not and should not stop us, in my opinion. We do what we have to do. We respond. We take a calculated action. But part of the mix for us, for our country, just absolutely has got to be the intent not to try and kill civilians. That's not us. I don't want it to be us. I don't think most of you really, when you think about it, want it to be us. Do you really? I see some primitive heads out there shaking. Yes. I understand the emotion, but I think once you've thought it over a little bit, you'll understand that there are ways to accomplish what we need to do without doing that. I hope so. Anyway. I'm Art Bell from the High Desert. This is Coast to Coast AM, raging through the night.
 
 [02:02:14] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
@@ -1583,7 +1589,13 @@ Yes.
 Eliminate them from the face of the planet.
 
 [02:14:14] Art Bell:  
-Yes. You don't hear a lot of talk in Washington right now about bringing these people to justice. Yeah. Which means we're going to go get them and put them on trial in you know the court of the Hague or something or another. Even back in the states, forget that. Let's go kill them.
+Yes. You don't hear a lot of talk in Washington right now about bringing these people to justice. You know,
+
+[02:14:22] Caller 20 (Vince):  
+Right.
+
+[02:14:22] Art Bell:  
+Which means we're going to go get them and put them on trial in you know the court of the Hague or something or another. Even back in the states, forget that. Let's go kill them.
 
 [02:14:33] Caller 20 (Vince):  
 And I think that the ones that they find in the United States who are part of this, they should turn over to the military and do what we do with enemy soldiers. Where we are at war, we have war declared on us. Just like when Japan dropped the bomb bombs on Pearl Harbor, it is no different.

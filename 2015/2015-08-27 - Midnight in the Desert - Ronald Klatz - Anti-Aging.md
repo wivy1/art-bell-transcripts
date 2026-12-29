@@ -1673,8 +1673,8 @@ Ours are clean. Our radio waves,
 [01:41:11] Ronald Klatz:  
 Yours are healthy, but the environment we live in is polluted to the max, and it's taking an effect on health across the board, and people need to wake up to that because even with the best drug therapies, with the best exercise, and with the best lifestyle, if you don't clean up your environment, you're in big big deep doo-doo.
 
-[01:41:38] Art Bell:  
-All right, let's go to Skype and Anthony. Anthony, you're on.
+[01:41:37] Art Bell:  
+Mm-hmm. All right, let's go to Skype and Anthony. Anthony, you're on the air.
 
 [01:41:43] Caller 4 (Anthony):  
 Hello, how are you?
@@ -1853,8 +1853,8 @@ I believe he is.
 [01:48:52] Caller 6 (Pam):  
 Yeah, and same with USDA.
 
-[01:48:54] Art Bell:  
-Ma'am, are you asking? Are they safe? Are they dangerous? Are they good? Are they bad? What? What?
+[01:48:53] Art Bell:  
+So are you asking- Ma'am, are you asking? Are they safe? Are they dangerous? Are they good? Are they bad? What? What?
 
 [01:48:59] Caller 6 (Pam):  
 I think my opinion is you know I want his opinion.
@@ -1863,7 +1863,7 @@ I think my opinion is you know I want his opinion.
 Well then, good. Make it a question.
 
 [01:49:05] Caller 6 (Pam):  
-What I want to know is how this affects you know any kind of new medical longevity breakthrough, whether it is defeating the purpose.
+Okay, uh, what I want to know is how this affects you know any kind of new medical longevity breakthrough, whether it is defeating the purpose.
 
 [01:49:19] Art Bell:  
 All right. All right.

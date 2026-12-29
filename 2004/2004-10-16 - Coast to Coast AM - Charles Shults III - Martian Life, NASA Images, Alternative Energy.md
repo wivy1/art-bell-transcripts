@@ -1213,7 +1213,19 @@ That's correct. You accelerate to the halfway point, turn your engines off, turn
 Holy mackerel! And this could be accomplished with an engine, a boiler type engine. Which well,
 
 [02:01:05] Charles Shults III:  
-It's a little more to it than that. You would have a solar collector that was like a thin Mylar silvered mirror. Yes. You'd run the typical steam powered generator, as I mentioned earlier, for the power stations. Yes. But now your electrical power would be directed through an engine. For instance, you've seen people welding, and a tungsten arc can get very hot.
+It's a little more to it than that. You would have a solar collector that was like a thin Mylar silvered mirror.
+
+[02:01:11] Art Bell:  
+Yes.
+
+[02:01:11] Charles Shults III:  
+You'd run the typical steam powered generator, as I mentioned earlier, for the power stations.
+
+[02:01:16] Art Bell:  
+Yes.
+
+[02:01:17] Charles Shults III:  
+But now your electrical power would be directed through an engine. For instance, you've seen people welding, and a tungsten arc can get very hot.
 
 [02:01:23] Art Bell:  
 Sure.

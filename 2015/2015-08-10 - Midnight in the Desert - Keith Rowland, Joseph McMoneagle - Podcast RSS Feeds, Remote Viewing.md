@@ -86,7 +86,13 @@ All the shows that we've done.
 The shows, right? It's gonna go back to the website. It's gonna get a list of the shows. It's gonna download it into your iPhone, iPad, and it'll give you a new entry for a new RSS subscription podcast subscription on the left-hand column, and then it will start listing the individual episodes in the right-hand column. And usually, by default, the first time you put in a new podcast that you want to listen to, it'll go ahead and download the first episode. So that may happen automatically. Now, if you've used this podcast player on your iPhone, iPad for other things in the past, this is just going to add to the list. It's just going to put it in the list at the top or the bottom of your list. I forget which it is, and it'll just add it to what you already have. And whatever your settings are, the same settings will apply because you can do things like how many episodes do you want to list, how many episodes do you want to automatically download, how often do you want to check for new episodes. A lot of little tweakers you can do. I'll leave that to the user to figure out their best way.
 
 [00:08:44] Art Bell:  
-It is incredibly cool. I know it sounds kind of complicated when Keith talks about it, but it's not. And once you've done it, it is so cool. It is so cool. Trust me on this. All right, now if you're not an Apple user, that was good for all the Apple people. Next comes Android.
+It is incredibly cool. I know it sounds kind of complicated when Keith talks about it, but it's not. And once you've done it, it is so cool. It is so cool. Trust me on this. All right, now if you're not an Apple user, that was good for all the Apple people.
+
+[00:09:01] Keith Rowland:  
+Yeah.
+
+[00:09:01] Art Bell:  
+Next comes Android.
 
 [00:09:04] Keith Rowland:  
 Yes, Android. Since Android is, you know, has a variety of browsers, has a variety of podcast players, they don't really have a default one. So if you're browsing around in Chrome and you find a link and you click it, it's just not going to automatically go to some Android podcast player. You get to pick which one you would like. We have one that we've tested that we think is the best one to start with. You might like something better later.
@@ -1422,7 +1428,19 @@ Okay. My name is Julia, and all right. First, I'd like to thank you so very much
 Thank you.
 
 [01:56:01] Caller 5 (Julia):  
-You throughout my lifetime have just expanded my mind, as have you, Mr. McMoneagle. I spoke to you about 10 years ago at a Gateway program, and so and it's good. It's really good that you're still out there as well. All right. So I have a three-part question, and then I guess I'll take my answer off the air. First off, it has to do with like the limits of remote viewing. I think limits are important, so that when we know what they are, we can transcend them and go beyond boundaries. So in the first one, there was a remote viewer on the unit named David Morehouse, and he came up with. He said that there was somebody that had developed a system that was an alarm system for remote viewers.
+You throughout my lifetime have just expanded my mind,
+
+[01:56:05] Art Bell:  
+Thank you.
+
+[01:56:06] Caller 5 (Julia):  
+As have you, Mr. McMoneagle. I spoke to you about 10 years ago at a Gateway program,
+
+[01:56:11] Joseph McMoneagle:  
+Uh-huh.
+
+[01:56:11] Caller 5 (Julia):  
+And so and it's good. It's really good that you're still out there as well. All right. So I have a three-part question, and then I guess I'll take my answer off the air. First off, it has to do with like the limits of remote viewing. I think limits are important, so that when we know what they are, we can transcend them and go beyond boundaries. So in the first one, there was a remote viewer on the unit named David Morehouse, and he came up with. He said that there was somebody that had developed a system that was an alarm system for remote viewers.
 
 [01:56:45] Art Bell:  
 Okay, real quick, we're up on a break here. What's number three?

@@ -782,7 +782,19 @@ Oklahoma. I know the late Joe Pyne from the Korean War. He exposed the some of t
 I remember Joe Pyne.
 
 [00:52:35] Caller 7:  
-Yeah, well he exposed. It was called Tony the Phony, and it was in the Philippines. It was somebody who was supposed to be healing, but he wasn't really doing it. They were reaching in the fatty tissue of someone's stomach. Yep. Yeah, that was what it was.
+Yeah, well he exposed. It was called Tony the Phony, and it was in the Philippines. It was somebody who was supposed to be healing, but he wasn't really doing it. They were reaching in the fatty tissue of-
+
+[00:52:46] Art Bell:  
+Yep.
+
+[00:52:47] Caller 7:  
+Someone's stomach.
+
+[00:52:48] Art Bell:  
+Yep.
+
+[00:52:48] Caller 7:  
+Yeah, that was what it was.
 
 [00:52:49] Art Bell:  
 Yeah, I remember. Star, you want to comment on that? I mean, they really have exposed some of that as fraud, and if there is some real stuff going on over there, I suppose its credibility has been damaged.

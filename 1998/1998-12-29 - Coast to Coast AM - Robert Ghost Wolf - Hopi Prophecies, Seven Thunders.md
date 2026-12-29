@@ -155,7 +155,19 @@ It's 4 degrees, Art. It's freezing over here, buddy.
 You can have it. It's 40 degrees here.
 
 [00:14:37] Caller 3 (David):  
-I'll email you- or I'll airmail it to you. How's that? Hey, I got a couple things for you today. It's been a while since I called you. First of all, I think we should do that Satan hotline again. The one you did with the Antichrist hotline. It's been a while since you've done that.
+I'll email you- or I'll airmail it to you. How's that?
+
+[00:14:40] Art Bell:  
+Mm-hmm.
+
+[00:14:41] Caller 3 (David):  
+Hey, I got a couple things for you today.
+
+[00:14:43] Art Bell:  
+Sure.
+
+[00:14:43] Caller 3 (David):  
+It's been a while since I called you. First of all, I think we should do that Satan hotline again. The one you did with the Antichrist hotline. It's been a while since you've done that.
 
 [00:14:53] Art Bell:  
 You're quite correct, and I have it planned for the new year. We will, of course, do an Antichrist line.

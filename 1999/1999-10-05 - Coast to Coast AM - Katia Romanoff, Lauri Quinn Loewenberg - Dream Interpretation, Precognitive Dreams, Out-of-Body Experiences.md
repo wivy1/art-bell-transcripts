@@ -1427,7 +1427,7 @@ Well, whenever we're flying and then we start to plunge to lose altitude, it can
 Yeah, but this guy's a predator.
 
 [01:46:25] Katia Romanoff:  
-Yeah, and birds symbolize spiritual freedom, freedom from material ties, and a predatory bird eating-you know-we're all life eats. Okay, we eat. What has to die to feed all of us? Just because-
+Yeah, and birds symbolize spiritual freedom and freedom from material ties, and a predatory bird eating-you know, we're all- Life eats. Okay, we eat. What, what has to die to feed all of us? Just because-
 
 [01:46:42] Art Bell:  
 Sometimes it sucks.

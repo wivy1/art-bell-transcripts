@@ -941,13 +941,25 @@ You don't even, you know, you have people that even when you don't agree with th
 No, no, no.
 
 [00:49:55] Neil Slade:  
-It is. It's a- it's an intelligent discussion in which you respect whatever anyone has to say, no matter how different it is from your opinion. And that's pure frontal lobe type of behavior. And it's such a pleasure to be a part of, to be able to talk with you, and to turn on my radio every night and listen to this.
+It is. It's a- it's an intelligent discussion in which you respect whatever anyone has to say, no matter how different it is from your opinion. And that's pure frontal lobes type of behavior.
+
+[00:50:08] Art Bell:  
+Good.
+
+[00:50:08] Neil Slade:  
+And it's such a pleasure to be a part of, to be able to talk with you, and to turn on my radio every night and listen to this.
 
 [00:50:19] Art Bell:  
-All right, that's enough talking.
+All right, that's enough sucking up.
 
 [00:50:20] Neil Slade:  
-Okay. Anyway. All right. So anyway, but anyway, that's a good analogy, a difference that people can understand between reptile and frontal lobes. Okay. Okay. We'll get. Well, let's go back to our apple here.
+Okay. Anyway.
+
+[00:50:21] Art Bell:  
+All right. So anyway, so-
+
+[00:50:22] Neil Slade:  
+But anyway, that's a good analogy, a difference that people can understand between reptile and frontal lobes. Okay. Okay. We'll get. Well, let's go back to our apple here.
 
 [00:50:32] Art Bell:  
 Yes. Back to the apple.
@@ -1433,7 +1445,13 @@ And I put in the center of the viewfinder a good cloud-edged area. Okay. And you
 Right.
 
 [01:27:31] Neil Slade:  
-Then I said, okay, now I'm going to punch a hole in the middle of this cloud bank without disturbing any of the surrounding cloud formation. And I just focused the energy coming out of my frontal lobes. I click my amygdala forward, which is the gateway switch, so the energy gets past the reptile brain, past the mammal brain, and then out from the frontal lobes, concentrated on this area. Within three minutes, really to my surprise, because I thought it would take longer than this, a huge gaping hole appears right in the middle of this cloud bank, and the surrounding clouds are for the most part really they're completely undisturbed. So you can see that the wind is not blowing clouds across the sky. What you see is it's like somebody's taking a spoon and swirling in the middle of the clouds, and the cloud and there's a hole that appears and the cloud in the middle vaporizes. And the- on the website, what we did is we took a GIF file. So we took a- like a- we had a Snappy, as a matter of fact. We used
+Then I said, okay, now I'm going to punch a hole in the middle of this cloud bank without disturbing any of the surrounding cloud formation. And I just focused the energy coming out of my frontal lobes. I click my amygdala forward, which is the gateway switch, so the energy gets past the reptile brain, past the mammal brain, and then out from the frontal lobes, concentrated on this area. Within three minutes, really to my surprise, because I thought it would take longer than this, a huge gaping hole appears right in the middle of this cloud bank, and the surrounding clouds are for the most part really they're completely undisturbed. So you can see that the wind is not blowing clouds across the sky.
+
+[01:28:20] Art Bell:  
+Yeah.
+
+[01:28:20] Neil Slade:  
+What you see is it's like somebody's taking a spoon and swirling in the middle of the clouds, and the cloud and there's a hole that appears and the cloud in the middle vaporizes. And the- on the website, what we did is we took a GIF file. So we took a- like a- we had a Snappy, as a matter of fact. We used
 
 [01:28:45] Art Bell:  
 Right.
@@ -3043,8 +3061,8 @@ Right. Have you just started conducting?
 [03:11:13] Caller 24 (Amy):  
 No, actually, I've been conducting a while.
 
-[03:11:16] Neil Slade:  
-I think what you can you have to convert the fear into positive energy. And I've even heard from people like Jimmy Page, and he suffers from terrible stage fright. And but he says, you know, what I do is I try to use that all that extra energy and channel it into positive energy that I can then share with the audience. So if you can visualize the all that nervous energy and clicking it forward and moving it out towards the audience and sharing that adrenaline rush and turning it around, see, just switching the gear. You take your amygdala just like for a gear shift, and you it's clicked into reverse. You click it forward, and then you send the energy out forward. And if you also visualize, using the imaginative parts of your frontal lobes, visualize the way you want it to be, and keep that picture in your mind. And write it down. Write down a scenario in a notebook, and keep working on the visualization and reprogram your brain. And eventually, what will happen is the physical reality will catch up with what you are constructing in your abstract, synthesized frontal lobe thoughts.
+[03:11:15] Neil Slade:  
+Yeah. I think what you can- you have to convert the fear into positive energy. And I've even heard from people like Jimmy Page, and he suffers from terrible stage fright. And but he says, you know, what I do is I try to use that all that extra energy and channel it into positive energy that I can then share with the audience. So if you can visualize the all that nervous energy and clicking it forward and moving it out towards the audience and sharing that adrenaline rush and turning it around, see, just switching the gear. You take your amygdala just like for a gear shift, and you it's clicked into reverse. You click it forward, and then you send the energy out forward. And if you also visualize, using the imaginative parts of your frontal lobes, visualize the way you want it to be, and keep that picture in your mind. And write it down. Write down a scenario in a notebook, and keep working on the visualization and reprogram your brain. And eventually, what will happen is the physical reality will catch up with what you are constructing in your abstract, synthesized frontal lobe thoughts.
 
 [03:12:37] Caller 24 (Amy):  
 Okay.
@@ -3281,7 +3299,19 @@ I've had a question troubling me for a couple of years now. I had tried acid for
 Saw it go down where it came up.
 
 [03:20:44] Caller 27 (Melissa):  
-I saw the sun go down in the east instead of in the west, the exact same place. And what troubled me the most about this was I could have dismissed it I guess as a flashback or of as my mind still being altered I guess. But my friend who had not taken the drug with me saw it before I did even, and I've always just kind of gone back to that in my head to this instance, and I was wondering if you could give me any insight as to how both of us were able to see this strange thing when we were on such different wavelengths at the time.
+I saw the sun go down in the east instead of in the west, the exact same place. And what troubled me the most about this was I could have dismissed it I guess as a flashback or of as my mind still being altered I guess.
+
+[03:20:57] Neil Slade:  
+Yeah.
+
+[03:20:57] Caller 27 (Melissa):  
+But my friend who had not taken the drug with me saw it before I did even.
+
+[03:21:03] Neil Slade:  
+Huh.
+
+[03:21:04] Caller 27 (Melissa):  
+And I've always just kind of gone back to that in my head to this instance, and I was wondering if you could give me any insight as to how both of us were able to see this strange thing when we were on such different wavelengths at the time.
 
 [03:21:17] Neil Slade:  
 Yeah, I don't really have an explanation for it. I do know, and I've had a fair amount of experience with the kind of substances you're talking about in the past. I had an experience where my friend and I both could read each other's minds at the peak of this kind of experience, and we stopped being two different people. We became one mind that was floating in the center of the room, and it was something I will never ever forget.

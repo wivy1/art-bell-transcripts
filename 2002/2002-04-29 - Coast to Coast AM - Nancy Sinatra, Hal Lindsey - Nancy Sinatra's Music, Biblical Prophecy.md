@@ -137,7 +137,13 @@ Well, I got lucky. I hooked up with two brilliant people, Lee and Billy. And the
 Yeah, yeah, yeah, and you know it when it's happening. You can feel it. It's just like you're on. Oh man, it's just happening, and you can feel it deep in your bones, and you know it's happening, and it's right.
 
 [00:12:13] Nancy Sinatra:  
-I felt like that with a couple of the things we did for the new album, which when we were in the studio, the magic was there. The new tracks when we did Hotel California and 99 Miles from L.A., I got the same goosebumps. You know where the hair on your neck stands up.
+I felt like that with a couple of the things we did for the new album, which when we were in the studio, the magic was there.
+
+[00:12:21] Art Bell:  
+Uh-huh.
+
+[00:12:22] Nancy Sinatra:  
+The new tracks when we did Hotel California and 99 Miles from L.A., I got the same goosebumps. You know where the hair on your neck stands up.
 
 [00:12:31] Art Bell:  
 California Girls, a CD, right?

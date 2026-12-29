@@ -2575,6 +2575,9 @@ Tell, tell, tell me.
 [03:01:40] Art Bell:  
 All right, hold on, caller, hold on.
 
+[03:01:41] Caller 10 (Bill):  
+I'm sorry, I'm sorry.
+
 [03:01:42] Malachi Martin:  
 Wait a moment. You say that the modern astronomers say that the universe is teeming with intelligent life. Who- what astronomer says that?
 

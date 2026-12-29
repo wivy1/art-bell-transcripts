@@ -1827,10 +1827,10 @@ Well, she
 The true depths.
 
 [01:46:48] Caller 22 (Cletus):  
-She said, "Well, she said that it's like a little monkey and it eats cars and it eats like." Doesn't
+She said, "Well, she said that it's like a little monkey and it eats cars and it eats like, I don't know, Latin American-"
 
 [01:46:54] Art Bell:  
-Eat cars. It scratched up a car down in Florida.
+Doesn't eat cars. It scratched up a car down in Florida.
 
 [01:46:58] Caller 22 (Cletus):  
 Okay. Well, she said it. I thought she read it in tabloids. I didn't listen to that part of your show. I never heard that.

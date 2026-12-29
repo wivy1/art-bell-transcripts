@@ -500,7 +500,13 @@ Dave Mulvey coming up. He heads the educational portion of the Monroe Institute.
 Well, not head exactly, but I am one of the trainers for the educational programs at the institute.
 
 [00:45:39] Art Bell:  
-Fine, David. Yeah. Now you take the science, and you apply it. How do you do that?
+Fine, David.
+
+[00:45:41] Dave Mulvey:  
+Yeah.
+
+[00:45:41] Art Bell:  
+And now you take the science, and you apply it. How do you do that?
 
 [00:45:48] Dave Mulvey:  
 Well, that's correct. We have four basic programs. And well, one is a basic introductory program for people, and then we have three graduate programs. And we use this Hemi-Sync technology to give people a set of mental tools. There's a understandable conception, perhaps a misconception out there, oftentimes, that the programs are about the out-of-body experience. That's what Mr. Monroe is so well noted for. However, the programs are much more detailed than that, and much more about a personal exploration of oneself.

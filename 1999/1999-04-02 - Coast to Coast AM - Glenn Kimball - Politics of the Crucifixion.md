@@ -400,7 +400,13 @@ Well, I often have asked that question to myself. But the reality of the matter 
 Well, it is, and how could they regard miracles as anything less than a validation of something they should be involved in, worshiping, understanding, being part of, and yet they're not?
 
 [00:43:03] Glenn Kimball:  
-Well, they believe in miracles from their own prophets as well, and so I imagine that that's part of their thinking pattern is that.
+Well, they believe in miracles from their own prophets as well, and so I imagine that that's part of their thinking pattern-
+
+[00:43:13] Art Bell:  
+Ah.
+
+[00:43:13] Glenn Kimball:  
+Is that-
 
 [00:43:14] Art Bell:  
 Well, if you're fair as an investigator, then do you look into the miracles claimed by the Hindus, and do you find the same sort of documentation and support?
@@ -742,10 +748,10 @@ Art, I'm as curious as you are. I would walk into the face of death itself to fi
 You might indeed, and I might too.
 
 [01:19:46] Glenn Kimball:  
-Yes, I think we'd have to hold hands.
+Yes, I think we'd have to hold hands. You first.
 
-[01:19:49] Art Bell:  
-You first. Now it says here. Now, is it possible that one of the reasons that Pilate didn't want to kill Jesus is that Jesus was in fact a Roman citizen? And what is it that you're suggesting made Jesus a citizen of Rome?
+[01:19:53] Art Bell:  
+Now it says here. Now, is it possible that one of the reasons that Pilate didn't want to kill Jesus is that Jesus was in fact a Roman citizen? And what is it that you're suggesting made Jesus a citizen of Rome?
 
 [01:20:10] Glenn Kimball:  
 Well, Jesus's foster father. Remember that Jesus's earthly father, Joseph, who was married to the Virgin Mary, died when Jesus was about 14 or 15 years old.
@@ -1143,7 +1149,13 @@ Well, you know we can talk about a number of people who've had a variety of near
 Yes.
 
 [01:50:46] Glenn Kimball:  
-Doctor Ritchie talks about his visit to the place of torment in the plains of the wilderness of mortality, and this phenomena is common in a near-death experience where they talk about a place where people are in torment and having troubles.
+Doctor Ritchie talks about his visit to the place of torment in the plains of the wilderness of mortality, and this phenomena is common in a near-death experience where they talk about a place where people are in torment and-
+
+[01:51:04] Art Bell:  
+Yes.
+
+[01:51:05] Glenn Kimball:  
+Having troubles.
 
 [01:51:06] Art Bell:  
 Yes.

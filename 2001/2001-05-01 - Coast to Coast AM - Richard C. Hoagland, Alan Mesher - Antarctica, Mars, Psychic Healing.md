@@ -398,10 +398,16 @@ Yeah.
 Pay attention carefully, everybody. And they uploaded all new software. So nothing on those computers that existed last week exists this week.
 
 [00:30:43] Art Bell:  
-Or nothing they don't want there.
+Or nothing they don't want there. Let's put it that way.
 
 [00:30:45] Richard C. Hoagland:  
-That they don't want Mr. Tito to see. Now, what do you suppose we're doing upstairs, our NASA, that an American citizen- remember, this is a guy who is worth what? About a billion.
+That they don't want Mr. Tito to see.
+
+[00:30:48] Art Bell:  
+Oh boy.
+
+[00:30:49] Richard C. Hoagland:  
+Now, what do you suppose we're doing upstairs, our NASA, that an American citizen- remember, this is a guy who is worth what? About a billion.
 
 [00:30:58] Art Bell:  
 I don't know what he's worth.
@@ -467,7 +473,13 @@ James Cameron.
 Really?
 
 [00:32:16] Richard C. Hoagland:  
-Yep. You know, James Cameron did The Abyss, and he did, you know, what is it? Oh, come on, my mind is going. Help, help! You know, he did a lot of good stuff. The, you know, the Titanic.
+Yep. You know, James Cameron
+
+[00:32:18] Art Bell:  
+Oh yes.
+
+[00:32:18] Richard C. Hoagland:  
+Did The Abyss, and he did, you know, what is it? Oh, come on, my mind is going. Help, help! You know, he did a lot of good stuff. The, you know, the Titanic.
 
 [00:32:31] Art Bell:  
 Right.
@@ -974,7 +986,13 @@ I think so.
 And many of the people that do succeed are decent. Not all of them are horrible.
 
 [00:56:04] Art Bell:  
-Boy, boy, do we have a terrible phone line, Alan? Just terrible. All right. Well, I will allow there are no doubt some, but we stray a bit. The purpose of life. So the purpose of life, then, is to succeed while remaining, what, somewhat level with yourself in terms of your karma, that kind of thing?
+Boy, boy, do we have a terrible phone line,
+
+[00:56:07] Alan Mesher:  
+Yeah.
+
+[00:56:08] Art Bell:  
+Alan. Just terrible. All right. Well, I will allow there are no doubt some, but we stray a bit. The purpose of life. So the purpose of life, then, is to succeed while remaining, what, somewhat level with yourself in terms of your karma, that kind of thing?
 
 [00:56:28] Alan Mesher:  
 Well, so karma is an interesting thing. Yes, to stay level with yourself, but karma also means that you can't talk about karma without also talking about free will. And we all have free will. I mean, the game of life is really quite an exquisite game. Let's talk about that for a minute because that could be part of the discussion here.
@@ -2312,10 +2330,10 @@ Because people are not rational all the time by a long shot.
 Well, yeah, but the irrationality is handled by the first two.
 
 [02:15:19] Art Bell:  
-I see.
+I see. All right.
 
-[02:15:20] Caller 2:  
-All right. Okay. Now, the myopic, hateful cyclops has one eye. He has an instinctual and emotional soul. And those who have gone beyond reason are described as having a third eye.
+[02:15:21] Caller 2:  
+Okay. Now, the myopic, hateful cyclops has one eye. He has an instinctual and emotional soul. And those who have gone beyond reason are described as having a third eye.
 
 [02:15:33] Art Bell:  
 Ah, yes. So we go from one eye to three eyes depending on the level of ascension.

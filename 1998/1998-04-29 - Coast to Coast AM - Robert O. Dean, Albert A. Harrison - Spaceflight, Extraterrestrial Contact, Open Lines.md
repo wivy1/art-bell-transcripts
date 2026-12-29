@@ -1094,10 +1094,10 @@ Hi, Jim.
 Listen, I had a question, Art. You had said that a lot of your faxes and emails are from people of the religious nature who believe that
 
 [01:54:29] Art Bell:  
-Fundamentalists. About twenty. Yeah,
+Fundamentalists. About twenty- about twenty percent.
 
-[01:54:29] Caller 9 (Jim):  
-Anything that comes from outer space would be of the devil.
+[01:54:30] Caller 9 (Jim):  
+Yeah, anything that comes from outer space would be of the devil.
 
 [01:54:33] Art Bell:  
 That's right.

@@ -1166,7 +1166,13 @@ Pretty much a potpourri. Old, new, dirty, clean. They weren't out of circulation
 Chased out of the house.
 
 [02:06:47] Barry Taff:  
-Chased. In fact, an ice tray flew at them. A napkin flew at them when they ran out of the front of the house. Connie Fox, the newswoman, newscaster, there was a Z-shaped stairwell in front of the house, a big stairway. As she ran out of the house screaming, a book, a huge book, flew over the house, flapping its pages like wings. Followed her down the front of the house, making three distinct angled turns, meaning 90-degree turns, as it followed down the stairs and dropped to the feet.
+Chased. In fact, an ice tray flew at them. A napkin flew at them when they ran out of the front of the house. Connie Fox, the newswoman, newscaster, there was a Z-shaped stairwell in front of the house, a big stairway. As she ran out of the house screaming, a book, a huge book, flew over the house, flapping its pages like wings.
+
+[02:07:07] Art Bell:  
+Yeah?
+
+[02:07:07] Barry Taff:  
+Followed her down the front of the house, making three distinct angled turns, meaning 90-degree turns, as it followed down the stairs and dropped to the feet.
 
 [02:07:16] Art Bell:  
 Holy moly!
@@ -1631,7 +1637,13 @@ If you have a device that emits infrared, something I discovered about two weeks
 Can they?
 
 [02:45:44] Art Bell:  
-And we can't. And I prove this beyond any shadow of a doubt by, you know, I've got a little pen that emits, you know, like the laser pen.
+And we can't.
+
+[02:45:45] Caller 5:  
+Uh-huh.
+
+[02:45:46] Art Bell:  
+And I prove this beyond any shadow of a doubt by, you know, I've got a little pen that emits, you know, like the laser pen.
 
 [02:45:54] Caller 5:  
 Right, I've seen.

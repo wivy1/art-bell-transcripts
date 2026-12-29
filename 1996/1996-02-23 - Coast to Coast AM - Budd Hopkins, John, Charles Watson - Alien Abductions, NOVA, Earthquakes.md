@@ -443,7 +443,13 @@ Right, but give me a kind of a mental picture, if you would. If they had receive
 Oh, I think they would have simply said it has to be a hoax. In other words, it has to have been faked by mistakes by the radiologist. I mean, I can't think of any, there's no other way they could have said it. There's not a mistake. I mean, this is clearly a metallic object, a very precise structure. That's in one case. In the case of a child in Europe, it looks rather different. It's located in the brain. I have three different x-rays at different points of view. I deliberately did not want them to have the x-ray material because I'm reserving that for my book. I mean, I do have some rights to my own material here, to make it seem that I wasn't forthcoming with it. Well, wasn't to not forth. I offered them absolutely anything else in the world that they needed to look at.
 
 [00:55:27] Budd Hopkins:  
-It's a simple idea of hiring, and NOVA spent, an estimate that I've heard is that NOVA spent something between $1 million and $2 million to make this program. They could have afforded to hire a surgeon to examine the wounds on people's, or the plastic surgeons, or whatever, on people's bodies and correlate what they have found about the nature of the cuts with the accounts that the person remembers, if it involves children, what the parents remember about the wounds, and so forth.
+It's a simple idea of hiring, and NOVA spent, an estimate that I've heard is that NOVA spent something between $1 million and $2 million to make this program.
+
+[00:55:40] Art Bell:  
+Yes.
+
+[00:55:40] Budd Hopkins:  
+They could have afforded to hire a surgeon to examine the wounds on people's, or the plastic surgeons, or whatever, on people's bodies and correlate what they have found about the nature of the cuts with the accounts that the person remembers, if it involves children, what the parents remember about the wounds, and so forth.
 
 [00:56:03] Art Bell:  
 All right, well-
@@ -467,7 +473,13 @@ If I can interject for just one second, it's really important to note that it's 
 Well, they certainly call it science here, to bring a scientific NOVA kind of investigation into this area. And then they've applied none of what they claim.
 
 [00:56:58] Budd Hopkins:  
-Absolutely not. If you could say that I presented physical evidence to them in slide form photograph form they didn't even they simply suppressed it they refused to show it and pretended it didn't exist it might have meant something if they had shown the pictures and as John said they'd brought in an expert and he could have said well this could possibly be a such and such or we're not sure about this uh incidentally the fungus issue about ground traces is totally idiotic because the fungus, in the cases I'm referring to, the fungus doesn't do anything in terms of turning the soil to rock down below. I mean, they're almost fusing it. Plus, it tends to grow in circles, the fungus, and this was, the ground was studied by an agricultural expert who examined it and found that there was no fungus involved, plus the fact that one of the marks leading from the circle, which seems to have to do with the takeoff path of the UFO, is 48 feet long, and it's a straight path about three feet wide, and this fungus, of course, never grows in that area. that anyone could tell just by looking at the photograph but they simply made these assumptions we must remember that they had as a consultant Philip Klass, Philip Klass, Philip-Philip Klass, really. He was the consultant, and they brought in Baker and every kind of hardline skeptic who was a CSICOP committee member, and they made absolutely no attempt to investigate, to look into any of the evidence. They suppressed evidence, and they intimidated witnesses and ridiculed witnesses, and this is the shamefulness of this program.
+Absolutely not. If you could say that I presented physical evidence to them in slide form photograph form they didn't even they simply suppressed it they refused to show it and pretended it didn't exist it might have meant something if they had shown the pictures and as John said they'd brought in an expert and he could have said well this could possibly be a such and such or we're not sure about this uh incidentally the fungus issue about ground traces is totally idiotic because the fungus, in the cases I'm referring to, the fungus doesn't do anything in terms of turning the soil to rock down below. I mean, they're almost fusing it. Plus, it tends to grow in circles, the fungus, and this was, the ground was studied by an agricultural expert who examined it and found that there was no fungus involved, plus the fact that one of the marks leading from the circle, which seems to have to do with the takeoff path of the UFO, is 48 feet long, and it's a straight path about three feet wide, and this fungus, of course, never grows in that area. that anyone could tell just by looking at the photograph but they simply made these assumptions we must remember that they had as a consultant Philip Klass, Philip Klass, Philip-Philip Klass, really. He was the consultant.
+
+[00:58:23] Art Bell:  
+I see.
+
+[00:58:23] Budd Hopkins:  
+And they brought in Baker and every kind of hardline skeptic who was a CSICOP committee member, and they made absolutely no attempt to investigate, to look into any of the evidence. They suppressed evidence, and they intimidated witnesses and ridiculed witnesses, and this is the shamefulness of this program.
 
 [00:58:47] Art Bell:  
 Well, then there's this, Budd. Unless I missed my guess, NOVA is at least in part, though it's controversial, funded funded by U.S. taxpayer dollars.
@@ -938,7 +950,25 @@ Yeah, they had a tsunami also. It surged up on shore and it took out a little fi
 All right. When Gordon-Michael Scallion says the following, that I'm quite confident that in late April, as late as May 10th, we will see, referring to the West Coast, not earthquakes, not just earthquakes. His words, but tectonic plate movement. What does that mean?
 
 [01:29:23] Charles Watson:  
-Well, I mean all these little. I mean we track even microseisms down to the magnitude 1 level. Okay, but that's what we show in newspapers. And those are tectonic movements. So, but I think what Gordon means is a major proportion,
+Well, I mean all these little. I mean we track even microseisms down to the magnitude 1 level.
+
+[01:29:29] Art Bell:  
+Right.
+
+[01:29:29] Charles Watson:  
+Okay, but-
+
+[01:29:29] Art Bell:  
+Right.
+
+[01:29:30] Charles Watson:  
+That's what we show in newspapers.
+
+[01:29:31] Art Bell:  
+Mm-hmm.
+
+[01:29:32] Charles Watson:  
+And those are tectonic movements. So, but I think what Gordon means is a major proportion,
 
 [01:29:39] Art Bell:  
 Kind of like the jump, jump, snap.
@@ -1162,7 +1192,13 @@ Yeah.
 You see. I shouldn't have.
 
 [01:43:06] Charles Watson:  
-Well, I think that's what people like Gordon is doing, and what I'm trying to do is the idea is that if you live in earthquake prone areas, you need to be informed, and that's what my publications do. They inform the public of the activity, keeps it in the forefront of your mind on a weekly basis that earthquakes do occur. Just like watching the weather, you're going to put a jacket on, or you're gonna put your preparedness packet in the car, and you know, talk about those people that were in the Loma Prieta earthquake in San Francisco or Northridge, and all the freeways came down, and they're stuck in their car between freeways, but they've got their preparedness packet, they've got you know, 24 hours, 72 hours' worth of food or water, and so you know, they get off, they finally get off their car, and everything's okay within that time.
+Well, I think that's what people like Gordon is doing, and what I'm trying to do is the idea is that if you live in earthquake prone areas, you need to be informed, and that's what my publications do. They inform the public of the activity, keeps it in the forefront of your mind on a weekly basis that earthquakes do occur. Just like watching the weather, are you gonna put a jacket on or are you gonna put your preparedness packet in the car?
+
+[01:43:32] Art Bell:  
+Mm-hmm.
+
+[01:43:32] Charles Watson:  
+And, you know, talk about those people that were in the Loma Prieta earthquake in San Francisco or Northridge, and all the freeways came down, and they're stuck in their car between freeways, but they've got their preparedness packet, they've got you know, 24 hours, 72 hours' worth of food or water, and so you know, they get off, they finally get off their car, and everything's okay within that time.
 
 [01:43:55] Art Bell:  
 Charles, have you ever been in an earthquake?

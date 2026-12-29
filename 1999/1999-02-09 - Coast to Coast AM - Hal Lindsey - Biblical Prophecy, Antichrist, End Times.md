@@ -998,7 +998,13 @@ And this is when, in order to make people really make a statement as to who they
 Of course.
 
 [01:13:51] Hal Lindsey:  
-As people, if people swear allegiance to him, then that will be added as a prefix to their personal number, and that means they can buy, sell, and hold a job. If they don't, they can't buy, sell, or hold a job. So that's a way he will have. It'll be actually he's going to assume the greatest part of his power through economics.
+As people, if people swear allegiance to him, then that will be added as a prefix to their personal number, and that means they can buy, sell, and hold a job. If they don't, they can't buy, sell, or hold a job.
+
+[01:14:05] Art Bell:  
+Mm-hmm.
+
+[01:14:06] Hal Lindsey:  
+So that's a way he will have. It'll be actually he's going to assume the greatest part of his power through economics.
 
 [01:14:14] Art Bell:  
 Well, we are racing toward that consolidation at the speed of light, nearly.
@@ -1202,7 +1208,13 @@ Right, no one knows.
 So that would be a specific time, but he does command us to know the general time.
 
 [01:25:58] Art Bell:  
-But a year on it's not much. Do you believe? I'm reading faxes now. We'll eventually get phone calls here.
+But a year on it's not much.
+
+[01:26:01] Hal Lindsey:  
+Mm-hmm.
+
+[01:26:02] Art Bell:  
+Do you believe? I'm reading faxes now. We'll eventually get phone calls here.
 
 [01:26:06] Hal Lindsey:  
 Sure.
@@ -1496,7 +1508,19 @@ Or blow them up.
 I don't think that. I believe it's very important. I think Jesus never taught us to try to do anything by force. And so you know, somebody gets violent or things like that. I don't think it's right.
 
 [01:42:08] Art Bell:  
-All right. This is a slightly sarcastic and somewhat serious question. It is with regard to our president. See, I'm really serving up the hard ones here. Our president. In fact, I don't even want to talk about what he did. We all know what he did. This person thinks that your description of the antichrist. I mean, after all, you know, our president continues to receive a 75% approval rating. That's one of the all-time high approval ratings, short of George Bush after the Gulf War, for a very short time. I might add. Now that's a very high approval rating in view of the fact that the Senate is now secretly, I might add, debating our president's future. It's kind of like you wait for three puffs to come up from the Senate Building, and they come out and say we have a new president, or we're keeping the one we have.
+All right. This is a slightly sarcastic and somewhat serious question. It is with regard to our president. See, I'm really serving up the hard ones here.
+
+[01:42:20] Hal Lindsey:  
+Okay.
+
+[01:42:21] Art Bell:  
+Our president. In fact, I don't even want to talk about what he did. We all know what he did.
+
+[01:42:24] Hal Lindsey:  
+Mm-hmm.
+
+[01:42:26] Art Bell:  
+This person thinks that your description of the antichrist. I mean, after all, you know, our president continues to receive a 75% approval rating. That's one of the all-time high approval ratings, short of George Bush after the Gulf War, for a very short time. I might add. Now that's a very high approval rating in view of the fact that the Senate is now secretly, I might add, debating our president's future. It's kind of like you wait for three puffs to come up from the Senate Building, and they come out and say we have a new president, or we're keeping the one we have.
 
 [01:43:02] Hal Lindsey:  
 Yeah. Well, Art, wouldn't you say that's more of a commentary on the American people than on the president?
@@ -2198,10 +2222,22 @@ Yep, there is that.
 I don't know. I don't. You know, I wouldn't think it would upset my faith if there existed some things like this. However, in that arena, there's a great room for deception.
 
 [02:24:07] Art Bell:  
-Well, let me bring up a very interesting example. There is a scholar named Zecharia Sitchin. I assume you know that name. I have interviewed him any number of times. His basic contention, without going into the whole story, is that there was intervention in human evolution. That at some point beings from elsewhere intervened, bringing us the sudden jump to intelligence and self-awareness that we now have. You certainly would argue with that one. I thought so. West of the Rockies, you're on
+Well, let me bring up a very interesting example. There is a scholar named Zecharia Sitchin. I assume you know that name. I have interviewed him any number of times. His basic contention, without going into the whole story, is that there was intervention in human evolution. That at some point beings from elsewhere intervened, bringing us the sudden jump to intelligence and self-awareness that we now have. You certainly would argue with that one.
+
+[02:24:38] Hal Lindsey:  
+Mm-hmm.
+
+[02:24:39] Art Bell:  
+I thought so. West of the Rockies, you're on the air-
 
 [02:24:41] Hal Lindsey:  
-But you know there are a lot of people who are spinning out that kind of thing. I'm sorry,
+But you know there are a lot of people who are spinning out
+
+[02:24:43] Art Bell:  
+Hold on.
+
+[02:24:43] Hal Lindsey:  
+that kind of thing. I'm sorry,
 
 [02:24:45] Art Bell:  
 That's all right.

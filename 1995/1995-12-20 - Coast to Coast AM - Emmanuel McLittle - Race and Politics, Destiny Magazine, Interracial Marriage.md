@@ -973,16 +973,16 @@ I'm concerned about your seeking for it.
 Why?
 
 [01:15:33] Emmanuel McLittle:  
-I'm concerned.
+I'm concerned
 
 [01:15:34] Art Bell:  
 Why?
 
 [01:15:35] Emmanuel McLittle:  
-Why? Why? If
+That you are-
 
-[01:15:37] Art Bell:  
-Destiny, Emmanuel, hold it, hold it, hold it, hold it, Emmanuel, hold it a second.
+[01:15:35] Art Bell:  
+Why? Why? If De- look, Emmanuel, if Destiny, Emmanuel, hold it, hold it, hold it, hold it, Emmanuel, hold it a second.
 
 [01:15:43] Emmanuel McLittle:  
 Black man.

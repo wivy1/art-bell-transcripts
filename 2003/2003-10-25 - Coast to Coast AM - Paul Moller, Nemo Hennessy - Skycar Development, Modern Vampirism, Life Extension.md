@@ -866,7 +866,13 @@ And I think that tipping point is going to come next year, because I think with 
 Oh, congratulations!
 
 [01:24:29] Paul Moller:  
-And that may be confidential. Oh. Thank you. It should. It certainly should help them sell magazines.
+And that may be confidential.
+
+[01:24:31] Art Bell:  
+Oh. Thank you.
+
+[01:24:33] Paul Moller:  
+It should. It certainly should help them sell magazines.
 
 [01:24:36] Art Bell:  
 But
@@ -992,7 +998,13 @@ I haven't spoken with you since you retired, and I'm glad you're back on the air
 All right for you.
 
 [01:35:01] Caller 3 (Joe):  
-Good. Okay. Hi, Dr. Moller. I spoke with you. I'm Joe from WRKO, Boston. I spoke with you 10 years ago. Ah. You made three statements to me then, and let's see if you still make them. You said I am a blind person. You said blind people will be able to fly this car. My first question. Two other quickies, Art. If I may, please. What if somebody wants to crash the car and goes off and crashes it? Will the car know and stop it? And I have your video, Doctor Moller, and I would like to be the pilot, the first blind person to ever try it because I've been fascinated this. And one for you, Art. Will you make your After Dark on tape because we can't read it?
+Good. Okay. Hi, Dr. Moller. I spoke with you. I'm Joe from WRKO, Boston. I spoke with you 10 years ago.
+
+[01:35:07] Paul Moller:  
+Ah, good.
+
+[01:35:07] Caller 3 (Joe):  
+You made three statements to me then, and let's see if you still make them. You said I am a blind person. You said blind people will be able to fly this car. My first question. Two other quickies, Art. If I may, please. What if somebody wants to crash the car and goes off and crashes it? Will the car know and stop it? And I have your video, Doctor Moller, and I would like to be the pilot, the first blind person to ever try it because I've been fascinated this. And one for you, Art. Will you make your After Dark on tape because we can't read it?
 
 [01:35:39] Art Bell:  
 Okay, well that's four actually. I'm- I think they're working on that. So he is a blind person. Will a blind person be able to
@@ -1898,10 +1910,22 @@ Yes.
 I won't be attempting to prove things. We say-
 
 [02:25:18] Art Bell:  
-I understand that. All right. I'm just asking you: Is it? Can you do that? Can you take someone's body?
+I understand that.
+
+[02:25:19] Nemo Hennessy:  
+All right.
+
+[02:25:19] Art Bell:  
+All right. I'm just asking you: Is it? Can you do that? Can you take someone's body?
 
 [02:25:24] Nemo Hennessy:  
-Of course. I'm in one now.
+Of course.
+
+[02:25:25] Art Bell:  
+Oh.
+
+[02:25:25] Nemo Hennessy:  
+I'm in one now.
 
 [02:25:27] Art Bell:  
 One that you took, or one that

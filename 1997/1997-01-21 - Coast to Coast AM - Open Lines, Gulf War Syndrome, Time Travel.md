@@ -774,7 +774,19 @@ Well, John is-
 At least.
 
 [00:34:21] Art Bell:  
-John is not investigating UFOs to the degree that he was. I think that John came to the conclusions he came to, that was for him closure. And if he were to come on today, which it would be fun to have him on-
+John is not investigating UFOs to the degree that he was. I think that John came to the conclusions he came to.
+
+[00:34:31] Caller 13:  
+Mm-hmm.
+
+[00:34:31] Art Bell:  
+That was for him closure.
+
+[00:34:33] Caller 13:  
+Mm-hmm.
+
+[00:34:34] Art Bell:  
+And if he were to come on today, which it would be fun to have him on-
 
 [00:34:38] Caller 13:  
 Right?
@@ -1259,7 +1271,13 @@ You were talking about spirits and stuff, and you asked. I believe you asked, if
 Right.
 
 [00:46:37] Caller 19:  
-I did. I was 13 years old at the time, just almost 14, and we moved into an apartment. That's a house that was converted into an apartment, two different apartments. And one Saturday morning, coming out of the bathroom through the kitchen, and there's this big ugly ashtray on the coffee table.
+I did. I was 13 years old at the time, just almost 14, and we moved into an apartment. That's a house that was converted into an apartment, two different apartments.
+
+[00:46:54] Art Bell:  
+Mm-hmm.
+
+[00:46:55] Caller 19:  
+And one Saturday morning, coming out of the bathroom through the kitchen, and there's this- we had this big ugly ashtray on the coffee table.
 
 [00:47:02] Art Bell:  
 Big ugly ashtray.
@@ -3960,7 +3978,7 @@ All right.
 I sent you a couple emails a little while back. One was on the plutonium on Galileo.
 
 [02:36:51] Art Bell:  
-Oh yes. Huh.
+Oh yes. Uh-huh.
 
 [02:36:52] Caller 56 (Mark):  
 Do you remember that?
@@ -4206,7 +4224,13 @@ I was wondering if you heard the latest theory coming out of New Mexico about th
 What is it?
 
 [02:43:53] Caller 59:  
-Well, a defense lab engineer at Sandia National Laboratory has proposed that it may have been a giant methane bubble.
+Well, a defense lab engineer at Sandia National Laboratory
+
+[02:43:57] Art Bell:  
+Mm-hmm.
+
+[02:43:58] Caller 59:  
+has proposed that it may have been a giant methane bubble.
 
 [02:44:02] Art Bell:  
 A methane bubble?

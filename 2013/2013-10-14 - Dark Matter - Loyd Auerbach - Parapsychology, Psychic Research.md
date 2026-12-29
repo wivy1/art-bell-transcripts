@@ -894,8 +894,8 @@ The number of people going to church in America has dropped drastically.
 [01:19:34] Loyd Auerbach:  
 Yeah, I know, I know. And there was a recent survey of American Jews, of which I am one, that shows how few of us are actually even identifying ourselves that way anymore, other than culturally, which is true.
 
-[01:19:50] Art Bell:  
-And so you think they're moving from traditional religion to examination of the paranormal, generally?
+[01:19:49] Art Bell:  
+Huh. And so you think they're moving from traditional religion to examination of the paranormal, generally?
 
 [01:19:57] Loyd Auerbach:  
 It's just one other avenue. I think the people are looking at various avenues right now. Some people are looking in this direction. Other people are looking-

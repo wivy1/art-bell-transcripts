@@ -967,10 +967,10 @@ Hey, I work as a firefighter, and this is something that's been bothering me sin
 Right. It's a matter of proportion. The nitrogen and oxygen in our atmosphere-they're huge, huge percentages of the gas that are in our atmosphere. Carbon dioxide is a tiny, tiny little trace gas, and it's kind of-it makes me-it's unbelievable to me that such a tiny, tiny thing can have such a huge impact because of its heat trapping ability. But it is a large enough concentration in our atmosphere that it has that ability. And there is someone who is starting to measure the oxygen at a very precise level and try to see the changes. And it makes sense with the changes that are carbon dioxide. In fact, it is the son of the person who started those early measurements in Hawaii, U.S. scientists, a pair of them, who one is measuring carbon dioxide, and now his son, the carbon dioxide is still measured. His son started measuring oxygen precise levels, and what he finds is it is entirely consistent with the carbon cycle and the oxygen and these small perturbations. Because you have a big big big part of the atmosphere, it's a very difficult task that he's doing, but it all is self consistent.
 
 [02:28:52] Caller 20 (Derek):  
-Right, and the interesting thing about CO2 though is at least the way we work with it is it's heavier than air. It displaces oxygen, so if you use a CO2 extinguisher on something in a confined space, you have to ventilate it out because it'll just sit there. And
+Right, and the interesting thing about CO2 though is at least the way we work with it is it's heavier than air. It displaces oxygen, so if you use a CO2 extinguisher on something in a confined space, you have to ventilate it out because it'll just sit there. Um.
 
 [02:29:08] Brenda Ekwurzel:  
-That's right. That's why people can die if they have
+And that's right. That's why people can die if they have
 
 [02:29:10] Caller 20 (Derek):  
 Exactly.

@@ -251,10 +251,16 @@ And the first place he's going to travel is to Jerusalem, and then he'll come to
 Yeah.
 
 [00:14:10] Caller 5 (Erin):  
-And he'll also talk about like a speech about the floods and because the meat in Sacramento, California, will be very like scarce, and then after that he'll go to.
+And he'll also talk about like a speech about the floods and because the meat in Sacramento, California, will be very like scarce, and then after that he'll go to Cuba.
 
 [00:14:22] Art Bell:  
-Now, is this a genuine prediction, or have you gone on the net and looked at the Pope's travel itinerary?
+Now, is this a genuine prediction,
+
+[00:14:24] Caller 5 (Erin):  
+Yes.
+
+[00:14:24] Art Bell:  
+or have you gone on the net and looked at the Pope's travel itinerary?
 
 [00:14:29] Caller 5 (Erin):  
 No, I didn't. I haven't. I didn't even know that they had that on the internet.
@@ -581,7 +587,13 @@ Well, I'm not going to knock the government for Katrina, but they did a pretty p
 I guess it could happen.
 
 [00:25:19] Caller 10 (Sue):  
-You know, and where are they putting all these white vans? I've watched it for four years. Where are they going? Occasionally, you'll see a blue one or a red one, but you see truckloads of them in a convoy headed east.
+You know, and where are they putting all these white vans? I've watched it for four years. Where are they going? Occasionally, you'll see a blue one or a red one,
+
+[00:25:28] Art Bell:  
+Mm-hmm.
+
+[00:25:28] Caller 10 (Sue):  
+but you see truckloads of them in a convoy headed east.
 
 [00:25:32] Art Bell:  
 To the giant white van storage lot. I don't know,

@@ -2155,7 +2155,13 @@ Yeah. Hi, Art. This is Teresa. Also calling from Milwaukee, Wisconsin.
 Really? Okay.
 
 [02:02:55] Caller 23 (Teresa):  
-Yeah, listening to you on 1130. Excellent. And first, I want to say it's a pleasure to talk to you, and I'm glad you're on last night tonight because you're actually my birthday present. Yesterday was my birthday.
+Yeah, listening to you on 1130.
+
+[02:02:57] Art Bell:  
+Excellent.
+
+[02:02:57] Caller 23 (Teresa):  
+And first, I want to say it's a pleasure to talk to you, and I'm glad you're on last night tonight because you're actually my birthday present. Yesterday was my birthday.
 
 [02:03:05] Art Bell:  
 Happy birthday.
@@ -2215,7 +2221,13 @@ This is Sean. I'm calling from Laurinburg, North Carolina.
 Yes, sir.
 
 [02:05:19] Caller 24 (Sean):  
-And I'm very pleased to be speaking with you because I didn't think I was going to get through, but here I am. Hey, what do you know? I have a short story I'd like to share with you and your audience, since tonight is considered to be contact night.
+And I'm very pleased to be speaking with you because I didn't think I was going to get through, but here I am. Hey, what do you know?
+
+[02:05:24] Art Bell:  
+Hey.
+
+[02:05:25] Caller 24 (Sean):  
+I have a short story I'd like to share with you and your audience, since tonight is considered to be contact night.
 
 [02:05:30] Art Bell:  
 I guess.
@@ -2885,7 +2897,13 @@ I tell you, they really got me good.
 Well,
 
 [02:36:31] Caller 32 (Frank):  
-And my my dog, my dog was in the house. He was carrying on everything. Yeah. They even anal probed him.
+And my my dog, my dog was in the house. He was carrying on everything.
+
+[02:36:36] Art Bell:  
+Yeah.
+
+[02:36:36] Caller 32 (Frank):  
+They even anal probed him.
 
 [02:36:39] Art Bell:  
 Oh my God! Even your dog. All right. Well, I'm sorry to hear it. I hope life is better to you as the years roll by. I appreciate the call. Pepper spray in those big eyes that can't even close. Ah, that's cold, really cold. Wildcard line, you're on the air. Hello.
@@ -2912,7 +2930,13 @@ In other words, after I retired, of course, obviously I'm not sitting around as 
 That's really great, but I want to see a picture of you.
 
 [02:37:51] Art Bell:  
-Well, I'm sure we can arrange that. Oh, good. Okay.
+Well, I'm sure we can arrange that.
+
+[02:37:53] Caller 33 (Diana):  
+Oh, good.
+
+[02:37:54] Art Bell:  
+Okay.
 
 [02:37:55] Caller 33 (Diana):  
 Will you say it on the air where we can look?

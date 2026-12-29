@@ -749,7 +749,13 @@ And we invite- we play the recorders also, which is important. We play it on reg
 Oh, no, we've never really talked about it. So you don't, in order to conserve tape, you don't go to one-quarter speed. You keep it at regular speed.
 
 [00:50:38] Barbara McBeath:  
-Right. That's correct. That's clear. It records clear, and it helps the clarity of any EVP that you would record.
+Right.
+
+[00:50:38] Brendan Cook:  
+That's, that's correct.
+
+[00:50:39] Barbara McBeath:  
+That's clear. It records clear, and it helps the clarity of any EVP that you would record.
 
 [00:50:47] Art Bell:  
 Inevitably, somebody will suggest, well, then if clarity is what you want, then why not go to mini discs or something of that order? You still got a microphone, but as we have discussed in the past, folks. The way voices are imprinted on a tape is electromagnetic. In other words, it passes over a tape head that makes an electromagnetic imprint on the tape. And I guess the suggestion is that ghosts are able to, or entities are able to operate in an electromagnetic, or to emit electromagnetic impulses or energy, and that that way they're able to do it onto tape and not so easily to, say, a mini CD or something like that. Is that fair?
@@ -1142,10 +1148,10 @@ Oh, oh boy, is that clear? I think it be okay is what it sounds like. I want to 
 Did you hug her last night?
 
 [01:13:19] EVP recording:  
-Just be okay.
+Just be okay. Just be okay. Just be okay.
 
 [01:13:28] Art Bell:  
-Just be okay. Just be okay. Okay. Wow. It's immaterial. It's going to be okay. It'd be okay. I don't know one or the other, but clearly there's no way that's not a child's voice. That's a child's voice.
+Okay. Wow. It's immaterial. It's going to be okay. It'd be okay. I don't know one or the other, but clearly there's no way that's not a child's voice. That's a child's voice.
 
 [01:13:41] Barbara McBeath:  
 Definitely a child.

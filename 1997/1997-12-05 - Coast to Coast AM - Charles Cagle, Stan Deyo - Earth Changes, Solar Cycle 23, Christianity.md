@@ -437,7 +437,13 @@ And what do you think about all this?
 Well, you know what I was curious about was, and it's kind of interesting point. I the religious aspect of it, I can't you know I can't get into too much. But the magnetic pole theory, I was curious if you'd found any more information about the pyramid that was found in the North Pole.
 
 [01:00:36] Art Bell:  
-That was Alaska, sir. Alaska. And that was reported by Dan Rather, and we're trying to get a photograph of it. Somebody sent a photograph of it, and I'm sorry to say that it was in a format, sit format that I can't decipher. We're still trying to get it deciphered. If anybody's got a picture of that blue pyramid, would love to have it. Wildcard line, you're on the air with Charles Cagle and Stan Deyo. Hello.
+That was Alaska, sir.
+
+[01:00:38] Caller 1:  
+Alaska.
+
+[01:00:39] Art Bell:  
+And that was reported by Dan Rather, and we're trying to get a photograph of it. Somebody sent a photograph of it, and I'm sorry to say that it was in a format, sit format that I can't decipher. We're still trying to get it deciphered. If anybody's got a picture of that blue pyramid, would love to have it. Wildcard line, you're on the air with Charles Cagle and Stan Deyo. Hello.
 
 [01:01:01] Caller 2:  
 Good morning, Art.

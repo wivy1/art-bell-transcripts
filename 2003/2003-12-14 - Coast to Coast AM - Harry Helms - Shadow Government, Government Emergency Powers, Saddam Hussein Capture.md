@@ -239,7 +239,19 @@ But couldn't we keep him sequestered until the right moment arrives, until Iraq 
 Yeah, we could, but I just think that's going to be a long ways down the road, and I think it'll cause a lot of trouble in the meantime. And also, I don't think his capture is going to change anything because, based on the limited look we got at him via the news media and what have you, it does not appear that he's been running anything.
 
 [00:15:20] Art Bell:  
-Pretty pathetic, huh? Pretty pathetic. Yeah. In other words, the way he looked, the way he was. Yeah, he hasn't been running anything. Yeah, I think there's so many terrorists streaming into Iraq right now that you're absolutely right, and most of them are motivated not for Saddam one way or the other, but against us. Against
+Pretty pathetic, huh? Pretty pathetic.
+
+[00:15:22] Caller 6:  
+Yeah. Yeah. Yeah.
+
+[00:15:22] Art Bell:  
+In other words, the way he looked, the way he was-
+
+[00:15:24] Caller 6:  
+Yeah, he hasn't been running anything.
+
+[00:15:25] Art Bell:  
+The whole thing was pathetic. Yeah, I think there's so many terrorists streaming into Iraq right now that you're absolutely right, and most of them are motivated not for Saddam one way or the other, but against us. Against
 
 [00:15:40] Caller 6:  
 Al Qaeda, you know.
@@ -2180,7 +2192,7 @@ The first thing I came up with was rail cars with sprinkler systems in them. Hav
 I've heard rumors about that, which were supposedly to be used for dispensing of biological or chemical agents. But I've had no success in verifying that's anything more than a rumor.
 
 [02:25:57] Caller 29 (Robert):  
-Okay. The other thing is, as far as crematories, I heard that. Excuse me. I heard the government was purchasing. Let me think here. Old railroad stations, if I remember correctly, and installing crematories in them. Have heard anything about that?
+Okay. The other thing is, as far as crematories, I heard that. Excuse me. I heard the government was purchasing. Let me think here. Old railroad stations, if I remember correctly, and installing crematories in them. Have you heard anything about that?
 
 [02:26:16] Harry Helms:  
 I have heard that rumor, but again, I haven't been able to find anything to support this, anything more than just an unsubstantiated rumor.

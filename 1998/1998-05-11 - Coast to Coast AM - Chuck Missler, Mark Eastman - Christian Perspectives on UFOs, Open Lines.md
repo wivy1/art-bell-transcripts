@@ -80,13 +80,31 @@ Why? What are you saying they're gonna open the files on?
 Just all kinds of human rights violations over the years. That they're gonna and the State Department and the Federal Department didn't even show up. They were asked to, but they.
 
 [00:16:58] Art Bell:  
-Well, I'm not surprised. I mean, we have violated human rights probably as much as anybody else.
+Well, I'm not surprised.
+
+[00:17:00] Caller 2 (Curtis):  
+Well-
+
+[00:17:00] Art Bell:  
+I mean, we have violated human rights, probably-
+
+[00:17:02] Caller 2 (Curtis):  
+It's finally gonna come out though here real soon.
+
+[00:17:04] Art Bell:  
+Probably as much as anybody else.
 
 [00:17:07] Caller 2 (Curtis):  
-And it's a good year for it to happen.
+And it's a good year to- for it to happen.
 
 [00:17:08] Art Bell:  
-Yep. All right. See, you've got to remember that in the U.S., even though I still maintain that we are absolutely the best place to live on the face of the earth, and I've been in plenty of them, so I know. The fact of the matter is that we are, to a great degree, victims of our own propaganda. We're the biggest, we're the best. We have more freedom than anybody else, and while all of these things have a germ of truth in them, a lot of them have slipped a little bit. We tend not to hear bad news here because they don't print bad news here. They print bad news over there about us. We'll be right back.
+Yep.
+
+[00:17:09] Caller 2 (Curtis):  
+All right.
+
+[00:17:09] Art Bell:  
+See, you've got to remember that in the U.S., even though I still maintain that we are absolutely the best place to live on the face of the earth, and I've been in plenty of them, so I know. The fact of the matter is that we are, to a great degree, victims of our own propaganda. We're the biggest, we're the best. We have more freedom than anybody else, and while all of these things have a germ of truth in them, a lot of them have slipped a little bit. We tend not to hear bad news here because they don't print bad news here. They print bad news over there about us. We'll be right back.
 
 [00:19:59] Art Bell:  
 You know the two companies that I read about that were fighting to take the first photographs of the new millennium, first light. They're going to put up big fences so other companies couldn't hog in with their cameras and see the new dawn of the first dawn of the new millennium. This would be karma. John in Circleville, Ohio says, "Hey Art, what happens if it's cloudy?" By the way, once again, you're hearing Loreena McKennitt. I like this one too. Anyway, welcome back. We're going to have open lines through the top of the hour, and then we will have Chuck Missler and Mark Eastman, and I think you're going to find that very, very interesting. I'm certainly looking forward to it.
@@ -2410,7 +2428,7 @@ Hi, everyone. This is Mark. I'm listening to WRBZ 850, The Buzz, in Raleigh, Nor
 All right. Welcome.
 
 [03:00:44] Caller 14 (Mark):  
-Thank you, gentlemen. I'd be interested in your thoughts on Enoch. I find him to be a fascinating individual. Do you see him taking any part or having maybe his soul somehow put into this day? He was the only person who hasn't died yet. You know, go back 125 years; else has died except for Enoch. So do you see God somehow coming back into this world in this last day and having any part?
+Thank you, gentlemen. I'd be interested in your thoughts on Enoch. I find him to be a fascinating individual. Do you see him taking any part or having maybe his soul somehow put into this day? He was the only person who hasn't died yet. You know, go back 125 years; everybody else has died except for Enoch. So do you see God somehow coming back into this world in this last day and having any part?
 
 [03:01:16] Chuck Missler:  
 Yeah, both Enoch and Elijah apparently did not go through death. They're singled out with some very distinctives. But I think the I think you're right. Enoch is one of the most intriguing characters in the Bible because he gives the first prophecy. He uttered a prophecy of the second coming of Christ even before the flood of Noah. And he obviously had this strange experience with Methuselah because he knew that his son would be as long as he was alive, the flood would be withheld. But and many people do suspect. I don't happen to agree, but many people do suspect that he might be one of the two witnesses in Revelation 11. I'm among those that hold that the Revelation 11 thing is Elijah and Moses for some subtle reasons, but there are good scholars that suspect it might be Enoch and Elijah. He's a very interesting character, and but I don't know how else further. If he is one of the two witnesses, then he does have, interestingly enough, a climactic destiny in the scenario as it reaches its climax.

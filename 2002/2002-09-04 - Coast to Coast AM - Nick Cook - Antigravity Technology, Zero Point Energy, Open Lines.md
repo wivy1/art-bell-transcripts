@@ -206,7 +206,13 @@ Yeah.
 Yeah. Turn. You've got it off. Very good.
 
 [00:39:02] Caller 3:  
-Fantastic. Yeah, you know, I think we ought to issue a civilian pilot's sidearm, something like a maybe a Walther double action semi automatic nine millimeter. You know, this armor piercing recording thing makes it sound a little scary. Actually, like the guy said, frag rounds would work quite well, and we've always respected naval officers. And-
+Fantastic.
+
+[00:39:03] Art Bell:  
+Huh.
+
+[00:39:04] Caller 3:  
+Yeah, you know, I think we ought to issue a civilian pilot's sidearm, something like a maybe a Walther double action semi automatic nine millimeter. You know, this armor piercing recording thing makes it sound a little scary. Actually, like the guy said, frag rounds would work quite well, and we've always respected naval officers. And-
 
 [00:39:31] Art Bell:  
 Yeah, well, that was exaggerated. They're going to put the right thing up there, obviously.

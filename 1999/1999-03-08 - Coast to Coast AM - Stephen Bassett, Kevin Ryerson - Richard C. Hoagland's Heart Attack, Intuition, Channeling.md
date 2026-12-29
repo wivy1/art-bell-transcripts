@@ -438,7 +438,19 @@ And all of this causes Hawass to go straight through the roof whenever you menti
 Yes, you know, he's a great storyteller. I mean, you know, he's you know, he looked, you know, he looked great as kind of an Indiana Jones there when he was crawling around in the tombs. You know, and I admire that kind of diligence.
 
 [01:20:21] Art Bell:  
-Oh, he's hard to follow. I chased him around Giza myself and almost had my own heart attack. Now, watching that little gal and others chase him around was kind of humorous. Reminded me of when I was there. You're right. He's kind of an Indiana Jones kind of guy. But I'll tell you this: if he made this is my own personal belief, he'd really take me on for it. But if he made a discovery of really earth-shattering significance, trust me, it wouldn't be on Fox.
+Oh, he's hard to follow. I chased him around Giza myself and almost had my own heart attack. Now, watching that little gal and others chase him around was kind of humorous. Reminded me of when I was there. You're right. He's kind of an Indiana Jones kind of guy.
+
+[01:20:37] Kevin Ryerson:  
+Mm-hmm. Mm-hmm.
+
+[01:20:38] Art Bell:  
+But I'll tell you this: if he made - this is my own personal belief,
+
+[01:20:42] Kevin Ryerson:  
+Mm-hmm.
+
+[01:20:42] Art Bell:  
+he'd really take me on for it. But if he made a discovery of really earth-shattering significance, trust me, it wouldn't be on Fox.
 
 [01:20:53] Kevin Ryerson:  
 I would have to agree because the very tunnel that he spoke of that remained unexcavated, that he kind of courteously acknowledged, you know, when being challenged, the fact that everything that he has discovered that he's speaking of as his greatest discoveries and his greatest adventures was described in intimate detail by Edgar Cayce some 50 or 75 years before.

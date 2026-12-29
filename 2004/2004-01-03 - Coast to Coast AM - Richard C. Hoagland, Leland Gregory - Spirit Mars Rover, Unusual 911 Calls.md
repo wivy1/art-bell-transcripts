@@ -1514,7 +1514,13 @@ So great.
 Anyway, let us proceed now with the audio that we were going to do. Set it up. We're about to hear what?
 
 [01:04:49] Leland Gregory:  
-Yeah, this is an actual 911 call. Oh. From a typical kind of call, you know, we talked about the guy who asked for help with belly button lint, and I said, you know, they asked to flip mattresses. They called to say, where can I throw away my Christmas tree? I had one lady call to say, I think I left my coffee pot on. Could you go back and check?
+Yeah, this is an actual 911 call.
+
+[01:04:51] Art Bell:  
+Oh.
+
+[01:04:52] Leland Gregory:  
+From a typical kind of call, you know, we talked about the guy who asked for help with belly button lint, and I said, you know, they asked to flip mattresses. They called to say, where can I throw away my Christmas tree? I had one lady call to say, I think I left my coffee pot on. Could you go back and check?
 
 [01:05:08] Art Bell:  
 Oh no.
@@ -2303,7 +2309,13 @@ Yeah. Anyway, all right, fine. Let's plow forward.
 The next one is a 911 call from a man who, well, I don't know how to explain it. He has itchy legs.
 
 [01:31:59] Art Bell:  
-Itchy legs. Yeah. Itchy legs.
+Itchy legs.
+
+[01:32:00] Leland Gregory:  
+Yeah.
+
+[01:32:00] Art Bell:  
+Itchy legs.
 
 [01:32:01] Leland Gregory:  
 There you go.
@@ -3988,7 +4000,13 @@ Well,
 And it's like here they are in the nut category, but
 
 [02:20:48] Art Bell:  
-Yeah, some of life's absolutely most painful moments really are funny. Yeah. And for him, obviously, it was frustrating, painful, and probably just like the worst day he ever had. I mean, oh, I only gag, but still. Still. And what made that funny was the frustration in his gagged lips.
+Yeah, some of life's absolutely most painful moments really are funny.
+
+[02:20:53] Leland Gregory:  
+Yeah.
+
+[02:20:53] Art Bell:  
+And for him, obviously, it was frustrating, painful, and probably just like the worst day he ever had. I mean, oh, I only gag, but still. Still. And what made that funny was the frustration in his gagged lips.
 
 [02:21:09] Leland Gregory:  
 Right.

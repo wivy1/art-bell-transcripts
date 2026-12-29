@@ -1097,7 +1097,13 @@ All right. Okay. Well, we can live with it. It's very low level. I don't even kn
 Fuzzy logic is reasoning with shades of gray. So, for example, you were talking earlier about the airspace. Just where does the sky end and space begin? That's not at all clear. Where does life begin and end? And a non-fuzzy example, something that's artificially black and white, is when you suddenly become an adult at the first second of your 18th birthday. And what you find is the minute you get outside of mathematics or politics, where people, in effect, artificially draw lines, everything's fuzzy. All air is cool and not cool to some degree. It's everything is gray to that extent. And what we've tried to do is to endow computers with that same property. A lot of what makes us intelligent is our ability to work with constant uncertainty and imperfect situations and understandings. And we've been packing that bit by bit into computer chips and putting those chips initially into gadgets. And most people listening are using fuzzy logic in their car. A typical car has over 100 computer chips. It's very easy, or to program some of those chips to an automatic transmission to help with the process, especially shifting while going downhill, changing gears, or the control of the carburetor, or if you have a camcorder, there's a fuzzy, smart little device in there that's taken a lot of experts from experts… expertise from experts in Japan and packed that into the chip so that it adjusts the autofocus for you, or your microwave oven, or hundreds of other gadgets from washing machines.
 
 [00:51:19] Art Bell:  
-Doctor, in a digital sense, everything's a zero or a one. Correct? In what way does fuzzy logic… in what way does it function in any different way than that?
+Doctor, in a digital sense, everything's a zero or a one.
+
+[00:51:24] Bart Kosko:  
+Correct.
+
+[00:51:25] Art Bell:  
+In what way does fuzzy logic… in what way does it function in any different way than that?
 
 [00:51:33] Bart Kosko:  
 Well, you raise the fundamental tension. It does capture the idea of something analog between zero and one, and yet the math of fuzzy logic is black and white. And because of that, that was sort of the breakthrough. Once we figured out the math using black and white tools, then we could upload it into chips and build all kinds of systems. And let me just continue for a minute. This ranges not just to every electronics gadget almost that comes out of Japan or Korea, and a few of them from here. The GM Saturn has it in the transmission. The new VW Bug has it in the transmission. They don't advertise in this country the word fuzzy. It's still seen as a pejorative term.
@@ -2468,10 +2474,10 @@ No, I don't.
 You don't have an 800 number. Wow, you really are future.
 
 [02:35:43] Bart Kosko:  
-I'm trusting Random Housers.
+I'm trusting Random House here. That would be a great risk.
 
-[02:35:44] Art Bell:  
-That would be a great risk. So we point everybody then at `amazon.com` where you get a really cool discount until someday they can't afford it anymore and they go out of business. Right now, though, `amazon.com` will sell it to you very inexpensively. How much is it?
+[02:35:45] Art Bell:  
+So we point everybody then at `amazon.com` where you get a really cool discount until someday they can't afford it anymore and they go out of business. Right now, though, `amazon.com` will sell it to you very inexpensively. How much is it?
 
 [02:35:59] Bart Kosko:  
 I think it's around $14. Quality paperback now.

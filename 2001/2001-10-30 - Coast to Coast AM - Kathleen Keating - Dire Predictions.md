@@ -1649,7 +1649,7 @@ That verse applies to you. That's you are embedded in that particular verse. So 
 It really gives me the jeebies. It really gives me the jeebies, Kathleen.
 
 [01:26:41] Kathleen Keating:  
-Yeah, it's kind of shaky, and I mean, you find out that things are in there like that.
+Yeah, it- it's kind of shaky, isn't it? I mean, you find out that things are in there like that.
 
 [01:26:45] Art Bell:  
 How about your name?

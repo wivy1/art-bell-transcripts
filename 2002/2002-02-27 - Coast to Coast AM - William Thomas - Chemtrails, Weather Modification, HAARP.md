@@ -2420,8 +2420,11 @@ He was-he was very puzzled, wasn't he? About the-
 [02:36:14] Caller 13 (Ethan):  
 Have either of you read the book *The Stand*?
 
-[02:36:16] Art Bell:  
+[02:36:18] Art Bell:  
 Oh yes, oh yes.
+
+[02:36:18] William Thomas:  
+Oh yeah.
 
 [02:36:18] Caller 13 (Ethan):  
 I just remember in that book how they had that oh oh, and the government kept saying, you know, oh we have nothing to do with it. I think that sooner or later this oh oh that they're doing is going to come out. I happen to have family that works at the airport here in Salt Lake.

@@ -536,10 +536,22 @@ And up here, it's pretty dark, and you can see just about everything.
 We live in a very strange area, very intriguing, strange areas, no question about it.
 
 [00:28:10] Caller 6:  
-Yeah, we can look towards Area 51, and a lot of times I see things go up and separate and go back together, and yep. It. And I know they ain't flares.
+Yeah, we can look towards Area 51, and a lot of times I see things go up and separate and go back together, and-
+
+[00:28:18] Art Bell:  
+Yep.
+
+[00:28:18] Caller 6:  
+It, uh, and I know they ain't flares.
 
 [00:28:23] Art Bell:  
-No, flares don't act like that. Ah, you're dead right, sir. I know. Thank you very much.
+No, I know they're not flares.
+
+[00:28:23] Caller 6:  
+Flares don't act like that.
+
+[00:28:25] Art Bell:  
+Ah, you're dead right, sir. I know. Thank you very much.
 
 [00:28:27] Caller 6:  
 Okay, Art.
@@ -758,7 +770,13 @@ Yeah, pretty much. Yeah, it's blowing the radio off the tabletop right now.
 All right. Now, how about you? Since I'm doing a sort of informal survey, talking to Pahrumpians, have you seen any of these strange lights?
 
 [00:40:26] Caller 10:  
-Yeah, I've seen quite a few too. Yeah. Like a lot of people are saying, you know, don't see any noise to it, and sometimes take off a string at strange angles.
+Yeah, I've seen quite a few too.
+
+[00:40:28] Art Bell:  
+Mm-hmm.
+
+[00:40:28] Caller 10:  
+Yeah, like, like other people are saying, and, you know, there don't seem to be any noise to it, and sometimes take off at strange angles.
 
 [00:40:37] Art Bell:  
 Strange angles, and mostly no noise. I had a triangular one come over me, very close to where I live, just 150 feet above me. It was gigantic, sir. Moon went away, stars went away, and it didn't even make a whisper. You could hear crickets three-quarters of a mile away as it floated over me.
@@ -1604,7 +1622,13 @@ Well, that's right. Because we're talking about the left-hand side of the brain,
 All right, I'm a Gemini. Be careful.
 
 [01:47:21] Sean David Morton:  
-I know. No, I know. That's why. And so I'm saying that you have the lower mind, which actually is the masculine side of the brain, and then you have the higher mind, which is the feminine side of the brain, the right side of the brain, which is sort of like the fat lady in the purple muumuu, you know, running through a field, and that's where you try to tap in as far as psychic visions and what have you, because the right side of the brain thinks only in terms of feelings, emotions, and pictures, whereas the left side of the brain thinks in terms of facts, figures, numbers, measurement, and analytical data. So with Saturn moving into Gemini, everything. I mean, and this is also great for you as well, as far as career. It means that your show and the things that you do are going to be moving to another level, are going to be moving to a much higher technology, and everything that relates to communications through the air, wireless communications, cell phones, wireless modems, wireless computers. Makes sense. As a matter of fact, within and here I'll make a prediction: within 45 days, within 45 days, you are going to hear an announcement from the father of the cell phone about some major new advance. It's going to have to do with cell phone technology.
+I know. No, I know. That's why. And so I'm saying that you have the lower mind, which actually is the masculine side of the brain, and then you have the higher mind, which is the feminine side of the brain, the right side of the brain, which is sort of like the fat lady in the purple muumuu, you know, running through a field, and that's where you try to tap in as far as psychic visions and what have you, because the right side of the brain thinks only in terms of feelings, emotions, and pictures, whereas the left side of the brain thinks in terms of facts, figures, numbers, measurement, and analytical data. So with Saturn moving into Gemini, everything. I mean, and this is also great for you as well, as far as career. It means that your show and the things that you do are going to be moving to another level, are going to be moving to a much higher technology, and everything that relates to communications through the air, wireless communications, cell phones, wireless modems, wireless computers.
+
+[01:48:16] Art Bell:  
+Makes sense.
+
+[01:48:16] Sean David Morton:  
+As a matter of fact, within, and, and here I'll make a prediction: within 45 days, within 45 days, you are going to hear an announcement from the father of the cell phone about some major new advance. It's going to have to do with cell phone technology.
 
 [01:48:34] Art Bell:  
 Maybe they'll start to make them work right.

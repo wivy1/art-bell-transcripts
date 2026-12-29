@@ -704,7 +704,13 @@ I did notice that they're using certain kinds of thermal and heat signature prod
 Yes.
 
 [01:52:07] James Canton:  
-So yes, I did notice those technologies. You're going to see a lot more of that, huh? And that's just inevitable. I mean,
+So yes, I did notice those technologies. You're going to see a lot more of that.
+
+[01:52:11] Art Bell:  
+Huh.
+
+[01:52:11] James Canton:  
+And that's just inevitable. I mean,
 
 [01:52:13] Art Bell:  
 All right. Well, what do you see in the future? Right now, as you know, China has the baby policy. Now, China is China. It's still communist. They can they're a dictatorship. They can say here is what it is. You will have this number of children and no more, but the rest of the world is well. For example, I'm here in the Philippines, which is Catholic, and is growing out of control. So there are not a lot of countries left like China that can simply tell its population, "Here is what you're going to do, and if you do anything else, you're going to be in big trouble." So how does the world deal with religion that says, "No, no, no"?

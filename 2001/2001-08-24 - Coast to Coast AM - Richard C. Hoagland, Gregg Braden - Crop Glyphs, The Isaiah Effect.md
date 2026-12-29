@@ -311,7 +311,13 @@ It's wheat.
 Wheat. Very good close-ups of the wheat.
 
 [00:11:44] Richard C. Hoagland:  
-And it's just ripe. You can see some green in there. All right. Yeah. But look at the pattern. Look at the. Imagine a bunch of guys in the middle of the night doing this with flashlights and a board, coming out with the precision. Because, Art, let's slide back up to image number 1. All right.
+And it's just ripe. You can see some green in there. All right.
+
+[00:11:48] Art Bell:  
+Yeah.
+
+[00:11:48] Richard C. Hoagland:  
+But look at the pattern. Look at the. Imagine a bunch of guys in the middle of the night doing this with flashlights and a board, coming out with the precision. Because, Art, let's slide back up to image number 1. All right.
 
 [00:12:02] Art Bell:  
 Yes.

@@ -1148,7 +1148,7 @@ All right, west of the Rockies, you're on the air with William Henry. Good morni
 Good morning.
 
 [01:28:21] Art Bell:  
-Where are you, pal?
+Where are you, pray tell?
 
 [01:28:22] Caller 12 (Judd):  
 Spokane,

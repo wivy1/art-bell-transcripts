@@ -185,7 +185,13 @@ I had occasion recently to interview Edgar Cayce's son, who is now in his eighti
 It's getting pretty amazing. Art,
 
 [00:11:55] Art Bell:  
-Well, it's getting a little hard to ignore. It's getting hard to ignore. I mean, oh yeah, the synchronicity is getting to be a bit much for me.
+Well, it's getting a little hard to ignore. It's getting hard to ignore. I mean,
+
+[00:11:59] Dannion Brinkley:  
+Oh yeah.
+
+[00:11:59] Art Bell:  
+The synchronicity is getting to be a bit much for me.
 
 [00:12:02] Dannion Brinkley:  
 Absolutely, absolutely. I and watching it from wandering over there for three weeks. I spent three weeks there looking. I called. I was writing a chapter for this new book called If It's True, What Shall We Do?

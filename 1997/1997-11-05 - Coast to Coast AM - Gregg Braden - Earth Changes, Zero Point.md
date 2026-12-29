@@ -1715,10 +1715,10 @@ You're living it right now. We stated earlier in the show, 2,000 years ago we ha
 We were at a 10 two thousand years ago. We're now at 1 to 1.5, and the decrease has been exponential in say the last 100 years.
 
 [02:19:17] Gregg Braden:  
-100 years. That's from the Geo Monitor organization out of Pacific Northwest is the one that's tracking that, right? Okay.
+100 years. That's from the Geo Monitor organization out of Pacific Northwest is the one that's tracking that, Art.
 
 [02:19:24] Caller 6:  
-As we get closer to the zero point, are you going to start seeing more problems with electronic devices, magnetic devices?
+Okay, as we get closer to the zero point, are you going to start seeing more problems with electronic devices, magnetic devices?
 
 [02:19:34] Gregg Braden:  
 I believe the answer is yes. I've actually been invited to do an interview with the FAA regarding the recent rash of airplane disasters, primarily in the military, and if they are related to this magnetic phenomenon or not. I believe that any electronics, as Earth goes through the magnetic hiccups, we're going to see our technology respond to those hiccups.

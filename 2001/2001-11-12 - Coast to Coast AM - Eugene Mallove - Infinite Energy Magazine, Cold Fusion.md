@@ -1282,19 +1282,31 @@ Well, thank you very much. We try. I try my best to be even keeled about things 
 Let's go to some more callers. Let's go to East of the Rockies, Youngstown, Ohio. Joe, welcome to Coast to Coast. Hi, Joseph.
 
 [02:14:51] Caller 18 (Joe):  
-Hi, Henry. Good. You guys are all doing a wonderful show. I mean, you and Art and Mr. Punnett, and I'd like to ask Dr. Mallove about. Well, first of all, before I ask him, I'm pretty well aware of Mr. Pantone's thing. He had a website on that. He told about how the oil companies added the additive in the gasoline to change some type of a part of the cracking process. And when Edwin Pogue went to his grave, Mr. Pogue was the guy who invented the so-called vaporizer carburetor in 1937 that got a 200 miles per gallon. And he went to his grave not knowing how and why his carburetor stopped working in 1979 completely. And Mr. Pantone told on his website exactly, you know, what they did do, which additive that was put in into it, but also make this carburetor not work.
+Hi, Henry. Good. You guys are all doing a wonderful show. I mean, you and Art and Mr. Punnett, and I'd like to ask Dr. Mallove about. Well, first of all, before I ask him, I'm pretty well aware of Mr. Pantone's thing. He had a website on that. He told about how the oil companies added the additive in the gasoline to change some type of a part of the cracking process. And when Edwin Pogue went to his grave, Mr. Pogue was the guy who invented the so-called vaporizer carburetor in 1937 that got a 200 miles per gallon. And he went to his grave not knowing how and why his carburetor stopped working in 1979 completely. And Mr. Pantone told on his website exactly, you know, what they did do, which additive that was put in into it. But also I'm familiar with-
 
-[02:15:55] Eugene Mallove:  
+[02:15:54] Eugene Mallove:  
+To make this carburetor not work?
+
+[02:15:55] Caller 18 (Joe):  
+Hmm?
+
+[02:15:56] Eugene Mallove:  
 To make the carburetor not work?
 
 [02:15:57] Caller 18 (Joe):  
 To make it not work. Yes.
 
 [02:15:58] George Noory:  
-Somebody sabotaged, to my guess, huh?
+Somebody sabotaged him, I guess, huh?
 
 [02:16:00] Caller 18 (Joe):  
-Well, I don't know about this. Well, basically, the oil companies couldn't let this thing out to the public. Also, Howard Johnson's magnetic motor, which I made toy models of for my grandkids, that we'll be putting in is one of his exhibitions for school for a science fair project.
+Well-
+
+[02:16:00] Eugene Mallove:  
+I don't know about this. It's an interesting story.
+
+[02:16:02] Caller 18 (Joe):  
+Well, basically, the oil companies couldn't let this thing out to the public. Also, Howard Johnson's magnetic motor, which I made toy models of for my grandkids, that we'll be putting in is one of his exhibitions for school for a science fair project.
 
 [02:16:18] Eugene Mallove:  
 Have you made a Howard Johnson motor? Have you made a Howard? I know Howard Johnson.
@@ -1595,7 +1607,13 @@ Yeah, well, with space time, this four dimensional space time, they create all k
 Do you believe in God?
 
 [02:44:21] Eugene Mallove:  
-Do I believe in God? Depends on how you define God. I would say I'm a religious man, like Einstein was. I'd say I believe more in the philosophy of Spinoza, which basically is the sort of theory of you might say pantheism. In other words, the universe as an intelligence that is all powerful. Okay, and it's I'm I don't see my concept of a god does not particularly include that of a personal god that I need
+Do I believe in God?
+
+[02:44:22] George Noory:  
+Mm-hmm.
+
+[02:44:23] Eugene Mallove:  
+Depends on how you define God. I would say I'm a religious man, like Einstein was. I'd say I believe more in the philosophy of Spinoza, which basically is the sort of theory of you might say pantheism. In other words, the universe as an intelligence that is all powerful. Okay, and it's I'm I don't see my concept of a god does not particularly include that of a personal god that I need
 
 [02:45:02] George Noory:  
 Announce your...
@@ -2063,13 +2081,19 @@ The hummingbird, right?
 Yeah, I don't know if that's the generator.
 
 [03:07:17] Eugene Mallove:  
-They were going to put 100 of them around the world, and they were going to have 1.6 million witnesses. So you got it. All kinds of crazy things.
+They were going to put 100 of them around the world, and they were going to have 1.6 million witnesses, so to speak.
+
+[03:07:24] Caller 25 (Jack):  
+You got it.
+
+[03:07:24] Eugene Mallove:  
+All kinds of crazy things.
 
 [03:07:25] George Noory:  
 Another venture failed. Huh.
 
 [03:07:27] Eugene Mallove:  
-No, no, it was completely on a fiction, namely that Dennis Lee and his group actually have the wherewithal to make anything like that, they don't apparently, and he certainly doesn't have one. If he had one, he should show a report, a technical report. He doesn't have to sell them yet. I'm not objecting on that basis, but if he has a device that he claims is going to generate free energy, and it is possible to do this, I know because I've seen it in real devices that I've personally tested. Okay, but if he has one, at least he should report some kind of numbers from it, or have someone report numbers from it, and then and that's it.
+No, no, it was completely based on a fiction, namely that Dennis Lee and his group actually have the wherewithal to make anything like that, they don't apparently, and he certainly doesn't have one. If he had one, he should show a report, a technical report. He doesn't have to sell them yet. I'm not objecting on that basis, but if he has a device that he claims is going to generate free energy, and it is possible to do this, I know because I've seen it in real devices that I've personally tested. Okay, but if he has one, at least he should report some kind of numbers from it, or have someone report numbers from it, and then and that's it.
 
 [03:08:13] George Noory:  
 Is this going to be? But is this going to be one of those things, Gene, where people will just pop out of nowhere and say, "We've got this now. We've been waiting on it, and now we're ready to go."

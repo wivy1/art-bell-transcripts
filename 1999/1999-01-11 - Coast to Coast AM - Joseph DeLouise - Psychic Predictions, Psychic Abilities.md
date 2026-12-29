@@ -1309,7 +1309,7 @@ Well, I do believe. You know, it's like letting somebody drive your car. You don
 Well, is there actually anything? You're damn right, I don't let people drive my car. Is there anything really special about crystal,
 
 [01:34:30] Joseph DeLouise:  
-Right? I'd like to tell you just a fast little story. About six, seven years ago, this client came to me, a man, and I was in the office, and he handed me a crystal. Wasn't a crystal ball, but it was a crystal.
+Right? I'd like to tell you just a fast little story. About six, seven years ago, this client came to me, a man, and I was sitting in the office, and he handed me a crystal. Wasn't a crystal ball, but it was a crystal.
 
 [01:34:48] Art Bell:  
 Right.
@@ -1816,10 +1816,16 @@ So dice are like women.
 What?
 
 [01:58:02] Art Bell:  
-Dice are like women.
+Dice are-
 
 [01:58:03] Joseph DeLouise:  
-Yeah, yeah. They're fickle.
+Dice are like women.
+
+[01:58:03] Art Bell:  
+Yeah, yeah.
+
+[01:58:04] Joseph DeLouise:  
+They're fickle.
 
 [01:58:08] Art Bell:  
 Now it seems to me if what you just said is true, then you could go take the somewhat less than amazing Randi's million dollars away from him. You know he.
