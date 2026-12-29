@@ -124,16 +124,16 @@ Yes, one thing that he did not use is a thing called you could call it a cancell
 All right. Well, listen, we're way short on time, and you know, callers can only get so much time. So, rather than have the entire Dianetics thing unveiled in front of us tonight, I think we'll move on for now and say hello. You're on the air.
 
 [00:20:11] Caller 2:  
-Yeah. All right. Let me turn off the headset real quick here.
+Yeah, Art. Let me turn off the headset real quick here.
 
 [00:20:13] Art Bell:  
 Oh, good. Yes. Do that.
 
 [00:20:16] Caller 2:  
-Bear with me. I would like to comment about the Walmart thing.
+Please, please bear with me. I'd like to comment about the Walmart thing. Let me turn this darn Bluetooth-
 
-[00:20:18] Art Bell:  
-You trying to learn Bluetooth? The Walmart. Okay, sir.
+[00:20:20] Art Bell:  
+The Walm- You okay, sir?
 
 [00:20:22] Caller 2:  
 Yes, I believe that there is such a shortage of prisons in our country, and if there ever is mass panic, the Walmart stores, like there's 4,400 Walmart locations plus their distribution centers, which are strategically located across the country, would make ideal prisons for mass incarceration. If there is mass panic in Greece, the banks were shut down for about three weeks hard, and the looting the stores.
@@ -322,7 +322,13 @@ Not so much that, but they were making. They made some water alternative water s
 Well, water is the first thing anybody would need. No question about that. Okay, so anyway, you're a prepper.
 
 [00:31:37] Caller 4:  
-As I got older, yeah, as I got older, I studied the things like the water traps and making, finding various food, shelter, all that sort of thing. Sure. More recently, I kind of one thing that going through the desert on a long hike teaches you really quickly is don't pack your bag too heavy. And that is one thing I've brought through the prepping any official prepping I've done.
+As I got older, yeah, as I got older, I studied the things like the water traps and making, finding various food, shelter, all that sort of thing.
+
+[00:31:49] Art Bell:  
+Sure.
+
+[00:31:50] Caller 4:  
+More recently, I kind of one thing that going through the desert on a long hike teaches you really quickly is don't pack your bag too heavy. And that is one thing I've brought through the prepping any official prepping I've done.
 
 [00:32:12] Art Bell:  
 But I would like to know, if you don't mind, what is it that you think you're prepping for?
@@ -2068,7 +2074,16 @@ Yes, yes, because we've got all these scenarios to play out there. Yeah, I've be
 You want to hear something really wild? You know, kids weren't getting into this sort of thing for a long, long time. Heathkit, remember Heathkit? It just came back. There are actually Heathkits for sale again, so mommy and daddy can get their child a Heathkit, and they can build a radio receiver or transmitter. Is that cool or what? Jerry on Skype, you're on the air.
 
 [02:01:24] Caller 25 (Jerry):  
-Yes, sir. I'm not a prepper, but I am a time traveler. You are. Yes, I am. I love it. I listen to you every day in the morning.
+Yes, Art. I'm not a prepper, but I am a time traveler.
+
+[02:01:29] Art Bell:  
+You are?
+
+[02:01:29] Caller 25 (Jerry):  
+So-
+
+[02:01:30] Caller 25 (Jerry):  
+Yes, I am. I love it. I listen to you every day in the morning.
 
 [02:01:35] Art Bell:  
 Oh, you mean that kind of time traveler, not the real travel like to 2048 type time traveler. Or is that what you're saying?
@@ -2377,13 +2392,25 @@ Yes, you're on the air. When I say you're on the air, that's what it means. Go a
 Good enough. I'm just thinking. My concern is right now this whole thing with Syria. I think we're getting overeaten with the idea of refugees. I want to make it one simple point: the refugees that we're taking in have already been pretty much been encapsulated or held in the encampments in Jordan.
 
 [02:18:56] Art Bell:  
-All right, I've got to run. Thank you. It's fast stuff we're doing here. You're on the air. Going once. Yes. Hello.
+All right, I've got to run. Thank you. It's fast stuff we're doing here. You're on the air. Going once.
+
+[02:19:02] Caller 30:  
+Hello?
+
+[02:19:03] Art Bell:  
+Yes. Hello.
 
 [02:19:05] Caller 30:  
 Hello.
 
 [02:19:06] Art Bell:  
-Hello. Hello. Hello.
+Hello.
+
+[02:19:07] Caller 30:  
+Hello.
+
+[02:19:07] Art Bell:  
+Hello.
 
 [02:19:08] Caller 30:  
 World. Rock on. Rock on. And peace out.

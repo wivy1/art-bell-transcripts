@@ -1729,7 +1729,7 @@ All right, well-
 They say it's going to take a long time.
 
 [01:54:30] Art Bell:  
-Yes. Well, do you have any questions for Jill, my guest?
+Yes. Well, do you- do you have any questions for Jill, my guest?
 
 [01:54:34] Caller 3 (Frank):  
 I- Jill, I did hear one time there was a cave or an underwater cave going and from California, and it went all the way to Colorado. It was-I'm sure it was just a-

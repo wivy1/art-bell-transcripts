@@ -1694,7 +1694,13 @@ Yes, I have.
 On CNN and everywhere else. Pretty incredible stuff. So I want to ask you: Do the spirits that you speak with? Do you believe they have the ability to occasionally, in some way, manifest themselves in a physical, sufficiently physical form for living human beings to observe something or even photograph something as they did there?
 
 [01:41:49] James Van Praagh:  
-Oh, definitely. Oh, yes. And I have many, many spirit photos, photographs. Many, many, which cannot be disputed. Yeah, many cannot be disputed. I mean, it's they're incredible. How do they do it? I do not know. I do not know scientifically how they do it. I only know is they can definitely affect something with a magnetic linking, electromagnetic fields, and they can impress themselves. I do believe, Art, there has to be a very strong force emotionally,
+Oh, definitely. Oh, yes. And I have many, many spirit photos, photographs. Many, many,
+
+[01:41:55] Art Bell:  
+I'll bet you do.
+
+[01:41:55] James Van Praagh:  
+which cannot be disputed. Yeah, many cannot be disputed. I mean, it's they're incredible. How do they do it? I do not know. I do not know scientifically how they do it. I only know is they can definitely affect something with a magnetic linking, electromagnetic fields, and they can impress themselves. I do believe, Art, there has to be a very strong force emotionally,
 
 [01:42:18] Art Bell:  
 Yes,
@@ -2947,8 +2953,11 @@ Hi, gentlemen.
 [02:44:36] Art Bell:  
 Hi.
 
+[02:44:37] James Van Praagh:  
+Hello.
+
 [02:44:37] Caller 13:  
-Hello. Yes, Art had a guest. I think it was Jim Lear. If it's Jim, the Learjet guy.
+Yes, Art had a guest. I think it was Jim Lear. If it's Jim, the Learjet guy.
 
 [02:44:42] Art Bell:  
 John Lear.
@@ -3110,19 +3119,25 @@ Correct. Correct.
 That's fascinating.
 
 [02:50:13] James Van Praagh:  
-The internet's very limited. In some ways, well,
+The internet's very limited. In some ways.
 
 [02:50:15] Art Bell:  
-Yeah. All right. Well, listen, James, it's been wonderful having you here.
+Well, yeah. All right. Well, listen, James, it's been wonderful having you here.
 
 [02:50:20] James Van Praagh:  
 Thank you, Art. I've really enjoyed it.
 
 [02:50:21] Art Bell:  
-And we shall, as always, do it again, my friend. Definitely will. Take care.
+And we shall, as always, do it again, my friend.
+
+[02:50:23] James Van Praagh:  
+Definitely will.
+
+[02:50:24] Art Bell:  
+Take care.
 
 [02:50:25] James Van Praagh:  
-Thank you.
+Thank you. Good night.
 
 [02:50:25] Art Bell:  
-Good night. Bye. All right, there you have it. That's James Van Praagh. Always absolutely fascinating. All right, I've got a very odd schedule coming up. I will be here tomorrow night, which is going to be a very interesting night. By the way, we're going to talk about robots. There was just a really cool Sony robot on CNN that articulated it not just like crazy. Really, a cool robot. So we'll talk about robots tomorrow night. But then I'll be here on the let's see, 26th and the 28th and the 31st, 28th, 31st. We're going to talk about what's going to happen next year. Your predictions. But for now, that's it, folks. Have a great night. See you tomorrow, same time, same station. Ciao.
+Bye. All right, there you have it. That's James Van Praagh. Always absolutely fascinating. All right, I've got a very odd schedule coming up. I will be here tomorrow night, which is going to be a very interesting night. By the way, we're going to talk about robots. There was just a really cool Sony robot on CNN that articulated it not just like crazy. Really, a cool robot. So we'll talk about robots tomorrow night. But then I'll be here on the let's see, 26th and the 28th and the 31st, 28th, 31st. We're going to talk about what's going to happen next year. Your predictions. But for now, that's it, folks. Have a great night. See you tomorrow, same time, same station. Ciao.

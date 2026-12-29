@@ -1659,8 +1659,11 @@ Well, I don't know about that. It's a good question. Obviously, though, what's c
 [02:16:43] Ed Dames:  
 We still there's a lot of folks out there. You'll see a lot more action in the skies and on the ground, but they'll be observing. My company still has an in-house project, and it's on the back burner for about a year. But would you like to know what that is?
 
+[02:17:00] Caller 8:  
+Yes.
+
 [02:17:00] Art Bell:  
-Yes. Yes.
+Yes.
 
 [02:17:01] Ed Dames:  
 It deals with technologies that are used by extraterrestrials that are moving in and out of the atmosphere. We cannot, as a team, reverse engineer or describe the technology that motivates those vehicles, the ones that are manned, and I use that term loosely. We can't discern the technology; it's too advanced. But there is one thing we have been able-we think we can reconstruct-and the reasons why I'll get into in a moment. There is sort of a-if you're familiar with radar corner reflectors, when a radar, the specific bandwidth and frequency shines out, illuminates forward.

@@ -809,10 +809,28 @@ And remember, I mean, just in modern history, Jerusalem's been leveled something
 All right. The headlines today are so full of cloning; it's astounding to me. I thought I told a caller before you got on the air. I thought I would never see cloning in my lifetime. I thought that would come after I was gone. But lo and behold, it's here now.
 
 [02:07:13] Sean David Morton:  
-George Lucas movie, what Revenge of the Clones or something like that, Revenge of the Clones or whatever it is.
+George Lucas movie, what Revenge of the Clones or something?
+
+[02:07:15] Art Bell:  
+That's- something like that, yeah.
+
+[02:07:16] Sean David Morton:  
+Send in the Clones or whatever it is.
 
 [02:07:18] Art Bell:  
-That's right. Yeah. So, do you have anything to say about the cloning? How will it progress? I mean, there are horrible possibilities, monsters being born. Yeah. And you can't treat people like lab rats. You can't just dispose of the mistakes, or at least I don't teach again. Where's the world going with cloning?
+That's right.
+
+[02:07:19] Sean David Morton:  
+Yeah.
+
+[02:07:19] Art Bell:  
+So, do you have anything to say about the cloning? How will it progress? I mean, there are horrible possibilities, monsters being born.
+
+[02:07:28] Sean David Morton:  
+Yeah.
+
+[02:07:29] Art Bell:  
+And you can't treat people like lab rats. You can't just dispose of the mistakes, or at least I don't think you can. Where's the world going with cloning?
 
 [02:07:39] Sean David Morton:  
 You were talking about brainless clones. I think don't they all work for the government after they? You know they all get nice comfortable positions in the Pentagon.

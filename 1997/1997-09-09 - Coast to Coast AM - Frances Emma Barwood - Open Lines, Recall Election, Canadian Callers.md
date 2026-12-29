@@ -398,10 +398,10 @@ Horrible, horrible. So that's a big swear. All right. Okay. All right.
 Bye.
 
 [00:38:51] Art Bell:  
-Bye. No. Could that be true? Could that really be true? Now that would blow me away. Anybody else hear that? Somebody filling in for Rush. Di said, "What do you think of when you think of America?" She said, "Pahrump, Nevada." I don't know if I buy that. We'll see. First-time caller line, you're on the air.
+Bye. No. Could that be true? Could that really be true? Now that would blow me away. Anybody else hear that? Somebody filling in for Rush. Di said, "What do you think of when you think of America?" She said, "Pahrump, Nevada." I don't know if I buy that. We'll see. First-time caller line, you're on the air. Hi.
 
 [00:39:19] Caller 7 (Bill):  
-Hi. Yes, Art.
+Yes, Art.
 
 [00:39:20] Art Bell:  
 Yes.
@@ -1985,13 +1985,19 @@ Turn your radio off, please.
 Okay. Is this Art Bell?
 
 [02:04:50] Art Bell:  
-It is indeed. Yes.
+It is indeed.
 
 [02:04:52] Caller 24:  
-Hello. I'm calling from Vancouver.
+Yes. Hello. I'm phoning from Vancouver.
 
 [02:04:54] Art Bell:  
-Vancouver, out west. Yes, sir.
+Vancouver,
+
+[02:04:55] Caller 24:  
+Yes.
+
+[02:04:55] Art Bell:  
+out west. Yes, sir.
 
 [02:04:57] Caller 24:  
 First-time caller, and I have a question for you. Basically, on CNN a few months ago, I heard some news about an archaeological find out in Japan, off of Okinawa.
@@ -2216,10 +2222,28 @@ We were actually the same time you were on your vacation. We were on ours. We we
 Oh, they were good ones. Oh, listen, I've been on the air so long now that it's like we've got a stock of shows that goes back years and years and years. We've got all kinds of goodies.
 
 [02:09:45] Caller 26:  
-Was that a movie the other day? And I saw that there's a new 007 film coming up, and there was a quick, a brief glimpse of him up north somewhere. But it sure looked like the a mockup of the HAARP array in that movie. Really? So that could be interesting.
+Was at a movie the other day, and I saw that there's a new 007 film coming up, and there was a quick, a brief glimpse of him up north somewhere. But it sure looked like the a mockup of the HAARP array in that movie.
 
-[02:10:06] Art Bell:  
-And what else? Gee, why even use a mockup? Why not just go up there and film around the real thing? You know? Well, they were pretty close to it. All right, I've got to scoot. We're at the top of the hour. Thank you very much, Vancouver. Well, that was my Canadian hour. We're all over Canada, and glad to be too. I'm Art Bell. This is Coast to Coast AM.
+[02:10:01] Art Bell:  
+Really?
+
+[02:10:03] Caller 26:  
+So that could be interesting. And what else?
+
+[02:10:08] Art Bell:  
+Gee, why even use a mockup? Why not just go up there and film around the real thing? You know?
+
+[02:10:12] Caller 26:  
+Well, they were pretty close to it.
+
+[02:10:13] Art Bell:  
+All right, I've got to scoot.
+
+[02:10:16] Caller 26:  
+Okay.
+
+[02:10:16] Art Bell:  
+We're at the top of the hour. Thank you very much, Vancouver. Well, that was my Canadian hour. We're all over Canada, and glad to be too. I'm Art Bell. This is Coast to Coast AM.
 
 [02:13:04] Art Bell:  
 Back to the phones, we go east of the Rockies. You're on the air. Good morning.
@@ -2888,7 +2912,13 @@ Right. From Separatist Center in Quebec City. Yeah, tomorrow night an Area 51 em
 Here we have yet another Steve. Check this out. Steve, who's got more uses for suitcase nukes. Steve says, throw it into the volcano on Montserrat, as virgins seem to be at a premium. Give it. Your boss as a going-away present. Hold Richard Hoagland hostage with it until he gets to the point. Evacuate Phoenix to see what's buried underneath. Start World War Three for the hell of it. Plant all 100 of them along our northern border in order to stop the threatened Canadian invasion. And my favorite use for a suitcase nuke: send it to Art Bell. He loves getting strange things in the mail, and he's always loved to take things apart and see how they work. Just ask Ma Bell. You know, he's probably right. I would probably try and take it apart. How many city blocks, folks, east of the Rockies? You're on the air.
 
 [02:38:54] Caller 32:  
-Yes. Hello, Art. Hello. Another caller from Saskatoon, Saskatchewan.
+Yes. Hello, Art.
+
+[02:38:55] Art Bell:  
+Hello.
+
+[02:38:56] Caller 32:  
+Another caller from Saskatoon, Saskatchewan.
 
 [02:38:58] Art Bell:  
 Wow.
@@ -3425,7 +3455,13 @@ Well, that would just be the immediate blast area.
 Right. And he on this web page. Let me give you the web page URL.
 
 [02:56:34] Art Bell:  
-No, I better not because somebody did that to me not long ago. It was some horrible little.
+No, I better not
+
+[02:56:37] Caller 37:  
+Okay.
+
+[02:56:37] Art Bell:  
+because somebody did that to me not long ago. It was some horrible little.
 
 [02:56:41] Caller 37:  
 Okay, if you search, I searched on AltaVista. I searched for nuclear near bomb near range.

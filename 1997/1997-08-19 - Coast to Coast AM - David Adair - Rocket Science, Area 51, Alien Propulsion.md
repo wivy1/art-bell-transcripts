@@ -392,7 +392,7 @@ And well, there's a reason for it. And the reason it's doing that is that we get
 That's about all, though.
 
 [00:30:53] David Adair:  
-That's it. See, so it's we've had the same structure. This incredible technology drops in. There's no infrastructure to support it. So what has happened? We just got to the point through the space program where we had an infrastructure. Then we could dump this more superior technology that builds another base. Then we build up another infrastructure layer on the tierra like a wedding cake, and then we dump another load of technology, the quantity and infrastructure built, and just keep going. But we're doing an exponential rate climb, and nobody ever slowed down long enough going. Where did this come from? And so it's real interesting, and I knew for years for the last 19 years, I've worked in it, and I'm just going, man, the quantum leaps we're making is incredible. And if you think we've got something pretty hot right now, you know, give yourself about another 10, 15 years, you don't believe what you're going to be staring at.
+That's it. See, so it's we've had the same structure. This incredible technology drops in. There's no infrastructure to support it. So what has happened? We just got to the point through the space program where we had an infrastructure. Then we could dump this more superior technology that builds another base. Then we build up another infrastructure layer on the tierra like a wedding cake, and then we dump another load of technology, the quantum leap and infrastructure's built, and just keep going. But we're doing an exponential rate climb, and nobody ever slowed down long enough going. Where did this come from? And so it's real interesting, and I knew for years for the last 19 years, I've worked in it, and I'm just going, man, the quantum leaps we're making is incredible. And if you think we've got something pretty hot right now, you know, give yourself about another 10, 15 years, you don't believe what you're going to be staring at.
 
 [00:31:43] Art Bell:  
 What do you see coming?
@@ -1715,7 +1715,7 @@ Oh man, he I felt like I went through a sieve with the guy. He had hundreds of q
 But I'll bet he did because to take this story to Congress, Greer had his butt on the line big time.
 
 [02:14:33] David Adair:  
-He really the boy stepped out.
+He really- the boy really stepped out on the line.
 
 [02:14:35] Art Bell:  
 And Greer is one serious guy.

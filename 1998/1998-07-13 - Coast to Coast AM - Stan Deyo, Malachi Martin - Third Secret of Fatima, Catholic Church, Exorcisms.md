@@ -1917,16 +1917,28 @@ Do you know of anything else? The only time I've ever heard anything about a com
 Yeah, the I have a difficulty about Medjugorje. I'm since it has not been sanctioned by the Church, by Church authority. I can't rely upon it. I can't rely upon it.
 
 [02:32:26] Caller 13 (Lenore):  
-It hasn't been denied by the Church either.
+It hasn't been denied by the Church either, and-
 
-[02:32:28] Malachi Martin:  
+[02:32:29] Malachi Martin:  
 No, it hasn't.
 
 [02:32:29] Caller 13 (Lenore):  
-I had major, spiritual, joyful, deeply gratitudinal.
+I've had-
+
+[02:32:30] Malachi Martin:  
+It hasn't. You're quite right.
+
+[02:32:30] Caller 13 (Lenore):  
+I've had major, spiritual, joyful, deeply gratitudinal feelings.
 
 [02:32:37] Malachi Martin:  
-I know, and millions and millions have also. Millions have also. The unfortunate thing is that the Church has not approved of it yet, and I'm afraid to trust myself. You know.
+I know, and millions have also.
+
+[02:32:41] Caller 13 (Lenore):  
+Yeah.
+
+[02:32:42] Malachi Martin:  
+Millions have also. The unfortunate thing is that the Church has not approved of it yet, and I'm afraid to trust myself. You know.
 
 [02:32:51] Caller 13 (Lenore):  
 Oh, I understand. But that's my experiences is very deeply involved. So I absolutely believe.

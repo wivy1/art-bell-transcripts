@@ -41,7 +41,13 @@ Well, I'm sure you can understand that wouldn't be helpful to anyone.
 Yeah, I do. All right, good. But anyway, look, it seems to me that you found something, well, anomalous on Mars, and even in my so-called two-dimensional vision, I can clearly see this. Now, I've just sent the larger part of the audience up to the website to have a look. Certainly, you've got a lot of expertise, but none of it listed in Mars. So, how do we get from the kind of work you were doing to what you're doing here?
 
 [00:06:47] Charles Shults III:  
-Well, it's because throughout my life I've always been fascinated by space and science, and in fact, my interest in space is what drove me into the aerospace industry in the first place. And studying for such things as weapons and space flight and defense systems, there are a lot of things you learn in physics, and there are a lot of things that you can apply from other fields such as astronomy and electronics. Sure. And by learning all these things, you always have another option, another way of thinking of a solution to things. So the more you know, the more powerful your solutions become. And aerospace was a natural outlet for me. And studying Mars over the years, I learned such things mostly about all of the solar system, but Mars in particular because it was such a fascinating world: its atmosphere, its history, and so forth.
+Well, it's because throughout my life I've always been fascinated by space and science, and in fact, my interest in space is what drove me into the aerospace industry in the first place. And studying for such things as weapons and space flight and defense systems, there are a lot of things you learn in physics, and there are a lot of things that you can apply from other fields such as astronomy and electronics.
+
+[00:07:06] Art Bell:  
+Sure.
+
+[00:07:06] Charles Shults III:  
+And by learning all these things, you always have another option, another way of thinking of a solution to things. So the more you know, the more powerful your solutions become. And aerospace was a natural outlet for me. And studying Mars over the years, I learned such things mostly about all of the solar system, but Mars in particular because it was such a fascinating world: its atmosphere, its history, and so forth.
 
 [00:07:26] Art Bell:  
 Mm-hmm. While we're on that subject, since you have studied Mars, what is it that you believe? There's a million theories out there, you know, that perhaps Mars was had a close brush by with some other large planetary body that stripped its atmosphere. There's exploding planet theories. There's all kinds of things out there about what happened to Mars. What do you think happened?
@@ -341,7 +347,13 @@ And there are other things as well. Maybe technical civilizations don't come alo
 True, and of course SETI has not yet, by any means, surveyed all there is to survey. Although they've done a fair amount, enough to be almost troubling that they haven't found anything yet.
 
 [00:34:31] Charles Shults III:  
-But there's one thing to keep in mind: they tend to survey Sun-like stars, and that's only 10% of the stars in our galaxy. And also another thing is they tend to stick around one particular set of frequencies known as the water hole, because it's the frequencies hydrogen, hydrogen. You got it. So we're assuming that they would be broadcasting on that frequency, but interestingly enough, we don't. So why should we assume that they do?
+But there's one thing to keep in mind: they tend to survey Sun-like stars, and that's only 10% of the stars in our galaxy. And also another thing is they tend to stick around one particular set of frequencies known as the water hole, because it's the frequencies-
+
+[00:34:46] Art Bell:  
+Hydrogen.
+
+[00:34:47] Charles Shults III:  
+Hydrogen, you got it. So we're assuming that they would be broadcasting on that frequency, but interestingly enough, we don't. So why should we assume that they do?
 
 [00:34:57] Art Bell:  
 You want to hear an interesting story? I interviewed Seth Shostak, who's the guy at SETI, and he said we did one brief transmission near hydrogen. It was about a 10 or 15 second blast of oh, just I don't know, millions of watts. And we and the reason that we haven't done any more, Sir Charles, is because there is actual fear that maybe sending a signal out there-that you know, sort of a beacon of here we are-might not be a good idea.
@@ -2405,7 +2417,19 @@ Well, it was flying overhead, and it looked like a mirrored image of the sky. It
 Ah.
 
 [02:50:51] Caller 17:  
-Okay. And it was really the most bizarre thing. I knew that I was seeing an object, yet it was like I was looking into the sky, but looking at some sort of mirrored image of the sky. It was very strange. Yeah. And it was over the Air Force Base out there in Fort Worth.
+Okay. And it was really the most bizarre thing. I knew that I was seeing an object, yet it was like I was looking into the sky, but looking at some sort of mirrored image of the sky.
+
+[02:51:01] Art Bell:  
+Mm-hmm.
+
+[02:51:01] Caller 17:  
+It was very strange.
+
+[02:51:03] Art Bell:  
+Yeah.
+
+[02:51:03] Caller 17:  
+And it was over the Air Force Base out there in Fort Worth.
 
 [02:51:09] Art Bell:  
 Okay. Well, here's the answer I think to your question. The United States quite clearly right now, and I'm not giving away any secrets here because I don't know them to be reality, but I think without question, in my opinion, the United States is working really hard on optical invisibility. I think we've already pretty much achieved radar invisibility. That's a done deal, and I actually think we are now working on optical invisibility. And I think those planes are being tested. And I've had a lot of reports from people, email and otherwise, who have seen virtually what that man just said. You look at something. You actually, in some cases, could hear some sort of propulsion from some sort of aircraft, and you look above, and all you see is a sort of ripply kind of distortion, where normal sky should be. Well, it doesn't take you know a rock, or maybe it does take a rocket scientist. I don't know. Listen, we're out of time. I've got to go. And it's been a just a wonderful weekend. Thank you very much. Here is Crystal, always just the right words to take us home. Good night.

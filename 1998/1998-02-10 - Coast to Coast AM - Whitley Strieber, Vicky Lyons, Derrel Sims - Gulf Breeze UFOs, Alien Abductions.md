@@ -1580,10 +1580,22 @@ I know. If you will contact me there, I will be glad to spend enormous time with
 Yeah, because there is a communicative problem here.
 
 [02:07:14] Derrel Sims:  
-I believe and understand that. Yeah.
+I believe and understand that.
+
+[02:07:14] Caller 1 (Kathy):  
+You know what I'm saying?
+
+[02:07:15] Caller 1 (Kathy):  
+Yeah.
 
 [02:07:16] Art Bell:  
-All right. I do. Thank you very much, and good luck to you. Here's the fax, Derrel. My question for Derrel is this: Since he said he was a Christian during the beginning of the interview, has he ever considered that these creatures in quotes, are of a demonic nature. May be perpetuating the story to satisfy their own end means.
+All right.
+
+[02:07:16] Derrel Sims:  
+I do.
+
+[02:07:17] Art Bell:  
+Thank you very much, and good luck to you. Here's the fax, Derrel. My question for Derrel is this: Since he said he was a Christian during the beginning of the interview, has he ever considered that these creatures in quotes, are of a demonic nature. May be perpetuating the story to satisfy their own end means.
 
 [02:07:38] Derrel Sims:  
 Well, that's entirely possible. I'm. I have to. I have to address this two ways. Number one, I'm a Christian, and I am. I hope a pretty good Bible student have been for many years, and am very interested in that and fascinated with it. The second area I have to address is fact. I'm also an investigator. Investigator does just that. They find evidence. They don't come to conclusions and then go looking for it. They find evidence.

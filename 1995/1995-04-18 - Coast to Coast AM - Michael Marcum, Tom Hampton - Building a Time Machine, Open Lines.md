@@ -4566,10 +4566,10 @@ Well, good morning, Art.
 Talk about it the last minute.
 
 [03:13:04] Caller 41 (Doc Democrat):  
-Hey, wasn't that outstanding leadership last night by the president?
+Hey, wasn't that outstanding leadership last night by the president? I mean, he set down a deadline.
 
-[03:13:07] Art Bell:  
-I mean, he set down a deadline. I am relevant. I am relevant.
+[03:13:09] Art Bell:  
+I am relevant. I am relevant.
 
 [03:13:12] Caller 41 (Doc Democrat):  
 Well, he set down a welfare deadline for the Senate Republicans.

@@ -2771,10 +2771,10 @@ Richard, I'm on the Art Bell show with 10 million listeners, and I want any pers
 It is a valid question. Do you have any engineer that would back up what you're saying right now?
 
 [02:58:16] Richard C. Hoagland:  
-No, I don't. Simon Newcomb, before the Wright brothers, who was a very prestigious representative of the U.S. government, wrote a definitive treatise why heavier-than-aircraft never could get off the ground.
+No, I don't. Simon Newcomb, before the Wright brothers, who was a very prestigious representative of the U.S. government, wrote a definitive treatise why heavier-than-aircraft never could get off the ground. He was proven wrong.
 
 [02:58:30] James Collier:  
-Don't you be flattered at all! I know. I am saying, look. As far as I'm investigating, I am putting forth this challenge to anyone listening, and I am willing to agree with you, Richard. If anyone out there, NASA, Grumman, or anyone else, can tell me what moved that ship horizontal 10, 12, 15 miles along the surface of the moon,
+Oh, don't give me flat Earth stuff. I know. I am saying, look. As far as I'm investigating, I am putting forth this challenge to anyone listening, and I am willing to agree with you, Richard. If anyone out there, NASA, Grumman, or anyone else, can tell me what moved that ship horizontal 10, 12, 15 miles along the surface of the moon,
 
 [02:58:52] Richard C. Hoagland:  
 You kept telling me it's impossible. Someone who gives you the answer,
@@ -2951,10 +2951,10 @@ Yeah, I got it from Boeing. I got the pictures showing what folded in half, and 
 When you say you have a picture, do you have a picture from the PR department or an actual engineering blueprint?
 
 [03:10:49] James Collier:  
-They don't have engineering blueprints that they'll give you. And I do have schematics. Yes. And so instead of, yeah, I got schematics. I got them here. I got them from Grumman.
+They don't have engineering blueprints that they'll give you. And I do have schematics. Yes. And so instead of, yeah, I got schematics. I got them here. I got them from Grumman. They're from Boeing.
 
 [03:11:01] Art Bell:  
-They're from Boeing. All right. I want to interject something here. Try this one out, either one of you. To Art and to the gang from West Thomas. I was a Grumman human factors engineer responsible for videotaping the lunar module cold flow facility for training purposes. This was at Grumman behind Plant Five in Bethpage, where Richard did his simulations. Cold flow refers to the cryogenic systems on the lunar module. It became obvious there was no coordination between the various engineering departments, no overall test concept, so there was no way for me to produce a meaningful training tape. In other words, there was no way I could see for the lunar module propulsion system to actually work. In 1969, when we watched Apollo 11 land, I was in Plant Five with the engineering team. We all turned to each other and said, "How the blank? I'll you can imagine the word there. How the blank did they do that? We were totally amazed. Any comments, Richard?
+All right. I want to interject something here. Try this one out, either one of you. To Art and to the gang from West Thomas. I was a Grumman human factors engineer responsible for videotaping the lunar module cold flow facility for training purposes. This was at Grumman behind Plant Five in Bethpage, where Richard did his simulations. Cold flow refers to the cryogenic systems on the lunar module. It became obvious there was no coordination between the various engineering departments, no overall test concept, so there was no way for me to produce a meaningful training tape. In other words, there was no way I could see for the lunar module propulsion system to actually work. In 1969, when we watched Apollo 11 land, I was in Plant Five with the engineering team. We all turned to each other and said, "How the blank? I'll you can imagine the word there. How the blank did they do that? We were totally amazed. Any comments, Richard?
 
 [03:12:05] Richard C. Hoagland:  
 Well, the obvious comment is I know West Thomas, and I'm just a tad suspicious of that fact. Okay. Okay. I've known West Thomas for 20 some years.

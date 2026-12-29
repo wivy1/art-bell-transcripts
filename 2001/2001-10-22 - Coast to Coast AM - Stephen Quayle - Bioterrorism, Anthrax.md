@@ -677,7 +677,13 @@ Yeah, let me quote what I would say. This is I would say the man who spent the l
 It is. Let me ask you this: If we are attacked in some major way with smallpox, what would happen? What should we expect?
 
 [01:09:55] Stephen Quayle:  
-Well, first of all, smallpox. You know, first of all, you've got to say: Is it a current strain of smallpox or a genetically altered strain of smallpox? No, no. You know, the bottom line is under the best of circumstances, 35% mortality rate with just the regular strain of smallpox. There's no. By the way, there are no drugs. There's no chemotherapy or anything. You basically have to isolate the patient, and there's not enough hospital beds. There's not enough doctors or nurses. See, this is the thing too. I think that the CDC has been very delinquent in not informing doctors and getting them prepared and up to speed for this eventuality and potentiality, even years ago.
+Well, first of all, smallpox. You know, first of all, you've got to say: Is it a current strain of smallpox or a genetically altered strain of smallpox?
+
+[01:10:03] Art Bell:  
+Don't know.
+
+[01:10:04] Stephen Quayle:  
+You know, the bottom line is under the best of circumstances, 35% mortality rate with just the regular strain of smallpox. There's no. By the way, there are no drugs. There's no chemotherapy or anything. You basically have to isolate the patient, and there's not enough hospital beds. There's not enough doctors or nurses. See, this is the thing too. I think that the CDC has been very delinquent in not informing doctors and getting them prepared and up to speed for this eventuality and potentiality, even years ago.
 
 [01:10:36] Art Bell:  
 Well, would smallpox be transmissible once released?
@@ -1463,7 +1469,13 @@ Well, you know, right now Vladimir Putin has- I don't know if you know this, Art
 Well, I remember Steve when some Russians were kidnapped, right back near the Iran troubles, and the Russians cut up the body parts of the family members of the terrorists and sent body parts to them, and that ended that right there. Now, I'm not suggesting that's what we do, because that's not us. We don't cut up body parts. But the kind of threat that you or demonstration that you talked about might be in order.
 
 [02:33:48] Stephen Quayle:  
-Well, I think it would send a real message, Art. Oh, yeah. And the bottom line is that they would have to reference that, and I think you know even Saddam Hussein is as insanely enraged as he is. I think it would send a message to Iran too, and Iraq. And by the way, Iran is up to their eyeballs in weapons development of chemical and biological nature as well as nuclear.
+Well, I think it would send a real message, Art. And the bottom line-
+
+[02:33:51] Art Bell:  
+Oh, yeah. Send a message.
+
+[02:33:53] Stephen Quayle:  
+And the bottom line is, is that they would have to reference that, and I think you know even Saddam Hussein is as insanely enraged as he is. I think it would send a message to Iran too, and Iraq. And by the way, Iran is up to their eyeballs in weapons development of chemical and biological nature as well as nuclear.
 
 [02:34:11] Art Bell:  
 All right.
@@ -1610,7 +1622,13 @@ Well, first of all, Art, when you're going to do that, you're going to have to s
 Right.
 
 [02:40:15] Stephen Quayle:  
-And basically, you know, you're going to have a source of fresh air. And there are window kits like they make for air conditioners that you can seal the window. Sure. You put the filter in, basically with a six-inch pipe and a little hand blower. I mean, this is what you got to do. This is what the Israelis do. You have to introduce fresh air into that, and that's about total price on that's about 100 bucks.
+And basically, you know, you're going to have to have a source of fresh air. And there are window kits like they make for air conditioners that you can seal the window.
+
+[02:40:24] Art Bell:  
+Sure.
+
+[02:40:24] Stephen Quayle:  
+You put the filter in, basically with a six-inch pipe and a little hand blower. I mean, this is what you got to do. This is what the Israelis do. You have to introduce fresh air into that, and that's about total price on that's about 100 bucks.
 
 [02:40:36] Caller 19 (Tony):  
 Where would you get one of those?

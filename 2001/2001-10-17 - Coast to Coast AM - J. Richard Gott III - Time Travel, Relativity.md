@@ -785,7 +785,7 @@ Well, except for the possibilities of traveling to the past. H. G. Wells, in his
 Okay, the below guys ate the above guys.
 
 [00:54:14] J. Richard Gott III:  
-That's right. It was not very pleasant.
+That's right. It was not a very pleasant world.
 
 [00:54:18] Art Bell:  
 What would you guess would happen? Forget Wells for a second. If you try to you're a scientist. If you try to look that far into the future, what do you see? What would you what do you think you'd find?

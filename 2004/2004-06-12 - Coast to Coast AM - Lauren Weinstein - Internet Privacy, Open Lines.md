@@ -896,7 +896,13 @@ Yeah.
 You would get a special web page that they were presenting that would suggest to you various alternatives, and would have other commercially oriented information and links on it.
 
 [01:18:06] Art Bell:  
-On it also. Well, I mean, Google does that to a degree. Google, for example, if you mistype something, Google will come back and say, "Did you mean?" Right. And it will give you a few alternatives.
+On it also. Well, I mean, Google does that to a degree. Google, for example, if you mistype something, Google will come back and say, "Did you mean?"
+
+[01:18:18] Lauren Weinstein:  
+Right.
+
+[01:18:19] Art Bell:  
+And it will give you a few alternatives.
 
 [01:18:20] Lauren Weinstein:  
 Right.

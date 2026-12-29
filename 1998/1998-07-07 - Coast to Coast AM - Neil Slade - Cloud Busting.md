@@ -911,7 +911,13 @@ Okay. Now the reptile brain merely reacts with the rest of the universe. It does
 It's like a Howard Stern brain.
 
 [00:48:47] Neil Slade:  
-Yeah, that's right. I heard that call earlier. That was very, that was funny, and you fielded that so well. You know, I've got to tell you something, Art, and this also helps people to understand the difference between frontal lobe behavior and reptilian behavior. Every single radio talk show host I've ever listened to is clicked into their reptile brain. They live for combative banter. Yes. They love to scream. They love to argue. They love to tell people how stupid they are. That's reptilian behavior. It's competitive, combative behavior. Art, you are the only radio talk show host that I have heard that has never sunk to that low level, and you-
+Yeah, that's right. I heard that call earlier. That was very, that was funny, and you fielded that so well. You know, I've got to tell you something, Art, and this also helps people to understand the difference between frontal lobe behavior and reptilian behavior. Every single radio talk show host I've ever listened to is clicked into their reptile brain. They live for combative banter.
+
+[00:49:15] Art Bell:  
+Yes.
+
+[00:49:15] Neil Slade:  
+They love to scream. They love to argue. They love to tell people how stupid they are. That's reptilian behavior. It's competitive, combative behavior. Art, you are the only radio talk show host that I have heard that has never sunk to that low level, and you-
 
 [00:49:31] Art Bell:  
 Well, using one's reptile brain for five hours is too much of a strain.
@@ -1253,7 +1259,13 @@ It's like lightning spikes.
 Yeah, I know.
 
 [01:11:09] Neil Slade:  
-And I believe what that is. It's sort of like it's this energy is also once it gets out of your brain, it has to be grounded, just like if you had a loose electric wire. Yep. So we're seeing the spikes of that current being grounded as it gets a little bit out of your brain. And of course, as soon as she started talking about the devil again, then you had to click back into reptile brain. So we don't see this energy going out to infinity, but we do see for that one fraction of a second when you think of when she mentions this higher power, you're able to make that connection. And I recall you had a fellow named- Alper, Matthew Alper.
+And I believe what that is. It's sort of like it's this energy is also once it gets out of your brain, it has to be grounded, just like if you had a loose electric wire.
+
+[01:11:19] Art Bell:  
+Yep.
+
+[01:11:19] Neil Slade:  
+So we're seeing the spikes of that current being grounded as it gets a little bit out of your brain. And of course, as soon as she started talking about the devil again, then you had to click back into reptile brain. So we don't see this energy going out to infinity, but we do see for that one fraction of a second when you think of when she mentions this higher power, you're able to make that connection. And I recall you had a fellow named- Alper, Matthew Alper.
 
 [01:11:49] Art Bell:  
 Oh, thank you.
@@ -1877,7 +1889,13 @@ We'll do it.
 Go ahead, Neil.
 
 [01:59:50] Neil Slade:  
-Okay, we'll do this in two steps. Okay, we'll do the step that I'm going to go over with everyone live, and then when people tonight turn their radio off and go to bed, before or as they're falling asleep, I want them to repeat the same process, and perhaps even in the morning and throughout the day. Yes. You can repeat the process. That way, we're really taking it seriously, and we're putting more and more positive-
+Okay, we'll do this in two steps. Okay, we'll do the step that I'm going to go over with everyone live, and then when people tonight turn their radio off and go to bed, before or as they're falling asleep, I want them to repeat the same process, and perhaps even in the morning and throughout the day.
+
+[02:00:14] Art Bell:  
+Yes.
+
+[02:00:15] Neil Slade:  
+You can repeat the process. That way, we're really taking it seriously, and we're putting more and more positive-
 
 [02:00:21] Art Bell:  
 Oh, I take this very seriously.
@@ -2081,7 +2099,13 @@ He wrote Celestine Prophecy.
 Oh yes, I listened to that entire program. This was last night.
 
 [02:17:49] Art Bell:  
-Yes, it was. Oh yeah, and you may recall some of the conversation that we had about negative predictions and prophecy,
+Yes, it was.
+
+[02:17:50] Neil Slade:  
+Oh yeah.
+
+[02:17:51] Art Bell:  
+And you may recall some of the conversation that we had about negative predictions and prophecy,
 
 [02:18:01] Neil Slade:  
 Yeah,
@@ -2600,7 +2624,13 @@ Yeah, I used to work up there.
 Yeah. Well, Lingo's Brain Lab was located about 10 miles outside of Black Hawk, but at 10,000 feet altitude, so he was. So the brain lab was pretty close to a, right in between Golden and Black Hawk there.
 
 [02:51:54] Caller 19 (Kevin):  
-Wow, that's interesting. Right next door to me. Yeah. But all right, I've been listening to you for about two weeks and I can't stop. I've been out every night listening to you.
+Wow, that's interesting. Right next door to me.
+
+[02:51:56] Neil Slade:  
+Yeah.
+
+[02:51:56] Caller 19 (Kevin):  
+But Art, I've been listening to you for about two weeks and I can't stop. I've been out every night listening to you.
 
 [02:52:02] Art Bell:  
 A two-week listener, huh?

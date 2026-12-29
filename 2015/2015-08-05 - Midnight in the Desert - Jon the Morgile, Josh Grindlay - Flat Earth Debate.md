@@ -100,10 +100,10 @@ Beautiful pictures
 With the fisheye lens, right?
 
 [00:12:33] Josh Grindlay:  
-No, no, it wasn't a fisheye lens. No,
+No, no, it wasn't a fisheye lens. I know the-
 
 [00:12:37] Jon the Morgile:  
-Actually, it was. It was a GoPro fisheye lens, which makes all straight lines appear curved. And you're in the if you're in the Concorde, I'm sorry to interrupt, but if you're in the Concorde and you see the totally flat horizon, which is an equidistant circle all around you, as altitude is gained, the horizon level never drops. So if we did live on a globe, the higher and higher you went in altitude, and the further and further your field of vision goes, you know your angle of attack on the horizon is going to get wider and wider as altitude is gained. But if we did live on a sphere, then it should drop lower and lower the further away you can look. And actually, that's measurable, and we can measure that.
+No, actually, it was. It was a GoPro fisheye lens, which makes all straight lines appear curved. And you're in the if you're in the Concorde, I'm sorry to interrupt, but if you're in the Concorde and you see the totally flat horizon, which is an equidistant circle all around you, as altitude is gained, the horizon level never drops. So if we did live on a globe, the higher and higher you went in altitude, and the further and further your field of vision goes, you know your angle of attack on the horizon is going to get wider and wider as altitude is gained. But if we did live on a sphere, then it should drop lower and lower the further away you can look. And actually, that's measurable, and we can measure that.
 
 [00:13:24] Josh Grindlay:  
 Jon, that's exactly what was observed by the Apollo astronauts in 1969 as they left Earth. They saw the globe get smaller and smaller, drop farther and farther away below them. Are you going to respond to that, Jon?
@@ -195,8 +195,11 @@ I don't. I'm afraid you don't understand geometry. This is very simple spherical
 [00:16:55] Jon the Morgile:  
 We can get into spherical geometry if you want to do that.
 
+[00:16:58] Art Bell:  
+No, I don't want to.
+
 [00:16:58] Josh Grindlay:  
-No, I don't want to. Happy to, but I think let's hear some more.
+I'd be happy to, but I think let's hear some more facts-
 
 [00:17:03] Art Bell:  
 Yeah, we've got so many points here. Let's do them one at a time. All right. For example, how can we see vertical, comma perpendicular buildings from over 50 miles away, they ought to be a quarter mile below the horizon.
@@ -1181,7 +1184,13 @@ The sun and the moon and the stars and the wandering stars, the planets, and you
 I'm afraid you've just missed out on the last 500 years of intellectual thought, and it's really shame. I don't know.
 
 [01:06:54] Art Bell:  
-Well, either that, or maybe his science teacher hit him hard.
+Well, either that, or his science-
+
+[01:06:56] Josh Grindlay:  
+Again, I'm not belittling you, but-
+
+[01:06:58] Art Bell:  
+Maybe his science teacher hit him hard.
 
 [01:07:00] Josh Grindlay:  
 It's really sad that you just have lost contact with reality.
@@ -2233,7 +2242,13 @@ Yeah. And I don't know specifically which ones.
 Can you paraphrase?
 
 [02:11:09] Caller 11 (Don):  
-Ah. Basically. That wiki page again, but
+Ah.
+
+[02:11:10] Art Bell:  
+Basically.
+
+[02:11:10] Caller 11 (Don):  
+I have to look up that wiki page again, but-
 
 [02:11:12] Art Bell:  
 Okay. I wonder where in the Bible it leads us toward believing that.
@@ -2263,7 +2278,7 @@ Right. And they talk about if I think the other nine points that Jon didn't get 
 And there were more points. You're right. We didn't get to all of those, but some of it.
 
 [02:12:14] Caller 11 (Don):  
-Right. And a lot of it seems compelling, but the whole thing, it just seems like this creationist agenda. Like they're trying to push for whatever reason, and it seems like a disinformation thing to muddy the waters for other, you know, to throw it in the tap, to throw it in the bucket with other sort of fringe ideas.
+Right. And a lot of it seems compelling, but the whole thing, it just seems like this creationist agenda. Like they're trying to push for whatever reason, and it seems like a disinformation thing to muddy the waters for other, you know, to throw it in the tap, to throw it in the bucket with other sort of fringe ideas that people have.
 
 [02:12:32] Art Bell:  
 Well, the only place where they almost had me was the airplane going one direction and the airplane going the other direction.

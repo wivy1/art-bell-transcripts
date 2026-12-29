@@ -437,7 +437,13 @@ It's the most amazing thing, and much of what he says is true. It's true about t
 All right, all right, slow down. Tell me what you can about the year 2035. What is it like?
 
 [00:42:01] Caller 6 (Jameson):  
-Well, very much your time now is the tropical information paradise. You have access to libraries and information freely, and you can speak to each other in the global way. Yes. It's so free right now, and there's so much that you could easily take for granted. And I can't even know how to blame you because you're there, and you don't even know how it becomes.
+Well, very much your time now is the tropical information paradise. You have access to libraries and information freely, and you can speak to each other in the global way.
+
+[00:42:11] Art Bell:  
+Yes.
+
+[00:42:11] Caller 6 (Jameson):  
+It's so free right now, and there's so much that you could easily take for granted. And I can't even know how to blame you because you're there, and you don't even know how it becomes.
 
 [00:42:22] Art Bell:  
 To blame us for what? What has changed when you are?
@@ -1028,7 +1034,13 @@ Yes. This is Jerry in Seattle.
 Hi.
 
 [01:11:58] Caller 10 (Jerry):  
-Hi. I'd like to bring to your attention a book, which I consider to be a perfect blueprint for how we can get from where we are, which is a class zero society, to a class one society. Yes. It bridges the gap perfectly. The title of the book is "The Greatest Challenge: The Golden Future" by the man who used to be called Bhagwan Shree Rajneesh.
+Hi. I'd like to bring to your attention a book, which I consider to be a perfect blueprint for how we can get from where we are, which is a class zero society, to a class one society.
+
+[01:12:13] Art Bell:  
+Yes.
+
+[01:12:13] Caller 10 (Jerry):  
+It bridges the gap perfectly. The title of the book is "The Greatest Challenge: The Golden Future" by the man who used to be called Bhagwan Shree Rajneesh.
 
 [01:12:28] Art Bell:  
 Oh yes. Well, you know, listening to those who claim to be time travelers, the future does not sound too rosy to me.
@@ -2801,7 +2813,13 @@ You got it.
 I really don't know how I can help you though, because
 
 [02:41:23] Caller 26:  
-The way that you can help me is this. Let me explain something to you. In our time, first of all, we have everything is perfectly engineered with regard to genetics. We have occasionally some slip-ups where we have some illnesses that we are obligated to fix. Yeah. So we go back into time where these illnesses were prevalent, and we're able to talk to the genetic engineers that are. I mean, obviously they don't know that we're time travelers unless the person does what he did on your show. I mean, we can't make predictions. I mean, if I were to tell you what the stock market could do or what was going to do in the next three months, people would be could be jumping out of windows. Now, I'm not going to be… We can't discuss future things.
+The way that you can help me is this. Let me explain something to you. In our time, first of all, we have everything is perfectly engineered with regard to genetics. We have occasionally some slip-ups where we have some illnesses that we are obligated to, to, to fix.
+
+[02:41:43] Art Bell:  
+Yeah.
+
+[02:41:44] Caller 26:  
+So we go back into time where these illnesses were prevalent, and we're able to talk to the genetic engineers that are. I mean, obviously they don't know that we're time travelers unless the person does what he did on your show. I mean, we can't make predictions. I mean, if I were to tell you what the stock market could do or what was going to do in the next three months, people would be could be jumping out of windows. Now, I'm not going to be… We can't discuss future things.
 
 [02:42:20] Art Bell:  
 Now, even that, even what you just said.
@@ -2894,7 +2912,19 @@ Yes.
 Hold on. Let me turn this radio down.
 
 [02:45:08] Art Bell:  
-Oh yes. Turn it off, actually. Exactly. Yeah.
+Oh yes.
+
+[02:45:08] Caller 27:  
+Wait a minute.
+
+[02:45:09] Art Bell:  
+Turn it off, actually.
+
+[02:45:09] Caller 27:  
+Exactly.
+
+[02:45:11] Art Bell:  
+Yeah.
 
 [02:45:11] Caller 27:  
 Okay. Anyway.

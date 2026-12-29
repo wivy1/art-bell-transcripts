@@ -1169,7 +1169,19 @@ Been watching very carefully. I mean, everybody else forecasts that if this kind
 No, it only strengthened us. It only united us. We have a spirit here, Art, can-it's invincible, and we, like I said, we are complacent. We lull ourselves. We mind our own business. But when something like this happens, you're waking up the sleeping giant.
 
 [01:12:58] Art Bell:  
-That does seem to be happening. You've got to wonder why they didn't consider that. I mean, doing such an evil thing as was done, September 11th, you would have to consider that, wouldn't you? In your planning, no, because there's backlash. The kind of backlash that would create.
+That does seem to be happening. You've got to wonder why they didn't consider that. I mean, doing such an evil thing as was done, September 11th, you would have to consider that, wouldn't you? In your-
+
+[01:13:13] Evelyn Paglini:  
+No.
+
+[01:13:14] Art Bell:  
+In your, in your planning-
+
+[01:13:15] Evelyn Paglini:  
+No, because their agenda was to frighten us.
+
+[01:13:15] Art Bell:  
+The backlash, the backlash, the kind of backlash that would create.
 
 [01:13:20] Evelyn Paglini:  
 No, they thought that they really would. Okay, tear us apart. They thought they would frighten us and numb us and put us into such a state of trauma that we would not come back fast enough. They underestimated, but they have always underestimated America. Like I said, only because normally we walk around not harming anyone, minding our own business. But touch us,
@@ -1517,10 +1529,16 @@ And you know what? Don't concentrate on the height and the weight of the person.
 Big headlights.
 
 [01:32:07] Evelyn Paglini:  
-Whatever. And you'll get it. You will attract to you.
+Whatever. And you'll get it. You will attract to you. You will magnetize to you.
 
 [01:32:12] Art Bell:  
-That's another category of attribute. So that's real. Yes, it's real. Can it go too far in the movie The Craft? You remember it went too far, and the fellow got attracted to the girl, and she couldn't get rid of him.
+That's another category of attribute. So that's real.
+
+[01:32:18] Evelyn Paglini:  
+Yes.
+
+[01:32:18] Art Bell:  
+It's real. Can it go too far in the movie The Craft? You remember it went too far, and the fellow got attracted to the girl, and she couldn't get rid of him.
 
 [01:32:29] Evelyn Paglini:  
 Yes, very definitely. Always, when you're going to be doing a ritual, you have to make sure that you want the person, because it can come to a point where you are attached to this person, you can't get rid of them.
@@ -2321,10 +2339,16 @@ Exactly.
 Okay, in order to support because of their own greed and their own agenda.
 
 [02:09:48] Caller 22:  
-Yes, it is a shame. Yes, yes, and as far as I don't know if they would be up to this again, but this is really a sad thing. As far as you know, I hope that they would not do it again. I've tried to be suggestive with these people and try to be within reason. And as far as I really don't know what to do otherwise. Can that be reasoned with?
+Yes, it is a shame. Yes, yes, and as far as I don't know if they would be up to this again, but this is really a sad thing. As far as you know, I hope that they would not do it again. I've tried to be suggestive with these people and try to be within reason. And as far as I really don't know what to say or do otherwise.
 
-[02:10:12] Evelyn Paglini:  
-Honey, not with that intent. What you have to do is you have to bring them down. You have to expose them. And if you cannot do it one way, you can always do it magically.
+[02:10:10] Evelyn Paglini:  
+Their intent cannot be reasoned with, honey, not with that intent.
+
+[02:10:12] Art Bell:  
+Yeah. Yeah.
+
+[02:10:13] Evelyn Paglini:  
+What you have to do is you have to bring them down. You have to expose them. And if you cannot do it one way, you can always do it magically.
 
 [02:10:22] Art Bell:  
 Our wildcard line. You're on the air with Dr. Paglini. Good morning.
@@ -2423,10 +2447,10 @@ That's what it was used for. That's why I said, take a deep breath, relax, and a
 Did you feel it, caller?
 
 [02:15:26] Caller 23:  
-No, but I thought. See, I don't know. I think I was one of the. You know, I was my mental things were going. I think I was the one of the sons of the Law of One back in the Atlantean time when Edgar Cayce was talking about that. There had been a terrible battle between the sons of the Law of One and the sons of Belial. The sons of Belial
+No, but I thought. See, I don't know. I think I was one of the. You know, I was my mental things were going. I think I was the one of the sons of the Law of One back in the Atlantean time when Edgar Cayce was talking about that. There had been a terrible battle between the sons of the Law of One and the sons of Belial. The sons of Belial won out.
 
-[02:15:44] Evelyn Paglini:  
-Went out. The sons of the law of righteousness. Okay, the old name of Belial is used only for those people who want to attract the power. Has nothing to do with evil. Remember, power is neutral. It is you, the director, the practitioner, who decides if that power is going to be used for a negative or a positive. In this instance, I showed you just about the calling down the power and then directed it in a positive force.
+[02:15:43] Evelyn Paglini:  
+No, it was the sons of the law of God and the sons of the law of righteousness. Okay, the old name of Belial is used only for those people who want to attract the power. Has nothing to do with evil. Remember, power is neutral. It is you, the director, the practitioner, who decides if that power is going to be used for a negative or a positive. In this instance, I showed you just about the calling down the power and then directed it in a positive force.
 
 [02:16:16] Caller 23:  
 Well, in apparently in those days, it was sort of like they had a HAARP type of a situation, just like we're facing today all over again. It's deja vu all over again. Yes, and we apparently misused the power, a crystal or a power in some way, and reversed the poles, and there's all kinds of funny stuff, and we are, you know, now facing this thing all over again, and I'm just also concerned that when we are in this business with against, certainly I don't care for trash bin and what he did, but on the other hand, we do need to pursue a even-handed policy towards the Palestinians versus the Israelis. We've been, you know, if we're supposed to be a neutral nation, that is, so we don't get the enmity of one side over another, and so I'm just a truth seeker out here trying to just balance things properly.
@@ -2480,10 +2504,16 @@ Yes, sir.
 What I had a question for you, Doctor Paglini, is I'm a gentleman that has gone through very bad relationships in my life, and I was with an ex-wife that actually beat on me and treated me terrible, and a lot of other women that treated me bad too. And I'm just trying to figure out a way I can bring the one that is the woman in my life to bring me happiness and goodness into my life from now on, instead of being with somebody or different women with this negativity around me, that you know, somebody positive in my life, and I'm trying to think how I could do it the best way.
 
 [02:18:51] Evelyn Paglini:  
-I had mentioned earlier to concentrate on the attributes and the qualities of the individual that you want to attract to you. Most people will say I want a specific height, weight, coloring, and they forget to come from the soul and the heart. So what you are attracting and manifesting is that what you are fearing. You're constantly
+I had mentioned earlier to concentrate on the attributes and the qualities of the individual that you want to attract to you. Most people will say I want a specific height, weight, coloring, and they forget to come from the soul and the heart. So what you are attracting and manifesting is that what you are fearing. You're constantly in a loop.
 
 [02:19:15] Art Bell:  
-A lot of people do that, don't they? A lot of people do that. They attract what they don't want or fear.
+A lot of people do that, don't they? A lot of people do that.
+
+[02:19:17] Evelyn Paglini:  
+Right.
+
+[02:19:17] Art Bell:  
+They attract what they don't want or fear.
 
 [02:19:20] Evelyn Paglini:  
 Right.

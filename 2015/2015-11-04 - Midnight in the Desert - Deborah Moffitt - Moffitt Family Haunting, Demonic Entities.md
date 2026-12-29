@@ -1149,7 +1149,13 @@ I'm going to see if I can. I'm going to see if I can- My God, what is a mouse do
 You know, it's funny because we were infested by rats for two weeks.
 
 [01:04:38] Art Bell:  
-Yeah. Hold tight. Oh, now he's gone. Darn it! All right, where'd you go? I was just set to take a picture. He was just sitting right there. I'm sorry, Debbie. I'm really sorry. You're in the middle of the story, and I'm talking about a mouse. Where did he go? Okay, let's continue with the story, Debbie. I'll keep an eye out for the little guy. Okay. I hope this has nothing to do with your story.
+Yeah. Hold tight. Oh, now he's gone. Darn it! All right, where'd you go? I was just set to take a picture. He was just sitting right there. I'm sorry, Debbie. I'm really sorry. You're in the middle of the story, and I'm talking about a mouse. Where did he go? Okay, let's continue with the story, Debbie. I'll keep an eye out for the little guy.
+
+[01:05:06] Deborah Moffitt:  
+Okay.
+
+[01:05:07] Art Bell:  
+I hope this has nothing to do with your story.
 
 [01:05:10] Deborah Moffitt:  
 I hope so.
@@ -1437,7 +1443,13 @@ Right.
 And taking pictures of a mirror, you got a lot of glare.
 
 [01:24:54] Art Bell:  
-Right. Right. I get that, but you did.
+Right. Right.
+
+[01:24:55] Deborah Moffitt:  
+So-
+
+[01:24:56] Art Bell:  
+I get that, but you did.
 
 [01:24:57] Deborah Moffitt:  
 Okay.
@@ -1574,8 +1586,8 @@ This is a horror movie.
 [01:32:35] Deborah Moffitt:  
 It is. It's like anything that ever. I mean, we had. You know, I don't mention the things like the smells and the pounding and the banging because they seem so non-consequential compared to the other things that happened.
 
-[01:32:47] Art Bell:  
-Right. Right.
+[01:32:46] Art Bell:  
+Right. Right. And-
 
 [01:32:47] Deborah Moffitt:  
 But we had all that. We had like for two weeks. We had like rats infesting. I mean, they were so bad that in the pantry, you'd open the door and they'd be hanging upside down, swinging in the pantry.
@@ -1725,7 +1737,19 @@ I can see now. For example, the front of your book, Unwelcomed, has what looks l
 That's the spear.
 
 [01:44:29] Art Bell:  
-That's the spear. Looks like blood on it. Oh my God! Look at this. I can see a bed. Oh my God! A bed standing on end. How does that happen?
+That's the spear.
+
+[01:44:31] Deborah Moffitt:  
+Mm-hmm.
+
+[01:44:31] Art Bell:  
+Looks like blood on it. Oh my God!
+
+[01:44:33] Deborah Moffitt:  
+Yeah.
+
+[01:44:33] Art Bell:  
+Look at this. I can see a bed. Oh my God! A bed standing on end. How does that happen?
 
 [01:44:41] Deborah Moffitt:  
 He would take. No, this is strange. The room is a small room. It's a four poster bed. Sometimes we'd come in and the bed would be upside down, and you had to take the bed apart to get it, to put it back up because the bed's too big to turn over in the room.

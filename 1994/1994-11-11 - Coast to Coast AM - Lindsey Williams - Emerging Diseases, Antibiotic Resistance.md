@@ -410,7 +410,7 @@ It's a youth miracle, so to speak, that is in this body naturally.
 Youth juice,
 
 [00:37:39] Lindsey Williams:  
-Yeah,
+Yeah. Yeah.
 
 [00:37:39] Art Bell:  
 Youth juice,
@@ -810,7 +810,7 @@ Hello. This is Sarah from Columbia, Missouri.
 Columbia, Missouri. Yes.
 
 [01:11:02] Caller 3 (Sarah):  
-Huh. What would you do about premenstrual syndrome?
+Uh-huh. What would you do about premenstrual syndrome?
 
 [01:11:05] Art Bell:  
 PMS. Yeah, that's a good question. Actually, that's a big problem in society, Lindsey. PMS really is. Any comments on it?

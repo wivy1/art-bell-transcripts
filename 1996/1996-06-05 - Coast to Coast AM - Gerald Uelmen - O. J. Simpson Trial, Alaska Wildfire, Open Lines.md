@@ -771,7 +771,13 @@ So I appreciate the offer, but there's no way to do it. You know, it's a one-man
 Yeah. All right.
 
 [01:34:12] Art Bell:  
-All right. Thank you very much. All right. Take care, Alaska. Wildcard line, you're on the air. Hello.
+All right. Thank you very much.
+
+[01:34:14] Caller 9:  
+All right.
+
+[01:34:14] Art Bell:  
+Take care, Alaska. Wildcard line, you're on the air. Hello.
 
 [01:34:21] Caller 10 (Dan):  
 Hi. Yeah. Good evening, Art, Dan, and Laughlin.
@@ -3233,7 +3239,13 @@ And we're falling for it, hook, line, and sinker.
 Mm-hmm.
 
 [03:15:07] Art Bell:  
-No, that's correct. All right. Do you see it? Do you see it? Do you see it any differently than I do?
+No, that's correct.
+
+[03:15:08] Caller 47:  
+All righty.
+
+[03:15:09] Art Bell:  
+Do you see it? Do you see it? Do you see it any differently than I do?
 
 [03:15:13] Caller 47:  
 No, I do not.

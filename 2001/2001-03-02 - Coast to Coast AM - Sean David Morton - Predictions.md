@@ -479,7 +479,7 @@ Wow. Well, it's as I said, I my prediction has been that by about 2000, I'd say 
 I wonder how many computers between now and then I'm going to have to buy.
 
 [00:47:00] Sean David Morton:  
-Probably a lot. Unless you have Apples or IBMs, I suppose. But it's and nanotech is really going to be where a lot of this is going to be about. I mean, currently in nanotechnology, they can actually get sort of lumps of nanotech to take on rudimentary shapes and sizes. You know, you can yell at this thing, and it will it'll become like an ashtray or a ball or a sphere or square.
+Probably a lot. It depends on whether you have Apples or IBMs, I suppose. But it's and nanotech is really going to be where a lot of this is going to be about. I mean, currently in nanotechnology, they can actually get sort of lumps of nanotech to take on rudimentary shapes and sizes. You know, you can yell at this thing, and it will it'll become like an ashtray or a ball or a sphere or square.
 
 [00:47:21] Art Bell:  
 You're kidding. You can yell at it.

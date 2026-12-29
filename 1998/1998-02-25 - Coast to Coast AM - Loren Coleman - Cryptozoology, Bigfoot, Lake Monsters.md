@@ -1178,7 +1178,16 @@ Oh, I'm sorry. I was calling. I was wanting to know how much attention the gover
 Well, we kind of already went over that. There's no real way to know whether the government has information. We don't, with the exception of our freedom of information requests, and then you've got to know exactly what to ask for.
 
 [01:16:53] Loren Coleman:  
-And we certainly know they're not giving grants out for that stuff. Yeah.
+And we
+
+[01:16:53] Caller 6 (Corey):  
+Right, but-
+
+[01:16:53] Loren Coleman:  
+we certainly know they're not giving grants out for that stuff.
+
+[01:16:56] Art Bell:  
+Yeah.
 
 [01:16:57] Caller 6 (Corey):  
 But if somebody did find a Bigfoot or something like that, is there anybody paying attention to come in and seize that information and want to well hide it from us?

@@ -2244,7 +2244,13 @@ That's weird.
 I turned it off, Art.
 
 [03:08:51] Art Bell:  
-That is really weird. I have no clue. That's a cross between a ghost story and a UFO story. I have no idea what that would be. Something that would grow or very small, very small light, bigger, bigger, bigger, basketball size, and then into the water in front of you. Pretty weird stuff. Let's go to Ohio, I believe, and Debbie. Maybe not. Hold on. How about Scott in Maryland? Yeah, Scott in Maryland is where we are. Hi, Scott.
+That is really weird. I have no clue. That's a cross between a ghost story and a UFO story. I have no idea what that would be. Something that would grow or very small, very small light, bigger, bigger, bigger, basketball size, and then into the water in front of you. Pretty weird stuff. Let's go to Ohio, I believe, and Debbie. Maybe not. Hold on.
+
+[03:09:22] Caller 33 (Scott):  
+How about Scott in Maryland?
+
+[03:09:24] Art Bell:  
+Yeah, Scott in Maryland is where we are. Hi, Scott.
 
 [03:09:26] Caller 33 (Scott):  
 Hi, Art. Happy Halloween and many happy Roswells from my wife Jessica and her mother Nadine, who have been fans of yours for decades.

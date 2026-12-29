@@ -1247,7 +1247,13 @@ Oh, that's astounding!
 Happened exactly as she remembered.
 
 [01:47:02] Art Bell:  
-Ah ha ha! When the higher-up said no, no, no, destruction of credibility here. This is too much. Yes. How did she take it?
+Ah ha ha! When the higher-up said no, no, no, destruction of credibility here. This is too much.
+
+[01:47:10] Brian L. Weiss:  
+Yes.
+
+[01:47:10] Art Bell:  
+How did she take it?
 
 [01:47:13] Brian L. Weiss:  
 She wanted to air it because she felt it was so real, and she believes in this, and it was so intense and so emotional, she did not agree that it would take away from her credibility.

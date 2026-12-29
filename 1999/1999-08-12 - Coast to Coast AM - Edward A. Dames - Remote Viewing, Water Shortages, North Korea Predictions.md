@@ -1817,7 +1817,13 @@ Those words never fail to get to me. Good morning, everybody. I'm Art Bell. Majo
 No. Well, we do have one free thing, and that's to U.S. high schools. Operation Guiding Light. I've mentioned this before. We, our company, provides to high schools. All librarians have to do is send us a request on the school letterhead, and we provide a copy of our entire tape set to U.S. high schools. We did this to Columbine High first, and we've continued this.
 
 [02:02:52] Art Bell:  
-I am aware you've been doing that in the background. I know that. Yes. Art, I've been waiting for this one. You're going to love this one. It's Andy in Willits, California. I am shocked. Ed Dames going to sell his remote viewing ideas to China? As an ex-U.S. military man, Ed is doing something a traitor would do: sell out. Andy in Willits.
+I am aware you've been doing that in the background. I know that.
+
+[02:02:54] Edward A. Dames:  
+Mm-hmm.
+
+[02:02:55] Art Bell:  
+Yes. Art, I've been waiting for this one. You're going to love this one. It's Andy in Willits, California. I am shocked. Ed Dames going to sell his remote viewing ideas to China? As an ex-U.S. military man, Ed is doing something a traitor would do: sell out. Andy in Willits.
 
 [02:03:18] Edward A. Dames:  
 Well, if you look at if you look through time like I do, and the Chinese are running things, then what's the difference? No, actually, there's a - I'm not selling out anything. I'm lecturing at the beginning at the Peking University and the Nanjing University, and there and I speak Chinese as some of your listeners know.

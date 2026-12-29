@@ -414,7 +414,7 @@ very concerned. Otherwise, the aurora is very pretty when it's there, isn't it?
 Yeah.
 
 [00:38:51] Art Bell:  
-What? What- did you get to see some of it?
+What? What did you, did you get to see some of it?
 
 [00:38:56] Caller 8 (Diane):  
 Just- No. Just some friends of mine said they saw some of it.

@@ -642,10 +642,22 @@ Yeah. Well, the Thorazine just says, you know, he's in a stupor. You know, I mea
 Can we?
 
 [01:57:33] Steven Greer:  
-Yes, I think we can, but we're going to have to pool our resources and involve the public in a very large way. I don't think it can be done, as I said earlier, in a small way. At isolated people working on this as lone wolves. This is why what our plan is to put together a research and development laboratory where all this is being done, very open and open source, frankly, and put that together with some of the most brilliant engineers and physicists that we've identified over the last 15 years, and make a run at this. Well, would it be a risky thing to do? Yeah, be a risky thing to do, but I think it's riskier to sit on our hands and do nothing.
+Yes, I think we can, but we're going to have to pool our resources and involve the public in a very large way. I don't think it can be done, as I said earlier, in a small way. At isolated people working on this as lone wolves. This is why what our plan is to put together a research and development laboratory where all this is being done, very open and open source, frankly, and put that together with some of the most brilliant engineers and physicists that we've identified over the last 15 years, and make a run at this. And-
+
+[01:58:06] Art Bell:  
+Well-
+
+[01:58:06] Steven Greer:  
+You know, would it be a risky thing to do? Yeah, be a risky thing to do, but I think it's riskier to sit on our hands and do nothing.
 
 [01:58:12] Art Bell:  
-All right, you said you had I don't know a DVD or a CD or a computer full of many of these type things. Do you think you've got the goods in there? Is it your guess that that was yes?
+All right, you said you had I don't know a DVD or a CD or a computer full of many of these type things. Do you think you've got the goods in there? Is it your guess that-
+
+[01:58:26] Steven Greer:  
+Yes.
+
+[01:58:27] Art Bell:  
+That was yes?
 
 [01:58:28] Steven Greer:  
 Yes, I think that if we could put together a research team, probably within 12 to 24 months, we'd have an operating system out that would do as what we're discussing. And the reason for that is that we've studied so many different breakthroughs that have happened over the years. For example, we've identified the people who worked directly with this guy named Stan Meyer, who had a car that was running on water because he had an electronic system that was actually pulling energy out of the zero-point field, so that he could dissociate hydrogen and oxygen out of water and run a car on it.
@@ -976,7 +988,13 @@ I do.
 being ahead. So it's so wonderful to talk to you and keep up the great work for all of us.
 
 [02:43:08] Art Bell:  
-Thank you very much, and take care, my friend. Thank you, sir. All the way from the Philippines. Wow. I didn't think he was telling us the truth, but he was. That's pretty cool. That's a neat little town, by the way, Cebu, and I very nearly did end up moving there. Wow.
+Thank you very much, and take care, my friend.
+
+[02:43:11] Caller 2 (James):  
+All right. Thank you, sir.
+
+[02:43:11] Art Bell:  
+That's- All the way from the Philippines. Wow. I didn't think he was telling us the truth, but he was. That's pretty cool. That's a neat little town, by the way, Cebu, and I very nearly did end up moving there. Wow.
 
 [02:43:31] Art Bell:  
 Dark Matter, you're on the air. Hello.

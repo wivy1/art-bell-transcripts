@@ -1313,7 +1313,19 @@ Yeah, he did. And at one point he was trembling and, actually, April 3rd of 1996
 Really.
 
 [01:16:23] Candice DeLong:  
-Which told me he was just frightened to death. Which I really liked. I took a wicked satisfaction in it. And I took off my. I was. I had taken my son's ski parka to Montana with me, so I took it off and I draped it over his shoulders. And actually, that's the black ski parka that you see in so many of the early photographs of him being taken to jail. Oh yes, before he got the orange jumpsuit, the black parka with the red and blue. Yeah, it was my son's. And when I got it back, it had rows of dirt in the collar. The official Unabomber dirt, which I've never washed out.
+Which told me he was just frightened to death. Which I really liked. I took a wicked satisfaction in it. And I took off my. I was. I had taken my son's ski parka to Montana with me, so I took it off and I draped it over his shoulders. And actually, that's the black ski parka that you see in so many of the early photographs of him being taken to jail.
+
+[01:16:44] Art Bell:  
+Oh yes.
+
+[01:16:44] Candice DeLong:  
+You know, before he got the orange jumpsuit, the black parka with the red and blue.
+
+[01:16:46] Art Bell:  
+Oh, that was yours.
+
+[01:16:48] Candice DeLong:  
+Yeah, it was my son's. And when I got it back, it had rows of dirt in the collar. The official Unabomber dirt, which I've never washed out.
 
 [01:16:56] Art Bell:  
 Any clues during even a sort of a non-case related conversation with the man to psychologically what was behind what he did? I mean, were you able to sort of make any psychological profile as you talked to him?
