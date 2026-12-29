@@ -4391,10 +4391,28 @@ Hey, this is Rick, 602 KFYI in Phoenix.
 Ha ha. Yeah.
 
 [02:36:06] Caller 27 (Rick):  
-Okay. Hey, I'd like to ask, Captain, you always advertise this digital phone. Oh yeah. 900 megahertz. That's right. How does how foolproof is that? How is being tapped
+Okay. Hey, I'd like to ask, Captain, you always advertise this digital phone.
 
-[02:36:20] Art Bell:  
-Into? It's a good. It's a good question, Captain. Well, we have a digital. Let me preface this. We do have a fully digital phone. I mean, at 900 megahertz, this thing is totally digital. If you listen to it on a scanner, it's nothing but white noise.
+[02:36:13] Art Bell:  
+Oh yes.
+
+[02:36:14] Caller 27 (Rick):  
+900 megahertz?
+
+[02:36:15] Art Bell:  
+That's right.
+
+[02:36:16] Caller 27 (Rick):  
+How does- how foolproof is that as far as being tapped into or overheard?
+
+[02:36:21] Art Bell:  
+It's a good question, Captain.
+
+[02:36:23] John Draper:  
+Well-
+
+[02:36:24] Art Bell:  
+We have a digital- Let me preface this. We do have a fully digital phone. I mean, at 900 megahertz, this thing is totally digital. If you listen to it on a scanner, it's nothing but white noise.
 
 [02:36:35] John Draper:  
 Spread spectrum.

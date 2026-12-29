@@ -453,7 +453,13 @@ Yes, the recent edition, as a matter of fact.
 And you do not agree with it?
 
 [00:26:53] Bruce Rux:  
-Well, no. What he said in his recent one, he reported the same thing that he'd always reported before, which was that he'd been he'd seen the Greys. He got scared by them, and they ran out of the room. He wandered into another room, and then he met up with a couple people in blue space suits who were as human-looking as you could get. Yep. That didn't say anything to him, but they showed him around and smiled at him. And the next thing he knew, he was walking on the road.
+Well, no. What he said in his recent one, he reported the same thing that he'd always reported before, which was that he'd been he'd seen the Greys. He got scared by them, and they ran out of the room. He wandered into another room, and then he met up with a couple people in blue space suits who were as human-looking as you could get.
+
+[00:27:09] Art Bell:  
+Yep.
+
+[00:27:10] Bruce Rux:  
+That didn't say anything to him, but they showed him around and smiled at him. And the next thing he knew, he was walking on the road.
 
 [00:27:15] Art Bell:  
 That's right.
@@ -1963,10 +1969,28 @@ You know what? What? I get the same thing. I'm not kidding. I if I want an NASA 
 Amazing, isn't it?
 
 [01:41:07] Art Bell:  
-Now, now you really have got to sit and wonder, and I do, if there are other forces at work, forces that I don't know about. Of course, people accuse me of knowing about them, and I don't. But it's all fallen into place for me too. Now, with all that in mind, you've got to imagine it's possible. Absolutely. Well said. All right. Thank you for the call. Wildcard line, you are on the air with Bruce Rux and Art Bell. Hi.
+Now, now you really have got to sit and wonder, and I do, if there are other forces at work, forces that I don't know about. Of course, people accuse me of knowing about them, and I don't. But it's all fallen into place for me too. Now, with all that in mind, you've got to imagine it's possible.
+
+[01:41:26] Caller 10 (Scott Nourse):  
+Absolutely.
+
+[01:41:27] Art Bell:  
+Well said. All right. Thank you for the call. Wildcard line, you are on the air with Bruce Rux and Art Bell. Hi.
 
 [01:41:33] Caller 11 (Jay):  
-Hi there. Hello. This is Jay. I'm calling from Florida, and I'm on 1200. Normally, I'm in Cleveland, listening on WTAM. I got a comment and a question. Comment is I did recently read a book on hypnosis. There was a scholarly work, and the research on that did indicate that you could make anybody do pretty much anything you want them to do. Pretty much. They tell people that the that they won't do things they would they wouldn't normally do, that's just to calm them down, to relax them, and gain the trust of the hypnotist. My question is whether Bruce's seen Dark City.
+Hi there.
+
+[01:41:34] Art Bell:  
+Hello.
+
+[01:41:35] Caller 11 (Jay):  
+This is Jay. I'm calling from Florida, and I'm on 1200. Normally, I'm in Cleveland, listening on WTAM. I got a comment and a question. Comment is I did recently read a book on hypnosis. There was a scholarly work, and the research on that did indicate that you could make anybody do pretty much anything you want them to do.
+
+[01:41:57] Art Bell:  
+Mm-hmm.
+
+[01:41:58] Caller 11 (Jay):  
+Pretty much. When they tell people that they won't do things they wouldn't normally do, that's just to calm them down, to relax them, and gain the trust of the hypnotist. My question is whether Bruce's seen Dark City.
 
 [01:42:20] Art Bell:  
 Dark City?

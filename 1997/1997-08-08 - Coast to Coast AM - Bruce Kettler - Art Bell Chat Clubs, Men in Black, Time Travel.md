@@ -3215,7 +3215,13 @@ Oh, probably close to transported myself alone at night. Probably around 100.
 100
 
 [02:23:34] Caller 22 (Dave):  
-with bodies that I've worked with. I think my marker is probably near 500 by now. Oh, I really, I'm. I haven't gotten embalmer's license, but I've worked with a lot of deceased.
+with bodies that I've worked with. I think my marker is probably near 500 by now.
+
+[02:23:41] Art Bell:  
+Oh my.
+
+[02:23:42] Caller 22 (Dave):  
+I really, I'm- I haven't got an embalmer's license, but I've worked with a lot of deceased.
 
 [02:23:51] Art Bell:  
 Is there anything unusual in all that time, other than listening to my show and getting freaked out, that has occurred?

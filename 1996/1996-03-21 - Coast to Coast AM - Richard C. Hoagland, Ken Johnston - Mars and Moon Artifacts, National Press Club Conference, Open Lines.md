@@ -679,7 +679,13 @@ And what the reporter asked, specifically, the correspondent asked Alan Bean, "W
 Yes,
 
 [00:57:49] Richard C. Hoagland:  
-But they're shiny black. Space should be velvet black. It should be inky black. It should be infinity, unending, deep, endless black. It shouldn't be shiny. And his artist memory was remembering that during the moonwalks, the sky looked like patent leather shoes.
+But they're shiny black.
+
+[00:57:51] Art Bell:  
+Mm-hmm.
+
+[00:57:52] Richard C. Hoagland:  
+Space should be velvet black. It should be inky black. It should be infinity, unending, deep, endless black. It shouldn't be shiny. And his artist memory was remembering that during the moonwalks, the sky looked like patent leather shoes.
 
 [00:58:09] Art Bell:  
 Fascinating.
@@ -2633,10 +2639,10 @@ Oh, pretty good. God, I've been trying for the last two hours.
 Well, you're here now.
 
 [03:00:13] Caller 24:  
-Well, a couple of things. I am Catholic, and it's hard to say. I mean, I believe in UFOs. I believe in aliens. Why?
+Well, a couple of things. I am Catholic, and it's hard to say. I mean, I believe in UFOs. I believe in aliens and stuff.
 
 [03:00:22] Art Bell:  
-Why?
+Why? Why?
 
 [03:00:23] Caller 24:  
 I've seen a UFO before. My mom has seen one. My daughter.

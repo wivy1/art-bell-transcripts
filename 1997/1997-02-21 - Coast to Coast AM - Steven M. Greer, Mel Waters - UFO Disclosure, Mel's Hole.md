@@ -821,13 +821,25 @@ All right. I'll tell you what. I've got a break coming up.
 Okay.
 
 [01:43:38] Art Bell:  
-Cue up your tape. Okay. I'm putting you on hold.
+Cue up your tape.
+
+[01:43:39] Caller 6:  
+Okay.
+
+[01:43:40] Art Bell:  
+I'm putting you on hold.
 
 [01:43:41] Caller 6:  
 Thank you.
 
 [01:43:42] Art Bell:  
-All right. Sure. I this I've got to hear. I don't offhand remember it, but there's nothing like Memorex, huh? So we'll see if he really made that prediction coming up next. If so, right on target. We'll be right back.
+All right.
+
+[01:43:43] Caller 6:  
+Sure.
+
+[01:43:43] Art Bell:  
+I- this I've got to hear. I don't offhand remember it, but there's nothing like Memorex, huh? So we'll see if he really made that prediction coming up next. If so, right on target. We'll be right back.
 
 [01:44:28] Ross Mitchell (recording):  
 Call Art Bell toll-free. West of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
@@ -866,7 +878,13 @@ All right, all right.
 Okay, here we go.
 
 [01:47:39] Art Bell:  
-From last year was a swarm of air troubles. Yeah. Oh. Ding, ding, ding, ding.
+From last year was a swarm of air troubles.
+
+[01:47:43] Caller 6 (recording):  
+Yeah.
+
+[01:47:44] Art Bell (recording):  
+Oh. Ding, ding, ding, ding.
 
 [01:47:47] Art Bell:  
 You're absolutely right, sir. You certainly hit one on the head.

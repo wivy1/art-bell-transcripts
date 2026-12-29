@@ -494,7 +494,7 @@ Okay. And then the shot across the bow, in October of last year, I said the sun 
 Yeah, there's no argument about any of this? This really is all true, and I'm glad you're saying it, Ed. Because when you come on, I inevitably get a lot of emails and, you know, angry people. Well, I've been keeping track, and Ed missed this and this and this and this. You have missed some.
 
 [00:55:01] Edward A. Dames:  
-The big ones are the easiest ones, aren't? They're so easy because unconscious as your best friend is going to look right at that and say, Ah, you need to know this.
+The big ones are the easiest ones, Art. They're so easy because unconscious as your best friend is going to look right at that and say, Ah, you need to know this.
 
 [00:55:10] Art Bell:  
 But you've also hit a lot. I mean, you look. You don't predict some of these things. They're not even likely. It's not like calling a fifty-fifty shot. You're saying, Look, the sun is going to fire this gigantic shot across the bow. Well, that's not an easily predictable thing. And boom, there it is. So you know the audience can judge for themselves. You've hit a lot. You've missed some, but in my estimation, you know these things are one in a million shot across about one in a million.
@@ -686,7 +686,25 @@ It's sort of like a fleeting image in the mind's eye, a dim, blurry, fleeting im
 Yeah, you were saying that a nuclear weapon going off on the peninsula would not affect me here in Pahrump. Oh, maybe not. Let's see. Would it?
 
 [01:08:57] Edward A. Dames:  
-I challenge you to tell me how that would really affect you, other than your ideas? I don't. The kill shot would. That's my point. These are the things that I'm talking about on your show because it's a great venue. These global catastrophes, these global superstorms, these global kill shots that affect the entire globe, all life on Earth, not simply a region, a food supply, a military unit, a country, not just a big earthquake or a war. All those things, many things, are those are problematic. They can be avoided by an individual. They're regional and fairly short lived in historic terms, and they're subject to human control, or in the case of war, subhuman control.
+I challenge you to tell me how that would really affect you, other than your ideas? It would-
+
+[01:09:05] Art Bell:  
+I, I, I don't-
+
+[01:09:06] Edward A. Dames:  
+But the kill shot would.
+
+[01:09:07] Art Bell:  
+Well-
+
+[01:09:07] Edward A. Dames:  
+And that's my point.
+
+[01:09:08] Art Bell:  
+Yes.
+
+[01:09:08] Edward A. Dames:  
+These are the things that I'm talking about on your show because it's a great venue. These global catastrophes, these global superstorms, these global kill shots that affect the entire globe, all life on Earth, not simply a region, a food supply, a military unit, a country, not just a big earthquake or a war. All those things, many things, are those are problematic. They can be avoided by an individual. They're regional and fairly short lived in historic terms, and they're subject to human control, or in the case of war, subhuman control.
 
 [01:09:41] Art Bell:  
 Is this kill shot going to occur in our lifetimes?

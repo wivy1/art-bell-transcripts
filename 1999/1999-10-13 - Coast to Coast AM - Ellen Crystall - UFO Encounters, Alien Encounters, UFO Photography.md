@@ -2634,12 +2634,15 @@ Oh. No, it moved like our eyes move. The pupil moved. I mean, it moved in the sa
 The big difference here was that the pupil was vertical,
 
 [03:06:51] Ellen Crystall:  
-And it was yeah, yellow. It was very intense.
-
-[03:06:55] Art Bell:  
-Well, yellow.
+And it was yeah, yellow. It was very intense yellow.
 
 [03:06:55] Caller 8 (Al):  
+Well-
+
+[03:06:55] Art Bell:  
+Yellow.
+
+[03:06:56] Caller 8 (Al):  
 You know, with the idea of a of an eye that runs all the way to the ear.
 
 [03:07:00] Art Bell:  

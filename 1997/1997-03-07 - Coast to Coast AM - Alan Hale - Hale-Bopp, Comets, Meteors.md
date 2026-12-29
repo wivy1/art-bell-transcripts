@@ -805,10 +805,10 @@ Yes, I would think so.
 Yeah, and of course we do. We do know the Sun gives off X-rays, but that's through due to you know processes going on within its atmosphere, which causes that to happen.
 
 [00:55:26] Art Bell:  
-Well, if it's a snowball and there's water and there's various things. It's just hard to imagine where X-rays would come from. They're a very short wavelength. Yeah,
+Well, if it's a snowball and there's water and there's various things. It's just hard to imagine where X-rays would come from. They're a very short wavelength.
 
-[00:55:39] Alan Hale:  
-It probably has to do with some of the ionization processes that are going on. Again, as these substances like the water, some of the other substances like carbon monoxide and these other volatiles that I was talking about, as they ionize, we may be seeing an ionization effect. But I'm just kind of speculating in the dark right here, so don't put too much.
+[00:55:38] Alan Hale:  
+Mm-hmm. Yeah, it probably has to do with some of the ionization processes that are going on. Again, as these substances like the water, some of the other substances like carbon monoxide and these other volatiles that I was talking about, as they ionize, we may be seeing an ionization effect. But I'm just kind of speculating in the dark right here, so don't put too much.
 
 [00:56:00] Art Bell:  
 Oh, that's fine. Oh, look, this is the home of that. Feel free. What do you think of the idea of a space mission? We don't seem to have many space goals these days anymore.

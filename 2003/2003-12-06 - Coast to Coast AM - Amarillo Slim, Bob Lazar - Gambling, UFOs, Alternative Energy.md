@@ -524,7 +524,13 @@ And I and that that asked producer give her $200. Well, I'm supposed to take thi
 I understand that. I just don't. I don't think they should be barred. On what basis they're barred? I just never have been able to figure that out. I mean, this is a talent. They're just doing something at the math in their head. It oh well anyway. I'll never get that money. Listen, what do you think of? There's a new gambling world here. I mean, there's online gambling, there's casino resorts. We've got Indian reservations now. Is Las Vegas and I guess Atlantic City going to get hurt by all this?
 
 [00:36:15] Amarillo Slim:  
-No, it just creates more players. Yeah. See, I'm fairly close to that gaming industry out there in Nevada, and I remember when Atlantic City first opened, everybody thought that it'd take off maybe 20, as much as 22 or 35 percent.
+No, it just creates more players.
+
+[00:36:17] Art Bell:  
+Yeah.
+
+[00:36:18] Amarillo Slim:  
+See, I'm fairly close to that gaming industry out there in Nevada, and I remember when Atlantic City first opened, everybody thought that it'd take off maybe 20, as much as 22 or 35 percent.
 
 [00:36:34] Art Bell:  
 Didn't happen.

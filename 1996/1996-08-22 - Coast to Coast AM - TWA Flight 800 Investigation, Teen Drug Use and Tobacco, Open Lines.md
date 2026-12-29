@@ -439,7 +439,13 @@ That's right.
 They'll cover it all over, and nothing will happen again.
 
 [00:38:29] Art Bell:  
-Well, that's right, and it's because it's so politically correct, you know, to be anti be an anti-smoker, and so you're right. The media is going to follow right along, and so far they have. Not me.
+Well, that's right, and it's because it's so politically correct, you know, to-
+
+[00:38:35] Caller 5:  
+Oh, yeah.
+
+[00:38:36] Art Bell:  
+To be anti- be an anti-smoker, and so you're right. The media is going to follow right along, and so far they have. Not me.
 
 [00:38:44] Caller 5:  
 Yeah. Well, you're doing a good job there, Art. I enjoyed listening to you tonight.
@@ -1039,10 +1045,10 @@ It sure does. Well, I called you because well, I've got a couple of things here.
 Well, wait a minute, wait a minute. Has there been an attack on that ranch?
 
 [01:30:25] Caller 15:  
-Not that I know
+Not that I know of.
 
 [01:30:27] Art Bell:  
-Of. Okay.
+Okay.
 
 [01:30:28] Caller 15:  
 So anyway,
@@ -1729,10 +1735,16 @@ Art, consider if you will that in 1960, when the Surgeon General released his re
 Yes,
 
 [02:10:14] Caller 24 (BJ):  
-Something like 77% of the adult population were regular users of tobacco
+Something like 77% of the adult population were regular users
 
 [02:10:20] Art Bell:  
-Products. That's right. Yes.
+Right.
+
+[02:10:20] Caller 24 (BJ):  
+Of tobacco products.
+
+[02:10:21] Art Bell:  
+That's right. Yes.
 
 [02:10:22] Caller 24 (BJ):  
 Today there are about 17%. Now we've dealt with the tobacco issue as a health problem, and I think with that precedent, we would do well as a society. And someone who detests the fact that we are turning our policemen into nothing more than revenue agents, and the travesties going on with our Fourth Amendment, as somebody who loves our liberty, I really think we need to deal with drugs in the sense that they are they're a health issue. They're not a criminal problem.
@@ -2104,7 +2116,13 @@ How are you doing?
 Fine.
 
 [02:30:28] Caller 29 (Joel):  
-Good. Listen, I tell you, this whole drug legalization thing just kind of blows my mind because you know I've been on Vicodin, I've been on morphine, I've been on Demerol, I've been on Percodan, you know, because you know I actually needed them. They were prescribed by a doctor. Sure. The only thing that they really did for me was made me tired, you know, and I actually stopped taking them because they didn't do anything, you know, because the only thing because I couldn't get anything done.
+Good. Listen, I tell you, this whole drug legalization thing just kind of blows my mind because you know I've been on Vicodin, I've been on morphine, I've been on Demerol, I've been on Percodan, you know, because you know I actually needed them. They were prescribed by a doctor.
+
+[02:30:42] Art Bell:  
+Sure.
+
+[02:30:42] Caller 29 (Joel):  
+The only thing that they really did for me was made me tired, you know, and I actually stopped taking them because they didn't do anything, you know, because the only thing because I couldn't get anything done.
 
 [02:30:52] Art Bell:  
 Well, let me tell you, I share that view with you. I had some dental work done, extensive dental work done, and for it I received some Percodan, and so I know what Percodan does. I took it. It provides a kind of a high. It provides a kind of a low. It provides very little, in my opinion, in the way of pain relief.

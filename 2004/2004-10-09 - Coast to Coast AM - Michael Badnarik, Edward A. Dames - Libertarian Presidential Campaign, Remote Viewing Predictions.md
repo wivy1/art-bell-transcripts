@@ -92,7 +92,13 @@ Yes, they did.
 Oh my!
 
 [00:12:31] Michael Badnarik:  
-That was the trespassing. You know, originally it was refusing to obey a reasonable order, instruction from a police officer, and then later they added the-
+That was the trespassing. You know, originally it was refusing to obey a reasonable order-
+
+[00:12:38] Art Bell:  
+Instruction. Mm-hmm.
+
+[00:12:39] Michael Badnarik:  
+From a police officer, and then later they added the-
 
 [00:12:44] Art Bell:  
 Trespassing.
@@ -817,7 +823,13 @@ All right. You know, if something like that-that big-was coming at us, and I'm n
 Yeah. Depending on the trajectory and its obliquity, we'd see it. We'd see it probably. Oh, Six to three, three to six months out.
 
 [01:11:19] Art Bell:  
-Really? And I mean that alone at that point, Ed. When knowledge like that was made public, and it couldn't help but be eventually, at some point it would have to be made public, and the public would then watch all the experts on CNN and Fox and MSNBC and all the rest of them saying, "Well, here's what's going to happen," you know, or potentially could happen, just as a result of this object passing that close to Earth. So that alone could be a total panic, right?
+Really?
+
+[01:11:20] Ed Dames:  
+Mm-hmm.
+
+[01:11:22] Art Bell:  
+And I mean that alone at that point, Ed. When knowledge like that was made public, and it couldn't help but be eventually, at some point it would have to be made public, and the public would then watch all the experts on CNN and Fox and MSNBC and all the rest of them saying, "Well, here's what's going to happen," you know, or potentially could happen, just as a result of this object passing that close to Earth. So that alone could be a total panic, right?
 
 [01:11:55] Ed Dames:  
 I'm not sure about that. That's problematic, but it gets two shots at us too, inbound through the solar system and outbound as well too. So it's got two chances of passing close.
@@ -1306,7 +1318,13 @@ I am going to tell you about it.
 You are.
 
 [01:43:26] Ed Dames:  
-Yes, but it's so on the edge that listeners outside of your bailiwick, you know, would walk away and turn it back, rightly so.
+Yes, but it's so on the edge that-
+
+[01:43:31] Art Bell:  
+Well, that's nothing new.
+
+[01:43:32] Ed Dames:  
+Listeners outside of your bailiwick, you know, would walk away and turn it back, rightly so.
 
 [01:43:37] Art Bell:  
 Well, a number of them do that. Believe me, they do. They don't like messengers bad bad news.

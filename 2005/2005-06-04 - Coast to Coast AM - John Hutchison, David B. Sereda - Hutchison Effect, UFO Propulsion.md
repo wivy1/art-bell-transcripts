@@ -1559,10 +1559,16 @@ You want to?
 Tesla lived-
 
 [02:05:12] John Hutchison:  
-You know me. But.
+You know me. But yeah, something like that.
 
-[02:05:15] Art Bell:  
-Yeah, yeah. Pretty much like that, actually. What about 500,000 volts?
+[02:05:18] Art Bell:  
+Right?
+
+[02:05:19] John Hutchison:  
+Yeah.
+
+[02:05:19] Art Bell:  
+Yeah, pretty much like that, actually. What about a half million volts?
 
 [02:05:22] John Hutchison:  
 With a thimble in my finger, of course, to not get burned. I just felt that it felt good, and -

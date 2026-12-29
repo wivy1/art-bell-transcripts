@@ -569,10 +569,10 @@ I could certainly choose or pick targets that are completely unverifiable and ma
 Verified. All right. Well, that opens up another topic, and maybe a little bit in defense of Ed Dames, he's been on this program and said, I'm sure you're all familiar with the Amazing Randi, so-called. Yeah. Ed has been on this program and said, as straight out, he accepts Randi's challenge. There's something like $1 million, or now more, sitting there waiting for somebody to prove psychic ability. Ed Dames has said, I accept. I called the Amazing Randi, so called, and asked him to come on. He sent a fax and said, "Okay, there's numbers in my safe. Tell Ed to come up with these numbers." I said, "That's not fair. You're in control of the numbers, and I don't like that." So, how about coming on the program and setting up a structured test with the controls set up here on the program? And the Amazing Randi, so called, did not come on the program. Would not come on the program. Do any of you feel that the Amazing Randi's challenge could be taken and met?
 
 [00:54:44] Lyn Buchanan:  
-As it stands, he's basically a magician, a sleight of hand and sleight of mind. And if you if anyone does things on his terms, he wins. I don't care if you were 100% accurate. Doing it on his terms, you would you would you would be subject to a magician's sleight of hand. And I mean, it's a gimmick, you know, that he uses for his own popularity and
+As it stands, he's basically a magician, a sleight of hand and sleight of mind. And if you if anyone does things on his terms, he wins. I don't care if you were 100% accurate. Doing it on his terms, you would you would you would be subject to a magician's sleight of hand. And I mean, it's a gimmick, you know, that he uses for his own popularity and so forth.
 
 [00:55:22] Art Bell:  
-So forth. Okay, but if yes, but if if the controls were set up independently from Mr. Randi, then he wouldn't participate. That's and so that's why he wouldn't come on the program.
+Okay, but if yes, but if if the controls were set up independently from Mr. Randi, then he wouldn't participate. That's and so that's why he wouldn't come on the program.
 
 [00:55:35] Joseph McMoneagle:  
 Sure, right. This is Joe. I'd like to say something about that. He doesn't accept the current scientific controls that have been verified, proven, and used across 9 to 11 labs in the world, and so he's not hardly going to come on your show, Art, and establish a valid or reasonable protocol and allow someone to attempt to do the remote viewing. So I have to support Ed in this because he really hasn't been proffered the opportunity to demonstrate under an appropriate protocol.
@@ -2305,7 +2305,13 @@ Okay. Fundamentalist religions view mental telepathy and parapsychology as work 
 That's right.
 
 [03:07:23] Caller 12 (Nancy):  
-And you earlier mentioned positive feelings of Christ and the great prophets. So on the opposite side of the coin, have you experienced evil forces, and how might that be influencing people's lives today?
+And you earlier mentioned positive feelings of Christ and the great prophets. So on the opposite side of the coin, have you experienced evil forces,
+
+[03:07:32] Art Bell:  
+Ah.
+
+[03:07:32] Caller 12 (Nancy):  
+And how might that be influencing people's lives today?
 
 [03:07:34] Art Bell:  
 Oh, good one. Sure. If we talked about the presence of Jesus, and that that was fascinating. What about the opposite? Do you know of anybody? Have you, or has anybody ever run into what we would think of or know of as the devil?

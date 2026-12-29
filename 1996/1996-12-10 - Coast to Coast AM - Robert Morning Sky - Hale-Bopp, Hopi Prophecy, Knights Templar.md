@@ -1096,10 +1096,16 @@ Yes. It absolutely confirmed that this was the harbinger. This was the sign that
 I also heard about the birth of the second one, by the way.
 
 [02:16:53] Caller 10:  
-Ah, one more thing. This is documented public knowledge, so no big deal. Grandfather Banyacya, the House of Mica, December of '92. That's correct. Thomas Banyacya approached the United Nations. One of the prophecies said that in the end times, that the Hopi elders would have to go to the House of Mica, M I C A, and that they would have to address the distinguished people there, even though it would take as many as four times for the address to be heard.
+Ah, one more thing. This is documented public knowledge, so no big deal. Grandfather Banyacya, the House of Mica, December of '92?
 
-[02:17:22] Robert Morning Sky:  
-Yes, that's another corollary in the prophecy.
+[02:17:03] Robert Morning Sky:  
+That's correct. Thomas Banyacya-
+
+[02:17:04] Caller 10:  
+Yeah.
+
+[02:17:05] Robert Morning Sky:  
+Approached the United Nations. One of the prophecies said that in the end times, that the Hopi elders would have to go to the House of Mica, M I C A, and that they would have to address the distinguished people there, even though it would take as many as four times for the address to be heard. Yes, that's another corollary in the prophecy. Yes.
 
 [02:17:25] Caller 10:  
 But the documented thing that's alongside of that, and I don't know if you have, is that out of the blue tidal wave, simultaneous to his calling up spirits and speaking for the whole 10 minutes he got, and that hailstorm in New York, which has been the beginning of all these natural strange weather things.

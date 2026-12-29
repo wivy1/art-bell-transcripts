@@ -1823,7 +1823,13 @@ However, I should also point out that there is a gene for violence. The gene for
 Well, I keep getting these internet messages saying, "No, it can be bigger and never mind."
 
 [02:25:00] Michio Kaku:  
-Right, but however, the aging process, as you correctly pointed out, is going to be- it's not unraveled yet. However, we can already immortalize skin cells. Yeah. Human skin cells at the Geron Corporation have already been immortalized, so they will live forever. They will divide without limit. And caloric restriction (that is, eating like a hermit) has been experimentally shown to lengthen lifespan of every organism from spiders all the way up to dogs.
+Right, but however, the aging process, as you correctly pointed out, is going to be- it's not unraveled yet. However, we can already immortalize skin cells.
+
+[02:25:09] Art Bell:  
+Yeah.
+
+[02:25:10] Michio Kaku:  
+Human skin cells at the Geron Corporation have already been immortalized, so they will live forever. They will divide without limit. And caloric restriction (that is, eating like a hermit) has been experimentally shown to lengthen lifespan of every organism from spiders all the way up to dogs.
 
 [02:25:30] Art Bell:  
 Science is moving so quickly. I mean, are we prepared to live that much longer? Is society now prepared for that?

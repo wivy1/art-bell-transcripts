@@ -3372,13 +3372,13 @@ What was that again?
 The Ra material, R-A.
 
 [04:05:38] John Lear:  
-Oh yes, yeah. Sure
+Oh yes, yeah. Sure has.
 
 [04:05:41] Art Bell:  
-He has. Yes, he has, sir.
+Yes, he has, sir.
 
-[04:05:41] Caller 44:  
-If he could comment, I'll listen off here.
+[04:05:43] Caller 44:  
+If he could comment, I'll listen off the air.
 
 [04:05:46] Art Bell:  
 All right, John. I don't have. All right, thank you. From Kodiak.

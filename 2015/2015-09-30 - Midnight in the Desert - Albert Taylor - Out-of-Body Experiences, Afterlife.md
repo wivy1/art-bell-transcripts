@@ -780,10 +780,10 @@ I mentioned it in my book. I mentioned it in Soul Traveler.
 Well, yeah, it's always in the book, right? I know.
 
 [01:08:19] Albert Taylor:  
-Yeah, but-
+Yeah, but what happens is-
 
 [01:08:20] Art Bell:  
-Is that, by the way, is it your new book?
+Is this- is that, by the way, is it your new book?
 
 [01:08:23] Albert Taylor:  
 No, it's in Soul Traveler.

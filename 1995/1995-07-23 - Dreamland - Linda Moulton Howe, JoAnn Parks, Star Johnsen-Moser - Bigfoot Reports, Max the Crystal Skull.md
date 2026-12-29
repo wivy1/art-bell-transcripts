@@ -869,7 +869,19 @@ All right.
 I'm trying to contact. I need to speak with him.
 
 [00:55:10] Art Bell:  
-I understand. This I can't resist. I'm going to hold it till after the break. All of you stand by. All right. Let me hear an all right. Yes. Yes. All right. Yes. That's the way to do it. We'll be back. There is some power imbued in crystal, and well,
+I understand. This I can't resist. I'm going to hold it till after the break. All of you stand by. All right. Let me hear an all right.
+
+[00:55:19] Caller 8 (Robert):  
+Yes.
+
+[00:55:20] JoAnn Parks:  
+Yes. All right.
+
+[00:55:21] Star Johnsen-Moser:  
+Yes.
+
+[00:55:22] Art Bell:  
+That's the way to do it. We'll be back. There is some power imbued in crystal, and well,
 
 [00:55:36] JoAnn Parks:  
 It has that energy.

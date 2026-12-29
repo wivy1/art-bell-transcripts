@@ -3139,7 +3139,13 @@ Thank you.
 And take care of that prediction number 95, and number 96 is coming right up. Wildcard line, you're on the air.
 
 [02:21:57] Caller 52 (Don):  
-Yes. Happy New Year. Yeah. Don from Trail, British Columbia, Canada.
+Yes. Happier New Year. Yeah.
+
+[02:22:00] Art Bell:  
+Yeah.
+
+[02:22:01] Caller 52 (Don):  
+Don from Trail, British Columbia, Canada.
 
 [02:22:04] Art Bell:  
 All right, Don. Welcome.

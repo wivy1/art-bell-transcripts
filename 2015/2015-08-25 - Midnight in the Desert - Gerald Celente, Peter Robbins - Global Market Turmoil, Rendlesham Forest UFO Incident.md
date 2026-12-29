@@ -738,8 +738,8 @@ Oh no, he was- Chuck was authorized-
 [01:02:27] Art Bell:  
 No, no, no, no! I know the bad guy was dispatched.
 
-[01:02:30] Peter Robbins:  
-Chuck was authorized to do what amounted to a mini documentary for CNN.
+[01:02:29] Peter Robbins:  
+I'm sorry. Chuck was authorized to do what amounted to a mini documentary for CNN.
 
 [01:02:35] Art Bell:  
 Okay, hold it right there. Hold it right there.

@@ -2253,16 +2253,16 @@ Look, this is America, damn it. People have a right to say what they want. I'm n
 Well, you have to look at it this way: one minute it's guns, one minute cigarettes, one minute Bible thumpers. What's next?
 
 [02:30:42] Art Bell:  
-Talk show host.
+Talk show hosts.
 
 [02:30:43] Caller 31 (Virginia):  
 It better not be.
 
 [02:30:45] Art Bell:  
-Well, Out of
+Well-
 
-[02:30:46] Caller 31 (Virginia):  
-Luck, right?
+[02:30:45] Caller 31 (Virginia):  
+Or we're out of luck right here.
 
 [02:30:47] Art Bell:  
 Well, that's right. But I mean, how else do you read- not very far between the lines in the president's remarks yesterday?

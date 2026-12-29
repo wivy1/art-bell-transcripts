@@ -215,10 +215,16 @@ Mm-hmm. It's my opinion that if Zahi was stumbled into information indicating th
 Well, I look at it like this: the conservative nature of the study of Egyptology and archaeology, both by every country-the American Egyptologist, German, French-who have done most of this research. You know, is that there is a collective consciousness that deals with that, just like a lot of our own bureaucracies. But and I'm not going to defend Zahi in a lot of stuff. But I'm going to defend him in a lot of stuff too.
 
 [00:15:43] Art Bell:  
-Well, that's fine. But you know the way he is with respect to the way
+Well, that's fine. But you know the way he is with respect to-
 
 [00:15:48] Dannion Brinkley:  
-All of them are. Yes, like so many other forms of you know of what exists or what is described from medicine scientists.
+The way all of them are.
+
+[00:15:50] Art Bell:  
+Yes.
+
+[00:15:51] Dannion Brinkley:  
+Like so many other forms of you know of what exists or what is described from medicine scientists.
 
 [00:16:00] Art Bell:  
 Well, Zahi is what you would call a self-assured man, right?

@@ -748,7 +748,13 @@ That's right. Again, my emotions mean something to me as a human. Yes, and a mac
 Perhaps, but computers could very quickly become more powerful intellects than human beings. Yes.
 
 [00:57:41] Kevin Warwick:  
-Oh, that certainly I feel, and most likely will be. Yes. I think just because they're different does not mean they're worse. And even if we look at consciousness and say, well, a machine can't be conscious in the same way, or it's not likely it's going to be conscious in the same way as a human, that doesn't mean at all that intellectually it's going to be inferior.
+Oh, that certainly I feel, and most likely will be. Yes. I think just because they're different does not mean they're worse. And even if we look at-
+
+[00:57:51] Art Bell:  
+No.
+
+[00:57:51] Kevin Warwick:  
+Consciousness and say, well, a machine can't be conscious in the same way, or it's not likely it's going to be conscious in the same way as a human, that doesn't mean at all that intellectually it's going to be inferior.
 
 [00:58:02] Art Bell:  
 Yes, but isn't our natural tendency as humans, if we regard a machine as more intelligent, capable of making more rational decisions, not influenced by these ragged old emotions that we are burdened with, to turn to begin to turn decision making over to machines like that for humanity?

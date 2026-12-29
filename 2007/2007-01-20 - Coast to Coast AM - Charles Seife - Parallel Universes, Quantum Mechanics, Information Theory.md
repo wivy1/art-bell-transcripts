@@ -65,7 +65,7 @@ All right. What is the nature of the shield that you speak of?
 Okay. What they were saying was that every planet has a protective shield that protects it from the sun, the various rays that comes from the sun, and also it protects it to a degree from these asteroids and parts of comets coming into the area and actually hitting the planet. It actually causes them to bounce off.
 
 [00:32:41] Art Bell:  
-Well, if that's true, explain to me what happened to Mars.
+Uh-huh. Well, if that's true, explain to me what happened to Mars.
 
 [00:32:45] Caller 3 (Suleiman):  
 Oh well. As a matter of fact, it's interesting in the Mars scenario. In 1978, I had a major out-of-body experience, and in that experience, I not only traveled to Mars, but I traveled to the one of the spacecrafts that the United States had sent that way to take pictures of Mars. I saw on the rim of a huge canyon there a pyramid and a dilapidated city. I saw the buildings. I saw.

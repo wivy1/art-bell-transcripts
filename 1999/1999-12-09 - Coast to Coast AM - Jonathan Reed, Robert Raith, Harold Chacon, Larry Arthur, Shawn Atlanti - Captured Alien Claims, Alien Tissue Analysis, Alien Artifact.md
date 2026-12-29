@@ -1072,7 +1072,19 @@ I mean, there was nothing of mine left worth even packing up. Everything that I 
 Right.
 
 [01:38:04] Jonathan Reed:  
-That weigh about 800 pounds apiece. Right. That were gone. They were just gone. Things that I hadn't even unpacked for years. You know, you collect things like boxes of books that you had in school, they were gone. Everything was gone.
+That weigh about 800 pounds apiece.
+
+[01:38:07] Art Bell:  
+Right.
+
+[01:38:07] Jonathan Reed:  
+That were gone. They were just gone. Things that I hadn't even unpacked for years. You know, you collect things like boxes of books that you had in school,
+
+[01:38:17] Art Bell:  
+Right.
+
+[01:38:17] Jonathan Reed:  
+They were gone. Everything was gone.
 
 [01:38:23] Robert Raith:  
 They cleaned that house out,
@@ -2672,7 +2684,13 @@ The guy helped me up and he says, "Well, I'll go call an ambulance." I said, "No
 Right.
 
 [03:03:04] Jonathan Reed:  
-The guy I was staying with, and if you recheck the other program, he was a doctor. He was a physician, a medical physician. Well, I walked in. His wife called her husband. He came home, and he cleaned the wound out, and he treated it, and wrapped it up. And I stayed there for months.
+The guy I was staying with, and if you recheck the other program, he was a doctor. He was a physician,
+
+[03:03:12] Art Bell:  
+Mm-hmm.
+
+[03:03:12] Jonathan Reed:  
+A medical physician. Well, I walked in. His wife called her husband. He came home, and he cleaned the wound out, and he treated it, and wrapped it up. And I stayed there for months.
 
 [03:03:27] Art Bell:  
 Recovering, I guess.

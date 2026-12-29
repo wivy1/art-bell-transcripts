@@ -1754,7 +1754,7 @@ Well, yes and no. At Brookhaven National Laboratories, which is not that far fro
 Yes.
 
 [02:16:31] Michio Kaku:  
-However, if you take a look at the mathematics, we are talking about the energy of a Type Three before you can begin to access the Planck energy. At the Planck energy, that's when space time becomes unstable, bubbles begin to form, holes begin to form in space time. Now we're Type Zero. Our most powerful atom smasher cannot even create energies that cosmic rays create all the time on the planet Earth. We're being bathed by cosmic rays that are more energetic than anything created by our machines. Our machines are puny compared to what's required to create a black hole. So you don't have to worry tonight that you're going to be sucked into Long Island.
+However, if you take a look at the mathematics, we are talking about the energy of a Type Three before you can begin to access the Planck energy. At the Planck energy, that's when space time becomes unstable, bubbles begin to form, holes begin to form in space time. Now we're Type Zero. Our most powerful atom smasher cannot even create energies that cosmic rays create all the time on the planet Earth. We're being bathed by cosmic rays that are more energetic than anything created by our machines. Our machines are puny compared to what's required to create a black hole. So don't, don't, you don't have to worry tonight that you're going to be sucked into Long Island.
 
 [02:17:13] Art Bell:  
 All right, but going back to the Big Bang for a second, you said it probably came from nothing.

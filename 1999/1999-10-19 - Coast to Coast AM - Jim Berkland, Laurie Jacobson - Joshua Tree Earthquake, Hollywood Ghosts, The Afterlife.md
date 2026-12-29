@@ -327,7 +327,13 @@ Huh.
 He said there was no north-south component, which really surprised him. He said this was east-west, and west there's nothing much going on, so he was afraid it was east of us, and east of him. And he said this could be a killer. I understand one camping lady did die of a heart attack.
 
 [00:25:27] Art Bell:  
-Oh, I had not heard that. Yeah. Otherwise, though, of course, amazingly, really amazingly, except for those very small towns right near the epicenter, the damage was really minimal. The loss of life, minimal. One is always bad, but I mean, after all, for a seven-point earthquake, it's almost unheard of.
+Oh, I had not heard that.
+
+[00:25:29] Jim Berkland:  
+Yeah.
+
+[00:25:30] Art Bell:  
+Otherwise, though, of course, amazingly, really amazingly, except for those very small towns right near the epicenter, the damage was really minimal. The loss of life, minimal. One is always bad, but I mean, after all, for a seven-point earthquake, it's almost unheard of.
 
 [00:25:48] Jim Berkland:  
 Yep. Now we're not going to hear too much about the damage that occurred out the military maneuvers there. You know.
@@ -660,7 +666,19 @@ And you can hear it.
 That’s what brings down the buildings, isn’t it?
 
 [00:40:01] Jim Berkland:  
-It’s a sound wave. No, really not. No. It's the swaying in multiple directions, and the harmonics and the reverberations from the bedrock basement that causes all this extra problem, especially on very soft ground with shallow water table filled ground.
+It’s a sound wave. No, really not.
+
+[00:40:03] Art Bell:  
+No?
+
+[00:40:03] Jim Berkland:  
+It is- it's the swaying in multiple directions, and the harmonics and the
+
+[00:40:07] Art Bell:  
+Oh.
+
+[00:40:07] Jim Berkland:  
+reverberations from the bedrock basement that causes all this extra problem, especially on very soft ground with shallow water table filled ground.
 
 [00:40:18] Art Bell:  
 Well, that we have that, you know. I mean, we don't necessarily have soft ground. We have caliche, but we have a very- Water is- You dig down 30 feet and you hit water here.
@@ -1197,10 +1215,10 @@ And what happened to the thing that came through it? Lost sight of it?
 Lost sight of it. It just disappeared. But something opened, it came through the center of it, and it just then the whole thing vaporized. But they saw that, and a number of other things happened that were recorded on cameras, that were completely impossible, absolutely impossible. I mean, they had cameras on large poles, hundreds of feet away from each other, one focused toward the other, and the wires were cut halfway up the pole. All the tape was taken off, and they went back on the timestamps. One camera looking at the other, and there was absolutely nothing to be seen. The damage was done while the camera was running, and it didn't show up at all on the camera. But this tremendous damage was done. All the tape was ripped off. The wires were cut. Blah blah blah. All the rest of it. Second camera was looking right at this and didn't see it happen.
 
 [01:32:06] Laurie Jacobson:  
-Wow.
+Wow. Wow.
 
 [01:32:09] Art Bell:  
-Wow. Oh yeah. So I'm wondering if these kinds of manifestations are in the same arena with ghosts. Are we dealing with dimensions of people? In other words, when you die, do you go to a? In essence, what we think of as another dimension, and then occasionally is there interaction between this world and that world?
+Oh yeah. So I'm wondering if these kinds of manifestations are in the same arena with ghosts. Are we dealing with dimensions of people? In other words, when you die, do you go to a? In essence, what we think of as another dimension, and then occasionally is there interaction between this world and that world?
 
 [01:32:35] Laurie Jacobson:  
 Oh, another dimension. I don't know. I've heard of. I have heard only a little bit about openings. The Roosevelt Hotel in Hollywood, one room that was the original library in the hotel seems to be the entryway for the spirits that pass through. It's where they come through and go then throughout the rest of the hotel. And I have heard of people using Ouija boards and trying to make contact with something and literally opening a hole, like by making the contact day after day. And I have been told you shouldn't do that because you don't know what will come through that hole.
@@ -1257,7 +1275,13 @@ When I began the research for my book Hollywood Haunted, every book I read on gh
 Yes.
 
 [01:34:43] Laurie Jacobson:  
-And I found him, and he, we just got along right away, and he agreed to come out to many of these locations with me. He was really fascinated. Oh, I know. He also got to see a side of old Hollywood that he wasn't privy to, going into some of the old studios and some wonderful old homes and nightclubs and restaurants and theaters and places he had not ever been before. We walked into the Hollywood Palace. It's a nightclub now, and he was so excited to be there. Had never been there. Was no sooner in the place when he grabbed my arm and said, "I can't, I can't breathe. Something's choking me. I have to leave here."
+And I found him, and he, we just got along right away, and he agreed to come out to many of these locations with me. He was really fascinated.
+
+[01:34:56] Art Bell:  
+Oh, I know.
+
+[01:34:56] Laurie Jacobson:  
+He also got to see a side of old Hollywood that he wasn't privy to, going into some of the old studios and some wonderful old homes and nightclubs and restaurants and theaters and places he had not ever been before. We walked into the Hollywood Palace. It's a nightclub now, and he was so excited to be there. Had never been there. Was no sooner in the place when he grabbed my arm and said, "I can't, I can't breathe. Something's choking me. I have to leave here."
 
 [01:35:33] Art Bell:  
 No.
@@ -2364,7 +2388,13 @@ Yeah, definitely. That would be better because I've got the Baygen with the ligh
 You know, it's not designed to be the world's answer to light the darkness of the night, but it will. It will light. I mean, if your power went off and it was dark in the house, it'd beat the hell out of a candle.
 
 [02:56:07] Caller 10 (Daryl):  
-Oh, I totally agree. 100%. Yeah, yeah. Now, is that eight light array on the new flashlight? Is that the same deal as the thirty bucks or whatever?
+Oh, I totally agree. 100%.
+
+[02:56:11] Art Bell:  
+Yeah.
+
+[02:56:12] Caller 10 (Daryl):  
+Yeah. Now, is that- is that eight light array on the new flashlight? Is that the same deal as the thirty bucks or whatever?
 
 [02:56:19] Art Bell:  
 Yeah, it's just thirty. I forget what it is. Maybe it's more. You'd have to call Bob Crane and ask. Yeah, it's just out catalog. It's just out. I mean,

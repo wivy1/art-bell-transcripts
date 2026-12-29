@@ -525,7 +525,13 @@ Huh? And this is accomplished by I would take it a little tiny receiver and tran
 Indeed, it is. We can now print these things, believe it or not, using ink. We have inks that allow us to produce electronic circuits in the crudest sense and in the most sophisticated sense. Those circuits look pretty much like the chip that you very often now get on credit cards, and they are so small and flexible that they can be just put into the collar.
 
 [00:49:46] Art Bell:  
-Well, I have a question: Are these devices active? And by that, I mean, is it actually transmitting a signal, or does it simply possess a signal that another device can scan?
+Well, I have a question.
+
+[00:49:48] Peter Cochrane:  
+Sure.
+
+[00:49:48] Art Bell:  
+Are these devices active? And by that, I mean, is it actually transmitting a signal, or does it simply possess a signal that another device can scan?
 
 [00:50:01] Peter Cochrane:  
 Well, for the most part, they're passive.

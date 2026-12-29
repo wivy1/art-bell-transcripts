@@ -146,7 +146,19 @@ Okay, but the
 You never know it.
 
 [00:20:00] Art Bell:  
-Yes, but you know you're really onto something. I understand exactly what you're saying. But without the key to put together these spread spectrum logics, you're never going to know it's there.
+Yes, but you know you're really onto something. I understand exactly what you're saying. But without the key-
+
+[00:20:07] Michio Kaku:  
+Mm-hmm.
+
+[00:20:07] Art Bell:  
+To put together these spread spectrum logics-
+
+[00:20:12] Michio Kaku:  
+Mm-hmm.
+
+[00:20:12] Art Bell:  
+You're never going to know it's there.
 
 [00:20:14] Michio Kaku:  
 That's right. In fact, I've talked to you know on my radio show here in New York. I've interviewed the top people in the SETI project, and I asked them this question: Aren't you barking up the wrong tree? I mean, aren't you listening for the wrong signal? And they admitted to me that yes, but hey, look, you know, we're poor. We don't have the money. We don't have the key, as you pointed out, to look at the spread signal and to reassemble it at the other end. Takes a computer to do that.

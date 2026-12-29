@@ -434,7 +434,13 @@ Flows easily.
 Okay, then what is your explanation for it?
 
 [00:33:19] Ronald Klatz:  
-Well, the explanation is really clear. Money. People are following an anti-aging lifestyle. They're getting the best preventive medicine that is to be had on the planet right now. Both the ladies in Bergen County are right across the river from New York, and New York is a mecca of advanced medical technology and a big stronghold for anti-aging physicians. The women in Bergen County are availing themselves of these anti-aging therapies and preventive medicine therapies, and so are the you know the uber wealthy in Monaco. And what I'm saying is, is that proof positive, the best kind of proof, not some laboratory rat or some test tube filled with some you know black box molecule. We're talking about. I'm talking about thousands or millions of people who are proving that anti-aging medicine, not anti-aging as we talked in the beginning, you know, not the marketing of anti-aging, but anti-aging medicine, the kind of stuff that my doctors of the American Academy of Anti-Aging Medicine are practicing. It's working, and it's working better than anybody ever thought possible.
+Well, the explanation is really clear.
+
+[00:33:22] Art Bell:  
+Money.
+
+[00:33:22] Ronald Klatz:  
+These people are following an anti-aging lifestyle. They're getting the best preventive medicine that is to be had on the planet right now. Both the ladies in Bergen County are right across the river from New York, and New York is a mecca of advanced medical technology and a big stronghold for anti-aging physicians. The women in Bergen County are availing themselves of these anti-aging therapies and preventive medicine therapies, and so are the you know the uber wealthy in Monaco. And what I'm saying is, is that proof positive, the best kind of proof, not some laboratory rat or some test tube filled with some you know black box molecule. We're talking about. I'm talking about thousands or millions of people who are proving that anti-aging medicine, not anti-aging as we talked in the beginning, you know, not the marketing of anti-aging, but anti-aging medicine, the kind of stuff that my doctors of the American Academy of Anti-Aging Medicine are practicing. It's working, and it's working better than anybody ever thought possible.
 
 [00:34:28] Art Bell:  
 All right, I believe you. I believe you.
@@ -1722,7 +1728,13 @@ Oh, I see. That wasn't a problem. That was cool.
 Well, no, no, I didn't mean problem. I meant to help you.
 
 [01:42:37] Art Bell:  
-Anyway, go ahead, sir. We don't only have so much time. Go ahead.
+Anyway, go ahead, sir. We don't- only have so much time.
+
+[01:42:39] Caller 4 (Anthony):  
+Yeah, no problem.
+
+[01:42:40] Art Bell:  
+Go ahead.
 
 [01:42:40] Caller 4 (Anthony):  
 Okay. So what I want to ask is, I'm I really get too paranoid, emotional, and way too much on it. I have sarcoidosis.

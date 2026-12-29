@@ -2384,10 +2384,22 @@ Oh, she's just the greatest wife anyone could.
 All right, it's the first item under "What's New" on my website, and you've got to remember when you look at this photograph, this man built this, and it's clearly a rotational magnetic assembly. So, if you have a second, I'll even wait if you can. If Sherry has it, you have.
 
 [02:40:53] Brad Steiger:  
-She's just bringing it to me now, love. Okay.
+She's just bringing it to me now, love.
 
-[02:40:57] Art Bell:  
-Oh wow! Now look at that! Look at that, Brad. That the man who built the Coral Castle built what you're looking at there. It's clearly a magnetic rotational, and God, it almost looks like was a movie which I can't think of the title of right now, which had something that looked like, almost looked like this, and was it some sort of a portal or time transport?
+[02:40:55] Art Bell:  
+Okay. All right, this-
+
+[02:40:57] Brad Steiger:  
+Oh wow!
+
+[02:40:58] Art Bell:  
+Now look at that! Look at that, Brad.
+
+[02:41:01] Brad Steiger:  
+Hmm.
+
+[02:41:01] Art Bell:  
+That the man who built the Coral Castle built what you're looking at there. It's clearly a magnetic rotational, and God, it almost looks like was a movie which I can't think of the title of right now, which had something that looked like, almost looked like this, and was it some sort of a portal or time transport?
 
 [02:41:28] Brad Steiger:  
 Was it Contact?

@@ -701,7 +701,13 @@ Aye, aye, aye.
 And you can imagine how the funeral home director was a little bit shocked by that.
 
 [00:54:52] Art Bell:  
-Oh no! Oh yeah! Look, how much do we really know about death? I mean, it seems maybe like a dumb question, but apparently not enough.
+Oh no!
+
+[00:54:53] Tess Gerritsen:  
+Oh yeah, and the-
+
+[00:54:55] Art Bell:  
+Look, how much do we really know about death? I mean, it seems maybe like a dumb question, but apparently not enough.
 
 [00:55:04] Tess Gerritsen:  
 Not well, you know, not enough. You're right. What we don't know is that it's sometimes very hard to diagnose. And I'm talking as a doctor, and I'm going to make a little confession here.
@@ -1106,7 +1112,19 @@ Well, I think that's the whole point. That's why people are going to cryogenics.
 Is there any possibility? Well, no, any possibility that those people could be right-that those people, being cryogenically stiffened, might someday actually have a chance of becoming winners from their point of view and returning to life-
 
 [01:17:29] Tess Gerritsen:  
-I think it would be pretty, pretty small. I just don't think we have the technology yet to properly freeze a body so that the brain can actually be reanimated. I'm not paying for it.
+I think it would be pretty, pretty small. I just don't think we have the technology yet to properly freeze a body-
+
+[01:17:38] Art Bell:  
+Huh.
+
+[01:17:38] Tess Gerritsen:  
+-so that the brain can actually be reanimated.
+
+[01:17:41] Art Bell:  
+Huh.
+
+[01:17:42] Tess Gerritsen:  
+I'm not paying for it.
 
 [01:17:43] Art Bell:  
 I know there are two separate plans, by the way. One which freezes your whole body, obviously more expensive,
@@ -1421,7 +1439,7 @@ Except it's true.
 What is the point of it?
 
 [01:34:55] Art Bell:  
-I'm not exactly. Well, there are those who believe that the future is going to be man's integration with machines, specifically computational devices, for the most part.
+I'm not exac- Well, there are those who believe that the future is going to be man's integration with machines, specifically computational devices, for the most part.
 
 [01:35:10] Tess Gerritsen:  
 Yeah, I'm just still having trouble figuring out why you would want to hook up a biological. Why you? A man would want to hook up to a computer.
@@ -2675,10 +2693,10 @@ I wonder if there's any possibility that, or what the social implications would 
 Well, you know what they've actually done some studies on atheists and agnostics to see what kind of social people they are. It turns out that they don't have any higher divorce rates. They don't commit any more crimes, and certainly in college students, they found that they did not cheat any more in tests. So I think that ethical behavior is not necessarily wrapped up in Christianity or in religion. It's wrapped up in your parents telling you what's right or wrong.
 
 [02:49:58] Art Bell:  
-Not an inherent sense. Is there an inherent sense of right and wrong that goes beyond...
+Not an inherent sense. Is there an inherent sense of right and wrong that goes beyond, you know-
 
 [02:50:07] Tess Gerritsen:  
-Beyond religion. I think it's something that and maybe it has to do also with think about it evolution for us to get along with each other, for us to not be out there committing crimes and killing each other, we had to somehow develop a social sense that we are a community and that we have to do good to each other, and that it may actually be something about our survival. Our survival as a species.
+Beyond, beyond religion. I think it's something that and maybe it has to do also with think about it evolution for us to get along with each other, for us to not be out there committing crimes and killing each other, we had to somehow develop a social sense that we are a community and that we have to do good to each other, and that it may actually be something about our survival. Our survival as a species.
 
 [02:50:32] Art Bell:  
 Wildcard line, you're on the air with Dr. Tess Gerritsen. Good morning.

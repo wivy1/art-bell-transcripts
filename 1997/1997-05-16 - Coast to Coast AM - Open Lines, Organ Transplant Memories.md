@@ -2080,10 +2080,10 @@ Yes, sir.
 Okay.
 
 [02:04:00] Caller 26 (John):  
-And it was going horizontal, straight
+And it was going horizontal, straight line.
 
 [02:04:04] Art Bell:  
-Line. Right.
+Right.
 
 [02:04:05] Caller 26 (John):  
 And it took a little bit of a bend, and then it stopped. And when it stopped, the trailing intense bright white light, it was like it caught up to the initial object and collected into a bright white. And I thought, well, it's a shooting star, but it stopped.
@@ -3693,7 +3693,13 @@ Cases, and and we've got two criteria. I don't know if it's different in other s
 Well, there was a 60 Minutes piece several weeks ago, in which there was no doubt about it, ma'am. Before some of the things you just talked about occurred, They were harvesting organs.
 
 [03:06:46] Caller 39:  
-Mm-hmm. Yeah. Yeah. I think it depends on the nature of the injury of the patient. If there's pretty much no brain functioning other than just baseline, they usually won't.
+Mm-hmm.
+
+[03:06:47] Art Bell:  
+Mm-hmm.
+
+[03:06:48] Caller 39:  
+Yeah. Yeah. I think it depends on the nature of the injury of the patient. If there's pretty much no brain functioning other than just baseline, they usually won't.
 
 [03:07:01] Art Bell:  
 Okay. Well, I appreciate your call, but I'm not going to hold you on the line because you're just drifting away from your phone. When you call, you've got to stay right into the phone, and pretty soon we're not hearing you. Some people have a habit of doing that. They'll make a call, and the phone, as they're talking, will slowly drop down further and further until it's finally laying on their chest. You can't do that. You got to talk right into the phone. East of the Rockies, you're on the air. Hello.

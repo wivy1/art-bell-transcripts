@@ -87,7 +87,13 @@ Weird world of Disney.
 Because Brian De Palma, who has been for two years now shepherding this $120 million mega project, ranking up there with some of the most expensive films of all time.
 
 [00:07:37] Art Bell:  
-Of all time, yeah. This is basically a movie about a mission to Mars and then losing contact with it, and a second rescue mission going to Mars to get the first guys and find out what the hell's going on. Basically, that's right, right?
+Of all time, yeah. This is basically a movie about a mission to Mars and then losing contact with it, and a second rescue mission going to Mars to get the first guys and find out what the hell's going on. Basically,
+
+[00:07:50] Richard C. Hoagland:  
+That's right.
+
+[00:07:50] Art Bell:  
+Right?
 
 [00:07:51] Richard C. Hoagland:  
 Yep. Anyway, the Sunday night of the print press preview, the print press premiere, De Palma suddenly, with absolutely no excuse, cancels all of his interviews, and has steadfastly for over a week and a half now refused to talk to anybody. In fact, one report coming out of Disney this afternoon said that the night following the premiere, he got on a plane and was in Europe somewhere.
@@ -198,7 +204,13 @@ That apparently are buried in this thing.
 There's going to be a ton of that. I mean, that will be a contest. But here comes the clincher, folks. This is a clincher. Now, I've seen the trailer that's running for Mission to Mars, and in the trailer that I've seen, they show a face, and the face could be more said to be more closely resembling an alien gray than the face that is we all know, at Cydonia.
 
 [00:12:53] Richard C. Hoagland:  
-Yeah, this was first revealed during the Super Bowl, during halftime, and it looks like a kind of a stylized alien gray. Yeah. We have it up on our website. You can link to it through Art Bell's site.
+Yeah, this was first revealed during the Super Bowl, during halftime, and it looks like a kind of a stylized alien gray.
+
+[00:13:00] Art Bell:  
+Yeah.
+
+[00:13:00] Richard C. Hoagland:  
+We have it up on our website. You can link to it through Art Bell's site.
 
 [00:13:04] Art Bell:  
 Right.
@@ -1130,7 +1142,13 @@ Of course.
 And they're going to repeat it, and they think that they're performing some sort of information service. Well, here's what this guy said. Unfortunately, they're contributing to the problem. That's why I always caution people. It's fun to talk about these things, even to share them on the internet. But you know what? At least let people know. Hey, this is a fun urban legend. It's not true. In your case, not a fun urban legend.
 
 [01:14:58] Art Bell:  
-Yeah, there are some fun. A lot of fun urban legends, and a lot that are not so funny. They can be damaging either to people, or, as you point out, to companies. Yeah. And and there've been a lot of those. There also have been a lot of urban legends that have surrounded movies. Now, the best of those has got to be, and and you know I'm afraid I believe this one Three, Three Men and a Baby. Now, there is it's either I don't know what it is. It's a single frame in Three Men and a Baby that would purport to show either a cardboard cutout or a ghost, but it's only one single frame of a boy, and I don't want to attack this one until we get back because we're at the top of the hour. But I guess you're going to tell me it's not true, huh?
+Yeah, there are some fun. A lot of fun urban legends, and a lot that are not so funny. They can be damaging either to people, or, as you point out, to companies.
+
+[01:15:08] Richard Roeper:  
+Yeah.
+
+[01:15:09] Art Bell:  
+And and there've been a lot of those. There also have been a lot of urban legends that have surrounded movies. Now, the best of those has got to be, and and you know I'm afraid I believe this one Three, Three Men and a Baby. Now, there is it's either I don't know what it is. It's a single frame in Three Men and a Baby that would purport to show either a cardboard cutout or a ghost, but it's only one single frame of a boy, and I don't want to attack this one until we get back because we're at the top of the hour. But I guess you're going to tell me it's not true, huh?
 
 [01:15:49] Richard Roeper:  
 Yeah, I'm afraid I'm going to have to tell you it's not true.
@@ -1409,7 +1427,13 @@ It would be a big story.
 You know, though, when you consider the perverted human condition in many parts of society today, it just seems it seems sickly possible.
 
 [01:32:26] Richard Roeper:  
-It really does. It really does. And and it's come you know unfortunately it's come very close to being a reality. I know there was an infamous case in Canada in which a young couple tortured and killed a babysitter, a teenage babysitter. There you are. And there were audio tapes that they made for their sick pleasure that were actually played in court, and there may even have been some video of that. So you know technically have there been these sort of movies? Yes, but they weren't really being distributed for anybody's you know sick pleasure. But the kind of world we live in, it's only a matter of time before a life or death in this case imitates urban legend, and somebody does it just so that they have something like this.
+It really does. It really does. And and it's come you know unfortunately it's come very close to being a reality. I know there was an infamous case in Canada in which a young couple tortured and killed a babysitter, a teenage babysitter.
+
+[01:32:41] Art Bell:  
+There you are.
+
+[01:32:41] Richard Roeper:  
+And there were audio tapes that they made for their sick pleasure that were actually played in court, and there may even have been some video of that. So you know technically have there been these sort of movies? Yes, but they weren't really being distributed for anybody's you know sick pleasure. But the kind of world we live in, it's only a matter of time before a life or death in this case imitates urban legend, and somebody does it just so that they have something like this.
 
 [01:33:05] Art Bell:  
 What is the dark side of Oz? Do you mean by that the Wizard of Oz?
@@ -3826,7 +3850,13 @@ The Gonzo journalist.
 Fear and Loathing in Las Vegas.
 
 [03:07:26] Art Bell:  
-That was a terrible movie. I thought Fear and Loathing in Las Vegas was a terrible movie. Oh no! Wait a minute. Maybe it wasn't Fear and Loathing. Was it Fear and Loathing or Leaving Las Vegas? I can't remember.
+That was a terrible movie.
+
+[03:07:28] Caller 18 (Adam):  
+It was-
+
+[03:07:28] Art Bell:  
+I thought Fear and Loathing in Las Vegas was a terrible movie. Oh no! Wait a minute. Maybe it wasn't Fear and Loathing. Was it Fear and Loathing or Leaving Las Vegas? I can't remember.
 
 [03:07:36] Caller 18 (Adam):  
 Fear and Loathing in Las Vegas, Johnny Depp.

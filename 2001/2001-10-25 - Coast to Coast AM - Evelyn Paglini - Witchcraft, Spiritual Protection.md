@@ -374,7 +374,13 @@ You had a fellow on last hour, who was- last half hour that is, who was talking 
 Radio Havana. Yes.
 
 [00:24:23] Caller 6:  
-Yes, and I checked up on this fellow a couple of times. I'm not going to give any names or websites or anything. No, don't. But he's really misinformed. The people he mentioned that were in that meeting were not there, or anything like that. And there's been no terrorism. It's. I'm not trying to defend any propaganda by the U.S. or anything, but I checked up on it.
+Yes, and I checked up on this fellow a couple of times. I'm not going to give any names or websites or anything.
+
+[00:24:29] Art Bell:  
+No, don't.
+
+[00:24:29] Caller 6:  
+But he's really misinformed. The people he mentioned that were in that meeting were not there, or anything like that. And there's been no terrorism. It's. I'm not trying to defend any propaganda by the U.S. or anything, but I checked up on it.
 
 [00:24:44] Art Bell:  
 Well, there's a high probability. I tried to tell them that Radio Havana, fine, listen to it. I do it for comedy relief. Most of it is communist propaganda.
@@ -2248,8 +2254,11 @@ And then go get a job.
 [02:01:57] Evelyn Paglini:  
 And then no, no, then you do an attraction ritual for prosperity.
 
+[02:02:00] Caller 20 (James):  
+Okay.
+
 [02:02:00] Art Bell:  
-Okay. It'll bring it to you.
+It'll bring it to you?
 
 [02:02:01] Evelyn Paglini:  
 Oh, absolutely.
@@ -2543,10 +2552,19 @@ Okay, and that.
 And also the 30% off. I really mean this. Anybody that's going to be into putting a shield of protection around the nation, or their family, or their loved ones-anything that has to do with protection-I will give them 30% off.
 
 [02:14:22] Art Bell:  
-Gotcha. All right, young lady, you're back on the air with Doctor Paglini. Yes.
+Gotcha. All right, young lady, you're back on the air with Doctor Paglini.
+
+[02:14:25] Evelyn Paglini:  
+Yes.
 
 [02:14:26] Caller 23:  
-Well, it was about Belial and Ashtar, and I don't know the names of the other ones that you called upon. I'm familiar with the elements of fire, wind, water, and so on, but this I was less familiar with, and maybe you could help with. Does Belial mean you're calling on some sort of?
+Well, it was about Belial and Ashtar, and I don't know the names of the other ones that you called upon.
+
+[02:14:32] Evelyn Paglini:  
+Mm-hmm.
+
+[02:14:32] Caller 23:  
+I'm familiar with the elements of fire, wind, water, and so on, but this I was less familiar with, and maybe you could help with. Does Belial mean you're calling on some sort of?
 
 [02:14:43] Evelyn Paglini:  
 Okay. First of all, you're calling upon a name of power, and I wanted the audience to be able to see, feel that power, and allow the energy to revitalize and to rejuvenate. So what I did is I called on the names of power and used their aspect of power to direct it so that you, the audience, could feel it.

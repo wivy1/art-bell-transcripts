@@ -1622,7 +1622,13 @@ Yeah, that's correct. One of the things that I would, I would, you know, first s
 Well, I kind of like. I thought your other analogy was very clear. The one that talked about, for example, a spark transmitter that's a blunderbuss making just noise all over all kinds of bandwidth, throwing it out all over the place. And yeah, you can get from here to there, but you've got to use enormous amounts of power to achieve it. And you pointed out you can take a little nine volt powered transmitter on the right frequency and hear it on the other side of the globe. So I mean you're exactly right. I understand the theory of what you have done here. I don't understand, and I guess you don't fully either, what keeps that field going when you back away on that would seem to defy laws of physics.
 
 [01:20:35] David Anderson:  
-Well, what's interesting is you know there's certain things we do understand. We know that inside the field, when we do certain things outside the field to modulate it, that we can create you know certain performance that we can accelerate time rates or we can slow time rates inside the field. I actually make time move faster or slower. We know we can do that. We can reproduce it. It's very predictable. What we don't know is necessarily all of the whys. We also know that we see energy fluctuations when we pull back on power after we open up a field. We know that according to the laws of physics that we understand that it should take X amount of power to keep the field open. Precisely. What we see is sometimes requiring more, but sometimes requiring less power. Now that's what really fascinates us because when we open up this field, well, either the laws that you know we have a field open that's being sustained at a lower power rate than our understanding of physics and our time warp field theory says is possible. So what does that mean? It means maybe our equipment is wrong, our equipment is out of calibration or incorrect, and it's not. Maybe the laws of physics are wrong, which we don't believe so, or the laws of quantum mechanics. We don't believe it either.
+Well, what's interesting is you know there's certain things we do understand. We know that inside the field, when we do certain things outside the field to modulate it, that we can create you know certain performance that we can accelerate time rates or we can slow time rates inside the field. I actually make time move faster or slower. We know we can do that. We can reproduce it. It's very predictable. What we don't know is necessarily all of the whys. We also know that we see energy fluctuations when we pull back on power after we open up a field. We know that according to the laws of physics that we understand that it should take X amount of power to keep the field open.
+
+[01:21:18] Art Bell:  
+Precisely.
+
+[01:21:18] David Anderson:  
+What we see is sometimes requiring more, but sometimes requiring less power. Now that's what really fascinates us because when we open up this field, well, either the laws that you know we have a field open that's being sustained at a lower power rate than our understanding of physics and our time warp field theory says is possible. So what does that mean? It means maybe our equipment is wrong, our equipment is out of calibration or incorrect, and it's not. Maybe the laws of physics are wrong, which we don't believe so, or the laws of quantum mechanics. We don't believe it either.
 
 [01:21:53] Art Bell:  
 But you can do it reliably, repeatedly, or you said sometimes.
@@ -1685,7 +1691,13 @@ Holy smokes!
 Yeah, and we've been able to stably slow the time rate in the field down to about, I'll say about 35%, meaning that we could slow the time rate inside the field to that point, 35% of the reference time rate. So when 100 minutes pass outside, we can have 35 minutes passing inside.
 
 [01:25:09] Art Bell:  
-Well, that's incredible. Absolutely incredible! Oh my god! And so then when you take the clock out, there is in one instance a 300% difference, and you're sitting there looking at two clocks with that much difference.
+Well, that's - that's incredible.
+
+[01:25:13] David Anderson:  
+Yeah, it is. The application -
+
+[01:25:13] Art Bell:  
+Absolutely incredible! Oh my god! And so then when you take the clock out, there is in one instance a 300% difference, and you're sitting there looking at two clocks with that much difference.
 
 [01:25:27] David Anderson:  
 Yes, absolutely, absolutely.

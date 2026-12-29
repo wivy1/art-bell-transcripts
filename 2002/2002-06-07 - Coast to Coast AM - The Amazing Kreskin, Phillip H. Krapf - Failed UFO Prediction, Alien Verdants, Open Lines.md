@@ -1519,10 +1519,10 @@ I definitely have come to that conclusion.
 So have I. But the one thing.
 
 [01:32:56] Caller 7 (John):  
-The one thing, though, that I've been rolling around in my brain for a long time, and I don't know whether it's a comfort to the families or whether it's a comfort to myself or what have you, but, and and when I say this, I'm not talking about the FBI or the CIA. I've always, in almost the days days after it happened, I sat there and I said, this is like an event like the Titanic. This is an event like Pearl Harbor. This is an event
+The one thing, though, that I've been rolling around in my brain for a long time, and I don't know whether it's a comfort to the families or whether it's a comfort to myself or what have you, but, and and when I say this, I'm not talking about the FBI or the CIA. I've always, in almost the days days after it happened, I sat there and I said, this is like an event like the Titanic. This is an event like Pearl Harbor. This is an event like-
 
 [01:33:24] Art Bell:  
-Like
+Pearl Harbor. Yeah.
 
 [01:33:25] Caller 7 (John):  
 Yeah, exactly. It's just another Pearl Harbor, like Gettysburg. It's a, it's an event. It's a turning point in humanity.
