@@ -2591,10 +2591,10 @@ The link off the website `www.roswellrods.com`.
 Ah, right. We've got a link, of course, on my website to you, but again, anybody who's seriously interested in a story, and you know what, television should really, really be interested in this because there's so much visual. TV needs visual, and you guys have definitely got visual.
 
 [02:32:06] Jose Escamilla:  
-We got the stuff. The stuff enough. You got proof.
+We got the stuff that's tough enough, as they say in the business.
 
-[02:32:09] Art Bell:  
-Yeah, that's right. That's it. So write to them at skyfish at pacbell dot net. My goodness, they'll think you're wonderful for what you're able to present. You'll have a story that will get your ratings like you've never had before if you include this video. Skyfish at pacbell dot net, and you guys will provide video, won't you? For if a network, Fox came to you and said, "Look, give us your best video, and we're going to do something on this."
+[02:32:08] Art Bell:  
+You got the proof. Yeah, that's right. That's it. So write to them at skyfish at pacbell dot net. My goodness, they'll think you're wonderful for what you're able to present. You'll have a story that will get your ratings like you've never had before if you include this video. Skyfish at pacbell dot net, and you guys will provide video, won't you? For if a network, Fox came to you and said, "Look, give us your best video, and we're going to do something on this."
 
 [02:32:39] James A. Peters:  
 We've done better than that. We've actually shot video for them.
@@ -2795,10 +2795,10 @@ Yeah, well, I have you know huge amounts of questions, but you know I don't want
 Go ahead, take your best shot.
 
 [02:40:01] Caller 8:  
-Just the top three. You know, I'm looking at a mosquito hawk dead on my ceiling. How come these guys never kind of like fly into the house? I mean, even birds every once in a while fly through an open window, and they're intelligent, so you kind of think that there's you know an avoidance thing going on there. Also, they're flying around at huge speeds, making huge amounts of turns, and they're also you guys are kind of figuring out that they have some wing structure, and they're living within the laws of physics, so they must be burning a huge amount of energy. What do they eat?
+Just the top three. You know, I'm looking at a mosquito hawk dead on my ceiling. How come these guys never kind of like fly into the house? I mean, even birds every once in a while fly through an open window, and they're intelligent, so you kind of think that there's you know an avoidance thing going on there. Also, they're flying around at huge speeds, making huge amounts of turns, and they're also you guys are kind of figuring out that they have some wing structure, and they're living within the laws of physics, so they must be burning a huge amount of energy. What do they eat? And then-
 
-[02:40:29] Art Bell:  
-And then, well, there's a lot of questions there. Why don't they ever fly into a house? I think the answer is they have.
+[02:40:30] Art Bell:  
+Well, there's a lot of questions there. Why don't they ever fly into a house? I think the answer is they have.
 
 [02:40:33] Jose Escamilla:  
 They have footage. Yeah, them in houses.
@@ -3245,7 +3245,13 @@ We're good to go all night, baby.
 Yeah, we trained for it.
 
 [02:48:25] Art Bell:  
-You trained for it. We're the Godfathers. Yeah, there you are. All right. Listen, if you want to reach the Rod guys, if you're a TV station and you want the ratings piece of the year, you can reach them at Skyfish, S-K-Y-F-I-S-H, at pacbell dot- Same goes for any scientist out there who would like to investigate something really new. Skyfish at pacbell dot net. I'm Art Bell from the High Desert. This is Coast to Coast AM roaring through the night like a rod.
+You've trained for it.
+
+[02:48:27] Jose Escamilla:  
+We're the Godfathers.
+
+[02:48:28] Art Bell:  
+Yeah, there you are. All right. Listen, if you want to reach the Rod guys, if you're a TV station and you want the ratings piece of the year, you can reach them at Skyfish, S-K-Y-F-I-S-H, at pacbell dot- Same goes for any scientist out there who would like to investigate something really new. Skyfish at pacbell dot net. I'm Art Bell from the High Desert. This is Coast to Coast AM roaring through the night like a rod.
 
 [02:49:56] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
@@ -3619,8 +3625,11 @@ And the didgeridoo has a low hum too.
 [03:04:04] Caller 14 (Rob):  
 Right.
 
-[03:04:05] James A. Peters:  
-Well, according to the guy that I hadn't thought about that.
+[03:04:05] Jose Escamilla:  
+Well, according to the guy that-
+
+[03:04:06] James A. Peters:  
+I hadn't thought about that.
 
 [03:04:07] Jose Escamilla:  
 Yeah. According to the individual that was throwing the boomerangs in, it was in Phoenix, Arizona. By the way, it was one of these 99¢ boomerangs that these go by, and he threw this thing, and the way he said they flew around the boomerang at the highest arc, and in other words, when it dug into the air and started to make the arc, they swam around it, and he said they swam around it like, and they almost look like the atom. You know, when you draw an atom with these things zipping around, he said they look like that. And then when it come start to come back to them, they just go back into the ground.
@@ -3655,11 +3664,26 @@ They definitely seem to be attracted to the boomerang at the height when would l
 [03:05:31] Art Bell:  
 In other words, getting close metabolically to the rods.
 
-[03:05:36] James A. Peters:  
-Right, attractive.
+[03:05:36] Jose Escamilla:  
+Right.
+
+[03:05:37] Art Bell:  
+Caller?
+
+[03:05:37] James A. Peters:  
+Or attractive.
 
 [03:05:38] Caller 14 (Rob):  
-Right, maybe it's their mating sign. I don't know. And my question, it doesn't really have much to do with the infrared question that the other gentleman talked about, but it has to do with temperature. If we know that if these have any temperature associated with them, coolness, because they're talking about you know these rods being spiritual. Well, what about when you're in a haunted house and you get that cold breeze? I mean, could it be anything connected with that?
+Right.
+
+[03:05:38] Jose Escamilla:  
+Attracted.
+
+[03:05:39] James A. Peters:  
+Maybe it's their mating sign. I don't know.
+
+[03:05:41] Caller 14 (Rob):  
+And my question, it doesn't really have much to do with the infrared question that the other gentleman talked about, but it has to do with temperature. If we know that if these have any temperature associated with them, coolness, because they're talking about you know these rods being spiritual. Well, what about when you're in a haunted house and you get that cold breeze? I mean, could it be anything connected with that?
 
 [03:06:06] Jose Escamilla:  
 Well, there is a case where there was a haunted house in San Pedro, and there's rod activity inside the house, and this is verified, is documented by Barry Conrad and Barry Taff. You know who I'm talking about?
@@ -4033,8 +4057,17 @@ Where are you?
 [03:22:34] Caller 18 (Mike):  
 This is Mike. I'm in. I'm a truck driver. I'm in Kansas City, Missouri, right now, listening to 710.
 
+[03:22:39] James A. Peters:  
+All right, a truck driver.
+
 [03:22:39] Art Bell:  
-Right, truck driver. A collector of rods.
+Oh, I-
+
+[03:22:40] James A. Peters:  
+Tell-
+
+[03:22:41] Art Bell:  
+A collector of rods.
 
 [03:22:42] Caller 18 (Mike):  
 Oh, it. Well, the beginning of the show, I was just, I was in complete disbelief. I was like, ah, pa, you know. And I've gotten here to Kansas City, and they're having extremely thick fog, and I'm parked at a warehouse directly across from their municipal downtown airport. And in the runway lights, I'd never really bothered looking up before. I mean, foggy night, and whenever a plane will take off, I'm seeing these zips, as you call them. They're refract. It's like a refraction of light, but they're following the airplanes.

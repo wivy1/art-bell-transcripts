@@ -365,7 +365,13 @@ Because there's no atmosphere to hold the particles apart.
 Yes, but a steel ball, whatever weight it is, at one-sixth gravity, if there is dust there, is going to displace dust when it falls, right?
 
 [00:18:28] Wayne Green:  
-No, it's going to make a slight dent, but just a very slight one.
+No, it's going to make a slight-
+
+[00:18:33] Art Bell:  
+Yes.
+
+[00:18:33] Wayne Green:  
+A dent, but just a very slight one.
 
 [00:18:36] Art Bell:  
 Well, nevertheless, there is some energy there as the ball hits the dust. It's going to displace the dust.

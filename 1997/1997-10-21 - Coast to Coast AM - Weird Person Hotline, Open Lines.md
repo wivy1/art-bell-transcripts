@@ -2236,7 +2236,13 @@ Yeah, it has the largest shopping mall, the third largest shopping mall in the c
 See, in New York or Los Angeles, you would not actually be thought of as particularly strange, or you know, as somebody who stands out because you're going around asking people this question. But I would imagine in King of Prussia, well, they probably think of you as
 
 [01:52:21] Caller 17:  
-Well. It also has Valley Forge National Historic Park in it, and one of the biggest malls in the country. So it's a one and the other. In other words, it's two of the most opposite things you can have, like a natural paradigm combined with the biggest mall, one of the biggest malls in the country.
+Well. It also has Valley Forge National Historic Park in it.
+
+[01:52:25] Art Bell:  
+Mm-hmm.
+
+[01:52:25] Caller 17:  
+And one of the biggest malls in the country. So it's a one and the other. In other words, it's two of the most opposite things you can have, like a natural paradigm combined with the biggest mall, one of the biggest malls in the country.
 
 [01:52:41] Art Bell:  
 What is the most interesting answer you ever got to your question?
@@ -2539,7 +2545,7 @@ Really?
 Yeah, the earlier caller. And actually, I do agree. I would like to defend David Oates, but first, I think I need to apologize for what I said in reverse about him being a rotten schmuck. So sorry, David. Oh,
 
 [02:02:24] Art Bell:  
-That's right. People can't control what they say in reverse.
+That's right. That's all right. Look, people can't control what they say in reverse.
 
 [02:02:28] Caller 20 (Steve):  
 I know that, but I, you and I were talking about the NASA PR men, and I was thinking about them.
@@ -2857,10 +2863,10 @@ You know, but it always it's got a nice kind of sweet kind of taste to it. It's 
 How much of it do you actually think you might have consumed?
 
 [02:13:35] Caller 22:  
-In my lifetime. Well, yeah.
+In my lifetime?
 
-[02:13:39] Art Bell:  
-I mean, if we're talking about your average Elmer's glue bottle.
+[02:13:36] Art Bell:  
+Well, yeah. I mean, if we're talking about your average Elmer's glue bottle.
 
 [02:13:45] Caller 22:  
 Okay, well, I don't know. I think like from like a because actually the first time you know you really come in contact with it is like when you're like in first grade or second grade, right?
@@ -3514,16 +3520,28 @@ Well, yeah. Well, I think we're all part of that one that is. Anyway, there is o
 Well, I know, but there's a little piece of him in all of us. I think.
 
 [02:35:10] Caller 26:  
-I do believe that it's called it's. It's a thing. I run a little group here, and I call it the Church of I Am, and what it means I Am God, and what I Am God means is not an egotistical position.
+I do believe that it's called it's. It's a thing. I run a little group here, and I call it the Church of I Am, and what it means, I Am God.
+
+[02:35:19] Art Bell:  
+Church of I Am? Really?
+
+[02:35:20] Caller 26:  
+And what I Am God means is not an egotistical position.
 
 [02:35:24] Art Bell:  
 Am I also tax exempt?
 
 [02:35:28] Caller 26:  
-If you wish to be. All right.
+If you wish to be.
 
 [02:35:29] Art Bell:  
-I don't know. I've got to run, sir. I appreciate your call, and I appreciate your ability be able to stop the rain. That's cool. I would like to see that demonstrated, particularly on you know, like one of those steady rainy days where you know it's going to rain all day long. We get very few of them in the desert, but I would love to see a demonstration of that. Good morning. You're on my weird line and on the air.
+All right. I-
+
+[02:35:30] Caller 26:  
+No, no, I-
+
+[02:35:30] Art Bell:  
+I've got to run, sir. I appreciate your call, and I appreciate your ability to be able to stop the rain. That's cool. I would like to see that demonstrated, particularly on you know, like one of those steady rainy days where you know it's going to rain all day long. We get very few of them in the desert, but I would love to see a demonstration of that. Good morning. You're on my weird line and on the air.
 
 [02:35:58] Caller 27:  
 Good morning, Mister Bell.
@@ -4681,7 +4699,13 @@ All right.
 And also, the person that I talked to, this author, he's written a couple of books, and he has gotten some footage of about 20 seconds of a hovering disc back there. And I don't know if I want to give his name on the air, but I'm sure you probably know him. If you don't,
 
 [03:13:51] Art Bell:  
-you want to see a disc, boy. Take a look at the new Las Vegas photograph we've got up on the website. All right. The following is an Art Bell bulletin. I'm going to be doing a book signing. It's going to be this coming Saturday. Today is already Wednesday, huh? So it's going to be Saturday, Wednesday, Thursday, Friday, Friday, Saturday, and it's going to be at the Barnes and Noble bookstore in Encinitas, California. Now that's just north of San Diego and an easy little drive from L.A. Slightly difficult, perhaps, from Arizona, but well within reach and of a lot of California locations. It is the only book signing I'm ever going to do. This one. It will begin at 10:00 a.m. in the morning. So please pass the word to your friends. Because I'm going to hear a lot of "Gee, I didn't hear about it." Later. It's the only one I'm ever going to do. This is it. The one opportunity you have to get a signed copy of The Quickening with me there personally. It's going to be at Barnes and Noble at 1040 North El Camino Real. 1040 North El Camino Real. Be there Saturday. I'll be there. West of the Rockies, you're on the air without much time. Hello. Hello. How you doing?
+you want to see a disc, boy. Take a look at the new Las Vegas photograph we've got up on the website. All right. The following is an Art Bell bulletin. I'm going to be doing a book signing. It's going to be this coming Saturday. Today is already Wednesday, huh? So it's going to be Saturday, Wednesday, Thursday, Friday, Friday, Saturday, and it's going to be at the Barnes and Noble bookstore in Encinitas, California. Now that's just north of San Diego and an easy little drive from L.A. Slightly difficult, perhaps, from Arizona, but well within reach and of a lot of California locations. It is the only book signing I'm ever going to do. This one. It will begin at 10:00 a.m. in the morning. So please pass the word to your friends. Because I'm going to hear a lot of "Gee, I didn't hear about it." Later. It's the only one I'm ever going to do. This is it. The one opportunity you have to get a signed copy of The Quickening with me there personally. It's going to be at Barnes and Noble at 1040 North El Camino Real. 1040 North El Camino Real. Be there Saturday. I'll be there. West of the Rockies, you're on the air without much time. Hello.
+
+[03:15:14] Caller 37 (Jeff):  
+Hello.
+
+[03:15:15] Art Bell:  
+How you doing?
 
 [03:15:16] Caller 37 (Jeff):  
 I'm doing fine.

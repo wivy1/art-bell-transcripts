@@ -2812,10 +2812,16 @@ Oh really?
 I have no means of following that up because he doesn't want much notice, not enough notice about it all.
 
 [02:12:12] Caller 12:  
-Is it true about the well in that house?
+Is it true about the well in that house? That-
 
 [02:12:14] Malachi Martin:  
-That yes, yes, the Amityville horror was really horror. It really was, but there are just as bad and worse to be found.
+Yes.
+
+[02:12:15] Caller 12:  
+Is that true?
+
+[02:12:15] Malachi Martin:  
+Yes, the Amityville horror was really horror. It really was, but there are just as bad and worse to be found.
 
 [02:12:24] Art Bell:  
 Really?

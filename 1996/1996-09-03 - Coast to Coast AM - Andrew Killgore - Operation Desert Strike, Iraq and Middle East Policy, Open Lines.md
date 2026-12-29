@@ -5,7 +5,7 @@
 **Topics:** Operation Desert Strike, Iraq and Middle East Policy, Open Lines  
 
 [00:00:25] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good evening, good morning, across all these many time zones, and welcome to Coast to Coast AM Live Talk Radio, covering areas bordering the Hawaiian Islands, Tahiti, all across this great country to the Caribbean, the U.S. Virgin Islands, south into South America, north to the Boland. Worldwide on the internet, it's not bad, huh? Good morning and welcome. I'm Art Bell. This evening, this morning, depending on your time zone, we're going to talk about Iraq. Of course, I had the night off last night when the first attack occurred. Bopped in at about twelve midnight and gave you an update. Basically, the U.S. with only the active and enthusiastic assistance of Britain hit Iraq south of the thirty-third parallel, the new border parallel, a no-fly zone, in response to Iraqi attacks north of the 36th parallel, on Kurdish elements at war apparently with each other. One in league with Iran, and the other now in league with Saddam. Now Saddam has about 40,000 troops, tanks, artillery in the north. Has already taken Erbil and now may or may not proceed to try and take other objectives in the north. Has said he's pulling back, really hasn't. The first strike was 27 cruise missiles fired by the navy and air force at command and control facilities, as well as SAM sites below the thirty-third parallel. Most of the action, I think, was concentrated between thirty-second and thirty-third parallel, the new border no-fly zone. During this attack, Iraq claimed, and I think we may have verified, 5 dead and 19 wounded. Apparently, the full job was not done because just hours ago, we did it again. I understand Washington had to actually fax some sort of communication to the Iraqi embassy, they refused to accept any kind of message. Otherwise, so there has been now a second strike, 17 more cruise missiles fired at roughly the same targets, or about half that number, with half the number of missiles designed to destroy what was missed first time around. It was this time a naval operation only. The attacks have been justified by what the U.S. calls "quote a clear and present danger posed by Baghdad to other Gulf states and the flow of oil." End quote. Wow, is that interesting or what? A clear and present danger posed by Baghdad to other Gulf states and the flow of oil. Okay. Ah, but that has nothing to do with the Kurds. As a matter of fact, the Kurds were not even mentioned. Remember, the Kurds are in the north. Our attack was in the south. Between the thirty-second and thirty-third parallel, the new border, there are MiGs. Iraq has MiGs, and basically, the U.S. has told them to remove those MiGs by 1:00 a.m. Pacific time, less than two hours from now, Or else we will remove them, and they will not fly again. Once removed, if you follow me. Now Saddam Hussein's reaction to all of this thus far has been one, to say, "Okay, no more no-fly zones at all. We will no longer, as much as they ever did, recognize the no-fly zones." Moreover, if we get the opportunity, no matter where you fly, any foreign aircraft caught violating Iraqi airspace will be shot down. So that is his reaction. Not exactly caving in. The coalition has fallen apart. That may be one of the goals of what he did. France, sitting on the fence, no active support there. Turkey, wouldn't let U.S.-based aircraft participate. Russia, outright hostility there, calling the strikes unacceptable. You can only imagine what they're up to. Jordan, Saudi Arabia, both hands off. So, the old coalition ain't what she used to be. The loyal opposition, meanwhile, back here, Dole, the Republicans, doing as expected, supporting the strike and American troops, with a bit of grumbling about policy that made all of this necessary. Now, I have as a guest coming up in a moment, Ambassador Andrew Killgore, Ambassador to the U.S. of A. Retired, he publishes the Washington Report on Middle East Affairs. Born on a farm in Alabama, Bachelor of Science degree, University of West Alabama, Livingston, Juris Doctorate degree from the University of Alabama. '43 to '46 during the war, he was a U.S. Naval officer, served in the Southwest Pacific. '49 to '50, the U.S. Displaced Persons Commission, in Germany. From 1950 to '80 was with the U.S. diplomatic service, assigned to U.S. embassies and consulates, in, get this, Frankfurt, London, the U.S. State Department in Washington, Beirut, Jerusalem, Amman, Baghdad, Dhaka, Bangladesh, Tehran, Bahrain, New Zealand, and Qatar. In 1977 to '80 was the U.S. ambassador to the Emirate of Qatar. I hope I'm pronouncing that correctly. A board member of the American Near East Refugee Aid, president of the American Trust, and you might want to know that the Washington Report on Middle East Affairs has the largest individually paid circulation of any North American magazine, specializing in U.S. Middle East relations, so it's big, and he would be the one to answer questions about what's going on. And in a moment, he'll be here. Ambassador Andrew Killgore is getting up in the middle of the night for us. It is after, well after now, two o'clock in the morning back there. Ambassador, thank you.
+From the high desert and the great American Southwest, I bid you all good evening, good morning, across all these many time zones, and welcome to Coast to Coast AM Live Talk Radio, covering areas bordering the Hawaiian Islands, Tahiti, all across this great country to the Caribbean, the U.S. Virgin Islands, south into South America, north to the Pole and worldwide on the internet, it's not bad, huh? Good morning and welcome. I'm Art Bell. This evening, this morning, depending on your time zone, we're going to talk about Iraq. Of course, I had the night off last night when the first attack occurred. Bopped in at about twelve midnight and gave you an update. Basically, the U.S. with only the active and enthusiastic assistance of Britain hit Iraq south of the thirty-third parallel, the new border parallel, a no-fly zone, in response to Iraqi attacks north of the 36th parallel, on Kurdish elements at war apparently with each other. One in league with Iran, and the other now in league with Saddam. Now Saddam has about 40,000 troops, tanks, artillery in the north. Has already taken Erbil and now may or may not proceed to try and take other objectives in the north. Has said he's pulling back, really hasn't. The first strike was 27 cruise missiles fired by the navy and air force at command and control facilities, as well as SAM sites below the thirty-third parallel. Most of the action, I think, was concentrated between thirty-second and thirty-third parallel, the new border no-fly zone. During this attack, Iraq claimed, and I think we may have verified, 5 dead and 19 wounded. Apparently, the full job was not done because just hours ago, we did it again. I understand Washington had to actually fax some sort of communication to the Iraqi embassy, they refused to accept any kind of message. Otherwise, so there has been now a second strike, 17 more cruise missiles fired at roughly the same targets, or about half that number, with half the number of missiles designed to destroy what was missed first time around. It was this time a naval operation only. The attacks have been justified by what the U.S. calls "quote a clear and present danger posed by Baghdad to other Gulf states and the flow of oil." End quote. Wow, is that interesting or what? A clear and present danger posed by Baghdad to other Gulf states and the flow of oil. Okay. Ah, but that has nothing to do with the Kurds. As a matter of fact, the Kurds were not even mentioned. Remember, the Kurds are in the north. Our attack was in the south. Between the thirty-second and thirty-third parallel, the new border, there are MiGs. Iraq has MiGs, and basically, the U.S. has told them to remove those MiGs by 1:00 a.m. Pacific time, less than two hours from now, Or else we will remove them, and they will not fly again. Once removed, if you follow me. Now Saddam Hussein's reaction to all of this thus far has been one, to say, "Okay, no more no-fly zones at all. We will no longer, as much as they ever did, recognize the no-fly zones." Moreover, if we get the opportunity, no matter where you fly, any foreign aircraft caught violating Iraqi airspace will be shot down. So that is his reaction. Not exactly caving in. The coalition has fallen apart. That may be one of the goals of what he did. France, sitting on the fence, no active support there. Turkey, wouldn't let U.S.-based aircraft participate. Russia, outright hostility there, calling the strikes unacceptable. You can only imagine what they're up to. Jordan, Saudi Arabia, both hands off. So, the old coalition ain't what she used to be. The loyal opposition, meanwhile, back here, Dole, the Republicans, doing as expected, supporting the strike and American troops, with a bit of grumbling about policy that made all of this necessary. Now, I have as a guest coming up in a moment, Ambassador Andrew Killgore, Ambassador to the U.S. of A. Retired, he publishes the Washington Report on Middle East Affairs. Born on a farm in Alabama, Bachelor of Science degree, University of West Alabama, Livingston, Juris Doctorate degree from the University of Alabama. '43 to '46 during the war, he was a U.S. Naval officer, served in the Southwest Pacific. '49 to '50, the U.S. Displaced Persons Commission, in Germany. From 1950 to '80 was with the U.S. diplomatic service, assigned to U.S. embassies and consulates, in, get this, Frankfurt, London, the U.S. State Department in Washington, Beirut, Jerusalem, Amman, Baghdad, Dhaka, Bangladesh, Tehran, Bahrain, New Zealand, and Qatar. In 1977 to '80 was the U.S. ambassador to the Emirate of Qatar. I hope I'm pronouncing that correctly. A board member of the American Near East Refugee Aid, president of the American Trust, and you might want to know that the Washington Report on Middle East Affairs has the largest individually paid circulation of any North American magazine, specializing in U.S. Middle East relations, so it's big, and he would be the one to answer questions about what's going on. And in a moment, he'll be here. Ambassador Andrew Killgore is getting up in the middle of the night for us. It is after, well after now, two o'clock in the morning back there. Ambassador, thank you.
 
 [00:07:58] Andrew Killgore:  
 Thank you very much, Art.
@@ -101,10 +101,10 @@ Right,
 And that succeeded, but it didn't get rid of Saddam Hussein. Although I think it was assumed, probably at the time, I remember thinking myself at the time, it's going to be hard for Saddam Hussein to survive.
 
 [00:16:44] Art Bell:  
-Ah, he's finished. There
+Ah, he's finished.
 
 [00:16:45] Andrew Killgore:  
-He is.
+But there he is.
 
 [00:16:45] Art Bell:  
 Yeah, there he is, and that's what General Schwarzkopf said last night on NBC. Incredibly, there he still is. But again, what are we doing this time? In other words, what is our mission this time? Are we? The president said the attack had limited objectives, and I can't figure out what makes us think that squeezing Saddam, and that's what we're doing. We're squeezing him. We're probably trying to make him angry. You know, we're shrinking his country, his control and autonomy. What makes us think this will achieve anything other than getting him really angry and retaliating in some way? Because every assassination attempt, every coup attempt, has ended up with his enemies having bullets in the back of their heads.
@@ -224,13 +224,19 @@ No question about it. We've said-
 Saudi Arabia’s got the most, Iraq probably next.
 
 [00:27:48] Art Bell:  
-We've said again and again we would go to war to protect access to it. Mr. Ambassador, let's go to the end of the Iraq war. You spoke to that before the bottom of the hour, and you talked about how the Iraqis looked after the war. And I remember statements from Schwarzkopf, from our president, from all forms of people in our government saying that for humanitarian reasons we were ceasing the conflict. Well, there's very little humanitarian about wars. Period, and it's a puzzlement to many why we didn't wipe out the Republican Guard and get the job done. Now, my question to you is: Was it really that we were being humanitarian, or were we more concerned over the strategic political situation? In other words, that Iran would have an opportunity to fill a power vacuum very quickly? Oh,
+We've said again and again we would go to war to protect access to it. Mr. Ambassador, let's go to the end of the Iraq war. You spoke to that before the bottom of the hour, and you talked about how the Iraqis looked after the war. And I remember statements from Schwarzkopf, from our president, from all forms of people in our government saying that for humanitarian reasons we were ceasing the conflict. Well, there's very little humanitarian about wars. Period, and it's a puzzlement to many why we didn't wipe out the Republican Guard and get the job done. Now, my question to you is: Was it really that we were being humanitarian, or were we more concerned over the strategic political situation? In other words, that Iran would have an opportunity to fill a power vacuum very quickly?
 
-[00:28:45] Andrew Killgore:  
-This is this is this is a key matter you've mentioned there.
+[00:28:44] Andrew Killgore:  
+No, exac- This is a key matter you've mentioned there.
+
+[00:28:48] Art Bell:  
+Yes.
+
+[00:28:48] Andrew Killgore:  
+You raised, Art.
 
 [00:28:49] Art Bell:  
-Yes, raised the issue. Yes, yes.
+Yes, yes.
 
 [00:28:50] Andrew Killgore:  
 Iran, don't forget, has more than 60 million people.
@@ -263,7 +269,19 @@ And we have the Iraqi army. We've damaged them very severely. I don't know how m
 Well, we know that now, and we know he will continue and worse, and so that's why I can't quite calculate what we're doing this time. We're either trying to make him very angry, or we are preparing the skies above Iraq for a more general invasion. And it seems to me that we should have done that first time because now we've got a gaping hole. No, make that holes in what used to be the coalition. In other words, politically, we can. I'm not so sure we could get away with going in and virtually taking Iraq and dividing it up as you suggested. We could have done that once, but not now.
 
 [00:32:57] Andrew Killgore:  
-No, the manpower involved with the president and the Defense Department, our whole government, would have to think long and hard before we did anything like that? I I don't I think we would endanger. You know, our reputation in the Middle East is not as good as we it might be, and we are saddled as I observed when I was an active diplomat out in the Arab world. We are constantly criticized for being too too pro-Israeli and working against the Arabs. That's part of it. Part of it is that in Saudi Arabia and other rather conservative Muslim countries, they are uneasy about sort of the secular drive and thrust of U.S. society-we're worried about that. Makes people uneasy about us. Fear that American, sort of the forces emanating from America, slowly undermine and endanger their way of life. So we've got quite a burden. Is that now they admire us too? Though don't I'm not. I don't give a false impression.
+No, the manpower involved with the president and the Defense Department, our whole government, would have to think long and hard before we did anything like that? I I don't I think we would endanger. You know, our reputation in the Middle East is not as good as we it might be, and we are saddled as I observed when I was an active diplomat out in the Arab world. We are constantly criticized for being too too pro-Israeli and working against the Arabs. That's part of it. Part of it is that in Saudi Arabia and other rather conservative Muslim countries, they are uneasy about sort of the secular drive and thrust of U.S. society-we're worried about that. Makes people uneasy about us. Fear that American, sort of the forces emanating from America, slowly undermine and endanger their way of life.
+
+[00:34:02] Art Bell:  
+Mm-hmm.
+
+[00:34:02] Andrew Killgore:  
+So we've got quite a burden.
+
+[00:34:05] Art Bell:  
+Is, uh-
+
+[00:34:05] Andrew Killgore:  
+Now they admire us too, though. Don't- I'm not- I don't give a false impression.
 
 [00:34:09] Art Bell:  
 All right, well, but let me stop you for a second. As you know, a bomb went off and killed a lot of Americans in Saudi Arabia. They have been conspicuously silent this time, not saying a word. Saudi Arabia probably is the prime example of what you just discussed-a nation that fears Western ways, polluting their otherwise pure society. In fact, that is probably their greatest fear, and one of the reasons the Americans died over there. And is that why they kept their mouths shut through all of this thus far?
@@ -458,13 +476,19 @@ I'm in Lubbock, Texas.
 Lubbock, Texas. Okay.
 
 [00:48:12] Caller 2:  
-Yes, sir. Pleased to speak with y'all this evening. It seemed like to me that that in a sense this is a problem set up by President Bush, who I consider to be a relatively weak leader after one such as Reagan, for example. But it seemed like to me that that Bush walked away from two victories. First, in the Cold War, kind of won, but then just walked away from it, didn't accept their surrender as should have been done. And the same thing at the end of the Gulf War, fought to what would have ordinarily been considered a victory, but then refused to accept a surrender terms where we could have gone in and set up an administration. We wouldn't have had to fight. We wouldn't have had to stay there. It would have been more like after World War II in Japan, I think, if we would have handled it properly. Would have
+Yes, sir. Pleased to speak with y'all this evening. It seemed like to me that that in a sense this is a problem set up by President Bush, who I consider to be a relatively weak leader after one such as Reagan, for example. But it seemed like to me that that Bush walked away from two victories. First, in the Cold War, kind of won, but then just walked away from it, didn't accept their surrender as should have been done. And the same thing at the end of the Gulf War, fought to what would have ordinarily been considered a victory, but then refused to accept a surrender terms where we could have gone in and set up an administration. We wouldn't have had to fight. We wouldn't have had to stay there. It would have been more like after World War II in Japan, I think, if we would have handled it properly, and-
 
 [00:48:57] Art Bell:  
-Required an occupation, sir.
+Would have required an occupation, sir.
 
 [00:48:59] Caller 2:  
-You think it would have been a large-scale occupation, or couldn't we have done it by simply accepting a surrender and on those kind of terms, set up set up an indigenous indigenous administration that was not Saddam?
+Oh, you think it would have been a large-scale occupation, or couldn't we have done it
+
+[00:49:02] Art Bell:  
+Sure.
+
+[00:49:03] Caller 2:  
+By simply accepting a surrender and done it on those kind of terms, set up set up an indigenous indigenous administration that was not Saddam?
 
 [00:49:14] Art Bell:  
 Well, yes. I mean, there was that moment when that could have been done politically in every other way. It could have been done, I guess. I don't know what the back channel communications were from other Arab countries toward the end of the war, maybe you could help with that, Mr. Ambassador. Were the other Arab countries saying, "You've got to stop now. That's it. Stop there," or was that our decision?
@@ -515,10 +539,10 @@ So your answer is no.
 I I I think I would. I think I I couldn't support myself.
 
 [00:52:24] Art Bell:  
-In other words, you couldn't live with yourself after you signed that paper. You couldn't
+In other words, you couldn't live with yourself after you signed that paper. You couldn't support-
 
 [00:52:29] Andrew Killgore:  
-Support. I just think the consequences of that that policy ought. I'm thinking about the consequences. The consequences wouldn't just be that you had got that we had got rid of Saddam Hussein.
+No, I just think the consequences of that policy, Art. I'm thinking about the consequences. The consequences wouldn't just be that you had got that we had got rid of Saddam Hussein.
 
 [00:52:45] Art Bell:  
 Okay, well, we were talking about that, and you said you thought the army would take up the power vacuum.
@@ -629,10 +653,10 @@ Uh huh.
 Big fat one, biggest in the country, and the biggest circulation of any Middle East-related publication by far, I think bigger than all the rest I've put together.
 
 [00:59:17] Art Bell:  
-All right, well that's pretty hot, and you're offering a a what? I'm
+All right, well that's pretty hot, and you're offering a a what?
 
 [00:59:21] Andrew Killgore:  
-Offering a free trial copy to anyone who wants one. All you have to do is call in, give you your name and address, and you can get one.
+I'm offering a free trial copy to anyone who wants one. All you have to do is call in, give you your name and address, and you can get one.
 
 [00:59:27] Art Bell:  
 Are you capable of taking many calls at once?
@@ -1216,8 +1240,11 @@ It seems really like it's a TV show that you're watching.
 [01:43:45] Art Bell:  
 Well, I mean, you know, he is a bad guy, and what he's doing is bad, and has been doing is bad. But I just don't understand what we're wanting to achieve by hitting these anti aircraft installations and shrinking his country. It's just like we're tempting him to war.
 
+[01:44:07] Caller 10 (Steve):  
+Uh-huh.
+
 [01:44:08] Art Bell:  
-Huh. I wonder if we're ready to go to war if we've got to.
+I wonder if we're ready to go to war if we've got to.
 
 [01:44:11] Caller 10 (Steve):  
 I don't think we're ready, Art.
@@ -1418,10 +1445,10 @@ Well, the thing is, Dole can criticize, but he can only criticize up to a certai
 Well, with no action, he can criticize a lot and get away with it.
 
 [01:54:41] Caller 13 (George):  
-Yeah, right. He can say weak
+Yeah, right, but-
 
 [01:54:42] Art Bell:  
-President, weak president.
+He can say weak president, weak president.
 
 [01:54:44] Caller 13 (George):  
 Yeah, but he dole could not afford to say, "if we get involved in Iraq, we cannot. We don't have the forces to get involved in the Far East if the Chinese move." He couldn't say that, but he knows it's true, because our own forces are down. We're in terrible shape. We can't wage wars on two fronts anymore, thanks to the current administration. With the Bush administration, he could say, "anybody makes a move, we're going to nail them." But this guy can't say that because he knows the whole world knows that we can't do it anymore.

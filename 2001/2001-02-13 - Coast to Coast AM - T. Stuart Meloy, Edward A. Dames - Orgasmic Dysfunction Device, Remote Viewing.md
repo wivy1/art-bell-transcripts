@@ -2474,7 +2474,7 @@ Oh yes, yes, yes. Yes. Uh huh.
 And then the second question is whether they're all humans from the future, or if there are aliens, and is their agenda different?
 
 [03:10:23] Art Bell:  
-All right. Ed, you did say there were differences in these. You did call them humans from the future.
+All right. All right, Ed, you did say there were differences in these. You did call them humans from the future.
 
 [03:10:31] Ed Dames:  
 They are more durable than we are. Their bodies are more durable.

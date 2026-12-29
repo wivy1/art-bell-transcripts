@@ -201,10 +201,10 @@ Yes.
 And there's a great number of people that are saying that Nostradamus may have been off on the time, as you're probably aware, timelines
 
 [00:16:31] Art Bell:  
-Are the most difficult, right?
+Are the most difficult.
 
-[00:16:33] Caller 2 (Mike):  
-So, what they said is a lot of people were talking that perhaps this was indicating a nuclear attack on the new city, terror from the sky, and you know the man in the blue turban and all of that. But I really think that this is what Nostradamus could have been envisioning was a terror from the sky that was visited on us today in the new city. I'm pulling up actually a prophecy, not the one that that Major Ed Dames, the one that talked about terror from the sky, but there's one I'll read to you. It says, "In the city of gold, there will be a great thunder. Two brothers torn apart by chaos, while the fortress endures. The great leader will succumb. The third big war will begin when the city is burning." And there are a lot of people that are speculating that the two brothers torn apart by chaos.
+[00:16:32] Caller 2 (Mike):  
+Right. So, what they said is a lot of people were talking that perhaps this was indicating a nuclear attack on the new city, terror from the sky, and you know the man in the blue turban and all of that. But I really think that this is what Nostradamus could have been envisioning was a terror from the sky that was visited on us today in the new city. I'm pulling up actually a prophecy, not the one that that Major Ed Dames, the one that talked about terror from the sky, but there's one I'll read to you. It says, "In the city of gold, there will be a great thunder. Two brothers torn apart by chaos, while the fortress endures. The great leader will succumb. The third big war will begin when the city is burning." And there are a lot of people that are speculating that the two brothers torn apart by chaos.
 
 [00:17:39] Art Bell:  
 Yes, obviously the Twin Towers. Yes.
@@ -2295,10 +2295,10 @@ And maybe even sturdier doors, huh?
 Yeah, sturdier doors and possibly have security on board as well.
 
 [02:53:11] Art Bell:  
-Could a person kick a door like that in? I mean,
+Could a person kick a door like that in? I mean-
 
-[02:53:16] Caller 36 (Dave):  
-The way they are now, yeah, you can kick them in. And you know, even lavatory doors, you know, when it's occupied, there are ways to open them. Everybody knows these little tricks. And as I said, if someone needed to do something like this as a terrorist, they can learn it. And if they had all their funding from this guy Bin Laden, they could have been sent to technical school. They could have been taken to flight training courses, and all the while knowing what their end goal was, they learn what they have to learn to do their job. You know, sort of like a kamikaze pilot from World War II. They knew what their end was going to be, and they trained for it.
+[02:53:15] Caller 36 (Dave):  
+Yes. Yeah, the way they are now, yeah, you can kick them in. And you know, even lavatory doors, you know, when it's occupied, there are ways to open them. Everybody knows these little tricks. And as I said, if someone needed to do something like this as a terrorist, they can learn it. And if they had all their funding from this guy Bin Laden, they could have been sent to technical school. They could have been taken to flight training courses, and all the while knowing what their end goal was, they learn what they have to learn to do their job. You know, sort of like a kamikaze pilot from World War II. They knew what their end was going to be, and they trained for it.
 
 [02:53:57] Art Bell:  
 The aviation status there in Canada now is all grounded.

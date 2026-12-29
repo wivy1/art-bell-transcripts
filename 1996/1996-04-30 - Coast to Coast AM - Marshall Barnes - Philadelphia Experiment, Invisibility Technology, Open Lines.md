@@ -979,7 +979,13 @@ So, oh yeah, I mean, the whole camouflage and like you know fooling people about
 All right, I appreciate that. That's exactly right. I mean, I think you lay out a very good case that they had proprietary interest in taking this as far as they could take it, and if they didn't take it this far, then they were being neglectful, and something's wrong. So they had to have. So I agree with you. I'm sure they're lying about it.
 
 [01:11:25] Marshall Barnes:  
-Here's the other thing about Art. Guess what? Okay, the next phase in World War II was, you know, we're going to be fighting the Japanese in the Pacific, right? Now the Japanese didn't have radar. They only had was optical stuff. So if we could make our ships invisible, they couldn't hit us at all. They wouldn't even have. They wouldn't even have to worry about radar. I mean, that would have taken out the opportunity of kamikazes and the whole nine yards. Because all, in fact, I got that from Lieutenant Commander Range, who was a public affairs officer for the Navy, a guy who doesn't believe in the Philadelphia Experiment, but basically backed up everything I was thinking because he told me histories that made sense with what I figured what was going on.
+Here's the other thing about Art. Guess what? Okay, the next phase in World War II was, you know, we're going to be fighting the Japanese in the Pacific, right?
+
+[01:11:32] Art Bell:  
+Mm-hmm.
+
+[01:11:33] Marshall Barnes:  
+Now the Japanese didn't have radar. They only had was optical stuff. So if we could make our ships invisible, they couldn't hit us at all. They wouldn't even have. They wouldn't even have to worry about radar. I mean, that would have taken out the opportunity of kamikazes and the whole nine yards. Because all, in fact, I got that from Lieutenant Commander Range, who was a public affairs officer for the Navy, a guy who doesn't believe in the Philadelphia Experiment, but basically backed up everything I was thinking because he told me histories that made sense with what I figured what was going on.
 
 [01:12:05] Art Bell:  
 All right, Marshall, hold it right there. We'll be right back.

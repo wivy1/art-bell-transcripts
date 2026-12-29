@@ -65,7 +65,13 @@ Oh yes.
 Federal government.
 
 [00:22:54] Art Bell:  
-Yep, they have a number. Okay. They have a number now.
+Yep, they have a number.
+
+[00:22:55] Caller 2 (John):  
+Okay.
+
+[00:22:55] Art Bell:  
+They have a number now. That's right.
 
 [00:22:56] Caller 2 (John):  
 Did you ever get a hold of that tree guy? It sits up in the trees.
@@ -83,7 +89,7 @@ Me too.
 What would you do up there?
 
 [00:23:13] Art Bell:  
-Be very careful for spiders.
+Be very careful for starters.
 
 [00:23:15] Caller 2 (John):  
 I don't think I'd park underneath there.
@@ -545,13 +551,31 @@ But I mean, these are people you know, right?
 Yeah.
 
 [00:36:26] Art Bell:  
-So you're kind of missing my point here. No, if you were to hide your assets, your money,
+So you're kind of missing my point here. No, if you were to hide your assets, your money, and just-
 
 [00:36:31] Caller 8 (Jack):  
-My ad money,
+If I had money.
 
 [00:36:33] Art Bell:  
-Oh, your ad money, and disappear, yes, just totally establish a new identity, not to a place where you were born or something, but right, you know, to a totally alien place on Earth.
+If you had money.
+
+[00:36:33] Caller 8 (Jack):  
+Oh, okay.
+
+[00:36:34] Art Bell:  
+And disappear, yes.
+
+[00:36:36] Caller 8 (Jack):  
+Where would I go?
+
+[00:36:36] Art Bell:  
+Just totally establish a new identity, not to a place where you were born or something, but-
+
+[00:36:41] Caller 8 (Jack):  
+Right.
+
+[00:36:41] Art Bell:  
+You know, to a totally alien place on Earth.
 
 [00:36:44] Caller 8 (Jack):  
 Right in the middle of a Scientologist church, someplace. And then I just do my own experiments from inside.
@@ -1285,16 +1309,16 @@ Oh my!
 The wife wanted to find the husband's assets. The husband wanted to find the wife's boyfriend.
 
 [01:11:23] Art Bell:  
-Which side did you take? Out of
+Which side did you take, out of curiosity?
 
 [01:11:24] Edmund Pankau:  
 I don't know that I can answer that.
 
 [01:11:28] Art Bell:  
-I see. All right,
+I see. All right. That is-
 
 [01:11:29] Edmund Pankau:  
-That is. It's funny. In some cases, I say you know I don't want to deal with either one of you.
+But it's funny. In some cases, I say you know I don't want to deal with either one of you.
 
 [01:11:37] Art Bell:  
 You saying here that it's possible to learn to be a private investigator as you are, and reasonably expect to make about $100,000 a year. Is that correct?
@@ -1512,10 +1536,22 @@ Holy smokes! I had no idea they could do that. I thought a year, 18 months, mayb
 Well, the law can really be out of sync. Look at these cases where people that had no knowledge whatsoever that their tenant was doing drugs have lose their homes and properties and everything.
 
 [01:25:10] Art Bell:  
-Oh, the old zero tolerance thing. So, in other words, you're a landlord, and somebody you've got staying in one of your apartments gets popped, and they make
+Oh, the old zero tolerance thing.
+
+[01:25:12] Edmund Pankau:  
+Yeah.
+
+[01:25:12] Art Bell:  
+So, in other words, you're a landlord, and somebody you've got staying in one of your apartments gets popped.
+
+[01:25:17] Edmund Pankau:  
+Right.
+
+[01:25:17] Art Bell:  
+And they can, they-
 
 [01:25:18] Edmund Pankau:  
-Methamphetamine in the microwave, and you're guilty.
+They make methamphetamine in the microwave, and you're guilty.
 
 [01:25:21] Art Bell:  
 And you're guilty. Have they backed away from that, or are they still doing that?
@@ -1557,10 +1593,16 @@ Right. Now, just to first say, if a person, let's say, allowed themselves, or pu
 Right,
 
 [01:26:06] Caller 10 (Greg):  
-And they had a wife and a few children, that type of thing, would do? Do you have any information? I mean, would they be advised even by the federal government to go alone, because of them being afraid of being ID'd and having a lot of trouble for your family. In your opinion,
+And they had a wife and a few children, that type of thing-
+
+[01:26:10] Edmund Pankau:  
+Mm-hmm.
+
+[01:26:10] Caller 10 (Greg):  
+Would- do you have any information? I mean, would they be advised even by the federal government to go alone, because of them being afraid of being ID'd and having a lot of trouble for your family, in your opinion?
 
 [01:26:24] Edmund Pankau:  
-The government doesn't always tell you the whole truth. The government will tell you we'll take you and your family and relocate them. But I remember quite a few years back, all of a sudden, a bunch of government witnesses in the program were all being knocked off by the other side with a 22 caliber bullet to the head. And it's just because of this, because there was somebody on the other side that knew the program and tracked the people not through the witness, but through their spouse or children.
+Well, the government doesn't always tell you the whole truth. The government will tell you we'll take you and your family and relocate them. But I remember quite a few years back, all of a sudden, a bunch of government witnesses in the program were all being knocked off by the other side with a 22 caliber bullet to the head. And it's just because of this, because there was somebody on the other side that knew the program and tracked the people not through the witness, but through their spouse or children.
 
 [01:26:52] Caller 10 (Greg):  
 Interesting.
@@ -3921,7 +3963,19 @@ Salem, Oregon.
 Okay, all right.
 
 [03:05:20] Caller 33 (Dottie):  
-First-time caller. I listen to you a lot. I have a question about my sister has a problem with school loan that she got several years ago, and the creditors are after her. And they said that they she has to pay it back because it's a federal government school loan, I think. The government loan.
+First-time caller. I listen to you a lot. I have a question about my sister has a problem with school loan that she got several years ago.
+
+[03:05:31] Edmund Pankau:  
+Right.
+
+[03:05:31] Caller 33 (Dottie):  
+And the creditors are after her.
+
+[03:05:33] Edmund Pankau:  
+Mm-hmm.
+
+[03:05:33] Caller 33 (Dottie):  
+And they said that she has to pay it back because it's a federal government school loan, I think. The government loan.
 
 [03:05:44] Edmund Pankau:  
 Well, the thing is, the if it's a federal government loan, that really doesn't make any difference from any other kind of loan. It's a debt, and number one, you pay those things when and if you can. The first thing you do is pay for your groceries, for you and this and take care of your kids. They can't put you in jail for this. This is not you know 16th century England. And if worst comes to worst, you know they can always restructure that debt. You can file bankruptcy and do a restructure, wipe it out if you have no other choice. Whatever. The credit bureaus, particularly in these collection agencies, use the guise of the federal government to try to collect debts and saying, well, it's the government, and it's no that kind of debt is really no different than any other kind of debt. It's just like a credit card debt.
@@ -4017,16 +4071,28 @@ Hello.
 Yes.
 
 [03:09:28] Caller 35 (Mike):  
-Hello, Art. You. Hey, love your show.
+Hello, Art.
+
+[03:09:29] Art Bell:  
+You-
+
+[03:09:29] Caller 35 (Mike):  
+Hey, love your show.
 
 [03:09:30] Art Bell:  
-Thank you. Where are?
+Thank you. Where are-
 
 [03:09:30] Caller 35 (Mike):  
 Really make the left side of my brain work sometimes.
 
 [03:09:32] Art Bell:  
-That's good. All right. Where are you?
+That's good.
+
+[03:09:33] Caller 35 (Mike):  
+All right.
+
+[03:09:33] Art Bell:  
+Where are you?
 
 [03:09:34] Caller 35 (Mike):  
 I'm in Ohio.

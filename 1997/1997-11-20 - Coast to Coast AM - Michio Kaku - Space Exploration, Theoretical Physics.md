@@ -464,7 +464,7 @@ That's right. And I think of cream, for example, that's very thick, and you have
 Right.
 
 [00:47:48] Michio Kaku:  
-And then you see that the cream, you know, bends in a swirl. It swirls because it's thick, right? That space can be viewed as thick cream. Okay. And so when you have your power rotors that you bake a cake with, right? You make the dough and the batter with that.
+And then you see that the cream, you know, bends in a swirl. It swirls because it's thick, right? That's space. Space can be viewed as thick cream. Okay. And so when you have your power rotors that you bake a cake with, right? You make the dough and the batter with that.
 
 [00:48:06] Art Bell:  
 Sure.

@@ -1898,7 +1898,13 @@ No, but I think if they could break PGP, they'd never let the public know about 
 Well, thank you very much. I guess that's where I was going. That's exactly where I was going.
 
 [02:10:25] Kevin Mitnick:  
-Because when I was busted for hacking, I use PGP.
+Know why, Art? Because when I was busted for hacking,
+
+[02:10:27] Art Bell:  
+Yes, I do know why.
+
+[02:10:28] Kevin Mitnick:  
+I use PGP.
 
 [02:10:29] Art Bell:  
 Oh.

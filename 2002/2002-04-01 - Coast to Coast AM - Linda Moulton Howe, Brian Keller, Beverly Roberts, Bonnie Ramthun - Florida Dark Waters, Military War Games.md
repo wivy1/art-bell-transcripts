@@ -1870,8 +1870,14 @@ Well, confusion as a result, though, isn't a bad word either.
 [02:02:12] Bonnie Ramthun:  
 Yeah, I guess not.
 
-[02:02:14] Art Bell:  
-All right, dangerous dangerous word. All right, so Osama bin Laden. Have we? Do you believe that we have decapitated Al Qaeda, or do you think that there is significant threat? I mean, the government certainly seems to think there is continuing significant threat.
+[02:02:13] Art Bell:  
+It's just a dangerous word.
+
+[02:02:13] Bonnie Ramthun:  
+All right, I- Confusion. Okay.
+
+[02:02:17] Art Bell:  
+All right, so Osama bin Laden. Have we? Do you believe that we have decapitated Al Qaeda, or do you think that there is significant threat? I mean, the government certainly seems to think there is continuing significant threat.
 
 [02:02:37] Bonnie Ramthun:  
 I do too.

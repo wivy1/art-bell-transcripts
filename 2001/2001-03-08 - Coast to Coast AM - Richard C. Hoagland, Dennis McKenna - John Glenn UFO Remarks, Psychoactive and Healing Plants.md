@@ -2599,11 +2599,11 @@ Could you put it on sometime when you're going to be away?
 [03:29:35] Art Bell:  
 Well, I'll, you never know. I might be able to. I don't know. I don't know what the policy on repeats is. We're trying not to do a whole lot of that. Although there are a lot of old shows that certainly deserve replay. One that's getting a lot of votes lately is Father Malachi Martin. And one of these days we'll try. Maybe we'll get some replays in somehow or another from past years. I don't know exactly how we're going to do that. It's not easy, and there's a lot of editing required. But it's a worthy endeavor. Wildcard line, you're on the air. Hi. Hello.
 
-[03:30:11] Caller 22:  
-Yes, that's me.
+[03:30:10] Caller 22:  
+Mr. Bell?
 
 [03:30:11] Art Bell:  
-All right.
+Yes, that's me, all right.
 
 [03:30:13] Caller 22:  
 May I speak to you off the air when you get off, please?

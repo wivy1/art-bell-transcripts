@@ -776,7 +776,13 @@ Right. Yep.
 We really do face a rapidly changing world, don't we?
 
 [01:22:53] Jon Beckwith:  
-Yeah, that's the problem. I you know I think it's all well and good for me to talk about we're aware of the problems, we're trying to do something about them, but the pace of progress is incredibly fast, and to deal with them and to set up the laws or the privacy regulations that will control it is difficult. And for example, a lot of interesting research could be done with knowing the genomes of a large proportion of the population in terms of finding disease genes, et cetera. But at the same time, you have to worry about the privacy of that information. So, research there's a sort of tension going on between people concerned about privacy and researchers who would like to see the research move as fast as possible. And I hope that the you know the privacy side of it wins out. When I say the difficulties for researchers pursuing this research, it means much more care taken, computer encoded files, et cetera, that can't be broken into, and you know all kinds of expensive equipment and maybe tedious approaches to collecting this information researchers are not too happy with because they would like to move as fast as possible.
+Yeah, that's the problem. I you know I think it's all well and good for me to talk about we're aware of the problems, we're trying to do something about them, but the pace of progress is incredibly fast, and to deal with them and to set up the laws or the privacy regulations that will control it is difficult. And for example, a lot of interesting research could be done with knowing the genomes of a large proportion of the population in terms of finding disease genes, et cetera. But at the same time, you have to worry about the privacy of that information. So, research there's a sort of tension going on between people who are concerned about privacy and researchers who would like to see the research move as fast as possible.
+
+[01:23:35] Art Bell:  
+Mm-hmm.
+
+[01:23:36] Jon Beckwith:  
+And I hope that the you know the privacy side of it wins out. When I say the difficulties for researchers pursuing this research, it means much more care taken, computer encoded files, et cetera, that can't be broken into, and you know all kinds of expensive equipment and maybe tedious approaches to collecting this information researchers are not too happy with because they would like to move as fast as possible.
 
 [01:24:04] Art Bell:  
 Is it possible to for our military through people in science like yourself to research defenses against biological warfare without developing biological warfare?

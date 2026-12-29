@@ -1721,7 +1721,7 @@ He's too young to even think about it.
 I just haven't even thought about that yet.
 
 [01:45:07] Art Bell:  
-Think about it. I mean, really, would you like to have your ashes scattered to the wind?
+Think about it. I mean, really, would you like to have your ashes scattered to the wind, or would you-
 
 [01:45:12] Brendan Cook:  
 No, probably not.

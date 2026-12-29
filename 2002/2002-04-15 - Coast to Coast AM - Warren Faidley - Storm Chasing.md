@@ -308,7 +308,7 @@ And laid it over in the neighbor's yard, but in the process of doing so, it took
 Oh my God!
 
 [00:33:47] Caller 5:  
-So I'm
+So I'm without power.
 
 [00:33:48] Art Bell:  
 So it must have made it pretty high in the sky.

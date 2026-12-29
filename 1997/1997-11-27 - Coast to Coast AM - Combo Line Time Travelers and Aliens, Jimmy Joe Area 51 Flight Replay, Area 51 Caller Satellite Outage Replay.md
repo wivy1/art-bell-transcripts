@@ -693,11 +693,23 @@ You take care.
 [00:35:51] Caller 6 (Wayne):  
 Thanks, Art.
 
-[00:35:57] Art Bell:  
+[00:37:25] Art Bell:  
 East of the Rockies, you're on the air. Hi.
 
 [00:37:27] Caller 7 (Mark):  
-Hey, very good. I'm glad I got through. I have a couple of items I'd like to present for your consideration. This is Mark. I'm calling from the western shore of Chesapeake Bay, in the state of Maryland, in the Great Swamp.
+Hey, very good. I'm glad I got through. I have a couple of items I'd like to present for your consideration. This is Mark.
+
+[00:37:32] Art Bell:  
+All right.
+
+[00:37:33] Caller 7 (Mark):  
+I'm calling from the western shore of Chesapeake Bay,
+
+[00:37:35] Art Bell:  
+All right.
+
+[00:37:36] Caller 7 (Mark):  
+In the state of Maryland, in the Great Swamp.
 
 [00:37:37] Art Bell:  
 Yes, sir.
@@ -1444,10 +1456,10 @@ Okay, but if the guys out of Area 51 are listening to the Art Bell show and they
 All right, look, that you're exactly right. We do know HAARP is being geared up. Number one. Point number two. I'm trying to point out to my audience. Here we are spending what about $250 million on a satellite that's not going to last very long. It's going to look at the clouds, try to figure out the weather, improve weather forecasting. And the Russians claim they've got a satellite that can create cyclones.
 
 [01:17:23] Caller 14:  
-My other argument against the remote viewing thing is, if our government could tell the future, if they had to lay outside naked on the White House lawn with people squirting them with Jell-O, they would do it. They wouldn't be embarrassed by this project and dump it. And I just don't. I don't buy that. I don't. Well, that's right.
+My other argument against the remote viewing thing is, if our government could tell the future, if they had to lay outside naked on the White House lawn with people squirting them with Jell-O, they would do it. They wouldn't be embarrassed by this project and dump it. And I just don't. I don't buy that. I don't buy-
 
 [01:17:41] Art Bell:  
-Why do you think our government would spend millions of dollars and years of research into remote viewing?
+Well, that's fine. Why do you think our government would spend millions of dollars and years of research into remote viewing?
 
 [01:17:49] Caller 14:  
 They did it to see because our government, once they start a project, they never want to kill it. For one, we still have rural electrical subsidies in this country. They never want to kill a project for one, but then eventually, when there's absolutely no redeeming quality, and nobody's cousin who's a congressman works on the project, then it'll get killed.
@@ -2221,10 +2233,22 @@ Right. Well. Didn't like him. So, anyways.
 You got to come to the point here.
 
 [01:44:16] Caller 19 (Rebecca):  
-The point is that remote viewing is for war. That's why he doesn't like Ed Dames. Remote. The only reason the government wants is interested in remote viewing. Well, of course, because of the war.
+The point is that remote viewing is for war. That's why he doesn't like Ed Dames. Remote. The only reason the government wants- is interested in remote viewing
+
+[01:44:29] Art Bell:  
+Well, of course-
+
+[01:44:30] Caller 19 (Rebecca):  
+Is because of war. And by-
 
 [01:44:30] Art Bell:  
-Okay, that's not. That's a no-brainer. Everybody knows that. Everybody knows that the government would use it as a weapon of intelligence, as you know, who knows what. That's a no-brainer. Sure, they would. I don't know about a weapon of war, but certainly one of intelligence. Sure, that would be their primary interest. In fact, they'd probably be annoyed at anything else. Now, here, no doubt, is a strange call. Wait a minute. I've got a little echo on there. Let me try and take care of that. Are you there? Hello. Hello there.
+Okay, that's not- That's a no-brainer. Everybody knows that. Everybody knows that the government would use it as a weapon of intelligence, as you know, who knows what. That's a no-brainer. Sure, they would. I don't know about a weapon of war, but certainly one of intelligence. Sure, that would be their primary interest. In fact, they'd probably be annoyed at anything else. Now, here, no doubt, is a strange call. Wait a minute. I've got a little echo on there. Let me try and take care of that. Are you there?
+
+[01:45:05] Caller 20:  
+Hello.
+
+[01:45:05] Art Bell:  
+Hello there.
 
 [01:45:06] Caller 20:  
 Yeah.
@@ -2604,8 +2628,14 @@ But they're not doing. They're not doing anything.
 [01:55:57] Caller 21 (recording, aired 1997-09-11):  
 They are not. They want the major population centers wiped out, so that the few that are left will be more easily controllable.
 
-[01:56:13] Art Bell:  
-Discharge. I started getting really strange, very strange word. Discharge appeared, and I don't know. It sounded like I said that, but I don't recall ever saying any such thing. And from that moment, we went off the air and stayed off the air for quite some number of minutes. Actually, it was very interesting. The president of my network happened to be at home listening at the time, and he said, "You know," he said, "Man, what a call!" He said, "He said I understood exactly why there was dead silence. Of course, the call was cut." And he thought. He said to me, "Art, okay, that's great drama." and then the silence went on because we were off the air. Then he was saying to himself, "Art, that's alarms are going off everywhere. Automation systems are going down. Come on, Art, enough already." And as it turned out, we went off the air, and we stayed off the air for quite some minutes, and then we contact. We finally, we had no idea what had occurred. I thought my whole transmitter blew up. The uplink transmitter, satellites very reliable, never blows up. Every light in there said there was no satellite. It was not connected to a satellite. You know, we have, bit error lights and all kinds of things on the uplink here, and all of them were saying that it was talking to nothing. It's like the satellite wasn't even in the air anymore. Well, we ended up talking to GE Americom, and GE Americom, to this very date, to this day, is unable to explain what occurred, but it occurred during that phone call. If you can believe that, that's a truth. And fully one quarter of the satellite went down, which constitutes about fifty satellite channels. I have since heard of all kinds of networks that went down along with me. We established, after a few minutes, a backup system via landline, and of course got back on the air with the network. But you tell me, what are the odds of going off the air during a call of that nature? What are the odds? It's got to be millions and millions to one. So, did somebody have the technology to do that to us? Did somebody have the technology to stop somebody who was about to say something of some import? I didn't even know for a full oh I don't know 60 seconds. You know my hotline began to ring. The network said, "Hey, we're off the air," and to this day, GE Americom cannot adequately explain what occurred. They said the satellite lost Earth lock. That's what they told us. Earth lock. Only a quarter of the satellite. You would think if a satellite would lose its position with respect to Earth, that the everything two channels on the satellite would have gone down, but no, only 50 went down. So to this day, we've never really found out what happened. But you just heard the guy was on a few minutes ago. Does the technology exist to do that kind of thing to take you off like that? Oh yes, you bet it does. So, anyway, there you have it-a repeat of what occurred not long ago. Take it with a grain of salt, believe it or not. But I'll tell you this: it definitely happened. We're going to break here at the top of the hour. We'll be right back. There is more. This is Coast to Coast AM.
+[01:56:13] Art Bell (recording, aired 1997-09-11):  
+Discharge.
+
+[01:56:23] Caller 21 (recording, aired 1997-09-11):  
+I started getting-
+
+[01:56:25] Art Bell:  
+Really strange, very strange word, "discharge," appeared, and I don't know. It sounded like I said that, but I don't recall ever saying any such thing. And from that moment, we went off the air and stayed off the air for quite some number of minutes. Actually, it was very interesting. The president of my network happened to be at home listening at the time, and he said, "You know," he said, "Man, what a call!" He said, "He said I understood exactly why there was dead silence. Of course, the call was cut." And he thought. He said to me, "Art, okay, that's great drama." and then the silence went on because we were off the air. Then he was saying to himself, "Art, that's alarms are going off everywhere. Automation systems are going down. Come on, Art, enough already." And as it turned out, we went off the air, and we stayed off the air for quite some minutes, and then we contact. We finally, we had no idea what had occurred. I thought my whole transmitter blew up. The uplink transmitter, satellites very reliable, never blows up. Every light in there said there was no satellite. It was not connected to a satellite. You know, we have, bit error lights and all kinds of things on the uplink here, and all of them were saying that it was talking to nothing. It's like the satellite wasn't even in the air anymore. Well, we ended up talking to GE Americom, and GE Americom, to this very date, to this day, is unable to explain what occurred, but it occurred during that phone call. If you can believe that, that's a truth. And fully one quarter of the satellite went down, which constitutes about fifty satellite channels. I have since heard of all kinds of networks that went down along with me. We established, after a few minutes, a backup system via landline, and of course got back on the air with the network. But you tell me, what are the odds of going off the air during a call of that nature? What are the odds? It's got to be millions and millions to one. So, did somebody have the technology to do that to us? Did somebody have the technology to stop somebody who was about to say something of some import? I didn't even know for a full oh I don't know 60 seconds. You know my hotline began to ring. The network said, "Hey, we're off the air," and to this day, GE Americom cannot adequately explain what occurred. They said the satellite lost Earth lock. That's what they told us. Earth lock. Only a quarter of the satellite. You would think if a satellite would lose its position with respect to Earth, that the everything two channels on the satellite would have gone down, but no, only 50 went down. So to this day, we've never really found out what happened. But you just heard the guy was on a few minutes ago. Does the technology exist to do that kind of thing to take you off like that? Oh yes, you bet it does. So, anyway, there you have it-a repeat of what occurred not long ago. Take it with a grain of salt, believe it or not. But I'll tell you this: it definitely happened. We're going to break here at the top of the hour. We'll be right back. There is more. This is Coast to Coast AM.
 
 [02:00:55] Ross Mitchell (recording):  
 To talk with Art Bell on Coast to Coast AM from outside the U.S., first dial your access numbers to the U.S.A. Then dial 1-800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
@@ -2860,10 +2890,28 @@ I can see that happening quite a bit. Although they, there are means to distingu
 Yeah, they're finally getting us on maps, I think, but I've been scared to death that I'm going to have a HARM missile coming down my throat.
 
 [02:11:19] Caller 23:  
-Well, one one thing I wanted to tell you that that I thought you might be interested in when you were cutting your satellite link was lost. Now I don't know if this happened, but I can tell you though it's quite easy to disrupt a satellite. You simply flood it with a higher powered signal on the same frequency range that you're using. Okay, very easy to do. Yep, that would work. Transmitters are, in fact, it could be the government. It could be anybody. That would work. However, anybody with a higher gain antenna than you have would be able to do it.
+Well, one one thing I wanted to tell you that that I thought you might be interested in when you were cutting your satellite link was lost. Now I don't know if this happened, but I can tell you though it's quite easy to disrupt a satellite. You simply flood it with a higher powered signal on the same frequency range that you're using.
 
-[02:11:45] Art Bell:  
-Yeah, I know, but we're talking about fifty separate channels.
+[02:11:37] Art Bell:  
+Okay.
+
+[02:11:37] Caller 23:  
+Very easy to do.
+
+[02:11:38] Art Bell:  
+Yep, that would work.
+
+[02:11:38] Caller 23:  
+And the transmitters are, in fact, it could be the government. It could be anybody.
+
+[02:11:42] Art Bell:  
+That would work. However-
+
+[02:11:43] Caller 23:  
+Anybody with a higher gain antenna than you have would be able to do it.
+
+[02:11:44] Art Bell:  
+Yeah. Fine. Yeah, I know, but we're talking about fifty separate channels.
 
 [02:11:50] Caller 23:  
 Well, I agree. I'm telling you, it sounds very suspicious. It sounds as a communications expert, I find it incredibly suspicious that that would happen unless the satellite only rotated a few degrees, and well, one side of the array were on the other side. I'm not familiar with that satellite because it's not it's nothing I've ever worked on, worked with. But some of the satellites have antennas on the sides, and if they were, do you follow me? If it rotated a degree or two, and you might lose half of the satellite, but most of the modern satellites don't work that way.
@@ -3180,8 +3228,8 @@ The area? When you say the area, you mean Area 51?
 [02:22:15] Caller 21:  
 Well it doesn't exist so if I say it exists I get in trouble.
 
-[02:22:20] Art Bell:  
-It does exist. I'm telling you. Well I know it exists. I can go down here. Listen, I can just drive down the street and I can see the buses and on the side of it says Area 51, and they pick up employees right down here at the VFW up street.
+[02:22:19] Art Bell:  
+The hell it doesn't. It does ex- I'm telling you ex- Well, I know it exists. I can go down here. Listen, I can just drive down the street and I can see the buses and on the side of it says Area 51, and they pick up employees right down here at the VFW up street.
 
 [02:22:35] Caller 21:  
 I basically I got pretty upset by a lot of things, and I guess you call it that. I had a bit of a breakdown, and
@@ -4408,13 +4456,13 @@ Coast to Coast AM with Art Bell. International callers may reach Art in the King
 All right, this is weird. Those of you who know about email, maybe you can explain this one to me. This comes from you know in the from line. I've got some email here. It says from unknown sender at unknown domain to Art Bell at aol dot com. That's my email address. How do you get an address like unknown sender at unknown domain? And all it says is men in black do exist. You must be careful; they are watching you. That's it. How do you get a domain like that? Unknown sender at unknown domain. Weird. First-time caller line. Actually, my combo line. You're on the air.
 
 [02:59:36] Caller 35:  
-Part me.
+Art, me?
 
 [02:59:37] Art Bell:  
 Yep.
 
 [02:59:38] Caller 35:  
-Well, happy Thanksgiving. All right.
+Well, happy Thanksgiving, Art.
 
 [02:59:39] Art Bell:  
 Well, thank you. It was yesterday. Now.

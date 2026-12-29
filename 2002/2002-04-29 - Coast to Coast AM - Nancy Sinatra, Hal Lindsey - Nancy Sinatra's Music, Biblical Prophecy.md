@@ -662,7 +662,13 @@ Yeah, yeah. I have to do the old because they would throw rocks at me if I didn'
 Of course.
 
 [00:49:14] Nancy Sinatra:  
-And then in New York, we're doing four shows at the Bottom Line on May 31st and June 1st, and I have something funny to tell you about that. I just got an invitation in the mail today from Liza. Her big show in New York is guess what date? May 31st!
+And then in New York, we're doing four shows at the Bottom Line on May 31st and June 1st, and I have something funny to tell you about that. I just got an invitation in the mail today from Liza. Her big show in New York is guess what date?
+
+[00:49:30] Art Bell:  
+Uh, you're going-
+
+[00:49:31] Nancy Sinatra:  
+May 31st!
 
 [00:49:32] Art Bell:  
 Is it really?

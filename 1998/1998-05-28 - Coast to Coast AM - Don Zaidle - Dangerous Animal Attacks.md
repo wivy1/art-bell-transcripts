@@ -38,10 +38,10 @@ Well, I know, for example, I have house cats and one pretty wild one at that. Bu
 Yes, and so all the all animals are astute observers of body language, and there are certain postures, certain gestures, and so on and so forth that have very definite meanings to animals. Depending on whether that animal is a prey animal or whether that animal is a predator, there are certain postures and body language that imply predatory intent, and so therefore a prey animal is going to be frightened by it. There are other body languages that make you look like prey, and they're going to make you attractive to a predator.
 
 [00:06:33] Art Bell:  
-Really, in other words, you could be eaten. While we think we are at the top of the food chain, it doesn't always actually work out that way in practice. Just because
+Really, in other words, you could be eaten. While we think we are at the top of the food chain, it doesn't always actually work out that way in practical-
 
 [00:06:42] Don Zaidle:  
-We're at the top of the food chain does not exempt us from active participation in the lower links.
+Just because we're at the top of the food chain does not exempt us from active participation in the lower links.
 
 [00:06:49] Art Bell:  
 Listen, it says here there's been an explosive increase in animal attacks and resultant human deaths.

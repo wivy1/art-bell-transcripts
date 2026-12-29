@@ -707,10 +707,10 @@ But they've always had somebody right away to blame it on. Besides Bill.
 Anything short of child molestation, and I am becoming convinced that the Clintons are going to remain right where they are. You got a good argument. You got any good argument against that?
 
 [00:54:45] Caller 10:  
-Well, just the simple fact that they've always come up with a name at least before, and this time they don't have a name. Nobody's going to say it because the only people that really know are going to have to say Bill. They can't say anybody else, or they would have already. And they're probably being pressured. It's an interesting
+Well, just the simple fact that they've always come up with a name at least before, and this time they don't have a name. Nobody's going to say it because the only people that really know are going to have to say Bill. They can't say anybody else, or they would have already. And they're probably being pressured to say somebody, but-
 
 [00:55:05] Art Bell:  
-Point. Well, somebody sent me a fax and said Livingstone himself couldn't remember who hired him.
+It's an interesting point. Well, somebody sent me a fax and said Livingstone himself couldn't remember who hired him.
 
 [00:55:10] Caller 10:  
 Oh, you got to be kidding me!

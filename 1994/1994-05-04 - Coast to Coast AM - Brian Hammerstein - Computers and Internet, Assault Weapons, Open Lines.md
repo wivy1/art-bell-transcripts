@@ -2462,7 +2462,13 @@ Me too.
 The other thing I wanted to
 
 [02:08:44] Art Bell:  
-Skin skin. I tell you, I skinned up my knees and my elbow. Oh my goodness! It was awful.
+Skinned- I tell you, I skinned up my knees and my elbow.
+
+[02:08:48] Caller 31 (The Hawk):  
+Oh, I can imagine.
+
+[02:08:49] Art Bell:  
+It was awful.
 
 [02:08:50] Caller 31 (The Hawk):  
 Yeah. The other couple a couple other things I wanted to comment on. What was it? Thing that's supposed to happen in September in Washington DC.

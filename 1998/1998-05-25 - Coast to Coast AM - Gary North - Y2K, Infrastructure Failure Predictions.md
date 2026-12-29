@@ -881,7 +881,13 @@ If the electricity is down, they're down because they all use electrical pumps.
 No gas.
 
 [01:22:47] Gary North:  
-Not if the power is down. Second question is, if the power isn't down, now you get back to that wonderful scene in The Trigger Effect at the gas station. If you can't get your credit card cleared, then it has to be cash, and that will be a real debate and problematical situation. Let's give an obvious example, Art. If you were hiring a guy to take your $250,000 tank truck out, and you knew that guy was going to pick up the cash at those gas stations, which you and I had paid the gas station attendant to pump the gas. How would you know your money or your truck would ever come back? Our whole security system is based on electronic payment. If electronic payments go down, then you've got your problem of how do you actually collect from your trucker whatever he was paid in cash and get your truck back? My opinion is there will be a drastic decrease of the amount of gasoline and the amount of trucking on the road.
+Not if the power is down. Second question is, if the power isn't down, now you get back to that wonderful scene in The Trigger Effect at the gas station. If you can't get your credit card cleared, then it has to be cash, and that will be a real debate and problematical situation. Let's give an obvious example, Art. If you were hiring a guy to take your $250,000 tank truck out-
+
+[01:23:14] Art Bell:  
+Right.
+
+[01:23:15] Gary North:  
+And you knew that guy was going to pick up the cash at those gas stations, which you and I had paid the gas station attendant to pump the gas. How would you know your money or your truck would ever come back? Our whole security system is based on electronic payment. If electronic payments go down, then you've got your problem of how do you actually collect from your trucker whatever he was paid in cash and get your truck back? My opinion is there will be a drastic decrease of the amount of gasoline and the amount of trucking on the road.
 
 [01:23:53] Art Bell:  
 All right. One more. Here's from a senior citizen who says, "Look, I depend on Medicare, citizens depend on nursing homes. Everybody needs to be able to get their medication. What's going to happen?"
@@ -1307,7 +1313,7 @@ Well, I mean, but physically.
 Oh, okay. Well, not too far from you, over in El Paso.
 
 [01:44:57] Art Bell:  
-El Paso, Texas.
+El Paso, Texas. All right.
 
 [01:45:00] Caller 6:  
 Yeah, I'm a dinosaur. I'm one of the programming dinosaurs Gary's talking about. Speaks COBOL, Assembler, Fortran, and all those dead languages. And believe me, he's understating the degree of the problem and what has happened over the last, in my case, 26 years. Some of us had the good sense to see what was coming, but in every case, we would get overruled, gone behind our backs, have the code ripped out, have the space ripped out, and it's just. I don't even know what the word I'm looking for is. Malicious negligence.

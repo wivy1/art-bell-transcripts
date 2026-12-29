@@ -815,10 +815,22 @@ Because that actually happens to be true. Most Muslims, I would my guess is that
 Yes.
 
 [01:18:32] Craig Winn:  
-Do not know their prophet. Do not know their scriptures. And so what we will talk about in terms of what do these scriptures actually say about this man and this God?
+Do not know their prophet. Do not know their scriptures. And so what we will talk about in terms of what do these scriptures actually say about
+
+[01:18:40] Art Bell:  
+Huh.
+
+[01:18:40] Craig Winn:  
+This man and this God?
 
 [01:18:42] Art Bell:  
-So you're really saying that if they properly understood the scriptures, they'd be plowing airplanes into buildings.
+So you're-
+
+[01:18:42] Craig Winn:  
+They do not know.
+
+[01:18:43] Art Bell:  
+You're really saying that if they properly understood the scriptures, they'd be plowing airplanes into buildings.
 
 [01:18:50] Craig Winn:  
 Well,

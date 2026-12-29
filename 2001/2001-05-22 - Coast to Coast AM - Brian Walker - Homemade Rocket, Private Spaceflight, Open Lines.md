@@ -920,10 +920,16 @@ But when I saw him jumping the Grand Canyon, it's not like he was ever going to 
 Yeah, you know, I've honestly admit I did not see that happen. But it's from what I understand, it was more. See, there again, too. This was done more as a stunt. It was the purpose behind it was a stunt. And I know a lot of times people want to compare me to stunt people and stuff. But
 
 [01:11:24] Art Bell:  
-Yeah, but he probably wanted to live through this.
+Yeah, but he probably wanted to live through this as much as you.
 
 [01:11:26] Brian Walker:  
-Well, I'm sure wanted to live through. Well, I'm sure he did. And just like with me, I have no desire to die early. I'm trying to do this because you realize there are-
+Well, I'm sure wanted to live through. Oh, I'm sure he did.
+
+[01:11:28] Art Bell:  
+Yeah.
+
+[01:11:28] Brian Walker:  
+And just like with me, I have no desire to die early. I'm trying to do this because you realize there are-
 
 [01:11:37] Art Bell:  
 There are some who question that.
@@ -1004,10 +1010,10 @@ Now, you've got a photograph. The first photo. I'm glad we got it up. We finally
 I had to go out and set my camera on a engine hoist to get that picture.
 
 [01:14:02] Art Bell:  
-Kidding.
+No kidding. So that-
 
-[01:14:03] Brian Walker:  
-So I was done rather half rather quickly. So
+[01:14:04] Brian Walker:  
+Well, it was done rather quickly, so-
 
 [01:14:05] Art Bell:  
 Hastily, yes,
@@ -2021,10 +2027,10 @@ And then right below it, you can see it with the carbon fiber and Kevlar wrapped
 Right.
 
 [02:04:20] Brian Walker:  
-Background-that's the man. That's the sewer pipe I used as a mandrel.
+And in the background, that's the man- That's the sewer pipe I used as a mandrel.
 
 [02:04:23] Art Bell:  
-How much additional strength is added by wrapping it? That
+How much additional strength is added by wrapping it that way?
 
 [02:04:26] Brian Walker:  
 Oh, lot. I mean, depending on what denier and what density of the material.
@@ -2957,7 +2963,19 @@ Well, you know what? I can sit here and say, in a perfect world, I would tell th
 No,
 
 [02:45:15] Brian Walker:  
-No, but no, I really can't. You know what? I can only if you're there, I'm going to give you an interview and all right, and that's all I can say. But who knows? I, you know, this is really kind of funny. I took off last year for Russia in early June, and went to this Star City to do this cosmonaut training. And when I left, I had never had a radio interview. I'd never had any publicity yet. I just hadn't been anywhere yet. And while I was gone, the story came out in the local, the Oregonian newspaper, ran a cover story on Father's Day. And when I returned from Russia, my answering machine had gone offline. My call right shown 100 calls in one day.
+No, but no, I really can't. You know what? I can only- If you're there, I'm going to give you an interview, and-
+
+[02:45:21] Art Bell:  
+All right.
+
+[02:45:22] Brian Walker:  
+And that's all I can say. But who knows? I, you know, this is really kind of funny. I took off last year for Russia in early June, and went to this Star City to do this cosmonaut training. And when I left, I had never had a radio interview. I'd never had any publicity yet. I just hadn't been anywhere yet. And while I was gone, the story came out in the local, the Oregonian newspaper, ran a cover story on Father's Day. And when I returned from Russia, my answering machine had gone offline. My caller ID
+
+[02:45:55] Art Bell:  
+Oh, I know. Sure.
+
+[02:45:56] Brian Walker:  
+shown 100 calls in one day.
 
 [02:45:57] Art Bell:  
 Sure.
@@ -3023,13 +3041,13 @@ Yes, I'm here.
 Okay, good.
 
 [02:49:02] Caller 14:  
-Hi, hi, Brian.
+Hi, Art. Hi, Brian.
 
 [02:49:04] Brian Walker:  
 Hi.
 
-[02:49:09] Caller 14:  
-United States and other places around the world have specific launch locations, like in outer space, right? And the United States has, you know, missile silos and stuff that are like unspecified. So, how do you know with the altitudes that you're reaching that it might not set off a early detection warning system in some other country that?
+[02:49:07] Caller 14:  
+As you know, the United States and other places around the world have specific launch locations, like in outer space, right? And the United States has, you know, missile silos and stuff that are like unspecified. So, how do you know with the altitudes that you're reaching that it might not set off a early detection warning system in some other country that?
 
 [02:49:34] Art Bell:  
 Oh, that you might start World War III is what he's asking.
@@ -3641,10 +3659,16 @@ Naive in what way?
 Well, why don't they want us to go into space? Duh, because they own space in their minds, and they have the plans to completely control everything, and of course they don't want us to be able to go into space, but I pray that this is the beginning of it, and I'm so, you know.
 
 [03:19:58] Brian Walker:  
-Well, I
+Well, I agree that-
 
 [03:19:59] Caller 20 (Isometria):  
-I'm so happy that. I agree too. It's happening, and that Brian exists, and we're on the edge of an era of a time. I mean, look at Timothy Leary; he would be ecstatic about this, didn't he?
+So, so happy that-
+
+[03:20:01] Art Bell:  
+I agree too.
+
+[03:20:02] Caller 20 (Isometria):  
+this is happening, and that Brian exists, and we're on the edge of an era of a time. I mean, look at Timothy Leary; he would be ecstatic about this, didn't he?
 
 [03:20:12] Art Bell:  
 He would. He would be ecstatic,
@@ -3662,13 +3686,34 @@ He was launched, but finally,
 And the Moody Blues do the song about him.
 
 [03:20:21] Caller 20 (Isometria):  
-Well, of course, indeed. We got the triangle thing going here. I know, in fact I have a connection maybe with the Moody Blues. There's some people here in town that are real close to Justin Hayward. We're trying to get this going. I mean, I have a little bit to play my wife. Yeah, yeah, yeah,
+Well, of course, indeed.
 
-[03:20:35] Brian Walker:  
-Yeah.
+[03:20:22] Brian Walker:  
+We got the triangle thing going here.
+
+[03:20:24] Caller 20 (Isometria):  
+I know. In fact, I have a connection maybe with the Moody Blues. There's some people here in town that are real close to Justin Hayward. Well-
+
+[03:20:31] Art Bell:  
+I meant-
+
+[03:20:31] Caller 20 (Isometria):  
+I'm trying to get this going. I mean, I have a little bit of-
+
+[03:20:33] Brian Walker:  
+Oh yeah, tell 'em to come play at my launch! Yeah, yeah, yeah, yeah.
+
+[03:20:35] Caller 20 (Isometria):  
+What?
 
 [03:20:35] Art Bell:  
-I have connections. I have connections to the Moody Blues.
+I have connections.
+
+[03:20:36] Caller 20 (Isometria):  
+What'd you say?
+
+[03:20:37] Art Bell:  
+I have connections to the Moody Blues.
 
 [03:20:38] Caller 20 (Isometria):  
 We all do.

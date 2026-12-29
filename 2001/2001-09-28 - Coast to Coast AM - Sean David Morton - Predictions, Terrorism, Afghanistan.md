@@ -1113,7 +1113,7 @@ That's right.
 then it's two explosions. So this one was very open in a lot of different ways, which you know points to me that you know there's a lot of people saying oh maybe the government was behind this. You know I don't think so. I don't think that they would blow up a financial center. I mean, they would probably hit something symbolic that didn't really strike at the heart of the you know the world global banking system.
 
 [01:42:06] Art Bell:  
-No, I don't buy into that.
+No, I don't buy into that at all.
 
 [01:42:08] Sean David Morton:  
 The one thing that I think is interesting, and this is the one series of things that don't make a lot of sense, and I think might come out, is I watched Peter Jennings and then Dan Rather report, and this is and then they interviewed some of the people who were actually in contact with the many heroic people who overpowered the hijackers on Flight 93. But there were numerous reports that were only reported about once and were never repeated that the wing had actually caught fire, and the way the plane went down was that one of the wings seemed to have been sheared off at the tip, and instead of the plane actually coming down on its belly and leaving a large field of debris, the plane actually began to spiral downwards in like a 360-degree nosedive, exactly the way it would happen if one of the wings had actually been damaged or had been blown off.

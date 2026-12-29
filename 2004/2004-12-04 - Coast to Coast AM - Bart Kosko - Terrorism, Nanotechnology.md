@@ -1194,7 +1194,7 @@ Brief moment tighten up. There's something called shear thickening fluid.
 Wait a minute. So you're telling me the shirt or the whatever it is I'm wearing would react as the bullet made its impact.
 
 [01:41:18] Bart Kosko:  
-Right, I think about that. It's traveling,
+Right. Now think about that. It's traveling,
 
 [01:41:20] Art Bell:  
 Holy smokes!

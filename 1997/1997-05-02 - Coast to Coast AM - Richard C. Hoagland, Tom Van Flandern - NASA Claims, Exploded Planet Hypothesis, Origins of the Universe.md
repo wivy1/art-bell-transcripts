@@ -349,7 +349,10 @@ And that's what NASA is supposed to be about. That's what most most Americans th
 [00:35:25] Art Bell:  
 All right. I have a question. Tom, it's for you.
 
-[00:35:29] Art Bell:  
+[00:35:29] Tom Van Flandern:  
+Mm-hmm.
+
+[00:35:30] Art Bell:  
 If this planet blew up 3.2 million years ago, is that what you said?
 
 [00:35:36] Tom Van Flandern:  
@@ -472,10 +475,13 @@ No, no. Don and Ray last night misrepresented what's been going on. There has be
 Yes.
 
 [00:46:21] Richard C. Hoagland:  
-As opposed to cameras designed by Mike Malin, and that when they were designed by NASA, it was one set of rules, and now that they're designed by individual investigators and built by grad students, there's no way of saying slave labor. You know that the rules have changed. In fact, from the beginning, and I know about this because I was asked by Goddard to do a history of the Orbiting Astronomical Observatory program from beginning to end, back in the early to mid '60s when it was the honest agency that we keep talking about. And even then, from the contracts I saw and from the other examples that I had to go and compare the OAO experience against, what NASA would do is it would basically put out what's called an RFP, a request for proposal, and then scientists around the country at various universities or various laboratories, government labs or NASA center would write up their best
+As opposed to cameras designed by Mike Malin, and that when they were designed by NASA, it was one set of rules, and now that they're designed by individual investigators and built by grad students, there's no way of saying slave labor. You know that the rules have changed. In fact, from the beginning, and I know about this because I was asked by Goddard to do a history of the Orbiting Astronomical Observatory program from beginning to end, back in the early to mid '60s when it was the honest agency that we keep talking about. And even then, from the contracts I saw and from the other examples that I had to go and compare the OAO experience against, what NASA would do is it would basically put out what's called an RFP, a request for proposal, and then scientists around the country at various universities or various laboratories, government labs or NASA center
+
+[00:47:17] Art Bell:  
+Would write up their best shot.
 
 [00:47:18] Richard C. Hoagland:  
-Shot. Would basically give it their best shot and say, I got this neat idea. I want to measure so and so. 
+Would basically give it their best shot and say, I got this neat idea. I want to measure so and so. 
 
 [00:47:22] Art Bell:  
 Right.
@@ -1525,13 +1531,13 @@ But that's a political problem. In fact, I'm just keeping on, keeping on. I'm go
 But that's the convergence which is coming down the pike. Tom's data and Tom's interests are converging with my data and my interests, and that's what real science is supposed to be about?
 
 [01:57:01] Art Bell:  
-In some areas.
+In some areas. Now, let's see if they converge with respect to Cydonia. Last night, my guests from NASA, I asked them about Cydonia, the face on Mars, and of course, in the beginning, as we all know, NASA said no, no, no, no, tricks of light and shadow. We're sending a new mission to Mars.
 
-[01:57:02] Art Bell:  
-Now, let's see if they converge with respect to Cydonia. Last night, my guests from NASA, I asked them about Cydonia, the face on Mars, and of course, in the beginning, as we all know, NASA said no, no, no, no, tricks of light and shadow. We're sending a new mission to Mars.
+[01:57:20] Richard C. Hoagland:  
+Two new missions.
 
-[01:57:20] Art Bell:  
-Two new mission. Two new missions. Excuse me. We have an opportunity now. I hope to finally resolve the question of the face on Mars and the artifacts in that area of Cydonia. However, they seemed rather unsure last night of whether or not we would resolve it, whether or not we would get images of the Cydonia region.
+[01:57:21] Art Bell:  
+Two new missions. Excuse me. We have an opportunity now. I hope to finally resolve the question of the face on Mars and the artifacts in that area of Cydonia. However, they seemed rather unsure last night of whether or not we would resolve it, whether or not we would get images of the Cydonia region.
 
 [01:57:44] Tom Van Flandern:  
 Well, wouldn't bet the farm on it either. It's pretty much of a long shot. That is, the Mars Global Surveyor will map the whole surface at a medium to low resolution, no better than the resolution of the pictures we already have. But the high-resolution camera is estimated to only be able to photograph 1 to 3% of the entire surface of Mars.
@@ -1569,10 +1575,19 @@ Okay, which is half the size of the Earth, but it has no oceans at present. Whic
 [01:59:42] Tom Van Flandern:  
 Well, just to fill in the details a little bit more, the spacecraft will be in an orbit that takes it over both Martian poles every time around, and every two hours roughly. Every two hours, and it will always be flying relative to day and night on Mars, such that the during the daytime passes, it'll always be 2 in the afternoon Mars time. 
 
-As it flies over during the course of the two-year mission, it will probably have of the order of 6 to 12 overflights of the somewhere in the Cydonia region. But the high-res camera is only able to take a strip maybe a kilometer to a kilometer and a half wide, so it could easily fly over, say, the pyramid there, but miss the face or one of the other artifacts. But flying over them and the images going into the camera doesn't get the images to Earth at all ever because the high-resolution data is so many bits, so many pixels. It uses up so much memory.
+As it flies over during the course of the two-year mission, it will probably have of the order of 6 to 12 overflights of the somewhere in the Cydonia region. But the high-res camera is only able to take a strip maybe a kilometer to a kilometer and a half wide, so it could easily fly over, say, the pyramid there, but miss the face or one of the other artifacts. But flying over them and the images going into the camera doesn't get the images to Earth at all ever because the high-resolution data is so many bits, so many pixels.
+
+[02:00:46] Richard C. Hoagland:  
+It chews up so much memory.
 
 [02:00:48] Tom Van Flandern:  
-It uses up so much memory. It can't be stored on the tape recorder for a whole strip. You can only take a 25-kilometer strip of data on a whole flight from pole to pole. So they have to select which 25 kilometers on that particular pass is going to be remembered and sent back to Earth, and all the rest is thrown away.
+It chews up so much memory. It can't be stored on the tape recorder for a whole strip.
+
+[02:00:53] Art Bell:  
+Hmm.
+
+[02:00:53] Tom Van Flandern:  
+You can only take a 25-kilometer strip of data on a whole flight from pole to pole. So they have to select which 25 kilometers on that particular pass is going to be remembered and sent back to Earth, and all the rest is thrown away.
 
 [02:01:12] Art Bell:  
 I've got you.
@@ -1730,10 +1745,7 @@ In accordance with their raison d’être from their foundation from their begin
 I do understand, Tom. If you detach yourself from your wanting to prove your model, if you're able to do that, I don't know whether you are or not. But and and look at Mars objectively from a scientific point of view, and you are going to send a craft to investigate. Truly, is there any other area of Mars that bears more scientific interest than Cydonia? He asks again.
 
 [02:08:54] Tom Van Flandern:  
-My answer to that, in view of this new evidence, would be no. That's the place where I would put the highest priority. But Mike Malin tells me that everybody who approaches him has his own top priority and wants to put that way up above.
-
-[02:09:13] Tom Van Flandern:  
-You know,
+My answer to that, in view of this new evidence, would be no. That's the place where I would put the highest priority. But Mike Malin tells me that everybody who approaches him has his own top priority and wants to put that way up above, you know, at the-
 
 [02:09:14] Art Bell:  
 Sure. Well, okay, then if there is a compelling argument, I know damn well NASA is listening this morning. If there is a compelling argument against what you just said, since NASA seems inclined to write me letters, write me a letter and give me the compelling argument. 
@@ -2636,10 +2648,16 @@ Yeah, I've been trying.
 [02:54:42] Art Bell:  
 All right. Listen, from KABC Radio. I was just about to turn the radio off, go to bed, when I heard your guest Richard talking about the camera on the Mars mission will have 2,000 pixels. Did he really mean 2,000 or 2 million? 
 
-My company works on two cameras now for NASA and JPL for IR astronomy. In one case, the camera has two detectors near IR and far IR, and both imaging arrays were 128 by 128, which equals 16,000 approximately. The latest camera I'm working on has two ten by ten twenty-four by ten twenty-four detector arrays. That translates to 2 million pixels. Is it possible NASA is using an imager with as few as 2,000? Okay, it was Tom who
+My company works on two cameras now for NASA and JPL for IR astronomy. In one case, the camera has two detectors near IR and far IR, and both imaging arrays were 128 by 128, which equals 16,000 approximately. The latest camera I'm working on has two ten by ten twenty-four by ten twenty-four detector arrays. That translates to 2 million pixels. Is it possible NASA is using an imager with as few as 2,000?
 
-[02:55:26] Richard C. Hoagland:  
-Actually mentioned the numbers, and this is not a camera like he's describing, this is not an array with an x and y axis.
+[02:55:25] Richard C. Hoagland:  
+Okay, it was Tom who actually mentioned the numbers, and this is not a camera like he's describing.
+
+[02:55:30] Art Bell:  
+Oh.
+
+[02:55:30] Richard C. Hoagland:  
+This is not an array with an x and y axis.
 
 [02:55:33] Art Bell:  
 Yes.
@@ -2862,13 +2880,16 @@ Oh, also, I was going to ask you something a little bit more closer to home. My 
 Actually, there is a very interesting answer that involves seismology, doesn't it, Richard?
 
 [03:06:15] Richard C. Hoagland:  
-Yeah, and the short answer is no, we have not. There are lots of interesting anomalies in the long term and the NASA record dealing with density and something called the moment of inertia of the moon. The moon is orbiting the Earth in a funny fashion. I wish we had Tom back here because he could affirm that the actual orbit plots of the moon are not following standard Newtonian calculations. And this has been a problem literally for the last 100 years, and not even NASA understands completely why the moon isn't following what it should, which is Newtonian laws of physics. That is a whole discussion in and of itself.
-
-[03:06:59] Richard C. Hoagland:  
-Does it mean the moon is hollow? No, but it means that maybe the mass of the moon is distributed in a very different way than we currently think we understand.
+Yeah, and the short answer is no, we have not. There are lots of interesting anomalies in the long term and the NASA record dealing with density and something called the moment of inertia of the moon. The moon is orbiting the Earth in a funny fashion. I wish we had Tom back here because he could affirm that the actual orbit plots of the moon are not following standard Newtonian calculations. And this has been a problem literally for the last 100 years, and not even NASA understands completely why the moon isn't following what it should, which is Newtonian laws of physics. That is a whole discussion in and of itself. Does it mean the moon is hollow? No, but it means that maybe the mass of the moon is distributed in a very different way than we currently think we understand.
 
 [03:07:05] Art Bell:  
-Not equally. No. All right. A wild card line. You're on the air with Richard C. Hoagland. Hi.
+Not equally.
+
+[03:07:06] Richard C. Hoagland:  
+No.
+
+[03:07:07] Art Bell:  
+All right. A wild card line. You're on the air with Richard C. Hoagland. Hi.
 
 [03:07:11] Caller 13 (Dave):  
 Hello, Richard. This is Dave. And hello, Art in Anchorage, Alaska.

@@ -806,9 +806,15 @@ Patches and the pills.
 He's been eliminating through his skin like certain species of frogs.
 
 [01:25:02] Art Bell:  
-Yeah. Sorry, I couldn't resist that. But I mean, you're right. There's a
+Yeah. Sorry, I couldn't resist that. But I mean, you're right. There's a-
 
 [01:25:08] William Louis McDonald:  
+There's a-
+
+[01:25:08] Art Bell:  
+There's a-
+
+[01:25:09] William Louis McDonald:  
 There's an amphibious quality about these little beings and about the Roswell aliens, which are a slightly smaller version of EBE-1.
 
 [01:25:16] Art Bell:  

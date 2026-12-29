@@ -2324,8 +2324,8 @@ This is Jerry from Miami.
 [02:39:43] Art Bell:  
 Yes, sir.
 
-[02:39:45] Caller 7 (Jerry):  
-WIOD.
+[02:39:44] Caller 7 (Jerry):  
+Listening to WIOD.
 
 [02:39:46] Art Bell:  
 Of course.

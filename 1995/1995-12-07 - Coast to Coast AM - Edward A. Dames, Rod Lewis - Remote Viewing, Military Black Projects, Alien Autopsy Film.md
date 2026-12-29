@@ -1870,10 +1870,10 @@ One quick question.
 All right, where where are you calling from, sir?
 
 [02:30:30] Caller 16:  
-The one comment is, what if Oswald was in the theater at
+The one comment is, what if Oswald was in the theater at the time?
 
 [02:30:34] Art Bell:  
-Time. All right, sir. Before you ask your question, I'm going to ask again. Where are you calling from?
+All right, sir. Before you ask your question, I'm going to ask again. Where are you calling from?
 
 [02:30:38] Caller 16:  
 From Edwardsville, Illinois.

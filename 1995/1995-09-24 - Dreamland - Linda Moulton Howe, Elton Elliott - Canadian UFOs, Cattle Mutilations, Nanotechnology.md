@@ -878,20 +878,30 @@ I mean,
 I'm just I'm just saying.
 
 [01:05:39] Elton Elliott:  
-I understand that, but can't they do their own R&D? Why do they have to take it from the American taxpayers? I mean,
+I understand that, but can't they do their own R&D? Why do they have to take it from the American taxpayers? I mean, that's-
 
 [01:05:46] Art Bell:  
-Well, because that's probably what the government's telling them to do. Or oh,
+Well, because that's probably what the government's telling them to do. Or-
 
 [01:05:49] Elton Elliott:  
-Oh, yeah, I know, I know. That's exactly. I know that's exactly what they're doing. What they're what they're
+Oh, oh, yeah, I know, I know. That's exactly. I know that's exactly what they're doing. What they're basically-
 
 [01:05:53] Art Bell:  
-Basically. My comment. Look, it's more of a general comment on humanity and how ready we are for this technology that we would use it to model nuclear detonations.
+My comment. Look, it's more of a general comment on humanity and-
 
-[01:06:04] Elton Elliott:  
-Yes.
+[01:05:58] Elton Elliott:  
+Mm-hmm.
 
+[01:05:58] Art Bell:  
+And how ready we are for this technology.
+
+[01:06:01] Elton Elliott:  
+That we would use it to model, that we would use it-
+
+[01:06:03] Art Bell:  
+Nuclear detonations. Yes.
+
+[01:06:05] Elton Elliott:  
 Well, I'll tell you something. The original mission of Sandia, of course, was to you know was to essentially monitor nuclear weapons.
 
 [01:06:14] Art Bell:  
@@ -1279,16 +1289,16 @@ Well, again, let let me drag you back a little bit. If you can make if you could
 We could, we- something that would allow you to see into the infrared, into the ultraviolet. I would presume all along the electromagnetic spectrum. Absolutely, absolutely. You would you would be for instance in terms of in terms of information in terms of information transfer, you take something that's directly connected, directly connected to your mind. Have that piece of information leave your brain, have it disassembled, have it have it travel at light speed to another part of, say, of the galaxy. Even have it reassembled, correlate information, come back to your mind.
 
 [01:31:54] Art Bell:  
-What are how far might we be, Elton? From and this is the analogy I used last week. I can take information on my hard drive and transfer it in a very short amount of time to another hard drive. That's a massive amount of information. What would stop us eventually from taking the contents of a human mind in essence, in essence, copying them,
+What are how far might we be, Elton? From and this is the analogy I used last week. I can take information on my hard drive and transfer it in a very short amount of time to another hard drive. That's a massive amount of information. What would stop us eventually from taking the contents of a human mind and in essence, in essence, copying them,
 
 [01:32:19] Elton Elliott:  
 Downloading it,
 
 [01:32:20] Art Bell:  
-Down or uploading,
+Down- or uploading, however you want to look at it.
 
 [01:32:21] Elton Elliott:  
-Well, or uploading, either either term. My answer is, I heard people talk about this in the scientific conferences, and it's always, it it always makes my it makes my skin crawl in the way.
+Or uploading, either term. My answer is, I heard people talk about this in the scientific conferences, and it's always, it it always makes my it makes my skin crawl in the way.
 
 [01:32:35] Art Bell:  
 That's right. It does mine too.

@@ -1334,7 +1334,7 @@ That's right.
 Yeah.
 
 [01:11:40] Art Bell:  
-So you think the light side is winning? That's interesting. Evelyn Paglini thought the dark side was definitely ahead right now, as evidenced by what's going on in society.
+So you think the light side is winning? That's interesting. Evan Paglini- Evelyn Paglini thought the dark side was definitely ahead right now, as evidenced by what's going on in society.
 
 [01:11:51] Ginny Porter:  
 Well, you know, our perspective is, Art, that people are calling and they're telling us daily when they talk with us that they are ready to change. They're ready to get out of the rut. They're ready to move ahead, and they're tired of where they've been. So, you know, our focus is actually on the group that we work with, and they're increasingly coming to us for that.

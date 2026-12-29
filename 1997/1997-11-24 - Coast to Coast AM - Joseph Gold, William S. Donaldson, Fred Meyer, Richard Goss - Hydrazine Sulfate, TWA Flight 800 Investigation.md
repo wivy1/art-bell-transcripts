@@ -112,7 +112,7 @@ Oh, totally invalid. It has been known for 25 years that tranquilizers are incom
 Backing up just a little bit, if I'm a cancer patient, Doctor, and I'm using hydrazine sulfate and I'm complying with the necessary regimen that you must do to have this drug work, how much money is it going to cost me per month to treat myself? Well, week, month, whatever.
 
 [00:14:05] Joseph Gold:  
-The institute, the Syracuse Cancer Research Institute, does not sell or distribute hydrazine sulfate, but it could be gotten around the country from other places. Depends how much... But you're going to pay very little. Let's put it this way. If your physician or qualified scientists were to go out and buy a pound jar of high-purity hydrazine sulfate from a fine biochemical house, and there are a lot around, you might pay $15 or $25 for it. And in that amount, there are 100,000 clinical doses.
+The institute, the Syracuse Cancer Research Institute, does not sell or distribute hydrazine sulfate, but it could be gotten around the country from other places. Depends how much you pay, but you're going to pay very little. Let's put it this way. If your physician or qualified scientists were to go out and buy a pound jar of high-purity hydrazine sulfate from a fine biochemical house, and there are a lot around, you might pay $15 or $25 for it. And in that amount, there are 100,000 clinical doses.
 
 [00:14:51] Art Bell:  
 Oh, my gosh.
@@ -621,10 +621,16 @@ And they, one peeled off, and he was speaking on a cellular phone in the backgro
 Was that the only interview the FBI held with you, or did they come back?
 
 [01:15:33] Richard Goss:  
-They came back a second time, and then very little excitement this time. It was just sort of a follow-up, and they looked. So
+They came back a second time.
+
+[01:15:35] Art Bell:  
+And then?
+
+[01:15:36] Richard Goss:  
+Um, very little excitement this time. It was just sort of a follow-up, and they looked. Yeah.
 
 [01:15:47] Art Bell:  
-Something. It was like something had changed.
+So something, it was like something had changed?
 
 [01:15:49] Richard Goss:  
 It was definitely like something had changed, and I was just I just couldn't believe it, and that was it. It was no excitement, no anything after that. And then a third time, they had called me on my cell phone in my truck, and given me a over the phone interview, and that was it.

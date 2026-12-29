@@ -807,7 +807,19 @@ Art. This is Jim from Monterrey, Mexico.
 Hello, Jim. How are you?
 
 [01:26:53] Caller 12 (Jim):  
-Fine. I tried to get you on the new phone number you gave out for international calls. Yes, it simply it simply won't work from here from Mexico. A tape recording comes in and says, "You have the wrong the wrong line. This line is not available." That sort of thing.
+Fine. I tried to get you on the new phone number you gave out for international calls.
+
+[01:26:59] Art Bell:  
+Yes, it-
+
+[01:26:59] Caller 12 (Jim):  
+But it simply, it simply won't work from here from Mexico. A tape recording comes in and says,
+
+[01:27:04] Art Bell:  
+Yes.
+
+[01:27:06] Caller 12 (Jim):  
+"You have the wrong the wrong line. This line is not available." That sort of thing.
 
 [01:27:11] Art Bell:  
 Yes, they are working on it. It is not yet working.
@@ -1288,10 +1300,16 @@ Hi. He was talking about God.
 He is me.
 
 [01:44:31] Caller 18 (John):  
-Oh, you. Yeah, you're on the radio, and I was thinking live. That's tape. Okay,
+Oh, well, that's you. Yeah, you're on the radio, and I was thinking live. That's tape.
+
+[01:44:36] Art Bell:  
+Uh-huh.
+
+[01:44:36] Caller 18 (John):  
+Okay.
 
 [01:44:37] Art Bell:  
-where are you? Where are you?
+Where are you? Where are you?
 
 [01:44:38] Caller 18 (John):  
 I'm in Wichita.
@@ -1372,10 +1390,16 @@ We all- What if, if we all originally came from Mars?
 Oh well, then, then there should be more red dust around.
 
 [01:47:04] Caller 20 (Jeff):  
-Mm-hmm. No. The thinking behind this. Now, this is a theory that I've had for some time, is that we originally, in the earlier stages of the solar system, we, you know, probably came up from the primordial ooze from Mars
+Mm-hmm. No. The thinking behind this. Now, this is a theory that I've had for some time, is that we originally, in the earlier stages of the solar system, we, you know, probably came up from the primordial ooze
+
+[01:47:21] Art Bell:  
+Soup, yes.
+
+[01:47:21] Caller 20 (Jeff):  
+From Mars.
 
 [01:47:22] Art Bell:  
-soup, yes.
+Soup, yes.
 
 [01:47:23] Caller 20 (Jeff):  
 And as the sun started to wane a little bit, and maybe whatever the atmosphere started to dissipate there on Mars, we decided that maybe you know we had technology enough to move. We decided to come to Earth because maybe with whatever technology we had back then, the Earth looked like a good place to inhabit because things were you know starting to lose its appeal there on Mars, and they used the Moon as a stepping stone to inhabit the Earth.
@@ -1547,7 +1571,13 @@ Sub Boy.
 Sub Boy. Yes, and I can't use the first-time caller line anymore, which really bugs me.
 
 [01:57:57] Art Bell:  
-Why not? Oh well, that's what you. Of course, once you've called, that's it.
+Why not?
+
+[01:57:58] Caller 22 (Sub Boy):  
+Anyway.
+
+[01:57:58] Art Bell:  
+Oh well, that's what you. Of course, once you've called, that's it.
 
 [01:58:01] Caller 22 (Sub Boy):  
 Yeah, darn it. Anyway, I've got about four things to talk about. They'll be really, really quick.
@@ -2335,10 +2365,16 @@ Wouldn't that be great? And man would know that becoming a man is from self-givi
 Well then, what's becoming a woman?
 
 [02:31:24] Caller 33 (Angel):  
-You know, man is. You know, when I say man and woman.
+You know, man is. You know what I'm saying, man and woman.
 
 [02:31:26] Art Bell:  
-Oh, you mean mankind. Mankind. Okay, yeah. I thought that might have been a male bash.
+Oh, you mean mankind.
+
+[02:31:27] Caller 33 (Angel):  
+Mankind.
+
+[02:31:28] Art Bell:  
+Okay, yeah. I thought that might have been a male bash.
 
 [02:31:32] Caller 33 (Angel):  
 No, no.
@@ -2887,10 +2923,10 @@ Okay.
 I'm told that that let's see who else is it.
 
 [02:50:43] Caller 39:  
-Oh, Discovery
+Oh, Discovery Channel.
 
 [02:50:44] Art Bell:  
-Channel. Discovery Channel. Yes, you did hear it. Discovery Channel may be there. C-SPAN may be there. We know some Houston television stations are going to be there, and probably lots of others. I mean, this is just these are a few I know of.
+Discovery Channel. Yes, see, you did hear it. Discovery Channel may be there. C-SPAN may be there. We know some Houston television stations are going to be there, and probably lots of others. I mean, this is just these are a few I know of.
 
 [02:50:58] Caller 39:  
 Well, it's the story of the millennium. How can anyone bypass this?
@@ -3247,7 +3283,13 @@ Well, he's a scientific ding dong. That's about as good as my Select-A-Tenna ide
 Actually, thank you, dear. Your idea is intriguing. I believe it is known that there are some very low frequency human brain waves. Are there not? Or conversely, that human brains are affected by low-frequency radiation. Hence, the worry about HAARP. So, if you built a Select-A-Tenna that resonated, it'd be a big one. Probably give you a big head. But it's not as an outrageous an idea as you might imagine. I imagine Leonard's up there in North Dakota winding more a wire around a Select-A-Tenna right now. West of the Rockies, you're on the air. Hi,
 
 [03:02:32] Caller 43 (Carl):  
-Agent Ninety Nine. You've got it. Hey, this is Carl in Nisoma.
+Agent Ninety Nine.
+
+[03:02:33] Art Bell:  
+You've got it.
+
+[03:02:34] Caller 43 (Carl):  
+Hey, this is Carl in Nisoma.
 
 [03:02:36] Art Bell:  
 Yes, sir.
@@ -3486,10 +3528,10 @@ I think we'd be in for hard times. People would not accept it well.
 No, I wouldn't be-wouldn't be too worried about how much money I had. I'd be worried about how many shotgun shells I had.
 
 [03:09:22] Art Bell:  
-The one thing-the yeah, that's right. Well, the one thing, although you'd only be able to kill to the very end when the-you know-you'd be taken out anyway. See
+The one thing-the yeah, that's right. Well, the one thing, although you'd only be able to kill to the very end when the-you know-you'd be taken out anyway.
 
 [03:09:30] Caller 45 (Sandman):  
-You later.
+Sooner or later.
 
 [03:09:30] Art Bell:  
 But you'd want to be there to see the flaming head of the comet course its way through the atmosphere, searing us all as it. Actually, we'd be dead before it even hit the earth first,

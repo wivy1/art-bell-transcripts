@@ -695,10 +695,10 @@ Okay. Well, you've answered it, and I. So, in other words, there's not.
 I met John Alexander incidentally. I don't know what to make of John, but I don't see anything sinister about non-lethal weapons, they're very attractive if you can figure out how they work.
 
 [01:33:50] Art Bell:  
-Uh huh. Mr. Friedman, I just finished your book. The phones are coming, folks. In one second. Quote Top Secret/MAJIC. I found it most intriguing and compliment you on the amount of work that obviously went into it. Question: Could you name the members of the group that is currently in charge of Majestic? And if the group is still called Majestic, so that's question
+Uh huh. Mr. Friedman, I just finished your book. The phones are coming, folks. In one second. Quote Top Secret/MAJIC. I found it most intriguing and compliment you on the amount of work that obviously went into it. Question: Could you name the members of the group that is currently in charge of Majestic? And if the group is still called Majestic, so that's question one.
 
-[01:34:13] Stanton Friedman:  
-One. I would say this: that certainly, almost 99.9% sure, it wouldn't be called Majestic once a code word is blown. They change it so quick, you wouldn't believe it. In other words, once it's in public and the word Majestic has been out there for a decade, more than a decade. I cannot name the current members. I mean, after all, I'm dealing with stuff that happened pre-1955. If you look at the latest document.
+[01:34:15] Stanton Friedman:  
+I would say this: that certainly, almost 99.9% sure, it wouldn't be called Majestic once a code word is blown. They change it so quick, you wouldn't believe it. In other words, once it's in public and the word Majestic has been out there for a decade, more than a decade. I cannot name the current members. I mean, after all, I'm dealing with stuff that happened pre-1955. If you look at the latest document.
 
 [01:34:41] Art Bell:  
 And if you knew their names now or any of their names, would you give them out?
