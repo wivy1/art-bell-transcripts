@@ -1289,7 +1289,13 @@ Or else he would have owned an entire network.
 That's madness. That is madness.
 
 [02:01:03] Michael Drosnin:  
-His goal in buying the network was purely, again, his viewing pleasure. You have to understand that his whole life-
+His goal in buying the network-
+
+[02:01:06] Art Bell:  
+That's what I wanted to know.
+
+[02:01:07] Michael Drosnin:  
+Was purely, again, his viewing pleasure. You have to understand that his whole life-
 
 [02:01:13] Art Bell:  
 You've got to be kidding-

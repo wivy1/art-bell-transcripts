@@ -1401,7 +1401,13 @@ Hi, Art. Thank you for taking my call, and a quick shout out to my friends for l
 Sure.
 
 [02:12:30] Caller 4:  
-Thank you. First, would you be able to discuss any similarities to Eagleworks' research into the EM Drive, or possible funding from them, or your reactions to their results? And second, just to satisfy my own curiosity, because it's rare that I can speak to someone of your stature. Do you have any thoughts on the theory that the universe could be a simulation? Thank you very much, Art. Thank you to the professor.
+Thank you. First, would you be able to discuss any similarities to Eagleworks' research into the EM Drive, or possible funding from them, or your reactions to their results? And second, just to satisfy my own curiosity, because it's rare that I can speak to someone of your stature. Do you have any thoughts on the theory that the universe could be a simulation? Thank you very much, Art.
+
+[02:12:50] Art Bell:  
+Mm-hmm.
+
+[02:12:50] Caller 4:  
+Thank you to the professor.
 
 [02:12:52] Art Bell:  
 Right.

@@ -2311,7 +2311,13 @@ And even built the LNB at that time, or LNA, I should say. What I want to take i
 Well, not anymore. Not since the Cold War ended, because when you wage peace, you turn off your high power radars.
 
 [03:00:58] Caller 13 (John):  
-Yeah, I mean, uplinks to the satellites is a couple of hundred watts, usually, no mega power, you know. But I kind of think that, given the small dishes like my home satellite dish, the gain at say 1200 MHz, 1400 MHz is not that great. Well, if you go up to say 3000 or so, you're getting a lot more gain. Since we're, well, it's a guess as to what frequency to listen to. Anyway,
+Yeah, I mean, uplinks to the satellites is a couple of hundred watts, I guess.
+
+[03:01:03] H. Paul Shuch:  
+Usually, yes.
+
+[03:01:04] Caller 13 (John):  
+No mega power, you know. But I kind of think that, given the small dishes like my home satellite dish, the gain at say 1200 MHz, 1400 MHz is not that great. Well, if you go up to say 3000 or so, you're getting a lot more gain. Since we're, well, it's a guess as to what frequency to listen to. Anyway,
 
 [03:01:27] H. Paul Shuch:  
 I think I see where you're going, and let me try to anticipate this. I have two dishes in my backyard. I have a 3.7-meter dish on L band, and I use it for SETI, and I also have a half-meter-diameter dish on Ku band, 14 gigahertz, and I use it for watching TV. Now, what's significant about this is that at their respective frequencies, the gain of those two dishes is identical. Now, I've built myself a little radio telescope using a direct broadcast antenna. It may not be powerful enough for SETI yet, but that may be a direction in which we want to go. We have members looking in the 10.6 gig radio astronomy band already. We have some members looking in the 3.7 to 4.2 gig C band frequencies that their standard TVRO receivers cover already. We have many members looking into the possibility of doing radio astronomy and SETI at 14 gigs. My answer is the more the merrier. There are no wrong frequencies for SETI.
@@ -2911,13 +2917,19 @@ All right.
 Firstly, well, the question to you is going to be obviously contained within my question to him. It is involving spread spectrum technology. Now, what I wish to point out is an article I read. Well, it was actually in a column by Don Lancaster a few months ago. He kind of the point he was trying to make was that intelligent communication is going to be spread spectrum digital, which is going to, which is virtually if you're trying to detect it.
 
 [03:26:56] Art Bell:  
-Well, sir, it's a—
+Well, sir, it's ef-
 
 [03:26:57] Caller 20 (Perry):  
-Equipment for background noise.
+Indistinguishable from background noise.
 
-[03:26:59] Art Bell:  
-Hold it, hold it. Pause for a second. It would be efficient communications, but not necessarily intelligent, because the person on the other end wouldn't be able to discern that it was there unless they had the key.
+[03:26:58] Art Bell:  
+Wait, wait a minute. Hold it, hold it. Pause for a second.
+
+[03:27:03] Caller 20 (Perry):  
+Yes, sir.
+
+[03:27:03] Art Bell:  
+It would be efficient communications, but not necessarily intelligent, because the person on the other end wouldn't be able to discern that it was there unless they had the key.
 
 [03:27:15] H. Paul Shuch:  
 Well, Terry and Art, let me interject something here because there is a common misconception that spread spectrum cannot be detected unless you are in the know or have the code. In fact, this is not entirely true. It cannot be decoded. It cannot be interpreted, but it still stands out as something artificial. And the proof of that is available on the SETI League website. We know that the GPS satellites, the global positioning satellites, transmit direct sequence spread spectrum.

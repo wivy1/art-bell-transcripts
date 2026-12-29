@@ -1939,7 +1939,13 @@ It's a good point. You can chase.
 We're not talking about miserable, wretched old age. We're talking vibrant, good health.
 
 [02:10:24] Art Bell:  
-You can chase the young, hard-bodied 21, you know, gals at 2100. They know how old you are. It's a good point, Doctor. I haven't thought of that. East of the Rockies, you're on the air with Dr. Ralph Merkle. Hello.
+You can chase the young, hard-bodied 21, you know, gals at 2100.
+
+[02:10:29] Ralph Merkle:  
+They won't even know how old you are.
+
+[02:10:31] Art Bell:  
+It's a good point, Doctor. I haven't thought of that. East of the Rockies, you're on the air with Dr. Ralph Merkle. Hello.
 
 [02:10:37] Caller 10:  
 Hello.

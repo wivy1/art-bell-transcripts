@@ -1598,7 +1598,7 @@ Yes.
 Okay. There was a rumor that the Chrysler and GM financial arms were going to merge, but that the talks for the you know the bigger part were off.
 
 [01:34:28] Caller 28 (Joe):  
-Yeah. Well, I think they're going the financial and the automaker, and I think they're all going to put the whole kitchen cupboard in there.
+Yeah. Well, I think they're going the financial and the automaker, and I think they're all going to put the whole kit and caboodle in there.
 
 [01:34:37] Art Bell:  
 Okay, and you think that'll happen? I'm sorry, by when?
@@ -2620,10 +2620,10 @@ Yeah, those are my favorite. I think that will happen, probably. Yeah.
 All right. It's going to be prediction number 41, and I. That is pretty unusual, a blimp crash. I can't even. I can't think back to the last blimp crash. Can any of you? In modern times, I don't think we're really. I don't think there has been one, has there? First-time caller line. That's interesting. You're on the air. Hello.
 
 [02:25:38] Caller 48:  
-Hello.
+Hello. Art?
 
 [02:25:39] Art Bell:  
-Yes.
+Yes, sir. Yes.
 
 [02:25:41] Caller 48:  
 Hi. Yeah. I predict that the people will overthrow the government because people are going to be so fed up with the government the way it's being run.

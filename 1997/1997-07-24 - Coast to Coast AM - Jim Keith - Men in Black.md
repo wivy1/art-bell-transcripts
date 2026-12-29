@@ -170,7 +170,19 @@ Oh yes, sure.
 I had a newspaper person down in Arizona sent me a story of his, indicating that some flight or squadron of planes had been flying over Phoenix that night, and this explains everything. The problem is that nobody, the military, the flight controllers at the Phoenix tower, saw anything on radar, and so it's pretty good example. I mean, here you've got an area of 2.5 million people and a gigantic sighting above that city that lasted not for a split second, for 106 minutes. Now, what does that tell us? Are they trying to? What are they trying to do? Are they trying to provoke us?
 
 [00:20:19] Jim Keith:  
-You know, I don't claim to be an expert on that Arizona triangle, but here's what I do know: is as you well know, Art, there have been literally thousands of sightings of this triangular craft worldwide. Yes. Going back to about 1990, there were about 2,000 sightings in Belgium. Now, in fact, one of the places where this triangular craft is most often seen is around secret testing bases in California, particularly down by Lancaster.
+You know, I don't claim to be an expert on that Arizona triangle, but here's what I do know: is as you well know, Art, there have been literally thousands of sightings of this triangular craft worldwide.
+
+[00:20:32] Art Bell:  
+Yes.
+
+[00:20:32] Jim Keith:  
+Going back to about 1990.
+
+[00:20:36] Art Bell:  
+Yes.
+
+[00:20:36] Jim Keith:  
+There were about 2,000 sightings in Belgium. Now, in fact, one of the places where this triangular craft is most often seen is around secret testing bases in California, particularly down by Lancaster.
 
 [00:20:53] Art Bell:  
 I have seen one, Jim.
@@ -179,7 +191,13 @@ I have seen one, Jim.
 Yeah, that's right. I've heard you speak of that, and actually, a military official in Northern California admitted that the triangle is a government craft. He called it a transport. Also, according to Aviation Week in 1991, they said that diamond-shaped and triangular configurations are the trend now. Now, like I said, I'm no expert on this, but this would lead me to believe that there is a technology that we don't know about that includes this very slow-moving, huge craft, and that it's not alien.
 
 [00:21:32] Art Bell:  
-Perhaps not, but Jim, it's a big story either way. What flew over me? No, it didn't fly over me, Jim. It floated over me. What came over me was defying gravity, doing about thirty miles an hour, 150 feet from one point of the triangle to the other, very low, about 150 feet above, you know, classic stuff. Close encounters of the third kind. Stars blank out. Moon blanks out. This thing passes directly over our head.
+Perhaps not, but Jim, it's a big story either way. What flew over me? No-
+
+[00:21:38] Jim Keith:  
+Sure.
+
+[00:21:39] Art Bell:  
+It didn't fly over me, Jim. It floated over me. What came over me was defying gravity, doing about thirty miles an hour, 150 feet from one point of the triangle to the other, very low, about 150 feet above, you know, classic stuff. Close encounters of the third kind. Stars blank out. Moon blanks out. This thing passes directly over our head.
 
 [00:22:02] Jim Keith:  
 Yeah.
@@ -1037,10 +1055,10 @@ Yeah. Well, I've been quoting this phrase, "the men in black," took it away, you
 All right. Well, here's one that's not so funny, Jim. When Nikola Tesla passed, there were men who showed up and confiscated every scrap of his work and his records, and they disappeared. Like that. You aware of that story?
 
 [01:18:48] Jim Keith:  
-I've heard it. Yes. Uh huh.
+I've heard it. Yes.
 
 [01:18:50] Art Bell:  
-Think that sounds like something that you would attribute to the Men in Black?
+Uh huh. Think that sounds like something that you would attribute to the Men in Black?
 
 [01:18:54] Jim Keith:  
 It sounds pretty. It sounds pretty darn governmental. And you know, just wearing a. I have a friend who spoke about wearing black suits and dressing in mirrored sunglasses. He was also bald, and he said that when he walked through the grocery store aisle, that people stepped out of the way. So there is something daunting just about that look. It sounds like I said. I think there's both the governmental and the paranormal connection.
@@ -1115,7 +1133,13 @@ This is Bob from. Hi, Jim.
 Hello, Bob.
 
 [01:26:06] Caller 11 (Bob):  
-This is this happened to me about oh I'm not real sure about it could be three or four years ago now. Yes. But y'all were talking about you had never seen their eyes. Well, me and a couple of my friends did see their eyes. And the what's so funny about it is, or we're weird, is before we saw these guys in Men in Black, or as y'all call them, we all saw something that was really strange. Going, we were going out and we were going down this road and here by, and we saw, you know, we saw a police helicopter, you know, flashing its light on the ground, you know, looking for maybe someone who broke into a house or a drug deal, something that people facing.
+This is this happened to me about oh I'm not real sure about it could be three or four years ago now.
+
+[01:26:13] Art Bell:  
+Yes.
+
+[01:26:14] Caller 11 (Bob):  
+But y'all were talking about you had never seen their eyes. Well, me and a couple of my friends did see their eyes. And the what's so funny about it is, or we're weird, is before we saw these guys in Men in Black, or as y'all call them, we all saw something that was really strange. Going, we were going out and we were going down this road and here by, and we saw, you know, we saw a police helicopter, you know, flashing its light on the ground, you know, looking for maybe someone who broke into a house or a drug deal, something that people facing.
 
 [01:26:49] Art Bell:  
 Sure, sure.
@@ -1298,7 +1322,13 @@ Oh, I tell you, Catholicism and the Vatican. These are very, very strange, secre
 I'm familiar with Mr. Martin. You know, there is a secret society, a secret Catholic society called the Knights of the Apocalypse that was founded in the late 1600s, and its whole purpose is to combat the Antichrist. Now they may see UFOs as being agents of the Antichrist. So indeed, this is another thread, this kind of secret society thread.
 
 [01:42:32] Art Bell:  
-The Knights of the Apocalypse. Exactly. Wow. I in my last interview with Father Martin, he's very well connected in the Vatican, as advised to popes, and there is a seven-mile labyrinth of secret material below the Vatican. Father Martin tells me that if I wish to contact him, because I'm going to Rome in October, and I've been sitting here contemplating ever since whether I really want to enter such a secret area, be beneath the Vatican. I may or may not do it. Depends on how adventurous I feel. But none of us is adventurous enough, still, man.
+The Knights of the Apocalypse.
+
+[01:42:35] Jim Keith:  
+Exactly.
+
+[01:42:36] Art Bell:  
+Wow. I in my last interview with Father Martin, he's very well connected in the Vatican, as advised to popes, and there is a seven-mile labyrinth of secret material below the Vatican. Father Martin tells me that if I wish to contact him, because I'm going to Rome in October, and I've been sitting here contemplating ever since whether I really want to enter such a secret area, be beneath the Vatican. I may or may not do it. Depends on how adventurous I feel. But none of us is adventurous enough, still, man.
 
 [01:43:18] Jim Keith:  
 Actually, that that labyrinth sounds like kick. Actually, that that labyrinth.

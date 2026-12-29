@@ -910,7 +910,7 @@ Ah, well, a couple of things. First, remote viewing.
 Yes.
 
 [01:03:04] Caller 10 (Ed):  
-I wonder if he'd done any work. I can't remember. He's named Courtney, Courtney Brown.
+I wonder if he'd done any work. I can't remember his name. Courtney? Courtney Brown?
 
 [01:03:08] Art Bell:  
 Yes.

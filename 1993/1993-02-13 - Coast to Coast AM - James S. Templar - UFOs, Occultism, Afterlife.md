@@ -853,10 +853,16 @@ Yes, I was just interested in about dreams. You know, if Mister Templar, you kno
 And then I had another dream one time before this earthquake in 7.6 we had here, and about three weeks before that, I dreamt that there was a big earthquake here. I looked out the window and I've seen everything crumbling down. My house wasn't going down. It was really weird. It was a dream. And then this actually happened, but thank God there was no damage here, you know. So I was just curious to know if there's any kind of connection with dreams.
 
 [00:49:20] Art Bell:  
-All right, I have a question for you, caller, just before he answers. If you were to dream tomorrow that there was a gigantic earthquake, and you saw yourself being killed, what would you do?
+All right, I have a question for you, caller, just before he answers. If you were to dream tomorrow that there was a gigantic earthquake, and you saw yourself being killed-
+
+[00:49:30] Caller 15:  
+Hmm.
+
+[00:49:30] Art Bell:  
+What would you do?
 
 [00:49:32] Caller 15:  
-What would I do
+What would I do?
 
 [00:49:33] Art Bell:  
 After having had your first experience? Yeah, what would you do?
@@ -964,8 +970,12 @@ Yeah, I've got two quick ones, real fast.
 All right, I'm going to relay this because I doubt he can hear you. You're not very strong, sir. Go ahead.
 
 [00:53:10] Caller 17:  
-Okay. The first one I want to ask him or ask him to go on about here once I get off the phone is his studies on what he's doing and how it relates to the martial arts. I believe that was mentioned during the introduction. No.
+Okay. The first one I want to ask him or ask him to go on about here once I get off the phone is his studies on what he's doing and how it relates to the martial arts. I believe that was mentioned during the introduction.
 
+[00:53:26] Art Bell:  
+N-
+
+[00:53:27] Caller 17:  
 And second of all, I want to ask him a little bit about what I call premonies or premonitions. When you don't, it's hard to explain it. Maybe he can get a better or explain it better than I can. When you get, you know something's going to happen, but it's not a little voice that tells you, and it's not. It's one of those things that are kind of hard to happen, but if you become accustomed to them and act on them. A lot of times, I'd say 90% of time, these things actually happen.
 
 [00:54:02] Art Bell:  
@@ -2171,7 +2181,7 @@ Yes.
 Yes. Are you familiar with Clare Prophet?
 
 [01:58:32] James S. Templar:  
-Ah, yes, I know her organization.
+Ah, yes, I know of her organization, yeah.
 
 [01:58:34] Art Bell:  
 Oh, yes.

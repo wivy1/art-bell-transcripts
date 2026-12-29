@@ -958,10 +958,7 @@ For what?
 Yeah, I agree. Although there was a recent statement by Neil Armstrong that would cause your teeth to rattle. Are you familiar with that at all?
 
 [01:22:30] John Lear:  
-No.
-
-[01:22:31] John Lear:  
-What did he say?
+No. What did he say?
 
 [01:22:33] Art Bell:  
 I rather than paraphrase it, John, I'm going to dig it out of my computer during the top of the hour, and I'll give you the comment. We'll see what you have to say about it. It's fascinating. Anyway, do you have one more?
@@ -1584,7 +1581,7 @@ Oklahoma City.
 Oklahoma City. Yes, indeed you will, and if you listen, I'll tell you how to do it. All right?
 
 [01:56:21] Caller 12:  
-Okay. I just wondered if you would.
+Okay. I just wondered if you would. Thank you so much.
 
 [01:56:23] Art Bell:  
 All right. All right. Yeah, I'd be glad to do it. Sure. If you want to tape this program, the first 2 hours we spent on a very careful chronicling of UFO history, John's involvement in it, and all the rest of it, you can get a tape by calling right now. Area code 503-664-7966. Let me give that again. Area code 503-664-7966. And on the east of the Rockies line, you're on the air with John Lear. Hi.
@@ -2223,7 +2220,7 @@ Yeah, sure was a
 Long time. How could if I told that to somebody, how could I prove it?
 
 [02:26:53] John Lear:  
-You could get the Bill Bramley's book, The Gods of Eden. I think he discusses it in-
+You could get the Bill Bramley's book, The Gods of Eden. I think he discusses it in there.
 
 [02:27:01] Caller 25:  
 What's the name of the book?
@@ -2235,7 +2232,13 @@ The Gods of Eden.
 The Gods of Eden.
 
 [02:27:05] John Lear:  
-Right. He goes into it at great length.
+Right.
+
+[02:27:05] Art Bell:  
+Right.
+
+[02:27:05] John Lear:  
+He goes into it at great length.
 
 [02:27:07] Caller 25:  
 And and what is that author's name again?

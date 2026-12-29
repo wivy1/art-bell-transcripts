@@ -527,7 +527,7 @@ Is this because you the word on you out there on you is that you do past life re
 [00:42:20] Gregory Paxson:  
 You know what shows up, Al, is for example- Art. Forgive me.
 
-[00:42:24] Gregory Paxson:  
+[00:42:24] Art Bell:  
 Art, sorry.
 
 [00:42:25] Gregory Paxson:  

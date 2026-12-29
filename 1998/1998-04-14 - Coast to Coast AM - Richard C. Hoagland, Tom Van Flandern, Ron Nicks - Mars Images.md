@@ -1382,10 +1382,10 @@ All right. I-
 I couldn't imagine sharing it with a nicer guy.
 
 [02:24:20] Art Bell:  
-Oh, that's nice of you. Thank you. First-time caller line, you're on the air with Richard C. Hoagland.
+Oh, that's nice of you. Thank you. First-time caller line, you're on the air with Richard C. Hoagland. Hello.
 
 [02:24:25] Caller 4 (Michael):  
-Hello. Oh. How you doing?
+Oh. How you doing?
 
 [02:24:27] Art Bell:  
 I'm doing. Hey, where are you, sir?

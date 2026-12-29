@@ -433,7 +433,13 @@ That it is true?
 That is true. And I just actually, I just published a paper in the journal Anesthesiology, the leading scientific journal in the field, on the molecular mechanisms of anesthetic gases. My article was entitled "The Entwined Mysteries of Anesthesia and Consciousness: Is There a Common Underlying Mechanism?" And it's because these gases float into these pockets and act. They don't form chemical bonds. All other drugs form chemical bonds. They form only very weak quantum forces. They're called London forces, but they're between neutral, uncharged molecules, and they're very delicate, and yet they're perfectly spaced and like a lattice configuration throughout the brain, so they can act collectively. So the anesthetic gases affect only these. Seem to at least my argument is affect only these the quantum processes that are normally occurring in these sites throughout the brain that are responsible for consciousness. In other words, consciousness is produced by quantum processes.
 
 [00:57:24] Art Bell:  
-All right, you said that a lot now. Quantum processes. Can you explain what you mean by? You say it doesn't bond in the way most chemicals would bond, or something. Right. What do you mean by quantum forces?
+All right, you said that a lot now. Quantum processes. Can you explain what you mean by? You say it doesn't bond in the way most chemicals would bond, or something.
+
+[00:57:34] Stuart Hameroff:  
+Right. Well-
+
+[00:57:34] Art Bell:  
+What do you mean by quantum forces?
 
 [00:57:37] Stuart Hameroff:  
 Well, the anesthetic gases are basically inert. In fact, xenon, the inert gas, is a good anesthetic. There's no charge on them, so there's no electrons to donate or to even share. But they do have a very funny type of interaction between two molecules. It's kind of like each one is a dipole, is a little magnet. Okay, they're called dipoles. And as they get close to each other, the electrons in the cloud that make up one molecule push away the electrons in the cloud of the other, so that they have like two little, they become like two little bar magnets, pointing in the same direction. They start out, so they form these very weak quantum magnetic forces, if you will, that actually oscillate back and forth, so that they can be pointing in both directions at the same time because that's a fundamental quantum property of superposition, but that gets into the quantum world, which is a very interesting area.

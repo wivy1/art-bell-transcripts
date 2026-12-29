@@ -452,13 +452,19 @@ Appreciate your program.
 All right, Tony. Thank you, and get the report to Peter. Because I worry that when you describe something you saw on the air, and you're very specific about it doesn't give Peter then a way to filter because everybody has then heard the description, and it makes not as valuable the follow-up reports that he might get. So the next time you call, you should just say there was a sighting in Vegas last night. Give the approximate time, and then give the details to Peter Davenport. Then it's like, you know, you don't get a whole bunch of witnesses together and question them, do you? And that is the effect that we have on the radio when we do something like that. And I don't want to disqualify what otherwise might turn out to be a very valuable report. East of the Rockies, you're on the air.
 
 [00:41:02] Caller 6 (John):  
-Hi, hello. Hi, this is John from Tennessee.
+Hi, Art.
+
+[00:41:03] Art Bell:  
+Hello.
+
+[00:41:04] Caller 6 (John):  
+Hi, this is John from Tennessee.
 
 [00:41:07] Art Bell:  
-Hi, John. Hi.
+Hi, John.
 
-[00:41:07] Caller 6 (John):  
-I caught your Ed Dames show the other night. At least the first half, when he you know gets to the good stuff.
+[00:41:08] Caller 6 (John):  
+Hi. I caught your Ed Dames show the other night. At least the first half, when he you know gets to the good stuff.
 
 [00:41:16] Art Bell:  
 Yes.
@@ -1658,10 +1664,16 @@ Sure. Three-page maximum. Otherwise, it doesn't print out. Very important to kno
 Eight four nine.
 
 [02:47:45] Art Bell:  
-And it's very important. My fax machine digests the number of pages, and if it's in excess of three, including the cover, if you send one, what a waste! Cover pages are. It won't print it out. So hold it to three max. And if you want to send me email, I'm meant to get this out. It's `artbell@aol.com`. A-R-T-B-E-L-L at `aol.com`. Okay.
+And it's very important. My fax machine digests the number of pages, and if it's in excess of three, including the cover, if you send one, what a waste! Cover pages are. It won't print it out. So hold it to three max. And if you want to send me email, I'm meant to get this out. It's `artbell@aol.com`. A-R-T-B-E-L-L at `aol.com`.
 
-[02:48:10] Caller 15 (James):  
-Okay. Okay. Thank you. Yeah, I was asking because I have four ideas for free energy devices.
+[02:48:09] Caller 15 (James):  
+Okay.
+
+[02:48:10] Art Bell:  
+Okay?
+
+[02:48:11] Caller 15 (James):  
+Okay. Thank you. Yeah, I was asking because I have four ideas for free energy devices.
 
 [02:48:14] Art Bell:  
 That's fine. All right. Do you have a question for my guest?

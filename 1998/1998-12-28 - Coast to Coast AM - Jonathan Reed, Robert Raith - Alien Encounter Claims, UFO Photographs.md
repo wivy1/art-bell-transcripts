@@ -1093,13 +1093,10 @@ Would you have still? Do you think doing it all over again hit the alien over th
 Well, that's a very difficult question to ask because it was emotionally driven at the time. I had no time to think. I was thinking about defending my dog, and I think under the same circumstances, I probably would attempt the same motion to get this thing away from my dog.
 
 [01:03:29] Art Bell:  
-You know, I think I would have done the same thing, and I've really I've sat down and I thought about this and I thought about it as you told this story, and I really there's not much I would have done differently at all. So that helps me, and plus your story has remained the same. First-time caller line. You're on the air with Doctor Reed and Robert Raith.
-
-[01:03:48] Jonathan Reed:  
-Hi.
+You know, I think I would have done the same thing, and I've really I've sat down and I thought about this and I thought about it as you told this story, and I really there's not much I would have done differently at all. So that helps me, and plus your story has remained the same. First-time caller line. You're on the air with Doctor Reed and Robert Raith. Hi. Hello.
 
 [01:03:50] Caller 4 (Joe):  
-Hello. Hello.
+Hello.
 
 [01:03:51] Art Bell:  
 Yes, turn your radio off, please.

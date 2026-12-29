@@ -1406,10 +1406,16 @@ How to stop it?
 Yes.
 
 [02:06:14] Lawrence M. Krauss:  
-Well, I don't think Hollywood got it that wrong. I mean, if you have enough lead time, you could imagine having a spacecraft have an encounter with the object and do one of many things. Either of course have an nuclear you know explosions and somehow break it up, or perhaps to slowly divert its trajectory just enough so that it misses the Earth. But you need a lot of lead time, and you know six months ain't going to do. You need, and that's why it's important. And by the way, we are doing it. We have a network of telescopes looking for such objects.
+Well, I don't think Hollywood got it that wrong. I mean, if you have enough lead time, you could imagine having a spacecraft have an encounter with the object and do one of many things. Either of course have an nuclear you know explosions and somehow break it up, or perhaps to slowly divert its trajectory just enough so that it misses the Earth. But you need a lot of lead time, and you know six months ain't going to do. You need, and that's why it's important. And by the way, we are doing it.
 
-[02:06:48] Art Bell:  
-Indeed, yes, but more times than not, Professor, I read the news stories here on the air, so I know the news stories read yesterday Earth had a close encounter, or they read last week astronomers now tell us Earth had a very close encounter, and so you know you're saying if we had 10 years, a lot of times we don't even know we've had a close encounter.
+[02:06:44] Art Bell:  
+We know-
+
+[02:06:45] Lawrence M. Krauss:  
+We have a network of telescopes looking for such objects.
+
+[02:06:47] Art Bell:  
+Yes. Indeed, yes, but more times than not, Professor, I read the news stories here on the air, so I know the news stories read yesterday Earth had a close encounter, or they read last week astronomers now tell us Earth had a very close encounter, and so you know you're saying if we had 10 years, a lot of times we don't even know we've had a close encounter.
 
 [02:07:16] Lawrence M. Krauss:  
 No, I think what the news stories say is that yesterday someone discovered an object that might have a close encounter with us, and by close encounter means pretty far away. By the way, the good news is that we're a pretty small target in a pretty big space, and that's why these things, on average, don't happen very often. Fortunately for life on Earth, and what is true is that we already have found 1,000 objects that we can monitor, and know their trajectories. And with a good deep space telescope network, we could probably pretty effectively monitor most almost everything that is likely to impact upon us in 10 years.

@@ -351,10 +351,10 @@ I wonder how they could make that mistake. I mean, they thought they saw a very 
 What they saw was hydrogen. What they only suppose was the hydrogen was in the form of the H2O. But the hydrogen could also have been implanted solar wind, and now they're suspecting that that's the case. In any case, they did observe hydrogen.
 
 [00:52:50] Art Bell:  
-Well, you know, if we got that much wrong, I wonder how much else we have wrong. Things that we thought we saw and turn out to be something.
+Well, you know, if we got that much wrong, I wonder how much else we have wrong. Things that we thought we saw and turn out to be something else, and-
 
 [00:52:59] Caller 8 (Charles):  
-Not so much wrong. It's a question of how you interpret the data that they were able to get. Again, their instrument could only see hydrogen, and it couldn't tell what chemical form it was in.
+It's not so much wrong. It's a question of how you interpret the data that they were able to get. Again, their instrument could only see hydrogen, and it couldn't tell what chemical form it was in.
 
 [00:53:12] Art Bell:  
 I wonder if there is water on Mars. If we are ever to do anything really in deep space,
@@ -740,13 +740,13 @@ Well. I'm sure. I mean, you know, Christians say that there is forgiveness for e
 Even if the other side of the deal wasn't exactly
 
 [01:26:16] Art Bell:  
-Vocal or
+Vocal?
 
-[01:26:19] Caller 15 (Chris):  
-Present, if you would say, at the time.
+[01:26:18] Caller 15 (Chris):  
+Vocal or present, if you would say, at the time of the deal?
 
 [01:26:22] Art Bell:  
-Oh, yeah. I mean, you weren't vocal either. I mean, you said all this in your head, basically, right?
+Well, yeah. I mean, you weren't vocal either. I mean, you said all this in your head, basically, right?
 
 [01:26:28] Caller 15 (Chris):  
 That's true. But that also brings to the point: was there ever, ever a deal? Because when I think deal and the contemporary thinking of what a deal is is you know a signed contract, and obviously there is nothing like that that has ever transpired. So has a deal really been made?
@@ -1961,7 +1961,7 @@ But you got to wonder about it from time to time.
 No, I had that gift. I had that gift bestowed. I've figured out how to do it.
 
 [02:24:14] Art Bell:  
-Sounds to me like you're rationalizing. You know, it could have been the deal went through, and you know, it's...
+Sounds to me like you're rationalizing. You know, it could have been the deal went through, and you know, it's eternal.
 
 [02:24:20] Caller 23 (Karen):  
 Well, I totally went over. No, I had Christ in my heart. I know I still have Christ in my heart because I cannot lie and things like that. I just kept true to God in all ways, and in the name of Jesus Christ, of course.

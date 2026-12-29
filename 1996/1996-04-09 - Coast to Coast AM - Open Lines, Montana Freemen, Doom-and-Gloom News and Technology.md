@@ -199,10 +199,10 @@ Hey, let's. You aren't going to get off the hook about this. This is the way you
 Obfuscate.
 
 [00:28:37] Caller 4:  
-Obfuscate. Thank you. Yes.
+Obfuscate. Thank you.
 
-[00:28:39] Art Bell:  
-What particular issue are you referring to?
+[00:28:38] Art Bell:  
+Yes. What particular issue are you referring to?
 
 [00:28:41] Caller 4:  
 Oh, you know what we were trying to talk to about last night before we got sidetracked on to the U.S. being a terrorist nation.
@@ -625,7 +625,13 @@ The moral immortal. I'm the one who's who people saw the aura.
 Oh yes.
 
 [00:51:31] Caller 10 (Don):  
-Right? Okay. I just wanted to call and let you know, I know that you're not the Antichrist because I know who the Antichrist is, and I can describe for you exactly how he will die.
+Right? Okay.
+
+[00:51:32] Art Bell:  
+Yes.
+
+[00:51:33] Caller 10 (Don):  
+I just wanted to call and let you know, I know that you're not the Antichrist because I know who the Antichrist is, and I can describe for you exactly how he will die.
 
 [00:51:42] Art Bell:  
 Okay.
@@ -2387,7 +2393,13 @@ Habu, yeah, yeah, that's right. And I didn't even like those.
 I just anytime you pit an ass like you know this thing going on with Marty Stouffer right now about the staged animal shows, but anyway, it's a sad thing. If you go to the Miami International Airport right now, you'll find jackrabbits living in that airport, and they are there because they got loose from a crate and they were brought there to train greyhounds with.
 
 [02:22:56] Art Bell:  
-Right, right. I just I couldn't be a part of any of it really. Right, but I guess I'm just soft.
+Right, right. I just I couldn't be a part of any of it really.
+
+[02:23:00] Caller 39 (Jim):  
+Right.
+
+[02:23:00] Art Bell:  
+But I guess I'm just soft.
 
 [02:23:02] Caller 39 (Jim):  
 And also I think you sound identical on the phone too. The guy from New Orleans called Friday talking about it, and then I and I have to say I almost said it a couple of times, but I don't see any difference.

@@ -1232,7 +1232,13 @@ The president does know that this was. I was in this business before this biolog
 Right.
 
 [02:31:47] Edward A. Dames:  
-It's a lock and key situation. I know. And there, unless you actually know the specific agent, you're not going to be able to develop a blocker, a monoclonal antibody to test for those kinds of things, unless you've got to know the specific agent. Tweak the active end, the last pep, the peptide group that plugs in and starts to destroy ourselves. Tweak that just a little bit, and the lock doesn't fit the key anymore.
+It's a lock and key situation.
+
+[02:31:49] Art Bell:  
+I know.
+
+[02:31:50] Edward A. Dames:  
+And there, unless you actually know the specific agent, the specific agent, you're not going to be able to develop a blocker, a monoclonal antibody to test for those kinds of things, unless you've got to know the specific agent. Tweak the active end, the last pep, the peptide group that plugs in and starts to destroy ourselves. Tweak that just a little bit, and the lock doesn't fit the key anymore.
 
 [02:32:19] Art Bell:  
 Right, and then there'd be a big race. And if the organism was fast enough, we'd lose that race.
@@ -1472,7 +1478,13 @@ Here on Earth.
 Oh yes,
 
 [02:56:32] Art Bell:  
-Yeah. Don't have to go far to find that, aren't? Rwanda is a good place. How about Kosovo? Yeah, I know. As a matter of fact, there is another headline I was seeing headlines indicating that President Clinton and of the UN are now saying we're ready to go in. We're ready to go in unless this stops right away, and of course there were another 18 killings to punctuate this, but we're apparently getting the military machine cranked up for another one. This time, Kosovo.
+Yeah.
+
+[02:56:34] Edward A. Dames:  
+Don't have to go far to find that, Art. Rwanda is a good place. How about Kosovo?
+
+[02:56:39] Art Bell:  
+Yeah, I know. As a matter of fact, there is another headline I was seeing headlines indicating that President Clinton and of the UN are now saying we're ready to go in. We're ready to go in unless this stops right away, and of course there were another 18 killings to punctuate this, but we're apparently getting the military machine cranked up for another one. This time, Kosovo.
 
 [02:57:09] Edward A. Dames:  
 Yeah, this is one of the reasons why Project Starman has become paramount to me now. Is because I think that we are on the road to destruction, and that is a fait accompli. Ecologically, it certainly is, and I don't think you would argue with me there.

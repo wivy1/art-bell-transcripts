@@ -2606,7 +2606,7 @@ And the computer is supposedly going to control us all.
 Just about. I mean, if they control your food, they control your life.
 
 [02:32:13] Caller 15 (Kevin):  
-It's going to be a computer chip, right?
+It's going to be a computer chip, right? In the hand?
 
 [02:32:16] Kathleen Keating:  
 It's either a computer chip or a barcode. Either inserted in the forehead or the wrist.

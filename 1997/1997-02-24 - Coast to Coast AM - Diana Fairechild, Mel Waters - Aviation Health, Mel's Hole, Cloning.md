@@ -178,10 +178,28 @@ Well.
 How do you do it?
 
 [00:17:59] Diana Fairechild:  
-It just depends on certain flights. I mean, if you board late, and then you know which seats are available, you know.
+It just depends on certain flights. I mean, if you board late,
+
+[00:18:03] Art Bell:  
+Yes.
+
+[00:18:03] Diana Fairechild:  
+And then you know which seats are available, you know.
 
 [00:18:08] Art Bell:  
-In other words, if you're one of the last persons on, but the airplane seems to fill from the front toward the rear. So you're gambling. If you can't sneak into first class, then you've lost out, and you're probably going to sit back. Where is the worst place to sit on an airplane? The absolute rear?
+In other words, if-
+
+[00:18:08] Diana Fairechild:  
+There may not be any empty seats.
+
+[00:18:10] Art Bell:  
+If you're one of the last
+
+[00:18:12] Diana Fairechild:  
+Yes.
+
+[00:18:12] Art Bell:  
+Persons on, but the airplane seems to fill from the front toward the rear. So you're gambling. If you can't sneak into first class, then you've lost out, and you're probably going to sit back. Where is the worst place to sit on an airplane? The absolute rear?
 
 [00:18:30] Diana Fairechild:  
 Worst from what point of view? From a crash, from air quality, from you know noise, from smell of lavatories. You know each area. I mean, in a crash, you just never know. You know, they used to say the best place is over the wing, but it's not so. You know, in that United decompression out of Honolulu, where the fuselage peeled up over the cargo area, it was the people over the wing that died. So you just-it's really not. Ah, there. I know that Bottom Line has an article, the very best place to sit, but it's not true. We can't necessarily figure it out that there's only one best place. Some people like the aisles because they say there's more legroom, but the aisles are so narrow that they're constantly getting bumped by carts and people walking by. You know, again, people like to sit in the front row, but on a lot of aircraft, they park carts there during the flight.

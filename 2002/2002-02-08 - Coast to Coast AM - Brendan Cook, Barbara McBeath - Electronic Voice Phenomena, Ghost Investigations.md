@@ -703,13 +703,19 @@ Do you frequently travel to you know long distances, that kind of thing?
 Yes, we do what we can with. Since we finance ourselves, we are limited in what we are able to do. If we could afford it, we'd be traveling around all the time. But since we don't charge anything, we're limited on what we're able to do.
 
 [01:00:21] Art Bell:  
-Well, I'm going to give you advice, and that is, I know the temptation is to probably sell T-shirts or certainly to sell tapes and that sort of thing. Maybe the day will come later when you can do that. But I would think while you're in the active part of your investigation, as you are now, that a great deal of your credibility rests, you know, on the fact that you're not doing that. You're not selling things, and it confuses people to the point where they listen to you. And I guess maybe a lot of them don't like it because it's kind of nerve wracking to hear this sort of thing.
+Well, I'm going to give you advice, and that is, I know the temptation is to probably sell T-shirts or certainly to sell tapes and that sort of thing. Maybe the day will come later when you can do that. But I would think while you're in the active part of your investigation, as you are now, that a great deal of your credibility rests, you know, on the fact that you're not doing that. You're not selling things.
+
+[01:00:44] Brendan Cook:  
+That's true.
+
+[01:00:45] Art Bell:  
+And it confuses people to the point where they listen to you. And I guess maybe a lot of them don't like it because it's kind of nerve wracking to hear this sort of thing.
 
 [01:00:56] Brendan Cook:  
-And that's
+And that's, that's really-
 
 [01:00:56] Art Bell:  
-But really, my advice would be don't do it.
+But my advice would be don't do it.
 
 [01:00:59] Brendan Cook:  
 You know what you just said is really what we've tried to portray to people. We realize that the second you become in it for the money, you've lost a lot of your credibility.
@@ -1978,10 +1984,16 @@ Okay.
 That's my married name.
 
 [02:21:13] Caller 9 (Marcia):  
-If you have the opportunity, you ought to come to Fort Smith. We've got Judge Parker's courtroom and gallows. I'm sure you might have some.
+If you have the opportunity, you ought to come to Fort Smith. We've got Judge Parker's courtroom and gallows. I'm sure you might have some interesting experiences.
 
 [02:21:21] Barbara McBeath:  
-Yeah, there's so many places that I would. Oh yeah, there's every one of us would love to get to.
+Yeah, there's so many places that I would-
+
+[02:21:23] Art Bell:  
+Oh yeah, there's a great one.
+
+[02:21:24] Barbara McBeath:  
+Every one of us would love to get to.
 
 [02:21:26] Art Bell:  
 Yeah, go to a gallows by all means. Yeah. Well, that should make an interesting night. All right. Well, thank you very much, ma'am. I have a question for you. Have you ever, on a return, I know that you go back again and again to the same location that you've got favorite locations. So my question is, have you ever identified, beyond question, in your minds, the same voice on two separate trips?

@@ -89,7 +89,13 @@ Great.
 He lost his funding, his laboratory was closed down, and now we can't find him.
 
 [00:10:54] Art Bell:  
-Great. Oh, great. So now, you guys have it.
+Great. Oh, great. So now-
+
+[00:10:56] Roger Leir:  
+Yeah, we can-
+
+[00:10:56] Art Bell:  
+So now you guys have it.
 
 [00:10:57] Roger Leir:  
 Yeah, we can go ahead and mention a name if you want.

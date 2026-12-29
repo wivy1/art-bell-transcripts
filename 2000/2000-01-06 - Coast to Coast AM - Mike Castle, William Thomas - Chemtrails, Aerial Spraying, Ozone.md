@@ -125,7 +125,13 @@ It will clean up the contaminant in a bench study,
 Like what kind of contaminant?
 
 [00:13:32] Mike Castle:  
-Well, okay, PCBs or PCBs, 1,2,3-trichloropropane, and other known and also suspect carcinogens that are in groundwaters from various industrial practices. So this Fenton's reagent can be used. There have been many studies where they bury iron filings in the ground, and groundwaters are in fact riddled through there, and it does the same thing with the chlorine or halogen. It actually complexes and tends to. I'll just use the word for this evening. It tends to neutralize the chlorine, even though it's not what it's doing.
+Well, okay, I'll-
+
+[00:13:34] Art Bell:  
+PCBs or-
+
+[00:13:35] Mike Castle:  
+Yeah, PCBs, 1,2,3-trichloropropane, and other known and also suspect carcinogens that are in groundwaters from various industrial practices. So this Fenton's reagent can be used. There have been many studies where they bury iron filings in the ground, and groundwaters are in fact riddled through there, and it does the same thing with the chlorine or halogen. It actually complexes and tends to. I'll just use the word for this evening. It tends to neutralize the chlorine, even though it's not what it's doing.
 
 [00:14:14] Art Bell:  
 It filters it. It's kind of like complexes. I have. We have wells out here where I live, and you go down 160 feet, and the water somehow going through so much dirt and rock and sand and whatever all it goes through that cleans the water.

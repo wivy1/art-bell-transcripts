@@ -1607,7 +1607,7 @@ You just rent them. You can rent them. You rent them. The main thing is getting 
 What kind of
 
 [01:18:15] Dallas Thompson:  
-Put electromagnetic bubble around you and-
+Put electromagnetic bubble around you and navigate-
 
 [01:18:17] Art Bell:  
 Dallas? Dallas.

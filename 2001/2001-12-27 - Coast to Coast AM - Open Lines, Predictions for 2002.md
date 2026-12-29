@@ -2302,7 +2302,25 @@ I know. Yeah,
 It's just awful.
 
 [02:17:54] Caller 31:  
-I just think I know that there's a powerful underground scene of music in this country as of now, and as far as what you see on your TV and what they're pumping into your head, like Britney Spears and well, Britney's all right. I mean, yeah, she's okay. I mean, as far as that's concerned, you know. But like DMX and all these other rappers, you know. Yeah. I just think that there's going to be a definite uprising before you know it. The kids are going to realize that this is just not for them.
+I just think I know that there's a powerful underground scene of music in this country as of now, and as far as what you see on your TV and what they're pumping into your head.
+
+[02:18:05] Art Bell:  
+Yeah.
+
+[02:18:05] Caller 31:  
+Like Britney Spears and this-
+
+[02:18:06] Art Bell:  
+Well, Britney's all right. I-
+
+[02:18:07] Caller 31:  
+I mean, yeah, she's okay. I mean, as far as that's concerned, you know. But like DMX and all these other rappers, you know.
+
+[02:18:13] Art Bell:  
+Yeah.
+
+[02:18:13] Caller 31:  
+I just think that there's going to be a definite uprising before you know it. The kids are going to realize that this is just not for them.
 
 [02:18:20] Art Bell:  
 That would be so cool. I mean, if people are out there demonstrating for music that they could, for one thing, understand the lyrics of, for another, sing along with, absolutely, for another, that actually carried a tune that you can hum.

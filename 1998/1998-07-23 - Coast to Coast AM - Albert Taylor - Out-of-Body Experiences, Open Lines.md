@@ -326,7 +326,13 @@ Well, yes, I know. That's because of ideas in this plan that was initiated when 
 All right, sir. Well, I appreciate the call, and it sounds like a great idea to me. But it's a little like submitting a plan to prevent the assassination of President Kennedy to President Clinton. East of the Rockies, you're on the air. Hello.
 
 [00:28:42] Caller 6:  
-Hi. Yes. Yes. In reference to your program last night. Was that a Russian one?
+Art?
+
+[00:28:43] Art Bell:  
+Yes.
+
+[00:28:44] Caller 6:  
+Yes. In reference to your program last night. Was that a Russian one?
 
 [00:28:50] Art Bell:  
 Yes.
@@ -1298,10 +1304,10 @@ That's S-O-L, Soul Traveler.
 Correct.
 
 [01:38:47] Art Bell:  
-At aol dot com. Correct.
+At aol dot com.
 
-[01:38:49] Albert Taylor:  
-No, I'm not. I'm not. I'm. They're listening to your commercials. I'm not sure which one I'm more interested in: the computer chips that modify themselves, the prostate problem, or the impotence. It's a host of things to choose from.
+[01:38:48] Albert Taylor:  
+Correct. You know, I, I'm not. I'm not. I'm- been listening to your commercials. I'm not sure which one I'm more interested in: the computer chips that modify themselves, the prostate problem, or the impotence. It's a host of things to choose from.
 
 [01:39:04] Art Bell:  
 Indeed, so okay, soul traveler at aol dot com. I suspect you'll get a lot of mail.
@@ -2087,10 +2093,16 @@ I would leave my cows.
 Well, I don't know what to tell you. I guess you're a free soul, and so if you want to go live in the Salton Sea.
 
 [02:28:41] Caller 26:  
-Mm-hmm. Well, I was hoping to write a letter to Newt Gingrich and ask him or something. Well, I don't think Newt's going to know what I want to know. But I didn't know if you all had done any research about what was happening. It's close to Barstow, where there are the you can see the writings in the ground from sky. Oh, yes, sir. Oh, sure.
+Mm-hmm. Well, I was hoping to write a letter to Newt Gingrich and ask him or something. Well, I don't think Newt's going to know what I want to know. But I didn't know if you all had done any research about what was happening. It's close to Barstow, where there are the you can see the writings in the ground from sky.
 
-[02:29:06] Art Bell:  
-I go through Barstow all the time.
+[02:29:04] Art Bell:  
+Oh, yes, sir.
+
+[02:29:05] Caller 26:  
+You know, that kind of thing.
+
+[02:29:05] Art Bell:  
+Oh, sure. I go through Barstow all the time.
 
 [02:29:08] Caller 26:  
 Uh-huh. And so, do you have anybody I can look up besides Newt?

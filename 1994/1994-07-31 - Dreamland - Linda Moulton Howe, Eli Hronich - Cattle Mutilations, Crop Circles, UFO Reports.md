@@ -748,7 +748,13 @@ No.
 Okay. All right. I might send that to you. And the second question is, what is your opinion? I've been hearing more like Bible preachers saying that these things are real. There's no doubt about it, but it's like from Satan's-
 
 [01:11:59] Art Bell:  
-Yeah, they're devils, right? Okay, sir. Linda, it's not just the religious angle, but since we don't know what these things are, we imagine them to be everything in the world. The religious people give a religious explanation. No surprise there, and other people talk about other dimensions or physical visits, and other people are talking about psychic avenues to find out what this is all about. Until we know, we're going to continue to hear just about everything, aren't we?
+Yeah, they're devils, right? Okay, sir. Linda-
+
+[01:12:02] Linda Moulton Howe:  
+Yeah.
+
+[01:12:02] Art Bell:  
+It's not just the religious angle, but since we don't know what these things are, we imagine them to be everything in the world. The religious people give a religious explanation. No surprise there, and other people talk about other dimensions or physical visits, and other people are talking about psychic avenues to find out what this is all about. Until we know, we're going to continue to hear just about everything, aren't we?
 
 [01:12:31] Linda Moulton Howe:  
 Yes, and I could recommend that people who are very serious about trying to understand this issue of, could we possibly be dealing with something out there, not the whole story, but something that is- to use a quote from a communication to me- is "neither neutral nor benign"?

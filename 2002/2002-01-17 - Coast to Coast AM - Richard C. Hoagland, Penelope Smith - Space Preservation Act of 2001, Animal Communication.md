@@ -1782,7 +1782,16 @@ This is Brandon from Ashland, Kentucky.
 Okay.
 
 [02:15:04] Caller 3 (Brandon):  
-And I just I find it interesting that little cats, especially, they're very some are very receptive to like television and mirrors, but yet others seem like it doesn't even exist. That's good. I was just wondering if you could expand on that. Okay.
+And I just I find it interesting that little cats, especially, they're very some are very receptive to like television and mirrors, but yet others seem like it doesn't even exist.
+
+[02:15:16] Art Bell:  
+That sounds good.
+
+[02:15:16] Caller 3 (Brandon):  
+I was just wondering if you could expand on that.
+
+[02:15:19] Art Bell:  
+Okay.
 
 [02:15:20] Penelope Smith:  
 Yeah. Again, they're very individual. Have individual perceptions. They decide what aspects. Again, we're talking about domesticated cats. They decide what aspects of human environment they want to be involved in. What interests them so much depends on their hookup with their people too. Sometimes they do things just because their people are doing with them. Everybody's so different. And again, I've talked to probably millions of animals by now, and they all look at the world a little bit different way. They're very individual, even though you have commonalities among species.
@@ -1944,7 +1953,7 @@ Hello.
 Hello.
 
 [02:28:10] Caller 6:  
-Hi. Hi. Hi, Penelope.
+Hi. Hi, Art. Hi, Penelope.
 
 [02:28:12] Penelope Smith:  
 Hi.

@@ -35,7 +35,19 @@ Yeah, you've got that right.
 Do you have alternate links?
 
 [00:01:01] Art Bell:  
-As well, we've got alternate links that would get us, for example, to New Jersey, to where they uplink to C band. Yes. Yes. Okay. But if the C band bird goes, that's it.
+As well, we've got alternate links that would get us, for example, to New Jersey, to where they uplink to C band.
+
+[00:01:08] Richard C. Hoagland:  
+Right.
+
+[00:01:08] Art Bell:  
+Yes. Yes.
+
+[00:01:09] Richard C. Hoagland:  
+Okay.
+
+[00:01:10] Art Bell:  
+But if the C band bird goes, that's it.
 
 [00:01:14] Richard C. Hoagland:  
 All right. Let's back up and start a square one. For people who don't know anything about solar physics or hyperdimensional physics or any physics, I'm going to try to make this as painless as possible.
@@ -605,10 +617,10 @@ From Maris Media Multimedia.
 Yes, sir.
 
 [00:25:00] Richard C. Hoagland:  
-I've got the sun enlarged, filling my computer screen, for 8:22 GMT on the 6th of April a few days ago.
+I've got the sun enlarged, filling my computer screen, for 8:22 GMT on the 6th of April a few days ago. All right?
 
 [00:25:10] Art Bell:  
-All right. Yes.
+Right. Yes.
 
 [00:25:12] Richard C. Hoagland:  
 And I'm comparing the computer projection of the poles and the lat longs on the sun.
@@ -680,7 +692,13 @@ Right.
 In the 1920s and '30s.
 
 [00:26:52] Art Bell:  
-Right. I'm a ham. I'm shortwave all the time. This will crush the shortwave band for a while. Yeah.
+Right. I'm a ham. I'm shortwave all the time. This will crush the shortwave band.
+
+[00:26:56] Richard C. Hoagland:  
+For a while, yes.
+
+[00:26:57] Art Bell:  
+No doubt. Yeah.
 
 [00:26:58] Richard C. Hoagland:  
 Well, the problem with RCA was that they were charging people to send radio messages and traffic and telegrams, and they couldn't charge them their customers if they couldn't get the message through.
@@ -704,10 +722,10 @@ It enhances your hyperdimensional model.
 Well, because it's the fleas wagging the dog.
 
 [00:28:18] Art Bell:  
-Yeah. All right. Speaking of fleas. Now,
+Yeah. All right. Speaking of fleas and dogs.
 
 [00:28:20] Richard C. Hoagland:  
-Let me get to why NASA, you know, is not telling us the truth about this.
+Now, let me get to why NASA, you know, is not telling us the truth about this.
 
 [00:28:23] Art Bell:  
 Please.

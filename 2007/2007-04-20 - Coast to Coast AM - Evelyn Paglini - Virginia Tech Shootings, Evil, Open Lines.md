@@ -767,7 +767,13 @@ It is not a game. It's real, and so much of our society and our media has portra
 And you think a lot more children are now, as you put it, playing with it.
 
 [01:24:52] Caller 12 (Tammy):  
-Oh yeah, they're playing with Ouija boards. Back to your comment earlier this evening. You know, it's the intent you put into it. Sure. But when you have got a child who is depressed, they're going through the hormonal changes of adolescence. Yeah, all of these things combined, you're opening up.
+Oh yeah, they're playing with Ouija boards. Back to your comment earlier this evening. You know, it's the intent you put into it.
+
+[01:25:00] Art Bell:  
+Sure.
+
+[01:25:00] Caller 12 (Tammy):  
+But when you have got a child who is depressed, they're going through the hormonal changes of adolescence. Yeah, all of these things combined, you're opening up.
 
 [01:25:17] Art Bell:  
 Yeah.

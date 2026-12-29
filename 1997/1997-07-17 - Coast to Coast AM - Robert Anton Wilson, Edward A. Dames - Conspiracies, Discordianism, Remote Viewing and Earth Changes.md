@@ -548,7 +548,13 @@ Yes. That's http as usual.
 Colon.
 
 [00:47:50] Robert Anton Wilson:  
-Colon. Slash. Slash. W W W dot t c p dot c o m slash percentage sign seven, and then the only capital in it, a big capital E, and then back to lowercase again. Prime eight, the number eight. Slash raw. My God. Dot HTML.
+Colon. Slash. Slash. W W W dot t c p dot c o m slash percentage sign seven, and then the only capital in it, a big capital E, and then back to lowercase again. Prime eight, the number eight. Slash R A W.
+
+[00:48:16] Art Bell:  
+My God.
+
+[00:48:17] Robert Anton Wilson:  
+Dot HTML.
 
 [00:48:19] Art Bell:  
 We're gonna have to do something about that.
@@ -1373,13 +1379,19 @@ I know. It's getting to the point where I'm too old to care anymore. Okay.
 Well, I just-I thought the vampire thing was so interesting. I thought maybe we could get some werewolves to call in.
 
 [01:31:32] Art Bell:  
-Werewolves are hard, but I'm willing to try it. Okay. All right. Thank you. Werewolves are hard. Now, vampires are easier. Why would that be? Werewolves may be. Any werewolves out there? I would like to interview a werewolf. I've interviewed quite a number of vampires, but I think never a werewolf. Which could be also construed to be a shapeshifter, huh? East of the Rockies, you're on the air. Good morning. Hello.
+Werewolves are hard, but I'm willing to try it. Okay. All right. Thank you. Werewolves are hard. Now, vampires are easier. Why would that be? Werewolves may be. Any werewolves out there? I would like to interview a werewolf. I've interviewed quite a number of vampires, but I think never a werewolf. Which could be also construed to be a shapeshifter, huh? East of the Rockies, you're on the air. Good morning.
 
 [01:32:06] Caller 19 (Philip):  
-Is this Art Bell?
+Hello. Is this Art Bell?
 
 [01:32:07] Art Bell:  
-It is. Yes. Who would this be?
+It is.
+
+[01:32:09] Caller 19 (Philip):  
+Yes.
+
+[01:32:09] Art Bell:  
+Who would this be?
 
 [01:32:11] Caller 19 (Philip):  
 This would be Philip from Granger, Texas.
@@ -1576,13 +1588,37 @@ About this situation, I completely disagree with the advice she gave you. So I j
 What do you disagree with?
 
 [01:45:23] Caller 21 (Marianne):  
-Well, even though she knows what it is and I don't, it was obvious you were upset about something during that time, and it doesn't really matter what it is. The fact that you would like to get even with this person, to me, it's kind of putting you to their level, and I don't care. I know you don't.
+Well, even though she knows what it is and I don't, it was obvious you were upset about something during that time, and it doesn't really matter what it is. The fact that you would like to get even with this person, to me, it's kind of putting you to their level, and I-
+
+[01:45:42] Art Bell:  
+I don't care.
+
+[01:45:43] Caller 21 (Marianne):  
+I know you don't.
 
 [01:45:44] Art Bell:  
-I don't care. I believe in revenge. I know, but I. Do unto me and brother, I'm going to do unto you. You better get out of the way because I'm. I care about. I'm going to come after you, and I'm going to keep coming after you until I get you. That's my attitude. I know it's not Christian. I know this, but I mean,
+I don't care. I believe in revenge.
 
-[01:45:58] Caller 21 (Marianne):  
-I'm caring about you feeling that way. I understand. You've changed and grown so much in the last couple of years. You're real different than you used to be, and it's nice to see that and to experience that on the radio, especially of a male. And you know, there's different conditionings we go through in life. Some are the same. Some are female. Some are male. In my feeling, the male conditioning is just what you're saying. It's a heavy-duty male conditioning to get even, and as all I'm saying is, you need to let go of it. If you can find some way within your heart,
+[01:45:47] Caller 21 (Marianne):  
+I know, but I-
+
+[01:45:48] Art Bell:  
+Do unto me and brother, I'm going to do unto you. You better get out of the way because I'm-
+
+[01:45:51] Caller 21 (Marianne):  
+I care about-
+
+[01:45:52] Art Bell:  
+I'm going to come after you, and I'm going to keep coming after you until I get you. That's my attitude. I know it's not Christian.
+
+[01:45:57] Caller 21 (Marianne):  
+I know it is, but I mean, I'm caring about you feeling that way.
+
+[01:46:01] Art Bell:  
+I understand.
+
+[01:46:01] Caller 21 (Marianne):  
+You've changed and grown so much in the last couple of years. You're real different than you used to be, and it's nice to see that and to experience that on the radio, especially of a male. And you know, there's different conditionings we go through in life. Some are the same. Some are female. Some are male. In my feeling, the male conditioning is just what you're saying. It's a heavy-duty male conditioning to get even, and as all I'm saying is, you need to let go of it. If you can find some way within your heart,
 
 [01:46:33] Art Bell:  
 Not a chance.
@@ -2653,7 +2689,13 @@ Well, then it must be comforting for you to know you're not alone.
 It is kind of comforting. Actually, it's kind of alarming.
 
 [02:56:52] Art Bell:  
-Well, these things are real. People don't like to talk about them because they're criticized and ridiculed when they do. Look at poor Frances Barwood down in Phoenix. But the fact of the matter is these things are real. They really do happen. So I think that's why this is a home for that sort of thing. I mean, you're not laughed out here. I would laugh at you. You saw glowing orange light. Sure. Well, a lot of people.
+Well, these things are real. People don't like to talk about them because they're criticized and ridiculed when they do. Look at poor Frances Barwood down in Phoenix. But the fact of the matter is these things are real. They really do happen. So I think that's why this is a home for that sort of thing. I mean, you're not laughed at here. I wouldn't laugh at you. You saw glowing orange light? Sure.
+
+[02:57:19] Caller 29 (Chris):  
+Well-
+
+[02:57:19] Art Bell:  
+A lot of people-
 
 [02:57:20] Caller 29 (Chris):  
 It was a strange situation because I don't normally stay up late in the evening when this happened.

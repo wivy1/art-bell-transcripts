@@ -564,7 +564,13 @@ And
 or
 
 [00:58:24] Art Bell:  
-we're putting up a lot of plants out here, Andy, right now. A lot of plants with all these mirrors focused on a single point. I guess it's fairly efficient.
+we're putting up a lot of plants out here, Andy, right now. A lot of plants
+
+[00:58:26] Andrew Karam:  
+Oh.
+
+[00:58:27] Art Bell:  
+with all these mirrors focused on a single point. I guess it's fairly efficient.
 
 [00:58:34] Andrew Karam:  
 Yeah, it can be, but it's a great source of power for the places where it works, but not so great for all over. One of the things that really struck me was when I was preparing for a lecture for one of the classes I was teaching, and I was just looking at where the now what I want to say. I was just looking at where all the power generation goes in the United States, and I realized that more power is lost by or just in transmission than is used anywhere else. More than 50% of the power that we generate is lost just by passing through the power lines.

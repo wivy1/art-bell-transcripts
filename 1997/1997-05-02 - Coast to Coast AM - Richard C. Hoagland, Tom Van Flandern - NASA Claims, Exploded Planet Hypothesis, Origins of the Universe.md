@@ -524,7 +524,31 @@ I remember that
 [00:53:06] Richard C. Hoagland:  
 We had a bunch of shirt sleeve guys, both in the press corps and in the engineering, you know, groups of NASA, hanging around monitors. I mean, I spent more sleepless nights at JPL up until I got to know a guy named Art Bell, watching data coming in from all over the solar system live, and not one person waived the proprietary rule. 
 
-Well, how do they? How would you get around this apparent paradox? How could you have the same science rules in place and yet have live data then and not have live data now? The answer comes down to NASA's cute little definition of yeah, because in those contracts the data was the high quality, full resolution stuff the scientists would ultimately analyze. Right. What they put out over TV over even before NASA Select over the monitors at JPL and the quick and dirty conversions. Was quick and dirty reduced NTSC 525-line resolution? Sure. I understand. Which technically, like a lawyer, didn't qualify as data. It was public relations. Now, there's no reason with. I mean, there's incredible algorithms around us. Oh, I know. We got laptops. We got the internet. We can see pictures from anywhere on Earth and off Earth in microseconds.
+Well, how do they? How would you get around this apparent paradox? How could you have the same science rules in place and yet have live data then and not have live data now? The answer comes down to NASA's cute little definition of yeah, because in those contracts the data was the high quality, full resolution stuff the scientists would ultimately analyze.
+
+[00:53:52] Art Bell:  
+Right.
+
+[00:53:53] Richard C. Hoagland:  
+What they put out over TV over even before NASA Select over the monitors at JPL and the network
+
+[00:53:58] Art Bell:  
+The quick and dirty conversions.
+
+[00:54:00] Richard C. Hoagland:  
+Was quick and dirty reduced NTSC 525-line resolution.
+
+[00:54:03] Art Bell:  
+Sure. Sure. I understand.
+
+[00:54:06] Richard C. Hoagland:  
+Which technically, like a lawyer, didn't qualify as data. It was public relations. Now, there's no reason with. I mean, there's incredible algorithms around us, you know.
+
+[00:54:19] Art Bell:  
+Oh, I know.
+
+[00:54:19] Richard C. Hoagland:  
+We got laptops. We got the internet. We can see pictures from anywhere on Earth and off Earth in microseconds.
 
 [00:54:25] Art Bell:  
 So you're saying that data could easily, technically, be converted nearly immediately.
@@ -1061,7 +1085,13 @@ Good morning, everybody. Dr. Van Flandern, Tom Van Flandern is my guest, along w
 It is as follows. Your guests are being deceptive. If these clowns, Baxter's words, don't want to mention Comet Halley, I will. In March of 1986, three spacecraft swung by Comet Halley, Vega One, Vega Two, and Giotto or something, G I O T T O must have been Italian. All took many images of Comet Halley's nucleus from both long range and close in. and close in. As a matter of fact, Giotto was able to resolve features on Comet Halley's nucleus down to the 200 meter level, and not one, repeat not one of the many hundreds of images taken both near and far revealed anything other than one solitary nucleus, 16 kilometers by 7.5 kilometers by 8 kilometers. I can understand Richard not wanting to mention this hard data, but your astronomer should be ashamed of himself for withholding this information from your listeners. Don't take my word for it though. In depth articles on Comet Halley flybys can be found in March 1987 issue of Sky and Telescope and the June '87 issue of Astronomy Magazine. Would you have both of these gentlemen comment on this?
 
 [01:34:37] Richard C. Hoagland:  
-Well, first of all, let me say that I appreciate this faxer. He makes an extremely important point, and it's only because we have so much to cover, and the clock is ticking, and you wanted to cover several different subjects in moderate depth as opposed to great detail. Sure. That Tom and I have not gotten into this, but in fact, this is a pretty astonishingly interesting example of where Van Flandern, in fact, could be right. And I'll let Tom start, and then if there are any things to fill in on, I will add a couple of tidbits. But this is a very interesting case of where the exception may prove the rule.
+Well, first of all, let me say that I appreciate this faxer. He makes an extremely important point, and it's only because we have so much to cover, and the clock is ticking, and you wanted to cover several different subjects in moderate depth as opposed to great detail.
+
+[01:34:55] Art Bell:  
+Sure.
+
+[01:34:55] Richard C. Hoagland:  
+That Tom and I have not gotten into this, but in fact, this is a pretty astonishingly interesting example of where Van Flandern, in fact, could be right. And I'll let Tom start, and then if there are any things to fill in on, I will add a couple of tidbits. But this is a very interesting case of where the exception may prove the rule.
 
 [01:35:15] Art Bell:  
 All right, Tom.
@@ -1403,7 +1433,19 @@ Where we would find out
 The Atlanteans
 
 [01:51:55] Richard C. Hoagland:  
-Were in fact the creation of creators. Yes, yes, yes. In ten in 2010, having given him this neat new place where life could be cultivated. Yes. In the solar system, other than the Earth,
+Were in fact the creation of creators. Yes, yes, yes. In ten in 2010, having given him this neat new place where life could be cultivated.
+
+[01:52:07] Art Bell:  
+Yes.
+
+[01:52:08] Richard C. Hoagland:  
+In the solar system,
+
+[01:52:09] Art Bell:  
+Yes.
+
+[01:52:09] Richard C. Hoagland:  
+Other than the Earth,
 
 [01:52:10] Art Bell:  
 Right?
@@ -1912,7 +1954,13 @@ It's obvious they didn't know what they were looking at.
 Right.
 
 [02:22:52] Richard C. Hoagland:  
-Now they come back to Houston. They are debriefed and they say we saw the damnedest thing. Yeah. And the guys that are debriefing them write this all down and a few days later they say, did you ever find out what we saw? And the answer comes back, you don't want to know. End of discussion. Doesn't mean they know.
+Now they come back to Houston. They are debriefed and they say we saw the damnedest thing.
+
+[02:22:57] Art Bell:  
+Yeah.
+
+[02:22:58] Richard C. Hoagland:  
+And the guys that are debriefing them write this all down and a few days later they say, did you ever find out what we saw? And the answer comes back, you don't want to know. End of discussion. Doesn't mean they know.
 
 [02:23:10] Art Bell:  
 No.
@@ -1957,10 +2005,22 @@ Yeah, but see him
 At at at at his word.
 
 [02:24:24] Art Bell:  
-Yeah, but his good college try is admittedly, in his own words, because of not scientific interest, but public interest. And our and our. Yes, oh yes, it does. When NASA
+Yeah, but his good college try is admittedly, in his own words, because of not scientific interest, but public interest.
 
-[02:24:35] Richard C. Hoagland:  
-Sets down a goal,
+[02:24:32] Richard C. Hoagland:  
+Well, it doesn't matter.
+
+[02:24:32] Art Bell:  
+And our- and our-
+
+[02:24:33] Richard C. Hoagland:  
+Doesn't matter.
+
+[02:24:34] Art Bell:  
+Well, yes, it- oh yes, it does.
+
+[02:24:34] Richard C. Hoagland:  
+Once NASA sets down a goal,
 
 [02:24:36] Art Bell:  
 Yes, it does matter.
@@ -2261,7 +2321,19 @@ The problem is, how do we get a chunk of this planet into a laboratory onto the 
 That's true.
 
 [02:41:42] Richard C. Hoagland:  
-You can't do it by remote sensing. Now, what you can do, and this is a very interesting, and this is a brilliantly interesting idea, you could take some of these meteors, meteorites that they're finding, like the guy that fell from Mars, so called. Yep. And you could apply this analysis to the chunks that fall to Earth, and who knows what we might find? It's such an interesting idea. I will be thinking now as I go to sleep this morning about who I can call up to maybe start the process to get something like this done.
+You can't do it by remote sensing. Now, what you can do, and this is a very interesting, and this is a brilliantly interesting idea, you could take some of these meteors, meteorites that they're finding, like the guy that fell from Mars, so called.
+
+[02:41:56] Art Bell:  
+Yep.
+
+[02:41:57] Richard C. Hoagland:  
+And you could apply this analysis to the chunks that fall to Earth,
+
+[02:42:01] Art Bell:  
+Oh.
+
+[02:42:02] Richard C. Hoagland:  
+And who knows what we might find? It's such an interesting idea. I will be thinking now as I go to sleep this morning about who I can call up to maybe start the process to get something like this done.
 
 [02:42:13] Art Bell:  
 All right, I wanted to pass something on to you. By the way, a lady called the other night and said, "Guess what? My son or daughter-I can't recall which-just won a science award in school based on Richard C. Hoagland's experiment on growing grass on a turntable."

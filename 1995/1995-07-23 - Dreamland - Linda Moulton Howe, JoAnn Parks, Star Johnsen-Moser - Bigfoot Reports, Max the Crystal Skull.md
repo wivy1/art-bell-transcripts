@@ -419,10 +419,10 @@ Hi. Where are you?
 In Medford, Oregon.
 
 [00:35:45] Art Bell:  
-Oh, Medford, Oregon. All right. Yes.
+Oh, Medford, Oregon. All right.
 
 [00:35:47] Caller 2:  
-The question I have is that as far as the scientific measurements of the skull and all that,
+Yes. The question I have is that as far as the scientific measurements of the skull and all that,
 
 [00:35:57] JoAnn Parks:  
 Right?
@@ -815,10 +815,10 @@ Hi, Robert.
 JoAnn.
 
 [00:54:50] JoAnn Parks:  
-Yes. Yes.
+Yes.
 
 [00:54:51] Caller 8 (Robert):  
-Are you within near presence of Max?
+Yes. Are you within near presence of Max?
 
 [00:54:55] JoAnn Parks:  
 Yes, I am.

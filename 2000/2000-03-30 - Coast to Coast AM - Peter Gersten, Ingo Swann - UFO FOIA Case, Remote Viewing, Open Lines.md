@@ -2495,7 +2495,13 @@ Why?
 Well, no. Well, at rendering plants you skin calves and then you sell the hides. You know the tanning. You know to get tanned and everything like that.
 
 [02:52:22] Art Bell:  
-Right. Right. Okay. But what about no blood in the heart?
+Right. Right. Okay.
+
+[02:52:23] Caller 4:  
+But, uh-
+
+[02:52:24] Art Bell:  
+What about no blood in the heart?
 
 [02:52:25] Caller 4:  
 Okay, now that I can explain that too.
@@ -2537,7 +2543,13 @@ Virtually. He said virtually none. Is what he said.
 Well, I think it's just it probably was hardened.
 
 [02:53:16] Art Bell:  
-Hardened, okay. Well, so you have explained that then. Yeah. One more.
+Hardened, okay. Well, so you have explained that then.
+
+[02:53:20] Caller 4:  
+Yeah.
+
+[02:53:20] Art Bell:  
+One, one more.
 
 [02:53:21] Caller 4:  
 But if they were, if they're able to.

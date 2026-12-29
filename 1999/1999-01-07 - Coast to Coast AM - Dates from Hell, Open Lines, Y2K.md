@@ -34,10 +34,16 @@ All right. Have you ever had a date from hell?
 A date from hell?
 
 [00:16:55] Art Bell:  
-Yeah. Steve, turn your radio off? See, otherwise this will turn into the call.
+Yeah. Steve, turn your radio off? See, otherwise
+
+[00:16:58] Caller 1 (Steve):  
+Okay.
+
+[00:16:58] Art Bell:  
+This will turn into the call.
 
 [00:16:59] Caller 1 (Steve):  
-Okay, it's off. Yeah. No. I like I was saying the kind of a semantic thing. When people think date from hell, it's like in my case being a male would be her. She was the date from hell. But most of the dates from hell that I've had were because you know coming up is when you're younger, you know, dating, because I didn't know what to do. I didn't know what to say, and you're exploring the whole thing and it can be a real nightmare where you're not going to be able to do it. That is hellish. You're just sitting there agonizing what do I do? What do I say?
+Okay, it's off. Yeah, and I, like I was saying the kind of a semantic thing. When people think date from hell, it's like in my case being a male would be her. She was the date from hell. But most of the dates from hell that I've had were because you know coming up is when you're younger, you know, dating, because I didn't know what to do. I didn't know what to say, and you're exploring the whole thing and it can be a real nightmare where you're not going to be able to do it. That is hellish. You're just sitting there agonizing what do I do? What do I say?
 
 [00:17:33] Art Bell:  
 I know. I know. And the longer you sit there not knowing what to say, she's probably sitting there thinking to herself, what's with this guy?
@@ -280,7 +286,7 @@ Hello, is this Art Bell?
 This is me. Yes.
 
 [00:28:48] Caller 4:  
-Hi. Oh, should I turn on my radio?
+Hi. Oh, should I turn down my radio?
 
 [00:28:50] Art Bell:  
 Turn it off, actually.

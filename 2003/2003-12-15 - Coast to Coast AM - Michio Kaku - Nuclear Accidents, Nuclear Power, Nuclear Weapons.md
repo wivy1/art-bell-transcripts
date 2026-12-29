@@ -314,10 +314,16 @@ How you doing, man?
 Okay.
 
 [00:36:54] Caller 5 (Garrett):  
-I just wanted to kind of ask you about, you know, everybody's all glad about the Saddam thing and everybody's pretty happy, but I just kind of want a question about the extremists who were very devoted to Saddam. Yeah. And how the outcome of this may affect their the rest of their lives and well, our lives.
+I just wanted to kind of ask you about, you know, everybody's all glad about the Saddam thing and everybody's pretty happy, but I just kind of want a question about the extremists who were very devoted to Saddam.
 
-[00:37:13] Art Bell:  
-You know, I don't know if you saw today there was a video, of course, of a lot of the people in the Tikrit area, who were loyalists and they were not out celebrating and shooting in the air. They were not happy campers at all. So I'm guessing that Saddam spread a lot of money around in his hometown, and so he had a lot of pretty loyal friends there. I mean, he-that's where the money got spread. He was from Tikrit, so the extra monies went to Tikrit, and they had good roads and good living conditions. And he took care of his own, so they're not so happy.
+[00:37:07] Art Bell:  
+Yes.
+
+[00:37:07] Caller 5 (Garrett):  
+And how the outcome of this may affect their, the rest of their lives and, and our lives.
+
+[00:37:12] Art Bell:  
+Well, you know, I don't know if you saw today there was a video, of course, of a lot of the people in the Tikrit area, who were loyalists and they were not out celebrating and shooting in the air. They were not happy campers at all. So I'm guessing that Saddam spread a lot of money around in his hometown, and so he had a lot of pretty loyal friends there. I mean, he-that's where the money got spread. He was from Tikrit, so the extra monies went to Tikrit, and they had good roads and good living conditions. And he took care of his own, so they're not so happy.
 
 [00:37:47] Caller 5 (Garrett):  
 Because I kind of think about this. Will be the last thing I'll say. Like you can remove a queen from a ant bed, but you know you still got all the ants. So I don't know, but it was good talking to you, man. I had a dream last night. I talked to you, so that's pretty cool.

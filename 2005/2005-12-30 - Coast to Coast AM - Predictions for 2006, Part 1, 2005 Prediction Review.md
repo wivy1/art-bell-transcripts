@@ -2644,7 +2644,13 @@ I'll be darned. All right, my friend, you have a prediction, no doubt, for the y
 Yeah, being from Phoenix, I have a-I keep getting this reoccurring vision, and it's of a terrorist attack in the downtown Phoenix area. A, I'd say it like a suitcase-type nuke explosion, and I believe there's going to be a terrorist attack in Phoenix.
 
 [01:55:33] Art Bell:  
-Got it. Any, you know, since you live in Phoenix, I would think such a prediction, you know, if it's a recurring vision, would be enough to cause one to go elsewhere.
+Got it.
+
+[01:55:33] Caller 49 (Bob):  
+Coming year.
+
+[01:55:35] Art Bell:  
+Any, you know, since you live in Phoenix, I would think such a prediction, you know, if it's a recurring vision, would be enough to cause one to go elsewhere.
 
 [01:55:47] Caller 49 (Bob):  
 Actually, part of the vision is I'm actually driving, and I see the mushroom cloud appear on the horizon in the Phoenix area as I'm coming into Phoenix.

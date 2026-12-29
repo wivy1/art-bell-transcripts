@@ -1226,7 +1226,7 @@ And I know it's always the hardest part of what you do to understand when someth
 I know it time is a very difficult thing. There's been times that I've been on it to the day, and there's other times I've been off years. You see a vision, you have to look for some kind of signs. If you see a newspaper, it's great because you can get a date. Or if you see a license plate, you can get a year of the tags of the car. Or you know, there's different things that you can look for. And I train myself to always be observant, but it's very difficult at best. But what I said earlier, how I usually see things in stages. You know, when this happens, and the next thing happens, and then the next thing happens.
 
 [02:16:41] Art Bell:  
-You've always given it to me that way. Yes.
+Yes. You've always given it to me that way. Yes.
 
 [02:16:43] Gordon-Michael Scallion:  
 Yeah. So based on that, I can get a sense, at least, of the time. And the sense was is that when terrorism hit the United States, that we were in the last stages of it. In other words, last stages would be you know within a couple of years. And so I think that we're in that window here. I think next year is going to be a very difficult year for the whole planet.

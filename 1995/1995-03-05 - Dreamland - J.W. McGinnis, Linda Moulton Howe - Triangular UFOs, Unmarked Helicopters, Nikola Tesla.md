@@ -384,7 +384,13 @@ Oh, absolutely. That's been confirmed, you know, very thoroughly, because when h
 Well, you say it produced that many miles away a glow. Was there anybody there actually confirming that?
 
 [00:33:29] J.W. McGinnis:  
-Oh, yeah. On the other end, there was. Sure. There was. Yeah, and you know, you're talking 50 50-watt bulbs. You're talking 250 watts.
+Oh, yeah. On the other end, there was. Sure.
+
+[00:33:31] Art Bell:  
+There was.
+
+[00:33:32] J.W. McGinnis:  
+Yeah, and you know, you're talking 50 50-watt bulbs. You're talking 250 watts.
 
 [00:33:38] Art Bell:  
 I thought it was 250 50-watt bulbs.
@@ -1338,7 +1344,13 @@ All right, we're going to have to do another show and get into this. Sounds like
 About a week after this, several of our neighbors said they received visits from men in dark blue cars, asking about the property that this station is located on, things like who has access to the area, and who the other people in the area are. It was weird, and I've never thought about it till now. Thanks." And he's a ham radio operator, as am I in Billings, Montana. What do you think they found?
 
 [01:37:49] J.W. McGinnis:  
-Well, I'll tell you, they could have easily have found some sort of transmitting device that may have been working. The idea that intrigues me is that it did have a probe on it, did have some directional quality to it, and then when they say they have intercepted that, that, that wave, they're experiencing what I've experienced. Exactly. Could be some early work in that field, Art.
+Well, I'll tell you, they could have easily have found some sort of transmitting device that may have been working. The idea that intrigues me is that it did have a probe on it, did have some directional quality to it, and then when they say they have intercepted that, that, that wave, they're experiencing what I've experienced.
+
+[01:38:14] Art Bell:  
+Exactly.
+
+[01:38:14] J.W. McGinnis:  
+Could be some early work in that field, Art.
 
 [01:38:17] Art Bell:  
 And then, and then, you know, very interesting. You got guys in blue suits. They don't move for small reasons, you know.

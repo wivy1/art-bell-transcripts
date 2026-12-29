@@ -811,7 +811,13 @@ Oh, sure.
 Okay, and one last thing: what is the alternate states of America. I wondered. It sounds to me like another dimension or another timeline. What do you think?
 
 [00:56:56] Art Bell:  
-The alternate states of America. You heard that? Yeah. No, but if there is another timeline and you know a parallel dimensional universe, then it's entirely possible. But I doubt they would call themselves the alternate states of America. They would call themselves the United States of America. But it might be a very different U.S.
+The alternate states of America.
+
+[00:56:58] Caller 7:  
+Have you ever heard that? Yeah.
+
+[00:57:00] Art Bell:  
+No, but if there is another timeline and you know a parallel dimensional universe, then it's entirely possible. But I doubt they would call themselves the alternate states of America. They would call themselves the United States of America. But it might be a very different U.S.
 
 [00:57:18] Caller 7:  
 Okay. Talk to you later. Thank you very much.
@@ -2218,16 +2224,40 @@ Okay, well, I just had one little comment about the Roswell incident. Yes, somet
 Well, if you're worried about our officialdom with regard to nuclear weapons, you better look at what's going on over in Russia. That'll really scare the hell out of them.
 
 [01:54:43] Caller 18 (Ray):  
-With the suitcase nukes and everything.
+With the suitcase nukes and everything disappearing.
 
 [01:54:44] Art Bell:  
-Oh man, 100 of them. Yeah. What would you if you had a suitcase nuke? What would you do with it?
+Oh man, 100 of them.
+
+[01:54:46] Caller 18 (Ray):  
+Yeah.
+
+[01:54:47] Art Bell:  
+What would you- if you had a suitcase nuke,
+
+[01:54:50] Caller 18 (Ray):  
+Yeah.
+
+[01:54:50] Art Bell:  
+What would you do with it?
 
 [01:54:52] Caller 18 (Ray):  
-Boy, that's hard question. Personally, I wouldn't want one.
+Boy, that's hard question.
+
+[01:54:54] Art Bell:  
+I know.
+
+[01:54:54] Caller 18 (Ray):  
+Personally, I wouldn't want one.
 
 [01:54:57] Art Bell:  
-Well, I know, but let's say you were given one. Yeah. Right. Free of charge. Suitcase nuke. It's all yours.
+Well, I know, but let's say you were given one.
+
+[01:54:59] Caller 18 (Ray):  
+Yeah.
+
+[01:55:00] Art Bell:  
+Right. Free of charge. Suitcase nuke. It's all yours.
 
 [01:55:06] Caller 18 (Ray):  
 Well, I don't know. That's a question I can't even answer. I can't even imagine having something like that. That's just.
@@ -2383,10 +2413,10 @@ Totally cool.
 Fifteen and fifteen is thirty.
 
 [02:00:45] Art Bell:  
-Like bank error in your favor, like in Monopoly. All right, thank you very much. That's pretty cool. I'm going to have to give that a try. Have any of the rest of you ever done that? You find money, change, small change, pennies even, and put it in your right shoe, and then within a day or two, money will come to you through somewhat you know unexpected way. Somebody will hand you money, bank error in your favor, whatever. You will make money. I've always had a thing about pennies, and I always, always, always pick them up. Very important to me. I feel as though if I ever leave a penny, I know this is you know very superstitious, but if I ever leave a penny, I think that I will have terrible financial trouble, so I don't do it. I always pick up pennies. Wildcard line, you're on the air.
+Like bank error in your favor, like in Monopoly. All right, thank you very much. That's pretty cool. I'm going to have to give that a try. Have any of the rest of you ever done that? You find money, change, small change, pennies even, and put it in your right shoe, and then within a day or two, money will come to you through somewhat you know unexpected way. Somebody will hand you money, bank error in your favor, whatever. You will make money. I've always had a thing about pennies, and I always, always, always pick them up. Very important to me. I feel as though if I ever leave a penny, I know this is you know very superstitious, but if I ever leave a penny, I think that I will have terrible financial trouble, so I don't do it. I always pick up pennies. Wildcard line, you're on the air. Hi.
 
 [02:01:45] Caller 20 (Steve):  
-Hi. Yes.
+Yes.
 
 [02:01:46] Art Bell:  
 Good morning.
@@ -3166,10 +3196,22 @@ As a matter of fact, now I'm glad you mentioned that. Do you mind if I take a se
 I'd be delighted.
 
 [02:23:26] Art Bell:  
-There was a UFO that appeared over Las Vegas this last Friday, and I received a whole bunch of faxes and email about it. And finally, somebody sent me a photograph taken from a video shot of what appeared over Las Vegas, and it's on my website right now. And thank you for reminding me. So anybody who wants to see, yeah, right. Anybody who wants to see what appeared over Las Vegas, it's at `www.artbell.com`. Thank you. Oh, you're welcome.
+There was a UFO that appeared over Las Vegas this last Friday, and I received a whole bunch of faxes and email about it. And finally, somebody sent me a photograph taken from a video shot of what appeared over Las Vegas, and it's on my website right now. And thank you for reminding me. So anybody who wants to see-
+
+[02:23:45] Caller 25 (Sachidananda):  
+Wow.
+
+[02:23:46] Art Bell:  
+Yeah, right. Anybody who wants to see what appeared over Las Vegas, it's at `www.artbell.com`. Thank you.
+
+[02:23:54] Caller 25 (Sachidananda):  
+Oh, you're welcome.
+
+[02:23:55] Art Bell:  
+Anyway.
 
 [02:23:56] Caller 25 (Sachidananda):  
-Anyway, so you know the sarcophagus figures into this thing because you see the pyramid was an initiation place to show people that to transcend from becoming the consciousness, the being trapped within inside physical reality, to get them to so more or less die, and when they die, not literally but figuratively, and when they died, they realized that all of physical reality is contained within consciousness. Actually, the reverse. That's what I mean by the pyramid in the eye.
+So you know the sarcophagus figures into this thing because you see the pyramid was an initiation place to show people that to transcend from becoming the consciousness, the being trapped within inside physical reality, to get them to so more or less die, and when they die, not literally but figuratively, and when they died, they realized that all of physical reality is contained within consciousness. Actually, the reverse. That's what I mean by the pyramid in the eye.
 
 [02:24:29] Art Bell:  
 How many people are in this? I presume it is a secret brotherhood.
@@ -3391,7 +3433,13 @@ Yes.
 In other words, if one of the 50 or so parts, the component parts in the pacemaker, malfunctions,
 
 [02:36:43] Art Bell:  
-They're out. They're dead. They're dead. Yeah.
+They're out of it.
+
+[02:36:43] Caller 27:  
+They're dead.
+
+[02:36:44] Art Bell:  
+They're dead. Yeah.
 
 [02:36:45] Caller 27:  
 So over the years, I had tried to come up with some means to find a way to build a redundancy system for those who are totally pacemaker dependent, such as myself. And I finally was able to do this in 1983. I had the system implanted, and since that time, the system has kept me alive. And when one event, when two pacemakers malfunctioned, and they malfunctioned in such a manner they were firing intermittently to keep the heart going.
@@ -4141,10 +4189,16 @@ And then every time I called, I would get this thought from your mind, obsessed 
 No.
 
 [03:07:16] Caller 34 (Ten):  
-Promise.
+You promise?
 
 [03:07:16] Art Bell:  
-Yes. No, I would never do such a thing. Promise. Yes, I do.
+Yes. No, I would never do such a thing.
+
+[03:07:19] Caller 34 (Ten):  
+Promise.
+
+[03:07:20] Art Bell:  
+Yes, I do.
 
 [03:07:21] Caller 34 (Ten):  
 Swear on something you consider holy.

@@ -393,10 +393,10 @@ Yeah, that's right, that's right. So, you built this company beginning of how lo
 It was started three years just under. We launched it publicly just under three years ago. It went public. Goodness, 14 months ago.
 
 [00:50:34] Art Bell:  
-14 months ago. Yeah.
+14 months ago.
 
-[00:50:36] Joe Firmage:  
-And it's really a stunningly phenomenal company. A 2,100 brilliant people who it's certainly been my pleasure to serve with. They will do great things.
+[00:50:35] Joe Firmage:  
+Yeah. And it's really a stunningly phenomenal company. A 2,100 brilliant people who it's certainly been my pleasure to serve with. They will do great things.
 
 [00:50:46] Art Bell:  
 But it is rumored the worth of which is like $300 million or more.
@@ -1156,10 +1156,16 @@ Well, we'd love to help you. We have a lot of bandwidth and we can handle it.
 Yeah. So the hypothesis that this book presents is pretty, pretty sweeping. It's about as sweeping as they come, and because of that, it is bound to contain errors. A work of that scale simply cannot be perfect ever.
 
 [02:16:18] Art Bell:  
-Be sure the debunkers will find those and toss them in your face.
+Be assured the debunkers will find those and toss them in your face.
+
+[02:16:21] Joe Firmage:  
+Sure. Sure.
+
+[02:16:22] Art Bell:  
+Sure.
 
 [02:16:22] Joe Firmage:  
-Sure. And the promise that I've made with everybody is that whatever isn't true on that site will be corrected or removed. And the editor is me. So, who you know, I will listen to all arguments. If I've done something in error, or if a document is proved genuine or fake or whatever, it'll all get truthfully reported.
+And I'll- and the promise that I've made with everybody is that whatever isn't true on that site will be corrected or removed. And the editor is me. So, who you know, I will listen to all arguments. If I've done something in error, or if a document is proved genuine or fake or whatever, it'll all get truthfully reported.
 
 [02:16:43] Art Bell:  
 You referred earlier to a book that you recommended by Eugene Linden, "The Future in Plain Sight: Nine Clues to the Coming Instability."
@@ -1273,10 +1279,10 @@ Yes, you have. So those are the two books, and the way I can check this is if `A
 In other words, you want to bring people down the same rough trail you've been down.
 
 [02:32:01] Joe Firmage:  
-Right.
+Right. Right.
 
 [02:32:02] Art Bell:  
-Right. Sure.
+Okay. Sure.
 
 [02:32:03] Joe Firmage:  
 And it will whether you believe my hypothesis or not, you'll at least have to confront the same set of knowledge I've confronted, and if you come to a different conclusion, that's great. In fact, if I need to learn something because I've missed it. Wonderful. So that's the proposition, and each time we do this publicly together, something you can do because you're empowered with the web browser and you can make choices yourself. I think what we will start here is a process that over the next year can take increasingly big steps to leverage the power of a direct worldwide communication system to motivate action and to act coherently, and in so doing, learn things and accomplish things.

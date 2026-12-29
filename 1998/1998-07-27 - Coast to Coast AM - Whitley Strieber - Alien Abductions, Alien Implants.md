@@ -1784,7 +1784,13 @@ Yeah, and it's really beautiful. There's a sort of a streak of light down one si
 Ah, indeed. That's right. Believe me, we have the Milky Way from one horizon to the other.
 
 [01:48:59] Whitley Strieber:  
-That is the Milky Way, then. Yeah, yeah, it's really wonderful.
+That is the Milky Way, then.
+
+[01:49:01] Art Bell:  
+Yeah, yeah, yeah.
+
+[01:49:02] Whitley Strieber:  
+It's really wonderful.
 
 [01:49:04] Art Bell:  
 Yeah, it's amazing.
@@ -2832,7 +2838,13 @@ You need not describe this each time.
 Okay.
 
 [03:06:32] Art Bell:  
-We know who you are. Okay. Claim to be.
+We know who you are.
+
+[03:06:33] Caller 20 (Yhoen):  
+Okay.
+
+[03:06:33] Art Bell:  
+Or claim to be.
 
 [03:06:34] Caller 20 (Yhoen):  
 Yes. Well, I will be revealed to the world as such in no uncertain terms very soon.

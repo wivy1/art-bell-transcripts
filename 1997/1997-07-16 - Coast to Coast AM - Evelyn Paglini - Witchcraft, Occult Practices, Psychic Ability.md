@@ -2113,16 +2113,16 @@ I certainly will do that, and I thank you very much.
 You're welcome.
 
 [03:05:26] Art Bell:  
-All right, thank you. Wildcard line, you're on air with Dr. Evelyn Paglini.
+All right, thank you. Wildcard line, you're on air with Dr. Evelyn Paglini. Hello.
 
-[03:05:32] Caller 21:  
+[03:05:33] Caller 21:  
 Hello.
 
-[03:05:33] Art Bell:  
-Hello. Hello. Hello.
+[03:05:34] Art Bell:  
+Hello.
 
 [03:05:35] Caller 21:  
-My, not really a question. It's kind of a situation. What it is is that I was living with somebody who committed suicide, and as a person that, well, we were very much in love, and I had decided to things had gotten kind of possessive and obsessive.
+Hello. My, it's not really a question. It's kind of a situation. What it is is that I was living with somebody who committed suicide, and as a person that, well, we were very much in love, and I had decided to things had gotten kind of possessive and obsessive.
 
 [03:05:58] Art Bell:  
 Yes.

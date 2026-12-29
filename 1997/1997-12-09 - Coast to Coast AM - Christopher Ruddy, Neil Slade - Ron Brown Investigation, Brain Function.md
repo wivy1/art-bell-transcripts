@@ -272,7 +272,13 @@ Well, certainly in the case of Brown, because Brown was a member of the cabinet,
 Yes.
 
 [00:23:40] Christopher Ruddy:  
-And this was going to be the dry run for preparing for the death of a president under tragic or violent circumstances. And they screwed it up apparently, or decided they weren't going to do the proper thing. And in fact, they didn't even bother doing an autopsy. And it's a very bizarre set of circumstances, but Hause, and I think that the point here too we have to underscore. You've been in the military. Yes. You're an Air Force guy.
+And this was going to be the dry run for preparing for the death of a president under tragic or violent circumstances. And they screwed it up apparently, or decided they weren't going to do the proper thing. And in fact, they didn't even bother doing an autopsy. And it's a very bizarre set of circumstances, but Hause, and I think that the point here too we have to underscore. You've been in the military.
+
+[00:24:07] Art Bell:  
+Yes.
+
+[00:24:07] Christopher Ruddy:  
+You're an Air Force guy.
 
 [00:24:09] Art Bell:  
 Air Force medic, actually.
@@ -2204,7 +2210,13 @@ Well, like what Richard Hoagland talks about, Phoenix, the pyramid rising out of
 Yes.
 
 [02:35:49] Caller 6 (Vince):  
-FEMA has a pyramid as part of their official seal. Yes. It's all this, you know. That's why I say the March 13th UFO thing in Phoenix is so strange. It's so bizarre.
+FEMA has a pyramid as part of their official seal.
+
+[02:35:53] Art Bell:  
+Yes.
+
+[02:35:53] Caller 6 (Vince):  
+It's all this, you know. That's why I say the March 13th UFO thing in Phoenix is so strange. It's so bizarre.
 
 [02:36:01] Art Bell:  
 It is all of that, but I thank you, Vince. I fail to see the connection to FEMA. I frankly fail to see a great connection to Egypt. I do agree it is the greatest modern UFO mystery of contemporary times. With that statement, I agree, and it kind of went downhill after that, in my opinion. West of the Rockies, you're on the air. Hi.

@@ -1778,13 +1778,13 @@ This demonstration chip I go to the fabricators, and this only makes 25 nanowatt
 Okay, how would you imagine that this device would become practical?
 
 [02:31:24] Caller 28 (Charles):  
-Well, later on, when in being able to,
+Well, later on, when-
 
-[02:31:27] Art Bell:  
-For example, even produce
+[02:31:26] Art Bell:  
+In being able to, for example, even produce milliwatts?
 
-[02:31:30] Caller 28 (Charles):  
-Milliwatts. Well, when the design was optimized and taken from the microscopic scale to the nanotechnology level, its output would increase, and I expect an ultimate design limit of 100 watts per square centimeter room temperature. When you have the, you could get 50 billion diodes in a square centimeter, and I expect a billionth of a watt each.
+[02:31:31] Caller 28 (Charles):  
+Well, when the design was optimized and taken from the microscopic scale to the nanotechnology level, its output would increase, and I expect an ultimate design limit of 100 watts per square centimeter room temperature. When you have the, you could get 50 billion diodes in a square centimeter, and I expect a billionth of a watt each.
 
 [02:31:56] Art Bell:  
 I can imagine such a thing might be possible.

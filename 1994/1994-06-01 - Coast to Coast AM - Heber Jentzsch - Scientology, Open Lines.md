@@ -1804,6 +1804,9 @@ What I'd do, I'd remove the sanctions and give the military leaders there a two-
 [02:18:26] Art Bell:  
 So you'd telegraph your punch that way, huh?
 
+[02:18:28] Caller 25 (Jeremiah):  
+Hmm?
+
 [02:18:29] Art Bell:  
 You'd telegraph your punch.
 
@@ -2220,13 +2223,25 @@ I just want to.
 There is a little bit of late news, Kevin, on that score, and it is that the administration now seems to be conceding there will not be welfare reform this year; that there is not a consensus for reform, and so they're dropping it.
 
 [02:33:54] Caller 31 (Kevin):  
-Well, that's good. I just, I've called several times. I haven't had a chance to compliment you on your show. It's just awesome, awesome, awesome.
+Well, that's good. I just, I've called several times. I haven't had a chance to compliment you on your show. It's just awesome,
 
-[02:34:02] Art Bell:  
+[02:34:00] Art Bell:  
 Thank you.
 
+[02:34:00] Caller 31 (Kevin):  
+Awesome, awesome.
+
+[02:34:02] Art Bell:  
+Thank you. Thank you.
+
 [02:34:03] Caller 31 (Kevin):  
-Thank you. Thank you. You talked to me. We got on welfare, and then we got a little bit on Social Security, and you said that you're paying in as much Social Security as what you'll be getting out.
+Um,
+
+[02:34:04] Art Bell:  
+Thank you.
+
+[02:34:04] Caller 31 (Kevin):  
+You talked to me. We got on welfare, and then we got a little bit on Social Security, and you said that you're paying in as much Social Security as what you'll be getting out.
 
 [02:34:15] Art Bell:  
 Well, what I said is that the statistics turned around about a year ago, and now people, on average, pay in more than they ever have a chance to take out. Yes.
@@ -2491,7 +2506,10 @@ Sure, I did.
 No way, Gorbachev. He's a man of the century.
 
 [02:42:59] Art Bell:  
-Gorbachev. Who's that?
+Gorbachev?
+
+[02:42:59] Caller 34 (Bob):  
+He did that.
 
 [02:43:00] Art Bell:  
 Gorbachev?
@@ -2500,7 +2518,13 @@ Gorbachev?
 Yes, sir.
 
 [02:43:02] Art Bell:  
-Gorbachev is the guy who we should all. Yeah, right. Gorbachev. Gorbachev is still a communist. What are you talking about?
+Gorbachev is the guy who we should all...
+
+[02:43:04] Caller 34 (Bob):  
+Broke up communism.
+
+[02:43:05] Art Bell:  
+Yeah, right. Gorbachev. Gorbachev is still a communist. What are you talking about?
 
 [02:43:11] Caller 34 (Bob):  
 Well, he's a communist, but he broke up. He broke up the communist party because he wanted. He wanted free enterprise. He visited New York City, and his eyeballs flew out of his head.
@@ -2545,7 +2569,13 @@ Yeah, you know the second biggest lobbyist in California now.
 Oh, what would that be?
 
 [02:43:53] Caller 34 (Bob):  
-The AMA is number one. Yeah. Number number two lobbyist in California is the religious right wing of Robertson.
+The AMA is number one.
+
+[02:43:55] Art Bell:  
+Yes.
+
+[02:43:55] Caller 34 (Bob):  
+Number, number two lobbyist in California is the, the religious right wing of Robertson.
 
 [02:44:04] Art Bell:  
 Oh, Pat Robertson.

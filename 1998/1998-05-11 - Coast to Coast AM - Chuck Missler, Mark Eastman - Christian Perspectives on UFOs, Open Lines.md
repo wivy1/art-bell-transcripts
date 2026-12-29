@@ -1456,13 +1456,13 @@ Yeah, conception-it's a possibility. But I think it goes. I think Mark's on trac
 Yes. A common creator. But that could be back many dimensions. I mean, if we're going to talk about separate dimensions, then what we think of as our creator could be the creator of those who created us, or five generations or dimensions out. Are you all following me?
 
 [01:55:56] Chuck Missler:  
-I'm following the logical construction.
+I'm following the, the logical construction, yes.
 
-[01:55:58] Art Bell:  
-Yes. Yes.
+[01:55:59] Art Bell:  
+Yes.
 
 [01:55:59] Mark Eastman:  
-I think the one of the pillars upon which our book is built is an area of expertise that Chuck Missler has deals with the book of Genesis chapter 6, and I'd like to hear Chuck, for the benefit of your audience that has not had anybody really develop Genesis 6 from a Christian perspective, sort of give the overview of that and why it's relevant to UFOs and abductions.
+Art, I think the one of the pillars upon which our book is built is an area of expertise that Chuck Missler has deals with the book of Genesis chapter 6, and I'd like to hear Chuck, for the benefit of your audience that has not had anybody really develop Genesis 6 from a Christian perspective, sort of give the overview of that and why it's relevant to UFOs and abductions.
 
 [01:56:21] Art Bell:  
 Indeed, go ahead, Chuck.
@@ -2535,11 +2535,14 @@ Well, that brings up the issue of Earth changes that you spoke so much about in 
 [03:15:13] Art Bell:  
 I'm with you. I'm with you all the way there. I'm with you all the way there. But the problem I see is, if the Bible is accurate prophecy what we've gone through and what we are yet to go through, then there cannot be a big rock that comes along and ends it all, or the prophecy is wrong.
 
-[03:15:36] Mark Eastman:  
-That's true. Yeah, but again, that's speculation. That such an event.
+[03:15:36] Chuck Missler:  
+That's true.
 
-[03:15:38] Chuck Missler:  
-No, but there's logic. There's logic is sound. You're absolutely right.
+[03:15:36] Mark Eastman:  
+Yeah, but again, that's speculation that that such an event would occur.
+
+[03:15:39] Chuck Missler:  
+No, but, but, but his logic, his logic is sound. You're absolutely right.
 
 [03:15:42] Mark Eastman:  
 Yeah, yeah.

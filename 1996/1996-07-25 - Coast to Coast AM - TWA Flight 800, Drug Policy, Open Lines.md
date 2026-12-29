@@ -220,7 +220,7 @@ But one has to ask oneself, sir, whether or not it is a good idea that any wife 
 Well, I think she knows just about all there is to know about you, anyway.
 
 [00:29:19] Art Bell:  
-Yeah, she does. It's true. I'm just throwing a monkey wrench in there. That's
+Yeah, she does. It's true. I'm just throwing a monkey wrench in there. That's all.
 
 [00:29:23] Caller 2:  
 What. What's the point there? No, I really, I, I'm being very serious, very dead on, and I think she would be a great subject, and I think she would be a valuable asset to your show, and a great insight, and plus I think she would be honest about reporting back, you know how.
@@ -1705,7 +1705,13 @@ In if if nothing else, then by omission. Look at the campaign that's coming up. 
 Yeah.
 
 [01:33:13] Art Bell:  
-That's what they're talking about. Who smoked a little bit of pot? Big deal. Why not worry about Social Security, the debt service, the things that are really gotcha things out there. Crime. You bet. The important things. They're not talking about those. It's almost like by mutual agreement or something. So it's all big lie.
+That's what they're talking about. Who smoked a little bit of pot? Big deal. Why not worry about Social Security, the debt service, the things that are really gotcha things out there.
+
+[01:33:21] Caller 20:  
+Crime.
+
+[01:33:22] Art Bell:  
+Crime. You bet. The important things. They're not talking about those. It's almost like by mutual agreement or something. So it's all big lie.
 
 [01:33:33] Caller 20:  
 I know. I know. Did you see that that Ron Brown memorial service where Clinton is walking?
@@ -1891,8 +1897,12 @@ Do you do you understand then what I was telling that caller?
 Yeah. Yes, I do. Yes, I do. It was just absolutely amazing. Some of I wish that he would have explained a little bit more about how he actually did the procedures.
 
 [01:39:42] Art Bell:  
-Well, I tried to go as far into it as I could go. I know.
+Well, I tried to go as far into it as I could go.
 
+[01:39:46] Caller 22 (Jake):  
+I know.
+
+[01:39:47] Art Bell:  
 And you know, before we really let loose with what he had determined, he saw.
 
 [01:39:54] Caller 22 (Jake):  
@@ -2079,10 +2089,16 @@ I don't. No, no, you're not allowed to.
 I won't. I did figure it out. It took about two mouse clicks, and it wasn't too difficult.
 
 [01:48:22] Art Bell:  
-Well, anybody, but you've got to have the computer zoom to do it. That's right. You got to have the computer power to figure it out.
+Well, anybody, but you've got to have the computer zoom to do it.
 
-[01:48:29] Caller 25 (Kevin):  
-Recorded it directly to the computer, and a couple of little.
+[01:48:26] Caller 25 (Kevin):  
+That's right.
+
+[01:48:27] Art Bell:  
+You got to have the computer power to figure it out.
+
+[01:48:28] Caller 25 (Kevin):  
+Yeah, I just recorded, recorded it directly to the computer, and a couple of little.
 
 [01:48:33] Art Bell:  
 Don't, don't, no, no, let people play with it. Don't tell people how to do it.
@@ -3091,10 +3107,16 @@ Actually, it was a horrible nightmare because she called in right at the end of 
 Right.
 
 [02:24:20] Art Bell:  
-So I got about 200 pieces of email, about 150 faxes, all of them saying it was B-24 Liberator,
+So I got about 200 pieces of email, about 150 faxes, all of them saying it was a B-24 Liberator, Art, and it killed me.
 
-[02:24:28] Caller 36 (Bob):  
-Art, and it killed me. And did you got the information about what the old timers said? Oh yes. About they burned the plane and that they burned it up.
+[02:24:32] Caller 36 (Bob):  
+And did you, you got the information about what the old timers said?
+
+[02:24:36] Art Bell:  
+Oh yes.
+
+[02:24:37] Caller 36 (Bob):  
+About they burned the plane and that they burned it up?
 
 [02:24:43] Art Bell:  
 Yes, sir.

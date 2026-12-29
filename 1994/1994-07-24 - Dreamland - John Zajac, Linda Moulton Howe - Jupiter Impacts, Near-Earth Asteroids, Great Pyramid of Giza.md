@@ -496,7 +496,13 @@ But think about it for one second. Number one, we don't have any deep space prob
 That's true, except as a museum piece.
 
 [00:44:42] John Zajac:  
-Except, yeah, except as a non-operational piece. That's right. Our shuttle, it takes things into low Earth orbit, a couple of hundred miles above the surface of the Earth. Even when we launch the shuttle, have you ever seen one launch on time?
+Except, yeah, except as a non-operational piece. That's right.
+
+[00:44:45] Art Bell:  
+That's right. Mm-hmm.
+
+[00:44:46] John Zajac:  
+Our shuttle, it takes things into low Earth orbit, a couple of hundred miles above the surface of the Earth. Even when we launch the shuttle, have you ever seen one launch on time?
 
 [00:44:56] Art Bell:  
 No.
@@ -878,7 +884,7 @@ To do this, I need to mention something about measurement. Okay?
 Okay.
 
 [01:14:28] John Zajac:  
-For instance, did you know? Because- and the reason why is that, you know, we were talking about the universal language of numbers.
+For instance, did you know that, because we- and the reason why is that, you know, we were talking about the universal language of numbers.
 
 [01:14:35] Art Bell:  
 Yes.

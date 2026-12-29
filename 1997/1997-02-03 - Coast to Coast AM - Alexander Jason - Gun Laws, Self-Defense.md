@@ -1795,7 +1795,13 @@ Here we go.
 I didn't.
 
 [02:15:28] Art Bell:  
-Yeah, I know. I've seen it. Everybody's seen it. Oh, okay. The glint. They say it's a weapon. I saw nothing more than a glint.
+Yeah, I know. I've seen it. Everybody's seen it.
+
+[02:15:30] Caller 12 (Pat):  
+Oh, okay.
+
+[02:15:30] Art Bell:  
+The glint. They say it's a weapon. I saw nothing more than a glint.
 
 [02:15:36] Alexander Jason:  
 Yeah, I didn't see any weapon.

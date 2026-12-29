@@ -403,7 +403,13 @@ Yes, and there's my grandfather in the same kind of form. It looks like almost l
 All right. I so in other words, about halfway there and halfway.
 
 [00:36:04] Caller 5 (Jason):  
-Well, no, he was fully there, but he was still staticky.
+Well, no, he was fully there,
+
+[00:36:06] Art Bell:  
+Fully there.
+
+[00:36:06] Caller 5 (Jason):  
+But he was still staticky, weird-looking.
 
 [00:36:08] Art Bell:  
 Did you see him when he finally dematerialized? Did you see it? Did he just blink out, or did he fade away, or what?

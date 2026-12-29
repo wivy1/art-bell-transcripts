@@ -1252,8 +1252,8 @@ Yep.
 [00:57:22] Wayne Green:  
 And you know, we could walk up to any piece of equipment, no matter what it was, and fix it.
 
-[00:57:27] Art Bell:  
-Yep.
+[00:57:26] Art Bell:  
+Yep. Yep. That's- But, but that's-
 
 [00:57:28] Wayne Green:  
 Because we understood how everything worked.
@@ -3240,7 +3240,7 @@ It does.
 My feet to the north.
 
 [02:24:44] Caller 9 (Debbie):  
-Well, it around. You got to find your own compass point. I guess.
+Well, switch it around. You got to find your own compass point, I guess.
 
 [02:24:48] Art Bell:  
 All right, all right. Thank you very much. It was good hearing from you. And you pull that pin out of your doll. What happens is, you see, folks, when I don't have Wayne on for a long enough period of time, his faxes get more vicious. Isn't that right, Wayne?
@@ -3282,10 +3282,16 @@ Well, I'll tell you. Well, my first, I think what the key thing about ham radio 
 I know, but you're not. But sir, sir, you are not going to easily sell this to people into instant gratification, and we've got a society into instant gratification. Want to talk to Egypt? Boom. Click the mouse button.
 
 [02:27:03] Caller 8:  
-Yes, but I would say that the point is that there are there's going to be a core of people who are you know are going to be the geniuses of the next generation, and they're going to be out doing wonderful things. And they are the people who I think there's there are people who seek out challenge, you know. And I would say that I mean it's the difference between you know driving a race car and going riding in a 747. You know, you pay your ticket and you go faster than you go in a race car, but it's not the same thing. You know, it's the challenge that makes it.
+Yes, but I would say that the point is that there are there's going to be a core of people who are you know are going to be the geniuses of the next generation, and they're going to be out doing wonderful things. And they are the people who I think there's there are people who seek out challenge, you know. And I would say that I mean it's the difference between you know driving a race car and going riding in a 747. You know, you pay your ticket and you go faster than you go in a race car, but it's not the same thing.
+
+[02:27:37] Art Bell:  
+Well, that's a good analogy.
+
+[02:27:37] Caller 8:  
+You know, it's the challenge that makes it interesting.
 
 [02:27:39] Art Bell:  
-I agree. It's a good analogy, but how the trick is, and this is what Wayne needs to figure out, and I need to figure out, and you need to figure out how do we impart this in an entertaining, exciting, got to get into it kind of way.
+I agree with you. It's a good analogy, but how the trick is, and this is what Wayne needs to figure out, and I need to figure out, and you need to figure out how do we impart this in an entertaining, exciting, got to get into it kind of way.
 
 [02:27:55] Caller 8:  
 I think the space is part of it. Lord, I think that has to be a component because I think I don't even think people just appreciate like what you can do. Well, you know,

@@ -179,10 +179,10 @@ So in other words, everybody will be given their choice.
 That's what the Bible does per se, and you know, the word rapture is not actually even in the Bible.
 
 [00:34:05] Art Bell:  
-That's right. It really is more of an
+That's right. It really is-
 
-[00:34:07] Caller 4 (Dave):  
-Interpretation by the church.
+[00:34:06] Caller 4 (Dave):  
+More of a interpretation by the church.
 
 [00:34:09] Art Bell:  
 Yes, right, exactly right, and the whole concept of it just has always seemed not quite right to me. Now, if everybody got the word, I suppose that would be, I don't know, would that be fair? There are some who just would not believe the word where it laid down right in front of them. West of the Rockies. You are on the air. Hello.

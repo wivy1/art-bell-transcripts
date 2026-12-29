@@ -1295,10 +1295,16 @@ Okay, my question is: I am big on herbs. I would not like my herbs to be taken a
 Damn good question, Gerald. There have been raids on health food stores. All kinds of strange things going on out there. There have been attempts to actually outlaw many vitamins and nutritional supplements. That sort of thing. It's getting really weird out there. What's going on in the health area?
 
 [02:15:25] Gerald Celente:  
-Right. The well, there was the UN. I'm trying to think of the- I just threw a blank on it. That they were trying to Codex. Was it Codex? Is it Codex?
+Right. The well, there was the UN. I'm trying to think of the- I just threw a blank on it. That they were trying to Codex. Was it Co-
+
+[02:15:34] Art Bell:  
+Codex.
+
+[02:15:35] Gerald Celente:  
+Is it Codex? Is it?
 
 [02:15:36] Art Bell:  
-Is it? I think it is. Yeah.
+I think it is. Yeah.
 
 [02:15:37] Gerald Celente:  
 And something like yeah, and that was defeated recently. But here's the thing with the pharmaceutical companies. They won't get into something that's not proprietary because it has to be proprietary or unique that they could patent so that they can make money on it. So they're really not interested in.

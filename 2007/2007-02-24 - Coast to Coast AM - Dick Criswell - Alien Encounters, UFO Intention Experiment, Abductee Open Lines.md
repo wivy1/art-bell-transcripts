@@ -51,11 +51,17 @@ Yeah, didn't like what he did, but yeah, and so that kind of ended it. That does
 [00:14:48] Caller 1:  
 Well, that's what I was curious about. If you still thought it was somewhat of a valid potential information source, do you plan to do that again?
 
-[00:14:56] Art Bell:  
-If we come upon somebody who's doing research here in the U.S. Yeah, maybe. Why not? Sure, and you know I'll investigate anything. The fact that I had a disagreement with him doesn't stop me from being interested in the technology.
+[00:14:55] Art Bell:  
+Yes. If we come upon somebody who's doing research here in the U.S. Yeah, maybe. Why not? Sure, and you know I'll investigate anything. The fact that I had a disagreement with him doesn't stop me from being interested in the technology.
 
 [00:15:12] Caller 1:  
-Very good. Great show. We appreciate you.
+Very good.
+
+[00:15:13] Art Bell:  
+Okay.
+
+[00:15:13] Caller 1:  
+Great show. We appreciate you.
 
 [00:15:15] Art Bell:  
 All right. Take care, bud. Once again, doing open unscreened talk radio. Anything you want to talk about? Fair game. West of the Rockies. Your turn. You're on the air. Hello.

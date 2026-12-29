@@ -74,7 +74,13 @@ Yeah, I'd like to mention something that has been censored by our own media conc
 Sir, sir, sir, sir, sir, sir, sir, sir, sir. So, no, no, no, no. Stop, stop. Go ahead. You just ranted on there, and the fact of the matter is that Radio Havana is one of the biggest propaganda machines left in the world today, spouting communist nonsense.
 
 [00:13:17] Caller 2:  
-Well, let me make this point. The point I'm making is that all of the media was present at this tribunal. It was a major event. It had the former Attorney General Ramsey Clark. It had used various documents from the United States government. Yes. They all filed reports, and all of the editors and publishers back here didn't even bother to bash it as you're doing. They just simply censored it because it would violate this propaganda image of the United States as the white knight Santa Claus that is only the victim of terrorism that brings goodness and light to the world.
+Well, let me make this point. The point I'm making is that all of the media was present at this tribunal. It was a major event. It had the former Attorney General Ramsey Clark. It had used various documents from the United States government.
+
+[00:13:30] Art Bell:  
+Yes.
+
+[00:13:30] Caller 2:  
+They all filed reports, and all of the editors and publishers back here didn't even bother to bash it as you're doing. They just simply censored it because it would violate this propaganda image of the United States as the white knight Santa Claus that is only the victim of terrorism that brings goodness and light to the world.
 
 [00:13:50] Art Bell:  
 All right, all right, all right, all right. Hold it there, thank you. I think I've got it. And I don't deny that occasionally even Radio Havana may run something that is kind of anti-American, but true. The better point made from all of this, you know, aside from the tirade there, is that yes, we really are propagandized. Never doubt it for a moment. And the only way you can know that is to listen to other news sources, and there are so many of them out there. It only requires you're reaching out a little bit. If you have a shortwave radio, you will be amazed at the news you hear that never makes it to the American media, never, never, never. And we could speculate about why they're too busy, they're covering other things, or we're being propagandized, and some of all of the above is probably true. So you've got to make your own decisions about that. You really should have a shortwave radio anyway. West of the Rockies, you're on the air. Hello. Hello.
@@ -338,7 +344,25 @@ Now you, ah, you also brought up shortwave radio before too.
 Yes.
 
 [00:22:51] Caller 5:  
-Which sometimes I listen to once in a while. Besides your show, there's an excellent show on 10 p.m. Friday nights. It's on 7.415 on the dial. It's just regular guys who you know who do a show and they talk of you know they talk about you a little bit, but they also bring up a lot of issues that the mainstream media will not touch. Look at the situation down in Florida with the anthrax-they were trying to say that the guy who got it first may have got it in his backyard. He was an outdoorsman. I know. Totally ridiculous. I know. That building should have been sealed off. His home should have been sealed off, and everybody he came in contact with should have been immediately tested.
+Which sometimes I listen to once in a while. Besides your show, there's an excellent show on 10 p.m. Friday nights. It's on 7.415 on the dial. It's just regular guys who you know who do a show and they talk of you know they talk about you a little bit, but they also bring up a lot of issues that the mainstream media will not touch. Look at the situation down in Florida with the anthrax-they were trying to say that the guy who got it first may have got it in his backyard.
+
+[00:23:21] Art Bell:  
+I know.
+
+[00:23:21] Caller 5:  
+He was an outdoorsman.
+
+[00:23:22] Art Bell:  
+I know.
+
+[00:23:23] Caller 5:  
+That's totally ridiculous.
+
+[00:23:24] Art Bell:  
+I know.
+
+[00:23:24] Caller 5:  
+That building should have been sealed off. His home should have been sealed off, and everybody he came in contact with should have been immediately tested.
 
 [00:23:32] Art Bell:  
 All right. Well, look. Not only that, thank you. But the people when the mail went through, the government really has admitted that they didn't exactly think this one through on the spot. In other words, when the letters began arriving in Washington, it really should have occurred to them to check the route that they came over. They were a little slow to do that. They knew they came through post offices, but they didn't begin to test for the possibility of anthrax until we got sick postal workers, so they were kind of slow on the draw there, but live and learn I hope. Wildcard line, you're on the air. Hello. Hello. Yes,
@@ -422,7 +446,13 @@ Hey, I got something that's kind of curious. I think everybody's kind of looking
 Because they're being sent to specific targets in New York and Washington, mostly the media, and media in Florida. I mean, the pattern now is obvious. They decided to infect the media and politicians.
 
 [00:30:00] Caller 8 (Randy):  
-But the mailman's got to carry it, right? Yeah, of course. And somebody's got to take it to the mailbox to drop it in the box.
+But the mailman's got to carry it, right?
+
+[00:30:02] Art Bell:  
+Yeah, of course.
+
+[00:30:02] Caller 8 (Randy):  
+And somebody's got to take it to the mailbox to drop it in the box.
 
 [00:30:05] Art Bell:  
 Yes, well, the answer is that these anthrax letters are not going elsewhere in the country, probably, hopefully. Right now, they're just going to Washington
@@ -605,7 +635,13 @@ They want us out of the entire region.
 That's right. You know, you know better than I do. I think how many Americans are in Saudi Arabia.
 
 [00:37:13] Art Bell:  
-Many, and not just Saudi Arabia, but we are elsewhere in the region. Oman, Kuwait. That's right. They want us out of the whole area.
+Many, and not just Saudi Arabia, but we are elsewhere in the region.
+
+[00:37:18] Caller 11:  
+Oman, Kuwait.
+
+[00:37:19] Art Bell:  
+Yeah, that's right. They want us out of the whole area.
 
 [00:37:21] Caller 11:  
 Bin Laden keeps saying Americans must leave Saudi Arabia, and I want your listeners to know. I hesitate to use this play on words. He's not an altruistic terrorist. He doesn't kill solely because he hates Americans. He wants Americans to. When I say Americans, I mean the public. He wants Americans to become his advocates. That is to say, he wants Americans to start telling themselves, "Boy, Bin Laden's killing us because this country has soldiers in Saudi Arabia." Boy, maybe if our country removes its soldiers,
@@ -1844,10 +1880,34 @@ Yeah, that's the choice, all right. West of the Rockies. You're on the air with 
 Hello. I'm catching you on KGA in Spokane, and if I want an 18-minute delay, I go down to KFI in Los Angeles and pick you up. I get both of them. A quick comment on the visualization with the super candle, actually. Yes. You might use a punch bowl and set it in a punch bowl and sprinkle some water. Water is a very, very good factor in these things.
 
 [01:46:22] Evelyn Paglini:  
-Well, of course it's and it's the element of water. Oh yes, yes, absolutely. And carry your intent upon the water, but what is even nicer is when you use the element of air, which you can use with smoke or incense, and you can send and focus your intent using the element of air. See, when you call in the elements, darling, you can use them to enhance any ritual. Yes. Now you're magnifying the forces and the energies.
+Well, of course it's and it's the element of water.
+
+[01:46:25] Caller 15:  
+Oh yes, yes, absolutely. And-
+
+[01:46:28] Evelyn Paglini:  
+And carry your intent upon the water, but what is even nicer is when you use the element of air, which you can use with smoke or incense, and you can send and focus your intent using the element of air. See, when you call in the elements, darling, you can use them to enhance any ritual.
+
+[01:46:50] Caller 15:  
+Yes.
+
+[01:46:50] Evelyn Paglini:  
+Now you're magnifying the forces and the energies.
 
 [01:46:53] Art Bell:  
-Hey, caller, can I ask you a question? Please. And then you can continue. When she called those names out earlier, did you hear that?
+Hey-
+
+[01:46:53] Caller 15:  
+Yes.
+
+[01:46:53] Art Bell:  
+Hey, caller, can I ask you a question?
+
+[01:46:55] Caller 15:  
+Please.
+
+[01:46:55] Art Bell:  
+And then you can continue. When she called those names out earlier, did you hear that?
 
 [01:47:01] Caller 15:  
 Yes, I did.
@@ -2360,7 +2420,25 @@ What you have to do is you have to bring them down. You have to expose them. And
 Our wildcard line. You're on the air with Dr. Paglini. Good morning.
 
 [02:10:26] Caller 23:  
-Hello. Hello. I have a quick question for you, Art, and then one for Evelyn. And by the way, that caller-if he knows something that to be reported to the FBI-should go ahead and do it. Of course, absolutely. Now, I-but for you, it's two and a half weeks, or two to two and a half to three weeks, something like that, to Veterans Day, Art. And the last time I talked to you were going to and made a commitment to interview to uncover the cover-up of our government as regards the USS Liberty, which, as you know, now we're really into the awakening period of the Middle East. So I still think that to interview the survivors would be great. They did send you information.
+Hello?
+
+[02:10:27] Art Bell:  
+Hello.
+
+[02:10:28] Caller 23:  
+I have a quick question for you, Art, and then one for Evelyn. And by the way, that caller-if he knows something that to be reported to the FBI-should go ahead and do it.
+
+[02:10:36] Art Bell:  
+Of course.
+
+[02:10:37] Evelyn Paglini:  
+Absolutely.
+
+[02:10:37] Art Bell:  
+Yeah, of course.
+
+[02:10:38] Caller 23:  
+Now, I-but for you, it's two and a half weeks, or two to two and a half to three weeks, something like that, to Veterans Day, Art. And the last time I talked to you were going to and made a commitment to interview to uncover the cover-up of our government as regards the USS Liberty, which, as you know, now we're really into the awakening period of the Middle East. So I still think that to interview the survivors would be great. They did send you information.
 
 [02:11:05] Art Bell:  
 I did do one years ago, and I talked to several survivors, and I would be willing to do it again.

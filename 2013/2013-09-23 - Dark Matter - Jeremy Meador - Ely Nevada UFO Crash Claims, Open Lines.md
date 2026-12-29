@@ -344,10 +344,10 @@ And there are two crash sites. There's a southern one and a northern one. This i
 Right.
 
 [00:46:16] Jeremy Meador:  
-But. All right.
+But... So-
 
 [00:46:18] Art Bell:  
-Here's one for you, and I'm sorry. Can you give me actual GPS coordinates?
+All right. Here's one for you, and I'm sorry. Can you give me actual GPS coordinates?
 
 [00:46:26] Jeremy Meador:  
 GPS coordinates?
@@ -362,7 +362,13 @@ I might be able to. Let me look at my notes really quick.
 Okay, I would think through a you know long period of investigation, you might have marked the actual site with GPS coordinates, and I don't think there's any harm in giving it out on this late date. I mean, it's been so long now, right? 1952. So people want to go and visit, and if people can find something, then hey, why not? It's okay if you find them, let me know. It's not something I have to have right now. Okay.
 
 [00:47:02] Jeremy Meador:  
-Yeah. So I'm trying. All right. The name of the mountain is called Squaw Peak.
+Yeah. So I'm trying to find the-
+
+[00:47:03] Art Bell:  
+All right.
+
+[00:47:04] Jeremy Meador:  
+The name of the mountain is called Squaw Peak.
 
 [00:47:07] Art Bell:  
 Squaw Peak.
@@ -1346,7 +1352,13 @@ Hello. Is this the screener?
 No, I don't have a screener.
 
 [02:03:24] Caller 5:  
-Is this Art? I'm sorry, Art. Hey, I want to ask you a question. Yes. Are you going to have a show here recently about rods?
+Is this Art? I'm sorry, Art. Hey, I want to ask you a question.
+
+[02:03:28] Art Bell:  
+Yes.
+
+[02:03:28] Caller 5:  
+Are you going to have a show here recently about rods?
 
 [02:03:32] Art Bell:  
 You're talking about Jose Escamilla, right?
@@ -1478,10 +1490,16 @@ Of a EVP.
 Oh.
 
 [02:17:35] Caller 7 (Tony):  
-Of a voice.
+Of a voice. Of a voice.
 
 [02:17:37] Art Bell:  
-Okay. All right. Yeah. So you were in a graveyard and you had a recorder with you.
+Okay. All right.
+
+[02:17:38] Caller 7 (Tony):  
+Yeah.
+
+[02:17:38] Art Bell:  
+All right. So you were in a graveyard and you had a recorder with you.
 
 [02:17:43] Caller 7 (Tony):  
 That's correct. Well, my friend had a recorder. It was actually from his cell phone, but you can actually hear it very well. Actually, I have uploaded it on the website a couple. I want to say sometime last week because I've always been very scared. Honestly, that's the way I felt. I've always been kind of very scared, kind of shy away to see if I could put out paranormal evidence out to my friends.
@@ -2204,10 +2222,10 @@ Wanted to ask you a question.
 Yes.
 
 [03:02:06] Caller 19 (Mike):  
-I have a cat, and I'm going to sound crazy because I'm not a nut. But this cat sits on numerous occasions, looking up at the ceiling and following something.
+I have a cat, and I'm going to sound crazy because I'm not a nut. But this cat sits on numerous occasions, looking up at the ceiling and following something. Now, I know-
 
 [03:02:20] Art Bell:  
-Now, I know. Oh yes. Oh no, you're not crazy. I've seen it all the time with my cats. They see things that we do not. There's no question about it.
+Oh yes. Oh no, you're not crazy. I've seen it all the time with my cats. They see things that we do not. There's no question about it.
 
 [03:02:29] Caller 19 (Mike):  
 What do you think they are, Art?

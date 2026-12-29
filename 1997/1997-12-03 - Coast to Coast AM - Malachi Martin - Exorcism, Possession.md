@@ -1465,13 +1465,19 @@ Right.
 The fallen angels. When you see something like that, is that anything like you envision to be going on? You know, minus the Hollywood special effects.
 
 [01:29:06] Malachi Martin:  
-Yes, well, minus the Hollywood special effects. Yes, the. Yeah, it is. Oh, of course.
+Yes, well, minus the Hollywood special effects. Yes, the. Yeah, it is.
+
+[01:29:15] Art Bell:  
+Uh-oh.
+
+[01:29:15] Malachi Martin:  
+Of course.
 
 [01:29:16] Art Bell:  
-We just had some weird noise on the line. We had,
+We just had some weird noise on the line.
 
 [01:29:19] Malachi Martin:  
-Yes, it must be that we're getting on somebody's nerves.
+We had, yes, it must be that we're getting on somebody's nerves.
 
 [01:29:23] Art Bell:  
 Yeah, that's right. You guys at NSA, just listen, don't cut in, huh?
@@ -2863,7 +2869,19 @@ I'm in Gulfport, Mississippi, WVMI territory.
 All right. Very good.
 
 [02:16:19] Caller 15:  
-Question, Father Malachi, have yes. In reference to the to war, the war, the eternal war. Yes. What do you believe in reference to the Nephilim or the Nephilim, in as far as returning in the flesh with the adversary to deceive the world like before? Da da da da da. Like the locust army, that kind of thing. Yeah. Yeah.
+Question, Father Malachi, have
+
+[02:16:20] Malachi Martin:  
+Yes.
+
+[02:16:21] Caller 15:  
+In reference to the to war, the war, the eternal war.
+
+[02:16:27] Malachi Martin:  
+Yes.
+
+[02:16:28] Caller 15:  
+What do you believe in reference to the Nephilim or the Nephilim, in as far as returning in the flesh with the adversary to deceive the world like before? Da da da da da. Like the locust army, that kind of thing. Yeah. Yeah.
 
 [02:16:47] Art Bell:  
 The Nephilim, half angel, half human.

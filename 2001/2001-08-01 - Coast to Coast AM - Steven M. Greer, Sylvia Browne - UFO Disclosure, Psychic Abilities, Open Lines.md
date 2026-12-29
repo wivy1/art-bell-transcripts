@@ -223,8 +223,20 @@ Oh sure.
 [00:29:16] Steven M. Greer:  
 And but you know here he was dying of cancer. He urgently wanted someone to take this seriously. And this is why Carol Rosin dropped everything she was doing as a corporate manager for Fairchild Industries, making big bucks.
 
-[00:29:28] Art Bell:  
-Try to get the word out about. He said that we would, if necessary, hoax a threat from outer space to continue the weapons in space program.
+[00:29:29] Art Bell:  
+Von Braun, he said-
+
+[00:29:29] Steven M. Greer:  
+Try to get the word out about this.
+
+[00:29:30] Art Bell:  
+He said that we would, if necessary, hoax a threat from outer space-
+
+[00:29:35] Steven M. Greer:  
+Yeah.
+
+[00:29:35] Art Bell:  
+To continue the weapons in space program.
 
 [00:29:37] Steven M. Greer:  
 Correct. And that we fully had the capability of doing this. Now, she did not know that I had already interviewed another witness that we had present in the 1997 briefings we did for Congress, who had sat in on meetings where it had been discussed that we would use these so-called alien reproduction vehicles that are manufactured by Lockheed and Northrop and others that use anti-gravity propulsion that are made by humans stage certain events to make it look like there was an alien threat when there wasn't one, and this man didn't know what Wernher von Braun had told Carol Rosin. That's the kind of corroboration we have on this kind of scheme that has been concocted. And of course, whether it's the UFO community or the general public, I think many people are being deceived, and it's a very dangerous game.
@@ -482,13 +494,25 @@ Wow. And did any of these physicians detect anything abnormal within you?
 No, it came out that and it was kind of funny. I can even send you that Sylvia is very, very normal. Sylvia has her own. I am intact. She doesn't need this alter ego thing. I mean, you know, I could. They said she could have been a stand-up comedian. She could have been a speaker. So, in other words, I didn't have to rely on being psychic. And it came back that she's very normal. In fact, one doctor, Doctor Bill, said she's disgustingly normal. But she has this paranormal ability that we can't figure out what it is.
 
 [00:53:06] Art Bell:  
-Other than genetics, to what do you attribute it?
+Other than genetics, to what do you attribute it? Do you think-
 
-[00:53:11] Sylvia Browne:  
+[00:53:10] Sylvia Browne:  
+God.
+
+[00:53:11] Art Bell:  
+God?
+
+[00:53:12] Sylvia Browne:  
 God.
 
 [00:53:14] Art Bell:  
-Huh. Then why would somebody who wouldn't attribute it to God, somebody who is perhaps even an atheist, and yet is able to discern things and a prophecy and all the rest of it, they have the talents, but they don't attribute it to God.
+Huh.
+
+[00:53:16] Sylvia Browne:  
+I don't think you can-
+
+[00:53:16] Art Bell:  
+Then why would somebody who wouldn't attribute it to God, somebody who is perhaps even an atheist, and yet is able to discern things and a prophecy and all the rest of it, they have the talents, but they don't attribute it to God.
 
 [00:53:36] Sylvia Browne:  
 I don't think they do though. You know, I've been in this biz. I'll be 65 in October. I've been practicing. I mean, literally, as we call a card-carrying psychic for 48 years. I have never seen anyone that good that didn't believe in God. I mean, they might have a short stint, but what worries me is when I see these people and they don't attribute it to being a vehicle for God. And I'm not being humble. I think we're all tubes by which energy comes through and God's energy. I just don't think they have it then.
@@ -1701,13 +1725,19 @@ Spiritually.
 Yeah. Past lives. You're a spirit. Go back and look.
 
 [02:23:56] Art Bell:  
-All right, sir.
+All right, sir. Well-
 
 [02:23:57] Caller 1:  
-Have her regress you. She talks about regression, right?
+Have her, have her regress you. She talks about regression, right?
 
 [02:24:00] Art Bell:  
-That's right. Okay. Well, she's already in a way. Thank you. She already put that in my mind. Now I know I was hit by a car. Hit by a car. Man, I bet that hurt. I just, I wonder what kind of car it was. Was I tossed into the air like a rag doll, or was I thumped right over? Well, think about it. See if it helps. First-time caller line, you're on the air. Hello.
+That's right.
+
+[02:24:01] Caller 1:  
+Okay.
+
+[02:24:02] Art Bell:  
+Well, she's already in, in a way. Thank you. She already put that in my mind. Now I know I was hit by a car. Hit by a car. Man, I bet that hurt. I just, I wonder what kind of car it was. Was I tossed into the air like a rag doll, or was I thumped right over? Well, think about it. See if it helps. First-time caller line, you're on the air. Hello.
 
 [02:24:30] Caller 2:  
 How's it going?

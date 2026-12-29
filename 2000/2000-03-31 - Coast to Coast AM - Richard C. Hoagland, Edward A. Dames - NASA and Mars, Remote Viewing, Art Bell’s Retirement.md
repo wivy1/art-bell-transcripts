@@ -676,7 +676,7 @@ Well, you know, there's there in the days when I was in the unit and other units
 So then you wouldn't say that it would be impossible to remote influence in that manner. It is.
 
 [01:20:24] Ed Dames:  
-It may not be impossible, but nobody knows how to do it yet. The earliest, the most of the energies in this area historically, the last 30 years, were done by my Soviet counterparts, Ivan Sakalov, the head of the KGB team of extrasensors. They tried to. They started out with frogs, and then they moved to rabbits. They tried to kill frogs by stopping the frogs' hearts, raising the team's mind. They moved to rabbits after that. Indeed, the U.S. Secret Service came to our unit and asked when they found out via intelligence leads that the Soviets were engaged in this type of research,
+It may not be impossible, but nobody knows how to do it yet. The earliest, the most of the energies in this area historically, the last 30 years, were done by my erstwhile Soviet counterparts, Ivan Sakalov, the head of the KGB team of extrasensors. They tried to. They started out with frogs, and then they moved to rabbits. They tried to kill frogs by stopping the frogs' hearts, raising the team's mind. They moved to rabbits after that. Indeed, the U.S. Secret Service came to our unit and asked when they found out via intelligence leads that the Soviets were engaged in this type of research,
 
 [01:21:06] Art Bell:  
 Did they kill any frogs?
@@ -1327,7 +1327,7 @@ Ed, on a past program, I heard you mention that you're very familiar with the Se
 Yes, I am.
 
 [02:23:43] Caller 9 (John):  
-Very interesting stuff. I've read a good bit of it myself, and I've also read a lot of the works by Carlos Castaneda, and I was wondering if you were also familiar with his book because there's a lot of the things are very. I'm very familiar with what you and other remote viewers are saying about the nature of perception and the soul, intent and will, and how to manage it.
+Very interesting stuff. I've read a good bit of it myself, and I've also read a lot of the works by Carlos Castaneda, and I was wondering if you were also familiar with his book because there's a lot of the things that are in his works sound very familiar with what you and other remote viewers are saying about the nature of perception and the soul, intent and will, and how to manage it.
 
 [02:24:14] Ed Dames:  
 Well, you know, truth is truth, and this TRV is just one perceptual mechanism, and it was designed to. We don't have any monopoly in my company or as professional remote viewers on the truth. Technical remote viewing was designed to deal with technical problems in this age, in this era, in time. That's all. And so it's just one tool, one perceptual tool that's specialized to solve technical problems.

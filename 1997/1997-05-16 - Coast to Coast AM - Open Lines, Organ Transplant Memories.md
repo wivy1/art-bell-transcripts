@@ -636,7 +636,13 @@ And the comment I was going to make.
 Yes.
 
 [00:53:28] Caller 8:  
-I'm also a pilot, and I remember recently there was a gentleman who called in. Apparently, while he was airborne, and he was. Talk about the guy who flew into Area 51. Yes, sir.
+I'm also a pilot, and I remember recently there was a gentleman who called in. Apparently, while he was airborne, and he was-
+
+[00:53:36] Art Bell:  
+Talking about the guy who flew into Area 51.
+
+[00:53:38] Caller 8:  
+Yes, sir.
 
 [00:53:39] Art Bell:  
 Yep.
@@ -921,13 +927,13 @@ Well, I don't know. She has his energy. That's a plus.
 Thank you very much for the call. Hopefully, you know he's not sort of in there bouncing around somehow or another. And as long as that's not the case, I guess it's all right. I don't know. It really goes to these very deep questions about the nature of who we are. But it is certainly intriguing, isn't it? East of the Rockies, you're on the air. Hi.
 
 [01:08:07] Caller 13 (Stephen):  
-Oh,
+Oh, hello.
 
 [01:08:08] Art Bell:  
-Hello.
+Oh, hello.
 
-[01:08:08] Caller 13 (Stephen):  
-Oh, hello. Hello, this is Stephen from Minneapolis, Minnesota.
+[01:08:09] Caller 13 (Stephen):  
+Hello, this is Stephen from Minneapolis, Minnesota.
 
 [01:08:11] Art Bell:  
 Hi, Stephen.

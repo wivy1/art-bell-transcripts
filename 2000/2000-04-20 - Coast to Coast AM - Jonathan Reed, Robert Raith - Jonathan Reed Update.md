@@ -254,13 +254,25 @@ My frozen stiff. Yeah. And I had made arrangements to show it to somebody who ha
 But it wasn't rats, was it?
 
 [00:21:46] Jonathan Reed:  
-No, it wasn't. I went to investigate, and I found that the sound was coming from within the freezer. And I thought, oh, you know, maybe they've gnawed a hole inside. And without thinking, I just opened the top of the freezer. Yeah. And to my surprise, my creature sat up and looked right at me and let out a scream that basically forced me back away from the freezer.
+No, it wasn't. I went to investigate, and I found that the sound was coming from within the freezer. And I thought, oh, you know, maybe they've gnawed a hole inside. And without thinking, I just opened the top of the freezer.
+
+[00:21:59] Art Bell:  
+Yeah.
+
+[00:21:59] Jonathan Reed:  
+And to my surprise, my creature sat up and looked right at me and let out a scream that basically forced me back away from the freezer.
 
 [00:22:13] Art Bell:  
 We have that, and that's actually recorded on audiotape. That scream, isn't it?
 
 [00:22:16] Jonathan Reed:  
-I also have it. Yeah. In case you wanted it.
+I also have it.
+
+[00:22:17] Art Bell:  
+Yeah.
+
+[00:22:18] Jonathan Reed:  
+In case you wanted it.
 
 [00:22:19] Art Bell:  
 If you have it there, play it.

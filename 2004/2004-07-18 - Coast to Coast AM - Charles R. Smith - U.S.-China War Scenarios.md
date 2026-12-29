@@ -677,13 +677,13 @@ Yes.
 And tell me, call me crazy, but isn't it getting a lot more humid out here?
 
 [00:42:02] Art Bell:  
-Well, we're in the- yes, but no, I know-
+Well, we're in the- yes, but that-
 
-[00:42:04] Caller 11 (Barbara):  
-Monsoons.
+[00:42:03] Caller 11 (Barbara):  
+No, I know monsoons. I know that.
 
 [00:42:05] Art Bell:  
-I know that. Actually, that's fairly normal. I got to run, Barb, but yes, monsoon season is here. Sort of, it kind of came and then sort of went, and it'll be back again. I'm sure. All right, when we get back in a moment or ten, Charles Smith will be here, and it's going to be a fun interview. Believe me, he's worked for all the spooks with the spooks, and we've got a lot of questions. Charles Smith, right after the news.
+Yes. Actually, that's fairly normal. I got to run, Barb, but yes, monsoon season is here. Sort of, it kind of came and then sort of went, and it'll be back again. I'm sure. All right, when we get back in a moment or ten, Charles Smith will be here, and it's going to be a fun interview. Believe me, he's worked for all the spooks with the spooks, and we've got a lot of questions. Charles Smith, right after the news.
 
 [00:43:01] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
@@ -992,7 +992,13 @@ Well, basically, what I would be doing would be targeting Tomahawk conventional 
 Let me ask you a question about their command and control. Here in the United States, for a time, our sub commanders, for example, ran silent, deep and independently, to a degree, they had some autonomy. Now the Russians, on the other hand, were famous for always having an extreme amount of control over anything, you know, any end product of their military extreme control. What is the Chinese construction in that area like? Do they have the same sort of control the Russians had?
 
 [01:20:27] Charles R. Smith:  
-Precisely, and this is classic totalitarian regime. In military structure, you have a political control or political arm. The Politburo has their own troops. Yes. Those guys actually oversee much of the nuclear weapons technology. In fact, that's one of those little interesting side notes. The way the Chinese manufacture their missiles, for example, they manufacture their missiles with the warhead separate. The warheads are actually under control of the Politburo troops. Whenever you see the Politburo troops leave their barracks, grab some trucks, and start driving towards missile bases, that's an indication that they're getting serious. And it's because they don't trust their general troops, their general line forces, with command and control over those weapon systems. So yeah, they have an extremely tight control. The same thing applies in their air, space, and sea doctrinal.
+Precisely, and this is classic totalitarian regime. In military structure, you have a political control or political arm. The Politburo has their own troops.
+
+[01:20:39] Art Bell:  
+Yes.
+
+[01:20:40] Charles R. Smith:  
+Those guys actually oversee much of the nuclear weapons technology. In fact, that's one of those little interesting side notes. The way the Chinese manufacture their missiles, for example, they manufacture their missiles with the warhead separate. The warheads are actually under control of the Politburo troops. Whenever you see the Politburo troops leave their barracks, grab some trucks, and start driving towards missile bases, that's an indication that they're getting serious. And it's because they don't trust their general troops, their general line forces, with command and control over those weapon systems. So yeah, they have an extremely tight control. The same thing applies in their air, space, and sea doctrinal.
 
 [01:21:32] Art Bell:  
 Okay, so this then answers the question: Why you believe this chop off the head scenario is probably the right one to use with the Chinese?
@@ -1118,7 +1124,13 @@ Then it's immediately followed by a blockade. Warships and submarines sortie out
 Well, one of our carrier groups, probably several, would be challenging that rather quickly.
 
 [01:32:31] Charles R. Smith:  
-Right. Then the scenario starts coming down to the Chinese using satellite-based technology would try to target our carriers with their long-range fighter aircraft, the Su-30s, and their long-range ballistic missiles that could reach out. And these are intermediate-range systems, such as the DF-15, 11, DF-21, could be nuclear-tipped. Yeah. But maybe not.
+Right. Then the scenario starts coming down to the Chinese using satellite-based technology would try to target our carriers with their long-range fighter aircraft, the Su-30s, and their long-range ballistic missiles that could reach out. And these are intermediate-range systems, such as the DF-15, 11, DF-21, could be nuclear-tipped.
+
+[01:32:55] Art Bell:  
+Yeah.
+
+[01:32:56] Charles R. Smith:  
+But maybe not.
 
 [01:32:57] Art Bell:  
 Yeah, but gosh, Charles.

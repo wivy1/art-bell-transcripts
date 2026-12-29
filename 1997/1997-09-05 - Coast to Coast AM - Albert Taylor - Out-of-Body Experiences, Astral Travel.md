@@ -1191,7 +1191,13 @@ We actually don't know where altitude-wise the astral plane is. In fact, it real
 Right. Right. Exactly. We have no idea.
 
 [01:53:22] Art Bell:  
-All right. Let me ask you a real serious question. As you know, our mutual friend Dannion Brinkley is in the hospital. Suffered an aneurysm. I know for a fact now that though he is somewhat stabilized, he's bleeding from both sides of his brain, and he's facing an operation. I believe possibly even as early as later today. Is there an aspect soul travel that can be used for healing and good, just as people would use prayer?
+All right. Let me ask you a real serious question.
+
+[01:53:24] Albert Taylor:  
+Mm-hmm.
+
+[01:53:25] Art Bell:  
+As you know, our mutual friend Dannion Brinkley is in the hospital. Suffered an aneurysm. I know for a fact now that though he is somewhat stabilized, he's bleeding from both sides of his brain, and he's facing an operation. I believe possibly even as early as later today. Is there an aspect soul travel that can be used for healing and good, just as people would use prayer?
 
 [01:53:58] Albert Taylor:  
 Yes, yes, definitely. See, the thing is, see, what we're still talking about is what are we? And like I said, we're evolving to something, and we have capabilities, just like we have capabilities of a. We have we are capable of affecting metal surfaces or metal spoons. We are also capable of affecting things on a cellular level. Me, for instance, in my book, I don't harp on this a lot because I don't want to sound like this is a miracle cure for everything. But five to six years ago, I was diagnosed with multiple sclerosis, and I had two major severe attacks that landed me in the hospital. My doctor told me, "I'm sorry, the prognosis doesn't look good. It looks like eventually you're going to end up in a wheelchair." I refused to accept that. I thought, "No, there has to be something going on." I decided that maybe I was on the wrong path in life, and maybe that's why this thing was manifesting. So while out of the physical body, I thought about looking back at my physical body. I thought about healing the physical body, and I must say, and it didn't take long at all because over a matter of maybe two or three weeks, all of the symptoms and all of the damage that I had incurred to my occipital lobe, primary occipital lobe, which is in the back of the head, began to either it diminished or it totally receded completely and disappeared. And here it is, six years later, I have not had any repeat attacks whatsoever. I have regained all my physical functions. My eye, I had extreme eye jitter, double vision, things like that, and I have absolutely zero symptoms and zero remnants of that debilitating disease.

@@ -329,7 +329,13 @@ Yes.
 Is that correct?
 
 [00:20:40] Caller 1 (Ken):  
-Yes. The difference is, oh yes, like night and day.
+Yes. The difference is-
+
+[00:20:40] David John Oates:  
+Okay.
+
+[00:20:41] Caller 1 (Ken):  
+Is, oh yes, like night and day.
 
 [00:20:43] David John Oates:  
 Okay. Okay. Well, you know, the Area 51 call was only a two-minute conversation anyway. You know, I tended to lean towards the fact that he wasn't deliberately lying and he was telling the truth. Okay,
@@ -527,7 +533,7 @@ Okay, now if you play it backwards, it is so clear and you can't miss it. There 
 I sort of heard it, but it wasn't clear to me.
 
 [00:26:02] David John Oates:  
-Yeah, it's not a clear reversal. I see. That's one of the reversals I would reject. I wouldn't quote that. I'm looking for very clear and concise sentences that are very plain and very obvious.
+Yeah, it's not a clear reversal. I would- see, that's one of the reversals I would reject. I wouldn't quote that. I'm looking for very clear and concise sentences that are very plain and very obvious.
 
 [00:26:13] Art Bell:  
 Now let's take an example, David.
@@ -1118,7 +1124,22 @@ Unique language, which you can
 Yeah.
 
 [00:48:12] David John Oates:  
-Also see in reverse speech. But it's a metaphoric language. So, and here's this. Let's do the one on Willey once again. Her sore lips are hammering. That's one. They're hammering. Yep. And again, oops. One more time. That's one. They're hammering. And see, I think this is the unconscious mind thinking in a completely different way.
+Also see in reverse speech. But it's a metaphoric language. So, and here's this. Let's do the one on Willey once again. Her sore lips are hammering.
+
+[00:48:22] Kathleen Willey (reversed recording):  
+That's one. They're hammering.
+
+[00:48:24] Art Bell:  
+Yep.
+
+[00:48:24] David John Oates:  
+And again, oops. One more time.
+
+[00:48:28] Kathleen Willey (reversed recording):  
+That's one. They're hammering.
+
+[00:48:30] David John Oates:  
+And see, I think this is the unconscious mind thinking in a completely different way.
 
 [00:48:34] Art Bell:  
 And what do you think it's saying?
@@ -1172,7 +1193,13 @@ And backwards, she says. But we messed up.
 Oh yes, yeah. Oh yes, yeah.
 
 [01:10:37] David John Oates:  
-And again. Oh yes, yeah. And she's talking about talking to Linda Tripp.
+And again.
+
+[01:10:38] Kathleen Willey (reversed recording):  
+Oh yes, yeah.
+
+[01:10:39] David John Oates:  
+And she's talking about talking to Linda Tripp.
 
 [01:10:41] Art Bell:  
 Yeah, very clear, very clear.
@@ -1663,7 +1690,13 @@ Stab you in the back. The world in which you live is full of metaphors, and we u
 But a lot of the dialogue sounds like it's right out of Romeo and Juliet.
 
 [01:30:57] David John Oates:  
-Well, or that is because you are just being hearing it for the first time. It's a learning curve. All right. Let's start with reverse speech one and one and moves and moves moves.
+Well, or that is because you are just being hearing it for the first time. It's a learning curve.
+
+[01:31:04] Art Bell:  
+All right.
+
+[01:31:04] David John Oates:  
+Let's start with reverse speech 101 and move us and move us, move up.
 
 [01:31:08] Art Bell:  
 All right. I understand. All right, Richard, break time.
@@ -2625,8 +2658,20 @@ Share of bookrolling in the market. Share of bookrolling in the market. Share of
 [02:13:48] David John Oates:  
 Now, but yeah, just a very straightforward reversal. Now the next one comes out of left field a little bit. Getting back to the topic of guns and military reversal is scram in the fight. Nurse the gun. Scram. Run for cover. And I think this is getting back to there is some calamity that is going to come. And you know, I gotta tell you, I have found reversals on me and some of the people associated in my organization that are also of equal concern. A reverse, let's say, move, get away, run, escape. Now, whether that is just a collective fear, but I'm finding similar information in reverse speech to what he is saying in remote viewing. So anyway, scram in the fight, nurse the gun.
 
-[02:14:35] Ed Dames:  
-Scram in the fight, nurse the gun. Scram in the fight, nurse the gun. Yes. Scram in the fight, nurse the gun.
+[02:14:35] Ed Dames (reversed recording):  
+Scram in the fight, nurse the gun.
+
+[02:14:37] Art Bell:  
+Scram in the fight-
+
+[02:14:37] Ed Dames (reversed recording):  
+Scram in the fight, nurse the gun.
+
+[02:14:40] Art Bell:  
+Yes.
+
+[02:14:41] Ed Dames (reversed recording):  
+Scram in the fight, nurse the gun.
 
 [02:14:43] David John Oates:  
 Okay.

@@ -32,7 +32,13 @@ At area code 21-491-9842. That's 215-491-9842 to fax me. And for those of you wh
 Oh, you bet. Thank you, Linda. You know how I work; it's all on the fly. Tonight is a very good example.
 
 [00:05:21] Linda Moulton Howe:  
-Yes, and what listeners will find surprising is that I'm now going to do a report about Mars, and that what will follow will be extremely relevant. And all of this has happened just this evening. Now, geologist Michael Malin told me in February he would try to photograph the Cydonia face after aerobraking of NASA's Mars Global Surveyor stopped in April, and he got one. But when it was released, April 5th, the face looked so erased that the mainstream media announced the controversy about artificial structures on Mars was over, but the case is not closed for Dr. Mark Carlotto, a computer image processing expert who does contract work for DARPA, the Defense Advanced Research Projects Agency in Washington D.C. Dr. Carlotto is also author of a book entitled The Martian Enigmas, which clearly details his processing techniques that he's been doing for the 10 years since I first met him in 1988, and explains why he has hypothesized that the unusual features in Cydonia have a high probability of not being natural. The past two weeks, Mark Carlotto has been trying to make sense of this new face photograph. First, I ask him questions that you have asked Art about why this new picture resolution was only 1,024 pixels per line instead of 2,048 used in earlier Mars images. Yes. Now, Doctor Carlotto.
+Yes, and what listeners will find surprising is that I'm now going to do a report about Mars, and that what will follow will be extremely relevant. And all of this has happened just this evening. Now, geologist Michael Malin told me in February he would try to photograph the Cydonia face after aerobraking of NASA's Mars Global Surveyor stopped in April, and he got one. But when it was released, April 5th, the face looked so erased that the mainstream media announced the controversy about artificial structures on Mars was over, but the case is not closed for Dr. Mark Carlotto, a computer image processing expert who does contract work for DARPA, the Defense Advanced Research Projects Agency in Washington D.C. Dr. Carlotto is also author of a book entitled The Martian Enigmas, which clearly details his processing techniques that he's been doing for the 10 years since I first met him in 1988, and explains why he has hypothesized that the unusual features in Cydonia have a high probability of not being natural. The past two weeks, Mark Carlotto has been trying to make sense of this new face photograph. First, I ask him questions that you have asked Art about why this new picture resolution was only 1,024 pixels per line instead of 2,048 used in earlier Mars images.
+
+[00:07:03] Art Bell:  
+Yes.
+
+[00:07:03] Linda Moulton Howe:  
+Now, Doctor Carlotto.
 
 [00:07:05] Art Bell:  
 All right, here it comes.
@@ -170,10 +176,28 @@ Yes, I think it is within the realm of possibility. But then it opens up this wh
 The erased face. Well, you heard Dr. Mark Carlotto himself suggest that with the haze and with the angle at which it was taken, which was, I believe, he said, at 45 degrees.
 
 [00:29:10] Linda Moulton Howe:  
-It's about 43 to 45 degrees off nadir, and what that would be like, Art, is you know when you're a kid at Halloween and you take a flashlight or a candle and you put it under your chin. Yes. You know what that looks like. Precisely. Yeah.
+It's about 43 to 45 degrees off nadir, and what that would be like, Art, is you know when you're a kid at Halloween and you take a flashlight or a candle and you put it under your chin?
+
+[00:29:21] Art Bell:  
+Yes.
+
+[00:29:22] Linda Moulton Howe:  
+You know what that looks like.
+
+[00:29:23] Art Bell:  
+Precisely.
+
+[00:29:24] Linda Moulton Howe:  
+Yeah.
 
 [00:29:25] Art Bell:  
-That is exactly what it is. That's exactly what it is.
+That is exactly what it is.
+
+[00:29:27] Linda Moulton Howe:  
+Yeah.
+
+[00:29:27] Art Bell:  
+That's exactly what it is.
 
 [00:29:28] Linda Moulton Howe:  
 That's right. And so what Dr. Carlotto has been trying to do is to take that same kind of severe angle back to the '76 3D image and see what it would look like if it had been taken under these very severe lighting conditions. And the fact is that they have found all of these matching areas, including nostrils in the nose, at least the shadow where the eye, those strange straight cross edges, and I think everybody has noticed that beveled edge that goes all the way around, just it just doesn't compute with what we know of arroyos and having some kind of a mesa.
@@ -428,13 +452,25 @@ I mean, if you're going to time travel the way I'm saying, now, I mean, actually
 Oh.
 
 [01:00:15] Fred Alan Wolf:  
-And that involves the mind. And the way and the reason I bring this up has to do with basically the notion that there are certain states of the dreaming brain which are reminiscent of the wake state. In other words, we can't when a person is dreaming or they're awake. When you look at their brains, you can't tell the difference. The brain seems to be functioning as if a dreaming person a dreaming person's brain is functioning as if they were fully awake, which is very strange considering that they're asleep. So what's going on here? Well, they're processing. They're doing a lot of data stuff. They're looking at worlds. They're walking around. They're doing something. They're dreaming. Their eyes are moving. This is called REM, a rapid eye movement. Absolutely. If you look at all this and you wonder what is going on here, and you begin to investigate it, you find out that not only are they just dreaming, but it turns out that careful research shows that there are different stages of dreaming. Not only does it show that, it shows that it's possible to be awake at different levels of awareness.
+And that involves the mind. And the way and the reason I bring this up has to do with basically the notion that there are certain states of the dreaming brain which are reminiscent of the wake state. In other words, we can't when a person is dreaming or they're awake. When you look at their brains, you can't tell the difference. The brain seems to be functioning as if a dreaming person a dreaming person's brain is functioning as if they were fully awake, which is very strange considering that they're asleep. So what's going on here? Well, they're processing. They're doing a lot of data stuff. They're looking at worlds. They're walking around. They're doing something. They're dreaming. Their eyes are moving. This is called REM, a rapid eye movement.
+
+[01:00:55] Art Bell:  
+Absolutely.
+
+[01:00:56] Fred Alan Wolf:  
+If you look at all this and you wonder what is going on here, and you begin to investigate it, you find out that not only are they just dreaming, but it turns out that careful research shows that there are different stages of dreaming. Not only does it show that, it shows that it's possible to be awake at different levels of awareness.
 
 [01:01:16] Art Bell:  
 Oh yeah, lucid dream.
 
 [01:01:17] Fred Alan Wolf:  
-Lucid dreams are called lucid dreams, right? You probably have talked with a number of lucid dream researchers on your show, by the way. I have. And if one takes into consideration the experience of a lucid dream, I lucid dream.
+Lucid dreams are called lucid dreams, right? You probably have talked with a number of lucid dream researchers on your show, by the way.
+
+[01:01:24] Art Bell:  
+I have.
+
+[01:01:25] Fred Alan Wolf:  
+And if one takes into consideration the experience of a lucid dream, I lucid dream.
 
 [01:01:31] Art Bell:  
 Oh, you do.
@@ -539,10 +575,16 @@ I'd prefer it.
 So I certainly prefer that scientists be honest and tell the truth and do the right thing and don't be far out when it comes to telling people to do things that might be dangerous or might be wrong. But when it comes to speculating about the way the universe works and ideas and concepts, just the opposite has to be true. What you want to do is you want to encourage people to go far out to really think, use their minds to explore, to come up with outrageous ideas.
 
 [01:12:04] Art Bell:  
-But this is generally not the area of scientists. As a matter of fact, there is a report that was done at the government's behest called the Brookings Report. I bet you know about it. It suggests that if extraterrestrial contact was made, the group that would have the most difficulty with it would be scientists.
+But this is generally not the area of scientists. As a matter of fact, there is a report that was done at the government's behest called the Brookings Report. I bet you know about it. It suggests that if extraterrestrial contact was made, the group that would have the most difficulty with it-
 
 [01:12:21] Fred Alan Wolf:  
-You betcha. Sure. Yes. I mean, if you see, this is a there's something going on here that's underneath it all, which has to do with why science, why mathematics, why do we invent these concepts? Where do they come from? What for? What purpose do they serve? And the answer is survival. We have figured out a way to survive, and that way is to understand the environment in which we exist. And the more we understand that, the more we can make sense of it, the better we are able to survive. But the basis upon which that survival first began was really a kind of a brutal one. If we believe anything having to do with the history of early hominids, early human beings, we were basically killers and brutes. So we came from a very brutish kind of a background. So we have a natural built-in mistrust of anything new. I these are very primitive. Part of the primitive brain, so our skepticism arises from really that basic, very primitive brain, which says, you know, don't bug me with anything new. I'm getting along fine, surviving just as it is.
+Would be scientists.
+
+[01:12:22] Art Bell:  
+You betcha.
+
+[01:12:23] Fred Alan Wolf:  
+Sure. Yes. I mean, if you see, this is a there's something going on here that's underneath it all, which has to do with why science, why mathematics, why do we invent these concepts? Where do they come from? What for? What purpose do they serve? And the answer is survival. We have figured out a way to survive, and that way is to understand the environment in which we exist. And the more we understand that, the more we can make sense of it, the better we are able to survive. But the basis upon which that survival first began was really a kind of a brutal one. If we believe anything having to do with the history of early hominids, early human beings, we were basically killers and brutes. So we came from a very brutish kind of a background. So we have a natural built-in mistrust of anything new. I these are very primitive. Part of the primitive brain, so our skepticism arises from really that basic, very primitive brain, which says, you know, don't bug me with anything new. I'm getting along fine, surviving just as it is.
 
 [01:13:42] Art Bell:  
 All right. Well, how about this angle of attack? That first nuclear detonation you saw. There are mathematics that can be applied to how that happened.

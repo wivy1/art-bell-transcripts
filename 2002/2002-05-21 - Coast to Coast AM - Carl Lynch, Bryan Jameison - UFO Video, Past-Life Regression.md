@@ -374,10 +374,10 @@ Yeah. Have you gotten emails for it?
 No.
 
 [00:36:54] Caller 2 (Maureen):  
-No. No.
+No?
 
 [00:36:55] Art Bell:  
-It sounds like he's going to die.
+No, it sounds like he's going to die.
 
 [00:36:57] Caller 2 (Maureen):  
 Because they said in the commercial it's going to be live, except on the West Coast.
@@ -926,16 +926,10 @@ They don't want to get hurt like that again.
 Yeah.
 
 [01:04:35] Bryan Jameison:  
-So I'll incarnate as a gay. That way I won't have to. I won't. I won't be hurt by women. You see what I'm saying?
+So I'll incarnate as a gay. That way I won't have to. I won't. I won't be hurt by women. You see what I'm saying? Of course, what they don't realize is they can be just as hurt by their gay lovers as they were by female.
 
-[01:04:40] Art Bell:  
-Of course.
-
-[01:04:40] Bryan Jameison:  
-What they don't realize is they can be just as hurt by their gay lovers as they were by female.
-
-[01:04:44] Art Bell:  
-Of course. Yeah. Of course.
+[01:04:43] Art Bell:  
+By men. Yeah, sure. Of course. Of course. Yeah, of course.
 
 [01:04:46] Bryan Jameison:  
 So you know you got that kind of thing.
@@ -1979,10 +1973,16 @@ Because I know you. You always talk about. You always wonder about. You know, th
 Oh, that's a great story. Apparently they do.
 
 [02:03:04] Bryan Jameison:  
-They don't. I haven't found any evidence of animals reincarnating as human. But I'll bump onto people who have had the same cat or the same entity as a cat for thousands of years, or dogs, or whatever. Yeah.
+They don't. I haven't found any evidence of animals reincarnating as human. But I'll bump onto people who have had the same cat or the same entity as a cat
+
+[02:03:14] Caller 4:  
+And they have the same personality.
+
+[02:03:14] Bryan Jameison:  
+For thousands of years, or dogs, or whatever. Yeah.
 
 [02:03:17] Caller 4:  
-Yeah, and they seem to do the same exact things, have the same little traits, and they never knewed each other. It's just like when we've got a stray cat, another one stray cat, but it stared at the same spot where the fish tank was. It was no longer there, and there's no reason for the cat to sit there all the time staring at one spot.
+Yeah, and they seem to do the same exact things, have the same little traits, and they never even knew each other. It's just like when we've got a stray cat, another one stray cat, but it stared at the same spot where the fish tank was. It was no longer there, and there's no reason for the cat to sit there all the time staring at one spot.
 
 [02:03:32] Bryan Jameison:  
 No, animals, from what I've seen, animals do reincarnate, but they don't come back as human.
