@@ -1534,10 +1534,28 @@ All right, lots of people left on the lines, but not lots of time. So, Don, I'm 
 Okay, if it doesn't run in tomorrow's Washington Post.
 
 [01:47:02] Art Bell:  
-It may because I just heard it on the Associated Press news at nine o'clock. So okay. My guess is it's going to run all over the place. Oh, all right. So if you need it, let me know. I'll give you a call, Don Berliner. Thank you.
+It may because I just heard it on the Associated Press news at nine o'clock. So...
+
+[01:47:06] Don Berliner:  
+Oh, okay.
+
+[01:47:07] Art Bell:  
+My guess is it's going to run all over the place.
+
+[01:47:11] Don Berliner:  
+Oh.
+
+[01:47:11] Art Bell:  
+All right. So if you need it, let me know.
+
+[01:47:13] Don Berliner:  
+I'll give you a call.
+
+[01:47:14] Art Bell:  
+Don Berliner, thank you.
 
 [01:47:15] Don Berliner:  
-Thank you, Mike.
+Thank you, Art.
 
 [01:47:15] Art Bell:  
 There he is, Don Berliner, aviation science writer, and yet another guest from the Bigelow Foundation and Area 2000. Good evening.

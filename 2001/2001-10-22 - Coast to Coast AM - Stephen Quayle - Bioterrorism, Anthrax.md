@@ -125,7 +125,13 @@ I'm sure they have, but that could explain some of the incidental incidents. I d
 You know, the whole thing just sort of feels wrong, doesn't it, to you?
 
 [00:21:01] Caller 3 (Mark):  
-I don't trust the thing that comes out of a Washington bill. That's for sure. Yeah. In fact, that's kind of the gist of why I'm calling today. I'd heard this morning on Free Speech TV that the CIA and various military arms of the U.S. government had been out buying up all the satellite coverage of all the problems where we'd been bombing. And then Rumsfeld came on later today and said, "Well, there's no proof of us bombing this hospital and various other sites." I don't know all of where they've supposedly hit. But how can anything be shown to be right or wrong if they're sitting on all the prints?
+I don't trust the thing that comes out of a Washington bill. That's for sure.
+
+[00:21:06] Art Bell:  
+Yeah.
+
+[00:21:06] Caller 3 (Mark):  
+In fact, that's kind of the gist of why I'm calling today. I'd heard this morning on Free Speech TV that the CIA and various military arms of the U.S. government had been out buying up all the satellite coverage of all the problems where we'd been bombing. And then Rumsfeld came on later today and said, "Well, there's no proof of us bombing this hospital and various other sites." I don't know all of where they've supposedly hit. But how can anything be shown to be right or wrong if they're sitting on all the prints?
 
 [00:21:42] Art Bell:  
 Oh, the answer is. Yeah. Your point is very well taken, sir. You can't. The answer is you can't. You can't know if we're being told the truth, and you can almost assume we're not. Anybody crazy enough to think that America does not propagandize during times of war its own people like every other country in the world is nuts. We do. We propagandize our own people. It's part of what you do in a war. And so you've got to be very, very, very careful about what you believe and what you don't. I saw a news conference with Rumsfeld earlier today, and there was a general who was speaking, and some idiot of a reporter got up and asked, you know, regarding the special forces insertion. This reporter wanted somebody with a camera to go parachuting in with the special forces people. Can you imagine that? Can you imagine that? It's a kind of an operation where you parachute some a whole bunch of not a whole bunch but a very few really paratroopers in. They do some special work and then they're extracted. And this reporter wanted somebody with a camera to go along and parachute down. Oh, please! But don't ever think we're not propagandized because we certainly are. I'm Art Bell from the High Desert. This is Coast to Coast AM.
@@ -410,7 +416,13 @@ And they've all been proven. And I'll give you a book.
 No, you don't have to prove it to me. I'm well aware, sir, of the experiments. And my caution involves the following: instead of using just a small control group, which has been proven effective. We're using millions of minds.
 
 [00:38:18] Caller 7 (Ricardo):  
-Can I put this into one factor? We have anthrax out there in many, many types right now, and spores, and also in the cutaneous factor of anthrax, also smallpox. So I wanted to put this out to the public arena that microorganisms don't think they don't have a negative or a positive. They don't have a soul. We don't think of them as a human being, which is factored into heaven or hell or good or evil. Right. So we could actually have an experiment, or which prays away these items that may be secreted away in the United States, in Europe, what have you, in Iraq.
+Can I put this into one factor? We have anthrax out there in many, many types right now, and spores, and also in the cutaneous factor of anthrax, also smallpox. So I wanted to put this out to the public arena that microorganisms don't think they don't have a negative or a positive. They don't have a soul. We don't think of them as a human being, which is factored into heaven or hell or good or evil.
+
+[00:38:44] Art Bell:  
+Right.
+
+[00:38:45] Caller 7 (Ricardo):  
+So we could actually have an experiment, or which prays away these items that may be secreted away in the United States, in Europe, what have you, in Iraq.
 
 [00:38:55] Art Bell:  
 Could be, sir. I'm not doubting what you're saying for a second. It may be that we could do that. I don't know. I just know that at this juncture, I have made the decision to pause for a while and really contemplate the implications-the profound implications of all of this. And as you can see, again, I offer up to you folks. Everybody's got an idea, and everybody's got a target, and everybody's-and that's fine. And I understand that you're thinking that way, and that you are is fine. But I don't think I'm prepared to proceed for a while. I want to contemplate this. First-time caller line, you are on the air. Hello.

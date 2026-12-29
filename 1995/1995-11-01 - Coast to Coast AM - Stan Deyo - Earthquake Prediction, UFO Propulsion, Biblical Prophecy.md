@@ -1335,10 +1335,10 @@ I just was a little bit worried because they're going to do blood and DNA examin
 Yes.
 
 [01:13:58] Caller 14 (Dean):  
-And they're going to look for viruses and germs that may have been around back then. Just a little bit nervous,
+And they're going to look for viruses and germs that may have been around back then. Just a little bit nervous, Art. Sorry. First time.
 
 [01:14:05] Art Bell:  
-I'm sorry. Great. Maybe that's great. Maybe they'll find something they can use. Now you ask yourself this question: If they found a deadly virus in this Inca girl, long dormant, but one that they can reconstruct, synthesize, and for which there is no cure, what do you think they would do with it? A, destroy it so it could never get loose and hurt mankind, or B, put it away in our arsenal of doomsday weapons that we can let loose just in case we need to. Or C, or wait a minute, or C, release it immediately.
+Great. Maybe- that's great. Maybe they'll find something they can use. Now you ask yourself this question: If they found a deadly virus in this Inca girl, long dormant, but one that they can reconstruct, synthesize, and for which there is no cure, what do you think they would do with it? A, destroy it so it could never get loose and hurt mankind, or B, put it away in our arsenal of doomsday weapons that we can let loose just in case we need to. Or C, or wait a minute, or C, release it immediately.
 
 [01:14:50] Caller 14 (Dean):  
 Just the thought of them trying-they're not even doing it here; they're doing it in where was it? Where was it found in Arequipa? So.
@@ -1707,7 +1707,7 @@ Was picked up by a sound man during a sideline affair at a recent NFL game.
 Oh yeah.
 
 [01:27:17] Art Bell:  
-No, keep kidding. That came from Linda Moulton Howe, who investigates such things, and was said to be the very voice of Bigfoot.
+No, keep kidding. That came from Linda Howe, who investigates such things, and was said to be the very voice of Bigfoot.
 
 [01:27:27] Caller 18 (Mark):  
 I don't exactly know what it is because, I mean it sounds almost just like because it's a real deep noise, but it's got a high pitch to it.
@@ -2277,10 +2277,10 @@ Yep. All the way in. Much better than Detroit. Detroit gets squeezed out by two 
 I see.
 
 [01:55:55] Caller 26:  
-And WTMJ, they must go to very low power at night. Barely even recognize it. But. Well,
+And WTMJ, they must go to very low power at night. I mean, barely even recognize it. But-
 
 [01:56:04] Art Bell:  
-now I'm quite amazed. So that means that the signal from Rochester goes somewhat west.
+Well, now I'm quite amazed. So that means that the signal from Rochester goes somewhat west.
 
 [01:56:10] Caller 26:  
 Yes, it comes in very good. Plus, there's no stations on either side of that, on 1180.
@@ -3180,7 +3180,7 @@ Now, I try to keep an open mind, and certainly I'm not your average Bible basher
 All right. Well, let me pin you to the wall here and say you've given an opinion that yes, this is going to occur. They are going to land. What are you basing that on? Why do you believe that?
 
 [03:07:18] Stan Deyo:  
-Well, a couple of reasons. Certainly, biblical prophecy does say, "Watch out for visitors coming as messengers of light, claiming to be nice guys, but really being sheeps and wolves and in sheep's clothing." Sorry,
+Well, a couple of reasons. Certainly, biblical prophecy does say, "Watch out for visitors coming as messengers of light, claiming to be nice guys, but really being sheeps and wolf- wolves in sheep's clothing." Sorry,
 
 [03:07:32] Art Bell:  
 Right?

@@ -2562,7 +2562,19 @@ Yes.
 Okay. Where, where and when?
 
 [02:43:43] Dannion Brinkley:  
-John, I've done programs with John. I mean, I don't do programs with John now, but I've done programs with John. I've done programs with everybody who does that that form of transcommunication. George Anderson and Sylvia and James Van Praagh and
+John, I've done programs with John.
+
+[02:43:46] Caller 14 (Sean):  
+Mm-hmm.
+
+[02:43:47] Dannion Brinkley:  
+I mean, I don't do programs with John now.
+
+[02:43:50] Caller 14 (Sean):  
+Mm-hmm.
+
+[02:43:50] Dannion Brinkley:  
+But I've done programs with John. I've done programs with everybody who does that that form of transcommunication. George Anderson and Sylvia and James Van Praagh and
 
 [02:44:02] Art Bell:  
 Everybody. Everybody. I'm going to have James on next week.
@@ -3318,10 +3330,16 @@ Yes.
 Huh.
 
 [03:19:59] Caller 20 (Cindy):  
-Yes, and you weren't able to do the mind reading.
+Yes, and you weren't able to do the, um-
 
-[03:20:03] Dannion Brinkley:  
-That's right. Because it was so loud.
+[03:20:02] Dannion Brinkley:  
+The mind reading.
+
+[03:20:03] Caller 20 (Cindy):  
+That's right, 'cause the music was so loud.
+
+[03:20:04] Dannion Brinkley:  
+Talking to the dead.
 
 [03:20:06] Dannion Brinkley:  
 But it was a great presentation before then, wasn't it?
@@ -3362,8 +3380,17 @@ Yeah, she gets. All she wants to do is try to go home.
 [03:21:48] Dannion Brinkley:  
 Well, but what you have to do is make sure you put you restrain her. That's it. Restrain it. Don't don't drive yourself crazy over restraining it. You put up with it, but you begin a series of fragrances, light fragrances, and music, and you touch her. You give her that hold that your hand is there that she feels the safety of your hand and that it's mom. It's okay. It's okay. It's okay.
 
-[03:22:14] Dannion Brinkley:  
-Okay. Music music therapies. I like Steven Halpern, but yeah, really a lot of music.
+[03:22:14] Caller 20 (Cindy):  
+Okay.
+
+[03:22:15] Dannion Brinkley:  
+Music-
+
+[03:22:15] Caller 20 (Cindy):  
+That's helpful.
+
+[03:22:16] Dannion Brinkley:  
+Music therapies. I like Steven Halpern, but yeah, really a lot of music.
 
 [03:22:19] Art Bell:  
 Yeah, it would be different for different people, but like gold, there's something inherently spiritual about music. It'll be different things for different people, course, but music is special in the same way.

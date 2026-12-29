@@ -228,7 +228,13 @@ Oh, really?
 Girls' answers.
 
 [00:35:39] Art Bell:  
-Oh, really? And the answer was?
+Really?
+
+[00:35:39] Caller 3 (Kurt):  
+Right.
+
+[00:35:39] Art Bell:  
+And the answer was?
 
 [00:35:41] Caller 3 (Kurt):  
 And the answer was, which was the best answer I've had to date about Y2K, and it's something I agree very much with, and that is, anybody tries to tell you it's definitely not going to be anything at all is wrong. Anybody that tries to say it's going to be the end of the world is probably wrong too. It's somewhere in the middle, and nobody knows for sure.

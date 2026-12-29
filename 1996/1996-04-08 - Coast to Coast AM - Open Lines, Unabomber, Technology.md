@@ -2629,20 +2629,18 @@ I caught your show yesterday, Sunday, I guess. It was a retape. You were talking
 Yes.
 
 [02:24:28] Caller 32 (Chris):  
-On television about about this guy who said doing some genetic research.
+On television about about this guy who said doing some genetic research. Remember talking about that?
 
 [02:24:34] Art Bell:  
-Remember talking about that? genetic research. Oh, yes, I do.
+Um, genetic research. Oh, yes, I do.
 
 [02:24:38] Caller 32 (Chris):  
 About pairing up.
 
 [02:24:38] Art Bell:  
-They went on Larry King.
+They went on Larry King. Yeah.
 
-[02:24:39] Caller 32 (Chris):  
-Yeah.
-
+[02:24:40] Caller 32 (Chris):  
 Yeah, that one.
 
 Do you think maybe Unabomber was talking about that? About ripping the personalities out and becoming a cog in the system.

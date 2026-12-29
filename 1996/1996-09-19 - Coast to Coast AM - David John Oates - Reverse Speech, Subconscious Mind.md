@@ -317,7 +317,7 @@ Neil Armstrong will not speak to us. So let's try it again.
 Okay, I've got it going now. I just had a little glitch.
 
 [00:19:27] Art Bell:  
-All right. It's
+All right.
 
 [00:19:28] Neil Armstrong (recording):  
 That's one small step for man, one giant leap for mankind.
@@ -1199,7 +1199,13 @@ I'm 47.
 And you can hear that. That's a very simple example of a conversation backwards. Well, that's you know quite a simple one. Let me play another simple one, and we can get as complex as you want. You know, I mean I've got thousands and thousands of these examples. Every single tape I have ever analysed for the last 13 years, I have stored away with all the transcripts and reversals dumped. I've got so much evidence to verify this is real.
 
 [01:04:16] Art Bell:  
-All right, all right, David, hold on. We're at the bottom of the hour here. Okay. Just dig out some of your best, and we'll be back to you after the bottom of the hour. David John Oates is my guest. The subject is reverse speech. Almost makes you afraid to say something forward, doesn't it?
+All right, all right, David, hold on. We're at the bottom of the hour here.
+
+[01:04:19] David John Oates:  
+Okay.
+
+[01:04:19] Art Bell:  
+Just dig out some of your best, and we'll be back to you after the bottom of the hour. David John Oates is my guest. The subject is reverse speech. Almost makes you afraid to say something forward, doesn't it?
 
 [01:06:17] Art Bell:  
 Reverse speech. Does it have meaning? Is it straight out of the subconscious? You listen. You be the judge. It's not manipulated. It's simply reversed. That's it. My guest is David John Oates, and he'll be back in a moment. We just registered a 6.2 earthquake off the northeast eastern coast of Mindanao in the Philippines. That's pretty good size, and so I thought I'd make note. We'll get back to reverse speech, and David, in a moment.
@@ -2306,7 +2312,13 @@ And they are a terrific team.
 I actually, Charlie, I actually agree with you, but Mr. Clinton's decision to do what he did in Utah didn't have a damn thing to do with anything whispered in his ear by Al Gore. It had to do with raw politics. Here are the votes. I can get them if I do this, and I can do this with my signature. So let me do it. I doubt he even talked to Al Gore about it.
 
 [02:02:34] Caller 7 (Charlie):  
-You know what? I don't have it. Is this the thing? A problem that I have with you, conservatives? You know what? You're probably 100% right, and basically, I could care less about it. Bill Clinton understands that winning re-election is the bottom line, and as far as I'm concerned, if that helps in this end, as far as helping us liberals, that's fine. Because I'll tell you what, he's been very ruthless on the other end. He signed that welfare bill, and he signed a lot of conservative things, also that made us unhappy on this end. So
+You know what? I don't have it. Is this the thing? A problem that I have with you, conservatives? You know what? You're probably 100% right, and basically, I could care less about it. Bill Clinton understands
+
+[02:02:44] Art Bell:  
+I know.
+
+[02:02:45] Caller 7 (Charlie):  
+that winning re-election is the bottom line, and as far as I'm concerned, if that helps in this end, as far as helping us liberals, that's fine. Because I'll tell you what, he's been very ruthless on the other end. He signed that welfare bill, and he signed a lot of conservative things, also that made us unhappy on this end. So
 
 [02:03:04] Art Bell:  
 Well, I hope somebody's taping you and they'll come and play you in reverse.
@@ -2327,7 +2339,7 @@ Well, the difference is though, Charles, if you look for example at Ronald Reaga
 Back to the lines, wildcard line. You're on the air. Good morning.
 
 [02:05:33] Caller 8 (George):  
-Hi, Eric.
+Hi, Art.
 
 [02:05:34] Art Bell:  
 Yes, sir.

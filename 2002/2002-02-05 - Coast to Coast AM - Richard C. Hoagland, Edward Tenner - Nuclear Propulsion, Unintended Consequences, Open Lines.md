@@ -1919,7 +1919,13 @@ Hey, what I mainly called for. You know, when you were talking on the update wit
 Oh yes, of course.
 
 [01:49:56] Caller 12 (Bob):  
-Let me ask you a question. It's a thought that hit my mind. Sure. What if we drill a hole all the way through the earth?
+Let me ask you a question. It's a thought that hit my mind.
+
+[01:49:59] Art Bell:  
+Sure.
+
+[01:50:00] Caller 12 (Bob):  
+What if we drill a hole all the way through the earth?
 
 [01:50:04] Art Bell:  
 All the way through?
@@ -2132,7 +2138,13 @@ I know, and you know, the guest was here talking about technology striking back,
 Yeah, is he supposed to call back or?
 
 [01:57:34] Art Bell:  
-Well, we'll try and get in touch with him and see if we can work it out. But we tried any number of combinations of calling him, and we could not get a good line that was clear and strong and legible. We just couldn't get it. So, I don't know. His whole theory hit him. Maybe he's one of those people, like one of the calls I had a little while ago. Maybe. Where things just don't work. I mean, after all, he wrote a book about it. So, we didn't have a chance to get into it. But maybe his entire life has been plagued by things going wrong at exactly the worst or wrong time. I couldn't even begin to imagine. In other words, things. Your life is okay?
+Well, we'll try and get in touch with him and see if we can work it out. But we tried any number of combinations of calling him, and we could not get a good line that was clear and strong and legible. We just couldn't get it. So, I don't know. His whole theory hit him. Maybe he's one of those people, like one of the calls I had a little while ago.
+
+[01:57:57] Caller 14:  
+Maybe.
+
+[01:57:57] Art Bell:  
+You know, where things just don't work. I mean, after all, he wrote a book about it. So, we didn't have a chance to get into it. But maybe his entire life has been plagued by things going wrong at exactly the worst or wrong time. I couldn't even begin to imagine. In other words, things. Your life is okay?
 
 [01:58:20] Caller 14:  
 Yes, everything seems to work fine most of the time.
@@ -2509,7 +2521,19 @@ Yes, sir.
 And I just wanted to comment about a few things.
 
 [02:13:28] Art Bell:  
-Comment away. Go ahead. Well, turn your radio off, Ulysses. That's a prime thing you've got to do right away.
+Comment away. Go ahead.
+
+[02:13:31] Caller 20 (Ulysses):  
+Well, um-
+
+[02:13:32] Art Bell:  
+Turn your radio off, Ulysses.
+
+[02:13:35] Caller 20 (Ulysses):  
+Sorry.
+
+[02:13:36] Art Bell:  
+That's a prime thing you've got to do right away.
 
 [02:13:40] Caller 20 (Ulysses):  
 Well, I heard it over and over again on the radio, but it never occurred to me to do it here. Well, anyways, I have one particular theory on the body. Now, it may either affect electronics with either a positive charge or a negative charge, as if your body or my body may carry positive or negative.

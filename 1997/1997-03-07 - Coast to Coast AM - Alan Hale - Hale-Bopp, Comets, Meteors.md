@@ -2467,7 +2467,13 @@ Which which which I think is a very dangerous thing to do when you're looking in
 Yeah, when I stare in the mirror, you know, my face changes into a man's face.
 
 [02:31:15] Art Bell:  
-Really? Well, none of us, none of us, want to think of you that way. So,
+Really? Well, none-
+
+[02:31:16] Caller 14:  
+Yeah, and-
+
+[02:31:16] Art Bell:  
+None of us, none of us, want to think of you that way. So,
 
 [02:31:19] Caller 14:  
 Oh, and you know, if I stare in the mirror while listening to your show, I can see you.
@@ -3228,7 +3234,13 @@ You're not allowed to use your last name here.
 No. This is a made up name.
 
 [02:52:08] Art Bell:  
-Well, it doesn't matter. I mean, if you make up a first and last name, then I've got to bleep it because I don't know that it's made up. See. Okay. So just give me a first. Give me a first name.
+Well, it doesn't matter. I mean, if you make up a first and last name, then I've got to bleep it because I don't know that it's made up. See?
+
+[02:52:16] Caller 26 (Sam):  
+Okay. Well, I'll go by Sam.
+
+[02:52:16] Art Bell:  
+So just give me a first. Give me a first name.
 
 [02:52:17] Caller 26 (Sam):  
 I'll go by Sam.
@@ -3843,10 +3855,10 @@ Wow!
 So I heard him say it was, you know, that you could see it on the 22nd. You know, should be able to see it on the 22nd in the evening.
 
 [03:09:58] Art Bell:  
-Right.
+Right. Right.
 
 [03:09:59] Caller 36:  
-Right. I saw it this yesterday evening.
+I saw it this yesterday evening.
 
 [03:10:01] Art Bell:  
 All right. I appreciate that information. He did acknowledge that though low on the horizon, you may be able to see it with a good unobstructed view to the west. Oh, when it gets to be evening, then we won't have such a hard time convincing people to go see it. But right now, now, here in the west, and I suspect mountain and Midwest, you can go outside and see Hale-Bopp. Throw on a jacket, go take a look. Northeast, You can't miss it. First-time caller line. You're on the air. Hi,

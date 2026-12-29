@@ -1955,6 +1955,10 @@ Well, you can get lucky.
 [01:48:35] Caller 18:  
 Got a comment about the white supremacist Christians.
 
+[01:48:39] Art Bell:  
+All right.
+
+[01:48:40] Caller 18:  
 I was born and raised in the South and have a strong reason to believe that my father was a Klan member. And it gives me cold chills when you laugh at the idea because I don't know if you realize it, but most of your Klan members, in historically and currently, are Christians who believe that they're chosen by God to clean the country up.
 
 [01:49:00] Art Bell:  
@@ -2249,10 +2253,10 @@ Yes.
 You, you know what I think about the the the well. I agree completely about what you were saying about the people that combine this alleged love for God and and this hate
 
 [02:02:15] Art Bell:  
-And
+And whites-
 
 [02:02:15] Caller 21:  
-Whites the two are contradictory.
+This hate, the two are contradictory.
 
 [02:02:16] Art Bell:  
 Well, if not even hate, yes, born of feelings of superiority. In other words, we are white, we are right, we are closer to God than anybody else, and we are Christian.
@@ -3387,16 +3391,16 @@ I would cite the reason for that is they're more disciplined.
 They're more disciplined
 
 [02:55:17] Caller 38 (Steve):  
-Than the average white. Yeah, they study harder. They
+Than the average white. Yeah, they study harder.
 
-[02:55:19] Art Bell:  
-Study
+[02:55:18] Art Bell:  
+The average white.
 
 [02:55:19] Caller 38 (Steve):  
-Longer.
+They study longer.
 
 [02:55:20] Art Bell:  
-Does that make them superior?
+Does that make- does that make them superior?
 
 [02:55:23] Caller 38 (Steve):  
 Not necessarily.

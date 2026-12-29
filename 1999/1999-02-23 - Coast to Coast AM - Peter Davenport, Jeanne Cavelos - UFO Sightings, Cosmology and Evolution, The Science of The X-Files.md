@@ -13,7 +13,7 @@ Man found guilty in racial killing. The white supremacist convicted of murder, t
 News Radio 1110 KFAB.
 
 [00:07:32] Art Bell:  
-Do you ever get to see the video? You did, if you saw Confirmation of the objects over Washington D.C. Does that come from? I think it was Confirmation. I don't know. I get them all mixed up, but they were incredible, absolutely incredible. Many years ago, right over the Capitol building, they scrambled jets and everything. Well, guess what? Los Angeles, yesterday morning, while I was on the air, something came streaming over L.A. and a lot of people saw it. A whole lot of people saw it. As usual, when we have this kind of event, we've got Peter Davenport at the UFO Reporting Center in Seattle, Washington. He'll be leaving for my state of Nevada tomorrow, so he'll come on and do a quick report tonight. Peter, you're on the air. Hi.
+Do you ever get to see the video? You did, if you saw Confirmation of the objects over Washington D.C. Was that Confirma- I think it was Confirmation. I don't know. I get them all mixed up, but they were incredible, absolutely incredible. Many years ago, right over the Capitol building, they scrambled jets and everything. Well, guess what? Los Angeles, yesterday morning, while I was on the air, something came streaming over L.A. and a lot of people saw it. A whole lot of people saw it. As usual, when we have this kind of event, we've got Peter Davenport at the UFO Reporting Center in Seattle, Washington. He'll be leaving for my state of Nevada tomorrow, so he'll come on and do a quick report tonight. Peter, you're on the air. Hi.
 
 [00:08:15] Peter Davenport:  
 Good evening, Art.
@@ -142,7 +142,19 @@ Port Angeles, Washington. This is two and a half days ago, Art, not 30, maybe 40
 Okay.
 
 [00:16:10] Unknown Speaker 3 (recording):  
-I and my wife looked out the west end of our bedroom window, and as we looked, we saw large flashing, and it was very, very, very bright. And as it came headed east, more and more, it was round. At first, I thought it was a plane, but there was no noise, no sound, and as we watched it, it kind of glided and hovered over heading east, and came over my daughter's house and headed east, and it finally came over our house and kept heading east, but it kind of moved slow, and it was so huge, and it had different colored lights blinking. It had the back of it like a bluish lights blinking, quite a bit of blue, and towards the back of it, but all around the side and the front was different bright colors as red, orange, and the regular car light type thing, but very bright. And oh gosh, there were so many different colors, and to me it was I know airplane. I've seen I know airplanes when I see airplane lines, but these made the airplane bright lights look very dim. There was no sound whatsoever. Heading east, we ran out the front yard and watched it, and headed towards Port Angeles. But as it got towards Port Angeles, it hung a right and kind of hovered to the south to the mountains.
+I and my wife looked out the west end of our bedroom window, and as we looked, we saw large flashing, and it was very, very, very bright. And as it came headed east, more and more, it was round. At first, I thought it was a plane, but there was no noise, no sound, and as we watched it, it kind of glided and hovered over heading east, and came over my daughter's house and headed east, and it finally came over our house and kept heading east, but it kind of moved slow, and it was so huge, and it had different colored lights blinking. It had the back of it like a bluish lights blinking, quite a bit of blue, and towards the back of it, but all around the side and the front was different bright colors as red, orange, and the regular
+
+[00:17:25] Peter Davenport (recording):  
+Uh-huh.
+
+[00:17:25] Unknown Speaker 3 (recording):  
+car light type thing, but very bright. And oh gosh, there were so many different colors.
+
+[00:17:31] Peter Davenport (recording):  
+Yeah.
+
+[00:17:31] Unknown Speaker 3 (recording):  
+And to me it was I know airplane. I've seen I know airplanes when I see airplane lines, but these made the airplane bright lights look very dim. There was no sound whatsoever. Heading east, we ran out the front yard and watched it, and headed towards Port Angeles. But as it got towards Port Angeles, it hung a right and kind of hovered to the south to the mountains.
 
 [00:17:32] Peter Davenport (recording):  
 When did this happen on Sunday?
@@ -434,13 +446,13 @@ Well, have you ever won over 10 grand?
 No.
 
 [00:48:25] Art Bell:  
-Have you ever-
+Have you ever- No? Well, the minute you do, you'll realize it's already going on.
 
-[00:48:25] Caller 3:  
-No.
+[00:48:30] Caller 3:  
+Mm-hmm.
 
-[00:48:26] Art Bell:  
-Well, the minute you do, you'll realize it's already going on. Any transaction at any casino, even in Las Vegas, $10,000 or more, they fill out all kinds of forms.
+[00:48:30] Art Bell:  
+Any transaction at any casino, even in Las Vegas, $10,000 or more, they fill out all kinds of forms.
 
 [00:48:40] Caller 3:  
 Yes, I've seen. I haven't been that lucky yet.
@@ -461,10 +473,10 @@ Oh, brother. But I just was thinking. A lot of my I don't do a lot of transactio
 Well, I think. Well, sure. Where do you get your money orders?
 
 [00:49:17] Caller 3:  
-Post office.
+Post office, yeah.
 
-[00:49:18] Art Bell:  
-Yeah. Post office. Well, how much trouble do you suppose they're going to have getting the post office to cooperate in sort of a know your customer program?
+[00:49:19] Art Bell:  
+Post office. Well, how much trouble do you suppose they're going to have getting the post office to cooperate in sort of a know your customer program?
 
 [00:49:27] Caller 3:  
 Not too much. Maybe I'll have to go to 7-Eleven, get a Slurpee and a money order.
@@ -1411,7 +1423,13 @@ Yes,
 And how it, you know, just so happens to go out of service as it approaches Europa. I have, I'd like to ask a question about another piece of NASA's equipment that seems to go out of service at very interesting times, and it's SOHO. It seems like when there's an anomaly on the sun, for some strange reason, it goes down for a few days. But that's not really my question. My question is, Jeanne, do you have any evidence, or have you seen any evidence of perhaps a fundamental change going on with our sun?
 
 [03:14:20] Jeanne Cavelos:  
-No, I haven't seen any evidence of that. The sun does go through a lot of different periods, just like we were talking about with the climate. We have periods with more solar flare activity or less,
+No, I haven't seen any evidence of that. The sun does go through a lot of different periods, just like we were talking about with the climate.
+
+[03:14:30] Caller 7:  
+Mm-hmm.
+
+[03:14:30] Jeanne Cavelos:  
+We have periods with more solar flare activity or less.
 
 [03:14:33] Caller 7:  
 Right?

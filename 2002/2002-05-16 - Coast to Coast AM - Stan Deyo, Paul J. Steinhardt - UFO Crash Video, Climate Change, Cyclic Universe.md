@@ -203,7 +203,7 @@ And we'll get a signature change; it'll go hot and then it'll go cold, 4 or 5 de
 So you're saying there's about to be an earthquake in Japan?
 
 [00:15:32] Stan Deyo:  
-I think so. It. I've I put up on the website. I've just put up a quick page that has part of our analysis routine. After it's an image of the whole world.
+I think so. It. I've I put up on the website. I've just put up a quick page that has part of our analysis routine up there. It's an image of the whole world.
 
 [00:15:43] Art Bell:  
 Okay, explain to me how this bloom, this heat, relates to, you know, some geoactivity that's about to occur. Why?
@@ -1301,7 +1301,13 @@ Well, one of the things that we've pointed out in this model is in proposing the
 Professor, have you heard reports that some of our early spacecraft that are now way out there are experiencing a strange phenomena? They're beginning to slow up inexplicably. They're beginning to slow up, and the farther out they get, the more they're beginning to slow. Have you heard any of those reports?
 
 [01:59:51] Paul J. Steinhardt:  
-Yeah, I'm familiar with what you're talking about, and it's been an interesting. It's inside an interesting analysis of what may be the cause of that, and the causes range from anything—it could be that there's more matter between us and them than we thought, to the matter equaling. There are just physical effects that weren't properly accounted for.
+Yeah, I'm familiar with what you're talking about, and it's been an interesting. It's inside an interesting analysis of what may be the cause of that, and the causes range from anything—it could be that there's more matter between us and them than we thought, to the-
+
+[02:00:16] Art Bell:  
+Matter equal-
+
+[02:00:16] Paul J. Steinhardt:  
+Possibly there are just physical effects that weren't properly accounted for.
 
 [02:00:20] Art Bell:  
 Matter equaling resistance.
@@ -1430,7 +1436,7 @@ So then they might be right.
 Well, yeah, I mean, time will tell. You know, often in science, something it takes time and it takes time before evidence builds up one way or the other to make a definitive decision. In this case, I think that there have been sightings for a period of time, but there has been no buildup of overwhelming evidence that that would that I think convinces my community that that's something that needs to be considered.
 
 [02:15:40] Art Bell:  
-In the next cycle, can you imagine that there would be things would develop much as they have in this cycle, or would it be a completely, you know, would there be an Art Bell program in the next cycle?
+Mm-hmm. In the next cycle, can you imagine that there would be things- things would develop much as they have in this cycle, or would it be a completely, you know, would there be an Art Bell program in the next cycle?
 
 [02:16:01] Paul J. Steinhardt:  
 Well, so it's not identical in the sense of just a rerun. What's created are the same sort of general conditions that made stars and galaxies today, and eventually led to life. Those conditions would be repeated, but all the details would be different.

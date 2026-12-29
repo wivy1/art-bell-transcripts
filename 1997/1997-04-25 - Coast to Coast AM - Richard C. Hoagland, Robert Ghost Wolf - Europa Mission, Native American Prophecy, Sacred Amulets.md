@@ -422,7 +422,13 @@ Popular opinion counts?
 It does. How do they do it?
 
 [00:44:08] Richard C. Hoagland:  
-They simply fax ABC News Nightline in Washington D.C. Okay. And I don't have that number handy, but it's easy to get. It's 202 area code, 555-1212. That gets you information. Ask for ABC News, and when you get a voice there, say you want a fax line for Nightline. You want to express an opinion on a major story they just did, and those nice folks will give you a fax number. And then you send those cards and letters in. And when Ted gets back, he won't be able to get into his office.
+They simply fax ABC News Nightline in Washington D.C.
+
+[00:44:12] Art Bell:  
+Okay.
+
+[00:44:12] Richard C. Hoagland:  
+And I don't have that number handy, but it's easy to get. It's 202 area code, 555-1212. That gets you information. Ask for ABC News, and when you get a voice there, say you want a fax line for Nightline. You want to express an opinion on a major story they just did, and those nice folks will give you a fax number. And then you send those cards and letters in. And when Ted gets back, he won't be able to get into his office.
 
 [00:44:37] Art Bell:  
 Right. Well, I think that he's going to natural. He better be naturally interested as a journalist
@@ -2714,7 +2720,19 @@ Right, thank you very much for your call. Wildcard line, you're on the air with 
 Hi, Robert. I wanted to ask you a little bit about the Inipi lodge. I have been exposed to the Inipi lodge through Lakota Sioux people that I have met, and I'm not sure if what's going on and the teachings that I'm being taught are true Native American, and I'm a little concerned about it. I'm wondering about the ceremonies when they perform the ceremonies, the bringing of spirits in, and the man that pours the water, the pipe carrier, was saying that the spirits were speaking through him. And I'm wondering if this is how these ceremonies are done.
 
 [04:45:57] Robert Ghost Wolf:  
-Well, remember something I said a little earlier: is we have to internalize. We have to come through the heart rather than through the head. Right. And when you come through the heart, when you walk into a situation, if it doesn't feel good, you shouldn't be there. And if you're going to any ceremony by anybody, I don't care whether they're a Native American or a Tibetan or they're a Hindu, or if you're in a ceremony and there's a feeling of manipulation, well then there's something that's not in balance there.
+Well, remember something I said a little earlier: is we have to internalize.
+
+[04:46:01] Caller 25:  
+Mm-hmm.
+
+[04:46:01] Robert Ghost Wolf:  
+We have to come through the heart rather than through the head.
+
+[04:46:05] Caller 25:  
+Right.
+
+[04:46:05] Robert Ghost Wolf:  
+And when you come through the heart, when you walk into a situation, if it doesn't feel good, you shouldn't be there. And if you're going to any ceremony by anybody, I don't care whether they're a Native American or a Tibetan or they're a Hindu, or if you're in a ceremony and there's a feeling of manipulation, well then there's something that's not in balance there.
 
 [04:46:28] Caller 25:  
 Right.
@@ -2839,10 +2857,10 @@ Ghost Wolf. Ghost Wolf.
 Yes. My question is, man. Okay. The quickening. The part I want to speak about the quickening. A lot of people speak has spoken about this when I was a child about the San Francisco Bay Area that falling into the ocean. Is it anything as far as the premonition that you have upon that right there?
 
 [04:50:04] Art Bell:  
-All right. Well, let's ask. Yeah. A lot of people talk about California cracking off, falling off, all the rest of it. Is there any a prophecy you know of that supports that, Robert?
+All right. Well, let's ask him. Yeah. A lot of people talk about California cracking off, falling off, all the rest of it. Is there any a prophecy you know of that supports that, Robert?
 
 [04:50:14] Robert Ghost Wolf:  
-Well, I have quite a few in my book, but let's try. But basically, you know, just on a geophysical fact, the shoreline of California is moving northward. Everything from L.A. is moving up to Point Reyes, and that fault line, that San Francisco, that that San Andreas fault line, goes right up to the San Juan Islands off Washington State. As a matter of fact, it ends right off Orcas Island out there. And the premonitions about it falling into the ocean, there's a strong possibility that could happen. I don't see catastrophic earth changes happening until after the year 2003, and I see a lot of warnings coming up, you're going to start to see volcanoes not acting singularly, but in groups, especially around the Pacific Rim. But I think the main thing to be concerned about in San Francisco along the California coastline is the tsunamis. It's the tidal waves.
+Well, I have quite a few in my book, but... Last Cry, but basically, you know, just on a geophysical fact, the shoreline of California is moving northward. Everything from L.A. is moving up to Point Reyes, and that fault line, that San Francisco, that that San Andreas fault line, goes right up to the San Juan Islands off Washington State. As a matter of fact, it ends right off Orcas Island out there. And the premonitions about it falling into the ocean, there's a strong possibility that could happen. I don't see catastrophic earth changes happening until after the year 2003, and I see a lot of warnings coming up, you're going to start to see volcanoes not acting singularly, but in groups, especially around the Pacific Rim. But I think the main thing to be concerned about in San Francisco along the California coastline is the tsunamis. It's the tidal waves.
 
 [04:51:14] Art Bell:  
 All right, we are coming to the end of the program. So Robert, one more time, give us clearly the numbers, the two numbers where people can get Last Cry.

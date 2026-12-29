@@ -235,7 +235,7 @@ Once again from Albany, New York, here's Michael Brown back again. Michael, hi.
 Hi.
 
 [00:21:22] Art Bell:  
-All right. Why? How do you know- how- if I were to ask you how you- what you saw, how do you know it was real? How do you know it wasn't just a- as, as they say, a bit of undigested baloney or something?
+All right. Boy, how do you know- how- if I were to ask you how you- what you saw, how do you know it was real? How do you know it wasn't just a- as, as they say, a bit of undigested baloney or something?
 
 [00:21:38] Michael H. Brown:  
 Well, I mean it could be. I just never had a three-part dream before. Haven't had one since. So I guess you had to be there. It was it was it was a feeling that was you know right to the quick. I mean it was right to the heart. You you had no doubt you were encountering something that was extremely unusual and certainly wasn't your standard dream. And that was, as I said, Art- I don't know. I mean, you could say it was subconscious, but that was one in a series of, quite frankly, many other events that began to occur, indicating to me that all of this talk about poltergeist phenomena-
@@ -741,7 +741,7 @@ And I used to live up in Jackson, Wyoming, and I ran into a hitchhiker, and I'm 
 
 But I picked up a gentleman one day north of Jackson. He was- he had very Christ-like features as far as his hair and face. He was wearing a white shirt, tan pants, and sandals. And I gave him a ride up about five miles to the Jackson airport. He didn't tell me any gloom and doom or anything. He was very quiet.
 
-But, but as he- I let him out at the airport, I said, “You know, do you have- you know, what you need to, to, for- you know, you don't have any baggage?” And he looked at me and he had these really piercing blue eyes, and he said, "I have everything I need right here." And in his hand, he was holding a Bible, and that was strange. I mean, I'm not-
+But, but as he- I let him out at the airport, I said, “You know, do you have- you know, what you need to, to, for- you know, you don't have any baggage?” And he looked at me and he had these really piercing blue eyes, and he said, "I have everything I need right here." And in his hand, he was holding a Bible, and that was- that was strange. I mean, I'm not-
 
 [01:09:09] Art Bell:  
 Hitchhikers. All right, well, I, I certainly-
@@ -927,7 +927,7 @@ There is a great battle on Earth going on between good and evil. During the past
 
 All right, this may be a good way to launch into this hour. "Dear Art, I'm a Christian with a very strong faith, but have had odd experiences in the past few years, and would like to ask Mr. Brown whether his investigations have discovered if there is any particular gemstones that are associated with Satan or any more associated with God. It seems strange, but I wear a large variety of gemstone jewelry, and certain ones make me feel anxious or depressed, while others give me an energetic, peaceful feeling. Some gemstone rings I wear on my left middle finger even seem to decrease the circulation. I'm not a flake, but I'm curious, since I believe God made all things, including all the natural stones which are set into jewelry. I would appreciate Michael Brown's view based on his research."
 
-Charlotte, up in Portland, Michael. Oh, wait a minute. Let's press the button. Michael, there you are.
+Charlotte, up in Portland. Michael? Oh, wait a minute. Let's press the button. Michael, are you- there you are.
 
 [01:23:24] Michael H. Brown:  
 Yeah, I don't know. I really don't know anything about gemstones and all that. But it makes me a little bit wary because it gets into all this crystal New Age-type things, and I, I don't know. I mean, I guess I'm Christian enough that what I- if I'm going to wear something, it's going to be a cross, a crucifix. But I really don't know. It's something that may make him feel anxious because it's tied into- some of it can be tied into the occult.
@@ -1762,7 +1762,10 @@ Have you ever felt like you're under siege? Is it another knock on the door? Mor
 On the wild card line, you're on the air. Hi.
 
 [02:37:34] Caller 19 (Leonard):  
-Good morning, Mr. Bell. It's Leonard of South Dakota.
+Good morning, Mr. Bell.
+
+[02:37:35] Art Bell:  
+It's Leonard of South Dakota.
 
 [02:37:37] Caller 19 (Leonard):  
 I don't know what's happened to my radio tonight. I've been trying ever since your start to get-

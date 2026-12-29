@@ -948,10 +948,10 @@ That's right.
 And you can't escape it. Now people know. You could say, well, before we never knew. Look at Russia. Most people live in poverty. They've lost the empire, like you say. But they didn't call it an empire. But they lost way of life.
 
 [01:47:29] Art Bell:  
-It was an empire. No, it was.
+It was an empire. It was an empire. No, it was. It-
 
 [01:47:31] Paul Stonehill:  
-Was no, I'm not saying it wasn't. That's not how the Soviet people viewed it. They were told they live in the best place in the world. Very few of them had a way to find out it's not so. Day after day, they put ideas in our brains that we live in the best place in the world. I was a kid in a Soviet school, and they say eat bread. I mean, eat your lunch, eat your bread, because people in America don't have enough to eat. It's not.
+It was. No, I'm not saying it wasn't. That's not how the Soviet people viewed it. They were told they live in the best place in the world. Very few of them had a way to find out it's not so. Day after day, they put ideas in our brains that we live in the best place in the world. I was a kid in a Soviet school, and they say eat bread. I mean, eat your lunch, eat your bread, because people in America don't have enough to eat. It's not.
 
 [01:47:59] Art Bell:  
 No, I know they told these stories, and of course, modern technology came along and slowly but surely made them liars, didn't it?
@@ -1176,6 +1176,9 @@ So you're telling me they have found very deep holes where they think something 
 
 [02:18:01] Paul Stonehill:  
 Possibly to take soil samples.
+
+[02:18:05] Art Bell:  
+Uh-huh.
 
 [02:18:05] Paul Stonehill:  
 That's what it is, and we have a military specialist who has dedicated his life to such research, and there is a small chapter about it too.

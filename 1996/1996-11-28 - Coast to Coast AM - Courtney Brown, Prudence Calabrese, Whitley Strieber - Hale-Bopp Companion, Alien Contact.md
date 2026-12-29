@@ -2215,7 +2215,7 @@ Just
 Agree completely. Beautifully, I know. Letter after letter, people where their children are involved, whole families are involved, and they're thriving. They're doing fine. You'd be amazed at how well the people at the Time Magazine writers and the fancy elite people at the top think would just be panicking. How well we're doing. The actual truth is, and I've said it often, the people who are going to panic are not the people down in the trenches, but the people at the top.
 
 [03:08:59] Caller 14 (Andy):  
-Exactly. exactly. That's
+They- exactly. That's the-
 
 [03:09:00] Whitley Strieber:  
 They're the ones who don't know what to do.

@@ -980,10 +980,16 @@ And so then, perhaps we create a machine intelligence that would be the only thi
 Yeah, or we create or both survive, or we create a you know what are called those self replicating probes.
 
 [01:16:00] Art Bell:  
-Yes, oh yes, you're talking about nanotechnological. Yeah,
+Yes, oh yes, you're talking about nanotechnological.
 
 [01:16:04] James Gardner:  
-Yes, or both occur. You know, I think the lesson of evolution on Earth is that we have certainly emerged, but there's also plenty of primitive bacteria still around.
+Yeah.
+
+[01:16:04] Art Bell:  
+Yes.
+
+[01:16:05] James Gardner:  
+Or both occur. You know, I think the lesson of evolution on Earth is that we have certainly emerged, but there's also plenty of primitive bacteria still around.
 
 [01:16:16] Art Bell:  
 If SETI finishes their survey and or surveys, including the new laser stuff they're looking for, and they find nothing, what does that do to your theory?
@@ -2069,7 +2075,13 @@ You would.
 Yeah, yeah. I'd maybe give it another 40 or 50 years just to be safe.
 
 [02:29:47] Art Bell:  
-A little more time. Yeah. Okay, we're here at the bottom of the hour, so hold on, James. Fascinating to think about all this, isn't it? James Gardner is my guest. I'm Art Bell, and this is Coast to Coast AM, that thing that tries to make you think in the night time.
+A little more time.
+
+[02:29:48] James Gardner:  
+Yeah.
+
+[02:29:48] Art Bell:  
+Okay, we're here at the bottom of the hour, so hold on, James. Fascinating to think about all this, isn't it? James Gardner is my guest. I'm Art Bell, and this is Coast to Coast AM, that thing that tries to make you think in the night time.
 
 [02:31:42] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.

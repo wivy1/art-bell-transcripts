@@ -887,7 +887,13 @@ And my bank is, and it's at risk of losing its charter because it is working, it
 Oh my!
 
 [00:57:53] Sally Vander Veer:  
-The president of that bank is a trailblazer like you, and he said this is ridiculous. What do I need to do to be compliant? How do I do this? And they, he had to hire I don't know three or four additional staff members to handle the marijuana accounts themselves because there's so much paperwork that we have to deliver to them weekly, monthly.
+The president of that bank is a trailblazer like you, and he said this is ridiculous.
+
+[00:58:00] Art Bell:  
+Yeah.
+
+[00:58:00] Sally Vander Veer:  
+What do I need to do to be compliant? How do I do this? And they, he had to hire I don't know three or four additional staff members to handle the marijuana accounts themselves because there's so much paperwork that we have to deliver to them weekly, monthly.
 
 [00:58:13] Art Bell:  
 Oh no, I believe that. I and look, you've proven your compliance. I know you're compliant. The question is, why is he in trouble now? Even though you're able to prove you're compliant in every Colorado legislated way,
@@ -965,19 +971,19 @@ It is true, and guess who holds that patent?
 Doctor Gupta.
 
 [01:02:22] Sally Vander Veer:  
-I wish.
+I wish. No.
 
 [01:02:25] Art Bell:  
-No, I don't know. No, I don't know who.
+I don't know. No, I don't know who.
 
 [01:02:26] Sally Vander Veer:  
 The United States government.
 
 [01:02:29] Art Bell:  
-So
+The U.S.-
 
 [01:02:30] Sally Vander Veer:  
-The same government that says that this is there's no medical benefit holds the patent.
+So the same government that says that this is, this is, there's no medical benefit holds the patent.
 
 [01:02:36] Art Bell:  
 Wait a minute. The federal government actually filed for and got a patent on marijuana. Probably when?
@@ -1001,10 +1007,10 @@ Oh yes, and they are, and I should have pulled that so I could share it with you
 Wait, wait, wait! It says there are medicinal benefits.
 
 [01:03:18] Sally Vander Veer:  
-It does.
+It does. Does.
 
 [01:03:20] Art Bell:  
-Does. Okay, so the U.S. government has a patent on marijuana, and in it they claim medicinal benefits. But in the Schedule One deal, there are no medicinal benefits. How could that be?
+Okay, so the U.S. government has a patent on marijuana, and in it they claim medicinal benefits. But in the Schedule One deal, there are no medicinal benefits. How could that be?
 
 [01:03:34] Sally Vander Veer:  
 Your guess is as good as mine. Well, no, there's a lot. You know, it has to do with fear and racism and yellow journalism and you know corrupt legislators. That's what it has to do with. That's the real story about why marijuana is illegal-not because it's some danger to society. It's because it served the purposes of people in Washington or people who had paper companies, right? So William Hearst, people who were afraid of Mexicans coming and taking their women and killing everybody. There's a long history, and it's quite fascinating of why marijuana is illegal.
@@ -1339,8 +1345,11 @@ Sounds like you fell across the room to us.
 [01:27:05] Caller 3 (Mike):  
 I was just going. I was just going over to the kitchen to turn the oven off, and then you came through.
 
+[01:27:11] Art Bell:  
+Sorry about that.
+
 [01:27:11] Caller 3 (Mike):  
-Sorry about that. Back. Got to go back. So, hey, Art, how's it going?
+And I'm like- back. Got to go back. So, hey, Art, how's it going?
 
 [01:27:17] Art Bell:  
 Well, sir, go ahead.

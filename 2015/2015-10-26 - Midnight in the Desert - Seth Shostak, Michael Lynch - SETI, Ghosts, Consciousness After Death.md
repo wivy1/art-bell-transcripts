@@ -1388,7 +1388,13 @@ Absolutely. There are something like a police scanner that scans hundreds of fre
 Okay, doctor, I it's not that I want to see anything. Thank you very much. However, it was my theory that staring at that computer screen for that long period of time affected me. That the refresh rate of the computer screen affected my brain after a while. Now that's just a wild-
 
 [01:55:41] Michael Lynch:  
-No. That's true. Hypnosis, a form of hypnosis, the 60 cycles or the 120 cycles form in the mind, the subconscious brain, and you start becoming hypersensitive to suggestion and autosuggestion.
+No, that-
+
+[01:55:42] Art Bell:  
+Theory.
+
+[01:55:42] Michael Lynch:  
+That's true. It's hypnosis, a form of hypnosis, the 60 cycles or the 120 cycles form in the mind, the subconscious brain, and you start becoming hypersensitive to suggestion and autosuggestion.
 
 [01:55:56] Art Bell:  
 That was just my theory. Okay, listen. A lot of people. A lot of- I'm somebody who doesn't want to find these things because I'd rather not see them. Thank you. But if somebody actually wants to find a ghost, doctor, what is the best advice you can give those who would wish to actually see them?

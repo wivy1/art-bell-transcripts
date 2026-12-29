@@ -647,7 +647,19 @@ Right.
 As more and more and more happens in every given moment, what were once called miracles are more and more probable. Like, for instance, some Japanese scientists just recently accelerated particles past the speed of light. They actually received the particles before they were sent.
 
 [00:39:36] Art Bell:  
-Right. That's a miracle. It's a miracle. That's a miracle. Right.
+Right. I think I read that.
+
+[00:39:37] Ian Xel Lungold:  
+That's a miracle.
+
+[00:39:38] Art Bell:  
+It's a miracle.
+
+[00:39:39] Ian Xel Lungold:  
+That's a miracle.
+
+[00:39:39] Art Bell:  
+Right. Right.
 
 [00:39:40] Ian Xel Lungold:  
 And we experienced it in our lifetimes. A microwave would have been a miracle to your grandmother.
@@ -1106,7 +1118,13 @@ Meaning?
 Meaning that literally, the cellular membranes and literally the even the skin that we have, all of that energy and information is as preserved as everything else. So that which enabled us to have integrity and circulate as an internal feedback loop to begin with, does not disappear. That's why, by the way, you could see my naked image in space because it, in fact, maintained not just its static form, but all the structural components of what made it a form to begin with.
 
 [01:18:06] Art Bell:  
-But you haven't explained to me- I don't think you have yet- how consciousness, as we understand it-
+But you haven't explained to me- I don't think you have yet- how consciousness-
+
+[01:18:09] Gary E. Schwartz:  
+Ah.
+
+[01:18:10] Art Bell:  
+As we understand it-
 
 [01:18:11] Gary E. Schwartz:  
 Right. So now the really, really big question-
@@ -1211,7 +1229,19 @@ Right, exactly. Here's how our work with mediums began, and what initially point
 Yes.
 
 [01:29:35] Gary E. Schwartz:  
-But Laurie Campbell didn't know anything about Henry. She didn't know my wife, right? Like this, right? Well, she all of a sudden she her voice changes, and she almost like she has tears in her eyes, and she just comes overflowing with love. Totally different from my mother and father in terms of character. She says, oh, she says, and she says this man is telling me that he's been waiting to speak to us for years, and he's been following our research, and he really loves his daughter, and he, and so on and so forth. And all of a sudden, I'm now witnessing a third personality, which is potentially like the father-in-law I never met.
+But Laurie Campbell didn't know anything about Henry. She didn't know my wife.
+
+[01:29:39] Art Bell:  
+Right.
+
+[01:29:39] Gary E. Schwartz:  
+Like this.
+
+[01:29:40] Art Bell:  
+Right.
+
+[01:29:41] Gary E. Schwartz:  
+Well, she- all of a sudden she, her voice changes, and she almost like she has tears in her eyes, and she just comes overflowing with love. Totally different from my mother and father in terms of character. She says, oh, she says, and she says this man is telling me that he's been waiting to speak to us for years, and he's been following our research, and he really loves his daughter, and he, and so on and so forth. And all of a sudden, I'm now witnessing a third personality, which is potentially like the father-in-law I never met.
 
 [01:30:12] Art Bell:  
 Doctor, what did this woman know about you before you met?
@@ -1783,13 +1813,16 @@ Oh, tell me how?
 [02:19:46] Caller 3 (Michael):  
 Yeah, absolutely. You went to great lengths to convince us that everything has memory.
 
-[02:19:57] Gary E. Schwartz:  
+[02:20:01] Gary E. Schwartz:  
 That's correct.
 
-[02:19:58] Caller 3 (Michael):  
-Right. Everything has memory.
+[02:20:01] Art Bell:  
+Right.
 
-[02:20:01] Gary E. Schwartz:  
+[02:20:02] Caller 3 (Michael):  
+Everything has memory.
+
+[02:20:04] Gary E. Schwartz:  
 Right.
 
 [02:20:05] Caller 3 (Michael):  
@@ -3011,7 +3044,13 @@ And what we need to do, in part, is to reinforce each other. Now, again, being t
 Right. Right. Exactly. Right. All right. East of the Rockies, you're on the air with Dr. Schwartz. Good morning.
 
 [03:24:41] Caller 13 (Brian):  
-Good morning, Art. Good morning, Dr. Schwartz. Hi. My name is Brian. I'm in St. Louis, and I'm a first-time caller.
+Good morning, Art. Good morning, Dr. Schwartz.
+
+[03:24:43] Gary E. Schwartz:  
+Hi.
+
+[03:24:44] Caller 13 (Brian):  
+My name is Brian. I'm in St. Louis, and I'm a first-time caller.
 
 [03:24:46] Art Bell:  
 All right,

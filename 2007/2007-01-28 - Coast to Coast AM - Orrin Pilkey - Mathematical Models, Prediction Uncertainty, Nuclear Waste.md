@@ -368,7 +368,13 @@ Yeah, with what you've, you know, all your past interviews with the Hopi tribe, 
 You were in the service?
 
 [00:30:47] Caller 7 (Pete):  
-No, but I have a lot of friends and family that have, and I know you have as well. And I, you know, you just got to thank them for the fact that they're serving the country. And you know, I would be proud to serve if there was a draft. I'm 36, but you know what? After these World War II vets, what they did for our country, we can't let what we've done slip. You know.
+No, but I have a lot of friends and family that have, and I know you have as well. And I, you know, you just got to thank them for the fact that they're serving the country. And you know, I would be proud to serve if there was a draft. I'm 36, but you know what? After these World War II vets, what they did for our country,
+
+[00:31:07] Art Bell:  
+Yes.
+
+[00:31:07] Caller 7 (Pete):  
+We can't let what we've done slip. You know.
 
 [00:31:09] Art Bell:  
 That's hot.
@@ -419,10 +425,10 @@ Isn't that something?
 She looks just like you.
 
 [00:34:31] Art Bell:  
-Buddy.
+Thanks, buddy.
 
 [00:34:32] Caller 9 (David):  
-Yeah, I can't make out a thing. That's I mean, our technology's better than that. Well, what happened? Why wasn't this so clear?
+Yeah, I can't make out a thing. That's I mean, our technology's a little better than that. Well, what happened? Why wasn't this so clear?
 
 [00:34:38] Art Bell:  
 Oh, it actually it is. If you know what you're looking at, it's quite clear. And you've got to be a sort of a medical person. I will get some of the color shots up next week that are much, much better. I just didn't have time to get the DVD out and take a snapshot and do all that stuff. But I'll do it next week.
@@ -530,16 +536,22 @@ Clear. Clear.
 During a hailstorm?
 
 [00:38:44] Caller 11 (Larry):  
-After.
+After. After.
 
 [00:38:45] Art Bell:  
-After. Well, after the hailstorm, when the ice fell.
+Oh, after the hailstorm, when the ice fell.
 
 [00:38:47] Caller 11 (Larry):  
 Yes.
 
 [00:38:49] Art Bell:  
-So stuff. Listen, I've got to go. I'm sorry. I'm totally out of time. I'm going to look into all this. I guess it's on Drudge. I'll go take a look. From the High Desert. I'm Art Bell. Indeed, I hope here I am. We've had a piece of equipment go kaboom, so trying to talk to Bill Hickey. Bill, if you're out there, pick a break and call me. Dr. Orrin Pilkey is a James B. Duke Professor of Geology, and he's a director of the Program for the Study of Developed Shorelines. That's PSDS within the Division of Earth and Ocean Science at Duke University. Currently, PSDS research focuses on beach replenishment and other forms of shoreline stabilization. Evaluation of the validity of mathematical models of beach behavior, hazard risk mapping on barrier islands, sedimentary processes on shorefaces, migration of hurricane property damage on barriers and principles of barrier island evolution in Colombia, South America. His research in recent years has been funded by the Federal Emergency Management Agency, the National Geographic Society, the National Oceanic and Atmospheric Agency, the U.S. Geological Survey, and the National Science Foundation. Wow, as well as a variety of private foundations. He doesn't think much about mathematical modeling. Apparently, he doesn't think a whole lot of the modeling that decided that they will put so much nuclear waste right next to me at Yucca Mountain. Where well, gee, you know, I've heard there's earthquake fault lines at 100. I've heard that there's some water that runs under it that they didn't anticipate, and all kinds of things. So I'm just not really looking forward to that, and it'll be interesting to see what he thinks of the mathematical models that say put it there. I'm Art Bell. We'll be right back.
+Man, that is weird stuff.
+
+[00:38:49] Caller 11 (Larry):  
+So it -
+
+[00:38:50] Art Bell:  
+Listen, I've got to go. I'm sorry. I'm totally out of time. I'm going to look into all this. I guess it's on Drudge. I'll go take a look. From the High Desert. I'm Art Bell. Indeed, I hope here I am. We've had a piece of equipment go kaboom, so trying to talk to Bill Hickey. Bill, if you're out there, pick a break and call me. Dr. Orrin Pilkey is a James B. Duke Professor of Geology, and he's a director of the Program for the Study of Developed Shorelines. That's PSDS within the Division of Earth and Ocean Science at Duke University. Currently, PSDS research focuses on beach replenishment and other forms of shoreline stabilization. Evaluation of the validity of mathematical models of beach behavior, hazard risk mapping on barrier islands, sedimentary processes on shorefaces, migration of hurricane property damage on barriers and principles of barrier island evolution in Colombia, South America. His research in recent years has been funded by the Federal Emergency Management Agency, the National Geographic Society, the National Oceanic and Atmospheric Agency, the U.S. Geological Survey, and the National Science Foundation. Wow, as well as a variety of private foundations. He doesn't think much about mathematical modeling. Apparently, he doesn't think a whole lot of the modeling that decided that they will put so much nuclear waste right next to me at Yucca Mountain. Where well, gee, you know, I've heard there's earthquake fault lines at 100. I've heard that there's some water that runs under it that they didn't anticipate, and all kinds of things. So I'm just not really looking forward to that, and it'll be interesting to see what he thinks of the mathematical models that say put it there. I'm Art Bell. We'll be right back.
 
 [00:40:51] Art Bell:  
 All right, here comes Doctor Orrin Pilkey. Doctor, welcome to Coast to Coast AM.
@@ -803,7 +815,7 @@ That's right. It's what we call model simplifications. They're not necessarily f
 Okay, coming back to Yucca Mountain, since it's so close to me, if the modeling is incorrect and if Yucca Mountain fails, whether it's due to some sort of earthquake, and I understand there is a fault line there they didn't think about, and it's awfully early for things they didn't think about. What are the likely consequences? I assume they've looked at the worst case scenarios for Yucca Mountain.
 
 [01:31:27] Orrin Pilkey:  
-Yeah, they have. Whether they looked at them accurately or not is another question. But the what will happen? The worst case scenario basically is that this radioactive waste would flow out into the groundwater and into the well into California actually, but not into Las Vegas. And it would of course destroy the groundwater for anybody who's living in that area. That's one reason why Yucca Mountain's not a bad place in a sense because there aren't very many people there. And if I was king, I would say we should buy up all the houses and all the ranches that are in that zone where the radioactivity might leak and get the.
+Yeah, they have. Whether they looked at them accurately or not is another question. But the what will happen? The worst case scenario basically is that this radioactive waste would flow out into the groundwater and into the well into California actually, but not into Las Vegas. And it would of course destroy the groundwater for anybody who's living in that area. That's one reason why Yucca Mountain's not a bad place in a sense because there aren't very many people there. And if I was king, I would say we should buy up all the houses and all the ranches that are in that zone where the radioactivity might leak and get them out of there.
 
 [01:32:13] Art Bell:  
 And how big a zone would that, Your Highness, be?
@@ -815,7 +827,7 @@ I don't know. It's not very large. That doesn't help you very much, does it? But
 I know.
 
 [01:34:21] Orrin Pilkey:  
-It's so political. You know, well, you know better than I if you've been involved in it. It's the politics.
+It's so political. You know, well, you know better than I if you've been involved in it. It's the politics of Yucca Mountain.
 
 [01:34:27] Art Bell:  
 I think actually it was called the Screw Nevada bill.
@@ -1277,7 +1289,7 @@ Morning, sir. Let's see, in '05, the hurricane season, James McCanney made some 
 Well, they totally missed. They totally missed '06. I mean, all the modeling said it was going to be. I forget how many they predicted, but they just totally missed it.
 
 [02:29:06] Caller 18 (Sam):  
-Yeah, and then our David Sereda program last year revealed the fact that he had been commissioned by the energy industry to investigate the most feasible alternative energy source. He discovered helium-3 and a fusion process that he said was easily attainable.
+Yeah, and then, Art, David Sereda program last year revealed the fact that he had been commissioned by the energy industry to investigate the most feasible alternative energy source. He discovered helium-3 and a fusion process that he said was easily attainable.
 
 [02:29:32] Art Bell:  
 I recall.
@@ -1352,7 +1364,7 @@ And yeah, it's quite a concern. And like that fellow that phoned, that said, we 
 In a volcano?
 
 [02:35:06] Caller 20 (Kathy):  
-Neutralize it.
+To neutralize it.
 
 [02:35:08] Art Bell:  
 Well, Doctor, there are other people who would like to launch it into the sun.

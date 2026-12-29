@@ -433,10 +433,10 @@ Yeah, I wonder if he's thought about that yet. That's another good appeal. You'r
 Let me bring up something off the wall since we're discussing pretty extraordinary things. In some of Edgar Cayce's readings, and I am involved heavily in a Fox special to air on March 2nd, which deals, among other things, with Edgar Cayce's predictions, vis-a-vis Egypt.
 
 [00:32:18] Art Bell:  
-Are you talking about? I've got a folder in front of me. It says "Opening the Lost Tombs."
+Are you talking about- I've got a folder in front of me. Says "Opening the Lost Tombs."
 
 [00:32:22] Richard C. Hoagland:  
-Yes,
+Yes, that's-
 
 [00:32:22] Art Bell:  
 “Live from Egypt,” it says.
@@ -457,7 +457,7 @@ That's right.
 In 1998, this site was discovered to be as interesting as it is in September of 1998.
 
 [00:32:50] Art Bell:  
-Could actually have something to do with Atlantis? We would we don't know any of this.
+Could actually have something to do with Atlantis? We would- we don't know any of this. It could be.
 
 [00:32:55] Richard C. Hoagland:  
 But we need time to find out. Again, the faxes should go to the White House, to the governor, and to CNN and to Mayor Penelas. Those are the four numbers we should give out tonight. And unequivocally, sources very close to this investigation told me tonight that without the support of the audience all across the country,
@@ -727,7 +727,13 @@ Twenty minutes.
 I'm sorry, 28 minutes. Now, I've got to say, you know, 28 minutes just about crosses the line. Does it pretty well? And I'm no physician, but it seems to me after 28 minutes, you are dead. You're dead now.
 
 [00:45:41] Dannion Brinkley:  
-But, Art, they're resuscitating people up longer than that usually? But it's hypothermia or certain forms of heart attacks,
+But, Art, they're resuscitating people up longer than that usually. But it's hypothermia or
+
+[00:45:46] Art Bell:  
+I know.
+
+[00:45:46] Dannion Brinkley:  
+Certain forms of heart attacks.
 
 [00:45:47] Art Bell:  
 Right? Not at room temperature, as Rush would say. And so you're as close to dead, having been dead, if not dead, than anybody I have ever talked to.
@@ -1093,10 +1099,10 @@ I know your dad.
 But he's very conservative. But you know, this my dad has heard this stuff now for 23 years. He watches me be so close to completing a system of eight rooms combined in the program, like it says in Saved, that allows people to be able to move between these two worlds. That death will become something where we won't even think about it. You will be able to move through and see how the transition works, and also create a nature of healing the stress that's caused by the fear. This is a lady, and my heart goes out to her. I've seen people have these kinds of experiences that terrify them, but
 
 [01:14:22] Art Bell:  
-Well, if that isn't fear-based, then what is? I mean, there is. The fear of the name.
+Well, if that isn't fear-based, then what is? I mean, there is the fear of the negative.
 
 [01:14:28] Dannion Brinkley:  
-But she explored a realm in her spiritual consciousness, in herself, as this happened to her. She could have been able to explore and see things, and I'd like to hear her descriptions of what hell.
+But Art, she explored a realm in her spiritual consciousness, in herself, as this happened to her. She could have been able to explore and see things, and I'd like to hear her descriptions of what hell.
 
 [01:14:39] Art Bell:  
 Oh, I think you need to. You really need to hear.
@@ -1678,16 +1684,22 @@ I know.
 Can this be a crisis? The Russians just asked for $3 billion.
 
 [01:55:12] Art Bell:  
-I know that's correct.
+I know. That's just-
 
 [01:55:13] Dannion Brinkley:  
-Their missile system.
+To correct their missile system.
 
 [01:55:14] Art Bell:  
 That's correct.
 
 [01:55:15] Dannion Brinkley:  
-Okay, so nobody's being fooled. If anybody who sticks their head in the sand on this and doesn't prepare for this is a fool. I have no problem about it. I find very good things about it myself, because it gives us a chance to. When they cut the power grids, and you know, like people don't realize they get their electricity. People in South Carolina, we buy some of our electricity from Canada somewhere or New York, and the power grids, and air traffic controllers, and our defense systems, and all those kinds of things. There's going to be disruption, and in that disruption, a certain at the same time we put this capstone on, then there will be a sense of consciousness and a whole renewal of ourselves, our kinship with our neighbors, our perspective about our government, our perspective about each of the aspects of our life, because it's about to stop.
+Okay, so
+
+[01:55:15] Art Bell:  
+I know.
+
+[01:55:16] Dannion Brinkley:  
+Nobody's being fooled. If anybody who sticks their head in the sand on this and doesn't prepare for this is a fool. I have no problem about it. I find very good things about it myself, because it gives us a chance to. When they cut the power grids, and you know, like people don't realize they get their electricity. People in South Carolina, we buy some of our electricity from Canada somewhere or New York, and the power grids, and air traffic controllers, and our defense systems, and all those kinds of things. There's going to be disruption, and in that disruption, a certain at the same time we put this capstone on, then there will be a sense of consciousness and a whole renewal of ourselves, our kinship with our neighbors, our perspective about our government, our perspective about each of the aspects of our life, because it's about to stop.
 
 [01:56:10] Art Bell:  
 Okay.
@@ -1977,7 +1989,7 @@ I know. But
 Because of us coming together, he's now being able that Zahi and the Egyptian archeologist, I mean the Egyptian Egyptology, the Society and of Antiquities are going to let him open the shaft.
 
 [02:16:37] Art Bell:  
-Know it's absolutely incredible. Hold on, hold on, Dan. We'll be right back. Believe me, and we'll get to the phones.
+I know. It's absolutely incredible. Hold on, hold on, Dan. We'll be right back. Believe me, and we'll get to the phones.
 
 [02:18:54] Art Bell:  
 Here I am. Good morning, everybody. Tracy in Anchorage, Alaska, writes: "Art could sit with a dying person, could he? Sure, he could. And actually, yes, he did. He sat with Dannion Brinkley." But could Art go and sit with a dying person and give to them what Dannion does, with the same assurance, the absolute assurance of what lies beyond? No, I don't think I could. Here's one other fax I want to read, and then we'll get back to biz here. "Art Bell, you know, I spent five days in a VA hospital in Ann Arbor, Michigan. The only visitor I had was Dannion Brinkley. A three-way heart bypass on 2/16/99, and we'll keep you informed of any NDEs." So there's somebody, you know, who's been visited by Dan up in Michigan. That's what he does. It's incredible. That's what he does. He had his own NDE, and since then, he's been telling everybody that he can possibly tell what it's like to die, and that it's not all over. That's what he's done. We'll be back to Dannion Brinkley in a moment.
@@ -2637,6 +2649,9 @@ David in Kansas City.
 
 [02:52:43] Art Bell:  
 Okay, David.
+
+[02:52:43] Dannion Brinkley:  
+Hi, David.
 
 [02:52:44] Caller 6 (David):  
 Yeah. Well, the reason I'd be a little apprehensive for hospice work is that I wouldn't want to give secondhand knowledge, and Dannion, it's easy for you because you are confident that it's firsthand knowledge to you.

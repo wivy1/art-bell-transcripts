@@ -115,7 +115,13 @@ No, it's absolutely true.
 Yeah, exactly.
 
 [00:10:25] Art Bell:  
-So, what do you know about the technical aspects of it? was there. Al Bielek, when I had him on, talked about a revolving magnetic field, electromagnetic field that was produced on the Eldridge. Does that seem correct to you?
+So, what do you know about the technical aspects of it? Was there- Al Bielek, when I had him on,
+
+[00:10:33] Marshall Barnes:  
+Mm.
+
+[00:10:33] Art Bell:  
+Talked about a revolving magnetic field, electromagnetic field that was produced on the Eldridge. Does that seem correct to you?
 
 [00:10:43] Marshall Barnes:  
 Yeah. The key, the key thing to this whole idea. Okay, first of all, is what you got. What your audience has to realize is that, like I mentioned before, about the history of invisibility and camouflage and that kind of stuff. At the time that World War II was going on, everyone, the Allies and the Nazis, were using all kinds of crazy camouflage things on their boats. For example, I have seen photographs, and when I'm talking about this kind of stuff, I'm talking about things I have seen. I can back up every statement I'm going to make here. That's fine. Not anecdotal, kind of you know, like hearsay stuff.
@@ -469,7 +475,13 @@ Well, that's now he says. How do you spell the last name of this guy?
 A L E N E.
 
 [00:43:53] Marshall Barnes:  
-Yeah, I don't know about him at all. There was a guy that sounds awfully suspiciously like Carlos Allende was the guy to start the whole thing, but that guy never worked with Einstein. So, if this fact that you receive is correct and it's not some kind of goof up with the name, then you know I'd love to find out more about this gentleman because I don't know anything about him.
+Hmm. Yeah, I don't know about him at all.
+
+[00:43:56] Art Bell:  
+All right.
+
+[00:43:56] Marshall Barnes:  
+There was the guy that sounds awfully suspiciously like Carlos Allende was the guy to start the whole thing, but that guy never worked with Einstein. So, if this fax that you received is correct and it's not some kind of goof up with the name, then you know I'd love to find out more about this gentleman because I don't know anything about him.
 
 [00:44:13] Art Bell:  
 All right. Good. Let's take a couple of questions from the audience and see how you feel. Those east of the Rockies, you're on the air with Marshall Barnes. Hello.
