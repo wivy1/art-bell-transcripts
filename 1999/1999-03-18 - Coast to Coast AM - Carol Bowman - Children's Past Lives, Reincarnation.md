@@ -2125,11 +2125,11 @@ It beats that hands down. I swear, it feels great. You know, if
 [02:55:58] Art Bell:  
 Well, right now, if you got within a mile of me with that thing, I'd be running. Kind of, I'd be hunched over, but I'd be running.
 
-[02:56:05] Caller 16 (Kathy):  
-It's fantastic. Now, if for example, you have Ramona run it on you,
+[02:56:04] Caller 16 (Kathy):  
+Believe me, it feels fantastic. Now, if, for example, you have Ramona run it on you, try it. I'm serious. Just have like a shirt.
 
-[02:56:11] Art Bell:  
-try it. Look, she offered to walk on me in high heels, and I'm not going for that one either.
+[02:56:13] Art Bell:  
+Yeah, no, look, she offered to walk on me in high heels, and I'm not going for that one either.
 
 [02:56:17] Caller 16 (Kathy):  
 But no, sometimes if you are feeling daring and have access to one, just make sure you have like a t-shirt because it'll get a little warm after a while, but- No, I'm serious, though. It feels good.

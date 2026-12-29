@@ -206,10 +206,16 @@ That is the top of the heap. Yes.
 Yeah.
 
 [00:25:20] Courtney Brown:  
-And, and, and they are in fact not going to be able. This story will have to break eventually. They're not going to be able to keep it. But you know, everybody is looking at themselves and saying, I mean, we even know from the astronomer that we've been dealing with. We've been actually dealing with calling a few others, but we've been knowing just from him that even he's saying that he's getting information sent to him from others. They're putting this together and they're talking amongst themselves. And again, this is and
+And, and, and they are in fact not going to be able. This story will have to break eventually. They're not going to be able to keep it. But you know, everybody is looking at themselves and saying, I mean, we even know from the astronomer that we've been dealing with. We've been actually dealing with calling a few others, but we've been knowing just from him that even he's saying that he's getting information sent to him from others. They're putting this together and they're talking amongst themselves.
+
+[00:25:45] Art Bell:  
+And again, this is-
+
+[00:25:45] Courtney Brown:  
+So it's going to have to come out.
 
 [00:25:46] Art Bell:  
-Again, this is not one source. We've got the pictures from this gigantic telescope. I've got them. You've got them. Whitley's got them. We've all got them. We're the only reason we're not putting it again. We have been bound to our word, not to release this man's name nor the name of the university until he's prepared to do it. He's talking with his family because he knows that all hell is going to break loose, and so I don't blame him. I'd be talking with my family before I did this too, and by the way, I did talk to my family before I did this show. How about you?
+And again, this is not one source. We've got the pictures from this gigantic telescope. I've got them. You've got them. Whitley's got them. We've all got them. We're the only reason we're not putting it again. We have been bound to our word, not to release this man's name nor the name of the university until he's prepared to do it. He's talking with his family because he knows that all hell is going to break loose, and so I don't blame him. I'd be talking with my family before I did this too, and by the way, I did talk to my family before I did this show. How about you?
 
 [00:26:18] Courtney Brown:  
 Yeah, actually, I have been in this business for so long. I've been telling my family what I've been doing for the longest time because everything that we're doing here at the Farsight Institute is busting down paradigms that they've got out there, and I have been taking the heat constantly. But you know, I had to face the same decision with regard to the information that I published in Cosmic Voyage, with regard to the use of remote viewing as an accurate new technique for gathering data
@@ -569,10 +575,10 @@ So you conclude that because it is not otherwise, the comet would indeed because
 Exactly.
 
 [00:57:06] Art Bell:  
-Huh. And so it
+Huh. And so based on-
 
 [00:57:08] Prudence Calabrese:  
-Clearly can't be a comet chunk either because it changes its position relative to Hale-Bopp, but it doesn't trail Hale-Bopp all the time, and it doesn't orbit Hale-Bopp either.
+And so it clearly can't be a comet chunk either because it changes its position relative to Hale-Bopp, but it doesn't trail Hale-Bopp all the time, and it doesn't orbit Hale-Bopp either.
 
 [00:57:20] Art Bell:  
 Do we have documentation aside from Mr. Shramek's photograph of other positions of this object?

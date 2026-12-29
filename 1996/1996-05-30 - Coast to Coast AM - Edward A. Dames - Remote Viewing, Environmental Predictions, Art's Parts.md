@@ -1468,10 +1468,10 @@ In Colorado? Oh, that must have been great.
 Oh yeah, I went out south of town. When I hear the sirens, I get in my car and head for the storm. You know. And we had a baseball sized hail here.
 
 [02:27:33] Art Bell:  
-You're another crazy
+You're another crazy... Baseball-sized?
 
-[02:27:34] Caller 18:  
-Baseball sized. Yeah. Yeah. I sat in the middle of it. Decided, dented the hell out of my sister's car, and I watched it knock out the windows in the house I was sitting next to.
+[02:27:37] Caller 18:  
+Yeah. Yeah. I sat in the middle of it. Decided, dented the hell out of my sister's car, and I watched it knock out the windows in the house I was sitting next to.
 
 [02:27:43] Art Bell:  
 Your sister's car?

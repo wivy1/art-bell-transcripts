@@ -563,7 +563,13 @@ You're kidding.
 I have to. What are you going to do? Let a Challenger head or yeah, let a Challenger head toward Orlando? You know, you cannot have a space shuttle arcing back into the landmass. When it does, the override person will be the flight safety range officer of the United States Air Force at Cape Canaveral. Side.
 
 [00:35:25] Art Bell:  
-You're telling me that if it was coming down on a landmass toward a city, they would.
+You're telling me that if it was coming down on a landmass toward a city-
+
+[00:35:28] David Adair:  
+It's gone.
+
+[00:35:29] Art Bell:  
+They would-
 
 [00:35:29] David Adair:  
 It will not. It won't even make it over the landmass.
@@ -761,7 +767,13 @@ I find it hard to believe that anybody could push that button.
 Oh, you don't know. You don't know the safety range officer, people.
 
 [00:51:37] Art Bell:  
-Well, maybe, maybe, yeah, yeah, fine. With a rocket even carrying a $1 billion satellite,
+Well, maybe-
+
+[00:51:39] David Adair:  
+It's very simple. It's numbers.
+
+[00:51:39] Art Bell:  
+Maybe, yeah, yeah, fine. With a rocket even carrying a $1 billion satellite,
 
 [00:51:43] David Adair:  
 Right?
@@ -770,7 +782,7 @@ Right?
 Yeah, with astronauts seven on board.
 
 [00:51:47] David Adair:  
-It's numbers, aren't? Seven people versus maybe 400,000 over in Orlando.
+It's numbers, Art. Seven people versus maybe 400,000 over in Orlando.
 
 [00:51:53] Art Bell:  
 What would happen? What would happen if the shuttle, let's say, the destruct thing didn't work and the shuttle came down on Orlando?
@@ -2030,10 +2042,22 @@ No, I have to say it was not a happy moment. It's interesting. It's an age thing
 Well, it's no wonder Steven Greer brought you to Washington.
 
 [02:02:21] David Adair:  
-Yeah, it's no wonder. Steve said I was a lit in a test and I turned pink. Actually, I turned red. I was actually, I got into the testifying. I actually got angry. I really vented on him. And one one senator asked me, "You're not intimidated by all this power, are you?" And I said, "Power." And I said, "When you die, you're going to meet power, pal, on the other side. This is man's world. This is not power."
+Yeah.
+
+[02:02:22] Art Bell:  
+It's no wonder.
+
+[02:02:23] David Adair:  
+Steve said I was a litmus test and I turned pink. Actually, I turned red. I was actually, I got into the testifying. I actually got angry. I really vented on him. And one one senator asked me, "You're not intimidated by all this power, are you?" And I said, "Power." And I said, "When you die, you're going to meet power, pal, on the other side. This is man's world. This is not power."
 
 [02:02:49] Art Bell:  
-Well, listen, I wasn't privy to how all of the testimony. I know that you and many others testified in Washington behind closed doors. Right. What was the net effect of that? Do you think?
+Well, listen, I wasn't privy to how all of the testimony. I know that you and many others testified in Washington behind closed doors.
+
+[02:02:59] David Adair:  
+Right.
+
+[02:02:59] Art Bell:  
+What was the net effect of that? Do you think?
 
 [02:03:03] David Adair:  
 You know, it was a- it was the reason I went was that Dr. Greer said there's possibility that they may do a two-way disclosure, and I thought, you know, for 26 years I've been quiet about this story. It wasn't until March of this year I talked about it. My wife, for 15 years, I never said a word to her about this. So I've been totally quiet, and I thought I just may get a chance to hear the rest of the story from the other side. And if I've been invited, if I don't go, I will kick myself for the rest of my life.
@@ -2273,7 +2297,25 @@ You are absolutely the most brilliant talk show host I've ever heard.
 I don't know about that.
 
 [02:17:14] Caller 5:  
-I'm different. Surprised. How long are they going to let you stay on before they get hip to what you're saying, and we tune in and you're not going to be there? Well, you know what I mean. If that happens, I'm going to go running nude in the street and shock my radio station.
+Um-
+
+[02:17:14] Art Bell:  
+I'm different.
+
+[02:17:14] Caller 5:  
+I'm surpri- How long are they going to let you stay on before they get hip to what you're saying, and we tune in and you're not going to be there?
+
+[02:17:24] Art Bell:  
+Well-
+
+[02:17:24] Caller 5:  
+You know what I mean.
+
+[02:17:26] Art Bell:  
+Um, I-
+
+[02:17:26] Caller 5:  
+If that happens, I'm going to go running nude in the street and shock my radio station.
 
 [02:17:30] Art Bell:  
 Well, you wouldn't even be noticed in New York City if you did.
@@ -3332,7 +3374,13 @@ All right.
 Last time David was on, I believe he mentioned he worked on a book. Is that true, David? Is that?
 
 [03:00:38] Art Bell:  
-Yeah, you just mentioned that. Right. He's got a book.
+Yeah, he just mentioned that.
+
+[03:00:39] David Adair:  
+Right.
+
+[03:00:39] Art Bell:  
+He's got a book.
 
 [03:00:40] Caller 18:  
 I'm sorry, I was checking out your reviews on WABC, which are fantastic.

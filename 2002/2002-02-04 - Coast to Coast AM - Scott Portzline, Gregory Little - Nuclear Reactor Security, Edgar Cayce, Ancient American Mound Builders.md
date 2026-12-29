@@ -784,16 +784,22 @@ But anyway, I believe that the electromagnetic energy spectrum is the reality sp
 Ah, well, I'm not a physicist, but let's see.
 
 [00:54:30] Gregory Little:  
-And I can't tell you
+And I can't tell you that-
 
 [00:54:31] Art Bell:  
-That black hole. I know swallows up.
+A black hole, I know, swallows up-
 
 [00:54:33] Gregory Little:  
 Yes.
 
 [00:54:33] Art Bell:  
-Light and stars and all matter that it encounters and just increases its density, its thought with this. Consumption, right?
+Light and stars and all matter that it encounters and just increases its density-
+
+[00:54:43] Gregory Little:  
+Mm.
+
+[00:54:43] Art Bell:  
+It's thought, with this consumption, right?
 
 [00:54:46] Gregory Little:  
 That's correct, and light cannot escape it. That's why it's called a black hole, and it would be as dense as dense could be in the center of it. In fact,

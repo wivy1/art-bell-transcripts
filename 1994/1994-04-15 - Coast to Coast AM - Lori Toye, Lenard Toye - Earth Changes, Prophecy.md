@@ -469,10 +469,10 @@ Right, right. What we're talking about there is the second stage of prophecy, an
 All right, look. This would suggest then that time is not a constant string ahead of us; that there are many paths that time can take, and that that our path into the future is determined by our present behavior.
 
 [00:34:14] Lori Toye:  
-It's determined by our
+It's determined by our choices.
 
 [00:34:18] Art Bell:  
-Choices.
+Hmm.
 
 [00:34:18] Lori Toye:  
 It's determined by our choices. Let me read this to you. I got this in the mail, and I have to share this. It comes from Bob Webb of the Consciousness Network in Seattle.

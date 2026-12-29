@@ -242,7 +242,7 @@ And they've been doing your show for a very short time, but I hope they keep you
 Well, bless their hearts and yours. What's up?
 
 [00:32:49] Caller 3:  
-Ah, just a couple comments. One, you made a comment about two years ago. You took in a dog. You had it. You said it was a mixed Shar-Pei, and I just wonder what you ever did with that dog because you never talk about it. You talk about you. Talk about your cat.
+Ah, just a couple comments. One, you made a comment about two years ago. You took in a dog. You had it. You said it was a mixed Shar-Pei, and I just wonder what you ever did with that dog because you never talk about it. You talk about your cats.
 
 [00:33:00] Art Bell:  
 Oh no, that's absolutely right. Well, you know what? We don't have that dog any longer, and I'll tell you why. Because that dog began to eat our house.
@@ -1235,10 +1235,10 @@ Yeah.
 High interest rates, expensive dollars, cheap gold.
 
 [01:36:03] Art Bell:  
-Look, we'll come back to
+Look, we'll come back to all-
 
-[01:36:04] Gerald Celente:  
-Interest rates low.
+[01:36:03] Gerald Celente:  
+And they're gonna keep interest rates low.
 
 [01:36:05] Art Bell:  
 We'll come back to all of this in a moment. Let's jump to something light for a second. Maybe it's light. I don't know. Maybe it's not. You do trend forecasting in the area of entertainment as well, right?
@@ -1358,7 +1358,13 @@ Well, and again, that's what I'm doing myself. And this band that I'm putting to
 Well, as I said, if all this turns music around, maybe it'd be almost worth it.
 
 [01:41:56] Gerald Celente:  
-I agree. You know, it's going to happen. Well, hard are dying for entertainment. They're dying for a good time. Only the people that really have their heads buried in the sand don't know how bad it is. Look, look at the people. Look again at the latest polls. What if 45% of the people are worried about having jobs or losing them? You know, these are real numbers. When people are working like crazy, they don't have. They're working harder. They're earning less. You know, I talked about how different it is in Europe than here. We're working nine full work weeks longer than the Europeans.
+I agree. You know, it's going to happen.
+
+[01:41:59] Art Bell:  
+Well, hard times-
+
+[01:41:59] Gerald Celente:  
+People are dying for entertainment. They're dying for a good time. Only the people that really have their heads buried in the sand don't know how bad it is. Look, look at the people. Look again at the latest polls. What if 45% of the people are worried about having jobs or losing them? You know, these are real numbers. When people are working like crazy, they don't have. They're working harder. They're earning less. You know, I talked about how different it is in Europe than here. We're working nine full work weeks longer than the Europeans.
 
 [01:42:31] Art Bell:  
 That's true.
@@ -1547,13 +1553,25 @@ Could it come to that?
 Yes. It could. Will it? I don't know, but yes, it could if there is a big enough fallout. This, this, this. Look, the only reason gold prices pulled back from their $430 high that they just hit recently is the G7 and the European Union are scrambling to prop up the dollar. You know, you go back. I've been following gold, by the way. This is how I got in the business since the mid-1970s when Jimmy Carter was president. I used to be a lobbyist down in Washington, and he and I was following the Iran. You know, I knew the history of Iran. You know how they had the SAVAK, the secret police, and the Shah. You know what a miserable cat this guy was.
 
 [01:57:34] Art Bell:  
-You were a wait a minute. You were a lobbyist.
+You were a- Wait a minute. You were a lobbyist.
 
 [01:57:36] Gerald Celente:  
-Oh yeah, yeah,
+Oh yeah.
+
+[01:57:37] Art Bell:  
+Yeah.
+
+[01:57:37] Gerald Celente:  
+Yeah.
 
 [01:57:38] Art Bell:  
-Yeah. I can see you in that position. I hate it. I'll make you a cynical boy.
+I can see you in that position as a lobbyist.
+
+[01:57:40] Gerald Celente:  
+No, I hated it.
+
+[01:57:41] Art Bell:  
+That'll make you cynical, boy.
 
 [01:57:42] Gerald Celente:  
 Well, this is when I became a political atheist.
@@ -1709,10 +1727,22 @@ Darn it. Yeah, I did. I took it out, so I understand the emotion that brought on
 So then, what I did is, I then went to the bank, got the money out of the bank, and transferred more of that money into gold coins, because I'm watching these things. I'm an hour and 45 minutes north of New York City. This is we're in a this is like a bomb shelter for New York City.
 
 [02:02:38] Art Bell:  
-Right, but Gerald, you know, if things got so bad that you could only safely trade in gold and money wasn't worth anything, if it got that to that point,
+Right, but Gerald, you know, if things got so bad that you could only safely trade in gold and money
+
+[02:02:45] Gerald Celente:  
+Exactly.
+
+[02:02:45] Art Bell:  
+Wasn't worth anything, if it got to that point,
 
 [02:02:48] Gerald Celente:  
-I'm in. I'm at it. I'm going north up to Canada.
+I'm in.
+
+[02:02:48] Art Bell:  
+It would be-
+
+[02:02:48] Gerald Celente:  
+I'm out of here. I'm going north up to Canada.
 
 [02:02:50] Art Bell:  
 It would be a Mad Max scenario by then, anyway, wouldn't it?
@@ -1985,7 +2015,19 @@ Yeah, I don't see a civil war happening in this country. I really, really don't.
 Well, that's true.
 
 [02:20:13] Gerald Celente:  
-Yeah, it is true. They're bad. It certainly is true. It's not about ideology.
+Yeah, I mean, these cats, they-
+
+[02:20:13] Art Bell:  
+It is true.
+
+[02:20:15] Gerald Celente:  
+They're about business.
+
+[02:20:16] Art Bell:  
+It certainly is true.
+
+[02:20:17] Gerald Celente:  
+It's not about ideology.
 
 [02:20:19] Art Bell:  
 The Cold War.
@@ -2090,10 +2132,13 @@ Okay, so she sees Americans as finally motivated, off the couch, up with the gun
 Well, yeah. Well, if it goes as far as you said, where they couldn't buy food and see a doctor, you know, yeah, then you're going to have it. But my God, look at the conditions.
 
 [02:24:56] Caller 10 (Lauren):  
-Can I?
+Can I- I wanted-
 
 [02:24:57] Gerald Celente:  
-No, but if it has to go to that far, who wants to be here?
+Yeah, but if it has to go to that far, who wants to be here?
+
+[02:25:00] Art Bell:  
+Mm-hmm.
 
 [02:25:02] Caller 10 (Lauren):  
 Hello.
@@ -2642,7 +2687,13 @@ That is true.
 You go into a convenience store here, or any of the other places. You know, you have you know people making minimum wage, and it's a whole different society. Here's something that people have to that I believe you have to understand about the United States. Number one, it's not a democracy; it's a plutocracy. By definition, a plutocracy is a government controlled by the wealthy. If you or I, Art, want to run for office, or most of the people out there, we can't unless we have deep pockets like Mayor Bloomberg over here in New York, or we're going to suck up to a special interest.
 
 [02:50:09] Art Bell:  
-Got to do one of the above, or one of the above.
+Got to do one of the above, or be one of the above.
+
+[02:50:10] Gerald Celente:  
+One of the above.
+
+[02:50:11] Art Bell:  
+Yeah.
 
 [02:50:11] Gerald Celente:  
 George Bush, for this year, he raised $130 million.

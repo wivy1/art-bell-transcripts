@@ -443,7 +443,7 @@ Because to sit and see some of my former colleagues goofing and yucking it up an
 Of course,
 
 [00:50:06] Richard C. Hoagland:  
-Is pretty appalling. And I was very intrigued with your comment made a few minutes ago when you know were serious yourself as to a potential agenda. I think you have hit it right on the head. I think today's hijinks were so outrageous and so over the top that they were designed to make any serious American stop and think and realize: of course, there's a cover up.
+Is pretty appalling. And I was very intrigued with your comment made a few minutes ago when you, you know, were serious yourself as to a potential agenda. I think you have hit it right on the head. I think today's hijinks were so outrageous and so over the top that they were designed to make any serious American stop and think and realize: of course, there's a cover up.
 
 [00:50:33] Art Bell:  
 Sure.

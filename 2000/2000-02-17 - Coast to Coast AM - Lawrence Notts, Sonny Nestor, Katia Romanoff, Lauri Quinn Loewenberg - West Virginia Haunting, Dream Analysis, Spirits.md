@@ -3245,10 +3245,16 @@ Yeah, exactly. All right, so.
 I you know I don't have anybody to talk to. I'm just by myself here alone.
 
 [03:10:32] Art Bell:  
-I got you. So you're
+I got you. So you're-
 
 [03:10:33] Caller 9 (Wolfe):  
-So I wait and I wait, and like I said, everything came back into focus. It was sort of like if you can imagine a good analogy, be like coming out of hyperspace in Star Wars.
+So-
+
+[03:10:34] Art Bell:  
+You're still-
+
+[03:10:34] Caller 9 (Wolfe):  
+I wait and I wait, and like I said, everything came back into focus. It was sort of like if you can imagine a good analogy, be like coming out of hyperspace in Star Wars.
 
 [03:10:45] Art Bell:  
 I hear you.

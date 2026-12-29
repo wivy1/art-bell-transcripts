@@ -944,10 +944,10 @@ Art, I know that it's natural to give extra time to people who have a nice, inte
 That's how it works.
 
 [00:59:10] Caller 4 (Michael):  
-But I hope you won't give short shrift to what I'm about to say. Well,
+But I hope you won't give short shrift to what I'm about to say.
 
-[00:59:18] Art Bell:  
-Qualify yourself. Is it interesting?
+[00:59:17] Art Bell:  
+Well, qualify yourself. Is it interesting?
 
 [00:59:20] Caller 4 (Michael):  
 Well, it's very emotional, so it's going to be a little difficult for me.
@@ -1343,10 +1343,16 @@ It is,
 And why not just look at the countries that have tried it and tossed it out on its ear?
 
 [01:17:28] Caller 7:  
-That does that. That is what blew my mind. I didn't hear the full interview last week, but I heard what you had to say today, and just wait a minute. If they've thrown this out, why aren't people listening? But I, there's only one,
+That does that. That is what blew my mind. I didn't hear the full interview last week, but I heard what you had to say today, and just wait a minute. If they've thrown this out, why aren't people listening? But I have-
 
-[01:17:39] Art Bell:  
-There's only one hope, and I've been a little rough on ham radio in that sense by saying that you know, look, the public doesn't give enough of a damn about ham operators, but you're right over that, but for their own reasons, and they got plenty of them.
+[01:17:38] Art Bell:  
+Well, there's only one- there's only one hope.
+
+[01:17:40] Caller 7:  
+Yeah.
+
+[01:17:41] Art Bell:  
+And I've been a little rough on ham radio in that sense by saying that you know, look, the public doesn't give enough of a damn about ham operators, but you're right over that, but for their own reasons, and they got plenty of them.
 
 [01:17:52] Caller 7:  
 Oh sure,
@@ -1964,10 +1970,10 @@ That's interesting.
 And one day, I found a iron cross sitting on the table right next to where my bed was.
 
 [01:43:53] Art Bell:  
-And
+Mm-hmm.
 
 [01:43:54] Caller 14 (Theo):  
-I was saying, "What in the world is going on?" You know. And then things started flying around, and my wife said she was scared to stay there during the day while I was gone.
+And I was saying, "What in the world is going on?" You know. And then things started flying around, and my wife said she was scared to stay there during the day while I was gone.
 
 [01:44:03] Art Bell:  
 You also saw things flying through the air.
@@ -2242,7 +2248,13 @@ Please then put me in contact.
 Okay,
 
 [01:58:59] Art Bell:  
-I want to interview this young lady who does the you know the fast bike rides through Chernobyl and to all those photographs and as that I'd like to interview your friend.
+I want to interview this young lady who does the you know the fast bike rides through Chernobyl
+
+[01:59:03] Caller 17 (Jerry):  
+Right.
+
+[01:59:03] Art Bell:  
+And took all those photographs and as that I'd like to interview your friend.
 
 [01:59:09] Caller 17 (Jerry):  
 Yeah, she has such experience over all these years with them. But one of the things you know that we need to be reminded of is, and I think of it here in the Northwest. You know, we love our forests. Those people are forest people, and you know the elms of Russia, and they can never go into their forest again.
@@ -3258,16 +3270,13 @@ You and me both, brother. I don't even know. It's not making any sense. It's a t
 What are we going to do? Like, I know satcoms are nice to have, but you know, I mean, I've been a long-time listener. I've been following the solar flare situation and all that good stuff. And you turn around, you have to sit back and go, does this make real good sense?
 
 [02:47:10] Art Bell:  
-Well, you should sit back and say, does this make real good sense, but we're not doing that, and so we're going to have to encourage our lawmakers to slow down and take a look.
-
-[02:47:23] Art Bell:  
-What do you think?
+Well, you should sit back and say, does this make real good sense, but we're not doing that, and so we're going to have to encourage our lawmakers to slow down and take a look. What do you think?
 
 [02:47:23] Caller 32:  
-Obviously,
+Obviously. I think-
 
 [02:47:24] Art Bell:  
-I then you do that, write that letter. I don't care if it's a postcard or a letter to your congressman or senator. It's the only thing that's going to work. And I'm not even saying don't do it. There may be alternatives, like running it at a couple of gigahertz or whatever, and get it not wiping out the whole shortwave band and emergency communications. The whole mess they're talking about. There's got to be a better way. Let's take the time to find it. West of the Rockies, you're on the air. Hi.
+Then you do that, write that letter. I don't care if it's a postcard or a letter to your congressman or senator. It's the only thing that's going to work. And I'm not even saying don't do it. There may be alternatives, like running it at a couple of gigahertz or whatever, and get it not wiping out the whole shortwave band and emergency communications. The whole mess they're talking about. There's got to be a better way. Let's take the time to find it. West of the Rockies, you're on the air. Hi.
 
 [02:47:53] Caller 33 (Greg):  
 Hi, Art. This is Greg from Eugene.

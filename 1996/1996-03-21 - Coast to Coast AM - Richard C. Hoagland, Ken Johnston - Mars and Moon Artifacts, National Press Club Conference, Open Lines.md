@@ -2609,7 +2609,7 @@ So things are going on. You know,
 Things are going on. Yes, that's true, Pete.
 
 [02:57:33] Caller 23 (Pete):  
-You know, I'm seeing a couple of patterns here. One is ones are really interesting. You remember a movie from the late '60s called The First Men in the Moon, was a British film of the H. G. Wells story.
+You know, I'm seeing a couple of patterns here. One is, one's really interesting. You remember a movie from the late '60s called The First Men in the Moon, was a British film of the H. G. Wells story.
 
 [02:57:44] Art Bell:  
 Yes, I did see that.

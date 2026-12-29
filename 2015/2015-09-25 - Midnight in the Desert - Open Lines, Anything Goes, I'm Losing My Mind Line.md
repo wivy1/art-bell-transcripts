@@ -1205,10 +1205,22 @@ Yeah, he sell. Yeah,
 Something. I don't know. Any bottle of vodka with a skull on it, you got to be warned.
 
 [01:03:53] Caller 13 (Chris):  
-It's made out of a skull, like a crystal skull. It's nice. You should have him on. He is a great guest, and especially with Ghostbusters, the new movie coming out, that'd be great. You know, to have him on
+It's made out of a skull, like a crystal skull. It's nice. You should have him on. He is a great guest, and especially with Ghostbusters, the new movie coming out-
+
+[01:04:02] Art Bell:  
+Mm-hmm.
+
+[01:04:02] Caller 13 (Chris):  
+That'd be great, you know, to have him on.
 
 [01:04:04] Art Bell:  
-Might be fun. Yeah,
+Might be fun.
+
+[01:04:04] Caller 13 (Chris):  
+And-
+
+[01:04:04] Art Bell:  
+Yeah.
 
 [01:04:05] Caller 13 (Chris):  
 That would be fun. So I just thought I'd call in and say, hey, you know, have Dan Aykroyd on. He's a great guest.

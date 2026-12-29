@@ -886,7 +886,13 @@ Well, physically, what we would see on Earth would be what researchers call a nu
 Right.
 
 [01:13:51] Gregg Braden:  
-Well, now what researchers know is that as those rotations slow, and they are, and Earth's overall rotation slows as well, and that's why your cesium clocks are being readjusted all the time, as those inner cores come to rest. That is what causes that electromagnetic null, and they rest apparently for a relatively short period of time in the geologic record, and just like in our little model, where we reverse the flow of the electrons.
+Well, now what researchers know is that as those rotations slow, and they are, and Earth's overall rotation slows as well, and that's why your cesium clocks are being readjusted all the time,
+
+[01:14:02] Art Bell:  
+Mm-hmm.
+
+[01:14:03] Gregg Braden:  
+As those inner cores come to rest. That is what causes that electromagnetic null, and they rest apparently for a relatively short period of time in the geologic record, and just like in our little model, where we reverse the flow of the electrons.
 
 [01:14:25] Art Bell:  
 Now, Gregg is referring to the experiment. Remember, when you were a child, you had an iron core, you wound wire around it, applied voltage and current, and you've got an electromagnet. And that is essentially what we have with the Earth.

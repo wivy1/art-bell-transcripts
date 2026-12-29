@@ -1052,7 +1052,19 @@ That's just been sitting there for thousands of years, monitoring our solar syst
 How would we, as a matter of interest, discern the difference between a probe found on the moon and an artifact that might have been left over in some way from whatever the moon once was?
 
 [01:40:41] Michio Kaku:  
-Well, this device would be based on nanotechnology, right? Because we're talking about a very lightweight probe, millions of them, just being scattered throughout the heavens to search for liquid water in different solar systems. So, if we stumbled across one of these things, they may not be very big. They may be as big as your hand on one hand, or maybe as big as a monolith in the movie 2001, right? But you would see regularity and patterns. You'd see that there's tremendous complexity in this machine. That even at the molecular level, there's circuits at the molecular level in this device, a very complicated device that scans the entire solar system. Now, our satellites today are gradually attaining that capability. We are scanning the Earth. Satellites, we're getting very good at it. Satellites are getting very small. But you can imagine that in a few hundred years from now, we'll be able to scan solar systems with devices that are no bigger than a basketball. And that's what we think may be on our moon. Again, this is speculation. No one can prove it.
+Well, this device would be based on nanotechnology, right? Because we're talking about a very lightweight probe, millions of them, just being scattered throughout the heavens to search for liquid water in different solar systems. So, if we stumbled across one of these things, they may not be very big. They may be as big as your hand on one hand, or maybe as big as a monolith in the movie 2001, right? But you would see regularity and patterns. You'd see that there's tremendous complexity in this machine. That even at the molecular level, there's circuits at the molecular level in this device, a very complicated device that scans the entire solar system.
+
+[01:41:19] Art Bell:  
+Mm-hmm.
+
+[01:41:19] Michio Kaku:  
+Now, our satellites today are gradually attaining that capability. We are scanning the Earth with our satellites. We're getting very good at it.
+
+[01:41:27] Art Bell:  
+Oh, yes.
+
+[01:41:27] Michio Kaku:  
+Satellites are getting very small. But you can imagine that in a few hundred years from now, we'll be able to scan solar systems with devices that are no bigger than a basketball. And that's what we think may be on our moon. Again, this is speculation. No one can prove it.
 
 [01:41:42] Art Bell:  
 All right, here's somebody with a criticism for you.

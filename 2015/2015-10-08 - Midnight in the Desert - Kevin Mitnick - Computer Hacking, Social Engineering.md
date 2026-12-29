@@ -56,7 +56,7 @@ And this is kind of the predecessor to hacking. And you know, not only was I inv
 Officer, it's just a blue box, officer. That's all it is.
 
 [00:12:11] Kevin Mitnick:  
-That's all it is. But maybe painted a different color than you know evade the cops. But anyway, so they so was you know was the technical genius, and there was this article in the 1971 issue of Esquire magazine, and there was another gentleman named John Draper, who's known as Captain Crunch, was interviewed in this article, and then was read it, and you know, and he learned. I think it was called the Little Secrets of the Blue Box, and then and then they wanted to build one, right? Because it was so cool to be able. It wasn't making a free phone call that was so exciting. It was actually being able to manipulate Ma Bell and you know route a call, like for me to sit at a payphone in Los Angeles, call the time in Australia.
+Yeah. That's all it is. But maybe you could paint it a different color and then, you know, evade the cops. But anyway, so they- so Woz, you know, was the technical genius, and there was this article in the 1971 issue of Esquire magazine, and there was another gentleman named John Draper, who's known as Captain Crunch, was interviewed in this article, and then was read it, and you know, and he learned. I think it was called the Little Secrets of the Blue Box, and then and then they wanted to build one, right? Because it was so cool to be able. It wasn't making a free phone call that was so exciting. It was actually being able to manipulate Ma Bell and you know route a call, like for me to sit at a payphone in Los Angeles, call the time in Australia.
 
 [00:12:54] Art Bell:  
 Yeah, I've interviewed Draper a number of times, by the way.

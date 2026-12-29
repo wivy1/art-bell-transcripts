@@ -1300,19 +1300,19 @@ Yes, sir.
 Doctor Day, what kind of juicer do you use, and are you familiar with the works of Norman Walker and Bernard Jensen?
 
 [01:48:33] Lorraine Day:  
-Oh yes, very much so. Those were great men in the field.
-
-[01:48:39] Caller 10:  
-Right.
-
-[01:48:40] Lorraine Day:  
-I happen to have a Norwalk juicer, which is sort of a Cadillac of juicers that but you can get
+Oh yes, very much so. Those were great men in the field. Right. I happen to have a Norwalk juicer, which is sort of a Cadillac of juicers, but you can get-
 
 [01:48:45] Caller 10:  
-$1,500. I know.
+Oh yeah, about $1,500. I know. Oh yeah.
 
 [01:48:46] Lorraine Day:  
-Yeah, you can get well on virtually any kind of juicer. I know people who've gotten well on Juiceman Junior juicers and Champions and on all different kinds of juicers.
+Yeah, you can get well on virtually any kind of juicer.
+
+[01:48:49] Caller 10:  
+Mm-hmm.
+
+[01:48:49] Lorraine Day:  
+I know people who've gotten well on Juiceman Junior juicers and Champions and on all different kinds of juicers.
 
 [01:48:58] Caller 10:  
 On that juicer, right? On your Norwalk juicer?

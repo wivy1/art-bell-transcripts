@@ -1061,16 +1061,16 @@ Hi. You say you don't believe that there's a secret government?
 If there is, let me put it this way: if there is a secret government manipulating, you know, the hidden hand manipulating our president and other presidents around the world, it's doing a lousy, lousy job.
 
 [01:31:16] Caller 13 (Jerry):  
-Well, I'll tell you what the secret government's name is, or one of the arms of the secret government's called called the octopus. No, the
+Well, I'll tell you what the secret government's name is, or one of the arms of the secret government's called.
+
+[01:31:22] Art Bell:  
+What?
+
+[01:31:23] Caller 13 (Jerry):  
+It's called the octopus.
 
 [01:31:25] Art Bell:  
-Octopus. Yeah.
-
-[01:31:26] Caller 13 (Jerry):  
-Well,
-
-[01:31:26] Art Bell:  
-You'd have to have a lot of hands because there's a lot of countries to control, right?
+No, the octopus. Yeah. Well, you'd have to have a lot of hands because there's a lot of countries to control, right?
 
 [01:31:33] Caller 13 (Jerry):  
 Yeah. Hey, you know, we're coming up, you know, on the age of Aquarius, and

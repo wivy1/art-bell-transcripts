@@ -626,10 +626,10 @@ Bad idea.
 Bad idea. Well, it seems like a lot of judges have taken that cue since that trial because there hasn't been a lot of TV coverage of big, high-profile trials.
 
 [01:14:11] Mark Fuhrman:  
-You know what bothers me is. The judges are taking the same profile here as we are about the tragedy that happened to Princess Diana and the paparazzi. It caused some. We had to have somebody's death to make somebody realize that they were a nuisance, and not a nuisance by and large every photographer, but the people that actually make themselves obtrusive, aggressive, and almost causing assaults with their camera. Basically, the judges are they trying to say that they saw something good out of letting somebody play to a camera, let defense attorneys give speeches, let people in the courtroom. Basically become famous. It's exactly what they wanted. And if you know people say, "Well, we have a right to know what goes on our courtrooms," then go to your respective county, city, or state courtroom and walk in. They're open for you. Go in and
+You know what bothers me is. The judges are taking the same profile here as we are about the tragedy that happened to Princess Diana and the paparazzi. It caused some. We had to have somebody's death to make somebody realize that they were a nuisance, and not a nuisance by and large every photographer, but the people that actually make themselves obtrusive, aggressive, and almost causing assaults with their camera. Basically, the judges are they trying to say that they saw something good out of letting somebody play to a camera, let defense attorneys give speeches, let people in the courtroom. Basically become famous. It's exactly what they wanted. And if you know people say, "Well, we have a right to know what goes on our courtrooms," then go to your respective county, city, or state courtroom and walk in. They're open for you. Go in and see it.
 
 [01:15:22] Art Bell:  
-See it. It was a particularly hard public lesson, too, and it dilapidated a lot of faith in the justice system to watch all that unfold. What about the judge Ito? Even though the cameras were there, he allowed a lot of that speech fine to go on.
+It was a particularly hard public lesson, too, and it dilapidated a lot of faith in the justice system to watch all that unfold. What about the judge Ito? Even though the cameras were there, he allowed a lot of that speech fine to go on.
 
 [01:15:41] Mark Fuhrman:  
 He didn't have control of that courtroom from the first day. You know, I've been in a lot of courtrooms, and I'm not a judge and I'm not an attorney. But I'll tell you one thing: I've never seen two things. I've never seen attorneys held in contempt of court, especially prosecutors. It was a badge of honor in this case, and I've never seen a judge let everybody in the courtroom rule this court except for him. I think the clerk had a better grasp on what was going on in that room than the judge did.
@@ -1940,10 +1940,16 @@ Why did? Why? I mean, let me ask you this: Why did you sit there and listen?
 Well, I wasn't going to. I was going to boycott it, and I thought, well, I thought, well, maybe I should listen and see what he says.
 
 [03:24:42] Art Bell:  
-There is no way, really. There is no way to know if somebody is really racist in their heart or not. I just I don't know how you know that. I mean, I talked about this during the trial. People use words, and you may be right. There may have been other testimony. I can't remember. I sort of vaguely remember
+There is no way, really. There is no way to know if somebody is really racist in their heart or not. I just I don't know how you know that. I mean, I talked about this during the trial. People use words, and you may be right. There may have been other testimony. I can't remember. I sort of vaguely remember-
 
 [03:25:00] Caller 12 (Dave):  
-Two women. Yeah, what came out was terrible.
+Two women. And-
+
+[03:25:01] Art Bell:  
+Yeah, I re-
+
+[03:25:02] Caller 12 (Dave):  
+What came out was terrible.
 
 [03:25:03] Art Bell:  
 Yeah, I vaguely remember. I vaguely remember something about that. But anyway, whether or not he did use the word, it's obvious he did. Technically or really, he lied. You really don't know if a person is truly a racist person or not. And I, you know, I talked to him about that. This thin blue line. In other words, if you're pleasing in a community, that's mainly black, I think he said he was in Watts, right?

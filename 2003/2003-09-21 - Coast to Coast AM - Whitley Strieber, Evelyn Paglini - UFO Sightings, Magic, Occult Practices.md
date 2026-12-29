@@ -2425,10 +2425,10 @@ This is Michael. I'm in Arizona.
 Hey, Michael.
 
 [02:34:05] Caller 8 (Michael):  
-I say this tongue in cheek all the time. I'm a recovering Catholic and a born again pagan. And I don't know. I missed about an hour of the show, so but this is a specific case. I'd like to ask a question about. There's been this talk about our coast has been talking about the effects, the detrimental effects of the Ouija board, how it's often let unwanted or harmful influences into people's lives, opening
+I say this tongue in cheek all the time. I'm a recovering Catholic and a born again pagan. And I don't know. I missed about an hour of the show, so but this is a specific case. I'd like to ask a question about. There's been this talk about our coast has been talking about the effects, the detrimental effects of the Ouija board, how it's often let unwanted or harmful influences into people's lives, opening the door.
 
 [02:34:39] Art Bell:  
-Doors, yes.
+Opening doors, yes.
 
 [02:34:40] Caller 8 (Michael):  
 And there was a specific case, and I hope the gal that asked-I believe it was a gal that asked this question-when she was young, they dabbled with the Ouija board. I hope that, Evelyn, that you can give her the answer she needs, an idea what she can do. Anyway, dabbled with the Ouija board, led an influence into the house or into their home or into their lives. Everything started going wrong. She's been having to deal with this for years. What when the mother found when they realized that there was a problem and that it came from the Ouija board, the mother simply tore up the board and threw it away.

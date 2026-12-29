@@ -476,13 +476,19 @@ Oh, EFnet.
 The channels that you know for your program.
 
 [00:32:04] Art Bell:  
-Yes, where people go and gather and rip each other's skin off, right? That's
+Yes, where people go and gather and rip each other's skin off, right?
 
-[00:32:09] Caller 5:  
-Correct.
+[00:32:08] Caller 5:  
+That's correct.
 
 [00:32:11] Art Bell:  
-These internet chat places-they are brutal. Absolutely brutal. People are not good to each other, sir.
+These internet chat places-they are brutal.
+
+[00:32:15] Caller 5:  
+Mm-hmm.
+
+[00:32:15] Art Bell:  
+Absolutely brutal. People are not good to each other, sir.
 
 [00:32:20] Caller 5:  
 Well, actually, and I understand that. The main reason I called is I know earlier you were talking about you know other planets that were found.

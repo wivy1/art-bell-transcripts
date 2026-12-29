@@ -1851,13 +1851,19 @@ Whoa! I got my radio on. I guess I'm on the West Coast. I must be on a delay.
 We're all on a delay, sir.
 
 [01:50:24] Caller 20 (Scott):  
-Okay. I'll
+Okay. I'll turn this off.
 
 [01:50:25] Art Bell:  
-Turn turn your radio off. We don't screen calls, and yes, we do have a delay. So you've got to turn your radio off right away. All right, go ahead.
+Turn your radio off. We don't screen calls, and yes, we do have a delay. So you've got to turn your radio off-
+
+[01:50:32] Caller 20 (Scott):  
+Okay.
+
+[01:50:32] Art Bell:  
+Right away. All right, go ahead.
 
 [01:50:33] Caller 20 (Scott):  
-Art, I listen to you. I'd like to get on the on your mailing list there for the newsletter.
+It's off. Art, I listen to you. I'd like to get on the on your mailing list there for the newsletter.
 
 [01:50:41] Art Bell:  
 Okay.

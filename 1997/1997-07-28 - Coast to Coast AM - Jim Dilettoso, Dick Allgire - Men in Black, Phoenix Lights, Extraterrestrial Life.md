@@ -302,10 +302,10 @@ John F. Kennedy, and you were located about where?
 We were, well, we were in the Bermuda Triangle. Actually, we were in the Southern Atlantic at the time, operating, doing some operations down there. And the all the communications went out. We had heard there was something over the ship, so a few of us ran out to the catwalk and looked up, and there was this large glowing sphere hovering above the ship. And of course, we went to battle stations, general quarters, and all that. And for about 20 minutes, the ship was shut down; nothing worked while this UFO was above us. And I sent you a fax about it, and we talked about it one night back in June. And then I watched that show tonight, and they had that one glowing craft. They had a video, and I said, "My wife, I said, that really reminds me of that
 
 [00:34:34] Art Bell:  
-Of what you saw
+Of what you saw.
 
 [00:34:34] Caller 5 (Jim):  
-That UFO that I saw. Yeah, it's very similar. I just got a message on the computer from my friend Brandon. Says, "Go, Jim." He's listening to us too.
+Of that UFO that I saw. Yeah, it's very similar. I just got a message on the computer from my friend Brandon. Says, "Go, Jim." He's listening to us too.
 
 [00:34:44] Art Bell:  
 I see.
@@ -1415,10 +1415,10 @@ Okay, I'm out of the room now. Okay. Hi. About a while back, I was in a fishing 
 Yes.
 
 [01:16:41] Caller 23 (Tim):  
-And all of a sudden, it was a perfectly bright, clear night, stars out and everything, and backfire and everything, and a blue light. It was just blue, lit up everything around everything. There was no clouds. It couldn't have been lightning. Two of us seen it. About an hour gone by, I suppose. No time. We couldn't recall for any time at all. One of us didn't even see it. The other guy didn't see it whatsoever. He couldn't recall what we were talking about. Probably about four hours earlier in the day, we there was a crop circle. I'm not sure if it was a crop circle. Might be what you want to call a crop circle. Out in the middle of this field, we had to get. We had to walk clear around a creek, probably about a half a mile to a mile radius away from the lake, and out towards just a abandoned field. It was a great big circle out there, and there was no explanation for that whatsoever. No, nobody's ever walked back there, I'm sure, besides us. And I was just wondering if maybe you know what anything like this could have been or
+And all of a sudden, it was a perfectly bright, clear night, stars out and everything, and backfire and everything, and a blue light. It was just blue, lit up everything around everything. There was no clouds. It couldn't have been lightning. Two of us seen it. About an hour gone by, I suppose. No time. We couldn't recall for any time at all. One of us didn't even see it. The other guy didn't see it whatsoever. He couldn't recall what we were talking about. Probably about four hours earlier in the day, we there was a crop circle. I'm not sure if it was a crop circle. Might be what you want to call a crop circle. Out in the middle of this field, we had to get. We had to walk clear around a creek, probably about a half a mile to a mile radius away from the lake, and out towards just a abandoned field. It was a great big circle out there, and there was no explanation for that whatsoever. No, nobody's ever walked back there, I'm sure, besides us. And I was just wondering if maybe you know what anything like this could have been or something?
 
-[01:17:35] Art Bell:  
-Something. No, no, of course not. I would have no way of knowing what it was, other than as you described.
+[01:17:38] Art Bell:  
+No, of course not. I would have no way of knowing what it was, other than as you described.
 
 [01:17:44] Caller 23 (Tim):  
 Yeah, have you ever heard anything like that maybe before? It was just like a blue light. It came out of nowhere. There could have been anything that it, you know.

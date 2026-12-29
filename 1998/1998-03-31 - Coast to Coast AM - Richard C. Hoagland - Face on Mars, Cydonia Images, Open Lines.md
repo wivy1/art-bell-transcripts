@@ -1022,13 +1022,25 @@ Well, but he is only one of a chain.
 All right, all right, all right, all right. So you're a nameless, faceless shadow of a person who wants to fake the photographs. How do you do it?
 
 [01:47:04] Richard C. Hoagland:  
-Before we do that, I want to announce this eight hundred number because if people want the background of this, we can't even cover it in five hours on the Art Bell show. You need to get The Monuments of Mars. You need to get the videos of the various NASA briefings I've been invited, along with my colleagues, over the years to present in the front door to this space agency to the rank and file, three times at NASA Lewis alone, to the UN and including the presentation we did last year in Phoenix, which is now in editing and in
+Before we do that, I want to announce this eight hundred number because if people want the background of this, we can't even cover it in five hours on the Art Bell show. You need to get The Monuments of Mars. You need to get the videos of the various NASA briefings I've been invited, along with my colleagues, over the years to present in the front door to this space agency to the rank and file, three times at NASA Lewis alone, to the UN and including the presentation we did last year in Phoenix,
+
+[01:47:33] Art Bell:  
+Indeed.
+
+[01:47:33] Richard C. Hoagland:  
+which is now in editing and in production.
 
 [01:47:35] Art Bell:  
-Production.
+Right.
 
 [01:47:36] Richard C. Hoagland:  
-Right. The eight hundred number for all of that material, focusing particularly on the book, because that's where it's carefully and heavily documented. Right. Monuments of Mars can be gotten at 1-888-338-8581. That's an eight hundred number. It's 1-888, toll free, 338-8581, and there literally operators standing by tonight. This is in Seattle, at another one of our centers, because the issue is that important. If people really want to understand the background, they need to do their homework, and they need to see what this agency has done with their space program over the last 35 years. Now, let me get to the issue at hand, okay?
+The eight hundred number for all of that material, focusing particularly on the book, because that's where it's carefully and heavily documented.
+
+[01:47:43] Art Bell:  
+Right.
+
+[01:47:44] Richard C. Hoagland:  
+Monuments of Mars can be gotten at 1-888-338-8581. That's an eight hundred number. It's 1-888, toll free, 338-8581, and there literally operators standing by tonight. This is in Seattle, at another one of our centers, because the issue is that important. If people really want to understand the background, they need to do their homework, and they need to see what this agency has done with their space program over the last 35 years. Now, let me get to the issue at hand, okay?
 
 [01:48:19] Art Bell:  
 Yes.

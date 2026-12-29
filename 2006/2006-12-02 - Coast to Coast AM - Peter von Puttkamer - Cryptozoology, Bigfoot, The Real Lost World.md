@@ -1385,10 +1385,16 @@ Hi, Art. Well, you're concerned as I am about the possibility of contamination, 
 Okay, well, his answer was with great caution. He said, you know, we're worried about that. He said in the in some of the early missions. It may well be that they did not take the proper precautions, and it is their biggest scare that the contamination has occurred either on the moon or more likely on Mars.
 
 [02:36:56] Caller 12:  
-Now, what about if and
+Now, what about if- Pardon me.
 
 [02:36:58] Art Bell:  
-We're going to go up there and find our own life?
+And we're going to go up there
+
+[02:36:59] Caller 12:  
+Yeah.
+
+[02:36:59] Art Bell:  
+and find our own life.
 
 [02:37:00] Caller 12:  
 Yeah, what about if these microbes were exposed to a city like New York, where everything is concrete or brick?

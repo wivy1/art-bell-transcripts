@@ -99,13 +99,25 @@ And so started off with she said that she'd seen like angels around the house.
 Angels.
 
 [00:15:20] Ken:  
-Yeah, you know, which I thought you know was kind of odd. And she says, "Well, it's a good thing, you know." And okay, so I never seen them. And but she said there was always just one out by this tree, and then he'd be in this other room. She had this thing about being in the kitchen all the time that she felt safe there. Didn't like being in any other rooms in the house, especially the front room area.
+Yeah, you know, which I thought you know was kind of odd. And she says, "Well, it's a good thing, you know." And okay, so I never seen them. And but she said there was always just one out by this tree, and then he'd be in this other room. She had this thing about being in the kitchen all the time that she felt safe there. Didn't like being in any other rooms in the house.
+
+[00:15:40] Art Bell:  
+Mm.
+
+[00:15:40] Ken:  
+Especially the front room area.
 
 [00:15:41] Art Bell:  
 Yeah, rooms can have a feel to them.
 
 [00:15:44] Ken:  
-Mm-hmm. So this went on, and it was kind of funny because every now and then, like sometimes I'd fall asleep on the couch, and I'd be woke up to like somebody whispering in your ear, you know, like really weird kind of like saying something that was like, you know, like leave me alone. You know, I'm trying to sleep and look, and there's nobody there. So you know, I just kind of like, oh, I was dreaming. You know, I just passed it off.
+Mm-hmm.
+
+[00:15:44] Art Bell:  
+Sure.
+
+[00:15:45] Ken:  
+And, um, so this went on, and it was kind of funny because every now and then, like sometimes I'd fall asleep on the couch, and I'd be woke up to like somebody whispering in your ear, you know, like really weird kind of like saying something that was like, you know, like leave me alone. You know, I'm trying to sleep and look, and there's nobody there. So you know, I just kind of like, oh, I was dreaming. You know, I just passed it off.
 
 [00:16:16] Art Bell:  
 Right.
@@ -1891,10 +1903,10 @@ Good morning, Art.
 Good morning, sir.
 
 [01:38:35] Caller 6 (Cat):  
-This is Cat from near
+This is Cat from near San Francisco.
 
 [01:38:37] Art Bell:  
-San Francisco. Yes, sir.
+Yes, sir.
 
 [01:38:39] Caller 6 (Cat):  
 Back in the late '60s, got out of the military, went to work for one of the big companies in the San Francisco area, and I had a bunch of women working for me. Nineteen of them.
@@ -2218,7 +2230,13 @@ And I was on Route seven or Interstate seventy six, heading westbound. And it's 
 Were you in a car or a truck?
 
 [01:52:06] Caller 8 (Jay):  
-Yeah, I was in my car. I drive a Nissan.
+Yeah, I was in my car. I drive a-
+
+[01:52:07] Art Bell:  
+A car.
+
+[01:52:08] Caller 8 (Jay):  
+A Nissan.
 
 [01:52:09] Art Bell:  
 All right.

@@ -1835,10 +1835,16 @@ Very much so. Very fulfilled. It's a long way from when we used technical remote
 Okay, well, this is probably an impertinent question, but I've really got to ask it anyway. Are you sure, Ed? Are you really sure that in remote viewing, Satan, people that are possessed, Ed, don't know they're possessed? I think most frequently, others around them may know it, but they don't know it. Are you sure, relatively sure, that nothing like that happened to you?
 
 [02:15:52] Edward A. Dames:  
-Yes, I think Father Malachi Martin and I had this conversation on your show
+Yes, I think Father Malachi Martin and I had this conversation on your show before he died.
 
 [02:15:57] Art Bell:  
-Before he died. I know, but not not not since you remote viewed Satan.
+I know, but not not not since you remote
+
+[02:16:00] Edward A. Dames:  
+No.
+
+[02:16:01] Art Bell:  
+Viewed Satan.
 
 [02:16:01] Edward A. Dames:  
 That's correct. That's correct. But again, it's it has to be by invitation, and I didn't invite anybody. I did it as an intelligence officer.

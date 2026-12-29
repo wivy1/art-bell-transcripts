@@ -1146,10 +1146,10 @@ Now, Gordon, I want to do something that I didn't do last time, even though beca
 Well, there's a time delay between the, the West Coast- West Coast occurs first, and then it will move to the central portion of the country, and then the east portion of the country. And what will happen is that people who are who have displaced- most of Californians are not native Californians. A lot of people who moved there during the high-tech times, especially in the '80s, a lot of those have family on the East Coast and other parts. So those people who have family will go there. The thing that's going to drive these changes is a actual shift in the North American plate. That's actually what's I see occurring. I've actually watched the thing in slow motion in multiple visions, and I-
 
 [01:44:24] Art Bell:  
-You've seen it happen. What I've-
+You've seen it happen. What do you-
 
 [01:44:25] Gordon-Michael Scallion:  
-Actually, not only did I see it in a vision, but I actually heard it. I heard the cracking sound. I actually saw the sound waves being emanated, traveling across the country.
+I've actually- not only did I see it in a vision, but I actually heard it. I heard the cracking sound. I actually saw the sound waves being emanated, traveling across the country.
 
 The Earth actually buckles in the central portion of the United States, but it fractures first in the West Coast, and then it fractures further in, as I said, towards the, you know, Colorado and Nebraska area, and then on the East Coast, is the changes are kind of the last part of it. In other words, the East Coast will be affected later, and by later I'm talking about months to at the most a year.
 

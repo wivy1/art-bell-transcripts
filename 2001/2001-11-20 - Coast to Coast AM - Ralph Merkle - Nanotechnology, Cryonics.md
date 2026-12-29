@@ -385,13 +385,13 @@ You are.
 Oh yeah, come, come. You are the coward. Come get a piece of me, JC.
 
 [00:25:41] Caller 3 (J.C.):  
-You're the liar. You're the coward. And I was talking about the media pornorgrapization of food, and you didn't let me finish my point. Please, please
+You're the liar. You're the coward. And I was talking about the media pornographization of food, and you didn't let me finish my point, like you never let me finish my point.
 
 [00:25:48] Art Bell:  
-Finish that. Yes, please finish that.
+Please, please finish that. Yes, please finish that.
 
 [00:25:50] Caller 3 (J.C.):  
-These cooking shows, which dress, which are appealing to our gluttony, in order to so many fatso stock in the snack bars in this country.
+These cooking shows, which dress, which are appealing to our gluttony. No wonder there's so many fatsos stalking the snack bars in this country.
 
 [00:25:57] Art Bell:  
 So you watch food shows, do you, JC?

@@ -1303,16 +1303,22 @@ And you were apparently falling into what blackness or mist or
 Into a strange hazy mist with all kinds of strange boiling lights and this sort of thing.
 
 [01:20:38] Art Bell:  
-So you could really see each other, and you were just sort of and you were in free fall as though you dropped out of an airplane or something.
+So you could really see each other, and you were just sort of and you were in free fall as though you-
+
+[01:20:44] Al Bielek:  
+Absolutely.
+
+[01:20:45] Art Bell:  
+Dropped out of an airplane or something.
 
 [01:20:46] Al Bielek:  
 Absolutely.
 
-[01:20:47] Art Bell:  
-Well,
+[01:20:48] Art Bell:  
+Oh my God.
 
-[01:20:47] Al Bielek:  
-This went on for a period of time. Subjectively, we could only estimate the time as perhaps about two minutes, and that's strictly a subjective estimate. And the next thing we know, we're landing and standing on our feet in some kind of a place. It was night, and, uh-
+[01:20:48] Al Bielek:  
+Well, this went on for a period of time. Subjectively, we could only estimate the time as perhaps about two minutes, and that's strictly a subjective estimate. And the next thing we know, we're landing and standing on our feet in some kind of a place. It was night, and, uh-
 
 [01:21:06] Art Bell:  
 A gentle landing, a crash?

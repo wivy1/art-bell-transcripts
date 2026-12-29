@@ -3158,10 +3158,28 @@ Or lack thereof.
 Yeah, I read this story.
 
 [03:15:38] Caller 2 (John):  
-Anyway, it seems that they have ironically dusted off this albatross that was put out in the book Dark Moon, vis-a-vis we never went to the moon because the radiation is too intense beyond the Van Allen belts. Right. Interesting that they're now using this device. It's a sign of
+Anyway, it seems that they have ironically dusted off this albatross that was put out in the book Dark Moon, vis-a-vis we never went to the moon because the radiation
+
+[03:15:51] Richard C. Hoagland:  
+Yep.
+
+[03:15:51] Caller 2 (John):  
+Is too intense beyond the Van Allen
+
+[03:15:52] Richard C. Hoagland:  
+Yep.
+
+[03:15:52] Caller 2 (John):  
+Belts.
+
+[03:15:53] Art Bell:  
+Right.
+
+[03:15:53] Caller 2 (John):  
+Interesting that they're now using this device as a mea-
 
 [03:15:56] Richard C. Hoagland:  
-Desperation of the owls.
+It's a sign of desperation of the owls.
 
 [03:15:58] Caller 2 (John):  
 Yes.

@@ -1818,7 +1818,13 @@ Sure.
 You’re not aware of how much of a science handwriting analysis is.
 
 [02:17:42] Caller 19:  
-But also Vince Foster, who killed him? Clinton killed him. Harvey Oswald shot him, I suppose.
+But also Vince Foster, who killed him? Clinton killed him?
+
+[02:17:47] Art Bell:  
+I'm not-
+
+[02:17:47] Caller 19:  
+Lee Harvey Oswald shot him, I suppose.
 
 [02:17:50] Art Bell:  
 Look, wouldn't you say? Obviously, you know, you're reacting the way very much the way Charlie did, right? Wouldn't you say this is evidence that is so strong that it demands that the press, the media, and investigative agencies pursue it? You you really would tell me it doesn't demand that?

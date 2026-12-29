@@ -1107,10 +1107,10 @@ I'm just going by what was posted on the website. I've never seen the picture, s
 Okay, let me tell you the story behind this. When Spirit had the little problem, it did what three or four days into its mission, it stopped sending or
 
 [02:14:13] Jim Bell:  
-A few weeks in, yeah, a few weeks in,
+A few weeks in, yeah, a few weeks in.
 
 [02:14:14] Caller 8 (Jeff):  
-Yeah, a few weeks. Three weeks in,
+Three weeks in.
 
 [02:14:15] Jim Bell:  
 Yeah.

@@ -575,10 +575,10 @@ They're going to infect them at some point. People are going to stop showing up 
 That, of course, doesn't mean that Ebola suddenly loose in New York City wouldn't be awful.
 
 [01:30:35] Charles Faddis:  
-No, and you can just imagine the psychological trauma caused by any of this. I mean, you wouldn't even long before you got to the point of killing millions of people, you would. I mean, my God, if you know how many people have to die and how widespread does it have to get before nobody's going to work anymore, before nobody's going to the supermarket anymore, before nobody's letting anybody onto their lawn anymore? You know, the country is terrified, locked down, just kind of
+No, and you can just imagine the psychological trauma caused by any of this. I mean, you wouldn't even long before you got to the point of killing millions of people, you would. I mean, my God, if you know how many people have to die and how widespread does it have to get before nobody's going to work anymore, before nobody's going to the supermarket anymore, before nobody's letting anybody onto their lawn anymore? You know, the country is terrified, locked down, just kind of cut in.
 
 [01:31:04] Art Bell:  
-Cut in. Okay, on that very question, I'm curious, Charles, if an outbreak began, would the government, in your opinion, this is just an opinion question, level with the American people right away that we were experiencing a biological attack, or would they decide that the panic that would ensue should they announce that would be more damaging than the attack?
+Mm-hmm. Okay, on that very question, I'm curious, Charles, if an outbreak began, would the government, in your opinion, this is just an opinion question, level with the American people right away that we were experiencing a biological attack, or would they decide that the panic that would ensue should they announce that would be more damaging than the attack?
 
 [01:31:38] Charles Faddis:  
 I think that it's likely that for a variety of reasons you're going to have a delay. First of all, because it's Washington, and there's so much bureaucracy that somebody at the street level is going to say we got a problem and there's and that we've been attacked and we need to move now. And then somebody's going to have to convene 37 different meetings at 12 different levels and prepare a bunch of briefing papers. And it's going to be three days later before anybody makes a decision. And then you're going to kick in all the factors that you're talking about. What are we going to tell them? How much are we going to tell them? Are we going to tell them some of the truth, but not really all? This is not. Well, you. Washington's good. Washington's not good at this kind of thing.
@@ -1376,10 +1376,16 @@ Okay,
 Gotcha. But let's take your first one first. One Second After, and the possibility of an EMP attack. What do you think about that, Charles?
 
 [03:27:17] Charles Faddis:  
-Well, there's a lot of people that are concerned about EMP. In fact, I know even people in Congress that are concerned about the idea of an EMP attack, which would basically fry all electronics. There's a lot of people that are concerned about it in the context of nuclear attack as part of the impact of a nuclear weapon going off. I don't know of any other realistic options, real world near term options for somebody to generate this electromagnetic pulse without a nuclear weapon. I-that's the stuff of fiction. But probably
+Well, there's a lot of people that are concerned about EMP. In fact, I know even people in Congress that are concerned about the idea of an EMP attack, which would basically fry all electronics. There's a lot of people that are concerned about it in the context of nuclear attack as part of the impact of a nuclear weapon going off. I don't know of any other realistic options, real world near term options for somebody to generate this electromagnetic pulse without a nuclear weapon. I-
+
+[03:27:52] Art Bell:  
+Mm-hmm.
+
+[03:27:52] Charles Faddis:  
+That's the stuff of fiction. But I-
 
 [03:27:55] Art Bell:  
-Being worked on though. And as far as Roswell is concerned, I'm sure you've got absolutely nothing, right?
+Probably being worked on, though. And as far as Roswell is concerned, I'm sure you've got absolutely nothing, right?
 
 [03:28:01] Charles Faddis:  
 Yeah, I got absolutely nothing. When I left the bunker where they keep the alien bodies, they made me swear that I would never talk about it. So

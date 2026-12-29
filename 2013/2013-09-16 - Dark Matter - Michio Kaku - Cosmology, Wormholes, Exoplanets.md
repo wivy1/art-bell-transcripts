@@ -1604,13 +1604,19 @@ Oh, I'll be taking myself and my family into the mountains with as much food as 
 Into the mountains, huh?
 
 [02:48:53] Caller 7 (Rafael):  
-Well, inside if I can get in. I mean, I'm always
+Well, inside if I can get in. I mean, I'm over here-
 
 [02:48:55] Art Bell:  
-Inside a mountain. Okay, I was going to say on top of a mountain.
+Oh, inside a mountain. Okay, I was going to say on top of a mountain.
 
-[02:48:59] Caller 7 (Rafael):  
-It depends how you know because we have NORAD over here, and who knows they might open up the doors for the citizens of Colorado Springs and the surrounding areas, and we might be able to get in there.
+[02:48:58] Caller 7 (Rafael):  
+You know, it depends
+
+[02:49:00] Art Bell:  
+Definitely.
+
+[02:49:00] Caller 7 (Rafael):  
+how, you know, because we have NORAD over here, and who knows they might open up the doors for the citizens of Colorado Springs and the surrounding areas, and we might be able to get in there.
 
 [02:49:09] Art Bell:  
 Yeah. By the way, how are you doing weatherwise over there?

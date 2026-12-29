@@ -312,10 +312,10 @@ Yeah, it's weird. Like you said, it's quickening. I hate to admit it. When I hea
 I know.
 
 [00:25:50] Caller 2:  
-You know, and it's like deja vu all over again. Like it seems like this already happened. And or
+You know, and it's like deja vu all over again. Like it seems like this already happened. And-
 
 [00:25:56] Art Bell:  
-Is or is predestined, and we know it. I don't I don't know which. It could be either one, right?
+Or is, or is predestined, and we know it. I don't I don't know which. It could be either one, right?
 
 [00:26:02] Caller 2:  
 Yeah, it's really sad. I mean, we came so far. I mean, look at our technology. I mean, we're doing so well technology. So technology wise, we could we're going to be able to visit you know the Mars pretty soon. I've been reading about NASA and their anti-gravity programs that they're working in Ohio.
@@ -1181,10 +1181,10 @@ Well, that that it's an excellent question, Art, because when I saw in retrospec
 Right.
 
 [01:24:11] Edward A. Dames:  
-And and that is what led me to suspect that maybe, you know, the guy is actually a remote viewer himself, some type of a he was psychic in some way. I took a look at
+And and that is what led me to suspect that maybe, you know, the guy is actually a remote viewer himself, some type of a he was psychic in some way and picking up-
 
 [01:24:24] Art Bell:  
-How the pyramids were built. Yes.
+Took a look at how the pyramids were built. Yes.
 
 [01:24:26] Edward A. Dames:  
 That I mean, I'm just hypothesizing again, and thinking that maybe he locked on to a construction method somewhere in the distant past, whether it was in Egypt or someplace else, where this method was actually used.

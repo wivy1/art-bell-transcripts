@@ -75,10 +75,10 @@ Yeah, Aloha, Art.
 Yes.
 
 [00:30:38] Caller 2 (Mike):  
-From Maui, the
+From Maui, this is Mike.
 
 [00:30:39] Art Bell:  
-Mike. Ah.
+Maui. Ah.
 
 [00:30:41] Caller 2 (Mike):  
 How are you?
@@ -1821,7 +1821,13 @@ Than Bill Clinton.
 You've got to, though, when you stand back, I do. I look at the way he operates, and I have some twisted admiration for the way he's able to manipulate public opinion. He is an absolute master at it. It cannot be denied. Whatever else you think of him, he can get in front of the camera, and he can just he can mesmerize people.
 
 [02:13:45] Jack Anderson:  
-Oh yeah, telling him. And on a personal level, he is
+Oh yeah.
+
+[02:13:46] Art Bell:  
+Telling 'em-
+
+[02:13:47] Jack Anderson:  
+And on a personal level, he is-
 
 [02:13:51] Art Bell:  
 Probably okay.

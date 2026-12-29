@@ -1127,7 +1127,7 @@ Okay.
 And the ADP is the precursor molecule. So you have to add three of the key molecules instead of two, and then it becomes a stable group, and that's the energy storage unit.
 
 [00:58:24] Art Bell:  
-So you were trying using those as a marker and trying to want to increase them
+So you were trying using those as a marker and trying to what, increase them?
 
 [00:58:28] William A. Tiller:  
 To increase the ATP to ADP, which means that the larva would have more inherent energy, and therefore it would take less time for them to develop to the adult fly stage.

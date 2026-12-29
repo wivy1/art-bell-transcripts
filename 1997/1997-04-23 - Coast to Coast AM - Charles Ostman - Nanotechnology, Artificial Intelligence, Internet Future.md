@@ -421,10 +421,16 @@ All right.
 And I want to submit to you the following thing.
 
 [00:39:09] Art Bell:  
-Well, no, let the following thing be submitted after the news. Oh, okay. Sorry,
+Well, no, let the following thing be submitted after the news.
+
+[00:39:12] Charles Ostman:  
+Oh, okay.
+
+[00:39:13] Art Bell:  
+All right, we're-
 
 [00:39:13] Charles Ostman:  
-I apologize.
+Sorry, I apologize.
 
 [00:39:14] Art Bell:  
 We're at a break. Charles Ostman is my guest, and we will be right back. Are we going to ever go back to where we started from? Keep listening. Not a chance, folks. So you might as well sit back and see where it is we're headed. And I'll tell you, it's a strange place. Keep listening.
@@ -694,16 +700,16 @@ But they've got a very big chunk of their budget in nanotech. I don't even know 
 What are they trying to do?
 
 [01:06:10] Charles Ostman:  
-Well, I have no doubt molecular computing is big on their list, but specialized materials in general. And I want to jump ahead just a little bit because we talked just earlier about the idea that if we suddenly get off this planetary surface, we're going to be in somebody else's backyard. Maybe I don't like that so much, and that's why they're dropping the visitus now. Well, the nanotech realm is what facilitates that. Why? Because there's a whole plethora of physicists and theoreticians out there who've come up with some very nice, very doable, in my belief, models, mathematical models of how to contrive a gravity well, or how to do a time space manipulation. Wait,
+Well, I have no doubt molecular computing is big on their list, but specialized materials in general. And I want to jump ahead just a little bit because we talked just earlier about the idea that if we suddenly get off this planetary surface, we're going to be in somebody else's backyard. Maybe I don't like that so much, and that's why they're dropping the visitus now. Well, the nanotech realm is what facilitates that. Why? Because there's a whole plethora of physicists and theoreticians out there who've come up with some very nice, very doable, in my belief, models, mathematical models of how to contrive a gravity well, or how to do a time space manipulation. That, in a sense-
 
-[01:06:49] Art Bell:  
-Wait, wait! How to contrive a gravity well?
+[01:06:48] Art Bell:  
+How- wait, wait, wait. How to contrive a gravity well?
 
 [01:06:51] Charles Ostman:  
-Yes, or how, or how? What,
+Yes, or how- or how to contort-
 
 [01:06:53] Art Bell:  
-What, what is a gravity well?
+What, what, what is a gravity well?
 
 [01:06:55] Charles Ostman:  
 Oh, okay. All objects have a gravitational force surrounding them. That, the core of that, there's an event horizon. So when you come to within a certain proximity,
@@ -1048,13 +1054,19 @@ Hello.
 Yes, my question was that. listening to Charles, he said when we when we get to a certain point, we come to ground zero. My question is this: with human adaptability and the way that humans adapt to new situations and whatnot, what do you see the next step if we do reach a level of to a point where it becomes so chaotic that we can't understand it, yet we adapt to it and we meld?
 
 [01:29:02] Charles Ostman:  
-Yeah, no, I see what you're going for. I the the woman who first came on talking about separation and clashes. This could be one of those separation strata. In other words, it per like Gibson's Blade Runner or something. You have this kind of street level of everybody just rushing around trying to survive, and it's this really strange world. We've got sort of organic nanotech on demand, as for synthetic organisms running around, and all those kind of sort of garden variety stuff as common as buying a loaf of bread. And in fact, that in my mind is in fact will how how it will play out. I think synthetic organisms and bio bots and quasi organic entities are going to become as common as something you buy at the hardware store. That to me is like the first well, that's what's being done now. I mean, if you want to talk about if somebody's spending money to do X, that's where it's going. But to get back to your question, if we have to go to the scenario where okay, you've got this ever more fluidic kind of quasi chaotic socioeconomic system substrate where there's no permanence in anything and everything is always in a state of flux, there would be a layer above that where that would be sort of like the grid of order, if you will, and who would occupy that grid of order? Would it be the autonomous, geographically defined nation state of today? No, I don't think
+Yeah, no, I see what you're going for. I the the woman who first came on talking about separation and clashes. This could be one of those separation strata. In other words, it per like Gibson's Blade Runner or something. You have this kind of street level of everybody just rushing around trying to survive, and it's this really strange world. We've got sort of organic nanotech on demand, as for synthetic organisms running around, and all those kind of sort of garden variety stuff as common as buying a loaf of bread. And in fact, that in my mind is in fact will how how it will play out. I think synthetic organisms and bio bots and quasi organic entities are going to become as common as something you buy at the hardware store. That to me is like the first well, that's what's being done now. I mean, if you want to talk about if somebody's spending money to do X, that's where it's going. But to get back to your question, if we have to go to the scenario where okay, you've got this ever more fluidic kind of quasi chaotic socioeconomic system substrate where there's no permanence in anything and everything is always in a state of flux, there would be a layer above that where that would be sort of like the grid of order, if you will, and who would occupy that grid of order?
 
-[01:30:13] Art Bell:  
-So. Here's
+[01:30:06] Art Bell:  
+Yeah.
+
+[01:30:07] Charles Ostman:  
+Would it be the autonomous, geographically defined nation state of today? No, I don't think so.
+
+[01:30:12] Art Bell:  
+No, I don't think so either.
 
 [01:30:13] Charles Ostman:  
-My model about how things are and where they're going, and I spend an awful lot of time digesting. I mean, I've read every conceivable social, economic, science literature you can imagine, and this is why this is so. I see three layers. I see the general population, then a layer above that called government. Then a layer above that, which are the real power brokers, the major families, the major corporate entities that sort of by this sort of dark layer above that we don't really see, but we know they're there.
+Here's my model about how things are and where they're going, and I spend an awful lot of time digesting. I mean, I've read every conceivable social, economic, science literature you can imagine, and this is why this is so. I see three layers. I see the general population, then a layer above that called government. Then a layer above that, which are the real power brokers, the major families, the major corporate entities that sort of by this sort of dark layer above that we don't really see, but we know they're there.
 
 [01:30:41] Art Bell:  
 Well, you're describing today's situation.
@@ -1879,13 +1891,19 @@ Oh boy, do I agree with you.
 I mean, this has been around for years. This is a military slash industrial kind of secret that just well, okay, they're going to release it, they can pull it out in the general public, fine, no big deal. I mean, all of these things, every nothing comes us clean. That's the point. Everything is a series of trauma-induced tests.
 
 [02:03:50] Art Bell:  
-All right. Well,
+All right. Well, using the-
 
 [02:03:51] Charles Ostman:  
-Use it collectively as an organism. We can negotiate the test correctly. Right. Deserve the chance to go the next. Okay,
+And collectively as an organism, if we can negotiate the test correctly,
+
+[02:03:53] Art Bell:  
+Right.
+
+[02:03:54] Charles Ostman:  
+We deserve the chance to go to the next-
 
 [02:03:55] Art Bell:  
-But using the model that you just used with cloning, and I happen to absolutely agree with you. It's just simply the first we were shown.
+Okay, but using the model that you just used with cloning, and I happen to absolutely agree with you. It's just simply the first we were shown.
 
 [02:04:03] Charles Ostman:  
 Right.
@@ -1996,15 +2014,15 @@ Exactly correct. And so this is the concept. I have friends who really are at th
 All right, west of the Rockies, you're on the air with Charles Ostman. Hi.
 
 [02:07:59] Caller 11 (Pat):  
-Yes.
+Yes. Good morning, Art. Good morning, Charles.
 
-[02:07:59] Art Bell:  
-Good morning,
+[02:08:01] Charles Ostman:  
+Good morning.
 
-[02:07:59] Caller 11 (Pat):  
-Art. Good morning, Charles. Good morning. This is Pat from Burbank, California.
+[02:08:01] Caller 11 (Pat):  
+This is Pat from Burbank, California.
 
-[02:08:03] Art Bell:  
+[02:08:03] Charles Ostman:  
 Okay.
 
 [02:08:03] Caller 11 (Pat):  
@@ -2161,10 +2179,7 @@ Good evening, Art. This is by far one of the best guests, Father Malachi Martin.
 Well, glad you're enjoying.
 
 [02:22:11] Caller 13:  
-It is just phenomenal. I I want I want to ask your Dr.
-
-[02:22:16] Caller 13:  
-Osgood, what do you think the timeline is before these? I'm sure many of these things are already occurring clandestinely. What does he think the timeline is on something like the ability to spray one's roof with a substance that would be a photovoltaic cell, and what would happen to the power structure of the power companies, et cetera, the amount of the horrible amount of they would be absolutely against this. The oil companies, and I'm just wondering if the way to do it would be to put it out on the net like you have Microsoft Word. You download it, you pay a certain amount, and that way we cut these buggers out of the picture.
+It is just phenomenal. I want to ask your Dr. Osgood what he thinks the timeline is before these- I'm sure many of these things are already occurring clandestinely. What does he think the timeline is on something like the ability to spray one's roof with a substance that would be a photovoltaic cell, and what would happen to the power structure of the power companies, et cetera, the amount of the horrible amount of they would be absolutely against this. The oil companies, and I'm just wondering if the way to do it would be to put it out on the net like you have Microsoft Word. You download it, you pay a certain amount, and that way we cut these buggers out of the picture.
 
 [02:23:03] Art Bell:  
 All right. The first question, one thing at a time here. The timeline to something like you described that. Well, that
@@ -2658,23 +2673,32 @@ Yeah, no, I follow that we're saying, and I think that the folks that I hang aro
 [02:45:51] Caller 18 (Joe):  
 Oh, Don. My other comment was, well, it's just sort of in defense or whatever of what I believe that pretty much everything. And I don't mean this to offend anybody, but even religion, you know, can be scary.
 
+[02:46:04] Charles Ostman:  
+Oh, yeah.
+
 [02:46:04] Caller 18 (Joe):  
-Oh yeah, used the wrong way.
+If it's used the wrong way.
 
 [02:46:05] Charles Ostman:  
-Used the wrong way. Absolutely,
-
-[02:46:06] Charles Ostman:  
-I agree with that completely.
+If used the wrong way. Absolutely. I agree with that completely.
 
 [02:46:08] Caller 18 (Joe):  
 Everything, but my question is, with the technology, what do you think? What do you see for, say, with disabilities and whatnot for people?
 
 [02:46:19] Charles Ostman:  
-Oh, I think it's tremendously possible. I mean, I'll give you a good example of this: spinal injuries.
+Oh, I think it's tremendously possible.
+
+[02:46:20] Art Bell:  
+Oh, boy.
+
+[02:46:21] Charles Ostman:  
+I mean, I'll give you a good example of this.
+
+[02:46:23] Art Bell:  
+Spinal injuries.
 
 [02:46:24] Charles Ostman:  
-Let me. You were asking, or some time ago, about bonding neural tissue to artificial devices. This has been done for years now. Gregory Kovacs over here at Stanford at the Integrated Systems Development Group has been doing this for several years. There's a person named Peter Fromherz at the Max Planck Institute in Germany who's doing this. There's a company actually called the company is BCI Inspire, both at the service can now provide. If you walk in the door and say, "Here's a silicon device or some other device that has microscale features, and I want to entice neural fibers to actually bond to these items and have them useful some kind of sensory prosthesis or neural repair kind of capacity," you know, you just tell them the spec, and they essentially manufacture the device for you on demand. It's a it's a in fact, IEEE Spectrum published a piece about three and a half, four months ago on retinal implants. That's an area I've been looking at myself for some time. University of Utah started features several years ago. In fact, the NIH has been financing or supporting neural prostesis systems going back oh, 12, 13, 14 years. The problems that are most often encountered. In fact, I was I just gave a talk in Texas along with a couple of other fellows, including the developer of the cochlear implant. And we had a very long chat afterwards. The talk was over. Dr. Robert Shannon is the name. And the idea is not not so much can we get the right biocompatibility interface between device X and tissue X. Usually, particularly with nerve bundles, can we find the right nerves?
+Let me- you were asking, or some time ago, about bonding neural tissue to artificial devices. This has been done for years now. Gregory Kovacs over here at Stanford at the Integrated Systems Development Group has been doing this for several years. There's a person named Peter Fromherz at the Max Planck Institute in Germany who's doing this. There's a company actually called the company is BCI Inspire, both at the service can now provide. If you walk in the door and say, "Here's a silicon device or some other device that has microscale features, and I want to entice neural fibers to actually bond to these items and have them useful some kind of sensory prosthesis or neural repair kind of capacity," you know, you just tell them the spec, and they essentially manufacture the device for you on demand. It's a it's a in fact, IEEE Spectrum published a piece about three and a half, four months ago on retinal implants. That's an area I've been looking at myself for some time. University of Utah started features several years ago. In fact, the NIH has been financing or supporting neural prostesis systems going back oh, 12, 13, 14 years. The problems that are most often encountered. In fact, I was I just gave a talk in Texas along with a couple of other fellows, including the developer of the cochlear implant. And we had a very long chat afterwards. The talk was over. Dr. Robert Shannon is the name. And the idea is not not so much can we get the right biocompatibility interface between device X and tissue X. Usually, particularly with nerve bundles, can we find the right nerves?
 
 [02:48:02] Art Bell:  
 All right.
@@ -2962,10 +2986,10 @@ What is the device that looks at?
 Okay, there's two different flavors, if you will. There's the STM and the AFM. The AFM is an atomic force microscope, and the STM is a scanning tunneling electron microscope. In both case, well, okay, I have to differentiate now. In the case of the STM, imagine if you will a conical shaped tip, almost like a needle that you use for playing a phonograph record,
 
 [03:00:16] Art Bell:  
-Old
+Uh-huh.
 
 [03:00:16] Charles Ostman:  
-Vinyl records.
+Old vinyl records.
 
 [03:00:17] Art Bell:  
 Yes.

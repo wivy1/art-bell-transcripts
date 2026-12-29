@@ -376,14 +376,14 @@ Oh. But
 [00:33:17] Caller 1:  
 My question, the whole reason I called is, I tried to get a hold of you anyway, but I called because I want to know: can these things really physically move you?
 
-[00:33:26] Art Bell:  
-Well.
+[00:33:27] Art Bell:  
+Well, you-
 
-[00:33:27] Caller 1:  
-You. I mean,
+[00:33:28] Caller 1:  
+Yeah, I mean, I got hit.
 
 [00:33:28] Art Bell:  
-I got hit. Answered your own question.
+You already answered your own question.
 
 [00:33:31] Caller 1:  
 I got hit, but I'm still in disbelief. I don't understand why it happened, or you know.
@@ -581,19 +581,25 @@ And I think it's time that you the people out there support Peter Gersten financ
 Yep. Well, I could not agree more. And if I had a, well, of course Peter will be back on soon, so.
 
 [00:40:23] Caller 4 (Fritz):  
-Well, I think it's time
+Well, I think it's time because the man is really
 
-[00:40:24] Art Bell:  
-Because the man is really
+[00:40:25] Art Bell:  
+We'll give out an address.
 
 [00:40:25] Caller 4 (Fritz):  
 Out on a limb and doing the best for all of us.
 
 [00:40:27] Art Bell:  
-I know. That's a hell of a job to do, when you think about it, to take on the government and to go after them the way he has is an awesome thing to do. Is and I'm sure
+I know. That's a hell of a job to do, when you think about it, to take on the government and to go after them the way he has is an awesome thing to do. Is-
 
 [00:40:38] Caller 4 (Fritz):  
-They're listening to his phone. Let me tell you. But anyhow, America, let's chip in a little bit.
+And I'm sure they're listening to his phone.
+
+[00:40:38] Art Bell:  
+You're right, Fritz.
+
+[00:40:39] Caller 4 (Fritz):  
+Let me tell you. But anyhow, America, let's chip in a little bit.
 
 [00:40:44] Art Bell:  
 I'm with you all the way, buddy.
@@ -865,10 +871,22 @@ Right.
 So I originally in college I was in advertising and design, and that was so competitive. And thinking of leaving California and having to go to New York to compete with all these other artists, I took something safe like engineering.
 
 [00:57:58] Art Bell:  
-So, so really, you went for the money in the beginning. Yeah, oh yeah, that's it. You chose a career that was going to bring you money and did bring you money
+So, so really, you went for the money in the beginning.
+
+[00:58:03] Albert Taylor:  
+Yeah, oh yeah, definitely.
+
+[00:58:03] Art Bell:  
+And you chose a career that was going to bring you money
+
+[00:58:05] Albert Taylor:  
+Oh, yeah.
+
+[00:58:05] Art Bell:  
+And did bring you money.
 
 [00:58:06] Albert Taylor:  
-and security. Yes, exactly. Something, especially being here in Southern California, this was the aerospace capital of the nation.
+And security. Yes, exactly. Something, especially being here in Southern California, this was the aerospace capital of the nation.
 
 [00:58:14] Art Bell:  
 That's right.
@@ -1672,13 +1690,19 @@ Right? Well, you know, I had this weird idea that somebody would be interested i
 Yes.
 
 [01:31:44] Albert Taylor:  
-Even though my wife, at the time I was married, at the time thought that that was it was everything was great. She was supportive as long as I didn't get carried away, like quit my job, you know, that kind of thing. So I had this idea. I really felt it deep, deep down in my soul that I wanted to get this book out there for the people to read, and I and it came to the point where I had to make a decision between aerospace and this book, and I chose I chose the book. Totally disrupted my home life, wrecked it, as a matter of fact. Next thing I knew, I found myself in divorce court, pretty much with the book was about all I got out of the divorce. And I'm sitting there thinking, okay, well then I'm just going to try to market this spiritual book the best I can. And I got a distributor, which was one of the top five distributors in the United States, which was Atrium at the time. They've since then gone defunct. But here, the book was beginning to sell, and this was before you and I contacted each other. You contacted me.
+Even though my wife, at the time I was married, at the time thought that that was it was everything was great. She was supportive as long as I didn't get carried away, like quit my job, you know, that kind of thing. So I had this idea. I really felt it deep, deep down in my soul that I wanted to get this book out there for the people to read, and I and it came to the point where I had to make a decision between aerospace and this book, and I chose I chose the book. Totally disrupted my home life, wrecked it, as a matter of fact. Next thing I knew, I found myself in divorce court, pretty much with the book was about all I got out of the divorce. And I'm sitting there thinking, okay, well then I'm just going to try to market this spiritual book the best I can. And I got a distributor, which was one of the top five distributors in the United States, which was Atrium at the time. They've since then gone defunct. But here, the book was beginning to sell, and this was before you and I contacted each other.
+
+[01:32:52] Art Bell:  
+Right.
+
+[01:32:52] Albert Taylor:  
+You contacted me.
 
 [01:32:53] Art Bell:  
-Right here,
+Right.
 
-[01:32:53] Albert Taylor:  
-I was waiting for this money. I sold about maybe equivalent of $100,000 worth of books, which would have paid for my printing bill and paid for my rent and probably started supporting me a little bit.
+[01:32:54] Albert Taylor:  
+Here I was waiting for this money. I sold about maybe equivalent of $100,000 worth of books, which would have paid for my printing bill and paid for my rent and probably started supporting me a little bit.
 
 [01:33:06] Art Bell:  
 Sure.
@@ -2124,10 +2148,10 @@ That's very true. Airplanes are safe, but a lot of people fear airplanes more th
 Well, that's true.
 
 [01:56:27] Albert Taylor:  
-So if it were going to happen, you know, I'm a scientist. Then I would look at okay, well, every every hundred time a negative thing happens, like with the shuttle, I can honestly tell you, if we keep using the shuttle, there is going to be another catastrophic explosion because of the law, the probability of a failure. Well, okay,
+So if it were going to happen, you know, I'm a scientist. Then I would look at okay, well, every every hundred time a negative thing happens, like with the shuttle, I can honestly tell you, if we keep using the shuttle, there is going to be another catastrophic explosion because of the law, the probability of a failure, catastrophic failure.
 
 [01:56:44] Art Bell:  
-Then why can't we also say that if Albert Taylor keeps leaving his body on a fairly regular basis, one of these days he's going to come back to it and try to get back in, and it's going to be all white and cold and dead?
+Well, okay, well, then why can't we also say that if Albert Taylor keeps leaving his body on a fairly regular basis, one of these days he's going to come back to it and try to get back in, and it's going to be all white and cold and dead?
 
 [01:56:58] Albert Taylor:  
 And and you know we could say that, but then you got to think about this. There is so much historical data on people having experiences like this that it goes back eons. It's been hidden in areas like the occult for a long, long period of time. This is nothing new that I'm talking about.
@@ -3535,8 +3559,8 @@ All right. Wildcard line, you're on the air with Dr. Albert Taylor.
 [03:08:16] Caller 15:  
 Hello, Albert. I have to agree with the last caller, and I would take issue of your hospice activities and guiding people at the moment of death. Well, I'll tell you this: I have had the same experiences that that Art has had. I don't where I have had the paralysis, the buzz saw things every single time since I was born in 1958. I'm 41 and a half years old, and every single time that that has happened to me, and you have seen beings and I have, and the ones that I see are dressed in black robes, and I just have this funny feeling, just like Art does, that it's not quite a friendly place to go to. There are, as Father Malachi Martin says, there is a median world between this and the other side. I don't know where you're traveling, but have you ever seen these beings?
 
-[03:09:12] Albert Taylor:  
-I've been in my book.
+[03:09:11] Albert Taylor:  
+Yes. I mention in my book about-
 
 [03:09:13] Caller 15:  
 Who are these hooded figures?
@@ -3544,16 +3568,13 @@ Who are these hooded figures?
 Who are they?
 
 [03:09:15] Albert Taylor:  
-Now the thing,
+Now the thing, no, my-
 
-[03:09:16] Caller 15:  
-My
+[03:09:18] Art Bell:  
+Yeah, who are they? I agree.
 
-[03:09:17] Art Bell:  
-Yeah, who are they?
-
-[03:09:18] Caller 15:  
-I agree. You know what? I'll tell you what. I hate to interrupt, but I'm kind of. I excuse me.
+[03:09:20] Caller 15:  
+You know what? I'll tell you what. I hate to interrupt, but I'm kind of. I excuse me.
 
 [03:09:23] Art Bell:  
 No, no, no. Stop, stop, and just answer that question. Who are they?
@@ -3564,7 +3585,7 @@ I have not ID'd them yet.
 I am speaking with the hooded figures, and I've only seen them once, in that I remember.
 
 [03:09:34] Art Bell:  
-All right. I want the caller, and I'll both of you just hold on a moment. We're at the bottom of the hour, and I don't want to interrupt, so we'll be right back. I'm Art Bell, and this is Coast to Coast AM. Put it vigorous. That would not be one fine day.
+All right. I want the caller and Al, both of you just hold on a moment. We're at the bottom of the hour, and I don't want to interrupt, so we'll be right back. I'm Art Bell, and this is Coast to Coast AM. Hooded figures. That would not be one fine day.
 
 [03:11:56] Art Bell:  
 Now here is an interesting fax. It says, "Art, I had an OBE in the middle of the day in a dentist chair. I was quietly trying to do self hypnosis on myself to keep calm while the dentist worked on me. Then I popped out of my body. I was elevated in a corner of the room. I was elated, but at the side of my arm, I bobbed back. Too bad. That's a Gail in Las Vegas. I suppose it's Crystal. I had a lot of it. I, I, I know I plumbed the depths of root canals, and if there was ever a time anybody would want to leave their body, that definitely would be it. And I've never managed. I've always, I've always felt that little, you know, they. I don't know if you've ever had a root canal, but even if you've been anesthetized, you know, had good anesthetic, they take this little thing and they don't call it a root canal for nothing. They actually, it's like roto-rooter for your gums, you know. After they yeah, they turn it, twist it, you can feel it going down inside, and then when they think they've got it in far enough, they yank it out, and the root comes out with it. So if ever there was a time to be out on your body, that certainly would be it. Albert Taylor is here, and he'll be right back.
@@ -3745,8 +3766,17 @@ All right, west of the Rockies, you're on the air with Dr. Albert Taylor. Cheeri
 [03:21:06] Caller 17 (Leonard):  
 Good morning, Art. Good morning, Albert.
 
-[03:21:08] Art Bell:  
-Hi. Oh, you're too kind of weak. You're going to have to yell at us.
+[03:21:09] Art Bell:  
+Hi.
+
+[03:21:09] Albert Taylor:  
+Morning.
+
+[03:21:09] Art Bell:  
+Oh, you're too kind of weak. You're going to have to yell at us.
+
+[03:21:11] Caller 17 (Leonard):  
+Oh, okay.
 
 [03:21:11] Art Bell:  
 Where are you?
@@ -3914,7 +3944,10 @@ No. All right. So conversely, my bet would be that you're scared to death of you
 You bet I am.
 
 [03:26:04] Albert Taylor:  
-Well, you know, it's an experience that we have no conscious memory of. So it's very new. We don't know what's going to happen. It's like being on a roller coaster and you're coming to the edge of a cliff. You don't know what's down there. So that's when you start feeling all that exhilaration and that fear. But after many, and I, I, believe me, I was a big scary cat. I mean, I stayed. I went the first few times. I literally jumped out of my bed. I picked up all my covers and I went into the den and I stayed up all night long. So I, believe me, I understand fear. But after going to that door and checking it out many, many times, I became more relaxed, and I realized that the only negative experience I ever had was the only the fear that I brought into it. So it isn't necessarily the reality.
+Well, you know, it's an experience that we have no conscious memory of. So it's very new. We don't know what's going to happen. It's like being on a roller coaster and you're coming to the edge of a cliff. You don't know what's down there. So that's when you start feeling all that exhilaration and that fear. But after many, and I, I, believe me, I was a big scary cat. I mean, I stayed. I went the first few times. I literally jumped out of my bed. I picked up all my covers and I went into the den and I stayed up all night long. So I, believe me, I understand fear. But after going to that door and checking it out many, many times, I became more relaxed, and I realized that the only negative experience I ever had was the only the fear that I brought into it. So-
+
+[03:26:48] Caller 18:  
+So it isn't necessarily the reality.
 
 [03:26:51] Albert Taylor:  
 Well, it take. I can only say after a while, and and I've taught taught this to people all over the world. I've been in Greece, you name it, and it's all the same thing. After the people get used to it, it ceases to be a frightening experience.

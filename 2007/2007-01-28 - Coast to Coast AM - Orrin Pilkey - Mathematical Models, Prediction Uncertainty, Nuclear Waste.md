@@ -1246,19 +1246,19 @@ Hey, that's very interesting. We have the same problem on the East Coast. We hav
 [02:21:31] Art Bell:  
 It is a small world. All right, Robin in Oklahoma, you're on with Dr. Pilkey.
 
-[02:21:37] Caller 16 (Robin):  
-Hi, Art.
+[02:21:39] Caller 16 (Robin):  
+Hi, Art. Hey, how's your-
 
-[02:21:38] Art Bell:  
+[02:21:40] Art Bell:  
 Hi.
 
-[02:21:39] Caller 16 (Robin):  
-Hope your cats are getting better.
+[02:21:41] Caller 16 (Robin):  
+How's- Hope your cats are getting better.
 
-[02:21:41] Art Bell:  
+[02:21:42] Art Bell:  
 They are.
 
-[02:21:41] Caller 16 (Robin):  
+[02:21:43] Caller 16 (Robin):  
 Oh, good. I have a question. Do they ever do modeling for environment on like our food chain? I know the smoking's bad, but they never seem to touch the food. We have chicken factories down here, you know the, and they put the litter out. Well, when they're growing them, they give them arsenic. Besides that, they pump them full of antibiotics. They give them arsenic and all kinds of stuff. I mean, they're going faster and faster from egg to go to market, and they put the chicken litter out. Okay, maybe if and it is in our streams. It is in our drinking water, our lake, where we get our water. They tested our lake, the lake where we get our water, oh, 10 or so years ago. There's arsenic in it, and all kinds of stuff. You know, I just wonder if they ever make models. You know, on how everything affects everybody else.
 
 [02:22:53] Orrin Pilkey:  

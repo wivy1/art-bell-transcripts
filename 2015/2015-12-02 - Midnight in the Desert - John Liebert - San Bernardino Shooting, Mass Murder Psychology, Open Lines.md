@@ -1385,10 +1385,16 @@ And again, be very conservative about that. And you know, and then I don't think
 I know.
 
 [01:53:43] Caller 11 (Dale):  
-And I don't think everybody carrying weapons would. That's not controllable. We're going to have criminals running around
+And I don't think everybody carrying weapons would. That's not controllable. We're going to have criminals running around now-
 
 [01:53:51] Art Bell:  
-Now. Yeah, look, we've got the Second Amendment. People are going to own weapons.
+No, we- yeah, look, we've got the Second Amendment. People are going to-
+
+[01:53:55] Caller 11 (Dale):  
+Right.
+
+[01:53:55] Art Bell:  
+Own weapons. That's-
 
 [01:53:56] Caller 11 (Dale):  
 How about concealed carry? Let's let's encourage people to get the training.

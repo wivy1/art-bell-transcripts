@@ -105,13 +105,19 @@ So that's like 500 more than when I read the article just a couple of days ago.
 Well, in a week, it has gone up 700 in some cases.
 
 [00:30:17] Art Bell:  
-Oh, in
+Oh.
 
 [00:30:17] Linda Moulton Howe:  
-One week,
+In one week.
 
 [00:30:18] Art Bell:  
-Great. They ought to be able to do the math on a computer and figure out when it's going to get here.
+Great.
+
+[00:30:18] Linda Moulton Howe:  
+But-
+
+[00:30:18] Art Bell:  
+They ought to be able to do the math on a computer and figure out when it's going to get here.
 
 [00:30:22] Linda Moulton Howe:  
 Well, I keep doing it every single day, two or three times a day at `earthfiles.com`, so you can just keep going to Earthfiles and you can keep up with us.

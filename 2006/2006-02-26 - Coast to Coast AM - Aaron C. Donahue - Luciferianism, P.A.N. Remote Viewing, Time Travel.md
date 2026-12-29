@@ -1511,10 +1511,10 @@ I probably shouldn't laugh because I'm so pro-life. I don't want to think that t
 This year, all right. We've got that down.
 
 [01:49:59] Aaron C. Donahue:  
-They're going to try it.
+That's correct. They're going to try it.
 
 [01:50:00] Art Bell:  
-All right, I've got that down. Anything else in the
+All right, I've got that down. Anything else in the terror-
 
 [01:50:04] Aaron C. Donahue:  
 H5N1 will begin to hit our poultry.

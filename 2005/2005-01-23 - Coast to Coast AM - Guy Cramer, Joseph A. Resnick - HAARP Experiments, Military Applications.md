@@ -1885,10 +1885,10 @@ Well, I'd like to jump in here just for a second. One hopeful outcome of HAARP i
 Happier.
 
 [02:01:34] Joseph A. Resnick:  
-Yes, absolutely. If in fact the system does exist, which undoubtedly HAARP classification nomenclature has been designated and stated, one of the objectives could be to make people happy. And Guy, I think maybe you should mention the request you had from a police office over the last couple of days. In that,
+Yes, absolutely. If in fact the system does exist, which undoubtedly HAARP classification nomenclature has been designated and stated, one of the objectives could be to make people happy. And Guy, I think maybe you should mention the request you had from a police office over the last couple of days, in that- to that end.
 
 [02:02:02] Guy Cramer:  
-Oh, for the passive
+Oh, for the passive-
 
 [02:02:03] Joseph A. Resnick:  
 For your ion generator. Yeah, go ahead. I think that would be good.
