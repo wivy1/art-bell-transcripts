@@ -1710,201 +1710,198 @@ You'd have time time quakes.
 All right.
 
 [01:53:36] Art Bell:  
-All right. Thank you very much for the call. I do kind of lean toward reincarnation. How about the rest of you? When you consider the order of things and how things work, does reincarnation seem like? Well, I guess if you believe in the soul, then reincarnation is reasonable. East of the Rockies, you're on the air. Hello. Hello, going once, going twice, gone. West of the Rockies, you're on the air. You're a dial tone. Let's go to the first-time caller line. Hi.
-
-[01:54:08] Caller 22:  
-Hello. Hello.
+All right. Thank you very much for the call. I do kind of lean toward reincarnation. How about the rest of you? When you consider the order of things and how things work, does reincarnation seem like? Well, I guess if you believe in the soul, then reincarnation is reasonable. East of the Rockies, you're on the air. Hello. Hello, going once, going twice, gone. West of the Rockies, you're on the air. You're a dial tone. Let's go to the first-time caller line. Hi. Hello?
 
 [01:54:12] Art Bell:  
-Going once, going twice, gone. For a wild card line, you're on the air. Hi.
+Going once, going twice, gone. Wild card line, you're on the air. Hi.
 
-[01:54:20] Caller 23:  
+[01:54:20] Caller 22:  
 Hey, Art, you know, there's been a lot of talk here lately about the global warming and that. I know on your program last night you were well, you've made several times a lot of points about you know it shouldn't be a political thing, you know it just is. Everything.
 
 [01:54:40] Art Bell:  
 I know, I know, sir, I know it is, but it shouldn't be.
 
-[01:54:43] Caller 23:  
+[01:54:43] Caller 22:  
 I know, I agree, but you know it just the right wing in this country is so strong that you know everything to them is based on economics, and they see you know any you know anything that you're going to do to that might prohibit you know or cause any changes in manufacturing or prohibit anything at all. You know they have no interest in it.
 
 [01:55:11] Art Bell:  
 I know.
 
-[01:55:12] Caller 23:  
+[01:55:12] Caller 22:  
 Of course, the left wing, considered liberals, are considered to go too far on things, and maybe they do. You know, so there's just no there's no common ground.
 
 [01:55:22] Art Bell:  
 Well, and look, economically, for the most part, I agree with conservative economic policy because I just love what this country is all about, I really do, and I love the free markets that we have, or as free as they are. I love all that. But look, science is science, and you know we're a great country. It seems to me that we ought to be able to recognize if it's real, the science is real, and then begin to put our heads together and come up with technologies that won't put us back to the stone age, but will still do something that won't ruin this planet.
 
-[01:56:00] Caller 23:  
+[01:56:00] Caller 22:  
 Well, that's the way I feel about it. It seems to me there's a lot of science out there, but nobody can get together on it. You know, just something quick on Iraq, if I may.
 
 [01:56:09] Art Bell:  
 You may.
 
-[01:56:12] Caller 23:  
+[01:56:12] Caller 22:  
 I talking about different ways to handle thing. I think probably, and somebody touched on it earlier. And I feel strongly that the best way to do it is the way the administration was told they should have done it to start with, and they did not secure their borders properly. You know, and let a lot of these people in, a lot of terrorists from other countries come in. And you know, I think they got to do a better job securing the borders there. But the bottom line is, I think you know, you asked about what's our objective there, and I think our objective is to stay there. And I think at this point, we need a basically a couple camps with strike. You know, about a twenty thousand troop in each camp, you know, special forces with a lot of basically strike forces, you know, and otherwise get out of there and let these people take care of themselves because their history is they just cannot have peace.
 
 [01:57:14] Art Bell:  
 Well, if our objective, though, if sir, if our objective is to have bases there, then we're going to stay.
 
-[01:57:20] Caller 23:  
+[01:57:20] Caller 22:  
 Yeah, yeah, but I say you know, get out like we almost like a Guantanamo where we're there in our own corner, minding our own business, keeping an eye on things, and we can do strike forces from them camps if we need to.
 
 [01:57:32] Art Bell:  
 Well, now you may be onto something. All right, thank you very much. Yes, maybe like Guantanamo, you establish a real green zone, a really safe green zone. You establish the bases you want, and you say, "Look, if it's chaos that you want beyond that, well, then go ahead and have it." Last night I rewatched the Lord of War. God, what a great movie! I'm Art Bell. You don't hear a lot of unscreened open lines anymore anywhere, period. But they are here. So if you've got something you want to say, there's nobody between you and me. So let's get it on. Coming up next. Well, all right. How cool is this from `wkyc.com`? If you want to look it up yourself, retired TV station owner and broadcast engineer John Kanzius wasn't looking for an answer to the energy crisis. He was looking for a cure for cancer. Four years ago, inspiration struck in the middle of the night. He decided to try using radio waves to kill the cancer cells. His wife Marianne heard the noise, found her husband inventing a radio frequency generator with her pie pans. I got up immediately and thought he had lost it. Here are the basics of John's idea: radio waves will heat certain metals. True, tiny bits of certain metal are injected into a cancer patient. Those nanoparticles are attracted to the abnormalities of the cancer cells and ignore the healthy ones. The patient is then exposed to radio waves, and only the bad cells heat up and die. But John also came across another extraordinary breakthrough. His machine could actually make salt water burn. John Kanzius discovered that his radio frequency generator could release the oxygen and hydrogen from salt water, and create an incredibly intense flame, just like that. If it was in a car cylinder, you could see the amount of fire that would be in the cylinder. The APV Company laboratory in Akron checked out his amazing invention. They were amazed. This could be a steam engine, a steam turbine. This could be a car engine if you wanted it to be. Imagine the possibilities. Salt water as the ultimate clean fuel. Happy byproduct of one man searching for a cure for cancer. That's the story. There is an associated video. Wildcard line, you're on the air.
 
-[01:59:57] Caller 24:  
+[01:59:57] Caller 23:  
 Yeah, actually, I wanted to ask if you knew about the Jeff Guckert thing with Jeff Gannon and Johnny Gosch?
 
 [02:00:07] Art Bell:  
 No,
 
-[02:00:09] Caller 24:  
+[02:00:09] Caller 23:  
 That was Jeff Gannon was a reporter apparently for a non-existent newspaper that was given White House press room credentials, and he was actually seen and photographed hugging President George Bush a number of times, and it was later found out he worked for a male escort service. But it was supposed or theorized, I guess, that he was actually a missing child from the 1980s that was abducted by a group called the I believe was
 
 [02:00:40] Art Bell:  
 Either, either way, sir. I would think that the White House security people would be totally unhinged if somebody actually got credentials to the White House and got close enough to hug the president. Wildcard line, you're on the air.
 
-[02:00:55] Caller 25:  
+[02:00:55] Caller 24:  
 Hey, Mister Bell, how you doing?
 
 [02:00:57] Art Bell:  
 I'm all right, sir.
 
-[02:00:58] Caller 25:  
+[02:00:58] Caller 24:  
 This, Mister Bell, this is a good old President George Bush. How you doing?
 
 [02:01:04] Art Bell:  
 I'm all right, but I know President Bush's voice, and that would not be you.
 
-[02:01:09] Caller 25:  
+[02:01:09] Caller 24:  
 You sure?
 
 [02:01:10] Art Bell:  
 I'm sure.
 
-[02:01:11] Caller 25:  
+[02:01:11] Caller 24:  
 I got a little bit of cold here. I'm sorry.
 
 [02:01:13] Art Bell:  
 Sorry,
 
-[02:01:15] Caller 25:  
+[02:01:15] Caller 24:  
 A little bit. I want to tell your listeners all the rumors are going around the internet. Not true.
 
 [02:01:20] Art Bell:  
 Not true.
 
-[02:01:21] Caller 25:  
+[02:01:21] Caller 24:  
 Not true at all.
 
 [02:01:21] Art Bell:  
 So you have not appropriated more power for yourself, Mister President.
 
-[02:01:25] Caller 25:  
+[02:01:25] Caller 24:  
 No, no, I'm not. I'm not. I'm not that way. No. No, not at all. But I do want to tell you, good show. Congratulations on Kira, though.
 
 [02:01:37] Art Bell:  
 All right, thank you very much for the call, Mister President. Wildcard line, you're on the air. Hello there. Yes, it's you.
 
-[02:01:48] Caller 26:  
+[02:01:48] Caller 25:  
 Oh, that was a nice surprise. You caught me off guard. Well, good morning.
 
 [02:01:52] Art Bell:  
 Good morning.
 
-[02:01:54] Caller 26:  
+[02:01:54] Caller 25:  
 I just kind of, I guess, want to lighten the air. We all talk about politics and UFOs too much.
 
 [02:02:00] Art Bell:  
 Okay.
 
-[02:02:01] Caller 26:  
+[02:02:01] Caller 25:  
 I want to. I've got two jokes, and the first one. Let me see. There's a grandmother walking along a beach with her beloved little grandson, and suddenly a giant wave comes out. There's a clap of lightning and thunder, and a wave comes out and takes her grandson off to sea. So she falls to her feet and looks to the sky, and she says, "Oh Lord, I know I bother you for so many stupid things, but please, please, just bring my grandson back. I'll never ask you for another thing." So there's another lightning and thunder, another giant wave, and the grandson is back at her feet. So she looks at him and she looks to the sky, and she says, "He was wearing a hat. Where's his hat?"
 
 [02:02:51] Art Bell:  
 Okay.
 
-[02:02:53] Caller 26:  
+[02:02:53] Caller 25:  
 Well.
 
 [02:02:54] Art Bell:  
 That was it.
 
-[02:02:55] Caller 26:  
+[02:02:55] Caller 25:  
 Well,
 
 [02:02:55] Art Bell:  
 That was a punchline. Where's his hat?
 
-[02:02:58] Caller 26:  
+[02:02:58] Caller 25:  
 Yeah.
 
 [02:02:58] Art Bell:  
 Okay. I think we'll stay with your first joke and not attempt the second. We don't do jokes here so much. But I, I don't, not getting it. How about you? Wildcard line, you're on the air.
 
-[02:03:15] Caller 27:  
+[02:03:15] Caller 26:  
 Yes.
 
 [02:03:16] Art Bell:  
 Hello.
 
-[02:03:18] Caller 27:  
+[02:03:18] Caller 26:  
 Yes.
 
 [02:03:18] Art Bell:  
 Yes.
 
-[02:03:21] Caller 27:  
+[02:03:21] Caller 26:  
 This is Art?
 
 [02:03:23] Art Bell:  
 Yes, this is Art.
 
-[02:03:25] Caller 27:  
+[02:03:25] Caller 26:  
 Oh, we're on a delay.
 
 [02:03:27] Art Bell:  
 Well, yes. That's why I say turn your radio off right away.
 
-[02:03:31] Caller 27:  
+[02:03:31] Caller 26:  
 Well, I was trusting somebody else would, but now they did.
 
 [02:03:34] Art Bell:  
 I see.
 
-[02:03:36] Caller 27:  
+[02:03:36] Caller 26:  
 So we had a question yesterday about reverse engineering.
 
 [02:03:43] Art Bell:  
 We did.
 
-[02:03:45] Caller 27:  
+[02:03:45] Caller 26:  
 At least it was on yesterday's show.
 
 [02:03:47] Art Bell:  
 I did yesterday's show, and it was about global warming.
 
-[02:03:51] Caller 27:  
+[02:03:51] Caller 26:  
 Well, there was a question by a caller on reverse engineering.
 
 [02:03:54] Art Bell:  
 I see.
 
-[02:03:55] Caller 27:  
+[02:03:55] Caller 26:  
 Yes, and there's been this very old question about the Great Pyramid, and why scientists have never been able to discover how those ancient builders definitively built the Great Pyramid, which it's about the hugest structure that you could see, and it's right there, and it was built. So it seems to me that it's possible that they know how the Great Pyramid was built, but they don't want us to know because it may involve free energy.
 
 [02:04:40] Art Bell:  
 Well, it may. I, you know, the best theory I've heard for how the Great Pyramid was constructed is that the top areas were built. I've been to the Great Pyramids. I've been to all the pyramids, every single one of them, and there is a possibility that the lower sections were the large blocks, which you know you can see as you go there, and the top sections were actually poured. Think about it. Wildcard line, you're on the air. Hello.
 
-[02:05:09] Caller 28 (Rachel):  
+[02:05:09] Caller 27 (Rachel):  
 Hello.
 
 [02:05:10] Art Bell:  
 Hi.
 
-[02:05:11] Caller 28 (Rachel):  
+[02:05:11] Caller 27 (Rachel):  
 Hi.
 
 [02:05:13] Art Bell:  
@@ -1913,265 +1910,265 @@ Turn your radio off, please.
 [02:05:16] Art Bell:  
 Turn your radio off.
 
-[02:05:17] Caller 28 (Rachel):  
+[02:05:17] Caller 27 (Rachel):  
 Radio off. Radio off.
 
 [02:05:18] Art Bell:  
 Right.
 
-[02:05:19] Caller 28 (Rachel):  
+[02:05:19] Caller 27 (Rachel):  
 Okay. My name is Rachel. I'm calling from Canada.
 
 [02:05:23] Art Bell:  
 Hi, Rachel.
 
-[02:05:25] Caller 28 (Rachel):  
+[02:05:25] Caller 27 (Rachel):  
 My husband and I we just live north of Toronto. And about a year ago, we were out on our back deck, and it was a starry, starry night. And you know we're stargazing and looking up, and usually both of us, when we look at the stars, we notice a star and we'll notice a partner star. You know, like do you ever look up at the stars and you see two stars kind of together?
 
 [02:05:54] Art Bell:  
 Yes.
 
-[02:05:56] Caller 28 (Rachel):  
+[02:05:56] Caller 27 (Rachel):  
 So we look up and we see, you know, all these different sets of stars, and then we notice two stars moving perfectly together.
 
 [02:06:08] Art Bell:  
 That they should not be doing.
 
-[02:06:10] Caller 28 (Rachel):  
+[02:06:10] Caller 27 (Rachel):  
 That they should not be doing, and the stars, the space in between these two stars. We noticed as these stars moved, you couldn't see the stars behind the space. And I mean, if this was a ship, it was it would have been like miles.
 
 [02:06:31] Art Bell:  
 Well, as it moved, could you see stars disappearing as whatever it was?
 
-[02:06:36] Caller 28 (Rachel):  
+[02:06:36] Caller 27 (Rachel):  
 Exactly.
 
 [02:06:37] Art Bell:  
 Okay. All right. Well, then maybe it was something.
 
-[02:06:40] Caller 28 (Rachel):  
+[02:06:40] Caller 27 (Rachel):  
 So we let it. We didn't know what to think of it. So we didn't think too much on it. About 10 minutes later, we saw the exact same thing. And in this area that we live, sometimes I'll sit on my front deck and I look into the east, and I see orbs flying in the air.
 
 [02:07:07] Art Bell:  
 Usually, orbs are only photographed, not seen with the naked eye.
 
-[02:07:11] Caller 28 (Rachel):  
+[02:07:11] Caller 27 (Rachel):  
 Mm-hmm. It's strange. You see one, and then two might pop up, and then you see another, and three might pop up.
 
 [02:07:18] Art Bell:  
 I, I kind of thank you. I've not made up my mind about orbs, whether they're a photographic anomaly or whether there's something actually to it. There have been a few times that it's crossed my mind that these orbs actually could be souls, and I know that's pretty far out, but it's a reasonable guess. And then, of course, a lot of it's actually a photographic anomaly as well. Using flash, east of the Rockies, you're on the air. Hi.
 
-[02:07:49] Caller 29 (John):  
+[02:07:49] Caller 28 (John):  
 Yes, sir. This is John from Buffalo, New York.
 
 [02:07:51] Art Bell:  
 Yes, sir.
 
-[02:07:53] Caller 29 (John):  
+[02:07:53] Caller 28 (John):  
 Good morning.
 
 [02:07:54] Art Bell:  
 Good morning. I can barely hear you. You're going to have to speak up.
 
-[02:07:57] Caller 29 (John):  
+[02:07:57] Caller 28 (John):  
 Is it a little better?
 
 [02:07:57] Art Bell:  
 Yeah.
 
-[02:07:58] Caller 29 (John):  
+[02:07:58] Caller 28 (John):  
 I was wondering if there's anything that you could do since supposedly we have five years left. A lot of people are not aware of what's really going on.
 
 [02:08:07] Art Bell:  
 We have five years left?
 
-[02:08:08] Caller 29 (John):  
+[02:08:08] Caller 28 (John):  
 Well, supposedly the 2012 is going to have.
 
 [02:08:11] Art Bell:  
 Oh.
 
-[02:08:12] Caller 29 (John):  
+[02:08:12] Caller 28 (John):  
 People are panicking, and
 
 [02:08:15] Art Bell:  
 I'm not one of them.
 
-[02:08:17] Caller 29 (John):  
+[02:08:17] Caller 28 (John):  
 That's good. A lot of people. It just seems it's like changed in the last few years. People are off their guard a little bit, not acting their normal selves. Being in a position you're in, is there anything that you could do?
 
 [02:08:32] Art Bell:  
 Is there anything I can do?
 
-[02:08:34] Caller 29 (John):  
+[02:08:34] Caller 28 (John):  
 Yeah.
 
 [02:08:35] Art Bell:  
 Not a thing.
 
-[02:08:36] Caller 29 (John):  
+[02:08:36] Caller 28 (John):  
 If you do want to spread the word, and maybe give somebody a little bit of faith.
 
 [02:08:42] Art Bell:  
 I guess you have to build your own faith. I do have faith that the world will go on. Otherwise, why have a child? No, I don't think the world is going to end. I think that we're in the middle of a change. That our clearly our climate is changing, but I think the world is going to go on. I don't think that at the Mayan calendar end all will suddenly cease. I don't know why the Mayans decided to stop at 2012, but it doesn't frighten me. West of the Rockies, you're on the air. Going once.
 
-[02:09:15] Caller 30:  
+[02:09:15] Caller 29:  
 Yes, Art.
 
 [02:09:17] Art Bell:  
 Yes, sir.
 
-[02:09:18] Caller 30:  
+[02:09:18] Caller 29:  
 Pleasure to speak with you. You were asking about why we're in Iraq.
 
 [02:09:23] Art Bell:  
 Mm-hmm.
 
-[02:09:24] Caller 30:  
+[02:09:24] Caller 29:  
 I agree with you. We are there to stay, but I think we're there to stay to try to influence some have some kind of influence over the oil.
 
 [02:09:34] Art Bell:  
 You bet.
 
-[02:09:35] Caller 30:  
+[02:09:35] Caller 29:  
 Otherwise, why would we have gone into Iraq in the first place?
 
 [02:09:40] Art Bell:  
 Well, if we went in for the stated reasons, then we should have gone into Cambodia. We should have gone into Africa when the slaughters were going on, you know. So I think it's reasonable to assume we want military bases in that area, and we want oil, need oil.
 
-[02:10:00] Caller 30:  
+[02:10:00] Caller 29:  
 We want to have control of that oil, you know, in some way, shape, or form.
 
 [02:10:08] Art Bell:  
 You bet.
 
-[02:10:08] Caller 30:  
+[02:10:08] Caller 29:  
 And you know, Bush is going to try his best to stay in power as long as he can.
 
 [02:10:16] Art Bell:  
 I kind of doubt that. I think that he'll go out as president on schedule. Every president we've had, sir, there have been stories during the last term that they were going to do something, some executive order, some unconstitutional something to keep themselves in office, and it's never happened. But it's been a rumor every single president we've had.
 
-[02:10:41] Caller 30:  
+[02:10:41] Caller 29:  
 Okay. Well, what do you think about his brother jumping into the race?
 
 [02:10:46] Art Bell:  
 I think it's a free country.
 
-[02:10:47] Caller 30:  
+[02:10:47] Caller 29:  
 That's a possibility.
 
 [02:10:49] Art Bell:  
 Sure.
 
-[02:10:50] Caller 30:  
+[02:10:50] Caller 29:  
 Yeah. Try to keep a Bush in that in the White House.
 
 [02:10:54] Art Bell:  
 It's called a dynasty.
 
-[02:10:55] Caller 30:  
+[02:10:55] Caller 29:  
 Mm-hmm. Take another election like they did the last one.
 
 [02:10:59] Art Bell:  
 Well, the last one was worrisome, wasn't it?
 
-[02:11:02] Caller 30:  
+[02:11:02] Caller 29:  
 Yes, it was. It was scary.
 
 [02:11:05] Art Bell:  
 Yeah, scary is the right word. I think I. It scared me too.
 
-[02:11:09] Caller 30:  
+[02:11:09] Caller 29:  
 Yeah, it really scared me. And then the Patriot Act, and yeah, now the May ninth document. It's like, what's next?
 
 [02:11:21] Art Bell:  
 Well, it's always like, what's next? But you're right. The last election, the last election did scare me. I wonder how many of the rest of you watched all of that unfolding and went, "Oh God, you know this is not looking good." First-time caller line, you're on the air.
 
-[02:11:41] Caller 31 (Sean):  
+[02:11:41] Caller 30 (Sean):  
 Hi, Mister Bell.
 
 [02:11:42] Art Bell:  
 Hello.
 
-[02:11:43] Caller 31 (Sean):  
+[02:11:43] Caller 30 (Sean):  
 How you doing?
 
 [02:11:44] Art Bell:  
 Fine.
 
-[02:11:44] Caller 31 (Sean):  
+[02:11:44] Caller 30 (Sean):  
 I'm sorry, go ahead.
 
 [02:11:46] Art Bell:  
 I said fine.
 
-[02:11:48] Caller 31 (Sean):  
+[02:11:48] Caller 30 (Sean):  
 Oh, this is Sean from Northeast Massachusetts.
 
 [02:11:51] Art Bell:  
 Yes, John.
 
-[02:11:52] Caller 31 (Sean):  
+[02:11:52] Caller 30 (Sean):  
 Hi, I just want to tell you a quick story. I want your opinion on something. My friend's uncle is in the government. He's recently retired, and I'm not going to say his name or anything. He spoke to Mr. Gore, Mr. Al Gore, about his movie that came out recently. I'm sure you've seen. And Mr. Gore talked about how the government censored parts of his movie, and it came up in conversation about the parts that were censored. And I want your opinion on something. You know, I'm not an expert on any of this, and maybe it's come up on previous show. I'm not sure. What came up was that parts of global warming came from what we actually exhale, and it's not, you know, the main. It's not the main reason for it, but the reason why it was censored was because we were found as the U.S. not be a main contributor to our global warming, but it's actually India, you know, the China, all the highly concentrated, you know, with people are. And I wasn't, you know, I'm not quite sure as to why that would come up and why that would be censored. But you know, I want your opinion on that.
 
 [02:13:10] Art Bell:  
 Well, my opinion is that I hadn't heard it and I can't confirm it. However, in terms of the numbers of people inhaling and exhaling, I think we have a problem. In other words, we have too many people on the planet. It's not that we don't have enough land; it's that the natural resources that are on the planet, I think, have a limit in terms of the number of people that can be supported. What are we now? About 6 billion? Due to be 9 billion soon? That's a lot of people, and that's a lot of resources. So, at some point, I think the world has got to figure out a way to limit its own numbers. Wildcard line, you're on the air. Hello.
 
-[02:13:52] Caller 32:  
+[02:13:52] Caller 31:  
 Oh hey, good morning.
 
 [02:13:53] Art Bell:  
 Good morning.
 
-[02:13:54] Caller 32:  
+[02:13:54] Caller 31:  
 We were all you. You had
 
 [02:13:57] Art Bell:  
 Got a very bad connection here.
 
-[02:13:59] Caller 32:  
+[02:13:59] Caller 31:  
 Oh sorry, can you hear me better now?
 
 [02:14:00] Art Bell:  
 Yes, you're going to have to speak up. A lot of static.
 
-[02:14:03] Caller 32:  
+[02:14:03] Caller 31:  
 Okay, well, you were asking for ideas about how to end, you know, what's going on in Iraq, and I had actually called last November so and you know, propose the idea that you know the they the regime you know they don't really want to end the war. They want to create chaos as some sort of smokescreen to you know stay there, which is you know basically what you're saying about you know they want to keep the bases there and stuff.
 
 [02:14:31] Art Bell:  
 But
 
-[02:14:33] Caller 32:  
+[02:14:33] Caller 31:  
 I just they some there had been an interview with a soldier, and they had asked him what he thought the best way to you know start ending the war, and he said something about as succinct as you could. He said the best way to start it would be to put his ass on a plane back home. So
 
 [02:14:53] Art Bell:  
 The best way to stop it would be to put his backside on a plane going home.
 
-[02:14:59] Caller 32:  
+[02:14:59] Caller 31:  
 Yeah, exactly. The best way to start the end of the war.
 
 [02:15:02] Art Bell:  
 I see.
 
-[02:15:02] Caller 32:  
+[02:15:02] Caller 31:  
 You know, would just be to you know.
 
 [02:15:04] Art Bell:  
 Right.
 
-[02:15:05] Caller 32:  
+[02:15:05] Caller 31:  
 You know, so basically, you know, if they wanted, you know, an end to it, it would be ending. You know, the Iraqi people are smart enough to take care of themselves. They've done it for a long time.
 
 [02:15:16] Art Bell:  
 Well, you know what I think. I think if we actually just up and pulled out, which I suppose could eventually occur, if public sentiment turns against the war enough, we could do that. We could pull out. We could do a Vietnam. We could just pull out. I think that Iraq would quickly degenerate first into a warlord kind of thing, with the various factions fighting each other, and then with that pretext of the instability, Iran would quickly move to take over politically, and I think that's how it would go, and that's one of the reasons we're not going to leave. East of the Rockies, You're on the air.
 
-[02:15:59] Caller 33:  
+[02:15:59] Caller 32:  
 I'm on the air right now.
 
 [02:16:01] Art Bell:  
 You are, yes.
 
-[02:16:03] Caller 33:  
+[02:16:03] Caller 32:  
 Well, I'd like to talk about possibly, you know, once we get climate control under wraps and figuring out a global warming and all that, possibly using Mars as a test dummy before we try it on Earth, but just to try different things to the measure and pretty much just figure out as a test dummy for controlling Earth.
 
 [02:16:34] Art Bell:  
@@ -2180,373 +2177,373 @@ Well, I'm not sure we're at all ready to change or affect the climate of Mars, b
 [02:17:41] Art Bell:  
 Tamara in LA asks, "Which election was scary to you? The presidential election in two two thousand four, or the congressional election?" Of course, the presidential election is what I was referring to. That was just downright scary, and I would think that an awful lot of you would agree with me. It was disputed. It was recounted. It was kind of unsure, and it was just well. It was in this democracy, downright scary. Wildcard line, you are on the air. Hello.
 
-[02:18:11] Caller 34 (Dave):  
+[02:18:11] Caller 33 (Dave):  
 Hello.
 
 [02:18:12] Art Bell:  
 Yes, sir.
 
-[02:18:13] Caller 34 (Dave):  
+[02:18:13] Caller 33 (Dave):  
 Yeah, I just wanted to talk to Eric Bell about the gas situation, and
 
 [02:18:18] Art Bell:  
 I'm Art. I'm Art Bell. You're on the air, sir.
 
-[02:18:21] Caller 34 (Dave):  
+[02:18:21] Caller 33 (Dave):  
 Oh, Art. This is Dave from Niagara Falls, New York.
 
 [02:18:25] Art Bell:  
 Yes.
 
-[02:18:26] Caller 34 (Dave):  
+[02:18:26] Caller 33 (Dave):  
 And friends of ours were talking about. You used to talk about your Metro. Do you still have it?
 
 [02:18:32] Art Bell:  
 No, I don't have the little Metro anymore. But I have a little Chevy four banger that's just like it.
 
-[02:18:40] Caller 34 (Dave):  
+[02:18:40] Caller 33 (Dave):  
 Yeah. Do you like it as much as you like your Metro?
 
 [02:18:43] Art Bell:  
 Pretty much. Yes. Even better, perhaps.
 
-[02:18:46] Caller 34 (Dave):  
+[02:18:46] Caller 33 (Dave):  
 Oh, do you?
 
 [02:18:47] Art Bell:  
 Yeah, they don't make the Metro anymore, you know.
 
-[02:18:50] Caller 34 (Dave):  
+[02:18:50] Caller 33 (Dave):  
 No, I know. I used to have one, and a friend of mine still got one. He's redoing it right now.
 
 [02:18:55] Art Bell:  
 Oh, what great cars they were!
 
-[02:18:57] Caller 34 (Dave):  
+[02:18:57] Caller 33 (Dave):  
 Yeah, General Motors made a big mistake.
 
 [02:19:00] Art Bell:  
 Right. Well, I've got a little Chevy Aveo now, automatic, and I really, really like it.
 
-[02:19:05] Caller 34 (Dave):  
+[02:19:05] Caller 33 (Dave):  
 Oh, okay. We were just curious talking about you, and I was just wondering.
 
 [02:19:10] Art Bell:  
 Mm-hmm.
 
-[02:19:11] Caller 34 (Dave):  
+[02:19:11] Caller 33 (Dave):  
 So that's all I had to say.
 
 [02:19:12] Art Bell:  
 All right. Thank you very much. Yeah, I've got a couple of big, fun cars, but I don't drive them. I drive the little Chevy Aveo, and you know, for gas reasons, I don't. I don't really like. Even though I love, my God, as Americans, we are in love with our cars, right? Just absolute love. I've got a Firebird Trans Am that. Let me tell you, folks. When you get that out on the highway, it is so much fun, and it can get you in so much trouble. Wildcard line, you're on the air. Hello.
 
-[02:19:44] Caller 35 (Mike):  
+[02:19:44] Caller 34 (Mike):  
 Hello, Art.
 
 [02:19:45] Art Bell:  
 Yes.
 
-[02:19:46] Caller 35 (Mike):  
+[02:19:46] Caller 34 (Mike):  
 Yeah, this is Mike from St. Louis.
 
 [02:19:48] Art Bell:  
 Hi, Mike.
 
-[02:19:49] Caller 35 (Mike):  
+[02:19:49] Caller 34 (Mike):  
 I was wondering. I've been listening to you since the '90s, and I remember you installed windmills and solar cells.
 
 [02:19:57] Art Bell:  
 That's right. Yes.
 
-[02:19:59] Caller 35 (Mike):  
+[02:19:59] Caller 34 (Mike):  
 I was wondering if you. I was thinking about doing the same thing, and I've read a lot, and I was just wondering if you would ever go over your system, or maybe put a schematic out on your website or something, how you did it.
 
 [02:20:10] Art Bell:  
 Oh, I suppose I could do that. It's a full system with batteries, 20-year batteries, sealed gel cell batteries, and a pair of very large inverters that produce 220 volts at 60 cycles and 60 amps each. So it's pretty. It's a big system, and when I bought it, it was not really financially viable. In other words, translation, it didn't pay for itself. Doing it today would probably be, aside from the batteries, a lot cheaper. So sure, one day I'll put a schematic up or even photographs. I actually have had photographs of it up, and I'll do it again for you.
 
-[02:20:54] Caller 35 (Mike):  
+[02:20:54] Caller 34 (Mike):  
 Okay. One other thing. There's two a new type of solar cell, and I know you're into electronics. That's supposed to be able to pick generate electricity even in the shade, even though there's light hitting it.
 
 [02:21:05] Art Bell:  
 Right.
 
-[02:21:06] Caller 35 (Mike):  
+[02:21:06] Caller 34 (Mike):  
 Have you heard of that?
 
 [02:21:07] Art Bell:  
 Well, certainly since I put in my solar cells, they've become more efficient. I believe I've got some really good, long-lasting ones, and they've done great duty. They've been there now for quite a few years, and I suppose eventually, if I live long enough, they will begin to pay for themselves. Wildcard line, you're on the air.
 
-[02:21:27] Caller 36 (Sandra):  
+[02:21:27] Caller 35 (Sandra):  
 Oh, hello! You caught me by surprise. I was calling about two different things, Art. This is Sandra from Ohio.
 
 [02:21:34] Art Bell:  
 Yes.
 
-[02:21:35] Caller 36 (Sandra):  
+[02:21:35] Caller 35 (Sandra):  
 Well, one thing is that, you know, we hear Ed Dames talking frequently about Mad Max scenarios, about the possibility of something happening in the future that could cause that.
 
 [02:21:45] Art Bell:  
 Right?
 
-[02:21:45] Caller 36 (Sandra):  
+[02:21:45] Caller 35 (Sandra):  
 And living up here in Ohio, it was actually in the Cleveland area. I'm referring back to when we had that power blackout in the, I think it was in 2003, and the power stayed off for several days. Well, it was very hot. It was August. People in this area, it's the nicer western suburbs of Cleveland. Let's say they're not used to doing without their central air, that kind of thing. Well, everyone was very nice to each other and helpful. The first day the power went out,
 
 [02:22:15] Art Bell:  
 Right?
 
-[02:22:16] Caller 36 (Sandra):  
+[02:22:16] Caller 35 (Sandra):  
 That was on a Thursday, I believe. The second day on a Friday, so so. By Saturday, the local there was a local grocery store, a big franchise chain. The police actually had to come in and shut the thing down. It had remained open on some generator power for a limited few hours every day.
 
 [02:22:34] Art Bell:  
 Sure.
 
-[02:22:35] Caller 36 (Sandra):  
+[02:22:35] Caller 35 (Sandra):  
 But there were fistfights breaking out at the local grocery store.
 
 [02:22:39] Art Bell:  
 The veil of civilization is very thin, very thin, and it's about three days and things begin to break down.
 
-[02:22:47] Caller 36 (Sandra):  
+[02:22:47] Caller 35 (Sandra):  
 Exactly.
 
 [02:22:48] Art Bell:  
 That's true.
 
-[02:22:49] Caller 36 (Sandra):  
+[02:22:49] Caller 35 (Sandra):  
 And there was something else I wanted to mention if we have a moment.
 
 [02:22:51] Art Bell:  
 Sure.
 
-[02:22:52] Caller 36 (Sandra):  
+[02:22:52] Caller 35 (Sandra):  
 Okay. You and I believe George Noory also had talked about a question. I think Ed Dames comes into this too about if the government is still using remote viewers and psychics for different things.
 
 [02:23:05] Art Bell:  
 Right. I've talked about that a lot.
 
-[02:23:07] Caller 36 (Sandra):  
+[02:23:07] Caller 35 (Sandra):  
 Yeah. Well, this surprised me, and this is around the time I started listening to Coast. I actually heard something on WTAM. It was the big. It's the big local radio station here, 50,000 watts.
 
 [02:23:18] Art Bell:  
 Oh, I know it well.
 
-[02:23:19] Caller 36 (Sandra):  
+[02:23:19] Caller 35 (Sandra):  
 It was two days after 9/11. Now, I work, and for 20 years, I have worked as a professional psychic and medium, and it runs in my family. So this caught me by surprise. There was an announcement on WTAM. It was probably a little bit before 1 p.m. Eastern, and I heard it in the car radio, where they said if there are any psychics, remote viewers, mediums, they had a list of categories, and they said if there is anyone with these abilities who who would think they can help us with information about this, and they're referring to 9/11, would you please call the local office of your FBI. They specified FBI. Now, if you remember the atmosphere around nine eleven,
 
 [02:24:05] Art Bell:  
 Oh yeah, that's very well.
 
-[02:24:06] Caller 36 (Sandra):  
+[02:24:06] Caller 35 (Sandra):  
 Yeah, they would not have been joking. This would not have been a prank. So, I heard that, and for a split second, I considered it, and I thought, "Boy, I must be crazy," because you know what the government does to you in your life if you, you know.
 
 [02:24:21] Art Bell:  
 Well, did had you come up with? Did you have something?
 
-[02:24:25] Caller 36 (Sandra):  
+[02:24:25] Caller 35 (Sandra):  
 Yeah, I had information, but I, I, I just didn't want my life torn apart that way. And I'm sorry to say that, I, I don't believe they would have appreciated what I had to tell them.
 
 [02:24:36] Art Bell:  
 I wonder if that was actually a government sponsored announcement.
 
-[02:24:39] Caller 36 (Sandra):  
+[02:24:39] Caller 35 (Sandra):  
 You know, I don't know, and they didn't say. It was a quickie. It was about a 15-second one.
 
 [02:24:44] Art Bell:  
 Well, I'd sure love to know. So, if you can do a follow-up, and of course, WTAM probably would answer that for us. What a fascinating thing! I wonder.
 
-[02:24:53] Caller 36 (Sandra):  
+[02:24:53] Caller 35 (Sandra):  
 All right.
 
 [02:24:54] Art Bell:  
 All right. Thank you very much. And perhaps somebody at WTAM can fill me in. I'd love to know. Did you actually make such an announcement? And if so, did it? Was it at government request? You would imagine so. East of the Rockies, you're on the air.
 
-[02:25:11] Caller 37 (Michael):  
+[02:25:11] Caller 36 (Michael):  
 Hi, this is Michael in Norfolk, Virginia.
 
 [02:25:13] Art Bell:  
 Hey, Michael.
 
-[02:25:14] Caller 37 (Michael):  
+[02:25:14] Caller 36 (Michael):  
 You know, we've been talking about a lot of problems on this program that I think has a tendency to get the audience depressed, and that coupled with the traditional views on Bible prophecy has a lot of people feeling kind of helpless. Now the Bilderbergs are meeting in Istanbul, getting ready to gather there. These are people who are trying to do something about the problems that we're talking about. Art, last year on the 7th of June, Sean David Morton was on with George, and the question came up about the previous night's show in which some discussion was made about the rapture theory, and Sean David began to talk about where this theory had come from. Only in the latter centuries. Here, I think you said the 1800s or later.
 
 [02:26:26] Art Bell:  
 Yeah, I think the rapture concept is relatively new.
 
-[02:26:30] Caller 37 (Michael):  
+[02:26:30] Caller 36 (Michael):  
 Yeah, yeah, and I was so disappointed that George cut him off and didn't follow through on the subject. I think we need to get the kind of people on this show which will take Christians back to the Bible and to passages that talk about the saints taking a global kingdom on. They taking it by force. I think we need to get you know some other kind of Bible people on the Coast to Coast show so that we can talk more reasonably about the problems that we're facing in this world. And what about the option of actually praying in an organized way for Jesus to come and help solve these problems? Why don't we hear that? Because everybody believes in this rapture theory, in which they
 
 [02:27:24] Art Bell:  
 No, no, no, no, not everybody believes in the rapture at all. As a matter of fact, Coast to Coast AM is not a religious program. Let me make that very clear. Now, obviously, occasionally religion comes into it, as it would with any talk program. But the very last thing we want to make this, at least as far as I'm concerned, is a pulpit. You know that's your church and it's for Sunday or whatever other day you wish to worship. But this is not the church of the air, nor do we want to make it that. But west of the Rockies, you're on the air. Hi,
 
-[02:28:01] Caller 38:  
+[02:28:01] Caller 37:  
 Art.
 
 [02:28:02] Art Bell:  
 Yes.
 
-[02:28:03] Caller 38:  
+[02:28:03] Caller 37:  
 Well, just wanted to tell you one thing that I've been listening to you for a really long time, and just listening to all the things that you've had to deal with in your life, I've been really proud of just the way you've handled everything and to still be on the air and not have lost your mind.
 
 [02:28:19] Art Bell:  
 Thank you.
 
-[02:28:20] Caller 38:  
+[02:28:20] Caller 37:  
 And for two, I've always been so interested in the different variety of people you put on your show to give us all a real look at where we really stand.
 
 [02:28:32] Art Bell:  
 Boy, we really have had a variety, haven't we?
 
-[02:28:35] Caller 38:  
+[02:28:35] Caller 37:  
 Oh, are you? You know, from the old days, and just dealing with a lot of sci-fi to things that are just actually happening, and now to find you know nanotechnologies coming through the woodwork and all these new levels of where we're going and where we're headed, and it's just you know for you guys to really put us in a reality check of where we really stand, you know, in terms of the cosmos, and not even being that little flake of sawdust. We're nothing, and so many people put so many things into such big a big way when in reality, it's such a small little answer that is going to save us all. In my utmost feelings of listening to the show, it's just we are just we've got to come together. It's just there's so many wonderful things that are going on around us, but there also is a heavy level of you know just being put in a literally, you know, censored society that we are just being held captive.
 
 [02:29:46] Art Bell:  
 Well, there is something to that. We are becoming kind of a censored society compared to what I once saw. I do see a lot of that going on. I do see a lot of censorship. The world is in the middle of change. There have been a number of people taken off the air recently. Now, I'm not going to sit here and get into a discussion of the right and the wrong of what they said. And a lot of times, it was certainly disagreeable. But there has been an awful lot of that lately. People actually getting taken off the air. First-time caller line, you're on the air. Hi. Hello.
 
-[02:30:23] Caller 39:  
+[02:30:23] Caller 38:  
 Hello.
 
 [02:30:24] Art Bell:  
 Yes.
 
-[02:30:25] Caller 39:  
+[02:30:25] Caller 38:  
 Is this Art?
 
 [02:30:26] Art Bell:  
 Yes.
 
-[02:30:27] Caller 39:  
+[02:30:27] Caller 38:  
 Oh, you were talking before about orbs being souls.
 
 [02:30:30] Art Bell:  
 Yes.
 
-[02:30:31] Caller 39:  
+[02:30:31] Caller 38:  
 And I know for a fact that that's true, because when I was about 11 years old, my mother and I were standing downstairs, and we had a bar that separated the like a snack bar that separated the kitchen from the living room.
 
 [02:30:45] Art Bell:  
 Yes,
 
-[02:30:45] Caller 39:  
+[02:30:45] Caller 38:  
 And I was standing on the living room side, and so I saw at first this big ball of light. We're not talking a little orb like the callers talk about. We're talking like a basketball, a perfect circle, a perfect ball, a perfect you know.
 
 [02:31:00] Art Bell:  
 How do you know it was a soul?
 
-[02:31:02] Caller 39:  
+[02:31:02] Caller 38:  
 Because later on, because while we see it come down the stairs and down the hall, then it went across the bar, then that's my mother saw it and disappeared into the wall. Then a couple of hours later, we got a phone call from some family in another state that my great grandmother had died. So it was my great grandmother, letting us know.
 
 [02:31:20] Art Bell:  
 Well, you know, it's possible. I don't think that conclusively proves that it was a soul, but that's one of the possibilities with orbs, and again, the other is that we've got photographic anomalies, and you can prove that to yourself. You can go out and take a bunch of flash photographs, and you're going to see things that look like orbs. On the other hand, there have been orbs seen. Well, in the aftermath of nine eleven, some of those are very, very touching photographs, and I looked at them and I thought, yeah, maybe. Wildcard line, you're on the air. Hi.
 
-[02:31:58] Caller 40 (Stephen):  
+[02:31:58] Caller 39 (Stephen):  
 Good morning, Art.
 
 [02:31:59] Art Bell:  
 Good morning, sir.
 
-[02:32:00] Caller 40 (Stephen):  
+[02:32:00] Caller 39 (Stephen):  
 This is Stephen. I'm calling you from Columbus. We just got in from a wonderful fireworks display we did late last evening.
 
 [02:32:08] Art Bell:  
 Okay.
 
-[02:32:09] Caller 40 (Stephen):  
+[02:32:09] Caller 39 (Stephen):  
 And I want to thank you and welcome your new child into this world.
 
 [02:32:15] Art Bell:  
 Thank you.
 
-[02:32:16] Caller 40 (Stephen):  
+[02:32:16] Caller 39 (Stephen):  
 Because I don't think that she can have a more wonderful daddy.
 
 [02:32:21] Art Bell:  
 Very kind of you. Thank you.
 
-[02:32:22] Caller 40 (Stephen):  
+[02:32:22] Caller 39 (Stephen):  
 I think you'll be able to teach her some very interesting things.
 
 [02:32:25] Art Bell:  
 I hope so.
 
-[02:32:27] Caller 40 (Stephen):  
+[02:32:27] Caller 39 (Stephen):  
 And sir, I'm so proud of you.
 
 [02:32:29] Art Bell:  
 Okay, well, thank you.
 
-[02:32:30] Caller 40 (Stephen):  
+[02:32:30] Caller 39 (Stephen):  
 You take care. And about this Iraq situation, I think you figured it out a long time ago. We're never coming out of Iraq.
 
 [02:32:39] Art Bell:  
 No, I don't think we are.
 
-[02:32:40] Caller 40 (Stephen):  
+[02:32:40] Caller 39 (Stephen):  
 We wouldn't have spent $53 million on a on an embassy over there with four-foot-thick walls if we were planning on leaving anytime soon.
 
 [02:32:50] Art Bell:  
 I agree with that, man, and all of you. We're not coming out of Iraq. What we might do, though, somebody said earlier, why not sort of treat it as you do the situation in Cuba? We've got Guantanamo Bay there, and otherwise Cuba is what it is, right? So I suppose it could settle into something like that. We'd still have the presence. We'd be able to project power from that. It could be a series of permanent bases in Iraq, and otherwise we could just sort of withdraw. Wildcard line, you're on the air.
 
-[02:33:21] Caller 41 (John):  
+[02:33:21] Caller 40 (John):  
 Hi, right now.
 
 [02:33:22] Art Bell:  
 Yes.
 
-[02:33:23] Caller 41 (John):  
+[02:33:23] Caller 40 (John):  
 Hi, I'm sorry. This is John.
 
 [02:33:25] Art Bell:  
 Yes, John.
 
-[02:33:25] Caller 41 (John):  
+[02:33:25] Caller 40 (John):  
 I was calling about real quick. Going to share something I learned about the secret societies that everybody talks about. Kind of like whoever's controlling the world, kind of deal, and it just what their agendas are, basically. Just did some thinking and came to some conclusions. How's things, do you think? Thought
 
 [02:33:46] Art Bell:  
 Who are they?
 
-[02:33:48] Caller 41 (John):  
+[02:33:48] Caller 40 (John):  
 I wasn't thinking more of who they are, as like what they were looking for or what their agendas were.
 
 [02:33:54] Art Bell:  
 And what's their agenda?
 
-[02:33:57] Caller 41 (John):  
+[02:33:57] Caller 40 (John):  
 If to a keep the status quo and b keep whatever the second coming would be at bay for as long as they can, because when you think about it, that would be it seems the only thing that would threaten them if they're truly you know in power everywhere.
 
 [02:34:11] Art Bell:  
 Well, no matter who they are, I don't think they can do a whole heck of a lot about the second coming. And if there is actually any group or even individual in control of the world, they're doing a horrible job. That's what I think. International line, you're on the air. Hello.
 
-[02:34:31] Caller 42:  
+[02:34:31] Caller 41:  
 Hello.
 
 [02:34:32] Art Bell:  
 Yes, turn your radio off, please.
 
-[02:34:34] Caller 42:  
+[02:34:34] Caller 41:  
 Okay, just a second.
 
 [02:34:36] Art Bell:  
 I'm waiting.
 
-[02:34:38] Caller 42:  
+[02:34:38] Caller 41:  
 Okay.
 
 [02:34:39] Art Bell:  
 Good. Where are you?
 
-[02:34:40] Caller 42:  
+[02:34:40] Caller 41:  
 I'm in Canada.
 
 [02:34:42] Art Bell:  
 Okay.
 
-[02:34:43] Caller 42:  
+[02:34:43] Caller 41:  
 Just across the Detroit River, and I'm on the line.
 
 [02:34:49] Art Bell:  
 You're on the air.
 
-[02:34:50] Caller 42:  
+[02:34:50] Caller 41:  
 Okay, thank you. We talk about gas prices and needing the U.S. for gas, and why U.S. is in Iraq. I was reading a story online about that many years ago during the Vietnam War, that every country printing money, doing emission of money as much as they have a coverage in the gold. What happened because the U.S. cost for a Vietnam War was too expensive? They start to printing a money, and every country in the world buying oil with the U.S. dollar. What happening? Every country which actually printing more money than have a coverage in gold have inflation, but not U.S.
 
 [02:35:46] Art Bell:  

@@ -415,27 +415,33 @@ Quite a charge. All right, I want to get to the phones, but briefly, I've got a 
 All right, sorry. One of the interesting things about UFO phenomenon is that UFO phenomenon will almost always increase exponentially directly before some sort of major natural catastrophe, there does seem to be a link between not only the sightings of UFOs but also religious apparitions. In this country, the Virgin Mary; in Egypt, she's sometimes seen as Isis; in India, she's seen as Durga Mata, the Earth Mother. There, these sort of psychic phenomena and this kind of UFO activity usually always occurs in mass, anywhere between 2 years to 30 days before some sort of massive earth change, a war, or a major natural catastrophe.
 
 [00:47:02] Art Bell:  
-All right, here we go on the phones. East of the Rockies, you're on the air with Sean David Morton. Hi. Hello there. Yes, sir. Turn your radio off. Oh well, instead he hung up. West of the Rockies, you're on the air with Sean David Morton. Good morning, evening.
+All right, here we go on the phones. East of the Rockies, you're on the air with Sean David Morton. Hi. Hello there.
 
-[00:47:16] Caller 1 (Starla):  
+[00:47:08] Caller 1:  
+Hello.
+
+[00:47:09] Art Bell:  
+Yes, sir. Turn your radio off. Oh well, instead he hung up. West of the Rockies, you're on the air with Sean David Morton. Good morning, evening.
+
+[00:47:16] Caller 2 (Starla):  
 Yes, hello.
 
 [00:47:17] Art Bell:  
 Hi, where are you?
 
-[00:47:19] Caller 1 (Starla):  
+[00:47:19] Caller 2 (Starla):  
 I am just northeast of Seattle.
 
 [00:47:22] Art Bell:  
 Okay.
 
-[00:47:22] Caller 1 (Starla):  
+[00:47:22] Caller 2 (Starla):  
 Yes.
 
 [00:47:24] Sean David Morton:  
 Hi.
 
-[00:47:25] Caller 1 (Starla):  
+[00:47:25] Caller 2 (Starla):  
 Hi. My name is Starla.
 
 [00:47:27] Art Bell:  
@@ -444,31 +450,31 @@ Starla.
 [00:47:27] Sean David Morton:  
 Hi, Starla!
 
-[00:47:28] Caller 1 (Starla):  
+[00:47:28] Caller 2 (Starla):  
 Yes.
 
 [00:47:29] Art Bell:  
 Go ahead, Starla.
 
-[00:47:30] Caller 1 (Starla):  
+[00:47:30] Caller 2 (Starla):  
 Am I speaking to Art?
 
 [00:47:31] Art Bell:  
 Yes, and Sean. So, go ahead, Starla.
 
-[00:47:33] Caller 1 (Starla):  
+[00:47:33] Caller 2 (Starla):  
 Hi, Art and Sean. Yes, I'm calling just northeast of Seattle, as I said, and I did feel the quake that we had the other day. The comment that I have is that I have had a vision myself of I believe earthquake-related volcanic eruptions. I have seen three of them occurring in rapid succession. One of them was Mount Rainier, the other one was St. Helens, and another one was a volcano which I lived at the base of for a number of years. It's a smaller one, but it's a dormant volcano called Mount Si, which is just east of Seattle, going over the pass towards Spokane.
 
 [00:48:17] Sean David Morton:  
 So you're saying that you see Mount St. Helens actually erupting again?
 
-[00:48:19] Caller 1 (Starla):  
+[00:48:19] Caller 2 (Starla):  
 I see all three of these erupting, yes, and I think it may be a kind of a chain reaction thing. I'm not sure if the earthquake is going to hit first and then the volcanic eruptions, or if there's going to be volcanoes and then the earthquake. But I think it's going to be, you know, it's going to be like real close together.
 
 [00:48:42] Art Bell:  
 Just as a matter of curiosity, ma'am, how do these visions or predictions come to you, please?
 
-[00:48:47] Caller 1 (Starla):  
+[00:48:47] Caller 2 (Starla):  
 Okay. Well, they actually they come to me in a series of ways. Sometimes they come to me in dreams. Sometimes they come to me while I'm awake. They're very vivid. They're always in detail. I've had a lot of visions come true ever since I was a small child.
 
 [00:49:05] Art Bell:  
@@ -498,19 +504,19 @@ And if the people in Seattle can process the energy that's literally coming up t
 [00:52:01] Art Bell:  
 To use the '60s metaphor, good vibrations. East of the Rockies, you're on the air with Sean David Morton. Hi.
 
-[00:52:07] Caller 2 (Jim):  
+[00:52:07] Caller 3 (Jim):  
 Oh, hi. Good. I'm sorry. Good evening, Art. This is Jim in St. Louis.
 
 [00:52:11] Art Bell:  
 St. Louis, yes, yes.
 
-[00:52:11] Caller 2 (Jim):  
+[00:52:11] Caller 3 (Jim):  
 Sean, how's it going?
 
 [00:52:13] Sean David Morton:  
 Good, buddy.
 
-[00:52:14] Caller 2 (Jim):  
+[00:52:14] Caller 3 (Jim):  
 I'm glad to have you back on again. I'd like for you to comment on two things primarily. One, if you could, please explain for all the listeners why it is that in fact we do not live in a democracy, but rather behind a facade of democracy, and how the Pentagon and the international bankers really run the secret government.
 
 [00:52:39] Sean David Morton:  
@@ -519,13 +525,13 @@ Well, there's a lot of people that are a lot better on that subject than me. I m
 [00:52:50] Art Bell:  
 Yeah, caller, we're kind of concentrating on Dreamland and such a subject.
 
-[00:52:52] Caller 2 (Jim):  
+[00:52:52] Caller 3 (Jim):  
 Okay, I've got another one.
 
 [00:52:54] Art Bell:  
 Sure.
 
-[00:52:54] Caller 2 (Jim):  
+[00:52:54] Caller 3 (Jim):  
 Could you go into as much detail as possible about what you see happening with the fall of the entire economic system of the West and how martial law will be implemented with the adult forces?
 
 [00:53:08] Art Bell:  
@@ -563,19 +569,19 @@ Well, okay.
 [00:55:37] Art Bell:  
 East of the Rockies, you're on the air with Sean David- Whoops, would have been. On the first-time caller line. You're on the air with Sean David Morton. Hi.
 
-[00:55:44] Caller 3:  
+[00:55:44] Caller 4:  
 Hi, Sean.
 
 [00:55:47] Art Bell:  
 Where are you calling from, sir?
 
-[00:55:48] Caller 3:  
+[00:55:48] Caller 4:  
 From Kelso.
 
 [00:55:50] Art Bell:  
 Kelso, Nevada?
 
-[00:55:52] Caller 3:  
+[00:55:52] Caller 4:  
 Montana.
 
 [00:55:52] Art Bell:  
@@ -584,13 +590,13 @@ Montana.
 [00:55:53] Sean David Morton:  
 All right. Say hi to the people in Montana for me.
 
-[00:55:55] Caller 3:  
+[00:55:55] Caller 4:  
 Okay. I just wanted to know, Sean, do you believe in reincarnation?
 
 [00:56:00] Sean David Morton:  
 Yes.
 
-[00:56:01] Caller 3:  
+[00:56:01] Caller 4:  
 Because I think I've been reincarnated with Hitler's spirit.
 
 [00:56:05] Sean David Morton:  
@@ -791,25 +797,25 @@ Okay. Well, I'm not sure. You know, she didn't have. It might be that she might 
 [01:13:04] Art Bell:  
 All right. East of the Rockies, you're on the air with Sean Morton. Hi.
 
-[01:13:08] Caller 4:  
+[01:13:08] Caller 5:  
 Hi. How you doing?
 
 [01:13:09] Art Bell:  
 Fine. Where are you, sir?
 
-[01:13:11] Caller 4:  
+[01:13:11] Caller 5:  
 I'm at home.
 
 [01:13:12] Art Bell:  
 Where is your home?
 
-[01:13:13] Caller 4:  
+[01:13:13] Caller 5:  
 Shamrock, Texas.
 
 [01:13:14] Art Bell:  
 All right, Shamrock, Texas. Go ahead.
 
-[01:13:17] Caller 4:  
+[01:13:17] Caller 5:  
 Oh yeah, I just called to say I don't see how people can cause earthquakes.
 
 [01:13:23] Sean David Morton:  
@@ -830,7 +836,7 @@ He talked about the fact that this technology was being very intricately studied
 [01:14:48] Art Bell:  
 All right. Well, we don't have much time to the top of the hour. Caller there in Texas, had you heard any of this before?
 
-[01:14:54] Caller 4:  
+[01:14:54] Caller 5:  
 No, no, I haven't.
 
 [01:14:55] Art Bell:  
@@ -923,37 +929,37 @@ No, it's huge. And there's a but the thing is that the both astrological systems
 [01:25:47] Art Bell:  
 Okay, I follow you. I want to get back to the phones. We've got so many people out there wanting to talk to you. West of the Rockies, you're on the air with Sean Morton. Hi.
 
-[01:25:54] Caller 5 (Alan):  
+[01:25:54] Caller 6 (Alan):  
 Hi, this is Alan from Modesto.
 
 [01:25:56] Sean David Morton:  
 Hi, Alan.
 
-[01:25:57] Caller 5 (Alan):  
+[01:25:57] Caller 6 (Alan):  
 Hey, how's it going? I'm listening to you on KMJ out of Fresno.
 
 [01:26:01] Art Bell:  
 KMJ.
 
-[01:26:01] Caller 5 (Alan):  
+[01:26:01] Caller 6 (Alan):  
 KMJ. Hey, nice to have you loud and clear.
 
 [01:26:04] Art Bell:  
 Yes, sir.
 
-[01:26:05] Caller 5 (Alan):  
+[01:26:05] Caller 6 (Alan):  
 Hey, I do UFO investigations in this area, and I'm coming across a couple of new groups. One's called the Ashtar Command, and the other is the Solara. It has to do with the 11:11, and they're claiming they can remove implants with psychic surgery. I'd like to know Sean's spin on this.
 
 [01:26:21] Art Bell:  
 They can remove what?
 
-[01:26:23] Caller 5 (Alan):  
+[01:26:23] Caller 6 (Alan):  
 Implants using psychic
 
 [01:26:24] Art Bell:  
 Oh, implants.
 
-[01:26:25] Caller 5 (Alan):  
+[01:26:25] Caller 6 (Alan):  
 surgery
 
 [01:26:25] Art Bell:  
@@ -971,31 +977,31 @@ Yeah, I don't. You know, there's a lot of people out there who claim to be chann
 [01:27:12] Art Bell:  
 All right, caller, we're going to leave it there. Thank you very much. East of the Rockies, you're on the air with Sean David Morton. Hi.
 
-[01:27:18] Caller 6 (Security Steve):  
+[01:27:18] Caller 7 (Security Steve):  
 Well, good evening, Art.
 
 [01:27:20] Art Bell:  
 Hi.
 
-[01:27:20] Caller 6 (Security Steve):  
+[01:27:20] Caller 7 (Security Steve):  
 Fantastic show tonight, guys.
 
 [01:27:21] Art Bell:  
 Where are you?
 
-[01:27:22] Caller 6 (Security Steve):  
+[01:27:22] Caller 7 (Security Steve):  
 I'm call- This is Security Steve calling from Albuquerque.
 
 [01:27:24] Art Bell:  
 Yes.
 
-[01:27:25] Caller 6 (Security Steve):  
+[01:27:25] Caller 7 (Security Steve):  
 Got a couple quick questions. You've got me on the edge of my seat tonight. Actually, first question is a two-part question. I'll make it quick. About you said about the SOSUS warning nets, how they're pretty much being taken out.
 
 [01:27:37] Sean David Morton:  
 Yes.
 
-[01:27:38] Caller 6 (Security Steve):  
+[01:27:38] Caller 7 (Security Steve):  
 Does that mean? Do you think that might be a smoke screen at all?
 
 [01:27:42] Sean David Morton:  
@@ -1036,25 +1042,25 @@ A major prediction.
 [01:29:56] Art Bell:  
 All right, all right, all right, all right. We got to go to the phones. First-time caller line. You're on the air with Sean David Morton.
 
-[01:30:01] Caller 7:  
+[01:30:01] Caller 8:  
 Hello.
 
 [01:30:02] Art Bell:  
 Hello.
 
-[01:30:02] Caller 7:  
+[01:30:02] Caller 8:  
 Hello, sir. I had a question for Mr. Morton.
 
 [01:30:05] Art Bell:  
 Okay, where are you calling from?
 
-[01:30:06] Caller 7:  
+[01:30:06] Caller 8:  
 I'm calling from Oregon, Portland Oregon.
 
 [01:30:08] Art Bell:  
 All right.
 
-[01:30:11] Caller 7:  
+[01:30:11] Caller 8:  
 Mr. Morton talked about the UFOs. There's a lot of claim. I don't believe in it. But why are they coming to Earth? Why?
 
 [01:30:19] Sean David Morton:  
@@ -1075,19 +1081,19 @@ Now, as I said, these are speculations that are based primarily on what I believ
 [01:32:41] Art Bell:  
 Yeah, I understand. I really like your characterization of us as beings sort of mutating out of control, wildly under a dirty, radioactive sun. That's an interesting perspective. East of the Rockies, you're on the air with Sean David Morton. Hi.
 
-[01:32:57] Caller 8 (Moki):  
+[01:32:57] Caller 9 (Moki):  
 Hi, Art. This is Moki in Machesney Park.
 
 [01:33:00] Art Bell:  
 Where is that?
 
-[01:33:01] Caller 8 (Moki):  
+[01:33:01] Caller 9 (Moki):  
 Illinois.
 
 [01:33:02] Art Bell:  
 Illinois, alright.
 
-[01:33:03] Caller 8 (Moki):  
+[01:33:03] Caller 9 (Moki):  
 I wanted to ask Sean if there was any one vision that he had about UFOs or anything that made him believe. I mean, one that stuck out more than all the other ones that made him believe that UFOs existed.
 
 [01:33:17] Art Bell:  
@@ -1145,13 +1151,13 @@ There has to be some explanation as to why they seem to be indigenous to this pl
 [01:37:20] Art Bell:  
 All right. East of the Rockies, you're on the air with Sean David Morton. Where are you calling from, please?
 
-[01:37:24] Caller 9 (Jim):  
+[01:37:24] Caller 10 (Jim):  
 Howdy, I. This is Jim. I'm calling from Milwaukee.
 
 [01:37:27] Art Bell:  
 Hi, Jim.
 
-[01:37:28] Caller 9 (Jim):  
+[01:37:28] Caller 10 (Jim):  
 I wanted to ask him if he had any predictions on Michael Jackson?
 
 [01:37:32] Art Bell:  
@@ -1163,31 +1169,31 @@ No, because you know whatever happens to Michael Jackson, I don't think has any 
 [01:38:00] Art Bell:  
 All right, first-time caller line. You're on the air with Sean David Morton. Hi.
 
-[01:38:04] Caller 10 (Jim):  
+[01:38:04] Caller 11 (Jim):  
 Yeah, how you doing, Art?
 
 [01:38:05] Art Bell:  
 Okay, where are you?
 
-[01:38:06] Caller 10 (Jim):  
+[01:38:06] Caller 11 (Jim):  
 My name is Jim. I'm calling from Fresno.
 
 [01:38:08] Art Bell:  
 Okay, Jim KMJ.
 
-[01:38:10] Caller 10 (Jim):  
+[01:38:10] Caller 11 (Jim):  
 And how you doing, Sean?
 
 [01:38:11] Sean David Morton:  
 Fine, thanks, Jim.
 
-[01:38:12] Caller 10 (Jim):  
+[01:38:12] Caller 11 (Jim):  
 I want to call about the paranormal occurrences and happening, and I feel that the there are seven dimensions the Bible talks about, and I believe that the physical, which we're living in now, is dimension one, and the astral world, which is the second dimension, is thinning.
 
 [01:38:34] Sean David Morton:  
 Is the what I'm sorry?
 
-[01:38:34] Caller 10 (Jim):  
+[01:38:34] Caller 11 (Jim):  
 Is thinning. The veil between these two dimensions are thinning.
 
 [01:38:38] Sean David Morton:  
@@ -1202,13 +1208,13 @@ Yes, exactly. The whole planet all coming together, but yes, things are very muc
 [01:39:35] Art Bell:  
 All right, wildcard line. You're on the air with Sean David Morton. Hi.
 
-[01:39:38] Caller 11 (Carolyn):  
+[01:39:38] Caller 12 (Carolyn):  
 Hello. Hi, my name is Carolyn. I'm calling from Seattle.
 
 [01:39:41] Art Bell:  
 Yes, Carolyn.
 
-[01:39:42] Caller 11 (Carolyn):  
+[01:39:42] Caller 12 (Carolyn):  
 And my question is like, do you see anything happening in Seattle like any earthquakes in 1995? And if so, how soon should the person should move? And what do you see is going to happen in St. Louis, Missouri? Is St. Louis and Denver, Colorado, safe place to go from Seattle to St. Louis?
 
 [01:40:00] Sean David Morton:  
@@ -1231,7 +1237,7 @@ I do see as part of the final phase of the war, and the United States will not b
 [01:43:47] Art Bell:  
 All right. Well, I'm glad I asked. East of the Rockies, you're on the air with Sean David Morton. Hello. No, you're not. West of the Rockies, you're on the air with Sean David Morton. Hi.
 
-[01:43:57] Caller 12 (Bob):  
+[01:43:57] Caller 13 (Bob):  
 Hi. How are you all doing?
 
 [01:43:59] Art Bell:  
@@ -1240,7 +1246,7 @@ Okay.
 [01:43:59] Sean David Morton:  
 Good. Thanks.
 
-[01:44:00] Caller 12 (Bob):  
+[01:44:00] Caller 13 (Bob):  
 Yeah, this is Bob, KPAY, Chico.
 
 [01:44:02] Sean David Morton:  
@@ -1249,13 +1255,13 @@ Hi, Bob!
 [01:44:03] Art Bell:  
 Yes.
 
-[01:44:03] Caller 12 (Bob):  
+[01:44:03] Caller 13 (Bob):  
 Yeah, Mr. Morton, got to mention the Bible a couple of times, referring to UFOs. The only thing I've ever encountered in the Bible is the book of Ezekel.
 
 [01:44:17] Art Bell:  
 Ezekiel.
 
-[01:44:17] Caller 12 (Bob):  
+[01:44:17] Caller 13 (Bob):  
 Ezekiel. Is that the one and only reference?
 
 [01:44:21] Sean David Morton:  
@@ -1280,25 +1286,25 @@ And you can mail that to the address here: is 2207 Hermosa Avenue. That's H E R 
 [01:47:01] Art Bell:  
 There you are. All right, east of the Rockies, you're on the air with Sean David Morton. Hi.
 
-[01:47:05] Caller 13 (Bryce):  
+[01:47:05] Caller 14 (Bryce):  
 Yes, sir. Art, Sean, this is Bryce in Wichita.
 
 [01:47:07] Sean David Morton:  
 How you doing, Bryce?
 
-[01:47:10] Caller 13 (Bryce):  
+[01:47:10] Caller 14 (Bryce):  
 Hi. The question, not so much on the future, Sean, but on the past. Yes. What do you know about like the occult forces prior to Nazi Germany that Hitler utilized to start his reign of terror?
 
 [01:47:24] Sean David Morton:  
 Well, there's a couple of books on it that are pretty interesting. There's Morning of the Magicians by Jacques Bergier.
 
-[01:47:29] Caller 13 (Bryce):  
+[01:47:29] Caller 14 (Bryce):  
 Uh huh. There's the Spear of Destiny.
 
 [01:47:31] Sean David Morton:  
 I'm sorry, the Spear of Destiny.
 
-[01:47:33] Caller 13 (Bryce):  
+[01:47:33] Caller 14 (Bryce):  
 Yeah.
 
 [01:47:33] Sean David Morton:  
@@ -1306,7 +1312,7 @@ Which talks about the occult influences on Hitler. You know, it was a period or 
 
 I think you're going to see the same type of thing, the same things that made Nazi Germany possible are basically starting today with what's happening with the breakup of the Soviet Union. Each one of those little republics becoming independent, allowing them to possibly be taken over one by one. Certainly the strife in Bosnia, which was a precursor to not only World War II but also World War I as well. I think people, if you go back into our history, back in the 1890s, William McKinley, who was also who was elected in 1890, was shot by a Serbian, assassinated by a Serbian because the United States was involved in the Serbian conflict, exactly the way we are now. So I don't know if that.
 
-[01:48:40] Caller 13 (Bryce):  
+[01:48:40] Caller 14 (Bryce):  
 Yeah, sure, and where do you see China? And I'll just hang up and listen, right?
 
 [01:48:44] Sean David Morton:  
@@ -1315,25 +1321,25 @@ Specifically the role that China has to play in this is going to be that there a
 [01:49:20] Art Bell:  
 I have always believed that myself, Sean. West of the Rockies, you're on the air with Sean David Morton. Hi.
 
-[01:49:25] Caller 14 (Marianne):  
+[01:49:25] Caller 15 (Marianne):  
 Hi, this is Marianne in Kent, Washington.
 
 [01:49:28] Sean David Morton:  
 Hi, Marianne.
 
-[01:49:29] Caller 14 (Marianne):  
+[01:49:29] Caller 15 (Marianne):  
 Hi. I have a question.
 
 [01:49:31] Sean David Morton:  
 Yes.
 
-[01:49:31] Caller 14 (Marianne):  
+[01:49:31] Caller 15 (Marianne):  
 I'm right underneath Mount Rainier, and I felt the 5.0 earthquake.
 
 [01:49:37] Sean David Morton:  
 Yes.
 
-[01:49:37] Caller 14 (Marianne):  
+[01:49:37] Caller 15 (Marianne):  
 And I'm thinking of moving to Reno, Nevada. What do you think about that?
 
 [01:49:41] Art Bell:  

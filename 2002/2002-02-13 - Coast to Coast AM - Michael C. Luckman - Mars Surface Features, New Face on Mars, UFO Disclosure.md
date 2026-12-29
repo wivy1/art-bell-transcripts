@@ -2437,8 +2437,14 @@ I have heard them. I have heard them. Two scientists recently just made some kin
 [02:32:41] Art Bell:  
 Pole shift would be really bad. Really, very bad. Yeah. East of the Rockies, you're on the air with Michael C. Luckman. Hi.
 
-[02:32:50] J.C. (recording):  
-Hello. Hello. I want to say, who are you, Mister? Who are you, an atheistic, drug abusing hippie, New Ager, to come and tell us to usurp 6,000 years of truth and light from the Bible. Call us Bible thumpers. Listen to this. I love the Bible. I thump the Bible. I live by the Bible. And if you want to know about hell, you tell me about hell. Hell is not a Star Trek black hole. Hell is the pits of boiling sewage where your skin is pulled from your face and you are dumped into the boiling sewage. And spiders crawl over your bodies and snakes and every orifice of your body will cover you. If that's what you want more, you want more. That is hell. You know nothing of hell.
+[02:32:50] Caller 17:  
+Hello?
+
+[02:32:50] Art Bell:  
+Hello.
+
+[02:32:51] J.C. (recording):  
+I want to say, who are you, Mister? Who are you, an atheistic, drug abusing hippie, New Ager, to come and tell us to usurp 6,000 years of truth and light from the Bible. Call us Bible thumpers. Listen to this. I love the Bible. I thump the Bible. I live by the Bible. And if you want to know about hell, you tell me about hell. Hell is not a Star Trek black hole. Hell is the pits of boiling sewage where your skin is pulled from your face and you are dumped into the boiling sewage. And spiders crawl over your bodies and snakes and every orifice of your body will cover you. If that's what you want more, you want more. That is hell. You know nothing of hell.
 
 [02:33:31] Art Bell (recording):  
 More, J.C., give us more. I've always wanted to know what your hell was like, and boiling pits of sewage. I remember that.
@@ -2455,7 +2461,7 @@ Sure.
 [02:34:11] Art Bell:  
 Yeah. So, boiling pits of sewage await. West of the Rockies, you're on the air with Michael C. Luckman. Hello.
 
-[02:34:19] Caller 17:  
+[02:34:19] Caller 18:  
 Hi guys.
 
 [02:34:20] Art Bell:  
@@ -2464,85 +2470,85 @@ Hi.
 [02:34:20] Michael C. Luckman:  
 Hi.
 
-[02:34:21] Caller 17:  
+[02:34:21] Caller 18:  
 I was wondering about a if there's any way we might be able to tell the age sometime because the mist of Atlantis.
 
 [02:34:33] Art Bell:  
 Oh, whoever it was, we just lost him. Sorry about that. His phone just disconnected. First-time caller line, you're on the air. Hello.
 
-[02:34:39] Caller 18 (Rachel):  
+[02:34:39] Caller 19 (Rachel):  
 Hello.
 
 [02:34:40] Art Bell:  
 Hi.
 
-[02:34:41] Caller 18 (Rachel):  
+[02:34:41] Caller 19 (Rachel):  
 Hi.
 
 [02:34:41] Art Bell:  
 Yes, turn your radio off, please.
 
-[02:34:43] Caller 18 (Rachel):  
+[02:34:43] Caller 19 (Rachel):  
 Okay.
 
 [02:34:44] Art Bell:  
 It's number one.
 
-[02:34:45] Caller 18 (Rachel):  
+[02:34:45] Caller 19 (Rachel):  
 Yes.
 
 [02:34:46] Art Bell:  
 Now proceed and tell us where you are.
 
-[02:34:48] Caller 18 (Rachel):  
+[02:34:48] Caller 19 (Rachel):  
 North Carolina.
 
 [02:34:49] Art Bell:  
 Okay, fire away.
 
-[02:34:52] Caller 18 (Rachel):  
+[02:34:52] Caller 19 (Rachel):  
 Okay, am I on the air?
 
 [02:34:53] Art Bell:  
 You better be, or we're in trouble.
 
-[02:34:55] Caller 18 (Rachel):  
+[02:34:55] Caller 19 (Rachel):  
 Okay. Well, I didn't know if I'm talking to anybody yet.
 
 [02:34:58] Art Bell:  
 Well, see, that's well, you're talking to me, and I'm the only one here, and so you have to be on the air.
 
-[02:35:02] Caller 18 (Rachel):  
+[02:35:02] Caller 19 (Rachel):  
 Is Michael there?
 
 [02:35:04] Michael C. Luckman:  
 Yes, I'm here.
 
-[02:35:05] Caller 18 (Rachel):  
+[02:35:05] Caller 19 (Rachel):  
 Okay, you're there too. Okay, this is a first-time caller, so I can't tell. Ah, yes, this is Rachel from North Carolina. Actually, I was able to get through after you mentioned the story about the white plane, a low-flying white plane. Yes. Yeah, maybe you can talk about that later. I'd like to hear about that.
 
 [02:35:20] Michael C. Luckman:  
 Yeah,
 
-[02:35:20] Caller 18 (Rachel):  
+[02:35:20] Caller 19 (Rachel):  
 I had that happen here.
 
 [02:35:23] Michael C. Luckman:  
 Yeah. Yeah. Well, this plane came out suddenly, shot out of the cloud as we were talking about the cloud, whether it was a real or a fake cloud, and it went back in and actually filled in the missing area, the open area in the cloud. So
 
-[02:35:38] Caller 18 (Rachel):  
+[02:35:38] Caller 19 (Rachel):  
 Did it have any markings on it?
 
 [02:35:40] Michael C. Luckman:  
 It didn't have any markings on it.
 
-[02:35:41] Caller 18 (Rachel):  
+[02:35:41] Caller 19 (Rachel):  
 Yeah, pure white, right?
 
 [02:35:42] Michael C. Luckman:  
 Yes.
 
-[02:35:43] Caller 18 (Rachel):  
+[02:35:43] Caller 19 (Rachel):  
 Oh, I saw one of those too.
 
 [02:35:45] Michael C. Luckman:  
@@ -2554,7 +2560,7 @@ Everybody's seeing them.
 [02:35:46] Michael C. Luckman:  
 Yeah.
 
-[02:35:47] Caller 18 (Rachel):  
+[02:35:47] Caller 19 (Rachel):  
 Oh, really? Oh, well, great. Well, I'm glad to hear that.
 
 [02:35:50] Michael C. Luckman:  
@@ -2563,7 +2569,7 @@ Yeah.
 [02:35:50] Art Bell:  
 Well, yeah, obviously something is going on. The question is, what is going on? We don't know. Is this an attempt to mitigate some sort of warming of the planet changed. That's my guess. Changed the weather. I guess ultimately it would do that as well. But you know, everybody's sort of who knows what it is. We just know something's going on. A wildcard line. You're on the air with Michael C. Luckman. Hi. Hello. Going once. Going twice. Gone. East of the Rockies. You're on the air with Michael C. Luckman. Hello.
 
-[02:36:24] Caller 19:  
+[02:36:24] Caller 20:  
 Yes, sir. If you assume that 10 billion years ago, that people went to live in interstellar space, about 10 billion per galaxy, there must be an awful lot of dark matter out there, and these UFOs are their reconnaissance missions, and they might have charts that show us as still being aboriginal savages that eat one another, they'd be afraid to land in certain places, and they're more likely replenishing some of the things they can't continuously recycle, like oxygen from our atmosphere.
 
 [02:36:56] Art Bell:  
@@ -2572,25 +2578,25 @@ That may well be. I read a very interesting article the other day about. Scienti
 [02:37:33] Art Bell:  
 West of the Rockies, you're on the air with Michael C. Luckman. Hello.
 
-[02:37:36] Caller 20 (Debbie):  
+[02:37:36] Caller 21 (Debbie):  
 Hi. Interesting show tonight.
 
 [02:37:38] Art Bell:  
 Thank you,
 
-[02:37:38] Caller 20 (Debbie):  
+[02:37:38] Caller 21 (Debbie):  
 Debbie in Montana.
 
 [02:37:39] Art Bell:  
 Hi, Debbie.
 
-[02:37:40] Caller 20 (Debbie):  
+[02:37:40] Caller 21 (Debbie):  
 Hi. I was wondering if your guest would be open to the possibility that those monuments and everything are put there not by us or by aliens, but by immortals.
 
 [02:37:53] Art Bell:  
 By immortals.
 
-[02:37:54] Caller 20 (Debbie):  
+[02:37:54] Caller 21 (Debbie):  
 By immortal beings like angels.
 
 [02:37:59] Art Bell:  
@@ -2599,13 +2605,13 @@ The Bible theme is continuing tonight.
 [02:38:01] Michael C. Luckman:  
 Yeah. Yeah, I mean anything's possible. It depends how you want to define, you know, angels or you know, extraterrestrials. I mean, some people put them in the same category. Some people put them in different categories. You know, supernatural or you know, supernatural beings, which angels have been described as being, would you know, fit into that category. But I myself don't. You know, I think in terms more in terms of extraterrestrial than an angel.
 
-[02:38:32] Caller 20 (Debbie):  
+[02:38:32] Caller 21 (Debbie):  
 I see. There's a website watcher.cc that talks about Van Flandern's exploded planet theory, and they say that those are those monuments are angelic as opposed to aliens. So
 
 [02:38:47] Michael C. Luckman:  
 Yeah.
 
-[02:38:47] Caller 20 (Debbie):  
+[02:38:47] Caller 21 (Debbie):  
 I just wanted to throw that out there.
 
 [02:38:49] Art Bell:  
@@ -2617,109 +2623,109 @@ Yeah, I just well, that may be, that may be, but I think what we will hear about
 [02:39:43] Art Bell:  
 I welcome the truth. Yes, whatever it is. Right. First-time caller line, you're on the air with Michael C. Luckman. Hi.
 
-[02:39:51] Caller 21:  
+[02:39:51] Caller 22:  
 Hi. Hello.
 
 [02:39:52] Art Bell:  
 Hello.
 
-[02:39:53] Caller 21:  
+[02:39:53] Caller 22:  
 Yeah, I just want to address something. The two of you, indirectly, directly, I would say, called that guy a crackpot and a nut that said he was from Mars because you never addressed it.
 
 [02:40:08] Art Bell:  
 No, no, actually, we didn't. I said, you mean in the sense that you are a relative of, or they, you are relative of Martians, which is the way we began the program. I actually, as one of the first things I said, I think to Michael, do you mean that we are descended from Martians? He said yes. He said yes. So no.
 
-[02:40:27] Caller 21:  
+[02:40:27] Caller 22:  
 That particular guy said he was from Mars.
 
 [02:40:29] Art Bell:  
 I know, but he admitted, sir, that it was in that sense that he said that.
 
-[02:40:34] Caller 21:  
+[02:40:34] Caller 22:  
 I didn't catch that.
 
 [02:40:35] Art Bell:  
 Yeah, you missed that.
 
-[02:40:36] Caller 21:  
+[02:40:36] Caller 22:  
 Good show.
 
 [02:40:37] Art Bell:  
 Okay, thank you. Take care. Wildcard line, you're on the air with Michael C. Luckman. Hi. Hello.
 
-[02:40:43] Caller 22:  
+[02:40:43] Caller 23:  
 Hey, Art.
 
 [02:40:44] Art Bell:  
 Yes.
 
-[02:40:44] Caller 22:  
+[02:40:44] Caller 23:  
 How you doing, buddy?
 
 [02:40:45] Art Bell:  
 Okay, where are you?
 
-[02:40:46] Caller 22:  
+[02:40:46] Caller 23:  
 Myrtle Beach,
 
 [02:40:48] Art Bell:  
 South Carolina.
 
-[02:40:49] Caller 22:  
+[02:40:49] Caller 23:  
 Yes.
 
 [02:40:49] Art Bell:  
 All right.
 
-[02:40:50] Caller 22:  
+[02:40:50] Caller 23:  
 Yeah, I got a question for Michael.
 
 [02:40:52] Michael C. Luckman:  
 Yes.
 
-[02:40:54] Caller 22:  
+[02:40:54] Caller 23:  
 You was talking about the pyramids and that new face you found near it.
 
 [02:40:59] Michael C. Luckman:  
 Yes.
 
-[02:41:01] Caller 22:  
+[02:41:01] Caller 23:  
 You said it was twice as tall as the trade centers.
 
 [02:41:05] Michael C. Luckman:  
 Well, no. What I said was that the that there are pyramids. It hasn't now. This is separate from the old face and the new face. There's another area entirely called Elysium, and that area has pyramids that are twice as tall. I would say at least five or six pyramids shown in one photo that are twice as tall as the height of what the World Trade Center used to be.
 
-[02:41:29] Caller 22:  
+[02:41:29] Caller 23:  
 Well, that's amazing because the big pyramid in Giza, right, was about 44 stories, wasn't it?
 
 [02:41:40] Michael C. Luckman:  
 Yeah,
 
-[02:41:41] Caller 22:  
+[02:41:41] Caller 23:  
 Believe it is.
 
 [02:41:43] Michael C. Luckman:  
 Somewhere around that.
 
-[02:41:44] Caller 22:  
+[02:41:44] Caller 23:  
 The bottom of it covers about 16 acres.
 
 [02:41:46] Michael C. Luckman:  
 Right.
 
-[02:41:47] Caller 22:  
+[02:41:47] Caller 23:  
 So if you go on the same degrees, it's about 42 degrees. I believe it is.
 
 [02:41:51] Michael C. Luckman:  
 Mm.
 
-[02:41:52] Caller 22:  
+[02:41:52] Caller 23:  
 The bottom of the pyramid that you're talking about on Mars would be somewhere around 80 acres.
 
 [02:41:59] Michael C. Luckman:  
 Right.
 
-[02:42:00] Caller 22:  
+[02:42:00] Caller 23:  
 So they had to be a pretty good bit of distance apart.
 
 [02:42:04] Art Bell:  
@@ -2731,13 +2737,13 @@ Yeah, there's a guy by the name there's an astronomer by the name of Greg Orme, 
 [02:42:43] Art Bell:  
 Okay, east of the Rockies, you're on the air with Michael C. Luckman. Good morning. Hello?
 
-[02:42:49] Caller 23:  
+[02:42:49] Caller 24:  
 Yes.
 
 [02:42:50] Art Bell:  
 Yes.
 
-[02:42:51] Caller 23:  
+[02:42:51] Caller 24:  
 I was wondering if he thought there was any connection between Sirius, the star, and the Mars between the two species breeding.
 
 [02:43:00] Michael C. Luckman:  
@@ -2746,61 +2752,61 @@ Well, I don't know. I mean, I'm familiar with somewhat with The Sirius Mystery, 
 [02:43:10] Art Bell:  
 Too much of a connection to try to make right now. Anyway, west of the Rockies, you're on the air with Michael C. Luckman. Hello.
 
-[02:43:16] Caller 24 (Arnie):  
+[02:43:16] Caller 25 (Arnie):  
 Hello, Art.
 
 [02:43:18] Art Bell:  
 Yes, sir.
 
-[02:43:18] Caller 24 (Arnie):  
+[02:43:18] Caller 25 (Arnie):  
 This is Arnie calling from Lake Forest, California, listening to you on KFI out of Los Angeles.
 
 [02:43:25] Art Bell:  
 Of course, yes.
 
-[02:43:27] Caller 24 (Arnie):  
+[02:43:27] Caller 25 (Arnie):  
 I just wanted to say, and I'd like to hear what your guest has to say about this. I am a Christian, and I have an interesting theory from a Christian's perspective that if there was an ancient civilization on Mars, I have a theory to why it no longer exists.
 
 [02:43:46] Art Bell:  
 What would that be?
 
-[02:43:47] Caller 24 (Arnie):  
+[02:43:47] Caller 25 (Arnie):  
 Well, well, if you're familiar with the genealogy in the Bible of Genesis about Noah and the flood, I kind there's a possibility that God could have created two human races, one on Earth, one on Mars. And what happened was that later on, man fell into sin and became unfaithful to God, and what and the difference between Mars and Earth is that on Earth only eight people were still faithful to God, and that was Noah and his family. But on Mars, and this is the difference, there was nobody left who was faithful to God. So God wiped them out.
 
 [02:44:34] Art Bell:  
 Well, sir, your theory is as good as anybody else's. Thank you very much. That's as good a theory as anybody's right now. Really? The fact of the matter is, we don't know. We just have we have these pictures, and they do demand some sort of explanation. There's no question about it. First-time caller line, you're on the air with Michael C. Luckman. Hello.
 
-[02:44:54] Caller 25:  
+[02:44:54] Caller 26:  
 Good morning, Art, from the Low Desert.
 
 [02:44:56] Art Bell:  
 Yes, sir.
 
-[02:44:57] Caller 25:  
+[02:44:57] Caller 26:  
 I'm calling from Palm Springs, California.
 
 [02:44:59] Art Bell:  
 Right.
 
-[02:45:00] Caller 25:  
+[02:45:00] Caller 26:  
 And I'd like to ask Michael a question regarding the faces on Mars and the talk that we've had about time travel in the past.
 
 [02:45:12] Art Bell:  
 Yes.
 
-[02:45:12] Caller 25:  
+[02:45:12] Caller 26:  
 And if there's a distinct possibility that there were beings that had a civilization on Mars that was way advanced from ours and decided that they had to leave their particular planet for whatever reason.
 
 [02:45:29] Art Bell:  
 Well, the reason is pretty obvious. Their atmosphere more or less evaporated for one reason or another, probably a collision of some sort.
 
-[02:45:36] Caller 25:  
+[02:45:36] Caller 26:  
 And so they, their form of breathing was going away, and so they had to adapt, right?
 
 [02:45:44] Art Bell:  
 Right.
 
-[02:45:44] Caller 25:  
+[02:45:44] Caller 26:  
 Something else. A very logical sense that they would be coming to our planet if they felt that they could reproduce and continue on.
 
 [02:45:56] Art Bell:  
@@ -2809,7 +2815,7 @@ It's a theory.
 [02:45:57] Michael C. Luckman:  
 It's a theory.
 
-[02:45:58] Caller 25:  
+[02:45:58] Caller 26:  
 Do you believe that we have been traveled by time travelers? That we have been visited by time travelers?
 
 [02:46:07] Art Bell:  
@@ -2821,28 +2827,28 @@ Yeah, I don't know what I have an open mind on it.
 [02:46:14] Art Bell:  
 I think it's likely.
 
-[02:46:15] Caller 25:  
+[02:46:15] Caller 26:  
 Art, how do you feel?
 
 [02:46:16] Art Bell:  
 I just told you. I think it's likely if time travel is ever going to be a reality, and I believe that it will be. In fact, we're getting closer and closer with quantum entanglement and quantum computers and all the rest of it. If it's ever going to happen, and I believe it's likely that someday it will, and it is possible, then they would either be here now or have flitted through from time to time. So it's logical to me. Does that answer your question? Caller, I guess he's not there. East of the Rockies, you're on the air. Hello.
 
-[02:46:51] Caller 26:  
+[02:46:51] Caller 27:  
 Hi.
 
 [02:46:51] Art Bell:  
 Turn your radio off, please.
 
-[02:46:53] Caller 26:  
+[02:46:53] Caller 27:  
 All right.
 
-[02:46:55] Caller 26:  
+[02:46:55] Caller 27:  
 Hi.
 
 [02:46:55] Art Bell:  
 Hi. Real quick question, because we're almost out of time.
 
-[02:47:00] Caller 26:  
+[02:47:00] Caller 27:  
 Okay. Keeping with the Christian theme, what about the possibility that Mars could have been the Garden of Eden, and when Adam and Eve were cast out, they were cast down here to Earth?
 
 [02:47:11] Art Bell:  
