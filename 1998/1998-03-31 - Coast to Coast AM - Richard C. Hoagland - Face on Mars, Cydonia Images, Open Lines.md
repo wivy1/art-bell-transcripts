@@ -863,13 +863,19 @@ They well they've done all but one, and this is the one which is the most import
 And that would be,
 
 [01:28:29] Richard C. Hoagland:  
-He said that a blue-ribbon interdisciplinary panel of independent scientists and laypersons be appointed to inquire into the circumstances surrounding NASA's questionable behavior with regard to the Cydonia landforms in particular, and NASA's concept of SETI, the search for extraterrestrial intelligence methodology, with respect to the solar system, particularly Mars and the Moon. Among the panel's charges should be the undertaking of an unbiased scientific evaluation of the data gathered by the independent researchers to date, and an oversight committee to monitor NASA's compliance with the additional recommendations set forth below. And then he said, as members of such an oversight committee: independent researchers Vince DiPietro, Dr. Mark J. Carlotto, and Richard C. Hoagland, representing the three main lines of approach. The subject should be included. Now, my name notwithstanding, the critical failure of this entire process is that there is no independent monitoring of what Michael Malin is up to tonight or in the next month. And because of his avowed egregious bias against the whole artificial hypothesis, as testified on your own program a couple weeks ago by McDaniel and Carlotto, remember how they were discussing that he had literally misrepresented several key facts on his website.
+He said that a blue-ribbon interdisciplinary panel of independent scientists and laypersons be appointed to inquire into the circumstances surrounding NASA's questionable behavior with regard to the Cydonia landforms in particular, and NASA's concept of SETI, the search for extraterrestrial intelligence methodology, with respect to the solar system, particularly Mars and the Moon. Among the panel's charges should be the undertaking of an unbiased scientific evaluation of the data gathered by the independent researchers to date, and an oversight committee to monitor NASA's compliance with the additional recommendations set forth below. And then he said, as members of such an oversight committee: independent researchers Vince DiPietro, Dr. Mark J. Carlotto, and Richard C. Hoagland, representing the three main lines of approach. The subject should be included. Now, my name notwithstanding, the critical failure of this entire process is that there is no independent monitoring of what Michael Malin is up to tonight or in the next month. And because of his avowed egregious bias against the whole artificial hypothesis, as testified on your own program a couple weeks ago by McDaniel and Carlotto, remember how they were discussing that he had literally misrepresented several key facts on his
+
+[01:29:52] Art Bell:  
+Yes.
+
+[01:29:52] Richard C. Hoagland:  
+website?
 
 [01:29:52] Art Bell:  
 Yes.
 
 [01:29:53] Richard C. Hoagland:  
-Yes. The fact that NASA, that headquarters, that Carl Pilcher, that Dan Goldin, that nobody there has taken the appropriate steps to ensure the independent oversight of the process of the protocols, frankly, means these pictures may not be worth the powder and shot to blow them away, as my grandmother used to say.
+The fact that NASA, that headquarters, that Carl Pilcher, that Dan Goldin, that nobody there has taken the appropriate steps to ensure the independent oversight of the process of the protocols, frankly, means these pictures may not be worth the powder and shot to blow them away, as my grandmother used to say.
 
 [01:30:12] Art Bell:  
 Okay, okay, okay. But again, I want to ask my question: If you're going to presume that they may, based on history that you have quoted, or that has been documented, that's documented among others, that they're going to fake these, I again ask, with all hopes of getting an answer, why would they do this? What possible motivation would they have, short of the Planet of the Apes scenario?

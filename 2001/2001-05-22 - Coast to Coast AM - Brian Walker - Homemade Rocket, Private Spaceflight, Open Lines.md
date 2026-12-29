@@ -32,7 +32,7 @@ Okay. Okay. My point that I'm trying to get to here, as a comparison, is a while
 Yes.
 
 [00:17:26] Caller 1 (David Christopher):  
-If you remember that,
+If you remember that, okay.
 
 [00:17:26] Art Bell:  
 I do. Yes.
@@ -3911,10 +3911,10 @@ Oh yeah! I mean, during those 25 seconds, it's just it's incredible. It's really
 How long? You won't have very long in a weightless condition. Your weightless condition will be produced not exactly like the vomit comet does, in a different sort of way, I suppose.
 
 [03:34:05] Brian Walker:  
-There will be a little bit, but you know what? I'm going to be scrunched up in this thing. You should see the way I'm seated. This isn't like sitting in a chair. I'm going to be laying on my back with my knees to my chest, with these straps holding my legs compressed against me.
+There will be a little bit, but you know what? I'm going to be scrunched up in this thing. You should see the way I'm seated. This isn't like sitting in a chair. I'm going to be laying on my back with my knees to my chest, with these straps holding my legs compressed against me. You mean?
 
 [03:34:20] Art Bell:  
-You mean? Now.
+Now.
 
 [03:34:20] Brian Walker:  
 This is the way you go up in one of these. You don't leave yourself open to flailing around if the cabin spins, and you don't want the g forces to pin you in weird places. This one thing I learned when I put on a Russian spacesuit and sat in one of the chairs from the Soyuz capsule. Once you get in there and strapped, and you know you're sitting in the seat, they put these fabric like cuffs over your knees with straps and strap you down to it.

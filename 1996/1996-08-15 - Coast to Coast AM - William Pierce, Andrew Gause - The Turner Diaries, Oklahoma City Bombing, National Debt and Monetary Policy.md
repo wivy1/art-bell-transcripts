@@ -857,7 +857,7 @@ There's $160 billion sitting in the highway trust fund. Why can't we fix our roa
 I see. That's-
 
 [01:28:57] Andrew Gause:  
-All IOUs, Art.
+It's all IOUs, Art.
 
 [01:28:58] Art Bell:  
 Yeah, it's very interesting. All IOUs. Well, I've had it has been suggested there are people out on the fringe who say, look, why don't we mint a five or six dollar trillion dollar coin, and that will cancel the debt. That's silly, isn't it?
@@ -1559,10 +1559,16 @@ Oh shoot.
 Yeah. Don't you think that there are signs of foreclosure already with the GATT and NAFTA, the Mexican bailout, and our government's great interest in our guns?
 
 [02:13:59] Art Bell:  
-Well, that would be the setup for the foreclosure. Right.
+Well, that-
 
-[02:14:04] Andrew Gause:  
-And I see the Bureau of Land Management running through the United States, perfecting its land patents, and that's another important thing. All of the titles to federal lands, the Bureau of Land Management has been under this mysterious effort to perfect all of their titles, and I wonder about that too. So, yeah, there are signs of a foreclosure out there, but at the same time, an inflationary cycle will do the same thing. So, I think we have one more inflationary.
+[02:13:59] Andrew Gause:  
+Absolutely.
+
+[02:14:00] Art Bell:  
+That would be the setup for the foreclosure.
+
+[02:14:03] Andrew Gause:  
+Right. And I see the Bureau of Land Management running through the United States, perfecting its land patents, and that's another important thing. All of the titles to federal lands, the Bureau of Land Management has been under this mysterious effort to perfect all of their titles, and I wonder about that too. So, yeah, there are signs of a foreclosure out there, but at the same time, an inflationary cycle will do the same thing. So, I think we have one more inflationary.
 
 [02:14:29] Art Bell:  
 I would like to run this by you. I have a little pet theory that I talk about all the time in the show, as it relates to social, political, economic matters. I call it the quickening. It seems to me as though we have entered, and that's not a religious necessarily. A maybe it is. I don't know. It's just a pet phrase of mine. I've noticed doing this show now for what 11, 12 years that events are accelerating at an ever increasing pace. Now, your area is money, monetary matters, and so forth. Would you say that economically we are at the moment quickening?
